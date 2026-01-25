@@ -2,6 +2,7 @@ import { BookPage } from '@/components/BookPage'
 import { BookSection } from '@/components/BookSection'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPager } from '@/components/ScenarioPager'
+import { withBasePath } from '@/lib/asset'
 import Image from 'next/image'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
@@ -29,7 +30,7 @@ export default function Page() {
 
       <div className="my-6">
         <Image
-          src="/assets/quests/quest-1.png"
+          src={withBasePath('/assets/quests/quest-1.png')}
           alt="Illustration du scénario 1 — The Night With No Witnesses"
           width={1536}
           height={1024}

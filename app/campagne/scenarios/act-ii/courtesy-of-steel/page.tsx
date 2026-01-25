@@ -2,6 +2,7 @@ import { BookPage } from '@/components/BookPage'
 import { BookSection } from '@/components/BookSection'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPager } from '@/components/ScenarioPager'
+import { withBasePath } from '@/lib/asset'
 import Image from 'next/image'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
@@ -29,7 +30,7 @@ export default function Page() {
 
       <div className="my-6">
         <Image
-          src="/assets/quests/quest-7.png"
+          src={withBasePath('/assets/quests/quest-7.png')}
           alt="Illustration de la quête 7 — A Courtesy of Steel"
           width={1536}
           height={1024}
