@@ -1,0 +1,29 @@
+{
+  "slug": "magister-calara-vorian",
+  "name": "Magister Calara Vorian",
+  "race": "Breton",
+  "faction": "Synod",
+  "roles": ["Synod delegate", "Arcanist", "Protocol enforcer"],
+  "firstAppearance": { "act": "III", "location": "Imperial City (arcane institutions)" },
+  "summary": "A Synod magister who treats discovery like property. Calara wants the Dwemer material studied ‘responsibly’—which, to her, means formally, under lock, and with the Synod writing the rules.",
+  "appearance": "Formal robes with subtle ward-stitching, clean hands, a gaze that appraises people like instruments.",
+  "personality": ["Curious", "Controlling", "Coldly reasonable"],
+  "goals": ["Secure exclusive access to the plans", "Prove the Synod’s primacy", "Keep rival orders out of the research"],
+  "secrets": [
+    "She has already prepared a sealed lab space and a list of ‘approved’ translators.",
+    "She will offer help fast, then add clauses later—once the party is committed."
+  ],
+  "useInPlay": [
+    "Offers laboratories, formal support, and access to specialists—at the price of protocols and oversight.",
+    "Creates tension with the Order of Whispers and with Imperial military pragmatists."
+  ],
+  "hooks": [
+    "She requests a controlled aetherium demonstration that can go wrong in interesting ways.",
+    "She can sponsor a prototype—if the party obtains a second source of refined aetherium."
+  ],
+  "connections": [
+    { "slug": "whisper-agent-silene-noct", "relation": "rival", "note": "Each believes the other is reckless in different directions." }
+  ],
+  "tags": ["Act III", "Arcane", "Synod", "Ally (conditional)"]
+}
+

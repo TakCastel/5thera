@@ -1,0 +1,30 @@
+{
+  "slug": "caravan-master-razzir",
+  "name": "Ra’zzir",
+  "race": "Khajiit",
+  "faction": "Independent",
+  "roles": ["Caravan master", "Trader", "Information broker (local)"],
+  "firstAppearance": { "act": "I", "location": "Border stop (refuge) — tavern / caravan yard" },
+  "summary": "A Khajiit caravan master who measures people by what they carry, what they hide, and what they’re willing to trade. He speaks softly, laughs rarely, and always knows which way the wind is blowing—politically and literally.",
+  "appearance": "Dusty travel leathers, a scarf wrapped twice, gold rings dulled by sand, eyes that never stop counting.",
+  "personality": ["Shrewd", "Cautious", "Unexpectedly generous—if it profits him later"],
+  "goals": ["Keep his caravan intact", "Avoid official attention", "Buy and sell information safely"],
+  "secrets": [
+    "He has seen Thalmor ‘travelers’ asking questions along the road.",
+    "He can arrange discreet passage toward Sentinel—at a price."
+  ],
+  "useInPlay": [
+    "Provides rumors, cover stories, and small jobs that buy time.",
+    "Can become a recurring contact for travel and supplies."
+  ],
+  "hooks": [
+    "He offers a favor-trade: guard a wagon, retrieve a runaway animal, or escort a courier.",
+    "He recognizes a seal or sigil and warns the PCs what it means in plain words."
+  ],
+  "connections": [
+    { "slug": "mara-lys", "relation": "client", "note": "Pays for quiet rooms and quieter conversations." },
+    { "slug": "srifa", "relation": "knows by reputation", "note": "Doesn’t ask how she travels so fast." }
+  ],
+  "tags": ["Act I", "Refuge", "Khajiit", "Social"]
+}
+

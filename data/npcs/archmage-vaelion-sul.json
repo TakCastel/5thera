@@ -1,0 +1,32 @@
+{
+  "slug": "archmage-vaelion-sul",
+  "name": "Archmage Vaelion Sul",
+  "race": "Altmer",
+  "faction": "Thalmor (Third Dominion)",
+  "roles": ["Final antagonist", "Void strategist", "Thalmor archmage"],
+  "firstAppearance": "Act IV – The Star Bastion (Finale), Scenario 14: The Aetherius Pylon",
+  "summary": "A Thalmor archmage who arrives on Masser aboard a reanimated Sun Bird to seize the Aetherius Pylon and lock Numidium’s advantage into law.",
+  "appearance": "Tall, immaculate, and unnervingly calm. His robes look ceremonial until you notice they are ward-stitched for vacuum and breach-light. His eyes never blink at the pylon’s rays.",
+  "personality": "Polite, exact, and lethal. He speaks like a report that learned how to sound like prayer.",
+  "goals": [
+    "Claim the Aetherius Pylon and prevent mortal activation",
+    "Stabilize the Dominion’s reality-working and preserve Numidium’s leverage",
+    "Erase witnesses and turn the moon into a controlled theater"
+  ],
+  "secrets": [
+    "He did not \"find\" the Sun Bird. He resurrected a ruin of one with ritual logistics and forbidden binding.",
+    "His guard is not only protection. They are redundancies for the activation, each carrying a fragment of the pattern."
+  ],
+  "useInPlay": "Vaelion is the unavoidable end-boss of the lunar act. Run him as a strategist who attacks concentration, steals the aetherium key, and uses the room’s rays as threats and shields.",
+  "hooks": [
+    "A Thalmor cipher found earlier bears his signature phrase, a calm line that reads like inevitability.",
+    "Survivors of earlier battles describe a \"silver-voiced archmage\" whose orders sounded like weather."
+  ],
+  "connections": [
+    { "slug": "magister-calara-vorian", "relation": "antagonist", "note": "He treats her as a competent inconvenience." },
+    { "slug": "whisper-agent-silene-noct", "relation": "target", "note": "He would prefer her dead, but prefers her silent." },
+    { "slug": "mananaut-savant-irius-quill", "relation": "counterpart", "note": "He respects Quill’s understanding and wants it contained." }
+  ],
+  "tags": ["thl", "boss", "moon", "aetherius", "sun-bird", "dominion"]
+}
+

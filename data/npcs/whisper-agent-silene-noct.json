@@ -1,0 +1,30 @@
+{
+  "slug": "whisper-agent-silene-noct",
+  "name": "Silene Noct",
+  "race": "Imperial",
+  "faction": "Order of Whispers",
+  "roles": ["Order agent", "Intelligence", "Quiet procurement"],
+  "firstAppearance": { "act": "III", "location": "Imperial City (shadow networks)" },
+  "summary": "An Order of Whispers operative who believes secrets are safer in motion than in vaults. Silene offers intelligence, deniable action, and protection through obscurity—if the party accepts that not every ally can be publicly acknowledged.",
+  "appearance": "Plain clothes that never stand out, a small notebook coded in shorthand, eyes that always check exits first.",
+  "personality": ["Wry", "Practical", "Risk-tolerant"],
+  "goals": ["Keep the Dominion blind", "Prevent Synod monopoly", "Strike first when waiting is lethal"],
+  "secrets": [
+    "She suspects a court leak connected to foreign ‘inspectors.’",
+    "She can arrange ‘accidents’ that look like bureaucracy, not murder."
+  ],
+  "useInPlay": [
+    "A source of clandestine support: safehouses, forged papers, and quiet warnings.",
+    "A moral pressure point: her solutions can be effective and uncomfortable."
+  ],
+  "hooks": [
+    "She can offer a lead on a missing Dwemer specialist—if the party delivers a copy of one critical page.",
+    "She can ‘lose’ a tail for the party… once."
+  ],
+  "connections": [
+    { "slug": "magister-calara-vorian", "relation": "rival", "note": "Silene distrusts protocols; Calara distrusts improvisation." },
+    { "slug": "agent-vaelor", "relation": "hunts", "note": "Believes Vaelor is the quiet edge of a larger Thalmor retrieval network." }
+  ],
+  "tags": ["Act III", "Arcane", "Order of Whispers", "Ally (conditional)"]
+}
+

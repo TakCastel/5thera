@@ -1,0 +1,29 @@
+{
+  "slug": "councilor-vicentius-daro",
+  "name": "Councilor Vicentius Daro",
+  "race": "Imperial",
+  "faction": "Elder Council",
+  "roles": ["Elder Council representative", "Bureaucratic patron", "Ink authority"],
+  "firstAppearance": { "act": "III", "location": "Imperial City (quiet rooms behind loud streets)" },
+  "summary": "A statesman whose power is paperwork. Vicentius offers funding, cover, and access to restricted records—but expects silence, control, and a narrative that protects the Empire as much as it protects the party.",
+  "appearance": "Ink-stained fingers, immaculate robes, a smile that never warms the eyes, and a memory built for names and debts.",
+  "personality": ["Measured", "Patient", "Politically predatory"],
+  "goals": ["Prevent panic and scandal", "Keep the artifact within Imperial control", "Use the party to outmaneuver rival factions"],
+  "secrets": [
+    "He believes there is a compromised office inside the court and is quietly testing who leaks.",
+    "He is willing to bury the project entirely if it risks provoking open war too early."
+  ],
+  "useInPlay": [
+    "A source of political tools: letters, seals, and doors that open because paper says they should.",
+    "A pressure source: conditions, deadlines, and the threat of ‘protective custody’ for the relics."
+  ],
+  "hooks": [
+    "He can arrange a sealed archive appointment that reveals a missing component’s location.",
+    "He can also force the party into a ‘public’ role if he needs scapegoats or heroes."
+  ],
+  "connections": [
+    { "slug": "aide-caeso-vibius", "relation": "relies on", "note": "Caeso keeps the audience clean and the party contained." }
+  ],
+  "tags": ["Act III", "Elder Council", "Politics", "Patron"]
+}
+

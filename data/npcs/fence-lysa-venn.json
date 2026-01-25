@@ -1,0 +1,29 @@
+{
+  "slug": "fence-lysa-venn",
+  "name": "Lysa Venn",
+  "race": "Breton",
+  "faction": "Independent",
+  "roles": ["Fence", "Broker", "Problem-solver (small)"],
+  "firstAppearance": { "act": "II", "location": "Great City market (back stalls / alley booths)" },
+  "summary": "A market-side fence who buys stolen gear with a smile that never reaches her eyes. Lysa pays fast, asks few questions, and remembers every face she ever profits from.",
+  "appearance": "Practical coat, rings that look cheaper than they are, hair pinned tight, fingers always counting.",
+  "personality": ["Sharp", "Friendly in a dangerous way", "Always watching the crowd"],
+  "goals": ["Make coin without getting caught", "Build leverage via names and favors", "Stay invisible when heat rises"],
+  "secrets": [
+    "She has sold ‘descriptions’ to guards before when the price was right.",
+    "She knows who is quietly buying Dwemer scrap in bulk."
+  ],
+  "useInPlay": [
+    "Buys gear quickly (but creates witnesses).",
+    "Can connect the PCs to underworld contacts if they pay in coin or favors."
+  ],
+  "hooks": [
+    "Offers a ‘clean’ sale if the PCs retrieve a package from a locked storeroom.",
+    "Warns the PCs about a polite Thalmor buyer asking the same questions."
+  ],
+  "connections": [
+    { "slug": "agent-vaelor", "relation": "avoids", "note": "Knows when Thalmor attention is too expensive." }
+  ],
+  "tags": ["Act II", "City", "Market", "Underworld"]
+}
+

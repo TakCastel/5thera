@@ -1,0 +1,30 @@
+{
+  "slug": "bookseller-nahla-bint-sahir",
+  "name": "Nahla bint-Sahir",
+  "race": "Redguard",
+  "faction": "Independent",
+  "roles": ["Bookseller", "Information broker", "Contact step"],
+  "firstAppearance": { "act": "II", "location": "Great City (bookshop / rare texts)" },
+  "summary": "A bookseller who deals in rare texts and rarer introductions. Nahla never says ‘no’—she says ‘price.’ In her shop, ink is currency and silence is the most valuable item on the shelf.",
+  "appearance": "Neat sleeves, well-kept shelves, a bell that barely rings, eyes that measure before they greet.",
+  "personality": ["Polite", "Calculating", "Protective of her business"],
+  "goals": ["Keep her shop untouched by authorities", "Maintain her network", "Profit without becoming a headline"],
+  "secrets": [
+    "She has sold access to a back room used for ‘private meetings.’",
+    "She recognizes Thalmor procurement patterns when they ask about Dwemer texts."
+  ],
+  "useInPlay": [
+    "A social step toward the main contact.",
+    "A way to turn money into information—and information into danger."
+  ],
+  "hooks": [
+    "She can require a favor: recover a missing book, return a borrowed ledger, or deliver a sealed note.",
+    "She can warn the PCs if their faces are being described for coin."
+  ],
+  "connections": [
+    { "slug": "factor-salim-jarin", "relation": "business", "note": "Trades names and routes." },
+    { "slug": "archivist-celinne-fairmont", "relation": "quiet acquaintance", "note": "Sometimes buys ‘missing’ folios." }
+  ],
+  "tags": ["Act II", "City", "Investigation", "Social"]
+}
+

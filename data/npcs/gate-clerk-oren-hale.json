@@ -1,0 +1,29 @@
+{
+  "slug": "gate-clerk-oren-hale",
+  "name": "Gate Clerk Oren Hale",
+  "race": "Imperial",
+  "faction": "Local",
+  "roles": ["Gate clerk", "Record keeper"],
+  "firstAppearance": { "act": "II", "location": "Great City gate (Wayrest or Sentinel)" },
+  "summary": "A bored, ink-stained clerk who believes paperwork is a weapon and uses it accordingly. He doesn’t care what people did—he cares what can be written down, filed, and used later.",
+  "appearance": "Sleeves rolled, ink on fingertips, a ledger that never closes, eyes that sharpen when someone hesitates.",
+  "personality": ["Dry", "Observant", "Petty with power"],
+  "goals": ["Keep the line moving", "Catch obvious liars", "Get through the day with his authority intact"],
+  "secrets": [
+    "He sells small ‘corrections’ to records for coin when nobody is watching.",
+    "He remembers faces better than he admits."
+  ],
+  "useInPlay": [
+    "Sets the tone: cities demand names.",
+    "Can become a recurring nuisance or an unexpected ally if bribed carefully."
+  ],
+  "hooks": [
+    "A stamped entry can create a trail the PCs must later undo.",
+    "A ‘missing’ ledger page can be leveraged for blackmail or cover."
+  ],
+  "connections": [
+    { "slug": "agent-vaelor", "relation": "unwitting contact", "note": "Has been asked “polite questions” about newcomers." }
+  ],
+  "tags": ["Act II", "City", "Social"]
+}
+

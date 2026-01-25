@@ -1,0 +1,30 @@
+{
+  "slug": "sergeant-dalia-cassia",
+  "name": "Sergeant Dalia Cassia",
+  "race": "Imperial",
+  "faction": "Imperial Legion",
+  "roles": ["Sergeant", "Night watch lead"],
+  "firstAppearance": { "act": "I", "location": "Imperial border fortress (evidence locker / corridors)" },
+  "summary": "A field sergeant assigned to an underfunded fort. She has no luxury for heroics—only for decisions. On the night of the raid, she sometimes chooses pragmatism: save lives, open a door, let \"criminals\" slip away if it prevents a massacre.",
+  "appearance": "Armor repaired too many times, soot-smeared face, hair pulled tight, a soldier’s stare that has counted too many bodies.",
+  "personality": ["Clear-eyed", "Hard but not cruel", "Protective of the wounded"],
+  "goals": ["Evacuate survivors", "Delay the Thalmor without dying", "Avoid being handed the blame"],
+  "secrets": [
+    "She has seen off-the-books orders pass across the commander’s desk.",
+    "She knows where the secondary-exit keyring is kept."
+  ],
+  "useInPlay": [
+    "May grant access to the evidence locker if the PCs help move the wounded.",
+    "Can become an ambiguous witness: she won’t necessarily betray them, but she will remember."
+  ],
+  "hooks": [
+    "If she survives, she can send a discreet message: someone in command is asking questions.",
+    "She can recognize a Thalmor-made blade or sigil later."
+  ],
+  "connections": [
+    { "slug": "captain-rorik-varo", "relation": "subordinate", "note": "Respects him, but doubts his choices." },
+    { "slug": "justiciar-larethil", "relation": "enemy", "note": "Understands the raid isn’t 'random chaos'." }
+  ],
+  "tags": ["Act I", "Fortress", "Imperial", "Ally (possible)"]
+}
+

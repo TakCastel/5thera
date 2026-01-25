@@ -1,0 +1,30 @@
+{
+  "slug": "ammar-al-rihad",
+  "name": "Ammar al-Rihad",
+  "race": "Redguard",
+  "faction": "Anti-Dominion dissident",
+  "roles": ["Political detainee", "The Target"],
+  "firstAppearance": { "act": "I", "location": "Imperial border fortress" },
+  "summary": "A political detainee held quietly, away from official paperwork. The Thalmor raid is for him—and for a sealed dossier tied to a larger operation. If the PCs see him, it will be brief, and it will matter.",
+  "appearance": "Sun-browned skin, restrained posture, eyes that measure exits and lies at the same time.",
+  "personality": ["Controlled", "Wary", "Driven by duty"],
+  "goals": ["Survive long enough to pass the truth to the right hands", "Keep a key secret from the Dominion"],
+  "secrets": [
+    "He has learned of a Dominion operation connected to Dwemer aetherial technology.",
+    "He knows a name in Sentinel (or another nearby city) who can continue the thread."
+  ],
+  "useInPlay": [
+    "Delivers the Act I hook into Act II (name, symbol, meeting place).",
+    "Creates moral pressure: save him, trade him, or lose him."
+  ],
+  "hooks": [
+    "He can slip the PCs a token (signet, coded phrase, scrap of paper) before he is taken.",
+    "If he escapes, he becomes a high-value ally—and a high-risk liability."
+  ],
+  "connections": [
+    { "slug": "justiciar-larethil", "relation": "hunted by", "note": "She leads the team sent to seize him." },
+    { "slug": "captain-rorik-varo", "relation": "held by", "note": "Kept off-record under strict orders." }
+  ],
+  "tags": ["Act I", "Hook", "Sentinel"]
+}
+

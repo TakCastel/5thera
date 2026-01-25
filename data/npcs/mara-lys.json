@@ -1,0 +1,27 @@
+{
+  "slug": "mara-lys",
+  "name": "Mara-Lys",
+  "race": "Breton",
+  "faction": "Local",
+  "roles": ["Innkeeper", "Rumor source"],
+  "firstAppearance": { "act": "I", "location": "Border stop (refuge)" },
+  "summary": "Innkeeper at the border stop where the PCs stagger in at dawn. She has heard too many stories to trust strangers, but she knows what desperation looks like—and what it costs to turn it away.",
+  "appearance": "Apron stained with wine and ash; a steady stare; hands that never stop working.",
+  "personality": ["Practical", "Suspicious of trouble", "Capable of kindness on her terms"],
+  "goals": ["Keep her place open", "Avoid attracting soldiers or Justiciars", "Protect locals from fallout"],
+  "secrets": ["She has seen Dominion 'travelers' ask questions in the past.", "She knows which patrols can be bribed and which cannot."],
+  "useInPlay": [
+    "A social gate: shelter, food, rumors, and consequences.",
+    "A moral mirror: how the PCs treat her determines how the world treats them."
+  ],
+  "hooks": [
+    "She can direct the party to a safer road or a discreet contact.",
+    "A 'polite stranger' asking questions in her common room can trigger tension."
+  ],
+  "connections": [
+    { "slug": "sister-anara", "relation": "ally", "note": "Calls her when someone bleeds on the floor." },
+    { "slug": "hadring", "relation": "neighbor", "note": "Trades favors and warnings." }
+  ],
+  "tags": ["Act I", "Refuge", "Social"]
+}
+

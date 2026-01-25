@@ -1,0 +1,30 @@
+{
+  "slug": "mercenary-captain-cassian-vel",
+  "name": "Captain Cassian Vel",
+  "race": "Imperial",
+  "faction": "Independent",
+  "roles": ["Mercenary captain", "Recurring antagonist (optional)"],
+  "firstAppearance": { "act": "II", "location": "Mountain choke point outside the Hollow Brass" },
+  "summary": "A practical mercenary captain hired to retrieve Dwemer evidence without leaving a trail that points back to the hand that paid him. Cassian is not cruel for sport. He is careful, patient, and willing to be polite right up until the moment politeness stops being efficient.",
+  "appearance": "Weathered armor kept clean, a scarf for dust, eyes that measure terrain before people, a signet ring with a private wax mark.",
+  "personality": ["Measured", "Professional", "Unsentimental"],
+  "goals": ["Retrieve the tablet and any aetherium", "Avoid a public scene", "Leave no witnesses who can identify his patron"],
+  "secrets": [
+    "He is being paid on a schedule and will retreat if time is lost.",
+    "He does not fully understand the artifact, but he understands the price."
+  ],
+  "useInPlay": [
+    "A negotiable antagonist: bribes, decoys, and partial truths can matter.",
+    "A recurring shadow if he survives."
+  ],
+  "hooks": [
+    "A sealed instruction letter on him contains keywords heard in the city.",
+    "A private wax mark ties him to other ‘quiet’ operations later."
+  ],
+  "connections": [
+    { "slug": "agent-vaelor", "relation": "patron’s agent (implied)", "note": "Cassian never says the name. The wax does." },
+    { "slug": "inquisitor-syllandil", "relation": "same machine (implied)", "note": "He speaks of ‘schedule’ and ‘patron’." }
+  ],
+  "tags": ["Act II", "Antagonist", "Ambush", "Mercenary"]
+}
+

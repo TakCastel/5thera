@@ -1,0 +1,30 @@
+{
+  "slug": "factor-salim-jarin",
+  "name": "Caravan Factor Salim Jarin",
+  "race": "Redguard",
+  "faction": "Independent",
+  "roles": ["Caravan factor", "Contact (Sentinel)"],
+  "firstAppearance": { "act": "II", "location": "Sentinel (docks / counting-houses / back rooms)" },
+  "summary": "A route-minded fixer who understands ports better than prayers. Salim trades in logistics: who shipped what, which guard can be bribed, and which questions will get you killed if asked in daylight.",
+  "appearance": "Sun-worn coat, ledgers with sand in the spine, rings that look decorative until they don’t.",
+  "personality": ["Practical", "Cautious", "Generous only when it’s smart"],
+  "goals": ["Keep routes open", "Stay ahead of patrols and politics", "Turn danger into profit without bleeding"],
+  "secrets": [
+    "He has seen Thalmor agents near the docks buying ‘harmless curiosities.’",
+    "He knows a warehouse where whispers happen instead of inventory."
+  ],
+  "useInPlay": [
+    "A contact for travel, cover, and rumor networks.",
+    "Can broker introductions—but expects payment in coin or favors."
+  ],
+  "hooks": [
+    "He offers a job that doubles as cover: guard a caravan through a pass, escort a courier, or reclaim stolen goods.",
+    "He can identify a seal or signet and explain its real meaning in the city."
+  ],
+  "connections": [
+    { "slug": "caravan-master-razzir", "relation": "business", "note": "Trades routes, warnings, and quiet favors." },
+    { "slug": "agent-vaelor", "relation": "watched by", "note": "Has felt ‘polite attention’ near the docks." }
+  ],
+  "tags": ["Act II", "Sentinel", "Investigation", "Contact"]
+}
+

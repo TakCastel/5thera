@@ -1,0 +1,29 @@
+{
+  "slug": "apprentice-sera-linne",
+  "name": "Sera Linne",
+  "race": "Imperial",
+  "faction": "Independent",
+  "roles": ["Scholar’s apprentice", "Runner", "Accidental witness"],
+  "firstAppearance": { "act": "II", "location": "Great City (scholar streets / bookshops)" },
+  "summary": "A shaken apprentice who has learned the difference between curiosity and danger. Sera saw a polite visit that felt like a threat, and now she flinches at every soft knock.",
+  "appearance": "Messy satchel, ink smudges on cheek, quick feet, eyes that dart to doorways.",
+  "personality": ["Eager", "Frightened", "Honest when cornered"],
+  "goals": ["Stay alive", "Protect her mentor", "Not be noticed again"],
+  "secrets": [
+    "She overheard the words “construction site” and “expedition” spoken like facts.",
+    "She knows which house hosted a ‘private meeting’ last week."
+  ],
+  "useInPlay": [
+    "A fast, emotional source of fragments and hooks.",
+    "Can draw the PCs into a short chase or a quiet stakeout."
+  ],
+  "hooks": [
+    "Asks the PCs to escort her across the city after she’s followed.",
+    "Can deliver a message to the contact without knowing what it means."
+  ],
+  "connections": [
+    { "slug": "agent-vaelor", "relation": "frightened by", "note": "Polite questions, sharp consequences." }
+  ],
+  "tags": ["Act II", "City", "Investigation", "Hook"]
+}
+

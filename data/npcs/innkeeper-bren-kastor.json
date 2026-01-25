@@ -1,0 +1,30 @@
+{
+  "slug": "innkeeper-bren-kastor",
+  "name": "Bren Kastor",
+  "race": "Imperial",
+  "faction": "Local",
+  "roles": ["Innkeeper", "Discretion seller"],
+  "firstAppearance": { "act": "II", "location": "Great City (tavern common room)" },
+  "summary": "An innkeeper who survives by knowing when not to know. Bren negotiates instead of pleading, and he values quiet solutions because quiet keeps doors open.",
+  "appearance": "Apron stained with stew, steady hands, eyes that measure trouble like weather.",
+  "personality": ["Practical", "Cautious", "Capable of kindness on his terms"],
+  "goals": ["Keep his inn open", "Avoid guard attention", "Protect regulars from becoming evidence"],
+  "secrets": [
+    "Someone has been paying for rumors about newcomers.",
+    "His back door has been used for meetings he never agreed to host."
+  ],
+  "useInPlay": [
+    "Provides shelter and leverage.",
+    "Can introduce the PCs to contacts if they prove they can work quietly."
+  ],
+  "hooks": [
+    "Offers a room and coin for a quiet investigation.",
+    "Can point to a bookshop or clerk who hears the right whispers."
+  ],
+  "connections": [
+    { "slug": "tavern-runner-pip", "relation": "employs", "note": "Pip runs messages and learns too much." },
+    { "slug": "bookseller-nahla-bint-sahir", "relation": "knows", "note": "Nahla’s customers drink here before they decide." }
+  ],
+  "tags": ["Act II", "City", "Social", "Refuge (temporary)"]
+}
+

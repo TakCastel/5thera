@@ -1,0 +1,29 @@
+{
+  "slug": "bandit-captain-ronvek",
+  "name": "Ronvek",
+  "race": "Nord",
+  "faction": "Independent",
+  "roles": ["Bandit captain", "Paid raider"],
+  "firstAppearance": { "act": "II", "location": "Hamlet fields (Night Harvest)" },
+  "summary": "A disciplined raider who doesn’t drink on the job and doesn’t kill unless forced. Ronvek was hired for a specific item, and he treats the hamlet like a route, not a target.",
+  "appearance": "Lean armor, scarf over mouth, eyes that never stop scanning lines of sight.",
+  "personality": ["Coldly practical", "Not cruel for pleasure", "Quick to retreat"],
+  "goals": ["Get paid", "Deliver the coffer intact", "Avoid becoming the fall guy"],
+  "secrets": [
+    "He was hired by a ‘buyer in grey’ who used a private wax seal.",
+    "He has heard the words ‘tablet’ and ‘vessel’ without knowing what they mean."
+  ],
+  "useInPlay": [
+    "A fight that can turn into interrogation or negotiation.",
+    "A vector for a concrete, physical clue."
+  ],
+  "hooks": [
+    "A note on him points to a ridge-marker rendezvous.",
+    "If he escapes, he can return later as a resentful loose end."
+  ],
+  "connections": [
+    { "slug": "fence-lysa-venn", "relation": "sold to", "note": "Has moved stolen goods through her network." }
+  ],
+  "tags": ["Act II", "Side Quest", "Combat", "Hook"]
+}
+

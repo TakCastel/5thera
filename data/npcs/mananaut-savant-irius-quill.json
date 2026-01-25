@@ -1,0 +1,31 @@
+{
+  "slug": "mananaut-savant-irius-quill",
+  "name": "Irius Quill",
+  "race": "Imperial",
+  "faction": "Independent",
+  "roles": ["Mananaut historian", "Lunar theorist", "Translator (odd archives)"],
+  "firstAppearance": { "act": "III", "location": "Bastion halls (Synod, Whispers, or allied vault)" },
+  "summary": "A sleepless scholar who treats myth like architecture. Irius does not speak like a prophet; he speaks like an artificer trying not to panic. He is the first person to say the quiet part aloud: if Numidium is moving again, bravery is not enough.",
+  "appearance": "Ink-stained cuffs, tired eyes, hands that keep turning pages even when the room has gone silent.",
+  "personality": ["Precise", "Restless", "Brutally practical"],
+  "goals": ["Find a stabilizing countermeasure to Numidium", "Secure Mananaut references before the Dominion does", "Keep the party alive long enough to reach Masser"],
+  "secrets": [
+    "He has seen sealed references to a Mananaut reliquary on Masser described as a Lattice Keystone.",
+    "He believes the Dominion is already tracking the same lunar lead."
+  ],
+  "useInPlay": [
+    "Explains Dragon Break consequences in plain, frightening language.",
+    "Turns cosmology into a mission: Masser is not scenery, it is an anchor point."
+  ],
+  "hooks": [
+    "He needs a missing folio from a restricted archive to confirm coordinates or attunement math.",
+    "He can demand the party choose a primary sponsor for logistical clarity."
+  ],
+  "connections": [
+    { "slug": "magister-calara-vorian", "relation": "tolerated by", "note": "The Synod wants his mind, not his independence." },
+    { "slug": "whisper-agent-silene-noct", "relation": "protected by", "note": "The Whispers prefer his knowledge alive and unpublic." },
+    { "slug": "agent-vaelor", "relation": "watched by", "note": "Has felt polite attention on his research trail." }
+  ],
+  "tags": ["Act III", "Lore", "Mananaut", "Masser"]
+}
+

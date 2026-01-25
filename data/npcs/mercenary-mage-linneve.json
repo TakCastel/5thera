@@ -1,0 +1,24 @@
+{
+  "slug": "mercenary-mage-linneve",
+  "name": "Linneve",
+  "race": "Breton",
+  "faction": "Independent",
+  "roles": ["Battlemage", "Illusionist"],
+  "firstAppearance": { "act": "II", "location": "Mountain choke point outside the Hollow Brass" },
+  "summary": "A minor battlemage hired for control rather than spectacle. Linneve uses smoke, light tricks, and nerve. She is there to split attention, isolate the carrier, and keep the fight short.",
+  "appearance": "Travel robe under light armor, a small charm pouch, calm hands that move like habit.",
+  "personality": ["Quiet", "Focused", "Pragmatic"],
+  "goals": ["Help retrieve the artifact", "Avoid prolonged combat", "Stay alive and paid"],
+  "secrets": ["She can recognize the ‘note’ of aetherium when it’s near."],
+  "useInPlay": [
+    "Adds Elder Scrolls flavor without turning the ambush into a wizard duel.",
+    "Creates tactical pressure via smoke and misdirection."
+  ],
+  "hooks": [
+    "If captured, she can reveal the mercenaries were hired on a schedule.",
+    "She can drop a small charm or note that points back to the city network."
+  ],
+  "connections": [{ "slug": "mercenary-captain-cassian-vel", "relation": "works for", "note": "Respects his caution." }],
+  "tags": ["Act II", "Antagonist", "Magic", "Ambush"]
+}
+

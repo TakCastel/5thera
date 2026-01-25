@@ -1,0 +1,30 @@
+{
+  "slug": "inquisitor-syllandil",
+  "name": "Inquisitor Syllandil",
+  "race": "Altmer",
+  "faction": "Thalmor",
+  "roles": ["Inspector", "Interrogator (polite)", "Procurement lead"],
+  "firstAppearance": { "act": "II", "location": "Great City (archives / scholars / private meetings)" },
+  "summary": "A Thalmor ‘inspector’ whose courtesy is a blade. Syllandil does not need soldiers to threaten; he only needs ink, authority, and one quiet room.",
+  "appearance": "Immaculate robes beneath light armor, careful hands, a voice that never raises.",
+  "personality": ["Cultured", "Ruthless", "Patient"],
+  "goals": ["Secure scholars and texts", "Keep locals quiet", "Advance the expedition schedule"],
+  "secrets": [
+    "He is coordinating procurement tied to a ‘construction site.’",
+    "He maintains deniable ties to local fences and clerks."
+  ],
+  "useInPlay": [
+    "A face of ‘polite pressure’ in the city.",
+    "Can replace open combat with fear, leverage, and consequence."
+  ],
+  "hooks": [
+    "A sealed letter bears his signature mark.",
+    "He may ‘invite’ the PCs to answer questions—after they are seen near the wrong door."
+  ],
+  "connections": [
+    { "slug": "agent-vaelor", "relation": "colleague", "note": "Vaelor watches; Syllandil applies pressure." },
+    { "slug": "justiciar-larethil", "relation": "same chain of command", "note": "Different theater, same orders." }
+  ],
+  "tags": ["Act II", "Thalmor", "Antagonist", "City"]
+}
+

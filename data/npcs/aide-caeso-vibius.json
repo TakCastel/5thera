@@ -1,0 +1,29 @@
+{
+  "slug": "aide-caeso-vibius",
+  "name": "Caeso Vibius",
+  "race": "Imperial",
+  "faction": "Empire",
+  "roles": ["Legate’s aide", "Gatekeeper", "Handler (assigned)"],
+  "firstAppearance": { "act": "III", "location": "Imperial City (audience antechamber)" },
+  "summary": "A trained gatekeeper whose job is to decide whether visitors become allies, assets, or liabilities. Caeso is not cruel—he is administrative. His courtesy is real, and so is his ability to turn “help” into surveillance.",
+  "appearance": "Crisp uniform, wax tablets and ink, a signet that opens doors, eyes that linger a second too long on inconsistencies.",
+  "personality": ["Controlled", "Polite", "Suspicious by training"],
+  "goals": ["Contain sensitive information", "Keep the court out of scandal", "Control the party’s access without provoking them"],
+  "secrets": [
+    "He has been instructed to assign a ‘helper’ regardless of the party’s terms—if negotiations fail, he becomes the helper.",
+    "He suspects a leak inside the court but does not yet know where."
+  ],
+  "useInPlay": [
+    "Tests the party’s discipline and consistency before granting an audience.",
+    "Becomes a recurring pressure point: reports, time limits, and ‘friendly’ oversight."
+  ],
+  "hooks": [
+    "He can quietly tip the party off about who is compromised—if they earn his respect.",
+    "He can also become an obstacle if the party humiliates the Empire in public."
+  ],
+  "connections": [
+    { "slug": "agent-vaelor", "relation": "wary of", "note": "Has seen the pattern of polite Thalmor pressure and dislikes it." }
+  ],
+  "tags": ["Act III", "Empire", "Court", "Handler"]
+}
+

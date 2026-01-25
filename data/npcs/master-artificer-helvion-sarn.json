@@ -1,0 +1,31 @@
+{
+  "slug": "master-artificer-helvion-sarn",
+  "name": "Master Artificer Helvion Sarn",
+  "race": "Imperial",
+  "faction": "Synod",
+  "roles": ["Artificer", "Shipwright (conversion)", "Core alignment lead"],
+  "firstAppearance": { "act": "III", "location": "Hidden drydock (Hope of Cyrodiil)" },
+  "summary": "A Synod artificer who treats Dwemer metal like a hostile language that can still be translated. Helvion does not believe in miracles. He believes in clamps, arrays, and consequences, and he is terrified of what happens when a machine starts arguing with the world.",
+  "appearance": "Oil-stained gloves, a measuring compass worn smooth, soot along the sleeves, eyes that never stop scanning seams.",
+  "personality": ["Exacting", "Tense", "Quietly brave"],
+  "goals": ["Make the ship launch without tearing itself apart", "Keep the aetherium core stable", "Prevent sabotage from touching the weave"],
+  "secrets": [
+    "He has seen the plans’ margins, the parts the Dwemer wrote like warnings instead of instructions.",
+    "He suspects the ship’s frame was once cataloged under a false name in a sealed archive."
+  ],
+  "useInPlay": [
+    "Explains the ship’s ‘feel’ and the cost of shortcuts without lecturing.",
+    "Becomes a pressure source: every fix buys stability and spends time."
+  ],
+  "hooks": [
+    "He can ask the party to retrieve a specific Dwemer tool that ‘only exists’ in a locked crate.",
+    "He may insist on removing a component that a patron wants left in, creating political tension."
+  ],
+  "connections": [
+    { "slug": "magister-calara-vorian", "relation": "subordinate to", "note": "Works under her protocols, resents her politics." },
+    { "slug": "mananaut-savant-irius-quill", "relation": "consults", "note": "Trusts his lore when engineering runs out of language." },
+    { "slug": "whisper-agent-silene-noct", "relation": "distrusts", "note": "Her secrecy keeps him alive and keeps him blind." }
+  ],
+  "tags": ["Act III", "Synod", "Engineering", "Hope of Cyrodiil"]
+}
+

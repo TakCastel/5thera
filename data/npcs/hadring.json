@@ -1,0 +1,26 @@
+{
+  "slug": "hadring",
+  "name": "Hadring",
+  "race": "Nord",
+  "faction": "Local",
+  "roles": ["Blacksmith", "Quartermaster (informal)"],
+  "firstAppearance": { "act": "I", "location": "Border stop (refuge)" },
+  "summary": "A local blacksmith who trades gear for coin, labor, or information. He has a personal grudge against Dominion 'justice' and reacts sharply to any mention of Justiciars.",
+  "appearance": "Soot-streaked arms, hammer calluses, a battered amulet tucked under his shirt.",
+  "personality": ["Blunt", "Protective of locals", "Angry at the right trigger"],
+  "goals": ["Keep the village supplied", "Make sure Thalmor trouble does not stick", "Settle an old score if the chance comes"],
+  "secrets": ["He once lost someone to a Thalmor 'inspection'.", "He hides a small stash of weapons for emergencies."],
+  "useInPlay": [
+    "Re-equips the party after Act I with believable, grounded gear.",
+    "Can point them toward roads, caravans, or discreet contacts."
+  ],
+  "hooks": [
+    "He can offer a job: escort a shipment, retrieve stolen metal, deal with bandits posing as Dominion agents.",
+    "He can recognize a Thalmor-made blade or sigil from past encounters."
+  ],
+  "connections": [
+    { "slug": "mara-lys", "relation": "neighbor", "note": "Trades warnings and favors." }
+  ],
+  "tags": ["Act I", "Refuge", "Equipment"]
+}
+

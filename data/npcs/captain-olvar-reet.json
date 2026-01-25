@@ -1,0 +1,30 @@
+{
+  "slug": "captain-olvar-reet",
+  "name": "Captain Olvar Reet",
+  "race": "Imperial",
+  "faction": "Imperial Legion",
+  "roles": ["Captain", "Field officer", "Staging commander"],
+  "firstAppearance": { "act": "III", "location": "War staging area (Anvil or a strategic port)" },
+  "summary": "A tired, competent officer who speaks in tasks because tasks are what keep people alive. Olvar does not sell heroism; he assigns it to those who can survive it.",
+  "appearance": "Weathered cuirass, cracked gauntlets, a map case stained with salt and soot, eyes that have already seen how the day can end.",
+  "personality": ["Direct", "Unsentimental", "Protective in a practical way"],
+  "goals": ["Hold the port", "Keep units from breaking", "Stop Dominion sabotage and retrieval teams from operating freely"],
+  "secrets": [
+    "He has been ordered to treat certain sealed warehouses as higher priority than pride would allow.",
+    "He suspects Thalmor acquisition teams are moving under the battle’s noise."
+  ],
+  "useInPlay": [
+    "Gives the party two mission paths, both tied to the same battle.",
+    "Becomes a recurring wartime contact if he survives."
+  ],
+  "hooks": [
+    "He can put the party on a retrieval-adjacent lead if they earn his trust.",
+    "He can later provide a Legion writ that opens gates and closes questions."
+  ],
+  "connections": [
+    { "slug": "legate-serena-aquilios", "relation": "answers to", "note": "Receives orders through her channels." },
+    { "slug": "sergeant-dalia-cassia", "relation": "relies on", "note": "Trusts her to keep people standing when fear spreads." }
+  ],
+  "tags": ["Act III", "War", "Imperial Legion", "Ally"]
+}
+

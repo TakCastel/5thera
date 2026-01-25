@@ -1,0 +1,30 @@
+{
+  "slug": "operative-elyndor",
+  "name": "Operative Elyndor",
+  "race": "Altmer",
+  "faction": "Thalmor",
+  "roles": ["Infiltrator", "Dossier retrieval"],
+  "firstAppearance": { "act": "I", "location": "Imperial border fortress (administrative wing / evidence vault)" },
+  "summary": "A quiet agent responsible for the least glamorous part of the operation: locate the sealed dossier, verify seals, and erase traces. Where others fight, Elyndor opens locks and closes mouths.",
+  "appearance": "Light armor under a dark cloak, immaculate gloves, low voice, noiseless movement.",
+  "personality": ["Methodical", "Soft-spokenly mocking", "Implacable"],
+  "goals": ["Recover the sealed dossier intact", "Eliminate useful witnesses", "Remain unseen (even by allies)"],
+  "secrets": [
+    "He carries a list of names tied to an 'excavation' and a 'construction site'.",
+    "He has orders to frame the raid as chaos if questioned."
+  ],
+  "useInPlay": [
+    "A 'stealth' adversary that forces choices: pursue or flee.",
+    "May drop clues (seal, note, broken seal) if the PCs pressure him."
+  ],
+  "hooks": [
+    "A note from his purse can point to a major city and a Thalmor rendezvous.",
+    "If he survives, he becomes a recurring hunter—quieter than spectacular."
+  ],
+  "connections": [
+    { "slug": "justiciar-larethil", "relation": "reports to", "note": "She tolerates autonomy as long as he delivers." },
+    { "slug": "ammar-al-rihad", "relation": "witness to erase", "note": "If Elyndor sees him, he plans the next step." }
+  ],
+  "tags": ["Act I", "Thalmor", "Antagonist", "Stealth"]
+}
+

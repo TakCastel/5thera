@@ -1,0 +1,30 @@
+{
+  "slug": "scribe-pellan-wyr",
+  "name": "Scribe Pellan Wyr",
+  "race": "Breton",
+  "faction": "Local",
+  "roles": ["Scribe", "Archivist’s assistant", "Complainer with receipts"],
+  "firstAppearance": { "act": "II", "location": "Great City (archives / clerk stalls)" },
+  "summary": "A frustrated scribe who has watched ‘reserved’ shelves multiply overnight. Pellan is not brave, but he is meticulous—and meticulous people leave trails even when they don’t mean to.",
+  "appearance": "Ink-stained cuffs, a satchel of rolled papers, a tired stare, fingers that tap when nervous.",
+  "personality": ["Nervous", "Talkative when offered sympathy", "Proud of his work"],
+  "goals": ["Keep his position", "Avoid attracting attention", "Understand what is happening to the archives"],
+  "secrets": [
+    "He saw a sealed letter that shouldn’t exist.",
+    "He knows which shelves were ‘reserved’ and when."
+  ],
+  "useInPlay": [
+    "A rumor source with specifics (dates, names, stamps).",
+    "A pressure point: helping him can buy information and a small ally."
+  ],
+  "hooks": [
+    "He can slip the PCs a copied note if they promise protection.",
+    "He can misfile a record to give them time—once."
+  ],
+  "connections": [
+    { "slug": "archivist-celinne-fairmont", "relation": "works for", "note": "Admires her and fears for her." },
+    { "slug": "agent-vaelor", "relation": "seen", "note": "Recognizes the gloves before the face." }
+  ],
+  "tags": ["Act II", "City", "Investigation", "Archives"]
+}
+

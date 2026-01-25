@@ -1,0 +1,30 @@
+{
+  "slug": "warden-brolin",
+  "name": "Warden Brolin",
+  "race": "Nord",
+  "faction": "Imperial Legion",
+  "roles": ["Jailer", "Keeper of keys"],
+  "firstAppearance": { "act": "I", "location": "Cell block / service corridors" },
+  "summary": "The fort’s jailer—more used to bullying petty thieves than surviving a Thalmor operation. He knows every lock, hatch, and structural vice. In the chaos, he tries to escape with the keys and sell his value to the highest bidder.",
+  "appearance": "Broad shoulders, unkempt beard, a keyring that jingles like a threat, the smell of cold alcohol.",
+  "personality": ["Rough", "Cowardly under pressure", "Spiteful"],
+  "goals": ["Stay alive", "Keep the keys as leverage", "Find a scapegoat"],
+  "secrets": [
+    "He has sold “detours” and favors for coin before.",
+    "He knows the discreet access to the maintenance ducts."
+  ],
+  "useInPlay": [
+    "A source of keys—willingly or not.",
+    "A secondary antagonist if he recognizes the PCs and tries to buy his way back."
+  ],
+  "hooks": [
+    "If he escapes, he can sell the PCs’ description for protection.",
+    "A marked keyring can tie him to later incidents (evidence, leverage)."
+  ],
+  "connections": [
+    { "slug": "srifa", "relation": "has 'looked away' before", "note": "She knows exactly what his price is." },
+    { "slug": "captain-rorik-varo", "relation": "subordinate", "note": "Fears him more than he respects him." }
+  ],
+  "tags": ["Act I", "Fortress", "Imperial", "Complication"]
+}
+

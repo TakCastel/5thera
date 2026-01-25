@@ -1,0 +1,27 @@
+{
+  "slug": "captain-rorik-varo",
+  "name": "Captain Rorik Varo",
+  "race": "Imperial",
+  "faction": "Imperial Legion",
+  "roles": ["Garrison commander"],
+  "firstAppearance": { "act": "I", "location": "Imperial border fortress" },
+  "summary": "Commander of a crumbling border garrison. He is outmatched by the Thalmor raid, but he tries to restore order, secure evidence, and survive the night with his reputation intact.",
+  "appearance": "Weathered uniform, sleepless eyes, a dented cuirass that has seen better wars.",
+  "personality": ["Pragmatic", "Authoritarian under stress", "Not stupid, just overwhelmed"],
+  "goals": ["Contain the chaos", "Protect what little authority remains", "Find a scapegoat if needed"],
+  "secrets": ["He has quietly ignored orders that would have strengthened the fortress—because there was no money.", "He suspects this prison holds someone 'off the books'."],
+  "useInPlay": [
+    "A face of 'official consequences'—bounties, warrants, interrogations.",
+    "A reluctant source of information about the target and the sealed evidence locker."
+  ],
+  "hooks": [
+    "If he survives, he can summon the PCs later to 'explain themselves'—or offer a deal to investigate the Thalmor.",
+    "A recovered letter in his office hints at political pressure and missing paperwork."
+  ],
+  "connections": [
+    { "slug": "justiciar-larethil", "relation": "enemy", "note": "He has no tools to fight her kind of war." },
+    { "slug": "ammar-al-rihad", "relation": "custodian", "note": "He was ordered to keep Ammar isolated and quiet." }
+  ],
+  "tags": ["Act I", "Fortress", "Imperial"]
+}
+

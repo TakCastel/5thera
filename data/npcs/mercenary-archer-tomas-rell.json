@@ -1,0 +1,21 @@
+{
+  "slug": "mercenary-archer-tomas-rell",
+  "name": "Tomas Rell",
+  "race": "Nord",
+  "faction": "Independent",
+  "roles": ["Archer", "Overwatch"],
+  "firstAppearance": { "act": "II", "location": "High ground above the ambush site" },
+  "summary": "An archer who fights like a job, not like a story. Tomas stays high, stays patient, and pressures whoever looks like they’re carrying the prize.",
+  "appearance": "Worn bow, oiled string, muted cloak, a steady gaze that doesn’t waste arrows.",
+  "personality": ["Patient", "Coldly professional", "Not interested in speeches"],
+  "goals": ["Control the choke point", "Prevent escape", "Get paid and leave"],
+  "secrets": ["He has orders to avoid killing unless the carrier runs."],
+  "useInPlay": [
+    "Makes the terrain matter immediately.",
+    "Forces the party to decide between cover and speed."
+  ],
+  "hooks": ["If he survives, he can be recognized later by a distinctive fletching pattern."],
+  "connections": [{ "slug": "mercenary-captain-cassian-vel", "relation": "under", "note": "Works clean, gets paid." }],
+  "tags": ["Act II", "Antagonist", "Ambush", "Ranged"]
+}
+

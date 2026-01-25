@@ -1,0 +1,29 @@
+{
+  "slug": "redoran-envoy-vedran-relas",
+  "name": "Vedran Relas",
+  "race": "Dunmer",
+  "faction": "House Redoran",
+  "roles": ["Great House envoy", "Political trader", "Dwemer-savvy patron"],
+  "firstAppearance": { "act": "III", "location": "Imperial City (foreign delegations / correspondence)" },
+  "summary": "A Great House envoy who treats Dwemer knowledge as both heritage and weapon. Vedran offers specialists, artifacts, and eastern cover—but the price is entanglement in House politics, where favors never stay simple.",
+  "appearance": "Dark silk under travel leathers, a signet ring worn openly, calm posture that reads as challenge in any room.",
+  "personality": ["Proud", "Controlled", "Politically sharp"],
+  "goals": ["Increase House prestige", "Control Dwemer narrative", "Keep the Empire from monopolizing eastern leverage"],
+  "secrets": [
+    "He has contacts who can move ‘salvage’ quietly through border routes.",
+    "He is willing to trade information to a rival House if it buys advantage."
+  ],
+  "useInPlay": [
+    "A non-Imperial patron option that broadens the campaign’s political palette.",
+    "Introduces House obligations, rivalries, and alternative logistics."
+  ],
+  "hooks": [
+    "He requests a copy of a specific journal section in exchange for a Dwemer specialist.",
+    "He can direct the party toward an eastern ruin rumored to contain refined aetherium."
+  ],
+  "connections": [
+    { "slug": "guide-yara-stonepath", "relation": "heard of", "note": "Knows guides are the first layer of any expedition." }
+  ],
+  "tags": ["Act III", "Morrowind", "Great House", "Politics"]
+}
+

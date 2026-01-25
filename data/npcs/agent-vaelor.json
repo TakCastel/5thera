@@ -1,0 +1,31 @@
+{
+  "slug": "agent-vaelor",
+  "name": "Agent Vaelor",
+  "race": "Altmer",
+  "faction": "Thalmor",
+  "roles": ["City agent", "Observer", "Retriever (quiet)"],
+  "firstAppearance": { "act": "II", "location": "Great City (Wayrest or Sentinel)" },
+  "summary": "A Thalmor agent who does not threaten—he collects. Vaelor’s violence is administrative until it isn’t: questions, pressure, sealed letters, then retrieval. He is a reminder that the Thalmor doesn’t need a battlefield to be dangerous.",
+  "appearance": "Well-kept cloak, immaculate gloves, a gaze that feels like a file being opened.",
+  "personality": ["Courteous", "Patient", "Unsettlingly confident"],
+  "goals": ["Locate the sealed dossier", "Map the party’s contacts", "Advance the expedition timeline without noise"],
+  "secrets": [
+    "He has a list of names tied to a ‘construction site’ and an ‘excavation.’",
+    "He can pull local strings without ever revealing whose strings they are."
+  ],
+  "useInPlay": [
+    "Appears as a polite shadow: interviews, ‘inspections,’ watchers at chokepoints.",
+    "Escalates the stakes when the PCs start pulling the thread."
+  ],
+  "hooks": [
+    "A ‘reserved’ archive shelf or sealed warehouse order carries his signature.",
+    "If pressed, he retreats instead of fighting—then returns with consequences."
+  ],
+  "connections": [
+    { "slug": "justiciar-larethil", "relation": "same network", "note": "Different tool, same hand." },
+    { "slug": "archivist-celinne-fairmont", "relation": "pressures", "note": "Polite visits with sharper undertones." },
+    { "slug": "factor-salim-jarin", "relation": "watches", "note": "Ports attract information; he attracts ports." }
+  ],
+  "tags": ["Act II", "Thalmor", "Antagonist", "City"]
+}
+

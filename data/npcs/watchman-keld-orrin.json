@@ -1,0 +1,30 @@
+{
+  "slug": "watchman-keld-orrin",
+  "name": "Watchman Keld Orrin",
+  "race": "Redguard",
+  "faction": "Local",
+  "roles": ["Border watch", "Trouble spotter"],
+  "firstAppearance": { "act": "I", "location": "Border stop (refuge) — main street / notice board" },
+  "summary": "A local watchman who doesn’t pretend to be a hero. His job is to keep trouble from sticking to the settlement. He watches newcomers the way you watch storm clouds: not with hate, but with preparation.",
+  "appearance": "Faded scarf, simple spear, sand-worn boots, eyes that look past you to what follows.",
+  "personality": ["Suspicious", "Practical", "Hard to intimidate"],
+  "goals": ["Keep violence away from the stop", "Spot liars quickly", "Protect locals from fallout"],
+  "secrets": [
+    "He has accepted bribes—but only to redirect danger away from families.",
+    "He has a contact on the road who reports unusual patrols."
+  ],
+  "useInPlay": [
+    "A social pressure point: persuasion, bribery, or careful honesty.",
+    "A potential ally if the PCs prove they’re not bringing Thalmor trouble on purpose."
+  ],
+  "hooks": [
+    "He can ‘forget’ what he saw if the PCs solve a small local problem quickly.",
+    "He can warn them that a fresh notice is not ‘Imperial’ at all."
+  ],
+  "connections": [
+    { "slug": "mara-lys", "relation": "works with", "note": "They share warnings and keep outsiders contained." },
+    { "slug": "hadring", "relation": "neighbor", "note": "Keld trusts his instincts, not his temper." }
+  ],
+  "tags": ["Act I", "Refuge", "Local", "Guard"]
+}
+

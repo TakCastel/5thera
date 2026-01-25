@@ -1,0 +1,26 @@
+{
+  "slug": "sister-anara",
+  "name": "Sister Anara",
+  "race": "Imperial",
+  "faction": "Temple of Mara",
+  "roles": ["Healer", "Priestess"],
+  "firstAppearance": { "act": "I", "location": "Border stop (refuge)" },
+  "summary": "A healer in the service of Mara. She does not pry to control; she pries to understand. In the first safe room of the campaign, she is often the first person to treat the PCs like people again.",
+  "appearance": "Simple robes, clean hands, tired eyes, calm voice that cuts through panic.",
+  "personality": ["Compassionate", "Observant", "Firm when needed"],
+  "goals": ["Keep people alive", "Prevent violence in her care", "Learn what threat is moving through the borderlands"],
+  "secrets": ["She has treated victims of Dominion 'justice' before.", "She keeps a small cache of supplies for emergencies."],
+  "useInPlay": [
+    "Stabilizes the party after the escape and invites character moments.",
+    "Can ask questions that force the PCs to define who they are now."
+  ],
+  "hooks": [
+    "She can request a favor: escort medicine, protect a family, deliver a message.",
+    "She may recognize a Thalmor sigil or a symptom of specific magic."
+  ],
+  "connections": [
+    { "slug": "mara-lys", "relation": "caller", "note": "Mara-Lys sends for her when trouble arrives." }
+  ],
+  "tags": ["Act I", "Refuge", "Healer"]
+}
+

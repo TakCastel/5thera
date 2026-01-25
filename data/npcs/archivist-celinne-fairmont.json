@@ -1,0 +1,29 @@
+{
+  "slug": "archivist-celinne-fairmont",
+  "name": "Archivist Celinne Fairmont",
+  "race": "Breton",
+  "faction": "Independent",
+  "roles": ["Archivist", "Contact (Wayrest)"],
+  "firstAppearance": { "act": "II", "location": "Wayrest (archives / bookshops)" },
+  "summary": "A careful archivist who knows which records matter and which records kill. Celinne trades in access: restricted collections, names that open doors, and the quiet understanding of how power hides in ink.",
+  "appearance": "Neat travel cloak, a satchel of papers kept dry at all costs, calm eyes that don’t linger.",
+  "personality": ["Measured", "Polite", "Hard to impress"],
+  "goals": ["Keep her access to archives", "Stay alive in a city of courts", "Make sure dangerous information reaches the right hands"],
+  "secrets": [
+    "She has been pressured by ‘foreign inspectors’ regarding Dwemer references.",
+    "She keeps copies of certain pages that officially don’t exist."
+  ],
+  "useInPlay": [
+    "A gate into the conspiracy via ink: letters, restrictions, missing folios.",
+    "A noncombat ally who demands discretion."
+  ],
+  "hooks": [
+    "She can ask the party to retrieve a borrowed tome that never should have left the archive.",
+    "She can point them toward a meeting they can overhear—if they can stay invisible."
+  ],
+  "connections": [
+    { "slug": "agent-vaelor", "relation": "pressured by", "note": "Polite visits, sharper implications." }
+  ],
+  "tags": ["Act II", "Wayrest", "Investigation", "Contact"]
+}
+

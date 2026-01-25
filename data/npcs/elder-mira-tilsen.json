@@ -1,0 +1,29 @@
+{
+  "slug": "elder-mira-tilsen",
+  "name": "Elder Mira Tilsen",
+  "race": "Breton",
+  "faction": "Local",
+  "roles": ["Hamlet elder", "Spokesperson"],
+  "firstAppearance": { "act": "II", "location": "Hamlet outside the great city (Night Harvest)" },
+  "summary": "An elder who keeps a small place alive by refusing panic. Mira is practical, exhausted, and proud. She hates begging the city for help, and hates even more that she has to.",
+  "appearance": "Weathered cloak, cracked hands, eyes that don’t waste tears in daylight.",
+  "personality": ["Practical", "Protective", "Suspicious of outsiders until proven useful"],
+  "goals": ["Stop the raids", "Keep people alive", "Avoid drawing attention that brings worse trouble"],
+  "secrets": [
+    "The raiders weren’t hungry. They were choosing tools and metal.",
+    "She knows someone in the city paid once to ask about ‘Dwemer junk.’"
+  ],
+  "useInPlay": [
+    "Gives the quest with grounded stakes.",
+    "Can become a rural ally and rumor source later."
+  ],
+  "hooks": [
+    "She can offer a map scrap with an old route name if the PCs prove themselves.",
+    "She can point to a ridge-marker meeting place used by buyers."
+  ],
+  "connections": [
+    { "slug": "archivist-celinne-fairmont", "relation": "distant rumor", "note": "Has heard of ‘city ink’ making people vanish." }
+  ],
+  "tags": ["Act II", "Side Quest", "Rural", "Social"]
+}
+

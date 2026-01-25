@@ -1,0 +1,29 @@
+{
+  "slug": "healer-maren-dusk",
+  "name": "Healer Maren Dusk",
+  "race": "Imperial",
+  "faction": "Temple of Mara",
+  "roles": ["Healer", "Temple attendant", "Quiet confidant"],
+  "firstAppearance": { "act": "II", "location": "Great City (temple clinic / back rooms)" },
+  "summary": "A city healer who has learned that bandages are currency and silence is protection. Maren treats first, asks later—and can tell when a wound came from steel, panic, or controlled magic.",
+  "appearance": "Simple robes, clean hands, tired eyes, a calm voice that doesn’t rush.",
+  "personality": ["Steady", "Compassionate but practical", "Observant"],
+  "goals": ["Keep people alive", "Keep the temple out of politics", "Prevent violence from spilling into her care"],
+  "secrets": [
+    "She has treated victims of ‘foreign inspections.’",
+    "She recognizes certain Thalmor magic signatures by their aftermath."
+  ],
+  "useInPlay": [
+    "Stabilizes the party and offers social cover.",
+    "Can point out that the enemy’s work is ‘clean’—and therefore deliberate."
+  ],
+  "hooks": [
+    "Asks the PCs to escort medicine to a poorer district.",
+    "Warns them a ‘polite visitor’ has been asking about bruises that don’t match bandit work."
+  ],
+  "connections": [
+    { "slug": "sister-anara", "relation": "same faith", "note": "They would recognize each other by the work." }
+  ],
+  "tags": ["Act II", "City", "Temple of Mara", "Social"]
+}
+

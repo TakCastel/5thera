@@ -1,0 +1,29 @@
+{
+  "slug": "farmer-hadrin-sel",
+  "name": "Hadrin Sel",
+  "race": "Redguard",
+  "faction": "Local",
+  "roles": ["Farmer", "Accidental collector"],
+  "firstAppearance": { "act": "II", "location": "Hamlet outside the great city (Night Harvest)" },
+  "summary": "A farmer who kept a small coffer of Dwemer fragments because it felt too old to throw away. He didn’t know it was valuable until someone started killing for it.",
+  "appearance": "Dust-caked boots, rough palms, a tired face that tightens whenever metal clinks.",
+  "personality": ["Honest", "Anxious", "Stubborn when cornered"],
+  "goals": ["Keep his family alive", "Get the raiders to stop", "Stop feeling responsible for the deaths"],
+  "secrets": [
+    "He found the fragments years ago in a dry wash near an old route.",
+    "He can point to the wash if the party earns his trust."
+  ],
+  "useInPlay": [
+    "Puts the Dwemer hook in human hands.",
+    "Can provide a location clue without feeling like a quest marker."
+  ],
+  "hooks": [
+    "He offers the coffer if the party promises it won’t bring more trouble to the hamlet.",
+    "He knows the ridge-marker meeting spot by rumor."
+  ],
+  "connections": [
+    { "slug": "elder-mira-tilsen", "relation": "protected by", "note": "She keeps him standing when guilt tries to fold him." }
+  ],
+  "tags": ["Act II", "Side Quest", "Dwemer", "Rural"]
+}
+

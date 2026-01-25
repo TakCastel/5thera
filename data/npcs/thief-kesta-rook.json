@@ -1,0 +1,30 @@
+{
+  "slug": "thief-kesta-rook",
+  "name": "Kesta Rook",
+  "race": "Breton",
+  "faction": "Independent",
+  "roles": ["Thief", "Informant (reluctant)"],
+  "firstAppearance": { "act": "II", "location": "Great City tavern (quiet thefts)" },
+  "summary": "A small-time thief who steals because someone scarier told her to pay. Kesta isn’t greedy, she’s cornered. She knows just enough to be useful, and just enough to get herself killed if she talks loudly.",
+  "appearance": "Quick hands, cracked nails, a hood that never quite hides the fear in her eyes.",
+  "personality": ["Clever", "Afraid", "Defensive"],
+  "goals": ["Stay alive", "Pay off whoever is squeezing her", "Disappear before the city decides she’s evidence"],
+  "secrets": [
+    "She was told to watch for sealed papers and people asking about Dwemer artifacts.",
+    "She has heard the phrase ‘Aethernautic Vessel.’"
+  ],
+  "useInPlay": [
+    "Turns a petty crime into a conspiracy hook.",
+    "Provides a lead without requiring the party to fight the Thalmor directly."
+  ],
+  "hooks": [
+    "A rubbed copy of a catalog page is hidden where she sleeps.",
+    "If spared, she can feed the party one more rumor later."
+  ],
+  "connections": [
+    { "slug": "innkeeper-bren-kastor", "relation": "problem for", "note": "Bren wants this handled without guards." },
+    { "slug": "inquisitor-syllandil", "relation": "terrified of", "note": "Calls him ‘the clean-gloved man’." }
+  ],
+  "tags": ["Act II", "City", "Side Quest", "Hook"]
+}
+

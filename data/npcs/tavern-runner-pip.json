@@ -1,0 +1,30 @@
+{
+  "slug": "tavern-runner-pip",
+  "name": "Pip",
+  "race": "Imperial",
+  "faction": "Local",
+  "roles": ["Tavern runner", "Message carrier"],
+  "firstAppearance": { "act": "II", "location": "Great City (inns / back alleys)" },
+  "summary": "A quick-footed runner who delivers notes, rumors, and sometimes lies. Pip knows which doors open for coin and which doors open for trouble.",
+  "appearance": "Too-big coat, scuffed boots, quick grin, eyes always checking exits.",
+  "personality": ["Fast-talking", "Wary", "Ambitious"],
+  "goals": ["Make coin", "Stay out of jail", "Become ‘useful’ to the right people"],
+  "secrets": [
+    "Pip has been paid to watch newcomers before.",
+    "Pip knows which back room is rented for ‘private meetings.’"
+  ],
+  "useInPlay": [
+    "A safe-ish way to pass messages through the city.",
+    "A complication if bribed by rivals."
+  ],
+  "hooks": [
+    "Pip offers a shortcut to the contact—for a fee.",
+    "Pip can warn the PCs if guards start asking about them."
+  ],
+  "connections": [
+    { "slug": "gate-clerk-oren-hale", "relation": "heard of", "note": "Knows the clerk’s ‘fees’ by rumor." },
+    { "slug": "bookseller-nahla-bint-sahir", "relation": "runs errands for", "note": "Delivers notes without reading them." }
+  ],
+  "tags": ["Act II", "City", "Social", "Messenger"]
+}
+

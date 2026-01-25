@@ -1,0 +1,26 @@
+{
+  "slug": "srifa",
+  "name": "S’rifa",
+  "race": "Khajiit",
+  "faction": "Independent",
+  "roles": ["Prisoner", "Survivor", "Guide (optional)"],
+  "firstAppearance": { "act": "I", "location": "Cells / service tunnels" },
+  "summary": "A Khajiit detainee with sharp eyes and sharper instincts. She knows hidden passages, forgotten hooks, and how to look harmless—until she isn’t.",
+  "appearance": "Dusty fur, quick hands, a half-smile that never reaches her eyes.",
+  "personality": ["Clever", "Opportunistic", "Surprisingly brave when cornered"],
+  "goals": ["Get out alive", "Leave with something valuable", "Avoid being used and discarded"],
+  "secrets": ["She has moved contraband through the fortress before.", "She knows which guard takes bribes and which one breaks fingers."],
+  "useInPlay": [
+    "A living 'map' to create choices: tunnels, keys, timing.",
+    "A complication: she may demand payment, leverage, or a favor later."
+  ],
+  "hooks": [
+    "If treated well, she can become a recurring contact among caravans.",
+    "If betrayed, she sells the party’s description for coin."
+  ],
+  "connections": [
+    { "slug": "mara-lys", "relation": "acquaintance", "note": "Knows the border stop by reputation." }
+  ],
+  "tags": ["Act I", "Escape", "Khajiit"]
+}
+

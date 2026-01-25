@@ -1,0 +1,27 @@
+{
+  "slug": "justiciar-larethil",
+  "name": "Justiciar Larethil",
+  "race": "Altmer",
+  "faction": "Thalmor",
+  "roles": ["Strike team leader", "Justiciar"],
+  "firstAppearance": { "act": "I", "location": "Imperial border fortress (raid)" },
+  "summary": "Leader of the Thalmor strike team. She is not here to 'fight the prison'—she is here to complete an operation: seize the target, retrieve the dossier, and erase witnesses.",
+  "appearance": "Immaculate Dominion robes under light armor; calm gaze; movements like a metronome.",
+  "personality": ["Cold", "Efficient", "Politely ruthless"],
+  "goals": ["Recover the target alive if possible", "Secure the sealed dossier/artifact", "Leave no useful witnesses"],
+  "secrets": ["The raid is part of a larger operation tied to Dwemer and aetherial research.", "She has orders to make the attack look like 'bandit chaos' if questioned."],
+  "useInPlay": [
+    "Establishes the Thalmor as competent antagonists from scene one.",
+    "A recurring hunter if the PCs are identified during the escape."
+  ],
+  "hooks": [
+    "A Thalmor signet from her unit can be recognized later in a city.",
+    "A captured note references a 'construction site' and an 'excavation'."
+  ],
+  "connections": [
+    { "slug": "ammar-al-rihad", "relation": "target", "note": "Her primary objective." },
+    { "slug": "captain-rorik-varo", "relation": "obstacle", "note": "A minor delay, nothing more." }
+  ],
+  "tags": ["Act I", "Thalmor", "Antagonist"]
+}
+

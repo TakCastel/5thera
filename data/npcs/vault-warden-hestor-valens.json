@@ -1,0 +1,30 @@
+{
+  "slug": "vault-warden-hestor-valens",
+  "name": "Hestor Valens",
+  "race": "Imperial",
+  "faction": "Empire",
+  "roles": ["Vault warden", "Depot custodian", "Procedure loyalist"],
+  "firstAppearance": { "act": "III", "location": "Vilverin depot annex (Ayleid ruin)" },
+  "summary": "A warden who believes procedure is the last thin wall between an empire and chaos. Hestor is not a villain; he is a man trained to treat exceptions as threats, even when the world is ending.",
+  "appearance": "Stamped keys on a chain, clean gloves that never touch stone directly, a face that has learned to say ‘no’ politely for a living.",
+  "personality": ["Rigid", "Calm under pressure", "Easily offended by improvisation"],
+  "goals": ["Protect the sealed depot", "Avoid scandal and blame", "Follow lawful orders even when they are contradictory"],
+  "secrets": [
+    "He knows the depot exists because it was created to hide inconvenient artifacts, not to store them safely.",
+    "He has received two orders with conflicting seals and is choosing the one that keeps him alive."
+  ],
+  "useInPlay": [
+    "A social and procedural obstacle that can be moved by leverage, credibility, or careful theft.",
+    "A witness who will remember names if the party makes a mess."
+  ],
+  "hooks": [
+    "He can quietly reveal who issued the conflicting seal orders, pointing at an internal leak.",
+    "He can later become a liability if the party humiliates him in front of subordinates."
+  ],
+  "connections": [
+    { "slug": "aide-caeso-vibius", "relation": "reports to", "note": "Caeso’s network of quiet containment." },
+    { "slug": "agent-vaelor", "relation": "targeted by", "note": "Polite questions that feel like pressure." }
+  ],
+  "tags": ["Act III", "Empire", "Ayleid", "Vilverin"]
+}
+

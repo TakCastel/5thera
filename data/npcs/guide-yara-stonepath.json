@@ -1,0 +1,30 @@
+{
+  "slug": "guide-yara-stonepath",
+  "name": "Yara Stonepath",
+  "race": "Redguard",
+  "faction": "Independent",
+  "roles": ["Mountain guide", "Fixer (routes)"],
+  "firstAppearance": { "act": "II", "location": "Mountain approach to the Hollow Brass" },
+  "summary": "A mountain guide who sells routes, not courage. Yara knows where sound carries too far, where rockfalls happen, and where patrols like to camp. She is helpful without being sentimental.",
+  "appearance": "Sand-worn cloak, wrapped hands, a coil of rope that looks like it has been used too often, calm eyes that measure weather and people the same way.",
+  "personality": ["Practical", "Blunt", "Risk-aware"],
+  "goals": ["Get paid", "Get back alive", "Avoid becoming evidence for anyone"],
+  "secrets": [
+    "She has seen fine-gloved ‘inspectors’ hiring guides for the same ridge.",
+    "She knows a second approach route that avoids obvious passes."
+  ],
+  "useInPlay": [
+    "Provides grounding on the approach and a voice that warns without lecturing.",
+    "Can introduce tension by noticing signs of recent passage."
+  ],
+  "hooks": [
+    "She can point to a hidden camp site used by other expeditions.",
+    "If treated well, she becomes a recurring route contact."
+  ],
+  "connections": [
+    { "slug": "factor-salim-jarin", "relation": "business", "note": "He knows who can move people quietly." },
+    { "slug": "agent-vaelor", "relation": "avoids", "note": "She knows when a question is a trap." }
+  ],
+  "tags": ["Act II", "Travel", "Dungeon", "Guide"]
+}
+
