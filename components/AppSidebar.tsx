@@ -54,63 +54,103 @@ export function AppSidebar({ open, onClose }: { open: boolean; onClose: () => vo
           </div>
 
           <nav className="space-y-6">
-            {navigation.map((section) => (
-              <div key={section.path} className="space-y-3">
-                <Link
-                  href={section.path}
-                  className={[
-                    'flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] transition-all duration-300',
-                    isActive(section.path)
-                      ? 'text-ui-gold'
-                      : 'text-ui-muted hover:text-ui-gold'
-                  ].join(' ')}
-                  onClick={onClose}
-                >
-                  <span className="truncate">{section.title}</span>
-                </Link>
+            {navigation.map((section) => {
+              // Les scénarios doivent rester faciles d’accès depuis n’importe quelle page.
+              // On garde donc cette branche toujours dépliée.
+              const alwaysExpanded = section.path === '/campagne/scenarios'
 
-                {section.children && isExpanded(section.path) ? (
-                  <div className="ml-2 pl-4 border-l border-ui-gold/10 space-y-2">
-                    {section.children.map((child) => (
-                      <div key={child.path} className="space-y-2">
-                        <Link
-                          href={child.path}
-                          className={[
-                            'flex items-center text-[11px] transition-colors',
-                            isActive(child.path)
-                              ? 'text-ui-gold font-bold'
-                              : 'text-ui-muted/70 hover:text-ui-gold/80'
-                          ].join(' ')}
-                          onClick={onClose}
-                        >
-                          <span className="truncate">{child.title}</span>
-                        </Link>
+              const sectionActive = isActive(section.path)
 
-                        {child.children && isExpanded(child.path) ? (
-                          <div className="ml-2 pl-3 border-l border-ui-gold/5 space-y-1.5">
-                            {child.children.map((grandchild) => (
-                              <Link
-                                key={grandchild.path}
-                                href={grandchild.path}
+              return (
+                <div key={section.path} className="space-y-3">
+                  <Link
+                    href={section.path}
+                    className={[
+                      'group relative flex items-center gap-3 rounded-md px-2 py-1 text-xs font-bold uppercase tracking-[0.2em] transition-all duration-200',
+                      sectionActive
+                        ? 'text-ui-gold bg-ui-gold/10 ring-1 ring-ui-gold/15'
+                        : 'text-ui-text/80 hover:text-ui-gold hover:bg-ui-gold/5'
+                    ].join(' ')}
+                    aria-current={sectionActive ? 'page' : undefined}
+                    onClick={onClose}
+                  >
+                    <span
+                      className={[
+                        'absolute left-0 top-1/2 h-5 -translate-y-1/2 rounded-r-sm border-l-2 transition-opacity',
+                        sectionActive ? 'border-ui-gold opacity-100' : 'border-ui-gold/0 opacity-0 group-hover:opacity-40'
+                      ].join(' ')}
+                      aria-hidden="true"
+                    />
+                    <span className="min-w-0 truncate">{section.title}</span>
+                  </Link>
+
+                  {section.children && (alwaysExpanded || isExpanded(section.path)) ? (
+                    <div className="ml-2 pl-4 border-l border-ui-gold/15 space-y-2">
+                      {section.children.map((child) => {
+                        const childActive = isActive(child.path)
+                        return (
+                          <div key={child.path} className="space-y-2">
+                            <Link
+                              href={child.path}
+                              className={[
+                                'group relative flex items-center gap-2 rounded-md px-2 py-1 text-[11px] tracking-wide transition-all duration-200',
+                                childActive
+                                  ? 'text-ui-gold font-bold bg-ui-gold/10 ring-1 ring-ui-gold/10'
+                                  : 'text-ui-text/70 hover:text-ui-gold/90 hover:bg-ui-gold/5'
+                              ].join(' ')}
+                              aria-current={childActive ? 'page' : undefined}
+                              onClick={onClose}
+                            >
+                              <span
                                 className={[
-                                  'flex items-center text-[10px] transition-colors',
-                                  pathname === grandchild.path
-                                    ? 'text-ui-gold'
-                                    : 'text-ui-muted/50 hover:text-ui-gold/60'
+                                  'h-1.5 w-1.5 rounded-full transition-colors',
+                                  childActive ? 'bg-ui-gold' : 'bg-ui-gold/20 group-hover:bg-ui-gold/40'
                                 ].join(' ')}
-                                onClick={onClose}
-                              >
-                                <span className="truncate">{grandchild.title}</span>
-                              </Link>
-                            ))}
+                                aria-hidden="true"
+                              />
+                              <span className="min-w-0 truncate">{child.title}</span>
+                            </Link>
+
+                            {child.children && (alwaysExpanded || isExpanded(child.path)) ? (
+                              <div className="ml-2 pl-3 border-l border-ui-gold/10 space-y-1.5">
+                                {child.children.map((grandchild) => {
+                                  const grandActive = pathname === grandchild.path
+                                  return (
+                                    <Link
+                                      key={grandchild.path}
+                                      href={grandchild.path}
+                                      className={[
+                                        'group flex items-start gap-2 rounded-md px-2 py-1 text-[10px] leading-snug transition-all duration-200',
+                                        grandActive
+                                          ? 'text-ui-gold bg-ui-gold/10 ring-1 ring-ui-gold/10'
+                                          : 'text-ui-text/60 hover:text-ui-gold/80 hover:bg-ui-gold/5'
+                                      ].join(' ')}
+                                      aria-current={grandActive ? 'page' : undefined}
+                                      onClick={onClose}
+                                    >
+                                      <span
+                                        className={[
+                                          'mt-1 h-1 w-1 rounded-full transition-colors',
+                                          grandActive ? 'bg-ui-gold' : 'bg-ui-gold/15 group-hover:bg-ui-gold/35'
+                                        ].join(' ')}
+                                        aria-hidden="true"
+                                      />
+                                      <span className="min-w-0 whitespace-normal">
+                                        {grandchild.title}
+                                      </span>
+                                    </Link>
+                                  )
+                                })}
+                              </div>
+                            ) : null}
                           </div>
-                        ) : null}
-                      </div>
-                    ))}
-                  </div>
-                ) : null}
-              </div>
-            ))}
+                        )
+                      })}
+                    </div>
+                  ) : null}
+                </div>
+              )
+            })}
           </nav>
         </div>
       </aside>
