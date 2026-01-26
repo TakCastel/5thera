@@ -2,6 +2,8 @@ import { BookPage } from '@/components/BookPage'
 import { BookSection } from '@/components/BookSection'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPager } from '@/components/ScenarioPager'
+import { withBasePath } from '@/lib/asset'
+import Image from 'next/image'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
 
@@ -25,6 +27,17 @@ export default function Page() {
       </Link>
 
       <h1 className="page-title-xl">Course to the Stars</h1>
+
+      <div className="my-6">
+        <Image
+          src={withBasePath('/assets/quests/quest-12.png')}
+          alt="Illustration de la quête 12 — Course to the Stars"
+          width={1536}
+          height={1024}
+          className="h-auto w-full rounded-lg border border-stone-200 dark:border-stone-800"
+          priority
+        />
+      </div>
 
       <BookSection title="Opening">
         <p>
