@@ -151,7 +151,111 @@
   }
 
   .ui-input {
-    @apply w-full rounded-ui bg-ui-surface2/70 px-3 py-2 text-sm text-ui-text ring-1 ring-white/10;
-    @apply placeholder:text-ui-muted/70 focus:outline-none focus:ring-2 focus:ring-ui-ring/60;
+    @apply w-full rounded-none bg-ui-surface2/70 pl-4 pr-3 py-2 text-sm text-ui-text ring-1 ring-white/10;
+    @apply placeholder:text-ui-muted/70 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-ui-ring/60;
   }
+
+  /* Boutons sélectionnés, thème sombre, or lisible */
+  .ui-selected {
+    @apply border-ui-gold bg-ui-gold/25 text-[rgb(var(--ui-gold-bright))] font-medium;
+    box-shadow: 0 0 0 1px rgba(var(--ui-gold), 0.5) inset;
+  }
+
+  /* Creation Kit, lisibilité */
+  .creation-step-title {
+    @apply text-base sm:text-lg font-semibold text-ui-gold;
+    font-family: 'Cinzel', serif;
+  }
+
+  .creation-section-label {
+    @apply text-sm font-semibold text-ui-gold/90;
+    font-family: 'Inter', sans-serif;
+  }
+
+  .creation-body {
+    @apply text-sm sm:text-base text-[rgb(var(--ui-text))] leading-[1.6];
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* Scrollbar custom, style de l'app (or sur fond sombre), toujours visible même sur macOS */
+  .scrollbar-ui {
+    overflow-y: scroll;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(var(--ui-gold), 0.6) rgba(var(--ui-surface), 0.9);
+  }
+  .scrollbar-ui::-webkit-scrollbar {
+    -webkit-appearance: none;
+    width: 10px;
+  }
+  .scrollbar-ui::-webkit-scrollbar-track {
+    background: rgba(var(--ui-surface), 0.9);
+    border-radius: 4px;
+    border: 1px solid rgba(var(--ui-gold), 0.15);
+  }
+  .scrollbar-ui::-webkit-scrollbar-thumb {
+    background: rgba(var(--ui-gold), 0.5);
+    border-radius: 4px;
+    border: 2px solid rgba(var(--ui-surface), 0.9);
+  }
+  .scrollbar-ui::-webkit-scrollbar-thumb:hover {
+    background: rgba(var(--ui-gold), 0.75);
+  }
+
+  /* Fiche de personnage, format A4 pour impression */
+  .character-sheet-print {
+    width: 210mm;
+    min-height: 297mm;
+    box-sizing: border-box;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  #character-sheet-print,
+  #character-sheet-print * {
+    visibility: visible;
+  }
+
+  #character-sheet-print {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0;
+    padding: 10mm;
+    background: white;
+    color: #1a1a1a;
+    box-shadow: none;
+    border: none;
+  }
+
+  #character-sheet-print .character-sheet,
+  #character-sheet-print .character-sheet-page-2 {
+    background: white !important;
+    color: #1a1a1a !important;
+    border: 1px solid #ccc !important;
+  }
+
+  #character-sheet-print .character-sheet-page-2 {
+    break-before: page;
+    page-break-before: always;
+    width: 100% !important;
+    max-width: none !important;
+    min-height: 267mm !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+  }
+
 }
