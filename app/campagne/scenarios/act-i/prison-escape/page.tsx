@@ -84,7 +84,7 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Ils peuvent s’interpeller d’une cellule à l’autre ou appeler le gardien, mais personne ne vient. Quelqu’un finira par remarquer que
+          Les personnages peuvent s’interpeller d’une cellule à l’autre ou appeler le gardien, mais personne ne vient. Quelqu’un finira par remarquer que
           la secousse a fait jouer les vieilles pierres et que les grilles tiennent moins bien qu’hier. On peut tirer dessus
           à plusieurs jusqu’à ce que les gonds sortent du mur, ou bien crocheter la serrure, à condition d’avoir quelque
           chose pour le faire.
@@ -97,7 +97,7 @@ export default function Page() {
           glisser sur les dalles si on lui promet d’ouvrir sa porte juste après.
         </p>
         <p>
-          « Celle-ci peut vous faire sortir d’ici, chuchote-t-elle. Mais après, vous ouvrez cette porte. Tout de suite après, hein, pas quand vous y penserez. Brolin aussi avait promis, et regardez où elle est. Alors jurez. Sur votre mère, sur qui vous voulez. »
+          « S’rifa peut vous faire sortir d’ici, chuchote-t-elle. Mais après, vous ouvrez sa porte. Tout de suite après, hein, pas quand vous y penserez. Le gros Brolin, celui qui apporte la soupe, il avait promis de la prévenir si on fouillait les murs. Il n’a rien dit du tout, et voilà où elle dort maintenant. Alors jurez. Sur votre mère, sur qui vous voulez. »
         </p>
         <p>
           Il y a aussi quatre autres détenus dans le couloir, et ils ont bien compris que des portes s’ouvraient. Ils
@@ -109,9 +109,9 @@ export default function Page() {
 
         <BookHeading>Le gardien et son trousseau</BookHeading>
         <p>
-          Le groupe n’a pas fait vingt pas que <Pnj slug="warden-brolin">Brolin</Pnj> dévale l’escalier. C’est lui qui leur
-          apporte la soupe, un gros homme essoufflé qui s’est toujours arrangé pour que son travail lui rapporte un peu plus
-          que sa solde. Il est descendu se cacher. Il ne s’attendait pas à trouver les cellules ouvertes, et il reste planté sur la dernière marche, le trousseau serré contre lui.
+          Le groupe n’a pas fait vingt pas que <Pnj slug="warden-brolin">Brolin</Pnj> dévale l’escalier. C’est un gros
+          homme essoufflé, qui garde les cachots et qui s’est toujours arrangé pour que son travail lui rapporte un peu plus
+          que sa solde. Il est descendu se cacher. Il ne s’attendait pas à trouver les cellules ouvertes, et il reste planté sur la dernière marche, le trousseau serré contre lui. Quand il aperçoit S’rifa, il regarde ailleurs.
         </p>
         <p>
           « Bon. Bon, écoutez, retournez là-dedans et je dirai que je n’ai rien vu. D’accord ? C’est moi qui ai les clés,
