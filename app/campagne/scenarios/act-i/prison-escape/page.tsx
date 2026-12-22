@@ -97,7 +97,7 @@ export default function Page() {
           glisser sur les dalles si on lui promet d’ouvrir sa porte juste après.
         </p>
         <p>
-          « S’rifa peut vous faire sortir d’ici, chuchote-t-elle. Mais vous lui ouvrez sa porte juste après. Juste après, hein, pas quand vous y penserez. Elle s’est déjà fait avoir une fois. Elle payait le gardien, Brolin, pour qu’il ferme les yeux quand elle passait avec ses caisses. Et le jour où on l’a attrapée, il a juré qu’il ne l’avait jamais vue. Alors vous allez promettre. Sur votre mère, sur qui vous voulez. »
+          « S’rifa peut vous faire sortir d’ici, chuchote-t-elle. Mais vous lui ouvrez sa porte juste après. Juste après, hein, pas quand vous y penserez. Le gardien, Brolin, elle le payait pour passer ses caisses. Il prenait l’argent, il disait qu’elle pouvait compter sur lui. Et puis il a eu peur de se faire prendre, alors il l’a dénoncée. Voilà pourquoi elle est ici. Donc vous allez promettre. Sur votre mère, sur qui vous voulez. »
         </p>
         <p>
           Il y a aussi quatre autres détenus dans le couloir, et ils ont bien compris que des portes s’ouvraient. Ils

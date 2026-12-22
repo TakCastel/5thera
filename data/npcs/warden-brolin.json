@@ -26,7 +26,7 @@
   ],
   "secrets": [
     "Un mois plus tôt, il a vendu le plan des gaines à un marchand elfe très poli. C’était Elyndor, et il commence à le comprendre.",
-    "Il laissait passer la contrebande de S’rifa contre un pourcentage, et n’a rien dit quand on l’a arrêtée."
+    "Il laissait passer la contrebande de S’rifa contre un pourcentage. Quand il a senti qu’on allait le découvrir, il l’a dénoncée lui-même au capitaine."
   ],
   "useInPlay": [
     "Si on le rassure, il ouvre toutes les portes jusqu’à la poterne et finit par avouer qu’il a vendu le plan.",
@@ -40,7 +40,7 @@
     {
       "slug": "srifa",
       "relation": "ancien complice",
-      "note": "Elle le payait pour passer ses marchandises et connaît ses tarifs."
+      "note": "Elle le payait pour passer ses marchandises, et c’est lui qui l’a dénoncée. Il n’ose plus la regarder en face."
     },
     {
       "slug": "captain-rorik-varo",

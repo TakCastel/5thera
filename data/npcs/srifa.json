@@ -12,7 +12,7 @@
     "act": "I",
     "location": "Fort Brisegrès, la cellule d’en face"
   },
-  "summary": "S’rifa a grandi dans une caravane et gagne sa vie en passant de la contrebande. Pendant des années, elle a caché ses marchandises dans les gaines de Fort Brisegrès, avec la complicité du geôlier, jusqu’au jour où un nouveau garde l’a surprise. On l’a souvent vendue ou échangée contre la tranquillité de quelqu’un d’autre, si bien qu’elle se méfie de tout le monde. Elle s’attache pourtant vite à ceux qui la traitent correctement. Elle leur vole quand même de petites choses.",
+  "summary": "S’rifa a grandi dans une caravane et gagne sa vie en passant de la contrebande. Pendant des années, elle a caché ses marchandises dans les gaines de Fort Brisegrès, avec la complicité du geôlier Brolin, qu’elle payait. Quand il a eu peur de se faire prendre, il l’a dénoncée. On l’a souvent vendue ou échangée contre la tranquillité de quelqu’un d’autre, si bien qu’elle se méfie de tout le monde. Elle s’attache pourtant vite à ceux qui la traitent correctement. Elle leur vole quand même de petites choses.",
   "appearance": "Une Khajiite maigre d’une trentaine d’années, au pelage gris qui serait plus clair si elle pouvait se laver. Elle flotte dans une veste d’homme dont elle a recousu la doublure elle-même. Elle a une oreille un peu déchirée, de grands yeux jaunes, et des mains qui ne restent jamais tranquilles.",
   "voix": "Elle parle d’elle en disant « celle-ci », se plaint beaucoup et change de sujet quand on l’embarrasse. « Celle-ci a froid. Vous n’avez pas une couverture ? Rien ? » « Non mais vous avez vu l’heure ? On y va ? »",
   "personality": [
@@ -47,7 +47,7 @@
     {
       "slug": "warden-brolin",
       "relation": "ancien complice",
-      "note": "Il fermait les yeux sur ses passages contre une part des bénéfices."
+      "note": "Il fermait les yeux sur ses passages contre une part des bénéfices, puis il l’a dénoncée pour se couvrir. Elle lui en veut beaucoup."
     },
     {
       "slug": "riven-sloane",
