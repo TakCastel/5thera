@@ -1,107 +1,272 @@
-import { BookHeading } from '@/components/BookHeading'
+import Link from 'next/link'
 import { BookPage } from '@/components/BookPage'
 import { BookSection } from '@/components/BookSection'
+import { RuleBox } from '@/components/RuleBox'
+
+export const metadata = { title: 'Compétences' }
+
+interface Competence {
+  nom: string
+  usage: string
+  exemple: string
+}
+
+const MARTIALES: readonly Competence[] = [
+  {
+    nom: 'Combat au contact',
+    usage: 'Frapper avec une épée, une hache, une masse, une lance, une dague ou les poings.',
+    exemple: 'Attaquer un ennemi (contre sa Garde), désarmer un ivrogne sans le blesser (DD 12).'
+  },
+  {
+    nom: 'Archerie',
+    usage: 'Tirer à l’arc et à l’arbalète, lancer un javelot, se servir d’une fronde.',
+    exemple: 'Attaquer à distance (contre la Garde), trancher une corde d’une flèche (DD 15).'
+  },
+  {
+    nom: 'Défense',
+    usage: 'Parer, bloquer au bouclier, encaisser et bouger en armure lourde.',
+    exemple: 'Se défendre (contre l’Attaque), tenir une porte pendant que les autres passent (DD 12).'
+  },
+  {
+    nom: 'Athlétisme',
+    usage: 'Courir, grimper, nager, sauter, porter, résister à la fatigue, esquiver sans armure lourde.',
+    exemple: 'Escalader un mur humide (DD 10), traverser une rivière en crue (DD 13).'
+  },
+  {
+    nom: 'Survie',
+    usage: 'S’orienter, pister, chasser, camper, soigner avec des bandages et des plantes.',
+    exemple: 'Trouver de l’eau dans des collines sèches (DD 10), stabiliser un compagnon à terre (DD 10).'
+  }
+]
+
+const DISCRETES: readonly Competence[] = [
+  {
+    nom: 'Furtivité',
+    usage: 'Se cacher, marcher sans bruit, se fondre dans une foule, préparer une attaque surprise.',
+    exemple: 'Contourner une sentinelle distraite (DD 10), une sentinelle qui vous cherche (DD 13).'
+  },
+  {
+    nom: 'Crochetage',
+    usage: 'Ouvrir une serrure, désamorcer un piège, saboter un mécanisme.',
+    exemple: 'Ouvrir un coffre de marchand (DD 10), bloquer une herse sans que cela se voie (DD 14).'
+  },
+  {
+    nom: 'Vol à la tire',
+    usage: 'Faire les poches, escamoter un objet, échanger deux documents sous le nez de quelqu’un.',
+    exemple: 'Prendre une clé à une ceinture (DD 12), la remettre en place ensuite (DD 14).'
+  },
+  {
+    nom: 'Discours',
+    usage: 'Convaincre, marchander, mentir, intimider, commander des hommes.',
+    exemple: 'Faire baisser un prix (DD 10), rallier des soldats qui fuient (DD 13).'
+  },
+  {
+    nom: 'Perception',
+    usage: 'Remarquer un détail, fouiller une pièce, sentir un mensonge, réagir avant l’ennemi.',
+    exemple: 'Agir en premier au combat (DD 12), repérer une dalle piégée (DD 12).'
+  }
+]
+
+const MAGIQUES: readonly Competence[] = [
+  {
+    nom: 'Destruction',
+    usage: 'Feu, givre, foudre : blesser à distance ou détruire un obstacle.',
+    exemple: 'Attaquer (contre la Garde), faire fondre une chaîne prise dans la glace (DD 10).'
+  },
+  {
+    nom: 'Guérison',
+    usage: 'Refermer les plaies, purger un poison, repousser les morts-vivants.',
+    exemple: 'Soigner en plein combat (DD 10), refermer une Blessure pendant une nuit sûre (DD 12).'
+  },
+  {
+    nom: 'Illusion',
+    usage: 'Tromper les sens, apaiser, effrayer, disparaître un instant.',
+    exemple: 'Étouffer le bruit de vos pas (DD 10), devenir invisible le temps de traverser une cour (DD 15).'
+  },
+  {
+    nom: 'Conjuration',
+    usage: 'Appeler un serviteur ou une arme d’Oblivion, relever un mort, renvoyer ce qui a été appelé.',
+    exemple: 'Faire apparaître une dague daedrique dans une cellule vide (DD 10).'
+  },
+  {
+    nom: 'Altération',
+    usage: 'Durcir la peau, éclairer, déplacer un objet à distance, forcer une serrure sans outil.',
+    exemple: 'Faire venir à soi un trousseau de clés (DD 10), marcher sur l’eau (DD 15).'
+  }
+]
+
+function Tableau({ liste }: { liste: readonly Competence[] }) {
+  return (
+    <div className="table-wrap">
+      <table className="stat-table">
+        <thead>
+          <tr>
+            <th>Compétence</th>
+            <th>Elle sert à</th>
+            <th>Exemples de jets</th>
+          </tr>
+        </thead>
+        <tbody>
+          {liste.map((c) => (
+            <tr key={c.nom}>
+              <td>
+                <strong>{c.nom}</strong>
+              </td>
+              <td>{c.usage}</td>
+              <td>{c.exemple}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}
 
 export default function Page() {
   return (
     <BookPage>
-      <h1 className="page-title">Skills by Category</h1>
+      <h1 className="page-title">Compétences</h1>
 
-      <BookSection title="Skill Organization">
+      <BookSection>
         <p>
-          Skills are organized into three classic groups reminiscent of Warrior, Thief/Stealth, and Mage
-          archetypes. This does not prevent a character from freely choosing skills from any group – a
-          scholar can very well learn to fight with a sword, a warrior can know a few practical magic
-          tricks, etc. Each skill is described below with its field of application.
+          Il y a quinze compétences, réparties en trois familles. On peut tenter un jet dans une compétence à 0, sauf pour lancer un sort : il faut au moins un point dans l’école. Leur niveau va de 0 à 10.
+        </p>
+        <div className="table-wrap">
+          <table className="stat-table">
+            <thead>
+              <tr>
+                <th>Niveau</th>
+                <th>Ce que cela représente</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>0</td>
+                <td>Aucune formation</td>
+              </tr>
+              <tr>
+                <td>+2</td>
+                <td>Des bases solides</td>
+              </tr>
+              <tr>
+                <td>+4</td>
+                <td>Un métier : on vous paie pour cela</td>
+              </tr>
+              <tr>
+                <td>+6</td>
+                <td>Un nom connu dans la province</td>
+              </tr>
+              <tr>
+                <td>+8</td>
+                <td>Un des meilleurs de Tamriel</td>
+              </tr>
+              <tr>
+                <td>+10</td>
+                <td>Une légende, on en fera des chansons fausses</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </BookSection>
+
+      <BookSection title="Compétences martiales">
+        <Tableau liste={MARTIALES} />
+      </BookSection>
+
+      <BookSection title="Compétences discrètes">
+        <Tableau liste={DISCRETES} />
+      </BookSection>
+
+      <BookSection title="Écoles de magie">
+        <Tableau liste={MAGIQUES} />
+        <p>
+          Lancer un sort coûte de la Magie. Les coûts et les effets sont dans la page <Link href="/regles/magie">Magie</Link>.
         </p>
       </BookSection>
 
-      <BookSection title="Warrior Skills (Martial Arts & Physical)">
-        <BookHeading>Melee Combat</BookHeading>
+      <BookSection title="Le Savoir">
         <p>
-          Mastery of melee weapons: swords, axes, maces, spears, daggers in close combat. Covers both
-          one-handed and two-handed weapons (a character very focused on one weapon type can specify it,
-          but by default this skill applies to all contact combat).
+          Chaque personnage connaît vraiment un sujet, grâce à son métier, son temple, sa famille ou ses mauvaises
+          fréquentations. Il a +4 dans ce domaine et 0 dans les autres. Exemples de domaines : Dwemers, politique, Daedra,
+          ciel et étoiles, commerce, guerre, religion, histoire elfique.
         </p>
-
-        <BookHeading>Ranged Combat (Archery)</BookHeading>
         <p>
-          Accuracy with ranged weapons: bows, crossbows, javelins, slings. Used to hit a distant target
-          with precision. Includes the general ability to calculate trajectory, compensate for wind, etc.
+          On teste le Savoir pour déchiffrer, identifier, se souvenir ou comprendre à quoi sert une machine. Si votre domaine
+          touche le sujet de près, vous apprenez l’essentiel sans lancer le dé ; le jet sert à obtenir le détail qui donne un
+          avantage.
         </p>
-
-        <BookHeading>Defense (Heavy Armor & Parry)</BookHeading>
-        <p>
-          Ability to protect oneself effectively in combat. This includes shield handling (parrying blows,
-          blocking) and the art of wearing heavy armor (reducing movement penalties, knowing how to take
-          hits on one&apos;s armor). A character without this skill who wears heavy armor will be hindered and
-          noisy, while a specialist will know how to make the best of it.
-        </p>
-
-        <BookHeading>Athletics</BookHeading>
-        <p>
-          General physical abilities: running long distances, sprinting, swimming, climbing a wall,
-          jumping over an obstacle, resisting fatigue. Any action requiring endurance or sustained physical
-          strength uses Athletics. A warrior in armor chasing an enemy, a thief climbing a ladder quickly,
-          or an unathletic mage trying to swim against the current will all make an Athletics roll to
-          assess their success.
-        </p>
-
-        <BookHeading>Survival (Wildlife)</BookHeading>
-        <p>
-          Skills for life in hostile environments: orientation, tracking creatures or enemies, hunting and
-          fishing, knowledge of nature, ability to find water and food, setting up a safe camp, lighting a
-          fire, or resisting bad weather. Useful for rangers, explorers and any outdoor adventure in the
-          wilds of Tamriel.
-        </p>
+        <RuleBox label="Règle" title="Rater un jet de Savoir">
+          <p>
+            Un indice indispensable n’est jamais perdu. En cas d’échec, le MJ le donne quand même avec une complication :
+            la réponse prend des heures, il faut interroger quelqu’un qui parlera, ou une partie du texte est mal comprise et
+            le MJ le dit.
+          </p>
+        </RuleBox>
       </BookSection>
 
-      <BookSection title="Stealth Skills (Thief Arts & Subterfuge)">
-        <BookHeading>Stealth</BookHeading>
+      <BookSection title="Le Sang-froid">
         <p>
-          The art of going unnoticed, sneaking silently, hiding in shadows. This skill is used to avoid
-          the attention of patrolling guards, approach a target without waking it, or blend into a crowd.
-          In combat, a successful Stealth roll allows engaging an enemy by surprise (sneak attack). It
-          also covers the ability to commit certain acts without being seen (e.g. hiding an object on
-          oneself, blending into a setting).
+          Certaines choses font lâcher une arme à un vétéran : un Daedra qui prononce votre nom, un mort qui se relève, une voix dans une pièce vide. Le MJ demande alors un test de Sang-froid. Le joueur lance
+          1d20 et ajoute sa meilleure école de magie ou sa Perception, au choix.
         </p>
+        <ul>
+          <li>
+            <strong>Réussite :</strong> le personnage tient bon.
+          </li>
+          <li>
+            <strong>Échec :</strong> il subit -2 à tous ses jets jusqu’à ce qu’un allié le ramène, par une action et une
+            phrase qui compte pour lui.
+          </li>
+        </ul>
+        <p>On ne perd jamais le contrôle de son personnage : le joueur décide comment la peur se voit.</p>
+      </BookSection>
 
-        <BookHeading>Lockpicking</BookHeading>
+      <BookSection title="Laquelle lancer ?">
+        <div className="table-wrap">
+          <table className="stat-table">
+            <thead>
+              <tr>
+                <th>Vous voulez</th>
+                <th>Compétence</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Mentir, bluffer, donner un ordre</td>
+                <td>Discours</td>
+              </tr>
+              <tr>
+                <td>Savoir si on vous ment</td>
+                <td>Perception, DD 10 + le Discours du PNJ</td>
+              </tr>
+              <tr>
+                <td>Lire un texte ancien, reconnaître un symbole</td>
+                <td>Savoir</td>
+              </tr>
+              <tr>
+                <td>Désarmer un piège</td>
+                <td>Perception pour le voir, Crochetage pour le neutraliser</td>
+              </tr>
+              <tr>
+                <td>Soigner sans magie</td>
+                <td>Survie, pour stabiliser seulement</td>
+              </tr>
+              <tr>
+                <td>Enfoncer une porte, porter un blessé</td>
+                <td>Athlétisme</td>
+              </tr>
+              <tr>
+                <td>Résister à la peur ou à une vision</td>
+                <td>Sang-froid</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
         <p>
-          Knowledge of manipulating locks, traps and security mechanisms. A thief can open chests and
-          closed doors using tools and this skill. Also used to discreetly disarm a mechanical trap, or
-          sabotage a device (e.g. discreetly raising a fort&apos;s portcullis from inside). Lockpicking
-          difficulty depends on the complexity of the lock (from DD 5 for a simple wooden latch, up to
-          20+ for a sophisticated Dwemer mechanism).
-        </p>
-
-        <BookHeading>Pickpocket</BookHeading>
-        <p>
-          The art of pickpocketing and pilfering. Allows stealing small objects from a person (purse, key
-          hanging from a belt) or from a stall, without being detected. Can also be used for fine dexterity
-          manipulations, such as palming an object to hide it, discreetly exchanging a scroll in a library,
-          etc. Often used in combination with Stealth (approach) and Speech (distraction).
-        </p>
-
-        <BookHeading>Speech</BookHeading>
-        <p>
-          Talent for speech, persuasion and verbal deception. This skill covers commercial haggling
-          (merchants, price negotiation), social rhetoric (convincing an NPC to reveal information, defusing
-          a tense situation) or intimidation. A charismatic character will use Speech to influence others
-          orally, whether through charm, clever lies or veiled threats.
-        </p>
-
-        <BookHeading>Perception</BookHeading>
-        <p>
-          Keen eyesight, fine hearing and intuition allowing to detect hidden elements of the environment.
-          Used to spot a detail invisible at first glance: a hidden trapdoor, the presence of a creature in
-          ambush, a camouflaged trap, or even notice the nervous tic of a witness lying. The game master can
-          request passive Perception tests to indicate to players what their characters perceive. High
-          Perception equates to a sharp sixth sense, valuable for an infiltrated agent or a cautious
-          adventurer.
+          Si deux compétences conviennent, le joueur choisit et raconte en conséquence. Le MJ peut changer le DD : forcer une
+          porte à l’épaule va plus vite que la crocheter, et tout le couloir est au courant.
         </p>
       </BookSection>
     </BookPage>
   )
 }
-

@@ -1,30 +1,66 @@
 {
   "slug": "tavern-runner-pip",
   "name": "Pip",
-  "race": "Imperial",
-  "faction": "Local",
-  "roles": ["Tavern runner", "Message carrier"],
-  "firstAppearance": { "act": "II", "location": "Great City (inns / back alleys)" },
-  "summary": "A quick-footed runner who delivers notes, rumors, and sometimes lies. Pip knows which doors open for coin and which doors open for trouble.",
-  "appearance": "Too-big coat, scuffed boots, quick grin, eyes always checking exits.",
-  "personality": ["Fast-talking", "Wary", "Ambitious"],
-  "goals": ["Make coin", "Stay out of jail", "Become ‘useful’ to the right people"],
+  "race": "Impérial",
+  "faction": "Habitants de la ville",
+  "roles": [
+    "Coursier de l’auberge",
+    "Porteur de messages"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Grande ville (auberge de la Lanterne sourde)"
+  },
+  "summary": "Pip porte des billets, des rumeurs et quelquefois des mensonges. Il connaît les portes qui s’ouvrent contre une pièce et celles qu’il vaut mieux laisser fermées.",
+  "appearance": "Manteau trop grand, bottes éraflées, sourire rapide. Il repère les sorties avant les gens.",
+  "voix": "Vite, sans respirer, avec un tarif au bout de chaque phrase.",
+  "personality": [
+    "Bavard",
+    "Méfiant",
+    "Ambitieux"
+  ],
+  "goals": [
+    "Gagner sa pièce",
+    "Rester hors de prison",
+    "Devenir utile à quelqu’un d’important"
+  ],
   "secrets": [
-    "Pip has been paid to watch newcomers before.",
-    "Pip knows which back room is rented for ‘private meetings.’"
+    "On l’a déjà payé pour surveiller des nouveaux venus. Il choisit ce qu’il répète.",
+    "Il lit tous les messages qu’il porte."
   ],
   "useInPlay": [
-    "A safe-ish way to pass messages through the city.",
-    "A complication if bribed by rivals."
+    "Le premier maillon jusqu’au contact, dans les deux villes.",
+    "Bien traité, il prévient les PJ quand la garde pose des questions. Mal payé, il vend la même course deux fois."
   ],
   "hooks": [
-    "Pip offers a shortcut to the contact—for a fee.",
-    "Pip can warn the PCs if guards start asking about them."
+    "Il propose un raccourci jusqu’à Nahla, contre supplément.",
+    "À la fin du scénario 5, s’il aime bien les PJ, il a menti pour eux et a besoin d’un endroit où dormir."
   ],
   "connections": [
-    { "slug": "gate-clerk-oren-hale", "relation": "heard of", "note": "Knows the clerk’s ‘fees’ by rumor." },
-    { "slug": "bookseller-nahla-bint-sahir", "relation": "runs errands for", "note": "Delivers notes without reading them." }
+    {
+      "slug": "innkeeper-bren-kastor",
+      "relation": "employé par lui",
+      "note": "Bren fait semblant de ne pas l’attendre le soir."
+    },
+    {
+      "slug": "bookseller-nahla-bint-sahir",
+      "relation": "fait ses courses",
+      "note": "Elle sait très bien qu’il lit ses messages."
+    },
+    {
+      "slug": "gate-clerk-oren-hale",
+      "relation": "connaît ses tarifs",
+      "note": "Il peut dire aux PJ combien Oren demande vraiment."
+    }
   ],
-  "tags": ["Act II", "City", "Social", "Messenger"]
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Acte II",
+    "Ville",
+    "Social",
+    "Messager"
+  ]
 }
-

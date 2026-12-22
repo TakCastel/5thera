@@ -2,25 +2,81 @@
   "slug": "srifa",
   "name": "S’rifa",
   "race": "Khajiit",
-  "faction": "Independent",
-  "roles": ["Prisoner", "Survivor", "Guide (optional)"],
-  "firstAppearance": { "act": "I", "location": "Cells / service tunnels" },
-  "summary": "A Khajiit detainee with sharp eyes and sharper instincts. She knows hidden passages, forgotten hooks, and how to look harmless—until she isn’t.",
-  "appearance": "Dusty fur, quick hands, a half-smile that never reaches her eyes.",
-  "personality": ["Clever", "Opportunistic", "Surprisingly brave when cornered"],
-  "goals": ["Get out alive", "Leave with something valuable", "Avoid being used and discarded"],
-  "secrets": ["She has moved contraband through the fortress before.", "She knows which guard takes bribes and which one breaks fingers."],
+  "faction": "Indépendante",
+  "roles": [
+    "Prisonnière",
+    "Contrebandière",
+    "Guide"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Fort Brisegrès, la cellule d’en face"
+  },
+  "summary": "Elle passait de la contrebande par les gaines du fort avant d’y être enfermée. Elle aide ceux qui la traitent d’égale à égal, et prend toujours une petite chose au passage. Cette nuit, ce peut être un feuillet du dossier.",
+  "appearance": "Fourrure couverte de poussière, mains vives, un demi-sourire qui s’arrête avant les yeux. Elle joue avec une épingle en os.",
+  "voix": "Elle dit « celle-ci » pour parler d’elle. Ses conseils sont courts et souvent justes.",
+  "personality": [
+    "Maligne",
+    "Opportuniste",
+    "Courageuse quand elle est acculée"
+  ],
+  "goals": [
+    "Sortir vivante",
+    "Repartir avec quelque chose qui vaut cher",
+    "Ne plus servir de monnaie d’échange"
+  ],
+  "secrets": [
+    "Si les PJ perdent le dossier, elle a tiré le feuillet de l’Airain creux par le bas de l’étui.",
+    "Elle a déjà transporté des caisses au cachet à trois plumes et sait à qui montrer ce signe.",
+    "Elle sait quel garde se laisse acheter et lequel casse des doigts."
+  ],
   "useInPlay": [
-    "A living 'map' to create choices: tunnels, keys, timing.",
-    "A complication: she may demand payment, leverage, or a favor later."
+    "Au fort, elle offre une épingle de crochetage et la route des gaines. Au scénario 2, elle donne +2 à un test.",
+    "Au scénario 3, si Ammar manque, elle vend les deux contacts de l’acte II contre une faveur."
   ],
   "hooks": [
-    "If treated well, she can become a recurring contact among caravans.",
-    "If betrayed, she sells the party’s description for coin."
+    "Bien traitée, elle devient un contact régulier sur les routes de caravanes.",
+    "Trahie, elle vend la description des PJ et rend l’argent à moitié, par principe."
   ],
   "connections": [
-    { "slug": "mara-lys", "relation": "acquaintance", "note": "Knows the border stop by reputation." }
+    {
+      "slug": "mara-lys",
+      "relation": "connaissance",
+      "note": "Elle sait quelle marche grince au Seau percé."
+    },
+    {
+      "slug": "warden-brolin",
+      "relation": "ancien complice",
+      "note": "Il fermait les yeux sur ses passages. Elle connaît son prix."
+    },
+    {
+      "slug": "riven-sloane",
+      "relation": "concurrent",
+      "note": "Ils se volent des clients et se rendent service."
+    },
+    {
+      "slug": "caravan-master-razzir",
+      "relation": "le connaît de réputation",
+      "note": "Un compatriote qui fait payer jusqu’au silence."
+    }
   ],
-  "tags": ["Act I", "Escape", "Khajiit"]
+  "tags": [
+    "Acte I",
+    "Évasion",
+    "Khajiit",
+    "Alliée possible"
+  ],
+  "scenarios": [
+    "act-i/prison-escape",
+    "act-i/the-pursuit",
+    "act-i/the-refuge",
+    "act-iv/resolution-activation-or-failure"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "Griffes et lame courte. Préfère fuir, et y arrive."
+  }
 }
-

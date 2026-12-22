@@ -1,31 +1,83 @@
 {
   "slug": "mananaut-savant-irius-quill",
   "name": "Irius Quill",
-  "race": "Imperial",
-  "faction": "Independent",
-  "roles": ["Mananaut historian", "Lunar theorist", "Translator (odd archives)"],
-  "firstAppearance": { "act": "III", "location": "Bastion halls (Synod, Whispers, or allied vault)" },
-  "summary": "A sleepless scholar who treats myth like architecture. Irius does not speak like a prophet; he speaks like an artificer trying not to panic. He is the first person to say the quiet part aloud: if Numidium is moving again, bravery is not enough.",
-  "appearance": "Ink-stained cuffs, tired eyes, hands that keep turning pages even when the room has gone silent.",
-  "personality": ["Precise", "Restless", "Brutally practical"],
-  "goals": ["Find a stabilizing countermeasure to Numidium", "Secure Mananaut references before the Dominion does", "Keep the party alive long enough to reach Masser"],
+  "race": "Impérial",
+  "faction": "Indépendant",
+  "roles": [
+    "Historien des Mananautes",
+    "Spécialiste des lunes",
+    "Maître d’œuvre du vaisseau"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "Le bastion des PJ"
+  },
+  "summary": "Irius lit les mythes comme des plans d’architecte. Il dort mal, vérifie tout et déteste avoir raison. Il est le premier à comprendre que Masser arrête le Numidium, et que les anciens voyageurs du ciel en avaient tiré un ouvrage.",
+  "appearance": "Manchettes tachées d’encre, yeux cernés. Ses mains continuent de tourner les pages quand tout le monde s’est tu.",
+  "voix": "Rapide, par à-coups. Il commence ses phrases par la conclusion et s’excuse avant d’annoncer une catastrophe.",
+  "personality": [
+    "Précis",
+    "Agité",
+    "Honnête jusqu’à la gêne"
+  ],
+  "goals": [
+    "Trouver ce qui peut arrêter le Numidium",
+    "Réunir les notes des Mananautes avant le Thalmor",
+    "Amener les PJ vivants sur Masser"
+  ],
   "secrets": [
-    "He has seen sealed references to a Mananaut reliquary on Masser described as a Lattice Keystone.",
-    "He believes the Dominion is already tracking the same lunar lead."
+    "La Clé du Treillis, dont parlent ses folios, est le Pylône d’Aetherius. Il ne le comprendra avec certitude qu’en le voyant.",
+    "Quelqu’un a emprunté les mêmes livres que lui, chaque fois une semaine plus tôt."
   ],
   "useInPlay": [
-    "Explains Dragon Break consequences in plain, frightening language.",
-    "Turns cosmology into a mission: Masser is not scenery, it is an anchor point."
+    "Il explique la Cassure du Dragon avec deux livres de comptes contradictoires et authentiques.",
+    "Il dirige les travaux du scénario 11 et risque sa vie pendant le dernier essai.",
+    "S’il est en vie au dernier scénario, il aide à dire le prix du Pylône."
   ],
   "hooks": [
-    "He needs a missing folio from a restricted archive to confirm coordinates or attunement math.",
-    "He can demand the party choose a primary sponsor for logistical clarity."
+    "Un folio arraché parlait du prix de la Clé. Il veut le retrouver et redoute de le lire.",
+    "Il refuse de laisser les PJ embarquer sans connaître les risques, même si on lui ordonne de se taire."
   ],
   "connections": [
-    { "slug": "magister-calara-vorian", "relation": "tolerated by", "note": "The Synod wants his mind, not his independence." },
-    { "slug": "whisper-agent-silene-noct", "relation": "protected by", "note": "The Whispers prefer his knowledge alive and unpublic." },
-    { "slug": "agent-vaelor", "relation": "watched by", "note": "Has felt polite attention on his research trail." }
+    {
+      "slug": "magister-calara-vorian",
+      "relation": "toléré par",
+      "note": "Elle veut son savoir, sur papier à en-tête du Synode."
+    },
+    {
+      "slug": "whisper-agent-silene-noct",
+      "relation": "protégé par",
+      "note": "Elle dort parfois devant sa porte."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "surveillé par",
+      "note": "Il a senti une attention très polie sur ses recherches."
+    },
+    {
+      "slug": "master-artificer-helvion-sarn",
+      "relation": "le conseille",
+      "note": "Ils se comprennent mieux avec un croquis qu’avec des mots."
+    },
+    {
+      "slug": "archmage-vaelion-sul",
+      "relation": "convoité par lui",
+      "note": "C’est lui qui emprunte les livres une semaine plus tôt."
+    }
   ],
-  "tags": ["Act III", "Lore", "Mananaut", "Masser"]
+  "tags": [
+    "Acte III",
+    "Acte IV",
+    "Savoir",
+    "Mananautes",
+    "Masser"
+  ],
+  "scenarios": [
+    "act-iii/the-rumor-of-walk-brass",
+    "act-iii/dawn-of-cyrodiil",
+    "act-iii/course-to-the-stars",
+    "act-iv/ash-under-a-blue-world",
+    "act-iv/the-aetherius-pylon",
+    "act-iv/resolution-activation-or-failure"
+  ]
 }
-

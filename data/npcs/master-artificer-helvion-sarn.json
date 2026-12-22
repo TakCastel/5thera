@@ -1,31 +1,77 @@
 {
   "slug": "master-artificer-helvion-sarn",
-  "name": "Master Artificer Helvion Sarn",
-  "race": "Imperial",
-  "faction": "Synod",
-  "roles": ["Artificer", "Shipwright (conversion)", "Core alignment lead"],
-  "firstAppearance": { "act": "III", "location": "Hidden drydock (Hope of Cyrodiil)" },
-  "summary": "A Synod artificer who treats Dwemer metal like a hostile language that can still be translated. Helvion does not believe in miracles. He believes in clamps, arrays, and consequences, and he is terrified of what happens when a machine starts arguing with the world.",
-  "appearance": "Oil-stained gloves, a measuring compass worn smooth, soot along the sleeves, eyes that never stop scanning seams.",
-  "personality": ["Exacting", "Tense", "Quietly brave"],
-  "goals": ["Make the ship launch without tearing itself apart", "Keep the aetherium core stable", "Prevent sabotage from touching the weave"],
+  "name": "Helvion Sarn",
+  "race": "Impérial",
+  "faction": "Synode",
+  "roles": [
+    "Maître artificier",
+    "Constructeur de l’Espoir de Cyrodiil",
+    "Responsable du cœur d’éthérium"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "La cale sèche du bastion"
+  },
+  "summary": "Artificier du Synode, chargé de changer un dirigeable dwemer en vaisseau du Vide. Il traite le métal dwemer comme une langue étrangère qu’on peut encore traduire. Il se méfie des miracles, fait confiance aux pinces bien serrées, et redoute le jour où la machine voudra discuter.",
+  "appearance": "Gants tachés d’huile, suie jusqu’aux coudes, un compas de mesure poli par l’usage dans la poche droite. Il parle aux gens en regardant les joints derrière eux.",
+  "personality": [
+    "Exigeant",
+    "Nerveux",
+    "Courageux quand personne ne regarde"
+  ],
+  "goals": [
+    "Faire décoller le vaisseau sans qu’il se déchire",
+    "Garder le cœur stable",
+    "Ramener l’équipage"
+  ],
   "secrets": [
-    "He has seen the plans’ margins, the parts the Dwemer wrote like warnings instead of instructions.",
-    "He suspects the ship’s frame was once cataloged under a false name in a sealed archive."
+    "Les marges des plans dwemers contiennent des avertissements. Il les a lus et n’en a parlé à personne.",
+    "La nuit, il défait et refait le travail des autres. Cela lui donne l’air coupable du sabotage."
   ],
   "useInPlay": [
-    "Explains the ship’s ‘feel’ and the cost of shortcuts without lecturing.",
-    "Becomes a pressure source: every fix buys stability and spends time."
+    "Au scénario 11, il est l’un des trois suspects. Il est droitier et corrige de vraies erreurs.",
+    "Chaque réparation qu’il propose rend de la Coque et prend du temps.",
+    "Au scénario 12, il sort sur la coque au bout d’une corde. Sa vie dépend d’un choix des joueurs."
   ],
   "hooks": [
-    "He can ask the party to retrieve a specific Dwemer tool that ‘only exists’ in a locked crate.",
-    "He may insist on removing a component that a patron wants left in, creating political tension."
+    "Il réclame un outil dwemer resté dans une caisse que le Synode refuse d’ouvrir.",
+    "Au scénario 15, il accepte de prendre le siège si on lui promet une relève."
   ],
   "connections": [
-    { "slug": "magister-calara-vorian", "relation": "subordinate to", "note": "Works under her protocols, resents her politics." },
-    { "slug": "mananaut-savant-irius-quill", "relation": "consults", "note": "Trusts his lore when engineering runs out of language." },
-    { "slug": "whisper-agent-silene-noct", "relation": "distrusts", "note": "Her secrecy keeps him alive and keeps him blind." }
+    {
+      "slug": "magister-calara-vorian",
+      "relation": "sous ses ordres",
+      "note": "Il respecte ses protocoles et supporte mal sa politique."
+    },
+    {
+      "slug": "mananaut-savant-irius-quill",
+      "relation": "le consulte",
+      "note": "Il se tourne vers lui quand la mécanique n’explique plus rien."
+    },
+    {
+      "slug": "whisper-agent-silene-noct",
+      "relation": "se méfie d’elle",
+      "note": "Ses secrets le protègent et l’empêchent de travailler."
+    },
+    {
+      "slug": "saboteur-lucan-meroval",
+      "relation": "trompé par lui",
+      "note": "Lucan signe les bons de contrôle de ses pièces."
+    }
   ],
-  "tags": ["Act III", "Synod", "Engineering", "Hope of Cyrodiil"]
+  "tags": [
+    "Acte III",
+    "Acte IV",
+    "Synode",
+    "Artisanat",
+    "Équipage"
+  ],
+  "voix": "Phrases courtes, chiffres précis, jurons marmonnés. Il finit par « normalement ».",
+  "scenarios": [
+    "act-iii/dawn-of-cyrodiil",
+    "act-iii/course-to-the-stars",
+    "act-iv/ash-under-a-blue-world",
+    "act-iv/the-aetherius-pylon",
+    "act-iv/resolution-activation-or-failure"
+  ]
 }
-

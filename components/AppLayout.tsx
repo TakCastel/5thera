@@ -15,8 +15,8 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
         <div className="flex items-center gap-3 px-4 py-3">
           <button
             type="button"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-sm border border-ui-gold/20"
-            aria-label="Ouvrir la navigation"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-sm border border-ui-gold/20"
+            aria-label="Ouvrir le menu"
             onClick={() => setSidebarOpen(true)}
           >
             <svg
@@ -32,15 +32,15 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
           </button>
 
           <Link href="/" className="min-w-0" onClick={() => setSidebarOpen(false)}>
-            <div className="text-sm font-bold gold-gradient-text uppercase tracking-widest truncate" style={{ fontFamily: 'Cinzel' }}>Beyond Nirn</div>
-            <div className="text-[10px] text-ui-gold/40 uppercase tracking-tighter truncate">Campaign Guide</div>
+            <div className="text-lg font-bold leading-tight text-ui-text truncate" style={{ fontFamily: 'Cinzel' }}>Au-delà de Nirn</div>
+            <div className="text-sm text-ui-muted truncate">Campagne Elder Scrolls</div>
           </Link>
         </div>
       </header>
 
       <AppSidebar open={sidebarOpen} onClose={() => setSidebarOpen(false)} />
 
-      <main className="lg:pl-72">
+      <main className="lg:pl-[19rem]">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10 py-8">{children}</div>
       </main>
     </div>

@@ -1,30 +1,72 @@
 {
   "slug": "warden-brolin",
-  "name": "Warden Brolin",
-  "race": "Nord",
-  "faction": "Imperial Legion",
-  "roles": ["Jailer", "Keeper of keys"],
-  "firstAppearance": { "act": "I", "location": "Cell block / service corridors" },
-  "summary": "The fort’s jailer—more used to bullying petty thieves than surviving a Thalmor operation. He knows every lock, hatch, and structural vice. In the chaos, he tries to escape with the keys and sell his value to the highest bidder.",
-  "appearance": "Broad shoulders, unkempt beard, a keyring that jingles like a threat, the smell of cold alcohol.",
-  "personality": ["Rough", "Cowardly under pressure", "Spiteful"],
-  "goals": ["Stay alive", "Keep the keys as leverage", "Find a scapegoat"],
+  "name": "Geôlier Brolin",
+  "race": "Nordique",
+  "faction": "Légion impériale",
+  "roles": [
+    "Geôlier",
+    "Gardien des clés"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Fort Brisegrès, les cachots"
+  },
+  "summary": "Il a passé dix ans à terroriser des voleurs de poules et n’a jamais vu un vrai combat. Cette nuit, il veut sortir vivant, et ses clés sont tout ce qu’il a à vendre.",
+  "appearance": "Large d’épaules, barbe en désordre, haleine d’alcool froid. Son trousseau s’entend avant lui.",
+  "voix": "Il commence par des menaces et finit par des excuses, souvent dans la même phrase.",
+  "personality": [
+    "Grossier",
+    "Lâche",
+    "Rancunier"
+  ],
+  "goals": [
+    "Rester en vie",
+    "Garder ses clés, sa seule monnaie",
+    "Trouver quelqu’un à accuser"
+  ],
   "secrets": [
-    "He has sold “detours” and favors for coin before.",
-    "He knows the discreet access to the maintenance ducts."
+    "Il a vendu le plan des gaines à un marchand elfe très poli. C’était Elyndor, et il commence à le comprendre.",
+    "Il fermait les yeux sur la contrebande de S’rifa contre un pourcentage."
   ],
   "useInPlay": [
-    "A source of keys—willingly or not.",
-    "A secondary antagonist if he recognizes the PCs and tries to buy his way back."
+    "Rassuré, il ouvre toutes les portes jusqu’à la poterne et finit par avouer la vente du plan.",
+    "Volé ou humilié et laissé en vie, il décrit les PJ au Thalmor : l’avis de recherche du scénario 3 devient ressemblant."
   ],
   "hooks": [
-    "If he escapes, he can sell the PCs’ description for protection.",
-    "A marked keyring can tie him to later incidents (evidence, leverage)."
+    "S’il a été épargné, il peut resurgir en ville, portier d’une maison louche, et devoir un service aux PJ.",
+    "S’il les a dénoncés, il réclame encore sa prime à qui veut l’entendre."
   ],
   "connections": [
-    { "slug": "srifa", "relation": "has 'looked away' before", "note": "She knows exactly what his price is." },
-    { "slug": "captain-rorik-varo", "relation": "subordinate", "note": "Fears him more than he respects him." }
+    {
+      "slug": "srifa",
+      "relation": "ancien complice",
+      "note": "Elle sait exactement ce qu’il coûte."
+    },
+    {
+      "slug": "captain-rorik-varo",
+      "relation": "sous les ordres de",
+      "note": "Il le craint plus qu’il ne le respecte."
+    },
+    {
+      "slug": "operative-elyndor",
+      "relation": "a vendu à",
+      "note": "Un plan, contre une bourse déjà vide."
+    }
   ],
-  "tags": ["Act I", "Fortress", "Imperial", "Complication"]
+  "tags": [
+    "Acte I",
+    "Fort Brisegrès",
+    "Empire",
+    "Complication"
+  ],
+  "scenarios": [
+    "act-i/prison-escape"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "Se rend à la moitié de sa Santé."
+  }
 }
-

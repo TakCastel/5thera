@@ -1,29 +1,63 @@
 {
   "slug": "councilor-vicentius-daro",
-  "name": "Councilor Vicentius Daro",
-  "race": "Imperial",
-  "faction": "Elder Council",
-  "roles": ["Elder Council representative", "Bureaucratic patron", "Ink authority"],
-  "firstAppearance": { "act": "III", "location": "Imperial City (quiet rooms behind loud streets)" },
-  "summary": "A statesman whose power is paperwork. Vicentius offers funding, cover, and access to restricted records—but expects silence, control, and a narrative that protects the Empire as much as it protects the party.",
-  "appearance": "Ink-stained fingers, immaculate robes, a smile that never warms the eyes, and a memory built for names and debts.",
-  "personality": ["Measured", "Patient", "Politically predatory"],
-  "goals": ["Prevent panic and scandal", "Keep the artifact within Imperial control", "Use the party to outmaneuver rival factions"],
+  "name": "Conseiller Vicentius Daro",
+  "race": "Impérial",
+  "faction": "Conseil des Anciens",
+  "roles": [
+    "Membre du Conseil des Anciens",
+    "Commanditaire",
+    "Maître des sceaux"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "Cité impériale, salle des Sceaux"
+  },
+  "summary": "Vicentius gouverne par le papier. Il peut financer un projet, l’effacer des registres ou faire voter sa saisie avant le déjeuner. Il protégera les PJ tant que leur histoire protège l’Empire.",
+  "appearance": "Robe sans un pli, doigts tachés d’encre. Il retient tous les prénoms et toutes les dettes.",
+  "voix": "Lent, aimable, au conditionnel. Il dit « il serait regrettable » quand il a déjà décidé.",
+  "personality": [
+    "Mesuré",
+    "Patient",
+    "Prédateur en politique"
+  ],
+  "goals": [
+    "Éviter la panique et le scandale",
+    "Garder la tablette dwemer sous scellés du Conseil",
+    "Se servir des PJ contre ses rivaux"
+  ],
   "secrets": [
-    "He believes there is a compromised office inside the court and is quietly testing who leaks.",
-    "He is willing to bury the project entirely if it risks provoking open war too early."
+    "Il sait qu’un bureau de la cour est compromis et fait circuler de fausses notes pour trouver lequel.",
+    "Il est prêt à enterrer tout le projet s’il risque de provoquer la guerre. Quand elle éclate, il le regrette en silence."
   ],
   "useInPlay": [
-    "A source of political tools: letters, seals, and doors that open because paper says they should.",
-    "A pressure source: conditions, deadlines, and the threat of ‘protective custody’ for the relics."
+    "Demande : la tablette originale (ou le journal) dans un coffre du Conseil. Offre : de l’or, les archives, un arsenal désaffecté et l’abandon de la saisie. Ligne rouge : tout scandale public.",
+    "Il fixe les délais, et les raccourcit quand on le contrarie."
   ],
   "hooks": [
-    "He can arrange a sealed archive appointment that reveals a missing component’s location.",
-    "He can also force the party into a ‘public’ role if he needs scapegoats or heroes."
+    "Il ouvre une archive interdite pour une heure, sous la surveillance d’un clerc.",
+    "S’il lui faut un héros ou un coupable, il donnera un nom de PJ au crieur public."
   ],
   "connections": [
-    { "slug": "aide-caeso-vibius", "relation": "relies on", "note": "Caeso keeps the audience clean and the party contained." }
+    {
+      "slug": "aide-caeso-vibius",
+      "relation": "s’appuie sur",
+      "note": "Caeso garde les audiences propres."
+    },
+    {
+      "slug": "legate-serena-aquilios",
+      "relation": "rivale au Conseil",
+      "note": "Elle compte en soldats, lui en voix."
+    }
   ],
-  "tags": ["Act III", "Elder Council", "Politics", "Patron"]
+  "tags": [
+    "Acte III",
+    "Conseil des Anciens",
+    "Politique",
+    "Commanditaire"
+  ],
+  "scenarios": [
+    "act-iii/the-weight-of-thrones",
+    "act-iii/the-rumor-of-walk-brass",
+    "act-iv/resolution-activation-or-failure"
+  ]
 }
-

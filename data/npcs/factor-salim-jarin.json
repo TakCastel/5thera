@@ -1,30 +1,72 @@
 {
   "slug": "factor-salim-jarin",
-  "name": "Caravan Factor Salim Jarin",
-  "race": "Redguard",
-  "faction": "Independent",
-  "roles": ["Caravan factor", "Contact (Sentinel)"],
-  "firstAppearance": { "act": "II", "location": "Sentinel (docks / counting-houses / back rooms)" },
-  "summary": "A route-minded fixer who understands ports better than prayers. Salim trades in logistics: who shipped what, which guard can be bribed, and which questions will get you killed if asked in daylight.",
-  "appearance": "Sun-worn coat, ledgers with sand in the spine, rings that look decorative until they don’t.",
-  "personality": ["Practical", "Cautious", "Generous only when it’s smart"],
-  "goals": ["Keep routes open", "Stay ahead of patrols and politics", "Turn danger into profit without bleeding"],
+  "name": "Courtier Salim Jarin",
+  "race": "Rougegarde",
+  "faction": "Indépendant",
+  "roles": [
+    "Courtier en caravanes",
+    "Contact à Sentinelle"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Sentinelle (quais et comptoirs)"
+  },
+  "summary": "Il sait qui a expédié quoi, quel garde s’achète et quelle question ne se pose pas en plein jour. Salim gagne sa vie avec des itinéraires. Il aide quand il y trouve son compte, et parfois un peu avant.",
+  "appearance": "Manteau passé au soleil, registres pleins de sable, bagues qui servent aussi de sceaux.",
+  "voix": "Jovial tant qu’il y a du monde. Il baisse la voix pour les chiffres, jamais pour les menaces.",
+  "personality": [
+    "Pratique",
+    "Prudent",
+    "Généreux quand c’est malin"
+  ],
+  "goals": [
+    "Garder ses routes ouvertes",
+    "Rester en avance sur les patrouilles et les Maisons",
+    "Tirer profit du danger sans y laisser sa peau"
+  ],
   "secrets": [
-    "He has seen Thalmor agents near the docks buying ‘harmless curiosities.’",
-    "He knows a warehouse where whispers happen instead of inventory."
+    "Des caisses de pièces dwemers sont passées par son quai, déclarées comme chaudrons. Il a signé sans ouvrir.",
+    "Il loue l’entrepôt des Trois Jarres à une société qui n’existe pas."
   ],
   "useInPlay": [
-    "A contact for travel, cover, and rumor networks.",
-    "Can broker introductions—but expects payment in coin or favors."
+    "Le contact des PJ si la campagne passe par Sentinelle.",
+    "Il propose de cacher le dossier dans un chargement de sel : une protection contre les fouilles, et un gage pour lui.",
+    "Contre lui, Discours DD 13. Un service rendu vaut mieux qu’une bourse."
   ],
   "hooks": [
-    "He offers a job that doubles as cover: guard a caravan through a pass, escort a courier, or reclaim stolen goods.",
-    "He can identify a seal or signet and explain its real meaning in the city."
+    "Il reconnaît un cachet et sait qui l’emploie en ville.",
+    "À la fin du scénario 5, il fournit mules, cordes et vivres : aucun test pour aller à la ruine."
   ],
   "connections": [
-    { "slug": "caravan-master-razzir", "relation": "business", "note": "Trades routes, warnings, and quiet favors." },
-    { "slug": "agent-vaelor", "relation": "watched by", "note": "Has felt ‘polite attention’ near the docks." }
+    {
+      "slug": "caravan-master-razzir",
+      "relation": "en affaires",
+      "note": "Ils échangent des routes et des avertissements."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "surveillé par lui",
+      "note": "Cet « acheteur d’antiquités » n’achète jamais au bon prix."
+    },
+    {
+      "slug": "bookseller-nahla-bint-sahir",
+      "relation": "en affaires",
+      "note": "Elle a les noms, il a les bateaux."
+    },
+    {
+      "slug": "guide-yara-stonepath",
+      "relation": "la recommande",
+      "note": "Il envoie chez elle les clients qui veulent éviter les bornes."
+    }
   ],
-  "tags": ["Act II", "Sentinel", "Investigation", "Contact"]
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Acte II",
+    "Sentinelle",
+    "Enquête",
+    "Contact"
+  ]
 }
-

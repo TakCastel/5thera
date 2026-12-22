@@ -1,30 +1,74 @@
 {
   "slug": "vault-warden-hestor-valens",
   "name": "Hestor Valens",
-  "race": "Imperial",
-  "faction": "Empire",
-  "roles": ["Vault warden", "Depot custodian", "Procedure loyalist"],
-  "firstAppearance": { "act": "III", "location": "Vilverin depot annex (Ayleid ruin)" },
-  "summary": "A warden who believes procedure is the last thin wall between an empire and chaos. Hestor is not a villain; he is a man trained to treat exceptions as threats, even when the world is ending.",
-  "appearance": "Stamped keys on a chain, clean gloves that never touch stone directly, a face that has learned to say ‘no’ politely for a living.",
-  "personality": ["Rigid", "Calm under pressure", "Easily offended by improvisation"],
-  "goals": ["Protect the sealed depot", "Avoid scandal and blame", "Follow lawful orders even when they are contradictory"],
+  "race": "Impérial",
+  "faction": "Administration impériale",
+  "roles": [
+    "Gardien du dépôt de Vilverin",
+    "Teneur de registre"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "Le dépôt impérial de Vilverin, ruine ayléide"
+  },
+  "summary": "Il garde seul, avec deux recrues, un dépôt que l’Empire préfère oublier. Il croit que la procédure est la dernière cloison entre l’ordre et le chaos. Il peut enfreindre une consigne si on l’en convainc, mais il n’écrira jamais une ligne fausse dans son registre.",
+  "appearance": "Un trousseau de clés numérotées à la ceinture, des gants propres qui évitent de toucher la pierre, un visage habitué à refuser poliment.",
+  "personality": [
+    "Rigide",
+    "Calme",
+    "Vexé par l’improvisation"
+  ],
+  "goals": [
+    "Protéger le dépôt",
+    "Ne pas porter la faute d’un autre",
+    "Suivre les ordres, même quand ils se contredisent"
+  ],
   "secrets": [
-    "He knows the depot exists because it was created to hide inconvenient artifacts, not to store them safely.",
-    "He has received two orders with conflicting seals and is choosing the one that keeps him alive."
+    "Le dépôt sert à cacher des objets gênants, et personne ne s’est soucié de leur sécurité.",
+    "Il a reçu deux ordres contraires et attend que quelqu’un l’aide à choisir. L’un des sceaux est faux.",
+    "Un visiteur muni d’un laissez-passer du bastion a examiné la bride la veille."
   ],
   "useInPlay": [
-    "A social and procedural obstacle that can be moved by leverage, credibility, or careful theft.",
-    "A witness who will remember names if the party makes a mess."
+    "Un obstacle qu’on lève par la parole, par une preuve ou par un vol discret.",
+    "Respecté, il montre la signature du visiteur, qui penche à gauche.",
+    "Contourné, il note les noms des PJ, et l’agent Vaelor lira la page."
   ],
   "hooks": [
-    "He can quietly reveal who issued the conflicting seal orders, pointing at an internal leak.",
-    "He can later become a liability if the party humiliates him in front of subordinates."
+    "Le faux sceau remonte jusqu’à Vaelor et prouve qu’il y a une fuite.",
+    "Humilié devant ses recrues, il témoignera contre les PJ si on l’interroge."
   ],
   "connections": [
-    { "slug": "aide-caeso-vibius", "relation": "reports to", "note": "Caeso’s network of quiet containment." },
-    { "slug": "agent-vaelor", "relation": "targeted by", "note": "Polite questions that feel like pressure." }
+    {
+      "slug": "aide-caeso-vibius",
+      "relation": "lui rend compte",
+      "note": "L’ordre authentique porte sa signature."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "manipulé par lui",
+      "note": "Il l’a pris pour un inspecteur très bien élevé."
+    },
+    {
+      "slug": "saboteur-lucan-meroval",
+      "relation": "l’a laissé entrer",
+      "note": "Ses papiers étaient en règle."
+    }
   ],
-  "tags": ["Act III", "Empire", "Ayleid", "Vilverin"]
+  "tags": [
+    "Acte III",
+    "Empire",
+    "Ayléides",
+    "Vilverin"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "Ne se bat que pour défendre son registre."
+  },
+  "voix": "Il vouvoie, cite des numéros d’article et marque un temps avant de dire non.",
+  "scenarios": [
+    "act-iii/dawn-of-cyrodiil"
+  ]
 }
-

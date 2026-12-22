@@ -1,24 +1,68 @@
 {
   "slug": "mercenary-mage-linneve",
   "name": "Linneve",
-  "race": "Breton",
-  "faction": "Independent",
-  "roles": ["Battlemage", "Illusionist"],
-  "firstAppearance": { "act": "II", "location": "Mountain choke point outside the Hollow Brass" },
-  "summary": "A minor battlemage hired for control rather than spectacle. Linneve uses smoke, light tricks, and nerve. She is there to split attention, isolate the carrier, and keep the fight short.",
-  "appearance": "Travel robe under light armor, a small charm pouch, calm hands that move like habit.",
-  "personality": ["Quiet", "Focused", "Pragmatic"],
-  "goals": ["Help retrieve the artifact", "Avoid prolonged combat", "Stay alive and paid"],
-  "secrets": ["She can recognize the ‘note’ of aetherium when it’s near."],
+  "race": "Bretonne",
+  "faction": "Indépendante",
+  "roles": [
+    "Mage de bataille",
+    "Illusionniste"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Le goulet, à la sortie de l’Airain creux"
+  },
+  "summary": "Linneve est payée pour raccourcir les combats. Un rideau de fumée, une lumière au mauvais endroit, et le porteur se retrouve seul. Elle entend aussi l’éthérium, ce qui la rend précieuse et l’empêche de dormir.",
+  "appearance": "Une robe de voyage sous une armure légère, une bourse de charmes à la ceinture, du coton dans l’oreille gauche.",
+  "personality": [
+    "Discrète",
+    "Concentrée",
+    "Curieuse malgré elle"
+  ],
+  "goals": [
+    "Aider à récupérer les reliques",
+    "Éviter que le combat dure",
+    "Comprendre la note qu’elle entend"
+  ],
+  "secrets": [
+    "Elle perçoit le bourdon de l’éthérium à moins de dix pas, et un leurre ne la trompe pas si le vrai fragment est là.",
+    "Elle a deviné que Cassian leur cache une partie du contrat. Elle attend qu’il en parle."
+  ],
   "useInPlay": [
-    "Adds Elder Scrolls flavor without turning the ambush into a wizard duel.",
-    "Creates tactical pressure via smoke and misdirection."
+    "Fumée au premier tour : -2 à toutes les attaques à distance, Tomas compris.",
+    "Elle peut mentir à son capitaine et se taire sur le fragment, si on lui propose de l’étudier.",
+    "Se rend si on l’atteint au contact."
   ],
   "hooks": [
-    "If captured, she can reveal the mercenaries were hired on a schedule.",
-    "She can drop a small charm or note that points back to the city network."
+    "Capturée, elle raconte le contrat : une date limite, un relais, un courrier aux gants neufs.",
+    "Libre et curieuse, elle peut écrire aux PJ des mois plus tard : elle entend la même note, plus forte, du côté de la mer."
   ],
-  "connections": [{ "slug": "mercenary-captain-cassian-vel", "relation": "works for", "note": "Respects his caution." }],
-  "tags": ["Act II", "Antagonist", "Magic", "Ambush"]
+  "connections": [
+    {
+      "slug": "mercenary-captain-cassian-vel",
+      "relation": "sous ses ordres",
+      "note": "Respecte sa prudence, moins ses silences."
+    },
+    {
+      "slug": "mercenary-archer-tomas-rell",
+      "relation": "équipier",
+      "note": "Le seul qui la laisse dormir quand le bourdon s’arrête."
+    }
+  ],
+  "tags": [
+    "Acte II",
+    "Antagoniste",
+    "Magie",
+    "Embuscade"
+  ],
+  "stats": {
+    "garde": 13,
+    "attaque": 14,
+    "sante": 12,
+    "degats": "1d10",
+    "note": "Reste à distance. Fumée au premier tour."
+  },
+  "voix": "Douce, un peu en retard sur la conversation, la tête penchée vers un bruit que les autres n’entendent pas.",
+  "scenarios": [
+    "act-ii/courtesy-of-steel"
+  ]
 }
-

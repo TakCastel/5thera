@@ -1,30 +1,75 @@
 {
   "slug": "sergeant-dalia-cassia",
-  "name": "Sergeant Dalia Cassia",
-  "race": "Imperial",
-  "faction": "Imperial Legion",
-  "roles": ["Sergeant", "Night watch lead"],
-  "firstAppearance": { "act": "I", "location": "Imperial border fortress (evidence locker / corridors)" },
-  "summary": "A field sergeant assigned to an underfunded fort. She has no luxury for heroics—only for decisions. On the night of the raid, she sometimes chooses pragmatism: save lives, open a door, let \"criminals\" slip away if it prevents a massacre.",
-  "appearance": "Armor repaired too many times, soot-smeared face, hair pulled tight, a soldier’s stare that has counted too many bodies.",
-  "personality": ["Clear-eyed", "Hard but not cruel", "Protective of the wounded"],
-  "goals": ["Evacuate survivors", "Delay the Thalmor without dying", "Avoid being handed the blame"],
+  "name": "Sergente Dalia Cassia",
+  "race": "Impériale",
+  "faction": "Légion impériale",
+  "roles": [
+    "Sergente",
+    "Cheffe de la garde de nuit"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Fort Brisegrès, devant les casiers"
+  },
+  "summary": "Elle a compris avant tout le monde que le fort était perdu. Elle ne cherche plus qu’à sortir ses blessés, et elle est prête à laisser filer des prisonniers pour y arriver.",
+  "appearance": "Armure réparée trop de fois, visage noir de suie, cheveux noués avec une lanière de fourreau.",
+  "voix": "Voix rauque, phrases franches. Elle dit tout haut ce qu’elle va faire semblant d’ignorer.",
+  "personality": [
+    "Lucide",
+    "Dure sans être cruelle",
+    "Protectrice envers ses blessés"
+  ],
+  "goals": [
+    "Évacuer les survivants",
+    "Retarder le Thalmor sans y laisser ses hommes",
+    "Ne pas porter la faute des autres"
+  ],
   "secrets": [
-    "She has seen off-the-books orders pass across the commander’s desk.",
-    "She knows where the secondary-exit keyring is kept."
+    "Elle a vu passer des ordres hors registre sur le bureau de Varo.",
+    "C’est elle qui tient le registre des morts. Elle peut y inscrire qui elle veut."
   ],
   "useInPlay": [
-    "May grant access to the evidence locker if the PCs help move the wounded.",
-    "Can become an ambiguous witness: she won’t necessarily betray them, but she will remember."
+    "Si les PJ portent ses blessés, elle ouvre les casiers et les déclare morts : l’avis de recherche ne donne plus leurs noms.",
+    "Si elle survit à l’acte I, elle revient au scénario 9, puis assure la sécurité au 11."
   ],
   "hooks": [
-    "If she survives, she can send a discreet message: someone in command is asking questions.",
-    "She can recognize a Thalmor-made blade or sigil later."
+    "Un billet rejoint les PJ après l’acte I : quelqu’un du Conseil est venu vérifier la liste des morts.",
+    "Elle seule peut un jour prouver qu’ils étaient détenus à Brisegrès."
   ],
   "connections": [
-    { "slug": "captain-rorik-varo", "relation": "subordinate", "note": "Respects him, but doubts his choices." },
-    { "slug": "justiciar-larethil", "relation": "enemy", "note": "Understands the raid isn’t 'random chaos'." }
+    {
+      "slug": "captain-rorik-varo",
+      "relation": "sous les ordres de",
+      "note": "Elle le respecte et doute de ses choix."
+    },
+    {
+      "slug": "justiciar-larethil",
+      "relation": "ennemie",
+      "note": "Elle a vu une opération préparée, là où d’autres parleront de bandits."
+    },
+    {
+      "slug": "captain-olvar-reet",
+      "relation": "sous ses ordres à Anvil",
+      "note": "Il lui confie les postes où il faut rester debout."
+    }
   ],
-  "tags": ["Act I", "Fortress", "Imperial", "Ally (possible)"]
+  "tags": [
+    "Acte I",
+    "Acte III",
+    "Fort Brisegrès",
+    "Empire",
+    "Alliée possible"
+  ],
+  "scenarios": [
+    "act-i/prison-escape",
+    "act-iii/storm-over-cyrodiil",
+    "act-iii/dawn-of-cyrodiil"
+  ],
+  "stats": {
+    "garde": 12,
+    "attaque": 13,
+    "sante": 12,
+    "degats": "1d8",
+    "note": "Se bat pour couvrir un blessé, jamais pour poursuivre."
+  }
 }
-

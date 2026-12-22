@@ -1,32 +1,93 @@
 {
   "slug": "archmage-vaelion-sul",
-  "name": "Archmage Vaelion Sul",
-  "race": "Altmer",
-  "faction": "Thalmor (Third Dominion)",
-  "roles": ["Final antagonist", "Void strategist", "Thalmor archmage"],
-  "firstAppearance": "Act IV – The Star Bastion (Finale), Scenario 14: The Aetherius Pylon",
-  "summary": "A Thalmor archmage who arrives on Masser aboard a reanimated Sun Bird to seize the Aetherius Pylon and lock Numidium’s advantage into law.",
-  "appearance": "Tall, immaculate, and unnervingly calm. His robes look ceremonial until you notice they are ward-stitched for vacuum and breach-light. His eyes never blink at the pylon’s rays.",
-  "personality": "Polite, exact, and lethal. He speaks like a report that learned how to sound like prayer.",
+  "name": "Archimage Vaelion Sul",
+  "race": "Haut-Elfe (Altmer)",
+  "faction": "Thalmor",
+  "roles": [
+    "Archimage du Thalmor",
+    "Maître du chantier d’Alinor",
+    "Adversaire principal"
+  ],
+  "firstAppearance": {
+    "act": "IV",
+    "location": "La salle du Pylône d’Aetherius, sur Masser"
+  },
+  "summary": "Il a réuni les éclats du Numidium et relevé un Oiseau du soleil pour atteindre Masser. Avec le Pylône, il compte choisir, parmi toutes les histoires possibles, celle où l’Empire n’a jamais existé. Il pense offrir au monde une correction. Les PJ entendent parler de lui longtemps avant de le rencontrer.",
+  "appearance": "Grand, soigné, d’un calme qui met mal à l’aise. Sa robe de cérémonie est cousue de protections contre le Vide. Il regarde les rayons du Pylône sans cligner des yeux.",
+  "personality": [
+    "Poli",
+    "Exact",
+    "Incapable d’imaginer qu’il se trompe"
+  ],
   "goals": [
-    "Claim the Aetherius Pylon and prevent mortal activation",
-    "Stabilize the Dominion’s reality-working and preserve Numidium’s leverage",
-    "Erase witnesses and turn the moon into a controlled theater"
+    "S’emparer du Pylône d’Aetherius",
+    "Rendre définitive la victoire du Domaine",
+    "Effacer les vies qui le gênent plutôt que de les prendre"
   ],
   "secrets": [
-    "He did not \"find\" the Sun Bird. He resurrected a ruin of one with ritual logistics and forbidden binding.",
-    "His guard is not only protection. They are redundancies for the activation, each carrying a fragment of the pattern."
+    "Il a tiré son Oiseau du soleil d’une ruine et l’a ranimé par des liens interdits. Le vaisseau souffre.",
+    "Chacun de ses gardes porte un morceau du motif d’éveil, au cas où il tomberait.",
+    "Dans l’histoire qu’il prépare, il n’est pas certain d’avoir gardé une place pour ses alliés."
   ],
-  "useInPlay": "Vaelion is the unavoidable end-boss of the lunar act. Run him as a strategist who attacks concentration, steals the aetherium key, and uses the room’s rays as threats and shields.",
+  "useInPlay": [
+    "Annoncez-le tôt : son nom sur le feuillet du scénario 1, sa formule au 7 (« Le ciel n’attend pas les empires. »), sa voix projetée au 9.",
+    "Au scénario 14, il parle d’abord et fait une offre tentante. Il ne ment pas.",
+    "Au combat, il vise ceux qui travaillent sur la machine et cherche à prendre le fragment."
+  ],
   "hooks": [
-    "A Thalmor cipher found earlier bears his signature phrase, a calm line that reads like inevitability.",
-    "Survivors of earlier battles describe a \"silver-voiced archmage\" whose orders sounded like weather."
+    "Vivant à la fin du scénario 14, il se propose pour tenir le Pylône. Ce serait lui livrer le Numidium.",
+    "Mort, il laisse un carnet. Le folio arraché aux notes d’Irius Quill y est plié : il dit le prix du Pylône."
   ],
   "connections": [
-    { "slug": "magister-calara-vorian", "relation": "antagonist", "note": "He treats her as a competent inconvenience." },
-    { "slug": "whisper-agent-silene-noct", "relation": "target", "note": "He would prefer her dead, but prefers her silent." },
-    { "slug": "mananaut-savant-irius-quill", "relation": "counterpart", "note": "He respects Quill’s understanding and wants it contained." }
+    {
+      "slug": "justiciar-larethil",
+      "relation": "son officière",
+      "note": "Elle n’a jamais osé lui demander quelle place il lui réserve."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "son agent",
+      "note": "Il lit ses rapports avec plaisir."
+    },
+    {
+      "slug": "inquisitor-syllandil",
+      "relation": "son fournisseur",
+      "note": "Textes, savants et pièces pour le chantier."
+    },
+    {
+      "slug": "mananaut-savant-irius-quill",
+      "relation": "le tient pour un égal",
+      "note": "Il voudrait l’avoir dans son camp, sous clé."
+    },
+    {
+      "slug": "magister-calara-vorian",
+      "relation": "adversaire",
+      "note": "Une gêne compétente, selon lui."
+    },
+    {
+      "slug": "whisper-agent-silene-noct",
+      "relation": "veut la faire taire",
+      "note": "Elle l’a suivi trois mois avant qu’il ne s’en aperçoive."
+    }
   ],
-  "tags": ["thl", "boss", "moon", "aetherius", "sun-bird", "dominion"]
+  "tags": [
+    "Acte IV",
+    "Thalmor",
+    "Adversaire",
+    "Masser",
+    "Oiseau du soleil"
+  ],
+  "stats": {
+    "garde": 15,
+    "attaque": 16,
+    "sante": 36,
+    "degats": "1d10",
+    "note": "Deux attaques par tour. À la moitié de sa Santé, Garde 13 et Attaque 18. Pylône éveillé : Garde 12."
+  },
+  "voix": "Lente, égale, sans jamais hausser le ton. Il parle de l’avenir au présent.",
+  "scenarios": [
+    "act-iii/storm-over-cyrodiil",
+    "act-iv/the-aetherius-pylon",
+    "act-iv/resolution-activation-or-failure"
+  ]
 }
-

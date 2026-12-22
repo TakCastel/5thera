@@ -1,198 +1,328 @@
-import { BookPage } from '@/components/BookPage'
+import { Adversaires } from '@/components/Adversaires'
+import { ALire } from '@/components/ALire'
+import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
+import { EnJeu } from '@/components/EnJeu'
+import { Pnj } from '@/components/Pnj'
+import { Replique } from '@/components/Replique'
 import { RuleBox } from '@/components/RuleBox'
-import { ScenarioPager } from '@/components/ScenarioPager'
-import { withBasePath } from '@/lib/asset'
-import Image from 'next/image'
-import Link from 'next/link'
-import type { ReactNode } from 'react'
+import { ScenarioPage } from '@/components/ScenarioPage'
+
+export const metadata = { title: 'La Politesse de l’acier' }
 
 export default function Page() {
-  const N = ({ slug, children }: { slug: string; children: ReactNode }) => (
-    <Link href={`/campagne/personnages/${slug}`} className="text-amber-700 hover:underline">
-      {children}
-    </Link>
-  )
-
-  const Quote = ({ children }: { children: ReactNode }) => (
-    <div className="my-4 rounded-md border-l-4 border-amber-600 bg-stone-50 px-4 py-3 text-stone-900 dark:bg-stone-900/50 dark:text-stone-100">
-      <div className="italic leading-relaxed">{children}</div>
-    </div>
-  )
-
   return (
-    <BookPage>
-      <Link href="/campagne/scenarios/act-ii" className="text-amber-600 hover:text-amber-700 mb-4 inline-block">
-        ← Back to Act II
-      </Link>
-
-      <h1 className="page-title-xl">A Courtesy of Steel</h1>
-
-      <div className="my-6">
-        <Image
-          src={withBasePath('/assets/quests/quest-7.png')}
-          alt="Illustration de la quête 7 — A Courtesy of Steel"
-          width={1536}
-          height={1024}
-          className="h-auto w-full rounded-lg border border-stone-200 dark:border-stone-800"
-          priority
-        />
-      </div>
-
-      <BookSection title="Synopsis">
+    <ScenarioPage id="act-ii/courtesy-of-steel">
+      <BookSection title="Situation">
         <p>
-          The party leaves the ruin with weight in their packs and weight in their minds. The Dwemer tablet, the
-          aetherium fragment, the journal, the plates of plans, whatever they managed to carry out of the Hollow Brass,
-          all of it is more than loot. It is proof. It is a key. It is the kind of evidence that makes powerful people
-          stop being patient. This is the first hard promise of Act II. The party is not chasing the plot anymore. The
-          plot is chasing them. The confrontation that follows can become a fight, a bargain with knives behind the
-          smiles, or a desperate escape. The party gets to choose. The ambush does not.
+          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> attend à la sortie de l’Airain creux avec une
+          petite équipe. Il est payé pour rapporter la tablette et l’éthérium avant une date précise. Il a reçu un ordre
+          de plus, qu’il n’a pas montré à ses gens : aucun témoin. Les PJ peuvent se battre, marchander ou filer. En parlant assez longtemps, ils découvriront que le capitaine a lui aussi un problème avec son employeur.
         </p>
       </BookSection>
 
-      <RuleBox title="Read aloud (optional)">
+      <ALire>
         <p>
-          “You come out of the mountain different than you went in. Not stronger, not yet, but heavier. Knowledge does
-          that. It turns you into a target without asking your permission.”
+          L’air froid vous pique les yeux après la chaleur de la ruine. Le sentier descend devant vous entre deux parois,
+          vide, avec une seule pierre fraîchement retournée. À trente pas, un homme sort de l’ombre, les mains bien
+          visibles. Il attend poliment que vous ayez fini de le regarder.
+        </p>
+      </ALire>
+
+      <BookSection title="Avant de jouer">
+        <ul>
+          <li>
+            <strong>L’Avance</strong> fixe la taille de l’équipe. À 2 ou plus, Cassian n’a que{' '}
+            <Pnj slug="mercenary-mage-linneve">Linneve</Pnj> et{' '}
+            <Pnj slug="mercenary-archer-tomas-rell">Tomas Rell</Pnj>. À 1, ajoutez un homme de main. À 0 ou moins,
+            ajoutez-en deux. Avec trois joueurs, retirez un homme de main ou, s’il n’y en a pas, Linneve.
+          </li>
+          <li>
+            <strong>Le visage.</strong> Les PJ qui ont espionné la réunion du scénario 4 reconnaissent le foulard et la
+            chevalière. Laissez-les s’en vanter : Cassian déteste qu’on connaisse son client, et ils gagnent +2 à leur
+            premier test de Discours.
+          </li>
+          <li>
+            <strong>La fatigue.</strong> Les PJ peuvent souffler avant de sortir, s’ils ne l’ont pas fait depuis leur
+            dernier combat.
+          </li>
+          <li>
+            <strong>Le fragment laissé dans la ruine.</strong> Jouez la rencontre dans l’autre sens : Cassian ressort avec
+            lui, et ce sont les PJ qui tiennent le sentier. </li> <li> <strong>Les gens du col.</strong> S’ils ont eu une réponse honnête sur leurs trois guides, un berger veille au-dessus du goulet. Il agit une fois : il fait rouler des pierres (1d8 dégâts à deux cibles), ou il conduit les PJ au relais par l’arrière, et le test de Furtivité pour l’écurie devient inutile. S’ils ont été trompés, personne ne prévient les PJ et le raccourci de l’éboulis est barré : le test de descente passe à DD 14. Un guide vivant, montré à Cassian, donne +2 pour lui dire la vérité sur son client. </li>
+        </ul>
+      </BookSection>
+
+      <RuleBox title="Ce que gagnent les PJ prudents" label="Règle">
+        <p>Trois signes peuvent trahir l’embuscade. Chacun donne un avantage réel.</p>
+        <ul>
+          <li>
+            <strong>La corde bleue coupée.</strong> Les PJ savent qu’on les attend au puits et peuvent choisir une autre
+            sortie. Pas de surprise : Perception DD 12 au lieu de 15 pour l’initiative.
+          </li>
+          <li>
+            <strong>Une empreinte de botte dans la poussière du puits</strong> (Perception DD 12). On peut compter les
+            adversaires.
+          </li>
+          <li>
+            <strong>Un jeton de laiton aux trois plumes, coincé sous une pierre.</strong> C’est le repère de tir de
+            Tomas. Qui le déplace le fait rater sa première flèche.
+          </li>
+        </ul>
+      </RuleBox>
+
+      <BookSection title="Lieux">
+        <ul>
+          <li>
+            <strong>Le puits.</strong> On en sort un par un, les mains occupées. Le pire endroit pour discuter.
+          </li>
+          <li>
+            <strong>Le goulet.</strong> Vingt pas de long, deux de large. À Haltevoie, boue et brouillard : au-delà de
+            dix pas, on tire au jugé. À Sentinelle, pierre sèche et soleil bas : qui tourne le dos à l’ouest éblouit
+            l’autre.
+          </li>
+          <li>
+            <strong>Le perchoir de Tomas.</strong> Une corniche à six mètres, un seul accès, des cailloux qui roulent.
+          </li>
+          <li>
+            <strong>La grande porte.</strong> Elle débouche au-dessus du perchoir. Cassian la croit condamnée.
+          </li>
+          <li>
+            <strong>Le relais du col.</strong> À deux heures en contrebas : une écurie, trois chambres, un veilleur
+            sourd.
+          </li>
+        </ul>
+      </BookSection>
+
+      <BookSection title="Scènes">
+        <BookHeading>1. Choisir sa sortie</BookHeading>
+        <ul>
+          <li>
+            <strong>Par le puits.</strong> Le face-à-face prévu par Cassian. Il parle d’abord, l’arme au fourreau.
+          </li>
+          <li>
+            <strong>Par la grande porte.</strong> Les PJ dominent Tomas. Une Furtivité DD 12 réussie leur donne la
+            première attaque et +1d6 dégâts, ou une position de force pour parler (+2 en Discours).
+          </li>
+          <li>
+            <strong>En restant dedans.</strong> Au bout d’une heure, Cassian descend. Si la ruine est encore sous
+            pression, les Lames et les iris travaillent pour les PJ : chaque piège réarmé met un homme de main hors de
+            combat, ou inflige 1d8 dégâts à l’un des trois autres. Si elle est éteinte, il ne reste que le noir.
+          </li>
+        </ul>
+        <p>
+          Si <Pnj slug="guide-yara-stonepath">Yara</Pnj> guettait et que l’Avance était de 0 ou moins, elle est assise
+          près des mules, sous bonne garde. On lui a donné de l’eau et une couverture. Cassian ne la menace pas. Il
+          mentionne seulement qu’elle est là.
+        </p>
+
+        <BookHeading>2. Les conditions</BookHeading>
+        <Replique de="Cassian Vel">
+          « Cet endroit mange des gens bien. Vous en sortez avec quelque chose : posez-le et rentrez chez vous. On ne me
+          paie pas le sang en supplément. »
+        </Replique>
+        <p>
+          Il veut la tablette et l’éthérium. Il ignore l’existence du journal. Il est pressé : il doit être au relais
+          avant l’aube, où un courrier l’attend avec le solde. Il écoute tant que personne ne bouge, et propose de
+          fouiller les sacs « pour gagner du temps ». Ce qu’il peut accepter :
+        </p>
+        <ul>
+          <li>
+            <strong>Un leurre</strong> (Discours DD 14). Un cristal, un morceau de laiton, une bonne histoire. Linneve
+            entend le bourdon de l’éthérium à moins de dix pas : tenez le fragment loin d’elle, ou occupez-la.
+          </li>
+          <li>
+            <strong>Une copie de la tablette.</strong> Une demi-heure de fusain, sans test. Il jurera que l’original était en morceaux. Le Thalmor
+            connaîtra la route de Masser.
+          </li>
+          <li>
+            <strong>Le fragment contre la vie, la tablette gardée.</strong> Sans test. Il empoche et part. Les PJ peuvent le
+            reprendre au relais.
+          </li>
+          <li>
+            <strong>La vérité sur son client</strong> (Discours DD 14). Montrer l’ordre de Vaelion Sul, le feuillet (c),
+            ou raconter ce qu’on a fait des trois guides. Il comprend que sa propre équipe figure parmi les témoins. Il
+            demande une minute, et il la passe à regarder Tomas et Linneve.
+          </li>
+        </ul>
+        <p>
+          <strong>L’ordre caché.</strong> Quand le mot « témoin » est prononcé, Cassian touche la poche de sa veste
+          (Perception DD 13). La lettre peut être volée pendant la fouille. Lue à voix haute, elle met fin à la
+          discussion : Tomas baisse son arc, Linneve recule d’un pas, et Cassian se retrouve seul avec eux tous.
+        </p>
+        <Replique de="L’ordre, sous le cachet aux trois plumes">
+          « Reprenez la tablette. Préservez l’éthérium. Ne laissez aucun témoin capable de parler. Le ciel n’attend pas
+          les empires. V. S. »
+        </Replique>
+
+        <BookHeading>3. Ce qui casse la discussion</BookHeading>
+        <p>
+          Un PJ dégaine, Linneve reconnaît la note, un homme de main avance trop vite, ou le soleil touche la crête et
+          Cassian n’a plus le temps. Il prévient toujours, d’un mot : « Dommage. »
+        </p>
+        <p>
+          <strong>Leur plan.</strong> Tomas tire sur celui qui porte la tablette, dans les jambes. Il a pour consigne de
+          ne tuer personne, sauf si le porteur s’enfuit. Linneve lance un rideau de fumée au premier tour : -2 aux
+          attaques à distance pour tout le monde, Tomas compris. Cassian traverse la fumée et va droit au sac.
+        </p>
+
+        <BookHeading>4. Tenir, passer ou disparaître</BookHeading>
+        <ul>
+          <li>
+            <strong>Se battre.</strong> Dans le goulet, deux personnes tiennent de front. Rejoindre Tomas demande un tour
+            et un Athlétisme DD 12 ; au contact, il jette son arc et se rend. Une pierre poussée du haut inflige 1d8
+            dégâts à deux cibles. Cassian siffle la retraite quand il tombe à 11 de Santé ou moins, ou quand Linneve et
+            Tomas sont hors de combat. Il repart avec ses blessés. Qui le poursuit doit abandonner les siens.
+          </li>
+          <li>
+            <strong>Fuir.</strong> Par l’éboulis, tout droit : test de groupe, un seul jet par PJ. On passe, et on paie
+            si l’on échoue. Yara, si elle est libre, connaît la descente (+2).
+          </li>
+          <li>
+            <strong>Se rendre.</strong> C’est aussi ce qui arrive si tous les PJ tombent. Cassian prend ce qu’il est venu chercher, fait ligoter les PJ fait panser ceux qui sont à terre et laisse un couteau planté dans le sol, à dix minutes de contorsions. Tomas demande pourquoi tant de soin. « Parce que je
+            sais compter les jours », répond le capitaine.
+          </li>
+        </ul>
+
+        <BookHeading>5. Le relais avant l’aube (si quelque chose a été perdu)</BookHeading>
+        <p>
+          Cassian y attend le courrier du Thalmor, un jeune Altmer aux gants neufs. L’objet est dans une sacoche, sur la
+          table entre eux. Le courrier demande des nouvelles des témoins. Cassian demande d’abord son argent. Les PJ
+          disposent de l’heure qui précède l’aube.
+        </p>
+        <ul>
+          <li>
+            <strong>Voler la sacoche</strong> par l’écurie (Furtivité DD 13, ou Vol à la tire DD 14 dans la salle).
+          </li>
+          <li>
+            <strong>Racheter le contrat.</strong> Cassian accepte cent septims, ou un service qu’il réclamera un jour. Il
+            pose son verre et sort prendre l’air. Le courrier reste seul, avec deux soldats.
+          </li>
+          <li>
+            <strong>Attendre et suivre le courrier.</strong> Il rejoint une escorte de quatre soldats au matin. On
+            apprend où partent les caisses, l’objet s’en va.
+          </li>
+        </ul>
+      </BookSection>
+
+      <RuleBox title="Cassian, un adversaire à garder en vie" label="Conseil">
+        <p>
+          Il respecte les conditions qu’il annonce et ne garde pas de rancune. Il n’a pas exécuté la
+          dernière ligne de l’ordre, et son employeur finira par le savoir. S’il survit, il reparaît à Anvil, au scénario 9 : aux côtés des PJ s’ils l’ont épargné ou lui ont dit la vérité, avec la troupe qui vise l’entrepôt s’ils l’ont humilié.
         </p>
       </RuleBox>
 
-      <BookSection title="The setup">
+      <EnJeu
+        tests={[
+          {
+            situation: 'Flairer l’embuscade à la sortie',
+            competence: 'Perception',
+            dd: '15 (12 si prévenus)',
+            reussite: 'Le PJ voit l’arc avant que l’archer ne le voie et agit avant l’ennemi.',
+            echec: 'Il agit après lui, en terrain découvert.'
+          },
+          {
+            situation: 'Vendre un leurre à Cassian',
+            competence: 'Discours',
+            dd: 14,
+            reussite: 'Il paie le prix de sa hâte : un jour complet avant qu’il ne comprenne.',
+            echec: 'De 1 à 4 points, il prend le leurre et exige une page des plans en plus. Au-delà, il sourit, et Linneve lève la main.'
+          },
+          {
+            situation: 'Subtiliser l’ordre pendant la fouille',
+            competence: 'Vol à la tire',
+            dd: 14,
+            reussite: 'La lettre change de poche. À vous de choisir quand la lire.',
+            echec: 'De 1 à 4 points, le PJ n’en arrache que la signature et le cachet. Au-delà, Cassian lui tient le poignet.'
+          },
+          {
+            situation: 'Dévaler l’éboulis',
+            competence: 'Athlétisme ou Survie (test de groupe)',
+            dd: 12,
+            reussite: 'Les mercenaires renoncent au premier virage.',
+            echec: 'Ils passent aussi. Chaque PJ qui a raté choisit : 1d6 dégâts, ou son sac resté là-haut. La tablette et le fragment sont dans un sac.'
+          },
+          {
+            situation: 'Retourner Tomas ou Linneve',
+            competence: 'Discours',
+            dd: '13 (sans test avec l’ordre en main)',
+            reussite: 'L’un des deux refuse de continuer et quitte le goulet.',
+            echec: 'Il hésite un tour, puis fait son travail. Cassian a noté l’hésitation.'
+          }
+        ]}
+      />
+
+      <Adversaires
+        liste={[
+          {
+            nom: 'Cassian Vel',
+            sante: 22,
+            garde: 14,
+            attaque: 14,
+            degats: '1d8',
+            note: '2 attaques. Se retire à 11 de Santé ou moins.'
+          },
+          {
+            nom: 'Linneve',
+            sante: 12,
+            garde: 13,
+            attaque: 14,
+            degats: '1d10',
+            note: 'Fumée au premier tour, puis éclairs à distance. Se rend si on l’atteint au contact.'
+          },
+          {
+            nom: 'Tomas Rell',
+            sante: 12,
+            garde: 12,
+            attaque: 13,
+            degats: '1d8',
+            note: 'Sur la corniche, +2 en Garde contre les tirs. Vise les jambes du porteur.'
+          },
+          {
+            nom: 'Homme de main',
+            nombre: '0 à 2, selon l’Avance',
+            sante: 8,
+            garde: 11,
+            attaque: 11,
+            degats: '1d6',
+            note: 'Fuit à la moitié de sa Santé.'
+          },
+          {
+            nom: 'Soldat du Thalmor',
+            nombre: '2, au relais',
+            sante: 12,
+            garde: 12,
+            attaque: 13,
+            degats: '1d8',
+            note: 'Escorte du courrier. Ne négocie pas.'
+          }
+        ]}
+      />
+
+      <BookSection title="Fin et suites">
+        <Replique de="Cassian Vel, s’il est en état de parler">
+          « Fuyez si vous voulez. Ça me confirme juste que vous savez ce que ça vaut. »
+        </Replique>
+        <ul>
+          <li>
+            <strong>Victoire.</strong> Les PJ gardent tout et trouvent l’ordre signé V. S., preuve utile à la Cité
+            impériale. S’il a dû filer, Cassian a laissé tomber sa veste, et la lettre avec.
+          </li>
+          <li>
+            <strong>Marché conclu.</strong> Les PJ sont libres et le Thalmor sait une partie de la vérité. Si la tablette ou sa copie est partie, l’archimage connaît la route : au scénario 14, il agit avant les PJ au premier tour.
+          </li>
+          <li>
+            <strong>Fuite.</strong> Cassian n’a pas l’air fâché. Il note leur direction sur une ardoise. L’ordre reste dans sa poche. Pour que la formule de Vaelion soit connue quand même, le message du contact, plus bas, cite un billet saisi en ville : « Le ciel n’attend pas les empires. » </li>
+          <li>
+            <strong>Tout est perdu, même après le relais.</strong> Le journal est toujours là, puisque Cassian ne le
+            cherchait pas. Le fragment voyage avec les convois du Thalmor et reparaît au port d’Anvil, au scénario 9. La tablette est perdue : le journal et les archives la remplaceront, au prix d’une vérification plus difficile au scénario 10.
+          </li>
+        </ul>
         <p>
-          Start planting danger before the party ever reaches daylight. Not loud hints, the kind that reward attention.
-          A boot print in dust that doesn’t match their tread. A cut rope that looks recent. A smear of blood on a brass
-          edge that none of them left. An oil rag that smells wrong for a mountain ruin. A small brass token wedged under
-          a stone, etched with a sigil that feels familiar if they handled sealed papers in the city.
-          If the party notices, let them feel clever. It does not remove the ambush. It changes the tone. Surprise
-          becomes tension, and tension feels fair.
+          Dans la vallée, le contact envoie son dernier conseil : personne ici ne sait lire ces plans jusqu’au bout. Le
+          Synode et le Collège des Murmures en sont peut-être capables, et tous deux ont leur siège à la Cité impériale.
+          C’est la fin de l’acte II : chaque PJ gagne +1 à une compétence utilisée avec enjeu, puis un +1 de plus.
         </p>
       </BookSection>
-
-      <BookSection title="The ambush site">
-        <p>
-          Outside the ruin, the mountain air is thin and cold. The sky is too big. The exit path funnels through a
-          choke point that nature already designed for a kill. A broken stone arch that forces you single file. A narrow
-          ledge where the cliff steals your footing. A shallow ravine lined with scrub that offers cover to anyone above.
-          The path ahead looks empty. That is the point. The silence you feel is not peace. It is people holding their
-          breath.
-        </p>
-      </BookSection>
-
-      <BookSection title="The antagonists">
-        <p>
-          These are not Justiciars in public authority. These are hired hands, plausibly deniable, paid to retrieve and
-          forget. Their leader is <N slug="mercenary-captain-cassian-vel">Captain Cassian Vel</N>. Practical. Intelligent. Careful. He does not want a fight
-          unless he is sure he wins.
-        </p>
-        <p>
-          He brings a small team. Enough to control a choke point, not enough to look like an army. A bow on high
-          ground. A shield to pin the path. A minor battlemage or illusionist to blur sight and split attention. Use{' '}
-          <N slug="mercenary-mage-linneve">Linneve</N> if you want the magic to feel precise, and <N slug="mercenary-archer-tomas-rell">Tomas Rell</N> if you want the archer to feel
-          patient rather than loud. If you want a Thalmor scent without a Thalmor presence, give{' '}
-          <N slug="mercenary-captain-cassian-vel">Cassian</N> a sealed instruction letter with a private wax mark. Or let his people use
-          phrases like “our patron” and “the schedule,” the way someone speaks when they are part of a larger machine.
-        </p>
-      </BookSection>
-
-      <BookSection title="How to run it">
-        <p>
-          The goal is stakes without a single forced outcome. The ambush presents three viable options: fight, bargain,
-          or escape. All three should feel dangerous. All three should feel like choices with consequences. The party is
-          tired. Resources are low. That is the tension. The terrain is their counterweight, and the mercenaries have
-          one blind spot. They do not know exactly what the party has, only that it is valuable.
-          Do not replay the long chase from Act I. If there is running here, keep it short, brutal, and decisive. The
-          focus is the confrontation and what it says about the world.
-        </p>
-      </BookSection>
-
-      <BookSection title="Play sequence (beats)">
-        <h3 className="text-xl font-bold mt-2">Beat 1: The reveal</h3>
-        <p>
-          The party clears the threshold and gets their first breath of outside. Then the breath is taken away. A
-          figure steps into view on the path ahead, weapon lowered, posture relaxed. Two more shapes appear higher on
-          the rocks. An archer’s silhouette. A glint of steel. A quiet shimmer in the air that could be cold, or magic.
-        </p>
-        <Quote>
-          <N slug="mercenary-captain-cassian-vel">Captain Cassian Vel</N> : “That place chews up good people. You came out carrying something. Hand it over and you walk
-          away. I don’t get paid extra for blood.”
-        </Quote>
-        <p>
-          Let them speak. This is an ultimatum, not an instant slaughter. If you want to reward careful parties, this is
-          where the earlier hints matter. They knew it was coming. Now they see the shape of it.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 2: The terms</h3>
-        <p>
-          <N slug="mercenary-captain-cassian-vel">Cassian</N> offers a deal that is almost reasonable, which is what makes it insulting. He is offering to let them live
-          if they give up the thing that makes them matter. He will take coin. He will take a decoy if it is convincing.
-          He will accept a partial truth if it buys time. He will also search them if he thinks he can do it safely.
-          This is where social play shines inside a combat setup. Let Deception work. Let Perception notice who flinches
-          when the aetherium hums. Let the party propose a con that works halfway. Halfway is valuable here. If you want
-          an old character to echo in the moment, use <N slug="guide-yara-stonepath">Yara Stonepath</N> as a reminder that mountains have rules. She doesn’t need to be present.
-          She can be the voice in the party’s head that says, quietly, “Don’t negotiate where you can’t stand.”
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 3: The trigger</h3>
-        <p>
-          Something breaks the negotiation. The party chooses violence. <N slug="mercenary-mage-linneve">Linneve</N> recognizes the aetherium note in the air. A mercenary steps forward too fast.
-          Or <N slug="mercenary-captain-cassian-vel">Cassian</N> decides time is more valuable than words. When it triggers, make the first seconds count. Cover matters. Elevation matters.
-          The ruin entrance matters.
-          The mercenaries should have a clear tactic. Two pin the path. One flanks. <N slug="mercenary-archer-tomas-rell">Tomas</N> pressures whoever carries the key item. The mage throws smoke or a small illusion to split
-          attention. They are not trying to kill everyone. They are trying to isolate the one who holds the tablet or
-          fragment.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 4: Choice point</h3>
-        <p>
-          This is where you make all three options real. If the party fights, let terrain decide the fight. A ledge
-          becomes a weapon. A dropped rock becomes cover. The choke point becomes a funnel the mercenaries cannot widen
-          without exposing themselves. If the party escapes, keep it decisive. Retreat back into the outer corridors and
-          trigger one remaining trap on purpose. Use a narrow maintenance crawlspace that armored mercenaries cannot
-          follow quickly. Kick a loose shelf of stone to create a short rockslide that buys a minute. If the party
-          bargains, let them pay with something that creates consequences. A copied page from the journal. A false
-          fragment. A promise of a future exchange. If it works, it works because{' '}
-          <N slug="mercenary-captain-cassian-vel">Cassian</N> believes the machine behind him will reward speed more than perfection.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 5: Proof of stakes</h3>
-        <p>
-          End with a message that feels like a door closing. If the party wins, let them find proof on <N slug="mercenary-captain-cassian-vel">Cassian</N>. A sealed instruction letter. Payment tokens. A route note using the same keywords they heard in the
-          city. A line that turns the stomach: “Retrieve the tablet. Preserve the aetherium. Leave no witnesses who can
-          speak.”
-        </p>
-        <p>
-          If the party flees, let them look back once and see <N slug="mercenary-captain-cassian-vel">Cassian</N> calmly marking direction on a slate. Not angry, not dramatic. Methodical. If they bargain, let them notice
-          the private wax mark on his ring and understand the deal is being recorded and will be used. If you want a
-          recurring antagonist, let <N slug="mercenary-captain-cassian-vel">Cassian</N> survive. He becomes the party’s shadow. Not always present. Always possible.
-        </p>
-      </BookSection>
-
-      <BookSection title="Rewards and consequences">
-        <p>
-          The party should keep the main artifact unless they choose otherwise. This is the campaign’s engine. They can
-          still pay a cost for keeping it. Wounds. Lost gear. Time. A compromised route. If they lose an item, do not end
-          the story. Make it a reversal. Now they have to retrieve it from a safehouse, intercept a caravan, or strike a
-          deal with the mage order. Loss becomes a new hook.
-        </p>
-      </BookSection>
-
-      <BookSection title="Ending">
-        <p>
-          End on motion and clarity, not cleanup. The mountain behind them holds the ruin in silence again, but the
-          silence is different now. It isn’t forgotten. It has been touched, and that means it has been noticed. They
-          hold something crucial, and the world has started to act like it.
-        </p>
-        <Quote>
-          <strong>Final line (pick one):</strong> “Run if you want. It just tells me you know it matters.”
-          <br />
-          <strong>
-            <N slug="mercenary-captain-cassian-vel">Captain Cassian Vel</N>
-          </strong>
-        </Quote>
-      </BookSection>
-
-      <ScenarioPager currentHref="/campagne/scenarios/act-ii/courtesy-of-steel" />
-    </BookPage>
+    </ScenarioPage>
   )
 }
-

@@ -1,156 +1,150 @@
-'use client'
-
-import { forwardRef } from 'react'
-import type { PlayerCharacter } from '@/lib/character-creation'
 import {
-  getRaceById,
-  getSubRaceById,
-  getDisplayRaceName,
-  getSkillById,
-  getSkillLevel,
-  deduceClass,
   SKILLS,
+  SKILL_CATEGORIES,
+  WEAPON_TYPES,
+  getCharacterClassName,
+  getComposure,
+  getDisplayRaceName,
+  getMaxHealth,
+  getMaxMagic,
+  getRaceById,
+  getSkillLevel,
+  getSkillValue,
+  type PlayerCharacter,
 } from '@/lib/character-creation'
 
-const SKILL_SECTIONS = [
-  { id: 'Martial', name: 'Guerrier' },
-  { id: 'Furtivité', name: 'Voleur' },
-  { id: 'Magie', name: 'Magie' },
-] as const
-
-interface CharacterSheetProps {
-  character: PlayerCharacter
-  className?: string
+export function SheetTitle({ children }: { children: React.ReactNode }) {
+  return <h3 className="character-sheet-title">{children}</h3>
 }
 
-export const CharacterSheet = forwardRef<HTMLDivElement, CharacterSheetProps>(
-  function CharacterSheet({ character, className }, ref) {
-    const race = getRaceById(character.raceId)
-    const subRace = character.subRaceId
-      ? getSubRaceById(character.raceId, character.subRaceId)
-      : undefined
-    const displayRaceName = getDisplayRaceName(character.raceId, character.subRaceId)
-    const tesClass =
-      character.primarySkills.length === 3 && character.secondarySkills.length === 3
-        ? deduceClass(character.primarySkills, character.secondarySkills)
-        : null
-    const displayClassName = character.customClassName?.trim() || tesClass?.name
+/** Une ligne remplie, ou un trait à compléter au crayon. */
+export function SheetLine({ label, value }: { label: string; value?: string | number }) {
+  return (
+    <div className="character-sheet-line">
+      <span>{label}</span>
+      <b>{value}</b>
+    </div>
+  )
+}
 
-    return (
-      <div
-        ref={ref}
-        className={
-          'character-sheet bg-[rgb(var(--ui-surface))] border border-[rgba(var(--ui-gold),0.25)] rounded-[var(--ui-radius-lg)] p-6 sm:p-8 max-w-2xl mx-auto leading-relaxed ' +
-          (className ?? '')
-        }
-      >
-        {/* En-tête */}
-        <header className="text-center border-b border-[rgba(var(--ui-gold),0.2)] pb-5 mb-6">
-          <p className="text-xs text-[rgba(var(--ui-gold),0.85)] mb-2 uppercase tracking-wider" style={{ fontFamily: 'Cinzel, serif' }}>
-            Beyond Nirn · Fiche de personnage joueur
+function Gauge({ label, current, max }: { label: string; current: number | null; max: number }) {
+  return (
+    <div className="character-sheet-gauge">
+      <span>{label}</span>
+      <div>
+        <b>{current === null ? '' : Math.min(current, max)}</b>
+        <span>sur {max}</span>
+      </div>
+    </div>
+  )
+}
+
+/** Page 1 : tout ce qui sert pendant une scène. */
+export function CharacterSheet({ character: pc }: { character: PlayerCharacter }) {
+  const trait = getRaceById(pc.raceId)?.trait
+  const className = getCharacterClassName(pc)
+  const value = (id: Parameters<typeof getSkillValue>[1]) => `+${getSkillValue(pc, id)}`
+
+  return (
+    <article className="character-sheet">
+      <div className="character-sheet-page">
+        <header className="character-sheet-header">
+          <h2>{pc.name.trim() || 'Sans nom'}</h2>
+          <p>
+            {getDisplayRaceName(pc.raceId, pc.subRaceId, pc.pronoun)}
+            {className ? <>. {className}.</> : '.'}
           </p>
-          <h1 className="text-2xl sm:text-3xl font-bold text-[rgb(var(--ui-gold-bright))] tracking-wide" style={{ fontFamily: 'Cinzel, serif' }}>
-            {character.name || 'Sans nom'}
-          </h1>
         </header>
 
-        {/* Identité (race + description) */}
-        <section className="mb-6">
-          <h2 className="text-sm font-semibold text-[rgb(var(--ui-gold))] border-b border-[rgba(var(--ui-gold),0.2)] pb-2 mb-3 flex items-center gap-3" style={{ fontFamily: 'Cinzel, serif' }}>
-            <span>Identité</span>
-            <span className="h-px flex-1 bg-gradient-to-r from-[rgba(var(--ui-gold),0.3)] to-transparent" />
-          </h2>
-          <div className="flex flex-wrap gap-x-6 gap-y-1">
-            <p className="text-sm text-[rgb(var(--ui-text))]" style={{ fontFamily: 'Inter, sans-serif' }}>
-              <strong>Race :</strong> {displayRaceName}
-            </p>
-            {displayClassName && (
-              <p className="text-sm text-[rgb(var(--ui-text))]" style={{ fontFamily: 'Inter, sans-serif' }}>
-                <strong>Classe :</strong> {displayClassName}
-              </p>
-            )}
+        <section className="character-sheet-vitals">
+          <Gauge label="Santé" current={pc.health} max={getMaxHealth(pc)} />
+          <Gauge label="Magie" current={pc.magic} max={getMaxMagic(pc)} />
+          <div className="character-sheet-gauge">
+            <span>Blessures</span>
+            <div className="character-sheet-wounds">
+              {[1, 2, 3].map((n) => (
+                <i key={n}>{pc.wounds >= n ? '×' : ''}</i>
+              ))}
+            </div>
           </div>
-          {(subRace?.description ?? race?.description) && (
-            <p className="text-xs text-[rgb(var(--ui-muted))] mt-2 italic leading-relaxed" style={{ fontFamily: 'Inter, sans-serif' }}>
-              {subRace?.description ?? race?.description}
-            </p>
-          )}
+          <p>Chaque Blessure retire 1 à tous vos jets. La troisième tue.</p>
         </section>
 
-        {/* Récit / Histoire */}
-        {character.background && (
-          <section className="mb-6">
-            <h2 className="text-sm font-semibold text-[rgb(var(--ui-gold))] border-b border-[rgba(var(--ui-gold),0.2)] pb-2 mb-3 flex items-center gap-3" style={{ fontFamily: 'Cinzel, serif' }}>
-              <span>Récit</span>
-              <span className="h-px flex-1 bg-gradient-to-r from-[rgba(var(--ui-gold),0.3)] to-transparent" />
-            </h2>
-            <p className="text-sm text-[rgb(var(--ui-text))] leading-relaxed" style={{ fontFamily: 'Inter, sans-serif' }}>
-              {character.background}
+        <section>
+          <SheetTitle>Compétences</SheetTitle>
+          <div className="character-sheet-cols-3">
+            {SKILL_CATEGORIES.map((cat) => (
+              <div key={cat.id}>
+                <h4>{cat.name}</h4>
+                <ul className="character-sheet-skills">
+                  {SKILLS.filter((s) => s.category === cat.id).map((s) => {
+                    const level = getSkillLevel(pc, s.id)
+                    return (
+                      <li key={s.id} className={level === 'none' ? undefined : 'is-trained'}>
+                        <i />
+                        <span>
+                          {s.name}
+                          {level === 'none' ? null : <small>{level === 'major' ? 'majeure' : 'mineure'}</small>}
+                        </span>
+                        <b>{value(s.id)}</b>
+                      </li>
+                    )
+                  })}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className="character-sheet-cols-2">
+            <SheetLine label="Savoir" value={pc.savoir.trim() ? `${pc.savoir.trim()} +4` : ''} />
+            <SheetLine label="Sang-froid" value={`+${getComposure(pc)}`} />
+          </div>
+          <p className="character-sheet-note">
+            Cochez la case d’une compétence quand vous l’utilisez avec un enjeu. À la fin du scénario, l’une des
+            compétences cochées gagne +1.
+          </p>
+        </section>
+
+        <div className="character-sheet-cols-2">
+          <section>
+            <SheetTitle>Trait : {trait?.name}</SheetTitle>
+            <p>{trait?.rule}</p>
+          </section>
+          <section>
+            <SheetTitle>Le jet</SheetTitle>
+            <p>
+              1d20 + compétence, contre le DD. Un 1 échoue toujours, un 20 réussit toujours. Raté de 1 à 4 points : vous
+              réussissez, avec un prix à payer.
             </p>
           </section>
-        )}
+        </div>
 
-        {/* Compétences par catégorie */}
         <section>
-          <h2 className="text-sm font-semibold text-[rgb(var(--ui-gold))] border-b border-[rgba(var(--ui-gold),0.2)] pb-2 mb-3 flex items-center gap-3" style={{ fontFamily: 'Cinzel, serif' }}>
-            <span>Compétences</span>
-            <span className="h-px flex-1 bg-gradient-to-r from-[rgba(var(--ui-gold),0.3)] to-transparent" />
-          </h2>
-          <div className="flex flex-wrap gap-x-4 gap-y-1 mb-4 text-xs text-[rgb(var(--ui-muted))]" style={{ fontFamily: 'Inter, sans-serif' }}>
-            <span><strong className="text-[rgb(var(--ui-gold-bright))]">★ Primaire</strong> +4 au d20</span>
-            <span><strong className="text-[rgba(var(--ui-gold),0.9)]">◦ Secondaire</strong> +2</span>
-            <span><strong className="text-[rgb(var(--ui-muted))]">·</strong> Autre 0</span>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-            {SKILL_SECTIONS.map((section) => {
-              const sectionSkills = SKILLS.filter((s) => s.category === section.id)
-              if (sectionSkills.length === 0) return null
-              return (
-                <div key={section.id} className="space-y-2">
-                  <p className="text-xs font-medium text-[rgba(var(--ui-gold),0.8)] uppercase tracking-wider pb-1 border-b border-[rgba(var(--ui-gold),0.15)]" style={{ fontFamily: 'Inter, sans-serif' }}>
-                    {section.name}
-                  </p>
-                  <ul className="space-y-2">
-                    {sectionSkills.map((s) => {
-                      const skill = getSkillById(s.id)
-                      const level = getSkillLevel(character, s.id)
-                      const levelLabel =
-                        level === 'primary' ? '★ +4' : level === 'secondary' ? '◦ +2' : '·'
-                      const levelClass =
-                        level === 'primary'
-                          ? 'text-[rgb(var(--ui-gold-bright))] font-semibold'
-                          : level === 'secondary'
-                            ? 'text-[rgba(var(--ui-gold),0.95)]'
-                            : 'text-[rgb(var(--ui-muted))]'
-                      return (
-                        <li
-                          key={s.id}
-                          className="flex flex-col gap-0.5"
-                          style={{ fontFamily: 'Inter, sans-serif' }}
-                        >
-                          <div className="flex items-center justify-between gap-2">
-                            <span className="text-sm font-medium text-[rgb(var(--ui-text))]">
-                              {skill?.name ?? s.id}
-                            </span>
-                            <span className={`shrink-0 text-xs ${levelClass}`}>
-                              {levelLabel}
-                            </span>
-                          </div>
-                          {skill?.actions && (
-                            <p className="text-xs text-[rgb(var(--ui-muted))] leading-snug pl-0">
-                              {skill.actions}
-                            </p>
-                          )}
-                        </li>
-                      )
-                    })}
-                  </ul>
-                </div>
-              )
-            })}
+          <SheetTitle>Au combat</SheetTitle>
+          <div className="character-sheet-cols-2">
+            <p>
+              <b>Attaquer.</b> Contact {value('melee-combat')}, Archerie {value('ranged-combat')} ou Destruction{' '}
+              {value('destruction')}, contre la Garde de l’ennemi.
+            </p>
+            <p>
+              <b>Se défendre.</b> Défense {value('defense')}, ou Athlétisme {value('athletics')} sans armure lourde, contre
+              son Attaque.
+            </p>
+            <p>
+              <b>Dégâts.</b> Arme {WEAPON_TYPES.map((w) => `${w.name.toLowerCase()} ${w.damage}`).join(', ')}.
+            </p>
+            <p>
+              <b>Protection.</b> Armure légère -1 dégât, lourde -2. Bouclier +1 en Défense.
+            </p>
           </div>
         </section>
+
+        <section>
+          <SheetTitle>Ce qui vous fait avancer</SheetTitle>
+          <SheetLine label="Objectif" value={pc.goal} />
+          <SheetLine label="Peur" value={pc.fear} />
+          <SheetLine label="Lien avec un autre PJ" value={pc.bond} />
+        </section>
       </div>
-    )
-  }
-)
+    </article>
+  )
+}

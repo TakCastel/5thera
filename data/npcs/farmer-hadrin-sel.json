@@ -1,29 +1,60 @@
 {
   "slug": "farmer-hadrin-sel",
-  "name": "Hadrin Sel",
-  "race": "Redguard",
-  "faction": "Local",
-  "roles": ["Farmer", "Accidental collector"],
-  "firstAppearance": { "act": "II", "location": "Hamlet outside the great city (Night Harvest)" },
-  "summary": "A farmer who kept a small coffer of Dwemer fragments because it felt too old to throw away. He didn’t know it was valuable until someone started killing for it.",
-  "appearance": "Dust-caked boots, rough palms, a tired face that tightens whenever metal clinks.",
-  "personality": ["Honest", "Anxious", "Stubborn when cornered"],
-  "goals": ["Keep his family alive", "Get the raiders to stop", "Stop feeling responsible for the deaths"],
+  "name": "Odran Sel",
+  "race": "Rougegarde",
+  "faction": "Habitants de Val-aux-Gerbes",
+  "roles": [
+    "Fermier",
+    "Collectionneur sans le vouloir"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Hameau de Val-aux-Gerbes (la Récolte de nuit)"
+  },
+  "summary": "Il a ramassé des fragments dwemers dans un ravin et les a gardés parce qu’il les trouvait beaux. Ses voisins sont morts à sa place, et il est le seul à le savoir.",
+  "appearance": "Bottes couvertes de terre, paumes rêches. Son visage se ferme au moindre bruit de métal.",
+  "voix": "Hésitante. Il commence par la météo et finit par la vérité, si on lui laisse le temps.",
+  "personality": [
+    "Honnête",
+    "Anxieux",
+    "Têtu quand on le pousse"
+  ],
+  "goals": [
+    "Protéger sa famille",
+    "Se débarrasser du coffret sans que personne n’apprenne pourquoi",
+    "Arrêter de penser aux Orsel"
+  ],
   "secrets": [
-    "He found the fragments years ago in a dry wash near an old route.",
-    "He can point to the wash if the party earns his trust."
+    "Le coffret est sous sa mangeoire.",
+    "Il peut montrer le ravin où il l’a trouvé."
   ],
   "useInPlay": [
-    "Puts the Dwemer hook in human hands.",
-    "Can provide a location clue without feeling like a quest marker."
+    "Il porte le choix moral du travail A : dire ou taire la raison de la mort des Orsel.",
+    "Discours DD 12 pour qu’il parle. S’il se ferme, il tentera de déplacer le coffret la nuit même."
   ],
   "hooks": [
-    "He offers the coffer if the party promises it won’t bring more trouble to the hamlet.",
-    "He knows the ridge-marker meeting spot by rumor."
+    "Il cède le coffret contre une promesse. Une tige d’airain donne +2 à un seul test sur un mécanisme de la ruine.",
+    "Si les PJ le dénoncent, il quitte le hameau et demande à les suivre."
   ],
   "connections": [
-    { "slug": "elder-mira-tilsen", "relation": "protected by", "note": "She keeps him standing when guilt tries to fold him." }
+    {
+      "slug": "elder-mira-tilsen",
+      "relation": "protégé par elle",
+      "note": "Il n’arrive plus à la regarder en face."
+    },
+    {
+      "slug": "bandit-captain-ronvek",
+      "relation": "cherché par lui",
+      "note": "Les pillards veulent le coffret."
+    }
   ],
-  "tags": ["Act II", "Side Quest", "Dwemer", "Rural"]
+  "scenarios": [
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Acte II",
+    "Quête secondaire",
+    "Dwemers",
+    "Campagne"
+  ]
 }
-

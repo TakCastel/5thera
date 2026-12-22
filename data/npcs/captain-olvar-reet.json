@@ -1,30 +1,67 @@
 {
   "slug": "captain-olvar-reet",
-  "name": "Captain Olvar Reet",
-  "race": "Imperial",
-  "faction": "Imperial Legion",
-  "roles": ["Captain", "Field officer", "Staging commander"],
-  "firstAppearance": { "act": "III", "location": "War staging area (Anvil or a strategic port)" },
-  "summary": "A tired, competent officer who speaks in tasks because tasks are what keep people alive. Olvar does not sell heroism; he assigns it to those who can survive it.",
-  "appearance": "Weathered cuirass, cracked gauntlets, a map case stained with salt and soot, eyes that have already seen how the day can end.",
-  "personality": ["Direct", "Unsentimental", "Protective in a practical way"],
-  "goals": ["Hold the port", "Keep units from breaking", "Stop Dominion sabotage and retrieval teams from operating freely"],
+  "name": "Capitaine Olvar Reet",
+  "race": "Impérial",
+  "faction": "Légion impériale",
+  "roles": [
+    "Capitaine",
+    "Commandant du port d’Anvil"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "Port d’Anvil, sur la Côte d’Or"
+  },
+  "summary": "Un officier compétent qui n’a pas dormi depuis trois jours. Olvar distribue des tâches, parce qu’un homme occupé a moins peur. On lui a ordonné de protéger un entrepôt avant les quais, et il ne le digère pas.",
+  "appearance": "Cuirasse piquée par le sel, gantelets fendus, étui à cartes taché de suie. Il compte ses hommes du regard sans s’en rendre compte.",
+  "voix": "Il parle par consignes et ne félicite jamais. Quand il est content, il donne une tâche plus difficile.",
+  "personality": [
+    "Direct",
+    "Sans illusions",
+    "Protecteur à sa manière"
+  ],
+  "goals": [
+    "Tenir le port le temps d’évacuer les familles",
+    "Empêcher son escouade de se débander",
+    "Comprendre ce que contient l’entrepôt numéro 7"
+  ],
   "secrets": [
-    "He has been ordered to treat certain sealed warehouses as higher priority than pride would allow.",
-    "He suspects Thalmor acquisition teams are moving under the battle’s noise."
+    "Ses ordres écrits font passer l’entrepôt avant la population. Il garde le papier sur lui, au cas où on lui demanderait des comptes.",
+    "Il a repéré des équipes aldmeri qui se déplacent sans rapport avec la bataille."
   ],
   "useInPlay": [
-    "Gives the party two mission paths, both tied to the same battle.",
-    "Becomes a recurring wartime contact if he survives."
+    "Il propose aux PJ deux missions dans la même bataille : la porte ou les balistes.",
+    "S’il survit, il leur sert de contact dans la Légion."
   ],
   "hooks": [
-    "He can put the party on a retrieval-adjacent lead if they earn his trust.",
-    "He can later provide a Legion writ that opens gates and closes questions."
+    "Un bon conseil sur ses défenses, la veille, et il laisse les PJ approcher de l’entrepôt.",
+    "Après la bataille, il signe un ordre de mission qui ouvre les portes militaires."
   ],
   "connections": [
-    { "slug": "legate-serena-aquilios", "relation": "answers to", "note": "Receives orders through her channels." },
-    { "slug": "sergeant-dalia-cassia", "relation": "relies on", "note": "Trusts her to keep people standing when fear spreads." }
+    {
+      "slug": "legate-serena-aquilios",
+      "relation": "reçoit ses ordres de",
+      "note": "Il obéit, puis il écrit ce qu’il en pense."
+    },
+    {
+      "slug": "sergeant-dalia-cassia",
+      "relation": "compte sur",
+      "note": "Elle garde les gens debout quand la peur gagne."
+    }
   ],
-  "tags": ["Act III", "War", "Imperial Legion", "Ally"]
+  "tags": [
+    "Acte III",
+    "Guerre",
+    "Légion impériale",
+    "Allié"
+  ],
+  "stats": {
+    "garde": 14,
+    "attaque": 14,
+    "sante": 22,
+    "degats": "1d8",
+    "note": "Deux attaques. Une fois par combat, il rend 1 Moral à une escouade."
+  },
+  "scenarios": [
+    "act-iii/storm-over-cyrodiil"
+  ]
 }
-

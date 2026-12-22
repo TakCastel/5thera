@@ -1,30 +1,85 @@
 {
   "slug": "inquisitor-syllandil",
-  "name": "Inquisitor Syllandil",
-  "race": "Altmer",
+  "name": "Inquisiteur Syllandil",
+  "race": "Haut-Elfe (Altmer)",
   "faction": "Thalmor",
-  "roles": ["Inspector", "Interrogator (polite)", "Procurement lead"],
-  "firstAppearance": { "act": "II", "location": "Great City (archives / scholars / private meetings)" },
-  "summary": "A Thalmor ‘inspector’ whose courtesy is a blade. Syllandil does not need soldiers to threaten; he only needs ink, authority, and one quiet room.",
-  "appearance": "Immaculate robes beneath light armor, careful hands, a voice that never raises.",
-  "personality": ["Cultured", "Ruthless", "Patient"],
-  "goals": ["Secure scholars and texts", "Keep locals quiet", "Advance the expedition schedule"],
+  "roles": [
+    "Inquisiteur",
+    "Responsable des achats du chantier"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Grande ville (archives, réunions privées)"
+  },
+  "summary": "Il fournit au chantier d’Alinor les pièces, les textes et les savants. Syllandil n’élève jamais la voix. Il lui faut un bureau, un document en règle et quelqu’un qui a quelque chose à perdre.",
+  "appearance": "Robe impeccable sur une armure légère. Ses mains rangent sans cesse ce qui traîne sur la table.",
+  "voix": "Douce et cultivée. Il remercie avant d’avoir obtenu ce qu’il veut.",
+  "personality": [
+    "Cultivé",
+    "Impitoyable",
+    "Patient"
+  ],
+  "goals": [
+    "Réunir les savants et les textes",
+    "Tenir la ville tranquille",
+    "Envoyer l’expédition à l’Airain creux dans les délais"
+  ],
   "secrets": [
-    "He is coordinating procurement tied to a ‘construction site.’",
-    "He maintains deniable ties to local fences and clerks."
+    "Il répond directement à l’archimage Vaelion Sul et craint ses lettres.",
+    "Il a racheté la dette de Kesta Rook pour en faire son oreille à la Lanterne sourde.",
+    "Il ignore à quoi ressemblera la machine une fois finie. Il a cessé de demander."
   ],
   "useInPlay": [
-    "A face of ‘polite pressure’ in the city.",
-    "Can replace open combat with fear, leverage, and consequence."
+    "Il dirige la réunion secrète, puis « corrige » les PJ s’ils sont pris.",
+    "Il préfère relâcher un prisonnier et le faire suivre. Lui mentir : Discours DD 15."
   ],
   "hooks": [
-    "A sealed letter bears his signature mark.",
-    "He may ‘invite’ the PCs to answer questions—after they are seen near the wrong door."
+    "Sa question est toujours la même : qui d’autre a lu ?",
+    "Il propose un vrai marché aux PJ : un feuillet contre une semaine de tranquillité. Il tiendra parole."
   ],
   "connections": [
-    { "slug": "agent-vaelor", "relation": "colleague", "note": "Vaelor watches; Syllandil applies pressure." },
-    { "slug": "justiciar-larethil", "relation": "same chain of command", "note": "Different theater, same orders." }
+    {
+      "slug": "agent-vaelor",
+      "relation": "collègue",
+      "note": "Vaelor observe, Syllandil interroge."
+    },
+    {
+      "slug": "justiciar-larethil",
+      "relation": "même hiérarchie",
+      "note": "Il a lu son rapport sur la forteresse et l’a annoté."
+    },
+    {
+      "slug": "archmage-vaelion-sul",
+      "relation": "le sert",
+      "note": "Il range ses lettres à part, face contre table."
+    },
+    {
+      "slug": "thief-kesta-rook",
+      "relation": "la fait chanter",
+      "note": "Il ne connaît que son nom et le montant."
+    },
+    {
+      "slug": "mercenary-captain-cassian-vel",
+      "relation": "l’emploie",
+      "note": "Il lui a remis l’ordre et la chevalière, sans commentaire."
+    }
   ],
-  "tags": ["Act II", "Thalmor", "Antagonist", "City"]
+  "stats": {
+    "garde": 13,
+    "attaque": 14,
+    "sante": 12,
+    "degats": "1d10",
+    "note": "Magie de Destruction, à distance. Se couvre de fumée et laisse ses soldats finir. Au scénario 9, s’il dirige l’équipe du port, prenez le profil d’officier (Garde 14, Attaque 14, Santé 22, 1d8, 2 attaques)."
+  },
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/quiet-work-and-sharp-teeth",
+    "act-iii/storm-over-cyrodiil"
+  ],
+  "tags": [
+    "Acte II",
+    "Thalmor",
+    "Antagoniste",
+    "Ville"
+  ]
 }
-

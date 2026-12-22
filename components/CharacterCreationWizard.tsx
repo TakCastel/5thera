@@ -1,797 +1,793 @@
 'use client'
 
-import { useRef, useState, useEffect } from 'react'
-import { ChoiceButton, ChoiceLabel } from '@/components/ui/ChoiceButton'
+import Link from 'next/link'
+import { useEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
+import { CharacterSheet } from '@/components/CharacterSheet'
+import { CharacterSheetPage2 } from '@/components/CharacterSheetPage2'
 import { Button } from '@/components/ui/Button'
-import { Input } from '@/components/ui/Input'
+import { ChoiceButton, ChoiceCheckbox } from '@/components/ui/ChoiceButton'
+import { Field, Input, Textarea } from '@/components/ui/Input'
 import {
+  CONFISCATED_BY_CLASS,
+  EQUIPMENT_SLOTS,
+  NEW_CHARACTER,
+  PRONOUNS,
   RACE_CATEGORIES,
+  SAVOIRS,
   SKILLS,
+  SKILL_CAP,
+  SKILL_CATEGORIES,
+  WEAPON_TYPES,
   deduceClass,
+  generateStory,
+  getClassName,
+  getDisplayRaceName,
+  getMaxHealth,
+  getMaxMagic,
   getRaceById,
   getRacesByCategory,
+  getSkillValue,
+  getStoryKey,
   getSubRacesForRace,
-  getSubRaceById,
-  getDisplayRaceName,
-  generateStorySuggestion,
-  generateNarrativeBackground,
+  isStoryStale,
+  normalizeCharacter,
   type PlayerCharacter,
   type RaceId,
   type SkillId,
-  type InventoryItem,
-  type EquipmentSlotId,
+  type WeaponTypeId,
 } from '@/lib/character-creation'
-import { CharacterSheet } from '@/components/CharacterSheet'
-import { CharacterSheetPage2 } from '@/components/CharacterSheetPage2'
 import { cn } from '@/lib/cn'
 
 const STEPS = [
-  { id: 'name', title: 'Identité', short: 'Nom', hint: 'Donnez un nom à votre personnage.' },
-  { id: 'race', title: 'Origine', short: 'Race', hint: 'Choisissez une race et une sous-race.' },
-  { id: 'primary', title: 'Affinités', short: '3 majeures', hint: 'Choisissez 3 affinités majeures, +4 au dé.' },
-  { id: 'secondary', title: 'Talents', short: '3 mineures', hint: 'Choisissez 3 talents mineurs, +2 au dé.' },
-  { id: 'background', title: 'Histoire', short: 'Prison', hint: 'Racontez pourquoi vous êtes en prison.' },
-  { id: 'sheet', title: 'Fiche', short: 'Récap', hint: '' },
+  { id: 'name', title: 'Identité' },
+  { id: 'race', title: 'Origine' },
+  { id: 'majors', title: 'Majeures' },
+  { id: 'minors', title: 'Mineures' },
+  { id: 'story', title: 'Histoire' },
+  { id: 'gear', title: 'Affaires' },
+  { id: 'sheet', title: 'Fiche' },
 ] as const
 
 type StepId = (typeof STEPS)[number]['id']
 
-type WizardPC = {
-  name: string
-  raceId: RaceId
-  subRaceId?: string
-  primarySkills: SkillId[]
-  secondarySkills: SkillId[]
-  background?: string
-  customClassName?: string
-  inventory?: InventoryItem[]
-  spells?: string[]
-  equipment?: Partial<Record<EquipmentSlotId, string>>
-  gold?: number
-  notes?: string
+/** Ce qui empêche de quitter une étape, ou null si elle est complète. */
+function getProblem(step: StepId, pc: PlayerCharacter): string | null {
+  switch (step) {
+    case 'name':
+      return pc.name.trim() ? null : 'Donnez un nom à votre personnage.'
+    case 'race':
+      return getSubRacesForRace(pc.raceId).length > 0 && !pc.subRaceId ? 'Choisissez une lignée.' : null
+    case 'majors':
+      return missing(3 - pc.primarySkills.length, 'majeure')
+    case 'minors':
+      return missing(3 - pc.secondarySkills.length, 'mineure')
+    case 'story':
+      return pc.background.trim() ? null : 'Écrivez pourquoi vous êtes en prison, ou reprenez le récit proposé.'
+    default:
+      return null
+  }
 }
 
-const INITIAL_PC: WizardPC = {
-  name: '',
-  raceId: 'imperial',
-  subRaceId: 'colovian',
-  primarySkills: [],
-  secondarySkills: [],
-  background: '',
-  inventory: [],
-  spells: [],
-  equipment: {},
-  gold: 0,
+function missing(count: number, word: string): string | null {
+  if (count <= 0) return null
+  return `Il reste ${count} compétence${count > 1 ? 's' : ''} ${word}${count > 1 ? 's' : ''} à choisir.`
 }
+
+const canGoTo = (index: number, pc: PlayerCharacter) => STEPS.slice(0, index).every((s) => !getProblem(s.id, pc))
 
 const STORAGE_KEY = 'creation-kit-wizard'
+const STORAGE_VERSION = 2
 
-function loadSavedProgress(): { pc: WizardPC; stepIndex: number } | null {
-  if (typeof window === 'undefined') return null
+function loadSave(): { pc: PlayerCharacter; stepIndex: number } | null {
   try {
     const raw = localStorage.getItem(STORAGE_KEY)
-    if (!raw) return null
-    const data = JSON.parse(raw) as { pc: Partial<WizardPC>; stepIndex?: number }
-    if (!data.pc) return null
-    let stepIndex = typeof data.stepIndex === 'number' ? data.stepIndex : 0
-    if (stepIndex >= 4) stepIndex = stepIndex >= 5 ? 5 : 4
-    return { pc: { ...INITIAL_PC, ...data.pc }, stepIndex }
+    const data: unknown = raw ? JSON.parse(raw) : null
+    if (!data || typeof data !== 'object' || !('pc' in data)) return null
+    const pc = normalizeCharacter(data.pc)
+    let index = 'stepIndex' in data && typeof data.stepIndex === 'number' ? Math.trunc(data.stepIndex) : 0
+    // La première version avait six étapes, la fiche en dernier.
+    if (!('version' in data) && index >= 5) index = STEPS.length - 1
+    index = Math.min(STEPS.length - 1, Math.max(0, index))
+    while (index > 0 && !canGoTo(index, pc)) index--
+    return { pc, stepIndex: index }
   } catch {
     return null
   }
 }
 
-function saveProgress(pc: WizardPC, stepIndex: number) {
-  if (typeof window === 'undefined') return
+function writeSave(pc: PlayerCharacter, stepIndex: number) {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ pc, stepIndex }))
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({ version: STORAGE_VERSION, pc, stepIndex }))
   } catch {
-    // ignore
+    // Navigation privée ou stockage plein : le créateur marche quand même, sans mémoire.
   }
 }
 
-function clearSavedProgress() {
-  if (typeof window === 'undefined') return
-  try {
-    localStorage.removeItem(STORAGE_KEY)
-  } catch {
-    // ignore
-  }
+type StepProps = {
+  pc: PlayerCharacter
+  update: (patch: Partial<PlayerCharacter>) => void
 }
 
-export function CharacterCreationWizard({
-  onClose,
-  standalone = false,
-}: {
-  onClose?: () => void
-  standalone?: boolean
-}) {
+export function CharacterCreationWizard() {
   const [stepIndex, setStepIndex] = useState(0)
-  const [highestStepReached, setHighestStepReached] = useState(0)
-  const [pc, setPc] = useState<WizardPC>(INITIAL_PC)
-  const [hasRestored, setHasRestored] = useState(false)
-  const sheetContainerRef = useRef<HTMLDivElement>(null)
-  const [exporting, setExporting] = useState(false)
+  const [pc, setPc] = useState<PlayerCharacter>(NEW_CHARACTER)
+  const [restored, setRestored] = useState(false)
+  const confirmRef = useRef<HTMLDialogElement>(null)
 
-  // Restaurer la progression au montage (client uniquement)
   useEffect(() => {
-    const saved = loadSavedProgress()
-    if (saved) {
-      setPc(saved.pc)
-      setStepIndex(saved.stepIndex)
-      setHighestStepReached(saved.stepIndex)
+    const save = loadSave()
+    if (save) {
+      setPc(save.pc)
+      setStepIndex(save.stepIndex)
     }
-    setHasRestored(true)
+    setRestored(true)
   }, [])
 
-  // Débloquer les étapes dès qu'on a cliqué Suivant et atteint une nouvelle étape
   useEffect(() => {
-    setHighestStepReached((prev) => Math.max(prev, stepIndex))
-  }, [stepIndex])
-
-  // Persister la progression à chaque changement (après restauration)
-  useEffect(() => {
-    if (!hasRestored) return
-    saveProgress(pc, stepIndex)
-  }, [pc, stepIndex, hasRestored])
+    if (restored) writeSave(pc, stepIndex)
+  }, [pc, stepIndex, restored])
 
   const step = STEPS[stepIndex]
-  const stepId = step.id
-  const isFirst = stepIndex === 0
-  const isSheetStep = stepId === 'sheet'
+  const problem = getProblem(step.id, pc)
+  const update = (patch: Partial<PlayerCharacter>) => setPc((p) => ({ ...p, ...patch }))
 
-  const subRaces = getSubRacesForRace(pc.raceId)
-  const needsSubRace = subRaces.length > 0
-
-  const canNext =
-    stepId === 'name'
-      ? pc.name.trim().length > 0
-      : stepId === 'race'
-        ? needsSubRace ? !!pc.subRaceId : true
-        : stepId === 'primary'
-        ? pc.primarySkills.length === 3 && new Set(pc.primarySkills).size === 3
-        : stepId === 'secondary'
-          ? pc.secondarySkills.length === 3 &&
-            pc.secondarySkills.every((s) => !pc.primarySkills.includes(s))
-          : stepId === 'background'
-            ? (pc.background ?? '').trim().length > 0
-            : true
-
-  const stepHint = step.hint
-
-  function handleNext() {
-    if (isSheetStep) return
-    setStepIndex((i) => Math.min(i + 1, STEPS.length - 1))
+  function goTo(index: number) {
+    if (index < 0 || index >= STEPS.length || !canGoTo(index, pc)) return
+    setStepIndex(index)
+    window.scrollTo({ top: 0, behavior: 'instant' })
   }
 
-  function handlePrev() {
-    setStepIndex((i) => Math.max(i - 1, 0))
+  function startOver() {
+    setPc(NEW_CHARACTER)
+    setStepIndex(0)
+    confirmRef.current?.close()
   }
 
-  const fullPc: PlayerCharacter = {
-    ...pc,
-    subRaceId: pc.subRaceId,
-    primarySkills: pc.primarySkills as [SkillId, SkillId, SkillId],
-    secondarySkills: pc.secondarySkills as [SkillId, SkillId, SkillId],
-    customClassName: pc.customClassName,
-    createdAt: new Date().toISOString(),
-  }
-
-  async function handleSheetDownload() {
-    if (!sheetContainerRef.current) return
-    setExporting(true)
-    try {
-      const { default: html2canvas } = await import('html2canvas')
-      const canvas = await html2canvas(sheetContainerRef.current, { backgroundColor: 'rgb(18, 18, 22)', scale: 2, useCORS: true, logging: false })
-      const link = document.createElement('a')
-      link.download = `fiche-${fullPc.name.replace(/\s+/g, '-') || 'personnage'}.png`
-      link.href = canvas.toDataURL('image/png')
-      link.click()
-    } finally {
-      setExporting(false)
-    }
-  }
-
-  function handleSheetPrint() {
-    const prevTitle = document.title
-    document.title = ''
-    window.print()
-    window.onafterprint = () => {
-      document.title = prevTitle
-      window.onafterprint = null
-    }
-  }
-
-  // Une étape est débloquée dès qu'on l'a atteinte via Suivant (ou en cliquant dessus)
-  const canGoToStep = (index: number) => index <= highestStepReached
-
-  // Layout type checkout : sidebar + contenu
-  if (standalone) {
-    return (
-      <div className="h-full flex flex-col min-h-0 overflow-hidden">
-        {/* En-tête */}
-        <header className="shrink-0 py-4 border-b border-ui-gold/20">
-          <h1 className="text-xl font-semibold text-ui-gold" style={{ fontFamily: 'Cinzel, serif' }}>
-            Création de personnage
-          </h1>
-        </header>
-
-        <div className="flex-1 min-h-0 flex overflow-hidden">
-          {/* Sidebar étapes, toujours visible pour naviguer vers les étapes débloquées */}
-          <aside className="shrink-0 w-52 border-r border-ui-gold/20 py-6 pr-4">
-            <nav className="space-y-1" aria-label="Étapes">
-              {STEPS.map((s, i) => {
-                  const allowed = canGoToStep(i)
-                  const isCurrent = stepIndex === i
-                  const isPast = i < stepIndex
-                  return (
-                    <button
-                      key={s.id}
-                      type="button"
-                      onClick={() => allowed && setStepIndex(i)}
-                      disabled={!allowed}
-                      className={cn(
-                        'w-full text-left px-3 py-2 rounded-sm text-sm transition-colors',
-                        'border-l-2 -ml-px pl-3',
-                        isCurrent && 'border-ui-gold bg-ui-gold/10 text-ui-gold font-medium',
-                        isPast && allowed && 'border-ui-gold/40 text-ui-gold hover:bg-ui-gold/5',
-                        !allowed && 'border-transparent text-ui-muted/60 cursor-not-allowed'
-                      )}
-                      style={{ fontFamily: 'Inter, sans-serif' }}
-                    >
-                      <span className="text-ui-gold/70 font-mono text-xs mr-2">{i + 1}</span>
-                      {s.title}
-                    </button>
-                  )
-                })}
-              </nav>
-            </aside>
-
-          {/* Zone contenu */}
-          <main className="flex-1 min-h-0 flex flex-col overflow-hidden">
-            <div className={cn(
-              "flex-1 p-6",
-              ['race', 'primary', 'secondary'].includes(stepId) ? "overflow-hidden flex flex-col min-h-0" : "overflow-y-auto"
-            )}>
-              <div className={cn(
-                "w-full",
-                (stepId === 'name' || stepId === 'sheet') && "min-h-full flex flex-col justify-center items-center",
-                ['race', 'primary', 'secondary'].includes(stepId) && "flex-1 min-h-0 overflow-hidden flex flex-col"
-              )}>
-                {stepId === 'name' && (
-                  <StepName pc={pc} setPc={setPc} />
-                )}
-                {stepId === 'race' && (
-                  <StepRace pc={pc} setPc={setPc} />
-                )}
-                {stepId === 'primary' && (
-                  <StepPrimary pc={pc} setPc={setPc} />
-                )}
-                {stepId === 'secondary' && (
-                  <StepSecondary pc={pc} setPc={setPc} />
-                )}
-                {stepId === 'background' && (
-                  <StepBackground pc={pc} setPc={setPc} />
-                )}
-                {stepId === 'sheet' && (
-                  <CharacterSheetExport
-                    character={fullPc}
-                    standalone
-                    onClose={onClose}
-                    containerRef={sheetContainerRef}
-                    hideButtons
-                  />
-                )}
-              </div>
-            </div>
-
-            {/* Pied : navigation */}
-            <footer className="shrink-0 flex items-center justify-between gap-4 py-4 px-6 border-t border-ui-gold/20 bg-[rgb(var(--ui-surface))]/50">
-              {!isSheetStep ? (
-                <>
-                  {stepHint && (
-                    <span className="text-sm text-ui-muted" style={{ fontFamily: 'Inter, sans-serif' }}>
-                      {stepHint}
-                    </span>
-                  )}
-                  <div className="ml-auto flex gap-3">
-                    {!isFirst && (
-                      <ChoiceButton size="md" selected={false} onClick={handlePrev}>
-                        Précédent
-                      </ChoiceButton>
-                    )}
-                    <ChoiceButton
-                      size="md"
-                      selected
-                      disabled={!canNext}
-                      onClick={handleNext}
-                    >
-                      {stepIndex === STEPS.length - 2 ? 'Voir la fiche' : 'Suivant'}
-                    </ChoiceButton>
-                  </div>
-                </>
-              ) : (
-                <div className="ml-auto flex flex-wrap gap-3">
-                  <Button type="button" onClick={handleSheetPrint}>
-                    Imprimer (A4)
-                  </Button>
-                  <Button type="button" variant="secondary" onClick={handleSheetDownload} disabled={exporting}>
-                    {exporting ? 'Génération…' : 'Télécharger l\'image'}
-                  </Button>
-                </div>
-              )}
-            </footer>
-          </main>
-        </div>
-      </div>
-    )
-  }
-
-  // Mode modal (FAB)
   return (
-    <div className="flex flex-col min-h-0">
-      <div className="shrink-0 mb-4 pb-3 border-b border-ui-gold/10">
-        <div className="flex flex-wrap gap-2">
-          {STEPS.map((s, i) => {
-              const allowed = canGoToStep(i)
-              const isCurrent = stepIndex === i
-              return (
-                <ChoiceButton
-                  key={s.id}
-                  size="sm"
-                  selected={isCurrent}
-                  disabled={!allowed}
-                  onClick={() => allowed && setStepIndex(i)}
-                  className={cn(i < stepIndex && 'text-ui-gold')}
+    <div className="creation">
+      <header className="creation-header">
+        <Link href="/">Retour à l’accueil</Link>
+        <h1>Créer un personnage</h1>
+        <button type="button" onClick={() => confirmRef.current?.showModal()}>
+          Nouveau personnage
+        </button>
+      </header>
+
+      <div className="creation-body">
+        <nav className="creation-steps" aria-label="Étapes">
+          <ol>
+            {STEPS.map((s, i) => (
+              <li key={s.id}>
+                <button
+                  type="button"
+                  disabled={!canGoTo(i, pc)}
+                  aria-current={i === stepIndex ? 'step' : undefined}
+                  aria-label={`${i + 1}. ${s.title}`}
+                  onClick={() => goTo(i)}
                 >
-                  {i + 1}. {s.short}
+                  <b>{i + 1}</b>
+                  <span>{s.title}</span>
+                </button>
+              </li>
+            ))}
+          </ol>
+        </nav>
+
+        <main className={cn('creation-main', step.id === 'sheet' && 'creation-main--wide')}>
+          {step.id === 'name' && <StepName pc={pc} update={update} />}
+          {step.id === 'race' && <StepRace pc={pc} update={update} />}
+          {step.id === 'majors' && <StepSkills kind="majors" pc={pc} update={update} />}
+          {step.id === 'minors' && <StepSkills kind="minors" pc={pc} update={update} />}
+          {step.id === 'story' && <StepStory pc={pc} update={update} />}
+          {step.id === 'gear' && <StepGear pc={pc} update={update} />}
+          {step.id === 'sheet' && <StepSheet pc={pc} update={update} goToStory={() => goTo(4)} />}
+        </main>
+      </div>
+
+      {step.id === 'sheet' ? null : (
+        <footer className="creation-footer">
+          <p role="status">{problem}</p>
+          {stepIndex > 0 ? (
+            <Button type="button" variant="secondary" onClick={() => goTo(stepIndex - 1)}>
+              Précédent
+            </Button>
+          ) : null}
+          <Button type="button" disabled={problem !== null} onClick={() => goTo(stepIndex + 1)}>
+            {stepIndex === STEPS.length - 2 ? 'Voir la fiche' : 'Suivant'}
+          </Button>
+        </footer>
+      )}
+
+      <dialog ref={confirmRef} className="creation-dialog" aria-labelledby="creation-dialog-title">
+        <h2 id="creation-dialog-title">Recommencer avec un nouveau personnage ?</h2>
+        <p>
+          La fiche {pc.name.trim() ? `de ${pc.name.trim()}` : 'en cours'} sera effacée de ce navigateur. Imprimez-la ou
+          téléchargez-la avant si vous voulez en garder une trace.
+        </p>
+        <div>
+          <Button type="button" variant="secondary" onClick={() => confirmRef.current?.close()}>
+            Garder
+          </Button>
+          <Button type="button" onClick={startOver}>
+            Effacer et recommencer
+          </Button>
+        </div>
+      </dialog>
+    </div>
+  )
+}
+
+function StepIntro({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <div className="creation-intro">
+      <h2 className="creation-step-title">{title}</h2>
+      <p>{children}</p>
+    </div>
+  )
+}
+
+function StepName({ pc, update }: StepProps) {
+  return (
+    <div className="creation-narrow">
+      <StepIntro title="Identité">
+        Vous vous réveillez les fers aux poignets, dans une cellule humide. Un garde ouvre son registre et vous demande
+        votre nom.
+      </StepIntro>
+      <Field label="Nom du personnage">
+        <Input value={pc.name} maxLength={60} onChange={(e) => update({ name: e.target.value })} autoComplete="off" />
+      </Field>
+      <fieldset className="ui-field">
+        <legend className="ui-field-label">Pronom employé dans le récit</legend>
+        <div className="creation-choices">
+          {PRONOUNS.map((p) => (
+            <ChoiceButton key={p.id} selected={pc.pronoun === p.id} onClick={() => update({ pronoun: p.id })}>
+              {p.name}
+            </ChoiceButton>
+          ))}
+        </div>
+      </fieldset>
+    </div>
+  )
+}
+
+function StepRace({ pc, update }: StepProps) {
+  const race = getRaceById(pc.raceId)
+  const subRaces = getSubRacesForRace(pc.raceId)
+  const subRace = subRaces.find((s) => s.id === pc.subRaceId)
+  const category = RACE_CATEGORIES.find((c) => c.id === race?.category)
+  const choose = (raceId: RaceId) => {
+    if (raceId !== pc.raceId) update({ raceId, subRaceId: undefined })
+  }
+
+  return (
+    <>
+      <StepIntro title="Origine">Choisissez un peuple, puis une lignée. Chaque peuple donne un trait.</StepIntro>
+      <div className="creation-race">
+        <div className="md:hidden">
+          <Field label="Peuple">
+            <select className="ui-input" value={pc.raceId} onChange={(e) => choose(e.target.value as RaceId)}>
+              {RACE_CATEGORIES.map((cat) => (
+                <optgroup key={cat.id} label={cat.name}>
+                  {getRacesByCategory(cat.id).map((r) => (
+                    <option key={r.id} value={r.id}>
+                      {r.name}
+                    </option>
+                  ))}
+                </optgroup>
+              ))}
+            </select>
+          </Field>
+        </div>
+        <div className="creation-race-list scrollbar-ui">
+          {RACE_CATEGORIES.map((cat) => (
+            <div key={cat.id}>
+              <h3 className="creation-section-label">{cat.name}</h3>
+              {getRacesByCategory(cat.id).map((r) => (
+                <ChoiceButton key={r.id} selected={pc.raceId === r.id} onClick={() => choose(r.id)}>
+                  {r.name}
                 </ChoiceButton>
+              ))}
+            </div>
+          ))}
+        </div>
+
+        {race ? (
+          <section className="creation-race-detail" aria-live="polite">
+            <h3 className="creation-race-name">{getDisplayRaceName(pc.raceId, undefined, pc.pronoun)}</h3>
+            <p>{race.description}</p>
+            {category && category.id !== 'tamriel' ? <p className="text-ui-gold">{category.description}</p> : null}
+
+            {subRaces.length > 0 ? (
+              <fieldset className="ui-field">
+                <legend className="ui-field-label">Lignée</legend>
+                <div className="creation-choices">
+                  {subRaces.map((s) => (
+                    <ChoiceButton key={s.id} selected={s.id === pc.subRaceId} onClick={() => update({ subRaceId: s.id })}>
+                      {pc.pronoun === 'elle' ? (s.fem ?? s.name) : s.name}
+                    </ChoiceButton>
+                  ))}
+                </div>
+                {subRace ? <p className="mt-3">{subRace.description}</p> : null}
+              </fieldset>
+            ) : null}
+
+            <div className="creation-panel">
+              <h4 className="creation-section-label">Trait : {race.trait.name}</h4>
+              <p>{race.trait.rule}</p>
+            </div>
+            <p>{race.lore}</p>
+          </section>
+        ) : null}
+      </div>
+    </>
+  )
+}
+
+function StepSkills({ kind, pc, update }: StepProps & { kind: 'majors' | 'minors' }) {
+  const isMajors = kind === 'majors'
+  const chosen = isMajors ? pc.primarySkills : pc.secondarySkills
+  const others = isMajors ? pc.secondarySkills : pc.primarySkills
+  const full = chosen.length >= 3
+  const cls = !isMajors && pc.primarySkills.length === 3 && full ? deduceClass(pc.primarySkills, chosen) : null
+
+  function toggle(id: SkillId) {
+    const next = chosen.includes(id) ? chosen.filter((s) => s !== id) : full ? chosen : [...chosen, id]
+    update(isMajors ? { primarySkills: next } : { secondarySkills: next })
+  }
+
+  return (
+    <>
+      <StepIntro title={isMajors ? 'Compétences majeures' : 'Compétences mineures'}>
+        {isMajors
+          ? 'Choisissez les trois compétences où vous excellez. Chacune ajoute +4 à votre d20.'
+          : 'Choisissez trois compétences que vous pratiquez assez pour vous en sortir. Chacune ajoute +2 à votre d20.'}
+      </StepIntro>
+      <p className="creation-count" role="status">
+        <b>{chosen.length} sur 3</b>
+        {full ? '. Pour changer, décochez d’abord une compétence.' : null}
+      </p>
+
+      {cls ? (
+        <div className="creation-panel mb-6">
+          <h3 className="creation-section-label">Classe proposée : {getClassName(cls, pc.pronoun)}</h3>
+          <p className="mb-3">{cls.description}</p>
+          <Field label="Autre nom de classe" help="Facultatif. Il remplacera la proposition sur la fiche.">
+            <Input
+              value={pc.customClassName}
+              maxLength={40}
+              placeholder={getClassName(cls, pc.pronoun)}
+              onChange={(e) => update({ customClassName: e.target.value })}
+            />
+          </Field>
+        </div>
+      ) : null}
+
+      <div className="creation-skills">
+        {SKILL_CATEGORIES.map((cat) => (
+          <fieldset key={cat.id}>
+            <legend className="creation-section-label">{cat.name}</legend>
+            {SKILLS.filter((s) => s.category === cat.id).map((s) => {
+              const checked = chosen.includes(s.id)
+              const taken = others.includes(s.id)
+              return (
+                <ChoiceCheckbox
+                  key={s.id}
+                  checked={checked}
+                  disabled={taken || (full && !checked)}
+                  onChange={() => toggle(s.id)}
+                >
+                  <b>
+                    {s.name}
+                    {taken ? <small>déjà en {isMajors ? 'mineure' : 'majeure'}</small> : null}
+                    {checked ? <small>{isMajors ? '+4' : '+2'}</small> : null}
+                  </b>
+                  <span>{s.description}</span>
+                </ChoiceCheckbox>
               )
             })}
-          </div>
-        </div>
-      <div className={cn(
-        "flex-1 min-h-0 overflow-y-auto",
-        (stepId === 'name' || stepId === 'sheet') && "flex flex-col items-center justify-center"
-      )}>
-        {stepId === 'name' && <StepName pc={pc} setPc={setPc} />}
-        {stepId === 'race' && <StepRace pc={pc} setPc={setPc} />}
-        {stepId === 'primary' && <StepPrimary pc={pc} setPc={setPc} />}
-        {stepId === 'secondary' && <StepSecondary pc={pc} setPc={setPc} />}
-        {stepId === 'background' && <StepBackground pc={pc} setPc={setPc} />}
-        {stepId === 'sheet' && (
-          <CharacterSheetExport
-            character={fullPc}
-            standalone={false}
-            onClose={onClose}
-            containerRef={sheetContainerRef}
-            hideButtons
-          />
-        )}
+          </fieldset>
+        ))}
       </div>
-      <div className="shrink-0 flex justify-between gap-4 mt-4 pt-3 border-t border-ui-gold/10 items-center">
-        {!isSheetStep ? (
-          <>
-            {!isFirst && <ChoiceButton size="md" selected={false} onClick={handlePrev}>Précédent</ChoiceButton>}
-            {stepHint ? (
-              <span className="text-sm text-ui-muted flex-1 text-center" style={{ fontFamily: 'Inter, sans-serif' }}>
-                {stepHint}
-              </span>
-            ) : (
-              <div className="flex-1" />
-            )}
-            <ChoiceButton size="md" selected disabled={!canNext} onClick={handleNext}>
-              {stepIndex === STEPS.length - 2 ? 'Voir la fiche' : 'Suivant'}
-            </ChoiceButton>
-          </>
-        ) : (
-          <div className="ml-auto flex flex-wrap gap-3">
-            <Button type="button" onClick={handleSheetPrint}>
-              Imprimer (A4)
-            </Button>
-            <Button type="button" variant="secondary" onClick={handleSheetDownload} disabled={exporting}>
-              {exporting ? 'Génération…' : 'Télécharger l\'image'}
-            </Button>
-            {onClose && (
-              <Button type="button" variant="secondary" onClick={onClose}>Fermer</Button>
-            )}
-          </div>
-        )}
-      </div>
-    </div>
+    </>
   )
 }
 
-function StepName({ pc, setPc }: { pc: WizardPC; setPc: React.Dispatch<React.SetStateAction<WizardPC>> }) {
+/** Prévient que le récit décrit d'anciens choix, sans rien écraser de lui-même. */
+function StaleStory({ pc, onReplace }: { pc: PlayerCharacter; onReplace: () => void }) {
+  if (!isStoryStale(pc)) return null
+  const edited = pc.background !== pc.storyText
   return (
-    <div className="max-w-md w-full text-center space-y-6">
-      <p className="text-sm text-ui-text/80 leading-relaxed" style={{ fontFamily: 'Inter, sans-serif' }}>
-        Vous vous réveillez. La pierre. Les chaînes. Une cellule quelque part sur Tamriel. Quel nom portez-vous ?
+    <div className="creation-warning" role="alert">
+      <p>
+        Vous avez modifié votre personnage depuis l’écriture de ce récit.{' '}
+        {edited ? 'Relisez-le : vos retouches seront perdues si vous le remplacez.' : 'Il décrit encore vos anciens choix.'}
       </p>
-      <div className="space-y-2">
-        <h2 className="text-lg font-semibold text-ui-gold" style={{ fontFamily: 'Cinzel, serif' }}>
-          Identité
-        </h2>
-        <Input
-          value={pc.name}
-          onChange={(e) => setPc((p) => ({ ...p, name: e.target.value }))}
-          placeholder="Nom du personnage"
-          className="text-center w-full"
-        />
-      </div>
+      <Button type="button" variant="secondary" onClick={onReplace}>
+        Remplacer par un récit à jour
+      </Button>
     </div>
   )
 }
 
-function StepRace({ pc, setPc }: { pc: WizardPC; setPc: React.Dispatch<React.SetStateAction<WizardPC>> }) {
-  return (
-    <div className="flex-1 min-h-0 flex flex-col overflow-hidden">
-      <div className="shrink-0 space-y-1 mb-4">
-        <h2 className="text-lg font-semibold text-ui-gold" style={{ fontFamily: 'Cinzel, serif' }}>
-          Origine
-        </h2>
-        <p className="text-sm text-ui-text/90 leading-relaxed" style={{ fontFamily: 'Inter, sans-serif' }}>
-          La race définit l'origine et les traits de votre personnage. Choisissez une race, puis une sous-race si proposée.
-        </p>
-      </div>
-      <div className="flex-1 min-h-0 grid md:grid-cols-[280px_1fr] gap-6 overflow-hidden">
-        <div className="space-y-3 overflow-y-auto min-h-0 pr-2 scrollbar-ui">
-          {RACE_CATEGORIES.map((cat) => {
-            const races = getRacesByCategory(cat.id)
-            if (races.length === 0) return null
-            return (
-              <div key={cat.id}>
-                <p className="text-xs font-medium text-ui-gold/70 mb-2 uppercase tracking-wider" style={{ fontFamily: 'Inter, sans-serif' }}>
-                  {cat.name}
-                </p>
-                <div className="space-y-1">
-                  {races.map((r) => {
-                    const selected = pc.raceId === r.id
-                    return (
-                      <ChoiceButton
-                        key={r.id}
-                        size="lg"
-                        selected={selected}
-                        onClick={() =>
-                          setPc((p) => {
-                            const newSubRaces = getSubRacesForRace(r.id as RaceId)
-                            return {
-                              ...p,
-                              raceId: r.id as RaceId,
-                              subRaceId: newSubRaces.length > 0 ? newSubRaces[0].id : undefined,
-                            }
-                          })
-                        }
-                        className="w-full justify-start"
-                      >
-                        {r.name}
-                      </ChoiceButton>
-                    )
-                  })}
-                </div>
-              </div>
-            )
-          })}
-        </div>
-        <div className="border border-ui-gold/20 rounded-sm p-4 bg-ui-gold/5 min-h-[200px] overflow-y-auto overflow-x-hidden flex flex-col scrollbar-ui">
-          <p className="text-xs font-medium text-ui-gold/70 mb-2" style={{ fontFamily: 'Inter, sans-serif' }}>
-            {getDisplayRaceName(pc.raceId, pc.subRaceId)}
-          </p>
-          {(() => {
-            const race = getRaceById(pc.raceId)
-            const subRace = pc.subRaceId ? getSubRaceById(pc.raceId, pc.subRaceId) : undefined
-            if (!race) return null
-            const subRaces = getSubRacesForRace(pc.raceId)
-            return (
-              <>
-                {race.lore && <p className="text-sm text-ui-text/90 leading-relaxed mb-2 whitespace-pre-line" style={{ fontFamily: 'Inter, sans-serif' }}>{race.lore}</p>}
-                {race.traits && <p className="text-sm text-ui-muted italic mb-2" style={{ fontFamily: 'Inter, sans-serif' }}><strong>Traits :</strong> {race.traits}</p>}
-                {subRace?.lore && (
-                  <div className="mt-3 pt-3 border-t border-ui-gold/20">
-                    <p className="text-xs font-medium text-ui-gold/70 mb-1.5" style={{ fontFamily: 'Inter, sans-serif' }}>Sous-race : {subRace.name}</p>
-                    <p className="text-sm text-ui-text/80 leading-relaxed whitespace-pre-line pl-3 border-l-2 border-ui-gold/30" style={{ fontFamily: 'Inter, sans-serif' }}>{subRace.lore}</p>
-                  </div>
-                )}
-                {subRaces.length > 0 && (
-                  <div className="mt-4 pt-3 border-t border-ui-gold/20">
-                    <p className="text-xs font-medium text-ui-gold/70 mb-2" style={{ fontFamily: 'Inter, sans-serif' }}>Sous-race</p>
-                    <div className="flex flex-wrap gap-2">
-                      {subRaces.map((sr) => {
-                        const subSelected = pc.subRaceId === sr.id
-                        return (
-                          <ChoiceButton
-                            key={sr.id}
-                            size="md"
-                            selected={subSelected}
-                            onClick={() => setPc((p) => ({ ...p, subRaceId: sr.id }))}
-                            title={sr.description}
-                          >
-                            {sr.name}
-                          </ChoiceButton>
-                        )
-                      })}
-                    </div>
-                  </div>
-                )}
-              </>
-            )
-          })()}
-        </div>
-      </div>
-    </div>
-  )
+const freshStory = (pc: PlayerCharacter): Partial<PlayerCharacter> => {
+  const story = generateStory(pc)
+  return { background: story, storyText: story, storyKey: getStoryKey(pc) }
 }
 
-const SKILL_SECTIONS = [
-  { id: 'Martial', name: 'Guerrier' },
-  { id: 'Furtivité', name: 'Voleur' },
-  { id: 'Magie', name: 'Magie' },
-] as const
-
-function StepPrimary({ pc, setPc }: { pc: WizardPC; setPc: React.Dispatch<React.SetStateAction<WizardPC>> }) {
+function StepStory({ pc, update }: StepProps) {
+  const suggestion = generateStory(pc)
   return (
-    <div className="flex flex-col min-h-0 flex-1">
-      <div className="shrink-0 space-y-1 mb-3">
-        <h2 className="text-lg font-semibold text-ui-gold" style={{ fontFamily: 'Cinzel, serif' }}>
-          Affinités
-        </h2>
-        <p className="text-sm text-ui-text/90 leading-snug" style={{ fontFamily: 'Inter, sans-serif' }}>
-          Choisissez <strong>3 affinités majeures</strong>, +4 au dé. <span className="text-ui-gold font-medium">{pc.primarySkills.length} / 3 choisies</span>
-        </p>
-      </div>
-      <div className="flex-1 min-h-0 min-w-0">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-        {SKILL_SECTIONS.map((section) => {
-          const sectionSkills = SKILLS.filter((s) => s.category === section.id)
-          if (sectionSkills.length === 0) return null
-          return (
-            <div key={section.id} className="space-y-2">
-              <p className="text-xs font-medium text-ui-gold/70 uppercase tracking-wider" style={{ fontFamily: 'Inter, sans-serif' }}>
-                {section.name}
-              </p>
-              <div className="space-y-1.5">
-                {sectionSkills.map((s) => {
-                  const selected = pc.primarySkills.includes(s.id)
-                  const disabled = pc.secondarySkills.includes(s.id)
-                  return (
-                    <ChoiceLabel key={s.id} selected={selected} disabled={disabled} className="p-2">
-                      <input
-                        type="checkbox"
-                        checked={selected}
-                        disabled={disabled}
-                        onChange={() => {
-                          if (disabled) return
-                          setPc((p) => {
-                            const next = selected ? p.primarySkills.filter((id) => id !== s.id) : p.primarySkills.length < 3 ? [...p.primarySkills, s.id] : p.primarySkills
-                            return { ...p, primarySkills: next }
-                          })
-                        }}
-                        className="sr-only"
-                      />
-                      <span className={cn('font-medium block', selected ? 'text-ui-gold' : 'text-ui-text')}>{s.name}</span>
-                      <p className="text-xs mt-0.5 text-ui-muted leading-snug line-clamp-1">{s.description}</p>
-                    </ChoiceLabel>
-                  )
-                })}
-              </div>
-            </div>
-          )
-        })}
-        </div>
-      </div>
-    </div>
-  )
-}
+    <div className="creation-narrow">
+      <StepIntro title="Histoire">
+        La campagne s’ouvre dans une prison, à la frontière entre Cyrodiil et Lenclume. Dites ce qui vous y a
+        conduit et ce que vous comptez faire en sortant.
+      </StepIntro>
 
-function StepSecondary({ pc, setPc }: { pc: WizardPC; setPc: React.Dispatch<React.SetStateAction<WizardPC>> }) {
-  const tesClass = pc.primarySkills.length === 3 && pc.secondarySkills.length === 3 ? deduceClass(pc.primarySkills, pc.secondarySkills) : null
-  return (
-    <div className="flex flex-col min-h-0 flex-1">
-      <div className="shrink-0 space-y-1 mb-3">
-        <h2 className="text-lg font-semibold text-ui-gold" style={{ fontFamily: 'Cinzel, serif' }}>
-          Talents
-        </h2>
-        <p className="text-sm text-ui-text/90 leading-snug" style={{ fontFamily: 'Inter, sans-serif' }}>
-          Choisissez <strong>3 talents mineurs</strong>, +2 au dé, différents des affinités. <span className="text-ui-gold font-medium">{pc.secondarySkills.length} / 3 choisis</span>
-        </p>
-      </div>
-      <div className="flex-1 min-h-0 min-w-0">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-        {SKILL_SECTIONS.map((section) => {
-          const sectionSkills = SKILLS.filter((s) => s.category === section.id)
-          if (sectionSkills.length === 0) return null
-          return (
-            <div key={section.id} className="space-y-2">
-              <p className="text-xs font-medium text-ui-gold/70 uppercase tracking-wider" style={{ fontFamily: 'Inter, sans-serif' }}>
-                {section.name}
-              </p>
-              <div className="space-y-1.5">
-                {sectionSkills.map((s) => {
-                  const isPrimary = pc.primarySkills.includes(s.id)
-                  const selected = pc.secondarySkills.includes(s.id)
-                  if (isPrimary) {
-                    return (
-                      <div
-                        key={s.id}
-                        className="p-2 rounded-sm border border-ui-gold/5 bg-ui-surface/40 text-ui-muted/40 cursor-default"
-                        style={{ fontFamily: 'Inter, sans-serif' }}
-                      >
-                        <span className="font-medium block text-ui-muted/50">{s.name} <span className="text-ui-gold/40 text-xs font-normal">· validé</span></span>
-                        <p className="text-xs mt-0.5 leading-snug line-clamp-1 opacity-60">{s.description}</p>
-                      </div>
-                    )
-                  }
-                  return (
-                    <ChoiceLabel key={s.id} selected={selected} className="p-2">
-                      <input
-                        type="checkbox"
-                        checked={selected}
-                        onChange={() => {
-                          setPc((p) => {
-                            const next = selected ? p.secondarySkills.filter((id) => id !== s.id) : p.secondarySkills.length < 3 ? [...p.secondarySkills, s.id] : p.secondarySkills
-                            return { ...p, secondarySkills: next }
-                          })
-                        }}
-                        className="sr-only"
-                      />
-                      <span className={cn('font-medium block', selected ? 'text-ui-gold' : 'text-ui-text')}>{s.name}</span>
-                      <p className="text-xs mt-0.5 text-ui-muted leading-snug line-clamp-1">{s.description}</p>
-                    </ChoiceLabel>
-                  )
-                })}
-              </div>
-            </div>
-          )
-        })}
-        </div>
-      </div>
-      {tesClass && (
-        <div className="p-4 border border-ui-gold/20 rounded-sm bg-ui-gold/5 mt-4 space-y-3">
-          <div>
-            <p className="text-sm font-medium text-ui-gold mb-1" style={{ fontFamily: 'Inter, sans-serif' }}>Profil suggéré : {tesClass.name}</p>
-            <p className="text-sm text-ui-text/90 leading-relaxed" style={{ fontFamily: 'Inter, sans-serif' }}>{tesClass.description}</p>
-          </div>
-          <label className="block">
-            <span className="block text-xs font-medium text-ui-gold/80 mb-1.5" style={{ fontFamily: 'Inter, sans-serif' }}>Nom de la classe pour la fiche</span>
-            <Input
-              value={pc.customClassName ?? tesClass.name}
-              onChange={(e) => setPc((p) => ({ ...p, customClassName: e.target.value.trim() || undefined }))}
-              placeholder={tesClass.name}
-              className="text-sm"
-            />
-          </label>
+      <StaleStory pc={pc} onReplace={() => update(freshStory(pc))} />
+
+      <Field label="Pourquoi êtes-vous en prison ?">
+        <Textarea rows={10} value={pc.background} onChange={(e) => update({ background: e.target.value })} />
+      </Field>
+      {pc.background.trim() ? null : (
+        <div className="creation-panel mb-8">
+          <h3 className="creation-section-label">Un récit possible</h3>
+          <p className="mb-4">{suggestion}</p>
+          <Button type="button" variant="secondary" onClick={() => update(freshStory(pc))}>
+            Reprendre ce récit
+          </Button>
         </div>
       )}
+
+      <Field label="Savoir" help="Un domaine lié à votre passé. Vous y lancez vos dés avec +4.">
+        <Input
+          list="creation-savoirs"
+          value={pc.savoir}
+          maxLength={60}
+          placeholder="Dwemers, commerce, guerre…"
+          onChange={(e) => update({ savoir: e.target.value })}
+        />
+      </Field>
+      <datalist id="creation-savoirs">
+        {SAVOIRS.map((s) => (
+          <option key={s} value={s} />
+        ))}
+      </datalist>
+      <Field label="Objectif" help="Ce que vous ferez dès que vous serez dehors.">
+        <Input
+          value={pc.goal}
+          maxLength={200}
+          placeholder="Retrouver qui a signé mon arrestation"
+          onChange={(e) => update({ goal: e.target.value })}
+        />
+      </Field>
+      <Field label="Peur" help="Ce qui peut vous faire perdre votre sang-froid.">
+        <Input
+          value={pc.fear}
+          maxLength={200}
+          placeholder="Les espaces clos, l’eau noire, une certaine voix"
+          onChange={(e) => update({ fear: e.target.value })}
+        />
+      </Field>
+      <Field label="Lien avec un autre personnage joueur" help="À décider avec la personne concernée.">
+        <Input
+          value={pc.bond}
+          maxLength={200}
+          placeholder="Marc partage sa ration avec moi et refuse de dire pourquoi"
+          onChange={(e) => update({ bond: e.target.value })}
+        />
+      </Field>
     </div>
   )
 }
 
-function StepBackground({ pc, setPc }: { pc: WizardPC; setPc: React.Dispatch<React.SetStateAction<WizardPC>> }) {
-  const pcInput = {
-    name: pc.name,
-    raceId: pc.raceId,
-    subRaceId: pc.subRaceId,
-    primarySkills: pc.primarySkills,
-    secondarySkills: pc.secondarySkills,
-  }
-  const suggestion = generateStorySuggestion(pcInput)
-
-  function handleUseSuggestion() {
-    const narrative = generateNarrativeBackground(pcInput)
-    setPc((p) => ({ ...p, background: narrative }))
-  }
+function StepGear({ pc, update }: StepProps) {
+  const { confiscated } = pc
+  const cls = deduceClass(pc.primarySkills, pc.secondarySkills)
+  const example = CONFISCATED_BY_CLASS[cls.id]
+  const set = (patch: Partial<typeof confiscated>) => update({ confiscated: { ...confiscated, ...patch } })
 
   return (
-    <div className="space-y-4">
-      <h2 className="text-lg font-semibold text-ui-gold" style={{ fontFamily: 'Cinzel, serif' }}>
-        Histoire
-      </h2>
-      <p className="text-sm text-ui-text/90 leading-relaxed" style={{ fontFamily: 'Inter, sans-serif' }}>
-        Racontez <strong>pourquoi votre personnage se retrouve en prison</strong> dans cette forteresse à la frontière Cyrodiil–Hammerfell. Son passé, son métier, les circonstances de son arrestation.
-      </p>
-
-      <div className="p-4 border border-ui-gold/20 rounded-sm bg-ui-gold/5 space-y-3">
-        <p className="text-xs font-medium text-ui-gold/80 mb-2" style={{ fontFamily: 'Inter, sans-serif' }}>
-          Suggestion selon votre personnage
-        </p>
-        <p className="text-sm text-ui-text/90 leading-relaxed" style={{ fontFamily: 'Inter, sans-serif' }}>
-          {suggestion}
-        </p>
-        <ChoiceButton size="md" selected onClick={handleUseSuggestion}>
-          Utiliser cette suggestion
-        </ChoiceButton>
-      </div>
-
-      <label className="block">
-        <span className="block text-sm font-medium text-ui-gold/90 mb-2" style={{ fontFamily: 'Inter, sans-serif' }}>
-          Votre récit
-        </span>
-        <p className="text-xs text-ui-muted mb-2" style={{ fontFamily: 'Inter, sans-serif' }}>
-          Modifiez librement ou écrivez votre propre histoire.
-        </p>
-        <textarea
-          value={pc.background ?? ''}
-          onChange={(e) => setPc((p) => ({ ...p, background: e.target.value }))}
-          placeholder="Ancien soldat impérial, a quitté la légion après la Grande Guerre. Arrêté pour désertion à la frontière…"
-          rows={4}
-          className="ui-input min-h-[8rem] resize-y leading-relaxed w-full"
+    <div className="creation-narrow">
+      <StepIntro title="Ce qu’on vous a confisqué">
+        Vous commencez sans rien. Le registre de la prison garde pourtant trace de trois choses prises à votre arrivée.
+        Votre MJ sait où elles sont.
+      </StepIntro>
+      <Field label="Une arme">
+        <Input
+          value={confiscated.weapon}
+          maxLength={100}
+          placeholder={example.weapon}
+          onChange={(e) => set({ weapon: e.target.value })}
         />
-      </label>
+      </Field>
+      <Field label="Type d’arme">
+        <select
+          className="ui-input"
+          value={confiscated.weaponType}
+          onChange={(e) => set({ weaponType: e.target.value as WeaponTypeId })}
+        >
+          {WEAPON_TYPES.map((w) => (
+            <option key={w.id} value={w.id}>
+              {w.name}, {w.damage} de dégâts
+            </option>
+          ))}
+        </select>
+      </Field>
+      <Field label="Un objet utile">
+        <Input
+          value={confiscated.item}
+          maxLength={100}
+          placeholder={example.item}
+          onChange={(e) => set({ item: e.target.value })}
+        />
+      </Field>
+      <Field label="Un souvenir" help="Sans valeur pour les gardes.">
+        <Input
+          value={confiscated.keepsake}
+          maxLength={100}
+          placeholder={example.keepsake}
+          onChange={(e) => set({ keepsake: e.target.value })}
+        />
+      </Field>
+      <Button type="button" variant="secondary" onClick={() => update({ confiscated: example })}>
+        Reprendre les exemples
+      </Button>
     </div>
   )
 }
 
-function CharacterSheetExport({
-  character,
-  standalone,
-  onClose,
-  containerRef,
-  hideButtons,
+function Stepper({
+  label,
+  value,
+  min = 0,
+  max,
+  onChange,
 }: {
-  character: PlayerCharacter
-  standalone: boolean
-  onClose?: () => void
-  containerRef?: React.RefObject<HTMLDivElement | null>
-  hideButtons?: boolean
+  label: string
+  value: number
+  min?: number
+  max: number
+  onChange: (value: number) => void
 }) {
-  const localRef = useRef<HTMLDivElement>(null)
-  const sheetContainerRef = containerRef ?? localRef
+  return (
+    <div className="creation-stepper" role="group" aria-label={label}>
+      <span>{label}</span>
+      <button type="button" aria-label={`${label} : retirer 1`} disabled={value <= min} onClick={() => onChange(value - 1)}>
+        −
+      </button>
+      <output>
+        {value} <small>sur {max}</small>
+      </output>
+      <button type="button" aria-label={`${label} : ajouter 1`} disabled={value >= max} onClick={() => onChange(value + 1)}>
+        +
+      </button>
+    </div>
+  )
+}
+
+function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => void }) {
+  const exportRef = useRef<HTMLDivElement>(null)
   const [exporting, setExporting] = useState(false)
+  const [exportError, setExportError] = useState(false)
+  const fileName = `fiche-${pc.name.trim().replace(/[^\p{L}\p{N}]+/gu, '-') || 'personnage'}`
+
+  function handlePrint() {
+    const previousTitle = document.title
+    window.addEventListener('afterprint', () => (document.title = previousTitle), { once: true })
+    document.title = fileName
+    window.print()
+  }
 
   async function handleDownload() {
-    if (!sheetContainerRef.current) return
+    if (!exportRef.current) return
     setExporting(true)
+    setExportError(false)
+    // html2canvas mesure la ligne de base avec une image en ligne ; Tailwind les met en bloc et le texte descend.
+    const baselineFix = document.createElement('style')
+    baselineFix.textContent = 'body > div > img { display: inline !important; }'
+    document.head.append(baselineFix)
     try {
       const { default: html2canvas } = await import('html2canvas')
-      const canvas = await html2canvas(sheetContainerRef.current, { backgroundColor: 'rgb(18, 18, 22)', scale: 2, useCORS: true, logging: false })
+      await document.fonts.ready
+      const canvas = await html2canvas(exportRef.current, { backgroundColor: '#ffffff', scale: 2, logging: false })
+      const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'))
+      if (!blob) throw new Error('Image vide')
+      const url = URL.createObjectURL(blob)
       const link = document.createElement('a')
-      link.download = `fiche-${character.name.replace(/\s+/g, '-') || 'personnage'}.png`
-      link.href = canvas.toDataURL('image/png')
+      link.download = `${fileName}.png`
+      link.href = url
       link.click()
+      setTimeout(() => URL.revokeObjectURL(url), 10_000)
+    } catch {
+      setExportError(true)
     } finally {
+      baselineFix.remove()
       setExporting(false)
     }
   }
 
+  const maxHealth = getMaxHealth(pc)
+  const maxMagic = getMaxMagic(pc)
+
   return (
-    <div className="space-y-6">
-      <h2 className="text-lg font-semibold text-ui-gold" style={{ fontFamily: 'Cinzel, serif' }}>
-        Fiche de personnage
-      </h2>
-      <p className="text-sm text-ui-text/90 leading-relaxed" style={{ fontFamily: 'Inter, sans-serif' }}>
-        Votre fiche est prête. Imprimez-la au format A4 ou téléchargez l'image pour l'envoyer au meneur de jeu.
-      </p>
-      <div id="character-sheet-print" ref={sheetContainerRef} className="character-sheet-print flex flex-col items-center gap-6 bg-ui-bg p-6 border border-ui-gold/10 rounded-sm">
-        <CharacterSheet character={character} />
-        <div className="hidden print:block w-full">
-          <CharacterSheetPage2 character={character} />
+    <>
+      <div className="creation-sheet-head">
+        <StepIntro title="Fiche de personnage">
+          Vos changements sont gardés dans ce navigateur. L’impression et l’image contiennent les deux pages.
+        </StepIntro>
+        <div className="creation-choices">
+          <Button type="button" onClick={handlePrint}>
+            Imprimer
+          </Button>
+          <Button type="button" variant="secondary" onClick={handleDownload} disabled={exporting}>
+            {exporting ? 'Image en cours…' : 'Télécharger l’image'}
+          </Button>
+        </div>
+        {exportError ? (
+          <p role="alert">L’image n’a pas pu être créée. Utilisez Imprimer, puis « Enregistrer en PDF ».</p>
+        ) : null}
+      </div>
+
+      {isStoryStale(pc) ? (
+        <div className="creation-warning" role="alert">
+          <p>Le récit de cette fiche décrit vos anciens choix.</p>
+          <Button type="button" variant="secondary" onClick={goToStory}>
+            Revoir le récit
+          </Button>
+        </div>
+      ) : null}
+
+      <div className="creation-sheet">
+        <div className="creation-editor">
+          <details open>
+            <summary>Pendant la partie</summary>
+            <Stepper
+              label="Santé"
+              value={Math.min(pc.health ?? maxHealth, maxHealth)}
+              max={maxHealth}
+              onChange={(health) => update({ health })}
+            />
+            {maxMagic > 0 ? (
+              <Stepper
+                label="Magie"
+                value={Math.min(pc.magic ?? maxMagic, maxMagic)}
+                max={maxMagic}
+                onChange={(magic) => update({ magic })}
+              />
+            ) : null}
+            <Stepper label="Blessures" value={pc.wounds} max={3} onChange={(wounds) => update({ wounds })} />
+            <Field label="Or">
+              <Input
+                type="number"
+                inputMode="numeric"
+                min={0}
+                value={pc.gold || ''}
+                placeholder="0"
+                onChange={(e) => update({ gold: Math.max(0, Math.trunc(Number(e.target.value)) || 0) })}
+              />
+            </Field>
+            <Field label="Notes">
+              <Textarea rows={4} value={pc.notes} onChange={(e) => update({ notes: e.target.value })} />
+            </Field>
+          </details>
+
+          <details>
+            <summary>Équipement porté</summary>
+            {EQUIPMENT_SLOTS.map((slot) => (
+              <Field key={slot.id} label={slot.name}>
+                <Input
+                  value={pc.equipment[slot.id] ?? ''}
+                  maxLength={100}
+                  placeholder={slot.hint}
+                  onChange={(e) => update({ equipment: { ...pc.equipment, [slot.id]: e.target.value } })}
+                />
+              </Field>
+            ))}
+          </details>
+
+          <details>
+            <summary>Sac</summary>
+            {pc.inventory.map((item, i) => {
+              const set = (patch: Partial<typeof item>) =>
+                update({ inventory: pc.inventory.map((it, j) => (j === i ? { ...it, ...patch } : it)) })
+              return (
+                <div key={i} className="creation-row">
+                  <Input
+                    aria-label={`Objet ${i + 1}`}
+                    value={item.name}
+                    maxLength={100}
+                    onChange={(e) => set({ name: e.target.value })}
+                  />
+                  <Input
+                    aria-label={`Quantité de l’objet ${i + 1}`}
+                    type="number"
+                    inputMode="numeric"
+                    min={0}
+                    value={item.quantity || ''}
+                    onChange={(e) => set({ quantity: Math.max(0, Math.trunc(Number(e.target.value)) || 0) })}
+                  />
+                  <button
+                    type="button"
+                    aria-label={`Retirer l’objet ${i + 1}`}
+                    onClick={() => update({ inventory: pc.inventory.filter((_, j) => j !== i) })}
+                  >
+                    ×
+                  </button>
+                </div>
+              )
+            })}
+            <Button
+              type="button"
+              variant="secondary"
+              onClick={() => update({ inventory: [...pc.inventory, { name: '', quantity: 1 }] })}
+            >
+              Ajouter un objet
+            </Button>
+          </details>
+
+          <details>
+            <summary>Sorts</summary>
+            {pc.spells.map((spell, i) => (
+              <div key={i} className="creation-row">
+                <Input
+                  aria-label={`Sort ${i + 1}`}
+                  value={spell}
+                  maxLength={100}
+                  placeholder="Flammes, Destruction, mineur"
+                  onChange={(e) => update({ spells: pc.spells.map((s, j) => (j === i ? e.target.value : s)) })}
+                />
+                <button
+                  type="button"
+                  aria-label={`Retirer le sort ${i + 1}`}
+                  onClick={() => update({ spells: pc.spells.filter((_, j) => j !== i) })}
+                >
+                  ×
+                </button>
+              </div>
+            ))}
+            <Button type="button" variant="secondary" onClick={() => update({ spells: [...pc.spells, ''] })}>
+              Ajouter un sort
+            </Button>
+          </details>
+
+          <details>
+            <summary>Progression</summary>
+            <p className="ui-field-help mb-3">
+              +1 par scénario à une compétence utilisée avec un enjeu, et un +1 de plus en fin d’acte. Plafonds : 5 à
+              l’acte I, 6 au II, 8 au III, 10 au IV.
+            </p>
+            {SKILLS.map((s) => {
+              const gained = pc.progress[s.id] ?? 0
+              const value = getSkillValue(pc, s.id)
+              return (
+                <Stepper
+                  key={s.id}
+                  label={s.name}
+                  value={value}
+                  min={value - gained}
+                  max={SKILL_CAP}
+                  onChange={(next) => update({ progress: { ...pc.progress, [s.id]: gained + next - value } })}
+                />
+              )
+            })}
+          </details>
+        </div>
+
+        <div className="creation-preview">
+          <CharacterSheet character={pc} />
+          <CharacterSheetPage2 character={pc} />
         </div>
       </div>
 
-      {!hideButtons && (
-        <div className="flex flex-wrap gap-3">
-          <Button
-            type="button"
-            onClick={() => {
-              const prevTitle = document.title
-              document.title = ''
-              window.print()
-              window.onafterprint = () => {
-                document.title = prevTitle
-                window.onafterprint = null
-              }
-            }}
-          >
-            Imprimer (A4)
-          </Button>
-          <Button type="button" variant="secondary" onClick={handleDownload} disabled={exporting}>
-            {exporting ? 'Génération…' : 'Télécharger l\'image'}
-          </Button>
-          {!standalone && onClose && (
-            <Button type="button" variant="secondary" onClick={onClose}>Fermer</Button>
-          )}
-        </div>
+      {/* Copie au format A4, hors écran : elle sert à l'impression et à l'image, quelle que soit la taille du téléphone. */}
+      {createPortal(
+        <div id="character-sheet-print" ref={exportRef} aria-hidden="true">
+          <CharacterSheet character={pc} />
+          <CharacterSheetPage2 character={pc} />
+        </div>,
+        document.body
       )}
-    </div>
+    </>
   )
 }

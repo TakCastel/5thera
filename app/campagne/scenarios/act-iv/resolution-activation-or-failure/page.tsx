@@ -1,362 +1,359 @@
-import { BookPage } from '@/components/BookPage'
+import { ALire } from '@/components/ALire'
+import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
+import { EnJeu } from '@/components/EnJeu'
+import { Pnj } from '@/components/Pnj'
+import { Replique } from '@/components/Replique'
 import { RuleBox } from '@/components/RuleBox'
-import { ScenarioPager } from '@/components/ScenarioPager'
-import { withBasePath } from '@/lib/asset'
-import Image from 'next/image'
-import Link from 'next/link'
-import type { ReactNode } from 'react'
+import { ScenarioPage } from '@/components/ScenarioPage'
+
+export const metadata = { title: 'Le Dernier Choix' }
 
 export default function Page() {
-  const N = ({ slug, children }: { slug: string; children: ReactNode }) => (
-    <Link href={`/campagne/personnages/${slug}`} className="text-amber-700 hover:underline">
-      {children}
-    </Link>
-  )
-
-  const Quote = ({ children }: { children: ReactNode }) => (
-    <div className="my-4 rounded-md border-l-4 border-amber-600 bg-stone-50 px-4 py-3 text-stone-900 dark:bg-stone-900/50 dark:text-stone-100">
-      <div className="italic leading-relaxed">{children}</div>
-    </div>
-  )
-
   return (
-    <BookPage>
-      <Link href="/campagne/scenarios/act-iv" className="text-amber-600 hover:text-amber-700 mb-4 inline-block">
-        ← Back to Act IV
-      </Link>
-
-      <h1 className="page-title-xl">Resolution: Activation or Failure</h1>
-
-      <div className="my-6">
-        <Image
-          src={withBasePath('/assets/quests/quest-15.png')}
-          alt="Illustration de la quête 15 — Resolution: Activation or Failure"
-          width={1536}
-          height={1024}
-          className="h-auto w-full rounded-lg border border-stone-200 dark:border-stone-800"
-          priority
-        />
-      </div>
-
-      <BookSection title="Opening">
+    <ScenarioPage id="act-iv/resolution-activation-or-failure">
+      <BookSection title="Situation">
         <p>
-          Once the boss falls, the room does not become peaceful. It becomes louder in a different way, like silence with
-          teeth. The Aetherius Pylon stands at the center of the chamber, still humming, still threaded to the star
-          breaches above, still throwing pale rays across inscriptions that look like math written by people who believed
-          the sky could be negotiated. The party is bruised and out of breath, and for the first time in a long time
-          nobody is actively trying to kill them in the next ten seconds, which is when the real weight finally arrives.
-          They did not come here to win a duel. They came here to touch a mechanism that can decide whether Nirn keeps
-          existing in a recognizable shape.
-        </p>
-        <p>
-          The pylon does not feel like a lever. It feels like a choice that was never meant to belong to mortals. Its
-          light responds to proximity like a living thing. The aetherium fragment hums in sympathy, as if it recognizes an
-          old language. Down in the far distance, through layers of stone and distance and war, the party can almost
-          imagine the brass titan moving, bending the world as if the world were thin cloth. The window to act is open. It
-          will not stay open.
-        </p>
-        <p>
-          If they are not alone, it is because the campaign has been building toward this room for a long time, and every
-          earlier rescue has a chance to pay dividends now. If <N slug="mananaut-savant-irius-quill">Irius Quill</N> is
-          still alive, he keeps one hand on the ship’s ward readings like a man holding a wounded animal still, because he
-          is the one who supervised the build and knows what the ship sounds like when it is lying. If he is not, the deck
-          above feels emptier, and the ship’s hum has to speak for itself. <N slug="master-artificer-helvion-sarn">Helvion
-          Sarn</N>, if he still lives, is the person who makes that hum honest with hands and tools, not leadership. If <N slug="magister-calara-vorian">
-          Calara Vorian</N> is present, she listens to the pylon’s note and translates it into orders without letting her
-          voice tremble. If she is not, the party feels the absence of a mind that could turn panic into procedure.
-        </p>
-        <p>
-          If <N slug="whisper-agent-silene-noct">Silene Noct</N> survived the edges and the portals, she watches the chamber
-          like a knife watching a throat, because the Dominion’s favorite moment is the one after you think you won. If she
-          did not, the edges feel unguarded. And if <N slug="redoran-envoy-vedran-relas">Vedran Relas</N> made it off the
-          surface, his presence is a reminder that any world saved will be argued over the next morning. If he did not,
-          the arguments still happen. They simply happen without the one voice the party trusted to say them honestly.
+          Le Pylône est éveillé et le Numidium figé, un pied en l’air. Cela durera jusqu’à ce que l’aube le touche. D’ici là,
+          les PJ doivent décider : détruire la machine, ou la reconfigurer et laisser quelqu’un pour la tenir. Les deux
+          solutions fonctionnent et les deux coûtent cher. Il n’y a plus d’ennemi à battre. Cette séance se joue surtout en
+          paroles, avec un seul test par personnage, puis chacun raconte sa vie d’après.
         </p>
       </BookSection>
 
-      <BookSection title="Campaign Note">
-        <RuleBox title="Read aloud">
+      <ALire>
+        <p>
+          Personne n’essaie plus de vous tuer. Il faut un moment pour le croire. La poussière du combat flotte encore à
+          hauteur d’épaule. Sous la coupole, Nirn tourne lentement, et une ligne de lumière avance sur l’océan. Elle a encore
+          du chemin à faire.
+        </p>
+      </ALire>
+
+      <BookSection title="Avant de jouer">
+        <ul>
+          <li>
+            Sortez vos notes : la <strong>Coque</strong>, l’<strong>ancre</strong> de chacun (scénario 12), les dettes, les accords passés au scénario 8, et ce que les PJ ont promis au sujet de la Clé pendant le conseil du scénario 10.
+          </li>
+          <li>
+            Faites la liste des alliés vivants. Les répliques ci-dessous n’appartiennent qu’à eux. Un mort laisse un objet et
+            une place vide, jamais une voix.
+          </li>
+          <li>
+            Dans cette salle, un mensonge fait pâlir les rayons. Les joueurs l’ont vu au scénario 14. Rappelez-le : quand un
+            personnage dira « je n’ai pas peur », la lumière répondra.
+          </li>
+        </ul>
+        <RuleBox title="La fenêtre" label="Règle">
           <p>
-            “There is a moment in every legend where the hero expects a reward and instead finds a decision. The kind of
-            decision that turns victory into responsibility. The kind that tells you, very clearly, that survival and
-            salvation are not always the same thing.”
-          </p>
-        </RuleBox>
-        <Quote>
-          <N slug="mananaut-savant-irius-quill">Irius Quill</N> : “When mortals touch an interface like this, the device does
-          not ask if you are worthy. It asks if you are consistent.”
-        </Quote>
-      </BookSection>
-
-      <BookSection title="The Pylon’s Two Uses">
-        <p>
-          Give the players the information cleanly, then let them argue, because this is not a puzzle. It is a moral fork
-          with cosmic consequences. The pylon can be used in two distinct modes, and both work. The question is what
-          “work” means.
-        </p>
-        <RuleBox title="Campaign Note">
-          <p>
-            Do not make the outcomes legible like a menu. The party is not operating a familiar machine. They are touching
-            an interface built for a different scale of mind. They can infer directions, they can feel intent, and they can
-            see that one path is severance and one path is binding, but they should not know the exact shape of the bill
-            until the bill arrives.
-          </p>
-          <p>
-            Destruction, to them, can plausibly mean destroying Numidium. They do not automatically know it also means
-            striking Mundus like a bell. Reconfiguration can plausibly mean saving Nirn cleanly. They do not automatically
-            know it also means turning the moons into a permanent wound-system. Let their choice be about values under
-            uncertainty, not about picking the option with the best written warning label.
-          </p>
-        </RuleBox>
-        <p>
-          The first mode is destruction. The party can overload and shatter the pylon, turning its lattice into a single
-          catastrophic discharge. That wave will slam through the Mundus lattice and force Numidium into immediate
-          shutdown, like cutting the throat of a god machine with a burst of pure denial. It is fast. It is final. It is
-          also violent in a way that does not care who is standing on the floor when physics hiccups. The risk is not
-          “some damage.” The risk is that the laws of Mundus convulse, that coastlines rewrite, that storms become
-          permanent, that cities fall into the sea, that the world survives but not in the shape anyone recognizes. It is
-          a near Landfall path, an act of salvation that looks suspiciously like catastrophe wearing a heroic name.
-        </p>
-        <p>
-          The second mode is reconfiguration. The party can tune the pylon, redirecting and binding Numidium’s output into
-          a new sink, pushing the titan’s reality bending away from Nirn and into the lunar system itself. This saves the
-          world below with far less immediate collateral, but it transforms Masser, and possibly Secunda, into something
-          else. A land that glows under cosmic strain, a place where the sky behaves like a wound, where magic is louder,
-          where certain things can survive that should not, and where the pylon becomes a permanent beacon. Nirn is saved,
-          but the moons become dangerous, sacred, and contested in a way that will never stop mattering.
-        </p>
-        <p>
-          Make it clear this is not a good ending and bad ending slider. This is what the party is willing to pay, and who
-          they are willing to make pay with them.
-        </p>
-        <Quote>
-          <N slug="whisper-agent-silene-noct">Silene Noct</N> : “A clean victory is the first lie an empire tells itself.”
-        </Quote>
-      </BookSection>
-
-      <BookSection title="How to Run It">
-        <p>
-          Treat the resolution as a final sequence under time pressure, even after the fight. The pylon is active, the
-          chamber is unstable, and the enemy’s defeat does not freeze the war below. Give the party a short window,
-          measured in beats rather than minutes, and let every check represent action in a moment where hesitation has a
-          cost.
-        </p>
-        <p>
-          You can frame activation as a three step process, whichever mode they choose. Identify the correct console
-          pattern, seat the aetherium key, and maintain the mental anchor while the pylon completes its cycle. Each step
-          can be carried by different characters, and each failure does not stop the attempt. It introduces a
-          complication, a surge, a backlash, a crack in the fragment, a memory scar, or an enemy reinforcement arriving
-          late.
-        </p>
-        <p>
-          If you want a final sting, let the boss’s remnants still matter. A dying curse. A last ward collapse. A daedric
-          parasite on the hull that begins chewing through the ship’s protection. Not to steal the scene, only to keep the
-          choice sharp.
-        </p>
-        <p>
-          Keep the supporting cast useful rather than loud. <N slug="magister-calara-vorian">Calara</N> can call out which
-          inscription band corresponds to severance versus binding. <N slug="mananaut-savant-irius-quill">Irius</N> can
-          warn when the ship’s wards are about to brown out. <N slug="whisper-agent-silene-noct">Silene</N> can spot the
-          telltale shimmer of a late portal before it becomes a problem. <N slug="mananaut-savant-irius-quill">Irius</N>
-          can name the lunar phase symbols and keep the party from guessing wrong. <N slug="redoran-envoy-vedran-relas">
-          Vedran</N>, if present, can frame the political cost without turning it into a debate club, because honor is still
-          a weapon when the room is trying to turn choice into panic.
-        </p>
-        <p>
-          Give the party a living stake to protect. By this point, one of the surviving allies should feel like the last
-          thread connecting the campaign’s human scale to its cosmic scale. If <N slug="mananaut-savant-irius-quill">Irius</N>
-          is the last one standing, he can offer to take the backlash into his own body so the ship stays coherent, because
-          he understands that a machine can survive a wound better than a world can survive a lie. If <N
-          slug="magister-calara-vorian">Calara</N> is the last one standing, she can offer to become the mental anchor so the
-          pattern holds. If <N slug="whisper-agent-silene-noct">Silene</N> is the last one standing, she can offer to seal
-          the chamber behind them and accept that she might not be on the same side of the door when it closes. Let the
-          party save that person if they choose to pay with something else. Let them lose that person if they choose speed,
-          certainty, or pride. Either way, make the ending remember a name.
-        </p>
-      </BookSection>
-
-      <BookSection title="Play Sequence">
-        <h3 className="text-xl font-bold mt-2">Beat 1: The Room Settles</h3>
-        <p>
-          Immediate danger is gone, but the room is still alive with energy. Rays shift. Inscriptions flare. The pylon’s
-          hum deepens like a heart learning a new rhythm. Give the party a brief chance to take stock, then force the
-          decision by showing the cost of delay. A tremor in the stone. A vision through a breach, a flash of Numidium’s
-          light cutting through a regiment. A sense the titan is not waiting for them to be ready.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 2: The Choice Becomes Clear</h3>
-        <p>
-          Present the two modes as something the party can learn through observation and partial translation. One set of
-          inscriptions describes collapse and severance, the language of finality. Another describes redirection and
-          binding, the language of containment. The aetherium fragment behaves differently near different consoles, humming
-          sharply near the overload cradle, steadying near the alignment cradle. Let a character with arcane knowledge
-          recognize the pattern. Let a character with intuition feel what the room wants. Then let the table decide what
-          they do with that knowledge.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 3: The Activation Begins</h3>
-        <p>
-          Once they commit, make the act physical. Consoles must be aligned. Rings must be turned. Aetherium must be
-          seated. In low gravity, every movement is exaggerated, and every slip is humiliating and dangerous. If they
-          chose destruction, the pylon’s light becomes harsher and more unstable, as if the device resists being forced
-          into suicide. If they chose reconfiguration, the light becomes more structured, rays locking into geometry like a
-          machine remembering its purpose.
-        </p>
-        <p>
-          Require a mental anchor. Ask for discipline as the stars press close through the breach network. Failure is not
-          instant doom. It is the moment cosmic dread floods someone’s throat, and another character must grab them, speak
-          their name, pull them back to themselves.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 4: The Last Complication</h3>
-        <p>
-          As the pylon reaches its final cycle, introduce a complication that tests commitment. The fragment begins to
-          crack under strain unless stabilized. The ship’s wards flare and dim, suggesting there may be no return path if
-          they push too hard. A portal flickers at the chamber edge, hinting the Dominion sent a last emissary, or the
-          titan’s essence is trying to interfere.
-        </p>
-        <p>
-          This beat is where the party pays with resources, sacrifices gear, spends rare components, or accepts a permanent
-          mark. Someone takes backlash to protect the others. Someone burns their last healing to keep the anchor steady.
-          Make it feel like the end of a long road, not a button press.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 5: The World Feels It</h3>
-        <p>
-          When the pylon completes, describe the effect as a ripple the party can sense even here. The pylon’s note becomes
-          a clean tone, and breach light stabilizes or flares toward breaking, depending on their choice. For an instant,
-          the moon complex feels like the center of the universe, because for this story it is.
-        </p>
-        <p>
-          Then, far away, the brass titan reacts. Not with dialogue, not with personality, with physics. A shift. A
-          stutter. A massive absence where certainty used to be.
-        </p>
-      </BookSection>
-
-      <BookSection title="Heroic Success: Nirn Saved">
-        <p>
-          If the party reconfigures the pylon successfully, the war below ends abruptly in the way wars end when a god
-          machine stops obeying. Numidium falters, its reality bending losing coherence, and the Dominion’s confidence
-          collapses with it. The colossus does not need to explode. It only needs to become inert, or unstable enough that
-          it cannot be used as a clean weapon. Imperial lines hold. Thalmor plans fracture. The sky stops being a
-          battlefield and becomes sky again.
-        </p>
-        <p>
-          The return can be a triumph, but make it a complicated triumph. They come back aboard the Hope of Cyrodiil if it
-          survives, or by a temporary corridor created by the pylon that feels like walking through a star’s shadow. On
-          Nirn, ceremonies are offered. Titles are suggested. Bards start writing songs before blood is washed off stones.
-          The Empire calls them saviors, because empires need names for miracles. Their bastion, Synod, Whispers, or
-          Redoran will want custody, copies, protocols, secrecy, and rights.
-        </p>
-        <p>
-          The moment they step back into a room with air that tastes like home, the old world tries to put handles on what
-          happened. <N slug="legate-serena-aquilios">Legate Serena Aquilios</N> wants the story to become an order of
-          battle. <N slug="aide-caeso-vibius">Caeso Vibius</N> wants the paperwork to become a cage that keeps the wrong
-          hands from the right secrets. <N slug="magister-calara-vorian">Calara</N> wants protocols. <N
-          slug="whisper-agent-silene-noct">Silene</N> wants silence. <N slug="redoran-envoy-vedran-relas">Vedran</N> wants
-          assurances that the Empire’s salvation does not become Morrowind’s next problem.
-        </p>
-        <p>
-          The epilogue is where the party decides what they do with knowledge. Hand the technology to an empire that will
-          weaponize it. Destroy what they can, knowing destruction has a cost. Keep it hidden, becoming caretakers of a
-          secret that will never let them live quietly again. And if they diverted energy toward the moons, Masser is
-          changed. Not ruined, changed. A sacred danger that will draw pilgrims, scholars, thieves, and Thalmor survivors
-          like moths to a wound.
-        </p>
-      </BookSection>
-
-      <BookSection title="Landfall: Nirn in Ruins">
-        <p>
-          If the party chooses destruction, or if they fail to stabilize reconfiguration in time, the pylon’s discharge
-          becomes a catastrophe with a heroic face. Numidium shuts down, yes, but the wave hits Mundus like a hammer to a
-          bell. The laws of the world shudder. Coasts rearrange. Storm fronts become permanent scars. Cities crumble as if
-          their stone forgot it was allowed to be stone. From the moon, the party sees Nirn ignite in streaks, not fully
-          annihilated necessarily, but ravaged into an age that will not be recognizable to anyone who lived before this
-          night.
-        </p>
-        <p>
-          The party survives, but not comfortably. They are stranded on Masser or in the lunar system with whatever
-          resources they carried, plus any other refugees who managed to flee by vessel, portal, or miracle. The campaign
-          does not end. It changes genre. It becomes survival and exile, building shelter under alien light, rationing air
-          and warmth, dealing with internal conflict between cultures forced into one fragile colony. The moon complex
-          becomes sanctuary and threat, because deep beneath its halls may lurk unknown creatures, daedric remnants drawn
-          to the pylon’s wound, or evidence the lunar surface was never as empty as everyone assumed.
-        </p>
-        <p>
-          This sequel path gives you a long frame. Founding a colony. Exploring caverns. Defending against raiders.
-          Managing scarce aetherium. Deciding whether to attempt a return to Nirn, not next week, but generations later,
-          when the world has cooled into a new shape.
-        </p>
-        <p>
-          Even here, the familiar names can still matter. <N slug="mananaut-savant-irius-quill">Irius</N> becomes the
-          person who keeps air and heat honest if he lives, because supervision turns into survival fast when you have no
-          sky. <N slug="master-artificer-helvion-sarn">Helvion</N>, if he is alive, becomes the hands that follow that
-          discipline and keep the colony from dying to small mechanical lies. <N slug="whisper-agent-silene-noct">Silene</N>
-          becomes the knife that keeps the desperate from turning into tyrants. <N slug="redoran-envoy-vedran-relas">
-          Vedran</N> becomes the hand that insists a community can still have honor even when it has no sky.
-        </p>
-      </BookSection>
-
-      <BookSection title="Conclusion">
-        <p>
-          Whatever happens, the story earns its place. The party crossed every tone The Elder Scrolls can hold. Conspiracy
-          and prison. Flight and pursuit. Ancient ruins and political rooms where courtesy is a blade. War at scale. A
-          voyage beyond the sky. A lunar dungeon where the stars are not distant and gods are not abstract. The campaign’s
-          themes converge here, Empire and Dominion rivalry, Dwemer remnants, the danger of ambition that thinks it can own
-          the laws of reality, and the question behind Elder Scrolls myth, whether mortals can defy the impossible without
-          becoming monstrous in the process.
-        </p>
-        <p>
-          Close with an image matching the ending chosen. If Nirn is saved, show the world hanging in the sky, still blue,
-          still alive, and the pylon’s light settling into a quieter glow, as if accepting its new role. If Landfall
-          happens, show the same world burning in slow, distant silence, and let the party hear, through the pylon’s hum,
-          the thin line between salvation and ruin. Either way, leave a door. Once you have walked on a moon, there is no
-          such thing as a small horizon.
-        </p>
-        <Quote>
-          “The world is still there. The question is whether it will still be the world you meant to save.”
-        </Quote>
-      </BookSection>
-
-      <BookSection title="Epilogue: The Age of the Void">
-        <p>
-          Whatever the party chooses, the old world cannot go back to pretending the sky is only a ceiling. They have stood
-          under a star breach and watched it behave like a door, the way the old cosmologies always claimed it did, with
-          Oblivion as the dark in between and Aetherius as the impossible light beyond. They have proven, with blood and
-          aetherium and stubborn hands, that the moons are reachable, not as metaphors, but as places with weight and stone
-          and history, the same moons some texts describe as dead, decaying attendants of the mortal plane.
-        </p>
-        <p>
-          That single fact is enough to wake sleeping programs and buried ambitions: the Empire remembers the old Mananauts
-          and their void expeditions, Alinor remembers the Sun Birds and the hunger to pierce the veil, and every court
-          that hears the story realizes the next war might not be fought only on roads and seas. Even if Nirn is saved,
-          people will still flee toward new frontiers, scholars will still chase forbidden routes, and factions will still
-          build bastions above the world, because the Battlespire and its kin already proved there are structures meant to
-          hang between realms, waiting for the right era to start using them again.
-        </p>
-        <p>
-          And if Landfall comes, the logic becomes harsher and simpler: the survivors do what empires always do when the
-          ground stops being reliable, they move the idea of home somewhere else, into lunar provinces, into mothships and
-          sealed halls, into the kind of half canon, half whispered future the oldest fan texts call Tatterdemalion. In
-          both endings, the Void age begins, and you have room to make it feel Elder Scrolls rather than science fiction:
-          Altmeri sun craft and Imperial void rites, Dwemer aether bells and star routes, Khajiit pilgrims who treat Masser
-          and Secunda as living theology, Dunmer refugees who refuse to die quietly, and, if you want a distinctly alien
-          silhouette among the fleets, Argonian grown hulls shaped by Hist ritual, a plausible extrapolation in a world
-          where the Hist reshapes bodies and Argonians tie their deepest myths to the Void itself.
-        </p>
-        <RuleBox title="Campaign Note">
-          <p>
-            If you want a few concrete “next campaign” doors that stay anchored to existing material, lean on these three
-            pillars: void travel precedents (Mananauts, Sun Birds, Battlespire), lunar stakes (Masser and Secunda as real
-            planes with Khajiiti religious gravity), and the post crisis expansion path (Tatterdemalion and Landfall as the
-            mythic template for refugee colonies and sky politics).
+            <strong>6 crans avant l’aube</strong> (4 si l’éveil a mal tourné). Chaque activité en coûte 1 : souffler et se
+            soigner, réparer le vaisseau (+1 Coque, avec Helvion ou un test de Savoir (Dwemers) DD 14), étudier la machine,
+            enterrer un mort, tenir une conversation qui compte. Le débat final ne coûte rien. Au dernier cran, il faut
+            choisir.
           </p>
         </RuleBox>
       </BookSection>
 
-      <ScenarioPager currentHref="/campagne/scenarios/act-iv/resolution-activation-or-failure" />
-    </BookPage>
+      <BookSection title="Lieux">
+        <ul>
+          <li>
+            <strong>La salle du Pylône.</strong> Deux renfoncements se sont ouverts dans la colonne. L’un ressemble à un
+            étau, l’autre à un siège.
+          </li>
+          <li>
+            <strong>Le siège.</strong> La pierre est usée aux accoudoirs. Une main y a gravé des traits, par paquets de sept.
+          </li>
+          <li>
+            <strong>Le dortoir et la serre.</strong> On peut y vivre. C’est petit, et la vue sur Nirn est magnifique.
+          </li>
+          <li>
+            <strong>L’Espoir de Cyrodiil.</strong> Il faut au moins 2 de Coque pour rentrer.
+          </li>
+        </ul>
+      </BookSection>
+
+      <BookSection title="Scènes">
+        <BookHeading>1. Ce qu’il reste</BookHeading>
+        <p>
+          Laissez les joueurs dépenser quelques crans librement. C’est le moment de panser les plaies, de parler à un allié
+          ou de retourner voir Jazhira. Si <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> est vivant, il regarde l’image
+          de Nirn et se tait. Sinon, son carnet est dans sa manche. On y trouve plié le folio qui manquait aux notes d’Irius, celui qui parlait du prix. Il y a noté les deux usages du Pylône, sans commentaire.
+        </p>
+
+        <BookHeading>2. Le prix, dit à voix haute</BookHeading>
+        <p>
+          Jazhira a déjà donné la moitié du prix. Si les PJ l’ont manquée, elle apparaît maintenant, une main posée sur le
+          siège, et la leur dit. L’autre moitié vient de{' '}
+          <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, descendu du vaisseau, ou de{' '}
+          <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>. Si aucun des deux n’a survécu, le carnet de Vaelion suffit.
+        </p>
+        <Replique de="Irius Quill, ou Calara Vorian">
+          « Les lunes règlent les marées, les naissances khajiits et une bonne part de ce que nous appelons magie. Si vous
+          cassez l’horloge, elle cassera autre chose en tombant. Je peux vous dire quoi. Je préfère que vous le sachiez. »
+        </Replique>
+        <RuleBox title="Les deux issues, à lire telles quelles" label="Règle">
+          <p>
+            Ne cachez rien. Le choix n’a de poids que si la table connaît le prix. Répondez franchement à toutes les
+            questions.
+          </p>
+          <p>
+            <strong>Détruire.</strong> Le Numidium tombe pour toujours, et personne ne pourra recommencer. Tous les PJ peuvent
+            repartir. En échange, les lunes se dérèglent. Les marées noieront des ports. Des enfants khajiits naîtront sous des
+            formes que nul ne saura prévoir. La magie reculera pendant des années, et des malades que l’on guérissait
+            mourront.
+          </p>
+          <p>
+            <strong>Reconfigurer.</strong> Le Numidium est défait proprement, pièce par pièce, et Nirn ne sent presque rien.
+            En échange, un PJ ou un allié prend le siège et ne quittera plus Masser. Il vivra, il pensera, il parlera à ceux
+            qui viendront. S’il se lève, les éclats du colosse se chercheront de nouveau. Un jour, il faudra le remplacer. Et le Pylône existera encore, avec
+            tous ceux qui voudront s’en emparer.
+          </p>
+        </RuleBox>
+
+        <BookHeading>3. Le débat</BookHeading>
+        <p>
+          Posez les dés et laissez parler. Un allié donne son avis une fois, puis se tait. Aucun ne se propose pour le siège
+          de lui-même : <strong>un PJ doit le lui demander, en face</strong>. Il acceptera ou refusera selon ce que la
+          campagne a fait de lui.
+        </p>
+        <ul>
+          <li>
+            <strong>Irius</strong> penche pour reconfigurer. Si on le lui demande, il accepte trop vite, et la lumière pâlit
+            quand il jure n’avoir aucun regret.
+          </li>
+          <li>
+            <strong>Calara</strong> refuse de détruire ce qu’on ne sait pas refaire. Elle accepte le siège si un PJ promet de
+            protéger ses apprentis de la politique du Synode.
+          </li>
+          <li>
+            <strong><Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj></strong> veut détruire : une arme cachée finit
+            toujours volée. Elle refuse le siège et dit pourquoi : elle ouvrirait la porte au premier visiteur, par ennui.
+          </li>
+          <li>
+            <strong><Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj></strong> accepte si les PJ l’ont rattrapé au
+            scénario 13. Il demande que son nom soit donné à sa Maison, et rien d’autre.
+          </li>
+          <li>
+            <strong><Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj></strong> a peur, le dit, et accepte si on
+            lui promet une relève.
+          </li>
+          <li>
+            <strong>Vaelion</strong>, s’il vit, se propose. Il ne ment pas : il tiendrait le siège à la perfection. Il
+            tiendrait aussi le Numidium. Si les joueurs acceptent, le colosse se remet en marche sous ses ordres dès leur
+            départ. Calara, Irius ou le carnet de l’archimage le leur apprend avant.
+          </li>
+        </ul>
+        <Replique de="Irius Quill">
+          « L’appareil se moque de savoir si vous en êtes dignes. Il veut savoir si vous serez encore d’accord demain. »
+        </Replique>
+        <Replique de="Silene Noct">
+          « Une victoire propre, c’est le premier mensonge qu’un empire se raconte. »
+        </Replique>
+        <RuleBox title="S’ils cherchent une troisième voie">
+          <p>
+            Encouragez-les, sans effacer le prix. <strong>Une relève</strong> est possible : quelqu’un prend le siège
+            maintenant, et les autres jurent de revenir. Il faut alors garder un vaisseau, donc laisser à l’Empire la route des
+            lunes. <strong>Jazhira</strong> ne peut plus tenir le Pylône, mais elle peut rester auprès de celui qui le tient,
+            si on lui a dit la vérité. <strong>Retenir l’aube quelques jours</strong>, puis détruire : quelqu’un occupe le siège le temps d’évacuer les ports. Un PJ y laisse son ancre, un allié sa mémoire. Le reste du prix ne change pas.
+          </p>
+        </RuleBox>
+        <p>
+          Si la table est partagée, demandez à chacun de poser une main sur l’étau ou sur le siège. La majorité ne lie
+          personne : un PJ peut agir seul, et les autres peuvent l’en empêcher. Laissez-les parler d’abord. S’il faut des dés, les deux joueurs lancent Discours ou Athlétisme, et l’égalité revient à celui qui retient l’autre.
+        </p>
+
+        <BookHeading>4. Le geste</BookHeading>
+        <p>
+          La décision est prise et la machine obéit. Personne ne refait l’éveil. Chaque PJ décrit comment il aide, avec la
+          compétence qui raconte le mieux qui il est devenu. <strong>Un test chacun, DD 15.</strong> Le résultat ne remet pas
+          le choix en cause. Il dit ce que l’on perd en plus.
+        </p>
+        <RuleBox title="Chaque échec se paie" label="Règle">
+          <p>Le joueur qui échoue choisit ce qu’il donne. Chaque prix ne peut servir que deux fois pour tout le groupe.</p>
+          <ul>
+            <li>
+              <strong>Le vaisseau :</strong> Coque -1. Au moment de payer, une rangée de plaques se détache et résonne dans
+              le puits.
+            </li>
+            <li>
+              <strong>Un allié :</strong> il se place entre le PJ et le contrecoup. Il gardera une infirmité, que le joueur
+              décrit.
+            </li>
+            <li>
+              <strong>Un souvenir :</strong> le PJ perd son ancre. Rayez-la de la fiche. Lui seul ne saura plus de quoi il
+              s’agissait.
+            </li>
+          </ul>
+          <p>
+            Celui qui prend le siège ne lance rien. Il dit oui, et les rayons ne pâlissent pas. S’il hésite, attendez-le.
+          </p>
+        </RuleBox>
+        <ul>
+          <li>
+            <strong>Si l’on détruit :</strong> l’étau se referme sur le fragment. La note monte jusqu’à devenir
+            insupportable, puis cesse. Une fissure bleue court sur toute la face de Masser. Il faut remonter, vite.
+            Jazhira tient la porte et ne suit pas.
+          </li>
+          <li>
+            <strong>Si l’on reconfigure :</strong> les rayons se replient, l’un après l’autre, sur la personne assise. Elle
+            ouvre les yeux et décrit ce qu’elle voit : une mer, un marché, des gens qui lèvent la tête. Sous un pied de
+            laiton qui s’effrite, un village a encore ses toits.
+          </li>
+        </ul>
+
+        <BookHeading>5. Le retour</BookHeading>
+        <p>
+          Laissez une dernière conversation à ceux qui se séparent, sans la presser. Puis regardez la Coque.
+        </p>
+        <ul>
+          <li>
+            <strong>2 ou plus :</strong> l’Espoir de Cyrodiil repart. Si le Pylône est détruit, son cœur s’éteint dans les
+            derniers milliers de pas, et l’on finit en vol plané : test de groupe, Athlétisme ou Survie DD 14. En cas d’échec,
+            chacun encaisse 2d6, et le vaisseau ne volera plus.
+          </li>
+          <li>
+            <strong>0 ou 1, Pylône reconfiguré :</strong> la personne sur le siège peut ouvrir un passage, une seule fois.
+            C’est son premier geste, et le dernier qu’elle fait pour elle-même : revoir ses amis franchir une porte qui donne
+            sur l’herbe.
+          </li>
+          <li>
+            <strong>0 ou 1, Pylône détruit :</strong> restent l’épave dorée de l’Oiseau du soleil et tout ce qu’on peut en
+            tirer. Ils rentreront, mais dans plusieurs mois. Demandez-leur comment ils ont tenu, et ce que Nirn est devenue
+            sans nouvelles d’eux.
+          </li>
+        </ul>
+      </BookSection>
+
+      <EnJeu
+        tests={[
+          {
+            situation: 'Le geste, pour détruire',
+            competence: 'Au choix du joueur, une fois chacun',
+            dd: 15,
+            reussite: 'Le PJ épargne quelque chose à Nirn. Il nomme un port, un peuple ou un malade : celui-là sera sauvé.',
+            echec: 'Il paie : vaisseau, allié ou souvenir.'
+          },
+          {
+            situation: 'Le geste, pour reconfigurer',
+            competence: 'Au choix du joueur, une fois chacun',
+            dd: 15,
+            reussite: 'Le PJ laisse un cadeau à celui qui reste : un livre, un air de musique, une plante, une habitude.',
+            echec: 'Il paie : vaisseau, allié ou souvenir.'
+          },
+          {
+            situation: 'Étudier la machine avant de choisir',
+            competence: 'Savoir (ciel et étoiles) ou Altération',
+            dd: 15,
+            reussite: 'La machine répond à une question précise sur l’une des deux issues. Tous les PJ gagnent +2 au geste.',
+            echec: 'La réponse vient quand même, avec une vision : le PJ voit la personne qu’il aime le plus dans l’issue qu’il redoute.'
+          },
+          {
+            situation: 'Réparer le vaisseau à temps',
+            competence: 'Savoir (Dwemers), aucun test avec Helvion',
+            dd: 14,
+            reussite: 'Coque +1.',
+            echec: 'Coque +1, mais la réparation prend un cran de plus.'
+          },
+          {
+            situation: 'Poser un navire dont le cœur s’éteint',
+            competence: 'Athlétisme ou Survie, test de groupe',
+            dd: 14,
+            reussite: 'On glisse sur un lac au petit matin, devant un pêcheur stupéfait.',
+            echec: '2d6 à chacun, et l’Espoir de Cyrodiil finit sa carrière dans un champ.'
+          }
+        ]}
+      />
+
+      <BookSection title="Fin et suites">
+        <BookHeading>Si l’on détruit : la marée</BookHeading>
+        <p>
+          Le Domaine perd son arme et la moitié de ses mages. La guerre s’éteint faute de moyens. Dans les temples, les
+          guérisseurs réapprennent les plantes. La nuit, la lune rouge porte une cicatrice bleue, et les pêcheurs ne se fient
+          plus à leurs tables de marées. On remercie les PJ. On leur demande aussi, dans certains ports, s’ils savaient. En
+          jeu, toute magie coûte le double pendant les années qui suivent.
+        </p>
+        <BookHeading>Si l’on reconfigure : la lampe</BookHeading>
+        <p>
+          Le Numidium se démonte tout seul. On retrouve des engrenages dans les champs pendant un siècle. La guerre s’arrête
+          sur une trêve, avec un Domaine intact et humilié. Depuis Nirn, par nuit claire, un point bleu brille sur Masser, et
+          les enfants lui donnent un nom. La légate{' '}
+          <Pnj slug="legate-serena-aquilios">Serena Aquilios</Pnj> veut une garnison là-haut. L’assistant{' '}
+          <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj> veut que personne n’en parle. Celui qui est assis a son avis sur la
+          question.
+        </p>
+        <BookHeading>Si l’aube arrive sans décision</BookHeading>
+        <p>
+          Le pied de laiton se pose. Le Numidium reprend sa marche, et le Pylône ne peut plus que regarder. Nirn se défait
+          ville après ville, sous les yeux de ceux qui sont sur la lune. La campagne peut continuer : une poignée de réfugiés,
+          une serre de sucrelune, un vaisseau à réparer et un monde à reprendre. Des textes apocryphes appellent cette
+          catastrophe <em>Landfall</em>. Prévenez clairement la table au dernier cran.
+        </p>
+
+        <BookHeading>L’épilogue de chacun</BookHeading>
+        <p>
+          Gardez au moins une heure. Un personnage à la fois, cinq minutes environ, un an après. Le joueur raconte et vous
+          jouez ceux qu’il rencontre. Posez-lui trois questions, puis tirez une dette de vos notes.
+        </p>
+        <ol>
+          <li>Où êtes-vous quand vous levez les yeux vers Masser ?</li>
+          <li>Qui est venu vous voir, et que lui cachez-vous ?</li>
+          <li>Qu’avez-vous fait de ce que vous savez du ciel : donné, brûlé ou gardé ?</li>
+        </ol>
+        <RuleBox title="Des dettes à présenter">
+          <ul>
+            <li>
+              <strong>La prison.</strong> Un clerc de la Légion rouvre le dossier d’arrestation du PJ et lui tend la plume. Il
+              peut corriger le motif.
+            </li>
+            <li>
+              <strong>S’rifa</strong>, si elle a survécu, a encore volé quelque chose. Cette fois, c’est pour le rendre.
+            </li>
+            <li>
+              <strong>Le kynreeve</strong> se présente à celui qui a donné son nom. Il frappe à la porte avant d’entrer. Il
+              veut un service, un seul, et laisse au joueur le soin d’imaginer lequel.
+            </li>
+            <li>
+              <strong>Lucan Meroval</strong>, s’il n’a jamais été pris, est devenu un fonctionnaire apprécié. Son bureau est au bout du
+              couloir.
+            </li>
+            <li>
+              <strong>Les promesses du bastion.</strong> Serena voulait la Clé détruite, Calara la voulait intacte, Vedran voulait les restes du colosse. Celui à qui l’on a menti demande un rendez-vous. </li> <li> <strong>Les accords du scénario 8.</strong> Ne présentez que ceux qui ont été conclus. Caeso compte les rapports hebdomadaires qui manquent, et Serena décide si c’est une faute. <Pnj slug="councilor-vicentius-daro">Daro</Pnj> a toujours la tablette dans son coffre : il la rend si aucun scandale n’a éclaté, il nie l’avoir reçue dans le cas contraire. Les apprentis de Calara ont suivi son protocole et réclament une place au chantier suivant. Silene brûle devant le PJ le seul papier qui porte son nom, ou vient demander qui l’a écrit. La maison Redoran a construit quelque chose d’après le journal copié, juste ou faux. </li> <li> <strong>Le fils de Tullus Adrio</strong> va bien si les PJ ont tenu leur promesse au greffier. Sinon, c’est le père qui ouvre, et il ne les fait pas entrer. </li> <li> <strong>Ammar al-Rihad</strong>, s’il est libre, vient reprendre sa taille d’os. S’il a été emmené à Alinor, une lettre arrive avec la liste des prisonniers libérés. À vous de voir si son nom y figure. </li> <li> <strong>Vaelor</strong>, s’il court encore, envoie une page blanche et une adresse. Il cherche un employeur. </li>
+            <li>
+              <strong>La bague de Vedran</strong>, s’il est mort, doit être portée en Morrowind. Une fille ouvre la porte.
+            </li>
+            <li>
+              <strong>La caravane de Jazhira.</strong> Une vieille Khajiite d’Elsweyr connaît une berceuse qui parle d’une
+              tante partie vivre dans la lune.
+            </li>
+          </ul>
+        </RuleBox>
+        <ul>
+          <li>
+            <strong>Celui qui a perdu son ancre</strong> ne raconte pas seul. Un autre joueur joue la personne ou le lieu
+            oublié, qui le reconnaît. Lui, non.
+          </li>
+          <li>
+            <strong>Celui qui est resté sur Masser</strong> passe en dernier. Un an a passé, il a gravé ses traits sur
+            l’accoudoir. Il entend des pas dans le puits. Demandez à la table qui descend, et laissez-les parler.
+          </li>
+          <li>
+            <strong>Un PJ mort</strong> a aussi son épilogue : son joueur choisit qui apprend la nouvelle, et joue cette
+            personne.
+          </li>
+        </ul>
+
+        <RuleBox title="L’Âge du Vide" label="Pour une autre campagne">
+          <p>
+            On sait maintenant que le ciel se traverse. L’Empire ressort les archives des Mananautes, Alinor redessine ses
+            Oiseaux du soleil, et des Khajiits réclament le droit de pèlerinage sur leurs propres lunes. Au Marais noir, des
+            Argoniens font pousser une coque. Quelqu’un devra prendre la relève sur Masser, ou vivre sous une lune fendue.
+          </p>
+        </RuleBox>
+
+        <p>
+          Pour finir, refermez le livre sur une image. Un soir ordinaire, dans une cour de prison à la frontière de Cyrodiil
+          et de Lenclume, un détenu demande au garde pourquoi la lune a changé. Le garde s’assoit. Il connaît une histoire.
+        </p>
+      </BookSection>
+    </ScenarioPage>
   )
 }
-

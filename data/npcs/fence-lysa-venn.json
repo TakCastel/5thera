@@ -1,29 +1,60 @@
 {
   "slug": "fence-lysa-venn",
   "name": "Lysa Venn",
-  "race": "Breton",
-  "faction": "Independent",
-  "roles": ["Fence", "Broker", "Problem-solver (small)"],
-  "firstAppearance": { "act": "II", "location": "Great City market (back stalls / alley booths)" },
-  "summary": "A market-side fence who buys stolen gear with a smile that never reaches her eyes. Lysa pays fast, asks few questions, and remembers every face she ever profits from.",
-  "appearance": "Practical coat, rings that look cheaper than they are, hair pinned tight, fingers always counting.",
-  "personality": ["Sharp", "Friendly in a dangerous way", "Always watching the crowd"],
-  "goals": ["Make coin without getting caught", "Build leverage via names and favors", "Stay invisible when heat rises"],
+  "race": "Bretonne",
+  "faction": "Indépendante",
+  "roles": [
+    "Receleuse",
+    "Intermédiaire"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Grande ville (arrière du marché)"
+  },
+  "summary": "Elle achète ce qui a été volé, vite et à moitié prix. Lysa ne pose pas de questions, ce qui ne l’empêche pas de retenir les réponses.",
+  "appearance": "Manteau pratique, bagues plus chères qu’elles n’en ont l’air, cheveux épinglés serré. Ses doigts comptent même quand il n’y a rien à compter.",
+  "voix": "Familière et rapide. Elle appelle tout le monde « mon cœur » et ne donne jamais son vrai prix du premier coup.",
+  "personality": [
+    "Vive",
+    "Aimable de façon inquiétante",
+    "Toujours un œil sur la foule"
+  ],
+  "goals": [
+    "Gagner de l’argent sans se faire prendre",
+    "Collectionner les noms et les dettes",
+    "Disparaître dès que ça chauffe"
+  ],
   "secrets": [
-    "She has sold ‘descriptions’ to guards before when the price was right.",
-    "She knows who is quietly buying Dwemer scrap in bulk."
+    "Elle vend des descriptions de voyageurs quand le prix est bon.",
+    "Elle sait qui achète la ferraille dwemer en gros, et où on la livre."
   ],
   "useInPlay": [
-    "Buys gear quickly (but creates witnesses).",
-    "Can connect the PCs to underworld contacts if they pay in coin or favors."
+    "De l’argent tout de suite, un témoin de plus.",
+    "À 3 d’Attention, c’est elle qui a parlé. Les PJ peuvent la confronter ou lui payer plus cher une fausse description."
   ],
   "hooks": [
-    "Offers a ‘clean’ sale if the PCs retrieve a package from a locked storeroom.",
-    "Warns the PCs about a polite Thalmor buyer asking the same questions."
+    "Elle propose un meilleur prix contre un paquet à récupérer dans une réserve fermée.",
+    "Son second passage, derrière le rideau, tire les PJ d’une poursuite. Elle le facture."
   ],
   "connections": [
-    { "slug": "agent-vaelor", "relation": "avoids", "note": "Knows when Thalmor attention is too expensive." }
+    {
+      "slug": "agent-vaelor",
+      "relation": "lui vend des descriptions",
+      "note": "Elle préférerait qu’il ne revienne pas."
+    },
+    {
+      "slug": "bandit-captain-ronvek",
+      "relation": "lui achète son butin",
+      "note": "Un bon fournisseur, trop sérieux à son goût."
+    }
   ],
-  "tags": ["Act II", "City", "Market", "Underworld"]
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives"
+  ],
+  "tags": [
+    "Acte II",
+    "Ville",
+    "Marché",
+    "Pègre"
+  ]
 }
-

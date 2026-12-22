@@ -1,29 +1,83 @@
 {
   "slug": "legate-serena-aquilios",
-  "name": "Legate Serena Aquilios",
-  "race": "Imperial",
-  "faction": "Empire",
-  "roles": ["Legate", "Security liaison", "Political soldier"],
-  "firstAppearance": { "act": "III", "location": "Imperial City (discreet audience)" },
-  "summary": "A legion officer who understands that wars are scheduled in rooms long before they are fought in fields. Serena offers protection and resources—but always with terms, because she treats the party’s discovery as a strategic asset.",
-  "appearance": "Polished cuirass worn like a statement, hair bound tight, a calm voice that makes orders sound like advice.",
-  "personality": ["Pragmatic", "Disciplined", "Protective of Imperial interests"],
-  "goals": ["Prevent Dominion advantage", "Avoid public scandal", "Secure a controlled response to Dwemer-aetherium technology"],
+  "name": "Légate Serena Aquilios",
+  "race": "Impériale",
+  "faction": "Légion impériale",
+  "roles": [
+    "Légate",
+    "Commanditaire",
+    "Responsable de la sécurité"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "Cité impériale, salle des Sceaux"
+  },
+  "summary": "Serena sait que les guerres se décident dans des bureaux longtemps avant la première charge. Elle offre aux PJ une vraie protection, avec des conditions écrites. Elle les traite comme un atout stratégique, et finit parfois par les traiter comme des gens.",
+  "appearance": "Cuirasse polie, cheveux serrés, voix calme. Elle reste debout quand on l’invite à s’asseoir.",
+  "voix": "Ses ordres ont l’air de conseils. Elle laisse un silence après chaque question et ne le remplit jamais.",
+  "personality": [
+    "Pragmatique",
+    "Disciplinée",
+    "Loyale à l’Empire avant ses chefs"
+  ],
+  "goals": [
+    "Priver le Domaine aldmeri de son avance",
+    "Garder les découvertes dwemers sous contrôle militaire",
+    "Détruire la Clé du Treillis dès qu’elle aura servi"
+  ],
   "secrets": [
-    "She has orders to seize contraband relics if negotiations collapse, even at diplomatic cost.",
-    "She has quietly pulled Legion scouts off normal duty to watch key roads leading out of the city."
+    "Elle a l’ordre de saisir les reliques si les négociations échouent. Elle repousse l’échéance sans l’avouer.",
+    "Elle a retiré des éclaireurs de leur poste pour surveiller les routes que prennent les PJ."
   ],
   "useInPlay": [
-    "A source of real resources: papers, escorts, safe travel corridors, and muscle when needed.",
-    "A recurring ‘hard ally’ who expects discipline and reports."
+    "Demande : un rapport par semaine. Offre : laissez-passer, escorte et un fort au pied des monts Jerall. Ligne rouge : une copie des plans remise à une puissance étrangère.",
+    "Elle arrive toujours après le désastre, avec des renforts et une question précise."
   ],
   "hooks": [
-    "She can assign the party a sealed transport or a hidden build site—if they deliver a missing component.",
-    "She can become a reluctant antagonist if the party refuses oversight while still operating on Imperial soil."
+    "Elle désobéit une fois pour les PJ. Cette dette se rappellera à eux.",
+    "S’ils travaillent sur le sol impérial sans son accord, elle les fait suivre, puis arrêter."
   ],
   "connections": [
-    { "slug": "aide-caeso-vibius", "relation": "uses", "note": "Her gatekeeper and the polite edge of her authority." }
+    {
+      "slug": "aide-caeso-vibius",
+      "relation": "emploie",
+      "note": "Il est le visage poli de son autorité."
+    },
+    {
+      "slug": "captain-olvar-reet",
+      "relation": "commande",
+      "note": "Elle garde ses lettres de protestation dans un tiroir."
+    },
+    {
+      "slug": "councilor-vicentius-daro",
+      "relation": "rival au Conseil",
+      "note": "Il gagne les votes, elle garde les clés des forts."
+    },
+    {
+      "slug": "redoran-envoy-vedran-relas",
+      "relation": "adversaire courtois",
+      "note": "Elle le reçoit debout et ne le laisse jamais seul avec un plan."
+    }
   ],
-  "tags": ["Act III", "Empire", "Legion", "Ally"]
+  "tags": [
+    "Acte III",
+    "Empire",
+    "Légion impériale",
+    "Commanditaire",
+    "Alliée"
+  ],
+  "stats": {
+    "garde": 14,
+    "attaque": 14,
+    "sante": 22,
+    "degats": "1d8",
+    "note": "Deux attaques. Ne se bat jamais sans escorte."
+  },
+  "scenarios": [
+    "act-iii/the-weight-of-thrones",
+    "act-iii/storm-over-cyrodiil",
+    "act-iii/the-rumor-of-walk-brass",
+    "act-iii/dawn-of-cyrodiil",
+    "act-iv/resolution-activation-or-failure"
+  ]
 }
-

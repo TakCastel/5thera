@@ -40,3 +40,8 @@ npx serve out
 - `lib/` : navigation + chargement des données (NPC)
 - `data/` : données JSON (NPC)
  
+## Images
+
+Les illustrations sont des œuvres du domaine public hébergées sur Wikimedia Commons, décrites dans `data/images.json`.
+`npm run images` les télécharge dans `public/assets/art` (le déploiement le fait tout seul). Sans cette étape, les pages
+les chargent directement depuis Wikimedia Commons.

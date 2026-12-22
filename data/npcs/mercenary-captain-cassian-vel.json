@@ -1,30 +1,91 @@
 {
   "slug": "mercenary-captain-cassian-vel",
-  "name": "Captain Cassian Vel",
-  "race": "Imperial",
-  "faction": "Independent",
-  "roles": ["Mercenary captain", "Recurring antagonist (optional)"],
-  "firstAppearance": { "act": "II", "location": "Mountain choke point outside the Hollow Brass" },
-  "summary": "A practical mercenary captain hired to retrieve Dwemer evidence without leaving a trail that points back to the hand that paid him. Cassian is not cruel for sport. He is careful, patient, and willing to be polite right up until the moment politeness stops being efficient.",
-  "appearance": "Weathered armor kept clean, a scarf for dust, eyes that measure terrain before people, a signet ring with a private wax mark.",
-  "personality": ["Measured", "Professional", "Unsentimental"],
-  "goals": ["Retrieve the tablet and any aetherium", "Avoid a public scene", "Leave no witnesses who can identify his patron"],
+  "name": "Capitaine Cassian Vel",
+  "race": "Impérial",
+  "faction": "Indépendant",
+  "roles": [
+    "Capitaine mercenaire",
+    "Adversaire récurrent (au choix)"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "La réunion secrète en ville, puis le goulet de l’Airain creux"
+  },
+  "summary": "Cassian a été engagé pour reprendre des reliques dwemers sans que la piste remonte à son client. La cruauté lui paraît du gaspillage, et il reste poli tant que la politesse lui fait gagner du temps. Cette fois, on lui a donné un ordre qu’il n’a pas envie d’exécuter.",
+  "appearance": "Une armure fatiguée mais entretenue, un foulard contre la poussière, une chevalière prêtée par son client, gravée de trois plumes autour d’un œil. Il regarde le terrain avant les visages.",
+  "personality": [
+    "Mesuré",
+    "Professionnel",
+    "Tient ses comptes, y compris ceux des autres"
+  ],
+  "goals": [
+    "Rapporter la tablette et l’éthérium à la date prévue",
+    "Éviter toute scène publique",
+    "Ramener son équipe entière"
+  ],
   "secrets": [
-    "He is being paid on a schedule and will retreat if time is lost.",
-    "He does not fully understand the artifact, but he understands the price."
+    "Son ordre écrit exige de ne laisser aucun témoin. Il a caché cette ligne à Tomas et à Linneve.",
+    "Il ne compte pas l’exécuter et sait ce que cela lui coûtera.",
+    "Il ne comprend pas ce qu’est la tablette, seulement ce qu’on est prêt à payer pour elle. Il ignore qu’il existe un journal."
   ],
   "useInPlay": [
-    "A negotiable antagonist: bribes, decoys, and partial truths can matter.",
-    "A recurring shadow if he survives."
+    "On peut négocier avec lui : un leurre, une copie, de l’argent ou la vérité sur son client.",
+    "Il se retire à la moitié de sa Santé et emmène ses blessés.",
+    "Il prévient toujours avant de frapper, d’un seul mot : « Dommage. »"
   ],
   "hooks": [
-    "A sealed instruction letter on him contains keywords heard in the city.",
-    "A private wax mark ties him to other ‘quiet’ operations later."
+    "L’ordre qu’il porte est signé V. S. et finit par « Le ciel n’attend pas les empires. » C’est une preuve à la Cité impériale.",
+    "S’il survit, il peut revenir une fois à l’acte III, engagé contre les PJ ou en fuite, selon la façon dont ils l’ont traité."
   ],
   "connections": [
-    { "slug": "agent-vaelor", "relation": "patron’s agent (implied)", "note": "Cassian never says the name. The wax does." },
-    { "slug": "inquisitor-syllandil", "relation": "same machine (implied)", "note": "He speaks of ‘schedule’ and ‘patron’." }
+    {
+      "slug": "inquisitor-syllandil",
+      "relation": "employeur",
+      "note": "Lui a remis l’ordre et la chevalière."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "intermédiaire",
+      "note": "Ils ne s’aiment pas. Vaelor compte les jours de retard."
+    },
+    {
+      "slug": "archmage-vaelion-sul",
+      "relation": "signataire de ses ordres",
+      "note": "Il ne l’a jamais rencontré et préférerait que cela dure."
+    },
+    {
+      "slug": "mercenary-archer-tomas-rell",
+      "relation": "le commande",
+      "note": "Lui doit la vérité et le sait."
+    },
+    {
+      "slug": "mercenary-mage-linneve",
+      "relation": "la commande",
+      "note": "C’est son avis à elle qu’il demande en premier."
+    },
+    {
+      "slug": "guide-yara-stonepath",
+      "relation": "peut la capturer",
+      "note": "Une guide vaut mieux vivante, et il a des principes."
+    }
   ],
-  "tags": ["Act II", "Antagonist", "Ambush", "Mercenary"]
+  "tags": [
+    "Acte II",
+    "Antagoniste",
+    "Embuscade",
+    "Mercenaire"
+  ],
+  "stats": {
+    "garde": 14,
+    "attaque": 14,
+    "sante": 22,
+    "degats": "1d8",
+    "note": "2 attaques. Se retire à 11 de Santé ou moins."
+  },
+  "voix": "Calme, courtois, un peu las. Il vouvoie tout le monde et parle de la violence comme d’une dépense.",
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/courtesy-of-steel",
+    "act-iii/storm-over-cyrodiil"
+  ]
 }
-

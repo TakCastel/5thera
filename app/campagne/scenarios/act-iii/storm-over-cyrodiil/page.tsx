@@ -1,291 +1,248 @@
-import { BookPage } from '@/components/BookPage'
+import { Adversaires } from '@/components/Adversaires'
+import { ALire } from '@/components/ALire'
+import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
+import { EnJeu } from '@/components/EnJeu'
+import { Pnj } from '@/components/Pnj'
+import { Replique } from '@/components/Replique'
 import { RuleBox } from '@/components/RuleBox'
-import { ScenarioPager } from '@/components/ScenarioPager'
-import { withBasePath } from '@/lib/asset'
-import Image from 'next/image'
-import Link from 'next/link'
-import type { ReactNode } from 'react'
+import { ScenarioPage } from '@/components/ScenarioPage'
+
+export const metadata = { title: 'Tempête sur Cyrodiil' }
 
 export default function Page() {
-  const N = ({ slug, children }: { slug: string; children: ReactNode }) => (
-    <Link href={`/campagne/personnages/${slug}`} className="text-amber-700 hover:underline">
-      {children}
-    </Link>
-  )
-
-  const Quote = ({ children }: { children: ReactNode }) => (
-    <div className="my-4 rounded-md border-l-4 border-amber-600 bg-stone-50 px-4 py-3 text-stone-900 dark:bg-stone-900/50 dark:text-stone-100">
-      <div className="italic leading-relaxed">{children}</div>
-    </div>
-  )
-
   return (
-    <BookPage>
-      <Link href="/campagne/scenarios/act-iii" className="text-amber-600 hover:text-amber-700 mb-4 inline-block">
-        ← Back to Act III
-      </Link>
-
-      <h1 className="page-title-xl">Storm Over Cyrodiil</h1>
-
-      <div className="my-6">
-        <Image
-          src={withBasePath('/assets/quests/quest-9.png')}
-          alt="Illustration de la quête 9 — Storm Over Cyrodiil"
-          width={1536}
-          height={1024}
-          className="h-auto w-full rounded-lg border border-stone-200 dark:border-stone-800"
-          priority
-        />
-      </div>
-
-      <BookSection title="Opening">
+    <ScenarioPage id="act-iii/storm-over-cyrodiil">
+      <BookSection title="Situation">
         <p>
-          The plans are still warm on the table when the world stops pretending. The Imperial City does not panic. It
-          adjusts, the way a machine adjusts when a gear slips. Couriers begin to run instead of walk. Seals appear on
-          paper with a frequency that makes the ink feel cheap. Patrols double at gates. Markets quiet in the specific
-          way they quiet before bad news becomes common knowledge. In the halls where the party just negotiated
-          alliances, the tone changes from diplomacy to arithmetic. How many ships. How many men. How many days before
-          the coast burns.
+          Les PJ sont cantonnés depuis trois jours au port d’Anvil, sur la Côte d’Or. La caisse d’éthérium qui doit
+          devenir le cœur de leur vaisseau est là, sous scellés, dans l’entrepôt numéro 7. Au matin du quatrième jour, la
+          flotte du Domaine aldmeri sort de la brume. La seconde Grande Guerre commence ici, et en Hauteroche au même
+          moment. Le Thalmor veut le port. Il veut surtout que personne ne remarque ce qu’il est venu y prendre.
         </p>
-        <p>
-          Then the message arrives that makes everything else small. The Aldmeri Dominion moves openly. The Thalmor,
-          having advanced their pawns, having spent months setting knives into soft places, launches an offensive that
-          lands like a hammer on Cyrodiil and High Rock. Not a raid, not a border provocation, but the kind of strike
-          that forces the Empire to answer in daylight. It is war. And war is the perfect cover for the second part of
-          their plan, because war makes people stop asking questions. War makes sealed crates disappear in the noise. War
-          makes witnesses become casualties.
-        </p>
-
-        <RuleBox title="Read aloud">
+        <ALire>
           <p>
-            “You can feel war before you see it. Roads clog with carts. Taverns stop laughing. Priests begin blessing
-            soldiers like they’re already dead. And then one morning the horizon has smoke in it like a second dawn.”
+            Vous avez pris vos habitudes. Le pain arrive avant l’aube, la vieille Odalie ramende ses filets sur les
+            marches, son petit-fils compte les bateaux. Ce matin, il compte plus longtemps que d’habitude. Quand il arrive
+            à trente, Odalie pose son aiguille et lui demande de rentrer.
+          </p>
+        </ALire>
+      </BookSection>
+
+      <BookSection title="Avant de jouer">
+        <p>
+          Avec les papiers de Serena ou de Daro, l’entrepôt doit s’ouvrir le lendemain, dès que le contreseing arrive.
+          Sans papiers, ou chez les clandestins, le capitaine{' '}
+          <Pnj slug="captain-olvar-reet">Olvar Reet</Pnj> refuse net. Il a reçu l’ordre de garder ce bâtiment
+          avant tous les autres et cela le met en colère : il manque d’hommes sur les quais.
+        </p>
+        <p>
+          <Pnj slug="sergeant-dalia-cassia">Dalia Cassia</Pnj>, si elle a survécu à l’acte I, commande l’escouade du port
+          et partage la soupe des PJ. Sinon, donnez son rôle au caporal Tarn, un pêcheur engagé depuis un mois. <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>, s’il a quitté les PJ en bons termes, se présente aux barricades avec son épée : le Moral de l’escouade commence à 6. S’il leur en veut, il commande la troupe de la scène 5, et il écoutera encore une offre. </p> <p> <strong>Si les PJ ont perdu le fragment de l’Airain creux,</strong> le chef de cette même troupe le porte au cou, dans un étui de plomb. Il l’ouvre pour trouver la bonne caisse, car les deux pierres se répondent. </p>
+      </BookSection>
+
+      <BookSection title="Lieux">
+        <ul>
+          <li>
+            <strong>La porte du port.</strong> Un battant sur deux ferme. L’autre est bloqué par une charrette de sel.
+          </li>
+          <li>
+            <strong>La digue.</strong> Une langue de pierre glissante, longée à marée basse par un banc d’algues.
+          </li>
+          <li>
+            <strong>L’entrepôt numéro 7.</strong> Des murs doubles, une seule porte, et les clous qui vibrent quand on
+            approche de la caisse.
+          </li>
+          <li>
+            <strong>La halle aux filets.</strong> De la corde et du goudron jusqu’au plafond. Quarante civils s’y abritent,
+            dont Odalie et l’enfant, Nilo.
+          </li>
+          <li>
+            <strong>La chapelle de Dibella.</strong> Dernier repli, derrière les remparts.
+          </li>
+        </ul>
+      </BookSection>
+
+      <BookSection title="Scènes">
+        <BookHeading>1. La veille</BookHeading>
+        <p>
+          Jouez la dernière soirée. Un PJ aide à empiler les sacs, un autre perd aux dés contre l’escouade. Olvar étale une
+          carte et demande un avis sincère sur ses défenses. Un bon conseil rapportera un point de Moral au combat. Le
+          groupe peut aussi forcer l’entrepôt cette nuit-là (Crochetage DD 14). Il aura l’éthérium avant tout le monde, et
+          la scène 5 changera.
+        </p>
+
+        <BookHeading>2. La voix</BookHeading>
+        <p>
+          Aucun messager ne vient négocier. Une voix d’homme, calme et sans effort, sort de l’eau des seaux, des casseroles
+          et du bénitier de la chapelle. Celui qui parle se nomme :{' '}
+          <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>. Les PJ ont pu lire ce nom dans le dossier scellé, et sa
+          dernière phrase sur les ordres de Cassian Vel.
+        </p>
+        <Replique de="La voix de Vaelion Sul">
+          « Habitants d’Anvil. Vos murs seront pris avant midi. Restez chez vous, et vous y serez encore ce soir. Le ciel
+          n’attend pas les empires. »
+        </Replique>
+        <p>
+          Cent miliciens regardent leurs pieds. Un PJ peut répondre avant qu’ils ne posent leurs piques.{' '}
+          <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, arrivé dans la nuit avec les dépêches, confirme la nouvelle :
+          les ports de Hauteroche brûlent aussi.
+        </p>
+
+        <BookHeading>3. Deux façons d’aider</BookHeading>
+        <p>
+          Olvar doit tenir deux heures pour que les familles passent les remparts. Il propose deux missions. La première
+          consiste à commander l’escouade à la porte du port. L’autre est d’aller détruire trois balistes que l’ennemi
+          vient d’installer sur la digue. Laissez les joueurs choisir. Un groupe séparé peut tenter les deux, avec moins de
+          bras à chaque endroit.
+        </p>
+        <Replique de="Olvar Reet">
+          « Les héros, j’en ai enterré assez. Trouvez-moi des gens qui font une chose, puis la suivante, et qui
+          reviennent me dire laquelle a raté. »
+        </Replique>
+
+        <BookHeading>4a. Tenir la porte</BookHeading>
+        <RuleBox title="Le Moral de l’escouade" label="Règle du scénario">
+          <p>
+            L’escouade commence avec <strong>5 de Moral</strong>. Trois vagues arrivent, avec deux problèmes chacune,
+            puis un combat. À chaque problème, un PJ agit et un autre peut l’Aider : test DD 14, compétence selon l’action décrite. De 1 à 4
+            points sous le DD, le PJ choisit entre encaisser 1d6 dégâts et perdre 1 Moral. Au-delà, l’escouade perd 1 Moral.
+            Un problème que personne ne traite coûte 2 Moral. À 0, la ligne cède et se replie vers la chapelle.
           </p>
         </RuleBox>
+        <ul>
+          <li>
+            <strong>Première vague.</strong> Un bélier avance derrière des boucliers alignés. Un milicien de seize ans jette
+            sa pique et court, d’autres vont le suivre.
+          </li>
+          <li>
+            <strong>Deuxième vague.</strong> La foudre court le long des boucliers. La charrette de sel prend feu et la
+            fumée revient sur les défenseurs.
+          </li>
+          <li>
+            <strong>Troisième vague.</strong> Des soldats passent par les toits. Une vétérane blessée reste coincée du
+            mauvais côté de la barricade.
+          </li>
+          <li>
+            <strong>Quatrième vague.</strong> Un officier vient en personne avec deux soldats. Jouez un vrai combat.
+          </li>
+        </ul>
 
+        <BookHeading>4b. Les balistes de la digue</BookHeading>
         <p>
-          The party’s discoveries are no longer a private problem. If the Dominion is willing to ignite the board now,
-          it means time matters to them, and it means whatever the Dwemer left behind is close enough to being used that
-          they cannot risk the Empire catching up. The party is not the center of the war, but they are standing in the
-          part of the map where history is about to be written in blood, and their allies will not let them stand idle.
+          On approche par le banc d’algues ou dans une barque, sous une bâche. Chaque baliste est à neutraliser séparément :
+          retirer la goupille (Crochetage), trancher le câble tendu (Athlétisme), ou mettre le feu aux réserves
+          (Destruction), ce qui détruit deux machines et donne l’alerte. L’alerte vient aussi au deuxième échec : trois
+          soldats et un mage de bataille remontent la digue. Les PJ peuvent plonger ou se battre pour la dernière baliste.
+          Chaque machine encore debout retire 1 Moral à la porte, tenue sans eux par Dalia ou Tarn. Si les trois restent debout, les quais tombent.
         </p>
+
+        <BookHeading>5. L’entrepôt ou la halle</BookHeading>
+        <p>
+          Au plus fort de l’assaut, les deux groupes voient la même chose. Une petite troupe tourne le dos à la bataille,
+          marche vers l’entrepôt numéro 7 et en force la porte. L’inquisiteur{' '}
+          <Pnj slug="inquisitor-syllandil">Syllandil</Pnj> la dirige, ou un simple officier si les PJ se sont débarrassés
+          de lui. Au même instant, la halle aux filets s’embrase. On entend quarante personnes frapper contre une porte
+          coincée.
+        </p>
+        <p>
+          <strong>Courir à l’entrepôt</strong> donne la caisse intacte après un court combat contre quatre soldats et leur
+          chef. Olvar envoie ses derniers hommes à la halle. Ils en sortent une vingtaine de personnes. Nilo en fait
+          partie, Odalie non.
+        </p>
+        <p>
+          <strong>Ouvrir la halle</strong> sauve tout le monde si les PJ réussissent, presque tout le monde sinon. Pendant
+          ce temps, la caisse est chargée sur une chaloupe. Un trait, un sort ou un plongeon suffit à l’envoyer par le
+          fond. On repêche l’éthérium le soir même, fêlé : le vaisseau partira avec une avarie.
+        </p>
+        <p>
+          <strong>Se séparer</strong> est permis. Aucune Aide n’est alors possible entre les deux équipes, et chacune
+          affronte seule sa part du danger.
+        </p>
+        <p>
+          <strong>Si les PJ ont déjà l’éthérium,</strong> l’inquisiteur trouve l’entrepôt vide et fait bloquer la porte de la
+          halle. Il propose un échange : la pierre contre les quarante. Il tiendra parole, car des témoins vivants
+          raconteront que l’Empire a cédé. Si le groupe accepte, la chaloupe repart avec la pierre et il reste une chance de la couler, comme ci-dessus. </p> <p> <strong>Le fragment perdu au scénario 7</strong> doit revenir aux PJ ce jour-là. À l’entrepôt, ils le prennent sur le chef de la troupe, ou il l’abandonne en reculant. S’ils ont choisi la halle, il coule avec la chaloupe et on le repêche avec la caisse. </p>
       </BookSection>
 
-      <BookSection title="The Theater">
+      <EnJeu
+        tests={[
+          {
+            situation: 'Répondre à la voix devant la milice',
+            competence: 'Discours',
+            dd: 13,
+            reussite: 'L’escouade gagne 1 Moral et une réplique qu’on répétera longtemps dans le port.',
+            echec: 'Un milicien rit nerveusement, puis dix s’en vont. L’escouade perd 1 Moral.'
+          },
+          {
+            situation: 'Gagner la digue sans être vus',
+            competence: 'Furtivité, test de groupe',
+            dd: 13,
+            reussite: 'Le premier test sur une baliste gagne +2 : les servants tournent le dos.',
+            echec: 'Un guetteur approche. Il faut le réduire au silence tout de suite, sinon l’alerte est donnée.'
+          },
+          {
+            situation: 'Neutraliser une baliste',
+            competence: 'Crochetage ou Athlétisme',
+            dd: 14,
+            reussite: 'La machine se tait et son équipage croit à une panne.',
+            echec: 'Le bras claque dans le vide avec un bruit de tonnerre. Au deuxième échec, l’alerte est donnée.'
+          },
+          {
+            situation: 'Ouvrir la halle en feu',
+            competence: 'Athlétisme ou Altération',
+            dd: 15,
+            reussite: 'Les quarante civils sortent. Odalie porte l’enfant et refuse qu’on l’aide.',
+            echec: 'La poutre cède trop tôt. Tous ne sortent pas, et le PJ subit 1d8 dégâts en retenant le passage.'
+          },
+          {
+            situation: 'Couler la chaloupe avant la passe',
+            competence: 'Archerie, Destruction ou Athlétisme',
+            dd: 14,
+            reussite: 'La caisse sombre près du quai, facile à repêcher.',
+            echec: 'Elle coule au large. La retrouver prend la nuit, et une patrouille ennemie voit les visages des PJ.'
+          }
+        ]}
+      />
+
+      <Adversaires
+        liste={[
+          { nom: 'Soldat du Thalmor', nombre: '2 à 4', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Vise celui qui donne les ordres.' },
+          { nom: 'Mage de bataille', nombre: '1', sante: 12, garde: 13, attaque: 14, degats: '1d10', note: 'Reste à distance et se couvre de fumée.' },
+          { nom: 'Officier du Thalmor', nombre: '1', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques. Se retire à la moitié de sa Santé. Cassian a le même profil. Syllandil, lui, a celui du mage de bataille.' }
+        ]}
+      />
+
+      <BookSection title="Fin et suites">
         <p>
-          The war does not arrive as a single battle. It arrives as weather, surrounding everything and never asking
-          permission. Choose one place and make it feel inevitable. Anvil, in southern Cyrodiil, white stone and sea
-          wind, docks and gates and supply lines that decide whether an army eats. Salt air mixed with smoke. Ships
-          burning in the harbor. Streets that turn into corridors of shields and screaming. A port is a throat, and war
-          chokes through throats.
+          Vers midi, l’orage crève sur le port et la flotte aldmeri se retire hors de portée. Si le Moral est resté au-dessus de 0, la porte a tenu. Elle a tenu aussi quand tout le groupe est parti sur la digue et a détruit au moins une baliste. Sinon, les quais sont perdus et la ville se bat derrière ses remparts. Dans les deux cas, les PJ peuvent partir par la route de l’est.
         </p>
         <p>
-          Or choose a strategic port in High Rock and let it bleed behind its own fortifications. Stone walls that look
-          permanent until they crack. Narrow streets that funnel fear. Towers that become targets. A harbor full of
-          broken masts and half-sunk vessels, the sea thick with oil and ash. High Rock makes everything look like a
-          fortress until it proves it can die like anywhere else.
+          Dans la sacoche d’un officier mort, ils trouvent une « liste de récupération » : éthérium, tablettes dwemers,
+          savants vivants. Anvil n’y figure que comme bruit de fond. Une ligne donne le but de la guerre entière : « Occuper
+          l’Empire jusqu’à l’assemblage, côte d’Alinor. »
         </p>
         <p>
-          Whichever you choose, treat the battle like a moving dungeon. Streets become corridors. Fires become traps.
-          Smoke becomes a door that opens and closes without warning. Panic becomes a creature that can stampede through
-          any plan. The party’s impact comes from the small places where decisions are still possible, and from the
-          moments when someone’s hands stop shaking long enough to turn chaos into a shape.
+          <Pnj slug="legate-serena-aquilios">Serena Aquilios</Pnj> arrive au soir avec les renforts. Si les PJ travaillent
+          sans elle, elle a de quoi les arrêter et choisit de lire la liste d’abord.
         </p>
+        <Replique de="Serena Aquilios">
+          « Trois mille soldats pour couvrir le vol d’une caisse. Ils nous font saigner pour que nous regardions ailleurs.
+          Allez-vous-en avant que j’aie des ordres. »
+        </Replique>
+        <p>Le groupe emporte :</p>
+        <ul>
+          <li>le cœur du vaisseau, intact ou fêlé (une avarie), et le fragment de l’Airain creux s’ils l’avaient perdu ;</li>
+          <li>
+            un ordre de mission de la Légion signé par Olvar, s’il est en vie, qui ouvre les portes et abrège les
+            questions ;
+          </li>
+          <li>l’amitié d’une escouade ou la rancune d’un quartier, selon la porte qu’ils ont choisi d’ouvrir ;</li>
+          <li>leur portrait, dessiné de mémoire et distribué dans l’armée aldmeri.</li>
+        </ul>
+        <p>
+          Si toute l’escouade tombe, les PJ se réveillent prisonniers dans la cale d’une galère échouée. Tout l’éthérium est à bord : ils peuvent encore fuir avec, au prix d’une avarie et d’une partie de leur équipement. </p> <p>Chaque PJ gagne +1 dans une compétence utilisée avec enjeu.</p>
       </BookSection>
-
-      <BookSection title="Why the Party Is Here">
-        <p>
-          They are not handed a heroic role. They are handed a practical one. Their allies in Cyrodiil have invested in
-          them, and investment demands returns. The party knows the Dominion is not only attacking walls. It is hunting
-          knowledge under the cover of chaos, because war is loud enough to hide anything worth stealing. That makes the
-          party useful in two ways. They can hold a line, buying time where time matters. Or they can move like a knife
-          behind the lines, doing the kind of work empires need but will not write down until years later, when it is
-          safe to call it wisdom.
-        </p>
-        <Quote>
-          “Some people fight wars by swinging steel in the street. Some people fight wars by breaking one hinge, stealing
-          one document, turning one lever, and letting the rest collapse on its own.”
-        </Quote>
-      </BookSection>
-
-      <BookSection title="The City at War">
-        <p>
-          Before the first sword meets a shield, the city braces itself. Barricades go up too fast and too crooked.
-          Civilians are herded into temples and cellars by men trying to look calm for children who can smell fear. A
-          dockmaster screams orders while pretending he is not afraid. A militia captain tries to stand like a legionary
-          and fails in the shoulders. The air tastes of tar and wet rope. Distant horns cut through the streets like
-          warning made physical. Somewhere out on the water, the first ballista thump rolls in like a heartbeat too big
-          to belong to anything living.
-        </p>
-        <p>
-          Then the Dominion arrives, and the difference is immediate. The Legion looks like men. The Thalmor looks like
-          geometry. Their movement has a cold cleanliness that makes Imperial bravery feel painfully human. Their
-          battlemages do not throw fire in rage. They place it in the right spot, and the spot is always where it hurts
-          most.
-        </p>
-        <p>
-          A shock unit advances with shields raised in perfect rhythm while lightning crawls along their edges like a
-          promise. In the middle of the smoke and screaming, it looks almost beautiful, and that is what makes it
-          frightening.
-        </p>
-      </BookSection>
-
-      <BookSection title="Play Sequence">
-        <h3 className="text-xl font-bold mt-2">Beat 1: The Alarm</h3>
-        <p>
-          The summons comes in the language of urgency, not ceremony. <N slug="aide-caeso-vibius">Caeso Vibius</N> finds the party with a sealed dispatch and eyes that do not blink
-          enough. The order is simple. The Dominion is at the coast. The walls will be tested before nightfall. The party
-          is assigned immediately, not because they are famous, but because someone has decided they are reliable under
-          pressure, which is the rarest commodity in war.
-        </p>
-        <p>
-          If the city has become personal, let the dispatch make it smaller. A commander’s name they heard in the White
-          Gold Tower. A dock district where <N slug="factor-salim-jarin">Salim Jarin</N> once kept a room for quiet meetings, or where <N slug="archivist-celinne-fairmont">Celinne Fairmont</N> has a contact who can make paper lie. A street they walked yesterday, now marked for evacuation.
-          War turns maps into knives. Everything feels close.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 2: The Choice of Mission</h3>
-        <p>
-          The staging area already smells like iron and fear. The party meets an officer whose voice is clipped and tired
-          and real. <N slug="captain-olvar-reet">Captain Olvar Reet</N> does not waste words on heroism. He speaks in tasks because tasks are what keeps people alive. He offers them two
-          routes into the same disaster, two ways to be useful in a city that is about to burn.
-        </p>
-        <p>
-          One path is visible. Hold the line at a breach point in the docks, a gate corridor, a narrow street where the
-          Dominion is pushing hard. They take charge of a mixed squad: legionaries with dented shields, militia with
-          shaking hands, and maybe one combat mage if the Empire is desperate enough to gamble on exhaustion. The job is
-          not to win the war. The job is to hold for a span of time so evacuation, reinforcement, or a counter-move can
-          happen.
-        </p>
-        <p>
-          The other path is quiet. Cut the heart behind the front. Sabotage ballistas. Burn siege stores. Collapse a
-          supply bridge. Sever a signal that coordinates Thalmor movement. Smoke and locked doors and the constant risk
-          of being trapped when the lines shift and the city changes shape around them. The work of knives, done inside a
-          storm.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 3: The Battle as a Moving Dungeon</h3>
-        <p>
-          The battlefield refuses to be a stage. It behaves like weather. Streets become corridors whose exits change.
-          Fire falls like punishment. Stone collapses without warning. Water on cobbles is relief and hazard. Smoke is
-          concealment until it is blindness. A side alley offers cover and then dead-ends into civilians trapped behind a
-          jammed door. A rooftop grants line of sight until a ballista bolt arrives that does not care about height.
-        </p>
-        <p>
-          If the party holds the line, the fight becomes about position and morale, about shields and choke points and
-          retreat routes, about wounded men screaming for help while the next wave arrives anyway. This is where
-          <N slug="sergeant-dalia-cassia">Sergeant Dalia Cassia</N> can re-enter their lives like a ghost that refuses to stay in the past. If she survived Act I, she is here now, soot on her
-          cheek again, eyes bright with the same exhausted clarity, holding a squad together by refusing to pretend this
-          is anything but ugly.
-        </p>
-        <p>
-          If the party cuts the heart, the dungeon grows sharper. Service doors are locked because locked doors slow
-          panic. Thalmor sentries do not shout warnings. They signal silently, and the silence is worse because it means
-          someone is thinking. A gear room hums with tension where winches can be jammed if the right pin is removed. A
-          storage hut reeks of oil and spare bolts that can be ruined with a spark, at the cost of making the night
-          brighter for everyone.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 4: The Mission Moment</h3>
-        <p>
-          This is the moment that should stick. If they hold, the breach becomes real. Barricade timbers shudder and give.
-          A Thalmor shock unit pushes through with coordination that feels inhuman, shields rising and falling in rhythm,
-          lightning crawling along their edges like a promise kept. The party’s squad is pressed into a narrow street that
-          forces close combat. Militia break if no one catches them. A legionary sergeant gets hit and keeps standing out of
-          stubbornness. A healer runs out of clean bandage and starts using shirtcloth. Victory is not glory. Victory is
-          time. Time bought with bruised arms and broken shields.
-        </p>
-        <p>
-          If they cut the heart, they reach the siege engines and see them up close: uglier than they looked at a distance,
-          all rope and winches and tension. Sabotage is quick work if the hands do not shake. Remove the pin. Jam the gear.
-          Spike the winch. Cut the rope. Then the question becomes exit. Because the moment the ballista stops firing,
-          someone notices, and the Dominion does not tolerate unknown variables in a battle. If they are caught, the fight
-          should be close and terrifying, on a narrow platform above smoke, with the ground suddenly very far away.
-        </p>
-        <p>
-          In either path, let the war reveal its second face. A small Dominion unit moves with purpose that is not purely
-          military, escorting a locked coffer through the chaos. A retrieval team heads for a sealed warehouse that no one
-          would die for unless it held something that mattered. A scholar or scribe is dragged away under guard, and the
-          party recognizes the shape of the act, the same cold competence they have seen behind clean gloves. War is their
-          cover. Theft is their work.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 5: The Turn</h3>
-        <p>
-          The battle turns because battles always turn. A ship catches fire and drifts, forcing the docks to rearrange.
-          A wall section collapses, sealing one escape route and opening another breach. A storm rolls in and makes
-          visibility unreliable and magic unstable, the air prickling with that wrong tension that makes spells misbehave.
-          A Dominion battlemage places lightning in a way that shatters morale more than flesh, and suddenly men are running
-          not because they are cowards but because their bodies decided to live.
-        </p>
-        <p>
-          This is where choices leave bruises. If the party held, reinforcements arrive because time was purchased. If they
-          sabotaged, the barricade holds because the siege lost its teeth. If they followed the retrieval thread through the
-          smoke, they may gain a crucial clue or prevent a loss, but the city will not forgive deviation easily. Empires love
-          results, and they hate surprises.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 6: Aftermath and Meaning</h3>
-        <p>
-          End the day without making it neat. The city survives or loses a district, but either outcome feels like a wound.
-          The noise fades into a strange quiet where even hardened soldiers speak softer. Medics work like machines. Priests
-          stop being comforting and start being efficient. The party stands in the wreckage and understands that war is not a
-          single moment. It is a machine that keeps turning long after the first scream ends.
-        </p>
-        <p>
-          In the aftermath, the main plot surfaces again like something heavy in dark water. A captured mercenary admits the
-          Dominion paid extra for one warehouse, and the crate inside carried a false manifest name that matches a phrase from
-          the Dwemer journal. An officer’s dispatch mentions a “retrieval priority” unrelated to troop movement. A Thalmor
-          order sheet includes a phrase the party recognizes, not as myth but as project language: <em>Aethernautic Vessel</em>.
-          An allied mage warns them that the Dominion’s war plan includes acquisition teams operating under the chaos, targeting
-          scholars and artifacts as eagerly as ports.
-        </p>
-
-        <RuleBox title="Read aloud">
-          <p>
-            “War is loud enough to hide anything. That is why they chose this moment. Not just to take land, but to take
-            what land is sitting on.”
-          </p>
-        </RuleBox>
-      </BookSection>
-
-      <BookSection title="Outcomes">
-        <p>
-          They walk away with tangible authority and a sharper enemy. A Legion writ that opens gates and closes questions.
-          A squad contact who will follow orders because they trust the party now. Access to an armory for modest upgrades.
-          A battlemage ally who saw what the party did and wants to know why they cared so much about a warehouse instead
-          of a wall. And, if the party pushed the retrieval thread hard enough, a scrap of paper or a seal that ties today’s
-          screaming to the quiet rooms of the Imperial City.
-        </p>
-        <p>
-          They also gain a new complication. The Dominion now knows their faces as more than rumors. In war, identities
-          spread quickly. A sketch. A description. A name attached to the phrase “interfered with our retrieval.” The party
-          is now a moving target inside a moving war.
-        </p>
-      </BookSection>
-
-      <BookSection title="Ending">
-        <p>
-          Close on weight, not triumph. A ruined corridor. A harbor where smoke turns sunset into something ugly. A messenger
-          arriving before the blood dries with the next order, because war does not wait for grief.{' '}
-          <N slug="legate-serena-aquilios">Legate Serena Aquilios</N> finds the party in the wreckage and speaks in a low voice that does not waste emotion on things that cannot be undone.
-          The words land like orders and like confession.
-        </p>
-        <Quote>
-          <N slug="legate-serena-aquilios">Legate Serena Aquilios</N> : “You held when others broke. Good. Now listen. This war is not only fought on walls. It’s fought in vaults. In
-          archives. In ruins. And the Dominion is stealing while we bleed.”
-        </Quote>
-        <p>
-          Then the next step arrives the way it always arrives now, as paper and rumor and urgency. A report of a Dominion
-          acquisition team moving toward a mage library. A survivor’s testimony that a Thalmor unit asked specifically for
-          Dwemer tablets in the middle of a siege. A message from the build patron: the site is ready, but supply lines are
-          failing, and the missing component named in the journal has been spotted in a port that may fall by dawn.
-        </p>
-      </BookSection>
-
-      <ScenarioPager currentHref="/campagne/scenarios/act-iii/storm-over-cyrodiil" />
-    </BookPage>
+    </ScenarioPage>
   )
 }
-

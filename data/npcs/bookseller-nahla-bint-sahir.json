@@ -1,30 +1,77 @@
 {
   "slug": "bookseller-nahla-bint-sahir",
   "name": "Nahla bint-Sahir",
-  "race": "Redguard",
-  "faction": "Independent",
-  "roles": ["Bookseller", "Information broker", "Contact step"],
-  "firstAppearance": { "act": "II", "location": "Great City (bookshop / rare texts)" },
-  "summary": "A bookseller who deals in rare texts and rarer introductions. Nahla never says ‘no’—she says ‘price.’ In her shop, ink is currency and silence is the most valuable item on the shelf.",
-  "appearance": "Neat sleeves, well-kept shelves, a bell that barely rings, eyes that measure before they greet.",
-  "personality": ["Polite", "Calculating", "Protective of her business"],
-  "goals": ["Keep her shop untouched by authorities", "Maintain her network", "Profit without becoming a headline"],
+  "race": "Rougegarde",
+  "faction": "Indépendante",
+  "roles": [
+    "Libraire",
+    "Courtière en informations",
+    "Étape vers le contact"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Grande ville (librairie de textes rares)"
+  },
+  "summary": "Elle vend des livres rares et des rendez-vous qui le sont davantage. Nahla ne refuse jamais rien : elle annonce un prix, et le client comprend tout seul.",
+  "appearance": "Manches nettes, rayons alignés, une clochette de porte bourrée de feutre. Elle vous jauge avant de vous saluer.",
+  "voix": "Chaleureuse avec les livres, sèche avec les gens. Elle laisse un silence après chaque prix.",
+  "personality": [
+    "Polie",
+    "Calculatrice",
+    "Prête à tout pour sa boutique"
+  ],
+  "goals": [
+    "Tenir les autorités loin de sa boutique",
+    "Entretenir son réseau",
+    "Gagner de l’argent sans se faire un nom"
+  ],
   "secrets": [
-    "She has sold access to a back room used for ‘private meetings.’",
-    "She recognizes Thalmor procurement patterns when they ask about Dwemer texts."
+    "Elle a loué son arrière-boutique à des « collectionneurs » du Thalmor avant de comprendre qui ils étaient.",
+    "Elle a gardé la liste des ouvrages dwemers qu’ils ont demandés."
   ],
   "useInPlay": [
-    "A social step toward the main contact.",
-    "A way to turn money into information—and information into danger."
+    "Dernière étape avant le contact, dans les deux villes.",
+    "Elle remplace le contact au scénario 5 s’il a été pris."
   ],
   "hooks": [
-    "She can require a favor: recover a missing book, return a borrowed ledger, or deliver a sealed note.",
-    "She can warn the PCs if their faces are being described for coin."
+    "Elle demande aux PJ de récupérer un relevé de mines prêté à Sera Linne.",
+    "Contre paiement, elle les prévient que leur description circule, et à quel prix."
   ],
   "connections": [
-    { "slug": "factor-salim-jarin", "relation": "business", "note": "Trades names and routes." },
-    { "slug": "archivist-celinne-fairmont", "relation": "quiet acquaintance", "note": "Sometimes buys ‘missing’ folios." }
+    {
+      "slug": "factor-salim-jarin",
+      "relation": "en affaires",
+      "note": "Elle échange des noms contre des itinéraires."
+    },
+    {
+      "slug": "archivist-celinne-fairmont",
+      "relation": "discrète alliée",
+      "note": "Lui rachète parfois des feuillets « perdus »."
+    },
+    {
+      "slug": "tavern-runner-pip",
+      "relation": "l’emploie à la course",
+      "note": "Il jure qu’il ne lit pas les messages."
+    },
+    {
+      "slug": "apprentice-sera-linne",
+      "relation": "lui a prêté un livre",
+      "note": "Le relevé de mines. Elle le veut avant que d’autres ne le demandent."
+    },
+    {
+      "slug": "innkeeper-bren-kastor",
+      "relation": "le connaît",
+      "note": "Ses clients hésitants viennent de chez lui."
+    }
   ],
-  "tags": ["Act II", "City", "Investigation", "Social"]
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Acte II",
+    "Ville",
+    "Enquête",
+    "Social"
+  ]
 }
-

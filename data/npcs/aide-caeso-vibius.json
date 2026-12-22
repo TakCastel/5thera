@@ -1,29 +1,80 @@
 {
   "slug": "aide-caeso-vibius",
   "name": "Caeso Vibius",
-  "race": "Imperial",
-  "faction": "Empire",
-  "roles": ["Legate’s aide", "Gatekeeper", "Handler (assigned)"],
-  "firstAppearance": { "act": "III", "location": "Imperial City (audience antechamber)" },
-  "summary": "A trained gatekeeper whose job is to decide whether visitors become allies, assets, or liabilities. Caeso is not cruel—he is administrative. His courtesy is real, and so is his ability to turn “help” into surveillance.",
-  "appearance": "Crisp uniform, wax tablets and ink, a signet that opens doors, eyes that linger a second too long on inconsistencies.",
-  "personality": ["Controlled", "Polite", "Suspicious by training"],
-  "goals": ["Contain sensitive information", "Keep the court out of scandal", "Control the party’s access without provoking them"],
+  "race": "Impérial",
+  "faction": "Administration impériale",
+  "roles": [
+    "Assistant de la légate",
+    "Gardien des audiences",
+    "Officier de liaison"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "Cité impériale, antichambre de la légate"
+  },
+  "summary": "Caeso décide qui entre, avec quelle étiquette et devant qui. Il n’a rien d’un tortionnaire : il classe. Sa courtoisie est sincère, et elle remplit des dossiers. Il a senti une fuite dans la maison et ne sait plus à qui le dire.",
+  "appearance": "Uniforme repassé, tablettes de cire sous le bras, encre au pouce. Son regard s’attarde une seconde de trop sur ce qui ne colle pas.",
+  "voix": "Phrases courtes, vouvoiement impeccable. Il répète votre dernier mot quand il ne vous croit pas.",
+  "personality": [
+    "Maître de lui",
+    "Poli en toutes circonstances",
+    "Méfiant par métier"
+  ],
+  "goals": [
+    "Garder l’affaire des reliques hors des couloirs",
+    "Éviter un scandale à la cour",
+    "Surveiller les PJ sans les braquer"
+  ],
   "secrets": [
-    "He has been instructed to assign a ‘helper’ regardless of the party’s terms—if negotiations fail, he becomes the helper.",
-    "He suspects a leak inside the court but does not yet know where."
+    "Il a l’ordre de placer un surveillant auprès des PJ, quoi qu’ils négocient. S’ils refusent, il s’en chargera lui-même.",
+    "Il soupçonne une fuite et a déjà tendu deux pièges, sans résultat. Le coupable est le greffier Tullus Adrio."
   ],
   "useInPlay": [
-    "Tests the party’s discipline and consistency before granting an audience.",
-    "Becomes a recurring pressure point: reports, time limits, and ‘friendly’ oversight."
+    "Il interroge les PJ un par un et compare leurs réponses.",
+    "Il réclame des rapports, rappelle les délais et connaît le bon formulaire.",
+    "Au bastion, il ferme les portes sans bruit quand le saboteur est démasqué."
   ],
   "hooks": [
-    "He can quietly tip the party off about who is compromised—if they earn his respect.",
-    "He can also become an obstacle if the party humiliates the Empire in public."
+    "S’il respecte les PJ, il leur confie ses soupçons sur la fuite.",
+    "S’ils humilient l’Empire en public, il applique chaque règlement à la lettre."
   ],
   "connections": [
-    { "slug": "agent-vaelor", "relation": "wary of", "note": "Has seen the pattern of polite Thalmor pressure and dislikes it." }
+    {
+      "slug": "legate-serena-aquilios",
+      "relation": "au service de",
+      "note": "Il traduit ses ordres en politesses."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "se méfie de",
+      "note": "Il reconnaît cette façon de menacer avec du beau papier."
+    },
+    {
+      "slug": "councilor-vicentius-daro",
+      "relation": "consulté par lui",
+      "note": "Il note les demandes du conseiller, dates comprises."
+    },
+    {
+      "slug": "saboteur-lucan-meroval",
+      "relation": "l’a embauché",
+      "note": "Un dossier parfait. Il aurait dû s’en étonner."
+    },
+    {
+      "slug": "vault-warden-hestor-valens",
+      "relation": "lui envoie des ordres",
+      "note": "Un seul des deux ordres reçus à Vilverin est de sa main."
+    }
   ],
-  "tags": ["Act III", "Empire", "Court", "Handler"]
+  "tags": [
+    "Acte III",
+    "Empire",
+    "Cour",
+    "Liaison"
+  ],
+  "scenarios": [
+    "act-iii/the-weight-of-thrones",
+    "act-iii/storm-over-cyrodiil",
+    "act-iii/dawn-of-cyrodiil",
+    "act-iv/resolution-activation-or-failure"
+  ]
 }
-

@@ -1,27 +1,99 @@
 {
   "slug": "justiciar-larethil",
-  "name": "Justiciar Larethil",
-  "race": "Altmer",
+  "name": "Justicière Larethil",
+  "race": "Haute-Elfe (Altmer)",
   "faction": "Thalmor",
-  "roles": ["Strike team leader", "Justiciar"],
-  "firstAppearance": { "act": "I", "location": "Imperial border fortress (raid)" },
-  "summary": "Leader of the Thalmor strike team. She is not here to 'fight the prison'—she is here to complete an operation: seize the target, retrieve the dossier, and erase witnesses.",
-  "appearance": "Immaculate Dominion robes under light armor; calm gaze; movements like a metronome.",
-  "personality": ["Cold", "Efficient", "Politely ruthless"],
-  "goals": ["Recover the target alive if possible", "Secure the sealed dossier/artifact", "Leave no useful witnesses"],
-  "secrets": ["The raid is part of a larger operation tied to Dwemer and aetherial research.", "She has orders to make the attack look like 'bandit chaos' if questioned."],
+  "roles": [
+    "Justicière",
+    "Cheffe du raid"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Fort Brisegrès, la cour"
+  },
+  "summary": "Elle dirige l’attaque du fort. Elle veut d’abord le dossier, ensuite Ammar al-Rihad vivant, et aucun témoin en état de parler. Elle ne hausse pas la voix et ne se bat que si cela lui fait gagner du temps.",
+  "appearance": "Armure légère dorée sous une robe impeccable, cheveux tirés, gants qu’elle ajuste avant de donner un ordre.",
+  "voix": "Calme et polie. Elle vouvoie ceux qu’elle condamne et ne répète pas.",
+  "personality": [
+    "Froide",
+    "Efficace",
+    "Fidèle à la parole donnée, à la lettre"
+  ],
+  "goals": [
+    "Reprendre le dossier scellé",
+    "Capturer Ammar al-Rihad pour l’interroger",
+    "Que personne ne puisse accuser le Domaine"
+  ],
+  "secrets": [
+    "Le raid viole le Traité de l’Or Blanc. Si cela se sait, ses supérieurs la renieront.",
+    "Elle sert l’archimage Vaelion Sul, qui compte lui-même les feuillets du dossier.",
+    "Un échec à Brisegrès lui coûterait son rang."
+  ],
   "useInPlay": [
-    "Establishes the Thalmor as competent antagonists from scene one.",
-    "A recurring hunter if the PCs are identified during the escape."
+    "À l’acte I, on lui échappe. Elle accepte d’échanger Ammar contre le dossier et tient parole jusqu’à la porte du fort.",
+    "Au scénario 2, on entend sa voix à dix pas. Elle doit rappeler ses soldats avant le jour.",
+    "Au scénario 11, elle revient masquée. Laissez les joueurs la reconnaître à sa voix et à ses gants.",
+    "Si elle survit au scénario 11, elle escorte Vaelion au 14, à visage découvert. Demandez-lui quelle place il lui réserve (Discours DD 15) : elle peut quitter la salle."
   ],
   "hooks": [
-    "A Thalmor signet from her unit can be recognized later in a city.",
-    "A captured note references a 'construction site' and an 'excavation'."
+    "Le cachet aux trois plumes, sur l’avis de recherche, relie sa traque à Vaelion Sul.",
+    "Si les PJ lui ont pris Ammar ou le dossier, elle en fait une affaire personnelle."
   ],
   "connections": [
-    { "slug": "ammar-al-rihad", "relation": "target", "note": "Her primary objective." },
-    { "slug": "captain-rorik-varo", "relation": "obstacle", "note": "A minor delay, nothing more." }
+    {
+      "slug": "ammar-al-rihad",
+      "relation": "cible",
+      "note": "Son deuxième objectif, après le dossier."
+    },
+    {
+      "slug": "operative-elyndor",
+      "relation": "supérieure de",
+      "note": "Elle lui laisse la bride longue tant qu’il réussit."
+    },
+    {
+      "slug": "archmage-vaelion-sul",
+      "relation": "au service de",
+      "note": "Ses ordres viennent de lui."
+    },
+    {
+      "slug": "captain-rorik-varo",
+      "relation": "obstacle",
+      "note": "Elle n’a pas retenu son nom."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "même réseau",
+      "note": "Il attend qu’elle commette une deuxième erreur."
+    },
+    {
+      "slug": "inquisitor-syllandil",
+      "relation": "même hiérarchie",
+      "note": "Il annote ses rapports. Elle garde ceux qu’il a annotés."
+    },
+    {
+      "slug": "sergeant-dalia-cassia",
+      "relation": "témoin gênant",
+      "note": "Une survivante de Brisegrès qui sait reconnaître une opération préparée."
+    }
   ],
-  "tags": ["Act I", "Thalmor", "Antagonist"]
+  "tags": [
+    "Acte I",
+    "Acte III",
+    "Acte IV",
+    "Thalmor",
+    "Antagoniste"
+  ],
+  "scenarios": [
+    "act-i/prison-escape",
+    "act-i/the-pursuit",
+    "act-iii/dawn-of-cyrodiil",
+    "act-iv/the-aetherius-pylon"
+  ],
+  "stats": {
+    "garde": 14,
+    "attaque": 14,
+    "sante": 22,
+    "degats": "1d8",
+    "note": "Deux attaques par tour. À l’acte I, elle se retire avant d’être battue."
+  }
 }
-

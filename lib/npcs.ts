@@ -1,14 +1,7 @@
 import { promises as fs } from 'node:fs'
 import path from 'node:path'
 
-export type NpcFaction =
-  | 'Imperial Legion'
-  | 'Thalmor'
-  | 'Temple of Mara'
-  | 'Local'
-  | 'Independent'
-  | 'Anti-Dominion dissident'
-  | string
+export type NpcFaction = string
 
 export interface NpcConnection {
   slug: string
@@ -37,6 +30,19 @@ export interface NpcData {
   hooks?: string[]
   connections?: NpcConnection[]
   tags?: string[]
+  /** Façon de parler, pour le MJ. */
+  voix?: string
+  stats?: NpcStats
+  /** Scénarios où le PNJ apparaît (identifiants de lib/scenarios). */
+  scenarios?: string[]
+}
+
+export interface NpcStats {
+  garde: number
+  attaque: number
+  sante: number
+  degats: string
+  note?: string
 }
 
 const NPC_DIR = path.join(process.cwd(), 'data', 'npcs')
@@ -85,6 +91,22 @@ function normalizeConnections(value: unknown): NpcConnection[] | undefined {
   return out.length ? out : undefined
 }
 
+function normalizeStats(value: unknown): NpcStats | undefined {
+  if (!value || typeof value !== 'object') return undefined
+  const v = value as Record<string, unknown>
+  const garde = Number(v.garde)
+  const attaque = Number(v.attaque)
+  const sante = Number(v.sante)
+  if (![garde, attaque, sante].every((n) => Number.isFinite(n) && n > 0)) return undefined
+  return {
+    garde,
+    attaque,
+    sante,
+    degats: String(v.degats ?? '1d6'),
+    ...(typeof v.note === 'string' && v.note.trim() ? { note: v.note.trim() } : {})
+  }
+}
+
 function normalizeNpc(raw: unknown): NpcData | null {
   if (!raw || typeof raw !== 'object') return null
   const r = raw as Record<string, unknown>
@@ -106,6 +128,9 @@ function normalizeNpc(raw: unknown): NpcData | null {
   const hooks = asStringArray(r.hooks)
   const connections = normalizeConnections(r.connections)
   const tags = asStringArray(r.tags)
+  const voix = typeof r.voix === 'string' ? r.voix.trim() : undefined
+  const stats = normalizeStats(r.stats)
+  const scenarios = asStringArray(r.scenarios)
 
   return {
     slug,
@@ -122,7 +147,10 @@ function normalizeNpc(raw: unknown): NpcData | null {
     ...(useInPlay ? { useInPlay } : {}),
     ...(hooks ? { hooks } : {}),
     ...(connections ? { connections } : {}),
-    ...(tags ? { tags } : {})
+    ...(tags ? { tags } : {}),
+    ...(voix ? { voix } : {}),
+    ...(stats ? { stats } : {}),
+    ...(scenarios ? { scenarios } : {})
   }
 }
 

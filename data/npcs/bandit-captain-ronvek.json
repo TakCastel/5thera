@@ -1,29 +1,73 @@
 {
   "slug": "bandit-captain-ronvek",
   "name": "Ronvek",
-  "race": "Nord",
-  "faction": "Independent",
-  "roles": ["Bandit captain", "Paid raider"],
-  "firstAppearance": { "act": "II", "location": "Hamlet fields (Night Harvest)" },
-  "summary": "A disciplined raider who doesn’t drink on the job and doesn’t kill unless forced. Ronvek was hired for a specific item, and he treats the hamlet like a route, not a target.",
-  "appearance": "Lean armor, scarf over mouth, eyes that never stop scanning lines of sight.",
-  "personality": ["Coldly practical", "Not cruel for pleasure", "Quick to retreat"],
-  "goals": ["Get paid", "Deliver the coffer intact", "Avoid becoming the fall guy"],
+  "race": "Nordique",
+  "faction": "Indépendant",
+  "roles": [
+    "Chef de bande",
+    "Pillard à gages"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Hameau de Val-aux-Gerbes (la Récolte de nuit)"
+  },
+  "summary": "Un ancien soldat qui pille avec un plan et des horaires. On l’a engagé pour rapporter un coffret de fragments dwemers. Il avait interdit de tuer, et l’un de ses hommes a étranglé un couple dans son lit.",
+  "appearance": "Armure légère noircie, foulard sur la bouche, cendre grise sur les joues pour jouer au draugr.",
+  "voix": "Des ordres brefs, à voix basse. Il compte ses hommes à haute voix quand il s’inquiète.",
+  "personality": [
+    "Froid et pratique",
+    "Sans goût pour la cruauté",
+    "Prompt à la retraite"
+  ],
+  "goals": [
+    "Être payé",
+    "Livrer le coffret intact",
+    "Ne pas pendre pour le crime de Skerr"
+  ],
   "secrets": [
-    "He was hired by a ‘buyer in grey’ who used a private wax seal.",
-    "He has heard the words ‘tablet’ and ‘vessel’ without knowing what they mean."
+    "Un acheteur vêtu de gris l’attend à la borne sept. Sa cire porte trois plumes autour d’un œil.",
+    "Il a recopié les mots « tablette » et « vaisseau éthernautique » sans les comprendre.",
+    "Il a lancé lui-même la rumeur des draugr."
   ],
   "useInPlay": [
-    "A fight that can turn into interrogation or negotiation.",
-    "A vector for a concrete, physical clue."
+    "Un combat qu’on peut arrêter en parlant : Discours DD 13, +2 si on nomme Skerr.",
+    "Il porte sur lui le billet qui mène à la borne sept."
   ],
   "hooks": [
-    "A note on him points to a ridge-marker rendezvous.",
-    "If he escapes, he can return later as a resentful loose end."
+    "Il livre Skerr contre un départ libre. Que fait le hameau de l’assassin ?",
+    "S’il s’échappe sans être payé, il revient plus tard proposer ses services ou régler ses comptes."
   ],
   "connections": [
-    { "slug": "fence-lysa-venn", "relation": "sold to", "note": "Has moved stolen goods through her network." }
+    {
+      "slug": "fence-lysa-venn",
+      "relation": "lui revend son butin",
+      "note": "Elle paie mal, mais elle paie toujours."
+    },
+    {
+      "slug": "farmer-hadrin-sel",
+      "relation": "cherche son coffret",
+      "note": "Il s’est trompé de maison."
+    },
+    {
+      "slug": "elder-mira-tilsen",
+      "relation": "pille son hameau",
+      "note": "Il lui a laissé le grain. Il croyait que cela compterait."
+    }
   ],
-  "tags": ["Act II", "Side Quest", "Combat", "Hook"]
+  "stats": {
+    "garde": 12,
+    "attaque": 13,
+    "sante": 12,
+    "degats": "1d8",
+    "note": "Se replie quand deux de ses hommes sont tombés."
+  },
+  "scenarios": [
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Acte II",
+    "Quête secondaire",
+    "Combat",
+    "Négociation"
+  ]
 }
-

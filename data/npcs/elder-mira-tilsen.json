@@ -1,29 +1,60 @@
 {
   "slug": "elder-mira-tilsen",
-  "name": "Elder Mira Tilsen",
-  "race": "Breton",
-  "faction": "Local",
-  "roles": ["Hamlet elder", "Spokesperson"],
-  "firstAppearance": { "act": "II", "location": "Hamlet outside the great city (Night Harvest)" },
-  "summary": "An elder who keeps a small place alive by refusing panic. Mira is practical, exhausted, and proud. She hates begging the city for help, and hates even more that she has to.",
-  "appearance": "Weathered cloak, cracked hands, eyes that don’t waste tears in daylight.",
-  "personality": ["Practical", "Protective", "Suspicious of outsiders until proven useful"],
-  "goals": ["Stop the raids", "Keep people alive", "Avoid drawing attention that brings worse trouble"],
+  "name": "Doyenne Mira Tilsen",
+  "race": "Bretonne",
+  "faction": "Habitants de Val-aux-Gerbes",
+  "roles": [
+    "Doyenne du hameau",
+    "Porte-parole"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Hameau de Val-aux-Gerbes (la Récolte de nuit)"
+  },
+  "summary": "Elle tient le hameau debout en refusant la panique. Mira déteste devoir mendier l’aide de la ville, et n’oublie pas qu’on la lui a refusée.",
+  "appearance": "Manteau usé, mains crevassées. Elle ne pleure pas devant les autres.",
+  "voix": "Directe et fatiguée. Elle répète deux fois ce dont elle est sûre et passe vite sur le reste.",
+  "personality": [
+    "Pratique",
+    "Protectrice",
+    "Méfiante tant qu’on n’a rien prouvé"
+  ],
+  "goals": [
+    "Faire cesser les pillages",
+    "Garder tout le monde en vie",
+    "Ne pas attirer pire que des pillards"
+  ],
   "secrets": [
-    "The raiders weren’t hungry. They were choosing tools and metal.",
-    "She knows someone in the city paid once to ask about ‘Dwemer junk.’"
+    "Elle a remarqué que les pillards laissaient le grain, et n’a pas osé le dire.",
+    "Un homme bien habillé est venu l’an dernier demander si quelqu’un gardait de la « ferraille des Nains »."
   ],
   "useInPlay": [
-    "Gives the quest with grounded stakes.",
-    "Can become a rural ally and rumor source later."
+    "Elle confie le travail et rappelle ce qu’il coûte : la bourse contient les économies de onze familles.",
+    "Alliée, elle offre plus tard un toit hors de la ville et les rumeurs de la campagne."
   ],
   "hooks": [
-    "She can offer a map scrap with an old route name if the PCs prove themselves.",
-    "She can point to a ridge-marker meeting place used by buyers."
+    "Si les PJ livrent Skerr au hameau, elle leur laisse décider de son sort devant tout le monde.",
+    "Elle finira par apprendre pourquoi les Orsel sont morts. Mieux vaut que ce soit par les PJ."
   ],
   "connections": [
-    { "slug": "archivist-celinne-fairmont", "relation": "distant rumor", "note": "Has heard of ‘city ink’ making people vanish." }
+    {
+      "slug": "farmer-hadrin-sel",
+      "relation": "le protège",
+      "note": "Elle sent qu’il lui cache quelque chose."
+    },
+    {
+      "slug": "bandit-captain-ronvek",
+      "relation": "sa victime",
+      "note": "Elle ne connaît de lui que des traces dans son champ."
+    }
   ],
-  "tags": ["Act II", "Side Quest", "Rural", "Social"]
+  "scenarios": [
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Acte II",
+    "Quête secondaire",
+    "Campagne",
+    "Social"
+  ]
 }
-

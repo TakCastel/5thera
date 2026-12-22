@@ -1,384 +1,397 @@
-import { BookPage } from '@/components/BookPage'
+import { Adversaires } from '@/components/Adversaires'
+import { ALire } from '@/components/ALire'
+import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
+import { EnJeu } from '@/components/EnJeu'
+import { Pnj } from '@/components/Pnj'
+import { Replique } from '@/components/Replique'
 import { RuleBox } from '@/components/RuleBox'
-import { ScenarioPager } from '@/components/ScenarioPager'
-import { withBasePath } from '@/lib/asset'
-import Image from 'next/image'
-import Link from 'next/link'
-import type { ReactNode } from 'react'
+import { ScenarioPage } from '@/components/ScenarioPage'
+
+export const metadata = { title: 'La Ville de papier et de couteaux' }
 
 export default function Page() {
-  const N = ({ slug, children }: { slug: string; children: ReactNode }) => (
-    <Link href={`/campagne/personnages/${slug}`} className="text-amber-700 hover:underline">
-      {children}
-    </Link>
-  )
-
-  const Quote = ({ children }: { children: ReactNode }) => (
-    <div className="my-4 rounded-md border-l-4 border-amber-600 bg-stone-50 px-4 py-3 text-stone-900 dark:bg-stone-900/50 dark:text-stone-100">
-      <div className="italic leading-relaxed">{children}</div>
-    </div>
-  )
-
   return (
-    <BookPage>
-      <Link href="/campagne/scenarios/act-ii" className="text-amber-600 hover:text-amber-700 mb-4 inline-block">
-        ← Back to Act II
-      </Link>
-
-      <h1 className="page-title-xl">The City of Paper &amp; Quiet Knives</h1>
-
-      <div className="my-6">
-        <Image
-          src={withBasePath('/assets/quests/quest-4.png')}
-          alt="Illustration de la quête 4 — The City of Paper & Quiet Knives"
-          width={1536}
-          height={1024}
-          className="h-auto w-full rounded-lg border border-stone-200 dark:border-stone-800"
-          priority
-        />
-      </div>
-
-      <BookSection title="Synopsis">
+    <ScenarioPage id="act-ii/city-of-paper-and-quiet-knives">
+      <BookSection title="Situation">
         <p>
-          Free but destitute, the adventurers set out on the road to learn more about what happened and why. Act II
-          mixes exploration of Tamriel, investigation, and travel, slowly tightening tension toward the main conflict.
-          At this stage, the party is still working with modest competence: skilled enough to survive regional trouble,
-          not yet strong enough to stare down legendary forces and live. Their victories come from choices, not raw
-          power. Their mistakes leave marks.
+          Les PJ arrivent dans une grande ville pour y trouver un contact capable d’expliquer le dossier. Le
+          Thalmor est déjà en ville : il réserve des archives, achète
+          des ferrailles dwemers et note qui pose des questions. Les PJ doivent apprendre ce qu’il prépare avant que
+          leur propre description n’arrive sur son bureau.
         </p>
       </BookSection>
 
-      <RuleBox title="Read aloud (optional)">
+      <ALire>
         <p>
-          “You thought escaping the fortress would make the world quiet again. Instead it gets louder, just in
-          different ways. On the road, every traveler is a rumor with boots. Every inn is a notice board waiting for
-          fresh paper. Every city gate is a mouth that wants your name.”
+          La file avance d’un pas, puis s’arrête. Devant vous, un commis remplit un registre sans lever les yeux, et
+          chaque voyageur baisse la voix au moment de donner son nom. C’est bientôt votre tour, et l’un de
+          vous porte encore une cuirasse gravée aux initiales
+          d’un autre.
         </p>
-      </RuleBox>
+      </ALire>
 
-      <BookSection title="A Journey to a Great City">
-        <p>
-          They head for the nearest important city, because big places hide small people and because information pools
-          where power gathers. Choose the city that fits your tone. Wayrest if you want velvet politics, polished stone,
-          and secrets hidden in ink. Sentinel if you want sunlit walls, caravans, ports, and deals made in shade while
-          the street looks bright.
-          Either way, this is the party’s first test outside the wilderness: not whether they can survive, but whether
-          they can move through society without being pinned to the page.
-        </p>
-        <p>
-          They arrive with mismatched gear and the wrong kind of silence. A guard’s cuirass that doesn’t fit, a blade
-          with someone else’s initials scratched near the hilt, dust ground into their hair, eyes that keep checking
-          corners. Cities notice that kind of thing, not with alarm at first, but with attention. Attention is how
-          problems begin.
-          They come for two reasons that are hard to separate. Coin, because they can’t eat stories. And a contact,
-          because the sealed dossier (or <N slug="ammar-al-rihad">Ammar al-Rihad</N>’s name) is worthless unless someone in the city knows what
-          it means. The contact from Act I is a thread. The party needs to pull it without snapping it, because threads
-          in cities are often attached to knives.
-        </p>
-      </BookSection>
-
-      <RuleBox title="Campaign note (city in 10 minutes)">
-        <p>
-          If you want the city to feel immediately alive, show three things quickly: the market where they can sell
-          loot, the notice board where paper becomes a weapon, and one quiet sign of Thalmor presence that doesn’t
-          match the local culture.
-        </p>
-      </RuleBox>
-
-      <BookSection title="The City">
-        <p>
-          The gate district smells like sweat, damp wool, and bribes that pretend to be fees. The market smells like
-          spice, metal, and impatience, with merchants who can appraise a stolen sword the way a priest can appraise
-          guilt. Inns feel warm until you remember warmth attracts people who want something. Scholar streets feel
-          clean until you notice how many doors are locked from the inside. And everywhere there are eyes: guards,
-          beggars, scribes, children, fences, priests, and bored men who look too still for boredom.
-        </p>
-        <p>
-          In Wayrest, power is careful and elegant. The city has the posture of a court. Words matter. Names matter.
-          Records matter. In Sentinel, power is practical and immediate. The city has the posture of a port. Routes
-          matter. Coin matters. Who you know matters. Both cities are dangerous, but in different flavors. Wayrest
-          kills you politely. Sentinel kills you quickly and lets the sun dry the blood.
-        </p>
-      </BookSection>
-
-      <BookSection title="How to Run It">
-        <p>
-          Treat this scenario as investigation under pressure, not a sightseeing tour. The party should feel the city
-          as a living machine: a place that can hide them and also grind them down if they move wrong. Let
-          conversations have stakes. Let buying a room have consequences. Let selling loot create witnesses. Use skill
-          checks to shape outcomes, not to block progress. Success should buy safety, access, and time. Failure should
-          add heat, suspicion, and cost, but still move the story forward.
-        </p>
-        <p>
-          Most importantly, present the Thalmor as what they are: competent. They do not swagger. They do not start
-          street fights. They gather, pressure, and retrieve. Their violence is clean, and that is what makes it
-          frightening.
-        </p>
-      </BookSection>
-
-      <BookSection title="Play Sequence (Beats)">
-        <h3 className="text-xl font-bold mt-2">Beat 1: At the Gates</h3>
-        <p>
-          The first test is a pen and a bored face. A guard asks where they came from. A clerk asks for names,
-          destinations, and reasons that can be written down. The party has to choose a mask. Pilgrims. Caravan guards.
-          Mercenaries looking for work. Traders who lost their goods. The mask doesn’t need to be perfect. It needs to
-          be consistent.
-          If they argue among themselves here, the city remembers them. If they cooperate, the city shrugs and moves
-          on, which is its own kind of mercy.
-        </p>
-        <Quote>
-          <N slug="gate-clerk-oren-hale">Gate clerk Oren Hale</N> : “Name. Occupation. Purpose. If you hesitate, I assume you’re deciding
-          which lie costs less.”
-        </Quote>
-
-        <h3 className="text-xl font-bold mt-6">Beat 2: The Market and the Price of Coin</h3>
-        <p>
-          They need money and cover. The market offers both and threatens both. A fence will buy stolen gear without
-          questions. Someone like <N slug="fence-lysa-venn">Lysa Venn</N> will pay fast, but will remember faces and tell the right people if the right coin appears. A respectable trader
-          will pay less, ask more, and involve the party in paperwork that creates a trail. A healer will bandage them
-          for coin or for a story. Someone like <N slug="healer-maren-dusk">Healer Maren Dusk</N> will treat them and remember the details, and stories travel.
-        </p>
-        <p>
-          Give them a chance to stabilize: a few coins, a cheap room, food, and supplies. Then show the shadow of that
-          stabilization: someone watched the transaction. Someone noticed mismatched armor. Someone clocked that the
-          party is new, tired, and trying not to look hunted.
-        </p>
-        <RuleBox title="Campaign note (first Thalmor sign)">
-          <p>
-            This is a good moment to drop a subtle sign: a merchant mentioning “foreign inspectors” asking about Dwemer
-            scrap, a scribe like <N slug="scribe-pellan-wyr">Pellan Wyr</N> complaining that certain archives were “reserved,” or a scholar’s apprentice like{' '}
-            <N slug="apprentice-sera-linne">Sera Linne</N> looking shaken after a polite visit.
-          </p>
-        </RuleBox>
-
-        <h3 className="text-xl font-bold mt-6">Beat 3: The Contact Thread</h3>
-        <p>
-          The party follows <N slug="ammar-al-rihad">Ammar</N>’s name or the sealed dossier’s hint to the contact. Don’t make it a single
-          door. Make it a small chain of social steps so the city feels layered. A message left with a tavern runner. A
-          bookshop where the owner sells “rare texts” and rarer information, someone like <N slug="bookseller-nahla-bint-sahir">Nahla bint-Sahir</N>. A caravan factor who only speaks in back
-          rooms. A clerk who knows which files disappear and which people disappear.
-        </p>
-        <Quote>
-          <N slug="tavern-runner-pip">Pip</N> : “If you want a name to reach the right ear, you don’t shout it. You pay someone to walk it.”
-        </Quote>
-        <p>
-          When they finally reach the contact, the contact tests them. Not with violence, with calibration. Are these
-          people loud trouble, or the kind of trouble that survives?
-        </p>
-        <p>
-          Choose your contact based on the city:
-        </p>
-        <ul className="list-disc pl-6 space-y-2">
+      <BookSection title="Avant de jouer">
+        <ul>
           <li>
-            <strong>Wayrest: <N slug="archivist-celinne-fairmont">Archivist Celinne Fairmont</N></strong>
-            : velvet politics, ink, archives, and doors that lock from the inside.
+            <strong>La ville.</strong> Haltevoie ou Sentinelle, au choix des joueurs à la fin de l’acte I.
+            Lisez l’encadré qui correspond.
           </li>
           <li>
-            <strong>Sentinel: <N slug="factor-salim-jarin">Caravan Factor Salim Jarin</N></strong>
-            : ports, routes, back rooms, and names traded for coin.
+            <strong>Le nom du contact.</strong> <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj> l’a donné. S’il est mort
+            ou pris, il vient de <Pnj slug="srifa">S’rifa</Pnj> ou de <Pnj slug="riven-sloane">Riven Sloane</Pnj>, qui
+            ont reconnu le cachet : trois plumes autour d’un œil. La taille d’os d’Ammar donne +2 au premier
+            test de Discours face au contact.
+          </li>
+          <li>
+            <strong>Le dossier.</strong> Trois feuillets : (a) des achats de pièces dwemers pour un chantier sur la côte
+            d’Alinor, (b) la localisation d’une ruine, l’Airain creux, (c) un ordre signé de l’archimage Vaelion Sul. Si
+            les PJ l’ont perdu, il leur reste le (b), volé par S’rifa.
           </li>
         </ul>
-        <Quote>
-          “You don’t come to me because you’re brave. You come to me because you’re out of options. That makes you
-          useful, if you can keep your mouth shut.”
-          <br />
-          <strong>the contact</strong>
-        </Quote>
+      </BookSection>
 
-        <h3 className="text-xl font-bold mt-6">Beat 4: The Conspiracy in Plain Sight</h3>
+      <RuleBox title="La jauge d’Attention" label="Règle">
         <p>
-          Once the contact opens the right angle, the party begins to see the pattern. Thalmor agents in a city where
-          they should not be comfortable. Not marching, not announcing themselves, but occupying key points: archives,
-          scholars, translators, Dwemer traders, anyone whose mind can be squeezed for information.
+          Elle part de 0, ou de 1 si un éclaireur a rapporté le signalement des PJ au scénario 3. Ajoutez 1
+          s’ils entrent en ville avec de l’équipement de la Légion visible. En ville, tout test raté
+          l’augmente de 1, prix compris. Elle continue au scénario suivant.
         </p>
-        <p>
-          In Wayrest, this looks like sealed letters, polite pressure, restricted collections, scholars who cancel
-          meetings and don’t explain why. In Sentinel, it looks like agents near the docks, asking about shipments,
-          buying routes, watching local experts in Dwemer ruins, offering coin for “harmless curiosities” and then
-          coming back when refused.
-        </p>
-        <p>
-          The party should feel the shift from rumor to mechanism. The fortress raid was one move. This is the rest of
-          the hand.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 5: The Secret Meeting</h3>
-        <p>
-          The contact gives them a location, or the party stumbles into it by following the wrong person and being
-          clever enough to survive it. A rented room above an inn. A back chamber in a scholar’s house. A counting-house
-          office that should hold ledgers and instead holds whispers.
-        </p>
-        <p>
-          This is where the party spies. They are not strong enough to kick down the door and live, and the Thalmor
-          doesn’t leave obvious evidence where obvious people can find it. This scene should feel like holding your
-          breath in a room full of knives.
-        </p>
-        <p>
-          Give them a way in that feels like a choice, not a trick: a stairwell that creaks unless someone pads it with
-          cloth; a servant corridor that smells of soap and old ash; a balcony across the street where you can see
-          silhouettes through thin curtains; a vent that carries voices like smoke. They don’t need to hear everything.
-          They need to hear enough.
-        </p>
-        <p>
-          The party’s goal is simple: steal fragments. A phrase. A name. A direction. A confirmation that the fortress
-          raid wasn’t an accident. It was a move in a larger hand.
-        </p>
-        <RuleBox title="Optional overheard lines">
-          <p>“The site is ready. Keep the locals quiet.”</p>
-          <p>“The artifacts are moving. The schedule is tight.”</p>
-          <p>“Alinor wants this finished before anyone notices what they’re seeing.”</p>
-          <p>“We need scholars, not soldiers. Scholars can be bought.”</p>
-          <p>
-            “Let <N slug="inquisitor-syllandil">Inquisitor Syllandil</N> handle the archives. He’s… persuasive.”
-          </p>
-        </RuleBox>
-        <p>
-          Make the risk tangible. A floorboard sighs. A candle goes out at the wrong time. A door latch clicks. A pause
-          in conversation that lasts half a heartbeat too long. The Thalmor does not need to shout to make a room feel
-          smaller.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 6: Heat</h3>
-        <p>
-          Eavesdropping has a price. At some point, something shifts. A pause in conversation. A chair scraping. A door
-          opening somewhere that should not open. The party may escape cleanly and only realize later they were
-          followed for three streets. Or they may be spotted and forced into a short flight through crowds and alleys,
-          burning stamina and spending coin.
-        </p>
-        <p>
-          Don’t treat “getting spotted” as failure. Treat it as escalation. The PCs can still leave with the fragment
-          they came for. Now it just comes with consequences.
-        </p>
-        <p>
-          Failure here should not end the scenario. It should tighten it. A description passed to guards. A room no
-          longer safe. A local informant suddenly interested in them. The party still gets the information, but now
-          they also get a clock ticking.
-        </p>
-        <Quote>
-          <N slug="agent-vaelor">Agent Vaelor</N> : “If they have it, they can be traced. If they can be traced, they can be retrieved.”
-        </Quote>
-        <p>
-          Use one of the following outcomes depending on how hard you want the city to bite:
-        </p>
-        <h3 className="text-xl font-bold mt-4">Outcome A: They slip away (clean)</h3>
-        <p>
-          They get out unnoticed. Later, they realize the city still reacted: the contact changes meeting places, a room
-          is suddenly “unavailable,” and <N slug="tavern-runner-pip">Pip</N> stops smiling when the PCs say their names. The prize here is
-          time, and time can still be spent badly.
-        </p>
-        <h3 className="text-xl font-bold mt-4">Outcome B: They are made (seen), but not caught</h3>
-        <p>
-          A glimpse. A shadow that doesn’t belong. A voice that says, politely, “There.” The PCs run. The city becomes a
-          maze of witnesses: a vendor who saw their faces, a guard who saw their boots, a child who repeats the shape of
-          them without understanding. When they reach safety, the safety is thinner. The contact warns them: the next
-          room they rent will be watched, not because the city hates them, but because the city loves coin.
-        </p>
-        <h3 className="text-xl font-bold mt-4">Outcome C: They are caught (captured)</h3>
-        <p>
-          This should be fast, controlled, and terrifyingly polite. Not a street brawl. Hands on wrists. A door closed.
-          A quiet room. If the Thalmor is involved, the face is <N slug="inquisitor-syllandil">Inquisitor Syllandil</N> or <N slug="agent-vaelor">Agent Vaelor</N>. If locals are
-          involved, it’s a watchman and a clerk and a ledger, and the Thalmor arrives after.
-        </p>
-        <Quote>
-          <N slug="inquisitor-syllandil">Inquisitor Syllandil</N> : “You misunderstand. This isn’t an accusation. It’s a correction.”
-        </Quote>
-        <p>
-          Let the PCs keep agency by choosing what they pay: coin, pride, lies, or something physical. Options that keep
-          the story moving:
-        </p>
-        <ul className="list-disc pl-6 space-y-2">
+        <ul>
           <li>
-            <strong>Bribed release</strong>: <N slug="gate-clerk-oren-hale">Oren Hale</N> “fixes” a record for a fee; the PCs leave with a trail they didn’t
-            have before.
+            <strong>À 3 :</strong> le Thalmor possède une description. Le contact change de lieu de rendez-vous et une
+            chambre promise « n’est plus libre ».
           </li>
           <li>
-            <strong>Interrogation &amp; warning</strong>: the Thalmor lets them go to follow them. A moving target leads to a nest.
+            <strong>À 6 :</strong> il passe à l’action. Jouez « La correction », plus bas, puis redescendez à 3.
           </li>
           <li>
-            <strong>Trade</strong>: they surrender a piece of evidence (a signet, a copied note, a name) to keep the dossier hidden.
+            <strong>Pour la baisser de 1 :</strong> changer de tenue et d’auberge, faire « corriger » un
+            registre, ou rester caché une journée. Chaque moyen sert une fois.
+          </li>
+        </ul>
+      </RuleBox>
+
+      <RuleBox title="Haltevoie : le Thalmor a des papiers en règle" label="Au choix">
+        <p>
+          Hauteroche appartient à l’Empire, et le Traité de l’Or Blanc y donne aux justiciers le droit d’enquêter sur le
+          culte de Talos. La garde les aide en serrant les dents.
+        </p>
+        <ul>
+          <li>
+            <strong>Contact :</strong> <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>, archiviste. Elle
+            compare le feuillet (a) à ses registres : toutes les ventes ont été annulées le même jour, de la même main.
           </li>
           <li>
-            <strong>Rescue</strong>: the contact pulls a string (a door opens, a guard looks away), but the contact’s price increases and trust
-            decreases.
+            <strong>Signe discret :</strong> le scribe <Pnj slug="scribe-pellan-wyr">Pellan Wyr</Pnj> peste contre neuf
+            rayons « réservés » en une nuit.
+          </li>
+          <li>
+            <strong>Ce qui marche :</strong> un titre, un tampon, une lettre. Un faux papier crédible donne +2 en
+            Discours. Un faux papier découvert coûte 2 d’Attention au lieu de 1.
+          </li>
+          <li>
+            <strong>Danger :</strong> tout laisse une trace. Crier au Thalmor en pleine rue fait arrêter celui qui crie.
+          </li>
+        </ul>
+      </RuleBox>
+
+      <RuleBox title="Sentinelle : le Thalmor se cache" label="Au choix">
+        <p>
+          Lenclume a chassé le Domaine par les armes après la Grande Guerre, sans l’aide de l’Empire. Aucun justicier n’a
+          le droit d’être ici. Les agents se font passer pour des savants et des acheteurs d’antiquités, et ils paient
+          bien.
+        </p>
+        <ul>
+          <li>
+            <strong>Contact :</strong> <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>, courtier en caravanes. Il
+            reconnaît sur le feuillet (a) des numéros de caisses : elles sont passées par son quai, déclarées comme
+            chaudrons.
+          </li>
+          <li>
+            <strong>Signe discret :</strong> des « inspecteurs étrangers » paient la ferraille dwemer au poids de
+            l’argent, puis reviennent voir ceux qui ont refusé.
+          </li>
+          <li>
+            <strong>Ce qui marche :</strong> l’argent et les services rendus. Un pot-de-vin donne +2 en Discours, mais à
+            chaque seuil d’Attention, la personne payée revend l’information.
+          </li>
+          <li>
+            <strong>Danger :</strong> dénoncer un agent en public rassemble une foule en colère. Il doit fuir, et les
+            siens passent aux couteaux la nuit suivante. Attention +2.
+          </li>
+        </ul>
+      </RuleBox>
+
+      <BookSection title="Lieux">
+        <ul>
+          <li>
+            <strong>La porte.</strong> Le registre du commis reste ouvert sur la page des entrées de la veille.
+          </li>
+          <li>
+            <strong>Le marché.</strong> Chez Lysa Venn, un rideau cache une seconde sortie, payante.
+          </li>
+          <li>
+            <strong>Le dispensaire de Mara.</strong> On y dort sans donner de nom, à condition de porter des seaux.
+          </li>
+          <li>
+            <strong>La librairie de Nahla.</strong> Du feutre étouffe la clochette : on n’entend pas entrer les clients.
+          </li>
+          <li>
+            <strong>La Lanterne sourde.</strong> L’auberge de Bren Kastor. Sa porte de derrière est
+            verrouillée la nuit, et des pas mouillés en partent au matin.
+          </li>
+        </ul>
+      </BookSection>
+
+      <BookSection title="Scènes">
+        <BookHeading>1. Un nom pour le registre</BookHeading>
+        <p>
+          Le commis <Pnj slug="gate-clerk-oren-hale">Oren Hale</Pnj> veut une ligne propre : un nom, un métier, une
+          raison. Tout convient si chacun raconte la même chose. Les PJ peuvent mentir avec soin, ou payer
+          Oren pour qu’il écrive ce qu’ils dictent. S’ils paient, il garde une
+          copie de la vraie page. Elle est à vendre, y compris aux PJ.
+        </p>
+        <Replique de="Oren Hale">
+          « Nom. Métier. Motif. Si vous hésitez, j’en déduis que vous cherchez le mensonge le moins cher. »
+        </Replique>
+
+        <BookHeading>2. Le marché et le prix de l’argent</BookHeading>
+        <p>
+          <Pnj slug="fence-lysa-venn">Lysa Venn</Pnj> rachète tout à moitié prix, tout de
+          suite, et retient les visages : à 3 d’Attention, c’est elle qui a vendu la description. Un marchand honnête
+          paie le juste prix contre un reçu signé, donc une trace (Attention +1).{' '}
+          <Pnj slug="healer-maren-dusk">Maren Dusk</Pnj> soigne les Blessures sans test, une par nuit. Elle
+          prévient les PJ qu’un visiteur courtois l’interroge sur ses patients.
+        </p>
+
+        <BookHeading>3. Un message qui marche</BookHeading>
+        <p>
+          On ne frappe pas chez le contact. <Pnj slug="tavern-runner-pip">Pip</Pnj>, coursier de l’auberge, porte les
+          messages jusqu’à <Pnj slug="bookseller-nahla-bint-sahir">Nahla bint-Sahir</Pnj>, qui décide qui passe. Elle
+          demande un service : récupérer un relevé de mines emprunté par{' '}
+          <Pnj slug="apprentice-sera-linne">Sera Linne</Pnj>, l’apprentie du traducteur Théodric Marelle.
+        </p>
+        <Replique de="Pip">
+          « Un nom, ça se crie pas. Vous payez quelqu’un pour le porter. Moi, par exemple. »
+        </Replique>
+        <p>
+          Les PJ trouvent Sera au coin de sa rue, le relevé serré contre elle. Un homme aux gants propres la
+          suit depuis ce matin.
+        </p>
+        <ul>
+          <li>
+            <strong>L’escorter jusqu’au dispensaire</strong> (test de groupe, Furtivité DD 12). Elle rend le relevé et
+            montre l’endroit où son maître doit se rendre demain soir : +2 au premier test de la scène 5.
+          </li>
+          <li>
+            <strong>Prendre le relevé et partir.</strong> Aucun risque. Le lendemain, Sera a
+            disparu et Marelle fera tout ce qu’on lui demande.
+          </li>
+        </ul>
+
+        <BookHeading>4. Le contact</BookHeading>
+        <p>
+          Il reçoit les PJ debout et regarde le cachet avant leurs visages. Il l’a déjà vu, sur l’ordre de réserver les
+          rayons (Haltevoie) ou sur le bail d’un entrepôt (Sentinelle).
+        </p>
+        <Replique de="Celinne ou Salim">
+          « Les gens courageux vont ailleurs. Vous, vous n’avez plus le choix, et ça peut me servir. Si vous savez vous
+          taire. »
+        </Replique>
+        <p>
+          Il explique ce qu’il a sous les yeux. Le feuillet (a) énumère des rotules, des conduits et des joints larges
+          comme des roues de chariot : avec ça, quelqu’un construit une machine énorme. Le (b) place l’Airain creux en
+          montagne, à trois jours de marche, d’après une borne dont il ne donne que le numéro, sept. Personne en ville
+          ne sait où elle se dresse. Le (c) porte la signature d’un archimage que même le Thalmor évite de
+          nommer. Si un feuillet manque, le contact comble le trou après la réunion.
+        </p>
+        <p>
+          Puis il pose sa condition. Celinne veut recopier le dossier : il survivra à un vol, au risque qu’on
+          trouve la copie. Salim propose de le cacher dans un chargement de sel : une fouille des PJ ne
+          donnera rien, et Salim tient un gage. S’ils refusent, le contact n’enverra personne à leur secours.
+        </p>
+
+        <BookHeading>5. La réunion</BookHeading>
+        <p>
+          Elle a lieu le lendemain, une heure après le coucher du soleil. Quatre personnes :{' '}
+          <Pnj slug="inquisitor-syllandil">Syllandil</Pnj>, qui dirige ; <Pnj slug="agent-vaelor">Vaelor</Pnj>, qui se
+          tient près de la porte ; le traducteur Marelle, en sueur ; et un capitaine mercenaire impérial, foulard au cou,
+          chevalière au doigt. Les PJ le reverront : c’est{' '}
+          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>. Deux soldats en manteau civil gardent la rue.
+        </p>
+        <ul>
+          <li>
+            <strong>À Haltevoie :</strong> chez Marelle, au troisième étage, rue des Relieurs. On approche par
+            l’escalier de service, dont la sixième marche craque, par le balcon d’en face, ou par le conduit de cheminée
+            du grenier.
+          </li>
+          <li>
+            <strong>À Sentinelle :</strong> au bureau du quai, dans l’entrepôt des Trois Jarres. On approche parmi les
+            porteurs de nuit, par la trappe du monte-charge, ou par la tour à vent du toit, qui descend l’air et les
+            voix.
           </li>
         </ul>
         <p>
-          No matter which option you choose, make sure the PCs still leave with at least one useful fragment (the words
-          “construction site” and “expedition,” a name like <N slug="inquisitor-syllandil">Syllandil</N>, or a route tied to Alinor). They don’t
-          get punished with silence. They get punished with attention.
+          <strong>Ce que les PJ entendent quoi qu’il arrive :</strong> « Le chantier d’Alinor attend ses pièces.
+          L’expédition les trouvera. » Trois tests, décrits dans « En jeu », donnent chacun une information de
+          plus. Chaque PJ n’en tente qu’un, et le groupe peut s’arrêter après chaque essai.
         </p>
+        <ol>
+          <li>
+            <strong>L’échéance.</strong> Syllandil envoie l’expédition vers l’Airain creux dans huit jours.
+          </li>
+          <li>
+            <strong>L’entrée.</strong> Marelle traduit : la grande porte de la ruine est condamnée, il faut passer par le
+            « puits d’admission ».
+          </li>
+          <li>
+            <strong>L’oreille.</strong> Une liste de paiements est posée sur la table. Quelqu’un, à la Lanterne sourde,
+            vend la description des voyageurs.
+          </li>
+        </ol>
+        <Replique de="Syllandil, à Marelle">
+          « Prenez votre temps, maître. L’archimage n’est pressé que de réussir. »
+        </Replique>
 
-        <h3 className="text-xl font-bold mt-6">Beat 7: Transition to Side Quests</h3>
+        <BookHeading>6. La sortie</BookHeading>
+        <p>Regardez la jauge à la fin de la réunion.</p>
+        <ul>
+          <li>
+            <strong>De 0 à 2 :</strong> personne n’a rien vu. Les PJ peuvent suivre un participant. Marelle,
+            seul sur le chemin du retour, les supplie de mettre Sera à l’abri et promet une traduction en
+            échange.
+          </li>
+          <li>
+            <strong>De 3 à 5 :</strong> une chaise racle le plancher, puis la voix de Vaelor : « Là. » Fuite courte, test
+            de groupe en Athlétisme ou Furtivité DD 12. En cas d’échec, choisissez avec les joueurs ce qu’ils laissent
+            derrière eux : un sac, ou un visage bien vu (Attention +1).
+          </li>
+          <li>
+            <strong>À 6 :</strong> passez à la scène suivante.
+          </li>
+        </ul>
+        <Replique de="Vaelor">
+          « S’ils l’ont, on peut les suivre. Si on peut les suivre, on peut le reprendre. »
+        </Replique>
+
+        <BookHeading>7. La correction (si les PJ sont pris)</BookHeading>
         <p>
-          The contact meets them again, or sends word. The tone changes. The party is not just asking questions now.
-          They are a problem. But problems can be useful.
+          On leur prend les poignets, on referme la porte derrière eux, et personne n’a haussé le ton. À
+          Haltevoie, une salle d’audience, avec greffier et convocation tamponnée. À Sentinelle, la cale d’un
+          bateau qui part à la marée.
         </p>
-        <p>
-          The contact makes it clear: if the party wants deeper access to scholars, routes, and real information, they
-          need coin and cover, fast. They need to become the kind of people the city trusts with unofficial work. That
-          is how they earn introductions and reduce the heat. That is also how the Elder Scrolls world breathes: you
-          solve local problems and the larger story opens because the world decides you are worth telling secrets to.
-        </p>
+        <Replique de="Syllandil">
+          « Vous vous méprenez, je n’accuse personne. Il y a une erreur dans nos comptes, et vous allez m’aider à la
+          corriger. »
+        </Replique>
+        <p>Il pose une seule question : qui d’autre a lu ? Chaque réponse permet de sortir.</p>
+        <ul>
+          <li>
+            <strong>Mentir</strong> (Discours DD 15). Réussite : il les relâche et suit une fausse piste. Échec : il les
+            relâche aussi, avec Vaelor derrière eux.
+          </li>
+          <li>
+            <strong>Céder un feuillet.</strong> Il tient parole. Il sait désormais ce que contenaient les deux autres.
+          </li>
+          <li>
+            <strong>Donner un nom.</strong> La personne nommée est « visitée » dans la nuit. Si c’est le contact, il ne
+            s’en sort que si les PJ le préviennent à temps.
+          </li>
+          <li>
+            <strong>Se taire.</strong> Si le contact leur fait confiance, un garde achète un verre et une porte reste
+            ouverte. Sinon, il faut forcer le passage : deux soldats dans le couloir.
+          </li>
+        </ul>
       </BookSection>
 
-      <BookSection title="First Side Quests (hooks, ready to plug in)">
-        <p>You only need one or two. Pick what suits your group and your pacing.</p>
+      <EnJeu
+        tests={[
+          {
+            situation: 'Passer la porte sans marquer Oren',
+            competence: 'Discours',
+            dd: 11,
+            reussite: 'Il note le mensonge tel quel et appelle le suivant.',
+            echec: 'Il les laisse entrer et inscrit « à revoir » en marge.'
+          },
+          {
+            situation: 'Gagner la confiance du contact',
+            competence: 'Discours ou Savoir (politique, commerce)',
+            dd: 13,
+            reussite: 'Il explique tout et donne l’heure de la réunion.',
+            echec: 'Il donne l’heure, mais demande un gage : une arme de valeur ou un feuillet.'
+          },
+          {
+            situation: 'Approcher la réunion (l’échéance)',
+            competence: 'Furtivité',
+            dd: 12,
+            reussite: 'Assez près pour entendre Syllandil fixer la date.',
+            echec: 'De 1 à 4 points, on entend la date et Vaelor tourne la tête. Au-delà, il faut reculer.'
+          },
+          {
+            situation: 'Suivre la voix du traducteur (l’entrée)',
+            competence: 'Perception',
+            dd: 12,
+            reussite: 'Les mots « puits d’admission » sont nets.',
+            echec: 'De 1 à 4 points, on les entend, mais il a fallu se découvrir. Au-delà, il ne reste que « puits ».'
+          },
+          {
+            situation: 'Lire la liste sur la table (l’oreille)',
+            competence: 'Illusion DD 15, ou Crochetage par la pièce voisine',
+            dd: 13,
+            reussite: 'Un nom d’auberge, une somme, trois dates.',
+            echec: 'De 1 à 4 points, on lit la ligne et une bougie s’éteint. Au-delà, le loquet claque.'
+          }
+        ]}
+      />
 
-        <h3 className="text-xl font-bold mt-4">Hook 1: The Night Harvest</h3>
+      <Adversaires
+        liste={[
+          {
+            nom: 'Garde de la ville',
+            nombre: '2 à 4',
+            sante: 8,
+            garde: 11,
+            attaque: 11,
+            degats: '1d6',
+            note: 'Fuit à la moitié de sa Santé. À Haltevoie, en blesser un vaut 2 d’Attention.'
+          },
+          {
+            nom: 'Soldat du Thalmor en civil',
+            nombre: '2',
+            sante: 12,
+            garde: 12,
+            attaque: 13,
+            degats: '1d8',
+            note: 'Vise celui qui porte le dossier.'
+          },
+          {
+            nom: 'Agent Vaelor',
+            sante: 22,
+            garde: 14,
+            attaque: 14,
+            degats: '1d8',
+            note: '2 attaques. Se retire dès qu’il est touché : il préfère revenir avec un avantage.'
+          }
+        ]}
+      />
+
+      <BookSection title="Fin et suites">
         <p>
-          A small hamlet outside the city is being hit at night. Crops trampled, tools stolen, a family found dead in
-          their beds with bruises that don’t make sense. The locals whisper draugr. The city calls it bandits and
-          refuses to waste soldiers. The pay is small, but the gratitude is real, and so is the chance to earn a local
-          ally.
+          Le contact fait le point. Le Thalmor cherche dans une ruine de quoi finir un chantier, et l’expédition part
+          dans huit jours, date qu’il finit par obtenir si les PJ l’ont manquée. Il leur faut l’emplacement de
+          la borne sept. Le contact connaît des gens qui savent, et il a trois travaux à proposer.
         </p>
-
-        <h3 className="text-xl font-bold mt-4">Hook 2: The Tavern That Won’t Forget</h3>
+        <Replique de="Celinne ou Salim">
+          « Vous voulez des réponses, très bien. Elles ne vous nourriront pas, et elles ne vous cacheront pas non plus.
+          Rendez service à cette ville, et je vous dirai chez qui frapper. »
+        </Replique>
         <p>
-          The innkeeper has a quiet problem. Coin pouches vanish without belts loosening. A regular swears he saw a man
-          who wasn’t in the room. A locked back door opens itself once each night and is always found shut at dawn. The
-          city guard will turn it into arrests. The innkeeper wants it solved quietly, and quiet work pays in silence
-          as much as coin.
+          <strong>À reporter sur votre feuille :</strong> la valeur de l’Attention, les feuillets que les PJ possèdent
+          encore, qui garde une copie ou un gage, et le sort de Sera. Chaque PJ gagne +1 dans une compétence
+          utilisée avec enjeu.
         </p>
-
-        <h3 className="text-xl font-bold mt-4">Hook 3: The Caravan Through the Pass</h3>
-        <p>
-          A Khajiit caravan needs guards through a dangerous pass. The pay is decent, and the caravan master offers
-          more than coin: routes, discretion, and the kind of information that only people on roads and docks ever
-          really have. If you want the world to feel lived-in, this is where familiar trader rhythms and road politics
-          show up without turning into a lore lecture.
-        </p>
-        <Quote>
-          <N slug="caravan-master-razzir">Ra’zzir</N> : “Coin is coin. But discretion? Discretion is what keeps a caravan breathing.”
-        </Quote>
-
-        <RuleBox title="Campaign note (tie one detail back)">
-          <p>
-            Tie at least one small detail back to the conspiracy: a bandit with a hidden Thalmor signet, a stolen
-            letter mentioning “the site,” a Dwemer component wrapped like contraband, a scholar’s name spoken with fear,
-            or a phrase the party overheard echoed somewhere it should not be.
-          </p>
-        </RuleBox>
       </BookSection>
-
-      <BookSection title="Ending">
-        <p>
-          End the scenario when the party accepts one of the side paths. Not because the main plot pauses, but because
-          the world demands payment before it offers deeper truth. They have learned enough to know there is a
-          conspiracy: Thalmor agents are searching archives and watching scholars, chasing something tied to a
-          construction site or expedition on the Alinor side, involving Dwemer artifacts and unknown magical powers.
-          Now they need resources, allies, and cover to keep pulling the thread without being cut.
-        </p>
-        <Quote>
-          “You want answers. Fine. But answers don’t feed you, and they don’t hide you. Earn your footing in this city,
-          and I’ll put you in the room where the real names get spoken.”
-          <br />
-          <strong>the contact</strong>
-        </Quote>
-      </BookSection>
-
-      <ScenarioPager currentHref="/campagne/scenarios/act-ii/city-of-paper-and-quiet-knives" />
-    </BookPage>
+    </ScenarioPage>
   )
 }
-

@@ -1,27 +1,79 @@
 {
   "slug": "mara-lys",
   "name": "Mara-Lys",
-  "race": "Breton",
-  "faction": "Local",
-  "roles": ["Innkeeper", "Rumor source"],
-  "firstAppearance": { "act": "I", "location": "Border stop (refuge)" },
-  "summary": "Innkeeper at the border stop where the PCs stagger in at dawn. She has heard too many stories to trust strangers, but she knows what desperation looks like—and what it costs to turn it away.",
-  "appearance": "Apron stained with wine and ash; a steady stare; hands that never stop working.",
-  "personality": ["Practical", "Suspicious of trouble", "Capable of kindness on her terms"],
-  "goals": ["Keep her place open", "Avoid attracting soldiers or Justiciars", "Protect locals from fallout"],
-  "secrets": ["She has seen Dominion 'travelers' ask questions in the past.", "She knows which patrols can be bribed and which cannot."],
+  "race": "Bretonne",
+  "faction": "Habitants de Puits-Maigre",
+  "roles": [
+    "Aubergiste",
+    "Source de rumeurs"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Puits-Maigre, l’auberge du Seau percé"
+  },
+  "summary": "Elle tient la seule auberge de la halte. Elle nourrit tous ceux qui tombent de fatigue, puis décide si elle les cache ou si elle prévient le guetteur.",
+  "appearance": "Tablier taché de vin et de cendre, regard direct, un gobelet toujours en main.",
+  "voix": "Elle pose des questions qui sonnent comme des constats. Elle ne sourit pas aux inconnus.",
+  "personality": [
+    "Pratique",
+    "Méfiante",
+    "Bonne, à ses conditions"
+  ],
+  "goals": [
+    "Garder son auberge ouverte",
+    "Ne pas attirer de soldats",
+    "Protéger son fils et ses voisins"
+  ],
+  "secrets": [
+    "Sa cave débouche derrière le corral. Peu de gens le savent.",
+    "Des « voyageurs » du Thalmor ont déjà dormi chez elle, et elle a gardé leur argent."
+  ],
   "useInPlay": [
-    "A social gate: shelter, food, rumors, and consequences.",
-    "A moral mirror: how the PCs treat her determines how the world treats them."
+    "Convaincue, elle donne la salle du fond et la trappe de la cave, bien utile quand les éclaireurs arrivent.",
+    "Sinon, elle aide quand même, mais Keld Orrin surveille les PJ."
   ],
   "hooks": [
-    "She can direct the party to a safer road or a discreet contact.",
-    "A 'polite stranger' asking questions in her common room can trigger tension."
+    "Un client trop poli pose des questions dans sa salle : elle demande aux PJ de l’éloigner.",
+    "Si le village a payé pour eux, elle leur écrira ce qui s’est passé."
   ],
   "connections": [
-    { "slug": "sister-anara", "relation": "ally", "note": "Calls her when someone bleeds on the floor." },
-    { "slug": "hadring", "relation": "neighbor", "note": "Trades favors and warnings." }
+    {
+      "slug": "sister-anara",
+      "relation": "amie",
+      "note": "Elle l’appelle dès que quelqu’un saigne sur son plancher."
+    },
+    {
+      "slug": "hadring",
+      "relation": "voisin",
+      "note": "Ils s’échangent des services et des mises en garde."
+    },
+    {
+      "slug": "watchman-keld-orrin",
+      "relation": "complice",
+      "note": "Son fils lui sert de messager."
+    },
+    {
+      "slug": "caravan-master-razzir",
+      "relation": "cliente et logeuse",
+      "note": "Elle lui garde la chambre du fond, il lui rapporte les nouvelles."
+    },
+    {
+      "slug": "srifa",
+      "relation": "connaissance",
+      "note": "Elle compte les cuillères après chaque visite."
+    },
+    {
+      "slug": "riven-sloane",
+      "relation": "arrangement",
+      "note": "Il paie d’avance. Elle ne demande pas pourquoi."
+    }
   ],
-  "tags": ["Act I", "Refuge", "Social"]
+  "tags": [
+    "Acte I",
+    "Puits-Maigre",
+    "Social"
+  ],
+  "scenarios": [
+    "act-i/the-refuge"
+  ]
 }
-

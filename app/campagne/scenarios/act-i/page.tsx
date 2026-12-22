@@ -1,85 +1,106 @@
+import type { Metadata } from 'next'
+import Link from 'next/link'
 import { BookPage } from '@/components/BookPage'
 import { BookSection } from '@/components/BookSection'
+import { Hero } from '@/components/Hero'
+import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
-import Link from 'next/link'
+
+export const metadata: Metadata = { title: "Acte I : L'Évasion du crépuscule" }
 
 export default function Page() {
   return (
     <BookPage>
-      <h1 className="page-title-xl">Act I – The Twilight Escape</h1>
+      <Hero
+        art="act-i"
+        eyebrow="Acte I"
+        title="L'Évasion du crépuscule"
+        subtitle="Des prisonniers que personne ne devait revoir vivants."
+      />
 
-      <BookSection title="Synopsis">
+      <BookSection title="L’acte en bref">
         <p>
-          Player characters begin in captivity, in the traditional Elder Scrolls manner. They are prisoners
-          in a dilapidated Imperial fortress on the borders of Cyrodiil and Hammerfell. The introduction can
-          even begin <em>in media res</em> with a classic scene: the PCs chained in a prisoner cart or in a
-          cell, not yet knowing each other, about to be transferred or executed for various reasons (each
-          player determines why their character was captured – actual crime or judicial error).
+          Comme souvent dans les Elder Scrolls, tout commence en prison. Les PJ croupissent à Fort Brisegrès, entre
+          Cyrodiil et Lenclume, chacun pour une raison que son joueur invente. Une nuit d’orage, le Thalmor attaque pour
+          reprendre un dossier volé et l’homme qui l’a volé, <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>. Les PJ
+          s’évadent dans le désordre, passent la frontière à pied et atteignent un village où leur signalement est déjà
+          affiché.
+        </p>
+        <p>
+          L’acte se joue en trois séances d’environ trois heures. Il transforme des inconnus en groupe et leur donne un
+          ennemi, la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>. Il se termine sur un choix de route, vers
+          Haltevoie ou vers Sentinelle.
         </p>
       </BookSection>
 
-      <BookSection title="The Escape Opportunity">
+      <BookSection title="Les trois scénarios">
         <p>
-          Suddenly, the opportunity to escape presents itself spectacularly: the fortress is attacked in
-          the middle of the night. A Thalmor strike team launches a lightning raid to seize an off-the-books
-          political detainee and recover a sealed dossier. In the confusion, the PCs manage to free themselves
-          (by luck, opportunism, or help) and must arm themselves in haste while the garrison collapses around
-          them. This opening immediately establishes the Thalmor as a competent, terrifying antagonist, and
-          gives the party a shared origin: survival through a night that was never meant to leave witnesses.
+          <strong>
+            1. <Link href="/campagne/scenarios/act-i/prison-escape">La Nuit sans témoins</Link>.
+          </strong>{' '}
+          S’évader avant que le fort s’écroule. Une horloge de six crans oblige à choisir : récupérer son équipement,
+          prendre le dossier, sauver Ammar, dégager un blessé. On ne peut pas tout faire.
         </p>
-        <div className="mt-4">
-          <Link href="/campagne/scenarios/act-i/prison-escape" className="text-amber-700 font-bold hover:underline">
-            → Scenario 1 (detailed): The Night With No Witnesses
-          </Link>
-        </div>
+        <p>
+          <strong>
+            2. <Link href="/campagne/scenarios/act-i/the-pursuit">Les Collines qui chassent</Link>.
+          </strong>{' '}
+          Semer les poursuivants avant l’aube. Trois routes, trois risques, et un compteur de Distance. Ceux que les PJ
+          ont aidés ou humiliés au fort décident de qui leur court après.
+        </p>
+        <p>
+          <strong>
+            3. <Link href="/campagne/scenarios/act-i/the-refuge">Le Maigre Refuge</Link>.
+          </strong>{' '}
+          Tenir trois heures dans un village méfiant. Il faut s’y soigner, s’occuper d’un avis de recherche et obtenir le
+          nom d’un contact, avant l’arrivée de trois voyageurs trop polis.
+        </p>
       </BookSection>
 
-      <BookSection title="The Pursuit">
-        <p>
-          In any case, the PCs finally escape from the prison during the first scenario, probably by
-          recovering some basic equipment on site (improvised weapons, guard armor, etc.). They emerge into
-          the wild, free but pursued (either by the remnants of the Imperial garrison, or by the Thalmor
-          attackers if they notice fugitives). A first pursuit can then begin in the border hills of
-          Hammerfell: ideal terrain to practice Athletics (chase on foot or horseback), Survival (hiding,
-          finding shelter), Stealth (escaping patrols), or even Magic (an Illusion spell to create a
-          diversion, etc.).
-        </p>
-        <div className="mt-4">
-          <Link href="/campagne/scenarios/act-i/the-pursuit" className="text-amber-700 font-bold hover:underline">
-            → Scenario 2 (detailed): The Hills That Hunt
-          </Link>
-        </div>
+      <BookSection title="Ce qu’il faut suivre">
+        <p>Quatre réponses, à noter au fil des séances, changent la suite de la campagne :</p>
+        <ul>
+          <li>
+            <strong>Qui a le dossier ?</strong> Il contient trois feuillets : des achats de pièces dwemers, la position
+            d’une ruine appelée l’Airain creux, et un ordre signé de l’archimage Vaelion Sul. Si les PJ le perdent,{' '}
+            <Pnj slug="srifa">S’rifa</Pnj> a sauvé celui de la ruine.
+          </li>
+          <li>
+            <strong>Où est Ammar ?</strong> Avec les PJ, prisonnier de Larethil ou mort. Dans tous les cas, quelqu’un
+            peut leur donner le contact de l’acte II.
+          </li>
+          <li>
+            <strong>Qui peut les décrire ?</strong> <Pnj slug="warden-brolin">Brolin</Pnj>,{' '}
+            <Pnj slug="operative-elyndor">Elyndor</Pnj> ou le jeune déserteur Fenn. Moins ils parlent, plus les PJ
+            entrent en ville tranquilles.
+          </li>
+          <li>
+            <strong>À qui doivent-ils une faveur ?</strong> S’rifa et <Pnj slug="riven-sloane">Riven Sloane</Pnj>{' '}
+            tiennent leurs comptes.
+          </li>
+        </ul>
       </BookSection>
 
-      <BookSection title="The Refuge">
+      <RuleBox title="Mener l’acte I" label="Conseil">
         <p>
-          The characters finally shake off their pursuers and find refuge at dawn in a small border village
-          or caravan stop. There, they can catch their breath, meet as a group and share their stories. This
-          is an opportunity for first social interactions (Speech to get help from suspicious inhabitants,
-          Perception to spot a suspicious detail like a wanted poster concerning them posted on a wall,
-          etc.). The PCs understand they have been mixed up in something bigger than themselves: for
-          example, if the Thalmor was involved in the attack, why such a deployment of resources? If they
-          crossed paths with the targeted political prisoner, he can thank them and slip them a contact name
-          in the nearest city, thus opening the door to the continuation of the adventure.
+          Les difficultés vont de 8 à 13, avec un seul test à 15, dans la cour du fort. Avec des personnages débutants,
+          un combat contre deux ou trois gardes se passe bien. Contre Larethil et son escorte, il est perdu d’avance, et
+          les joueurs doivent le comprendre avant de charger.
         </p>
-        <div className="mt-4">
-          <Link href="/campagne/scenarios/act-i/the-refuge" className="text-amber-700 font-bold hover:underline">
-            → Scenario 3 (detailed): The Thin Refuge
-          </Link>
-        </div>
-      </BookSection>
-
-      <RuleBox title="Act I Objectives">
         <p>
-          Forge the group with a common past (the escape), give a taste of danger and introduce the shadow
-          of the Thalmor or an unknown threat. By the end of the act, the PCs should have a reason to stay
-          together (if only common survival or a summons from a local Imperial authority wishing to
-          understand what happened). A concrete lead leads them to the next step – for example, the mention
-          of an intriguing artifact or document related to the attack, which they alone can transport safely
-          because they are &quot;officially dead/missing&quot; in the eyes of the world.
+          Quand un test échoue, l’histoire avance quand même : cochez un cran, réclamez un prix, faites arriver
+          quelqu’un. Laissez aussi un moment calme à l’aube du scénario 2. Les PJ ont besoin d’une raison de rester
+          ensemble, et elle se trouve souvent dans cette conversation.
+        </p>
+      </RuleBox>
+
+      <RuleBox title="Pourquoi la frontière compte" label="Canon">
+        <p>
+          Après la Grande Guerre, l’Empire a renoncé à Lenclume, et les Rougegardes ont repoussé le Domaine aldmeri sans
+          son aide. Ni la Légion ni le Thalmor n’y sont chez eux. C’est ce qui rend la fuite possible, et ce qui oblige
+          les éclaireurs du scénario 3 à se déguiser.
         </p>
       </RuleBox>
     </BookPage>
   )
 }
-

@@ -30,6 +30,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Télécharger les œuvres (Wikimedia Commons)
+        run: npm run images
+
       - name: Build (static export)
         env:
           NEXT_PUBLIC_BASE_PATH: /5thera

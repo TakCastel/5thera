@@ -1,30 +1,65 @@
 {
   "slug": "watchman-keld-orrin",
-  "name": "Watchman Keld Orrin",
-  "race": "Redguard",
-  "faction": "Local",
-  "roles": ["Border watch", "Trouble spotter"],
-  "firstAppearance": { "act": "I", "location": "Border stop (refuge) — main street / notice board" },
-  "summary": "A local watchman who doesn’t pretend to be a hero. His job is to keep trouble from sticking to the settlement. He watches newcomers the way you watch storm clouds: not with hate, but with preparation.",
-  "appearance": "Faded scarf, simple spear, sand-worn boots, eyes that look past you to what follows.",
-  "personality": ["Suspicious", "Practical", "Hard to intimidate"],
-  "goals": ["Keep violence away from the stop", "Spot liars quickly", "Protect locals from fallout"],
+  "name": "Guetteur Keld Orrin",
+  "race": "Rougegarde",
+  "faction": "Habitants de Puits-Maigre",
+  "roles": [
+    "Guetteur"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Puits-Maigre, l’entrée de la rue"
+  },
+  "summary": "Il surveille la route pour soixante personnes, avec une lance et une cloche. Il se moque du passé des voyageurs et veut savoir ce qui arrive derrière eux.",
+  "appearance": "Écharpe délavée, lance sans ornement, bottes usées par le sable. Il regarde par-dessus l’épaule de celui qui lui parle.",
+  "voix": "Lent et sec. Il laisse les menteurs parler trop longtemps.",
+  "personality": [
+    "Soupçonneux",
+    "Pratique",
+    "Difficile à intimider"
+  ],
+  "goals": [
+    "Tenir la violence loin de la halte",
+    "Repérer vite les menteurs",
+    "Protéger les familles"
+  ],
   "secrets": [
-    "He has accepted bribes—but only to redirect danger away from families.",
-    "He has a contact on the road who reports unusual patrols."
+    "Il a déjà accepté de l’argent pour envoyer des bandits vers une autre route. Un hameau a brûlé.",
+    "Il connaît Fenn, le jeune déserteur du scénario 2, depuis sa naissance."
   ],
   "useInPlay": [
-    "A social pressure point: persuasion, bribery, or careful honesty.",
-    "A potential ally if the PCs prove they’re not bringing Thalmor trouble on purpose."
+    "Il juge les PJ à leur franchise. Un mensonge découvert le met sur leurs talons.",
+    "S’il comprend que les trois marchands sont du Thalmor, il sonne la cloche, et le village les met dehors."
   ],
   "hooks": [
-    "He can ‘forget’ what he saw if the PCs solve a small local problem quickly.",
-    "He can warn them that a fresh notice is not ‘Imperial’ at all."
+    "Il oublie ce qu’il a vu si les PJ règlent un problème du village.",
+    "Il fait remarquer que l’avis de recherche ne porte ni signature ni sceau connu."
   ],
   "connections": [
-    { "slug": "mara-lys", "relation": "works with", "note": "They share warnings and keep outsiders contained." },
-    { "slug": "hadring", "relation": "neighbor", "note": "Keld trusts his instincts, not his temper." }
+    {
+      "slug": "mara-lys",
+      "relation": "complice",
+      "note": "Ils se préviennent l’un l’autre à chaque arrivée suspecte."
+    },
+    {
+      "slug": "hadring",
+      "relation": "voisin",
+      "note": "Il se fie à son flair et craint ses colères."
+    }
   ],
-  "tags": ["Act I", "Refuge", "Local", "Guard"]
+  "tags": [
+    "Acte I",
+    "Puits-Maigre",
+    "Garde"
+  ],
+  "scenarios": [
+    "act-i/the-refuge"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "Sonne la cloche au premier tour. Vingt voisins arrivent au troisième."
+  }
 }
-

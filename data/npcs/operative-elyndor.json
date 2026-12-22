@@ -1,30 +1,74 @@
 {
   "slug": "operative-elyndor",
-  "name": "Operative Elyndor",
-  "race": "Altmer",
+  "name": "Agent Elyndor",
+  "race": "Haut-Elfe (Altmer)",
   "faction": "Thalmor",
-  "roles": ["Infiltrator", "Dossier retrieval"],
-  "firstAppearance": { "act": "I", "location": "Imperial border fortress (administrative wing / evidence vault)" },
-  "summary": "A quiet agent responsible for the least glamorous part of the operation: locate the sealed dossier, verify seals, and erase traces. Where others fight, Elyndor opens locks and closes mouths.",
-  "appearance": "Light armor under a dark cloak, immaculate gloves, low voice, noiseless movement.",
-  "personality": ["Methodical", "Soft-spokenly mocking", "Implacable"],
-  "goals": ["Recover the sealed dossier intact", "Eliminate useful witnesses", "Remain unseen (even by allies)"],
+  "roles": [
+    "Infiltré",
+    "Chargé de récupérer le dossier"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Fort Brisegrès, les casiers"
+  },
+  "summary": "Pendant que les autres se battent, il ouvre les serrures. Un mois avant le raid, déguisé en marchand, il a acheté au geôlier Brolin le plan des gaines du fort. Il préfère un bon marché à un cadavre, tant que personne ne l’a vu.",
+  "appearance": "Armure légère sous une cape sombre, gants sans une tache, lampe voilée. On remarque sa présence quand la lumière baisse.",
+  "voix": "Voix basse, légèrement moqueuse. Il remercie toujours.",
+  "personality": [
+    "Méthodique",
+    "Ironique",
+    "Patient"
+  ],
+  "goals": [
+    "Rapporter le dossier, cachet intact",
+    "Faire taire ceux qui ont vu son visage",
+    "Rester dans l’ombre, même pour les siens"
+  ],
   "secrets": [
-    "He carries a list of names tied to an 'excavation' and a 'construction site'.",
-    "He has orders to frame the raid as chaos if questioned."
+    "Il a remarqué qu’on lui demande de ne jamais ouvrir l’étui. Cela l’intrigue.",
+    "Il garde sur lui une liste de vendeurs de pièces dwemers, à Haltevoie et à Sentinelle."
   ],
   "useInPlay": [
-    "A 'stealth' adversary that forces choices: pursue or flee.",
-    "May drop clues (seal, note, broken seal) if the PCs pressure him."
+    "Au scénario 1, il offre une vraie sortie contre le dossier. S’il l’obtient, il traverse la cour pour le remettre à Larethil.",
+    "Au scénario 3, s’il a survécu, il arrive déguisé en marchand et paie sa tournée."
   ],
   "hooks": [
-    "A note from his purse can point to a major city and a Thalmor rendezvous.",
-    "If he survives, he becomes a recurring hunter—quieter than spectacular."
+    "Sa liste donne un premier nom à surveiller en ville.",
+    "S’il s’échappe de Puits-Maigre, l’acte II commence avec un point d’Attention."
   ],
   "connections": [
-    { "slug": "justiciar-larethil", "relation": "reports to", "note": "She tolerates autonomy as long as he delivers." },
-    { "slug": "ammar-al-rihad", "relation": "witness to erase", "note": "If Elyndor sees him, he plans the next step." }
+    {
+      "slug": "justiciar-larethil",
+      "relation": "aux ordres de",
+      "note": "Elle lui laisse la bride longue tant qu’il réussit."
+    },
+    {
+      "slug": "ammar-al-rihad",
+      "relation": "témoin à faire taire",
+      "note": "Il préférerait ne pas l’avoir croisé."
+    },
+    {
+      "slug": "warden-brolin",
+      "relation": "acheteur",
+      "note": "Il lui a payé le plan des gaines."
+    }
   ],
-  "tags": ["Act I", "Thalmor", "Antagonist", "Stealth"]
+  "tags": [
+    "Acte I",
+    "Thalmor",
+    "Antagoniste",
+    "Infiltration"
+  ],
+  "scenarios": [
+    "act-i/prison-escape",
+    "act-i/the-pursuit",
+    "act-i/the-refuge"
+  ],
+  "stats": {
+    "garde": 12,
+    "attaque": 13,
+    "sante": 12,
+    "degats": "1d8",
+    "note": "Fuit à la moitié de sa Santé, toujours par un chemin repéré à l’avance."
+  }
 }
-

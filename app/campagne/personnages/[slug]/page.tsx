@@ -1,146 +1,113 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { Adversaires } from '@/components/Adversaires'
 import { BookPage } from '@/components/BookPage'
 import { BookSection } from '@/components/BookSection'
-import { RuleBox } from '@/components/RuleBox'
-import { getNpc, getNpcSlugs } from '@/lib/npcs'
+import { getAllNpcs, getNpc, getNpcSlugs } from '@/lib/npcs'
+import { getScenario, scenarioHref } from '@/lib/scenarios'
+
+export const dynamicParams = false
 
 export async function generateStaticParams() {
-  const slugs = await getNpcSlugs()
-  return slugs.map((slug) => ({ slug }))
+  return (await getNpcSlugs()).map((slug) => ({ slug }))
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  return { title: (await getNpc((await params).slug))?.name ?? 'PNJ' }
+}
+
+function Liste({ title, items }: { title: string; items?: string[] }) {
+  if (!items?.length) return null
+  return (
+    <BookSection title={title}>
+      <ul>
+        {items.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+    </BookSection>
+  )
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
-  const npc = await getNpc(String(slug || ''))
-
+  const npc = await getNpc(slug)
   if (!npc) notFound()
+
+  const names = new Map((await getAllNpcs()).map((n) => [n.slug, n.name]))
+  const scenarios = (npc.scenarios ?? []).map(getScenario).filter((s) => s !== undefined)
 
   return (
     <BookPage>
-      <h1 className="page-title">{npc.name}</h1>
+      <Link href="/campagne/personnages" className="pnj text-base">
+        Tous les PNJ
+      </Link>
+      <h1 className="page-title mt-4 !mb-3">{npc.name}</h1>
+      <p className="mb-6 text-ui-muted">{[npc.race, npc.faction, ...(npc.roles ?? [])].filter(Boolean).join(', ')}</p>
+      {npc.summary ? <p className="text-xl leading-normal">{npc.summary}</p> : null}
 
-      <BookSection title="Quick facts">
-        <div className="npc-table-wrap">
-          <table className="npc-table">
-            <tbody className="npc-tbody">
-              <tr>
-                <th className="npc-th npc-th--first">Race</th>
-                <td className="npc-td">{npc.race || '—'}</td>
-              </tr>
-              <tr>
-                <th className="npc-th">Faction</th>
-                <td className="npc-td">{npc.faction || '—'}</td>
-              </tr>
-              <tr>
-                <th className="npc-th">Roles</th>
-                <td className="npc-td">{npc.roles?.length ? npc.roles.join(', ') : '—'}</td>
-              </tr>
-              <tr>
-                <th className="npc-th">First appearance</th>
-                <td className="npc-td">
-                  {npc.firstAppearance?.act || npc.firstAppearance?.location ? (
-                    <>
-                      {npc.firstAppearance?.act ? `Act ${npc.firstAppearance.act}` : null}
-                      {npc.firstAppearance?.act && npc.firstAppearance?.location ? ' — ' : null}
-                      {npc.firstAppearance?.location ? npc.firstAppearance.location : null}
-                    </>
-                  ) : (
-                    '—'
-                  )}
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </BookSection>
+      <dl className="fiche">
+        {npc.appearance ? (
+          <>
+            <dt>Allure</dt>
+            <dd>{npc.appearance}</dd>
+          </>
+        ) : null}
+        {npc.voix ? (
+          <>
+            <dt>Voix</dt>
+            <dd>{npc.voix}</dd>
+          </>
+        ) : null}
+        {npc.personality?.length ? (
+          <>
+            <dt>Caractère</dt>
+            <dd>{npc.personality.join(', ')}</dd>
+          </>
+        ) : null}
+        {npc.firstAppearance?.location ? (
+          <>
+            <dt>Où</dt>
+            <dd>{npc.firstAppearance.location}</dd>
+          </>
+        ) : null}
+        {scenarios.length ? (
+          <>
+            <dt>Scénarios</dt>
+            <dd>
+              {scenarios.map((s, i) => (
+                <span key={s.id}>
+                  {i ? ', ' : ''}
+                  <Link href={scenarioHref(s.id)} className="pnj">
+                    {s.title}
+                  </Link>
+                </span>
+              ))}
+            </dd>
+          </>
+        ) : null}
+      </dl>
 
-      <BookSection title="Summary">
-        <p>{npc.summary || '—'}</p>
-      </BookSection>
+      {npc.stats ? <Adversaires titre="En combat" liste={[{ nom: npc.name, ...npc.stats }]} /> : null}
 
-      {npc.appearance ? (
-        <BookSection title="Appearance">
-          <p>{npc.appearance}</p>
-        </BookSection>
-      ) : null}
-
-      {npc.personality?.length ? (
-        <BookSection title="Personality">
-          <ul>
-            {npc.personality.map((trait) => (
-              <li key={trait}>{trait}</li>
-            ))}
-          </ul>
-        </BookSection>
-      ) : null}
-
-      {npc.goals?.length ? (
-        <BookSection title="Goals">
-          <ul>
-            {npc.goals.map((goal) => (
-              <li key={goal}>{goal}</li>
-            ))}
-          </ul>
-        </BookSection>
-      ) : null}
-
-      {npc.secrets?.length ? (
-        <BookSection title="Secrets">
-          <ul>
-            {npc.secrets.map((secret) => (
-              <li key={secret}>{secret}</li>
-            ))}
-          </ul>
-        </BookSection>
-      ) : null}
-
-      {npc.useInPlay?.length ? (
-        <BookSection title="Use in play">
-          <ul>
-            {npc.useInPlay.map((tip) => (
-              <li key={tip}>{tip}</li>
-            ))}
-          </ul>
-        </BookSection>
-      ) : null}
-
-      {npc.hooks?.length ? (
-        <BookSection title="Hooks">
-          <ul>
-            {npc.hooks.map((hook) => (
-              <li key={hook}>{hook}</li>
-            ))}
-          </ul>
-        </BookSection>
-      ) : null}
+      <Liste title="Ce que ce PNJ veut" items={npc.goals} />
+      <Liste title="Secrets" items={npc.secrets} />
+      <Liste title="À la table" items={npc.useInPlay} />
+      <Liste title="Pour la suite" items={npc.hooks} />
 
       {npc.connections?.length ? (
-        <BookSection title="Connections">
+        <BookSection title="Relations">
           <ul>
             {npc.connections.map((c) => (
               <li key={`${c.slug}:${c.relation}`}>
-                <Link href={`/campagne/personnages/${c.slug}`}>{c.slug}</Link>{' '}
-                — {c.relation}
-                {c.note ? <span> ({c.note})</span> : null}
+                {names.has(c.slug) ? <Link href={`/campagne/personnages/${c.slug}`}>{names.get(c.slug)}</Link> : c.slug} :{' '}
+                {c.relation}
+                {c.note ? `. ${c.note}` : null}
               </li>
             ))}
           </ul>
         </BookSection>
       ) : null}
-
-      {npc.tags?.length ? (
-        <BookSection title="Tags">
-          <p>{npc.tags.join(', ')}</p>
-        </BookSection>
-      ) : null}
-
-      <RuleBox title="Back to NPC list">
-        <p>
-          <Link href="/campagne/personnages">Return to Non-Player Characters</Link>
-        </p>
-      </RuleBox>
     </BookPage>
   )
 }
-

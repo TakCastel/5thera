@@ -1,27 +1,75 @@
 {
   "slug": "captain-rorik-varo",
-  "name": "Captain Rorik Varo",
-  "race": "Imperial",
-  "faction": "Imperial Legion",
-  "roles": ["Garrison commander"],
-  "firstAppearance": { "act": "I", "location": "Imperial border fortress" },
-  "summary": "Commander of a crumbling border garrison. He is outmatched by the Thalmor raid, but he tries to restore order, secure evidence, and survive the night with his reputation intact.",
-  "appearance": "Weathered uniform, sleepless eyes, a dented cuirass that has seen better wars.",
-  "personality": ["Pragmatic", "Authoritarian under stress", "Not stupid, just overwhelmed"],
-  "goals": ["Contain the chaos", "Protect what little authority remains", "Find a scapegoat if needed"],
-  "secrets": ["He has quietly ignored orders that would have strengthened the fortress—because there was no money.", "He suspects this prison holds someone 'off the books'."],
+  "name": "Capitaine Rorik Varo",
+  "race": "Impérial",
+  "faction": "Légion impériale",
+  "roles": [
+    "Commandant de la garnison"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Fort Brisegrès, bureau du capitaine"
+  },
+  "summary": "Il commande trente soldats mal payés dans un fort qui tombe en ruine. Il sait qu’il garde un détenu non inscrit, et on a refusé de lui dire pourquoi. Le soir du raid, il brûle ses papiers en cherchant qui accuser.",
+  "appearance": "Uniforme élimé, yeux rouges de fatigue, cuirasse cabossée portée par-dessus une chemise de nuit.",
+  "voix": "Il parle par ordres et s’interrompt quand il comprend que plus personne n’obéit.",
+  "personality": [
+    "Pragmatique",
+    "Cassant quand il a peur",
+    "Honnête si on lui laisse une issue"
+  ],
+  "goals": [
+    "Sauver ce qui reste de sa garnison",
+    "Comprendre ce qu’on lui a fait garder",
+    "Trouver un coupable avant le rapport"
+  ],
+  "secrets": [
+    "Une lettre du Conseil des Anciens lui ordonne de garder al-Rihad « non inscrit ». Elle ne donne aucune raison.",
+    "Il a demandé des renforts et des réparations quatre fois, et n’a pas transmis les refus à ses hommes."
+  ],
   "useInPlay": [
-    "A face of 'official consequences'—bounties, warrants, interrogations.",
-    "A reluctant source of information about the target and the sealed evidence locker."
+    "Rallié (Discours DD 12), il fait couvrir la cour par ses archers et retient ses hommes au col.",
+    "Volé ou attaqué, il lance quatre légionnaires derrière les PJ au scénario 2."
   ],
   "hooks": [
-    "If he survives, he can summon the PCs later to 'explain themselves'—or offer a deal to investigate the Thalmor.",
-    "A recovered letter in his office hints at political pressure and missing paperwork."
+    "S’il survit, il peut convoquer les PJ pour obtenir leur version, ou les couvrir en échange d’une preuve contre le Thalmor.",
+    "Sa lettre prouve que quelqu’un, à la Cité impériale, connaissait le dossier."
   ],
   "connections": [
-    { "slug": "justiciar-larethil", "relation": "enemy", "note": "He has no tools to fight her kind of war." },
-    { "slug": "ammar-al-rihad", "relation": "custodian", "note": "He was ordered to keep Ammar isolated and quiet." }
+    {
+      "slug": "justiciar-larethil",
+      "relation": "ennemie",
+      "note": "Il n’a aucun moyen de mener ce genre de guerre."
+    },
+    {
+      "slug": "ammar-al-rihad",
+      "relation": "gardien de",
+      "note": "Il devait l’isoler et se taire."
+    },
+    {
+      "slug": "sergeant-dalia-cassia",
+      "relation": "supérieur de",
+      "note": "Il compte sur elle plus qu’il ne l’admet."
+    },
+    {
+      "slug": "warden-brolin",
+      "relation": "supérieur de",
+      "note": "Il le méprise et n’a personne pour le remplacer."
+    }
   ],
-  "tags": ["Act I", "Fortress", "Imperial"]
+  "tags": [
+    "Acte I",
+    "Fort Brisegrès",
+    "Empire"
+  ],
+  "scenarios": [
+    "act-i/prison-escape"
+  ],
+  "stats": {
+    "garde": 14,
+    "attaque": 14,
+    "sante": 22,
+    "degats": "1d8",
+    "note": "Épuisé : une seule attaque par tour."
+  }
 }
-

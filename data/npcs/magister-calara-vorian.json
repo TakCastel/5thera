@@ -1,29 +1,85 @@
 {
   "slug": "magister-calara-vorian",
-  "name": "Magister Calara Vorian",
-  "race": "Breton",
-  "faction": "Synod",
-  "roles": ["Synod delegate", "Arcanist", "Protocol enforcer"],
-  "firstAppearance": { "act": "III", "location": "Imperial City (arcane institutions)" },
-  "summary": "A Synod magister who treats discovery like property. Calara wants the Dwemer material studied ‘responsibly’—which, to her, means formally, under lock, and with the Synod writing the rules.",
-  "appearance": "Formal robes with subtle ward-stitching, clean hands, a gaze that appraises people like instruments.",
-  "personality": ["Curious", "Controlling", "Coldly reasonable"],
-  "goals": ["Secure exclusive access to the plans", "Prove the Synod’s primacy", "Keep rival orders out of the research"],
+  "name": "Magistère Calara Vorian",
+  "race": "Bretonne",
+  "faction": "Synode",
+  "roles": [
+    "Déléguée du Synode",
+    "Arcaniste",
+    "Commanditaire"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "Cité impériale, atelier du Synode"
+  },
+  "summary": "Calara pense qu’une découverte appartient à ceux qui savent la mesurer. Elle offre vite, puis ajoute ses clauses une fois les gens engagés. Ses protocoles agacent tout le monde jusqu’au jour où ils sauvent quelqu’un.",
+  "appearance": "Robe de cérémonie brodée de protections, mains très propres. Elle vous examine comme un instrument mal réglé.",
+  "voix": "Précise, sans hausser le ton. Elle numérote ses arguments et reprend au premier si on l’interrompt.",
+  "personality": [
+    "Curieuse",
+    "Autoritaire",
+    "D’une froideur raisonnable"
+  ],
+  "goals": [
+    "Obtenir l’accès exclusif aux plans",
+    "Prouver que le Synode vaut mieux que ses rivaux",
+    "Conserver la Clé du Treillis pour l’étudier"
+  ],
   "secrets": [
-    "She has already prepared a sealed lab space and a list of ‘approved’ translators.",
-    "She will offer help fast, then add clauses later—once the party is committed."
+    "Son laboratoire scellé et sa liste de traducteurs étaient prêts avant l’arrivée des PJ.",
+    "Elle connaît la fin d’une note mananaute sur le prix du Pylône. Elle la garde pour elle jusqu’à ce que le choix soit inévitable."
   ],
   "useInPlay": [
-    "Offers laboratories, formal support, and access to specialists—at the price of protocols and oversight.",
-    "Creates tension with the Order of Whispers and with Imperial military pragmatists."
+    "Demande : une démonstration, puis le respect de son protocole. Offre : des artificiers et une tour sur le lac Rumare. Ligne rouge : le Collège des Murmures dans son atelier.",
+    "À bord, elle remplace Irius s’il est mort, en lisant ses notes à voix haute."
   ],
   "hooks": [
-    "She requests a controlled aetherium demonstration that can go wrong in interesting ways.",
-    "She can sponsor a prototype—if the party obtains a second source of refined aetherium."
+    "La démonstration de l’éthérium peut mal tourner et réveiller tout un quartier.",
+    "Si on lui donne raison devant Silene, elle fait un cadeau. Elle attendra longtemps qu’on lui en parle."
   ],
   "connections": [
-    { "slug": "whisper-agent-silene-noct", "relation": "rival", "note": "Each believes the other is reckless in different directions." }
+    {
+      "slug": "whisper-agent-silene-noct",
+      "relation": "rivale",
+      "note": "Chacune juge l’autre imprudente."
+    },
+    {
+      "slug": "mananaut-savant-irius-quill",
+      "relation": "respecte et surveille",
+      "note": "Elle veut son esprit et supporte mal son indépendance."
+    },
+    {
+      "slug": "master-artificer-helvion-sarn",
+      "relation": "le dirige",
+      "note": "Elle lui fait refaire ses mesures et se fie aux siennes."
+    },
+    {
+      "slug": "archmage-vaelion-sul",
+      "relation": "adversaire",
+      "note": "Elle a lu ses traités. Ils sont excellents, et cela l’inquiète."
+    }
   ],
-  "tags": ["Act III", "Arcane", "Synod", "Ally (conditional)"]
+  "tags": [
+    "Acte III",
+    "Acte IV",
+    "Magie",
+    "Synode",
+    "Commanditaire"
+  ],
+  "stats": {
+    "garde": 13,
+    "attaque": 14,
+    "sante": 12,
+    "degats": "1d10",
+    "note": "Combat à distance. Une fois par combat, son bouclier annule un coup destiné à un allié."
+  },
+  "scenarios": [
+    "act-iii/the-weight-of-thrones",
+    "act-iii/the-rumor-of-walk-brass",
+    "act-iii/dawn-of-cyrodiil",
+    "act-iii/course-to-the-stars",
+    "act-iv/ash-under-a-blue-world",
+    "act-iv/the-aetherius-pylon",
+    "act-iv/resolution-activation-or-failure"
+  ]
 }
-

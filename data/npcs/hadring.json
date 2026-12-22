@@ -1,26 +1,70 @@
 {
   "slug": "hadring",
   "name": "Hadring",
-  "race": "Nord",
-  "faction": "Local",
-  "roles": ["Blacksmith", "Quartermaster (informal)"],
-  "firstAppearance": { "act": "I", "location": "Border stop (refuge)" },
-  "summary": "A local blacksmith who trades gear for coin, labor, or information. He has a personal grudge against Dominion 'justice' and reacts sharply to any mention of Justiciars.",
-  "appearance": "Soot-streaked arms, hammer calluses, a battered amulet tucked under his shirt.",
-  "personality": ["Blunt", "Protective of locals", "Angry at the right trigger"],
-  "goals": ["Keep the village supplied", "Make sure Thalmor trouble does not stick", "Settle an old score if the chance comes"],
-  "secrets": ["He once lost someone to a Thalmor 'inspection'.", "He hides a small stash of weapons for emergencies."],
+  "race": "Nordique",
+  "faction": "Habitants de Puits-Maigre",
+  "roles": [
+    "Forgeron"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Puits-Maigre, la forge"
+  },
+  "summary": "Il ferre les mules et répare les essieux. Il a quitté Bordeciel après qu’une inspection du Thalmor lui a pris son frère, et le mot « justicier » lui fait encore lâcher son marteau.",
+  "appearance": "Bras noirs de suie, paumes couvertes de cals, une amulette de Talos usée qu’il cache sous sa chemise.",
+  "voix": "Il répond par un mot, sauf quand il parle de métal.",
+  "personality": [
+    "Direct",
+    "Protecteur envers ses voisins",
+    "Colérique dès qu’on parle du Thalmor"
+  ],
+  "goals": [
+    "Fournir le village",
+    "Que les ennuis du Thalmor passent leur chemin",
+    "Régler un vieux compte si l’occasion vient"
+  ],
+  "secrets": [
+    "Son frère a été arrêté parce qu’il priait Talos. Hadring l’avait supplié d’être discret.",
+    "Une douzaine de lances sont cachées sous son tas de charbon."
+  ],
   "useInPlay": [
-    "Re-equips the party after Act I with believable, grounded gear.",
-    "Can point them toward roads, caravans, or discreet contacts."
+    "Il rééquipe les PJ : une arme et une armure légère, contre des pièces, du travail ou un objet pris au Thalmor.",
+    "Si on lui lit la liste d’achats, il comprend que ces pièces servent à porter des charges énormes."
   ],
   "hooks": [
-    "He can offer a job: escort a shipment, retrieve stolen metal, deal with bandits posing as Dominion agents.",
-    "He can recognize a Thalmor-made blade or sigil from past encounters."
+    "Il achète toute lame elfique et raconte volontiers d’où viennent les autres.",
+    "Il peut demander qu’on cherche le nom de son frère sur les listes du Thalmor."
   ],
   "connections": [
-    { "slug": "mara-lys", "relation": "neighbor", "note": "Trades warnings and favors." }
+    {
+      "slug": "mara-lys",
+      "relation": "voisine",
+      "note": "Ils s’échangent des services et des mises en garde."
+    },
+    {
+      "slug": "watchman-keld-orrin",
+      "relation": "voisin",
+      "note": "Keld se fie à son flair et craint ses colères."
+    },
+    {
+      "slug": "justiciar-larethil",
+      "relation": "ennemie",
+      "note": "Il ne la connaît pas. Son titre lui suffit."
+    }
   ],
-  "tags": ["Act I", "Refuge", "Equipment"]
+  "tags": [
+    "Acte I",
+    "Puits-Maigre",
+    "Équipement"
+  ],
+  "scenarios": [
+    "act-i/the-refuge"
+  ],
+  "stats": {
+    "garde": 12,
+    "attaque": 13,
+    "sante": 12,
+    "degats": "1d10",
+    "note": "Marteau de forge à deux mains. Il ne fuit pas devant le Thalmor."
+  }
 }
-

@@ -1,30 +1,68 @@
 {
   "slug": "thief-kesta-rook",
   "name": "Kesta Rook",
-  "race": "Breton",
-  "faction": "Independent",
-  "roles": ["Thief", "Informant (reluctant)"],
-  "firstAppearance": { "act": "II", "location": "Great City tavern (quiet thefts)" },
-  "summary": "A small-time thief who steals because someone scarier told her to pay. Kesta isn’t greedy, she’s cornered. She knows just enough to be useful, and just enough to get herself killed if she talks loudly.",
-  "appearance": "Quick hands, cracked nails, a hood that never quite hides the fear in her eyes.",
-  "personality": ["Clever", "Afraid", "Defensive"],
-  "goals": ["Stay alive", "Pay off whoever is squeezing her", "Disappear before the city decides she’s evidence"],
+  "race": "Bretonne",
+  "faction": "Indépendante",
+  "roles": [
+    "Voleuse",
+    "Informatrice contrainte"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Auberge de la Lanterne sourde (travail B)"
+  },
+  "summary": "Kesta fouille les voyageurs parce que des gens aux gants propres ont racheté sa dette. Elle prend les bourses pour faire vrai et cherche surtout les papiers scellés. Elle en sait juste assez pour être utile, et pour être supprimée.",
+  "appearance": "Mains vives, ongles cassés, capuche. Une broche de verre terni ferme son col.",
+  "voix": "Agressive au début, puis trop vite et trop bas. Elle dit « je sais rien » juste avant de dire ce qu’elle sait.",
+  "personality": [
+    "Maligne",
+    "Terrifiée",
+    "Sur la défensive"
+  ],
+  "goals": [
+    "Rester en vie",
+    "Solder sa dette",
+    "Quitter la ville avant qu’on n’ait plus besoin d’elle"
+  ],
   "secrets": [
-    "She was told to watch for sealed papers and people asking about Dwemer artifacts.",
-    "She has heard the phrase ‘Aethernautic Vessel.’"
+    "Elle doit signaler les papiers scellés et toute personne qui parle de Dwemers ou d’Ammar al-Rihad.",
+    "Sa broche d’Illusion brouille le souvenir de son visage. Elle est censée la rendre et compte bien la garder.",
+    "Elle a volé à Syllandil une page de catalogue sur le « vaisseau éthernautique »."
   ],
   "useInPlay": [
-    "Turns a petty crime into a conspiracy hook.",
-    "Provides a lead without requiring the party to fight the Thalmor directly."
+    "Le cœur du travail B. La livrer, la cacher ou la retourner change l’Attention.",
+    "La rattraper sur les toits : Athlétisme DD 14. La retourner : Discours DD 13."
   ],
   "hooks": [
-    "A rubbed copy of a catalog page is hidden where she sleeps.",
-    "If spared, she can feed the party one more rumor later."
+    "La page de catalogue est cachée dans la soupente où elle dort, derrière la porte.",
+    "Cachée par les PJ, elle leur doit un service et sait encore voler une clé."
   ],
   "connections": [
-    { "slug": "innkeeper-bren-kastor", "relation": "problem for", "note": "Bren wants this handled without guards." },
-    { "slug": "inquisitor-syllandil", "relation": "terrified of", "note": "Calls him ‘the clean-gloved man’." }
+    {
+      "slug": "innkeeper-bren-kastor",
+      "relation": "vole ses clients",
+      "note": "Elle s’en veut : il lui offre la soupe."
+    },
+    {
+      "slug": "inquisitor-syllandil",
+      "relation": "à sa merci",
+      "note": "Elle l’appelle « l’homme aux gants propres »."
+    }
   ],
-  "tags": ["Act II", "City", "Side Quest", "Hook"]
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "Ne se bat que coincée. Fuit à la première occasion."
+  },
+  "scenarios": [
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Acte II",
+    "Ville",
+    "Quête secondaire",
+    "Voleuse"
+  ]
 }
-

@@ -1,30 +1,81 @@
 {
   "slug": "ammar-al-rihad",
   "name": "Ammar al-Rihad",
-  "race": "Redguard",
-  "faction": "Anti-Dominion dissident",
-  "roles": ["Political detainee", "The Target"],
-  "firstAppearance": { "act": "I", "location": "Imperial border fortress" },
-  "summary": "A political detainee held quietly, away from official paperwork. The Thalmor raid is for him—and for a sealed dossier tied to a larger operation. If the PCs see him, it will be brief, and it will matter.",
-  "appearance": "Sun-browned skin, restrained posture, eyes that measure exits and lies at the same time.",
-  "personality": ["Controlled", "Wary", "Driven by duty"],
-  "goals": ["Survive long enough to pass the truth to the right hands", "Keep a key secret from the Dominion"],
+  "race": "Rougegarde",
+  "faction": "Dissident recherché par le Thalmor",
+  "roles": [
+    "Détenu politique",
+    "Cible du raid"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Fort Brisegrès, les cachots puis la cour"
+  },
+  "summary": "Commis aux écritures chez un négociant de Sentinelle, il a noté pendant un an des achats de pièces dwemers payées bien trop cher, puis il a volé les ordres. L’Empire l’a arrêté et enfermé sans l’inscrire nulle part. Le Thalmor vient reprendre le dossier et savoir à qui Ammar a parlé.",
+  "appearance": "La quarantaine, de l’encre incrustée sous les ongles, une barbe de prisonnier. Il repère les sorties d’une pièce avant de regarder les gens.",
+  "voix": "Phrases courtes et précises, comme des lignes de compte. Il ne répète jamais un nom.",
+  "personality": [
+    "Maître de lui",
+    "Méfiant",
+    "Tenu par le sens du devoir"
+  ],
+  "goals": [
+    "Rester en vie assez longtemps pour transmettre ce qu’il sait",
+    "Empêcher le Domaine de récupérer ses preuves"
+  ],
   "secrets": [
-    "He has learned of a Dominion operation connected to Dwemer aetherial technology.",
-    "He knows a name in Sentinel (or another nearby city) who can continue the thread."
+    "Le dossier relie des achats de pièces dwemers à un chantier sur la côte d’Alinor.",
+    "Il connaît deux contacts sûrs : Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle.",
+    "Il porte la moitié d’une taille de caravanier en os. Un contact la reconnaîtra."
   ],
   "useInPlay": [
-    "Delivers the Act I hook into Act II (name, symbol, meeting place).",
-    "Creates moral pressure: save him, trade him, or lose him."
+    "Au scénario 1, il oblige les PJ à choisir entre l’homme, le dossier et leur propre peau.",
+    "Au scénario 3, s’il est là, il donne les deux contacts de l’acte II. Il part ensuite caché dans la caravane de Ra’zzir.",
+    "S’il est pris, il lance la taille d’os aux PJ. S’rifa ou Riven Sloane donne alors les noms."
   ],
   "hooks": [
-    "He can slip the PCs a token (signet, coded phrase, scrap of paper) before he is taken.",
-    "If he escapes, he becomes a high-value ally—and a high-risk liability."
+    "Prisonnier, il est emmené vers Alinor, et les PJ peuvent vouloir le retrouver.",
+    "Libre, il peut envoyer un message à l’acte II, avec un détail qui lui est revenu."
   ],
   "connections": [
-    { "slug": "justiciar-larethil", "relation": "hunted by", "note": "She leads the team sent to seize him." },
-    { "slug": "captain-rorik-varo", "relation": "held by", "note": "Kept off-record under strict orders." }
+    {
+      "slug": "justiciar-larethil",
+      "relation": "traqué par",
+      "note": "Elle le veut vivant, pour l’interroger."
+    },
+    {
+      "slug": "captain-rorik-varo",
+      "relation": "détenu de",
+      "note": "Gardé hors registre, sur ordre."
+    },
+    {
+      "slug": "caravan-master-razzir",
+      "relation": "passager de",
+      "note": "S’il survit, il quitte la région sous ses tapis."
+    },
+    {
+      "slug": "operative-elyndor",
+      "relation": "visé par lui",
+      "note": "Il a entendu sa voix derrière la porte. Cela suffit à le condamner."
+    }
   ],
-  "tags": ["Act I", "Hook", "Sentinel"]
+  "tags": [
+    "Acte I",
+    "Sentinelle",
+    "Indice",
+    "Allié possible"
+  ],
+  "scenarios": [
+    "act-i/prison-escape",
+    "act-i/the-pursuit",
+    "act-i/the-refuge",
+    "act-iv/resolution-activation-or-failure"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "Affaibli, il n’attaque que si on lui donne une arme."
+  }
 }
-

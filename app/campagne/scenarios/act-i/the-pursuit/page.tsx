@@ -1,221 +1,287 @@
-import { BookPage } from '@/components/BookPage'
+import type { Metadata } from 'next'
+import { Adversaires } from '@/components/Adversaires'
+import { ALire } from '@/components/ALire'
+import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
+import { EnJeu } from '@/components/EnJeu'
+import { Pnj } from '@/components/Pnj'
+import { Replique } from '@/components/Replique'
 import { RuleBox } from '@/components/RuleBox'
-import { ScenarioPager } from '@/components/ScenarioPager'
-import { withBasePath } from '@/lib/asset'
-import Image from 'next/image'
-import Link from 'next/link'
-import type { ReactNode } from 'react'
+import { ScenarioPage } from '@/components/ScenarioPage'
+
+export const metadata: Metadata = { title: 'Les Collines qui chassent' }
 
 export default function Page() {
-  const N = ({ slug, children }: { slug: string; children: ReactNode }) => (
-    <Link href={`/campagne/personnages/${slug}`} className="text-amber-700 hover:underline">
-      {children}
-    </Link>
-  )
-
-  const Quote = ({ children }: { children: ReactNode }) => (
-    <div className="my-4 rounded-md border-l-4 border-amber-600 bg-stone-50 px-4 py-3 text-stone-900 dark:bg-stone-900/50 dark:text-stone-100">
-      <div className="italic leading-relaxed">{children}</div>
-    </div>
-  )
-
   return (
-    <BookPage>
-      <Link href="/campagne/scenarios/act-i" className="text-amber-600 hover:text-amber-700 mb-4 inline-block">
-        ← Back to Act I
-      </Link>
-
-      <h1 className="page-title-xl">The Hills That Hunt</h1>
-
-      <div className="my-6">
-        <Image
-          src={withBasePath('/assets/quests/quest-2.png')}
-          alt="Illustration de la quête 2 — The Hills That Hunt"
-          width={1536}
-          height={1024}
-          className="h-auto w-full rounded-lg border border-stone-200 dark:border-stone-800"
-          priority
-        />
-      </div>
-
-      <BookSection title="Opening">
+    <ScenarioPage id="act-i/the-pursuit">
+      <BookSection title="Situation">
         <p>
-          The PCs do not leave the fortress like heroes. They leave like smoke, like something the world tried to choke
-          and failed to finish. Behind them, stone still shudders with distant impacts, the night still flashes with
-          hard blue light, and the screams that were cut short inside the walls do not come back. Outside, the air is
-          colder than it should be, wind scraping across rock and scrub as if the land itself wants to erase their
-          footprints. For a few breaths there is the illusion of freedom, the kind you only feel when you stop hearing
-          keys and chains. Then the truth arrives in the only language it ever uses: sound. Boots on stone. A horn that
-          starts and falters. A shouted command carried on the wind. The fort is not done with them.
+          Les PJ ont quatre heures de nuit pour traverser les collines de Lenclume et semer ceux qui les suivent. La{' '}
+          <Pnj slug="justiciar-larethil">justicière Larethil</Pnj> doit rappeler ses soldats avant le jour : depuis que
+          les Rougegardes ont chassé le Domaine de leurs terres, une patrouille en armure elfique n’y passerait pas la
+          matinée. Le groupe n’a donc personne à vaincre. Il doit tenir jusqu’à l’aube, sans perdre ce qu’il a pris au
+          fort.
         </p>
       </BookSection>
 
-      <RuleBox title="Read aloud (optional)">
+      <ALire>
         <p>
-          “You run until your chest hurts, then you run again because the hurt is simpler than the thought of turning
-          back. The night is wide, but it is not empty. Somewhere behind you, someone is counting footsteps like
-          debts.”
+          Vous courez jusqu’à ce que vos côtes vous fassent mal, puis vous courez encore. La pluie s’est arrêtée, et on
+          entend maintenant chaque caillou qui roule. Derrière vous, les torches sortent du fort une par une. Elles se
+          mettent en ligne.
         </p>
-      </RuleBox>
+      </ALire>
 
-      <BookSection title="What they carry">
-        <p>
-          They emerge into the border hills of Hammerfell with whatever they managed to steal from the belly of the
-          place. A guard’s cuirass that does not fit right, straps too tight, buckles half broken. A dented helm tucked
-          under an arm. A blade that used to belong to someone whose name they will never learn. A pouch of components.
-          A bow with a frayed string. Improvised weapons, borrowed identities, enough to survive, not enough to feel
-          safe. The world opens wide around them, and it is immediately clear that wide does not mean freedom. It means
-          exposure.
-          They are free, yes, but they are pursued. Maybe it is the remnants of the Imperial garrison, panicked and
-          furious, desperate to find someone to blame before sunrise turns rumors into reports. Maybe it is the Thalmor,
-          methodical even in retreat, their scouts already reading the ground like a page, their mages tasting the air
-          for traces of fleeing minds. Or maybe it is both, two different kinds of danger pressing in from behind, one
-          loud and human, one quiet and precise. Either way, the hills become a corridor with no walls, and the party
-          has to learn quickly that running is not a single action. It is a sequence of decisions you make while your
-          lungs burn.
-        </p>
-
-        <Quote>
-          <N slug="srifa">S’rifa</N> : “Do not outrun them. Outthink them. Let the land do the killing for you.”
-        </Quote>
+      <BookSection title="Avant de jouer">
+        <p>Reprenez vos notes du scénario 1 pour savoir qui chasse et qui accompagne les PJ.</p>
+        <ul>
+          <li>
+            <strong>Le Thalmor</strong> les suit toujours. Il avance sans crier et communique à coups de sifflet brefs.
+          </li>
+          <li>
+            <strong>La Légion</strong> s’ajoute si le <Pnj slug="captain-rorik-varo">capitaine Varo</Pnj> leur en veut.
+            Quatre soldats furieux, qui hurlent le nom d’un camarade mort. S’il est rallié, il envoie tout le monde du
+            mauvais côté.
+          </li>
+          <li>
+            <strong><Pnj slug="srifa">S’rifa</Pnj></strong> guide le groupe si elle a été libérée et bien traitée. Une
+            fois dans la nuit, elle donne +2 à un test. Sinon, elle fait la route seule.
+          </li>
+          <li>
+            <strong><Pnj slug="ammar-al-rihad">Ammar</Pnj></strong>, s’il est là, a deux côtes cassées. Celui qui le
+            soutient subit -2 en Athlétisme. Il refuse qu’on le porte.
+          </li>
+        </ul>
+        <RuleBox title="La Distance, de 0 à 5" label="Règle">
+          <p>
+            Elle commence à 2 ou plus, selon la sortie choisie au scénario 1. Une réussite l’augmente de 1, un échec la
+            réduit de 1. Quand un test est raté de 1 à 4 points, la Distance ne bouge pas et le groupe perd autre
+            chose : une arme qui tombe, une cheville qui enfle (1d6 dégâts), un sac abandonné. Avant la scène 5, elle ne
+            dépasse pas 4.
+          </p>
+          <p>
+            <strong>À 0, une patrouille les rattrape.</strong> S’ils la battent ou lui échappent, la Distance remonte à
+            2. S’ils perdent, voyez « Capturés » plus bas.
+          </p>
+        </RuleBox>
       </BookSection>
 
-      <BookSection title="The Border Hills">
+      <BookSection title="Lieux">
+        <ul>
+          <li>
+            <strong>La crête.</strong> Du rocher nu qui ne garde pas les traces. La moindre silhouette s’y découpe sur
+            le ciel.
+          </li>
+          <li>
+            <strong>La ravine.</strong> Des épineux jusqu’à la taille. On s’y cache bien si l’on supporte les griffures.
+          </li>
+          <li>
+            <strong>Le lit sec.</strong> Du sable, une marche facile, et des parois qui renvoient le son.
+          </li>
+          <li>
+            <strong>Les bornes.</strong> Une rangée de pierres peintes en rouge marque la frontière. La Légion n’a pas le
+            droit de les dépasser.
+          </li>
+          <li>
+            <strong>La tour de guet.</strong> Effondrée, elle offre une vue parfaite. Le Thalmor y pensera aussi.
+          </li>
+          <li>
+            <strong>Le goulet.</strong> Deux dalles inclinées, un passage pour une seule personne, un bloc en équilibre.
+          </li>
+        </ul>
+      </BookSection>
+
+      <BookSection title="Scènes">
+        <BookHeading>1. Trois routes</BookHeading>
         <p>
-          Hammerfell’s border country is beautiful in the way a blade is beautiful. Rocky slopes that punish weak
-          ankles, scrub that tears at cloth, narrow cuts in the land where you can vanish for a moment if you choose
-          the right line. Dry riverbeds that look like safety until you remember they carry sound. Ridges that promise
-          distance and deliver silhouettes. The sky is huge, the stars cold, the moon indifferent. Even the wind feels
-          like it is taking sides.
+          Laissez une minute aux joueurs pour choisir. Le groupe reste ensemble, et la route décide de la suite.
+        </p>
+        <ul>
+          <li>
+            <strong>La crête</strong> fait gagner 2 de Distance en cas de réussite. Mais on les aura vus : le test de la scène 3 passe à DD 13.
+          </li>
+          <li>
+            <strong>La ravine</strong> fait passer sous le poste de Larethil. En cas de réussite, les PJ surprennent la
+            conversation de la scène 3 sans avoir à la chercher.
+          </li>
+          <li>
+            <strong>Le lit sec</strong> est le chemin le plus sûr et le plus long. Personne n’aura le temps de souffler
+            avant l’aube : pas de Santé ni de Magie rendues cette nuit.
+          </li>
+        </ul>
+        <p>
+          Demandez qui garde son armure lourde. Elle coûte -2 en Furtivité toute la nuit. Un PJ qui prend le temps
+          d’envelopper les boucles de tissu supprime ce malus pour une scène.
+        </p>
+        <Replique de={<Pnj slug="srifa">S’rifa</Pnj>}>
+          « Ils courent mieux que vous. Celle-ci propose de réfléchir mieux qu’eux. »
+        </Replique>
+
+        <BookHeading>2. Les premiers poursuivants</BookHeading>
+        <p>
+          Une forme apparaît derrière eux, puis une deuxième. <strong>Si la Légion est de la partie</strong>, ses quatre
+          soldats arrivent les premiers. On peut courir jusqu’aux bornes rouges : ils s’arrêtent là, car entrer armés en
+          Lenclume serait un acte de guerre. Un PJ dont le Savoir porte sur la politique ou la guerre le sait sans
+          test. On peut aussi les lancer sur le Thalmor, en leur montrant qui a brûlé le fort (Discours DD 12). Les
+          deux solutions font gagner 1 de Distance. La seconde coûte la vie à un ou deux d’entre eux, et on entend le
+          combat.
         </p>
         <p>
-          There are places that feel like shelter and become traps if you stay too long. A shallow cave that smells of
-          old animal and damp stone, safe for five minutes, deadly if you make it home. A half collapsed watchtower on a
-          rise, offering a view and the bones of a trap, also offering a silhouette for anyone looking up. A stand of
-          thorn scrub thick enough to hide you if you can endure the cuts without making a sound. A narrow pass between
-          two slabs of rock where one person can hold off three for a moment, and then everyone has to decide what that
-          moment is worth.
+          <strong>Si le Thalmor est seul</strong>, deux éclaireurs testent le terrain. Un bruit lancé sur l’autre
+          versant (sort mineur d’Illusion, DD 10) les éloigne et fait gagner 1 de Distance. Une embuscade est possible.
+          Elle rapporte une cape elfique, qui servira au scénario 3, et réduit la Distance de 1.
+        </p>
+
+        <BookHeading>3. Le ratissage</BookHeading>
+        <p>
+          Le Thalmor cesse de courir. Un groupe prend les hauteurs, un autre les creux, et ils avancent l’un vers
+          l’autre. Les PJ doivent se terrer. C’est un test de groupe : la moitié doit réussir. Un PJ immobile entend
+          Larethil passer à dix pas avec <Pnj slug="operative-elyndor">Elyndor</Pnj>, ou avec un officier si celui-ci est
+          mort.
+        </p>
+        <Replique de={<Pnj slug="justiciar-larethil">Larethil</Pnj>}>
+          « S’ils l’ont sur eux, ils ne voient pas le matin. S’ils ne l’ont pas, je veux savoir ce qu’ils ont lu. »
+        </Replique>
+        <p>
+          Ils apprennent trois choses : le dossier compte trois feuillets, un avis de recherche part déjà vers les
+          villages, et la justicière rappelle ses hommes au lever du soleil. Rester écouter plus longtemps donne aussi
+          le nom de celui qui attend le dossier, « l’archimage Sul », et coûte 1 de Distance.
+        </p>
+
+        <BookHeading>4. Fenn</BookHeading>
+        <ALire>
+          <p>
+            Un buisson d’épines respire. Dedans, un garçon en tunique de la Légion se mord le poing pour ne pas faire de
+            bruit. Sa cheville est tournée dans le mauvais sens. Dans l’autre main, il serre une petite clé.
+          </p>
+        </ALire>
+        <p>
+          Fenn a dix-sept ans, il est né à Puits-Maigre, le village d’en bas, et il a déserté aux premiers cris. La clé ouvre les fers du fort : il voulait libérer un ami
+          détenu et n’a pas osé redescendre. Le sifflet le plus proche est à deux cents pas.
+        </p>
+        <ul>
+          <li>
+            <strong>L’aider.</strong> Il connaît un creux à l’abri du vent où passer l’aube. Au scénario 3, le guetteur
+            du village reconnaîtra le gamin et baissera sa lance.
+          </li>
+          <li>
+            <strong>Prendre la clé et partir.</strong> Le groupe gagne 1 de Distance. Le Thalmor trouvera Fenn, et Fenn
+            parlera.
+          </li>
+          <li>
+            <strong>S’en servir d’appât.</strong> Le groupe gagne 2 de Distance. Si S’rifa est là, elle ne donne plus son +2 de toute la nuit.
+          </li>
+        </ul>
+
+        <BookHeading>5. Le goulet</BookHeading>
+        <p>
+          C’est la meilleure occasion de casser la poursuite. Demandez au groupe un seul plan et un seul test, avec une
+          compétence qui lui correspond : faire basculer le bloc (Athlétisme), effacer les traces et en ouvrir de
+          fausses (Survie), projeter leurs silhouettes sur une autre crête (Illusion). Si un PJ propose de retenir
+          l’ennemi seul, accordez +2 au test : il se bat trois tours contre un vétéran avant de rejoindre les autres.
+        </p>
+
+        <BookHeading>6. Le creux de l’aube</BookHeading>
+        <p>
+          Le ciel blanchit, et les sifflets s’éloignent. Les PJ peuvent enfin parler. Proposez à chaque joueur de poser
+          une question au personnage de son voisin : c’est ici que le groupe se forme. C’est aussi le premier moment
+          calme pour ouvrir le dossier.
+        </p>
+        <p>
+          Puis S’rifa se lève et part devant, pour voir si Puits-Maigre est sûr. Si elle a tiré un
+          feuillet du dossier, un PJ peut remarquer qu’elle tâte sans cesse sa doublure (Perception DD 12). Prise sur le
+          fait, elle le rend contre une faveur à venir.
+        </p>
+        <Replique de={<Pnj slug="srifa">S’rifa</Pnj>}>
+          « Ne fêtez rien. Et ne dites pas encore vos noms. Le matin, c’est l’heure où les gens posent des questions. »
+        </Replique>
+      </BookSection>
+
+      <EnJeu
+        tests={[
+          {
+            situation: 'Prendre la crête',
+            competence: 'Athlétisme',
+            dd: 12,
+            reussite: 'Distance +2, mais les silhouettes ont été vues : le ratissage passe à DD 13.',
+            echec: 'Un archer tire. Distance -1, et 1d8 dégâts pour le dernier de la file.'
+          },
+          {
+            situation: 'Descendre dans la ravine',
+            competence: 'Furtivité',
+            dd: 12,
+            reussite: 'Distance +1, et les PJ entendent la conversation de Larethil sans aucun risque.',
+            echec: 'Un pan de terre s’effondre. Distance -1, et les épines prennent un objet que le Thalmor trouvera.'
+          },
+          {
+            situation: 'Suivre le lit sec',
+            competence: 'Survie',
+            dd: 10,
+            reussite: 'Distance +1. Le groupe arrivera fatigué et sans avoir soufflé.',
+            echec: 'Un bras mort, demi-tour. Distance -1, et des pas résonnent dans les parois.'
+          },
+          {
+            situation: 'Échapper au ratissage (test de groupe)',
+            competence: 'Furtivité ou Survie',
+            dd: 12,
+            reussite: 'La torche s’arrête, puis repart. Distance +1.',
+            echec: 'Un éclaireur seul leur tombe dessus. Il faut le faire taire en deux tours, ou perdre 1 de Distance.'
+          },
+          {
+            situation: 'Remettre Fenn debout',
+            competence: 'Guérison ou Survie',
+            dd: 10,
+            reussite: 'Il serre les dents et suit le rythme.',
+            echec: 'Il crie. Il peut marcher, mais la Distance baisse de 1.'
+          },
+          {
+            situation: 'Casser la poursuite au goulet',
+            competence: 'Selon le plan',
+            dd: 12,
+            reussite: 'Distance +2. Le Thalmor s’arrête, discute et repart du mauvais côté.',
+            echec: 'Le plan tourne court. Distance -1, et l’auteur du plan prend 1d6 dégâts.'
+          }
+        ]}
+      />
+
+      <Adversaires
+        titre="La patrouille (pour quatre PJ)"
+        liste={[
+          { nom: 'Vétéran du Thalmor', nombre: '1', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Siffle pour appeler. Au quatrième tour, deux éclaireurs arrivent.' },
+          { nom: 'Éclaireur', nombre: '2 ou 3', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Cherche à immobiliser. Fuit à la moitié de sa Santé.' },
+          { nom: 'Légionnaire de Brisegrès', nombre: '4, si Varo est hostile', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Ne dépasse pas les bornes rouges. Se rend facilement.' }
+        ]}
+      />
+
+      <BookSection title="Capturés">
+        <p>
+          Le Thalmor veut des réponses et garde les PJ en vie. On leur met les fers du fort, pour les faire passer pour
+          des prisonniers de la Légion. Ils perdent leur équipement et le dossier. Une demi-heure avant l’aube, un seul
+          soldat les surveille, et quelqu’un ouvre leurs liens : Fenn, revenu avec sa clé, s’ils l’ont aidé, S’rifa dans les
+          autres cas. Si les deux manquent, laissez-leur un test de Crochetage DD 12, dont l’échec réveille le soldat.
+          Ils s’enfuient avec leurs vêtements, une arme volée et le feuillet de la ruine, que leur sauveur a sorti de
+          l’étui. Ammar, s’il était là, a déjà été emmené.
         </p>
       </BookSection>
 
-      <BookSection title="How to Run It">
+      <BookSection title="Fin et suites">
+        <p>La Distance finale fixe le temps dont les PJ disposeront à Puits-Maigre, compté en demi-heures.</p>
+        <ul>
+          <li>
+            <strong>5 :</strong> semés pour de bon. Trois heures, soit six crans.
+          </li>
+          <li>
+            <strong>3 ou 4 :</strong> leurs traces descendent vers le village. Cinq crans.
+          </li>
+          <li>
+            <strong>1 ou 2, ou après une capture :</strong> les éclaireurs ont déjà changé de vêtements. Quatre crans.
+          </li>
+        </ul>
         <p>
-          Do not run this as a straight chase with a single finish line. Run it as a tightening rhythm: sprint, hide,
-          listen, move, gamble, breathe, then sprint again. The pursuers do not need to be visible constantly. They
-          need to be inevitable. A distant torch glow that should not be there. The snap of a branch where nobody
-          should be standing. A patrol call answered too quickly. The sense that someone is close enough to be quiet.
-          Use skill checks as pressure valves rather than puzzles. When a player succeeds, let it move them forward
-          quickly and change the shape of the pursuit in their favor. When they fail, do not stop the story. Add
-          complications: exhaustion, a wrong turn, noise, a dropped item, a minor injury, a patrol that was not supposed
-          to be there. Make the land harsher, make the pursuers closer, make the dawn more dangerous than the dark.
-          Keep the outcome focused on separation, not triumph. They do not need to defeat the hunt tonight. They only
-          need to survive it.
+          Notez aussi le sort de Fenn, la présence d’une cape elfique et qui détient quels feuillets. Chaque PJ gagne +1
+          dans une compétence utilisée avec enjeu.
         </p>
       </BookSection>
-
-      <BookSection title="Play Sequence (Beats)">
-        <h3 className="text-xl font-bold mt-2">Beat 1: The Open Ground</h3>
-        <p>
-          The first stretch is the cruelest because it is simple. The fort is behind them, the hills ahead, and the
-          space between is exposed. Breath clouds in the cold. Metal buckles click if they do not bind them. If anyone
-          looks back, they can see torchlight beginning to organize, not scattered panic anymore, but lines. If you want
-          a hard opening choice, make them pick a route quickly: the ridge for speed and visibility, the gully for cover
-          and slower footing, the dry wash for a clean line that carries sound.
-        </p>
-        <p>
-          Let them feel the cost of gear. Heavy armor buys protection and steals silence. A stolen helm saves a life and
-          makes a head turn in moonlight. Make them decide what they keep.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 2: First Contact</h3>
-        <p>
-          The pursuers become real. Not a roar, not a swarm, a small shape on a ridge behind them, then two. A call. A
-          reply. The hunt begins to take structure. If it is the Imperials, they are loud, angry, human, they shout
-          names they do not know and threats they cannot afford to keep. If it is the Thalmor, it is quieter, colder,
-          and more frightening for that. Their voices do not rise. Their signals are minimal. Their confidence is the
-          sound.
-        </p>
-        <p>
-          Offer the players a quick win that still costs something. They can sprint and widen the gap, but burn
-          stamina. They can hide and risk being swept, but save breath. They can use Illusion to throw a sound to the
-          wrong hillside, but leave a taste in the air that sharp minds can follow.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 3: The Land as a Weapon</h3>
-        <p>
-          This is where the border hills stop being scenery and become a tool. Let Survival matter. Stony ground that
-          does not hold prints. Windward slopes that carry scent away. A thin goat trail that breaks line of sight if
-          they can trust their feet. A place where they can smear dust over bright metal, wrap cloth around buckles,
-          and become less visible.
-        </p>
-        <p>
-          If they do it well, reward them with something palpable: the patrol passes within earshot and does not
-          notice. A torch pauses, then moves on. The party gets one full minute of silence, and it feels like a
-          miracle.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 4: The Sweep</h3>
-        <p>
-          Make the pursuers change tactics. They stop chasing straight and start sweeping. They split. One group takes
-          the ridge, one group takes the low ground, and suddenly hiding becomes harder because there is no single
-          direction to fear. This is where Stealth and Perception are king. The party needs to read the land and read
-          the hunters, notice the torch that is too steady, the quiet shape that does not belong, the absence of sound
-          that means someone is close.
-        </p>
-        <p>
-          If you want tension without combat, let them hear a conversation they were not meant to hear. A name. A
-          directive. A detail that proves the Thalmor knows more than it should.
-        </p>
-
-        <Quote>
-          <N slug="justiciar-larethil">Justiciar Larethil</N> : “If they carry it, they do not reach morning.”
-        </Quote>
-
-        <h3 className="text-xl font-bold mt-6">Beat 5: The Hard Choice</h3>
-        <p>
-          Put a human problem in the middle of the chase. Someone stumbles. Someone bleeds. Someone is too exhausted
-          to climb. Or they find a terrified deserter from the fort, hiding under thorn scrub, clutching a key and
-          shaking. Helping costs time. Leaving costs something quieter. Either way, the hunt closes in.
-        </p>
-        <p>
-          If the party chooses speed, let them gain distance but lose something: a dropped pack, a discarded piece of
-          armor, the sound of a friend’s breath turning ragged. If they choose mercy, let it matter: the deserter
-          becomes a guide to a hidden hollow, or the wounded soldier later becomes the witness who tells the wrong
-          people they are alive.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 6: The Break in the Pattern</h3>
-        <p>
-          Give them one chance to break the hunt cleanly. A narrow pass where one person can delay the pursuers for a
-          heartbeat. A fallen boulder they can shove to block a path. A brief storm gust that wipes tracks. A simple
-          Illusion that makes their silhouettes appear on the wrong ridge for a single crucial moment.
-        </p>
-        <p>
-          Make it feel like a gamble, not a trick. If it works, the pursuit does not end, it shifts. The pursuers lose
-          certainty. They slow to search. They argue. They reorganize. That is the prize: confusion, bought with risk.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 7: The Dawn Hollow</h3>
-        <p>
-          End the pursuit the moment they are out, not safe, just out. Dawn thins the darkness. The hills take on
-          bruised color. With light comes the next danger: witnesses, roads, villages, posters, names. The party finds
-          a hollow between rocks where the wind covers sound, or a fold of land where they cannot be seen from above.
-          For the first time since the fort, they can breathe without hearing boots behind them.
-        </p>
-        <p>
-          If they carry the sealed dossier, let the wax feel warm from body heat and wrong in the hand, like a living
-          thing. If they do not, let them hear the calm cadence of Thalmor voices in memory and understand they escaped
-          something that was never meant to leave witnesses.
-        </p>
-        <Quote>
-          <N slug="srifa">S’rifa</N> : “Do not celebrate. Do not speak your names yet. Morning is when the world starts
-          asking questions.”
-        </Quote>
-      </BookSection>
-
-      <ScenarioPager currentHref="/campagne/scenarios/act-i/the-pursuit" />
-    </BookPage>
+    </ScenarioPage>
   )
 }
-

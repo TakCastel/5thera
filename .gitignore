@@ -29,3 +29,5 @@ logs
 .env
 .env.*
 !.env.example
+# Œuvres téléchargées par npm run images
+public/assets/art/

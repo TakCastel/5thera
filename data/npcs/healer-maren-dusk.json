@@ -1,29 +1,66 @@
 {
   "slug": "healer-maren-dusk",
-  "name": "Healer Maren Dusk",
-  "race": "Imperial",
-  "faction": "Temple of Mara",
-  "roles": ["Healer", "Temple attendant", "Quiet confidant"],
-  "firstAppearance": { "act": "II", "location": "Great City (temple clinic / back rooms)" },
-  "summary": "A city healer who has learned that bandages are currency and silence is protection. Maren treats first, asks later—and can tell when a wound came from steel, panic, or controlled magic.",
-  "appearance": "Simple robes, clean hands, tired eyes, a calm voice that doesn’t rush.",
-  "personality": ["Steady", "Compassionate but practical", "Observant"],
-  "goals": ["Keep people alive", "Keep the temple out of politics", "Prevent violence from spilling into her care"],
+  "name": "Guérisseuse Maren Dusk",
+  "race": "Impériale",
+  "faction": "Temple de Mara",
+  "roles": [
+    "Guérisseuse",
+    "Servante du temple"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Grande ville (dispensaire de Mara)"
+  },
+  "summary": "Elle soigne d’abord et demande ensuite, quand elle demande. Maren sait reconnaître une blessure d’épée, une chute dans la panique et le travail d’un mage appliqué.",
+  "appearance": "Robe simple, mains propres, yeux fatigués.",
+  "voix": "Calme et sans hâte, avec des ordres pratiques : tenez ça, respirez, ne regardez pas.",
+  "personality": [
+    "Solide",
+    "Compatissante mais réaliste",
+    "Observatrice"
+  ],
+  "goals": [
+    "Garder les gens en vie",
+    "Tenir le temple hors de la politique",
+    "Empêcher la violence d’entrer dans son dispensaire"
+  ],
   "secrets": [
-    "She has treated victims of ‘foreign inspections.’",
-    "She recognizes certain Thalmor magic signatures by their aftermath."
+    "Elle a soigné des gens interrogés par les « inspecteurs ».",
+    "Elle a noté leurs noms dans un carnet caché sous l’autel."
   ],
   "useInPlay": [
-    "Stabilizes the party and offers social cover.",
-    "Can point out that the enemy’s work is ‘clean’—and therefore deliberate."
+    "Elle soigne une Blessure par nuit, sans test, et offre un lit sans demander de nom.",
+    "Elle accepte de cacher Sera ou Kesta, une à la fois."
   ],
   "hooks": [
-    "Asks the PCs to escort medicine to a poorer district.",
-    "Warns them a ‘polite visitor’ has been asking about bruises that don’t match bandit work."
+    "Elle demande aux PJ de porter des remèdes dans un quartier pauvre où la garde ne va plus.",
+    "Un visiteur courtois l’interroge sur ses patients. Elle voudrait savoir qui c’est."
   ],
   "connections": [
-    { "slug": "sister-anara", "relation": "same faith", "note": "They would recognize each other by the work." }
+    {
+      "slug": "sister-anara",
+      "relation": "même foi",
+      "note": "Elles ne se connaissent que par lettres."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "questionnée par lui",
+      "note": "Elle lui répond avec des noms de morts."
+    },
+    {
+      "slug": "apprentice-sera-linne",
+      "relation": "peut la cacher",
+      "note": "Si les PJ la lui amènent, elle ne pose qu’une question : êtes-vous blessée ?"
+    }
   ],
-  "tags": ["Act II", "City", "Temple of Mara", "Social"]
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Acte II",
+    "Ville",
+    "Temple de Mara",
+    "Social"
+  ]
 }
-

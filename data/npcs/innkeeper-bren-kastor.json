@@ -1,30 +1,65 @@
 {
   "slug": "innkeeper-bren-kastor",
   "name": "Bren Kastor",
-  "race": "Imperial",
-  "faction": "Local",
-  "roles": ["Innkeeper", "Discretion seller"],
-  "firstAppearance": { "act": "II", "location": "Great City (tavern common room)" },
-  "summary": "An innkeeper who survives by knowing when not to know. Bren negotiates instead of pleading, and he values quiet solutions because quiet keeps doors open.",
-  "appearance": "Apron stained with stew, steady hands, eyes that measure trouble like weather.",
-  "personality": ["Practical", "Cautious", "Capable of kindness on his terms"],
-  "goals": ["Keep his inn open", "Avoid guard attention", "Protect regulars from becoming evidence"],
+  "race": "Impérial",
+  "faction": "Habitants de la ville",
+  "roles": [
+    "Aubergiste de la Lanterne sourde"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Grande ville (auberge de la Lanterne sourde)"
+  },
+  "summary": "Il a survécu en choisissant ce qu’il préférait ne pas savoir. Bren négocie tout, y compris les services qu’il demande, et garde sa meilleure chambre pour les gens discrets.",
+  "appearance": "Tablier taché de ragoût, mains sûres. Il regarde entrer les ennuis comme d’autres regardent le ciel.",
+  "voix": "Posé, un peu bourru. Il parle en essuyant quelque chose et s’arrête d’essuyer quand c’est grave.",
+  "personality": [
+    "Pratique",
+    "Prudent",
+    "Gentil, à ses conditions"
+  ],
+  "goals": [
+    "Garder son auberge ouverte",
+    "Éviter la garde",
+    "Protéger ses habitués"
+  ],
   "secrets": [
-    "Someone has been paying for rumors about newcomers.",
-    "His back door has been used for meetings he never agreed to host."
+    "Quelqu’un paie pour des ragots sur les nouveaux venus. Il l’a su tard et n’a rien dit.",
+    "Sa porte de derrière sert à des rendez-vous qu’il n’a jamais autorisés."
   ],
   "useInPlay": [
-    "Provides shelter and leverage.",
-    "Can introduce the PCs to contacts if they prove they can work quietly."
+    "Il offre le gîte, et le travail B.",
+    "Si les PJ règlent l’affaire sans bruit, il leur garde une chambre qui n’apparaît pas dans ses comptes."
   ],
   "hooks": [
-    "Offers a room and coin for a quiet investigation.",
-    "Can point to a bookshop or clerk who hears the right whispers."
+    "Il propose une chambre, le couvert et cinquante septims pour une enquête discrète.",
+    "Il peut envoyer les PJ chez Nahla s’ils ont manqué Pip."
   ],
   "connections": [
-    { "slug": "tavern-runner-pip", "relation": "employs", "note": "Pip runs messages and learns too much." },
-    { "slug": "bookseller-nahla-bint-sahir", "relation": "knows", "note": "Nahla’s customers drink here before they decide." }
+    {
+      "slug": "tavern-runner-pip",
+      "relation": "l’emploie",
+      "note": "Il lui garde toujours un bol de soupe."
+    },
+    {
+      "slug": "thief-kesta-rook",
+      "relation": "volé par elle",
+      "note": "Il la prend pour une cliente timide."
+    },
+    {
+      "slug": "bookseller-nahla-bint-sahir",
+      "relation": "la connaît",
+      "note": "Ses clients viennent boire chez lui avant de se décider."
+    }
   ],
-  "tags": ["Act II", "City", "Social", "Refuge (temporary)"]
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Acte II",
+    "Ville",
+    "Social",
+    "Refuge temporaire"
+  ]
 }
-

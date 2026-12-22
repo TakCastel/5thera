@@ -1,21 +1,68 @@
 {
   "slug": "mercenary-archer-tomas-rell",
   "name": "Tomas Rell",
-  "race": "Nord",
-  "faction": "Independent",
-  "roles": ["Archer", "Overwatch"],
-  "firstAppearance": { "act": "II", "location": "High ground above the ambush site" },
-  "summary": "An archer who fights like a job, not like a story. Tomas stays high, stays patient, and pressures whoever looks like they’re carrying the prize.",
-  "appearance": "Worn bow, oiled string, muted cloak, a steady gaze that doesn’t waste arrows.",
-  "personality": ["Patient", "Coldly professional", "Not interested in speeches"],
-  "goals": ["Control the choke point", "Prevent escape", "Get paid and leave"],
-  "secrets": ["He has orders to avoid killing unless the carrier runs."],
-  "useInPlay": [
-    "Makes the terrain matter immediately.",
-    "Forces the party to decide between cover and speed."
+  "race": "Nordique",
+  "faction": "Indépendant",
+  "roles": [
+    "Archer",
+    "Guetteur"
   ],
-  "hooks": ["If he survives, he can be recognized later by a distinctive fletching pattern."],
-  "connections": [{ "slug": "mercenary-captain-cassian-vel", "relation": "under", "note": "Works clean, gets paid." }],
-  "tags": ["Act II", "Antagonist", "Ambush", "Ranged"]
+  "firstAppearance": {
+    "act": "II",
+    "location": "Une corniche au-dessus du goulet, près de l’Airain creux"
+  },
+  "summary": "Tomas tire à l’arc comme d’autres rabotent des planches. Il s’installe en hauteur, attend, et vise les jambes de celui qui porte le butin. Il croit travailler pour un capitaine qui ne tue pas sans raison.",
+  "appearance": "Un arc usé à la poignée, une corde huilée, une cape couleur de pierre. Ses flèches sont empennées de deux plumes grises et d’une rousse.",
+  "personality": [
+    "Patient",
+    "Froid pendant le travail",
+    "Mal à l’aise devant les discours"
+  ],
+  "goals": [
+    "Tenir le passage",
+    "Empêcher le porteur de fuir",
+    "Être payé et rentrer avant la neige"
+  ],
+  "secrets": [
+    "Il a pour consigne de ne tuer personne, sauf si le porteur s’enfuit. Il ignore l’ordre de ne laisser aucun témoin.",
+    "Il pose un jeton de laiton sous une pierre pour régler son tir. Le déplacer lui fait rater sa première flèche."
+  ],
+  "useInPlay": [
+    "Il oblige les joueurs à penser au couvert dès le premier tour.",
+    "Au contact, il jette son arc et se rend.",
+    "Si l’ordre de Cassian est lu à voix haute, il baisse son arme."
+  ],
+  "hooks": [
+    "Son empennage se reconnaît. Une flèche à la plume rousse, plus tard, prévient les PJ ou les menace.",
+    "Épargné, il paie sa dette une fois : un avertissement glissé dans une auberge."
+  ],
+  "connections": [
+    {
+      "slug": "mercenary-captain-cassian-vel",
+      "relation": "sous ses ordres",
+      "note": "Six ans de contrats, et aucun mensonge jusqu’ici."
+    },
+    {
+      "slug": "mercenary-mage-linneve",
+      "relation": "équipière",
+      "note": "Il se plaint de sa fumée à chaque contrat."
+    }
+  ],
+  "tags": [
+    "Acte II",
+    "Antagoniste",
+    "Embuscade",
+    "Archer"
+  ],
+  "stats": {
+    "garde": 12,
+    "attaque": 13,
+    "sante": 12,
+    "degats": "1d8",
+    "note": "En hauteur, +2 en Garde contre les tirs. Vise le porteur, dans les jambes."
+  },
+  "voix": "Parle peu, à voix basse, et répond souvent par un chiffre : une distance, un prix, un nombre de flèches.",
+  "scenarios": [
+    "act-ii/courtesy-of-steel"
+  ]
 }
-

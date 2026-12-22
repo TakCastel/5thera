@@ -1,30 +1,79 @@
 {
   "slug": "guide-yara-stonepath",
   "name": "Yara Stonepath",
-  "race": "Redguard",
-  "faction": "Independent",
-  "roles": ["Mountain guide", "Fixer (routes)"],
-  "firstAppearance": { "act": "II", "location": "Mountain approach to the Hollow Brass" },
-  "summary": "A mountain guide who sells routes, not courage. Yara knows where sound carries too far, where rockfalls happen, and where patrols like to camp. She is helpful without being sentimental.",
-  "appearance": "Sand-worn cloak, wrapped hands, a coil of rope that looks like it has been used too often, calm eyes that measure weather and people the same way.",
-  "personality": ["Practical", "Blunt", "Risk-aware"],
-  "goals": ["Get paid", "Get back alive", "Avoid becoming evidence for anyone"],
+  "race": "Rougegarde",
+  "faction": "Indépendante",
+  "roles": [
+    "Guide de montagne",
+    "Passeuse"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Le vieux chemin des mines, au-dessus de la borne sept"
+  },
+  "summary": "Yara vend des itinéraires et laisse le courage à ses clients. Elle sait où le son porte trop loin, où la roche se détache et où les patrouilles aiment camper. Elle aide sans s’attendrir et ne descend jamais dans une ruine.",
+  "appearance": "Une cape râpée par le sable, des bandes de toile autour des mains, une corde teinte en bleu à l’épaule. Elle regarde les gens et la météo avec la même attention.",
+  "personality": [
+    "Pratique",
+    "Brusque",
+    "Mesure le risque avant le salaire"
+  ],
+  "goals": [
+    "Être payée",
+    "Rentrer entière",
+    "Ne servir de preuve à personne"
+  ],
   "secrets": [
-    "She has seen fine-gloved ‘inspectors’ hiring guides for the same ridge.",
-    "She knows a second approach route that avoids obvious passes."
+    "Des « inspecteurs » aux gants fins ont voulu l’engager pour cette même crête. Elle a refusé, et trois autres guides ont accepté à sa place.",
+    "Elle connaît une descente par l’éboulis que personne d’autre n’utilise."
   ],
   "useInPlay": [
-    "Provides grounding on the approach and a voice that warns without lecturing.",
-    "Can introduce tension by noticing signs of recent passage."
+    "Elle montre les deux lunes rapprochées la veille de la descente : c’est un indice pour l’Atelier du Cœur.",
+    "Payée pour guetter, elle coupe sa corde bleue si des mercenaires arrivent au puits.",
+    "Libre, elle donne +2 pour fuir par l’éboulis."
   ],
   "hooks": [
-    "She can point to a hidden camp site used by other expeditions.",
-    "If treated well, she becomes a recurring route contact."
+    "Elle se reproche la mort des guides. Les PJ qui ramènent le survivant ne paieront plus jamais ses services.",
+    "Bien traitée, elle devient leur contact pour toutes les routes de montagne."
   ],
   "connections": [
-    { "slug": "factor-salim-jarin", "relation": "business", "note": "He knows who can move people quietly." },
-    { "slug": "agent-vaelor", "relation": "avoids", "note": "She knows when a question is a trap." }
+    {
+      "slug": "factor-salim-jarin",
+      "relation": "affaires",
+      "note": "Il sait qui peut faire voyager des gens sans bruit."
+    },
+    {
+      "slug": "archivist-celinne-fairmont",
+      "relation": "affaires",
+      "note": "Elle lui achète des relevés de sentiers, toujours d’avance."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "évite",
+      "note": "Elle reconnaît une question piégée."
+    },
+    {
+      "slug": "mercenary-captain-cassian-vel",
+      "relation": "prisonnière possible",
+      "note": "S’il la capture, il la traite correctement et s’en sert quand même."
+    }
   ],
-  "tags": ["Act II", "Travel", "Dungeon", "Guide"]
+  "tags": [
+    "Acte II",
+    "Voyage",
+    "Donjon",
+    "Guide"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "Fuit dès qu’elle peut. Une fronde et un couteau à corde."
+  },
+  "voix": "Phrases courtes, au présent, sans jamais finir par une politesse. Elle regarde le ciel avant de répondre.",
+  "scenarios": [
+    "act-ii/the-hollow-brass",
+    "act-ii/courtesy-of-steel"
+  ]
 }
-

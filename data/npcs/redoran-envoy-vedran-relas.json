@@ -1,29 +1,75 @@
 {
   "slug": "redoran-envoy-vedran-relas",
   "name": "Vedran Relas",
-  "race": "Dunmer",
-  "faction": "House Redoran",
-  "roles": ["Great House envoy", "Political trader", "Dwemer-savvy patron"],
-  "firstAppearance": { "act": "III", "location": "Imperial City (foreign delegations / correspondence)" },
-  "summary": "A Great House envoy who treats Dwemer knowledge as both heritage and weapon. Vedran offers specialists, artifacts, and eastern cover—but the price is entanglement in House politics, where favors never stay simple.",
-  "appearance": "Dark silk under travel leathers, a signet ring worn openly, calm posture that reads as challenge in any room.",
-  "personality": ["Proud", "Controlled", "Politically sharp"],
-  "goals": ["Increase House prestige", "Control Dwemer narrative", "Keep the Empire from monopolizing eastern leverage"],
+  "race": "Elfe noir (Dunmer)",
+  "faction": "Maison Redoran",
+  "roles": [
+    "Émissaire d’une Grande Maison",
+    "Commanditaire",
+    "Connaisseur des Dwemers"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "Cité impériale, délégations étrangères"
+  },
+  "summary": "Vedran représente une Maison qui vit depuis des siècles à côté des ruines dwemers. Il offre des spécialistes, des passeurs et un comptoir sûr. En échange, les PJ entrent dans les affaires de Morrowind, où une faveur se rend rarement au prix convenu.",
+  "appearance": "Soie sombre sous un cuir de voyage, chevalière portée bien en vue. Il se tient comme s’il attendait un duel.",
+  "voix": "Grave et sec. Il répond aux insultes par une anecdote sur quelqu’un qui a essayé la même.",
+  "personality": [
+    "Fier",
+    "Maître de lui",
+    "Fidèle à la parole donnée, au mot près"
+  ],
+  "goals": [
+    "Grandir le nom de sa Maison",
+    "Rapporter les restes du colosse en Morrowind",
+    "Empêcher l’Empire de s’approprier seul l’héritage dwemer"
+  ],
   "secrets": [
-    "He has contacts who can move ‘salvage’ quietly through border routes.",
-    "He is willing to trade information to a rival House if it buys advantage."
+    "Ses passeurs font déjà sortir de la « ferraille » dwemer par Cheydinhal.",
+    "Il a promis des résultats à ses anciens. S’il rentre les mains vides, il perdra sa charge."
   ],
   "useInPlay": [
-    "A non-Imperial patron option that broadens the campaign’s political palette.",
-    "Introduces House obligations, rivalries, and alternative logistics."
+    "Demande : une copie complète du journal dwemer. Offre : des spécialistes, des passeurs et un comptoir près de Cheydinhal. Ligne rouge : une copie falsifiée.",
+    "Il est le premier à dire que les pièces d’Alinor sont celles d’un corps."
   ],
   "hooks": [
-    "He requests a copy of a specific journal section in exchange for a Dwemer specialist.",
-    "He can direct the party toward an eastern ruin rumored to contain refined aetherium."
+    "S’il découvre une page manquante, il réclame réparation, en public et selon les formes.",
+    "Il connaît quelqu’un qui a vu une jambe de laiton traverser le brouillard, et qui a cessé de dormir."
   ],
   "connections": [
-    { "slug": "guide-yara-stonepath", "relation": "heard of", "note": "Knows guides are the first layer of any expedition." }
+    {
+      "slug": "legate-serena-aquilios",
+      "relation": "adversaire courtois",
+      "note": "Il veut la copie qu’elle interdit."
+    },
+    {
+      "slug": "guide-yara-stonepath",
+      "relation": "a entendu parler de",
+      "note": "Il juge une expédition à son guide."
+    }
   ],
-  "tags": ["Act III", "Morrowind", "Great House", "Politics"]
+  "tags": [
+    "Acte III",
+    "Acte IV",
+    "Morrowind",
+    "Grande Maison",
+    "Commanditaire"
+  ],
+  "stats": {
+    "garde": 14,
+    "attaque": 14,
+    "sante": 22,
+    "degats": "1d8",
+    "note": "Deux attaques. Refuse de frapper un ennemi à terre."
+  },
+  "scenarios": [
+    "act-iii/the-weight-of-thrones",
+    "act-iii/the-rumor-of-walk-brass",
+    "act-iii/dawn-of-cyrodiil",
+    "act-iii/course-to-the-stars",
+    "act-iv/ash-under-a-blue-world",
+    "act-iv/the-aetherius-pylon",
+    "act-iv/resolution-activation-or-failure"
+  ]
 }
-

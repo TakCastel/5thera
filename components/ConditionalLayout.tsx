@@ -6,14 +6,9 @@ import { AppLayout } from './AppLayout'
 export function ConditionalLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() ?? ''
 
+  // Le créateur de personnage occupe toute la page, sans le menu du site.
   if (pathname.startsWith('/creation-kit')) {
-    return (
-      <div className="h-screen flex flex-col overflow-hidden app-bg">
-        <div className="flex-1 flex flex-col min-h-0 w-full overflow-hidden">
-          {children}
-        </div>
-      </div>
-    )
+    return <div className="app-bg min-h-screen">{children}</div>
   }
 
   return <AppLayout>{children}</AppLayout>

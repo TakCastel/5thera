@@ -2,29 +2,71 @@
   "slug": "riven-sloane",
   "name": "Riven Sloane",
   "race": "Breton",
-  "faction": "Independent",
-  "roles": ["Smuggler", "Observer", "Fixer (optional)"],
-  "firstAppearance": { "act": "I", "location": "Border stop (refuge) — tavern corner" },
-  "summary": "A local smuggler who recognizes the smell of ‘off-the-books’ trouble. Riven isn’t loyal to empires—only to leverage. He watches quietly, speaks once, and makes it clear he knows more than he should.",
-  "appearance": "Travel cloak that looks ordinary until you notice the hidden seams, clean hands, a calm gaze that never rushes.",
-  "personality": ["Controlled", "Cynical", "Helpful for the right price"],
-  "goals": ["Profit without attracting attention", "Stay ahead of patrols and politics", "Collect favors like coin"],
+  "faction": "Indépendant",
+  "roles": [
+    "Contrebandier",
+    "Faussaire"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Puits-Maigre, la table du coin au Seau percé"
+  },
+  "summary": "Il fait passer ce que d’autres ne veulent pas voir à la douane. Il a livré à Sentinelle des caisses fermées par un cachet à trois plumes, et l’un de ses hommes est mort pour les avoir ouvertes.",
+  "appearance": "Cape de voyage ordinaire, à condition de ne pas remarquer les coutures doubles. Mains propres, regard tranquille.",
+  "voix": "Il parle peu, une fois, et laisse le silence travailler pour lui.",
+  "personality": [
+    "Maître de lui",
+    "Cynique",
+    "Serviable, contre une dette"
+  ],
+  "goals": [
+    "Gagner sa vie sans se faire remarquer",
+    "Collectionner les faveurs",
+    "Savoir qui a payé pour ces caisses"
+  ],
   "secrets": [
-    "He has moved contraband tied to Dwemer ruins before.",
-    "He knows which travelers are Thalmor scouts even when they smile."
+    "Il a transporté des pièces dwemers et reconnaît le cachet au premier coup d’œil.",
+    "Il possède l’adresse de Celinne Fairmont et celle de Salim Jarin."
   ],
   "useInPlay": [
-    "Can point the PCs toward safe routes or discreet contacts.",
-    "Can become a recurring complication if the PCs refuse his terms."
+    "Si S’rifa manque à l’appel, c’est lui qui reconnaît le cachet et donne les deux contacts de l’acte II.",
+    "Il peut écrire un faux avis de recherche, fournir des papiers et guider les PJ vers Haltevoie."
   ],
   "hooks": [
-    "He offers cover: forged papers, a wagon slot, or a safehouse—at a cost.",
-    "He can recognize a seal and tell the PCs why it matters."
+    "Il réclamera sa faveur au pire moment : un colis à passer, un nom à taire.",
+    "Si les PJ refusent de payer leur dette, il vend l’heure de leur départ. Il leur laisse un mot d’excuse."
   ],
   "connections": [
-    { "slug": "mara-lys", "relation": "arrangement", "note": "Pays for a corner table and silence." },
-    { "slug": "caravan-master-razzir", "relation": "business", "note": "Trades routes and warnings." }
+    {
+      "slug": "mara-lys",
+      "relation": "arrangement",
+      "note": "Il paie sa table et la discrétion qui va avec."
+    },
+    {
+      "slug": "caravan-master-razzir",
+      "relation": "en affaires avec",
+      "note": "Ils échangent des routes et des avertissements."
+    },
+    {
+      "slug": "srifa",
+      "relation": "concurrente",
+      "note": "Ils se volent des clients et se rendent service."
+    }
   ],
-  "tags": ["Act I", "Refuge", "Social", "Underworld"]
+  "tags": [
+    "Acte I",
+    "Puits-Maigre",
+    "Contrebande",
+    "Contact"
+  ],
+  "scenarios": [
+    "act-i/the-refuge"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "Évite le combat. Fuit au premier sang."
+  }
 }
-

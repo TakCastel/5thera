@@ -1,342 +1,278 @@
-import { BookPage } from '@/components/BookPage'
+import { Adversaires } from '@/components/Adversaires'
+import { ALire } from '@/components/ALire'
+import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
+import { EnJeu } from '@/components/EnJeu'
+import { Pnj } from '@/components/Pnj'
+import { Replique } from '@/components/Replique'
 import { RuleBox } from '@/components/RuleBox'
-import { ScenarioPager } from '@/components/ScenarioPager'
-import { withBasePath } from '@/lib/asset'
-import Image from 'next/image'
-import Link from 'next/link'
-import type { ReactNode } from 'react'
+import { ScenarioPage } from '@/components/ScenarioPage'
+
+export const metadata = { title: 'Le Pylône d’Aetherius' }
 
 export default function Page() {
-  const N = ({ slug, children }: { slug: string; children: ReactNode }) => (
-    <Link href={`/campagne/personnages/${slug}`} className="text-amber-700 hover:underline">
-      {children}
-    </Link>
-  )
-
-  const Quote = ({ children }: { children: ReactNode }) => (
-    <div className="my-4 rounded-md border-l-4 border-amber-600 bg-stone-50 px-4 py-3 text-stone-900 dark:bg-stone-900/50 dark:text-stone-100">
-      <div className="italic leading-relaxed">{children}</div>
-    </div>
-  )
-
   return (
-    <BookPage>
-      <Link href="/campagne/scenarios/act-iv" className="text-amber-600 hover:text-amber-700 mb-4 inline-block">
-        ← Back to Act IV
-      </Link>
-
-      <h1 className="page-title-xl">The Aetherius Pylon</h1>
-
-      <div className="my-6">
-        <Image
-          src={withBasePath('/assets/quests/quest-14.png')}
-          alt="Illustration de la quête 14 — The Aetherius Pylon"
-          width={1536}
-          height={1024}
-          className="h-auto w-full rounded-lg border border-stone-200 dark:border-stone-800"
-          priority
-        />
-      </div>
-
-      <BookSection title="Opening">
+    <ScenarioPage id="act-iv/the-aetherius-pylon">
+      <BookSection title="Situation">
         <p>
-          The descent door finally yields, not with a dramatic crash but with the slow obedience of an ancient mechanism
-          deciding, reluctantly, that the moment has come. Rings of script rotate a fraction at a time. A low tone travels
-          through the stone like a distant bell heard through water. The air changes as the party steps into the deeper
-          spine of the lunar complex, colder, cleaner, threaded with that same unplaceable luminescence that has no flame
-          and no mercy. Gravity feels lighter still down here, as if the moon itself is thinning out toward the Void.
-        </p>
-        <p>
-          The corridors become more intentional. Fewer halls, more choke points. Fewer inscriptions meant for memory, more
-          markings meant for control. The architecture stops feeling like a temple and begins to feel like a device.
-          Somewhere below, the party can sense it, the thing they came for. A pressure in the teeth. A soft pull behind
-          the eyes. The feeling that the stars above are not just lights, but open wounds in a larger darkness, and that
-          this place was built to talk to them.
-        </p>
-        <p>
-          The ship’s companions remain close enough to matter, because you do not leave a heresy unattended on a moon. <N
-          slug="magister-calara-vorian">Calara</N> translates patterns into actions the way the Synod translates fear into
-          protocol. <N slug="whisper-agent-silene-noct">Silene</N> watches the angles where a late portal would appear,
-          because the Dominion is the kind of enemy that arrives after you are tired, not before.
-        </p>
-        <p>
-          If <N slug="mananaut-savant-irius-quill">Irius</N> survived the bastion, he keeps the ship’s ward readings from
-          turning into a flat line, because he supervised the build and knows which failures are noise and which ones are
-          prophecy. If he did not, Calara has to read the ship by procedure and trust that procedure can substitute for a
-          mind. <N slug="master-artificer-helvion-sarn">Helvion</N> is here only if the Void did not take him in the last
-          correction, hands on metal, making the readings physically true.
+          Au fond du complexe se dresse le Pylône d’Aetherius. L’éveiller figera le Numidium, le temps de décider de son
+          sort. L’archimage <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> arrive au même moment, avec une garde réduite.
+          Il compte se servir de la machine pour choisir, parmi toutes les histoires possibles, celle
+          où l’Empire n’a jamais existé. Les PJ doivent travailler et se battre en même temps.
         </p>
       </BookSection>
 
-      <BookSection title="Campaign Note">
-        <RuleBox title="Read aloud">
+      <ALire>
+        <p>
+          Le puits débouche sur une salle ronde dont vous ne voyez pas le plafond. Au centre s’élève une colonne de cristal et
+          de métal mêlés, pâle comme une étoile derrière la glace. De fins rayons en sortent, touchent les murs, et les
+          inscriptions s’allument à leur passage. L’un d’eux s’arrête sur vous, puis repart.
+        </p>
+      </ALire>
+
+      <BookSection title="Avant de jouer">
+        <p>Établissez combien de tours les PJ ont devant eux avant l’arrivée de Vaelion. La base est de 1. À 0, il descend le puits sur leurs talons.</p>
+        <ul>
+          <li>Ils sont entrés sans dormir au scénario 13 : +1.</li>
+          <li>Le glyphe du kynreeve est resté sur la coque : -1.</li>
+          <li>Ils ont aligné la porte et la referment derrière eux : +1.</li>
+          <li>Lucan Meroval a été pris au scénario 11 : ils attendaient cette visite et ont encombré le puits. +1.</li>
+        </ul>
+        <p>
+          Deux autres points comptent. L’ennemi joue avant tout le monde à son premier tour si la couture du cratère a été allumée avec le fragment, ou si le Thalmor a obtenu la tablette ou sa copie au scénario 7 : Vaelion a étudié la route et le plan des lieux. Si le Domaine a obtenu du verre de garde au scénario 11, l’Oiseau du soleil tirera deux
+          fois.
+        </p>
+        <RuleBox title="Ce que fait chaque allié" label="Règle">
+          <p>Un allié présent agit une fois dans la scène, quand un joueur le lui demande.</p>
+          <ul>
+            <li>
+              <Pnj slug="magister-calara-vorian">Calara</Pnj> : une réussite offerte en résonance.
+            </li>
+            <li>
+              <Pnj slug="master-artificer-helvion-sarn">Helvion</Pnj> : une réussite offerte en mécanique.
+            </li>
+            <li>
+              <Pnj slug="redoran-envoy-vedran-relas">Vedran</Pnj> : il occupe un garde jusqu’à la fin du combat.
+            </li>
+            <li>
+              <Pnj slug="whisper-agent-silene-noct">Silene</Pnj> : elle surveille le portail (scène 4).
+            </li>
+            <li>
+              <Pnj slug="mananaut-savant-irius-quill">Irius</Pnj>, resté au vaisseau : sa voix passe par le fragment, que le
+              cœur du navire fait chanter. +2 à un test de Sang-froid.
+            </li>
+          </ul>
+        </RuleBox>
+      </BookSection>
+
+      <BookSection title="Lieux">
+        <ul>
+          <li>
+            <strong>Le puits.</strong> Des lames y tournent, réglées pour un monde où l’on tombe lentement. Elles sont à
+            l’arrêt, sauf si les PJ se sont battus contre la ronde.
+          </li>
+          <li>
+            <strong>La couronne.</strong> Trois anneaux de pierre autour du Pylône. On les pousse à l’épaule, et on s’envole
+            si on lâche.
+          </li>
+          <li>
+            <strong>Le berceau.</strong> Une encoche à la taille exacte du fragment, à découvert.
+          </li>
+          <li>
+            <strong>Les rayons.</strong> Entrer dans l’un d’eux inflige 1d10 dégâts. Une lentille cassée suffit à en dévier
+            un.
+          </li>
+        </ul>
+      </BookSection>
+
+      <BookSection title="Scènes">
+        <BookHeading>1. Le puits</BookHeading>
+        <p>
+          On descend par bonds, de palier en palier. Si les lames tournent, chacun teste son Athlétisme, DD 14, ou encaisse 1d10. Au premier palier, un volant de pierre les commande (Crochetage DD 15, en cas d’échec 1d6 dégâts et les lames gardent leur état). Les arrêter protège la descente et la remontée. Les faire tourner derrière soi coûte un garde à Vaelion, et il faudra les repasser pour sortir. Une inscription avertit, une fois lue à voix haute : « Ici, ce que vous dites est entendu. » Le premier
+          mensonge prononcé dans la salle fera pâlir tous les rayons un instant. Vaelion le sait aussi.
+        </p>
+
+        <BookHeading>2. Comprendre la machine</BookHeading>
+        <p>
+          Le fragment bourdonne plus fort près du berceau. Les rayons dessinent les phases des lunes. Donnez ces indices sans
+          test, puis présentez la règle d’éveil.
+        </p>
+        <RuleBox title="Éveiller le Pylône" label="Règle">
           <p>
-            “You walked through war, through politics, through ruin, and out into the sky. You thought the hardest part
-            was leaving Nirn. Now you understand the truth. Leaving was simple. The hard part is touching a mechanism the
-            world used to keep itself intact.”
+            Trois étapes, <strong>deux réussites chacune</strong>, DD 15. Un test remplace l’action du PJ. La machine n’accepte qu’<strong>une réussite par tour</strong> : à deux ou trois sur la couronne, on assure le résultat pendant que les autres se battent. Les réussites offertes par un allié ou par le motif d’un garde s’ajoutent à celle du tour.
+          </p>
+          <ul>
+            <li>
+              <strong>Mécanique</strong> : pousser les anneaux. Athlétisme ou Crochetage.
+            </li>
+            <li>
+              <strong>Résonance</strong> : accorder le fragment dans le berceau. Savoir (ciel ou Dwemers) ou Altération.
+            </li>
+            <li>
+              <strong>Esprit</strong> : tenir l’image d’un seul monde. Sang-froid. Possible seulement quand les deux autres
+              sont finies.
+            </li>
+          </ul>
+          <p>
+            Rater de 1 à 4 compte comme une réussite, avec 1d6 dégâts ou un objet perdu. Rater davantage : l’anneau revient
+            en arrière, et le PJ dérive jusqu’à son prochain tour. Les réussites acquises ne se perdent jamais. Les +2
+            obtenus à la bibliothèque et à l’observatoire s’appliquent ici, comme les relances de Sang-froid offertes par Jazhira ou par le souvenir de Livia.
           </p>
         </RuleBox>
+
+        <BookHeading>3. L’archimage</BookHeading>
         <p>
-          The artifact in the heart chamber is not a sword. It is not a crown. It is an interface, a tool that can deny
-          Numidium the stability it needs, or counter the Dominion’s working long enough for the world to breathe again.
-          The party does not need to destroy the titan. They need to make it stumble.
+          Il entre sans se presser, entouré de trois gardes silencieux. Si{' '}
+          <Pnj slug="justiciar-larethil">Larethil</Pnj> a survécu au Marais noir, elle est du nombre et ne porte plus son
+          masque. Vaelion lève une main, et personne n’attaque. Il accorde un tour de paroles.
+        </p>
+        <Replique de="Vaelion Sul">
+          « Dans l’une des histoires que je peux choisir, on ne vous a jamais arrêtés. Vous dormez chez vous. Vous ignorez
+          mon nom. Écartez-vous, et je vous la donne. »
+        </Replique>
+        <p>
+          Il ne ment pas, et les rayons ne pâlissent pas. S’il a vu juste sur un PJ (la vision de la serre, la raison de son
+          arrestation), servez-vous-en. Les joueurs peuvent :
+        </p>
+        <ul>
+          <li>
+            <strong>Le faire parler</strong> : Discours DD 16 pour gagner un tour de travail sous son nez. Il finit par s’en
+            apercevoir et le salue d’un mouvement de tête.
+          </li>
+          <li>
+            <strong>S’adresser à Larethil</strong> : a-t-elle une place dans l’histoire qu’il prépare ? Vaelion répond « bien sûr », et la lumière pâlit. Discours DD 15 : elle quitte la salle sans un mot. Sinon, elle frappe la première.
+          </li>
+          <li>
+            <strong>Frapper</strong> : l’attaque surprise est impossible, mais les PJ choisissent leur première cible.
+          </li>
+        </ul>
+
+        <BookHeading>4. Le combat dans les rayons</BookHeading>
+        <p>
+          Vaelion vise celui qui travaille plutôt que celui qui cogne. Un PJ touché pendant qu’il agit sur la couronne doit
+          réussir un Athlétisme DD 13 ou lâcher prise. Chaque garde porte cousu dans sa manche un morceau du motif d’éveil :
+          le ramasser et le lire (une action) donne une réussite à l’étape de votre choix. Abattre un garde fait donc
+          avancer la machine.
+        </p>
+        <ul>
+          <li>
+            <strong>Tour 2 de Vaelion, le portail.</strong> L’air tremble au bord de la salle. Si Silene est là, elle s’y
+            jette. Un PJ peut la soutenir (Athlétisme, Altération ou Conjuration DD 15) : elle revient avec du givre sur les
+            cils. Si personne ne bouge, le portail se referme sur elle. Sans Silene, un PJ doit s’en charger, ou un soldat de
+            plus entre.
+          </li>
+          <li>
+            <strong>Tour 4, l’Oiseau du soleil.</strong> Le vaisseau doré plonge. Une voix crie, celle d’Irius, de Calara ou du mage resté à la barre : il faut choisir où tombe le tir. L’Espoir de Cyrodiil s’interpose (Coque -2, impossible s’il est couché dans la cendre), ou bien la salle encaisse, et chacun teste Athlétisme
+            DD 15 ou subit 1d10. Si le Domaine a du verre de garde, la même question revient au tour 6.
+          </li>
+          <li>
+            <strong>Vaelion à la moitié de sa Santé.</strong> Son calme se fissure. Il cesse de se défendre et tente
+            d’arracher le fragment : sa Garde tombe à 13, son Attaque monte à 18. S’il tient le fragment au début de son tour, chacun de ses gardes retrouve l’initiative et l’éveil s’arrête jusqu’à ce qu’on le lui reprenne.
+          </li>
+        </ul>
+        <RuleBox title="Un second colosse" label="Option, invention de campagne">
+          <p>
+            Pour une table qui aime les textes les plus étranges de l’univers : au tour 4, une masse de laiton surgit du noir
+            et percute l’Oiseau du soleil. C’est Akulakhan, relevé et piloté par le Nérévarine, venu régler une vieille dette.
+            Personne ne le voit de près ; on sent un choc dans la pierre et un goût de métal. Il épargne alors tout tir au
+            vaisseau et à la salle. Dans les jeux, le Nérévarine a mis fin au projet Akulakhan. Son rôle de pilote vient d’un
+            texte apocryphe, <em>Landfall: Day One</em>.
+          </p>
+        </RuleBox>
+
+        <BookHeading>5. L’éveil</BookHeading>
+        <p>
+          La sixième réussite tombe. Le bourdonnement devient une note claire, et les rayons s’immobilisent. Sous la coupole,
+          l’image de Nirn apparaît. Le point de laiton s’est arrêté, un pied levé au-dessus d’un village.
+        </p>
+        <p>
+          Si Vaelion est encore debout, son armure perd ses protections (Garde 12) et ses gardes survivants baissent les
+          yeux. Il ne se rendra pas. À 0 de Santé il est à terre, et les PJ décident s’ils l’achèvent, le soignent ou le
+          laissent. Vivant, il aura une dernière proposition à faire au scénario 15.
         </p>
       </BookSection>
 
-      <BookSection title="The Deep Complex">
-        <p>
-          The approach to the heart chamber should feel like the last corridor in a dungeon, but shaped by lunar physics
-          and old, disciplined cruelty. Floors are smooth and slightly angled, designed to punish careless movement in low
-          gravity. Doors are sealed with alignment locks that answer resonance, phase, and the presence of aetherium.
-          Light is constant and colorless, making it hard to judge distance, making faces look carved. There are no living
-          guards here in the ordinary sense. The complex guards itself with geometry, with pressure, with traps that do
-          not roar. They simply happen.
-        </p>
-        <p>
-          Give the party one last chance to feel clever before the confrontation. A corridor of mirrored stone that
-          doubles every light and makes shadows unreliable. A chamber where stepping too hard launches you into a slow,
-          helpless arc toward spinning blades designed for a world with less gravity. An inscription that looks decorative
-          until it becomes a warning when read aloud, because words matter in places like this.
-        </p>
+      <EnJeu
+        tests={[
+          {
+            situation: 'Pousser un anneau de la couronne',
+            competence: 'Athlétisme ou Crochetage',
+            dd: 15,
+            reussite: 'L’anneau s’enclenche. Une réussite.',
+            echec: 'Il revient d’un coup. Le PJ s’envole vers les rayons et peut être rattrapé.'
+          },
+          {
+            situation: 'Accorder le fragment',
+            competence: 'Savoir (ciel ou Dwemers) ou Altération',
+            dd: 15,
+            reussite: 'Le Pylône change de note. Une réussite.',
+            echec: 'Le fragment saute du berceau et flotte. L’ennemi le plus proche tend la main.'
+          },
+          {
+            situation: 'Tenir l’image d’un seul monde',
+            competence: 'Sang-froid',
+            dd: 15,
+            reussite: 'Le joueur décrit un détail vrai de Nirn. Une réussite.',
+            echec: 'Il voit deux versions de ce détail et ne sait plus laquelle est la sienne : -2 jusqu’à ce qu’un allié dise son ancre.'
+          },
+          {
+            situation: 'Pousser un ennemi dans un rayon',
+            competence: 'Combat au contact ou Athlétisme, contre sa Garde',
+            dd: '12 à 15, selon la cible',
+            reussite: '1d10 dégâts, sans tenir compte de l’armure. Il dérive et perd un tour.',
+            echec: 'Le PJ se retrouve entre l’ennemi et le rayon : il est la prochaine cible.'
+          }
+        ]}
+      />
+
+      <Adversaires
+        liste={[
+          {
+            nom: 'Vaelion Sul',
+            sante: 36,
+            garde: 15,
+            attaque: 16,
+            degats: '1d10',
+            note: 'Deux attaques par tour, à distance ou au contact, contre deux cibles différentes s’il le peut.'
+          },
+          {
+            nom: 'Garde de l’archimage',
+            nombre: 'trois, ou deux avec Larethil',
+            sante: 12,
+            garde: 12,
+            attaque: 13,
+            degats: '1d8',
+            note: 'Soldat du Thalmor. Porte un morceau du motif d’éveil.'
+          },
+          {
+            nom: 'Larethil',
+            sante: 22,
+            garde: 14,
+            attaque: 14,
+            degats: '1d8',
+            note: 'Deux attaques. Seulement si elle a survécu au scénario 11.'
+          }
+        ]}
+      />
+
+      <BookSection title="Fin et suites">
+        <ul>
+          <li>
+            <strong>Le Pylône est éveillé :</strong> le Numidium est figé, rien de plus. Une inscription s’allume, lisible par
+            tous : « Tenu jusqu’à l’aube ». Sur l’image de Nirn, la ligne du jour avance vers le colosse. À l’aube, Masser se couchera pour lui, et demain c’est la nouvelle lune.
+          </li>
+          <li>
+            <strong>Les PJ tombent tous :</strong> l’activation se termine mal. Le Pylône s’accroche à l’un d’eux pour finir
+            sa phrase, et le choc brise la garde de Vaelion, qui s’effondre. Ce PJ se réveille avec une Blessure et entend la
+            machine penser. Au scénario 15, la fenêtre a 2 crans de moins.
+          </li>
+          <li>
+            <strong>Vaelion l’emporte autrement</strong> (les PJ fuient ou acceptent son offre) : ils se réveillent chez eux,
+            dans un monde sans Empire, et l’un d’eux se souvient. C’est une autre campagne, qui mérite d’être jouée.
+          </li>
+          <li>
+            Privé de son maître, l’Oiseau du soleil s’est couché dans la cendre, à une heure de marche. Notez-le : son épave peut servir. </li> </ul> <p>Chaque PJ gagne +1 dans une compétence utilisée avec enjeu.</p>
       </BookSection>
-
-      <BookSection title="Final Confrontation">
-        <p>
-          The boss is the Thalmor Archmage, and he arrives no matter what. <N slug="archmage-vaelion-sul">Archmage Vaelion
-          Sul</N> does not send an emissary to the pylon room. He comes in person, because this is the hinge of the war and
-          the hinge of the world, and the Dominion does not delegate hinges.
-        </p>
-        <p>
-          He brings a close guard, not an army, because armies are loud and the pylon listens. Three Dominion specialists
-          in tight formation, ward-scribes and blade-mages trained to cut concentration rather than flesh, moving like
-          punctuation around his voice. Their job is simple. Keep mortals from finishing the sequence.
-        </p>
-        <p>
-          His arrival is not a portal. It is a ship. The Sun Birds, reanimated, a gilded corpse of an Aldmeri sky-vessel
-          dragged back into service by ritual logistics and arrogance. It approaches Masser like a star that forgot how to
-          die, and when it makes landfall nearby, the moon’s dust lifts in a slow, elegant wave as if the ground itself is
-          offended by the landing.
-        </p>
-        <p>
-          The Nerevarine’s presence should be equally clear, and equally constrained. He does not appear to solve the room.
-          He arrives to keep the room possible. Far above the complex, where the lunar sky is not a sky but a pressure, a
-          second colossus moves through the breach-light, a brass silhouette that should not exist and does anyway.
-          Akulakhan, the unfinished second Numidium, piloted by the Nerevarine like a confession made into a machine. He
-          does not come because the Empire asked. He comes because Walk-Brass is moving again, because the moons are part
-          of the same old argument, and because some debts do not care who currently holds a throne.
-        </p>
-        <p>
-          His help is simple in shape and enormous in consequence. He intercepts what Vaelion would have brought in
-          numbers. He tears at escorts. He drags attention away from the pylon long enough for mortals to keep their hands
-          on rings and consoles. If you want to show it, do it as sensation, not as a cutscene. A distant impact that makes
-          dust lift in slow waves. A brass taste in the air. The pylon’s rays stuttering for a heartbeat when something
-          colossal outside takes a hit meant for the room.
-        </p>
-      </BookSection>
-
-      <BookSection title="The Pylon Room">
-        <p>
-          The heart chamber is vast, round, and wrong in scale. Its ceiling rises into darkness, and the walls curve as if
-          the room was grown rather than built. In the center stands the Aetherius Pylon, a towering crystal and mechanism
-          fused together, part mineral and part engineered lattice, threaded with channels that carry pale cosmic light
-          like veins. It does not glow like a torch. It glows like a star seen through ice. Thin rays spill from it at
-          irregular angles, touching wall inscriptions that flare in response, as if the entire chamber is a circuit.
-        </p>
-        <p>
-          Around the pylon, a ring of plinths waits, each etched with scripts that do not fully match Dwemer markings,
-          older and stranger, like a Merethic mage tried to write mathematics with prayer. The air is cold and clean. Each
-          breath feels borrowed. And beneath everything is a sensation that makes hair rise on the skin. The pylon is
-          already connected to the sky. It has been waiting.
-        </p>
-      </BookSection>
-
-      <BookSection title="How to Run It">
-        <p>
-          This scenario works best if activation is a sequence completed under pressure while the confrontation escalates.
-          Do not reduce it to a single roll. Make it a ritual of actions with visible progress, each step achievable by
-          different archetypes so every character can matter. While they do this, the enemy tries to break the sequence,
-          corrupt it, steal the key, or simply kill the people doing the work.
-        </p>
-        <p>
-          Use mind pressure as a secondary threat. The room is an interface with the breaches of Aetherius. Looking at it
-          too long should invite dread. Ask for discipline when someone stares into the pylon’s inner light, or when a ray
-          strikes close and reality wobbles. Success is clarity. Failure is a short destabilization, vertigo that makes
-          casting, aiming, and steady movement harder until the character regains control.
-        </p>
-      </BookSection>
-
-      <BookSection title="Play Sequence">
-        <h3 className="text-xl font-bold mt-2">Beat 1: The Threshold Break</h3>
-        <p>
-          The party enters the heart chamber and feels the room register them. Light shifts slightly. A ray touches a
-          plinth and it flares, then fades, as if testing. The pylon’s hum deepens. There is a moment of silence where
-          everyone understands this place is not empty, even before the enemy arrives. If you want to seed tension, let
-          them hear a distant rhythm through the stone, not footsteps but something measured and patient, like someone who
-          has never doubted their right to be here.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 2: The Enemy Reveals the Price</h3>
-        <p>
-          The enemy arrives cleanly, because he believes cleanliness is proof of superiority. <N slug="archmage-vaelion-sul">
-          Vaelion Sul</N> does not hurry into the chamber like a raider. He steps in as if he has always owned the room, as
-          if the pylon has been waiting for the correct hand to touch it. His guard follows in close, the kind of
-          disciplined closeness that turns three people into one threat with four hands free.
-        </p>
-        <p>
-          If you want a death that feels like consequence instead of random cruelty, tie it to the thing the party already
-          fears. A second portal trembles at the edge of sight, a late reinforcement, a hand reaching through thin air to
-          sabotage the sequence. <N slug="whisper-agent-silene-noct">Silene</N> moves to cut it off because that is what she
-          is. If the party supports her, pins the enemy long enough, grounds the shimmer before it becomes a door, she
-          lives and returns with frost on her lashes and a look that says she will not speak about what she saw. If they do
-          not, the portal takes her like a debt being collected. The pylon room still happens. It simply happens with fewer
-          knives guarding the edges.
-        </p>
-        <p>
-          However you frame it, make the message immediate. The party has not been left undisturbed. They were followed,
-          predicted, or simply anticipated. The enemy does not need a speech. The enemy needs the party to feel late.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 3: Understanding the Pylon</h3>
-        <p>
-          The party must realize how to use the device while under threat. The plinths are not labeled in a friendly
-          language. The clues are patterns and resonance. The aetherium fragment hums when brought near one plinth, then
-          quiets when brought near another, as if telling them which key fits which lock.
-        </p>
-        <p>
-          This is where attention and craft become power. Let one character notice that rays form a repeating sequence
-          across wall inscriptions. Let another recognize the sequence as lunar phase symbols. Let a third feel the
-          fragment vibrate in rhythm with a specific console, as if the pylon recognizes the same material. Give them the
-          core idea in a way that feels earned. Activation requires three alignments, a physical alignment of mechanisms, a
-          resonance alignment with aetherium, and a mental alignment, sustained focus that keeps the room from turning
-          thoughts into static.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 4: The Activation Steps</h3>
-        <p>
-          Now the scene becomes a race, not away from the enemy but toward completion, and the enemy tries to stop them.
-          First, align the consoles. Heavy rings must be turned, lenses shifted, components reordered. In low gravity,
-          moving mechanisms is easier and more dangerous. A misstep sends you drifting. A failure does not end the process,
-          it adds a complication, a ring snaps back, a hand is cut, a character is thrown into a slow fall that must be
-          corrected before a beam line or blade edge claims them.
-        </p>
-        <p>
-          Second, seat the aetherium key. The fragment must be placed into a cradle that reacts like a living lock. The
-          enemy will try to steal it, shatter it, or corrupt it. This is where protection becomes legend, a shield between
-          a fragile action and a lethal spell, a body planted where it matters, because time is the only resource the party
-          cannot replace.
-        </p>
-        <p>
-          Third, hold the focus. Once the pylon begins to respond, the room pushes back on minds. The breaches are loud
-          here. Someone must maintain the pattern long enough for the cycle to complete. This is proof, not punishment.
-          Mortals keeping their identity while touching the edge of something divine.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 5: Duel Amid Cosmic Rays</h3>
-        <p>
-          As the pylon spins up, the fight becomes more surreal. Rays intensify. When spells strike the lattice, light
-          bends, not like a mirror but like reality deciding how to interpret violence. Destruction magic looks sharper,
-          leaving pale scars in the air that linger a heartbeat. Conjuration becomes unstable, summons arriving half formed
-          or arriving with details wrong. Illusion becomes dangerously effective because the room already wants to turn
-          perception into a lie.
-        </p>
-        <p>
-          <N slug="archmage-vaelion-sul">Vaelion Sul</N> fights like a strategist. He does not waste power on the toughest
-          person if the problem is the one holding focus. He aims at concentration. He aims at the fragment. He aims at the
-          mechanisms. His guard makes that strategy possible, turning every interruption into a coordinated cut while the
-          pylon continues to charge.
-        </p>
-        <p>
-          Keep the room active. In low gravity, a shove can be worse than a cut. A missed jump can become a slow drift
-          into a beam line. Give opportunities to use the environment, ropes, anchors, a broken lens to change a ray path,
-          a sealed door to isolate the enemy for a few rounds.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 6: The Final Interrupt</h3>
-        <p>
-          Right before completion, the enemy makes a last attempt, not subtle, desperate, the moment composure cracks. The
-          Archmage tries to overwrite the activation, chanting in a language that bites the ear, risking feedback. His
-          close guard moves to the cradle with practiced precision, blades and wards aimed at the hands that must not be
-          allowed to finish, trying to rip the fragment free or knock the ring out of alignment in the last seconds.
-        </p>
-        <p>
-          This is where the party decides what kind of heroes they are. Hold the line and trust the activation. Abandon
-          the ritual to kill the threat. Or gamble, a risky spell, a sacrifice of equipment, a dangerous leap, to buy the
-          last seconds needed.
-        </p>
-        <p>
-          Make one thing explicit in play. <N slug="archmage-vaelion-sul">Vaelion Sul</N> and his close guard must die here.
-          There is no clean retreat, no second attempt, no disappearing into politics. The pylon room is a hinge, and hinges
-          do not tolerate unfinished threats. If the party wants the activation, they must remove the hands trying to take
-          it. They can still choose how they do that, but not whether it happens.
-        </p>
-        <p>
-          If you want the rare fan moment and your table will love it, this is the only place it belongs. A tremor runs
-          through the chamber as if the moon itself shuddered. Outside, unseen, the Sun Bird moves to answer its master,
-          sliding into position like a blade coming to a hand. Its purpose is not spectacle. It is support: to add pressure,
-          to add wards, to add a second angle of attack, to make Vaelion’s last interrupt inevitable.
-        </p>
-        <p>
-          It does not arrive cleanly. Akulakhan meets it in the breach-lit dark, and the collision is felt as a slow, heavy
-          wave through stone. The pylon’s rays stutter for a heartbeat, reacting to violence on a scale that makes the air
-          taste like brass. You do not need to show the whole battle. You only need the meaning. The Nerevarine is holding
-          the Sun Bird off long enough for mortals to finish what only mortals can finish. Something impossible is buying
-          minutes, and minutes are the rarest currency in the campaign.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 7: Activation</h3>
-        <p>
-          When the pylon completes its cycle, it does not explode. It clicks into meaning. Rays lock into stable geometry.
-          The hum becomes a clear, steady note. In that instant, the party feels a shift like pressure easing in the skull,
-          as if the world itself unclenched.
-        </p>
-        <p>
-          Describe the effect as a ripple, not a beam. Far below, Numidium’s presence falters, not destroyed but denied.
-          The titan’s reality bending does not vanish, but it loses its clean certainty, like a knife that cannot find the
-          artery it expected. The Dominion’s working stutters as if rhythm was cut. The enemy in the room reacts with
-          anger, disbelief, fear, because they understand what it means. The party did not win a fight. They changed the
-          rules.
-        </p>
-      </BookSection>
-
-      <BookSection title="Outcomes">
-        <p>
-          If the party activates the pylon successfully, they earn a window. Numidium is disrupted, diminished, forced
-          into a less stable state, and the Dominion loses the ability to treat reality as a simple tool. This does not
-          end the war. It changes the war back into something mortals can influence. The cost should be real, damage to
-          the ship, exhaustion, a cracked fragment, a destroyed console, a character marked by Void dread in a way that
-          will matter later.
-        </p>
-        <p>
-          If they fail to activate it cleanly, do not end the campaign. Let them activate it imperfectly, a partial
-          shutdown, a shorter window, a dangerous side effect, a recharge cycle, or the activation imprinting itself on
-          one person, making them a living key and a living target.
-        </p>
-      </BookSection>
-
-      <BookSection title="Ending">
-        <p>
-          End on the moment after activation, not on celebration. The pylon’s light steadies, and the chamber becomes
-          quieter in a way that is almost frightening. Dust hangs in low gravity like frozen smoke. <N
-          slug="archmage-vaelion-sul">Vaelion Sul</N> and his guard are dead on the stone, because there is no other end to
-          this room that leads cleanly into the next. The pylon does not forgive unfinished enemies. It only remembers
-          outcomes.
-        </p>
-        <p>
-          Then give the cliffhanger that belongs to this act. The pylon does not feel like a button pressed once. It feels
-          like a system now awake. A new inscription flares on the wall, one revealed only after activation. It is not a
-          blessing. It is a direction, a coordinate, a name of a second site, or a warning that the lattice can hold only
-          if something else is done.
-        </p>
-        <p>
-          The party stands on the moon with a tool that can wound a god machine, and they understand the next truth. Saving
-          the world is never one switch. It is a chain of doors, and each door locks behind you as you pass.
-        </p>
-        <Quote>Cliffhanger: the rings answer again, as if the moon has decided to keep listening.</Quote>
-      </BookSection>
-
-      <ScenarioPager currentHref="/campagne/scenarios/act-iv/the-aetherius-pylon" />
-    </BookPage>
+    </ScenarioPage>
   )
 }
-

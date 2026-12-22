@@ -1,282 +1,274 @@
-import { BookPage } from '@/components/BookPage'
+import { Adversaires } from '@/components/Adversaires'
+import { ALire } from '@/components/ALire'
+import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
+import { EnJeu } from '@/components/EnJeu'
+import { Pnj } from '@/components/Pnj'
+import { Replique } from '@/components/Replique'
 import { RuleBox } from '@/components/RuleBox'
-import { ScenarioPager } from '@/components/ScenarioPager'
-import { withBasePath } from '@/lib/asset'
-import Image from 'next/image'
-import Link from 'next/link'
-import type { ReactNode } from 'react'
+import { ScenarioPage } from '@/components/ScenarioPage'
+
+export const metadata = { title: 'Cendres sous un monde bleu' }
 
 export default function Page() {
-  const N = ({ slug, children }: { slug: string; children: ReactNode }) => (
-    <Link href={`/campagne/personnages/${slug}`} className="text-amber-700 hover:underline">
-      {children}
-    </Link>
-  )
-
-  const Quote = ({ children }: { children: ReactNode }) => (
-    <div className="my-4 rounded-md border-l-4 border-amber-600 bg-stone-50 px-4 py-3 text-stone-900 dark:bg-stone-900/50 dark:text-stone-100">
-      <div className="italic leading-relaxed">{children}</div>
-    </div>
-  )
-
   return (
-    <BookPage>
-      <Link href="/campagne/scenarios/act-iv" className="text-amber-600 hover:text-amber-700 mb-4 inline-block">
-        ← Back to Act IV
-      </Link>
-
-      <h1 className="page-title-xl">Ash Under a Blue World</h1>
-
-      <div className="my-6">
-        <Image
-          src={withBasePath('/assets/quests/quest-13.png')}
-          alt="Illustration de la quête 13 — Ash Under a Blue World"
-          width={1536}
-          height={1024}
-          className="h-auto w-full rounded-lg border border-stone-200 dark:border-stone-800"
-          priority
-        />
-      </div>
-
-      <BookSection title="Opening">
+    <ScenarioPage id="act-iv/ash-under-a-blue-world">
+      <BookSection title="Situation">
         <p>
-          The first step onto Masser is not heroic. It is careful. The ramp lowers with a metallic sigh that feels too
-          loud in a place that should not care about sound, and the party puts boots into ashen dust that does not behave
-          like Tamriel’s earth. It shifts like powder, then settles like old smoke. Above them, the sky is wrong in the
-          simplest possible way, too clear, too hard, too empty of familiar weather. And on the horizon, impossibly
-          present, Nirn hangs as a gigantic bluish sphere, streaked with cloud like a living bruise, so close it makes
-          the chest tighten. It is beautiful, and it is a reminder. Home is not a direction anymore. It is a body in the
-          sky.
-        </p>
-        <p>
-          The Hope of Cyrodiil sits behind them like a heresy that has survived its first test. Its wards hum low, its
-          brass skin dull under alien light. The crew is silent in the way people go silent when the world has changed
-          categories. The party feels it too. They are not exploring a mountain. They are trespassing into a place the
-          world has tried to forget, and the reward for being first is that nothing here is built for them.
-        </p>
-        <p>
-          The ship did not come alone. The three factions that agreed to share a heresy are still here, if the Void did not
-          collect them first. <N slug="magister-calara-vorian">Calara Vorian</N> stands in the Synod’s posture, discipline
-          made human. <N slug="whisper-agent-silene-noct">Silene Noct</N> moves like the Whispers, checking angles the way
-          other people check prayers. <N slug="redoran-envoy-vedran-relas">Vedran Relas</N>, if he came, looks at Nirn
-          hanging there and does not blink, because soldiers learn to stare at things they cannot fix.
-        </p>
-        <p>
-          And then there are the two variables the party may already have paid for. If <N slug="mananaut-savant-irius-quill">
-          Irius Quill</N> survived the bastion, he stays close to the wards and the aetherium’s note, listening for the
-          hitchhiker sound the Void promised, because he knows the ship’s protections are as much language as they are
-          light. If he did not, Calara’s protocols and Silene’s instincts have to substitute for a mind that used to hold
-          the whole plan at once. <N slug="master-artificer-helvion-sarn">Helvion Sarn</N> is here if the crossing did not
-          take him, hands and tools and stubbornness, the kind of person who can make a correction true when everyone else
-          can only describe it.
-        </p>
-        <p>
-          If the Void left anything behind, it will not announce itself. A faint scorch in the shape of a glyph under one
-          rivet. A cold patch on the hull that will not warm. A seam that makes the aetherium hum change pitch for the
-          length of a heartbeat. The ship made it. The ship might still be followed.
+          Les PJ marchent sur Masser. Sous le bord d’un cratère dort un observatoire bâti par des mages de l’Ère mérethique,
+          occupé plus tard par des Mananautes, puis abandonné. Il faut le trouver, le traverser et comprendre ce qu’est la
+          Clé du Treillis. L’air est compté, un autre navire vient de quitter Nirn, et la seule personne capable d’expliquer
+          la machine est morte ici il y a des siècles.
         </p>
       </BookSection>
 
-      <BookSection title="Campaign Note">
-        <RuleBox title="Read aloud">
+      <ALire>
+        <p>
+          La passerelle s’abaisse et vos bottes s’enfoncent dans une cendre qui n’a jamais connu la pluie. Le premier pas
+          vous emporte trop loin. Vous vous retournez pour rire, et Nirn est là, énorme et bleue, posée sur l’horizon.
+          Quelque part sous ces nuages, il y a la cellule où tout a commencé.
+        </p>
+      </ALire>
+
+      <BookSection title="Avant de jouer">
+        <ul>
+          <li>
+            Reprenez la Coque. Avec 0 ou 1, l’Espoir de Cyrodiil est couché sur le flanc et ne repartira qu’une fois réparé.
+          </li>
+          <li>
+            <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> reste à bord avec les mages.{' '}
+            <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>, <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>,{' '}
+            <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj> et{' '}
+            <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, s’ils sont en vie, peuvent sortir. Emmener tout le
+            monde use l’air plus vite : 1 cran de moins au départ.
+          </li>
+          <li>Le fragment de l’Airain creux doit descendre avec les PJ. Il vibre depuis l’atterrissage.</li>
+        </ul>
+        <RuleBox title="L’air et la pesanteur" label="Règle">
           <p>
-            “You step onto dust that has never known rain. You look up and see Nirn hanging there like a lantern too big
-            to hold. The thought arrives with no mercy: if you fall, you do not fall onto ground. You fall into a story
-            that may not let you back out.”
+            <strong>Air, 6 crans</strong> (5 si le navire s’est posé loin du cratère). Une lanterne en verre de garde maintient une bulle respirable de dix pas autour de
+            son porteur. Elle perd 1 cran par scène et 1 cran par long détour. À 0, chacun perd 1d6 Santé par scène.
+            Retourner au vaisseau la recharge.
+          </p>
+          <p>
+            <strong>Pesanteur.</strong> On saute trois fois plus haut et on ne corrige rien en l’air. Tout déplacement risqué
+            est un test d’Athlétisme DD 13. En cas d’échec, on dérive hors de la bulle : une corde rattrape, sinon il faut
+            retenir son souffle et attendre de redescendre (1d6). Les chutes sont longues, et rarement mortelles.
           </p>
         </RuleBox>
-        <p>
-          This is the first act of extraterrestrial play. Keep it tactile and strange. Let awe arrive, then charge
-          interest on it immediately. Masser should feel like a location with rules, not a painted backdrop.
-        </p>
       </BookSection>
 
-      <BookSection title="The Moon">
-        <p>
-          Masser’s surface is sterile in the way a tomb is sterile. Craters carve the landscape into bowls and scars.
-          Fine gray dust coats everything, clinging to boots and seams. Light falls without kindness, sharp and cold.
-          Gravity is light enough that every movement feels off, as if the body is overpowered for the world it’s in.
-          Jumps go higher. Falls take longer. Momentum becomes a quiet hazard. A stumble can become a drifting slide, and
-          a careless leap can turn into a slow arc with no way to correct midair.
-        </p>
-        <p>
-          The horizon is close. The sky is too big. The silence has weight. Even if the ship’s wards provide air and
-          warmth, the party should feel like they are walking inside a bubble of stolen comfort, surrounded by a place
-          that does not want them.
-        </p>
+      <BookSection title="Lieux">
+        <ul>
+          <li>
+            <strong>La plaine de cendre.</strong> Les empreintes n’y disparaissent jamais. Certaines ne sont pas celles des
+            PJ.
+          </li>
+          <li>
+            <strong>Le bord du cratère.</strong> Une ligne trop droite, où la poussière refuse de se poser.
+          </li>
+          <li>
+            <strong>La salle de l’observatoire.</strong> Une coupole et un grand instrument de pierre et de laiton, figé au
+            milieu d’une mesure.
+          </li>
+          <li>
+            <strong>Le dortoir.</strong> Des hamacs, des traits gravés par une main d’enfant, une fresque de caravanes qui
+            montent au ciel.
+          </li>
+          <li>
+            <strong>La serre.</strong> Une salle couverte de cristaux de sucrelune. Ils ont gardé l’air prisonnier.
+          </li>
+        </ul>
+        <RuleBox title="Qui a vécu ici ?" label="Invention de campagne">
+          <p>
+            Dans les jeux, les Mananautes impériaux ont bien exploré le Vide, et les Khajiits tiennent les lunes pour sacrées.
+            L’observatoire de Masser et l’expédition commune décrite ici sont inventés pour la campagne.
+          </p>
+        </RuleBox>
       </BookSection>
 
-      <BookSection title="The Hidden Structure">
+      <BookSection title="Scènes">
+        <BookHeading>1. Les premiers pas</BookHeading>
         <p>
-          The entrance is not dramatic at first. It is a contradiction in the dust. Lines too straight to be natural. A
-          patch of ground where ash settles differently, as if stone beneath has a different temperature. A faint hum
-          that only becomes noticeable when someone stops moving. The plans and notes point to the same region, a crater
-          rim with a subtle scar that looks like a seam.
+          Laissez les joueurs sauter, lancer des cailloux, tomber avec lenteur. Puis Vedran, vexé par une glissade, repousse
+          la main qu’on lui tend et part en longue dérive vers le bord du cratère. Il a le temps de comprendre.
+        </p>
+        <ul>
+          <li>
+            <strong>Lui lancer une corde</strong> : test ci-dessous. Sauvé, il n’oubliera pas ce moment, et ce qu’il dira du
+            sacrifice au scénario 15 aura du poids.
+          </li>
+          <li>
+            <strong>Sauter derrière lui</strong> avec la lanterne : réussite automatique, 2 crans d’air, et les autres
+            retiennent leur souffle.
+          </li>
+          <li>
+            <strong>Ne rien faire</strong> : il ne crie pas. Il confie sa bague à la main la plus proche, déjà hors de
+            portée.
+          </li>
+        </ul>
+        <p>S’il n’est pas du voyage, c’est Helvion ou l’un des mages qui glisse.</p>
+
+        <BookHeading>2. La couture</BookHeading>
+        <p>
+          Trouver l’entrée demande de l’attention, et l’ouvrir un geste. Approcher le fragment allume la couture : c’est
+          rapide, mais la lueur se voit de loin dans le ciel. Balayer la cendre en suivant le dessin des lunes prend un cran
+          d’air et reste discret. Dans le premier cas, l’Oiseau du soleil saura exactement où se poser, et ses occupants
+          auront l’initiative au scénario 14.
+        </p>
+
+        <BookHeading>3. La ronde</BookHeading>
+        <p>
+          Le couloir descend en pente douce, coupé de fosses qu’il faut franchir d’un saut mesuré. Deux silhouettes en casque
+          de verre y font leur ronde. Leurs visières sont vides. Elles demandent le mot de veille, dans une langue impériale très ancienne.
+        </p>
+        <ul>
+          <li>
+            <strong>Saluer et répondre.</strong> Le mot est gravé sur leurs propres plastrons, à demi effacé : « Relève ».
+            Entendu ainsi, il leur permet enfin de s’asseoir. Les PJ peuvent prendre un casque (un porteur ignore une perte
+            d’air).
+          </li>
+          <li>
+            <strong>Les contourner.</strong> Un test de groupe de Furtivité, DD 14, et une fosse à franchir dans le noir.
+          </li>
+          <li>
+            <strong>Combattre.</strong> Le bruit réveille les lames du puits : elles seront actives au scénario 14.
+          </li>
+        </ul>
+
+        <BookHeading>4. L’observatoire</BookHeading>
+        <p>
+          L’instrument attend qu’on termine sa mesure. Le remettre en marche allume une image de Nirn sous la coupole. Un
+          point de laiton y rampe. Autour de lui, des villes existent deux fois, puis une seule, et ce n’est pas toujours la
+          bonne. Une seconde lumière, dorée, vient de quitter Alinor et monte vers la lune.
         </p>
         <p>
-          Under the surface lies an ancient complex, an observatory or temple built by Merethic mages, or an older
-          structure whose purpose is the same, watching the sky like it is scripture. Corridors glow with luminescence
-          that has no flame source, a pale light that makes faces look carved. Inscriptions run along walls in languages
-          that feel familiar in rhythm but refuse to be read. Doors answer alignment rather than strength. And deeper in,
-          the place begins to suggest it was not abandoned so much as deliberately left alone.
+          Les inscriptions livrent quelques mots : « ancre », « treillis », « porter ». Le sens apparaît en les rapprochant du schéma céleste. Les lunes retiennent le monde dans une seule histoire, et le Pylône permet de tirer sur cette corde. </p> <p> On peut aussi laisser l’instrument éteint. Personne ne risque d’être ébloui, mais les PJ n’auront ni l’image de Nirn, ni l’avantage du scénario 14, ni l’heure d’arrivée de l’ennemi à la scène 7. </p>
+
+        <BookHeading>5. Jazhira</BookHeading>
+        <p>
+          Dans le dortoir, une Khajiite translucide en veste de Mananaute raccommode un hamac. Elle pilotait la dernière
+          expédition. Elle reprend la conversation là où elle s’était arrêtée, il y a des siècles, et veut savoir une chose :
+          la caravane est-elle rentrée ?
         </p>
+        <Replique de="Jazhira">
+          « Les lunes nous avaient promis un chemin. Celle-ci a attendu qu’il s’ouvre. Elle attend encore, et les enfants ont
+          faim. »
+        </Replique>
+        <p>
+          Personne n’est rentré. La vérité la fait taire un long moment, puis elle parle franchement. Un mensonge gentil
+          (Discours DD 14) la rassure, mais elle ne répond ensuite qu’à une seule question. Un PJ khajiit est reconnu à sa
+          forme : elle devine sous quelles lunes il est né, et il gagne +2 avec elle.
+        </p>
+        <RuleBox title="La première moitié du prix" label="À ne pas manquer">
+          <p>Jazhira doit dire ceci, quoi qu’il arrive. Si les PJ l’évitent, elle viendra à eux au scénario 15.</p>
+          <p>
+            « On peut accorder le pilier. Mais il ne tient pas tout seul, il lui faut quelqu’un. Celle-ci est restée. Les
+            autres sont venus la voir tant qu’ils ont pu. Quand son corps a lâché, le pilier s’est rendormi. »
+          </p>
+          <p>
+            Assurez-vous que la table a compris : <strong>pour se servir longtemps du Pylône, quelqu’un doit rester sur
+            Masser jusqu’à sa mort.</strong>
+          </p>
+        </RuleBox>
+
+        <BookHeading>6. La serre</BookHeading>
+        <p>
+          Souffler sur les cristaux libère l’air qu’ils retiennent : +2 crans. Il est chargé de sucrelune, et ceux qui
+          respirent là testent leur Sang-froid, DD 13. En cas d’échec, le PJ voit une vie où il n’a jamais été arrêté.
+          Demandez au joueur de la décrire en deux phrases et gardez-la : Vaelion Sul la lui proposera.
+        </p>
+
+        <BookHeading>7. La porte aux anneaux</BookHeading>
+        <p>
+          Sous l’instrument, une porte ronde porte des anneaux gravés, à la fois serrure et calendrier. Derrière, un air froid
+          et ancien ne demande qu’à remonter. La lumière dorée sera là dans une dizaine d’heures. Les joueurs choisissent.
+        </p>
+        <ul>
+          <li>
+            <strong>Entrer maintenant.</strong> Fatigués, sans nuit de repos, mais avec de l’avance : un tour de plus avant
+            l’arrivée de l’ennemi au scénario 14.
+          </li>
+          <li>
+            <strong>Dormir au vaisseau.</strong> Santé et Magie remontent au maximum, et Helvion rend 1 point de Coque.
+            L’ennemi les suivra de près dans le puits.
+          </li>
+          <li>
+            <strong>Forcer la porte.</strong> Aucun test, mais les anneaux se brisent. On ne pourra plus la refermer derrière
+            soi au scénario 14.
+          </li>
+        </ul>
       </BookSection>
 
-      <BookSection title="How to Run It">
+      <EnJeu
+        tests={[
+          {
+            situation: 'Rattraper Vedran',
+            competence: 'Athlétisme ou Survie',
+            dd: 13,
+            reussite: 'La corde s’enroule à son poignet. Il revient, furieux contre lui-même.',
+            echec: 'Il s’accroche trop loin. Quelqu’un doit sortir de la bulle (1d6), ou le laisser partir.'
+          },
+          {
+            situation: 'Repérer la couture du cratère',
+            competence: 'Perception ou Savoir (ciel et étoiles)',
+            dd: 13,
+            reussite: 'L’entrée est là, sous une main de cendre.',
+            echec: 'On la trouve aussi, après avoir tourné en rond : 1 cran d’air.'
+          },
+          {
+            situation: 'Terminer la mesure de l’observatoire',
+            competence: 'Savoir (ciel et étoiles) ou Altération',
+            dd: 15,
+            reussite: 'L’image de Nirn s’allume. Un PJ de votre choix gagne +2 aux tests de résonance du scénario 14.',
+            echec: 'L’image s’allume trop fort. L’opérateur est ébloui : -2 en Perception jusqu’au prochain repos.'
+          },
+          {
+            situation: 'Dire la vérité à Jazhira',
+            competence: 'Discours',
+            dd: 13,
+            reussite: 'Elle confie le geste qui calme le Pylône : une relance de Sang-froid au scénario 14, pour un PJ.',
+            echec: 'Elle pleure, donne le prix, puis se tait et retourne à son hamac.'
+          },
+          {
+            situation: 'Aligner les anneaux de la porte',
+            competence: 'Savoir (ciel et étoiles) ou Crochetage',
+            dd: 14,
+            reussite: 'Elle s’ouvre et pourra se refermer sur l’ennemi.',
+            echec: 'Elle s’ouvre après une heure de travail : 1 cran d’air, et l’avance d’un tour est perdue.'
+          }
+        ]}
+      />
+
+      <Adversaires
+        titre="Si l’on en vient aux armes"
+        liste={[
+          {
+            nom: 'Veilleur au casque vide',
+            nombre: 'deux',
+            sante: 14,
+            garde: 12,
+            attaque: 14,
+            degats: '1d8',
+            note: 'Mort gardien. La Guérison lui inflige +1d6. Il s’arrête si on prononce le mot « Relève ».'
+          }
+        ]}
+      />
+
+      <BookSection title="Fin et suites">
         <p>
-          Treat the surface approach as a threshold and the structure as a classic dungeon, but with lunar physics and
-          alien ambience shaping every choice. Low gravity makes combat and traps feel different. Movement is slower on
-          falls, faster on leaps, and harder to stop. Use checks to make this real without turning it into math. Let
-          athletic control, balance, attention, and wardwork be the quiet engines that keep the party alive.
+          Les anneaux tournent, d’abord d’un doigt, puis d’un tour entier. Un souffle froid remonte du puits : le complexe
+          respire de nouveau, et l’on n’aura plus besoin de la lanterne en bas. Terminez sur la porte ouverte, et sur la lueur
+          dorée qui grandit entre les étoiles.
         </p>
-        <p>
-          The dungeon should feel like three layers of mystery. First, the physical environment and its hazards. Second,
-          the inscriptions and mechanisms that hint at purpose. Third, the traces of someone else having lived here,
-          briefly and desperately, long ago. Make those traces personal enough to matter.
-        </p>
+        <ul>
+          <li>Notez l’avance gagnée, l’état de la porte et celui des lames du puits.</li>
+          <li>
+            Si Vedran est mort, gardez sa bague. Quelqu’un la réclamera en Morrowind, dans un épilogue.
+          </li>
+          <li>
+            Si les PJ ont promis à Jazhira de ramener des nouvelles de la caravane, écrivez cette promesse. Elle se paie au scénario 15. </li> </ul> <p>Chaque PJ gagne +1 dans une compétence utilisée avec enjeu.</p>
       </BookSection>
-
-      <BookSection title="Play Sequence">
-        <h3 className="text-xl font-bold mt-2">Beat 1: First Footfall</h3>
-        <p>
-          The party disembarks, and immediately the world tests them. A simple step turns into a longer stride than
-          expected. A thrown pebble arcs too slowly. Dust clings in ways it should not. Give them a short moment of
-          exploration, then demand a controlled action that makes low gravity real. Crossing a shallow crater lip without
-          sliding. Leaping a fissure that looks small but is deeper than it seems. Securing a line back to the ship in
-          case dust rises, or something stranger forces retreat. One early check sets the tone. Success means confidence.
-          Failure means a minor injury, lost equipment, or a slow tumble that is more frightening than painful.
-        </p>
-        <p>
-          If <N slug="redoran-envoy-vedran-relas">Vedran</N> is with them, this is his scene to be mortal. The dust does not
-          behave, the traction lies, and a simple misstep becomes a long, humiliating drift toward a crater edge. If the
-          party keeps a line on him, catches him, anchors him, he lives, shaken and furious at himself, and his later words
-          about sacrifice carry the weight of someone who almost became a footnote. If they do not, the moon takes him the
-          way the moon takes everything, quietly, slowly, with enough time to understand what is happening and not enough
-          time to change it. The expedition continues either way. It simply continues with one less voice insisting honor
-          still matters.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 2: The Blue World on the Horizon</h3>
-        <p>
-          Give them the view when they least expect it. They turn, and Nirn fills half the sky, and for a second everyone
-          is quiet. Let this be the emotional anchor. Encourage a player to name a place they can see in imagination, to
-          remember a person they left behind. Then cut the softness with something practical. A faint signal from the
-          ship’s instruments. A shimmer in the dust. A shape that is not a rock because it casts a shadow too straight.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 3: Finding the Seam</h3>
-        <p>
-          The entrance is discovered through attention, not luck. A line in the ash that does not belong, a shallow groove
-          running too perfectly along stone. A patch where dust refuses to settle, as if repelled by a ward still working
-          after ages. If the party has the Dwemer plans, they recognize a marker. If they have guidance, they feel it as
-          pressure in the chest, a silent insistence. Either way, the entrance should require a small act to reveal.
-          Brushing dust away in a pattern. Setting aetherium near a concealed node to make the seam glow. Echoing a word
-          from an inscription that cannot be read but can be answered.
-        </p>
-        <p>
-          When it opens, it opens like a wound, not with violence but with inevitability. Stone shifts. A breath of cold
-          that is not air rolls out, and the glow inside paints the dust at their feet pale.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 4: The First Corridor</h3>
-        <p>
-          Inside, the rules change again. Light is constant and sourceless. Walls are smooth, too smooth, carved by magic
-          or methods that made stone behave like wax. Sound feels dampened. Footsteps soften. The corridor slopes subtly
-          downward, and the slope matters because low gravity turns any incline into a slow drift if you stop paying
-          attention.
-        </p>
-        <p>
-          Introduce the first environmental puzzle. A section of corridor is segmented by deliberate gaps that require
-          controlled leaps. Each gap is easy if you respect momentum. Each is dangerous if you rush. This is where choice
-          matters more than dice. Take time. Anchor a rope. Use magic to stabilize a landing. Or gamble on speed and hope
-          the floor forgives you.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 5: The Observatory Hall</h3>
-        <p>
-          The complex opens into a chamber that feels like purpose. A circular hall with a domed ceiling and a central
-          instrument, a brass and stone apparatus that points nowhere and everywhere. Its arms are frozen mid-adjustment,
-          as if someone left in the middle of taking a measurement. The walls bear inscriptions in spirals and bands, and
-          the party can tell the language is old, pre-Imperial in mood, but not Dwemer. Lost Merethic script, perhaps, or
-          something older. Reward attempts to read it with partial meaning, not full translation. Words like “lattice,”
-          “breach,” “anchor,” “song,” returning like a prayer that became engineering.
-        </p>
-        <p>
-          This place was built to watch the boundaries, to observe how stars behave as breaches, to chart something that
-          looks like safe passage. It suggests the moons are not just rocks. They are part of a system. It also suggests
-          the system has opinions about who is allowed to touch it.
-        </p>
-
-        <h3 className="text-xl font-bold mt-6">Beat 6: Traces of a Brief Colony</h3>
-        <p>
-          Deeper in, the tone shifts. The architecture remains ancient, but the signs are not grand. They are personal.
-          Scratches on stone where a small hand marked time. A woven strip of cloth preserved in a sealed niche. A crude
-          map etched over a perfect inscription, someone trying to make the place legible in panic.
-        </p>
-        <p>
-          Then the party finds the frescoes. Caravans climbing toward the sky. Khajiit silhouettes under a moon drawn like
-          a crown. Figures standing around a pillar that reaches upward, hands raised as if in worship or calibration.
-          It implies someone tried to live here briefly, maybe as pilgrimage, maybe as experiment, maybe as exile. And it
-          implies they failed.
-        </p>
-        <p>
-          If you want a haunting, give them the ghost. Not a screaming specter, but a quiet presence at the edge of the
-          light, translucent fur and tired eyes, speaking as if continuing a conversation started centuries ago. It does
-          not know the modern Empire. It knows hunger and fear and the strange kindness of low gravity that made falling
-          slow enough to pray during it. It can tell them one crucial thing. The pillar exists. It was used. It did
-          something. And when it did, the sky answered.
-        </p>
-        <Quote>
-          “We came because the moons promised a path. We stayed because the path did not open. We died because the door
-          chose silence.”
-        </Quote>
-
-        <h3 className="text-xl font-bold mt-6">Beat 7: The Locked Descent</h3>
-        <p>
-          End this chapter by pointing them toward the deeper mechanism. A sealed door beneath the observatory hall,
-          covered in concentric rings of script that resemble both lock and calendar. It answers alignment, phases,
-          resonance. The party can feel that the pylon, the pillar, whatever can affect Numidium from afar, is not in the
-          first rooms. It is below.
-        </p>
-        <p>
-          The door is not only physical. It is ideological. It was built to keep the wrong hands out. Give the party a
-          final choice that sets the next scenario. Force it now, risking damage to wards or triggering ancient defenses.
-          Or withdraw to the ship to regroup, translate, and plan, knowing time is not an ally and that something else may
-          have noticed their footprint on the moon.
-        </p>
-      </BookSection>
-
-      <BookSection title="Outcomes">
-        <p>
-          By the end of this scenario, the party has made Masser real as a place with rules and hazards. They have located
-          the ancient structure and entered it, confirming that pylons and lattice theories were not delusion. They have
-          found evidence that someone tried this before, leaving traces that turn the moon from sterile rock into a grave
-          of ambition. If they met the Khajiit ghost, they also carry a story that makes the stakes intimate rather than
-          abstract, proof that the moon has already judged mortal hope once.
-        </p>
-        <p>
-          If a companion died on the surface, it changes the tone of every corridor below. If they saved that companion,
-          it changes who carries the fear. Either way, the party now understands the moon does not care about intention,
-          only about whether you learned its rules fast enough.
-        </p>
-      </BookSection>
-
-      <BookSection title="Ending">
-        <p>
-          Close on the sealed descent door, inscriptions reflecting off dust-coated armor, and Nirn visible through a
-          distant corridor opening like a reminder that the world is still there, still fighting, still burning. The party
-          stands on extraterrestrial stone with the weight of a whole war behind them and a mechanism ahead built to be
-          used only when the sky becomes an enemy.
-        </p>
-        <p>
-          Cliffhanger: the rings shift a fraction, answering the aetherium’s hum, as if the moon has finally decided to
-          listen.
-        </p>
-      </BookSection>
-
-      <ScenarioPager currentHref="/campagne/scenarios/act-iv/ash-under-a-blue-world" />
-    </BookPage>
+    </ScenarioPage>
   )
 }
-

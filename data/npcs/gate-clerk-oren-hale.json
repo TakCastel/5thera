@@ -1,29 +1,59 @@
 {
   "slug": "gate-clerk-oren-hale",
-  "name": "Gate Clerk Oren Hale",
-  "race": "Imperial",
-  "faction": "Local",
-  "roles": ["Gate clerk", "Record keeper"],
-  "firstAppearance": { "act": "II", "location": "Great City gate (Wayrest or Sentinel)" },
-  "summary": "A bored, ink-stained clerk who believes paperwork is a weapon and uses it accordingly. He doesn’t care what people did—he cares what can be written down, filed, and used later.",
-  "appearance": "Sleeves rolled, ink on fingertips, a ledger that never closes, eyes that sharpen when someone hesitates.",
-  "personality": ["Dry", "Observant", "Petty with power"],
-  "goals": ["Keep the line moving", "Catch obvious liars", "Get through the day with his authority intact"],
+  "name": "Commis Oren Hale",
+  "race": "Impérial",
+  "faction": "Habitants de la ville",
+  "roles": [
+    "Commis à la porte",
+    "Teneur de registre"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Porte de la grande ville (Haltevoie ou Sentinelle)"
+  },
+  "summary": "Un commis taché d’encre qui s’ennuie et qui aime son petit pouvoir. Ce que les gens ont fait lui est égal. Il veut une ligne propre, et de quoi s’en servir un jour.",
+  "appearance": "Manches retroussées, doigts noirs, registre toujours ouvert. Son regard se réveille dès que quelqu’un hésite.",
+  "voix": "Monocorde et sans politesse. Il ne lève la tête que pour les mensonges.",
+  "personality": [
+    "Sec",
+    "Observateur",
+    "Mesquin avec son pouvoir"
+  ],
+  "goals": [
+    "Faire avancer la file",
+    "Attraper les mauvais menteurs",
+    "Finir sa journée sans qu’on discute son autorité"
+  ],
   "secrets": [
-    "He sells small ‘corrections’ to records for coin when nobody is watching.",
-    "He remembers faces better than he admits."
+    "Il « corrige » des registres contre de l’argent, et garde une copie de la vraie page.",
+    "Il se souvient bien mieux des visages qu’il ne le prétend."
   ],
   "useInPlay": [
-    "Sets the tone: cities demand names.",
-    "Can become a recurring nuisance or an unexpected ally if bribed carefully."
+    "Le premier test social de la ville : Discours DD 11.",
+    "Payé, il fait baisser l’Attention de 1, une seule fois."
   ],
   "hooks": [
-    "A stamped entry can create a trail the PCs must later undo.",
-    "A ‘missing’ ledger page can be leveraged for blackmail or cover."
+    "Sa copie de la vraie page est à vendre, aux PJ comme à Vaelor.",
+    "Une page manquante dans son registre peut servir de couverture ou de moyen de pression."
   ],
   "connections": [
-    { "slug": "agent-vaelor", "relation": "unwitting contact", "note": "Has been asked “polite questions” about newcomers." }
+    {
+      "slug": "agent-vaelor",
+      "relation": "l’informe sans le savoir",
+      "note": "Il répond à des « questions de routine » sur les nouveaux venus."
+    },
+    {
+      "slug": "tavern-runner-pip",
+      "relation": "laisse passer",
+      "note": "Le garçon connaît ses tarifs et les répète à tout le monde."
+    }
   ],
-  "tags": ["Act II", "City", "Social"]
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives"
+  ],
+  "tags": [
+    "Acte II",
+    "Ville",
+    "Social"
+  ]
 }
-

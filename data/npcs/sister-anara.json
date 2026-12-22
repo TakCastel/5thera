@@ -1,26 +1,59 @@
 {
   "slug": "sister-anara",
-  "name": "Sister Anara",
-  "race": "Imperial",
-  "faction": "Temple of Mara",
-  "roles": ["Healer", "Priestess"],
-  "firstAppearance": { "act": "I", "location": "Border stop (refuge)" },
-  "summary": "A healer in the service of Mara. She does not pry to control; she pries to understand. In the first safe room of the campaign, she is often the first person to treat the PCs like people again.",
-  "appearance": "Simple robes, clean hands, tired eyes, calm voice that cuts through panic.",
-  "personality": ["Compassionate", "Observant", "Firm when needed"],
-  "goals": ["Keep people alive", "Prevent violence in her care", "Learn what threat is moving through the borderlands"],
-  "secrets": ["She has treated victims of Dominion 'justice' before.", "She keeps a small cache of supplies for emergencies."],
+  "name": "Sœur Anara",
+  "race": "Impériale",
+  "faction": "Temple de Mara",
+  "roles": [
+    "Guérisseuse",
+    "Prêtresse"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Puits-Maigre, la niche de Mara"
+  },
+  "summary": "Elle soigne les gens de passage dans un sanctuaire à quatre paillasses. Elle est la première depuis longtemps à demander leur nom aux PJ sans vouloir l’écrire quelque part.",
+  "appearance": "Robe simple, mains propres, yeux fatigués. Elle remonte ses manches avant de répondre.",
+  "voix": "Voix posée. Elle pose une seule question à la fois et attend la réponse.",
+  "personality": [
+    "Compatissante",
+    "Observatrice",
+    "Inflexible chez elle : aucune arme sortie"
+  ],
+  "goals": [
+    "Garder ses malades en vie",
+    "Empêcher la violence sous son toit",
+    "Comprendre ce qui traverse la frontière"
+  ],
+  "secrets": [
+    "Elle a déjà soigné des gens sortis des mains du Thalmor et reconnaît les marques.",
+    "Une cachette sous l’autel peut contenir six personnes serrées."
+  ],
   "useInPlay": [
-    "Stabilizes the party after the escape and invites character moments.",
-    "Can ask questions that force the PCs to define who they are now."
+    "Elle rend toute sa Santé à un PJ ou soigne une Blessure, contre de l’eau pour ses fiévreux.",
+    "Sa question, « Qui voulez-vous être, maintenant ? », donne à chaque joueur une occasion de poser son personnage. À ceux qui répondent, elle montre la cachette."
   ],
   "hooks": [
-    "She can request a favor: escort medicine, protect a family, deliver a message.",
-    "She may recognize a Thalmor sigil or a symptom of specific magic."
+    "Elle peut demander aux PJ de porter des remèdes ou un message au temple de la prochaine ville.",
+    "L’un de ses fiévreux a travaillé sur des caisses au cachet à trois plumes."
   ],
   "connections": [
-    { "slug": "mara-lys", "relation": "caller", "note": "Mara-Lys sends for her when trouble arrives." }
+    {
+      "slug": "mara-lys",
+      "relation": "amie",
+      "note": "L’aubergiste l’appelle quand les ennuis entrent."
+    },
+    {
+      "slug": "healer-maren-dusk",
+      "relation": "même foi",
+      "note": "Elles s’écrivent sans s’être jamais vues."
+    }
   ],
-  "tags": ["Act I", "Refuge", "Healer"]
+  "tags": [
+    "Acte I",
+    "Puits-Maigre",
+    "Guérison"
+  ],
+  "scenarios": [
+    "act-i/the-refuge"
+  ]
 }
-
