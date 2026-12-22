@@ -97,7 +97,7 @@ export default function Page() {
           glisser sur les dalles si on lui promet d’ouvrir sa porte juste après.
         </p>
         <p>
-          « S’rifa peut vous faire sortir d’ici, chuchote-t-elle. Mais après, vous ouvrez sa porte. Tout de suite après, hein, pas quand vous y penserez. Le gros Brolin, celui qui apporte la soupe, il avait promis de la prévenir si on fouillait les murs. Il n’a rien dit du tout, et voilà où elle dort maintenant. Alors jurez. Sur votre mère, sur qui vous voulez. »
+          « S’rifa peut vous faire sortir d’ici, chuchote-t-elle. Mais vous lui ouvrez sa porte juste après. Juste après, hein, pas quand vous y penserez. Elle s’est déjà fait avoir une fois. Elle payait le gardien, Brolin, pour qu’il ferme les yeux quand elle passait avec ses caisses. Et le jour où on l’a attrapée, il a juré qu’il ne l’avait jamais vue. Alors vous allez promettre. Sur votre mère, sur qui vous voulez. »
         </p>
         <p>
           Il y a aussi quatre autres détenus dans le couloir, et ils ont bien compris que des portes s’ouvraient. Ils
