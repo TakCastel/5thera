@@ -16,6 +16,8 @@ export interface Artwork {
   file: string
   alt: string
   focus?: string
+  /** Agrandissement qui cache les bords du papier ou de la toile. */
+  zoom?: number
 }
 
 const ALL = images as unknown as Artwork[]

@@ -52,7 +52,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Piranesi-Carceri-16Pfeiler_mit_Ketten.jpg",
     "file": "Piranesi-Carceri-16Pfeiler mit Ketten.jpg",
     "alt": "Gravure d’une prison souterraine colossale : piliers massifs, chaînes, poutres et escaliers perdus dans la pénombre",
-    "focus": "50% 45%"
+    "focus": "50% 45%",
+    "zoom": 1.05
   },
   {
     "id": "act-i/the-pursuit",
@@ -118,7 +119,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_El_Deir_Petra_-_1927.141_-_Cleveland_Museum_of_Art.jpg",
     "file": "David Roberts - El Deir Petra - 1927.141 - Cleveland Museum of Art.jpg",
     "alt": "Façade monumentale taillée dans la montagne, quelques voyageurs armés arrêtés devant le site désert",
-    "focus": "35% 50%"
+    "focus": "35% 50%",
+    "zoom": 1.05
   },
   {
     "id": "act-ii/courtesy-of-steel",
@@ -162,7 +164,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Loutherbourg-Spanish_Armada.jpg",
     "file": "Loutherbourg-Spanish Armada.jpg",
     "alt": "Bataille navale au crépuscule, navires en feu et chaloupes chargées de soldats dans une mer agitée",
-    "focus": "45% 45%"
+    "focus": "45% 45%",
+    "zoom": 1.03
   },
   {
     "id": "act-iii/the-rumor-of-walk-brass",
@@ -217,7 +220,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_Partial_eclipse_of_the_moon_-_1874.jpg",
     "file": "Trouvelot - Partial eclipse of the moon - 1874.jpg",
     "alt": "La Lune en partie couverte par l’ombre de la Terre, dessinée à la lunette",
-    "focus": "50% 45%"
+    "focus": "50% 45%",
+    "zoom": 1.25
   },
   {
     "id": "act-iv/the-aetherius-pylon",
@@ -228,7 +232,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:%C3%89tienne-Louis_Boull%C3%A9e,_C%C3%A9notaphe_de_Newton_-_04_-_Coupe,_repr%C3%A9sentation_de_jour_avec_effet_int%C3%A9rieur_de_nuit.jpg",
     "file": "Étienne-Louis Boullée, Cénotaphe de Newton - 04 - Coupe, représentation de jour avec effet intérieur de nuit.jpg",
     "alt": "Coupe d’un édifice contenant une sphère noire géante percée d’étoiles, avec un minuscule autel à sa base",
-    "focus": "50% 50%"
+    "focus": "50% 50%",
+    "zoom": 1.05
   },
   {
     "id": "act-iv/resolution-activation-or-failure",

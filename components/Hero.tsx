@@ -26,7 +26,7 @@ export function Hero({
             sizes="(min-width: 1024px) 60rem, 100vw"
             alt={image.alt}
             className="hero-img"
-            style={{ objectPosition: image.focus || 'center' }}
+            style={{ objectPosition: image.focus || 'center', transform: image.zoom ? `scale(${image.zoom})` : undefined }}
             fetchPriority="high"
           />
         ) : null}
