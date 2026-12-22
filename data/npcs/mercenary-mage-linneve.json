@@ -11,41 +11,41 @@
     "act": "II",
     "location": "Le goulet, à la sortie de l’Airain creux"
   },
-  "summary": "Linneve est payée pour raccourcir les combats. Un rideau de fumée, une lumière au mauvais endroit, et le porteur se retrouve seul. Elle entend aussi l’éthérium, ce qui la rend précieuse et l’empêche de dormir.",
-  "appearance": "Une robe de voyage sous une armure légère, une bourse de charmes à la ceinture, du coton dans l’oreille gauche.",
+  "summary": "Linneve a étudié la magie à Haltevoie jusqu’à ce que sa famille ne puisse plus payer, et elle s’est engagée chez Cassian Vel en pensant y rester une saison. Elle lance des rideaux de fumée et des illusions pour que les combats s’arrêtent avant de faire trop de dégâts. Elle a aussi un don qu’elle ne s’explique pas, celui d’entendre l’éthérium quand il est proche. Cela la rend précieuse pour ce contrat, l’empêche de dormir et lui donne très envie de comprendre.",
+  "appearance": "Une Bretonne d’à peine trente ans, menue, pâle, avec des cernes et des cheveux bruns coupés court. Elle porte une armure légère un peu trop grande par-dessus une robe de voyage tachée. Elle a l’air distraite et tourne souvent la tête sur le côté, parce qu’elle écoute.",
   "personality": [
     "Discrète",
     "Concentrée",
-    "Curieuse malgré elle"
+    "Curieuse, même quand elle ne devrait pas"
   ],
   "goals": [
-    "Aider à récupérer les reliques",
-    "Éviter que le combat dure",
-    "Comprendre la note qu’elle entend"
+    "Aider Cassian à récupérer les reliques et toucher sa part, qui paierait enfin la fin de ses études.",
+    "Faire en sorte que le combat dure le moins longtemps possible.",
+    "Comprendre d’où vient la note qu’elle entend et pourquoi elle est la seule à l’entendre."
   ],
   "secrets": [
-    "Elle perçoit le bourdon de l’éthérium à moins de dix pas, et un leurre ne la trompe pas si le vrai fragment est là.",
-    "Elle a deviné que Cassian leur cache une partie du contrat. Elle attend qu’il en parle."
+    "Elle perçoit la note de l’éthérium à moins de dix pas. Un leurre ne la trompe pas si le vrai fragment est tout près.",
+    "Elle a deviné que Cassian leur cache une partie du contrat. Elle attend qu’il en parle et commence à s’inquiéter."
   ],
   "useInPlay": [
-    "Fumée au premier tour : -2 à toutes les attaques à distance, Tomas compris.",
-    "Elle peut mentir à son capitaine et se taire sur le fragment, si on lui propose de l’étudier.",
-    "Se rend si on l’atteint au contact."
+    "Au premier tour, elle lance un rideau de fumée qui donne -2 à toutes les attaques à distance, y compris celles de Tomas.",
+    "Si on lui propose d’étudier le fragment, elle peut décider de mentir à son capitaine et de ne rien dire.",
+    "Elle se rend dès qu’on l’atteint au contact."
   ],
   "hooks": [
-    "Capturée, elle raconte le contrat : une date limite, un relais, un courrier aux gants neufs.",
-    "Libre et curieuse, elle peut écrire aux PJ des mois plus tard : elle entend la même note, plus forte, du côté de la mer."
+    "Si on la capture, elle raconte tout ce qu’elle sait du contrat. Il y a une date limite, un relais au col et un jeune courrier altmer qui doit les y attendre.",
+    "Si elle repart libre, elle peut écrire aux personnages des mois plus tard. Elle entend de nouveau cette note, beaucoup plus forte, du côté de la mer."
   ],
   "connections": [
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "sous ses ordres",
-      "note": "Respecte sa prudence, moins ses silences."
+      "note": "Elle lui fait confiance pour les ramener, mais elle voit bien qu’il leur cache quelque chose."
     },
     {
       "slug": "mercenary-archer-tomas-rell",
       "relation": "équipier",
-      "note": "Le seul qui la laisse dormir quand le bourdon s’arrête."
+      "note": "Il prend son tour de garde quand elle a mal dormi et ne lui en parle jamais."
     }
   ],
   "tags": [
@@ -59,9 +59,9 @@
     "attaque": 14,
     "sante": 12,
     "degats": "1d10",
-    "note": "Reste à distance. Fumée au premier tour."
+    "note": "Elle reste à distance et lance de la fumée au premier tour."
   },
-  "voix": "Douce, un peu en retard sur la conversation, la tête penchée vers un bruit que les autres n’entendent pas.",
+  "voix": "Elle a une voix douce, laisse ses phrases en suspens et répond parfois à la question précédente. « Pardon, vous disiez ? » « Il y a un bruit, là, dans votre sac. Non, rien. Enfin, si. »",
   "scenarios": [
     "act-ii/courtesy-of-steel"
   ]

@@ -3,24 +3,11 @@ import { ALire } from '@/components/ALire'
 import { BookPage } from '@/components/BookPage'
 import { BookSection } from '@/components/BookSection'
 import { Hero } from '@/components/Hero'
-
+import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
-import { SCENARIOS, getAct, scenarioHref } from '@/lib/scenarios'
+import { getAct, scenarioHref } from '@/lib/scenarios'
 
 export const metadata = { title: "Acte III. L'Ombre du Numidium" }
-
-const RESUMES: Record<string, string> = {
-  'act-iii/the-weight-of-thrones':
-    'À la Cité impériale, cinq commanditaires se disputent la découverte des PJ. Le groupe négocie, ment ou refuse, puis choisit et baptise son bastion.',
-  'act-iii/storm-over-cyrodiil':
-    'La flotte aldmeri attaque Anvil. Il faut tenir la porte ou saboter les balistes, puis trancher entre une caisse d’éthérium et quarante civils.',
-  'act-iii/the-rumor-of-walk-brass':
-    'Les PJ vivent la même nuit de deux façons. Trois témoins leur apprennent ce qui arrête le colosse, et leurs alliés réclament déjà leur part.',
-  'act-iii/dawn-of-cyrodiil':
-    'Trois pièces manquent au vaisseau et la nouvelle lune approche. Au chantier, quelqu’un corrige le travail des autres.',
-  'act-iii/course-to-the-stars':
-    'Le navire décolle au-dessus d’un pays en guerre. Le Vide est habité, et quelqu’un y a remarqué l’équipage.'
-}
 
 export default function Page() {
   const act = getAct('act-iii')!
@@ -29,82 +16,119 @@ export default function Page() {
       <Hero art="act-iii" eyebrow={`Acte ${act.roman}`} title={act.title} subtitle={act.pitch} />
       <p className="gm-note">Réservé au maître du jeu. Cinq scénarios, soit cinq ou six séances.</p>
 
-      <BookSection title="Ce qui se joue">
+      <BookSection title="Où en sont vos joueurs">
         <p>
-          Les PJ savent maintenant que le Thalmor bâtit quelque chose sur la côte d’Alinor. Ils possèdent de quoi le
-          devancer : les plans dwemers d’un vaisseau capable de traverser le Vide. Dans cet acte, ils cherchent des alliés,
-          entrent dans une guerre et découvrent la nature du chantier ennemi. Le Domaine aldmeri a réassemblé le Numidium,
-          le géant de laiton dont Tiber Septim s’est servi pour conquérir Tamriel. On ne peut pas le vaincre par les armes. À
-          la fin de l’acte, le groupe quitte Nirn pour chercher sur Masser de quoi l’arrêter.
+          Jusqu’ici, les personnages se cachaient. Ils ont fui une prison, enquêté dans une ville où tout le monde
+          les surveillait, puis ils sont descendus dans une ruine dwemer dont ils ont rapporté les plans d’un
+          vaisseau capable de traverser le Vide. Ils savent que le Thalmor construit quelque chose d’énorme sur la
+          côte d’Alinor, sans savoir quoi. Et ils commencent à être connus, ce qui change beaucoup de choses.
         </p>
         <ALire>
           <p>
-            Depuis votre évasion, des gens puissants ont voulu vous faire taire. Aujourd’hui, d’autres gens puissants veulent
-            vous entendre. Ils vous offrent un siège, du vin et une plume pour signer. Par la fenêtre, on voit partir des
-            messagers au galop.
+            Il y a quelques mois, on vous apportait de la soupe froide à travers des barreaux et personne,
+            au-dehors, ne savait que vous étiez encore en vie. Aujourd’hui, vous êtes assis dans une salle chauffée.
+            On vous a servi du vin. Les gens qui vous font face possèdent des forts et des flottes, et ils vous
+            écoutent parler sans vous interrompre.
+          </p>
+          <p>
+            Vous devriez être rassurés. Mais l’un d’eux a posé une feuille devant vous, avec une plume, et il la
+            rapproche un peu chaque fois que vous reprenez votre souffle. Par la fenêtre, vous voyez un cavalier
+            quitter la cour au galop, puis un deuxième. Vous n’avez pas encore dit oui, et l’on prévient déjà des
+            gens que vous ne connaissez pas.
           </p>
         </ALire>
       </BookSection>
 
-      <section className="mb-12">
-        <h2 className="book-section-title">Les cinq scénarios</h2>
-        <ul className="entry-list">
-          {SCENARIOS.filter((s) => s.act === 'act-iii').map((s) => (
-            <li key={s.id}>
-              <Link href={scenarioHref(s.id)}>
-                <span className="num">{s.num}</span>
-                <span>
-                  <b>{s.title}</b>
-                  <small>{RESUMES[s.id]}</small>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <BookSection title="L’histoire, du début à la fin">
+        <p>
+          Tout commence à la Cité impériale, avec <Link href={scenarioHref('act-iii/the-weight-of-thrones')}>Le
+          Poids des trônes</Link>. Cinq personnes puissantes veulent la même découverte, et le groupe a deux jours
+          pour choisir à qui il va la devoir. Il peut négocier avec chacun, mentir, ou envoyer promener tout le
+          monde. À la fin, il s’installe dans une forteresse discrète, il lui donne un nom, et le chantier du
+          vaisseau commence. Il manque pourtant une pierre d’éthérium pour servir de cœur au navire, et on en
+          signale une dans un entrepôt d’Anvil.
+        </p>
+        <p>
+          Les personnages y sont depuis trois jours quand la flotte aldmeri attaque.
+          C’est <Link href={scenarioHref('act-iii/storm-over-cyrodiil')}>Tempête sur Cyrodiil</Link>, la grande
+          bataille de l’acte. Ils défendent une porte ou vont saboter des balistes, et ils s’aperçoivent en chemin
+          que l’ennemi se moque un peu de la ville. Il est venu pour la même pierre qu’eux. Au plus fort des
+          combats, ils doivent choisir entre la caisse et quarante habitants pris au piège dans un incendie. C’est
+          la scène à préparer avec le plus de soin.
+        </p>
+        <p>
+          Dans <Link href={scenarioHref('act-iii/the-rumor-of-walk-brass')}>La Rumeur de Marche-Airain</Link>, ils
+          apprennent enfin ce que cachait le chantier d’Alinor. Le Domaine aldmeri a réassemblé le Numidium, le
+          géant de laiton dont Tiber Septim s’était servi pour conquérir Tamriel. On ne peut pas le vaincre par les
+          armes. Il dérègle le monde autour de lui, au point que le groupe se réveille un matin avec deux souvenirs
+          différents de la même nuit. En interrogeant des témoins, les personnages comprennent que le colosse
+          s’arrête quand Masser se lève. Un savant nommé <Pnj slug="mananaut-savant-irius-quill">Irius
+          Quill</Pnj> connaît l’existence d’un ouvrage ancien, là-haut, qui pourrait l’arrêter pour de bon.
+        </p>
+        <p>
+          Il faut donc finir le vaisseau, et vite, car à la nouvelle lune plus rien ne retiendra le géant. C’est le
+          sujet de <Link href={scenarioHref('act-iii/dawn-of-cyrodiil')}>L’Espoir de Cyrodiil</Link>. Trois pièces
+          manquent, qu’il faut aller chercher dans trois endroits dangereux, et pendant ce temps quelqu’un du
+          chantier abîme le navire. Enfin, <Link href={scenarioHref('act-iii/course-to-the-stars')}>Cap sur les
+          étoiles</Link> raconte le décollage au-dessus d’un pays en guerre, puis la traversée du Vide, où des
+          créatures ont remarqué l’équipage.
+        </p>
+      </BookSection>
 
-      <BookSection title="Mener l’acte">
+      <BookSection title="Ce que je vous conseille">
         <p>
-          <strong>Les alliances d’abord.</strong> Tenez une feuille par commanditaire : ce qu’il a donné, ce qu’on lui a
-          promis, la ligne rouge à ne pas franchir. Ces notes serviront jusqu’au dernier scénario de la campagne.
+          Prenez une feuille pour chaque commanditaire. Écrivez-y ce qu’il a donné, ce qu’on lui a promis et ce qu’il ne
+          pardonnera pas. Vous en aurez besoin jusqu’au tout dernier scénario, et les joueurs seront stupéfaits qu’on leur
+          rappelle une phrase lâchée deux mois plus tôt.
         </p>
         <p>
-          <strong>Le bastion est la maison des PJ.</strong> Ils le choisissent au scénario 8 et y reviennent au 10 et au 11.
-          Donnez-lui un cuisinier, une porte qui grince et un endroit où dormir mal. Quand le saboteur s’y glissera, les
-          joueurs se sentiront volés.
+          Soignez aussi le bastion. C’est la première maison du groupe, il y revient aux scénarios 10 et 11, et plus
+          il y sera attaché, plus le sabotage lui fera mal. Donnez un nom au cuisinier, laissez les joueurs
+          s’attribuer des chambres, faites revenir la porte qui grince.
         </p>
         <p>
-          <strong>Deux éthériums, deux usages.</strong> Le fragment de l’Airain creux est la clé du Pylône d’Aetherius. La
-          pierre récupérée à Anvil est le cœur du vaisseau. Si les joueurs les confondent, faites-les chanter en
-          harmonie : la clé répond au cœur, une note plus haut.
+          Une confusion revient à presque toutes les tables, celle des deux pierres d’éthérium. Le fragment de
+          l’Airain creux est une clé et servira sur Masser, au Pylône d’Aetherius. La pierre d’Anvil est le cœur du
+          vaisseau. Si vos joueurs s’y perdent, faites réagir les deux l’une à l’autre dans une scène : le fragment
+          répond au cœur, une note plus haut. Ils ne les mélangeront plus.
         </p>
         <p>
-          <strong>Le colosse reste loin.</strong> Au scénario 8, c’est un bras aperçu dans la brume. Il n’apparaît pas à la
-          bataille du 9. Au 10, on voit un genou, puis ses conséquences. Montrez peu et laissez les témoins se contredire.
+          Quant au Numidium, montrez-le le moins possible. Au scénario 8, quelqu’un raconte avoir aperçu un bras
+          dans la brume. Il est absent de la bataille du 9, même si vos joueurs s’attendent à l’y voir. Au 10, ils
+          aperçoivent un genou, et surtout ce qui arrive aux gens après son passage. Des témoins qui se contredisent
+          inquiètent bien plus qu’une description complète.
         </p>
-        
-        <RuleBox title="Les compteurs de l’acte" label="Règle">
-          <ul>
-            <li>
-              <strong>Avaries.</strong> Travailler sans commanditaire, repêcher une pierre fêlée ou laisser faire le saboteur
-              abîme le vaisseau. Chaque avarie retire 1 à sa Coque, qui part de 6 et ne descend pas sous 2 avant le décollage.
-            </li>
-            <li>
-              <strong>Horloge de la nouvelle lune.</strong> Huit cases à partir du scénario 10, neuf si les PJ ont gardé la dépêche de Livia. Quand elle est pleine, le vaisseau part sous les tirs du Domaine, avec une avarie, sauf si une attaque sur Alinor a fait diversion.
-            </li>
-            <li>
-              <strong>Difficultés.</strong> Les DD vont de 12 à 17. Les compétences peuvent monter jusqu’à 8. En fin d’acte,
-              chaque PJ gagne un +1 de plus.
-            </li>
-          </ul>
+
+        <RuleBox title="Deux choses à compter" label="Règle">
+          <p>
+            La première est l’état du vaisseau. Sa Coque part de 6 et perd 1 point par avarie, sans descendre sous 2
+            avant le décollage. Le groupe récolte une avarie s’il travaille sans commanditaire, s’il repêche une
+            pierre fêlée ou s’il laisse faire le saboteur.
+          </p>
+          <p>
+            La seconde est l’horloge de la nouvelle lune, à partir du scénario 10. Elle compte huit cases, ou neuf
+            si les personnages ont gardé la dépêche de Livia. Le scénario 10 en coche deux au maximum et les trois
+            voyages du scénario 11 en prennent cinq, de sorte que ce sont les erreurs et les détours qui la
+            remplissent. Quand elle est pleine, le vaisseau part sous les tirs du Domaine et subit une avarie, sauf
+            si une attaque sur Alinor a fait diversion.
+          </p>
+          <p>
+            Pendant cet acte, les DD vont de 12 à 17 et les compétences peuvent monter jusqu’à 8. À la fin du
+            dernier scénario, chaque personnage gagne un +1 supplémentaire.
+          </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Ce qui passe à l’acte IV">
+      <BookSection title="Avant de quitter Nirn">
         <p>
-          Avant le décollage, faites le point avec la table : l’état du vaisseau, les alliés à bord, les promesses faites au
-          sujet de la Clé du Treillis, les gens laissés derrière. Demandez à chaque joueur ce que son personnage regarde en
-          dernier sur Nirn. Vous en aurez besoin là-haut.
+          Gardez un quart d’heure, juste avant le décollage, pour faire le point avec la table. Il faut savoir dans
+          quel état est le vaisseau, qui embarque, et ce que le groupe a promis au sujet de la Clé du Treillis, cet
+          ouvrage qu’il part chercher. Parlez aussi de ceux qui restent au sol.
+        </p>
+        <p>
+          Demandez ensuite à chaque joueur ce que son personnage regarde en dernier. Une ville, un visage, le toit
+          du bastion, peu importe. Notez les réponses et gardez-les pour l’acte IV, quand le groupe verra Nirn tout
+          entière depuis Masser et que la maison lui paraîtra très loin.
         </p>
       </BookSection>
     </BookPage>

@@ -12,83 +12,83 @@
     "act": "II",
     "location": "Grande ville (Haltevoie ou Sentinelle)"
   },
-  "summary": "Vaelor retrouve ce que le Thalmor a perdu, objets ou personnes. Il pose des questions, prend des notes et laisse les gens se trahir. Quand il sort une arme, il sait déjà par où il repartira.",
-  "appearance": "Manteau bien entretenu, gants immaculés. Il regarde les gens comme on lit une étiquette.",
-  "voix": "Voix basse et courtoise. Il finit vos phrases, et il tombe juste.",
+  "summary": "Vaelor retrouve ce que le Thalmor a perdu, qu’il s’agisse d’un objet ou d’une personne. Il a commencé comme commis aux écritures, à Alinor, et il en a gardé l’habitude de tout noter dans un carnet. Quand le dossier d’Ammar a disparu, c’est à lui qu’on a demandé de réparer l’erreur d’une autre, et il compte bien s’en servir pour obtenir un meilleur poste. Il ne prend pas plaisir à faire peur. Il préfère suivre les gens pendant des jours plutôt que de les arrêter trop tôt, au risque de manquer ceux qu’ils allaient voir.",
+  "appearance": "C’est un Haut-Elfe mince, plus jeune que ses collègues, qu’on prendrait facilement pour le fils d’un bon marchand. Il porte un long manteau brun bien coupé, des bottes de marche et des gants propres. Il a le visage étroit, les cheveux blonds attachés sur la nuque, et il se tient toujours un peu en retrait, près d’une porte.",
+  "voix": "Il parle bas et poliment, avec des phrases complètes, comme un employé derrière son guichet. « Excusez-moi, je crois que nous nous sommes déjà croisés. C’était sur la route, non ? » Il termine parfois la phrase des autres, et il se trompe rarement.",
   "personality": [
     "Courtois",
     "Patient",
     "Sûr de lui au point de mettre mal à l’aise"
   ],
   "goals": [
-    "Retrouver le dossier scellé",
-    "Dresser la liste des contacts des PJ",
-    "Tenir le calendrier de l’expédition sans faire de bruit"
+    "Il veut retrouver le dossier scellé et le rapporter complet, avec ses trois feuillets.",
+    "Il dresse la liste de tous ceux qui ont parlé aux personnages, pour savoir jusqu’où l’information a pu aller.",
+    "Il doit faire partir l’expédition à la date prévue sans que la ville s’en aperçoive."
   ],
   "secrets": [
-    "Il garde une liste de noms liés au chantier d’Alinor et à l’Airain creux.",
-    "À Sentinelle, il vit sous l’identité d’un acheteur d’antiquités. Une dénonciation publique l’obligerait à fuir.",
-    "C’est lui qui paie Lysa Venn pour les descriptions."
+    "Il garde dans sa sacoche une liste de noms liés au chantier d’Alinor et à l’Airain creux.",
+    "À Sentinelle, il vit sous l’identité d’un acheteur d’antiquités. Si quelqu’un le dénonçait en public, il devrait s’enfuir le jour même.",
+    "C’est lui qui paie Lysa Venn pour qu’elle décrive les voyageurs."
   ],
   "useInPlay": [
-    "Montrez-le de loin : un homme aux gants propres au bout de la rue, un entretien qui vient de finir quand les PJ arrivent.",
-    "À 3 d’Attention, il a leur description. À 6, il vient les chercher avec Syllandil.",
-    "Contre lui, le DD de Discours ou de Furtivité est de 14."
+    "Montrez-le d’abord de loin, au bout d’une rue, ou en train de remercier quelqu’un que les personnages venaient justement interroger.",
+    "À 3 points d’Attention, il a leur description. À 6, il vient les chercher avec Syllandil.",
+    "Quand un personnage essaie de le tromper ou de lui échapper, le DD de Discours ou de Furtivité est de 14."
   ],
   "hooks": [
-    "Un bail d’entrepôt ou un ordre de réserver des rayons porte sa signature.",
-    "Touché en combat, il se retire. Il revient plus tard avec un otage, un mandat ou une meilleure information."
+    "Sa signature figure au bas d’un bail d’entrepôt ou d’un ordre de réserver des rayons, et les personnages peuvent tomber dessus par hasard.",
+    "S’il est touché en combat, il s’en va. Il reviendra plus tard avec un otage, un mandat, ou une information que le groupe aurait préféré garder pour lui."
   ],
   "connections": [
     {
       "slug": "inquisitor-syllandil",
       "relation": "collègue",
-      "note": "Vaelor observe, Syllandil interroge."
+      "note": "Ils travaillent ensemble depuis longtemps. Vaelor surveille les gens et Syllandil les interroge."
     },
     {
       "slug": "justiciar-larethil",
       "relation": "même réseau",
-      "note": "Si le dossier lui a échappé, c’est à lui de le retrouver, et il le lui rappelle."
+      "note": "Elle a laissé échapper le dossier et c’est à lui de le retrouver, ce qu’il ne manque pas de lui rappeler."
     },
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "fait pression sur elle",
-      "note": "Trois visites polies, de plus en plus courtes."
+      "note": "Il est venu la voir trois fois, toujours poliment, et il reste chaque fois un peu moins longtemps."
     },
     {
       "slug": "factor-salim-jarin",
       "relation": "le surveille",
-      "note": "Compte les caisses qui passent par son quai."
+      "note": "Il fait compter les caisses qui passent par son quai."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "le recrute",
-      "note": "Il paie en jetons, jamais avec un nom."
+      "note": "Il le paie en jetons et ne lui dit jamais au nom de qui."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "agent de",
-      "note": "Il lui écrit chaque semaine et ne reçoit jamais de compliment."
+      "note": "Il lui envoie un rapport chaque semaine et ne reçoit pas souvent de réponse."
     },
     {
       "slug": "fence-lysa-venn",
       "relation": "informatrice payée",
-      "note": "Elle décrit les voyageurs. Il paie au détail utile."
+      "note": "Elle lui décrit les voyageurs, et il la paie davantage quand le détail est utile."
     },
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "le dirige à distance",
-      "note": "Des consignes brèves, brûlées après lecture."
+      "note": "Il lui fait parvenir des consignes très courtes, que Lucan doit brûler après les avoir lues."
     },
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "traqué par elle",
-      "note": "Il sait qu’on le suit. Il ignore encore pour qui."
+      "note": "Il a remarqué qu’on le suivait, mais il ne sait pas encore pour qui."
     },
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "l’a trompé",
-      "note": "Il s’est présenté comme inspecteur, faux sceau à l’appui."
+      "note": "Il s’est fait passer pour un inspecteur devant lui, avec un faux sceau."
     }
   ],
   "stats": {

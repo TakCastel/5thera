@@ -12,51 +12,51 @@
     "act": "III",
     "location": "Cité impériale, salle des Sceaux"
   },
-  "summary": "Serena sait que les guerres se décident dans des bureaux longtemps avant la première charge. Elle offre aux PJ une vraie protection, avec des conditions écrites. Elle les traite comme un atout stratégique, et finit parfois par les traiter comme des gens.",
-  "appearance": "Cuirasse polie, cheveux serrés, voix calme. Elle reste debout quand on l’invite à s’asseoir.",
-  "voix": "Ses ordres ont l’air de conseils. Elle laisse un silence après chaque question et ne le remplit jamais.",
+  "summary": "Serena commande une partie des troupes de Cyrodiil. Elle avait vingt ans pendant la Grande Guerre et elle a vu tomber une ville que l’on croyait imprenable, et elle se prépare à la guerre suivante depuis que la première est finie. Elle voit tout de suite l’importance de ce que rapportent les personnages. Elle leur offre une vraie protection et veut savoir en échange tout ce qu’ils font. Avec le temps, elle s’attache à eux, ce qui lui complique la vie quand elle reçoit l’ordre de les arrêter.",
+  "appearance": "Grande, large d’épaules, elle a une cinquantaine d’années et paraît toujours sur le point de partir. Elle porte sa cuirasse même au palais, sous un manteau rouge sans décoration. Ses cheveux gris sont coupés court. Elle a le visage hâlé et une vieille entaille au menton.",
+  "voix": "Elle est directe et plutôt économe, mais elle explique ses décisions quand on le lui demande. « Asseyez-vous si vous voulez, moi j’ai passé la journée à cheval. Bon, racontez-moi ça depuis le début. »",
   "personality": [
     "Pragmatique",
     "Disciplinée",
     "Loyale à l’Empire avant ses chefs"
   ],
   "goals": [
-    "Priver le Domaine aldmeri de son avance",
-    "Garder les découvertes dwemers sous contrôle militaire",
-    "Détruire la Clé du Treillis dès qu’elle aura servi"
+    "Elle veut empêcher le Domaine aldmeri de prendre une avance que l’Empire ne rattraperait plus.",
+    "Elle tient à garder les découvertes dwemers sous le contrôle de l’armée.",
+    "Elle compte faire détruire la Clé du Treillis dès qu’elle aura servi, car elle ne fait confiance à personne pour la garder, l’Empire compris."
   ],
   "secrets": [
-    "Elle a l’ordre de saisir les reliques si les négociations échouent. Elle repousse l’échéance sans l’avouer.",
-    "Elle a retiré des éclaireurs de leur poste pour surveiller les routes que prennent les PJ."
+    "Elle a l’ordre de saisir les reliques si les négociations échouent. Elle repousse l’échéance en invoquant des retards de courrier.",
+    "Elle a retiré des éclaireurs de leur poste pour surveiller les routes que prennent les personnages, et elle redoute que cela se paie ailleurs."
   ],
   "useInPlay": [
-    "Demande : un rapport par semaine. Offre : laissez-passer, escorte et un fort au pied des monts Jerall. Ligne rouge : une copie des plans remise à une puissance étrangère.",
-    "Elle arrive toujours après le désastre, avec des renforts et une question précise."
+    "Elle demande un rapport par semaine. Elle offre des laissez-passer, une escorte et un fort au pied des monts Jerall. Elle rompt l’accord si une copie des plans part à l’étranger.",
+    "Elle arrive d’habitude après la bataille, avec des renforts, et c’est à elle que le groupe raconte ce qui s’est passé."
   ],
   "hooks": [
-    "Elle désobéit une fois pour les PJ. Cette dette se rappellera à eux.",
+    "Elle peut désobéir une fois pour les personnages. Elle risque sa carrière en le faisant, et il serait juste qu’ils s’en souviennent.",
     "S’ils travaillent sur le sol impérial sans son accord, elle les fait suivre, puis arrêter."
   ],
   "connections": [
     {
       "slug": "aide-caeso-vibius",
       "relation": "emploie",
-      "note": "Il est le visage poli de son autorité."
+      "note": "Elle se repose entièrement sur lui et ne pense pas toujours à le remercier."
     },
     {
       "slug": "captain-olvar-reet",
       "relation": "commande",
-      "note": "Elle garde ses lettres de protestation dans un tiroir."
+      "note": "Elle lit toutes ses lettres de protestation et sait qu’il a souvent raison."
     },
     {
       "slug": "councilor-vicentius-daro",
       "relation": "rival au Conseil",
-      "note": "Il gagne les votes, elle garde les clés des forts."
+      "note": "Ils se disputent la même affaire au Conseil, où il gagne la plupart des votes."
     },
     {
       "slug": "redoran-envoy-vedran-relas",
       "relation": "adversaire courtois",
-      "note": "Elle le reçoit debout et ne le laisse jamais seul avec un plan."
+      "note": "Elle le reçoit volontiers, mais elle range ses cartes avant qu’il n’entre."
     }
   ],
   "tags": [

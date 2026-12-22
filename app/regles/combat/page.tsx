@@ -13,15 +13,17 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Les joueurs lancent tous les dés pour toucher et pour esquiver. Le MJ annonce ce que font les ennemis et ne lance
-          que leurs dégâts. Un combat dure en général de trois à cinq tours, et il n’est jamais obligatoire d’aller au bout.
+          Dans ce jeu, ce sont les joueurs qui lancent tous les dés pour toucher et pour esquiver. Le MJ raconte ce que font
+          les ennemis et ne lance que leurs dégâts. Tout le monde reste ainsi concerné, même quand ce n’est pas son tour. Un
+          combat dure en général de trois à cinq tours, et personne n’est obligé d’aller jusqu’au bout.
         </p>
       </BookSection>
 
       <BookSection title="Qui commence">
         <p>
-          Au début du combat, chaque joueur teste Perception contre DD 12, ou DD 15 si le groupe tombe dans une embuscade.
-          Ceux qui réussissent agissent avant l’ennemi, les autres après. Cet ordre reste le même jusqu’à la fin :
+          Au début du combat, chaque joueur teste Perception contre DD 12, ou contre DD 15 si le groupe tombe dans une
+          embuscade. Ceux qui réussissent agissent avant l’ennemi et les autres après. On garde ensuite le même ordre jusqu’à la
+          fin :
         </p>
         <ol>
           <li>les joueurs qui ont réussi, dans l’ordre qu’ils veulent ;</li>
@@ -32,14 +34,14 @@ export default function Page() {
 
       <BookSection title="Votre tour">
         <p>
-          Vous avez un déplacement et une action, dans l’ordre de votre choix. Attaquer, lancer un sort, aider quelqu’un,
-          boire une potion, forcer une porte ou parlementer compte comme une action. Dire une phrase, lâcher un objet ou
-          dégainer ne coûte rien.
+          Quand vient votre tour, vous avez droit à un déplacement et à une action, dans l’ordre qui vous arrange. Attaquer est
+          une action, tout comme lancer un sort, aider quelqu’un, boire une potion, forcer une porte ou essayer de parlementer.
+          En revanche, dire une phrase, lâcher un objet ou dégainer ne coûte rien.
         </p>
         <BookHeading>Attaquer</BookHeading>
         <p>
-          Lancez 1d20 + Combat au contact, Archerie ou Destruction contre la <strong>Garde</strong> de la cible. Si vous
-          égalez ou dépassez la Garde, lancez les dégâts et retirez-les de sa Santé.
+          Lancez 1d20 + Combat au contact, Archerie ou Destruction contre la <strong>Garde</strong> de la cible. Si votre total
+          est égal ou supérieur à sa Garde, vous la touchez. Lancez alors les dégâts de votre arme et retirez-les de sa Santé.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -71,14 +73,17 @@ export default function Page() {
         </div>
         <BookHeading>Se défendre</BookHeading>
         <p>
-          Quand un ennemi vous attaque, lancez 1d20 + Défense contre son <strong>Attaque</strong>. Si vous ne portez pas
-          d’armure lourde, vous pouvez utiliser Athlétisme à la place. Si vous ratez, vous encaissez ses dégâts. Se défendre
-          ne coûte pas d’action, et un ennemi qui attaque deux fois vous oblige à vous défendre deux fois.
+          Quand un ennemi vous attaque, c’est encore vous qui lancez le dé. Faites 1d20 + Défense contre son{' '}
+          <strong>Attaque</strong>. Si vous ne portez pas d’armure lourde, vous pouvez prendre Athlétisme à la place, ce qui
+          revient à esquiver plutôt qu’à parer. Si vous ratez, vous encaissez ses dégâts. Se défendre ne coûte pas d’action, et
+          si l’ennemi attaque deux fois, vous vous défendez deux fois.
         </p>
-        <BookHeading>1 et 20</BookHeading>
+        <BookHeading>Les 1 et les 20</BookHeading>
         <p>
-          Un 20 naturel en attaque inflige les dégâts maximum. Un 1 naturel en défense les fait subir. Dans un combat, une
-          attaque ou une défense ratée de peu reste ratée : la réussite avec un prix ne s’y applique pas. Elle vaut pour les autres actions, comme stabiliser un compagnon ou forcer une porte.
+          Un 20 naturel en attaque inflige les dégâts maximum, sans même lancer le dé de dégâts. Un 1 naturel en défense vous
+          les fait subir. Notez aussi que la réussite avec un prix ne s’applique ni aux attaques ni aux défenses. S’il vous
+          manque un point pour toucher, vous avez raté. Elle reste valable pour tout le reste, par exemple quand vous
+          stabilisez un compagnon ou que vous forcez une porte au milieu de la bagarre.
         </p>
       </BookSection>
 
@@ -113,38 +118,35 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <p>Un coup qui touche inflige toujours au moins 1 dégât.</p>
+        <p>
+          Quelle que soit la protection, un coup qui touche inflige toujours au moins 1 dégât. Choisissez votre armure en
+          pensant aux voyages autant qu’aux combats, car traverser un camp endormi en cotte de plates reste une mauvaise idée.
+        </p>
       </BookSection>
 
       <BookSection title="À terre">
         <p>
-          À 0 Santé, vous tombez et vous recevez une <strong>Blessure</strong>. Chaque Blessure donne -1 à tous vos jets,
-          jusqu’à ce qu’elle soit soignée.
-        </p>
-        <ul>
-          <li>
-            À chacun de vos tours passés à terre sans aide, testez Athlétisme DD 10. En cas d’échec, vous recevez une
-            Blessure de plus.
-          </li>
-          <li>
-            Un compagnon peut vous <strong>stabiliser</strong> avec une action : Guérison ou Survie DD 10. Vous revenez à 1
-            Santé et vous pouvez agir à votre prochain tour.
-          </li>
-          <li>
-            La <strong>troisième Blessure tue</strong>.
-          </li>
-        </ul>
-        <p>
-          Les Blessures s’ajoutent d’un combat à l’autre. Un personnage qui en a déjà deux et qui tombe à 0 Santé meurt sur le
-          coup : dites-le à la table avant que cela arrive.
+          À 0 Santé, votre personnage tombe et reçoit une <strong>Blessure</strong>. Chaque Blessure lui donne -1 à tous ses
+          jets, et cela dure tant qu’elle n’est pas soignée.
         </p>
         <p>
-          Les adversaires n’ont pas de Blessures. À 0 Santé, ils sont hors de combat, et le joueur qui a porté le coup décide
-          s’ils sont morts, assommés ou hors d’état de nuire.
+          Tant qu’il est à terre et que personne ne s’occupe de lui, il teste Athlétisme DD 10 à chacun de ses tours. S’il rate,
+          il reçoit une Blessure de plus, et la troisième le tue. N’importe quel compagnon peut dépenser une action pour le
+          stabiliser, avec Guérison ou Survie DD 10. Le personnage revient alors à 1 Santé et pourra agir à son prochain tour.
+        </p>
+        <p>
+          Les Blessures s’ajoutent d’un combat à l’autre. Un personnage qui en a déjà deux et qui tombe à 0 Santé meurt donc
+          sur le coup. Rappelez-le à la table avant que cela n’arrive, pour que le joueur prenne ses risques en connaissance de
+          cause.
+        </p>
+        <p>
+          Les adversaires, eux, n’ont pas de Blessures. À 0 Santé, ils sont hors de combat, et c’est le joueur qui a porté le
+          dernier coup qui décide s’ils sont morts, assommés ou simplement incapables de continuer.
         </p>
       </BookSection>
 
       <BookSection title="Récupérer">
+        <p>Après un combat, on reprend son souffle ou, si l’endroit le permet, on dort.</p>
         <div className="table-wrap">
           <table className="stat-table">
             <thead>
@@ -166,41 +168,43 @@ export default function Page() {
                   <strong>Nuit sûre</strong>
                   <small>un toit, un feu, quelqu’un qui veille</small>
                 </td>
-                <td>Toute la Santé et toute la Magie. Avec Guérison DD 12, une Blessure disparaît</td>
+                <td>Toute la Santé et toute la Magie. Un test réussi de Guérison DD 12 fait aussi disparaître une Blessure</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p>
-          On ne dépasse jamais sa Santé ni sa Magie de départ. Une nuit interrompue compte comme un moment passé à souffler.
+          On ne peut jamais dépasser sa Santé ni sa Magie de départ. Si la nuit est interrompue, elle ne compte que comme un
+          moment passé à souffler.
         </p>
       </BookSection>
 
       <BookSection title="Autre chose que frapper">
-        <ul>
-          <li>
-            <strong>Fuir :</strong> si tout le groupe veut partir, c’est un test de groupe d’Athlétisme ou de Furtivité, au DD
-            de l’Attaque ennemie la plus haute. Les ennemis au contact frappent une dernière fois ceux qui ont raté.
-          </li>
-          <li>
-            <strong>Se servir du décor :</strong> renverser un brasero, couper une corde, fermer une grille. Fixez un DD et
-            donnez un vrai résultat, par exemple 1d8 dégâts ou un ennemi hors jeu pendant un tour.
-          </li>
-          <li>
-            <strong>Parler :</strong> Discours contre 10 + la compétence de l’adversaire. Beaucoup de gens préfèrent rentrer
-            chez eux, surtout quand la moitié des leurs sont à terre.
-          </li>
-          <li>
-            <strong>Compter sur un allié :</strong> un joueur lance les dés pour lui. Son bonus d’attaque est son Attaque
-            moins 10, son bonus de défense sa Garde moins 10.
-          </li>
-        </ul>
+        <p>
+          Beaucoup de combats se terminent mieux quand quelqu’un cesse de taper. Encouragez les joueurs à regarder autour d’eux.
+          Ils peuvent renverser un brasero, couper une corde ou fermer une grille au nez de l’ennemi. Fixez un DD et donnez un
+          vrai résultat, comme 1d8 dégâts ou un adversaire hors jeu pendant un tour, sinon ils ne recommenceront pas.
+        </p>
+        <p>
+          On peut aussi parler. Le joueur teste Discours contre 10 + la compétence de l’adversaire. La plupart des gens
+          préfèrent rentrer chez eux vivants, et ils écoutent mieux quand la moitié des leurs sont à terre.
+        </p>
+        <p>
+          Quand tout le groupe veut fuir, faites un test de groupe d’Athlétisme ou de Furtivité, au DD de l’Attaque ennemie la
+          plus haute. Les ennemis qui étaient au contact frappent une dernière fois ceux qui ont raté.
+        </p>
+        <p>
+          Enfin, si un allié se bat aux côtés du groupe, confiez-le à un joueur, qui lancera les dés pour lui. Son bonus pour
+          attaquer est son Attaque moins 10, et son bonus pour se défendre est sa Garde moins 10.
+        </p>
       </BookSection>
 
       <BookSection title="Un combat joué pas à pas">
         <p>
-          Trois personnages arrivent à un gué. Deux bandits et leur cheffe, une ancienne soldate, y prélèvent un péage à leur
-          façon.
+          Rien ne vaut un exemple. Nous sommes un vendredi soir, il y a trois joueurs autour de la table. Nadia joue Iszara, une
+          guerrière rougegarde. Bastien joue Dro’zhan, un Khajiit qui préfère se battre de loin. Chloé joue Oriane, une mage
+          bretonne qui ne porte aucune armure. Le groupe arrive au bord d’une rivière, devant un
+          gué. Deux bandits et leur cheffe, une ancienne soldate, y réclament de l’argent à tous ceux qui veulent traverser.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -279,91 +283,117 @@ export default function Page() {
 
         <BookHeading>Avant les premiers coups</BookHeading>
         <p>
-          Pendant qu’Iszara discute le prix, Dro’zhan se glisse dans les roseaux. Furtivité DD 10 : il fait 9 + 4 = 13, c’est
-          réussi, sa première flèche sera une attaque surprise. La discussion tourne court. Chacun teste Perception DD 12 :
+          « Dix septims par tête, annonce le MJ en prenant une grosse voix. Et cinq de plus pour le chat. »
         </p>
-        <ul>
-          <li>Iszara (+2) fait 11 + 2 = 13 : elle agit avant l’ennemi.</li>
-          <li>Dro’zhan (+4) fait 8 + 4 = 12 : lui aussi, de justesse.</li>
-          <li>Oriane (+2) fait 7 + 2 = 9 : elle agira après.</li>
-        </ul>
+        <p>« Je vais discuter avec elle, dit Nadia. Je lui demande si elle a un reçu. »</p>
+        <p>
+          « Pendant ce temps, moi, je vais dans les roseaux, dit Bastien. Ils la regardent parler, ils ne font pas attention à
+          moi, non ? »
+        </p>
+        <p>
+          Le MJ trouve l’idée bonne et demande Furtivité DD 10. Bastien fait 9, plus 4, soit 13. Dro’zhan est caché et sa
+          première flèche comptera comme une attaque surprise. De l’autre côté, la discussion tourne mal. La cheffe tire son
+          épée, et chacun teste Perception DD 12 pour savoir qui réagira le plus vite.
+        </p>
+        <p>
+          Nadia a +2 et fait 11, donc 13. Bastien a +4 et fait 8, donc 12, juste ce qu’il faut. Chloé a +2 et fait 7, ce qui
+          lui donne 9. « Je suis encore en train de chercher ma bourse », soupire-t-elle. Iszara et Dro’zhan joueront donc
+          avant les bandits, et Oriane après.
+        </p>
 
         <BookHeading>Premier tour</BookHeading>
-        <ul>
-          <li>
-            <strong>Dro’zhan</strong> tire sur la cheffe : 10 + 4 = 14 contre Garde 12, touché. Il fait 5 sur 1d8 et 4 sur le
-            1d6 de surprise, soit 9 dégâts. Elle passe de 12 à 3.
-          </li>
-          <li>
-            <strong>Iszara</strong> frappe le Grand : 6 + 4 = 10 contre Garde 11. Raté, même d’un point.
-          </li>
-          <li>
-            <strong>Le Grand</strong> riposte. Iszara se défend : 12 + 4 + 1 = 17 contre Attaque 11. Le coup glisse sur le
-            bouclier.
-          </li>
-          <li>
-            <strong>Le Roux</strong> court sur Oriane. Elle fait 8 + 0 = 8 contre Attaque 11 : elle encaisse 5 et passe de 10 à
-            5.
-          </li>
-          <li>
-            <strong>La cheffe</strong> entre dans les roseaux et frappe Dro’zhan. Il esquive avec Athlétisme : 9 + 2 = 11 contre
-            Attaque 13, raté. 6 dégâts moins 1 pour l’armure légère : il passe de 12 à 7.
-          </li>
-          <li>
-            <strong>Oriane</strong> lance un trait de feu sur le Roux, un sort mineur : sa Magie passe de 18 à 17. Destruction :
-            13 + 4 = 17 contre Garde 11, touché, 4 dégâts. Il lui reste 4 Santé sur 8. À la moitié de sa Santé, un bandit
-            décroche.
-          </li>
-        </ul>
+        <p>
+          « Je tire sur la cheffe », dit Bastien. Il fait 10, plus 4 en Archerie, soit 14 contre une Garde de 12. La flèche
+          touche. Il lance 1d8 pour l’arc et obtient 5, puis 1d6 pour la surprise et obtient 4. Cela fait 9 dégâts, et la
+          cheffe passe de 12 à 3 points de Santé. « Elle regarde la flèche plantée dans son épaule, raconte le MJ, et elle
+          cherche d’où elle est venue. »
+        </p>
+        <p>
+          Nadia attaque le plus grand des deux bandits. Elle fait 6, plus 4, soit 10 contre une Garde de 11. « Il me manque un
+          point ! Ça ne compte pas comme une réussite avec un prix ? » Le MJ secoue la tête, car cette règle ne vaut pas pour
+          les attaques. L’épée passe à côté.
+        </p>
+        <p>
+          C’est maintenant aux bandits. « Le Grand te rend ton coup, dit le MJ à Nadia. Défends-toi, son Attaque est de 11. »
+          Elle fait 12, ajoute 4 en Défense et 1 pour le bouclier, soit 17, et le coup glisse sur le bois. L’autre bandit, le
+          Roux, a repéré la mage et court vers elle. Chloé n’a aucun bonus en Athlétisme. Elle fait 8 contre 11, elle est
+          touchée, et le MJ lance 5 dégâts. Oriane tombe à 5 points de Santé sur 10. « Cinq d’un seul coup ? Bon, il faut que
+          quelqu’un vienne m’aider, là. »
+        </p>
+        <p>
+          La cheffe, elle, a trouvé l’archer. Elle entre dans les roseaux et frappe Dro’zhan. Bastien esquive avec Athlétisme,
+          il fait 9, plus 2, soit 11 contre une Attaque de 13. C’est raté. Le MJ lance 6 dégâts, dont on retire 1 grâce à
+          l’armure légère, et le Khajiit passe de 12 à 7.
+        </p>
+        <p>
+          Chloé joue la dernière. « Je lui envoie du feu dans la figure, à celui-là. » C’est un sort mineur, qui coûte 1 point,
+          et sa Magie descend de 18 à 17. Elle fait 13, plus 4 en Destruction, soit 17 contre une Garde de 11, et inflige 4
+          dégâts. Il reste 4 points de Santé au Roux sur les 8 qu’il avait. « Il est à la moitié, et il n’est pas payé pour
+          ça, dit le MJ. Il regarde sa manche qui brûle, puis la rivière. »
+        </p>
 
         <BookHeading>Deuxième tour</BookHeading>
-        <ul>
-          <li>
-            <strong>Dro’zhan</strong> lâche son arc et tire sa dague : 12 + 2 = 14 contre Garde 12, touché. Il ne fait que 2 :
-            la cheffe passe de 3 à 1.
-          </li>
-          <li>
-            <strong>Iszara</strong> obtient un 20 naturel contre le Grand : dégâts maximum, 8. Il tombe.
-          </li>
-          <li>
-            <strong>Le Roux</strong> s’enfuit dans l’eau.
-          </li>
-          <li>
-            <strong>La cheffe</strong> frappe Dro’zhan, qui fait un 1 naturel en défense : dégâts maximum, 8 moins 1 pour
-            l’armure, soit 7. Il passe de 7 à 0. Il est à terre avec une Blessure.
-          </li>
-          <li>
-            <strong>Oriane</strong> hésite entre le soigner et finir la cheffe. Elle choisit la foudre, un autre sort mineur :
-            Magie de 17 à 16. 11 + 4 = 15 contre Garde 12, touché, 3 dégâts. La cheffe tombe.
-          </li>
-        </ul>
+        <p>
+          La cheffe est maintenant au contact, alors Bastien lâche son arc et sort sa dague, ce qui ne lui coûte pas d’action.
+          Il fait 12, plus 2 en Combat au contact, soit 14 contre 12. « Touché ! Et je fais… deux. Deux dégâts. » La cheffe
+          tient encore debout avec 1 point de Santé, et toute la table proteste.
+        </p>
+        <p>
+          Nadia lance son dé et se lève de sa chaise, parce que c’est un 20 naturel. Elle n’a pas besoin de lancer les dégâts,
+          ce sont les dégâts maximum, donc 8. Le Grand en avait exactement 8. « Tu décides ce qui lui arrive, rappelle le MJ. »
+          Elle réfléchit une seconde. « Je l’assomme avec le plat de la lame. Il a l’air jeune. »
+        </p>
+        <p>
+          Le Roux voit tomber son camarade et s’enfuit à travers la rivière. La cheffe, au contraire, frappe encore Dro’zhan.
+          Bastien prend son dé, le lance, et tout le monde se tait. C’est un 1 naturel. Il subit les dégâts maximum, soit 8,
+          moins 1 pour l’armure. Il avait 7 points de Santé et il en perd 7. Dro’zhan s’écroule dans les roseaux avec une
+          Blessure.
+        </p>
+        <p>
+          « Je peux le soigner d’ici ? demande Chloé. »
+        </p>
+        <p>
+          « Il faut que tu le touches, et la cheffe est juste à côté de lui, répond le MJ. Tu peux y aller. Mais elle sera
+          toujours debout. »
+        </p>
+        <p>
+          Chloé hésite, puis elle choisit la foudre. C’est encore un sort mineur, et sa Magie passe de 17 à 16. Elle fait 11,
+          plus 4, soit 15 contre une Garde de 12, puis 3 dégâts. Un seul aurait suffi. La cheffe tombe à son tour.
+        </p>
 
         <BookHeading>Troisième tour</BookHeading>
         <p>
-          Dro’zhan est encore à terre et devrait tester Athlétisme DD 10, avec -1 à cause de sa Blessure. Iszara joue avant
-          lui et court le stabiliser avec Survie (+4) : 3 + 4 = 7 contre DD 10. Elle rate de 3 points, c’est donc une
-          réussite avec un prix. Dro’zhan revient à 1 Santé, et le MJ annonce le prix : penchée sur lui, elle n’a pas vu par
-          où le Roux est parti. Il préviendra quelqu’un.
+          Il n’y a plus d’ennemis, mais Dro’zhan est toujours à terre. Si personne ne l’aide avant son tour, Bastien devra
+          tester Athlétisme DD 10, avec -1 à cause de sa Blessure. Les deux joueurs qui ont réussi leur Perception choisissent
+          leur ordre, et Nadia passe donc avant lui. « Je cours. J’ai Survie à 4, ça marche pour faire un bandage ? » Cela
+          marche, et la difficulté est de 10.
+        </p>
+        <p>
+          Elle fait 3, plus 4, soit 7. Il lui manque 3 points. Cette fois, comme il ne s’agit ni d’une attaque ni d’une
+          défense, c’est une réussite avec un prix. « Dro’zhan rouvre les yeux, il a 1 point de Santé, dit le MJ. Seulement,
+          tu avais la tête baissée sur lui pendant tout ce temps, et quand tu te relèves, tu ne vois plus le Roux. Tu ne sais
+          pas de quel côté il est parti. Il va sûrement prévenir quelqu’un. »
         </p>
 
-        <BookHeading>Après</BookHeading>
-        <p>Les trois soufflent dix minutes, ce qui rend 1d6 Santé et 2 Magie à chacun :</p>
-        <ul>
-          <li>Iszara est intacte, à 14 Santé.</li>
-          <li>Dro’zhan fait 4 et passe de 1 à 5 Santé. Il garde sa Blessure, donc -1 à tous ses jets.</li>
-          <li>Oriane fait 3, passe de 5 à 8 Santé, et sa Magie remonte de 16 à 18.</li>
-        </ul>
+        <BookHeading>Une fois le calme revenu</BookHeading>
         <p>
-          La Blessure ne partira qu’après une nuit sûre et un test de Guérison DD 12. Avec un fuyard dans la nature, il faut
-          d’abord trouver où dormir.
+          Les trois compagnons s’assoient au bord de l’eau et soufflent dix minutes, ce qui rend à chacun 1d6 Santé et 2 Magie.
+          Iszara n’a pas été touchée et reste à 14. Bastien fait 4, si bien que Dro’zhan remonte de 1 à 5 points de Santé. Il
+          garde en revanche sa Blessure, et donc son -1 à tous les jets. Chloé fait 3 et Oriane passe de 5 à 8, tandis que sa
+          Magie remonte de 16 à 18.
+        </p>
+        <p>
+          La Blessure ne partira qu’avec une nuit sûre et un test de Guérison DD 12. « Donc il nous faut un toit, résume Nadia,
+          et vite, avant que l’autre revienne avec ses copains. » Le MJ sourit et note quelque chose derrière son écran.
         </p>
       </BookSection>
 
       <RuleBox label="Conseil" title="Aller plus vite">
         <p>
-          Demandez au joueur suivant de réfléchir pendant que le précédent lance ses dés. Gardez les points de Santé des
-          ennemis sur un papier visible : un groupe qui sait que la cheffe est à bout prend de meilleures décisions. Le MJ trouvera les profils et le dosage des rencontres dans{' '}
-          <Link href="/regles/adversaires">Bestiaire et adversaires</Link>, une page qui lui est réservée.
+          Pendant qu’un joueur lance ses dés, demandez au suivant de réfléchir à ce qu’il va faire. Notez aussi la Santé des
+          ennemis sur un papier que tout le monde peut voir. Quand le groupe sait que la cheffe tient à peine debout, il prend
+          de meilleures décisions, et il s’amuse davantage. Le MJ trouvera les profils et les conseils pour doser une rencontre
+          dans <Link href="/regles/adversaires">Bestiaire et adversaires</Link>, une page qui lui est réservée.
         </p>
       </RuleBox>
     </BookPage>

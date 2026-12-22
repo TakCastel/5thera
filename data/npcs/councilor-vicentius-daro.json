@@ -12,41 +12,41 @@
     "act": "III",
     "location": "Cité impériale, salle des Sceaux"
   },
-  "summary": "Vicentius gouverne par le papier. Il peut financer un projet, l’effacer des registres ou faire voter sa saisie avant le déjeuner. Il protégera les PJ tant que leur histoire protège l’Empire.",
-  "appearance": "Robe sans un pli, doigts tachés d’encre. Il retient tous les prénoms et toutes les dettes.",
-  "voix": "Lent, aimable, au conditionnel. Il dit « il serait regrettable » quand il a déjà décidé.",
+  "summary": "Vicentius Daro siège au Conseil des Anciens depuis plus de vingt ans et il a la garde des sceaux, ce qui lui permet de financer un projet ou de le faire disparaître des registres. Il a vu la capitale se soulever après la Grande Guerre, et le souvenir de ces émeutes lui fait encore peur. Il croit sincèrement que la population ne doit pas tout savoir. Il protégera donc les personnages tant que leur découverte reste discrète. Dans le cas contraire, il les abandonnera, avec de vrais regrets.",
+  "appearance": "C’est un homme d’environ soixante-dix ans, corpulent, qui se déplace lentement et s’assoit dès qu’il le peut. Il porte la robe pourpre du Conseil, ample et très bien coupée. Son visage rond et ses joues roses lui donnent l’air d’un grand-père, et beaucoup de gens s’y sont laissé prendre.",
+  "voix": "Il parle lentement, offre à manger et change de sujet quand une question le gêne. « Reprenez une poire, elles viennent de chez ma sœur. Nous disions donc que vous aviez cette tablette avec vous ? »",
   "personality": [
     "Mesuré",
     "Patient",
     "Prédateur en politique"
   ],
   "goals": [
-    "Éviter la panique et le scandale",
-    "Garder la tablette dwemer sous scellés du Conseil",
-    "Se servir des PJ contre ses rivaux"
+    "Il veut éviter la panique dans la capitale, et il est prêt à mentir pour cela.",
+    "Il tient à garder la tablette dwemer dans un coffre du Conseil, où personne ne pourra s’en servir sans son accord.",
+    "Il aimerait se servir du groupe contre ses rivaux, à commencer par la légate."
   ],
   "secrets": [
-    "Il sait qu’un bureau de la cour est compromis et fait circuler de fausses notes pour trouver lequel.",
-    "Il est prêt à enterrer tout le projet s’il risque de provoquer la guerre. Quand elle éclate, il le regrette en silence."
+    "Il sait qu’un bureau de la cour laisse fuir des renseignements et fait circuler de fausses notes pour découvrir lequel.",
+    "Il était prêt à enterrer tout le projet pour éviter une guerre. Quand elle éclate malgré tout, il comprend qu’il a fait perdre un temps précieux à tout le monde et n’ose pas l’avouer."
   ],
   "useInPlay": [
-    "Demande : la tablette originale (ou le journal) dans un coffre du Conseil. Offre : de l’or, les archives, un arsenal désaffecté et l’abandon de la saisie. Ligne rouge : tout scandale public.",
-    "Il fixe les délais, et les raccourcit quand on le contrarie."
+    "Il demande la tablette originale, ou à défaut le journal, pour un coffre du Conseil. En échange, il offre de l’or, des archives, un arsenal désaffecté et l’abandon du vote de saisie. Il rompt l’accord au moindre scandale public.",
+    "C’est lui qui fixe les délais, et il les raccourcit quand on le contrarie."
   ],
   "hooks": [
-    "Il ouvre une archive interdite pour une heure, sous la surveillance d’un clerc.",
-    "S’il lui faut un héros ou un coupable, il donnera un nom de PJ au crieur public."
+    "Il peut ouvrir une archive interdite au groupe, pour une heure et sous la surveillance d’un clerc.",
+    "S’il a besoin d’un héros ou d’un coupable, il donnera le nom d’un des personnages au crieur public."
   ],
   "connections": [
     {
       "slug": "aide-caeso-vibius",
       "relation": "s’appuie sur",
-      "note": "Caeso garde les audiences propres."
+      "note": "Il lui demande souvent de petits services et le croit plus docile qu’il ne l’est."
     },
     {
       "slug": "legate-serena-aquilios",
       "relation": "rivale au Conseil",
-      "note": "Elle compte en soldats, lui en voix."
+      "note": "Ils s’opposent au Conseil depuis des années. Il la trouve honnête et dangereuse, et le lui a déjà dit."
     }
   ],
   "tags": [

@@ -11,41 +11,41 @@
     "act": "II",
     "location": "Porte de la grande ville (Haltevoie ou Sentinelle)"
   },
-  "summary": "Un commis taché d’encre qui s’ennuie et qui aime son petit pouvoir. Ce que les gens ont fait lui est égal. Il veut une ligne propre, et de quoi s’en servir un jour.",
-  "appearance": "Manches retroussées, doigts noirs, registre toujours ouvert. Son regard se réveille dès que quelqu’un hésite.",
-  "voix": "Monocorde et sans politesse. Il ne lève la tête que pour les mensonges.",
+  "summary": "Oren tient le registre de la porte depuis onze ans. On lui avait promis un poste au palais, et il n’en a plus jamais entendu parler. Il s’ennuie, il est mal payé, et il a découvert que son registre pouvait lui rapporter un peu d’argent et beaucoup de considération. Peu lui importe ce que les gens ont fait avant d’arriver, du moment que sa page est propre. Il garde cependant une copie de tout, en se disant que cela servira.",
+  "appearance": "C’est un Impérial d’une quarantaine d’années, au teint pâle, assis derrière une table trop basse pour lui. Il a retroussé ses manches et ses doigts sont noirs d’encre jusqu’à la deuxième phalange. Il a le crâne dégarni et des poches sous les yeux, et il ne regarde vraiment les gens que lorsqu’ils hésitent.",
+  "voix": "Il parle d’une voix monotone, en écrivant, et pose les mêmes questions cent fois par jour. « Nom, métier, motif de la visite. Plus fort, s’il vous plaît. » Il s’anime dès qu’on discute son autorité ou qu’on se contredit.",
   "personality": [
     "Sec",
     "Observateur",
     "Mesquin avec son pouvoir"
   ],
   "goals": [
-    "Faire avancer la file",
-    "Attraper les mauvais menteurs",
-    "Finir sa journée sans qu’on discute son autorité"
+    "Il voudrait que la file avance et que la journée se termine.",
+    "Il aime prendre les mauvais menteurs en défaut, car c’est à peu près sa seule distraction.",
+    "Il tient à ce que personne ne le contredise devant les autres."
   ],
   "secrets": [
-    "Il « corrige » des registres contre de l’argent, et garde une copie de la vraie page.",
-    "Il se souvient bien mieux des visages qu’il ne le prétend."
+    "Il « corrige » des registres contre de l’argent, et il garde une copie de la vraie page.",
+    "Il se souvient des visages beaucoup mieux qu’il ne le prétend."
   ],
   "useInPlay": [
-    "Le premier test social de la ville : Discours DD 11.",
-    "Payé, il fait baisser l’Attention de 1, une seule fois."
+    "C’est la première conversation délicate de la ville, avec un test de Discours DD 11.",
+    "Si on le paie pour corriger une ligne, l’Attention baisse de 1, une seule fois."
   ],
   "hooks": [
-    "Sa copie de la vraie page est à vendre, aux PJ comme à Vaelor.",
-    "Une page manquante dans son registre peut servir de couverture ou de moyen de pression."
+    "Sa copie de la vraie page est à vendre, et il la céderait aussi bien aux personnages qu’à Vaelor.",
+    "Il manque une page à son registre. Le groupe peut s’en servir pour se cacher, ou pour faire pression sur lui."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "l’informe sans le savoir",
-      "note": "Il répond à des « questions de routine » sur les nouveaux venus."
+      "note": "Il répond à ses « questions de routine » sur les nouveaux venus, sans savoir à qui il parle."
     },
     {
       "slug": "tavern-runner-pip",
       "relation": "laisse passer",
-      "note": "Le garçon connaît ses tarifs et les répète à tout le monde."
+      "note": "Il laisse passer le garçon sans l’inscrire. Pip connaît ses tarifs et les répète à tout le monde."
     }
   ],
   "scenarios": [

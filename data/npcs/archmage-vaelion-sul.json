@@ -12,62 +12,62 @@
     "act": "IV",
     "location": "La salle du Pylône d’Aetherius, sur Masser"
   },
-  "summary": "Il a réuni les éclats du Numidium et relevé un Oiseau du soleil pour atteindre Masser. Avec le Pylône, il compte choisir, parmi toutes les histoires possibles, celle où l’Empire n’a jamais existé. Il pense offrir au monde une correction. Les PJ entendent parler de lui longtemps avant de le rencontrer.",
-  "appearance": "Grand, soigné, d’un calme qui met mal à l’aise. Sa robe de cérémonie est cousue de protections contre le Vide. Il regarde les rayons du Pylône sans cligner des yeux.",
+  "summary": "Vaelion enseignait la magie à Alinor quand le Domaine lui a demandé ses meilleurs élèves pour la Grande Guerre. Il en a choisi soixante, et quatre sont rentrés de Cyrodiil. En cherchant qui en était responsable, il a fini par conclure que l’Empire n’aurait jamais dû exister. Il a réuni les éclats du Numidium et relevé un Oiseau du soleil pour atteindre le Pylône d’Aetherius, sur Masser, et choisir une histoire où ses élèves sont encore vivants. Il est intelligent, sincère, et il a cessé de compter les gens que son projet fera disparaître.",
+  "appearance": "C’est un Haut-Elfe très grand et mince, déjà vieux pour les siens. Ses cheveux blancs sont attachés dans le cou, il a les joues creuses et le regard fatigué d’un homme qui travaille trop. Il porte une robe ivoire cousue de protections contre le Vide, dont l’ourlet est usé et taché de cendre. Il se tient tranquille et regarde les gens quand ils lui parlent.",
   "personality": [
     "Poli",
     "Exact",
     "Incapable d’imaginer qu’il se trompe"
   ],
   "goals": [
-    "S’emparer du Pylône d’Aetherius",
-    "Rendre définitive la victoire du Domaine",
-    "Effacer les vies qui le gênent plutôt que de les prendre"
+    "Il veut s’emparer du Pylône et choisir une histoire où l’Empire n’a jamais été fondé, ce qui rendrait aussi définitive la victoire du Domaine.",
+    "Il veut retrouver ses élèves. Il n’en parle que si on lui demande pourquoi il fait tout cela.",
+    "Il préfère effacer les vies qui le gênent plutôt que de les prendre, et il croit que c’est moins grave."
   ],
   "secrets": [
-    "Il a tiré son Oiseau du soleil d’une ruine et l’a ranimé par des liens interdits. Le vaisseau souffre.",
-    "Chacun de ses gardes porte un morceau du motif d’éveil, au cas où il tomberait.",
-    "Dans l’histoire qu’il prépare, il n’est pas certain d’avoir gardé une place pour ses alliés."
+    "Il a tiré son Oiseau du soleil d’une ruine et l’a ranimé par des liens interdits. Le vaisseau souffre, il le sait et n’en est pas fier.",
+    "Chacun de ses gardes porte un morceau du motif d’éveil, au cas où lui-même tomberait avant la fin.",
+    "Il n’est pas certain que ses alliés existent encore dans l’histoire qu’il prépare, et il évite d’en parler."
   ],
   "useInPlay": [
-    "Annoncez-le tôt : son nom sur le feuillet du scénario 1, sa formule au 7 (« Le ciel n’attend pas les empires. »), sa voix projetée au 9.",
-    "Au scénario 14, il parle d’abord et fait une offre tentante. Il ne ment pas.",
+    "Annoncez-le tôt. Son nom figure sur le feuillet du scénario 1, sa formule revient au 7 (« Le ciel n’attend pas les empires. ») et l’on entend sa voix au 9.",
+    "Au scénario 14, il discute d’abord et fait une offre tentante, sans mentir. Il a une vraie réponse à presque toutes les objections des joueurs. Le seul mensonge qu’on lui surprend concerne Larethil.",
     "Au combat, il vise ceux qui travaillent sur la machine et cherche à prendre le fragment."
   ],
   "hooks": [
-    "Vivant à la fin du scénario 14, il se propose pour tenir le Pylône. Ce serait lui livrer le Numidium.",
-    "Mort, il laisse un carnet. Le folio arraché aux notes d’Irius Quill y est plié : il dit le prix du Pylône."
+    "S’il est vivant à la fin du scénario 14, il propose de tenir lui-même le Pylône. Il le ferait très bien, et le Numidium serait à lui.",
+    "S’il est mort, il laisse un carnet. On y trouve plié le folio arraché aux notes d’Irius Quill, celui qui dit le prix du Pylône."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
       "relation": "son officière",
-      "note": "Elle n’a jamais osé lui demander quelle place il lui réserve."
+      "note": "Elle lui obéit depuis des années et n’a jamais osé lui demander quelle place il lui réserve dans son nouveau monde."
     },
     {
       "slug": "agent-vaelor",
       "relation": "son agent",
-      "note": "Il lit ses rapports avec plaisir."
+      "note": "Il lit ses rapports avec plaisir, car ils sont précis et bien écrits."
     },
     {
       "slug": "inquisitor-syllandil",
       "relation": "son fournisseur",
-      "note": "Textes, savants et pièces pour le chantier."
+      "note": "Syllandil lui procure des textes, des pièces et des savants pour le chantier."
     },
     {
       "slug": "mananaut-savant-irius-quill",
       "relation": "le tient pour un égal",
-      "note": "Il voudrait l’avoir dans son camp, sous clé."
+      "note": "Il emprunte les mêmes livres que lui et le considère comme un égal. Il aimerait l’avoir dans son camp, même enfermé."
     },
     {
       "slug": "magister-calara-vorian",
       "relation": "adversaire",
-      "note": "Une gêne compétente, selon lui."
+      "note": "Il l’estime compétente et regrette qu’elle soit du mauvais côté."
     },
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "veut la faire taire",
-      "note": "Elle l’a suivi trois mois avant qu’il ne s’en aperçoive."
+      "note": "Elle l’a suivi pendant trois mois avant qu’il ne s’en aperçoive, et il veut la faire taire."
     }
   ],
   "tags": [
@@ -84,7 +84,7 @@
     "degats": "1d10",
     "note": "Deux attaques par tour. À la moitié de sa Santé, Garde 13 et Attaque 18. Pylône éveillé : Garde 12."
   },
-  "voix": "Lente, égale, sans jamais hausser le ton. Il parle de l’avenir au présent.",
+  "voix": "Il parle lentement, sans hausser le ton, comme un professeur qui veut être compris. Il pose de vraies questions et reconnaît un bon argument. « Vous avez raison sur ce point. Je n’ai pas de réponse satisfaisante. Voulez-vous que je vous dise pourquoi je continue ? »",
   "scenarios": [
     "act-iii/storm-over-cyrodiil",
     "act-iv/the-aetherius-pylon",

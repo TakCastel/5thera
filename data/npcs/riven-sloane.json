@@ -11,46 +11,46 @@
     "act": "I",
     "location": "Puits-Maigre, la table du coin au Seau percé"
   },
-  "summary": "Il fait passer ce que d’autres ne veulent pas voir à la douane. Il a livré à Sentinelle des caisses fermées par un cachet à trois plumes, et l’un de ses hommes est mort pour les avoir ouvertes.",
-  "appearance": "Cape de voyage ordinaire, à condition de ne pas remarquer les coutures doubles. Mains propres, regard tranquille.",
-  "voix": "Il parle peu, une fois, et laisse le silence travailler pour lui.",
+  "summary": "Riven fabrique des faux papiers et fait passer des marchandises entre Hauteroche et Lenclume. L’hiver dernier, il a livré à Sentinelle six caisses fermées par un cachet à trois plumes. Tobin, qui travaillait avec lui depuis des années, a voulu voir ce qu’elles contenaient et on l’a retrouvé mort. Riven est allé l’annoncer lui-même à sa femme. Depuis, il cherche à savoir qui payait, et il est prêt à aider ceux qui posent la même question.",
+  "appearance": "Un Breton d’une quarantaine d’années, de taille moyenne, avec des cheveux châtains et une barbe bien taillée. Sa cape de voyage est ordinaire, si l’on ne fait pas attention aux doubles coutures où il range ses papiers. Il a un visage fatigué, plutôt sympathique, et l’on oublie facilement qu’il est dans la pièce.",
+  "voix": "Il parle peu et sans détour, avec des phrases d’homme d’affaires, et devient maladroit dès qu’il s’agit de Tobin. « Je peux vous le faire pour ce soir. » « C’était… enfin, il travaillait avec moi. Bref. »",
   "personality": [
     "Maître de lui",
     "Cynique",
     "Serviable, contre une dette"
   ],
   "goals": [
-    "Gagner sa vie sans se faire remarquer",
-    "Collectionner les faveurs",
-    "Savoir qui a payé pour ces caisses"
+    "Il veut gagner sa vie sans qu’on parle de lui.",
+    "Il se fait payer en services plutôt qu’en pièces, car il sait qu’il en aura besoin un jour.",
+    "Il veut découvrir qui a payé pour ces caisses, et ce qu’il fera ensuite, il ne le sait pas encore."
   ],
   "secrets": [
-    "Il a transporté des pièces dwemers et reconnaît le cachet au premier coup d’œil.",
+    "Il a transporté des pièces dwemers et reconnaît immédiatement le cachet du dossier.",
     "Il possède l’adresse de Celinne Fairmont et celle de Salim Jarin."
   ],
   "useInPlay": [
-    "Si S’rifa manque à l’appel, c’est lui qui reconnaît le cachet et donne les deux contacts de l’acte II.",
-    "Il peut écrire un faux avis de recherche, fournir des papiers et guider les PJ vers Haltevoie."
+    "Si S’rifa n’est plus là ou a été trahie, c’est lui qui reconnaît le cachet et donne les deux contacts de l’acte II.",
+    "Il peut écrire un faux avis de recherche, fournir des papiers et guider les personnages jusqu’à Haltevoie."
   ],
   "hooks": [
-    "Il réclamera sa faveur au pire moment : un colis à passer, un nom à taire.",
-    "Si les PJ refusent de payer leur dette, il vend l’heure de leur départ. Il leur laisse un mot d’excuse."
+    "Il viendra réclamer sa faveur à un moment où elle tombera mal, par exemple un colis à passer ou un nom à taire devant la garde.",
+    "Si les personnages refusent de payer leur dette, il vend l’heure de leur départ, et leur laisse une lettre où il s’en excuse sincèrement."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "arrangement",
-      "note": "Il paie sa table et la discrétion qui va avec."
+      "note": "Il lui paie sa table du coin, et elle ne raconte pas qui vient s’y asseoir."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "en affaires avec",
-      "note": "Ils échangent des routes et des avertissements."
+      "note": "Ils se rendent service entre gens du voyage et s’échangent des nouvelles."
     },
     {
       "slug": "srifa",
       "relation": "concurrente",
-      "note": "Ils se volent des clients et se rendent service."
+      "note": "Ils se volent des clients, puis se dépannent quand l’un des deux a des ennuis."
     }
   ],
   "tags": [

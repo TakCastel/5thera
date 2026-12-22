@@ -12,57 +12,57 @@
     "act": "III",
     "location": "Cité impériale, antichambre de la légate"
   },
-  "summary": "Caeso décide qui entre, avec quelle étiquette et devant qui. Il n’a rien d’un tortionnaire : il classe. Sa courtoisie est sincère, et elle remplit des dossiers. Il a senti une fuite dans la maison et ne sait plus à qui le dire.",
-  "appearance": "Uniforme repassé, tablettes de cire sous le bras, encre au pouce. Son regard s’attarde une seconde de trop sur ce qui ne colle pas.",
-  "voix": "Phrases courtes, vouvoiement impeccable. Il répète votre dernier mot quand il ne vous croit pas.",
+  "summary": "Caeso est l’assistant de la légate Serena Aquilios, et c’est par lui que passent tous ceux qui veulent la voir. Fils d’un petit notaire, il est entré dans l’administration à dix-neuf ans et il y a trouvé sa place, parce qu’il aime que les choses soient en ordre. Il traite bien les gens, même ceux qu’il doit signaler dans un rapport. Depuis quelques mois, il est persuadé que quelqu’un de la maison vend des renseignements. Cela l’empêche de dormir, d’autant qu’il ne sait plus à qui se confier.",
+  "appearance": "On le remarque peu au premier regard. Il a une quarantaine d’années, il est mince, bien rasé, et porte l’uniforme gris de l’administration, propre et un peu usé aux coudes. Il a le visage étroit, les yeux cernés, et des cheveux bruns qui commencent à reculer sur les tempes. Il se tient droit, les papiers serrés contre lui.",
+  "voix": "Il parle doucement, vouvoie tout le monde et s’excuse souvent de poser des questions. « Je suis désolé, on va devoir reprendre depuis le début. Vous dites que c’était un mardi ? »",
   "personality": [
     "Maître de lui",
     "Poli en toutes circonstances",
     "Méfiant par métier"
   ],
   "goals": [
-    "Garder l’affaire des reliques hors des couloirs",
-    "Éviter un scandale à la cour",
-    "Surveiller les PJ sans les braquer"
+    "Il veut que l’affaire des reliques reste entre quelques personnes de confiance, au moins jusqu’au vote du Conseil.",
+    "Il cherche à éviter à la légate un scandale dont ses rivaux se serviraient.",
+    "Il doit surveiller les personnages, et il préférerait y parvenir sans s’en faire des ennemis."
   ],
   "secrets": [
-    "Il a l’ordre de placer un surveillant auprès des PJ, quoi qu’ils négocient. S’ils refusent, il s’en chargera lui-même.",
-    "Il soupçonne une fuite et a déjà tendu deux pièges, sans résultat. Le coupable est le greffier Tullus Adrio."
+    "Il a reçu l’ordre de placer un surveillant auprès du groupe, quoi que celui-ci négocie. En cas de refus, il s’en chargera lui-même, à contrecœur.",
+    "Il a déjà tendu deux pièges pour trouver la fuite, sans résultat. Le coupable est le greffier Tullus Adrio, avec qui il déjeune une fois par semaine."
   ],
   "useInPlay": [
-    "Il interroge les PJ un par un et compare leurs réponses.",
-    "Il réclame des rapports, rappelle les délais et connaît le bon formulaire.",
-    "Au bastion, il ferme les portes sans bruit quand le saboteur est démasqué."
+    "Au scénario 8, il interroge les personnages un par un et compare leurs réponses, ce qui fait une bonne première scène de tension.",
+    "Il rappelle ensuite les délais et réclame les rapports. Servez-vous de lui chaque fois que la légate doit faire savoir quelque chose.",
+    "Au bastion, c’est lui qui fait fermer les portes quand le saboteur est démasqué."
   ],
   "hooks": [
-    "S’il respecte les PJ, il leur confie ses soupçons sur la fuite.",
-    "S’ils humilient l’Empire en public, il applique chaque règlement à la lettre."
+    "Si les personnages ont été francs avec lui, il vient leur confier ses soupçons et leur demande de l’aider à trouver le coupable.",
+    "S’ils humilient l’Empire en public, il se vexe et leur applique chaque règlement à la lettre."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
       "relation": "au service de",
-      "note": "Il traduit ses ordres en politesses."
+      "note": "Il travaille pour elle depuis onze ans et transforme ses ordres en lettres que les gens acceptent de lire."
     },
     {
       "slug": "agent-vaelor",
       "relation": "se méfie de",
-      "note": "Il reconnaît cette façon de menacer avec du beau papier."
+      "note": "Il n’a jamais vu son visage, mais il a eu entre les mains plusieurs de ses billets et il s’en méfie."
     },
     {
       "slug": "councilor-vicentius-daro",
       "relation": "consulté par lui",
-      "note": "Il note les demandes du conseiller, dates comprises."
+      "note": "Le conseiller passe souvent par lui pour connaître l’humeur de la légate, et Caeso garde une trace de chaque demande."
     },
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "l’a embauché",
-      "note": "Un dossier parfait. Il aurait dû s’en étonner."
+      "note": "Il l’a engagé pour le chantier après avoir vérifié ses références, qui étaient toutes fausses."
     },
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "lui envoie des ordres",
-      "note": "Un seul des deux ordres reçus à Vilverin est de sa main."
+      "note": "Il lui a écrit d’ouvrir le dépôt de Vilverin au groupe et ignore qu’un second ordre, un faux, est arrivé après le sien."
     }
   ],
   "tags": [

@@ -11,61 +11,61 @@
     "act": "I",
     "location": "Puits-Maigre, l’auberge du Seau percé"
   },
-  "summary": "Elle tient la seule auberge de la halte. Elle nourrit tous ceux qui tombent de fatigue, puis décide si elle les cache ou si elle prévient le guetteur.",
-  "appearance": "Tablier taché de vin et de cendre, regard direct, un gobelet toujours en main.",
-  "voix": "Elle pose des questions qui sonnent comme des constats. Elle ne sourit pas aux inconnus.",
+  "summary": "Mara-Lys tient la seule auberge de Puits-Maigre. Elle est arrivée de Hauteroche avec un mari caravanier, qui est mort de fièvre la deuxième année, et elle est restée parce qu’elle n’avait nulle part où rentrer. Elle élève seule leur fils, Joss. Elle nourrit tous ceux qui arrivent affamés, même sans argent, mais elle réfléchit à deux fois avant de les cacher, car c’est son garçon qui serait dans la salle si les choses tournaient mal.",
+  "appearance": "Une Bretonne d’une quarantaine d’années, solide, les joues rouges d’avoir passé la matinée devant le four. Ses cheveux bruns tiennent dans un foulard et son tablier porte des taches de vin et de cendre. Elle regarde les gens bien en face, les poings sur les hanches.",
+  "voix": "Elle parle fort, en faisant autre chose, et mélange les questions sérieuses avec les affaires de l’auberge. « Vous avez mangé ? Bon. Et ces hommes, ils sont combien ? Joss, la porte ! »",
   "personality": [
     "Pratique",
     "Méfiante",
     "Bonne, à ses conditions"
   ],
   "goals": [
-    "Garder son auberge ouverte",
-    "Ne pas attirer de soldats",
-    "Protéger son fils et ses voisins"
+    "Elle veut garder son auberge ouverte, puisqu’elle n’a rien d’autre à laisser à son fils.",
+    "Elle ne veut pas de soldats au village, ni d’un camp ni de l’autre.",
+    "Elle protège Joss et ses voisins avant de penser aux gens de passage."
   ],
   "secrets": [
-    "Sa cave débouche derrière le corral. Peu de gens le savent.",
-    "Des « voyageurs » du Thalmor ont déjà dormi chez elle, et elle a gardé leur argent."
+    "Sa cave débouche derrière le corral. Keld le sait, ainsi que deux ou trois clients de longue date.",
+    "Des « voyageurs » du Thalmor ont déjà dormi chez elle. Elle avait deviné qui ils étaient, elle a gardé leur argent, et elle n’en a parlé à personne."
   ],
   "useInPlay": [
-    "Convaincue, elle donne la salle du fond et la trappe de la cave, bien utile quand les éclaireurs arrivent.",
-    "Sinon, elle aide quand même, mais Keld Orrin surveille les PJ."
+    "Si les personnages la convainquent, elle leur donne la salle du fond et la trappe de la cave, par où l’on peut filer quand les éclaireurs arrivent.",
+    "Sinon, elle les nourrit quand même, mais elle envoie son fils prévenir Keld Orrin, qui les surveillera."
   ],
   "hooks": [
-    "Un client trop poli pose des questions dans sa salle : elle demande aux PJ de l’éloigner.",
-    "Si le village a payé pour eux, elle leur écrira ce qui s’est passé."
+    "Un client trop aimable pose des questions dans sa salle et elle demande aux personnages de l’éloigner sans casse.",
+    "Si le village a souffert à cause d’eux, elle leur écrira pour leur raconter ce qui s’est passé et qui manque."
   ],
   "connections": [
     {
       "slug": "sister-anara",
       "relation": "amie",
-      "note": "Elle l’appelle dès que quelqu’un saigne sur son plancher."
+      "note": "Elles sont amies, et Mara-Lys l’appelle dès qu’un client saigne."
     },
     {
       "slug": "hadring",
       "relation": "voisin",
-      "note": "Ils s’échangent des services et des mises en garde."
+      "note": "Il répare ce qui casse à l’auberge et elle lui garde une assiette."
     },
     {
       "slug": "watchman-keld-orrin",
       "relation": "complice",
-      "note": "Son fils lui sert de messager."
+      "note": "Elle le prévient des arrivées suspectes en lui envoyant Joss."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "cliente et logeuse",
-      "note": "Elle lui garde la chambre du fond, il lui rapporte les nouvelles."
+      "note": "Elle lui garde la chambre du fond et il lui rapporte des nouvelles de la côte."
     },
     {
       "slug": "srifa",
       "relation": "connaissance",
-      "note": "Elle compte les cuillères après chaque visite."
+      "note": "Elle l’aime bien, mais elle recompte les cuillères après son passage."
     },
     {
       "slug": "riven-sloane",
       "relation": "arrangement",
-      "note": "Il paie d’avance. Elle ne demande pas pourquoi."
+      "note": "Il paie sa table d’avance et elle ne lui demande pas à quoi elle sert."
     }
   ],
   "tags": [

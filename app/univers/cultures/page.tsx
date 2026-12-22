@@ -16,26 +16,30 @@ const HUMAINS: readonly Peuple[] = [
   {
     nom: 'Les Impériaux',
     texte:
-      'Gens de Cyrodiil, soldats en Colovie, marchands et lettrés sur le Niben. Ils ont écrit la plupart des lois de Tamriel et découvrent ce que cela fait de subir celles des autres. Beaucoup prient encore Talos, volets fermés.',
-    table: 'Vous savez à quel guichet s’adresser. Vous supportez mal qu’on vous parle de la Grande Guerre.'
+      'Ils habitent Cyrodiil, au centre du continent. En Colovie, à l’ouest, on devient fermier ou soldat, tandis que sur les rives du Niben, à l’est, on fait du commerce et des études. Comme leurs ancêtres ont gouverné presque tout Tamriel, ce sont eux qui ont écrit la plupart des lois que l’on y applique encore. Depuis la Grande Guerre, ils doivent en accepter qui viennent d’ailleurs, et ils le vivent mal. Beaucoup continuent de prier Talos le soir, une fois les volets fermés.',
+    table:
+      'Votre personnage sait remplir un formulaire et trouver le bon guichet, ce qui rendra service au groupe plus souvent que vous ne le pensez. Il a sûrement aussi un avis sur la guerre, et il s’énerve quand un étranger lui explique comment on aurait pu la gagner.'
   },
   {
     nom: 'Les Bretons',
     texte:
-      'Un vieux sang elfique coule chez ces habitants de Hauteroche, et la magie leur vient facilement. Leur pays compte plus de titres que de routes. Les Crevassais, dans les montagnes, sont leurs cousins mal vus : ils suivent leurs propres sorciers, et les Parjures sont ceux d’entre eux qui ont pris les armes.',
-    table: 'Votre famille a un blason, une dette ou les deux. Vous reconnaissez une insulte polie.'
+      'Les habitants de Hauteroche ont du sang elfique dans les veines, un sang très ancien, et la magie leur vient plus facilement qu’aux autres humains. Leur pays est divisé en une quantité de petites cours où tout le monde se connaît et où un titre compte beaucoup. Dans les montagnes de l’est vivent leurs cousins, les Crevassais, que l’on regarde de haut et dont on a peur. Ceux-là suivent leurs propres sorciers. Certains ont pris les armes pour chasser les étrangers de leurs terres, et on les appelle les Parjures.',
+    table:
+      'Il y a sans doute un blason dans votre famille, ou une dette, et souvent l’un explique l’autre. Votre personnage a grandi au milieu de gens très polis, et il devine quand on se moque de lui avec le sourire.'
   },
   {
     nom: 'Les Nordiques',
     texte:
-      'Peuple de Bordeciel, venu d’Atmora. Ils tiennent à leurs morts, à leurs jarls et à la parole donnée. L’interdiction de Talos, qu’ils tiennent pour l’un des leurs, a coupé des familles en deux.',
-    table: 'Vous avez choisi un camp pendant la guerre civile, ou votre père l’a fait pour vous.'
+      'Leurs ancêtres sont venus d’Atmora, un continent du nord, et ils se sont installés en Bordeciel. Ils honorent leurs morts, ils suivent leur jarl, et ils tiennent parole même quand cela leur coûte cher. Talos était l’un des leurs, à ce qu’ils disent. Lorsque l’Empire a accepté d’interdire son culte, certains ont obéi pour préserver la paix et d’autres ont pris les armes. On a vu des frères se battre l’un contre l’autre, et les repas de famille s’en ressentent encore.',
+    table:
+      'Pendant la guerre civile, votre personnage a choisi un camp, ou bien son père a choisi pour lui. Décidez lequel, et voyez s’il pense toujours que c’était le bon.'
   },
   {
     nom: 'Les Rougegardes',
     texte:
-      'Leurs ancêtres ont quitté Yokuda par la mer. Les Couronnes gardent les anciens usages, les Aïeux se sont mieux accommodés du reste de Tamriel, et chacun trouve que l’autre a tort depuis des siècles. Tous sont d’accord sur un point : Lenclume a tenu tête au Domaine sans l’aide de l’Empire.',
-    table: 'Une arme se respecte et se nomme. Vous n’avez pas oublié qui a signé le traité.'
+      'Ils descendent d’un peuple de guerriers qui a quitté Yokuda par la mer et conquis Lenclume. Deux grands partis se disputent le pays depuis des siècles. Les Couronnes conservent les anciens usages, alors que les Aïeux se sont mieux accommodés du reste de Tamriel. Ils se marient rarement entre eux et ne s’entendent presque sur rien. Un sujet les réunit pourtant, et il suffit de l’aborder pour que toute une salle vous donne raison : Lenclume a tenu tête au Domaine, et elle l’a fait sans l’aide de l’Empire.',
+    table:
+      'On vous a appris à respecter une arme, à l’entretenir et à lui donner un nom. Quant aux Impériaux du groupe, votre personnage peut bien les aimer, il n’oublie pas pour autant qui a signé le traité.'
   }
 ]
 
@@ -43,26 +47,30 @@ const ELFES: readonly Peuple[] = [
   {
     nom: 'Les Hauts-Elfes (Altmers)',
     texte:
-      'Ils vivent longtemps, écrivent tout et corrigent votre grammaire. Le Thalmor gouverne en leur nom, avec des listes et des rééducations. Il existe des exilés, des opposants, et des gens ordinaires qui baissent la voix.',
-    table: 'Hors de l’Archipel, on vous croit espion. Chez vous, on vous croirait traître.'
+      'Ils vivent très longtemps et consacrent une bonne partie de ce temps à étudier. Dans l’Archipel de l’Automne, on note tout, on connaît ses ancêtres sur vingt générations, et l’on reprend volontiers un invité sur sa grammaire. Le Thalmor gouverne en leur nom depuis le début de la Quatrième Ère. Il tient des listes, et il envoie en rééducation ceux qui s’y trouvent. Il existe donc aussi des exilés et des opposants, ainsi que beaucoup de gens ordinaires qui baissent la voix quand un uniforme passe dans la rue.',
+    table:
+      'Partout dans l’Empire, on prendra votre personnage pour un espion. S’il rentrait chez lui après avoir vécu parmi les humains, on le prendrait sans doute pour un traître. Demandez-vous à qui il peut encore dire ce qu’il pense.'
   },
   {
     nom: 'Les Elfes noirs (Dunmers)',
     texte:
-      'Les Grandes Maisons siègent toujours en Morrowind : Redoran y a pris la première place, et Sadras a remplacé Hlaalu au conseil. Le Tribunal est tombé, le Nouveau Temple honore Azura, Boethia et Mephala. Les Cendrais, nomades, vous diront qu’ils l’avaient toujours fait. Une partie du peuple vit en exil depuis l’Année rouge.',
-    table: 'Vous avez une maison ou un clan, et des ancêtres à qui rendre des comptes.'
+      'En Morrowind, tout passe par les Grandes Maisons, qui sont à la fois des familles et des partis. Redoran est aujourd’hui la plus puissante, et Sadras a pris au conseil la place de Hlaalu. Les trois dieux vivants du Tribunal sont tombés. Le Nouveau Temple honore à présent Azura, Boethia et Mephala, ce qui fait sourire les Cendrais, les nomades du pays, puisqu’ils n’ont jamais prié personne d’autre. Depuis l’Année rouge, une partie du peuple vit en exil, dans des quartiers où l’on garde les cendres de la famille sur une étagère.',
+    table:
+      'Votre personnage appartient à une Maison ou à un clan. Il a surtout des ancêtres, à qui il parle, et il se demande parfois ce qu’ils penseraient des gens avec qui il voyage.'
   },
   {
     nom: 'Les Elfes des bois (Bosmers)',
     texte:
-      'Le Pacte vert leur interdit de blesser les plantes de Val-Boisé ; ils mangent de la viande et construisent avec ce qui a déjà vécu. Hors de la forêt, chacun s’arrange avec sa conscience. Leur pays vit sous la tutelle du Thalmor.',
-    table: 'Vous trouvez étrange qu’on brûle du bois. Vous évitez de raconter les repas de famille.'
+      'Un serment très ancien, le Pacte vert, leur interdit de blesser les plantes de Val-Boisé. Ils se nourrissent donc de viande, et ils fabriquent leurs maisons et leurs outils avec de l’os, du cuir et tout ce qui a déjà vécu. Hors de la forêt, le serment ne s’applique plus vraiment, et chacun s’arrange avec sa conscience devant une miche de pain. Leur province est sous la tutelle du Thalmor. Certains s’en accommodent, et d’autres connaissent des sentiers où les patrouilles ne vont pas.',
+    table:
+      'Votre personnage a du mal à s’habituer à l’odeur du bois qui brûle. Il a aussi remarqué que les autres le regardent bizarrement lorsqu’il raconte les repas de son enfance, alors il a appris à en dire moins.'
   },
   {
     nom: 'Les Orques (Orsimers)',
     texte:
-      'D’origine elfique, traités en monstres pendant des siècles. Leur cité, Orsinium, a été rasée et rebâtie plusieurs fois. Certains vivent en forteresse sous l’autorité d’un chef et le code de Malacath, d’autres servent dans la Légion, où leur armurerie est très demandée.',
-    table: 'On vous engage pour votre carrure. On est surpris que vous sachiez lire le contrat.'
+      'On l’oublie souvent, mais les Orques sont d’origine elfique. Les autres peuples les ont traités en monstres pendant des siècles, et leur cité, Orsinium, a été rasée puis rebâtie plusieurs fois. Une partie d’entre eux vit dans des forteresses isolées, où un chef commande et où l’on suit le code de Malacath, le dieu des bannis. Beaucoup d’autres se sont engagés dans la Légion. On y apprécie leur courage et plus encore leurs forgerons, dont les armures sont très demandées.',
+    table:
+      'On engage votre personnage pour sa carrure, et l’on est surpris de le voir lire le contrat jusqu’au bout. Il a pu prendre l’habitude d’en jouer, ou bien en avoir assez depuis longtemps.'
   }
 ]
 
@@ -70,14 +78,16 @@ const BETES: readonly Peuple[] = [
   {
     nom: 'Les Khajiits',
     texte:
-      'La phase des deux lunes à la naissance décide de leur forme, du chat domestique au félin qu’on monte. Leurs caravanes vont partout, même là où les portes de la ville leur restent fermées. Beaucoup ont cru le Thalmor quand il a prétendu avoir rendu les lunes. D’autres posent des questions.',
-    table: 'Vous parlez volontiers de vous à la troisième personne. Le sucrelune a une place dans vos prières et dans vos ennuis.'
+      'Ce sont des félins, et la phase des deux lunes au moment de leur naissance décide de leur apparence. Dans une même famille, on peut trouver un enfant semblable à un chat domestique et un autre assez grand pour porter un cavalier. Leurs caravanes parcourent tout le continent, bien que certaines villes les obligent encore à camper devant les portes. Quand les lunes ont disparu puis sont revenues, beaucoup de Khajiits ont cru le Thalmor, qui prétendait les avoir rendues. D’autres se sont mis à poser des questions, et ils ne sont pas très bien vus.',
+    table:
+      'Votre personnage peut parler de lui à la troisième personne, comme on le fait souvent chez lui. Le sucrelune fait partie de ses prières depuis l’enfance. Les gardes impériaux y voient une marchandise interdite, et il faut le leur expliquer à chaque fouille.'
   },
   {
     nom: 'Les Argoniens',
     texte:
-      'Liés aux Hist, les arbres anciens du Marais noir, dont ils boivent la sève. Longtemps réduits en esclavage par des Maisons elfes noires, ils ont repris leur terre et une partie de celle de leurs maîtres. Ceux qui ont grandi loin des Hist se sentent parfois étrangers partout.',
-    table: 'Vous respirez sous l’eau. Vos amis oublient toujours de s’en étonner au bon moment.'
+      'Leur vie est liée aux Hist, les arbres anciens du Marais noir, dont ils boivent la sève et qui leur parlent à leur manière. Des Maisons d’Elfes noirs les ont longtemps capturés pour en faire des esclaves. Au début de cette ère, ils ont repris leur terre et occupé une partie de celle de leurs anciens maîtres. Tous n’ont pas grandi au marais. Ceux qui sont nés dans un port ou sur un domaine, loin des arbres, disent qu’ils ne se sentent chez eux nulle part.',
+    table:
+      'Votre personnage respire sous l’eau, et vous serez souvent le seul à vous en souvenir au moment où cela pourrait servir. Réfléchissez à ce que les Hist représentent pour lui, surtout s’il ne les a jamais entendus.'
   }
 ]
 
@@ -88,9 +98,7 @@ function Peuples({ liste }: { liste: readonly Peuple[] }) {
         <div key={p.nom}>
           <BookHeading>{p.nom}</BookHeading>
           <p>{p.texte}</p>
-          <p>
-            <strong>À la table :</strong> {p.table}
-          </p>
+          <p>{p.table}</p>
         </div>
       ))}
     </>
@@ -104,9 +112,10 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Aucun peuple n’est un caractère. Ces portraits disent ce que les autres attendent de votre personnage ; à vous de
-          décider s’il leur donne raison. Pour les règles, voyez la{' '}
-          <Link href="/regles/creation-personnage">création de personnage</Link>.
+          Voici les dix peuples que l’on rencontre partout à Tamriel, avec leur façon de vivre et la réputation qu’on leur
+          fait. Une réputation n’oblige à rien, et votre personnage peut très bien être un Nordique frileux ou un Haut-Elfe
+          timide. Il est tout de même utile de savoir ce que les autres attendent de lui quand il entre quelque part. Les
+          règles, elles, se trouvent dans la page <Link href="/regles/creation-personnage">Création de personnage</Link>.
         </p>
       </BookSection>
 
@@ -124,67 +133,73 @@ export default function Page() {
 
       <BookSection title="Ceux qui ont le pouvoir">
         <BookHeading>L’Empire</BookHeading>
-        <ul>
-          <li>
-            <strong>Le Conseil des Anciens</strong> vote les impôts et gouverne quand le trône vacille.
-          </li>
-          <li>
-            <strong>La Légion impériale</strong> tient les forts et les routes, avec moins d’hommes qu’il n’en faudrait.
-          </li>
-          <li>
-            <strong>Le Penitus Oculatus</strong> protège l’empereur et écoute aux portes.
-          </li>
-          <li>
-            <strong>Le Synode et le Collège des Murmures</strong> sont les deux héritiers rivaux de la Guilde des mages, dissoute
-            au début de la Quatrième Ère. Ils se disputent les faveurs du Conseil. Le Synode collectionne les artefacts ; le
-            Collège pratique plus ouvertement la conjuration et la nécromancie.
-          </li>
-        </ul>
+        <p>
+          En principe, l’empereur décide. En pratique, il partage le travail avec le Conseil des Anciens, qui vote les impôts
+          et gouverne à sa place chaque fois que le trône vacille. Pour la plupart des sujets, l’Empire a surtout le visage
+          d’un soldat de la Légion. C’est elle qui tient les forts et surveille les routes, avec beaucoup moins d’hommes qu’il
+          n’en faudrait. Il existe un autre corps dont on parle moins volontiers, le Penitus Oculatus. Ses agents protègent
+          l’empereur et se renseignent sur ceux qui pourraient lui vouloir du mal.
+        </p>
+        <p>
+          Les mages, autrefois réunis dans une seule guilde, se sont divisés au début de la Quatrième Ère. Il en est sorti deux
+          institutions rivales, le Synode et le Collège des Murmures, qui se disputent depuis les faveurs du Conseil. Le Synode
+          s’intéresse aux artefacts et les accumule. Le Collège pratique plus ouvertement la conjuration et la nécromancie, ce
+          qui lui vaut une réputation inquiétante. Un jeune mage doué sera approché par les deux et devra choisir.
+        </p>
         <BookHeading>Le Domaine aldmeri</BookHeading>
         <p>
-          Le Thalmor le dirige. Ses justiciers et ses justicières font appliquer l’interdiction de Talos jusque dans les
-          villages impériaux, et arrêtent au passage qui les intéresse. Ses agents préfèrent l’archive et la lettre cachetée à
-          l’épée. Ce qu’il veut à long terme, ses propres sujets évitent d’en parler.
+          Il est dirigé par le Thalmor. Ses justiciers et ses justicières parcourent les villages impériaux pour faire
+          respecter l’interdiction de Talos, et ils en profitent pour arrêter d’autres gens qui les intéressent. Les autorités
+          locales ont ordre de les laisser faire. Le reste du temps, leurs agents travaillent dans les archives et s’écrivent
+          des lettres cachetées, car le Thalmor préfère être bien renseigné plutôt que de tirer l’épée. Quant à ce qu’il veut vraiment à long terme, même ses propres sujets évitent d’en parler.
         </p>
-        <BookHeading>Ceux qu’on croise plus souvent</BookHeading>
+        <BookHeading>Ceux que l’on croise plus souvent</BookHeading>
         <p>
-          Un percepteur, un capitaine de port, une prêtresse de Mara, un passeur. La plupart des gens n’ont jamais vu un
-          conseiller impérial et vivent très bien ainsi.
+          La plupart des habitants de Tamriel n’ont jamais vu un conseiller impérial et n’en souffrent pas. Le pouvoir, pour
+          eux, c’est le percepteur qui passe à l’automne ou le capitaine du port qui décide si le bateau peut décharger. Ils
+          savent aussi que la prêtresse de Mara cache parfois des gens dans sa réserve, et qu’un certain passeur ne demande
+          jamais les papiers. Pensez à eux quand votre groupe aura besoin d’aide.
         </p>
       </BookSection>
 
       <BookSection title="Ceux qui ne sont plus là : les Dwemers">
         <p>
-          On les appelle aussi les Nains, à tort : ils étaient des Elfes, de taille ordinaire. Ils bâtissaient sous terre,
-          travaillaient le métal et le son, et se passaient des dieux. Tout leur peuple a disparu en un instant pendant la
-          Première Ère. Leurs villes restent, éclairées et gardées par des machines que personne n’a su refaire.
+          On les appelle souvent les Nains, et l’on se trompe, puisqu’il s’agissait d’Elfes de taille ordinaire. Ils vivaient
+          sous terre dans des villes immenses. Ils travaillaient le métal et le son avec un grand savoir,
+          et ils se passaient fort bien des dieux, ce qui choquait leurs voisins. Puis, un jour de la Première Ère, tout le
+          peuple a disparu en un instant. Leurs machines, elles, ont continué de tourner. Elles éclairent encore
+          les couloirs et les défendent contre tous ceux qui voudraient entrer, et personne n’a su en refaire de semblables.
         </p>
         <p>
-          Leur métal se vend au poids, leurs plans beaucoup plus cher. Dans l’Empire, le commerce des artefacts dwemers est
-          surveillé, ce qui fait vivre un grand nombre de contrebandiers.
+          Cela n’a jamais découragé les pilleurs. Le métal dwemer se vend au poids, et un plan lisible rapporte bien davantage.
+          L’Empire surveille ce commerce de près, de sorte qu’il se fait surtout la nuit et qu’il fait vivre un grand
+          nombre de contrebandiers.
         </p>
       </BookSection>
 
       <BookSection title="Croire">
-        <ul>
-          <li>
-            <strong>Les Divins.</strong> L’Empire en priait neuf. Il n’en reconnaît plus que huit depuis que Talos a été rayé de
-            la liste. Prêtres et temples de Mara, d’Arkay ou de Stendarr restent de bons refuges.
-          </li>
-          <li>
-            <strong>Les Princes daedriques.</strong> Ils répondent quand on les appelle, et c’est bien le problème. Les Elfes
-            noirs et les Orques honorent certains d’entre eux au grand jour ; ailleurs, on s’en cache.
-          </li>
-          <li>
-            <strong>Les ancêtres, les lunes, les arbres.</strong> Selon la province, le sacré loge dans un tombeau, dans le ciel
-            ou dans une sève.
-          </li>
-        </ul>
+        <p>
+          La religion officielle de l’Empire est celle des Divins. Il y en avait neuf, et il n’en reste que huit depuis que le
+          traité a fait rayer Talos de la liste. Leurs temples sont ouverts à tous. On y soigne les malades et on y enterre les
+          morts, et un personnage en fuite trouvera presque toujours un lit et une soupe chez les prêtres de Mara, d’Arkay ou
+          de Stendarr.
+        </p>
+        <p>
+          Les Princes daedriques sont d’une autre sorte. Ils vivent en Oblivion, ils répondent quand on les appelle, et ils
+          demandent presque toujours quelque chose en échange. Les Elfes noirs et les Orques en honorent certains au grand
+          jour. Ailleurs, on s’en cache, et une statuette retrouvée sous un plancher suffit à ruiner une famille.
+        </p>
+        <p>
+          Enfin, tout le monde ne prie pas dans un temple. Un Elfe noir demande conseil à ses ancêtres devant leur tombeau, un
+          Khajiit lève les yeux vers les lunes, et un Argonien écoute son arbre. Votre personnage a probablement gardé une
+          habitude de ce genre, même s’il prétend ne croire à rien.
+        </p>
         <RuleBox label="Conseil" title="Jouer les préjugés">
           <p>
-            Tamriel est plein de méfiance entre les peuples, et la campagne s’en sert. Mettez-vous d’accord avant de commencer
-            sur ce que vous voulez entendre à la table. Un regard, une porte fermée ou un prix doublé suffisent à raconter la
-            chose.
+            Les peuples de Tamriel se méfient beaucoup les uns des autres, et la campagne s’en sert. Parlez-en avant de
+            commencer, pour savoir ce que chacun accepte d’entendre à la table et ce qu’il préfère éviter. Vous n’avez pas
+            besoin d’insultes pour faire sentir la chose. Une aubergiste qui double le prix ou un garde qui ne fouille qu’une
+            seule personne du groupe suffisent largement.
           </p>
         </RuleBox>
       </BookSection>

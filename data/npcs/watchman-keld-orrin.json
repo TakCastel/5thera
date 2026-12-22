@@ -10,41 +10,41 @@
     "act": "I",
     "location": "Puits-Maigre, l’entrée de la rue"
   },
-  "summary": "Il surveille la route pour soixante personnes, avec une lance et une cloche. Il se moque du passé des voyageurs et veut savoir ce qui arrive derrière eux.",
-  "appearance": "Écharpe délavée, lance sans ornement, bottes usées par le sable. Il regarde par-dessus l’épaule de celui qui lui parle.",
-  "voix": "Lent et sec. Il laisse les menteurs parler trop longtemps.",
+  "summary": "Keld surveille la route de Puits-Maigre depuis son retour de la guerre, où il a perdu deux frères. Il a une lance, une cloche et soixante voisins à protéger. Le passé des voyageurs ne l’intéresse pas, mais il tient à savoir qui les suit. Une fois, il a accepté de l’argent pour envoyer des bandits ailleurs et cela a mal fini pour un hameau voisin. Il n’en a jamais parlé et il est devenu beaucoup plus dur avec les menteurs.",
+  "appearance": "Un Rougegarde d’une cinquantaine d’années, sec, le visage ridé par le soleil. Il porte une écharpe dont le bleu est presque parti et des bottes ressemelées plusieurs fois. Il se tient très droit, sa lance à la main, et il jette souvent un œil à la route par-dessus l’épaule de celui qui lui parle.",
+  "voix": "Il parle lentement et laisse de longs blancs que les gens nerveux se dépêchent de remplir. « Vous venez d’où ? » « Hm. Et vos chevaux, ils sont restés là-bas ? »",
   "personality": [
     "Soupçonneux",
     "Pratique",
     "Difficile à intimider"
   ],
   "goals": [
-    "Tenir la violence loin de la halte",
-    "Repérer vite les menteurs",
-    "Protéger les familles"
+    "Il veut que les bagarres se passent ailleurs que dans sa rue.",
+    "Il essaie de savoir rapidement à qui il a affaire, car il n’a pas les moyens de se tromper.",
+    "Il pense d’abord aux familles du village et leur demandera leur avis si l’affaire est grave."
   ],
   "secrets": [
-    "Il a déjà accepté de l’argent pour envoyer des bandits vers une autre route. Un hameau a brûlé.",
-    "Il connaît Fenn, le jeune déserteur du scénario 2, depuis sa naissance."
+    "Il a déjà accepté de l’argent pour envoyer des bandits vers une autre route. Un hameau a brûlé et il y pense toutes les nuits.",
+    "Il connaît depuis sa naissance Fenn, le jeune déserteur du scénario 2, et lui avait déconseillé de s’engager."
   ],
   "useInPlay": [
-    "Il juge les PJ à leur franchise. Un mensonge découvert le met sur leurs talons.",
-    "S’il comprend que les trois marchands sont du Thalmor, il sonne la cloche, et le village les met dehors."
+    "Il juge les personnages à leur franchise. S’il découvre un mensonge, il ne les quitte plus des yeux.",
+    "S’il comprend que les trois marchands sont du Thalmor, il sonne la cloche et le village les met dehors."
   ],
   "hooks": [
-    "Il oublie ce qu’il a vu si les PJ règlent un problème du village.",
-    "Il fait remarquer que l’avis de recherche ne porte ni signature ni sceau connu."
+    "Il veut bien oublier ce qu’il a vu si les personnages règlent un problème du village.",
+    "Il peut leur faire remarquer que l’avis de recherche ne porte aucune signature et que personne ne connaît ce sceau."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "complice",
-      "note": "Ils se préviennent l’un l’autre à chaque arrivée suspecte."
+      "note": "Ils se préviennent l’un l’autre dès qu’un inconnu leur paraît louche."
     },
     {
       "slug": "hadring",
       "relation": "voisin",
-      "note": "Il se fie à son flair et craint ses colères."
+      "note": "Il lui demande souvent son avis, mais il redoute ses colères."
     }
   ],
   "tags": [

@@ -11,42 +11,42 @@
     "act": "II",
     "location": "Auberge de la Lanterne sourde (travail B)"
   },
-  "summary": "Kesta fouille les voyageurs parce que des gens aux gants propres ont racheté sa dette. Elle prend les bourses pour faire vrai et cherche surtout les papiers scellés. Elle en sait juste assez pour être utile, et pour être supprimée.",
-  "appearance": "Mains vives, ongles cassés, capuche. Une broche de verre terni ferme son col.",
-  "voix": "Agressive au début, puis trop vite et trop bas. Elle dit « je sais rien » juste avant de dire ce qu’elle sait.",
+  "summary": "Kesta a vingt-deux ans, et son père lui a laissé une dette qu’elle rembourse depuis sa mort. Un jour, des Hauts-Elfes très polis lui ont annoncé qu’ils l’avaient rachetée. Depuis, elle fouille les voyageurs de la Lanterne sourde à la recherche de papiers scellés, et elle prend les bourses pour que cela ressemble à du vol. Elle sait qu’elle en a trop vu et que ces gens-là finiront par se passer d’elle. Elle voudrait partir avant.",
+  "appearance": "C’est une Bretonne menue, aux épaules étroites, qui garde sa capuche même à table. Elle porte des vêtements sombres trop légers pour la saison, fermés au col par une broche de verre terni. Elle a le visage pâle, des ongles cassés, et elle ne tient pas en place. Tant qu’elle porte la broche, on n’arrive plus à la décrire une fois qu’elle est partie.",
+  "voix": "Elle commence par être agressive, puis elle parle trop vite et trop bas. « Je sais rien, moi. Demandez à quelqu’un d’autre. » Ensuite, si on ne la bouscule pas, elle raconte presque tout, et elle a l’air soulagée.",
   "personality": [
     "Maligne",
     "Terrifiée",
     "Sur la défensive"
   ],
   "goals": [
-    "Rester en vie",
-    "Solder sa dette",
-    "Quitter la ville avant qu’on n’ait plus besoin d’elle"
+    "Elle veut rester en vie.",
+    "Elle veut finir de payer sa dette, même si elle ne croit plus vraiment qu’on la laissera faire.",
+    "Elle économise pour quitter la ville avant qu’on n’ait plus besoin d’elle."
   ],
   "secrets": [
-    "Elle doit signaler les papiers scellés et toute personne qui parle de Dwemers ou d’Ammar al-Rihad.",
-    "Sa broche d’Illusion brouille le souvenir de son visage. Elle est censée la rendre et compte bien la garder.",
-    "Elle a volé à Syllandil une page de catalogue sur le « vaisseau éthernautique »."
+    "Elle doit signaler les papiers scellés, ainsi que toute personne qui parle des Dwemers ou d’Ammar al-Rihad.",
+    "Sa broche d’Illusion brouille le souvenir de son visage. Elle est censée la rendre un jour, et elle compte bien la garder.",
+    "Elle a volé à Syllandil une page de catalogue sur le « vaisseau éthernautique », pour avoir de quoi se défendre."
   ],
   "useInPlay": [
-    "Le cœur du travail B. La livrer, la cacher ou la retourner change l’Attention.",
-    "La rattraper sur les toits : Athlétisme DD 14. La retourner : Discours DD 13."
+    "Elle est au centre de l’enquête à l’auberge. Selon que le groupe la livre, la cache ou la fait travailler contre Syllandil, l’Attention change.",
+    "Il faut un test d’Athlétisme DD 14 pour la rattraper sur les toits, et un test de Discours DD 13 pour la convaincre de changer de camp."
   ],
   "hooks": [
-    "La page de catalogue est cachée dans la soupente où elle dort, derrière la porte.",
-    "Cachée par les PJ, elle leur doit un service et sait encore voler une clé."
+    "La page de catalogue est cachée dans la soupente où elle dort, derrière la porte de service.",
+    "Si les personnages l’ont cachée, elle leur doit un service, et elle sait encore très bien voler une clé."
   ],
   "connections": [
     {
       "slug": "innkeeper-bren-kastor",
       "relation": "vole ses clients",
-      "note": "Elle s’en veut : il lui offre la soupe."
+      "note": "Elle vole ses clients et elle s’en veut, parce qu’il lui offre la soupe."
     },
     {
       "slug": "inquisitor-syllandil",
       "relation": "à sa merci",
-      "note": "Elle l’appelle « l’homme aux gants propres »."
+      "note": "Il la tient par sa dette. Elle a peur de lui, justement parce qu’il est toujours aimable."
     }
   ],
   "stats": {

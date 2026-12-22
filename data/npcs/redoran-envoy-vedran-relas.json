@@ -12,41 +12,41 @@
     "act": "III",
     "location": "Cité impériale, délégations étrangères"
   },
-  "summary": "Vedran représente une Maison qui vit depuis des siècles à côté des ruines dwemers. Il offre des spécialistes, des passeurs et un comptoir sûr. En échange, les PJ entrent dans les affaires de Morrowind, où une faveur se rend rarement au prix convenu.",
-  "appearance": "Soie sombre sous un cuir de voyage, chevalière portée bien en vue. Il se tient comme s’il attendait un duel.",
-  "voix": "Grave et sec. Il répond aux insultes par une anecdote sur quelqu’un qui a essayé la même.",
+  "summary": "Vedran est l’envoyé de la maison Redoran à la Cité impériale. Les Redoran vivent depuis des siècles à côté des ruines dwemers, et il est convaincu que cet héritage appartient d’abord à Morrowind. Il peut offrir des spécialistes, des passeurs et un comptoir sûr. Il tient toujours sa parole et attend la même chose des autres. Ce qu’il cache, c’est qu’il joue sa charge dans cette affaire : ses anciens lui ont donné une dernière chance de rapporter quelque chose, et il a une fille à qui il voudrait laisser un nom respecté.",
+  "appearance": "Vedran est un Elfe noir d’âge mûr, sec et de haute taille. Il porte un manteau de voyage en cuir sur une tunique de soie sombre, et une chevalière aux armes de sa Maison. Une vieille brûlure lui marque la joue gauche. Il se tient très droit, même assis, et penche un peu la tête pour écouter.",
+  "voix": "Il a la voix grave et prend le temps de finir ses phrases. Il est cérémonieux au début, puis plus simple quand il se sent en confiance. « Je vous remercie de me recevoir. Je peux garder mon manteau ? Il fait toujours froid dans cette ville. »",
   "personality": [
     "Fier",
     "Maître de lui",
     "Fidèle à la parole donnée, au mot près"
   ],
   "goals": [
-    "Grandir le nom de sa Maison",
-    "Rapporter les restes du colosse en Morrowind",
-    "Empêcher l’Empire de s’approprier seul l’héritage dwemer"
+    "Il veut que sa Maison retrouve l’importance qu’elle a perdue.",
+    "Il compte rapporter les restes du colosse en Morrowind.",
+    "Il refuse que l’Empire s’approprie seul l’héritage des Dwemers."
   ],
   "secrets": [
-    "Ses passeurs font déjà sortir de la « ferraille » dwemer par Cheydinhal.",
-    "Il a promis des résultats à ses anciens. S’il rentre les mains vides, il perdra sa charge."
+    "Ses passeurs font déjà sortir des pièces dwemers par Cheydinhal, déclarées comme de la ferraille.",
+    "Il a promis des résultats à ses anciens. S’il rentre les mains vides, il perdra sa charge, et il ne l’avouera que si on lui demande pourquoi il insiste autant."
   ],
   "useInPlay": [
-    "Demande : une copie complète du journal dwemer. Offre : des spécialistes, des passeurs et un comptoir près de Cheydinhal. Ligne rouge : une copie falsifiée.",
-    "Il est le premier à dire que les pièces d’Alinor sont celles d’un corps."
+    "Il demande une copie complète du journal dwemer. Il offre des spécialistes, des passeurs et un comptoir près de Cheydinhal. Il rompt l’accord si la copie est falsifiée.",
+    "Il est le premier à comprendre que les pièces commandées à Alinor sont celles d’un corps. Servez-vous de lui si les joueurs passent à côté."
   ],
   "hooks": [
-    "S’il découvre une page manquante, il réclame réparation, en public et selon les formes.",
-    "Il connaît quelqu’un qui a vu une jambe de laiton traverser le brouillard, et qui a cessé de dormir."
+    "S’il découvre qu’il manque une page à sa copie, il réclame réparation devant tout le monde, avec beaucoup de formes.",
+    "Il connaît quelqu’un qui a vu une jambe de laiton traverser le brouillard et qui ne dort plus depuis. Il peut arranger une rencontre."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
       "relation": "adversaire courtois",
-      "note": "Il veut la copie qu’elle interdit."
+      "note": "Ils se respectent, mais il lui faut une copie du journal et elle a interdit qu’on la lui donne."
     },
     {
       "slug": "guide-yara-stonepath",
       "relation": "a entendu parler de",
-      "note": "Il juge une expédition à son guide."
+      "note": "On lui a parlé d’elle en bien et il aimerait l’engager pour ses propres expéditions."
     }
   ],
   "tags": [

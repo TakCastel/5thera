@@ -18,87 +18,48 @@ export default function Page() {
         subtitle="Des prisonniers que personne ne devait revoir vivants."
       />
 
-      <BookSection title="L’acte en bref">
+      <BookSection title="Ce que vous allez raconter">
         <p>
-          Comme souvent dans les Elder Scrolls, tout commence en prison. Les PJ croupissent à Fort Brisegrès, entre
-          Cyrodiil et Lenclume, chacun pour une raison que son joueur invente. Une nuit d’orage, le Thalmor attaque pour
-          reprendre un dossier volé et l’homme qui l’a volé, <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>. Les PJ
-          s’évadent dans le désordre, passent la frontière à pied et atteignent un village où leur signalement est déjà
-          affiché.
+          Comme souvent dans les Elder Scrolls, tout commence en prison. Vos joueurs se réveillent dans les cellules de Fort Brisegrès, une garnison oubliée entre Cyrodiil et Lenclume, et chacun d’eux vous dira pourquoi il est là. Ils ne se connaissent pas, et ils ignorent qu’à l’étage, on cache un homme nommé <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, qui a volé au Thalmor un dossier très compromettant.
         </p>
         <p>
-          L’acte se joue en trois séances d’environ trois heures. Il transforme des inconnus en groupe et leur donne un
-          ennemi, la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>. Il se termine sur un choix de route, vers
-          Haltevoie ou vers Sentinelle.
-        </p>
-      </BookSection>
-
-      <BookSection title="Les trois scénarios">
-        <p>
-          <strong>
-            1. <Link href="/campagne/scenarios/act-i/prison-escape">La Nuit sans témoins</Link>.
-          </strong>{' '}
-          S’évader avant que le fort s’écroule. Une horloge de six crans oblige à choisir : récupérer son équipement,
-          prendre le dossier, sauver Ammar, dégager un blessé. On ne peut pas tout faire.
+          Dans <Link href="/campagne/scenarios/act-i/prison-escape">La Nuit sans témoins</Link>, le Thalmor vient le reprendre. Il attaque le fort en plein orage, avec l’intention de ne laisser personne raconter ce qui s’est passé, et vos joueurs profitent du désordre pour sortir de leurs cellules. Le bâtiment s’écroule un peu plus à chaque erreur. Ils auront envie de récupérer leurs affaires, de mettre la main sur le dossier, de sauver Ammar et d’aider un gamin coincé sous une poutre, mais ils n’auront pas le temps de tout faire. C’est aussi là qu’ils rencontrent la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, qui dirige l’attaque et qu’ils reverront jusqu’à la fin de la campagne.
         </p>
         <p>
-          <strong>
-            2. <Link href="/campagne/scenarios/act-i/the-pursuit">Les Collines qui chassent</Link>.
-          </strong>{' '}
-          Semer les poursuivants avant l’aube. Trois routes, trois risques, et un compteur de Distance. Ceux que les PJ
-          ont aidés ou humiliés au fort décident de qui leur court après.
+          Vient ensuite une nuit de fuite, dans <Link href="/campagne/scenarios/act-i/the-pursuit">Les Collines qui chassent</Link>. Il faut descendre du col et passer la frontière avant l’aube, avec des soldats derrière soi. Ce que les joueurs ont fait au fort commence à compter, puisque ceux qu’ils ont aidés ou humiliés décident de qui leur court après. Le scénario s’achève sur un moment calme, au lever du jour, où les personnages peuvent enfin se parler. Ne le sautez pas. Ils ont besoin d’une raison de rester ensemble et, bien souvent, ils la trouvent là.
         </p>
         <p>
-          <strong>
-            3. <Link href="/campagne/scenarios/act-i/the-refuge">Le Maigre Refuge</Link>.
-          </strong>{' '}
-          Tenir trois heures dans un village méfiant. Il faut s’y soigner, s’occuper d’un avis de recherche et obtenir le
-          nom d’un contact, avant l’arrivée de trois voyageurs trop polis.
+          Au matin, ils arrivent à Puits-Maigre, et leur description est déjà affichée près du puits. <Link href="/campagne/scenarios/act-i/the-refuge">Le Maigre Refuge</Link> leur donne trois heures, dans le meilleur des cas, pour se faire soigner, convaincre des villageois méfiants et comprendre ce que contient ce dossier. Puis trois marchands bien aimables viennent demander après eux. Ils repartent avec le nom d’un contact, sur la route de Haltevoie ou sur celle de Sentinelle, et c’est leur choix qui lance l’acte II.
+        </p>
+        <p>
+          Comptez trois séances d’environ trois heures. Si tout se passe bien, les personnages voyageront désormais ensemble par choix, et vos joueurs auront envie de revoir Larethil pour lui rendre la monnaie de sa pièce.
         </p>
       </BookSection>
 
-      <BookSection title="Ce qu’il faut suivre">
-        <p>Quatre réponses, à noter au fil des séances, changent la suite de la campagne :</p>
-        <ul>
-          <li>
-            <strong>Qui a le dossier ?</strong> Il contient trois feuillets : des achats de pièces dwemers, la position
-            d’une ruine appelée l’Airain creux, et un ordre signé de l’archimage Vaelion Sul. Si les PJ le perdent,{' '}
-            <Pnj slug="srifa">S’rifa</Pnj> a sauvé celui de la ruine.
-          </li>
-          <li>
-            <strong>Où est Ammar ?</strong> Avec les PJ, prisonnier de Larethil ou mort. Dans tous les cas, quelqu’un
-            peut leur donner le contact de l’acte II.
-          </li>
-          <li>
-            <strong>Qui peut les décrire ?</strong> <Pnj slug="warden-brolin">Brolin</Pnj>,{' '}
-            <Pnj slug="operative-elyndor">Elyndor</Pnj> ou le jeune déserteur Fenn. Moins ils parlent, plus les PJ
-            entrent en ville tranquilles.
-          </li>
-          <li>
-            <strong>À qui doivent-ils une faveur ?</strong> S’rifa et <Pnj slug="riven-sloane">Riven Sloane</Pnj>{' '}
-            tiennent leurs comptes.
-          </li>
-        </ul>
-      </BookSection>
-
-      <RuleBox title="Mener l’acte I" label="Conseil">
+      <BookSection title="Ce que vos joueurs vont changer">
         <p>
-          Les difficultés vont de 8 à 13, avec un seul test à 15, dans la cour du fort. Avec des personnages débutants,
-          un combat contre deux ou trois gardes se passe bien. Contre Larethil et son escorte, il est perdu d’avance, et
-          les joueurs doivent le comprendre avant de charger.
+          Gardez une feuille à côté de vous pendant ces trois séances, parce que certaines choses auront des conséquences longtemps après. La première est le dossier. Il contient trois feuillets : une liste d’achats de pièces dwemers, la position d’une ruine appelée l’Airain creux, et un ordre signé de l’archimage Vaelion Sul. Le groupe peut très bien le perdre. Dans ce cas, <Pnj slug="srifa">S’rifa</Pnj>, la contrebandière de la cellule d’en face, aura réussi à sauver le feuillet de la ruine, et la campagne continue.
         </p>
         <p>
-          Quand un test échoue, l’histoire avance quand même : cochez un cran, réclamez un prix, faites arriver
-          quelqu’un. Laissez aussi un moment calme à l’aube du scénario 2. Les PJ ont besoin d’une raison de rester
-          ensemble, et elle se trouve souvent dans cette conversation.
+          La deuxième est le sort d’Ammar, qui peut finir l’acte aux côtés des personnages, prisonnier de Larethil, ou mort. Ne forcez rien. S’il n’est plus là, quelqu’un d’autre reconnaîtra le cachet du dossier et leur donnera les mêmes noms.
+        </p>
+        <p>
+          Notez aussi qui peut les décrire. Le geôlier <Pnj slug="warden-brolin">Brolin</Pnj> les a vus de près, l’<Pnj slug="operative-elyndor">agent Elyndor</Pnj> aussi, sans oublier Fenn, un jeune déserteur qu’ils croiseront dans les collines. Moins ces trois-là parleront, plus l’arrivée en ville sera tranquille. Enfin, S’rifa et le faussaire <Pnj slug="riven-sloane">Riven Sloane</Pnj> rendent volontiers service contre une promesse. Écrivez ces promesses quelque part, vos joueurs les auront oubliées quand on viendra les leur rappeler.
+        </p>
+      </BookSection>
+
+      <RuleBox title="Avec des personnages débutants" label="Conseil">
+        <p>
+          Les difficultés de l’acte vont de 8 à 13, avec un seul test à 15, dans la cour du fort. Un combat contre deux ou trois gardes se passe bien. Face à Larethil et à son escorte, en revanche, le groupe n’a aucune chance, et il vaut mieux que les joueurs le comprennent avant de charger. Dites-le franchement si nécessaire.
+        </p>
+        <p>
+          Quand un test échoue, faites quand même avancer l’histoire. Cochez un cran, demandez un prix ou faites arriver quelqu’un. Une porte qui reste fermée arrête la partie, alors qu’un garde qui arrive au mauvais moment la relance.
         </p>
       </RuleBox>
 
       <RuleBox title="Pourquoi la frontière compte" label="Canon">
         <p>
-          Après la Grande Guerre, l’Empire a renoncé à Lenclume, et les Rougegardes ont repoussé le Domaine aldmeri sans
-          son aide. Ni la Légion ni le Thalmor n’y sont chez eux. C’est ce qui rend la fuite possible, et ce qui oblige
-          les éclaireurs du scénario 3 à se déguiser.
+          Pour obtenir la paix après la Grande Guerre, l’Empire a renoncé à Lenclume. Les Rougegardes ont continué à se battre sans son aide et ils ont fini par repousser le Domaine aldmeri. Ni la Légion ni le Thalmor n’y sont donc chez eux. Voilà pourquoi il vaut la peine de fuir dans cette direction, et pourquoi les éclaireurs du scénario 3 doivent se déguiser.
         </p>
       </RuleBox>
     </BookPage>

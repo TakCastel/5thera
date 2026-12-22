@@ -10,46 +10,46 @@
     "act": "I",
     "location": "Puits-Maigre, la forge"
   },
-  "summary": "Il ferre les mules et répare les essieux. Il a quitté Bordeciel après qu’une inspection du Thalmor lui a pris son frère, et le mot « justicier » lui fait encore lâcher son marteau.",
-  "appearance": "Bras noirs de suie, paumes couvertes de cals, une amulette de Talos usée qu’il cache sous sa chemise.",
-  "voix": "Il répond par un mot, sauf quand il parle de métal.",
+  "summary": "Hadring ferre les mules et répare les essieux des caravanes. Il vivait en Bordeciel avec son frère cadet, qui priait Talos à voix haute malgré l’interdiction. Un matin, une inspection du Thalmor a emmené le frère, et personne n’a jamais su où. Hadring est parti le plus loin possible. Il s’est fait une place à Puits-Maigre, où on l’aime bien, mais il n’a pas cessé d’être en colère.",
+  "appearance": "Un Nordique d’une quarantaine d’années, très grand, avec des bras épais couverts de vieilles brûlures. Sa barbe blonde est roussie d’un côté. Il travaille en tablier, chemise fermée jusqu’au cou malgré la chaleur, parce qu’il porte dessous une amulette de Talos.",
+  "voix": "Il répond par un mot ou deux et retourne à son travail, sauf si on lui parle de métal. « Mouais. » « Posez ça là. Non, à plat, vous allez me le tordre. »",
   "personality": [
     "Direct",
     "Protecteur envers ses voisins",
     "Colérique dès qu’on parle du Thalmor"
   ],
   "goals": [
-    "Fournir le village",
-    "Que les ennuis du Thalmor passent leur chemin",
-    "Régler un vieux compte si l’occasion vient"
+    "Il veut que le village ait des outils et des roues en état, car les caravanes sont tout ce qui le fait vivre.",
+    "Il espère que le Thalmor ne viendra jamais jusqu’ici, tout en se tenant prêt pour ce jour-là.",
+    "S’il a une occasion de venger son frère, il aura du mal à la laisser passer."
   ],
   "secrets": [
-    "Son frère a été arrêté parce qu’il priait Talos. Hadring l’avait supplié d’être discret.",
-    "Une douzaine de lances sont cachées sous son tas de charbon."
+    "Son frère a été arrêté parce qu’il priait Talos. La veille, Hadring l’avait supplié d’être plus discret, et ils s’étaient quittés fâchés.",
+    "Une douzaine de lances sont cachées sous son tas de charbon. Keld est au courant."
   ],
   "useInPlay": [
-    "Il rééquipe les PJ : une arme et une armure légère, contre des pièces, du travail ou un objet pris au Thalmor.",
-    "Si on lui lit la liste d’achats, il comprend que ces pièces servent à porter des charges énormes."
+    "Il peut rééquiper les personnages avec une arme et une armure légère chacun, contre des pièces, du travail ou un objet pris au Thalmor.",
+    "Si on lui lit la liste d’achats du dossier, il comprend que ces pièces servent à porter des charges énormes et qu’on bâtit quelque chose de très grand."
   ],
   "hooks": [
-    "Il achète toute lame elfique et raconte volontiers d’où viennent les autres.",
-    "Il peut demander qu’on cherche le nom de son frère sur les listes du Thalmor."
+    "Il achète toutes les lames elfiques qu’on lui apporte et veut savoir comment on les a eues.",
+    "S’il fait confiance aux personnages, il leur demandera de chercher le nom de son frère sur les listes du Thalmor."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "voisine",
-      "note": "Ils s’échangent des services et des mises en garde."
+      "note": "Il répare ce qui casse à l’auberge et elle lui garde une assiette."
     },
     {
       "slug": "watchman-keld-orrin",
       "relation": "voisin",
-      "note": "Keld se fie à son flair et craint ses colères."
+      "note": "Keld lui demande souvent son avis, mais il redoute ses colères."
     },
     {
       "slug": "justiciar-larethil",
       "relation": "ennemie",
-      "note": "Il ne la connaît pas. Son titre lui suffit."
+      "note": "Il ne l’a jamais rencontrée. Il sait seulement qu’elle est justicière, et cela lui suffit."
     }
   ],
   "tags": [

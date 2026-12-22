@@ -12,56 +12,56 @@
     "act": "II",
     "location": "Grande ville (librairie de textes rares)"
   },
-  "summary": "Elle vend des livres rares et des rendez-vous qui le sont davantage. Nahla ne refuse jamais rien : elle annonce un prix, et le client comprend tout seul.",
-  "appearance": "Manches nettes, rayons alignés, une clochette de porte bourrée de feutre. Elle vous jauge avant de vous saluer.",
-  "voix": "Chaleureuse avec les livres, sèche avec les gens. Elle laisse un silence après chaque prix.",
+  "summary": "Nahla a hérité d’une librairie ruinée et elle l’a sauvée en vendant autre chose que des livres. Des gens qui ne peuvent pas se montrer ensemble se retrouvent dans son arrière-boutique, et elle prend une commission. L’an passé, elle l’a louée à des « collectionneurs » étrangers, et elle a mis trop longtemps à comprendre pour qui ils travaillaient. Elle ne l’avoue à personne. Elle aide le groupe en partie pour cela, mais elle le fera tout de même payer.",
+  "appearance": "C’est une Rougegarde élégante d’une quarantaine d’années, un peu ronde, toujours vêtue de bleu ou de vert foncé. Elle porte ses cheveux sous un foulard et de petites boucles d’oreilles en argent. Elle vient à votre rencontre en souriant, elle regarde vos chaussures, puis vos mains, et elle vous propose du thé.",
+  "voix": "Elle est chaleureuse et un peu bavarde quand il s’agit de livres, et beaucoup plus brève quand il s’agit d’argent. « Celui-là, vous pouvez le toucher, il est solide. Pour l’autre affaire, ce sera vingt. Oui, vingt, je sais. » Une fois son prix donné, elle attend.",
   "personality": [
     "Polie",
     "Calculatrice",
     "Prête à tout pour sa boutique"
   ],
   "goals": [
-    "Tenir les autorités loin de sa boutique",
-    "Entretenir son réseau",
-    "Gagner de l’argent sans se faire un nom"
+    "Elle veut tenir la garde et les étrangers loin de sa boutique.",
+    "Elle entretient de bonnes relations avec tous ceux qui peuvent lui rendre service un jour.",
+    "Elle voudrait gagner assez d’argent pour ne plus avoir besoin de ce second métier."
   ],
   "secrets": [
-    "Elle a loué son arrière-boutique à des « collectionneurs » du Thalmor avant de comprendre qui ils étaient.",
-    "Elle a gardé la liste des ouvrages dwemers qu’ils ont demandés."
+    "Elle a loué son arrière-boutique à des agents du Thalmor avant de comprendre qui ils étaient.",
+    "Elle a conservé la liste des ouvrages dwemers qu’ils lui avaient demandés."
   ],
   "useInPlay": [
-    "Dernière étape avant le contact, dans les deux villes.",
-    "Elle remplace le contact au scénario 5 s’il a été pris."
+    "Dans les deux villes, il faut passer par elle pour rencontrer le contact.",
+    "Si le contact a été pris, c’est elle qui le remplace au scénario 5."
   ],
   "hooks": [
-    "Elle demande aux PJ de récupérer un relevé de mines prêté à Sera Linne.",
-    "Contre paiement, elle les prévient que leur description circule, et à quel prix."
+    "Elle demande au groupe de récupérer un relevé de mines qu’elle a prêté à Sera Linne.",
+    "Contre un peu d’argent, elle prévient les personnages que leur description circule et leur dit combien elle se vend."
   ],
   "connections": [
     {
       "slug": "factor-salim-jarin",
       "relation": "en affaires",
-      "note": "Elle échange des noms contre des itinéraires."
+      "note": "Ils font des affaires ensemble. Elle lui donne des noms, il lui donne des itinéraires."
     },
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "discrète alliée",
-      "note": "Lui rachète parfois des feuillets « perdus »."
+      "note": "Elles se font confiance, et Nahla lui rachète parfois des feuillets « perdus »."
     },
     {
       "slug": "tavern-runner-pip",
       "relation": "l’emploie à la course",
-      "note": "Il jure qu’il ne lit pas les messages."
+      "note": "Elle lui confie ses messages, qu’il jure de ne pas lire."
     },
     {
       "slug": "apprentice-sera-linne",
       "relation": "lui a prêté un livre",
-      "note": "Le relevé de mines. Elle le veut avant que d’autres ne le demandent."
+      "note": "Elle lui a prêté un relevé de mines et voudrait le reprendre avant que quelqu’un d’autre ne le trouve."
     },
     {
       "slug": "innkeeper-bren-kastor",
       "relation": "le connaît",
-      "note": "Ses clients hésitants viennent de chez lui."
+      "note": "Ils se connaissent bien. Il lui envoie les clients qui n’osent pas pousser sa porte."
     }
   ],
   "scenarios": [

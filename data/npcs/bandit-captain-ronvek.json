@@ -11,47 +11,47 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes (la Récolte de nuit)"
   },
-  "summary": "Un ancien soldat qui pille avec un plan et des horaires. On l’a engagé pour rapporter un coffret de fragments dwemers. Il avait interdit de tuer, et l’un de ses hommes a étranglé un couple dans son lit.",
-  "appearance": "Armure légère noircie, foulard sur la bouche, cendre grise sur les joues pour jouer au draugr.",
-  "voix": "Des ordres brefs, à voix basse. Il compte ses hommes à haute voix quand il s’inquiète.",
+  "summary": "Ronvek a servi dix ans dans la Légion et il en est parti sans solde ni pension, comme beaucoup d’autres. Il s’est mis à piller avec quatre anciens camarades, en s’efforçant de le faire proprement. Un acheteur l’a engagé pour retrouver un coffret de fragments dwemers dans un hameau, et il avait interdit de tuer. L’un de ses hommes a pourtant étranglé un couple dans son lit. Ronvek n’a pas osé le punir devant les autres, et il s’en rend compte chaque fois qu’il le regarde.",
+  "appearance": "C’est un Nordique large d’épaules, proche de la cinquantaine, avec une barbe blonde qui grisonne. Il porte une armure légère noircie à la suie et un foulard qu’il remonte sur sa bouche. La nuit, il se couvre les joues de cendre pour passer pour un draugr. Sans la cendre, on voit surtout un homme fatigué.",
+  "voix": "Il donne des ordres courts, à voix basse, et il répète souvent la même chose quand il est inquiet. « On prend le coffret et on s’en va. J’ai dit on s’en va. » S’il discute, il parle franchement et ne cherche pas à se faire passer pour meilleur qu’il n’est.",
   "personality": [
     "Froid et pratique",
     "Sans goût pour la cruauté",
     "Prompt à la retraite"
   ],
   "goals": [
-    "Être payé",
-    "Livrer le coffret intact",
-    "Ne pas pendre pour le crime de Skerr"
+    "Il veut être payé, parce qu’il doit de l’argent à ses hommes.",
+    "Il doit livrer le coffret intact à son acheteur.",
+    "Il refuse d’être pendu pour ce que Skerr a fait."
   ],
   "secrets": [
-    "Un acheteur vêtu de gris l’attend à la borne sept. Sa cire porte trois plumes autour d’un œil.",
-    "Il a recopié les mots « tablette » et « vaisseau éthernautique » sans les comprendre.",
-    "Il a lancé lui-même la rumeur des draugr."
+    "Un acheteur vêtu de gris l’attend à la borne sept. La cire de son billet porte trois plumes autour d’un œil.",
+    "Il a recopié les mots « tablette » et « vaisseau éthernautique » sans savoir ce qu’ils voulaient dire.",
+    "C’est lui qui a lancé la rumeur des draugr, afin que les gens restent enfermés chez eux."
   ],
   "useInPlay": [
-    "Un combat qu’on peut arrêter en parlant : Discours DD 13, +2 si on nomme Skerr.",
+    "On peut arrêter le combat en lui parlant, avec un test de Discours DD 13, et +2 si quelqu’un nomme Skerr.",
     "Il porte sur lui le billet qui mène à la borne sept."
   ],
   "hooks": [
-    "Il livre Skerr contre un départ libre. Que fait le hameau de l’assassin ?",
-    "S’il s’échappe sans être payé, il revient plus tard proposer ses services ou régler ses comptes."
+    "Il accepte de livrer Skerr si on le laisse partir. Il faudra ensuite que le hameau décide quoi faire de l’assassin.",
+    "S’il s’échappe sans avoir été payé, il reviendra plus tard, soit pour proposer ses services, soit pour régler ses comptes."
   ],
   "connections": [
     {
       "slug": "fence-lysa-venn",
       "relation": "lui revend son butin",
-      "note": "Elle paie mal, mais elle paie toujours."
+      "note": "Elle lui rachète son butin. Elle paie mal, mais elle paie toujours."
     },
     {
       "slug": "farmer-hadrin-sel",
       "relation": "cherche son coffret",
-      "note": "Il s’est trompé de maison."
+      "note": "Il cherche son coffret, et il s’est trompé de maison."
     },
     {
       "slug": "elder-mira-tilsen",
       "relation": "pille son hameau",
-      "note": "Il lui a laissé le grain. Il croyait que cela compterait."
+      "note": "Il pille son hameau. Il lui a laissé le grain en pensant que cela rendrait la chose moins grave."
     }
   ],
   "stats": {

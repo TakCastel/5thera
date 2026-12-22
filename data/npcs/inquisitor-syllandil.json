@@ -11,57 +11,57 @@
     "act": "II",
     "location": "Grande ville (archives, réunions privées)"
   },
-  "summary": "Il fournit au chantier d’Alinor les pièces, les textes et les savants. Syllandil n’élève jamais la voix. Il lui faut un bureau, un document en règle et quelqu’un qui a quelque chose à perdre.",
-  "appearance": "Robe impeccable sur une armure légère. Ses mains rangent sans cesse ce qui traîne sur la table.",
-  "voix": "Douce et cultivée. Il remercie avant d’avoir obtenu ce qu’il veut.",
+  "summary": "Syllandil procure au chantier d’Alinor ce qui lui manque, les pièces, les textes et les savants. Il a longtemps enseigné l’histoire, il aime sincèrement les livres, et il se considère comme quelqu’un de raisonnable. Il obtient presque tout avec un document en règle et une conversation, parce que les gens qu’il reçoit ont toujours une famille ou un métier à perdre. Il répond directement à l’archimage Vaelion Sul. Il a peur de lui, et il met d’autant plus de soin à ne jamais le décevoir.",
+  "appearance": "C’est un Haut-Elfe âgé, très grand, aux cheveux presque blancs. Il porte une robe sombre impeccable par-dessus une armure légère que l’on devine à peine. Son visage est fin et plutôt bienveillant. Il range les papiers qui traînent devant lui pendant que vous parlez, comme le ferait un vieux professeur.",
+  "voix": "Il est doux, cultivé, et il s’inquiète de votre confort. « Vous n’avez pas froid ? On peut faire apporter une couverture. Bien. Reprenons au début, si vous voulez bien. » Il ne menace pas, et il répète sa question autant de fois qu’il le faut.",
   "personality": [
     "Cultivé",
     "Impitoyable",
     "Patient"
   ],
   "goals": [
-    "Réunir les savants et les textes",
-    "Tenir la ville tranquille",
-    "Envoyer l’expédition à l’Airain creux dans les délais"
+    "Il doit réunir les savants et les textes que le chantier réclame.",
+    "Il veut que la ville reste tranquille pendant qu’il y travaille.",
+    "Il doit faire partir l’expédition vers l’Airain creux à la date promise à l’archimage."
   ],
   "secrets": [
-    "Il répond directement à l’archimage Vaelion Sul et craint ses lettres.",
-    "Il a racheté la dette de Kesta Rook pour en faire son oreille à la Lanterne sourde.",
-    "Il ignore à quoi ressemblera la machine une fois finie. Il a cessé de demander."
+    "Il rend compte directement à l’archimage Vaelion Sul et redoute chacune de ses lettres.",
+    "Il a racheté la dette de Kesta Rook pour qu’elle espionne les clients de la Lanterne sourde.",
+    "Il ne sait pas à quoi ressemblera la machine une fois terminée. Il l’a demandé deux fois, puis il a préféré ne plus insister."
   ],
   "useInPlay": [
-    "Il dirige la réunion secrète, puis « corrige » les PJ s’ils sont pris.",
-    "Il préfère relâcher un prisonnier et le faire suivre. Lui mentir : Discours DD 15."
+    "Il dirige la réunion secrète du scénario 4, et c’est lui qui interroge les personnages s’ils se font prendre.",
+    "Il aime mieux relâcher un prisonnier et le faire suivre que le garder. Pour lui mentir, il faut un test de Discours DD 15."
   ],
   "hooks": [
-    "Sa question est toujours la même : qui d’autre a lu ?",
-    "Il propose un vrai marché aux PJ : un feuillet contre une semaine de tranquillité. Il tiendra parole."
+    "Il veut toujours savoir la même chose, c’est-à-dire qui d’autre a lu le dossier.",
+    "Il propose aux personnages un marché honnête, un feuillet contre une semaine de tranquillité, et il tiendra parole."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "collègue",
-      "note": "Vaelor observe, Syllandil interroge."
+      "note": "Ils travaillent ensemble depuis longtemps. Vaelor surveille les gens et Syllandil les interroge."
     },
     {
       "slug": "justiciar-larethil",
       "relation": "même hiérarchie",
-      "note": "Il a lu son rapport sur la forteresse et l’a annoté."
+      "note": "Il a lu le rapport qu’elle a écrit sur la forteresse, et il y a ajouté des remarques dans la marge."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "le sert",
-      "note": "Il range ses lettres à part, face contre table."
+      "note": "Il le sert et le craint. Il range ses lettres à part, pour ne pas les voir en travaillant."
     },
     {
       "slug": "thief-kesta-rook",
       "relation": "la fait chanter",
-      "note": "Il ne connaît que son nom et le montant."
+      "note": "Il la tient par sa dette. Il connaît son nom et la somme, et ne s’est pas renseigné davantage."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "l’emploie",
-      "note": "Il lui a remis l’ordre et la chevalière, sans commentaire."
+      "note": "Il l’emploie pour l’expédition. Il lui a remis l’ordre et la chevalière sans lui donner d’explication."
     }
   ],
   "stats": {

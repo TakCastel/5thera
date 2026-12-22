@@ -12,51 +12,51 @@
     "act": "III",
     "location": "Cité impériale, atelier du Synode"
   },
-  "summary": "Calara pense qu’une découverte appartient à ceux qui savent la mesurer. Elle offre vite, puis ajoute ses clauses une fois les gens engagés. Ses protocoles agacent tout le monde jusqu’au jour où ils sauvent quelqu’un.",
-  "appearance": "Robe de cérémonie brodée de protections, mains très propres. Elle vous examine comme un instrument mal réglé.",
-  "voix": "Précise, sans hausser le ton. Elle numérote ses arguments et reprend au premier si on l’interrompt.",
+  "summary": "Calara représente le Synode, la grande assemblée de mages de l’Empire, et elle étudie l’éthérium depuis quarante ans. Elle n’en avait jamais possédé plus d’un grain, jusqu’à ce que les personnages arrivent avec le leur dans un sac. Elle est autoritaire, elle ajoute des clauses à tous les accords et ses protocoles exaspèrent le chantier entier. Ils viennent d’une expérience où elle a perdu deux assistants. Elle n’en parle pas facilement, mais elle vérifie chaque jour que ses apprentis portent leurs gants.",
+  "appearance": "C’est une Bretonne d’une soixantaine d’années, maigre et très droite. Elle porte une robe de travail grise brodée de signes de protection, et un bonnet d’où s’échappent des cheveux blancs. Elle a le nez fin, les yeux clairs, et de petites cicatrices de brûlure sur les avant-bras. Elle se penche vers ce qui l’intéresse et oublie alors les gens autour d’elle.",
+  "voix": "Elle est précise et impatiente, donne des ordres en pensant demander, et s’adoucit dès qu’on lui parle de son travail. « Non, reposez ça. Plus doucement. Voilà, merci. Vous voyez la petite lueur, là, sur le bord ? »",
   "personality": [
     "Curieuse",
     "Autoritaire",
     "D’une froideur raisonnable"
   ],
   "goals": [
-    "Obtenir l’accès exclusif aux plans",
-    "Prouver que le Synode vaut mieux que ses rivaux",
-    "Conserver la Clé du Treillis pour l’étudier"
+    "Elle voudrait obtenir pour elle seule l’accès aux plans.",
+    "Elle cherche à prouver que le Synode est plus utile que le Collège des Murmures.",
+    "Elle veut conserver la Clé du Treillis pour l’étudier, car on ne saurait pas la refaire."
   ],
   "secrets": [
-    "Son laboratoire scellé et sa liste de traducteurs étaient prêts avant l’arrivée des PJ.",
-    "Elle connaît la fin d’une note mananaute sur le prix du Pylône. Elle la garde pour elle jusqu’à ce que le choix soit inévitable."
+    "Son laboratoire et sa liste de traducteurs étaient prêts avant l’arrivée des personnages, parce qu’elle avait été prévenue de leur découverte.",
+    "Elle connaît la fin d’une note mananaute qui parle du prix du Pylône. Elle a honte de l’avoir gardée pour elle et ne la révélera qu’au moment où le choix deviendra inévitable."
   ],
   "useInPlay": [
-    "Demande : une démonstration, puis le respect de son protocole. Offre : des artificiers et une tour sur le lac Rumare. Ligne rouge : le Collège des Murmures dans son atelier.",
-    "À bord, elle remplace Irius s’il est mort, en lisant ses notes à voix haute."
+    "Elle demande une démonstration de l’éthérium, puis le respect de son protocole. Elle offre des artificiers et une tour sur le lac Rumare. Elle rompt l’accord si un membre du Collège des Murmures entre dans son atelier.",
+    "À bord du vaisseau, elle peut remplacer Irius s’il est mort. Elle lit alors ses notes à voix haute, et il lui arrive de s’interrompre."
   ],
   "hooks": [
-    "La démonstration de l’éthérium peut mal tourner et réveiller tout un quartier.",
-    "Si on lui donne raison devant Silene, elle fait un cadeau. Elle attendra longtemps qu’on lui en parle."
+    "La démonstration peut mal tourner et réveiller tout un quartier, qui voudra savoir ce qu’on fabrique dans cet atelier.",
+    "Si on lui donne raison devant Silene, elle offre un cadeau au groupe et attend ensuite très longtemps qu’on l’en remercie."
   ],
   "connections": [
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "rivale",
-      "note": "Chacune juge l’autre imprudente."
+      "note": "Leur dispute remonte à une expérience ratée dont chacune rend l’autre responsable."
     },
     {
       "slug": "mananaut-savant-irius-quill",
       "relation": "respecte et surveille",
-      "note": "Elle veut son esprit et supporte mal son indépendance."
+      "note": "Elle admire son travail et supporte mal qu’il refuse un poste au Synode."
     },
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "le dirige",
-      "note": "Elle lui fait refaire ses mesures et se fie aux siennes."
+      "note": "Elle lui fait refaire ses mesures, puis elle les refait elle-même, ce qui le vexe."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "adversaire",
-      "note": "Elle a lu ses traités. Ils sont excellents, et cela l’inquiète."
+      "note": "Elle a lu tous ses traités quand elle était étudiante et elle l’a longtemps admiré."
     }
   ],
   "tags": [

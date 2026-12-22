@@ -11,41 +11,41 @@
     "act": "I",
     "location": "Puits-Maigre, la niche de Mara"
   },
-  "summary": "Elle soigne les gens de passage dans un sanctuaire à quatre paillasses. Elle est la première depuis longtemps à demander leur nom aux PJ sans vouloir l’écrire quelque part.",
-  "appearance": "Robe simple, mains propres, yeux fatigués. Elle remonte ses manches avant de répondre.",
-  "voix": "Voix posée. Elle pose une seule question à la fois et attend la réponse.",
+  "summary": "Anara a été guérisseuse dans un grand temple de Cyrodiil pendant la guerre, et elle y a vu mourir plus de jeunes gens qu’elle ne peut en compter. Elle a ensuite demandé le poste le plus reculé qu’on puisse lui donner. À Puits-Maigre, elle soigne les caravaniers et les fugitifs dans un sanctuaire de Mara où tiennent quatre paillasses. Elle ne demande pas ce qu’ils ont fait. Elle s’intéresse beaucoup, en revanche, à ce qu’ils comptent faire ensuite.",
+  "appearance": "Une Impériale d’une soixantaine d’années, petite et ronde, avec des cheveux gris coupés court pour ne pas la gêner. Sa robe est toute simple, les manches roulées au-dessus du coude. Elle a de bonnes joues, des yeux très cernés, et marche vite malgré une hanche douloureuse.",
+  "voix": "Elle bavarde pour distraire ses malades, puis pose d’un coup une question sérieuse et attend la réponse. « Ne regardez pas, regardez plutôt la fenêtre. Vous avez de la famille ? » « Je vous écoute, prenez votre temps. »",
   "personality": [
     "Compatissante",
     "Observatrice",
     "Inflexible chez elle : aucune arme sortie"
   ],
   "goals": [
-    "Garder ses malades en vie",
-    "Empêcher la violence sous son toit",
-    "Comprendre ce qui traverse la frontière"
+    "Elle veut garder ses malades en vie, et en ce moment elle a deux fiévreux qui l’inquiètent.",
+    "Elle n’accepte aucune arme sortie sous son toit et mettra dehors ceux qui l’oublient, blessés ou non.",
+    "Elle aimerait comprendre pourquoi elle voit passer autant de fugitifs depuis l’été."
   ],
   "secrets": [
-    "Elle a déjà soigné des gens sortis des mains du Thalmor et reconnaît les marques.",
-    "Une cachette sous l’autel peut contenir six personnes serrées."
+    "Elle a déjà soigné des gens qui sortaient des mains du Thalmor et reconnaît les marques qu’ils portent.",
+    "Une cachette sous l’autel peut contenir six personnes serrées. Elle a servi plusieurs fois."
   ],
   "useInPlay": [
-    "Elle rend toute sa Santé à un PJ ou soigne une Blessure, contre de l’eau pour ses fiévreux.",
-    "Sa question, « Qui voulez-vous être, maintenant ? », donne à chaque joueur une occasion de poser son personnage. À ceux qui répondent, elle montre la cachette."
+    "Elle rend toute sa Santé à un personnage ou soigne une Blessure. Elle demande en échange qu’on lui rapporte de l’eau pour ses fiévreux.",
+    "Elle demande à chacun qui il veut être, maintenant que plus personne ne le garde. C’est une bonne occasion pour les joueurs de présenter leur personnage, et elle montre la cachette à ceux qui répondent."
   ],
   "hooks": [
-    "Elle peut demander aux PJ de porter des remèdes ou un message au temple de la prochaine ville.",
-    "L’un de ses fiévreux a travaillé sur des caisses au cachet à trois plumes."
+    "Elle peut confier aux personnages des remèdes ou une lettre pour le temple de la prochaine ville.",
+    "L’un de ses fiévreux a déchargé des caisses au cachet à trois plumes, et il en parle dans son délire."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "amie",
-      "note": "L’aubergiste l’appelle quand les ennuis entrent."
+      "note": "Elles sont amies, et l’aubergiste vient la chercher dès qu’il y a un blessé."
     },
     {
       "slug": "healer-maren-dusk",
       "relation": "même foi",
-      "note": "Elles s’écrivent sans s’être jamais vues."
+      "note": "Elles servent la même déesse et s’écrivent depuis des années sans s’être jamais vues."
     }
   ],
   "tags": [

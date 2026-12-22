@@ -1,226 +1,238 @@
+import type { Metadata } from 'next'
 import { ALire } from '@/components/ALire'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
 import { EnJeu } from '@/components/EnJeu'
 import { Pnj } from '@/components/Pnj'
-import { Replique } from '@/components/Replique'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPage } from '@/components/ScenarioPage'
 
-export const metadata = { title: 'Le Dernier Choix' }
+export const metadata: Metadata = { title: 'Le Dernier Choix' }
 
 export default function Page() {
   return (
     <ScenarioPage id="act-iv/resolution-activation-or-failure">
-      <BookSection title="Situation">
+      <BookSection title="La dernière nuit">
         <p>
-          Le Pylône est éveillé et le Numidium figé, un pied en l’air. Cela durera jusqu’à ce que l’aube le touche. D’ici là,
-          les PJ doivent décider : détruire la machine, ou la reconfigurer et laisser quelqu’un pour la tenir. Les deux
-          solutions fonctionnent et les deux coûtent cher. Il n’y a plus d’ennemi à battre. Cette séance se joue surtout en
-          paroles, avec un seul test par personnage, puis chacun raconte sa vie d’après.
+          Le Pylône est éveillé et le Numidium attend, un pied en l’air, que l’aube le touche. D’ici là, les
+          personnages doivent décider ce qu’ils font de la machine. Ils peuvent la détruire, ou bien la reconfigurer
+          et laisser quelqu’un sur Masser pour la tenir. Les deux solutions fonctionnent, et aucune n’est bonne pour
+          tout le monde.
         </p>
+        <p>
+          Il n’y a plus personne à combattre ce soir. La séance se joue presque entièrement en paroles, avec un seul
+          test par personnage au moment d’agir, après quoi chacun raconte ce qu’il est devenu. Vos joueurs vont
+          peut-être se disputer pour de bon, sur ce qui compte pour leurs personnages, et toute la campagne servait
+          à en arriver là. N’intervenez que pour rappeler un fait qu’ils auraient oublié.
+        </p>
+        <ALire>
+          <p>
+            Personne n’essaie plus de vous tuer. Vous restez pourtant debout, l’arme à la main, à guetter des pas
+            dans le puits. La poussière du combat flotte encore à hauteur d’épaule. Quelqu’un s’est assis par terre
+            et essaie de défaire une boucle avec des doigts qui n’obéissent plus. Vous allez l’aider.
+          </p>
+          <p>
+            Au-dessus des anneaux, Nirn tourne très lentement. Il fait nuit sur Cyrodiil. On voit le petit point de
+            laiton arrêté au milieu de la plaine et, loin à l’est, sur la mer, une ligne claire qui avance vers lui.
+            Elle a encore du chemin à faire. Au pied de la colonne, la pierre s’est ouverte pendant l’éveil et
+            découvre une sorte d’étau, juste à côté du siège usé que vous aviez vu en arrivant.
+          </p>
+        </ALire>
       </BookSection>
 
-      <ALire>
+      <BookSection title="Préparer cette séance">
         <p>
-          Personne n’essaie plus de vous tuer. Il faut un moment pour le croire. La poussière du combat flotte encore à
-          hauteur d’épaule. Sous la coupole, Nirn tourne lentement, et une ligne de lumière avance sur l’océan. Elle a encore
-          du chemin à faire.
+          Relisez toutes vos notes avant que les joueurs n’arrivent. Il vous faut la Coque du vaisseau et l’ancre de
+          chacun, choisie au scénario 12. Reprenez également les dettes, les accords passés au scénario 8, ainsi que
+          ce que le groupe a promis au sujet de la Clé pendant le conseil du scénario 10. Dressez la liste des alliés
+          encore en vie. Tout ce que nous leur faisons dire plus bas n’appartient qu’à eux. Si l’un d’eux est mort,
+          personne ne prend sa place dans la conversation, et vous pouvez rappeler à la table ce qu’il aurait défendu.
         </p>
-      </ALire>
-
-      <BookSection title="Avant de jouer">
-        <ul>
-          <li>
-            Sortez vos notes : la <strong>Coque</strong>, l’<strong>ancre</strong> de chacun (scénario 12), les dettes, les accords passés au scénario 8, et ce que les PJ ont promis au sujet de la Clé pendant le conseil du scénario 10.
-          </li>
-          <li>
-            Faites la liste des alliés vivants. Les répliques ci-dessous n’appartiennent qu’à eux. Un mort laisse un objet et
-            une place vide, jamais une voix.
-          </li>
-          <li>
-            Dans cette salle, un mensonge fait pâlir les rayons. Les joueurs l’ont vu au scénario 14. Rappelez-le : quand un
-            personnage dira « je n’ai pas peur », la lumière répondra.
-          </li>
-        </ul>
-        <RuleBox title="La fenêtre" label="Règle">
+        <p>
+          Rappelez aussi à la table que dans cette salle, les mensonges font pâlir les rayons. Ils l’ont vu avec
+          Vaelion. Quand un personnage dira qu’il n’a pas peur, la lumière baissera, et tous les autres le sauront.
+        </p>
+        <RuleBox title="Le temps qu’il reste avant l’aube" label="Règle">
           <p>
-            <strong>6 crans avant l’aube</strong> (4 si l’éveil a mal tourné). Chaque activité en coûte 1 : souffler et se
-            soigner, réparer le vaisseau (+1 Coque, avec Helvion ou un test de Savoir (Dwemers) DD 14), étudier la machine,
-            enterrer un mort, tenir une conversation qui compte. Le débat final ne coûte rien. Au dernier cran, il faut
-            choisir.
+            Le groupe dispose de 6 crans, ou de 4 si l’éveil a mal tourné. Chaque activité en coûte 1, qu’il s’agisse
+            de souffler et de se soigner, d’étudier la machine, d’enterrer un mort ou d’avoir une conversation
+            importante. Réparer le vaisseau coûte aussi un cran et rend 1 de Coque, avec l’aide d’Helvion ou en
+            testant Savoir (Dwemers) DD 14. Le débat final ne coûte rien. Au dernier cran, il faut choisir.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Lieux">
-        <ul>
-          <li>
-            <strong>La salle du Pylône.</strong> Deux renfoncements se sont ouverts dans la colonne. L’un ressemble à un
-            étau, l’autre à un siège.
-          </li>
-          <li>
-            <strong>Le siège.</strong> La pierre est usée aux accoudoirs. Une main y a gravé des traits, par paquets de sept.
-          </li>
-          <li>
-            <strong>Le dortoir et la serre.</strong> On peut y vivre. C’est petit, et la vue sur Nirn est magnifique.
-          </li>
-          <li>
-            <strong>L’Espoir de Cyrodiil.</strong> Il faut au moins 2 de Coque pour rentrer.
-          </li>
-        </ul>
-      </BookSection>
-
-      <BookSection title="Scènes">
-        <BookHeading>1. Ce qu’il reste</BookHeading>
+      <BookSection title="Quelques heures ensemble">
         <p>
-          Laissez les joueurs dépenser quelques crans librement. C’est le moment de panser les plaies, de parler à un allié
-          ou de retourner voir Jazhira. Si <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> est vivant, il regarde l’image
-          de Nirn et se tait. Sinon, son carnet est dans sa manche. On y trouve plié le folio qui manquait aux notes d’Irius, celui qui parlait du prix. Il y a noté les deux usages du Pylône, sans commentaire.
+          Les premiers crans se dépensent librement. Certains iront réparer le navire,
+          d’autres voudront revoir Jazhira ou marcher jusqu’à la serre. Encouragez les scènes à deux, entre
+          personnages, sans intervenir.
+        </p>
+        <p>
+          Si <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> est vivant, il est assis contre le mur et regarde
+          l’image de Nirn. Il répond quand on lui parle, assez bas. S’il est mort, on trouve son carnet dans sa
+          manche. Un vieux folio y est plié, celui qu’on avait arraché aux notes d’Irius et qui parlait du prix.
+          L’archimage a recopié dessous les deux usages du Pylône sans ajouter le moindre commentaire.
         </p>
 
-        <BookHeading>2. Le prix, dit à voix haute</BookHeading>
+        <BookHeading>Ce que cela coûte</BookHeading>
         <p>
-          Jazhira a déjà donné la moitié du prix. Si les PJ l’ont manquée, elle apparaît maintenant, une main posée sur le
-          siège, et la leur dit. L’autre moitié vient de{' '}
-          <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, descendu du vaisseau, ou de{' '}
-          <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>. Si aucun des deux n’a survécu, le carnet de Vaelion suffit.
+          Avant que le débat commence, la table doit tout savoir. Jazhira a déjà donné la première moitié du prix. Si
+          le groupe est passé à côté, elle apparaît maintenant, la main posée sur le dossier du siège, et elle raconte
+          ce qu’elle y a vécu. La seconde moitié vient d’<Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>,
+          descendu du vaisseau dès que les tirs ont cessé, ou de{' '}
+          <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>. Si aucun des deux n’a survécu, le carnet de Vaelion
+          suffit.
         </p>
-        <Replique de="Irius Quill, ou Calara Vorian">
-          « Les lunes règlent les marées, les naissances khajiits et une bonne part de ce que nous appelons magie. Si vous
-          cassez l’horloge, elle cassera autre chose en tombant. Je peux vous dire quoi. Je préfère que vous le sachiez. »
-        </Replique>
+        <p>
+          « Il faut que je vous dise quelque chose et vous n’allez pas aimer », commence Irius. Il a les yeux rouges.
+          « Si on casse le Pylône, les lunes vont se dérégler. Les marées en dépendent, vous le savez. Les naissances
+          des Khajiits aussi. Et la magie, en grande partie. »
+        </p>
+        <p>« Pendant combien de temps ? » demande Calara.</p>
+        <p>« Des années. Je ne sais pas combien, je ne vais pas inventer un chiffre. »</p>
+        <p>« Il y a six cents malades à l’hospice du Synode qui ne tiennent que par des sorts. »</p>
+        <p>« Je sais, dit Irius. Ma sœur y travaille. »</p>
+        <p>Si l’un des deux est absent, l’autre dit tout cela seul.</p>
         <RuleBox title="Les deux issues, à lire telles quelles" label="Règle">
           <p>
-            Ne cachez rien. Le choix n’a de poids que si la table connaît le prix. Répondez franchement à toutes les
-            questions.
+            Ne cachez rien et répondez franchement à toutes les questions. Le choix n’a de valeur que si les joueurs
+            en connaissent le prix.
           </p>
           <p>
-            <strong>Détruire.</strong> Le Numidium tombe pour toujours, et personne ne pourra recommencer. Tous les PJ peuvent
-            repartir. En échange, les lunes se dérèglent. Les marées noieront des ports. Des enfants khajiits naîtront sous des
-            formes que nul ne saura prévoir. La magie reculera pendant des années, et des malades que l’on guérissait
-            mourront.
+            Si l’on détruit le Pylône, le Numidium tombe pour toujours et personne ne pourra recommencer. Tous les
+            personnages peuvent repartir. En échange, les lunes se dérèglent. Les marées noieront des ports. Des
+            enfants khajiits naîtront sous des formes que nul ne saura prévoir. La magie reculera pendant des années,
+            et des malades que l’on guérissait mourront.
           </p>
           <p>
-            <strong>Reconfigurer.</strong> Le Numidium est défait proprement, pièce par pièce, et Nirn ne sent presque rien.
-            En échange, un PJ ou un allié prend le siège et ne quittera plus Masser. Il vivra, il pensera, il parlera à ceux
-            qui viendront. S’il se lève, les éclats du colosse se chercheront de nouveau. Un jour, il faudra le remplacer. Et le Pylône existera encore, avec
-            tous ceux qui voudront s’en emparer.
+            Si on le reconfigure, le Numidium est défait proprement, pièce par pièce, et Nirn ne sent presque rien. En
+            échange, un personnage ou un allié prend le siège et ne quittera plus Masser. Il vivra, il pensera, il
+            parlera à ceux qui viendront le voir. S’il se lève, les éclats du colosse se chercheront de nouveau, et un
+            jour il faudra le remplacer. Le Pylône existera toujours, avec tous ceux qui voudront s’en emparer.
           </p>
         </RuleBox>
+      </BookSection>
 
-        <BookHeading>3. Le débat</BookHeading>
+      <BookSection title="La discussion">
         <p>
-          Posez les dés et laissez parler. Un allié donne son avis une fois, puis se tait. Aucun ne se propose pour le siège
-          de lui-même : <strong>un PJ doit le lui demander, en face</strong>. Il acceptera ou refusera selon ce que la
-          campagne a fait de lui.
+          Vous n’aurez pas besoin des dés pour cette scène. Les alliés donnent leur avis une fois, puis ils se
+          taisent, parce que cette décision revient aux joueurs. Aucun d’eux ne se propose de lui-même pour le
+          siège. Si un personnage veut que l’un d’eux reste, il doit le lui demander en face, et la réponse dépend
+          de ce que la campagne a fait de cette personne.
         </p>
-        <ul>
-          <li>
-            <strong>Irius</strong> penche pour reconfigurer. Si on le lui demande, il accepte trop vite, et la lumière pâlit
-            quand il jure n’avoir aucun regret.
-          </li>
-          <li>
-            <strong>Calara</strong> refuse de détruire ce qu’on ne sait pas refaire. Elle accepte le siège si un PJ promet de
-            protéger ses apprentis de la politique du Synode.
-          </li>
-          <li>
-            <strong><Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj></strong> veut détruire : une arme cachée finit
-            toujours volée. Elle refuse le siège et dit pourquoi : elle ouvrirait la porte au premier visiteur, par ennui.
-          </li>
-          <li>
-            <strong><Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj></strong> accepte si les PJ l’ont rattrapé au
-            scénario 13. Il demande que son nom soit donné à sa Maison, et rien d’autre.
-          </li>
-          <li>
-            <strong><Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj></strong> a peur, le dit, et accepte si on
-            lui promet une relève.
-          </li>
-          <li>
-            <strong>Vaelion</strong>, s’il vit, se propose. Il ne ment pas : il tiendrait le siège à la perfection. Il
-            tiendrait aussi le Numidium. Si les joueurs acceptent, le colosse se remet en marche sous ses ordres dès leur
-            départ. Calara, Irius ou le carnet de l’archimage le leur apprend avant.
-          </li>
-        </ul>
-        <Replique de="Irius Quill">
-          « L’appareil se moque de savoir si vous en êtes dignes. Il veut savoir si vous serez encore d’accord demain. »
-        </Replique>
-        <Replique de="Silene Noct">
-          « Une victoire propre, c’est le premier mensonge qu’un empire se raconte. »
-        </Replique>
-        <RuleBox title="S’ils cherchent une troisième voie">
+        <p>
+          Irius penche pour la reconfiguration. Si on lui demande de prendre le siège, il accepte beaucoup trop vite.
+          Il dit qu’il a toujours rêvé de vivre ici, ce qui est vrai, puis il jure qu’il ne regrettera rien, et les
+          rayons pâlissent. « Bon, reconnaît-il. Ma sœur, un peu. » Calara refuse qu’on détruise ce qu’on ne saurait
+          pas refaire. Elle accepterait de rester si un personnage lui promettait de protéger ses apprentis des
+          querelles du Synode, et elle voudrait qu’on lui répète leurs prénoms pour être sûre qu’on les a retenus.
+        </p>
+        <p>
+          <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, au contraire, veut tout casser. Elle a passé sa vie
+          à voler des choses qu’on croyait bien gardées. « On mettra des soldats autour, et puis un traité, et dans
+          vingt ans quelqu’un comme moi entrera par la fenêtre. » Quand on lui demande si elle prendrait le siège,
+          elle secoue la tête. « Je tiendrais six mois. Ensuite j’ouvrirais à n’importe qui, pour avoir de la
+          compagnie. Je préfère vous le dire. »
+        </p>
+        <p>
+          <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj> accepte si le groupe l’a rattrapé au scénario 13.
+          Il en parle très simplement, car il estime que tout ce qu’il a vécu depuis lui a été donné en plus, et il
+          demande seulement qu’on aille prononcer son nom devant les anciens de sa Maison. Si personne n’a tendu la
+          main ce jour-là et qu’il s’en est tiré autrement, il refuse poliment.{' '}
+          <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, lui, a peur et le dit. Il pose des questions
+          pratiques, il veut savoir ce qu’on mange, si l’on dort, si l’on peut bouger les mains. « Et vous
+          reviendriez ? Quelqu’un viendrait me remplacer, je veux dire, un jour ? Parce que si c’est oui, alors
+          d’accord. Normalement, je devrais pouvoir. »
+        </p>
+
+        <BookHeading>La proposition de Vaelion</BookHeading>
+        <p>
+          S’il est encore en vie, l’archimage finit par prendre la parole. « Laissez-moi m’en charger, dit-il. Vous
+          rentreriez tous. Je n’ai plus personne à retrouver en bas et je connais cette machine mieux que vous. Je la
+          tiendrais bien. » Les rayons ne bougent pas, puisqu’il dit la vérité.
+        </p>
+        <p>
+          Un joueur aura peut-être la présence d’esprit de lui demander ce qu’il ferait du Numidium. « Je finirais ce
+          que j’ai commencé », répond-il après un temps, sans même essayer de le cacher. Si personne ne pose la
+          question, Calara, Irius ou le carnet de l’archimage préviennent le groupe que celui qui tient le siège tient
+          aussi le colosse. Et si la table accepte malgré tout, le Numidium se remet en marche sous ses ordres dès que
+          le vaisseau a décollé.
+        </p>
+
+        <RuleBox title="S’ils cherchent une troisième solution" label="Conseil">
           <p>
-            Encouragez-les, sans effacer le prix. <strong>Une relève</strong> est possible : quelqu’un prend le siège
-            maintenant, et les autres jurent de revenir. Il faut alors garder un vaisseau, donc laisser à l’Empire la route des
-            lunes. <strong>Jazhira</strong> ne peut plus tenir le Pylône, mais elle peut rester auprès de celui qui le tient,
-            si on lui a dit la vérité. <strong>Retenir l’aube quelques jours</strong>, puis détruire : quelqu’un occupe le siège le temps d’évacuer les ports. Un PJ y laisse son ancre, un allié sa mémoire. Le reste du prix ne change pas.
+            Encouragez-les, du moment que le prix ne disparaît pas. Une relève est possible. Quelqu’un prend le siège
+            maintenant et les autres jurent de revenir, ce qui oblige à garder un vaisseau et donc à laisser à
+            l’Empire la route des lunes. Jazhira ne peut plus tenir le Pylône, mais elle peut rester auprès de celui
+            qui le tient, si on lui a dit la vérité sur sa caravane.
+          </p>
+          <p>
+            On peut également retenir l’aube quelques jours avant de détruire la machine. Une personne occupe alors le
+            siège le temps qu’on évacue les ports. Un personnage y laisse son ancre, un allié y laisse sa mémoire. Le
+            reste du prix ne change pas.
           </p>
         </RuleBox>
         <p>
-          Si la table est partagée, demandez à chacun de poser une main sur l’étau ou sur le siège. La majorité ne lie
-          personne : un PJ peut agir seul, et les autres peuvent l’en empêcher. Laissez-les parler d’abord. S’il faut des dés, les deux joueurs lancent Discours ou Athlétisme, et l’égalité revient à celui qui retient l’autre.
+          Si la table est partagée, demandez à chacun d’aller poser une main sur l’étau ou sur le siège. Le vote ne
+          contraint personne, un personnage peut agir seul et les autres peuvent essayer de l’en empêcher. S’ils
+          n’arrivent pas à se convaincre, les deux joueurs lancent Discours ou Athlétisme, et en cas d’égalité,
+          celui qui retient l’autre l’emporte.
         </p>
+      </BookSection>
 
-        <BookHeading>4. Le geste</BookHeading>
+      <BookSection title="Le geste">
         <p>
-          La décision est prise et la machine obéit. Personne ne refait l’éveil. Chaque PJ décrit comment il aide, avec la
-          compétence qui raconte le mieux qui il est devenu. <strong>Un test chacun, DD 15.</strong> Le résultat ne remet pas
-          le choix en cause. Il dit ce que l’on perd en plus.
+          La décision est prise et la machine obéit. On ne refait pas l’éveil. Chaque joueur raconte comment son
+          personnage aide, avec la compétence de son choix, celle qui montre le mieux qui il est devenu. Il fait un
+          seul test, à DD 15. Le résultat ne remet pas la décision en cause et indique seulement ce que l’on perd en
+          plus.
         </p>
-        <RuleBox title="Chaque échec se paie" label="Règle">
-          <p>Le joueur qui échoue choisit ce qu’il donne. Chaque prix ne peut servir que deux fois pour tout le groupe.</p>
-          <ul>
-            <li>
-              <strong>Le vaisseau :</strong> Coque -1. Au moment de payer, une rangée de plaques se détache et résonne dans
-              le puits.
-            </li>
-            <li>
-              <strong>Un allié :</strong> il se place entre le PJ et le contrecoup. Il gardera une infirmité, que le joueur
-              décrit.
-            </li>
-            <li>
-              <strong>Un souvenir :</strong> le PJ perd son ancre. Rayez-la de la fiche. Lui seul ne saura plus de quoi il
-              s’agissait.
-            </li>
-          </ul>
+        <RuleBox title="Quand un test est raté" label="Règle">
           <p>
-            Celui qui prend le siège ne lance rien. Il dit oui, et les rayons ne pâlissent pas. S’il hésite, attendez-le.
+            Le joueur choisit ce qu’il donne, et chaque prix ne peut servir que deux fois pour tout le groupe. Il peut
+            sacrifier un point de Coque, et l’on entend aussitôt des plaques se détacher et tomber là-haut. Il peut
+            laisser un allié se placer entre lui et le contrecoup. Cet allié en gardera une infirmité, que le joueur
+            décrit. Ou bien il renonce à un souvenir. Il raye son ancre de sa feuille, et son personnage est désormais
+            le seul à ne plus savoir de quoi il s’agissait.
+          </p>
+          <p>
+            Celui qui prend le siège ne lance rien. Il doit dire oui sans que les rayons pâlissent. S’il hésite,
+            attendez-le.
           </p>
         </RuleBox>
-        <ul>
-          <li>
-            <strong>Si l’on détruit :</strong> l’étau se referme sur le fragment. La note monte jusqu’à devenir
-            insupportable, puis cesse. Une fissure bleue court sur toute la face de Masser. Il faut remonter, vite.
-            Jazhira tient la porte et ne suit pas.
-          </li>
-          <li>
-            <strong>Si l’on reconfigure :</strong> les rayons se replient, l’un après l’autre, sur la personne assise. Elle
-            ouvre les yeux et décrit ce qu’elle voit : une mer, un marché, des gens qui lèvent la tête. Sous un pied de
-            laiton qui s’effrite, un village a encore ses toits.
-          </li>
-        </ul>
-
-        <BookHeading>5. Le retour</BookHeading>
         <p>
-          Laissez une dernière conversation à ceux qui se séparent, sans la presser. Puis regardez la Coque.
+          Si le groupe détruit le Pylône, on glisse le fragment dans l’étau et les mâchoires se referment. La note
+          monte, devient insupportable, puis s’arrête. Une fissure bleue s’ouvre d’un bout à l’autre de Masser, et il
+          faut courir. Jazhira tient la porte ronde pendant que tout le monde passe. Quelqu’un lui criera sûrement de
+          venir. « Celle-ci est chez elle, répond-elle. Allez, sortez, la porte est lourde ! »
         </p>
-        <ul>
-          <li>
-            <strong>2 ou plus :</strong> l’Espoir de Cyrodiil repart. Si le Pylône est détruit, son cœur s’éteint dans les
-            derniers milliers de pas, et l’on finit en vol plané : test de groupe, Athlétisme ou Survie DD 14. En cas d’échec,
-            chacun encaisse 2d6, et le vaisseau ne volera plus.
-          </li>
-          <li>
-            <strong>0 ou 1, Pylône reconfiguré :</strong> la personne sur le siège peut ouvrir un passage, une seule fois.
-            C’est son premier geste, et le dernier qu’elle fait pour elle-même : revoir ses amis franchir une porte qui donne
-            sur l’herbe.
-          </li>
-          <li>
-            <strong>0 ou 1, Pylône détruit :</strong> restent l’épave dorée de l’Oiseau du soleil et tout ce qu’on peut en
-            tirer. Ils rentreront, mais dans plusieurs mois. Demandez-leur comment ils ont tenu, et ce que Nirn est devenue
-            sans nouvelles d’eux.
-          </li>
-        </ul>
+        <p>
+          Si le groupe reconfigure la machine, les rayons se replient l’un après l’autre sur la personne assise. Elle
+          ferme les yeux. Quand elle les rouvre, demandez au joueur, ou racontez vous-même, ce qu’elle voit de Nirn :
+          un marché qu’on installe, une rue où il pleut. Au milieu de la plaine, le pied de laiton tombe en morceaux,
+          et le village qui se trouvait dessous a encore ses toits. Les gens sortent. Ils regardent en l’air et ils ne
+          peuvent pas savoir que quelqu’un les voit.
+        </p>
+
+        <BookHeading>Rentrer</BookHeading>
+        <p>
+          Accordez une dernière conversation à ceux qui se séparent. Si les joueurs ne savent pas par où commencer,
+          demandez à celui qui reste ce qu’il veut garder avec lui, et à qui il faudra apporter la nouvelle.
+        </p>
+        <p>
+          Regardez ensuite la Coque. Avec 2 ou plus, l’Espoir de Cyrodiil peut repartir. Si le Pylône est détruit, son
+          cœur s’éteint pendant la descente et l’on termine en vol plané, avec un test de groupe d’Athlétisme ou de
+          Survie DD 14. En cas d’échec, chacun encaisse 2d6 dégâts et le vaisseau ne volera plus.
+        </p>
+        <p>
+          Avec 0 ou 1, tout dépend de ce qu’on a choisi. Si le Pylône a été reconfiguré, la personne assise peut
+          ouvrir un passage, une fois seulement. Il donne sur un pré, à deux lieues du bastion. Elle doit le tenir
+          jusqu’à ce que le dernier soit passé, et rien ne l’empêcherait de se lever pour les suivre. Si le
+          Pylône est détruit, il reste l’épave dorée de l’Oiseau du soleil et ce qu’on pourra en tirer. Ils
+          rentreront au bout de plusieurs mois. Demandez aux joueurs comment ils ont tenu tout ce temps, et ce que
+          Nirn est devenue sans nouvelles d’eux.
+        </p>
       </BookSection>
 
       <EnJeu
@@ -229,130 +241,159 @@ export default function Page() {
             situation: 'Le geste, pour détruire',
             competence: 'Au choix du joueur, une fois chacun',
             dd: 15,
-            reussite: 'Le PJ épargne quelque chose à Nirn. Il nomme un port, un peuple ou un malade : celui-là sera sauvé.',
-            echec: 'Il paie : vaisseau, allié ou souvenir.'
+            reussite: 'Le personnage épargne quelque chose à Nirn. Le joueur nomme un port, un peuple ou un malade, qui sera sauvé.',
+            echec: 'Il paie avec le vaisseau, un allié ou un souvenir.'
           },
           {
             situation: 'Le geste, pour reconfigurer',
             competence: 'Au choix du joueur, une fois chacun',
             dd: 15,
-            reussite: 'Le PJ laisse un cadeau à celui qui reste : un livre, un air de musique, une plante, une habitude.',
-            echec: 'Il paie : vaisseau, allié ou souvenir.'
+            reussite: 'Le personnage laisse un cadeau à celui qui reste : un livre, un air de musique, une plante, une habitude.',
+            echec: 'Il paie avec le vaisseau, un allié ou un souvenir.'
           },
           {
             situation: 'Étudier la machine avant de choisir',
             competence: 'Savoir (ciel et étoiles) ou Altération',
             dd: 15,
-            reussite: 'La machine répond à une question précise sur l’une des deux issues. Tous les PJ gagnent +2 au geste.',
-            echec: 'La réponse vient quand même, avec une vision : le PJ voit la personne qu’il aime le plus dans l’issue qu’il redoute.'
+            reussite: 'Elle répond à une question précise sur l’une des deux issues. Tous les personnages gagnent +2 au geste.',
+            echec: 'La réponse vient quand même, avec une vision de la personne que le personnage aime le plus, dans l’issue qu’il redoute.'
           },
           {
             situation: 'Réparer le vaisseau à temps',
             competence: 'Savoir (Dwemers), aucun test avec Helvion',
             dd: 14,
-            reussite: 'Coque +1.',
-            echec: 'Coque +1, mais la réparation prend un cran de plus.'
+            reussite: 'La Coque regagne 1 point.',
+            echec: 'La Coque regagne 1 point, mais la réparation prend un cran de plus.'
           },
           {
             situation: 'Poser un navire dont le cœur s’éteint',
             competence: 'Athlétisme ou Survie, test de groupe',
             dd: 14,
-            reussite: 'On glisse sur un lac au petit matin, devant un pêcheur stupéfait.',
-            echec: '2d6 à chacun, et l’Espoir de Cyrodiil finit sa carrière dans un champ.'
+            reussite: 'Le vaisseau glisse sur un lac au petit matin et s’arrête dans les roseaux, sans un blessé.',
+            echec: 'Chacun encaisse 2d6 dégâts, et l’Espoir de Cyrodiil termine sa carrière dans un champ.'
           }
         ]}
       />
 
-      <BookSection title="Fin et suites">
-        <BookHeading>Si l’on détruit : la marée</BookHeading>
+      <BookSection title="Le monde d’après">
         <p>
-          Le Domaine perd son arme et la moitié de ses mages. La guerre s’éteint faute de moyens. Dans les temples, les
-          guérisseurs réapprennent les plantes. La nuit, la lune rouge porte une cicatrice bleue, et les pêcheurs ne se fient
-          plus à leurs tables de marées. On remercie les PJ. On leur demande aussi, dans certains ports, s’ils savaient. En
-          jeu, toute magie coûte le double pendant les années qui suivent.
+          Si le Pylône est détruit, le Domaine perd son arme et la moitié de ses mages, et la guerre s’éteint faute de
+          moyens. Dans les temples, les guérisseurs réapprennent à se servir des plantes. La lune rouge porte une
+          cicatrice bleue et les pêcheurs ne se fient plus à leurs tables de marées. Partout, on remercie les
+          personnages. Dans certains ports, on leur demande aussi s’ils savaient ce qui allait arriver. En jeu, toute
+          magie coûte le double pendant les années qui suivent.
         </p>
-        <BookHeading>Si l’on reconfigure : la lampe</BookHeading>
         <p>
-          Le Numidium se démonte tout seul. On retrouve des engrenages dans les champs pendant un siècle. La guerre s’arrête
-          sur une trêve, avec un Domaine intact et humilié. Depuis Nirn, par nuit claire, un point bleu brille sur Masser, et
-          les enfants lui donnent un nom. La légate{' '}
-          <Pnj slug="legate-serena-aquilios">Serena Aquilios</Pnj> veut une garnison là-haut. L’assistant{' '}
-          <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj> veut que personne n’en parle. Celui qui est assis a son avis sur la
-          question.
+          S’il a été reconfiguré, le Numidium se démonte tout seul et les paysans retrouveront des engrenages dans
+          leurs champs pendant un siècle. La guerre s’arrête sur une trêve, avec un Domaine intact et humilié. Par
+          nuit claire, on voit un point bleu sur Masser et les enfants lui ont donné un nom. La légate{' '}
+          <Pnj slug="legate-serena-aquilios">Serena Aquilios</Pnj> voudrait installer une garnison là-haut.{' '}
+          <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj> voudrait que personne n’en parle. Celui qui est assis dans
+          le siège a sûrement un avis, et il faudra penser à le lui demander.
         </p>
-        <BookHeading>Si l’aube arrive sans décision</BookHeading>
         <p>
-          Le pied de laiton se pose. Le Numidium reprend sa marche, et le Pylône ne peut plus que regarder. Nirn se défait
-          ville après ville, sous les yeux de ceux qui sont sur la lune. La campagne peut continuer : une poignée de réfugiés,
-          une serre de sucrelune, un vaisseau à réparer et un monde à reprendre. Des textes apocryphes appellent cette
-          catastrophe <em>Landfall</em>. Prévenez clairement la table au dernier cran.
+          Reste le cas où l’aube arrive sans que personne ait choisi. Prévenez clairement la table au dernier cran,
+          car c’est la pire des fins. Le pied de laiton se pose, le Numidium reprend sa marche et Nirn se défait ville
+          après ville sous les yeux de ceux qui sont sur la lune. La campagne peut continuer, avec une poignée de
+          réfugiés, une serre de sucrelune, un vaisseau à réparer et un monde à reprendre. Des textes apocryphes
+          appellent cette catastrophe <em>Landfall</em>.
+        </p>
+      </BookSection>
+
+      <BookSection title="Un an plus tard">
+        <p>
+          Gardez au moins une heure pour les épilogues. Prenez un personnage à la fois, environ cinq minutes, un an
+          après les événements. Le joueur raconte, et vous jouez les gens qu’il rencontre. Pour l’aider à démarrer,
+          demandez-lui où il se trouve quand il lève les yeux vers Masser. Demandez-lui ensuite qui est venu le voir
+          et ce qu’il cache à cette personne. Finissez par ce qu’il a fait de tout ce qu’il sait du ciel, s’il l’a
+          donné, brûlé ou gardé pour lui. Puis choisissez dans vos notes une promesse ou une dette, et faites-la
+          entrer.
         </p>
 
-        <BookHeading>L’épilogue de chacun</BookHeading>
+        <BookHeading>Ceux qui frappent à la porte</BookHeading>
         <p>
-          Gardez au moins une heure. Un personnage à la fois, cinq minutes environ, un an après. Le joueur raconte et vous
-          jouez ceux qu’il rencontre. Posez-lui trois questions, puis tirez une dette de vos notes.
+          Un clerc de la Légion rouvre le dossier d’arrestation d’un personnage, celui de Brisegrès, et lui tend la
+          plume pour qu’il corrige le motif. S’rifa, si elle a survécu, vient rendre quelque chose qu’elle avait volé,
+          et elle est affreusement gênée. <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, s’il est libre, vient
+          rechercher sa moitié de taille d’os et reste dîner. S’il avait été emmené à Alinor, une lettre arrive avec
+          la liste des prisonniers libérés, et vous décidez si son nom y figure.
         </p>
-        <ol>
-          <li>Où êtes-vous quand vous levez les yeux vers Masser ?</li>
-          <li>Qui est venu vous voir, et que lui cachez-vous ?</li>
-          <li>Qu’avez-vous fait de ce que vous savez du ciel : donné, brûlé ou gardé ?</li>
-        </ol>
-        <RuleBox title="Des dettes à présenter">
-          <ul>
-            <li>
-              <strong>La prison.</strong> Un clerc de la Légion rouvre le dossier d’arrestation du PJ et lui tend la plume. Il
-              peut corriger le motif.
-            </li>
-            <li>
-              <strong>S’rifa</strong>, si elle a survécu, a encore volé quelque chose. Cette fois, c’est pour le rendre.
-            </li>
-            <li>
-              <strong>Le kynreeve</strong> se présente à celui qui a donné son nom. Il frappe à la porte avant d’entrer. Il
-              veut un service, un seul, et laisse au joueur le soin d’imaginer lequel.
-            </li>
-            <li>
-              <strong>Lucan Meroval</strong>, s’il n’a jamais été pris, est devenu un fonctionnaire apprécié. Son bureau est au bout du
-              couloir.
-            </li>
-            <li>
-              <strong>Les promesses du bastion.</strong> Serena voulait la Clé détruite, Calara la voulait intacte, Vedran voulait les restes du colosse. Celui à qui l’on a menti demande un rendez-vous. </li> <li> <strong>Les accords du scénario 8.</strong> Ne présentez que ceux qui ont été conclus. Caeso compte les rapports hebdomadaires qui manquent, et Serena décide si c’est une faute. <Pnj slug="councilor-vicentius-daro">Daro</Pnj> a toujours la tablette dans son coffre : il la rend si aucun scandale n’a éclaté, il nie l’avoir reçue dans le cas contraire. Les apprentis de Calara ont suivi son protocole et réclament une place au chantier suivant. Silene brûle devant le PJ le seul papier qui porte son nom, ou vient demander qui l’a écrit. La maison Redoran a construit quelque chose d’après le journal copié, juste ou faux. </li> <li> <strong>Le fils de Tullus Adrio</strong> va bien si les PJ ont tenu leur promesse au greffier. Sinon, c’est le père qui ouvre, et il ne les fait pas entrer. </li> <li> <strong>Ammar al-Rihad</strong>, s’il est libre, vient reprendre sa taille d’os. S’il a été emmené à Alinor, une lettre arrive avec la liste des prisonniers libérés. À vous de voir si son nom y figure. </li> <li> <strong>Vaelor</strong>, s’il court encore, envoie une page blanche et une adresse. Il cherche un employeur. </li>
-            <li>
-              <strong>La bague de Vedran</strong>, s’il est mort, doit être portée en Morrowind. Une fille ouvre la porte.
-            </li>
-            <li>
-              <strong>La caravane de Jazhira.</strong> Une vieille Khajiite d’Elsweyr connaît une berceuse qui parle d’une
-              tante partie vivre dans la lune.
-            </li>
-          </ul>
-        </RuleBox>
-        <ul>
-          <li>
-            <strong>Celui qui a perdu son ancre</strong> ne raconte pas seul. Un autre joueur joue la personne ou le lieu
-            oublié, qui le reconnaît. Lui, non.
-          </li>
-          <li>
-            <strong>Celui qui est resté sur Masser</strong> passe en dernier. Un an a passé, il a gravé ses traits sur
-            l’accoudoir. Il entend des pas dans le puits. Demandez à la table qui descend, et laissez-les parler.
-          </li>
-          <li>
-            <strong>Un PJ mort</strong> a aussi son épilogue : son joueur choisit qui apprend la nouvelle, et joue cette
-            personne.
-          </li>
-        </ul>
-
-        <RuleBox title="L’Âge du Vide" label="Pour une autre campagne">
+        <p>
+          Celui qui avait donné son nom au kynreeve l’entend un soir frapper à la porte. Le Drémora n’a pas changé.
+          Il demande un service, un seul, et c’est au joueur d’imaginer lequel. Vaelor, s’il court encore, envoie
+          une page blanche avec une adresse, parce qu’il cherche un employeur. Quant à Lucan Meroval, s’il n’a
+          jamais été pris, il est devenu un fonctionnaire apprécié de tous. Un personnage venu pour une formalité
+          reconnaît sa voix dans le bureau du bout du couloir, en train de rassurer une vieille dame.
+        </p>
+        <p>
+          Si Vedran est mort, quelqu’un doit porter sa chevalière en Morrowind. C’est sa fille qui ouvre. Elle a son
+          nez, et sa façon de se tenir très droite, et elle demande si son père a eu peur. Et pour tenir la promesse
+          faite à Jazhira, on peut aller jusqu’en Elsweyr, où une très vieille Khajiite connaît une berceuse qui parle
+          d’une tante partie vivre dans la lune. Elle la tient de sa grand-mère, qui la tenait de la sienne. Il y a un
+          dernier couplet qu’elle n’a jamais bien compris, à propos de deux petites filles qui descendent du ciel avec
+          du grain plein les poches. Si le groupe a encore un moyen de parler à Masser, laissez-lui cette scène.
+        </p>
+        <RuleBox title="Les engagements du bastion" label="Aide-mémoire">
           <p>
-            On sait maintenant que le ciel se traverse. L’Empire ressort les archives des Mananautes, Alinor redessine ses
-            Oiseaux du soleil, et des Khajiits réclament le droit de pèlerinage sur leurs propres lunes. Au Marais noir, des
-            Argoniens font pousser une coque. Quelqu’un devra prendre la relève sur Masser, ou vivre sous une lune fendue.
+            Au conseil du scénario 10, Serena voulait que la Clé soit détruite, Calara la voulait intacte et Vedran
+            réclamait les restes du colosse. L’un des trois au moins a été déçu. S’il a été prévenu en face, il
+            viendra s’expliquer avec les personnages. Si on lui a menti, il aura parlé d’eux à d’autres avant de
+            venir.
+          </p>
+          <p>
+            Pour les accords du scénario 8, ne faites revenir que ceux qui ont été conclus. Caeso a compté les
+            rapports hebdomadaires qui manquent, et c’est Serena qui décide si elle y voit une
+            faute. <Pnj slug="councilor-vicentius-daro">Daro</Pnj> rend la tablette si aucun scandale n’a éclaté ;
+            sinon, il nie l’avoir jamais reçue. Les apprentis de Calara réclament une place sur le prochain
+            chantier. Silene veut récupérer le seul papier qui porte son nom, ou savoir qui l’a écrit, tandis que la
+            maison Redoran a construit quelque chose d’après le journal copié, qu’il soit juste ou faux.
+          </p>
+          <p>
+            Reste le fils de Tullus Adrio. Il va bien si les personnages ont tenu la promesse faite au greffier. Dans le cas
+            contraire, c’est le père qui ouvre, et il ne les fait pas entrer.
           </p>
         </RuleBox>
 
+        <BookHeading>Ceux qui manquent</BookHeading>
         <p>
-          Pour finir, refermez le livre sur une image. Un soir ordinaire, dans une cour de prison à la frontière de Cyrodiil
-          et de Lenclume, un détenu demande au garde pourquoi la lune a changé. Le garde s’assoit. Il connaît une histoire.
+          Un joueur dont le personnage est mort a droit lui aussi à son épilogue. Il choisit qui apprend la nouvelle
+          et joue cette personne. Celui qui a perdu son ancre ne raconte pas seul. Un autre joueur incarne la personne
+          oubliée, ou quelqu’un qui habite le lieu oublié, et le reconnaît tout de suite dans la rue. Il lui prend les
+          mains, il lui demande où il était passé. Le personnage est poli, il cherche, et il ne trouve pas.
         </p>
+        <p>
+          Gardez pour la fin celui qui est resté sur Masser. Un an a passé. Il a gravé ses traits sur l’accoudoir, à
+          la suite de ceux de Jazhira, et il connaît par cœur les heures où l’on allume les lampes à Anvil. Ce
+          jour-là, il entend des pas dans le puits. Demandez à la table qui descend, et ne reprenez la parole que
+          lorsqu’ils auront fini.
+        </p>
+        <RuleBox title="L’Âge du Vide" label="Pour une autre campagne">
+          <p>
+            Tout le monde sait maintenant que le ciel se traverse. L’Empire ressort les archives des Mananautes,
+            Alinor redessine ses Oiseaux du soleil et des Khajiits réclament le droit d’aller en pèlerinage sur leurs
+            propres lunes. Au Marais noir, des Argoniens font pousser une coque. Il faudra un jour prendre la relève
+            sur Masser, ou apprendre à vivre sous une lune fendue.
+          </p>
+        </RuleBox>
+      </BookSection>
+
+      <BookSection title="La dernière image">
+        <p>Quand tout le monde a parlé, racontez encore une chose, puis refermez le livre.</p>
+        <ALire>
+          <p>
+            C’est un soir ordinaire, dans la cour d’une petite prison, entre Cyrodiil et Lenclume. Le fort avait brûlé
+            et on a fini par le reconstruire, sauf le mur du côté des écuries, où l’on voit encore des pierres noires.
+            Un détenu arrivé le matin même regarde la lune par-dessus les remparts et demande au garde pourquoi elle a
+            changé depuis son enfance.
+          </p>
+          <p>« Ça, c’est à cause des gens du sous-sol », dit le garde.</p>
+          <p>« Vous vous moquez de moi. »</p>
+          <p>
+            « Je vous assure que non. Ils étaient ici, dans votre couloir. » Il vérifie qu’aucun officier ne les
+            regarde, il s’assoit sur la marche et il fait de la place à côté de lui. « Il pleuvait, cette nuit-là, à
+            ce qu’on m’a raconté. »
+          </p>
+        </ALire>
       </BookSection>
     </ScenarioPage>
   )

@@ -12,51 +12,50 @@
     "act": "III",
     "location": "La cale sèche du bastion"
   },
-  "summary": "Artificier du Synode, chargé de changer un dirigeable dwemer en vaisseau du Vide. Il traite le métal dwemer comme une langue étrangère qu’on peut encore traduire. Il se méfie des miracles, fait confiance aux pinces bien serrées, et redoute le jour où la machine voudra discuter.",
-  "appearance": "Gants tachés d’huile, suie jusqu’aux coudes, un compas de mesure poli par l’usage dans la poche droite. Il parle aux gens en regardant les joints derrière eux.",
+  "summary": "Helvion est le maître artificier du Synode, et c’est à lui qu’on a confié la tâche de changer un vieux dirigeable dwemer en vaisseau capable de quitter Nirn. Il y a douze ans, à Cheydinhal, il a signé sans la vérifier une pompe de mine qui a cédé et tué deux hommes. Depuis, il ne fait plus confiance à personne, pas même à lui, et il revient la nuit contrôler tout ce que ses ouvriers ont monté dans la journée. Il est persuadé que la machine finira par les surprendre. Il embarque quand même, parce qu’il ne se voit pas envoyer des gens là-haut dans un navire qu’il n’oserait pas prendre.",
+  "appearance": "Helvion a cinquante-cinq ans, une carrure massive qui commence à se voûter et des avant-bras de forgeron. Il a le crâne dégarni, une barbe grise coupée au couteau et des cernes profonds. Il porte un tablier de cuir brûlé par endroits sur une chemise qui a dû être blanche, et ses mains sont noires d’huile jusqu’aux coudes.",
   "personality": [
     "Exigeant",
     "Nerveux",
     "Courageux quand personne ne regarde"
   ],
   "goals": [
-    "Faire décoller le vaisseau sans qu’il se déchire",
-    "Garder le cœur stable",
-    "Ramener l’équipage"
+    "Il veut faire décoller le vaisseau sans qu’il se déchire, et surveille sans arrêt la stabilité du cœur.",
+    "Il veut surtout ramener tout l’équipage, parce qu’il ne supporterait pas de perdre encore quelqu’un par sa faute."
   ],
   "secrets": [
-    "Les marges des plans dwemers contiennent des avertissements. Il les a lus et n’en a parlé à personne.",
-    "La nuit, il défait et refait le travail des autres. Cela lui donne l’air coupable du sabotage."
+    "Les marges des plans dwemers contiennent des avertissements. Il les a lus et n’en a parlé à personne, de peur qu’on renonce à partir.",
+    "La nuit, il défait et refait le travail des autres. Il a honte de ne pas pouvoir s’en empêcher et refuse de s’expliquer, ce qui lui donne l’air coupable du sabotage."
   ],
   "useInPlay": [
-    "Au scénario 11, il est l’un des trois suspects. Il est droitier et corrige de vraies erreurs.",
+    "Au scénario 11, il est l’un des trois suspects. Il est droitier, et les erreurs qu’il corrige sont de vraies erreurs.",
     "Chaque réparation qu’il propose rend de la Coque et prend du temps.",
-    "Au scénario 12, il sort sur la coque au bout d’une corde. Sa vie dépend d’un choix des joueurs."
+    "Au scénario 12, il descend sur la coque au bout d’une corde, et ce sont les joueurs qui décident s’il finit la réparation ou s’il remonte."
   ],
   "hooks": [
-    "Il réclame un outil dwemer resté dans une caisse que le Synode refuse d’ouvrir.",
-    "Au scénario 15, il accepte de prendre le siège si on lui promet une relève."
+    "Il réclame depuis des semaines un outil dwemer resté dans une caisse que le Synode refuse d’ouvrir.",
+    "Au scénario 15, il a peur du siège et le dit, mais il accepte de le prendre si on lui promet que quelqu’un viendra le remplacer un jour."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
       "relation": "sous ses ordres",
-      "note": "Il respecte ses protocoles et supporte mal sa politique."
+      "note": "Il respecte ses protocoles, qui sont bien faits, et supporte mal la politique qui va avec."
     },
     {
       "slug": "mananaut-savant-irius-quill",
       "relation": "le consulte",
-      "note": "Il se tourne vers lui quand la mécanique n’explique plus rien."
+      "note": "Il va le trouver quand la mécanique ne suffit plus à expliquer ce qui se passe."
     },
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "se méfie d’elle",
-      "note": "Ses secrets le protègent et l’empêchent de travailler."
+      "note": "Il la croise la nuit dans la cale, elle ne lui dit jamais ce qu’elle cherche, et cela l’inquiète."
     },
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "trompé par lui",
-      "note": "Lucan signe les bons de contrôle de ses pièces."
+      "note": "Lucan signe les bons de contrôle de ses pièces. Helvion le trouvait plutôt serviable."
     }
   ],
   "tags": [
@@ -66,7 +65,7 @@
     "Artisanat",
     "Équipage"
   ],
-  "voix": "Phrases courtes, chiffres précis, jurons marmonnés. Il finit par « normalement ».",
+  "voix": "Il parle peu et bougonne, avec des chiffres partout et des « normalement » dès qu’il n’est pas sûr de lui. « Trois tours, pas quatre. Quatre, ça casse. Non, laissez, je vais le faire. » Quand il a peur, il pose des questions très pratiques.",
   "scenarios": [
     "act-iii/dawn-of-cyrodiil",
     "act-iii/course-to-the-stars",

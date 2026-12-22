@@ -11,46 +11,46 @@
     "act": "II",
     "location": "Grande ville (auberge de la Lanterne sourde)"
   },
-  "summary": "Pip porte des billets, des rumeurs et quelquefois des mensonges. Il connaît les portes qui s’ouvrent contre une pièce et celles qu’il vaut mieux laisser fermées.",
-  "appearance": "Manteau trop grand, bottes éraflées, sourire rapide. Il repère les sorties avant les gens.",
-  "voix": "Vite, sans respirer, avec un tarif au bout de chaque phrase.",
+  "summary": "Pip a treize ans et il porte des messages pour toute la ville. Il est arrivé un hiver à la Lanterne sourde, il a demandé s’il y avait du travail, et il n’en est jamais reparti. Il connaît les raccourcis, les portes qui s’ouvrent contre une pièce et les adresses où il vaut mieux ne pas retourner. Il voudrait devenir quelqu’un d’important, un peu comme Nahla. En attendant, il s’attache vite aux gens qui lui parlent correctement.",
+  "appearance": "C’est un garçon maigre, petit pour son âge, dans un manteau d’adulte dont il a roulé les manches. Ses bottes sont éraflées et l’une d’elles est fermée par une ficelle. Il a des cheveux noirs en bataille, une dent cassée, et il sourit facilement.",
+  "voix": "Il parle très vite, il oublie les négations et il finit souvent par un tarif. « Ouais, je connais, c’est derrière la fontaine. Deux septims. Je peux vous emmener, mais là c’est trois. » Quand il a peur, il arrête de parler d’argent.",
   "personality": [
     "Bavard",
     "Méfiant",
     "Ambitieux"
   ],
   "goals": [
-    "Gagner sa pièce",
-    "Rester hors de prison",
-    "Devenir utile à quelqu’un d’important"
+    "Il veut gagner de quoi manger et mettre un peu d’argent de côté.",
+    "Il fait son possible pour ne pas finir en prison, où il a déjà passé une nuit.",
+    "Il voudrait travailler un jour pour quelqu’un d’important."
   ],
   "secrets": [
-    "On l’a déjà payé pour surveiller des nouveaux venus. Il choisit ce qu’il répète.",
+    "On l’a déjà payé pour surveiller des nouveaux venus. Il raconte ce qu’il veut bien raconter.",
     "Il lit tous les messages qu’il porte."
   ],
   "useInPlay": [
-    "Le premier maillon jusqu’au contact, dans les deux villes.",
-    "Bien traité, il prévient les PJ quand la garde pose des questions. Mal payé, il vend la même course deux fois."
+    "Dans les deux villes, c’est par lui qu’on commence pour arriver jusqu’au contact.",
+    "S’il est bien traité, il prévient les personnages quand la garde pose des questions. S’il est mal payé, il vend la même course à deux personnes."
   ],
   "hooks": [
-    "Il propose un raccourci jusqu’à Nahla, contre supplément.",
-    "À la fin du scénario 5, s’il aime bien les PJ, il a menti pour eux et a besoin d’un endroit où dormir."
+    "Il connaît un raccourci pour aller chez Nahla, et il demande un supplément.",
+    "À la fin du scénario 5, s’il aime bien les personnages, il a menti pour eux et il a besoin d’un endroit où dormir."
   ],
   "connections": [
     {
       "slug": "innkeeper-bren-kastor",
       "relation": "employé par lui",
-      "note": "Bren fait semblant de ne pas l’attendre le soir."
+      "note": "Il travaille pour lui. Le soir, Bren laisse une lampe allumée jusqu’à ce qu’il rentre."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
       "relation": "fait ses courses",
-      "note": "Elle sait très bien qu’il lit ses messages."
+      "note": "Il fait ses courses. Elle sait parfaitement qu’il lit ses messages."
     },
     {
       "slug": "gate-clerk-oren-hale",
       "relation": "connaît ses tarifs",
-      "note": "Il peut dire aux PJ combien Oren demande vraiment."
+      "note": "Il passe par sa porte tous les jours et peut dire aux personnages combien il demande vraiment."
     }
   ],
   "scenarios": [

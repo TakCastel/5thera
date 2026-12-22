@@ -12,57 +12,57 @@
     "act": "III",
     "location": "Le bastion des PJ"
   },
-  "summary": "Irius lit les mythes comme des plans d’architecte. Il dort mal, vérifie tout et déteste avoir raison. Il est le premier à comprendre que Masser arrête le Numidium, et que les anciens voyageurs du ciel en avaient tiré un ouvrage.",
-  "appearance": "Manchettes tachées d’encre, yeux cernés. Ses mains continuent de tourner les pages quand tout le monde s’est tu.",
-  "voix": "Rapide, par à-coups. Il commence ses phrases par la conclusion et s’excuse avant d’annoncer une catastrophe.",
+  "summary": "Irius étudie les Mananautes, ces voyageurs que l’Empire envoyait autrefois dans le ciel. Pendant vingt ans, ses collègues ont trouvé cela ridicule et il a vécu de copies et de leçons. Aujourd’hui, on a besoin de lui, et il en est à la fois heureux et terrifié. Il est le premier à comprendre que Masser arrête le Numidium et qu’un ouvrage construit là-haut pourrait l’arrêter pour de bon. Comme il sait aussi que ce voyage peut tuer ceux qui l’écoutent, il refuse de leur cacher quoi que ce soit.",
+  "appearance": "C’est un Impérial d’une quarantaine d’années, long et voûté, qui a l’air de sortir d’une bibliothèque où il aurait passé la nuit. Il porte un vieux manteau brun aux poches déformées par les livres. Il est mal rasé, il a les yeux cernés, et des lunettes rayées. Il marche en parlant, et l’on a du mal à le faire asseoir.",
+  "voix": "Il parle vite, commence par la conclusion et revient en arrière pour s’expliquer. « On ne peut pas partir mardi. Pardon. Je veux dire que j’ai refait le calcul, et mardi, c’est trop tôt. »",
   "personality": [
     "Précis",
     "Agité",
     "Honnête jusqu’à la gêne"
   ],
   "goals": [
-    "Trouver ce qui peut arrêter le Numidium",
-    "Réunir les notes des Mananautes avant le Thalmor",
-    "Amener les PJ vivants sur Masser"
+    "Il veut trouver ce qui peut arrêter le Numidium.",
+    "Il cherche à réunir les notes des Mananautes avant que le Thalmor ne mette la main dessus.",
+    "Il tient à ce que les personnages arrivent vivants sur Masser, et qu’ils en reviennent."
   ],
   "secrets": [
-    "La Clé du Treillis, dont parlent ses folios, est le Pylône d’Aetherius. Il ne le comprendra avec certitude qu’en le voyant.",
-    "Quelqu’un a emprunté les mêmes livres que lui, chaque fois une semaine plus tôt."
+    "La Clé du Treillis dont parlent ses folios est le Pylône d’Aetherius. Il s’en doute, mais il n’en sera certain qu’en le voyant.",
+    "Quelqu’un emprunte les mêmes livres que lui, chaque fois une semaine plus tôt. Cela lui fait peur, et il a mis longtemps à en parler."
   ],
   "useInPlay": [
-    "Il explique la Cassure du Dragon avec deux livres de comptes contradictoires et authentiques.",
-    "Il dirige les travaux du scénario 11 et risque sa vie pendant le dernier essai.",
-    "S’il est en vie au dernier scénario, il aide à dire le prix du Pylône."
+    "Il explique la Cassure du Dragon à l’aide de deux livres de comptes qui se contredisent et qui sont tous les deux authentiques.",
+    "Il dirige les travaux du scénario 11 et risque sa vie pendant le dernier essai. Rendez-le attachant avant cette scène.",
+    "S’il est encore en vie au dernier scénario, il aide le groupe à comprendre le prix du Pylône."
   ],
   "hooks": [
-    "Un folio arraché parlait du prix de la Clé. Il veut le retrouver et redoute de le lire.",
-    "Il refuse de laisser les PJ embarquer sans connaître les risques, même si on lui ordonne de se taire."
+    "Un folio arraché parlait du prix de la Clé. Il veut le retrouver et redoute ce qu’il va y lire.",
+    "Il refuse de laisser les personnages embarquer sans connaître les risques, même si on lui ordonne de se taire. Quelqu’un devra peut-être le défendre."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
       "relation": "toléré par",
-      "note": "Elle veut son savoir, sur papier à en-tête du Synode."
+      "note": "Elle voudrait le recruter pour le Synode. Il refuse poliment tous les mois."
     },
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "protégé par",
-      "note": "Elle dort parfois devant sa porte."
+      "note": "Elle veille sur lui sans le lui dire, et il croit qu’elle a simplement du mal à dormir."
     },
     {
       "slug": "agent-vaelor",
       "relation": "surveillé par",
-      "note": "Il a senti une attention très polie sur ses recherches."
+      "note": "Il a remarqué qu’on ouvrait son courrier et il a prévenu tout le monde sauf la bonne personne."
     },
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "le conseille",
-      "note": "Ils se comprennent mieux avec un croquis qu’avec des mots."
+      "note": "Ils s’entendent très bien dès qu’ils ont un croquis devant eux."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "convoité par lui",
-      "note": "C’est lui qui emprunte les livres une semaine plus tôt."
+      "note": "C’est l’archimage qui emprunte les mêmes livres que lui et qui aimerait l’avoir à son service."
     }
   ],
   "tags": [

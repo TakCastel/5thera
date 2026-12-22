@@ -11,46 +11,46 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots"
   },
-  "summary": "Il a passé dix ans à terroriser des voleurs de poules et n’a jamais vu un vrai combat. Cette nuit, il veut sortir vivant, et ses clés sont tout ce qu’il a à vendre.",
-  "appearance": "Large d’épaules, barbe en désordre, haleine d’alcool froid. Son trousseau s’entend avant lui.",
-  "voix": "Il commence par des menaces et finit par des excuses, souvent dans la même phrase.",
+  "summary": "Brolin garde les cachots de Fort Brisegrès depuis dix ans. Il est venu de Bordeciel avec l’idée de devenir soldat, on lui a donné un trousseau, et il en veut depuis à tout le monde, à commencer par ses prisonniers. Il arrondit sa solde en fermant les yeux contre quelques pièces. Il n’a jamais vu de vrai combat. Le soir de l’attaque, il a terriblement peur et il espère que ses clés convaincront quelqu’un de le protéger.",
+  "appearance": "Un gros Nordique d’une cinquantaine d’années, large d’épaules et vite essoufflé. Il a une barbe en désordre et un nez rougi par l’alcool. Son uniforme ne ferme plus tout à fait sur le ventre, et il descend les escaliers de travers à cause de ses genoux.",
+  "voix": "Il commence par menacer, s’embrouille et finit par demander de l’aide. « Vous, vous retournez dans… non, attendez, partez pas ! » « J’ai toujours été correct avec vous, moi, vous pouvez le dire. »",
   "personality": [
     "Grossier",
     "Lâche",
     "Rancunier"
   ],
   "goals": [
-    "Rester en vie",
-    "Garder ses clés, sa seule monnaie",
-    "Trouver quelqu’un à accuser"
+    "Il veut rester en vie et n’a pas d’autre projet pour cette nuit.",
+    "Il s’accroche à ses clés, parce qu’il n’a rien d’autre à échanger.",
+    "Il cherche déjà sur qui rejeter la faute, au cas où l’on découvrirait qu’il a vendu le plan."
   ],
   "secrets": [
-    "Il a vendu le plan des gaines à un marchand elfe très poli. C’était Elyndor, et il commence à le comprendre.",
-    "Il fermait les yeux sur la contrebande de S’rifa contre un pourcentage."
+    "Un mois plus tôt, il a vendu le plan des gaines à un marchand elfe très poli. C’était Elyndor, et il commence à le comprendre.",
+    "Il laissait passer la contrebande de S’rifa contre un pourcentage, et n’a rien dit quand on l’a arrêtée."
   ],
   "useInPlay": [
-    "Rassuré, il ouvre toutes les portes jusqu’à la poterne et finit par avouer la vente du plan.",
-    "Volé ou humilié et laissé en vie, il décrit les PJ au Thalmor : l’avis de recherche du scénario 3 devient ressemblant."
+    "Si on le rassure, il ouvre toutes les portes jusqu’à la poterne et finit par avouer qu’il a vendu le plan.",
+    "Si on le vole ou qu’on l’humilie en le laissant en vie, il décrit les personnages au Thalmor, et l’avis de recherche du scénario 3 devient très ressemblant."
   ],
   "hooks": [
-    "S’il a été épargné, il peut resurgir en ville, portier d’une maison louche, et devoir un service aux PJ.",
-    "S’il les a dénoncés, il réclame encore sa prime à qui veut l’entendre."
+    "S’il a été épargné, on peut le retrouver portier d’une maison louche en ville. Il se souviendra qu’il doit un service aux personnages.",
+    "S’il les a dénoncés, il n’a jamais touché sa prime et s’en plaint dans toutes les tavernes, ce qui permet de le retrouver."
   ],
   "connections": [
     {
       "slug": "srifa",
       "relation": "ancien complice",
-      "note": "Elle sait exactement ce qu’il coûte."
+      "note": "Elle le payait pour passer ses marchandises et connaît ses tarifs."
     },
     {
       "slug": "captain-rorik-varo",
       "relation": "sous les ordres de",
-      "note": "Il le craint plus qu’il ne le respecte."
+      "note": "Il a peur de lui et l’évite autant que possible."
     },
     {
       "slug": "operative-elyndor",
       "relation": "a vendu à",
-      "note": "Un plan, contre une bourse déjà vide."
+      "note": "Il lui a vendu le plan des gaines et a déjà dépensé l’argent."
     }
   ],
   "tags": [

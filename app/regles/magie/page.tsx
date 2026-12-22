@@ -13,10 +13,10 @@ interface Sort {
 
 const DESTRUCTION: readonly Sort[] = [
   { palier: 'Mineur', nom: 'Trait de feu, de givre ou de foudre', effet: '1d6 dégâts à une cible.' },
-  { palier: 'Mineur', nom: 'Étincelle', effet: 'Allume une torche, une mèche ou une flaque d’huile à distance.' },
+  { palier: 'Mineur', nom: 'Étincelle', effet: 'Allume à distance une torche, une mèche ou une flaque d’huile.' },
   { palier: 'Majeur', nom: 'Lance de glace', effet: '2d6 dégâts à une cible.' },
   { palier: 'Majeur', nom: 'Boule de feu', effet: '1d6 dégâts à tous ceux qui se trouvent dans la zone, amis compris.' },
-  { palier: 'Grand', nom: 'Orage enchaîné', effet: '4d6 dégâts à une cible, ou un pont, une porte ou une machine détruits.' }
+  { palier: 'Grand', nom: 'Orage enchaîné', effet: '4d6 dégâts à une cible. Le sort peut aussi détruire un pont, une porte ou une machine.' }
 ]
 
 const GUERISON: readonly Sort[] = [
@@ -28,7 +28,7 @@ const GUERISON: readonly Sort[] = [
     nom: 'Cercle de protection',
     effet: 'Les morts-vivants n’entrent pas dans le cercle tant que vous y restez sans attaquer.'
   },
-  { palier: 'Grand', nom: 'Souffle rendu', effet: 'Rend 4d6 Santé, à répartir comme vous voulez entre ceux qui vous entourent.' }
+  { palier: 'Grand', nom: 'Souffle rendu', effet: 'Rend 4d6 Santé, que vous répartissez comme vous voulez entre ceux qui vous entourent.' }
 ]
 
 const ILLUSION: readonly Sort[] = [
@@ -40,19 +40,19 @@ const ILLUSION: readonly Sort[] = [
 ]
 
 const CONJURATION: readonly Sort[] = [
-  { palier: 'Mineur', nom: 'Dague liée', effet: 'Une arme légère (1d6) dans votre main jusqu’à la fin de la scène.' },
-  { palier: 'Mineur', nom: 'Familier', effet: 'Un petit esprit va voir ce qu’il y a derrière la porte et revient.' },
+  { palier: 'Mineur', nom: 'Dague liée', effet: 'Une arme légère (1d6) apparaît dans votre main jusqu’à la fin de la scène.' },
+  { palier: 'Mineur', nom: 'Familier', effet: 'Un petit esprit va regarder derrière une porte et revient vous dire ce qu’il a vu.' },
   { palier: 'Majeur', nom: 'Atronach', effet: 'Un serviteur combat à vos côtés jusqu’à la fin du combat (voir plus bas).' },
   { palier: 'Majeur', nom: 'Renvoi', effet: 'Une créature invoquée de faible rang retourne d’où elle vient.' },
-  { palier: 'Grand', nom: 'Seuil', effet: 'Appelle ou bannit une entité puissante. Elle voudra savoir pourquoi.' }
+  { palier: 'Grand', nom: 'Seuil', effet: 'Appelle ou bannit une entité puissante, qui demandera des explications.' }
 ]
 
 const ALTERATION: readonly Sort[] = [
-  { palier: 'Mineur', nom: 'Lumière', effet: 'Une lumière stable, posée où vous voulez, pendant une heure.' },
+  { palier: 'Mineur', nom: 'Lumière', effet: 'Une lumière stable reste où vous l’avez posée pendant une heure.' },
   { palier: 'Mineur', nom: 'Télékinésie', effet: 'Déplace un objet que vous pourriez porter d’une main.' },
   { palier: 'Majeur', nom: 'Peau de chêne', effet: 'Chaque coup reçu inflige 2 dégâts de moins jusqu’à la fin du combat.' },
   { palier: 'Majeur', nom: 'Marche sur l’eau', effet: 'Le groupe traverse un lac ou une rivière à pied.' },
-  { palier: 'Grand', nom: 'Matière docile', effet: 'Un mur s’ouvre, une chute s’arrête, le fer devient argent.' }
+  { palier: 'Grand', nom: 'Matière docile', effet: 'Vous modifiez la matière, par exemple pour ouvrir un mur, arrêter une chute ou changer du fer en argent.' }
 ]
 
 function Sorts({ liste }: { liste: readonly Sort[] }) {
@@ -89,16 +89,20 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Chaque école de magie est une compétence. Dès que vous avez un point dans une école, vous connaissez ses petits
-          tours et vous pouvez tenter ses sorts majeurs. À 0, vous ne lancez aucun sort de cette école. Les listes ci-dessous sont des exemples : décrivez l’effet voulu, le
-          MJ vous dit de quel palier il relève.
+          À Tamriel, la magie s’apprend, comme la menuiserie ou le violon. Certains l’étudient dans un collège, d’autres la
+          tiennent d’une grand-mère. Dans les règles, chaque école est une compétence. Dès que vous y avez un point, vous
+          connaissez ses petits tours et vous pouvez tenter ses sorts majeurs. À 0, vous n’en lancez aucun.
+        </p>
+        <p>
+          Les listes de cette page sont des exemples et vous n’êtes pas obligé de vous y tenir. Décrivez l’effet que vous
+          cherchez à obtenir, et le MJ vous dira de quel palier il relève.
         </p>
       </BookSection>
 
       <BookSection title="Lancer un sort">
         <p>
-          Votre Magie vaut 4 + la somme de vos écoles. Payez le coût, puis lancez 1d20 + l’école. Le coût est payé même si le
-          sort échoue.
+          Vos points de Magie valent 4 + la somme de vos écoles. Pour lancer un sort, payez d’abord son coût, puis lancez 1d20
+          + l’école concernée contre le DD du tableau. Le coût est perdu même si le sort échoue.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -135,87 +139,94 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <ul>
-          <li>
-            <strong>Sort offensif :</strong> il vise la Garde de la cible, à la place du DD du tableau. Pour un sort de zone,
-            lancez une seule fois et comparez le total à la Garde de chacun.
-          </li>
-          <li>
-            <strong>Soigner en combat :</strong> toujours DD 10, quel que soit le palier.
-          </li>
-          <li>
-            <strong>Raté de 1 à 4 points :</strong> comme pour toute action, un sort non offensif réussit avec un prix. Il
-            s’éteint trop tôt, il se voit de loin, il touche aussi la mauvaise personne.
-          </li>
-          <li>
-            <strong>Sur quelqu’un qui résiste :</strong> pour apaiser un officier, prenez le plus haut entre le DD du sort et
-            10 + la compétence de l’officier.
-          </li>
-          <li>
-            <strong>En armure lourde :</strong> -2 à tous les sorts si votre Défense est à 0.
-          </li>
-        </ul>
         <p>
-          La Magie revient avec le repos : 2 points quand on souffle dix minutes après un combat, tout après une nuit sûre.
+          Quand un sort sert à blesser quelqu’un, on oublie le DD du tableau et l’on vise la Garde de la cible. Pour un sort de
+          zone, lancez une seule fois et comparez le total à la Garde de chacun. Soigner quelqu’un en plein combat se fait
+          toujours contre DD 10, quel que soit le palier.
+        </p>
+        <p>
+          Il arrive que la cible n’ait aucune envie de se laisser faire. Pour apaiser un officier en colère, par exemple,
+          prenez le plus haut des deux nombres entre le DD du sort et 10 + la compétence de l’officier. Souvenez-vous aussi que
+          l’armure lourde gêne les gestes. Si votre Défense est à 0, elle vous donne -2 à tous vos sorts.
+        </p>
+        <p>
+          Un sort qui n’est pas offensif et que l’on rate de 1 à 4 points réussit avec un prix, comme n’importe quelle action.
+          La lumière s’éteint plus tôt que prévu, tout le monde l’a vue depuis la vallée, ou l’apaisement touche aussi le
+          guerrier du groupe, qui pose son arme et sourit bêtement.
+        </p>
+        <p>
+          La Magie revient avec le repos. Vous récupérez 2 points quand vous soufflez dix minutes après un combat, et la
+          totalité après une nuit sûre.
         </p>
       </BookSection>
 
       <BookSection title="Les cinq écoles">
         <BookHeading>Destruction</BookHeading>
-        <p>La plus directe. Le feu effraie, le givre ralentit, la foudre fait peur aux mages.</p>
+        <p>
+          C’est l’école que l’on enseigne aux soldats, parce que ses effets se comprennent tout de suite. Choisissez votre
+          élément selon l’occasion. Le feu effraie les bêtes et les foules, le givre ralentit celui qu’il touche, et les mages
+          redoutent particulièrement la foudre.
+        </p>
         <Sorts liste={DESTRUCTION} />
 
         <BookHeading>Guérison</BookHeading>
         <p>
-          Les temples l’enseignent, les armées la recrutent. Contre un mort-vivant, un sort de Guérison sert d’arme : il
-          vise sa Garde et ajoute 1d6 aux dégâts de son palier.
+          Elle s’apprend le plus souvent dans un temple, et ceux qui la pratiquent sont bien accueillis partout, surtout par
+          les armées. Elle peut aussi servir d’arme contre les morts-vivants. Le sort vise alors la Garde du mort et ajoute 1d6
+          aux dégâts de son palier.
         </p>
         <Sorts liste={GUERISON} />
 
         <BookHeading>Illusion</BookHeading>
         <p>
-          Elle agit sur ceux qui regardent, jamais sur les choses. Une machine dwemer se moque de vos illusions ; un
-          fonctionnaire, beaucoup moins.
+          Une illusion agit sur l’esprit de celui qui regarde et ne change rien au monde lui-même. Une machine dwemer n’a pas
+          d’esprit, elle continuera donc sa ronde quoi que vous fassiez. Sur les gens, en revanche, l’école est redoutable, et
+          c’est pour cela qu’ils se méfient des mages qui la pratiquent.
         </p>
         <Sorts liste={ILLUSION} />
 
         <BookHeading>Conjuration</BookHeading>
         <p>
-          Elle fait venir ce qui n’est pas d’ici. Relever les morts en fait partie : c’est mal vu presque partout, et vos
-          compagnons auront un avis.
+          Le mage appelle une arme ou un serviteur venu d’Oblivion, et le renvoie quand il n’en a plus besoin. L’école comprend
+          aussi l’art de relever les morts, qui est très mal vu dans presque toutes les provinces. Parlez-en avec les autres
+          joueurs avant de vous en servir, car leurs personnages auront certainement quelque chose à dire.
         </p>
         <Sorts liste={CONJURATION} />
 
         <BookHeading>Altération</BookHeading>
         <p>
-          Elle discute avec les lois du monde. Voler reste la chose que tout le monde demande : la lévitation a été interdite dans l’Empire à la fin de la Troisième Ère, et bien peu de mages savent encore s’en servir.
+          Elle modifie les règles auxquelles obéit la matière. On peut durcir sa peau, déplacer un objet sans le toucher ou
+          marcher sur un lac. Tout le monde demande un jour s’il est possible de voler. La lévitation a été interdite dans
+          l’Empire à la fin de la Troisième Ère, et bien peu de mages savent encore s’en servir.
         </p>
         <Sorts liste={ALTERATION} />
       </BookSection>
 
       <RuleBox label="Règle" title="Jouer un atronach">
         <p>
-          Garde 12, Attaque 12, 8 Santé, 1d6 dégâts. Il agit juste après vous sans vous coûter d’action, et vous lancez les
-          dés pour lui avec +2 pour attaquer comme pour se défendre. Vous ne pouvez en commander qu’un à la fois.
+          Un atronach a une Garde de 12, une Attaque de 12 et 8 points de Santé, et il inflige 1d6 dégâts. Il agit juste après
+          vous, sans que cela vous coûte d’action. C’est vous qui lancez les dés pour lui, avec +2 pour attaquer comme pour se
+          défendre. Vous ne pouvez en commander qu’un à la fois.
         </p>
       </RuleBox>
 
       <RuleBox label="Règle" title="Peau de chêne et armure">
         <p>
-          Les deux protections ne s’additionnent pas : gardez la meilleure. Un coup qui touche inflige toujours au moins 1
-          dégât.
+          Les deux protections ne s’additionnent pas, et vous gardez seulement la meilleure. Dans tous les cas, un coup qui
+          touche inflige au moins 1 dégât.
         </p>
       </RuleBox>
 
       <BookSection title="Potions et enchantements">
         <p>
-          Préparer une potion se teste avec Survie ou Guérison, DD 12, avec les bonnes plantes et une heure devant soi. Une
-          potion ordinaire rend 1d6 Santé ou 3 Magie et se boit en une action. Une potion ne soigne pas les Blessures.
+          N’importe qui peut préparer une potion avec les bonnes plantes et une heure devant soi. On teste Survie ou Guérison
+          contre DD 12. Une potion ordinaire rend 1d6 Santé ou 3 Magie, et la boire prend une action. Elle ne guérit pas les
+          Blessures, pour lesquelles il faut vraiment du repos.
         </p>
         <p>
-          Enchanter demande une pierre d’âme, un atelier et l’école qui correspond à l’effet. C’est un travail de plusieurs
-          jours, à jouer entre deux scénarios. Un objet enchanté donne en général +1 dans une situation précise, ou un sort
-          mineur gratuit par jour.
+          Enchanter un objet est une autre affaire. Il faut une pierre d’âme, un atelier et l’école qui correspond à l’effet
+          recherché, et cela prend plusieurs jours. Gardez ce travail pour le temps qui s’écoule entre deux scénarios. Un objet
+          enchanté donne en général +1 dans une situation précise, ou bien un sort mineur gratuit par jour.
         </p>
       </BookSection>
     </BookPage>

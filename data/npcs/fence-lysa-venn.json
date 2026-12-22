@@ -11,41 +11,41 @@
     "act": "II",
     "location": "Grande ville (arrière du marché)"
   },
-  "summary": "Elle achète ce qui a été volé, vite et à moitié prix. Lysa ne pose pas de questions, ce qui ne l’empêche pas de retenir les réponses.",
-  "appearance": "Manteau pratique, bagues plus chères qu’elles n’en ont l’air, cheveux épinglés serré. Ses doigts comptent même quand il n’y a rien à compter.",
-  "voix": "Familière et rapide. Elle appelle tout le monde « mon cœur » et ne donne jamais son vrai prix du premier coup.",
+  "summary": "Lysa achète ce qui a été volé, tout de suite et à moitié prix, dans une boutique où elle prétend vendre de la vaisselle. Elle a grandi dans la rue derrière et n’a jamais eu envie d’en partir. Depuis quelque temps, un acheteur d’informations la paie aussi pour décrire les voyageurs, et cela rapporte davantage que la vaisselle. Elle commence pourtant à avoir peur de lui. Elle voudrait arrêter et n’ose pas le lui dire.",
+  "appearance": "C’est une petite Bretonne vive d’une quarantaine d’années, qui ne reste jamais longtemps assise. Elle porte un manteau à grandes poches et des bagues qui valent plus cher qu’elles n’en ont l’air. Elle a les cheveux roux serrés dans des épingles, des yeux clairs, et elle surveille la rue par-dessus l’épaule de ses clients.",
+  "voix": "Elle est familière et rapide, et elle appelle tout le monde « mon cœur ». « Oh, mon cœur, à ce prix-là je ferme demain. Allez, montre voir le manche. » Son premier prix n’est jamais le bon, et elle s’étonne quand on l’accepte.",
   "personality": [
     "Vive",
     "Aimable de façon inquiétante",
     "Toujours un œil sur la foule"
   ],
   "goals": [
-    "Gagner de l’argent sans se faire prendre",
-    "Collectionner les noms et les dettes",
-    "Disparaître dès que ça chauffe"
+    "Elle veut gagner de l’argent sans se faire arrêter.",
+    "Elle aime que les gens lui doivent quelque chose, car elle se sent plus en sécurité ainsi.",
+    "Elle a préparé un sac et une sortie, au cas où il faudrait quitter la ville rapidement."
   ],
   "secrets": [
-    "Elle vend des descriptions de voyageurs quand le prix est bon.",
-    "Elle sait qui achète la ferraille dwemer en gros, et où on la livre."
+    "Elle vend la description des voyageurs quand on lui en offre un bon prix.",
+    "Elle sait qui achète la ferraille dwemer en gros, et à quelle adresse on la livre."
   ],
   "useInPlay": [
-    "De l’argent tout de suite, un témoin de plus.",
-    "À 3 d’Attention, c’est elle qui a parlé. Les PJ peuvent la confronter ou lui payer plus cher une fausse description."
+    "Grâce à elle, le groupe trouve de l’argent rapidement, mais une personne de plus se souviendra de lui.",
+    "À 3 points d’Attention, c’est elle qui a parlé. Les personnages peuvent aller lui demander des comptes, ou la payer plus cher pour qu’elle donne une fausse description."
   ],
   "hooks": [
-    "Elle propose un meilleur prix contre un paquet à récupérer dans une réserve fermée.",
-    "Son second passage, derrière le rideau, tire les PJ d’une poursuite. Elle le facture."
+    "Elle offre un meilleur prix à ceux qui iraient chercher pour elle un paquet dans une réserve fermée.",
+    "Le passage derrière son rideau permet d’échapper à une poursuite, et elle le fait payer après coup."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "lui vend des descriptions",
-      "note": "Elle préférerait qu’il ne revienne pas."
+      "note": "Elle lui vend des descriptions, et elle aimerait bien qu’il cesse de venir."
     },
     {
       "slug": "bandit-captain-ronvek",
       "relation": "lui achète son butin",
-      "note": "Un bon fournisseur, trop sérieux à son goût."
+      "note": "Elle lui achète son butin et ne lui demande jamais d’où il vient."
     }
   ],
   "scenarios": [

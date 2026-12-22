@@ -11,46 +11,46 @@
     "act": "I",
     "location": "Fort Brisegrès, les casiers"
   },
-  "summary": "Pendant que les autres se battent, il ouvre les serrures. Un mois avant le raid, déguisé en marchand, il a acheté au geôlier Brolin le plan des gaines du fort. Il préfère un bon marché à un cadavre, tant que personne ne l’a vu.",
-  "appearance": "Armure légère sous une cape sombre, gants sans une tache, lampe voilée. On remarque sa présence quand la lumière baisse.",
-  "voix": "Voix basse, légèrement moqueuse. Il remercie toujours.",
+  "summary": "Elyndor est l’homme que le Thalmor envoie quand il faut entrer quelque part sans se battre. Il a fait un peu de théâtre dans sa jeunesse, à Alinor, et il en a gardé le goût des costumes. Un mois avant l’attaque, déguisé en marchand, il a acheté au geôlier Brolin le plan des gaines du fort. Il n’est pas cruel et préfère toujours un arrangement à un meurtre. Il a surtout très peur de mourir bêtement pour des papiers qu’on lui interdit de lire.",
+  "appearance": "Un Haut-Elfe encore jeune, plus petit que la moyenne de son peuple, ce qui l’aide à passer inaperçu. Il porte une armure légère sous une cape de marchand un peu usée. Son visage est aimable et assez banal, avec un sourire facile, et on a du mal à le décrire une fois qu’il est parti.",
+  "voix": "Il parle bas, avec bonne humeur, et devient plus bavard quand il a peur. « Attendez, attendez. On peut sûrement s’entendre. » « Merci, c’est très gentil à vous. »",
   "personality": [
     "Méthodique",
     "Ironique",
     "Patient"
   ],
   "goals": [
-    "Rapporter le dossier, cachet intact",
-    "Faire taire ceux qui ont vu son visage",
-    "Rester dans l’ombre, même pour les siens"
+    "Il doit rapporter le dossier avec son cachet intact.",
+    "Il voudrait que personne ne puisse le décrire, car un infiltré connu ne sert plus à rien.",
+    "Il préfère que ses propres collègues en sachent peu sur lui, au cas où l’un d’eux serait pris."
   ],
   "secrets": [
-    "Il a remarqué qu’on lui demande de ne jamais ouvrir l’étui. Cela l’intrigue.",
-    "Il garde sur lui une liste de vendeurs de pièces dwemers, à Haltevoie et à Sentinelle."
+    "On lui a répété plusieurs fois de ne jamais ouvrir l’étui. Depuis, il a très envie de savoir pourquoi.",
+    "Il garde sur lui une liste de vendeurs de pièces dwemers établis à Haltevoie et à Sentinelle."
   ],
   "useInPlay": [
-    "Au scénario 1, il offre une vraie sortie contre le dossier. S’il l’obtient, il traverse la cour pour le remettre à Larethil.",
-    "Au scénario 3, s’il a survécu, il arrive déguisé en marchand et paie sa tournée."
+    "Au scénario 1, il propose une vraie sortie en échange du dossier. S’il l’obtient, il traverse la cour pour le remettre à Larethil.",
+    "Au scénario 3, s’il a survécu, il arrive au village déguisé en marchand de tissu et offre à boire à tout le monde."
   ],
   "hooks": [
-    "Sa liste donne un premier nom à surveiller en ville.",
-    "S’il s’échappe de Puits-Maigre, l’acte II commence avec un point d’Attention."
+    "Si les personnages lui prennent sa liste, ils ont un premier nom à surveiller en ville.",
+    "S’il s’échappe de Puits-Maigre, il transmet leur signalement et l’acte II commence avec un point d’Attention."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
       "relation": "aux ordres de",
-      "note": "Elle lui laisse la bride longue tant qu’il réussit."
+      "note": "Elle le laisse travailler à sa façon tant qu’il réussit."
     },
     {
       "slug": "ammar-al-rihad",
       "relation": "témoin à faire taire",
-      "note": "Il préférerait ne pas l’avoir croisé."
+      "note": "Ammar a entendu sa voix et pourrait un jour le reconnaître."
     },
     {
       "slug": "warden-brolin",
       "relation": "acheteur",
-      "note": "Il lui a payé le plan des gaines."
+      "note": "Il lui a acheté le plan des gaines du fort."
     }
   ],
   "tags": [

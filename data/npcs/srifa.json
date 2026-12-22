@@ -12,52 +12,52 @@
     "act": "I",
     "location": "Fort Brisegrès, la cellule d’en face"
   },
-  "summary": "Elle passait de la contrebande par les gaines du fort avant d’y être enfermée. Elle aide ceux qui la traitent d’égale à égal, et prend toujours une petite chose au passage. Cette nuit, ce peut être un feuillet du dossier.",
-  "appearance": "Fourrure couverte de poussière, mains vives, un demi-sourire qui s’arrête avant les yeux. Elle joue avec une épingle en os.",
-  "voix": "Elle dit « celle-ci » pour parler d’elle. Ses conseils sont courts et souvent justes.",
+  "summary": "S’rifa a grandi dans une caravane et gagne sa vie en passant de la contrebande. Pendant des années, elle a caché ses marchandises dans les gaines de Fort Brisegrès, avec la complicité du geôlier, jusqu’au jour où un nouveau garde l’a surprise. On l’a souvent vendue ou échangée contre la tranquillité de quelqu’un d’autre, si bien qu’elle se méfie de tout le monde. Elle s’attache pourtant vite à ceux qui la traitent correctement. Elle leur vole quand même de petites choses.",
+  "appearance": "Une Khajiite maigre d’une trentaine d’années, au pelage gris qui serait plus clair si elle pouvait se laver. Elle flotte dans une veste d’homme dont elle a recousu la doublure elle-même. Elle a une oreille un peu déchirée, de grands yeux jaunes, et des mains qui ne restent jamais tranquilles.",
+  "voix": "Elle parle d’elle en disant « celle-ci », se plaint beaucoup et change de sujet quand on l’embarrasse. « Celle-ci a froid. Vous n’avez pas une couverture ? Rien ? » « Non mais vous avez vu l’heure ? On y va ? »",
   "personality": [
     "Maligne",
     "Opportuniste",
     "Courageuse quand elle est acculée"
   ],
   "goals": [
-    "Sortir vivante",
-    "Repartir avec quelque chose qui vaut cher",
-    "Ne plus servir de monnaie d’échange"
+    "Elle veut sortir du fort vivante et ne plus jamais y remettre les pieds.",
+    "Elle aimerait repartir avec quelque chose qui se vend cher, puisqu’elle a tout perdu à son arrestation.",
+    "Elle ne supporte plus qu’on se serve d’elle comme monnaie d’échange et partira si elle sent que cela recommence."
   ],
   "secrets": [
-    "Si les PJ perdent le dossier, elle a tiré le feuillet de l’Airain creux par le bas de l’étui.",
+    "Si les personnages perdent le dossier, elle a réussi à tirer le feuillet de l’Airain creux par le bas de l’étui. Elle n’ose pas l’avouer tout de suite.",
     "Elle a déjà transporté des caisses au cachet à trois plumes et sait à qui montrer ce signe.",
-    "Elle sait quel garde se laisse acheter et lequel casse des doigts."
+    "Elle sait lesquels des gardes du fort se laissent acheter, et lesquels frappent."
   ],
   "useInPlay": [
-    "Au fort, elle offre une épingle de crochetage et la route des gaines. Au scénario 2, elle donne +2 à un test.",
-    "Au scénario 3, si Ammar manque, elle vend les deux contacts de l’acte II contre une faveur."
+    "Au fort, elle prête son épingle pour crocheter les serrures et connaît le chemin des gaines. Au scénario 2, si on l’a bien traitée, elle donne +2 à un test.",
+    "Au scénario 3, si Ammar n’est pas là, elle vend les deux contacts de l’acte II contre une faveur."
   ],
   "hooks": [
-    "Bien traitée, elle devient un contact régulier sur les routes de caravanes.",
-    "Trahie, elle vend la description des PJ et rend l’argent à moitié, par principe."
+    "Si on la traite bien, on la recroisera souvent sur les routes de caravanes, toujours avec quelque chose à vendre ou à raconter.",
+    "Si on la trahit, elle vend la description des personnages. Elle en aura honte et leur rendra la moitié de l’argent."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "connaissance",
-      "note": "Elle sait quelle marche grince au Seau percé."
+      "note": "Elle passe souvent au Seau percé et en connaît toutes les cachettes."
     },
     {
       "slug": "warden-brolin",
       "relation": "ancien complice",
-      "note": "Il fermait les yeux sur ses passages. Elle connaît son prix."
+      "note": "Il fermait les yeux sur ses passages contre une part des bénéfices."
     },
     {
       "slug": "riven-sloane",
       "relation": "concurrent",
-      "note": "Ils se volent des clients et se rendent service."
+      "note": "Ils se volent des clients, puis se dépannent quand l’un des deux a des ennuis."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "le connaît de réputation",
-      "note": "Un compatriote qui fait payer jusqu’au silence."
+      "note": "Elle sait que ce marchand fait payer cher sa discrétion."
     }
   ],
   "tags": [

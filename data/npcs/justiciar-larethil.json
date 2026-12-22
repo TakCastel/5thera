@@ -11,69 +11,70 @@
     "act": "I",
     "location": "Fort Brisegrès, la cour"
   },
-  "summary": "Elle dirige l’attaque du fort. Elle veut d’abord le dossier, ensuite Ammar al-Rihad vivant, et aucun témoin en état de parler. Elle ne hausse pas la voix et ne se bat que si cela lui fait gagner du temps.",
-  "appearance": "Armure légère dorée sous une robe impeccable, cheveux tirés, gants qu’elle ajuste avant de donner un ordre.",
-  "voix": "Calme et polie. Elle vouvoie ceux qu’elle condamne et ne répète pas.",
+  "summary": "Larethil dirige l’attaque de Fort Brisegrès. Elle vient d’une famille modeste d’Alinor et doit toute sa carrière à l’archimage Vaelion Sul, qui l’a remarquée quand personne ne la remarquait. Elle est venue chercher le dossier d’abord, Ammar al-Rihad ensuite, et ne doit laisser aucun témoin. Elle n’y prend aucun plaisir. Elle croit sincèrement que le Domaine a raison, et elle évite de penser aux gens qu’elle fait tuer.",
+  "appearance": "Une Haut-Elfe très grande et mince, qui paraît quarante ans et en a sans doute le triple. Elle porte une robe claire, toujours impeccable, par-dessus une armure légère dorée. Ses cheveux blonds sont tirés en arrière, son visage est régulier, un peu creusé par la fatigue. Elle a des gants fins qu’elle ajuste quand elle réfléchit.",
+  "voix": "Elle est calme, polie, et vouvoie tout le monde. Elle a l’habitude qu’on l’écoute et n’élève donc jamais la voix. « Reculez, s’il vous plaît. » « Je vous ai posé une question. Prenez votre temps, mais répondez. »",
   "personality": [
     "Froide",
     "Efficace",
     "Fidèle à la parole donnée, à la lettre"
   ],
   "goals": [
-    "Reprendre le dossier scellé",
-    "Capturer Ammar al-Rihad pour l’interroger",
-    "Que personne ne puisse accuser le Domaine"
+    "Elle doit reprendre le dossier scellé avant que quelqu’un en comprenne le contenu.",
+    "Elle veut capturer Ammar al-Rihad vivant pour savoir à qui il a parlé.",
+    "Personne ne doit pouvoir accuser le Domaine d’avoir attaqué un fort impérial."
   ],
   "secrets": [
-    "Le raid viole le Traité de l’Or Blanc. Si cela se sait, ses supérieurs la renieront.",
-    "Elle sert l’archimage Vaelion Sul, qui compte lui-même les feuillets du dossier.",
-    "Un échec à Brisegrès lui coûterait son rang."
+    "Cette attaque viole le Traité de l’Or Blanc. Si elle est découverte, ses supérieurs diront qu’elle a agi seule, et elle le sait.",
+    "Elle sert l’archimage Vaelion Sul, qui comptera lui-même les feuillets du dossier à son retour.",
+    "Un échec à Brisegrès lui ferait perdre son rang, et elle n’a pas de famille influente pour la protéger.",
+    "Elle a deux sœurs à Alinor, qui vivent de sa solde. Elle évite d’en parler, parce que c’est la première chose dont on se servirait contre elle."
   ],
   "useInPlay": [
-    "À l’acte I, on lui échappe. Elle accepte d’échanger Ammar contre le dossier et tient parole jusqu’à la porte du fort.",
-    "Au scénario 2, on entend sa voix à dix pas. Elle doit rappeler ses soldats avant le jour.",
+    "À l’acte I, on lui échappe, on ne la bat pas. Elle accepte d’échanger Ammar contre le dossier et tient parole jusqu’à la porte du fort.",
+    "Au scénario 2, les personnages l’entendent parler à dix pas de leur cachette. Elle doit rappeler ses soldats avant le jour.",
     "Au scénario 11, elle revient masquée. Laissez les joueurs la reconnaître à sa voix et à ses gants.",
-    "Si elle survit au scénario 11, elle escorte Vaelion au 14, à visage découvert. Demandez-lui quelle place il lui réserve (Discours DD 15) : elle peut quitter la salle."
+    "Si elle survit au scénario 11, elle escorte Vaelion au 14, à visage découvert. Les personnages peuvent lui demander quelle place il lui réserve (Discours DD 15), et elle peut alors quitter la salle."
   ],
   "hooks": [
-    "Le cachet aux trois plumes, sur l’avis de recherche, relie sa traque à Vaelion Sul.",
-    "Si les PJ lui ont pris Ammar ou le dossier, elle en fait une affaire personnelle."
+    "Le cachet aux trois plumes de l’avis de recherche permet de relier sa traque à Vaelion Sul.",
+    "Si les personnages lui ont pris Ammar ou le dossier, elle a dû s’en expliquer à Alinor. Elle ne les a pas oubliés."
   ],
   "connections": [
     {
       "slug": "ammar-al-rihad",
       "relation": "cible",
-      "note": "Son deuxième objectif, après le dossier."
+      "note": "Elle doit le ramener vivant, une fois le dossier retrouvé."
     },
     {
       "slug": "operative-elyndor",
       "relation": "supérieure de",
-      "note": "Elle lui laisse la bride longue tant qu’il réussit."
+      "note": "Elle le laisse travailler à sa façon tant qu’il réussit."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "au service de",
-      "note": "Ses ordres viennent de lui."
+      "note": "Il lui donne ses ordres et elle lui doit sa carrière."
     },
     {
       "slug": "captain-rorik-varo",
       "relation": "obstacle",
-      "note": "Elle n’a pas retenu son nom."
+      "note": "Il commandait le fort qu’elle a attaqué. Elle n’a pas retenu son nom."
     },
     {
       "slug": "agent-vaelor",
       "relation": "même réseau",
-      "note": "Il attend qu’elle commette une deuxième erreur."
+      "note": "Il travaille pour le même réseau et espère prendre sa place à la prochaine erreur."
     },
     {
       "slug": "inquisitor-syllandil",
       "relation": "même hiérarchie",
-      "note": "Il annote ses rapports. Elle garde ceux qu’il a annotés."
+      "note": "Il relit ses rapports et les annote. Elle garde toutes ces copies."
     },
     {
       "slug": "sergeant-dalia-cassia",
       "relation": "témoin gênant",
-      "note": "Une survivante de Brisegrès qui sait reconnaître une opération préparée."
+      "note": "Cette sergente a survécu à Brisegrès et pourrait raconter l’attaque."
     }
   ],
   "tags": [

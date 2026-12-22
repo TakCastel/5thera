@@ -11,52 +11,52 @@
     "act": "II",
     "location": "Haltevoie (archives)"
   },
-  "summary": "Elle sait quels registres protègent leur propriétaire et lesquels le font tuer. Celinne donne accès à des rayons fermés, à des noms, à des portes. En échange, elle veut des gens qui ne laissent pas de traces dans ses papiers.",
-  "appearance": "Manteau de voyage sobre, sacoche cirée contre la pluie. Son regard ne s’attarde jamais, ce qui est une politesse ou une habitude.",
-  "voix": "Précise et lente. Elle corrige les mots inexacts, même sous la menace.",
+  "summary": "Celinne travaille aux archives de Haltevoie depuis trente ans et elle en dirige la partie la moins visitée. Elle y a vu disparaître des procès et des héritages entiers, simplement parce qu’une page manquait. Quand le Thalmor s’est présenté avec un mandat, elle a obéi, comme la loi l’y obligeait, et elle s’en veut. Depuis, elle recopie la nuit tout ce qu’on lui prend le jour. Elle cherche maintenant des gens capables d’utiliser ces copies, et elle ne sait pas à qui faire confiance.",
+  "appearance": "C’est une Bretonne d’une cinquantaine d’années, droite et un peu maigre, qui s’habille de gris et de brun. Elle a les cheveux blancs relevés en chignon, des lunettes pendues à un cordon, et un manteau de voyage qu’elle garde même à l’intérieur, parce qu’on chauffe mal les archives. Elle a l’air sévère jusqu’à ce qu’elle sourie.",
+  "voix": "Elle parle lentement, comme à des élèves, et elle ne peut pas s’empêcher de corriger un mot mal employé. « Un registre, pas un cahier. Pardonnez-moi, je sais que ce n’est pas le moment. » Elle dit volontiers qu’elle a peur, sur le même ton que le reste.",
   "personality": [
     "Mesurée",
     "Polie",
     "Difficile à impressionner"
   ],
   "goals": [
-    "Garder son accès aux archives",
-    "Survivre dans une ville de courtisans",
-    "Faire arriver les informations dangereuses à ceux qui sauront s’en servir"
+    "Elle veut conserver sa place, car sans elle plus personne ne surveillera ce que l’on retire des rayons.",
+    "Elle essaie de ne se fâcher avec aucun des courtisans dont dépendent les archives.",
+    "Elle cherche à transmettre ce qu’elle a découvert à des gens qui sauront s’en servir."
   ],
   "secrets": [
-    "Elle garde des copies de pages qui n’existent plus officiellement.",
-    "Les agents du Thalmor lui ont montré un mandat valable. Elle a obéi, et recopié tout ce qu’elle leur a remis."
+    "Elle conserve chez elle des copies de pages qui, officiellement, n’ont jamais existé.",
+    "Elle a remis au Thalmor tout ce que réclamait son mandat, mais elle avait tout recopié avant."
   ],
   "useInPlay": [
-    "Le contact des PJ si la campagne passe par Haltevoie.",
-    "Elle demande à recopier le dossier : une sécurité contre le vol, un risque si on fouille chez elle.",
-    "Elle ne se bat pas. Contre elle, Discours DD 13."
+    "Elle est le contact des personnages si la campagne passe par Haltevoie.",
+    "Elle demandera à recopier le dossier. C’est une sécurité en cas de vol et un danger si l’on fouille chez elle.",
+    "Elle ne se bat pas. Pour la convaincre ou lui mentir, le test de Discours est à DD 13."
   ],
   "hooks": [
-    "Elle peut faire rechercher un ouvrage qui n’aurait jamais dû quitter les archives.",
-    "À la fin du scénario 5, elle remet une notice traduite : +2 à un seul test de Savoir dans la ruine."
+    "Elle peut demander au groupe de retrouver un ouvrage qui n’aurait jamais dû quitter les archives.",
+    "À la fin du scénario 5, elle leur remet la traduction d’une notice, qui donne +2 à un seul test de Savoir dans la ruine."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "subit ses visites",
-      "note": "Il prend toujours le même fauteuil."
+      "note": "Il vient lui poser des questions et s’assoit toujours dans le même fauteuil."
     },
     {
       "slug": "scribe-pellan-wyr",
       "relation": "sa supérieure",
-      "note": "Elle le trouve bavard et le protège quand même."
+      "note": "Elle le trouve bavard, mais elle le défend dès qu’on veut le renvoyer."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
       "relation": "discrète alliée",
-      "note": "Lui achète parfois des feuillets « perdus »."
+      "note": "Elles se rendent service depuis des années. Nahla lui rachète parfois des feuillets « perdus »."
     },
     {
       "slug": "guide-yara-stonepath",
       "relation": "lui vend des relevés",
-      "note": "De vieux sentiers de mine, payés d’avance."
+      "note": "Elle lui achète de vieux relevés de sentiers de mine, et elle paie d’avance."
     }
   ],
   "scenarios": [

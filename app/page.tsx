@@ -10,9 +10,9 @@ export default function Page() {
       <Hero
         tall
         art="home"
-        eyebrow="Une campagne de jeu de rôle Elder Scrolls"
+        eyebrow="Jeu de rôle dans l’univers des Elder Scrolls"
         title="Au-delà de Nirn"
-        subtitle="Vous commencez en prison, comme toujours. Personne n’avait prévu jusqu’où vous iriez."
+        subtitle="Une campagne qui commence au fond d’une prison et qui vous emmènera très loin de chez vous."
       />
 
       <div className="mb-10 flex flex-wrap gap-3">
@@ -29,43 +29,35 @@ export default function Page() {
 
       <ALire>
         <p>
-          Vous ne savez plus depuis combien de jours vous êtes là. La paille est humide, les chaînes sont vieilles, et le
-          garde ne répond plus quand on l’appelle. Cette nuit, pour la première fois, vous entendez des pas au-dessus de vos
-          têtes. Beaucoup de pas.
+          Au début, vous comptiez les jours en faisant des marques sur le mur. Puis vous avez été malade, vous en avez manqué quelques-uns, et vous avez laissé tomber. La paille est humide. On vous apporte une soupe le matin et du pain le soir, quand le gardien y pense. Vous connaissez la toux de votre voisin de cellule, mais vous ne lui avez jamais demandé son nom.
+        </p>
+        <p>
+          Cette nuit, un orage est tombé sur les montagnes et vous n’arrivez pas à dormir. C’est pour cela que vous les entendez. Il y a des pas au-dessus de votre tête, beaucoup de pas, et ils ne ressemblent pas à ceux de la relève. Vous vous redressez dans le noir. De l’autre côté du mur, votre voisin ne tousse plus. Il écoute, lui aussi.
         </p>
       </ALire>
 
       <BookSection title="Où en est Tamriel">
         <p>
-          La campagne se déroule quelques décennies après les événements de Skyrim, à la fin de la Quatrième Ère. L’Empire
-          de Cyrodiil a survécu à la Grande Guerre, mais il a cédé des provinces, de l’argent et une bonne part de sa
-          fierté. En face, le Domaine aldmeri tient l’Archipel de l’Automne, et le Thalmor, le parti qui le gouverne,
-          a tout son temps.
+          L’histoire commence à la fin de la Quatrième Ère, quelques décennies après les événements de Skyrim. L’Empire de Cyrodiil a survécu à la Grande Guerre, mais pour obtenir la paix, il a dû céder des provinces et beaucoup d’argent, et ses propres sujets ne le lui ont jamais vraiment pardonné. En face, le Domaine aldmeri tient l’Archipel de l’Automne. Il est gouverné par le Thalmor, un parti de Hauts-Elfes persuadés que les autres peuples leur doivent obéissance.
         </p>
         <p>
-          La paix tient encore. Sur les routes, on parle pourtant de convois sans pavillon, d’érudits qui disparaissent et
-          de chantiers dont personne ne revient.
+          La paix tient encore, et la plupart des gens essaient de ne pas trop y penser. Les voyageurs racontent pourtant de drôles de choses. Des convois sans pavillon passent la nuit près des côtes, des érudits partent en voyage et n’écrivent plus à leur famille. Vos personnages en ont peut-être entendu parler, eux aussi, avant d’être arrêtés.
         </p>
       </BookSection>
 
       <BookSection title="Ceux qui sont déjà partis">
         <p>
-          Nirn n’a jamais suffi à tout le monde. À l’Ère mérethique, les Oiseaux du soleil d’Alinor ont cherché la route
-          d’Aetherius. Plus tard, sous la dynastie Reman, l’Empire a envoyé ses propres explorateurs dans le Vide : les
-          Mananautes. Le voyage coûtait trop de magie, et les expéditions se sont arrêtées. Il en reste des carnets, des
-          ruines, et quelques machines que personne ne sait plus lire.
+          On l’oublie souvent, mais des gens de Tamriel ont déjà quitté le monde. Dans les temps les plus anciens, les Hauts-Elfes d’Alinor ont construit les Oiseaux du soleil pour chercher la route d’Aetherius, d’où vient la magie. Bien plus tard, sous la dynastie Reman, l’Empire a envoyé à son tour des explorateurs dans le Vide, et on les a appelés les Mananautes. Chaque voyage dévorait une quantité énorme de magie et l’on a fini par y renoncer. Il en reste des carnets que presque plus personne ne sait lire, et des machines dont on a oublié l’usage.
         </p>
       </BookSection>
 
-      <BookSection title="Ce qu’il vous faut">
+      <BookSection title="Pour jouer">
         <p>
-          Un maître du jeu, de deux à cinq joueurs, un jeu de dés (d4, d6, d8, d10 et d20). L’essentiel des règles tient en une page et un personnage se crée en un quart d’heure. La campagne compte quinze scénarios, soit une
-          quinzaine de soirées.
+          Il vous faut un maître du jeu, de deux à cinq joueurs et des dés (d4, d6, d8, d10 et d20). L’essentiel des règles tient en une page, et l’on crée un personnage en un quart d’heure, même si l’on n’a jamais joué. La campagne compte quinze scénarios, ce qui représente une quinzaine de soirées.
         </p>
         <p>
-          <strong>Si vous êtes joueur</strong>, arrêtez-vous aux <Link href="/regles">règles</Link>, à{' '}
-          <Link href="/univers">l’univers</Link> et à la <Link href="/creation-kit">création de personnage</Link>. La partie{' '}
-          « Maître du jeu » du menu dévoile toute l’intrigue.
+          Si vous êtes joueur, vous pouvez lire les <Link href="/regles">règles</Link> et la page sur{' '}
+          <Link href="/univers">l’univers</Link>, puis passer à la <Link href="/creation-kit">création de personnage</Link>. Arrêtez-vous là, s’il vous plaît : la partie « Maître du jeu » du menu raconte toute l’intrigue, et ce serait dommage de la connaître avant l’heure.
         </p>
       </BookSection>
     </BookPage>

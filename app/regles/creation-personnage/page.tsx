@@ -14,20 +14,24 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Comptez un quart d’heure. L’<Link href="/creation-kit">assistant de création</Link> suit les mêmes étapes et remplit la
-          fiche ; cette page sert à le faire sur papier, ou à comprendre ce que vous cochez.
+          Comptez un quart d’heure par personnage, et faites-le ensemble si vous le pouvez, parce que les bonnes idées viennent
+          souvent des autres. L’<Link href="/creation-kit">assistant de création</Link> suit les mêmes étapes et remplit la
+          fiche pour vous. Cette page s’adresse à ceux qui préfèrent le papier et à ceux qui veulent comprendre ce qu’ils
+          cochent.
         </p>
       </BookSection>
 
       <BookSection title="1. Un peuple">
         <p>
-          Choisissez d’où vient votre personnage. Les dix peuples de Tamriel sont présentés dans{' '}
-          <Link href="/univers/cultures">Peuples et cultures</Link>. L’assistant propose aussi des origines beaucoup plus
-          rares ; parlez-en au MJ avant de les prendre, car un Dreugh ne passe pas inaperçu dans une auberge.
+          Commencez par décider d’où vient votre personnage. Les dix peuples de Tamriel sont présentés dans{' '}
+          <Link href="/univers/cultures">Peuples et cultures</Link>, et il suffit de lire le passage de celui qui vous attire.
+          L’assistant propose aussi des origines beaucoup plus rares. Parlez-en au MJ avant d’en choisir une, car un Dreugh à
+          carapace qui entre dans une auberge change le déroulement de la soirée pour tout le monde.
         </p>
         <p>
-          Chaque peuple donne un trait. Selon le cas, il permet de relancer un test raté une fois par séance, ou d’ajouter +4 à
-          un jet dans une situation précise.
+          Chaque peuple apporte un trait. Selon le cas, il vous permet de relancer un test raté une fois par séance, ou il
+          ajoute +4 à un jet dans une situation précise. Recopiez-le bien en vue sur votre fiche, c’est la chose que l’on
+          oublie le plus en cours de partie.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -54,55 +58,59 @@ export default function Page() {
       </BookSection>
 
       <BookSection title="2. Six compétences et un Savoir">
-        <ul>
-          <li>
-            <strong>Trois majeures à +4 :</strong> ce que votre personnage fait bien, et que les autres lui demanderont.
-          </li>
-          <li>
-            <strong>Trois mineures à +2 :</strong> ce qu’il a appris en route.
-          </li>
-          <li>
-            <strong>Les neuf autres à 0 :</strong> il peut toujours essayer, sans bonus. Seule exception : à 0 dans une école, on ne lance pas ses sorts.
-          </li>
-          <li>
-            <strong>Un domaine de Savoir à +4, gratuit :</strong> les Dwemers, la politique, les Daedra, le ciel et les
-            étoiles, le commerce, la guerre, ou un autre domaine accepté par le MJ. Il découle de son passé.
-          </li>
-        </ul>
         <p>
-          On mélange les catégories comme on veut. Un érudit peut manier l’épée et un soldat connaître un sort de soin. La
-          liste complète est dans la page <Link href="/regles/mecaniques">Compétences</Link>.
+          Il y a quinze compétences dans le jeu. Vous en choisissez d’abord trois dites majeures, à +4. C’est ce que votre
+          personnage fait bien, et ce que les autres lui demanderont de faire. Vous en prenez ensuite trois mineures, à +2,
+          qu’il a apprises en cours de route. Les neuf dernières restent à 0. Il peut toujours les tenter, sans bonus, à une
+          exception près : on ne lance pas les sorts d’une école de magie que l’on a à 0.
+        </p>
+        <p>
+          Vous pouvez piocher où vous voulez, sans vous soucier des catégories. Un érudit a le droit de savoir manier l’épée et
+          un soldat de connaître un sort de soin. La liste complète, avec des exemples, est dans la page{' '}
+          <Link href="/regles/mecaniques">Compétences</Link>.
+        </p>
+        <p>
+          Votre personnage reçoit en plus, gratuitement, un domaine de Savoir à +4. C’est le sujet qu’il connaît vraiment à
+          cause de son passé. Il peut s’agir des Dwemers, de la politique, des Daedra, du ciel et des étoiles, du commerce, de
+          la guerre, ou d’un autre domaine que le MJ accepte.
         </p>
         <RuleBox label="Conseil" title="Deux précautions">
           <p>
             Prenez au moins une compétence pour attaquer (Combat au contact, Archerie ou Destruction) et une pour vous
-            défendre (Défense ou Athlétisme). On peut s’en passer si le groupe vous protège, à condition de le savoir.
+            défendre (Défense ou Athlétisme). Rien ne vous y oblige, mais si vous vous en passez, prévenez les autres joueurs
+            qu’ils devront vous protéger.
           </p>
           <p>
-            Avant de finir, comparez vos fiches. Un groupe où personne n’a Perception, Discours ou Guérison le regrettera
-            assez vite.
+            Avant de finir, posez vos fiches les unes à côté des autres. Il faut que quelqu’un dans le groupe ait Perception,
+            que quelqu’un sache parler aux gens avec Discours, et que quelqu’un puisse soigner avec Guérison. Sans cela, les
+            premiers scénarios seront pénibles.
           </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="3. Santé et Magie">
+        <p>Il reste deux petits calculs à faire, et ce sont les seuls.</p>
         <ul>
           <li>
-            <strong>Santé :</strong> 10 + le meilleur de Défense ou d’Athlétisme. Un personnage débute donc entre 10 et 14.
+            La Santé vaut 10 + le meilleur de Défense ou d’Athlétisme. Un personnage débute donc entre 10 et 14.
           </li>
           <li>
-            <strong>Magie :</strong> 4 + la somme de vos écoles de magie (Destruction, Guérison, Illusion, Conjuration,
-            Altération). Si vous n’en avez aucune, votre Magie est à 0.
+            La Magie vaut 4 + la somme de vos écoles de magie (Destruction, Guérison, Illusion, Conjuration, Altération). Si
+            vous n’en avez aucune, elle est à 0.
           </li>
         </ul>
-        <p>Trois écoles en majeures donnent par exemple 4 + 4 + 4 + 4, soit 16 points de Magie.</p>
+        <p>
+          Prenons un mage qui a mis ses trois majeures dans des écoles. Il compte 4, puis trois fois 4, et il commence avec 16
+          points de Magie.
+        </p>
       </BookSection>
 
       <BookSection title="4. L’équipement">
         <p>
-          Choisissez une arme, une protection, la tenue ou les outils de votre métier, et un objet sans valeur auquel vous
-          tenez. La campagne commence en prison : tout cela vous a été confisqué. Notez-le quand même, vos affaires ne sont
-          pas loin.
+          Choisissez une arme, une protection, puis la tenue ou les outils de votre métier. Ajoutez un objet qui ne vaut rien
+          et auquel votre personnage tient beaucoup, une lettre ou un jouet par exemple. La campagne commence en prison et tout
+          cela vous aura été confisqué. Notez-le soigneusement quand même, car vos affaires sont rangées quelque part dans le
+          bâtiment et vous aurez l’occasion d’aller les reprendre.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -146,19 +154,27 @@ export default function Page() {
 
       <BookSection title="5. Pourquoi êtes-vous en prison ?">
         <p>
-          Répondez en deux ou trois phrases. Vous pouvez être coupable, innocent, ou coupable d’autre chose. Le MJ a surtout
-          besoin d’un nom : celui de la personne qui vous a fait arrêter, ou de celle qui vous attend dehors.
+          Répondez en deux ou trois phrases. Votre personnage peut être coupable, innocent, ou coupable d’autre chose que ce
+          qu’on lui reproche. Essayez de donner un nom au MJ, celui de la personne qui l’a fait arrêter ou celui de quelqu’un
+          qui l’attend dehors. C’est avec ce genre de détail qu’il pourra vous concocter des surprises.
         </p>
-        <p>Puis répondez à trois questions à voix haute, devant les autres joueurs :</p>
+        <p>
+          Quand tout le monde a fini, faites un tour de table et répondez à voix haute à ces trois questions. Cela prend cinq
+          minutes et le groupe commencera la partie en se connaissant déjà un peu.
+        </p>
         <ul>
-          <li>Qui, dans le groupe, connaissiez-vous déjà, ne serait-ce que par le mur de la cellule ?</li>
-          <li>Que ferez-vous en premier si vous sortez ?</li>
+          <li>Qui, dans le groupe, connaissiez-vous déjà, même si vous ne vous êtes parlé qu’à travers le mur de la cellule ?</li>
+          <li>Que ferez-vous en premier si vous sortez d’ici ?</li>
           <li>Qu’est-ce que vous refuserez toujours de faire, même pour sauver votre peau ?</li>
         </ul>
       </BookSection>
 
       <BookSection title="Quatre personnages prêts à jouer">
-        <p>Reprenez-les tels quels ou changez une ligne.</p>
+        <p>
+          Si un joueur arrive en retard ou n’a pas envie de choisir, donnez-lui l’un de ces quatre profils. Il peut le jouer tel
+          quel ou changer ce qui ne lui plaît pas. Il ne lui restera qu’à trouver un peuple, un nom et une raison d’être en
+          prison.
+        </p>
         <div className="table-wrap">
           <table className="stat-table">
             <thead>
@@ -219,8 +235,9 @@ export default function Page() {
       <BookSection title="Pour le MJ">
         <BookHeading>Régler la puissance de départ</BookHeading>
         <p>
-          Les adversaires de la campagne sont calibrés pour quatre personnages créés ainsi. Avec deux ou trois joueurs,
-          donnez à chacun une mineure de plus et confiez-leur un allié. À cinq, gardez la création telle quelle et ajoutez un garde ou un vétéran par combat.
+          Les adversaires de la campagne ont été réglés pour quatre personnages créés de cette façon. Si vous n’avez que deux ou
+          trois joueurs, donnez à chacun une mineure de plus et confiez-leur un allié, qu’ils joueront à tour de rôle. À cinq,
+          gardez la création telle quelle et ajoutez un garde ou un vétéran dans chaque combat.
         </p>
       </BookSection>
     </BookPage>

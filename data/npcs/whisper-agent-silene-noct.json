@@ -12,56 +12,56 @@
     "act": "III",
     "location": "Cité impériale, Front de mer"
   },
-  "summary": "Le Collège des Murmures est une assemblée de mages rivale du Synode. Silene appartient à une branche dont il nie l’existence, chargée du renseignement. Elle vous aidera sans jamais le reconnaître et demandera la même discrétion.",
-  "appearance": "Vêtements qu’on oublie aussitôt, petit carnet en écriture codée. Elle s’assied toujours face à la porte.",
-  "voix": "Ironique, à mi-voix. Elle répond à une question par le prix de la réponse.",
+  "summary": "Le Collège des Murmures est une assemblée de mages, rivale du Synode. Silene y fait du renseignement, dans une branche dont ses supérieurs nient l’existence, ce qui veut dire que personne ne viendra la chercher si elle se fait prendre. Elle a grandi sur les quais de la Cité impériale et elle y connaît tout le monde. Elle aide volontiers les personnages, à condition qu’on ne parle jamais d’elle. Elle a déjà dû changer de nom et de logement à cause d’une lettre, et un ami y a laissé la vie.",
+  "appearance": "C’est une petite femme brune d’environ trente-cinq ans, plutôt ronde, que l’on prend facilement pour une commerçante du quartier. Elle s’habille selon l’endroit où elle va, en marchande de poisson ou en lingère. Elle a un visage large et agréable, avec des yeux noirs très attentifs. Elle a gardé les mains gercées des gens du port, et cela, elle ne le simule pas.",
+  "voix": "Elle parle vite et familièrement, tutoie quand cela l’arrange et parle de nourriture dès que quelqu’un s’approche. « Non, pas ici. Tu vois le type au chapeau ? Moi non plus je ne le connais pas. On marche. »",
   "personality": [
     "Pince-sans-rire",
     "Pratique",
     "À l’aise avec le risque"
   ],
   "goals": [
-    "Garder le Domaine aldmeri dans le noir",
-    "Empêcher le Synode de tout accaparer",
-    "Ne laisser personne redescendre avec les plans du Pylône"
+    "Elle veut empêcher le Domaine aldmeri de savoir où en est le projet.",
+    "Elle cherche à éviter que le Synode ne garde tout pour lui.",
+    "Elle préférerait que personne ne redescende de Masser avec les plans du Pylône."
   ],
   "secrets": [
-    "Elle sait qu’une fuite à la cour profite à des « inspecteurs » étrangers. Au bastion, elle mène sa propre enquête sans prévenir personne.",
-    "Elle sait maquiller une disparition en erreur administrative. Elle l’a déjà fait, et elle se souvient des noms."
+    "Elle sait que la fuite à la cour profite à de faux inspecteurs venus de l’étranger. Au bastion, elle mène sa propre enquête et n’a prévenu personne.",
+    "Elle a déjà fait disparaître des gens en maquillant l’affaire en erreur administrative. Elle se souvient de tous leurs noms."
   ],
   "useInPlay": [
-    "Demande : un faux renseignement glissé chez Caeso. Offre : faux papiers, caches et une ancienne prison dans la falaise du lac. Ligne rouge : son nom sur un papier.",
-    "Ses solutions marchent, et laissent souvent quelqu’un derrière. Demandez aux PJ s’ils regardent."
+    "Elle demande que le groupe glisse une fausse note dans le bureau de Caeso. Elle offre des faux papiers, des caches et une ancienne prison dans la falaise du lac. Elle rompt l’accord si son nom apparaît sur un papier.",
+    "Ses solutions fonctionnent, mais il arrive qu’un innocent en paie le prix. Quand c’est le cas, faites venir un proche de cette personne devant le groupe."
   ],
   "hooks": [
-    "Elle peut faire disparaître une filature. Une seule fois, et elle le rappelle.",
-    "Au chantier, elle a l’air coupable : elle entre sans signer."
+    "Elle peut débarrasser le groupe d’une filature, une seule fois, et elle ne se privera pas de le rappeler.",
+    "Au chantier, elle entre dans la cale sans signer le registre, ce qui en fait une suspecte toute trouvée."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
       "relation": "rivale",
-      "note": "L’une croit aux règles, l’autre aux sorties de secours."
+      "note": "Elles se sont brouillées après une expérience ratée, et Silene la trouve plus dangereuse que bien des espions."
     },
     {
       "slug": "agent-vaelor",
       "relation": "traque",
-      "note": "Elle voit en lui le bout visible d’un réseau plus grand."
+      "note": "Elle le cherche depuis des mois et pense qu’il la conduira à ceux qui le dirigent."
     },
     {
       "slug": "mananaut-savant-irius-quill",
       "relation": "protège",
-      "note": "Elle le préfère vivant et inconnu."
+      "note": "Elle l’aime bien et s’inquiète de le voir laisser ses notes traîner partout."
     },
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "le surveille",
-      "note": "Il travaille la nuit et ment mal. Elle n’a pas encore tranché."
+      "note": "Il travaille la nuit et répond de travers quand on l’interroge, alors elle le soupçonne sans en être sûre."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "l’a suivi",
-      "note": "Trois mois sur ses traces avant qu’il ne s’en aperçoive."
+      "note": "Elle l’a suivi pendant trois mois, jusqu’au jour où il l’a saluée dans la rue."
     }
   ],
   "tags": [

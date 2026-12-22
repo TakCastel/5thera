@@ -11,41 +11,41 @@
     "act": "II",
     "location": "Une corniche au-dessus du goulet, près de l’Airain creux"
   },
-  "summary": "Tomas tire à l’arc comme d’autres rabotent des planches. Il s’installe en hauteur, attend, et vise les jambes de celui qui porte le butin. Il croit travailler pour un capitaine qui ne tue pas sans raison.",
-  "appearance": "Un arc usé à la poignée, une corde huilée, une cape couleur de pierre. Ses flèches sont empennées de deux plumes grises et d’une rousse.",
+  "summary": "Tomas chassait le cerf en Bordeciel avant de découvrir que les mercenaires gagnaient mieux leur vie. Il suit Cassian Vel depuis six ans, et il lui fait confiance parce que le capitaine n’a jamais tué sans raison ni oublié de le payer. Son travail consiste à s’installer en hauteur et à empêcher les gens de partir. Personne ne lui a dit que l’ordre, cette fois, était de ne laisser aucun témoin.",
+  "appearance": "Un grand Nordique d’une trentaine d’années, maigre et un peu voûté. Il a une barbe blonde mal taillée, le nez pelé par le soleil et des yeux clairs qu’il plisse souvent. Il porte une cape grise couleur de rocher, et ses flèches ont deux plumes grises et une rousse.",
   "personality": [
     "Patient",
-    "Froid pendant le travail",
-    "Mal à l’aise devant les discours"
+    "Calme quand il travaille",
+    "Mal à l’aise dès qu’il faut parler longtemps"
   ],
   "goals": [
-    "Tenir le passage",
-    "Empêcher le porteur de fuir",
-    "Être payé et rentrer avant la neige"
+    "Tenir le passage et empêcher le porteur de la tablette de s’enfuir, comme on le lui a demandé.",
+    "Toucher sa part et rentrer avant la neige, parce que sa mère l’attend pour réparer le toit.",
+    "Ne pas avoir à tirer pour tuer, si on lui en laisse la possibilité."
   ],
   "secrets": [
-    "Il a pour consigne de ne tuer personne, sauf si le porteur s’enfuit. Il ignore l’ordre de ne laisser aucun témoin.",
-    "Il pose un jeton de laiton sous une pierre pour régler son tir. Le déplacer lui fait rater sa première flèche."
+    "On lui a demandé de ne tuer personne, sauf si le porteur s’enfuit. Il ignore tout de l’ordre de ne laisser aucun témoin.",
+    "Il a coincé un jeton de laiton sous une pierre du sentier pour régler son tir. Si on le déplace, sa première flèche est ratée."
   ],
   "useInPlay": [
-    "Il oblige les joueurs à penser au couvert dès le premier tour.",
-    "Au contact, il jette son arc et se rend.",
-    "Si l’ordre de Cassian est lu à voix haute, il baisse son arme."
+    "Il oblige les joueurs à chercher un abri dès le premier tour, ce qui rend le terrain important.",
+    "Si quelqu’un monte jusqu’à lui, il jette son arc et se rend. Il n’a jamais été bon au corps à corps et il le sait.",
+    "Si l’ordre de Cassian est lu à voix haute, il baisse son arme et demande des explications à son capitaine."
   ],
   "hooks": [
-    "Son empennage se reconnaît. Une flèche à la plume rousse, plus tard, prévient les PJ ou les menace.",
-    "Épargné, il paie sa dette une fois : un avertissement glissé dans une auberge."
+    "Ses flèches se reconnaissent à leur plume rousse. Plus tard, l’une d’elles peut prévenir les personnages d’un danger, ou les menacer.",
+    "S’ils l’ont épargné, il leur rendra la pareille une fois, en leur faisant passer un avertissement dans une auberge."
   ],
   "connections": [
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "sous ses ordres",
-      "note": "Six ans de contrats, et aucun mensonge jusqu’ici."
+      "note": "Il travaille pour lui depuis six ans et n’a jamais eu à se plaindre de lui, jusqu’à cette affaire."
     },
     {
       "slug": "mercenary-mage-linneve",
       "relation": "équipière",
-      "note": "Il se plaint de sa fumée à chaque contrat."
+      "note": "Sa fumée le gêne pour viser et il le lui dit à chaque contrat, mais il l’aime bien."
     }
   ],
   "tags": [
@@ -59,9 +59,9 @@
     "attaque": 13,
     "sante": 12,
     "degats": "1d8",
-    "note": "En hauteur, +2 en Garde contre les tirs. Vise le porteur, dans les jambes."
+    "note": "En hauteur, il a +2 en Garde contre les tirs. Il vise les jambes du porteur."
   },
-  "voix": "Parle peu, à voix basse, et répond souvent par un chiffre : une distance, un prix, un nombre de flèches.",
+  "voix": "Il parle bas, lentement, et cherche ses mots. Il préfère donner une distance ou un nombre plutôt que son avis. « Ils sont cinq. Non, six, il y en a un derrière. À quatre-vingts pas, à peu près. » « Moi, je veux bien, mais il faut demander au capitaine. »",
   "scenarios": [
     "act-ii/courtesy-of-steel"
   ]

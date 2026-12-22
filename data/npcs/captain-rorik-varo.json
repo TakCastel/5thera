@@ -10,51 +10,51 @@
     "act": "I",
     "location": "Fort Brisegrès, bureau du capitaine"
   },
-  "summary": "Il commande trente soldats mal payés dans un fort qui tombe en ruine. Il sait qu’il garde un détenu non inscrit, et on a refusé de lui dire pourquoi. Le soir du raid, il brûle ses papiers en cherchant qui accuser.",
-  "appearance": "Uniforme élimé, yeux rouges de fatigue, cuirasse cabossée portée par-dessus une chemise de nuit.",
-  "voix": "Il parle par ordres et s’interrompt quand il comprend que plus personne n’obéit.",
+  "summary": "Varo a été un bon officier pendant la guerre, et on l’a remercié en lui confiant Fort Brisegrès. Il y commande une trentaine de soldats qui n’ont pas touché leur solde depuis quatre mois. On lui a aussi demandé de garder un détenu sans l’inscrire et il a obéi, ce dont il n’est pas fier. Le soir de l’attaque, il brûle ses papiers dans son poêle en cherchant à comprendre ce que ces gens viennent prendre chez lui.",
+  "appearance": "Un Impérial de cinquante ans passés, grand et lourd, avec des cheveux gris coupés court. Il a enfilé sa cuirasse par-dessus sa chemise de nuit, dans la précipitation, et les sangles sont mal fermées. Ses yeux sont rougis par la fumée et par le manque de sommeil.",
+  "voix": "Il a l’habitude de donner des ordres et crie avant de réfléchir, puis sa voix retombe et il parle comme un homme fatigué. « Qui vous a permis d’entrer ? Non, laissez. Fermez la porte, au moins. »",
   "personality": [
     "Pragmatique",
     "Cassant quand il a peur",
     "Honnête si on lui laisse une issue"
   ],
   "goals": [
-    "Sauver ce qui reste de sa garnison",
-    "Comprendre ce qu’on lui a fait garder",
-    "Trouver un coupable avant le rapport"
+    "Il veut sortir vivants le plus possible de ses soldats, dont il se sent responsable.",
+    "Il voudrait savoir ce qu’on lui a fait garder pendant tous ces mois.",
+    "Il devra écrire un rapport et il cherche déjà un coupable. Des prisonniers évadés feraient très bien l’affaire."
   ],
   "secrets": [
-    "Une lettre du Conseil des Anciens lui ordonne de garder al-Rihad « non inscrit ». Elle ne donne aucune raison.",
-    "Il a demandé des renforts et des réparations quatre fois, et n’a pas transmis les refus à ses hommes."
+    "Une lettre du Conseil des Anciens lui ordonne de garder al-Rihad « non inscrit », sans donner la moindre raison.",
+    "Il a demandé quatre fois des renforts et des réparations. On les lui a toujours refusés et il n’a pas osé le dire à ses hommes."
   ],
   "useInPlay": [
-    "Rallié (Discours DD 12), il fait couvrir la cour par ses archers et retient ses hommes au col.",
-    "Volé ou attaqué, il lance quatre légionnaires derrière les PJ au scénario 2."
+    "Si les personnages parviennent à le convaincre (Discours DD 12), il poste ses archers au-dessus de la cour et retient ses hommes au passage du col.",
+    "Si on le vole ou qu’on l’attaque, il lance la garnison derrière les évadés, et quatre légionnaires retrouvent leur trace au scénario 2."
   ],
   "hooks": [
-    "S’il survit, il peut convoquer les PJ pour obtenir leur version, ou les couvrir en échange d’une preuve contre le Thalmor.",
-    "Sa lettre prouve que quelqu’un, à la Cité impériale, connaissait le dossier."
+    "S’il survit, il peut faire rechercher les personnages pour entendre leur version, ou les couvrir s’ils lui apportent une preuve contre le Thalmor.",
+    "Sa lettre montre que quelqu’un, à la Cité impériale, connaissait le dossier et a préféré le cacher."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
       "relation": "ennemie",
-      "note": "Il n’a aucun moyen de mener ce genre de guerre."
+      "note": "Elle a attaqué son fort et il n’a aucun moyen de lui répondre."
     },
     {
       "slug": "ammar-al-rihad",
       "relation": "gardien de",
-      "note": "Il devait l’isoler et se taire."
+      "note": "Il devait le tenir à l’écart et n’en parler à personne."
     },
     {
       "slug": "sergeant-dalia-cassia",
       "relation": "supérieur de",
-      "note": "Il compte sur elle plus qu’il ne l’admet."
+      "note": "Il se repose beaucoup sur elle et ne le lui a jamais dit."
     },
     {
       "slug": "warden-brolin",
       "relation": "supérieur de",
-      "note": "Il le méprise et n’a personne pour le remplacer."
+      "note": "Il le méprise, mais il n’a personne pour le remplacer."
     }
   ],
   "tags": [

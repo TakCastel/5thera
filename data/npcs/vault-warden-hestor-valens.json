@@ -11,47 +11,46 @@
     "act": "III",
     "location": "Le dépôt impérial de Vilverin, ruine ayléide"
   },
-  "summary": "Il garde seul, avec deux recrues, un dépôt que l’Empire préfère oublier. Il croit que la procédure est la dernière cloison entre l’ordre et le chaos. Il peut enfreindre une consigne si on l’en convainc, mais il n’écrira jamais une ligne fausse dans son registre.",
-  "appearance": "Un trousseau de clés numérotées à la ceinture, des gants propres qui évitent de toucher la pierre, un visage habitué à refuser poliment.",
+  "summary": "Hestor garde depuis dix-neuf ans le dépôt de Vilverin, où l’Empire range ce qui l’embarrasse, avec deux recrues pour toute compagnie. Avant cela, il était commis d’intendance, et son supérieur est mort en prison pour un vol inventé par quelqu’un qui avait truqué les registres. Hestor n’a jamais rien écrit de faux depuis. Il peut désobéir à un ordre si on l’en convainc, mais tout ce qui se passe chez lui finit noté dans son livre. Il vient de recevoir deux consignes contraires et ne sait vraiment pas quoi faire.",
+  "appearance": "C’est un homme de soixante ans, grand et maigre, qui se tient droit malgré une hanche douloureuse. Il a des cheveux blancs très courts, de grandes oreilles et un long visage sérieux. Son uniforme est démodé et parfaitement repassé, avec un gros trousseau de clés numérotées à la ceinture.",
   "personality": [
     "Rigide",
     "Calme",
     "Vexé par l’improvisation"
   ],
   "goals": [
-    "Protéger le dépôt",
-    "Ne pas porter la faute d’un autre",
-    "Suivre les ordres, même quand ils se contredisent"
+    "Il veut protéger le dépôt et suivre les ordres, même quand ils se contredisent.",
+    "Il ne veut pas porter la faute d’un autre, comme c’est arrivé à son ancien supérieur."
   ],
   "secrets": [
-    "Le dépôt sert à cacher des objets gênants, et personne ne s’est soucié de leur sécurité.",
-    "Il a reçu deux ordres contraires et attend que quelqu’un l’aide à choisir. L’un des sceaux est faux.",
-    "Un visiteur muni d’un laissez-passer du bastion a examiné la bride la veille."
+    "Le dépôt sert à cacher des objets gênants, et il sait que personne ne s’est jamais soucié de leur sécurité ni de la sienne.",
+    "Il a reçu deux ordres contraires et espère que quelqu’un l’aidera à choisir. L’un des deux sceaux est faux.",
+    "Un visiteur muni d’un laissez-passer du bastion est venu examiner la bride la veille."
   ],
   "useInPlay": [
-    "Un obstacle qu’on lève par la parole, par une preuve ou par un vol discret.",
-    "Respecté, il montre la signature du visiteur, qui penche à gauche.",
-    "Contourné, il note les noms des PJ, et l’agent Vaelor lira la page."
+    "Il bloque le passage, mais on peut le convaincre, lui prouver que le second ordre est un faux, ou passer derrière son dos.",
+    "Si on le traite avec respect, il montre dans son registre la signature du visiteur, qui penche à gauche.",
+    "Si on le contourne, il inscrit les noms des personnages, et l’agent Vaelor finira par lire la page."
   ],
   "hooks": [
-    "Le faux sceau remonte jusqu’à Vaelor et prouve qu’il y a une fuite.",
-    "Humilié devant ses recrues, il témoignera contre les PJ si on l’interroge."
+    "Le faux sceau permet de remonter jusqu’à Vaelor et prouve qu’il y a une fuite au bastion.",
+    "Si on l’humilie devant ses recrues, il témoignera contre le groupe le jour où on l’interrogera."
   ],
   "connections": [
     {
       "slug": "aide-caeso-vibius",
       "relation": "lui rend compte",
-      "note": "L’ordre authentique porte sa signature."
+      "note": "C’est à lui qu’il rend compte, et l’ordre authentique porte sa signature."
     },
     {
       "slug": "agent-vaelor",
       "relation": "manipulé par lui",
-      "note": "Il l’a pris pour un inspecteur très bien élevé."
+      "note": "Il l’a pris pour un inspecteur, et l’a trouvé très bien élevé."
     },
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "l’a laissé entrer",
-      "note": "Ses papiers étaient en règle."
+      "note": "Il l’a laissé entrer la veille, parce que ses papiers étaient en règle."
     }
   ],
   "tags": [
@@ -65,9 +64,9 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Ne se bat que pour défendre son registre."
+    "note": "Il ne se bat que pour défendre son registre."
   },
-  "voix": "Il vouvoie, cite des numéros d’article et marque un temps avant de dire non.",
+  "voix": "Il est lent et courtois, vouvoie même ses recrues et cite le règlement parce que cela le rassure. « Article quatorze. Enfin, je crois que c’est le quatorze. Asseyez-vous, je vais vérifier. »",
   "scenarios": [
     "act-iii/dawn-of-cyrodiil"
   ]

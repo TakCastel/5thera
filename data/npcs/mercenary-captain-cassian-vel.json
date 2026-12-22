@@ -11,62 +11,62 @@
     "act": "II",
     "location": "La réunion secrète en ville, puis le goulet de l’Airain creux"
   },
-  "summary": "Cassian a été engagé pour reprendre des reliques dwemers sans que la piste remonte à son client. La cruauté lui paraît du gaspillage, et il reste poli tant que la politesse lui fait gagner du temps. Cette fois, on lui a donné un ordre qu’il n’a pas envie d’exécuter.",
-  "appearance": "Une armure fatiguée mais entretenue, un foulard contre la poussière, une chevalière prêtée par son client, gravée de trois plumes autour d’un œil. Il regarde le terrain avant les visages.",
+  "summary": "Cassian a servi dans la Légion, puis il a monté sa propre compagnie quand la solde a cessé d’arriver. Il a la réputation de tenir ses engagements et de ramener ses gens, et cela lui a valu ce contrat du Thalmor, le mieux payé de sa carrière. Il doit rapporter une tablette dwemer et un morceau d’éthérium. L’ordre écrit demande aussi de ne laisser aucun témoin. Il n’a pas l’intention d’obéir et il n’a pas encore eu le courage d’en parler à son équipe.",
+  "appearance": "Un Impérial d’une quarantaine d’années, solide, avec une barbe courte, les tempes grises et le visage marqué par les nuits dehors. Son armure est vieille mais bien entretenue, et il porte autour du cou un foulard contre la poussière. À la main droite, il a une chevalière gravée de trois plumes autour d’un œil, que son client lui a prêtée et qu’il n’aime pas porter.",
   "personality": [
     "Mesuré",
-    "Professionnel",
-    "Tient ses comptes, y compris ceux des autres"
+    "Courtois, même avec ceux qu’il menace",
+    "Attaché à ses gens plus qu’il ne le dit"
   ],
   "goals": [
-    "Rapporter la tablette et l’éthérium à la date prévue",
-    "Éviter toute scène publique",
-    "Ramener son équipe entière"
+    "Livrer la tablette et l’éthérium à la date prévue, pour toucher le reste de la paie.",
+    "Régler l’affaire sans combat si c’est possible, parce qu’un blessé coûte cher et qu’il s’en veut toujours après.",
+    "Ramener toute son équipe et ne plus jamais travailler pour ce client."
   ],
   "secrets": [
-    "Son ordre écrit exige de ne laisser aucun témoin. Il a caché cette ligne à Tomas et à Linneve.",
-    "Il ne compte pas l’exécuter et sait ce que cela lui coûtera.",
-    "Il ne comprend pas ce qu’est la tablette, seulement ce qu’on est prêt à payer pour elle. Il ignore qu’il existe un journal."
+    "Son ordre écrit exige de ne laisser aucun témoin. Il a caché cette ligne à Tomas et à Linneve, et il en a honte.",
+    "Il a décidé de ne pas l’exécuter et sait que le Thalmor le lui fera payer un jour.",
+    "Il ne comprend pas ce qu’est la tablette et ignore qu’il existe un journal. Il est donc facile de le lui cacher."
   ],
   "useInPlay": [
-    "On peut négocier avec lui : un leurre, une copie, de l’argent ou la vérité sur son client.",
-    "Il se retire à la moitié de sa Santé et emmène ses blessés.",
-    "Il prévient toujours avant de frapper, d’un seul mot : « Dommage. »"
+    "On peut négocier avec lui. Il accepte un leurre bien présenté, une copie de la tablette, de l’argent, et surtout il écoute quand on lui dit la vérité sur son client.",
+    "Il se retire à la moitié de sa Santé et emmène ses blessés avec lui.",
+    "Il prévient toujours avant de se battre. Il dit « Dommage » et tire son épée, ce qui laisse aux joueurs un instant pour réagir."
   ],
   "hooks": [
-    "L’ordre qu’il porte est signé V. S. et finit par « Le ciel n’attend pas les empires. » C’est une preuve à la Cité impériale.",
-    "S’il survit, il peut revenir une fois à l’acte III, engagé contre les PJ ou en fuite, selon la façon dont ils l’ont traité."
+    "L’ordre qu’il porte est signé V. S. et se termine par « Le ciel n’attend pas les empires. » C’est une preuve qui aura du poids à la Cité impériale.",
+    "S’il survit, il revient au scénario 9, à Anvil. Il se bat aux côtés des personnages ou avec leurs ennemis, selon la façon dont ils l’ont traité."
   ],
   "connections": [
     {
       "slug": "inquisitor-syllandil",
       "relation": "employeur",
-      "note": "Lui a remis l’ordre et la chevalière."
+      "note": "C’est lui qui l’a engagé et qui lui a remis l’ordre et la chevalière."
     },
     {
       "slug": "agent-vaelor",
       "relation": "intermédiaire",
-      "note": "Ils ne s’aiment pas. Vaelor compte les jours de retard."
+      "note": "Vaelor transmet les consignes et surveille les délais. Les deux hommes ne s’apprécient pas."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "signataire de ses ordres",
-      "note": "Il ne l’a jamais rencontré et préférerait que cela dure."
+      "note": "Il ne l’a jamais rencontré. Il ne connaît de lui que la signature au bas de l’ordre."
     },
     {
       "slug": "mercenary-archer-tomas-rell",
       "relation": "le commande",
-      "note": "Lui doit la vérité et le sait."
+      "note": "Il le commande depuis six ans et sait qu’il lui doit la vérité sur ce contrat."
     },
     {
       "slug": "mercenary-mage-linneve",
       "relation": "la commande",
-      "note": "C’est son avis à elle qu’il demande en premier."
+      "note": "Il la commande, et c’est à elle qu’il demande conseil quand il hésite."
     },
     {
       "slug": "guide-yara-stonepath",
       "relation": "peut la capturer",
-      "note": "Une guide vaut mieux vivante, et il a des principes."
+      "note": "S’il la capture, il veille à ce qu’elle mange et qu’elle ait chaud, tout en comptant sur elle pour faire céder le groupe."
     }
   ],
   "tags": [
@@ -80,9 +80,9 @@
     "attaque": 14,
     "sante": 22,
     "degats": "1d8",
-    "note": "2 attaques. Se retire à 11 de Santé ou moins."
+    "note": "Deux attaques. Il se retire à 11 de Santé ou moins."
   },
-  "voix": "Calme, courtois, un peu las. Il vouvoie tout le monde et parle de la violence comme d’une dépense.",
+  "voix": "Il parle posément, vouvoie presque tout le monde et s’excuse souvent avant de dire une chose désagréable. « Je suis désolé, mais je vais devoir vous le demander. » « Il n’y a pas de blessé ? Bon. Alors on peut encore discuter. »",
   "scenarios": [
     "act-ii/city-of-paper-and-quiet-knives",
     "act-ii/courtesy-of-steel",

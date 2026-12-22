@@ -13,87 +13,100 @@ export default function Page() {
         art="univers"
         eyebrow="Pour les joueurs et le MJ"
         title="L’univers"
-        subtitle="Ce qu’un habitant de Tamriel sait de son monde, et ce qu’il préfère ne pas savoir."
+        subtitle="Tamriel raconté à ceux qui n’y ont jamais mis les pieds, et à ceux qui veulent y retourner."
       />
 
       <BookSection>
         <p>
-          Ces pages se lisent sans risque : elles ne dévoilent rien de la campagne. Elles donnent de quoi jouer un personnage
-          qui a grandi à Tamriel, même si vous n’avez jamais touché un jeu Elder Scrolls.
+          Vous n’avez pas besoin de connaître les jeux Elder Scrolls pour jouer cette campagne. Ces pages racontent ce que
+          votre personnage a appris en grandissant, à l’école du temple ou simplement en écoutant les adultes parler pendant
+          le repas. Vous pouvez tout lire sans crainte, car rien ici ne dévoile l’intrigue.
         </p>
       </BookSection>
 
-      <BookSection title="Tamriel en une minute">
+      <BookSection title="Le monde où vous êtes né">
         <p>
-          Nirn est le monde des mortels. Tamriel est son continent le mieux connu, partagé entre neuf provinces et dix grands
-          peuples : quatre peuples humains, quatre peuples elfiques si l’on compte les Orques, les Khajiits et les Argoniens.
-          La magie y est courante, les dieux répondent parfois, et des ruines plus vieilles que toutes les cartes dorment sous
-          les collines.
+          Le monde s’appelle Nirn, et le continent où se déroule notre histoire s’appelle Tamriel. Il est partagé entre neuf
+          provinces et une dizaine de peuples, qui se connaissent depuis si longtemps qu’ils ont tous quelque chose à se
+          reprocher. On y trouve quatre peuples humains, des Elfes de plusieurs sortes, auxquels il faut ajouter les Orques,
+          et deux peuples qui ne ressemblent à aucun autre : les Khajiits, qui sont des félins, et les Argoniens, qui sont des
+          reptiles. Dans une grande ville, on croise tout ce monde le même jour au marché sans se retourner. Dans un village
+          de montagne, un étranger fera encore sortir les gens sur le pas de leur porte.
         </p>
         <p>
-          Pendant des siècles, les empereurs de Cyrodiil ont gouverné presque tout le continent. Ce n’est plus vrai. La
-          Quatrième Ère a commencé par la fin de leur dynastie, elle a continué par une guerre contre les Hauts-Elfes, et
-          l’Empire a signé la paix à genoux.
+          La vie quotidienne ressemble à celle d’un monde de campagnes et de villes fortifiées, où l’on se déplace à pied, à
+          cheval ou en bateau. La magie y est courante. Un guérisseur de temple referme une plaie avec les mains, un mage de
+          la ville voisine peut éclairer une rue entière, et personne ne trouve cela surnaturel, même si beaucoup s’en
+          méfient. Les dieux existent aussi, et il leur arrive de répondre à ceux qui les prient. Enfin, le sous-sol est plein
+          de ruines laissées par des peuples disparus. Les paysans évitent de creuser trop près, tandis que d’autres gagnent
+          leur vie en y descendant.
         </p>
-      </BookSection>
-
-      <BookSection title="Aujourd’hui">
         <p>
-          La campagne commence quelques décennies après le retour des dragons en Bordeciel, dans les dernières années de la
-          Quatrième Ère. Voici ce que tout le monde sait :
-        </p>
-        <ul>
-          <li>
-            <strong>L’Empire</strong> tient encore Cyrodiil et garde des alliés, mais ses légions manquent d’hommes et ses
-            routes de patrouilles.
-          </li>
-          <li>
-            <strong>Le Domaine aldmeri</strong>, dirigé par le Thalmor, règne sur l’Archipel de l’Automne et Val-Boisé et pèse
-            sur les royaumes khajiits. Ses justiciers circulent sur les terres impériales, traité en main.
-          </li>
-          <li>
-            <strong>Lenclume</strong> a refusé de céder, s’est battue seule et a gagné son indépendance. On y pardonne
-            lentement à l’Empire.
-          </li>
-          <li>
-            <strong>Le culte de Talos</strong> est interdit par le traité de paix. On peut disparaître pour une amulette.
-          </li>
-        </ul>
-        <p>
-          La paix tient, sur le papier. Les marchands stockent du grain, les officiers font réparer les murs, et chacun compte
-          les années qui restent.
+          Pendant des siècles, les empereurs de Cyrodiil, la province du centre, ont gouverné presque tout le continent. Les
+          anciens en parlent encore, parce que l’on pouvait alors traverser Tamriel avec une seule monnaie et les mêmes lois
+          partout. Cette époque est terminée. La Quatrième Ère, celle où vous vivez, a commencé par la mort du dernier
+          empereur de la grande dynastie. Une guerre terrible contre les Hauts-Elfes a suivi, et l’Empire n’en est sorti qu’en
+          signant une paix très dure.
         </p>
       </BookSection>
 
-      <BookSection title="Trois portes d’entrée">
-        <ul>
-          <li>
-            <Link href="/univers/geographie">Géographie</Link> : les provinces, les routes, et ce qu’on voit en levant la tête.
-          </li>
-          <li>
-            <Link href="/univers/histoire">Histoire</Link> : une chronologie courte, des premiers Elfes à aujourd’hui.
-          </li>
-          <li>
-            <Link href="/univers/cultures">Peuples et cultures</Link> : les dix peuples jouables, les institutions et les
-            croyances.
-          </li>
-        </ul>
+      <BookSection title="Ce qu’on raconte à l’auberge">
+        <p>
+          La campagne commence dans les dernières années de la Quatrième Ère, quelques décennies après le retour des dragons
+          en Bordeciel. Si vous vous asseyez dans une auberge et que vous laissez parler les gens, vous entendrez à peu près
+          ceci.
+        </p>
+        <p>
+          L’Empire tient toujours Cyrodiil et il lui reste des alliés, mais ses légions manquent d’hommes. Les patrouilles
+          passent moins souvent qu’avant sur les routes, et les marchands qui en ont les moyens louent leur propre escorte. En
+          face, il y a le Domaine aldmeri, l’alliance dirigée par les Hauts-Elfes du Thalmor. Il règne sur l’Archipel de
+          l’Automne et sur Val-Boisé, et il pèse lourd dans les affaires des royaumes khajiits. Depuis le traité de paix, ses
+          justiciers ont le droit de circuler sur les terres impériales. On les voit arriver à cheval dans un bourg, poser des
+          questions, puis repartir avec quelqu’un.
+        </p>
+        <p>
+          Ce qu’ils cherchent le plus souvent, ce sont des fidèles de Talos. C’était un empereur, le plus grand de tous, et
+          l’on a fini par le prier à l’égal des autres dieux. Le traité interdit son culte. Une simple amulette trouvée dans un
+          tiroir peut suffire à faire disparaître son propriétaire, si bien que beaucoup de familles ont enterré la leur au
+          fond du jardin.
+        </p>
+        <p>
+          À l’ouest, les Rougegardes de Lenclume ont refusé ce traité. Ils ont continué la guerre sans l’Empire et ils ont
+          gagné leur indépendance. Ils en sont fiers, et ils ne pardonnent que lentement à ceux qui les ont laissés seuls.
+        </p>
+        <p>
+          Officiellement, donc, tout le monde est en paix. Pourtant les marchands stockent du grain, les officiers font
+          réparer les murailles, et quand un enfant demande s’il y aura encore la guerre, les parents changent de sujet.
+        </p>
       </BookSection>
 
-      <RuleBox label="Conseil" title="À décider à votre table">
+      <BookSection title="Pour aller plus loin">
         <p>
-          Les jeux laissent plusieurs histoires ouvertes : l’issue de la guerre civile de Bordeciel, le sort de l’empereur
-          Titus Mede II, ce qu’est devenu l’Enfant de dragon. Si l’un de vous y a joué, demandez-lui sa version et adoptez-la.
-          Sinon, la campagne part du plus simple : un nouveau souverain occupe le trône, il est prudent, et personne ne le
-          voit beaucoup.
+          Trois pages complètent celle-ci et vous pouvez les lire dans l’ordre que vous voulez. La{' '}
+          <Link href="/univers/geographie">géographie</Link> fait le tour des provinces et explique comment on y voyage. L’
+          <Link href="/univers/histoire">histoire</Link> reprend les grands événements, depuis les premiers Elfes jusqu’à
+          aujourd’hui. Enfin, <Link href="/univers/cultures">peuples et cultures</Link> présente les dix peuples que l’on
+          choisit d’ordinaire pour son personnage, ainsi que les croyances et les gens de pouvoir. Si vous n’en lisez qu’une
+          avant la première séance, prenez celle-là, et contentez-vous du passage sur votre peuple.
+        </p>
+      </BookSection>
+
+      <RuleBox label="Conseil" title="Si l’un de vous a joué aux jeux">
+        <p>
+          Les jeux laissent plusieurs questions ouvertes, comme l’issue de la guerre civile de Bordeciel, le sort de
+          l’empereur Titus Mede II ou ce qu’est devenu l’Enfant de dragon. Si quelqu’un à la table a vécu cette histoire,
+          demandez-lui comment elle s’est terminée chez lui et gardez sa version, cela lui fera plaisir. Dans le cas contraire,
+          la campagne part de l’hypothèse la plus simple : un nouveau souverain occupe le trône, il est prudent et il se montre
+          peu.
         </p>
       </RuleBox>
 
-      <RuleBox label="Conseil" title="Canon, apocryphe, invention">
+      <RuleBox label="Conseil" title="Ce qui vient des jeux et ce qui vient de nous">
         <p>
-          Quand la différence compte, un encadré la signale. <strong>Canon</strong> : cela vient des jeux.{' '}
-          <strong>Apocryphe</strong> : cela vient de textes officieux ou de passionnés, et Tamriel n’est pas d’accord sur le
-          sujet. <strong>Invention de campagne</strong> : c’est à nous, changez-le si vous voulez.
+          Quand la différence a de l’importance, un encadré la signale. « Canon » veut dire que l’information vient des jeux.
+          « Apocryphe » désigne ce qui vient de textes officieux ou de passionnés, et sur quoi les habitants de Tamriel
+          eux-mêmes ne seraient pas d’accord. « Invention de campagne » annonce ce que nous avons ajouté, et que vous pouvez
+          donc changer sans remords.
         </p>
       </RuleBox>
     </BookPage>

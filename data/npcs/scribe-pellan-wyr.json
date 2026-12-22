@@ -11,41 +11,41 @@
     "act": "II",
     "location": "Haltevoie (archives)"
   },
-  "summary": "Il a vu neuf rayons passer en « réservé » pendant la nuit, et personne ne lui a demandé son avis. Pellan manque de courage, mais il note tout : les dates, les tampons, les fautes d’orthographe.",
-  "appearance": "Poignets tachés d’encre, sacoche de rouleaux. Ses doigts tapotent quand il est nerveux, donc souvent.",
-  "voix": "Plaintive et précise. Il baisse le ton pour les noms et le hausse pour les questions de classement.",
+  "summary": "Pellan classe les documents des archives de Haltevoie depuis qu’il a dix-sept ans, et il en est fier. Un matin, il a trouvé neuf rayons marqués « réservé », alors que personne ne l’avait prévenu. Il a protesté, on lui a conseillé de rentrer chez lui, et il est rentré. Il n’est pas courageux et il le sait. Mais il a noté la date, les tampons et la liste des ouvrages, et il attend que quelqu’un veuille bien s’y intéresser.",
+  "appearance": "C’est un Breton d’une trentaine d’années, long et un peu voûté, avec une sacoche de rouleaux qui lui bat la hanche. Il porte la tunique brune des archives, tachée d’encre aux poignets. Il a un nez pointu, des cheveux qui auraient besoin d’être coupés, et il tapote la table quand il est nerveux.",
+  "voix": "Il se plaint beaucoup et avec une grande précision. « Neuf rayons ! Et pas dans l’ordre, en plus. Ils ont mélangé la mécanique avec l’astronomie. » Dès qu’il doit prononcer un nom, il baisse la voix et regarde derrière lui.",
   "personality": [
     "Nerveux",
     "Bavard dès qu’on le plaint",
     "Fier de son travail"
   ],
   "goals": [
-    "Garder sa place",
-    "Ne pas se faire remarquer",
-    "Comprendre ce qui arrive à ses archives"
+    "Il veut garder sa place, car il ne sait rien faire d’autre.",
+    "Il essaie de ne pas se faire remarquer.",
+    "Il voudrait comprendre ce que l’on fait à ses archives."
   ],
   "secrets": [
-    "Il a vu un ordre scellé de trois plumes autour d’un œil, daté du lendemain.",
-    "Il a noté la liste exacte des ouvrages réservés. Tous parlent de mécanique dwemer ou des lunes."
+    "Il a vu un ordre scellé, avec trois plumes autour d’un œil, qui portait la date du lendemain.",
+    "Il a la liste exacte des ouvrages réservés. Tous parlent de mécanique dwemer ou des lunes."
   ],
   "useInPlay": [
-    "Le signe discret de la présence du Thalmor à Haltevoie. À Sentinelle, il n’apparaît pas.",
-    "Un peu de compassion suffit à le faire parler : Discours DD 10."
+    "Il sert à montrer que le Thalmor est passé par là, à Haltevoie seulement. Il n’apparaît pas à Sentinelle.",
+    "Il a surtout besoin qu’on l’écoute, et un test de Discours DD 10 suffit à le faire parler."
   ],
   "hooks": [
-    "Contre une promesse de protection, il glisse aux PJ la copie d’un ordre.",
-    "Une seule fois, il peut mal classer un document : Attention -1."
+    "Si on lui promet de le protéger, il donne au groupe la copie d’un ordre.",
+    "Il peut, une seule fois, mal classer un document qui parle des personnages. L’Attention baisse alors de 1."
   ],
   "connections": [
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "travaille pour elle",
-      "note": "Il l’admire et s’inquiète pour elle."
+      "note": "Il travaille pour elle, il l’admire, et il s’inquiète de la voir rentrer si tard."
     },
     {
       "slug": "agent-vaelor",
       "relation": "l’a vu passer",
-      "note": "Il a reconnu les gants avant le visage."
+      "note": "Il l’a croisé dans les couloirs des archives et il a changé d’étage."
     }
   ],
   "scenarios": [

@@ -24,7 +24,7 @@ const MORTELS: readonly Adversaire[] = [
     garde: 13,
     attaque: 14,
     degats: '1d10',
-    note: 'Reste à distance, couvre les siens avec de la fumée.'
+    note: 'Reste à distance et couvre les siens avec de la fumée.'
   },
   { nom: 'Officier', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: '2 attaques par tour.' }
 ]
@@ -42,7 +42,7 @@ const MACHINES: readonly Adversaire[] = [
 ]
 
 const SURNATURELS: readonly Adversaire[] = [
-  { nom: 'Mort gardien', sante: 14, garde: 12, attaque: 14, degats: '1d8', note: 'Craint la Guérison : +1d6 dégâts.' },
+  { nom: 'Mort gardien', sante: 14, garde: 12, attaque: 14, degats: '1d8', note: 'Craint la Guérison, qui lui inflige +1d6 dégâts.' },
   {
     nom: 'Nuée de diablotins',
     sante: 8,
@@ -65,24 +65,18 @@ export default function Page() {
       <p className="gm-note">Réservé au maître du jeu.</p>
 
       <BookSection title="Lire un profil">
-        <ul>
-          <li>
-            <strong>Garde :</strong> ce qu’un joueur doit égaler ou dépasser pour toucher.
-          </li>
-          <li>
-            <strong>Attaque :</strong> ce qu’un joueur doit égaler ou dépasser pour ne pas encaisser. Vous ne lancez pas le
-            dé, sauf pour les dégâts.
-          </li>
-          <li>
-            <strong>Armure :</strong> à retirer de chaque coup reçu, avec 1 dégât minimum.
-          </li>
-          <li>
-            <strong>2 attaques :</strong> sur deux personnages différents, ou deux fois sur le même.
-          </li>
-        </ul>
         <p>
-          Hors combat, le DD vaut 10 + la compétence du PNJ. Si sa fiche ne dit rien, comptez +1 pour un garde, +2 pour un
-          vétéran, +3 pour un mage de bataille et +4 pour un officier, soit des DD de 11 à 14.
+          Un adversaire tient en quelques chiffres. Sa Garde est le total qu’un joueur doit atteindre pour le toucher, et son
+          Attaque celui qu’un joueur doit atteindre pour éviter ses coups. Vous n’avez donc jamais à lancer le dé, sauf pour les
+          dégâts, et vous pouvez garder toute votre attention pour la scène.
+        </p>
+        <p>
+          Certains ont une armure. Retirez alors ce chiffre de chaque coup qu’ils reçoivent, en laissant toujours passer au
+          moins 1 dégât. Ceux qui ont deux attaques peuvent viser deux personnages différents, ou frapper deux fois le même.
+        </p>
+        <p>
+          En dehors des combats, le DD vaut 10 + la compétence du PNJ. Si sa fiche ne dit rien, comptez +1 pour un garde, +2
+          pour un vétéran, +3 pour un mage de bataille et +4 pour un officier, ce qui donne des DD de 11 à 14.
         </p>
       </BookSection>
 
@@ -90,27 +84,33 @@ export default function Page() {
       <BookSection>
         <BookHeading>Garde ou bandit</BookHeading>
         <p>
-          Il est là pour la solde ou le butin, et aucun des deux ne vaut sa vie. Il crie avant de frapper, appelle ses
-          collègues et regarde souvent derrière lui. À la moitié de sa Santé, il part, sauf si on lui barre la route.
+          C’est quelqu’un d’ordinaire qui fait un travail dangereux pour un peu d’argent. Il n’a aucune envie d’y laisser la
+          vie. Avant de frapper, il crie pour se donner du courage et pour que ses collègues arrivent. Dès qu’il a perdu la
+          moitié de sa Santé, il s’en va, à moins que quelqu’un ne lui barre la route. S’il est capturé, il parlera volontiers
+          en échange de la vie sauve.
         </p>
         <BookHeading>Vétéran, soldat du Thalmor, archer</BookHeading>
         <p>
-          Il ne parle pas pendant le combat. Il cherche qui porte le dossier, la tablette ou le blessé, et il s’en prend à
-          cette personne. Les soldats du Thalmor travaillent par deux : l’un occupe la cible, l’autre la contourne. Un ordre de
-          repli leur suffit pour décrocher proprement.
+          Lui a déjà connu la guerre. Il garde son calme, il cherche qui porte le dossier, la tablette ou le blessé, et il
+          concentre ses coups sur cette personne. Les soldats du Thalmor travaillent par deux. Le premier occupe la cible
+          pendant que le second la contourne, et vous pouvez le décrire à voix haute pour que les joueurs aient une chance de
+          réagir. Si leur chef ordonne le repli, ils se retirent en bon ordre et reviendront plus nombreux.
         </p>
         <BookHeading>Mage de bataille</BookHeading>
         <p>
-          Il commence par gêner : une lumière dans les yeux, de la fumée sur le passage, un mur de givre entre le guerrier et
-          sa cible. Il attaque ensuite de loin. Si quelqu’un arrive au contact, il consacre son
-          tour à se dégager. Laissez aux joueurs le plaisir de l’atteindre.
+          Il commence rarement par attaquer. Il lance d’abord une lumière dans les yeux des archers, il met de la fumée sur le
+          passage ou il dresse un mur de givre entre le guerrier et sa cible. Ensuite seulement, il frappe de loin. Si quelqu’un
+          parvient à son contact, il perd son sang-froid et consacre son tour à se dégager. Laissez cette satisfaction au joueur
+          qui a traversé toute la salle pour l’atteindre.
         </p>
         <BookHeading>Officier</BookHeading>
         <p>
-          Il veut quelque chose de précis et ne reste pas une minute de plus. <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>{' '}
-          négocie avant de dégainer et se retire à la moitié de sa Santé.{' '}
-          <Pnj slug="justiciar-larethil">Larethil</Pnj> sacrifie ses hommes sans hausser la voix. Tant que l’officier est
-          debout, ses gardes ne fuient pas.
+          Un officier est venu chercher quelque chose, et il s’en ira dès qu’il l’aura obtenu. Tant qu’il est debout, ses gardes
+          ne s’enfuient pas. Pour le reste, tout dépend de la personne.{' '}
+          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> essaie toujours de négocier avant de dégainer, et il se
+          retire quand il a perdu la moitié de sa Santé, car il a une compagnie à faire vivre.{' '}
+          <Pnj slug="justiciar-larethil">Larethil</Pnj>, au contraire, sacrifiera tous ses hommes si la mission l’exige, sans
+          élever la voix.
         </p>
       </BookSection>
 
@@ -118,16 +118,21 @@ export default function Page() {
       <BookSection>
         <BookHeading>Araignée ou sphère</BookHeading>
         <p>
-          Elle fait une ronde, toujours la même, et réagit au bruit, à la chaleur ou à une dalle déplacée. Un groupe qui
-          observe un cycle complet avant d’avancer peut l’éviter. Une fois lancée, elle ne se rend pas et ne poursuit pas
-          au-delà de sa salle.
+          Ces machines font la même ronde depuis des milliers d’années. Elles réagissent au bruit, à la chaleur et aux dalles
+          que l’on déplace. Un groupe patient peut les regarder passer une fois, repérer le trajet et se faufiler derrière
+          elles. Une fois lancées, elles ne se rendent pas, mais elles ne poursuivent personne en dehors de leur salle. Il
+          suffit donc parfois de franchir la porte.
         </p>
         <BookHeading>Centurion</BookHeading>
         <p>
-          Annoncez-le : la vapeur, les plaques qui se déplient, le temps qu’il met à lever le bras. Il frappe le plus proche ou
-          le plus bruyant. Placez toujours un conduit accessible, à trouver avec Perception DD 12 et à couper avec Crochetage
-          ou un coup bien placé (Garde 13) ; le centurion perd alors un tour. Prévoyez aussi une porte trop basse pour lui. Il
-          a le droit de gagner si le groupe reste au milieu de la salle.
+          Prenez le temps de l’annoncer. On entend d’abord la vapeur, puis on voit les plaques se déplier dans l’ombre, et il
+          lui faut plusieurs secondes pour lever le bras. Il frappe le personnage le plus proche ou celui qui fait le plus de
+          bruit. Un groupe qui reste au milieu de la salle peut tout à fait perdre, et il faut que les joueurs le sentent.
+        </p>
+        <p>
+          Donnez-leur aussi de quoi s’en sortir. Placez toujours un conduit accessible, que l’on trouve avec Perception DD 12 et
+          que l’on coupe avec Crochetage ou avec un coup bien placé contre une Garde de 13. Le centurion perd alors un tour.
+          Prévoyez également une porte trop basse pour lui, au cas où ils préféreraient courir.
         </p>
       </BookSection>
 
@@ -135,19 +140,23 @@ export default function Page() {
       <BookSection>
         <BookHeading>Mort gardien</BookHeading>
         <p>
-          Il défend une salle, une porte ou une promesse faite de son vivant. Il répond à certaines choses : un nom, un ordre
-          dans la bonne langue, une offrande. Quelqu’un qui possède le bon Savoir peut passer sans combattre (DD 13).
+          Il a promis de son vivant de garder une salle ou une porte, et la mort ne l’a pas délié de sa promesse. On peut
+          parfois se faire reconnaître de lui en prononçant un nom, en donnant un ordre dans la bonne langue ou en déposant une
+          offrande. Un personnage qui possède le Savoir approprié peut ainsi faire passer tout le groupe sans combattre, avec
+          un test DD 13.
         </p>
         <BookHeading>Nuée de diablotins</BookHeading>
         <p>
-          Une dizaine de petites bêtes comptées comme un seul adversaire. Elles s’intéressent d’abord aux protections : une
-          coque, un cercle, la concentration d’un mage. Le vrai danger vient de ce qu’elles rongent pendant qu’on s’occupe
-          d’autre chose.
+          Il s’agit d’une dizaine de petites bêtes, que l’on compte comme un seul adversaire. Elles font peu de mal, mais elles
+          s’attaquent d’abord à ce qui protège le groupe, comme la coque d’un navire, un cercle magique ou la concentration d’un
+          mage. Prévenez les joueurs de ce qu’elles sont en train de ronger. S’ils s’occupent d’autre chose, la protection
+          finira par céder.
         </p>
         <BookHeading>Drémora kynreeve</BookHeading>
         <p>
-          Il est fier, il a un rang, et il se présente. Il accepte volontiers un duel et respecte une parole donnée à la
-          lettre, ce qui laisse de la place aux joueurs malins. Il méprise ceux qui tirent de loin et les laisse pour la fin.
+          Le kynreeve est un officier d’Oblivion. Il est fier de son rang et il se présente avant de combattre. Si quelqu’un le
+          provoque en duel, il accepte volontiers, et il respectera à la lettre toute parole donnée, ce que des joueurs malins
+          sauront exploiter. Il méprise ceux qui lui tirent dessus de loin et les garde pour la fin.
         </p>
       </BookSection>
 
@@ -155,16 +164,19 @@ export default function Page() {
       <BookSection>
         <p>
           <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> n’apparaît en personne qu’au scénario{' '}
-          <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">Le Pylône d’Aetherius</Link>. Il ignore les provocations, frappe ceux qui travaillent sur le Pylône et se sert des rayons de la salle comme couvert. Il explique volontiers ce
-          qu’il fait, parce qu’il est certain d’avoir raison. Si deux personnages s’occupent du Pylône, donnez au groupe un ou
-          deux alliés pour tenir la ligne.
+          <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">Le Pylône d’Aetherius</Link>. Il est convaincu d’avoir
+          raison et il explique volontiers ce qu’il fait à ceux qui veulent l’écouter, même au milieu du combat. Les
+          provocations ne l’atteignent pas. Il frappe en priorité ceux qui travaillent sur le Pylône et se sert des rayons de la
+          salle comme couvert. Si deux personnages sont occupés par le Pylône, donnez au groupe un ou deux alliés pour tenir la
+          ligne.
         </p>
       </BookSection>
 
       <BookSection title="Doser une rencontre">
         <p>
-          Ces repères viennent de combats simulés avec quatre personnages au niveau attendu pour l’acte, sans soins et sans
-          décor. À table, un groupe qui prépare le terrain fait nettement mieux.
+          Pour établir ce tableau, nous avons simulé des combats avec quatre personnages au niveau attendu pour l’acte, sans
+          soins et sans décor. À votre table, un groupe qui prépare le terrain s’en sortira nettement mieux. Prenez donc ces
+          chiffres comme une indication du danger.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -222,37 +234,37 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <ul>
-          <li>
-            <strong>Le nombre compte plus que la force.</strong> Un vétéran de plus fait passer un combat difficile à un combat
-            joué à pile ou face.
-          </li>
-          <li>
-            <strong>À trois joueurs, retirez un adversaire</strong> ou confiez-leur un allié. À cinq, ajoutez un garde ou un vétéran. Un adversaire seul
-            gagne environ un quart de Santé par joueur au-delà du quatrième.
-          </li>
-          <li>
-            <strong>Enchaîner use.</strong> Deux combats faciles sans nuit entre les deux valent un combat difficile.
-          </li>
-          <li>
-            <strong>Montrez le danger.</strong> Si une rencontre se fuit, comme Larethil et son escouade dans l’acte I, les
-            joueurs doivent le comprendre avant le premier coup, et voir au moins une sortie.
-          </li>
-        </ul>
+        <p>
+          Vous remarquerez que le nombre d’adversaires compte plus que leur force. Il suffit d’ajouter un vétéran à un combat
+          difficile pour que l’issue se joue à pile ou face. Si vous n’avez que trois joueurs, retirez un adversaire ou
+          confiez-leur un allié. À cinq, ajoutez un garde ou un vétéran. Quand l’adversaire est seul, donnez-lui plutôt environ
+          un quart de Santé en plus par joueur au-delà du quatrième.
+        </p>
+        <p>
+          Tenez compte aussi de la fatigue. Deux combats faciles, sans une nuit de repos entre les deux, valent un combat
+          difficile.
+        </p>
+        <p>
+          Enfin, certaines rencontres sont faites pour être fuies, comme Larethil et son escouade dans l’acte I. Les joueurs
+          doivent le comprendre avant le premier coup, et ils doivent voir au moins une sortie. Dites-le franchement s’il le
+          faut. Un groupe qui meurt parce qu’il n’avait pas compris la situation vous en voudra, et il aura raison.
+        </p>
       </BookSection>
 
       <RuleBox label="Conseil" title="Trois questions avant chaque combat">
         <p>
-          Que veulent les adversaires, à part tuer les PJ ? À quel moment s’arrêtent-ils ? Qu’est-ce qui, dans la salle, peut
-          servir aux deux camps ? Avec ces trois réponses, un profil de quatre chiffres suffit.
+          Avant de sortir les dés, demandez-vous ce que veulent les adversaires, en dehors de tuer les personnages. Demandez-vous
+          ensuite à quel moment ils s’arrêteront. Cherchez enfin ce qui, dans la salle, pourrait servir aux deux camps. Une fois
+          que vous avez ces trois réponses, les quatre chiffres du profil vous suffiront pour mener la scène.
         </p>
       </RuleBox>
 
       <BookSection title="Habiller un profil">
         <p>
-          Dix profils couvrent toute la campagne. Pour un loup, prenez le garde et dites « crocs ». Pour un troll, prenez
-          l’officier et ajoutez-lui la peur du feu. Pour un spectre de bibliothèque, prenez le mort gardien et faites-le parler
-          à voix basse. Changez un seul chiffre à la fois, de 1 ou 2 points.
+          Dix profils suffisent pour toute la campagne, parce que l’on peut les habiller de bien des façons. Pour un loup, prenez
+          le garde et décrivez des crocs. Pour un troll, prenez l’officier et donnez-lui peur du feu. Pour le spectre d’une
+          bibliothèque, partez du mort gardien et faites-le parler à voix basse. Si vous touchez aux chiffres, n’en changez
+          qu’un à la fois, de 1 ou 2 points.
         </p>
       </BookSection>
     </BookPage>

@@ -12,56 +12,56 @@
     "act": "I",
     "location": "Puits-Maigre, auberge et cour des caravanes"
   },
-  "summary": "Il conduit six chariots entre la frontière et Sentinelle. Il juge les gens à ce qu’ils portent et à ce qu’ils essaient de cacher. Il aide volontiers, et n’oublie jamais de fixer un prix.",
-  "appearance": "Cuir de voyage couvert de poussière, écharpe à double tour, bagues en or ternies par le sable. Ses yeux comptent sans arrêt.",
-  "voix": "Voix douce. Il parle de lui à la troisième personne et finit ses phrases par un prix.",
+  "summary": "Ra’zzir conduit six chariots entre la frontière et Sentinelle depuis une vingtaine d’années. Il a commencé avec une charrette et un oncle qui le frappait, et il est très fier d’être devenu un patron que ses gens respectent. Il vend du tissu, des épices et ce qu’il a entendu en chemin. Il aide volontiers les voyageurs dans l’embarras, puisqu’un voyageur tiré d’embarras lui doit quelque chose.",
+  "appearance": "Un Khajiit d’âge mûr au pelage sable, avec un léger embonpoint dont il ne se plaint pas. Il s’habille bien, d’une veste de cuir brodée et d’une longue écharpe, mais la poussière de la route a fini par tout recouvrir. Plusieurs bagues d’or serrent ses doigts, et ses yeux verts se promènent partout pendant qu’il vous sourit.",
+  "voix": "Il parle doucement, à la troisième personne, et tourne longtemps autour de ce qu’il veut demander. « Ra’zzir ne voudrait pas être indiscret. » « On va s’arranger, mon ami, on s’arrange toujours. Vous avez déjeuné ? »",
   "personality": [
     "Rusé",
     "Prudent",
     "Généreux quand cela peut lui servir plus tard"
   ],
   "goals": [
-    "Garder sa caravane entière",
-    "Éviter les autorités",
-    "Vendre ce qu’il sait sans se faire repérer"
+    "Il veut arriver à Sentinelle avec tous ses chariots et tous ses gens.",
+    "Il évite les soldats et les douaniers, quelle que soit la couleur de leur uniforme.",
+    "Il cherche à vendre ce qu’il sait sans qu’on puisse remonter jusqu’à lui."
   ],
   "secrets": [
-    "Il a vu le cachet aux trois plumes sur des caisses, à Sentinelle.",
-    "Il sait faire voyager quelqu’un sous ses tapis, et l’a déjà fait."
+    "Il a vu le cachet aux trois plumes sur des caisses, le long des quais de Sentinelle, et a préféré ne pas poser de questions.",
+    "Il a déjà fait voyager des fugitifs sous ses tapis. Il sait comment s’y prendre et quel garde il faut payer."
   ],
   "useInPlay": [
-    "Au scénario 3, il offre le passage vers Sentinelle à qui ramène sa mule et ses livres de comptes.",
-    "Il revient dans la campagne chaque fois que les PJ ont besoin d’une route, d’une rumeur ou d’une cachette."
+    "Au scénario 3, il offre le voyage vers Sentinelle à ceux qui lui ramènent sa mule et les livres de comptes qu’elle portait.",
+    "Il peut revenir chaque fois que les personnages ont besoin d’une route, d’une rumeur ou d’un endroit où se cacher."
   ],
   "hooks": [
-    "Il propose d’escorter un chariot, de retrouver une bête ou de porter un colis sans poser de questions.",
-    "Un jour, il demandera aux PJ de cacher quelqu’un à leur tour."
+    "Il propose de petits travaux bien payés : escorter un chariot, retrouver une bête, porter un colis dont il vaut mieux ne rien savoir.",
+    "Un jour, il demandera aux personnages de cacher quelqu’un à leur tour, et il n’aimerait pas qu’ils refusent."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "client",
-      "note": "Il paie pour une chambre calme."
+      "note": "Il loue toujours la même chambre, la plus calme de l’auberge."
     },
     {
       "slug": "srifa",
       "relation": "connaît de réputation",
-      "note": "Il ne demande pas comment elle voyage si vite."
+      "note": "Il a entendu parler d’elle et se demande comment elle voyage si vite."
     },
     {
       "slug": "factor-salim-jarin",
       "relation": "associé",
-      "note": "Ils échangent des routes et des avertissements."
+      "note": "Ils travaillent ensemble depuis longtemps et se préviennent quand une route devient mauvaise."
     },
     {
       "slug": "ammar-al-rihad",
       "relation": "passager possible",
-      "note": "Un homme sous les tapis, livré à Sentinelle sans questions."
+      "note": "Il peut le conduire à Sentinelle sous ses tapis, sans lui poser de questions."
     },
     {
       "slug": "riven-sloane",
       "relation": "en affaires",
-      "note": "Ils échangent des routes et des avertissements."
+      "note": "Ils se rendent service entre gens du voyage et s’échangent des nouvelles."
     }
   ],
   "tags": [

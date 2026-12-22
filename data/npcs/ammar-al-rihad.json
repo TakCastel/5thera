@@ -11,31 +11,31 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots puis la cour"
   },
-  "summary": "Commis aux écritures chez un négociant de Sentinelle, il a noté pendant un an des achats de pièces dwemers payées bien trop cher, puis il a volé les ordres. L’Empire l’a arrêté et enfermé sans l’inscrire nulle part. Le Thalmor vient reprendre le dossier et savoir à qui Ammar a parlé.",
-  "appearance": "La quarantaine, de l’encre incrustée sous les ongles, une barbe de prisonnier. Il repère les sorties d’une pièce avant de regarder les gens.",
-  "voix": "Phrases courtes et précises, comme des lignes de compte. Il ne répète jamais un nom.",
+  "summary": "Ammar tenait les écritures d’un négociant de Sentinelle, et il aimait ce métier. Pendant un an, il a recopié des achats de pièces dwemers payées au prix de l’or, jusqu’au jour où il a volé les ordres qui les accompagnaient pour les porter à l’Empire. Il pensait bien faire. L’Empire a pris peur, l’a arrêté et l’a enfermé à Fort Brisegrès sans l’inscrire nulle part. Maintenant, le Thalmor veut reprendre les papiers et savoir à qui il en a parlé.",
+  "appearance": "Un Rougegarde d’une quarantaine d’années, que la prison a beaucoup amaigri. Il porte une chemise qui a été blanche et une barbe de plusieurs mois qu’il gratte sans arrêt, parce qu’il s’est toujours rasé. Il a un visage doux, des yeux cernés, et il se tient un peu voûté, comme les gens qui ont passé leur vie à un pupitre.",
+  "voix": "Il parle vite et bien, avec le vocabulaire d’un homme qui a lu, puis il s’excuse d’avoir été trop long. « Attendez, je reprends dans l’ordre, sinon vous n’allez rien comprendre. » « Pardon. Vous disiez ? »",
   "personality": [
-    "Maître de lui",
+    "Scrupuleux",
     "Méfiant",
     "Tenu par le sens du devoir"
   ],
   "goals": [
-    "Rester en vie assez longtemps pour transmettre ce qu’il sait",
-    "Empêcher le Domaine de récupérer ses preuves"
+    "Il veut transmettre ce qu’il sait à quelqu’un qui en fera quelque chose, et il aimerait rester en vie jusque-là.",
+    "Il veut empêcher le Domaine de récupérer ses preuves, même si cela doit lui coûter la liberté."
   ],
   "secrets": [
-    "Le dossier relie des achats de pièces dwemers à un chantier sur la côte d’Alinor.",
-    "Il connaît deux contacts sûrs : Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle.",
-    "Il porte la moitié d’une taille de caravanier en os. Un contact la reconnaîtra."
+    "Le dossier montre que les pièces dwemers partent toutes vers un même chantier, sur la côte d’Alinor. Il ignore ce qu’on y construit.",
+    "Il connaît deux personnes de confiance, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle. Il leur a surtout écrit et ne les a presque jamais vues.",
+    "Il cache dans sa manche la moitié d’une taille en os, un bâtonnet fendu dont se servent les caravaniers pour se reconnaître. Son contact saura ce que c’est."
   ],
   "useInPlay": [
-    "Au scénario 1, il oblige les PJ à choisir entre l’homme, le dossier et leur propre peau.",
-    "Au scénario 3, s’il est là, il donne les deux contacts de l’acte II. Il part ensuite caché dans la caravane de Ra’zzir.",
-    "S’il est pris, il lance la taille d’os aux PJ. S’rifa ou Riven Sloane donne alors les noms."
+    "Au scénario 1, il est à genoux au milieu de la cour, et les joueurs doivent décider s’ils prennent des risques pour un inconnu. Il leur crie lui-même de sauver plutôt le dossier.",
+    "Au scénario 3, s’il est là, il raconte toute son histoire et donne les deux contacts de l’acte II. Il quitte ensuite la région caché dans la caravane de Ra’zzir.",
+    "S’il est pris, il a le temps de lancer sa taille d’os aux personnages. C’est alors S’rifa ou Riven Sloane qui leur donnera les noms."
   ],
   "hooks": [
-    "Prisonnier, il est emmené vers Alinor, et les PJ peuvent vouloir le retrouver.",
-    "Libre, il peut envoyer un message à l’acte II, avec un détail qui lui est revenu."
+    "Prisonnier, il est emmené vers Alinor. Des joueurs qui s’en veulent de l’avoir laissé peuvent chercher à le retrouver.",
+    "Libre, il peut leur écrire pendant l’acte II pour leur signaler un détail des factures qui lui est revenu en mémoire."
   ],
   "connections": [
     {
@@ -46,17 +46,17 @@
     {
       "slug": "captain-rorik-varo",
       "relation": "détenu de",
-      "note": "Gardé hors registre, sur ordre."
+      "note": "Le capitaine avait l’ordre de le garder sans l’inscrire sur les registres."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "passager de",
-      "note": "S’il survit, il quitte la région sous ses tapis."
+      "note": "S’il survit, il quitte Puits-Maigre caché sous ses tapis."
     },
     {
       "slug": "operative-elyndor",
       "relation": "visé par lui",
-      "note": "Il a entendu sa voix derrière la porte. Cela suffit à le condamner."
+      "note": "Ammar a entendu sa voix derrière une porte, et l’agent le sait."
     }
   ],
   "tags": [

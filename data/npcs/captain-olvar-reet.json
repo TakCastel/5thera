@@ -11,41 +11,41 @@
     "act": "III",
     "location": "Port d’Anvil, sur la Côte d’Or"
   },
-  "summary": "Un officier compétent qui n’a pas dormi depuis trois jours. Olvar distribue des tâches, parce qu’un homme occupé a moins peur. On lui a ordonné de protéger un entrepôt avant les quais, et il ne le digère pas.",
-  "appearance": "Cuirasse piquée par le sel, gantelets fendus, étui à cartes taché de suie. Il compte ses hommes du regard sans s’en rendre compte.",
-  "voix": "Il parle par consignes et ne félicite jamais. Quand il est content, il donne une tâche plus difficile.",
+  "summary": "Olvar commande le port d’Anvil. C’est un officier sorti du rang, solide et estimé, qui connaît ses hommes par leur nom et leurs familles aussi, puisque beaucoup sont du quartier. Il réclame des renforts depuis le printemps. On lui a répondu en lui ordonnant de protéger un entrepôt avant tout le reste, sans lui dire pourquoi, et il en est furieux. Le jour de l’attaque, il ne pense qu’à une chose, gagner assez de temps pour que les familles passent les remparts.",
+  "appearance": "Olvar a la cinquantaine, il est épais et un peu voûté. Sa cuirasse est piquée de rouille à cause de l’air marin et il a jeté un manteau de pêcheur par-dessus. Il a la barbe grise, le teint rouge et les yeux gonflés de quelqu’un qui dort trois heures par nuit.",
+  "voix": "Il parle fort, par phrases simples, et tutoie ses soldats. Il oublie parfois qu’il s’adresse à des civils. « Qui a mangé ? Personne ? Alors on mange, et après je vous explique. »",
   "personality": [
     "Direct",
     "Sans illusions",
     "Protecteur à sa manière"
   ],
   "goals": [
-    "Tenir le port le temps d’évacuer les familles",
-    "Empêcher son escouade de se débander",
-    "Comprendre ce que contient l’entrepôt numéro 7"
+    "Il veut tenir le port assez longtemps pour évacuer les familles.",
+    "Il cherche à empêcher son escouade de se débander, car la plupart de ses hommes n’ont jamais vu une bataille.",
+    "Il aimerait enfin savoir ce que contient l’entrepôt numéro 7."
   ],
   "secrets": [
-    "Ses ordres écrits font passer l’entrepôt avant la population. Il garde le papier sur lui, au cas où on lui demanderait des comptes.",
-    "Il a repéré des équipes aldmeri qui se déplacent sans rapport avec la bataille."
+    "Ses ordres écrits font passer l’entrepôt avant la population. Il les garde sur lui, pour pouvoir les montrer si on lui demande un jour des comptes.",
+    "Il a remarqué que certaines équipes aldmeri se déplacent sans s’occuper de la bataille, et il ne sait pas encore quoi en penser."
   ],
   "useInPlay": [
-    "Il propose aux PJ deux missions dans la même bataille : la porte ou les balistes.",
-    "S’il survit, il leur sert de contact dans la Légion."
+    "Au scénario 9, il propose aux personnages de tenir la porte ou de saboter les balistes, et il les laisse vraiment choisir.",
+    "S’il survit, il devient leur contact dans la Légion et ne leur refusera pas grand-chose."
   ],
   "hooks": [
-    "Un bon conseil sur ses défenses, la veille, et il laisse les PJ approcher de l’entrepôt.",
-    "Après la bataille, il signe un ordre de mission qui ouvre les portes militaires."
+    "Si on lui donne un bon conseil sur ses défenses la veille de l’attaque, il le suit, et son escouade commence la bataille avec 1 Moral de plus.",
+    "Après la bataille, il signe un ordre de mission qui ouvre au groupe les portes des bâtiments militaires."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
       "relation": "reçoit ses ordres de",
-      "note": "Il obéit, puis il écrit ce qu’il en pense."
+      "note": "Il lui obéit, puis il lui écrit pour lui expliquer pourquoi l’ordre était mauvais."
     },
     {
       "slug": "sergeant-dalia-cassia",
       "relation": "compte sur",
-      "note": "Elle garde les gens debout quand la peur gagne."
+      "note": "Il lui confie l’escouade quand il doit s’absenter, parce que les hommes la suivent sans qu’elle ait à crier."
     }
   ],
   "tags": [

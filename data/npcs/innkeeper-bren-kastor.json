@@ -10,46 +10,46 @@
     "act": "II",
     "location": "Grande ville (auberge de la Lanterne sourde)"
   },
-  "summary": "Il a survécu en choisissant ce qu’il préférait ne pas savoir. Bren négocie tout, y compris les services qu’il demande, et garde sa meilleure chambre pour les gens discrets.",
-  "appearance": "Tablier taché de ragoût, mains sûres. Il regarde entrer les ennuis comme d’autres regardent le ciel.",
-  "voix": "Posé, un peu bourru. Il parle en essuyant quelque chose et s’arrête d’essuyer quand c’est grave.",
+  "summary": "Bren a acheté la Lanterne sourde il y a vingt ans avec sa prime de soldat, et l’auberge est toute sa vie. Il a pour principe de ne pas se mêler des affaires des clients. Cela lui a évité des ennuis, mais il s’est aussi aperçu trop tard que quelqu’un payait pour connaître les nouveaux venus. Il n’a rien dit. Maintenant qu’on vole chez lui, il se demande si les deux choses sont liées, et il préférerait qu’un autre que lui pose la question.",
+  "appearance": "C’est un Impérial massif, qui approche des soixante ans, avec un gros ventre et des avant-bras de bûcheron. Son tablier porte les taches du ragoût de la veille. Il a le visage rougeaud, une moustache grise, et l’air inquiet d’un homme qui refait ses comptes chaque soir.",
+  "voix": "Il est posé, un peu bourru, et il parle de nourriture quand il est mal à l’aise. « Asseyez-vous donc, il reste du ragoût. Pour l’autre chose, on verra quand la salle sera vide. » Il ne hausse le ton que pour appeler Pip.",
   "personality": [
     "Pratique",
     "Prudent",
     "Gentil, à ses conditions"
   ],
   "goals": [
-    "Garder son auberge ouverte",
-    "Éviter la garde",
-    "Protéger ses habitués"
+    "Il veut garder son auberge ouverte.",
+    "Il ne veut pas voir la garde chez lui, car ses clients ne reviendraient pas.",
+    "Il tient à protéger ses habitués, et Pip en premier."
   ],
   "secrets": [
-    "Quelqu’un paie pour des ragots sur les nouveaux venus. Il l’a su tard et n’a rien dit.",
-    "Sa porte de derrière sert à des rendez-vous qu’il n’a jamais autorisés."
+    "Il a découvert que quelqu’un payait pour des renseignements sur les nouveaux venus, et il n’a prévenu personne.",
+    "Des gens se donnent rendez-vous par sa porte de derrière, et il n’a jamais osé s’en mêler."
   ],
   "useInPlay": [
-    "Il offre le gîte, et le travail B.",
-    "Si les PJ règlent l’affaire sans bruit, il leur garde une chambre qui n’apparaît pas dans ses comptes."
+    "Il loge les personnages au scénario 4, puis leur demande d’enquêter chez lui au scénario 5.",
+    "Si l’affaire est réglée sans bruit, il leur garde une chambre qui n’apparaît pas dans ses comptes."
   ],
   "hooks": [
-    "Il propose une chambre, le couvert et cinquante septims pour une enquête discrète.",
-    "Il peut envoyer les PJ chez Nahla s’ils ont manqué Pip."
+    "Il offre une chambre, les repas et cinquante septims à ceux qui trouveront discrètement le voleur.",
+    "Il peut envoyer les personnages chez Nahla s’ils n’ont pas croisé Pip."
   ],
   "connections": [
     {
       "slug": "tavern-runner-pip",
       "relation": "l’emploie",
-      "note": "Il lui garde toujours un bol de soupe."
+      "note": "Il l’emploie comme coursier et lui garde toujours un bol de soupe."
     },
     {
       "slug": "thief-kesta-rook",
       "relation": "volé par elle",
-      "note": "Il la prend pour une cliente timide."
+      "note": "Elle vole ses clients. Il la prend pour une jeune fille timide et la nourrit."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
       "relation": "la connaît",
-      "note": "Ses clients viennent boire chez lui avant de se décider."
+      "note": "Il la connaît bien, car les gens viennent boire chez lui avant d’oser aller chez elle."
     }
   ],
   "scenarios": [

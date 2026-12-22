@@ -11,54 +11,52 @@
     "act": "III",
     "location": "La cale sèche du bastion"
   },
-  "summary": "Sur le chantier, il vérifie les pièces et signe les bons. Il sabote de la même façon, par petites corrections : une plaque décalée, une pince affaiblie, un glyphe à l’envers. Il laissera partir le vaisseau, car il veut qu’il se perde dans le Vide, loin de tout témoin.",
-  "appearance": "Manchettes impeccables dans un lieu couvert d’huile. Des gestes soigneux. Il signe de la main droite, mais tout le reste lui vient de la gauche.",
+  "summary": "Lucan contrôle les pièces du chantier et signe les bons. Il avait onze ans quand la Cité impériale a été mise à sac, et il en a retiré l’idée que chaque fois que l’Empire résiste, ce sont les gens des rues qui paient. Il croit sincèrement que le Numidium suivra le vaisseau dans le ciel et laissera Tamriel tranquille. Il abîme donc le navire par petites touches, avec une plaque décalée ou un glyphe tracé à l’envers, pour qu’il décolle normalement et se perde dans le Vide. Il aime bien les gens qui vont mourir à bord, et il dort mal.",
+  "appearance": "C’est un homme d’une quarantaine d’années, de taille moyenne, au visage rond et avenant. Il est rasé de près, bien peigné, et sa chemise claire reste propre au milieu d’ouvriers couverts d’huile, ce dont tout le monde plaisante. Il signe de la main droite, mais il attrape, range et trace les glyphes de la gauche.",
   "personality": [
     "Serviable",
     "Patient",
     "Convaincu d’avoir raison"
   ],
   "goals": [
-    "Envoyer le vaisseau à sa perte sans qu’on cherche un coupable",
-    "Éviter toute confrontation",
-    "Disparaître dans l’administration"
+    "Il veut que le vaisseau parte et ne revienne pas, sans que personne songe à chercher un coupable.",
+    "Une fois le navire en route, il compte retourner dans l’administration et y mener une vie tranquille."
   ],
   "secrets": [
-    "L’agent Vaelor lui fournit laissez-passer et consignes.",
-    "Au scénario 8, il achetait déjà des listes de visiteurs au greffier Tullus Adrio.",
-    "Il croit sincèrement que le Numidium suivra le vaisseau jusqu’au ciel.",
-    "Il commet de petites erreurs volontaires pour savoir qui surveille.",
-    "Ses papiers mentionnent un Oiseau du soleil prêt à quitter Alinor."
+    "L’agent Vaelor lui fournit les laissez-passer, l’argent et les consignes.",
+    "Au scénario 8, c’est lui qui achetait les listes de visiteurs au greffier Tullus Adrio.",
+    "Il commet de temps en temps une petite erreur volontaire, pour savoir qui surveille vraiment.",
+    "Ses papiers parlent d’un Oiseau du soleil prêt à quitter Alinor."
   ],
   "useInPlay": [
-    "Montrez-le aimable et utile dès la première scène du scénario 11.",
-    "Faites-lui attraper un objet de la main gauche devant les joueurs, sans le souligner.",
-    "Deux indices sur trois suffisent à le désigner."
+    "Montrez-le aimable et utile dès la première visite du chantier, au scénario 11, pour que les joueurs l’aiment bien.",
+    "Faites-lui attraper un objet de la main gauche devant eux, sans insister.",
+    "Deux des trois indices suffisent pour savoir qu’on cherche un gaucher."
   ],
   "hooks": [
-    "Pris, il permet de réparer une avarie et annonce la venue de Vaelion Sul.",
-    "En fuite, il reparaît à l’épilogue, fonctionnaire apprécié."
+    "S’il est pris, le groupe peut réparer une avarie et apprend que Vaelion Sul est en route pour Masser.",
+    "S’il s’enfuit, on le retrouve à l’épilogue, devenu un fonctionnaire apprécié de tous."
   ],
   "connections": [
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "l’a berné",
-      "note": "Un laissez-passer du bastion et un air pressé ont suffi pour examiner la bride."
+      "note": "Lucan s’est présenté avec un laissez-passer du bastion et a pu examiner la bride la veille du passage du groupe."
     },
     {
       "slug": "aide-caeso-vibius",
       "relation": "recruté puis arrêté par lui",
-      "note": "Caeso l’a embauché. Il ne se le pardonnera pas."
+      "note": "Caeso l’a embauché après avoir vérifié ses références, et il s’en veut beaucoup."
     },
     {
       "slug": "agent-vaelor",
       "relation": "informateur",
-      "note": "Ils ne se sont vus qu’une fois, dans une salle d’attente."
+      "note": "Ils ne se sont vus qu’une fois. Tout le reste est passé par des lettres."
     },
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "le laisse accuser",
-      "note": "Les habitudes nocturnes d’Helvion lui rendent service."
+      "note": "Il laisse les soupçons se porter sur Helvion, dont les habitudes nocturnes l’arrangent bien."
     }
   ],
   "tags": [
@@ -72,9 +70,9 @@
     "attaque": 12,
     "sante": 10,
     "degats": "1d6",
-    "note": "Évite le combat. Se bat au milieu des conduites, où un sort raté blesse tout le monde."
+    "note": "Il évite le combat. S’il y est forcé, il se bat au milieu des conduites, où un sort raté blesse tout le monde."
   },
-  "voix": "Un ton de rapport, toujours aimable. Il s’excuse avant de contredire.",
+  "voix": "Il est aimable et un peu administratif, et il s’excuse avant de contredire quelqu’un. « Pardon, je crois qu’il manque une ligne sur ce bon. Ce n’est rien, je m’en occupe. » Une fois démasqué, il garde exactement le même ton.",
   "scenarios": [
     "act-iii/dawn-of-cyrodiil",
     "act-iv/resolution-activation-or-failure"
