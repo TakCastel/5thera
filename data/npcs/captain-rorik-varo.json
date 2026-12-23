@@ -10,52 +10,52 @@
     "act": "I",
     "location": "Fort Brisegrès, bureau du capitaine"
   },
-  "summary": "Varo est à genoux devant son poêle, en chemise de nuit sous sa cuirasse, et il brûle ses dossiers. Il commande Fort Brisegrès, la prison de montagne où sont enfermés les personnages. Ses trente soldats attendent leur solde depuis quatre mois, et des Hauts-Elfes sont en train de les tuer dans la cour.\n\nIl devine la raison de l’attaque. On lui avait ordonné de cacher un prisonnier, Ammar al-Rihad, sans question. Au scénario 1, quand les personnages poussent sa porte, il lui faut des coupables, et il les a sous la main.",
-  "appearance": "Grand et lourd, la cinquantaine passée, il a les yeux rouges de fumée. Tiré du lit par l’alarme, il a bouclé une sangle sur deux.",
-  "voix": "Il hurle, s’entend hurler et continue tout bas. « Dehors ! Non. Restez, et poussez cette armoire devant la porte. Qui êtes-vous ? »",
+  "summary": "Le capitaine Rorik Varo commande Fort Brisegrès, la prison de montagne où les personnages sont détenus au début de la campagne. Il dispose de trente soldats, privés de solde depuis quatre mois, et s’était vu ordonner de cacher un prisonnier, Ammar al-Rihad, sans poser de questions.\n\nAu scénario 1, les Hauts-Elfes attaquent le fort, et Varo en devine la raison. Les personnages le trouvent dans son bureau, occupé à brûler ses archives. Il les soupçonne d’abord d’avoir aidé les assaillants à entrer. Selon leur conduite, il devient un allié de circonstance ou envoie ses hommes à leur poursuite.",
+  "appearance": "Varo est un Impérial grand et lourd, âgé de plus de cinquante ans. Tiré du lit par l’alarme, il porte une cuirasse mal sanglée par-dessus sa chemise de nuit, et la fumée lui a rougi les yeux.",
+  "voix": "Varo crie, s’en aperçoit et poursuit à voix basse. Il donne des ordres contradictoires sous l’effet de la peur. « Dehors ! Non. Restez, et poussez cette armoire devant la porte. »",
   "personality": [
-    "Pratique",
+    "Pragmatique",
     "Brutal quand il a peur",
-    "Honnête, si on lui en laisse le temps"
+    "Honnête si on lui laisse le temps de réfléchir"
   ],
   "goals": [
-    "Sauver le plus de soldats possible est sa seule idée claire.",
-    "Il exige de savoir qui était Ammar et pourquoi son fort en meurt.",
-    "L’armée lui demandera des comptes. S’il ne croit pas les personnages, il les accusera d’avoir ouvert aux Hauts-Elfes."
+    "Varo veut avant tout sauver le plus grand nombre possible de ses soldats.",
+    "Il cherche à savoir qui était Ammar et pourquoi son fort a été attaqué.",
+    "Il devra rendre des comptes à l’armée. S’il ne croit pas les personnages, il les accuse d’avoir ouvert le fort aux Hauts-Elfes."
   ],
   "secrets": [
-    "Sur sa table, une lettre a échappé au feu. Le conseiller Daro, un homme puissant de la capitale, lui ordonne d’y cacher Ammar. Elle prouve que l’Empire savait, et que Varo n’a fait qu’obéir.",
-    "On lui a refusé des renforts quatre fois, et il a gardé la nouvelle pour lui."
+    "Une lettre a échappé aux flammes. Le conseiller Daro, un homme influent de la capitale, y ordonne à Varo de cacher Ammar. Elle prouve que l’Empire connaissait l’affaire et que Varo n’a fait qu’obéir.",
+    "On lui a refusé des renforts à quatre reprises, et il l’a caché à ses hommes."
   ],
   "useInPlay": [
-    "Son bureau occupe la tour sud, qui s’écroule au quatrième cran de l’horloge du fort. Passé ce moment, sa scène est perdue.",
-    "Un jet de Discours DD 12 le convainc de leur innocence, avec +2 s’ils montrent le cachet du « dossier », les papiers que cherchent les Hauts-Elfes. Il leur confie alors la lettre, couvre leur fuite avec ses archers et interdit à ses soldats de les poursuivre.",
-    "En cas d’échec, de vol, ou s’ils ne passent pas le voir, quatre de ses hommes leur courent après au scénario 2."
+    "Son bureau occupe la tour sud, qui s’effondre lorsque l’horloge du fort atteint 4 crans. Les personnages ne peuvent plus le rencontrer ensuite.",
+    "Un personnage peut le convaincre de leur innocence en réussissant un jet de Discours DD 12, avec un bonus de +2 s’il lui montre le cachet du dossier, les documents que recherchent les Hauts-Elfes. Varo confie alors la lettre au groupe, couvre sa fuite avec ses archers et interdit à ses soldats de le poursuivre.",
+    "Si le jet échoue, si les personnages le volent ou s’ils ne le rencontrent pas, quatre de ses hommes les poursuivent au scénario 2."
   ],
   "hooks": [
-    "La lettre ressert au scénario 8. Contre elle, Daro accepte de s’allier sans jet. La légate Serena, une générale tenue à l’écart de l’affaire, y gagne une bonne raison de les aider, et le groupe +2.",
-    "Au scénario 8, Varo est en prison pour la perte de son fort. Si on raconte à Serena la vérité sur l’attaque, il est libre le soir même."
+    "La lettre peut servir au scénario 8. En échange, Daro accepte de s’allier au groupe sans jet. Présentée à la légate Serena, une générale à qui l’affaire a été dissimulée, elle donne un bonus de +2.",
+    "Au scénario 8, Varo est emprisonné pour la perte de son fort. Si les personnages racontent à Serena la vérité sur l’attaque, il est libéré le soir même."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
-      "relation": "elle attaque son fort",
-      "note": "Ses sentinelles sont mortes avant l’alerte. Il ne connaît pas encore le nom de cette officière."
+      "relation": "l’officière qui attaque son fort",
+      "note": "Ses sentinelles ont été tuées avant de pouvoir donner l’alerte. Il ne connaît pas encore le nom de Larethil."
     },
     {
       "slug": "ammar-al-rihad",
-      "relation": "il le garde prisonnier",
-      "note": "Aucun registre ne mentionne ce détenu, sur ordre."
+      "relation": "son prisonnier",
+      "note": "Conformément aux ordres reçus, aucun registre ne mentionne ce détenu."
     },
     {
       "slug": "sergeant-dalia-cassia",
-      "relation": "elle est sous ses ordres",
-      "note": "Le fort tient debout grâce à elle. Il ne le lui a jamais dit."
+      "relation": "sa subordonnée",
+      "note": "Le bon fonctionnement du fort repose sur elle, mais il ne le lui a jamais dit."
     },
     {
       "slug": "warden-brolin",
-      "relation": "il est sous ses ordres",
-      "note": "Tout le monde sait que ce geôlier se fait payer par les prisonniers. Varo n’a personne d’autre."
+      "relation": "son subordonné",
+      "note": "Varo sait que ce geôlier se fait payer par les prisonniers, mais n’a personne pour le remplacer."
     }
   ],
   "tags": [

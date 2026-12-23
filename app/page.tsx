@@ -1,7 +1,9 @@
 import Link from 'next/link'
+import { BookHeading } from '@/components/BookHeading'
 import { BookPage } from '@/components/BookPage'
 import { BookSection } from '@/components/BookSection'
 import { Hero } from '@/components/Hero'
+import { RuleBox } from '@/components/RuleBox'
 
 export default function Page() {
   return (
@@ -11,7 +13,7 @@ export default function Page() {
         art="home"
         eyebrow="Jeu de rôle dans l’univers des Elder Scrolls"
         title="Au-delà de Nirn"
-        subtitle="Une campagne de jeu de rôle dans le monde de Skyrim, d’une prison de montagne jusqu’à la lune."
+        subtitle="Une campagne en quinze scénarios, d’une prison de montagne jusqu’à la lune."
       />
 
       <div className="mb-10 flex flex-wrap gap-3">
@@ -22,94 +24,93 @@ export default function Page() {
           Lire les règles
         </Link>
         <Link href="/campagne" className="ui-button">
-          Je suis le maître du jeu
+          Maître du jeu
         </Link>
       </div>
 
-      <BookSection>
+      <BookSection title="Introduction">
         <p>
-          Deux lunes se lèvent chaque soir au-dessus de Tamriel, le continent de cette histoire. La plus grande est rouge, elle s’appelle Masser, et l’Empire des hommes y envoyait autrefois des navires volants. Ces voyages demandaient tant de magie qu’on a dû y renoncer, et aujourd’hui, l’Empire n’arrive même plus à garder ses routes.
+          Au-delà de Nirn est une campagne de jeu de rôle, c’est-à-dire une longue aventure que l’on joue à plusieurs, autour d’une table, en une quinzaine de soirées. Ce site contient tout ce qu’elle demande : les règles du jeu, la description du monde, la création des personnages et les quinze scénarios destinés au maître du jeu.
         </p>
         <p>
-          Il y a soixante ans, les Hauts-Elfes ont failli l’écraser. Pour obtenir la paix, il leur a cédé des terres et il a interdit à son propre peuple de prier Talos, son dieu le plus aimé. Depuis, on le prie la nuit, dans les caves. Pendant ce temps, le Thalmor, le parti au pouvoir chez les Hauts-Elfes, rachète en secret les machines des Dwemers, un peuple disparu depuis des millénaires, et personne ne sait ce qu’il construit avec.
+          L’histoire se déroule dans le monde des jeux vidéo The Elder Scrolls, dont le plus connu est Skyrim. C’est un monde médiéval où la magie existe, où des ruines abritent des machines plus vieilles que les royaumes et où deux lunes éclairent la nuit. Il n’est pas nécessaire d’avoir joué à ces jeux.
+        </p>
+
+        <BookHeading>L’aventure</BookHeading>
+        <p>
+          Les personnages sont prisonniers d’une forteresse isolée dans les montagnes. Une nuit, des soldats venus d’un royaume voisin l’attaquent, avec l’ordre de ne laisser aucun témoin. Les personnages profitent de l’assaut pour s’évader, et leurs poursuivants ne tardent pas à retrouver leurs traces.
         </p>
         <p>
-          Et puis, il y a vous, enfermé à Fort Brisegrès, une prison perdue dans la montagne. Cette nuit, le Thalmor attaque le fort et massacre les gardes et les prisonniers. Si vous arrivez à sortir, il vous poursuivra à travers tout le continent. En chemin, vous découvrirez que le seul moyen de l’arrêter se trouve sur Masser, et il vous faudra reprendre la route des anciens navires.
+          Au cours de leur fuite, ils découvrent la raison de cette attaque. La faction qui l’a ordonnée reconstruit en secret une arme ancienne, assez puissante pour décider seule de l’issue d’une guerre. Le moyen de l’arrêter se trouve sur la plus grande des deux lunes. Pour l’atteindre, les fugitifs doivent réunir des alliés, retrouver un savoir perdu et construire un navire capable de quitter le monde.
         </p>
         <p>
-          Nirn est le nom de ce monde, d’où le titre de la campagne. On y joue autour d’une table, avec des dés, de trois à six personnes en comptant le maître du jeu, le narrateur de l’histoire.
+          Ce monde s’appelle Nirn, et il donne son titre à la campagne.
         </p>
       </BookSection>
 
-      <BookSection title="Qui vous serez dans cette histoire">
+      <BookSection title="Qu’est-ce qu’un jeu de rôle ?">
         <p>
-          Quand la première partie commence, votre personnage dort déjà en prison, et c’est vous qui décidez pourquoi. Il a pu voler un cheval, prier Talos devant le mauvais voisin, ou être arrêté à la place d’un autre. Les gardes lui ont pris ses affaires, et ses compagnons de cellule sont les personnages de vos amis.
+          Dans un jeu de rôle, les participants racontent une histoire ensemble. Chaque joueur interprète un seul personnage, dont il décide les actes et les paroles. L’un des participants tient une place différente, celle du maître du jeu, ou MJ. Il décrit les lieux, joue tous les autres habitants du monde et applique les règles.
         </p>
         <p>
-          Vous choisissez aussi son peuple, et l’accueil des gens en dépend beaucoup. Les Rougegardes, par exemple, sont des humains de Lenclume, un pays désertique. Ils ont continué la guerre sans l’Empire et chassé les Hauts-Elfes de chez eux. Un personnage rougegarde y trouvera facilement un toit. Un Haut-Elfe est peut-être un fugitif, chassé par le Thalmor avec toute sa famille, mais personne ne le devine, et beaucoup de portes se fermeront à son arrivée.
+          La partie prend la forme d’une conversation. Le MJ expose une situation, les joueurs annoncent ce que font leurs personnages, et le MJ décrit ce qui en résulte. Lorsqu’une action peut échouer et que cet échec aurait des conséquences, le joueur lance un dé à vingt faces, y ajoute la compétence de son personnage et compare le total à un degré de difficulté, ou DD. Plus l’action est difficile, plus ce nombre est élevé.
         </p>
         <p>
-          Si vous n’avez pas d’idée, la page <Link href="/creation-kit">Créer un personnage</Link> vous guide pas à pas et vous propose une histoire toute prête. Comptez un quart d’heure.
+          Personne ne gagne ni ne perd la partie. Les joueurs forment un groupe qui poursuit un but commun, et le MJ n’est pas leur adversaire. Les choix du groupe modifient la suite de l’histoire, et un allié sauvé ou abandonné dans un scénario peut reparaître plusieurs soirées plus tard.
         </p>
-      </BookSection>
 
-      <BookSection title="À quoi ressemble une partie">
-        <p>
-          Chaque joueur s’occupe d’un seul personnage et décide de ses actions. Le maître du jeu, ou MJ, décrit les lieux et joue tous les autres personnages. Voici un petit morceau de partie, inventé pour l’exemple, où Louise joue Hilde, une Nordique, et Bastien joue Dro’zhan, un homme-chat.
-        </p>
-        <p>
-          <b>Le MJ.</b> « Il neige et l’auberge est pleine. La porte s’ouvre, et deux justiciers du Thalmor entrent en robe noire. Ils cherchent des fidèles de Talos. Ils vont de table en table et demandent très poliment à voir les amulettes des clients. Votre table est la prochaine. Qu’est-ce que vous faites ? »
-        </p>
-        <p>
-          <b>Louise.</b> « Hilde a une amulette de Talos. Je la décroche et je la laisse tomber dans ma soupe. »
-        </p>
-        <p>
-          <b>Le MJ.</b> « Avec tout ce monde, on pourrait te voir. Lance le dé à vingt faces et ajoute ta Furtivité. Il te faut 12. »
-        </p>
-        <p>
-          <b>Louise.</b> « J’ai fait 7, et j’ai 2 en Furtivité. Ça fait 9. »
-        </p>
-        <p>
-          <b>Le MJ.</b> « Il te manque trois points. C’est tout près, alors tu réussis quand même, mais il t’arrive un petit ennui. Les justiciers n’ont rien remarqué. Ton voisin de table, lui, a reçu de la soupe dans la barbe, et il a vu l’amulette couler au fond de ton bol. »
-        </p>
-        <p>
-          <b>Bastien.</b> « Dro’zhan ramasse le bol de Hilde et tend le sien au voisin. “Prends ma soupe, l’ami. Tu n’as rien vu.” »
-        </p>
-        <p>
-          <b>Le MJ.</b> « Il accepte ta soupe sans te quitter des yeux. Tu as maintenant l’amulette devant toi, et l’un des justiciers vient de s’arrêter derrière ta chaise. »
-        </p>
-        <p>
-          La suite dépend de la réponse de Louise et de Bastien, et le MJ ne la connaît pas plus qu’eux.
-        </p>
-      </BookSection>
-
-      <BookSection title="Ce qu’on raconte sur les deux lunes">
-        <p>
-          À côté de Masser, les habitants de Tamriel voient Secunda, une lune plus petite et toute pâle.
-        </p>
-        <p>
-          Les Khajiits, le peuple des hommes-chats, prient les deux lunes. Chez eux, la forme des lunes le jour d’une naissance décide du corps de l’enfant. La plupart ont la taille d’un humain, mais certains restent petits comme des chats, et d’autres sont assez forts pour porter un cavalier. Alors, avant chaque naissance, toute la famille surveille le ciel.
-        </p>
-        <p>
-          Il y a plus d’un siècle, les lunes ont disparu pendant deux ans. À leur retour, le Thalmor a déclaré que c’était grâce à lui. Beaucoup de Khajiits l’ont cru et lui en sont encore reconnaissants. D’autres se demandent comment il pouvait en être aussi sûr.
-        </p>
-        <p>
-          Entre Nirn et les lunes s’étend un grand espace noir, le Vide. Les explorateurs de l’Empire, les Mananautes, devaient s’y préparer longtemps, car un esprit humain le supporte très mal. Bien avant eux, des Elfes avaient déjà volé jusque dans le ciel, et la page <Link href="/univers/histoire">Histoire</Link> raconte leurs voyages.
-        </p>
+        <RuleBox label="Exemple" title="Un moment de jeu">
+          <p>
+            Louise joue Hilde, une guerrière du nord. Bastien joue Dro’zhan, un voleur du peuple des hommes-chats. Leurs personnages dînent dans une auberge.
+          </p>
+          <p>
+            <strong>Le MJ.</strong> « Deux soldats entrent. Ils cherchent des fidèles de Talos, un dieu interdit, et fouillent les clients table après table. La vôtre est la prochaine. Que faites-vous ? »
+          </p>
+          <p>
+            <strong>Louise.</strong> « Hilde porte une amulette de Talos. Je la glisse dans ma botte. »
+          </p>
+          <p>
+            <strong>Le MJ.</strong> « Fais un jet de Furtivité, DD 12. »
+          </p>
+          <p>
+            <strong>Louise.</strong> « J’ai obtenu 7 au dé, et 2 en Furtivité. Cela fait 9. »
+          </p>
+          <p>
+            <strong>Le MJ.</strong> « Il te manque 3 points. L’action réussit, avec une complication. Les soldats n’ont rien vu, mais ton voisin de table a suivi ton geste, et il te regarde fixement. »
+          </p>
+          <p>
+            <strong>Bastien.</strong> « Dro’zhan se penche vers lui et pose une pièce d’or devant son verre. »
+          </p>
+          <p>
+            Lorsqu’il manque de 1 à 4 points pour atteindre le DD, l’action réussit malgré tout, mais entraîne une complication. Au-delà, elle échoue.
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Ce qu’il faut pour jouer">
         <p>
-          Prévoyez des crayons, du papier et un jeu de dés de jeu de rôle, avec des dés à 4, 6, 8, 10 et 20 faces. Un seul jeu suffit pour toute la table. Vous n’avez pas besoin de connaître les jeux vidéo The Elder Scrolls, car on vous explique le monde au fur et à mesure.
+          La campagne est conçue pour trois à six participants, maître du jeu compris. Le matériel se limite à des crayons, du papier, une fiche par personnage et un jeu de dés à 4, 6, 8, 10 et 20 faces, que toute la table peut partager.
         </p>
         <p>
-          La campagne compte quinze scénarios, à jouer dans l’ordre. Chacun dure de trois à cinq heures, donc une bonne soirée. Si quinze soirées vous font peur, on peut s’arrêter après la septième. L’histoire a alors une fin, mais vos personnages n’iront pas sur la lune.
+          Les quinze scénarios se jouent dans l’ordre. Chacun dure de trois à cinq heures, soit une soirée. Un groupe qui souhaite une campagne plus courte peut s’arrêter après le septième, qui offre une première conclusion à l’histoire. Le voyage vers la lune occupe la seconde moitié.
+        </p>
+      </BookSection>
+
+      <BookSection title="Par où commencer">
+        <BookHeading>Les joueurs</BookHeading>
+        <p>
+          Chaque joueur commence par <Link href="/creation-kit">créer son personnage</Link>. L’assistant le guide étape par étape et lui propose au besoin une histoire toute prête. Il faut compter un quart d’heure. Le personnage est déjà en prison au début de l’aventure, et son joueur décide de ce qui l’y a conduit : un vol, une prière à un dieu interdit ou une erreur des juges.
         </p>
         <p>
-          Si vous êtes joueur, commencez par créer votre personnage, puis lisez les <Link href="/regles">règles</Link> avant la première partie. Et si vous êtes curieux de la vie des Argoniens ou des repas des Elfes des bois, allez vous promener dans <Link href="/univers">l’univers</Link>. Vous pouvez tout y lire sans rien apprendre de la suite.
+          Il est conseillé de lire ensuite les premières parties des <Link href="/regles">règles</Link>, puis la présentation du peuple de son personnage dans <Link href="/univers/cultures">Peuples et cultures</Link>. Les autres pages de <Link href="/univers">l’univers</Link> peuvent être lues à tout moment et ne révèlent rien de l’intrigue.
         </p>
         <p>
-          N’ouvrez pas la partie « Maître du jeu » du menu. Elle raconte toute l’histoire jusqu’à la dernière scène, et seul le MJ doit la connaître. Si c’est vous, commencez par <Link href="/campagne">la page de la campagne</Link>.
+          La partie « Maître du jeu » du menu est réservée à celui qui dirige la campagne. Elle en dévoile tous les événements, y compris la fin.
+        </p>
+
+        <BookHeading>Le maître du jeu</BookHeading>
+        <p>
+          Le maître du jeu lit d’abord les <Link href="/regles">règles</Link>, puis <Link href="/campagne">la présentation de la campagne</Link>, qui résume l’intrigue et explique comment préparer la première séance. Il lui suffit ensuite de lire chaque scénario avant la soirée où il sera joué.
         </p>
       </BookSection>
     </BookPage>

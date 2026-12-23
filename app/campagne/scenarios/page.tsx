@@ -12,17 +12,17 @@ export default function Page() {
         art="act-ii"
         eyebrow="Maître du jeu"
         title="Les scénarios"
-        subtitle="Le chemin de vos joueurs, de leur cellule de Fort Brisegrès jusqu’à la grande lune rouge."
+        subtitle="Quinze scénarios en quatre actes, de l’évasion de Fort Brisegrès au voyage sur Masser."
       />
       <div className="content mb-12">
         <p>
-          Vous avez quinze soirées devant vous, et chacune reprend là où la précédente s’est arrêtée. C’est important, parce que les gens se souviennent de vos joueurs. Une contrebandière laissée derrière eux la première nuit peut encore leur en vouloir deux scénarios plus loin, et ce qu’ils promettent à la capitale leur sera réclamé jusqu’à la fin.
+          La campagne se compose de quinze scénarios répartis en quatre actes. Chacun occupe environ une séance et commence là où le précédent s’achève. Les décisions du groupe ont des conséquences durables : une contrebandière abandonnée au premier scénario peut encore lui en tenir rigueur au troisième, et les promesses faites à la capitale lui sont rappelées jusqu’à la fin.
         </p>
         <p>
-          Les scénarios sont rangés en quatre actes. Cliquez sur le titre d’un acte pour savoir ce qui s’y passe, ce que les joueurs ignorent encore et ce que vous devrez noter pour plus tard.
+          Chaque acte possède une page d’introduction, accessible par son titre. Elle en présente le contexte, le déroulement, les règles spéciales et les informations à noter pour la suite.
         </p>
         <p>
-          Si vous découvrez la campagne, lisez d’abord <Link href="/campagne">toute l’histoire du début à la fin</Link>, puis la page de l’acte I et le premier scénario. Lisez aussi le deuxième en vitesse avant de jouer, car un groupe pressé peut y arriver dès le premier soir. Vous ouvrirez les autres quand vos joueurs s’en approcheront.
+          Si vous découvrez la campagne, lisez d’abord <Link href="/campagne">sa présentation générale</Link>, puis l’introduction de l’acte I et le premier scénario. Parcourez également le deuxième, qu’un groupe rapide peut atteindre dès la première séance. Les autres peuvent être lus à mesure que les personnages s’en approchent.
         </p>
       </div>
       {ACTS.map((act) => (

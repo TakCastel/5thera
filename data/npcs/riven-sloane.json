@@ -11,45 +11,45 @@
     "act": "I",
     "location": "Puits-Maigre, la table du coin à l’auberge du Seau percé"
   },
-  "summary": "Six caisses à livrer au port de Sentinelle, sans regarder dedans. L’hiver dernier, Riven Sloane a accepté, et son associé Tobin a regardé. On l’a tué le soir même. Riven a marché jusque chez sa veuve pour le lui dire, et il lui a promis un nom.\n\nIl est faussaire et contrebandier, il connaît tous les cols et tous les cachets, et celui des caisses lui était inconnu : trois plumes autour d’un œil. Au scénario 3, il est installé à l’auberge de Puits-Maigre, devant une lettre dont il ne tourne jamais la page. Le même cachet vient d’être cloué sur la place, au bas d’un avis de recherche, et les personnages y figurent.",
-  "appearance": "Un Breton de quarante ans, la barbe nette, le regard fatigué. Il porte une cape banale, ses papiers cousus dans la doublure, et on oublie vite sa présence.",
-  "voix": "Un ton de commerçant, des phrases courtes, des délais précis. « Pour ce soir, c’est possible. Vous me devrez quelque chose. » Le nom de Tobin lui coupe la parole. « Il travaillait avec moi. Il a regardé. »",
+  "summary": "Riven Sloane est un contrebandier et un faussaire installé à l’auberge de Puits-Maigre. L’hiver dernier, il a accepté de livrer six caisses au port de Sentinelle sans les ouvrir. Son associé Tobin a regardé à l’intérieur et a été tué le soir même. Riven a promis à sa veuve de découvrir le nom du commanditaire.\n\nIl ne dispose que d’un indice, le cachet des caisses, qui représente trois plumes autour d’un œil. Au scénario 3, il reconnaît cette marque sur l’avis de recherche des personnages et les aborde. Il peut leur procurer de faux papiers, les noms de deux érudits et un itinéraire sûr jusqu’à Haltevoie.",
+  "appearance": "Riven est un Breton de quarante ans, à la barbe soignée et au regard fatigué. Il porte une cape ordinaire dans laquelle il a cousu ses papiers. Il passe facilement inaperçu.",
+  "voix": "Il parle comme un commerçant, par phrases courtes, et annonce des délais précis. Il s’interrompt dès que l’on mentionne Tobin. « Pour ce soir, c’est possible. Vous me devrez quelque chose. »",
   "personality": [
     "Prudent et désabusé",
-    "ponctuel, pour les dettes comme pour les promesses"
+    "Ponctuel, pour les dettes comme pour les promesses"
   ],
   "goals": [
-    "Identifier le commanditaire des caisses. Il n’a pas encore décidé de la suite.",
-    "Accumuler des services dus, qu’il préfère à l’argent."
+    "Identifier le commanditaire des caisses. Il n’a pas décidé de ce qu’il fera ensuite.",
+    "Se faire promettre des services, qu’il préfère à l’argent."
   ],
   "secrets": [
-    "Les caisses venaient du Thalmor, le parti au pouvoir chez les Hauts-Elfes, et contenaient des machines dwemers en morceaux. Il reconnaîtra leur cachet sur le dossier des personnages.",
-    "Deux inconnus s’intéressaient aussi aux trois plumes : Celinne Fairmont à Haltevoie, Salim Jarin à Sentinelle. Ce sont les érudits dont le groupe a besoin pour lire sa carte."
+    "Les caisses contenaient des machines dwemers en pièces détachées, destinées au Thalmor, la faction qui gouverne les Hauts-Elfes. Il reconnaît leur cachet sur le dossier des personnages.",
+    "Deux autres personnes s’intéressaient à ce cachet, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle. Ce sont les érudits dont le groupe a besoin pour lire sa carte."
   ],
   "useInPlay": [
-    "Il donne ces deux noms quand Ammar est absent et que S’rifa, la contrebandière, est fâchée. S’il le faut, il apporte aussi la copie de la carte, achetée deux septims à S’rifa. Pour Tobin, tout est gratuit.",
-    "Un faux avis de recherche, en revanche, se paie d’un service futur. Notez-le.",
-    "Vers Haltevoie, il guide le groupe par un chemin de montagne et lui fabrique des papiers le soir, à la bougie. Il s’arrête avant les portes. En ville, trop de gens savent qu’il travaillait avec Tobin."
+    "Il donne ces deux noms aux personnages si Ammar est absent et si S’rifa, la contrebandière, refuse de les aider. Au besoin, il leur remet aussi la copie de la carte, qu’il a achetée deux septims à S’rifa. En mémoire de Tobin, il ne demande rien en échange.",
+    "Il fait en revanche payer un faux avis de recherche par la promesse d’un service. Notez cette dette.",
+    "Si le groupe se rend à Haltevoie, il le guide par un chemin de montagne et prépare ses faux papiers pendant les haltes du soir. Il s’arrête avant les portes, car trop de gens savent en ville qu’il était l’associé de Tobin."
   ],
   "hooks": [
-    "La dernière nuit du scénario 5, il tire une chaise et réclame son dû, le nom du payeur. C’est Syllandil, l’inquisiteur aux cheveux blancs que le groupe a pu voir au scénario 4.",
-    "Si le groupe se tait, il va poser la question au Thalmor lui-même, et l’heure du départ des personnages lui sert de monnaie. Il laisse une lettre d’excuses, écrite de sa vraie écriture."
+    "La dernière nuit du scénario 5, il réclame aux personnages le nom du commanditaire. Il s’agit de Syllandil, l’inquisiteur aux cheveux blancs que le groupe a pu voir au scénario 4.",
+    "Si les personnages refusent de répondre, il s’adresse au Thalmor lui-même et lui révèle en échange l’heure de leur départ. Il leur laisse une lettre d’excuses, rédigée de sa véritable écriture."
   ],
   "connections": [
     {
       "slug": "mara-lys",
-      "relation": "sa logeuse discrète",
-      "note": "Elle encaisse la location de la table et oublie les visages de ses visiteurs."
+      "relation": "son hôtesse",
+      "note": "Elle lui loue la table du coin et ne prête pas attention à ses visiteurs."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "son associé occasionnel",
-      "note": "Leurs routes se croisent, leurs clients aussi. Ils s’échangent des nouvelles et des coups de main."
+      "note": "Ils empruntent les mêmes routes, ont des clients communs et échangent nouvelles et services."
     },
     {
       "slug": "srifa",
       "relation": "sa rivale",
-      "note": "Elle lui prend des clients, il lui en reprend. Quand la garde approche, chacun prévient l’autre."
+      "note": "Ils se disputent la même clientèle, mais se préviennent mutuellement lorsque la garde approche."
     }
   ],
   "tags": [
@@ -67,6 +67,6 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Il s’enfuit à la première blessure."
+    "note": "Il s’enfuit dès la première blessure."
   }
 }

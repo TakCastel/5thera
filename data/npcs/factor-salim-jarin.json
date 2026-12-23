@@ -11,53 +11,53 @@
     "act": "II",
     "location": "Sentinelle (quais et comptoirs)"
   },
-  "summary": "Salim embrasse les gens avant de savoir leur nom, et depuis un mois, il sursaute quand on frappe à la porte. Ce courtier de Sentinelle fait passer les marchandises des caravanes aux bateaux, comme son père. Vingt familles en vivent, sans compter ses trois filles.\n\nIl sait lire la carte des personnages, qui mène à une ruine, l’Airain creux. Ils le rencontrent au scénario 4 si les joueurs ont choisi Sentinelle. À Haltevoie, l’archiviste Celinne Fairmont le remplace. En découvrant leurs papiers, il reconnaît sa propre signature, sous des caisses destinées à l’ennemi.",
-  "appearance": "Rougegarde, la cinquantaine, énorme et parfumé, il porte des bagues, dont deux pour cacheter ses lettres. Il déchiffre les papiers à bout de bras, les yeux plissés.",
-  "voix": "Tout est trop fort, les saluts comme les catastrophes. Quand la peur le prend, il marche de long en large et plaide sa cause devant des juges absents. « Des chaudrons ! On m’avait dit des chaudrons ! Vous avez mangé, au moins ? »",
+  "summary": "Salim Jarin est un courtier de Sentinelle qui organise le transfert des marchandises entre les caravanes et les bateaux. Vingt familles, en plus de ses trois filles, dépendent de son commerce. Il sait lire la carte des personnages, qui mène à une ruine appelée l’Airain creux, et leur sert de contact au scénario 4 si les joueurs ont choisi Sentinelle. À Haltevoie, l’archiviste Celinne Fairmont tient ce rôle.\n\nChaleureux et bruyant, Salim vit dans la peur depuis un mois. En examinant les documents du groupe, il découvre sa propre signature sur des livraisons destinées à l’ennemi.",
+  "appearance": "Salim est un Rougegarde corpulent d’une cinquantaine d’années, parfumé et couvert de bagues, dont deux lui servent à cacheter ses lettres. Il lit à bout de bras, les yeux plissés.",
+  "voix": "Salim parle trop fort, pour saluer comme pour se plaindre. Lorsqu’il a peur, il marche de long en large et plaide sa cause comme devant un tribunal. « Des chaudrons ! On m’avait dit des chaudrons ! »",
   "personality": [
     "Expansif",
     "Prudent en affaires",
-    "Courageux après avoir beaucoup crié"
+    "Courageux une fois la peur passée"
   ],
   "goals": [
-    "Ses routes doivent rester ouvertes, pour lui et pour tous ceux qu’elles nourrissent.",
-    "Il aime connaître les nouvelles avant les patrouilles.",
-    "Il espère sortir de cette histoire vivant et, avec un peu de chance, sans y perdre d’argent."
+    "Salim veut garder ses routes commerciales ouvertes, pour lui et pour les familles qu’elles font vivre.",
+    "Il cherche à connaître les nouvelles avant les patrouilles.",
+    "Il espère sortir de l’affaire vivant et, si possible, sans perdre d’argent."
   ],
   "secrets": [
-    "Ses « chaudrons » étaient des pièces dwemers achetées par le Thalmor, le parti au pouvoir chez les Hauts-Elfes. Sentinelle les hait depuis la guerre. On le jugerait pour trahison.",
-    "Il loue l’entrepôt des Trois Jarres à une maison de commerce imaginaire, et il continue d’encaisser le loyer. Le Thalmor y tiendra la réunion secrète du scénario 4.",
-    "Le comptable Ammar al-Rihad, voleur des papiers du groupe, était son ami par lettres. Il lui avait confié la moitié d’un petit bâton en os. Depuis son silence, Salim le croit arrêté et craint d’être le suivant. Son comptoir répond qu’il est en voyage, et on l’entend crier au premier étage."
+    "Les « chaudrons » qu’il a expédiés étaient des pièces de machines dwemers achetées par le Thalmor, la faction qui gouverne les Hauts-Elfes. Sentinelle la hait depuis la guerre, et Salim serait jugé pour trahison.",
+    "Il loue l’entrepôt des Trois Jarres à une maison de commerce fictive et continue d’en percevoir le loyer. Le Thalmor y tient la réunion secrète du scénario 4.",
+    "Il correspondait avec le comptable Ammar al-Rihad, qui a volé les documents du groupe et lui avait confié la moitié d’un petit bâton en os. Depuis qu’il n’a plus de nouvelles, Salim le croit arrêté et craint de l’être à son tour. Ses employés prétendent qu’il est en voyage, alors qu’il se cache à l’étage du comptoir."
   ],
   "useInPlay": [
-    "À Sentinelle, il explique « le dossier », les feuilles d’Ammar, après un jet de Discours ou de Savoir DD 13. Lui montrer l’autre moitié du bâton donne +2.",
-    "Son idée est de cacher les papiers dans un chargement de sel, à l’abri des fouilles. Il les restituera sous un sac de dattes.",
-    "Des personnages interrogés peuvent le dénoncer. Si personne ne le prévient, on l’arrête, et la libraire Nahla sauve les papiers et prend sa place jusqu’au scénario 8."
+    "À Sentinelle, c’est lui qui explique le dossier, les documents volés par Ammar. Le convaincre demande un jet de Discours ou de Savoir DD 13, avec un bonus de +2 si les personnages lui présentent l’autre moitié du bâton.",
+    "Il propose de cacher les documents dans un chargement de sel, où aucune fouille ne les trouvera, et les restitue plus tard.",
+    "Si les personnages sont interrogés, ils peuvent le dénoncer. S’ils ne le préviennent pas, il est arrêté. La libraire Nahla sauve alors les documents et le remplace jusqu’au scénario 8."
   ],
   "hooks": [
-    "À la fin du scénario 5, il leur prête deux mules, des cordes et des vivres, et le trajet vers la ruine se fait sans jet. Il les presse de partir avant de pleurer devant ses porteurs.",
-    "Le lendemain du scénario 7, il les retrouve à la borne sept, remplit les bols et tourne autour du feu en les écoutant. Il leur conseille la capitale et y envoie des lettres d’introduction. Le palais les lira."
+    "À la fin du scénario 5, il prête aux personnages deux mules, des cordes et des vivres, ce qui leur permet d’atteindre la ruine sans jet.",
+    "Le lendemain du scénario 7, il les attend à la borne sept et écoute leur récit. Il leur conseille de se rendre à la capitale et y envoie des lettres d’introduction, qui sont lues au palais."
   ],
   "connections": [
     {
       "slug": "caravan-master-razzir",
-      "relation": "ils travaillent ensemble",
-      "note": "Une vieille amitié, bruyante d’un côté et rusée de l’autre."
+      "relation": "son associé et ami",
+      "note": "Ils travaillent ensemble depuis de longues années."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "il est surveillé par lui",
-      "note": "Un jeune acheteur d’antiquités ne marchande jamais sur son quai. Salim trouve cela très louche, sans deviner un espion du Thalmor."
+      "relation": "un espion qui le surveille",
+      "note": "Vaelor se présente comme un acheteur d’antiquités. Salim s’étonne qu’il ne marchande jamais, mais ne soupçonne pas qu’il travaille pour le Thalmor."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
-      "relation": "ils font des affaires ensemble",
-      "note": "Elle lui trouve des gens de confiance, il lui trouve des bateaux."
+      "relation": "sa partenaire en affaires",
+      "note": "Elle lui trouve des personnes de confiance, et il lui trouve des bateaux."
     },
     {
       "slug": "guide-yara-stonepath",
-      "relation": "il lui envoie des clients",
-      "note": "Il recommande cette guide aux voyageurs qui préfèrent éviter les routes."
+      "relation": "une guide à qui il envoie des clients",
+      "note": "Il la recommande aux voyageurs qui souhaitent éviter les routes."
     }
   ],
   "scenarios": [

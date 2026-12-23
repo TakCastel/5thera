@@ -11,40 +11,40 @@
     "act": "III",
     "location": "Port d’Anvil, sur la Côte d’Or"
   },
-  "summary": "Olvar connaît tous ses hommes par leur prénom, et leurs enfants aussi, et dans trois jours, une flotte va attaquer son port. Il commande la garnison d’Anvil, sur la côte ouest de l’Empire. Il réclame des renforts depuis le printemps. On lui a envoyé une caisse à garder dans l’entrepôt numéro 7, avant tout le reste et même avant les habitants, sans explication.\n\nLes personnages arrivent au scénario 9 pour cette caisse. Il exige un ordre signé de la légate Serena, la générale dont il dépend. S’il désobéit, on le remplacera par un officier capable de laisser brûler le quartier, et trois cents familles y vivent.",
-  "appearance": "La cinquantaine, trapu, la barbe grise, il porte un manteau de pêcheur sur une cuirasse piquée de rouille. Il dort trois heures par nuit et s’appuie sur les meubles en parlant.",
-  "voix": "Une grosse voix de port, qui tutoie les soldats et finit par tutoyer tout le monde. Il pense tout haut. « Bon. Il me faut du monde ici, et il m’en faudrait là-bas. Toi, tu sais nager ? »",
+  "summary": "Le capitaine Olvar Reet commande la garnison d’Anvil, un port de la côte ouest de l’Empire. Au scénario 9, une flotte ennemie doit attaquer la ville dans trois jours. Olvar, qui réclame en vain des renforts depuis le printemps, a reçu l’ordre de protéger avant tout une caisse entreposée dans l’entrepôt numéro 7, même au détriment des habitants.\n\nLes personnages viennent précisément chercher cette caisse. Olvar exige un ordre signé de la légate Serena, la générale dont il dépend. S’il désobéit, il sera remplacé par un officier prêt à sacrifier le quartier du port, où vivent trois cents familles.",
+  "appearance": "Olvar est un Impérial trapu d’une cinquantaine d’années, à la barbe grise. Il porte un manteau de pêcheur par-dessus une cuirasse piquée de rouille. Épuisé, il s’appuie sur les meubles en parlant.",
+  "voix": "Olvar parle fort, pense à voix haute et tutoie rapidement tout le monde. Il connaît ses hommes par leur prénom. « Il me faut du monde ici, et il m’en faudrait là-bas. Toi, tu sais nager ? »",
   "personality": [
     "Direct",
     "Sans illusions",
     "Paternel"
   ],
   "goals": [
-    "Il veut tenir la porte du port deux heures, le temps d’abriter les familles derrière les remparts.",
-    "Ses vingt miliciens sont des boulangers et des marins armés de piques. Il craint de les voir s’enfuir au premier assaut.",
-    "Il aimerait savoir pourquoi cette caisse vaut plus que sa ville. Elle contient la grosse pierre d’éthérium, un cristal capable de soulever un navire."
+    "Olvar veut tenir la porte du port pendant deux heures, le temps d’abriter les familles derrière les remparts.",
+    "Il craint de voir s’enfuir ses vingt miliciens, des boulangers et des marins armés de piques.",
+    "Il cherche à savoir pourquoi la caisse passe avant sa ville. Elle contient la grosse pierre d’éthérium, un cristal capable de soulever un navire."
   ],
   "secrets": [
-    "Le matin de la bataille, il désobéit et envoie les gardes de l’entrepôt évacuer les habitants. C’est comme ça que les voleurs atteignent la caisse. Il l’avouera si on lui demande pourquoi la porte n’était plus gardée."
+    "Le matin de la bataille, Olvar désobéit et envoie les gardes de l’entrepôt évacuer les habitants, ce qui permet aux voleurs d’atteindre la caisse. Il l’avoue si on lui demande pourquoi la porte n’était plus gardée."
   ],
   "useInPlay": [
-    "La veille de l’attaque, il déplie un plan du port sur un tonneau et demande ce qu’il a oublié. Une bonne idée donne 1 point de Moral à ses miliciens. Le Moral mesure leur courage, et à 0, ils s’enfuient.",
-    "En plein combat, il a besoin d’eux à deux endroits, à la porte du port et devant les balistes ennemies sur la digue. Posez la question et laissez choisir.",
-    "Si la porte tombe, il couvre la fuite des siens et il est tué."
+    "La veille de l’attaque, il présente le plan du port aux personnages et leur demande ce qu’il a oublié. Une bonne idée donne 1 point de Moral à ses miliciens. Le Moral mesure leur courage, et ils s’enfuient lorsqu’il tombe à 0.",
+    "Pendant la bataille, il a besoin des personnages à deux endroits : à la porte du port et sur la digue, devant les balistes ennemies. Laissez les joueurs choisir.",
+    "Si la porte tombe, il couvre la retraite de ses miliciens et y perd la vie."
   ],
   "hooks": [
-    "Vivant, il s’assoit avec le groupe après la bataille et veut enfin connaître le contenu de la caisse. Si on le lui dit, il signe un ordre de la Légion, l’armée de l’Empire. Ce papier vaut +2 au scénario 11 devant Hestor Valens, un gardien de dépôt très à cheval sur le règlement."
+    "S’il survit, Olvar demande après la bataille ce que contenait la caisse. Si les personnages lui répondent, il signe un ordre de la Légion, l’armée de l’Empire. Ce document donne un bonus de +2 au scénario 11 devant Hestor Valens, un gardien de dépôt très attaché au règlement."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
-      "relation": "elle lui donne ses ordres",
-      "note": "Il les exécute presque tous, puis lui explique par lettre pourquoi ils étaient mauvais."
+      "relation": "sa supérieure",
+      "note": "Il exécute la plupart de ses ordres, puis lui explique par lettre pourquoi ils étaient mauvais."
     },
     {
       "slug": "sergeant-dalia-cassia",
-      "relation": "il compte sur elle",
-      "note": "Cette survivante de Fort Brisegrès commande la porte en son absence. Les miliciens lui obéissent sans qu’elle hausse le ton."
+      "relation": "son second",
+      "note": "Cette survivante de Fort Brisegrès commande la porte en son absence et a gagné le respect des miliciens."
     }
   ],
   "tags": [

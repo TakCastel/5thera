@@ -14,45 +14,60 @@ export default function Page() {
         art="regles"
         eyebrow="Pour les joueurs et le MJ"
         title="Les règles"
-        subtitle="« Qu’est-ce que vous faites ? » On va vous poser cette question toute la soirée, et cette page vous apprend à y répondre."
+        subtitle="Le déroulement d’une partie, les jets de dés, le combat et la progression des personnages."
       />
 
-      <BookSection title="Comment se passe une partie">
+      <BookSection title="Le jeu de rôle">
         <p>
-          Quatre amis sont assis autour d’une table, avec des dés et des feuilles. L’un d’eux prend la parole, et les trois autres se retrouvent en pleine nuit dans un village de Tamriel, le continent où se passe l’histoire.
+          Un jeu de rôle est une histoire que plusieurs personnes construisent ensemble, autour d’une table. Chaque joueur incarne un <strong>personnage</strong>, dont il décide les paroles et les actes. L’un des participants tient un rôle différent : il est le <strong>maître du jeu</strong>, ou <strong>MJ</strong>. Il décrit les lieux, interprète tous les autres habitants du monde et applique les règles.
         </p>
-        <RuleBox label="Exemple" title="Une mule à récupérer">
+        <p>
+          L’action se déroule en Tamriel, un continent peuplé d’humains, d’elfes, d’hommes-chats et d’hommes-lézards. Une soirée de jeu s’appelle une <strong>séance</strong>. L’aventure est découpée en <strong>scénarios</strong>, d’environ une séance chacun, qui forment ensemble une <strong>campagne</strong> en quatre actes.
+        </p>
+
+        <BookHeading>Le déroulement d’une partie</BookHeading>
+        <p>Une partie suit toujours le même enchaînement.</p>
+        <ol>
+          <li><strong>Le MJ décrit la situation.</strong> Il indique où se trouvent les personnages et ce qu’ils perçoivent.</li>
+          <li><strong>Les joueurs annoncent leurs actions.</strong> Chacun dit ce que fait son personnage. Aucun ordre n’est imposé, sauf en combat.</li>
+          <li><strong>Le MJ annonce le résultat.</strong> Si l’issue d’une action est incertaine, il demande de lancer un dé. La situation change, et l’enchaînement reprend.</li>
+        </ol>
+        <RuleBox label="Exemple" title="L’écurie de la douane">
           <p>
-            « Vous êtes accroupis derrière un muret, dit-il. De l’autre côté, il y a la cour de la douane, et au fond, l’écurie. Votre mule y est enfermée, parce que vous n’avez pas payé la taxe. Une lampe brûle à la fenêtre du poste de garde. Qu’est-ce que vous faites ? »
+            Les exemples de ce chapitre mettent en scène trois personnages : Iszara, une guerrière, Dro’zhan, un voleur khajiit, c’est-à-dire un homme-chat, et Oriane, une mage. Leur mule a été saisie par la douane d’un village, et ils viennent la reprendre de nuit.
           </p>
-          <p>« La mule, elle a l’air comment ? » demande Nadia.</p>
-          <p>« Vexée. »</p>
-          <p>« Moi, je veux savoir combien ils sont là-dedans, dit Bastien. Je m’approche de la fenêtre et j’écoute. »</p>
-          <p>« Deux gardes jouent aux cartes. L’un des deux perd, et il le prend mal. »</p>
+          <p>
+            Le MJ décrit la cour, l’écurie au fond et la lampe allumée à la fenêtre du poste de garde. Le joueur de Dro’zhan annonce que son personnage s’approche de la fenêtre pour écouter. Rien ne l’en empêche, et le MJ répond sans demander de jet : deux gardes jouent aux cartes à l’intérieur.
+          </p>
         </RuleBox>
+
+        <BookHeading>Le matériel</BookHeading>
         <p>
-          C’est un jeu de rôle, et vous venez d’en voir l’essentiel. Celui qui décrit la cour est le maître du jeu, ou MJ. Il joue aussi tous les habitants du monde, du roi à l’aubergiste. Les trois autres sont les joueurs, et chacun a son personnage. Nadia joue Iszara, une guerrière du désert. Bastien joue Dro’zhan, un voleur khajiit, c’est-à-dire un homme-chat. Chloé joue Oriane, une mage qui déteste courir.
+          Il faut un jeu de dés à 4, 6, 8, 10 et 20 faces, qui suffit pour toute la table et qu’une application peut remplacer. Chaque joueur dispose aussi d’une <strong>fiche de personnage</strong>, où sont notées les capacités du sien.
         </p>
         <p>
-          Bastien a dit ce que faisait Dro’zhan, le MJ lui a répondu, et la scène a avancé sans un seul dé. Toute la partie fonctionne ainsi.
+          Les règles désignent les dés par une abréviation. Le premier nombre indique combien de dés lancer, et le second leur nombre de faces : 1d20 est un dé à vingt faces, et 2d6 la somme de deux dés à six faces. Le dé à vingt faces détermine la réussite des actions. Les autres servent surtout à compter les dégâts et les soins.
         </p>
         <p>
-          Pour jouer dès ce soir, lisez les trois premières parties de cette page. Vous chercherez le reste au moment où vous en aurez besoin.
+          Pour commencer à jouer, il suffit de lire ce chapitre jusqu’à la section « La réussite avec complication ». Le reste peut être consulté au cours de la partie.
         </p>
       </BookSection>
 
-      <BookSection title="Quand on lance le dé">
+      <BookSection title="Les jets">
         <p>
-          Chaque joueur a devant lui une fiche, la feuille où sont notées les compétences de son personnage. Avec « Furtivité +4 », il est très discret. Avec 0, il n’a jamais appris.
+          Les capacités d’un personnage sont représentées par des <strong>compétences</strong>, comme la Furtivité ou l’Athlétisme. Chacune est accompagnée d’un <strong>bonus</strong>, compris entre 0 et +10, qui mesure son niveau.
         </p>
         <p>
-          Ouvrir une porte ou monter un escalier réussit toujours. On lance un dé seulement si l’échec est possible et qu’il changerait la suite de l’histoire. Cela s’appelle un jet, ou un test, et il se déroule en trois temps.
+          Une action ordinaire, comme ouvrir une porte ou monter un escalier, réussit sans qu’on lance de dé. Le MJ demande un <strong>jet</strong> lorsque l’action peut échouer et que cet échec aurait des conséquences. Un jet se résout en trois étapes.
         </p>
         <ol>
-          <li>Le MJ choisit la compétence, par exemple la Furtivité pour se cacher.</li>
-          <li>Il annonce le DD, le « degré de difficulté ». C’est le total à atteindre.</li>
-          <li>Vous lancez le dé à vingt faces, puis vous ajoutez votre compétence.</li>
+          <li><strong>Compétence.</strong> Le MJ choisit la compétence qui correspond à l’action.</li>
+          <li><strong>Difficulté.</strong> Il annonce le <strong>degré de difficulté</strong>, ou <strong>DD</strong>, qui est le total à atteindre.</li>
+          <li><strong>Lancer.</strong> Vous lancez 1d20 et ajoutez le bonus de votre personnage dans cette compétence.</li>
         </ol>
+        <p>
+          Les règles résument ces informations en quelques mots. Un « jet de Furtivité DD 12 » consiste à lancer 1d20, à ajouter le bonus de Furtivité et à obtenir 12 ou plus. Un <strong>malus</strong> est une valeur qui se retire du total.
+        </p>
         <div className="table-wrap">
           <table className="stat-table">
             <thead>
@@ -64,146 +79,125 @@ export default function Page() {
             <tbody>
               <tr>
                 <td>Égal ou supérieur au DD</td>
-                <td>Réussite</td>
+                <td>Réussite : l’action aboutit comme prévu</td>
               </tr>
               <tr>
                 <td>De 1 à 4 points en dessous</td>
-                <td>Réussite avec un prix : vous y arrivez, avec un petit ennui</td>
+                <td>Réussite avec complication : l’action aboutit, mais un ennui mineur s’y ajoute</td>
               </tr>
               <tr>
                 <td>5 points ou plus en dessous</td>
-                <td>Échec, et votre situation se complique</td>
+                <td>Échec : l’action n’aboutit pas et la situation s’aggrave</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p>
-          Deux chiffres du dé comptent tout seuls, sans aucun bonus. Un 20 réussit toujours, même contre un DD trop haut pour vous. Un 1 est toujours un échec complet. On les appelle le « 20 naturel » et le « 1 naturel ».
-        </p>
-
-        <RuleBox label="Exemple" title="Dro’zhan passe sous la fenêtre">
-          <p>« Je passe sous la fenêtre pour aller jusqu’à l’écurie, dit Bastien. À quatre pattes. »</p>
+        <RuleBox label="Exemple" title="Un jet de Furtivité">
           <p>
-            Si les gardes l’entendent, la soirée change complètement. Le MJ demande donc un jet de Furtivité, DD 12. Dro’zhan a +4.
+            Dro’zhan veut passer sous la fenêtre des gardes sans être entendu. Le MJ demande un jet de Furtivité DD 12. Dro’zhan a un bonus de +4 et le dé donne 5, pour un total de 9. Il lui manque 3 points : il atteint l’écurie sans être vu, mais sa gourde, marquée à son nom, est restée sous la fenêtre.
           </p>
-          <p>« Il me faut 8 au dé. » Bastien lance. « Cinq. Ça fait 9. Aïe. »</p>
           <p>
-            « Il te manque 3 points, alors tu passes, mais avec un prix, dit le MJ. Tu arrives devant l’écurie, tu veux boire un coup, et ta gourde n’est plus à ta ceinture. Elle est restée sous la fenêtre. »
-          </p>
-          <p>« Il y a mon nom dessus », dit Bastien.</p>
-          <p>
-            Avec un 8 au dé, il serait passé sans laisser de trace. Avec un 2, il lui aurait manqué 6 points, et la fenêtre se serait ouverte au-dessus de sa tête.
+            Avec un 8 sur le dé, il aurait atteint 12 et réussi sans complication. Avec un 2, il aurait obtenu 6, soit un échec, et les gardes l’auraient surpris.
           </p>
         </RuleBox>
 
-        <BookHeading>À quoi servent les autres dés</BookHeading>
+        <BookHeading>Le 20 naturel et le 1 naturel</BookHeading>
         <p>
-          Les dés à 4, 6, 8 et 10 faces comptent surtout les dégâts et les soins. Les règles les écrivent en abrégé : 1d20 est un dé à vingt faces, et 2d6 la somme de deux dés à six faces. Un 3 et un 5 font donc 8.
-        </p>
-        <p>
-          Un seul jeu de dés suffit pour toute la table, et une application sur téléphone peut le remplacer.
+          Le résultat est dit « naturel » lorsqu’il se lit directement sur le dé, avant l’ajout du bonus. Un 20 naturel est toujours une réussite, même si le total reste inférieur au DD. Un 1 naturel est toujours un échec, quel que soit le total.
         </p>
       </BookSection>
 
-      <BookSection title="Réussir avec un prix">
+      <BookSection title="La réussite avec complication">
         <p>
-          Avec un prix, votre personnage obtient bien ce qu’il voulait. Le MJ ajoute un ennui immédiat, toujours moins grave qu’un échec, et c’est souvent lui qui lance la scène suivante.
+          Lorsqu’il manque de 1 à 4 points pour atteindre le DD, votre personnage obtient ce qu’il cherchait, mais le MJ ajoute une complication. Ses effets sont immédiats et toujours moins graves que ceux d’un échec. Les joueurs peuvent proposer une idée au MJ, qui l’accepte ou en choisit une autre.
         </p>
         <RuleBox label="Exemple" title="La serrure de l’écurie">
           <p>
-            Dro’zhan s’attaque à la serrure. C’est un jet de Crochetage, DD 10, et il a +2. Le dé fait 6, plus 2, ça donne 8. Il manque 2 points.
-          </p>
-          <p>« La serrure s’ouvre, dit le MJ. Et… je n’ai pas d’idée. Qu’est-ce qui pourrait mal tourner ? »</p>
-          <p>« La mule est contente de nous voir », propose Chloé.</p>
-          <p>
-            « Très contente. » Le MJ pose ses deux mains sur la table et se met à braire. Dans le poste de garde, une chaise racle le plancher.
+            Dro’zhan crochète la serrure de l’écurie, ce qui demande un jet de Crochetage DD 10. Il a un bonus de +2 et le dé donne 6, pour un total de 8. Il lui manque 2 points : la porte s’ouvre, mais la mule reconnaît Dro’zhan et se met à braire. Dans le poste de garde, un homme se lève de sa chaise.
           </p>
         </RuleBox>
-        <RuleBox label="Règle" title="Les jets sans prix">
-          <p>
-            Certains jets n’ont que deux résultats, la réussite ou l’échec, et un seul point manquant suffit à échouer.
-          </p>
-          <ul>
-            <li><strong>En combat :</strong> l’attaque, la parade, l’esquive, le test du début et celui d’un personnage à terre.</li>
-            <li><strong>Face à la peur :</strong> le test de Sang-froid.</li>
-            <li><strong>Sur un 1 naturel :</strong> n’importe quel jet.</li>
-          </ul>
-        </RuleBox>
+
+        <BookHeading>Les jets stricts</BookHeading>
+        <p>
+          Certains jets n’admettent pas de complication. Sur un <strong>jet strict</strong>, tout total inférieur au DD est un échec, même s’il ne manque qu’un point. Sont concernés :
+        </p>
+        <ul>
+          <li>en combat, les attaques, les parades, les esquives, le jet d’initiative et le jet d’un personnage à terre, tous décrits dans « L’essentiel du combat » ;</li>
+          <li>les jets de Sang-froid, qui servent à résister à la peur.</li>
+        </ul>
+        <p>Un 1 naturel est lui aussi un échec sans complication possible, sur n’importe quel jet.</p>
       </BookSection>
 
       <BookSection title="Agir à plusieurs">
-        <BookHeading>Aider un ami</BookHeading>
+        <BookHeading>Aider un autre personnage</BookHeading>
         <p>
-          Dites comment votre personnage aide l’autre, et le joueur aidé ajoute +2 à son jet. Il ne peut recevoir qu’une seule aide. En combat, elle vous coûte votre action. Si le jet échoue, vous partagez les ennuis, et le MJ vous prévient avant le lancer.
+          Votre personnage peut aider celui d’un autre joueur, à condition que vous expliquiez comment. Le joueur aidé ajoute +2 à son jet. Un même jet ne peut bénéficier que d’une seule aide. En combat, aider un autre personnage coûte votre action.
+        </p>
+        <p>
+          En cas d’échec, les deux personnages en subissent les conséquences. Le MJ annonce ce risque avant le lancer.
         </p>
         <RuleBox label="Exemple" title="La barre du portail">
           <p>
-            Pour faire sortir la mule, il faut ouvrir le portail, fermé par une grosse barre de chêne. Iszara veut la soulever. Le MJ demande de l’Athlétisme, DD 12, et elle a +2.
-          </p>
-          <p>« Oriane prend l’autre bout, dit Chloé. Je l’aide. »</p>
-          <p>« D’accord. Mais si la barre tombe, elle tombe sur vos pieds à toutes les deux. »</p>
-          <p>
-            Chloé regarde Nadia, puis hoche la tête. Nadia lance le dé et fait 8, plus 2 en Athlétisme, plus 2 grâce à Oriane. Ça donne 12, et la barre se pose dans l’herbe sans un bruit.
+            Une lourde barre de chêne ferme le portail de la cour. Iszara tente de la soulever avec l’aide d’Oriane, et le MJ prévient que la barre les blessera toutes les deux si elle tombe. Le jet d’Athlétisme est de DD 12. Le dé donne 8, auquel s’ajoutent le bonus d’Iszara (+2) et l’aide d’Oriane (+2). Le total est de 12, et le portail s’ouvre.
           </p>
         </RuleBox>
 
-        <BookHeading>Tout le groupe à la fois</BookHeading>
+        <BookHeading>Les jets de groupe</BookHeading>
         <p>
-          Pour traverser ensemble un camp endormi, chaque joueur fait son jet. Il faut qu’au moins la moitié du groupe réussisse, donc deux joueurs sur trois ou sur quatre, et tout le monde passe. Les réussites avec un prix comptent aussi, chacune avec son ennui. En dessous de la moitié, tout le groupe échoue.
+          Lorsque tout le groupe tente la même action, par exemple traverser un camp endormi, chaque joueur effectue le jet. Le groupe réussit si au moins la moitié des personnages réussissent, soit deux sur trois ou deux sur quatre. Sinon, tout le groupe échoue.
         </p>
-        <RuleBox label="Exemple" title="Trois amis et une mule traversent la place">
-          <p>Sur la place du village, des soldats dorment autour d’un feu. Le MJ demande un jet de Furtivité à chacun, DD 10.</p>
+        <p>
+          Les réussites avec complication comptent comme des réussites, et chacune entraîne sa propre complication.
+        </p>
+        <RuleBox label="Exemple" title="La traversée de la place">
+          <p>Des soldats dorment autour d’un feu, sur la place du village. Le MJ demande à chacun un jet de Furtivité DD 10.</p>
           <ul>
-            <li>Bastien fait 11, plus 4, ça donne 15. C’est réussi.</li>
-            <li>Nadia fait 4. Son armure lourde lui donne -2, il lui reste 2. C’est raté.</li>
-            <li>Chloé fait 7 et n’ajoute rien. Il lui manque 3 points, donc elle réussit avec un prix.</li>
+            <li>Dro’zhan obtient 11 sur le dé et ajoute +4. Son total de 15 est une réussite.</li>
+            <li>Iszara obtient 4 et subit le malus de -2 de son armure lourde. Son total de 2 est un échec.</li>
+            <li>Oriane obtient 7 et n’a aucun bonus. Il lui manque 3 points : c’est une réussite avec complication.</li>
           </ul>
           <p>
-            « Deux réussites sur trois, vous passez, dit le MJ. Dro’zhan tient l’épée d’Iszara pour qu’elle arrête de cogner contre sa jambe. Oriane, un chien se lève et te suit. »
+            Deux personnages sur trois ont réussi, et le groupe traverse la place sans réveiller les soldats. La complication d’Oriane prend la forme d’un chien errant qui se met à la suivre.
           </p>
-          <p>« Méchant ? »</p>
-          <p>« Pire. Il t’a adoptée. »</p>
-          <p>« Et la mule, elle ne lance pas de dé ? » demande Nadia.</p>
-          <p>« Ne lui donne pas d’idées. »</p>
         </RuleBox>
 
-        <BookHeading>Quand quelqu’un vous résiste</BookHeading>
+        <BookHeading>Les jets en opposition</BookHeading>
         <p>
-          Les personnages du MJ s’appellent des PNJ, pour « personnages non joueurs ». Si vous voulez en tromper un ou lui résister, le DD est de 10 + sa compétence. Un DD donné par un scénario, ou par le tableau du MJ plus bas, passe avant ce calcul.
+          Un personnage interprété par le MJ s’appelle un <strong>personnage non joueur</strong>, ou <strong>PNJ</strong>. Lorsque vous cherchez à tromper un PNJ ou à lui résister, vous êtes seul à lancer le dé. Le DD est égal à 10 + le bonus du PNJ dans la compétence qu’il vous oppose. Si le scénario ou la table des difficultés, plus bas, donne un DD pour cette action, utilisez-le à la place de ce calcul.
+        </p>
+        <p>
+          Lorsque deux joueurs s’opposent, chacun lance 1d20 et ajoute son bonus. Le total le plus élevé l’emporte. En cas d’égalité, le défenseur a l’avantage : un voleur qui obtient 14 contre les 14 de sa victime ne parvient pas à la voler.
         </p>
         <RuleBox label="Exemple" title="Le douanier de la porte">
           <p>
-            Un douanier garde la sortie du village. Il lève sa lanterne vers la mule. « Elle me dit quelque chose, cette bête. »
-          </p>
-          <p>« Elle est malade, répond Chloé. On l’emmène loin des autres. »</p>
-          <p>« Malade de quoi ? »</p>
-          <p>« On ne sait pas. L’homme qui la soignait est mort hier. »</p>
-          <p>
-            Le douanier a +3 en Perception pour repérer un mensonge. Le DD est donc de 13. Chloé lance le dé et fait 12, plus 2 en Discours, ça donne 14. Le douanier remonte son col sur son nez et leur ouvre la porte à bout de bras.
+            Un douanier croit reconnaître la mule. Oriane prétend que l’animal est malade et contagieux. Le douanier a un bonus de +3 en Perception, la compétence qui permet de déceler un mensonge, et le DD est donc de 13. Oriane obtient 12 sur le dé et ajoute son bonus de +2 en Discours. Avec un total de 14, elle convainc le douanier, qui s’écarte pour les laisser sortir.
           </p>
         </RuleBox>
-        <p>
-          Entre deux joueurs, chacun lance 1d20 et ajoute sa compétence. Le plus haut total l’emporte, et l’égalité profite au défenseur. Un voleur qui fait 14 contre les 14 de son camarade repart les mains vides.
-        </p>
       </BookSection>
 
-      <BookSection title="Les talents de votre personnage">
+      <BookSection title="Les compétences">
         <p>
-          Il existe quinze compétences, notées de 0 pour un ignorant à +10 pour une légende. Au départ, vous en avez trois à +4, trois à +2 et neuf à 0. Vous avez aussi +4 dans un domaine de Savoir, votre sujet favori. Grâce à lui, un ancien soldat reconnaît sur une tombe le blason d’un régiment oublié.
+          Il existe quinze compétences. À sa création, un personnage a un bonus de +4 dans trois d’entre elles, de +2 dans trois autres et de 0 dans les neuf dernières.
         </p>
         <p>
-          Et puis il y a la peur. Devant un mort qui se relève, le MJ demande un test de Sang-froid, et vous ajoutez au dé votre Perception ou votre meilleure école de magie, la plus haute des deux. Iszara en rate un dans une crypte, et ses amis doivent la ramener à elle. La scène est racontée dans la page <Link href="/regles/mecaniques">Compétences</Link>, avec le détail des quinze. Pour choisir les vôtres, passez ensuite à la <Link href="/regles/creation-personnage">Création de personnage</Link>.
+          Il possède également +4 dans un domaine de <strong>Savoir</strong>, c’est-à-dire un sujet qu’il connaît bien. Un ancien soldat spécialiste de la guerre peut ainsi reconnaître, sur une tombe, le blason d’un régiment disparu.
+        </p>
+        <p>
+          Le <strong>Sang-froid</strong> mesure sa résistance à la peur. Son bonus est égal à celui de sa Perception ou de sa meilleure école de magie, selon le plus élevé des deux.
+        </p>
+        <p>
+          La page <Link href="/regles/mecaniques">Compétences</Link> décrit les quinze compétences, le Savoir et le Sang-froid. La page <Link href="/regles/creation-personnage">Création de personnage</Link> explique comment les choisir.
         </p>
 
-        <BookHeading>Vos chances de réussir</BookHeading>
+        <BookHeading>Les chances de réussite</BookHeading>
         <p>
-          Ce tableau compte seulement les réussites sans ennui. Avec +4 contre un DD de 12, vous en avez 65 sur 100. Hors combat, les réussites avec un prix s’y ajoutent, jusqu’à 20 % de plus. Avec +2 contre un DD de 12, vous arrivez donc à vos fins trois fois sur quatre.
+          La table suivante donne la probabilité d’atteindre le DD, donc de réussir sans complication. Sauf sur un jet strict, les réussites avec complication ajoutent jusqu’à 20 % à ces chiffres. Avec un bonus de +2 contre un DD de 12, un personnage réussit sans complication dans 55 % des cas et obtient ce qu’il cherchait dans 75 % des cas.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
             <thead>
               <tr>
-                <th>Compétence</th>
+                <th>Bonus</th>
                 <th>DD 10</th>
                 <th>DD 12</th>
                 <th>DD 15</th>
@@ -213,86 +207,109 @@ export default function Page() {
             <tbody>
               <tr>
                 <td>+0</td>
-                <td>55 %</td>
-                <td>45 %</td>
-                <td>30 %</td>
-                <td>15 %</td>
+                <td>55 %</td>
+                <td>45 %</td>
+                <td>30 %</td>
+                <td>15 %</td>
               </tr>
               <tr>
                 <td>+2</td>
-                <td>65 %</td>
-                <td>55 %</td>
-                <td>40 %</td>
-                <td>25 %</td>
+                <td>65 %</td>
+                <td>55 %</td>
+                <td>40 %</td>
+                <td>25 %</td>
               </tr>
               <tr>
                 <td>+4</td>
-                <td>75 %</td>
-                <td>65 %</td>
-                <td>50 %</td>
-                <td>35 %</td>
+                <td>75 %</td>
+                <td>65 %</td>
+                <td>50 %</td>
+                <td>35 %</td>
               </tr>
               <tr>
                 <td>+8</td>
-                <td>95 %</td>
-                <td>85 %</td>
-                <td>70 %</td>
-                <td>55 %</td>
+                <td>95 %</td>
+                <td>85 %</td>
+                <td>70 %</td>
+                <td>55 %</td>
               </tr>
             </tbody>
           </table>
         </div>
       </BookSection>
 
-      <BookSection title="Le combat en bref">
+      <BookSection title="L’essentiel du combat">
         <p>
-          Les joueurs lancent tous les dés à vingt faces, pour frapper comme pour se protéger. Le MJ lance seulement les dégâts des ennemis. Chacun d’eux a deux chiffres : sa <strong>Garde</strong>, le DD pour le toucher, et son <strong>Attaque</strong>, le DD pour éviter ses coups. Les dégâts font baisser la <strong>Santé</strong>, vos points de vie.
+          Pendant un combat, le temps est découpé en <strong>tours</strong>, au cours desquels chaque participant agit une fois. Les joueurs effectuent tous les jets de 1d20, pour attaquer comme pour se défendre. Le MJ ne lance que les dégâts des adversaires.
         </p>
+        <p>Trois valeurs reviennent dans toutes les règles de combat.</p>
         <ul>
-          <li><strong>Qui commence.</strong> Test de Perception DD 12. En cas de réussite, vous jouez avant les ennemis, sinon après eux.</li>
-          <li><strong>À votre tour.</strong> Un déplacement et une action, par exemple courir jusqu’à un bandit et le frapper.</li>
-          <li><strong>Attaquer.</strong> 1d20 + Combat au contact, Archerie ou Destruction, contre la Garde. Une dague fait 1d6 dégâts, une épée ou un arc 1d8, une arme à deux mains 1d10.</li>
-          <li><strong>Éviter un coup.</strong> 1d20 + Défense, ou + Athlétisme sans armure lourde, contre l’Attaque. Si vous êtes touché, l’armure légère retire 1 dégât et la lourde 2, mais un coup fait toujours au moins 1 dégât.</li>
-          <li><strong>À 0 Santé.</strong> Vous tombez avec une Blessure, et la troisième est mortelle. Un ami à côté de vous peut vous relever avec 1 point de Santé, par une action et un test de Survie ou de Guérison DD 10. En l’attendant, faites à chaque tour un test d’Athlétisme DD 10, et prenez une Blessure de plus à chaque échec.</li>
+          <li><strong>La Santé.</strong> Elle représente les points de vie d’un personnage ou d’un adversaire. Les dégâts reçus la font baisser.</li>
+          <li><strong>La Garde.</strong> C’est le DD à atteindre pour toucher un adversaire.</li>
+          <li><strong>L’Attaque.</strong> C’est le DD à atteindre pour éviter les coups de cet adversaire.</li>
         </ul>
-        <RuleBox label="Exemple" title="Un coup donné et un coup évité">
+
+        <BookHeading>L’ordre de jeu</BookHeading>
+        <p>
+          Au début du combat, chaque joueur effectue un <strong>jet d’initiative</strong>, qui est un jet de Perception DD 12. Les personnages qui le réussissent agissent avant les adversaires, et les autres agissent après eux. À son tour, votre personnage dispose d’un déplacement et d’une action : il peut par exemple courir jusqu’à un bandit et l’attaquer.
+        </p>
+
+        <BookHeading>Attaquer</BookHeading>
+        <p>
+          Lancez 1d20 et ajoutez votre bonus de Combat au contact, d’Archerie ou de Destruction, selon l’arme ou le sort employé. Si le total atteint la Garde de l’adversaire, il est touché. Une arme légère, comme une dague, inflige 1d6 dégâts, une épée ou un arc 1d8, et une arme à deux mains 1d10.
+        </p>
+
+        <BookHeading>Se défendre</BookHeading>
+        <p>
+          Lorsqu’un adversaire vous attaque, lancez 1d20 et ajoutez votre bonus de Défense pour <strong>parer</strong>, ou votre bonus d’Athlétisme pour <strong>esquiver</strong>. L’esquive est impossible en armure lourde. Si le total atteint l’Attaque de l’adversaire, le coup est évité.
+        </p>
+        <p>
+          Dans le cas contraire, vous subissez ses dégâts. Une armure légère les réduit de 1 et une armure lourde de 2, mais un coup qui touche inflige toujours au moins 1 dégât.
+        </p>
+        <RuleBox label="Exemple" title="Une attaque et une parade">
           <p>
-            Un garde barre la route à Iszara. « Je le frappe », dit Nadia. Elle fait 9, plus 4 en Combat au contact, ça donne 13. Le garde a 11 en Garde, il est touché. Elle lance 1d8 pour son épée et lui retire 5 points de Santé.
+            Iszara affronte un garde dont la Garde et l’Attaque sont de 11. Elle obtient 9 sur le dé et ajoute +4 en Combat au contact. Son total de 13 touche le garde. Son épée inflige 1d8 dégâts, et le dé donne 5 : le garde perd 5 points de Santé.
           </p>
-          <p>« Il te rend ton coup, dit le MJ. Il a 11 en Attaque. »</p>
           <p>
-            C’est encore Nadia qui lance. Elle fait 6, plus 4 en Défense, plus 1 pour son bouclier. Ça donne 11, et l’épée du garde se plante dans le bois.
+            Le garde riposte. Iszara obtient 6, ajoute +4 en Défense et +1 pour son bouclier. Avec un total de 11, elle pare le coup de justesse.
           </p>
         </RuleBox>
+
+        <BookHeading>Tomber à 0 point de Santé</BookHeading>
         <p>
-          La fuite, le repos et une bagarre complète vous attendent dans la page <Link href="/regles/combat">Combat et blessures</Link>. Les sorts ont la leur, la page <Link href="/regles/magie">Magie</Link>.
+          Un personnage dont la Santé tombe à 0 est <strong>à terre</strong> et reçoit une <strong>Blessure</strong>, une lésion grave qui subsiste après le combat. La troisième Blessure est mortelle. Tant qu’il reste à terre, il effectue à chacun de ses tours un jet d’Athlétisme DD 10 et reçoit une Blessure supplémentaire à chaque échec.
+        </p>
+        <p>
+          Un autre personnage placé à côté de lui peut dépenser son action pour le relever, en réussissant un jet de Survie ou de Guérison DD 10. Le personnage relevé a 1 point de Santé.
+        </p>
+        <p>
+          La page <Link href="/regles/combat">Combat et blessures</Link> contient les règles complètes, dont la fuite et le repos. Les sorts sont décrits dans la page <Link href="/regles/magie">Magie</Link>.
         </p>
       </BookSection>
 
-      <BookSection title="Comment les personnages progressent">
-        <p>
-          L’histoire est découpée en scénarios, d’environ une soirée chacun, et les scénarios sont regroupés en quatre actes.
-        </p>
+      <BookSection title="La progression des personnages">
+        <p>Les personnages améliorent leurs compétences au fil de la campagne.</p>
         <ul>
-          <li><strong>Après chaque scénario :</strong> +1 dans une compétence utile à un moment important de la soirée.</li>
-          <li><strong>Après chaque acte :</strong> encore +1, dans une autre compétence.</li>
+          <li><strong>À la fin de chaque scénario,</strong> votre personnage gagne +1 dans une compétence qui lui a servi à un moment important.</li>
+          <li><strong>À la fin de chaque acte,</strong> il gagne un +1 supplémentaire dans une autre compétence.</li>
         </ul>
         <p>
-          Votre domaine de Savoir peut aussi recevoir ces +1. Faites ces choix ensemble, avant de vous quitter, et profitez-en pour reparler de la soirée.
+          Ces points peuvent aussi être attribués à son domaine de Savoir. Faites ces choix avec les autres joueurs, avant la fin de la séance.
         </p>
-        <RuleBox label="Exemple" title="Ce que leur a appris la mule">
-          <p>« Moi, c’est Crochetage, dit Bastien. J’ai ouvert l’écurie. » Il efface son +2 et note +3.</p>
-          <p>« Discours, dit Chloé. J’ai fait croire à un homme qu’il allait mourir d’une mule. » Elle passe aussi de +2 à +3.</p>
-          <p>Nadia hésite. « Et moi, j’ai fait quoi ? »</p>
-          <p>« Tu as soulevé la barre », lui rappelle Chloé. Iszara gagne donc +1 en Athlétisme.</p>
+        <RuleBox label="Exemple" title="La fin du scénario">
+          <p>
+            La mule est libre et le scénario s’achève. Dro’zhan a ouvert l’écurie, et son bonus de Crochetage passe de +2 à +3. Oriane a trompé le douanier et gagne +1 en Discours. Iszara a soulevé la barre du portail et gagne +1 en Athlétisme.
+          </p>
         </RuleBox>
-        <p>Chaque acte fixe un maximum, le même pour les compétences et pour le Savoir.</p>
+        <p>
+          Un bonus ne peut pas dépasser le maximum fixé pour l’acte en cours. Cette limite s’applique aux compétences comme au Savoir.
+        </p>
         <div className="table-wrap">
           <table className="stat-table">
             <thead>
               <tr>
                 <th>Acte</th>
-                <th>Niveau maximum d’une compétence</th>
+                <th>Bonus maximum</th>
               </tr>
             </thead>
             <tbody>
@@ -316,15 +333,15 @@ export default function Page() {
           </table>
         </div>
         <p>
-          Après une hausse de Défense ou d’Athlétisme, recalculez votre Santé. Après une hausse dans une école de magie, recalculez votre Magie, vos points de sorts.
+          Lorsque la Défense ou l’Athlétisme de votre personnage augmente, recalculez son maximum de Santé. Lorsqu’une de ses écoles de magie augmente, recalculez son maximum de <strong>Magie</strong>, les points qui servent à lancer des sorts. Les deux formules se trouvent dans la page <Link href="/regles/creation-personnage">Création de personnage</Link>.
         </p>
       </BookSection>
 
       <BookSection title="Pour le maître du jeu">
-        <p>Si vous êtes joueur, vous pouvez vous arrêter ici.</p>
-        <BookHeading>Choisir un DD</BookHeading>
+        <p>Cette section s’adresse au MJ. Les joueurs n’en ont pas besoin pour jouer.</p>
+        <BookHeading>Fixer un DD</BookHeading>
         <p>
-          Les scénarios donnent presque tous les DD. Pour une idée imprévue, imaginez un homme ordinaire à la place du personnage, et prenez dans le tableau la ligne la plus proche. Décidez vite, car un écart de deux points ne se remarque pas à la table.
+          Les scénarios indiquent la plupart des DD. Lorsqu’un joueur tente une action imprévue, évaluez la difficulté qu’elle présenterait pour une personne ordinaire et choisissez la ligne la plus proche dans la table suivante. Un écart de deux points a peu d’effet sur la partie, et une décision rapide vaut mieux qu’un chiffre exact.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -332,14 +349,14 @@ export default function Page() {
               <tr>
                 <th>DD</th>
                 <th>Difficulté</th>
-                <th>Par exemple</th>
+                <th>Exemple</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td>8</td>
-                <td>Facile, sauf dans l’urgence</td>
-                <td>Grimper en vitesse sur un toit bas</td>
+                <td>Facile</td>
+                <td>Grimper sur un toit bas dans l’urgence</td>
               </tr>
               <tr>
                 <td>10</td>
@@ -348,7 +365,7 @@ export default function Page() {
               </tr>
               <tr>
                 <td>12</td>
-                <td>Sérieux</td>
+                <td>Délicat</td>
                 <td>Ouvrir la serrure d’une cellule impériale</td>
               </tr>
               <tr>
@@ -365,34 +382,34 @@ export default function Page() {
           </table>
         </div>
         <p>
-          D’un acte à l’autre, les personnages se renforcent et les scénarios se durcissent. Leurs DD vont de 8 à 13 dans l’acte I, de 10 à 15 dans l’acte II, de 12 à 17 dans l’acte III, de 13 à 18 dans l’acte IV. Une idée folle peut coûter plus cher.
+          Les DD des scénarios augmentent avec les capacités des personnages. Ils vont de 8 à 13 dans l’acte I, de 10 à 15 dans l’acte II, de 12 à 17 dans l’acte III et de 13 à 18 dans l’acte IV. Une action particulièrement audacieuse peut dépasser ces limites.
         </p>
-        <RuleBox label="Exemple" title="Une idée imprévue">
-          <p>« Je noue les lacets du garde pendant qu’il joue aux cartes », annonce Bastien.</p>
+        <RuleBox label="Exemple" title="Une action imprévue">
           <p>
-            Sous une table, entre deux gardes, un homme ordinaire aurait beaucoup de mal. « Vol à la tire, DD 15, dit le MJ. Et si tu rates, tu es sous leur table. »
+            Dro’zhan veut nouer entre eux les lacets d’un garde qui joue aux cartes. Une personne ordinaire aurait beaucoup de mal à y parvenir, et le MJ demande un jet de Vol à la tire DD 15. Il précise qu’en cas d’échec, Dro’zhan sera découvert sous la table. Dro’zhan n’a aucun bonus dans cette compétence, et son joueur renonce à l’action.
           </p>
-          <p>Bastien regarde sa fiche, où il a 0 en Vol à la tire. « Finalement, je les laisse jouer. »</p>
         </RuleBox>
 
-        <BookHeading>Trouver un prix</BookHeading>
-        <p>Demandez une idée aux joueurs, ou piochez dans cette liste.</p>
+        <BookHeading>Choisir une complication</BookHeading>
+        <p>
+          Une complication découle de l’action tentée et laisse au personnage le bénéfice de sa réussite. Vous pouvez demander une idée aux joueurs ou vous inspirer de la liste suivante.
+        </p>
         <ul>
-          <li><strong>Du bruit.</strong> La porte s’ouvre en grinçant, et quelqu’un l’a entendue.</li>
-          <li><strong>Du temps perdu.</strong> La serrure a résisté, et des gardes arrivent au bout du couloir.</li>
-          <li><strong>Un outil abîmé.</strong> Le crochet casse, ou la corde reste coincée en haut du mur.</li>
-          <li><strong>Un bobo.</strong> Le personnage perd 1d4 points de Santé.</li>
-          <li><strong>Une dette.</strong> Un témoin accepte de se taire, contre un service à rendre plus tard.</li>
+          <li><strong>Bruit.</strong> La porte s’ouvre en grinçant, et quelqu’un l’a entendue.</li>
+          <li><strong>Retard.</strong> La serrure a résisté longtemps, et des gardes arrivent au bout du couloir.</li>
+          <li><strong>Matériel.</strong> Le crochet se brise, ou la corde reste coincée en haut du mur.</li>
+          <li><strong>Perte de Santé.</strong> Le personnage se fait mal et perd 1d4 points de Santé.</li>
+          <li><strong>Dette.</strong> Un témoin accepte de se taire en échange d’un service à rendre plus tard.</li>
         </ul>
 
-        <BookHeading>Quand aucune règle ne correspond</BookHeading>
+        <BookHeading>Les situations non prévues</BookHeading>
         <p>
-          Ne cherchez pas dans les pages en pleine partie. Prenez la compétence la plus proche et un DD entre 10 et 15, puis annoncez le risque avant le lancer.
+          Si aucune règle ne correspond à une action, n’interrompez pas la partie pour en chercher une. Choisissez la compétence la plus proche et un DD compris entre 10 et 15, puis annoncez les conséquences d’un échec avant le lancer.
         </p>
         <RuleBox label="Exemple" title="Le tonneau en feu">
-          <p>« Il y a un tonneau en haut de l’escalier ? demande Nadia. J’y mets le feu et je le fais rouler sur les soldats. »</p>
-          <p>« Athlétisme, DD 13, répond le MJ. Si tu rates, ta manche brûle avec. »</p>
-          <p>« Je remonte ma manche. »</p>
+          <p>
+            Iszara veut enflammer un tonneau et le faire rouler dans un escalier, vers les soldats qui montent. Le MJ demande un jet d’Athlétisme DD 13 et prévient qu’en cas d’échec, les flammes atteindront aussi la manche d’Iszara.
+          </p>
         </RuleBox>
       </BookSection>
     </BookPage>

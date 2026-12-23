@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Adversaires } from '@/components/Adversaires'
 import { ALire } from '@/components/ALire'
-import { Autrement } from '@/components/Autrement'
 import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
-import { Choix } from '@/components/Choix'
 import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
@@ -16,645 +15,444 @@ export const metadata: Metadata = { title: 'Embuscade sous la falaise' }
 export default function Page() {
   return (
     <ScenarioPage id="act-ii/courtesy-of-steel">
-      <BookSection title="L’essentiel">
+      <BookSection title="Introduction">
         <p>
-          Les personnages sortent de l’Airain creux, une ruine creusée sous la montagne par les Dwemers, des ingénieurs disparus depuis des millénaires. Ils rapportent les plans d’un navire volant, construit pour aller sur la lune.
+          Ce scénario commence à l’endroit où s’achève le précédent. Les personnages ont exploré l’Airain creux, une ruine souterraine des Dwemers, un peuple d’ingénieurs disparu depuis des millénaires. Ils y ont découvert les plans d’un navire volant conçu pour atteindre la lune, et doivent maintenant les rapporter à leur contact en ville.
         </p>
         <p>
-          Des mercenaires bloquent le seul sentier. Le Thalmor, le parti au pouvoir chez les Hauts-Elfes, les paie pour lui livrer ces plans avant l’aube. Leur capitaine, Cassian Vel, est un vieux soldat fatigué, et sa première question sera de savoir s’il y a des blessés. On peut marchander avec lui, lui mentir, dresser ses compagnons contre lui ou s’enfuir. Il est prêt à presque tout accepter pour éviter un combat, et vos joueurs vont mettre un moment à le croire.
+          Une troupe de mercenaires à la solde du Thalmor, la faction qui gouverne les Hauts-Elfes, tient l’unique sentier de la vallée. Son capitaine doit remettre les découvertes du groupe à un courrier avant l’aube, mais il préfère un accord à un combat. Les personnages peuvent négocier, le tromper, retourner ses compagnons contre lui, l’affronter ou prendre la fuite. S’il leur prend quelque chose, ils ont une nuit pour le récupérer dans une auberge de montagne. Le scénario se termine le lendemain soir auprès de leur contact et conclut l’acte II.
+        </p>
+
+        <BookHeading>Contexte</BookHeading>
+        <p>
+          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> est un vétéran de la Légion, l’armée impériale, qu’il a quittée lorsqu’elle a cessé de payer ses soldats. Les personnages ont pu l’apercevoir au scénario 4, pendant la réunion secrète du Thalmor, où une grande expédition vers la ruine devait lui être confiée. L’espion Vaelor a découvert que le groupe était parti avant elle, et Cassian a pris la route le jour même avec quelques compagnons.
         </p>
         <p>
-          S’il emporte quelque chose, le groupe a la nuit pour le lui voler dans une auberge de montagne. Le lendemain soir, leur contact en ville les attend au bord de la route avec une marmite de soupe, et l’acte II se termine autour de son feu.
+          Il est chargé de rapporter deux objets. Le premier est <strong>la tablette</strong>, une plaque de métal où sont gravés les plans du navire et la route de Masser, la grande lune rouge. Le second est <strong>le fragment</strong>, un cristal bleu de la taille d’un pouce. Il est fait d’éthérium, une pierre rarissime que les cités dwemers se disputaient par les armes, et sert de clé à une machine endormie sur Masser. Le courrier du Thalmor attend ces objets au relais du col, une auberge située à deux heures de marche, et doit y payer Cassian.
+        </p>
+        <p>
+          Le groupe possède également le journal des ingénieurs, un livre aux pages de métal. Le Thalmor ne connaît pas son existence et aucun adversaire ne cherche à s’en emparer. Les personnages le conservent quelle que soit l’issue du scénario.
+        </p>
+        <p>
+          Les ordres écrits de Cassian exigent aussi la mort des témoins. Il a résolu de ne pas les exécuter, mais n’a pas eu le courage d’en informer ses compagnons. Il garde la lettre dans la poche de sa veste, car le courrier demandera à la voir. Elle porte les initiales de l’archimage Vaelion Sul, l’adversaire principal de la campagne. Celui-ci dispose déjà d’un navire, auquel ne manquent que la route et la clé. Ne révélez pas l’existence de ce navire aux joueurs.
         </p>
       </BookSection>
 
-      <BookSection title="Ce que les joueurs ne savent pas">
+      <BookSection title="Préparer la partie">
         <p>
-          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> a quitté la Légion, l’armée de l’Empire, quand la solde n’est plus arrivée. Le groupe l’a peut-être vu au scénario 4, à la réunion secrète du Thalmor. Il devait y prendre la tête d’une grande expédition. Mais Vaelor, un espion du Thalmor, a appris que les personnages étaient partis les premiers, et Cassian s’est mis en route le jour même avec sa petite troupe.
+          Munissez-vous de vos notes des scénarios 5 et 6, qui déterminent les forces en présence. Vous aurez besoin de l’Avance, qui mesure le temps gagné sur le Thalmor, et de l’Attention, qui indique à quel point il recherche le groupe.
         </p>
         <p>
-          Il doit prendre au groupe la tablette, une plaque de métal gravée avec les plans du navire et la route de Masser, la grande lune rouge. Il lui faut aussi le fragment, un cristal bleu gros comme un pouce. C’est de l’éthérium, une pierre si rare que des cités dwemers se sont fait la guerre pour elle, et c’est la clé d’une machine endormie sur cette lune. Un courrier du Thalmor doit recevoir le tout cette nuit au relais du col, une auberge à deux heures de marche, et payer Cassian.
+          Les personnages qui ne se sont pas reposés depuis leur dernier combat peuvent s’abriter dix minutes avant le début du scénario. Ils récupèrent chacun 1d6 points de Santé et 2 points de Magie.
+        </p>
+
+        <BookHeading>Les mercenaires</BookHeading>
+        <p>
+          Cassian est accompagné de <Pnj slug="mercenary-archer-tomas-rell">Tomas Rell</Pnj>, un chasseur nordique qui le sert depuis six ans et se plaint de tout, et de <Pnj slug="mercenary-mage-linneve">Linneve</Pnj>, une jeune mage bretonne qui a interrompu ses études faute d’argent et répugne à blesser. Le nombre d’hommes de main qui complètent la troupe dépend de l’Avance dont dispose le groupe à la sortie de la ruine.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li><strong>Avance 2 ou plus.</strong> Aucun homme de main.</li>
+          <li><strong>Avance 1.</strong> Un homme de main.</li>
+          <li><strong>Avance 0.</strong> Deux hommes de main.</li>
+        </ul>
+        <p>
+          Pour deux ou trois joueurs, retirez un homme de main. Si la troupe n’en compte aucun, retirez Linneve, ainsi que sa fumée et sa sensibilité à l’éthérium, et attribuez ses interventions à Tomas. Si l’Attention a atteint 3 ou plus en ville, Vaelor a fourni une description des personnages et Cassian les reconnaît immédiatement.
+        </p>
+
+        <BookHeading>Yara et le berger</BookHeading>
+        <p>
+          La guide <Pnj slug="guide-yara-stonepath">Yara</Pnj> n’est présente que si le groupe l’a payée pour monter la garde au scénario 6. Elle a alors coupé sa corde bleue, retrouvée au fond du puits, pour avertir les personnages. Si l’Avance était d’au moins 1 à l’arrivée au puits, elle se cache en haut de l’éboulis. Si l’Avance était de 0, les mercenaires l’ont capturée et la gardent près de leurs mules. Si elle n’a pas été payée, elle est rentrée chez elle et sa corde pend toujours dans le puits. Laissez les joueurs interpréter cet indice.
         </p>
         <p>
-          Les personnages ont aussi un livre aux pages de métal, le journal des ingénieurs. Le Thalmor ignore son existence, et le groupe le garde quoi qu’il arrive.
+          Le berger au bonnet de laine, rencontré à la fin du scénario 6, suit le groupe depuis les hauteurs si les personnages lui ont dit la vérité sur la mort de son frère. Il leur accorde alors une aide lorsqu’ils l’appellent, ou deux s’ils ont sauvé le troisième berger, désigné ici comme le survivant. Si le groupe lui a menti, ou si un berger est mort au col par sa faute, un berger hostile guette au-dessus de l’éboulis avec des pierres.
         </p>
-        <p>
-          Cassian a un secret. Ses ordres écrits lui commandent de tuer les témoins. Il a décidé de désobéir, sans oser l’avouer à ses compagnons, et la lettre est dans la poche de sa veste. Il ne peut pas la brûler, car le courrier la réclamera. Elle est signée des initiales de l’archimage Vaelion Sul, le grand ennemi de la campagne, qui a déjà un navire et à qui il ne manque que la route et la clé. Ne révélez pas aux joueurs ce navire-là.
-        </p>
+
+        <RuleBox title="Réussites et échecs" label="Règle">
+          <p>
+            Dans ce scénario, un jet n’est un échec que s’il manque au moins 5 points pour atteindre le DD. S’il en manque de 1 à 4, l’action réussit malgré tout, mais entraîne une complication mineure. Choisissez-la vous-même lorsque le texte n’en précise aucune. Le détail se trouve dans <Link href="/regles">les règles</Link>.
+          </p>
+        </RuleBox>
       </BookSection>
 
-      <BookSection title="La sortie de la ruine">
+      <BookSection title="1. Le plateau">
         <p>
-          Reprenez là où le scénario 6 s’est arrêté. Si les personnages sont dehors, ils ont laissé derrière eux le puits d’entrée de la ruine, et ils traversent un plateau de pierre nue, au pied d’une falaise, en direction du sentier. S’ils sont restés sous terre, leurs lampes sont éteintes et ils attendent les mercenaires. Ceux qui ne se sont pas reposés depuis le dernier combat ont droit à dix minutes à l’abri, et récupèrent 1d6 de Santé et 2 de Magie.
-        </p>
-        <p>
-          Le sentier s’engage tout de suite dans le goulet, un couloir de roche de vingt pas sur deux. À mi-chemin, sa paroi gauche s’est écroulée et a laissé un éboulis, une grande pente de cailloux jusqu’à la vallée. En face, une corniche domine le passage de six mètres. Partout ailleurs, c’est le vide.
+          Entre le puits de la ruine et le sentier s’étend un plateau de pierre nue, bordé par une falaise. Près de Haltevoie, des bancs de brouillard masquent par moments le chemin. Près de Sentinelle, le soleil couchant éblouit les voyageurs. À l’ouest, le sentier s’engage dans le goulet (zone 2), seul passage vers la vallée.
         </p>
         <Plan id="act-ii/courtesy-of-steel" cle="dehors" />
         <p>
-          <Pnj slug="mercenary-archer-tomas-rell">Tomas Rell</Pnj>, un chasseur nordique au nez qui pèle, est couché sur la corniche avec son arc. Il se plaint de tout, mais il suit Cassian depuis six ans. Le capitaine attend au bout du goulet, près des mules, avec <Pnj slug="mercenary-mage-linneve">Linneve</Pnj>, une jeune mage bretonne trop pauvre pour finir ses études. Elle préfère la fumée et les illusions aux sorts qui blessent.
+          Si les personnages sont sortis par le puits, ils traversent ce plateau en direction du goulet. S’ils ont choisi une autre issue ou sont restés dans la ruine, reportez-vous aux sections correspondantes ci-dessous.
         </p>
-        <p>
-          Vos notes des scénarios 5 et 6 vous diront qui d’autre est dans la montagne ce soir. L’Avance est le compteur des jours gagnés sur le Thalmor, et l’Attention mesure à quel point il recherche le groupe.
-        </p>
-        <RuleBox title="Qui est là ce soir" label="À vérifier dans vos notes">
-          <p>
-            <strong>Avance à la sortie de la ruine.</strong> À 2 ou plus, Cassian n’a que Tomas et Linneve. À 1, ajoutez un homme de main. À 0, ajoutez-en deux.
-          </p>
-          <p>
-            <strong>Deux ou trois joueurs seulement.</strong> Retirez un homme de main. S’il n’y en a aucun, retirez Linneve avec sa fumée et son don, et donnez ses répliques à Tomas.
-          </p>
-          <p>
-            <strong>Attention à 3 ou plus en ville.</strong> Vaelor a décrit les personnages, et Cassian les reconnaît au premier coup d’œil.
-          </p>
-          <p>
-            <strong>Yara a été payée pour faire le guet.</strong> La guide a coupé sa corde bleue, et le groupe l’a trouvée au fond du puits. Si l’Avance à l’arrivée était d’au moins 1, <Pnj slug="guide-yara-stonepath">Yara</Pnj> est cachée en haut de l’éboulis. À 0, elle est prisonnière, assise près des mules sous une couverture.
-          </p>
-          <p>
-            <strong>Yara n’a pas été payée.</strong> Elle est rentrée chez elle. Sa corde pend toujours dans le puits, et vous laisserez les joueurs en tirer leurs conclusions.
-          </p>
-          <p>
-            <strong>Le berger au bonnet connaît la vérité sur son frère.</strong> Il les suit par les hauteurs et les aidera une fois, à leur appel, ou deux fois s’ils ont sauvé le troisième berger, qu’on appelle ici le survivant.
-          </p>
-          <p>
-            <strong>On lui a menti, ou un berger est mort au col par leur faute.</strong> Il les guette au-dessus de l’éboulis, avec des pierres.
-          </p>
-        </RuleBox>
 
-        <BookHeading>Traverser le plateau</BookHeading>
+        <BookHeading>Repérer l’embuscade</BookHeading>
         <p>
-          Du côté de Haltevoie, des nappes de brouillard cachent et découvrent le sentier. Du côté de Sentinelle, le soleil couchant éblouit tout le monde. Des joueurs méfiants peuvent examiner les lieux, et un seul personnage suffit pour chaque jet. S’ils avancent sans précaution, passez à « Cassian barre le chemin ».
+          Les personnages peuvent examiner les environs avant d’avancer. Un seul d’entre eux effectue chacun des jets suivants. S’ils ne prennent aucune précaution, passez directement à la zone 2.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Regarder les traces autour du puits',
-              test: 'Perception DD 12',
-              suite: 'Les bottes ont écrasé le lichen, et les empreintes sont fraîches. Donnez aux joueurs le nombre exact de mercenaires.',
-              rate: 'les bergers, les mules et le groupe ont tout piétiné, et les empreintes sont illisibles.'
-            },
-            {
-              quoi: 'Observer le goulet de loin',
-              test: 'Perception DD 15',
-              suite: 'Une plume rousse dépasse de la corniche, et derrière elle, un archer couché. En cas de combat, le groupe agira en premier, sans jet. Le DD tombe à 12 si la corde, le berger ou les traces ont déjà donné l’alerte.',
-              rate: 'le goulet paraît désert. En cas de combat, les mercenaires agiront en premier.'
-            },
-            {
-              quoi: 'Regarder par terre à l’entrée du goulet',
-              suite: 'Un jeton de laiton gravé de trois plumes brille sous une pierre. C’est le repère de tir de Tomas. Si on le déplace, sa première flèche manquera sa cible.'
-            }
-          ]}
-        />
-        <Autrement titre="Si le groupe sort par la porte de la falaise">
-          <p>
-            Un escalier caché relie la ruine à une grande porte, dans la falaise, juste au-dessus de la corniche. Le survivant le connaît. Sans lui, le groupe met une heure à le découvrir. Cassian croit cette porte condamnée et ne la surveille pas. Si le berger au bonnet n’a pas encore parlé aux personnages, il les a vus ouvrir et les rejoint sur la rampe, à voix basse.
-          </p>
-          <p>
-            La rampe descend dans le dos de Tomas.
-          </p>
-          <Choix
-            options={[
-              {
-                quoi: 'S’approcher de Tomas sans bruit',
-                test: 'Furtivité DD 12, tout le groupe ensemble',
-                suite: 'Il n’entend rien. Le groupe peut le frapper par surprise, avec 1d6 dégâts de plus, ou poser une lame sur son épaule et appeler Cassian. Avec un otage, on a +2 à tous les jets de Discours contre le capitaine.',
-                rate: 'Tomas se retourne et hurle. En bas, on dégaine, et Cassian doit d’abord calmer ses propres hommes avant de discuter.'
-              },
-              {
-                quoi: 'L’appeler tranquillement',
-                suite: 'Il lâche un juron et lève les deux mains. « Personne ne bouge », ordonne Cassian d’en bas. Il n’y a pas de bonus, mais pas de rancune non plus.'
-              }
-            ]}
-          />
-          <p>
-            Enchaînez avec la discussion, le capitaine en bas et le groupe en haut.
-          </p>
-        </Autrement>
-        <Autrement titre="Si le groupe attend les mercenaires sous terre">
-          <p>
-            Cassian craint les pièges, mais l’heure du courrier approche. Au bout d’une heure, il se résigne et toute la troupe descend par le puits. Dans ces couloirs, un seul mercenaire peut attaquer à la fois.
-          </p>
-          <Choix
-            options={[
-              {
-                quoi: 'Remettre en marche les pièges de la ruine',
-                suite: 'Il faut que les machines n’aient pas été éteintes au scénario 6. Chaque piège élimine un homme de main, ou inflige 1d8 dégâts à Cassian, Linneve ou Tomas. Après le premier, une voix s’élève dans le noir. « Arrêtez ! On discute. » Jouez la négociation à tâtons, dans les couloirs.'
-              },
-              {
-                quoi: 'Les laisser passer et sortir derrière eux',
-                test: 'Furtivité DD 12',
-                suite: 'Le goulet est désert. Le groupe délivre Yara si elle est prisonnière, garde toutes ses trouvailles et file vers la vallée sans avoir vu le capitaine ni sa lettre. Allez à « Une soirée autour du feu ».',
-                rate: 'quelqu’un heurte Cassian de plein fouet dans un tournant. Il s’excuse par réflexe, puis il comprend à qui il parle.'
-              }
-            ]}
-          />
-        </Autrement>
-        <Autrement titre="Si le groupe a dormi dans la ruine">
-          <p>
-            Les mercenaires sont arrivés à la nuit tombée. Leur rendez-vous est pour la nuit suivante, donc rien ne les obligeait à descendre parmi les pièges, et ils ont campé sur le chemin. La rencontre a lieu au matin, sans soleil couchant, et se joue de la même façon.
-          </p>
-        </Autrement>
-        <RuleBox title="Quand un jet est raté de peu" label="Rappel">
-          <p>
-            Ici, « Raté » s’applique à un échec de 5 points ou plus. De 1 à 4 points, l’action réussit avec un petit ennui, à inventer si le choix n’en donne pas.
-          </p>
-        </RuleBox>
+        <p>
+          Un jet de Perception DD 12 permet d’étudier les traces autour du puits. Des empreintes récentes ont écrasé le lichen et révèlent le nombre exact de mercenaires. En cas d’échec, elles se confondent avec celles des bergers, des mules et du groupe.
+        </p>
+        <p>
+          Un personnage qui observe le goulet à distance et réussit un jet de Perception DD 15 distingue une plume rousse au bord de la corniche, puis l’archer allongé derrière elle. Le DD passe à 12 si la corde, le berger ou les traces ont déjà éveillé la méfiance du groupe. Si un combat éclate dans le goulet, les personnages agissent alors en premier, sans jet. En cas d’échec, ils ne remarquent rien, et ce sont les mercenaires qui agissent en premier.
+        </p>
+        <p>
+          À l’entrée du goulet, un personnage qui examine le sol trouve sans jet un jeton de laiton gravé de trois plumes, coincé sous une pierre. Tomas s’en sert de repère pour régler son tir. Si le jeton est déplacé, sa première flèche manque automatiquement sa cible.
+        </p>
+
+        <BookHeading>Sortir par la porte de la falaise</BookHeading>
+        <p>
+          Un escalier dissimulé relie la ruine à une grande porte percée dans la falaise, au-dessus de la corniche du goulet. Le survivant connaît cet accès. En son absence, il faut une heure pour le découvrir. Cassian croit la porte condamnée et ne la fait pas surveiller. Si le berger au bonnet n’a pas encore parlé aux personnages, il les voit ouvrir la porte et les rejoint discrètement sur la rampe qui descend derrière Tomas.
+        </p>
+        <p>
+          Le groupe peut s’approcher de l’archer en réussissant un jet collectif de Furtivité DD 12. Il a alors le choix entre l’attaquer par surprise, ce qui ajoute 1d6 aux dégâts, et le prendre en otage. Tant que Tomas est retenu, les personnages bénéficient d’un bonus de +2 à tous leurs jets de Discours contre Cassian. En cas d’échec, Tomas donne l’alerte et les mercenaires dégainent. Cassian doit calmer ses propres hommes avant de pouvoir parler.
+        </p>
+        <p>
+          Si les personnages se contentent d’appeler Tomas, il lève les mains en jurant et Cassian ordonne à tous de rester immobiles. Le groupe n’en retire ni avantage ni hostilité. Dans tous les cas où le dialogue s’engage, jouez la zone 2 avec le capitaine au fond du goulet et les personnages au-dessus de lui.
+        </p>
+
+        <BookHeading>Attendre dans la ruine</BookHeading>
+        <p>
+          Cassian se méfie des pièges, mais l’heure de son rendez-vous approche. Après une heure d’attente, il descend par le puits avec toute sa troupe. L’étroitesse des couloirs ne permet qu’à un seul mercenaire d’attaquer à la fois.
+        </p>
+        <p>
+          Si les machines de la ruine n’ont pas été éteintes au scénario 6, les personnages peuvent réactiver ses pièges. Chacun met hors de combat un homme de main ou inflige 1d8 dégâts à Cassian, à Linneve ou à Tomas. Dès le premier piège, Cassian demande à négocier. Jouez alors la discussion de la zone 2 dans l’obscurité des couloirs.
+        </p>
+        <p>
+          Les personnages peuvent aussi laisser passer la troupe et ressortir derrière elle en réussissant un jet de Furtivité DD 12. Ils traversent le goulet désert, délivrent Yara si elle est prisonnière et rejoignent la vallée avec toutes leurs découvertes. Ils ne rencontrent pas Cassian et n’apprennent rien de sa lettre. Passez à la zone 5. En cas d’échec, l’un d’eux heurte Cassian au détour d’un couloir, et le capitaine comprend aussitôt à qui il a affaire.
+        </p>
+
+        <BookHeading>Passer la nuit dans la ruine</BookHeading>
+        <p>
+          Si le groupe a dormi dans la ruine, les mercenaires sont arrivés à la tombée du jour et ont campé sur le sentier. Leur rendez-vous est fixé à la nuit suivante, et ils n’ont eu aucune raison d’affronter les pièges. La rencontre se déroule de la même manière, mais au matin et sans soleil couchant.
+        </p>
       </BookSection>
 
-      <BookSection title="Cassian barre le chemin">
+      <BookSection title="2. Le goulet">
         <p>
-          C’est la grande scène de la soirée. Lisez ce texte à l’entrée du goulet.
+          Ce couloir rocheux mesure vingt pas de long et deux de large. À mi-chemin, la paroi de gauche s’est effondrée et forme un éboulis qui descend jusqu’à la vallée. En face, une corniche surplombe le passage de six mètres. Tomas y est embusqué avec son arc. Cassian et Linneve attendent près des mules, à l’autre extrémité. Lorsque les personnages s’engagent dans le goulet, lisez ou paraphrasez le texte suivant.
         </p>
         <ALire>
           <p>
-            Le sentier s’enfonce entre deux murs de roche, si serrés que vous marchez deux par deux. Il y a du crottin frais sous vos pieds. Quelque part devant vous, une mule souffle.
+            Les parois se resserrent et ne laissent passer que deux personnes de front. Le sol est couvert de crottin frais, et l’on entend souffler une mule un peu plus loin.
           </p>
           <p>
-            Un homme sort de l’ombre et s’arrête au milieu du passage, les bras écartés, les mains vides. Il a la quarantaine, une barbe courte et un foulard couleur de poussière. Derrière lui, une jeune mage fixe l’un de vos sacs. L’homme vous compte. Puis il lève les yeux vers la falaise, juste au-dessus de vous, et fait un petit signe de tête à quelqu’un.
+            Un homme d’une quarantaine d’années s’avance au milieu du passage, les bras écartés et les mains vides. Il porte une barbe courte et un foulard gris de poussière. Une jeune femme en tenue de mage se tient derrière lui, le regard fixé sur l’un de vos sacs. L’homme vous compte, puis adresse un signe de tête à quelqu’un, en haut de la falaise.
           </p>
           <p>
-            « Tout le monde va bien ? Pas de blessé ? »
+            « Tout le monde va bien ? Pas de blessé ? »
           </p>
         </ALire>
         <Plan id="act-ii/courtesy-of-steel" cle="goulet" />
+
+        <BookHeading>Cassian Vel</BookHeading>
         <p>
-          Cassian attend vraiment la réponse. S’il y a un blessé, il lance un bandage propre avant de parler affaires. La jeune mage est Linneve.
+          La question de Cassian est sincère, et il offre un bandage propre si un personnage est blessé. Il se présente ensuite, réclame la tablette et le fragment, promet de laisser partir le groupe et signale honnêtement la présence de son archer. Il répond sans impatience à toutes les questions, car une longue discussion lui convient mieux qu’un combat.
         </p>
         <p>
-          « Cassian Vel. On me paie pour une tablette en métal et un cristal bleu. Posez-les par terre et rentrez chez vous. J’ai un archer là-haut, autant que vous le sachiez. »
+          Il explique qu’il n’est pas entré dans la ruine parce que trois bergers y sont descendus avant lui et que ses employeurs ont évité de lui dire ce qu’ils étaient devenus. Si les personnages refusent de céder, il répond qu’il est attendu au relais du col avant l’aube et qu’il devra rendre des comptes s’il s’y présente les mains vides. Veillez à ce qu’il mentionne ce relais au cours de l’échange, car le groupe pourrait avoir à s’y rendre (zone 4).
         </p>
         <p>
-          Laissez les joueurs répondre. Il ne s’impatiente pas, car tant qu’on parle, personne ne saigne. Voici ses réponses aux questions les plus probables.
+          Interrogé sur ses ordres ou sur le sort réservé au groupe, il affirme que personne ne sera tué, puis demande avec inquiétude si les personnages ont entendu dire le contraire. Sa main se porte alors vers la poche de sa veste. Décrivez ce geste sans demander de jet, et répétez-le chaque fois qu’il est question de ses ordres ou de témoins.
         </p>
         <p>
-          <strong>Pourquoi n’est-il pas descendu lui-même ?</strong> « Trois bergers sont descendus avant nous. J’ai demandé de leurs nouvelles, et on m’a parlé de la pluie. J’ai laissé mes gens dehors. »
+          Cassian porte également une lourde bague représentant un œil entouré de trois plumes, l’emblème qui figure sur le cachet du dossier d’Ammar. Le Thalmor la lui a prêtée pour asseoir son autorité. Si un personnage nomme le Thalmor devant lui, il rougit et dissimule sa main. Le groupe bénéficie d’un bonus de +2 à son premier jet de Discours contre lui.
         </p>
         <p>
-          <strong>Et si on refuse ?</strong> « On m’attend au relais du col avant l’aube. Si j’arrive les mains vides, c’est à moi qu’on posera la question. » Faites-lui citer ce relais d’une façon ou d’une autre, car le groupe devra peut-être y aller cette nuit.
-        </p>
-        <p>
-          <strong>Va-t-il les tuer ensuite ? Que disent ses ordres ?</strong> « Personne ne va tuer personne. » Il laisse passer un temps. « Pourquoi, on vous a dit quelque chose ? » Pendant qu’il parle, sa main monte vers la poche de sa veste. Décrivez ce geste sans demander de jet, et refaites-le à chaque question sur ses ordres ou au mot « témoin ».
-        </p>
-        <p>
-          Il porte aussi une grosse bague, un œil entouré de trois plumes. Les joueurs ont déjà vu ce dessin sur le cachet du dossier d’Ammar, les papiers volés au Thalmor au tout début de la campagne. C’est une bague prêtée, pour se faire obéir. Si un personnage nomme le Thalmor en face de lui, Cassian rougit et cache sa main, et le groupe a +2 à son premier jet de Discours contre lui.
-        </p>
-        <p>
-          S’il tient Yara, il pense rassurer tout le monde. « J’ai votre guide. Elle a mangé. Elle repart avec vous. » Les joueurs y entendront une menace, mais il est sincère et la libérera même après un combat.
+          Si Yara est prisonnière, Cassian annonce qu’elle a mangé et qu’elle repartira avec les personnages. Ses paroles peuvent passer pour une menace, mais il est de bonne foi et la libère même après un combat.
         </p>
 
-        <BookHeading>Passer un marché avec lui</BookHeading>
+        <BookHeading>Négocier</BookHeading>
         <p>
-          Il réclame d’abord les deux objets, puis se contente d’un seul. L’idée de la copie doit venir des joueurs. Tous ces marchés se concluent sans jet, mais annoncez leur prix, car Cassian livrera au Thalmor tout ce qu’il emporte.
+          Cassian demande d’abord les deux objets, puis accepte de n’en recevoir qu’un. Les accords suivants ne nécessitent aucun jet. Avant que les joueurs ne se décident, rappelez-leur que tout ce qu’ils cèdent sera remis au Thalmor.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Lui donner la tablette et le fragment',
-              prix: 'Le Thalmor aura les deux',
-              suite: 'Cassian range tout dans une sacoche et s’efface contre la paroi. Le relais du col est la seule chance de tout récupérer.'
-            },
-            {
-              quoi: 'Lui donner le fragment',
-              prix: 'Le Thalmor aura la clé',
-              suite: '« La tablette était en miettes. C’est ce que je dirai. » Le cristal pourra être repris dès cette nuit au relais, ou bien à Anvil, au scénario 9.'
-            },
-            {
-              quoi: 'Lui proposer une copie de la tablette',
-              prix: 'Le Thalmor aura la route de Masser',
-              suite: 'Avec une feuille et un fusain, il faut une demi-heure pour frotter tout le dessin, et le groupe garde ses deux trésors. Prévenez les joueurs : grâce à ce papier, le Thalmor saura où se poser sur la lune. Si la tablette a perdu un coin dans la ruine, la route manque, la copie est inutile et Cassian ne remarque rien.'
-            }
-          ]}
-        />
-        <Autrement titre="Si le groupe a laissé le fragment dans la ruine">
+        <p>
+          <strong>La tablette et le fragment.</strong> Cassian les range dans une sacoche et libère le passage. Le relais du col (zone 4) est la seule occasion de reprendre les deux objets.
+        </p>
+        <p>
+          <strong>Le fragment seul.</strong> Cassian prétendra que la tablette était en miettes. Le Thalmor obtient la clé de la machine, mais les personnages peuvent la reprendre la nuit même au relais, ou plus tard à Anvil, au scénario 9.
+        </p>
+        <p>
+          <strong>Une copie de la tablette.</strong> Cassian accepte cette solution si les joueurs y pensent d’eux-mêmes. Une feuille, un fusain et une demi-heure suffisent pour relever la gravure par frottement, et le groupe conserve ses deux objets. Prévenez les joueurs que cette copie indiquera au Thalmor où se poser sur Masser. Si la tablette a perdu un coin au scénario 6, la route est incomplète et la copie ne vaut rien, ce que Cassian ne remarque pas.
+        </p>
+        <p>
+          Si le groupe a laissé le fragment dans la ruine, il lui suffit de le dire. Linneve, qui perçoit la présence de l’éthérium, confirme que les sacs n’en contiennent pas. Cassian se fait décrire les pièges, laisse partir les personnages et descend avec elle, car le fragment suffira à lui valoir sa paie. Il remonte deux heures plus tard. Les personnages qui l’attendent au bord du puits le surprennent sur les échelons et bénéficient d’un bonus de +2 à leurs jets de Discours contre lui. Dans le cas contraire, il emporte le fragment au relais du col.
+        </p>
+
+        <BookHeading>Tromper les mercenaires</BookHeading>
+        <p>
+          Cassian ignore tout des Dwemers, mais Linneve entend l’éthérium émettre une note très grave à moins de dix pas. Si un personnage transporte le fragment, elle observe son sac depuis le début de la rencontre et finit par mentionner ce bruit. Dans son enfance, cette perception la faisait passer pour folle. Si un personnage la croit et lui confie un instant le cristal, elle l’écoute, le rend et devient sa complice. Elle ne dit rien à Cassian.
+        </p>
+        <p>
+          Les personnages peuvent remettre au capitaine de faux objets, par exemple un caillou bleu et une chute de laiton, en réussissant un jet de Discours DD 14. Cassian s’en va satisfait et le groupe garde tout. S’il manque de 1 à 4 points, il exige en plus une copie de la tablette. En cas d’échec, il leur rend le caillou tandis que Linneve commence à répandre sa fumée, et le combat s’engage (zone 3). Cette ruse échoue automatiquement si le véritable fragment se trouve à moins de dix pas de Linneve, sauf si elle est complice.
+        </p>
+        <p>
+          Ils peuvent aussi prétendre n’avoir rien trouvé, à condition d’avoir caché les objets au préalable, par exemple au fond de la ruine. Cette tromperie demande un jet de Discours DD 14. Cassian fouille les sacs, examine le journal de métal et le rend, puisqu’on ne lui a jamais parlé d’un livre. Il jurera au relais que la ruine était vide. S’il manque de 1 à 4 points, il poste Tomas près du puits jusqu’au matin, et le groupe doit attendre son départ pour récupérer les objets.
+        </p>
+        <p>
+          En cas d’échec, Cassian laisse partir les personnages, puis descend dans la ruine avec Linneve, qui trouve la cachette en deux heures grâce au chant du cristal. Le groupe peut encore l’intercepter à la sortie du puits, avec un bonus de +2 aux jets de Discours contre lui.
+        </p>
+
+        <BookHeading>Révéler le sort des bergers</BookHeading>
+        <p>
+          Le Thalmor avait engagé les trois bergers dont les personnages ont suivi la trace dans la ruine pour qu’ils déclenchent les pièges, sans les avertir du danger. Si un personnage le raconte, Cassian l’interrompt et regarde ses deux compagnons. « Eux aussi, on leur avait payé la moitié d’avance ? »
+        </p>
+        <p>
+          Un jet de Discours DD 14 le convainc que sa troupe subira le même sort. Il rompt son contrat, libère le passage sans rien prendre et montre sa lettre au groupe. Il la conserve ensuite comme preuve contre le Thalmor. S’il manque de 1 à 4 points, il demande malgré tout une copie de la tablette. En cas d’échec, il croit à un mensonge et réclame les objets une dernière fois.
+        </p>
+        <p>
+          Le témoignage du survivant, qui a vu mourir son ami à la veste verte dans le couloir aux lames, donne un bonus de +2 à ce jet. Les personnages qui ignorent le sort des bergers peuvent tenter le même jet s’ils montrent à Cassian l’ordre de Vaelion Sul contenu dans le dossier d’Ammar, qui condamne tous ceux qui ont lu ses comptes.
+        </p>
+
+        <BookHeading>La lettre</BookHeading>
+        <p>
+          Un joueur intrigué par le geste de Cassian peut effectuer un jet de Perception DD 13. En cas de réussite, son personnage remarque un papier plié qui dépasse de la poche et un cachet aux trois plumes.
+        </p>
+        <RuleBox title="La lettre de Cassian" label="Document">
           <p>
-            Il suffit de l’avouer. Linneve, sensible à l’éthérium, confirme que leurs sacs sont muets. Les personnages viennent de franchir les pièges, alors Cassian se les fait décrire un par un, laisse tout le monde partir et descend avec elle. Le fragment suffira pour sa paie.
+            « Reprenez la tablette. Préservez l’éthérium. Ne laissez aucun témoin capable de parler. Le ciel n’attend pas les empires. V. S. »
           </p>
           <p>
-            Il remonte deux heures plus tard. Un groupe resté au bord du puits le trouve suspendu aux échelons, avec +2 pour lui parler. Sinon, le cristal part au relais du col.
-          </p>
-        </Autrement>
-
-        <BookHeading>Tromper Cassian sans tromper Linneve</BookHeading>
-        <p>
-          Le capitaine ne connaît rien aux Dwemers. Linneve, elle, entend l’éthérium chanter à moins de dix pas, une seule note très grave. Si le fragment est dans un sac, elle regarde ce sac depuis le début, la tête penchée.
-        </p>
-        <p>
-          « Il y a un bruit, là, dans votre sac. Non, rien. Enfin, si. »
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Mettre Linneve dans la confidence',
-              suite: 'Petite, elle passait pour folle à cause de cette note. Si quelqu’un la croit et lui prête le cristal un instant, elle le garde contre son oreille, le rend et se tait.'
-            },
-            {
-              quoi: 'Donner de faux objets',
-              test: 'Discours DD 14',
-              suite: 'Avec un caillou bleu, une chute de laiton et une bonne histoire, Cassian repart content et le groupe garde tout. De 1 à 4 points manqués, il exige aussi une copie de la tablette. Tant que le vrai cristal est à portée d’oreille, Linneve fait échouer la ruse, sauf si elle est complice.',
-              rate: 'Cassian soupèse le caillou et le leur rend. Derrière lui, de la fumée coule déjà des doigts de Linneve.'
-            },
-            {
-              quoi: 'Dire qu’ils n’ont rien trouvé',
-              test: 'Discours DD 14',
-              suite: 'Les objets doivent déjà être cachés, au fond de la ruine par exemple. Cassian fouille, ouvre le journal de métal, le regarde longtemps et le referme. « On ne m’a pas parlé d’un livre. » Au relais, il jurera que la ruine était vide. De 1 à 4 points manqués, Tomas monte la garde au puits jusqu’au matin, et la cachette devra attendre.',
-              rate: 'il laisse filer le groupe, puis descend avec Linneve, guidée par le chant du cristal. En deux heures, elle a trouvé la cachette. Au bord du puits, le groupe peut encore lui barrer la route, avec +2 pour lui parler.'
-            }
-          ]}
-        />
-
-        <BookHeading>Lui raconter la mort des bergers</BookHeading>
-        <p>
-          Le groupe a trouvé leurs corps dans la ruine. Le Thalmor avait engagé ces trois hommes du col pour déclencher les pièges à la place des autres, sans les prévenir. Si un personnage le raconte, Cassian lève la main pour l’interrompre.
-        </p>
-        <p>
-          « Attendez. » Il cherche Tomas des yeux sur la corniche, puis Linneve. « Eux aussi, on leur avait payé la moitié d’avance ? »
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Le convaincre que ses compagnons seront les suivants',
-              test: 'Discours DD 14',
-              suite: 'Il rompt son contrat et libère le passage sans rien prendre. Il montre même sa lettre au groupe, puis la remet dans sa poche. Ce sera sa preuve, le jour où le Thalmor viendra le chercher. De 1 à 4 points manqués, il demande quand même une copie de la tablette.',
-              rate: 'il croit à une histoire inventée pour l’attendrir, et exige les objets une dernière fois.'
-            },
-            {
-              quoi: 'Faire parler le survivant',
-              suite: 'Il décrit la mort de son ami à la veste verte, dans le couloir aux lames. Personne ne l’interrompt, et le groupe a +2 pour convaincre Cassian.'
-            },
-            {
-              quoi: 'Lui montrer un ordre de Vaelion Sul',
-              suite: 'Une feuille du dossier d’Ammar, signée de l’archimage, condamne tous les lecteurs de ses comptes. Elle permet de tenter le même jet, même sans connaître le sort des bergers.'
-            }
-          ]}
-        />
-
-        <BookHeading>La lettre dans sa poche</BookHeading>
-        <p>
-          Un joueur intrigué par la main de Cassian peut demander un jet de Perception DD 13. S’il réussit, son personnage aperçoit un coin de papier et un cachet aux trois plumes.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Voler la lettre',
-              test: 'Vol à la tire DD 14',
-              suite: 'Le capitaine doit être à portée de main, penché sur un sac par exemple. De 1 à 4 points manqués, le papier se déchire, et le voleur n’emporte que la dernière phrase, les initiales et le cachet.',
-              rate: 'Cassian lui saisit le poignet. « Ne lisez pas ça », dit-il tout bas, pour que Tomas n’entende pas.'
-            },
-            {
-              quoi: 'Retourner Tomas ou Linneve contre lui',
-              test: 'Discours DD 13',
-              suite: 'Le compagnon choisi abandonne son arme et s’en va, même au milieu d’un combat. La lettre entière, mise sous ses yeux, dispense du jet.',
-              rate: 'il hésite pendant un tour, puis se range du côté de son capitaine, qui a tout entendu.'
-            },
-            {
-              quoi: 'Lire la lettre à voix haute',
-              suite: 'Il faut l’avoir entière. Lisez l’encadré, puis jouez « Tomas apprend la vérité ». Ensuite, plus aucun mercenaire n’accepte de se battre, et Cassian libère le passage sans rien réclamer.'
-            }
-          ]}
-        />
-        <RuleBox title="La lettre de Cassian" label="À lire aux joueurs">
-          <p>
-            « Reprenez la tablette. Préservez l’éthérium. Ne laissez aucun témoin capable de parler. Le ciel n’attend pas les empires. V. S. »
+            L’avant-dernière phrase est la formule de Vaelion Sul, qu’il prononcera au scénario 9. Lisez-la distinctement afin que les joueurs puissent la reconnaître. Si on l’interroge sur les initiales, Cassian donne sans hésiter le nom de l’archimage, qu’il n’a jamais rencontré.
           </p>
         </RuleBox>
         <p>
-          Ralentissez sur la phrase du ciel. C’est la signature de Vaelion Sul, et les joueurs doivent la reconnaître quand il la prononcera au scénario 9. Interrogé sur ces initiales, Cassian donne aussitôt le nom de l’archimage. Il ne l’a jamais rencontré.
-        </p>
-
-        <BookHeading>Tomas apprend la vérité</BookHeading>
-        <p>
-          Après la lecture de la lettre, l’arc de Tomas s’abaisse lentement sur la corniche.
+          Voler la lettre demande un jet de Vol à la tire DD 14 et n’est possible que si Cassian se trouve à portée de main, par exemple lorsqu’il se penche sur un sac. S’il manque de 1 à 4 points, le papier se déchire et le voleur n’obtient que la dernière phrase, les initiales et le cachet. En cas d’échec, Cassian lui saisit le poignet et lui demande à voix basse de ne pas lire ce document, pour que Tomas ne l’entende pas.
         </p>
         <p>
-          « Capitaine. C’est quoi, cette histoire de témoins ? »
+          Les personnages peuvent retourner Tomas ou Linneve contre leur capitaine en réussissant un jet de Discours DD 13, y compris pendant un combat. Le mercenaire dépose son arme et s’en va. Aucun jet n’est nécessaire si on lui montre la lettre entière. En cas d’échec, il hésite pendant un tour, puis se range aux côtés de Cassian, qui a tout entendu.
         </p>
-        <p>« J’allais t’en parler. Après la paie. Je ne comptais pas le faire, Tomas. »</p>
-        <p>« Vous m’avez dit de viser les jambes. J’ai trouvé ça bizarre, et je n’ai rien demandé. Six ans que je ne demande rien. »</p>
         <p>
-          « Et nous ? dit Linneve. On l’a vue aussi, la ruine. On est assis devant depuis des heures. Il fait quoi de nous, celui qui a signé ça ? »
+          Si un personnage lit à voix haute la lettre entière, Tomas abaisse son arc et demande des explications. Cassian avoue qu’il n’avait pas l’intention d’obéir et qu’il comptait en parler après la paie. Tomas comprend pourquoi il avait reçu la consigne de viser les jambes. Linneve fait alors remarquer que les mercenaires ont vu la ruine, eux aussi, et que l’auteur de la lettre les considérera comme des témoins. Cassian ne sait que répondre et se tourne vers les personnages. Laissez les joueurs intervenir. Plus aucun mercenaire n’accepte ensuite de se battre, et le capitaine libère le passage sans rien réclamer.
         </p>
-        <p>Cassian ne trouve pas de réponse et se tourne vers les personnages. Demandez aux joueurs ce qu’ils disent.</p>
       </BookSection>
 
-      <BookSection title="Si on se bat dans le goulet">
+      <BookSection title="3. Le combat dans le goulet">
         <p>
-          Une arme tirée, un mensonge découvert ou un dernier refus déclenchent le combat. « Dommage », dit Cassian, et il dégaine.
+          Le combat éclate si un personnage tire une arme, si une tromperie est découverte ou si le groupe oppose un refus définitif à Cassian. Demandez immédiatement aux joueurs quels personnages transportent la tablette et le fragment. Les deux objets doivent avoir des porteurs différents.
         </p>
         <p>
-          Demandez tout de suite le nom des deux porteurs, un pour la tablette et un autre pour le fragment. Les mercenaires visent les sacs et cherchent à ne tuer personne. Linneve noie le goulet dans la fumée, Tomas peste contre elle et tire dans les jambes du porteur de la tablette, et Cassian fonce sur lui à travers la fumée. Si un porteur s’enfuit, Tomas tire pour de bon.
+          Les mercenaires veulent s’emparer des sacs et évitent de tuer. Au premier tour, Linneve emplit le goulet de fumée. Tomas tire dans les jambes du porteur de la tablette, et Cassian charge ce dernier à travers la fumée. Si un porteur tente de s’enfuir, Tomas cesse de le ménager.
         </p>
         <RuleBox title="Se battre dans le goulet" label="Règle">
           <p>
-            <strong>La fumée.</strong> Les attaques à distance ont -2 dans les deux camps. On esquive donc les flèches de Tomas à 11 au lieu de 13, et les éclairs de Linneve à 12 au lieu de 14.
+            <strong>Fumée.</strong> Toutes les attaques à distance subissent un malus de -2, dans les deux camps. Le DD pour esquiver les flèches de Tomas passe ainsi de 13 à 11, et celui des éclairs de Linneve de 14 à 12.
           </p>
           <p>
-            <strong>Le passage étroit.</strong> On ne tient qu’à deux de front.
+            <strong>Passage étroit.</strong> Deux combattants au plus peuvent se tenir de front.
           </p>
           <p>
-            <strong>Le sac.</strong> Un porteur touché par Cassian ne perd pas de Santé, mais il doit réussir un jet d’Athlétisme DD 14 pour garder son sac. De 1 à 4 points manqués, il le garde et reçoit les dégâts.
+            <strong>Arracher un sac.</strong> Lorsque Cassian touche un porteur, il ne lui inflige pas de dégâts. Le personnage doit réussir un jet d’Athlétisme DD 14 pour conserver son sac. S’il manque de 1 à 4 points, il le conserve mais subit les dégâts de l’attaque.
           </p>
           <p>
-            <strong>La retraite.</strong> Avec un seul sac en main, Cassian siffle et toute sa troupe court vers les mules. Il reste un tour au groupe pour l’arrêter.
+            <strong>Repli.</strong> Dès que Cassian s’est emparé d’un sac, il siffle et sa troupe court vers les mules. Le groupe dispose d’un tour pour l’arrêter.
           </p>
         </RuleBox>
-        <Choix
-          options={[
-            {
-              quoi: 'Grimper jusqu’à Tomas',
-              test: 'Athlétisme DD 12',
-              prix: '1 tour',
-              suite: 'Des rochers écroulés servent d’escalier, en face de l’éboulis. Tomas ne sait pas se battre de près. Il jette son arc et se rend.',
-              rate: 'une pierre bascule et le personnage glisse jusqu’en bas. Il pourra recommencer au tour suivant.'
-            },
-            {
-              quoi: 'Pousser le rocher de la corniche',
-              suite: 'Une fois là-haut, on peut faire basculer un gros bloc dans le goulet, une seule fois. Deux mercenaires reçoivent 1d8 dégâts chacun.'
-            },
-            {
-              quoi: 'Appeler le berger au bonnet',
-              suite: 'S’il est leur ami, des pierres dévalent de la paroi d’en face et infligent 1d8 dégâts à deux mercenaires. Cochez une de ses aides.'
-            }
-          ]}
-        />
 
-        <BookHeading>Cassian pose son épée</BookHeading>
+        <BookHeading>La corniche</BookHeading>
         <p>
-          Il s’arrête à 11 de Santé, ou dès que ses deux compagnons sont hors de combat. « Bon. C’est fini. Laissez-moi emmener mes blessés, s’il vous plaît. » Sa veste, arrachée dans la mêlée, traîne sur les cailloux, avec la lettre dans la poche.
+          Des rochers éboulés permettent de rejoindre Tomas, en face de l’éboulis. L’ascension prend 1 tour et demande un jet d’Athlétisme DD 12. En cas d’échec, une pierre bascule et le personnage glisse jusqu’en bas, mais il peut recommencer au tour suivant. Tomas ne sait pas combattre au corps à corps et se rend dès qu’un adversaire l’atteint.
         </p>
         <p>
-          La réponse des joueurs décidera de son camp au scénario 9.
-        </p>
-        <Choix
-          titre="Que faire de Cassian battu"
-          options={[
-            {
-              quoi: 'Le laisser partir avec ses blessés',
-              suite: 'Il remercie d’un signe de tête et charge Tomas ou Linneve sur une mule. Il évitera le relais, où il n’a plus rien à livrer. Le Thalmor va le traquer pour avoir épargné des témoins, et il se souviendra de ce geste.'
-            },
-            {
-              quoi: 'Lui prendre ses armes et ses mules',
-              suite: 'Le groupe repart avec des épées et des bêtes. Cassian descend à pied, un blessé sur le dos. Un mercenaire désarmé ne trouve plus d’employeur, et il finira par retourner au Thalmor. Notez que le groupe l’a humilié.'
-            }
-          ]}
-        />
-        <Autrement titre="Si Cassian est capturé ou tué">
-          <p>
-            Il porte la lettre et la bague aux trois plumes. Avec elle, on peut se faire passer pour un envoyé du Thalmor devant un de ses espions, le temps d’une conversation. Prisonnier, il supplie qu’on libère ses compagnons. Prévenez les joueurs que le Thalmor surveille les portes de la ville, et qu’un prisonnier recherché les fera repérer. S’ils le relâchent en route, comptez-le comme épargné.
-          </p>
-        </Autrement>
-
-        <BookHeading>S’enfuir par l’éboulis</BookHeading>
-        <p>
-          La pente est ouverte à tout moment, mais annoncez le danger avant que quelqu’un s’élance. Si Tomas est encore sur sa corniche, il a le temps de tirer une flèche sur chaque porteur, et cette fois il ne vise pas les jambes. Ensuite, tout le monde arrive en bas, même le survivant, porté sur un dos, et les mercenaires renoncent à les suivre.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Dévaler la pente',
-              test: 'Athlétisme ou Survie DD 12',
-              suite: 'Chacun fait son jet, à DD 14 si le berger en colère les bombarde de pierres.',
-              rate: 'au joueur de choisir entre 1d6 dégâts et la perte de son sac, accroché à un rocher où les mercenaires iront le ramasser.'
-            },
-            {
-              quoi: 'Suivre les signes de Yara',
-              suite: 'Cachée en haut de la pente, elle montre du doigt les pierres solides. Tout le groupe a +2.'
-            }
-          ]}
-        />
-        <p>
-          Les objets perdus dans la pente partent au relais du col avec Cassian. Si Yara était prisonnière, elle rattrape le groupe une heure plus tard, en se frottant les poignets.
+          Un personnage parvenu sur la corniche peut faire basculer un gros rocher dans le goulet. Cette action n’est possible qu’une fois et inflige 1d8 dégâts à deux mercenaires. Si le berger au bonnet est un allié du groupe, les personnages peuvent aussi dépenser l’une de ses aides pour qu’il fasse tomber des pierres depuis la paroi opposée, avec le même effet.
         </p>
 
-        <BookHeading>Si le groupe perd le combat</BookHeading>
+        <BookHeading>La reddition de Cassian</BookHeading>
         <p>
-          Cassian prend la tablette et le fragment, fait panser les blessés, puis attacher tout le monde. Avant de partir, il plante un couteau dans la terre, à quelques mètres des prisonniers, et Tomas n’en croit pas ses yeux.
+          Cassian dépose son épée lorsque sa Santé descend à 11 ou que ses deux compagnons sont hors de combat. Il demande la permission d’emmener ses blessés. Sa veste, arrachée pendant l’affrontement, est tombée au sol avec la lettre dans la poche. Le sort que lui réservent les personnages déterminera son camp au scénario 9.
         </p>
-        <p>« Vous leur laissez un couteau ? »</p>
-        <p>« Il va geler, cette nuit. »</p>
-        <p>« Ils savent où on va, capitaine. Deux heures de marche. Ils vont nous courir après. »</p>
-        <p>« C’est possible. Prends les mules, Tomas. »</p>
         <p>
-          En dix minutes, les personnages rampent jusqu’à la lame et coupent leurs cordes. Le chemin du relais est ouvert.
+          S’ils le laissent partir avec ses blessés, il les remercie et évite le relais, où il n’a plus rien à livrer. Le Thalmor le recherchera pour avoir épargné des témoins, et il se souviendra de leur clémence. S’ils lui prennent ses armes et ses mules, le groupe peut les garder, mais Cassian repart à pied en portant un blessé. Aucun employeur ne voudra d’un mercenaire désarmé, et il finira par retourner au service du Thalmor. Notez que le groupe l’a humilié.
+        </p>
+        <p>
+          S’il est capturé ou tué, les personnages trouvent sur lui la lettre et la bague aux trois plumes. Celle-ci permet de se faire passer pour un envoyé du Thalmor auprès d’un de ses espions, le temps d’une conversation. Prisonnier, Cassian supplie le groupe de libérer ses compagnons. Prévenez les joueurs que le Thalmor surveille les portes de la ville et que la présence d’un tel captif les fera repérer. S’ils le relâchent en chemin, considérez qu’ils l’ont épargné.
+        </p>
+        <p>
+          Cassian et ses compagnons peuvent jouer un rôle important au scénario 9. Si le combat tourne au massacre, faites-les battre en retraite plus tôt.
+        </p>
+
+        <BookHeading>Fuir par l’éboulis</BookHeading>
+        <p>
+          Les personnages peuvent à tout moment s’enfuir par l’éboulis, avant ou pendant le combat. Annoncez-leur les risques au préalable. Si Tomas occupe encore la corniche, il tire une flèche sur chaque porteur, sans chercher cette fois à épargner sa cible.
+        </p>
+        <p>
+          Chaque personnage effectue un jet d’Athlétisme ou de Survie DD 12. Le DD passe à 14 si un berger hostile leur jette des pierres. Si Yara est cachée en haut de la pente, elle leur indique les rochers stables et donne à tout le groupe un bonus de +2. En cas d’échec, le joueur choisit entre subir 1d6 dégâts et perdre son sac, qui s’accroche à un rocher où les mercenaires le récupèrent.
+        </p>
+        <p>
+          Tous les personnages atteignent la vallée, y compris le survivant, que l’un d’eux porte sur son dos, et les mercenaires renoncent à la poursuite. Les objets perdus partent avec Cassian pour le relais du col (zone 4). Si Yara était prisonnière, elle rejoint le groupe une heure plus tard, libre et indemne.
+        </p>
+
+        <BookHeading>En cas de défaite</BookHeading>
+        <p>
+          Si les personnages sont vaincus, Cassian prend la tablette et le fragment, fait soigner les blessés et ordonne de ligoter le groupe. Avant de partir, il plante un couteau dans le sol à quelques mètres d’eux, car la nuit sera glaciale. Tomas proteste que les prisonniers connaissent leur destination et les suivront. Cassian admet que c’est possible et se met en route. Les personnages atteignent la lame et se libèrent en dix minutes. Ils peuvent alors gagner le relais du col.
         </p>
       </BookSection>
 
-      <BookSection title="Une nuit au relais du col">
+      <BookSection title="4. Le relais du col">
         <p>
-          Cette partie se joue si Cassian a emporté la tablette, le fragment ou une copie, et si les joueurs veulent les récupérer. Ses mules sont trop rapides pour qu’on le rejoigne en chemin.
+          Jouez cette partie si Cassian a emporté la tablette, le fragment ou une copie, et si les personnages décident de les reprendre. Grâce à ses mules, il ne peut pas être rattrapé avant d’atteindre le relais.
         </p>
         <p>
-          Le relais est une grosse auberge isolée. Un vieux veilleur sourd y entretient le feu toute la nuit pour les voyageurs perdus. On entre au sud, dans la salle commune, éclairée par une fenêtre sur la cour, à l’est. Une écurie est accolée à la salle, avec une porte extérieure au nord et une petite porte intérieure. Le berger au bonnet connaît un raccourci qui y mène par derrière. S’il guide le groupe, cela compte comme une aide et donne +2 au jet pour passer par l’écurie.
+          Cette vaste auberge isolée se trouve à deux heures de marche. Un vieux veilleur sourd y entretient le feu toute la nuit pour les voyageurs égarés. L’entrée principale, au sud, donne sur la salle commune, dont une fenêtre s’ouvre à l’est sur la cour. L’écurie attenante possède une porte extérieure au nord et une petite porte qui communique avec la salle.
+        </p>
+        <p>
+          Le berger au bonnet connaît un raccourci qui mène à l’arrière de l’écurie. S’il y conduit le groupe, cela dépense une de ses aides et donne un bonus de +2 au jet pour passer par l’écurie. À l’arrivée des personnages dans la cour, lisez ou paraphrasez le texte suivant.
         </p>
         <ALire>
           <p>
-            Il est tard, et vous ne sentez plus vos doigts. Le relais est noir, sauf une fenêtre qui éclaire un carré de boue gelée dans la cour. Dans l’écurie, une mule tape du pied.
+            Le froid engourdit les doigts. L’auberge est plongée dans l’obscurité, à l’exception d’une fenêtre dont la lumière tombe sur la boue gelée. Une mule frappe du sabot dans l’écurie.
           </p>
           <p>
-            Derrière le carreau, au fond de la salle, Cassian est assis devant un très jeune Haut-Elfe crotté jusqu’aux genoux. Une sacoche est posée entre eux. Le jeune elfe écrit, s’arrête, souffle sur son encre et recommence. Près de l’entrée, deux voyageurs se tiennent très droits devant des bières pleines. Ils portent exactement les mêmes bottes.
+            Au fond de la salle, Cassian est assis en face d’un tout jeune Haut-Elfe aux bottes crottées, qui rédige un document avec application. Une sacoche est posée sur la table. Près de l’entrée, deux voyageurs au dos raide n’ont pas touché à leur bière. Leurs bottes sont identiques.
           </p>
         </ALire>
         <Plan id="act-ii/courtesy-of-steel" cle="relais" />
         <p>
-          Le jeune elfe est le courrier. Il s’est perdu dans la montagne et vient seulement d’arriver. C’est sa première affaire sérieuse, et il a si peur de mal faire qu’il soigne chaque ligne de son rapport. Les deux voyageurs sont ses soldats, et la sacoche contient les objets pris au groupe. Par la fenêtre, on entend tout.
+          Le jeune elfe est le courrier du Thalmor. Il s’est perdu dans la montagne et vient d’arriver. Il s’agit de sa première tâche importante, et la crainte de commettre une erreur le rend extrêmement pointilleux. Les deux voyageurs sont des soldats chargés de sa protection. La sacoche contient ce que Cassian a pris au groupe. Si les personnages ne possèdent pas la lettre de Cassian, elle est dépliée à côté.
         </p>
-        <p>« Et les témoins ? Il est écrit qu’il ne doit pas en rester. Je dois noter que c’est fait. »</p>
-        <p>« Notez que je voudrais être payé », dit Cassian.</p>
         <p>
-          « Oui, bien sûr. Mais si je laisse un blanc, on va me demander pourquoi. C’est moi qui signe, vous comprenez. »
-        </p>
-        <p>« Très bien. L’argent d’abord. »</p>
-        <p>
-          Les témoins, ce sont les personnages, et Cassian les couvre. Laissez aux joueurs le temps de le comprendre. Sa lettre est dépliée à côté de la sacoche, si le groupe ne l’a pas déjà.
+          La conversation s’entend depuis la fenêtre. Le courrier doit consigner dans son rapport la mort des témoins et demande à Cassian de la confirmer. Celui-ci élude la question et exige d’abord son argent. Laissez aux joueurs le temps de comprendre que ces témoins sont leurs personnages et que Cassian les protège.
         </p>
 
         <BookHeading>Voler la sacoche</BookHeading>
-        <Choix
-          options={[
-            {
-              quoi: 'Passer par l’écurie',
-              test: 'Furtivité DD 13',
-              suite: 'Entre les mules endormies, le voleur gagne la petite porte. Il attend que les soldats regardent ailleurs, tend le bras et rafle la sacoche avec la lettre.',
-              rate: 'une mule se met à braire, et les soldats se lèvent avant que le voleur ait atteint la table.'
-            },
-            {
-              quoi: 'Entrer comme un simple voyageur',
-              test: 'Vol à la tire DD 14',
-              suite: 'Le veilleur montre le feu du menton. Le personnage va s’y réchauffer, frôle la table au passage et ressort avec la sacoche et la lettre sous son manteau.',
-              rate: 'un des soldats lui pose la main sur l’épaule.'
-            },
-            {
-              quoi: 'Demander son aide au berger au bonnet',
-              suite: 'S’il lui reste une aide à donner, il lâche toutes les mules dans la cour. La salle entière se précipite à la fenêtre, et la sacoche disparaît sans aucun jet.'
-            }
-          ]}
-        />
         <p>
-          De 1 à 4 points manqués, le vol réussit sous les yeux des soldats. En cas de combat, le groupe n’affronte que ces deux-là. Le courrier plonge sous la table. Cassian garde les mains à plat, car il a livré sa marchandise et ne doit plus rien à personne. À l’étage, Tomas et Linneve entrouvrent leur porte, regardent leur capitaine immobile et la referment.
+          Un personnage peut traverser l’écurie sans réveiller les mules, puis atteindre la table par la petite porte en réussissant un jet de Furtivité DD 13. En cas d’échec, une mule se met à braire et les soldats se lèvent avant qu’il n’ait atteint la sacoche.
+        </p>
+        <p>
+          Il peut également entrer par la porte principale en se présentant comme un voyageur. Le veilleur l’invite à se réchauffer près du feu, et un jet de Vol à la tire DD 14 lui permet de saisir la sacoche en passant près de la table. En cas d’échec, un soldat l’arrête d’une main sur l’épaule.
+        </p>
+        <p>
+          Enfin, le berger au bonnet peut dépenser une aide pour libérer les mules dans la cour. Tous les occupants se précipitent à la fenêtre, et le groupe s’empare de la sacoche sans jet. Dans les trois cas, le voleur emporte aussi la lettre si elle se trouve sur la table.
+        </p>
+        <p>
+          Si un jet de vol manque de 1 à 4 points, le personnage prend la sacoche sous les yeux des soldats. En cas de combat, seuls ces deux hommes affrontent le groupe. Le courrier se cache sous la table. Cassian a livré sa marchandise et n’intervient pas. Tomas et Linneve, logés à l’étage, entrouvrent leur porte, puis la referment en voyant que leur capitaine reste immobile.
         </p>
 
-        <BookHeading>Parler à Cassian dans la cour</BookHeading>
+        <BookHeading>Parler à Cassian</BookHeading>
         <p>
-          On peut aussi frapper doucement au carreau. Cassian sort seul. « Vous avez trouvé le couteau. Bien », dit-il s’il les avait attachés. Il en a assez du Thalmor, mais il a deux compagnons à nourrir et ne partira pas pour rien.
+          Si un personnage frappe discrètement au carreau, Cassian le rejoint seul dans la cour. S’il avait fait ligoter le groupe, il se réjouit que les prisonniers aient trouvé le couteau. Il ne veut plus servir le Thalmor, mais doit nourrir ses deux compagnons et demande une contrepartie pour s’en aller.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Le payer pour qu’il s’en aille',
-              prix: '100 septims',
-              suite: 'Il réveille Tomas et Linneve, annonce au courrier qu’ils vont prendre l’air et disparaît dans la nuit. Le jeune elfe panique, et le groupe a +2 à son prochain jet pour prendre la sacoche.'
-            },
-            {
-              quoi: 'Lui promettre un service',
-              prix: 'Une dette envers Cassian',
-              suite: 'Il part de la même façon, avec le même +2 pour le groupe, mais sans toucher une pièce. Notez cette dette. Il la réclamera au scénario 9.'
-            }
-          ]}
-        />
+        <p>
+          Il accepte 100 septims ou la promesse d’un service. Dans le second cas, notez que le groupe a une dette envers lui, qu’il réclamera au scénario 9. Une fois l’accord conclu, il réveille Tomas et Linneve, invoque un prétexte auprès du courrier et disparaît avec eux. Son départ affole le jeune elfe, et le groupe bénéficie d’un bonus de +2 à son prochain jet pour prendre la sacoche.
+        </p>
 
-        <BookHeading>Si la sacoche repart avec le courrier</BookHeading>
+        <BookHeading>Si le courrier garde la sacoche</BookHeading>
         <p>
-          Au matin, le courrier rejoint sur la route quatre soldats et un convoi de caisses, trop bien gardé pour une attaque. Si les personnages le suivent un moment, un charretier leur apprend sa destination, Anvil, un port de l’Empire, très loin au sud.
+          Au matin, le courrier rejoint sur la route quatre soldats et un convoi de caisses trop bien protégé pour être attaqué. Si les personnages le suivent quelque temps, un charretier leur apprend qu’il se rend à Anvil, un port de l’Empire situé loin au sud.
         </p>
         <p>
-          La raison reste entre nous. La douane d’Anvil a saisi une énorme pierre d’éthérium du Thalmor, perdue parmi des centaines de caisses. Or deux morceaux d’éthérium vibrent quand on les rapproche, et le fragment servira à la retrouver. Le groupe pourra donc le reprendre là-bas, au scénario 9. La tablette, elle, s’embarque pour Alinor, la capitale des Hauts-Elfes, et elle est perdue pour toujours.
+          La douane d’Anvil a saisi une énorme pierre d’éthérium appartenant au Thalmor, qui se trouve égarée parmi des centaines de caisses. Deux morceaux d’éthérium vibrent lorsqu’on les rapproche, et le Thalmor compte utiliser le fragment pour la localiser. Ne révélez pas cette raison aux joueurs. Le groupe pourra reprendre le fragment à Anvil, au scénario 9. La tablette est embarquée pour Alinor, la capitale des Hauts-Elfes, et devient définitivement inaccessible.
+        </p>
+      </BookSection>
+
+      <BookSection title="5. La borne sept">
+        <p>
+          Cette scène a lieu quelle que soit l’issue des précédentes. Si le survivant accompagne le groupe, commencez par son départ. Les siens l’attendent devant une bergerie, au bas du col. Il se tourne vers le personnage qui l’a porté et promet au groupe une place à leur table.
+        </p>
+        <p>
+          Le lendemain soir, les personnages atteignent la borne sept, la vieille pierre qui marque le début du chemin de la ruine. Leur contact du scénario 4 les y attend. Il s’agit de l’archiviste <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> près de Haltevoie, ou du marchand <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> près de Sentinelle. Si ce contact a été arrêté, la libraire <Pnj slug="bookseller-nahla-bint-sahir">Nahla bint-Sahir</Pnj> le remplace.
+        </p>
+        <ALire>
+          <p>
+            Une odeur de soupe flotte sur la route. Près de la vieille borne, un feu brûle à côté d’une carriole arrêtée. Une silhouette se lève, approche une lanterne de chacun de vos visages et pousse un long soupir. Du pain et des couvertures sont préparés pour tout le monde.
+          </p>
+          <p>
+            Dans le ciel dégagé, Masser se lève derrière la montagne. La lune est si grande que l’on distingue des taches sombres à sa surface, et sa lumière rouge éclaire la borne et la vallée.
+          </p>
+        </ALire>
+        <p>
+          Le texte ci-dessous prend Celinne pour exemple. Les trois contacts fournissent les mêmes informations, mais Celinne parle avec lenteur et précision, Salim sert la soupe en marchant autour du feu et Nahla s’exprime très vite. Le contact explique qu’il a calculé la durée du voyage afin d’intercepter le groupe ici, car le Thalmor surveille les portes de la ville.
+        </p>
+
+        <BookHeading>Le journal des ingénieurs</BookHeading>
+        <p>
+          Demandez aux joueurs de raconter leur expédition et de montrer leurs découvertes. Celinne examine le journal et en traduit trois phrases. Le départ doit avoir lieu lorsque les deux lunes n’en forment qu’une. Le petit cristal est la clé d’une vieille machine située « là-haut », c’est-à-dire sur Masser. Enfin, un cristal beaucoup plus gros, appelé le cœur, est nécessaire pour soulever la coque du navire.
+        </p>
+        <p>
+          Laissez les joueurs en tirer leurs conclusions, puis assurez-vous qu’ils ont compris les points suivants.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li>Les Dwemers voulaient atteindre Masser, et le Thalmor poursuit le même but.</li>
+          <li>Le fragment ouvre sur cette lune une machine dont le journal ne dit rien de plus.</li>
+          <li>Aucun navire ne peut décoller sans une énorme pierre d’éthérium. Celinne ignore où en trouver une.</li>
+          <li>La machine que le Thalmor assemble près d’Alinor est une affaire distincte.</li>
+        </ul>
+
+        <BookHeading>La proposition de Celinne</BookHeading>
+        <p>
+          Celinne souhaite que les personnages atteignent la lune avant le Thalmor, mais elle a honte de le leur demander. Elle remarque qu’elle peut encore écrire des lettres pour dénoncer la machine d’Alinor, mais que personne ne recevra son courrier sur Masser. Laissez un joueur formuler lui-même l’idée du voyage.
+        </p>
+        <p>
+          Pour construire un navire, elle recommande de se rendre à la Cité impériale, où se trouvent deux écoles de mages, le Synode et le Collège des Murmures, ainsi que les représentants de l’Empire. Si un joueur rappelle que l’Empire a emprisonné Ammar al-Rihad, le comptable du scénario 1, elle répond qu’Ammar était seul et n’avait que trois feuilles, alors que les personnages possèdent un livre que tous les savants voudront étudier. Elle leur conseille d’écouter les offres, de se sentir libres de les refuser et de ne rien signer le premier jour.
+        </p>
+        <p>
+          Si le groupe détient l’ordre d’emprisonner Ammar trouvé au scénario 1, rappelez aux joueurs que son signataire, le puissant conseiller Daro, vit à la capitale. Demandez-leur ensuite si leurs personnages acceptent de partir et lequel d’entre eux portera les plans.
+        </p>
+        <p>
+          Si les personnages se sont rendus à la ruine sans repasser par la ville et avaient caché le dossier d’Ammar chez Salim, le marchand ou Nahla le leur rapporte. Le contact leur apprend aussi que le faussaire Riven Sloane est venu réclamer son dû. Il voulait un nom, l’a obtenu ailleurs et considère leur dette comme effacée.
+        </p>
+
+        <BookHeading>Objets perdus et informations manquantes</BookHeading>
+        <p>
+          Celinne aide le groupe à surmonter ses pertes. Si la tablette a disparu, elle précise que le journal décrit le même navire et suffira à obtenir une audience, tandis que la route pourra être recherchée dans les archives impériales. Si le Thalmor possède une copie de la route, elle avertit les personnages que le temps presse. Si le fragment a été perdu, elle leur suggère d’interroger les douaniers de la Cité impériale, car une pierre qui chante ne passe pas inaperçue dans un port.
+        </p>
+        <p>
+          Si personne n’a lu la lettre de Cassian, le contact montre un ordre similaire que le Thalmor lui a adressé, fermé par le cachet aux trois plumes. Lisez-en la conclusion, « Le ciel n’attend pas les empires. V. S. », et donnez le nom de l’archimage Vaelion Sul. Les joueurs doivent connaître cette phrase avant l’acte III.
+        </p>
+
+        <BookHeading>La légende de Lorkhan</BookHeading>
+        <p>
+          Plus tard dans la soirée, Celinne contemple Masser et rapporte une légende que lui racontait sa grand-mère. Le dieu Lorkhan eut l’idée du monde et persuada les autres dieux de l’aider à le créer. Ils y perdirent presque toute leur puissance. Lorsqu’ils comprirent qu’elle ne leur reviendrait jamais, ils le tuèrent, et son corps se brisa en deux dans le ciel. Les deux moitiés sont Masser et Secunda, la petite lune blanche. Les hommes remercient Lorkhan de leur avoir donné le monde, mais les Hauts-Elfes ne lui ont jamais pardonné.
         </p>
       </BookSection>
 
       <Adversaires
         liste={[
-          { nom: 'Cassian Vel', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques par tour. Il vise le sac du porteur et se retire à 11 de Santé.' },
-          { nom: 'Linneve', sante: 12, garde: 13, attaque: 14, degats: '1d10', note: 'De la fumée au premier tour, puis des éclairs. Elle se rend au corps à corps.' },
-          { nom: 'Tomas Rell', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Sur la corniche, il a +2 en Garde contre les tirs.' },
-          { nom: 'Homme de main', nombre: '0 à 2, selon l’Avance', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Il fuit à la moitié de sa Santé.' },
-          { nom: 'Soldat du Thalmor', nombre: '2, au relais', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Il refuse toute négociation.' }
+          { nom: 'Cassian Vel', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques par tour. Vise le sac du porteur et se rend à 11 de Santé.' },
+          { nom: 'Linneve', sante: 12, garde: 13, attaque: 14, degats: '1d10', note: 'Crée de la fumée au premier tour, puis lance des éclairs. Se rend au corps à corps.' },
+          { nom: 'Tomas Rell', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Bénéficie de +2 en Garde contre les tirs sur la corniche. Se rend au corps à corps.' },
+          { nom: 'Homme de main', nombre: '0 à 2, selon l’Avance', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Fuit à la moitié de sa Santé.' },
+          { nom: 'Soldat du Thalmor', nombre: '2, au relais', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Refuse toute négociation.' }
         ]}
       />
 
-      <BookSection title="Une soirée autour du feu">
+      <BookSection title="Conclusion">
         <p>
-          Jouez cette dernière scène quoi qu’il soit arrivé. Si le survivant est avec le groupe, commencez par ses adieux, au bas du col. Les siens l’attendent devant une bergerie. Il s’arrête, et il se tourne vers le personnage qui l’a porté.
+          Celinne rentrera en ville au matin avec des marchands. Elle laisse au groupe la carriole, les couvertures et des provisions, et promet d’annoncer sa venue par lettre aux deux écoles de mages. Le palais impérial interceptera ce courrier, et toute la Cité attendra les personnages au scénario 8. Ne le révélez pas aux joueurs.
         </p>
         <p>
-          « Chez nous, on garde une place à table pour ceux qui reviennent de loin. Vous êtes nombreux. On se serrera. »
-        </p>
-        <p>
-          Le lendemain soir, le groupe retrouve la borne sept, la vieille pierre où commençait le chemin de la ruine. Son contact du scénario 4 y a installé un feu. Du côté de Haltevoie, c’est l’archiviste <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>, et du côté de Sentinelle, le marchand <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>. Si ce contact a été arrêté, la libraire <Pnj slug="bookseller-nahla-bint-sahir">Nahla bint-Sahir</Pnj> a pris sa place.
-        </p>
-        <ALire>
-          <p>
-            Vous sentez la soupe avant de voir le feu. Une carriole est arrêtée au bord du chemin, à côté de la vieille borne. Quelqu’un se lève, approche une lanterne de vos visages, l’un après l’autre, et pousse un long soupir. Il y a du pain dans un linge, et des couvertures pour tout le monde.
-          </p>
-          <p>
-            La nuit est claire. Masser monte au-dessus de la montagne, si grande et si rouge qu’on distingue des taches sombres à sa surface. Sa lumière tombe sur la borne et sur la route de la vallée.
-          </p>
-        </ALire>
-        <p>
-          Les répliques sont celles de Celinne, lente et précise. Salim les dira en remplissant les bols et en marchant autour du feu, Nahla deux fois plus vite.
-        </p>
-        <p>
-          « Le Thalmor surveille les portes de la ville. J’ai compté vos jours de marche, et j’ai préféré vous arrêter ici. Mangez, d’abord. »
+          Yara indique la route de l’est, qui contourne la ville, et estime le voyage à trois semaines, ou un peu moins en l’absence de neige. Si elle n’est pas là, Celinne donne ces renseignements. Demandez enfin à chaque joueur quelle est la dernière chose que regarde son personnage avant de s’endormir. Le scénario 8 commence sur le pont de la Cité impériale.
         </p>
 
-        <BookHeading>Les trois phrases du journal</BookHeading>
+        <BookHeading>Terminer la campagne ici</BookHeading>
         <p>
-          Demandez aux joueurs de vider leurs sacs devant elle et de tout raconter. Pendant ce temps, Celinne suit du doigt les lignes du journal, puis elle en traduit trois.
+          La fin de l’acte II peut également servir de conclusion à la campagne. Dans ce cas, les personnages confient les plans à leur contact, qui se charge de les cacher. Le Thalmor n’est plus le seul à connaître le secret des Dwemers, et l’histoire s’achève autour du feu.
         </p>
         <p>
-          « Départ quand les deux lunes n’en font qu’une. Le petit cristal est la clé de la vieille machine, là-haut. Pour soulever la coque, il faut une pierre beaucoup plus grosse, le cœur. » Elle relève la tête. « Là-haut, c’est Masser. J’ai relu trois fois. »
-        </p>
-        <p>
-          Laissez les joueurs en tirer les conclusions, et complétez au besoin. Les Dwemers voulaient aller sur la lune, et le Thalmor aussi. Le fragment y ouvre une machine dont le journal ne dit rien de plus. Aucun navire ne décollera sans une énorme pierre d’éthérium, et Celinne ne sait pas où en trouver une. Enfin, le Thalmor assemble une autre machine près d’Alinor, et c’est une affaire différente.
+          Jouez la zone 5 jusqu’à la légende de Lorkhan, en omettant la proposition de Celinne et les préparatifs du départ. Remplacez ensuite la dernière question par la suivante : où se trouvera chaque personnage la prochaine fois que Masser sera pleine ? Les réponses des joueurs tiennent lieu d’épilogue, et le tableau des conséquences devient inutile.
         </p>
 
-        <BookHeading>Celinne n’ose pas leur demander</BookHeading>
+        <BookHeading>Progression</BookHeading>
         <p>
-          Elle voudrait qu’ils aillent sur la lune avant le Thalmor, et elle a honte d’y avoir pensé. Elle tourne autour du sujet jusqu’à ce qu’un joueur le dise à sa place.
-        </p>
-        <p>
-          « La machine d’Alinor, je peux encore écrire des lettres pour la dénoncer. Mais là-haut, à qui voulez-vous que j’écrive ? »
-        </p>
-        <p>
-          S’ils demandent comment construire un navire, elle a déjà réfléchi. « À la Cité impériale. Il y a deux écoles de mages, le Synode et le Collège des Murmures. Et il y a l’Empire. »
-        </p>
-        <p>
-          L’Empire fera sûrement râler quelqu’un. C’est lui qui a emprisonné Ammar al-Rihad, le comptable du scénario 1, venu le prévenir des achats secrets du Thalmor. Attendez qu’un joueur proteste avant de lui répondre.
-        </p>
-        <p>
-          « Je sais ce qu’ils ont fait à Ammar. Il est arrivé tout seul, avec trois feuilles. Vous, vous avez un livre en métal que tous les savants voudront toucher. Écoutez ce qu’on vous propose. Vous aurez le droit de refuser. Et ne signez rien le premier jour. »
-        </p>
-        <p>
-          Si le groupe a pris au scénario 1 l’ordre d’enfermer Ammar, signé du conseiller Daro, c’est le moment de le ressortir. Cet homme puissant vit à la capitale. Demandez ensuite aux joueurs s’ils partent, et qui portera les plans.
-        </p>
-        <Autrement titre="Si le groupe est allé à la ruine sans repasser par la ville">
-          <p>
-            Le dossier d’Ammar, s’il était caché chez Salim, revient ici sous la veste du marchand ou dans le panier de Nahla. Le faussaire Riven Sloane est aussi passé en ville réclamer son dû. Il lui fallait un nom, il l’a obtenu ailleurs, et la dette des personnages est effacée.
-          </p>
-        </Autrement>
-
-        <BookHeading>Si le groupe a perdu quelque chose</BookHeading>
-        <p>
-          <strong>La tablette.</strong> « Vous avez le journal, et c’est le même navire. On vous écoutera. Pour la route, vous fouillerez les archives de l’Empire. »
-        </p>
-        <p>
-          <strong>La route, copiée par le Thalmor.</strong> « Alors vous n’avez plus le temps de reprendre de la soupe. » Elle remplit quand même les bols.
-        </p>
-        <p>
-          <strong>Le fragment.</strong> « Demandez aux douaniers de la Cité. Une pierre qui chante, ça se remarque dans un port. »
-        </p>
-        <p>
-          <strong>Personne n’a lu la lettre de Cassian.</strong> Celinne tire de sa manche un ordre reçu du Thalmor, cacheté aux trois plumes. Salim et Nahla en ont un semblable. Lisez-en la fin à voix haute, « Le ciel n’attend pas les empires. V. S. », et donnez le nom de l’archimage Vaelion Sul. Cette phrase doit être connue avant l’acte III.
+          Chaque personnage gagne +1 dans une compétence qu’il a utilisée pendant ce scénario, et +1 supplémentaire pour avoir terminé l’acte II.
         </p>
 
-        <BookHeading>Le dieu tombé du ciel</BookHeading>
+        <BookHeading>Conséquences</BookHeading>
         <p>
-          Quand la conversation retombe, Celinne regarde Masser et raconte l’histoire que sa grand-mère lui disait le soir.
-        </p>
-        <p>
-          « Au commencement, un dieu a eu l’idée du monde. Il s’appelait Lorkhan, et il a convaincu les autres dieux de l’aider. Ils y ont laissé presque toute leur force. Quand ils ont compris qu’ils ne la retrouveraient jamais, ils l’ont tué, et son corps s’est cassé en deux dans le ciel. » Elle montre Masser, puis Secunda, la petite lune blanche. « Le voilà. Les hommes le remercient pour le monde. Les Hauts-Elfes ne lui ont toujours pas pardonné. »
-        </p>
-        <p>
-          Elle remet une branche dans le feu. « Ma grand-mère me disait bonne nuit après ça. Je n’ai jamais bien dormi. »
-        </p>
-
-        <BookHeading>Le départ pour la capitale</BookHeading>
-        <p>
-          Celinne rentrera au matin avec des marchands, et elle offre au groupe la carriole, les couvertures et des provisions. Elle écrira aussi aux deux écoles de mages pour annoncer sa visite. Ne dites pas aux joueurs que le palais ouvrira ces lettres, et que toute la Cité les attendra au scénario 8.
-        </p>
-        <p>
-          Yara resserre une sangle et indique la route de l’est, qui contourne la ville. « Trois semaines. Un peu moins s’il ne neige pas. » En son absence, c’est Celinne qui le dit.
-        </p>
-        <p>
-          Terminez en demandant à chaque joueur la dernière chose que son personnage regarde avant de s’endormir. Le scénario 8 commencera sur le pont de la Cité impériale.
-        </p>
-        <p>
-          Votre campagne peut aussi s’arrêter ici : les personnages confient les plans à leur contact, qui les cache, et le Thalmor n’est plus le seul à savoir. Dans ce cas, demandez plutôt à chacun où sera son personnage la prochaine fois que Masser sera pleine.
-        </p>
-      </BookSection>
-
-      <BookSection title="Ce qu’il faut noter pour la suite">
-        <p>
-          Chaque personnage gagne +1 dans une compétence utilisée ce soir, et encore +1 pour la fin de l’acte II. Cochez ensuite les lignes vraies à votre table.
+          Notez les événements qui se sont produits pendant la partie. Le tableau suivant indique leurs effets sur la suite de la campagne.
         </p>
         <Bilan
           lignes={[
-            { fait: 'Le groupe a gardé la tablette et le fragment.', change: 'Il possède la route de la lune et la clé de la machine. À la Cité impériale, il aura +2 pour convaincre les amateurs de ces objets.', quand: 'Scénario 8' },
-            { fait: 'Le Thalmor a la tablette, ou une copie avec la route.', change: 'Vaelion Sul connaît le point d’arrivée sur Masser, et là-haut, il agira en premier. Ne comptez pas cette ligne si le groupe a repris la sacoche au relais.', quand: 'Scénario 14' },
-            { fait: 'La tablette est perdue.', change: 'Le journal ouvrira les mêmes portes à la Cité impériale. En revanche, le jet pour vérifier la route de Masser passe de DD 14 à DD 16.', quand: 'Scénarios 8 et 10' },
-            { fait: 'Le fragment est parti avec le convoi.', change: 'Le groupe pourra le reprendre à Anvil, où se trouve aussi la grosse pierre capable de soulever un navire.', quand: 'Scénario 9' },
-            { fait: 'Le groupe a la lettre signée V. S., entière ou déchirée.', change: 'C’est la preuve que le Thalmor fait tuer les témoins. Elle donne +2 auprès de Serena, une légate de l’armée impériale, et de Silene, une espionne du Collège des Murmures.', quand: 'Scénario 8' },
-            { fait: 'Cassian et le groupe se sont quittés en bons termes, après un marché, une discussion ou une défaite sans humiliation.', change: 'Le courrier l’a dénoncé, ou le Thalmor a deviné, et on le recherche pour avoir épargné des témoins. À Anvil, il demandera un abri pour ses compagnons survivants. S’il l’obtient, il se battra avec le groupe. Une dette éventuelle se règle de cette façon.', quand: 'Scénario 9' },
-            { fait: 'Le groupe a pris à Cassian battu ses armes et ses mules, ou tué un de ses compagnons qui se rendait.', change: 'Cassian est retourné au Thalmor, sous la menace de la corde. À Anvil, il commandera les voleurs de la grosse pierre.', quand: 'Scénario 9' },
-            { fait: 'Cassian est mort, il a perdu ses deux compagnons, le groupe ne l’a jamais rencontré, ou ils se sont quittés ennemis sans l’avoir humilié.', change: 'On ne le revoit plus. À Anvil, les voleurs obéiront à Syllandil, l’inquisiteur du Thalmor de la réunion du scénario 4, ou à un autre officier.', quand: 'Scénario 9' },
-            { fait: 'Le groupe a dit la vérité au berger au bonnet.', change: 'Au col, personne ne parlera de son passage. La promesse faite à la meneuse des bergers, s’il y en a eu une, est tenue.' },
-            { fait: 'Le survivant est rentré vivant.', change: 'Le col reste ouvert au groupe, gratuitement et pour toujours. L’histoire touchera aussi le conseiller Daro, avec +2 pour conclure un accord avec lui.', quand: 'Scénario 8' },
-            { fait: 'Le groupe a menti au berger au bonnet, ou un berger est mort au col par sa faute.', change: 'Les bergers descendront eux-mêmes chercher leurs morts, et le col est désormais fermé au groupe.' }
+            { fait: 'Le groupe a conservé la tablette et le fragment.', change: 'Il possède la route de Masser et la clé de la machine. Ces objets donnent un bonus de +2 pour convaincre ceux qui les convoitent à la Cité impériale.', quand: 'Scénario 8' },
+            { fait: 'Le Thalmor détient la tablette, ou une copie comportant la route.', change: 'Vaelion Sul connaît le point d’arrivée sur Masser et y agira en premier. Ignorez cette ligne si le groupe a repris la sacoche au relais.', quand: 'Scénario 14' },
+            { fait: 'La tablette est perdue.', change: 'Le journal procure les mêmes appuis à la Cité impériale, mais le DD du jet pour vérifier la route de Masser passe de 14 à 16.', quand: 'Scénarios 8 et 10' },
+            { fait: 'Le fragment est parti avec le convoi.', change: 'Le groupe peut le reprendre à Anvil, où se trouve aussi la grosse pierre capable de soulever un navire.', quand: 'Scénario 9' },
+            { fait: 'Le groupe détient la lettre signée V. S., entière ou déchirée.', change: 'Elle prouve que le Thalmor fait assassiner les témoins. Elle donne un bonus de +2 auprès de Serena, une légate de l’armée impériale, et de Silene, une espionne du Collège des Murmures.', quand: 'Scénario 8' },
+            { fait: 'Cassian et le groupe se sont quittés en bons termes, après un accord, une discussion ou une défaite sans humiliation.', change: 'Le Thalmor apprend qu’il a épargné des témoins et le recherche. À Anvil, il demande un abri pour ses compagnons survivants et combat aux côtés du groupe s’il l’obtient. Cette aide règle aussi une éventuelle dette.', quand: 'Scénario 9' },
+            { fait: 'Le groupe a pris les armes et les mules de Cassian vaincu, ou tué l’un de ses compagnons qui se rendait.', change: 'Cassian retourne au service du Thalmor, qui le menace de la corde. À Anvil, il commande les voleurs de la grosse pierre.', quand: 'Scénario 9' },
+            { fait: 'Cassian est mort, a perdu ses deux compagnons, n’a jamais rencontré le groupe ou l’a quitté en ennemi sans avoir été humilié.', change: 'Il ne réapparaît pas. À Anvil, les voleurs obéissent à Syllandil, l’inquisiteur du Thalmor présent à la réunion du scénario 4, ou à un autre officier.', quand: 'Scénario 9' },
+            { fait: 'Le groupe a dit la vérité au berger au bonnet.', change: 'Les habitants du col gardent le silence sur son passage. Si les personnages avaient fait une promesse à la meneuse des bergers, elle est tenue.' },
+            { fait: 'Le survivant est rentré vivant.', change: 'Le passage du col reste définitivement ouvert et gratuit pour le groupe. Ce récit touche aussi le conseiller Daro et donne un bonus de +2 pour conclure un accord avec lui.', quand: 'Scénario 8' },
+            { fait: 'Le groupe a menti au berger au bonnet, ou un berger est mort au col par sa faute.', change: 'Les bergers vont eux-mêmes chercher leurs morts et interdisent désormais le col au groupe.' }
           ]}
         />
-        <RuleBox title="Laissez vivre Cassian si vous le pouvez" label="Conseil">
-          <p>
-            Ami ou ennemi, il revient à Anvil, et les joueurs seront heureux de le retrouver. Si le combat tourne au massacre, faites-le battre en retraite plus tôt.
-          </p>
-        </RuleBox>
       </BookSection>
     </ScenarioPage>
   )

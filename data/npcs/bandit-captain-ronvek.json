@@ -11,46 +11,46 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes"
   },
-  "summary": "Ronvek dort à côté d’un assassin et n’ose pas le renvoyer. La Légion, l’armée de l’Empire, l’a chassé pour avoir vendu le grain de son fort. Avec quatre anciens camarades, il pille maintenant un hameau, Val-aux-Gerbes, où on lui paie la recherche d’un coffret de pièces dwemers, de vieux morceaux de machines.\n\nPersonne ne devait mourir. Mais Skerr, un de ses hommes, a étranglé un couple dans son lit, les Orsel. Ronvek a honte, il a peur de Skerr, et il revient quand même chaque nuit chercher ce coffret. Les personnages le trouvent sur leur chemin au scénario 5.",
-  "appearance": "Ce Nordique aux larges épaules approche de la cinquantaine, et sa barbe blonde vire au gris. La nuit, il se couvre le visage de cendre pour ressembler à un draugr, un mort-vivant des tombeaux de son pays. Dessous, il a l’air épuisé.",
-  "voix": "Des ordres brefs, à mi-voix. L’inquiétude le fait se répéter. « Cette nuit, on ne touche à personne. À personne. » En face de quelqu’un de calme, il répond franchement et sans excuse.",
+  "summary": "Ronvek est le chef des pillards que les personnages affrontent au scénario 5 à Val-aux-Gerbes, un hameau proche de la grande ville. Ancien soldat de la Légion, l’armée de l’Empire, il en a été chassé pour avoir vendu le grain de son fort. Avec quatre anciens camarades, il a été payé pour retrouver un coffret de pièces dwemers, de vieux éléments de machines.\n\nLes pillards devaient seulement effrayer les habitants, mais l’un d’eux, Skerr, a étranglé un couple, les Orsel, dans son sommeil. Ronvek a honte de ce crime et craint Skerr au point de ne pas oser le renvoyer. Il continue pourtant de fouiller le hameau chaque nuit.",
+  "appearance": "Ronvek est un Nordique aux larges épaules, proche de la cinquantaine, dont la barbe blonde grisonne. La nuit, il se couvre le visage de cendre pour ressembler à un draugr, un mort-vivant des tombeaux de son pays.",
+  "voix": "Ronvek donne des ordres brefs, à mi-voix, et se répète lorsqu’il est inquiet. Face à un interlocuteur calme, il répond franchement et sans se chercher d’excuse. « Cette nuit, on ne touche à personne. À personne. »",
   "personality": [
-    "Pratique",
+    "Pragmatique",
     "Honteux",
     "Prêt à fuir quand la chance tourne"
   ],
   "goals": [
-    "Ses hommes attendent leur part, et il ne sera payé qu’en livrant le coffret intact.",
+    "Ronvek doit livrer le coffret intact pour être payé et verser leur part à ses hommes.",
     "Il fouille le hameau maison par maison et n’a encore rien trouvé.",
-    "Il refuse de finir pendu pour le crime de Skerr."
+    "Il refuse d’être pendu pour le crime de Skerr."
   ],
   "secrets": [
-    "Son commanditaire est un soldat en civil. Il travaille pour Vaelor, l’espion du Thalmor, le parti au pouvoir chez les Hauts-Elfes, et reçoit la marchandise la nuit près d’une pierre dressée. C’est la borne sept, que les personnages cherchent partout, car le chemin de la ruine de l’Airain creux y commence.",
-    "Il porte un billet avec le chemin de la ruine et un cachet, trois plumes autour d’un œil, la marque secrète du Thalmor. Il a griffonné au dos deux mots mystérieux pour lui, « tablette » et « vaisseau éthernautique ». Le Thalmor les cherche au fond du grand puits.",
-    "Les faux morts-vivants sont son idée. Il comptait sur la peur pour garder les habitants chez eux, sains et saufs."
+    "Son commanditaire est un soldat en civil au service de Vaelor, un espion du Thalmor, la faction qui gouverne les Hauts-Elfes. La marchandise lui est livrée la nuit près d’une pierre dressée, la borne sept. C’est là que commence le chemin de l’Airain creux, la ruine que cherchent les personnages.",
+    "Il porte un billet qui indique le chemin de la ruine et arbore la marque secrète du Thalmor, trois plumes autour d’un œil. Il a noté au dos les mots « tablette » et « vaisseau éthernautique », dont il ignore le sens. Ils désignent ce que le Thalmor cherche au fond du grand puits.",
+    "L’idée de se déguiser en morts-vivants vient de lui. Il pensait que la peur retiendrait les habitants chez eux et leur éviterait d’être blessés."
   ],
   "useInPlay": [
-    "On peut le combattre, ou l’arrêter par un jet de Discours DD 13. Accuser Skerr devant lui donne +2.",
-    "Il propose alors un marché. Il abandonne Skerr et son billet, et on le laisse filer. Avant de répondre à quoi que ce soit, il jette un coup d’œil vers Skerr."
+    "Les personnages peuvent combattre Ronvek ou le convaincre de cesser les pillages en réussissant un jet de Discours DD 13. Ils obtiennent un bonus de +2 s’ils accusent Skerr devant lui.",
+    "Ronvek propose alors de leur abandonner Skerr et son billet, à condition qu’on le laisse partir. Il surveille Skerr du regard avant de répondre à chaque question, ce qui trahit sa peur."
   ],
   "hooks": [
-    "Reparti les poches vides, il peut réapparaître plus tard, pour demander du travail au groupe ou pour se venger. Choisissez selon la façon dont ils se sont quittés."
+    "S’il repart les mains vides, Ronvek peut réapparaître plus tard pour demander du travail au groupe ou pour se venger, selon la façon dont les personnages l’ont traité."
   ],
   "connections": [
     {
       "slug": "fence-lysa-venn",
-      "relation": "il lui vend ce qu’il vole",
-      "note": "Cette receleuse le paie mal et comptant. Il s’en contente."
+      "relation": "sa receleuse",
+      "note": "Elle le paie mal, mais comptant."
     },
     {
       "slug": "farmer-hadrin-sel",
-      "relation": "il cherche son coffret",
-      "note": "Le coffret est chez Odran. Les pillards sont entrés d’abord chez ses voisins, les Orsel."
+      "relation": "un fermier dont il cherche le coffret",
+      "note": "Le coffret se trouve chez Odran. Les pillards ont d’abord fouillé la maison de ses voisins, les Orsel."
     },
     {
       "slug": "elder-mira-tilsen",
-      "relation": "il pille son hameau",
-      "note": "Il a épargné le grain de la doyenne et des siens, et il le rappellera si on le traite de monstre."
+      "relation": "la doyenne du hameau qu’il pille",
+      "note": "Il a épargné le grain des habitants et le fait valoir si on le traite de monstre."
     }
   ],
   "stats": {

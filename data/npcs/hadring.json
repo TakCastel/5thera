@@ -10,46 +10,46 @@
     "act": "I",
     "location": "Puits-Maigre, la forge"
   },
-  "summary": "Hadring garde douze lances sous son tas de charbon, pour le jour où les soldats elfes viendront jusqu’ici. Il est forgeron à Puits-Maigre, le village où les personnages reprennent leur souffle au scénario 3, et le seul à pouvoir les armer.\n\nIl a grandi en Bordeciel, très loin au nord. Son petit frère y priait Talos, un dieu interdit par le Thalmor, le parti au pouvoir chez les Hauts-Elfes. On est venu l’arrêter un matin. Hadring a marché vers le sud jusqu’au pays des Rougegardes, qui ont chassé le Thalmor de chez eux, et il ne parle à personne de ce frère.",
-  "appearance": "Un Nordique colossal, la quarantaine, les bras couverts de brûlures et la barbe blonde roussie d’un côté. Sa chemise reste boutonnée en pleine canicule. Elle dissimule une amulette de Talos.",
-  "voix": "Il grogne et tape. Seul le métal lui délie la langue. « Non, les gros anneaux. Relisez les gros. » Il pose son marteau. « Ça, c’est un genou. »",
+  "summary": "Hadring est le forgeron de Puits-Maigre, le village où les personnages se réfugient au scénario 3, et le seul habitant capable de les armer. Il est originaire de Bordeciel, une province du nord. Son jeune frère y a été arrêté pour avoir prié Talos, un dieu interdit par le Thalmor, la faction qui gouverne les Hauts-Elfes.\n\nHadring s’est ensuite installé chez les Rougegardes, qui ont chassé le Thalmor de leur pays. Il ne parle à personne de son frère, mais se prépare à l’arrivée des soldats elfes et cache douze lances sous son tas de charbon.",
+  "appearance": "Hadring est un Nordique colossal d’une quarantaine d’années, aux bras couverts de brûlures et à la barbe blonde roussie d’un côté. Il garde sa chemise boutonnée même par forte chaleur, afin de cacher une amulette de Talos.",
+  "voix": "Hadring grogne plus qu’il ne parle et continue de frapper le métal pendant la conversation. Il ne devient loquace que lorsqu’il est question de son métier. « Non, les gros anneaux. Relisez les gros. »",
   "personality": [
     "Bourru",
     "Bon voisin",
     "Furieux au seul nom du Thalmor"
   ],
   "goals": [
-    "Réparer des roues au calme lui suffirait, s’il ne pensait pas à son frère chaque matin.",
-    "Il espère ne jamais revoir une armure dorée au village.",
-    "Devant un de ces soldats, il se vengerait, quitte à mettre ses voisins en danger."
+    "Hadring souhaite exercer son métier en paix, mais pense chaque jour à son frère.",
+    "Il veut empêcher le Thalmor d’atteindre le village.",
+    "Face à un soldat du Thalmor, il chercherait à se venger, même au risque de mettre ses voisins en danger."
   ],
   "secrets": [
-    "Son frère et lui se sont disputés la veille de l’arrestation. Il l’avait supplié de prier en cachette.",
+    "Son frère et lui se sont disputés la veille de l’arrestation. Hadring l’avait supplié de prier en cachette.",
     "Seul Keld, le guetteur, connaît l’existence des lances."
   ],
   "useInPlay": [
-    "Il arme chaque visiteur d’une arme et d’une armure légère, contre quelques pièces ou un moment au soufflet. Une cape ou une lame du Thalmor en cadeau lui fait équiper tout le groupe, absents compris.",
-    "Lisez-lui la liste d’achats du « dossier », les papiers volés au Thalmor. Il y reconnaît une articulation géante et imagine une machine plus haute qu’un fort. Il a raison, c’est le Numidium. Ne donnez pas ce nom aux joueurs."
+    "Hadring fournit à chaque personnage qui lui rend visite une arme et une armure légère, contre quelques pièces ou un peu de travail au soufflet. Si le groupe lui offre une cape ou une lame du Thalmor, il équipe tous les personnages, même ceux qui sont absents.",
+    "Si les personnages lui lisent la liste d’achats du dossier, les documents volés au Thalmor, il y reconnaît une articulation géante et en déduit l’existence d’une machine plus haute qu’un fort. Il s’agit du Numidium, mais ne révélez pas ce nom aux joueurs."
   ],
   "hooks": [
-    "Il propose de garder un prisonnier elfe dans sa cave, avec ses questions. Aux personnages de décider s’ils le laissent faire.",
-    "À ceux qui ont gagné sa confiance, il demande une faveur. S’ils mettent la main sur une liste de prisonniers du Thalmor, qu’ils y cherchent son frère."
+    "Il propose de garder un prisonnier elfe dans sa cave afin de l’interroger. Les personnages décident s’ils le laissent faire.",
+    "S’ils ont gagné sa confiance, il leur demande de chercher le nom de son frère sur toute liste de prisonniers du Thalmor qu’ils pourraient trouver."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "sa voisine",
-      "note": "Il ressoude ses casseroles, elle lui met une assiette de côté."
+      "note": "Il répare ses casseroles, et elle lui garde une part de chaque repas."
     },
     {
       "slug": "watchman-keld-orrin",
-      "relation": "son voisin",
-      "note": "Ils préparent ensemble la défense du village, et Keld redoute surtout la colère de Hadring."
+      "relation": "son voisin et allié",
+      "note": "Ils préparent ensemble la défense du village. Keld redoute surtout les accès de colère de Hadring."
     },
     {
       "slug": "justiciar-larethil",
-      "relation": "il la déteste sans la connaître",
-      "note": "Elle porte le même titre que les justiciers venus chercher son frère."
+      "relation": "une officière qu’il hait sans la connaître",
+      "note": "Elle porte le même titre que les justiciers qui ont arrêté son frère."
     }
   ],
   "tags": [

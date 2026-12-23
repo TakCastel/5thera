@@ -11,52 +11,52 @@
     "act": "II",
     "location": "Haltevoie (archives)"
   },
-  "summary": "Chaque nuit, Celinne recopie les livres qu’on viendra lui prendre le lendemain. Elle est archiviste à Haltevoie depuis trente ans. Le mois dernier, le Thalmor, le parti au pouvoir chez les Hauts-Elfes, a réservé neuf rayons de ses ouvrages. Elle a obéi, elle en a honte, et elle veut savoir à quoi ils servent.\n\nElle est aussi l’une des rares personnes capables de lire la carte des personnages, celle d’une ruine appelée l’Airain creux. Ils la rencontrent au scénario 4 si les joueurs ont choisi Haltevoie. À Sentinelle, le marchand Salim Jarin tient ce rôle.",
-  "appearance": "Bretonne, la cinquantaine, elle se tient très droite, un chignon blanc sur la nuque et des lunettes au bout d’un cordon. Elle garde son manteau dans les salles glacées des archives. Une bonne question lui rend le sourire.",
-  "voix": "Elle parle lentement, comme à des élèves, et corrige le vocabulaire. La peur la rend encore plus précise. « Un registre, pas un cahier. Et ce n’est pas du bruit, ce sont deux hommes, au rez-de-chaussée. Éteignez la lampe, s’il vous plaît. »",
+  "summary": "Celinne Fairmont est archiviste à Haltevoie depuis trente ans et l’une des rares personnes capables de lire la carte des personnages, qui mène à une ruine appelée l’Airain creux. Elle est leur contact au scénario 4 si les joueurs ont choisi Haltevoie. À Sentinelle, le marchand Salim Jarin tient ce rôle.\n\nLe mois dernier, le Thalmor, la faction qui gouverne les Hauts-Elfes, a réquisitionné neuf rayons de ses ouvrages. Celinne s’est exécutée et le regrette. Depuis, elle recopie chaque nuit les livres qui doivent être emportés le lendemain et cherche à comprendre à quoi ils servent.",
+  "appearance": "Celinne est une Bretonne d’une cinquantaine d’années qui se tient très droite. Elle porte un chignon blanc, des lunettes suspendues à un cordon et un manteau qu’elle garde dans les salles glacées des archives.",
+  "voix": "Celinne parle lentement, comme à des élèves, et corrige le vocabulaire de ses interlocuteurs. La peur la rend plus précise encore. « Un registre, pas un cahier. »",
   "personality": [
     "Exacte",
     "Difficile à impressionner",
     "Plus courageuse qu’elle ne le croit"
   ],
   "goals": [
-    "Elle tient à sa place. Une fois renvoyée, elle ne pourrait plus surveiller ce que le Thalmor emporte.",
-    "Les nobles de la cour financent les archives, et elle les ménage.",
-    "Ses copies attendent quelqu’un capable d’arrêter ces voleurs de livres."
+    "Celinne tient à conserver son poste, sans lequel elle ne pourrait plus surveiller ce que le Thalmor emporte.",
+    "Elle ménage les nobles de la cour, qui financent les archives.",
+    "Elle espère remettre ses copies à quelqu’un qui soit capable de s’opposer au Thalmor."
   ],
   "secrets": [
-    "Sous son lit dorment les doubles de documents que le Thalmor croit détruits. Ils lui vaudraient la prison.",
-    "Elle correspondait chaque mois avec Ammar al-Rihad, le comptable qui a volé des papiers au Thalmor, sans l’avoir jamais vu. Il lui avait envoyé la moitié d’un petit bâton en os. Puis ses lettres ont cessé. Celinne travaille maintenant rideaux tirés, et ses collègues répondent aux inconnus qu’elle est en voyage."
+    "Elle cache sous son lit les doubles de documents que le Thalmor croit détruits. Leur découverte la conduirait en prison.",
+    "Elle correspondait chaque mois avec Ammar al-Rihad, le comptable qui a volé le dossier, sans l’avoir jamais rencontré. Il lui a envoyé la moitié d’un petit bâton en os, puis ses lettres ont cessé. Elle se cache depuis, et ses collègues prétendent qu’elle est en voyage."
   ],
   "useInPlay": [
-    "À Haltevoie, c’est elle qui déchiffre « le dossier », les papiers d’Ammar. Il faut d’abord la convaincre par un jet de Discours ou de Savoir DD 13. L’autre moitié du bâton donne +2.",
-    "Elle offre de recopier le dossier. Son double aura la valeur de l’original au scénario 8, devant les puissants de la capitale. Dites aussi le danger : si l’Attention, le compteur des soupçons du Thalmor, atteint 6 au scénario 5, on fouille chez elle et la copie est perdue.",
-    "Des personnages interrogés peuvent livrer son nom. S’ils n’arrivent pas à la prévenir, on l’arrête, et la libraire Nahla la remplace jusqu’au scénario 8."
+    "À Haltevoie, c’est elle qui déchiffre le dossier. La convaincre demande un jet de Discours ou de Savoir DD 13, avec un bonus de +2 si les personnages lui présentent l’autre moitié du bâton.",
+    "Elle propose de recopier le dossier. Ce double a la même valeur que l’original au scénario 8, devant les autorités de la capitale. Précisez le risque aux joueurs : si l’Attention, le compteur qui mesure les soupçons du Thalmor, atteint 6 au scénario 5, son domicile est fouillé et la copie est perdue.",
+    "Si les personnages sont interrogés, ils peuvent livrer son nom. S’ils ne parviennent pas à la prévenir, elle est arrêtée, et la libraire Nahla la remplace jusqu’au scénario 8."
   ],
   "hooks": [
-    "À la fin du scénario 5, elle leur donne une notice dwemer traduite pendant ses nuits. Ces ingénieurs disparus ont bâti l’Airain creux, et leur texte vaut +2 à un jet de Savoir dans la ruine.",
-    "Le lendemain du scénario 7, elle a allumé un feu à la borne sept et traduit leurs trouvailles, le doigt sur la ligne. Elle les envoie à la capitale et les y annonce par courrier. Le palais ouvrira ses lettres."
+    "À la fin du scénario 5, elle remet aux personnages la traduction d’une notice dwemer. Rédigée par les ingénieurs disparus qui ont bâti l’Airain creux, elle donne un bonus de +2 à un jet de Savoir dans la ruine.",
+    "Le lendemain du scénario 7, elle attend le groupe à la borne sept et traduit ce qu’il a découvert. Elle lui conseille de se rendre à la capitale et y annonce son arrivée par courrier. Ses lettres sont ouvertes au palais."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
-      "relation": "il vient l’interroger",
-      "note": "Cet espion lui demande qui s’intéresse aux Dwemers. Elle lui répond par une longue leçon pleine de dates et sans un seul nom."
+      "relation": "un espion qui l’interroge",
+      "note": "Il cherche à savoir qui s’intéresse aux Dwemers. Elle lui répond par de longs exposés, sans jamais citer un nom."
     },
     {
       "slug": "scribe-pellan-wyr",
-      "relation": "elle est sa cheffe",
-      "note": "Son scribe parle trop, et elle le lui dit. Personne d’autre n’a le droit de le lui reprocher."
+      "relation": "son subordonné",
+      "note": "Elle lui reproche de trop parler, mais le défend contre toute autre critique."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
-      "relation": "elles s’aident en secret",
-      "note": "Celinne déclare perdu un document en danger, et Nahla l’achète."
+      "relation": "son alliée secrète",
+      "note": "Celinne déclare perdus les documents menacés, et Nahla les achète."
     },
     {
       "slug": "guide-yara-stonepath",
-      "relation": "elle lui achète des cartes",
-      "note": "Cette guide de montagne lui apporte de vieux dessins de sentiers. Celinne paie d’avance."
+      "relation": "une guide qui lui vend des cartes",
+      "note": "Yara lui apporte d’anciens relevés de sentiers, que Celinne paie d’avance."
     }
   ],
   "scenarios": [

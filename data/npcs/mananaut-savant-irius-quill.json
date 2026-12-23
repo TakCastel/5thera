@@ -12,36 +12,36 @@
     "act": "III",
     "location": "Le bastion, la forteresse du groupe"
   },
-  "summary": "Des navires impériaux ont volé jusqu’aux lunes, autrefois, avec à leur bord des explorateurs appelés les Mananautes. Irius Quill le répète depuis vingt ans, et ses collègues se moquent de lui. Il a continué ses calculs tout seul, et l’Empire vient d’en avoir besoin.\n\nAu scénario 10, le Numidium, un géant de métal, marche sur l’Empire. Irius croit avoir deviné comment on l’arrête, mais il s’est déjà trompé en public et il n’ose pas le dire. Il envoie donc les personnages interroger trois témoins à sa place. On lui a confié le chantier du navire volant, sans aucune expérience du commandement, et il remercie chaque ouvrier par peur de mal faire.",
-  "appearance": "Un grand Impérial voûté, la soixantaine mal rasée, des verres rayés sur le nez et des livres plein les poches. Il marche en parlant, se cogne aux échelles et leur demande pardon.",
-  "voix": "La conclusion sort en premier, puis il se corrige et retrouve le début. « On ne peut pas partir mardi. Enfin, si, mais on en mourrait. Attendez. Je reprends au soir de la lune. » Quand il connaît une mauvaise nouvelle, il la dit tout de suite.",
+  "summary": "Irius Quill est l’historien des Mananautes, les explorateurs impériaux qui voyageaient autrefois jusqu’aux lunes à bord de navires volants. Ses collègues se moquent de ses recherches depuis vingt ans, mais l’Empire a désormais besoin de ses calculs. Il dirige la construction du vaisseau du groupe sans aucune expérience du commandement.\n\nAu scénario 10, alors que le Numidium, un géant de métal, marche sur l’Empire, Irius pense avoir trouvé le moyen de l’arrêter. Comme il s’est déjà trompé en public, il n’ose pas l’annoncer et envoie les personnages interroger trois témoins. Il est ensuite leur principale source de connaissances sur les lunes et la traversée.",
+  "appearance": "Irius est un grand Impérial voûté et mal rasé, d’une soixantaine d’années. Il porte des verres rayés et ses poches débordent de livres. Il marche en parlant, se cogne aux échelles et leur présente des excuses.",
+  "voix": "Il énonce d’abord sa conclusion, puis se corrige et reprend son raisonnement depuis le début. Il annonce les mauvaises nouvelles sans attendre. « On ne peut pas partir mardi. Enfin, si, mais on en mourrait. »",
   "personality": [
     "Rigoureux et agité",
-    "honnête, même quand il ferait mieux de se taire"
+    "Honnête, même à ses dépens"
   ],
   "goals": [
-    "Réveiller la machine de Masser, la grande lune rouge, avant la nouvelle lune. Le géant se fige quand Masser brille dans le ciel. Elle s’effacera bientôt pendant trois jours, et rien ne le retiendra plus.",
-    "Faire revenir tout le monde. Les derniers Mananautes ont quitté Masser et ne sont jamais arrivés, et il en a cherché la trace pendant vingt ans."
+    "Réveiller la machine de Masser, la grande lune rouge, avant la nouvelle lune. Le géant se fige lorsque Masser brille dans le ciel. Elle va bientôt disparaître pendant trois jours, et plus rien ne le retiendra.",
+    "Ramener tous les voyageurs. Les derniers Mananautes ont quitté Masser et ne sont jamais arrivés. Il a cherché leur trace pendant vingt ans."
   ],
   "secrets": [
-    "Un inconnu emprunte ses livres une semaine avant lui. Il s’agit des espions de Vaelion Sul, l’archimage ennemi, sur la piste de la même machine.",
-    "Une page manque à son carnet de Mananaute, juste après les mots « quant au prix ». Il voudrait la lire et redoute de la trouver. Vaelion la porte dans sa manche."
+    "Un inconnu emprunte les livres dont il a besoin une semaine avant lui. Il s’agit des espions de l’archimage ennemi Vaelion Sul, qui cherche la même machine.",
+    "Une page manque à son carnet de Mananaute, juste après les mots « quant au prix ». Il voudrait la lire et redoute ce qu’elle contient. Vaelion la conserve dans sa manche."
   ],
   "useInPlay": [
-    "Au scénario 10, ne donnez jamais la solution par sa bouche. Les joueurs la trouvent en interrogeant les témoins, et il la leur fait répéter, ravi de l’entendre d’une autre voix que la sienne. S’ils sèchent, il la livre, puis perd deux jours à la vérifier. Cochez une case.",
-    "Faites-lui des amis à la table. Pendant le dernier essai du scénario 11, il retient à mains nues une pièce brûlante, et il en mourra peut-être si aucun joueur ne se précipite.",
-    "Chaque danger que vous devez annoncer aux joueurs peut passer par lui. Il préviendrait tout le monde même si on le lui interdisait.",
-    "Son premier bond sur la lune finit par une cheville foulée. Il reste à bord au scénario 13, et sa voix sort du fragment, le cristal bleu emporté par le groupe."
+    "Au scénario 10, laissez les joueurs trouver la solution en interrogeant les témoins. Irius la leur fait ensuite répéter, soulagé qu’un autre la formule. S’ils n’y parviennent pas, il la leur donne, puis perd deux jours à la vérifier. Cochez alors 1 cran.",
+    "Les personnages ont intérêt à se lier avec lui avant la fin du scénario 11. Pendant le dernier essai, il retient à mains nues une pièce brûlante et risque de mourir si aucun d’eux n’intervient.",
+    "Il peut servir à annoncer n’importe quel danger aux joueurs, car il avertit tout le monde même lorsqu’on le lui interdit.",
+    "Il se foule la cheville à son premier bond sur la lune. Au scénario 13, il reste donc à bord et communique avec le groupe par le fragment, le cristal bleu que les personnages ont emporté."
   ],
   "hooks": [
-    "Un officier l’accuse de démoraliser le chantier avec ses calculs. Irius lui donne raison. Regardez si un personnage prend sa défense.",
-    "Au scénario 15, on peut lui demander de garder la machine jusqu’à sa mort. Il accepte avant la fin de la question et jure que personne ne lui manquera. Il ment, il a une sœur à l’hospice de la capitale. Il est aussi le seul à savoir calculer une traversée."
+    "Un officier accuse ses calculs de démoraliser le chantier, et Irius lui donne raison. Un personnage peut prendre sa défense.",
+    "Au scénario 15, il accepte aussitôt de garder la machine jusqu’à sa mort si on le lui demande, et affirme que personne ne lui manquera. Il ment, car sa sœur est soignée à l’hospice de la capitale. Il est aussi le seul à savoir calculer une traversée."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
-      "relation": "sa recruteuse obstinée",
-      "note": "Cette magistère du Synode, une école de mages, l’invite tous les mois à la rejoindre. Il décline poliment, et elle se vexe."
+      "relation": "elle cherche à le recruter",
+      "note": "Cette magistère du Synode, une école de mages, lui propose un poste tous les mois. Il refuse poliment, et elle s’en vexe."
     },
     {
       "slug": "whisper-agent-silene-noct",
@@ -50,17 +50,17 @@
     },
     {
       "slug": "agent-vaelor",
-      "relation": "son lecteur indiscret",
+      "relation": "il lit son courrier",
       "note": "L’espion du Thalmor fait ouvrir ses lettres. Irius l’a compris et s’en plaint à tout le chantier, sauf à Caeso, responsable du courrier."
     },
     {
       "slug": "master-artificer-helvion-sarn",
-      "relation": "son complice",
-      "note": "L’un dessine, l’autre construit. Devant un croquis, ils oublient de manger."
+      "relation": "son plus proche collaborateur",
+      "note": "Irius dessine les pièces et Helvion les construit. Ils en oublient souvent de manger."
     },
     {
       "slug": "archmage-vaelion-sul",
-      "relation": "son admirateur ennemi",
+      "relation": "un ennemi qui l’admire",
       "note": "L’archimage prend ses travaux au sérieux et voudrait le recruter."
     }
   ],

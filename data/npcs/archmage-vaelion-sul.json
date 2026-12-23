@@ -6,70 +6,70 @@
   "roles": [
     "Archimage du Thalmor",
     "Maître du chantier d’Alinor",
-    "Grand méchant de la campagne"
+    "Adversaire principal de la campagne"
   ],
   "firstAppearance": {
     "act": "IV",
     "location": "La salle du Pylône d’Aetherius, sur Masser"
   },
-  "summary": "Vaelion a dressé lui-même la liste des soixante élèves qu’il envoyait à la guerre. Il enseignait la magie à Alinor, la capitale des Hauts-Elfes, et l’armée réclamait ses meilleurs éléments contre l’Empire. Quatre sont rentrés. Ils sont aujourd’hui ses gardes.\n\nPour revoir les autres, il a décidé d’effacer l’Empire de l’histoire du monde. Il a reconstruit le Numidium, un géant de métal qui brouille les histoires partout où il marche. Le Pylône, une vieille machine cachée sur la lune, lui permettra d’en choisir une où la guerre n’a pas eu lieu. Il lui manque la clé, et les personnages l’ont dans leurs bagages. C’est le grand ennemi de la campagne, et vos joueurs le rencontrent enfin au scénario 14.",
-  "appearance": "Il est si grand qu’il se baisse pour passer les portes. Très vieux, maigre, il attache ses cheveux blancs dans le cou. Sa robe ivoire enchantée le protège du froid du ciel, et la cendre de la lune en a grisé le bas. Il regarde les gens bien en face quand ils lui répondent.",
+  "summary": "Vaelion Sul est l’adversaire principal de la campagne. Archimage du Thalmor, la faction qui gouverne les Hauts-Elfes, il enseignait la magie à Alinor, leur capitale. Pendant la guerre contre l’Empire, il a dressé lui-même la liste de soixante élèves envoyés au combat. Quatre seulement sont revenus, et ils forment aujourd’hui sa garde.\n\nPour rendre la vie aux autres, Vaelion veut effacer l’Empire de l’histoire du monde. Il a reconstruit le Numidium, un géant de métal qui mêle plusieurs versions de l’histoire partout où il passe. Il compte ensuite utiliser le Pylône d’Aetherius, une ancienne machine cachée sur la lune Masser, pour en choisir une où la guerre n’a jamais eu lieu. Il lui en manque la clé, que détiennent les personnages. Ceux-ci l’affrontent au scénario 14.",
+  "appearance": "Vaelion est un Haut-Elfe très âgé, maigre et si grand qu’il se baisse pour franchir les portes. Ses cheveux blancs sont attachés sur la nuque. Il porte une robe ivoire enchantée contre le froid du ciel, dont la cendre de la lune a grisé le bas.",
   "personality": [
     "Attentif",
     "Franc jusque dans ses menaces",
-    "Décidé à ne pas voir ce qui le ferait douter"
+    "Aveugle à ce qui pourrait le faire douter"
   ],
   "goals": [
-    "Son but est un monde où Tiber Septim, le fondateur de l’Empire, meurt inconnu, et où ses élèves sont rentrés dîner.",
-    "Le géant ébranle l’histoire du monde, et le Pylône fixe la nouvelle. Il a donc besoin des deux.",
-    "La clé est le fragment, un cristal bleu trouvé par le groupe au scénario 6. À l’acte III, il renonce à le voler et attend que les personnages le lui apportent sur la lune."
+    "Vaelion veut créer un monde où Tiber Septim, le fondateur de l’Empire, est mort inconnu et où ses élèves ont survécu.",
+    "Il a besoin de deux machines pour y parvenir : le Numidium ébranle l’histoire du monde, et le Pylône en fixe une nouvelle.",
+    "La clé du Pylône est le fragment, le cristal bleu que le groupe découvre au scénario 6. À l’acte III, Vaelion renonce à le voler et attend que les personnages l’apportent eux-mêmes sur la lune."
   ],
   "secrets": [
-    "Une élève, Ilmiril, l’avait supplié la veille du départ. Il lui a répondu que la liste était déjà envoyée. Elle était encore sur sa table.",
-    "Dans son nouveau monde, des millions de gens ne naîtront pas. Il sait compter, et il étudie depuis onze ans en évitant une question : ses soixante élèves, eux, naîtront-ils ?",
-    "Son navire, un Oiseau du soleil ranimé par une magie interdite, est à moitié vivant et souffre. Privé de la grosse pierre d’Anvil, il ne vole que porté par sa magie, et l’archimage arrive épuisé.",
-    "Chaque garde a, cousu dans sa manche, un morceau du dessin qui explique la machine. S’il meurt, ils termineront sans lui."
+    "La veille du départ, une élève nommée Ilmiril l’a supplié de ne pas l’envoyer à la guerre. Il lui a répondu que la liste était déjà partie, alors qu’elle se trouvait encore sur sa table.",
+    "Dans le monde qu’il veut créer, des millions de personnes ne naîtront pas. Il le sait. Il évite depuis onze ans de se demander si ses soixante élèves y naîtront.",
+    "Son navire, un Oiseau du soleil ranimé par une magie interdite, est à moitié vivant et souffre. Privé de la grosse pierre d’éthérium d’Anvil, il ne vole que grâce à la magie de Vaelion, qui arrive épuisé sur la lune.",
+    "Chacun de ses gardes porte, cousu dans sa manche, un morceau du dessin qui explique le fonctionnement du Pylône. Si Vaelion meurt, ils tentent d’achever son œuvre."
   ],
   "useInPlay": [
-    "Faites-le connaître longtemps à l’avance. Son nom signe un ordre au scénario 1, sa phrase « Le ciel n’attend pas les empires » conclut une lettre au scénario 7, et sa voix la prononce au-dessus d’Anvil au scénario 9.",
-    "Au scénario 14, il discute avant de combattre. Il montre à un personnage la vie qu’il aurait eue sans son arrestation et la lui offre. Décrivez cette maison avec les mots du joueur, puis attendez.",
-    "La lumière du Pylône pâlit à chaque mensonge. Il ne ment qu’une fois, à la justicière Larethil, en lui promettant qu’elle existera encore. Interrogé sur la naissance de ses élèves, il finit par dire « Je ne sais pas », et ses gardes se tournent vers lui.",
-    "La main posée sur la colonne choisit l’histoire du monde, et il réserve ce geste à lui seul. Dès qu’un personnage essaie, la discussion est finie. Il frappe ceux qui touchent à la machine, puis marche vers le cristal en faisant l’appel de sa classe."
+    "Vaelion est présent dans la campagne bien avant sa rencontre avec les personnages. Son nom figure au bas d’un ordre au scénario 1, sa phrase « Le ciel n’attend pas les empires » conclut une lettre au scénario 7, et il la prononce au-dessus d’Anvil au scénario 9.",
+    "Au scénario 14, il parlemente avant de combattre. Il montre à un personnage la vie que celui-ci aurait menée sans son arrestation et la lui offre. Décrivez cette vie à partir de ce que le joueur a dit de son personnage, puis laissez-le répondre.",
+    "La lumière du Pylône pâlit à chaque mensonge. Vaelion ne ment qu’une fois, lorsqu’il promet à la justicière Larethil qu’elle existera encore. Interrogé sur la naissance de ses élèves, il finit par admettre qu’il n’en sait rien, ce qui ébranle ses gardes.",
+    "Poser la main sur la colonne permet de choisir l’histoire du monde, et Vaelion se réserve ce geste. Dès qu’un personnage s’y essaie, les négociations prennent fin. Il attaque en priorité ceux qui touchent à la machine, puis marche vers le cristal en faisant l’appel de ses élèves."
   ],
   "hooks": [
-    "Vivant au scénario 15, il propose de garder le siège du Pylône à la place d’un personnage, jusqu’à sa mort. Ce siège commande aussi le géant, et il s’en servirait pour effacer l’Empire. Si on l’interroge là-dessus, il le reconnaît.",
-    "Son carnet donne le prix exact de la machine, recopié d’un livre du savant Irius Quill. On le trouve dans sa manche s’il est mort. Vivant, il le tend lui-même aux personnages, quand personne d’autre ne peut le leur expliquer."
+    "S’il est vivant au scénario 15, Vaelion propose d’occuper le siège du Pylône jusqu’à sa mort à la place d’un personnage. Ce siège commande aussi le Numidium, et il s’en servirait pour effacer l’Empire. Il le reconnaît si on l’interroge à ce sujet.",
+    "Son carnet indique le prix exact du fonctionnement de la machine, recopié d’un ouvrage du savant Irius Quill. S’il est mort, les personnages le trouvent dans sa manche. S’il est vivant, il le leur remet lorsque personne d’autre ne peut les renseigner."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
-      "relation": "elle travaille pour lui",
-      "note": "Il a fait la carrière de cette officière. Elle n’ose pas lui demander si ses sœurs et elle ont une place dans son monde."
+      "relation": "sa subordonnée",
+      "note": "Elle lui doit sa carrière et n’ose pas lui demander si ses sœurs et elle auront une place dans son monde."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "il espionne pour lui",
-      "note": "Il apprécie le style de ses rapports et oublie de le lui dire."
+      "relation": "son espion",
+      "note": "Il apprécie ses rapports, mais ne le lui a jamais dit."
     },
     {
       "slug": "inquisitor-syllandil",
-      "relation": "il lui fournit ce qu’il faut",
-      "note": "Les pièces, les livres et les traducteurs du chantier passent par lui."
+      "relation": "son fournisseur",
+      "note": "Syllandil lui procure les pièces, les livres et les traducteurs nécessaires au chantier."
     },
     {
       "slug": "mananaut-savant-irius-quill",
-      "relation": "il a du respect pour lui",
-      "note": "Ils ont lu les mêmes livres rares. Il aimerait en parler avec lui, au besoin à travers une grille."
+      "relation": "un savant qu’il respecte",
+      "note": "Ils ont étudié les mêmes ouvrages rares. Vaelion souhaite s’entretenir avec lui, au besoin après l’avoir capturé."
     },
     {
       "slug": "magister-calara-vorian",
-      "relation": "ils sont adversaires",
-      "note": "Il admire les travaux de cette mage de l’Empire et regrette son camp."
+      "relation": "une adversaire qu’il estime",
+      "note": "Il admire les travaux de cette mage de l’Empire et déplore le camp qu’elle a choisi."
     },
     {
       "slug": "whisper-agent-silene-noct",
-      "relation": "il veut la faire taire",
-      "note": "Elle l’a espionné trois mois. Il l’a laissée faire, le temps de découvrir ses chefs, et le regrette à présent."
+      "relation": "une espionne qu’il veut faire taire",
+      "note": "Elle l’a surveillé pendant trois mois. Il l’a laissée agir afin de découvrir ses supérieurs, et le regrette."
     }
   ],
   "tags": [
@@ -84,9 +84,9 @@
     "attaque": 16,
     "sante": 36,
     "degats": "1d10",
-    "note": "Deux attaques par tour. S’il descend à 24 de Santé, ou dès la cinquième réussite du groupe sur le Pylône, sa Garde passe à 13 et son Attaque à 18. Une fois le Pylône éveillé, il ne se bat plus."
+    "note": "Deux attaques par tour. S’il descend à 24 de Santé, ou dès la cinquième réussite du groupe sur le Pylône, sa Garde passe à 13 et son Attaque à 18. Une fois le Pylône éveillé, il cesse de se battre."
   },
-  "voix": "C’est un professeur. Il pose une question, attend vraiment la réponse, et salue un bon argument. Laissez de longs silences. « Vous avez perdu quelqu’un, vous aussi. Si vous pouviez le revoir ce soir, à qui demanderiez-vous la permission ? Prenez votre temps. »",
+  "voix": "Vaelion s’exprime en professeur. Il pose une question, attend réellement la réponse et reconnaît un bon argument. Ménagez de longs silences. « Si vous pouviez revoir ce soir quelqu’un que vous avez perdu, à qui demanderiez-vous la permission ? »",
   "scenarios": [
     "act-iii/storm-over-cyrodiil",
     "act-iv/the-aetherius-pylon",

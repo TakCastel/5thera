@@ -113,7 +113,7 @@ export function CharacterSheet({ character: pc }: { character: PlayerCharacter }
             <SheetTitle>Le jet</SheetTitle>
             <p>
               Lancez 1d20, ajoutez votre compétence et visez le DD. Un 1 rate toujours, un 20 réussit toujours. S’il vous
-              manque de 1 à 4 points, vous réussissez quand même, avec un ennui en plus.
+              manque de 1 à 4 points, vous réussissez quand même, avec une complication.
             </p>
           </section>
         </div>

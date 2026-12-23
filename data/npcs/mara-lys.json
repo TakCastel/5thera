@@ -11,46 +11,46 @@
     "act": "I",
     "location": "Puits-Maigre, l’auberge du Seau percé"
   },
-  "summary": "Le mari de Mara-Lys conduisait des caravanes. Il l’a amenée de Hauteroche, la province voisine, jusqu’à Puits-Maigre, et la fièvre l’a tué deux ans plus tard. Toute la rue est venue lui porter à manger, à elle, une étrangère. Elle a gardé l’auberge du Seau percé, leur fils Joss, et l’habitude de nourrir les gens d’abord.\n\nAu scénario 3, des inconnus couverts de suie poussent sa porte au petit matin. Elle devine d’où ils viennent et pose la soupe sur la table. Mais Joss dort au-dessus de la salle, et avant le deuxième bol, elle veut le nom de leurs poursuivants.",
-  "appearance": "Une Bretonne solide, la quarantaine, le tour des yeux rougi par le four. Son tablier est taché de vin et de cendre. Elle parle les poings sur les hanches et compte ses clients du doigt.",
-  "voix": "Trois conversations à la fois, toutes très fort. « Asseyez-vous. Pas là, vous avez de la boue. Et ces soldats, ils sont combien ? Joss, la porte ! » Quand elle baisse la voix, c’est à propos de son fils.",
+  "summary": "Mara-Lys tient l’auberge du Seau percé, à Puits-Maigre, le village où les personnages se réfugient au scénario 3. Elle est originaire de Hauteroche, la province voisine, et son mari caravanier est mort de la fièvre deux ans après leur installation. Elle élève seule leur fils Joss et n’a pas oublié le soutien que le village lui a apporté.\n\nElle devine que les personnages se sont évadés du fort et leur offre un repas sans poser de conditions. Elle peut leur fournir une chambre, des rumeurs et une cachette. La sécurité de son fils passe cependant avant tout, et elle exige rapidement de savoir qui les poursuit.",
+  "appearance": "Mara-Lys est une Bretonne solide d’une quarantaine d’années, aux yeux rougis par la chaleur du four. Son tablier est taché de vin et de cendre. Elle parle les poings sur les hanches et compte ses clients du doigt.",
+  "voix": "Elle parle fort et mène plusieurs conversations à la fois. Elle ne baisse la voix que pour évoquer son fils. « Asseyez-vous. Pas là, vous avez de la boue. Et ces soldats, ils sont combien ? »",
   "personality": [
-    "Nourricière et brusque",
-    "farouche dès qu’un soldat approche de chez elle"
+    "Généreuse et brusque",
+    "Farouche dès qu’un soldat approche de chez elle"
   ],
   "goals": [
-    "Transmettre l’auberge à Joss, avec un toit entier et sans dettes.",
-    "Tenir tous les uniformes loin du village, les impériaux comme les autres.",
-    "Aider ces évadés, tant que Joss et les voisins n’ont rien à craindre."
+    "Transmettre à Joss une auberge en bon état et sans dettes.",
+    "Tenir tous les soldats à l’écart du village, y compris ceux de l’Empire.",
+    "Aider les évadés, tant que Joss et les voisins ne courent aucun danger."
   ],
   "secrets": [
-    "Un tapis de la salle du fond cache une trappe. De la cave, un passage mène aux buissons, derrière l’enclos des bêtes. Le guetteur Keld et quelques anciens le connaissent.",
-    "Des espions du Thalmor, le parti au pouvoir chez les Hauts-Elfes, ont dormi ici en se prétendant voyageurs. Elle les a reconnus et s’est tue. Leurs pièces sont toujours dans un pot, derrière la farine, et elle n’y a jamais touché."
+    "Dans la salle du fond, un tapis cache une trappe. Un passage relie la cave aux buissons situés derrière l’enclos des bêtes. Le guetteur Keld et quelques anciens le connaissent.",
+    "Des espions du Thalmor, la faction qui gouverne les Hauts-Elfes, ont séjourné à l’auberge en se faisant passer pour des voyageurs. Elle les a reconnus et n’en a parlé à personne. Elle garde leurs pièces dans un pot, derrière la farine, et n’y a jamais touché."
   ],
   "useInPlay": [
-    "Pour qu’elle montre la trappe, il faut la rassurer avec un jet de Discours DD 10, ou avoir sauvé Quintus du feu au scénario 1. Quelques pièces suffisent pour la salle du fond, sans la trappe.",
-    "Trois faux marchands viendront l’interroger. Elle ment comme elle parle, beaucoup trop fort, et le groupe caché l’entend. Hurlez presque ses répliques.",
-    "Joss annonce à voix haute tout ce que les adultes taisent. Gardez-le pour le pire moment."
+    "Elle montre la trappe aux personnages s’ils la rassurent avec un jet de Discours DD 10, ou s’ils ont sauvé Quintus du feu au scénario 1. Quelques pièces suffisent pour obtenir la salle du fond, sans la trappe.",
+    "Lorsque trois faux marchands viennent l’interroger, elle leur ment en parlant beaucoup trop fort. Si le groupe est caché dans l’auberge, il entend toute la conversation.",
+    "Joss répète à voix haute ce que les adultes préfèrent taire. Il peut révéler une information au moment le plus délicat."
   ],
   "hooks": [
-    "Un client mielleux pose trop de questions. Elle paierait volontiers quelqu’un pour le mettre dehors, à condition de retrouver ses chaises entières.",
-    "Au scénario 15, Joss peut rendre visite à un personnage, une tête plus grand, avec du pain écrasé et une vieille promesse à réclamer."
+    "Un client trop aimable pose beaucoup de questions. Mara-Lys est prête à payer les personnages pour le mettre dehors, à condition qu’ils ne cassent pas le mobilier.",
+    "Au scénario 15, Joss, qui a grandi d’une tête, peut rendre visite à un personnage pour lui apporter du pain et lui rappeler une ancienne promesse."
   ],
   "connections": [
     {
       "slug": "sister-anara",
       "relation": "sa voisine et amie",
-      "note": "Elle envoie les blessés à la guérisseuse, avec un pot de soupe pour ses fiévreux."
+      "note": "Elle envoie les blessés à la guérisseuse, avec un pot de soupe pour ses malades."
     },
     {
       "slug": "hadring",
-      "relation": "son bricoleur attitré",
+      "relation": "il entretient l’auberge",
       "note": "Le forgeron répare les gonds et mange gratuitement. Aucun des deux ne tient de comptes."
     },
     {
       "slug": "watchman-keld-orrin",
-      "relation": "son allié contre les ennuis",
-      "note": "Un client louche, et Joss file prévenir le guetteur."
+      "relation": "son allié",
+      "note": "Lorsqu’un client lui paraît suspect, elle envoie Joss prévenir le guetteur."
     },
     {
       "slug": "caravan-master-razzir",
@@ -59,13 +59,13 @@
     },
     {
       "slug": "srifa",
-      "relation": "une habituée aux doigts agiles",
-      "note": "Elle aime bien cette contrebandière, et recompte ses cuillères après chaque visite."
+      "relation": "une habituée",
+      "note": "Elle apprécie cette contrebandière, mais recompte ses cuillères après chacune de ses visites."
     },
     {
       "slug": "riven-sloane",
-      "relation": "la table du coin",
-      "note": "Il paie d’avance pour toujours l’avoir. Elle devine qu’il y vend de faux papiers et ne pose pas de questions."
+      "relation": "un client régulier",
+      "note": "Il paie d’avance pour garder la table du coin. Elle devine qu’il y vend de faux papiers et ne pose pas de questions."
     }
   ],
   "tags": [

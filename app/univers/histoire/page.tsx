@@ -5,192 +5,25 @@ import { RuleBox } from '@/components/RuleBox'
 
 export const metadata = { title: 'Histoire' }
 
-interface Evenement {
-  date: string
-  titre: string
-  texte: readonly string[]
-}
-
-const DEBUTS: readonly Evenement[] = [
-  {
-    date: 'Ère mérethique',
-    titre: 'Les elfes arrivent les premiers',
-    texte: [
-      'Les Aldmers, les ancêtres de tous les elfes, débarquent à Tamriel après avoir perdu leur pays, dont leurs descendants ont oublié l’emplacement. Ils se dispersent dans les forêts, les îles et les montagnes, et au bout de quelques siècles, ils forment des peuples différents.'
-    ]
-  },
-  {
-    date: 'Vers la fin de l’Ère mérethique',
-    titre: 'Ysgramor revient avec cinq cents guerriers',
-    texte: [
-      'Des humains arrivent d’Atmora, un continent du nord que la glace recouvre peu à peu. Ils fondent une ville, Saarthal, à côté des Elfes des neiges. Une nuit, ces elfes la brûlent avec ses habitants. Ysgramor, le chef des humains, s’échappe en bateau avec ses deux fils.',
-      'Il rentre chez lui, il raconte le massacre, et il revient avec cinq cents guerriers. Leur vengeance leur donne tout le pays. Les Nordiques, le peuple humain du nord, descendent d’eux et chantent encore les noms de leurs navires.'
-    ]
-  },
-  {
-    date: 'Tout à la fin de l’Ère mérethique',
-    titre: 'Trois héros jettent un dragon hors du temps',
-    texte: [
-      'Dans leur nouveau pays, les Nordiques obéissent à des dragons. Ils leur bâtissent des temples, et des prêtres masqués prélèvent en leur nom de l’or et des vies. Le plus terrible s’appelle Alduin, et une prophétie annonce qu’il dévorera le monde.',
-      'Les Nordiques finissent par se soulever. Trois d’entre eux affrontent Alduin au sommet de la plus haute montagne de Tamriel. Comme aucune arme ne peut le tuer, ils ouvrent un parchemin magique et le chassent dans l’avenir, en espérant qu’il s’y perdra. Il en ressortira des milliers d’années plus tard.'
-    ]
-  },
-  {
-    date: 'Années 242 et 243 de la Première Ère',
-    titre: 'Une esclave renverse ses maîtres',
-    texte: [
-      'Au centre du continent, en Cyrodiil, les humains appartiennent aux Ayléides, des elfes raffinés et cruels qui vivent dans des palais de pierre blanche. Une esclave, Alessia, s’enfuit et demande de l’aide aux dieux. Les livres disent qu’ils lui envoient un guerrier en armure et un taureau ailé qui parle comme un homme.',
-      'Avec eux, elle soulève son peuple et prend la Tour d’Or Blanc, au cœur de la capitale des elfes. Elle fonde le premier empire des humains, celui dont descendent les Impériaux. Les enfants de Cyrodiil jouent encore à la prise de la tour avec des bâtons et des couvercles de marmite.'
-    ]
-  },
-  {
-    date: 'Vers l’an 700 de la Première Ère',
-    titre: 'Les Dwemers disparaissent',
-    texte: [
-      'Dans le nord-est, sous les montagnes de Morrowind, vivent les Dwemers. Ces elfes ne prient aucun dieu et construisent des machines que personne n’a égalées depuis. Une guerre éclate entre eux et leurs voisins de la surface, les Chimers, et les deux armées se retrouvent au pied d’un volcan, le Mont Écarlate.',
-      'En pleine bataille, tous les Dwemers disparaissent au même instant, les soldats comme les familles restées à l’autre bout du continent. D’après certains savants, ils venaient de toucher à une force réservée aux dieux. Leurs villes sont restées allumées, et leurs machines y travaillent toujours.',
-      'Les Chimers, eux, ont trahi un serment dans cette guerre. La déesse Azura les punit en changeant leur peau en cendre et leurs yeux en braise. Depuis ce jour, on les appelle les Elfes noirs.'
-    ]
-  },
-  {
-    date: 'An 2703 de la Première Ère',
-    titre: 'Des envahisseurs s’agenouillent devant Reman',
-    texte: [
-      'L’empire d’Alessia s’est écroulé depuis longtemps quand une flotte immense arrive d’Akavir, un continent à l’est dont presque personne n’est revenu. Un chef de guerre, Reman Cyrodiil, rassemble les royaumes humains et l’arrête. On raconte qu’en entendant sa voix, les soldats ennemis ont posé leurs armes et se sont mis à genoux, persuadés d’avoir enfin trouvé leur maître.',
-      'Reman les prend à son service et fonde un nouvel empire. Sa famille règne pendant deux siècles, et elle regarde plus haut que toutes les autres. C’est elle qui enverra des hommes dans le ciel, comme vous le lirez à la fin de cette page. Puis le dernier empereur est assassiné, et la Première Ère s’achève.'
-    ]
-  }
+const REPERES: readonly { date: string; fait: string }[] = [
+  { date: 'Ère mérethique', fait: 'Les ancêtres des elfes s’établissent à Tamriel. Les premiers humains arrivent d’Atmora.' },
+  { date: '1E 242 et 243', fait: 'Alessia libère les esclaves humains et fonde le premier empire.' },
+  { date: 'Vers 1E 700', fait: 'Les Dwemers disparaissent.' },
+  { date: '1E 2703', fait: 'Reman Cyrodiil arrête l’invasion d’Akavir et fonde un nouvel empire.' },
+  { date: 'Vers 2E 582', fait: 'Trois alliances se disputent le trône impérial.' },
+  { date: '2E 896', fait: 'Tiber Septim achève la conquête de Tamriel.' },
+  { date: '3E 417', fait: 'La Distorsion de l’Ouest frappe la baie d’Iliaque.' },
+  { date: '3E 427', fait: 'Le Nérévarine sauve Morrowind.' },
+  { date: '3E 433', fait: 'Les portes d’Oblivion s’ouvrent. La lignée des Septim s’éteint.' },
+  { date: '4E 5', fait: 'Le Mont Écarlate ravage Morrowind. C’est l’Année rouge.' },
+  { date: '4E 22 à 29', fait: 'Le Thalmor prend le pouvoir et rétablit le Domaine aldmeri.' },
+  { date: 'Vers 4E 48', fait: 'La cité volante d’Umbriel traverse l’Empire.' },
+  { date: '4E 98 à 100', fait: 'Les deux lunes disparaissent du ciel.' },
+  { date: '4E 171 à 175', fait: 'La Grande Guerre oppose le Domaine à l’Empire.' },
+  { date: '4E 180', fait: 'Lenclume, abandonnée par l’Empire, repousse seule le Domaine.' },
+  { date: '4E 201', fait: 'La guerre civile éclate en Bordeciel, et les dragons reviennent.' },
+  { date: 'Aujourd’hui', fait: 'La campagne commence, quelques décennies plus tard.' }
 ]
-
-const EMPIRE: readonly Evenement[] = [
-  {
-    date: 'Vers l’an 582 de la Deuxième Ère',
-    titre: 'Des chaînes tombent du ciel',
-    texte: [
-      'Il n’y a plus d’empereur, et trois alliances se battent pour le trône. Les Hauts-Elfes mènent la première, qui s’appelle déjà le Domaine aldmeri. Les Bretons, les Orques et les Rougegardes forment la deuxième. Dans la troisième, des Nordiques, des Elfes noirs et des Argoniens, qui se détestaient la veille, se retrouvent côte à côte.',
-      'Pendant qu’elles s’épuisent, un Prince daedrique, Molag Bal, essaie de voler le monde entier. D’immenses ancres noires descendent des nuages au bout de leurs chaînes, se plantent dans la terre et tirent Tamriel vers son royaume. Des héros des trois camps finissent par s’unir pour l’arrêter. C’est l’histoire du jeu en ligne Elder Scrolls Online.'
-    ]
-  },
-  {
-    date: 'An 896 de la Deuxième Ère',
-    titre: 'Tiber Septim réunit tout Tamriel',
-    texte: [
-      'Un général nommé Talos devient empereur sous le nom de Tiber Septim. Il prend les provinces l’une après l’autre, par la guerre ou par traité, et bientôt, seuls les Hauts-Elfes lui résistent encore.',
-      'Il envoie alors le Numidium, un géant de métal conçu par les Dwemers. Les Hauts-Elfes se rendent, eux que personne n’avait jamais vaincus. Ils vivent si longtemps que leurs vieillards ont entendu ce récit de la bouche des survivants, et ils le répètent encore à leurs enfants.',
-      'Pour la première fois, tout le continent obéit à un seul homme, et la Troisième Ère commence. À sa mort, les gens se mettent à le prier sous son ancien nom, Talos, et il devient le neuvième dieu de l’Empire.'
-    ]
-  },
-  {
-    date: 'An 417 de la Troisième Ère',
-    titre: 'Quarante-quatre royaumes deviennent quatre',
-    texte: [
-      'Autour de la baie d’Iliaque, à l’ouest, quarante-quatre petits royaumes se disputent les mêmes côtes. Puis, pendant trois jours, le temps se casse. Plusieurs versions des mêmes journées se déroulent en même temps, et dans chacune, un roi différent gagne la guerre. Quand le temps se répare, il ne reste que quatre grands royaumes, et chacun se souvient de sa victoire.',
-      'Les témoins se contredisent, et pourtant aucun ne ment. Les espions de l’Empire ont rapporté sept batailles pour les mêmes jours, avec des armées arrivées beaucoup trop vite. Les prêtres y voient un miracle. Les savants parlent de la Distorsion de l’Ouest, et ils en cherchent encore la cause.'
-    ]
-  },
-  {
-    date: 'An 427 de la Troisième Ère',
-    titre: 'Un prisonnier débarque en Morrowind',
-    texte: [
-      'Chez les Elfes noirs, une vieille prophétie annonce le retour de Nérévar, un héros mort depuis des milliers d’années. Un jour, l’Empire libère un prisonnier que personne ne connaît et le dépose dans un petit port du pays, sans lui dire pourquoi. C’est lui que la prophétie attendait.',
-      'On l’appelle le Nérévarine. Il descend sous le volcan du pays, le Mont Écarlate, et détruit un faux dieu qui s’emparait des dormeurs par leurs rêves. C’est l’histoire du jeu Morrowind.'
-    ]
-  },
-  {
-    date: 'An 433 de la Troisième Ère',
-    titre: 'Les portes d’Oblivion s’ouvrent',
-    texte: [
-      'L’empereur et ses héritiers sont assassinés. Avec eux s’éteint une protection très ancienne, et des portes de feu s’ouvrent devant les villes. Elles donnent sur Oblivion, le monde des Daedra, et ces démons en sortent par milliers.',
-      'L’empereur avait un fils caché, Martin, qui ignorait tout de sa naissance et vivait en simple prêtre. Quand Mehrunes Dagon, le prince de ces démons, entre lui-même dans la capitale, Martin se change en dragon de lumière, le chasse et meurt. Sa forme de pierre se dresse encore dans le temple de la Cité impériale. Il n’avait pas d’enfant. La lignée de Tiber Septim s’arrête avec lui, et la Troisième Ère aussi. C’est l’histoire du jeu Oblivion.'
-    ]
-  }
-]
-
-const QUATRIEME: readonly Evenement[] = [
-  {
-    date: 'An 5 de la Quatrième Ère',
-    titre: 'Un rocher tombe sur la ville de Vivec',
-    texte: [
-      'Un rocher gros comme une colline flottait depuis des siècles au-dessus de Vivec, la plus belle ville des Elfes noirs. Un dieu vivant l’avait arrêté dans sa chute, et les habitants s’étaient habitués à son ombre. Mais ce dieu a disparu. Des mages ont construit une machine pour tenir le rocher à sa place, et un jour, elle se brise.',
-      'Le rocher tombe et efface la ville. Le Mont Écarlate explose à son tour et couvre le pays de cendre. On appelle cette catastrophe l’Année rouge. Peu après, les Argoniens, le peuple lézard que les Elfes noirs avaient réduit en esclavage pendant des siècles, passent la frontière et envahissent le sud. Des milliers de réfugiés partent vers Bordeciel, le pays des Nordiques, et vers Solstheim, une île du nord.'
-    ]
-  },
-  {
-    date: 'Années 22 à 29 de la Quatrième Ère',
-    titre: 'Le Thalmor prend le pouvoir',
-    texte: [
-      'Dans l’Archipel de l’Automne, les îles des Hauts-Elfes, tout le monde pleure des morts depuis l’invasion des démons. Un parti longtemps resté dans l’ombre, le Thalmor, affirme avoir refermé les portes, et les gens le croient. En quelques années, il chasse les rois et gouverne à leur place.',
-      'Sept ans plus tard, il aide ses amis à renverser les dirigeants de Val-Boisé, le pays des Elfes des bois. Les deux provinces s’unissent et reprennent un nom qui avait déjà fait trembler l’Empire, le Domaine aldmeri.'
-    ]
-  },
-  {
-    date: 'Vers l’an 48 de la Quatrième Ère',
-    titre: 'Une ville passe dans le ciel',
-    texte: [
-      'Une île volante surgit au large du Marais noir, avec une ville accrochée dessus. Elle s’appelle Umbriel. Son passage tue tous les habitants en dessous, et leurs cadavres se relèvent pour la suivre.',
-      'Elle remonte ainsi jusqu’à la Cité impériale, suivie d’une armée de morts. Une poignée de gens réussit à monter à bord et à la faire disparaître de ce monde. L’Empire est sauvé, mais il a encore perdu des soldats, et plusieurs provinces ont vu qu’il ne pouvait plus les protéger.'
-    ]
-  },
-  {
-    date: 'Années 98 à 100 de la Quatrième Ère',
-    titre: 'Les deux lunes disparaissent',
-    texte: [
-      'Un soir, Masser et Secunda, les deux lunes de Nirn, ne se lèvent pas. On les attend le lendemain, puis tout le mois. Leur absence dure deux ans. Pour les Khajiits, le peuple chat, les lunes sont sacrées et décident de la forme des enfants à la naissance, et les futurs parents sont terrifiés.',
-      'Puis, un soir, elles se lèvent de nouveau, et le Thalmor annonce les avoir ramenées. Beaucoup de Khajiits lui en sont encore reconnaissants, et leurs royaumes se rapprochent bientôt du Domaine. La cause de leur disparition reste inconnue.'
-    ]
-  },
-  {
-    date: 'Années 171 à 175 de la Quatrième Ère',
-    titre: 'La Grande Guerre',
-    texte: [
-      'Un ambassadeur du Thalmor se présente devant l’empereur Titus Mede II avec un chariot couvert d’une bâche. Il exige de l’or, des terres et l’interdiction de prier Talos. L’empereur refuse. L’ambassadeur renverse alors le chariot, et les têtes des espions impériaux envoyés chez les elfes roulent sur le sol.',
-      'Les armées du Domaine entrent en Lenclume, le pays des Rougegardes, puis en Cyrodiil. Au bout de trois ans, elles prennent la Cité impériale et la pillent. L’empereur passe l’hiver à faire croire qu’il va se rendre. Au printemps, il rassemble ses dernières troupes et reprend la ville. Les Hauts-Elfes sont battus ce jour-là, mais la Légion, l’armée de l’Empire, est à bout de forces et ne pourra pas recommencer.',
-      'Titus Mede II signe donc la paix, avec presque toutes les conditions qu’il avait refusées au début. C’est le Traité de l’Or Blanc. Talos devient un dieu interdit, et des soldats du Thalmor, les justiciers, peuvent arrêter ses fidèles partout dans l’Empire. Le sud de Lenclume est cédé au Domaine.'
-    ]
-  },
-  {
-    date: 'Années 175 à 180 de la Quatrième Ère',
-    titre: 'Les Rougegardes continuent seuls',
-    texte: [
-      'En apprenant qu’on a donné leur terre, les Rougegardes refusent. L’Empire leur retire son soutien pour ne pas casser la paix. Un général impérial laisse pourtant derrière lui des centaines de soldats qu’il déclare trop blessés pour marcher, et beaucoup se relèvent sitôt le reste de l’armée parti.',
-      'Avec eux, et avec deux factions rougegardes qui se haïssaient jusque-là, le pays tient cinq ans. Les Hauts-Elfes finissent par s’en aller. Lenclume est indépendante depuis ce jour, et on y fête encore leur départ.'
-    ]
-  },
-  {
-    date: 'An 201 de la Quatrième Ère',
-    titre: 'Les dragons reviennent',
-    texte: [
-      'En Bordeciel, une partie des Nordiques n’accepte pas qu’on lui interdise Talos. Ces rebelles, les Sombrages, prennent les armes pour quitter l’Empire, et la guerre civile gagne tout le pays.',
-      'C’est alors qu’une ombre passe au-dessus des villages. Alduin, le dragon que trois humains avaient jeté hors du temps des milliers d’années plus tôt, vient d’en ressortir, et il réveille les siens dans leurs tombes. Un héros capable de parler leur langue, l’Enfant de dragon, part à sa rencontre. C’est l’histoire du jeu Skyrim.'
-    ]
-  },
-  {
-    date: 'Aujourd’hui',
-    titre: 'Le début de notre campagne',
-    texte: [
-      'Quelques décennies ont passé. L’Empire et le Domaine sont toujours en paix. Chacun compte les soldats de l’autre et reconstruit les siens.',
-      'Les astrologues annoncent que la Quatrième Ère touche à sa fin. Comme les trois premières se sont terminées par la mort d’un empereur ou par une guerre, on les écoute avec inquiétude, et chaque ville a déjà son prophète.'
-    ]
-  }
-]
-
-function Chronologie({ liste }: { liste: readonly Evenement[] }) {
-  return (
-    <>
-      {liste.map((e) => (
-        <div key={e.titre}>
-          <BookHeading>{e.titre}</BookHeading>
-          <p>
-            <strong>{e.date}</strong>
-          </p>
-          {e.texte.map((t) => (
-            <p key={t}>{t}</p>
-          ))}
-        </div>
-      ))}
-    </>
-  )
-}
 
 export default function Page() {
   return (
@@ -199,91 +32,247 @@ export default function Page() {
 
       <BookSection>
         <p>
-          À Tamriel, un peuple entier s’est effacé au milieu d’une bataille. Des rebelles ont jeté un dragon hors du temps, faute de pouvoir le tuer. Les deux lunes ont quitté le ciel pendant deux ans, puis elles sont revenues. Votre personnage a grandi avec ces récits comme nous avec les nôtres, et il en a sûrement un préféré.
+          L’histoire de Tamriel est divisée en ères. Une nouvelle ère est proclamée lorsqu’un événement bouleverse le continent tout entier, et le compte des années repart alors de un. Quatre se sont succédé jusqu’ici. Elles ont été précédées par l’Ère mérethique, une très longue période dont la chronologie reste incertaine. Les livres abrègent ces dates : « 4E 201 » désigne l’an 201 de la Quatrième Ère.
         </p>
         <p>
-          Vous n’avez rien à apprendre par cœur. Si vous ne lisez que trois récits, prenez la révolte d’Alessia, la Grande Guerre et le retour des dragons. Les gens que vous croiserez en parlent encore tous les jours.
+          Trois événements pèsent encore sur la vie quotidienne et sont connus de tous les personnages : la révolte d’Alessia, la Grande Guerre et le retour des dragons. Les autres peuvent être découverts au fil de la campagne.
         </p>
-        <p>
-          Les gens de Tamriel ne comptent pas les années depuis une seule date. Quand un événement bouleverse tout le continent, on déclare qu’une nouvelle ère commence et on repart de l’an un. Il y a eu quatre ères jusqu’ici, et avant elles une très longue période sans calendrier sûr, l’Ère mérethique. Dans les livres, « 4E 201 » veut donc dire l’an 201 de la Quatrième Ère.
-        </p>
+        <div className="table-wrap">
+          <table className="stat-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Événement</th>
+              </tr>
+            </thead>
+            <tbody>
+              {REPERES.map((r) => (
+                <tr key={r.date}>
+                  <td>{r.date}</td>
+                  <td>{r.fait}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </BookSection>
 
-      <BookSection title="Le temps des premiers peuples">
+      <BookSection title="Les premiers peuples">
         <p>
-          Au début, le continent appartient aux elfes, et beaucoup d’humains y vivent en esclavage. Puis ces humains se révoltent, s’emparent des villes de leurs maîtres et fondent leurs propres royaumes. Les Hauts-Elfes ne l’ont jamais accepté, et la dernière guerre, il y a soixante ans, vient encore de là.
+          Les elfes règnent d’abord sans partage sur le continent, et beaucoup d’humains y vivent en esclavage. Ceux-ci finissent par se révolter, s’emparent des villes de leurs maîtres et fondent leurs propres royaumes. Les Hauts-Elfes n’ont jamais accepté cette défaite.
         </p>
-        <Chronologie liste={DEBUTS} />
+
+        <BookHeading>L’arrivée des Aldmers</BookHeading>
+        <p>
+          Pendant l’Ère mérethique, les Aldmers, les ancêtres de tous les elfes, débarquent à Tamriel après la perte de leur terre natale, dont l’emplacement est aujourd’hui oublié. Ils se dispersent dans les îles, les forêts et les montagnes. En quelques siècles, leurs descendants forment des peuples distincts.
+        </p>
+
+        <BookHeading>Ysgramor et les Cinq Cents</BookHeading>
+        <p>
+          Vers la fin de cette ère, des humains fuient Atmora, un continent du nord que la glace recouvre peu à peu. Ils fondent la ville de Saarthal à proximité des Elfes des neiges, qui l’incendient une nuit et massacrent ses habitants. Leur chef, Ysgramor, s’échappe avec ses deux fils.
+        </p>
+        <p>
+          Il revient d’Atmora à la tête de cinq cents guerriers et conquiert tout le pays. Les Nordiques descendent de cette armée. Leurs chants conservent le nom de chacun de ses navires.
+        </p>
+
+        <BookHeading>La guerre des dragons</BookHeading>
+        <p>
+          Les Nordiques vivent ensuite sous la domination des dragons. Ils leur bâtissent des temples, et des prêtres masqués prélèvent en leur nom de l’or et des vies. Le plus puissant de ces dragons, Alduin, est destiné par une prophétie à dévorer le monde.
+        </p>
+        <p>
+          À la toute fin de l’Ère mérethique, le peuple se soulève. Trois héros affrontent Alduin au sommet de la plus haute montagne de Tamriel. Incapables de le tuer, ils se servent d’un parchemin magique pour le projeter hors du temps. Il ne reparaît que des milliers d’années plus tard.
+        </p>
+
+        <BookHeading>La révolte d’Alessia</BookHeading>
+        <p>
+          Au début de la Première Ère, les humains de Cyrodiil sont les esclaves des Ayléides, des elfes raffinés et cruels qui vivent dans des palais de pierre blanche. En 242, une esclave nommée Alessia s’enfuit et implore l’aide des dieux. Selon la tradition, ceux-ci lui envoient un guerrier en armure et un taureau ailé doué de parole.
+        </p>
+        <p>
+          Alessia soulève son peuple et prend l’année suivante la Tour d’Or Blanc, au cœur de la capitale ayléide. Elle fonde le premier empire des humains. Les Impériaux en sont les héritiers.
+        </p>
+
+        <BookHeading>La disparition des Dwemers</BookHeading>
+        <p>
+          Les Dwemers vivent sous les montagnes, principalement en Morrowind. Ils ne prient aucun dieu et construisent des machines qui n’ont jamais été égalées. Vers l’an 700 de la Première Ère, ils entrent en guerre contre leurs voisins de la surface, les Chimers. Les deux armées se rencontrent au pied d’un volcan, le Mont Écarlate.
+        </p>
+        <p>
+          Au milieu de la bataille, tous les Dwemers disparaissent au même instant, y compris ceux qui se trouvaient à l’autre bout du continent. Certains savants pensent qu’ils avaient tenté de manier une force réservée aux dieux. Leurs villes sont restées éclairées, et leurs machines y travaillent toujours.
+        </p>
+        <p>
+          Les Chimers, de leur côté, ont trahi un serment au cours de cette guerre. La déesse Azura les punit en leur donnant une peau de cendre et des yeux rouges. Ils portent depuis le nom d’Elfes noirs.
+        </p>
+
+        <BookHeading>L’empire de Reman</BookHeading>
+        <p>
+          L’empire d’Alessia s’est effondré depuis longtemps lorsqu’une flotte venue d’Akavir, un continent situé à l’est, envahit Tamriel en 2703. Le chef de guerre Reman Cyrodiil rassemble les royaumes humains et l’arrête. Les chroniques affirment que les soldats ennemis se sont agenouillés en entendant sa voix, convaincus d’avoir trouvé le maître qu’ils cherchaient.
+        </p>
+        <p>
+          Reman les prend à son service et fonde un nouvel empire. Sa dynastie règne pendant deux siècles et envoie les premiers explorateurs humains dans le ciel. L’assassinat de son dernier empereur met fin à la Première Ère.
+        </p>
       </BookSection>
 
       <BookSection title="Le temps des empereurs">
         <p>
-          Après la mort du dernier Reman, deux conseillers venus d’Akavir gouvernent l’un après l’autre, pendant plus de quatre siècles, et tous deux finissent assassinés. Les chefs de guerre se disputent ensuite le trône pendant plus de quatre cents ans. Puis un homme conquiert tout le continent, et sa famille le garde pendant plus de quatre siècles.
+          Après la mort du dernier Reman, deux conseillers akaviris gouvernent l’Empire l’un après l’autre pendant plus de quatre siècles. Tous deux sont assassinés. Les chefs de guerre se disputent ensuite le trône pendant plus de quatre cents ans, jusqu’à ce qu’un conquérant unifie le continent. Sa famille le gouverne à son tour pendant plus de quatre siècles, une période que les Impériaux tiennent pour l’apogée de leur histoire.
+        </p>
+
+        <BookHeading>La guerre des trois alliances</BookHeading>
+        <p>
+          Vers l’an 582 de la Deuxième Ère, trois alliances s’affrontent pour un trône vacant. Les Hauts-Elfes mènent la première, qui porte déjà le nom de Domaine aldmeri. La deuxième réunit les Bretons, les Orques et les Rougegardes. La troisième rapproche les Nordiques, les Elfes noirs et les Argoniens, malgré leurs anciennes haines.
         </p>
         <p>
-          Les vieux Impériaux regrettent cette époque sans l’avoir connue, et ils vous vanteront ses routes sûres et son pain moins cher.
+          Molag Bal, un Prince daedrique, profite de ce conflit pour tenter de s’emparer du monde. D’immenses ancres noires descendent du ciel au bout de leurs chaînes et attirent Tamriel vers son royaume. Des héros des trois camps s’unissent pour le repousser. Ces événements sont ceux du jeu The Elder Scrolls Online.
         </p>
-        <Chronologie liste={EMPIRE} />
+
+        <BookHeading>Tiber Septim</BookHeading>
+        <p>
+          À la fin de la Deuxième Ère, un général nommé Talos devient empereur sous le nom de Tiber Septim. Il soumet les provinces l’une après l’autre, par la guerre ou par traité, jusqu’à ce que seuls les Hauts-Elfes lui résistent.
+        </p>
+        <p>
+          En 896, il envoie contre eux un géant de métal conçu par les Dwemers. Les Hauts-Elfes, qui n’avaient jamais été vaincus, capitulent. Leur longévité entretient le souvenir de cette humiliation, car leurs vieillards en ont entendu le récit de la bouche des survivants.
+        </p>
+        <p>
+          Tamriel obéit pour la première fois à un seul souverain, et la Troisième Ère commence. Après sa mort, Tiber Septim est adoré sous son ancien nom. Talos devient le neuvième dieu de l’Empire.
+        </p>
+
+        <BookHeading>La Distorsion de l’Ouest</BookHeading>
+        <p>
+          En 417 de la Troisième Ère, quarante-quatre petits royaumes se disputent les rives de la baie d’Iliaque. Pendant trois jours, le cours du temps se rompt. Plusieurs versions des mêmes journées se déroulent simultanément, et un souverain différent l’emporte dans chacune. Lorsque le temps reprend son cours, il ne reste que quatre grands royaumes, dont chacun se souvient d’avoir gagné.
+        </p>
+        <p>
+          Les témoignages se contredisent sans qu’aucun soit mensonger. Les espions de l’Empire ont rapporté sept batailles pour les mêmes dates, livrées par des armées qui n’auraient pas eu le temps de se déplacer. Les prêtres y voient un miracle. Les savants en cherchent encore la cause.
+        </p>
+
+        <BookHeading>Le Nérévarine</BookHeading>
+        <p>
+          Une prophétie des Elfes noirs annonçait le retour de Nérévar, un héros mort depuis des milliers d’années. En 427, l’Empire libère un prisonnier inconnu et le dépose dans un petit port de Morrowind, sans lui en donner la raison. Ce prisonnier accomplit la prophétie et reçoit le nom de Nérévarine. Il descend sous le Mont Écarlate et détruit un faux dieu qui s’emparait des dormeurs par leurs rêves. Ces événements sont ceux du jeu Morrowind.
+        </p>
+
+        <BookHeading>La crise d’Oblivion</BookHeading>
+        <p>
+          En 433, l’empereur et ses héritiers sont assassinés. Une protection très ancienne disparaît avec eux, et des portes de feu s’ouvrent devant les villes. Elles donnent sur Oblivion, le monde des Daedra. Ces démons en sortent par milliers.
+        </p>
+        <p>
+          L’empereur avait un fils caché, Martin, un prêtre qui ignorait sa naissance. Lorsque le Prince daedrique Mehrunes Dagon pénètre dans la capitale, Martin se change en dragon de lumière, le chasse et meurt. Sa forme pétrifiée se dresse encore dans le temple de la Cité impériale. La lignée des Septim et la Troisième Ère s’achèvent avec lui. Ces événements sont ceux du jeu Oblivion.
+        </p>
       </BookSection>
 
       <BookSection title="La Quatrième Ère">
         <p>
-          Votre personnage vit dans cette ère, qui dure depuis plus de deux cents ans. Elle s’ouvre sur un trône vide et des villes en ruine. L’Empire se relève avec une nouvelle famille d’empereurs, les Mede, et perd ses provinces l’une après l’autre, pendant qu’au sud-ouest, les Hauts-Elfes se préparent.
+          L’ère actuelle dure depuis plus de deux siècles. Elle s’ouvre sur un trône vide et des villes en ruine. Une nouvelle famille d’empereurs, les Mede, relève l’Empire sans parvenir à conserver toutes ses provinces. Au sud-ouest, les Hauts-Elfes préparent leur revanche.
         </p>
-        <Chronologie liste={QUATRIEME} />
+
+        <BookHeading>L’Année rouge</BookHeading>
+        <p>
+          Un rocher de la taille d’une colline flottait depuis des siècles au-dessus de Vivec, la plus belle ville des Elfes noirs. Un dieu vivant l’avait arrêté dans sa chute. Après la disparition de ce dieu, des mages construisent une machine pour le maintenir en place. Elle se brise en l’an 5.
+        </p>
+        <p>
+          Le rocher anéantit la ville, et le Mont Écarlate entre en éruption. Peu après, les Argoniens, que les Elfes noirs avaient longtemps réduits en esclavage, envahissent le sud du pays. Des milliers de réfugiés gagnent Bordeciel et l’île de Solstheim.
+        </p>
+
+        <BookHeading>L’ascension du Thalmor</BookHeading>
+        <p>
+          Dans l’Archipel de l’Automne, les Hauts-Elfes pleurent encore les victimes de l’invasion des Daedra. Le Thalmor, une faction restée longtemps dans l’ombre, affirme avoir refermé les portes d’Oblivion et gagne ainsi la faveur du peuple. En 22, il renverse les rois et gouverne à leur place.
+        </p>
+        <p>
+          Sept ans plus tard, il aide ses partisans à prendre le pouvoir en Val-Boisé, le pays des Elfes des bois. Les deux provinces s’unissent et reprennent le nom de Domaine aldmeri.
+        </p>
+
+        <BookHeading>Umbriel</BookHeading>
+        <p>
+          Vers l’an 48, une île volante surmontée d’une ville, Umbriel, apparaît au large du Marais noir. Toute vie s’éteint sur son passage, et les morts se relèvent pour la suivre. Elle remonte jusqu’à la Cité impériale, où une poignée d’aventuriers parvient à la chasser de ce monde. L’Empire est sauvé, mais ses pertes sont lourdes, et plusieurs provinces ont constaté qu’il ne pouvait plus les protéger.
+        </p>
+
+        <BookHeading>La disparition des lunes</BookHeading>
+        <p>
+          En 98, Masser et Secunda, les deux lunes de Nirn, cessent d’apparaître dans le ciel. Leur absence dure deux ans. Elle sème la terreur en Elsweyr, où la position des lunes détermine la forme des enfants khajiits.
+        </p>
+        <p>
+          À leur retour, le Thalmor déclare les avoir ramenées. Beaucoup de Khajiits lui en gardent une profonde reconnaissance, et leurs royaumes se rapprochent bientôt du Domaine. La cause de cette disparition n’a jamais été établie.
+        </p>
+
+        <BookHeading>La Grande Guerre</BookHeading>
+        <p>
+          En 171, un ambassadeur du Thalmor exige de l’empereur Titus Mede II de l’or, des terres et l’interdiction du culte de Talos. L’empereur refuse. L’ambassadeur fait alors verser sur le sol les têtes des espions impériaux envoyés dans le Domaine.
+        </p>
+        <p>
+          Les armées elfiques envahissent Lenclume, puis Cyrodiil. Au bout de trois ans, elles prennent la Cité impériale et la mettent à sac. L’empereur feint de négocier sa reddition pendant l’hiver, rassemble ses dernières troupes et reprend la ville au printemps. Cette victoire épuise la Légion, qui n’est plus en état de poursuivre la guerre.
+        </p>
+        <p>
+          Titus Mede II signe donc le Traité de l’Or Blanc, qui reprend presque toutes les conditions qu’il avait refusées. Le culte de Talos est interdit, et les justiciers du Thalmor reçoivent le droit d’arrêter ses fidèles dans tout l’Empire. Le sud de Lenclume est cédé au Domaine.
+        </p>
+
+        <BookHeading>L’indépendance de Lenclume</BookHeading>
+        <p>
+          Les Rougegardes refusent de livrer leur terre. Pour préserver la paix, l’Empire cesse de les soutenir. Un général impérial laisse néanmoins sur place des centaines de soldats qu’il déclare trop blessés pour voyager, et dont beaucoup reprennent le combat après son départ.
+        </p>
+        <p>
+          Les deux factions rivales de la province s’allient et résistent pendant cinq ans. Le Domaine se retire en 180. Lenclume est indépendante depuis cette date et célèbre chaque année le départ des Hauts-Elfes.
+        </p>
+
+        <BookHeading>Le retour des dragons</BookHeading>
+        <p>
+          En Bordeciel, une partie des Nordiques refuse l’interdiction de Talos. Ces rebelles, les Sombrages, prennent les armes contre l’Empire. En 201, alors que la guerre civile ravage la province, Alduin reparaît et réveille les autres dragons. Un héros capable de parler leur langue, l’Enfant de dragon, part l’affronter. Ces événements sont ceux du jeu Skyrim.
+        </p>
+
+        <BookHeading>Aujourd’hui</BookHeading>
+        <p>
+          Quelques décennies ont passé. L’Empire et le Domaine sont toujours officiellement en paix, et chacun reconstitue ses armées.
+        </p>
+        <p>
+          Les astrologues annoncent la fin prochaine de la Quatrième Ère. Les précédentes s’étant achevées par la mort d’un empereur ou par une guerre, cette prédiction inquiète, et les prophètes se multiplient dans les villes.
+        </p>
       </BookSection>
 
-      <BookSection title="Ce que votre personnage a vécu">
+      <BookSection title="Le passé des personnages">
         <p>
-          Tout dépend de son peuple. Les Hauts-Elfes et les Elfes noirs vivent plusieurs siècles. Si vous jouez l’un d’eux, il a pu se battre pendant la Grande Guerre et croiser depuis, au marché, un homme qu’il a blessé dans sa jeunesse. Un Elfe noir très âgé peut même avoir vu le volcan exploser derrière lui.
+          Les souvenirs d’un personnage dépendent de son peuple. Les Hauts-Elfes et les Elfes noirs vivent plusieurs siècles et peuvent avoir combattu pendant la Grande Guerre. Un Elfe noir très âgé a même pu assister à l’éruption du Mont Écarlate. Les humains ont une espérance de vie semblable à la nôtre. Un Impérial de quarante ans n’a pas connu la guerre, mais ses grands-parents l’ont vécue.
         </p>
         <p>
-          Les humains vivent aussi longtemps que nous. Un Impérial de quarante ans n’a pas connu cette guerre, mais ses grands-parents y étaient. Il y a peut-être une chaise que personne ne prend à la table familiale, ou une épée accrochée trop haut pour les enfants.
-        </p>
-        <p>
-          Avant la première séance, réfléchissez à ces trois questions. Vous n’avez rien à écrire.
+          Avant la première séance, chaque joueur peut réfléchir aux questions suivantes.
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
-          <li>Qu’est-ce que la famille de votre personnage a perdu pendant la Grande Guerre, et à qui en veut-elle ?</li>
-          <li>Que ferait votre personnage s’il voyait un inconnu porter une amulette de Talos, le dieu interdit ?</li>
-          <li>Si la guerre recommençait demain, dans quel camp serait-il ?</li>
+          <li>Qu’a perdu la famille du personnage pendant la Grande Guerre, et qui en tient-elle pour responsable ?</li>
+          <li>Comment réagirait-il en voyant un inconnu porter une amulette de Talos, le dieu interdit ?</li>
+          <li>Quel camp choisirait-il si la guerre recommençait ?</li>
         </ul>
       </BookSection>
 
-      <BookSection title="Les voyageurs du ciel">
+      <BookSection title="Les voyages dans le ciel">
         <p>
-          Il reste une histoire que les livres d’école ne racontent plus. Plusieurs fois, des gens ont quitté Nirn à bord de navires volants pour explorer le ciel. Les savants qui s’y intéressent encore passent pour des rêveurs.
+          À plusieurs reprises, des navires volants ont quitté Nirn pour explorer le ciel. Ces voyages ont cessé depuis longtemps, et les savants qui les étudient encore passent pour des rêveurs. Un personnage dont le domaine de Savoir est « ciel et étoiles » ou « histoire elfique » connaît les récits qui suivent.
         </p>
-        <p>
-          À la création de votre personnage, vous choisirez un sujet qu’il connaît très bien, son domaine de Savoir. S’il prend « ciel et étoiles » ou « histoire elfique », il connaît les récits qui suivent et il pourra les raconter aux autres, un soir, autour du feu.
-        </p>
+
         <BookHeading>Les Oiseaux du soleil</BookHeading>
         <p>
-          Les premiers furent des Aldmers, les ancêtres des elfes, à l’Ère mérethique. Ils voulaient atteindre Aetherius, le monde de lumière d’où vient la magie, derrière les étoiles. Ils ont construit des navires volants pour sortir du monde, et ces navires comme leurs équipages s’appelaient les Oiseaux du soleil.
+          Les premiers voyageurs du ciel sont des Aldmers de l’Ère mérethique. Ils cherchent à atteindre Aetherius, le monde de lumière d’où provient la magie, au-delà des étoiles. Leurs navires et leur ordre portent le même nom, les Oiseaux du soleil.
         </p>
         <p>
-          D’après les légendes, certains sont revenus. Dans une ville de l’Archipel de l’Automne, on montre une immense maquette mobile du ciel, aux sphères taillées dans une matière rapportée de là-haut. Des chercheurs ont aussi déterré une plume aux couleurs changeantes, dont l’usage reste inconnu. Mais chaque départ engloutissait une quantité de magie effrayante, et l’ordre a fini par être dissous.
+          Les légendes affirment que certains sont revenus. Une ville de l’Archipel de l’Automne conserve une immense maquette mobile du ciel, dont les sphères seraient faites d’une matière rapportée d’Aetherius. Des fouilles ont également mis au jour une plume aux couleurs changeantes, dont l’usage reste inconnu. Chaque départ consommait une quantité considérable de magie, ce qui a conduit à la dissolution de l’ordre.
         </p>
+
         <BookHeading>Les Mananautes</BookHeading>
         <p>
-          Des milliers d’années plus tard, les empereurs de la famille de Reman ont repris le rêve. Leurs explorateurs s’appelaient les Mananautes. Avant de voir la lumière d’Aetherius, il leur fallait traverser le Vide, le grand espace noir autour du monde, et un esprit humain mal préparé y devient fou.
+          Des milliers d’années plus tard, les empereurs de la dynastie Reman reprennent ces explorations. Leurs voyageurs, les Mananautes, doivent traverser le Vide, l’étendue noire qui entoure le monde. Un esprit humain mal préparé y sombre dans la folie.
         </p>
         <p>
-          Ils s’y habituaient donc petit à petit, en séjournant à mi-chemin, dans des lieux où deux choses contraires sont vraies en même temps. Une porte y est ouverte et fermée. Un ami vous y parle alors que vous venez de le quitter dans une autre pièce. On raconte que certains Mananautes sont rentrés si changés que leurs enfants ne les reconnaissaient plus.
+          Pour s’y accoutumer, ils séjournent dans des lieux intermédiaires où deux réalités contraires coexistent. Une porte peut y être à la fois ouverte et fermée, et une même personne se trouver dans deux pièces. Selon les récits, certains Mananautes en sont revenus si changés que leurs proches ne les reconnaissaient plus.
         </p>
         <p>
-          La famille de Reman s’est éteinte et les Mananautes ont continué, de plus en plus discrètement, avec de moins en moins d’argent. À la fin de la Troisième Ère, les voyages ont cessé. Leurs carnets dorment dans des bibliothèques, et presque plus personne ne sait les lire.
+          Les Mananautes survivent à la dynastie Reman, avec des moyens de plus en plus réduits. Leurs voyages cessent à la fin de la Troisième Ère. Leurs carnets subsistent dans quelques bibliothèques, où presque personne ne sait plus les déchiffrer.
         </p>
+
         <BookHeading>Les navires des Dwemers</BookHeading>
         <p>
-          Les Dwemers, le peuple d’elfes ingénieurs disparu, avaient eux aussi des navires volants. Un mage en a rafistolé un avec de vieilles pièces et il a décollé vers le nord. Il s’est écrasé sur Solstheim, une île de neige au nord-est, où l’épave est encore visible. On ignore à quelle hauteur montaient les vrais.
+          Les Dwemers possédaient eux aussi des navires volants. Bien après leur disparition, un mage en a réparé un à l’aide de pièces anciennes et s’est envolé vers le nord. Il s’est écrasé sur l’île de Solstheim, où l’épave est encore visible. L’altitude que pouvaient atteindre ces navires reste inconnue.
         </p>
-        <RuleBox label="Apocryphe" title="Deux histoires à ne pas trop croire">
+
+        <RuleBox label="Apocryphe" title="Récits douteux">
           <p>
-            Sur l’île de Stros M’Kai, au large de Lenclume, les marins parlent d’un capitaine nommé Cyrus. Il aurait acheté un gaz plus léger que l’air aux Sloads, un peuple de sorciers des mers de l’ouest, il en aurait rempli des outres accrochées à son bateau, et il serait monté comme ça jusqu’à Masser, la plus grande des deux lunes. La suite du récit change à chaque tournée.
+            <strong>Le capitaine Cyrus.</strong> Selon les marins de Stros M’Kai, une île au large de Lenclume, ce capitaine aurait acheté un gaz plus léger que l’air aux Sloads, un peuple de sorciers des mers de l’ouest. Il en aurait rempli des outres attachées à son bateau et se serait élevé jusqu’à Masser, la plus grande des deux lunes. Les versions divergent sur la suite.
           </p>
           <p>
-            Il existe aussi des livres interdits sur le « Landfall », une catastrophe future qui rendrait Nirn inhabitable. Les temples les brûlent, et les derniers exemplaires se vendent très cher.
+            <strong>Le Landfall.</strong> Des livres interdits décrivent sous ce nom une catastrophe future qui rendrait Nirn inhabitable. Les temples les détruisent, et les derniers exemplaires se vendent très cher.
           </p>
         </RuleBox>
       </BookSection>

@@ -11,57 +11,57 @@
     "act": "II",
     "location": "Grande ville (archives, réunions privées)"
   },
-  "summary": "Syllandil est un inquisiteur du Thalmor, le parti qui gouverne les Hauts-Elfes. Il interroge les gens, et il fournit aussi un chantier secret, près d’Alinor, la capitale, où le Thalmor construit une machine gigantesque. Il trouve les pièces, les vieux textes, et les savants capables de les lire.\n\nAutrefois, il était professeur d’histoire. Il aime les livres, il se croit raisonnable, et il obtient presque tout ce qu’il veut avec un papier en règle et une conversation polie. Les personnages le voient pour la première fois au scénario 4, quand ils espionnent une réunion secrète. S’ils se font prendre, ils se retrouveront assis en face de lui.",
-  "appearance": "C’est un Haut-Elfe âgé, très grand, avec des cheveux presque blancs et un visage plutôt gentil. Il porte une armure légère sous sa robe sombre. Pendant que vous parlez, il remet en ordre les papiers qui traînent.",
-  "voix": "Il parle doucement et il s’inquiète de votre confort. Il ne menace jamais, et il repose sa question autant de fois qu’il le faut. « Vous n’avez pas froid ? On peut faire apporter une couverture. Bien. Reprenons au début, si vous voulez bien. »",
+  "summary": "Syllandil est un inquisiteur du Thalmor, la faction qui gouverne les Hauts-Elfes, et l’un des principaux adversaires de l’acte II. Il mène les interrogatoires et fournit en pièces, en textes anciens et en traducteurs un chantier secret proche d’Alinor, la capitale des Hauts-Elfes, où l’on construit une machine gigantesque.\n\nAncien professeur d’histoire, il se croit raisonnable et préfère les documents en règle et la conversation à la violence. Les personnages l’aperçoivent pour la première fois au scénario 4, lorsqu’ils espionnent une réunion secrète. S’ils sont capturés, c’est lui qui les interroge.",
+  "appearance": "Syllandil est un Haut-Elfe âgé et très grand, aux cheveux presque blancs et au visage bienveillant. Il porte une armure légère sous une robe sombre et remet en ordre les papiers qui se trouvent devant lui.",
+  "voix": "Syllandil parle doucement et s’inquiète du confort de ses prisonniers. Il ne menace jamais et répète la même question autant de fois que nécessaire. « Vous n’avez pas froid ? Bien. Reprenons au début, si vous le voulez bien. »",
   "personality": [
     "Cultivé",
     "Impitoyable",
     "Patient"
   ],
   "goals": [
-    "Il doit réunir les savants et les vieux textes dont le chantier a besoin.",
-    "Il prépare une expédition vers l’Airain creux, une ruine construite par les Dwemers, un peuple d’ingénieurs disparu. Il a promis une date de départ et il veut la tenir.",
-    "On a volé au Thalmor des papiers secrets, qu’on appelle « le dossier », et il doit faire taire tous ceux qui les ont lus. Il lui faut d’abord la liste complète, et il a donc besoin des personnages vivants pour qu’ils lui donnent des noms."
+    "Syllandil doit réunir les savants et les textes anciens dont le chantier a besoin.",
+    "Il prépare une expédition vers l’Airain creux, une ruine bâtie par les Dwemers, un peuple d’ingénieurs disparu. Il s’est engagé sur une date de départ et compte la respecter.",
+    "Il doit faire taire tous ceux qui ont lu le dossier, les documents secrets volés au Thalmor. Comme il lui faut d’abord en établir la liste complète, il a besoin des personnages vivants."
   ],
   "secrets": [
-    "Une jeune voleuse, Kesta Rook, devait de l’argent. Il a racheté sa dette et il l’oblige à fouiller les voyageurs de l’auberge de la Lanterne sourde, où logent les personnages.",
-    "Il ne sait pas ce qu’on construit avec ses pièces. Il a posé la question deux fois, puis il a eu peur d’insister. C’est le Numidium, un géant de métal capable d’écraser une ville."
+    "Il a racheté la dette d’une jeune voleuse, Kesta Rook, et l’oblige à fouiller les bagages des clients de la Lanterne sourde, l’auberge où logent les personnages.",
+    "Il ignore à quoi servent les pièces qu’il fournit. Il a posé la question deux fois, puis n’a plus osé insister. Elles servent à reconstruire le Numidium, un géant de métal capable d’écraser une ville."
   ],
   "useInPlay": [
-    "Au scénario 4, il dirige la réunion secrète que les personnages écoutent, cachés à côté. Décrivez bien ses cheveux blancs et ses piles de papiers bien droites, parce que les joueurs doivent le reconnaître plus tard.",
-    "S’ils se font arrêter à l’acte II, c’est lui qui les interroge. Il répète toujours la même question : qui d’autre a lu ces papiers ? Pour lui mentir, il faut un jet de Discours DD 15. De toute façon, il finit par les relâcher, et il les fait suivre.",
-    "Au scénario 9, pendant la bataille d’Anvil, il commande les soldats qui viennent voler la grosse pierre d’éthérium, un cristal qui fait voler les navires. Si Cassian Vel, un capitaine mercenaire, est retourné travailler pour le Thalmor, c’est Cassian qui le remplace."
+    "Au scénario 4, il dirige la réunion secrète que les personnages espionnent. Insistez sur ses cheveux blancs et ses papiers soigneusement alignés, afin que les joueurs puissent le reconnaître plus tard.",
+    "Si les personnages sont arrêtés à l’acte II, il cherche à savoir qui d’autre a lu les documents. Lui mentir demande un jet de Discours DD 15. Quel que soit le résultat, il finit par les relâcher et les fait suivre.",
+    "Au scénario 9, pendant la bataille d’Anvil, il commande les soldats chargés de voler la grosse pierre d’éthérium, un cristal capable de faire voler un navire. Si le capitaine mercenaire Cassian Vel est retourné au service du Thalmor, c’est lui qui les commande à la place de Syllandil."
   ],
   "hooks": [
-    "Si les personnages lui donnent le nom de quelqu’un pendant l’interrogatoire, des soldats vont arrêter cette personne la nuit même.",
-    "Au scénario 15, la guerre est finie. S’il est vivant, il écrit un livre d’histoire à son sujet. Il envoie aux personnages le chapitre qui parle d’eux et il demande s’il y a des erreurs. Il y en a une par page, toujours à son avantage."
+    "Si les personnages livrent un nom pendant l’interrogatoire, des soldats arrêtent la personne concernée la nuit même.",
+    "S’il est vivant au scénario 15, il écrit une histoire de la guerre. Il envoie aux personnages le chapitre qui les concerne et leur demande d’en relever les erreurs. Il y en a une par page, toujours à son avantage."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "son collègue",
-      "note": "Ils travaillent ensemble depuis longtemps. Vaelor surveille les gens, et Syllandil les interroge."
+      "note": "Ils travaillent ensemble depuis longtemps. Vaelor surveille les suspects, et Syllandil les interroge."
     },
     {
       "slug": "justiciar-larethil",
-      "relation": "ils servent le même maître",
-      "note": "Larethil a attaqué la prison du scénario 1 et laissé échapper les personnages. Il a lu son rapport et il a noté toutes ses erreurs dans la marge. Peu après, on l’a rappelée et punie."
+      "relation": "une officière au service du même maître",
+      "note": "Larethil a attaqué la prison du scénario 1 et laissé échapper les personnages. Syllandil a annoté toutes les erreurs de son rapport. Peu après, elle a été rappelée et punie."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "son maître",
-      "note": "L’archimage dirige le chantier. Syllandil reçoit ses ordres par lettre, et il a peur chaque fois qu’il en ouvre une."
+      "note": "Il reçoit par lettre les ordres de l’archimage, qui dirige le chantier, et les ouvre avec crainte."
     },
     {
       "slug": "thief-kesta-rook",
-      "relation": "il la force à espionner",
-      "note": "Elle rembourse sa dette en fouillant les bagages pour lui. Si le groupe l’a aidée à se cacher, elle entre chez lui à la fin du scénario 5 et elle lui vole la description des personnages."
+      "relation": "une voleuse qu’il contraint à espionner",
+      "note": "Elle rembourse sa dette en fouillant les bagages pour lui. Si le groupe l’a aidée à se cacher, elle s’introduit chez lui à la fin du scénario 5 et lui vole le signalement des personnages."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
-      "relation": "il l’a engagé",
-      "note": "Il le paie pour aller à l’Airain creux. Il lui a donné une bague qui prouve qu’il agit pour le Thalmor, et un ordre écrit de ne laisser aucun témoin."
+      "relation": "un mercenaire qu’il a engagé",
+      "note": "Il le paie pour fouiller l’Airain creux. Il lui a remis une bague prouvant qu’il agit au nom du Thalmor et l’ordre écrit de ne laisser aucun témoin."
     }
   ],
   "stats": {
@@ -69,7 +69,7 @@
     "attaque": 14,
     "sante": 12,
     "degats": "1d10",
-    "note": "Il attaque à distance, avec la magie de Destruction. Il s’entoure de fumée et il laisse ses soldats finir le travail. Au scénario 9, s’il commande les soldats du port, prenez le profil d’officier (Garde 14, Attaque 14, Santé 22, 1d8, 2 attaques)."
+    "note": "Attaque à distance avec la magie de Destruction. Il s’entoure de fumée et laisse ses soldats achever le combat. Au scénario 9, s’il commande les soldats du port, utilisez le profil d’officier (Garde 14, Attaque 14, Santé 22, 1d8, 2 attaques)."
   },
   "scenarios": [
     "act-ii/city-of-paper-and-quiet-knives",

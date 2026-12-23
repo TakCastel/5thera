@@ -11,40 +11,40 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes"
   },
-  "summary": "Mira a marié les Orsel, et c’est elle qui les a trouvés étranglés dans leur lit. Elle a soixante-treize ans et parle au nom des onze familles de Val-aux-Gerbes, un hameau proche de la grande ville. Des silhouettes grises le pillent chaque nuit. On les prend pour des morts-vivants, et elle n’a encore jamais vu un mort voler une poulie.\n\nLa garde de la ville l’a renvoyée après trois heures d’attente. Au scénario 5, elle écrit donc au groupe, et l’attend dans une cuisine pleine de voisins terrifiés.",
-  "appearance": "Petite et robuste, elle a gardé son tablier sous un manteau rapiécé. Ses doigts sont tordus par l’âge. Son chignon s’écroule, car elle se lève la nuit au moindre bruit.",
-  "voix": "Droit au but, et deux fois quand c’est grave. Le chagrin la fait passer aux choses pratiques. « Ils ont laissé le grain. Le grain, vous comprenez ? Vous avez mangé ? »",
+  "summary": "Mira Tilsen, âgée de soixante-treize ans, est la doyenne de Val-aux-Gerbes, un hameau de onze familles proche de la grande ville. Elle demande l’aide des personnages au scénario 5. Des silhouettes grises pillent le hameau chaque nuit et ont étranglé dans leur lit un couple de fermiers, les Orsel. Les habitants les prennent pour des morts-vivants, mais Mira en doute, car les pillards emportent des objets comme des poulies.\n\nLa garde de la ville a refusé de l’entendre. Elle écrit donc au groupe et l’attend dans sa cuisine, entourée de voisins terrifiés.",
+  "appearance": "Mira est une Bretonne petite et robuste, aux doigts déformés par l’âge. Elle porte un tablier sous un manteau rapiécé, et son chignon défait trahit ses nuits sans sommeil.",
+  "voix": "Mira va droit au but et se répète quand le sujet est grave. Elle cache son chagrin derrière des questions pratiques. « Ils ont laissé le grain. Le grain, vous comprenez ? »",
   "personality": [
     "Pratique",
     "Méfiante envers les belles promesses",
-    "Trop fière pour montrer sa peur aux siens"
+    "Trop fière pour montrer sa peur"
   ],
   "goals": [
-    "Elle veut des nuits sans pillards et plus aucun mort.",
-    "Le prêtre d’Arkay, le dieu des morts, refuse de monter tant que durent les attaques. Les Orsel attendent leur bénédiction depuis trois jours, et tout le hameau passe très vite devant leur porte.",
-    "Elle cherche pourquoi eux, qui ne possédaient rien."
+    "Mira veut mettre fin aux pillages avant qu’il n’y ait d’autres morts.",
+    "Elle souhaite faire enterrer les Orsel, morts depuis trois jours. Le prêtre d’Arkay, le dieu des morts, refuse de venir au hameau tant que durent les attaques.",
+    "Elle cherche à comprendre pourquoi les Orsel, qui ne possédaient rien, ont été tués."
   ],
   "secrets": [
-    "L’an dernier, elle a répondu à un acheteur bien habillé qu’on n’avait pas de « ferraille des Nains » ici. Elle ignore qu’un enfant venait de lui en montrer un joli morceau. Cet homme travaillait pour le Thalmor, le parti au pouvoir chez les Hauts-Elfes, et il a envoyé les pillards."
+    "L’année dernière, elle a assuré à un acheteur bien vêtu qu’il n’y avait pas de « ferraille des Nains » au hameau. Elle ignore qu’un enfant venait de lui en montrer un morceau. L’homme travaillait pour le Thalmor, la faction qui gouverne les Hauts-Elfes, et c’est lui qui a envoyé les pillards."
   ],
   "useInPlay": [
-    "Videz une bourse imaginaire devant les joueurs. Trente septims, presque tous en petite monnaie, toutes les économies du hameau. Elle les a comptés deux fois.",
-    "Skerr, le meurtrier, finira peut-être attaché au puits. La moitié des habitants réclame la corde, les autres la garde. Mira le pendrait, mais elle devra vivre avec tous ses voisins, alors elle confie la décision au groupe."
+    "Mira offre aux personnages trente septims, presque entièrement en petite monnaie. Ce sont toutes les économies du hameau.",
+    "Si Skerr, le meurtrier des Orsel, est capturé, la moitié des habitants réclame sa pendaison et l’autre veut le remettre à la garde. Mira est favorable à la pendaison, mais craint de diviser le hameau et laisse la décision aux personnages."
   ],
   "hooks": [
-    "À l’enterrement, elle demande aux personnages ce que cherchaient les tueurs. C’était le coffret d’Odran, le voisin des Orsel. S’ils se taisent et qu’elle l’apprend plus tard, elle ne leur pardonnera pas facilement.",
-    "Le hameau sauvé leur gardera toujours un lit, une soupe et les nouvelles de la vallée."
+    "Lors de l’enterrement, elle demande aux personnages ce que cherchaient les tueurs. Il s’agissait du coffret d’Odran, le voisin des Orsel. Si le groupe lui cache la vérité et qu’elle l’apprend plus tard, elle le lui pardonne difficilement.",
+    "Si le hameau est sauvé, les personnages peuvent toujours y trouver un lit, un repas et les nouvelles de la vallée."
   ],
   "connections": [
     {
       "slug": "farmer-hadrin-sel",
-      "relation": "elle le protège",
-      "note": "Il fait des détours pour l’éviter. Elle attend qu’il vienne lui dire pourquoi."
+      "relation": "un voisin qu’elle protège",
+      "note": "Odran l’évite depuis le meurtre. Elle l’a remarqué et attend qu’il s’explique."
     },
     {
       "slug": "bandit-captain-ronvek",
-      "relation": "il pille son hameau",
-      "note": "De leur chef, elle n’a vu que des empreintes de bottes au bord d’un champ."
+      "relation": "le chef des pillards",
+      "note": "Elle ne l’a jamais vu et n’a trouvé que des empreintes de bottes au bord d’un champ."
     }
   ],
   "scenarios": [

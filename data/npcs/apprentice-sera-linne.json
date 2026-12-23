@@ -12,46 +12,46 @@
     "act": "II",
     "location": "Grande ville (rue de son maître)"
   },
-  "summary": "Sera est à vingt pas de sa porte et n’ose pas rentrer chez elle. Un homme la suit depuis le matin. Elle a vingt ans et apprend la traduction chez Théodric Marelle, qui l’a recueillie à douze ans. Ce vieux savant est un des derniers à lire la langue des Dwemers, un peuple d’ingénieurs disparu.\n\nLe Thalmor, le parti au pouvoir chez les Hauts-Elfes, le force à traduire pour lui, et surveille Sera pour le tenir. Elle a pourtant servi le thé à ces messieurs, écouté à la porte et lu un de leurs billets. Les personnages la rencontrent au scénario 4, en venant chercher un livre.",
-  "appearance": "Petite et brune, elle marche vite, la tête rentrée dans les épaules. Sa manche grise est tachée d’encre, et son sac déborde. Assise, elle choisit la chaise face à la porte.",
-  "voix": "Elle mélange deux phrases, revient en arrière et chuchote trop fort. « Ne vous retournez pas ! Il était là mardi. Non, lundi, le mardi on a le marché. Vous vous êtes retourné. » Interrogez-la sur un mot dwemer, et elle oublie l’homme pendant une minute entière.",
+  "summary": "Sera Linne est l’apprentie de Théodric Marelle, l’un des derniers savants capables de lire la langue des Dwemers, un peuple d’ingénieurs disparu. Âgée de vingt ans, elle vit chez lui depuis l’âge de douze ans. Le Thalmor, la faction qui gouverne les Hauts-Elfes, oblige Marelle à traduire des textes pour son compte et surveille son apprentie pour s’assurer de son obéissance.\n\nLes personnages la rencontrent au scénario 4 en cherchant un livre. Elle n’ose plus rentrer chez elle, car un homme la suit depuis le matin. Elle a cependant écouté les visiteurs de son maître et lu l’un de leurs billets, ce qui fait d’elle un témoin précieux.",
+  "appearance": "Sera est une jeune Impériale petite et brune, qui marche vite et la tête baissée. Sa manche grise est tachée d’encre et son sac déborde de papiers. Elle s’assied toujours face à la porte.",
+  "voix": "Sera chuchote trop fort, mélange ses phrases et revient sans cesse en arrière. Dès qu’on l’interroge sur un mot dwemer, elle oublie sa peur et devient précise. « Ne vous retournez pas ! Il était là mardi. Non, lundi. »",
   "personality": [
     "Passionnée par son métier",
-    "Morte de peur",
-    "Incapable de garder un secret longtemps"
+    "Terrifiée",
+    "Incapable de garder longtemps un secret"
   ],
   "goals": [
-    "Elle voudrait dormir quelque part où personne ne la surveille.",
-    "Son maître est presque un père pour elle, et elle rêve de le voir débarrassé du Thalmor.",
-    "Il lui faut rendre à la libraire Nahla un vieux relevé de mines, recherché lui aussi par ces Hauts-Elfes. Il est dans son sac."
+    "Sera cherche un endroit où dormir sans être surveillée.",
+    "Elle veut libérer du Thalmor son maître, qu’elle considère presque comme un père.",
+    "Elle doit rendre à la libraire Nahla un vieux relevé de mines que le Thalmor recherche également. Le document se trouve dans son sac."
   ],
   "secrets": [
-    "Derrière la porte, elle a surpris les mots « chantier » et « expédition », sans les comprendre. Le chantier est celui d’une machine énorme, près d’Alinor, la capitale des Hauts-Elfes. L’expédition vise l’Airain creux, une ruine dwemer.",
-    "Le billet donnait l’heure et le lieu d’une réunion secrète. Le groupe ira l’espionner à la fin du scénario 4."
+    "Elle a surpris les mots « chantier » et « expédition » sans les comprendre. Le premier désigne la construction d’une immense machine près d’Alinor, la capitale des Hauts-Elfes, et le second une fouille de l’Airain creux, une ruine dwemer.",
+    "Le billet qu’elle a lu indiquait l’heure et le lieu d’une réunion secrète, que le groupe pourra espionner à la fin du scénario 4."
   ],
   "useInPlay": [
-    "Répétez ses deux mots tels quels et laissez les joueurs chercher avec elle, sans leur souffler la réponse.",
-    "Mise à l’abri, elle leur dessine le lieu de la réunion, pour +2 à leur premier jet là-bas. Laissée dans la rue, elle est enlevée la nuit même."
+    "Sera rapporte les deux mots tels qu’elle les a entendus. Laissez les joueurs en chercher le sens sans leur donner la réponse.",
+    "Si les personnages la mettent à l’abri, elle dessine le lieu de la réunion, ce qui donne un bonus de +2 à leur premier jet sur place. S’ils la laissent dans la rue, elle est enlevée la nuit même."
   ],
   "hooks": [
-    "La guérisseuse Maren peut la cacher. Sera n’ose pas traverser la ville sans eux.",
-    "Quand Marelle apprend qu’elle est en sécurité, il pleure, puis livre sa traduction. La grande porte de l’Airain creux est condamnée, et on y entre par le grand puits."
+    "La guérisseuse Maren peut la cacher, mais Sera n’ose pas traverser la ville sans les personnages.",
+    "Lorsque Marelle apprend qu’elle est en sécurité, il livre sa traduction aux personnages. Elle révèle que la grande porte de l’Airain creux est condamnée et qu’on y entre par le grand puits."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
-      "relation": "elle a peur de lui",
-      "note": "Cet espion a pris le thé chez son maître. Il l’a remerciée par son prénom, alors qu’elle ne le lui avait pas donné."
+      "relation": "un espion qui l’effraie",
+      "note": "Il a rendu visite à son maître et l’a appelée par son prénom, alors qu’elle ne le lui avait pas donné."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
-      "relation": "elle lui doit un livre",
-      "note": "Le nom de Nahla est écrit dans le relevé de mines, et Sera l’a relu avec horreur."
+      "relation": "une libraire à qui elle doit un livre",
+      "note": "Le nom de Nahla figure dans le relevé de mines, ce qui la met en danger."
     },
     {
       "slug": "healer-maren-dusk",
-      "relation": "elle peut se cacher chez elle",
-      "note": "Au dispensaire, elle passera pour une novice et portera des seaux dès le premier soir."
+      "relation": "une guérisseuse qui peut la cacher",
+      "note": "Au dispensaire, Sera peut passer pour une novice."
     }
   ],
   "scenarios": [

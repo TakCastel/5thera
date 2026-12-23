@@ -11,50 +11,50 @@
     "act": "III",
     "location": "Le chantier du navire, dans la cave du bastion"
   },
-  "summary": "Les parents de Lucan Meroval avaient vu les Hauts-Elfes brûler la Cité impériale, il y a une soixantaine d’années, et ils lui ont raconté cette nuit-là pendant toute son enfance. Il en a tiré une certitude : l’Empire perdra encore, et une reddition rapide sauverait des milliers de gens.\n\nIl espionne donc pour le Thalmor, le parti au pouvoir chez les Hauts-Elfes. Au scénario 11, il est le contrôleur des pièces du navire volant, et son saboteur. Les ouvriers l’adorent. Il apprend les prénoms de leurs enfants, il lime une pince pendant la nuit, et le matin il apporte le pain.",
-  "appearance": "Un visage rond et rassurant, la quarantaine, bien coiffé. Au milieu de trente ouvriers couverts d’huile, sa chemise reste blanche, et tout le chantier en plaisante. Il signe de la main droite. Il attrape de la gauche.",
+  "summary": "Lucan Meroval est le contrôleur des pièces sur le chantier du navire volant, au scénario 11, et le saboteur que les personnages doivent démasquer. Il espionne pour le Thalmor, la faction qui gouverne les Hauts-Elfes. Ses parents avaient assisté à l’incendie de la Cité impériale, il y a une soixantaine d’années, et leur récit l’a convaincu que l’Empire perdra la prochaine guerre et qu’une reddition rapide sauverait des milliers de vies.\n\nIl est apprécié de tous les ouvriers, dont il connaît les familles et auxquels il apporte le pain chaque matin. Sa bienveillance est sincère. La nuit, il endommage les outils et les pièces du navire afin d’en empêcher le départ.",
+  "appearance": "Lucan est un Impérial d’une quarantaine d’années, bien coiffé, au visage rond et rassurant. Sa chemise reste blanche au milieu de trente ouvriers couverts d’huile, ce dont tout le chantier plaisante. Il signe de la main droite, mais rattrape les objets de la gauche.",
   "personality": [
     "Prévenant et méticuleux",
-    "certain d’épargner des vies"
+    "Certain d’épargner des vies"
   ],
   "goals": [
-    "Clouer ce navire au sol. Le Numidium, le géant de métal, avance vers la capitale, et Lucan croit qu’une résistance ne ferait qu’allonger la liste des morts.",
-    "Retrouver ensuite un guichet, des formulaires et des gens à renseigner."
+    "Empêcher le navire de décoller. Le Numidium, le géant de métal, avance vers la capitale, et Lucan estime que toute résistance ne ferait qu’augmenter le nombre des morts.",
+    "Retrouver ensuite un emploi de bureau et des usagers à renseigner."
   ],
   "secrets": [
-    "L’espion Vaelor, son chef, lui a interdit de brûler le navire, sans explication. Le Thalmor veut le voir arriver sur la lune et ne jamais en revenir, car le groupe y apportera le cristal dont l’archimage a besoin.",
-    "Il décachette tout le courrier. Il sait donc pour Vilverin, une des trois destinations du groupe, et rien du Marais noir, dont Irius a parlé à voix basse.",
-    "Au scénario 8, un greffier vendait des noms à un acheteur anonyme, si maniaque qu’il lui rendait ses listes corrigées. C’était lui. Il corrige maintenant les étiquettes des caisses, de sa vraie écriture, penchée à gauche."
+    "L’espion Vaelor, son supérieur, lui a interdit sans explication d’incendier le navire. Le Thalmor veut que celui-ci atteigne la lune et n’en revienne jamais, car le groupe y apportera le cristal dont l’archimage a besoin.",
+    "Il ouvre tout le courrier. Il connaît donc Vilverin, l’une des trois destinations du groupe, mais ignore tout du Marais noir, dont Irius n’a parlé qu’à voix basse.",
+    "Il est l’acheteur anonyme auquel un greffier vendait des noms au scénario 8, et qui lui rendait ses listes corrigées. Il corrige désormais les étiquettes des caisses de sa véritable écriture, penchée à gauche."
   ],
   "useInPlay": [
-    "À la fin du scénario 10, faites-le passer dans le décor. Un nouveau contrôleur corrige une étiquette et tient la porte au groupe.",
-    "Au scénario 11, un ouvrier lâche un marteau et Lucan le rattrape de la main gauche. Racontez-le une seule fois, puis changez de sujet.",
-    "Accusé avec des preuves, il pose sa plume et reconnaît tout. Caeso lui montre alors la liste d’un bourg qui dormait sans résister, et que le géant a écrasé. Vaelor ne l’avait pas averti. Lucan relit la liste, puis demande s’il peut s’asseoir."
+    "Introduisez-le discrètement à la fin du scénario 10. Les personnages croisent un nouveau contrôleur qui corrige une étiquette et leur tient la porte.",
+    "Au scénario 11, un ouvrier lâche un marteau que Lucan rattrape de la main gauche. Mentionnez ce détail une seule fois, sans insister.",
+    "S’il est accusé avec des preuves, il reconnaît tout. Caeso lui montre alors la liste des victimes d’un bourg que le géant a écrasé, alors que ses habitants dormaient et n’opposaient aucune résistance. Vaelor ne l’en avait pas averti. Lucan relit la liste et demande la permission de s’asseoir."
   ],
   "hooks": [
-    "Prisonnier, il indique chacun de ses sabotages. Ses papiers révèlent aussi l’Oiseau du soleil, le navire de l’archimage Vaelion Sul, en partance pour la lune.",
-    "En fuite, il réapparaît au scénario 15 dans un bureau, sous un autre nom. Il aide une vieille dame à écrire sa lettre et demande la permission de la terminer."
+    "S’il est capturé, il indique chacun de ses sabotages. Ses papiers révèlent aussi l’existence de l’Oiseau du soleil, le navire de l’archimage Vaelion Sul, en partance pour la lune.",
+    "S’il s’est enfui, les personnages le retrouvent au scénario 15 dans un bureau, sous un autre nom. Il aide une vieille dame à écrire une lettre et demande la permission de la terminer."
   ],
   "connections": [
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "sa dupe",
-      "note": "Ce gardien de dépôt a reçu un faux de sa main. Ils ne se sont jamais rencontrés."
+      "note": "Ce gardien de dépôt a reçu une fausse lettre de sa main. Ils ne se sont jamais rencontrés."
     },
     {
       "slug": "aide-caeso-vibius",
-      "relation": "l’employeur qu’il estime",
-      "note": "Caeso avait écrit pour vérifier ses recommandations. Lucan a intercepté la lettre et a écrit lui-même la réponse."
+      "relation": "un employeur qu’il estime",
+      "note": "Caeso avait écrit pour vérifier ses recommandations. Lucan a intercepté la lettre et rédigé lui-même la réponse."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "son chef invisible",
-      "note": "Une seule rencontre, puis de l’argent, des papiers et des ordres sans raisons."
+      "relation": "son supérieur",
+      "note": "Ils ne se sont rencontrés qu’une fois. Vaelor lui fait parvenir de l’argent, des papiers et des ordres sans explication."
     },
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "son bouc émissaire",
-      "note": "L’artificier travaille seul la nuit et fait un suspect idéal. Lucan s’inquiète pour son dos, sincèrement, et laisse courir les soupçons."
+      "note": "L’artificier travaille seul la nuit et fait un suspect idéal. Lucan s’inquiète sincèrement de sa santé, mais laisse les soupçons se porter sur lui."
     }
   ],
   "tags": [
@@ -68,9 +68,9 @@
     "attaque": 12,
     "sante": 10,
     "degats": "1d6",
-    "note": "Il fuit d’abord. Coincé, il se réfugie entre les tuyaux du cœur : un sort manqué en perce un, et tout le voisinage est brûlé."
+    "note": "Il cherche d’abord à fuir. Acculé, il se réfugie entre les tuyaux du cœur : un sort manqué en perce un et brûle tous ceux qui se trouvent à proximité."
   },
-  "voix": "Il a déjà commencé à vous rendre service quand il vous propose son aide, et il termine vos phrases si vous cherchez un mot. « Il vous manque une ligne ici. Voilà, c’est fait. Et votre épaule, elle va mieux ? » Une fois démasqué, il garde exactement le même ton.",
+  "voix": "Il rend service avant même de l’avoir proposé et termine les phrases de ceux qui cherchent un mot. Une fois démasqué, il conserve exactement le même ton. « Il vous manque une ligne ici. Voilà, c’est fait. Et votre épaule, elle va mieux ? »",
   "scenarios": [
     "act-iii/the-rumor-of-walk-brass",
     "act-iii/dawn-of-cyrodiil",

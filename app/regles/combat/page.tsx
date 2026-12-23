@@ -13,148 +13,200 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Un bandit sort des fourrés et abat sa hache sur votre personnage. Vous pouvez dresser votre bouclier ou bondir de côté, et si vous êtes trop lent, vous la prendrez dans l’épaule. Le MJ, le conteur de la partie, s’arrête de parler et vous regarde. C’est à vous de lancer le dé.
+          Ce chapitre explique comment se déroule un combat, comment votre personnage encaisse les coups et comment il se remet de ses blessures. Il s’appuie sur la règle du jet : vous lancez 1d20, un dé à vingt faces, vous ajoutez le bonus de la compétence utilisée, et vous comparez le total au degré de difficulté, ou DD. Cette règle est détaillée dans <Link href="/regles">Les règles</Link>.
         </p>
         <p>
-          Ici, le dé à vingt faces reste toujours dans la main des joueurs, qu’ils attaquent ou qu’ils se défendent. Le MJ joue les ennemis, mais il ne lance que leurs dégâts.
+          En combat, seuls les joueurs lancent le d20, pour attaquer comme pour se défendre. Le maître du jeu (MJ) dirige les adversaires, mais ne lance que les dés de leurs dégâts. Chaque adversaire est donc décrit par deux valeurs que le MJ annonce au moment du jet. Sa <strong>Garde</strong> est le DD à atteindre pour le toucher. Son <strong>Attaque</strong> est le DD à atteindre pour éviter ses coups. Un bandit ordinaire a 11 dans les deux.
         </p>
         <p>
-          Un ennemi tient en deux chiffres, que le MJ vous annonce au bon moment. Sa <strong>Garde</strong> est le total à atteindre pour le toucher, et son <strong>Attaque</strong> le total à atteindre pour éviter ses coups. Un bandit ordinaire a 11 et 11.
+          Les <strong>dégâts</strong> d’un coup se retirent des points de <strong>Santé</strong>, qui mesurent ce qu’un combattant peut encaisser avant de s’effondrer.
         </p>
         <p>
-          On joue par tours. Chacun agit une fois, joueurs et ennemis, puis on recommence, et la plupart des combats se terminent en trois à cinq tours. Vous pouvez aussi fuir, négocier ou vous rendre.
-        </p>
-        <p>
-          Les règles qui suivent s’appuient sur une bagarre dans un vieux moulin, où trois bandits jouent aux cartes à côté des sacs qu’ils ont volés. Si vous préférez commencer par une vraie partie, <a href="#combat-du-gue">lisez d’abord le combat du gué</a>.
+          Un exemple complet, <a href="#combat-du-gue">Le combat du gué</a>, figure à la fin du chapitre.
         </p>
       </BookSection>
 
-      <BookSection title="Qui commence">
+      <BookSection title="Le déroulement d’un combat">
         <p>
-          Votre personnage pousse la porte du moulin. Avant le premier coup, chaque joueur lance 1d20, le dé à vingt faces, et ajoute sa Perception. Il faut atteindre 12, ou 15 si le groupe est tombé dans une embuscade. Ce test fixe l’ordre pour tout le combat :
+          Un combat se divise en tours. Pendant un <strong>tour</strong>, chaque combattant agit une fois, puis un nouveau tour commence. La plupart des combats durent de trois à cinq tours. Ils s’achèvent lorsqu’un camp est vaincu, prend la fuite, négocie ou se rend.
+        </p>
+        <BookHeading>L’initiative</BookHeading>
+        <p>
+          Au début du combat, chaque joueur effectue un jet de Perception DD 12, appelé <strong>jet d’initiative</strong>. Le DD passe à 15 si le groupe est tombé dans une embuscade. Le résultat fixe l’ordre dans lequel les combattants agissent, et cet ordre reste le même jusqu’à la fin du combat.
         </p>
         <ol>
-          <li>les joueurs qui ont réussi, dans l’ordre de leur choix ;</li>
-          <li>tous les ennemis ;</li>
-          <li>les joueurs qui ont raté, dans l’ordre de leur choix aussi.</li>
+          <li>Les personnages dont le jet est réussi, dans l’ordre choisi par leurs joueurs.</li>
+          <li>Tous les adversaires.</li>
+          <li>Les personnages dont le jet est raté, dans l’ordre choisi par leurs joueurs.</li>
         </ol>
+        <BookHeading>Les jets stricts</BookHeading>
         <p>
-          Vous avez +2 en Perception et le dé donne 11, donc 13. Les trois bandits cherchent encore leurs armes sous la table quand le MJ vous demande ce que vous faites.
+          D’ordinaire, un jet auquel il manque de 1 à 4 points est une réussite avec complication : l’action aboutit, mais entraîne un désagrément mineur. Un <strong>jet strict</strong> n’admet pas cette marge, et un seul point manquant suffit pour échouer.
+        </p>
+        <p>
+          Les jets stricts sont l’attaque, la parade, l’esquive, le jet d’initiative, le jet d’un personnage à terre et le jet de Sang-froid, qui permet de résister à la peur. Toutes les autres actions tentées pendant un combat suivent la règle ordinaire.
+        </p>
+        <RuleBox label="Exemple" title="Une trappe récalcitrante">
+          <p>
+            En plein combat, Iszara force une trappe et obtient un total inférieur de 2 points au DD. Ce jet n’est pas strict. La trappe s’ouvre, mais sa poignée se brise, et il devient impossible de la refermer derrière le groupe.
+          </p>
+        </RuleBox>
+      </BookSection>
+
+      <BookSection title="Agir à son tour">
+        <p>
+          À votre tour, votre personnage dispose d’un <strong>déplacement</strong> et d’une <strong>action</strong>, dans l’ordre de votre choix. Attaquer, lancer un sort, boire une potion, relever un compagnon ou forcer une porte sont des actions. Dégainer une arme, lâcher un objet ou crier quelques mots ne coûte rien.
+        </p>
+        <BookHeading>Les distances</BookHeading>
+        <p>
+          Les distances ne se mesurent pas en mètres. Le MJ indique laquelle des trois catégories suivantes sépare votre personnage de sa cible.
+        </p>
+        <ul>
+          <li><strong>Au contact.</strong> La cible est à portée de bras. Cette distance est nécessaire pour frapper avec une arme de corps à corps, relever un compagnon ou lui faire boire une potion.</li>
+          <li><strong>Proche.</strong> La cible se trouve, par exemple, à l’autre bout d’une pièce. Votre déplacement suffit pour arriver au contact, et il vous reste votre action.</li>
+          <li><strong>Éloigné.</strong> La cible se trouve, par exemple, au bout d’un champ. La rejoindre occupe tout votre tour, et votre personnage ne peut la frapper qu’au tour suivant.</li>
+        </ul>
+        <p>
+          Un arc ou un sort d’attaque atteint toute cible visible, même au contact. Un personnage peut s’éloigner d’un adversaire sans s’exposer à un coup supplémentaire, mais celui-ci se déplace selon les mêmes règles et peut le suivre.
         </p>
       </BookSection>
 
-      <BookSection title="Ce que vous pouvez faire à votre tour">
+      <BookSection title="Attaquer">
         <p>
-          Un tour vous donne un déplacement et une action, dans l’ordre qui vous arrange. Une action est un geste important : attaquer, lancer un sort, boire une potion, relever un ami, forcer une porte.
-        </p>
-        <p>
-          Dégainer, lâcher un objet ou crier ne coûte rien. Vous pouvez donc courir jusqu’à la table, tirer votre épée, traiter le plus gros des trois de voleur de poules et le frapper, tout ça dans le même tour.
-        </p>
-        <BookHeading>À quelle distance est l’ennemi</BookHeading>
-        <p>
-          Personne ne compte les mètres. Demandez au MJ, il a trois réponses possibles.
+          Pour attaquer, effectuez un jet dont le DD est la Garde de la cible. La compétence dépend du moyen employé : Combat au contact pour une arme de corps à corps ou les poings, Archerie pour une arme à distance, Destruction pour un sort offensif. Si le jet est réussi, lancez les dégâts de l’arme. Le MJ les retire de la Santé de la cible.
         </p>
         <ul>
-          <li><strong>À côté.</strong> Vous frappez tout de suite. C’est aussi la distance pour relever un ami ou lui faire boire une potion.</li>
-          <li><strong>Près,</strong> comme les joueurs de cartes, à l’autre bout de la pièce. Votre déplacement vous amène à côté d’eux, et il vous reste votre action.</li>
-          <li><strong>Loin,</strong> comme un guetteur au bout d’un champ. Votre tour entier passe à courir, et vous frapperez au suivant.</li>
-        </ul>
-        <p>
-          Un arc ou un sort d’attaque atteint toute cible visible, même collée à vous. S’éloigner d’un ennemi est sans danger, mais il se déplace comme vous et il vous suivra sûrement.
-        </p>
-        <BookHeading>Attaquer</BookHeading>
-        <p>
-          Lancez 1d20 et ajoutez votre compétence : Combat au contact pour une épée ou vos poings, Archerie pour un arc, Destruction pour un sort. Si vous atteignez la Garde de l’ennemi, vous le touchez, et vous lancez les dégâts de votre arme.
-        </p>
-        <ul>
-          <li>Arme légère, poings ou barreau de chaise : 1d6.</li>
+          <li>Arme légère, poings ou arme improvisée : 1d6.</li>
           <li>Arme à une main, arc ou arbalète : 1d8.</li>
           <li>Arme à deux mains : 1d10.</li>
         </ul>
         <p>
-          Le MJ les retire de la Santé de l’ennemi, ses points de vie. À 0, l’ennemi est hors de combat.
+          Un adversaire réduit à 0 point de Santé est hors de combat. Le joueur qui a porté le dernier coup décide s’il est mort ou assommé.
         </p>
+        <RuleBox label="Exemple" title="Un coup d’épée">
+          <p>
+            Iszara attaque un bandit qui a 11 en Garde et 8 points de Santé. Le dé donne 7. Avec son bonus de +4 en Combat au contact, elle atteint 11 et touche. Son épée inflige 1d8 dégâts, et le dé donne 5. Il reste 3 points de Santé au bandit.
+          </p>
+        </RuleBox>
+        <BookHeading>L’attaque par surprise</BookHeading>
         <p>
-          Le gros bandit se lève en renversant la table. Il a 11 en Garde et 8 points de Santé. Avec votre +4 en Combat au contact et un 7 au dé, vous faites 11, juste assez. Vous lancez 1d8 pour l’épée et vous obtenez 5. Il lui reste 3 points de Santé, et il appelle les deux autres à l’aide.
+          Une attaque portée contre un adversaire qui n’a pas vu venir votre personnage inflige 1d6 dégâts supplémentaires. Il faut d’abord réussir un jet de Furtivité dont le MJ fixe le DD. En plein combat, se cacher est une action : votre personnage se dissimule pendant un tour et ne peut attaquer par surprise qu’au suivant.
         </p>
-        <BookHeading>Attaquer par surprise</BookHeading>
+        <BookHeading>Le 20 naturel</BookHeading>
         <p>
-          Un ennemi qui ne vous a pas vu venir prend 1d6 dégâts de plus. Il faut d’abord réussir un test de Furtivité, dont le MJ fixe la difficulté. En plein combat, se cacher prend votre action : vous vous glissez derrière la meule du moulin à ce tour-ci, et vous surgissez au suivant dans le dos de quelqu’un.
-        </p>
-        <BookHeading>Éviter un coup</BookHeading>
-        <p>
-          « Le gros te rend ton coup, dit le MJ. Fais 11 ou plus. » Vous lancez 1d20 et vous ajoutez votre Défense. À partir de 11, son Attaque, vous parez sans une égratignure. Mais le dé donne 5, et avec +4, vous n’arrivez qu’à 9. Le MJ lance 1d6 et annonce 5 dégâts, à retirer de votre Santé.
-        </p>
-        <p>
-          Vous pouvez aussi esquiver, avec votre Athlétisme au lieu de votre Défense, sauf en armure lourde. Parade et esquive marchent contre une épée, une flèche ou un éclair. Elles sont gratuites, et vous relancez le dé à chaque coup reçu, même si le même ennemi frappe deux fois.
-        </p>
-        <BookHeading>Quand le dé fait 20 ou 1</BookHeading>
-        <p>
-          Un 20 à l’attaque touche toujours et donne le maximum de dégâts, soit 8 pour une épée à 1d8. Par surprise, le dé supplémentaire donne aussi son maximum, 6.
-        </p>
-        <p>
-          Un 1 quand vous parez ou esquivez produit l’effet inverse : l’ennemi vous touche et fait son maximum.
-        </p>
-        <BookHeading>Quand il vous manque un seul point</BookHeading>
-        <p>
-          Ailleurs dans le jeu, à 4 points près, vous réussissez quand même et le MJ ajoute un petit ennui. En combat, un seul point de moins suffit pour rater une attaque, une parade ou une esquive. La même sévérité vaut pour le test de Perception du début, pour les tests d’un personnage à terre et pour le Sang-froid, qui sert à ne pas paniquer.
-        </p>
-        <p>
-          Les autres jets gardent la règle habituelle. Vous forcez la trappe du moulin et il vous manque 2 points : elle s’ouvre, mais la poignée vous reste dans la main, et vous ne pourrez plus la refermer derrière vous.
-        </p>
-        <BookHeading>Aider ou protéger un ami</BookHeading>
-        <p>
-          Pour aider, dépensez votre action et racontez votre geste. Vous jetez une poignée de farine au visage du bandit, et votre ami ajoute +2 à son prochain jet pendant que l’autre s’essuie les yeux.
-        </p>
-        <p>
-          Pour protéger, postez-vous dans une porte ou un passage étroit et faites un test de Défense DD 12, donc 12 ou plus. En cas de réussite, personne ne passe jusqu’à votre prochain tour. Les ennemis doivent s’en prendre à vous, ou tirer de loin.
+          Lorsque le dé affiche 20 sur un jet d’attaque, le coup touche toujours et inflige le maximum de ses dégâts, soit 8 pour une arme à 1d8. Le dé supplémentaire d’une attaque par surprise donne lui aussi son maximum, soit 6.
         </p>
       </BookSection>
 
-      <BookSection title="Armures et bouclier">
+      <BookSection title="Se défendre">
         <p>
-          Chaque coup reçu fait 1 dégât de moins avec une armure légère, et 2 de moins avec une armure lourde. Les 5 dégâts du gros bandit tombent donc à 3 si vous portez une armure lourde. Aucune armure ne descend un coup sous 1 dégât.
+          Lorsqu’un adversaire attaque votre personnage, effectuez un jet dont le DD est l’Attaque de cet adversaire. Vous pouvez <strong>parer</strong>, avec la compétence Défense, ou <strong>esquiver</strong>, avec la compétence Athlétisme. Si le jet est réussi, le coup est évité. S’il est raté, le MJ lance les dégâts, que vous retirez de votre Santé.
         </p>
         <p>
-          Un bouclier ajoute +1 à vos tests de Défense et occupe une main.
+          La parade et l’esquive sont efficaces contre les armes de corps à corps, les projectiles et les sorts. Elles ne coûtent pas d’action. Vous effectuez un nouveau jet pour chaque coup, même lorsque le même adversaire frappe deux fois. Un personnage en armure lourde ne peut pas esquiver.
+        </p>
+        <BookHeading>Le 1 naturel</BookHeading>
+        <p>
+          Lorsque le dé affiche 1 sur une parade ou une esquive, le coup touche toujours et inflige le maximum de ses dégâts.
+        </p>
+        <BookHeading>Les armures et le bouclier</BookHeading>
+        <p>
+          Une armure légère retire 1 dégât à chaque coup reçu, et une armure lourde en retire 2. Un coup qui touche inflige cependant toujours au moins 1 dégât. Un bouclier donne un bonus de +1 aux jets de Défense et occupe une main.
         </p>
         <p>
-          L’armure lourde fait aussi du bruit, et ce n’est pas son seul défaut. Regardez le tableau de la page <Link href="/regles/creation-personnage">Création de personnage</Link> avant de la choisir.
+          L’armure lourde s’accompagne de plusieurs contraintes, notamment en Furtivité. Elles figurent dans le tableau d’équipement de la <Link href="/regles/creation-personnage">Création de personnage</Link>.
+        </p>
+        <RuleBox label="Exemple" title="Une parade manquée">
+          <p>
+            Un bandit, dont l’Attaque est de 11, frappe un guerrier en armure lourde. Le dé donne 5. Avec un bonus de +4 en Défense, le guerrier n’atteint que 9 et ne pare pas le coup. Le MJ lance 1d6 et obtient 5. L’armure lourde retire 2 dégâts, et le guerrier perd 3 points de Santé.
+          </p>
+        </RuleBox>
+      </BookSection>
+
+      <BookSection title="Soutenir ses compagnons">
+        <BookHeading>Aider un compagnon</BookHeading>
+        <p>
+          Votre personnage peut consacrer son action à aider un compagnon. Décrivez la manière dont il s’y prend, par exemple en aveuglant l’adversaire avec une poignée de farine. Le compagnon reçoit un bonus de +2 à son prochain jet.
+        </p>
+        <BookHeading>Tenir un passage</BookHeading>
+        <p>
+          Un personnage posté dans une porte ou un passage étroit peut en interdire l’accès en réussissant un jet de Défense DD 12. Jusqu’à son prochain tour, aucun adversaire ne franchit le passage. Ils doivent s’en prendre à lui ou attaquer à distance.
+        </p>
+        <BookHeading>Combattre avec un allié</BookHeading>
+        <p>
+          Un personnage dirigé par le MJ, tel qu’un soldat secouru par le groupe, peut combattre aux côtés des personnages. Le MJ le confie à un joueur, qui peut changer à chaque combat. L’allié agit juste après le personnage de ce joueur, qui lance les dés pour lui.
+        </p>
+        <p>
+          L’allié est décrit par une Garde et une Attaque, comme un adversaire. Retirez 10 à chacune de ces valeurs pour obtenir ses bonus. Un vétéran, qui a 13 en Attaque et 12 en Garde, ajoute donc +3 à ses jets d’attaque et +2 à ses jets de défense.
         </p>
       </BookSection>
 
-      <BookSection title="Quand on tombe à 0 Santé">
+      <BookSection title="Tomber à 0 point de Santé">
         <p>
-          Votre personnage s’écroule et reçoit une <strong>Blessure</strong>, à noter sur sa fiche. Chaque Blessure retire 1 à tous ses jets jusqu’à ce qu’on la soigne. La troisième le tue.
+          Un personnage réduit à 0 point de Santé est <strong>à terre</strong> et reçoit une <strong>Blessure</strong>, que vous notez sur sa fiche. Chaque Blessure impose un malus de -1 à tous ses jets jusqu’à ce qu’elle soit soignée. La troisième Blessure est mortelle.
         </p>
         <p>
-          À terre, il lutte pour rester en vie. À chacun de vos tours, faites un test d’Athlétisme DD 10, et chaque échec ajoute une Blessure. Les ennemis le laissent tranquille et se tournent vers ceux qui tiennent encore debout.
+          Un personnage à terre ne peut ni se déplacer ni agir. À chacun de ses tours, il effectue un jet d’Athlétisme DD 10 et reçoit une nouvelle Blessure en cas d’échec. Les adversaires cessent de l’attaquer et se tournent vers les combattants encore debout.
         </p>
-        <BookHeading>Relever un ami</BookHeading>
+        <BookHeading>Relever un personnage à terre</BookHeading>
         <p>
-          Venez à côté de lui, dépensez votre action et réussissez un test de Guérison ou de Survie DD 10. Un bandage bien serré, deux claques, et il rouvre les yeux avec 1 point de Santé. Il agira à son prochain tour. Après un échec, vous pourrez réessayer au tour suivant. Ce geste ne coûte pas de Magie.
-        </p>
-        <p>
-          Un sort de soin ou une potion le relève aussi, avec tous les points rendus. La Blessure reste dans les deux cas.
+          Un compagnon au contact peut consacrer son action à relever un personnage à terre, en réussissant un jet de Guérison ou de Survie DD 10. Ce geste ne coûte pas de points de Magie. Le personnage relevé retrouve 1 point de Santé et agit de nouveau à son prochain tour. En cas d’échec, le compagnon peut réessayer au tour suivant.
         </p>
         <p>
-          Supposons que le moulin tourne mal et que vous tombiez entre deux sacs, avec une première Blessure. Vous avez +2 en Athlétisme, -1 pour la Blessure, et le dé donne 8. Le total est de 9, il fallait 10, et voilà la deuxième. Une amie lâche alors son bandit, se jette à genoux dans la farine et réussit son test. Vous revoilà debout avec 1 point de Santé et -2 à tous vos jets, et le combat continue.
+          Un sort de soin ou une potion relève également le personnage, qui récupère alors tous les points de Santé rendus. Dans tous les cas, la Blessure demeure.
         </p>
-        <BookHeading>Mourir ou perdre le combat</BookHeading>
+        <RuleBox label="Exemple" title="Entre la vie et la mort">
+          <p>
+            Dro’zhan est à terre avec une première Blessure. À son tour, il effectue le jet d’Athlétisme DD 10. Il a un bonus de +2, réduit à +1 par la Blessure, et le dé donne 8. Le total de 9 ne suffit pas, et Dro’zhan reçoit une deuxième Blessure. Iszara le rejoint ensuite et réussit son jet de Survie. Dro’zhan se relève avec 1 point de Santé et un malus de -2 à tous ses jets.
+          </p>
+        </RuleBox>
+        <BookHeading>La mort</BookHeading>
         <p>
-          Une Blessure survit au combat. Un personnage qui en porte déjà deux mourra donc dès qu’il retombera à 0 Santé, et le MJ doit prévenir son joueur avant la prochaine bagarre.
+          Les Blessures persistent après le combat. Un personnage qui en porte déjà deux meurt donc dès qu’il retombe à 0 point de Santé. Le MJ en avertit son joueur avant le combat suivant.
         </p>
+        <BookHeading>La défaite</BookHeading>
         <p>
-          Un ennemi à 0 Santé ne se bat plus. L’auteur du dernier coup choisit s’il est mort ou assommé.
-        </p>
-        <p>
-          Si tous les personnages sont à terre, le MJ arrête les tests. Le combat est perdu et l’histoire continue, comme le scénario l’a prévu. S’il ne dit rien, le groupe se réveille plus tard, dépouillé ou prisonnier, avec 1 point de Santé chacun.
+          Lorsque tous les personnages sont à terre, le combat est perdu et ils n’effectuent plus de jets d’Athlétisme. L’histoire se poursuit selon les indications du scénario. En l’absence d’indication, les personnages reprennent connaissance plus tard, dépouillés ou prisonniers, avec 1 point de Santé chacun.
         </p>
       </BookSection>
 
-      <BookSection title="Se reposer">
+      <BookSection title="Les autres issues">
+        <BookHeading>Utiliser le décor</BookHeading>
         <p>
-          Après la bagarre, le groupe a deux façons de se remettre.
+          Les personnages peuvent tirer parti des lieux, par exemple en renversant un brasero, en coupant une corde ou en refermant une grille devant leurs poursuivants. Le joueur décrit son intention, puis le MJ choisit la compétence et le DD.
+        </p>
+        <p>
+          Si vous êtes MJ, accordez à une telle action un effet comparable à celui d’une attaque réussie, comme 1d8 dégâts ou un tour perdu pour l’adversaire.
+        </p>
+        <RuleBox label="Exemple" title="Le sac de farine">
+          <p>
+            Un lourd sac de farine est suspendu au-dessus d’un bandit. Iszara veut détacher la corde qui le retient, et le MJ demande un jet d’Athlétisme DD 12. Elle obtient 15. Le sac s’abat sur le bandit et lui inflige 1d8 dégâts.
+          </p>
+        </RuleBox>
+        <BookHeading>Négocier</BookHeading>
+        <p>
+          Un jet de Discours permet de convaincre un adversaire de cesser le combat. Le DD est égal à 10 plus le bonus de la compétence avec laquelle il résiste, soit 11 pour un bandit dont le bonus est de +1. Un adversaire est plus disposé à écouter lorsque la moitié de ses compagnons sont hors de combat.
+        </p>
+        <BookHeading>Prendre la fuite</BookHeading>
+        <p>
+          La fuite se décide collectivement au début d’un tour et occupe la totalité de ce tour. Chaque personnage debout effectue un jet d’Athlétisme, pour courir, ou de Furtivité, pour disparaître. Le DD est l’Attaque de l’adversaire le plus fort. Un personnage à terre n’effectue pas de jet, mais un compagnon doit le porter.
+        </p>
+        <p>
+          Si au moins la moitié des jets sont réussis, tout le groupe s’échappe. Les réussites avec complication comptent parmi les réussites. Tout personnage dont le total est inférieur au DD et qui avait un adversaire au contact doit toutefois parer ou esquiver un dernier coup en partant.
+        </p>
+        <p>
+          Si plus de la moitié des jets sont des échecs, personne ne s’échappe. Les adversaires jouent leur tour normalement, sans porter de coup supplémentaire, et le groupe peut réessayer au tour suivant.
+        </p>
+        <RuleBox label="Exemple" title="Une fuite réussie">
+          <p>
+            Le groupe fuit des bandits dont l’Attaque est de 11. Iszara obtient 14, Dro’zhan 9 et Oriane 4. Il manque 2 points à Dro’zhan, dont le jet est une réussite avec complication. Deux jets sur trois sont donc réussis, et le groupe s’échappe. Un bandit se trouvait au contact de Dro’zhan, qui doit éviter un dernier coup avant de rejoindre ses compagnes.
+          </p>
+        </RuleBox>
+      </BookSection>
+
+      <BookSection title="Le repos">
+        <p>
+          Les personnages récupèrent leurs points de Santé et leurs points de <strong>Magie</strong>, qui servent à lancer des sorts, en se reposant. Il existe deux formes de repos.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -167,7 +219,7 @@ export default function Page() {
             <tbody>
               <tr>
                 <td>
-                  <strong>Souffler</strong>
+                  <strong>Court repos</strong>
                   <small>dix minutes au calme, une seule fois après chaque combat</small>
                 </td>
                 <td>1d6 points de Santé et 2 points de Magie</td>
@@ -175,74 +227,34 @@ export default function Page() {
               <tr>
                 <td>
                   <strong>Nuit sûre</strong>
-                  <small>un toit, un feu et un guetteur</small>
+                  <small>une nuit avec un toit, un feu et un guetteur</small>
                 </td>
-                <td>Toute la Santé et toute la Magie, et une Blessure soignée au plus par blessé</td>
+                <td>Tous les points de Santé et de Magie, et une Blessure soignée au plus par blessé</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p>
-          Personne ne dépasse son maximum. Si vous êtes à 12 sur 14 et que le dé donne 5, vous remontez à 14. Et si des loups vous réveillent au milieu de la nuit, elle ne vaut plus que dix minutes de repos.
+          Un repos ne permet jamais de dépasser son maximum. Un personnage qui a 12 points de Santé sur 14 et obtient 5 au dé remonte ainsi à 14. Une nuit interrompue, par exemple par une attaque de loups, ne procure que les effets d’un court repos.
         </p>
         <BookHeading>Soigner une Blessure</BookHeading>
         <p>
-          Pendant une nuit sûre, un ami ou le blessé lui-même nettoie la plaie, la recoud et change le bandage. Il fait un test de Guérison DD 12, même avec 0 dans cette compétence, et sans dépenser de Magie. La réussite efface une Blessure.
+          Pendant une nuit sûre, le blessé ou l’un de ses compagnons peut soigner une Blessure en réussissant un jet de Guérison DD 12. Ce jet est possible même avec un bonus de 0 et ne coûte pas de points de Magie. Une réussite efface la Blessure.
         </p>
         <p>
-          À 4 points près, elle s’efface aussi, mais tous les bandages y sont passés, par exemple. En dessous, il faut attendre la nuit suivante, car chaque blessé n’a droit qu’à un test par nuit.
-        </p>
-      </BookSection>
-
-      <BookSection title="Gagner sans donner de coups d’épée">
-        <BookHeading>Se servir du décor</BookHeading>
-        <p>
-          Écoutez bien la description du lieu, car un feu se renverse, une corde se coupe et une grille se ferme au nez des poursuivants. Proposez votre idée, et le MJ choisit la compétence et la difficulté.
-        </p>
-        <p>
-          « Le sac de farine pendu au plafond, il tient comment ? » demande une joueuse. « Avec une corde, juste à côté de toi », répond le MJ, qui a compris. Il demande un test d’Athlétisme DD 12 pour la détacher au bon moment. Elle fait 15, et le sac s’écrase sur le bandit juste dessous.
-        </p>
-        <p>
-          Conseil au MJ : donnez à ces idées un résultat visible, comme 1d8 dégâts ou un tour perdu pour l’ennemi.
-        </p>
-        <BookHeading>Discuter</BookHeading>
-        <p>
-          Un test de Discours peut arrêter un ennemi. Le DD est de 10 + sa compétence pour vous résister, donc 11 face à un bandit qui a +1. Attendez que la moitié de ses amis soient par terre, il écoutera beaucoup mieux.
-        </p>
-        <p>
-          « Ton chef ne se relèvera pas ce soir. La porte est derrière toi, et moi, je ne t’ai jamais vu. » Le dernier bandit du moulin regarde la porte, et le MJ vous fait lancer le dé.
-        </p>
-        <BookHeading>S’enfuir</BookHeading>
-        <p>
-          La fuite se décide tous ensemble, au début d’un tour, et elle occupe le tour entier. Chacun fait un test d’Athlétisme pour courir ou de Furtivité pour disparaître, contre l’Attaque de l’ennemi le plus fort. Un ami à terre ne fait pas de test, il suffit que quelqu’un le porte.
-        </p>
-        <p>
-          Si la moitié des joueurs réussissent, tout le groupe s’échappe. À 4 points près, le jet compte comme une réussite, avec un risque. Tout joueur sous le DD qui avait un ennemi à côté de lui doit encore parer ou esquiver un dernier coup en partant.
-        </p>
-        <p>
-          Si plus de la moitié des joueurs ratent, personne ne part. Les ennemis jouent leur tour, sans dernier coup en plus, et vous pourrez réessayer au tour suivant.
-        </p>
-        <p>
-          Des renforts arrivent au moulin, et le groupe saute par la fenêtre. Les bandits ont 11 en Attaque. Nadia fait 14, Bastien 9 et Chloé 4. Le 9 passe à 2 points près, donc deux joueurs sur trois ont réussi, et tout le monde est dehors. Un bandit tenait Bastien par la manche : il doit éviter un dernier coup avant de courir dans les blés avec les autres.
-        </p>
-        <BookHeading>Se battre avec un allié</BookHeading>
-        <p>
-          Un soldat que vous avez sauvé peut combattre à vos côtés. Le MJ le confie à un joueur, un différent à chaque combat si vous voulez. L’allié agit juste après le personnage de ce joueur, qui lance les dés pour lui.
-        </p>
-        <p>
-          Il a une Garde et une Attaque, comme les ennemis. Retirez 10 à chacune pour trouver ses bonus. Un vétéran, avec 13 en Attaque et 12 en Garde, ajoute donc +3 pour frapper et +2 pour éviter les coups.
+          Une réussite avec complication l’efface également, mais épuise par exemple toutes les réserves de bandages. En cas d’échec, il faut attendre la nuit suivante, car chaque blessé n’a droit qu’à un seul jet par nuit.
         </p>
       </BookSection>
 
       <div id="combat-du-gue" />
       <BookSection title="Le combat du gué">
         <p>
-          Voici un combat entier, comme si vous étiez assis à la table. Trois joueurs affrontent deux bandits et leur cheffe.
+          Cet exemple suit un combat complet, tour après tour. Un pont a été emporté par une crue, et trois bandits rançonnent les voyageurs au seul gué de la rivière. Trois personnages se présentent sur la berge.
         </p>
         <ul>
-          <li>Nadia joue Iszara, une guerrière rougegarde, d’un peuple guerrier du désert.</li>
-          <li>Bastien joue Dro’zhan, un Khajiit, c’est-à-dire un homme-chat. Il préfère se battre de loin, à l’arc.</li>
-          <li>Chloé joue Oriane, une mage bretonne, d’un peuple humain doué pour la magie. Elle compte bien rester derrière Iszara.</li>
+          <li>Iszara est une guerrière rougegarde, issue d’un peuple du désert réputé pour ses combattants.</li>
+          <li>Dro’zhan est un voleur khajiit, un peuple félin, et se bat de préférence à l’arc.</li>
+          <li>Oriane est une mage bretonne, issue d’un peuple humain doué pour la magie.</li>
         </ul>
         <div className="table-wrap">
           <table className="stat-table">
@@ -290,7 +302,7 @@ export default function Page() {
           </table>
         </div>
         <p>
-          Le MJ garde ceux des ennemis dans ses notes. Pour distinguer ses deux bandits, il les appelle le Grand et le Roux.
+          Les bandits sont menés par une ancienne soldate. Pour les distinguer, le MJ appelle les deux autres le Grand et le Roux.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -321,107 +333,80 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <BookHeading>Avant les premiers coups</BookHeading>
+        <BookHeading>Avant le combat</BookHeading>
         <p>
-          La pluie a emporté le pont, et il ne reste que le gué. Trois bandits armés y attendent les voyageurs. Le MJ prend une grosse voix pour leur cheffe : « Dix septims par tête, et la mule compte pour une. Et cinq de plus pour le chat. » Le septim est la pièce d’or du pays, et le chat est Dro’zhan, qui déteste ce mot.
+          La cheffe exige dix septims, la monnaie de l’Empire, pour chaque voyageur. Pendant qu’Iszara discute le prix, Dro’zhan se glisse dans les roseaux. Le MJ demande un jet de Furtivité DD 10. Le dé donne 9 et Dro’zhan a un bonus de +4, pour un total de 13. Sa première attaque se fera par surprise.
         </p>
         <p>
-          « Je vais lui parler, dit Nadia. Je lui demande si c’est moins cher à la nage. »
-        </p>
-        <p>
-          « Pendant ce temps, je me glisse dans les roseaux, dit Bastien. Ils la regardent tous, personne ne fait attention à moi, si ? »
-        </p>
-        <p>
-          Le MJ demande un test de Furtivité DD 10. Le dé donne 9, Bastien ajoute 4, et avec 13, Dro’zhan disparaît dans les roseaux. Sa première flèche partira par surprise.
-        </p>
-        <p>
-          La cheffe n’a pas envie de rire et tire son épée. Chacun fait le test de Perception DD 12.
+          La négociation échoue et la cheffe tire son épée. Chaque joueur effectue le jet d’initiative, une Perception DD 12.
         </p>
         <ul>
-          <li>Nadia : 11 au dé, +2, total 13. Réussi.</li>
-          <li>Bastien : 8 au dé, +4, total 12. Réussi de justesse.</li>
-          <li>Chloé : 7 au dé, +2, total 9. Raté. « Moi, j’avais sorti ma bourse, soupire-t-elle. J’allais payer. »</li>
+          <li>Iszara : 11 au dé, +2, total 13. Réussite.</li>
+          <li>Dro’zhan : 8 au dé, +4, total 12. Réussite.</li>
+          <li>Oriane : 7 au dé, +2, total 9. Le jet est strict, et c’est un échec.</li>
         </ul>
         <p>
-          Iszara et Dro’zhan joueront donc avant les bandits, et Oriane après eux.
+          Iszara et Dro’zhan agiront donc avant les bandits, et Oriane après eux.
         </p>
         <BookHeading>Premier tour</BookHeading>
         <p>
-          « Si la cheffe tombe, les autres s’en vont, dit Bastien. Je tire sur elle. » Il fait 14, 10 au dé et 4 d’Archerie, contre une Garde de 12. L’arc fait 5 dégâts et la surprise en ajoute 4. La cheffe passe de 12 points de Santé à 3.
+          Dro’zhan tire sur la cheffe. Le dé donne 10, et son bonus de +4 en Archerie porte le total à 14, contre une Garde de 12. La flèche inflige 5 dégâts, et la surprise en ajoute 4. La cheffe passe de 12 à 3 points de Santé.
         </p>
         <p>
-          « La flèche lui traverse l’épaule, raconte le MJ. Elle recule dans l’eau, elle cherche d’où c’est venu, et elle voit bouger les roseaux. »
+          Iszara attaque le Grand. Elle obtient 6 au dé, soit un total de 10 contre une Garde de 11. Il ne manque qu’un point, mais une attaque est un jet strict, et le coup manque sa cible.
         </p>
         <p>
-          « Moi, je leur barre la route, dit Nadia. Personne ne touche à la mage. » Iszara frappe le Grand, mais avec 6 au dé et +4, elle fait 10, et il a 11 en Garde. « Il me manque un point ! Je réussis quand même, avec un petit ennui ? » Le MJ secoue la tête, car une attaque ne le permet jamais. L’épée siffle dans le vide.
+          Les bandits agissent ensuite. Le Grand frappe Iszara, qui obtient 12 au dé, ajoute 4 en Défense et 1 pour son bouclier, et pare avec un total de 17 contre une Attaque de 11. Le Roux contourne la guerrière et attaque Oriane. Elle n’a aucun bonus en Athlétisme, et son 8 ne suffit pas pour esquiver. Elle subit 5 dégâts et tombe à 5 points de Santé.
         </p>
         <p>
-          Le Grand riposte. Nadia lance 12, ajoute 4 en Défense et 1 pour son bouclier, et ses 17 dépassent largement les 11 qu’il fallait. Mais pendant qu’elle pare, le Roux la contourne et fonce sur Oriane. Chloé n’a aucun bonus en Athlétisme, le dé donne 8, et l’épée fait 5 dégâts. Il lui reste la moitié de ses 10 points de Santé. « Bon, quelqu’un vient m’aider, là ? »
+          La cheffe rejoint Dro’zhan dans les roseaux. Il obtient 9 au dé, soit 11 avec son bonus d’Athlétisme, contre une Attaque de 13. Son armure légère réduit les 6 dégâts à 5, et il passe de 12 à 7 points de Santé.
         </p>
         <p>
-          Personne ne peut, parce que la cheffe entre au même moment dans les roseaux. Bastien esquive avec 9 au dé et +2, soit 11, et il lui fallait 13. Sur les 6 dégâts, son armure légère en arrête 1. Dro’zhan descend de 12 à 7.
-        </p>
-        <p>
-          Chloé joue la dernière, et le Roux est toujours devant elle. « Tant pis, je lui envoie du feu dans la figure. » Un sort mineur coûte 1 point de Magie, et Oriane passe de 18 à 17. Le dé donne 13, +4 en Destruction, donc 17 contre une Garde de 11. Le feu fait 4 dégâts, la moitié de la Santé du Roux. « Il tape sur sa manche pour l’éteindre, dit le MJ, et il commence à regarder l’autre rive. »
+          Oriane agit en dernier et lance un trait de feu sur le Roux. Ce sort mineur coûte 1 point de Magie, et sa réserve passe de 18 à 17. Le dé donne 13, pour un total de 17 contre une Garde de 11. Le Roux subit 4 dégâts et perd la moitié de sa Santé.
         </p>
         <BookHeading>Deuxième tour</BookHeading>
         <p>
-          La cheffe est maintenant collée à Dro’zhan. « Je peux encore tirer ? » demande Bastien. Il peut. Il fait 16, 12 au dé et +4, et la flèche touche. « Et je fais… deux. Deux dégâts. » La cheffe tient debout avec 1 point de Santé, et toute la table proteste.
+          La cheffe est au contact de Dro’zhan, ce qui ne l’empêche pas d’utiliser son arc. Il obtient 12 au dé, pour un total de 16, et touche. La flèche n’inflige que 2 dégâts, et il reste 1 point de Santé à la cheffe.
         </p>
         <p>
-          Nadia lance son dé et se lève de sa chaise. C’est un 20 ! Son épée fait 8 dégâts, son maximum, et le Grand avait justement 8 points de Santé. « Tu décides ce qui lui arrive », dit le MJ. Nadia réfléchit. « Je l’ai frappé avec le plat de la lame. Et je le tire sur la berge, qu’il ne se noie pas. »
+          Iszara attaque de nouveau le Grand et obtient un 20 naturel. Son épée inflige le maximum, soit 8 dégâts, et le Grand tombe à 0 point de Santé. Le dernier coup lui revient, et sa joueuse décide que le bandit est assommé.
         </p>
         <p>
-          En voyant tomber son camarade, le Roux s’enfuit à travers la rivière. La cheffe, elle, frappe encore Dro’zhan. Bastien lance le dé pour esquiver, et tout le monde se tait. C’est un 1.
+          Le Roux, qui a perdu la moitié de sa Santé, s’enfuit par la rivière. La cheffe frappe Dro’zhan, qui obtient un 1 naturel en tentant d’esquiver. Le coup inflige le maximum, soit 8 dégâts, réduits à 7 par l’armure. Dro’zhan tombe à 0 point de Santé et reçoit une Blessure.
         </p>
         <p>
-          Le coup fait donc son maximum, 8 dégâts, et 7 après l’armure. Dro’zhan avait exactement 7 points de Santé. Il s’effondre dans les roseaux, et Bastien note une Blessure sur sa fiche.
-        </p>
-        <p>
-          « Je peux le soigner d’ici ? » demande Chloé.
-        </p>
-        <p>
-          « Avec Mains guérisseuses, il faut le toucher, répond le MJ. Avec Guérison profonde, tu peux d’ici, pour 3 points de Magie. Mais la cheffe sera toujours debout, juste au-dessus de lui. »
-        </p>
-        <p>
-          Chloé regarde Bastien. « Tiens bon un tour. » Elle choisit la foudre, un autre sort mineur, et sa Magie descend à 16. Le dé donne 11, elle fait 15, il fallait 12. L’éclair fait 3 dégâts, et la cheffe n’avait plus qu’un point de Santé. Elle tombe à la renverse dans le gué.
+          Oriane doit choisir. Le sort Mains guérisseuses exige de toucher le blessé, qui est trop loin. Guérison profonde le relèverait à distance pour 3 points de Magie, mais la cheffe se tiendrait toujours devant lui. Elle préfère lancer un trait de foudre, un autre sort mineur, et sa Magie passe à 16. Le dé donne 11, pour un total de 15 contre une Garde de 12. L’éclair inflige 3 dégâts et met la cheffe hors de combat.
         </p>
         <BookHeading>Troisième tour</BookHeading>
         <p>
-          Il n’y a plus d’ennemis, mais Dro’zhan se vide de son sang. À son tour, Bastien devra faire un test d’Athlétisme DD 10, avec -1 pour la Blessure, et risquer d’en recevoir une deuxième.
+          Il ne reste plus d’adversaire, mais Dro’zhan est toujours à terre. À son tour, il devra réussir un jet d’Athlétisme DD 10, avec un malus de -1 dû à sa Blessure, ou en recevoir une deuxième.
         </p>
         <p>
-          Nadia avait réussi son test de Perception, comme lui, donc elle peut passer devant. « Je cours vers lui. J’ai 4 en Survie, ça marche pour un bandage ? » Oui, contre un DD de 10. Le dé donne 3, elle fait 7. Il manque 3 points, mais ce n’est pas une attaque, et cette fois elle réussit avec un ennui.
+          Iszara et lui ont tous deux réussi leur jet d’initiative et agissent dans l’ordre de leur choix. La guerrière passe donc la première. Elle rejoint Dro’zhan et tente de le relever avec un jet de Survie DD 10. Le dé donne 3, pour un total de 7. Ce jet n’est pas strict. Comme il ne manque que 3 points, c’est une réussite avec complication.
         </p>
         <p>
-          « Dro’zhan rouvre les yeux, avec 1 point de Santé, dit le MJ. Mais tu avais le dos à la rivière. Le Roux a disparu, et tu ne sais pas de quel côté. Il va sûrement prévenir quelqu’un. »
+          Dro’zhan se relève avec 1 point de Santé. En guise de complication, le MJ décide qu’Iszara, penchée sur le blessé, a perdu de vue le Roux. Celui-ci pourra prévenir des complices.
         </p>
         <BookHeading>Après le combat</BookHeading>
         <p>
-          Les trois compagnons soufflent dix minutes au bord de l’eau.
+          Les trois personnages prennent un court repos sur la berge. Chacun récupère 1d6 points de Santé et 2 points de Magie, sans dépasser son maximum.
         </p>
         <ul>
-          <li>Iszara n’a pas une égratignure et reste à 14 points de Santé.</li>
-          <li>Dro’zhan récupère 4 points et remonte à 5.</li>
-          <li>Oriane en récupère 3 et remonte à 8. Sa Magie revient à 18.</li>
+          <li>Iszara n’a pas été touchée et reste à 14 points de Santé.</li>
+          <li>Dro’zhan récupère 4 points de Santé et remonte à 5.</li>
+          <li>Oriane récupère 3 points de Santé et remonte à 8. Sa Magie revient à 18.</li>
         </ul>
         <p>
-          Dro’zhan garde sa Blessure et son -1 à tous ses jets. Oriane, avec +4 en Guérison, essaiera de la soigner cette nuit, si le groupe trouve un endroit sûr.
-        </p>
-        <p>
-          « Il nous faut un toit, dit Nadia. Et vite, avant que l’autre revienne avec ses copains. » Le MJ décrit alors la fumée d’une ferme, de l’autre côté du gué, et demande qui va frapper à la porte.
+          Dro’zhan conserve sa Blessure et son malus de -1. Oriane, qui a un bonus de +4 en Guérison, pourra tenter de la soigner si le groupe trouve un abri pour la nuit.
         </p>
       </BookSection>
 
-      <RuleBox label="Conseil" title="Pour que les combats aillent plus vite">
+      <RuleBox label="Conseil" title="Accélérer les combats">
         <p>
-          Si vous êtes MJ, interrogez le joueur suivant pendant que le premier lance ses dés. Son plan sera prêt quand viendra son tour.
+          Si vous êtes MJ, demandez au joueur suivant ce qu’il compte faire pendant que le précédent lance ses dés. Notez également la Santé des adversaires à la vue de tous, afin que les joueurs choisissent leurs cibles sans vous interroger.
         </p>
         <p>
-          Notez aussi la Santé des ennemis à la vue de tous. Une cheffe à 1 point de Santé change les plans de toute la table.
-        </p>
-        <p>
-          Les chiffres des ennemis sont dans la page <Link href="/regles/adversaires">Bestiaire et adversaires</Link>. Joueurs, laissez-la fermée, elle vous gâcherait des surprises.
+          Les caractéristiques des adversaires figurent dans le <Link href="/regles/adversaires">Bestiaire et adversaires</Link>, dont la lecture est réservée au MJ.
         </p>
       </RuleBox>
     </BookPage>

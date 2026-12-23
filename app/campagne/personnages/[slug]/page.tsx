@@ -43,7 +43,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   return (
     <BookPage>
       <Link href="/campagne/personnages" className="pnj text-base">
-        Retour à tous les personnages
+        Retour aux personnages non joueurs
       </Link>
       <h1 className="page-title mt-4 !mb-3">{npc.name}</h1>
       <p className="mb-6 text-ui-muted">{[npc.race, npc.faction, ...(npc.roles ?? []).map(minuscule)].filter(Boolean).join(', ')}</p>
@@ -58,19 +58,19 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <dl className="fiche">
         {npc.appearance ? (
           <>
-            <dt>Allure</dt>
+            <dt>Apparence</dt>
             <dd>{npc.appearance}</dd>
           </>
         ) : null}
         {npc.voix ? (
           <>
-            <dt>Voix</dt>
+            <dt>Interprétation</dt>
             <dd>{npc.voix}</dd>
           </>
         ) : null}
         {npc.personality?.length ? (
           <>
-            <dt>Caractère</dt>
+            <dt>Personnalité</dt>
             <dd>{npc.personality.map((trait, i) => (i ? minuscule(trait) : trait)).join(', ')}</dd>
           </>
         ) : null}
@@ -99,13 +99,13 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
       {npc.stats ? <Adversaires titre="En combat" liste={[{ nom: npc.name, ...npc.stats }]} /> : null}
 
-      <Liste title="Ses envies et ses craintes" items={npc.goals} />
-      <Liste title="Ses secrets" items={npc.secrets} />
-      <Liste title="Comment jouer ses scènes" items={npc.useInPlay} />
-      <Liste title="Ce qui peut arriver ensuite" items={npc.hooks} />
+      <Liste title="Objectifs" items={npc.goals} />
+      <Liste title="Secrets" items={npc.secrets} />
+      <Liste title="En jeu" items={npc.useInPlay} />
+      <Liste title="Développement" items={npc.hooks} />
 
       {npc.connections?.length ? (
-        <BookSection title="Les gens de son entourage">
+        <BookSection title="Relations">
           <ul>
             {npc.connections.map((c) => (
               <li key={`${c.slug}:${c.relation}`}>

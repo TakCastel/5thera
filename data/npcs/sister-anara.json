@@ -11,40 +11,40 @@
     "act": "I",
     "location": "Puits-Maigre, le sanctuaire de Mara"
   },
-  "summary": "Les Rougegardes de Puits-Maigre trouvent que Mara, la déesse de la compassion, n’a pas assez de mains. La leur en a quatre. Sœur Anara raconte cette histoire à tous ses blessés en leur recousant le bras, et l’aiguille est passée avant qu’ils aient fini de rire. Elle tient le petit sanctuaire creusé dans le rocher, à l’entrée du village où le groupe se réfugie au scénario 3.\n\nAvant, elle veillait les mourants dans un grand temple de Cyrodiil, et beaucoup n’avaient pas vingt ans. Elle a demandé le poste le plus lointain. Mais depuis l’été, les fugitifs arrivent jusqu’ici, avec des blessures qu’elle reconnaît. Elle ne demande à personne son crime. Elle voudrait savoir ce que les personnages comptent faire de leur liberté, et elle les aidera davantage s’ils lui répondent sincèrement.",
-  "appearance": "C’est une petite Impériale ronde de soixante ans. Une longue natte blanche lui tombe dans le dos, et elle la coince dans sa ceinture pour travailler. Elle boite, elle trotte quand même, et ses manches sentent le vinaigre et la menthe.",
-  "voix": "Elle jacasse, elle se moque gentiment, puis elle pose sans prévenir une question qui compte. « Ne regardez pas votre bras. Vous êtes marié ? Non ? Avec une tête pareille, c’est du gâchis. Et maintenant que vous êtes dehors, vous allez en faire quoi, de votre vie ? Ne bougez pas la jambe. »",
+  "summary": "Sœur Anara est la guérisseuse de Puits-Maigre et la prêtresse de Mara, la déesse de la compassion. Elle tient un petit sanctuaire creusé dans le rocher, à l’entrée du village où le groupe se réfugie au scénario 3. Elle veillait auparavant les mourants dans un grand temple de Cyrodiil et a demandé le poste le plus éloigné.\n\nElle soigne les personnages sans leur demander de quoi ils sont accusés. Depuis l’été, elle voit arriver des fugitifs dont elle reconnaît les blessures et s’inquiète de leur nombre. Elle souhaite savoir ce que les personnages comptent faire de leur liberté et leur offre une cachette s’ils répondent sincèrement.",
+  "appearance": "Anara est une Impériale de soixante ans, petite et ronde. Elle porte une longue natte blanche, qu’elle coince dans sa ceinture pour travailler. Elle boite, ce qui ne l’empêche pas de trottiner, et ses manches sentent le vinaigre et la menthe.",
+  "voix": "Elle bavarde et taquine ses patients pendant les soins, puis leur pose sans prévenir une question sérieuse. « Ne regardez pas votre bras. Et maintenant que vous êtes dehors, vous allez en faire quoi, de votre vie ? »",
   "personality": [
     "Bavarde et rieuse au chevet des malades",
-    "inflexible sur les armes, qui restent à la porte"
+    "Inflexible sur les armes, qui restent à la porte"
   ],
   "goals": [
-    "Sauver les deux caravaniers fiévreux de Ra’zzir, le marchand khajiit. Leur fièvre ne baisse pas et elle plaisante un peu trop fort pour le cacher.",
-    "Comprendre d’où viennent tous ces fugitifs, et prévenir ceux qui pourraient les arrêter en route."
+    "Sauver les deux caravaniers fiévreux de Ra’zzir, le marchand khajiit. Leur fièvre ne baisse pas, et elle dissimule son inquiétude en plaisantant.",
+    "Comprendre d’où viennent tous ces fugitifs et prévenir ceux qui pourraient les secourir en route."
   ],
   "secrets": [
-    "Une dalle, sous l’autel, couvre un trou assez grand pour six personnes serrées. Elle l’a déjà utilisé pour des victimes du Thalmor, le parti au pouvoir chez les Hauts-Elfes. Elle connaît donc ses méthodes, os par os.",
-    "Elle rit surtout pour elle. Au temple de Cyrodiil, elle restait silencieuse auprès des mourants, et elle a décidé qu’ici personne ne mourrait dans le silence."
+    "Sous l’autel, une dalle couvre une cavité assez grande pour six personnes serrées. Anara y a déjà caché des victimes du Thalmor, la faction qui gouverne les Hauts-Elfes, et reconnaît les traces de ses tortures.",
+    "Au temple de Cyrodiil, elle restait silencieuse auprès des mourants, dont beaucoup n’avaient pas vingt ans. Elle s’est juré que personne ne mourrait ici dans le silence, et sa gaieté sert d’abord à la soutenir elle-même."
   ],
   "useInPlay": [
-    "Elle soigne un personnage à la fois, contre 1 cran d’horloge : toute sa Santé, ou une Blessure. Le malade paie en lui montant deux seaux du puits, que sa hanche lui interdit.",
-    "Quand elle demande à quelqu’un ce qu’il va faire de sa vie, posez la question au joueur en le regardant, et laissez-lui le temps. Même « je n’en sais rien » suffit, du moment que c’est vrai. Elle montre alors la dalle à tout le groupe.",
-    "Si un éclaireur ennemi entre chez elle pour fouiller, elle lui met une bassine de malade dans les mains et l’appelle « mon grand ». Il ressort très vite."
+    "Pour distraire ses patients, elle raconte que les Rougegardes prêtent quatre bras à leur déesse et trouvent que Mara, qui n’en a que deux, en manque. Elle soigne un personnage à la fois, ce qui coûte 1 cran. Il récupère toute sa Santé ou guérit d’une Blessure. En paiement, il monte deux seaux d’eau du puits, une tâche que la hanche d’Anara lui interdit.",
+    "Lorsqu’elle demande à un personnage ce qu’il compte faire de sa vie, laissez à son joueur le temps de réfléchir. Toute réponse sincère convient, même s’il avoue ne pas le savoir. Elle montre alors la cavité à l’ensemble du groupe.",
+    "Si un éclaireur ennemi vient fouiller le sanctuaire, elle lui met dans les mains la bassine d’un malade et le traite comme un aide. Il repart aussitôt."
   ],
   "hooks": [
-    "Un des fiévreux délire à propos de caisses marquées de trois plumes autour d’un œil, la marque secrète du Thalmor. Un personnage assis près de lui peut l’entendre.",
-    "Au départ du groupe, elle lui confie des remèdes et une lettre pour Maren, guérisseuse dans la grande ville de l’acte II."
+    "L’un des caravaniers parle dans son délire de caisses marquées de trois plumes autour d’un œil, l’emblème secret du Thalmor. Un personnage qui se tient près de lui peut l’entendre.",
+    "Au départ du groupe, elle lui confie des remèdes et une lettre pour Maren, une guérisseuse établie dans la grande ville de l’acte II."
   ],
   "connections": [
     {
       "slug": "mara-lys",
-      "relation": "une amie de tous les jours",
-      "note": "L’aubergiste lui envoie les voyageurs blessés, et de la soupe pour les autres."
+      "relation": "une amie proche",
+      "note": "L’aubergiste lui envoie les voyageurs blessés et de la soupe pour les malades."
     },
     {
       "slug": "healer-maren-dusk",
-      "relation": "une amie jamais rencontrée",
-      "note": "Maren tient un dispensaire en ville. Dans ses lettres, Anara retrouve les mêmes doigts cassés que chez ses fugitifs, et c’est ce qui l’inquiète le plus."
+      "relation": "sa correspondante",
+      "note": "Maren tient un dispensaire en ville. Elles ne se sont jamais rencontrées, mais Maren décrit dans ses lettres les mêmes doigts cassés que ceux des fugitifs, ce qui alarme Anara."
     }
   ],
   "tags": [

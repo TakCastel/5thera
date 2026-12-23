@@ -1,11 +1,9 @@
 import type { Metadata } from 'next'
 import { Adversaires } from '@/components/Adversaires'
 import { ALire } from '@/components/ALire'
-import { Autrement } from '@/components/Autrement'
 import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
-import { Choix } from '@/components/Choix'
 import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
@@ -16,812 +14,698 @@ export const metadata: Metadata = { title: 'L’Espoir de Cyrodiil' }
 export default function Page() {
   return (
     <ScenarioPage id="act-iii/dawn-of-cyrodiil">
-      <BookSection title="L’essentiel">
+      <BookSection title="Introduction">
         <p>
-          Sous une petite forteresse de Cyrodiil, quarante ouvriers remettent en état un navire volant dwemer, vieux de plusieurs milliers d’années. Dans un peu plus de deux semaines, vos joueurs embarqueront à son bord pour Masser, la grande lune rouge. Ils vont y réveiller une machine capable d’arrêter le Numidium, le géant de métal que les Hauts-Elfes ont lancé contre l’Empire. Pour l’instant, Masser fige le géant dès qu’elle brille dans le ciel, mais elle décroît chaque nuit. À la nouvelle lune, plus rien ne le retiendra.
+          Dans la cave du bastion, la forteresse des personnages en Cyrodiil, quarante ouvriers restaurent un navire volant construit par les Dwemers. Dans un peu plus de deux semaines, ce navire doit emmener le groupe sur Masser, la grande lune rouge, où se trouve une machine capable d’arrêter le Numidium. Ce géant de métal, lancé par les Hauts-Elfes contre l’Empire, s’immobilise dès que Masser éclaire le ciel. La lune décroît cependant chaque nuit, et rien ne le retiendra plus lorsqu’elle aura disparu.
         </p>
         <p>
-          Il manque trois pièces au navire. La première est gardée par des morts dans une ruine blanche, la deuxième par un fantôme dans une bibliothèque abandonnée, et la troisième dort dans un marais que les Hauts-Elfes fouillent déjà. Les joueurs choisissent l’ordre des voyages, et à chaque retour, ils découvrent qu’on a saboté le navire en leur absence.
+          Il manque trois pièces au navire. Les personnages doivent les rapporter d’une ruine elfique, d’une bibliothèque abandonnée et d’un marais que l’ennemi fouille déjà. Ils choisissent l’ordre de ces expéditions. Pendant chacune de leurs absences, un saboteur endommage le navire, et ils doivent l’identifier avant le départ.
         </p>
         <p>
-          Une armée ennemie cherche aussi la forteresse. Un groupe pressé partira avant son arrivée, peut-être dans un navire saboté. Un groupe qui traque le traître et secourt les gens en chemin risque de décoller sous les flèches. Annoncez le prix de chaque détour et laissez les joueurs en débattre. Le navire décollera de toute façon au début du scénario 12.
+          Une armée du Thalmor, la faction qui gouverne les Hauts-Elfes, cherche en même temps le bastion. Chaque journée consacrée à l’enquête ou à secourir des innocents la rapproche. Le navire décollera de toute façon au début du scénario 12, et les décisions du groupe déterminent dans quel état.
+        </p>
+
+        <BookHeading>Contexte</BookHeading>
+        <p>
+          Le saboteur est <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, le contrôleur des pièces, embauché une semaine avant le début du scénario. Ses parents ont vu les Hauts-Elfes incendier la Cité impériale pendant la Grande Guerre, il y a une soixantaine d’années, et lui ont raconté cette nuit pendant toute son enfance. Il est persuadé que l’Empire perdra de nouveau et qu’une reddition rapide sauvera des milliers de vies.
+        </p>
+        <p>
+          Lucan obéit à <Pnj slug="agent-vaelor">Vaelor</Pnj>, l’espion du Thalmor qui suit les personnages depuis le scénario 4. Si Vaelor est mort, un successeur a repris son nom. Lucan ouvre le courrier du chantier, le recopie pour l’espion, puis le recachette. Il a proposé de brûler le navire, mais Vaelor le lui a interdit sans lui dire pourquoi.
+        </p>
+        <p>
+          Cet ordre vient de l’archimage <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, l’adversaire principal de la campagne, qui convoite lui aussi la machine de la lune. Il a besoin pour cela du fragment, le petit cristal que possède le groupe. Il veut que les personnages le lui apportent sur Masser, à bord d’un navire trop endommagé pour en revenir. Les généraux du Thalmor ignorent ce plan et comptent détruire le navire, si bien que Vaelor est également chargé de retarder leur armée. Pour éviter toute confusion entre les deux noms, parlez toujours aux joueurs de « l’espion » et de « l’archimage ».
+        </p>
+        <p>
+          Lucan est gaucher et le dissimule, car Vaelor conserve des billets de sa main. Devant témoins, il écrit de la main droite, d’une écriture parfaitement droite. Lorsqu’il est seul, il utilise la gauche, et ses lettres penchent de ce côté. La plupart des indices du scénario reposent sur ce détail.
         </p>
       </BookSection>
 
-      <BookSection title="Ce que les joueurs ne savent pas">
+      <BookSection title="Préparer la partie">
         <p>
-          Le traître est <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, l’aimable contrôleur des pièces, arrivé au chantier il y a une semaine. Pendant la Grande Guerre, il y a une soixantaine d’années, ses parents ont vu les Hauts-Elfes brûler la Cité impériale, et leurs récits ont rempli son enfance. Il est convaincu que l’Empire va perdre encore une fois, et qu’une reddition rapide épargnera des milliers de vies.
+          Le groupe part du bastion (scène 1), mène ses trois expéditions dans l’ordre de son choix (scènes 2 à 4) et rentre au bastion après chacune d’elles (scène 5). L’accusation du saboteur (scène 6) peut intervenir à tout moment. Le dernier essai du navire (scène 7) et la veille du départ (scène 8) se jouent lorsque les trois pièces sont réunies.
         </p>
+
+        <RuleBox title="L’horloge de l’armée" label="Règle">
+          <p>
+            Reprenez l’horloge du scénario 10, un cercle de huit crans qui mesure l’approche de l’armée ennemie, et conservez les crans déjà cochés. Elle en compte neuf si le groupe a gardé la lettre de la messagère Livia, qui permettait d’égarer l’ennemi. Chaque cran représente environ deux jours. Annoncez toujours le coût d’une action avant que les joueurs ne se décident.
+          </p>
+          <p>
+            Au début du scénario, effacez 1 cran si le groupe a conservé au moins deux alliés du scénario 8, et cochez-en 1 s’il s’est fâché avec le propriétaire du bastion.
+          </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li>L’expédition à Vilverin coûte 1 cran.</li>
+            <li>L’expédition à la bibliothèque coûte 1 cran.</li>
+            <li>L’expédition au Marais noir coûte 3 crans.</li>
+            <li>Deux jours de repos ou une fouille complète du chantier coûtent 1 cran.</li>
+          </ul>
+          <p>
+            Lorsque le dernier cran est coché, l’armée encercle le bastion. Le navire subit aussitôt une avarie, et il décollera sous les flèches. L’espionne Silene Noct a découvert un passage secret, qui permet au groupe de poursuivre ses expéditions de nuit. Ne cochez plus aucun cran.
+          </p>
+          <p>
+            Si la flotte impériale est partie attaquer Alinor, la capitale des Hauts-Elfes, au scénario 10, leur armée est rentrée la défendre. L’horloge pleine n’a alors aucun effet.
+          </p>
+        </RuleBox>
+
+        <RuleBox title="La Coque du navire" label="Règle">
+          <p>
+            La Coque mesure la solidité du navire. Elle commence à 6, et chaque avarie lui retire 1 point. Elle ne peut pas descendre sous 2 avant le décollage. La traversée du scénario 12 l’endommagera encore, et il en faudra 2 à l’arrivée pour se poser sans casse.
+          </p>
+          <p>
+            Avant de commencer, retirez 1 point pour chacune des situations suivantes : le groupe n’a obtenu aucun allié au scénario 8, la pierre d’Anvil est fêlée depuis le scénario 9, ou des ouvriers sont partis avec la flotte au scénario 10.
+          </p>
+          <p>
+            Un sabotage que personne n’a découvert provoque une <strong>avarie secrète</strong>. Notez-la à l’insu des joueurs. Elle ne leur sera révélée qu’au décollage.
+          </p>
+        </RuleBox>
+
+        <RuleBox title="Les sabotages" label="Règle">
+          <p>
+            À chaque retour au bastion, un personnage peut inspecter le navire. Effectuez en secret son jet de Perception, dont le DD est indiqué à la scène 5. En cas de réussite, il découvre le sabotage et un indice, et les ouvriers réparent les dégâts. Si le jet est manqué, même d’un seul point, notez une avarie secrète. S’il manque de 1 à 4 points, le personnage sent que quelque chose ne va pas, sans pouvoir dire quoi. S’il en manque 5 ou plus, tout lui paraît normal.
+          </p>
+          <p>
+            Rappelez cette possibilité aux joueurs, car le sabotage passe inaperçu si personne n’inspecte le navire. Le groupe peut aussi dépenser 1 cran pour fouiller tout le chantier, ce qui révèle le sabotage et son indice sans jet. Un personnage qui renonce à une expédition pour surveiller la cale ne peut rien empêcher au milieu de quarante ouvriers, mais il obtient un bonus de +2 au jet d’inspection suivant.
+          </p>
+          <p>
+            Le premier jet d’inspection bénéficie d’un bonus de +2 si le groupe a pris la sacoche de Vaelor au scénario 10, car elle contient un billet écrit par le saboteur. Il subit un malus de -2 si vous avez renoncé à cocher un troisième cran pendant ce scénario, ce qui signifie que les ouvriers sont épuisés.
+          </p>
+          <p>
+            Les sabotages cessent dès que Lucan est capturé, mort ou en fuite.
+          </p>
+        </RuleBox>
+
+        <RuleBox title="Réussites et échecs" label="Règle">
+          <p>
+            À l’exception des inspections, un jet n’est un échec que s’il manque au moins 5 points pour atteindre le DD. S’il en manque de 1 à 4, l’action réussit, mais entraîne une complication mineure de votre choix.
+          </p>
+        </RuleBox>
+
+        <BookHeading>Les indices</BookHeading>
         <p>
-          Il obéit à l’espion <Pnj slug="agent-vaelor">Vaelor</Pnj>, qui suit les personnages depuis le scénario 4 pour le Thalmor, le parti au pouvoir chez les Hauts-Elfes. (Si Vaelor est mort, son successeur a repris son nom.) Lucan ouvre tout le courrier du chantier, le recopie pour l’espion et le recachette. Il voulait brûler le navire, et Vaelor le lui a interdit sans explication.
+          Le tableau suivant réunit tous les indices qui désignent Lucan. Les joueurs n’ont pas besoin de les découvrir tous pour l’accuser.
         </p>
-        <p>
-          L’ordre vient de l’archimage Vaelion Sul, le grand ennemi de la campagne. Lui aussi veut la machine de la lune, et il lui faut pour cela un petit cristal que possède le groupe. Il préfère que les personnages le lui apportent là-haut, dans un navire trop abîmé pour le retour. Ses généraux ignorent ce plan. Leur armée cherche le navire pour le détruire, et l’archimage compte sur l’espion pour la retarder. Les deux noms se ressemblent, alors dites toujours « l’espion » et « l’archimage ».
-        </p>
-        <p>
-          Lucan est gaucher et s’en cache, car l’espion conserve des billets de sa main. Devant témoins, il écrit de la main droite, d’une belle écriture bien droite. Seul, il reprend la gauche, et presque tous les indices de ce scénario viennent de là.
-        </p>
+        <div className="table-wrap">
+          <table className="stat-table">
+            <thead>
+              <tr>
+                <th>Où</th>
+                <th>Indice</th>
+                <th>Ce qu’il révèle</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sacoche de Vaelor (scénario 10)</td>
+                <td>Un billet non signé, dont les lettres penchent vers la gauche, annonce une embauche au chantier.</td>
+                <td>Le complice de l’espion travaille au bastion.</td>
+              </tr>
+              <tr>
+                <td>La cale (scène 1)</td>
+                <td>Lucan attrape un marteau au vol, de la main gauche.</td>
+                <td>Il est gaucher.</td>
+              </tr>
+              <tr>
+                <td>La cale (scène 1)</td>
+                <td>Personne n’entre dans la cale sans avoir été embauché par Caeso.</td>
+                <td>Le saboteur fait partie du chantier.</td>
+              </tr>
+              <tr>
+                <td>Vilverin (scène 2)</td>
+                <td>La fausse lettre est couverte d’une écriture penchée vers la gauche.</td>
+                <td>Son auteur est gaucher et connaissait la destination du groupe.</td>
+              </tr>
+              <tr>
+                <td>Le Marais noir (scène 4)</td>
+                <td>L’arbre évoque un homme souriant qui tient sa plume de la mauvaise main.</td>
+                <td>Le traître est aimable et gaucher.</td>
+              </tr>
+              <tr>
+                <td>Conversation (scène 5)</td>
+                <td>Lucan est le seul à demander où le groupe se rendra ensuite.</td>
+                <td>Il cherche à connaître ses déplacements.</td>
+              </tr>
+              <tr>
+                <td>Premier sabotage (scène 5)</td>
+                <td>La lime est raccrochée à l’envers des autres outils.</td>
+                <td>Un gaucher s’en est servi.</td>
+              </tr>
+              <tr>
+                <td>Deuxième sabotage (scène 5)</td>
+                <td>La dernière ligne du registre des entrées est tachée d’encre.</td>
+                <td>Un gaucher a traîné la main sur l’encre fraîche.</td>
+              </tr>
+              <tr>
+                <td>Troisième sabotage (scène 5)</td>
+                <td>Le coup de pinceau part de la droite.</td>
+                <td>Un gaucher a peint le signe.</td>
+              </tr>
+              <tr>
+                <td>Troisième retour (scène 5)</td>
+                <td>Lucan attrape une corde de la main gauche.</td>
+                <td>Il est gaucher.</td>
+              </tr>
+              <tr>
+                <td>Helvion ou Silene (scène 6)</td>
+                <td>Des outils sont rangés à l’envers depuis dix jours, et le courrier est ouvert avant d’être distribué.</td>
+                <td>Le traître est arrivé récemment. Lucan reçoit le courrier.</td>
+              </tr>
+              <tr>
+                <td>Étiquettes des caisses (scène 6)</td>
+                <td>Les corrections de Lucan penchent vers la gauche.</td>
+                <td>Leur écriture est celle de la fausse lettre.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </BookSection>
 
-      <BookSection title="Les trois pièces qui manquent">
+      <BookSection title="1. La cale">
         <p>
-          Quatre jours après le conseil du scénario 10, Irius Quill, le savant responsable du chantier, fait appeler les personnages. Ils traversent la cour du bastion, leur forteresse, et descendent dans l’immense cave où l’on répare le navire. Tout le monde l’appelle la cale. Lisez ce texte.
+          Le scénario commence quatre jours après le conseil du scénario 10. Le savant Irius Quill fait appeler les personnages dans la vaste cave où l’on répare le navire, que tout le monde nomme la cale. Lorsqu’ils descendent l’escalier, lisez ou paraphrasez le texte suivant.
         </p>
         <ALire>
           <p>
-            Avant même le bas de l’escalier, vous sentez l’huile chaude et la soupe brûlée. Le navire est toujours suspendu à ses chaînes, mais on a gratté la vase, et sa vieille coque a la couleur du miel. Autour, des dizaines d’ouvriers cognent, scient et s’engueulent en trois langues.
+            Une odeur d’huile chaude et de soupe brûlée remonte de l’escalier. En bas, un navire pend à de lourdes chaînes, entre deux échafaudages. Sa coque, débarrassée de sa vase, a pris une teinte de miel. Des dizaines d’ouvriers la martèlent et s’interpellent en trois langues.
           </p>
           <p>
-            Une lumière bleue sort d’une trappe ouverte, au milieu du pont. Un apprenti la traverse avec son seau, frissonne et jure qu’il a senti de la neige. Sur le mur du fond, sous deux lunes peintes, des traits de craie comptent les jours avant le départ. Quatre sont déjà effacés.
+            Une lueur bleue s’échappe d’une trappe ouverte au milieu du pont, et l’air qui l’entoure sent la neige. Sur le mur du fond, quelqu’un a peint deux lunes. Au-dessous, des traits de craie comptent les jours. Les quatre premiers sont effacés.
           </p>
         </ALire>
         <Plan id="act-iii/dawn-of-cyrodiil" cle="cale" />
         <p>
-          Sur la coque, on peut lire « l’Espoir de Cyrodiil » en lettres toutes fraîches. <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, le secrétaire de la légate Serena, embauche les ouvriers, commande les vivres et tient le courrier. Un formulaire exigeait le nom du navire, et Caeso ne supporte pas les lignes vides. Les charpentiers se sont moqués de lui pendant deux jours, puis ils ont sorti les pinceaux.
-        </p>
-        <p>
-          <Pnj slug="mananaut-savant-irius-quill">Irius</Pnj> arrive, un rouleau de plans sous chaque bras. Il étudie depuis vingt ans les Mananautes, les explorateurs lunaires de l’ancien Empire, et n’avait jamais commandé personne avant ce chantier. Il remercie les ouvriers pour chaque clou, et ils l’adorent. Depuis la lettre de menace du scénario 10, il voit des espions partout. Il pousse le groupe dans la trappe lumineuse, la referme et cherche une table pour ses plans. Comme il n’y en a pas, il les confie au personnage le plus proche.
-        </p>
-        <p>
-          « Pardon. Voilà. Il volera, j’en suis à peu près sûr. Pour qu’il vole longtemps, il me faut une bride, un anneau dwemer qu’on referme autour du cœur. Sinon, il chauffe jusqu’à tout brûler. L’Empire en garde une à Vilverin. Caeso a écrit au gardien. »
-        </p>
-        <p>
-          « Il me faut aussi une carte du ciel. D’ici, la lune, je vous la montre du doigt. De là-haut, je ne saurai même plus où est le bas. On en conservait une sous la Cité impériale, dans la vieille bibliothèque. »
-        </p>
-        <p>
-          Il vérifie la trappe et baisse la voix. « Et six plaques de verre de garde. C’est un verre enchanté qui retiendra l’air autour du pont. Le Synode en a caché au Marais noir. Trois jours pour y aller, trois pour revenir, je suis désolé. Le Marais noir, je n’en ai parlé qu’à vous. »
-        </p>
-        <p>
-          Si on lui demande pourquoi l’Empire n’envoie pas ses soldats, il a l’air encore plus désolé. « Ils sont tous sur la route du géant. Il me reste des charpentiers, et sans charpentiers, je n’ai plus de navire. »
-        </p>
-        <p>
-          Retenez que Lucan connaît la destination de Vilverin, grâce au courrier de Caeso, et qu’il ignore tout du Marais noir.
+          Les traits de craie indiquent les jours qui restent avant le départ. Le nom de l’Espoir de Cyrodiil vient d’être peint sur la coque. Il a été choisi par <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, le secrétaire de la légate Serena, qui devait en inscrire un sur un formulaire. Caeso embauche les ouvriers, commande les vivres et tient le courrier du chantier. Si les personnages réclament des gardes, il en a déjà posté deux à la porte, jour et nuit, et leur assure que personne n’entre sans avoir été embauché par ses soins.
         </p>
 
-        <BookHeading>Les deux pierres bleues chantent</BookHeading>
+        <BookHeading>Les trois pièces</BookHeading>
         <p>
-          Dans le ventre du navire, la lumière vient du « cœur », la grosse pierre d’éthérium rapportée d’Anvil. Ce cristal magique très rare fera voler le navire. La <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj> est assise à côté, un coffret de plomb sur les genoux. Cette mage appartient au Synode, une des deux grandes écoles de magie de l’Empire. Elle ne croit plus aux serrures depuis la lettre de menace, et dort avec le coffret.
+          <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> dirige le chantier. Il étudie depuis vingt ans les Mananautes, les explorateurs lunaires de l’ancien Empire, et les ouvriers l’adorent parce qu’il les remercie pour chaque clou posé. Depuis la lettre de menace du scénario 10, il craint les espions. Il entraîne donc les personnages sous le pont et referme la trappe avant de leur décrire les trois pièces qui manquent. Il confie ses plans au personnage le plus proche.
         </p>
         <p>
-          Dedans, il y a « le fragment », le petit cristal bleu trouvé au scénario 6, gros comme le pouce. C’est lui qui réveillera la machine de la lune. Puisque la trappe est fermée, Calara soulève le couvercle pour montrer au groupe qu’il est intact. Le cœur lui répond aussitôt. La grosse pierre chante très grave, la petite très aigu, et les plans tremblent dans les bras du personnage qui les porte. Calara referme le coffret d’un coup sec et tend l’oreille vers la trappe. Soignez ce moment, car les joueurs réentendront ce chant sur la lune.
+          <strong>La bride.</strong> Cet anneau dwemer se referme autour du cœur du navire et l’empêche de chauffer jusqu’à prendre feu. L’Empire en conserve une à Vilverin, et Caeso a écrit au gardien pour annoncer la venue du groupe.
         </p>
         <p>
-          Elle confie le coffret aux personnages s’ils le réclament, mais elle le reprend avant chaque voyage. Le fragment ne quitte pas le bastion avant le départ.
+          <strong>La carte du ciel.</strong> Elle est indispensable pour s’orienter dans le Vide, l’espace noir qui sépare le monde des lunes. Il en reste une dans une ancienne bibliothèque, sous la Cité impériale.
+        </p>
+        <p>
+          <strong>Le verre de garde.</strong> Six plaques de ce verre enchanté retiendront l’air autour du pont. Le Synode, l’une des deux grandes écoles de magie de l’Empire, en a caché dans le Marais noir, à trois jours de voyage. Irius n’a parlé de cette destination qu’aux personnages.
+        </p>
+        <p>
+          Lucan, qui lit le courrier de Caeso, connaît donc la destination de Vilverin, mais ignore tout du Marais noir. Si les personnages demandent pourquoi l’Empire n’envoie pas ses soldats, Irius répond que tous sont partis barrer la route au Numidium et qu’il ne lui reste que des charpentiers.
         </p>
 
-        <BookHeading>Par où commencer</BookHeading>
+        <BookHeading>Le cœur et le fragment</BookHeading>
         <p>
-          Laissez les joueurs choisir leur premier voyage. Pour cela, ils doivent connaître le prix de chacun. Posez donc sur la table l’horloge du scénario 10.
+          La lumière bleue provient du cœur, la grosse pierre d’éthérium rapportée d’Anvil, qui fera voler le navire. La <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj>, une mage du Synode, veille à côté. Elle garde sur elle, dans un coffret de plomb, le fragment que le groupe a trouvé au scénario 6 et qui doit réveiller la machine de la lune. Elle ne se fie plus aux serrures et dort avec le coffret.
         </p>
-        <RuleBox title="L’horloge de l’armée ennemie" label="Règle">
-          <p>
-            Ce cercle de huit cases suit l’approche de l’armée. Gardez les cases déjà cochées. Si le groupe a conservé la lettre de la messagère Livia, qui permettait d’égarer l’ennemi, il a neuf cases. Chacune représente environ deux jours.
-          </p>
-          <p>
-            <strong>Avant de commencer.</strong> Effacez une case si le groupe garde au moins deux alliés du scénario 8. Cochez-en une s’il s’est fâché avec le propriétaire du bastion.
-          </p>
-          <ul>
-            <li>Vilverin coûte 1 case.</li>
-            <li>La bibliothèque coûte 1 case.</li>
-            <li>Le Marais noir, très loin, en coûte 3.</li>
-            <li>Deux jours de repos ou une fouille complète du chantier coûtent 1 case.</li>
-          </ul>
-          <p>
-            <strong>À la dernière case.</strong> L’armée encercle le bastion. Le navire subit aussitôt une avarie, et il décollera sous les flèches. Silene, l’espionne du groupe, a trouvé un passage secret, et les voyages restants se font de nuit. Ne cochez plus rien.
-          </p>
-          <p>
-            <strong>Exception.</strong> Si la flotte impériale est partie attaquer Alinor, la capitale des Hauts-Elfes, au scénario 10, leur armée est rentrée la défendre. L’horloge pleine n’a alors aucun effet.
-          </p>
-        </RuleBox>
-        <Autrement titre="Si les joueurs veulent se séparer">
-          <p>
-            Vilverin et la bibliothèque sont voisines de la capitale. Deux petits groupes peuvent y aller en même temps pour une seule case, avec moins de bras en cas de combat. Jouez un voyage puis l’autre, le premier sabotage le soir du retour et le deuxième le lendemain matin. Pour le Marais noir, conseillez franchement d’y aller au complet.
-          </p>
-        </Autrement>
-        <Autrement titre="Si le groupe renonce à une pièce">
-          <p>
-            Caeso envoie quelqu’un à sa place. Le voyage coûte autant de cases, la pièce revient cassée et le navire subit une avarie.
-          </p>
-        </Autrement>
+        <p>
+          Calara soulève le couvercle pour montrer aux personnages que le fragment est intact. Le cœur émet aussitôt une note très grave, le fragment lui répond par une note très aiguë, et les plans d’Irius se mettent à trembler. Elle referme le coffret et vérifie que personne n’écoute derrière la trappe. Décrivez ce chant avec précision, car les personnages l’entendront de nouveau sur Masser.
+        </p>
+        <p>
+          Calara remet le coffret aux personnages s’ils le réclament, mais le reprend avant chaque expédition. Le fragment ne quitte pas le bastion avant le départ.
+        </p>
 
-        <BookHeading>Trois personnes que les joueurs vont soupçonner</BookHeading>
+        <BookHeading>Les suspects</BookHeading>
         <p>
-          Avant le départ, laissez les personnages flâner dans la cale. Ils y croisent trois personnes un peu louches, dont une seule est coupable.
+          Avant la première expédition, laissez les personnages parcourir la cale. Ils y rencontrent trois personnes dont le comportement peut éveiller les soupçons.
         </p>
         <p>
-          <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, l’artificier du Synode, remonte les machines du navire. Ce grand costaud aux mains noires répond aux bonjours par des grognements. La nuit, il redescend seul démonter des pièces posées dans la journée, et il refuse de s’expliquer. Il est innocent et droitier. Montrez-le en train de signer un reçu.
+          <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, l’artificier du Synode, remonte les machines du navire. Cet homme massif et bourru redescend seul la nuit pour démonter des pièces posées dans la journée, et refuse de s’en expliquer. Il est innocent. Montrez-le en train de signer un reçu de la main droite.
         </p>
         <p>
-          <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, l’espionne du Collège des Murmures, l’école rivale du Synode, rôde dans la cale en pleine nuit et ne signe jamais le registre des entrées. Elle aussi est innocente. Elle a deviné qu’il y avait un traître et elle le cherche en secret, car elle soupçonne même les personnages. Elle et Calara respectent leur trêve sans s’adresser la parole. Leurs messages passent par Helvion, qui pose ses outils en soupirant pour aller les répéter.
+          <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj> est l’espionne du Collège des Murmures, l’école rivale du Synode. Elle rôde dans la cale la nuit et ne signe jamais le registre des entrées. Elle est innocente, elle aussi. Elle a deviné la présence d’un traître et le recherche en secret, sans exclure les personnages de ses soupçons. Calara et elle respectent leur trêve, mais ne se parlent plus que par l’intermédiaire d’Helvion.
         </p>
         <p>
-          Lucan, le coupable, vient saluer le groupe de lui-même. À quarante ans passés, bien coiffé, il reste propre au milieu des ouvriers couverts d’huile, connaît tous les prénoms et demande des nouvelles des enfants.
+          Lucan Meroval, le coupable, vient de lui-même saluer le groupe. C’est un homme de plus de quarante ans, soigné et souriant, qui connaît le prénom de chaque ouvrier. Il a fait préparer des draps propres pour les personnages et leur propose de contrôler lui-même les pièces qu’ils rapporteront. Helvion réplique qu’elles passeront d’abord entre ses mains.
         </p>
         <p>
-          « Vous devez être épuisés. Il y a des draps propres dans vos chambres. Et quand vous aurez vos pièces, apportez-les-moi directement, je les contrôlerai moi-même. »
+          Pendant cette conversation, un ouvrier laisse échapper un marteau du haut de l’échafaudage. Lucan le rattrape au vol de la main gauche et le lui rend. Mentionnez ce geste une seule fois, sans insister.
+        </p>
+
+        <BookHeading>Choisir une expédition</BookHeading>
+        <p>
+          Placez l’horloge devant les joueurs, indiquez le coût de chaque expédition et laissez-les choisir la première.
         </p>
         <p>
-          « Elles passent d’abord par moi », grogne Helvion.
+          Vilverin et la bibliothèque sont toutes deux proches de la capitale. Si le groupe se sépare, il peut visiter les deux lieux pour 1 seul cran, au risque de se trouver en infériorité lors d’un combat. Jouez les deux expéditions l’une après l’autre, puis placez le premier sabotage le soir du retour et le deuxième le lendemain matin. Déconseillez clairement aux joueurs de se séparer pour le Marais noir.
         </p>
         <p>
-          « Avec votre dos, maître Sarn ? Laissez, je vous les descendrai. »
-        </p>
-        <p>
-          Un ouvrier crie « Attention ! » du haut de l’échafaudage et lâche un marteau. Lucan l’attrape au vol, de la main gauche, et le lui rend en plaisantant. Décrivez ce geste une seule fois, puis enchaînez sur le départ.
-        </p>
-        <p>
-          Si les joueurs réclament des gardes autour du navire, Caeso en a déjà mis. « Deux à la porte, jour et nuit. Ils contrôlent tous les laissez-passer. Personne n’entre sans que je l’aie embauché. » Il s’en félicite, sans voir ce que cela veut dire.
+          Si les personnages renoncent à une pièce, Caeso envoie quelqu’un la chercher. L’expédition coûte le même nombre de crans, mais la pièce revient abîmée et le navire subit une avarie.
         </p>
       </BookSection>
 
-      <BookSection title="Premier voyage à Vilverin">
+      <BookSection title="2. Vilverin">
         <p>
-          Les trois voyages suivent ici l’ordre le plus courant, et les vôtres peuvent en prendre un autre. Celui-ci coûte une case et permet de trouver la bride, l’anneau qui empêchera le cœur de chauffer.
+          Cette expédition coûte 1 cran et permet d’obtenir la bride. Vilverin se dresse sur la rive du lac Rumare, qui entoure la capitale. La ruine a été bâtie il y a des milliers d’années par les Ayléides, des elfes qui réduisaient les humains en esclavage et enfermaient la lumière des étoiles dans des cristaux. Une révolte les a chassés, mais leurs cristaux brillent toujours. L’Empire y entrepose ses objets dangereux.
         </p>
         <p>
-          Vilverin est une ruine au bord du lac Rumare, autour de la capitale. Les Ayléides, des elfes qui réduisaient les humains en esclavage, l’ont bâtie il y a des milliers d’années. Pour eux, la magie tombait des étoiles, et ils emprisonnaient cette lumière dans des cristaux. Leurs esclaves se sont révoltés, les Ayléides ont disparu, et les cristaux brillent encore. L’Empire entrepose là ses objets dangereux.
-        </p>
-        <p>
-          Un escalier descend entre de vieilles colonnes jusqu’au poste de garde. Une grille sépare le poste de la réserve, encombrée de caisses, avec un puits dans un coin. Au fond, une arche mène à la salle blanche, la partie la plus ancienne, où dort la bride.
+          Un escalier descend jusqu’au poste de garde. Une grille le sépare de la réserve, une salle encombrée de caisses dont un angle est occupé par un puits. Au fond, une arche s’ouvre sur la salle blanche, la partie la plus ancienne de la ruine, où se trouve la bride.
         </p>
         <Plan id="act-iii/dawn-of-cyrodiil" cle="vilverin" />
 
-        <BookHeading>Le gardien a reçu deux lettres contraires</BookHeading>
+        <BookHeading>Le gardien</BookHeading>
         <p>
-          <Pnj slug="vault-warden-hestor-valens">Hestor Valens</Pnj>, soixante ans, garde le dépôt depuis dix-neuf ans avec deux jeunes recrues qui s’ennuient. Il note tout dans son registre, même la pluie. Aujourd’hui, il a mal dormi. Il fait asseoir le groupe et aligne deux feuilles sur la table.
+          <Pnj slug="vault-warden-hestor-valens">Hestor Valens</Pnj>, un homme scrupuleux de soixante ans, garde le dépôt depuis dix-neuf ans avec l’aide de deux jeunes recrues. Il a reçu deux lettres officielles, revêtues du même sceau. La première, envoyée par Caeso, lui ordonne de remettre la bride aux personnages. La seconde lui ordonne de noter leurs noms et de les renvoyer. C’est un faux rédigé par Lucan, qui veut les retarder pour que les ouvriers doivent ensuite se hâter.
         </p>
         <p>
-          « Caisse quarante et un. Cette lettre-ci m’ordonne de vous la donner. Celle-là m’ordonne de noter vos noms et de vous renvoyer chez vous. Les deux ont le sceau. J’ai relu le règlement cette nuit, du début à la fin, et il ne dit rien. Alors je vous le demande. À ma place, laquelle est-ce que vous jetteriez ? »
+          Hestor craint de perdre son poste s’il se trompe. Le règlement ne prévoyant rien, il pose les deux lettres sur la table et demande sincèrement conseil aux personnages. « À ma place, laquelle jetteriez-vous ? »
         </p>
         <p>
-          Il attend vraiment leur réponse, car une erreur lui coûterait sa place, la seule qu’il ait jamais eue. La première lettre est de Caeso. La seconde est un faux de Lucan, destiné à retarder le groupe pour que les ouvriers bâclent ensuite les réparations.
+          Un personnage peut le convaincre en réussissant un jet de Discours DD 14. L’ordre signé par le <Pnj slug="captain-olvar-reet">capitaine Olvar</Pnj> au scénario 9 donne un bonus de +2, de même que la signature de la légate Serena si elle est l’alliée du groupe. Hestor ouvre alors la grille et remet la fausse lettre aux personnages. En cas d’échec, il cède aussi, mais exige d’assister à l’enlèvement de la bride. Il accompagne le groupe dans la salle blanche, bien qu’il ne sache pas se battre, et ne donne la fausse lettre qu’au retour.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Convaincre Hestor',
-              test: 'Discours DD 14',
-              suite: 'Soulagé, il ouvre la grille et abandonne la fausse lettre au groupe. L’ordre signé par le capitaine Olvar à Anvil, au scénario 9, donne +2, tout comme la signature de la légate Serena si elle est une alliée.',
-              rate: 'il cède, mais il tient à voir partir la bride de ses yeux. Il accompagne le groupe dans la salle blanche sans savoir se battre, et donne la fausse lettre au retour.'
-            },
-            {
-              quoi: 'Prouver que la seconde lettre est fausse',
-              test: 'Savoir (politique) ou Perception DD 13',
-              suite: 'Hestor ouvre la grille et donne le faux, soulagé de ne plus voir qu’une seule feuille sur sa table. L’ordre d’Olvar donne +2, puisqu’on peut comparer les sceaux.',
-              rate: 'une recrue part vérifier à la Cité impériale. Cochez 1 case. À son retour, Hestor s’excuse, ouvre la grille et donne la fausse lettre.'
-            },
-            {
-              quoi: 'Entrer sans passer par lui',
-              prix: '1 case',
-              suite: 'Une galerie inondée relie le lac au puits de la réserve, et on la traverse à la nage, sans jet. Hestor découvre les traces d’eau et porte plainte, ce qui occupe Caeso deux jours. Le groupe ne verra jamais la fausse lettre.'
-            },
-            {
-              quoi: 'Prendre les clés de force',
-              prix: '1 case',
-              suite: 'Hestor et ses recrues lèvent les mains. Sa plainte arrive au bastion avant le groupe, et Caeso perd deux jours à calmer la Légion.'
-            }
-          ]}
-        />
         <p>
-          La fausse lettre est écrite de la vraie main de Lucan, et ses lettres penchent vers la gauche. Décrivez-le à qui la regarde de près, sans donner de nom. En rangeant ses clés, Hestor pose la bonne question. « Et chez vous, qui savait que vous viendriez ? »
+          Il est également possible de prouver que la seconde lettre est un faux, avec un jet de Savoir (politique) ou de Perception DD 13. L’ordre d’Olvar donne là aussi un bonus de +2, puisqu’il permet de comparer les sceaux. Hestor ouvre la grille et remet le faux au groupe. En cas d’échec, il envoie une recrue se renseigner à la Cité impériale, ce qui coûte 1 cran. À son retour, il présente ses excuses, ouvre la grille et donne la fausse lettre.
+        </p>
+        <p>
+          Les personnages peuvent se passer de son accord. Une galerie inondée relie le lac au puits de la réserve et se traverse à la nage, sans jet. Hestor découvre ensuite les traces d’eau et porte plainte. Caeso perd deux jours à régler l’affaire, ce qui coûte 1 cran, et le groupe ne voit jamais la fausse lettre. S’ils prennent les clés de force, Hestor et ses recrues se rendent sans combattre. Leur plainte parvient au bastion avant le groupe et coûte également 1 cran.
         </p>
 
-        <BookHeading>Des morts dorment dans la salle blanche</BookHeading>
-        <p>Quand les personnages passent l’arche, lisez ce texte.</p>
+        <BookHeading>La fausse lettre</BookHeading>
+        <p>
+          Lucan l’a rédigée de sa véritable main. Un personnage qui l’examine de près remarque que toutes les lettres penchent vers la gauche. En rangeant ses clés, Hestor demande au groupe qui, au bastion, était informé de sa venue.
+        </p>
+
+        <BookHeading>La salle blanche</BookHeading>
+        <p>Lorsque les personnages franchissent l’arche, lisez ou paraphrasez le texte suivant.</p>
         <ALire>
           <p>
-            La salle est longue, toute en pierre blanche, et il y fait clair comme sous la pleine lune. La lumière vient de cristaux bleutés fixés le long des murs. Entre deux cristaux, chaque fois, il y a une niche, et dans chaque niche un mort est couché, les bras le long du corps. Aucun n’est tombé en poussière.
+            Des cristaux bleutés éclairent une longue salle de pierre blanche avec la douceur d’un clair de lune. Des niches sont creusées entre eux, le long des murs. Dans chacune repose un mort aux bras allongés, que le temps n’a pas réduit en poussière.
           </p>
           <p>
-            Tout au fond, un coffret de cuivre est posé sur un socle. Des fils en sortent, courent sur le sol et montent jusqu’aux cristaux. Un gravier roule de l’arche et touche l’un d’eux. La lumière baisse. À votre gauche, une main se referme.
+            À l’autre bout de la salle, un coffret de cuivre est posé sur un socle. Des fils en partent, courent sur les dalles et rejoignent les cristaux. Un gravier roule contre l’un d’eux, et la lumière faiblit. Dans la niche la plus proche, une main se referme, puis se rouvre lorsque la clarté revient.
           </p>
         </ALire>
         <Plan id="act-iii/dawn-of-cyrodiil" cle="salle-blanche" />
         <p>
-          Une seconde plus tard, la lumière revient et la main se rouvre. Expliquez clairement le danger aux joueurs. Ces morts, un par personnage, gardent la salle et dorment tant qu’il fait clair. La bride est dans le coffret, verrouillé par les mêmes fils. Au moindre faux mouvement, les cristaux s’éteindront.
+          La bride se trouve dans le coffret, que les fils maintiennent verrouillé. Les morts, un par personnage, gardent la salle et restent endormis tant qu’elle est éclairée. Ils ne franchissent jamais l’arche. Expliquez clairement aux joueurs qu’une fausse manœuvre éteindra les cristaux.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Débrancher les fils dans le bon ordre',
-              test: 'Savoir (Ayléides ou Dwemers) ou Altération DD 14',
-              suite: 'Les cristaux restent allumés. Le groupe ressort avec la bride, sur la pointe des pieds.',
-              rate: 'le noir tombe d’un coup, et les morts se dressent devant l’arche. C’est un combat.'
-            },
-            {
-              quoi: 'Éclairer la salle par magie',
-              prix: '3 de Magie',
-              suite: 'Un sort de lumière remplace les cristaux pendant dix minutes, largement assez pour emporter le coffret.'
-            },
-            {
-              quoi: 'Éclairer les niches avec des torches',
-              suite: 'La flamme d’une torche endort le mort le plus proche. Il faut un personnage devant chaque niche et un autre au coffret, donc un mort se réveille. Le groupe le bat ou le sème avant l’arche.'
-            },
-            {
-              quoi: 'Arracher le coffret et courir',
-              test: 'Athlétisme DD 12 pour chacun',
-              suite: 'Les morts se dressent dans le noir, entre le groupe et l’arche, et le personnage se faufile entre eux. Ils ne franchissent jamais l’arche.',
-              rate: 'une lame le touche au passage, pour 1d8 dégâts, mais il passe.'
-            }
-          ]}
-        />
-        <Autrement titre="Si tout le groupe tombe au combat">
-          <p>
-            Les cristaux se rallument, les morts se recouchent, et Hestor tire les blessés dehors avec ses recrues. En les soignant, il trouve la bride dans un poing serré, et la note dans son registre comme « sortie ». Cochez 1 case de convalescence.
-          </p>
-        </Autrement>
+        <p>
+          Débrancher les fils dans le bon ordre demande un jet de Savoir (Ayléides ou Dwemers) ou d’Altération DD 14. En cas de réussite, les cristaux restent allumés et le groupe emporte la bride sans combattre. En cas d’échec, la salle est plongée dans le noir, et les morts se lèvent et attaquent en barrant l’accès à l’arche.
+        </p>
+        <p>
+          Un personnage peut aussi dépenser 3 points de Magie pour lancer un sort de lumière. Celui-ci remplace les cristaux pendant dix minutes, ce qui suffit pour emporter le coffret.
+        </p>
+        <p>
+          La flamme d’une torche maintient endormi le mort le plus proche. Il faut toutefois un porteur devant chaque niche et une personne au coffret, de sorte qu’un mort se réveille. Le groupe doit le vaincre ou le distancer jusqu’à l’arche.
+        </p>
+        <p>
+          Enfin, les personnages peuvent arracher le coffret et courir. Les morts se dressent dans le noir entre eux et la sortie, et chacun doit effectuer un jet d’Athlétisme DD 12. En cas d’échec, le personnage passe malgré tout, mais une lame lui inflige 1d8 dégâts.
+        </p>
+
+        <BookHeading>En cas de défaite</BookHeading>
+        <p>
+          Si les morts l’emportent, les cristaux se rallument et ils regagnent leurs niches. Hestor et ses recrues sortent les blessés de la salle. Il trouve la bride dans la main de l’un d’eux et l’inscrit comme sortie du dépôt. La convalescence du groupe coûte 1 cran.
+        </p>
       </BookSection>
 
-      <BookSection title="Premier retour au bastion">
+      <BookSection title="3. La bibliothèque">
         <p>
-          Pendant que les ouvriers montent la pièce, Caeso apporte les nouvelles du Numidium, en marche vers la Cité impériale. Sur son passage, plusieurs histoires du monde se mélangent, et les survivants n’ont plus les mêmes souvenirs.
-        </p>
-        <p>
-          « Il a traversé un bourg de la Côte d’Or. Une moitié des habitants m’écrit que le bourg est en miettes, et l’autre moitié me demande de quoi je parle. Ils y dorment encore. » Caeso montre sa liste, divisée en deux colonnes. « Je les inscris où, moi ? Avec les morts ou avec les vivants ? »
-        </p>
-        <p>
-          Si la messagère Livia a survécu au scénario 10, c’est ce soir qu’elle arrive au bastion. On la trouve dans la cour, assise sur une caisse, en train de perdre aux cartes contre trois charpentiers. Elle triche toujours aussi mal.
-        </p>
-        <p>
-          Vient ensuite la question du navire. Expliquez aux joueurs la règle de la Coque, puis demandez qui descend l’inspecter.
-        </p>
-        <RuleBox title="La Coque du navire" label="Règle">
-          <p>
-            La Coque mesure la solidité du navire. Elle commence à 6, et chaque avarie lui coûte 1 point, sans jamais la faire passer sous 2 avant le décollage. La traversée du scénario 12 l’abîmera encore, et il en faudra 2 à l’arrivée pour se poser sans casse.
-          </p>
-          <p>
-            <strong>Avant de commencer.</strong> Retirez 1 point pour chacun de ces ennuis : aucun allié au scénario 8, une grosse pierre fêlée au scénario 9, des ouvriers partis avec la flotte au scénario 10.
-          </p>
-          <p>
-            <strong>Les avaries secrètes.</strong> Les sabotages que personne n’a vus se notent sur une feuille cachée. Vous les révélerez au décollage.
-          </p>
-        </RuleBox>
-        <RuleBox title="Un sabotage à chaque retour" label="Règle">
-          <p>
-            À chaque retour, un personnage peut inspecter le navire avec un jet de Perception, que vous lancez en cachette. Rappelez-le aux joueurs, car sans inspection, le jet est raté d’office.
-          </p>
-          <ul>
-            <li><strong>Réussi.</strong> Le sabotage est découvert, réparé, et il livre un indice.</li>
-            <li><strong>Raté de moins de 5.</strong> Notez une avarie secrète. Le personnage sent que quelque chose cloche, sans trouver quoi.</li>
-            <li><strong>Raté de 5 ou plus.</strong> Notez une avarie secrète. Tout semble normal.</li>
-          </ul>
-          <p>
-            Pour 1 case, le groupe peut fouiller tout le chantier et trouver le sabotage et son indice sans jet. Un personnage peut aussi manquer un voyage pour surveiller la cale. Il n’empêche rien, au milieu de quarante ouvriers, mais il a +2 au jet suivant.
-          </p>
-          <p>
-            Les sabotages cessent dès que Lucan est pris, mort ou en fuite.
-          </p>
-        </RuleBox>
-        <p>
-          Lucan a limé une des pinces qui maintiennent le cœur. Elle a l’air solide, mais elle cassera en plein vol si personne ne la remplace.
-        </p>
-        <Choix
-          titre="Le premier sabotage"
-          options={[
-            {
-              quoi: 'Inspecter le navire',
-              test: 'Perception DD 12',
-              suite: 'Le personnage repère la fente, puis va voir le râtelier à outils. Toutes les poignées sont tournées du même côté, sauf celle de la lime, raccrochée par un gaucher.',
-              rate: 'notez une avarie secrète.'
-            }
-          ]}
-        />
-        <p>
-          Ce jet a +2 si le groupe a volé la sacoche de l’espion Vaelor au scénario 10, car il connaît l’écriture de son complice. Il a -2 si vous avez dû renoncer à cocher une troisième case ce jour-là, parce que les ouvriers sont épuisés.
-        </p>
-
-        <BookHeading>Parler aux suspects pendant l’inspection</BookHeading>
-        <p>
-          Pendant qu’un personnage inspecte, les autres peuvent interroger un suspect chacun. Proposez-le à tous les retours.
-        </p>
-        <Choix
-          titre="À qui parler ce soir"
-          options={[
-            {
-              quoi: 'À Helvion',
-              suite: 'Il est à genoux devant une lanterne et démonte une pièce posée l’après-midi. « Elle était de travers. Tenez-moi ça. » Il dit vrai. Si on lui demande pourquoi il travaille seul la nuit, il reprend sa pièce des mains du personnage et lui souhaite bonne nuit.'
-            },
-            {
-              quoi: 'À Silene',
-              suite: 'Elle est assise dans le noir, derrière une pile de planches. « Je digère. La cuisinière met trop de chou. Et toi, tu étais où, cet après-midi ? » Elle interroge le personnage plus qu’elle ne lui répond. Si on lui parle du registre, elle propose de le signer tout de suite, du nom qu’on voudra.'
-            },
-            {
-              quoi: 'À Lucan',
-              suite: 'Il s’inquiète pour Helvion. « Il descend toutes les nuits, le pauvre. Je n’en ai parlé à personne. » Puis il demande où part le groupe la prochaine fois, pour préparer les vivres. Il est le seul à poser la question. S’il apprend l’existence du Marais noir, deux soldats du Thalmor suivront le groupe là-bas.'
-            }
-          ]}
-        />
-      </BookSection>
-
-      <BookSection title="Deuxième voyage à la bibliothèque">
-        <p>
-          Ce voyage coûte une case et permet de rapporter la carte du ciel, indispensable pour s’orienter dans le Vide, l’espace noir entre le monde et les lunes.
-        </p>
-        <p>
-          La Cité impériale est célèbre pour ses prêtres de la Phalène, des moines qui lisent l’avenir dans les Parchemins des Anciens et en deviennent aveugles. Ils évitent de parler de l’autre bibliothèque, enfouie sous les caves, si vieille et si vaste que les archivistes l’ont abandonnée. Irius en a trouvé la porte il y a des années. Il est resté une heure en haut de l’escalier avec sa lampe, puis il est rentré chez lui.
+          Cette expédition coûte 1 cran et permet d’obtenir la carte du ciel. La Cité impériale est connue pour ses prêtres de la Phalène, des moines qui deviennent aveugles à force de lire l’avenir dans les Parchemins des Anciens. Une autre bibliothèque, plus ancienne, s’étend sous leurs caves. Les archivistes l’ont abandonnée et évitent d’en parler. Irius en a découvert la porte il y a des années, sans jamais oser descendre l’escalier.
         </p>
         <ALire>
           <p>
-            L’escalier tourne longtemps, et l’air sent de plus en plus le vieux papier. En bas, il y a un comptoir de bois, avec un encrier et un grand registre ouvert. Derrière, des étagères plus hautes que des maisons s’enfoncent dans le noir, de chaque côté d’une allée. Tout au bout, votre lampe fait briller la vitre d’un meuble.
+            Un long escalier en colimaçon s’enfonce dans une odeur de vieux papier. Il aboutit devant un comptoir de bois, où sont posés un encrier et un registre ouvert. Au-delà, des étagères hautes comme des maisons bordent une allée qui se perd dans l’obscurité. Tout au fond, la vitre d’un meuble renvoie la lueur de votre lampe.
           </p>
           <p>
-            Il n’y a pas un bruit. Puis une plume se lève toute seule et trempe dans l’encrier. Derrière le comptoir, vous commencez à distinguer un petit homme gris au col bien boutonné. On voit les étagères à travers lui, et il vous sourit.
+            Dans le silence, une plume se soulève et se trempe dans l’encre. Un petit homme gris au col boutonné apparaît peu à peu derrière le comptoir. Les étagères se voient à travers son corps. Il sourit.
           </p>
         </ALire>
         <Plan id="act-iii/dawn-of-cyrodiil" cle="bibliotheque" />
 
-        <BookHeading>Un fantôme inscrit les visiteurs</BookHeading>
+        <BookHeading>Le greffier</BookHeading>
         <p>
-          Ce petit fantôme était le greffier de la bibliothèque. Il est mort il y a des siècles, personne ne l’a remplacé, et il continue. Il n’a pas eu de visite depuis si longtemps qu’il cherche à retenir celle-ci.
+          Ce fantôme était le greffier de la bibliothèque. Personne ne l’a remplacé après sa mort, il y a des siècles, et il poursuit son travail. Il n’a pas reçu de visiteurs depuis si longtemps qu’il cherche à prolonger la rencontre. Avant de laisser entrer quiconque, il doit remplir les trois lignes de son registre : le nom, le métier, et ce que le visiteur voudrait réparer dans sa vie. Si on lui en demande la raison, il répond qu’il n’a pas choisi ces questions, mais qu’il n’a jamais laissé une ligne vide.
         </p>
         <p>
-          « Votre nom, je vous prie. Votre métier. » Il écrit avec application, puis il relève la tête. « Et qu’est-ce que vous voudriez réparer dans votre vie ? Une dispute, une faute, ce que vous voulez. »
+          Interrogez les joueurs l’un après l’autre et notez leurs réponses, qui serviront dans l’épilogue du scénario 15. Un personnage qui dit la vérité obtient un bonus de +2 à un jet de Sang-froid de son choix sur Masser.
         </p>
         <p>
-          Si on lui demande en quoi ça le regarde, il tourne le registre pour montrer la page. « Il y a trois lignes. Le nom, le métier, et ça. Je n’ai pas décidé des lignes. Mais je n’en ai jamais laissé une vide. »
+          Mentir demande un jet de Discours DD 14. En cas de réussite, le greffier inscrit la réponse sans rien remarquer. En cas d’échec, il consigne le mensonge et confisque la voix du menteur, qui reste muet jusqu’au lendemain. Un personnage qui refuse de répondre ne peut pas entrer et doit attendre les autres en haut de l’escalier.
         </p>
         <p>
-          Interrogez chaque joueur l’un après l’autre, sans le presser, et notez les réponses pour l’épilogue du scénario 15. Une fois tout le monde inscrit, le fantôme sort une petite clé, remonte l’allée jusqu’au meuble vitré et rapporte la carte.
+          Une fois les visiteurs inscrits, le greffier ouvre le meuble vitré avec une petite clé et remet la carte au groupe.
         </p>
-        <Choix
-          titre="Répondre au fantôme"
-          options={[
-            {
-              quoi: 'Dire la vérité',
-              suite: 'Le personnage est soulagé d’en avoir parlé. Il gagne +2 à un jet de Sang-froid de son choix, sur la lune.'
-            },
-            {
-              quoi: 'Mentir',
-              test: 'Discours DD 14',
-              suite: 'La plume court sur le papier, et le fantôme passe au suivant.',
-              rate: 'la plume s’arrête. Le fantôme inscrit le mensonge et confisque la voix du menteur, muet jusqu’au lendemain.'
-            },
-            {
-              quoi: 'Ne pas répondre',
-              suite: 'Le fantôme est désolé, mais le règlement interdit l’entrée aux visiteurs non inscrits. Le personnage attend les autres en haut de l’escalier.'
-            },
-            {
-              quoi: 'Casser la serrure du meuble',
-              suite: 'C’est le seul recours si personne ne répond. Un mort par personnage surgit des étagères pour défendre les livres. Pendant le combat, la carte se déchire, et le navire sera plus dur à piloter au scénario 12.'
-            }
-          ]}
-        />
-        <Autrement titre="Si les morts gagnent le combat">
-          <p>
-            Ils s’arrêtent au comptoir. Le fantôme pousse les blessés dans l’escalier, avec les morceaux de la carte, et les prie de revenir un jour où ils seront plus calmes.
-          </p>
-        </Autrement>
 
-        <BookHeading>La carte montre un cratère cerclé d’or</BookHeading>
+        <BookHeading>Forcer le meuble</BookHeading>
         <p>
-          Masser y est dessinée à la plume, et chaque cratère porte un nom. À côté du seul qui soit cerclé d’or, on lit « le Pylône d’Aetherius ».
+          Si personne n’accepte de répondre, il ne reste qu’à briser la serrure du meuble. Un mort par personnage surgit alors des étagères pour défendre les livres. La carte se déchire pendant le combat, ce qui rendra le navire plus difficile à piloter au scénario 12. Les morts ne dépassent pas le comptoir.
         </p>
         <p>
-          C’est la machine de la lune. Le carnet d’Irius l’appelait « la Clé du Treillis », un nom trompeur, puisque la clé qui la réveille est le fragment. Dites « le Pylône » à partir de maintenant, et précisez aux joueurs que c’est la même machine.
+          Si le groupe est vaincu, le greffier pousse les blessés dans l’escalier avec les morceaux de la carte et les prie de revenir lorsqu’ils seront plus calmes.
+        </p>
+
+        <BookHeading>La carte du ciel</BookHeading>
+        <p>
+          La carte représente Masser et donne un nom à chacun de ses cratères. Un seul est cerclé d’or et porte la mention « le Pylône d’Aetherius ». Il s’agit de la machine que cherche le groupe, appelée « la Clé du Treillis » dans le carnet d’Irius. Précisez aux joueurs que les deux noms désignent la même machine et utilisez désormais celui de Pylône, car la clé qui le réveille est en réalité le fragment.
         </p>
         <p>
-          Grâce au dessin, ils reconnaîtront le bon cratère en le survolant. Pour la route, le navire suivra les calculs du scénario 10, justes ou faux.
+          Grâce à ce dessin, les personnages reconnaîtront le cratère lorsqu’ils le survoleront. Pour le trajet, le navire suivra les calculs du scénario 10, qu’ils soient justes ou faux.
         </p>
       </BookSection>
 
-      <BookSection title="Deuxième retour au bastion">
+      <BookSection title="4. Le Marais noir">
         <p>
-          Ce soir, la cale est presque silencieuse. Les ouvriers entourent Caeso, qui lit les nouvelles sans lever les yeux. « Le géant a pris Kvatch. J’ai onze lettres, et pour une fois, elles racontent toutes la même chose. Il ne reste rien de la ville. » Beaucoup d’entre eux ont un cousin ou une sœur dans cette grande ville de l’ouest. Une charpentière demande à Caeso s’il a une lettre de la rue des Tanneurs. Il cherche, et il n’en a pas. Laissez les personnages réagir avant que quelqu’un reprenne son marteau.
+          Cette expédition coûte 3 crans et permet d’obtenir le verre de garde. Le Marais noir est le pays des Argoniens, un peuple d’hommes-lézards capables de respirer sous l’eau. Ses fièvres tuent les étrangers, et l’Empire n’en a jamais contrôlé que les abords. Les personnages descendent le fleuve en bateau, puis suivent à pied un pêcheur argonien qui rentre dans son village. Leur guide se montre amical et patient. La première nuit, il salue des lumières vertes qui flottent entre les arbres. Il ne sait pas ce qu’elles sont, mais les voit chaque soir et tient à rester poli.
         </p>
         <p>
-          La carte du ciel est accrochée près de la barre, face à des repères gravés dans le métal. Resté le dernier, Lucan la décale d’un cheveu. Le navire volera de travers, et la coque en souffrira toute la nuit. Il réécrit aussi la dernière ligne du registre, pour effacer son heure de sortie.
-        </p>
-        <Choix
-          titre="Le deuxième sabotage"
-          options={[
-            {
-              quoi: 'Inspecter le navire',
-              test: 'Perception DD 13',
-              suite: 'Sur la carte, une étoile a glissé à côté de son repère. Au registre des entrées, la dernière ligne est toute baveuse. Un gaucher traîne la main dans l’encre fraîche en écrivant.',
-              rate: 'notez une avarie secrète.'
-            }
-          ]}
-        />
-        <Autrement titre="Si le groupe n’a pas encore la carte">
-          <p>
-            Gardez les nouvelles de Kvatch, mais échangez les sabotages. Jouez ce soir celui du signe à l’envers, décrit au troisième retour, et réservez celui de la carte pour la fois suivante.
-          </p>
-        </Autrement>
-      </BookSection>
-
-      <BookSection title="Troisième voyage au Marais noir">
-        <p>
-          Ce voyage coûte trois cases et doit fournir six plaques de verre de garde, pour garder de l’air autour du navire.
-        </p>
-        <p>
-          Le Marais noir est le pays des Argoniens, un peuple d’hommes-lézards capables de respirer sous l’eau. Ses fièvres tuent les étrangers, et même l’Empire, au temps de sa puissance, n’en a jamais tenu que les bords. On descend le fleuve en bateau, puis on suit à pied un guide, un pêcheur argonien qui rentre chez lui.
-        </p>
-        <p>
-          Il s’est pris d’affection pour ces étrangers qui tombent dans tous les trous. La première nuit, des lumières vertes se promènent entre les arbres et il leur dit bonsoir. Si un personnage lui demande ce que c’est, il a l’air surpris. « Je ne sais pas. Mais elles sont là tous les soirs, alors je suis poli. »
-        </p>
-        <p>
-          Des mages du Synode ont caché le verre il y a longtemps dans un abri de pierre, tout près de son village, sans prévenir personne.
+          Les mages du Synode ont caché autrefois les plaques dans un abri de pierre, tout près de ce village, sans en avertir les habitants. À l’approche des lieux, lisez ou paraphrasez le texte suivant.
         </p>
         <ALire>
           <p>
-            Depuis hier, vous marchez dans l’eau. Votre guide fredonnait, et il vient de s’arrêter. Il vous fait signe de vous baisser. Derrière les roseaux, vous voyez les maisons de son village, perchées sur des pilotis. C’est l’heure du repas et aucun toit ne fume.
+            L’eau vous arrive aux genoux depuis la veille. Votre guide cesse de fredonner et vous fait signe de vous baisser derrière les roseaux. Devant vous, des maisons sur pilotis dominent le marais. C’est l’heure du repas, mais aucune fumée ne s’élève des toits.
           </p>
           <p>
-            Plus loin, des Argoniens enfoncés dans la tourbe vident un abri de pierre, panier de boue après panier de boue. Sur une passerelle, des soldats en armure dorée les surveillent. Un vieux pêcheur glisse et disparaît. Le soldat le plus proche soupire, et lui jette un caillou pour qu’il remonte plus vite. Votre guide murmure un nom.
+            Plus loin, des Argoniens enfoncés dans la tourbe évacuent la boue d’un abri de pierre, panier après panier. Des soldats en armure dorée les surveillent depuis une passerelle. Un vieux pêcheur glisse et disparaît sous la surface. Un soldat lui lance un caillou pour qu’il remonte plus vite. À côté de vous, le guide murmure un nom.
           </p>
         </ALire>
         <Plan id="act-iii/dawn-of-cyrodiil" cle="marais" />
         <p>
-          C’est le nom de son père. Ces soldats du Thalmor cherchent les mêmes plaques et font travailler les villageois de force. Deux plaques attendent sur la passerelle, quatre sont encore dans l’abri. La passerelle, seul passage au sec entre l’abri et le village, est aussi le chemin de retour des soldats.
+          Ce nom est celui de son père. Trois soldats du Thalmor et leur officière cherchent les mêmes plaques et obligent les villageois à creuser. Deux plaques sont déjà posées sur la passerelle, et les quatre autres se trouvent encore dans l’abri. La passerelle est le seul passage au sec entre l’abri et le village, et les soldats doivent l’emprunter pour repartir.
         </p>
         <p>
-          Le verre est destiné à l’archimage Vaelion Sul et à son propre navire volant, l’Oiseau du soleil. Grâce à lui, ce navire tiendra plus longtemps au-dessus de la lune et tirera deux fois pendant la bataille finale. Les joueurs l’ignorent encore.
+          Le verre est destiné à l’Oiseau du soleil, le navire volant de l’archimage. S’il en reçoit, ce navire résistera plus longtemps au-dessus de Masser et tirera deux fois pendant la bataille du scénario 14. Les personnages l’ignorent à ce stade.
         </p>
 
-        <BookHeading>Larethil propose un marché</BookHeading>
+        <BookHeading>Larethil</BookHeading>
         <p>
-          Trois soldats obéissent à une officière au masque de cuivre, protégée ainsi des insectes. Décrivez sa voix très calme, car les joueurs la connaissent. La <Pnj slug="justiciar-larethil">justicière Larethil</Pnj> commandait l’attaque de Fort Brisegrès, leur prison du scénario 1. Elle devait en éliminer tous les témoins, et ces témoins sont devant elle. Son échec lui a valu ce marais. Épuisée, elle doute de ses ordres et ne veut plus mourir pour ses chefs. Dès qu’elle aperçoit le groupe, elle arrête ses soldats d’un geste.
+          L’officière porte un masque de cuivre qui la protège des insectes, mais les personnages reconnaissent sa voix très calme. La <Pnj slug="justiciar-larethil">justicière Larethil</Pnj> commandait l’assaut de Fort Brisegrès, au scénario 1. Elle devait en éliminer tous les témoins, et son échec lui a valu d’être envoyée dans ce marais. Épuisée, elle doute de ses ordres et ne veut plus mourir pour ses chefs. Si elle est morte dans un scénario précédent, une autre officière tient son rôle, avec le même profil et la même offre.
         </p>
         <p>
-          « Vous. » Elle enlève son masque pour être sûre. « J’ai écrit quarante pages de rapport sur vous, et voilà où elles m’ont menée. » Elle se tourne vers les pêcheurs. « Sortez de là. Rentrez chez vous. » Ils la regardent sans oser bouger, puis le vieux part le premier. « Il y a six plaques. Prenez-en trois, laissez-m’en trois, et personne ne meurt dans cette boue. »
+          Dès qu’elle aperçoit les personnages, Larethil arrête ses soldats, renvoie les pêcheurs chez eux et propose un partage. « Il y a six plaques. Prenez-en trois, laissez-m’en trois, et personne ne meurt dans cette boue. » Son offre est sincère. Elle ne peut pas rentrer les mains vides, car ses deux sœurs vivent de sa solde à Alinor, mais ses hommes ne dorment plus depuis des jours et elle préfère éviter le combat. Elle réclame une réponse avant la pluie.
         </p>
         <p>
-          Si on lui demande pourquoi elle ne prend pas tout, elle montre ses hommes, qui ne dorment plus depuis des jours. Si on lui demande pourquoi elle ne laisse pas tout, elle hésite avant de répondre. « J’ai deux sœurs à Alinor, et elles vivent de ma solde. Je ne peux pas rentrer les mains vides. Décidez-vous avant la pluie. »
+          Les personnages peuvent aussi agir avant d’être vus. Un fil enchanté tendu dans les roseaux donne l’alarme si l’un d’eux l’accroche.
         </p>
         <p>
-          Elle est sincère. Un refus déclenche le combat, comme dans « Attaquer tout de suite ». Les personnages peuvent aussi agir avant qu’elle les voie, mais un fil enchanté tendu dans les roseaux donne l’alarme.
-        </p>
-        <p>
-          Deux soldats de plus sortent des roseaux au deuxième tour de combat dans deux cas : l’espion Vaelor connaît le bastion depuis le scénario 10 et le chantier n’a pas déménagé, ou bien quelqu’un a parlé du Marais noir à Lucan.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Partager le verre',
-              suite: 'Larethil tient parole. Le groupe rapporte ses trois plaques sans jet. Le navire manquera des trois autres, et l’archimage les aura.'
-            },
-            {
-              quoi: 'Attaquer tout de suite',
-              suite: 'Larethil ordonne la retraite dès qu’elle a perdu la moitié de sa Santé. Ses soldats valides fuient avec les deux plaques de la passerelle, à moins qu’un personnage leur barre la route.'
-            },
-            {
-              quoi: 'Tendre une embuscade',
-              test: 'Furtivité DD 14',
-              suite: 'Le groupe surprend les soldats sur la passerelle, les bras chargés des six plaques. Répartissez-les entre eux. Les plaques d’un soldat abattu se brisent, sauf si un personnage voisin sacrifie son tour pour les rattraper.',
-              rate: 'un pied accroche le fil et des nuages d’insectes s’envolent. Tout le monde a -2 en Archerie, et Larethil propose son marché.'
-            },
-            {
-              quoi: 'Libérer d’abord les pêcheurs',
-              test: 'Furtivité DD 14',
-              suite: 'Wuleen, la doyenne du village, comprend au premier regard. Les plaques passent de main en main sous l’eau, y compris les deux de la passerelle, puis tous les pêcheurs plongent en même temps. On les retrouve plus loin, dans leurs pirogues, avec les six plaques intactes. Larethil contemple l’eau vide et rappelle ses hommes.',
-              rate: 'un pied accroche le fil et des nuages d’insectes s’envolent. Tout le monde a -2 en Archerie, et Larethil propose son marché.'
-            }
-          ]}
-        />
-        <p>
-          Libre, Larethil rejoindra la garde de l’archimage et reverra le groupe sur la lune. Prisonnière, elle ira dans une cellule de la légate Serena.
-        </p>
-        <Autrement titre="Si tout le groupe tombe au combat">
-          <p>
-            La pluie chasse Larethil, qui emporte quatre plaques. Les pêcheurs sortent les blessés de l’eau, puis replongent chercher les deux dernières plaques pour eux.
-          </p>
-        </Autrement>
-        <Autrement titre="Si Larethil est morte dans un scénario précédent">
-          <p>Une autre officière la remplace, avec les mêmes chiffres et la même offre.</p>
-        </Autrement>
-
-        <BookHeading>L’arbre du village connaît les noms</BookHeading>
-        <p>
-          Les soldats partis, le guide insiste pour présenter les personnages à l’arbre du village. C’est un Hist, bien plus vieux que les maisons. Les petits Argoniens en lèchent la sève à la sortie de l’œuf, et les villageois affirment que l’arbre leur parle depuis ce jour-là.
-        </p>
-        <p>
-          Le guide appuie sa paume contre l’écorce, les yeux clos, et récite les vrais noms des personnages. Aucun ne les lui avait dits. « Il dit que là où vous allez, il n’y a pas d’arbres. Il vous plaint beaucoup. »
-        </p>
-        <p>
-          Il laisse sa main où elle est. « Vous pouvez lui demander quelque chose. Une seule chose, il est lent. » L’arbre répond un peu à côté. Un homme souriant, dit-il, tient sa plume de la mauvaise main, là où l’on construit le navire. Si Lucan est déjà démasqué, l’arbre demande seulement aux personnages de revenir lui raconter la lune.
+          Deux soldats supplémentaires sortent des roseaux au deuxième tour de tout combat si Vaelor connaît l’emplacement du bastion depuis le scénario 10 et que le chantier n’a pas été déplacé, ou si quelqu’un a parlé du Marais noir à Lucan. Si le greffier Tullus a vendu de faux noms pour le compte du groupe au scénario 8, une partie des soldats a été envoyée ailleurs : Larethil n’en a que deux avec elle, et un seul peut arriver en renfort.
         </p>
 
-        <BookHeading>Wuleen a peur pour son village</BookHeading>
+        <BookHeading>Accepter le partage</BookHeading>
         <p>
-          Si Larethil est repartie sans verre ou après un combat, la doyenne Wuleen retient par la manche le dernier personnage de la file.
+          Larethil tient parole, et le groupe repart avec trois plaques sans effectuer de jet. Les trois autres équiperont le navire de l’archimage.
         </p>
-        <p>
-          « Eux, ils vont revenir. Vous, vous serez partis. Alors ils brûleront ce qu’ils trouveront, et ce qu’ils trouveront, c’est nous. »
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Déplacer le village',
-              prix: '1 case',
-              suite: 'On démonte les maisons planche par planche pour les rebâtir au fond du marais. Demandez à chaque joueur ce que porte son personnage. Wuleen prête ensuite ses pirogues, qui transportent le verre sans jet.'
-            },
-            {
-              quoi: 'Repartir tout de suite',
-              suite: 'Les Hauts-Elfes incendieront le village, et le guide l’apprendra au groupe la veille du décollage.'
-            }
-          ]}
-        />
 
-        <BookHeading>Rapporter les plaques sans les casser</BookHeading>
+        <BookHeading>Attaquer</BookHeading>
         <p>
-          Le verre voyage sans risque après un accord avec Larethil ou à bord des pirogues. Sinon, on le porte sur le dos, dans la vase, jusqu’au bateau. C’est un jet de groupe, Survie ou Athlétisme DD 14, et la moitié des personnages doit réussir. L’envoyé elfe noir Vedran Relas, s’il est un allié, prête des passeurs du marais, pour +2. En cas d’échec, une plaque se fêle.
+          Refuser l’offre déclenche le combat. Larethil ordonne la retraite dès qu’elle a perdu la moitié de sa Santé. Ses soldats encore valides emportent les deux plaques de la passerelle, à moins qu’un personnage ne leur barre la route.
         </p>
-        <RuleBox title="Combien de plaques le groupe rapporte" label="Règle">
-          <ul>
-            <li><strong>Six plaques intactes.</strong> Aucun problème.</li>
-            <li><strong>Moins de six, ou une plaque fêlée.</strong> Le navire subit une avarie, une seule en tout.</li>
-            <li><strong>Au moins une plaque aux mains du Thalmor.</strong> Le navire de l’archimage tirera deux fois au scénario 14, au lieu d’une.</li>
-            <li><strong>Aucune plaque.</strong> Calara fond les vitres de sa serre. En plus de l’avarie, la lanterne à air du scénario 13 commencera avec un cran de moins.</li>
+
+        <BookHeading>Tendre une embuscade</BookHeading>
+        <p>
+          Les personnages peuvent attendre que les soldats traversent la passerelle avec les six plaques, en réussissant un jet de Furtivité DD 14. Ils les prennent alors par surprise. Répartissez les plaques entre les soldats. Celles que porte un soldat abattu se brisent, sauf si un personnage situé à côté de lui sacrifie son tour pour les rattraper.
+        </p>
+        <p>
+          En cas d’échec, un personnage accroche le fil, et des nuages d’insectes s’élèvent des roseaux. Tout le monde subit un malus de -2 en Archerie, et Larethil propose son partage.
+        </p>
+
+        <BookHeading>Libérer les pêcheurs</BookHeading>
+        <p>
+          S’approcher des villageois sans être vu demande un jet de Furtivité DD 14. En cas de réussite, Wuleen, la doyenne du village, comprend aussitôt l’intention des personnages. Les pêcheurs se passent les six plaques sous l’eau, y compris celles de la passerelle, puis plongent tous ensemble. Ils rejoignent le groupe plus loin, dans leurs pirogues, avec le verre intact. Larethil renonce et rappelle ses hommes. Un échec a les mêmes effets que celui d’une embuscade.
+        </p>
+
+        <BookHeading>Le sort de Larethil</BookHeading>
+        <p>
+          Si elle repart libre, Larethil rejoint la garde de l’archimage, et le groupe la retrouvera sur Masser. Si elle est capturée, elle est enfermée dans une cellule de la légate Serena.
+        </p>
+
+        <BookHeading>En cas de défaite</BookHeading>
+        <p>
+          Si les personnages sont vaincus, l’arrivée de la pluie pousse Larethil à partir avec quatre plaques. Les pêcheurs tirent les blessés de l’eau, puis plongent chercher les deux dernières pour eux.
+        </p>
+
+        <BookHeading>L’arbre du village</BookHeading>
+        <p>
+          Après le départ des soldats, le guide tient à présenter les personnages à l’arbre du village. C’est un Hist, un arbre très ancien dont les Argoniens lèchent la sève à la sortie de l’œuf, et qui leur parle depuis ce jour. Le guide pose la main sur l’écorce et récite les véritables noms des personnages, que personne ne lui avait appris. L’arbre les plaint, ajoute-t-il, car il n’y a pas d’arbres là où ils se rendent.
+        </p>
+        <p>
+          Le groupe peut lui poser une seule question. Quelle qu’elle soit, l’arbre répond qu’un homme souriant tient sa plume de la mauvaise main, là où l’on construit le navire. Si Lucan a déjà été démasqué, il demande seulement aux personnages de revenir lui raconter la lune.
+        </p>
+
+        <BookHeading>Protéger le village</BookHeading>
+        <p>
+          Si Larethil est repartie sans verre ou après un combat, Wuleen craint que les Hauts-Elfes ne reviennent se venger sur les habitants et demande l’aide des personnages.
+        </p>
+        <p>
+          Déplacer le village coûte 1 cran. Les maisons sont démontées et rebâties au fond du marais. Demandez à chaque joueur ce que transporte son personnage. Wuleen prête ensuite ses pirogues, qui acheminent le verre sans jet. Si le groupe repart immédiatement, les Hauts-Elfes incendient le village, et le guide vient le lui annoncer la veille du départ (scène 8).
+        </p>
+
+        <BookHeading>Transporter le verre</BookHeading>
+        <p>
+          Le verre voyage sans risque si le groupe a accepté le partage ou s’il dispose des pirogues. Dans les autres cas, les personnages le portent sur leur dos, dans la vase, jusqu’au bateau. Chacun effectue un jet de Survie ou d’Athlétisme DD 14, et la moitié du groupe au moins doit réussir. Si l’envoyé elfe noir Vedran Relas est un allié, il prête des passeurs qui donnent un bonus de +2. En cas d’échec du groupe, une plaque se fêle.
+        </p>
+        <RuleBox title="Les plaques rapportées" label="Règle">
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li><strong>Six plaques intactes.</strong> Le navire ne subit aucune avarie.</li>
+            <li><strong>Moins de six plaques, ou une plaque fêlée.</strong> Le navire subit une avarie, une seule au total.</li>
+            <li><strong>Aucune plaque.</strong> Calara fait fondre les vitres de sa serre pour les remplacer. En plus de l’avarie, la lanterne à air du scénario 13 commence avec un cran de moins.</li>
+            <li><strong>Au moins une plaque emportée par le Thalmor.</strong> Le navire de l’archimage tirera deux fois au scénario 14, au lieu d’une.</li>
           </ul>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Troisième retour au bastion">
+      <BookSection title="5. Les retours au bastion">
         <p>
-          Toutes les pièces sont là, et il ne reste que quelques traits de craie. À l’approche de la nouvelle lune, les arrêts du Numidium raccourcissent chaque nuit. Caeso emmène les personnages en haut du mur de la cour pour leur montrer l’horizon.
+          Jouez cette scène après chaque expédition. Les ouvriers montent la pièce rapportée, Caeso donne des nouvelles du Numidium, puis les personnages peuvent inspecter le navire et interroger les suspects.
         </p>
-        <p>
-          « La lueur, là-bas, tout au fond. La semaine dernière, on ne la voyait pas. » Il a apporté des couvertures et il en tend une à chacun, sans quitter la lueur des yeux.
-        </p>
-        <p>
-          Lucan a eu une semaine entière. Parmi les signes magiques peints sur la coque contre le froid du Vide, il en a repeint un à l’envers. Il a aussi coupé d’eau le tonique des mages, qui doit les tenir éveillés toute la traversée.
-        </p>
-        <Choix
-          titre="Le troisième sabotage"
-          options={[
-            {
-              quoi: 'Inspecter le navire',
-              test: 'Perception DD 14',
-              suite: 'Un des signes est à l’envers, et le tonique a un goût d’eau claire. Le pinceau est parti de la droite, comme dans la main d’un gaucher. Si Calara est une alliée, ses élèves aident à relire les signes, pour +2.',
-              rate: 'notez une seule avarie secrète pour les deux sabotages.'
-            }
-          ]}
-        />
-        <p>
-          Offrez un dernier indice aux joueurs qui cherchent encore. Lucan vient les aider à décharger, tout sourire. Un ouvrier lui lance une corde, et il l’attrape de la main gauche.
-        </p>
-      </BookSection>
 
-      <BookSection title="Quand les joueurs accusent quelqu’un">
+        <BookHeading>Premier retour</BookHeading>
         <p>
-          Jouez cette scène dès que les joueurs pensent tenir le traître. S’ils n’accusent personne, sautez-la, et Helvion comprendra tout pendant le décollage, au scénario 12.
+          Le Numidium marche vers la Cité impériale, et Caeso tient la liste des victimes. Il ne sait plus dans quelle colonne inscrire les habitants d’un bourg de la Côte d’Or.
         </p>
-        <p>
-          Ils tendront peut-être un piège. S’ils montent la garde près du navire, Lucan finit par venir et se fait surprendre, un pot de peinture à la main gauche. S’ils font écrire tout le monde, Lucan s’applique de la main droite, et aucune feuille ne ressemble à la fausse lettre. Mais il corrige les fautes sur les étiquettes des caisses, tout le chantier en plaisante, et ces corrections penchent vers la gauche. Sa propre feuille ne correspond donc pas à ses propres étiquettes.
-        </p>
-        <p>
-          Un témoin peut aussi le reconnaître. Au scénario 8, le greffier Tullus vendait des listes de noms à un inconnu qui en corrigeait les fautes, et cet inconnu était Lucan. Si le groupe fait venir Tullus, il le désigne aussitôt.
-        </p>
-        <Choix
-          titre="Qui les joueurs accusent"
-          options={[
-            {
-              quoi: 'Accuser Helvion',
-              prix: '1 case',
-              suite: 'Rouge de colère, il pose ses outils, et le chantier s’arrête. Il finit par avouer autre chose. Il y a douze ans, il a validé une pompe de mine sans la contrôler, et elle a tué deux hommes. Depuis, il vérifie tout, la nuit, parce qu’il a honte de ce besoin. Contre des excuses, il signale qu’on range ses outils à l’envers depuis dix jours.'
-            },
-            {
-              quoi: 'Accuser Silene',
-              prix: '1 case',
-              suite: 'Elle rit très fort, puis se fâche, car toute la cale sait maintenant qu’on cherche un traître. Contre des excuses, elle partage sa piste : les lettres de Caeso sont ouvertes puis recachetées, et c’est Lucan qui reçoit le courrier.'
-            },
-            {
-              quoi: 'Accuser Lucan',
-              suite: 'Son tiroir contient encore la cire des fausses fermetures. Si Caeso est prévenu avant la confrontation, il fait fermer la cale. Sinon, Lucan peut s’enfuir.'
-            }
-          ]}
-        />
-
-        <BookHeading>Lucan avoue tout</BookHeading>
-        <p>
-          Devant les preuves, Lucan pose sa plume et ne nie pas. Caeso, qui l’a embauché dans les règles, voudrait encore que ce soit une erreur.
-        </p>
-        <p>
-          « J’ai écrit à Skingrad pour vérifier vos recommandations. J’ai même écrit deux fois. »
-        </p>
-        <p>
-          « Je sais. J’ouvrais votre courrier, alors je vous ai répondu. » Lucan a l’air sincèrement gêné. « Les deux fois. Je suis désolé, Caeso. »
-        </p>
-        <p>
-          Puis il se tourne vers les personnages, dans l’espoir que l’un d’eux lui donne raison. « Mes parents ont vu brûler la Cité impériale. L’Empire s’était battu jusqu’au bout, il en était très fier. Si on se rend demain, il y aura un autre drapeau sur la tour, et les gens iront au marché. Vous n’y avez jamais pensé, vous ? »
-        </p>
-        <p>
-          Laissez les joueurs lui répondre. Quand ils ont fini, Caeso sort la liste du bourg de la Côte d’Or et la pose devant Lucan. Les mêmes noms figurent dans les deux colonnes. « Ils n’ont pas résisté, eux. Ils dormaient. »
-        </p>
-        <p>
-          Le géant écrase aussi les villes qui se rendent. L’espion le savait et ne l’a jamais dit à Lucan. Celui-ci lit la liste jusqu’en bas, revient au début, et demande s’il peut s’asseoir.
-        </p>
-        <Autrement titre="Si les joueurs démasquent Lucan avant le premier retour">
+        <RuleBox title="Le bourg aux deux récits" label="Événement étrange">
           <p>
-            Caeso n’a pas encore sa liste, seulement deux lettres du bourg, l’une pour réclamer des cercueils et l’autre des semences de printemps. Les signatures sont les mêmes. Il les pose devant Lucan de la même façon.
-          </p>
-        </Autrement>
-
-        <BookHeading>Lucan essaie de s’enfuir</BookHeading>
-        <p>
-          Lucan se rend si la cale est fermée et qu’on lui parle avant de frapper. Autrement, il file par les échafaudages jusqu’à l’escalier du fond, en trois tours, et les personnages doivent le rattraper, le combattre ou lui couper la route. À 0 de Santé, l’auteur du dernier coup décide s’il est mort ou assommé.
-        </p>
-        <p>
-          Avertissez les personnages magiciens que le cœur est tout proche. Un sort qui manque Lucan perce un tuyau de cuivre, et la vapeur inflige 1d6 dégâts à toutes les personnes autour.
-        </p>
-        <RuleBox title="Ce que devient Lucan" label="Pour le MJ">
-          <p>
-            <strong>Prisonnier.</strong> Il loge sous bonne garde à côté de la salle commune. Il montre ses sabotages à Helvion, qui répare une avarie au choix du groupe. Ses papiers révèlent l’existence de l’Oiseau du soleil et le voyage prochain de l’archimage. Le groupe emporte donc des câbles pour lui barrer le passage, ce qui vaut un tour d’avance au scénario 14.
-          </p>
-          <p>
-            <strong>Mort.</strong> Ses papiers, retrouvés dans sa chambre, révèlent aussi le navire de l’archimage. On ne sait pas où étaient les sabotages, donc rien n’est réparé, et le groupe n’a pas de tour d’avance.
-          </p>
-          <p>
-            <strong>En fuite.</strong> Il a tout brûlé avant de partir, et le groupe n’apprend rien. Il réapparaîtra dans l’épilogue sous un faux nom, employé modèle derrière un guichet.
+            Le Numidium a traversé ce bourg. La moitié des habitants écrit qu’il a été rasé, et l’autre moitié, qui dort toujours dans ses maisons, ne comprend pas de quoi on lui parle. Les mêmes noms figurent parmi les morts et parmi les vivants. Sur le passage du géant, plusieurs histoires du monde se mélangent, et les survivants n’ont plus les mêmes souvenirs.
           </p>
         </RuleBox>
-        <Choix
-          titre="Si Lucan est pris vivant"
-          options={[
-            {
-              quoi: 'Le faire parler',
-              test: 'Discours DD 15',
-              suite: 'Il décrit le navire de l’archimage et donne l’heure de son départ, le même soir que l’Espoir, quelques heures plus tard.',
-              rate: 'il récite une phrase apprise par cœur, « Le ciel n’attend pas les empires », la devise que l’archimage ajoute au bas de ses ordres.'
-            }
-          ]}
-        />
         <p>
-          Dans les deux cas, une question le tourmente, et il finit par la poser aux personnages. « Moi, ce navire, je l’aurais brûlé une nuit où il n’y avait personne dedans. Il me l’a interdit. Il tient à ce que vous arriviez là-haut. C’est votre retour qu’il ne veut pas. Vous savez pourquoi, vous ? »
+          Si la messagère Livia a survécu au scénario 10, elle arrive au bastion ce soir-là. Les personnages la trouvent dans la cour, où elle perd aux cartes contre trois charpentiers malgré ses tricheries.
         </p>
         <p>
-          Si Lucan est mort, l’ordre de l’espion est dans ses papiers. « Ne brûlez rien. Ils doivent arriver. Ils ne doivent pas revenir. »
+          <strong>Le sabotage (Perception DD 12).</strong> Lucan a limé l’une des pinces qui maintiennent le cœur. Elle paraît solide, mais cédera en plein vol si personne ne la remplace. Un personnage qui réussit l’inspection découvre la fente, puis remarque le râtelier à outils : toutes les poignées sont tournées du même côté, sauf celle de la lime, qu’un gaucher a raccrochée.
+        </p>
+
+        <BookHeading>Deuxième retour</BookHeading>
+        <p>
+          La cale est presque silencieuse. Caeso lit aux ouvriers les lettres qui annoncent la destruction de Kvatch, une grande ville de l’ouest où beaucoup d’entre eux ont de la famille. Une charpentière lui demande s’il a des nouvelles de la rue des Tanneurs, et il n’en a pas. Laissez aux personnages le temps de réagir avant la reprise du travail.
         </p>
         <p>
-          Quand Irius l’apprend, il s’assoit sur une caisse. « Et si l’archimage voulait la machine, lui aussi ? » Il a vu juste, mais aucune preuve ne le confirmera avant la lune.
+          <strong>Le sabotage (Perception DD 13).</strong> La carte du ciel est installée près de la barre, face à des repères gravés dans le métal. Lucan l’a légèrement décalée, si bien que le navire volera de travers et que sa coque en souffrira. Il a aussi récrit la dernière ligne du registre des entrées pour effacer son heure de sortie. Un personnage qui réussit l’inspection constate qu’une étoile n’est plus en face de son repère et que cette ligne est tachée, comme lorsqu’un gaucher traîne la main sur l’encre fraîche.
+        </p>
+        <p>
+          Si le groupe n’a pas encore rapporté la carte, conservez les nouvelles de Kvatch, mais remplacez ce sabotage par celui du troisième retour. Celui de la carte aura lieu la fois suivante.
+        </p>
+
+        <BookHeading>Troisième retour</BookHeading>
+        <p>
+          Toutes les pièces sont réunies. À l’approche de la nouvelle lune, les arrêts du Numidium raccourcissent chaque nuit. Caeso conduit les personnages au sommet du mur de la cour et leur montre à l’horizon une lueur qui n’était pas visible la semaine précédente.
+        </p>
+        <p>
+          <strong>Le sabotage (Perception DD 14).</strong> Lucan a repeint à l’envers l’un des signes magiques qui protègent la coque contre le froid du Vide. Il a également coupé d’eau le tonique qui doit tenir les mages éveillés pendant la traversée. Si Calara est une alliée, ses élèves aident à relire les signes et donnent un bonus de +2. Un personnage qui réussit l’inspection découvre les deux méfaits et constate que le coup de pinceau part de la droite, comme celui d’un gaucher. Si l’inspection est manquée, ces deux sabotages ne comptent que pour une seule avarie secrète.
+        </p>
+        <p>
+          Si les joueurs cherchent encore le coupable, donnez-leur un dernier indice. Lucan vient les aider à décharger, et un ouvrier lui lance une corde, qu’il attrape de la main gauche.
+        </p>
+
+        <BookHeading>Interroger les suspects</BookHeading>
+        <p>
+          À chaque retour, pendant l’inspection, chacun des autres personnages peut s’entretenir avec un suspect.
+        </p>
+        <p>
+          <strong>Helvion</strong> démonte une pièce posée l’après-midi, parce qu’elle était de travers. Il dit la vérité, mais met fin à la conversation si on lui demande pourquoi il travaille seul la nuit.
+        </p>
+        <p>
+          <strong>Silene</strong> est assise dans l’obscurité, derrière une pile de planches. Elle répond à peine et cherche surtout à savoir ce que le personnage a fait de sa journée. Si on lui reproche de ne pas signer le registre, elle propose de le faire aussitôt, sous n’importe quel nom.
+        </p>
+        <p>
+          <strong>Lucan</strong> feint de s’inquiéter pour Helvion, qui descend toutes les nuits, et assure n’en avoir parlé à personne. Il demande ensuite où le groupe se rendra la prochaine fois, sous prétexte de préparer les vivres. S’il apprend l’existence du Marais noir, deux soldats du Thalmor y suivront les personnages (scène 4).
         </p>
       </BookSection>
 
-      <BookSection title="Irius risque sa vie pendant le dernier essai">
+      <BookSection title="6. Démasquer le saboteur">
         <p>
-          Les trois pièces sont montées, et il faut pousser le cœur à pleine puissance pendant qu’une réparation est encore possible. Tout le chantier vient regarder, la cuisinière aussi. Irius attend ce jour depuis vingt ans, et il a mis une chemise propre. Demandez aux joueurs où se tiennent leurs personnages, et si l’un d’eux veut abaisser le levier avec lui.
+          Cette scène se joue dès que les joueurs pensent connaître le coupable. S’ils n’accusent personne, ignorez-la : Helvion découvrira la vérité au décollage, au scénario 12.
+        </p>
+
+        <BookHeading>Tendre un piège</BookHeading>
+        <p>
+          Si les personnages montent la garde près du navire, Lucan finit par s’y rendre, et ils le surprennent avec un pot de peinture à la main gauche.
         </p>
         <p>
-          Le navire se soulève sur ses chaînes, si doucement que les ouvriers applaudissent. Au bout d’une minute, un tuyau éclate au-dessus de la bride. L’anneau s’écarte, et une lumière blanche en jaillit, brûlante. Irius, le plus proche, l’empoigne et le referme de toutes ses forces. S’il lâche, la cale entière prendra feu.
+          S’ils font écrire tous les ouvriers, Lucan s’applique de la main droite, et aucune feuille ne correspond à la fausse lettre. Il a cependant l’habitude, connue de tout le chantier, de corriger les fautes sur les étiquettes des caisses. Ces corrections penchent vers la gauche et ne ressemblent pas à la feuille qu’il vient de remettre.
         </p>
         <p>
-          « N’approchez pas ! Ça va, je la tiens. Je la tiens. Helvion, combien de temps avant qu’elle se verrouille ? Non, ne me dites pas. »
+          Le greffier Tullus, qui vendait des listes de noms au scénario 8, peut aussi le reconnaître. Lucan était l’acheteur inconnu qui en corrigeait les fautes. Si le groupe fait venir Tullus au bastion, il le désigne aussitôt.
+        </p>
+
+        <BookHeading>Accuser Helvion</BookHeading>
+        <p>
+          L’artificier, furieux, pose ses outils, et l’arrêt du chantier coûte 1 cran. Il finit par avouer qu’il a approuvé une pompe de mine sans la contrôler, douze ans plus tôt, et qu’elle a tué deux hommes. Depuis, il vérifie tout, et le fait la nuit parce qu’il en a honte. Si les personnages lui présentent des excuses, il leur signale que ses outils sont rangés à l’envers depuis dix jours.
+        </p>
+
+        <BookHeading>Accuser Silene</BookHeading>
+        <p>
+          Silene éclate de rire, puis se met en colère, car toute la cale sait désormais que l’on recherche un traître. Cette accusation coûte 1 cran. Contre des excuses, elle partage ce qu’elle a découvert : les lettres de Caeso sont ouvertes puis recachetées, et c’est Lucan qui reçoit le courrier.
+        </p>
+
+        <BookHeading>Accuser Lucan</BookHeading>
+        <p>
+          Le tiroir de Lucan contient encore la cire qui lui sert à recacheter les lettres. Devant les preuves, il ne nie rien. Caeso, qui avait écrit deux fois à Skingrad pour vérifier ses recommandations, apprend que Lucan a intercepté ses lettres et rédigé lui-même les réponses. Lucan explique ensuite ses raisons aux personnages et espère que l’un d’eux l’approuvera. « Si on se rend demain, il y aura un autre drapeau sur la tour, et les gens iront au marché. »
         </p>
         <p>
-          Annoncez les choix et leur prix. Le groupe ne peut en tenter qu’un. Comptez à voix haute jusqu’à dix, puis exigez une réponse.
+          Laissez les joueurs lui répondre. Caeso pose ensuite devant lui la liste du bourg de la Côte d’Or, dont les habitants dormaient et n’avaient opposé aucune résistance. Le Numidium écrase aussi les villes qui se rendent, ce que Vaelor savait et n’a jamais dit à Lucan. Celui-ci relit la liste, bouleversé, et demande la permission de s’asseoir.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Prendre sa place',
-              test: 'Athlétisme DD 14',
-              suite: 'Le personnage écarte Irius et tient la bride jusqu’au déclic. Ni lui, ni Irius, ni le navire n’ont rien.',
-              rate: 's’il manque de 1 à 4 points, le personnage arrive un peu tard. Irius survit, les mains brûlées, et elles trembleront à chaque secousse du navire. S’il manque 5 points ou plus, la chaleur le repousse. Irius tient seul jusqu’au déclic, et il en meurt.'
-            },
-            {
-              quoi: 'Se mettre entre la lumière et lui',
-              prix: '2d6 dégâts',
-              suite: 'Le personnage prend la brûlure à sa place jusqu’au déclic. Irius est indemne.'
-            },
-            {
-              quoi: 'Baisser le levier d’arrêt',
-              prix: '1 avarie',
-              suite: 'Le cœur s’éteint, le navire retombe de tout son poids sur ses chaînes et se tord. Irius est indemne.'
-            },
-            {
-              quoi: 'Ne rien faire',
-              suite: 'Irius tient jusqu’au déclic, et il en meurt.'
-            }
-          ]}
-        />
         <p>
-          Pour une autre idée, comme un sort de froid ou une chaîne autour de la bride, appliquez « Prendre sa place » avec une compétence adaptée.
+          Si Lucan est démasqué avant le premier retour, cette liste n’existe pas encore. Caeso lui montre à la place deux lettres du bourg, dont l’une réclame des cercueils et l’autre des semences de printemps. Elles portent les mêmes signatures.
         </p>
-        <Autrement titre="Si le groupe a trompé Calara au scénario 8">
+
+        <BookHeading>La fuite de Lucan</BookHeading>
+        <p>
+          Si Caeso est prévenu avant la confrontation, il fait fermer la cale. Lucan se rend lorsque les issues sont fermées et que les personnages lui parlent avant de frapper. Dans tous les autres cas, il s’enfuit par les échafaudages et atteint l’escalier du fond en trois tours, à moins que les personnages ne le rattrapent, ne le combattent ou ne lui coupent la route. S’il tombe à 0 point de Santé, le joueur qui a porté le dernier coup décide s’il est mort ou assommé.
+        </p>
+        <p>
+          Avertissez les personnages magiciens que le cœur est tout proche. Un sort qui manque Lucan perce un tuyau de cuivre, et la vapeur inflige 1d6 dégâts à toutes les personnes alentour.
+        </p>
+
+        <BookHeading>Interroger Lucan</BookHeading>
+        <p>
+          Si Lucan est pris vivant, un jet de Discours DD 15 permet de le faire parler. Il décrit le navire de l’archimage et révèle que celui-ci partira le même soir que l’Espoir, quelques heures plus tard. En cas d’échec, il se contente de réciter la devise que l’archimage inscrit au bas de ses ordres : « Le ciel n’attend pas les empires. »
+        </p>
+        <p>
+          Dans les deux cas, il finit par confier ce qui le tourmente. Il aurait voulu brûler le navire une nuit où personne ne se trouvait à bord, mais Vaelor le lui a interdit. L’espion tient à ce que les personnages arrivent sur Masser et n’en reviennent pas. Lucan ne sait pas pourquoi. S’il est mort, ses papiers contiennent l’ordre de Vaelor : « Ne brûlez rien. Ils doivent arriver. Ils ne doivent pas revenir. »
+        </p>
+        <p>
+          Lorsqu’il l’apprend, Irius se demande si l’archimage ne convoite pas lui aussi la machine. Il a raison, mais rien ne le confirmera avant l’arrivée sur Masser.
+        </p>
+
+        <RuleBox title="Le sort de Lucan" label="Pour le MJ">
           <p>
-            Les joueurs ont alors truqué son essai pour qu’elle croie le fragment faible, et elle a prévu des protections trop légères. « Prendre sa place » passe à DD 16. Calara comprend ce soir d’où venait l’erreur. Elle regarde longuement les personnages, puis va refaire ses calculs sans demander d’explication. Elle s’en souviendra dans l’épilogue.
+            <strong>Prisonnier.</strong> Il est gardé dans une pièce voisine de la salle commune. Il indique ses sabotages à Helvion, qui répare une avarie au choix du groupe. Ses papiers révèlent l’existence de l’Oiseau du soleil et le départ prochain de l’archimage. Les personnages emportent donc des câbles pour lui barrer le passage, ce qui leur donne un tour d’avance au scénario 14.
           </p>
-        </Autrement>
-        <Autrement titre="Si Irius meurt">
           <p>
-            Jouez une courte veillée dans la cale. Irius remerciait toujours les ouvriers, alors ils passent l’un après l’autre devant lui, et chacun lui dit merci pour quelque chose. Demandez aux joueurs si leurs personnages veulent le faire aussi. Calara ramasse ses carnets et devient la savante du groupe.
+            <strong>Mort.</strong> Les papiers trouvés dans sa chambre révèlent également l’existence du navire de l’archimage. L’emplacement des sabotages reste toutefois inconnu : aucune avarie n’est réparée, et le groupe n’obtient pas de tour d’avance.
           </p>
-        </Autrement>
+          <p>
+            <strong>En fuite.</strong> Il a brûlé ses papiers avant de partir, et le groupe n’apprend rien. Il réapparaît dans l’épilogue sous un faux nom, derrière le guichet d’une administration.
+          </p>
+        </RuleBox>
+      </BookSection>
+
+      <BookSection title="7. Le dernier essai">
+        <p>
+          Une fois les trois pièces montées, il faut pousser le cœur à pleine puissance tant qu’une réparation reste possible. Tout le chantier vient assister à l’essai. Demandez aux joueurs où se tiennent leurs personnages, et si l’un d’eux souhaite abaisser le levier avec Irius.
+        </p>
+        <p>
+          Le navire se soulève doucement sur ses chaînes, sous les applaudissements. Au bout d’une minute, un tuyau éclate au-dessus de la bride. L’anneau s’écarte et laisse jaillir une lumière blanche et brûlante. Irius, qui se trouve le plus près, le saisit à mains nues et le referme de toutes ses forces en attendant qu’il se verrouille. S’il lâche prise, la cale entière prendra feu. Il crie aux personnages de ne pas approcher.
+        </p>
+        <p>
+          Présentez aux joueurs les possibilités suivantes et leur coût. Le groupe ne peut en tenter qu’une. Accordez-lui dix secondes, comptées à voix haute, pour se décider.
+        </p>
+        <p>
+          <strong>Remplacer Irius.</strong> Un personnage peut l’écarter et maintenir la bride à sa place en réussissant un jet d’Athlétisme DD 14. Personne n’est alors blessé, et le navire est intact. S’il manque de 1 à 4 points, le personnage intervient trop tard pour éviter toute blessure : Irius survit, mais ses mains sont brûlées et trembleront à chaque secousse du navire. S’il manque 5 points ou plus, la chaleur repousse le personnage. Irius tient seul jusqu’au verrouillage et en meurt.
+        </p>
+        <p>
+          <strong>S’interposer.</strong> Un personnage se place entre Irius et la lumière jusqu’au verrouillage. Il subit 2d6 dégâts, sans jet, et Irius est indemne.
+        </p>
+        <p>
+          <strong>Abaisser le levier d’arrêt.</strong> Le cœur s’éteint, et le navire retombe de tout son poids sur ses chaînes. Il subit une avarie, et Irius est indemne.
+        </p>
+        <p>
+          <strong>Ne pas intervenir.</strong> Irius tient jusqu’au verrouillage et en meurt.
+        </p>
+        <p>
+          Pour toute autre idée, comme un sort de froid ou une chaîne passée autour de la bride, utilisez les règles prévues pour remplacer Irius, avec la compétence appropriée.
+        </p>
+
+        <BookHeading>Si le groupe a trompé Calara</BookHeading>
+        <p>
+          Au scénario 8, les personnages ont pu fausser l’essai de Calara pour lui faire croire que le fragment était faible. Elle a donc prévu des protections insuffisantes, et le jet nécessaire pour remplacer Irius passe à DD 16. Calara comprend ce soir-là l’origine de l’erreur. Elle refait ses calculs sans demander d’explication, mais s’en souviendra dans l’épilogue.
+        </p>
+
+        <BookHeading>Si Irius meurt</BookHeading>
+        <p>
+          Une veillée a lieu dans la cale. Les ouvriers passent l’un après l’autre devant Irius, et chacun le remercie pour quelque chose, comme il le faisait avec eux. Demandez aux joueurs si leurs personnages souhaitent se joindre à eux. Calara recueille ensuite ses carnets et devient la savante du groupe.
+        </p>
+      </BookSection>
+
+      <BookSection title="8. La veille du départ">
+        <p>
+          Le lendemain soir, la petite lune passera devant Masser et ouvrira la route du navire. Cette dernière scène ne comporte aucun danger et permet aux personnages de faire leurs adieux. Prévoyez environ une demi-heure.
+        </p>
+        <ALire>
+          <p>
+            Les marteaux se sont tus. Assis sur les échafaudages, les jambes dans le vide, les ouvriers se passent une bouteille. L’Espoir flotte à un pied du sol, libéré de ses chaînes, et sa lumière bleue ondule sur les murs.
+          </p>
+          <p>
+            Sous les deux lunes peintes, il ne reste qu’un seul trait de craie. Des pas résonnent dans l’escalier, et les gardes se lèvent d’un bond. Une femme aux cheveux gris entre dans la cale, vêtue d’un manteau de voyage.
+          </p>
+        </ALire>
+        <p>
+          La <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj>, qui commande l’armée impériale dans la région, vient donner elle-même l’ordre de départ. Elle est présente même si les personnages ont refusé son aide au scénario 8, car ce navire est le dernier espoir de l’Empire. Ses troupes n’ont pas réussi à endommager le Numidium, qui marche sur la Cité impériale. Dans trois jours, Masser ne se montrera plus et rien ne l’arrêtera.
+        </p>
+        <p>
+          Serena ordonne au groupe de réveiller la machine et de revenir. Si Calara évoque la présence possible du Thalmor sur la lune, elle répond qu’il faudra y arriver avant lui. Peu habituée aux marques d’affection, elle demande enfin aux personnages s’ils ont assez de couvertures.
+        </p>
+        <p>
+          Si l’horloge est pleine, les feux de camp de l’armée ennemie entourent le bastion, et Serena est entrée par le passage secret. Ne tenez pas compte de ces feux si la flotte est partie attaquer Alinor.
+        </p>
+
+        <BookHeading>L’appel des voyageurs</BookHeading>
+        <p>
+          Caeso fait l’appel. Il commence par les personnages, et chaque joueur répond comme il le souhaite. Helvion et Silene embarquent dans tous les cas. Silene a interdit à Caeso d’écrire son nom, et il l’annonce seulement comme « la dame ». Calara est accompagnée de ses trois élèves, Aude, Corvus et Tibère, dont la magie portera le navire avec le cœur. <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>, l’envoyé des Elfes noirs, est du voyage s’il est toujours un allié.
+        </p>
+        <p>
+          Irius est le dernier de la liste. Caeso lit son nom même s’il est mort pendant l’essai, et c’est alors Helvion qui répond « présent ».
+        </p>
+
+        <BookHeading>Les adieux</BookHeading>
+        <p>
+          Chaque joueur choisit une personne à qui son personnage dit au revoir, comme la cuisinière du bastion ou un parent lointain à qui il écrit. Si Livia est au bastion, elle propose de porter elle-même toutes les lettres. Si le groupe a offert un abri aux anciens mercenaires Tomas et Linneve, ceux-ci, ou le survivant des deux, apportent un sac de pommes pour le voyage.
+        </p>
+        <p>
+          Si le village du Marais noir est resté sans protection, le guide argonien arrive pendant les adieux. Il annonce que les soldats ont brûlé toutes les maisons, puis demande à voir le verre et à savoir s’il a servi à quelque chose.
+        </p>
+        <p>
+          La <Pnj slug="sergeant-dalia-cassia">sergente Dalia Cassia</Pnj>, rencontrée à Fort Brisegrès et désormais chargée de garder le bastion, se présente la dernière. Elle tend une feuille et une plume au personnage qu’elle connaît le mieux et lui demande le nom de la personne à prévenir s’il ne revient pas. « Je n’enverrai rien avant d’être sûre. » Si Dalia est morte, le caporal Tarn, qui la remplace depuis la bataille d’Anvil, pose la même question. Conservez la réponse du joueur, qui servira jusqu’au scénario 15.
+        </p>
       </BookSection>
 
       <Adversaires
         liste={[
-          { nom: 'Mort gardien', nombre: 'un par personnage', sante: 14, garde: 12, attaque: 14, degats: '1d8', note: 'On en trouve à Vilverin et à la bibliothèque. Un sort de Guérison lui inflige 1d6 dégâts de plus. À Vilverin, il ne franchit pas l’arche. À la bibliothèque, il ne dépasse pas le comptoir.' },
-          { nom: 'Soldat du Thalmor', nombre: '3 au Marais noir, parfois 2 de plus au deuxième tour', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Vise celui qui porte les plaques. Si le greffier Tullus a vendu de faux noms pour le groupe, au scénario 8, ils sont 2 au départ, et il en arrive un seul de plus.' },
-          { nom: 'Justicière Larethil', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Au Marais noir. Deux attaques par tour. Se replie quand il lui reste 11 de Santé.' },
+          { nom: 'Mort gardien', nombre: 'un par personnage', sante: 14, garde: 12, attaque: 14, degats: '1d8', note: 'À Vilverin et à la bibliothèque. Un sort de Guérison lui inflige 1d6 dégâts supplémentaires. Ne franchit ni l’arche de Vilverin, ni le comptoir de la bibliothèque.' },
+          { nom: 'Soldat du Thalmor', nombre: '3 au Marais noir, parfois 2 de plus au deuxième tour', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Vise le porteur des plaques. Si Tullus a vendu de faux noms au scénario 8, ils sont 2 au départ, et 1 seul arrive en renfort.' },
+          { nom: 'Justicière Larethil', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Au Marais noir. Deux attaques par tour. Se replie lorsqu’il lui reste 11 points de Santé.' },
           { nom: 'Lucan Meroval', sante: 10, garde: 12, attaque: 12, degats: '1d6', note: 'Dans la cale. Cherche à atteindre l’escalier plutôt qu’à se battre.' }
         ]}
       />
 
-      <BookSection title="Le dernier soir avant le départ">
+      <BookSection title="Conclusion">
         <p>
-          La route de Masser s’ouvre demain soir, au passage de la petite lune devant la grande. Gardez une demi-heure pour cette veillée. Le danger attendra demain, et les personnages ont le temps de dire au revoir.
-        </p>
-        <ALire>
-          <p>
-            Pour la première fois depuis des semaines, personne ne cogne sur rien. Les ouvriers se sont assis sur les échafaudages, les jambes dans le vide, et ils se passent une bouteille. L’Espoir flotte à un pied du sol. Ce matin, on a détaché ses chaînes et il n’est pas retombé. Sa lumière bleue bouge doucement sur les murs.
-          </p>
-          <p>
-            Au fond, sous les deux lunes peintes, il n’y a plus qu’un trait de craie. Des bottes descendent l’escalier. C’est une femme aux cheveux gris, en manteau de voyage, et les soldats de garde se lèvent d’un bond.
-          </p>
-        </ALire>
-        <p>
-          La <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj>, commandante de l’armée impériale dans la région, vient donner l’ordre de départ elle-même. Elle est là même si les joueurs ont refusé son aide au scénario 8, parce que ce navire est le dernier espoir de l’Empire. Elle a chevauché toute la journée et elle reste debout.
-        </p>
-        <p>
-          « Le géant marche sur la Cité impériale. J’ai envoyé des archers, des machines, des mages, et je n’ai même pas rayé le métal. Il s’arrête quand la grande lune se montre. Dans trois jours, elle ne se montrera plus. Vous partez demain soir, vous réveillez cette machine, et vous revenez. »
-        </p>
-        <p>
-          « Et si le Thalmor y va aussi ? » demande Calara, la main posée sur le coffret du fragment.
-        </p>
-        <p>
-          « Alors arrivez avant lui. » Serena regarde le navire. Elle voudrait dire quelque chose de gentil aux personnages, et elle n’a pas l’habitude. « Vous avez assez de couvertures ? »
+          Le scénario s’achève lorsque le joueur a donné un nom à Dalia. Le scénario 12 commence le lendemain, en fin d’après-midi, au moment où l’on ouvre les panneaux de la cour au-dessus du navire et où la tempête entre dans la cale.
         </p>
 
-        <BookHeading>Qui part avec le groupe</BookHeading>
+        <BookHeading>Progression</BookHeading>
         <p>
-          Caeso fait l’appel des voyageurs. Les personnages d’abord, un par un, et laissez chaque joueur répondre à sa manière. Helvion répond en grognant. Pour Silene, Caeso annonce seulement « la dame », car elle lui a interdit d’écrire son nom. Calara emmène ses trois élèves, Aude, Corvus et Tibère, dont la magie portera le navire avec le cœur. <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>, l’envoyé des Elfes noirs, embarque aussi s’il est encore un allié.
-        </p>
-        <p>
-          Irius est le dernier de la liste. Caeso lit son nom même s’il est mort pendant l’essai. Laissez alors un silence. C’est Helvion qui répond « présent ».
+          Chaque personnage gagne +1 dans une compétence qu’il a utilisée pendant ce scénario.
         </p>
 
-        <BookHeading>À qui chacun dit au revoir</BookHeading>
+        <BookHeading>Conséquences</BookHeading>
         <p>
-          Chaque joueur choisit une personne à qui dire au revoir, la cuisinière du bastion par exemple, ou un parent lointain à qui il écrit. Quelques phrases suffisent. Si Livia est au bastion, elle propose de porter toutes les lettres elle-même.
-        </p>
-        <p>
-          Les anciens mercenaires Tomas et Linneve, ou le survivant des deux, apportent un sac de pommes pour le voyage si le groupe les a accueillis à l’écurie.
-        </p>
-        <p>
-          La <Pnj slug="sergeant-dalia-cassia">sergente Dalia Cassia</Pnj> vient en dernier. Elle protégeait des blessés à Fort Brisegrès, la nuit de l’évasion, et Caeso lui a confié la garde du bastion. Elle s’approche du personnage qu’elle connaît le mieux, avec une feuille et une plume, et elle regarde surtout la feuille.
-        </p>
-        <p>
-          « Je garde la porte jusqu’à votre retour. J’ai des vivres pour tout l’hiver. Il me faudrait juste un nom. Quelqu’un à qui écrire, si jamais. » Elle lui tend la plume. « Je n’enverrai rien avant d’être sûre. »
-        </p>
-        <p>
-          Le joueur répond, et la séance s’arrête là. Le scénario 12 reprend le lendemain, en fin d’après-midi, quand on ouvre les panneaux de la cour au-dessus du navire et que la tempête entre dans la cale.
-        </p>
-        <Autrement titre="Si l’horloge de l’armée est pleine">
-          <p>
-            Les feux de camp ennemis entourent le bastion, et Serena est entrée par le passage secret, de la boue jusqu’aux genoux. Oubliez ces feux si la flotte est partie attaquer Alinor.
-          </p>
-        </Autrement>
-        <Autrement titre="Si le groupe a laissé le village du marais sans protection">
-          <p>
-            Le guide argonien arrive au milieu des adieux. Les soldats ont brûlé toutes les maisons. Il le raconte sans crier, puis il demande à voir le verre, et si au moins il a servi à quelque chose.
-          </p>
-        </Autrement>
-        <Autrement titre="Si Dalia est morte">
-          <p>Le caporal Tarn, son remplaçant depuis la bataille d’Anvil, apporte la feuille et la plume.</p>
-        </Autrement>
-      </BookSection>
-
-      <BookSection title="Ce qu’il faut noter pour la suite">
-        <p>
-          Chaque personnage gagne +1 dans une compétence utilisée pendant ce scénario. Notez la valeur de la Coque et le nombre d’avaries secrètes pour le début du scénario 12, puis cochez les lignes qui correspondent à votre partie.
+          Notez la valeur de la Coque et le nombre d’avaries secrètes, qui serviront dès le début du scénario 12. Le tableau suivant indique les effets des événements de la partie sur la suite de la campagne.
         </p>
         <Bilan
           lignes={[
-            { fait: 'L’horloge est pleine et la flotte n’a pas attaqué Alinor.', change: 'L’armée ennemie assiège le bastion et tire au décollage. Le jet du pont passe à DD 15.', quand: 'Scénario 12' },
-            { fait: 'Des sabotages sont passés inaperçus.', change: 'Chacun coûte 1 point de Coque, révélé à l’allumage du cœur.', quand: 'Scénario 12' },
-            { fait: 'Lucan est prisonnier.', change: 'Une avarie est réparée. Le groupe s’attend à voir l’archimage Vaelion sur la lune, et ses câbles lui donneront un tour d’avance.', quand: 'Scénarios 13 et 14' },
-            { fait: 'Lucan est mort.', change: 'Le groupe connaît le navire de l’archimage grâce à ses papiers, sans tour d’avance.', quand: 'Scénario 14' },
-            { fait: 'Lucan s’est enfui.', change: 'Le groupe ignore que l’archimage a un navire. Lucan refait sa vie sous un faux nom.', quand: 'Scénarios 14 et 15' },
-            { fait: 'Le traître n’a jamais été démasqué.', change: 'Au décollage, Helvion remarque que Lucan a contrôlé toutes les pièces abîmées, trop tard pour les réparer.', quand: 'Scénario 12' },
-            { fait: 'Un personnage a dit la vérité au fantôme de la bibliothèque.', change: 'Il a +2 à un jet de Sang-froid, une seule fois, au moment de son choix. Gardez toutes les réponses, même les mensonges, pour l’épilogue.', quand: 'Scénarios 13 à 15' },
-            { fait: 'La carte du ciel est déchirée.', change: 'Tenir la barre au milieu de la traversée passe de DD 14 à DD 16.', quand: 'Scénario 12' },
-            { fait: 'Le Thalmor a emporté du verre de garde.', change: 'Le navire de l’archimage tirera deux fois au lieu d’une.', quand: 'Scénario 14' },
-            { fait: 'Le groupe est rentré sans aucune plaque.', change: 'Sa lanterne à air commence avec un cran de moins.', quand: 'Scénario 13' },
-            { fait: 'Le village du marais est resté sans protection.', change: 'Les Hauts-Elfes l’ont brûlé, et le guide vient l’annoncer au bastion.', quand: 'Dernier soir' },
-            { fait: 'Larethil est vivante et libre.', change: 'Elle sera sur la lune, dans la garde de l’archimage, et le groupe pourra tenter de la rallier.', quand: 'Scénario 14' },
-            { fait: 'Irius est vivant.', change: 'Il guide le navire et aidera à comprendre le prix de la machine. Notez s’il a les mains brûlées.', quand: 'Scénarios 12 à 15' },
-            { fait: 'Irius est mort.', change: 'Calara lit ses carnets à voix haute et tient son rôle de savant.', quand: 'Scénarios 12 à 15' }
+            { fait: 'L’horloge est pleine et la flotte n’a pas attaqué Alinor.', change: 'L’armée ennemie assiège le bastion et tire sur le navire au décollage. Le jet du pont passe à DD 15.', quand: 'Scénario 12' },
+            { fait: 'Des sabotages sont passés inaperçus.', change: 'Chaque avarie secrète retire 1 point de Coque à l’allumage du cœur.', quand: 'Scénario 12' },
+            { fait: 'Lucan est prisonnier.', change: 'Une avarie est réparée. Le groupe s’attend à rencontrer l’archimage sur Masser, et ses câbles lui donnent un tour d’avance.', quand: 'Scénarios 13 et 14' },
+            { fait: 'Lucan est mort.', change: 'Ses papiers révèlent l’existence du navire de l’archimage, mais le groupe n’a pas de tour d’avance.', quand: 'Scénario 14' },
+            { fait: 'Lucan s’est enfui.', change: 'Le groupe ignore que l’archimage possède un navire. Lucan refait sa vie sous un faux nom.', quand: 'Scénarios 14 et 15' },
+            { fait: 'Le saboteur n’a jamais été démasqué.', change: 'Au décollage, Helvion s’aperçoit que Lucan a contrôlé toutes les pièces endommagées, trop tard pour les réparer.', quand: 'Scénario 12' },
+            { fait: 'Un personnage a dit la vérité au greffier de la bibliothèque.', change: 'Il obtient un bonus de +2 à un jet de Sang-froid de son choix, une seule fois. Conservez toutes les réponses, même mensongères, pour l’épilogue.', quand: 'Scénarios 13 à 15' },
+            { fait: 'La carte du ciel est déchirée.', change: 'Le jet nécessaire pour tenir la barre au milieu de la traversée passe de DD 14 à DD 16.', quand: 'Scénario 12' },
+            { fait: 'Le Thalmor a emporté du verre de garde.', change: 'Le navire de l’archimage tire deux fois au lieu d’une.', quand: 'Scénario 14' },
+            { fait: 'Le groupe n’a rapporté aucune plaque.', change: 'Sa lanterne à air commence avec un cran de moins.', quand: 'Scénario 13' },
+            { fait: 'Le village du Marais noir est resté sans protection.', change: 'Les Hauts-Elfes l’ont incendié, et le guide vient l’annoncer au bastion.', quand: 'Veille du départ' },
+            { fait: 'Larethil est vivante et libre.', change: 'Elle fait partie de la garde de l’archimage sur Masser, et le groupe peut tenter de la rallier.', quand: 'Scénario 14' },
+            { fait: 'Irius est vivant.', change: 'Il guide le navire et aide à comprendre le prix de la machine. Notez s’il a les mains brûlées.', quand: 'Scénarios 12 à 15' },
+            { fait: 'Irius est mort.', change: 'Calara lit ses carnets et tient son rôle de savant.', quand: 'Scénarios 12 à 15' }
           ]}
         />
       </BookSection>

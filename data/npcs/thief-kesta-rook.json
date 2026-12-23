@@ -11,40 +11,40 @@
     "act": "II",
     "location": "L’auberge de la Lanterne sourde, dans la grande ville de l’acte II"
   },
-  "summary": "Son maître tient un carnet. Chaque fois que Kesta Rook lui rapporte un papier volé, il raye une ligne de la dette laissée par son père, et il lui demande si elle a mangé. Un jour, elle a lu par-dessus son bras. Il en rajoutait en bas, et elle a compris qu’elle ne serait jamais libre.\n\nÀ vingt-deux ans, elle vit dans un réduit, sous l’escalier de l’auberge de la Lanterne sourde. La nuit, elle ouvre les bagages des voyageurs pour le Thalmor, le parti au pouvoir chez les Hauts-Elfes, et vole quelques bourses pour brouiller la piste. Au scénario 5, l’aubergiste Bren lance le groupe sur les traces du voleur. Il ignore qu’il le nourrit tous les soirs.",
-  "appearance": "Une Bretonne fluette, les ongles rongés, la capuche rabattue même à table. Elle grelotte dans des habits d’été. Sa broche de verre terni est magique : détournez les yeux, et son visage s’efface de votre mémoire.",
-  "voix": "Elle mord d’abord, puis tout sort d’un coup, trop bas pour être compris. « Je sais rien, moi. Demandez à quelqu’un d’autre. » Faites-la répéter. Elle parlera plus lentement la deuxième fois, et ce sera la vérité.",
+  "summary": "Kesta Rook est la voleuse qui sévit à l’auberge de la Lanterne sourde, dans la grande ville de l’acte II. À vingt-deux ans, elle rembourse une dette laissée par son père en fouillant les bagages des voyageurs pour le Thalmor, la faction qui gouverne les Hauts-Elfes. Elle vole aussi quelques bourses afin de dissimuler l’objet de ses recherches. Elle a découvert que son maître augmente la dette à mesure qu’elle la rembourse.\n\nAu scénario 5, l’aubergiste Bren demande au groupe de retrouver le voleur. Il ignore qu’il s’agit de la jeune femme à laquelle il donne à manger tous les soirs et qui vit dans un réduit, sous son escalier. Les personnages peuvent la livrer ou l’aider à échapper à ses employeurs.",
+  "appearance": "Kesta est une Bretonne frêle aux ongles rongés, qui garde sa capuche même à table. Elle grelotte dans des vêtements d’été. Sa broche de verre terni est magique : son visage s’efface de la mémoire de quiconque détourne les yeux.",
+  "voix": "Elle commence par rembarrer ses interlocuteurs, puis se confie d’un seul coup, trop bas pour être comprise. Si on la fait répéter, elle parle plus lentement et dit la vérité. « Je sais rien, moi. Demandez à quelqu’un d’autre. »",
   "personality": [
-    "Vive et sur ses gardes",
-    "épuisée d’avoir peur"
+    "Vive et méfiante",
+    "Épuisée par la peur"
   ],
   "goals": [
-    "Quitter la ville avant de devenir inutile, car elle sait comment ses maîtres congédient les gens inutiles.",
-    "Rembourser une dette qui grandit. Elle continue par habitude, et parce qu’on lui dit que c’est possible."
+    "Quitter la ville avant de ne plus être utile à ses maîtres, car elle sait qu’ils la feraient tuer.",
+    "Rembourser une dette qui ne cesse d’augmenter. Elle continue par habitude, et parce qu’on lui répète que c’est possible."
   ],
   "secrets": [
-    "Son maître est l’inquisiteur Syllandil. Il cherche « le dossier », trois feuilles volées, et tous ceux qui les ont lues. Elle comprend vite que ce sont les personnages.",
-    "La broche est un prêt de Syllandil. Elle a prévu de partir avec.",
-    "Elle garde sous sa couverture une page volée à l’inquisiteur, avec le chemin de l’Airain creux, la ruine recherchée par le groupe. Elle voulait s’en faire une arme contre lui."
+    "Son maître est l’inquisiteur Syllandil. Il cherche le dossier et tous ceux qui en ont lu les trois documents. Elle comprend rapidement qu’il s’agit des personnages.",
+    "Syllandil lui a prêté la broche. Elle a l’intention de s’enfuir avec.",
+    "Elle cache sous sa couverture une page volée à l’inquisiteur, qui indique le chemin de l’Airain creux, la ruine que cherche le groupe. Elle comptait s’en servir contre lui."
   ],
   "useInPlay": [
-    "Laissez la porte libre et parlez doucement, elle reste. Barrez-lui le passage, elle file par les toits, et la rattraper demande un jet d’Athlétisme DD 14.",
-    "Le nom de Bren l’arrête net. Elle mange sa soupe et vole ses clients, et elle en a honte."
+    "Elle accepte de discuter si les personnages lui parlent calmement et laissent la porte libre. S’ils lui barrent le passage, elle s’enfuit par les toits, et la rattraper demande un jet d’Athlétisme DD 14.",
+    "Elle s’arrête si l’on mentionne Bren. Elle a honte de voler les clients de l’homme qui la nourrit."
   ],
   "hooks": [
-    "Cachée par le groupe, elle revient la dernière nuit du scénario 5. Personne ne l’a vue entrer. Elle pose sur la table leur propre signalement, volé sur le bureau de Syllandil.",
-    "L’espionne Silene, au scénario 8, accordera plus vite sa confiance à ceux qui l’ont aidée."
+    "Si le groupe l’a cachée, elle revient sans être vue la dernière nuit du scénario 5. Elle lui remet le signalement des personnages, volé sur le bureau de Syllandil.",
+    "Au scénario 8, l’espionne Silene accorde plus facilement sa confiance à ceux qui l’ont aidée."
   ],
   "connections": [
     {
       "slug": "innkeeper-bren-kastor",
-      "relation": "son bienfaiteur, et sa victime",
-      "note": "Il met un bol de côté pour une jeune fille timide qu’il serait incapable de décrire."
+      "relation": "son bienfaiteur",
+      "note": "Il met chaque soir un bol de côté pour une jeune femme timide dont il ne parvient pas à se rappeler le visage. Elle vole ses clients."
     },
     {
       "slug": "inquisitor-syllandil",
       "relation": "son créancier",
-      "note": "Il lui parle toujours gentiment, et elle sait qu’il la ferait tuer sans hésiter."
+      "note": "Il lui parle toujours avec douceur, et elle sait qu’il la ferait tuer sans hésiter."
     }
   ],
   "stats": {
@@ -52,7 +52,7 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Acculée, elle se défend. Autrement, elle court."
+    "note": "Elle cherche à fuir et ne se défend que si elle est acculée."
   },
   "scenarios": [
     "act-ii/quiet-work-and-sharp-teeth"

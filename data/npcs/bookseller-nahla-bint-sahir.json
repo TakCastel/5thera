@@ -12,57 +12,57 @@
     "act": "II",
     "location": "Grande ville (librairie de textes rares)"
   },
-  "summary": "Nahla a bourré la clochette de sa porte avec un chiffon, pour que la rue n’entende pas entrer ses clients. Elle tient une minuscule librairie dans la grande ville de l’acte II, et les livres rapportent peu. Elle vit donc des rendez-vous discrets de son arrière-boutique.\n\nAu scénario 4, les personnages cherchent la seule personne capable de lire leur carte, et cette personne se cache. Nahla peut la faire venir dès le soir. Elle les aime bien, et elle leur réclame quand même un service.",
-  "appearance": "Cette Rougegarde élégante, la quarantaine un peu ronde, s’habille de bleu ou de vert sombre. Elle étudie vos chaussures, puis vos mains, et sert le thé avant de dire un prix.",
-  "voix": "Elle s’enflamme pour une reliure et devient très calme dès qu’on compte. Annoncez le prix, puis laissez un silence. « Touchez, touchez, il a survécu à deux incendies. Pour votre ami, c’est vingt. Je sais. Vingt. »",
+  "summary": "Nahla bint-Sahir est une libraire de la grande ville de l’acte II, spécialisée dans les textes rares. Son commerce rapporte peu, et elle vit surtout des rendez-vous discrets qu’elle organise dans son arrière-boutique.\n\nAu scénario 4, elle permet aux personnages de rencontrer la seule personne capable de lire leur carte, qui se cache du Thalmor. Elle les trouve sympathiques, mais exige un paiement ou un service en échange.",
+  "appearance": "Nahla est une Rougegarde élégante et un peu ronde, d’une quarantaine d’années, vêtue de bleu ou de vert sombre. Elle examine les chaussures puis les mains de ses visiteurs et leur sert le thé avant d’annoncer un prix.",
+  "voix": "Nahla parle avec enthousiasme de ses livres et devient très calme lorsqu’il est question d’argent. Elle annonce son prix, puis se tait. « Pour votre ami, c’est vingt. Je sais. Vingt. »",
   "personality": [
     "Hospitalière",
     "Bonne négociatrice",
     "Prête à prendre des risques pour sa boutique"
   ],
   "goals": [
-    "Sa librairie doit rester ouverte et au-dessus de tout soupçon.",
-    "Elle collectionne les gens qui lui doivent quelque chose, au cas où.",
-    "Un jour, elle voudrait murer l’arrière-boutique et ne vendre que des livres."
+    "Nahla veut que sa librairie reste ouverte et au-dessus de tout soupçon.",
+    "Elle rend des services afin de disposer de débiteurs en cas de besoin.",
+    "Elle espère pouvoir un jour renoncer à ses activités clandestines et ne plus vendre que des livres."
   ],
   "secrets": [
-    "L’an dernier, elle a loué la pièce du fond à des collectionneurs étrangers. C’étaient des hommes du Thalmor, le parti au pouvoir chez les Hauts-Elfes. Elle en a honte et le cache à tout le monde.",
-    "Elle garde la liste des ouvrages qu’ils réclamaient, tous sur les Dwemers, des ingénieurs disparus."
+    "L’année dernière, elle a loué son arrière-boutique à des collectionneurs étrangers qui étaient en réalité des hommes du Thalmor, la faction qui gouverne les Hauts-Elfes. Elle en a honte et ne l’a dit à personne.",
+    "Elle conserve la liste des ouvrages qu’ils demandaient. Tous traitent des Dwemers, un peuple d’ingénieurs disparu."
   ],
   "useInPlay": [
-    "À Haltevoie, elle organise la rencontre avec l’archiviste Celinne Fairmont, à Sentinelle avec le marchand Salim Jarin. Elle demande vingt septims ou un service.",
-    "Le service est de reprendre un vieux relevé de mines prêté à l’apprentie Sera Linne. Le Thalmor le cherche, Nahla a juré ne pas le connaître, et son nom est écrit dedans.",
-    "Si Celinne ou Salim est arrêté, elle le remplace jusqu’au scénario 8, contre vingt septims, car elle risque la prison. Elle rend les papiers cachés par Salim et prête son relevé, qui donne +2 à un jet de Savoir dans la ruine du scénario 6."
+    "Nahla organise la rencontre avec l’archiviste Celinne Fairmont à Haltevoie, ou avec le marchand Salim Jarin à Sentinelle. Elle demande vingt septims ou un service.",
+    "Ce service consiste à récupérer un vieux relevé de mines prêté à l’apprentie Sera Linne. Le Thalmor recherche ce document, et Nahla a juré ne pas le connaître, alors que son nom y est inscrit.",
+    "Si Celinne ou Salim est arrêté, elle prend sa place jusqu’au scénario 8 contre vingt septims, car elle risque la prison. Elle restitue les papiers cachés par Salim et prête son relevé, qui donne un bonus de +2 à un jet de Savoir dans la ruine du scénario 6."
   ],
   "hooks": [
-    "Elle vend vingt septims une information précieuse : la receleuse Lysa Venn décrit les voyageurs au Thalmor.",
-    "Au scénario 5, elle peut loger la voleuse Kesta Rook pour vingt septims, si la guérisseuse Maren n’a plus de place."
+    "Pour vingt septims, elle révèle que la receleuse Lysa Venn vend au Thalmor le signalement des voyageurs.",
+    "Au scénario 5, elle peut héberger la voleuse Kesta Rook pour vingt septims si la guérisseuse Maren n’a plus de place."
   ],
   "connections": [
     {
       "slug": "factor-salim-jarin",
-      "relation": "ils font des affaires ensemble",
-      "note": "Les bateaux, c’est lui. Les gens, c’est elle. Ils échangent leurs services sans tenir de comptes."
+      "relation": "son partenaire en affaires",
+      "note": "Salim fournit les bateaux et Nahla les personnes de confiance."
     },
     {
       "slug": "archivist-celinne-fairmont",
-      "relation": "elles s’aident en secret",
-      "note": "Elle rachète à l’archiviste des documents officiellement perdus."
+      "relation": "son alliée secrète",
+      "note": "Elle rachète à l’archiviste des documents déclarés perdus."
     },
     {
       "slug": "tavern-runner-pip",
-      "relation": "il porte ses messages",
-      "note": "Le garçon de courses lit tout son courrier. Elle le sait, et elle écrit en conséquence."
+      "relation": "son messager",
+      "note": "Pip lit tout son courrier. Elle le sait et rédige ses lettres en conséquence."
     },
     {
       "slug": "apprentice-sera-linne",
-      "relation": "elle lui a prêté un livre",
-      "note": "Elle s’inquiète autant pour la petite que pour son relevé, mais ne parle que du relevé."
+      "relation": "une apprentie à qui elle a prêté un livre",
+      "note": "Elle s’inquiète pour la jeune femme autant que pour son relevé, mais ne parle que de ce dernier."
     },
     {
       "slug": "innkeeper-bren-kastor",
-      "relation": "il lui envoie des clients",
-      "note": "L’aubergiste lui adresse les voyageurs trop timides pour pousser sa porte."
+      "relation": "un aubergiste qui lui envoie des clients",
+      "note": "Il lui adresse les voyageurs qui n’osent pas venir d’eux-mêmes."
     }
   ],
   "scenarios": [

@@ -1,11 +1,9 @@
 import type { Metadata } from 'next'
 import { Adversaires } from '@/components/Adversaires'
 import { ALire } from '@/components/ALire'
-import { Autrement } from '@/components/Autrement'
 import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
-import { Choix } from '@/components/Choix'
 import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
@@ -16,717 +14,541 @@ export const metadata: Metadata = { title: 'Les Ombres de la Lanterne sourde' }
 export default function Page() {
   return (
     <ScenarioPage id="act-ii/quiet-work-and-sharp-teeth">
-      <BookSection title="L’essentiel">
+      <BookSection title="Introduction">
         <p>
-          Toutes les nuits, des hommes au visage gris pillent un hameau au pied de la montagne. En ville, un aubergiste verrouille ses portes chaque soir, et chaque matin un client découvre sa bourse vide. Plus haut, des bergers ont barré un col parce que trois des leurs ont disparu. Tous ont appelé la garde à l’aide, et la garde ne s’est pas déplacée. Ce matin, leurs lettres arrivent sur la table de vos joueurs.
+          Les personnages possèdent une carte qui mène à l’Airain creux, une ruine souterraine bâtie par les Dwemers, un peuple d’ingénieurs disparu depuis des millénaires. Le chemin part de la borne sept, une ancienne pierre de route dont plus personne en ville ne connaît l’emplacement. Dans ce scénario, le groupe doit retrouver cette borne avant que le Thalmor, la faction qui gouverne les Hauts-Elfes, n’envoie ses mercenaires vider la ruine.
         </p>
         <p>
-          Eux sont pressés. Leur carte mène à l’Airain creux, une ruine enfouie sous la montagne par les Dwemers, un peuple d’ingénieurs disparu depuis des millénaires. Le Thalmor, le parti qui gouverne les Hauts-Elfes, va bientôt la vider. Mais le chemin part de la borne sept, une vieille pierre dont la ville a oublié l’emplacement, et seuls les auteurs des trois lettres peuvent les y mener.
+          Trois lettres d’appel à l’aide peuvent l’y conduire. Un hameau est pillé chaque nuit, les clients d’une auberge sont volés dans leur sommeil, et des bergers bloquent un col de montagne. Une seule de ces affaires suffit pour localiser la borne. En résoudre une deuxième rapporte de l’argent, des alliés ou un objet utile, mais laisse au Thalmor le temps de rattraper son retard. Les personnages ne pourront pas secourir tout le monde, et les victimes qu’ils auront écartées reviendront les voir avant leur départ.
+        </p>
+
+        <BookHeading>Contexte</BookHeading>
+        <p>
+          Le Thalmor est à l’origine des trois affaires. Il achète en secret des pièces de machines dwemers et les fait déposer de nuit à la borne sept, à l’écart des regards. Un chariot les y ramasse une fois par semaine et les transporte jusqu’à la côte, d’où elles partent pour Alinor, la capitale des Hauts-Elfes. Les habitants de la région passent souvent devant la borne sans la reconnaître. La mousse en a recouvert le numéro, et ils l’appellent « la pierre aux chèvres », car ils y attachent leurs bêtes.
         </p>
         <p>
-          N’importe laquelle de ces affaires conduit à la borne. Avec une deuxième, le groupe gagne de l’argent, un objet utile ou des amis, et il perd des jours sur l’ennemi. Il ne pourra pas aider tout le monde, et il reverra avant de partir ceux à qui il a dit non.
+          Les pillards du hameau recherchent pour le Thalmor un coffret rempli de ces pièces. La voleuse de l’auberge fouille les voyageurs sur l’ordre de l’inquisiteur <Pnj slug="inquisitor-syllandil">Syllandil</Pnj>, qui a présidé la réunion secrète du scénario 4 et détient les dettes de son père. Les bergers, enfin, réclament trois des leurs. Le Thalmor les a payés il y a une dizaine de jours pour descendre les premiers dans l’Airain creux et en éprouver les dangers, et ils n’en sont pas revenus.
+        </p>
+        <p>
+          Au fond de la ruine, le Thalmor convoite surtout <strong>la tablette</strong>, une plaque de métal où sont gravés les plans d’un « vaisseau éthernautique », un navire volant capable de quitter le monde. Les personnages rencontrent cette expression dans chacune des affaires, mais n’en apprennent le sens qu’à la veille du départ (scène 5).
         </p>
       </BookSection>
 
-      <BookSection title="Ce que les joueurs ne savent pas">
+      <BookSection title="Préparer la partie">
         <p>
-          Le Thalmor est derrière les trois lettres. Il achète en secret des pièces de machines dwemers, et comme ses caisses faisaient jaser en ville, il les fait déposer de nuit à la borne sept. Une fois par semaine, un chariot les emporte vers la côte, puis vers Alinor, la capitale des Hauts-Elfes. Les gens du coin appellent cette borne « la pierre aux chèvres ». La mousse a recouvert le numéro, et ils y attachent leurs bêtes sans se douter de ce qu’elle est.
+          Le scénario s’ouvre à l’auberge de la Lanterne sourde (scène 1). Les scènes 2, 3 et 4 correspondent aux trois affaires et se jouent dans l’ordre choisi par les joueurs. Comptez une à deux heures de jeu pour chacune. La scène 5 réunit tous les fils la veille du départ.
         </p>
         <p>
-          Les pillards du hameau cherchent pour lui un coffret de ces pièces. La voleuse de l’auberge fouille les voyageurs sur son ordre, pour rembourser les dettes de son père. Quant aux trois bergers, il les a payés pour descendre les premiers dans l’Airain creux et voir si l’endroit était dangereux. C’était il y a une dizaine de jours.
+          La ville dépend du choix fait à la fin de l’acte I. Il s’agit de Haltevoie, la grande cité des Bretons, ou de Sentinelle, le port des Rougegardes. Les différences entre les deux sont signalées dans le texte. L’érudit qui a déchiffré la carte au scénario 4 est appelé <strong>le contact</strong>. C’est l’archiviste <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> à Haltevoie, et le marchand <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> à Sentinelle.
         </p>
         <p>
-          Au fond de la ruine, il convoite surtout une tablette de métal qui contient les plans d’un « vaisseau éthernautique », un navire volant capable de quitter le monde. Les joueurs vont croiser ces deux mots pendant tout le chapitre, et ils en apprendront le sens la veille du départ.
+          Si le contact a été arrêté au scénario 4, la libraire <Pnj slug="bookseller-nahla-bint-sahir">Nahla bint-Sahir</Pnj>, qui avait organisé leur première rencontre, tient son rôle jusqu’au scénario 8. Comme elle risque la prison, elle demande vingt septims, la monnaie d’or de l’Empire. Un groupe sans argent peut la payer après la première affaire.
         </p>
+
+        <RuleBox title="L’Avance" label="Règle">
+          <p>
+            Les éclaireurs du Thalmor partent pour la ruine dans quatre jours, et le reste de l’expédition dans huit. L’Avance représente le nombre de jours qui restent avant le départ des éclaireurs. Elle commence à 4, ou à 3 si le groupe n’a pas entendu la date du départ au scénario 4, car le contact a perdu une journée à la découvrir. Notez-la à la vue de tous.
+          </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li><strong>Le hameau (scène 2).</strong> 2 points, retour compris.</li>
+            <li><strong>L’auberge (scène 3).</strong> 1 point.</li>
+            <li><strong>Le col (scène 4).</strong> 2 points, retour compris.</li>
+            <li><strong>Un jour de repos ou un détour.</strong> 1 point.</li>
+          </ul>
+          <p>
+            Si le groupe se sépare pour mener plusieurs affaires à la fois, seule la plus longue est décomptée. Plus l’Avance est basse à la fin du scénario, plus les mercenaires seront nombreux à la sortie de la ruine.
+          </p>
+        </RuleBox>
+        <RuleBox title="L’Attention" label="Règle">
+          <p>
+            L’Attention, de 0 à 6, mesure l’ardeur avec laquelle le Thalmor recherche le groupe. Elle conserve la valeur atteinte à la fin du scénario 4.
+          </p>
+          <p>
+            En ville, tout jet raté l’augmente de 1, même lorsque l’action réussit avec une complication, parce que le personnage s’est fait remarquer. Les jets ratés hors de la ville ne l’augmentent pas.
+          </p>
+          <p>
+            Lorsqu’elle atteint 6, trois soldats du Thalmor attaquent le groupe la nuit suivante (voir « La nuit avant le départ », scène 5). L’Attention redescend ensuite à 3.
+          </p>
+        </RuleBox>
+        <RuleBox title="Réussites et échecs" label="Règle">
+          <p>
+            Comme dans les scénarios précédents, un jet n’est un échec que s’il manque au moins 5 points pour atteindre le DD. S’il en manque de 1 à 4, l’action réussit avec une complication. En ville, cette complication est la hausse de l’Attention.
+          </p>
+        </RuleBox>
       </BookSection>
 
-      <BookSection title="Trois lettres sur la table">
+      <BookSection title="1. Trois lettres">
         <p>
-          Au scénario 4, les personnages ont trouvé un allié capable de lire leur carte. À Haltevoie, la grande ville des Bretons, c’est l’archiviste <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>. À Sentinelle, le port des Rougegardes, c’est le marchand <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>. Cette page l’appelle « le contact ». Il leur a donné rendez-vous à l’aube à la Lanterne sourde, l’auberge de la place du marché.
+          Le contact a donné rendez-vous aux personnages à l’aube à la Lanterne sourde, une auberge de la place du marché. Lisez ou paraphrasez le texte suivant.
         </p>
         <ALire>
           <p>
-            L’auberge n’a pas encore ouvert ses volets. Le patron lave le sol à grande eau entre les bancs retournés. Une seule lanterne de fer brûle au-dessus de votre table, et le fond de la salle est noir. Vous y devinez une petite table, avec un verre de vin encore plein.
+            Les volets de l’auberge sont encore fermés. L’aubergiste passe la serpillière entre les bancs retournés, et une unique lanterne de fer éclaire votre table. Le fond de la salle reste dans l’ombre. On y distingue une petite table où quelqu’un a laissé un verre de vin plein.
           </p>
           <p>
-            Votre contact vous attend, les yeux rouges. Trois lettres sont étalées devant lui, chacune coincée sous un bol. La première est écrite sur du papier d’emballage, la deuxième sent le ragoût, et la pluie a fait couler l’encre de la dernière.
-          </p>
-          <p>« Tous ces gens ont écrit à la garde. La garde a répondu qu’elle verrait. » Il retire les bols. « Lisez. »</p>
-        </ALire>
-        <p>
-          Distribuez les lettres à trois joueurs, qui les lisent à voix haute. La première est de Mira Tilsen, la doyenne d’un hameau.
-        </p>
-        <ALire titre="La lettre sur du papier d’emballage">
-          <p>
-            « Des morts viennent chez nous la nuit. Ils ont la figure grise et ils ont tué les Orsel dans leur lit. Mais ils ont laissé le grain, et ils ont pris les poulies de la grange. J’ai soixante-treize ans et je n’ai jamais vu un mort voler une poulie. Il ne leur reste plus beaucoup de maisons à faire. Mira Tilsen, à Val-aux-Gerbes. »
-          </p>
-        </ALire>
-        <p>La deuxième est de Bren Kastor, le patron, qui frotte le même carreau depuis un moment pour écouter.</p>
-        <ALire titre="La lettre qui sent le ragoût">
-          <p>
-            « On vole mes clients pendant qu’ils dorment. Je verrouille la porte de derrière moi-même, et le matin elle est ouverte. On leur prend leur bourse et on lit leur courrier. La moitié sont déjà partis. N’envoyez pas de soldats, l’autre moitié partirait. Bren Kastor. »
+            Votre contact a les yeux rougis par une nuit sans sommeil. Trois lettres sont posées devant lui, chacune maintenue à plat par un bol. « La garde les a toutes reçues, dit-il en les poussant vers vous. Elle n’a envoyé personne. »
           </p>
         </ALire>
         <p>
-          La dernière est de Ra’zzir, un marchand rencontré au scénario 3. C’est un Khajiit, un homme-chat, et il dit « Ra’zzir » au lieu de « je ».
+          Remettez les lettres à trois joueurs différents et demandez-leur de les lire à voix haute. La première vient de Mira Tilsen, la doyenne du hameau de Val-aux-Gerbes. La deuxième est de Bren Kastor, le patron de la Lanterne sourde, qui écoute la conversation en lavant le sol. La troisième a été envoyée par Ra’zzir, un marchand khajiit rencontré au scénario 3, qui parle de lui-même à la troisième personne.
         </p>
-        <ALire titre="La lettre mouillée">
+        <ALire titre="Lettre de Mira Tilsen, sur du papier d’emballage">
           <p>
-            « Ra’zzir a trois chariots arrêtés sous un col. Des bergers bloquent la route. Ils racontent que des étrangers très polis ont emmené trois hommes de leur village, et qu’on ne les a jamais revus. Ra’zzir est poli lui aussi, et maintenant on pointe des arcs sur lui. Il paiera ceux qui le feront passer. »
+            « Des morts au visage gris entrent chaque nuit dans nos maisons. Ils ont tué les Orsel dans leur lit. Ils n’ont pas touché au grain, mais ils ont emporté les poulies de la grange, et à soixante-treize ans je n’avais jamais entendu parler de morts qui volent des poulies. Presque toutes les maisons ont été visitées. Venez vite. Mira Tilsen, Val-aux-Gerbes. »
+          </p>
+        </ALire>
+        <ALire titre="Lettre de Bren Kastor, tachée de ragoût">
+          <p>
+            « Un voleur dépouille mes clients la nuit. Il prend les bourses et ouvre le courrier. Je ferme la porte de derrière à clé chaque soir et je la retrouve ouverte chaque matin. La moitié de mes chambres sont vides. N’envoyez pas de soldats, ils feraient fuir les autres. Bren Kastor. »
+          </p>
+        </ALire>
+        <ALire titre="Lettre de Ra’zzir, délavée par la pluie">
+          <p>
+            « Les trois chariots de Ra’zzir sont arrêtés au pied d’un col. Des bergers barrent la route. Ils disent que des étrangers très courtois ont emmené trois hommes de leur village, qui ne sont jamais rentrés. Depuis, ils visent de leurs arcs tous les marchands courtois. Ra’zzir paiera ceux qui le feront passer. »
           </p>
         </ALire>
         <p>
-          Le contact baisse la voix. « Des poulies, du courrier ouvert, des étrangers très polis. Pour moi, c’est le Thalmor à chaque fois. Ses caisses montent quelque part dans la montagne, et je parie qu’elles passent par votre borne. L’un de ces gens l’a forcément vue. »
+          Le contact reconnaît dans ces trois récits les méthodes du Thalmor. Il sait que des caisses montent régulièrement vers la montagne et suppose qu’elles passent par la borne sept. L’un des auteurs l’a donc probablement vue. Il ne sait pas laquelle des affaires choisir et n’a personne d’autre à envoyer.
         </p>
         <p>
-          Si on lui demande par où commencer, il écarte les mains. « J’ai passé la nuit à me le demander. Si vous n’y allez pas, je ne connais personne d’autre à envoyer. »
+          Annoncez alors aux joueurs le coût en Avance de chaque affaire. Prévenez-les aussi des risques si le groupe envisage de se séparer, car le hameau peut lui opposer cinq hommes armés, et le col cinq archers.
         </p>
         <p>
-          Annoncez alors le prix de chaque affaire et laissez les joueurs en discuter. Comptez une heure ou deux de jeu par affaire. Si l’un d’eux s’intéresse au verre de vin, Bren se rappelle l’avoir servi hier soir, mais il a oublié à qui. C’était à sa voleuse.
+          Si les personnages s’intéressent au verre de vin, Bren se souvient de l’avoir servi la veille, sans pouvoir dire à qui. Il était destiné à la voleuse (scène 3).
         </p>
-        <RuleBox title="Les jours d’avance sur le Thalmor" label="Règle">
-          <p>
-            Les éclaireurs du Thalmor partiront pour la ruine dans quatre jours, et le gros de l’expédition dans huit. L’Avance compte les jours qui restent avant les éclaireurs. Écrivez un 4 au milieu de la table, ou un 3 si le groupe n’a pas entendu la date du départ au scénario 4, car le contact a passé une journée à la découvrir.
-          </p>
-          <ul>
-            <li><strong>Le hameau :</strong> 2 points, retour compris.</li>
-            <li><strong>L’auberge :</strong> 1 point.</li>
-            <li><strong>Le col :</strong> 2 points, retour compris.</li>
-            <li><strong>Un jour de repos ou un détour :</strong> 1 point.</li>
-          </ul>
-          <p>
-            Si le groupe se sépare, seule l’affaire la plus longue compte. Prévenez-le qu’il affrontera peut-être cinq hommes armés au hameau, ou cinq archers au col. À la sortie de la ruine, des mercenaires l’attendront, d’autant plus nombreux que l’Avance sera basse.
-          </p>
-        </RuleBox>
-        <Autrement titre="Si les joueurs refusent les trois affaires">
-          <p>
-            Le contact épluche de vieilles cartes de mines et finit par y trouver la borne. Ces recherches coûtent 2 points d’Avance. Passez à « La dernière soirée en ville ».
-          </p>
-        </Autrement>
-        <Autrement titre="Si le contact a été arrêté au scénario 4">
-          <p>
-            La libraire <Pnj slug="bookseller-nahla-bint-sahir">Nahla bint-Sahir</Pnj>, qui avait organisé leur première rencontre, tient son rôle jusqu’au scénario 8. Elle risque la prison, et elle réclame vingt septims, les pièces d’or de l’Empire. Un groupe sans le sou la paiera après la première affaire.
-          </p>
-        </Autrement>
+
+        <BookHeading>Si les personnages refusent les trois affaires</BookHeading>
+        <p>
+          Le contact dépouille d’anciennes cartes minières et finit par y trouver la borne. Le groupe y perd 2 points d’Avance. Passez directement à la scène 5.
+        </p>
       </BookSection>
 
-      <BookSection title="Le hameau pillé la nuit">
+      <BookSection title="2. Val-aux-Gerbes">
         <p>
-          À Val-aux-Gerbes, la moisson pourrit sur pied. Depuis une semaine, dès que le soir tombe, les onze familles s’enferment chez elles et écoutent marcher dehors. Elles croient à des draugr, les morts-vivants des vieux tombeaux. Beaucoup sont rougegardes, et pour ce peuple, frapper un mort est un sacrilège, si bien que personne n’a levé la main sur les visiteurs. La quatrième nuit, un couple a été étranglé dans son lit, les Orsel.
+          Ce hameau de onze familles vit de ses champs, au pied de la montagne. Depuis une semaine, ses habitants s’enferment à la tombée de la nuit et laissent la moisson pourrir sur pied. Ils se croient assaillis par des draugr, les morts-vivants des anciens tombeaux. Beaucoup sont rougegardes, et leur peuple tient pour sacrilège de frapper un mort, si bien que personne n’a résisté. Au cours de la quatrième nuit, les Orsel, un couple de paysans, ont été étranglés dans leur lit.
         </p>
         <p>
-          Les morts sont cinq pillards au visage barbouillé de cendre. L’an dernier, un acheteur du Thalmor est venu au hameau demander de la ferraille des Nains, et un enfant lui a montré un joli rouage dwemer. L’acheteur n’a pas su de quelle maison il sortait, alors les pillards les fouillent toutes.
-        </p>
-        <p>
-          Le coffret est chez Odran Sel, un fermier. Les Orsel étaient ses voisins. Il a compris qu’ils étaient morts à sa place, il se tait, et sa maison est la dernière de la liste. Les pillards viendront cette nuit.
+          Les prétendus morts sont cinq pillards au visage couvert de cendre. L’an dernier, un acheteur du Thalmor est venu au hameau chercher des objets dwemers, et un enfant lui a montré un rouage. L’acheteur n’ayant pas su de quelle maison il provenait, les pillards les fouillent l’une après l’autre. Le coffret qu’ils cherchent appartient à Odran Sel, le voisin des Orsel. Sa maison est la dernière de la liste, et ils la visiteront cette nuit.
         </p>
 
-        <BookHeading>Mira vide sa bourse sur la table</BookHeading>
+        <BookHeading>L’arrivée</BookHeading>
         <p>
-          Quand le groupe arrive, en plein après-midi, la place est vide et les volets sont clos. Un seau est resté renversé près du puits. Derrière une fenêtre, un enfant demande si ce sont eux, les soldats, et on le fait taire.
+          Les personnages atteignent le hameau en plein après-midi. La place est déserte, les volets sont clos et un seau renversé traîne près du puits. Derrière une fenêtre, un enfant demande si ce sont les soldats, et quelqu’un le fait taire.
         </p>
         <Plan id="act-ii/quiet-work-and-sharp-teeth" cle="hameau" />
         <p>
-          <Pnj slug="elder-mira-tilsen">Mira Tilsen</Pnj> les fait entrer dans sa cuisine encombrée de couvertures, où dorment ceux qui n’osent plus rester chez eux. Elle dégage un coin de table et y vide une bourse de trente septims, presque tout en petites pièces.
+          <Pnj slug="elder-mira-tilsen">Mira Tilsen</Pnj>, la doyenne, les reçoit dans sa cuisine, où dorment les habitants qui n’osent plus rester chez eux. Elle leur offre à manger et une récompense de trente septims, réunie pièce par pièce auprès de toutes les familles. C’est elle qui a découvert les corps des Orsel, qu’elle avait autrefois mariés.
         </p>
         <p>
-          « Tout le monde a donné. Comptez, si vous voulez, moi j’ai compté deux fois. Vous avez mangé ? » Elle cherche des bols. « Les Orsel, c’est moi qui les ai mariés, et c’est moi qui les ai trouvés. Le prêtre d’Arkay ne veut pas monter tant que ça dure. Alors ils attendent, et ce n’est pas bien, de faire attendre des morts. »
-        </p>
-        <p>
-          Arkay est le dieu des morts, que les Rougegardes appellent Tu’whacca. Un corps enterré avec sa bénédiction ne se relèvera jamais, dit-on. Les Orsel ne l’ont pas reçue, et depuis trois jours, les voisins pressent le pas devant leur porte.
+          Elle souhaite avant tout pouvoir les enterrer. Le prêtre d’Arkay, le dieu des morts que les Rougegardes nomment Tu’whacca, refuse de monter au hameau tant que durent les attaques. Selon la croyance, seul un corps enterré avec sa bénédiction est certain de ne jamais se relever. Les Orsel attendent la leur depuis trois jours, et leurs voisins évitent de passer devant leur porte.
         </p>
 
-        <BookHeading>Des morts qui volent des poulies</BookHeading>
+        <BookHeading>L’enquête</BookHeading>
         <p>
-          Le groupe a quelques heures avant la nuit. Montrez-lui ces indices sans jet, à mesure qu’il visite, et laissez les joueurs conclure.
+          Le groupe dispose de quelques heures avant la nuit. Donnez les indices suivants sans jet aux personnages qui visitent les lieux.
         </p>
-        <ul>
-          <li><strong>À la grange,</strong> le cadenas a été crocheté proprement. Le grain est intact, mais il manque une corde, de l’huile et deux poulies.</li>
-          <li><strong>Chez les Orsel,</strong> le plancher est arraché. Les voisins l’ont entendu craquer la nuit d’après le meurtre.</li>
-          <li><strong>Sur le montant du lit,</strong> une main a laissé une trace de cendre.</li>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li><strong>La grange.</strong> Le cadenas a été crocheté avec soin. Le grain est intact, mais une corde, de l’huile et deux poulies ont disparu.</li>
+          <li><strong>La maison des Orsel.</strong> Le plancher a été arraché. Les voisins ont entendu craquer les lames la nuit qui a suivi le meurtre.</li>
+          <li><strong>Le lit des Orsel.</strong> Une main a laissé une empreinte de cendre sur le montant.</li>
         </ul>
         <p>
-          La conclusion est à eux : des vivants déguisés cherchent un objet caché, et ils préparent une descente dans un trou profond. Ce trou, c’est le puits de l’Airain creux.
+          Ces indices montrent que les assaillants sont des vivants déguisés, qu’ils cherchent un objet caché et qu’ils se préparent à descendre dans un trou profond. Il s’agit du grand puits de l’Airain creux. Laissez les joueurs parvenir seuls à ces conclusions.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Lire les traces dans les champs',
-              test: 'Survie ou Perception DD 11',
-              suite: 'Cinq paires de bottes, venues du petit bois. Elles ont visité les maisons dans l’ordre, et il ne manque que celle d’Odran.',
-              rate: 'impossible de deviner leur prochaine cible. La nuit venue, les pillards surprennent le groupe avant qu’il ait préparé une embuscade.'
-            },
-            {
-              quoi: 'Faire parler Odran',
-              test: 'Discours DD 12',
-              suite: 'Il avoue, il montre le coffret et il indique un ravin derrière le petit bois. En s’y cachant, le groupe a +2 à la Furtivité cette nuit.',
-              rate: 'il se réfugie chez lui. Au milieu de la nuit, pris de panique, il traverse la cour pour changer le coffret de cachette, sous les yeux du groupe et des pillards.'
-            },
-            {
-              quoi: 'Préparer le terrain',
-              suite: 'À Haltevoie, le blé trempé est assez haut pour cacher un homme. À Sentinelle, l’orge est trop basse, mais une vanne permet d’inonder le champ avec l’eau du canal. Les pillards s’embourbent alors, et le groupe joue avant eux pendant tout le combat.'
-            }
-          ]}
-        />
-
-        <BookHeading>Odran a entendu du bruit</BookHeading>
         <p>
-          <Pnj slug="farmer-hadrin-sel">Odran Sel</Pnj>, un grand Rougegarde maigre, vit avec sa femme et ses enfants. Il a ramassé dans le ravin des rouages dwemers que ses petits font tourner comme des toupies. Dès le premier pillage, il a caché le coffret sous la mangeoire de son étable. L’étable est de l’autre côté d’une petite cour, et une échelle mène au toit plat de la maison.
+          Un personnage qui réussit un jet de Survie ou de Perception DD 11 relève dans les champs les traces de cinq paires de bottes, venues du petit bois voisin. Elles ont visité les maisons dans l’ordre, et seule celle d’Odran a été épargnée. En cas d’échec, le groupe ne peut pas prévoir la prochaine cible, et les pillards le surprennent pendant la nuit avant qu’il ait pu préparer une embuscade.
+        </p>
+        <p>
+          Les personnages peuvent également aménager le terrain. Près de Haltevoie, le blé est assez haut pour dissimuler un homme. Près de Sentinelle, l’orge est trop basse, mais une vanne permet d’inonder le champ avec l’eau du canal. Les pillards s’y embourbent, et le groupe joue avant eux pendant tout le combat.
+        </p>
+
+        <BookHeading>Odran Sel</BookHeading>
+        <p>
+          <Pnj slug="farmer-hadrin-sel">Odran Sel</Pnj>, un fermier rougegarde grand et maigre, vit avec sa femme et ses enfants. Il a trouvé les rouages dwemers dans un ravin, et ses enfants s’en servaient comme de toupies. Au premier pillage, il a caché le coffret sous la mangeoire de son étable, de l’autre côté d’une petite cour. Une échelle permet de monter sur le toit plat de sa maison.
         </p>
         <Plan id="act-ii/quiet-work-and-sharp-teeth" cle="odran" />
         <p>
-          La nuit du meurtre, il a tout entendu à travers le mur. Il évite Mira depuis, et le secret l’étouffe. Il parle d’abord du temps qu’il fait.
+          La nuit du meurtre, Odran a tout entendu à travers le mur et n’est pas intervenu. Il a compris que les Orsel étaient morts à sa place. Rongé par la honte, il évite Mira et détourne la conversation dès qu’on l’interroge. « J’ai voulu croire que c’était leur chien qui faisait ce bruit. Les Orsel n’ont jamais eu de chien. »
         </p>
         <p>
-          « Il va pleuvoir, je crois. Enfin, peut-être pas. » Il regarde ses bottes. « C’est moi qui l’ai, ce qu’ils cherchent. Les Orsel, je les ai entendus, cette nuit-là. Je me suis dit, c’est leur chien. Et je me suis rendormi. Enfin non, je ne me suis pas rendormi. Ils n’ont pas de chien. »
+          Un jet de Discours DD 12 réussi le pousse à avouer. Il montre le coffret et signale un ravin derrière le petit bois. Si les personnages s’y cachent, ils bénéficient d’un bonus de +2 à la Furtivité pour la nuit. En cas d’échec, il s’enferme chez lui. Au milieu de la nuit, pris de panique, il traverse la cour pour déplacer le coffret, à la vue du groupe et des pillards.
         </p>
         <p>
-          Si on lui demande pourquoi il n’a pas rendu le coffret, il y a pensé. « Et je le pose où ? Devant ma porte ? Mira le verrait avant eux. Prenez-le, vous. Demain, quand ils seront partis. Mais ne lui dites pas. »
-        </p>
-        <p>
-          Il tient parole au matin, même s’il n’avait rien avoué la veille, à condition que les pillards n’aient pas pris le coffret. Le groupe y trouve une tige d’airain, un outil dwemer qui donnera +2 à un seul jet sur un mécanisme, au scénario 6.
+          Odran n’a pas rendu le coffret de peur que Mira ne découvre son secret. Il demande aux personnages de ne rien lui dire et promet de le leur donner le lendemain, après le départ des pillards.
         </p>
 
-        <BookHeading>Les pillards traversent le champ</BookHeading>
+        <BookHeading>Trésor</BookHeading>
         <p>
-          Au milieu de la nuit, cinq silhouettes grises quittent le petit bois et avancent vers la maison d’Odran. <Pnj slug="bandit-captain-ronvek">Ronvek</Pnj>, leur chef, a été chassé de la Légion, l’armée de l’Empire, pour avoir vendu le grain de son fort. Il a inventé les draugr pour que les habitants restent enfermés et que personne ne soit blessé. Mais Skerr, un de ses hommes, a étranglé les Orsel, et Ronvek a maintenant aussi peur de lui que le hameau.
-        </p>
-        <p>Les personnages cachés près du champ les entendent chuchoter.</p>
-        <p>« Cette nuit, on ne touche à personne. Skerr, tu m’écoutes ? »</p>
-        <p>« Je vous écoute, chef. »</p>
-        <p>« Tu m’écoutais aussi, l’autre fois. »</p>
-        <Choix
-          options={[
-            {
-              quoi: 'Tendre une embuscade',
-              test: 'Furtivité DD 12, en groupe',
-              suite: 'La première attaque de chacun inflige 1d6 dégâts de plus. Un piège, ou le coffret posé en appât, donne +2 au jet. Ronvek sonne la retraite au deuxième pillard à terre, et il se rend si on lui barre la route.',
-              rate: 'un pillard repère le groupe. Le combat s’engage sans les dégâts supplémentaires.'
-            },
-            {
-              quoi: 'Interpeller Ronvek',
-              test: 'Discours DD 13',
-              suite: 'Il lève la main et ses hommes s’arrêtent. Le groupe a +2 s’il accuse Skerr par son nom.',
-              rate: 'Skerr se jette sur le personnage le plus proche, et le combat commence.'
-            },
-            {
-              quoi: 'Les laisser faire et les suivre',
-              test: 'Furtivité DD 12',
-              suite: 'Mettez d’abord Odran et sa famille à l’abri chez Mira, et dites aux joueurs que c’est nécessaire. Un seul personnage lance le dé. Les pillards emportent le coffret vers la montagne : jouez « Suivre les pillards jusqu’à la borne ».',
-              rate: 'à mi-chemin, ils se retournent. Le groupe doit se battre ou négocier.'
-            }
-          ]}
-        />
-        <Autrement titre="Si le groupe perd le combat">
-          <p>
-            Ronvek empêche ses hommes d’achever les blessés et repart avec le coffret. Mira recoud tout le monde sur sa table de cuisine. Au matin, des empreintes toutes fraîches conduisent à la borne.
-          </p>
-        </Autrement>
-
-        <BookHeading>Que faire de Ronvek et de Skerr</BookHeading>
-        <p>
-          Si Ronvek s’est rendu ou s’il négocie, il s’essuie le visage d’un revers de manche. Sous la cendre, c’est un homme de cinquante ans, épuisé, qui regarde Skerr et plus du tout les personnages.
-        </p>
-        <p>« J’avais dit qu’on ne touchait à personne. »</p>
-        <p>
-          « Elle était réveillée. Elle allait crier et tout le hameau serait sorti. Vous étiez dehors, chef. Vous m’avez demandé si c’était réglé, et j’ai dit oui. »
-        </p>
-        <p>
-          Si les joueurs demandent à Ronvek pourquoi il l’a gardé, il répond sans baisser la voix. « Parce que je dors à côté de lui. » Il leur propose un marché : ils gardent Skerr, et lui s’en va.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Accepter le marché',
-              suite: 'Il livre Skerr et le billet de son employeur, puis il disparaît avec ses trois autres hommes. Sans le coffret, il n’ose plus se présenter à la borne, et il quitte la région.'
-            },
-            {
-              quoi: 'Vouloir les arrêter tous',
-              suite: 'La garde le pendrait à côté de Skerr, et il le sait. Il préfère se battre.'
-            }
-          ]}
-        />
-        <p>
-          Les habitants attachent Skerr au puits. Une moitié du hameau réclame une corde, l’autre veut le livrer à la garde, et on commence à se bousculer. Mira demande au groupe de trancher devant tout le monde. « Si c’est moi, je le pends. Et après, il faut que je vive ici avec ceux qui ne voulaient pas. » Tous se plieront à la réponse des personnages.
+          Au matin, Odran remet le coffret au groupe, même s’il n’avait rien avoué la veille, à condition que les pillards ne l’aient pas emporté. Parmi les rouages se trouve une tige d’airain, un outil dwemer qui donne un bonus de +2 à un seul jet sur un mécanisme au scénario 6.
         </p>
 
-        <BookHeading>Suivre les pillards jusqu’à la borne</BookHeading>
+        <BookHeading>Les pillards</BookHeading>
         <p>
-          Après une heure de marche dans le noir, les pillards s’arrêtent devant une pierre dressée au bord d’un chemin. Un homme en gris sort de derrière. C’est un messager de Vaelor, le jeune espion du Thalmor lancé aux trousses des personnages. Il compte les rouages un par un et paie Ronvek.
+          Au milieu de la nuit, cinq silhouettes grises sortent du petit bois et traversent le champ vers la maison d’Odran. Leur chef, <Pnj slug="bandit-captain-ronvek">Ronvek</Pnj>, a été chassé de la Légion, l’armée de l’Empire, pour avoir vendu le grain de son fort. Il avait imaginé les draugr afin que les habitants restent chez eux et que personne ne soit blessé. L’un de ses hommes, Skerr, a pourtant étranglé les Orsel, et Ronvek le craint désormais autant que les villageois. Les personnages cachés près du champ l’entendent ordonner à voix basse à Skerr de ne toucher à personne cette fois.
         </p>
         <p>
-          « Il ne manque plus que la tablette du vaisseau. Celle-là, elle est au fond du grand puits. »
+          Tendre une embuscade demande un jet de groupe de Furtivité DD 12, avec un bonus de +2 si les personnages ont installé un piège ou posé le coffret en appât. En cas de réussite, la première attaque de chacun inflige 1d6 dégâts supplémentaires. En cas d’échec, un pillard les repère et le combat s’engage sans cet avantage. Ronvek ordonne la retraite lorsque deux pillards sont à terre, et se rend si on lui coupe la route.
         </p>
-        <p>« Un vaisseau ? demande Ronvek. Ici ? »</p>
         <p>
-          L’homme en gris referme le coffret et reprend seul la route de la ville. Les personnages viennent de trouver la borne sept, sans un coup d’épée. Ils peuvent aussi récupérer le coffret, avec sa tige d’airain, s’ils osent arrêter le messager.
+          Un personnage peut aussi interpeller Ronvek et tenter un jet de Discours DD 13, avec un bonus de +2 s’il accuse Skerr par son nom. En cas de réussite, Ronvek arrête ses hommes et accepte de négocier. En cas d’échec, Skerr se jette sur le personnage le plus proche, et le combat commence.
         </p>
-        <Autrement titre="Si le groupe attaque l’homme en gris">
-          <p>
-            C’est un soldat du Thalmor en civil, et les cinq pillards l’aident s’ils sont encore là. Le groupe reprend le coffret. Vaelor, lui, ne voit pas revenir son messager, et l’Attention, qui mesure à quel point le Thalmor recherche le groupe, monte de 1.
-          </p>
-        </Autrement>
+        <p>
+          Enfin, le groupe peut laisser les pillards s’emparer du coffret et les suivre. Il faut d’abord mettre Odran et sa famille à l’abri chez Mira. Indiquez-le clairement aux joueurs. Un seul personnage effectue ensuite un jet de Furtivité DD 12 pour tout le groupe. En cas de réussite, passez à « La borne sept ». En cas d’échec, les pillards se retournent à mi-chemin, et les personnages doivent se battre ou négocier.
+        </p>
 
-        <BookHeading>L’enterrement des Orsel</BookHeading>
+        <BookHeading>Négocier avec Ronvek</BookHeading>
         <p>
-          À l’aube, il suffit de remonter les traces des pillards pour arriver à la pierre aux chèvres. Sous la mousse, un sept est gravé. Il n’y a plus de caisses à voler : le chariot du Thalmor est passé la veille, et il ne reste que de la laine d’emballage et des marques de roues. L’homme en gris a attendu le coffret jusqu’à la fin de la nuit, puis il est parti. Si Ronvek a parlé assez tôt pour qu’on aille l’y surprendre, servez-vous de l’encadré ci-dessus.
+          Ronvek, un homme épuisé d’une cinquantaine d’années, reproche à Skerr la mort des Orsel. Skerr répond sans remords que la femme allait crier et que son chef, resté dehors, savait très bien ce qui s’était passé. Si les personnages demandent à Ronvek pourquoi il l’a gardé auprès de lui, il avoue devant ses hommes qu’il a peur de lui, car il dort chaque nuit à côté de lui.
         </p>
         <p>
-          Ronvek, vivant ou mort, avait sur lui le billet de son employeur. Le cachet représente trois plumes autour d’un œil, comme sur le dossier, les papiers volés au Thalmor qui valent aux personnages d’être pourchassés. Un trait relie la borne à un « grand puits » par le chemin des mines. Au dos, Ronvek a griffonné : « Tablette. Vaisseau éthernautique. »
+          Il propose de livrer Skerr en échange de sa liberté. Si les personnages acceptent, il leur remet aussi le billet de son employeur, puis s’en va avec ses trois autres hommes. Sans le coffret, il n’ose pas se présenter à la borne et quitte la région. Si les personnages veulent arrêter toute la bande, Ronvek choisit de se battre, car il sait que la garde le pendrait avec Skerr.
         </p>
         <p>
-          Au hameau, les volets sont ouverts et le prêtre d’Arkay est enfin monté. Odran a tenu à creuser la tombe lui-même. Mira remercie le groupe, puis elle demande : « Pourquoi eux ? Ils n’avaient rien, chez eux. » Derrière elle, la pelle s’arrête.
+          Les villageois attachent Skerr au puits. La moitié veut le pendre, l’autre le livrer à la garde. Mira redoute de diviser le hameau en choisissant elle-même et demande aux personnages de trancher devant tous. Les habitants respectent leur décision, quelle qu’elle soit.
         </p>
-        <p>Si les joueurs connaissent la vérité, taisez-vous et laissez-les se regarder.</p>
-        <Choix
-          options={[
-            {
-              quoi: 'Garder le secret d’Odran',
-              suite: 'Mira hoche la tête et rejoint les autres. Odran se remet à creuser, et il ne lèvera plus les yeux de la journée.'
-            },
-            {
-              quoi: 'Dire la vérité à Mira',
-              suite: 'Autour d’Odran, les voisins reculent. Il doit quitter le hameau avant le soir avec les siens, et il demande au groupe une escorte jusqu’en ville. Le contact lui trouvera une place dans une écurie.'
-            }
-          ]}
-        />
-        <RuleBox title="Un bol de trop" label="Quelque chose cloche">
+
+        <BookHeading>En cas de défaite</BookHeading>
+        <p>
+          Ronvek empêche ses hommes d’achever les blessés et repart avec le coffret. Mira soigne les personnages dans sa cuisine. Au matin, des empreintes fraîches les mènent à la borne.
+        </p>
+
+        <BookHeading>La borne sept</BookHeading>
+        <p>
+          S’ils sont suivis, les pillards marchent une heure dans l’obscurité et s’arrêtent devant une pierre dressée au bord d’un chemin. Un homme vêtu de gris les y attend. C’est un messager de Vaelor, le jeune espion du Thalmor chargé de retrouver les personnages. Il compte les rouages et paie Ronvek, puis lui apprend qu’il ne manque plus que la tablette du vaisseau, au fond du grand puits. Il reprend ensuite seul la route de la ville avec le coffret. Le groupe a trouvé la borne sans combattre et peut encore récupérer le coffret et sa tige d’airain en arrêtant le messager.
+        </p>
+        <p>
+          L’homme en gris est un soldat du Thalmor en civil. Si les cinq pillards sont encore présents, ils se battent à ses côtés. En cas de victoire, le groupe reprend le coffret, mais Vaelor remarque la disparition de son messager, et l’Attention augmente de 1.
+        </p>
+        <p>
+          Si les personnages n’ont pas suivi les pillards, ils découvrent la borne à l’aube en remontant leurs traces. Un sept est gravé sous la mousse. Le chariot du Thalmor est passé la veille et n’a laissé que de la laine d’emballage et des marques de roues. L’homme en gris a attendu le coffret jusqu’à la fin de la nuit avant de repartir. Si Ronvek a parlé assez tôt, le groupe peut encore l’y surprendre.
+        </p>
+
+        <RuleBox title="Le billet de Ronvek" label="Document">
           <p>
-            Après l’enterrement, Mira sert à manger à tout le monde. Quand chacun est assis, elle reste debout avec un bol dans la main et elle recompte les gens autour de la table.
+            Ronvek porte ce billet sur lui, qu’il soit vivant ou mort. Le cachet représente trois plumes autour d’un œil, comme celui du dossier, les documents volés au Thalmor qui valent aux personnages d’être recherchés. Un trait y relie la borne à un « grand puits » par le chemin des mines. Au dos, Ronvek a noté : « Tablette. Vaisseau éthernautique. »
+          </p>
+        </RuleBox>
+
+        <BookHeading>Développement</BookHeading>
+        <p>
+          Une fois les pillards partis, le prêtre d’Arkay monte enfin au hameau pour enterrer les Orsel. Odran a insisté pour creuser la tombe. Mira remercie les personnages, puis leur demande devant lui pourquoi les pillards s’en sont pris à un couple qui ne possédait rien.
+        </p>
+        <p>
+          Si les personnages gardent le secret, Mira n’insiste pas, et Odran se remet à creuser sans oser lever les yeux. S’ils révèlent la vérité, les voisins se détournent de lui. Il doit quitter le hameau avec sa famille avant le soir et demande au groupe de l’escorter jusqu’en ville, où le contact lui trouve une place dans une écurie.
+        </p>
+
+        <RuleBox title="Le bol de trop" label="Événement étrange">
+          <p>
+            Après l’enterrement, Mira sert un repas aux personnages et aux habitants. Une fois tout le monde assis, il lui reste un petit bol dans la main, usé par un long usage et décoré d’un poisson bleu. Elle dit avoir sorti celui de son fils, puis s’étonne, car elle n’a jamais eu de fils. Elle range le bol au fond du buffet. Si on lui en reparle, elle ne se souvient de rien.
           </p>
           <p>
-            « C’est drôle, dit-elle. J’ai sorti celui de mon fils. » Elle fronce les sourcils. « Je n’ai pas eu de fils. » Le bol est petit, avec un poisson bleu peint au fond, et le bord est usé d’avoir beaucoup servi. Elle le range tout en haut du buffet, derrière les autres. Si on lui en reparle, elle demande quel bol.
-          </p>
-          <p>
-            <strong>Pour vous seul :</strong> dans une autre histoire du monde, Mira a un fils, et cette histoire vient de traverser la nôtre. Les joueurs le comprendront au scénario 10. Il n’y a rien d’autre à découvrir ici.
+            Dans une autre histoire du monde, Mira a eu un fils, et cette histoire vient d’affleurer dans la nôtre. Il n’y a rien d’autre à découvrir ici. L’origine de ces visions est expliquée au scénario 10.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Le voleur de l’auberge">
+      <BookSection title="3. La Lanterne sourde">
         <p>
-          <Pnj slug="innkeeper-bren-kastor">Bren Kastor</Pnj> a mis toute sa solde d’ancien soldat dans la Lanterne sourde, et il la regarde se vider. Il promet cinquante septims, une chambre et les repas à qui démasquera le voleur. Il refuse que la garde s’en mêle, et il a une autre condition, qu’il énonce en essuyant une table déjà propre.
+          <Pnj slug="innkeeper-bren-kastor">Bren Kastor</Pnj>, un ancien soldat, a investi toute sa solde dans cette auberge, que les vols sont en train de ruiner. Il offre cinquante septims, une chambre et les repas à ceux qui démasqueront le voleur. Il exige que la garde reste à l’écart et que le nom du coupable lui soit donné en premier, car il craint qu’il ne s’agisse d’un de ses habitués.
         </p>
         <p>
-          « Quand vous saurez qui c’est, vous me le dites à moi d’abord. J’ai mes habitués. Il y en a que je nourris depuis des années. » Il essuie encore. « Prenez du ragoût, il est bon, ce soir. »
+          La coupable est <Pnj slug="thief-kesta-rook">Kesta Rook</Pnj>, une jeune femme de vingt-deux ans qui dort dans un réduit secret, sous l’escalier. Elle porte une broche magique qui efface son visage des mémoires dès qu’on détourne le regard. Chaque soir, Bren garde une soupe pour une jeune fille timide qu’il serait incapable de décrire. Kesta cherche dans les bagages les trois feuilles du dossier et vole les bourses pour passer pour une simple voleuse. Elle compte fouiller ensuite les affaires des personnages.
         </p>
-        <RuleBox title="La voleuse mange la soupe de Bren" label="Pour le MJ">
-          <p>
-            <Pnj slug="thief-kesta-rook">Kesta Rook</Pnj>, vingt-deux ans, dort dans un réduit secret sous l’escalier. Sa broche magique efface son visage des mémoires dès qu’on tourne la tête. Tous les soirs, Bren garde une soupe pour une jeune fille timide, et il serait incapable de la décrire.
-          </p>
-          <p>
-            Elle cherche dans les bagages les trois feuilles du dossier. Les bourses qu’elle vole font croire à un voleur ordinaire. Les sacs du groupe sont les prochains.
-          </p>
-        </RuleBox>
-        <RuleBox title="L’Attention du Thalmor" label="Règle">
-          <p>
-            L’Attention va de 0 à 6 et mesure à quel point le Thalmor recherche le groupe. Elle garde sa valeur de la fin du scénario 4.
-          </p>
-          <p>
-            En ville, un jet raté l’augmente de 1. S’il manquait moins de 5 points, le personnage réussit quand même, mais on l’a remarqué. Hors de la ville, les jets ratés ne comptent pas.
-          </p>
-          <p>
-            À 6, trois soldats attaquent la nuit suivante, comme dans « La nuit avant le départ », puis l’Attention retombe à 3.
-          </p>
-        </RuleBox>
 
-        <BookHeading>Une soirée dans la salle</BookHeading>
+        <BookHeading>L’enquête</BookHeading>
         <p>
-          Ce soir-là, il reste une dizaine de clients, et tous mangent un pied posé sur leur sac. Une marchande de rubans a noué le sien à sa cheville. Bren sert, compte les tables vides et rapporte un verre de vin à la petite table du fond, contre la porte de derrière, sous l’escalier des chambres. Personne n’a l’air d’y être assis.
+          Le soir, il ne reste qu’une dizaine de clients, qui mangent sans quitter leurs sacs des yeux. Bren apporte un verre de vin à une petite table du fond, près de la porte de derrière, sous l’escalier des chambres. Personne ne semble y être assis.
         </p>
         <Plan id="act-ii/quiet-work-and-sharp-teeth" cle="auberge" />
         <p>
-          Laissez les joueurs passer de table en table. Pip, le garçon de courses, treize ans, leur présente les victimes : que des nouveaux venus, au courrier décacheté. Trois d’entre elles ont croisé le voleur. La première décrit un grand barbu, la deuxième une vieille dame. La dernière commence sa phrase et s’aperçoit qu’elle ne sait plus.
+          <Pnj slug="tavern-runner-pip">Pip</Pnj>, le garçon de courses de treize ans, présente aux personnages les victimes. Toutes venaient d’arriver en ville, et leur courrier a été décacheté. Trois de ces victimes ont aperçu le voleur. La première décrit un grand barbu, la deuxième une vieille dame, et la troisième s’aperçoit en parlant qu’elle n’en garde aucun souvenir.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Observer la salle',
-              test: 'Perception DD 13',
-              suite: 'Les clients contournent tous la petite table sans la regarder. Une jeune femme en capuche y boit sa soupe.',
-              rate: 'le personnage la remarque quand elle a déjà la main dans un sac. Le groupe s’est fait voler un objet ou une feuille du dossier.'
-            },
-            {
-              quoi: 'Examiner la porte de derrière',
-              test: 'Perception ou Crochetage DD 12',
-              suite: 'Un loquet dissimulé dans le cadre fait pivoter un panneau. Le réduit contient une couverture trop courte et un bol à soupe. Kesta reviendra s’y coucher, et le groupe n’a qu’à l’attendre, sans autre jet.',
-              rate: 'des empreintes mouillées s’arrêtent net devant un mur de bois, et le groupe n’en tire rien.'
-            },
-            {
-              quoi: 'Tendre un piège au voleur',
-              prix: 'Attention +1',
-              suite: 'Une lettre dépasse d’un sac, et on prononce un peu fort le nom d’Ammar, le voleur du dossier. Kesta approche, ce qui donne +2 pour l’apercevoir en observant la salle. Un client bavard répétera ce nom en ville.'
-            }
-          ]}
-        />
         <p>
-          La liste de paiements du scénario 4, si le groupe l’a lue, porte les dates de trois vols. Elle donne +2 à tous les jets de l’enquête.
+          Si le groupe a lu la liste de paiements au scénario 4, il y retrouve les dates de trois vols et bénéficie d’un bonus de +2 à tous les jets de l’enquête.
         </p>
-        <Autrement titre="Si personne ne trouve la voleuse">
-          <p>
-            Une lame de plancher craque en pleine nuit dans la chambre du groupe. Un personnage ouvre les yeux : Kesta est debout au pied de son lit, une botte à la main.
-          </p>
-        </Autrement>
+        <p>
+          Un personnage qui observe la salle et réussit un jet de Perception DD 13 remarque que tous les clients contournent la petite table sans la regarder. Une jeune femme en capuche y mange sa soupe. En cas d’échec, il ne la repère qu’au moment où elle a déjà la main dans un sac, et le groupe s’est fait voler un objet ou une feuille du dossier.
+        </p>
+        <p>
+          Examiner la porte de derrière demande un jet de Perception ou de Crochetage DD 12. En cas de réussite, le personnage trouve dans le cadre un loquet qui fait pivoter un panneau. Derrière, le réduit contient une couverture trop courte et un bol à soupe. Kesta revient y dormir, et il suffit de l’attendre, sans autre jet. En cas d’échec, des empreintes mouillées s’arrêtent devant une cloison de bois et n’apprennent rien au groupe.
+        </p>
+        <p>
+          Les personnages peuvent aussi lui tendre un piège, en laissant dépasser une lettre d’un sac et en prononçant assez fort le nom d’Ammar, l’homme qui a volé le dossier. L’Attention augmente de 1, car un client bavard répète ce nom en ville. Kesta s’approche, ce qui donne un bonus de +2 au jet de Perception pour la remarquer dans la salle.
+        </p>
+        <p>
+          Si personne ne la découvre, une lame de plancher craque en pleine nuit dans la chambre du groupe. Un personnage se réveille et voit Kesta au pied de son lit, une botte à la main.
+        </p>
 
-        <BookHeading>Kesta raconte tout</BookHeading>
+        <BookHeading>Kesta</BookHeading>
         <p>
-          Kesta cherche une issue des yeux. Une main tendue vers elle, et elle file par les toits : il faut un jet d’Athlétisme DD 14 pour la rattraper. Si on lui parle doucement et qu’on dégage la porte, elle reste.
+          Si un personnage tente de la saisir, Kesta s’enfuit par les toits. La rattraper demande un jet d’Athlétisme DD 14. Si on lui parle avec douceur et qu’on lui laisse la porte libre, elle reste et répond aux questions. Elle s’inquiète d’abord de savoir si Bren a deviné. « Il ajoute du pain à ma soupe, ces temps-ci. J’ai rien réclamé, moi. »
         </p>
         <p>
-          « Je sais rien, moi. J’ai rien pris. Enfin si, mais je l’ai plus. » Elle s’assoit sur une marche. « Il le sait, Bren, que c’est moi ? Parce qu’il me met du pain avec la soupe, maintenant. Je lui ai jamais demandé de pain. Vous allez lui dire quoi ? »
+          Son père est mort endetté, et Syllandil a racheté ses dettes. Il la traite avec bienveillance et raye une ligne de son carnet à chaque renseignement qu’elle lui rapporte, mais elle a vu qu’il en ajoutait d’autres au bas de la page. Demandez aux joueurs si leurs personnages reconnaissent l’inquisiteur aux cheveux blancs du scénario 4.
         </p>
         <p>
-          Laissez les joueurs répondre. Quand ils lui demandent pourquoi elle vole, les mots se bousculent.
+          Syllandil recherche ceux qui ont lu le dossier. Kesta était cachée sous l’escalier lorsque le contact a montré les lettres, et elle a compris qu’il s’agissait des personnages. Elle ne l’a pas dit à Syllandil, convaincue qu’il se débarrassera d’elle le jour où il les aura trouvés.
         </p>
         <p>
-          « Mon père devait de l’argent. Il est mort, et un Haut-Elfe a racheté la dette. Syllandil, il s’appelle. Il est très gentil, il me demande toujours si j’ai mangé. Quand je lui rapporte quelque chose, il raye une ligne dans son carnet. J’ai regardé, une fois. Il en rajoute en bas. »
+          Elle rend au groupe ses affaires, ainsi qu’une page qu’elle a dérobée à Syllandil pour se protéger.
         </p>
-        <p>
-          Syllandil est l’inquisiteur aux cheveux blancs qui présidait la réunion du scénario 4. Demandez aux joueurs si leurs personnages le reconnaissent et ce qu’ils en disent devant elle. S’ils veulent savoir ce qu’il cherche, elle les dévisage l’un après l’autre.
-        </p>
-        <p>
-          « Des gens qui ont lu un dossier. C’est vous, non ? J’étais sous l’escalier, l’autre matin, quand on vous a donné les lettres. Je lui ai rien dit. Le jour où il vous trouve, il a plus besoin de moi. »
-        </p>
-        <p>
-          Elle leur rend leurs affaires, avec une page dérobée à Syllandil qu’elle gardait pour se défendre. C’est la liste des objets convoités par le Thalmor, et une ligne y est entourée : « Tablette, dite du vaisseau éthernautique. Grand puits, au nord de la borne sept, par le vieux chemin des mines. » Le nom de ce chemin suffira au contact pour situer la borne.
-        </p>
-        <Autrement titre="Si Kesta s’est enfuie">
+        <RuleBox title="La page de Syllandil" label="Document">
           <p>
-            Au matin, Bren découvre le réduit ouvert. La page et les affaires volées au groupe sont restées sous la couverture. Kesta fuit Syllandil autant que les personnages et ne parlera à personne. Les vols cessent sans que Bren sache pourquoi, et il ne verse que vingt-cinq septims.
+            Cette liste recense les objets recherchés par le Thalmor. Une ligne y est entourée : « La tablette du vaisseau éthernautique. Se trouve dans le grand puits. Suivre le vieux chemin des mines vers le nord à partir de la borne sept. » Le nom de ce chemin permet au contact de localiser la borne.
           </p>
-        </Autrement>
+        </RuleBox>
 
-        <BookHeading>Que faire de Kesta</BookHeading>
+        <BookHeading>Si Kesta s’enfuit</BookHeading>
         <p>
-          Kesta veut disparaître, mais elle n’a ni argent ni refuge. Si le groupe lui propose de mentir à Syllandil, elle pâlit. « S’il comprend, il va pas crier. Il va me demander si j’ai mangé, et il fermera la porte. » Que les joueurs décident en sachant ce qu’elle risque.
+          Au matin, Bren trouve le réduit ouvert. Kesta a laissé sous la couverture la page de Syllandil et ce qu’elle avait volé au groupe. Elle fuit Syllandil autant que les personnages et ne parle à personne. Les vols cessent sans que Bren en connaisse la raison, et il ne verse que vingt-cinq septims.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'La cacher',
-              prix: 'Attention +1',
-              suite: (
-                <>
-                  <Pnj slug="healer-maren-dusk">Maren Dusk</Pnj>, la guérisseuse du quartier, l’accueille gratuitement dans son dispensaire. Elle y est en sécurité, sa broche au col, et elle promet un service au groupe. Syllandil, privé de son espionne, lance des recherches.
-                </>
-              )
-            },
-            {
-              quoi: 'La convaincre de mentir à Syllandil',
-              test: 'Discours DD 13',
-              suite: 'Elle garde son réduit, renonce au vol et invente pour Syllandil des voyageurs imaginaires. L’Attention baisse de 2, ou de 1 s’il manquait de 1 à 4 points. Le danger est désormais pour elle.',
-              rate: 'la peur l’emporte et elle s’enfuit. Exceptionnellement, l’Attention ne bouge pas.'
-            },
-            {
-              quoi: 'La livrer à la garde',
-              prix: 'Attention +2',
-              suite: 'Depuis sa cellule, elle raconte tout ce qu’elle sait des personnages. Bren, furieux d’avoir eu des soldats chez lui, les paie vingt-cinq septims et les met dehors.'
-            }
-          ]}
-        />
+
+        <BookHeading>Le sort de Kesta</BookHeading>
         <p>
-          Si elle est cachée ou si elle ment à Syllandil, Bren compte les cinquante septims et demande le nom du voleur. Quand on le lui donne, il remue longuement sa marmite. « Elle aurait pu m’en parler, de cette dette. » Puis il remplit un bol, coupe du pain et demande où il faut le porter.
+          Kesta voudrait disparaître, mais n’a ni argent ni refuge. Les personnages peuvent la cacher chez <Pnj slug="healer-maren-dusk">Maren Dusk</Pnj>, la guérisseuse du quartier, qui l’accueille gratuitement dans son dispensaire. Protégée par sa broche, elle y est en sécurité et promet un service au groupe. Syllandil fait rechercher son espionne, et l’Attention augmente de 1. Si Sera Linne, l’apprentie sauvée au scénario 4, occupe déjà l’unique lit de Maren, Nahla loge Kesta dans son arrière-boutique contre vingt septims.
         </p>
-        <Autrement titre="Si Maren cache déjà quelqu’un">
-          <p>
-            Maren n’a qu’un lit. S’il est pris par Sera Linne, l’apprentie sauvée au scénario 4, la libraire Nahla installe Kesta dans son arrière-boutique contre vingt septims.
-          </p>
-        </Autrement>
+        <p>
+          Ils peuvent aussi la convaincre de mentir à Syllandil, avec un jet de Discours DD 13. Elle est terrifiée par cette idée et prévient les personnages que l’inquisiteur l’enfermera s’il comprend. Assurez-vous que les joueurs mesurent ce danger avant de lancer les dés. En cas de réussite, elle conserve son réduit, cesse de voler et décrit à Syllandil des voyageurs imaginaires. L’Attention baisse de 2, ou seulement de 1 s’il manquait de 1 à 4 points au jet. En cas d’échec, elle prend peur et s’enfuit. Par exception, l’Attention ne change pas.
+        </p>
+        <p>
+          Si les personnages la livrent à la garde, elle révèle tout ce qu’elle sait d’eux, et l’Attention augmente de 2. Furieux d’avoir vu des soldats dans son auberge, Bren leur verse vingt-cinq septims et les met à la porte.
+        </p>
+
+        <BookHeading>Récompense</BookHeading>
+        <p>
+          Si Kesta est cachée ou si elle ment à Syllandil, Bren paie les cinquante septims promis et demande le nom du voleur. Lorsqu’il l’apprend, il regrette qu’elle ne lui ait pas parlé de sa dette. Il remplit alors un bol, y ajoute du pain et demande où le lui porter.
+        </p>
       </BookSection>
 
-      <BookSection title="Les bergers qui bloquent la route">
+      <BookSection title="4. Le col">
         <p>
-          <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj> attend dans la cour de l’auberge, en veste brodée, couvert de poussière. Le groupe l’a connu à Puits-Maigre, où il cherchait sa mule, et si vous jouez à Sentinelle, il a voyagé avec lui jusqu’ici. À Haltevoie, c’est un nouveau client qui l’amène. Il s’inquiète du sommeil de chacun et du déjeuner, puis il parle d’argent.
+          <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj> attend les personnages dans la cour de l’auberge, en veste brodée et couvert de poussière. Ils l’ont connu à Puits-Maigre, où il cherchait sa mule. À Sentinelle, il a fait la route avec eux depuis le village. À Haltevoie, il est venu pour un nouveau client.
         </p>
         <p>
-          « Trente septims ce matin et trente de l’autre côté. Ra’zzir trouve ça honnête. À Puits-Maigre, il a vu un avis de recherche avec des visages dessus, et il n’en a parlé à personne. Alors vous, mes amis, vous ne demanderez pas à Ra’zzir pourquoi il est pressé. »
+          Il offre trente septims au départ et trente autres une fois le col franchi. Il rappelle aussi avec courtoisie qu’il a vu leurs visages sur un avis de recherche et n’en a parlé à personne. Il attend la même discrétion sur les raisons de sa hâte. Un client l’a en effet généreusement payé pour livrer dans la montagne une caisse qu’il ne doit pas ouvrir. Elle est cachée dans le troisième chariot, sous des sacs de poivre, et appartient au Thalmor.
         </p>
         <p>
-          Un client l’a grassement payé pour livrer une caisse dans la montagne sans l’ouvrir. Elle voyage dans le troisième chariot, sous des sacs de poivre, et elle appartient au Thalmor.
+          Si Ra’zzir est mort ou en mauvais termes avec le groupe, sa nièce Zahrasha a écrit la lettre et conduit les chariots. Elle propose le même marché et le remplace dans toute cette scène.
         </p>
-        <Autrement titre="Si Ra’zzir est mort ou fâché avec le groupe">
-          <p>
-            Sa nièce Zahrasha a écrit la lettre et mène les chariots. Elle propose le même marché et le remplace dans toute cette affaire.
-          </p>
-        </Autrement>
 
-        <BookHeading>La caisse cachée sous le poivre</BookHeading>
+        <BookHeading>La caisse</BookHeading>
         <p>
-          La montée prend une matinée, au pas des mules. La roue du deuxième chariot grince à chaque tour. À la dernière halte, un cahot fait glisser les sacs du troisième, et une odeur d’huile se mêle à celle du poivre. Demandez aux joueurs qui va voir.
+          La montée dure une matinée, au pas des mules, et la roue du deuxième chariot grince à chaque tour. À la dernière halte, un cahot déplace les sacs du troisième, et une odeur d’huile se mêle à celle du poivre. Demandez aux joueurs si quelqu’un va voir.
         </p>
         <p>
-          Une caisse est scellée du cachet du Thalmor, trois plumes autour d’un œil. Elle est pleine de pièces dwemers emballées dans de la laine. Sous le couvercle, une étiquette est clouée : « À déposer borne sept, vieux chemin des mines, après le col. À compléter par la tablette du vaisseau éthernautique, au grand puits. Puis Alinor. »
+          La caisse porte le cachet du Thalmor, trois plumes autour d’un œil, et contient des pièces dwemers emballées dans de la laine. Une étiquette est clouée sous le couvercle : « Livrer à la borne sept, passé le col, sur le vieux chemin des mines. Joindre la tablette du vaisseau éthernautique dès qu’elle sera sortie du grand puits. Destination finale : Alinor. » Les personnages savent désormais que la borne se trouve juste après le col.
         </p>
         <p>
-          « Ra’zzir a senti l’huile, oui. On le payait bien pour ne pas regarder, alors il n’a pas regardé. » Si on lui reproche son silence, il a l’air sincèrement surpris. « Vous auriez demandé plus cher. »
+          Ra’zzir reconnaît avoir senti l’huile et n’avoir pas cherché plus loin, puisqu’il était payé pour cela. Si on lui reproche son silence, il s’en étonne, car les personnages auraient alors exigé davantage.
         </p>
         <p>
-          Les personnages savent maintenant où est la borne, juste après le col. Il leur reste à franchir les bergers avec cette caisse sur les bras.
+          Un personnage peut examiner les pièces avec un jet de Savoir (Dwemers) DD 13. En cas de réussite, il y reconnaît des genoux et des coudes qui, assemblés, formeraient un homme de métal haut comme une tour. En cas d’échec, l’une des pièces se met à bourdonner et affole les mules. Le bruit porte jusqu’au col, et la meneuse des bergers ira droit au troisième chariot.
         </p>
-        <Choix
-          titre="Pendant la halte"
-          options={[
-            {
-              quoi: 'Examiner les pièces dwemers',
-              test: 'Savoir (Dwemers) DD 13',
-              suite: 'Des genoux et des coudes. Assemblés, ils formeraient un homme de métal haut comme une tour.',
-              rate: 'une pièce se met à bourdonner et les mules s’affolent. On l’entend jusqu’au col, et la meneuse des bergers ira droit au troisième chariot.'
-            }
-          ]}
-        />
 
-        <BookHeading>Un tas de rochers en travers de la route</BookHeading>
+        <BookHeading>Le barrage</BookHeading>
         <ALire>
           <p>
-            La route tourne une dernière fois entre deux pentes raides et bute sur un éboulis plus haut qu’un homme. La pierre porte des coups de pioche tout frais. Derrière vous, les cochers serrent les freins en jurant.
+            Après un dernier virage, la route s’engage entre deux pentes raides et bute sur un éboulis plus haut qu’un homme. Des coups de pioche tout frais marquent la pierre. Les cochers serrent les freins.
           </p>
           <p>
-            « Pas plus loin ! » La voix est enrouée. Sur la pente de droite, cinq personnes sont blotties sous des couvertures autour d’un feu éteint. Une femme se lève, un arc à la main, les lèvres gercées par le froid. « Dites à votre marchand de descendre. Et vous, montrez-moi vos visages. »
+            Sur la pente de droite, cinq personnes enveloppées de couvertures entourent un feu éteint. Une femme aux lèvres gercées par le froid se lève, un arc à la main. « N’avancez plus ! Que le marchand descende, et que les autres montrent leur visage. »
           </p>
         </ALire>
         <Plan id="act-ii/quiet-work-and-sharp-teeth" cle="col" />
         <p>
-          La meneuse des bergers veut savoir où sont les trois hommes de son village. Des étrangers bien habillés les ont engagés comme guides pour l’Airain creux, et depuis, plus rien. Elle a fait tomber la moitié d’un talus sur la route et elle attend que ces étrangers repassent. Elle s’appelle Ysolde près de Haltevoie, dans la bruyère et le brouillard, et Hajar près de Sentinelle, où le vent sec porte les voix très loin.
+          Cette femme mène les bergers du village voisin. Elle s’appelle Ysolde près de Haltevoie, où le col est couvert de bruyère et de brouillard, et Hajar près de Sentinelle, où un vent sec porte les voix très loin. Des étrangers bien habillés ont engagé trois hommes de son village comme guides pour l’Airain creux, et ils ont disparu. Elle a provoqué l’éboulement et attend que ces étrangers repassent.
         </p>
-        <p>Elle interpelle Ra’zzir sans quitter sa pente. « Vous êtes avec ceux qui ont emmené les nôtres ? »</p>
-        <p>« Ra’zzir n’est avec personne. Ra’zzir transporte du poivre. »</p>
-        <p>« Eux, c’était du safran. Ouvrez les chariots. »</p>
         <p>
-          Ra’zzir supplie les personnages du regard. Le cachet de la caisse figurait aussi sur les papiers des étrangers, et si la meneuse le découvre toute seule, elle prendra le groupe pour leurs complices. Demandez aux joueurs ce qu’ils répondent.
+          Elle demande à Ra’zzir s’il est leur complice et exige qu’il ouvre les chariots. Le marchand prétend ne transporter que du poivre et supplie du regard les personnages de l’aider. Le cachet de la caisse figurait sur les papiers des étrangers. Si la meneuse la découvre d’elle-même, elle prendra le groupe pour leurs complices.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Donner la caisse à la meneuse',
-              prix: 'Attention +1',
-              suite: 'Elle dégage la route et guide en personne le groupe jusqu’à la borne. Le Thalmor cherchera qui lui a pris sa caisse. Ra’zzir a perdu un gros client, et il garde les trente derniers septims.'
-            },
-            {
-              quoi: 'Promettre de chercher ses trois hommes',
-              test: 'Discours DD 13',
-              suite: 'Elle garde la caisse en gage jusqu’à leur retour et laisse passer les chariots. Ra’zzir paie tout. S’il manquait de 1 à 4 points, elle accepte aussi, mais le groupe déblaie les rochers seul et y passe la nuit.',
-              rate: 'elle confisque le troisième chariot avec son chargement. À l’arrivée, Ra’zzir ne verse que quinze septims.'
-            },
-            {
-              quoi: 'Faire demi-tour et passer par le sentier',
-              test: 'Survie DD 12, en groupe',
-              suite: 'La meneuse veut seulement que personne ne passe, et des chariots qui redescendent lui conviennent. Le groupe revient de nuit : jouez « Passer par le sentier des chèvres ».'
-            },
-            {
-              quoi: 'Passer de force',
-              suite: 'Cinq arcs tirent depuis de gros blocs, dix mètres plus haut. Il faut un tour d’escalade pour arriver au corps à corps. Au premier mort, d’un côté ou de l’autre, les bergers cessent le combat.'
-            }
-          ]}
-        />
         <p>
-          Si le groupe parle de l’Airain creux, la meneuse baisse son arc. « Alors vous descendrez, vous. Moi, je suis allée jusqu’au bord du puits. J’ai appelé, et je suis rentrée. » Elle range sa flèche. « Revenez me dire ce qu’ils sont devenus. Même s’ils sont morts. J’ai trois mères qui me le demandent tous les matins. » Notez la promesse si les joueurs la font.
+          <strong>Remettre la caisse.</strong> La meneuse dégage la route et guide elle-même les personnages jusqu’à la borne. Le Thalmor cherche qui lui a pris son bien, et l’Attention augmente de 1. Ra’zzir, qui vient de perdre un riche client, garde les trente derniers septims.
+        </p>
+        <p>
+          <strong>Promettre de chercher les disparus.</strong> Un jet de Discours DD 13 réussi convainc la meneuse de laisser passer les chariots. Elle garde la caisse en gage jusqu’au retour du groupe, et Ra’zzir paie la totalité. S’il manquait de 1 à 4 points, elle accepte également, mais les personnages doivent déblayer seuls les rochers et y passent la nuit. En cas d’échec, elle confisque le troisième chariot et son chargement, et Ra’zzir ne verse que quinze septims à l’arrivée.
+        </p>
+        <p>
+          <strong>Contourner le barrage.</strong> La meneuse laisse volontiers les chariots faire demi-tour, puisqu’elle veut seulement que personne ne passe. Le groupe peut revenir de nuit par le sentier des chèvres, décrit ci-dessous.
+        </p>
+        <p>
+          <strong>Passer de force.</strong> Les cinq bergers tirent à l’arc, abrités derrière de gros blocs, dix mètres au-dessus de la route. Il faut un tour d’escalade pour les atteindre au corps à corps. Ils cessent le combat au premier mort, dans un camp ou dans l’autre.
+        </p>
+        <p>
+          Si les personnages évoquent l’Airain creux, la meneuse baisse son arc. Elle est allée jusqu’au bord du puits, a appelé ses hommes et n’a pas osé descendre. Elle demande au groupe de revenir lui dire ce qu’ils sont devenus, même s’ils sont morts. « Leurs mères viennent me voir chaque matin, et je n’ai rien à leur répondre. » Notez la promesse si les personnages la font.
         </p>
 
-        <BookHeading>Passer par le sentier des chèvres</BookHeading>
+        <BookHeading>Le sentier des chèvres</BookHeading>
         <p>
-          Le sentier quitte la route à gauche, sous les rochers, et longe un ravin. Il faut y pousser les chariots à la main, sans lumière, pendant que les bergers toussent juste au-dessus. Faites lancer le jet de groupe à ce moment-là. S’il est raté, la roue grinçante cède et le deuxième chariot bascule dans le vide. Le groupe passe, mais Ra’zzir réduit son dernier paiement à quinze septims.
+          Ce sentier quitte la route sur la gauche, sous l’éboulis, et longe un ravin. Il faut y pousser les chariots à la main, sans lumière, juste au-dessous des bergers. La traversée demande un jet de groupe de Survie DD 12. Si le jet est raté, la roue grinçante cède et le deuxième chariot tombe dans le ravin. Le groupe passe malgré tout, mais Ra’zzir réduit son dernier paiement à quinze septims.
         </p>
         <p>
-          À la borne, un homme en gris réceptionne la caisse et prend les personnages pour de simples gardes du corps. L’Attention baisse de 1, et les pièces dwemers partiront pour Alinor. S’ils préfèrent lui reprendre la caisse, c’est un soldat du Thalmor en civil. L’Attention monte alors de 1 au lieu de baisser, et Ra’zzir ne paie plus rien.
+          À la borne, un homme en gris prend livraison de la caisse. Il croit avoir affaire à de simples gardes du corps, et l’Attention baisse de 1. Les pièces partent pour Alinor. Si les personnages préfèrent lui reprendre la caisse, ils affrontent un soldat du Thalmor en civil. Dans ce cas, l’Attention augmente de 1 au lieu de baisser, et Ra’zzir ne leur verse plus rien.
         </p>
-        <Autrement titre="Si un berger meurt">
+
+        <BookHeading>Si un berger meurt</BookHeading>
+        <p>
+          Ses compagnons emportent le corps et abandonnent la route. La caisse est livrée à l’homme en gris, comme après le passage du sentier. Aux scénarios 6 et 7, les habitants du col refusent d’aider le groupe.
+        </p>
+
+        <BookHeading>En cas de défaite</BookHeading>
+        <p>
+          La meneuse confisque la caisse, fait soigner les blessés et leur indique le chemin du retour. Si les personnages n’ont pas lu l’étiquette, Ra’zzir l’a arrachée à temps et la leur donne. Il garde ses trente derniers septims.
+        </p>
+
+        <BookHeading>Si personne n’a ouvert la caisse</BookHeading>
+        <p>
+          Au moment de les quitter, Ra’zzir remet l’étiquette aux personnages, car il ne veut pas qu’on la trouve sur lui. Elle leur révèle l’emplacement de la borne.
+        </p>
+      </BookSection>
+
+      <BookSection title="5. La dernière soirée en ville">
+        <p>
+          Cette scène commence lorsque les personnages connaissent l’emplacement de la borne et décident de partir. Le contact les attend à la Lanterne sourde, ou chez Nahla si Bren les a mis à la porte.
+        </p>
+
+        <BookHeading>Si le groupe part sans repasser par la ville</BookHeading>
+        <p>
+          Le hameau et le col sont proches de la borne, et les personnages peuvent vouloir s’y rendre aussitôt. Signalez aux joueurs que le contact rassemble du matériel à leur intention. S’ils maintiennent leur choix, ils regagnent 1 point d’Avance, et vous passez directement à la conclusion. Ils renoncent au cadeau du contact et ne reçoivent pas la visite de Riven.
+        </p>
+        <p>
+          Mira ou la meneuse leur présente alors leur guide, Yara, et prévient le contact. Yara sait que la grande porte de la ruine est condamnée et qu’il faut entrer par le puits. Les personnages ne découvriront le sens de « vaisseau éthernautique » qu’au fond de l’Airain creux. Si Salim gardait le dossier, il le leur rapportera à la fin du scénario 7.
+        </p>
+
+        <BookHeading>Les affaires refusées</BookHeading>
+        <p>
+          Avant l’arrivée du contact, une personne se présente pour chaque affaire que le groupe n’a pas traitée. Elle ne réclame rien, et il est trop tard pour lui venir en aide. Les personnages peuvent lui parler, lui offrir un repas ou lui donner de l’argent.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li>
+            <strong>Le hameau.</strong> Mira est venue à pied vendre la vaisselle des Orsel pour payer leur enterrement. Les pillards ont trouvé le coffret et cassé le bras d’Odran, qui tentait de les retenir. Ils ne reviendront plus. Odran lui a tout avoué la veille, et elle ne sait pas si elle lui adressera encore la parole.
+          </li>
+          <li>
+            <strong>L’auberge.</strong> Bren sert une soupe et du pain à la petite table du fond, puis les remporte froids. Syllandil a envoyé Kesta dans un autre établissement, et les vols ont cessé. Bren demande aux personnages si la jeune fille timide leur a parlé.
+          </li>
+          <li>
+            <strong>Le col.</strong> Ra’zzir est passé de nuit par le sentier et a perdu un chariot dans le ravin, mais il a livré sa caisse. Il offre à boire à toute la salle. Il raconte que les bergers n’ont plus de bois et qu’il leur en a laissé un peu.
+          </li>
+        </ul>
+
+        <BookHeading>Le vaisseau éthernautique</BookHeading>
+        <ALire>
           <p>
-            Ses compagnons l’emportent sans un mot et laissent la route libre. La caisse est livrée comme par le sentier. Aux scénarios 6 et 7, les gens du col refuseront toute aide au groupe.
+            Les derniers clients sont montés se coucher. Une grande carte couverte de traits de crayon est dépliée sous la lanterne de fer. Une tache de thé s’étale en pleine mer. Votre contact pose un caillou au pied des montagnes, sur un chemin presque effacé.
           </p>
-        </Autrement>
-        <Autrement titre="Si les bergers gagnent le combat">
           <p>
-            La meneuse confisque la caisse, fait panser les blessés et leur montre le chemin du retour. Si les personnages n’avaient pas lu l’étiquette, Ra’zzir l’a arrachée à temps et la leur donne. Il garde ses trente derniers septims.
+            « La borne est ici, à moins d’une journée de marche. » Il rapproche la lampe. « Montrez-moi ce que vous avez rapporté. »
           </p>
-        </Autrement>
-        <Autrement titre="Si personne n’a ouvert la caisse">
-          <p>
-            En quittant le groupe, Ra’zzir lui glisse l’étiquette, qui indique la borne. Il ne veut surtout pas qu’on la trouve dans ses poches.
-          </p>
-        </Autrement>
+        </ALire>
+        <p>
+          Laissez les joueurs présenter la page de Syllandil, le billet de Ronvek ou l’étiquette de la caisse. S’ils n’ont aucun de ces documents, le contact a lu les mots « vaisseau éthernautique » dans la marge d’une vieille carte. Il leur explique qu’il s’agit d’un navire volant, conçu pour traverser le Vide, l’étendue noire qui sépare le monde des autres. Il répond ensuite à leurs questions.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li><strong>L’existence de ces navires.</strong> L’Empire en a possédé autrefois, puis y a renoncé, car ils consommaient trop de magie.</li>
+          <li><strong>Les intentions du Thalmor.</strong> Le contact les ignore. Il sait seulement que le Thalmor a déjà tué pour cette tablette et souhaite que le groupe la trouve en premier.</li>
+          <li><strong>Le trajet.</strong> La ruine est à deux jours de marche, plein nord, par la borne puis le chemin des mines. La grande porte étant condamnée, il faut descendre par le puits. Le contact a engagé une guide peu bavarde, Yara.</li>
+          <li><strong>Les pièces de la caisse de Ra’zzir.</strong> Des genoux et des coudes n’ont pas leur place sur un navire. Le contact pense plutôt au grand chantier du Thalmor, près d’Alinor. Il a raison, car le Thalmor y reconstruit un géant de métal, mais ne confirmez rien aux joueurs.</li>
+        </ul>
+
+        <BookHeading>Trésor</BookHeading>
+        <p>
+          À Haltevoie, Celinne offre au groupe une notice dwemer qu’elle a traduite et qui donne un bonus de +2 à un seul jet de Savoir dans la ruine. Elle demande aux personnages de recopier toutes les inscriptions qu’ils verront.
+        </p>
+        <p>
+          À Sentinelle, Salim fournit deux mules chargées de cordes et de vivres, qui dispensent le groupe de tout jet pendant le voyage. S’il gardait le dossier, il l’a caché sous un sac de dattes et le leur rend.
+        </p>
+        <p>
+          Si Nahla remplace le contact, elle prête son relevé de mines annoté, qui donne lui aussi un bonus de +2 à un seul jet de Savoir dans la ruine. Si Salim avait caché le dossier dans une cargaison de sel, elle l’a repris avant la fouille du Thalmor et le rend au groupe.
+        </p>
+
+        <BookHeading>La dette de Riven Sloane</BookHeading>
+        <p>
+          Jouez ce passage uniquement si le faussaire <Pnj slug="riven-sloane">Riven Sloane</Pnj>, qui a fabriqué un faux avis de recherche pour le groupe au scénario 3, attend encore un service en échange. Il s’assoit à la table et demande un nom. L’hiver dernier, il a livré des caisses marquées de trois plumes. Son associé, Tobin, en a ouvert une et a été tué pour cela. Riven a promis à la femme de Tobin de découvrir qui dirigeait ces livraisons. Il ne sait pas encore ce qu’il fera ensuite.
+        </p>
+        <p>
+          La réponse est Syllandil. Si les personnages la lui donnent, leur dette est payée. Riven mène toutefois son enquête sans prudence, et l’Attention augmente de 1, car le Thalmor se demande qui l’a renseigné.
+        </p>
+        <p>
+          S’ils refusent, Riven obtient un nom auprès d’un homme de Vaelor en lui révélant l’heure de leur départ. Les mercenaires avancent le leur, et le groupe perd 1 point d’Avance. La dette est tout de même éteinte. Riven reconnaît aussitôt un faux nom, et un mensonge a les mêmes effets qu’un refus.
+        </p>
+        <p>
+          S’rifa, la contrebandière évadée avec les personnages au scénario 1, ne réclame le service qu’ils lui doivent qu’au scénario 8.
+        </p>
+
+        <BookHeading>Le service de Kesta</BookHeading>
+        <p>
+          Si le groupe a caché Kesta, il la découvre soudain debout près de la table. Elle a volé sur le bureau de Syllandil les portraits des personnages, rédigés à l’intention de ses soldats, et l’Attention baisse de 1. Si les joueurs demandent ce que l’inquisiteur a écrit, inventez une ligne pour chaque personnage.
+        </p>
+
+        <BookHeading>La nuit avant le départ</BookHeading>
+        <p>
+          Les personnages montent se coucher. La suite dépend de leur Attention.
+        </p>
+        <p>
+          <strong>2 ou moins.</strong> Pip vient leur dire au revoir. Un homme l’a payé pour savoir par quelle porte ils partiraient, et il a répondu celle du nord. Il leur conseille de sortir par le sud. Personne ne les voit quitter la ville.
+        </p>
+        <p>
+          <strong>De 3 à 5.</strong> Un homme déjà croisé le matin surveille leur fenêtre, puis s’éloigne pour décrire les personnages à Vaelor. Au scénario 7, le capitaine des mercenaires les reconnaîtra au premier regard.
+        </p>
+        <p>
+          <strong>6.</strong> Trois soldats du Thalmor en civil enfoncent la porte de la chambre au milieu de la nuit. Ils viennent prendre les feuilles du dossier ou, s’ils les possèdent déjà, la copie de la carte, et se retirent dès qu’ils les ont. Si le groupe loge chez Nahla, l’attaque a lieu dans l’arrière-boutique. À la même heure, une autre patrouille saisit le double du dossier chez Celinne, si elle en avait un.
+        </p>
+        <Plan id="act-ii/quiet-work-and-sharp-teeth" cle="chambre" />
+        <p>
+          Si les personnages repoussent les soldats, ils conservent leurs papiers et ont intérêt à partir avant l’aube. S’ils sont vaincus, les papiers sont perdus. Le jour du départ y était noté dans une marge, et Vaelor presse ses hommes, ce qui coûte 1 point d’Avance. Si le groupe n’avait aucun papier, les soldats emmènent un personnage. Syllandil l’interroge et le relâche le lendemain, suivi par un espion.
+        </p>
+        <p>
+          Si l’Attention atteint 6 avant cette dernière soirée, l’attaque se produit la nuit même. Une défaite ne coûte alors aucun point d’Avance, car la date du départ n’est pas encore notée. Si la carte est volée, le contact la redessine de mémoire.
+        </p>
       </BookSection>
 
       <Adversaires
         liste={[
-          { nom: 'Ronvek', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Le chef des pillards du hameau. Il se rend si on lui coupe la route.' },
-          { nom: 'Pillard', nombre: '4, dont Skerr', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Au hameau. Fuit à la moitié de sa Santé, sauf Skerr qui se bat jusqu’au bout.' },
-          { nom: 'Berger du col', nombre: '4', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Tire caché derrière un rocher, plus haut que la route.' },
-          { nom: 'La meneuse des bergers', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Se bat à l’arc, au même endroit.' },
-          { nom: 'Soldat du Thalmor en civil', nombre: '3', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Trois à l’auberge si l’Attention arrive à 6, et ils s’en vont dès qu’ils ont les papiers. L’homme en gris de la borne a les mêmes chiffres, mais il est seul.' }
+          { nom: 'Ronvek', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Chef des pillards (scène 2). Se rend si on lui coupe la route.' },
+          { nom: 'Pillard', nombre: '4, dont Skerr', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Scène 2. Fuit à la moitié de sa Santé, sauf Skerr, qui se bat jusqu’à la mort.' },
+          { nom: 'Berger du col', nombre: '4', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Scène 4. Tire à l’arc, abrité derrière un rocher au-dessus de la route.' },
+          { nom: 'Meneuse des bergers', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Scène 4. Tire à l’arc depuis la même position.' },
+          { nom: 'Soldat du Thalmor en civil', nombre: '3', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Attaquent ensemble si l’Attention atteint 6 et se retirent dès qu’ils ont les papiers. L’homme en gris de la borne a le même profil, mais il est seul.' }
         ]}
       />
 
-      <BookSection title="La dernière soirée en ville">
-        <p>
-          Les personnages savent où est la borne. Leur contact les attend à la Lanterne sourde pour préparer le départ, ou chez la libraire Nahla si Bren les a mis dehors.
-        </p>
-        <Autrement titre="Si le groupe part à la ruine sans repasser par la ville">
-          <p>
-            Depuis le hameau ou le col, la borne est toute proche. Rappelez aux joueurs que le contact leur prépare du matériel. S’ils filent quand même, ils regagnent 1 point d’Avance et vous sautez cette soirée, avec son cadeau et la visite de Riven.
-          </p>
-          <p>
-            Mira ou la meneuse leur présente Yara, la guide, et prévient le contact. Yara connaît l’entrée par le puits, car la grande porte est condamnée. Le sens de « vaisseau éthernautique » attendra le fond de la ruine. Si Salim gardait le dossier, il le rapportera à la fin du scénario 7.
-          </p>
-        </Autrement>
-
-        <BookHeading>Ceux à qui le groupe a dit non</BookHeading>
-        <p>
-          Avant l’arrivée du contact, faites entrer une personne pour chaque affaire refusée. Elle ne réclame rien, et les joueurs peuvent lui parler, lui offrir à manger ou de l’argent. Il est trop tard pour reprendre l’affaire.
-        </p>
-        <ul>
-          <li>
-            <strong>Le hameau.</strong> Mira a marché toute la journée pour vendre la vaisselle des Orsel et payer leur enterrement. Les pillards ont trouvé le coffret et cassé le bras d’Odran, qui voulait les retenir. Ils ne reviendront plus. « C’était chez lui, depuis le début. Il me l’a dit hier. Je ne sais pas encore si je lui parle. »
-          </li>
-          <li>
-            <strong>L’auberge.</strong> Bren pose un bol de soupe et du pain sur la petite table du fond, puis il les reprend, froids. La jeune fille timide n’est pas venue. Syllandil a envoyé Kesta dans une autre auberge, et les vols ont cessé ici. « Elle vous a parlé, à vous ? Elle mangeait bien, pourtant. »
-          </li>
-          <li>
-            <strong>Le col.</strong> Ra’zzir est passé par le sentier, de nuit, et il a perdu un chariot dans le ravin. Il a livré sa caisse. Il commande à boire pour tout le monde, très aimable. « Les bergers sont encore là-haut. Ils n’ont plus de bois. Ra’zzir leur en a laissé un peu, et il ne sait pas pourquoi il vous le raconte. »
-          </li>
-        </ul>
-
-        <BookHeading>Le contact connaît ce mot</BookHeading>
+      <BookSection title="Conclusion">
+        <p>Lorsque les personnages se mettent en route, lisez ou paraphrasez le texte suivant. S’ils partent du hameau ou du col, adaptez le décor.</p>
         <ALire>
           <p>
-            Les derniers clients sont montés se coucher. Sous la lanterne de fer, une grande carte a remplacé les lettres, couverte de traits de crayon, avec une tache de thé en pleine mer. Votre contact y suit du doigt un chemin presque effacé et pose un petit caillou au pied des montagnes.
+            Il fait encore nuit. Derrière les remparts, une petite femme sèche vous attend, une corde bleue passée en travers de l’épaule. À votre gauche, Masser, la grande lune rouge, descend vers l’horizon. En face, la montagne se dresse, entièrement noire.
           </p>
           <p>
-            « Votre borne est là, à moins d’une journée d’ici. J’ai retourné toutes les archives de la ville, et les gens y attachent leurs chèvres. » Il pousse la lampe vers vous. « Montrez-moi ce que vous avez trouvé d’autre. »
+            La femme vous compte du doigt, puis examine longuement vos pieds. « Vous n’avez que ces chaussures-là ? »
           </p>
         </ALire>
         <p>
-          Laissez les joueurs sortir la page de Kesta, le billet de Ronvek ou l’étiquette de la caisse, et lire eux-mêmes les mots « vaisseau éthernautique ». S’ils n’ont rien rapporté, le contact les a trouvés dans la marge d’une vieille carte. Il relit la ligne deux fois avant de lever la tête.
-        </p>
-        <p>
-          « C’est un navire volant. Il traverse le Vide, le grand noir entre notre monde et les autres. »
-        </p>
-        <p>
-          Attendez les questions des joueurs, et répondez-leur avec ce qu’il sait.
-        </p>
-        <ul>
-          <li><strong>Ça existe vraiment ?</strong> « L’Empire en a eu, autrefois. Ils coûtaient si cher en magie qu’il y a renoncé. »</li>
-          <li><strong>Que veut en faire le Thalmor ?</strong> « Je n’en sais rien. Mais il a déjà fait tuer des gens pour cette tablette, et j’aimerais autant que vous arriviez les premiers. »</li>
-          <li><strong>Comment y va-t-on ?</strong> « Deux jours de marche, par la borne puis le chemin des mines, plein nord. La grande porte est condamnée, il faudra descendre par le puits. Je vous ai trouvé une guide, Yara. Ne vous attendez pas à de la conversation. »</li>
-          <li><strong>Et les pièces de la caisse de Ra’zzir ?</strong> « Des genoux et des coudes, sur un navire ? Non. Ça irait mieux avec leur grand chantier, près d’Alinor. » Il a vu juste, le Thalmor y reconstruit un géant de métal, mais n’en dites pas plus.</li>
-        </ul>
-
-        <BookHeading>Le cadeau du contact</BookHeading>
-        <p>
-          <strong>À Haltevoie,</strong> Celinne leur tend une notice dwemer, traduite pendant ses nuits blanches. Elle donne +2 à un seul jet de Savoir dans la ruine. « S’il y a des inscriptions sur les murs, recopiez-les, même les petites. Surtout les petites. » Elle rougit. « Et revenez, bien sûr. J’aurais dû commencer par là. »
-        </p>
-        <p>
-          <strong>À Sentinelle,</strong> deux mules chargées de cordes et de vivres attendent dans la cour de Salim, et le voyage se fera sans aucun jet. Si Salim gardait le dossier, il l’a glissé sous un sac de dattes. « Mangez les dattes en premier, elles supportent mal la montagne. Moi aussi, mes amis, sinon je venais. »
-        </p>
-        <Autrement titre="Si Nahla remplace le contact">
-          <p>
-            Nahla prête son relevé de mines annoté, qui vaut lui aussi +2 à un seul jet de Savoir dans la ruine. Si Salim avait enfoui le dossier dans une cargaison de sel, elle l’a repris avant la fouille du Thalmor et le rend au groupe.
-          </p>
-        </Autrement>
-
-        <BookHeading>Riven Sloane vient réclamer son dû</BookHeading>
-        <p>
-          Le faussaire <Pnj slug="riven-sloane">Riven Sloane</Pnj> a fabriqué un faux avis de recherche pour le groupe au scénario 3. S’il attend toujours un service en échange, il tire une chaise et s’installe à la table. Sinon, passez cette scène.
-        </p>
-        <p>
-          « Vous me devez un service. Je ne veux pas d’argent, je veux un nom. L’hiver dernier, j’ai livré des caisses marquées de trois plumes, et mon associé en a ouvert une. On l’a tué pour ça. » Il lisse un pli de la nappe. « Tobin, c’était… enfin, il travaillait avec moi. Lequel de ces gens-là paie les autres ? »
-        </p>
-        <p>
-          C’est Syllandil. Si on demande à Riven ce qu’il fera de ce nom, il répond qu’il l’a promis à la femme de Tobin, et que pour la suite, il n’en sait rien encore. Il flaire tout de suite un faux nom, et vous traitez alors ce mensonge comme un refus.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Donner le nom de Syllandil',
-              prix: 'Attention +1',
-              suite: 'La dette est payée. Riven interroge la moitié de la ville sans aucune prudence, et le Thalmor se demande qui l’a renseigné.'
-            },
-            {
-              quoi: 'Refuser',
-              prix: 'Avance -1',
-              suite: 'Il obtient le nom d’un homme de l’espion Vaelor, contre l’heure de départ du groupe. Les mercenaires avancent le leur. La dette est éteinte malgré tout.'
-            }
-          ]}
-        />
-        <p>
-          S’rifa, la contrebandière évadée avec eux au scénario 1, patientera jusqu’au scénario 8 pour réclamer le sien.
+          Cette femme est <Pnj slug="guide-yara-stonepath">Yara Stonepath</Pnj>, la guide du groupe. Laissez les joueurs lui répondre. Elle part ensuite sans vérifier qu’on la suit, et le scénario s’achève. Le scénario 6 commence au soir, autour d’un feu de camp.
         </p>
 
-        <BookHeading>Kesta rend service</BookHeading>
+        <BookHeading>Progression</BookHeading>
         <p>
-          Si le groupe a caché Kesta, un joueur tend la main vers le pain et la découvre debout contre la table. Elle vient de voler sur le bureau de Syllandil le portrait qu’il a dressé de chaque personnage pour ses soldats. Laissez les joueurs demander ce qu’il a écrit sur eux, et inventez une ligne pour chacun. « Pour toi, il a mis “l’air fatigué”. C’est vrai, remarque. » L’Attention baisse de 1.
+          Chaque personnage gagne +1 dans une compétence qu’il a utilisée pendant ce scénario.
         </p>
 
-        <BookHeading>La nuit avant le départ</BookHeading>
-        <p>Le groupe monte se coucher. La suite dépend de l’Attention.</p>
+        <BookHeading>Conséquences</BookHeading>
         <p>
-          <strong>À 2 ou moins,</strong> Pip vient dire au revoir et refuse la pièce qu’on lui tend. « On m’a déjà payé. Un monsieur voulait savoir par quelle porte vous partiez. J’ai dit celle du nord. Alors sortez par le sud et faites le tour. » Personne ne voit le groupe quitter la ville.
-        </p>
-        <p>
-          <strong>De 3 à 5,</strong> un homme déjà croisé le matin attend sous la fenêtre. Il lève les yeux, s’éloigne sans se presser et va décrire les personnages à Vaelor. Au scénario 7, le capitaine des mercenaires les reconnaîtra au premier coup d’œil.
-        </p>
-        <p>
-          <strong>À 6,</strong> trois soldats du Thalmor en civil défoncent la porte de la chambre en pleine nuit. Ils viennent chercher les feuilles du dossier ou, s’ils les ont déjà, la copie de la carte. Chez Nahla, l’attaque a lieu dans l’arrière-boutique.
-        </p>
-        <Plan id="act-ii/quiet-work-and-sharp-teeth" cle="chambre" />
-        <p>
-          Si Celinne avait un double du dossier, une autre patrouille le saisit chez elle à la même heure.
-        </p>
-        <Choix
-          titre="Comment finit l’attaque"
-          options={[
-            {
-              quoi: 'Le groupe repousse les soldats',
-              suite: 'Les papiers sont saufs, et il vaut mieux partir avant l’aube.'
-            },
-            {
-              quoi: 'Le groupe perd le combat',
-              prix: 'Avance -1',
-              suite: 'Les papiers sont perdus. Le jour du départ était noté dans une marge, et Vaelor presse ses hommes. Si le groupe n’avait aucun papier, un personnage est emmené, interrogé par Syllandil, puis relâché le lendemain avec un espion sur les talons.'
-            }
-          ]}
-        />
-        <Autrement titre="Si l’Attention arrive à 6 avant la dernière soirée">
-          <p>
-            L’attaque a lieu la nuit même. Une défaite ne coûte alors aucun point d’Avance, car la date du départ n’est encore notée nulle part. Le contact redessine la carte de mémoire si on l’a volée.
-          </p>
-        </Autrement>
-
-        <BookHeading>Le départ</BookHeading>
-        <ALire>
-          <p>
-            Il fait encore nuit et les rues sont vides. Derrière les remparts, une petite femme sèche vous attend, une corde bleue en travers de l’épaule. Sur votre gauche, Masser, la grande lune rouge, touche presque l’horizon. Devant vous, la montagne est toute noire.
-          </p>
-          <p>
-            La femme vous compte du bout du doigt. Puis elle baisse les yeux vers vos pieds et elle y reste un long moment. « Vous n’avez que ça, comme chaussures ? »
-          </p>
-        </ALire>
-        <p>
-          Laissez les joueurs répondre à <Pnj slug="guide-yara-stonepath">Yara Stonepath</Pnj>, leur guide. Elle se met en marche sans vérifier qu’on la suit, et la séance s’arrête là. Le scénario 6 reprend le soir, autour d’un feu de camp.
-        </p>
-      </BookSection>
-
-      <BookSection title="Ce qu’il faut noter pour la suite">
-        <p>
-          Chaque personnage gagne +1 dans une compétence utilisée pendant ce chapitre.
-        </p>
-        <p>
-          Notez aussi l’Avance finale, sans descendre sous 0, puis cochez ce qui s’est passé à votre table.
+          Notez l’Avance finale, qui ne peut pas descendre sous 0, ainsi que les événements qui se sont produits pendant la partie. Le tableau suivant indique leurs effets sur la suite de la campagne.
         </p>
         <Bilan
           lignes={[
-            { fait: 'Il reste au moins 2 points d’Avance.', change: 'Trois mercenaires guetteront la sortie de la ruine.', quand: 'Scénarios 6 et 7' },
-            { fait: 'Il reste 1 point d’Avance.', change: 'Les mercenaires seront quatre.', quand: 'Scénarios 6 et 7' },
-            { fait: 'Il ne reste plus d’Avance.', change: 'Les mercenaires seront cinq, et leurs éclaireurs épieront la descente dans le puits.', quand: 'Scénarios 6 et 7' },
-            { fait: 'L’Attention est à 3 ou plus au départ.', change: 'Le capitaine des mercenaires reconnaîtra les personnages.', quand: 'Scénario 7' },
-            { fait: 'Odran a donné son coffret.', change: 'La tige d’airain vaut +2 à un seul jet sur un mécanisme.', quand: 'Scénario 6' },
-            { fait: 'Mira sait pourquoi les Orsel sont morts.', change: 'Si le groupe le lui a dit, Odran vit en ville avec les siens et travaille dans une écurie.' },
-            { fait: 'Le groupe a débarrassé le hameau des pillards.', change: 'La moisson est sauvée. La légate Serena, générale de l’Empire, en entendra parler et écoutera mieux le groupe.', quand: 'Scénario 8' },
-            { fait: 'Kesta est cachée, ou elle ment à Syllandil.', change: 'L’espionne Silene Noct, encore inconnue du groupe, lui fera plus facilement confiance.', quand: 'Scénario 8' },
-            { fait: 'Aucun berger n’est mort au col.', change: 'Un berger viendra aux nouvelles à la sortie de la ruine, promesse ou non. Si on lui dit la vérité, les siens aideront le groupe contre les mercenaires.', quand: 'Scénarios 6 et 7' },
-            { fait: 'Un berger est mort à cause du groupe.', change: 'Aucun berger ne viendra aux nouvelles. Si le groupe s’enfuit par l’éboulis près de la ruine, il recevra des pierres.', quand: 'Scénarios 6 et 7' },
-            { fait: 'Le groupe a laissé partir la caisse de Ra’zzir ou le coffret d’Odran.', change: 'Vedran Relas, l’envoyé de Morrowind, a vu passer cette livraison et lui demandera des comptes. Une affaire refusée ne compte pas.', quand: 'Scénario 8' },
-            { fait: 'Le groupe a reçu le cadeau du contact ou de Nahla.', change: 'La notice et le relevé valent +2 à un seul jet de Savoir. Les mules de Salim évitent tout jet pendant le voyage.', quand: 'Scénario 6' },
-            { fait: 'Les soldats du Thalmor ont pris les papiers.', change: 'Le groupe se rappelle le chemin, mais il n’a plus de preuves contre le Thalmor.', quand: 'Scénario 8' }
+            { fait: 'L’Avance est de 2 ou plus.', change: 'Trois mercenaires attendent le groupe à la sortie de la ruine.', quand: 'Scénarios 6 et 7' },
+            { fait: 'L’Avance est de 1.', change: 'Les mercenaires sont quatre.', quand: 'Scénarios 6 et 7' },
+            { fait: 'L’Avance est de 0.', change: 'Les mercenaires sont cinq, et leurs éclaireurs surveillent la descente dans le puits.', quand: 'Scénarios 6 et 7' },
+            { fait: 'L’Attention est de 3 ou plus au départ.', change: 'Le capitaine des mercenaires reconnaît les personnages.', quand: 'Scénario 7' },
+            { fait: 'Le groupe a le coffret d’Odran.', change: 'La tige d’airain donne un bonus de +2 à un seul jet sur un mécanisme.', quand: 'Scénario 6' },
+            { fait: 'Le groupe a révélé à Mira pourquoi les Orsel sont morts.', change: 'Odran vit en ville avec sa famille et travaille dans une écurie.' },
+            { fait: 'Le groupe a débarrassé le hameau des pillards.', change: 'La moisson est sauvée. La légate Serena, générale de l’Empire, l’apprend et se montre plus attentive envers le groupe.', quand: 'Scénario 8' },
+            { fait: 'Kesta est cachée, ou elle ment à Syllandil.', change: 'L’espionne Silene Noct, que le groupe ne connaît pas encore, lui accorde plus facilement sa confiance.', quand: 'Scénario 8' },
+            { fait: 'Aucun berger n’est mort au col.', change: 'Un berger vient aux nouvelles à la sortie de la ruine, que le groupe ait fait une promesse ou non. Si on lui dit la vérité, les siens aident le groupe contre les mercenaires.', quand: 'Scénarios 6 et 7' },
+            { fait: 'Un berger est mort à cause du groupe.', change: 'Aucun berger ne vient aux nouvelles. Si le groupe s’enfuit par l’éboulis près de la ruine, il essuie des jets de pierres.', quand: 'Scénarios 6 et 7' },
+            { fait: 'Le groupe a laissé partir la caisse de Ra’zzir ou le coffret d’Odran.', change: 'Vedran Relas, l’envoyé de Morrowind, a vu passer cette livraison et lui en demande compte. Cet effet ne s’applique pas à une affaire refusée.', quand: 'Scénario 8' },
+            { fait: 'Le groupe a reçu le cadeau du contact ou de Nahla.', change: 'La notice ou le relevé donne un bonus de +2 à un seul jet de Savoir. Les mules de Salim dispensent de tout jet pendant le voyage.', quand: 'Scénario 6' },
+            { fait: 'Les soldats du Thalmor ont pris les papiers.', change: 'Le groupe se souvient du chemin, mais n’a plus de preuves contre le Thalmor.', quand: 'Scénario 8' }
           ]}
         />
       </BookSection>

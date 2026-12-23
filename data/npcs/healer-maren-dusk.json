@@ -11,45 +11,45 @@
     "act": "II",
     "location": "Grande ville (dispensaire de Mara)"
   },
-  "summary": "Maren vient de mentir à un espion, et elle ment très mal. Un Haut-Elfe charmant lui a demandé si elle avait soigné des brûlures. Elle lui a récité des noms de morts de l’hiver dernier, puis elle a pensé aux personnages, sortis d’un fort en flammes.\n\nElle dirige le dispensaire de Mara, la déesse de la compassion, dans la grande ville de l’acte II. Elle a deux novices et des placards presque vides. Sa mère pansait les deux camps pendant la Grande Guerre, sans questions, et Maren s’accroche à cette règle. Les blessés du Thalmor, le parti au pouvoir chez les Hauts-Elfes, la mettent à l’épreuve chaque semaine.",
-  "appearance": "Impériale robuste, la soixantaine, elle a les cheveux gris coupés au ciseau et des avant-bras de lavandière. Elle dort debout entre deux malades, et vous regarde pourtant comme si vous étiez le seul.",
-  "voix": "Elle interroge, soigne et distribue les corvées dans la même phrase, sans hausser le ton. « Il vous suit depuis quand ? Tenez le bassin. Plus haut. Et ne me dites pas votre nom, je le répéterais. »",
+  "summary": "Maren Dusk dirige le dispensaire de Mara, la déesse de la compassion, dans la grande ville de l’acte II. Assistée de deux novices, elle soigne tous les blessés sans distinction, comme le faisait sa mère pendant la Grande Guerre. La présence de blessés du Thalmor, la faction qui gouverne les Hauts-Elfes, met ce principe à l’épreuve.\n\nElle offre aux personnages des soins et un refuge aux scénarios 4 et 5. Un espion du Thalmor lui a récemment demandé si elle avait soigné des brûlures, et elle a compris qu’il recherchait les évadés de Fort Brisegrès.",
+  "appearance": "Maren est une Impériale robuste d’une soixantaine d’années, aux cheveux gris coupés court et aux avant-bras musclés. Malgré sa fatigue, elle accorde toute son attention à chaque patient.",
+  "voix": "Maren interroge, soigne et distribue les tâches dans la même phrase, sans hausser le ton. « Il vous suit depuis quand ? Tenez le bassin. Et ne me dites pas votre nom, je le répéterais. »",
   "personality": [
     "Infatigable",
     "Compatissante sans illusions",
     "Très mauvaise menteuse"
   ],
   "goals": [
-    "Aucun malade ne doit repartir sans soins, quel que soit son camp.",
-    "Elle essaie de tenir son temple à l’écart de la politique, et y renonce un peu chaque jour.",
-    "Les armes restent à la porte. Elle y tient plus qu’à la prière."
+    "Maren veut soigner tous les malades, quel que soit leur camp.",
+    "Elle tente de tenir le temple à l’écart de la politique, avec de moins en moins de succès.",
+    "Elle interdit les armes à l’intérieur du dispensaire."
   ],
   "secrets": [
-    "Un carnet dort sous l’autel. Elle y écrit le nom de chaque personne blessée par les interrogateurs du Thalmor, en attendant un tribunal qui voudra le lire."
+    "Elle cache sous l’autel un carnet où elle inscrit le nom de chaque personne blessée par les interrogateurs du Thalmor, dans l’espoir de le remettre un jour à un tribunal."
   ],
   "useInPlay": [
-    "Aux scénarios 4 et 5, elle guérit une Blessure par nuit, sans jet, et prête un lit aux gens sans nom. Le loyer se paie en seaux d’eau et en draps.",
-    "Elle peut cacher une seule personne, l’apprentie Sera Linne au scénario 4 ou la voleuse Kesta Rook au scénario 5. Pour la seconde, la libraire Nahla prend le relais contre vingt septims."
+    "Aux scénarios 4 et 5, Maren guérit une Blessure par nuit, sans jet, et héberge les personnages sans leur demander leur nom. Ils la remboursent en l’aidant au dispensaire.",
+    "Elle ne peut cacher qu’une seule personne : l’apprentie Sera Linne au scénario 4 ou la voleuse Kesta Rook au scénario 5. Si la place est déjà prise, la libraire Nahla accepte d’héberger Kesta contre vingt septims."
   ],
   "hooks": [
-    "Son visiteur reviendra. Il s’appelle Vaelor, et il cherche le groupe. Demandez aux joueurs quel mensonge ils conseillent à la pire menteuse de la ville.",
-    "Pour une petite aventure en plus, elle a des remèdes à livrer dans un quartier abandonné par la garde."
+    "L’espion, qui se nomme Vaelor, reviendra l’interroger. Maren mentant très mal, les personnages doivent l’aider à préparer sa réponse.",
+    "Elle peut leur confier des remèdes à livrer dans un quartier abandonné par la garde, ce qui fournit le point de départ d’une aventure secondaire."
   ],
   "connections": [
     {
       "slug": "sister-anara",
-      "relation": "elles s’écrivent",
-      "note": "Leur amitié avec cette guérisseuse de Puits-Maigre tient en lettres et en recettes d’onguents."
+      "relation": "sa correspondante",
+      "note": "Elle échange des lettres et des recettes d’onguents avec cette guérisseuse de Puits-Maigre."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "il l’interroge",
-      "note": "Il l’écoute avec gentillesse, note tout et dit qu’il repassera."
+      "relation": "l’espion qui l’interroge",
+      "note": "Il l’écoute avec courtoisie, prend des notes et promet de revenir."
     },
     {
       "slug": "apprentice-sera-linne",
-      "relation": "elle peut la cacher",
-      "note": "Elle ne lui posera qu’une question, celle de savoir où elle a mal."
+      "relation": "une apprentie qu’elle peut cacher",
+      "note": "Elle l’accueille sans lui poser de questions."
     }
   ],
   "scenarios": [

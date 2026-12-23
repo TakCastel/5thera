@@ -11,46 +11,46 @@
     "act": "I",
     "location": "Fort Brisegrès, devant la salle des casiers"
   },
-  "summary": "Dalia Cassia envoie sa solde à ses parents depuis ses seize ans. Voilà quatre mois qu’elle n’en reçoit plus, et elle leur écrit que tout va bien. Elle commande la garde de nuit de Fort Brisegrès, la prison des personnages. Au scénario 1, le fort brûle, les renforts demandés ne sont jamais venus, et deux de ses soldats perdent leur sang derrière elle.\n\nElle bloque une porte avec un banc et une épée. Il lui faudrait quatre bras de plus, et ce sont des prisonniers qui se présentent. Si le groupe l’aide, il gagne une amie pour toute la campagne : au port d’Anvil, puis devant la porte du bastion, où elle attendra leur retour de la lune.",
-  "appearance": "Une petite Impériale trapue d’une trentaine d’années. Les plaques de son armure viennent de trois armures différentes. Sous la suie, elle a deux nuits blanches de retard, et elle s’adosse au mur dès qu’elle se croit seule.",
-  "voix": "Une voix éraillée, des ordres brefs, et un merci après chacun. « Toi, sous les bras. Doucement, il a la jambe foutue. Merci. » Ses émotions passent en consignes. « Revenez entiers. J’ai déjà fait le registre. »",
+  "summary": "Dalia Cassia commande la garde de nuit de Fort Brisegrès, la prison des personnages. Elle envoie sa solde à ses parents depuis l’âge de seize ans et leur cache qu’elle n’est plus payée depuis quatre mois. Au scénario 1, les renforts qu’elle avait demandés ne sont pas venus, et elle défend seule deux de ses soldats blessés.\n\nElle ne peut pas les porter sans aide et doit s’en remettre aux prisonniers évadés. S’ils acceptent, elle devient une alliée durable. Elle les retrouve au port d’Anvil, puis au bastion, où elle attend leur retour de la lune.",
+  "appearance": "Dalia est une Impériale petite et trapue, d’une trentaine d’années. Son armure est composée de pièces provenant de trois armures différentes. Couverte de suie, elle n’a pas dormi depuis deux nuits et s’adosse au mur dès qu’elle se croit seule.",
+  "voix": "Elle donne d’une voix éraillée des ordres brefs, toujours suivis d’un remerciement, et exprime son inquiétude sous forme de consignes. « Toi, sous les bras. Doucement, il a la jambe foutue. Merci. »",
   "personality": [
     "Lucide et rude",
-    "incapable d’abandonner un blessé"
+    "Incapable d’abandonner un blessé"
   ],
   "goals": [
-    "Descendre ses deux soldats vivants dans la cour. Le reste du fort est perdu, et elle le sait.",
-    "Ne pas payer pour les renforts qu’on lui a refusés."
+    "Descendre ses deux soldats vivants dans la cour. Elle sait que le fort est perdu.",
+    "Ne pas être tenue pour responsable de l’absence des renforts qu’on lui a refusés."
   ],
   "secrets": [
-    "Le capitaine Varo avait sur son bureau l’ordre de cacher un certain Ammar al-Rihad. Elle l’a lu, elle s’est tue, et cette nuit on massacre la garnison à cause de cet homme.",
-    "Le registre des prisonniers et la liste des morts sont tenus de sa main. Personne ne les vérifie."
+    "Elle a lu sur le bureau du capitaine Varo l’ordre de cacher un certain Ammar al-Rihad et n’en a parlé à personne. Elle sait donc que la garnison est massacrée à cause de cet homme.",
+    "Elle tient elle-même le registre des prisonniers et la liste des morts, que personne ne vérifie."
   ],
   "useInPlay": [
-    "Au scénario 1, elle pointe son épée sur le groupe sans intention de frapper. Contre une aide pour ses blessés, elle rend les affaires confisquées et déclare les personnages morts. L’ennemi n’aura aucun nom à mettre sur ses avis.",
-    "Au scénario 9, elle s’assoit à leur table sans demander. Si on l’avait aidée, ses deux soldats vont bien. Sinon, il n’en reste qu’un, et elle le dit avant qu’on pose la question.",
-    "La veille du départ, au scénario 11, elle demande à un personnage qui prévenir s’il ne rentre pas. Prenez une vraie feuille, écrivez le nom et gardez-la jusqu’au scénario 15.",
-    "Morte au fort, elle laisse sa place au caporal Tarn, un pêcheur d’Anvil devenu milicien."
+    "Au scénario 1, elle menace le groupe de son épée sans intention de frapper. Si les personnages aident ses blessés, elle leur rend leurs affaires et les inscrit sur la liste des morts. Les avis de recherche du Thalmor ne porteront alors aucun nom.",
+    "Au scénario 9, elle rejoint les personnages à leur table. Si le groupe l’avait aidée, ses deux soldats sont en vie. Dans le cas contraire, un seul a survécu, et elle le leur annonce d’emblée.",
+    "La veille du départ, au scénario 11, elle demande à un personnage qui prévenir s’il ne revient pas. Notez le nom sur une feuille et conservez-la jusqu’au scénario 15.",
+    "Si elle est morte au fort, le caporal Tarn, un pêcheur d’Anvil devenu milicien, la remplace dans les scénarios suivants."
   ],
   "hooks": [
-    "Une semaine après Puits-Maigre, un cavalier apporte un billet d’elle au groupe : un homme du Conseil des Anciens est venu chercher un nom dans son registre.",
-    "Au scénario 15, un an plus tard, elle rend la feuille, ouvre le registre de la prison à la page d’un personnage et lui tend sa plume. « Corrigez. »"
+    "Une semaine après Puits-Maigre, un cavalier remet au groupe un billet de Dalia. Un homme du Conseil des Anciens, qui dirige l’Empire, est venu chercher un nom dans son registre.",
+    "Au scénario 15, un an plus tard, elle rend la feuille au personnage. Elle ouvre aussi le registre de la prison à la page qui le concerne et lui tend une plume afin qu’il la corrige."
   ],
   "connections": [
     {
       "slug": "captain-rorik-varo",
       "relation": "son ancien capitaine",
-      "note": "Elle le respecte encore. Elle a cessé de croire tous ses ordres."
+      "note": "Elle le respecte toujours, mais ne se fie plus aveuglément à ses ordres."
     },
     {
       "slug": "justiciar-larethil",
       "relation": "la commandante de l’assaut",
-      "note": "Dalia l’a vue de près et témoignerait devant n’importe quel tribunal."
+      "note": "Dalia l’a vue de près et est prête à témoigner devant n’importe quel tribunal."
     },
     {
       "slug": "captain-olvar-reet",
       "relation": "son supérieur à Anvil",
-      "note": "Il lui donne les pires postes, parce qu’elle les tient."
+      "note": "Il lui confie les postes les plus difficiles, car il sait qu’elle les tiendra."
     }
   ],
   "tags": [

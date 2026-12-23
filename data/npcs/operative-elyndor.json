@@ -10,46 +10,46 @@
     "act": "I",
     "location": "Fort Brisegrès, la salle des casiers"
   },
-  "summary": "Elyndor a fait du théâtre dans sa jeunesse, et la scène lui manque. Il espionne aujourd’hui pour le Thalmor, le parti au pouvoir chez les Hauts-Elfes, et il soigne chaque déguisement comme un rôle. Il travaille longtemps l’accent et la démarche, et il oublie souvent les accessoires.\n\nAu scénario 1, les soldats de son camp massacrent la garnison de Fort Brisegrès, et lui se faufile à l’étage pour voler « le dossier », un étui de papiers secrets. Seul face à plusieurs évadés, il ne tirera pas sa dague. Il négociera, avec un charme sincère, en mémorisant leurs visages.",
-  "appearance": "Un Haut-Elfe jeune, plutôt petit pour son peuple, au sourire engageant. La cape de marchand cache une armure légère. On se souvient de sa politesse et jamais de ses traits.",
-  "voix": "Bas, enjoué, de plus en plus bavard à mesure que le danger approche. « Attendez, attendez. On peut sûrement s’entendre. » Sur le dossier : « On m’a défendu de l’ouvrir. Trois fois. Vous imaginez comme j’y pense. »",
+  "summary": "Elyndor est un espion du Thalmor, la faction qui gouverne les Hauts-Elfes. Ancien comédien, il conçoit chacun de ses déguisements comme un rôle. Il en maîtrise l’accent et la démarche, mais en néglige souvent les accessoires.\n\nAu scénario 1, il profite de l’assaut contre Fort Brisegrès pour voler le dossier, un étui de documents secrets. Seul contre plusieurs évadés, il préfère négocier et mémorise leurs visages pendant la discussion. S’il survit, il les retrouve au scénario 3, à Puits-Maigre, sous l’apparence d’un marchand de tissu.",
+  "appearance": "Elyndor est un jeune Haut-Elfe au sourire engageant, plutôt petit pour son peuple. Une cape de marchand dissimule son armure légère. Ses interlocuteurs se souviennent de sa politesse, rarement de ses traits.",
+  "voix": "Il parle bas, d’un ton enjoué, et devient plus bavard à mesure que le danger approche. « Attendez, attendez. On peut sûrement s’entendre. »",
   "personality": [
     "Charmeur et prévoyant",
-    "cabotin dès qu’il a un public"
+    "Théâtral dès qu’il a un public"
   ],
   "goals": [
-    "Rapporter l’étui à Larethil, sa supérieure, le cachet intact. S’rifa, une contrebandière, l’a déjà ouvert et recollé il y a trois semaines, et il l’ignore.",
-    "Rester sans visage, parce qu’un espion reconnaissable ne trouve plus de travail."
+    "Rapporter le dossier à Larethil, sa supérieure, avec son cachet intact. Il ignore que S’rifa, une contrebandière, l’a ouvert et recollé il y a trois semaines.",
+    "Préserver son anonymat, dont dépend son métier."
   ],
   "secrets": [
-    "Déguisé, il a acheté à Brolin, le gardien des cachots, un plan du fort avec son passage secret. C’est son chemin d’entrée.",
-    "Il transporte une liste de marchands de Haltevoie et de Sentinelle, tous fournisseurs du Thalmor en vieilles machines dwemers, l’œuvre d’un peuple disparu."
+    "Sous un déguisement, il a acheté à Brolin, le gardien des cachots, un plan du fort qui indique le passage secret. C’est ainsi qu’il est entré.",
+    "Il transporte une liste de marchands de Haltevoie et de Sentinelle. Tous fournissent au Thalmor d’anciennes machines construites par les Dwemers, un peuple disparu."
   ],
   "useInPlay": [
-    "Au fort, il propose l’échange du dossier contre une sortie sans gardes. Il respecte toujours ses marchés. Il cache ensuite celui-là à Larethil et veut réparer sa faute avant qu’elle l’apprenne.",
-    "Au scénario 3, il arrive à Puits-Maigre avec deux éclaireurs. Un Haut-Elfe n’y serait pas le bienvenu, alors il a juré à Keld, le guetteur, qu’il avait fui le Thalmor comme quelques autres. Il prétend vendre du tissu et ses sacoches sont vides. Demandez-lui un échantillon et regardez-le improviser.",
-    "Il n’attaque pas le premier au milieu de soixante habitants. Il fouille les maisons en s’excusant pour le dérangement."
+    "Au fort, il propose aux personnages de lui laisser le dossier en échange d’une issue sans gardes. Il respecte toujours ses marchés. Il cache cependant celui-ci à Larethil et cherche à réparer sa faute avant qu’elle ne l’apprenne.",
+    "Au scénario 3, il arrive à Puits-Maigre avec deux éclaireurs. Il a juré au guetteur Keld qu’il avait fui le Thalmor, comme d’autres Hauts-Elfes de la région, et prétend vendre du tissu. Ses sacoches sont vides. Si un personnage lui demande un échantillon, il est contraint d’improviser.",
+    "Il n’attaque pas le premier au milieu de soixante habitants. Il fouille les maisons en s’excusant du dérangement."
   ],
   "hooks": [
     "Sa liste de marchands indique au groupe qui surveiller en ville, à l’acte II.",
     "S’il s’échappe de Puits-Maigre, le Thalmor reçoit un portrait fidèle de chaque personnage.",
-    "Survivant au scénario 15, il joue les princes au théâtre. Un visage du troisième rang lui fait perdre son texte, et il supplie du regard qu’on le lui souffle."
+    "S’il est encore en vie au scénario 15, il joue un prince au théâtre. Il reconnaît un personnage au troisième rang, oublie son texte et l’implore du regard de le lui souffler."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
       "relation": "sa supérieure",
-      "note": "Elle tolère ses costumes tant qu’il rapporte des résultats. Il a donc très peur de l’échec."
+      "note": "Elle tolère ses costumes tant qu’il obtient des résultats. Il redoute donc l’échec."
     },
     {
       "slug": "ammar-al-rihad",
       "relation": "un témoin gênant",
-      "note": "Le voleur du dossier l’a entendu marchander derrière une porte, à Sentinelle. Il reconnaîtrait sa voix."
+      "note": "Ammar l’a entendu négocier derrière une porte, à Sentinelle, et reconnaîtrait sa voix."
     },
     {
       "slug": "warden-brolin",
       "relation": "son fournisseur",
-      "note": "Il lui a vendu le plan sans méfiance, et l’a trouvé très distingué."
+      "note": "Brolin lui a vendu le plan du fort sans se méfier, séduit par ses manières."
     }
   ],
   "tags": [
@@ -69,6 +69,6 @@
     "attaque": 13,
     "sante": 12,
     "degats": "1d8",
-    "note": "À la moitié de sa Santé, il disparaît par une issue repérée d’avance."
+    "note": "À la moitié de sa Santé, il s’enfuit par une issue repérée à l’avance."
   }
 }

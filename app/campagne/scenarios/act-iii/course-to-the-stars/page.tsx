@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Adversaires } from '@/components/Adversaires'
 import { ALire } from '@/components/ALire'
-import { Autrement } from '@/components/Autrement'
 import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
-import { Choix } from '@/components/Choix'
 import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
@@ -16,650 +15,518 @@ export const metadata: Metadata = { title: 'Cap sur les étoiles' }
 export default function Page() {
   return (
     <ScenarioPage id="act-iii/course-to-the-stars">
-      <BookSection title="L’essentiel">
+      <BookSection title="Introduction">
         <p>
-          Ce soir, vos joueurs quittent le monde. Au début de l’automne, ils étaient enfermés dans une prison de montagne, et les voilà à bord de l’Espoir de Cyrodiil, un navire volant à la coque dwemer, en partance pour Masser, la grande lune rouge.
+          Les personnages embarquent sur l’Espoir de Cyrodiil, un navire volant à coque dwemer, pour rejoindre Masser, la grande lune rouge. Une machine très ancienne y commande les lunes, et eux seuls sont en mesure de la réveiller. Pendant ce temps, le Numidium, le géant de métal des Hauts-Elfes, marche sur la Cité impériale, et seule la lumière des lunes l’immobilise.
         </p>
         <p>
-          En bas, un géant de métal lâché par les Hauts-Elfes, le Numidium, marche sur la Cité impériale, la capitale de l’Empire. Seules les lunes l’arrêtent. Sur Masser dort une machine très ancienne qui les commande, et le groupe va la réveiller.
+          La traversée occupe toute une nuit. Le navire décolle en pleine tempête, pénètre dans le Vide, l’espace glacé qui sépare Nirn de ses lunes, puis subit l’attaque d’une troupe de démons et doit être réparé en plein vol. Il atteindra Masser quoi qu’il arrive, et vous pouvez l’annoncer aux joueurs. L’enjeu porte sur son état à l’arrivée et sur le nombre de passagers encore en vie. Un navire trop endommagé s’écrase et ne peut plus ramener personne, mais le préserver à tout prix peut coûter la vie à un allié.
+        </p>
+
+        <BookHeading>Contexte</BookHeading>
+        <p>
+          Le départ ne peut pas être repoussé. Secunda, la petite lune blanche, passe ce soir devant Masser. Son attraction entraînera le navire jusqu’à mi-chemin, où celle de Masser prendra le relais. La nouvelle lune aura lieu dans deux jours et durera trois jours, pendant lesquels rien n’arrêtera le Numidium.
         </p>
         <p>
-          La traversée dure une nuit. Le navire sort d’une tempête, s’enfonce dans le Vide, l’espace noir et glacé entre Nirn et ses lunes, puis des démons l’attaquent et quelqu’un doit réparer la coque au bout d’une corde. Dites aux joueurs que le navire arrivera de toute façon. Cette nuit, ils décident dans quel état, et qui sera encore à bord. S’ils le laissent s’abîmer, il s’écrasera et ils ne pourront plus rentrer. S’ils veulent le protéger à tout prix, un ami peut mourir.
+          Le navire tire sa puissance d’un gros cristal bleu, <strong>le cœur</strong>, rapporté d’Anvil au scénario 9. Ce cristal émet un chant continu qui, dans le Vide, porte jusqu’à l’Oblivion, le monde des Daedra. Mehrunes Dagon, le prince daedrique de la destruction, l’entendra et enverra un officier marquer le navire afin de pouvoir le retrouver un jour. <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, l’artificier du bord, connaît ce danger. Il l’a caché de peur que le voyage ne soit annulé, et l’avouera au cours du dîner (scène 4).
         </p>
         <p>
-          On ne peut pas attendre un autre soir. La petite lune blanche, Secunda, passe ce soir devant Masser. Elle attirera le navire jusqu’à mi-chemin, puis Masser prendra le relais. Dans deux jours viendra la nouvelle lune, et pendant trois jours, plus rien ne retiendra le géant.
+          <strong>Le fragment</strong>, le cristal de la taille d’un pouce découvert au scénario 6 dans l’Airain creux, est la clé de la machine lunaire. <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, l’archimage haut-elfe qui a reconstruit le Numidium, veut s’en emparer pour remplacer l’histoire du monde par une autre, où l’Empire n’existe pas. Il quittera Nirn quelques heures après le groupe, à bord de son propre navire volant. Il n’apparaît pas dans ce scénario.
         </p>
       </BookSection>
 
-      <BookSection title="Ce que les joueurs ne savent pas">
+      <BookSection title="Préparer la partie">
         <p>
-          Le navire vole grâce à un gros cristal bleu, son cœur, qui chante sans arrêt. Dans le Vide, ce chant porte très loin, jusqu’à l’Oblivion, le monde des Daedra, les démons de cet univers. Le prince Mehrunes Dagon, qui aime détruire, va l’entendre et envoyer un officier marquer le navire, pour le retrouver un jour.
+          Reprenez les points de Coque et le nombre d’avaries secrètes notés à la fin du scénario 11. Les deux plans suivants présentent le navire et peuvent être montrés aux joueurs dès l’embarquement.
         </p>
         <p>
-          <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, l’artificier du navire, connaissait ce danger. Il l’a caché par peur de voir le voyage annulé, et il l’avouera au dîner.
-        </p>
-        <p>
-          Enfin, <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, l’archimage haut-elfe qui a reconstruit le Numidium, décollera quelques heures après le groupe dans son propre navire volant. Il veut utiliser la machine de la lune pour remplacer l’histoire du monde par une autre, sans Empire. Il lui manque sa clé, le petit cristal que transportent les personnages, et il compte la leur prendre là-haut. Il n’apparaît pas ce soir.
-        </p>
-      </BookSection>
-
-      <BookSection title="L’embarquement">
-        <p>
-          Le jour baisse, et la tempête cogne sur les panneaux de la cour. Dessous, dans la grande cave du bastion, la forteresse du groupe, on charge les dernières caisses. Une pile de couvertures neuves attend sur la passerelle, avec le cachet de la Légion et sans un mot. La légate Serena, qui commande l’armée de la région, avait demandé la veille aux personnages s’ils en avaient assez.
-        </p>
-
-        <BookHeading>Les adieux sur la passerelle</BookHeading>
-        <p>
-          La sergente Dalia Cassia, qui gardera la porte du bastion, a quitté son poste cinq minutes, et elle n’a pas l’habitude. Elle vient voir le personnage qui lui a donné un nom la veille, celui de la personne à prévenir s’il ne rentre pas. Elle a plié la feuille dans son gant. « Je l’ai apprise par cœur, au cas où elle prendrait l’eau. » Puis elle montre l’escalier. « Au retour, frappez fort. Je dors mal, mais je dors. »
-        </p>
-        <p>
-          Le secrétaire Caeso, lui, coche les voyageurs sur sa liste à mesure qu’ils embarquent. Arrivé au dernier personnage, il garde la plume en l’air. « Si je vous coche, vous êtes partis. » Laissez le joueur lui répondre, ou cocher à sa place.
-        </p>
-        <p>
-          Demandez ensuite à chacun ce que son personnage glisse en dernier dans son sac.
-        </p>
-        <Autrement titre="Si Dalia est morte">
-          <p>
-            Le caporal Tarn, son remplaçant, garde la feuille et la porte. Il fait les mêmes promesses qu’elle, d’une voix moins sûre.
-          </p>
-        </Autrement>
-
-        <BookHeading>Vos compagnons de voyage</BookHeading>
-        <p>
-          Présentez-les pendant qu’ils montent à bord. Helvion est déjà sur le pont. Ce costaud de cinquante-cinq ans bougonne du matin au soir et contrôle tout trois fois, depuis qu’une pompe de mine approuvée sans contrôle a tué deux hommes. Il risque sa vie cette nuit, alors faites-le aimer : il donne sa propre couverture à un personnage, puis lui reproche de l’avoir mal pliée.
-        </p>
-        <p>
-          <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>, magistère du Synode, une grande école de magie, récite le règlement à ses trois élèves. Aude, aux yeux perçants, grimpe par une corde parce que la passerelle est encombrée. Tibère porte son sac et celui des deux autres. Corvus, le plus jeune, monte, redescend, et reste planté en bas. Un personnage peut aller le chercher. Leur travail s’appelle le tissage : ils se relaient autour du cœur pour le calmer par des sorts, sans quoi il s’emballerait.
-        </p>
-        <p>
-          <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, l’espionne du Collège des Murmures, l’école rivale, a trouvé le meilleur hamac avant tout le monde. Calara et elle ont signé une trêve et ne s’adressent plus la parole. Elles se parlent par Helvion, qui répète.
-        </p>
-        <p>
-          <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, le savant à l’origine du voyage, s’est installé près de la barre avec ses carnets et ses lunettes rayées. <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>, l’ambassadeur des Elfes noirs, embarque en tenue de cérémonie si le groupe est toujours son allié.
-        </p>
-        <Autrement titre="Si Irius est mort au scénario 11">
-          <p>
-            Calara s’assoit à sa place avec les carnets et peste contre son écriture. Pendant la traversée, elle raconte ce qu’il racontait, en lisant ses notes à voix haute.
-          </p>
-        </Autrement>
-      </BookSection>
-
-      <BookSection title="Visite du navire">
-        <p>
-          Montrez les deux plans aux joueurs pendant qu’Helvion fait le tour du bord. Le pont est à ciel ouvert, bordé d’une rambarde. Ses plaques de verre enchanté retiendront l’air dans le Vide. À l’avant, une cabine vitrée abrite la barre, la roue du pilote.
+          Le pont est à ciel ouvert, bordé d’une rambarde garnie de plaques de verre enchanté, qui retiennent l’air une fois dans le Vide. À l’avant, une cabine vitrée abrite la barre.
         </p>
         <Plan id="act-iii/course-to-the-stars" cle="pont" />
         <p>
-          Deux écoutilles, des trappes à échelle, mènent sous le pont. L’écoutille avant débouche dans le dortoir et l’écoutille arrière dans la réserve de vivres et d’outils. La coursive les relie, un couloir si étroit qu’on ne s’y croise pas. En son milieu se trouve l’unique porte de la chambre du cœur.
+          Deux écoutilles mènent sous le pont par des échelles. L’écoutille avant donne sur le dortoir, et l’écoutille arrière sur la réserve de vivres et d’outils. Les deux pièces sont reliées par la coursive, un couloir trop étroit pour que deux personnes s’y croisent. L’unique porte de la chambre du cœur s’ouvre au milieu de ce couloir.
         </p>
         <Plan id="act-iii/course-to-the-stars" cle="dessous" />
-        <p>
-          Ne laissez pas les joueurs confondre le cœur, rapporté d’Anvil au scénario 9, avec le fragment, le cristal grand comme un pouce trouvé au scénario 6 dans l’Airain creux. C’est lui, la clé de la machine. Calara rend ce soir au groupe le coffret de plomb qui étouffe son chant. Demandez qui le porte. À défaut de volontaire, il va dans la réserve.
-        </p>
 
-        <BookHeading>L’état du navire</BookHeading>
-        <p>
-          Helvion descend allumer le cœur. Écrivez au milieu de la table les points de Coque notés à la fin du scénario 11, qui mesurent la solidité du navire. Si le saboteur Lucan a causé des dégâts passés inaperçus, ils se révèlent maintenant : une pièce vibre, un signe de protection s’éteint sur la coque. Retirez 1 point pour chacun, sans descendre sous 2.
-        </p>
-        <Autrement titre="Si les joueurs n’ont jamais trouvé le saboteur">
+        <RuleBox title="Réussites et échecs" label="Règle">
           <p>
-            Helvion remonte avec une pièce fendue, trop droit pour un accident. C’est un trait de scie. Il sort ses bons de contrôle et compare les signatures.
+            Sauf indication contraire, un jet n’est un échec que s’il manque au moins 5 points pour atteindre le DD. S’il en manque de 1 à 4, l’action réussit avec une complication mineure. Les jets des trois postes, les jets de Sang-froid et les jets de combat échouent en revanche dès qu’il manque un seul point. Le détail se trouve dans <Link href="/regles">les règles</Link>.
+          </p>
+        </RuleBox>
+        <RuleBox title="La Coque" label="Règle">
+          <p>
+            Les points de Coque mesurent la solidité du navire. Inscrivez leur total à la vue de tous et tenez-le à jour. Il en faut au moins 2 à l’arrivée pour se poser sans dommage et pouvoir rentrer.
           </p>
           <p>
-            « Lucan Meroval. Lucan Meroval. Et là, encore lui. » Il plie les papiers en quatre. « Il me demandait des nouvelles de mon dos. Tous les matins. »
+            Un navire à 0 point de Coque vole encore, mais il s’écrasera sur Masser. À partir de ce moment, chaque point qu’il devrait perdre inflige à la place 1d6 dégâts au personnage le plus proche.
           </p>
-          <p>
-            <Pnj slug="saboteur-lucan-meroval">Lucan</Pnj>, l’employé aimable du chantier, travaillait pour les Hauts-Elfes. Il n’est plus dans la cave. Si les joueurs veulent le poursuivre, Helvion les retient : le cœur, une fois éteint, ne se rallume pas le même soir. Lucan s’enfuit donc dans la nuit.
-          </p>
-        </Autrement>
-
+        </RuleBox>
         <RuleBox title="Les trois postes" label="Règle">
           <p>
-            Au décollage, puis pendant la réparation, il faut tenir trois postes en même temps. Les joueurs se les partagent, un personnage par poste, et chacun lance le dé une fois.
+            Au décollage (scène 2) et pendant la réparation (scène 6), trois postes doivent être tenus en même temps. Les joueurs se les répartissent à raison d’un personnage par poste, et chacun effectue un seul jet. Un personnage sans poste peut en aider un autre et lui donner un bonus de +2.
+          </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li><strong>La barre.</strong> Savoir (ciel et étoiles) ou Perception.</li>
+            <li><strong>Le tissage.</strong> Altération ou Sang-froid. Les mages du bord se relaient autour du cœur et le calment par des sorts, sans quoi il s’emballerait.</li>
+            <li><strong>Le pont.</strong> Athlétisme, pour les cordes et les écoutilles.</li>
+          </ul>
+          <p>
+            Lorsqu’un jet est raté, même d’un point, le joueur choisit entre deux conséquences : le navire perd 1 point de Coque, ou son personnage protège le navire et subit 1d6 dégâts.
           </p>
           <p>
-            <strong>La barre</strong> se tient avec Savoir (ciel et étoiles) ou Perception, <strong>le tissage</strong> avec Altération ou Sang-froid, et <strong>le pont</strong>, ses cordes et ses écoutilles, avec Athlétisme. Un personnage sans poste peut en aider un autre et lui donner +2.
-          </p>
-          <p>
-            <strong>Jet raté, même d’un point.</strong> Le joueur choisit : le navire perd 1 point de Coque, ou son personnage encaisse à sa place et perd 1d6 de Santé.
-          </p>
-          <p>
-            <strong>Poste vide.</strong> Un allié le tient. Lancez 1d20 : à 10 ou moins, le navire perd 1 point de Coque.
-          </p>
-          <p>
-            <strong>Coque à 0.</strong> Le navire vole toujours, et il s’écrasera à l’arrivée. Désormais, chaque point perdu blesse le personnage le plus proche, 1d6 de Santé.
+            Un poste laissé vide est tenu par un allié. Lancez 1d20 : sur un résultat de 10 ou moins, le navire perd 1 point de Coque.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Le décollage">
-        <Autrement titre="Si l’armée ennemie entoure le bastion">
-          <p>
-            L’horloge du scénario 11 était pleine, et des archers hauts-elfes guettent la cour. Prévenez les joueurs avant qu’ils se répartissent : sous les flèches, le poste du pont passe à DD 15. Si la flotte impériale a attaqué Alinor, la capitale ennemie, cette armée est repartie la défendre et personne ne tire.
-          </p>
-        </Autrement>
+      <BookSection title="1. L’embarquement">
         <p>
-          Quand chacun est à bord, lisez ce texte et enchaînez aussitôt sur la question.
+          Le scénario commence en fin d’après-midi, dans la grande cave du bastion, la forteresse du groupe. La tempête frappe les panneaux de la cour, au-dessus du navire, tandis que les ouvriers chargent les dernières caisses. Demandez à chaque joueur ce que son personnage range en dernier dans son sac.
         </p>
-        <ALire>
-          <p>
-            Les panneaux de la cour s’ouvrent au-dessus de vous, et toute la pluie amassée dessus tombe d’un coup sur le pont. Sous vos pieds, le cœur se met à chanter, une note si grave que les cordes tremblent.
-          </p>
-          <p>
-            Les échafaudages glissent vers le bas. Les ouvriers passent un par un à votre hauteur, puis en dessous. Le navire monte. Le ciel noir s’élargit, et une rafale s’engouffre dans la cave. Tout penche. La coque racle le mur dans une gerbe d’étincelles. En bas, l’un des mages crie, et la note du cœur déraille. Une corde grosse comme le bras claque et balaie le pont à hauteur de visage.
-          </p>
-        </ALire>
+
+        <BookHeading>Les adieux</BookHeading>
         <p>
-          La barre, le cœur, la corde. Qui court où ?
+          La <Pnj slug="sergeant-dalia-cassia">sergente Dalia Cassia</Pnj>, qui gardera le bastion en l’absence du groupe, attend près de la passerelle le personnage qui lui a confié la veille le nom d’une personne à prévenir. Elle a appris ce nom par cœur, au cas où la feuille serait perdue, et promet de rester à la porte jusqu’à leur retour. Si Dalia est morte, le caporal Tarn, son remplaçant, tient ce rôle avec moins d’assurance.
         </p>
-        <Choix
-          titre="Les trois postes du décollage"
-          options={[
-            {
-              quoi: 'Prendre la barre',
-              test: 'Savoir (ciel et étoiles) ou Perception DD 13',
-              suite: 'Le navire se redresse et file par l’ouverture, à une main du bord. Le pilote a +2 si les calculs d’Irius ont été vérifiés au scénario 10 et trouvés justes.'
-            },
-            {
-              quoi: 'Aider les mages au tissage',
-              test: 'Altération ou Sang-froid DD 13',
-              suite: 'La peur a cassé le rythme des quatre mages. Le personnage bat la mesure sur le plancher, et leurs voix se retrouvent.'
-            },
-            {
-              quoi: 'S’occuper du pont',
-              test: 'Athlétisme DD 13',
-              suite: 'Le personnage attrape la corde au vol, la noue, puis referme d’un coup d’épaule l’écoutille arrière, par où la réserve prenait l’eau.'
-            }
-          ]}
-        />
         <p>
-          Une fois les trois jets lancés, le navire est dehors, et ceux du pont voient la cour s’éloigner.
+          Le secrétaire <Pnj slug="aide-caeso-vibius">Caeso</Pnj> coche les noms des voyageurs à mesure qu’ils embarquent. Il hésite devant celui du dernier personnage, car le cocher rendrait le départ définitif. Le joueur peut le rassurer ou cocher la liste lui-même.
         </p>
-        <ALire>
-          <p>
-            En bas, des dizaines de gens agitent leur bonnet sous l’averse. Au milieu d’eux, un petit homme trempé serre une liste contre lui et ne bouge pas. Près de la porte, quelqu’un lève une lanterne à bout de bras. Les visages s’effacent les premiers, ensuite la cour, ensuite les murs. Vous voyez encore la lanterne quand les nuages se referment.
-          </p>
-        </ALire>
+
+        <BookHeading>Les passagers</BookHeading>
         <p>
-          Le petit homme est Caeso, et la lanterne est celle de Dalia, ou de Tarn. Demandez si quelqu’un leur répond, et comment. Une lumière ou un sort se verrait d’en bas, et la lanterne se balancerait en réponse.
+          Présentez les compagnons de voyage du groupe pendant qu’ils montent à bord.
+        </p>
+        <p>
+          <strong>Helvion Sarn</strong>, un robuste artificier de cinquante-cinq ans, bougonne sans cesse et contrôle chaque pièce trois fois. Il a autrefois approuvé sans la vérifier une pompe de mine qui a tué deux hommes. Il donne sa propre couverture à un personnage, puis lui reproche de l’avoir mal pliée. Il risquera sa vie au cours de la scène 6.
+        </p>
+        <p>
+          <strong><Pnj slug="magister-calara-vorian">Calara Vorian</Pnj></strong>, magistère du Synode, l’une des deux grandes écoles de magie de l’Empire, dirige le tissage avec ses trois élèves. Aude a une vue perçante, et Tibère porte le sac de ses camarades en plus du sien. Corvus, le plus jeune, a peur d’embarquer et reste au pied de la passerelle jusqu’à ce qu’on vienne le chercher.
+        </p>
+        <p>
+          <strong><Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj></strong> est l’espionne du Collège des Murmures, l’école rivale du Synode. Calara et elle ont conclu une trêve, mais refusent de s’adresser la parole et communiquent par l’intermédiaire d’Helvion.
+        </p>
+        <p>
+          <strong><Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj></strong>, le savant à l’origine du voyage, s’installe près de la barre avec ses carnets. S’il est mort au scénario 11, Calara prend sa place et lit ses notes à voix haute. Elle fournit alors toutes les informations attribuées à Irius dans ce scénario.
+        </p>
+        <p>
+          <strong><Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj></strong>, l’ambassadeur des Elfes noirs, embarque en tenue de cérémonie s’il est toujours l’allié du groupe.
+        </p>
+
+        <BookHeading>Le fragment</BookHeading>
+        <p>
+          Calara remet aux personnages le fragment, enfermé dans un coffret de plomb qui étouffe son chant. Demandez qui le porte. Si personne ne s’en charge, le coffret est déposé dans la réserve. Assurez-vous que les joueurs distinguent bien le fragment, qui est la clé de la machine, du cœur, qui fait voler le navire.
+        </p>
+
+        <BookHeading>Les sabotages</BookHeading>
+        <p>
+          Helvion descend allumer le cœur, ce qui révèle les avaries causées par le saboteur Lucan et passées inaperçues au scénario 11. Une pièce se met à vibrer, ou un signe de protection s’éteint sur la coque. Le navire perd 1 point de Coque par avarie, sans pouvoir descendre sous 2 points.
+        </p>
+        <p>
+          Si le saboteur n’a jamais été démasqué, Helvion découvre une pièce sciée et compare les signatures de ses bons de contrôle. Toutes désignent <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, un employé apprécié du chantier, qui travaillait en réalité pour les Hauts-Elfes. Lucan a déjà quitté la cave. Si les personnages veulent le poursuivre, Helvion les en dissuade : le cœur est allumé et, s’il s’éteint, il ne pourra pas être rallumé le même soir. Lucan parvient donc à s’enfuir.
         </p>
       </BookSection>
 
-      <BookSection title="Au-dessus des nuages">
+      <BookSection title="2. Le décollage">
         <p>
-          Pendant quelques minutes, on ne voit plus que du gris. Tout le monde remonte sur le pont. Laissez un silence, puis lisez lentement.
+          Lorsque tous les passagers sont à bord, lisez ou paraphrasez le texte suivant.
         </p>
         <ALire>
           <p>
-            La pluie s’arrête d’un coup. Vous venez de crever les nuages, et le pont ruisselle dans une lumière dorée. Le soleil se couche. La tempête s’étend jusqu’à l’horizon comme une mer blanche, avec des éclairs en dessous. Droit devant, il y a Masser. D’en bas, on n’en voyait qu’un croissant. D’ici, on devine le disque entier, immense, d’un rouge presque noir, et la petite lune blanche passe devant.
+            Les panneaux de la cour basculent, et l’eau de pluie accumulée se déverse sur le pont. Une note grave monte de la cale et fait vibrer les cordages. Le navire s’élève lentement entre les échafaudages.
           </p>
           <p>
-            Les nuages s’ouvrent sur la Cité impériale, pas plus grande qu’une pièce de monnaie au bord de son lac. Dans la plaine, une tache de laiton brille, immobile. Les nuages se referment. Quand ils s’écartent de nouveau, la tache s’est rapprochée de la ville.
+            Une rafale s’engouffre alors dans l’ouverture et le couche sur le côté. La coque racle la pierre dans une pluie d’étincelles. Sous le pont, un cri retentit et la note se dérègle. Une corde épaisse comme un bras se rompt et fouette l’air à hauteur de visage.
           </p>
         </ALire>
         <p>
-          C’est le Numidium, qui avance chaque fois qu’un nuage lui cache la lune. Laissez les joueurs le deviner. Au besoin, Calara, qui compte les secondes à voix basse, le leur dit. « Il marche quand ça se referme. Dans deux jours, il n’aura plus besoin des nuages. »
+          Demandez aux joueurs de se répartir les trois postes. Chaque jet a un DD de 13.
+        </p>
+        <p>
+          <strong>La barre.</strong> Le pilote doit redresser le navire et le faire passer par l’ouverture sans heurter le bord. Il bénéficie d’un bonus de +2 si les calculs d’Irius ont été vérifiés et trouvés justes au scénario 10.
+        </p>
+        <p>
+          <strong>Le tissage.</strong> La peur a rompu le rythme des quatre mages. Le personnage doit leur donner la mesure pour que leurs voix s’accordent de nouveau.
+        </p>
+        <p>
+          <strong>Le pont.</strong> Le personnage doit attraper et nouer la corde rompue, puis refermer l’écoutille arrière, par laquelle l’eau envahit la réserve.
         </p>
 
-        <BookHeading>Ce que chacun cherche des yeux</BookHeading>
+        <BookHeading>Si l’armée ennemie assiège le bastion</BookHeading>
         <p>
-          Corvus s’est approché de la rambarde malgré sa peur. « Ma mère tient une auberge dans cette vallée. Je lui ai écrit que je recopiais des livres. » Il se penche encore un peu. « Vous croyez qu’elle nous a vus passer ? »
+          Si l’horloge du scénario 11 était pleine, des archers hauts-elfes tirent sur le navire et le jet du pont passe à DD 15. Prévenez les joueurs avant qu’ils ne choisissent leurs postes. Ce siège n’a pas lieu si la flotte impériale a attaqué Alinor, la capitale ennemie, car l’armée est alors repartie la défendre.
         </p>
+
+        <BookHeading>Quitter le bastion</BookHeading>
         <p>
-          Quand on lui a répondu, demandez à chaque joueur ce que cherche son personnage, en bas : une maison, quelqu’un qu’il aime, ou l’auberge de Puits-Maigre, leur refuge du scénario 3. Il le note sur sa fiche. C’est l’ancre de son personnage, sa raison de rentrer.
+          Une fois les trois jets effectués, le navire sort de la cave. Lisez ou paraphrasez le texte suivant.
         </p>
-        <RuleBox title="À quoi sert l’ancre" label="Règle">
+        <ALire>
           <p>
-            Un Sang-froid raté donne -2 à tous les jets, et il faut normalement l’action d’un allié pour s’en remettre. Désormais, si un allié crie l’ancre du personnage, par exemple « Pense à l’auberge de ta mère ! », le -2 disparaît aussitôt et cet allié garde son action.
+            La cour s’éloigne sous la coque. Des dizaines de personnes y agitent leur bonnet sous l’averse, autour d’un petit homme immobile qui tient une liste contre sa poitrine. Près de la porte, une lanterne est levée à bout de bras. Sa lueur reste visible jusqu’à ce que les nuages recouvrent la forteresse.
+          </p>
+        </ALire>
+        <p>
+          Le petit homme est Caeso, et la lanterne est celle de Dalia ou de Tarn. Si un personnage leur répond par une lumière ou un sort, la lanterne se balance en retour.
+        </p>
+      </BookSection>
+
+      <BookSection title="3. Au-dessus des nuages">
+        <p>
+          Après quelques minutes dans la grisaille, le navire dépasse la tempête et les passagers se rassemblent sur le pont.
+        </p>
+        <ALire>
+          <p>
+            La pluie cesse brusquement, et une lumière dorée inonde le pont. Le soleil se couche sur une mer de nuages blancs, parcourue d’éclairs, qui s’étend jusqu’à l’horizon. Devant la proue se dresse Masser, un disque immense d’un rouge presque noir, devant lequel glisse la petite lune blanche.
           </p>
           <p>
-            La règle vaut jusqu’à la dernière séance. Pour vous seul : au scénario 15, la machine peut effacer une ancre à jamais.
+            Une trouée révèle la Cité impériale, minuscule au bord de son lac. Dans la plaine voisine brille un point de laiton immobile. Les nuages se referment. À la trouée suivante, le point est plus proche de la ville.
+          </p>
+        </ALire>
+        <p>
+          Ce point est le Numidium, qui avance chaque fois qu’un nuage lui cache la lune. Si les joueurs ne le comprennent pas, Calara, qui mesure la durée de chaque déplacement, le leur explique. Elle ajoute que, dans deux jours, le géant n’aura plus besoin des nuages.
+        </p>
+
+        <BookHeading>Les ancres</BookHeading>
+        <p>
+          Corvus cherche des yeux la vallée où sa mère tient une auberge. Il lui a écrit qu’il recopiait des livres, et demande aux personnages s’ils pensent qu’elle a vu passer le navire. Demandez ensuite à chaque joueur le lieu ou la personne que son personnage cherche à son tour, comme une maison, un proche ou l’auberge de Puits-Maigre, où le groupe s’est réfugié au scénario 3. Il s’agit de son <strong>ancre</strong>, la raison pour laquelle il veut rentrer. Chaque joueur note la sienne sur sa fiche.
+        </p>
+        <RuleBox title="L’ancre" label="Règle">
+          <p>
+            Un personnage qui rate un jet de Sang-froid subit un malus de -2 à tous ses jets, et un allié doit normalement consacrer son action à le rassurer. Désormais, il suffit qu’un allié crie l’ancre du personnage, par exemple « Pense à l’auberge de ta mère ! ». Le malus disparaît aussitôt, et l’allié conserve son action.
+          </p>
+          <p>
+            Cette règle s’applique jusqu’à la fin de la campagne. N’annoncez pas aux joueurs que la machine pourra effacer définitivement une ancre au scénario 15.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Une longue nuit dans le Vide">
+      <BookSection title="4. La nuit dans le Vide">
         <p>
-          Le ciel vire au violet, puis au noir. Les heures suivantes sont calmes, et chaque personnage récupère 1d6 de Santé et 2 de Magie. Prenez votre temps, car les joueurs vont s’attacher ici aux gens qu’ils devront protéger ensuite.
+          Le navire quitte le ciel de Nirn et vole plusieurs heures sans incident. Chaque personnage récupère 1d6 points de Santé et 2 points de Magie.
         </p>
         <ALire>
           <p>
-            Le vent tombe, et il ne revient pas. Le long de la rambarde, les plaques de verre s’allument l’une après l’autre. Vos pieds quittent doucement le pont. Devant le nez de Tibère flotte une goutte d’eau grosse comme une noix, échappée de sa gourde. Il louche dessus et n’ose plus bouger.
+            Le vent tombe tout à fait. Les plaques de verre s’illuminent une à une le long de la rambarde, et tout ce qui n’est pas attaché quitte lentement le sol. Une goutte d’eau de la taille d’une noix, échappée d’une gourde, flotte devant le visage de Tibère.
           </p>
           <p>
-            Il y a des étoiles au-dessus de vous, sur les côtés, et sous la coque. Derrière le navire flotte une boule bleue, et c’est le monde entier. Sa moitié est déjà dans la nuit. Les villes s’y allument par dizaines. Entre la mer et le grand lac, une longue bande reste noire.
+            Des étoiles brillent de tous côtés, jusque sous la coque. Derrière le navire flotte Nirn, une sphère bleue à moitié plongée dans la nuit, où s’allument les lumières des villes. Entre la mer et le grand lac, une longue bande reste obscure.
           </p>
         </ALire>
         <p>
-          Cette bande est le chemin du Numidium depuis la côte. Si on pose la question, Helvion cherche Kvatch, la ville détruite, et montre l’endroit où elle devrait briller.
-        </p>
-        <p>
-          On ne pèse presque plus rien, et on se déplace en se tirant aux cordes. Chacun fait un jet de Sang-froid DD 12 contre le vertige. En cas d’échec, le personnage se cramponne avec -2 à ses jets jusqu’à ce qu’on lui crie son ancre, ce qui permet d’essayer la règle. Notez ceux qui réussissent : ils auront un bonus à la barre plus tard dans la nuit.
+          Cette bande correspond au trajet du Numidium depuis la côte. Si on l’interroge, Helvion y désigne l’emplacement de Kvatch, une ville que le géant a détruite.
         </p>
 
-        <BookHeading>Le dîner dans le couloir</BookHeading>
+        <BookHeading>Le vertige</BookHeading>
         <p>
-          Faute de salle à manger, on dîne dans la coursive, en file, le dos contre un mur et les genoux contre l’autre. Pour laisser passer quelqu’un, toute la file doit se lever et reculer dans la réserve. Faites-le subir aux joueurs au moins une fois, puisqu’ils se battront ici tout à l’heure. Et la soupe d’Helvion ne tient pas dans les bols. Elle en sort en boules tremblantes, et il faut les rattraper à la cuillère.
+          Les passagers ne pèsent presque plus rien et se déplacent en se tirant aux cordes. Chaque personnage effectue un jet de Sang-froid DD 12. En cas d’échec, il se cramponne et subit le malus habituel de -2 jusqu’à ce qu’un allié crie son ancre, ce qui permet aux joueurs d’essayer la règle. Notez les personnages qui réussissent, car ils auront un bonus à la barre au cours de la scène 6.
         </p>
 
-        <BookHeading>Irius parle des navires disparus</BookHeading>
+        <BookHeading>Le dîner</BookHeading>
         <p>
-          Irius lève sa cuillère comme un verre. « Aux Mananautes. Ils détestaient leur soupe, eux aussi. Pardon, je commence par la fin. » Il parle des anciens explorateurs de l’Empire. « Ils faisaient l’aller-retour deux fois par an. J’ai lu tous leurs carnets. Et une année, plus aucun navire n’est rentré de Masser. Vingt ans que je cherche un nom, une lettre. Rien. »
+          Le repas se prend dans la coursive, où les convives s’assoient en file, dos à une cloison et genoux contre l’autre. Lorsque quelqu’un veut passer, toute la file doit se lever et reculer jusqu’à la réserve. Montrez cette étroitesse aux joueurs, car les personnages se battront peut-être ici au cours de la scène 5.
         </p>
         <p>
-          Corvus demande tout bas si on devra aussi attendre les lunes pour rentrer. « Non, non ! répond Irius. Pour monter, il faut qu’elles nous tirent. Au retour, c’est Nirn qui nous attire, n’importe quel soir. On n’a qu’à tomber. Doucement, j’entends. »
+          <strong>Les navires disparus.</strong> Irius porte un toast aux Mananautes, les anciens explorateurs de l’Empire, qui gagnaient Masser deux fois par an. Une année, aucun de leurs navires n’est revenu, et il cherche depuis vingt ans ce qui leur est arrivé. Veillez à ce que les joueurs retiennent cette histoire : une femme les interrogera sur l’un de ces navires au scénario 13. À Corvus, qui s’inquiète du retour, il répond que celui-ci ne dépend pas des lunes : Nirn attire le navire, qui pourra redescendre n’importe quel soir.
         </p>
         <p>
-          Veillez à ce que les joueurs retiennent l’histoire des navires. Au scénario 13, une femme leur demandera sur la lune si l’un d’eux est bien arrivé.
+          <strong>L’avenir de la machine.</strong> Calara et Silene se disputent par l’intermédiaire d’Helvion, qui finit par refuser de répéter leurs propos. Obligées de se parler, elles exposent leurs positions. Calara veut conserver la machine et l’étudier lorsque le géant sera arrêté. Silene veut la détruire, car il suffirait d’en voler les plans pour en construire une autre. Elles demandent ensuite l’avis des personnages. Notez précisément leurs réponses, que les deux femmes leur rappelleront au scénario 15, lorsqu’il faudra choisir.
+        </p>
+        <p>
+          <strong>Le récit du voyage.</strong> Si Vedran est à bord, il cherche quelqu’un pour en écrire la chronique. Les anciens de son peuple feront consigner que personne n’a eu peur, et il voudrait que sa fille puisse lire aussi la vérité, avec les erreurs et les morts. Il ne peut pas s’en charger, car nul ne croit les écrits d’un ambassadeur. Notez le nom du personnage qui accepte, pour l’épilogue du scénario 15.
         </p>
 
-        <BookHeading>Calara et Silene se disputent</BookHeading>
+        <BookHeading>L’aveu d’Helvion</BookHeading>
         <p>
-          Helvion mange coincé entre les deux rivales. Corvus s’est endormi, et sa soupe s’éloigne vers le plafond.
+          À la fin du repas, Helvion n’a toujours rien mangé. Le chant du cœur s’amplifie depuis une heure derrière la porte. Il avoue que le journal dwemer de l’Airain creux, qui a donné la date du départ, contenait dans ses marges onze avertissements, et qu’il a demandé aux traducteurs de les omettre. Dans le Vide, le cœur s’entend de très loin et attire des créatures. Il espérait que le navire serait trop petit pour les intéresser. « Vous auriez annulé le départ. »
         </p>
         <p>
-          « Helvion, dis à la magistère que le dîner de son élève s’en va. »
+          Helvion accepte tous les reproches. Il est impossible de faire taire le cœur sans arrêter le navire, mais les personnages peuvent se préparer. S’ils organisent des tours de garde et s’attachent à la rambarde, le jet de Perception au début de la scène 5 est à DD 12. S’ils ne prennent aucune précaution, ils ne sont pas attachés et ce jet passe à DD 15. Notez également s’ils pensent à fermer les écoutilles.
         </p>
-        <p>
-          « Répondez à cette dame que l’article neuf interdit de réveiller un mage au repos. »
-        </p>
-        <p>
-          « Le couloir fait un pas de large, dit Helvion. Débrouillez-vous. »
-        </p>
-        <p>
-          Faute d’interprète, elles s’expliquent enfin. « Quand le géant sera arrêté, cette machine appartiendra au savoir, dit Calara. On la garde et on l’étudie. » Silene attrape la soupe de Corvus dans un gobelet. « Et le premier qui en vole les plans en construit une autre. On la casse. » Elles se tournent ensemble vers les personnages. « Et vous ? »
-        </p>
-        <p>
-          Notez mot pour mot les réponses. Au scénario 15, le choix sera réel, et les deux femmes auront bonne mémoire.
-        </p>
-        <Autrement titre="Si Vedran est à bord">
-          <p>
-            Vedran cherche un chroniqueur. « Chez moi, les anciens feront écrire que nous n’avons jamais eu peur. Ma fille lira ça. J’aimerais qu’elle ait aussi la vérité, avec nos erreurs et nos morts. » Il ne peut pas s’en charger lui-même. « Je suis ambassadeur. Personne ne croit ce que j’écris. » Si un personnage promet, notez son nom pour l’épilogue du scénario 15.
-          </p>
-        </Autrement>
-
-        <BookHeading>Helvion avoue qu’il a caché un danger</BookHeading>
-        <p>
-          Gardez cette scène pour la fin du repas. À travers la porte, le chant du cœur monte depuis une heure, et Helvion n’a rien mangé.
-        </p>
-        <p>
-          « Le journal des Dwemers, celui de l’Airain creux, qui donnait le soir du départ. Il y a des notes dans les marges. Onze avertissements. J’ai demandé aux traducteurs de les sauter. »
-        </p>
-        <p>
-          « Des avertissements sur quoi ? » demande Calara.
-        </p>
-        <p>
-          « Sur le cœur. Ici, on l’entend de loin, et il y a des choses qui viennent voir. J’ai pensé qu’on était trop petits pour les intéresser. J’ai pensé, je n’ai pas vérifié. » Il pose son bol, qui remonte aussitôt. « Si je vous l’avais dit, vous ne seriez pas partis. »
-        </p>
-        <p>
-          Laissez les joueurs lui répondre. Il accepte tous les reproches. On ne peut pas faire taire le cœur sans arrêter le navire, mais on peut se préparer.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Se préparer à une attaque',
-              suite: 'On organise des tours de garde et on s’attache à la rambarde. Au début du combat, le test de Perception est à DD 12. Si les joueurs pensent à fermer les écoutilles, notez-le aussi.'
-            },
-            {
-              quoi: 'Espérer que rien ne viendra',
-              suite: 'Personne n’est attaché, l’attaque les surprend, et ce test de Perception passe à DD 15.'
-            }
-          ]}
-        />
 
         <BookHeading>Les trous dans le ciel</BookHeading>
         <p>
-          Après le repas, les personnages remontent prendre l’air. Aude est de garde à l’arrière. Les trois autres mages sont descendus auprès du cœur. Irius, accoudé à la rambarde, a le nez levé.
+          Après le repas, les personnages remontent sur le pont. Aude monte la garde à l’arrière, tandis que Calara, Tibère et Corvus rejoignent le cœur. Irius raconte aux personnages l’origine des étoiles. Lors de la création du monde, certains dieux comprirent qu’ils y perdraient leurs forces et s’enfuirent à travers le ciel. Chacun y laissa un trou, dont le plus grand est le soleil, et c’est par ces ouvertures que la lumière et la magie se déversent sur Nirn. Irius rêve depuis l’enfance de voir ce qui se trouve de l’autre côté. Un personnage peut répondre par une légende de son propre peuple.
         </p>
         <p>
-          « Des trous. Les étoiles, je veux dire. Quand les dieux ont construit le monde, certains ont compris qu’ils allaient y laisser leurs forces, et ils se sont sauvés à travers le ciel. Chacun a fait un trou. Le plus gros, c’est le soleil. La lumière coule de l’autre côté, et toute la magie avec. »
+          Si Irius est mort, Calara lit cette légende dans ses carnets avant de descendre au tissage. Il avait noté dans la marge de lui demander si l’on pouvait voir au travers, et elle reconnaît qu’elle l’ignore. La scène 5 commence peu après.
         </p>
-        <p>
-          Il essuie ses lunettes et les remet. « Petit, je voulais voir au travers. Je crois qu’il faudrait s’approcher encore. » Si un personnage a une autre légende sur les étoiles, celle de son peuple ou de sa grand-mère, c’est le moment de la raconter. Ensuite, Aude les appelle.
-        </p>
-        <Autrement titre="Si Irius est mort">
-          <p>
-            Calara est restée un instant sur le pont avec ses carnets. Elle lit la légende, puis la note qu’il a ajoutée dans la marge : « Demander à Calara si on peut voir au travers. » Elle referme le carnet et répond qu’elle ne sait pas, puis elle descend au tissage.
-          </p>
-        </Autrement>
       </BookSection>
 
-      <BookSection title="Des démons attaquent le navire">
+      <BookSection title="5. L’attaque du navire">
+        <p>Lorsque Aude appelle les personnages, lisez ou paraphrasez le texte suivant.</p>
         <ALire>
           <p>
-            « Il y a une étoile qui grossit », dit Aude. Elle vous la montre, un point rouge, un peu à gauche de Nirn.
+            Aude tend le bras vers un point rouge, un peu à gauche de Nirn. « Il y a une étoile qui grossit. » Le point s’étire, puis se déchire.
           </p>
           <p>
-            L’étoile s’étire, puis elle se déchire. Le navire fait un bond, quelque chose grince sous la coque et vous êtes projetés contre la rambarde. Il y a maintenant un grand trou dans le ciel. Il en sort une lumière de forge, une odeur de brûlé, et des centaines de petites bêtes ailées. Elles se mordent entre elles pour passer devant, et elles viennent vers vous.
+            Une secousse soulève le navire et projette tout le monde contre la rambarde. Un grincement de métal monte de la coque. Un trou béant s’est ouvert dans le ciel, d’où s’échappent une lueur de forge et une odeur de brûlé. Des centaines de petites créatures ailées en jaillissent et foncent vers le pont.
           </p>
         </ALire>
         <p>
-          Ce sont les diablotins de Dagon. Au deuxième tour, son officier les suivra pour graver une marque sur la porte du cœur. Le grincement venait d’une plaque de la coque, tordue par la secousse. On le découvrira après la bataille.
+          Ces créatures sont des diablotins au service de Mehrunes Dagon. Elles ouvrent la voie à un officier, qui arrive au deuxième tour et veut graver une marque sur la porte de la chambre du cœur. Le grincement provient d’une plaque de la coque, tordue par la secousse. Personne ne s’en aperçoit avant la fin du combat.
+        </p>
+        <p>
+          Le combat dure au plus quatre tours. Les personnages n’ont pas à vaincre tous leurs adversaires. Ils doivent limiter les dégâts infligés à la Coque, protéger les mages et tenir l’officier à l’écart de la porte jusqu’à la fin du quatrième tour.
         </p>
         <Plan id="act-iii/course-to-the-stars" cle="attaque" />
 
-        <BookHeading>Qui se bat sur le pont et qui descend</BookHeading>
+        <BookHeading>Mettre le combat en place</BookHeading>
         <p>
-          Dites aux joueurs ce que voient leurs personnages. La plupart des diablotins s’abattent sur le pont et rongent les signes de protection de la coque. Les autres foncent vers les écoutilles. En bas, Calara, Tibère et Corvus tissent autour du cœur. S’ils s’arrêtent, il s’emballe, et ils ne peuvent donc pas se défendre.
+          Avant le premier tour, chaque joueur effectue un jet de Perception, à DD 12 si le groupe s’est préparé et à DD 15 dans le cas contraire. À chaque tour, les personnages qui ont réussi agissent d’abord, puis les adversaires, puis les personnages qui ont échoué.
         </p>
-        <Plan id="act-iii/course-to-the-stars" cle="coursive" />
-        <Choix
-          titre="Où se placer"
-          options={[
-            {
-              quoi: 'Se battre sur le pont',
-              suite: 'On y protège la Coque. Un personnage qui saute ou qui grimpe fait un jet d’Athlétisme DD 13. S’il le rate de 5 points ou plus, il passe par-dessus bord. Attaché, il remonte seul et perd son action suivante. Sinon, il perd 1d6 de Santé par tour, jusqu’à ce qu’un compagnon consacre une action à lui lancer une corde.'
-            },
-            {
-              quoi: 'Garder la coursive',
-              suite: 'On y protège les mages. Le couloir est si étroit qu’un seul personnage debout arrête les diablotins, sans jet.'
-            },
-            {
-              quoi: 'Ouvrir le coffret du fragment',
-              suite: 'Le petit cristal chante plus clair que le gros. Toutes les nuées se jettent sur son porteur et laissent la coque et les mages tranquilles tant qu’il le garde en main. L’officier, lui, ne s’en occupe pas.'
-            }
-          ]}
-        />
+        <p>
+          Décrivez ensuite la situation aux joueurs. La plupart des diablotins s’abattent sur le pont et rongent les signes de protection de la coque, tandis que les autres se dirigent vers les écoutilles. Dans la chambre du cœur, Calara, Tibère et Corvus poursuivent le tissage. S’ils s’interrompent, le cœur s’emballe, et ils ne peuvent donc pas se défendre. Demandez à chaque joueur si son personnage se bat sur le pont ou descend dans la coursive.
+        </p>
+        <p>
+          Les diablotins combattent en nuées, et chaque nuée compte comme un seul adversaire, qui s’en prend au personnage le plus proche. Les alliés se défendent sans jet de dé. Silene et Vedran peuvent chacun, une seule fois pendant le combat, donner un bonus de +2 à un personnage voisin.
+        </p>
 
-        <RuleBox title="Le combat tour par tour" label="Règle">
+        <BookHeading>Le pont</BookHeading>
+        <p>
+          Les personnages présents sur le pont protègent la Coque en éliminant les nuées. Celui qui tente un saut ou une escalade effectue un jet d’Athlétisme DD 13. En cas d’échec, il passe par-dessus bord. S’il est attaché, il remonte seul, mais perd son action suivante. Sinon, il subit 1d6 dégâts par tour jusqu’à ce qu’un compagnon consacre une action à lui lancer une corde.
+        </p>
+
+        <BookHeading>La coursive</BookHeading>
+        <Plan id="act-iii/course-to-the-stars" cle="coursive" />
+        <p>
+          Les personnages présents dans la coursive protègent les mages. Le couloir est si étroit qu’un seul personnage debout suffit à arrêter les diablotins, sans jet.
+        </p>
+
+        <BookHeading>Le fragment comme appât</BookHeading>
+        <p>
+          Le chant du fragment est plus clair que celui du cœur. Si un personnage ouvre le coffret et garde le cristal en main, toutes les nuées se jettent sur lui et délaissent la coque et les mages. L’officier n’y prête aucune attention.
+        </p>
+
+        <RuleBox title="Déroulement du combat" label="Règle">
           <p>
-            Les diablotins se battent en nuées, et chaque nuée compte pour un seul adversaire, qui attaque le personnage le plus proche. Les alliés se débrouillent sans lancer de dé. Silene et Vedran peuvent seulement donner, une fois chacun, +2 à un personnage voisin.
+            Appliquez les événements suivants dans l’ordre. Les effets de fin de tour se produisent lorsque tous les participants ont agi.
           </p>
+          <div className="table-wrap">
+            <table className="stat-table">
+              <thead>
+                <tr>
+                  <th>Tour</th>
+                  <th>Au cours du tour</th>
+                  <th>À la fin du tour</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1</strong></td>
+                  <td>Une nuée apparaît pour deux personnages, en arrondissant au supérieur. La première entre dans la coursive, les autres attaquent le pont. Des écoutilles fermées la retiennent pendant ce tour, qu’elle passe à les ronger.</td>
+                  <td>Aucun effet.</td>
+                </tr>
+                <tr>
+                  <td><strong>2</strong></td>
+                  <td>L’officier se pose à l’arrière du pont et s’adresse au groupe.</td>
+                  <td>S’il reste une nuée sur le pont, la Coque perd 1 point. Si une nuée se trouve dans la coursive et que personne ne la garde, Tibère est gravement blessé et ne peut plus tisser de la nuit. Si les écoutilles étaient fermées, Tibère n’est menacé qu’à la fin du tour 3.</td>
+                </tr>
+                <tr>
+                  <td><strong>3</strong></td>
+                  <td>Une dernière nuée arrive sur le pont. L’officier descend par l’écoutille arrière, qu’il arrache si elle est fermée, et marche vers la porte du cœur.</td>
+                  <td>S’il reste une nuée sur le pont, la Coque perd 1 point.</td>
+                </tr>
+                <tr>
+                  <td><strong>4</strong></td>
+                  <td>L’officier poursuit son avance ou son combat.</td>
+                  <td>S’il a atteint la porte, il y grave sa marque. Dans tous les cas, il rappelle ses diablotins et le combat s’achève.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <p>
-            <strong>Tour 1.</strong> Comptez une nuée pour deux personnages, arrondi au-dessus. La première va dans la coursive et les autres sur le pont. Si les écoutilles sont fermées, la première passe ce tour à les ronger.
-          </p>
-          <p>
-            <strong>Tour 2.</strong> L’officier se pose à l’arrière du pont et parle. À la fin du tour, s’il reste une nuée sur le pont, la Coque perd 1 point. Si une nuée est dans la coursive et que personne ne la garde, Tibère est gravement blessé et ne tissera plus cette nuit. Avec les écoutilles fermées, cela n’arrive qu’à la fin du tour 3.
-          </p>
-          <p>
-            <strong>Tour 3.</strong> Une dernière nuée arrive sur le pont. L’officier descend par l’arrière, en arrachant l’écoutille au besoin, et marche vers la porte du cœur. À la fin du tour, la Coque perd encore 1 point s’il reste une nuée sur le pont.
-          </p>
-          <p>
-            <strong>Tour 4.</strong> Si l’officier a atteint la porte, il y grave sa marque à la fin du tour. Marque ou pas, il rappelle ensuite ses bêtes et le combat s’arrête.
-          </p>
-          <p>
-            Si l’officier est chassé avant, le trou se referme, les nuées s’enfuient et c’est fini tout de suite.
+            Si l’officier est chassé avant la fin du tour 4, le trou se referme, les nuées s’enfuient et le combat s’achève aussitôt.
           </p>
         </RuleBox>
 
-        <BookHeading>L’officier des démons</BookHeading>
+        <BookHeading>L’officier</BookHeading>
         <p>
-          Un grand guerrier en armure noire sort du trou et descend vers vous en marchant dans le Vide, comme sur un escalier. C’est un Drémora, un démon soldat, avec le grade de kynreeve, l’équivalent d’un capitaine. Les diablotins lui font de la place. Il cherche des yeux qui commande.
+          Au tour 2, un guerrier en armure noire sort du trou et descend vers le navire en marchant dans le Vide comme sur un escalier. C’est un Drémora, un soldat daedra, dont le grade de kynreeve équivaut à celui de capitaine. Il s’adresse à celui qui semble commander. « Mehrunes Dagon a entendu votre pierre. Je suis venu poser sa marque. Laissez-moi passer, et aucun de vous ne sera blessé. »
         </p>
         <p>
-          « Votre pierre a réveillé mon maître, Mehrunes Dagon. Je viens marquer sa porte. Écartez-vous, et je ne vous toucherai pas. »
+          Il tient parole et ne frappe que ceux qui l’attaquent ou lui barrent le passage. Si les personnages l’interrogent sur la marque, il répond franchement qu’elle servira à retrouver le navire. Prévenez les joueurs qu’aucun personnage ne peut le vaincre seul, mais qu’il suffit de le retarder. Ils disposent pour cela de plusieurs moyens.
         </p>
         <p>
-          Il dit vrai, et il ne frappe que ceux qui l’attaquent ou lui barrent le passage. Si on lui demande à quoi sert la marque, il répond franchement. « À vous retrouver. » Prévenez les joueurs qu’à un contre un, il est le plus fort. Ils n’ont pas besoin de le tuer, il leur suffit de le retarder jusqu’à la fin du tour 4.
+          <strong>Barrer la coursive.</strong> Au tour 3, puis de nouveau au tour 4, un personnage consacre son action à un jet de Défense DD 12. En cas de réussite, l’officier le frappe sans pouvoir avancer. En cas d’échec, un compagnon placé derrière lui peut tenter le même jet. S’il échoue aussi, ou s’il n’y a personne, l’officier passe. S’il est arrêté pendant ces deux tours, il repart sans avoir touché la porte.
         </p>
-        <Choix
-          titre="Que faire de l’officier"
-          options={[
-            {
-              quoi: 'Lui barrer la coursive',
-              test: 'Défense DD 12, au tour 3 puis au tour 4',
-              suite: 'Un personnage y consacre son action. S’il réussit, l’officier le frappe sans pouvoir avancer. Tenez-le ainsi aux deux tours, et il repart sans avoir touché la porte.',
-              rate: 'un compagnon placé derrière lui peut tenter le même jet. S’il n’y a personne ou s’il rate aussi, l’officier passe.'
-            },
-            {
-              quoi: 'Le provoquer en duel',
-              suite: 'Un Drémora ne refuse jamais. Il oublie la porte et ne combat plus que ce personnage. Si son adversaire tient debout jusqu’à la fin du tour 4, il le salue et s’en va. S’il tombe, s’il abandonne ou si un tiers intervient, l’officier reprend sa route.'
-            },
-            {
-              quoi: 'Le jeter par-dessus bord',
-              test: 'Athlétisme DD 16',
-              suite: 'Une seule tentative pour tout le groupe, au tour 2, pendant qu’il est sur le pont. Il disparaît dans le trou.',
-              rate: 'même d’un point, il attrape le poignet du personnage et le tord, pour 1d10 dégâts. Puis il descend.'
-            },
-            {
-              quoi: 'Négocier',
-              suite: '« Un nom me suffirait. Entier, et donné de bon cœur. Mon maître retrouvera l’homme aussi bien que la porte. » Prévenez le joueur avant qu’il accepte : donner son nom à un démon, c’est lui devoir un service. S’il le fait, l’officier répète le nom avec soin et rappelle ses bêtes. Il viendra réclamer son dû à la fin de la campagne.'
-            }
-          ]}
-        />
+        <p>
+          <strong>Le provoquer en duel.</strong> Un Drémora ne refuse jamais un duel. L’officier oublie la porte et ne combat plus que son adversaire. Si celui-ci est encore debout à la fin du tour 4, il le salue et s’en va. S’il tombe, s’il abandonne ou si quelqu’un intervient, l’officier reprend son avance.
+        </p>
+        <p>
+          <strong>Le jeter par-dessus bord.</strong> Le groupe n’a droit qu’à une tentative, au tour 2, pendant que l’officier se trouve sur le pont. Un personnage doit réussir un jet d’Athlétisme DD 16. En cas de réussite, l’officier disparaît dans le trou et le combat s’achève. Si le jet est raté, même d’un point, l’officier saisit le poignet du personnage et le tord, ce qui inflige 1d10 dégâts, puis il descend.
+        </p>
+        <p>
+          <strong>Négocier.</strong> L’officier accepte de renoncer à la marque en échange d’un nom, donné de plein gré, qui permettra à son maître de retrouver un homme au lieu d’une porte. Avant que le joueur n’accepte, prévenez-le que donner son nom à un démon revient à lui devoir un service. Si le marché est conclu, l’officier répète le nom avec soin et rappelle ses diablotins. Il viendra réclamer son dû à la fin de la campagne.
+        </p>
 
-        <BookHeading>La marque sur la porte du cœur</BookHeading>
+        <BookHeading>La marque</BookHeading>
         <p>
-          L’officier la trace du bout du doigt, et le métal rougeoie. Les démons prendront leur temps et ne reviendront pas pendant la campagne. Mais cette lueur traverse la coque, et l’archimage Vaelion la suivra de loin. Il arrivera un tour plus tôt au scénario 14.
+          L’officier trace la marque du bout du doigt, et le métal rougeoie. Les démons ne reviendront pas pendant la campagne. La lueur traverse toutefois la coque, et Vaelion la suivra de loin, ce qui le fera arriver un tour plus tôt au scénario 14.
         </p>
-        <Choix
-          titre="Après la bataille"
-          options={[
-            {
-              quoi: 'Effacer la marque',
-              test: 'Altération ou Savoir (Daedra) DD 15',
-              prix: '3 de Magie ou 1d6 de Santé',
-              suite: 'Elle s’éteint et la porte refroidit. Chaque personnage a droit à un essai, dont il paie le prix même en cas d’échec.',
-              rate: 'elle brûle toujours.'
-            }
-          ]}
-        />
-        <Autrement titre="Si tous les personnages tombent pendant le combat">
-          <p>
-            L’officier les enjambe, grave sa marque et rappelle ses bêtes. Les mages soignent ensuite les personnages, qui gardent chacun leur Blessure.
-          </p>
-        </Autrement>
+        <p>
+          Après le combat, les personnages peuvent tenter d’effacer la marque avec un jet d’Altération ou de Savoir (Daedra) DD 15. Chacun n’a droit qu’à un essai, qui lui coûte 3 points de Magie ou 1d6 points de Santé, même en cas d’échec. La marque s’éteint à la première réussite. Si tous échouent, elle continue de brûler.
+        </p>
+
+        <BookHeading>En cas de défaite</BookHeading>
+        <p>
+          Si tous les personnages sont à terre, l’officier grave sa marque et rappelle ses diablotins. Les mages soignent ensuite les personnages, qui conservent chacun leur Blessure.
+        </p>
       </BookSection>
 
       <Adversaires
         liste={[
           { nom: 'Nuée de diablotins', nombre: 'une pour deux personnages, plus une au tour 3', sante: 8, garde: 12, attaque: 12, degats: '1d4', note: 'Un sort de zone lui inflige toujours le maximum de dégâts.' },
-          { nom: 'Drémora kynreeve', nombre: '1, au tour 2', sante: 40, garde: 15, attaque: 16, degats: '1d10', note: 'Deux attaques par tour. Armure : 1 dégât de moins à chaque coup reçu. Accepte tous les duels.' }
+          { nom: 'Drémora kynreeve', nombre: '1, au tour 2', sante: 40, garde: 15, attaque: 16, degats: '1d10', note: 'Deux attaques par tour. Son armure réduit de 1 les dégâts de chaque coup reçu. Accepte tous les duels.' }
         ]}
       />
 
-      <BookSection title="Helvion sort réparer la coque">
+      <BookSection title="6. La réparation">
         <p>
-          On panse les blessés et on attrape au vol les bouts d’ailes qui dérivent sur le pont. Chaque personnage récupère 1d6 de Santé et 2 de Magie. Si Tibère est touché, Silene le porte dans son hamac. « Il ne m’a même pas dit qu’il avait mal. » Calara remonte la couverture sur l’épaule du garçon. « Il ne le dit jamais. Merci. »
+          Les personnages ont le temps de se soigner. Chacun récupère 1d6 points de Santé et 2 points de Magie. Si Tibère est blessé, Silene le porte jusqu’à son hamac, et Calara la remercie sans passer par Helvion.
         </p>
         <p>
-          Puis Irius appelle depuis la cabine. Masser n’est plus en face, elle glisse sur le côté de la vitre. La plaque tordue fait dévier le navire. Dans moins d’une heure, à la hauteur de Secunda, il devra pointer droit sur la lune rouge, sinon il la manquera et continuera dans le noir.
+          Irius remarque alors que Masser glisse sur le côté de la vitre. Le navire dévie à cause de la plaque tordue. Dans moins d’une heure, à la hauteur de Secunda, il devra pointer droit sur Masser, faute de quoi il la manquera et se perdra dans le Vide.
         </p>
         <p>
-          Quelqu’un doit donc sortir dans le Vide et redresser la plaque à la clé. Helvion est déjà sur le pont, une corde autour de la taille. Ses doigts tremblent tellement qu’il recommence son nœud pour la troisième fois.
-        </p>
-        <p>
-          « Septième plaque en partant de l’arrière. C’est moi qui l’ai posée. Trois tours de clé, pas quatre. Deux coups sur la corde, vous me remontez. Trois coups, vous coupez, parce que je vous entraîne avec moi. »
-        </p>
-        <p>
-          « Personne ne coupera rien, dit Calara. Donnez-moi ce nœud. »
-        </p>
-        <p>
-          Laissez les joueurs s’en mêler. Si l’un d’eux veut savoir pourquoi il y va dans cet état, Helvion répond qu’il a caché le danger et que personne ne paiera à sa place. Si on propose une chaîne, il hausse les épaules : elles sont restées au bastion, trop lourdes pour décoller. Puis il enjambe la rambarde.
+          La plaque ne peut être redressée que de l’extérieur, à la clé. Helvion s’est déjà noué une corde autour de la taille, mais ses mains tremblent. Il a posé lui-même cette plaque, la septième en partant de l’arrière, et refuse que quelqu’un d’autre paie pour le danger qu’il a caché. Deux coups sur la corde signifieront qu’il faut le remonter, et trois qu’il faut la couper. Il est impossible de remplacer la corde par une chaîne, car les chaînes, trop lourdes, sont restées au bastion.
         </p>
         <Plan id="act-iii/course-to-the-stars" cle="corde" />
 
-        <BookHeading>Trois postes pendant la réparation</BookHeading>
+        <BookHeading>Les trois postes</BookHeading>
         <p>
-          La règle est celle du décollage, sauf que la corde remplace le pont. Commencez par elle. Un raté, même d’un point, ne coûte ici ni Coque ni Santé et mène à « La corde s’use ». Les deux autres postes viennent ensuite. Tenir la corde à deux ou en doubler l’épaisseur donne +2, sans l’empêcher de s’user, car le bord de la coque coupe comme une lame.
+          Les personnages se répartissent de nouveau trois postes, mais celui de la corde remplace celui du pont. Résolvez-le en premier.
         </p>
-        <Choix
-          titre="Les trois postes de la réparation"
-          options={[
-            {
-              quoi: 'Tenir la corde d’Helvion',
-              test: 'Athlétisme ou Survie DD 14',
-              suite: 'Trois tours de clé, et la plaque reprend sa place. Deux coups sur la corde. On hisse Helvion, livide, qui réclame aussitôt qu’on aille contrôler derrière lui.',
-              rate: 'Helvion glisse et la corde file entre les mains du personnage. Passez à « La corde s’use ».'
-            },
-            {
-              quoi: 'Aider les mages au tissage',
-              test: 'Altération ou Sang-froid DD 14',
-              suite: 'Le cœur reste calme pendant le virage. Sans Tibère, le jet passe à DD 16.'
-            },
-            {
-              quoi: 'Remettre le navire dans la bonne direction',
-              test: 'Savoir (ciel et étoiles) ou Perception DD 14',
-              suite: 'Masser revient au milieu de la vitre. Le pilote a +2 s’il a résisté au vertige avant le dîner. Si la carte du ciel s’est déchirée au scénario 11, le jet passe à DD 16.',
-              rate: 'en plus du choix habituel entre Coque et Santé, le navire se posera loin de la machine.'
-            }
-          ]}
-        />
+        <p>
+          <strong>La corde.</strong> Un personnage retient Helvion avec un jet d’Athlétisme ou de Survie DD 14. Tenir la corde à deux ou la doubler donne un bonus de +2, mais ne l’empêche pas de s’user, car le bord de la coque est tranchant. En cas de réussite, Helvion redresse la plaque et remonte sain et sauf. Si le jet est raté, même d’un point, le navire ne perd pas de Coque et le personnage ne subit aucun dégât. Helvion glisse, et la situation se poursuit dans « La corde s’use ».
+        </p>
+        <p>
+          <strong>Le tissage.</strong> Un jet d’Altération ou de Sang-froid DD 14 maintient le cœur stable pendant le virage. Le DD passe à 16 si Tibère est blessé.
+        </p>
+        <p>
+          <strong>La barre.</strong> Un jet de Savoir (ciel et étoiles) ou de Perception DD 14 ramène le navire dans l’axe de Masser. Le pilote bénéficie d’un bonus de +2 s’il a résisté au vertige au cours de la scène 4. Le DD passe à 16 si la carte du ciel a été déchirée au scénario 11. Si le jet est raté, le navire se pose loin de la machine, en plus du choix habituel entre Coque et Santé.
+        </p>
 
         <BookHeading>La corde s’use</BookHeading>
         <p>
-          Le personnage a rattrapé la corde, qui frotte maintenant contre le bord de la coque. Les brins cèdent un à un sous ses yeux. Plus bas, Helvion lève la clé : il a presque fini. Le joueur qui tient la corde doit choisir tout de suite.
+          Le personnage a rattrapé la corde, mais elle frotte contre le bord de la coque et ses brins cèdent un à un. En contrebas, Helvion fait signe qu’il a presque terminé. Il est trop tard pour le remonter, changer la corde et le renvoyer, car le navire dépassera Secunda dans quelques minutes. Le joueur dont le personnage tient la corde doit se décider immédiatement.
         </p>
         <p>
-          S’il veut le remonter, changer la corde et le renvoyer, Calara secoue la tête. « On dépasse Secunda dans quelques minutes. Il finit maintenant, ou on part de travers. »
+          S’il remonte Helvion, celui-ci est sauvé, mais le cap doit être corrigé en forçant sur la barre. La plaque tordue déchire la coque, et le navire perd 1 point de Coque. S’il le laisse finir, la plaque est redressée et la Coque reste intacte, mais la corde se rompt au dernier tour de clé et Helvion part à la dérive.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Remonter Helvion maintenant',
-              prix: '1 point de Coque',
-              suite: 'Il est sauvé, et il râle pendant toute la remontée. On corrige la direction à la barre, en forçant, et la plaque tordue déchire la coque autour d’elle.'
-            },
-            {
-              quoi: 'Le laisser finir',
-              suite: 'La plaque est redressée et la Coque ne perd rien. Au dernier tour de clé, la corde casse, et Helvion part à la dérive.'
-            }
-          ]}
-        />
-        <Choix
-          titre="Si la corde a cassé"
-          options={[
-            {
-              quoi: 'Sauter avec une autre corde',
-              test: 'Athlétisme DD 15',
-              suite: 'Le personnage attrape Helvion, et on les ramène ensemble. S’il lui manque de 1 à 4 points, il le sauve aussi, mais il heurte la coque et perd 1d6 de Santé.',
-              rate: 'à 5 points ou plus, il revient seul, avec une Blessure. Helvion est perdu.'
-            },
-            {
-              quoi: 'Ne pas sauter',
-              suite: 'Helvion est perdu. C’est pareil si quelqu’un coupe la corde.'
-            }
-          ]}
-        />
+        <p>
+          Un personnage peut alors sauter à sa suite avec une autre corde, en effectuant un jet d’Athlétisme DD 15. En cas de réussite, tous deux sont ramenés à bord. S’il manque de 1 à 4 points, Helvion est également sauvé, mais le personnage heurte la coque et subit 1d6 dégâts. En cas d’échec, il revient seul, avec une Blessure, et Helvion est perdu. Celui-ci est aussi perdu si personne ne saute ou si quelqu’un coupe la corde.
+        </p>
 
         <BookHeading>Si Helvion est perdu</BookHeading>
         <p>
-          Posez les dés et parlez lentement. Helvion s’éloigne sans vitesse, et on distingue longtemps son visage. Il tend la main vers la rambarde, déjà trop loin. Alors il montre la plaque du doigt, et il insiste, jusqu’à ce que quelqu’un aille la contrôler.
+          Helvion s’éloigne lentement, et son visage reste longtemps visible. Il tend d’abord la main vers la rambarde, puis désigne la plaque avec insistance jusqu’à ce que quelqu’un aille la contrôler. Elle a tenu. Son compas est resté accroché à la rambarde, et un personnage peut le garder. Les personnages peuvent lui rendre hommage avant de reprendre la route.
         </p>
+
+        <BookHeading>Si un personnage prend la place d’Helvion</BookHeading>
         <p>
-          La plaque a tenu. Le compas d’Helvion, son outil de tous les jours, est resté accroché à la rambarde, et un personnage peut le garder. Demandez aux joueurs si quelqu’un veut dire un mot avant de reprendre la route.
+          Helvion commence par refuser, puis regarde ses mains et cède la clé. Prévenez le joueur que son personnage risque la mort. Les jets restent les mêmes : un compagnon tient la corde et, si elle se rompt, un autre peut sauter. Si personne ne rattrape le personnage, Helvion plonge avec la dernière corde du bord, trop fine pour supporter deux personnes. Il la noue autour du personnage, qui est remonté avec une Blessure, et se perd lui-même dans le Vide.
         </p>
-        <Autrement titre="Si un personnage descend à la place d’Helvion">
-          <p>
-            Helvion refuse, puis il regarde ses mains et lui tend la clé. Prévenez le joueur du danger de mort. Les jets sont les mêmes : un compagnon tient la corde et, si elle casse, un autre peut sauter.
-          </p>
-          <p>
-            Si personne ne le rattrape, Helvion plonge avec la dernière corde du bord, trop fine pour deux. Il la noue autour du personnage, qu’on remonte avec une Blessure, et c’est lui que le Vide emporte.
-          </p>
-        </Autrement>
-        <Autrement titre="Si personne ne veut sortir">
-          <p>
-            La Coque perd 1 point, et les deux autres postes se jouent normalement. Helvion range la corde.
-          </p>
-        </Autrement>
+
+        <BookHeading>Si personne ne sort</BookHeading>
+        <p>
+          Le navire perd 1 point de Coque, et les postes du tissage et de la barre se jouent normalement.
+        </p>
       </BookSection>
 
-      <BookSection title="Entre les deux lunes">
+      <BookSection title="7. Entre les deux lunes">
         <p>
-          Le navire arrive à la hauteur de Secunda, à mi-chemin. Lisez ce texte sans vous presser, surtout si le groupe vient de perdre quelqu’un.
+          Le navire atteint Secunda, à mi-chemin de sa destination. Lisez ou paraphrasez le texte suivant.
         </p>
         <ALire>
           <p>
-            Secunda passe sur votre gauche, si près qu’elle cache la moitié des étoiles. De loin, elle avait l’air lisse. Vous voyez maintenant des montagnes blanches aux arêtes coupantes et des plaines de poussière sans une seule trace. Sa lumière descend par les écoutilles jusque dans la coursive.
+            Secunda défile à gauche du navire et masque la moitié des étoiles. Des montagnes blanches aux arêtes vives s’y dressent au-dessus de plaines de poussière sans la moindre trace. Sa clarté tombe par les écoutilles et éclaire la coursive.
           </p>
           <p>
-            Puis tout ce qui flottait à bord se met à bouger. Une cuillère, puis un bonnet oublié, traversent le pont vers l’avant. Devant le navire, Masser remplit déjà tout un pan du ciel. Elle vient de vous attraper.
+            Soudain, tous les objets qui flottaient à bord dérivent vers l’avant. Une cuillère traverse le pont, suivie d’un bonnet. Au-delà de la proue, Masser occupe un pan entier du ciel.
           </p>
         </ALire>
         <p>
-          Aude demande si les Khajiits, le peuple des hommes-chats, disent vrai sur les lunes. Pour eux, ce sont deux dieux, Jone la petite et Jode la grande. Leurs bébés naissent tous minuscules et semblables, puis chacun grandit selon les lunes de sa naissance. L’un marchera comme un homme, l’autre aura quatre pattes et la taille d’un tigre. Un personnage khajiit peut lui raconter tout cela lui-même et dire sous quelles lunes il est né. Sinon, Irius ou Calara s’en charge.
+          L’attraction de Masser vient de prendre le relais. Aude demande si les Khajiits, le peuple des hommes-chats, disent vrai au sujet des lunes. Ils y voient deux dieux, Jone la petite et Jode la grande. Leurs enfants naissent tous minuscules et semblables, puis grandissent selon la position des lunes à leur naissance : certains marchent comme des hommes, d’autres deviennent des quadrupèdes de la taille d’un tigre. Un personnage khajiit peut le lui expliquer et révéler sous quelles lunes il est né. À défaut, Irius ou Calara s’en charge.
         </p>
         <p>
-          Il reste quelques heures. Laissez les joueurs jouer une dernière scène entre eux, à la barre ou près du hamac d’un blessé. Helvion s’est endormi contre la porte du cœur. S’il est mort, sa couverture est pliée dans un coin, au carré, et personne n’ose la prendre malgré le froid.
+          Il reste quelques heures de voyage, que les personnages peuvent consacrer à une conversation à la barre ou au chevet d’un blessé. Helvion dort, adossé à la porte du cœur. S’il est mort, sa couverture est restée pliée dans un coin et personne n’ose s’en servir malgré le froid.
         </p>
       </BookSection>
 
-      <BookSection title="L’arrivée sur la lune">
+      <BookSection title="8. L’arrivée sur Masser">
         <p>
-          Tout le monde s’entasse dans la cabine de la barre, Aude à moitié assise sur Silene.
+          Tous les passagers se rassemblent dans la cabine de la barre.
         </p>
         <ALire>
           <p>
-            La lune remplit toute la vitre. Des montagnes rouges défilent des deux côtés, puis des cratères assez larges pour contenir une ville, puis une plaine de cendre sans fin. Une petite tache noire court sur cette plaine et vient à votre rencontre. C’est l’ombre de votre navire.
+            La lune rouge emplit toute la vitre. Des montagnes défilent de part et d’autre, puis des cratères assez vastes pour contenir une ville, puis une plaine de cendre. Une petite tache noire y court à la rencontre du navire. C’est son ombre.
           </p>
           <p>
-            Votre poids vous retombe d’un coup dans les genoux. Une gourde qui flottait depuis la veille s’écrase au sol. Les vitres tremblent. « Attachez-vous ! » crie quelqu’un. Des courroies pendent le long de la cloison, à portée de main. L’ombre grandit, et elle a maintenant la taille du navire.
+            Le poids revient d’un seul coup, et une gourde qui flottait depuis la veille s’écrase au sol. Les vitres tremblent. Quelqu’un crie de s’attacher. Des courroies pendent le long de la cloison, et l’ombre a maintenant la taille du navire.
           </p>
         </ALire>
         <p>
-          Demandez à un joueur d’annoncer les points de Coque restants.
+          L’atterrissage dépend des points de Coque restants. Demandez à un joueur d’en annoncer le total.
+        </p>
+        <p>
+          <strong>Avec 2 points de Coque ou plus,</strong> le navire rebondit deux fois, trace un long sillon dans la cendre et s’immobilise presque droit. Personne n’est blessé. Il pourra ramener le groupe s’il conserve au moins 2 points jusqu’à la fin de la campagne.
+        </p>
+        <p>
+          <strong>Avec 0 ou 1 point de Coque,</strong> les plaques s’arrachent au premier choc. Le navire laboure la plaine et se couche sur le flanc, et chaque personnage subit 1d6 dégâts. Le cœur et le fragment sont intacts et l’air reste à bord, mais le retour est impossible sans réparation.
         </p>
 
-        <BookHeading>Avec 2 points de Coque ou plus</BookHeading>
+        <BookHeading>Si le navire se pose loin de la machine</BookHeading>
         <p>
-          Le ventre du navire touche, rebondit deux fois au ralenti, puis trace un long sillon dans la cendre. Il s’immobilise presque droit, sans un blessé. Il pourra ramener le groupe s’il garde ces 2 points jusqu’à la fin.
+          Le navire manque le cratère de la machine si le jet de barre de la scène 6 a été raté, ou si les calculs d’Irius étaient faux ou n’ont pas été vérifiés au scénario 10. La marche sera plus longue, et le scénario 13 commencera avec 5 crans d’air au lieu de 6. Cette perte reste de 1 cran même si les deux erreurs se cumulent.
         </p>
-
-        <BookHeading>Avec 0 ou 1 point de Coque</BookHeading>
-        <p>
-          Une plaque s’arrache au premier choc, et dix autres la suivent. Le navire laboure la plaine et se couche sur le flanc. Chaque personnage perd 1d6 de Santé. Les deux cristaux sont intacts et l’air tient à bord, mais aucun retour n’est possible sans réparation.
-        </p>
-        <Autrement titre="Si le navire se pose loin de la machine">
-          <p>
-            Le navire manque le cratère de la machine si le jet de barre a été raté pendant la réparation, ou si les calculs d’Irius étaient faux ou non vérifiés au scénario 10. La marche sera plus longue. Le scénario 13 commencera avec 5 crans d’air au lieu de 6, un seul de moins même si les deux erreurs se cumulent.
-          </p>
-        </Autrement>
       </BookSection>
 
-      <BookSection title="Premier matin sur Masser">
-        <p>
-          Gardez un quart d’heure pour cette fin. Personne n’est encore sorti de la cabine.
-        </p>
+      <BookSection title="Conclusion">
+        <p>Avant que quiconque ne quitte la cabine, lisez ou paraphrasez le texte suivant.</p>
         <ALire>
           <p>
-            Le navire ne bouge plus. Le métal craque en refroidissant, puis il se tait lui aussi. Dehors, la cendre que vous avez soulevée retombe lentement, comme de la neige. Quelqu’un détache sa courroie, et la boucle tinte très fort dans le silence.
+            Le navire est immobile. Le métal craque en refroidissant, puis le silence s’installe. Dehors, la cendre soulevée par l’atterrissage retombe avec la lenteur de la neige.
           </p>
           <p>
-            Peu à peu, la poussière s’éclaircit et laisse passer une lumière rousse. Le soleil se lève dans un ciel tout noir, au milieu des étoiles. Devant vous, une plaine rouge s’étend jusqu’à une longue crête de roche. Rien n’y bouge.
+            La poussière se dissipe et laisse filtrer une lumière rousse. Le soleil se lève dans un ciel noir, au milieu des étoiles. Une plaine rouge et déserte s’étend jusqu’à une longue crête de roche.
           </p>
         </ALire>
         <p>
-          Irius a la main à plat sur la vitre. « On y est. Pardon, vous le voyez bien. C’est pour moi que je le dis. » Il attend ce matin depuis vingt ans, et il lui faut un moment avant de pouvoir montrer la crête. « Le bord du cratère. La machine est dessous. L’entrée doit être de notre côté, au pied de la roche. On la trouve, on descend, et votre petit cristal fait le reste. »
-        </p>
-        <Autrement titre="Si Irius est mort">
-          <p>
-            Calara ouvre son carnet à la dernière page. Il avait préparé une phrase pour ce matin, après en avoir barré plusieurs. Elle lit la seule qui reste. « On y est. » Elle garde le doigt dessous un moment, puis elle explique où chercher l’entrée.
-          </p>
-        </Autrement>
-        <p>
-          « On a combien de temps ? » demande Aude. Aujourd’hui et cette nuit, car Nirn verra encore un mince croissant de Masser ce soir, et plus rien demain. Au-delà de la vitre, tous les livres s’arrêtent, et personne à bord ne sait ce qu’on va trouver.
-        </p>
-        <Autrement titre="Si le groupe sait que Vaelion a un navire">
-          <p>
-            C’est le cas s’il a lu les papiers de Lucan, capturé ou tué au scénario 11. « L’archimage peut arriver ce soir ou dans une heure, rappelle Silene. Moi, je ne traînerais pas. » Sinon, gardez cette surprise pour le scénario 13.
-          </p>
-        </Autrement>
-        <p>
-          Laissez les personnages parler. Puis Corvus, encore agrippé à sa courroie, tire la manche du plus proche. « Est-ce qu’on voit la maison, d’ici ? » Aude a déjà le nez contre la vitre. « Elle est juste derrière nous. Il faut sortir. »
+          Irius, qui attend ce moment depuis vingt ans, met un instant à retrouver la parole. Il désigne la crête, qui forme le bord du cratère. La machine se trouve dessous, et son entrée devrait être au pied de la roche, du côté du navire. Il suffira d’y descendre et d’utiliser le fragment. Si Irius est mort, Calara lit la phrase qu’il avait préparée dans son carnet pour ce matin, « On y est », puis donne les mêmes explications.
         </p>
         <p>
-          Dans son coffret, le fragment vibre tout seul, tant la machine est proche. Sur le côté du pont, un levier abaisse la passerelle. Demandez quel personnage pose la main dessus, et arrêtez la partie là. Vaelion est à une dizaine d’heures derrière eux, mais ne le dites pas.
+          Les personnages disposent de la journée et de la nuit. Un mince croissant de Masser sera encore visible depuis Nirn ce soir, et plus rien le lendemain. Personne à bord ne sait ce qui les attend dehors, car aucun livre n’en parle.
         </p>
-      </BookSection>
+        <p>
+          Si les personnages ont lu les papiers de Lucan, capturé ou tué au scénario 11, ils savent que Vaelion possède un navire. Silene leur rappelle alors qu’il peut arriver à tout moment. Sinon, gardez cette révélation pour le scénario 13. Dans les deux cas, n’indiquez pas aux joueurs que l’archimage a une dizaine d’heures de retard sur eux.
+        </p>
+        <p>
+          Corvus demande si l’on voit Nirn depuis la cabine. Aude lui répond qu’il faut sortir, car elle se trouve derrière le navire. Dans son coffret, le fragment vibre de lui-même à l’approche de la machine. Un levier, sur le côté du pont, abaisse la passerelle. Le scénario s’achève lorsqu’un personnage y pose la main.
+        </p>
 
-      <BookSection title="Ce qu’il faut noter pour la suite">
+        <BookHeading>Progression</BookHeading>
         <p>
-          Chaque personnage gagne +1 dans une compétence utilisée cette nuit, et un deuxième +1 pour la fin de l’acte III. Notez les points de Coque restants, puis cochez dans cette liste ce qui est arrivé à votre table.
+          Chaque personnage gagne +1 dans une compétence qu’il a utilisée pendant ce scénario, et un second +1 pour la fin de l’acte III.
+        </p>
+
+        <BookHeading>Conséquences</BookHeading>
+        <p>
+          Notez les points de Coque restants et les événements qui se sont produits pendant la partie. Le tableau suivant indique leurs effets sur la suite de la campagne.
         </p>
         <Bilan
           lignes={[
-            { fait: 'Chaque personnage a une ancre.', change: 'La crier supprime le -2 d’un Sang-froid raté. À la fin, la machine peut en effacer une.', quand: 'Scénarios 13 à 15' },
-            { fait: 'Le navire s’est posé avec 2 points de Coque ou plus.', change: 'Il ramènera tout le monde s’il garde ces 2 points.', quand: 'Scénario 15' },
-            { fait: 'Le navire s’est écrasé.', change: 'Il faudra le réparer pour rentrer, et cela prend du temps.', quand: 'Scénarios 13 et 15' },
-            { fait: 'Le navire s’est posé loin de la machine.', change: 'La lanterne commence à 5 crans d’air au lieu de 6.', quand: 'Scénario 13' },
+            { fait: 'Chaque personnage a une ancre.', change: 'La crier supprime le malus de -2 d’un Sang-froid raté. La machine pourra en effacer une à la fin de la campagne.', quand: 'Scénarios 13 à 15' },
+            { fait: 'Le navire s’est posé avec 2 points de Coque ou plus.', change: 'Il peut ramener le groupe s’il conserve au moins 2 points.', quand: 'Scénario 15' },
+            { fait: 'Le navire s’est écrasé.', change: 'Il doit être réparé avant le retour, ce qui prend du temps.', quand: 'Scénarios 13 et 15' },
+            { fait: 'Le navire s’est posé loin de la machine.', change: 'La lanterne du groupe commence avec 5 crans d’air au lieu de 6.', quand: 'Scénario 13' },
             { fait: 'La marque de l’officier brûle encore sur la porte du cœur.', change: 'Vaelion la suit et arrive un tour plus tôt.', quand: 'Scénario 14' },
-            { fait: 'Un personnage a donné son nom à l’officier.', change: 'Le démon viendra réclamer un service à sa porte.', quand: 'Épilogue du scénario 15' },
+            { fait: 'Un personnage a donné son nom à l’officier.', change: 'Le démon vient lui réclamer un service.', quand: 'Épilogue du scénario 15' },
             { fait: 'Helvion est vivant.', change: 'Il répare le navire sans jet et aide à tourner les anneaux de la machine.', quand: 'Scénarios 13 à 15' },
-            { fait: 'Helvion s’est perdu dans le Vide.', change: 'Le groupe a son compas, mais devra tourner les anneaux sans lui. Réparer le navire demande un jet de Savoir (Dwemers) DD 14.', quand: 'Scénarios 14 et 15' },
-            { fait: 'Le groupe a dit à Calara et à Silene ce qu’il ferait de la machine.', change: 'Elles le lui rappelleront au moment de choisir.', quand: 'Scénario 15' },
-            { fait: 'Le groupe connaît l’histoire des navires jamais rentrés de Masser.', change: 'Une femme lui demandera des nouvelles de l’un d’eux.', quand: 'Scénario 13' },
-            { fait: 'Un personnage a promis à Vedran d’écrire le récit du voyage.', change: 'La fille de Vedran le lira à côté de la version officielle.', quand: 'Épilogue du scénario 15' },
-            { fait: 'Le saboteur Lucan n’a été découvert qu’au décollage.', change: 'Il s’est enfui, et on entendra reparler de lui.', quand: 'Épilogue du scénario 15' }
+            { fait: 'Helvion s’est perdu dans le Vide.', change: 'Le groupe possède son compas, mais doit tourner les anneaux sans lui. Réparer le navire demande un jet de Savoir (Dwemers) DD 14.', quand: 'Scénarios 14 et 15' },
+            { fait: 'Le groupe a donné à Calara et à Silene son avis sur l’avenir de la machine.', change: 'Elles le lui rappellent au moment de choisir.', quand: 'Scénario 15' },
+            { fait: 'Le groupe connaît l’histoire des navires disparus.', change: 'Une femme lui demande des nouvelles de l’un d’eux.', quand: 'Scénario 13' },
+            { fait: 'Un personnage a promis à Vedran d’écrire le récit du voyage.', change: 'La fille de Vedran le lit en plus de la version officielle.', quand: 'Épilogue du scénario 15' },
+            { fait: 'Le saboteur Lucan n’a été découvert qu’au décollage.', change: 'Il s’est enfui et réapparaît sous un faux nom.', quand: 'Épilogue du scénario 15' }
           ]}
         />
       </BookSection>

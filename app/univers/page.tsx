@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { BookHeading } from '@/components/BookHeading'
 import { BookPage } from '@/components/BookPage'
 import { BookSection } from '@/components/BookSection'
 import { Hero } from '@/components/Hero'
@@ -13,122 +14,100 @@ export default function Page() {
         art="univers"
         eyebrow="Pour les joueurs et le MJ"
         title="L’univers"
-        subtitle="Des villes construites dans les arbres, des automates millénaires sous les montagnes, et deux lunes au-dessus de tout ça."
+        subtitle="Le continent de Tamriel, ses peuples, ses puissances et les ruines de ceux qui les ont précédés."
       />
 
-      <BookSection>
+      <BookSection title="Introduction">
         <p>
-          Tamriel est un continent. Si vous le traversez du nord au sud, vous partez d’un pays de neige, au pied d’un monastère de moines silencieux, et vous arrivez des semaines plus tard dans une jungle, chez un peuple d’hommes-chats. En chemin, vous aurez dormi dans des villes elfiques conquises par leurs anciens esclaves, et vous aurez marché au-dessus de cités souterraines encore inexplorées.
+          La campagne se déroule sur Tamriel, le continent des jeux vidéo The Elder Scrolls. Il s’étend des montagnes enneigées du nord aux jungles du sud et compte neuf grandes régions, les provinces. Le monde entier, avec ses mers et ses autres continents, porte le nom de Nirn.
         </p>
         <p>
-          C’est là que se passe notre campagne, dans le monde des jeux vidéo The Elder Scrolls, dont le plus connu est Skyrim. Vous n’avez pas besoin d’y avoir joué. Cette page vous donne les connaissances de n’importe quel habitant de Tamriel, et donc celles de votre personnage. Elle ne dévoile rien de l’aventure, vous pouvez tout lire.
+          Cette page réunit ce que sait un habitant ordinaire de Tamriel, et donc ce que savent les personnages au début de l’aventure. Trois autres pages la complètent. <Link href="/univers/geographie">Géographie</Link> décrit les provinces et le ciel, <Link href="/univers/histoire">Histoire</Link> retrace les événements qui ont formé le monde actuel, et <Link href="/univers/cultures">Peuples et cultures</Link> présente les dix peuples que les joueurs peuvent incarner. Aucune ne révèle l’intrigue de la campagne.
         </p>
       </BookSection>
 
       <BookSection title="La vie à Tamriel">
         <p>
-          On vit à Tamriel à peu près comme dans notre Moyen Âge. On voyage à pied, à cheval ou en bateau, les villes ferment leurs portes le soir, et une lettre met des semaines à arriver. Le continent est partagé en neuf grandes régions, les provinces, et le monde entier, avec ses mers et ses autres continents, s’appelle Nirn.
+          La vie quotidienne ressemble à celle de l’Europe médiévale. Les voyageurs se déplacent à pied, à cheval ou en bateau, une lettre met des semaines à parvenir à son destinataire et les villes ferment leurs portes à la tombée de la nuit.
         </p>
+        <BookHeading>Les peuples</BookHeading>
         <p>
-          Dix grands peuples y habitent. Quatre sont des humains, quatre sont des elfes, et les deux derniers sont les Khajiits, des hommes-chats, et les Argoniens, des hommes-lézards capables de respirer sous l’eau. Dans un grand port, ils travaillent tous sur les mêmes quais. Dans un village de montagne, on n’a parfois jamais vu un Argonien, et le jour où il en passe un, les enfants le suivent jusqu’à la sortie du village.
+          Dix grands peuples se partagent le continent. Quatre sont humains et quatre sont elfes. Les deux derniers sont les Khajiits, des hommes-chats, et les Argoniens, des hommes-lézards capables de respirer sous l’eau. Tous se côtoient dans les grands ports, alors que certains villages de montagne n’ont jamais vu passer un Argonien.
         </p>
+        <BookHeading>La magie</BookHeading>
         <p>
-          La magie existe, et tout le monde l’a déjà vue à l’œuvre. Au temple, une guérisseuse referme une plaie en posant les mains dessus. À la guerre, un seul mage peut brûler une rangée de soldats, et on se méfie donc de tous les mages, y compris des guérisseurs. La magie s’apprend en plusieurs années, et la plupart des habitants n’ont jamais essayé.
+          La magie est connue de tous, mais peu de gens la pratiquent, car son apprentissage demande des années. Les guérisseurs des temples referment les plaies par imposition des mains. Sur un champ de bataille, un seul mage peut brûler une rangée de soldats. Cette puissance vaut à tous les lanceurs de sorts, guérisseurs compris, la méfiance d’une partie de la population.
         </p>
+        <BookHeading>Les dieux</BookHeading>
         <p>
-          Les dieux existent aussi. On les prie dans les temples, et il leur arrive de répondre. D’autres êtres, les Princes daedriques, sont presque aussi puissants et vivent dans un monde voisin, Oblivion. Eux répondent beaucoup plus volontiers, mais ils réclament toujours quelque chose en échange, et leurs fidèles se cachent.
+          L’existence des dieux ne fait aucun doute. Ils sont honorés dans les temples et répondent parfois aux prières. Les Princes daedriques, des êtres presque aussi puissants, règnent sur un monde voisin appelé Oblivion. Ils répondent plus volontiers que les dieux, mais exigent toujours une contrepartie, et leurs fidèles pratiquent leur culte en secret dans la plupart des provinces.
         </p>
       </BookSection>
 
-      <BookSection title="Les villes sous la montagne">
+      <BookSection title="Les ruines des Dwemers">
         <p>
-          Avant les royaumes d’aujourd’hui, d’autres peuples ont vécu ici, et ils ont laissé des ruines partout. Les plus étranges sont celles des Dwemers, un peuple d’elfes ingénieurs installé sous les montagnes et entouré d’automates. Un jour, il y a des milliers d’années, ils ont tous disparu au même instant. On n’a retrouvé ni corps ni explication.
+          Plusieurs civilisations ont précédé les royaumes actuels. La plus énigmatique est celle des Dwemers, un peuple d’elfes ingénieurs qui bâtissait ses villes sous les montagnes et les peuplait d’automates. Il y a des milliers d’années, tous les Dwemers ont disparu au même instant. Aucun corps n’a été retrouvé, et aucune explication ne fait l’unanimité.
         </p>
         <p>
-          Leurs machines marchent encore. En collant l’oreille au rocher, les bergers entendent parfois des engrenages tourner tout en bas. Quelques pilleurs courageux ou très endettés y descendent. Les survivants racontent des salles vides mais toujours éclairées, avec des gardiens de métal qui font leur ronde, puis ils vendent leur butin et certains y retournent.
-        </p>
-      </BookSection>
-
-      <BookSection title="L’Empire et les Hauts-Elfes">
-        <p>
-          Pendant des siècles, un seul empereur a gouverné presque tout le continent. L’Empire est celui des Impériaux, un peuple humain qui le gouverne depuis la province du centre, Cyrodiil. Il a construit les routes et les forts, et sa monnaie sert encore partout. Puis la famille impériale s’est éteinte, les provinces sont parties l’une après l’autre, et l’empereur d’aujourd’hui ne gouverne plus qu’un tiers du continent.
-        </p>
-        <p>
-          Au sud-ouest, sur des îles, un autre royaume a grandi pendant ce temps. C’est le Domaine aldmeri, celui des Hauts-Elfes. Un parti le gouverne, le Thalmor. Il enseigne que les humains ont volé le monde aux elfes, et il compte bien le reprendre.
-        </p>
-        <p>
-          Il y a une soixantaine d’années, le Domaine a attaqué l’Empire, et cette Grande Guerre a failli le détruire. Pour obtenir la paix, l’empereur a accepté les conditions du Thalmor.
+          Leurs machines fonctionnent encore. Les salles restent éclairées, et des gardiens de métal y poursuivent leurs rondes. Le métal dwemer, que personne ne sait plus produire, se vend assez cher pour attirer des pillards dans ces ruines. Beaucoup n’en reviennent pas.
         </p>
       </BookSection>
 
-      <BookSection title="Le prix de la paix">
+      <BookSection title="Les puissances en présence">
+        <BookHeading>L’Empire</BookHeading>
         <p>
-          Le traité interdit de prier Talos, l’empereur qui avait réuni tout Tamriel et que les humains, après sa mort, ont adoré comme un dieu. Pour le Thalmor, un homme qui devient dieu est une insulte. On a donc retiré ses statues des temples, et beaucoup de familles ont enterré la leur au fond du jardin en notant bien l’endroit.
+          L’Empire est dirigé par les Impériaux, un peuple humain établi en Cyrodiil, la province centrale. Il a gouverné presque tout le continent pendant des siècles. Ses routes, ses forts et sa monnaie sont encore en usage partout. Après l’extinction de la famille impériale, les provinces ont fait sécession l’une après l’autre, et l’empereur actuel ne règne plus que sur un tiers du continent.
+        </p>
+        <BookHeading>Le Domaine aldmeri</BookHeading>
+        <p>
+          Au sud-ouest s’étend le Domaine aldmeri, le royaume des Hauts-Elfes. Il est gouverné par le Thalmor, une faction qui accuse les humains d’avoir volé le monde aux elfes et entend le leur reprendre. Il y a une soixantaine d’années, ses armées ont envahi l’Empire et l’ont presque détruit. Ce conflit est resté dans les mémoires sous le nom de Grande Guerre.
+        </p>
+        <BookHeading>Le Traité de l’Or Blanc</BookHeading>
+        <p>
+          Pour obtenir la paix, l’empereur a accepté les conditions du Thalmor. Le Traité de l’Or Blanc interdit le culte de Talos, l’empereur qui avait uni Tamriel et que les humains ont adoré comme un dieu après sa mort. Ses statues ont été retirées des temples. De nombreuses familles ont enterré la leur et continuent de le prier en secret.
         </p>
         <p>
-          Pour faire respecter l’interdiction, le Thalmor a le droit d’envoyer dans l’Empire ses propres soldats, les justiciers. Ils arrivent dans un village, ils posent leurs questions sans élever la voix, et ils repartent parfois avec quelqu’un. Les gardes de l’Empire ont l’ordre de les laisser passer.
+          Le traité autorise aussi le Thalmor à envoyer dans l’Empire ses propres soldats, les justiciers, pour rechercher les fidèles de Talos. Ils interrogent les habitants et procèdent à des arrestations. Les gardes impériaux ont l’ordre de les laisser faire.
         </p>
+        <BookHeading>Les provinces indépendantes</BookHeading>
         <p>
-          L’Empire a aussi cédé une partie de Lenclume, la province désertique de l’ouest, sans consulter ses habitants. Les Rougegardes, le peuple du pays, ont refusé. Ils ont quitté l’Empire et chassé les Hauts-Elfes tout seuls. Aujourd’hui encore, un soldat de l’Empire est très mal reçu chez eux.
-        </p>
-      </BookSection>
-
-      <BookSection title="Un soir à l’auberge">
-        <p>
-          Pour finir, imaginez que votre personnage entre dans une auberge de l’Empire, un soir d’automne, peu de temps avant le début de la campagne. Il s’assoit près du feu et il écoute.
-        </p>
-        <p>
-          Un marchand de toile s’en prend à l’aubergiste, qui trouve ses prix trop élevés. « J’ai payé quatre gardes pour arriver jusqu’ici, moi ! Avant, il y avait des soldats sur la route, et c’était gratuit. » L’aubergiste lui répond qu’avant, il y avait aussi des clients.
-        </p>
-        <p>
-          À la table voisine, une femme parle bas à sa sœur. « Ils ont emmené le meunier. Il avait une amulette de Talos dans un tiroir, et on n’était que trois à le savoir. » Sa sœur compte sur ses doigts, puis elle demande qui est la troisième.
-        </p>
-        <p>
-          Près de la cheminée, un vieux Nordique, un homme des montagnes du nord, raconte qu’un dragon s’est posé un jour sur le toit de sa grange. Personne n’en doute, car les dragons sont revenus en Bordeciel il y a quelques décennies, après des milliers d’années d’absence. Mais il ajoute que le dragon lui a demandé son chemin, et toute la salle éclate de rire. Vexé, il recommence depuis le début.
-        </p>
-        <p>
-          Dehors, des maçons ont laissé leur échafaudage contre le rempart. La ville répare ses murs depuis le printemps. Quand on demande au capitaine de la garde s’il attend une guerre, il répond que c’est à cause du gel, et l’aubergiste, en l’écoutant, commande dix sacs de farine de plus.
+          L’Empire a également cédé au Domaine une partie de Lenclume, la province désertique de l’ouest, sans consulter les Rougegardes qui l’habitent. Ceux-ci ont quitté l’Empire et chassé seuls les Hauts-Elfes. Les soldats impériaux y sont encore très mal reçus. Morrowind, le pays des Elfes noirs, et le Marais noir, celui des Argoniens, se gouvernent eux aussi sans l’Empire ni le Domaine.
         </p>
       </BookSection>
 
-      <BookSection title="Quelle page lire ensuite">
+      <BookSection title="Tamriel au début de la campagne">
         <p>
-          Si vous n’avez que cinq minutes, cherchez le peuple de votre personnage dans <Link href="/univers/cultures">Peuples et cultures</Link>. Vous connaîtrez sa vie, ses croyances et sa réputation. Cela suffit pour jouer.
+          La paix dure depuis plusieurs décennies, mais peu de gens la croient définitive. Les villes de l’Empire réparent leurs remparts, et leurs habitants constituent des réserves de farine. Les routes, autrefois surveillées par l’armée, sont devenues dangereuses. Les marchands doivent payer leur propre escorte, et les prix augmentent en conséquence.
         </p>
         <p>
-          Pour choisir où il est né, partez en voyage avec la page <Link href="/univers/geographie">Géographie</Link>, qui traverse les neuf provinces et finit dans le ciel.
+          Les arrestations de fidèles de Talos se poursuivent jusque dans les villages. Une dénonciation suffit à faire disparaître un homme, et les voisins apprennent à se méfier les uns des autres.
         </p>
         <p>
-          Et si vous voulez savoir comment une esclave a fondé un empire ou pourquoi les lunes ont disparu pendant deux ans, tout est dans la page <Link href="/univers/histoire">Histoire</Link>.
+          Au nord, en Bordeciel, les dragons sont revenus il y a quelques décennies, après des milliers d’années d’absence. Leur existence n’est plus contestée, même si la plupart des gens n’en ont jamais vu.
         </p>
+
+        <RuleBox label="Conseil" title="Relier la campagne à Skyrim">
+          <p>
+            La campagne commence quelques décennies après les événements du jeu Skyrim, dont plusieurs dénouements dépendent des choix du joueur. Si l’un des participants l’a terminé, sa partie peut servir de référence.
+          </p>
+          <p>
+            Demandez-lui qui a remporté la guerre civile en Bordeciel, la province des Nordiques, ce qu’il est advenu de Titus Mede II, l’empereur qui avait signé la paix, et ce qu’est devenu l’Enfant de dragon, le héros qui a combattu les dragons. Ses réponses font partie de l’histoire de votre campagne.
+          </p>
+          <p>
+            Si personne n’y a joué, considérez qu’un nouvel empereur est monté sur le trône. Il passe pour un homme prudent et se montre rarement en public.
+          </p>
+        </RuleBox>
+        <RuleBox label="Conseil" title="L’origine des informations">
+          <p>
+            Certains encadrés de ce site portent une mention qui précise la source de leur contenu.
+          </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li><strong>Canon.</strong> L’information provient des jeux vidéo.</li>
+            <li><strong>Apocryphe.</strong> Elle provient d’un texte non officiel ou d’une théorie d’amateurs, et reste discutée.</li>
+            <li><strong>Invention de campagne.</strong> Elle a été créée pour cette campagne et peut être modifiée librement.</li>
+          </ul>
+        </RuleBox>
       </BookSection>
-
-      <RuleBox label="Conseil" title="Si l’un de vous a joué à Skyrim">
-        <p>
-          Notre campagne commence quelques décennies après ce jeu, et c’est le joueur qui y décide comment plusieurs grandes histoires se terminent. Si quelqu’un à votre table l’a fini, demandez-lui donc ce qui s’est passé dans sa partie.
-        </p>
-        <p>
-          Qui a gagné la guerre civile en Bordeciel, la province des Nordiques ? Qu’est-il arrivé à Titus Mede II, l’empereur qui avait signé la paix ? Qu’est devenu l’Enfant de dragon, le héros qui a combattu les dragons ? Notez ses réponses, elles seront vraies dans votre campagne.
-        </p>
-        <p>
-          Si personne n’y a joué, dites simplement qu’un nouvel empereur est monté sur le trône. Les gens le trouvent prudent, et on le voit rarement en public.
-        </p>
-      </RuleBox>
-
-      <RuleBox label="Conseil" title="Le sens des étiquettes">
-        <p>
-          Sur ce site, certains encadrés portent une étiquette pour indiquer l’origine de l’information.
-        </p>
-        <p>
-          <strong>Canon</strong> veut dire qu’elle vient des jeux vidéo.
-        </p>
-        <p>
-          <strong>Apocryphe</strong> veut dire qu’elle vient d’un texte non officiel ou d’une idée de passionnés, et que tout le monde n’est pas d’accord dessus.
-        </p>
-        <p>
-          <strong>Invention de campagne</strong> veut dire que nous l’avons imaginée. Si elle ne vous plaît pas, changez-la.
-        </p>
-      </RuleBox>
     </BookPage>
   )
 }

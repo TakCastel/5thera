@@ -10,40 +10,40 @@
     "act": "I",
     "location": "Puits-Maigre, en haut de la rue"
   },
-  "summary": "Une nuit de marche sépare le banc de Keld Orrin de la prison des personnages, et la frontière passe entre les deux. De l’autre côté, l’Empire a signé la paix avec les Hauts-Elfes. De ce côté-ci, en Lenclume, les Rougegardes ont refusé et se sont battus seuls. Deux oncles de Keld n’en sont pas revenus. Il garde l’entrée de Puits-Maigre comme son père, avec une lance et une cloche, pour une soixantaine d’habitants.\n\nCette nuit, il a vu brûler le fort. Au matin du scénario 3, des inconnus montent le sentier, des marques de fers aux poignets. Leurs crimes l’indiffèrent. Il veut savoir combien de temps il lui reste pour faire rentrer les enfants.",
-  "appearance": "Un Rougegarde maigre et tanné, la cinquantaine, les bottes ressemelées. Le bleu de son écharpe a disparu depuis longtemps. Il vous écoute de profil, un œil sur la route.",
-  "voix": "Trois mots, puis rien. Les menteurs meublent le silence et se trahissent. « Vous venez du fort. » « Hm. » « Et ceux qui ont mis le feu, ils sont loin derrière vous ? »",
+  "summary": "Keld Orrin est le guetteur de Puits-Maigre, un village rougegarde d’une soixantaine d’habitants situé à une nuit de marche de Fort Brisegrès. Il garde l’entrée du village comme son père avant lui, avec une lance et une cloche. La région de Lenclume a refusé la paix que l’Empire a signée avec les Hauts-Elfes et s’est battue seule. Deux de ses oncles y ont perdu la vie.\n\nAu scénario 3, il est la première personne que rencontrent les personnages. Il a vu brûler le fort et remarque la trace des fers à leurs poignets. Leurs crimes lui sont indifférents, mais il veut savoir combien de temps il lui reste avant l’arrivée de leurs poursuivants.",
+  "appearance": "Keld est un Rougegarde maigre d’une cinquantaine d’années, à la peau tannée et aux bottes ressemelées. Il porte une écharpe bleue presque entièrement décolorée. Il écoute ses interlocuteurs de profil, afin de surveiller la route.",
+  "voix": "Il parle par phrases de quelques mots, puis se tait et laisse les menteurs se trahir. « Et ceux qui ont mis le feu, ils sont loin derrière vous ? »",
   "personality": [
     "Taciturne et patient",
-    "imperméable aux menaces"
+    "Insensible aux menaces"
   ],
   "goals": [
-    "Garder la guerre hors du village. On ne refuse l’eau à personne, mais les querelles se règlent plus loin.",
-    "Ne rien décider de grave sans l’avis des familles."
+    "Tenir la guerre à l’écart du village. Il ne refuse d’eau à personne, mais exige que les querelles se règlent ailleurs.",
+    "Ne prendre aucune décision grave sans l’avis des familles."
   ],
   "secrets": [
-    "Il a un jour payé la paix du village en montrant aux bandits une autre route. Elle menait à un hameau, et le hameau a brûlé. Le mensonge lui est devenu insupportable, chez lui comme chez les autres. Il ne l’a jamais avoué.",
-    "Fenn, un gamin du village, s’est engagé malgré ses conseils. Le groupe trouve ce soldat blessé au scénario 2. S’il le ramène, Keld baisse sa lance et ne pose plus de questions."
+    "Il a un jour protégé le village en indiquant une autre route à des bandits. Elle menait à un hameau, qu’ils ont brûlé. Il ne l’a jamais avoué et ne supporte plus le mensonge, chez lui comme chez les autres.",
+    "Fenn, un jeune homme du village, s’est engagé comme soldat malgré ses conseils. Le groupe le trouve blessé au scénario 2. S’il le ramène, Keld abaisse sa lance et ne pose plus de questions."
   ],
   "useInPlay": [
-    "Posez une question, taisez-vous et comptez jusqu’à dix dans votre tête. Dire la vérité rapporte +2 pour le convaincre plus tard. Mentir vaut au groupe un guetteur sur le dos toute la matinée.",
-    "Trois faux marchands arrivent ensuite. Il les a laissés passer, car leur chef lui a juré avoir fui le Thalmor, le parti au pouvoir chez les Hauts-Elfes, comme d’autres exilés installés dans la région.",
-    "Pour qu’il sonne la cloche, il lui faut une certitude : Discours DD 12, ou l’avis de recherche avec son cachet, sans jet. Vingt voisins sortent avec des fourches et les lances du forgeron. Ils raccompagnent les trois hommes à la frontière, à pied, et gardent les chevaux."
+    "Lorsqu’il interroge les personnages, marquez un silence après chacune de ses questions. S’ils disent la vérité, ils obtiennent un bonus de +2 pour le convaincre plus tard. S’ils mentent, il les surveille toute la matinée.",
+    "Il laisse ensuite entrer trois faux marchands. Leur chef lui a juré avoir fui le Thalmor, la faction qui gouverne les Hauts-Elfes, comme d’autres exilés installés dans la région.",
+    "Les personnages peuvent le convaincre de sonner la cloche avec un jet de Discours DD 12, ou sans jet s’ils lui montrent l’avis de recherche et son cachet. Vingt villageois sortent alors avec des fourches et les lances du forgeron. Ils reconduisent les trois hommes à la frontière, à pied, et gardent leurs chevaux."
   ],
   "hooks": [
-    "Un groupe entré par la ruse peut se racheter en réglant un problème du village. Une mule perdue ou une dette entre voisins fera l’affaire.",
-    "La cloche aura des suites. Le soir même, Keld organise des tours de garde, car le Thalmor reviendra se venger."
+    "Si le groupe est entré par la ruse, il peut regagner la confiance de Keld en réglant un problème du village, comme une mule égarée ou une dette entre voisins.",
+    "Si la cloche a sonné, Keld organise des tours de garde le soir même, car le Thalmor reviendra se venger."
   ],
   "connections": [
     {
       "slug": "mara-lys",
-      "relation": "son poste avancé",
-      "note": "L’aubergiste voit les clients de près, lui de loin. Joss, son fils, court de l’un à l’autre."
+      "relation": "son informatrice",
+      "note": "L’aubergiste observe les voyageurs de près, tandis qu’il les surveille de loin. Joss, son fils, transmet leurs messages."
     },
     {
       "slug": "hadring",
-      "relation": "son conseiller colérique",
-      "note": "Il sait pour les lances cachées sous le charbon de la forge, et il redoute ses colères."
+      "relation": "son conseiller",
+      "note": "Il sait que le forgeron cache des lances sous le charbon de sa forge et redoute son tempérament colérique."
     }
   ],
   "tags": [
@@ -59,6 +59,6 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "S’il sonne la cloche, vingt voisins sortent et il n’y a plus de combat."
+    "note": "S’il sonne la cloche, vingt villageois sortent et le combat n’a pas lieu."
   }
 }

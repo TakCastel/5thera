@@ -11,28 +11,28 @@
     "act": "III",
     "location": "Le dépôt de Vilverin, une vieille ruine au bord d’un lac"
   },
-  "summary": "Les Ayléides, des elfes d’avant l’Empire, éclairaient leurs palais avec des cristaux. À Vilverin, au bord d’un lac de Cyrodiil, ces lampes brûlent encore, et l’Empire y entrepose ses objets dangereux. Hestor Valens garde ce dépôt depuis dix-neuf ans. Il inscrit tout dans son registre, y compris la pluie.\n\nAu scénario 11, deux lettres officielles sont arrivées. La première lui ordonne de remettre au groupe la bride, un anneau de métal indispensable à leur navire volant. La seconde lui ordonne de les renvoyer. Il a passé la nuit dans le règlement, sans réponse. Aux personnages, il va donc demander conseil.",
-  "appearance": "Un long Impérial de soixante ans, de grandes oreilles, un visage inquiet. Son uniforme est démodé et repassé à la perfection. Ses clés sont numérotées et rangées dans l’ordre.",
+  "summary": "Hestor Valens garde depuis dix-neuf ans le dépôt de Vilverin, une ruine située au bord d’un lac de Cyrodiil. Elle fut bâtie par les Ayléides, des elfes antérieurs à l’Empire, qui l’éclairaient de cristaux encore allumés aujourd’hui. L’Empire y entrepose ses objets dangereux, et Hestor consigne le moindre événement dans son registre.\n\nAu scénario 11, les personnages viennent y chercher la bride, un anneau de métal indispensable à leur navire volant. Hestor a reçu deux lettres officielles contradictoires. La première lui ordonne de la leur remettre, la seconde de les renvoyer. Incapable de déterminer laquelle est authentique, il leur demande conseil.",
+  "appearance": "Hestor est un Impérial de soixante ans, grand et maigre, aux longues oreilles et au visage inquiet. Il porte un uniforme démodé, parfaitement repassé, et des clés numérotées rangées dans l’ordre.",
   "personality": [
     "Scrupuleux et courtois",
-    "désemparé devant l’imprévu"
+    "Désemparé devant l’imprévu"
   ],
   "goals": [
-    "Obéir aux ordres, dès qu’il saura lesquels sont vrais.",
-    "Tenir un registre sans mensonge. Un faux a jadis envoyé son chef, innocent, mourir en prison."
+    "Obéir aux ordres, dès qu’il saura lesquels sont authentiques.",
+    "Tenir un registre exact. Une fausse pièce a jadis envoyé son chef, innocent, mourir en prison."
   ],
   "secrets": [
-    "La vraie lettre est de Caeso, le secrétaire de la légate Serena. L’autre est l’œuvre de Lucan Meroval, le saboteur du navire, au service du Thalmor, le parti au pouvoir chez les Hauts-Elfes.",
-    "L’écriture du faux penche vers la gauche, comme celle d’un gaucher. Cette feuille aidera le groupe à démasquer le traître."
+    "La lettre authentique vient de Caeso, le secrétaire de la légate Serena. L’autre est l’œuvre de Lucan Meroval, le saboteur du navire, au service du Thalmor, la faction qui gouverne les Hauts-Elfes.",
+    "L’écriture de la fausse lettre penche vers la gauche, comme celle d’un gaucher. Ce document aide le groupe à démasquer le saboteur."
   ],
   "useInPlay": [
-    "Il aligne les deux lettres et pose sa question : laquelle jetteriez-vous ? Laissez débattre la table. Le convaincre demande un jet de Discours DD 14. Un ordre du capitaine Olvar, obtenu au scénario 9, donne +2, et la signature de Serena aussi, si elle est leur alliée.",
-    "Persuadé, il ouvre la grille et abandonne la fausse lettre au groupe.",
-    "Entrer en cachette ou de force coûte 1 case d’horloge. Hestor porte plainte, et Caeso passe deux jours à l’apaiser."
+    "Il présente les deux lettres aux personnages et leur demande laquelle écarter. Le convaincre demande un jet de Discours DD 14. Un ordre du capitaine Olvar, obtenu au scénario 9, donne un bonus de +2, de même que la signature de Serena si elle est l’alliée du groupe.",
+    "S’il est convaincu, il ouvre la grille et remet la fausse lettre aux personnages.",
+    "Entrer en cachette ou de force coûte 1 cran. Hestor porte plainte, et Caeso doit passer deux jours à l’apaiser."
   ],
   "hooks": [
-    "« Et chez vous, qui savait que vous viendriez ? » La question lui vient en rangeant ses clés. Ne l’expliquez pas aux joueurs : la réponse est sur leur chantier.",
-    "Humilié devant ses recrues, il se souviendra du groupe le jour d’un procès, avec la date et l’heure."
+    "En rangeant ses clés, il demande aux personnages qui, chez eux, était au courant de leur venue. La question désigne le chantier, où se cache le saboteur. Laissez les joueurs en tirer la conclusion.",
+    "S’il a été humilié devant ses recrues, il témoigne contre le groupe lors d’un procès, avec la date et l’heure des faits."
   ],
   "connections": [
     {
@@ -42,13 +42,13 @@
     },
     {
       "slug": "agent-vaelor",
-      "relation": "l’auteur de ses ennuis",
-      "note": "L’espion a commandé le faux pour retarder le groupe. Hestor n’a jamais entendu ce nom."
+      "relation": "le commanditaire de la fausse lettre",
+      "note": "L’espion l’a commandée pour retarder le groupe. Hestor n’a jamais entendu son nom."
     },
     {
       "slug": "saboteur-lucan-meroval",
-      "relation": "son faussaire",
-      "note": "Lucan a lu la lettre de Caeso avant lui et envoyé aussitôt la sienne."
+      "relation": "l’auteur de la fausse lettre",
+      "note": "Lucan a lu la lettre de Caeso avant son départ et a aussitôt envoyé la sienne."
     }
   ],
   "tags": [
@@ -62,9 +62,9 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Il se bat seulement pour défendre son registre."
+    "note": "Il ne se bat que pour défendre son registre."
   },
-  "voix": "Il vouvoie jusqu’à ses recrues, et cherche appui dans les articles. « Article quatorze. Ou quinze. Asseyez-vous, je vérifie. » Laissez traîner les silences pendant qu’il tourne les pages.",
+  "voix": "Il vouvoie tout le monde, y compris ses recrues, et cherche ses réponses dans le règlement. Il laisse de longs silences pendant qu’il en tourne les pages. « Article quatorze. Ou quinze. Asseyez-vous, je vérifie. »",
   "scenarios": [
     "act-iii/dawn-of-cyrodiil"
   ]

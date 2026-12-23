@@ -11,54 +11,54 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots puis la cour"
   },
-  "summary": "Ammar est le comptable par qui tout a commencé. Dans les registres d’un marchand de Sentinelle, un grand port, il a trouvé des Hauts-Elfes prêts à payer de la ferraille au prix de l’or. C’étaient des morceaux de machines dwemers, un peuple d’ingénieurs disparu. Il a volé trois feuilles pour le prouver, mis sa belle veste et tout apporté à l’Empire. Il s’attendait à des remerciements.\n\nL’Empire venait de passer soixante ans à éviter une nouvelle guerre. Il a jeté Ammar en secret dans une prison de montagne, Fort Brisegrès. Au scénario 1, les Hauts-Elfes viennent l’y chercher, et vos joueurs le découvrent à genoux dans la cour.",
-  "appearance": "Ce Rougegarde d’une quarantaine d’années a tellement maigri que sa chemise, autrefois blanche, lui tombe des épaules. Il reste voûté comme à son bureau. Sa barbe de prisonnier le démange, et il la gratte en réfléchissant.",
-  "voix": "Très vite, avec des numéros, comme s’il dictait un compte. Il s’aperçoit trop tard qu’il a été long. « Premièrement, les caisses. Deuxièmement, qui les paie. Troisièmement… pardon, on nous tire dessus ? »",
+  "summary": "Ammar al-Rihad est le comptable dont la découverte déclenche la campagne. En tenant les registres d’un marchand de Sentinelle, un grand port, il a remarqué que des Hauts-Elfes achetaient à prix d’or des pièces de machines dwemers, l’œuvre d’un peuple d’ingénieurs disparu. Il a volé trois documents qui le prouvaient et les a remis à l’Empire.\n\nL’Empire, qui évite depuis soixante ans une nouvelle guerre contre les Hauts-Elfes, a étouffé l’affaire et l’a enfermé en secret à Fort Brisegrès. Au scénario 1, le Thalmor, la faction qui gouverne les Hauts-Elfes, attaque la prison pour s’emparer de lui. Les personnages le découvrent dans la cour, à genoux et les mains liées.",
+  "appearance": "Ammar est un Rougegarde d’une quarantaine d’années, voûté et très amaigri par la détention. Il porte une chemise autrefois blanche, devenue trop grande, et une barbe de prisonnier qu’il gratte en réfléchissant.",
+  "voix": "Ammar parle vite et numérote ses arguments comme s’il dictait un compte. Il s’interrompt lorsqu’il s’aperçoit qu’il a été trop long. « Premièrement, les caisses. Deuxièmement, qui les paie. »",
   "personality": [
     "Consciencieux",
     "Méfiant",
-    "Incapable de laisser passer une injustice"
+    "Incapable de tolérer une injustice"
   ],
   "goals": [
-    "Il cherche quelqu’un d’assez courageux pour s’opposer au Thalmor, le parti au pouvoir chez les Hauts-Elfes, et pour écouter son histoire jusqu’au bout.",
-    "Deux amis enquêtaient avec lui par lettres. Même interrogé, il ne livrera jamais leurs noms."
+    "Ammar cherche des alliés qui l’écoutent et osent s’opposer au Thalmor.",
+    "Il protège les deux amis qui enquêtaient avec lui par lettres. Même interrogé, il ne livre pas leurs noms à ses ennemis."
   ],
   "secrets": [
-    "Toutes les machines partent vers un chantier près d’Alinor, la capitale des Hauts-Elfes. Il ignore ce qu’on y construit. C’est le Numidium, un géant de métal, et vos joueurs l’apprendront à l’acte III.",
-    "Ses amis sont Celinne Fairmont, archiviste à Haltevoie, et Salim Jarin, marchand à Sentinelle. Après des mois de courrier, il ne connaît toujours pas leur visage.",
-    "Dans sa manche, il cache la moitié d’un petit bâton en os. Celui des deux amis que les joueurs iront voir possède l’autre, et les deux morceaux emboîtés prouvent qu’Ammar les envoie."
+    "Il sait que toutes les machines sont livrées sur un chantier proche d’Alinor, la capitale des Hauts-Elfes, mais ignore ce qu’on y construit. Il s’agit du Numidium, un géant de métal, ce que les personnages apprennent à l’acte III.",
+    "Ses deux amis sont Celinne Fairmont, archiviste à Haltevoie, et Salim Jarin, marchand à Sentinelle. Il ne les a jamais rencontrés.",
+    "Il cache dans sa manche la moitié d’un petit bâton en os. L’autre moitié appartient à celui des deux amis que les personnages iront voir, et les deux morceaux réunis prouvent qu’ils viennent de la part d’Ammar."
   ],
   "useInPlay": [
-    "Au scénario 1, criez son appel au secours d’une traite et coupez-vous au milieu d’un mot, quand le soldat le frappe. Laissez ensuite les joueurs décider des risques à prendre pour un inconnu.",
-    "Sauvé, il traverse les collines avec eux au scénario 2, deux côtes cassées, en demandant pardon chaque fois qu’il trébuche. Si le groupe est capturé cette nuit-là, on l’emmène, et il disparaît de l’aventure.",
-    "Au scénario 3, il raconte son histoire et donne les deux noms, puis se cache dans la caravane du marchand Ra’zzir. En son absence, la contrebandière S’rifa ou le faussaire Riven Sloane donne les noms à sa place.",
-    "Emmené par le Thalmor, il laisse tomber son morceau de bâton aux pieds des personnages."
+    "Au scénario 1, Ammar appelle les personnages à l’aide jusqu’à ce qu’un soldat le fasse taire. Laissez les joueurs décider des risques qu’ils prennent pour un inconnu.",
+    "S’il est sauvé, il accompagne le groupe au scénario 2 malgré ses deux côtes cassées. Si les personnages sont capturés cette nuit-là, le Thalmor l’emmène et il ne participe plus à l’aventure.",
+    "Au scénario 3, il raconte son histoire et donne les noms de ses deux amis, puis se cache dans la caravane du marchand Ra’zzir. En son absence, la contrebandière S’rifa ou le faussaire Riven Sloane fournit ces noms.",
+    "S’il est emmené par le Thalmor, il laisse tomber sa moitié de bâton près des personnages."
   ],
   "hooks": [
-    "Libre, il vient dîner chez l’un d’eux au scénario 15, un an plus tard, et réunit les deux moitiés du bâton sur la nappe. Il veut savoir si ses trois feuilles ont servi à quelque chose.",
-    "Prisonnier, il se tait jusqu’au bout, et sort des cachots d’Alinor à la fin de la guerre.",
-    "Délivré puis abandonné au scénario 1, il meurt dans l’écroulement du fort."
+    "S’il est libre, il dîne chez l’un des personnages au scénario 15, un an plus tard. Il y réunit les deux moitiés du bâton et demande si ses documents ont servi.",
+    "S’il est prisonnier, il garde le silence jusqu’au bout et sort des cachots d’Alinor à la fin de la guerre.",
+    "S’il est délivré puis abandonné au scénario 1, il meurt dans l’effondrement du fort."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
-      "relation": "elle veut le capturer",
-      "note": "Elle dirige l’attaque de la prison et le veut vivant, pour connaître ses complices."
+      "relation": "l’officière qui le recherche",
+      "note": "Elle dirige l’attaque de la prison et le veut vivant afin de connaître ses complices."
     },
     {
       "slug": "captain-rorik-varo",
-      "relation": "il est son prisonnier",
-      "note": "Le commandant du fort a l’ordre de le cacher, sans même l’inscrire au registre."
+      "relation": "le commandant de sa prison",
+      "note": "Varo a l’ordre de le cacher et de ne pas l’inscrire au registre."
     },
     {
       "slug": "caravan-master-razzir",
-      "relation": "il se cache dans son chariot",
-      "note": "Ra’zzir se réjouit de voyager avec un comptable, jusqu’à ce qu’Ammar demande à voir ses livres."
+      "relation": "le marchand qui peut le cacher",
+      "note": "Ra’zzir l’accueille volontiers dans sa caravane, jusqu’à ce qu’Ammar demande à examiner ses comptes."
     },
     {
       "slug": "operative-elyndor",
-      "relation": "il reconnaîtrait sa voix",
-      "note": "À Sentinelle, il a entendu cet espion du Thalmor marchander derrière une porte. Elyndor voudrait le voir disparaître."
+      "relation": "un espion qu’il peut reconnaître à sa voix",
+      "note": "À Sentinelle, Ammar l’a entendu négocier derrière une porte. Elyndor souhaite donc sa mort."
     }
   ],
   "tags": [
@@ -78,6 +78,6 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Il est très affaibli. Il n’attaque que si on lui donne une arme."
+    "note": "Il est très affaibli et n’attaque que si on lui donne une arme."
   }
 }

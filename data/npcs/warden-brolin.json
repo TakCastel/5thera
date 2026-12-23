@@ -11,46 +11,46 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots"
   },
-  "summary": "Un Nordique rêve de Sovngarde, la grande salle où les guerriers morts au combat boivent avec les héros. Brolin avait quitté Bordeciel pour la mériter. L’armée de l’Empire lui a donné un trousseau de clés et les cachots de Fort Brisegrès. Dix ans plus tard, il boit seul, vend de petits services et en veut au monde entier.\n\nLa nuit du scénario 1, les Hauts-Elfes entrent dans le fort grâce à un plan qu’il a vendu. Il vient de le comprendre. Il dévale l’escalier pour se cacher chez ses prisonniers, et les trouve dehors. Il leur ordonne de rentrer dans leur cellule, puis il leur demande de le protéger.",
-  "appearance": "Cinquante ans, un uniforme trop serré sur le ventre, un nez de buveur, une barbe en désordre. Ses genoux le font descendre en crabe. Il serre ses clés contre lui.",
-  "voix": "La menace s’effondre en route et devient une prière. « Vous, vous retournez dans… non, attendez, partez pas ! » « J’ai toujours été correct avec vous, moi, vous pouvez le dire. »",
+  "summary": "Brolin est le gardien des cachots de Fort Brisegrès, où les personnages sont emprisonnés au début de la campagne. Il avait quitté Bordeciel dans l’espoir de gagner au combat sa place à Sovngarde, l’au-delà des guerriers nordiques. L’Empire l’a affecté à la garde des prisonniers. Dix ans plus tard, il boit seul, vend de petits services et en veut au monde entier.\n\nAu scénario 1, il comprend que les Hauts-Elfes sont entrés dans le fort grâce à un plan qu’il leur a vendu. Il descend se cacher dans les cachots, ordonne aux personnages de regagner leur cellule, puis les supplie de le protéger. Ses clés ouvrent toutes les portes du fort.",
+  "appearance": "Brolin est un Nordique de cinquante ans, au nez de buveur et à la barbe en désordre, dont l’uniforme est trop serré sur le ventre. Ses genoux abîmés l’obligent à descendre les escaliers de côté. Il serre ses clés contre lui.",
+  "voix": "Il commence ses phrases par une menace et les termine par une supplication. « Vous, vous retournez dans… non, attendez, partez pas ! »",
   "personality": [
     "Mesquin et pleurnichard",
-    "prêt à suivre le premier qui promet de le protéger"
+    "Prêt à suivre le premier qui promet de le protéger"
   ],
   "goals": [
-    "Voir le jour se lever. Il échangera toutes ses clés contre un garde du corps.",
-    "Trouver un autre coupable, avant qu’on demande par où les elfes sont passés."
+    "Survivre à la nuit. Il cède toutes ses clés à quiconque le protège.",
+    "Désigner un autre coupable avant que l’on ne cherche à savoir comment les elfes sont entrés."
   ],
   "secrets": [
-    "L’acheteur du plan était un marchand elfe, charmant, très curieux du passage secret. Il s’appelait Elyndor, et il espionnait pour l’ennemi.",
-    "S’rifa, la contrebandière d’en face, lui payait son silence. Au premier retard, la panique l’a pris et il l’a livrée au capitaine."
+    "Il a vendu le plan à un marchand elfe très courtois, qui s’intéressait de près au passage secret. Il s’agissait d’Elyndor, un espion au service des assaillants.",
+    "S’rifa, la contrebandière détenue en face des personnages, payait son silence. À son premier retard, il a pris peur et l’a dénoncée au capitaine."
   ],
   "useInPlay": [
-    "Baissez les yeux dès que S’rifa parle. Un joueur demandera ce qu’il y a entre eux, et elle répondra pour lui.",
-    "Rassuré et emmené, il ouvre toutes les portes. Il finira aussi par avouer l’histoire du plan, sans qu’on la lui demande.",
-    "Dépouillé de ses clés et abandonné, il décrit les fugitifs aux Hauts-Elfes. Au scénario 3, les portraits affichés seront ressemblants.",
-    "Il s’éclipse au début du scénario 2, loin des griffes de S’rifa. S’il est accompagné du jeune blessé Quintus, il le ramène chez ses parents."
+    "Il baisse les yeux dès que S’rifa prend la parole. Si un personnage demande ce qui s’est passé entre eux, elle répond à sa place.",
+    "Si le groupe le protège et l’emmène, il ouvre toutes les portes du fort et finit par avouer de lui-même la vente du plan.",
+    "S’il est dépouillé de ses clés et abandonné, il décrit les personnages aux Hauts-Elfes. Les portraits affichés au scénario 3 sont alors ressemblants.",
+    "Il quitte le groupe au début du scénario 2, par crainte de S’rifa. Si Quintus, le jeune soldat blessé, est présent, il le ramène chez ses parents."
   ],
   "hooks": [
-    "Protégé par le groupe, il peut réapparaître à l’acte II, portier d’une maison mal famée, et rembourser sa dette par une porte laissée ouverte.",
-    "Délateur, il n’a jamais touché sa récompense. Il s’en plaint assez fort, de taverne en taverne, pour qu’on le retrouve."
+    "Si le groupe l’a protégé, il peut réapparaître à l’acte II comme portier d’une maison mal famée. Il rembourse sa dette en laissant une porte ouverte.",
+    "S’il a dénoncé les personnages, il n’a jamais touché sa récompense. Il s’en plaint de taverne en taverne, ce qui permet de le retrouver."
   ],
   "connections": [
     {
       "slug": "srifa",
-      "relation": "sa victime",
-      "note": "Il a pris son argent et l’a livrée. Il n’ose plus la regarder."
+      "relation": "il l’a dénoncée",
+      "note": "Il a pris son argent, puis l’a livrée. Il n’ose plus la regarder."
     },
     {
       "slug": "captain-rorik-varo",
       "relation": "son capitaine",
-      "note": "Varo le terrorise. Brolin connaît par cœur ses heures de ronde, pour être ailleurs."
+      "note": "Brolin le redoute et connaît par cœur ses heures de ronde afin de l’éviter."
     },
     {
       "slug": "operative-elyndor",
-      "relation": "son client le plus poli",
-      "note": "Il l’a pris pour un vrai marchand, et il a déjà dépensé l’argent."
+      "relation": "il lui a vendu le plan du fort",
+      "note": "Il l’a pris pour un véritable marchand et a déjà dépensé l’argent."
     }
   ],
   "tags": [

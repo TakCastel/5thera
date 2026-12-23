@@ -11,38 +11,38 @@
     "act": "II",
     "location": "Sur un rocher, à la sortie de l’Airain creux"
   },
-  "summary": "En Bordeciel, la neige bloque les villages tout l’hiver, et un chasseur de cerfs vend sa dernière peau en novembre. Tomas Rell a donc suivi un capitaine de mercenaires, Cassian Vel, pour une saison. C’était il y a six ans. Il râle depuis le premier jour et ne l’a jamais quitté.\n\nAu scénario 7, il guette la sortie d’une ruine, couché sur une corniche, son arc à côté de lui. Les personnages vont en ressortir avec les plans gravés d’un navire volant, et le Thalmor, le parti au pouvoir chez les Hauts-Elfes, les a commandés. Tomas espère que son capitaine parlera bien, parce qu’il n’aime pas tirer sur des gens fatigués.",
-  "appearance": "Un Nordique de trente ans, tout en longueur, avec un coup de soleil sur le nez. Sa cape a la couleur du rocher, et on le remarque trop tard. Une plume rousse signe chacune de ses flèches.",
+  "summary": "Tomas Rell est l’archer de la petite troupe de mercenaires que commande Cassian Vel. Ce chasseur de Bordeciel, sans ressources pendant l’hiver, s’était engagé pour une seule saison. Six ans plus tard, il se plaint toujours autant et n’a jamais quitté son capitaine.\n\nAu scénario 7, il surveille depuis une corniche la sortie de l’Airain creux, la ruine d’où les personnages rapportent les plans gravés d’un navire volant. Son employeur est le Thalmor, la faction qui gouverne les Hauts-Elfes. Il répugne à tirer sur des gens épuisés et espère que Cassian obtiendra la tablette par la négociation.",
+  "appearance": "Tomas est un Nordique de trente ans, grand et maigre, au nez brûlé par le soleil. Sa cape a la couleur de la roche et le rend difficile à repérer. Chacune de ses flèches porte une plume rousse.",
   "personality": [
-    "Posé sur sa corniche",
-    "grognon partout ailleurs"
+    "Calme lorsqu’il est à l’affût",
+    "Grognon le reste du temps"
   ],
   "goals": [
-    "Toucher sa part et rentrer avant la neige, parce que le toit de sa mère ne tiendra pas un hiver de plus.",
-    "Arrêter le porteur de la tablette dans les jambes, et ne tuer personne."
+    "Toucher sa part et rentrer avant la neige, car le toit de la maison de sa mère ne résistera pas à un hiver de plus.",
+    "Arrêter le porteur de la tablette en le visant aux jambes, sans tuer personne."
   ],
   "secrets": [
-    "L’ordre écrit réclame la mort des témoins. Tomas l’ignore, et son capitaine n’a pas osé le lui dire.",
-    "Un jeton de laiton, sous une pierre du sentier, lui sert à régler son tir. Un personnage qui le trouve et le déplace fait manquer la première flèche."
+    "L’ordre écrit de ses employeurs exige la mort des témoins. Tomas l’ignore, et son capitaine n’a pas osé le lui dire.",
+    "Un jeton de laiton, caché sous une pierre du sentier, lui sert de repère pour régler son tir. Si un personnage le trouve et le déplace, la première flèche manque sa cible."
   ],
   "useInPlay": [
-    "Depuis sa corniche, il oblige tout le groupe à se mettre à couvert. Au corps à corps, il lâche son arc et lève les mains.",
-    "Quand les joueurs lisent la lettre à voix haute, l’arc descend lentement. Il pose sa question de là-haut, devant tout le monde, et Cassian doit lui répondre."
+    "Depuis sa corniche, il contraint tout le groupe à se mettre à couvert. S’il est attaqué au corps à corps, il lâche son arc et se rend.",
+    "Si les personnages lisent la lettre d’ordres à voix haute, il abaisse son arc et demande publiquement des explications à Cassian, qui doit lui répondre."
   ],
   "hooks": [
-    "Épargné, il rendra un service, un seul. Une flèche à plume rousse se plantera un jour près d’un personnage, avec un message.",
-    "Au scénario 9, le Thalmor le recherche. Cassian demandera au groupe un lit pour lui et un pour Linneve, et ils finiront dans l’écurie du bastion."
+    "Si les personnages l’épargnent, il leur rend un unique service. Il l’annonce par un message attaché à une flèche à plume rousse, plantée près de l’un d’eux.",
+    "Au scénario 9, il est recherché par le Thalmor. Cassian demande au groupe d’héberger Tomas et Linneve, qui s’installent dans l’écurie du bastion."
   ],
   "connections": [
     {
       "slug": "mercenary-captain-cassian-vel",
-      "relation": "le capitaine qu’il suit partout",
-      "note": "Depuis six ans, il lui fait entièrement confiance."
+      "relation": "son capitaine",
+      "note": "Il le suit depuis six ans et lui accorde une confiance totale."
     },
     {
       "slug": "mercenary-mage-linneve",
-      "relation": "sa voisine de feu de camp",
-      "note": "Ses fumées lui gâchent chaque tir, et il s’en plaint à chaque contrat. Quand elle dort mal, il prend son tour de garde sans la réveiller."
+      "relation": "sa compagne d’armes",
+      "note": "Il se plaint à chaque contrat que ses fumées gênent son tir. Lorsqu’elle dort mal, il prend son tour de garde sans la réveiller."
     }
   ],
   "tags": [
@@ -58,7 +58,7 @@
     "degats": "1d8",
     "note": "Sur sa corniche, +2 en Garde contre les tirs. Il vise les jambes du porteur de la tablette."
   },
-  "voix": "Sa voix porte à peine et il mesure tout en pas. « Six. Le dernier boite. À quatre-vingts pas, disons. » Il se plaint du froid, des mules, du pain, et devient muet quand il bande son arc.",
+  "voix": "Il parle bas et exprime toutes les distances en pas. Il se plaint volontiers du froid, des mules et du pain, mais se tait dès qu’il bande son arc. « Six. Le dernier boite. À quatre-vingts pas, disons. »",
   "scenarios": [
     "act-ii/courtesy-of-steel",
     "act-iv/resolution-activation-or-failure"

@@ -11,57 +11,57 @@
     "act": "III",
     "location": "Cité impériale, le Front de mer"
   },
-  "summary": "On a écrit une fois le nom de Silene Noct, dans une lettre de remerciement. Le Thalmor, le parti au pouvoir chez les Hauts-Elfes, a ouvert la lettre. Elle s’est échappée par une fenêtre, et l’ami qui l’hébergeait a été tué. Voilà pourquoi elle refuse les signatures, les registres et les mercis.\n\nElle espionne pour le Collège des Murmures, une école de mages dont les chefs jurent n’avoir jamais entendu parler d’elle. Au scénario 8, un billet anonyme invite le groupe dans une gargote du Front de mer. Elle y propose son aide pour leur navire volant, contre un coup de main : au palais, un traître vend au Thalmor le nom des visiteurs.",
-  "appearance": "Petite, brune, bien en chair, trente-cinq ans. Déguisée en marchande de poisson, elle passe inaperçue. Ses gerçures sont authentiques, elle a grandi sur ces quais. Ses yeux noirs ont déjà compté les sorties.",
-  "voix": "Rapide, familière, elle passe au tutoiement sans prévenir. À l’approche d’un inconnu, elle parle recettes. « Pas ici. Tu vois le type au chapeau ? Moi non plus. On marche. Et donc, l’aneth, à la fin. »",
+  "summary": "Silene Noct est une espionne du Collège des Murmures, une école de mages dont les dirigeants nient la connaître. Son nom n’a été écrit qu’une fois, dans une lettre de remerciement que le Thalmor, la faction qui gouverne les Hauts-Elfes, a interceptée. Elle a pu s’enfuir, mais l’ami qui l’hébergeait a été tué. Elle refuse depuis toute signature, tout registre et tout remerciement.\n\nElle est l’une des alliés possibles du groupe au scénario 8, où un billet anonyme invite les personnages dans une gargote du Front de mer. Elle offre son aide pour la construction du navire volant s’ils l’aident à démasquer un traître qui vend au Thalmor le nom des visiteurs du palais.",
+  "appearance": "Silene est une Impériale de trente-cinq ans, petite, brune et bien en chair. Elle se déguise en marchande de poisson et passe inaperçue sur les quais, où elle a grandi et dont elle garde les mains gercées. Elle repère les issues dès qu’elle entre dans une pièce.",
+  "voix": "Elle parle vite, d’un ton familier, et passe au tutoiement sans prévenir. À l’approche d’un inconnu, elle se met à parler de recettes. « Tu vois le type au chapeau ? Moi non plus. On marche. Et donc, l’aneth, à la fin. »",
   "personality": [
     "Pince-sans-rire",
-    "détendue dans les pires moments"
+    "Détendue dans les situations les plus périlleuses"
   ],
   "goals": [
-    "Démasquer le vendeur de noms. Il s’agit du greffier Tullus, et elle a besoin du groupe comme appât.",
-    "Empêcher le Synode, l’école rivale, de tout garder.",
-    "Détruire le Pylône d’Aetherius, la machine de la lune, et brûler ses plans. Elle a passé sa vie à voler des choses très bien gardées, et elle sait que quelqu’un finirait par voler celle-là."
+    "Démasquer le vendeur de noms, le greffier Tullus. Elle a besoin du groupe comme appât.",
+    "Empêcher le Synode, l’école rivale, de s’approprier toutes les découvertes.",
+    "Détruire le Pylône d’Aetherius, la machine lunaire, et brûler ses plans. Elle a passé sa vie à voler des objets bien gardés et sait que celui-ci finirait par l’être."
   ],
   "secrets": [
-    "Au scénario 11, elle a compris avant tout le monde qu’un saboteur travaillait sur le navire. Elle enquête seule et n’avertit personne, car le groupe figure aussi sur sa liste de suspects.",
-    "Elle a fait disparaître des gens, avec des registres maquillés pour couvrir ses traces. Elle peut encore réciter leurs noms."
+    "Au scénario 11, elle est la première à comprendre qu’un saboteur s’en prend au navire. Elle enquête seule et n’avertit personne, car le groupe figure sur sa liste de suspects.",
+    "Elle a fait disparaître plusieurs personnes et falsifié des registres pour couvrir ses traces. Elle se rappelle tous leurs noms."
   ],
   "useInPlay": [
-    "Commandez à manger pour les joueurs, puis servez-vous dans leur assiette. Elle donne ses rendez-vous là où personne ne s’entend parler.",
-    "Ses solutions marchent, et un innocent en paie parfois le prix. Envoyez alors sa famille frapper à la porte du groupe.",
-    "Ses rondes nocturnes sur le chantier, jamais inscrites au registre, en font une coupable parfaite. Laissez les joueurs s’acharner. Elle n’a rien fait.",
-    "Au scénario 14, l’archimage ennemi ouvre un portail pour ses renforts, et elle l’attrape à mains nues pour le refermer. Annoncez clairement l’enjeu : seule, elle réussira et mourra."
+    "Elle fixe ses rendez-vous dans des lieux bruyants, où personne ne peut surprendre la conversation. Elle commande à manger pour les personnages et se sert dans leur assiette.",
+    "Ses solutions sont efficaces, mais un innocent en paie parfois le prix. Dans ce cas, la famille de la victime peut venir demander des comptes au groupe.",
+    "Ses rondes nocturnes sur le chantier, qu’elle n’inscrit jamais au registre, font d’elle une suspecte crédible au scénario 11. Elle est innocente.",
+    "Au scénario 14, l’archimage ennemi ouvre un portail pour ses renforts, et elle le saisit à mains nues pour le refermer. Annoncez clairement l’enjeu aux joueurs : si personne ne l’aide, elle réussit, mais en meurt."
   ],
   "hooks": [
-    "Une fois, elle débarrasse le groupe de ses poursuivants. Elle en reparlera souvent.",
-    "Au scénario 15, un personnage la trouve dans sa cuisine fermée à clé. Si son nom n’est écrit nulle part, elle réclame à dîner."
+    "Elle débarrasse une fois le groupe de ses poursuivants et le lui rappelle souvent par la suite.",
+    "Au scénario 15, un personnage la trouve chez lui, dans sa cuisine pourtant fermée à clé. Si son nom n’est écrit nulle part, elle réclame à dîner."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
-      "relation": "sa vieille ennemie",
-      "note": "Une expérience ratée les sépare, et chacune a sa version. La trêve du scénario 10 tient, à condition qu’elles ne s’adressent pas la parole."
+      "relation": "sa rivale de longue date",
+      "note": "Chacune tient l’autre pour responsable de l’échec d’une expérience commune. La trêve du scénario 10 dure tant qu’elles ne s’adressent pas la parole."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "son gibier",
-      "note": "Elle piste cet espion depuis des mois, dans l’espoir de remonter jusqu’à ses maîtres."
+      "relation": "l’espion qu’elle traque",
+      "note": "Elle le suit depuis des mois dans l’espoir de remonter jusqu’à ses maîtres."
     },
     {
       "slug": "mananaut-savant-irius-quill",
       "relation": "son protégé",
-      "note": "Il sème ses notes secrètes dans tous les couloirs. Elle les ramasse, les remet en place et garde sa porte la nuit."
+      "note": "Il oublie ses notes secrètes dans les couloirs. Elle les ramasse, les remet en place et garde sa porte la nuit."
     },
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "un suspect sérieux",
-      "note": "Il travaille seul à des heures impossibles et refuse d’en parler. Elle se demande si c’est lui, le saboteur."
+      "note": "Il travaille seul la nuit et refuse de s’en expliquer. Elle se demande s’il est le saboteur."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "son échec",
-      "note": "Trois mois de filature, puis le grand ennemi de la campagne l’a saluée dans la rue. Il savait depuis le début."
+      "note": "Elle a suivi l’adversaire principal de la campagne pendant trois mois. Il l’a finalement saluée dans la rue, car il connaissait sa présence depuis le début."
     }
   ],
   "tags": [
@@ -76,7 +76,7 @@
     "attaque": 13,
     "sante": 12,
     "degats": "1d8",
-    "note": "En attaque surprise, +1d6 aux dégâts. À la moitié de sa Santé, un sort d’Illusion la fait disparaître."
+    "note": "En attaque surprise, +1d6 aux dégâts. À la moitié de sa Santé, elle disparaît grâce à un sort d’Illusion."
   },
   "scenarios": [
     "act-iii/the-weight-of-thrones",

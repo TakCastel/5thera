@@ -11,41 +11,41 @@
     "act": "II",
     "location": "Porte de la grande ville (Haltevoie ou Sentinelle)"
   },
-  "summary": "Oren est greffier à la porte de la grande ville, et il a horreur des ratures. La moitié des voyageurs lui mentent, ce qui lui est égal, tant qu’ils mentent d’une traite. Un nom repris deux fois l’oblige à barrer une ligne, et là, il lève la tête, et les gardes s’approchent.\n\nOn lui avait promis un poste au palais. Il attend depuis onze ans derrière sa petite table, mal payé, et arrondit ses fins de mois. Les personnages recherchés arrivent devant lui au début du scénario 4, avec de faux noms à trouver très vite.",
-  "appearance": "Cet Impérial pâle et chauve a la quarantaine, le dos rond et les doigts noirs. Il ne montre d’ordinaire que le sommet de son crâne. Quand ses yeux apparaissent, quelqu’un a hésité.",
-  "voix": "Aucune intonation, cent fois par jour les mêmes mots. Il se réveille à la première contradiction. « Nom, métier, motif de la visite. Drapier. Tout à l’heure, vous étiez cousins. Des cousins drapiers, donc ? »",
+  "summary": "Oren Hale est le commis qui enregistre les voyageurs à la porte de la grande ville. Au début du scénario 4, il est le premier obstacle des personnages, qui sont recherchés et doivent se présenter sous de faux noms. Il se soucie peu des mensonges, mais déteste les ratures : s’il doit corriger une ligne, il examine le voyageur de plus près et les gardes s’approchent.\n\nOren attend depuis onze ans un poste au palais qu’on lui avait promis. Mal payé, il complète ses revenus en falsifiant son registre et en vendant des renseignements.",
+  "appearance": "Oren est un Impérial pâle et chauve d’une quarantaine d’années, au dos rond et aux doigts tachés d’encre. Penché sur son registre, il ne lève les yeux que lorsqu’un voyageur hésite.",
+  "voix": "Oren récite les mêmes questions d’une voix monotone et ne s’anime qu’à la première contradiction. « Nom, métier, motif de la visite. Drapier. Tout à l’heure, vous étiez cousins. »",
   "personality": [
     "Maniaque",
     "Observateur",
-    "Mesquin avec son petit pouvoir"
+    "Mesquin"
   ],
   "goals": [
-    "Une page propre et une file qui avance suffisent à son bonheur.",
-    "Il ne pardonne pas à ceux qui le contredisent devant tout le monde.",
-    "Il met de l’argent de côté pour le jour où le palais l’appellera enfin."
+    "Oren veut un registre sans rature et une file qui avance.",
+    "Il ne pardonne pas à ceux qui le contredisent en public.",
+    "Il économise en prévision de sa nomination au palais."
   ],
   "secrets": [
-    "Les mensonges payants ont un double. Sur une deuxième page, il écrit la vérité, et la met en vente.",
-    "Chaque soir, un monsieur « très bien » consulte son registre. C’est Vaelor, l’espion du Thalmor, le parti au pouvoir chez les Hauts-Elfes. Oren n’a rien deviné."
+    "Lorsqu’on le paie pour écrire un mensonge, il note la vérité sur une seconde page, qu’il met en vente.",
+    "Un visiteur distingué consulte son registre chaque soir. Il s’agit de Vaelor, un espion du Thalmor, la faction qui gouverne les Hauts-Elfes. Oren l’ignore."
   ],
   "useInPlay": [
-    "Un faux nom demande un jet de Discours DD 11. Vers Haltevoie, les papiers du faussaire Riven Sloane donnent +2.",
-    "Pour vingt septims, il écrit sous la dictée. Plus tard, le groupe peut le payer pour corriger une ligne et faire baisser l’Attention de 1, une seule fois. Ce compteur mesure les soupçons du Thalmor."
+    "Faire accepter un faux nom demande un jet de Discours DD 11. À Haltevoie, les papiers du faussaire Riven Sloane donnent un bonus de +2.",
+    "Pour vingt septims, il inscrit ce qu’on lui dicte. Plus tard, les personnages peuvent aussi le payer pour modifier une ligne, ce qui réduit l’Attention de 1, une seule fois. Ce compteur mesure les soupçons du Thalmor."
   ],
   "hooks": [
-    "Sa deuxième page coûte quarante septims, ou une bonne arme. Si le groupe ne l’a pas rachetée avant la réunion secrète du scénario 4, Vaelor l’achète et l’Attention monte de 1.",
-    "Il a un jour arraché une feuille du registre contre de l’argent. Le découvrir permettrait de le faire chanter."
+    "Oren vend sa seconde page quarante septims, ou l’échange contre une bonne arme. Si le groupe ne l’a pas rachetée avant la réunion secrète du scénario 4, Vaelor l’achète et l’Attention augmente de 1.",
+    "Il a un jour arraché une page du registre contre de l’argent. Des personnages qui le découvrent peuvent le faire chanter."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
-      "relation": "il le renseigne sans le savoir",
-      "note": "Ce lecteur attentif complimente son écriture. Oren lui garde les meilleures pages."
+      "relation": "l’espion qu’il renseigne sans le savoir",
+      "note": "Flatté par ses compliments sur son écriture, Oren lui réserve ses meilleures pages."
     },
     {
       "slug": "tavern-runner-pip",
-      "relation": "il le laisse passer",
-      "note": "Le petit coursier de l’auberge entre sans être inscrit, et raconte à qui veut le prix d’une ligne fausse."
+      "relation": "un coursier qu’il laisse passer",
+      "note": "Le garçon entre en ville sans être inscrit et indique à qui le demande le prix d’une fausse ligne."
     }
   ],
   "scenarios": [

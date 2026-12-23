@@ -11,61 +11,61 @@
     "act": "I",
     "location": "Fort Brisegrès, la cour"
   },
-  "summary": "Larethil tient toujours parole, et c’est ce qui la rend dangereuse. Cette justicière du Thalmor, le parti au pouvoir chez les Hauts-Elfes, attaque au scénario 1 la prison des personnages, Fort Brisegrès. Elle vient reprendre des papiers volés et leur voleur, Ammar al-Rihad. Elle doit aussi éliminer tous les témoins, et elle préfère ne pas y penser.\n\nLes personnages lui échappent deux fois. Ses chefs l’envoient pourrir dans un marais, au bout du continent. Quand le groupe la retrouve au scénario 11, elle est épuisée et n’a plus envie de mourir pour eux. On peut finir par en faire une alliée.",
-  "appearance": "Haute-Elfe très grande et mince, elle paraît quarante ans et en a sans doute le triple. Sa robe claire recouvre une armure dorée, impeccable même au milieu d’un incendie. Elle ajuste ses gants quand elle doute.",
-  "voix": "Des phrases courtes, exactes, avec « s’il vous plaît ». Dites-les une seule fois, sans hausser le ton, puis attendez qu’on obéisse. « Reculez, s’il vous plaît. » « J’ai dit que mes soldats ne vous feraient aucun mal. Je n’ai rien dit du plafond. »",
+  "summary": "Larethil est une justicière du Thalmor, la faction qui gouverne les Hauts-Elfes. Au scénario 1, elle conduit l’assaut contre Fort Brisegrès pour reprendre des documents volés et capturer leur voleur, Ammar al-Rihad. Elle a également reçu l’ordre d’éliminer tous les témoins, une tâche qu’elle accomplit sans l’approuver. Elle tient toujours parole, mais uniquement à la lettre.\n\nElle est la première adversaire récurrente de la campagne. Après l’évasion des personnages et l’échec de sa poursuite, ses supérieurs l’affectent dans un marais à l’autre bout du continent. Le groupe l’y retrouve au scénario 11, épuisée et peu disposée à mourir pour eux. Elle peut alors devenir une alliée.",
+  "appearance": "Larethil est une Haute-Elfe très grande et mince, qui paraît quarante ans et en a sans doute le triple. Elle porte une robe claire sur une armure dorée, impeccable même au milieu d’un incendie. Elle ajuste ses gants lorsqu’elle doute.",
+  "voix": "Elle parle par phrases courtes et précises, vouvoie tout le monde et ajoute « s’il vous plaît » à ses ordres. Elle ne les répète pas, ne hausse jamais le ton et attend d’être obéie.",
   "personality": [
     "Polie",
     "Efficace",
-    "Fidèle à sa parole, au mot près"
+    "Fidèle à la lettre de ses promesses"
   ],
   "goals": [
-    "Elle veut « le dossier », les trois feuilles d’Ammar, qui prouvent que le Thalmor construit une arme.",
-    "Ammar doit être pris vivant, avec le nom de ses complices.",
-    "Attaquer un fort de l’Empire rompt la paix. Un seul témoin bavard, et la guerre reprend.",
-    "Dans son marais, elle ne songe plus qu’à survivre et à nourrir ses deux sœurs."
+    "Récupérer le dossier, l’étui qui contient les trois documents volés par Ammar et prouve que le Thalmor construit une arme.",
+    "Capturer Ammar vivant et obtenir le nom de ses complices.",
+    "Ne laisser aucun témoin. L’attaque d’un fort impérial rompt la paix, et un seul récit suffirait à relancer la guerre.",
+    "Après sa disgrâce, survivre au marais et continuer de subvenir aux besoins de ses deux sœurs."
   ],
   "secrets": [
-    "Si l’attaque devient publique, ses chefs jureront qu’elle a agi sans ordre. Le Traité de l’Or Blanc, qui a mis fin à la Grande Guerre, interdit ce genre d’attaque.",
-    "Elle examine toujours les cachets. Si l’étui est entre ses mains, elle sait que la cire a été recollée et qu’il existe une copie.",
-    "Ses sœurs vivent de sa paie, à Alinor, leur capitale. La famille n’a rien d’autre.",
-    "L’archimage Vaelion Sul, son maître, veut effacer l’Empire de l’histoire du monde. Elle est née bien après la fondation de l’Empire, et se demande si elle existerait encore. La question lui fait trop peur pour qu’elle la pose."
+    "Si l’attaque devient publique, ses supérieurs affirmeront qu’elle a agi sans ordre. Le Traité de l’Or Blanc, qui a mis fin à la Grande Guerre, interdit ce genre d’opération.",
+    "Elle examine toujours les cachets. Si elle récupère le dossier, elle remarque que la cire a été recollée et en déduit qu’il existe une copie.",
+    "Ses deux sœurs vivent à Alinor, la capitale des Hauts-Elfes. Sa solde est le seul revenu de la famille.",
+    "Son maître, l’archimage Vaelion Sul, veut effacer l’Empire de l’histoire du monde. Larethil est née bien après la fondation de l’Empire et craint de disparaître avec lui, mais elle n’a jamais osé poser la question."
   ],
   "useInPlay": [
-    "Au scénario 1, prévenez les joueurs qu’on ne peut pas la battre. Sa première promesse est un piège. « Redescendez, mes soldats ne vous feront aucun mal, vous avez ma parole. » Elle compte sur l’écroulement du fort. Elle accepte aussi de rendre Ammar contre le dossier et les laisse sortir de la cour, avant de lancer ses hommes derrière eux.",
-    "Au scénario 2, elle veut les prendre vivants et les interroger. Le lever du jour l’arrête à la frontière de Lenclume, où les Rougegardes tueraient ses soldats.",
-    "Au scénario 11, un masque de cuivre la protège des insectes. Laissez les joueurs reconnaître sa voix et ses gants. Elle propose de partager six plaques de verre magique, trois chacun, sans combat.",
-    "Au scénario 14, si elle est repartie libre, elle garde Vaelion. Un joueur peut lui demander si elle aura une place dans le nouveau monde. Un jet de Discours DD 15 la fait partir sans se battre."
+    "Au scénario 1, prévenez les joueurs que leurs personnages ne peuvent pas la vaincre. Elle leur donne sa parole que ses soldats ne leur feront aucun mal s’ils redescendent dans les cachots, en sachant que le fort va s’effondrer. Elle accepte aussi d’échanger Ammar contre le dossier et laisse le groupe quitter la cour, puis lance ses soldats à sa poursuite.",
+    "Au scénario 2, elle cherche à capturer les personnages vivants pour les interroger. Elle renonce au lever du jour, à la frontière de Lenclume, où les Rougegardes tueraient ses soldats.",
+    "Au scénario 11, un masque de cuivre la protège des insectes. Les personnages peuvent la reconnaître à sa voix et à ses gants. Elle propose de partager sans combat six plaques de verre magique, trois pour chaque camp.",
+    "Au scénario 14, elle garde Vaelion si elle est repartie libre du marais. Un personnage peut lui demander si elle aura une place dans le nouveau monde. Un jet de Discours DD 15 réussi la convainc de partir sans se battre."
   ],
   "hooks": [
-    "Capturée au marais, elle attend la fin de la guerre dans une cellule de la légate Serena, une générale de l’Empire. Un simple garde la remplace au scénario 14.",
-    "Si elle a quitté Vaelion, elle demande une place dans le navire du retour. Un an plus tard, elle arrive à pied avec ses sœurs. Elle va témoigner sur Brisegrès, au risque d’être condamnée, et prie un personnage de l’accompagner au tribunal."
+    "Si elle est capturée au marais, elle attend la fin de la guerre dans une cellule de la légate Serena, qui commande la Légion en Cyrodiil. Un simple garde la remplace au scénario 14.",
+    "Si elle a abandonné Vaelion, elle demande une place dans le navire du retour. Un an plus tard, elle se présente à pied avec ses sœurs. Elle s’apprête à témoigner sur l’attaque de Brisegrès, au risque d’être condamnée, et prie un personnage de l’accompagner au tribunal."
   ],
   "connections": [
     {
       "slug": "ammar-al-rihad",
       "relation": "elle veut le capturer",
-      "note": "Ce comptable lui a fait traverser une province pour trois feuilles de papier."
+      "note": "Elle a traversé une province entière pour retrouver ce comptable et les trois documents qu’il a volés."
     },
     {
       "slug": "operative-elyndor",
       "relation": "il est sous ses ordres",
-      "note": "Son espion soigne ses déguisements. Elle lui demande surtout d’être à l’heure."
+      "note": "Elle tolère le goût de cet espion pour les déguisements, à condition qu’il soit ponctuel."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "son maître",
-      "note": "Il a fait sa carrière. Il ne crie jamais, et elle aimerait mieux qu’il crie."
+      "note": "Elle lui doit sa carrière. Il n’élève jamais la voix, et ce calme l’inquiète davantage que la colère."
     },
     {
       "slug": "captain-rorik-varo",
       "relation": "elle attaque son fort",
-      "note": "Pour elle, c’est un nom de plus dans un rapport."
+      "note": "Elle ne connaît de lui que le nom inscrit dans un rapport."
     },
     {
       "slug": "agent-vaelor",
       "relation": "il a pris sa suite",
-      "note": "Il lui a succédé sur la piste du groupe, avec des mots très aimables pour son travail."
+      "note": "Cet espion lui a succédé sur la piste du groupe et parle de son travail avec une amabilité appuyée."
     },
     {
       "slug": "inquisitor-syllandil",
@@ -74,8 +74,8 @@
     },
     {
       "slug": "sergeant-dalia-cassia",
-      "relation": "elle a tout vu",
-      "note": "Cette sergente de l’Empire a survécu au massacre et peut la faire condamner."
+      "relation": "témoin de l’assaut",
+      "note": "Cette sergente impériale a survécu au massacre et peut la faire condamner."
     }
   ],
   "tags": [
@@ -97,6 +97,6 @@
     "attaque": 14,
     "sante": 22,
     "degats": "1d8",
-    "note": "Deux attaques par tour. À l’acte I, elle se retire avant d’être battue."
+    "note": "Deux attaques par tour. À l’acte I, elle se retire avant d’être vaincue."
   }
 }

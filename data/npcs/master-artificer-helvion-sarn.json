@@ -11,50 +11,50 @@
     "act": "III",
     "location": "Le chantier du navire, dans la cave du bastion"
   },
-  "summary": "Il y a douze ans, on a demandé à Helvion Sarn d’approuver une pompe de mine. Il était pressé, il a signé sans la contrôler, et elle a tué deux hommes. Cet artificier, un constructeur de machines magiques, vérifie désormais chaque vis trois fois, en commençant par son propre travail.\n\nSon école de mages, le Synode, l’envoie au scénario 11 réparer le navire volant du groupe, dans une cave géante, sous le bastion. Il prédit une catastrophe tous les matins. Il embarque quand même, pour être sur place le jour où elle arrivera, et c’est lui qui sortira dans le vide au bout d’une corde.",
-  "appearance": "Cinquante-cinq ans, une carrure de forgeron, le dos déjà rond. Sa barbe grise a été raccourcie au couteau et son tablier de cuir porte des trous de brûlure. L’huile lui monte jusqu’aux coudes.",
+  "summary": "Helvion Sarn est maître artificier, c’est-à-dire constructeur de machines magiques, au service du Synode, une école de mages. Il y a douze ans, il a approuvé une pompe de mine sans la contrôler, et deux hommes en sont morts. Depuis, il vérifie chaque pièce trois fois, à commencer par les siennes.\n\nAu scénario 11, le Synode l’envoie réparer le navire volant du groupe, dans une vaste cave située sous le bastion. Il y prédit chaque matin une catastrophe, et son comportement en fait un suspect lorsque des sabotages sont découverts. Il embarque ensuite avec les personnages, et c’est lui qui sort réparer la coque pendant la traversée.",
+  "appearance": "Helvion est un Impérial de cinquante-cinq ans, bâti comme un forgeron, au dos déjà voûté. Il porte une barbe grise taillée au couteau et un tablier de cuir percé de brûlures. Ses bras sont couverts d’huile jusqu’aux coudes.",
   "personality": [
     "Bourru et inquiet",
-    "brave, et persuadé du contraire"
+    "Courageux, mais persuadé du contraire"
   ],
   "goals": [
     "Empêcher le cœur, l’énorme pierre d’éthérium qui porte le navire, de s’emballer en plein ciel.",
-    "Ramener chaque passager. Il refuse d’avoir une troisième mort sur la conscience."
+    "Ramener chaque passager vivant. Il refuse d’avoir une troisième mort sur la conscience."
   ],
   "secrets": [
-    "Le journal des Dwemers, ces ingénieurs disparus, contient onze avertissements dans ses marges : dans le Vide, le chant du cœur attire des créatures. Helvion a demandé aux traducteurs de les sauter, par peur d’une annulation. Il l’avoue à table au scénario 12, trop tard pour faire demi-tour.",
-    "Il redescend la nuit défaire le travail des autres et le recommencer. Il préfère passer pour le saboteur que de reconnaître cette manie."
+    "Le journal des Dwemers, un peuple disparu d’ingénieurs, contient onze avertissements dans ses marges : dans le Vide, le chant du cœur attire des créatures. Craignant que le voyage ne soit annulé, Helvion a demandé aux traducteurs de les omettre. Il l’avoue au cours d’un repas, au scénario 12, lorsqu’il est trop tard pour faire demi-tour.",
+    "Il revient chaque nuit défaire et refaire le travail des autres ouvriers. Il préfère passer pour le saboteur plutôt que de reconnaître cette manie."
   ],
   "useInPlay": [
-    "Laissez-le devenir le suspect principal du scénario 11. Il est innocent, et droitier. Faites-lui signer un reçu sous les yeux des joueurs, car leur coupable est gaucher.",
-    "À bord, offrez-lui un moment drôle avec un personnage. Il lui donne sa propre couverture, par exemple, puis lui reproche de l’avoir mal pliée. Vos joueurs serreront plus fort la corde du scénario 12.",
-    "Le jour où il demande de l’aide, marquez un silence. Il n’en demande jamais.",
-    "Si l’envoyé Vedran n’est pas du voyage, c’est Helvion qui glisse au bord du cratère au scénario 13."
+    "Au scénario 11, il constitue le principal suspect du sabotage. Il est pourtant innocent, et droitier, alors que le coupable est gaucher. Les personnages peuvent le remarquer lorsqu’il signe un reçu devant eux.",
+    "À bord, prévoyez une scène légère qui le rapproche d’un personnage. Il peut par exemple lui donner sa propre couverture, puis lui reprocher de l’avoir mal pliée. Les joueurs seront ainsi plus attachés à lui lorsqu’il sortira au bout d’une corde, au scénario 12.",
+    "Helvion ne demande jamais d’aide. S’il le fait, la situation est grave, et les personnages qui le connaissent le comprennent.",
+    "Si l’envoyé Vedran ne participe pas au voyage, c’est Helvion qui glisse au bord du cratère au scénario 13."
   ],
   "hooks": [
-    "Le Synode garde sous scellés un outil dwemer dont il a besoin. Il le réclame depuis des semaines, et le groupe peut s’en charger à sa place.",
-    "Au scénario 15, il gardera la machine de la lune si un joueur le lui demande et lui promet une relève."
+    "Le Synode conserve sous scellés un outil dwemer dont il a besoin. Il le réclame en vain depuis des semaines, et les personnages peuvent s’en charger à sa place.",
+    "Au scénario 15, il accepte de garder la machine lunaire si un personnage le lui demande et lui promet une relève."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
-      "relation": "sa patronne",
-      "note": "Il admire ses règlements et la redoute un peu. Elle aussi a perdu deux personnes dans un accident. Chacun connaît l’histoire de l’autre, et aucun n’ose en parler."
+      "relation": "sa supérieure",
+      "note": "Il admire ses règlements et la redoute un peu. Elle a elle aussi perdu deux personnes dans un accident. Chacun connaît l’histoire de l’autre, mais ils n’en parlent pas."
     },
     {
       "slug": "mananaut-savant-irius-quill",
-      "relation": "son savant préféré",
-      "note": "Quand une panne lui résiste, il monte la raconter à Irius. À deux, ils trouvent souvent la solution."
+      "relation": "son plus proche collaborateur",
+      "note": "Lorsqu’une panne lui résiste, il va l’exposer à Irius. Ils trouvent souvent la solution ensemble."
     },
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "sa principale suspecte",
-      "note": "L’espionne rôde la nuit dans la cale sans dire pourquoi, et il se demande si c’est elle, le saboteur."
+      "note": "L’espionne rôde la nuit dans la cale sans s’expliquer, et il se demande si elle est responsable des sabotages."
     },
     {
       "slug": "saboteur-lucan-meroval",
-      "relation": "le collègue attentionné",
-      "note": "Lucan prend chaque matin des nouvelles de son dos. Il sabote aussi les pièces que Helvion remontera l’après-midi."
+      "relation": "un collègue attentionné",
+      "note": "Lucan s’enquiert chaque matin de son dos. Il sabote aussi les pièces qu’Helvion remontera l’après-midi."
     }
   ],
   "tags": [
@@ -64,7 +64,7 @@
     "Artisanat",
     "Équipage"
   ],
-  "voix": "Il grogne, il compte, et le mot « normalement » trahit ses doutes. « Trois tours. Pas quatre, à quatre ça casse. Laissez, je le fais. » La peur le rend très pratique : il demande alors où sont les gants, ou qui a fermé la réserve.",
+  "voix": "Il bougonne, compte à voix haute et emploie le mot « normalement » lorsqu’il doute. La peur le rend très pratique : il demande alors où sont les gants, ou qui a fermé la réserve. « Trois tours. Pas quatre, à quatre ça casse. »",
   "scenarios": [
     "act-iii/dawn-of-cyrodiil",
     "act-iii/course-to-the-stars",

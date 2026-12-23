@@ -12,59 +12,59 @@
     "act": "III",
     "location": "Cité impériale, antichambre de la légate"
   },
-  "summary": "Pour Caeso, une chose n’existe vraiment qu’une fois écrite au propre. Il est le secrétaire de la légate Serena Aquilios, une générale de la Légion, l’armée de l’Empire. Au scénario 8, les personnages s’assoient devant son bureau avec les plans d’un navire volant, et il ne sait pas quoi mettre en face de leurs noms. Sa liste indique « évadé ».\n\nAprès la bataille du scénario 9, il s’installe au bastion, la forteresse où l’on construit leur navire. Il embauche les ouvriers, commande les vivres et remplit les formulaires. C’est lui qui a baptisé l’Espoir de Cyrodiil, parce qu’une case était vide. Il continue de tout raconter à la légate, et comme il s’attache au groupe, chaque lettre lui coûte un peu plus.",
-  "appearance": "Mince, la quarantaine, il porte un uniforme gris usé aux coudes et un registre sous le bras. Les cernes lui descendent jusqu’aux joues. Sa plume reste souvent en l’air au-dessus de la page.",
-  "voix": "Jouez-le embarrassé. Il commence par une excuse, se corrige, recompte, puis demande aux personnages de l’aider à rédiger. « Pardon. Votre ami m’a dit jeudi, et vous me dites mardi. Enfin, il a dit “vers jeudi”. Qu’est-ce que j’écris ? »",
+  "summary": "Caeso Vibius est le secrétaire de la légate Serena Aquilios, une générale de la Légion, l’armée de l’Empire. Au scénario 8, il reçoit les personnages dans l’antichambre du palais et consigne leurs déclarations avant toute audience.\n\nAprès la bataille du scénario 9, il devient l’intendant du bastion, la forteresse où l’on construit le navire volant des personnages. Il y embauche les ouvriers, commande les vivres et tient les registres. C’est lui qui a donné son nom à l’Espoir de Cyrodiil, pour remplir un formulaire. Il rend compte de tout à la légate, bien que cette surveillance le mette mal à l’aise à mesure qu’il s’attache au groupe.",
+  "appearance": "Caeso est un Impérial mince d’une quarantaine d’années, aux yeux très cernés. Il porte un uniforme gris usé aux coudes et garde toujours un registre sous le bras.",
+  "voix": "Caeso est embarrassé et pointilleux. Il s’excuse avant de parler, se corrige, puis demande à ses interlocuteurs de l’aider à formuler ce qu’il doit écrire. « Pardon. Votre ami m’a dit jeudi, et vous me dites mardi. Qu’est-ce que j’écris ? »",
   "personality": [
     "Scrupuleux",
-    "Gentil, même quand on crie",
-    "Vite dépassé par les choses impossibles à classer"
+    "Bienveillant",
+    "Désemparé devant ce qu’il ne peut pas classer"
   ],
   "goals": [
-    "Au scénario 8, il voudrait garder les plans secrets jusqu’au vote du Conseil des Anciens, qui gouverne avec l’empereur et menace de les confisquer.",
-    "Les rivaux de la légate guettent son premier faux pas. Il relit donc tout ce qu’elle signe.",
-    "Dès le scénario 10, il ne pense qu’à la date du départ. La route de la lune s’ouvre un seul soir par mois."
+    "Au scénario 8, il cherche à garder les plans du navire secrets jusqu’au vote du Conseil des Anciens, qui gouverne avec l’empereur et menace de les confisquer.",
+    "Il relit tout ce que signe la légate, car ses rivaux guettent la moindre erreur.",
+    "À partir du scénario 10, il veille à ce que le navire soit prêt à temps. La route de la lune ne s’ouvre qu’un soir par mois."
   ],
   "secrets": [
-    "Un traître du palais vend le nom des visiteurs au Thalmor, le parti au pouvoir chez les Hauts-Elfes. Une seule autre personne possède la clé de son bureau, le greffier Tullus Adrio, son ami, avec qui il déjeune chaque semaine. Caeso le sait et refuse d’y penser.",
-    "Son tiroir contient la feuille d’arrestation de S’rifa, une contrebandière évadée de la même prison que le groupe."
+    "Un traître du palais vend le nom des visiteurs au Thalmor, la faction qui gouverne les Hauts-Elfes. La seule autre personne à posséder la clé du bureau de Caeso est son ami, le greffier Tullus Adrio. Caeso le sait, mais refuse d’en tirer la conclusion.",
+    "Son tiroir contient le mandat d’arrêt de S’rifa, une contrebandière évadée de la même prison que le groupe."
   ],
   "useInPlay": [
-    "Au scénario 8, interrogez les joueurs à tour de rôle et interdisez aux autres de corriger. Caeso note les réponses, compare et s’excuse à chaque contradiction. La légate lira tout.",
-    "S’rifa peut réclamer sa feuille au groupe. La voler demande un jet de Vol à la tire DD 13. Si les personnages lui ont dit la vérité, ils n’ont qu’à la demander.",
-    "Au conseil de guerre du scénario 10, il lit les questions de Serena en rougissant, si elle n’est pas là, et répond en son nom.",
-    "Au scénario 11, le saboteur du navire se révèle être Lucan Meroval, embauché par ses soins et dans les règles. Il voudrait encore une erreur, et il cherche laquelle dans son registre."
+    "Au scénario 8, Caeso interroge les personnages l’un après l’autre. Posez vos questions à chaque joueur sans laisser les autres le corriger. Caeso relève les contradictions et les transmet à la légate, qui lit tout.",
+    "S’rifa peut demander au groupe de récupérer son mandat. Le voler demande un jet de Vol à la tire DD 13. Si les personnages ont dit la vérité à Caeso, il leur suffit de le demander.",
+    "Au conseil de guerre du scénario 10, si Serena est absente, il pose ses questions et répond en son nom.",
+    "Au scénario 11, le saboteur du navire se révèle être Lucan Meroval, que Caeso a embauché dans les règles. Il refuse d’abord d’y croire et cherche une erreur dans son registre."
   ],
   "hooks": [
-    "Demandez aux joueurs, quand il embarque les voyageurs au scénario 12, ce qu’ils lui répondent. Il n’arrive pas à cocher le dernier nom.",
-    "Un groupe qui se moque de l’Empire devant lui subira tous les règlements, un par un, avec ses excuses.",
-    "Si Serena est leur alliée, les personnages lui doivent un rapport par semaine. Il leur rend visite au scénario 15 avec la liste des absents et une pile de papier blanc."
+    "Au scénario 12, Caeso fait l’appel des voyageurs au moment de l’embarquement et hésite à cocher le dernier nom. Laissez les joueurs lui répondre.",
+    "Si les personnages se moquent de l’Empire devant lui, il leur applique tous les règlements à la lettre.",
+    "Si Serena est leur alliée, les personnages lui doivent un rapport par semaine. Au scénario 15, Caeso leur rend visite avec la liste des absents et de quoi rédiger le dernier."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
-      "relation": "il travaille pour elle",
-      "note": "Depuis onze ans, elle dicte trois mots secs et il en tire une lettre polie."
+      "relation": "sa supérieure",
+      "note": "Il met en forme son courrier depuis onze ans."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "il se méfie de lui",
-      "note": "Il n’a jamais rencontré l’espion lancé sur le groupe, seulement son écriture, très soignée, sur des messages interceptés."
+      "relation": "un espion dont il se méfie",
+      "note": "Il ne l’a jamais rencontré et ne connaît de lui que son écriture très soignée, relevée sur des messages interceptés."
     },
     {
       "slug": "councilor-vicentius-daro",
-      "relation": "il répond à ses questions",
-      "note": "Le rival de la légate prend souvent des nouvelles d’elle. Caeso lui répond aimablement et note les questions."
+      "relation": "un conseiller qui l’interroge",
+      "note": "Le rival de la légate prend souvent de ses nouvelles auprès de lui. Caeso lui répond poliment et rapporte ses questions à Serena."
     },
     {
       "slug": "saboteur-lucan-meroval",
-      "relation": "il l’a embauché",
-      "note": "Il avait écrit deux fois à ses anciens patrons. Lucan ouvrait le courrier du chantier et a répondu lui-même, les deux fois."
+      "relation": "un ouvrier qu’il a embauché",
+      "note": "Caeso avait écrit deux fois à ses anciens employeurs. Lucan, qui ouvrait le courrier du chantier, a répondu lui-même les deux fois."
     },
     {
       "slug": "vault-warden-hestor-valens",
-      "relation": "il lui envoie des ordres",
-      "note": "Au scénario 11, ce gardien d’un dépôt impérial reçoit l’ordre de Caeso et une fausse lettre qui dit le contraire."
+      "relation": "un gardien à qui il envoie ses ordres",
+      "note": "Au scénario 11, ce gardien d’un dépôt impérial reçoit à la fois l’ordre de Caeso et une fausse lettre qui le contredit."
     }
   ],
   "tags": [

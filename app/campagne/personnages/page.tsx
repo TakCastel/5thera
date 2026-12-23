@@ -14,19 +14,15 @@ export default async function Page() {
       <Hero
         art="personnages"
         eyebrow="Maître du jeu"
-        title="Les gens que vous allez jouer"
-        subtitle="Il y a une contrebandière qui ne dit jamais « je », et un forgeron qui cache des lances sous son charbon. Ils ont tous une vie et des ennuis avant de rencontrer vos joueurs."
+        title="Les personnages non joueurs"
+        subtitle="Alliés, adversaires et témoins de la campagne, présentés dans l’ordre des actes où les personnages les rencontrent."
       />
       <div className="content">
         <p>
-          Dans un jeu de rôle, chaque joueur tient un seul personnage, et vous tenez tous les autres. On les appelle les
-          personnages non joueurs, ou PNJ. Chacun a sa fiche ici. Elle vous dit ce que cette personne veut, ce qu’elle
-          cache, et comment lui prêter votre voix. Comme il y a des secrets partout, gardez cette page pour vous.
+          Ce chapitre décrit les personnages non joueurs, ou PNJ, que le maître du jeu interprète pendant la campagne. Chaque entrée présente la place du personnage dans l’histoire, son apparence, la façon de l’interpréter, ses objectifs, ses secrets et ses relations avec les autres PNJ. Ces informations sont réservées au maître du jeu.
         </p>
         <p>
-          Avant une séance, lisez seulement les fiches des gens que le groupe va croiser, et choisissez pour chacun une
-          chose à jouer, par exemple une façon de parler ou un geste. Ils sont rangés dans l’acte où les joueurs les
-          rencontrent. Beaucoup reviennent plus tard, et ils se souviennent de la façon dont on les a traités.
+          Les PNJ sont classés selon l’acte où ils apparaissent pour la première fois. Beaucoup reviennent dans les scénarios suivants, et leur attitude dépend alors de la manière dont les personnages les ont traités. Avant chaque partie, consultez les entrées de ceux qui figurent dans le scénario.
         </p>
       </div>
       {ACTS.map((act) => (

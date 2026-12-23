@@ -12,43 +12,43 @@
     "act": "III",
     "location": "Cité impériale, salle des Sceaux"
   },
-  "summary": "Certains soirs d’hiver, l’odeur des cheminées rappelle à Daro un quartier en flammes. Il était enfant, à la fin de la Grande Guerre contre les Hauts-Elfes, et la foule brûlait les maisons sous ses fenêtres. Il siège aujourd’hui au Conseil des Anciens, qui gouverne l’Empire avec l’empereur, et il a juré que cela ne recommencerait pas. Tous les mensonges lui semblent bons pour ça.\n\nAu scénario 8, il propose aux personnages de les aider à construire leur navire volant. Il respectera leur accord aussi longtemps que l’affaire restera secrète.",
-  "appearance": "Rond, rose, environ soixante-dix ans, il porte la robe pourpre et choisit toujours la meilleure chaise. On dirait un grand-père en visite.",
-  "voix": "Il parle avec lenteur et remplit les assiettes. Une question gênante lui rappelle aussitôt une recette. « Goûtez ces poires, elles viennent de chez ma sœur. Je disais donc que je n’ai jamais reçu de lettre à ce sujet. »",
+  "summary": "Vicentius Daro siège au Conseil des Anciens, qui gouverne l’Empire avec l’empereur. Enfant, il a vu la foule incendier les maisons de son quartier à la fin de la Grande Guerre contre les Hauts-Elfes. Il est prêt à tous les mensonges pour empêcher un nouveau conflit.\n\nAu scénario 8, il propose aux personnages de financer la construction de leur navire volant. C’est un allié puissant, mais il ne respecte l’accord qu’aussi longtemps que l’affaire reste secrète.",
+  "appearance": "Daro est un Impérial rond et rose d’environ soixante-dix ans, vêtu de la robe pourpre des conseillers. Il a l’allure d’un grand-père bienveillant et choisit toujours la meilleure chaise.",
+  "voix": "Daro parle lentement et sert à manger à ses invités. Lorsqu’une question le gêne, il change de sujet et vante l’un des plats. « Goûtez ces poires. Je disais donc que je n’ai jamais reçu de lettre à ce sujet. »",
   "personality": [
     "Affable",
     "Patient",
     "Impitoyable avec ses adversaires"
   ],
   "goals": [
-    "Il veut une capitale tranquille, y compris quand elle devrait avoir peur.",
-    "La tablette dwemer du groupe, gravée des plans du navire, doit dormir dans son coffre.",
-    "Il se servirait volontiers des personnages contre la légate Serena Aquilios, sa rivale au palais."
+    "Daro veut maintenir le calme dans la capitale, même lorsqu’un danger réel la menace.",
+    "Il veut mettre dans son coffre la tablette dwemer du groupe, sur laquelle sont gravés les plans du navire.",
+    "Il cherche à utiliser les personnages contre la légate Serena Aquilios, sa rivale au palais."
   ],
   "secrets": [
-    "C’est lui qui a fait emprisonner Ammar al-Rihad, venu prouver que les Hauts-Elfes préparaient une arme. Sa lettre au capitaine Varo en est la seule trace. Interrogé, il l’avoue. « C’était un homme en prison ou une guerre. »",
-    "Le récit officiel de l’incendie de Fort Brisegrès vient aussi de lui. Il a fait chercher le nom d’Ammar parmi les survivants.",
-    "Quand la guerre éclate au scénario 9, il comprend ce que son silence a coûté, et ne le confie à personne."
+    "C’est lui qui a fait emprisonner Ammar al-Rihad, venu prouver que les Hauts-Elfes préparaient une arme. Sa lettre au capitaine Varo en est la seule trace. S’il est interrogé à ce sujet, il l’avoue. « C’était un homme en prison ou une guerre. »",
+    "Il est l’auteur du récit officiel de l’incendie de Fort Brisegrès et a fait chercher le nom d’Ammar parmi les survivants.",
+    "Lorsque la guerre éclate au scénario 9, il comprend les conséquences de son silence, mais n’en parle à personne."
   ],
   "useInPlay": [
-    "Au scénario 8, le Conseil doit voter la confiscation des plans, et c’est lui qui l’a réclamée. Il offre donc de retirer sa propre menace. Si un joueur le remarque, il ressert une poire. Il ajoute de l’or, ses archives et un vieil arsenal pour le chantier, contre la tablette ou le journal des ingénieurs.",
-    "Si les personnages sortent sa lettre à Varo, posez la main à plat sur la table et ne la bougez plus. Contre elle, il signe sans jet.",
-    "Au scénario 10, il s’excuse par écrit de manquer le conseil de guerre et demande qu’on cache le géant de métal au peuple."
+    "Au scénario 8, le Conseil doit voter la confiscation des plans, à la demande de Daro lui-même. Son offre consiste donc en partie à retirer sa propre menace, ce qu’il évite de confirmer si un personnage le remarque. Il y ajoute de l’or, l’accès à ses archives et un ancien arsenal pour le chantier. En échange, il exige la tablette ou le journal des ingénieurs.",
+    "Si les personnages lui montrent sa lettre à Varo, il perd son assurance et signe l’accord sans jet afin de la récupérer.",
+    "Au scénario 10, il s’excuse par écrit de ne pas assister au conseil de guerre et demande que l’existence du géant de métal soit cachée au peuple."
   ],
   "hooks": [
-    "Un scandale public exigerait un héros ou un coupable. Il connaît déjà le nom des personnages.",
-    "Au scénario 15, s’ils ont gardé le secret, il leur rend leur bien dans un joli coffret. S’ils ont parlé, il ne les a jamais vus."
+    "En cas de scandale public, Daro cherche un héros à célébrer ou un coupable à désigner, et songe d’abord aux personnages.",
+    "Au scénario 15, si les personnages ont gardé le secret, il leur restitue ce qu’ils lui avaient remis. S’ils ont parlé, il nie les avoir rencontrés."
   ],
   "connections": [
     {
       "slug": "aide-caeso-vibius",
-      "relation": "il l’interroge souvent",
-      "note": "Il croit soutirer des renseignements à ce secrétaire timide, qui les transmet tous à Serena."
+      "relation": "un secrétaire qu’il interroge souvent",
+      "note": "Il croit obtenir de lui des renseignements, alors que Caeso rapporte toutes ses questions à Serena."
     },
     {
       "slug": "legate-serena-aquilios",
-      "relation": "ils sont rivaux",
-      "note": "Il lui a dit un jour qu’elle était honnête, et que c’était un danger pour l’Empire."
+      "relation": "sa rivale",
+      "note": "Il considère son honnêteté comme un danger pour l’Empire."
     }
   ],
   "tags": [

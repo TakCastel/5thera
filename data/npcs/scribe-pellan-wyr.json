@@ -11,40 +11,40 @@
     "act": "II",
     "location": "Les archives de Haltevoie"
   },
-  "summary": "Neuf rayons. Pellan Wyr les a comptés deux fois, le matin où il a trouvé ses livres marqués « réservé », dans la salle qu’il range depuis l’âge de dix-sept ans. On lui a conseillé de rentrer chez lui. Il a d’abord recopié tous les titres.\n\nCe scribe des archives de Haltevoie, une des deux villes possibles de l’acte II, raconte son malheur au premier venu. Les personnages le croisent au scénario 4, pendant qu’ils cherchent sa patronne, Celinne Fairmont. Offrez-lui une oreille compatissante et il livre une piste que le Thalmor croyait bien cachée.",
-  "appearance": "Un Breton de trente ans, interminable, le nez pointu, les cheveux dans les yeux. Ses manches brunes sont noires d’encre jusqu’au coude. Ses doigts pianotent sur les tables, les murs et la sacoche de rouleaux qui lui bat la hanche.",
-  "voix": "Une indignation de bibliothécaire, avec les cotes. « Neuf rayons ! Et pas dans l’ordre, en plus. Ils ont mélangé la mécanique avec l’astronomie. » Il regarde derrière lui avant chaque nom propre.",
+  "summary": "Pellan Wyr est scribe aux archives de Haltevoie, l’une des deux villes possibles de l’acte II, et l’assistant de l’archiviste Celinne Fairmont. Il y travaille depuis l’âge de dix-sept ans. Un matin, il a trouvé neuf rayons interdits d’accès et on lui a conseillé de rentrer chez lui. Il a recopié tous les titres avant de partir.\n\nLes personnages le rencontrent au scénario 4, alors qu’ils cherchent Celinne. Il se plaint de cette fermeture à qui veut l’entendre et peut leur révéler quels sujets le Thalmor, la faction qui gouverne les Hauts-Elfes, tente de dissimuler.",
+  "appearance": "Pellan est un Breton de trente ans, très grand, au nez pointu et aux cheveux tombant sur les yeux. Ses manches brunes sont tachées d’encre jusqu’au coude. Il pianote sans cesse sur les tables, les murs et la sacoche de rouleaux qu’il porte à la hanche.",
+  "voix": "Il s’indigne avec une précision d’archiviste et regarde derrière lui avant de prononcer un nom propre. « Neuf rayons ! Et pas dans l’ordre, en plus. Ils ont mélangé la mécanique avec l’astronomie. »",
   "personality": [
     "Plaintif et exact",
-    "amoureux de ses étagères"
+    "Très attaché à ses archives"
   ],
   "goals": [
     "Garder son poste, le seul métier qu’il connaisse.",
-    "Récupérer ses rayons et les ranger comme avant."
+    "Récupérer les neuf rayons et les remettre en ordre."
   ],
   "secrets": [
-    "L’ordre d’interdiction portait trois plumes autour d’un œil, l’emblème secret du Thalmor, le parti au pouvoir chez les Hauts-Elfes. Le groupe connaît ce dessin depuis l’acte I.",
-    "Sa liste est complète. Les ouvrages interdits traitent des lunes, ou des machines des Dwemers, les ingénieurs disparus."
+    "L’ordre d’interdiction portait trois plumes autour d’un œil, l’emblème secret du Thalmor. Le groupe connaît ce cachet depuis l’acte I.",
+    "Sa liste est complète. Tous les ouvrages interdits traitent des lunes ou des machines des Dwemers, un peuple disparu d’ingénieurs."
   ],
   "useInPlay": [
-    "Un jet de Discours DD 10 et un peu de compassion lui délient la langue.",
-    "Que viennent faire les lunes là-dedans ? Il l’ignore, et cela l’exaspère. La réponse arrive au scénario 6 : le Thalmor veut aller sur Masser, la grande lune.",
-    "Si le groupe a choisi Sentinelle, il ne le rencontrera pas."
+    "Les personnages peuvent obtenir son témoignage en lui montrant de la compassion et en réussissant un jet de Discours DD 10.",
+    "Il ne comprend pas pourquoi des ouvrages sur les lunes ont été interdits. Les personnages l’apprennent au scénario 6 : le Thalmor veut atteindre Masser, la grande lune.",
+    "Le groupe ne le rencontre pas s’il a choisi Sentinelle."
   ],
   "hooks": [
-    "Contre une promesse de protection, il remet une copie de l’ordre.",
-    "Une fois, il peut égarer exprès un papier sur les personnages. L’Attention, le compteur des recherches ennemies, baisse de 1. Il demande au groupe de n’en parler à personne, surtout pas à sa patronne."
+    "Contre une promesse de protection, il remet aux personnages une copie de l’ordre.",
+    "Une fois, il peut égarer volontairement un document qui les concerne, ce qui réduit l’Attention, le compteur des recherches ennemies, de 1. Il leur demande de n’en parler à personne, et surtout pas à Celinne."
   ],
   "connections": [
     {
       "slug": "archivist-celinne-fairmont",
-      "relation": "sa patronne",
-      "note": "Elle travaille de plus en plus tard et ne lui dit pas pourquoi. Il lui laisse une lampe garnie."
+      "relation": "sa supérieure",
+      "note": "Elle travaille de plus en plus tard sans lui dire pourquoi. Il lui laisse chaque soir une lampe garnie."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "l’inconnu de cette nuit-là",
-      "note": "L’espion se tenait entre les rayons pendant qu’on les fermait. Pellan l’a vu et s’est caché."
+      "relation": "un inconnu aperçu aux archives",
+      "note": "L’espion se tenait entre les rayons la nuit de leur fermeture. Pellan l’a vu et s’est caché."
     }
   ],
   "scenarios": [

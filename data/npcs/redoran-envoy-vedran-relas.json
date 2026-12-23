@@ -12,42 +12,42 @@
     "act": "III",
     "location": "Cité impériale, le quartier des délégations étrangères"
   },
-  "summary": "En Morrowind, la cendre du Mont Écarlate tombe encore certains jours, et l’on demande conseil à ses ancêtres avant de signer un traité. Vedran Relas vient de là. Cet ambassadeur elfe noir représente la maison Redoran, une des grandes familles du pays, et il gèle depuis son arrivée à la Cité impériale.\n\nLes Dwemers, le peuple disparu des ingénieurs, vivaient sous ses montagnes. Il réclame donc sa part de leurs machines. Au scénario 8, il devient un des cinq alliés possibles du groupe, contre une copie de leur journal, au grand déplaisir de l’Empire. Si l’accord tient jusqu’au scénario 11, il embarque, parce qu’il a promis à sa fille de marcher sur la lune au nom des siens.",
-  "appearance": "Grand, sec, d’âge mûr, une ancienne brûlure sur la joue. Il garde son manteau de cuir à l’intérieur, par-dessus de la soie. Sa bague porte l’emblème de sa Maison, et son dos ne touche jamais un dossier.",
-  "voix": "Des phrases complètes, une voix profonde, une politesse qui réchauffe peu à peu. « Je vous remercie de me recevoir. Me permettez-vous de garder mon manteau ? On meurt de froid, dans cette ville. »",
+  "summary": "Vedran Relas est l’ambassadeur de la maison Redoran, l’une des grandes familles de Morrowind, à la Cité impériale. Les Dwemers, un peuple disparu d’ingénieurs, vivaient sous les montagnes de son pays, et il revendique à ce titre une part de leurs machines.\n\nIl est l’un des cinq alliés possibles du groupe au scénario 8. Il offre son soutien contre une copie du journal des Dwemers, un accord auquel l’Empire est hostile. Si l’alliance tient jusqu’au scénario 11, il embarque avec les personnages, car il a promis à sa fille de marcher sur la lune au nom de leur peuple.",
+  "appearance": "Vedran est un Elfe noir d’âge mûr, grand et sec, dont la joue porte une ancienne brûlure. Il garde son manteau de cuir à l’intérieur, par-dessus des vêtements de soie, car il souffre du froid. Sa bague porte l’emblème de sa Maison. Assis, il ne s’appuie jamais au dossier de son siège.",
+  "voix": "Il parle d’une voix profonde, par phrases complètes, avec une politesse qui devient peu à peu plus chaleureuse. « Je vous remercie de me recevoir. Me permettez-vous de garder mon manteau ? »",
   "personality": [
     "Digne jusqu’à l’imprudence",
-    "fidèle à sa parole, et pointilleux sur la vôtre"
+    "Fidèle à sa parole, et exigeant quant à celle des autres"
   ],
   "goals": [
-    "Relever une Maison sur le déclin, et léguer un nom honorable à sa fille.",
-    "Disputer l’héritage des Dwemers à l’Empire comme au Thalmor, le parti au pouvoir chez les Hauts-Elfes.",
-    "À partir du scénario 10, rapporter chez lui les débris du Numidium, le géant de métal forgé autrefois sous ses montagnes."
+    "Relever une Maison en déclin et léguer un nom honorable à sa fille.",
+    "Disputer l’héritage des Dwemers à l’Empire comme au Thalmor, la faction qui gouverne les Hauts-Elfes.",
+    "À partir du scénario 10, rapporter en Morrowind les débris du Numidium, le géant de métal forgé autrefois sous ses montagnes."
   ],
   "secrets": [
-    "Ses passeurs sortent des machines dwemers de l’Empire par Cheydinhal, déclarées comme ferraille.",
-    "Les anciens lui ont laissé une dernière chance. S’il rentre les mains vides, sa carrière s’arrête. Demandez-lui pourquoi il insiste, et il le reconnaîtra."
+    "Ses passeurs sortent des machines dwemers de l’Empire par Cheydinhal, où elles sont déclarées comme ferraille.",
+    "Les anciens de sa Maison lui ont accordé une dernière chance. S’il rentre les mains vides, sa carrière est terminée. Il le reconnaît si on lui demande la raison de son insistance."
   ],
   "useInPlay": [
-    "Mentir l’offenserait. Il répond, ou il annonce qu’il ne répondra pas. Avertissez aussi les joueurs qu’il numérote les pages : s’il en manque, il les réclamera devant toute la table au scénario 10.",
-    "Vos joueurs ne devinent pas ce que construit le Thalmor ? Vedran a reconnu un genou et un coude dans les listes de livraison. Il n’ose pas l’écrire à ses anciens sans preuve.",
-    "Au scénario 13, il gravit une crête de la lune d’un pas de cérémonie, glisse, refuse une main tendue et s’envole au-dessus du cratère. Il n’appelle pas. Les joueurs ont un instant pour réagir."
+    "Il ne ment pas : il répond aux questions ou annonce qu’il ne répondra pas. Avertissez les joueurs qu’il numérote les pages de la copie. S’il en manque, il les réclame devant tous les participants à la réunion du scénario 10.",
+    "Il peut mettre les joueurs sur la voie s’ils ne devinent pas ce que construit le Thalmor. Il a reconnu un genou et un coude dans les listes de livraison, mais n’ose pas l’écrire à ses anciens sans preuve.",
+    "Au scénario 13, il gravit une crête lunaire d’un pas solennel, glisse, refuse la main qu’on lui tend et dérive au-dessus du cratère sans appeler à l’aide. Les personnages n’ont qu’un instant pour réagir."
   ],
   "hooks": [
-    "Sauvé, il prend au scénario 15 le siège de gardien de la machine si un personnage le lui demande.",
-    "Perdu, il a eu le temps de lancer sa bague au groupe. Quelqu’un devra frapper à la porte de sa fille.",
-    "Pendant la traversée, il cherche un volontaire pour écrire le vrai récit du voyage, erreurs comprises, à l’intention de cette même fille. Notez qui promet."
+    "S’il a été sauvé, il accepte au scénario 15 de devenir le gardien de la machine lunaire si un personnage le lui demande.",
+    "S’il disparaît dans le cratère, il a le temps de lancer sa bague au groupe. Il revient alors aux personnages d’annoncer sa mort à sa fille.",
+    "Pendant la traversée, il cherche un volontaire pour écrire à l’intention de sa fille un récit fidèle du voyage, erreurs comprises. Notez le nom du personnage qui s’y engage."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
-      "relation": "une adversaire de qualité",
-      "note": "La générale impériale arrêtera quiconque lui remet une copie du journal. Il la trouve remarquablement franche."
+      "relation": "une adversaire estimée",
+      "note": "La légate impériale arrêtera quiconque lui remet une copie du journal. Il apprécie sa franchise."
     },
     {
       "slug": "guide-yara-stonepath",
-      "relation": "une recrue convoitée",
-      "note": "Des voyageurs lui ont vanté cette guide de montagne, présente à l’acte II. Il lui destine une offre d’emploi."
+      "relation": "il souhaite l’engager",
+      "note": "Des voyageurs lui ont vanté les mérites de cette guide de montagne, présente à l’acte II."
     }
   ],
   "tags": [
@@ -62,7 +62,7 @@
     "attaque": 14,
     "sante": 22,
     "degats": "1d8",
-    "note": "Deux attaques par tour. Un adversaire à terre n’a rien à craindre de lui."
+    "note": "Deux attaques par tour. Il ne frappe jamais un adversaire à terre."
   },
   "scenarios": [
     "act-iii/the-weight-of-thrones",
