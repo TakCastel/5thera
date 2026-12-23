@@ -6,6 +6,7 @@ import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
 import { Choix } from '@/components/Choix'
+import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPage } from '@/components/ScenarioPage'
@@ -96,6 +97,7 @@ export default function Page() {
             voix calmes leur répondent, dans la langue des Hauts-Elfes.
           </p>
         </ALire>
+        <Plan id="act-i/prison-escape" cle="cachots" />
         <p>
           Le choc a abîmé les murs, et les grilles bougent quand on les secoue. Dans la cellule d’en face, une prisonnière a
           remarqué la même chose. <Pnj slug="srifa">S’rifa</Pnj> est une Khajiite, une femme-chat maigre au pelage gris. Elle dit toujours « S’rifa » au lieu de dire « je ».
@@ -189,6 +191,8 @@ export default function Page() {
           remarque pour l’instant.
         </p>
 
+        <Plan id="act-i/prison-escape" cle="fort" />
+        <Plan id="act-i/prison-escape" cle="etage" />
         <BookHeading>Une lueur au fond des casiers</BookHeading>
         <p>
           Un banc barre la porte. Derrière, la <Pnj slug="sergeant-dalia-cassia">sergente Dalia Cassia</Pnj> tient son épée à
@@ -334,6 +338,7 @@ export default function Page() {
             vous regarde.
           </p>
         </ALire>
+        <Plan id="act-i/prison-escape" cle="cour" />
         <p>
           « Des prisonniers, dit Larethil à ses soldats. On m’avait dit que le sous-sol était réglé. » Puis, au groupe : « J’ai
           ce que je suis venue chercher. Rentrez vous mettre à l’abri. Personne ne vous fera de mal. »

@@ -1,4 +1,5 @@
-"""python3 scripts/plans/dessiner.py [numéro ...] : dessine les plans dans public/assets/plans et leur légende dans data/plans.json."""
+"""python3 scripts/plans/dessiner.py [numéro ...] : dessine les plans de chaque scène dans public/assets/plans."""
+import fcntl
 import glob
 import importlib.util
 import json
@@ -11,7 +12,6 @@ SORTIE = os.path.join(RACINE, 'public', 'assets', 'plans')
 INDEX = os.path.join(RACINE, 'data', 'plans.json')
 sys.path.insert(0, ICI)
 os.makedirs(SORTIE, exist_ok=True)
-index = json.load(open(INDEX)) if os.path.exists(INDEX) else {}
 
 for f in sorted(glob.glob(os.path.join(ICI, 'plan_*.py'))):
     num = os.path.basename(f)[5:-3]
@@ -20,29 +20,22 @@ for f in sorted(glob.glob(os.path.join(ICI, 'plan_*.py'))):
     spec = importlib.util.spec_from_file_location('plan_' + num, f)
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
-    for joueurs in (False, True):
-        with open(os.path.join(SORTIE, f'{m.ID}{"-joueurs" if joueurs else ""}.svg'), 'w') as s:
-            s.write(m.c.svg(joueurs))
-    vues = []
-    if hasattr(m, 'SCHEMA'):
-        for joueurs in (False, True):
-            with open(os.path.join(SORTIE, f'{m.ID}-schema{"-joueurs" if joueurs else ""}.svg'), 'w') as s:
-                s.write(m.SCHEMA(joueurs))
-    for i, v in enumerate(getattr(m, 'VUES', []), 1):
-        titre, phrase, cadre, nums = v[:4]
-        mj = len(v) > 4 and v[4]
-        for joueurs in (False, True):
-            if joueurs and mj:
-                continue
-            with open(os.path.join(SORTIE, f'{m.ID}-v{i}{"-joueurs" if joueurs else ""}.svg'), 'w') as s:
-                s.write(getattr(m, 'CARTES', {}).get(i, m.c).vue(*cadre, joueurs))
-        vues.append({'titre': titre, 'phrase': phrase, 'nums': [str(n) for n in nums], 'mj': bool(mj)})
-    index[m.ID.replace('--', '/')] = {
-        'titre': m.c.titre,
-        'legende': [{'n': str(n), 'nom': nom, 'texte': t, 'mj': bool(mj)} for n, nom, t, mj in m.LEGENDE],
-        **({'signes': m.SIGNES} if hasattr(m, 'SIGNES') else {}),
-        **({'schema': m.CIRCULER} if hasattr(m, 'SCHEMA') else {}),
-        **({'vues': vues} if vues else {}),
-    }
-    print(num, m.c.titre)
-json.dump(dict(sorted(index.items())), open(INDEX, 'w'), ensure_ascii=False, indent=2)
+    for vieux in glob.glob(os.path.join(SORTIE, m.ID + '[-.]*')):
+        if not vieux.startswith(os.path.join(SORTIE, m.ID + '-enigmes')):
+            os.remove(vieux)
+    fiche = {}
+    for p in m.PLANS:
+        k = p['carte']
+        cadre = p.get('cadre', (0, 0, k.W, k.H))
+        mj = bool(p.get('mj'))
+        a, b = k.vue(*cadre), k.vue(*cadre, True)
+        open(os.path.join(SORTIE, f"{m.ID}-{p['cle']}.svg"), 'w').write(a)
+        if not mj and a != b:
+            open(os.path.join(SORTIE, f"{m.ID}-{p['cle']}-joueurs.svg"), 'w').write(b)
+        fiche[p['cle']] = {'titre': p['titre'], 'phrase': p['phrase'], 'l': round((cadre[2] - cadre[0]) * 40), 'h': round((cadre[3] - cadre[1]) * 40), 'joueurs': 'aucun' if mj else 'autre' if a != b else 'meme'}
+    with open(INDEX + '.verrou', 'w') as v:
+        fcntl.flock(v, fcntl.LOCK_EX)
+        index = json.load(open(INDEX)) if os.path.exists(INDEX) else {}
+        index[m.ID.replace('--', '/')] = fiche
+        json.dump(dict(sorted(index.items())), open(INDEX, 'w'), ensure_ascii=False, indent=2)
+    print(num, ', '.join(fiche))

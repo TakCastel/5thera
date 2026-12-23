@@ -1,103 +1,33 @@
 {
   "act-i/prison-escape": {
-    "titre": "Fort Brisegrès",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "Les cachots",
-        "texte": "La partie commence ici. Six cellules le long d’un couloir, et un escalier qui monte vers la cour.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "La salle des casiers",
-        "texte": "Les affaires confisquées, le dossier secret et l’espion Elyndor. La sergente Dalia garde la porte.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "L’infirmerie",
-        "texte": "Elle brûle. Le jeune Quintus est coincé sous une poutre.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "Le bureau du capitaine",
-        "texte": "Varo y brûle ses papiers. La tour s’effondre au quatrième cran.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "La cour",
-        "texte": "On y passe forcément pour sortir. Larethil y tient Ammar prisonnier.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "Les écuries",
-        "texte": "Elles brûlent. On peut lâcher les chevaux au milieu des elfes.",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "L’escalier des remparts",
-        "texte": "La sortie rapide, sous les flèches.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "La poterne",
-        "texte": "La sortie discrète. Il faut une clé et un peu de temps.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "La porte nord",
-        "texte": "Elyndor est le seul à la connaître.",
-        "mj": true
-      }
-    ],
-    "signes": "Les pastilles rouges sont les ennemis. T : soldat du Thalmor. L : Larethil. E : Elyndor.",
-    "schema": "Les personnages partent des cachots, tout en bas du fort. Quel que soit leur chemin, ils finissent par traverser la cour.",
-    "vues": [
-      {
-        "titre": "Au sous-sol",
-        "phrase": "Les personnages se réveillent dans ces cellules.",
-        "nums": [
-          "1"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Au premier étage",
-        "phrase": "On y monte depuis la cour. Chaque porte cache une scène.",
-        "nums": [
-          "2",
-          "3"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Au bout du couloir",
-        "phrase": "La tour sud est la suite du même couloir.",
-        "nums": [
-          "4"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Au rez-de-chaussée",
-        "phrase": "Les deux escaliers sont en haut à gauche. Les sorties sont marquées par des flèches.",
-        "nums": [
-          "5",
-          "6",
-          "7",
-          "8",
-          "9"
-        ],
-        "mj": false
-      }
-    ]
+    "cachots": {
+      "titre": "Les cachots",
+      "phrase": "Les deux rangées de cellules se font face. Le seul escalier monte vers la cour.",
+      "l": 520,
+      "h": 440,
+      "joueurs": "autre"
+    },
+    "fort": {
+      "titre": "Fort Brisegrès vu du ciel",
+      "phrase": "Les cachots sont sous le logis. Les casiers et l’infirmerie sont à l’étage, et un couloir les relie à la tour sud.",
+      "l": 680,
+      "h": 680,
+      "joueurs": "autre"
+    },
+    "etage": {
+      "titre": "L’étage du logis",
+      "phrase": "On arrive par l’escalier, en haut. Les casiers et l’infirmerie se font face, et le couloir finit chez Varo.",
+      "l": 588,
+      "h": 680,
+      "joueurs": "autre"
+    },
+    "cour": {
+      "titre": "La cour",
+      "phrase": "Le groupe arrive par l’arcade, à gauche. Toutes les sorties sont de l’autre côté des soldats.",
+      "l": 640,
+      "h": 620,
+      "joueurs": "autre"
+    }
   },
   "act-i/the-pursuit": {
     "titre": "Du fort à Puits-Maigre",
