@@ -8,7 +8,7 @@ import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPage } from '@/components/ScenarioPage'
 
-export const metadata: Metadata = { title: 'L’Airain creux' }
+export const metadata: Metadata = { title: 'Au cœur de l’Airain creux' }
 
 export default function Page() {
   return (

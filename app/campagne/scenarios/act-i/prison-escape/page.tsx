@@ -9,7 +9,7 @@ import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPage } from '@/components/ScenarioPage'
 
-export const metadata: Metadata = { title: 'L’Évasion du fort en flammes' }
+export const metadata: Metadata = { title: 'La Nuit où Brisegrès brûla' }
 
 export default function Page() {
   return (

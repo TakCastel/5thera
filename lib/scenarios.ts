@@ -12,28 +12,28 @@ export interface Scenario {
 export type ActId = 'act-i' | 'act-ii' | 'act-iii' | 'act-iv'
 
 export const ACTS: readonly { id: ActId; roman: string; title: string; pitch: string }[] = [
-  { id: 'act-i', roman: 'I', title: "L'Évasion du crépuscule", pitch: 'Des prisonniers que personne ne devait revoir vivants.' },
-  { id: 'act-ii', roman: 'II', title: "La Conspiration de l'aube", pitch: 'Une enquête à travers Tamriel, sur la piste du Thalmor.' },
-  { id: 'act-iii', roman: 'III', title: "L'Ombre du Numidium", pitch: "Le conflit éclate au grand jour, et le ciel s'ouvre." },
-  { id: 'act-iv', roman: 'IV', title: 'Le Bastion des étoiles', pitch: 'Au-delà de Nirn, là où les cartes s’arrêtent.' }
+  { id: 'act-i', roman: 'I', title: "L'Évasion du crépuscule", pitch: 'Des prisonniers échappent au massacre d’un fort et découvrent pourquoi on veut les faire taire.' },
+  { id: 'act-ii', roman: 'II', title: "La Conspiration de l'aube", pitch: 'Une carte volée les mène jusqu’à une ruine que le Thalmor cherche aussi.' },
+  { id: 'act-iii', roman: 'III', title: "L'Ombre du Numidium", pitch: 'La guerre éclate, un colosse se met en marche, et il faut construire un navire pour la lune.' },
+  { id: 'act-iv', roman: 'IV', title: 'Le Bastion des étoiles', pitch: 'Sur Masser, une machine très ancienne peut encore sauver le monde.' }
 ]
 
 export const SCENARIOS: readonly Scenario[] = [
-  { id: 'act-i/prison-escape', num: 1, act: 'act-i', title: 'La Nuit sans témoins', pitch: 'Le fort s’écroule autour de vos cellules, et quelqu’un tient à ce que personne n’en sorte.', duree: '3 à 4 h' },
-  { id: 'act-i/the-pursuit', num: 2, act: 'act-i', title: 'Les Collines qui chassent', pitch: 'Quatre heures de nuit, trois routes possibles, et des sifflets qui se rapprochent.', duree: '3 h' },
-  { id: 'act-i/the-refuge', num: 3, act: 'act-i', title: 'Le Maigre Refuge', pitch: 'Un village méfiant, trois heures de répit, et vos têtes mises à prix sur le panneau.', duree: '3 h' },
-  { id: 'act-ii/city-of-paper-and-quiet-knives', num: 4, act: 'act-ii', title: 'La Ville de papier et de couteaux', pitch: 'Une grande ville, un contact à convaincre, et des gens très polis qui posent les mêmes questions que vous.', duree: '4 h' },
-  { id: 'act-ii/quiet-work-and-sharp-teeth', num: 5, act: 'act-ii', title: 'Travail discret, dents longues', pitch: 'Trois services à rendre sans bruit, et peu de jours avant que d’autres ne prennent la route.', duree: '3 à 4 h' },
-  { id: 'act-ii/the-hollow-brass', num: 6, act: 'act-ii', title: "L'Airain creux", pitch: 'Sous la montagne, une machine joue trois notes depuis des siècles. Elle attend une réponse.', duree: '4 h' },
-  { id: 'act-ii/courtesy-of-steel', num: 7, act: 'act-ii', title: "La Politesse de l'acier", pitch: 'Un capitaine courtois vous attend à la sortie. Il a un marché, et un ordre qu’il tait.', duree: '3 h' },
-  { id: 'act-iii/the-weight-of-thrones', num: 8, act: 'act-iii', title: 'Le Poids des trônes', pitch: 'Cinq puissants veulent la même découverte. Il reste deux jours pour choisir à qui la devoir.', duree: '4 h' },
-  { id: 'act-iii/storm-over-cyrodiil', num: 9, act: 'act-iii', title: 'Tempête sur Cyrodiil', pitch: 'La flotte aldmeri attaque Anvil, et ses meilleurs soldats tournent le dos à la bataille.', duree: '4 h' },
-  { id: 'act-iii/the-rumor-of-walk-brass', num: 10, act: 'act-iii', title: 'La Rumeur de Marche-Airain', pitch: 'Une même nuit, deux souvenirs, et la preuve des deux au matin.', duree: '4 h' },
-  { id: 'act-iii/dawn-of-cyrodiil', num: 11, act: 'act-iii', title: "L'Espoir de Cyrodiil", pitch: 'Trois pièces à rapporter avant la nouvelle lune, et quelqu’un du chantier abîme le vaisseau dans votre dos.', duree: '4 h' },
-  { id: 'act-iii/course-to-the-stars', num: 12, act: 'act-iii', title: 'Cap sur les étoiles', pitch: 'Un navire volant rapiécé quitte Nirn en pleine tempête. Dans le Vide, quelque chose a remarqué l’équipage.', duree: '4 h' },
-  { id: 'act-iv/ash-under-a-blue-world', num: 13, act: 'act-iv', title: 'Cendres sous un monde bleu', pitch: 'Premiers pas sur Masser : l’air est compté, et la seule qui connaisse les lieux est morte depuis des siècles.', duree: '4 h' },
-  { id: 'act-iv/the-aetherius-pylon', num: 14, act: 'act-iv', title: "Le Pylône d'Aetherius", pitch: 'Une machine à éveiller, un ennemi qui la veut aussi, et trop peu de mains pour tout faire à la fois.', duree: '4 à 5 h' },
-  { id: 'act-iv/resolution-activation-or-failure', num: 15, act: 'act-iv', title: 'Le Dernier Choix', pitch: 'L’aube approche. Il reste une décision à prendre, et chacun en connaît le prix.', duree: '4 h' }
+  { id: 'act-i/prison-escape', num: 1, act: 'act-i', title: 'La Nuit où Brisegrès brûla', pitch: 'Vous êtes enfermés dans les cachots d’un fort impérial la nuit où le Thalmor vient y tuer tous les témoins.', duree: '3 à 4 h' },
+  { id: 'act-i/the-pursuit', num: 2, act: 'act-i', title: 'Chasse dans les collines', pitch: 'Les soldats qui ont brûlé le fort vous poursuivent dans la montagne, et la frontière est encore loin.', duree: '3 h' },
+  { id: 'act-i/the-refuge', num: 3, act: 'act-i', title: 'Refuge au Seau percé', pitch: 'Un village de caravaniers accepte de vous nourrir quelques heures pendant que l’ennemi approche, déguisé en marchand.', duree: '3 h' },
+  { id: 'act-ii/city-of-paper-and-quiet-knives', num: 4, act: 'act-ii', title: 'Murmures dans la grande ville', pitch: 'Une seule personne en ville sait lire la carte que vous transportez, et les espions du Thalmor la surveillent déjà.', duree: '4 h' },
+  { id: 'act-ii/quiet-work-and-sharp-teeth', num: 5, act: 'act-ii', title: 'Les Ombres de la Lanterne sourde', pitch: 'Trois affaires louches peuvent vous mener à la ruine que tout le monde cherche, mais vous n’aurez pas le temps de les régler toutes.', duree: '3 à 4 h' },
+  { id: 'act-ii/the-hollow-brass', num: 6, act: 'act-ii', title: 'Au cœur de l’Airain creux', pitch: 'Une ruine dwemer dort sous la montagne depuis des siècles, et ses machines écoutent chacun de vos pas.', duree: '4 h' },
+  { id: 'act-ii/courtesy-of-steel', num: 7, act: 'act-ii', title: 'Embuscade sous la falaise', pitch: 'Un capitaine mercenaire vous attend à la sortie de la ruine pour vous acheter ce que vous y avez trouvé.', duree: '3 h' },
+  { id: 'act-iii/the-weight-of-thrones', num: 8, act: 'act-iii', title: 'Intrigues à la Tour d’Or Blanc', pitch: 'Cinq puissants de l’Empire veulent vous aider à construire un navire capable d’atteindre la lune, et chacun a son prix.', duree: '4 h' },
+  { id: 'act-iii/storm-over-cyrodiil', num: 9, act: 'act-iii', title: 'Tempête sur Cyrodiil', pitch: 'La flotte des Hauts-Elfes attaque le port d’Anvil, où se cache la pierre qui fera voler votre navire.', duree: '4 h' },
+  { id: 'act-iii/the-rumor-of-walk-brass', num: 10, act: 'act-iii', title: 'La Marche du colosse d’airain', pitch: 'Un géant de métal traverse la campagne, et ceux qui l’ont croisé se souviennent de deux nuits à la fois.', duree: '4 h' },
+  { id: 'act-iii/dawn-of-cyrodiil', num: 11, act: 'act-iii', title: 'L’Espoir de Cyrodiil', pitch: 'Vous avez trois semaines pour finir un navire volant, alors qu’un traître travaille sur votre chantier.', duree: '4 h' },
+  { id: 'act-iii/course-to-the-stars', num: 12, act: 'act-iii', title: 'Cap sur les étoiles', pitch: 'Votre navire quitte le monde une nuit de tempête et s’enfonce dans un vide où quelque chose vous a entendus.', duree: '4 h' },
+  { id: 'act-iv/ash-under-a-blue-world', num: 13, act: 'act-iv', title: 'Premiers pas sur la lune rouge', pitch: 'Vous marchez sur Masser avec une lanterne d’air pour toute réserve, à la recherche d’une machine oubliée.', duree: '4 h' },
+  { id: 'act-iv/the-aetherius-pylon', num: 14, act: 'act-iv', title: 'La Lumière du Pylône', pitch: 'Vous avez trouvé la machine qui peut arrêter le colosse, mais l’archimage Vaelion Sul est venu vous la reprendre.', duree: '4 à 5 h' },
+  { id: 'act-iv/resolution-activation-or-failure', num: 15, act: 'act-iv', title: 'Le Prix de l’aube', pitch: 'Il vous reste une nuit sur la lune pour sauver le monde d’en bas et décider qui en paiera le prix.', duree: '4 h' }
 ]
 
 export const scenarioHref = (id: string) => `/campagne/scenarios/${id}`
