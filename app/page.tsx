@@ -12,7 +12,7 @@ export default function Page() {
         art="home"
         eyebrow="Jeu de rôle dans l’univers des Elder Scrolls"
         title="Au-delà de Nirn"
-        subtitle="Une campagne qui commence au fond d’une prison et qui vous emmènera très loin de chez vous."
+        subtitle="Ce soir, vous dormez en prison. Un jour, vous marcherez sur la lune."
       />
 
       <div className="mb-10 flex flex-wrap gap-3">
@@ -27,7 +27,7 @@ export default function Page() {
         </Link>
       </div>
 
-      <ALire>
+      <ALire titre="La première nuit">
         <p>
           Au début, vous comptiez les jours en faisant des marques sur le mur. Puis vous avez été malade, vous en avez
           raté quelques-uns, et vous avez laissé tomber. On vous donne une soupe le matin et du pain le soir, quand le
@@ -39,15 +39,15 @@ export default function Page() {
         </p>
       </ALire>
 
-      <BookSection title="De quoi ça parle">
+      <BookSection title="Ce qui vous attend">
         <p>
-          « Au-delà de Nirn » est un jeu de rôle qui se passe dans le monde des jeux vidéo The Elder Scrolls, celui de Skyrim. On y joue à plusieurs autour d’une table, avec des dés et des feuilles de personnage. Vous n’avez pas besoin de connaître les jeux vidéo.
+          Cette nuit, des soldats attaquent le fort où vous êtes enfermé. Ils tuent tous ceux qu’ils croisent, et vous, vous vous enfuyez. Seulement, vous avez vu leurs visages. À partir de maintenant, on vous cherche partout.
         </p>
         <p>
-          Au début de l’histoire, vos personnages sont en prison. Une nuit, le fort est attaqué et ils en profitent pour s’évader. En s’enfuyant, ils découvrent un secret que des gens très puissants voulaient cacher. À partir de là, on les cherche partout.
+          Vous vous cacherez dans un village au bord du désert, où l’on peint des yeux bleus au-dessus des portes. Vous descendrez dans une ruine qui fredonne toute seule depuis des milliers d’années. Vous mangerez du pain chaud sur un quai, un matin, juste avant que l’horizon se remplisse de voiles. Et quand il n’y aura plus un seul endroit où fuir, il restera la lune.
         </p>
         <p>
-          Pour s’en sortir, ils devront traverser des villages perdus, explorer des ruines pleines de vieilles machines et se retrouver au milieu d’une guerre. Et à la fin, ils iront sur la lune. Pour de vrai.
+          « Au-delà de Nirn » est une campagne de jeu de rôle. On y joue à plusieurs autour d’une table, avec des dés, dans le monde des jeux vidéo The Elder Scrolls, celui de Skyrim. Vous n’avez pas besoin de les connaître.
         </p>
       </BookSection>
 

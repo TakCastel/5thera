@@ -4,8 +4,7 @@ import { ConditionalLayout } from '@/components/ConditionalLayout'
 
 export const metadata: Metadata = {
   title: { default: 'Au-delà de Nirn, campagne Elder Scrolls', template: '%s, Au-delà de Nirn' },
-  description:
-    'Une campagne de jeu de rôle dans l’univers des Elder Scrolls : règles légères, 15 scénarios, 45 PNJ et un créateur de personnage.'
+  description: 'Ce soir, vous dormez en prison. Un jour, vous marcherez sur la lune. Une campagne de jeu de rôle dans l’univers des Elder Scrolls.'
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
