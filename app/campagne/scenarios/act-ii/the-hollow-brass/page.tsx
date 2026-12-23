@@ -47,19 +47,17 @@ export default function Page() {
         <p>
           Le Thalmor cherche la tablette parce qu’elle donne la route de Masser, et le cristal parce qu’il ouvre la machine qui
           se trouve là-haut. L’archimage Vaelion Sul, l’elfe qui a signé la troisième feuille du dossier, a besoin des deux.
-          Vous seul le savez. Les joueurs comprendront ici que le Thalmor veut aller sur la lune, et ils n’apprendront pourquoi
+          Vous seul le savez pour l’instant. Les joueurs comprendront ici que le Thalmor veut aller sur la lune, et ils n’apprendront pourquoi
           qu’à l’acte III.
         </p>
         <p>
-          Comme il se méfiait des pièges, le Thalmor a d’abord envoyé trois bergers de la région, engagés comme guides et bien
-          payés, pour voir ce qui leur arriverait. Ils sont descendus il y a une dizaine de jours et aucun n’est remonté. Le
+          Comme il se méfiait des pièges, le Thalmor a d’abord envoyé trois bergers de la région, engagés comme guides contre la promesse d’une belle somme, pour voir ce qui leur arriverait. Ils sont descendus il y a une dizaine de jours et aucun n’est remonté. Le
           premier est mort dans le couloir piégé. Le deuxième est mort devant une porte, un peu plus loin. Le troisième est
           encore vivant, enfermé dans une salle dont il ne peut pas ouvrir la porte. Les personnages vont trouver les trois l’un
           après l’autre, et ce que ces hommes ont laissé derrière eux les aidera à résoudre les énigmes.
         </p>
         <p>
-          C’est le grand donjon de la campagne, alors prévoyez du papier pour que les joueurs puissent dessiner ce qu’ils
-          voient. Aucune énigme ne peut bloquer la partie. Pour chacune, vous trouverez ce que l’on voit en entrant, la
+          C’est le grand donjon de la campagne, alors prévoyez du papier pour que les joueurs puissent dessiner ce qu’ils voient. Vous trouverez aussi, un peu plus bas, une feuille qui représente les quatre premières énigmes, avec une version sans les solutions à poser sur la table. Aucune énigme ne peut bloquer la partie. Pour chacune, vous trouverez ce que l’on voit en entrant, la
           solution, les indices à donner si les joueurs hésitent, puis ce qui arrive quand on se trompe ou quand on force.
         </p>
 
@@ -89,16 +87,15 @@ export default function Page() {
 
       <BookSection title="Le dernier bivouac avant le puits">
         <p>
-          La ruine est à deux jours de marche de la ville. Le premier soir, le groupe a déjà dépassé la borne sept, et il campe
+          La ruine est à deux jours de marche de la ville que le groupe vient de quitter, Haltevoie ou Sentinelle selon votre partie. Le premier soir, le groupe a déjà dépassé la borne sept, et il campe
           sur le vieux chemin des mines. Il reste une demi-journée de montée vers le nord. Commencez la séance autour de ce feu,
           parce que la soirée permet de présenter la guide, de faire le point sur les préparatifs et de glisser l’indice de la
           dernière énigme.
         </p>
         <p>
           La guide s’appelle <Pnj slug="guide-yara-stonepath">Yara Stonepath</Pnj>. C’est la personne que leur contact en ville
-          leur a conseillée. Cette Rougegarde d’une cinquantaine d’années, petite et sèche, fait passer des gens dans ces
-          montagnes depuis qu’elle est adulte. Elle parle si peu que les joueurs croiront peut-être qu’elle leur en veut. En
-          réalité, elle pense aux trois bergers. Le Thalmor lui avait proposé ce travail avant eux. Elle a refusé, parce que ces
+          leur a conseillée. Cette Rougegarde, c’est-à-dire une femme du peuple de Lenclume, a une cinquantaine d’années. Petite et sèche, elle fait passer des gens dans ces
+          montagnes depuis qu’elle est adulte. Elle parle si peu que les joueurs croiront peut-être qu’elle leur en veut. En réalité, elle pense aux trois bergers que le Thalmor a envoyés dans la ruine et qui n’en sont jamais remontés. Le Thalmor lui avait proposé ce travail avant eux. Elle a refusé, parce que ces
           étrangers lui faisaient peur, puis elle a appris que d’autres avaient accepté et elle ne les a pas prévenus. Si on
           lui demande ce qui la tracasse, elle finit par le raconter.
         </p>
@@ -119,7 +116,7 @@ export default function Page() {
           Thalmor, compté au scénario 5. Elle dit combien d’ennemis l’attendront dehors et ce qu’il voit en arrivant.
         </p>
         <p>
-          À 2 ou plus, la montagne est vide. Mais Vaelor, l’agent du Thalmor qui organise l’expédition, s’est aperçu que le
+          À 2 ou plus, la montagne est vide. Mais Vaelor, l’agent du Thalmor qui organise l’expédition et qu’il ne faut pas confondre avec l’archimage Vaelion Sul, s’est aperçu que le
           groupe avait quitté la ville. Il a aussitôt envoyé derrière lui les mercenaires qui étaient prêts à partir. Ils ne sont
           que trois, et ils arriveront pendant que les personnages explorent. À 1, le groupe voit déjà des feux de camp dans la
           vallée, et il y aura un adversaire de plus.
@@ -131,7 +128,7 @@ export default function Page() {
           cordes comprend qu’elles sont là depuis moins d’une journée.
         </p>
 
-        <BookHeading>Ce que le groupe a dans ses sacs</BookHeading>
+        <BookHeading>Des cadeaux au fond des sacs</BookHeading>
         <p>
           Ressortez ensuite ce que les personnages ont obtenu au scénario 5. La tige d’airain que le fermier Odran avait trouvée
           dans un ravin sert de levier et donne +2 à un test sur un mécanisme. Leur contact leur a aussi fait un cadeau, et il
@@ -144,19 +141,16 @@ export default function Page() {
           Demandez-vous enfin s’ils savent par où entrer. S’ils ont entendu parler du « puits d’admission » en ville, au scénario
           4, ils ont emporté ce qu’il fallait et ils ont +2 au test de descente. S’ils n’en ont jamais entendu parler, Yara les
           conduit d’abord à la grande porte, dans la falaise au nord du plateau, parce que c’est la seule entrée que l’on voie de
-          loin. Elle n’a ni poignée ni serrure et rien ne la fait bouger du dehors. Ils perdent une heure avant de remarquer le
-          puits, en contrebas.
+          loin. Elle n’a ni poignée ni serrure et rien ne la fait bouger du dehors. Ils perdent une heure avant de remarquer le puits, en contrebas. Cette heure ne change pas l’Avance, qui se compte en jours, mais les joueurs auront vu la grande porte et ils la reconnaîtront s’ils ressortent par là. Dans ce cas, racontez ce détour entre les deux paragraphes du texte à lire qui ouvre la section suivante.
         </p>
         <RuleBox title="Le Bruit dans la ruine" label="Règle">
           <p>
-            Le Bruit est un compteur qui mesure à quel point les machines ont remarqué les intrus. Posez un dé devant vous et
-            commencez à 0. Le Bruit augmente de 1 quand une énigme est ratée, quand on force une porte ou quand un combat dure
+            Le Bruit est un compteur qui mesure à quel point les machines ont remarqué les intrus. Posez un dé devant vous pour le tenir à jour et commencez à 0. Le Bruit augmente de 1 quand une énigme est ratée, quand on force une porte ou quand un combat dure
             plus de deux tours. Une même salle ne peut le faire monter qu’une seule fois : dans la suite du texte, chaque fois
             qu’il est écrit que le Bruit augmente, ignorez-le si la salle l’a déjà fait monter.
           </p>
           <p>
-            À 1, l’araignée mécanique de la salle du Veilleur se réveille. À 2, le centurion, l’automate géant de la dernière
-            galerie, est déjà debout quand le groupe y entre. À 3, un second centurion arrive par un tunnel qui donne sur cette
+            À 1, l’araignée mécanique de la salle du Veilleur se réveille. À 2, le centurion, l’automate géant de la dernière galerie, est déjà debout quand le groupe y entre, ou bien il se lève si le groupe s’y trouve déjà. À 3, un second centurion arrive par un tunnel qui donne sur cette
             galerie. Si le groupe est déjà dans la galerie, il entend ses pas deux tours avant de le voir. Dites franchement aux
             joueurs qu’on ne combat pas celui-là et qu’il faut courir.
           </p>
@@ -192,7 +186,7 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Yara a promis de conduire le groupe jusqu’ici, et elle ne descendra pas. Elle attache quand même une corde bleue à
+          Yara, la guide, a promis de conduire le groupe jusqu’ici, et elle ne descendra pas. Elle attache quand même une corde bleue à
           l’anneau du puits, pour assurer ceux qui prendront l’échelle, et elle vérifie son nœud deux fois. Puis elle leur
           propose de rester pour faire le guet, contre trente septims, la monnaie de l’Empire, ou contre une bonne arme.
         </p>
@@ -246,8 +240,7 @@ export default function Page() {
           tôt.
         </p>
         <p>
-          Une fausse note, ou un coup donné pendant la pause, fait sortir un jet de vapeur du trou grillagé. Il inflige 2 dégâts à
-          la personne la plus proche et le Bruit augmente de 1. On peut ensuite réessayer autant de fois qu’on veut. Si la table
+          Une fausse note, ou un coup donné pendant la pause, fait sortir un jet de vapeur du trou grillagé. Il inflige 2 dégâts à la personne la plus proche et le Bruit, le compteur qui mesure si les machines ont remarqué le groupe, augmente de 1. On peut ensuite réessayer autant de fois qu’on veut. Laissez d’abord passer un silence, pour que les joueurs sachent qu’ils repartent de la première note. Si la table
           s’agace, quelqu’un peut dévisser la grille avec un test de Crochetage DD 12 et se glisser dans le conduit, qui ressort
           derrière la porte. Il lui suffit alors de tirer la poignée pour faire entrer les autres. Cela prend un quart d’heure et
           brûle un peu les mains de celui qui rampe, soit 1 dégât.
@@ -280,8 +273,7 @@ export default function Page() {
           malgré sa croix. Un groupe qui annonce ces quatre numéros passe sans aucun test, à l’aller comme au retour.
         </p>
         <p>
-          Si les joueurs ne trouvent pas, demandez-leur pourquoi l’homme est mort sur la 11 alors que ses croix tombaient toutes
-          les trois rangées. Un test de Perception DD 12 leur montre aussi que les dalles piégées dépassent d’un ongle, qu’elles
+          Si les joueurs ne trouvent pas, demandez-leur pourquoi l’homme est mort sur la 11 alors que ses croix tombaient toutes les trois rangées. S’ils hésitent encore, faites-leur compter les rangées qui séparent la bande de cuivre du corps, et ils verront que la 11 est la troisième. Un test de Perception DD 12 leur montre aussi que les dalles piégées dépassent d’un ongle, qu’elles
           sonnent plus aigu quand on les tapote, et que de longues fentes s’ouvrent dans les murs juste en face d’elles.
         </p>
         <p>
@@ -290,13 +282,12 @@ export default function Page() {
           d’Athlétisme décrit dans « En jeu ».
         </p>
         <p>
-          On peut enfin arrêter le mécanisme. Une petite trappe se trouve dans le mur de droite, à côté de la rangée 1. Avec un
-          test de Crochetage DD 12, on l’ouvre et on trouve un levier qui bloque les lames. Le même levier les remet en marche.
+          On peut enfin arrêter le mécanisme. Une petite trappe se trouve dans le mur de droite, à côté de la rangée 1, donc avant le premier piège. Avec un test de Crochetage DD 12, on l’ouvre et on trouve un levier qui bloque les lames. Le même levier les remet en marche.
           Dites-le aux joueurs, car ils pourront s’en servir au scénario 7 si des ennemis entrent dans la ruine derrière eux.
         </p>
         <p>
-          Avant de repartir, laissez-leur un instant près du mort. Il a une trentaine d’années, des mains de berger, et sa veste
-          est un peu trop grande pour lui. Quelqu’un la reconnaîtra à la fin du scénario.
+          Avant de repartir, laissez-leur un instant près du mort. On peut s’agenouiller à côté de lui sans danger, sur la rangée 10 ou sur la 12. Il a une trentaine d’années, des mains de berger, et sa veste
+          est un peu trop grande pour lui. Décrivez-la bien, parce que le frère de cet homme attend dehors et demandera aux personnages s’ils ont vu une veste verte.
         </p>
       </BookSection>
 
@@ -304,8 +295,7 @@ export default function Page() {
         <p>
           Le couloir débouche au sud d’une salle ronde d’une dizaine de pas, le carrefour. Le bourdonnement des machines y est si
           fort qu’on le sent dans les dents. Trois portes rondes sont fermées par des lamelles de métal qui se resserrent comme
-          la pupille d’un œil. Chacune porte une marque. À gauche, c’est un point. À droite, c’est un cercle vide. En face, c’est
-          un cercle plein. Au centre se dresse un pupitre dont le dessus est tendu d’une peau de métal, comme un tambour.
+          la pupille d’un œil. Chacune porte une marque, qui est un point sur celle de gauche, un cercle vide sur celle de droite et un cercle plein sur celle d’en face. Au centre se dresse un pupitre dont le dessus est tendu d’une peau de métal, comme un tambour.
         </p>
         <p>
           Quand les personnages tendent l’oreille, ils remarquent que le bourdonnement n’est pas régulier. Il enfle, il atteint
@@ -319,26 +309,24 @@ export default function Page() {
           plus fort. Pour le cercle vide, à droite, on frappe quand il est au plus bas.
         </p>
         <p>
-          À la table, levez et baissez lentement la main pour figurer le son, et laissez un joueur taper quand il pense que c’est
-          le moment. S’il hésite sur le sens de la gravure, faites remarquer que la vague monte et descend en même temps que
+          À la table, levez et baissez lentement la main pour figurer le son, et laissez un joueur taper quand il pense que c’est le moment. Ne soyez pas à une seconde près, car l’énigme consiste à comprendre la gravure et non à avoir de bons réflexes. S’il hésite sur le sens de la gravure, faites remarquer que la vague monte et descend en même temps que
           votre main.
         </p>
         <p>
           Une seule porte reste ouverte à la fois. Quand on en ouvre une, celle qui était ouverte se referme. Si personne ne touche au tambour, elle se referme d’elle-même au bout d’une journée, et c’est pourquoi le groupe les trouve toutes closes. Prévenez les
-          joueurs s’ils se séparent, car la porte de droite ne peut pas s’ouvrir de l’intérieur : c’est ainsi que l’un des
-          bergers s’est retrouvé enfermé.
+          joueurs s’ils se séparent, car la porte de droite ne peut pas s’ouvrir de l’intérieur : c’est ainsi que l’un des trois bergers envoyés par le Thalmor s’est retrouvé enfermé.
         </p>
         <p>
-          Si le coup tombe au mauvais moment, le pupitre claque, aucune porte ne bouge et le Bruit augmente de 1. On peut
+          Un coup donné au moment d’une autre marque ouvre simplement l’autre porte. Le seul mauvais moment est donc celui où le son redescend, car aucune marque n’est gravée sur cette pente. Si le coup tombe là, ou si l’on frappe plusieurs fois de suite, le pupitre claque, aucune porte ne bouge et le Bruit augmente de 1. On peut
           réessayer au cycle suivant. On peut aussi écarter les lamelles de force, avec un test d’Athlétisme DD 14. Cela fait
           également monter le Bruit de 1, si la salle ne l’a pas déjà fait. Une porte forcée ne se referme plus. C’est pratique
           pour ressortir, mais ceux qui suivraient le groupe en profiteront aussi.
         </p>
 
-        <BookHeading>Où mènent les trois portes</BookHeading>
+        <BookHeading>Derrière les trois portes</BookHeading>
         <p>
           La porte de droite, marquée d’un cercle vide, ouvre sur la salle du Veilleur. Quand le bourdonnement baisse, on entend
-          quelqu’un taper faiblement sur un tuyau, derrière elle. C’est le berger survivant, qui a entendu des pas. Cette salle
+          quelqu’un taper faiblement sur un tuyau, derrière elle. C’est le berger survivant, le dernier des trois guides du Thalmor, qui a entendu des pas. Cette salle
           est un cul-de-sac et l’on peut finir le scénario sans y entrer, mais on y trouve cet homme, la sortie cachée qu’il
           connaît et un alphabet qui aide pour l’énigme des cubes.
         </p>
@@ -375,7 +363,7 @@ export default function Page() {
           machine.
         </p>
         <p>
-          Le troisième berger se cache sous l’établi. Il s’appelle Tamsin si vous jouez du côté de Haltevoie, Iddar du côté de
+          Le troisième berger envoyé par le Thalmor se cache sous l’établi. Il s’appelle Tamsin si vous jouez du côté de Haltevoie, Iddar du côté de
           Sentinelle. Il a une trentaine d’années et il avait accepté ce travail pour acheter des bêtes. Après la mort de
           l’homme à la veste verte, il est entré ici avec l’idée de fouiller la pièce. Pendant ce temps, son dernier compagnon a
           frappé le tambour du carrefour pour ouvrir la porte d’en face. Comme une seule porte peut rester ouverte, celle du
@@ -384,31 +372,29 @@ export default function Page() {
         </p>
         <p>
           Quand il voit les personnages, il agite les mains pour leur faire signe de se baisser, car il a compris comment
-          fonctionne l’araignée. Ceux qui l’écoutent rampent jusqu’à lui sans aucun test. Ceux qui restent debout devant une
+          fonctionne l’araignée. Si l’araignée dort encore, on peut le rejoindre debout, mais lui ne le sait pas. Ceux qui l’écoutent rampent jusqu’à lui sans aucun test. Ceux qui restent debout devant une
           araignée réveillée doivent la combattre, et le Bruit augmente de 1 si cela dure plus de deux tours.
         </p>
         <p>
-          « Vous êtes avec les elfes ? souffle-t-il quand on arrive près de lui. Ceux qui nous ont payés ? » On le rassure, et il
-          pleure un peu en s’excusant. Il voudrait savoir ce qu’est devenu son dernier compagnon, celui qui a continué sans lui.
+          « Vous êtes avec les elfes ? souffle-t-il quand on arrive près de lui. Ceux qui nous ont engagés ? » Quand on lui répond que non, il pleure un peu en s’excusant. Il voudrait savoir ce qu’est devenu son dernier compagnon, celui qui a continué sans lui et que le groupe trouvera mort dans la salle de la Garde.
           « On était trois. Celui qui avait la veste verte, il est mort dans le couloir, ça, je le sais, j’étais derrière. Mais
           l’autre est parti par la porte d’en face. Je l’ai appelé longtemps. Vous l’avez vu ? » Il regarde leurs sacs. « Vous
           n’auriez pas quelque chose à manger ? Du pain, n’importe quoi, ça ira. »
         </p>
         <p>
-          Pour les remercier, il leur parle de la sortie cachée. « Il y a une plaque qui tourne, dans la salle ronde. De ce
+          Pour les remercier, il leur parle de la sortie cachée, qu’il avait trouvée avant d’entrer ici. « Il y a une plaque qui tourne, dans la salle ronde. De ce
           côté-là, près du couloir. J’avais senti un courant d’air. Je suis monté jusqu’en haut, il n’y a que deux verrous à
           tirer. J’aurais dû sortir tout de suite. Mais on ne devait être payés que si on allait jusqu’au bout, alors je suis
           redescendu. »
         </p>
         <p>
           Le berger est trop faible pour marcher seul. Si le groupe l’emmène, quelqu’un devra le soutenir. S’il préfère le laisser
-          là avec de l’eau et la promesse de revenir, l’homme accepte et demande à chacun son nom. Rappelez aux joueurs que sa porte se refermera dès qu’ils en ouvriront une autre. Quel que soit leur chemin de retour,
-          ils repasseront par le carrefour et pourront lui rouvrir.
+          là avec de l’eau et la promesse de revenir, l’homme accepte et demande à chacun son nom. Rappelez aux joueurs que sa porte se refermera dès qu’ils en ouvriront une autre. Quel que soit leur chemin de retour, ils repasseront par le carrefour et pourront lui rouvrir en frappant le tambour au plus bas du son.
         </p>
         <p>
           Avant que le groupe reparte, faites remarquer l’établi. Un alphabet pour apprentis y est gravé, avec des mots et de
           petits dessins. Un personnage qui le recopie saura lire les trois mots inscrits plus loin, sur la porte aux cubes :
-          « pousse », « porte » (au sens de soutenir) et « retient ».
+          « pousse », « porte » et « retient ». Précisez que le deuxième veut dire « soutient », comme un pilier porte un toit, sinon les joueurs croiront qu’il désigne la porte elle-même.
         </p>
       </BookSection>
 
@@ -421,7 +407,7 @@ export default function Page() {
           trou.
         </p>
         <p>
-          Le deuxième berger, celui qui avait continué seul, est mort au pied de cette porte, devant le trou du milieu. Il a sur
+          Le deuxième des bergers envoyés par le Thalmor, celui qui avait continué seul depuis le carrefour, est mort au pied de cette porte, devant le trou du milieu. Il a sur
           la poitrine une brûlure carrée, de la taille d’un cube. Il avait posé celui qui souffle de la vapeur à cet endroit. Ce
           n’était pas le bon, et la porte le lui a recraché dessus. Un bras articulé, caché dans le socle, a ensuite ramassé le
           cube et l’a remis à sa place.
@@ -429,7 +415,7 @@ export default function Page() {
         <p>
           Les cubes se distinguent dès qu’on les prend en main. L’un souffle de la vapeur brûlante, un autre pèse le poids d’un
           homme, et le dernier est un aimant qui attire les lames et les boucles de ceinture. Sous les trous, de gauche à
-          droite, les mots gravés signifient « pousse », « porte » et « retient ».
+          droite, les mots gravés signifient « pousse », « porte », au sens de soutenir, et « retient ».
         </p>
         <p>
           Pour ouvrir, on place chaque cube dans le trou dont le mot décrit ce qu’il fait. La vapeur pousse, donc le cube à
@@ -459,7 +445,7 @@ export default function Page() {
 
       <BookSection title="Le géant endormi">
         <p>
-          La galerie des géants est la dernière salle avant l’atelier, et c’est ici que le Bruit accumulé depuis l’entrée se paie.
+          La galerie des géants est la dernière salle avant l’atelier du vaisseau, et c’est ici que se paie le Bruit accumulé depuis l’entrée.
           Un groupe discret va passer devant une machine endormie. Un groupe bruyant va la trouver debout. Relisez votre compteur
           avant de décrire ce qui suit.
         </p>
@@ -491,7 +477,7 @@ export default function Page() {
         <p>
           Si le Bruit est à 0 ou à 1, le centurion dort. Il se réveille si quelqu’un court ou si on lui passe une lumière vive
           devant les yeux. Le plus simple est de marcher doucement jusqu’à l’atelier, par le sol ou par la passerelle, avec un
-          test de groupe de Furtivité DD 13. Si la moitié du groupe réussit, tout le monde passe. Sinon, l’automate se lève.
+          test de groupe de Furtivité DD 13. Si la moitié du groupe réussit, tout le monde passe. Sinon, l’automate se lève. S’il dort toujours quand le groupe quittera l’atelier, il faudra repasser devant lui dans les mêmes conditions, avec le même test.
         </p>
 
         <BookHeading>Quand le géant se lève</BookHeading>
@@ -512,7 +498,7 @@ export default function Page() {
           fait poursuivre depuis le sud. Quand le centurion passe sous le portail, le premier lâche la chaîne. L’automate
           encaisse 2d6 dégâts et reste coincé deux tours, ce qui suffit pour atteindre l’atelier. Quand il se dégage, il se
           retrouve du côté sud, et le portail est retombé entre lui et le groupe. La galerie est alors bouchée au niveau du sol.
-          Pour revenir, il faudra marcher sur la passerelle, au-dessus de lui.
+          Pour revenir, il faudra marcher sur la passerelle, au-dessus de lui, puis rentrer au carrefour par le boyau d’entretien.
         </p>
         <p>
           Si le Bruit atteint 3, le second centurion sort du tunnel au nord-est, tout près de la porte basse. Le portail et les
@@ -551,7 +537,7 @@ export default function Page() {
           coque est bien trop grande pour sortir d’ici, et elle n’a jamais été terminée.
         </p>
         <p>
-          La tablette montre les plans du vaisseau et la route à suivre. Le journal raconte sa construction. Un personnage qui
+          La tablette montre les plans du vaisseau et la route à suivre. Le journal raconte sa construction. Celui qui étudie la coque et ces plans peut faire le test de Savoir décrit dans « En jeu », car un savant sera plus facile à convaincre s’il a bien compris ce qu’il a vu. Un personnage qui
           possède un Savoir sur les Dwemers, la notice de Celinne ou le relevé de Nahla en lit trois passages sans test. Le
           premier dit : « Départ quand les deux lunes n’en font qu’une. » Le deuxième explique que le petit cristal est une clé,
           taillée pour une machine très ancienne qui dort sur Masser. Le troisième précise qu’il faut une pierre d’éthérium
@@ -566,19 +552,18 @@ export default function Page() {
         <p>
           Le cadre qui tient la tablette s’ouvre quand on met les trois sphères dans la bonne position. La grosse sphère du
           centre représente Nirn et ne bouge pas de sa place. La moyenne est Masser, la grande lune, montée sur le rail le plus
-          éloigné. La petite est Secunda, montée sur le rail le plus proche de Nirn. On peut faire glisser les deux lunes à la
-          main le long de leur rail.
+          éloigné. La petite est Secunda, montée sur le rail le plus proche de Nirn. On les atteint en montant sur les tréteaux de la coque. Les deux lunes tournent lentement d’elles-mêmes, mais on peut les arrêter et les faire glisser à la main le long de leur rail. Dites tout de suite aux joueurs laquelle est la grande lune et laquelle est la petite, car l’énigme est de trouver où les placer.
         </p>
         <p>
-          La solution est de reproduire le ciel que Yara a montré la veille, au bivouac, quand la petite lune passait devant la
-          grande. On pousse d’abord Masser du côté est, à droite du pupitre, jusqu’à ce qu’elle bute. On amène ensuite Secunda du
+          La solution est de reproduire le ciel que Yara, la guide, a montré la veille au bivouac, quand la petite lune passait devant la
+          grande. On pousse d’abord Masser du côté est, à droite du pupitre, jusqu’à ce qu’elle se cale contre une butée. On amène ensuite Secunda du
           même côté, sur la même ligne, entre Nirn et Masser. Vues depuis Nirn, les deux lunes n’en font alors plus qu’une. Le
           cadre s’ouvre, la tablette se détache, et une aiguille de cuivre se pose sur un point de Masser. C’est là que le
           vaisseau devait se rendre.
         </p>
         <p>
           Si les joueurs hésitent, relisez-leur la phrase du journal sur les deux lunes qui n’en font qu’une et montrez-leur votre
-          dessin du bivouac. Faites aussi remarquer que chaque rail a une butée usée, et que les deux butées sont du même côté.
+          dessin du bivouac. Faites aussi remarquer que chaque rail porte une butée usée, qui retient la sphère quand on la pousse contre elle, et que les deux butées sont du même côté.
           Un personnage khajiit, dont le peuple vit au rythme des lunes, comprend tout de suite. Une mauvaise position ne
           déclenche rien, et l’on peut essayer aussi longtemps qu’on veut.
         </p>
@@ -588,9 +573,9 @@ export default function Page() {
           plus de mal à le faire. Le groupe retrouvera ce qui manque sur une carte du ciel, au scénario 11.
         </p>
 
-        <BookHeading>Le cristal qui fait battre la ruine</BookHeading>
+        <BookHeading>Le petit cristal bleu dans son berceau</BookHeading>
         <p>
-          Il reste à décider ce qu’on fait du fragment. Le cristal est froid et vibre dans la paume. Comme toute la ruine tire son
+          Il reste à décider ce qu’on fait du fragment d’éthérium, ce petit cristal bleu que le Thalmor veut parce qu’il est la clé de la machine endormie sur Masser. Le cristal est froid et vibre dans la paume. Comme toute la ruine tire son
           énergie de lui, le retirer aura des conséquences. Dites-le clairement avant que quelqu’un tende la main, et conseillez
           de libérer la tablette d’abord, car c’est la grande décision du scénario. Trois possibilités s’offrent aux joueurs.
         </p>
@@ -599,8 +584,7 @@ export default function Page() {
         <p>
           On peut endormir la ruine avant de prendre le cristal. Le berceau porte cinq petites barres, pareilles à celles de
           l’entrée. Le journal montre le motif de la porte (longue, courte, milieu) et, juste au-dessous, le même écrit à
-          l’envers. Il faut donc frapper celle du milieu, puis la plus courte, puis la plus longue, et attendre deux
-          respirations. Si on se trompe, un jet de vapeur inflige 2 dégâts, le Bruit augmente de 1, et on peut recommencer.
+          l’envers. Montrez-leur les deux motifs dès qu’ils ouvrent le journal près du berceau. S’ils ne voient pas à quoi sert le second, dites-leur que le premier met la porte en mouvement et que son contraire doit donc arrêter les machines. Il faut frapper la barre du milieu, puis la plus courte, puis la plus longue, et attendre deux respirations. Si on se trompe, un jet de vapeur inflige 2 dégâts, le Bruit augmente de 1, et on peut recommencer.
         </p>
         <p>
           Quand le motif est juste, tout s’arrête. Les lames, l’araignée et les centurions ne bougent plus, toutes les portes
@@ -635,11 +619,10 @@ export default function Page() {
           qui veulent aller chercher le berger ou ressortir par le puits.
         </p>
 
-        <BookHeading>La pierre laissée dans son berceau</BookHeading>
+        <BookHeading>Un trésor laissé à sa place</BookHeading>
         <p>
           Les joueurs peuvent enfin laisser le fragment où il est, par prudence ou par respect. Ils repartent avec la tablette et
-          le journal, et la ruine reste comme elle était. Si un centurion les attend dans la galerie, la trappe et la passerelle
-          leur permettent de rentrer par le boyau. Mais les mercenaires, eux, n’auront pas ces scrupules. Ils viendront prendre
+          le journal, et la ruine reste comme elle était. Si un centurion les attend dans la galerie, une trappe qui se déverrouille de l’intérieur, au-dessus de la porte basse, les ramène sur la passerelle, et ils rentrent par le boyau d’entretien. Mais les mercenaires du Thalmor n’auront pas ces scrupules. Ils viendront prendre
           le cristal, et il faudra le leur enlever au scénario 7.
         </p>
       </BookSection>
@@ -711,11 +694,10 @@ export default function Page() {
         <p>
           Le groupe a fini d’explorer et il se retrouve au carrefour, d’où partent tous les chemins de sortie. C’est le moment
           d’aller chercher le berger survivant, si on l’avait laissé sous son établi. Les joueurs doivent ensuite décider par où
-          ils quittent la ruine. Leur choix compte beaucoup, parce que les mercenaires du Thalmor sont arrivés pendant l’exploration et surveillent le chemin qui part du puits, à l’ouest du plateau.
+          ils quittent la ruine. Leur choix compte beaucoup, parce que les mercenaires du Thalmor surveillent maintenant le chemin qui part du puits, à l’ouest du plateau. Ils sont arrivés pendant l’exploration, ou bien ils guettaient déjà le groupe à sa descente si l’Avance était à 0 ou moins.
         </p>
         <p>
-          La première sortie est le puits, celle qu’ils connaissent. En revenant au Seuil, ils regardent la corde bleue. Si Yara
-          faisait le guet, elle l’a coupée en voyant venir les mercenaires, et la corde est par terre. Si elle n’avait pas été
+          La première sortie est le puits, celle qu’ils connaissent. En revenant au Seuil, ils regardent la corde bleue. Si Yara, leur guide, faisait le guet, elle l’a coupée à cause des mercenaires, et la corde est par terre. Elle s’est ensuite cachée dans les éboulis, sauf si l’Avance était à 0 ou moins, car ils étaient trop près et l’ont capturée. Si elle n’avait pas été
           payée, la corde pend toujours, et cela ne prouve rien. Rappelez aux joueurs ce qu’ils avaient convenu avec elle.
         </p>
         <p>
@@ -725,12 +707,12 @@ export default function Page() {
         </p>
         <p>
           Les personnages peuvent enfin rester à l’intérieur et y attendre les mercenaires. C’est un bon plan si la ruine est
-          encore sous pression, puisqu’ils savent maintenant comment réarmer les lames du couloir.
+          encore sous pression, puisqu’ils savent où marcher dans le couloir aux lames et que leurs poursuivants l’ignorent. S’ils ont trouvé le levier près de la rangée 1, ils peuvent même arrêter les lames et les remettre en marche quand ils le veulent.
         </p>
 
         <BookHeading>Le berger au bord du plateau</BookHeading>
         <p>
-          Avant les mercenaires, quelqu’un d’autre attend le groupe. C’est l’un des gens du col voisin, le village d’où
+          Avant les mercenaires, quelqu’un d’autre attend le groupe. Le texte qui suit décrit la sortie à l’air libre, donc ne le lisez pas à ceux qui restent sous terre. Si la ruine est éteinte, dites que le fredonnement s’est tu. C’est l’un des gens du col voisin, le village d’où
           venaient les trois guides. Si les personnages ont escorté la caravane de Ra’zzir au scénario 5, ils connaissent ces
           bergers : ce sont eux qui bloquaient la route pour savoir ce qu’étaient devenus leurs hommes. Celui-ci en a eu assez
           d’attendre. Il a grimpé par une paroi que lui seul connaît et il s’est couché derrière un rocher, sans que les
@@ -762,8 +744,7 @@ export default function Page() {
         <BookHeading>Dire la vérité au berger</BookHeading>
         <p>
           S’ils lui disent ce qui s’est passé, il baisse la tête et reste un moment sans parler. Il demande si son frère a
-          souffert. Puis il les remercie d’avoir répondu. La promesse faite à la meneuse du col au scénario 5, celle de lui dire
-          ce que sont devenus ses trois hommes, est tenue du même coup.
+          souffert. Puis il les remercie d’avoir répondu. Si le groupe avait promis à la meneuse du col, au scénario 5, de lui dire ce que sont devenus ses trois hommes, cette promesse est tenue du même coup.
         </p>
         <p>
           En échange, il les prévient de ce qu’il a vu en montant. « Il y a des gens armés en bas, là où le chemin se resserre. Ils
@@ -773,30 +754,27 @@ export default function Page() {
           suivra par les hauteurs et les aidera une fois.
         </p>
         <p>
-          Si Tamsin, ou Iddar, est avec eux, les deux hommes se serrent longtemps dans les bras. Le survivant est trop faible pour
+          Si le berger survivant, Tamsin ou Iddar, est avec eux, les deux hommes se serrent longtemps dans les bras. Le survivant est trop faible pour
           grimper. Il reste avec le groupe jusqu’à la vallée, où les siens viendront le chercher. Si on l’a laissé dans la
           ruine, dites au berger où il est : les gens du col descendront le chercher dès que la voie sera libre. Si on oublie d’en
           parler, il mourra de faim sous son établi.
         </p>
 
-        <BookHeading>Lui mentir ou se taire</BookHeading>
+        <BookHeading>La colère d’un frère</BookHeading>
         <p>
-          Si les personnages mentent ou refusent de répondre, le berger le comprend à leurs visages. Il ne leur dit pas qu’il a vu
+          Si les personnages mentent au berger sur la mort de son frère, ou s’ils refusent de répondre, il le comprend à leurs visages. Il ne leur dit pas qu’il a vu
           des hommes armés, mais son regard glisse malgré lui vers le chemin, à l’ouest, et un joueur attentif peut le remarquer.
           Puis il s’éloigne dans les rochers. Il restera sur les hauteurs, furieux, et il fera tout pour gêner leur fuite au
           scénario 7. Ce cas ne peut pas arriver si le survivant est avec eux, car il raconte tout lui-même.
         </p>
 
-        <BookHeading>Ce que l’on emporte de l’Airain creux</BookHeading>
+        <BookHeading>Un butin que le Thalmor convoite</BookHeading>
         <p>
-          Terminez la séance par un résumé à voix haute, pour que tous les joueurs repartent avec la même histoire en tête. Si
-          Tamsin, ou Iddar, est là, c’est lui qui parle, parce qu’il vient de comprendre pour quoi on l’avait envoyé mourir. Il
-          regarde la tablette, ou le journal si elle est restée en bas.
+          Terminez la séance par un résumé à voix haute, pour que tous les joueurs repartent avec la même histoire en tête. Si le berger survivant, Tamsin ou Iddar, est là, c’est lui qui parle, parce qu’il vient de comprendre pour quoi on l’avait envoyé mourir. Il demande à tenir la tablette, ou le journal si elle est restée en bas, et on lui explique ce que montrent les dessins.
         </p>
         <p>
-          « Alors c’était pour ça, dit-il. Les gens qui vivaient là-dessous voulaient aller sur la lune rouge. Et les elfes qui
-          nous ont payés veulent y aller aussi. Ils nous ont fait descendre pour voir ce que les pièges faisaient à trois
-          bergers. » Il rend l’objet, vite, avant de le salir. « Maintenant c’est vous qui avez leur chemin. Ils ne vont pas vous
+          « Alors c’était pour ça, dit-il. Les gens qui vivaient là-dessous voulaient aller sur la lune rouge. Et les elfes qui nous ont engagés veulent y aller aussi. Ils nous ont fait descendre pour voir ce que les pièges faisaient à trois
+          bergers. » Il rend l’objet, parce qu’il a peur de l’abîmer. « Maintenant c’est vous qui avez leur chemin. Ils ne vont pas vous
           laisser rentrer avec ça. Il faut redescendre dans la vallée cette nuit et le montrer à quelqu’un qui sait lire ces
           choses-là. »
         </p>
