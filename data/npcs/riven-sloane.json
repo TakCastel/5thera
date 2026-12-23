@@ -35,7 +35,7 @@
   ],
   "hooks": [
     "Si le groupe lui doit un service, il prend le risque de venir en ville pour le réclamer, la dernière nuit du scénario 5. Il veut le nom de l’homme qui payait les caisses.",
-    "Si le groupe refuse de lui répondre, il vend aux espions du Thalmor l’heure de leur départ. Il leur laisse une lettre d’excuses, et il est vraiment désolé."
+    "Si le groupe refuse de lui répondre, il va demander ce nom aux espions du Thalmor, et il leur donne en échange l’heure du départ des personnages. Il leur laisse une lettre d’excuses, et il est vraiment désolé."
   ],
   "connections": [
     {

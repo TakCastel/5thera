@@ -50,10 +50,10 @@ export default function Page() {
           Les deux solutions se trouvent au pied de la colonne, l’une à côté de l’autre. Montrez-les bien aux joueurs dès le début de la soirée.
         </p>
         <p>
-          <strong>Le siège.</strong> C’est un vieux siège de pierre, tout usé. Si quelqu’un s’y assoit, la machine reste en marche tant qu’il ne se lève pas. Il faut donc un volontaire pour reconfigurer le Pylône. On l’appelle le gardien.
+          <strong>Le siège.</strong> C’est un vieux siège de pierre, tout usé. Si quelqu’un s’y assoit, la machine reste en marche tant qu’il ne se lève pas. Il faut donc un volontaire pour reconfigurer le Pylône. On l’appelle le gardien. Les os de Jazhira, la dernière personne qui s’y est assise, y sont encore. On vous parle d’elle plus bas.
         </p>
         <p>
-          <strong>L’étau.</strong> Il est à droite du siège quand on le regarde de face. Ce sont deux grosses mâchoires de métal qui viennent de sortir du sol, au moment où la machine s’est réveillée. Si on y écrase le fragment, le Pylône est détruit.
+          <strong>L’étau.</strong> Il est à droite du siège quand on le regarde de face. Ce sont deux grosses mâchoires de métal qui viennent de sortir du sol, au moment où la machine s’est réveillée. Si on y écrase le fragment, le Pylône est détruit. Les mages qui ont construit la machine voulaient qu’on puisse la casser, si quelqu’un s’en servait mal un jour.
         </p>
         <p>
           Rappelez aussi aux joueurs que cette salle repère les mensonges. Des rayons dorés partent de la colonne, et ils pâlissent dès que quelqu’un ment. Si un personnage jure qu’il n’a pas peur, tout le monde verra que c’est faux.
@@ -100,7 +100,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Vous êtes encore debout, l’arme à la main, et vous écoutez. Personne d’autre ne descend. À côté de vous, un compagnon s’est assis par terre et il se bat avec une boucle de son armure. Ses doigts tremblent trop. Vous vous accroupissez pour l’aider.
+            Vous avez encore votre arme à la main et vous écoutez. Personne d’autre ne descend. À côté de vous, un compagnon s’est assis par terre et il se bat avec une boucle de son armure. Ses doigts tremblent trop. Vous vous accroupissez pour l’aider.
           </p>
           <p>
             Au-dessus de la colonne, l’image de Nirn, votre monde, tourne lentement. Il y a un point de laiton au milieu de la plaine. C’est le géant, avec son pied en l’air. En dessous, on voit des toits. Loin à l’est, sur la mer, une ligne claire avance.
@@ -117,7 +117,10 @@ export default function Page() {
           Ensuite, laissez tout le monde souffler. Quand le Pylône est réveillé, il donne de l’air partout, donc les personnages peuvent se promener sans leur lanterne magique. Ils peuvent remonter le puits jusqu’à l’observatoire, une grande salle ronde construite juste au-dessus. De là, on va dans un dortoir, dans une serre, ou dehors jusqu’au navire.
         </p>
         <p>
-          Trois personnes les attendent en chemin. Vaelion est resté dans la salle du Pylône. Larethil, une officière qui se battait pour lui, est dans l’observatoire. Jazhira, un fantôme que le groupe a peut-être déjà rencontré, est dans le dortoir. On vous les présente juste après.
+          Irius Quill arrive bientôt. C’est le vieux savant qui a eu l’idée du voyage. Il s’était foulé la cheville le matin et il avait dû rester au navire, mais sur la lune on ne pèse presque rien, alors il a tout descendu à cloche-pied. Ses poches sont pleines de cailloux. « J’en ai pris un de chaque couleur », dit-il. S’il est mort au scénario 11, personne ne descend.
+        </p>
+        <p>
+          Trois autres personnes les attendent en chemin. Vaelion est resté dans la salle du Pylône. Larethil, une officière qui se battait pour lui, est dans l’observatoire. Jazhira, un fantôme que le groupe a peut-être déjà rencontré, est dans le dortoir. On vous les présente juste après.
         </p>
         <Plan id="act-iv/resolution-activation-or-failure" cle="chemin" />
         <p>
@@ -143,7 +146,7 @@ export default function Page() {
         />
         <Autrement titre="Si les lames tournent encore dans le puits">
           <p>
-            Dans le puits, il y a de grandes lames de pierre, un vieux piège contre les intrus. Si personne ne les a arrêtées au scénario 14, elles tournent toujours. Le savant Irius Quill, qui était resté au navire, descend rejoindre le groupe et il les bloque au passage, avec le volant du premier palier.
+            Dans le puits, il y a de grandes lames de pierre, un vieux piège contre les intrus. Si personne ne les a arrêtées au scénario 14, elles tournent toujours. Irius les arrête en descendant, avec le volant du premier palier.
           </p>
           <p>
             Si Irius est mort, la première personne qui remonte doit atteindre ce volant toute seule. C’est un jet d’Athlétisme DD 14. Si elle le rate, une lame la frappe et elle reçoit 1d10 dégâts.
@@ -156,6 +159,9 @@ export default function Page() {
         </p>
         <p>
           Vaelion était professeur de magie chez les Hauts-Elfes. Pendant la guerre contre l’Empire, il y a une soixantaine d’années, il a envoyé soixante de ses élèves au combat, et presque tous sont morts. Il voulait se servir du Pylône pour changer l’histoire du monde, pour que l’Empire et cette guerre n’aient jamais existé.
+        </p>
+        <p>
+          Quatre élèves étaient revenus de la guerre, et trois d’entre eux étaient ses gardes ce soir. Ceux qui ont survécu au combat sont assis près de lui, désarmés. Ils rentreront avec le groupe si on veut bien d’eux. L’un d’eux finit par lui parler. « Nous, on est rentrés, professeur. Vous ne nous avez jamais demandé comment on allait. » Vaelion ne trouve rien à répondre.
         </p>
         <p>
           Les personnages peuvent aller lui parler. Il leur répond à voix basse, et il ne ment pas. Il aura une proposition à leur faire un peu plus tard, pendant la discussion.
@@ -195,6 +201,17 @@ export default function Page() {
         <p>
           « Certains jours, oui. Surtout quand les petits jouaient en haut et que Jazhira les entendait sans les voir. Et puis quelqu’un descendait lui raconter sa journée, et ça allait mieux. » Elle coupe son fil avec les dents. « Il ne faut pas laisser la personne toute seule. »
         </p>
+
+        <BookHeading>Enterrer Jazhira</BookHeading>
+        <p>
+          Jazhira est morte dans le siège et son squelette y est toujours, avec son châle bleu. Il faudra le déplacer si quelqu’un veut s’asseoir. Les autres habitants sont enterrés au fond de la serre, et il reste de la place. Si les personnages la portent là-bas, ça coûte 1 cran.
+        </p>
+        <p>
+          Son fantôme les regarde faire depuis l’arche. Si elle sait qu’elle est morte, elle leur montre l’endroit. « À côté de son fils, s’il vous plaît. Il prenait toujours toute la place. »
+        </p>
+        <p>
+          Si elle ne le savait pas, elle reconnaît le châle. « C’est à Jazhira, ça. » Elle touche celui qu’elle a sur les épaules, puis elle regarde longtemps la tombe. « Ah. Alors ça fait plus de deux mois. » À partir de maintenant, elle sait. Notez-le, parce qu’elle pourra tenir compagnie au gardien, s’il y en a un.
+        </p>
       </BookSection>
 
       <BookSection title="Irius explique le prix des deux solutions">
@@ -202,7 +219,7 @@ export default function Page() {
           Les joueurs ne savent pas encore ce que coûte chaque solution. C’est dans cette scène qu’ils l’apprennent. Jouez-la quand il ne reste plus que deux crans, ou avant si un personnage s’approche du siège ou de l’étau. Elle ne coûte pas de temps.
         </p>
         <p>
-          Deux savants ont fait le voyage avec le groupe. <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> étudie depuis vingt ans les anciens explorateurs des lunes. La magistère <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj> est une mage qui connaît tout sur les cristaux bleus. Ils viennent d’examiner la colonne ensemble, et ils appellent tout le monde. Irius a les yeux rouges.
+          Deux savants ont fait le voyage avec le groupe. <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> étudie depuis vingt ans les anciens explorateurs des lunes. La magistère <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj> est une mage qui connaît tout sur les cristaux bleus. De nouvelles lettres se sont allumées sur la colonne pendant la nuit. Ils viennent de finir de les lire, et ils appellent tout le monde. Irius a les yeux rouges.
         </p>
         <p>
           « Vous n’allez pas aimer. Le Pylône tient le géant, et il tient aussi les lunes. Si on le casse, tout prend le choc. Le géant se brise, très bien. Mais les lunes se dérèglent. Et la mer suit les lunes. Les enfants khajiits aussi, avant de naître. Et une bonne partie de la magie. »
@@ -219,7 +236,7 @@ export default function Page() {
         <RuleBox title="S’ils détruisent le Pylône" label="À dire aux joueurs">
           <p>Le Numidium est brisé pour toujours, et tout le monde peut rentrer.</p>
           <p>
-            Mais le village qui se trouve sous son pied est écrasé. La mer monte et noie des ports entiers.
+            Mais le village qui se trouve sous son pied est écrasé. Ses habitants ont eu le temps de partir, et ils perdent tout le reste. La mer monte et noie des ports entiers, et là-bas, personne n’est prévenu.
           </p>
           <p>
             Chez les Khajiits, ce sont les lunes qui décident de la forme que prend un enfant à la naissance. Comme elles seront déréglées, les enfants naîtront avec une forme au hasard.
@@ -239,6 +256,9 @@ export default function Page() {
             S’il se lève, ou s’il meurt sans que quelqu’un prenne sa place, le géant se reconstruit. Il faudra donc un autre gardien un jour.
           </p>
           <p>
+            Pour changer de gardien, il faut que le cristal tienne la machine pendant l’échange. À l’aube, il sera vide. Il se remplira de nouveau tant que quelqu’un est assis, mais ça prendra un an. Personne ne peut donc prendre la relève avant.
+          </p>
+          <p>
             Dernière chose importante, le géant obéit à la personne assise. Elle peut le garder en morceaux, mais elle peut aussi le remettre debout et le faire marcher. Il faut donc choisir quelqu’un de confiance.
           </p>
         </RuleBox>
@@ -249,7 +269,7 @@ export default function Page() {
         </Autrement>
         <Autrement titre="Si le groupe n’a jamais rencontré Jazhira">
           <p>
-            Le fantôme d’une vieille Khajiite apparaît à côté du siège. Elle raconte qu’elle y est restée assise pendant des années. Un soir, elle s’est endormie et la machine s’est arrêtée. Depuis, ses mains passent à travers la pierre, et elle ne comprend pas pourquoi.
+            Le fantôme d’une vieille Khajiite apparaît à côté du siège. Elle porte le même châle bleu que le squelette. Elle s’appelle Jazhira. Elle raconte qu’elle y est restée assise pendant des années. Un soir, elle s’est endormie et la machine s’est arrêtée. Depuis, ses mains passent à travers la pierre, et elle ne comprend pas pourquoi.
           </p>
           <p>
             Elle ne sait pas qu’elle est morte. Ne le dites pas aux joueurs, ils vont le comprendre tout seuls.
@@ -258,7 +278,13 @@ export default function Page() {
 
         <BookHeading>Les questions que les joueurs vont poser</BookHeading>
         <p>
-          <strong>Est-ce qu’on peut casser la machine demain ?</strong> Non. À l’aube, elle aura lâché le géant. Si on la casse après, on abîme les lunes pour rien, et le géant continue à marcher.
+          <strong>Est-ce qu’on peut mettre la grosse pierre du navire à la place du fragment ?</strong> Non. Elle est grosse comme un tonnelet et l’encoche est grande comme un pouce. Si on essaie d’en tailler un morceau, elle explose.
+        </p>
+        <p>
+          <strong>Est-ce que Jazhira peut se rasseoir ?</strong> Elle a essayé, et ses mains passent au travers. La machine a besoin de quelqu’un de vivant.
+        </p>
+        <p>
+          <strong>Est-ce qu’on peut casser la machine demain ?</strong> Non, sauf si quelqu’un est assis dans le siège. À l’aube, elle aura lâché le géant. Si on la casse après, on abîme les lunes pour rien, et le géant continue à marcher.
         </p>
         <p>
           <strong>Est-ce qu’on peut démonter le géant, puis fondre les morceaux ?</strong> Calara y a pensé, et ça ne marche pas. Vaelion a fabriqué ce géant avec des morceaux venus de plusieurs histoires du monde. Si on fond une pièce ici, la même existe encore dans une autre histoire. Elle reviendra le jour où le siège sera vide.
@@ -332,16 +358,16 @@ export default function Page() {
             Vos joueurs auront sûrement des idées. Dites oui tant qu’il reste un prix à payer. En voici deux qui marchent très bien.
           </p>
           <p>
-            <strong>Se relayer dans le siège.</strong> Quelqu’un s’assoit, et les autres jurent de revenir prendre sa place. Pour ça, il faudra garder un navire en état de voler. L’Empire connaîtra alors le chemin des lunes, et il voudra peut-être s’en servir.
+            <strong>Se relayer dans le siège.</strong> Quelqu’un s’assoit, et les autres jurent de revenir prendre sa place dans un an, quand le cristal sera rempli. Pour ça, il faudra garder un navire en état de voler. L’Empire connaîtra alors le chemin des lunes, et il voudra peut-être s’en servir.
           </p>
           <p>
-            Pendant ce temps, le gardien aura peut-être de la compagnie. Si les personnages ont dit à Jazhira que les siens ne reviendront pas, elle restera près de lui. S’ils ne lui ont pas dit la vérité, elle passe ses journées à attendre leur retour, et elle ne pense pas à lui.
+            Pendant ce temps, le gardien aura peut-être de la compagnie. Si Jazhira a compris qu’elle est morte, elle restera près de lui. Sinon, elle passe ses journées à attendre le retour des siens, et elle ne pense pas à lui.
           </p>
           <p>
             <strong>Gagner quelques jours avant de détruire.</strong> Quelqu’un s’assoit pour que la machine reste en marche, et un compagnon reste avec lui. Si le navire peut voler, les autres rentrent sur Nirn et font évacuer les ports. Ensuite, le gardien ouvre un passage magique vers Nirn, son compagnon écrase le fragment dans l’étau, et ils sautent tous les deux dans le passage.
           </p>
           <p>
-            Les habitants des ports sont sauvés, mais les lunes et la magie souffrent comme prévu. Et quand on quitte le siège, on y laisse quelque chose. Un personnage oublie son ancre pour toujours. Un allié perd toute sa mémoire.
+            Les habitants des ports sont sauvés, mais les lunes et la magie souffrent comme prévu. Et le gardien est encore relié à la machine au moment où elle casse, alors elle lui arrache quelque chose. Un personnage oublie son ancre pour toujours. Un allié perd toute sa mémoire.
           </p>
         </RuleBox>
 
@@ -370,7 +396,7 @@ export default function Page() {
           S’il est vivant, le groupe doit aussi décider de son sort. Si on veut le ramener sur Nirn pour le juger, il se laisse emmener.
         </p>
         <p>
-          Si on le laisse sur place et qu’on détruit le Pylône, il ne cherche pas à s’enfuir. Il reste assis et il meurt quand la salle s’écroule. S’il y a un gardien, Vaelion peut aussi finir sa vie près de lui, dans l’observatoire. Il ne fera plus de mal à personne.
+          Si on le laisse sur place et qu’on détruit le Pylône, il ne cherche pas à s’enfuir. Il reste assis et il meurt quand la salle s’écroule. S’il y a un gardien, Vaelion peut aussi finir sa vie près de lui, dans l’observatoire. Il ne pourra pas lui voler sa place, parce que rien ne peut arracher de ce siège quelqu’un qui veut y rester.
         </p>
       </BookSection>
 
@@ -435,7 +461,7 @@ export default function Page() {
 
         <BookHeading>Si quelqu’un devient gardien</BookHeading>
         <p>
-          Le gardien doit dire à voix haute qu’il accepte. S’il ne le pense pas vraiment, les rayons pâlissent et tout le monde le voit. S’il hésite, attendez-le. Demandez-lui ensuite comment il s’assoit, puis lisez.
+          Si les os de Jazhira sont encore dans le siège, les personnages les posent d’abord à côté, dans son châle. Ensuite, le gardien doit dire à voix haute qu’il accepte. S’il ne le pense pas vraiment, les rayons pâlissent et tout le monde le voit. S’il hésite, attendez-le. Demandez-lui ensuite comment il s’assoit, puis lisez.
         </p>
         <ALire>
           <p>
@@ -454,13 +480,13 @@ export default function Page() {
 
         <BookHeading>L’aube sans réponse</BookHeading>
         <p>
-          Il se peut que le groupe refuse de détruire la machine, et que personne ne veuille s’asseoir. Dans ce cas, prévenez calmement les joueurs que l’aube arrive et que c’est la pire des fins. S’ils ne changent pas d’avis, racontez-leur ce qui suit. Si leurs personnages sont repartis en navire sans choisir, ils voient tout depuis le pont.
+          Il se peut que le groupe refuse de détruire la machine, et que personne ne veuille s’asseoir. Dans ce cas, prévenez calmement les joueurs que l’aube arrive et que c’est la pire des fins. S’ils ne changent pas d’avis, racontez-leur ce qui suit. Si leurs personnages sont repartis en navire sans choisir, ils voient tout depuis le pont. S’ils ne sont jamais allés sur la lune, ils le voient de leurs propres yeux, sur Nirn.
         </p>
         <p>
-          La lumière du jour touche la plaine. Le géant repose son pied et le village disparaît. La nuit suivante, il n’y a pas de lune, et le géant marche. Derrière lui, les villes changent de nom, puis de rues, puis d’habitants. Au bout de trois jours, plus personne ne reconnaît le monde.
+          La lumière du jour touche la plaine. Le géant repose son pied et le village disparaît. Si le Pylône ne l’a jamais arrêté, dites simplement qu’il n’a pas cessé de marcher. La nuit suivante, il n’y a pas de lune, et le géant marche. Derrière lui, les villes changent de nom, puis de rues, puis d’habitants. Au bout de trois jours, plus personne ne reconnaît le monde.
         </p>
         <p>
-          Vous pouvez vous arrêter là et lire « Un rocher sous la pluie », en bas de cette page. Vous pouvez aussi continuer la partie avec les derniers survivants. Ils sont une poignée sur la lune, avec une serre qui leur donne de l’air et un navire à réparer.
+          Vous pouvez vous arrêter là et lire « Un rocher sous la pluie », en bas de cette page. Si les personnages sont sur la lune, vous pouvez aussi continuer la partie avec les derniers survivants. Ils sont une poignée là-haut, avec une serre qui leur donne de l’air et un navire à réparer.
         </p>
         <p>
           Des textes écrits en marge des jeux Elder Scrolls racontent une catastrophe de ce genre. Ils l’appellent <em>Landfall</em>.
@@ -474,7 +500,7 @@ export default function Page() {
 
         <BookHeading>Si le navire peut voler</BookHeading>
         <p>
-          Avec 2 de Coque ou plus, l’Espoir de Cyrodiil décolle. S’il y a un gardien sur Masser, le voyage dure une nuit et tout se passe bien. Laissez les joueurs regarder la lune s’éloigner, avec un petit point bleu au fond du cratère. C’est la lumière du Pylône.
+          Avec 2 de Coque ou plus, l’Espoir de Cyrodiil décolle. S’il y a un gardien sur Masser, le voyage dure une nuit et tout se passe bien. Le navire se pose dans un pré, à quelques heures de marche du bastion, la forteresse d’où le groupe était parti. Laissez les joueurs regarder la lune s’éloigner, avec un petit point bleu au fond du cratère. C’est la lumière du Pylône.
         </p>
         <p>
           Si le Pylône est détruit, la magie s’affaiblit, et la grosse pierre bleue qui fait voler le navire s’éteint en pleine descente. Il faut planer jusqu’au sol. Tout le groupe fait un jet d’Athlétisme ou de Survie DD 14.
@@ -527,6 +553,16 @@ export default function Page() {
         <p>
           Elle demande d’abord qui manque. Laissez les joueurs dire les noms. Ensuite, elle doit écrire un rapport à la légate Serena, la générale qui a suivi toute l’affaire, et elle veut savoir ce qu’ils ont fait. Elle répète leur réponse pour être sûre d’avoir bien compris.
         </p>
+        <Autrement titre="Si l’armée ennemie entourait le bastion au départ">
+          <p>
+            Il ne reste que des tentes vides et des feux éteints. Dalia raconte que les Hauts-Elfes ont appris que leur géant ne marchait plus. Ils sont partis en pleine nuit, sans rien ranger.
+          </p>
+        </Autrement>
+        <Autrement titre="Si le groupe est resté des mois sur la lune">
+          <p>
+            Tout le monde les croyait morts, sauf Dalia. Elle a dormi devant cette porte toutes les nuits. Dans sa réplique, dites « depuis des mois » à la place de « depuis hier ».
+          </p>
+        </Autrement>
         <p>
           <strong>Si le Pylône est détruit :</strong> « Le colosse est tombé et il ne reviendra pas. Bon. Et nos guérisseurs ratent la moitié de leurs sorts depuis hier, et la mer monte. » Elle lève sa plume. « Vous le saviez, avant de le faire ? » Elle écrit leur réponse mot pour mot.
         </p>
@@ -700,7 +736,7 @@ export default function Page() {
           Cette scène est pour le personnage qui a fait une promesse à Jazhira, le fantôme de la lune. Il y a des siècles, la moitié de son village était partie chercher du grain sur Nirn. Il y avait deux petites filles à bord, Nisha et Zaïra. Le navire n’est jamais revenu, et le personnage a promis de chercher ce qu’ils étaient devenus.
         </p>
         <p>
-          Il va donc en Elsweyr, le pays des Khajiits. Une très vieille femme y épluche des fèves devant sa maison en chantonnant. Le personnage connaît cet air. C’est la berceuse que Jazhira fredonnait en recousant ses hamacs.
+          Il va donc en Elsweyr, le pays des Khajiits. Il n’a pas d’autre piste que la berceuse, alors il la chante de village en village. Un jour, quelqu’un chante la suite. C’est une très vieille femme qui épluche des fèves devant sa maison. Elle est de la famille de Nisha, née des siècles après elle. Elle a appris cet air de sa grand-mère, qui le tenait de la sienne.
         </p>
         <p>
           « Ça vient de ma famille. Il y a une tante restée dans la lune, et à la fin, deux petites filles descendent du ciel avec du grain plein les poches. On n’a jamais su ce que ça voulait dire. »
@@ -729,7 +765,7 @@ export default function Page() {
           S’il y a un gardien, finissez par lui. Il a gravé un trait par jour sur l’accoudoir du siège, à la suite de ceux de Jazhira. Il voit si bien Nirn qu’il sait à quelle heure on allume les lampes à Anvil. Demandez à son joueur ce qu’il a fait des cadeaux de ses compagnons. Si le gardien est un allié, racontez-le vous-même.
         </p>
         <p>
-          Ce jour-là, il entend des pas dans le puits. Quelqu’un a refait le voyage, à bord de l’Espoir ou d’un nouveau navire, plus petit. Demandez à la table qui descend. Est-ce qu’il vient pour une visite, ou pour prendre la place ? Ensuite, taisez-vous et laissez-les jouer.
+          Ce jour-là, il entend des pas dans le puits. Quelqu’un a refait le voyage, à bord de l’Espoir ou d’un nouveau navire, plus petit. Demandez à la table qui descend. Le cristal a eu un an pour se remplir, donc on peut changer de gardien. Est-ce que ce visiteur vient dire bonjour, ou prendre la place ? Ensuite, taisez-vous et laissez-les jouer.
         </p>
         <RuleBox title="Une suite après cette campagne" label="Pour une autre campagne">
           <p>

@@ -25,14 +25,15 @@
     "On l’a déjà dénoncée plusieurs fois et elle ne veut plus que ça arrive. Si elle croit que le groupe va la trahir, elle s’en va."
   ],
   "secrets": [
-    "Trois semaines avant l’évasion, elle se promenait la nuit dans le fort et elle est tombée sur trois feuilles volées au Thalmor, le parti des Hauts-Elfes. On les appelle « le dossier ». L’une d’elles est une carte qui mène à une ruine, l’Airain creux. Elle a cru à un trésor et elle l’a recopiée. La copie est cousue dans sa veste. Si les joueurs perdent le dossier, cette copie leur permet de continuer l’aventure.",
+    "Trois semaines avant l’évasion, elle n’était pas encore prisonnière. Elle se promenait la nuit dans le fort et elle est tombée sur trois feuilles volées au Thalmor, le parti des Hauts-Elfes. On les appelle « le dossier ». L’une d’elles est une carte qui mène à une ruine, l’Airain creux. Elle a cru à un trésor et elle l’a recopiée. La copie est cousue dans sa veste. Si les joueurs perdent le dossier, cette copie leur permet de continuer l’aventure.",
     "Elle a lu les deux autres feuilles et elle peut les raconter. L’une est une longue liste de morceaux de machines, livrés près d’Alinor, la capitale des Hauts-Elfes. L’autre ordonne de faire taire tous ceux qui ont lu ces papiers. Elle est signée Vaelion Sul. C’est le grand méchant de la campagne, et les joueurs ne le connaissent pas encore.",
     "Le dossier était fermé par un cachet, trois plumes autour d’un œil. Elle a déjà transporté des caisses avec ce dessin. Elle connaît deux personnes qui posaient des questions dessus, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle."
   ],
   "useInPlay": [
-    "Au scénario 1, elle prête une épingle au groupe pour ouvrir sa cellule. En échange, il doit ouvrir la sienne juste après. S’il ne le fait pas, elle s’en souviendra.",
+    "Au scénario 1, sa grille tombe et elle est libre, mais elle a peur de monter toute seule. Elle propose au groupe d’ouvrir sa cellule avec son épingle s’il l’emmène. S’il part sans elle, elle s’en souviendra.",
     "Au scénario 2, elle guide le groupe dans la montagne. Quand quelqu’un parle du dossier, faites-la toucher la doublure de sa veste et changer de sujet. Un joueur attentif comprendra qu’elle cache quelque chose.",
-    "Elle ne donne jamais rien, elle échange. Pour montrer sa carte ou pour donner les deux noms, elle veut qu’on lui promette un service à voix haute. Une seule promesse suffit pour les deux."
+    "Elle ne donne jamais rien, elle échange. Pour montrer sa carte ou pour donner les deux noms, elle veut qu’on lui promette un service à voix haute. Une seule promesse suffit pour les deux.",
+    "Elle se fâche si le groupe est parti sans elle, s’il a donné son nom aux Hauts-Elfes, ou s’il a livré Fenn, le jeune soldat blessé du scénario 2. Elle vend alors sa copie de la carte à Riven Sloane, et c’est lui qui aide le groupe à sa place."
   ],
   "hooks": [
     "Elle vient réclamer son service au scénario 8. À la capitale, il existe un papier qui permet à n’importe quel soldat de l’arrêter. Elle demande au groupe de le trouver et de le brûler.",

@@ -213,7 +213,7 @@ export default function Page() {
           Expliquez maintenant la règle aux joueurs, sans rien cacher. Les deux nuits ont eu lieu, mais le monde ne va en garder qu’une. Il gardera celle que tous les personnages raconteront ensemble, à voix haute. Dans la première, Livia est morte et sa lettre existe. Dans la deuxième, Livia est vivante et sa lettre n’existe plus.
         </p>
         <p>
-          La lettre est précieuse. Livia ne l’a jamais ouverte, mais on y lit quelles routes l’armée du Thalmor va fouiller. Dites-le aux joueurs avant qu’ils choisissent.
+          La lettre est précieuse. C’est le rapport d’un éclaireur de la Légion, et il y a noté quelles routes l’armée du Thalmor va fouiller. Livia ne l’a jamais ouverte. Dites aux joueurs ce qu’elle contient avant qu’ils choisissent.
         </p>
         <Choix
           titre="Quelle nuit racontent-ils ?"
@@ -221,7 +221,7 @@ export default function Page() {
             {
               quoi: 'Raconter la nuit du fleuve',
               prix: 'Livia disparaît',
-              suite: 'La chaise de Livia est vide. L’aubergiste trouve une assiette de trop sur la table, se demande pour qui il l’avait mise et la remporte. Les personnages gardent la lettre. Comme ils savent où l’armée va chercher, ils peuvent laisser de fausses traces sur ces routes. Ajoutez une neuvième case à l’horloge.'
+              suite: 'La chaise de Livia est vide. L’aubergiste enlève l’assiette de trop et dit que c’est bien triste, cette petite du courrier qui s’est noyée. Il l’a cherchée toute la nuit avec eux, il s’en souvient. Les personnages gardent la lettre. Comme ils savent où l’armée va chercher, ils peuvent laisser de fausses traces sur ces routes. Ajoutez une neuvième case à l’horloge.'
             },
             {
               quoi: 'Raconter la nuit des cartes',
@@ -232,7 +232,7 @@ export default function Page() {
         />
         <Autrement titre="Si le groupe choisit le fleuve et va voir Junia">
           <p>
-            Junia, c’est la fille de Livia. Elle va bien. La vieille dame qui l’élève à Skingrad raconte qu’elle l’a trouvée il y a quatre ans devant sa porte, dans un panier. Elle dit qu’elle n’a jamais eu d’enfant. Pour elle, Livia n’a jamais existé.
+            Junia, c’est la fille de Livia. Sa grand-mère ouvre la porte avec la petite sur le bras. Elle a mis un couvert de plus pour ce soir. Personne ne l’a encore prévenue, et elle demande aux personnages s’ils ont croisé sa fille sur la route.
           </p>
         </Autrement>
         <Autrement titre="Si les joueurs n’arrivent pas à se mettre d’accord">
@@ -240,7 +240,7 @@ export default function Page() {
             À midi, le monde choisit tout seul. La lettre s’efface dans tous les cas, et vous lancez un dé pour savoir ce que devient Livia.
           </p>
           <p>
-            Si le résultat est pair, elle disparaît au milieu d’une phrase. S’il est impair, elle reste en vie, mais elle se souvient de s’être noyée. Elle rentre chez elle sans se retourner et ne rejoint pas le bastion. Le groupe ne gagne donc ni la neuvième case ni la possibilité de relancer un jet.
+            Si le résultat est pair, elle disparaît au milieu d’une phrase, et tout le monde se souvient de l’avoir vue se noyer. S’il est impair, elle reste en vie, mais elle se souvient de s’être noyée. Elle rentre chez elle sans se retourner et ne rejoint pas le bastion. Le groupe ne gagne donc ni la neuvième case ni la possibilité de relancer un jet.
           </p>
         </Autrement>
         <p>
@@ -255,6 +255,11 @@ export default function Page() {
         <p>
           Depuis ce matin, trois personnes suivent le groupe en se relayant : un colporteur, une nonne et un garçon d’écurie. Ils sont payés par l’<Pnj slug="agent-vaelor">espion Vaelor</Pnj>, un Haut-Elfe qui travaille pour le Thalmor. Il court après les personnages depuis l’acte II, et il voudrait savoir où se cache leur chantier.
         </p>
+        <Autrement titre="Si Vaelor est mort à l’acte II">
+          <p>
+            Le Thalmor a envoyé un autre espion, qui a repris son nom, son carnet et son travail. Il est aussi poli que le premier. Dans toute la suite de la campagne, c’est lui que vous jouez quand on parle de Vaelor.
+          </p>
+        </Autrement>
         <Choix
           titre="Est-ce que le groupe les remarque ?"
           options={[
@@ -320,22 +325,17 @@ export default function Page() {
             {
               quoi: 'L’attaquer par surprise',
               test: 'Furtivité DD 14',
-              suite: 'Vaelor s’enfuit dès le premier coup reçu, et il laisse tomber sa sacoche. Dedans, il y a un sauf-conduit pour entrer sur le chantier du groupe. Il est rempli à la main, d’une écriture qui penche à gauche. Quelqu’un aide donc Vaelor de l’intérieur. Au scénario 11, cet indice donnera +2 au premier jet pour repérer un sabotage.',
+              suite: 'Vaelor s’enfuit dès le premier coup reçu, et il laisse tomber sa sacoche. Dedans, il y a un billet sans signature, d’une écriture qui penche à gauche : « J’ai la place. On m’emmène au chantier cette semaine, dans un chariot bâché. Je ne verrai pas la route. » Vaelor a donc un complice parmi les gens que Caeso vient d’engager. Au scénario 11, cet indice donnera +2 au premier jet pour repérer un sabotage.',
               rate: 'Vaelor les a vus venir, et ses deux soldats sont déjà à la porte. Il faut se battre. Vaelor s’enfuit quand même au premier coup reçu, et il laisse sa sacoche.'
             }
           ]}
         />
-        <Autrement titre="Si Vaelor est mort à l’acte II">
-          <p>
-            Un autre espion a repris son nom et son travail. Il est aussi poli que le premier.
-          </p>
-        </Autrement>
         <RuleBox title="Vaelor ne dit pas tout à l’armée" label="Pour vous seul">
           <p>
             Même s’il apprend où est le bastion, Vaelor ne le dit pas aux généraux du Thalmor. Il leur indique seulement la bonne région. L’armée ne saura où aller que le jour où l’horloge sera pleine.
           </p>
           <p>
-            Il obéit à son maître, l’archimage Vaelion, qui a une idée derrière la tête. Le groupe possède un petit cristal, et ce cristal est la clé de la machine de Masser. Vaelion compte le leur prendre là-haut. Il faut donc que leur navire parte. Il voudrait seulement qu’il parte trop vite, mal réparé, et qu’il ne puisse pas revenir.
+            Il obéit à son maître, l’archimage Vaelion, qui a une idée derrière la tête. Le groupe possède un petit cristal, et ce cristal est la clé de la machine de Masser. Il l’a fait chercher partout, sans réussir à le reprendre. Alors il préfère que le groupe le lui apporte là-haut, et il faut donc que leur navire parte. Il voudrait seulement qu’il parte trop vite, mal réparé, et qu’il ne puisse pas revenir.
           </p>
         </RuleBox>
       </BookSection>
@@ -409,7 +409,7 @@ export default function Page() {
 
       <BookSection title="Trois témoins qui ont vu le géant">
         <p>
-          Irius a une idée sur ce qui peut arrêter le Numidium, mais il veut en être sûr. Caeso a justement fait venir trois personnes qui ont vu le géant de près. Irius demande au groupe de les interroger à sa place. « Allez-y, vous. Moi, je leur ferais dire ce que j’ai envie d’entendre. »
+          Irius a une idée sur ce qui peut arrêter le Numidium, mais il veut en être sûr. En rentrant d’Anvil, Caeso a recueilli sur la route trois personnes qui ont vu le géant de près. Irius demande au groupe de les interroger à sa place. « Allez-y, vous. Moi, je leur ferais dire ce que j’ai envie d’entendre. »
         </p>
         <p>
           Les joueurs vont donc mener une petite enquête. Les trois témoins ont vu la même chose sans s’en rendre compte : quand la lune rouge est dans le ciel, le géant ne bouge plus.
@@ -720,7 +720,7 @@ export default function Page() {
         </p>
         <RuleBox title="Qui est cet homme" label="Pour vous seul">
           <p>
-            Il s’appelle Lucan Meroval et il travaille pour Vaelor. C’est le traître du chantier, et les joueurs devront le démasquer au scénario 11. Caeso l’a engagé à la capitale pour contrôler les pièces du navire. Il est arrivé cette semaine dans un chariot bâché, sans voir la route.
+            Il s’appelle Lucan Meroval et il travaille pour Vaelor. C’est le traître du chantier, et les joueurs devront le démasquer au scénario 11. Caeso l’a engagé à la capitale, avant de partir pour Anvil, pour contrôler les pièces du navire. Il est arrivé cette semaine dans un chariot bâché, sans voir la route. C’est pour ça qu’il n’a pas pu dire à Vaelor où est le bastion.
           </p>
           <p>
             Certains joueurs vont peut-être sursauter. Au scénario 8, ils ont pu interroger Tullus, un greffier du palais qui vendait des noms à un inconnu. Tullus racontait que cet inconnu lui rendait ses feuilles avec les fautes corrigées. L’inconnu, c’était Lucan. Si un joueur fait le lien, laissez-le se méfier.
@@ -798,10 +798,10 @@ export default function Page() {
         </p>
         <Bilan
           lignes={[
-            { fait: 'Le groupe a raconté la nuit du fleuve.', change: 'Livia n’a jamais existé. Sa lettre permet d’égarer l’armée, et l’horloge a neuf cases.', quand: 'Scénario 11' },
+            { fait: 'Le groupe a raconté la nuit du fleuve.', change: 'Livia est morte dans le fleuve. Sa lettre permet d’égarer l’armée, et l’horloge a neuf cases.', quand: 'Scénario 11' },
             { fait: 'Le groupe a raconté la nuit des cartes.', change: 'Livia est vivante, au bastion. Une fois par scénario, on peut relancer un jet de Sang-froid raté face à une distorsion.', quand: 'Scénarios 11 à 15' },
             { fait: 'Vaelor connaît le bastion et le chantier n’a pas bougé.', change: 'Deux soldats de plus attendent le groupe au Marais noir.', quand: 'Scénario 11' },
-            { fait: 'Le groupe a la sacoche de Vaelor.', change: 'Il connaît l’écriture penchée du traître. +2 au premier jet pour repérer un sabotage.', quand: 'Scénario 11' },
+            { fait: 'Le groupe a la sacoche de Vaelor.', change: 'Il a un billet du traître et il connaît son écriture penchée. +2 au premier jet pour repérer un sabotage.', quand: 'Scénario 11' },
             { fait: 'Il aurait fallu cocher une troisième case.', change: 'Les ouvriers sont épuisés. -2 au premier jet pour repérer un sabotage.', quand: 'Scénario 11' },
             { fait: 'Les calculs d’Irius ont été vérifiés et ils sont bons.', change: 'Le pilote a +2 à son premier jet.', quand: 'Scénario 12' },
             { fait: 'Les calculs d’Irius sont faux, ou personne ne les a vérifiés.', change: 'Le navire se posera loin de la machine. Le groupe commence avec 5 d’air au lieu de 6.', quand: 'Scénario 13' },

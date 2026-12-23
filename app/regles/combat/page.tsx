@@ -50,6 +50,21 @@ export default function Page() {
         <p>
           Les petites choses rapides ne comptent pas comme une action. Vous pouvez sortir votre arme, lâcher un objet ou crier quelque chose sans rien dépenser. Dans le même tour, vous avez donc le droit de courir jusqu’au bandit, de sortir votre épée, de le traiter de voleur de poules et de le frapper.
         </p>
+        <BookHeading>À quelle distance est l’ennemi</BookHeading>
+        <p>
+          On ne compte pas les mètres. Si vous ne savez pas à quelle distance se trouve quelqu’un, demandez au MJ. Il y a trois réponses possibles.
+        </p>
+        <ul>
+          <li><strong>Il est à côté de vous.</strong> Vous pouvez le frapper tout de suite. Il faut aussi être à côté d’un ami pour le relever ou lui faire boire une potion.</li>
+          <li><strong>Il est près de vous,</strong> par exemple de l’autre côté de la pièce. Votre déplacement suffit pour arriver à côté de lui, et il vous reste votre action pour le frapper.</li>
+          <li><strong>Il est loin de vous,</strong> par exemple à l’autre bout d’une grande cour ou en haut d’un rempart. Vous passez tout votre tour à courir, déplacement et action compris. Vous le frapperez au tour suivant.</li>
+        </ul>
+        <p>
+          Avec un arc ou un sort d’attaque, vous pouvez viser tous ceux que vous voyez. Ça marche même si l’ennemi est juste devant vous.
+        </p>
+        <p>
+          Vous avez aussi le droit de vous éloigner d’un ennemi, et il ne vous frappe pas au passage. Attendez-vous quand même à ce qu’il vous suive. Les ennemis se déplacent comme vous, avec les mêmes trois distances.
+        </p>
         <BookHeading>Attaquer</BookHeading>
         <p>
           Lancez 1d20 et ajoutez votre compétence. C’est Combat au contact pour une épée ou vos poings, Archerie pour un arc, et Destruction pour un sort. Si le total atteint la Garde de l’ennemi, vous le touchez.
@@ -58,7 +73,7 @@ export default function Page() {
           Lancez alors les dégâts de votre arme. Le MJ les retire de la Santé de l’ennemi, c’est-à-dire de ses points de vie. Quand il n’en a plus, il est hors de combat.
         </p>
         <ul>
-          <li>Une arme légère, comme une dague, fait 1d6 dégâts.</li>
+          <li>Une arme légère, comme une dague, fait 1d6 dégâts. C’est pareil pour vos poings ou pour un barreau de chaise.</li>
           <li>Une arme à une main, un arc ou une arbalète fait 1d8 dégâts.</li>
           <li>Une arme à deux mains fait 1d10 dégâts.</li>
         </ul>
@@ -66,7 +81,7 @@ export default function Page() {
           Par exemple, vous attaquez un garde qui a 11 en Garde. Vous avez +4 en Combat au contact et le dé donne 7. Ça fait 11, c’est juste assez et vous le touchez. Vous lancez 1d8 pour votre épée, vous faites 5, et il perd 5 points de Santé.
         </p>
         <p>
-          Vous pouvez aussi attaquer par surprise. Il faut d’abord réussir un test de Furtivité pour s’approcher ou se cacher. Si l’ennemi ne vous a pas vu venir, vous ajoutez 1d6 aux dégâts.
+          Vous pouvez aussi attaquer par surprise. Il faut d’abord réussir un test de Furtivité pour s’approcher ou se cacher. Si l’ennemi ne vous a pas vu venir, vous ajoutez 1d6 aux dégâts. Si le combat a déjà commencé, vous cacher prend votre action, et vous attaquerez par surprise au tour suivant.
         </p>
         <BookHeading>Éviter un coup</BookHeading>
         <p>
@@ -76,11 +91,11 @@ export default function Page() {
           Vous pouvez aussi esquiver au lieu de parer. Dans ce cas, vous ajoutez votre Athlétisme à la place de votre Défense. C’est interdit si vous portez une armure lourde, parce qu’elle est trop encombrante pour ça.
         </p>
         <p>
-          Éviter un coup ne prend pas votre action. Vous avez le droit de le faire à chaque fois qu’on vous attaque. Si un ennemi vous frappe deux fois dans le même tour, vous lancez le dé deux fois.
+          Ça marche de la même façon contre une épée, une flèche ou un éclair. Éviter un coup ne prend pas votre action. Vous avez le droit de le faire à chaque fois qu’on vous attaque. Si un ennemi vous frappe deux fois dans le même tour, vous lancez le dé deux fois.
         </p>
         <BookHeading>Quand le dé fait 20 ou 1</BookHeading>
         <p>
-          Si le dé tombe sur 20 quand vous attaquez, c’est un coup magnifique. Vous touchez à coup sûr, et vous n’avez pas besoin de lancer les dégâts : vous faites le maximum. Avec une épée à 1d8, ça fait 8.
+          Si le dé tombe sur 20 quand vous attaquez, c’est un coup magnifique. Vous touchez à coup sûr, et vous n’avez pas besoin de lancer les dégâts : vous faites le maximum. Avec une épée à 1d8, ça fait 8. Si c’était une attaque par surprise, le dé en plus fait aussi son maximum, donc 6.
         </p>
         <p>
           Si le dé tombe sur 1 quand vous essayez d’éviter un coup, c’est l’inverse. L’ennemi vous touche et c’est lui qui fait le maximum de dégâts.
@@ -91,6 +106,13 @@ export default function Page() {
         </p>
         <p>
           Pour tout le reste, la règle habituelle s’applique, même au milieu du combat. C’est le cas si vous forcez une porte ou si vous relevez un ami.
+        </p>
+        <BookHeading>Aider un ami</BookHeading>
+        <p>
+          Vous pouvez dépenser votre action pour aider quelqu’un, par exemple en distrayant l’ennemi qu’il attaque. Dites comment vous vous y prenez. Il ajoute +2 à son prochain jet.
+        </p>
+        <p>
+          Si vous voulez protéger un ami, placez-vous dans une porte ou dans un passage étroit et faites un test de Défense DD 12. Si vous réussissez, les ennemis ne passent pas jusqu’à votre prochain tour. Ils peuvent seulement s’en prendre à vous, ou tirer de loin.
         </p>
       </BookSection>
 
@@ -117,13 +139,22 @@ export default function Page() {
           Quand il est à terre, votre personnage ne peut plus rien faire, à part tenir le coup. À chacun de vos tours, faites un test d’Athlétisme DD 10. Si vous réussissez, il tient jusqu’au tour suivant. Si vous ratez, il reçoit une Blessure de plus. Il faut donc que quelqu’un vienne l’aider rapidement.
         </p>
         <p>
-          N’importe quel ami peut le relever. Il doit être à côté de lui, dépenser son action et faire un test de Guérison ou de Survie DD 10. Ce n’est pas un sort, donc ça ne coûte pas de Magie. L’ami serre un bandage ou lui donne deux claques, et le blessé rouvre les yeux avec 1 point de Santé. Il pourra agir à son prochain tour.
+          Pendant ce temps, les ennemis ne le frappent plus. Ils s’occupent de ceux qui sont encore debout.
+        </p>
+        <p>
+          N’importe quel ami peut le relever. Il doit être à côté de lui, dépenser son action et faire un test de Guérison ou de Survie DD 10. Ce n’est pas un sort, donc ça ne coûte pas de Magie. L’ami serre un bandage ou lui donne deux claques, et le blessé rouvre les yeux avec 1 point de Santé. Il pourra agir à son prochain tour. Si le test est raté, l’ami peut réessayer au tour suivant.
+        </p>
+        <p>
+          Un sort de soin ou une potion marche aussi. Dans ce cas, le blessé se relève avec les points de Santé que le sort ou la potion lui rend. Il garde quand même sa Blessure.
         </p>
         <p>
           Les Blessures ne disparaissent pas à la fin du combat. Si votre personnage en a déjà deux et qu’il retombe à 0 Santé, il meurt tout de suite. Si vous êtes MJ, rappelez-le au joueur avant que le combat commence, pour qu’il sache ce qu’il risque.
         </p>
         <p>
           Pour les ennemis, c’est plus simple. À 0 Santé, ils ne se battent plus. Le joueur qui a donné le dernier coup décide s’ils sont morts ou seulement assommés.
+        </p>
+        <p>
+          Si vous êtes MJ, il peut arriver que tous les personnages soient à terre. Arrêtez alors les tests. Le combat est perdu, mais l’histoire continue. Regardez d’abord si le scénario a prévu ce cas. Sinon, ils se réveillent plus tard avec 1 point de Santé, et leurs ennemis les ont dépouillés ou faits prisonniers.
         </p>
       </BookSection>
 
@@ -152,13 +183,19 @@ export default function Page() {
                   <strong>Nuit sûre</strong>
                   <small>un toit, un feu et quelqu’un qui monte la garde</small>
                 </td>
-                <td>Vous récupérez toute votre Santé et toute votre Magie. Un test de Guérison DD 12 peut aussi soigner une Blessure</td>
+                <td>Vous récupérez toute votre Santé et toute votre Magie. On peut aussi soigner une Blessure à chaque blessé</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p>
           Vous ne pouvez jamais dépasser votre maximum de Santé ou de Magie. Si votre maximum est de 14, que vous êtes à 12 et que le dé donne 5, vous remontez à 14.
+        </p>
+        <p>
+          Pour soigner une Blessure, il faut une nuit sûre et un test de Guérison DD 12. On nettoie la plaie, on la recoud et on change le bandage. Ce n’est pas un sort, donc ça ne coûte pas de Magie, et on peut essayer même avec 0 en Guérison. Un ami peut s’en occuper, ou le blessé lui-même.
+        </p>
+        <p>
+          On fait un seul test par blessé et par nuit. Si vous réussissez, il a une Blessure de moins. S’il vous manque de 1 à 4 points, la Blessure est soignée aussi, avec un petit ennui : par exemple, vous avez utilisé tous vos bandages. Si c’est raté, il faudra réessayer une autre nuit.
         </p>
         <p>
           Il peut arriver qu’on vous réveille au milieu de la nuit, par exemple si des loups attaquent. Dans ce cas, votre nuit ne vaut pas plus que dix minutes de repos.
@@ -182,10 +219,19 @@ export default function Page() {
         </p>
         <BookHeading>S’enfuir</BookHeading>
         <p>
-          Si le groupe veut s’enfuir, tout le monde fait un test d’Athlétisme pour courir ou de Furtivité pour disparaître. Le DD est l’Attaque de l’ennemi le plus fort. Si au moins la moitié des joueurs réussissent, tout le groupe s’échappe.
+          Le groupe décide de s’enfuir au début d’un tour, avant que quelqu’un ait joué. Pendant ce tour, les joueurs ne font rien d’autre. Chacun fait un test d’Athlétisme pour courir ou de Furtivité pour disparaître. Le DD est l’Attaque de l’ennemi le plus fort.
         </p>
         <p>
-          Il y a un risque pour ceux qui avaient un ennemi juste à côté d’eux. S’ils ont raté leur jet, ils reçoivent un dernier coup en partant, même si le groupe s’en sort.
+          <strong>Si au moins la moitié des joueurs réussissent,</strong> tout le groupe s’échappe et le combat est fini. Il manque de 1 à 4 points à quelqu’un ? Il compte parmi ceux qui réussissent.
+        </p>
+        <p>
+          Il y a quand même un risque pour ceux qui n’ont pas atteint le DD, même s’il ne leur manquait qu’un point. S’ils avaient un ennemi juste à côté d’eux, il leur donne un dernier coup pendant qu’ils partent. Ils peuvent essayer de l’éviter, avec Défense ou Athlétisme comme d’habitude.
+        </p>
+        <p>
+          <strong>Si plus de la moitié des joueurs ratent,</strong> personne n’arrive à partir et le combat continue. Il n’y a pas de dernier coup, mais les ennemis jouent leur tour normalement. Le groupe pourra essayer encore au tour suivant.
+        </p>
+        <p>
+          Si un ami est à terre, il ne fait pas de test. Il faut que quelqu’un dise qu’il le porte, et ils s’échappent ensemble. Vous vous occuperez de le relever une fois à l’abri.
         </p>
         <BookHeading>Se faire aider par un allié</BookHeading>
         <p>
@@ -342,7 +388,7 @@ export default function Page() {
 
         <BookHeading>Deuxième tour</BookHeading>
         <p>
-          La cheffe est maintenant tout près de Dro’zhan, donc Bastien préfère se battre à la dague. Lâcher son arc et sortir sa dague ne prend pas d’action, et il peut frapper tout de suite. Il fait 12, plus 2 en Combat au contact, ça donne 14. Il fallait 12. « Touché ! Et je fais… deux. Deux dégâts. » Il reste 1 point de Santé à la cheffe. Toute la table proteste.
+          La cheffe est maintenant juste devant Dro’zhan. « Elle est trop près, là, non ? J’ai le droit de tirer ? » demande Bastien. Le MJ lui dit que oui. Il fait 12, plus 4 en Archerie, ça donne 16. Il fallait 12. « Touché ! Et je fais… deux. Deux dégâts. » Il reste 1 point de Santé à la cheffe. Toute la table proteste.
         </p>
         <p>
           Nadia lance son dé et se lève de sa chaise. C’est un 20 ! Son épée fait donc le maximum de dégâts, c’est-à-dire 8. Le Grand avait justement 8 points de Santé et il s’écroule.
@@ -363,7 +409,7 @@ export default function Page() {
           « Il faut que tu le touches, et la cheffe est juste à côté de lui, répond le MJ. Tu peux y aller. Mais elle sera toujours debout. »
         </p>
         <p>
-          Chloé hésite, puis elle préfère envoyer un éclair sur la cheffe. Sa Magie passe de 17 à 16. Elle fait 11, plus 4, ça donne 15, et il fallait 12. L’éclair fait 3 dégâts. La cheffe n’avait plus qu’un point de Santé, elle tombe à son tour.
+          Chloé hésite, puis elle préfère envoyer un éclair sur la cheffe. C’est encore un sort mineur, et sa Magie passe de 17 à 16. Elle fait 11, plus 4, ça donne 15, et il fallait 12. L’éclair fait 3 dégâts. La cheffe n’avait plus qu’un point de Santé, elle tombe à son tour.
         </p>
 
         <BookHeading>Troisième tour</BookHeading>
@@ -390,7 +436,7 @@ export default function Page() {
           <li>Chloé fait 3. Oriane remonte de 5 à 8 points de Santé, et sa Magie remonte de 16 à 18.</li>
         </ul>
         <p>
-          Dro’zhan a toujours sa Blessure, et donc -1 à tous ses jets. Pour la soigner, il faut dormir une nuit dans un endroit sûr et réussir un test de Guérison DD 12.
+          Dro’zhan a toujours sa Blessure, et donc -1 à tous ses jets. Pour la soigner, il faut dormir une nuit dans un endroit sûr et réussir un test de Guérison DD 12. Oriane s’en chargera, elle a +4, et ça ne lui coûtera pas de Magie.
         </p>
         <p>
           « Il nous faut un toit, dit Nadia. Et vite, avant que l’autre revienne avec ses copains. » Le MJ sourit et note quelque chose sur son papier.

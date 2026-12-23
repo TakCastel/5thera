@@ -21,10 +21,10 @@ export default function Page() {
           Les personnages viennent de s’évader d’une prison de montagne, Fort Brisegrès. Des soldats hauts-elfes ont attaqué le fort cette nuit et ils ont l’ordre de ne laisser aucun témoin. Ils descendent maintenant la montagne pour rattraper les évadés.
         </p>
         <p>
-          Il reste quatre heures de nuit. En bas, il y a la frontière d’un autre pays, Lenclume, où les Hauts-Elfes sont détestés. Ils peuvent s’y glisser dans le noir, mais ils devront faire demi-tour au lever du soleil. Le groupe doit donc leur échapper jusqu’au matin. Ensuite, il pourra marcher tranquillement jusqu’à Puits-Maigre, le premier village de l’autre côté.
+          Il reste quatre heures de nuit. En bas, il y a la frontière d’un autre pays, Lenclume, où les Hauts-Elfes sont détestés. Les soldats peuvent s’y glisser dans le noir, mais ils devront faire demi-tour au lever du soleil. Le groupe doit donc leur échapper jusqu’au matin. Ensuite, il pourra marcher tranquillement jusqu’à Puits-Maigre, le premier village de l’autre côté.
         </p>
         <p>
-          En chemin, les personnages vont trouver Fenn, un soldat de dix-sept ans qui s’est enfui du fort et qui s’est tordu la cheville. S’ils s’arrêtent pour l’aider, ils risquent de perdre du temps. S’ils le laissent là, les soldats le trouveront.
+          En chemin, les personnages vont trouver Fenn, un soldat de dix-sept ans qui s’est enfui du fort et qui s’est démis la cheville. S’ils s’arrêtent pour l’aider, ils risquent de perdre du temps. S’ils le laissent là, les soldats le trouveront.
         </p>
         <p>
           Si la fuite tourne mal, la campagne ne s’arrête pas. Les personnages sont capturés, on leur prend leurs affaires, et ils ont une chance de s’évader juste avant l’aube.
@@ -70,7 +70,7 @@ export default function Page() {
 
         <BookHeading>Qui marche avec le groupe</BookHeading>
         <p>
-          <Pnj slug="srifa">S’rifa</Pnj> est une contrebandière khajiite, donc une femme-chat, qui était dans la cellule d’en face. Elle parle d’elle en disant « S’rifa » au lieu de « je ». Elle est là si les personnages lui ont ouvert sa cellule. Elle est passée des dizaines de fois dans ces collines avec sa marchandise sur le dos, alors elle peut les guider. Une seule fois dans la nuit, quand les joueurs le demandent, ses conseils donnent +2 à un jet.
+          <Pnj slug="srifa">S’rifa</Pnj> est une contrebandière khajiite, donc une femme-chat, qui était dans la cellule d’en face. Elle parle d’elle en disant « S’rifa » au lieu de « je ». Pendant l’attaque, sa grille est tombée, et elle a proposé aux personnages d’ouvrir la leur s’ils l’emmenaient. S’ils ont accepté, elle est là. Sinon, elle est partie de son côté. Elle est passée des dizaines de fois dans ces collines avec sa marchandise sur le dos, alors elle peut les guider. Une seule fois dans la nuit, quand les joueurs le demandent, ses conseils donnent +2 à un jet.
         </p>
         <p>
           Ammar est là si les personnages l’ont sauvé dans la cour du fort. Il a deux côtes cassées et il ne peut pas marcher seul. Un personnage doit le soutenir, et celui-là a -2 à ses jets d’Athlétisme. Ammar ne veut pas qu’on le porte, et il s’excuse chaque fois qu’il trébuche.
@@ -86,7 +86,7 @@ export default function Page() {
 
         <BookHeading>Ce qui les ralentit</BookHeading>
         <p>
-          Demandez aux joueurs si leurs personnages ont encore leurs fers de prisonnier aux poignets. Si c’est le cas, ils ont toujours -2 à leurs jets d’Athlétisme. Ils pourront trouver une clé plus tard dans la nuit.
+          Demandez aux joueurs si leurs personnages ont encore leurs fers de prisonnier aux poignets. Si c’est le cas, ils ont toujours -2 à leurs jets d’Athlétisme. Si S’rifa est là, elle peut les ouvrir avec son épingle, mais il lui faut dix minutes par personne et les soldats arrivent. Elle le fera au matin. En attendant, ils pourront peut-être trouver une clé plus tard dans la nuit.
         </p>
         <p>
           Une armure lourde fait du bruit et donne -2 en Furtivité. Pour enlever ce malus, il suffit que le joueur pense à emballer les boucles dans du tissu.
@@ -121,11 +121,11 @@ export default function Page() {
 
       <BookSection title="Trois chemins pour descendre">
         <p>
-          Le groupe vient de quitter le fort en courant. Il s’arrête une minute pour souffler et il doit choisir par où descendre jusqu’à la frontière.
+          À la fin du scénario 1, le groupe était caché derrière les premiers rochers et des soldats sortaient du fort avec des torches. Il repart en courant. Un peu plus bas, il doit choisir par où descendre jusqu’à la frontière.
         </p>
         <ALire>
           <p>
-            Vous courez jusqu’à avoir mal aux côtes, puis vous vous laissez tomber derrière un gros rocher. La pluie s’est arrêtée. Là-haut, le fort brûle encore et le bas des nuages est orange. Une longue ligne de torches descend vers vous.
+            Vous dévalez la pente dans la boue et vous vous arrêtez quand vos côtes n’en peuvent plus. La pluie a cessé. Là-haut, le fort brûle encore et le bas des nuages est orange. Une longue ligne de torches descend vers vous.
           </p>
           <p>
             En bas, il fait presque noir. Sur la gauche, vous devinez une crête de pierre. Juste en dessous, au milieu, il y a une ravine pleine de ronces. À droite, une bande de sable clair part dans la nuit. C’est sans doute une rivière à sec.
@@ -197,7 +197,7 @@ export default function Page() {
           options={[
             {
               quoi: 'Courir jusqu’aux pierres rouges',
-              suite: 'Ça marche sans jet, et la Distance monte de 1. Un soldat de l’Empire n’a pas le droit d’entrer en Lenclume, donc Decius s’arrête à la frontière et les regarde partir. Puis il voit les torches des elfes et il remmène ses hommes.'
+              suite: 'Ça marche sans jet, et la Distance ne change pas. Un soldat de l’Empire n’a pas le droit d’entrer en Lenclume, donc Decius s’arrête à la frontière et les regarde partir. Puis il voit les torches des elfes et il remmène ses hommes.'
             },
             {
               quoi: 'Lui dire la vérité',
@@ -319,13 +319,16 @@ export default function Page() {
           C’est Fenn. Il a dix-sept ans et il est né à Puits-Maigre, le village où va le groupe. Au printemps, il s’est engagé dans l’armée de l’Empire parce qu’on y touche une paye et une paire de bottes, et on l’a envoyé à Fort Brisegrès.
         </p>
         <p>
-          Il s’était fait un ami parmi les prisonniers. Pendant l’attaque, il a pris la clé qui ouvre les fers et il a voulu aller le délivrer. Mais arrivé en haut de l’escalier des cachots, il a eu trop peur pour descendre. Il s’est enfui, et il a honte.
+          Il s’était fait un ami parmi les prisonniers. Pendant l’attaque, il a décroché une clé et il a voulu aller le délivrer. Dans la panique, il s’est même trompé de clé : la sienne ouvre les fers, pas les cellules. Arrivé en haut de l’escalier des cachots, il a eu trop peur pour descendre. Il s’est enfui, et il a honte.
         </p>
         <p>
           « Vous étiez en bas, vous aussi ? » Il regarde leurs poignets. « Il y avait un grand, avec une oreille abîmée. C’est mon ami. Il est sorti ? »
         </p>
         <p>
-          Cet ami était dans une cellule voisine de celles des personnages. Au scénario 1, ils ont pu le libérer avec trois autres prisonniers, ou le laisser enfermé. Ils savent donc ce qu’ils doivent répondre à Fenn, et ils peuvent aussi lui mentir. Laissez-leur le temps de parler.
+          Cet ami était dans une cellule voisine de celles des personnages. Au scénario 1, ils ont pu le libérer avec trois autres prisonniers, ou le laisser enfermé. Laissez-les choisir ce qu’ils répondent, ils peuvent aussi mentir.
+        </p>
+        <p>
+          Si Fenn apprend que son ami est sorti, il se détend d’un coup. « Il court vite, vous savez. » S’il apprend qu’on l’a laissé en bas, il baisse les yeux. « Moi non plus, je ne suis pas descendu. » Personne ne sait ce que ce grand gaillard est devenu, et on ne le reverra pas.
         </p>
         <p>
           Ensuite, faites entendre un sifflet à deux cents pas, puis un deuxième qui lui répond. Les soldats reviennent et il faut se décider.
@@ -348,7 +351,7 @@ export default function Page() {
             },
             {
               quoi: 'Le faire crier pour attirer les soldats',
-              suite: 'Tous les elfes courent vers lui et la Distance monte de 2. Le groupe l’entend crier longtemps. Il décrira tout le monde, et les portraits seront ressemblants. Si S’rifa est là, elle est écœurée, parce qu’elle aussi, on l’a déjà livrée à des soldats. Elle marche devant sans dire un mot et elle n’aide plus personne jusqu’au matin.'
+              suite: 'Tous les elfes courent vers lui et la Distance monte de 2. Le groupe l’entend crier longtemps. Il décrira tout le monde, et les portraits seront ressemblants. Si S’rifa est là, elle s’en va dans le noir sans dire un mot. Elle aussi, on l’a déjà livrée à des soldats. Elle est maintenant fâchée avec le groupe.'
             }
           ]}
         />
@@ -366,7 +369,7 @@ export default function Page() {
         </p>
         <Plan id="act-i/the-pursuit" cle="goulet" />
         <p>
-          Si S’rifa est là et qu’elle leur parle encore, elle regarde le bloc avec beaucoup d’intérêt. « S’rifa passe sous ce caillou depuis des années. Elle s’est toujours demandé ce que ça ferait, s’il tombait. »
+          Si S’rifa est là, elle regarde le bloc avec beaucoup d’intérêt. « S’rifa passe sous ce caillou depuis des années. Elle s’est toujours demandé ce que ça ferait, s’il tombait. »
         </p>
         <p>
           Les joueurs choisissent ensemble un seul plan et font un seul jet. À partir de maintenant, la Distance peut monter jusqu’à 5. S’ils ont une autre idée et qu’elle tient debout, acceptez-la, avec le même DD et les mêmes effets.
@@ -472,7 +475,7 @@ export default function Page() {
           Laissez chaque joueur répondre, mentir ou se taire. Larethil ne les libérera pas, quoi qu’ils disent. Mais si S’rifa voyageait avec eux, elle est cachée dans un buisson et elle écoute. Si quelqu’un donne son nom, elle ne viendra pas les aider.
         </p>
         <p>
-          Larethil se relève et donne ses ordres devant eux, sans baisser la voix. Un cavalier va afficher leurs portraits dans les villages, puis des soldats déguisés en marchands iront voir qui les a aidés. Ensuite, elle s’éloigne pour rassembler ses hommes.
+          Larethil se relève et donne ses ordres devant eux, sans baisser la voix. Un cavalier va quand même afficher leurs portraits dans les villages, avec une prime. Elle espère que des gens à qui ils ont parlé viendront la réclamer. Des soldats déguisés en marchands passeront ensuite les cueillir. Puis elle s’éloigne pour rassembler ses hommes.
         </p>
 
         <BookHeading>S’évader avant l’aube</BookHeading>
@@ -483,7 +486,7 @@ export default function Page() {
           Si le groupe a aidé Fenn, c’est lui. Il est revenu en boitant avec sa clé. Il tremble tellement qu’il s’y reprend à trois fois pour trouver la serrure.
         </p>
         <p>
-          Sinon, c’est S’rifa, avec l’épingle qui lui sert à ouvrir les serrures. Elle vient si elle était du voyage, si personne n’a donné son nom et si le groupe n’a pas fait crier Fenn. Et si un personnage a échappé aux soldats, il peut aussi venir délivrer ses amis.
+          Sinon, c’est S’rifa, avec l’épingle qui lui sert à ouvrir les serrures. Elle vient si elle était encore avec eux et si personne n’a donné son nom. Et si un personnage a échappé aux soldats, il peut aussi venir délivrer ses amis.
         </p>
         <p>
           Dans tous ces cas, il n’y a pas de jet à faire. Le garde dort toujours, et leur sauveur lui a déjà volé son arme.
@@ -497,8 +500,13 @@ export default function Page() {
           </p>
         </Autrement>
         <p>
-          Les personnages repassent la frontière en courant. Ils traversent les hautes herbes et le goulet, et ils arrivent dans le creux abrité en même temps que le soleil. Il fait trop clair pour que Larethil les suive. Mais elle a eu le temps de bien les regarder, donc les portraits des avis de recherche seront ressemblants.
+          Les personnages repassent la frontière en courant. Ils traversent les hautes herbes et le goulet, et ils arrivent dans le creux abrité en même temps que le soleil. Il fait trop clair pour que Larethil les suive. Ses faux marchands, eux, ont maintenant des fugitifs à rattraper. Et comme elle a eu le temps de bien les regarder, les portraits des avis de recherche seront ressemblants.
         </p>
+        <Autrement titre="Si le groupe a été capturé avant de rencontrer Fenn">
+          <p>
+            Il le trouve maintenant, en retraversant les hautes herbes. Jouez « Un garçon blessé dans un buisson », sans les sifflets et sans changer la Distance. Les soldats sont repartis, donc emmener Fenn ne coûte plus rien.
+          </p>
+        </Autrement>
       </BookSection>
 
       <BookSection title="Le soleil se lève enfin">
@@ -536,7 +544,7 @@ export default function Page() {
           Jouez cette scène si le groupe n’a pas le dossier et s’il s’entend encore bien avec S’rifa.
         </p>
         <p>
-          Trois semaines avant l’attaque, S’rifa se promenait la nuit dans le fort et elle est tombée sur le dossier. Elle a cru que la carte menait à un trésor. Elle l’a recopiée, puis elle a recollé le cachet de cire pour que ça ne se voie pas. La copie est cousue dans sa veste. Elle voudrait bien en parler au groupe, mais elle n’ose pas.
+          Trois semaines avant l’attaque, S’rifa n’était pas encore prisonnière. Elle se promenait la nuit dans le fort et elle est tombée sur le dossier. Elle a cru que la carte menait à un trésor. Elle l’a recopiée, puis elle a recollé le cachet de cire pour que ça ne se voie pas. La copie est cousue dans sa veste. Elle voudrait bien en parler au groupe, mais elle n’ose pas.
         </p>
         <p>
           Demandez un jet de Perception DD 12. Si quelqu’un réussit, il remarque qu’elle touche sans arrêt la doublure de sa veste.
@@ -580,7 +588,7 @@ export default function Page() {
           « Les elfes sont rentrés, mais ils ne vont pas vous oublier. D’abord, ils vont faire coller vos portraits partout. Ensuite, ils enverront leurs faux marchands. Ça vous laisse deux ou trois heures. Alors on descend au village, vous mangez, on vous soigne, et vous trouvez quelqu’un pour vous expliquer cette histoire de machines. »
         </p>
         <p>
-          « S’rifa passe devant. Comptez jusqu’à mille et venez à l’auberge, elle s’appelle le Seau percé. Et trouvez-vous des noms ! Des noms ordinaires. On va vous demander qui vous êtes, et il ne faudra pas réfléchir. »
+          « S’rifa passe devant, pour voir si la place est tranquille. Comptez jusqu’à mille et venez à l’auberge, elle s’appelle le Seau percé. Et trouvez-vous des noms ! Des noms ordinaires. On va vous demander qui vous êtes, et il ne faudra pas réfléchir. »
         </p>
         <p>
           Demandez à chaque joueur de choisir un faux nom, puis arrêtez la partie. Le scénario 3 commence une petite heure plus tard, à l’entrée de Puits-Maigre. Un homme avec une lance y surveille la route, et il les regarde arriver.
@@ -612,6 +620,7 @@ export default function Page() {
             { fait: 'Le groupe a une cape elfique.', change: 'Hadring, le forgeron du village, l’échangera contre une arme et une armure légère pour chacun.', quand: 'Scénario 3' },
             { fait: 'Le groupe a toujours le dossier.', change: 'Il a la carte de la ruine, et il peut prouver ce que prépare le Thalmor.', quand: 'Scénarios 3 et 4' },
             { fait: 'S’rifa a donné sa copie de la carte.', change: 'Le groupe a la carte, mais il n’a pas de preuves. Il doit aussi un service à S’rifa.', quand: 'Acte II et scénario 8' },
+            { fait: 'Le groupe a fait crier Fenn, ou il a donné le nom de S’rifa à Larethil.', change: 'S’rifa est fâchée. Elle part au village sans le groupe et vend sa copie de la carte à un faussaire.', quand: 'Scénario 3' },
             { fait: 'Le groupe n’a ni le dossier ni la copie.', change: 'Il trouvera la copie de la carte à l’auberge du village.', quand: 'Scénario 3' },
             { fait: 'Ammar est resté avec le groupe jusqu’au matin.', change: 'Une fois soigné, il racontera toute l’histoire et donnera le nom de deux personnes qui savent lire la carte.', quand: 'Scénario 3' },
             { fait: 'Les soldats ont repris Ammar cette nuit.', change: 'Le groupe a la moitié d’un petit bâton en os. En ville, un ami d’Ammar la reconnaîtra.', quand: 'Scénarios 3 et 4' },

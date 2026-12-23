@@ -32,7 +32,7 @@
     "Au scénario 1, le Thalmor attaque la prison pour le reprendre. Quand les personnages arrivent dans la cour, il est à genoux entre des soldats et il les appelle à l’aide. Ils ne le connaissent pas. Laissez les joueurs décider ce qu’ils veulent risquer pour lui.",
     "S’ils l’ont sauvé, il s’enfuit avec eux dans la montagne au scénario 2. Il marche lentement, parce qu’il a deux côtes cassées. Si le groupe se fait capturer cette nuit-là, les soldats emmènent Ammar et on ne le revoit pas pendant l’aventure.",
     "S’il est toujours là au scénario 3, il raconte toute son histoire et il donne les noms de ses deux amis. Ensuite, il part se cacher dans un chariot de Ra’zzir, un marchand qui voyage en caravane.",
-    "Si le Thalmor l’emmène, il laisse tomber son petit bâton en os devant les personnages. Au scénario 3, c’est quelqu’un d’autre qui leur donne les deux noms : S’rifa, une contrebandière évadée avec eux, ou Riven Sloane, un faussaire."
+    "Si le Thalmor l’emmène, il laisse tomber sa moitié du petit bâton en os devant les personnages. Au scénario 3, c’est quelqu’un d’autre qui leur donne les deux noms : S’rifa, une contrebandière évadée avec eux, ou Riven Sloane, un faussaire."
   ],
   "hooks": [
     "S’il est resté libre, il vient voir les personnages au scénario 15, un an après la fin de l’aventure. Il vient rechercher sa moitié du petit bâton en os, et il reste dîner.",

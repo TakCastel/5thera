@@ -266,7 +266,7 @@
     },
     "plateau": {
       "titre": "Le plateau au-dessus de la ruine",
-      "phrase": "Le grand puits s’ouvre au milieu. Un seul sentier descend du plateau, vers la gauche.",
+      "phrase": "Le grand puits s’ouvre au milieu. Un seul sentier en repart, vers la gauche, entre deux murs de roche.",
       "l": 624,
       "h": 496,
       "joueurs": "autre"
@@ -460,7 +460,7 @@
     },
     "couloir": {
       "titre": "Le couloir des gardes morts",
-      "phrase": "On entre par la porte, en bas, et on descend vers la grande salle. Les deux gardes marchent entre la première fosse et la deuxième.",
+      "phrase": "On entre par la porte, en bas, et on descend vers la grande salle. Les deux gardes marchent entre la première fosse et la deuxième, à côté de la chaîne d’alarme.",
       "l": 440,
       "h": 660,
       "joueurs": "meme"
@@ -481,7 +481,7 @@
     },
     "serre": {
       "titre": "La serre",
-      "phrase": "On entre à gauche, par l’arche. Les cristaux couvrent tous les murs.",
+      "phrase": "On entre à gauche, par l’arche. Les cristaux couvrent tous les murs, et les tombes sont au fond.",
       "l": 560,
       "h": 424,
       "joueurs": "meme"

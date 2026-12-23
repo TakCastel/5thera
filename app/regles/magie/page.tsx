@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { BookHeading } from '@/components/BookHeading'
 import { BookPage } from '@/components/BookPage'
 import { BookSection } from '@/components/BookSection'
@@ -33,14 +34,14 @@ const GUERISON: readonly Sort[] = [
 
 const ILLUSION: readonly Sort[] = [
   { palier: 'Mineur', nom: 'Bruit ou lueur', effet: 'Un bruit ou une lumière apparaît là où vous voulez, et les gens regardent de ce côté.' },
-  { palier: 'Mineur', nom: 'Sourdine', effet: 'On n’entend presque plus les pas du groupe. Vous avez +2 à un test de Furtivité.' },
-  { palier: 'Majeur', nom: 'Invisibilité', effet: 'Une personne devient invisible quelques instants. Si elle attaque, on la voit de nouveau.' },
+  { palier: 'Mineur', nom: 'Sourdine', effet: 'On n’entend presque plus les pas du groupe. Chacun a +2 à son prochain test de Furtivité.' },
+  { palier: 'Majeur', nom: 'Invisibilité', effet: 'Une personne devient invisible quelques instants, le temps de traverser une cour. Si elle attaque, on la voit de nouveau.' },
   { palier: 'Majeur', nom: 'Apaisement', effet: 'Une personne arrête de se battre, tant qu’on ne la menace pas.' },
   { palier: 'Grand', nom: 'Panique', effet: 'Une foule ou une troupe entière s’enfuit, ou se calme, jusqu’à la fin de la scène.' }
 ]
 
 const CONJURATION: readonly Sort[] = [
-  { palier: 'Mineur', nom: 'Dague liée', effet: 'Une arme légère (1d6) apparaît dans votre main jusqu’à la fin de la scène.' },
+  { palier: 'Mineur', nom: 'Dague liée', effet: 'Une arme légère (1d6) apparaît dans votre main jusqu’à la fin de la scène. Pour frapper avec, utilisez Combat au contact.' },
   { palier: 'Mineur', nom: 'Familier', effet: 'Un petit esprit va voir derrière une porte et revient tout vous raconter.' },
   { palier: 'Majeur', nom: 'Atronach', effet: 'Une créature de feu, de glace ou de foudre se bat avec vous jusqu’à la fin du combat (voir plus bas).' },
   { palier: 'Majeur', nom: 'Renvoi', effet: 'Une créature d’Oblivion pas trop puissante retourne d’où elle vient.' },
@@ -98,7 +99,7 @@ export default function Page() {
           Les sorts sont rangés en trois paliers, du plus facile au plus dur : mineurs, majeurs et grands. Dès que vous avez +1 dans une école, vous pouvez lancer ses sorts mineurs et majeurs. Pour les grands, il faut avoir +6. Si vous êtes à 0, vous ne pouvez rien lancer dans cette école.
         </p>
         <p>
-          Vous n’avez pas de liste à apprendre par cœur. Les sorts de cette page sont des exemples, et vous pouvez en inventer. Si vous voulez geler une flaque sous les pieds d’un garde, dites-le au MJ, le maître du jeu. Il vous dira si c’est un sort mineur, majeur ou grand.
+          Vous n’avez pas de sorts à choisir ni de liste à apprendre par cœur. Si vous avez le niveau qu’il faut dans une école, vous connaissez tous ses sorts. Ceux de cette page sont des exemples, et vous pouvez en inventer d’autres. Si vous voulez geler une flaque sous les pieds d’un garde, dites-le au MJ, le maître du jeu. Il vous dira si c’est un sort mineur, majeur ou grand.
         </p>
       </BookSection>
 
@@ -114,6 +115,9 @@ export default function Page() {
         </ol>
         <p>
           Si vous ratez, vos points sont dépensés quand même. Et si vous êtes en plein combat, le sort prend votre action. Vous ne pourrez donc pas donner un coup d’épée dans le même tour.
+        </p>
+        <p>
+          Vous pouvez viser tous les gens et tous les objets que vous voyez, sauf quand le sort demande de toucher quelqu’un. Et vous n’avez pas besoin de poser votre arme ou votre bouclier avant.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -156,15 +160,18 @@ export default function Page() {
 
         <BookHeading>Attaquer avec un sort</BookHeading>
         <p>
-          Quand un sort doit blesser quelqu’un, on n’utilise pas le DD du tableau. Chaque ennemi a une Garde, c’est-à-dire un chiffre à atteindre pour le toucher. Il faut atteindre ce chiffre, exactement comme avec une épée.
+          Quand un sort doit blesser quelqu’un, on n’utilise pas le DD du tableau. Chaque ennemi a une Garde, c’est-à-dire un chiffre à atteindre pour le toucher. Il faut atteindre ce chiffre, exactement comme avec une épée. Et comme avec une épée, s’il vous manque un seul point, c’est raté. Si le dé tombe sur 20, vous faites le maximum de dégâts.
         </p>
         <p>
           Certains sorts, comme Boule de feu, touchent tous les gens rassemblés au même endroit. On les appelle des sorts de zone. Vous lancez le dé une seule fois, et vous comparez votre total à la Garde de chacun. Si vous faites 12, vous touchez le soldat qui a 11 en Garde, mais le mage qui a 13 n’a rien.
         </p>
 
-        <BookHeading>Soigner en plein combat</BookHeading>
+        <BookHeading>Rendre de la Santé avec un sort</BookHeading>
         <p>
-          Pour soigner quelqu’un pendant un combat, le DD est toujours de 10. Ça ne change pas, même avec un sort majeur ou un grand sort. Vous payez par contre le prix normal.
+          Quand un sort rend de la Santé, le DD est toujours de 10, pendant un combat ou au calme. Ça ne change pas, même avec un sort majeur ou un grand sort. Vous payez par contre le prix normal.
+        </p>
+        <p>
+          Vous pouvez vous soigner vous-même. Vous pouvez aussi soigner un ami tombé à 0 point de Santé, et il se relève avec les points que vous lui rendez. Un sort n’enlève pas les Blessures. Pour ça, il faut une nuit de repos, et c’est expliqué dans la page <Link href="/regles/combat">Combat et blessures</Link>.
         </p>
 
         <BookHeading>Quand l’autre résiste</BookHeading>
@@ -203,7 +210,7 @@ export default function Page() {
           C’est la magie des combats. Vous lancez du feu, du givre ou de la foudre sur vos ennemis, et les armées paient très cher les gens comme vous.
         </p>
         <p>
-          Choisissez selon la personne que vous avez en face. Le feu fait peur aux animaux et aux foules. Le givre ralentit ceux qu’il touche. Et les mages détestent la foudre.
+          Choisissez selon la personne que vous avez en face. Le feu fait peur aux animaux et aux foules. Le givre ralentit ceux qu’il touche. Et les mages détestent la foudre. Les dégâts ne changent pas, mais le MJ peut s’en servir pour raconter la suite : le loup touché par le feu recule, et le soldat touché par le givre n’arrive plus à vous rattraper.
         </p>
         <Sorts liste={DESTRUCTION} />
 
@@ -236,7 +243,7 @@ export default function Page() {
           Avec cette magie, vous faites venir une arme ou une créature d’un autre monde, l’Oblivion. C’est là que vivent les Daedra, qui sont à peu près des démons. Quand vous n’en avez plus besoin, vous renvoyez tout ça là-bas. C’est très pratique le jour où on vous a pris votre épée à l’entrée d’un palais.
         </p>
         <p>
-          On peut aussi s’en servir pour relever des morts et leur donner des ordres. C’est très mal vu presque partout. Si ça vous tente, parlez-en d’abord aux autres joueurs, parce que leurs personnages risquent de mal le prendre.
+          On peut aussi s’en servir pour interroger un mort, ou pour le relever et lui donner des ordres. Ce sont des sorts majeurs. Si le mort se bat pour vous, il suit les règles de l’atronach, plus bas sur cette page. Attention, relever les morts est très mal vu presque partout. Si ça vous tente, parlez-en d’abord aux autres joueurs, parce que leurs personnages risquent de mal le prendre.
         </p>
         <Sorts liste={CONJURATION} />
 
@@ -276,7 +283,7 @@ export default function Page() {
 
       <BookSection title="Préparer une potion">
         <p>
-          Pas besoin d’être mage pour préparer une potion. Il faut les bonnes plantes, une heure de calme, et réussir un test de Survie ou de Guérison DD 12.
+          Pas besoin d’être mage pour préparer une potion. Il faut les bonnes plantes, une heure de calme, et réussir un test de Survie ou de Guérison DD 12. Ça vous donne une potion. Ça ne coûte pas de Magie.
         </p>
         <p>
           Celui qui boit une potion ordinaire récupère 1d6 points de Santé, ou 3 points de Magie. Ça dépend de la potion, et vous choisissez laquelle vous préparez. En plein combat, la boire prend votre action.

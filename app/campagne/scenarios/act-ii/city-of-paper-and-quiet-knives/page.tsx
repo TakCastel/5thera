@@ -70,7 +70,7 @@ export default function Page() {
             <strong>Chaque jet raté en ville</strong> ajoute 1 point, même s’il est raté de peu. Certains choix vous disent déjà d’ajouter 1 point quand on rate. Dans ce cas, comptez-le une seule fois. Les jets faits pendant un combat ou un interrogatoire n’ajoutent rien.
           </p>
           <p>
-            <strong>À 3 points,</strong> Vaelor a leur description. L’aubergiste dit soudain qu’il n’a plus de chambre, et il faut aller dormir chez Maren, la guérisseuse de la ville. Le contact devient très prudent lui aussi, et il ne veut plus les voir que dans la cave de la librairie.
+            <strong>À 3 points,</strong> Vaelor a leur description. L’aubergiste avertit le groupe qu’on est venu poser des questions sur lui, et il lui conseille d’aller dormir quelques nuits chez Maren, la guérisseuse de la ville. Le contact devient très prudent lui aussi, et il ne veut plus les voir que dans la cave de la librairie.
           </p>
           <p>
             <strong>À 6 points,</strong> Vaelor les fait arrêter. Jouez la partie « Si le groupe se fait arrêter », plus bas sur cette page, puis redescendez à 3.
@@ -256,10 +256,10 @@ export default function Page() {
 
       <BookSection title="Le contact se cache">
         <p>
-          Le deuxième jour, les personnages cherchent le contact, Celinne à Haltevoie ou Salim à Sentinelle. S’ils vont à son travail, on leur répond qu’il est en voyage. S’ils demandent à Bren, l’aubergiste, il leur dit la même chose.
+          Le deuxième jour, les personnages cherchent le contact, Celinne à Haltevoie ou Salim à Sentinelle. S’ils vont le demander à son travail, on leur répond qu’il est en voyage. Bren, l’aubergiste, a entendu dire la même chose.
         </p>
         <p>
-          Ce n’est pas vrai. Le contact est bien en ville, mais il a peur. Il recevait une lettre d’Ammar tous les mois, et il y a des mois, les lettres se sont arrêtées d’un coup. Il se dit qu’Ammar a été arrêté et qu’il a peut-être donné des noms. En réalité, Ammar n’a parlé de personne.
+          Ce n’est pas vrai. Le contact travaille tous les jours, comme d’habitude. Il a seulement demandé à ses collègues de répondre ça aux inconnus, parce qu’il a peur. Il recevait une lettre d’Ammar tous les mois, et il y a des mois, les lettres se sont arrêtées d’un coup. Il se dit qu’Ammar a été arrêté et qu’il a peut-être donné des noms. En réalité, Ammar n’a parlé de personne.
         </p>
 
         <BookHeading>Pip connaît quelqu’un</BookHeading>
@@ -278,7 +278,7 @@ export default function Page() {
           Elle sert du thé à tout le monde. Elle veut bien faire venir le contact ce soir même, mais elle a un ennui, et elle voudrait que le groupe s’en occupe d’abord.
         </p>
         <p>
-          « J’ai prêté un vieux livre à la petite <Pnj slug="apprentice-sera-linne">Sera Linne</Pnj>, l’apprentie du traducteur. C’est un relevé de mines, avec les galeries et les chemins. Hier, le Thalmor est venu me le demander. J’ai dit que je ne l’avais jamais eu, sauf que mon nom est écrit dedans. Rapportez-le-moi, et ce soir vous voyez votre ami. »
+          « J’ai prêté un vieux livre à la petite <Pnj slug="apprentice-sera-linne">Sera Linne</Pnj>, l’apprentie du traducteur. C’est un relevé de mines, avec les galeries et les chemins. Hier, le Thalmor est venu me le demander. J’ai dit que je ne l’avais jamais eu, sauf que mon nom est écrit dedans. Si on me voit avec la petite, je suis fichue. Vous, on ne vous connaît pas. Rapportez-le-moi, et ce soir vous voyez votre ami. »
         </p>
 
         <BookHeading>Sera n’ose plus rentrer chez elle</BookHeading>
@@ -315,12 +315,12 @@ export default function Page() {
             {
               quoi: 'Payer Nahla et ne pas s’en mêler',
               prix: '20 septims',
-              suite: 'Nahla accepte l’argent à la place du service, et elle envoie Pip chercher le livre. Personne n’aide Sera, donc elle est enlevée la nuit suivante.'
+              suite: 'Nahla accepte l’argent à la place du service, et elle s’en sert pour payer un porteur qui ira chercher le livre. Personne n’aide Sera, donc elle est enlevée la nuit suivante.'
             }
           ]}
         />
         <p>
-          Si Sera est à l’abri chez Maren, elle raconte ce qu’elle sait. Demain soir, son maître doit traduire un texte devant plusieurs Hauts-Elfes. Elle connaît l’endroit et elle le dessine aux personnages. Grâce à ce dessin, le groupe aura +2 à son premier jet pendant la réunion.
+          Si Sera est à l’abri chez Maren, elle raconte ce qu’elle sait. C’est elle qui a porté à son maître le billet du Thalmor, et elle l’a lu en chemin. Demain soir, il doit traduire un texte devant plusieurs Hauts-Elfes. L’adresse était sur le billet. Sera connaît l’endroit et elle le dessine aux personnages. Grâce à ce dessin, le groupe aura +2 à son premier jet pendant la réunion.
         </p>
       </BookSection>
 
@@ -329,7 +329,10 @@ export default function Page() {
           Le soir du deuxième jour, Nahla ferme sa librairie et fait passer les personnages dans la pièce du fond. Si l’Attention est déjà à 3 ou plus, elle les fait plutôt descendre à la cave, juste en dessous.
         </p>
         <p>
-          Le contact est assis près de la lampe et ne dit pas bonjour. Il veut d’abord voir le dessin aux trois plumes. Le groupe peut lui montrer le cachet du dossier, la copie de S’rifa, où elle avait aussi recopié le dessin, ou l’avis de recherche du scénario 3, qui porte le même cachet. Quand il reconnaît les plumes, il devient tout pâle, parce qu’il les a déjà vues.
+          Le contact est assis près de la lampe et ne dit pas bonjour. Il a peur d’un piège, et il veut d’abord savoir qui envoie ces gens. C’est le moment de sortir la moitié du petit bâton en os. Il cherche l’autre moitié au fond de sa poche, et les deux morceaux s’emboîtent.
+        </p>
+        <p>
+          Il veut bien regarder leurs papiers, maintenant. Quand il voit le dessin des trois plumes, il devient tout pâle, parce qu’il l’a déjà vu. Ce dessin est sur le cachet du dossier. Il est aussi sur la copie de S’rifa, et sur l’avis de recherche du scénario 3.
         </p>
 
         <BookHeading>Celinne à Haltevoie</BookHeading>
@@ -353,7 +356,7 @@ export default function Page() {
             {
               quoi: 'Gagner sa confiance',
               test: 'Discours ou Savoir DD 13',
-              suite: 'Le contact explique tout ce qu’il comprend. Si les personnages lui montrent leur moitié du petit bâton en os, ils ont +2 à ce jet. Le contact sort l’autre moitié de sa poche, et les deux morceaux s’emboîtent.',
+              suite: 'Il sait maintenant qu’ils viennent de la part d’Ammar, et ça leur donne +2 à ce jet. Il se demande encore s’ils sauront tenir leur langue. S’ils le rassurent, il explique tout ce qu’il comprend.',
               rate: 'il parle quand même, mais il n’est pas rassuré. Il garde en gage une belle arme ou une feuille du dossier, et il la rendra après la réunion.'
             }
           ]}
@@ -699,13 +702,13 @@ export default function Page() {
           « Juste », répète Nahla en débarrassant les bols.
         </p>
         <p>
-          La borne sept, c’est la vieille pierre d’où part le chemin de la ruine. Le contact explique pourquoi personne ne la trouve. À Haltevoie, il y avait un registre avec la place de toutes les bornes, mais le Thalmor l’a emporté avec les autres livres. À Sentinelle, les caravanes ne prennent plus cette route depuis l’époque du grand-père de Salim, et tout le monde a oublié.
+          La borne sept, c’est la vieille pierre d’où part le chemin de la ruine. Il y a des dizaines de bornes comme ça dans la montagne, et le contact explique pourquoi personne ne sait laquelle est la bonne. À Haltevoie, un registre donnait la place de chacune, mais le Thalmor l’a emporté avec les autres livres. À Sentinelle, les caravanes ne se servent plus des bornes depuis l’époque du grand-père de Salim, et tout le monde a oublié les numéros.
         </p>
         <p>
-          Il a quand même une idée. Il sort les trois lettres de sous le verre. Elles viennent de gens qui ont demandé de l’aide à la garde, et la garde les a renvoyés chez eux. Deux de ces lettres ont été écrites près de l’ancienne route des mines, celle où se trouvent les bornes. La troisième est de Bren, le patron de la Lanterne sourde. Chez lui, on vole les voyageurs qui arrivent de là-bas.
+          Il a quand même une idée. Il sort les trois lettres de sous le verre. Elles viennent de gens qui ont demandé de l’aide à la garde, et la garde les a renvoyés chez eux. Deux de ces lettres viennent du pied de la montagne, du côté de la ruine, et il s’y passe des choses bizarres depuis que le Thalmor prépare son expédition. La troisième est de Bren, le patron de la Lanterne sourde. Chez lui, quelqu’un vole les voyageurs et ouvre leur courrier.
         </p>
         <p>
-          « L’un d’eux a forcément vu passer quelque chose. On les lira ensemble demain matin, à la Lanterne sourde. Là, vous dormez debout. »
+          « L’un de ces gens a forcément vu passer quelque chose. On les lira ensemble demain matin, à la Lanterne sourde. Là, vous dormez debout. »
         </p>
         <p>
           Arrêtez la partie ici. Le scénario 5 commence à l’auberge, le lendemain matin. S’il a fallu une journée au contact pour trouver la date du départ, il commence un jour plus tard.

@@ -105,7 +105,7 @@ export default function Page() {
           options={[
             {
               quoi: 'Accepter son marché',
-              suite: 'S’rifa ouvre la grille sans jet. Elle accompagne le groupe dans les étages et répond à ses questions sur le fort. Juste avant la cour, elle disparaît. Les personnages la retrouveront dehors.'
+              suite: 'S’rifa ouvre la grille sans jet. Pour les fers, il lui faudrait dix minutes par personne, et elle refuse d’attendre ici. Elle accompagne le groupe dans les étages et répond à ses questions sur le fort. Juste avant la cour, elle disparaît. Les personnages la retrouveront dehors.'
             },
             {
               quoi: 'Se débrouiller sans elle',
@@ -125,7 +125,7 @@ export default function Page() {
         </p>
         <RuleBox title="S’rifa a une copie de la carte" label="Pour le MJ">
           <p>
-            Une des trois feuilles d’Ammar est une carte. Il y a trois semaines, S’rifa se promenait la nuit dans le fort, là où elle n’avait rien à faire, et elle est tombée sur le dossier. Elle a vu une carte, elle a pensé à un trésor, et elle l’a recopiée en vitesse. La copie est cousue dans sa veste.
+            Une des trois feuilles d’Ammar est une carte. Il y a trois semaines, S’rifa n’était pas encore prisonnière. Elle se promenait la nuit dans le fort, là où elle n’avait rien à faire, et elle est tombée sur le dossier. Elle a vu une carte, elle a pensé à un trésor, et elle l’a recopiée en vitesse. La copie est cousue dans sa veste.
           </p>
           <p>
             Ce soir, elle n’en dit rien à personne. Retenez-le quand même : si les joueurs n’arrivent pas à prendre le dossier, cette copie leur permettra de continuer l’aventure.
@@ -133,7 +133,7 @@ export default function Page() {
         </RuleBox>
         <Autrement titre="Si le groupe part sans S’rifa">
           <p>
-            Elle se débrouille, mais elle n’oubliera pas qu’on l’a plantée là. Les personnages la recroiseront au village du scénario 3, où elle sera arrivée avant eux.
+            Elle se débrouille, mais elle n’oubliera pas qu’on l’a plantée là. Au scénario 3, elle sera passée au village avant eux, et elle n’aura pas eu envie de les attendre.
           </p>
         </Autrement>
 
@@ -337,13 +337,13 @@ export default function Page() {
             },
             {
               quoi: 'Laisser Ammar',
-              suite: 'Larethil les regarde reculer et s’en va avec lui. Pendant qu’on le relève, Ammar pousse discrètement du pied un petit bâton en os vers les personnages. Ils ne savent pas à quoi il sert. On le leur expliquera au scénario 3.'
+              suite: 'Larethil les regarde reculer et s’en va avec lui. Pendant qu’on le relève, Ammar laisse tomber la moitié d’un petit bâton en os et la pousse discrètement du pied vers les personnages. Ils ne savent pas à quoi elle sert. On le leur expliquera au scénario 3.'
             }
           ]}
         />
         <Autrement titre="Trop tard">
           <p>
-            À 5 crans, la cour est presque vide. Les derniers soldats passent la grande porte en traînant un homme aux mains liées. C’est Ammar. Il aperçoit le groupe sous l’arcade et laisse tomber quelque chose dans la boue. Quand les soldats sont partis, les personnages peuvent le ramasser. C’est un petit bâton en os.
+            À 5 crans, la cour est presque vide. Les derniers soldats passent la grande porte en traînant un homme aux mains liées. C’est Ammar. Il aperçoit le groupe sous l’arcade et laisse tomber quelque chose dans la boue. Quand les soldats sont partis, les personnages peuvent le ramasser. C’est la moitié d’un petit bâton en os, fendu dans la longueur.
           </p>
         </Autrement>
         <Autrement titre="Si l’espion Elyndor est parti avec le dossier">
@@ -353,12 +353,12 @@ export default function Page() {
         </Autrement>
         <Autrement titre="Si les joueurs se battent et perdent">
           <p>
-            Larethil les croit morts et s’en va avec Ammar. Ils se réveillent dans la cour vide, avec 1 point de Santé et une Blessure. Le petit bâton en os d’Ammar est par terre, à côté d’eux.
+            Larethil les croit morts et s’en va avec Ammar. Ils se réveillent dans la cour vide, avec 1 point de Santé et une Blessure. Ammar a laissé tomber quelque chose à côté d’eux. C’est la moitié d’un petit bâton en os.
           </p>
         </Autrement>
         <Autrement titre="Si le groupe délivre Ammar puis l’abandonne">
           <p>
-            Prévenez les joueurs qu’Ammar est blessé et qu’il ne s’en sortira pas tout seul. S’ils partent quand même, il meurt quand le fort s’écroule. Avant, il leur lance son petit bâton en os.
+            Prévenez les joueurs qu’Ammar est blessé et qu’il ne s’en sortira pas tout seul. S’ils partent quand même, il meurt quand le fort s’écroule. Avant, il leur lance la moitié d’un petit bâton en os.
           </p>
         </Autrement>
       </BookSection>
@@ -446,7 +446,7 @@ export default function Page() {
             { fait: 'Le groupe a le dossier.', change: 'Il peut prouver ce que prépare le Thalmor. Larethil le poursuit pour le reprendre.', quand: 'Scénarios 2 à 4' },
             { fait: 'Le Thalmor a repris le dossier.', change: 'Le groupe pourra récupérer la copie de la carte faite par S’rifa.', quand: 'Scénario 2 ou 3' },
             { fait: 'Ammar est libre.', change: 'Il s’enfuit avec le groupe. Au village, il leur racontera toute l’histoire.', quand: 'Scénarios 2 et 3' },
-            { fait: 'Ammar est prisonnier ou mort.', change: 'Le groupe a son petit bâton en os. En ville, un ami d’Ammar le reconnaîtra.', quand: 'Scénarios 3 et 4' },
+            { fait: 'Ammar est prisonnier ou mort.', change: 'Le groupe a la moitié d’un petit bâton en os. En ville, un ami d’Ammar la reconnaîtra.', quand: 'Scénarios 3 et 4' },
             { fait: 'Dalia a inscrit les personnages parmi les morts.', change: 'Leurs noms ne seront pas sur les avis de recherche.', quand: 'Scénario 3' },
             { fait: 'Quintus est sauvé.', change: 'Les gens du village accueilleront bien le groupe.', quand: 'Scénario 3' },
             { fait: 'Quintus a été abandonné.', change: 'Les gens du village accueilleront mal le groupe.', quand: 'Scénario 3' },

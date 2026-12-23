@@ -143,7 +143,7 @@ export default function Page() {
         </p>
         <BookHeading>Est-ce que Cassian leur en veut ?</BookHeading>
         <p>
-          Le capitaine des mercenaires peut revenir au scénario 9. Si le groupe et lui se sont quittés en bons termes, il se battra à leurs côtés. Si les personnages l’ont humilié ou ont tué un de ses compagnons qui se rendait, il sera dans le camp d’en face.
+          Le capitaine des mercenaires peut revenir au scénario 9. Si le groupe et lui se sont quittés en bons termes, il se battra à leurs côtés. Si les personnages l’ont humilié en lui prenant ses armes et ses mules après l’avoir battu, ou s’ils ont tué un de ses compagnons qui se rendait, il sera dans le camp d’en face.
         </p>
         <BookHeading>Est-ce qu’ils ont encore leurs preuves ?</BookHeading>
         <p>

@@ -28,7 +28,7 @@
   "secrets": [
     "Pour aller sur la lune, il a remis en état un Oiseau du soleil, un navire volant que les elfes ont construit il y a des milliers d’années. Il s’est servi d’une magie interdite, et le navire est maintenant à moitié vivant et il souffre. Il lui manque aussi une grosse pierre magique pour voler tout seul. Vaelion doit donc le porter avec sa propre magie, et il arrive épuisé.",
     "On ne peut aller sur Masser que le soir où la petite lune passe devant la grande. Il attend cette nuit depuis onze ans. Il part quelques heures après les personnages.",
-    "Il a prévu ce qui se passerait s’il mourait. Il a un dessin qui montre comment réveiller le Pylône. Il l’a découpé et il a cousu les morceaux dans les manches de ses gardes, pour qu’ils puissent finir sans lui.",
+    "Il a prévu ce qui se passerait s’il mourait. Il a un dessin qui montre comment réveiller le Pylône. Il l’a découpé et il a cousu les morceaux dans les manches de ses gardes, pour qu’ils puissent finir sans lui. Ces gardes sont d’anciens élèves, ceux qui sont rentrés vivants de la guerre.",
     "Il ne sait pas si ses propres alliés existeront dans le monde qu’il prépare. Si Larethil, une de ses officières, lui pose la question, il lui ment."
   ],
   "useInPlay": [
@@ -85,7 +85,7 @@
     "attaque": 16,
     "sante": 36,
     "degats": "1d10",
-    "note": "Deux attaques par tour. S’il descend à 24 de Santé, ou dès la cinquième réussite du groupe sur le Pylône, sa Garde passe à 13 et son Attaque à 18. Une fois le Pylône éveillé, sa Garde est à 12."
+    "note": "Deux attaques par tour. S’il descend à 24 de Santé, ou dès la cinquième réussite du groupe sur le Pylône, sa Garde passe à 13 et son Attaque à 18. Une fois le Pylône éveillé, il ne se bat plus."
   },
   "voix": "Il parle lentement, sans jamais hausser le ton, comme un professeur qui veut qu’on le comprenne. Il pose de vraies questions, et il reconnaît quand quelqu’un a raison. « Vous avez raison sur ce point. Je n’ai pas de réponse satisfaisante. Voulez-vous que je vous dise pourquoi je continue ? »",
   "scenarios": [

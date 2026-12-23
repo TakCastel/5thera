@@ -214,7 +214,7 @@ export default function Page() {
       <BookSection title="Agir à plusieurs">
         <BookHeading>Aider quelqu’un</BookHeading>
         <p>
-          Si un autre personnage tente quelque chose, le vôtre peut l’aider. Expliquez comment il s’y prend, et l’autre joueur ajoute +2 à son jet. Une seule personne peut aider à la fois.
+          Si un autre personnage tente quelque chose, le vôtre peut l’aider. Expliquez comment il s’y prend, et l’autre joueur ajoute +2 à son jet. Une seule personne peut aider à la fois. Pendant un combat, aider quelqu’un prend votre action.
         </p>
         <p>
           Celui qui aide partage aussi les ennuis. Par exemple, un ami traverse une passerelle pourrie et vous lui tenez la main. Il a +2 à son jet d’Athlétisme. Mais s’il rate et que la passerelle lâche, vous tombez avec lui.
@@ -225,6 +225,9 @@ export default function Page() {
         </p>
         <p>
           Si vous êtes quatre, il suffit donc de deux réussites. Le guerrier peut faire du bruit avec son armure, ses amis plus discrets s’arrangent pour le faire passer quand même.
+        </p>
+        <p>
+          S’il vous manque de 1 à 4 points, vous comptez parmi ceux qui réussissent, et il vous arrive un petit ennui comme d’habitude. Si plus de la moitié des joueurs ratent, c’est raté pour tout le groupe.
         </p>
         <BookHeading>Quand quelqu’un essaie de vous en empêcher</BookHeading>
         <p>
@@ -246,7 +249,7 @@ export default function Page() {
           Il connaît aussi très bien un sujet, comme la guerre ou le commerce. C’est son domaine de Savoir, et il y a +4. Si vous jouez un ancien soldat, il pourra reconnaître le blason d’un vieux régiment gravé sur une tombe.
         </p>
         <p>
-          Enfin, on vous demandera parfois un test de Sang-froid. On s’en sert quand il arrive quelque chose de vraiment effrayant, par exemple un mort qui se relève. Si vous le réussissez, votre personnage garde son calme.
+          Enfin, on vous demandera parfois un test de Sang-froid. Vous ajoutez au dé votre Perception ou votre meilleure école de magie. On s’en sert quand il arrive quelque chose de vraiment effrayant, par exemple un mort qui se relève. Si vous le réussissez, votre personnage garde son calme.
         </p>
         <p>
           La page <Link href="/regles/mecaniques">Compétences</Link> les explique une par une avec des exemples. La page <Link href="/regles/creation-personnage">Création de personnage</Link> vous aide à choisir les vôtres.
@@ -262,12 +265,15 @@ export default function Page() {
         </p>
         <ul>
           <li><strong>Qui commence.</strong> Chaque joueur fait un test de Perception DD 12. Ceux qui réussissent jouent avant les ennemis, et ceux qui ratent jouent après.</li>
-          <li><strong>À votre tour.</strong> Vous pouvez vous déplacer et faire une action. Par exemple, vous courez jusqu’à un bandit et vous le frappez.</li>
+          <li><strong>À votre tour.</strong> Vous pouvez vous déplacer et faire une action. Par exemple, vous courez jusqu’à un bandit et vous le frappez. S’il est très loin, il vous faut tout le tour pour arriver jusqu’à lui.</li>
           <li><strong>Pour attaquer.</strong> Vous lancez 1d20. Vous ajoutez Combat au contact si vous avez une épée, Archerie si vous avez un arc, ou Destruction si vous lancez un sort. Il faut atteindre la Garde de l’ennemi. Si vous avez +4 et qu’il a 12 en Garde, le dé doit faire au moins 8.</li>
           <li><strong>Pour éviter un coup.</strong> Vous lancez 1d20 et vous ajoutez votre Défense. Il faut atteindre l’Attaque de l’ennemi. Si vous ne portez pas d’armure lourde, vous pouvez aussi esquiver, et dans ce cas vous ajoutez votre Athlétisme. Si vous ratez, vous prenez le coup.</li>
-          <li><strong>Les dégâts.</strong> Une arme légère fait 1d6 dégâts. Une arme à une main ou un arc fait 1d8, et une arme à deux mains 1d10. Si on porte une armure légère, chaque coup reçu fait 1 dégât de moins. Avec une armure lourde, c’est 2 de moins.</li>
+          <li><strong>Les dégâts.</strong> Une arme légère ou vos poings font 1d6 dégâts. Une arme à une main ou un arc fait 1d8, et une arme à deux mains 1d10. Si on porte une armure légère, chaque coup reçu fait 1 dégât de moins. Avec une armure lourde, c’est 2 de moins.</li>
           <li><strong>La Santé.</strong> Ce sont vos points de vie, et les dégâts la font baisser. Pour la calculer, prenez 10 et ajoutez votre niveau en Défense ou en Athlétisme, le plus haut des deux.</li>
           <li><strong>Si vous tombez à 0 Santé.</strong> Votre personnage s’écroule et il reçoit une Blessure, qui le gênera tant qu’elle n’est pas soignée. À la troisième Blessure, il meurt.</li>
+          <li><strong>Pour relever un ami.</strong> Mettez-vous à côté de lui, dépensez votre action et faites un test de Survie ou de Guérison DD 10. Il se relève avec 1 point de Santé. En attendant, il fait un test d’Athlétisme DD 10 à chacun de ses tours, et s’il rate, il reçoit une Blessure de plus.</li>
+          <li><strong>Pour vous enfuir.</strong> Au début d’un tour, tout le groupe fait un test d’Athlétisme ou de Furtivité. Le DD est l’Attaque de l’ennemi le plus fort. Si au moins la moitié des joueurs réussissent, tout le monde s’échappe. Sinon, le combat continue.</li>
+          <li><strong>Après le combat.</strong> Si vous pouvez vous asseoir dix minutes, chacun récupère 1d6 points de Santé et 2 points de Magie.</li>
         </ul>
         <p>
           La page <Link href="/regles/combat">Combat et blessures</Link> reprend tout ça tranquillement et raconte une bagarre entière, jet par jet. Si votre personnage lance des sorts, lisez aussi la page <Link href="/regles/magie">Magie</Link>.

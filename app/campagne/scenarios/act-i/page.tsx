@@ -79,7 +79,7 @@ export default function Page() {
       <BookSection title="Les trois scénarios">
         <TitreScenario id="act-i/prison-escape" />
         <p>
-          L’attaque a abîmé les murs et les grilles des cellules ne tiennent plus. Les personnages peuvent sortir, mais le fort est en feu et il va bientôt s’écrouler. En chemin, ils peuvent récupérer leurs affaires, voler les trois feuilles d’Ammar ou sauver un jeune soldat coincé sous une poutre. Ils n’auront pas le temps de tout faire.
+          L’attaque fait trembler les murs, et la grille de la cellule d’en face tombe. La prisonnière qui en sort, une contrebandière, propose aux personnages de leur ouvrir s’ils l’emmènent. Les voilà dehors, mais le fort est en feu et il va bientôt s’écrouler. En chemin, ils peuvent récupérer leurs affaires, voler les trois feuilles d’Ammar ou sauver un jeune soldat coincé sous une poutre. Ils n’auront pas le temps de tout faire.
         </p>
         <p>
           Pour sortir, ils doivent traverser la cour. Ils y tombent sur <Pnj slug="justiciar-larethil">Larethil</Pnj>, la femme qui commande les soldats hauts-elfes. Elle vient de capturer Ammar et elle s’apprête à l’emmener. Aux joueurs de voir s’ils essaient de le sauver.
@@ -112,10 +112,10 @@ export default function Page() {
           Les trois feuilles sont rangées dans un étui en cuir, qu’on appelle « le dossier » dans toute la campagne. On y trouve la liste des machines achetées par les Hauts-Elfes, la carte de l’Airain creux, et un ordre signé par un certain Vaelion Sul. Les joueurs ne le connaissent pas encore, mais ce mage haut-elfe est le grand méchant de la campagne.
         </p>
         <p>
-          Si les joueurs ont perdu le dossier, pas de panique, <Pnj slug="srifa">S’rifa</Pnj> a une copie de la carte. S’rifa, c’est la femme-chat de la cellule d’en face. Trois semaines avant l’attaque, elle se promenait la nuit dans le fort, là où elle n’avait rien à faire, et elle est tombée sur les papiers d’Ammar. Elle a vu une carte, elle a pensé à un trésor, et elle l’a recopiée en vitesse.
+          Si les joueurs ont perdu le dossier, pas de panique, <Pnj slug="srifa">S’rifa</Pnj> a une copie de la carte. S’rifa, c’est la femme-chat de la cellule d’en face. Trois semaines avant l’attaque, elle n’était pas encore prisonnière. Elle se promenait la nuit dans le fort, là où elle n’avait rien à faire, et elle est tombée sur les papiers d’Ammar. Elle a vu une carte, elle a pensé à un trésor, et elle l’a recopiée en vitesse.
         </p>
         <p>
-          Si les personnages se sont évadés avec elle, elle finira par leur montrer sa copie. S’ils l’ont plantée là, elle s’en sortira toute seule et elle ira vendre la carte à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire de Puits-Maigre. Ils pourront la récupérer chez lui.
+          Si les personnages se sont évadés avec elle, elle finira par leur montrer sa copie. S’ils sont partis sans elle, ou s’ils l’ont fâchée en route, elle s’en sortira toute seule et elle ira vendre la carte à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire de Puits-Maigre. Ils pourront la récupérer chez lui.
         </p>
         <BookHeading>Est-ce qu’Ammar est libre ?</BookHeading>
         <p>

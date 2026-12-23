@@ -36,10 +36,10 @@ export default function Page() {
           La borne sept existe toujours. Elle est au bord d’un vieux chemin de montagne qui menait autrefois à des mines, un peu au-dessus du hameau et de la route bloquée. Les gens du coin passent devant tous les jours. Mais la mousse a recouvert le numéro, et ils l’appellent « la pierre aux chèvres ». Si on leur demande où est la borne sept, ils ne voient pas de quoi on parle.
         </p>
         <p>
-          Le Thalmor, lui, l’a trouvée. C’est le parti qui gouverne les Hauts-Elfes, et il prépare une expédition vers l’Airain creux. Il se sert de la borne comme point de rendez-vous et y fait déposer des caisses.
+          Le Thalmor, lui, l’a trouvée. C’est le parti qui gouverne les Hauts-Elfes, et il prépare une expédition vers l’Airain creux. Il se sert de la borne comme point de rendez-vous. Il y fait déposer les vieilles pièces de machines qu’il achète dans la région, parce que trop de gens commencent à parler de ses caisses en ville. Quand l’expédition aura fini, un seul convoi emportera tout.
         </p>
         <p>
-          Il cherche aussi des morceaux de vieilles machines fabriquées par les Dwemers, un peuple d’ingénieurs qui a disparu il y a des milliers d’années. C’est ce qui relie les trois lettres. Les pillards du hameau travaillent pour le Thalmor. La voleuse de l’auberge aussi, mais elle y est forcée. Quant aux bergers, ils sont en colère parce que le Thalmor a emmené trois des leurs dans la ruine et qu’ils ne sont jamais revenus.
+          Ces machines ont été fabriquées par les Dwemers, un peuple d’ingénieurs qui a disparu il y a des milliers d’années. C’est ce qui relie les trois lettres. Les pillards du hameau travaillent pour le Thalmor. La voleuse de l’auberge aussi, mais elle y est forcée. Quant aux bergers, ils sont en colère parce que le Thalmor a emmené trois des leurs dans la ruine et qu’ils ne sont jamais revenus.
         </p>
         <p>
           Enfin, le Thalmor veut un objet bien précis, qui se trouve tout au fond de la ruine. C’est une tablette de métal qui parle d’un vaisseau construit par les Dwemers pour voyager entre les étoiles. Les joueurs vont tomber plusieurs fois sur ces mots sans les comprendre. On leur expliquera à la fin du chapitre.
@@ -133,7 +133,11 @@ export default function Page() {
           Des voisins ont aperçu des visages gris dans le noir. Depuis, tout le monde est persuadé que ce sont des draugr, des morts-vivants qui sortent des vieux tombeaux.
         </p>
         <p>
-          En vrai, ce sont cinq hommes bien vivants qui se sont mis de la cendre sur la figure. Un homme du Thalmor les paie pour retrouver un coffret rempli de vieilles pièces dwemers. Le coffret est chez un fermier, Odran Sel. Les pillards se sont trompés de maison et sont entrés chez ses voisins, les Orsel. C’est pour ça que les Orsel sont morts.
+          En vrai, ce sont cinq hommes bien vivants qui se sont mis de la cendre sur la figure. L’an dernier, un acheteur du Thalmor est passé au hameau, et un enfant lui a montré un joli morceau de machine dwemer. Le Thalmor sait donc qu’il y en a dans une de ces maisons, et il ne sait pas laquelle. Il paie les pillards pour les fouiller toutes.
+        </p>
+
+        <p>
+          Les pièces sont dans un coffret, chez un fermier qui s’appelle Odran Sel. Les Orsel étaient ses voisins, et ils n’avaient rien du tout. Ils sont morts parce que les pillards sont entrés chez eux d’abord.
         </p>
 
         <BookHeading>L’arrivée à Val-aux-Gerbes</BookHeading>
@@ -156,7 +160,7 @@ export default function Page() {
           Il reste quelques heures de jour, et les personnages peuvent faire le tour du hameau. Donnez-leur ce qui suit sans jet, pour qu’ils comprennent que cette histoire de morts-vivants ne tient pas debout.
         </p>
         <p>
-          Les visiteurs ont ouvert le cadenas de la grange proprement, sans le casser. Ils ont laissé le grain, et ils ont pris de la corde, de l’huile et deux poulies. Après avoir tué les Orsel, ils sont même revenus chez eux pour arracher le plancher. Des morts-vivants ne font pas ça. Des gens qui cherchent quelque chose, si.
+          Les visiteurs ont ouvert le cadenas de la grange proprement, sans le casser. Ils ont laissé le grain, et ils ont pris de la corde, de l’huile et deux poulies. Le Thalmor en a besoin pour descendre dans la ruine. Après avoir tué les Orsel, ils sont même revenus chez eux pour arracher le plancher. Des morts-vivants ne font pas ça. Des gens qui cherchent quelque chose, si.
         </p>
         <Choix
           options={[
@@ -362,7 +366,7 @@ export default function Page() {
           « Mon père devait de l’argent. Il est mort, et un Haut-Elfe a racheté la dette. Syllandil, il s’appelle. Il me parle toujours très gentiment. Je fouille des sacs, et lui, il efface un peu de la somme. »
         </p>
         <p>
-          « Il cherche des gens qui ont lu un dossier. C’est vous, non ? J’étais sous l’escalier, l’autre matin, quand on vous a montré les lettres. J’ai encore rien dit. »
+          « Il cherche des gens qui ont lu un dossier. C’est vous, non ? J’étais sous l’escalier, l’autre matin, quand on vous a montré les lettres. J’ai encore rien dit. S’il vous trouve, il n’aura plus besoin de moi, et je sais ce qu’il fait des gens dont il n’a plus besoin. »
         </p>
         <p>
           Syllandil est l’inquisiteur du Thalmor, le Haut-Elfe aux cheveux blancs qui dirigeait la réunion du scénario 4. Kesta lui a volé une page et la cache sous sa couverture. Elle se disait qu’un jour, elle pourrait s’en servir pour le faire chanter. Elle la donne au groupe.
@@ -371,12 +375,12 @@ export default function Page() {
           C’est une liste d’objets que le Thalmor veut trouver. Une ligne est entourée : « Tablette, dite du vaisseau éthernautique. Grand puits, au nord de la borne sept, par le vieux chemin des mines. » Maintenant qu’il connaît le nom du chemin, le contact pourra retrouver la borne sur ses cartes.
         </p>
         <p>
-          Le groupe récupère cette page quoi qu’il arrive. Si Kesta s’est enfuie, Bren trouve le panneau ouvert le lendemain matin. Elle a laissé la page dans son réduit, avec tout ce qu’elle avait volé aux personnages.
+          Le groupe récupère cette page quoi qu’il arrive. Si Kesta s’est enfuie, elle n’a pas eu le temps de repasser par son réduit. Le lendemain matin, Bren trouve le panneau ouvert. La page est sous la couverture, avec tout ce qu’elle avait volé aux personnages.
         </p>
 
         <BookHeading>Que faire de Kesta</BookHeading>
         <p>
-          Kesta voudrait disparaître. Elle a compris que Syllandil la fera tuer le jour où il n’aura plus besoin d’elle. Elle attend de voir ce que les personnages vont décider.
+          Kesta voudrait disparaître, mais elle n’a pas d’argent et elle ne connaît personne chez qui aller. Elle attend de voir ce que les personnages vont décider.
         </p>
         <Choix
           options={[
@@ -419,7 +423,7 @@ export default function Page() {
 
       <BookSection title="Les bergers qui bloquent la route">
         <p>
-          La troisième lettre vient de <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, un marchand qui voyage avec ses chariots. C’est un Khajiit, un homme-chat, et comme beaucoup de Khajiits il dit « Ra’zzir » au lieu de dire « je ». Le groupe l’a peut-être déjà rencontré au scénario 3, au village de Puits-Maigre, où il cherchait sa mule.
+          La troisième lettre vient de <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, un marchand qui voyage avec ses chariots. C’est un Khajiit, un homme-chat, et comme beaucoup de Khajiits il dit « Ra’zzir » au lieu de dire « je ». Le groupe l’a rencontré au scénario 3, au village de Puits-Maigre, où il cherchait sa mule. Si vous jouez à Sentinelle, il a même fait toute la route avec lui. Si vous jouez à Haltevoie, Ra’zzir a changé de route en chemin, parce qu’un nouveau client le payait très bien.
         </p>
         <p>
           Il attend les personnages dans la cour de l’auberge. Il a laissé ses trois chariots au pied d’un col, à moins d’une journée de la ville. Des bergers empêchent tout le monde de passer, et il veut une escorte pour arriver de l’autre côté.
@@ -428,7 +432,7 @@ export default function Page() {
           « Ra’zzir paie trente septims ce matin et trente de l’autre côté. C’est honnête, non ? À Puits-Maigre, Ra’zzir a vu un avis de recherche, et il n’en a parlé à personne. Alors vous, vous ne demandez pas à Ra’zzir pourquoi il est pressé. Et surveillez le deuxième chariot. La roue fait un bruit que Ra’zzir n’aime pas du tout. »
         </p>
         <p>
-          Il ne dit pas tout. On lui a confié une caisse à livrer, on le paie très bien, et on lui a demandé de ne pas regarder dedans. Il se doute que c’est louche. La caisse appartient au Thalmor et elle est dans le troisième chariot, sous des sacs d’épices.
+          Il ne dit pas tout. Ce client lui a confié une caisse à livrer dans la montagne et lui a demandé de ne pas regarder dedans. Il se doute que c’est louche. La caisse appartient au Thalmor et elle est dans le troisième chariot, sous des sacs d’épices.
         </p>
         <Autrement titre="Si Ra’zzir est mort ou fâché avec le groupe">
           <p>
@@ -579,7 +583,7 @@ export default function Page() {
           Il montre le trajet sur la carte. « Vous allez jusqu’à la borne, puis au nord par le chemin des mines. Il faut deux jours de marche en tout. La grande porte de la ruine est bouchée, vous devrez descendre par le grand puits. »
         </p>
         <p>
-          « Partez demain avant le jour. J’ai trouvé quelqu’un pour vous guider. Elle s’appelle Yara, elle connaît ce chemin depuis qu’elle est petite. Ne vous attendez pas à de la conversation. »
+          « Partez demain avant le jour. Maintenant que j’ai le nom du chemin, j’ai trouvé quelqu’un pour vous guider. Elle s’appelle Yara, elle y passe depuis qu’elle est petite. Ne vous attendez pas à de la conversation. »
         </p>
         <p>
           Il leur rappelle aussi que trois bergers sont descendus dans cette ruine pour le Thalmor et qu’ils ne sont pas remontés.
@@ -612,10 +616,10 @@ export default function Page() {
           <Pnj slug="riven-sloane">Riven Sloane</Pnj> est un faussaire que le groupe a rencontré à Puits-Maigre, au scénario 3. Jouez cette visite seulement si les personnages lui doivent encore un service, par exemple parce qu’il leur a fabriqué un faux avis de recherche.
         </p>
         <p>
-          L’hiver dernier, on l’a payé pour livrer des caisses marquées de trois plumes. Il ne savait pas qu’elles étaient au Thalmor. Son associé, Tobin, en a ouvert une par curiosité, et on l’a tué pour ça. Depuis, Riven cherche qui a donné l’ordre. Ce soir, il tire une chaise et s’assoit à la table du groupe.
+          L’hiver dernier, on l’a payé pour livrer des caisses marquées de trois plumes. Il ne savait pas qu’elles étaient au Thalmor. Son associé, Tobin, en a ouvert une par curiosité, et on l’a tué pour ça. Depuis, Riven cherche qui a donné l’ordre. Il n’aime pas se montrer en ville, mais il est venu exprès. Ce soir, il tire une chaise et s’assoit à la table du groupe.
         </p>
         <p>
-          « Vous me devez quelque chose, et je ne veux pas d’argent. Je veux un nom. J’ai promis à la femme de Tobin de lui dire qui a fait ça. Vous avez écouté leur réunion. C’est lequel qui paie les autres ? »
+          « Vous me devez quelque chose, et je ne veux pas d’argent. Je veux un nom. J’ai promis à la femme de Tobin de lui dire qui a fait ça. Vous avez approché ces gens-là de plus près que moi. C’est lequel qui paie les autres ? »
         </p>
         <p>
           La réponse est Syllandil, l’inquisiteur aux cheveux blancs. Si les joueurs donnent son nom, Riven ira se mettre en danger.
@@ -630,7 +634,7 @@ export default function Page() {
             {
               quoi: 'Refuser',
               prix: 'Avance -1',
-              suite: 'Riven se rembourse autrement. Il vend l’heure de leur départ à un homme de Vaelor, l’espion du Thalmor, et les mercenaires partent plus tôt. Ils ne lui doivent plus rien non plus.'
+              suite: 'Riven veut ce nom plus que tout, alors il va le demander à un homme de Vaelor, l’espion du Thalmor. En échange, il lui donne l’heure de leur départ, et les mercenaires partent plus tôt. Ils ne lui doivent plus rien non plus.'
             }
           ]}
         />

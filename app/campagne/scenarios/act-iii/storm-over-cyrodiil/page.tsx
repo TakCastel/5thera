@@ -81,10 +81,7 @@ export default function Page() {
           Le groupe a normalement un papier pour se faire ouvrir l’entrepôt. C’est l’allié qu’il a choisi au scénario 8 qui le lui a donné, et le papier change selon la personne. La légate Serena, qui commande la Légion, a signé un sauf-conduit. Le conseiller Daro a fait un ordre scellé, et la mage Calara une réquisition. Vedran, l’envoyé de Morrowind, a écrit une plainte officielle. L’espionne Silene a fabriqué un très beau faux. Demandez aux joueurs lequel ils tendent à Olvar.
         </p>
         <p>
-          Olvar lit le papier et le met dans sa poche. Il a la consigne de ne rien ouvrir tant que la légate Serena n’a pas confirmé. Il lui a écrit, et le secrétaire de la légate doit apporter la réponse le quatrième matin. Il faut donc attendre.
-        </p>
-        <p>
-          Malheureusement, un espion du Thalmor apprend lui aussi cette date. C’est pour ça que la flotte attaquera ce jour-là. Gardez-le pour vous.
+          Olvar lit le papier et le met dans sa poche. La caisse est arrivée ici avec de faux papiers, alors il a la consigne de ne l’ouvrir pour personne sans un ordre de la légate Serena. Elle fait le tour des forts de l’ouest, et son secrétaire, Caeso, est parti la chercher pour qu’elle signe. Il ne devrait plus tarder. Il faut donc attendre.
         </p>
         <Autrement titre="Si le groupe a refusé tous les alliés au scénario 8">
           <p>
@@ -122,7 +119,7 @@ export default function Page() {
         />
         <Autrement titre="Si Cassian n’est pas un ami du groupe">
           <p>
-            Si le groupe l’a humilié au scénario 7, Cassian est retourné travailler pour le Thalmor, qui le tient par la menace. S’il échoue encore, on le pendra avec Tomas et Linneve. C’est lui qui commandera les voleurs demain. Ne le montrez pas ce soir.
+            Au scénario 7, le groupe a peut-être battu Cassian et lui a pris ses armes et ses mules, ou bien il a tué un de ses compagnons qui se rendait. Dans ce cas, Cassian est retourné travailler pour le Thalmor, parce que personne d’autre n’engage une troupe sans armes. On lui a promis que s’il échouait encore, il serait pendu avec Tomas et Linneve. C’est lui qui commandera les voleurs demain. Ne le montrez pas ce soir.
           </p>
           <p>
             Si Cassian est mort, ou si le groupe ne l’a jamais rencontré, il n’est pas à Anvil.
@@ -159,7 +156,7 @@ export default function Page() {
           Il a oublié deux choses. D’abord, une charrette de sel est coincée dans la porte du port, et un des deux battants ne ferme plus. Ensuite, presque personne ne surveille la digue, alors que de là-bas on peut tirer sur tout le quai.
         </p>
         <p>
-          Montrez le plan aux joueurs et laissez-les chercher. S’ils trouvent une bonne idée pour la porte ou pour la digue, Olvar y met des hommes cette nuit, et l’escouade gagne 1 point de Moral. L’attaque aura lieu quand même, avec les mêmes problèmes, mais ses hommes se sentiront mieux préparés.
+          Montrez le plan aux joueurs et laissez-les chercher. S’ils trouvent une bonne idée pour la porte ou pour la digue, Olvar y met des hommes cette nuit, et l’escouade gagne 1 point de Moral.
         </p>
 
         <BookHeading>Voler la pierre pendant la nuit</BookHeading>
@@ -179,7 +176,7 @@ export default function Page() {
             },
             {
               quoi: 'Attendre le matin',
-              suite: 'À l’aube, le secrétaire de Serena arrivera avec l’ordre d’ouvrir. La flotte ennemie arrivera aussi.'
+              suite: 'À l’aube, Caeso, le secrétaire de Serena, arrivera avec l’ordre d’ouvrir. La flotte ennemie arrivera aussi.'
             }
           ]}
         />
@@ -231,7 +228,7 @@ export default function Page() {
 
         <BookHeading>Caeso apporte l’ordre d’ouvrir</BookHeading>
         <p>
-          Un cavalier arrive, couvert de boue jusqu’à la ceinture. C’est <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, le secrétaire de la légate Serena, celui qu’on attendait. Les joueurs le connaissent, il les a reçus au palais au scénario 8. Il a chevauché toute la nuit et il apporte enfin l’ordre d’ouvrir l’entrepôt. Il apporte aussi de mauvaises nouvelles, qu’il donne à Olvar.
+          Un cavalier arrive, couvert de boue jusqu’à la ceinture. C’est <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, le secrétaire de la légate Serena, celui qu’on attendait. Les joueurs le connaissent, il les a reçus au palais au scénario 8. Il a fini par trouver la légate dans la ville de Kvatch, et elle a signé. Mais elle venait de recevoir de mauvaises nouvelles, alors Caeso a chevauché toute la nuit pour prévenir Olvar.
         </p>
         <p>
           « Ils ont attaqué Hauteroche il y a trois jours. La moitié de la Légion est là-bas. La légate est à Kvatch avec un régiment. Si vous allumez le feu d’alarme, elle viendra, mais il lui faut la journée. Vous n’aurez personne avant ce soir, capitaine. Je suis désolé. »
@@ -239,6 +236,11 @@ export default function Page() {
         <p>
           Olvar fait allumer le feu. Il va falloir tenir toute la journée sans aide.
         </p>
+        <Autrement titre="Si le groupe n’a aucun allié">
+          <p>
+            Personne n’a demandé d’ordre pour lui. Caeso apporte seulement les mauvaises nouvelles, et l’entrepôt reste fermé.
+          </p>
+        </Autrement>
       </BookSection>
 
       <BookSection title="Deux heures pour sauver les familles">
@@ -252,7 +254,7 @@ export default function Page() {
           « Ils ont mis des balistes sur ma digue. Trois. »
         </p>
         <p>
-          Une baliste est une énorme arbalète posée sur un socle, qui lance des traits gros comme des troncs. Des soldats ennemis ont débarqué sur la digue pendant que tout le monde regardait la plage. Leurs balistes visent la porte du port.
+          Une baliste est une énorme arbalète posée sur un socle, qui lance des traits gros comme des troncs. Des soldats ennemis ont débarqué sur la digue pendant que tout le monde regardait la plage. Si Olvar y avait envoyé des hommes pendant la nuit, ils n’étaient que dix et ils rentrent à la nage. Leurs balistes visent la porte du port.
         </p>
         <p>
           « Je ne suis pas votre capitaine et je ne peux rien vous ordonner, dit Olvar. Mais il me faut du monde ici, et il m’en faudrait là-bas. Vous voulez faire quoi ? »
@@ -308,7 +310,7 @@ export default function Page() {
         </RuleBox>
 
         <p>
-          Voici l’endroit où l’escouade se bat. La charrette de sel est toujours coincée dans la porte. Les miliciens ont empilé des sacs autour pour en faire une barricade, et ils se tiennent derrière.
+          Voici l’endroit où l’escouade se bat. La charrette de sel est toujours coincée dans la porte. Son essieu est cassé, et personne n’a réussi à la bouger. Les miliciens ont empilé des sacs autour pour en faire une barricade, et ils se tiennent derrière.
         </p>
         <Plan id="act-iii/storm-over-cyrodiil" cle="porte" />
 
@@ -545,7 +547,7 @@ export default function Page() {
 
         <BookHeading>Syllandil propose un échange</BookHeading>
         <p>
-          Jouez cette scène si le groupe avait déjà pris la pierre avant l’incendie. Syllandil, le chef des voleurs, a trouvé l’entrepôt vide et il a deviné qui s’était servi. Il descend le quai avec ses quatre soldats, les place devant la porte de la halle en feu et fait appeler les personnages.
+          Jouez cette scène si le groupe avait déjà pris la pierre avant l’incendie. Syllandil, le chef des voleurs, a trouvé l’entrepôt vide. Ses espions lui ont dit que des étrangers réclamaient cette caisse depuis trois jours, donc il devine qui s’est servi. Il descend le quai avec ses quatre soldats, les place devant la porte de la halle en feu et fait appeler les personnages.
         </p>
         <p>
           « Je n’ai aucune envie que ces gens meurent. Donnez-moi la pierre et mes soldats ouvriront cette porte avec vous. Mais décidez-vous, s’il vous plaît. Le toit ne tiendra plus très longtemps. »

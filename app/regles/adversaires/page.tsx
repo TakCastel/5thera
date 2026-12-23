@@ -92,6 +92,12 @@ export default function Page() {
         <p>
           « 2 attaques par tour » veut dire que l’ennemi frappe deux fois à son tour. Il peut frapper deux personnages différents, ou deux fois le même.
         </p>
+        <p>
+          Un ennemi se déplace comme un personnage. S’il est près de quelqu’un, il peut courir jusqu’à lui et le frapper dans le même tour. S’il est loin, il passe tout son tour à courir. Les archers et les mages attaquent de loin sans bouger.
+        </p>
+        <p>
+          Choisissez qui il attaque en vous demandant ce qu’il veut. Si vous n’avez pas d’idée, il attaque le personnage le plus proche. Il ne frappe pas ceux qui sont déjà à terre.
+        </p>
         <BookHeading>Quand les joueurs veulent le tromper</BookHeading>
         <p>
           Les joueurs vont parfois essayer de mentir à un ennemi, ou de passer dans son dos. Le chiffre qu’ils doivent atteindre, le DD, est de 10 + la compétence de l’ennemi. Si le scénario ne donne pas cette compétence, prenez celle-ci :
@@ -299,7 +305,7 @@ export default function Page() {
         </p>
         <BookHeading>Si vous n’avez pas quatre joueurs</BookHeading>
         <p>
-          Avec trois joueurs, retirez un ennemi ou donnez un allié au groupe. Avec cinq joueurs, ajoutez un garde ou un vétéran.
+          Avec deux ou trois joueurs, donnez un allié au groupe, ou retirez un ennemi si vous ne voulez pas jouer d’allié. Avec cinq joueurs, ajoutez un garde ou un vétéran.
         </p>
         <p>
           Quand l’ennemi se bat tout seul, comme le centurion, augmentez plutôt sa Santé. Ajoutez à peu près un quart pour chaque joueur au-dessus de quatre. Le centurion a 36 points de Santé. Contre cinq joueurs, il en aura donc 45.

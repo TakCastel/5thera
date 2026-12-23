@@ -36,7 +36,7 @@ export default function Page() {
           Les joueurs connaissent <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> sans l’avoir jamais vu. Son nom était en bas d’un ordre, dans les papiers trouvés la nuit de leur évasion. Plus tard, pendant la bataille du port d’Anvil, ils ont entendu sa voix, qu’il faisait porter par magie dans toute la ville. Ce soir, ils le rencontrent enfin, et vous allez le jouer pendant presque toute la séance. Prenez donc le temps de le comprendre.
         </p>
         <p>
-          Vaelion était professeur de magie à Alinor, la capitale des Hauts-Elfes. Il y a une soixantaine d’années, son peuple a fait la guerre à l’Empire. On l’appelle la Grande Guerre. L’armée lui a demandé ses meilleurs élèves, et il en a choisi soixante lui-même. Quatre sont revenus.
+          Vaelion était professeur de magie à Alinor, la capitale des Hauts-Elfes. Il y a une soixantaine d’années, son peuple a fait la guerre à l’Empire. On l’appelle la Grande Guerre. L’armée lui a demandé ses meilleurs élèves, et il en a choisi soixante lui-même. Quatre sont revenus. Ils ne l’ont plus jamais quitté, et ce soir, ce sont eux qui le protègent.
         </p>
         <p>
           Il a passé des années à chercher à qui la faute. Il en a d’abord voulu aux généraux. Puis il a pensé à Tiber Septim, l’homme qui a fondé l’Empire il y a des siècles. Si l’Empire n’avait jamais existé, il n’y aurait pas eu de guerre, et ses élèves seraient encore vivants. Depuis ce jour-là, il cherche comment effacer l’Empire.
@@ -140,7 +140,10 @@ export default function Page() {
           Entre le palier du haut et celui du bas, quatre grandes lames de pierre sortent des murs. Les gens qui ont construit cet endroit les ont mises là contre les voleurs. Un volant de pierre, sur le premier palier, sert à les mettre en marche et à les arrêter.
         </p>
         <p>
-          Regardez vos notes du scénario 13. Dans le couloir de l’observatoire, le groupe a croisé deux gardes morts qui tournaient encore. S’il ne les a pas combattus, les lames ne bougent pas et tout le monde descend sans faire de jet. S’il s’est battu contre eux, le bruit a réveillé les lames, et elles balaient tout le puits.
+          Regardez vos notes du scénario 13. Dans le couloir de l’observatoire, le groupe a croisé deux gardes morts qui tournaient encore. S’il ne les a pas combattus, les lames ne bougent pas et tout le monde descend sans faire de jet. S’il s’est battu contre eux, l’un d’eux a tiré la chaîne d’alarme et les lames balaient tout le puits.
+        </p>
+        <p>
+          Si les lames dorment, un joueur aura peut-être l’idée de les mettre en marche pour gêner Vaelion. C’est possible, avec le volant. Jouez alors le troisième choix.
         </p>
         <Choix
           options={[
@@ -175,7 +178,7 @@ export default function Page() {
             Vous entrez dans une salle ronde, si haute que vous n’en voyez pas le plafond. Au milieu se dresse une colonne de cristal et de métal, plus large qu’une tour de garde. Trois anneaux de pierre flottent autour, à hauteur d’épaule. Des rayons dorés partent de la colonne et vont toucher les murs, où des lunes gravées s’allument puis s’éteignent.
           </p>
           <p>
-            Il y a un vieux siège de pierre au pied de la colonne. Quelqu’un a gravé des petits traits tout autour, par paquets de sept, jusque sur le sol. Une lueur blanche passe sur vos visages, l’un après l’autre, et la machine se met à bourdonner.
+            Au pied de la colonne, il y a un vieux siège de pierre, et quelqu’un y est encore assis. C’est un squelette de Khajiite, tout petit, avec un châle bleu sur les épaules. Des petits traits sont gravés tout autour, par paquets de sept, jusque sur le sol. Une lueur blanche passe sur vos visages, l’un après l’autre, et la machine se met à bourdonner.
           </p>
         </ALire>
         <Plan id="act-iv/the-aetherius-pylon" cle="salle" />
@@ -192,7 +195,10 @@ export default function Page() {
           <strong>Les six rayons</strong> brûlent. On passe dessous en se baissant, sans jet. Mais si quelqu’un est poussé dans un rayon, ami ou ennemi, il reçoit 1d10 dégâts et son armure ne le protège pas.
         </p>
         <p>
-          <strong>Le siège</strong> ne sert à rien ce soir, mais décrivez-le bien, parce qu’il sera très important au scénario 15. C’était celui de Jazhira, une vieille pilote khajiite. Les personnages ont peut-être rencontré son fantôme dans l’observatoire. Elle a passé la fin de sa vie dans ce siège pour garder la machine éveillée, et elle gravait un trait par jour.
+          <strong>Le siège</strong> ne sert à rien ce soir, mais décrivez-le bien, parce qu’il sera très important au scénario 15. C’était celui de Jazhira, une pilote khajiite. Les personnages ont peut-être rencontré son fantôme dans l’observatoire, avec le même châle. Elle a passé sa vie dans ce siège pour garder la machine éveillée, elle gravait un trait par jour, et elle y est morte.
+        </p>
+        <p>
+          Elle leur a peut-être fait emporter une couverture. Si un joueur veut la poser sur elle, laissez-le faire. Ça ne prend pas d’action.
         </p>
       </BookSection>
 
@@ -288,7 +294,7 @@ export default function Page() {
 
       <BookSection title="Vaelion Sul arrive et veut discuter">
         <p>
-          Quand les tours d’avance sont finis, on entend des pas dans le puits. Vaelion passe sous l’arche avec trois gardes. C’est un très grand Haut-Elfe, maigre, avec des cheveux blancs attachés dans le cou. Le bas de sa robe ivoire est gris de cendre. Il lève les yeux vers la colonne, et pendant un moment il oublie qu’il n’est pas seul.
+          Quand les tours d’avance sont finis, on entend des pas dans le puits. Vaelion passe sous l’arche avec ses trois gardes. C’est un très grand Haut-Elfe, maigre, avec des cheveux blancs attachés dans le cou. Le bas de sa robe ivoire est gris de cendre. Il lève les yeux vers la colonne, et pendant un moment il oublie qu’il n’est pas seul.
         </p>
         <p>
           « Onze ans que j’étudie cet endroit. Je ne pensais pas qu’il serait si beau. » Il fait signe à ses gardes de ne pas bouger. Puis il voit le cristal. « Je l’ai fait chercher partout, et c’est vous qui me l’apportez. Est-ce qu’on peut se parler, avant de faire une bêtise ? »
@@ -300,7 +306,10 @@ export default function Page() {
           La dernière étape, l’esprit, c’est autre chose. La personne qui pose la main sur la colonne choisit l’histoire du monde, et Vaelion veut que ce soit lui. C’est pour ça qu’il finira par attaquer.
         </p>
         <p>
-          Regardez si la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj> est sortie libre du scénario 11. C’est l’officière du Thalmor qui commandait l’attaque de la prison, au tout début de la campagne. Si elle est libre, elle est venue avec Vaelion et elle remplace un des trois gardes. Les joueurs la reconnaissent tout de suite.
+          Les trois gardes sont d’anciens élèves à lui. Il en avait envoyé soixante à la guerre et quatre sont rentrés. Ces trois-là en font partie, et le quatrième est resté dans le navire pour le tenir en l’air. Si les lames du puits en ont tué un, il n’en reste que deux, et Vaelion a du sang sur sa manche. « Elle s’appelait Nirya, dit-il. Elle avait survécu à la guerre. »
+        </p>
+        <p>
+          Regardez si la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj> est sortie libre du scénario 11. C’est l’officière du Thalmor qui commandait l’attaque de la prison, au tout début de la campagne. Si elle est libre, elle est venue avec Vaelion et elle remplace un des trois gardes, qui est resté dans le navire. Les joueurs la reconnaissent tout de suite.
         </p>
 
         <BookHeading>Ce que Vaelion répond aux joueurs</BookHeading>
@@ -358,6 +367,9 @@ export default function Page() {
         </p>
         <p>
           Si personne n’a eu de vision, choisissez un personnage dont vous connaissez bien le passé. Rappelez-vous pourquoi il était en prison, et imaginez sa vie sans cette arrestation.
+        </p>
+        <p>
+          La lueur blanche de la colonne s’arrête alors sur le visage de ce personnage. Au-dessus des anneaux, une image apparaît, et tout le monde la voit : sa maison, sa table, les gens assis autour. Vaelion la regarde lui aussi.
         </p>
         <p>
           « Il y a une histoire où personne n’est venu vous arrêter. Vous habitez la même maison. Vous y avez vieilli, et vous ne savez pas qui je suis. Je peux choisir celle-là. Laissez-moi la clé et reculez, c’est tout. »
@@ -480,7 +492,7 @@ export default function Page() {
 
         <BookHeading>Comment jouer ses gardes</BookHeading>
         <p>
-          Ces soldats sont presque tous d’anciens élèves de Vaelion. Ils ont suivi leur professeur jusque sur la lune, et ils ont peur, eux aussi. À chaque tour, l’un d’eux va droit vers la machine. Les autres attaquent les personnages qui la protègent. Si Larethil est là, elle s’en prend au personnage le plus dangereux.
+          Ces gardes sont rentrés vivants de la guerre et leurs camarades y sont restés. Ils ont suivi leur professeur jusque sur la lune parce qu’il leur a promis de les faire revenir. Ils ont peur, eux aussi. À chaque tour, l’un d’eux va droit vers la machine. Les autres attaquent les personnages qui la protègent. Si Larethil est là, elle s’en prend au personnage le plus dangereux.
         </p>
         <p>
           Les gardes portent quelque chose d’utile. Vaelion avait trouvé dans ses livres un dessin qui montre comment réveiller le Pylône. Il l’a découpé en morceaux et il les a fait coudre dans leurs manches, pour qu’ils puissent finir le travail s’il mourait.
@@ -512,7 +524,7 @@ export default function Page() {
 
         <BookHeading>Un portail s’ouvre au deuxième tour</BookHeading>
         <p>
-          Les mages de Vaelion sont restés dans son navire, et ils essaient de lui envoyer un soldat de plus. Au deuxième tour, juste après les attaques de l’ennemi, l’air se met à trembler contre le mur nord et du givre couvre la pierre. Un passage magique est en train de s’ouvrir.
+          Quelques mages de Vaelion sont restés dans son navire, et ils essaient de lui envoyer un soldat de plus. C’est un sort très long à préparer, et ils l’ont commencé en arrivant. Au deuxième tour, juste après les attaques de l’ennemi, l’air se met à trembler contre le mur nord et du givre couvre la pierre. Un passage magique est en train de s’ouvrir.
         </p>
         <p>
           L’espionne Silene comprend la première, si elle est descendue avec le groupe. Autrefois, elle a espionné Vaelion pendant trois mois, et elle l’a déjà vu faire ça. « Il fait venir du monde ! Restez sur la machine, je le ferme ! » Elle court vers le mur et attrape le bord du portail à mains nues.
@@ -543,7 +555,10 @@ export default function Page() {
 
         <BookHeading>Le navire de Vaelion tire au quatrième tour</BookHeading>
         <p>
-          Au-dessus de leurs têtes, les mages restés dans l’Oiseau du soleil ont reçu un ordre. Si la machine se met à obéir à quelqu’un d’autre, ils doivent faire tomber le plafond de la salle, même si leur maître est dessous.
+          Au-dessus de leurs têtes, les mages restés dans l’Oiseau du soleil s’inquiètent. Ils entendent qu’on se bat et leur maître ne remonte pas. Ils décident donc de tirer sur le sol, pour percer un trou jusqu’à la salle et venir l’aider.
+        </p>
+        <p>
+          Vaelion ne leur a rien demandé et il est furieux. « Pas la salle ! Ils vont abîmer la colonne ! » Mais là-haut, personne ne l’entend.
         </p>
         <p>
           Le groupe a un moyen de l’éviter. Son vaisseau, l’Espoir de Cyrodiil, peut se mettre en travers du tir. Au début du quatrième tour, on entend dans le fragment la voix d’Irius, le savant resté à bord. S’il est mort, c’est la jeune mage Aude qui parle. Derrière, on entend courir l’équipage.
@@ -563,7 +578,7 @@ export default function Page() {
             },
             {
               quoi: 'Dire non',
-              suite: 'Après les attaques de l’ennemi, des morceaux de plafond s’écroulent. Chaque personnage fait un jet d’Athlétisme DD 15. S’il le rate, il reçoit 1d10 dégâts.'
+              suite: 'Après les attaques de l’ennemi, le tir secoue toute la salle. Le plafond est trop épais pour s’ouvrir, mais de gros morceaux s’écroulent. Chaque personnage fait un jet d’Athlétisme DD 15. S’il le rate, il reçoit 1d10 dégâts.'
             }
           ]}
         />
@@ -590,7 +605,7 @@ export default function Page() {
           Vers la fin du combat, Vaelion perd son calme. Ça arrive quand il n’a plus que 24 points de Santé, ou dès que la cinquième case est remplie. Il marche vers le fragment sans plus se protéger, et il appelle ses élèves morts par leurs prénoms, dans l’ordre où il faisait l’appel. À partir de là, il a 13 en Garde et 18 en Attaque.
         </p>
         <p>
-          Ses gardes connaissaient ces élèves. Ils arrêtent de se battre et ils regardent leur maître avec de la peine. Larethil s’arrête elle aussi.
+          Ses gardes étaient en classe avec eux. Ils arrêtent de se battre et ils regardent leur maître avec de la peine. Larethil s’arrête elle aussi.
         </p>
         <p>
           À chaque tour, Vaelion lance encore un éclair sur le personnage qui travaille. Mais il n’en lance plus de second. À la place, il essaie d’arracher le cristal de l’encoche, et il faut que quelqu’un l’en empêche. Dites-le aux joueurs.
@@ -620,7 +635,7 @@ export default function Page() {
       <Adversaires
         liste={[
           { nom: 'Vaelion Sul', sante: 36, garde: 15, attaque: 16, degats: '1d10', note: 'Deux attaques par tour, à toute distance, sur deux cibles différentes. À 24 de Santé ou à la cinquième case, il passe à 13 en Garde et 18 en Attaque.' },
-          { nom: 'Garde de l’archimage', nombre: 'trois, ou deux si Larethil est là', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Il y en a un de moins si les lames du puits tournaient à leur passage. Chacun a un morceau de tissu dans la manche.' },
+          { nom: 'Garde de l’archimage', nombre: 'trois, ou deux si Larethil est là', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Ce sont d’anciens élèves de Vaelion. Il y en a un de moins si les lames du puits tournaient à leur passage. Chacun a un morceau de tissu dans la manche.' },
           { nom: 'Justicière Larethil', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques par tour. Elle est là si elle est sortie libre du scénario 11.' }
         ]}
       />
@@ -665,7 +680,7 @@ export default function Page() {
         </Autrement>
         <Autrement titre="Si tous les personnages sont à terre">
           <p>
-            Vaelion enjambe les corps et finit de préparer la machine. Il pose la main sur la colonne et il pense à ses élèves. Mais il les voit à la fois vivants et morts, et le Pylône ne sait pas quelle histoire choisir.
+            Vaelion enjambe les corps et finit de préparer la machine. Il pose la main sur la colonne et il essaie de penser à ses élèves. Mais les gens qu’il vient de frapper sont étendus par terre, juste derrière lui, et ils sont peut-être en train de mourir. Il ne pense plus qu’à eux, et le Pylône ne comprend pas ce qu’il veut.
           </p>
           <p>
             La machine cherche alors quelqu’un d’autre. La lueur blanche fait le tour de la salle et s’arrête sur le visage d’un personnage. Choisissez lequel, et demandez à son joueur à quoi il pense, étendu par terre.
@@ -698,7 +713,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Vous n’entendez plus que la note de la colonne et votre propre souffle. La poussière retombe lentement. Au loin, un choc sourd fait trembler la roche. Le navire doré de Vaelion vient de tomber quelque part dans la cendre.
+            Vous n’entendez plus que la note de la colonne et votre propre souffle. La poussière retombe lentement. Au loin, un choc sourd fait trembler la roche. Le navire doré de Vaelion vient de tomber quelque part dans la cendre. C’était sa magie qui le portait.
           </p>
           <p>
             L’image de Nirn tourne au-dessus de vous. À l’est, au bord de la mer, il y a maintenant une ligne claire. Des lettres s’allument une par une sur le cristal de la colonne : « Tenu jusqu’à l’aube. »
@@ -714,7 +729,7 @@ export default function Page() {
           « C’est ce que je craignais. Votre cristal donne de la force au Pylône pour une nuit. Au matin, il sera vide, le soleil effacera la lune et le colosse finira son pas. »
         </p>
         <p>
-          Un joueur demandera sans doute ce qui se passe la nuit d’après. « C’est la nouvelle lune. Plus de Masser du tout. Il marchera trois jours et trois nuits, et après ça il n’y aura plus grand-chose à sauver. Soignez-vous, asseyez-vous. J’arrive. On a jusqu’à l’aube pour trouver mieux. »
+          Un joueur demandera sans doute ce qui se passe la nuit d’après. « C’est la nouvelle lune. Plus de Masser du tout. Il marchera trois jours et trois nuits, et après ça il n’y aura plus grand-chose à sauver. Soignez-vous, asseyez-vous. J’arrive. Sur un pied, mais j’arrive. On a jusqu’à l’aube pour trouver mieux. »
         </p>
         <p>
           Terminez en montrant l’image de Nirn une dernière fois. Sous le pied levé du géant, les gens du village commencent à charger des charrettes. Arrêtez la partie ici. Le scénario 15 reprend dans cette salle, quelques minutes plus tard.

@@ -50,7 +50,7 @@ export default function Page() {
           La grosse pierre vient d’Anvil, le port du scénario 9. Elle est déjà installée au milieu du navire et c’est elle qui le fera voler. Les ouvriers l’appellent « le cœur ». La petite est grosse comme le pouce et on l’appelle « le fragment ». Les personnages l’ont trouvée au scénario 6, dans une ruine dwemer, l’Airain creux. C’est la clé qui réveille la machine de la lune.
         </p>
         <p>
-          Calara garde le fragment sur elle, dans un coffret de plomb, et il ne quittera pas le bastion avant le départ. Au début de la séance, faites-la passer près du cœur avec son coffret ouvert. Les deux pierres se mettent à chanter ensemble, la petite plus aigu que la grosse. Décrivez bien ce chant, parce que les joueurs l’entendront de nouveau sur la lune.
+          Au scénario 10, Caeso avait enfermé le fragment au fond de la cale, dans un coffret de plomb. Depuis la lettre de menace de l’espion Vaelor, Calara ne fait plus confiance aux serrures. Elle garde le coffret sur elle, même pour dormir, et il ne quittera pas le bastion avant le départ. Au début de la séance, faites-la passer près du cœur avec son coffret ouvert. Les deux pierres se mettent à chanter ensemble, la petite plus aigu que la grosse. Décrivez bien ce chant, parce que les joueurs l’entendront de nouveau sur la lune.
         </p>
       </BookSection>
 
@@ -104,7 +104,7 @@ export default function Page() {
             En quatre jours, la cale a changé. Le navire est toujours suspendu à ses chaînes, avec sa vieille coque couleur de miel et des plaques neuves là où il y avait des trous. On cogne, on s’engueule en trois langues, et ça sent l’huile chaude jusque dans l’escalier.
           </p>
           <p>
-            Une lumière bleue sort par une trappe ouverte, sur le pont du navire. Les ouvriers font un détour pour ne pas passer trop près. Sur le mur du fond, quelqu’un a peint deux lunes et tracé à la craie un trait pour chaque jour qui reste. Il en a déjà effacé quatre.
+            Une lumière bleue sort par une écoutille ouverte, sur le pont du navire. Les ouvriers font un détour pour ne pas passer trop près. Sur le mur du fond, quelqu’un a peint deux lunes et tracé à la craie un trait pour chaque jour qui reste. Il en a déjà effacé quatre.
           </p>
         </ALire>
         <Plan id="act-iii/dawn-of-cyrodiil" cle="cale" />
@@ -112,7 +112,7 @@ export default function Page() {
           <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> arrive avec un rouleau de plans sous chaque bras. C’est un savant. Il étudie depuis vingt ans les explorateurs que l’Empire envoyait autrefois vers les lunes, et on lui a donc confié le chantier. Il n’a jamais commandé personne et ça se voit. Mais il dit merci à tout le monde, et les ouvriers l’aiment bien.
         </p>
         <p>
-          Irius veut parler au groupe sans être entendu. À la fin du scénario 10, les personnages ont reçu une lettre de menace, et il pense que quelqu’un les écoute. Il les fait monter dans le navire et referme la trappe derrière eux.
+          Irius veut parler au groupe sans être entendu. À la fin du scénario 10, les personnages ont reçu une lettre de menace, et il pense que quelqu’un les écoute. Il les fait descendre dans le navire par l’écoutille, l’ouverture du pont, et la referme derrière eux.
         </p>
         <p>
           « Il tiendra. Je crois qu’il tiendra. Seulement, il me manque trois choses. » Il cherche où poser ses plans, ne trouve pas, et les donne à la personne la plus proche.
@@ -146,7 +146,7 @@ export default function Page() {
           La deuxième est Silene, l’espionne. Elle traîne dans la cale à des heures bizarres et elle ne signe jamais le registre où chacun doit écrire son nom en entrant. En fait, elle a compris qu’il y avait un traître et elle le cherche toute seule. Elle soupçonne tout le monde, y compris les personnages.
         </p>
         <p>
-          Le troisième est <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>. Caeso vient de l’embaucher pour recevoir le courrier et contrôler les pièces quand elles arrivent. Il a une quarantaine d’années, il est toujours propre au milieu de gens couverts d’huile, et il connaît le prénom de tout le monde. Il est charmant avec le groupe.
+          Le troisième est <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>. Caeso l’a engagé à la capitale pour recevoir le courrier et contrôler les pièces quand elles arrivent. Il est au bastion depuis une semaine. Il a une quarantaine d’années, il est toujours propre au milieu de gens couverts d’huile, et il connaît le prénom de tout le monde. Il est charmant avec le groupe.
         </p>
         <p>
           « Vous devez être épuisés. J’ai fait mettre des draps propres dans vos chambres. Et quand vous aurez vos pièces, donnez-les-moi, je les inscrirai, vous n’aurez plus à y penser. »
@@ -163,7 +163,7 @@ export default function Page() {
 
         <BookHeading>Pourquoi Lucan abîme le navire</BookHeading>
         <p>
-          Gardez ceci pour vous. Lucan travaille pour <Pnj slug="agent-vaelor">Vaelor</Pnj>, un espion du Thalmor, le parti qui gouverne les Hauts-Elfes. L’espion Vaelor suit les personnages depuis le scénario 4. Lucan ouvre les lettres de Caeso, il les lit et il lui raconte tout.
+          Gardez ceci pour vous. Lucan travaille pour <Pnj slug="agent-vaelor">Vaelor</Pnj>, un espion du Thalmor, le parti qui gouverne les Hauts-Elfes. L’espion Vaelor suit les personnages depuis le scénario 4. S’il est mort depuis, un autre a pris son nom et son travail. Lucan ouvre les lettres de Caeso, il les lit et il lui raconte tout.
         </p>
         <p>
           Les joueurs ont peut-être déjà entendu parler de Lucan sans connaître son nom. Au scénario 8, Tullus, un greffier du palais, vendait des listes de noms à un inconnu, et cet inconnu les lui rendait avec les fautes corrigées. C’était Lucan. Sur le chantier, il corrige aussi les fautes sur les étiquettes des caisses. Si les joueurs lui amènent Tullus, le greffier le reconnaît tout de suite.
@@ -172,10 +172,10 @@ export default function Page() {
           L’espion Vaelor obéit lui-même à l’archimage Vaelion Sul, le grand ennemi de la campagne. Leurs noms se ressemblent, alors dites bien « l’espion » et « l’archimage » quand vous en parlez. C’est l’archimage qui a lancé le Numidium. Il veut lui aussi se servir de la machine de la lune, et pour ça, il a besoin du fragment.
         </p>
         <p>
-          Il a donc intérêt à ce que le groupe arrive sur la lune avec le fragment, mais dans un navire trop abîmé pour repartir. Là-haut, il n’aura plus qu’à le leur prendre. Voilà pourquoi Lucan abîme le navire sans le détruire. L’armée sert surtout à faire peur aux ouvriers, pour qu’ils travaillent vite et mal.
+          Il a déjà essayé de le faire voler, et au bastion, il est trop bien gardé. Il va donc laisser le groupe le lui apporter sur la lune, dans un navire trop abîmé pour repartir. Là-haut, il n’aura plus qu’à le prendre. Voilà pourquoi Lucan abîme le navire sans le détruire. L’armée sert surtout à faire peur aux ouvriers, pour qu’ils travaillent vite et mal.
         </p>
         <p>
-          On n’a pas dit tout ça à Lucan. Il a sa propre idée et n’en a parlé à personne. Il croit que le Numidium suivra le navire dans le ciel, que les deux s’y perdront, et que les gens d’ici seront enfin tranquilles.
+          On n’a pas dit tout ça à Lucan. Lui, il voudrait que le navire ne parte jamais. Il pense que l’Empire a déjà perdu, et que plus vite il se rendra, moins il y aura de morts. S’il ne tenait qu’à lui, il aurait mis le feu à la coque. L’espion le lui a interdit sans dire pourquoi.
         </p>
         <RuleBox title="Un sabotage à chaque retour" label="Règle">
           <p>
@@ -225,7 +225,7 @@ export default function Page() {
           « Vous venez pour la caisse quarante et un. J’ai reçu deux lettres. Celle-ci me dit de vous la donner. Celle-là me dit de prendre vos noms et de vous renvoyer. Elles ont toutes les deux un sceau officiel. J’ai relu le règlement hier soir, il ne prévoit pas ce cas. Vous feriez quoi, à ma place ? »
         </p>
         <p>
-          Il pose vraiment la question, il aimerait qu’on l’aide. La première lettre vient de Caeso. La seconde est un faux, envoyé par l’espion Vaelor.
+          Il pose vraiment la question, il aimerait qu’on l’aide. La première lettre vient de Caeso. La seconde est un faux, et c’est Lucan qui l’a écrit après avoir lu celle de Caeso. Elle sert à faire perdre du temps au groupe, pour que les réparations soient bâclées.
         </p>
         <p>
           Le groupe a peut-être un papier qui peut aider. Si le capitaine Olvar, qui commande le port d’Anvil, a survécu à la bataille du scénario 9, il leur a donné un ordre écrit.
@@ -235,36 +235,31 @@ export default function Page() {
             {
               quoi: 'Convaincre Hestor',
               test: 'Discours DD 14',
-              suite: 'Hestor est soulagé que quelqu’un décide pour lui. Il ouvre la grille et montre son registre. L’ordre écrit du capitaine Olvar donne +2 au jet. La signature de la légate Serena aussi, si elle est une alliée du groupe.',
-              rate: 'il ouvre la grille, mais il tient à les accompagner jusqu’à la bride, et il ne sait pas se battre. Il leur montrera son registre au retour.'
+              suite: 'Hestor est soulagé que quelqu’un décide pour lui. Il ouvre la grille et leur laisse la fausse lettre. L’ordre écrit du capitaine Olvar donne +2 au jet. La signature de la légate Serena aussi, si elle est une alliée du groupe.',
+              rate: 'il ouvre la grille, mais il tient à les accompagner jusqu’à la bride, et il ne sait pas se battre. Il leur laissera la fausse lettre au retour.'
             },
             {
               quoi: 'Prouver que la seconde lettre est fausse',
               test: 'Savoir (politique) ou Perception DD 13',
-              suite: 'Hestor ouvre la grille, montre son registre et leur donne la fausse lettre. L’ordre écrit du capitaine Olvar donne +2 au jet, parce qu’on peut comparer les sceaux.',
-              rate: 'Hestor envoie une de ses recrues vérifier à la Cité impériale, et il faut l’attendre. Cochez 1 case. Quand la recrue revient, Hestor ouvre la grille et montre son registre.'
+              suite: 'Hestor ouvre la grille et leur donne la fausse lettre. L’ordre écrit du capitaine Olvar donne +2 au jet, parce qu’on peut comparer les sceaux.',
+              rate: 'Hestor envoie une de ses recrues vérifier à la Cité impériale, et il faut l’attendre. Cochez 1 case. Quand la recrue revient, Hestor ouvre la grille et leur donne la fausse lettre.'
             },
             {
               quoi: 'Entrer sans passer par lui',
-              suite: 'Si les personnages font le tour de la ruine, ils trouvent une galerie inondée. Elle part du lac et ressort dans le puits de la réserve. On y passe à la nage, sans jet. Mais ils ne verront pas le registre de Hestor. Et quand il s’apercevra que la bride a disparu, il écrira leurs noms dedans.'
+              suite: 'Si les personnages font le tour de la ruine, ils trouvent une galerie inondée. Elle part du lac et ressort dans le puits de la réserve. On y passe à la nage, sans jet. Mais ils ne verront pas la fausse lettre. Et quand Hestor s’apercevra que la bride a disparu, il portera plainte. Cochez 1 case, le temps que Caeso arrange l’affaire avec la Légion.'
             },
             {
               quoi: 'Prendre les clés de force',
-              suite: 'Hestor et ses recrues ne savent pas se battre et ils se laissent faire. Dès que le groupe est parti, Hestor écrit leurs noms dans le registre.'
+              suite: 'Hestor et ses recrues ne savent pas se battre et ils se laissent faire. Dès que le groupe est parti, Hestor porte plainte. Cochez 1 case, le temps que Caeso arrange l’affaire avec la Légion.'
             }
           ]}
         />
         <p>
-          Si Hestor montre son registre, il l’ouvre à une page qui date de quelques jours. Un homme est venu voir la caisse avec un sauf-conduit du bastion, puis il est reparti sans toucher à rien. Sa signature penche vers la gauche. Hestor laisse les joueurs recopier la page.
+          Si les joueurs regardent bien la fausse lettre, dites-leur que l’écriture penche vers la gauche. Lucan signe de la main droite quand on le regarde, mais il a écrit cette lettre-là tout seul dans sa chambre, et de la main gauche.
         </p>
         <p>
-          Cet homme, c’était Lucan, sous un faux nom. Ne le dites pas aux joueurs. Hestor leur donne tout de même de quoi réfléchir. « Qui savait que vous viendriez ? » demande-t-il en refermant le livre. Seuls des gens du bastion étaient au courant.
+          Ne donnez pas son nom. Hestor laisse tout de même aux joueurs de quoi réfléchir. « Qui savait que vous viendriez ? » demande-t-il en rangeant ses clés. Seuls des gens du bastion étaient au courant.
         </p>
-        <Autrement titre="Si Hestor a écrit leurs noms dans le registre">
-          <p>
-            L’espion Vaelor lira cette page. Il devinera que le groupe a aussi besoin de verre, et il enverra deux soldats de plus au Marais noir. Ne changez rien si le groupe est déjà allé là-bas, ou si le scénario 10 y avait déjà envoyé deux soldats de plus.
-          </p>
-        </Autrement>
 
         <BookHeading>Des morts dorment dans la salle blanche</BookHeading>
         <p>
@@ -325,7 +320,7 @@ export default function Page() {
           ]}
         />
         <p>
-          Deux choses du scénario 10 peuvent changer ce jet. Si le groupe a pris la sacoche de l’espion Vaelor, il y a trouvé un papier écrit par son complice et il connaît donc son écriture. Ça lui donne +2. Si vous auriez dû cocher une troisième case d’horloge pendant ce scénario, les ouvriers sont épuisés et ils n’ont rien surveillé. Le jet se fait à -2.
+          Deux choses du scénario 10 peuvent changer ce jet. Si le groupe a pris la sacoche de l’espion Vaelor, il y a trouvé un billet de son complice et il connaît donc son écriture. Ça lui donne +2. Si vous auriez dû cocher une troisième case d’horloge pendant ce scénario, les ouvriers sont épuisés et ils n’ont rien surveillé. Le jet se fait à -2.
         </p>
         <p>
           Un peu plus tard dans la nuit, on entend du bruit dans la cale. C’est Helvion, l’artificier grognon. Il démonte tout seul une pièce qu’on a posée l’après-midi. « Elle était de travers. Allez dormir. » C’est la vérité, mais il refuse d’en dire plus. Les joueurs vont sûrement le trouver louche, et c’est très bien.
@@ -385,10 +380,10 @@ export default function Page() {
 
         <BookHeading>Ce qu’on lit sur la carte du ciel</BookHeading>
         <p>
-          Masser y est dessinée avec tous ses cratères. L’un d’eux est entouré d’un trait doré, exactement à l’endroit où Irius pensait trouver la machine. À côté, il y a un nom : le Pylône d’Aetherius.
+          Masser y est dessinée avec tous ses cratères. L’un d’eux est entouré d’un trait doré. À côté, il y a un nom : le Pylône d’Aetherius.
         </p>
         <p>
-          Jusqu’ici, Irius appelait cette machine « la Clé du Treillis », comme les vieux explorateurs. C’est la même chose. Dites-le clairement aux joueurs, parce que les deux noms reviendront.
+          Jusqu’ici, Irius appelait cette machine « la Clé du Treillis », comme les vieux explorateurs. C’est la même chose. Dites-le clairement aux joueurs, parce que les deux noms reviendront. La carte montre à quoi ressemble le cratère, mais pas quel chemin suivre pour y arriver. Pour ça, on se sert toujours des calculs qu’Irius a faits au scénario 10. S’ils sont faux, ils le restent.
         </p>
         <Autrement titre="Si le groupe a perdu la tablette dwemer">
           <p>
@@ -402,7 +397,7 @@ export default function Page() {
           Caeso lit les nouvelles sans lever les yeux. « Le géant a pris Kvatch. Cette fois, tous les témoins racontent la même chose. La ville est détruite. » Kvatch est une grande ville de l’ouest, et beaucoup d’ouvriers y connaissent quelqu’un. Dans la cale, on parle moins fort et on travaille plus vite.
         </p>
         <p>
-          On accroche la carte du ciel dans le navire, près de la barre, en face de repères qui servent à s’orienter. Lucan attend que tout le monde soit parti et il décale la carte d’un cheveu. C’est assez pour que le navire passe à côté de la lune. Le registre des entrées montrait qu’il était parti le dernier ce soir-là, alors il a aussi réécrit la ligne.
+          On accroche la carte du ciel dans le navire, près de la barre, en face de repères qui servent à s’orienter. Lucan attend que tout le monde soit parti et il décale la carte d’un cheveu. C’est assez pour que le navire vole de travers et que la coque souffre pendant tout le voyage. Le registre des entrées montrait qu’il était parti le dernier ce soir-là, alors il a aussi réécrit la ligne.
         </p>
         <Choix
           titre="Le deuxième sabotage"
@@ -454,7 +449,7 @@ export default function Page() {
           Cette nuit-là, elle devait tuer tous les témoins, et les personnages lui ont échappé. Ses chefs l’ont punie en l’envoyant ici. Elle est fatiguée et elle n’a plus très envie de mourir pour eux. Dès qu’elle voit les personnages, elle préfère discuter.
         </p>
         <p>
-          « Je me demandais si ce serait vous. J’ai lu tellement de rapports à votre sujet. » Elle regarde l’eau noire. « Il y a six plaques. Trois pour vous, trois pour moi, et personne ne se bat. J’ai deux sœurs à Alinor qui vivent de ma solde. Je ne peux pas rentrer les mains vides. Décidez-vous avant la pluie. »
+          « Vous ? Ici ? » Elle n’attendait personne. « J’ai lu tellement de rapports à votre sujet. » Elle regarde l’eau noire. « Il y a six plaques. Trois pour vous, trois pour moi, et personne ne se bat. J’ai deux sœurs à Alinor qui vivent de ma solde. Je ne peux pas rentrer les mains vides. Décidez-vous avant la pluie. »
         </p>
         <p>
           Elle est sincère. Les joueurs peuvent accepter, ou bien agir avant même qu’elle les ait vus. Mais s’ils s’approchent en cachette, il y a un piège : les soldats ont tendu dans les roseaux un fil enchanté qui donne l’alarme.
@@ -600,10 +595,10 @@ export default function Page() {
           Il ne nie rien et il explique pourquoi il a fait ça. Il y a une soixantaine d’années, pendant la Grande Guerre, les Hauts-Elfes ont brûlé la Cité impériale. Ses parents y étaient, et ils le lui ont raconté pendant toute son enfance. Il en a gardé une idée fixe : quand l’Empire résiste, ce sont les pauvres qui paient.
         </p>
         <p>
-          « Le géant ira où vous irez. S’il vous suit, il y aura une dizaine de morts là-haut. S’il reste, ce seront des villes entières ici. Dites-moi que vous n’y avez jamais pensé. »
+          « L’Empire a déjà perdu. S’il se rend demain, il y aura un nouveau drapeau sur la tour et les gens iront au marché. S’il résiste, ils mourront. Dites-moi que vous n’y avez jamais pensé. »
         </p>
         <p>
-          Il se trompe. Le géant ne suivra pas le navire et ne quittera jamais le sol, parce que c’est l’archimage qui l’a envoyé contre la capitale. L’espion Vaelor le savait et ne lui a rien dit. Quand Irius le lui explique, Lucan cherche quoi répondre et ne trouve pas.
+          Il se trompe, et c’est Caeso qui le lui montre. Il sort la liste du bourg de la Côte d’Or, avec les morts d’un côté et les vivants de l’autre. Ce sont les mêmes noms des deux côtés. « Ils n’ont pas résisté, eux. Ils dormaient. » Le géant ne fait pas de différence entre ceux qui se battent et ceux qui se rendent. L’espion Vaelor le savait et n’en a rien dit. Lucan lit la liste, cherche quoi répondre et ne trouve pas.
         </p>
 
         <BookHeading>Lucan essaie de s’enfuir</BookHeading>
@@ -636,7 +631,7 @@ export default function Page() {
           ]}
         />
         <p>
-          Que le jet soit réussi ou raté, Lucan finit par dire une chose étrange au sujet de l’espion Vaelor. « Il tenait beaucoup à ce que vous arriviez. Il ne voulait pas que vous puissiez revenir, c’est tout. »
+          Que le jet soit réussi ou raté, Lucan finit par dire une chose étrange au sujet de l’espion Vaelor. « Moi, ce navire, je l’aurais brûlé une nuit où il n’y avait personne. Il me l’a interdit. Il tenait beaucoup à ce que vous arriviez là-haut. Il ne voulait pas que vous puissiez revenir, c’est tout. »
         </p>
         <p>
           Ça inquiète beaucoup Irius. « Et si l’archimage voulait se servir de la machine, lui aussi ? » Il a raison, mais personne ne peut encore le prouver.

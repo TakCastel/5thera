@@ -76,7 +76,7 @@ const MAGIQUES: readonly Competence[] = [
   {
     nom: 'Guérison',
     usage: 'Refermer les plaies, arrêter un poison, repousser les morts-vivants.',
-    exemple: 'Soigner un ami en plein combat (DD 10). Soigner une Blessure, qui est plus grave, pendant une nuit de repos (DD 12).'
+    exemple: 'Rendre de la Santé à un ami avec un sort (DD 10). Soigner une Blessure, qui est plus grave, pendant une nuit de repos (DD 12, sans dépenser de Magie).'
   },
   {
     nom: 'Illusion',
@@ -138,7 +138,7 @@ export default function Page() {
           Par exemple, vous voulez grimper sur un mur mouillé. Le MJ demande de l’Athlétisme avec un DD de 10. Vous avez +2 et le dé donne 9. Ça fait 11, et vous arrivez en haut.
         </p>
         <p>
-          Vous avez le droit de tout tenter, même avec un niveau de 0. Un mage qui n’a jamais fait de sport peut sauter par la fenêtre, il a juste moins de chances de bien retomber. La seule exception, c’est la magie. Pour lancer un sort, il faut au moins +1 dans son école.
+          Vous avez le droit de tout tenter, même avec un niveau de 0. Un mage qui n’a jamais fait de sport peut sauter par la fenêtre, il a juste moins de chances de bien retomber. La seule exception, c’est la magie. Pour lancer un sort, il faut au moins +1 dans son école. Par contre, tout le monde peut faire un bandage ou recoudre une plaie avec Guérison, parce que ce n’est pas un sort.
         </p>
         <p>
           Voici à quoi correspondent les niveaux. Un personnage qui débute a trois compétences à +4, trois à +2 et le reste à 0.
@@ -252,13 +252,13 @@ export default function Page() {
           Dans cette histoire, les personnages vont voir des choses effrayantes. Un mort se relève, ou un démon les appelle par leur nom. Dans ces moments-là, même un vieux soldat peut paniquer. Le MJ demande alors un test de Sang-froid et il annonce un DD.
         </p>
         <p>
-          Le Sang-froid n’a pas de niveau sur votre fiche. Vous lancez 1d20 et vous ajoutez votre Perception ou votre meilleure école de magie, comme vous préférez. Quelqu’un qui observe bien, ou qui a l’habitude de la magie, se laisse moins facilement surprendre.
+          Le Sang-froid ne fait pas partie des quinze compétences et vous n’avez pas à le choisir. Vous lancez 1d20 et vous ajoutez votre Perception ou votre meilleure école de magie, la plus haute des deux. Ce chiffre est déjà calculé sur la fiche de l’assistant de création. Quelqu’un qui observe bien, ou qui a l’habitude de la magie, se laisse moins facilement surprendre.
         </p>
         <p>
-          Si vous réussissez, votre personnage tient bon. Si vous ratez, il est sous le choc et il a -2 à tous ses jets.
+          Si vous réussissez, votre personnage tient bon. Si vous ratez, il est sous le choc et il a -2 à tous ses jets. Si une deuxième chose lui fait peur ensuite, le malus reste à -2.
         </p>
         <p>
-          Pour l’aider, il faut qu’un autre personnage aille lui parler. Si vous êtes en plein combat, ça prend son action. Son joueur dit alors une phrase qui compte vraiment pour le personnage qui a peur, et il la dit à voix haute, autour de la table. Le -2 disparaît.
+          Pour l’aider, il faut qu’un autre personnage aille lui parler. Si vous êtes en plein combat, ça prend son action. Son joueur dit alors une phrase qui compte vraiment pour le personnage qui a peur, et il la dit à voix haute, autour de la table. Le -2 disparaît, sans lancer de dé. Si personne ne s’en occupe, il disparaît tout seul quand le danger est passé et que le personnage peut s’asseoir dix minutes.
         </p>
         <p>
           Par exemple, l’ami du personnage le prend par les épaules : « Regarde-moi. Tu as promis à ta fille de rentrer. » Prenez votre temps, ce sont souvent les plus beaux moments de la partie.
@@ -299,7 +299,7 @@ export default function Page() {
               </tr>
               <tr>
                 <td>Soigner sans magie</td>
-                <td>Survie, mais seulement pour relever quelqu’un qui est tombé à 0 point de Santé</td>
+                <td>Survie ou Guérison pour relever quelqu’un qui est tombé à 0 point de Santé. Guérison pour soigner une Blessure pendant la nuit</td>
               </tr>
               <tr>
                 <td>Enfoncer une porte, porter un blessé</td>

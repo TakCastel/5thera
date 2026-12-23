@@ -163,7 +163,7 @@ export default function Page() {
         </p>
         <Plan id="act-iii/the-weight-of-thrones" cle="quais" />
         <p>
-          « Il existe une feuille avec le nom de S’rifa dessus. Tant qu’elle existe, n’importe quel soldat peut remettre S’rifa en cage. Elle est chez le monsieur poli, en gris. Vous allez dans son bureau, vous trouvez la feuille, vous la brûlez. Et après, on est quittes. »
+          « Il existe une feuille avec le nom de S’rifa dessus. Tant qu’elle existe, n’importe quel soldat peut remettre S’rifa en cage. S’rifa a payé un garde pour savoir où elle est rangée : chez le monsieur poli, en gris. Le palais, S’rifa ne peut pas y entrer, on l’arrêterait à la porte. Vous, on vous invite. Vous trouvez la feuille, vous la brûlez, et on est quittes. »
         </p>
         <p>
           Le monsieur poli, c’est Caeso. Les personnages vont justement aller dans son bureau.
@@ -203,7 +203,7 @@ export default function Page() {
               quoi: 'Mentir tous ensemble',
               test: 'Discours DD 12, jet de groupe',
               suite: 'Caeso note leur version et les conduit chez la légate.',
-              rate: 'leurs histoires ne vont pas ensemble. Caeso pose sa plume, les remercie et prévient la légate. Si elle devient leur alliée, elle leur demandera deux rapports par semaine au lieu d’un.'
+              rate: 'leurs histoires ne vont pas ensemble. Caeso pose sa plume, les remercie et prévient la légate. Elle se méfiera d’eux, et ils auront -2 à leur premier jet pour conclure un accord avec elle.'
             },
             {
               quoi: 'Voler la feuille de S’rifa',
@@ -473,7 +473,7 @@ export default function Page() {
           En vrai, elle est espionne pour le Collège des Murmures, l’école de mages que Calara déteste. Ses chefs jurent qu’elle n’existe pas. Elle cherche la personne qui vend des noms au Thalmor, et elle a besoin du groupe pour la piéger.
         </p>
         <p>
-          « Mange, sinon on va nous regarder. Chez la légate, quelqu’un vend la liste des visiteurs au Thalmor. Des gens passent la voir, et puis on ne les revoit plus. » Elle sort un papier de sous l’assiette. « Ça, c’est un faux rendez-vous. Tu le poses sur le bureau de Caeso, et moi, je regarde qui vient. »
+          « Mange, sinon on va nous regarder. Chez la légate, quelqu’un vend la liste des visiteurs au Thalmor. Des gens passent la voir, et puis on ne les revoit plus. » Elle sort un papier de sous l’assiette. « Ça, c’est un faux rendez-vous. Tu le poses sur le bureau de Caeso, et moi, je regarde qui vient. Je le ferais bien moi-même, mais les marchandes de poisson, on ne les laisse pas entrer au palais. »
         </p>
         <p>
           Seul quelqu’un qui a lu les papiers de Caeso peut connaître ce rendez-vous. Si des hommes du Thalmor s’y présentent, on saura que le traître travaille tout près de lui.
@@ -601,7 +601,7 @@ export default function Page() {
           Cette enquête n’est pas obligatoire. Jouez-la si les joueurs s’y intéressent, parce que Caeso ou Silene leur ont parlé d’un traître au palais. Le coupable est Tullus, le greffier du bureau d’à côté. Il y a trois pistes, et une seule suffit pour le trouver.
         </p>
         <p>
-          <strong>Le faux rendez-vous de Silene.</strong> Si le groupe a posé le papier sur le bureau de Caeso, trois hommes du Thalmor viennent au rendez-vous le soir même. Le traître a donc lu ce papier. Or, à part Caeso, une seule personne a la clé de ce bureau, et c’est Tullus.
+          <strong>Le faux rendez-vous de Silene.</strong> Si le groupe a posé le papier sur le bureau de Caeso, trois hommes du Thalmor viennent au rendez-vous le soir même. Le traître a donc lu ce papier. Or, à part Caeso, une seule personne a la clé de ce bureau, et c’est Tullus. Caeso n’avait jamais voulu y penser, parce que c’est son ami.
         </p>
         <p>
           <strong>La femme aux gants fins.</strong> Si le groupe l’a suivie le premier soir, il a vu un petit employé lui donner une enveloppe. En passant devant le bureau du greffier, les personnages le reconnaissent.
@@ -785,7 +785,7 @@ export default function Page() {
           Il leur donne ensuite le papier qui doit leur ouvrir l’entrepôt. C’est l’allié principal qui l’a préparé. Notez lequel c’est, on le leur demandera à Anvil : un sauf-conduit de Serena, un ordre scellé de Daro, une réquisition de Calara, une plainte de Vedran au nom de Morrowind, ou un très beau faux de Silene.
         </p>
         <p>
-          Prévenez les joueurs qu’ils devront attendre quelques jours sur place. Depuis qu’elle a saisi la caisse, la douane d’Anvil demande à la légate Serena de confirmer chaque papier.
+          Prévenez les joueurs qu’ils devront attendre quelques jours sur place. La caisse est arrivée à Anvil avec de faux papiers, alors la douane ne l’ouvrira pour personne sans un ordre de la légate Serena. Or Serena vient de partir faire le tour des forts de l’ouest. Caeso va la chercher, lui faire signer cet ordre et l’apporter à Anvil. Le groupe part devant pour garder un œil sur l’entrepôt.
         </p>
         <Autrement titre="Si le groupe n’a pas d’allié officiel">
           <p>
@@ -809,7 +809,7 @@ export default function Page() {
         </p>
         <Bilan
           lignes={[
-            { fait: 'Serena est leur alliée.', change: 'Elle attend un rapport par semaine, ou deux si Caeso les a surpris à mentir. Sa signature donnera +2 pour convaincre Hestor Valens, le gardien d’un dépôt de la Légion.', quand: 'Scénarios 10 et 11' },
+            { fait: 'Serena est leur alliée.', change: 'Elle attend un rapport par semaine. Sa signature donnera +2 pour convaincre Hestor Valens, le gardien d’un dépôt de la Légion.', quand: 'Scénarios 10 et 11' },
             { fait: 'Daro est leur allié.', change: 'Il garde la vraie tablette ou le vrai journal, et le groupe travaille avec une copie. Les archives du Conseil donneront +2 pour vérifier la route de Masser.', quand: 'Scénario 10' },
             { fait: 'Calara est leur alliée.', change: 'Ses mages relisent les signes gravés sur la coque du navire. +2 au troisième jet pour trouver le saboteur. Elle s’en va si un mage du Collège des Murmures s’approche de ses ouvriers.', quand: 'Scénario 11' },
             { fait: 'Silene est leur alliée.', change: 'Elle leur a décrit les gens qui travaillent pour l’espion Vaelor. +2 pour les repérer sur la route du retour, si son nom n’est écrit nulle part.', quand: 'Scénario 10' },

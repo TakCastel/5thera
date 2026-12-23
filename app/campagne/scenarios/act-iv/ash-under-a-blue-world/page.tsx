@@ -44,7 +44,7 @@ export default function Page() {
           Quand le Pylône est réveillé, il remplit l’observatoire d’air. Pour le réveiller, on glisse un petit cristal bleu dans une encoche. Le cristal suffit pour une nuit. Après, la machine s’arrête, sauf si quelqu’un est assis dans le siège de pierre qui se trouve à son pied.
         </p>
         <p>
-          Les habitants s’asseyaient donc chacun leur tour. Le soir, une personne se levait et une autre prenait sa place. Le cristal gardait la machine éveillée pendant ce petit moment où le siège était vide.
+          Les habitants s’asseyaient donc chacun leur tour. Le soir, une personne se levait et une autre prenait sa place. Le cristal gardait la machine éveillée pendant ce petit moment où le siège était vide, puis il reprenait doucement des forces jusqu’au lendemain.
         </p>
         <p>
           Puis la nourriture a manqué. Le capitaine, un homme nommé Dravi, a pris la moitié des gens à bord de leur navire pour aller chercher du grain sur Nirn. Nirn, c’est le monde des personnages. Le navire était en mauvais état et il lui fallait le cristal pour voler. Dravi l’a emporté en promettant de revenir dans deux mois.
@@ -67,7 +67,7 @@ export default function Page() {
           Il lui manque la clé, c’est-à-dire un cristal bleu comme celui de Dravi. Le groupe en a un. Il l’a trouvé au scénario 6, dans une ruine appelée l’Airain creux. Dans toute la campagne, on l’appelle « le fragment ». Vaelion vient donc le leur prendre.
         </p>
         <p>
-          Il est parti la même nuit que les personnages, quelques heures après eux, sur son propre navire volant. Ce soir, il n’est pas encore là. Il arrivera au scénario 14. Faites seulement sentir qu’il approche.
+          Il est parti la même nuit que les personnages, quelques heures après eux, sur son propre navire volant. Ce navire n’a pas de cristal pour le porter. Vaelion le fait avancer avec sa seule magie, et il va donc moins vite qu’eux. Ce soir, il n’est pas encore là. Il arrivera au scénario 14. Faites seulement sentir qu’il approche.
         </p>
         <RuleBox title="Qu’est-ce qui vient des jeux" label="Invention de campagne">
           <p>
@@ -92,7 +92,10 @@ export default function Page() {
 
         <BookHeading>Qui vient et qui reste à bord</BookHeading>
         <p>
-          <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> est le vieux savant qui a eu l’idée du voyage. Il a rêvé toute sa vie de marcher sur la lune. Mais il faut quelqu’un pour surveiller le navire, alors il reste, avec trois jeunes mages, Aude, Corvus et Tibère. Il vérifie trois fois les sangles de ceux qui sortent.
+          <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> est le vieux savant qui a eu l’idée du voyage. Il a rêvé toute sa vie de marcher sur la lune, alors il sort le premier sur la passerelle. Il est si content qu’il saute de joie. Il s’envole, il retombe de travers et il se foule la cheville. Son grand moment a duré quatre secondes.
+        </p>
+        <p>
+          Il ne peut plus marcher aujourd’hui. Il reste donc à bord pour surveiller le navire, avec trois jeunes mages, Aude, Corvus et Tibère. De son tabouret, il vérifie trois fois les sangles de ceux qui sortent.
         </p>
         <p>
           « Regardez bien, d’accord ? Tout. Même les cailloux. Vous me raconterez les cailloux. »
@@ -103,7 +106,7 @@ export default function Page() {
           </p>
         </Autrement>
         <p>
-          Quatre alliés veulent accompagner le groupe, s’ils sont encore en vie.
+          Quatre alliés veulent accompagner le groupe, s’ils ont fait le voyage et s’ils sont encore en vie.
         </p>
         <p>
           <strong><Pnj slug="magister-calara-vorian">Calara Vorian</Pnj></strong> dirige les mages du bord. Elle étudie ce genre de cristal depuis quarante ans et elle ne quitte plus le coffret des yeux.
@@ -258,7 +261,7 @@ export default function Page() {
         </p>
         <Plan id="act-iv/ash-under-a-blue-world" cle="couloir" />
         <p>
-          Entre la première fosse et la deuxième, deux silhouettes en armure font les cent pas. Elles se tournent vers la lanterne. Derrière la vitre de leurs casques, il n’y a plus de visage.
+          Entre la première fosse et la deuxième, deux silhouettes en armure font les cent pas. Une grosse chaîne pend au mur derrière elles. Elles se tournent vers la lanterne. Derrière la vitre de leurs casques, il n’y a plus de visage.
         </p>
         <p>
           Ces deux hommes gardaient la porte pour ouvrir au capitaine Dravi quand il rentrerait. Ils sont morts depuis des siècles, mais personne n’est venu les remplacer, alors ils continuent. Ils ne sont pas méchants. Ils barrent seulement le passage, et ils posent une question dans une langue si ancienne qu’il faut les faire répéter. « Le mot de veille ? »
@@ -283,7 +286,7 @@ export default function Page() {
             },
             {
               quoi: 'Se battre',
-              suite: 'Les gardes se défendent, mais ils laissent partir ceux qui reculent. Leurs chiffres sont plus bas, dans « Si le groupe se bat contre les gardes ». Le bruit du combat réveille un vieux piège. Le sol gronde, et loin en dessous, de grandes lames de pierre se mettent à tourner dans le puits du Pylône. Au scénario 14, le groupe devra passer entre elles.'
+              suite: 'Les gardes se défendent, mais ils laissent partir ceux qui reculent. Leurs chiffres sont plus bas, dans « Si le groupe se bat contre les gardes ». Dès le premier coup, l’un des deux tire la chaîne du mur. C’est l’alarme. Le sol gronde, et loin en dessous, de grandes lames de pierre se mettent à tourner dans le puits du Pylône, pour empêcher les voleurs de descendre. Au scénario 14, le groupe devra passer entre elles.'
             }
           ]}
         />
@@ -339,7 +342,7 @@ export default function Page() {
           Les joueurs connaissent peut-être déjà ce navire. Un saboteur appelé Lucan se cachait sur leur chantier au scénario 11, et ses papiers en parlaient. S’ils ne l’ont jamais attrapé, un allié leur explique. C’est un Oiseau du soleil, un très vieux navire volant des Hauts-Elfes, et un seul mage au monde est capable d’en faire voler un : l’archimage Vaelion.
         </p>
         <p>
-          D’après l’instrument, il sera là dans une dizaine d’heures. Dites bien aux joueurs ce que ça veut dire. Une fois le puits ouvert, le groupe pourra dormir ou garder son avance. Il n’aura pas le temps de faire les deux.
+          D’après l’instrument, il sera là ce soir, une dizaine d’heures après l’atterrissage du groupe. Dites bien aux joueurs ce que ça veut dire. Une fois le puits ouvert, le groupe pourra dormir ou garder son avance. Il n’aura pas le temps de faire les deux.
         </p>
         <RuleBox title="À quoi servent les lunes" label="À dire aux joueurs">
           <p>
@@ -363,7 +366,7 @@ export default function Page() {
             Vous vous baissez pour passer la porte et vous entrez dans une grande chambre. Une quarantaine de hamacs pendent le long des murs. Plusieurs sont tout petits. Sur un poteau de bois, des traits marquent la taille des enfants, avec leurs prénoms à côté. Les deux derniers s’appellent Nisha et Zaïra.
           </p>
           <p>
-            Au fond, une Khajiite au museau blanc est assise par terre, sous une fresque. Elle recoud un hamac d’enfant en fredonnant une berceuse. L’aiguille passe et repasse, mais le trou reste ouvert. Vous voyez la fresque à travers son épaule.
+            Au fond, une Khajiite au museau blanc est assise par terre, sous une fresque, avec un châle bleu sur les épaules. Elle recoud un hamac d’enfant en fredonnant une berceuse. L’aiguille passe et repasse, mais le trou reste ouvert. Vous voyez la fresque à travers son épaule.
           </p>
         </ALire>
         <Plan id="act-iv/ash-under-a-blue-world" cle="dortoir" />
@@ -446,6 +449,9 @@ export default function Page() {
         <p>
           Si elle a cru au mensonge, elle dit : « Un soir, elle s’est endormie et le pilier s’est arrêté. Depuis, ses mains glissent dessus. Elle doit être fatiguée. » N’ajoutez rien. Les joueurs comprendront tout seuls.
         </p>
+        <p>
+          Le corps de Jazhira est toujours dans le siège, tout en bas, avec le même châle bleu. Les personnages le trouveront au scénario 14. Décrivez donc bien ce châle.
+        </p>
         <RuleBox title="Ce que coûte la machine" label="À ne pas manquer">
           <p>
             Toute la fin de la campagne repose là-dessus. Vérifiez que chaque joueur a bien compris, et redites-le avec vos mots s’il le faut.
@@ -472,7 +478,7 @@ export default function Page() {
           Si elle croit que tout le monde est bien arrivé, elle leur confie juste un message : « Dites aux petites que le hamac est prêt. »
         </p>
         <p>
-          Puis elle reprend sa berceuse. Notez ce que les joueurs lui promettent, et notez qu’ils ont entendu cette chanson. Gardez la suite pour vous : les deux petites filles ont survécu. À la toute fin de la campagne, un personnage pourra retrouver une vieille dame de leur famille, qui chante encore cet air.
+          Puis elle reprend sa berceuse. Notez ce que les joueurs lui promettent, et notez qu’ils ont entendu cette chanson. Gardez la suite pour vous : les deux petites filles ont survécu. Elles ont eu des enfants, puis des petits-enfants, et ainsi de suite pendant des siècles. À la toute fin de la campagne, un personnage pourra retrouver une vieille dame de cette famille, qui chante encore cet air.
         </p>
         <Autrement titre="Si personne n’entre dans le dortoir">
           <p>
@@ -484,6 +490,9 @@ export default function Page() {
       <BookSection title="La serre aux cristaux de sucre">
         <p>
           Derrière l’arche, il y a une serre. Les bacs de terre sont encore bien alignés, avec le nom des légumes sur de petites planches. Elle pouvait nourrir vingt personnes, et ils étaient quarante. C’est pour ça que le navire est parti chercher du grain.
+        </p>
+        <p>
+          Tout au fond, il y a une vingtaine de petites pierres avec un prénom sur chacune. Ce sont les tombes de ceux qui sont restés. Il n’y avait pas d’autre terre pour les enterrer.
         </p>
         <p>
           Les Khajiits y faisaient aussi pousser de quoi fabriquer du sucrelune. C’est un sucre qui donne des visions quand on en prend. Avec les siècles, il a formé des cristaux sur les murs, et de l’air est resté enfermé dedans.
@@ -543,7 +552,7 @@ export default function Page() {
             },
             {
               quoi: 'Préparer une barricade en plus',
-              suite: 'C’est possible seulement si le groupe a pris le saboteur Lucan vivant au scénario 11. Lucan a prévenu que Vaelion viendrait, et le groupe a emporté des câbles pour lui barrer la route. Une fois la porte ouverte, un joueur raconte comment son personnage les tend en haut du puits et y entasse des pierres. Le groupe gagne 1 tour d’avance, en plus de celui de la porte.'
+              suite: 'C’est possible seulement si le groupe a pris le saboteur Lucan vivant au scénario 11. Lucan a prévenu que Vaelion viendrait, et le groupe a emporté des câbles pour lui barrer la route. Sans câbles, ça ne sert à rien : les pierres sont si légères ici qu’on écarte le tas d’un coup de pied. Une fois la porte ouverte, un joueur raconte comment son personnage attache les pierres en travers du puits. Le groupe gagne 1 tour d’avance, en plus de celui de la porte.'
             }
           ]}
         />
@@ -562,14 +571,14 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            La porte ronde roule sur le côté et un souffle froid vous arrive au visage. C’est du vent. Vous n’en aviez pas senti depuis Nirn. Il file entre les bras de l’instrument et remonte le couloir. La flamme de la lanterne se couche, puis se redresse. Vous respirez sans elle.
+            La porte ronde roule sur le côté et un souffle froid vous arrive au visage. C’est du vent. Vous n’en aviez pas senti depuis Nirn. Il file entre les bras de l’instrument et remonte le couloir. Tout au bout, la porte aux deux lunes claque. La flamme de la lanterne se couche, puis se redresse. Vous respirez sans elle.
           </p>
           <p>
             Devant vous s’ouvre un trou très large. Des paliers de pierre s’enfoncent dans le noir. Tout au fond, une lumière pâle s’allume et s’éteint, lentement. Dans son coffret, votre cristal bat au même rythme.
           </p>
         </ALire>
         <p>
-          Rangez la feuille des crans d’air, vous n’en avez plus besoin. L’air du puits remplit maintenant tout l’observatoire, et il y en a pour plusieurs jours. Dans le dortoir, les petits hamacs se balancent.
+          Rangez la feuille des crans d’air, vous n’en avez plus besoin. L’air du puits remplit maintenant tout l’observatoire, et il y en a pour plusieurs jours. La porte du dehors s’est refermée et elle le garde à l’intérieur. On peut l’ouvrir de ce côté en la poussant. La lanterne s’est remplie aussi, donc on peut retourner au navire sans danger.
         </p>
 
         <BookHeading>La voix d’Irius sort du coffret</BookHeading>

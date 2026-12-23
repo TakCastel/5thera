@@ -11,7 +11,7 @@
     "act": "III",
     "location": "Le chantier du navire, dans la cave du bastion"
   },
-  "summary": "Au scénario 11, les personnages font construire un navire volant pour aller sur la lune. Lucan travaille sur le chantier. Il vérifie les pièces à leur arrivée et il signe les papiers. Tout le monde l’aime bien. En vrai, il est payé par le Thalmor, le parti des Hauts-Elfes, et il abîme le navire en cachette. Il ne le fait pas par méchanceté. Ses parents ont vu l’armée des Hauts-Elfes brûler la capitale, et ils le lui ont raconté toute son enfance. Il en a retenu une chose : quand l’Empire résiste, ce sont les pauvres qui meurent. Il aime bien les gens qui vont mourir à bord, et il dort mal.",
+  "summary": "Au scénario 11, les personnages font construire un navire volant pour aller sur la lune. Lucan travaille sur le chantier. Il vérifie les pièces à leur arrivée et il signe les papiers. Tout le monde l’aime bien. En vrai, il est payé par le Thalmor, le parti des Hauts-Elfes, et il abîme le navire en cachette. Il ne le fait pas par méchanceté. Ses parents ont vu l’armée des Hauts-Elfes brûler la capitale, et ils le lui ont raconté toute son enfance. Il en a retenu une chose : quand l’Empire résiste, ce sont les pauvres qui meurent. Il aime bien les gens qui vont voyager sur ce navire, et il dort mal.",
   "appearance": "C’est un Impérial d’une quarantaine d’années, au visage rond et sympathique, rasé de près. Sa chemise claire reste propre au milieu des ouvriers couverts d’huile, et tout le monde en plaisante. Il signe de la main droite quand on le regarde. Mais pour attraper un outil ou tracer un signe magique, il se sert de la gauche.",
   "personality": [
     "Serviable",
@@ -19,18 +19,18 @@
     "Convaincu d’avoir raison"
   ],
   "goals": [
-    "Le Numidium, un géant de métal, marche vers la capitale. Lucan croit qu’il suivra le navire dans le ciel et qu’il laissera les gens tranquilles. Il veut donc que le navire décolle, puis qu’il se perde dans le Vide, l’espace noir entre le monde et les lunes.",
+    "Le Numidium, un géant de métal, marche vers la capitale. Lucan pense que l’Empire a déjà perdu, et que plus vite il se rendra, moins il y aura de morts. Il voudrait donc que le navire ne parte jamais.",
     "Ensuite, il voudrait retrouver un petit poste tranquille dans un bureau de l’Empire."
   ],
   "secrets": [
-    "Il n’obéit pas vraiment à son chef, l’espion Vaelor. Vaelor veut que le navire arrive sur la lune et qu’il ne puisse plus en repartir. Lucan, lui, espère qu’il n’arrivera jamais.",
+    "Il n’est pas d’accord avec son chef, l’espion Vaelor. S’il ne tenait qu’à lui, il aurait brûlé le navire. Vaelor le lui a interdit sans dire pourquoi. En vrai, il veut que le navire arrive sur la lune et qu’il ne puisse plus en repartir.",
     "Il lit le courrier du chantier et il raconte tout à Vaelor. Une seule chose lui échappe. Une des pièces du navire se trouve au Marais noir, et le savant Irius n’en a parlé qu’aux personnages.",
     "Au scénario 8, un greffier du palais, Tullus, vendait des noms à un inconnu qui lui rendait ses feuilles avec les fautes corrigées. Cet inconnu, c’était Lucan. Maintenant, il corrige les fautes sur les étiquettes du chantier."
   ],
   "useInPlay": [
     "Rendez-le aimable et utile. Il apporte des draps propres et il connaît le prénom de tout le monde. Il faut que vos joueurs l’aiment bien, la surprise n’en sera que meilleure.",
     "Les indices du scénario 11 montrent que le saboteur est gaucher, et Lucan cache qu’il l’est. Une fois, montrez-le en train d’attraper un outil de la main gauche, puis passez tout de suite à autre chose.",
-    "Quand on l’accuse avec des preuves, il ne nie pas et il s’excuse. Il croit sincèrement qu’il sauve des villes entières. Il se trompe : le géant obéit à l’archimage Vaelion et il ne suivra pas le navire. Vaelor le savait et ne lui a rien dit."
+    "Quand on l’accuse avec des preuves, il ne nie pas et il s’excuse. Il croit sincèrement qu’il sauve des villes entières. Il se trompe : le géant écrase aussi les gens qui ne résistent pas. Vaelor le savait et ne lui a rien dit."
   ],
   "hooks": [
     "Si le groupe le prend vivant, il montre tout ce qu’il a abîmé. On trouve aussi dans ses papiers que l’archimage Vaelion Sul, le grand ennemi de la campagne, a son propre navire, l’Oiseau du soleil, et qu’il part lui aussi pour la lune.",
@@ -40,12 +40,12 @@
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "il l’a trompé",
-      "note": "Hestor garde un dépôt où se trouve une pièce du navire. Lucan est allé la voir sous un faux nom, quelques jours avant le groupe."
+      "note": "Hestor garde un dépôt où se trouve une pièce du navire. Lucan a lu la lettre que Caeso lui envoyait, puis il en a écrit une fausse qui dit le contraire. Hestor ne l’a jamais vu."
     },
     {
       "slug": "aide-caeso-vibius",
       "relation": "l’homme qui l’a embauché",
-      "note": "Caeso s’occupe des embauches et du courrier sur le chantier. Il a écrit à l’ancien employeur de Lucan pour vérifier ses recommandations. C’est Lucan qui recevait le courrier, alors il a répondu lui-même."
+      "note": "Caeso s’occupe des embauches et du courrier sur le chantier. Après l’avoir engagé, il a écrit à son ancien employeur pour vérifier ses recommandations. C’est Lucan qui recevait le courrier, alors il a répondu lui-même."
     },
     {
       "slug": "agent-vaelor",

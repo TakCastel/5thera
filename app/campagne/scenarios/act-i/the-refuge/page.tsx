@@ -106,6 +106,9 @@ export default function Page() {
         <p>
           « Vous venez du fort. Ne dites pas non, il n’y a rien d’autre, là-haut. On a vu l’incendie d’ici. Ma sœur m’a tiré du lit, elle croyait que c’était la forge. » Il regarde encore la route. « Ce que vous avez fait avant, c’est votre affaire. Est-ce qu’il y a des soldats derrière vous ? »
         </p>
+        <p>
+          Il leur demande aussi comment ils s’appellent. C’est là que servent les faux noms choisis à la fin du scénario 2. Si un personnage donne le vrai, notez-le, parce qu’il est peut-être écrit sur une affiche un peu plus bas dans la rue.
+        </p>
         <Choix
           options={[
             {
@@ -128,7 +131,7 @@ export default function Page() {
           Au scénario 2, les personnages ont trouvé un jeune soldat blessé dans un buisson d’épines. Il s’appelle Fenn, il a dix-sept ans, et il est né à Puits-Maigre. Keld l’a vu grandir. Si Fenn est avec le groupe, Keld le reconnaît de loin et il baisse sa lance.
         </p>
         <p>« Ta mère te croit mort. Elle a passé la nuit dehors à regarder brûler ce fort. »</p>
-        <p>« C’est eux qui m’ont porté », dit Fenn. Il veut ajouter quelque chose, mais il se met à pleurer.</p>
+        <p>« C’est eux qui m’ont ramené », dit Fenn. Il veut ajouter quelque chose, mais il se met à pleurer.</p>
         <p>
           « Bon. Viens. On va passer par derrière, tu ne vas pas la retrouver comme ça devant tout le monde. »
         </p>
@@ -149,7 +152,7 @@ export default function Page() {
 
         <BookHeading>Ce qu’on raconte sur eux au village</BookHeading>
         <p>
-          Au scénario 1, un autre soldat, Quintus, était coincé sous une poutre dans l’infirmerie en feu. Si les personnages sont entrés dans cette pièce, des soldats ont vu ce qu’ils ont fait. Pendant la nuit, ces soldats l’ont raconté à un muletier qu’ils ont croisé sur la route. Un muletier, c’est un marchand qui voyage avec des mules. Il est arrivé à l’auberge ce matin et il répète l’histoire à tout le monde.
+          Au scénario 1, un autre soldat, Quintus, était coincé sous une poutre dans l’infirmerie en feu. Si les personnages sont entrés dans cette pièce, des soldats ont vu ce qu’ils ont fait. Pendant la nuit, ces soldats l’ont raconté à un muletier qu’ils ont croisé sur la route, avant la frontière. Un muletier, c’est un marchand qui voyage avec des mules. Il est arrivé à l’auberge ce matin et il répète l’histoire à tout le monde.
         </p>
         <p>
           Si le groupe a sauvé Quintus, on parle des prisonniers qui sont entrés dans le feu pour aider un gamin. Les gens leur sourient dans la rue, et l’aubergiste les aidera sans discuter.
@@ -259,7 +262,7 @@ export default function Page() {
         </p>
         <Autrement titre="Si S’rifa est fâchée avec le groupe">
           <p>
-            C’est le cas si les personnages l’ont laissée dans sa cellule au scénario 1, ou s’ils ont donné son nom à Larethil quand ils étaient prisonniers au scénario 2.
+            C’est le cas si les personnages sont partis sans elle au scénario 1. C’est aussi le cas si, au scénario 2, ils ont fait crier Fenn pour attirer les soldats, ou s’ils ont donné le nom de S’rifa à Larethil.
           </p>
           <p>
             Elle est déjà passée à l’auberge ce matin et elle n’est pas restée. Le banc est vide. Un peu plus bas, vous verrez que quelqu’un d’autre peut la remplacer.
@@ -271,7 +274,7 @@ export default function Page() {
           Le muletier doit de l’argent à la moitié des marchands de la région. Les deux cents septims de l’avis de recherche le sauveraient. S’il a lu l’avis, ou s’il l’a entendu lire, il finira par comprendre que c’est le groupe qu’on cherche.
         </p>
         <p>
-          Si le portrait est ressemblant, il les reconnaît dès le premier cran. Si l’avis est vague, il lui faut trois crans.
+          Si le portrait est ressemblant, ou si un personnage se présente avec un vrai nom qui est écrit sur l’avis, il les reconnaît dès le premier cran. Si l’avis est vague, il lui faut trois crans.
         </p>
         <p>
           Montrez aux joueurs qu’il se passe quelque chose. Quand ils sortent de l’auberge, par exemple, le muletier sort juste après eux. Il fait semblant de serrer une sangle sur sa mule, et ça fait cinq minutes qu’il serre la même.
@@ -302,7 +305,7 @@ export default function Page() {
 
         <BookHeading>Sœur Anara soigne les blessés</BookHeading>
         <p>
-          Le sanctuaire est la petite pièce creusée dans le gros rocher, à l’entrée du village. Il y fait frais. Au fond, il y a un autel dédié à Mara, la déesse de la compassion. Quatre paillasses servent de lits, et deux sont occupées par des caravaniers qui ont la fièvre.
+          Le sanctuaire est la petite pièce creusée dans le gros rocher, à l’entrée du village. Il y fait frais. Au fond, il y a un autel dédié à Mara, la déesse de la compassion. Quatre paillasses servent de lits. Deux sont occupées par des caravaniers qui ont la fièvre. Ils travaillent pour Ra’zzir, le marchand khajiit de l’auberge.
         </p>
         <Plan id="act-i/the-refuge" cle="sanctuaire" />
         <p>
@@ -361,13 +364,13 @@ export default function Page() {
 
         <BookHeading>Ra’zzir a perdu sa mule</BookHeading>
         <p>
-          Ra’zzir, le marchand khajiit de l’auberge, devrait déjà être reparti avec ses chariots. Mais pendant l’orage de cette nuit, une de ses mules s’est sauvée. Elle s’appelle Perle, et elle est tombée dans une ravine, à un quart d’heure du village.
+          Ra’zzir, le marchand khajiit de l’auberge, devrait déjà être reparti avec ses chariots. Mais pendant l’orage de cette nuit, une de ses mules s’est sauvée. Elle s’appelle Perle, et elle est tombée dans une ravine, à un quart d’heure du village. Les deux hommes qui s’occupent des bêtes sont au lit avec la fièvre, chez sœur Anara. Et Ra’zzir n’a plus l’âge de descendre dans une ravine.
         </p>
         <p>
           Il dit à tout le monde qu’il adore cette bête, et c’est vrai. Il ne dit pas qu’elle portait aussi ses carnets. Ra’zzir aide des fugitifs à passer la frontière, cachés dans ses chariots, et tous leurs noms sont écrits dedans. Si quelqu’un d’autre les trouve, ces gens sont en danger.
         </p>
         <p>
-          Comme beaucoup de Khajiits, il dit son nom au lieu de dire « je ». « Ra’zzir voit que vous venez des collines. Vous n’auriez pas croisé une mule grise ? Elle s’appelle Perle. Ra’zzir donnerait beaucoup pour la revoir. Et les sacoches aussi, tant qu’on y est. »
+          Comme beaucoup de Khajiits, il dit son nom au lieu de dire « je ». « Ra’zzir voit que vous venez des collines. Des gens qui savent grimper, donc. Il y a une mule grise au fond d’une ravine, on l’entend braire d’ici. Elle s’appelle Perle. Ra’zzir donnerait beaucoup pour la revoir. Et les sacoches aussi, tant qu’on y est. »
         </p>
         <Choix
           options={[
@@ -413,7 +416,7 @@ export default function Page() {
 
         <BookHeading>Si Ammar n’est pas là</BookHeading>
         <p>
-          <Pnj slug="srifa">S’rifa</Pnj> ouvre un œil, se lève de son banc et vient s’asseoir avec le groupe. Il y a quelques années, on l’a payée pour transporter des caisses en cachette. Il y avait trois plumes dessinées dessus. Cette nuit, elle a compris que ces caisses étaient au Thalmor.
+          <Pnj slug="srifa">S’rifa</Pnj> ouvre un œil, se lève de son banc et vient s’asseoir avec le groupe. Il y a quelques années, on l’a payée pour transporter des caisses en cachette. Il y avait trois plumes dessinées dessus. Cette nuit, elle a compris que ces caisses étaient au Thalmor. Elle n’en a pas parlé plus tôt, parce qu’un renseignement pareil, d’habitude, elle le vend.
         </p>
         <p>
           « À l’époque, deux personnes posaient des questions sur ces caisses. Une dame des archives à Haltevoie, Celinne Fairmont. Et un gros monsieur du port de Sentinelle, Salim Jarin. Des gens comme ça, ils savent lire une carte. » Elle tend la main, paume ouverte. « S’rifa vous aide, alors vous aiderez S’rifa. Un service, plus tard. Dites oui tout haut. »
@@ -441,7 +444,7 @@ export default function Page() {
           Connaître les deux noms ne sert à rien sans la carte. Demandez-vous donc si le groupe l’a. Elle est dans le dossier, et S’rifa en a aussi une copie, qu’elle a peut-être donnée aux personnages au scénario 2. S’ils n’ont ni l’un ni l’autre, c’est le moment de leur donner la copie.
         </p>
         <p>
-          Trois semaines avant l’attaque, S’rifa se promenait la nuit dans le fort et elle est tombée sur le dossier. Elle a cru que c’était une carte au trésor et elle l’a recopiée. Depuis, la copie est cousue dans sa veste. Un peu gênée, elle défait la couture et pose la feuille sur la table. Là encore, elle veut qu’on lui promette un service. Une seule promesse suffit pour les deux noms et pour la carte.
+          Trois semaines avant l’attaque, S’rifa n’était pas encore prisonnière. Elle se promenait la nuit dans le fort et elle est tombée sur le dossier. Elle a cru que c’était une carte au trésor et elle l’a recopiée. Depuis, la copie est cousue dans sa veste. Un peu gênée, elle défait la couture et pose la feuille sur la table. Là encore, elle veut qu’on lui promette un service. Une seule promesse suffit pour les deux noms et pour la carte.
         </p>
         <p>
           S’rifa a lu les deux autres feuilles et elle s’en souvient bien. La première était une liste interminable de morceaux de machines, avec des anneaux plus larges que des roues de chariot. Tout était livré près d’Alinor, la capitale des Hauts-Elfes. L’autre feuille ordonnait de faire taire tous ceux qui avaient lu ces comptes. Elle était signée Vaelion Sul. Les joueurs ne le connaissent pas encore, mais ce mage haut-elfe est le grand ennemi de la campagne.
@@ -481,7 +484,7 @@ export default function Page() {
         </ALire>
         <Plan id="act-i/the-refuge" cle="place" />
         <p>
-          Le chef est l’<Pnj slug="operative-elyndor">espion Elyndor</Pnj>. Au scénario 1, c’est lui qui fouillait la salle des casiers pour voler le dossier. Les deux autres sont des soldats éclaireurs, avec une dague sous le manteau.
+          Le chef est l’<Pnj slug="operative-elyndor">espion Elyndor</Pnj>. Au scénario 1, c’est lui qui fouillait la salle des casiers pour voler le dossier. Si les personnages l’y ont vu, ils le reconnaissent tout de suite, et lui aussi les reconnaîtra. Les deux autres sont des soldats éclaireurs, avec une dague sous le manteau.
         </p>
         <p>
           Elyndor veut reprendre le dossier. Si Larethil l’a déjà récupéré, elle a remarqué que le cachet de cire avait été décollé puis recollé. Elle a compris que quelqu’un avait fait une copie de la carte. Elyndor cherche alors cette copie, et tous les gens qui l’ont vue.
@@ -586,11 +589,14 @@ export default function Page() {
           Quelle que soit la façon dont les personnages ont quitté le village, tout le monde se retrouve un peu plus loin sur la route de l’ouest. Il y a là quelques palmiers, et la route se sépare en deux : une branche va vers Haltevoie, l’autre vers Sentinelle. Ra’zzir y rassemble ses chariots. Si les joueurs ne sont pas allés chercher sa mule Perle, quelqu’un du village l’a fait à leur place.
         </p>
         <p>
+          Si les faux marchands cherchent encore le groupe, on ne risque rien ici. Mara-Lys a fait semblant de craquer et elle leur a « avoué » que les fugitifs étaient partis vers le sud. Ils y sont allés au galop.
+        </p>
+        <p>
           Gardez un quart d’heure pour cette scène, parce qu’elle termine l’acte I. Si personne n’a encore donné aux joueurs les noms de Celinne et de Salim, c’est maintenant ou jamais. Ils doivent aussi choisir leur ville.
         </p>
         <ALire>
           <p>
-            Il fait déjà chaud. Des hommes serrent les dernières sangles des chariots, et une mule grise refuse d’avancer. Derrière vous, le village a l’air tout petit. En haut de la rue, un homme avec une lance est retourné s’asseoir sur son banc.
+            Il fait déjà chaud. Deux hommes encore pâles serrent les dernières sangles des chariots, et une mule grise refuse d’avancer. Derrière vous, le village a l’air tout petit. En haut de la rue, un homme avec une lance est retourné s’asseoir sur son banc.
           </p>
           <p>
             Plus loin, au-dessus des montagnes, on voit encore la fumée du fort. Hier soir, vous étiez en cellule. Personne ne vous a demandé de rester ensemble. Vous êtes pourtant tous là, avec vos sacs à vos pieds.
@@ -605,8 +611,11 @@ export default function Page() {
         <p>
           Un joueur demandera sûrement s’il ne vaut pas mieux aller se cacher. La même personne lui répond : « Où ça ? L’Empire était au courant, et il a mis en prison l’homme qui l’avait prévenu. Les elfes vous chercheront tant que vous serez les seuls à connaître leur secret. Trouvez ce qu’il y a dans cette ruine et racontez-le à tout le monde. Après, ils n’auront plus de raison de vous faire taire. »
         </p>
+        <p>
+          Un autre proposera peut-être de tout raconter aux Rougegardes dès maintenant. « Raconter quoi ? Qu’on achète de la ferraille, et qu’il y a une ruine quelque part ? Allez d’abord faire lire cette carte. »
+        </p>
 
-        <BookHeading>Ammar donne un petit bâton en os</BookHeading>
+        <BookHeading>Ammar donne la moitié d’un petit bâton en os</BookHeading>
         <p>
           Si Ammar est avec le groupe, il ne va pas plus loin. Trop d’espions connaissent son visage, et les personnages se feraient arrêter avec lui aux portes de la ville. Ra’zzir va le cacher sous ses tapis et le déposer chez des cousins, dans une halte de caravanes. En échange, Ammar recopiera ses carnets, que la pluie a trempés.
         </p>

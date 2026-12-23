@@ -19,7 +19,7 @@ export default function Page() {
           Il faut à peu près un quart d’heure. Si vous créez vos personnages tous ensemble autour de la table, comptez plutôt une demi-heure. C’est mieux comme ça, on se donne des idées et on rigole.
         </p>
         <p>
-          Vous avez deux façons de faire. L’<Link href="/creation-kit">assistant de création</Link> vous pose les questions une par une et remplit la fiche à votre place. Si vous préférez le papier et le crayon, suivez les cinq étapes de cette page. Dans les deux cas, lisez d’abord <Link href="/regles">les règles</Link>, elles tiennent en une page.
+          Commencez par lui donner un nom, vous pourrez toujours le changer. Ensuite, vous avez deux façons de faire. L’<Link href="/creation-kit">assistant de création</Link> vous pose les questions une par une et remplit la fiche à votre place. Si vous préférez le papier et le crayon, prenez une feuille blanche et suivez les cinq étapes de cette page. Dans les deux cas, lisez d’abord <Link href="/regles">les règles</Link>, elles tiennent en une page.
         </p>
       </BookSection>
 
@@ -29,6 +29,9 @@ export default function Page() {
         </p>
         <p>
           Chaque peuple a un petit avantage, qu’on appelle son trait. Il y en a de deux sortes. Certains traits vous permettent de relancer le dé une fois par séance quand vous avez raté un jet. Les autres vous donnent +4 dans une situation précise.
+        </p>
+        <p>
+          Une séance, c’est une soirée de jeu. Vous pouvez relancer dès que votre total n’a pas atteint le chiffre demandé, même s’il ne vous manquait qu’un point. Vous gardez alors le deuxième résultat. Quand un trait donne +4, il s’ajoute au niveau de votre compétence. Un Khajiit qui a +2 en Perception a donc +6 dans le noir.
         </p>
         <p>
           Par exemple, les Khajiits sont le peuple des hommes-chats et ils voient bien la nuit. Ils ont +4 en Perception dans le noir, donc c’est le Khajiit du groupe qui passe devant quand on descend à la cave. Écrivez votre trait en gros sur la fiche, parce qu’on l’oublie facilement en jouant.
@@ -103,7 +106,7 @@ export default function Page() {
 
       <BookSection title="4. Choisir ses affaires">
         <p>
-          Donnez une arme à votre personnage, une armure s’il en veut une, et les outils de son métier. Un voleur aura des crochets pour les serrures, une guérisseuse aura des bandages.
+          Votre personnage n’a rien à acheter. Donnez-lui une arme, une armure s’il en veut une, et les outils de son métier. Un voleur aura des crochets pour les serrures, une guérisseuse aura des bandages.
         </p>
         <p>
           Ajoutez un objet qui ne vaut rien mais auquel il tient beaucoup, comme une lettre ou un jouet d’enfant.
@@ -121,7 +124,7 @@ export default function Page() {
             </thead>
             <tbody>
               <tr>
-                <td>Arme légère (dague, gourdin)</td>
+                <td>Arme légère (dague, gourdin) ou vos poings</td>
                 <td>1d6 de dégâts</td>
               </tr>
               <tr>
@@ -151,6 +154,9 @@ export default function Page() {
         </div>
         <p>
           Si vous hésitez pour l’armure, pensez à ce que votre personnage fera le plus souvent. L’armure lourde protège très bien, mais elle fait du bruit. S’il doit traverser un camp de soldats endormis, il regrettera de l’avoir mise.
+        </p>
+        <p>
+          Avec un bouclier, il vous reste une seule main. Vous ne pouvez donc pas vous servir en même temps d’un arc, d’une arbalète ou d’une arme à deux mains.
         </p>
       </BookSection>
 
@@ -240,7 +246,7 @@ export default function Page() {
           Cette partie est pour le MJ. Les combats de la campagne sont prévus pour quatre personnages. Si vous avez plus ou moins de joueurs, il faut faire un petit réglage.
         </p>
         <p>
-          Avec deux ou trois joueurs, donnez à chacun une compétence mineure de plus. Ajoutez aussi un allié au groupe, c’est-à-dire un personnage qui se bat avec eux. Les joueurs lanceront ses dés chacun leur tour.
+          Avec deux ou trois joueurs, donnez à chacun une compétence mineure de plus, donc +2 dans une compétence qui était à 0. Dans l’assistant de création, vous pouvez l’ajouter à la dernière étape, dans la partie « Progression ». Ajoutez aussi un allié au groupe, c’est-à-dire un personnage qui se bat avec eux. Prenez les chiffres du vétéran. Les joueurs lanceront ses dés chacun leur tour, et la page <Link href="/regles/combat">Combat et blessures</Link> explique comment.
         </p>
         <p>
           Avec cinq joueurs, ne changez rien aux fiches. Ajoutez plutôt un ennemi dans chaque combat, un garde ou un vétéran. Leurs chiffres sont dans la page <Link href="/regles/adversaires">Bestiaire et adversaires</Link>, réservée au MJ.

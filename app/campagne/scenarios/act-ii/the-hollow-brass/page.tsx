@@ -50,6 +50,9 @@ export default function Page() {
           Le Thalmor savait que la ruine était pleine de pièges. Il y a dix jours, il a donc payé trois bergers des environs pour descendre les premiers, et voir ce qui leur arriverait. Aucun n’est remonté.
         </p>
         <p>
+          Ils ont ouvert la première porte sans difficulté. Il faut jouer une chanson que les murs fredonnent, et les bergers du coin l’entendent depuis qu’ils sont petits quand ils gardent leurs bêtes sur le plateau. Les ennuis ont commencé juste après.
+        </p>
+        <p>
           Le premier est mort dans un couloir et le deuxième devant une porte. Le troisième est vivant, mais il est enfermé dans une salle. Les personnages vont les trouver un par un. Chaque fois, ce qui est arrivé au berger aide à comprendre un piège ou à trouver son chemin.
         </p>
 
@@ -112,7 +115,7 @@ export default function Page() {
             <strong>Si l’Avance est de 1,</strong> les personnages voient des feux de camp au loin, dans la vallée. Il y aura quatre mercenaires.
           </p>
           <p>
-            <strong>Si l’Avance est de 0 ou moins,</strong> des cordes toutes neuves pendent déjà au bord du puits. Les éclaireurs qui les ont posées sont cachés sur la crête et regardent le groupe descendre. Il y aura cinq mercenaires.
+            <strong>Si l’Avance est de 0 ou moins,</strong> des cordes toutes neuves pendent déjà au bord du puits. Les éclaireurs qui les ont posées sont cachés dans les rochers et regardent le groupe descendre. Il y aura cinq mercenaires.
           </p>
         </RuleBox>
       </BookSection>
@@ -123,7 +126,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Vous montez contre le vent depuis ce matin. Quand vous passez la crête, il s’arrête d’un coup. Vous êtes au bord d’un plateau de pierre grise, sans un arbre. Vos pas sonnent creux, comme sur le plancher d’un grenier.
+            Vous montez contre le vent depuis ce matin. Le sentier se glisse entre deux murs de roche, si serrés que vous marchez deux par deux, et le vent s’arrête d’un coup. Vous débouchez sur un plateau de pierre grise, sans un arbre, au pied d’une falaise. Vos pas sonnent creux, comme sur le plancher d’un grenier.
           </p>
           <p>
             Au milieu du plateau, il y a un puits si large qu’on pourrait y descendre un bœuf. Ses parois sont en métal jaune, sans une trace de rouille. Des échelons s’enfoncent dans le noir.
@@ -133,7 +136,10 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Il n’y a personne en bas. Ce sont les murs de la ruine qui fredonnent, et cette chanson va servir dès la première porte. Ne l’expliquez pas aux joueurs, mais rappelez-leur de temps en temps qu’ils l’entendent.
+          Retenez ce passage étroit. Il n’y a pas d’autre chemin pour redescendre, et c’est là que les mercenaires attendront le groupe au scénario 7.
+        </p>
+        <p>
+          Il n’y a personne au fond du puits. Ce sont les murs de la ruine qui fredonnent, et cette chanson va servir dès la première porte. Ne l’expliquez pas aux joueurs, mais rappelez-leur de temps en temps qu’ils l’entendent.
         </p>
         <p>
           Le puits fait trente mètres de profondeur. Yara attache une corde bleue à l’anneau du bord, pour retenir ceux qui glisseraient. Elle vérifie son nœud deux fois. Elle ne veut pas descendre, mais elle propose de monter la garde contre un peu d’argent.
@@ -351,7 +357,7 @@ export default function Page() {
             {
               quoi: 'Fouiller les murs',
               prix: '1 heure',
-              suite: 'Tout près du couloir par où ils sont arrivés, les personnages trouvent une plaque qui tourne. Derrière, un escalier caché monte jusqu’à une grande porte, dans la falaise au-dessus du plateau. Deux verrous la ferment de l’intérieur et on les tire à la main. C’est une deuxième sortie, et personne dehors ne la surveille.'
+              suite: 'Tout près du couloir par où ils sont arrivés, les personnages trouvent une plaque qui tourne. Derrière, un escalier caché monte jusqu’à une grande porte, dans la falaise, au-dessus du passage étroit. Deux verrous la ferment de l’intérieur et on les tire à la main. C’est une deuxième sortie, et personne dehors ne la surveille.'
             }
           ]}
         />
@@ -727,7 +733,7 @@ export default function Page() {
           Le groupe est revenu au carrefour. S’il avait laissé le troisième berger sous son établi, c’est le moment d’aller le chercher.
         </p>
         <p>
-          Les mercenaires sont arrivés entre-temps. Relisez l’Avance pour savoir combien ils sont. Ils ne se montrent pas encore. Ils surveillent le seul sentier qui descend du plateau. Les joueurs doivent maintenant choisir par où ils sortent.
+          Les mercenaires sont arrivés entre-temps. Relisez l’Avance pour savoir combien ils sont. Ils ne se montrent pas encore. Ils sont à l’ouest, là où le seul sentier passe entre les deux murs de roche. Les joueurs doivent maintenant choisir par où ils sortent.
         </p>
         <Plan id="act-ii/the-hollow-brass" cle="plateau" />
         <Choix
@@ -739,7 +745,7 @@ export default function Page() {
             },
             {
               quoi: 'Prendre l’escalier caché du carrefour',
-              suite: 'Si le troisième berger est avec eux, il leur montre la plaque qui tourne. Sinon, il faut la chercher pendant une heure. L’escalier monte à la grande porte de la falaise, et personne ne surveille cet endroit.'
+              suite: 'Si le troisième berger est avec eux, il leur montre la plaque qui tourne. Sinon, il faut la chercher pendant une heure. L’escalier monte à la grande porte de la falaise, et les mercenaires la croient condamnée, donc personne ne la surveille.'
             },
             {
               quoi: 'Attendre les mercenaires en bas',
@@ -761,7 +767,7 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Cet homme est un berger du col voisin, comme les trois autres. Il est monté par une paroi que lui seul connaît, donc les mercenaires ne l’ont pas vu. L’homme à la veste verte, celui qui est mort dans le couloir, était son frère. Il ne le sait pas encore, et il a du mal à poser sa question.
+          Cet homme est un berger du col voisin, comme les trois autres. Depuis dix jours, il monte guetter ici tous les soirs, et il n’a jamais eu le courage de descendre. Il passe par une paroi que lui seul connaît, donc les mercenaires ne l’ont pas vu. L’homme à la veste verte, celui qui est mort dans le couloir, était son frère. Il ne le sait pas encore, et il a du mal à poser sa question.
         </p>
         <p>
           « Ils étaient trois à descendre. Il y en avait un avec une veste verte. C’est moi qui la lui ai prêtée. » Il s’essuie le nez. « C’est mon frère. Vous l’avez vu ? »

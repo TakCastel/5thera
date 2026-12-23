@@ -54,8 +54,10 @@ for y in (3, 7.6, 11.2):
 k.porte(5.5, 14.65, 'h', 2, 'double'); k.fleche(5.5, 15.9, 5.5, 15.1)
 k.nom(8.4, 15.3, 'Porte aux\ndeux lunes', 21)
 k.fleche(5.5, 2.2, 5.5, .8); k.texte(9.1, 1.3, 'la grande salle', 20, italique=True)
-for x in (4.8, 6.2): k.ennemi(x, 10, 'G', mj=False)
+for x in (4.65, 6.15): k.ennemi(x, 10, 'G', mj=False)
 k.fleche(5.5, 9.9, 5.5, 9.2, ROUGE); k.fleche(5.5, 10.1, 5.5, 10.9, ROUGE)
+k.trait([(6.93, 9.3), (6.7, 9.55), (6.86, 9.8), (6.7, 10.05), (6.86, 10.3), (6.7, 10.5)], 3.2, '#6b5232', amp=0); k.forme(cercle(6.95, 9.25, .1), ENCRE, 1)
+k.texte(8.6, 9.75, 'chaîne', 21, italique=True); k.trait([(7.75, 9.8), (7.1, 9.85)], 1.6, amp=0)
 k.texte(2.1, 9.6, 'deux gardes', 21, ROUGE, italique=True)
 k.texte(2.1, 5.4, 'ça descend', 20, italique=True); k.fleche(2.1, 5, 2.1, 4)
 
@@ -112,12 +114,15 @@ for y in (3, 6.9):
     for x in (4, 6.6, 9.2):
         g.forme(rect(x, y, 2, .8), '#8a6f4e', 2)
         for j in range(4): g.trait([(x + .3 + j * .45, y + .2), (x + .35 + j * .45, y + .6)], 1.4, '#e8dabb', amp=0)
-g.nom(7.4, 4.75, 'Bacs de terre', 25); g.texte(7.4, 5.85, 'cristaux de sucrelune', 22, italique=True); g.fleche(10.6, 5.85, 11.9, 5.75)
+for y in (4.85, 5.25):
+    for x in (10, 10.4, 10.8, 11.2, 11.6): g.forme(rect(x, y, .2, .24), '#b8ad97', 1.4)
+g.texte(10.9, 4.35, 'tombes', 22, italique=True)
+g.nom(7.2, 4.75, 'Bacs de terre', 25); g.texte(7.4, 5.85, 'cristaux de sucrelune', 22, italique=True); g.fleche(10.6, 5.85, 11.9, 5.75)
 
 PLANS = [
     dict(cle='dehors', carte=d, titre='De l’Espoir de Cyrodiil au cratère', phrase='Le groupe part du vaisseau, en bas, et suit les empreintes vers la crête. La flèche rouge montre où Vedran va s’envoler.'),
-    dict(cle='couloir', carte=k, titre='Le couloir des gardes morts', phrase='On entre par la porte, en bas, et on descend vers la grande salle. Les deux gardes marchent entre la première fosse et la deuxième.'),
+    dict(cle='couloir', carte=k, titre='Le couloir des gardes morts', phrase='On entre par la porte, en bas, et on descend vers la grande salle. Les deux gardes marchent entre la première fosse et la deuxième, à côté de la chaîne d’alarme.'),
     dict(cle='salle', carte=o, titre='La grande salle de l’observatoire', phrase='On arrive par le couloir, en bas. Les marches passent sous l’instrument et s’arrêtent devant la porte ronde.'),
     dict(cle='dortoir', carte=h, titre='Le dortoir', phrase='On entre à droite, par la porte basse. Jazhira est assise tout au fond, sous la fresque.'),
-    dict(cle='serre', carte=g, titre='La serre', phrase='On entre à gauche, par l’arche. Les cristaux couvrent tous les murs.'),
+    dict(cle='serre', carte=g, titre='La serre', phrase='On entre à gauche, par l’arche. Les cristaux couvrent tous les murs, et les tombes sont au fond.'),
 ]

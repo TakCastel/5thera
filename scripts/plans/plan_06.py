@@ -182,20 +182,22 @@ a.rouge(M + .7, 16.4, 'échelons et trappe', 23, ancre='start')
 
 # ================= Le plateau =================
 p = Ruine('Le plateau', 15.6, 12.4, graine=12, exterieur=True)
-p.route([(-.5, 8), (4, 7.7), (7.6, 7.2)], 1.1)
-p.forme(poly((-1, -1), (17, -1), (17, 3.1), (11, 3.5), (6, 3), (-1, 3.6)), '#d8c8a2', 0)
-p.falaise([(0, 3.6), (6, 3), (11, 3.5), (15.6, 3.1)], -1, .8)
-p.falaise([(0, 11.2), (5, 10.8), (10.5, 11.2), (15.6, 10.6)], 1, .7)
-p.nom(4, 1.2, 'Falaise', 25); p.nom(11.9, 9.6, 'Plateau', 27); p.texte(7.4, 11.95, 'vallée', 23, italique=True)
-p.forme(cercle(9, 7, 1.15), LAITON, 3); p.forme(cercle(9, 7, .85), '#3a2e22', 2); p.echelle_(9, 7.35)
-p.trait([(9.95, 6.3), (9.35, 6.8), (9.4, 7.5)], 4, '#4a78a0'); p.nom(9, 8.85, 'Grand puits', 25)
-p.texte(10.3, 5.95, 'corde bleue', 22, italique=True, ancre='start')
-p.rocher(12.6, 7.35, .6); p.rocher(6.3, 5.2, .4); p.rocher(5.6, 9.6, .35); p.rocher(14.5, 5, .4)
-p.rouge(13.1, 8.4, 'berger', 23); p.texte(3.3, 6.55, 'sentier', 23, italique=True)
-for x, y in ((.9, 8.5), (1.6, 7.3), (2, 8.7)): p.ennemi(x, y, 'M')
-p.rouge(2.4, 9.55, 'mercenaires', 23)
-p.forme(rect(10.8, 2, 1.5, 1.4), LAITON, 2.8, ROUGE, mj=True); p.trait([(11.55, 2), (11.55, 3.4)], 2, mj=True, amp=0)
-p.rouge(11.55, 1.3, 'grande porte', 24); p.fleche(11.55, 3.7, 11.55, 4.7, ROUGE, mj=True)
+p.route([(-.5, 7.4), (4, 7.3), (8.6, 7.1)], 1.1)
+nord = [(0, 5.2), (1.4, 5.9), (5.2, 5.9), (5.9, 3.4), (11, 3.5), (15.6, 3.1)]
+sud = [(0, 9.6), (1.4, 8.9), (5.2, 8.9), (6, 10.9), (10.5, 11.2), (15.6, 10.6)]
+p.forme(poly((-1, -1), (17, -1), (17, 3.1), *reversed(nord), (-1, 5.2)), '#d8c8a2', 0)
+p.falaise(nord, -1, .7)
+p.falaise(sud, 1, .7)
+p.nom(11.2, 1.5, 'Falaise', 26); p.nom(12.9, 9.7, 'Plateau', 27); p.texte(3.2, 11.2, 'vallée', 23, italique=True)
+p.forme(cercle(10, 7, 1.15), LAITON, 3); p.forme(cercle(10, 7, .85), '#3a2e22', 2); p.echelle_(10, 7.35)
+p.trait([(10.95, 6.3), (10.35, 6.8), (10.4, 7.5)], 4, '#4a78a0'); p.nom(9.7, 8.85, 'Grand puits', 25)
+p.texte(11.3, 5.95, 'corde bleue', 22, italique=True, ancre='start')
+p.rocher(13.4, 7.2, .6); p.rocher(7.4, 5, .4); p.rocher(7, 9.8, .35); p.rocher(14.6, 5, .4)
+p.rouge(13.4, 8.3, 'berger', 23); p.texte(6.6, 6.35, 'sentier', 23, italique=True)
+for x, y in ((1.2, 7), (2.2, 7.4), (3.2, 7)): p.ennemi(x, y, 'M')
+p.rouge(2.9, 8.3, 'mercenaires', 23)
+p.forme(rect(2.2, 2.2, 1.5, 1.4), LAITON, 2.8, ROUGE, mj=True); p.trait([(2.95, 2.2), (2.95, 3.6)], 2, mj=True, amp=0)
+p.rouge(3, 1.5, 'grande porte', 24); p.fleche(2.95, 3.8, 2.95, 4.8, ROUGE, mj=True)
 
 # ================= Énigme : les cinq barres =================
 b = Ruine('Les cinq barres', 14, 10.3, graine=5, exterieur=True)
@@ -325,5 +327,5 @@ PLANS = [
     dict(cle='atelier', carte=a, titre='L’atelier du navire', phrase='On entre par la petite porte, en bas. Le cristal est contre le mur du fond, derrière le navire.'),
     dict(cle='spheres', carte=s, titre='Les trois sphères', phrase='Les deux lunes glissent sur leurs rails autour de Nirn. Les butées sont du même côté.'),
     dict(cle='berceuse', carte=n6, titre='La page du journal et les petites barres', phrase='Le journal montre deux chansons. Les petites barres sont juste sous le cristal.'),
-    dict(cle='plateau', carte=p, titre='Le plateau au-dessus de la ruine', phrase='Le grand puits s’ouvre au milieu. Un seul sentier descend du plateau, vers la gauche.'),
+    dict(cle='plateau', carte=p, titre='Le plateau au-dessus de la ruine', phrase='Le grand puits s’ouvre au milieu. Un seul sentier en repart, vers la gauche, entre deux murs de roche.'),
 ]

@@ -28,7 +28,7 @@
   "secrets": [
     "L’acte II se passe à Haltevoie ou à Sentinelle, selon la ville que les joueurs ont choisie. À Sentinelle, le Thalmor est interdit, donc Vaelor se fait passer pour un acheteur d’antiquités. Si quelqu’un le dénonce en pleine rue, la foule le chasse de la ville.",
     "Il paie Lysa Venn, une femme qui rachète des objets volés, pour qu’elle lui décrive les voyageurs. Plus tard, à la Cité impériale, la capitale de l’Empire, il fait suivre le groupe par une espionne qui porte des gants fins.",
-    "Il a un complice sur le chantier du navire, Lucan Meroval. Au scénario 10, on peut le découvrir en fouillant la sacoche de Vaelor. Elle contient un sauf-conduit pour entrer sur le chantier, et c’est Lucan qui l’a rempli à la main."
+    "Il a un complice sur le chantier du navire, Lucan Meroval. Au scénario 10, on peut le découvrir en fouillant la sacoche de Vaelor. Elle contient un billet où un complice annonce qu’on l’a engagé sur le chantier. Le billet n’est pas signé, mais l’écriture penche à gauche, et c’est celle de Lucan."
   ],
   "useInPlay": [
     "Au scénario 4, montrez-le d’abord de loin. Les personnages veulent par exemple interroger quelqu’un, et ils voient Vaelor au bout de la rue qui remercie justement cette personne. Les joueurs comprendront qu’il a un peu d’avance sur eux.",
@@ -79,7 +79,7 @@
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "il lui donne ses ordres de loin",
-      "note": "Il l’a fait entrer sur le chantier du groupe pour abîmer le navire. Il veut un navire qui arrive en mauvais état. Il ignore que Lucan veut, lui, le détruire complètement."
+      "note": "Il l’a fait entrer sur le chantier du groupe pour abîmer le navire. Il veut un navire qui arrive en mauvais état. Lucan, lui, voulait le brûler. Vaelor le lui a interdit sans dire pourquoi."
     },
     {
       "slug": "whisper-agent-silene-noct",
@@ -89,7 +89,7 @@
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "il lui a envoyé une fausse lettre",
-      "note": "Au scénario 11, ce vieux gardien doit donner au groupe une pièce pour le navire. Vaelor lui a écrit une fausse lettre qui l’interdit, et le pauvre homme ne sait plus qui croire."
+      "note": "Au scénario 11, ce vieux gardien doit donner au groupe une pièce pour le navire. Vaelor lui a fait envoyer par son complice une fausse lettre qui l’interdit, et le pauvre homme ne sait plus qui croire."
     }
   ],
   "stats": {

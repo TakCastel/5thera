@@ -30,12 +30,12 @@
   "useInPlay": [
     "Au scénario 7, il accepte presque n’importe quel marché plutôt que de se battre. Jouez-le poli et embarrassé, et laissez-le parler longtemps.",
     "Quand quelqu’un dit le mot « témoin », sa main va toute seule vers la poche de sa veste. Décrivez ce geste aux joueurs qui l’observent, il leur dira où est la lettre.",
-    "S’il doit vraiment se battre, il dit « Dommage » et il tire son épée. Quand il a perdu la moitié de sa Santé, il s’en va avec ses blessés.",
+    "S’il doit vraiment se battre, il dit « Dommage » et il tire son épée. Quand il a perdu la moitié de sa Santé, il pose son épée et il demande à partir avec ses blessés.",
     "Il a peut-être capturé Yara, la guide du groupe. Dans ce cas, il la libère à la fin, quoi qu’il arrive."
   ],
   "hooks": [
     "Si le groupe l’a quitté en bons termes, il est à Anvil, un port de l’Empire, au scénario 9. Il demande aux personnages de loger Tomas et Linneve, que le Thalmor recherche. S’ils lui devaient un service depuis le scénario 7, c’est ce soir-là qu’il le réclame.",
-    "Si le groupe l’a humilié, il est retourné travailler pour le Thalmor. Au scénario 9, il commande les voleurs qui viennent prendre à Anvil une grosse pierre magique. S’il échoue, on le pendra avec Tomas et Linneve. Il peut encore changer de camp si les personnages promettent de les abriter.",
+    "Si le groupe l’a humilié en lui prenant ses armes et ses mules après l’avoir battu, il est retourné travailler pour le Thalmor. Au scénario 9, il commande les voleurs qui viennent prendre à Anvil une grosse pierre magique. S’il échoue, on le pendra avec Tomas et Linneve. Il peut encore changer de camp si les personnages promettent de les abriter.",
     "À la fin de la campagne, s’il est devenu l’ami du groupe, il tient une auberge avec Tomas et Linneve."
   ],
   "connections": [

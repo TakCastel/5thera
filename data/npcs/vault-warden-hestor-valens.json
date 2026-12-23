@@ -23,13 +23,13 @@
     "Il ne veut rien écrire de faux dans son registre. Autrefois, quelqu’un a truqué des registres pour faire accuser son chef d’un vol. Cet homme était innocent, et il est mort en prison."
   ],
   "secrets": [
-    "La bonne lettre vient de Caeso, le secrétaire d’une générale de l’Empire. Il s’occupe des embauches et du courrier sur le chantier du groupe. La fausse vient de Vaelor, un espion du Thalmor, le parti des Hauts-Elfes.",
-    "Quelques jours avant le groupe, un homme du chantier est venu regarder l’anneau. Il a signé le registre d’un faux nom, avec une écriture qui penche vers la gauche. C’était Lucan Meroval, le traître qui abîme le navire en cachette. Le groupe peut recopier la signature, elle l’aidera à le démasquer."
+    "La bonne lettre vient de Caeso, le secrétaire d’une générale de l’Empire. Il s’occupe des embauches et du courrier sur le chantier du groupe. La fausse a été écrite par Lucan Meroval, qui abîme le navire en cachette pour le Thalmor, le parti des Hauts-Elfes.",
+    "Sur la fausse lettre, l’écriture penche vers la gauche. Lucan est gaucher et il le cache. Si Hestor donne cette lettre au groupe, elle l’aidera à démasquer le traître."
   ],
   "useInPlay": [
     "Il fait asseoir les personnages, il pose ses deux lettres bien alignées sur la table et il leur demande ce qu’ils feraient à sa place. Il veut vraiment leur avis.",
-    "Si les joueurs sont polis et prennent son registre au sérieux, il leur montre la page signée par son visiteur.",
-    "Il ne sait pas se battre. Si le groupe passe en force ou en cachette, il écrit leurs noms dans son registre. L’espion Vaelor les lira."
+    "Si les joueurs l’aident à décider, il est soulagé et il leur laisse la fausse lettre.",
+    "Il ne sait pas se battre. Si le groupe passe en force ou en cachette, il porte plainte à la Légion, et Caeso perd deux jours à arranger l’affaire."
   ],
   "hooks": [
     "Il demande au groupe qui savait qu’il allait venir. Laissez les joueurs y réfléchir. Seuls les gens du chantier étaient au courant, donc le traître est parmi eux.",
@@ -43,13 +43,13 @@
     },
     {
       "slug": "agent-vaelor",
-      "relation": "il l’a trompé",
-      "note": "Vaelor a visité le dépôt en se disant inspecteur, puis il a envoyé la fausse lettre. Hestor l’a trouvé très bien élevé."
+      "relation": "il veut lui faire perdre du temps",
+      "note": "C’est cet espion du Thalmor qui a commandé la fausse lettre. Hestor n’a jamais entendu parler de lui."
     },
     {
       "slug": "saboteur-lucan-meroval",
-      "relation": "il l’a laissé entrer",
-      "note": "Ses papiers avaient l’air en règle, alors Hestor lui a montré l’anneau."
+      "relation": "il a reçu sa fausse lettre",
+      "note": "Lucan lit le courrier du chantier. Il a su que Caeso écrivait à Hestor, et il a envoyé tout de suite une lettre qui dit le contraire."
     }
   ],
   "tags": [
