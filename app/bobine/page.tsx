@@ -5,8 +5,8 @@ import { lireFilm, type Bloc } from '@/lib/film'
 
 // Page sans lien nulle part sur le site : on y entre par son adresse.
 export const metadata: Metadata = {
-  title: 'Le film',
-  description: 'Beyond Nirn, script et découpage.',
+  title: 'Beyond Nirn, shooting script',
+  description: 'Shooting script.',
   robots: { index: false, follow: false }
 }
 
@@ -16,14 +16,14 @@ function Element({ b }: { b: Bloc }) {
   if (b.type === 'plan')
     return (
       <div className="my-6 border-l border-ui-gold/30 pl-4">
-        <p className="!mb-1 text-sm text-ui-gold">Plan {b.num}. {b.cadre}</p>
+        <p className="!mb-1 text-sm text-ui-gold">Shot {b.num}. {b.cadre}</p>
         <p className="!mb-0">{b.texte}</p>
         {b.instruction ? (
           <details className="mt-1">
-            <summary className="min-h-11 cursor-pointer py-2.5 text-sm text-ui-muted">Instruction pour l’IA vidéo</summary>
-            <p className="!mb-1 text-sm" lang="en">{b.instruction}</p>
+            <summary className="min-h-11 cursor-pointer py-2.5 text-sm text-ui-muted">Video AI prompt</summary>
+            <p className="!mb-1 text-sm">{b.instruction}</p>
             {b.dit?.length ? <p className="!mb-1 text-sm" lang="en">Spoken dialogue: {b.dit.join(' ')}</p> : null}
-            <Copier texte={b.dit?.length ? `${b.instruction}\nSpoken dialogue: ${b.dit.join(' ')}` : b.instruction} />
+            <Copier nom="Copy" texte={b.dit?.length ? `${b.instruction}\nSpoken dialogue: ${b.dit.join(' ')}` : b.instruction} />
           </details>
         ) : null}
       </div>
@@ -35,8 +35,7 @@ function Element({ b }: { b: Bloc }) {
           {b.nom}
           {b.jeu ? <span className={`font-normal italic ${paraphrase}`}> ({b.jeu})</span> : null}
         </p>
-        <p className="!mb-0 whitespace-pre-line text-center" lang="en">{b.texte}</p>
-        {b.fr && b.fr !== b.texte ? <p className={`!mb-0 whitespace-pre-line text-center text-sm italic ${paraphrase}`}>{b.fr}</p> : null}
+        <p className="!mb-0 whitespace-pre-line text-center">{b.texte}</p>
       </div>
     )
   if (b.type === 'transition') return <p className="my-6 text-right text-sm tracking-wide text-ui-gold">{b.texte}</p>
@@ -52,32 +51,33 @@ export default function Page() {
       <summary className="min-h-11 cursor-pointer py-3">{titre} ({liste.length})</summary>
       {liste.map((r) => (
         <div key={r.id} className="mb-5">
-          <p className="!mb-0"><strong>{r.nom}.</strong> {r.fr}</p>
+          <p className="!mb-0"><strong>{r.nom}</strong></p>
           <p className="!mb-0 text-sm text-ui-muted" lang="en">{r.en}</p>
-          <Copier texte={`${r.en}. ${film.style}`} />
+          <Copier nom="Copy" texte={`${r.en}. ${film.style}`} />
         </div>
       ))}
     </details>
   )
   return (
+    <div lang="en">
     <BookPage>
       <h1 className="page-title">Beyond Nirn</h1>
       <div className="content">
         <p>
-          Script et découpage du film : {film.sequences.length} séquence{film.sequences.length > 1 ? "s" : ""} et {plans} plans. Les dialogues sont en anglais, avec la version française dessous. Sous chaque plan, une instruction complète est prête à copier dans une IA vidéo : elle contient déjà le style, la description des personnages et les répliques du plan.
+          Shooting script. {film.sequences.length} scenes, {plans} shots. Under each shot is a complete prompt, ready to paste into a video AI. It already contains the look of the film, the physical description of the characters, and the lines spoken in the shot.
         </p>
         <p>
-          Pour garder les mêmes visages d’un plan à l’autre, commencez par générer une image de chaque personnage avec sa fiche, puis donnez cette image à l’IA vidéo en même temps que l’instruction.
+          To keep the same faces from one shot to the next, first generate one picture of each character from its sheet, then give that picture to the video AI along with the prompt.
         </p>
         <details className="border-t border-ui-gold/20">
-          <summary className="min-h-11 cursor-pointer py-3">Style commun à tous les plans</summary>
+          <summary className="min-h-11 cursor-pointer py-3">Look of the film</summary>
           <p lang="en">{film.style}</p>
-          <Copier texte={film.style} />
+          <Copier nom="Copy" texte={film.style} />
         </details>
-        {fiches('Personnages, créatures et objets', film.personnages)}
-        {fiches('Lieux', film.lieux)}
+        {fiches('Characters, creatures, and objects', film.personnages)}
+        {fiches('Locations', film.lieux)}
         <details className="!mb-10 border-y border-ui-gold/20">
-          <summary className="min-h-11 cursor-pointer py-3">Aller à une séquence</summary>
+          <summary className="min-h-11 cursor-pointer py-3">Go to a scene</summary>
           {film.sequences.map((s) => (
             <a key={s.num} href={`#s${s.num}`} className="block py-2 text-sm">{s.num}. {s.titre}</a>
           ))}
@@ -97,5 +97,6 @@ export default function Page() {
         </section>
       ))}
     </BookPage>
+    </div>
   )
 }

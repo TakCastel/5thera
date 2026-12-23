@@ -3,12 +3,12 @@ import path from 'node:path'
 
 export type Bloc =
   | { type: 'plan'; num: string; cadre: string; texte: string; instruction?: string; dit?: string[] }
-  | { type: 'replique'; nom: string; jeu?: string; texte: string; fr?: string }
+  | { type: 'replique'; nom: string; jeu?: string; texte: string }
   | { type: 'action'; texte: string }
   | { type: 'transition'; texte: string }
 
 export type Sequence = { num: number; titre: string; acte: string; blocs: Bloc[] }
-export type Reference = { id: string; nom: string; fr: string; en: string }
+export type Reference = { id: string; nom: string; en: string }
 
 const DOSSIER = path.join(process.cwd(), 'data', 'film')
 
@@ -24,7 +24,7 @@ function references() {
   return { style: d.style as string, personnages: liste(d.personnages), lieux: liste(d.lieux) }
 }
 
-/** Lit data/film/script.txt. Le format est simple : ## séquence, [cadre] plan, > instruction pour l'IA, @NOM réplique, ~ traduction, = transition. */
+/** Lit data/film/script.txt. Le format est simple : ## séquence, [cadre] plan, > instruction pour l'IA, @NOM réplique, = transition. */
 export function lireFilm() {
   const refs = references()
   // Le nom devant la description aide l'IA à savoir qui parle.
@@ -58,10 +58,10 @@ export function lireFilm() {
       const [fr, en] = m[2].split(/\n>\s*/)
       s.blocs.push({ type: 'plan', num: `${s.num}.${++plan}`, cadre: m[1], texte: fr.trim(), instruction: en && instruction(en.trim()) })
     } else if ((m = para.match(/^@([^(\n]+?)\s*(?:\(([^)]+)\))?\n([\s\S]+)$/))) {
-      const [en, fr] = m[3].split(/\n~\s*/)
-      s.blocs.push({ type: 'replique', nom: m[1], jeu: m[2], texte: en.trim(), fr: fr?.trim() })
+      const en = m[3].trim()
+      s.blocs.push({ type: 'replique', nom: m[1], jeu: m[2], texte: en })
       const p = [...s.blocs].reverse().find((b) => b.type === 'plan')
-      if (p?.type === 'plan') (p.dit ??= []).push(`${m[1]}${/champ|off/.test(m[2] ?? '') ? ' (off-screen)' : ''}: “${en.trim().replace(/\n/g, ' ')}”`)
+      if (p?.type === 'plan') (p.dit ??= []).push(`${m[1]}${/off/.test(m[2] ?? '') ? ' (off-screen)' : ''}: “${en.replace(/\n/g, ' ')}”`)
     } else if (para.startsWith('= ')) s.blocs.push({ type: 'transition', texte: para.slice(2) })
     else s.blocs.push({ type: 'action', texte: para })
   }

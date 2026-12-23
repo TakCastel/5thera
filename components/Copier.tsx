@@ -3,7 +3,7 @@
 import { useState } from 'react'
 
 /** Copie un texte dans le presse-papiers. */
-export function Copier({ texte, nom = 'Copier' }: { texte: string; nom?: string }) {
+export function Copier({ texte, nom = 'Copy' }: { texte: string; nom?: string }) {
   const [etat, setEtat] = useState<'' | 'ok' | 'non'>('')
   return (
     <button
@@ -19,7 +19,7 @@ export function Copier({ texte, nom = 'Copier' }: { texte: string; nom?: string 
         setTimeout(() => setEtat(''), 1800)
       }}
     >
-      {etat === 'ok' ? 'Copié' : etat === 'non' ? 'Copie impossible' : nom}
+      {etat === 'ok' ? 'Copied' : etat === 'non' ? 'Copy failed' : nom}
     </button>
   )
 }
