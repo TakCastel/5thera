@@ -13,9 +13,10 @@ export type Reference = { id: string; nom: string; en: string }
 const DOSSIER = path.join(process.cwd(), 'data', 'film')
 
 const NOMS: Record<string, string> = {
-  ISZARA: 'Iszara', DROZHAN: 'Dro’zhan', ORIANE: 'Oriane', SRIFA: 'S’rifa', VAELION: 'Vaelion', LARETHIL: 'Larethil', NIRYA: 'Nirya',
-  AMMAR: 'Ammar', DALIA: 'Dalia', QUINTUS: 'Quintus', IRIUS: 'Irius', CALARA: 'Calara', SERENA: 'Serena', CASSIAN: 'Cassian',
-  TITUS: 'Titus', ILMIRIL: 'Ilmiril', VARO: 'Varo', LINNEVE: 'Linneve', NILO: 'Nilo', ODALIE: 'Odalie', JAZHIRA: 'Jazhira', JOREN: 'Joren', HILD: 'Hild'
+  TITUS: 'Titus', DROZHAN: 'Dro’zhan', ILMIRIL: 'Ilmiril', AMMAR: 'Ammar', LARETHIL: 'Larethil', VAELION: 'Vaelion', IRIUS: 'Irius',
+  VARO: 'Varo', PELL: 'Pell', SANDIL: 'Sandil', KISHRA: 'Kishra', ANRETH: 'Anreth', JAZHIRA: 'Jazhira', GUARD: 'the guard', COOK: 'the cook',
+  SENTRY: 'the sentry', INNKEEPER: 'the innkeeper', FERRYMAN: 'the ferryman', GRANDMOTHER: 'the grandmother', LANDLADY: 'the landlady',
+  WARDEN: 'the warden', FISHERMAN: 'the fisherman', MOTHER: 'the mother'
 }
 
 function references() {
@@ -30,7 +31,7 @@ export function lireFilm() {
   // Le nom devant la description aide l'IA à savoir qui parle.
   const table = new Map([
     ...refs.personnages.map((r) => {
-      const nom = NOMS[r.id.split('_')[0]]
+      const nom = r.id.endsWith('BONES') ? undefined : NOMS[r.id.split('_')[0]]
       return [r.id, `${nom ? `${nom}, ` : ''}${r.en.replace(/\.$/, '')}`] as const
     }),
     ...refs.lieux.map((r) => [r.id, r.en.replace(/\.$/, '')] as const)
