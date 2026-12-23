@@ -203,6 +203,16 @@
   .choix-quoi { @apply text-lg font-bold; }
   .choix-jet { @apply flex flex-wrap gap-2 py-0.5; }
   .choix-jet span { @apply rounded border border-ui-gold/40 px-2 text-sm leading-6 text-[rgb(var(--ui-gold-bright))]; }
+  .plan-vue { @apply mt-10; }
+  .plan-vue h3 { @apply mb-1 text-xl font-bold; font-family: 'Cinzel', serif; }
+  .plan-vue img { @apply mt-3 block h-auto w-full rounded; }
+  .plan-cadre { @apply -mx-4 overflow-x-auto sm:mx-0 lg:-mx-24; }
+  .plan-cadre img { @apply block h-auto w-full; min-width: 40rem; }
+  .plan-liens { @apply mt-3 flex flex-wrap gap-x-6 gap-y-1 text-base; }
+  .plan-liens a { @apply py-1 text-[rgb(var(--ui-gold-bright))] underline underline-offset-4 decoration-ui-gold/40 hover:decoration-ui-gold; }
+  .plan-legende { @apply mt-5 text-base; }
+  .plan-legende li { @apply grid grid-cols-[2rem_1fr] gap-x-3 py-1.5; }
+  .plan-num { @apply grid h-7 w-7 place-items-center rounded-full border border-ui-gold/50 text-sm text-ui-gold; font-variant-numeric: tabular-nums; }
   .plan { @apply mx-auto my-8 max-w-xl; }
   .plan img { @apply block h-auto w-full rounded; }
   .plan figcaption { @apply mt-3 text-base; }
