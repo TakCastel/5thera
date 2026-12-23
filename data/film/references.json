@@ -23,19 +23,19 @@
   },
   "DROZHAN_PRISON": {
    "nom": "Dro’zhan, prisoner",
-   "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, wearing a torn grey prison tunic, barefoot, thin wrists and ankles"
+   "en": "a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a torn grey prison tunic, rough trousers, bare feline feet, a thin tail"
   },
   "DROZHAN": {
    "nom": "Dro’zhan",
-   "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, wearing a patched dark green hooded coat too large for him"
+   "en": "a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green hooded coat too large for him"
   },
   "DROZHAN_MOON": {
    "nom": "Dro’zhan on the moon",
-   "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, wearing a patched dark green coat with a blanket knotted round his shoulders, red ash in his fur"
+   "en": "a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green coat with a blanket knotted round his shoulders, red ash in his fur"
   },
   "DROZHAN_SEAT": {
    "nom": "Dro’zhan in the seat",
-   "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, in a patched dark green coat, sitting small and upright in a worn stone seat, threads of red light around his wrists"
+   "en": "a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, in a patched dark green coat, sitting small and upright in a worn stone seat, threads of red light around his wrists"
   },
   "ILMIRIL_PRISON": {
    "nom": "Ilmiril, prisoner",
@@ -103,7 +103,7 @@
   },
   "JAZHIRA": {
    "nom": "Jazhira, the ghost",
-   "en": "the translucent ghost of an old Khajiit cat-woman with a practical latex cat face, a white muzzle and long whiskers, a faded blue shawl over a long skirt, made of faint light and drifting dust"
+   "en": "the translucent ghost of an old Khajiit cat-woman with the complete head of a cat, a real furry muzzle, fur over the whole body, a white muzzle and long whiskers, a faded blue shawl over a long skirt, made of faint light and drifting dust"
   },
   "JAZHIRA_BONES": {
    "nom": "Jazhira, in the seat",
@@ -179,7 +179,7 @@
   },
   "KISHRA": {
    "nom": "Kishra, caravan mother",
-   "en": "an old stout Khajiit cat-woman with a practical latex cat face, grey-striped fur, gold rings in both ears and layered red shawls, a sleeping kitten-faced baby on her arm"
+   "en": "an old stout Khajiit cat-woman with the complete head of a cat, a real furry muzzle, fur over the whole body, grey-striped fur, gold rings in both ears and layered red shawls, a sleeping kitten-faced baby on her arm"
   },
   "SHEPHERD": {
    "nom": "Wat, shepherd",
@@ -255,7 +255,7 @@
   },
   "FISHERMAN_FATHER": {
    "nom": "The guide’s father",
-   "en": "an old thin Argonian lizard-man with a practical latex reptile face, grey-green scales, clouded golden eyes and a torn reed loincloth, a basket of black mud on his back"
+   "en": "an old thin Argonian lizard-man with the complete head of a lizard, no human face, grey-green scales, clouded golden eyes and a torn reed loincloth, a basket of black mud on his back"
   },
   "SABINA": {
    "nom": "Sabina",
@@ -407,7 +407,7 @@
   },
   "SRIFA": {
    "nom": "S’rifa",
-   "en": "a very small quick Khajiit cat-woman of 40 with a practical latex cat face, smoky grey fur, a nicked white muzzle and narrow green eyes, wearing a tight quilted black jacket with many mended seams"
+   "en": "a very small quick Khajiit cat-woman of 40 with the complete head of a cat, a real furry muzzle, fur over the whole body, smoky grey fur, a nicked white muzzle and narrow green eyes, wearing a tight quilted black jacket with many mended seams"
   },
   "BROLIN": {
    "nom": "Brolin, jailer",
@@ -471,7 +471,7 @@
   },
   "RAZZIR": {
    "nom": "Ra’zzir, merchant",
-   "en": "a very stout Khajiit cat-man of 55 with a practical latex cat face, glossy sand-colored fur, a gold ring on every finger and an embroidered crimson jacket straining at its buttons"
+   "en": "a very stout Khajiit cat-man of 55 with the complete head of a cat, a real furry muzzle, fur over the whole body, glossy sand-colored fur, a gold ring on every finger and an embroidered crimson jacket straining at its buttons"
   },
   "PEARL": {
    "nom": "Pearl, the mule",
@@ -567,7 +567,7 @@
   },
   "ZAHRASHA": {
    "nom": "Zahrasha",
-   "en": "a sturdy warm-faced Khajiit cat-woman of 30 with a practical latex cat face, striped golden fur, gold rings in both ears and layered red shawls, a sleeping kitten-faced baby on her arm"
+   "en": "a sturdy warm-faced Khajiit cat-woman of 30 with the complete head of a cat, a real furry muzzle, fur over the whole body, striped golden fur, gold rings in both ears and layered red shawls, a sleeping kitten-faced baby on her arm"
   },
   "YSOLDE": {
    "nom": "Ysolde",
@@ -687,11 +687,11 @@
   },
   "MARSH_GUIDE": {
    "nom": "The marsh guide",
-   "en": "an Argonian lizard-man fisherman with a practical latex reptile face, mottled green scales, a soft yellow throat, patient golden eyes and a woven reed hat, a fishing spear on his shoulder"
+   "en": "an Argonian lizard-man fisherman with the complete head of a lizard, no human face, mottled green scales, a soft yellow throat, patient golden eyes and a woven reed hat, a fishing spear on his shoulder"
   },
   "WULEEN": {
    "nom": "Wuleen, village elder",
-   "en": "an old Argonian lizard-woman with a practical latex reptile face, dull bronze scales, a crest of broken quills and a necklace of river shells, leaning on a paddle, half in dark water"
+   "en": "an old Argonian lizard-woman with the complete head of a lizard, no human face, dull bronze scales, a crest of broken quills and a necklace of river shells, leaning on a paddle, half in dark water"
   },
   "AUDE": {
    "nom": "Aude, young mage",
@@ -731,11 +731,11 @@
   },
   "AHNISSA": {
    "nom": "Ahnissa, Dro’zhan’s mother",
-   "en": "a tiny old Khajiit cat-woman with a practical latex cat face, faded sand-colored fur, one clouded eye, large amber eyes like her son’s and a patched blue house dress, holding a ladder"
+   "en": "a tiny old Khajiit cat-woman with the complete head of a cat, a real furry muzzle, fur over the whole body, faded sand-colored fur, one clouded eye, large amber eyes like her son’s and a patched blue house dress, holding a ladder"
   },
   "OLD_NEIGHBOR": {
    "nom": "The old neighbor",
-   "en": "a very old bent Khajiit cat-woman with a practical latex cat face, almost white fur, no teeth and a brown striped blanket, a tabby kitten asleep in her two cupped hands"
+   "en": "a very old bent Khajiit cat-woman with the complete head of a cat, a real furry muzzle, fur over the whole body, almost white fur, no teeth and a brown striped blanket, a tabby kitten asleep in her two cupped hands"
   },
   "GIANT_FOOT": {
    "nom": "The giant’s foot and knee",
