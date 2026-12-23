@@ -23,7 +23,7 @@
     },
     "DROZHAN_PRISON": {
       "nom": "Dro’zhan, prisoner",
-      "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, wearing a torn grey prison tunic, a bent nail between his claws"
+      "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, wearing a torn grey prison tunic, barefoot, thin wrists and ankles"
     },
     "DROZHAN": {
       "nom": "Dro’zhan",
@@ -40,6 +40,10 @@
     "ILMIRIL_PRISON": {
       "nom": "Ilmiril, prisoner",
       "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, iron cuffs on raw wrists"
+    },
+    "ILMIRIL_FREE": {
+      "nom": "Ilmiril, out of her irons",
+      "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists"
     },
     "ILMIRIL": {
       "nom": "Ilmiril",
@@ -79,7 +83,7 @@
     },
     "VARO": {
       "nom": "Captain Varo",
-      "en": "a stout human army captain of 47 with a red face, thinning black hair and a drooping moustache, wearing an unbuttoned dark red wool uniform"
+      "en": "a stout human army captain of 45 with a red face, thinning black hair and a drooping moustache, wearing an unbuttoned dark red wool uniform"
     },
     "PELL": {
       "nom": "Pell, young legionary",
@@ -108,6 +112,10 @@
     "CENTURION": {
       "nom": "The centurion",
       "en": "a twelve-foot soldier built of tarnished brass, a blank bearded metal mask for a face, a round glowing boiler in its chest, one arm a hammer, the other a blade, leaking steam"
+    },
+    "GIANT_HAND": {
+      "nom": "The giant’s hand",
+      "en": "an open hand made of riveted tarnished brass, as big as a house, lying palm up on the ground, each finger as thick as a tower, with jointed knuckles, brass fingernails, scaffolding and chains around it"
     },
     "GIANT": {
       "nom": "The brass giant, lying down",
@@ -254,6 +262,10 @@
     "HARBOR_OFFICE": {
       "nom": "Harbor office",
       "en": "a cluttered wooden harbor office with tide charts, coils of rope, a big desk, a brass bell and one wide window over masts and grey sea"
+    },
+    "DOCK_FOG": {
+      "nom": "The dock in the fog",
+      "en": "a black stone dock filled with thick sea fog, dim cliffs of scaffolding, hanging chains, small lanterns fading in and out and a dull orange glow of furnaces somewhere below"
     },
     "DRYDOCK": {
       "nom": "The dry dock in Alinor",
