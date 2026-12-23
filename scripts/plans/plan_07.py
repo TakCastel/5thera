@@ -138,7 +138,7 @@ LEGENDE = [
     (3, 'La falaise', 'Elle ferme le plateau au nord et longe le goulet, à droite quand on descend.', False),
     (4, 'Le goulet', 'Le seul chemin. Il descend vers l’ouest sur vingt pas, et deux personnes seulement y tiennent de front.', False),
     (5, 'La corniche', 'À six mètres au-dessus du goulet. D’en bas, on y monte par son bout ouest, sur des cailloux qui roulent (Athlétisme DD 12).', False),
-    (6, 'L’éboulis', 'La paroi de gauche s’est effondrée ici. La pente descend jusqu’à la vallée (DD 12). Si le groupe a menti aux gens du col, ils l’ont barrée (DD 14).', False),
+    (6, 'L’éboulis', 'La paroi de gauche s’est effondrée ici. La pente descend jusqu’à la vallée (DD 12). Si le groupe a menti au berger, il fait rouler des pierres sur eux (DD 14).', False),
     (7, 'Le bas du goulet', 'Un replat où attendent les mules de Cassian. Le sentier continue vers le relais.', False),
     (8, 'La grande porte de la ruine', 'Cassian la croit condamnée. Une rampe descend sur la corniche, dans le dos de l’archer. De là, on rejoint le goulet par les cailloux.', True),
     (9, 'Le relais du col', 'À jouer seulement si le groupe veut reprendre ce qu’il a perdu. La porte de derrière de l’écurie donne sur le chemin du berger.', False),

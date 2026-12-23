@@ -198,7 +198,7 @@ LEGENDE = [
     ('A', 'La cachette de la voleuse', 'Une soupente sous l’escalier de l’auberge, derrière un panneau, juste à côté de la porte de derrière. Kesta y dort.', True),
     ('B', 'La sortie de derrière de Lysa', 'Cachée par un rideau au fond de la boutique, elle donne sur la ruelle de l’ouest. Lysa la fait payer.', True),
     ('C', 'La cave de rechange', 'Le contact y déplace le rendez-vous si l’Attention a atteint 3.', True),
-    ('D', 'Le lieu de l’interrogatoire', 'Pour la scène « Un entretien » : une salle d’audience à côté des archives (Haltevoie), ou la cale d’un bateau à quai (Sentinelle).', True),
+    ('D', 'Le lieu de l’interrogatoire', 'Pour la scène « Face à l’inquisiteur » : une salle d’audience à côté des archives (Haltevoie), ou la cale d’un bateau à quai (Sentinelle).', True),
     ('E', 'Le conduit de cheminée', 'Il laisse monter les voix jusqu’au grenier, juste au-dessus de la pièce. On peut s’y installer pour écouter.', True),
 ]
 SIGNES = 'T : soldat du Thalmor en civil. Sur les deux petits plans de la réunion, S : Syllandil, V : Vaelor, M : Marelle, C : Cassian Vel. Croix rouge : la liste de paiements, près de la lampe. Trait rouge dans l’escalier de service : la sixième marche, celle qui craque.'

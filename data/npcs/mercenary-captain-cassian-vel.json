@@ -11,7 +11,7 @@
     "act": "II",
     "location": "La réunion secrète en ville, puis le goulet de l’Airain creux"
   },
-  "summary": "Cassian a servi dans la Légion, puis il a monté sa propre compagnie quand la solde a cessé d’arriver. Il a la réputation de tenir ses engagements et de ramener ses gens, et cela lui a valu ce contrat du Thalmor, le mieux payé de sa carrière. Il doit rapporter une tablette dwemer et un morceau d’éthérium, un cristal magique très rare, que les personnages viennent de trouver dans une ruine. L’ordre écrit demande aussi de ne laisser aucun témoin, donc de les tuer. Il n’a pas l’intention d’obéir et il n’a pas encore eu le courage d’en parler à son équipe.",
+  "summary": "Cassian a servi dans la Légion, puis il a monté sa propre compagnie quand la solde a cessé d’arriver. Il a la réputation de tenir ses engagements et de ramener ses gens, et cela lui a valu ce contrat du Thalmor, le mieux payé de sa carrière. Le groupe peut l’apercevoir au scénario 4, à la réunion secrète où on l’engage. Quand Vaelor, l’agent du Thalmor, s’aperçoit que les personnages ont quitté la ville, il fait partir Cassian en hâte derrière eux. Au scénario 7, il les attend donc à la sortie de l’Airain creux pour leur prendre une tablette dwemer et un morceau d’éthérium, un cristal magique très rare. L’ordre écrit demande aussi de tuer les témoins. Il n’a pas l’intention d’obéir et il n’a pas encore eu le courage d’en parler à son équipe. Il revient au scénario 9, à Anvil, comme allié ou comme ennemi selon la façon dont le groupe l’a traité.",
   "appearance": "Un Impérial d’une quarantaine d’années, solide, avec une barbe courte, les tempes grises et le visage marqué par les nuits dehors. Son armure est vieille mais bien entretenue, et il porte autour du cou un foulard contre la poussière. À la main droite, il a une chevalière gravée de trois plumes autour d’un œil, que son client lui a prêtée et qu’il n’aime pas porter.",
   "personality": [
     "Mesuré",
@@ -19,34 +19,37 @@
     "Attaché à ses gens plus qu’il ne le dit"
   ],
   "goals": [
-    "Livrer la tablette et l’éthérium à la date prévue, pour toucher le reste de la paie.",
-    "Régler l’affaire sans combat si c’est possible, parce qu’un blessé coûte cher et qu’il s’en veut toujours après.",
-    "Ramener toute son équipe et ne plus jamais travailler pour ce client."
+    "Il veut livrer la tablette et l’éthérium avant l’aube à un jeune courrier haut-elfe, dans un relais de montagne, pour toucher le reste de la paie.",
+    "Il aimerait régler l’affaire sans combat, parce qu’un blessé coûte cher et qu’il s’en veut toujours après.",
+    "Il veut ramener toute son équipe et ne plus jamais travailler pour ce client."
   ],
   "secrets": [
     "Son ordre écrit exige de ne laisser aucun témoin. Il a caché cette ligne à Tomas et à Linneve, et il en a honte.",
-    "Il a décidé de ne pas l’exécuter et il sait que le Thalmor cherchera un jour à le punir.",
-    "Il ne comprend pas ce qu’est la tablette. Il ignore aussi que la ruine contenait un journal, et le groupe peut le garder sans qu’il le remarque."
+    "Il a décidé de ne pas l’exécuter, et il sait que le Thalmor cherchera un jour à le punir.",
+    "Il ne sait pas à quoi serviront la tablette et le cristal. Il ignore aussi que la ruine contenait un journal. S’il tombe dessus en fouillant les sacs, il le repose, parce qu’on ne le lui a pas commandé."
   ],
   "useInPlay": [
-    "On peut négocier avec lui. Il accepte un faux cristal bien présenté, une copie de la tablette, de l’argent, et surtout il écoute quand on lui dit la vérité sur son client.",
-    "Il se retire à la moitié de sa Santé et emmène ses blessés avec lui.",
-    "Il prévient toujours avant de se battre. Il dit « Dommage » et tire son épée, ce qui laisse aux joueurs un instant pour réagir."
+    "Plus le groupe a été rapide au scénario 5, moins Cassian a eu le temps de réunir de monde. C’est l’Avance, le compteur des jours gagnés sur le Thalmor, qui dit combien d’hommes l’accompagnent.",
+    "On peut négocier avec lui. Il accepte un faux cristal bien présenté, une copie de la tablette, de l’argent, et surtout il écoute quand on lui dit la vérité sur son client. Il peut aussi abandonner son contrat contre un service qu’il réclamera plus tard.",
+    "Il prévient toujours avant de se battre. Il dit « Dommage » et tire son épée, ce qui laisse aux joueurs un instant pour réagir. Il se retire à la moitié de sa Santé et emmène ses blessés avec lui.",
+    "Si la guide Yara a été capturée, il la libère à la fin du scénario, quoi qu’il arrive."
   ],
   "hooks": [
-    "L’ordre qu’il porte est signé V. S., pour l’archimage Vaelion Sul, et se termine par « Le ciel n’attend pas les empires. » C’est une preuve qui aura du poids à la Cité impériale.",
-    "S’il survit, il revient au scénario 9, pendant la bataille du port d’Anvil. Il se bat aux côtés des personnages ou avec leurs ennemis, selon la façon dont ils l’ont traité."
+    "L’ordre qu’il porte est signé V. S., pour l’archimage Vaelion Sul, et se termine par « Le ciel n’attend pas les empires. » C’est une preuve qui aura du poids à la Cité impériale, au scénario 8.",
+    "Au scénario 9, s’il est l’ami du groupe, il est venu prévenir la milice d’Anvil de l’attaque et donne 1 point de Moral aux défenseurs. Si le groupe lui doit un service, il le réclame ici : il veut une place au bastion pour Tomas et Linneve, que le Thalmor recherche.",
+    "S’il en veut au groupe, il commande au scénario 9 la troupe chargée de voler la pierre d’éthérium. Le Thalmor a appris qu’il avait laissé vivre des témoins et menace de le pendre avec ses gens. On peut encore le faire changer de camp en promettant de les mettre à l’abri. S’il est mort, ou s’ils se sont quittés sans dette ni rancune, il n’est pas là.",
+    "Au scénario 15, s’il est vivant et du côté du groupe, il a ouvert une auberge avec Tomas et Linneve et refuse que les personnages paient."
   ],
   "connections": [
     {
       "slug": "inquisitor-syllandil",
       "relation": "employeur",
-      "note": "C’est lui qui l’a engagé et qui lui a remis l’ordre et la chevalière."
+      "note": "C’est cet inquisiteur du Thalmor qui l’a engagé et qui lui a remis l’ordre et la chevalière."
     },
     {
       "slug": "agent-vaelor",
       "relation": "intermédiaire",
-      "note": "Vaelor transmet les consignes et surveille les délais. Les deux hommes ne s’apprécient pas."
+      "note": "Vaelor lui transmet les consignes et surveille les délais. Les deux hommes ne s’apprécient pas."
     },
     {
       "slug": "archmage-vaelion-sul",
@@ -56,17 +59,17 @@
     {
       "slug": "mercenary-archer-tomas-rell",
       "relation": "le commande",
-      "note": "Il le commande depuis six ans et il s’en veut de lui cacher l’ordre de tuer les témoins."
+      "note": "Cet archer le suit depuis six ans. Cassian s’en veut de lui cacher l’ordre de tuer les témoins."
     },
     {
       "slug": "mercenary-mage-linneve",
       "relation": "la commande",
-      "note": "Il la commande, et c’est à elle qu’il demande conseil quand il hésite."
+      "note": "C’est la mage de l’équipe, et c’est à elle qu’il demande conseil quand il hésite."
     },
     {
       "slug": "guide-yara-stonepath",
       "relation": "peut la capturer",
-      "note": "S’il la capture, il veille à ce qu’elle mange et qu’elle ait chaud, tout en comptant sur elle pour faire céder le groupe."
+      "note": "S’il capture cette guide, il veille à ce qu’elle mange et qu’elle ait chaud, tout en comptant sur elle pour faire céder le groupe. Il la relâche ensuite, comme il l’avait promis."
     }
   ],
   "tags": [
@@ -86,6 +89,7 @@
   "scenarios": [
     "act-ii/city-of-paper-and-quiet-knives",
     "act-ii/courtesy-of-steel",
-    "act-iii/storm-over-cyrodiil"
+    "act-iii/storm-over-cyrodiil",
+    "act-iv/resolution-activation-or-failure"
   ]
 }

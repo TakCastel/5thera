@@ -11,7 +11,7 @@
     "act": "III",
     "location": "La cale sèche du bastion"
   },
-  "summary": "Lucan contrôle les pièces sur le chantier où les personnages font construire leur vaisseau, et il signe les bons. En secret, il travaille pour le Thalmor, le gouvernement des Hauts-Elfes, et il sabote le navire. Il avait onze ans quand leur armée a pillé la Cité impériale, et il en a retiré l’idée que chaque fois que l’Empire résiste, ce sont les pauvres qui paient. Il croit sincèrement que le Numidium, le géant de laiton du Thalmor, suivra le vaisseau dans le ciel et laissera Tamriel tranquille. Il abîme donc le navire par petites touches, une plaque décalée ou un signe magique tracé à l’envers, pour qu’il décolle normalement et se perde ensuite dans le Vide. Il aime bien les gens qui vont mourir à bord, et il dort mal.",
+  "summary": "Lucan contrôle les pièces sur le chantier où les personnages font construire leur vaisseau, au scénario 11, et il signe les bons. En secret, il travaille pour le Thalmor, le parti qui gouverne les Hauts-Elfes, et il sabote le navire. Il avait onze ans quand leur armée a pillé la Cité impériale, et il en a retiré l’idée que chaque fois que l’Empire résiste, ce sont les pauvres qui paient. Il croit sincèrement que le Numidium, le colosse d’airain du Thalmor, suivra le vaisseau dans le ciel et laissera Tamriel tranquille. Il abîme donc le navire par petites touches, une plaque décalée ou un signe magique tracé à l’envers, pour qu’il décolle normalement et se perde ensuite dans le Vide, l’espace qui sépare Nirn des lunes. Il aime bien les gens qui vont mourir à bord, et il dort mal.",
   "appearance": "C’est un homme d’une quarantaine d’années, de taille moyenne, au visage rond et avenant. Il est rasé de près, bien peigné, et sa chemise claire reste propre au milieu d’ouvriers couverts d’huile, ce dont tout le monde plaisante. Il est gaucher et le cache. Il signe de la main droite quand on le regarde, mais il attrape, range et trace les signes magiques de la gauche.",
   "personality": [
     "Serviable",
@@ -20,38 +20,41 @@
   ],
   "goals": [
     "Il veut que le vaisseau parte et ne revienne pas, sans que personne songe à chercher un coupable.",
-    "Une fois le navire en route, il compte retourner dans l’administration et y mener une vie tranquille."
+    "Il compte ensuite retourner dans l’administration et y mener une vie tranquille."
   ],
   "secrets": [
-    "Vaelor, l’agent du Thalmor qui suit les personnages depuis l’acte II, lui fournit les faux papiers, l’argent et les consignes.",
-    "Au scénario 8, c’est lui qui achetait la liste des visiteurs du palais au greffier Tullus Adrio. Il lui rendait les feuilles avec les fautes corrigées, et il a gardé cette manie sur le chantier.",
+    "Il désobéit à son propre chef. Vaelor lui a demandé d’abîmer le navire juste assez pour qu’il ne puisse pas repartir de la lune, parce que l’archimage Vaelion Sul a besoin du fragment d’éthérium qui voyage à bord. Lucan espère que le vaisseau n’arrivera jamais, et il ne l’a dit à personne.",
+    "Caeso l’a embauché à la Cité impériale sans lui donner l’adresse du bastion. Il vient de la découvrir et va la transmettre à Vaelor. Il ne sait toutefois que ce qui passe par le courrier du chantier : le voyage à Vilverin, pour lequel Caeso a écrit une lettre, mais rien du voyage au Marais noir, dont on ne parle qu’au groupe.",
+    "Avant d’entrer au chantier, au moment du scénario 8, c’est lui qui achetait la liste des visiteurs du palais au greffier Tullus Adrio. Il lui rendait les feuilles avec les fautes corrigées, et il a gardé cette manie.",
     "Il commet de temps en temps une petite erreur exprès, pour voir qui la remarque et donc qui surveille vraiment le travail.",
-    "Ses papiers parlent de l’Oiseau du soleil, le vaisseau de l’archimage Vaelion Sul, prêt à quitter Alinor pour la lune."
+    "Ses papiers parlent de l’Oiseau du soleil, le vaisseau de Vaelion Sul, qui doit quitter Alinor pour la lune."
   ],
   "useInPlay": [
     "Montrez-le aimable et utile dès la première visite du chantier, au scénario 11, pour que les joueurs l’aiment bien.",
     "Faites-lui attraper un objet de la main gauche devant eux, sans insister.",
-    "À chaque retour au chantier, les joueurs peuvent trouver un indice laissé par un gaucher. Il y en a trois, et deux suffisent pour savoir qu’on cherche une personne qui se sert de sa main gauche."
+    "À chaque retour au chantier, les joueurs peuvent trouver un indice laissé par un gaucher. Il y en a trois, et deux suffisent pour savoir qu’on cherche une personne qui se sert de sa main gauche.",
+    "Il n’a jamais pu approcher du fragment d’éthérium. Le coffret de plomb où on le range suit le groupe dans ses voyages, ou reste entre les mains de la magistère Calara."
   ],
   "hooks": [
     "S’il est pris, il montre ce qu’il a abîmé et le groupe répare une avarie. On apprend aussi que Vaelion Sul va partir pour Masser, la lune où se rendent les personnages.",
-    "S’il s’enfuit, on le retrouve à l’épilogue, devenu un fonctionnaire apprécié de tous."
+    "S’il n’est jamais découvert, l’artificier Helvion comprend tout pendant le décollage, au scénario 12, trop tard pour réparer.",
+    "S’il est libre au scénario 15, on le retrouve à l’épilogue, devenu un fonctionnaire apprécié de tous."
   ],
   "connections": [
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "l’a berné",
-      "note": "La veille du passage du groupe, Lucan est entré dans le dépôt de Vilverin avec un laissez-passer du bastion. Il a examiné la bride, l’une des pièces qui manquent au vaisseau."
+      "note": "Lucan a lu la lettre où Caeso demandait à Hestor d’ouvrir son dépôt au groupe, et il a prévenu Vaelor. Quelques jours avant l’arrivée des personnages, il est allé lui-même à Vilverin avec un laissez-passer du bastion, pour examiner la bride, l’une des pièces qui manquent au vaisseau."
     },
     {
       "slug": "aide-caeso-vibius",
       "relation": "recruté puis arrêté par lui",
-      "note": "Caeso a voulu vérifier ses références, mais c’est Lucan lui-même qui a répondu aux lettres. Il s’en veut beaucoup."
+      "note": "Caeso a voulu vérifier ses références avant de l’engager, mais c’est Lucan lui-même qui a répondu aux lettres. Quand il l’apprend, Caeso s’en veut beaucoup."
     },
     {
       "slug": "agent-vaelor",
       "relation": "informateur",
-      "note": "C’est à lui qu’il rend compte. Ils ne se sont vus qu’une fois, et tout le reste est passé par des lettres."
+      "note": "C’est à lui qu’il rend compte. Vaelor lui fournit les faux papiers, l’argent et les consignes. Ils ne se sont vus qu’une fois, et tout le reste est passé par des lettres."
     },
     {
       "slug": "master-artificer-helvion-sarn",

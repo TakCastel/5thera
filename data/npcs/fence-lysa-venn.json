@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Grande ville (arrière du marché)"
   },
-  "summary": "Lysa achète ce qui a été volé, tout de suite et à moitié prix, dans une boutique où elle prétend vendre de la vaisselle. Elle a grandi dans la rue derrière et n’a jamais eu envie d’en partir. Depuis quelque temps, un agent du Thalmor, Vaelor, la paie aussi pour décrire les voyageurs, et cela rapporte davantage que la vaisselle. Elle commence pourtant à avoir peur de lui. Elle voudrait arrêter et n’ose pas le lui dire.",
+  "summary": "Lysa est receleuse dans la grande ville de l’acte II. Elle achète ce qui a été volé, tout de suite et à moitié prix, dans une boutique où elle prétend vendre de la vaisselle. Elle a grandi dans la rue derrière et n’a jamais eu envie d’en partir. Depuis quelque temps, Vaelor, un agent du Thalmor, la paie aussi pour décrire les voyageurs, et cela rapporte davantage que la vaisselle. Elle commence pourtant à avoir peur de lui. Elle voudrait arrêter et n’ose pas le lui dire. Au scénario 4, le groupe peut venir chez elle pour vendre un objet ou acheter du matériel, et elle le décrira à Vaelor.",
   "appearance": "C’est une petite Bretonne vive d’une quarantaine d’années, qui ne reste jamais longtemps assise. Elle porte un manteau à grandes poches et des bagues qui valent plus cher qu’elles n’en ont l’air. Elle a les cheveux roux serrés dans des épingles, des yeux clairs, et elle surveille la rue par-dessus l’épaule de ses clients.",
   "voix": "Elle est familière et rapide, et elle appelle tout le monde « mon cœur ». « Oh, mon cœur, à ce prix-là je ferme demain. Allez, montre voir le manche. » Son premier prix n’est jamais le bon, et elle s’étonne quand on l’accepte.",
   "personality": [
@@ -26,11 +26,11 @@
   ],
   "secrets": [
     "Elle vend la description des voyageurs quand on lui en offre un bon prix.",
-    "Elle sait qui achète la ferraille dwemer en gros, et à quelle adresse on la livre."
+    "Elle sait qui achète les pièces dwemers en gros, et à quelle adresse on les livre."
   ],
   "useInPlay": [
     "Grâce à elle, le groupe trouve de l’argent rapidement, mais elle retient les visages et les décrira au Thalmor.",
-    "Quand l’Attention, le compteur qui mesure ce que le Thalmor sait du groupe, arrive à 3, c’est elle qui a parlé. Les personnages peuvent aller lui demander des comptes, ou la payer plus cher pour qu’elle donne une fausse description."
+    "L’Attention est le compteur qui mesure ce que le Thalmor sait du groupe. Quand elle arrive à 3, c’est Lysa qui a parlé. Les personnages peuvent aller lui demander des comptes, ou la payer plus cher que Vaelor pour qu’elle donne une fausse description."
   ],
   "hooks": [
     "Elle offre un meilleur prix à ceux qui iraient chercher pour elle un paquet dans une réserve fermée.",
@@ -40,12 +40,12 @@
     {
       "slug": "agent-vaelor",
       "relation": "lui vend des descriptions",
-      "note": "Elle lui vend des descriptions, et elle aimerait bien qu’il cesse de venir."
+      "note": "Elle lui vend la description des voyageurs, et elle aimerait bien qu’il cesse de venir."
     },
     {
       "slug": "bandit-captain-ronvek",
       "relation": "lui achète son butin",
-      "note": "Elle lui achète son butin et ne lui demande jamais d’où il vient."
+      "note": "Elle achète ce que ce pillard a volé dans les campagnes et ne lui demande jamais d’où cela vient."
     }
   ],
   "scenarios": [

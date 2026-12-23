@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Porte de la grande ville (Haltevoie ou Sentinelle)"
   },
-  "summary": "Oren tient le registre de la porte depuis onze ans. On lui avait promis un poste au palais, et il n’en a plus jamais entendu parler. Il s’ennuie, il est mal payé, et il a découvert que son registre pouvait lui rapporter un peu d’argent et beaucoup de considération. Peu lui importe ce que les gens ont fait avant d’arriver, du moment que sa page est propre. Il garde cependant une copie de tout, pour la vendre à ceux que cela intéresse.",
+  "summary": "Oren tient depuis onze ans le registre de la porte par laquelle on entre dans la grande ville de l’acte II. On lui avait promis un poste au palais, et il n’en a plus jamais entendu parler. Il s’ennuie, il est mal payé, et il a découvert que son registre pouvait lui rapporter un peu d’argent et beaucoup de considération. Peu lui importe ce que les gens ont fait avant d’arriver, du moment que sa page est propre. Au scénario 4, il est la première personne à qui le groupe doit mentir, parce que les personnages sont recherchés et ne peuvent pas donner leur vrai nom. Il garde une copie de tout ce qu’il écrit, pour la vendre à ceux que cela intéresse.",
   "appearance": "C’est un Impérial d’une quarantaine d’années, au teint pâle, assis derrière une table trop basse pour lui. Il a retroussé ses manches et ses doigts sont noirs d’encre jusqu’à la deuxième phalange. Il a le crâne dégarni et des poches sous les yeux, et il ne regarde vraiment les gens que lorsqu’ils hésitent.",
   "voix": "Il parle d’une voix monotone, en écrivant, et pose les mêmes questions cent fois par jour. « Nom, métier, motif de la visite. Plus fort, s’il vous plaît. » Il s’anime dès qu’on discute son autorité ou qu’on se contredit.",
   "personality": [
@@ -29,23 +29,23 @@
     "Il se souvient des visages beaucoup mieux qu’il ne le prétend."
   ],
   "useInPlay": [
-    "C’est la première conversation délicate de la ville, avec un test de Discours DD 11.",
+    "C’est la première conversation délicate de la ville, avec un test de Discours DD 11. À Haltevoie, les faux papiers préparés par Riven Sloane donnent +2.",
     "Si on le paie pour corriger une ligne, l’Attention, le compteur qui mesure ce que le Thalmor sait du groupe, baisse de 1, une seule fois."
   ],
   "hooks": [
-    "Sa copie de la vraie page est à vendre, et il la céderait aussi bien aux personnages qu’à Vaelor, l’agent du Thalmor qui les cherche.",
+    "Sa copie de la vraie page est à vendre. Il la céderait aussi bien aux personnages qu’à Vaelor, l’agent du Thalmor qui les cherche.",
     "Il a arraché une page de son registre contre de l’argent. Si les personnages le découvrent, ils peuvent menacer de le dénoncer pour obtenir son aide."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "l’informe sans le savoir",
-      "note": "Il répond à ses « questions de routine » sur les nouveaux venus, sans savoir à qui il parle."
+      "note": "Il répond à ses « questions de routine » sur les nouveaux venus, sans savoir qu’il renseigne le Thalmor."
     },
     {
       "slug": "tavern-runner-pip",
       "relation": "laisse passer",
-      "note": "Il laisse passer le garçon sans l’inscrire. Pip sait combien il demande pour falsifier une ligne et le répète à tout le monde."
+      "note": "Il laisse passer ce jeune coursier sans l’inscrire. Pip sait combien il demande pour falsifier une ligne et le répète à tout le monde."
     }
   ],
   "scenarios": [

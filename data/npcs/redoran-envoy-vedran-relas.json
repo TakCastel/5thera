@@ -12,7 +12,7 @@
     "act": "III",
     "location": "Cité impériale, délégations étrangères"
   },
-  "summary": "Vedran est l’envoyé de la maison Redoran à la Cité impériale. C’est l’une des grandes familles qui gouvernent Morrowind, le pays des Elfes noirs. Il y a là-bas beaucoup de ruines des Dwemers, le peuple d’ingénieurs disparu, et Vedran est convaincu que cet héritage appartient d’abord à son pays. Il peut offrir au groupe des spécialistes, des passeurs et un lieu sûr pour construire son vaisseau. Il tient toujours sa parole et attend la même chose des autres. Ce qu’il cache, c’est qu’il risque de perdre son poste. Les anciens de sa Maison lui ont donné une dernière chance de rapporter quelque chose d’utile, et il a une fille à qui il voudrait laisser un nom respecté.",
+  "summary": "Vedran est l’envoyé de la maison Redoran à la Cité impériale. C’est l’une des grandes familles qui gouvernent Morrowind, le pays des Elfes noirs. Il y a là-bas beaucoup de ruines des Dwemers, le peuple d’ingénieurs disparu, et Vedran est convaincu que cet héritage appartient d’abord à son pays. Le groupe le rencontre au scénario 8, où il fait partie des cinq puissants prêts à l’aider. Il offre des spécialistes, des passeurs et un lieu sûr pour construire le vaisseau. Il tient toujours sa parole et attend la même chose des autres. Il cache qu’il risque de perdre son poste : les anciens de sa Maison lui ont donné une dernière chance de rapporter quelque chose d’utile, et il a une fille à qui il voudrait laisser un nom respecté. S’il s’est allié au groupe et qu’il l’est resté, il embarque avec lui pour Masser au scénario 12.",
   "appearance": "Vedran est un Elfe noir d’âge mûr, sec et de haute taille. Il porte un manteau de voyage en cuir sur une tunique de soie sombre, et une chevalière aux armes de sa Maison. Une vieille brûlure lui marque la joue gauche. Il se tient très droit, même assis, et penche un peu la tête pour écouter.",
   "voix": "Il a la voix grave et prend le temps de finir ses phrases. Il est cérémonieux au début, puis plus simple quand il se sent en confiance. « Je vous remercie de me recevoir. Je peux garder mon manteau ? Il fait toujours froid dans cette ville. »",
   "personality": [
@@ -22,8 +22,8 @@
   ],
   "goals": [
     "Il veut que sa Maison retrouve l’importance qu’elle a perdue.",
-    "Il compte rapporter en Morrowind les restes du Numidium, le géant de laiton des Dwemers, une fois qu’on l’aura arrêté.",
-    "Il refuse que l’Empire garde pour lui seul tout ce que les Dwemers ont laissé."
+    "Il refuse que l’Empire garde pour lui seul tout ce que les Dwemers ont laissé, et il ne veut pas que le Thalmor soit seul sur la lune.",
+    "À partir du scénario 10, quand on sait que le Numidium marche, il compte rapporter en Morrowind les restes de ce colosse d’airain, une fois qu’on l’aura arrêté."
   ],
   "secrets": [
     "Ses passeurs font déjà sortir de l’Empire des pièces de machines dwemers, par la ville de Cheydinhal. Ils les déclarent à la douane comme de la ferraille.",
@@ -31,17 +31,19 @@
   ],
   "useInPlay": [
     "Au scénario 8, il demande une copie complète du journal des Dwemers. Il offre des spécialistes, des passeurs et un comptoir près de Cheydinhal. Il rompt l’accord si la copie est incomplète ou falsifiée.",
-    "Il est le premier à comprendre que les pièces achetées par le Thalmor sont des articulations, et qu’on construit un géant de métal à Alinor. Servez-vous de lui si les joueurs ne le devinent pas."
+    "Il est le premier à comprendre que les pièces achetées par le Thalmor sont des articulations, et qu’on construit un géant de métal à Alinor. Servez-vous de lui si les joueurs ne le devinent pas.",
+    "Au scénario 13, il perd pied sur Masser et dérive au-dessus du vide. Si personne ne l’aide, il meurt en lançant sa chevalière au groupe. S’il est sauvé, il occupe un garde de Vaelion pendant le combat du scénario 14."
   ],
   "hooks": [
-    "S’il découvre qu’il manque une page à la copie qu’on lui a donnée, il en demande la raison devant tout le monde, très poliment et très fermement.",
-    "Il connaît quelqu’un qui a vu la jambe du géant traverser le brouillard et qui n’en dort plus. Il peut organiser une rencontre."
+    "S’il découvre qu’il manque une page à la copie qu’on lui a donnée, il en demande la raison devant tout le monde au scénario 10, très poliment et très fermement.",
+    "Il connaît quelqu’un qui a vu un bras de géant dans la brume, près de Rimmen, et qui n’en dort plus. Il peut organiser une rencontre au scénario 8.",
+    "Au scénario 15, si le groupe l’a sauvé sur Masser, il accepte de s’asseoir pour toujours dans le siège du Pylône. S’il est mort, quelqu’un doit rapporter sa chevalière à sa fille."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
       "relation": "adversaire courtois",
-      "note": "Ils se respectent. Mais il a besoin d’une copie du journal dwemer, et elle a promis d’arrêter le groupe s’il la lui donne."
+      "note": "Ils se respectent. Mais il a besoin d’une copie du journal dwemer, et cette légate a promis d’arrêter le groupe s’il la lui donne."
     },
     {
       "slug": "guide-yara-stonepath",

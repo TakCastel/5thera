@@ -1,5 +1,7 @@
+import type { Metadata } from 'next'
 import { Adversaires } from '@/components/Adversaires'
 import { ALire } from '@/components/ALire'
+import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
 import { EnJeu } from '@/components/EnJeu'
@@ -7,350 +9,712 @@ import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPage } from '@/components/ScenarioPage'
 
-export const metadata = { title: 'Tempête sur Cyrodiil' }
+export const metadata: Metadata = { title: 'Tempête sur Cyrodiil' }
 
 export default function Page() {
   return (
     <ScenarioPage id="act-iii/storm-over-cyrodiil">
       <BookSection title="L’essentiel">
         <p>
-          Les personnages sont à Anvil, un port de la côte ouest de Cyrodiil. Ils viennent y chercher une grosse
-          pierre d’éthérium, un cristal bleu chargé d’énergie, qui servira de cœur au vaisseau volant que leurs
-          alliés sont en train de construire. Cette pierre est dans une caisse, enfermée dans l’entrepôt numéro
-          7. Ils attendent depuis trois jours qu’on leur ouvre la porte.
+          Les personnages arrivent à Anvil, un port de la côte ouest de l’Empire. Ils viennent y chercher une grosse
+          pierre d’éthérium, un cristal bleu chargé d’énergie, parce que leurs alliés construisent un vaisseau volant et
+          que ce vaisseau ne peut pas décoller sans elle. La pierre est enfermée dans l’entrepôt numéro 7, et on leur
+          demande d’attendre trois jours avant de leur ouvrir la porte.
         </p>
         <p>
-          Le quatrième matin, la flotte du Domaine aldmeri, le pays des Hauts-Elfes, attaque la ville. C’est le
-          début d’une nouvelle guerre contre l’Empire. Les personnages aident à défendre le port et comprennent
-          peu à peu que cette bataille est une diversion, car le Thalmor, qui gouverne le Domaine, est venu
-          voler la même pierre qu’eux.
+          Le matin du quatrième jour, la flotte du Domaine aldmeri, le pays des Hauts-Elfes, attaque la ville. Les
+          personnages peuvent aider les miliciens à tenir le port pendant que les familles se mettent à l’abri. Mais le
+          Thalmor, qui gouverne le Domaine, profite aussi de la bataille pour envoyer quelques hommes voler la pierre.
         </p>
         <p>
-          Au plus fort des combats, ils devront choisir entre empêcher ce vol et sauver quarante habitants
-          enfermés dans un bâtiment en feu. Quoi qu’ils choisissent, ils repartiront avec la pierre, mais elle
-          sera peut-être abîmée, et des gens seront peut-être morts.
+          Au plus fort des combats, quarante habitants se retrouvent coincés dans un bâtiment en feu au moment même où la
+          pierre s’en va vers la mer. Tout le scénario mène à ce choix : sauver les gens ou sauver la pierre. Quoi que le
+          groupe décide, il repartira avec elle. En revanche, elle sera peut-être abîmée, et il y aura peut-être des morts
+          qu’il connaissait par leur nom.
         </p>
       </BookSection>
 
-      <BookSection title="Le quatrième matin">
+      <BookSection title="Un port au bord de la guerre">
         <p>
-          Le choix entre la pierre et les habitants est le moment le plus important de la séance, et tout le
-          reste sert à le préparer. Pour qu’il soit difficile, il faut que les joueurs connaissent ces habitants
-          par leur nom avant que le feu ne prenne. Ne passez donc pas trop vite sur la première partie, celle où
-          il ne se passe presque rien.
+          Commençons par la pierre, car c’est elle qui attire tout le monde ici. Elle appartenait au Thalmor, qui l’envoyait
+          à Alinor, sa capitale, avec de faux papiers. Le mois dernier, la douane d’Anvil a saisi la caisse sans savoir ce
+          qu’elle contenait. Au scénario 8, les personnages en ont retrouvé la trace dans les registres impériaux. Un
+          greffier du palais avait vendu la même page au Thalmor, qui sait donc maintenant dans quel entrepôt elle se
+          trouve.
         </p>
         <p>
-          La même attaque a lieu au même moment sur la côte de Hauteroche, une autre province de l’Empire, au
-          nord-ouest. Aucun renfort n’arrivera avant le soir.
+          Voici ce que vous êtes seul à savoir. L’archimage <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, le grand
+          adversaire de la campagne, possède lui aussi un navire capable d’aller jusqu’à Masser, la grande lune rouge. Il
+          voulait cette pierre pour le faire voler. S’il ne l’a pas, il devra porter son navire avec sa propre magie, ce qui
+          l’épuisera. Les joueurs le découvriront au scénario 11 ou au scénario 13.
         </p>
         <p>
-          Voici comment le port est disposé, car vos joueurs vont beaucoup courir d’un endroit à l’autre. La mer
-          est à l’ouest. Un long quai va du nord au sud. L’entrepôt numéro 7 se trouve à son extrémité nord. À
-          son extrémité sud, il y a la halle aux filets, un grand hangar en bois, et juste après la porte du
-          port, qui sépare le quai de la plage. En face du quai, une digue de pierre part de la plage, remonte
-          vers le nord et ferme le bassin. Les bateaux passent entre le bout de la digue et le rivage, tout près
-          de l’entrepôt : on appelle ce passage la passe. Derrière le quai, vers l’est, s’étendent les rues du
-          quartier du port, puis les remparts de la ville. Des familles entières habitent dans ce quartier, en
-          dehors des remparts.
-        </p>
-      </BookSection>
-
-      <BookSection title="Trois jours à attendre">
-        <p>
-          Racontez rapidement les trois journées d’attente. L’entrepôt est gardé et il faut une autorisation
-          pour l’ouvrir. Si le groupe a des papiers fournis par l’un de ses alliés du scénario 8, la légate Serena Aquilios ou le conseiller Daro par exemple, on lui promet d’ouvrir le quatrième jour, quand la confirmation arrivera de la capitale. S’il est venu sans allié et sous un faux nom, on refuse. Il lui reste à chercher un moyen d’entrer, et l’un d’eux est donné plus bas, dans « La dernière soirée ».
+          Il a une seconde raison d’attaquer. Sur la côte d’Alinor, ses ouvriers finissent d’assembler une machine de
+          guerre géante, et il veut que l’Empire regarde ailleurs pendant ce temps. Sa flotte a donc frappé les ports de
+          Hauteroche, au nord-ouest, il y a trois jours. Une partie de la Légion est déjà partie les secourir, si bien
+          qu’Anvil devra se défendre presque seule.
         </p>
         <p>
-          C’est le <Pnj slug="captain-olvar-reet">capitaine Olvar Reet</Pnj>, le commandant du port, qui leur
-          répond. C’est un homme épais d’une cinquantaine d’années, à la barbe grise et aux yeux rougis, qui
-          dort trois heures par nuit. La capitale lui a ordonné de protéger cet entrepôt avant tout le reste,
-          alors qu’il manque déjà de soldats pour protéger les habitants. On ne lui a pas dit pourquoi. Cela le
-          met en colère contre tous ceux qui lui parlent de cette caisse.
+          Prenez maintenant une minute pour repérer les lieux, parce que vos joueurs vont beaucoup courir de l’un à
+          l’autre. La mer est à l’ouest. Un quai de deux cents pas suit le rivage du nord au sud. L’entrepôt numéro 7 est
+          tout au nord du quai. La halle aux filets, un grand hangar en bois, est tout au sud, et juste après elle se dresse
+          la porte du port, qui sépare le quai de la plage.
         </p>
         <p>
-          La <Pnj slug="sergeant-dalia-cassia">sergente Dalia Cassia</Pnj> dirige l’escouade du port, une
-          vingtaine de miliciens. C’est elle qui gardait la salle des casiers du fort Brisegrès, la prison dont
-          les personnages se sont évadés au scénario 1. Elle leur avait alors demandé de l’aider à porter deux
-          soldats blessés. Dès le premier soir, elle vient s’asseoir à leur table pour leur en donner des
-          nouvelles. S’ils l’avaient aidée, les deux garçons sont vivants. S’ils avaient refusé, l’un des deux
-          est mort sur la route, elle l’a enterré elle-même, et elle ne fera pas semblant de l’avoir oublié.
+          En face du quai, une digue de pierre part de la plage, remonte vers le nord et ferme le bassin où sont amarrés les
+          bateaux de pêche. Pour gagner la mer, un bateau doit passer entre le bout de la digue et le rivage, tout près de
+          l’entrepôt. On appelle ce passage la passe. De l’autre côté du quai, vers l’est, s’étendent les ruelles du
+          quartier du port, puis les remparts de la ville. Des familles entières vivent dans ce quartier, du mauvais côté
+          des remparts.
         </p>
         <p>
-          Si Dalia est morte à l’acte I, donnez son rôle au caporal Tarn, un pêcheur engagé dans la milice
-          depuis un mois, qui n’a jamais tiré l’épée ailleurs que dans la cour de la caserne.
-        </p>
-        <p>
-          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> peut également reparaître. C’est le
-          mercenaire que le Thalmor avait payé, au scénario 7, pour prendre leurs trouvailles aux personnages.
-          S’il les a quittés en bons termes, il vient se battre à leurs côtés le jour de l’attaque, et
-          l’escouade commencera la bataille avec 1 point de Moral de plus. Le Moral est un compteur qui mesure le courage des miliciens, et vous vous en servirez pendant l’assaut. S’il leur en veut, il travaille
-          toujours pour le Thalmor, et c’est lui qui commandera la petite troupe chargée de voler la caisse. On
-          pourra encore le convaincre de changer de camp en lui offrant mieux.
-        </p>
-        <p>
-          Enfin, certains groupes ont perdu au scénario 7 leur fragment d’éthérium, le petit cristal trouvé dans
-          la ruine de l’Airain creux, qui doit servir de clé une fois sur la lune. C’est le moment de le leur
-          rendre. Le chef de la troupe qui vise l’entrepôt, quel qu’il soit, porte ce fragment autour du cou,
-          dans un étui de plomb. Il s’en sert pour trouver la bonne caisse, car deux morceaux d’éthérium se
-          mettent à vibrer quand ils sont proches l’un de l’autre.
-        </p>
-
-        <BookHeading>La dernière soirée</BookHeading>
-        <p>
-          Jouez la veille de l’attaque, au soir, à l’auberge où loge le groupe, à deux rues du quai. L’un des
-          personnages aide les miliciens à empiler des sacs de sable, un autre perd aux dés contre eux.
-          Faites-leur surtout rencontrer Odalie, une vieille femme qui répare les filets de tout le quartier et
-          qui élève seule son petit-fils Nilo. Ce sont eux qui seront enfermés dans le bâtiment en feu le
-          lendemain. Le garçon a sept ans, il vient d’apprendre à compter et il compte tout ce qu’il voit. Il
-          s’est attaché au plus grand des personnages et ne le quitte plus.
-        </p>
-        <p>« Tu es déjà monté sur un bateau de guerre ? » demande Nilo.</p>
-        <p>« Laisse-les manger », dit Odalie.</p>
-        <p>« Mais il a dit qu’il me raconterait comment il s’est échappé de la prison. Hier, il l’a dit. »</p>
-        <p>
-          « Eh bien, il te racontera demain. Demain, tu te lèves tôt avec moi pour réparer les filets, alors tu
-          montes te coucher. »
-        </p>
-        <p>
-          Le personnage n’a peut-être jamais rien promis à Nilo. Demandez au joueur s’il lui raconte l’évasion
-          maintenant ou s’il laisse Odalie remettre cela au lendemain.
-        </p>
-        <p>
-          Plus tard, le capitaine Olvar étale une carte sur un tonneau et demande sincèrement au groupe ce qu’il
-          pense de ses défenses. Il y a deux points faibles. La porte du port a deux battants, et l’un d’eux ne
-          se ferme plus, parce qu’une charrette de sel est coincée devant et que personne n’arrive à la
-          déplacer. Quant à la digue, elle est presque sans surveillance. Si un joueur lui donne un bon conseil
-          sur l’un de ces points, Olvar le suit et l’escouade gagnera 1 point de Moral pour la bataille.
-        </p>
-        <p>
-          Si les joueurs n’ont pas envie d’attendre l’autorisation, ils peuvent entrer dans l’entrepôt cette
-          nuit-là, avec un test de Crochetage DD 14. Ils reconnaissent la bonne caisse sans difficulté, parce
-          que les clous du bâtiment vibrent quand on approche d’elle. Ils ont alors la pierre avant tout le
-          monde. Le lendemain, le Thalmor trouvera l’entrepôt vide et prendra les habitants en otage pour la
-          récupérer. Cette variante est expliquée plus loin, dans « La halle aux filets ».
+          Pour défendre tout cela, le port dispose de cinquante légionnaires et d’une centaine de miliciens, c’est-à-dire
+          des boulangers et des marins à qui l’on a donné une pique. Vingt de ces miliciens forment l’escouade de la porte.
+          Ce sont eux que les personnages auront à leurs côtés.
         </p>
       </BookSection>
 
-      <BookSection title="La brume se lève">
+      <BookSection title="Trois jours devant l’entrepôt numéro 7">
+        <p>
+          Le groupe arrive à Anvil après huit jours de route depuis la Cité impériale. Racontez rapidement ses trois
+          journées d’attente, puis jouez pour de bon la dernière soirée. Il ne s’y passe presque rien de grave, et vous
+          serez tenté d’aller plus vite. Gardez pourtant ce moment, car le choix du lendemain n’aura de poids que si les
+          joueurs connaissent les gens du quartier.
+        </p>
+
+        <BookHeading>Le refus du capitaine Olvar</BookHeading>
+        <p>
+          Pour voir la caisse, il faut s’adresser au <Pnj slug="captain-olvar-reet">capitaine Olvar Reet</Pnj>, le
+          commandant du port. C’est un homme épais d’une cinquantaine d’années, à la barbe grise, qui porte un manteau de
+          pêcheur par-dessus sa cuirasse. Il a les yeux rouges parce qu’il dort trois heures par nuit. La semaine dernière,
+          la légate Serena Aquilios lui a ordonné de protéger l’entrepôt numéro 7 avant tout le reste. Elle n’a pas osé
+          écrire pourquoi. Or il manque déjà d’hommes pour protéger les habitants, alors la moindre question sur cette
+          caisse le met en colère.
+        </p>
+        <p>
+          « J’ai trois cents familles dans ce quartier et on me fait garder une boîte, dit-il. Je ne sais pas ce qu’il y a
+          dedans. Si vous le savez, ne me le dites pas, je serais capable de la jeter à l’eau. L’assistant de la légate arrive
+          dans trois jours avec l’ordre de l’ouvrir. Vous verrez ça avec lui. »
+        </p>
+        <p>
+          Demandez aux joueurs quel papier ils lui montrent, car il dépend de l’allié qu’ils ont choisi au scénario 8. La
+          légate Serena leur a signé un laissez-passer de la Légion. Le conseiller Daro leur a remis un ordre scellé, et la
+          magistère Calara une réquisition du Synode, la grande assemblée de mages. L’envoyé Vedran a rédigé une
+          réclamation au nom de Morrowind, qui embarrasse beaucoup Olvar. L’espionne Silene leur a fabriqué un faux ordre
+          très bien imité. Dans tous ces cas, le capitaine range le papier et leur promet la caisse pour le quatrième
+          matin, dès que l’assistant de Serena l’aura confirmé.
+        </p>
+        <p>
+          Si les personnages ont refusé tous les alliés, ils sont ici sous un faux nom et sans papiers. Olvar leur répond
+          que la caisse partira vers la capitale le quatrième matin et que cela ne les regarde pas. Ils devront donc la
+          voler avant, ou profiter d’une occasion.
+        </p>
+        <p>
+          Le Thalmor a des yeux sur le port, et il apprend lui aussi que l’entrepôt s’ouvrira ce jour-là. La flotte était
+          prête depuis des semaines. C’est cette nouvelle qui lui fait choisir le quatrième matin pour attaquer.
+        </p>
+
+        <BookHeading>Vieilles connaissances sur les quais</BookHeading>
+        <p>
+          Dès le premier soir, la <Pnj slug="sergeant-dalia-cassia">sergente Dalia Cassia</Pnj> vient s’asseoir à la table
+          du groupe. Les personnages l’ont peut-être croisée au scénario 1 : elle gardait la salle des casiers du fort
+          Brisegrès, la prison dont ils se sont évadés, et elle cherchait de l’aide pour porter deux soldats blessés. Après
+          la chute du fort, la Légion l’a envoyée ici avec les autres survivants. C’est elle qui commande l’escouade de la
+          porte.
+        </p>
+        <p>
+          Elle leur donne des nouvelles de ses deux blessés. S’ils l’avaient aidée, les deux garçons sont vivants, et l’un
+          d’eux vient d’avoir une fille. S’ils avaient refusé, l’un des deux est mort sur la route. Elle l’a enterré
+          elle-même et elle ne fera pas semblant de l’avoir oublié. S’ils n’étaient jamais passés par les casiers, elle les
+          reconnaît quand même, parce qu’elle tenait le registre des prisonniers. Dans ce cas aussi, elle a perdu l’un de
+          ses hommes, et elle leur demande simplement comment ils ont réussi à sortir.
+        </p>
+        <p>
+          Si Dalia est morte pendant l’acte I, confiez son rôle au caporal Tarn dans tout le scénario. C’est un pêcheur
+          engagé dans la milice depuis un mois, qui n’a jamais tiré l’épée ailleurs que dans la cour de la caserne.
+        </p>
+        <p>
+          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> peut lui aussi reparaître. Au scénario 7, ce capitaine
+          mercenaire les attendait à la sortie de la ruine de l’Airain creux, payé par le Thalmor pour leur prendre leurs
+          trouvailles. Il avait aussi l’ordre de tuer tous les témoins, et il a désobéi. Le Thalmor l’a appris et le
+          recherche. Son camp dépend de la façon dont le groupe l’a traité.
+        </p>
+        <p>
+          Si on l’a épargné, si on lui a dit la vérité sur son client ou si l’on a passé un marché honnête avec lui, il est
+          à l’auberge. Il cherche un bateau pour mettre à l’abri Tomas et Linneve, l’archer et la mage de sa compagnie. Il
+          demande aux personnages de leur trouver plutôt une place au bastion, la forteresse où se construit leur vaisseau.
+          S’ils lui devaient un service depuis le scénario 7, c’est celui-là qu’il réclame. S’ils acceptent, il se battra
+          avec l’escouade le lendemain et les miliciens auront plus de courage. S’ils refusent, il embarque ses gens dans la
+          nuit et on ne le revoit plus.
+        </p>
+        <p>
+          Si le groupe l’a humilié, il est dans l’autre camp et vous ne le montrez pas encore. L’inquisiteur Syllandil, son
+          ancien employeur au Thalmor, lui a promis d’oublier sa désobéissance s’il rapporte la caisse. S’il échoue, on le
+          pendra avec Tomas et Linneve. Il commandera donc les voleurs de la pierre. Enfin, si Cassian est mort, ou si les
+          deux groupes se sont quittés sans dette ni rancune, il n’est pas à Anvil.
+        </p>
+
+        <BookHeading>L’histoire promise à Nilo</BookHeading>
+        <p>
+          Jouez maintenant la dernière soirée, la veille de l’attaque. Le groupe loge dans une auberge du quartier, à deux
+          rues du quai, et la moitié du port y dîne. Demandez à chaque joueur ce que fait son personnage. L’un peut aider
+          les miliciens à empiler des sacs de sable devant la porte du port, un autre peut perdre aux dés contre eux.
+        </p>
+        <p>
+          Présentez-leur alors Odalie, une vieille femme qui répare les filets de tout le quartier, et son petit-fils Nilo,
+          qu’elle élève seule. Ce sont eux qui seront enfermés dans la halle en feu le lendemain. Le garçon a sept ans. Il
+          vient d’apprendre à compter et il compte tout ce qu’il voit. Depuis trois jours, il suit partout le plus grand des
+          personnages, et ce soir il s’est installé sur le banc à côté de lui pour lui réclamer une histoire.
+        </p>
+        <p>
+          « Hier, tu as dit que tu me raconterais comment tu t’es échappé de la prison », dit Nilo.
+        </p>
+        <p>« Laisse-le manger », dit Odalie.</p>
+        <p>« Mais il l’a dit. Il y avait combien de gardes ? »</p>
+        <p>
+          « Il te le racontera demain. Demain, tu te lèves tôt pour m’aider avec les filets, alors tu montes te coucher. »
+        </p>
+        <p>
+          Demandez au joueur ce que fait son personnage. S’il commence l’histoire, laissez-le raconter quelques minutes
+          l’évasion du scénario 1 à sa façon. Nilo s’endort avant la fin et il en réclamera la suite. S’il la remet au
+          lendemain, l’enfant lui fait promettre.
+        </p>
+
+        <BookHeading>Une carte sur un tonneau</BookHeading>
+        <p>
+          Plus tard dans la soirée, le capitaine Olvar étale un plan du port sur un tonneau. Il ne croit pas aux promesses
+          de paix des Hauts-Elfes, et des pêcheurs ont aperçu des voiles au large. Comme les personnages se sont déjà battus
+          contre le Thalmor, il leur demande sincèrement ce qu’ils pensent de ses défenses.
+        </p>
+        <p>
+          Il y a deux points faibles à trouver. D’abord, l’un des deux battants de la porte du port ne se ferme plus, parce
+          qu’une charrette de sel s’est coincée devant et que personne n’arrive à la déplacer. Ensuite, la digue est presque
+          sans surveillance, alors qu’un ennemi installé là-bas pourrait tirer sur tout le quai.
+        </p>
+        <p>
+          Si un joueur propose quelque chose d’utile sur l’un de ces points, Olvar le fait dans la nuit. Il utilise les sacs
+          de sel de la charrette pour monter une vraie barricade, ou il envoie quelques guetteurs sur la digue. Ces hommes
+          ne pourront pas arrêter l’ennemi, mais ils allumeront un feu à temps pour que chacun soit à son poste. Dans les
+          deux cas, l’escouade commencera la bataille mieux préparée et gagnera 1 point de Moral. Le Moral est le compteur
+          qui mesure son courage, et vous le découvrirez au moment de l’assaut.
+        </p>
+
+        <BookHeading>Cambriolage au clair de lune</BookHeading>
+        <p>
+          Certains groupes n’auront pas envie d’attendre l’autorisation, et ceux qui n’ont pas de papiers n’ont guère
+          d’autre solution. Ils peuvent entrer dans l’entrepôt cette nuit-là. Deux légionnaires en font le tour, et il
+          suffit de crocheter la serrure pendant qu’ils passent derrière (Crochetage DD 14). À l’intérieur, on trouve la
+          bonne caisse sans la chercher, parce que les clous des planches se mettent à vibrer quand on s’approche d’elle. La
+          pierre est grosse comme un tonnelet et il faut être deux pour la porter.
+        </p>
+        <p>
+          Si le test est raté de 1 à 4 points, ils ont la pierre, mais la serrure est forcée et Olvar saura au matin qu’on
+          l’a volé. S’il est raté de plus, les gardes donnent l’alerte et la caisse reste où elle est.
+        </p>
+        <p>
+          Réussir ce vol change beaucoup la journée du lendemain, car le Thalmor trouvera l’entrepôt vide. Vous verrez
+          comment il réagit dans « Marché devant les flammes ».
+        </p>
+      </BookSection>
+
+      <BookSection title="Des voiles dans la brume">
+        <p>
+          C’est l’aube du quatrième jour, celui où l’entrepôt doit s’ouvrir. Lisez ce texte pendant que les personnages
+          prennent leur petit déjeuner sur le quai, avec Odalie et Nilo qu’ils ont quittés la veille au soir.
+        </p>
         <ALire>
           <p>
-            Vous avez pris vos habitudes ici. Le pain arrive avant l’aube, on descend le manger sur les marches, et
-            la vieille Odalie travaille déjà à ses filets, une couverture sur les genoux. La mer est plate ce matin.
-            Il y a une brume épaisse à la sortie du port, d’un blanc presque rose, et Nilo compte les bateaux de
-            pêche à mesure qu’ils en sortent. Onze. Douze. Il attend un peu, puis il reprend.
+            Vous avez pris vos habitudes à Anvil. Le pain sort du four avant le lever du jour et vous descendez le manger
+            sur les marches du quai. La vieille Odalie est déjà installée, un filet étalé sur les genoux. La mer est plate ce
+            matin, et une brume épaisse et presque rose cache la sortie du port. Nilo est assis à côté de vous et compte les
+            bateaux de pêche qu’il devine au large. Il en est à douze.
           </p>
           <p>
-            À vingt, vous vous dites qu’il y a beaucoup de pêcheurs aujourd’hui. À vingt-cinq, vous levez la tête.
-            Les voiles sont trop hautes, et elles avancent toutes à la même allure. Odalie s’est arrêtée de coudre.
-            Elle regarde la mer un long moment, puis elle pose son aiguille et dit à l’enfant de rentrer. Il répond
-            qu’il n’a pas fini. Derrière vous, dans la ville, une cloche se met à sonner.
+            Quand il arrive à vingt, vous vous dites qu’il y a beaucoup de pêcheurs aujourd’hui. À vingt-cinq, vous levez la
+            tête. Les voiles qui sortent de la brume sont bien trop hautes pour des barques, et elles avancent toutes à la
+            même vitesse. Odalie s’est arrêtée de coudre. Elle regarde la mer un long moment, puis elle prend le petit par la
+            main et lui dit de se lever. Il répond qu’il n’a pas fini de compter. Derrière vous, dans la ville, une cloche se
+            met à sonner.
           </p>
         </ALire>
         <p>
-          Personne ne vient négocier. Pendant que les miliciens courent prendre leur poste, une voix d’homme se
-          fait entendre partout à la fois. Elle sort de l’eau, celle des seaux, des casseroles et même du
-          bénitier de la chapelle de Dibella, la déesse de la beauté, si bien que toute la ville l’entend. C’est
-          un sort, lancé depuis l’un des navires. La voix est calme, à peine plus forte qu’une conversation.
+          La flotte ne demande pas à négocier. Pendant que les miliciens courent prendre leur poste, une voix d’homme se
+          fait entendre partout à la fois. Elle sort de l’eau des seaux et des marmites, et même du bénitier de la chapelle,
+          si bien que toute la ville l’entend. C’est un sort lancé depuis le plus grand des navires. La voix est calme et ne
+          parle pas plus fort que dans une conversation.
         </p>
         <p>
-          « Habitants d’Anvil, je m’appelle <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>. Mes soldats
-          auront pris votre port avant midi. Je vous demande de rester chez vous et de ne pas vous battre. Ceux
-          qui le feront seront encore en vie ce soir, je vous en donne ma parole. Le ciel n’attend pas les
-          empires. »
+          « Habitants d’Anvil, je m’appelle Vaelion Sul. Mes soldats auront pris votre port avant midi. Restez chez vous et
+          ne vous battez pas. Tous ceux qui déposeront leurs armes seront encore en vie ce soir, je vous en donne ma parole.
+          Le ciel n’attend pas les empires. »
         </p>
         <p>
-          Vaelion Sul est un archimage du Thalmor, et c’est le grand adversaire de la campagne. Les personnages
-          ont pu lire son nom au bas d’un ordre, dans le dossier secret du scénario 1. Sa dernière phrase, « Le
-          ciel n’attend pas les empires », figurait aussi au scénario 7, dans l’ordre écrit que le mercenaire Cassian avait reçu et qui commandait de tuer les témoins. Si
-          les joueurs ne font pas le lien, dites-le-leur.
+          C’est la première fois que les joueurs entendent leur grand adversaire. Aidez-les à faire le lien. Vaelion Sul est
+          l’archimage du Thalmor qui a signé l’ordre de faire taire tous les lecteurs du dossier volé, au scénario 1. Sa
+          dernière phrase terminait aussi l’ordre remis à Cassian au scénario 7, celui qui commandait de tuer les témoins.
+          Il restera à bord toute la journée, parce qu’un sort entendu par une ville entière l’a vidé de ses forces.
         </p>
         <p>
-          Autour d’eux, une centaine de miliciens baissent les yeux. Ce sont des boulangers et des marins. On
-          vient de leur promettre la vie sauve s’ils rentrent chez eux, et plusieurs en ont très envie. Un
-          personnage peut prendre la parole pour les retenir, avec un test de Discours DD 13. S’il réussit,
-          l’escouade gagne 1 point de Moral. S’il échoue, une dizaine d’hommes s’en vont et elle en perd 1.
+          Sur le quai, la centaine de miliciens a cessé de courir. On vient de leur promettre la vie s’ils rentrent chez
+          eux, et beaucoup en ont très envie. Un personnage peut prendre la parole pour les retenir, avec un test de
+          Discours DD 13. S’il réussit, ils restent, et l’escouade de la porte gagne 1 point de Moral. S’il échoue, une
+          dizaine d’hommes posent leur pique et s’en vont, dont trois de l’escouade, qui perd 1 point de Moral. Si personne
+          ne parle, Dalia les renvoie à leur poste en criant, et rien ne change.
         </p>
         <p>
-          <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, l’assistant de la légate Serena, est arrivé dans la
-          nuit avec des messages de la capitale. Il confirme que les ports de Hauteroche sont attaqués eux
-          aussi, et qu’aucun renfort n’arrivera avant le soir.
+          <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj> arrive au même instant, les bottes couvertes de boue. L’assistant de la légate Serena, que le groupe a rencontré au palais au scénario 8, a chevauché toute la nuit avec l’ordre
+          d’ouvrir l’entrepôt. Il apporte aussi de mauvaises nouvelles qu’un courrier lui a données en route.
+        </p>
+        <p>
+          « Ils ont attaqué Hauteroche il y a trois jours, dit-il à Olvar. La moitié de la Légion est partie là-bas. La
+          légate est à Kvatch avec un régiment. Si elle voit votre feu d’alarme, elle viendra, mais il lui faut la journée.
+          Vous n’aurez personne avant ce soir, capitaine. Je suis désolé. »
         </p>
       </BookSection>
 
-      <BookSection title="Tenir deux heures">
+      <BookSection title="Deux heures pour sauver le quartier">
         <p>
-          La flotte débarque ses soldats sur la plage, au sud. Pour entrer dans le port, ils doivent passer par
-          la porte du port. Olvar a besoin de deux heures pour faire sortir les familles du quartier et les
-          mettre à l’abri derrière les remparts de la ville. Il faut donc tenir cette porte pendant deux heures.
-          Il l’explique en marchant, avec Dalia ou Tarn à côté de lui.
-        </p>
-        <p>« Il me faut quelqu’un à la porte avec l’escouade, dit-il. Et il faut que ces balistes s’arrêtent. »</p>
-        <p>« Quelles balistes, mon capitaine ? »</p>
-        <p>
-          « Celles que les elfes viennent d’installer sur notre digue. Trois machines, qui lancent des traits
-          gros comme des troncs. Elles visent la porte. Quand elles seront réglées, on ne tiendra plus rien ici.
-          »
-        </p>
-        <p>« On n’a personne à envoyer là-bas. »</p>
-        <p>
-          « Je sais bien que je n’ai personne. » Il se tourne vers les personnages. « Vous n’êtes pas à moi, je ne
-          peux pas vous donner d’ordre. Vous voulez faire quoi ? »
+          La flotte est au large, et ses premières chaloupes déposent des soldats sur la plage, au sud. Pour entrer dans le
+          port, ils doivent franchir la porte du port. L’ouverture est étroite et ils ne peuvent s’y présenter que quelques-uns
+          à la fois, ce qui laisse une chance à une petite escouade. Olvar ne cherche pas à gagner la bataille. Il lui faut
+          deux heures pour faire monter les trois cents familles du quartier derrière les remparts. Il l’explique aux
+          personnages en marchant vers la porte avec Dalia, et il s’arrête en voyant ce qui se passe de l’autre côté du
+          bassin.
         </p>
         <p>
-          Le groupe a donc le choix entre deux missions, défendre la porte avec l’escouade ou aller saboter les
-          balistes sur la digue. S’il est nombreux, il peut se séparer et tenter les deux, avec moins de monde à
-          chaque endroit. Dans ce cas, passez d’une équipe à l’autre après chaque vague d’assaut, cela donne un
-          très bon rythme.
+          « Ils ont débarqué des balistes sur notre digue, dit-il. Il y en a trois. Ces machines lancent des traits gros
+          comme des troncs, et elles visent la porte. »
         </p>
-
-        <BookHeading>À la porte du port</BookHeading>
+        <p>« On n’a personne à envoyer là-bas, mon capitaine », dit Dalia.</p>
+        <p>
+          « Je sais bien. » Il se tourne vers les personnages. « Vous n’êtes pas à moi et je ne peux pas vous donner d’ordre.
+          Mais il me faut des gens solides à la porte avec l’escouade, et il m’en faudrait d’autres pour faire taire ces
+          machines. Qu’est-ce que vous voulez faire ? »
+        </p>
+        <p>
+          Les joueurs peuvent aller tous à la porte, aller tous sur la digue ou former deux équipes. Dites-leur ce que
+          chaque mission rapporte. À la porte, ils empêchent directement l’escouade de céder. Sur la digue, chaque machine
+          détruite rend courage aux miliciens, qui voient tomber les traits autour d’eux. S’ils se séparent, ils font les
+          deux, mais avec moins de monde pour s’entraider.
+        </p>
+        <p>
+          Le tableau suivant vous dit où en est chacun à tout moment. Si le groupe est séparé, jouez une ligne entière avant
+          de passer à la suivante, d’abord à la porte, puis sur la digue.
+        </p>
+        <div className="table-wrap">
+          <table className="stat-table">
+            <thead>
+              <tr>
+                <th>Moment</th>
+                <th>À la porte du port</th>
+                <th>Sur la digue</th>
+                <th>Dans le reste du port</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Première vague, au début</td>
+                <td>Un bélier avance et un jeune milicien s’enfuit</td>
+                <td>L’équipe s’approche, puis s’attaque à la première baliste</td>
+                <td>Olvar fait partir les familles par la rue centrale</td>
+              </tr>
+              <tr>
+                <td>Deuxième vague, une demi-heure après</td>
+                <td>Un mage lance la foudre et la charrette brûle</td>
+                <td>L’équipe s’attaque à la deuxième baliste</td>
+                <td>Une façade s’écroule et bloque la rue du sud</td>
+              </tr>
+              <tr>
+                <td>Troisième vague, au bout d’une heure</td>
+                <td>Des soldats passent par les toits et une blessée appelle</td>
+                <td>L’équipe s’attaque à la troisième baliste</td>
+                <td>Les dernières familles se réfugient dans la halle aux filets</td>
+              </tr>
+              <tr>
+                <td>Le choix, un quart d’heure plus tard</td>
+                <td>L’ennemi recule pour préparer son dernier assaut</td>
+                <td>L’équipe revient en barque</td>
+                <td>La halle brûle au sud et la pierre est volée au nord</td>
+              </tr>
+              <tr>
+                <td>Dernier assaut, à la fin des deux heures</td>
+                <td>Un officier attaque avec deux soldats</td>
+                <td>Plus personne ne s’y bat</td>
+                <td>La chaloupe des voleurs gagne la passe, si elle est partie</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
         <RuleBox title="Le Moral de l’escouade" label="Règle du scénario">
           <p>
-            Le Moral mesure combien de temps les miliciens tiendront avant de s’enfuir. L’escouade commence avec
-            5 points. Ajoutez 1 si Cassian se bat avec elle, 1 si Olvar a reçu un bon conseil la veille et 1 si
-            un personnage a bien répondu à la voix de Vaelion. Retirez 1 si cette réponse a échoué.
+            Le Moral mesure combien de temps les vingt miliciens de la porte tiendront avant de s’enfuir. Notez-le devant les
+            joueurs. Il commence à 5. Ajoutez 1 si Cassian se bat avec l’escouade, 1 si Olvar a reçu un bon conseil la
+            veille et 1 si un personnage a bien répondu à la voix de Vaelion. Retirez 1 si cette réponse a échoué.
           </p>
           <p>
-            L’ennemi attaque trois fois. Chaque attaque, qu’on appelle une vague, pose deux problèmes en même
-            temps, décrits plus bas. Pour chaque problème, un personnage agit et un autre peut l’Aider (+2).
-            C’est un test DD 14, avec la compétence qui correspond à ce que le joueur décrit. Après ces trois
-            vagues vient un vrai combat.
+            Chaque vague pose deux problèmes en même temps. Un personnage s’occupe d’un problème, et un autre peut l’Aider,
+            ce qui lui donne +2. C’est un test DD 14, avec la compétence qui correspond à ce que le joueur décrit. S’il est
+            réussi, le problème est réglé et le Moral ne bouge pas.
           </p>
           <p>
-            Si le test est raté de 1 à 4 points, le problème est réglé, mais le joueur choisit entre encaisser
-            1d6 dégâts et faire perdre 1 point de Moral à l’escouade. S’il est raté de plus, l’escouade perd 1
-            point de Moral. Si personne ne s’occupe d’un problème, elle en perd 2. À 0, les miliciens
-            abandonnent la porte et se replient vers la chapelle, derrière les remparts.
+            Si le test est raté de 1 à 4 points, le problème est réglé aussi, mais le joueur choisit entre encaisser 1d6
+            dégâts et faire perdre 1 point de Moral à l’escouade. S’il est raté de plus, elle perd 1 point de Moral. Si
+            personne ne s’occupe d’un problème, elle en perd 2.
+          </p>
+          <p>
+            Sur la digue, chaque baliste mise hors d’état fait gagner 1 point de Moral à l’escouade. Celles qui
+            fonctionnent encore n’en font pas perdre, car la difficulté des vagues en tient déjà compte.
+          </p>
+          <p>
+            Si le Moral tombe à 0, la porte est perdue. Olvar reste en arrière pour couvrir la fuite de ses hommes et il y
+            laisse la vie. Les survivants se replient avec Dalia vers la chapelle de Dibella, la déesse de la beauté, juste
+            derrière les remparts. N’attendez pas les vagues suivantes et passez tout de suite au « Feu à la halle aux
+            filets ».
           </p>
         </RuleBox>
+
+        <BookHeading>Le bélier devant la porte</BookHeading>
         <p>
-          À la première vague, des soldats avancent avec un bélier pour enfoncer la porte, protégés par des
-          boucliers alignés. C’est le premier problème. Le second est un milicien de seize ans qui jette sa
-          pique et s’enfuit. Si personne ne le retient ou ne le rassure, ses voisins vont le suivre. Les joueurs
-          s’occuperont sans doute du bélier et oublieront le garçon, alors rappelez-leur qu’il est là.
+          La première vague arrive quelques minutes après la voix. Une dizaine de soldats elfes remontent la plage avec un
+          bélier, à l’abri sous leurs boucliers. Ils veulent dégager la charrette de sel et ouvrir la porte en grand. Il
+          faut les arrêter avant, et c’est le premier problème. On peut tirer sur les porteurs, renverser des sacs sur eux
+          ou bloquer le battant avec une poutre.
         </p>
         <p>
-          La deuxième vague arrive un quart d’heure plus tard. Un mage lance des éclairs qui sautent d’un
-          bouclier à l’autre et blessent toute la rangée. Au même moment, la charrette de sel coincée dans la
-          porte prend feu, et la fumée aveugle les défenseurs, qui ne distinguent plus leurs amis de leurs
-          ennemis.
-        </p>
-        <p>
-          À la troisième vague, des soldats grimpent sur les toits pour contourner la porte. Pendant ce temps,
-          une milicienne blessée est restée du côté de la plage, au milieu des ennemis, et elle appelle ses
-          camarades par leur prénom pour qu’ils viennent la chercher.
-        </p>
-        <p>
-          Enfin, un officier attaque en personne avec deux soldats. Jouez cette fois un combat complet, avec les
-          profils donnés plus bas. S’ils sont repoussés, l’ennemi recule et la porte a tenu.
+          Le second problème est derrière les personnages. Josse, un milicien de seize ans, a jeté sa pique et court vers la
+          ville. Si personne ne le retient ou ne le rassure, ses voisins vont le suivre. Les joueurs penseront au bélier et
+          oublieront sans doute le garçon, alors rappelez-leur avant les jets ce qu’il coûte de le laisser partir.
         </p>
 
-        <BookHeading>Sur la digue</BookHeading>
+        <BookHeading>La foudre sur les boucliers</BookHeading>
         <p>
-          La digue est une longue bande de pierre glissante, entourée d’eau. Les trois balistes sont alignées
-          dessus, à une trentaine de pas l’une de l’autre, chacune servie par quelques soldats. On
-          peut s’en approcher de deux façons sans être vu. À pied, on longe la digue par le côté du large, sur
-          un banc d’algues que la marée basse vient de découvrir. En bateau, on traverse le bassin depuis le
-          quai, couché au fond d’une barque de pêche, sous une bâche. C’est dans les deux cas un test de groupe
-          de Furtivité DD 13.
+          La deuxième vague arrive une demi-heure plus tard. Comme le bélier n’a pas suffi, l’ennemi envoie un mage. Il se
+          tient à l’abri d’une barque retournée sur la plage, et ses éclairs sautent d’un bouclier à l’autre le long de
+          toute la rangée des défenseurs. On peut l’obliger à se cacher en lui tirant dessus, faire lâcher aux miliciens
+          leurs boucliers cerclés de fer ou détourner la foudre par la magie.
         </p>
         <p>
-          Il faut ensuite mettre les balistes hors d’état une par une, avec un test DD 14 pour chacune. On peut
-          retirer discrètement la goupille qui tient le mécanisme (Crochetage) ou trancher le gros câble tendu
-          (Athlétisme). On peut aussi mettre le feu aux réserves d’huile et de munitions avec la Destruction.
-          Cela détruit deux balistes d’un seul coup, mais tout le monde le voit et l’alerte est donnée aussitôt.
+          L’un des éclairs a mis le feu à la charrette de sel coincée dans la porte, et c’est le second problème. La fumée
+          est si épaisse que les miliciens ne distinguent plus leurs amis de leurs ennemis, et l’un d’eux vient de frapper
+          son propre voisin. Il faut éteindre les flammes ou prendre les choses en main à la voix, pour que chacun sache où
+          se trouve sa ligne.
+        </p>
+
+        <BookHeading>Des silhouettes sur les toits</BookHeading>
+        <p>
+          La troisième vague commence au bout d’une heure. L’ennemi a compris qu’il ne passerait pas de face. Des soldats
+          grimpent donc sur les toits des maisons qui touchent le mur, pour redescendre derrière l’escouade. Un personnage
+          peut les attendre là-haut ou faire tomber leurs échelles.
         </p>
         <p>
-          L’alerte est donnée de toute façon au deuxième test raté. Trois soldats et un mage de bataille
-          accourent alors depuis la plage. Les personnages doivent choisir entre plonger dans l’eau pour
-          s’enfuir et se battre afin d’atteindre la dernière machine.
+          Pendant ce temps, une milicienne nommée Berthe est restée blessée de l’autre côté de la porte, sur le sable. Elle
+          appelle ses camarades par leur prénom pour qu’ils viennent la chercher, et plusieurs sont prêts à sortir. Un
+          personnage peut courir la ramener ou convaincre l’escouade de ne pas quitter la barricade. Dans ce dernier cas,
+          les miliciens obéissent, mais Berthe meurt.
         </p>
         <p>
-          Voyez ensuite ce que cela change à la porte. Si tout le groupe est parti sur la digue, c’est Dalia ou Tarn qui défend la porte, et vous ne jouez pas les vagues d’assaut. La porte tient dès qu’une baliste au moins est détruite. Si les trois fonctionnent encore, la porte et les quais sont perdus. </p>
+          Quand cette vague est repoussée, l’ennemi recule sur la plage pour préparer un dernier assaut. L’escouade a
+          quelques minutes de calme. C’est à ce moment que commence l’incendie de la halle, juste derrière elle.
+        </p>
+
+        <BookHeading>Expédition sur la digue</BookHeading>
         <p>
-          Si le groupe s’est séparé, l’équipe de la porte joue les trois vagues, puis l’escouade perd 1 point de
-          Moral pour chaque baliste encore en état. Si personne n’est allé sur la digue, ne retirez rien. Les
-          balistes tirent, mais la difficulté des vagues en tient déjà compte.
+          La digue est une longue bande de pierre glissante, large de quelques pas et entourée d’eau. Les trois balistes y
+          sont alignées à trente pas l’une de l’autre, chacune servie par deux ou trois soldats occupés à tirer. Le jeu
+          consiste à en détruire le plus possible avant que l’alerte soit donnée.
+        </p>
+        <p>
+          On peut s’en approcher de deux façons. À pied, on descend sur les rochers au bout de la plage et on longe la digue
+          par le côté du large, sur un banc d’algues que la marée basse vient de découvrir. En bateau, on traverse le bassin
+          depuis le quai, couché au fond d’une barque de pêche, sous une bâche. Dans les deux cas, c’est un test de groupe de
+          Furtivité DD 13.
+        </p>
+        <p>
+          Il faut ensuite un test DD 14 pour chaque baliste. On peut retirer discrètement la goupille qui tient le mécanisme
+          (Crochetage) ou trancher le gros câble tendu (Athlétisme). Si le test est raté de 1 à 4 points, la machine est hors
+          d’état, mais elle a fait du bruit. S’il est raté de plus, elle fonctionne toujours. Comptez un test raté dans les
+          deux cas, car l’alerte est donnée au deuxième.
+        </p>
+        <p>
+          Les réserves d’huile et de munitions sont entre les deux premières balistes. Un personnage peut y mettre le feu
+          avec un sort de Destruction, toujours avec un DD de 14. L’explosion détruit ces deux machines d’un coup, ce qui
+          fait gagner 2 points de Moral, mais tout le port la voit et l’alerte est donnée aussitôt.
+        </p>
+        <p>
+          Une fois l’alerte donnée, trois soldats et un mage de bataille accourent depuis la plage. Les personnages peuvent
+          plonger dans le bassin et rejoindre le quai à la nage, sans autre test, en abandonnant les machines qui restent.
+          Ils peuvent aussi se battre pour atteindre la dernière.
+        </p>
+        <p>
+          Si tout le groupe est parti sur la digue, ne jouez pas les vagues de la porte et ne comptez pas le Moral. Dalia y
+          mène l’escouade seule. Elle tient jusqu’au bout si au moins une baliste a été détruite. Si les trois fonctionnent
+          encore quand le groupe s’en va, les traits brisent la barricade, la porte est perdue et Olvar meurt en couvrant la
+          retraite.
+        </p>
+
+        <BookHeading>D’abord la pierre</BookHeading>
+        <p>
+          Beaucoup de joueurs voudront vider l’entrepôt avant de se battre, et c’est une bonne idée qui a son prix. Si le
+          groupe a des papiers, Caeso est justement venu avec l’ordre d’ouvrir, et Olvar lui lance la clé en jurant. Sinon,
+          il faut forcer la serrure, avec un test de Crochetage DD 14. Porter la pierre jusqu’à l’auberge ou derrière les
+          remparts, au milieu des familles qui fuient, prend tout le temps de la première vague. Ceux qui s’en chargent ne
+          peuvent donc régler aucun problème à la porte pendant cette vague. Le Thalmor trouvera ensuite l’entrepôt vide,
+          comme si on l’avait cambriolé la veille.
+        </p>
+        <p>
+          Un groupe peut aussi refuser de se mêler de cette bataille. Olvar ne discute pas et repart en courant. Comme
+          personne ne s’occupe des problèmes de la porte, l’escouade perd 4 points de Moral à chaque vague, et elle cède au plus tard à la deuxième. Les personnages sont alors sur le quai quand la halle prend feu, et la scène suivante leur pose la même
+          question qu’aux autres.
+        </p>
+        <p>
+          S’ils ont déjà quitté la ville avec la pierre par la route de l’est, Olvar est mort et l’on ne sort de la halle
+          qu’une vingtaine de personnes sur quarante. Un chef et quatre soldats du Thalmor, venus voler la pierre, les rattrapent au soir sur la route. Une fois ce combat joué, le groupe croise la légate Serena et son régiment qui
+          marchent vers Anvil, et elle le ramène avec elle. Passez à la dernière scène.
         </p>
       </BookSection>
 
-      <BookSection title="La halle aux filets">
+      <BookSection title="Le feu à la halle aux filets">
         <p>
-          Voici la scène que tout le reste prépare. Lancez-la à la porte juste après la troisième vague, avant que l’officier n’attaque, ou sur la digue quand le sort des balistes est réglé. On voit tout le port des deux endroits, et de la digue on revient au quai en barque. L’officier attaquera ensuite ceux qui sont restés à la porte. S’il n’y a plus personne, Dalia ou Tarn le repousse, et vous passez ce combat. Cinq hommes du Thalmor
-          débarquent d’une chaloupe à l’extrémité nord du quai. Ils ne s’occupent pas du tout de la bataille.
-          Ils marchent tranquillement jusqu’à l’entrepôt numéro 7 et en forcent la porte. Ils viennent prendre
-          la pierre d’éthérium.
+          Lancez cette scène après la troisième vague, ou dès que la porte tombe. Si tout le groupe est sur la digue,
+          lancez-la quand le sort des balistes est réglé. On voit tout le port depuis là-bas, et une barque ramène les
+          personnages au quai en quelques minutes, au nord ou au sud, à leur choix.
         </p>
         <p>
-          Leur chef est l’<Pnj slug="inquisitor-syllandil">inquisiteur Syllandil</Pnj>, l’officier du Thalmor
-          qui recherchait déjà les personnages en ville à l’acte II. Si Cassian en veut au groupe, c’est lui qui
-          commande à la place de Syllandil. Si l’inquisiteur est mort, prenez un simple officier. Au même
-          moment, la halle aux filets, à l’autre extrémité du quai, prend feu. Si vos joueurs sont sur la digue,
-          dites que la chaleur leur vient avec le vent, par-dessus l’eau du bassin.
+          Voici ce qui se passe, et pourquoi tout arrive en même temps. La plupart des familles sont déjà derrière les
+          remparts. Mais tout à l’heure, un trait de baliste a fait tomber une façade en travers de la rue du sud, et les
+          quarante derniers habitants n’ont plus pu passer. Ils se sont réfugiés dans la halle aux filets, à trente pas de la
+          porte du port. Odalie et Nilo sont parmi eux. Un trait enflammé tiré d’un navire vient de tomber sur le toit.
+          Personne ne visait ce bâtiment, mais il est plein de corde et de goudron.
+        </p>
+        <p>
+          À l’autre bout du quai, cinq hommes du Thalmor débarquent d’une chaloupe devant l’entrepôt numéro 7. Ils ont
+          attendu que tous les défenseurs soient occupés au sud. Olvar n’avait laissé que deux gardes, parce qu’il a préféré
+          envoyer les autres aider les familles, et les voleurs les ont assommés.
+        </p>
+        <p>
+          Leur chef est l’<Pnj slug="inquisitor-syllandil">inquisiteur Syllandil</Pnj>, un vieux Haut-Elfe aux manières de
+          professeur. C’est lui qui présidait la réunion secrète du scénario 4, et il est là parce qu’il sait reconnaître
+          l’éthérium. Si Cassian est dans l’autre camp, c’est lui qui commande à sa place, pour sauver sa vie et celle de
+          ses gens. Si Syllandil est mort et que Cassian n’est pas là, prenez un simple officier.
+        </p>
+        <p>
+          Lisez le texte suivant si la pierre est encore dans l’entrepôt. Si le groupe l’a déjà prise, passez directement à
+          « Marché devant les flammes ».
         </p>
         <ALire>
           <p>
-            Vous les suivez des yeux quand une chaleur vous arrive dans le dos. La halle aux filets brûle. C’est un
-            grand bâtiment de bois, plein de corde et de goudron jusqu’au plafond, et les flammes montent déjà le
-            long du pignon. Les familles qui n’ont pas eu le temps d’atteindre les remparts s’y sont réfugiées tout
-            à l’heure. Vous avez vu Odalie y entrer en tenant Nilo par la manche.
+            Vous sentez la chaleur avant de voir le feu. La halle aux filets brûle. C’est un grand bâtiment de bois, et les
+            flammes courent déjà sur toute la longueur du toit. Les dernières familles du quartier s’y sont mises à l’abri il
+            y a un moment. Vous avez vu Odalie y entrer en tenant Nilo par la manche.
           </p>
           <p>
-            La porte bouge un peu, puis plus du tout. Quelque chose est tombé derrière. On entend frapper contre le
-            bois avec les poings, à beaucoup d’endroits en même temps. À l’autre bout du quai, les hommes du Thalmor
-            sortent une caisse de l’entrepôt. Ils la portent à quatre, avec précaution, vers une chaloupe.
+            La grande porte de la halle bouge un peu, puis elle se bloque, parce que quelque chose de lourd est tombé
+            derrière. On entend des poings qui frappent contre le bois et quelqu’un qui appelle à l’aide. Au même moment, à
+            l’autre bout du quai, des hommes en armure dorée sortent de l’entrepôt numéro 7. Ils sont quatre à porter une
+            caisse, et ils se dirigent sans courir vers une chaloupe amarrée devant eux.
           </p>
         </ALire>
         <p>
-          Les joueurs comprennent qu’ils n’auront pas le temps d’aller aux deux endroits. La caisse part vers le
-          nord, les gens brûlent au sud, et il y a tout le quai entre les deux. Laissez-les discuter une minute,
-          puis demandez-leur ce qu’ils font.
+          Dites clairement aux joueurs ce qu’ils ont compris. La caisse part au nord, les gens brûlent au sud, et il y a deux
+          cents pas entre les deux. Personne ne pourra être aux deux endroits. Laissez-les discuter une minute, puis demandez
+          à chacun où court son personnage.
+        </p>
+
+        <BookHeading>Au secours des quarante</BookHeading>
+        <p>
+          Une poutre est tombée en travers de la porte de la halle, à l’intérieur. Pour ouvrir, il faut la repousser ou la
+          soulever par la magie, avec un test d’Athlétisme ou d’Altération DD 15. Si le test réussit, les quarante habitants
+          sortent. Nilo se retourne sur le quai et les compte à mesure qu’ils passent, parce qu’il veut être sûr qu’il ne
+          manque personne.
         </p>
         <p>
-          S’ils courent à l’entrepôt, ils affrontent quatre soldats et leur chef dans un combat court, et
-          récupèrent la caisse intacte. Pendant ce temps, Olvar envoie ses derniers hommes à la halle. Ils ne
-          peuvent en sortir qu’une vingtaine de personnes sur quarante. Nilo est sauvé, mais sa grand-mère
-          Odalie meurt dans l’incendie. Ne reprochez rien aux joueurs, ils avaient de bonnes raisons. Montrez
-          seulement l’enfant, qui demande à tous ceux qui passent s’ils ont vu sa grand-mère, et qui finit par
-          le demander au personnage qu’il aime bien.
+          Si le test est raté de 1 à 4 points, tout le monde sort aussi, mais celui qui tenait la porte reçoit une partie du toit
+          et subit 1d8 dégâts. S’il est raté de plus, il subit les mêmes dégâts et la porte s’ouvre trop tard. Quatre
+          personnes restent à l’intérieur. Odalie et Nilo sont sortis à temps, mais le garçon s’arrête de compter à trente-six.
         </p>
         <p>
-          S’ils vont ouvrir la halle, il faut dégager la poutre tombée derrière la porte, avec un test
-          d’Athlétisme ou d’Altération DD 15. En cas de réussite, les quarante personnes sortent vivantes. En
-          cas d’échec, presque toutes sortent.
+          Pendant ce temps, les voleurs ont chargé la caisse et rament vers la passe, la sortie du port. Un personnage qui a
+          fini à la halle peut encore couler leur chaloupe, avec une flèche, un sort ou en plongeant sous la coque (DD 14).
+          Il renonce alors à revenir à la porte pour le dernier assaut. S’il réussit, la caisse tombe près du quai et on la
+          repêche dans la journée. S’il échoue, la chaloupe chavire plus loin et une patrouille ennemie le repère. Elle lui tire dessus, et il subit 1d6 dégâts.
         </p>
         <p>
-          Pendant ce temps, les hommes du Thalmor ont chargé la caisse sur leur chaloupe et rament vers la
-          passe, la sortie du port. Les personnages ont tout juste le temps de couler la chaloupe, avec une
-          flèche, un sort ou en plongeant sous la coque (DD 14). La caisse tombe au fond et on la repêche dans
-          la soirée. Mais le choc a fêlé la pierre d’éthérium, et le vaisseau partira avec une avarie. C’est un
-          défaut qui le rend moins solide, et que vous compterez au scénario 11.
+          Si personne n’essaie de la couler, l’orage s’en charge. Vers midi, une vague retourne la chaloupe dans la passe.
+          Des pêcheurs retrouvent la caisse à la nuit tombée, contre les rochers du nord. Dans tous ces cas, le choc a fêlé la
+          pierre, et le vaisseau aura une avarie. C’est un défaut qui le rend moins solide et que vous compterez au
+          scénario 11.
+        </p>
+
+        <BookHeading>Mêlée devant l’entrepôt</BookHeading>
+        <p>
+          Ceux qui courent vers le nord arrivent avant que la caisse soit à bord. Ils affrontent quatre soldats et leur chef.
+          Le combat est court, car les voleurs veulent repartir avec la caisse et ne cherchent pas à tuer. Dès que deux
+          porteurs sont hors de combat, les autres ne peuvent plus la soulever. Le chef ordonne alors le repli vers la
+          chaloupe et abandonne la pierre, qui est intacte. Il se retire aussi quand il a perdu la moitié de sa Santé.
         </p>
         <p>
-          Ils peuvent aussi se séparer en deux équipes, une pour la caisse et une pour la halle. Personne ne
-          pourra Aider quelqu’un de l’autre équipe, et chacune affronte seule sa part du danger. C’est risqué,
-          et c’est souvent ce que les joueurs choisissent.
+          Si ce chef est Cassian, un personnage peut lui parler au lieu de se battre. Il est venu parce qu’on menace Tomas et
+          Linneve. Si le groupe lui promet de les mettre à l’abri, un test de Discours DD 14 suffit pour qu’il baisse son
+          épée. Il se retourne alors contre les quatre soldats. S’il échoue, il s’excuse et le combat commence.
         </p>
         <p>
-          La scène est différente si le groupe a déjà volé la pierre pendant la nuit. Le chef des hommes du
-          Thalmor trouve l’entrepôt vide. Il devine qui l’a prise, fait bloquer de l’extérieur la porte de la
-          halle en feu et propose un échange aux personnages : la pierre contre la vie des quarante habitants. «
-          Je n’ai aucun intérêt à les tuer, dit-il. Au contraire. Vivants, ils raconteront que l’Empire nous a
-          cédé. Donnez-moi la pierre et mes hommes ouvrent cette porte. Mais décidez-vous, s’il vous plaît, le
-          toit ne tiendra plus longtemps. »
+          Pendant cette mêlée, la halle brûle. Olvar y envoie les derniers hommes qu’il trouve, ou Dalia si le capitaine est
+          mort. Ils n’arrivent à sortir qu’une vingtaine de personnes sur quarante. Nilo est sauvé, mais sa grand-mère Odalie
+          meurt dans l’incendie. Ne reprochez rien aux joueurs, car ils avaient de bonnes raisons. Montrez seulement
+          l’enfant sur le quai. Il demande à tous ceux qui passent s’ils ont vu sa grand-mère, et il finit par le demander au
+          personnage à qui il réclamait une histoire la veille.
         </p>
         <p>
-          Il dit la vérité. Si les personnages acceptent, il fait sortir tout le monde et repart en chaloupe
-          avec la pierre. Ils peuvent encore essayer de couler l’embarcation, comme plus haut. S’ils refusent,
-          ils doivent se battre contre ses hommes devant la halle, puis ouvrir la porte eux-mêmes, avec le même
-          test que plus haut.
+          Si les personnages perdent ce combat ou laissent partir la chaloupe, la caisse chavire dans la passe comme on vient
+          de le voir. La pierre est fêlée, et les vingt victimes de la halle sont mortes tout de même.
+        </p>
+
+        <BookHeading>D’un bout à l’autre du quai</BookHeading>
+        <p>
+          Les joueurs choisissent souvent de former deux équipes. C’est la seule façon de tout sauver, et c’est aussi la plus
+          risquée. Jouez alors un tour de combat à l’entrepôt, puis le test de la porte à la halle, puis la suite du combat.
+          On ne peut Aider que quelqu’un de sa propre équipe. Chacune obtient son propre résultat, tel qu’il est décrit plus
+          haut.
+        </p>
+
+        <BookHeading>Marché devant les flammes</BookHeading>
+        <p>
+          La scène est différente si le groupe a pris la pierre pendant la nuit ou au début de l’attaque. Le chef des voleurs
+          trouve l’entrepôt vide. Il savait que les personnages étaient à Anvil pour cette caisse, et il devine qui l’a
+          emportée. Il voit aussi la halle qui brûle et les gens qui s’y trouvent. Il descend donc le quai avec ses quatre
+          soldats, les place devant la porte de la halle et fait appeler les personnages.
         </p>
         <p>
-          Pensez enfin au fragment de l’Airain creux, le petit cristal qui sert de clé. Si le groupe l’avait
-          perdu au scénario 7, il doit absolument le récupérer aujourd’hui, sinon il ne pourra rien faire sur la
-          lune. S’il se bat à l’entrepôt, il le prend au chef de la troupe, ou bien celui-ci le laisse tomber en
-          s’enfuyant. S’il a choisi la halle, le fragment coule avec la chaloupe et on le repêche avec la
-          caisse.
+          « Je n’ai aucune envie que ces gens meurent, dit-il. Je préfère qu’ils racontent partout que nous les avons
+          épargnés. Donnez-moi la pierre et mes soldats ouvriront cette porte avec vous. Mais décidez-vous, s’il vous plaît.
+          Le toit ne tiendra plus très longtemps. »
+        </p>
+        <p>
+          Il dit la vérité. Si le groupe accepte, on va chercher la pierre, les soldats dégagent la poutre avec les
+          personnages et les quarante habitants sortent vivants. Le chef remonte ensuite le quai et repart en chaloupe. On
+          peut essayer de la couler comme plus haut. Dans tous les cas, l’orage empêche les voleurs de s’éloigner, on repêche
+          la pierre et elle est fêlée.
+        </p>
+        <p>
+          Si le groupe refuse, il doit battre le chef et ses quatre soldats devant la halle, puis ouvrir la porte lui-même
+          avec le test DD 15. Les conséquences de ce test sont les mêmes que plus haut. La pierre, elle, reste intacte.
+          Cassian, s’il commande les voleurs, peut là aussi changer de camp.
+        </p>
+        <p>
+          Si les personnages tournent le dos à la halle, le chef attend, puis il comprend qu’ils ne céderont pas. Il fait
+          ouvrir la porte, parce qu’il ne gagne plus rien à laisser brûler ces gens. Il est tard, et vingt personnes
+          seulement en sortent, sans Odalie.
+        </p>
+
+        <BookHeading>Le cristal au cou du voleur</BookHeading>
+        <p>
+          Cette partie concerne seulement les groupes qui ont perdu au scénario 7 leur fragment d’éthérium. C’est le petit
+          cristal, gros comme un pouce, trouvé dans la ruine de l’Airain creux. Il servira de clé à la machine qui les attend
+          sur la lune, et ils doivent donc le récupérer aujourd’hui. Le chef des voleurs le porte autour du cou, dans un étui
+          de plomb. Il s’en est servi pour trouver la bonne caisse, parce que deux morceaux d’éthérium vibrent quand on les
+          rapproche.
+        </p>
+        <p>
+          Si le groupe s’est battu contre lui, le chef perd l’étui dans la mêlée, ou Cassian le leur rend s’il a changé de
+          camp. Si la chaloupe a coulé ou chaviré avec lui, on repêche l’étui avec la caisse. Si le groupe a accepté
+          l’échange, la chaîne casse dans la bousculade quand la halle s’ouvre. C’est Nilo qui ramasse l’étui et qui
+          l’apporte au personnage qu’il aime bien. Si personne ne l’a affronté, on retrouve l’étui sur les planches du
+          quai après son départ.
+        </p>
+
+        <BookHeading>Ce que chacun peut sauver</BookHeading>
+        <p>
+          Ce tableau résume les issues de la scène. La dernière colonne dit qui peut encore se trouver à la porte du port
+          pour le dernier assaut, qui commence juste après.
+        </p>
+        <div className="table-wrap">
+          <table className="stat-table">
+            <thead>
+              <tr>
+                <th>Choix du groupe</th>
+                <th>Les habitants</th>
+                <th>La pierre</th>
+                <th>Le retour à la porte</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Aller à la halle</td>
+                <td>Quarante sauvés, ou trente-six si le test est raté de 5 points ou plus</td>
+                <td>Fêlée, donc une avarie</td>
+                <td>Possible, sauf pour celui qui poursuit la chaloupe</td>
+              </tr>
+              <tr>
+                <td>Aller à l’entrepôt</td>
+                <td>Vingt sauvés, et Odalie meurt</td>
+                <td>Intacte si le combat est gagné</td>
+                <td>Impossible, l’entrepôt est trop loin</td>
+              </tr>
+              <tr>
+                <td>Former deux équipes</td>
+                <td>Selon le test de la halle</td>
+                <td>Selon le combat de l’entrepôt</td>
+                <td>Possible pour l’équipe de la halle</td>
+              </tr>
+              <tr>
+                <td>Échanger la pierre déjà prise</td>
+                <td>Quarante sauvés</td>
+                <td>Fêlée, donc une avarie</td>
+                <td>Possible, sauf pour celui qui poursuit la chaloupe</td>
+              </tr>
+              <tr>
+                <td>Refuser l’échange et se battre</td>
+                <td>Selon le test de la halle</td>
+                <td>Intacte</td>
+                <td>Possible après le combat</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </BookSection>
+
+      <BookSection title="Dernier assaut avant l’orage">
+        <p>
+          Les deux heures sont presque écoulées et les familles sont à l’abri. L’ennemi tente une dernière fois de prendre la
+          porte du port. Cette fois, un officier du Thalmor mène l’attaque lui-même avec deux soldats, au milieu de la
+          charrette calcinée. S’il passe, le quai est à lui. Sautez cette scène si la porte est déjà tombée, ou si tout le
+          groupe était sur la digue pendant les vagues, puisque le sort de la porte est alors réglé.
+        </p>
+        <p>
+          Les personnages qui sont à la porte jouent un vrai combat, avec les profils donnés plus bas. L’officier se retire
+          quand il a perdu la moitié de sa Santé, et ses soldats le suivent. La porte a tenu. Si les personnages sont vaincus
+          ou s’enfuient, elle est perdue, même s’il restait du Moral à l’escouade.
+        </p>
+        <p>
+          S’il n’y a aucun personnage à la porte, Dalia et l’escouade se battent seules. C’est un problème dont personne ne
+          s’occupe, et l’escouade perd donc 2 points de Moral. S’il lui en reste au moins 1, elle repousse l’officier. C’est
+          là que servent tous les points gagnés sur la digue et pendant la soirée. Si elle tombe à 0, la porte cède, et Olvar
+          meurt en couvrant la retraite de ses hommes.
+        </p>
+        <p>
+          Une porte perdue ne condamne pas la ville. Les soldats ennemis s’arrêtent sur le quai, car leurs ordres sont de le
+          tenir et les remparts sont fermés. Ils laissent même passer les habitants sans armes, comme Vaelion l’avait
+          promis. Le groupe peut donc rejoindre la chapelle par les ruelles.
+        </p>
+        <p>
+          Peu après, l’orage qui montait depuis l’aube éclate. La flotte s’éloigne, parce que le vent la jetterait contre la
+          côte et que la pierre lui a échappé. Si la porte
+          a tenu, il n’y a bientôt plus un seul ennemi dans le port. Si elle a cédé, les soldats déjà débarqués restent
+          maîtres du quai.
+        </p>
+
+        <BookHeading>Prisonniers dans la cale</BookHeading>
+        <p>
+          Il peut arriver que tout le groupe tombe au combat. L’ennemi veut savoir à qui ces gens ont parlé, alors il les
+          emmène vivants. Ils se réveillent ligotés dans la cale d’un navire pendant que l’orage le pousse vers la côte.
+          Laissez-les se libérer au moment où la coque heurte les rochers, au nord du port. La pierre et le fragment sont à
+          bord, et ils peuvent s’enfuir avec eux dans la confusion.
+        </p>
+        <p>
+          Ils le paient tout de même. La pierre s’est fêlée dans le naufrage, ce qui compte pour une avarie, et chacun a
+          perdu une partie de son équipement. À terre, si personne n’avait ouvert la halle, vingt habitants sont morts, dont
+          Odalie. Réglez le dernier assaut comme si aucun personnage n’était à la porte. Le groupe rejoint ensuite la ville à
+          pied, sous la pluie, pour la scène de fin.
         </p>
       </BookSection>
 
@@ -361,99 +725,205 @@ export default function Page() {
             competence: 'Discours',
             dd: 13,
             reussite: 'Les hommes restent. L’escouade gagne 1 point de Moral, et on répétera longtemps cette réponse dans les tavernes du port.',
-            echec: 'Un milicien rit nerveusement, puis une dizaine d’hommes rentrent chez eux. L’escouade perd 1 point de Moral.'
+            echec: 'Une dizaine d’hommes rentrent chez eux, dont trois de l’escouade. Elle perd 1 point de Moral.'
           },
           {
             situation: 'Gagner la digue sans être vus',
             competence: 'Furtivité, test de groupe',
             dd: 13,
-            reussite: 'Les soldats qui manœuvrent les balistes regardent la bataille et tournent le dos au groupe. Le premier test sur une baliste gagne +2.',
-            echec: 'Un guetteur approche. Il faut le neutraliser tout de suite, sans bruit, sinon il donne l’alerte.'
+            reussite: 'Les soldats des balistes regardent la bataille et tournent le dos au groupe. Le premier test sur une baliste gagne +2.',
+            echec: 'Un guetteur approche. Il faut le neutraliser tout de suite et sans bruit, sinon il donne l’alerte.'
           },
           {
-            situation: 'Neutraliser une baliste',
-            competence: 'Crochetage ou Athlétisme',
+            situation: 'Mettre une baliste hors d’état',
+            competence: 'Crochetage, Athlétisme ou Destruction',
             dd: 14,
-            reussite: 'La machine ne tire plus, et les soldats croient à une panne.',
-            echec: 'La machine tient bon et claque avec un bruit de tonnerre. Au deuxième échec, l’alerte est donnée.'
+            reussite: 'La machine ne tire plus et l’escouade gagne 1 point de Moral. Les soldats croient à une panne, sauf si l’on a utilisé le feu.',
+            echec: 'La machine tient bon et claque avec un bruit de tonnerre. Au deuxième test raté, l’alerte est donnée.'
           },
           {
             situation: 'Ouvrir la halle en feu',
             competence: 'Athlétisme ou Altération',
             dd: 15,
-            reussite: 'Les quarante civils sortent. Odalie porte Nilo dans ses bras et ne veut le confier à personne.',
-            echec: 'Le toit commence à s’effondrer. Presque tous sortent, mais quelques-uns restent à l’intérieur, et le personnage subit 1d8 dégâts en tenant la porte ouverte.'
+            reussite: 'Les quarante habitants sortent. Odalie porte Nilo dans ses bras et ne veut le confier à personne.',
+            echec: 'Le personnage qui tient la porte subit 1d8 dégâts. Si le test est raté de 5 points ou plus, quatre personnes restent à l’intérieur.'
           },
           {
             situation: 'Couler la chaloupe avant qu’elle quitte le port',
             competence: 'Archerie, Destruction ou Athlétisme',
             dd: 14,
-            reussite: 'La caisse sombre près du quai, facile à repêcher.',
-            echec: 'Elle coule au large. Il faut toute la nuit pour la retrouver, et une patrouille ennemie voit les personnages de près.'
+            reussite: 'La caisse sombre près du quai et on la repêche facilement. La pierre est fêlée.',
+            echec: 'Elle coule plus loin et on ne la retrouve qu’à la nuit. La pierre est fêlée, et une patrouille ennemie tire sur le personnage, qui subit 1d6 dégâts.'
+          },
+          {
+            situation: 'Faire changer de camp Cassian, s’il commande les voleurs',
+            competence: 'Discours',
+            dd: 14,
+            reussite: 'Il se retourne contre les soldats du Thalmor, à condition qu’on mette Tomas et Linneve à l’abri.',
+            echec: 'Il ne croit pas que le groupe puisse protéger ses gens et il se bat.'
           }
         ]}
       />
 
       <Adversaires
         liste={[
-          { nom: 'Soldat du Thalmor', nombre: '2 à 4', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Vise celui qui donne les ordres.' },
-          { nom: 'Mage de bataille', nombre: '1', sante: 12, garde: 13, attaque: 14, degats: '1d10', note: 'Reste à distance et se cache derrière la fumée.' },
-          { nom: 'Officier du Thalmor', nombre: '1', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques. Se retire à la moitié de sa Santé. Syllandil et Cassian ont ce profil quand ils dirigent la troupe.' }
+          { nom: 'Soldat du Thalmor', nombre: '2 à 4', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Vise celui qui donne les ordres. Ils sont trois sur la digue, quatre à l’entrepôt et deux au dernier assaut.' },
+          { nom: 'Mage de bataille', nombre: '1, sur la digue', sante: 12, garde: 13, attaque: 14, degats: '1d10', note: 'Reste à distance et se cache derrière la fumée.' },
+          { nom: 'Officier du Thalmor', nombre: '1', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques. Se retire à la moitié de sa Santé. Syllandil et Cassian ont ce profil quand ils dirigent les voleurs.' }
         ]}
       />
 
-      <BookSection title="La pluie, vers midi">
+      <BookSection title="Veillée à la chapelle de Dibella">
         <p>
-          Vers midi, l’orage qui menaçait depuis l’aube éclate et la flotte ennemie s’éloigne. La porte du port
-          a tenu si le Moral de l’escouade est resté au-dessus de 0. Elle a tenu également si tout le groupe est
-          parti sur la digue et y a détruit au moins une baliste. Sinon, l’ennemi occupe les quais et la ville
-          se bat derrière ses remparts. Dans les deux cas, la route de l’est reste ouverte et les personnages
-          peuvent rentrer au bastion, la forteresse où l’on construit leur vaisseau.
+          Gardez une demi-heure pour cette scène. Le soir est tombé et tout le monde s’est rassemblé dans la chapelle de
+          Dibella, juste derrière les remparts, où l’on soigne les blessés. La pierre est là aussi. Les personnages l’ont
+          apportée eux-mêmes, ou bien des pêcheurs viennent de la rapporter dans sa caisse ruisselante. Le groupe est donc au
+          complet avec ce qu’il est venu chercher, et il est temps que les joueurs sachent ce qu’ils ont vécu.
+        </p>
+        <ALire>
+          <p>
+            La pluie tombe si fort sur le toit de la chapelle qu’il faut hausser la voix pour se parler. On a poussé les
+            bancs contre les murs et couché les blessés au milieu. Près de l’autel, des femmes du quartier découpent des
+            draps en bandes. Un vieux pêcheur dort assis, la tête contre une colonne, avec sa pique encore dans la main.
+          </p>
+          <p>
+            La caisse est posée dans un coin. Quand on passe à côté, les bougeoirs de l’autel se mettent à trembler. Vers
+            la fin de la soirée, des chevaux s’arrêtent devant la porte. Une femme aux cheveux gris entre, trempée de la tête
+            aux pieds. Elle regarde d’abord les blessés, un par un, puis elle vient vers vous.
+          </p>
+        </ALire>
+        <p>
+          Montrez d’abord Nilo, avant que cette femme prenne la parole. Si Odalie est vivante, il dort contre elle, et il se
+          réveille le temps de demander la fin de l’histoire de l’évasion. Si elle est morte, il est assis tout seul à côté de
+          la caisse. Laissez les joueurs faire ce qu’ils veulent de ce moment, et n’ajoutez rien.
         </p>
         <p>
-          Dans la sacoche d’un officier mort, ils trouvent les ordres du Thalmor, une « liste de récupération ».
-          On demande à cet officier de rapporter de l’éthérium, des tablettes dwemers et des savants, vivants de
-          préférence. La prise d’Anvil est indiquée comme un simple moyen de détourner l’attention. Une ligne
-          explique même à quoi sert toute la guerre : « Occuper l’Empire jusqu’à l’assemblage, côte d’Alinor. »
-          Autrement dit, le Thalmor veut que l’Empire soit trop occupé à se battre pour remarquer la machine
-          géante qu’il finit d’assembler chez lui. Les joueurs découvriront cette machine au scénario suivant.
+          La femme aux cheveux gris est la <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj>, la générale que
+          le groupe a rencontrée au palais au scénario 8. Elle a vu le feu d’alarme depuis Kvatch et elle a marché toute la
+          journée avec son régiment. Caeso, son assistant, lui tend un papier trouvé dans la sacoche d’un officier ennemi mort
+          sur la plage. C’est une « liste de récupération ». Le Thalmor y demande à ses officiers de rapporter de l’éthérium,
+          des tablettes dwemers et des savants vivants. Serena s’assoit sur la caisse et la lit jusqu’au bout.
+        </p>
+        <p>« Combien d’hommes avez-vous perdus, capitaine ? » demande-t-elle.</p>
+        <p>« Soixante et un, dit Olvar. Peut-être plus, on n’a pas fini de chercher. »</p>
+        <p>
+          Si Olvar est mort, c’est Dalia qui répond, ou Tarn, et il lui faut s’y reprendre à deux fois pour dire le chiffre.
+          Serena se tourne ensuite vers les personnages et leur montre la dernière ligne du papier. Elle veut qu’ils
+          comprennent à quoi a servi cette journée.
         </p>
         <p>
-          La <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj>, qui commande les troupes
-          impériales de la région, arrive le soir, trempée, avec les renforts qu’on n’attendait plus. Si le
-          groupe a refusé de s’allier avec elle au scénario 8, elle a dans sa poche un ordre d’arrestation
-          contre lui. Mais elle demande d’abord à lire la liste trouvée sur l’officier. Elle s’assoit sur une
-          caisse et la lit jusqu’au bout.
-        </p>
-        <p>« Combien d’hommes avez-vous perdus, capitaine ? »</p>
-        <p>« Soixante et un, dit Olvar. Peut-être plus, on n’a pas fini. »</p>
-        <p>
-          « Ils ont envoyé trois mille soldats, et ils venaient pour une seule caisse. » Elle replie la feuille
-          et la rend au groupe. « Partez ce soir avec votre pierre. Demain matin, on m’ordonnera sans doute de
-          vous la reprendre, et je préférerais ne pas avoir à le faire. »
+          « Lisez ça. “Occuper l’Empire jusqu’à l’assemblage, côte d’Alinor.” Ils assemblent quelque chose chez eux, et toute
+          cette flotte est venue pour que nous ne regardions pas de ce côté. Je ne sais pas ce que c’est. Et pendant que nous
+          nous battions, cinq hommes sont allés droit à cette caisse. »
         </p>
         <p>
-          Si Olvar est mort, c’est Dalia ou Tarn qui répond à Serena, sans arriver à dire le chiffre. S’il est
-          vivant, il signe aux personnages, avant leur départ, un ordre de mission de la Légion. Ce papier leur
-          ouvrira les bâtiments militaires et leur évitera beaucoup de questions sur la route.
+          Elle pose la main sur le bois, qui vibre un peu. « Ils la voulaient pour la même raison que vous. Je crois qu’ils
+          veulent aller sur Masser. J’ignore ce qu’ils y cherchent, mais je veux que vous y soyez avant eux. Alors rentrez à
+          votre bastion et finissez ce navire. Partez dès l’aube. Le Conseil m’ordonnera bientôt de vous reprendre cette
+          pierre, et j’aimerais mieux que vous soyez déjà loin. »
         </p>
         <p>
-          Notez ce que le groupe emporte. Il a la pierre qui servira de cœur au vaisseau. Si elle est fêlée,
-          comptez une avarie. Il a aussi récupéré le fragment de l’Airain creux, s’il l’avait perdu.
+          Elle pose une condition à tous les groupes, même à ceux qui avaient refusé son aide au scénario 8. Caeso partira
+          devant et vivra au bastion. Il y trouvera des ouvriers et des vivres, et il lui écrira ce qui manque. Caeso n’était
+          pas au courant, et il demande d’une petite voix s’il y aura une chambre avec une fenêtre. S’il ne connaît pas encore
+          l’adresse du bastion, le groupe doit la lui donner.
+        </p>
+
+        <BookHeading>L’ordre dans la poche de Serena</BookHeading>
+        <p>
+          Dans deux cas, Serena était venue avec un ordre d’arrestation contre les personnages. Le premier est celui d’un
+          groupe qui a refusé tous les alliés au scénario 8, car le Conseil a voté la saisie de ses trouvailles. Le second est
+          celui d’un groupe qui a donné une copie du journal dwemer à l’envoyé Vedran sans qu’elle ait accepté. Elle l’avait
+          prévenu qu’elle l’arrêterait, et ses douaniers ont trouvé la copie dans les bagages d’un courrier de Morrowind.
         </p>
         <p>
-          Notez également ce qu’il laisse derrière lui. S’il a sauvé les gens de la halle, le quartier lui est
-          reconnaissant. S’il a choisi la caisse, beaucoup lui en veulent. Enfin, des soldats du Thalmor ont vu
-          les visages des personnages, et leurs portraits circulent désormais dans toute l’armée ennemie.
+          « J’avais ceci pour vous », dit-elle en sortant une feuille de sa cuirasse. Elle la regarde, puis elle la replie.
+          « La guerre a commencé ce matin. J’ai plus besoin d’un navire que d’un procès. Mais je n’ai pas oublié. » Elle ne se
+          servira pas de cet ordre. Si elle était l’alliée du groupe, cet accord est rompu et elle ne lui donnera plus de
+          bonus.
+        </p>
+
+        <BookHeading>Départ sous la pluie</BookHeading>
+        <p>
+          Si Olvar est vivant, il vient enfin demander aux personnages ce que contenait cette caisse. Quand ils le lui ont
+          dit, il réfléchit un moment, puis il leur signe un ordre de mission de la Légion. Ce papier leur ouvrira les
+          bâtiments militaires. Il leur donnera +2 au scénario 11, quand il faudra convaincre Hestor Valens, le gardien de la réserve impériale de Vilverin, de leur confier une pièce du navire.
         </p>
         <p>
-          Il peut arriver que tout le groupe tombe au combat. La partie n’est pas finie pour autant. Les
-          personnages se réveillent prisonniers dans la cale d’un navire ennemi, que l’orage a jeté sur la côte.
-          La pierre et le fragment se trouvent à bord, et ils peuvent encore s’enfuir avec. Il leur en coûte une
-          avarie pour le vaisseau, parce que la pierre s’est fêlée dans le naufrage, et une partie de leur
-          équipement.
+          Si le groupe a promis une place à Tomas et à Linneve, les compagnons de Cassian, ils partent pour le bastion dans le
+          chariot de Caeso. Cassian les regarde monter et remercie les personnages. Il reste à Anvil, parce que Dalia manque
+          de monde et que, pour une fois, personne ne lui demande de se taire.
         </p>
-        <p>Chaque personnage gagne +1 dans une compétence qu’il a utilisée quand quelque chose était en jeu.</p>
+        <p>
+          Laissez les joueurs dire au revoir à qui ils veulent, puis terminez la séance quand le chariot qui porte la pierre
+          franchit la porte de l’est. Pour vous, sachez qu’à Alinor l’assemblage dont parle la liste vient de s’achever. Le
+          scénario 10 commence trois jours plus tard, dans une auberge au bord d’un fleuve, quand le sol se met à trembler.
+        </p>
+      </BookSection>
+
+      <BookSection title="Ce que la bataille a changé">
+        <p>
+          Relisez cette liste et gardez les lignes qui correspondent à votre partie. Chaque personnage gagne aussi +1 dans une
+          compétence qu’il a utilisée quand quelque chose était en jeu.
+        </p>
+        <Bilan
+          lignes={[
+            {
+              fait: 'Le groupe repart avec la pierre d’éthérium intacte.',
+              change: 'Elle servira de cœur au vaisseau, et ce vaisseau n’aura aucune avarie à cause d’elle.',
+              quand: 'Scénario 11'
+            },
+            {
+              fait: 'La pierre est tombée à l’eau ou a subi un naufrage.',
+              change: 'Elle fera voler le vaisseau, mais elle est fêlée. Comptez une avarie, qui rend le navire moins solide.',
+              quand: 'Scénario 11'
+            },
+            {
+              fait: 'Le groupe a repris son fragment de l’Airain creux.',
+              change: 'Il a de nouveau la clé de la machine qui se trouve sur Masser. Il devra la garder jusqu’au bout du voyage.',
+              quand: 'Scénario 14'
+            },
+            {
+              fait: 'Le groupe a fait sortir les habitants de la halle.',
+              change: 'Odalie et Nilo sont vivants. Le quartier du port raconte partout ce que les personnages ont fait, et le petit garçon attend toujours la fin de son histoire.',
+              quand: 'Épilogue'
+            },
+            {
+              fait: 'Vingt habitants sont morts dans la halle.',
+              change: 'Odalie est parmi eux et Dalia s’occupe de Nilo, ou une voisine si Dalia est morte. Beaucoup d’habitants en veulent au groupe d’avoir pensé d’abord à une caisse.',
+              quand: 'Épilogue'
+            },
+            {
+              fait: 'La porte du port a tenu.',
+              change: 'Anvil est libre et Olvar est vivant. Il a signé un ordre de mission, qui donnera +2 pour convaincre Hestor Valens.',
+              quand: 'Scénario 11'
+            },
+            {
+              fait: 'La porte du port est tombée.',
+              change: 'Olvar est mort en couvrant la retraite, donc le groupe n’a pas d’ordre de mission. L’ennemi tient le quai, et il faudra plusieurs jours au régiment de Serena pour le reprendre.',
+              quand: 'Scénario 11'
+            },
+            {
+              fait: 'Le groupe a promis une place aux gens de Cassian.',
+              change: 'Tomas et Linneve vivent au bastion. La dette envers Cassian est payée et il reste un ami.',
+              quand: 'Scénario 11'
+            },
+            {
+              fait: 'Cassian a commandé les voleurs jusqu’au bout.',
+              change: 'S’il a survécu, il s’enfuit avant que le Thalmor le punisse d’avoir échoué. Le groupe ne le reverra pas.'
+            },
+            {
+              fait: 'Serena a laissé repartir le groupe avec la pierre.',
+              change: 'En échange, son assistant Caeso vit désormais au bastion. Il recrute les ouvriers et parle en son nom quand elle est absente.',
+              quand: 'Scénarios 10 et 11'
+            },
+            {
+              fait: 'Le groupe a lu la liste de récupération.',
+              change: 'Il sait que le Thalmor assemble quelque chose sur la côte d’Alinor et que la guerre sert à le cacher. Il découvrira bientôt de quoi il s’agit.',
+              quand: 'Scénario 10'
+            }
+          ]}
+        />
       </BookSection>
     </ScenarioPage>
   )

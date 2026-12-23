@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Puits-Maigre, l’auberge du Seau percé"
   },
-  "summary": "Mara-Lys tient le Seau percé, la seule auberge de Puits-Maigre. Elle est arrivée de Hauteroche avec un mari caravanier, qui est mort de fièvre la deuxième année, et elle est restée parce qu’elle n’avait nulle part où rentrer. Elle élève seule leur fils, Joss. Elle nourrit tous ceux qui arrivent affamés, même sans argent. Elle hésite beaucoup plus à cacher des fugitifs, parce que des soldats pourraient venir les chercher et s’en prendre à son garçon.",
+  "summary": "Mara-Lys tient le Seau percé, la seule auberge de Puits-Maigre, le village où le groupe se réfugie au scénario 3. Elle est arrivée de Hauteroche avec un mari caravanier, qui est mort de fièvre la deuxième année, et elle est restée parce qu’elle n’avait nulle part où rentrer. Elle élève seule leur fils, Joss. Elle nourrit tous ceux qui arrivent affamés, même sans argent. Elle hésite beaucoup plus à cacher des fugitifs comme les personnages, parce que des soldats pourraient venir les chercher et s’en prendre à son garçon.",
   "appearance": "Une Bretonne d’une quarantaine d’années, solide, les joues rouges d’avoir passé la matinée devant le four. Ses cheveux bruns tiennent dans un foulard et son tablier porte des taches de vin et de cendre. Elle regarde les gens bien en face, les poings sur les hanches.",
   "voix": "Elle parle fort, en faisant autre chose, et mélange les questions sérieuses avec les affaires de l’auberge. « Vous avez mangé ? Bon. Et ces hommes, ils sont combien ? Joss, la porte ! »",
   "personality": [
@@ -30,11 +30,12 @@
   ],
   "useInPlay": [
     "Au scénario 3, si les personnages la convainquent (Discours DD 10), elle les installe dans la salle du fond et leur montre la trappe. Ils pourront s’enfuir par là quand les soldats du Thalmor déguisés en marchands arriveront.",
-    "S’ils ne la convainquent pas, elle les nourrit quand même, mais elle envoie son fils prévenir Keld, qui les surveillera."
+    "Si le groupe a sauvé Quintus, le jeune soldat coincé sous une poutre au scénario 1, un muletier a déjà raconté l’histoire à l’auberge. Comme elle a un fils, elle les installe dans la salle du fond sans test.",
+    "S’ils ne la convainquent pas, elle les nourrit quand même, mais elle envoie Joss prévenir le guetteur Keld, qui les surveillera."
   ],
   "hooks": [
     "Un client trop aimable pose des questions sur ses habitués. Elle pense que c’est un espion et demande aux personnages de l’éloigner sans provoquer de bagarre.",
-    "Si le Thalmor s’est vengé sur le village après leur passage, elle leur écrira pour leur raconter ce qui s’est passé et qui est mort."
+    "Au scénario 15, Joss peut apporter une lettre de Puits-Maigre. Le Thalmor y est revenu une fois, l’hiver suivant, et les villageois l’ont repoussé."
   ],
   "connections": [
     {
@@ -65,7 +66,7 @@
     {
       "slug": "riven-sloane",
       "relation": "arrangement",
-      "note": "Il paie d’avance pour garder toujours la même table. Elle se doute qu’il y vend des faux papiers et ne lui pose pas de questions."
+      "note": "Ce faussaire paie d’avance pour garder toujours la même table. Elle se doute qu’il y vend des faux papiers et ne lui pose pas de questions."
     }
   ],
   "tags": [

@@ -8,7 +8,17 @@ export const metadata = { title: 'Les scénarios' }
 export default function Page() {
   return (
     <BookPage>
-      <Hero art="act-ii" eyebrow="Maître du jeu" title="Les scénarios" subtitle="Quinze séances, quatre actes. À jouer dans l’ordre." />
+      <Hero
+        art="act-ii"
+        eyebrow="Maître du jeu"
+        title="Les scénarios"
+        subtitle="Quinze aventures à jouer dans l’ordre, d’un cachot jusqu’à la lune rouge."
+      />
+      <div className="content mb-12">
+        <p>
+          Chaque scénario occupe une séance de trois à cinq heures et commence là où le précédent s’est arrêté. Avant de préparer le premier, lisez <Link href="/campagne">la page de la campagne</Link>, qui raconte toute l’histoire et ses raisons. La page de chaque acte vous dit ensuite d’où viennent les personnages, où ils vont et ce que vous devez noter en chemin.
+        </p>
+      </div>
       {ACTS.map((act) => (
         <section key={act.id} className="mb-12">
           <h2 className="book-section-title">
@@ -16,6 +26,9 @@ export default function Page() {
               Acte {act.roman}. {act.title}
             </Link>
           </h2>
+          <div className="content">
+            <p>{act.pitch}</p>
+          </div>
           <ul className="entry-list">
             {SCENARIOS.filter((s) => s.act === act.id).map((s) => (
               <li key={s.id}>

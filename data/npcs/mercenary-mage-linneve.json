@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Le goulet, à la sortie de l’Airain creux"
   },
-  "summary": "Linneve a étudié la magie à Haltevoie jusqu’à ce que sa famille ne puisse plus payer, et elle s’est engagée chez Cassian Vel en pensant y rester une saison. Elle lance des rideaux de fumée et des illusions pour que les combats s’arrêtent avant qu’il y ait trop de blessés. Elle a aussi un don qu’elle ne s’explique pas, celui d’entendre l’éthérium, un cristal magique très rare, qui émet pour elle une sorte de note. C’est précieux pour ce contrat, puisque sa compagnie doit en rapporter un morceau au Thalmor.",
+  "summary": "Linneve a étudié la magie à Haltevoie jusqu’à ce que sa famille ne puisse plus payer, et elle s’est engagée chez le capitaine Cassian Vel en pensant y rester une saison. Elle lance des rideaux de fumée et des illusions pour que les combats s’arrêtent avant qu’il y ait trop de blessés. Elle a aussi un don qu’elle ne s’explique pas : elle entend l’éthérium, un cristal magique très rare, qui émet pour elle une sorte de note. Ce don est précieux au scénario 7, puisque sa compagnie doit prendre aux personnages un morceau de ce cristal à la sortie de l’Airain creux, pour le compte du Thalmor.",
   "appearance": "Une Bretonne d’à peine trente ans, menue, pâle, avec des cernes et des cheveux bruns coupés court. Elle porte une armure légère un peu trop grande par-dessus une robe de voyage tachée. Elle a l’air distraite et tourne souvent la tête sur le côté, parce qu’elle écoute.",
   "personality": [
     "Discrète",
@@ -19,13 +19,13 @@
     "Curieuse, même quand elle ne devrait pas"
   ],
   "goals": [
-    "Aider Cassian à récupérer les reliques et toucher sa part, qui paierait enfin la fin de ses études.",
-    "Faire en sorte que le combat dure le moins longtemps possible.",
-    "Comprendre d’où vient la note qu’elle entend et pourquoi elle est la seule à l’entendre."
+    "Elle veut aider Cassian à récupérer les reliques et toucher sa part, qui paierait enfin la fin de ses études.",
+    "Elle essaie de faire en sorte que le combat dure le moins longtemps possible.",
+    "Elle voudrait comprendre d’où vient la note qu’elle entend et pourquoi elle est la seule à l’entendre."
   ],
   "secrets": [
     "Elle perçoit la note de l’éthérium à moins de dix pas. Si les personnages donnent un faux à Cassian alors que le vrai fragment est tout près, elle le sait.",
-    "Elle a deviné que Cassian leur cache une partie du contrat. Il s’agit de l’ordre de ne laisser aucun témoin. Elle attend qu’il en parle et commence à s’inquiéter."
+    "Elle a deviné que Cassian leur cache une partie du contrat, sans savoir laquelle. Il s’agit de l’ordre de tuer tous les témoins. Elle attend qu’il en parle et commence à s’inquiéter."
   ],
   "useInPlay": [
     "Au premier tour, elle lance un rideau de fumée qui donne -2 à toutes les attaques à distance, y compris celles de Tomas.",
@@ -34,7 +34,8 @@
   ],
   "hooks": [
     "Si on la capture, elle raconte tout ce qu’elle sait du contrat. Cassian doit remettre les objets avant l’aube à un jeune courrier haut-elfe, dans un relais de montagne.",
-    "Si elle repart libre, elle peut écrire aux personnages des mois plus tard. Elle entend de nouveau cette note, beaucoup plus forte, du côté de la mer. C’est le second morceau d’éthérium, celui que le groupe trouvera au port d’Anvil au scénario 9."
+    "Si elle repart libre, elle peut écrire aux personnages quelques semaines plus tard. Elle entend de nouveau cette note, beaucoup plus forte, du côté de la mer. C’est la grosse pierre d’éthérium que le groupe ira chercher au port d’Anvil au scénario 9.",
+    "Le Thalmor la recherche après le scénario 7, parce que Cassian a laissé vivre les témoins. S’il est l’ami du groupe au scénario 9, il demande pour elle et pour Tomas une place au bastion. Au scénario 15, tous trois tiennent une auberge."
   ],
   "connections": [
     {
@@ -45,7 +46,7 @@
     {
       "slug": "mercenary-archer-tomas-rell",
       "relation": "équipier",
-      "note": "Il prend son tour de garde quand elle a mal dormi et ne lui en parle jamais."
+      "note": "C’est l’archer de l’équipe. Il prend son tour de garde quand elle a mal dormi et ne lui en parle jamais."
     }
   ],
   "tags": [
@@ -63,6 +64,7 @@
   },
   "voix": "Elle a une voix douce, laisse ses phrases en suspens et répond parfois à la question précédente. « Pardon, vous disiez ? » « Il y a un bruit, là, dans votre sac. Non, rien. Enfin, si. »",
   "scenarios": [
-    "act-ii/courtesy-of-steel"
+    "act-ii/courtesy-of-steel",
+    "act-iv/resolution-activation-or-failure"
   ]
 }

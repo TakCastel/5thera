@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes (la Récolte de nuit)"
   },
-  "summary": "Mira a passé toute sa vie à Val-aux-Gerbes. Elle y a accouché la moitié des habitants et en a marié beaucoup d’autres, dont les Orsel, un couple qu’elle a retrouvé étranglé un matin, après le passage de pillards. Elle est allée elle-même demander de l’aide à la ville, où on l’a fait attendre trois heures avant de la renvoyer. Elle en est revenue furieuse, et elle a organisé une quête. Elle a peur elle aussi, mais elle le cache pour ne pas inquiéter les autres.",
+  "summary": "Mira a passé toute sa vie à Val-aux-Gerbes, un hameau à moins d’une journée de la grande ville de l’acte II. Elle y a accouché la moitié des habitants et en a marié beaucoup d’autres, dont les Orsel, un couple qu’elle a retrouvé étranglé un matin, après le passage de pillards. Elle est allée elle-même demander de l’aide à la ville, où on l’a fait attendre trois heures avant de la renvoyer. Elle en est revenue furieuse et elle a organisé une quête pour payer des gens capables de défendre le hameau. Au scénario 5, c’est elle qui reçoit le groupe dans sa cuisine et lui confie ce travail. Elle a peur elle aussi, mais elle le cache pour ne pas inquiéter les autres.",
   "appearance": "C’est une Bretonne de plus de soixante-dix ans, petite et encore solide, un peu voûtée par le travail des champs. Elle porte un manteau rapiécé par-dessus son tablier. Son visage est très ridé, ses mains sont crevassées, et elle a noué ses cheveux gris à la va-vite, parce qu’elle dort mal depuis une semaine.",
   "voix": "Elle parle simplement, sans détour, et elle répète les choses auxquelles elle tient. « Ils ont laissé le grain. Je vous le dis, ils ont laissé le grain. » Quand elle a de la peine, elle change de sujet et propose à manger.",
   "personality": [
@@ -26,26 +26,26 @@
   ],
   "secrets": [
     "Elle a remarqué que les pillards laissaient le grain. Ils cherchent donc autre chose. Elle ne l’a pas dit en ville, de peur qu’on se moque d’elle.",
-    "L’an dernier, un homme bien habillé est passé demander si quelqu’un gardait de la « ferraille des Nains », c’est-à-dire des objets dwemers. Elle a répondu non. Elle se demande maintenant s’il y a un rapport avec les pillards, et elle a raison."
+    "L’an dernier, un homme bien habillé est passé demander si quelqu’un gardait de la « ferraille des Nains », c’est-à-dire des objets dwemers. Elle a répondu non. Elle se demande maintenant s’il y a un rapport avec les pillards, et elle a raison, car c’est le Thalmor qui les paie."
   ],
   "useInPlay": [
     "C’est elle qui confie le travail au groupe. La bourse qu’elle tend contient les économies de onze familles.",
-    "Si les choses se passent bien, elle offrira plus tard un toit en dehors de la ville et les nouvelles de la campagne."
+    "Si le hameau est débarrassé de ses pillards, elle offre au groupe un toit en dehors de la ville et les nouvelles de la campagne."
   ],
   "hooks": [
-    "Quand Skerr, l’assassin des Orsel, est livré au hameau, elle demande aux personnages de décider de son sort devant tout le monde.",
-    "Les Orsel sont morts parce que les pillards cherchaient un coffret caché chez leur voisin Odran. Elle finira par l’apprendre, et elle en voudra au groupe s’il le savait et ne lui a rien dit."
+    "Si Skerr, l’homme qui a étranglé les Orsel, est livré au hameau, elle demande aux personnages de décider de son sort devant tout le monde.",
+    "Les Orsel sont morts parce que les pillards cherchaient un coffret caché chez leur voisin Odran. Avant le départ du groupe, elle lui demande pourquoi on s’en est pris à eux. Si les personnages lui cachent ce qu’ils savent et qu’elle l’apprend plus tard, elle leur en voudra."
   ],
   "connections": [
     {
       "slug": "farmer-hadrin-sel",
       "relation": "le protège",
-      "note": "Elle le protège comme les autres, tout en sentant bien qu’il lui cache quelque chose."
+      "note": "Odran habite à côté de la maison des Orsel. Elle le protège comme les autres, tout en sentant bien qu’il lui cache quelque chose."
     },
     {
       "slug": "bandit-captain-ronvek",
       "relation": "sa victime",
-      "note": "Il pille son hameau. Elle ne l’a jamais vu et ne connaît de lui que des traces dans un champ."
+      "note": "C’est le chef des pillards. Elle ne l’a jamais vu et ne connaît de lui que des traces dans un champ."
     }
   ],
   "scenarios": [

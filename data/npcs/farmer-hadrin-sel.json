@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes (la Récolte de nuit)"
   },
-  "summary": "Odran cultive la même terre que ses parents, à côté de la maison des Orsel. L’an dernier, il a trouvé au fond d’un ravin des morceaux de machines dwemers, dans un métal qui ne rouille pas, et il les a rapportés pour amuser ses enfants. Il a compris trop tard que des gens les cherchaient. Les pillards se sont trompés de maison et ont tué ses voisins. Cette nuit-là, il a entendu du bruit chez eux et il n’est pas sorti. Il n’en a parlé à personne, et il ne dort presque plus.",
+  "summary": "Odran cultive la même terre que ses parents dans le hameau de Val-aux-Gerbes, à côté de la maison des Orsel. L’an dernier, il a trouvé au fond d’un ravin des morceaux de machines dwemers, dans un métal qui ne rouille pas, et il les a rapportés pour amuser ses enfants. Il a compris trop tard que des gens les cherchaient. Des pillards se sont trompés de maison et ont tué ses voisins. Cette nuit-là, il a entendu du bruit chez eux et il n’est pas sorti. Il n’en a parlé à personne, et il ne dort presque plus. Le groupe le rencontre au scénario 5, en cherchant ce que veulent ces pillards.",
   "appearance": "C’est un Rougegarde d’une quarantaine d’années, grand et maigre, qui se tient courbé quand on lui parle. Il porte des vêtements de travail usés aux genoux et des bottes pleines de terre. Il n’est pas rasé depuis plusieurs jours, il a les yeux rouges, et il sursaute quand on remue une chaîne ou un outil.",
   "voix": "Il parle peu, avec beaucoup d’hésitations, et il commence toujours par un sujet sans importance. « Il fait lourd. Vous avez eu de la route, non ? » Si on le laisse aller jusqu’au bout sans le brusquer, il finit par dire la vérité.",
   "personality": [
@@ -26,15 +26,15 @@
   ],
   "secrets": [
     "Le coffret que cherchent les pillards est caché chez lui, sous la mangeoire de l’étable.",
-    "Il peut conduire les personnages au ravin où il l’a trouvé."
+    "Il peut conduire les personnages au ravin où il a trouvé ces morceaux de machines."
   ],
   "useInPlay": [
     "Le groupe devra décider s’il révèle ou non au hameau pourquoi les Orsel sont morts, et c’est le choix le plus difficile de cette affaire.",
-    "Il faut un test de Discours DD 12 pour qu’il parle. S’il se ferme, il essaiera de déplacer le coffret la nuit même."
+    "Il faut un test de Discours DD 12 pour qu’il avoue que le coffret est chez lui. En cas d’échec, il se ferme et essaie de déplacer le coffret la nuit même."
   ],
   "hooks": [
     "Il donne le coffret à ceux qui lui promettent de se taire. On y trouve une tige d’airain, qui donne +2 à un seul test sur un mécanisme de l’Airain creux, la ruine du scénario 6.",
-    "Si les personnages révèlent ce qu’il a fait, il quitte le hameau et demande à les suivre."
+    "Si les personnages révèlent ce qu’il a fait, il doit quitter le hameau avec sa femme et ses enfants. Il demande au groupe de les accompagner jusqu’à la ville, où le contact des personnages lui trouve un travail de palefrenier."
   ],
   "connections": [
     {
@@ -45,7 +45,7 @@
     {
       "slug": "bandit-captain-ronvek",
       "relation": "cherché par lui",
-      "note": "Ronvek est payé pour voler son coffret. Il ne sait pas encore qu’il est chez lui."
+      "note": "Ce chef de pillards est payé pour voler son coffret. Il ne sait pas encore que c’est lui qui le possède."
     }
   ],
   "scenarios": [

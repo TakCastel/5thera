@@ -12,7 +12,7 @@
     "act": "I",
     "location": "Fort Brisegrès, la cellule d’en face"
   },
-  "summary": "S’rifa est une Khajiite, du peuple des hommes-chats, qui gagne sa vie en passant de la contrebande. Pendant des années, elle a fait transiter ses marchandises par Fort Brisegrès, en les cachant dans les gaines d’entretien derrière les murs. Brolin, le gardien des cachots, la laissait faire parce qu’elle le payait. Quand il a eu peur de se faire prendre, il l’a dénoncée, et c’est pour cela qu’elle est en prison au début de la campagne. D’autres l’avaient déjà livrée aux autorités pour s’éviter des ennuis, si bien qu’elle se méfie de tout le monde. Elle s’attache pourtant vite à ceux qui la traitent bien, même si elle leur vole de petites choses.",
+  "summary": "S’rifa est une Khajiite, du peuple des hommes-chats, qui gagne sa vie en passant de la contrebande. Pendant des années, elle a fait transiter ses marchandises par Fort Brisegrès, en les cachant dans les gaines d’entretien derrière les murs. Brolin, le gardien des cachots, la laissait faire parce qu’elle le payait. Quand il a eu peur de se faire prendre, il l’a dénoncée, et c’est pour cela qu’elle occupe la cellule d’en face au scénario 1. D’autres l’avaient déjà livrée aux autorités pour s’éviter des ennuis, si bien qu’elle se méfie de tout le monde. Elle s’attache pourtant vite à ceux qui la traitent bien, même si elle leur vole de petites choses. Elle peut guider le groupe dans les collines au scénario 2 et l’aider au village au scénario 3. S’il lui doit une faveur, elle l’attend à la Cité impériale au scénario 8.",
   "appearance": "Une Khajiite maigre d’une trentaine d’années, au pelage gris qui serait plus clair si elle pouvait se laver. Elle flotte dans une veste d’homme dont elle a recousu la doublure elle-même. Elle a une oreille un peu déchirée, de grands yeux jaunes, et des mains qui ne restent jamais tranquilles.",
   "voix": "Elle parle d’elle-même en disant son nom, « S’rifa », se plaint beaucoup et change de sujet quand on l’embarrasse. « S’rifa a froid. Vous n’avez pas une couverture ? Rien ? » « Non mais vous avez vu l’heure ? On y va ? »",
   "personality": [
@@ -26,17 +26,21 @@
     "Elle ne supporte plus que des gens la livrent pour se tirer d’affaire. Si elle pense que les personnages vont faire la même chose, elle les quitte."
   ],
   "secrets": [
-    "Le dossier volé au Thalmor contient trois feuillets. Si les personnages le perdent au scénario 1, elle a réussi à en sortir un avant, celui qui donne la position d’une ruine appelée l’Airain creux. Elle a peur de leur réaction et attend le scénario 2 ou 3 pour l’avouer.",
-    "Elle a déjà transporté des caisses qui portaient le cachet du dossier, trois plumes autour d’un œil. Elle sait que Celinne Fairmont, à Haltevoie, et Salim Jarin, à Sentinelle, s’intéressent à ce signe.",
+    "Elle a une copie de la feuille du dossier qui mène à l’Airain creux, la ruine de l’acte II. Trois semaines avant l’attaque, juste avant son arrestation, elle a trouvé l’étui dans la salle des casiers en passant par une gaine. Elle a pris cette feuille pour une carte au trésor et l’a recopiée, avec le dessin des trois plumes. Puis elle a remis l’original en place et recollé le cachet. Sa copie est cousue dans la doublure de sa veste.",
+    "Elle a lu les deux autres feuilles sans les copier. Elle peut les résumer : une longue liste de pièces de machines livrées près d’Alinor, et une lettre d’un certain Vaelion Sul qui ordonne de faire taire ceux qui l’ont lue.",
+    "Elle a déjà transporté des caisses qui portaient le même cachet, trois plumes autour d’un œil. Elle sait que Celinne Fairmont, à Haltevoie, et Salim Jarin, à Sentinelle, s’intéressent à ce signe.",
     "Elle sait quels gardes du fort acceptent de l’argent, et lesquels sont violents."
   ],
   "useInPlay": [
-    "Au scénario 1, elle prête l’épingle en os qui permet de crocheter les serrures des cellules et explique comment le fort est construit. Au scénario 2, si on l’a libérée et bien traitée, elle guide le groupe dans les collines et lui donne +2 à un test.",
-    "Au scénario 3, si Ammar n’est pas là, c’est elle qui donne aux personnages les noms de Celinne et de Salim, les deux contacts de l’acte II. Elle demande en échange une faveur, qu’elle réclamera plus tard."
+    "Au scénario 1, elle prête l’épingle en os qui permet de crocheter les serrures des cellules, contre la promesse qu’on lui ouvre sa porte juste après. Elle explique aussi comment le fort est construit.",
+    "Au scénario 2, si on l’a libérée et bien traitée, elle guide le groupe dans les collines et lui donne +2 à un test. Si le dossier a été perdu, elle avoue à l’aube, contre une faveur, qu’elle possède une copie de la feuille de la ruine. Si le groupe est capturé, elle garde sa copie, peut venir le délivrer et lui donnera la feuille au village.",
+    "Au scénario 3, si Ammar n’est pas là, c’est elle qui donne aux personnages les noms de Celinne et de Salim, les deux contacts de l’acte II, en échange d’une faveur. Si le groupe n’a pas la feuille de la ruine et qu’elle ne l’a pas encore donnée, elle la donne ici dans tous les cas.",
+    "Si les personnages l’ont trahie, elle ne se montre pas au scénario 3. Elle est passée au village avant eux et a vendu sa copie au faussaire Riven Sloane, qui la leur remet."
   ],
   "hooks": [
-    "Si on la traite bien, on la recroisera souvent sur les routes de caravanes, toujours avec quelque chose à vendre ou à raconter.",
-    "Si les personnages la trahissent, elle vend leur description au Thalmor. Elle en aura honte et leur rendra la moitié de l’argent."
+    "Si le groupe lui doit une faveur, elle la réclame au scénario 8, au Front de mer de la Cité impériale. Une feuille d’arrestation à son nom est rangée dans le bureau de Caeso, l’assistant de la légate, et elle veut que les personnages la fassent disparaître. Ils ne lui doivent qu’une seule faveur, même si elle les a aidés deux fois.",
+    "S’ils refusent, elle indique à l’espionne aux gants fins où ils rangent leurs affaires, et leurs papiers sont recopiés pendant la nuit pour le Thalmor.",
+    "Au moment des adieux, au scénario 3, elle vole un petit objet à l’un des personnages. Ne dites rien. Elle vient le lui rendre à l’épilogue du scénario 15, affreusement gênée."
   ],
   "connections": [
     {
@@ -70,6 +74,7 @@
     "act-i/prison-escape",
     "act-i/the-pursuit",
     "act-i/the-refuge",
+    "act-iii/the-weight-of-thrones",
     "act-iv/resolution-activation-or-failure"
   ],
   "stats": {

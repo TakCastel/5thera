@@ -12,7 +12,7 @@
     "act": "III",
     "location": "La cale sèche du bastion"
   },
-  "summary": "Helvion est le maître artificier du Synode, l’assemblée officielle des mages. C’est lui qui transforme un vieux navire volant dwemer en vaisseau capable de quitter Nirn. Il y a douze ans, dans la ville de Cheydinhal, il a signé une pompe de mine sans la vérifier. Elle a cédé et tué deux hommes. Depuis, il ne fait plus confiance à personne, pas même à lui, et il revient la nuit contrôler tout ce que ses ouvriers ont monté dans la journée. Il est persuadé que le vaisseau finira par avoir un accident. Il embarque quand même, parce qu’il ne se voit pas envoyer des gens là-haut dans un navire qu’il n’oserait pas prendre.",
+  "summary": "Helvion est le maître artificier du Synode, l’assemblée officielle des mages. L’Empire gardait depuis deux siècles, dans un hangar du lac Rumare, une grande carcasse dwemer que personne n’avait su identifier. On l’a reconnue grâce aux plans du groupe, puis démontée et remontée dans son bastion, et Helvion la transforme en vaisseau capable de quitter Nirn. Le groupe fait sa connaissance sur ce chantier, au scénario 11. Il y a douze ans, dans la ville de Cheydinhal, il a signé une pompe de mine sans la vérifier. Elle a cédé et tué deux hommes. Depuis, il ne fait plus confiance à personne, lui compris, et il revient la nuit contrôler tout ce que ses ouvriers ont monté dans la journée. Il est persuadé que le vaisseau finira par avoir un accident. Il embarque quand même au scénario 12, parce qu’il ne se voit pas envoyer des gens là-haut dans un navire qu’il n’oserait pas prendre.",
   "appearance": "Helvion a cinquante-cinq ans, une carrure massive qui commence à se voûter et des avant-bras de forgeron. Il a le crâne dégarni, une barbe grise coupée au couteau et des cernes profonds. Il porte un tablier de cuir brûlé par endroits sur une chemise qui a dû être blanche, et ses mains sont noires d’huile jusqu’aux coudes.",
   "personality": [
     "Exigeant",
@@ -20,32 +20,33 @@
     "Courageux quand personne ne regarde"
   ],
   "goals": [
-    "Il veut que le vaisseau décolle sans se briser. Il surveille sans arrêt le cœur, la grosse pierre d’éthérium qui lui donne son énergie et qui peut s’emballer.",
+    "Il veut que le vaisseau décolle sans se briser. Il surveille sans arrêt le cœur, la grosse pierre d’éthérium rapportée d’Anvil, qui lui donne son énergie et qui peut s’emballer.",
     "Il veut surtout ramener tout l’équipage, parce qu’il ne supporterait pas de perdre encore quelqu’un par sa faute."
   ],
   "secrets": [
-    "Sur les plans des Dwemers, quelqu’un a écrit des avertissements dans les marges. Ils disent que la pierre fait un bruit qui peut attirer des créatures dans le Vide. Helvion les a lus et n’en parle à personne, de peur qu’on renonce à partir. Il l’avoue seulement pendant le voyage, au scénario 12.",
+    "Dans les marges des textes dwemers rapportés de l’Airain creux, quelqu’un a laissé onze avertissements. Ils disent que la pierre fait un bruit qui peut attirer des créatures dans le Vide, l’espace qui sépare Nirn des lunes. Helvion les a lus et n’en parle à personne, de peur qu’on renonce à partir. Il l’avoue seulement pendant le voyage, au scénario 12.",
     "La nuit, il défait et refait le travail des autres. Il a honte de ne pas pouvoir s’en empêcher et refuse de s’expliquer, ce qui lui donne l’air coupable du sabotage."
   ],
   "useInPlay": [
-    "Au scénario 11, quelqu’un sabote le vaisseau et Helvion est l’un des trois suspects. Il est innocent. Le coupable est gaucher et lui est droitier, et les erreurs qu’il corrige la nuit sont de vraies erreurs.",
-    "Chaque réparation qu’il propose rend des points de Coque, le chiffre qui mesure la solidité du vaisseau, mais elle prend du temps.",
-    "Au scénario 12, il descend le long de la coque au bout d’une corde pour redresser une plaque. Si la corde glisse, ce sont les joueurs qui décident de le laisser finir ou de le remonter."
+    "Au scénario 11, quelqu’un sabote le vaisseau et Helvion est l’un des trois suspects. Il est innocent. Le coupable, Lucan Meroval, est gaucher et Helvion est droitier. Les erreurs qu’il corrige la nuit sont de vraies erreurs.",
+    "La Coque est le chiffre qui mesure la solidité du vaisseau. Chaque réparation qu’Helvion propose lui rend des points, mais elle prend du temps.",
+    "Au scénario 12, il descend le long de la coque au bout d’une corde pour redresser une plaque. Si la corde glisse, ce sont les joueurs qui décident de le laisser finir ou de le remonter.",
+    "S’il a survécu, il descend avec le groupe au scénario 14 et offre une réussite à l’étape où il faut pousser les anneaux du Pylône."
   ],
   "hooks": [
     "Il réclame depuis des semaines un outil dwemer resté dans une caisse que le Synode refuse d’ouvrir.",
-    "Au scénario 15, quelqu’un peut devoir rester sur la lune, assis dans le siège du Pylône, pour faire fonctionner la machine. Helvion en a peur et le dit, mais il accepte si on lui promet que quelqu’un viendra le remplacer un jour."
+    "Au scénario 15, quelqu’un peut devoir s’asseoir pour toujours dans le siège du Pylône, la machine de la lune, afin qu’elle reste en marche. Helvion en a peur et le dit, mais il accepte si on lui promet que quelqu’un viendra le remplacer un jour."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
       "relation": "sous ses ordres",
-      "note": "C’est sa supérieure. Il trouve ses règles de sécurité bien faites, mais il supporte mal ses querelles avec les autres mages."
+      "note": "C’est sa supérieure au Synode. Il trouve ses règles de sécurité bien faites, mais il supporte mal ses querelles avec les autres mages."
     },
     {
       "slug": "mananaut-savant-irius-quill",
       "relation": "le consulte",
-      "note": "Quand une panne ne s’explique pas par la mécanique, il va demander son avis au savant."
+      "note": "Quand une panne ne s’explique pas par la mécanique, il va demander son avis à ce savant."
     },
     {
       "slug": "whisper-agent-silene-noct",

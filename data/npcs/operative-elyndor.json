@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Fort Brisegrès, les casiers"
   },
-  "summary": "Elyndor est un espion du Thalmor, le parti qui gouverne le royaume des Hauts-Elfes. On l’envoie quand il faut entrer quelque part sans se battre. Il a fait un peu de théâtre dans sa jeunesse et il en a gardé le goût des costumes. Un mois avant l’attaque de Fort Brisegrès, déguisé en marchand, il a acheté à Brolin, le gardien des cachots, le plan des gaines d’entretien, d’étroits passages derrière les murs du fort. Le soir de l’attaque, il entre par là pour reprendre le dossier volé au Thalmor. Il préfère toujours un arrangement à un meurtre. Il a surtout très peur de mourir pour des papiers qu’on lui interdit de lire.",
+  "summary": "Elyndor est un espion du Thalmor, le parti qui gouverne le royaume des Hauts-Elfes. On l’envoie quand il faut entrer quelque part sans se battre. Il a fait un peu de théâtre dans sa jeunesse et il en a gardé le goût des costumes. Un mois avant l’attaque de Fort Brisegrès, déguisé en marchand, il a acheté à Brolin, le gardien des cachots, le plan des gaines d’entretien, d’étroits passages derrière les murs du fort. Au scénario 1, il entre par là pour reprendre le dossier volé au Thalmor, et le groupe peut le surprendre dans la salle des casiers. S’il survit, il vient lui-même chercher les évadés à Puits-Maigre au scénario 3. Il préfère toujours un arrangement à un meurtre, et il a surtout très peur de mourir pour des papiers qu’on lui interdit de lire.",
   "appearance": "Un Haut-Elfe encore jeune, plus petit que la moyenne de son peuple, ce qui l’aide à passer inaperçu. Il porte une armure légère sous une cape de marchand un peu usée. Son visage est aimable et assez banal, avec un sourire facile, et on a du mal à le décrire une fois qu’il est parti.",
   "voix": "Il parle bas, avec bonne humeur, et devient plus bavard quand il a peur. « Attendez, attendez. On peut sûrement s’entendre. » « Merci, c’est très gentil à vous. »",
   "personality": [
@@ -20,7 +20,7 @@
     "Patient"
   ],
   "goals": [
-    "Il doit rapporter le dossier à Larethil, l’officière qui dirige l’attaque, sans que le cachet de cire ait été brisé.",
+    "Il doit rapporter le dossier à Larethil, l’officière qui dirige l’attaque, sans que le cachet de cire ait été brisé. Il ignore que S’rifa l’a déjà décollé puis recollé trois semaines plus tôt.",
     "Il ne veut pas qu’on puisse le reconnaître, car un espion dont on connaît le visage ne peut plus travailler.",
     "Il cache à ses propres collègues ses déguisements et ses contacts, pour qu’ils ne puissent rien révéler s’ils étaient capturés."
   ],
@@ -30,11 +30,13 @@
   ],
   "useInPlay": [
     "Au scénario 1, il est dans la salle des casiers et tient le dossier. Si les personnages le laissent partir avec, il leur indique une porte non surveillée, au nord du fort, et il dit la vérité. Il va ensuite remettre le dossier à Larethil dans la cour, ce qui leur donne une dernière occasion de le lui prendre.",
-    "Au scénario 3, s’il a survécu, il arrive à Puits-Maigre avec deux éclaireurs pour retrouver les évadés. Il se fait passer pour un marchand de tissu et offre à boire à tout le monde pour délier les langues."
+    "Au scénario 2, s’il a survécu, il marche avec Larethil dans les collines. C’est avec lui qu’elle parle de l’avis de recherche quand le groupe les écoute.",
+    "Au scénario 3, il s’est porté volontaire pour retrouver les évadés. S’il avait passé un marché avec eux au fort, il a désobéi à Larethil et veut les rattraper avant qu’elle l’apprenne. Il arrive à Puits-Maigre avec deux éclaireurs, se fait passer pour un marchand de tissu et offre à boire à tout le monde pour délier les langues."
   ],
   "hooks": [
     "Si les personnages lui prennent sa liste de marchands, ils sauront qui surveiller en arrivant à Haltevoie ou à Sentinelle, à l’acte II.",
-    "S’il s’échappe de Puits-Maigre, il donne leur description au Thalmor. L’acte II commence alors avec un point d’Attention, la jauge qui mesure ce que le Thalmor sait du groupe."
+    "S’il a vu les personnages à Puits-Maigre et qu’il s’en échappe, il donne leur description au Thalmor. L’acte II commence alors avec un point d’Attention, la jauge qui mesure ce que le Thalmor sait du groupe.",
+    "S’il est encore en vie au scénario 15, il joue dans une troupe de théâtre à la Cité impériale. Il reconnaît un personnage depuis la scène et oublie son texte."
   ],
   "connections": [
     {
@@ -50,7 +52,7 @@
     {
       "slug": "warden-brolin",
       "relation": "acheteur",
-      "note": "Déguisé en marchand, il lui a acheté le plan des gaines par lesquelles il est entré dans le fort."
+      "note": "Déguisé en marchand, il a acheté à ce gardien le plan des gaines par lesquelles il est entré dans le fort."
     }
   ],
   "tags": [
@@ -62,7 +64,8 @@
   "scenarios": [
     "act-i/prison-escape",
     "act-i/the-pursuit",
-    "act-i/the-refuge"
+    "act-i/the-refuge",
+    "act-iv/resolution-activation-or-failure"
   ],
   "stats": {
     "garde": 12,

@@ -12,7 +12,7 @@
     "act": "II",
     "location": "Grande ville (Haltevoie ou Sentinelle)"
   },
-  "summary": "Vaelor travaille pour le Thalmor, les Hauts-Elfes qui gouvernent le Domaine aldmeri. Il retrouve ce qu’ils ont perdu, qu’il s’agisse d’un objet ou d’une personne. Il a commencé comme commis aux écritures, à Alinor, et il en a gardé l’habitude de tout noter dans un carnet. Au scénario 1, la justicière Larethil devait récupérer un dossier volé par un certain Ammar al-Rihad, et elle n’a pas réussi à étouffer l’affaire. C’est lui qu’on a chargé de retrouver ces papiers et ceux qui les ont lus. S’il réussit, il aura un meilleur poste. Il ne prend pas plaisir à faire peur. Il préfère suivre les gens pendant des jours plutôt que de les arrêter trop tôt, car cela lui permet de découvrir à qui ils parlent.",
+  "summary": "Vaelor travaille pour le Thalmor, le parti qui gouverne les Hauts-Elfes du Domaine aldmeri, et son métier consiste à retrouver les gens et les objets que ses chefs ont perdus. Il a commencé comme commis aux écritures à Alinor, si bien qu’il note encore tout dans un carnet. Quand la justicière Larethil a laissé échapper les prisonniers de Fort Brisegrès, au scénario 1, on l’a rappelée et punie, et c’est à lui qu’on a confié l’affaire. Il se trouvait déjà dans la grande ville de l’acte II pour les achats du chantier secret d’Alinor. Il attend donc que les évadés y viennent poser des questions, avec l’espoir d’obtenir un meilleur poste s’il les attrape. Il préfère suivre les gens pendant des jours plutôt que de les arrêter trop tôt, parce qu’il veut savoir à qui ils ont parlé. Le groupe l’aperçoit au scénario 4, trouve un mot de sa main au scénario 8 et peut lui parler face à face au scénario 10, dans une chapelle de Skingrad.",
   "appearance": "C’est un Haut-Elfe mince, plus jeune que ses collègues, qu’on prendrait facilement pour le fils d’un bon marchand. Il porte un long manteau brun bien coupé, des bottes de marche et des gants propres. Il a le visage étroit, les cheveux blonds attachés sur la nuque, et il se tient toujours un peu en retrait, près d’une porte.",
   "voix": "Il parle bas et poliment, avec des phrases complètes, comme un employé derrière son guichet. « Excusez-moi, je crois que nous nous sommes déjà croisés. C’était sur la route, non ? » Il termine parfois la phrase des autres, et il se trompe rarement.",
   "personality": [
@@ -21,49 +21,53 @@
     "Sûr de lui au point de mettre mal à l’aise"
   ],
   "goals": [
-    "Il veut reprendre aux personnages le dossier volé au Thalmor et le rapporter complet, avec ses trois feuillets.",
+    "Il recherche les évadés de Brisegrès et le dossier volé au Thalmor, s’ils l’ont encore. Si le Thalmor a déjà repris ce dossier, il cherche la copie que quelqu’un en a faite, car on a remarqué que le cachet de cire avait été recollé.",
     "Il dresse la liste de tous ceux qui ont parlé aux personnages, pour savoir jusqu’où l’information a pu aller.",
-    "Il doit faire partir à la date prévue l’expédition qui va piller l’Airain creux, une ruine dwemer, sans que la ville s’en aperçoive."
+    "À l’acte II, il prépare avec l’inquisiteur Syllandil une expédition vers l’Airain creux, une ruine dwemer, et il ne faut pas que la ville s’en aperçoive.",
+    "À l’acte III, il cherche à découvrir où les personnages construisent leur vaisseau. Il veut que ce navire arrive sur la lune Masser trop abîmé pour en repartir, parce que son maître, Vaelion Sul, a besoin du fragment d’éthérium qui voyage à bord."
   ],
   "secrets": [
-    "Il garde dans sa sacoche la liste des gens qui travaillent pour le chantier secret du Thalmor à Alinor et pour l’expédition vers la ruine de l’Airain creux.",
-    "À Sentinelle, il vit sous l’identité d’un acheteur d’antiquités. Si quelqu’un le dénonçait en public, il devrait s’enfuir le jour même.",
-    "C’est lui qui paie Lysa Venn pour qu’elle décrive les voyageurs."
+    "Il garde dans sa sacoche la liste des gens qui travaillent pour le chantier d’Alinor et pour l’expédition vers l’Airain creux. Au scénario 10, la même sacoche contient un laissez-passer pour le chantier du groupe, préparé pour son complice Lucan Meroval.",
+    "À Sentinelle, il vit sous l’identité d’un acheteur d’antiquités. Les Rougegardes haïssent le Thalmor, et si quelqu’un le dénonçait en public, il devrait s’enfuir le jour même.",
+    "C’est lui qui paie la receleuse Lysa Venn pour qu’elle décrive les voyageurs. À la Cité impériale, il fait aussi suivre le groupe par une espionne élégante aux gants fins. Il lui a interdit de voler quoi que ce soit, parce qu’il veut que les personnages continuent et le mènent à leur chantier."
   ],
   "useInPlay": [
-    "Montrez-le d’abord de loin, au bout d’une rue, ou en train de remercier quelqu’un que les personnages venaient justement interroger.",
-    "L’Attention est le compteur qui mesure ce que le Thalmor sait du groupe. À 3, Vaelor a leur description. À 6, il les fait arrêter, et l’inquisiteur Syllandil les interroge.",
+    "Montrez-le d’abord de loin, au scénario 4, au bout d’une rue ou en train de remercier quelqu’un que les personnages venaient justement interroger.",
+    "L’Attention est le compteur qui mesure ce que le Thalmor sait du groupe. À 3, Vaelor a leur description. À 6, au scénario 4, il les fait arrêter et l’inquisiteur Syllandil les interroge. Au scénario 5, il envoie plutôt trois soldats pendant la nuit.",
+    "Quand il s’aperçoit, à la fin du scénario 5, que le groupe a quitté la ville, il fait partir le mercenaire Cassian Vel le jour même. C’est ce qui explique l’embuscade du scénario 7.",
+    "Au scénario 10, il relève lui-même les messages de ses espions dans une chapelle de Skingrad. Il propose alors un échange : il dira la vérité sur les routes si le groupe lui dit où se trouve son bastion.",
     "Quand un personnage essaie de le tromper ou de lui échapper, le DD de Discours ou de Furtivité est de 14."
   ],
   "hooks": [
     "Sa signature figure au bas d’un bail d’entrepôt ou d’un ordre de réserver des rayons, et les personnages peuvent tomber dessus par hasard. Ils sauront ainsi que le Thalmor a un agent en ville.",
-    "S’il est touché en combat, il s’en va. Il reviendra plus tard avec un otage, un mandat, ou une information que le groupe aurait préféré garder pour lui."
+    "S’il est touché en combat, il s’en va aussitôt. Il reviendra plus tard avec un mandat, un otage ou une information que le groupe aurait préféré garder pour lui.",
+    "S’il est encore libre au scénario 15, son maître n’est plus là pour le payer. Il envoie aux personnages une page blanche avec une simple adresse, parce qu’il cherche un nouvel employeur."
   ],
   "connections": [
     {
       "slug": "inquisitor-syllandil",
       "relation": "collègue",
-      "note": "Ils travaillent ensemble depuis longtemps. Vaelor surveille les gens et Syllandil les interroge."
+      "note": "Ils travaillent ensemble depuis longtemps et se partagent la besogne : Vaelor surveille les gens et Syllandil les interroge."
     },
     {
       "slug": "justiciar-larethil",
       "relation": "même réseau",
-      "note": "Elle a attaqué le fort où se trouvait le dossier, sans régler l’affaire. C’est maintenant à lui de la terminer, et il le lui rappelle volontiers."
+      "note": "Elle a laissé fuir les témoins de Brisegrès, et on lui a retiré l’affaire pour la donner à Vaelor. Il a étudié son rapport de près afin de ne pas commettre les mêmes erreurs."
     },
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "fait pression sur elle",
-      "note": "Il est venu l’interroger trois fois aux archives, toujours poliment, et il lui a pris les livres dont le Thalmor avait besoin."
+      "note": "Il est venu l’interroger trois fois aux archives, toujours poliment, et il lui a pris les livres dont le Thalmor avait besoin. Il ne sait pas qu’elle connaissait Ammar al-Rihad."
     },
     {
       "slug": "factor-salim-jarin",
       "relation": "le surveille",
-      "note": "Il fait surveiller son quai, par où passent en cachette les caisses du Thalmor."
+      "note": "Il fait surveiller son quai, par où passent en cachette les caisses du Thalmor. Il ne sait pas que Salim écrivait à Ammar al-Rihad."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "le recrute",
-      "note": "Il lui transmet les consignes et l’argent pour l’expédition, et il évite de répondre quand Cassian demande qui a signé l’ordre."
+      "note": "Il lui transmet les consignes et l’argent pour l’expédition de l’Airain creux. Il évite de répondre quand Cassian demande ce que sont devenus les trois guides envoyés dans la ruine."
     },
     {
       "slug": "archmage-vaelion-sul",
@@ -73,22 +77,22 @@
     {
       "slug": "fence-lysa-venn",
       "relation": "informatrice payée",
-      "note": "Elle lui décrit les voyageurs, et il la paie davantage quand le détail est utile."
+      "note": "Elle lui décrit les voyageurs qui passent dans sa boutique, et il la paie davantage quand le détail est utile."
     },
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "le dirige à distance",
-      "note": "Il lui fait parvenir des consignes très courtes, que Lucan doit brûler après les avoir lues."
+      "note": "Il l’a fait entrer sur le chantier du groupe et lui envoie des consignes très courtes, à brûler après lecture. Il lui a demandé d’abîmer le navire et ignore que Lucan veut le perdre pour de bon."
     },
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "traqué par elle",
-      "note": "Il a remarqué qu’on le suivait, mais il ne sait pas encore pour qui."
+      "note": "Il a remarqué que quelqu’un le suivait à la Cité impériale, mais il ne sait pas encore pour le compte de qui."
     },
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "l’a trompé",
-      "note": "Hestor garde un dépôt impérial. Vaelor s’est fait passer devant lui pour un inspecteur, avec un faux sceau."
+      "note": "Hestor garde un dépôt impérial. Vaelor s’est présenté chez lui comme inspecteur, avec un faux sceau, puis il lui a envoyé une fausse lettre pour qu’il refuse l’entrée au groupe au scénario 11."
     }
   ],
   "stats": {
@@ -101,7 +105,8 @@
   "scenarios": [
     "act-ii/city-of-paper-and-quiet-knives",
     "act-iii/the-weight-of-thrones",
-    "act-iii/the-rumor-of-walk-brass"
+    "act-iii/the-rumor-of-walk-brass",
+    "act-iv/resolution-activation-or-failure"
   ],
   "tags": [
     "Acte II",

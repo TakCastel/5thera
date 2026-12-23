@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Le vieux chemin des mines, au-dessus de la borne sept"
   },
-  "summary": "Yara fait passer des gens dans la montagne depuis qu’elle est adulte, et sa mère le faisait avant elle. Elle connaît les sentiers, les abris et les endroits où campent les patrouilles, et elle vend ce savoir à qui paie correctement. Il y a deux semaines, des étrangers lui ont proposé de les conduire à l’Airain creux, une ruine dwemer. C’étaient des agents du Thalmor. Elle a refusé parce qu’ils lui faisaient peur, trois bergers de la région ont accepté à sa place, et ils ne sont jamais revenus. Elle regrette de ne pas les avoir prévenus.",
+  "summary": "Yara fait passer des gens dans la montagne depuis qu’elle est adulte, et sa mère le faisait avant elle. Elle connaît les sentiers, les abris et les endroits où campent les patrouilles, et elle vend ce savoir à qui paie correctement. Une dizaine de jours avant le scénario 6, des étrangers lui ont proposé de les conduire à l’Airain creux, une ruine dwemer. C’étaient des agents du Thalmor. Elle a refusé parce qu’ils lui faisaient peur. Trois bergers du col ont accepté à sa place, et ils ne sont jamais revenus. Elle se reproche de ne pas les avoir prévenus. Le groupe l’engage au scénario 6 pour monter jusqu’à cette même ruine, et il peut avoir de nouveau besoin d’elle au scénario 7, quand il faut s’enfuir.",
   "appearance": "Une Rougegarde d’une cinquantaine d’années, petite et sèche, avec des mollets de marcheuse. Le soleil lui a creusé le visage et elle attache ses cheveux gris dans un foulard. Elle porte une cape de laine rapiécée, des bandes de toile autour des mains et une longue corde bleue en travers de l’épaule.",
   "personality": [
     "Pratique",
@@ -19,33 +19,34 @@
     "Prudente, parce qu’elle a déjà perdu des clients"
   ],
   "goals": [
-    "Être payée au prix convenu, parce que l’hiver est long et qu’elle vit seule.",
-    "Rentrer entière. Elle conduit les gens jusqu’à la ruine, et rien ne la fera descendre dedans.",
-    "Rester en dehors des histoires de ses clients, surtout si le Thalmor s’y intéresse."
+    "Elle veut être payée au prix convenu, parce que l’hiver est long et qu’elle vit seule.",
+    "Elle tient à rentrer entière. Elle conduit les gens jusqu’à la ruine, et rien ne la fera descendre dedans.",
+    "Elle préfère rester en dehors des histoires de ses clients, surtout si le Thalmor s’y intéresse."
   ],
   "secrets": [
-    "Des « inspecteurs » étrangers ont voulu l’engager pour monter à l’Airain creux. Elle se doutait qu’ils cherchaient des gens à envoyer dans les pièges. Elle a refusé, trois autres ont accepté, et elle n’a parlé de ses doutes à personne.",
-    "Elle connaît une descente par l’éboulis que personne d’autre n’utilise. Elle la montrera si elle est libre et si les choses tournent mal."
+    "Elle se doutait que ces étrangers cherchaient des gens à envoyer dans les pièges de la ruine. Elle ne l’a dit à personne, pas même aux trois bergers qui ont pris sa place.",
+    "Elle connaît une descente par l’éboulis que très peu de gens utilisent. Elle la montrera si elle est libre et si les choses tournent mal."
   ],
   "useInPlay": [
     "La veille de la descente, elle montre aux personnages que la petite lune, Secunda, passe juste devant la grande, Masser. C’est l’indice dont ils auront besoin pour prendre la tablette dans l’atelier de la ruine.",
-    "Si on la paie pour guetter (trente septims ou une bonne arme), elle coupe la corde bleue accrochée au puits quand des mercenaires approchent. En la trouvant par terre, les personnages sauront qu’on les attend dehors.",
-    "Si elle est libre au moment de la fuite, elle donne +2 pour descendre par l’éboulis."
+    "On peut la payer pour guetter pendant l’exploration (trente septims ou une bonne arme). Quand des mercenaires approchent, elle coupe la corde bleue accrochée au puits et va se cacher en haut de l’éboulis. En trouvant la corde par terre, les personnages sauront qu’on les attend dehors.",
+    "Au scénario 7, si elle s’est cachée à temps, elle leur fait signe et leur montre où poser les pieds pendant la fuite, ce qui donne +2 pour descendre par l’éboulis.",
+    "Si les mercenaires sont arrivés avant le groupe (Avance à 0 ou moins), elle a été prise. Leur capitaine, Cassian Vel, la libère de toute façon à la fin du scénario."
   ],
   "hooks": [
-    "Elle se reproche la mort des guides. Si les personnages ramènent le survivant, elle refusera désormais leur argent.",
-    "Bien traitée, elle devient leur contact pour toutes les routes de montagne et leur envoie des nouvelles du col."
+    "Elle se reproche le sort des trois bergers. Si les personnages ramènent celui qui a survécu, elle refusera désormais leur argent.",
+    "Si on l’a bien traitée, elle devient leur contact pour toutes les routes de montagne et leur envoie des nouvelles du col."
   ],
   "connections": [
     {
       "slug": "factor-salim-jarin",
       "relation": "affaires",
-      "note": "Il fait appel à elle quand une caravane doit passer sans être vue, et il la paie toujours à temps."
+      "note": "Ce courtier de Sentinelle fait appel à elle quand une caravane doit passer sans être vue, et il la paie toujours à temps."
     },
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "affaires",
-      "note": "Elle lui achète des relevés de sentiers pour ses archives et les règle toujours d’avance."
+      "note": "Cette archiviste de Haltevoie lui achète des relevés de sentiers et les règle toujours d’avance."
     },
     {
       "slug": "agent-vaelor",
@@ -55,7 +56,7 @@
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "prisonnière possible",
-      "note": "S’il la capture, il la traite correctement, mais il se sert d’elle pour faire pression sur le groupe."
+      "note": "S’il la capture au scénario 7, il la traite correctement et se sert d’elle pour faire pression sur le groupe. Il lui a promis de la relâcher et il tient parole."
     }
   ],
   "tags": [

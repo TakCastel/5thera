@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Fort Brisegrès, devant les casiers"
   },
-  "summary": "Dalia commande la garde de nuit de Fort Brisegrès, une forteresse de l’Empire. Elle s’est engagée à seize ans pour envoyer sa solde à ses parents, et depuis quatre mois on ne la paie plus. Quand le Thalmor attaque, elle comprend avant les autres que le fort est perdu. Elle ne pense plus alors qu’à sauver deux jeunes soldats blessés qu’elle ne peut pas porter seule. Si des prisonniers évadés l’aident, elle est prête à les laisser partir et à les déclarer morts pour qu’on ne les cherche pas.",
+  "summary": "Dalia commande la garde de nuit de Fort Brisegrès, la forteresse de l’Empire où les personnages sont prisonniers au scénario 1. Elle s’est engagée à seize ans pour envoyer sa solde à ses parents, et depuis quatre mois on ne la paie plus. Quand le Thalmor attaque, elle comprend avant les autres que le fort est perdu. Elle ne pense plus alors qu’à sauver deux jeunes soldats blessés qu’elle ne peut pas porter seule. Si les évadés l’aident, elle est prête à les laisser partir et à les déclarer morts pour qu’on ne les cherche pas. Après la chute du fort, la Légion l’envoie à Anvil avec les survivants, et le groupe l’y retrouve au scénario 9. Au scénario 11, on l’a fait venir au bastion pour garder la porte du chantier.",
   "appearance": "Une Impériale d’une trentaine d’années, pas très grande, large d’épaules. Son armure a été réparée si souvent que les plaques ne sont plus de la même couleur. Elle a le visage noir de suie, des cheveux bruns attachés à la va-vite, et elle tient debout par habitude plus que par force.",
   "voix": "Elle a la voix cassée d’avoir crié et dit les choses franchement, avec les mots d’une soldate. « Toi, prends-le sous les bras. Doucement, il a la jambe foutue. » « Merci. Allez, ne traînez pas ici. »",
   "personality": [
@@ -30,27 +30,28 @@
   ],
   "useInPlay": [
     "Au scénario 1, si les personnages l’aident à porter ses blessés à l’infirmerie, elle leur rend leurs affaires et écrit sur le registre qu’ils sont morts dans l’incendie. Le Thalmor consulte ce registre en partant. Il croit les prisonniers morts, et l’avis de recherche affiché au scénario 3 ne donne donc pas leurs noms.",
-    "Si elle survit à l’acte I, les personnages la retrouvent au scénario 9 parmi les soldats qui défendent le port d’Anvil. Au scénario 11, elle s’occupe de la sécurité de leur chantier."
+    "Au scénario 9, elle défend le port d’Anvil et reconnaît les personnages. Si on l’a aidée, ses deux soldats sont vivants. Si on a refusé, ou si le groupe ne l’avait pas croisée, l’un des deux est mort.",
+    "Si elle est morte à Brisegrès, le caporal Tarn tient son rôle au scénario 9."
   ],
   "hooks": [
-    "Après l’acte I, elle leur envoie un billet pour les prévenir. Un homme du Conseil des Anciens, qui gouverne l’Empire avec l’empereur, est venu vérifier la liste des morts, et elle craint qu’il ne les cherche.",
-    "Elle est la seule à pouvoir témoigner un jour qu’ils étaient prisonniers à Brisegrès la nuit de l’attaque, et que le Thalmor en est bien l’auteur."
+    "Au scénario 3, si elle les a déclarés morts, elle leur envoie un billet pour les prévenir. Un homme du Conseil des Anciens est venu vérifier la liste des morts. C’est le conseiller Daro qui l’envoyait, et le groupe rencontrera Daro au scénario 8.",
+    "Au scénario 15, si elle est en vie, elle vient chez un personnage avec le vieux registre de Fort Brisegrès et lui tend la plume pour corriger la ligne à son nom. Elle rapporte aussi la lettre qu’elle devait envoyer si le groupe ne revenait pas de la lune."
   ],
   "connections": [
     {
       "slug": "captain-rorik-varo",
       "relation": "sous les ordres de",
-      "note": "Elle le respecte, même si elle n’approuve plus toutes ses décisions."
+      "note": "C’est son capitaine à Fort Brisegrès. Elle le respecte, même si elle n’approuve plus toutes ses décisions."
     },
     {
       "slug": "justiciar-larethil",
       "relation": "ennemie",
-      "note": "Elle a vu cette officière mener l’attaque et peut prouver que le Thalmor en est responsable."
+      "note": "Elle a vu cette officière mener l’attaque du fort et peut témoigner que le Thalmor en est responsable."
     },
     {
       "slug": "captain-olvar-reet",
       "relation": "sous ses ordres à Anvil",
-      "note": "Il commande le port d’Anvil. Elle est envoyée sous ses ordres après la chute du fort, et il lui confie les postes les plus durs."
+      "note": "Il commande le port d’Anvil, où la Légion l’a envoyée après la chute du fort. Il lui confie les postes les plus durs."
     }
   ],
   "tags": [
@@ -63,7 +64,8 @@
   "scenarios": [
     "act-i/prison-escape",
     "act-iii/storm-over-cyrodiil",
-    "act-iii/dawn-of-cyrodiil"
+    "act-iii/dawn-of-cyrodiil",
+    "act-iv/resolution-activation-or-failure"
   ],
   "stats": {
     "garde": 12,

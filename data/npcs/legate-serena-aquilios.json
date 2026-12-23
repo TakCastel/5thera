@@ -12,7 +12,7 @@
     "act": "III",
     "location": "Cité impériale, salle des Sceaux"
   },
-  "summary": "Serena est légate, c’est-à-dire générale, et commande une partie des troupes de Cyrodiil. Elle avait vingt ans pendant la Grande Guerre, elle a vu les Hauts-Elfes prendre une ville que l’on croyait imprenable, et elle se prépare depuis à la guerre suivante. Elle comprend tout de suite l’importance de ce que rapportent les personnages, les plans d’un vaisseau dwemer que l’Empire n’a pas. Elle leur offre une vraie protection et veut savoir en échange tout ce qu’ils font. Avec le temps, elle s’attache à eux, ce qui lui complique la vie quand elle reçoit l’ordre de les arrêter.",
+  "summary": "Serena est légate, c’est-à-dire générale, et commande une partie des troupes de Cyrodiil. Elle avait vingt ans pendant la Grande Guerre, elle a vu les Hauts-Elfes prendre une ville que l’on croyait imprenable, et elle se prépare depuis à la guerre suivante. Le groupe la rencontre au scénario 8, à la Cité impériale, où il apporte les plans d’un vaisseau dwemer. Elle ne sait pas ce que le Thalmor va chercher sur la lune, mais elle veut que quelqu’un y arrive avant lui. Elle offre donc une vraie protection aux personnages et veut savoir en échange tout ce qu’ils font. Elle les retrouve au soir de la bataille d’Anvil, au scénario 9, et leur laisse la pierre dont ils ont besoin. Au scénario 11, c’est elle qui donne l’ordre de départ du navire, même à un groupe qui avait refusé son aide.",
   "appearance": "Grande, large d’épaules, elle a une cinquantaine d’années et paraît toujours sur le point de partir. Elle porte sa cuirasse même au palais, sous un manteau rouge sans décoration. Ses cheveux gris sont coupés court. Elle a le visage hâlé et une vieille entaille au menton.",
   "voix": "Elle est directe et plutôt économe, mais elle explique ses décisions quand on le lui demande. « Asseyez-vous si vous voulez, moi j’ai passé la journée à cheval. Bon, racontez-moi ça depuis le début. »",
   "personality": [
@@ -23,30 +23,32 @@
   "goals": [
     "Elle veut empêcher le Domaine aldmeri, le pays des Hauts-Elfes, de prendre une avance que l’Empire ne rattraperait plus.",
     "Elle tient à ce que les découvertes dwemers restent sous le contrôle de l’armée, et surtout à ce qu’elles ne partent pas à l’étranger.",
-    "Elle compte faire détruire la Clé du Treillis, la machine ancienne que le groupe va chercher sur la lune, dès qu’elle aura arrêté le Numidium. Elle ne fait confiance à personne pour la garder, pas même à l’Empire."
+    "Quand elle apprend, au scénario 10, qu’une machine ancienne pourrait arrêter le Numidium depuis la lune, elle demande qu’on la détruise après usage. Elle ne fait confiance à personne pour la garder, pas même à l’Empire."
   ],
   "secrets": [
-    "Elle a l’ordre de prendre de force les trouvailles du groupe s’il refuse de s’entendre avec l’Empire. Elle gagne du temps en prétendant que le courrier a du retard.",
+    "Au scénario 8, elle a l’ordre de prendre de force les trouvailles du groupe s’il refuse de s’entendre avec l’Empire. Elle gagne du temps en prétendant que le courrier a du retard.",
+    "Le Conseil des Anciens ne lui a jamais dit qu’il connaissait le dossier d’Ammar al-Rihad. Si le groupe lui montre la lettre trouvée chez le capitaine Varo, signée du conseiller Daro, elle l’apprend à ce moment-là, et cela donne +2 pour la convaincre.",
     "Elle a retiré des éclaireurs de la frontière pour surveiller les routes que prennent les personnages. Elle redoute que l’ennemi en profite pour attaquer là où ils ne sont plus."
   ],
   "useInPlay": [
-    "Au scénario 8, elle demande un rapport par semaine. Elle offre des laissez-passer, une escorte et un fort au pied des monts Jerall pour y construire le vaisseau. Elle rompt l’accord si une copie des plans ou du journal part à l’étranger.",
-    "Elle arrive d’habitude après la bataille, avec des renforts, et c’est à elle que le groupe raconte ce qui s’est passé."
+    "Au scénario 8, elle demande un rapport par semaine, à remettre à son assistant Caeso. Elle offre des laissez-passer, une escorte et un fort au pied des monts Jerall pour y construire le vaisseau. Elle rompt l’accord si une copie des plans ou du journal part à l’étranger.",
+    "Au scénario 9, elle arrive le soir, après la bataille, avec des renforts. C’est à elle que le groupe raconte ce qui s’est passé. Elle laisse partir les personnages avec la pierre, à condition que Caeso aille vivre à leur bastion.",
+    "Au scénario 10, elle vient en personne au conseil du bastion si elle est leur alliée. Sinon, elle envoie une lettre que Caeso lit à sa place. Elle y propose d’attaquer le chantier d’Alinor."
   ],
   "hooks": [
     "Elle peut désobéir une fois à ses chefs pour aider les personnages. Elle risque sa carrière en le faisant, et il serait juste qu’ils s’en souviennent.",
-    "S’ils construisent leur vaisseau sans son accord, elle les fait suivre, puis arrêter."
+    "Au scénario 9, elle a un ordre d’arrestation dans sa poche dans deux cas : si le groupe a refusé les cinq commanditaires du scénario 8, ou s’il a donné une copie du journal à Vedran Relas sans son accord. Elle le range après avoir compris ce que l’ennemi prépare."
   ],
   "connections": [
     {
       "slug": "aide-caeso-vibius",
       "relation": "emploie",
-      "note": "Elle se repose entièrement sur lui et ne pense pas toujours à le remercier."
+      "note": "C’est son assistant depuis onze ans. Elle se repose entièrement sur lui et ne pense pas toujours à le remercier."
     },
     {
       "slug": "captain-olvar-reet",
       "relation": "commande",
-      "note": "Elle lit toutes ses lettres de protestation et sait qu’il a souvent raison."
+      "note": "Il commande le port d’Anvil sous ses ordres. Elle lit toutes ses lettres de protestation et sait qu’il a souvent raison."
     },
     {
       "slug": "councilor-vicentius-daro",
@@ -56,7 +58,7 @@
     {
       "slug": "redoran-envoy-vedran-relas",
       "relation": "adversaire courtois",
-      "note": "Elle le reçoit volontiers, mais il représente un pays étranger, alors elle range ses cartes militaires avant qu’il n’entre."
+      "note": "Elle reçoit volontiers cet envoyé de Morrowind, mais il représente un pays étranger, alors elle range ses cartes militaires avant qu’il n’entre."
     }
   ],
   "tags": [

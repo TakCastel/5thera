@@ -10,7 +10,7 @@
     "act": "I",
     "location": "Puits-Maigre, l’entrée de la rue"
   },
-  "summary": "Keld surveille la route qui entre dans Puits-Maigre, un petit village de Lenclume. Il fait ce travail depuis son retour de la guerre contre le Domaine aldmeri, où il a perdu deux frères. Il a une lance, une cloche pour donner l’alerte et soixante voisins à protéger. Le passé des voyageurs ne l’intéresse pas, mais il veut savoir si des ennemis les suivent. Il est très dur avec les menteurs depuis qu’il a lui-même commis une faute grave : il a un jour accepté l’argent de bandits, et un hameau voisin a été brûlé à cause de lui.",
+  "summary": "Keld surveille la route qui entre dans Puits-Maigre, un petit village de Lenclume. Il fait ce travail depuis son retour de la guerre contre le Domaine aldmeri, le pays des Hauts-Elfes, où il a perdu deux frères. Il a une lance, une cloche pour donner l’alerte et soixante voisins à protéger. Le groupe arrive devant lui au matin, au début du scénario 3, après une nuit de fuite. Le passé des voyageurs ne l’intéresse pas, mais il veut savoir si des ennemis les suivent. Il est très dur avec les menteurs depuis qu’il a lui-même commis une faute grave : il a un jour accepté l’argent de bandits, et un hameau voisin a été brûlé à cause de lui.",
   "appearance": "Un Rougegarde d’une cinquantaine d’années, sec, le visage ridé par le soleil. Il porte une écharpe dont le bleu est presque parti et des bottes ressemelées plusieurs fois. Il se tient très droit, sa lance à la main, et il jette souvent un œil à la route par-dessus l’épaule de celui qui lui parle.",
   "voix": "Il parle lentement et laisse de longs blancs que les gens nerveux se dépêchent de remplir. « Vous venez d’où ? » « Hm. Et vos chevaux, ils sont restés là-bas ? »",
   "personality": [
@@ -29,7 +29,7 @@
   ],
   "useInPlay": [
     "Au scénario 3, il est le premier habitant que rencontrent les personnages. S’ils lui disent la vérité, il les laisse entrer et sera prêt à les croire plus tard. S’il découvre un mensonge, il ne les quitte plus des yeux.",
-    "Trois soldats du Thalmor déguisés en marchands viennent ensuite chercher les personnages. S’il apprend qui ils sont, il sonne la cloche, et une vingtaine d’habitants les ramènent jusqu’à la frontière."
+    "Trois soldats du Thalmor déguisés en marchands viennent ensuite chercher les personnages. S’il apprend qui ils sont, il sonne la cloche, et une vingtaine d’habitants les ramènent jusqu’à la frontière. Ces éclaireurs rentrent vivants chez eux. S’ils ont vu les personnages, le groupe commence le scénario 4 avec un point d’Attention."
   ],
   "hooks": [
     "Si le groupe est entré au village en mentant ou en se cachant, il accepte de fermer les yeux à condition que les personnages règlent un problème du village.",

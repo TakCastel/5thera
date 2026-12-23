@@ -12,7 +12,7 @@
     "act": "II",
     "location": "Grande ville (rue de son maître)"
   },
-  "summary": "Sera a vingt ans et elle apprend la traduction chez maître Théodric Marelle, qui l’a prise chez lui quand elle en avait douze. Le jour où des Hauts-Elfes sont venus lui proposer du travail, c’est elle qui a servi le thé. Elle a écouté derrière la porte, elle a compris que ces gens étaient du Thalmor et que son maître n’avait pas le droit de refuser, et depuis elle ne dort plus. Elle voudrait l’aider et elle ne sait pas à qui demander.",
+  "summary": "Sera a vingt ans et elle apprend la traduction chez maître Théodric Marelle, qui l’a prise chez lui quand elle en avait douze. Un jour, des Hauts-Elfes sont venus proposer du travail à son maître, et c’est elle qui a servi le thé. En écoutant derrière la porte, elle a compris que ces gens étaient du Thalmor, qu’ils voulaient lui faire traduire des textes dwemers et qu’il n’avait pas le droit de refuser. Depuis, elle ne dort plus. Elle voudrait l’aider et ne sait pas à qui le demander. Le groupe la rencontre au scénario 4, dans la rue de son maître, le jour où elle s’aperçoit qu’un homme la suit.",
   "appearance": "C’est une jeune femme brune et assez petite, qui marche vite en rentrant la tête. Elle porte une robe de laine grise avec une tache d’encre à la manche, et un sac beaucoup trop plein qu’elle tient contre elle. Elle a de grands cernes, et elle s’assoit toujours face à la porte.",
   "voix": "Elle parle trop vite, elle commence deux phrases à la fois et elle s’excuse beaucoup. « Pardon, je recommence. Ils sont venus mardi. Non, lundi, parce que le mardi on a le marché. » Quand elle se met à parler de son travail, elle se calme et devient même drôle.",
   "personality": [
@@ -27,15 +27,15 @@
   ],
   "secrets": [
     "À travers la porte, elle a entendu les Hauts-Elfes parler d’un « chantier » et d’une « expédition ». Il s’agit de la machine qu’ils construisent à Alinor et du pillage de l’Airain creux, une ruine dwemer.",
-    "Elle sait où son maître est convoqué demain soir, parce qu’elle a lu le billet avant de le lui donner. C’est la réunion secrète que les personnages iront espionner."
+    "Elle sait où et quand son maître est convoqué par le Thalmor, parce qu’elle a lu le billet avant de le lui donner. C’est la réunion secrète que les personnages iront espionner à la fin du scénario 4."
   ],
   "useInPlay": [
     "Elle ne comprend qu’une partie de ce qu’elle a entendu. Donnez ces morceaux aux joueurs et laissez-les réfléchir avec elle.",
-    "Ce que le groupe décide pour elle au scénario 4 doit se voir ensuite. Si on l’a mise à l’abri, elle aide le groupe de son mieux. Si on l’a laissée dans la rue, le Thalmor l’enlève pour faire obéir son maître."
+    "Ce que le groupe décide pour elle a des conséquences dès le scénario 4. Si on la met à l’abri, elle donne +2 au premier test de la réunion. Si on la laisse dans la rue, le Thalmor l’enlève pour faire obéir son maître."
   ],
   "hooks": [
-    "Un homme du Thalmor la suit depuis le matin, et elle demande aux personnages de l’accompagner jusqu’au dispensaire.",
-    "Si elle est sauvée, elle convainc son maître de traduire un texte dwemer pour le groupe."
+    "Un homme du Thalmor la suit depuis le matin, et elle demande aux personnages de l’accompagner jusqu’au dispensaire de la guérisseuse Maren, où elle pourra se cacher.",
+    "Si le groupe la protège, ou promet de la chercher quand elle a été enlevée, son maître les remercie tout de suite. Il leur répète ce que le Thalmor lui a fait traduire ce soir-là : la grande porte de l’Airain creux est condamnée, et il faut entrer par le puits d’admission."
   ],
   "connections": [
     {
@@ -51,7 +51,7 @@
     {
       "slug": "healer-maren-dusk",
       "relation": "peut se cacher chez elle",
-      "note": "Elle pourrait se cacher au dispensaire, si les personnages veulent bien l’y conduire."
+      "note": "La guérisseuse peut la cacher dans son dispensaire, si les personnages veulent bien l’y conduire et si la voleuse Kesta n’y occupe pas déjà la place."
     }
   ],
   "scenarios": [

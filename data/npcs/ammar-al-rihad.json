@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots puis la cour"
   },
-  "summary": "Ammar tenait les écritures d’un négociant de Sentinelle, un grand port de Lenclume, et il aimait ce métier. Pendant un an, il a recopié des factures étranges : des Hauts-Elfes achetaient de vieilles pièces de machines dwemers, un peuple disparu, et les payaient au prix de l’or. Inquiet, il a volé une partie de ces papiers et les a portés à l’Empire, persuadé qu’on le remercierait. Mais ces acheteurs travaillaient pour le Thalmor, le parti qui gouverne le royaume des Hauts-Elfes, et l’accuser pouvait déclencher une guerre. L’Empire a préféré étouffer l’affaire et a enfermé Ammar en secret à Fort Brisegrès. Aujourd’hui, le Thalmor veut reprendre le dossier et savoir à qui Ammar en a parlé.",
+  "summary": "Ammar tenait les écritures d’un négociant de Sentinelle, un grand port de Lenclume, et il aimait ce métier. Pendant un an, il a recopié des factures étranges : des Hauts-Elfes achetaient de vieilles pièces de machines dwemers, un peuple disparu, et les payaient au prix de l’or. Inquiet, il a volé trois feuilles de ces papiers et les a portées à l’Empire, persuadé qu’on le remercierait. Mais ces acheteurs travaillaient pour le Thalmor, le parti qui gouverne les Hauts-Elfes, et l’accuser pouvait déclencher une guerre. Le conseiller Daro, qui siège au Conseil des Anciens de l’Empire, a donc fait enfermer Ammar en secret à Fort Brisegrès. Le groupe le découvre au scénario 1, le soir où le Thalmor attaque ce fort pour reprendre le dossier et pour lui faire dire à qui il en a parlé.",
   "appearance": "Un Rougegarde d’une quarantaine d’années, que la prison a beaucoup amaigri. Il porte une chemise qui a été blanche et une barbe de plusieurs mois qu’il gratte sans arrêt, parce qu’il s’est toujours rasé. Il a un visage doux, des yeux cernés, et il se tient un peu voûté, comme les gens qui ont passé leur vie à un pupitre.",
   "voix": "Il parle vite et bien, avec le vocabulaire d’un homme qui a lu, puis il s’excuse d’avoir été trop long. « Attendez, je reprends dans l’ordre, sinon vous n’allez rien comprendre. » « Pardon. Vous disiez ? »",
   "personality": [
@@ -21,21 +21,22 @@
   ],
   "goals": [
     "Il veut transmettre ce qu’il sait du projet du Thalmor à quelqu’un qui osera s’y opposer, et il aimerait rester en vie jusque-là.",
-    "Il veut empêcher le Thalmor de récupérer le dossier, qui est la seule preuve, même s’il doit rester prisonnier pour cela."
+    "Il veut protéger les deux personnes à qui il en a parlé par lettre, Celinne Fairmont et Salim Jarin. S’il est prisonnier, il ne donnera jamais leurs noms."
   ],
   "secrets": [
     "Le dossier montre que toutes les pièces dwemers partent vers un même chantier, sur la côte d’Alinor, la capitale des Hauts-Elfes. Ammar ignore ce qu’on y construit. Vous, vous savez que c’est le Numidium, un colosse de métal.",
-    "Il connaît deux personnes qui peuvent aider les personnages à l’acte II : Celinne Fairmont, archiviste à Haltevoie, et Salim Jarin, courtier sur le port de Sentinelle. Il leur a surtout écrit et ne les a presque jamais vues.",
-    "Il cache dans sa manche la moitié d’un bâtonnet d’os fendu en deux. Deux amis en gardent chacun une moitié, et quand elles s’emboîtent, ils savent qu’ils peuvent se faire confiance. Celinne et Salim reconnaîtront la sienne."
+    "Il connaît deux personnes qui peuvent aider les personnages à l’acte II : Celinne Fairmont, archiviste à Haltevoie, et Salim Jarin, courtier sur le port de Sentinelle. Il ne les a jamais rencontrées et ne les connaît que par leurs lettres.",
+    "Il cache dans sa manche la moitié d’un bâtonnet d’os fendu en deux. Deux amis en gardent chacun une moitié, et quand elles s’emboîtent, ils savent qu’ils peuvent se faire confiance. L’autre moitié se trouve chez le contact de la ville où se jouera l’acte II, parce qu’Ammar la lui a envoyée avec sa première lettre."
   ],
   "useInPlay": [
-    "Au scénario 1, les soldats du Thalmor le tiennent à genoux au milieu de la cour du fort. Les joueurs doivent décider s’ils prennent des risques pour sauver un inconnu, et lui-même leur crie d’emporter plutôt le dossier.",
-    "Au scénario 3, s’il est libre, il raconte toute son histoire au groupe et lui donne les noms de Celinne et de Salim. Il quitte ensuite la région, caché dans un chariot du marchand Ra’zzir.",
-    "Si les personnages ne le sauvent pas, Larethil, l’officière du Thalmor, l’emmène vivant. Il a le temps de leur lancer son bâtonnet d’os. Ce sont alors la contrebandière S’rifa ou le faussaire Riven Sloane qui leur donneront les deux noms."
+    "Au scénario 1, les soldats du Thalmor le tiennent à genoux au milieu de la cour du fort. Il crie aux personnages que l’on construit quelque chose d’énorme à Alinor et qu’il faut que quelqu’un le sache. Les joueurs doivent décider s’ils prennent des risques pour sauver cet inconnu.",
+    "S’ils l’ont sauvé, il marche avec eux au scénario 2, mais ses deux côtes cassées le ralentissent. Si tout le groupe est repris cette nuit-là, on l’emmène à part et les personnages le perdent.",
+    "Au scénario 3, s’il est libre, il raconte toute son histoire au groupe et lui donne les noms de Celinne et de Salim. Il quitte ensuite la région caché dans un chariot du marchand Ra’zzir, qui le dépose avant Sentinelle, chez des cousins dont il tiendra les comptes.",
+    "Si les personnages ne le sauvent pas, Larethil, l’officière du Thalmor, l’emmène vivant. Il a le temps de laisser tomber son bâtonnet d’os à leurs pieds. Ce sont alors la contrebandière S’rifa ou le faussaire Riven Sloane qui leur donneront les deux noms."
   ],
   "hooks": [
-    "S’il est prisonnier, le Thalmor l’emmène vers Alinor pour l’interroger. Des joueurs qui regrettent de l’avoir laissé peuvent chercher à le retrouver.",
-    "Libre, il peut leur écrire pendant l’acte II pour leur signaler un détail des factures qui lui est revenu en mémoire."
+    "S’il est prisonnier, le Thalmor l’emmène à Alinor pour l’interroger. À l’épilogue du scénario 15, une lettre arrive avec la liste des prisonniers libérés. Son nom y est, et l’on apprend qu’il n’a jamais dit qui étaient Celinne et Salim.",
+    "S’il est libre, Ra’zzir donne de ses nouvelles au scénario 5. Au scénario 15, il vient rechercher sa moitié de bâtonnet d’os et il reste dîner."
   ],
   "connections": [
     {
@@ -46,12 +47,12 @@
     {
       "slug": "captain-rorik-varo",
       "relation": "détenu de",
-      "note": "Le capitaine du fort avait l’ordre de le garder en secret, sans écrire son nom sur le registre des prisonniers."
+      "note": "Le capitaine du fort avait reçu du Conseil des Anciens l’ordre de le garder en secret, sans écrire son nom sur le registre des prisonniers."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "passager de",
-      "note": "S’il est libre au scénario 3, il quitte Puits-Maigre caché sous les tapis de ce marchand."
+      "note": "S’il est libre au scénario 3, il quitte Puits-Maigre caché sous les tapis de ce marchand, qui apprécie qu’il sache tenir des comptes."
     },
     {
       "slug": "operative-elyndor",

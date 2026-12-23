@@ -11,8 +11,8 @@
     "act": "I",
     "location": "Fort Brisegrès, la cour"
   },
-  "summary": "Larethil est une officière du Thalmor, le parti qui gouverne le Domaine aldmeri, le royaume des Hauts-Elfes. Elle dirige l’attaque de Fort Brisegrès. Elle doit d’abord reprendre un dossier volé, ensuite capturer Ammar al-Rihad, l’homme qui l’a volé, et ne laisser aucun témoin. Elle vient d’une famille modeste et doit toute sa carrière à l’archimage Vaelion Sul, le grand adversaire de la campagne, qui l’a remarquée quand personne ne faisait attention à elle. Tuer ne lui plaît pas. Elle croit sincèrement que le Domaine a raison, et elle évite de penser aux gens qu’elle fait tuer.",
-  "appearance": "Une Haut-Elfe très grande et mince, qui paraît quarante ans et en a sans doute le triple. Elle porte une robe claire, toujours impeccable, par-dessus une armure légère dorée. Ses cheveux blonds sont tirés en arrière, son visage est régulier, un peu creusé par la fatigue. Elle a des gants fins qu’elle ajuste quand elle réfléchit.",
+  "summary": "Larethil est une officière du Thalmor, le parti qui gouverne le Domaine aldmeri, le royaume des Hauts-Elfes. Au scénario 1, elle dirige l’attaque de Fort Brisegrès. Elle doit d’abord reprendre un dossier volé, ensuite capturer Ammar al-Rihad, l’homme qui l’a volé, et ne laisser aucun témoin. Elle vient d’une famille modeste et doit toute sa carrière à l’archimage Vaelion Sul, le grand adversaire de la campagne, qui l’a remarquée quand personne ne faisait attention à elle. Tuer ne lui plaît pas. Elle croit sincèrement que le Domaine a raison, et elle évite de penser aux gens qu’elle fait tuer. Au scénario 2, elle poursuit les évadés dans les collines et doit repartir sans eux avant l’aube. Ses chefs la punissent pour cet échec, si bien que le groupe la retrouve au scénario 11 au fond du Marais noir. Si elle en revient vivante, elle accompagne Vaelion sur la lune au scénario 14.",
+  "appearance": "Une Haut-Elfe très grande et mince, qui paraît quarante ans et en a sans doute le triple. Elle porte une robe claire, toujours impeccable, par-dessus une armure légère dorée. Ses cheveux blonds sont tirés en arrière, son visage est régulier, un peu creusé par la fatigue. Elle a des gants clairs qu’elle ajuste quand elle réfléchit.",
   "voix": "Elle est calme, polie, et vouvoie tout le monde. Elle a l’habitude qu’on l’écoute et n’élève donc jamais la voix. « Reculez, s’il vous plaît. » « Je vous ai posé une question. Prenez votre temps, mais répondez. »",
   "personality": [
     "Froide",
@@ -20,31 +20,33 @@
     "Fidèle à la parole donnée, à la lettre"
   ],
   "goals": [
-    "Elle doit reprendre le dossier avant que quelqu’un comprenne ce qu’il révèle : le Thalmor achète des pièces dwemers pour construire en secret quelque chose d’énorme.",
+    "À l’acte I, elle doit reprendre le dossier avant que quelqu’un comprenne ce qu’il révèle : le Thalmor achète des pièces dwemers pour construire en secret quelque chose d’énorme.",
     "Elle veut capturer Ammar vivant, pour savoir à qui il a parlé du dossier.",
-    "Elle doit empêcher qu’on accuse le Domaine d’avoir attaqué un fort de l’Empire, car cela déclencherait une guerre. C’est pour cela qu’elle fait tuer les témoins."
+    "Elle doit empêcher qu’on accuse le Domaine d’avoir attaqué un fort de l’Empire, car cela déclencherait une guerre. C’est pour cela qu’elle fait tuer les témoins.",
+    "À partir du scénario 11, elle veut surtout rester en vie et retrouver sa place, parce que ses deux sœurs dépendent d’elle."
   ],
   "secrets": [
     "L’Empire et le Domaine sont en paix depuis le Traité de l’Or Blanc, et son attaque viole ce traité. Si l’affaire est découverte, ses supérieurs diront qu’elle a agi sans ordre, et elle le sait.",
-    "Elle doit rapporter les trois feuillets du dossier à Vaelion Sul, qui les comptera lui-même. S’il en manque un, elle devra lui expliquer pourquoi.",
-    "Si elle échoue, elle perdra son rang, et elle n’a pas de famille influente pour la protéger.",
-    "Elle a deux sœurs à Alinor, la capitale des Hauts-Elfes, qui vivent de sa solde. Elle évite d’en parler, car ses ennemis pourraient s’en prendre à elles pour l’atteindre."
+    "Elle doit rapporter à Vaelion Sul les trois feuilles du dossier, qu’il comptera lui-même. Si elle a récupéré l’étui, elle a vu que le cachet avait été recollé. Quelqu’un a donc lu ces papiers avant elle et les a peut-être copiés.",
+    "Ses deux sœurs vivent à Alinor, la capitale des Hauts-Elfes, grâce à sa solde. Elle n’a pas de famille influente pour les protéger si elle perd son rang.",
+    "Elle n’a jamais osé demander à Vaelion si elle et ses sœurs existeraient encore dans le monde qu’il veut créer."
   ],
   "useInPlay": [
     "Au scénario 1, elle est trop forte pour le groupe : on lui échappe, on ne la bat pas. Elle accepte de rendre Ammar en échange du dossier et tient parole tant que les personnages sont dans le fort. Une fois dehors, elle les fait poursuivre.",
-    "Au scénario 2, elle poursuit les personnages dans les collines. Cachés tout près d’elle, ils peuvent l’entendre donner ses ordres. Elle doit rappeler ses soldats avant le jour, parce qu’ils n’ont pas le droit d’être en Lenclume.",
-    "Au scénario 11, elle revient avec un masque. Décrivez sa voix calme et sa façon d’ajuster ses gants, et laissez les joueurs comprendre que c’est elle.",
-    "Si elle survit au scénario 11, elle escorte Vaelion Sul au scénario 14, à visage découvert. Les personnages peuvent lui demander quelle place l’archimage lui réserve dans le monde qu’il veut créer. Avec un test de Discours DD 15, elle se met à douter de lui et peut quitter la salle au lieu de se battre."
+    "Au scénario 2, le groupe peut l’entendre donner ses ordres, caché tout près d’elle. Elle veut les évadés vivants, pour savoir ce qu’ils ont lu et à qui ils en ont parlé. Elle doit rappeler ses soldats avant le jour, parce que les Rougegardes les tueraient s’ils les trouvaient en Lenclume.",
+    "Au scénario 11, elle vide un abri du Marais noir de ses plaques de verre, qui protégeront le navire volant de Vaelion. Elle porte un masque de cuivre contre les insectes. Décrivez sa voix calme et sa façon d’ajuster ses gants, et laissez les joueurs comprendre que c’est elle. Elle propose de partager les plaques sans se battre.",
+    "Au scénario 14, si elle est libre et vivante, elle remplace l’un des gardes de Vaelion Sul. Les personnages peuvent lui demander quelle place l’archimage lui réserve dans son nouveau monde. Avec un test de Discours DD 15, elle se met à douter de lui et quitte la salle au lieu de se battre."
   ],
   "hooks": [
-    "L’avis de recherche du scénario 3 porte le même cachet que le dossier, trois plumes autour d’un œil. En suivant ce cachet, les personnages peuvent découvrir qu’elle travaille pour Vaelion Sul.",
-    "Si les personnages lui ont pris Ammar ou le dossier, elle a dû s’expliquer devant ses supérieurs à son retour à Alinor. Elle ne l’a pas oublié et leur en veut."
+    "L’avis de recherche du scénario 3 porte le même cachet que le dossier, trois plumes autour d’un œil. Elle n’avait que celui-là sur elle et comptait que personne ne le reconnaîtrait au village.",
+    "Si le groupe la fait prisonnière au scénario 11, la légate Serena l’enferme, et un garde ordinaire prend sa place au scénario 14.",
+    "Si elle a quitté la salle au scénario 14, elle attend dans l’observatoire et demande une place à bord, parce que le navire de Vaelion ne volera plus. À l’épilogue, si on l’a ramenée, elle vient avec ses deux sœurs. Elle est prête à témoigner de l’attaque de Brisegrès et demande qu’on l’accompagne au tribunal."
   ],
   "connections": [
     {
       "slug": "ammar-al-rihad",
       "relation": "cible",
-      "note": "Elle doit le ramener vivant, mais seulement après avoir retrouvé le dossier."
+      "note": "C’est l’homme qui a volé le dossier. Elle doit le ramener vivant, mais seulement après avoir retrouvé les papiers."
     },
     {
       "slug": "operative-elyndor",
@@ -64,17 +66,17 @@
     {
       "slug": "agent-vaelor",
       "relation": "même réseau",
-      "note": "Cet autre agent du Thalmor a été chargé de retrouver le dossier après son échec. Il espère prendre sa place."
+      "note": "Cet autre agent du Thalmor a repris l’affaire quand on l’a rappelée. Elle a perdu son poste, et il compte bien en gagner un meilleur."
     },
     {
       "slug": "inquisitor-syllandil",
       "relation": "même hiérarchie",
-      "note": "Il sert lui aussi Vaelion Sul. Il relit ses rapports et y ajoute des remarques. Elle garde toutes ces copies, au cas où elle devrait se défendre."
+      "note": "Il sert lui aussi Vaelion Sul. Il a relu son rapport sur Brisegrès et y a ajouté des remarques. Elle en garde une copie, au cas où elle devrait se défendre."
     },
     {
       "slug": "sergeant-dalia-cassia",
       "relation": "témoin gênant",
-      "note": "Cette sergente a survécu à Brisegrès et pourrait raconter l’attaque."
+      "note": "Cette sergente a survécu à l’attaque de Brisegrès et pourrait la raconter devant un tribunal."
     }
   ],
   "tags": [
@@ -88,7 +90,8 @@
     "act-i/prison-escape",
     "act-i/the-pursuit",
     "act-iii/dawn-of-cyrodiil",
-    "act-iv/the-aetherius-pylon"
+    "act-iv/the-aetherius-pylon",
+    "act-iv/resolution-activation-or-failure"
   ],
   "stats": {
     "garde": 14,

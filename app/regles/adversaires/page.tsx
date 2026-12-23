@@ -142,7 +142,7 @@ export default function Page() {
       <Adversaires titre="L’archimage" liste={VAELION} />
       <BookSection>
         <p>
-          <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> est le grand adversaire de la campagne. Il n’apparaît en personne qu’au scénario 14, <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">Le Pylône d’Aetherius</Link>, quand les personnages essaient de mettre en marche la machine qui peut arrêter son colosse. Il est convaincu d’avoir raison et il explique volontiers ce qu’il fait à ceux qui veulent l’écouter. Les provocations ne l’atteignent pas.
+          <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> est le grand adversaire de la campagne. Il n’apparaît en personne qu’au scénario 14, <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">La Lumière du Pylône</Link>, quand les personnages essaient de mettre en marche la machine qui peut arrêter son colosse. Il est convaincu d’avoir raison et il explique volontiers ce qu’il fait à ceux qui veulent l’écouter. Les provocations ne l’atteignent pas.
         </p>
         <p>
           Il frappe en priorité ceux qui travaillent sur le Pylône. De dangereux rayons de lumière traversent la salle, et il se place derrière eux pour qu’on ait du mal à l’approcher. Si deux personnages sont occupés par la machine, il n’en reste que deux pour se battre. Donnez alors au groupe un ou deux alliés pour les aider.

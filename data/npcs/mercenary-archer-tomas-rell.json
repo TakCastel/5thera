@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Une corniche au-dessus du goulet, près de l’Airain creux"
   },
-  "summary": "Tomas chassait le cerf en Bordeciel avant de découvrir que les mercenaires gagnaient mieux leur vie. Il suit Cassian Vel depuis six ans, et il lui fait confiance parce que le capitaine n’a jamais tué sans raison ni oublié de le payer. Son travail consiste à s’installer en hauteur et à empêcher les gens de partir. Le Thalmor a engagé leur compagnie pour prendre aux personnages ce qu’ils ont trouvé dans l’Airain creux. L’ordre écrit demande de ne laisser aucun témoin, et le capitaine n’en a rien dit à Tomas.",
+  "summary": "Tomas chassait le cerf en Bordeciel avant de découvrir que les mercenaires gagnaient mieux leur vie. Il suit le capitaine Cassian Vel depuis six ans et lui fait confiance, parce que Cassian n’a jamais tué sans raison ni oublié de le payer. Son travail consiste à s’installer en hauteur et à empêcher les gens de partir. Au scénario 7, le Thalmor a engagé leur compagnie pour prendre aux personnages ce qu’ils ont trouvé dans la ruine de l’Airain creux, et Tomas les attend à la sortie, sur une corniche. L’ordre écrit demande de ne laisser aucun témoin. Le capitaine le lui a caché.",
   "appearance": "Un grand Nordique d’une trentaine d’années, maigre et un peu voûté. Il a une barbe blonde mal taillée, le nez pelé par le soleil et des yeux clairs qu’il plisse souvent. Il porte une cape grise couleur de rocher, et ses flèches ont deux plumes grises et une rousse.",
   "personality": [
     "Patient",
@@ -19,22 +19,23 @@
     "Mal à l’aise dès qu’il faut parler longtemps"
   ],
   "goals": [
-    "Tenir le passage et empêcher de s’enfuir le personnage qui porte la tablette dwemer, comme on le lui a demandé.",
-    "Toucher sa part et rentrer avant la neige, parce que sa mère l’attend pour réparer le toit.",
-    "Ne pas avoir à tirer pour tuer, si on lui en laisse la possibilité."
+    "Il doit tenir le passage et empêcher de s’enfuir le personnage qui porte la tablette dwemer.",
+    "Il veut toucher sa part et rentrer avant la neige, parce que sa mère l’attend pour réparer le toit.",
+    "Il préfère ne tuer personne, si on lui en laisse la possibilité."
   ],
   "secrets": [
-    "Cassian lui a demandé de ne tuer personne, sauf si celui qui porte la tablette s’enfuit avec. Il ignore tout de l’ordre de ne laisser aucun témoin.",
+    "Cassian lui a dit de viser les jambes de celui qui s’enfuirait avec la tablette et de ne tuer personne. Il ignore que leur client exige la mort de tous les témoins.",
     "Il a coincé un jeton de laiton sous une pierre du sentier, comme repère, pour connaître la distance exacte de son tir. Si on déplace ce jeton, sa première flèche est ratée."
   ],
   "useInPlay": [
     "Il oblige les joueurs à chercher un abri dès le premier tour, ce qui rend le terrain important.",
     "Si quelqu’un monte jusqu’à lui, il jette son arc et se rend. Il n’a jamais été bon au corps à corps et il le sait.",
-    "Si l’ordre de Cassian est lu à voix haute, il baisse son arme et demande des explications à son capitaine."
+    "Si l’ordre que Cassian leur a caché est lu à voix haute, il baisse son arme et demande des explications à son capitaine."
   ],
   "hooks": [
-    "Ses flèches se reconnaissent à leur plume rousse. Plus tard, les personnages peuvent en retrouver une avec un message attaché, pour les prévenir d’un danger.",
-    "S’ils l’ont épargné, il les aidera une fois en échange. Il les préviendra, dans une auberge, que des soldats du Thalmor les attendent."
+    "S’ils l’ont épargné, il les aidera une fois en échange. Il peut par exemple leur envoyer un message attaché à une flèche à plume rousse, pour les prévenir que des soldats du Thalmor les attendent.",
+    "Au scénario 9, sa vie est en jeu même s’il n’est pas là. Si Cassian est l’ami du groupe, il lui demande une place au bastion pour Tomas et pour la mage Linneve. S’il est du côté du Thalmor, c’est parce qu’on a menacé de les pendre avec lui.",
+    "Si Cassian et lui sont en vie et du côté du groupe au scénario 15, ils tiennent une auberge avec Linneve."
   ],
   "connections": [
     {
@@ -45,7 +46,7 @@
     {
       "slug": "mercenary-mage-linneve",
       "relation": "équipière",
-      "note": "Sa fumée le gêne pour viser et il le lui dit à chaque contrat, mais il l’aime bien."
+      "note": "C’est l’autre membre de l’équipe. Sa fumée le gêne pour viser et il le lui dit à chaque contrat, mais il l’aime bien."
     }
   ],
   "tags": [
@@ -63,6 +64,7 @@
   },
   "voix": "Il parle bas, lentement, et cherche ses mots. Il préfère donner une distance ou un nombre plutôt que son avis. « Ils sont cinq. Non, six, il y en a un derrière. À quatre-vingts pas, à peu près. » « Moi, je veux bien, mais il faut demander au capitaine. »",
   "scenarios": [
-    "act-ii/courtesy-of-steel"
+    "act-ii/courtesy-of-steel",
+    "act-iv/resolution-activation-or-failure"
   ]
 }

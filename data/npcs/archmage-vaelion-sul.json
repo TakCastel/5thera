@@ -12,7 +12,7 @@
     "act": "IV",
     "location": "La salle du Pylône d’Aetherius, sur Masser"
   },
-  "summary": "Vaelion enseignait la magie à Alinor, la capitale des Hauts-Elfes, quand son pays, le Domaine aldmeri, lui a demandé ses meilleurs élèves pour la Grande Guerre contre l’Empire. Il en a choisi soixante, et quatre seulement sont rentrés. En cherchant qui en était responsable, il a fini par conclure que l’Empire n’aurait jamais dû exister. Il est devenu archimage du Thalmor, le parti qui gouverne les Hauts-Elfes, et il a reconstruit en secret le Numidium, un colosse de métal dont les pas mélangent plusieurs versions du monde. Il lui reste à atteindre le Pylône d’Aetherius, une machine cachée sur la lune Masser, qui permet de choisir laquelle de ces versions sera la vraie. Il veut celle où l’Empire n’a jamais été fondé et où ses élèves sont vivants. Il est intelligent et sincère, mais il refuse de voir que son projet ferait disparaître des millions de gens.",
+  "summary": "Vaelion enseignait la magie à Alinor, la capitale des Hauts-Elfes, quand son pays, le Domaine aldmeri, lui a demandé ses meilleurs élèves pour la Grande Guerre contre l’Empire. Il en a choisi soixante, et quatre seulement sont rentrés. En cherchant qui en était responsable, il a fini par conclure que l’Empire n’aurait jamais dû exister. Il est devenu archimage du Thalmor, le parti qui gouverne les Hauts-Elfes, et il a reconstruit en secret le Numidium, un colosse d’airain dont les pas mélangent plusieurs versions du monde. Il lui reste à atteindre le Pylône d’Aetherius, une machine très ancienne construite sur la lune Masser. Celui qui la commande choisit laquelle de ces versions sera la vraie, et Vaelion veut celle où l’Empire n’a jamais été fondé et où ses élèves sont vivants. Il est sincère, mais il refuse de voir que son projet ferait disparaître des millions de gens. Les joueurs lisent son nom dès le scénario 1, entendent sa voix au scénario 9 et se trouvent enfin devant lui au scénario 14.",
   "appearance": "C’est un Haut-Elfe très grand et mince, déjà vieux pour les siens. Ses cheveux blancs sont attachés dans le cou, il a les joues creuses et le regard fatigué d’un homme qui travaille trop. Il porte une robe ivoire cousue de protections contre le Vide, l’espace glacé qui sépare Nirn des lunes, dont l’ourlet est usé et taché de cendre. Il se tient tranquille et regarde les gens quand ils lui parlent.",
   "personality": [
     "Poli",
@@ -20,29 +20,30 @@
     "Incapable d’imaginer qu’il se trompe"
   ],
   "goals": [
-    "Il veut s’emparer du Pylône et choisir une histoire du monde où l’Empire n’a jamais été fondé. Le Domaine aldmeri n’aurait alors plus d’ennemi et régnerait seul.",
-    "Il veut retrouver ses élèves morts à la guerre. Il n’en parle que si on lui demande pourquoi il fait tout cela.",
+    "Il veut s’emparer du Pylône et choisir une histoire du monde où l’Empire n’a jamais été fondé. Ses soixante élèves n’y seraient jamais partis à la guerre. Il ne parle d’eux que si on lui demande pourquoi il fait tout cela.",
+    "Pour mettre le Pylône en marche, il lui faut une clé, le fragment d’éthérium trouvé dans l’Airain creux. Il l’a fait chercher au scénario 7, l’a perdu au plus tard à Anvil, et vient donc le prendre aux personnages sur Masser.",
     "Il ne veut pas passer pour un assassin. Les gens que son projet ferait disparaître n’auraient jamais existé, et il se persuade que c’est moins grave que de les tuer."
   ],
   "secrets": [
-    "Il voyage dans un Oiseau du soleil, un très ancien navire volant des Elfes. Il l’a trouvé dans une ruine et l’a ranimé par une magie interdite. Le vaisseau est à moitié vivant et il souffre. Vaelion le sait et n’en est pas fier.",
-    "Il a découpé en morceaux les instructions qui servent à mettre le Pylône en marche, et chacun de ses gardes en porte un cousu dans sa manche, au cas où lui-même mourrait avant la fin.",
+    "Il voyage dans un Oiseau du soleil, un très ancien navire volant des Elfes, qu’il a trouvé dans une ruine et ranimé par une magie interdite. Le vaisseau est à moitié vivant et il souffre. Vaelion le sait et n’en est pas fier. Comme il n’a pas obtenu la grosse pierre d’éthérium d’Anvil, il doit le faire voler avec sa propre magie et il arrive épuisé.",
+    "On ne peut aller sur Masser que le soir où les deux lunes s’alignent. Il part donc le même soir que les personnages, quelques heures après eux, et il attend cette nuit-là depuis onze ans.",
+    "Il a retrouvé dans de vieux livres les gestes qui mettent le Pylône en marche. Il en a fait coudre un morceau dans la manche de chacun de ses gardes, au cas où lui-même mourrait avant la fin.",
     "Il n’est pas certain que ses propres alliés existent encore dans l’histoire qu’il prépare, et il évite d’en parler. Si Larethil, son officière, lui pose la question, il ment."
   ],
   "useInPlay": [
-    "Annoncez-le tôt. Son nom figure sur l’ordre trouvé dans le dossier du scénario 1, sa phrase « Le ciel n’attend pas les empires » apparaît au 7 et l’on entend sa voix pendant la bataille du 9.",
-    "Au scénario 14, il discute d’abord. Il offre à un personnage la vie qu’il aurait eue s’il n’avait jamais été arrêté, et il peut vraiment la lui donner. Il a une réponse à presque toutes les objections. Dans la salle du Pylône, les mensonges font pâlir la lumière, et le seul qu’on lui surprenne concerne Larethil : il prétend qu’elle existera encore dans son nouveau monde.",
-    "Au combat, il vise ceux qui travaillent sur la machine. Il cherche aussi à prendre le fragment d’éthérium, le cristal qui sert de clé, car sans lui le groupe ne peut plus avancer."
+    "Annoncez-le tôt. Son nom figure sur l’ordre trouvé dans le dossier du scénario 1. La phrase « Le ciel n’attend pas les empires » termine la lettre qu’il a signée pour le mercenaire Cassian Vel, au scénario 7, et on l’entend de sa propre bouche pendant la bataille du scénario 9.",
+    "Au scénario 14, il discute d’abord. Il offre à un personnage la vie qu’il aurait eue s’il n’avait jamais été arrêté, et il peut vraiment la lui donner. Dans la salle du Pylône, les mensonges font pâlir la lumière. Le seul qu’on lui surprenne concerne Larethil, quand il prétend qu’elle existera encore dans son nouveau monde.",
+    "Dès que quelqu’un pose la main sur la colonne pour la dernière étape de l’éveil, il cesse de parler et attaque. Il vise ceux qui travaillent sur la machine et cherche à arracher le fragment d’éthérium, qui est la seule clé."
   ],
   "hooks": [
     "S’il est vivant au scénario 15, il propose de s’asseoir lui-même dans le siège du Pylône, pour que personne du groupe n’ait à rester sur la lune. L’offre est un piège, car celui qui tient ce siège commande aussi le Numidium, et il s’en servirait pour effacer l’Empire.",
-    "S’il est mort, il laisse un carnet. On y trouve la page qui manquait dans les notes de l’érudit Irius Quill, celle qui explique ce que coûte l’usage du Pylône."
+    "Son carnet contient la page arrachée aux notes de l’érudit Irius Quill, celle qui explique ce que coûte l’usage du Pylône. On la trouve sur lui s’il est mort. S’il est vivant et qu’il n’y a ni Irius ni la magistère Calara pour l’expliquer, il tend lui-même son carnet au groupe."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
       "relation": "son officière",
-      "note": "Elle lui obéit depuis des années. Elle n’a jamais osé lui demander si elle et ses sœurs existeront encore dans le monde qu’il prépare."
+      "note": "Il l’a remarquée quand elle n’était personne, et elle lui obéit depuis des années. Elle n’a jamais osé lui demander si elle et ses sœurs existeront encore dans le monde qu’il prépare."
     },
     {
       "slug": "agent-vaelor",
@@ -52,12 +53,12 @@
     {
       "slug": "inquisitor-syllandil",
       "relation": "son fournisseur",
-      "note": "Syllandil lui procure des textes, des pièces et des savants pour le chantier."
+      "note": "Syllandil lui procure les textes, les pièces et les savants dont le chantier du Numidium a besoin."
     },
     {
       "slug": "mananaut-savant-irius-quill",
       "relation": "le tient pour un égal",
-      "note": "Irius étudie les mêmes vieux livres que lui sur les voyages vers la lune, et Vaelion le considère comme un égal. Il aimerait l’avoir dans son camp, même enfermé."
+      "note": "Irius étudie les mêmes vieux livres que lui sur les voyages vers la lune. Vaelion le considère comme un égal et aimerait l’avoir dans son camp, même enfermé."
     },
     {
       "slug": "magister-calara-vorian",
@@ -67,7 +68,7 @@
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "veut la faire taire",
-      "note": "Elle l’a espionné pendant trois mois avant qu’il ne s’en aperçoive. Elle en sait trop sur son projet et il veut la faire taire."
+      "note": "Elle l’a suivi en secret pendant trois mois. Il s’en était aperçu dès le début et l’a laissée faire pour savoir qui l’envoyait. Elle en sait trop sur son projet, et il veut la faire taire."
     }
   ],
   "tags": [

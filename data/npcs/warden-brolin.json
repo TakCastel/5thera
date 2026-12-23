@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots"
   },
-  "summary": "Brolin garde les cachots de Fort Brisegrès depuis dix ans. Il est venu de Bordeciel pour devenir soldat, on a fait de lui un gardien de prison, et il en veut depuis à tout le monde, à commencer par ses prisonniers. Comme il est mal payé, il se laisse acheter. Il touchait une part sur la contrebande de S’rifa, une Khajiite qui cachait ses marchandises dans le fort, puis il l’a dénoncée quand il a eu peur d’être découvert. Plus récemment, il a vendu un plan du fort à un marchand elfe, qui était en réalité un espion du Thalmor. Le soir de l’attaque, il est terrorisé et il espère que les personnages le protégeront en échange de ses clés.",
+  "summary": "Brolin garde les cachots de Fort Brisegrès depuis dix ans. Il est venu de Bordeciel pour devenir soldat, on a fait de lui un gardien de prison, et il en veut depuis à tout le monde, à commencer par ses prisonniers. Comme il est mal payé, il se laisse acheter. Il touchait une part sur la contrebande de S’rifa, une Khajiite qui cachait ses marchandises dans le fort, puis il l’a dénoncée quand il a eu peur d’être découvert. Plus récemment, il a vendu un plan du fort à un marchand elfe, qui était en réalité un espion du Thalmor. Le groupe tombe sur lui au scénario 1, dans l’escalier des cachots, le soir de l’attaque. Il est terrorisé et il espère que les personnages le protégeront en échange de ses clés.",
   "appearance": "Un gros Nordique d’une cinquantaine d’années, large d’épaules et vite essoufflé. Il a une barbe en désordre et un nez rougi par l’alcool. Son uniforme ne ferme plus tout à fait sur le ventre, et il descend les escaliers de travers à cause de ses genoux.",
   "voix": "Il commence par menacer, s’embrouille et finit par demander de l’aide. « Vous, vous retournez dans… non, attendez, partez pas ! » « J’ai toujours été correct avec vous, moi, vous pouvez le dire. »",
   "personality": [
@@ -30,10 +30,11 @@
   ],
   "useInPlay": [
     "Au scénario 1, si les personnages le rassurent et l’emmènent, il ouvre toutes les portes jusqu’à la poterne, la petite porte de derrière. En chemin, il avoue qu’il a vendu le plan, ce qui les prévient qu’un espion circule déjà dans les murs.",
-    "S’ils lui prennent ses clés et l’abandonnent, il va trouver les soldats du Thalmor pour sauver sa peau et leur décrit les évadés. Au scénario 3, un avis de recherche affiché dans le village de Puits-Maigre donnera alors un portrait très ressemblant des personnages."
+    "S’il est sorti du fort avec le groupe, il le quitte au début du scénario 2, dès les premiers rochers. Il n’a aucune envie de se réfugier chez les Rougegardes ni de marcher à côté de S’rifa. Si Quintus, le jeune soldat blessé, est là aussi, il part avec lui et le soutient.",
+    "Si les personnages lui prennent ses clés et l’abandonnent, il va trouver les soldats du Thalmor pour sauver sa peau et leur décrit les évadés. Au scénario 3, un avis de recherche affiché dans le village de Puits-Maigre donnera alors un portrait très ressemblant d’eux."
   ],
   "hooks": [
-    "Si les personnages l’ont protégé, ils peuvent le retrouver en ville à l’acte II, portier d’un établissement mal famé. Il se souviendra qu’il leur doit un service.",
+    "Si les personnages l’ont protégé, vous pouvez le leur faire retrouver en ville à l’acte II, portier d’un établissement mal famé. Il se souviendra qu’il leur doit un service.",
     "S’il les a dénoncés, le Thalmor ne lui a jamais versé de récompense et il s’en plaint dans toutes les tavernes. Des personnages qui le cherchent peuvent le retrouver ainsi."
   ],
   "connections": [
@@ -60,7 +61,8 @@
     "Complication"
   ],
   "scenarios": [
-    "act-i/prison-escape"
+    "act-i/prison-escape",
+    "act-i/the-pursuit"
   ],
   "stats": {
     "garde": 11,

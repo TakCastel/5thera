@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Grande ville (dispensaire de Mara)"
   },
-  "summary": "Maren dirige le dispensaire de Mara avec deux novices et pas assez de draps. Pendant la Grande Guerre, elle a soigné des soldats des deux camps sous une tente, et elle a gardé l’habitude de ne pas demander qui est qui. Ces derniers temps, on lui amène des gens blessés pendant un interrogatoire du Thalmor, et elle n’arrive plus à rester neutre. Elle note leurs noms, dans l’espoir de les donner un jour à quelqu’un qui pourra s’en servir contre les coupables.",
+  "summary": "Maren dirige le dispensaire de Mara, la déesse de la compassion, dans la grande ville de l’acte II. Elle n’a que deux novices pour l’aider et manque de tout. Pendant la Grande Guerre, elle a soigné des soldats des deux camps sous une tente, et elle a gardé l’habitude de ne pas demander qui est qui. Ces derniers temps, on lui amène des gens blessés pendant un interrogatoire du Thalmor, et elle n’arrive plus à rester neutre. Elle note leurs noms, dans l’espoir de les donner un jour à quelqu’un qui pourra s’en servir contre les coupables. Aux scénarios 4 et 5, le groupe vient chez elle pour se faire soigner ou pour mettre quelqu’un à l’abri.",
   "appearance": "C’est une Impériale d’une soixantaine d’années, solide, avec des bras de lavandière. Elle porte la robe simple du temple, les manches relevées, et un tablier qu’elle change plusieurs fois par jour. Elle a les cheveux gris coupés court et des yeux fatigués, mais elle s’arrête toujours pour vous regarder quand vous lui parlez.",
   "voix": "Elle parle calmement et donne des consignes pratiques, même au milieu d’une conversation. « Tenez-moi ça. Non, plus haut. Et vous disiez qu’il vous suivait depuis quand ? » Elle ne fait la morale à personne.",
   "personality": [
@@ -21,7 +21,7 @@
   ],
   "goals": [
     "Elle veut soigner tous ceux qui passent la porte, quels qu’ils soient.",
-    "Elle essaie de tenir le temple à l’écart de la politique, et elle y arrive de moins en moins.",
+    "Elle voudrait tenir le temple à l’écart de la politique, et elle y arrive de moins en moins.",
     "Elle ne veut pas voir une arme sortie dans son dispensaire."
   ],
   "secrets": [
@@ -30,7 +30,7 @@
   ],
   "useInPlay": [
     "Elle soigne une Blessure par nuit, sans test, et elle offre un lit sans demander de nom.",
-    "Elle accepte de cacher l’apprentie Sera Linne ou la voleuse Kesta Rook, que le Thalmor recherche, mais elle n’a de place que pour une seule à la fois."
+    "Elle accepte de cacher l’apprentie Sera Linne, au scénario 4, ou la voleuse Kesta Rook, au scénario 5. Le Thalmor les menace toutes les deux, mais elle n’a de place que pour une seule."
   ],
   "hooks": [
     "Elle cherche quelqu’un pour porter des remèdes dans un quartier pauvre où la garde ne va plus.",
@@ -40,17 +40,17 @@
     {
       "slug": "sister-anara",
       "relation": "même foi",
-      "note": "Elles servent la même déesse et s’écrivent souvent, mais elles ne se sont jamais rencontrées."
+      "note": "Anara soigne les gens de Puits-Maigre. Elles servent la même déesse et s’écrivent souvent, mais elles ne se sont jamais rencontrées."
     },
     {
       "slug": "agent-vaelor",
       "relation": "questionnée par lui",
-      "note": "Il vient la questionner, et elle lui donne les noms de patients déjà morts pour protéger les autres."
+      "note": "Il vient la questionner sur ses malades, et elle lui donne les noms de patients déjà morts pour protéger les autres."
     },
     {
       "slug": "apprentice-sera-linne",
       "relation": "peut la cacher",
-      "note": "Elle peut la cacher si les personnages la lui amènent. Elle lui demandera seulement si elle est blessée."
+      "note": "Elle peut cacher cette jeune apprentie si les personnages la lui amènent. Elle lui demandera seulement si elle est blessée."
     }
   ],
   "scenarios": [

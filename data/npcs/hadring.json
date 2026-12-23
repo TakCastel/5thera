@@ -10,7 +10,7 @@
     "act": "I",
     "location": "Puits-Maigre, la forge"
   },
-  "summary": "Hadring est le forgeron de Puits-Maigre. Il ferre les mules et répare les essieux des caravanes. Il vivait autrefois en Bordeciel avec son frère cadet, qui priait Talos, un dieu dont le Thalmor a fait interdire le culte. Un matin, des soldats du Thalmor ont emmené le frère, et personne n’a jamais su où. Hadring est parti le plus loin possible. Il s’est fait une place à Puits-Maigre, où on l’aime bien, mais il n’a pas cessé d’être en colère.",
+  "summary": "Hadring est le forgeron de Puits-Maigre, le village de Lenclume où le groupe se réfugie au scénario 3. Il ferre les mules et répare les essieux des caravanes. Il vivait autrefois en Bordeciel avec son frère cadet, qui priait Talos, un dieu dont le Thalmor a fait interdire le culte. Un matin, des soldats du Thalmor ont emmené le frère, et personne n’a jamais su où. Hadring est parti le plus loin possible. Il s’est fait une place à Puits-Maigre, où on l’aime bien, mais il n’a pas cessé d’être en colère. Quand il apprend que les personnages fuient le Thalmor, il a donc envie de les équiper.",
   "appearance": "Un Nordique d’une quarantaine d’années, très grand, avec des bras épais couverts de vieilles brûlures. Sa barbe blonde est roussie d’un côté. Il travaille en tablier, avec une chemise fermée jusqu’au cou malgré la chaleur, pour cacher l’amulette de Talos qu’il porte dessous.",
   "voix": "Il répond par un mot ou deux et retourne à son travail, sauf si on lui parle de métal. « Mouais. » « Posez ça là. Non, à plat, vous allez me le tordre. »",
   "personality": [
@@ -29,7 +29,7 @@
   ],
   "useInPlay": [
     "Au scénario 3, il peut fournir une arme et une armure légère à chaque personnage. Il accepte des pièces, une heure de travail à la forge ou un objet pris à un soldat du Thalmor, comme une cape elfique.",
-    "Si les personnages lui lisent la liste d’achats du dossier volé au Thalmor, il comprend que ces pièces dwemers servent à porter des charges énormes. Il en conclut qu’on construit une machine plus grande qu’un fort."
+    "Si les personnages ont la liste d’achats du dossier volé au Thalmor, ou s’ils se souviennent de son contenu, il comprend que ces pièces dwemers servent à porter des charges énormes. Il en conclut qu’on construit une machine plus grande qu’un fort."
   ],
   "hooks": [
     "Il achète toutes les armes elfiques qu’on lui apporte et veut savoir comment on les a prises au Thalmor.",
@@ -39,7 +39,7 @@
     {
       "slug": "mara-lys",
       "relation": "voisine",
-      "note": "Il répare ce qui casse à l’auberge et elle lui garde une assiette."
+      "note": "Il répare ce qui casse à l’auberge et l’aubergiste lui garde une assiette."
     },
     {
       "slug": "watchman-keld-orrin",

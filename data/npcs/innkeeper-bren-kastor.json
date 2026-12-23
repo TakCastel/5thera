@@ -10,7 +10,7 @@
     "act": "II",
     "location": "Grande ville (auberge de la Lanterne sourde)"
   },
-  "summary": "Bren a acheté la Lanterne sourde il y a vingt ans avec sa prime de soldat, et l’auberge est toute sa vie. Il a pour principe de ne pas se mêler des affaires des clients. Cela lui a évité des ennuis. Il a pourtant découvert que quelqu’un, le Thalmor, payait pour savoir qui dormait chez lui. Il n’a rien dit. Maintenant qu’on vole chez lui, il se demande si les deux choses sont liées, et il a raison. Il préférerait qu’un autre que lui pose la question.",
+  "summary": "Bren a acheté la Lanterne sourde il y a vingt ans avec sa prime de soldat, et cette auberge de la grande ville est toute sa vie. Il a pour principe de ne pas se mêler des affaires des clients, et cela lui a longtemps évité des ennuis. Il a pourtant découvert que quelqu’un payait pour savoir qui dormait chez lui. C’était le Thalmor, mais il l’ignore, et il n’a rien dit à personne. Le groupe loge chez lui au scénario 4. Au scénario 5, comme on vole ses clients et que la salle se vide, il demande aux personnages de trouver le coupable sans prévenir la garde. Il se demande si les vols ont un rapport avec ces gens qui posaient des questions, et il a raison.",
   "appearance": "C’est un Impérial massif, qui approche des soixante ans, avec un gros ventre et des avant-bras de bûcheron. Son tablier porte les taches du ragoût de la veille. Il a le visage rougeaud, une moustache grise, et l’air inquiet d’un homme qui refait ses comptes chaque soir.",
   "voix": "Il est posé, un peu bourru, et il parle de nourriture quand il est mal à l’aise. « Asseyez-vous donc, il reste du ragoût. Pour l’autre chose, on verra quand la salle sera vide. » Il ne hausse le ton que pour appeler Pip.",
   "personality": [
@@ -25,7 +25,7 @@
   ],
   "secrets": [
     "Il a découvert que quelqu’un payait pour des renseignements sur les nouveaux venus, et il n’a prévenu personne.",
-    "Il trouve souvent sa porte de derrière ouverte le matin, et il n’a jamais osé chercher qui s’en servait. C’est la voleuse Kesta, qui dort dans une soupente cachée à côté."
+    "Il trouve souvent sa porte de derrière ouverte le matin, et il n’a jamais osé chercher qui s’en servait. C’est la voleuse Kesta Rook, qui dort dans une soupente cachée à côté."
   ],
   "useInPlay": [
     "Il loge les personnages au scénario 4, puis leur demande d’enquêter chez lui au scénario 5.",
@@ -44,12 +44,12 @@
     {
       "slug": "thief-kesta-rook",
       "relation": "volé par elle",
-      "note": "Elle vole ses clients. Il la prend pour une jeune fille timide et la nourrit."
+      "note": "C’est elle qui vole ses clients. Il la prend pour une jeune fille timide et lui met de la soupe de côté."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
       "relation": "la connaît",
-      "note": "Il la connaît bien, car les gens viennent boire chez lui avant d’oser aller chez elle."
+      "note": "Les gens qui vont acheter un renseignement à cette libraire viennent souvent boire chez lui avant d’oser entrer chez elle."
     }
   ],
   "scenarios": [

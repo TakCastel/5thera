@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Puits-Maigre, la table du coin au Seau percé"
   },
-  "summary": "Riven fabrique des faux papiers et fait passer des marchandises en contrebande entre Hauteroche et Lenclume. L’hiver dernier, on l’a payé pour livrer à Sentinelle six caisses fermées par un cachet montrant trois plumes autour d’un œil. Il ignorait qu’elles appartenaient au Thalmor. Tobin, qui travaillait avec lui depuis des années, a voulu voir ce qu’elles contenaient et on l’a retrouvé mort. Riven est allé l’annoncer lui-même à sa femme. Depuis, il cherche à savoir qui avait payé pour ces caisses, et il est prêt à aider les personnages parce qu’ils cherchent la même chose.",
+  "summary": "Riven fabrique des faux papiers et fait passer des marchandises en contrebande entre Hauteroche et Lenclume. L’hiver dernier, on l’a payé pour livrer à Sentinelle six caisses fermées par un cachet montrant trois plumes autour d’un œil. Il ignorait qu’elles appartenaient au Thalmor. Tobin, qui travaillait avec lui depuis des années, a voulu voir ce qu’elles contenaient et on l’a retrouvé mort. Riven est allé l’annoncer lui-même à sa femme. Depuis, il cherche à savoir qui avait payé pour ces caisses. Le groupe le rencontre au scénario 3, à l’auberge de Puits-Maigre, et Riven est prêt à l’aider parce que leurs ennemis sont les mêmes. S’il a rendu service aux personnages, il vient réclamer sa dette à la fin du scénario 5.",
   "appearance": "Un Breton d’une quarantaine d’années, de taille moyenne, avec des cheveux châtains et une barbe bien taillée. Sa cape de voyage est ordinaire, si l’on ne fait pas attention aux doubles coutures où il range ses papiers. Il a un visage fatigué, plutôt sympathique, et l’on oublie facilement qu’il est dans la pièce.",
   "voix": "Il parle peu et sans détour, avec des phrases d’homme d’affaires, et devient maladroit dès qu’il s’agit de Tobin. « Je peux vous le faire pour ce soir. » « C’était… enfin, il travaillait avec moi. Bref. »",
   "personality": [
@@ -26,15 +26,17 @@
   ],
   "secrets": [
     "Les caisses qu’il a livrées contenaient des pièces de machines dwemers. Il reconnaît donc tout de suite le cachet du dossier que transportent les personnages, puisque c’est le même.",
-    "Il possède l’adresse de Celinne Fairmont, archiviste à Haltevoie, et celle de Salim Jarin, courtier à Sentinelle. Ce sont les deux contacts de l’acte II."
+    "Il possède l’adresse de Celinne Fairmont, archiviste à Haltevoie, et celle de Salim Jarin, courtier à Sentinelle, parce que tous deux posaient des questions sur ce cachet. Ce sont les deux contacts de l’acte II.",
+    "Si la contrebandière S’rifa est fâchée avec le groupe ou absente au scénario 3, elle est passée avant lui et a vendu à Riven sa copie de la feuille qui mène à la ruine de l’Airain creux. Il y a reconnu le dessin des trois plumes."
   ],
   "useInPlay": [
-    "Au scénario 3, si Ammar n’est pas là et que la contrebandière S’rifa est absente ou a été trahie, c’est lui qui vient parler aux personnages et leur donne les noms de Celinne et de Salim.",
-    "Contre une faveur, il écrit un faux avis de recherche qui enverra le Thalmor sur une mauvaise piste. Il fournit aussi de faux papiers et guide le groupe jusqu’à Haltevoie, si c’est la ville choisie."
+    "Au scénario 3, si Ammar n’est pas là et que S’rifa est absente ou a été trahie, c’est lui qui vient parler aux personnages et leur donne les noms de Celinne et de Salim. S’il a la copie de S’rifa, il la pose sur la table sans rien demander, parce qu’il veut savoir qui a fait tuer Tobin.",
+    "Contre une faveur, il écrit un faux avis de recherche qui enverra le Thalmor sur une mauvaise piste.",
+    "Si le groupe choisit Haltevoie, il le guide jusqu’aux portes de la ville et lui remet de faux papiers, qui donnent +2 face au commis Oren Hale au scénario 4. Il le quitte avant d’entrer."
   ],
   "hooks": [
-    "Si les personnages lui doivent une faveur, il viendra la réclamer à un moment où elle tombera mal. Il leur demandera par exemple de faire passer un colis ou de mentir à la garde pour lui.",
-    "S’ils refusent de payer leur dette, il révèle à leurs ennemis l’heure de leur départ contre de l’argent. Il leur laisse une lettre où il s’en excuse sincèrement."
+    "Si le groupe lui doit une faveur, il la réclame pendant la dernière nuit en ville, à la fin du scénario 5. Il veut le nom de celui qui payait pour les caisses, et les personnages le connaissent : c’est l’inquisiteur Syllandil. S’ils le lui donnent, il va poser des questions trop directes et l’Attention du Thalmor monte de 1, mais la dette est payée.",
+    "S’ils refusent, il vend l’heure de leur départ pour se payer autrement, et l’Avance du groupe baisse de 1. Il leur laisse une lettre où il s’en excuse sincèrement."
   ],
   "connections": [
     {
@@ -45,12 +47,12 @@
     {
       "slug": "caravan-master-razzir",
       "relation": "en affaires avec",
-      "note": "Ce marchand fréquente les mêmes routes que lui. Ils se rendent service et s’échangent des nouvelles."
+      "note": "Ce marchand khajiit fréquente les mêmes routes que lui. Ils se rendent service et s’échangent des nouvelles."
     },
     {
       "slug": "srifa",
       "relation": "concurrente",
-      "note": "Ils se volent des clients, puis se dépannent quand l’un des deux a des ennuis."
+      "note": "Cette contrebandière travaille sur les mêmes routes. Ils se volent des clients, puis se dépannent quand l’un des deux a des ennuis."
     }
   ],
   "tags": [
@@ -60,7 +62,8 @@
     "Contact"
   ],
   "scenarios": [
-    "act-i/the-refuge"
+    "act-i/the-refuge",
+    "act-ii/quiet-work-and-sharp-teeth"
   ],
   "stats": {
     "garde": 11,

@@ -275,7 +275,7 @@
       {
         "n": "D",
         "nom": "Le lieu de l’interrogatoire",
-        "texte": "Pour la scène « Un entretien » : une salle d’audience à côté des archives (Haltevoie), ou la cale d’un bateau à quai (Sentinelle).",
+        "texte": "Pour la scène « Face à l’inquisiteur » : une salle d’audience à côté des archives (Haltevoie), ou la cale d’un bateau à quai (Sentinelle).",
         "mj": true
       },
       {
@@ -323,7 +323,7 @@
       {
         "n": "6",
         "nom": "L’éboulis",
-        "texte": "La paroi de gauche s’est effondrée ici. La pente descend jusqu’à la vallée (DD 12). Si le groupe a menti aux gens du col, ils l’ont barrée (DD 14).",
+        "texte": "La paroi de gauche s’est effondrée ici. La pente descend jusqu’à la vallée (DD 12). Si le groupe a menti au berger, il fait rouler des pierres sur eux (DD 14).",
         "mj": false
       },
       {
