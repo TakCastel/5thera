@@ -81,6 +81,6 @@ v.nom(W, Z, 'L’Espoir de Cyrodiil', 24)
 v.fleche(3.1, 18.6, 1.0, 18.6); v.nom(3.4, 19.3, 'Épave à une heure', 22)
 
 PLANS = [
-    dict(cle='colonne', carte=s, cadre=(0, .1, 15, 17), titre='La salle du Pylône après la bataille', phrase='Le siège et l’étau sont côte à côte au pied de la colonne, face à l’arche. Le fragment est encore dans son encoche, à droite.'),
-    dict(cle='chemin', carte=v, cadre=(0, .1, 15, 22.3), titre='De la salle du Pylône au navire', phrase='Pour sortir, on remonte le puits, on traverse l’observatoire et on suit le couloir jusqu’à la porte. Vaelion, Larethil et Jazhira sont là où ils attendent au début de la nuit.'),
+    dict(cle='colonne', carte=s, cadre=(0, .1, 15, 17), titre='La salle du Pylône après la bataille', phrase='Quand on entre par l’arche, on a devant soi le siège et l’étau, l’un à côté de l’autre. Le fragment brille encore dans son encoche, à droite de la colonne.'),
+    dict(cle='chemin', carte=v, cadre=(0, .1, 15, 22.3), titre='De la salle du Pylône au navire', phrase='C’est le chemin du retour : on remonte le puits, on traverse l’observatoire et on suit le couloir jusqu’à la cendre. Vaelion, Larethil et Jazhira sont placés là où les joueurs les trouvent au début de la nuit.'),
 ]

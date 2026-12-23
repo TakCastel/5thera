@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes"
   },
-  "summary": "Odran est fermier à Val-aux-Gerbes, un petit hameau. L’an dernier, il a trouvé dans un ravin des morceaux de vieilles machines, et il les a rapportés parce que ça amusait ses enfants. Il ne savait pas que c’étaient des pièces dwemers, fabriquées par un peuple d’ingénieurs disparu, et que des gens les paient très cher.\n\nDes pillards sont venus les chercher sans savoir dans quelle maison elles étaient. Ils sont entrés d’abord chez ses voisins, les Orsel, et l’un d’eux les a tués. Odran sait que c’était lui qu’on cherchait, et il n’a rien dit à personne. Les personnages le rencontrent au scénario 5, quand ils viennent défendre le hameau.",
+  "summary": "Odran est fermier à Val-aux-Gerbes, un petit hameau. L’an dernier, il a trouvé dans un ravin des morceaux de vieilles machines, et il les a rapportés parce que ça amusait ses enfants. Il ne savait pas que c’étaient des pièces dwemers, fabriquées par un peuple d’ingénieurs disparu, et que des gens les paient très cher.\n\nDes pillards sont venus les chercher sans savoir dans quelle maison elles étaient. Ils sont entrés d’abord chez ses voisins, les Orsel, et l’un d’eux les a tués. Odran sait qu’on le cherchait, lui, et il n’a rien dit à personne. Au scénario 5, les personnages viennent défendre le hameau, et il tourne autour d’eux sans arriver à leur parler.",
   "appearance": "C’est un Rougegarde d’une quarantaine d’années, grand et maigre, qui se courbe quand on lui parle. Il a les yeux rouges et une barbe de plusieurs jours. Il sursaute dès qu’on remue un outil.",
   "voix": "Il hésite beaucoup et il commence toujours par parler d’autre chose. « Il fait lourd. Vous avez eu de la route, non ? » Si on le laisse aller jusqu’au bout sans le brusquer, il finit par dire la vérité.",
   "personality": [
@@ -25,27 +25,27 @@
     "Il voudrait se faire pardonner la mort des Orsel, et il ne sait pas comment."
   ],
   "secrets": [
-    "La nuit du meurtre, il a entendu du bruit chez les Orsel et il n’est pas sorti. Il n’en a parlé à personne. Depuis, il ne dort presque plus.",
+    "La nuit du meurtre, il a entendu du bruit chez les Orsel et il n’est pas sorti. Il s’est dit que c’était leur chien, alors qu’ils n’ont pas de chien. Depuis, il ne dort presque plus.",
     "Le coffret est dans son étable, sous la mangeoire."
   ],
   "useInPlay": [
     "Si les personnages lui parlent, il avoue tout avec un jet de Discours DD 12. Si le jet est raté, il rentre chez lui. La nuit venue, il essaie de changer le coffret de cachette tout seul, et les pillards le voient.",
-    "À la fin, le groupe doit décider s’il dit au hameau pourquoi les Orsel sont morts. Il n’y a pas de bonne réponse, alors laissez aux joueurs le temps d’en discuter."
+    "À la fin, le groupe doit décider s’il dit au hameau pourquoi les Orsel sont morts. Odran attend leur réponse à deux pas, avec sa pelle dans les mains. Laissez aux joueurs le temps d’en discuter."
   ],
   "hooks": [
-    "Si les pillards n’ont pas eu le coffret, il le donne au groupe. On y trouve une tige d’airain. Elle donne +2 à un seul jet sur un mécanisme de l’Airain creux, la ruine dwemer du scénario 6.",
+    "Si les pillards n’ont pas eu le coffret, il le donne au groupe. On y trouve une tige d’airain, qui donne +2 à un seul jet sur un mécanisme de l’Airain creux, la ruine dwemer du scénario 6.",
     "Si les personnages disent la vérité, les voisins ne veulent plus de lui. Il doit partir le jour même avec sa famille, et il demande au groupe de l’accompagner en ville. Celinne Fairmont ou Salim Jarin, l’allié du groupe là-bas, lui trouve du travail dans une écurie."
   ],
   "connections": [
     {
       "slug": "elder-mira-tilsen",
       "relation": "elle le protège",
-      "note": "Mira est la doyenne du hameau. Elle le protège sans savoir ce qu’il cache, et il n’arrive plus à la regarder en face."
+      "note": "Mira est la doyenne du hameau. Elle veille sur lui sans savoir ce qu’il cache, et il n’arrive plus à la regarder en face."
     },
     {
       "slug": "bandit-captain-ronvek",
       "relation": "il cherche son coffret",
-      "note": "On paie ce chef de pillards pour voler le coffret. Il ne sait pas encore que c’est Odran qui l’a."
+      "note": "On paie ce chef de pillards pour voler le coffret, et il ne sait pas encore qu’il se trouve chez Odran."
     }
   ],
   "scenarios": [

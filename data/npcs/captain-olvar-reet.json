@@ -11,9 +11,9 @@
     "act": "III",
     "location": "Port d’Anvil, sur la Côte d’Or"
   },
-  "summary": "Olvar commande le port d’Anvil, une ville de l’Empire au bord de la mer. Il a commencé comme simple soldat, et il connaît le nom de tous ses hommes et de leurs enfants. Depuis le printemps, il réclame des renforts pour défendre la ville. On lui a seulement répondu de protéger d’abord un entrepôt, sans lui dire pourquoi, et il est furieux.\n\nLes personnages le rencontrent au scénario 9, trois jours avant que la flotte des Hauts-Elfes attaque son port.",
-  "appearance": "Il a la cinquantaine, il est costaud, un peu voûté, avec une barbe grise. Sa cuirasse rouille à cause de l’air de la mer, et il porte un manteau de pêcheur par-dessus. Il a les yeux gonflés, parce qu’il ne dort que trois heures par nuit.",
-  "voix": "Il parle fort et il tutoie ses soldats. Il oublie parfois qu’il s’adresse à des civils. « Qui a mangé ? Personne ? Alors on mange, et après je vous explique. »",
+  "summary": "Olvar commande le port d’Anvil, une ville de l’Empire au bord de la mer. Il a commencé comme simple soldat, et il connaît le nom de tous ses hommes et de leurs enfants. Depuis le printemps, il réclame des renforts pour défendre la ville. Pour toute réponse, on lui a ordonné de protéger d’abord un entrepôt, sans lui dire ce qu’il y avait dedans.\n\nLes personnages le rencontrent au scénario 9, trois jours avant que la flotte des Hauts-Elfes attaque son port. Il a quelques soldats, des boulangers à qui l’on vient de donner une pique, et il cherche encore comment sauver tout le monde.",
+  "appearance": "Il a la cinquantaine, il est costaud, un peu voûté, avec une barbe grise. Sa cuirasse rouille à cause de l’air de la mer, et il porte un manteau de pêcheur par-dessus. Il dort trois heures par nuit et ça se voit à ses yeux.",
+  "voix": "Il parle fort et il tutoie ses soldats. Il oublie parfois qu’il s’adresse à des civils. « Qui a mangé ? Personne ? Alors on mange, et après je vous explique pourquoi il faut être fou pour rester ici. »",
   "personality": [
     "Direct",
     "Sans illusions",
@@ -21,14 +21,14 @@
   ],
   "goals": [
     "Le quartier du port est en dehors des remparts. Quand l’attaque commence, il veut tenir assez longtemps pour mettre les familles à l’abri derrière.",
-    "Ses miliciens sont des boulangers et des marins à qui on a donné une pique. La plupart n’ont jamais vu une bataille, et il doit les empêcher de s’enfuir.",
-    "Il aimerait savoir ce qu’il y a dans l’entrepôt numéro 7. C’est la grosse pierre d’éthérium, un cristal magique qui peut faire voler un navire. Le groupe est justement venu la chercher."
+    "Ses miliciens sont des boulangers et des marins, et la plupart n’ont jamais vu une bataille. Il doit les empêcher de s’enfuir.",
+    "Il aimerait savoir ce qu’il y a dans l’entrepôt numéro 7. C’est la grosse pierre d’éthérium, un cristal magique qui peut faire voler un navire, et le groupe est justement venu la chercher."
   ],
   "secrets": [
-    "Ses ordres sont signés de la légate Serena, la générale dont il dépend. Ils disent clairement de sauver l’entrepôt avant les habitants. Elle ne lui a pas expliqué pourquoi, et elle n’en est pas fière. Il garde ce papier sur lui, au cas où on lui reprocherait un jour ce qu’il a fait."
+    "Ses ordres sont signés de la légate Serena, la générale dont il dépend, et ils disent clairement de sauver l’entrepôt avant les habitants. Elle ne lui a pas expliqué pourquoi, et elle n’en est pas fière. Il garde ce papier sur lui, au cas où on lui reprocherait un jour ce qu’il a fait."
   ],
   "useInPlay": [
-    "La veille de l’attaque, il montre ses défenses au groupe et il demande ce qu’il a oublié. Si un joueur a une bonne idée, les vingt miliciens qui gardent la porte du port gagnent 1 point de Moral. Le Moral, c’est leur courage. S’il tombe à 0, ils s’enfuient.",
+    "La veille de l’attaque, il montre ses défenses au groupe et il demande ce qu’il a oublié. Si un joueur a une bonne idée, les vingt miliciens qui gardent la porte du port gagnent 1 point de Moral. Le Moral, c’est leur courage, et s’il tombe à 0, ils s’enfuient.",
     "Pendant la bataille, il propose deux choses aux personnages : défendre la porte, ou aller casser les machines de guerre ennemies sur la digue. Il les laisse vraiment choisir.",
     "Si la porte tombe, il reste le dernier pour que ses hommes aient le temps de partir, et il meurt."
   ],
@@ -39,7 +39,7 @@
     {
       "slug": "legate-serena-aquilios",
       "relation": "elle lui donne ses ordres",
-      "note": "Il lui obéit. Ensuite, il lui écrit de longues lettres pour expliquer que son ordre était mauvais."
+      "note": "Il lui obéit, puis il lui écrit de longues lettres pour expliquer que son ordre était mauvais."
     },
     {
       "slug": "sergeant-dalia-cassia",

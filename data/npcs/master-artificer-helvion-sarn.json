@@ -11,25 +11,24 @@
     "act": "III",
     "location": "Le chantier du navire, dans la cave du bastion"
   },
-  "summary": "Helvion est artificier, c’est-à-dire qu’il construit et répare des machines magiques. Il travaille pour le Synode, une grande école de mages. Au scénario 11, il remet en état le navire volant qui doit emmener les personnages sur la lune, dans une cave immense, sous leur forteresse, qu’on appelle le bastion.\n\nIl y a douze ans, il a donné son accord pour une pompe de mine sans l’avoir vérifiée, et deux hommes sont morts. Depuis, il ne fait plus confiance à personne, et encore moins à lui-même. Il part quand même avec le groupe, et c’est lui qui risque le plus gros pendant le voyage.",
-  "appearance": "C’est un grand costaud de cinquante-cinq ans qui commence à se voûter. Sa barbe grise est coupée au couteau et il a de gros cernes. Il porte un tablier de cuir brûlé et il a de l’huile jusqu’aux coudes.",
+  "summary": "Helvion construit et répare des machines magiques, un métier qu’on appelle artificier. Il y a douze ans, il a donné son accord pour une pompe de mine sans l’avoir vérifiée, et deux hommes en sont morts. Depuis, il contrôle tout trois fois et il ne fait plus confiance à personne, à commencer par lui-même.\n\nLe Synode, la grande école de mages qui l’emploie, l’envoie au scénario 11 sur le chantier des personnages. Un navire volant dort dans une cave immense, sous le bastion, leur forteresse, et c’est à Helvion de le remettre en état pour aller jusqu’à la lune. Il est sûr qu’il y aura un accident. Il embarque quand même, et pendant la traversée, c’est lui qui prendra le plus gros risque.",
+  "appearance": "C’est un grand costaud de cinquante-cinq ans qui commence à se voûter. Il taille sa barbe grise au couteau, il a de gros cernes, et son tablier de cuir est brûlé par endroits. L’huile lui monte jusqu’aux coudes.",
   "personality": [
-    "Exigeant",
-    "Nerveux",
-    "Courageux quand personne ne regarde"
+    "Exigeant et nerveux",
+    "courageux sans jamais s’en rendre compte"
   ],
   "goals": [
-    "Il veut que le navire décolle sans se casser. Ce qui l’inquiète le plus, c’est le cœur, une grosse pierre magique qui fait voler le navire et qui peut s’emballer.",
-    "Il veut ramener tout le monde vivant. Il est sûr qu’il y aura un accident, et il embarque quand même."
+    "Il veut que le navire décolle sans se casser. Ce qui l’inquiète le plus, c’est le cœur, une grosse pierre magique qui le fait voler et qui peut s’emballer.",
+    "Il veut ramener tout le monde vivant, parce qu’il ne supporterait pas deux morts de plus."
   ],
   "secrets": [
-    "Le groupe a rapporté un journal écrit par les Dwemers, le peuple disparu qui a construit la coque du navire. Helvion y a trouvé onze avertissements. La pierre du navire fait un bruit, comme un chant, et ce chant attire des créatures dans le Vide, l’espace entre le monde et les lunes. Il ne le dit à personne, parce qu’il a peur qu’on annule le voyage. Il l’avoue au scénario 12, quand le navire est déjà parti.",
-    "La nuit, il démonte le travail de ses ouvriers et il le refait. Il en a honte et il refuse de s’expliquer. Du coup, on le prend pour l’homme qui abîme le navire."
+    "Le groupe a rapporté un journal écrit par les Dwemers, le peuple disparu qui a construit la coque. Helvion y a trouvé onze avertissements. La pierre du navire chante, et ce chant attire des créatures dans le Vide, l’espace entre le monde et les lunes. Il n’en parle à personne, de peur qu’on annule le voyage, et il ne l’avoue qu’au scénario 12, quand le navire est déjà parti.",
+    "La nuit, il démonte le travail de ses ouvriers et il le refait. Il en a honte et il refuse de s’expliquer, si bien qu’on le prend pour l’homme qui abîme le navire."
   ],
   "useInPlay": [
-    "Au scénario 11, quelqu’un sabote le navire, et Helvion a tout du coupable. Il est pourtant innocent. Les indices montrent que le saboteur est gaucher, alors qu’Helvion est droitier. Faites-lui signer un papier devant les joueurs pour qu’ils puissent s’en souvenir.",
-    "Il vérifie tout trois fois et il ne demande jamais d’aide. Si un jour il en demande, les joueurs doivent comprendre que c’est grave.",
-    "Au scénario 12, il sort réparer la coque en plein vol, au bout d’une corde. Donnez-lui une petite scène drôle avant ce moment-là. Si les joueurs l’aiment bien, ils tiendront la corde plus fort."
+    "Au scénario 11, quelqu’un sabote le navire, et Helvion a tout du coupable. Il est innocent : les indices montrent que le saboteur est gaucher, alors qu’il est droitier. Faites-lui signer un papier devant les joueurs, pour qu’ils puissent s’en souvenir.",
+    "Il ne demande jamais d’aide. Le jour où il en demande, les joueurs doivent comprendre que c’est grave.",
+    "Au scénario 12, il sort réparer la coque en plein vol, au bout d’une corde. Avant ce moment, donnez-lui une petite scène drôle avec un personnage. Les joueurs se battront bien plus pour cette corde s’ils ont ri avec l’homme qui y est accroché."
   ],
   "hooks": [
     "Il a besoin d’un outil dwemer. Le Synode en a un, enfermé dans une caisse, et refuse de l’ouvrir. Helvion le réclame depuis des semaines, et le groupe peut s’en mêler.",
@@ -39,12 +38,12 @@
     {
       "slug": "magister-calara-vorian",
       "relation": "sa cheffe",
-      "note": "Elle dirige les mages du chantier. Il trouve que ses règlements sont bien faits. Par contre, ses disputes avec les autres mages le fatiguent."
+      "note": "Elle dirige les mages du chantier. Il trouve ses règlements très bien faits, et ses disputes avec les autres mages le fatiguent."
     },
     {
       "slug": "mananaut-savant-irius-quill",
       "relation": "le savant qui dessine les plans",
-      "note": "Quand il ne comprend pas une panne, Helvion va lui demander son avis."
+      "note": "Quand Helvion ne comprend pas une panne, il va lui demander son avis."
     },
     {
       "slug": "whisper-agent-silene-noct",
@@ -54,7 +53,7 @@
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "l’homme qui le trompe",
-      "note": "Le vrai saboteur, c’est Lucan. Il contrôle les pièces avant qu’on les monte, et il en profite pour les abîmer. Tous les matins, il demande gentiment à Helvion des nouvelles de son dos."
+      "note": "Le vrai saboteur, c’est Lucan. Il contrôle les pièces avant qu’on les monte et il en profite pour les abîmer. Tous les matins, il demande gentiment à Helvion des nouvelles de son dos."
     }
   ],
   "tags": [

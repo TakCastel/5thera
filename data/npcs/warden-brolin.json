@@ -11,16 +11,15 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots"
   },
-  "summary": "Brolin garde les cachots de Fort Brisegrès, la prison où sont enfermés les personnages au début de la campagne. Il était venu de Bordeciel pour devenir soldat, et on en a fait un gardien de prison. Depuis dix ans, il en veut à tout le monde. Comme il est mal payé, il accepte volontiers un peu d’argent pour fermer les yeux.\n\nAu scénario 1, des soldats hauts-elfes attaquent le fort. Brolin est terrorisé, il descend se cacher dans ses cachots avec ses clés serrées contre lui, et il tombe sur les personnages en train de s’évader.",
-  "appearance": "C’est un gros Nordique d’une cinquantaine d’années, vite essoufflé. Il a la barbe en désordre et le nez rougi par l’alcool. Son uniforme ne ferme plus sur le ventre. Il a mal aux genoux et il descend les escaliers de travers.",
+  "summary": "Brolin a grandi en Bordeciel, où l’on raconte que les guerriers morts au combat festoient pour toujours dans la grande salle de Sovngarde. Il est parti s’engager dans l’armée de l’Empire pour devenir l’un d’eux, et on en a fait un gardien de prison. Depuis dix ans, il en veut à tout le monde. Il est mal payé, et il accepte volontiers un peu d’argent pour fermer les yeux.\n\nIl garde les cachots de Fort Brisegrès, où sont enfermés les personnages au début de la campagne. Au scénario 1, des soldats hauts-elfes attaquent le fort. Brolin descend se cacher chez ses prisonniers, ses clés serrées contre le ventre, et il tombe sur le groupe en train de s’évader. Il leur ordonne de rentrer dans leur cellule, puis il se demande s’ils ne pourraient pas plutôt le protéger.",
+  "appearance": "C’est un gros Nordique d’une cinquantaine d’années, vite essoufflé, à la barbe en désordre et au nez rougi par l’alcool. Son uniforme ne ferme plus sur le ventre. Il a mal aux genoux et il descend les escaliers de travers.",
   "voix": "Il menace, il s’embrouille, et il finit par demander de l’aide. « Vous, vous retournez dans… non, attendez, partez pas ! » « J’ai toujours été correct avec vous, moi, vous pouvez le dire. »",
   "personality": [
-    "Grossier",
-    "Lâche",
-    "Rancunier"
+    "Grossier et rancunier",
+    "prêt à suivre le premier qui promet de le protéger"
   ],
   "goals": [
-    "Il veut sortir du fort vivant. Il n’a que ses clés à offrir à ceux qui voudront bien le protéger.",
+    "Il veut sortir du fort vivant. Il n’a que ses clés à offrir à ceux qui voudront bien l’emmener.",
     "Les Hauts-Elfes sont entrés à cause de lui. Il cherche quelqu’un à accuser à sa place, au cas où ça se saurait."
   ],
   "secrets": [

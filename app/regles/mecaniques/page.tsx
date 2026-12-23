@@ -14,84 +14,84 @@ interface Competence {
 const MARTIALES: readonly Competence[] = [
   {
     nom: 'Combat au contact',
-    usage: 'Se battre de près, avec une épée, une hache, une dague ou ses poings.',
-    exemple: 'Frapper un ennemi (le DD est sa Garde). Désarmer un ivrogne sans lui faire de mal (DD 12).'
+    usage: 'L’épée, la hache, la dague et les poings.',
+    exemple: 'Toucher un ennemi (DD : sa Garde). Désarmer un ivrogne sans le blesser (DD 12).'
   },
   {
     nom: 'Archerie',
-    usage: 'Se battre de loin, avec un arc, une arbalète, une fronde ou un javelot.',
-    exemple: 'Tirer sur un ennemi (le DD est sa Garde). Couper une corde avec une flèche (DD 15).'
+    usage: 'L’arc, l’arbalète, la fronde et le javelot.',
+    exemple: 'Toucher un ennemi de loin (DD : sa Garde). Trancher une corde d’une flèche (DD 15).'
   },
   {
     nom: 'Défense',
-    usage: 'Parer les coups, se protéger avec un bouclier, porter une armure lourde sans être gêné.',
-    exemple: 'Parer un coup (le DD est l’Attaque de l’ennemi). Défendre une porte pendant que les autres passent (DD 12).'
+    usage: 'La parade, le bouclier et l’armure lourde, portée sans gêne.',
+    exemple: 'Parer un coup (DD : l’Attaque de l’ennemi). Tenir une porte pendant la fuite des autres (DD 12).'
   },
   {
     nom: 'Athlétisme',
-    usage: 'Courir, grimper, nager, porter quelque chose de lourd. Sert aussi à esquiver les coups, si vous ne portez pas d’armure lourde.',
+    usage: 'La course, l’escalade, la nage et la force. Sans armure lourde, sert aussi à esquiver.',
     exemple: 'Escalader un mur humide (DD 10). Traverser une rivière en crue (DD 13).'
   },
   {
     nom: 'Survie',
-    usage: 'Se débrouiller dans la nature : trouver son chemin, suivre des traces, chasser. Sert aussi à faire un bandage ou à préparer une potion.',
-    exemple: 'Trouver de l’eau dans des collines sèches (DD 10). Relever un ami tombé au combat (DD 10).'
+    usage: 'L’orientation, la chasse, les traces et les nuits dehors. Sert aussi pour les bandages et les potions.',
+    exemple: 'Trouver une source dans des collines sèches (DD 10). Relever un ami tombé à 0 Santé (DD 10).'
   }
 ]
 
 const DISCRETES: readonly Competence[] = [
   {
     nom: 'Furtivité',
-    usage: 'Se cacher, marcher sans bruit, disparaître dans une foule, attaquer un ennemi par surprise.',
-    exemple: 'Passer derrière un garde distrait (DD 10). Passer derrière un garde qui vous cherche (DD 13).'
+    usage: 'Se cacher, marcher en silence, se fondre dans une foule, attaquer par surprise.',
+    exemple: 'Contourner un garde distrait (DD 10) ou un garde à votre recherche (DD 13).'
   },
   {
     nom: 'Crochetage',
-    usage: 'Ouvrir une serrure sans la clé, désarmer un piège, bloquer une machine.',
-    exemple: 'Ouvrir le coffre d’un marchand (DD 10). Bloquer la grille d’un château sans que ça se voie (DD 14).'
+    usage: 'Les serrures sans clé, les pièges et les mécanismes.',
+    exemple: 'Ouvrir le coffre d’un marchand (DD 10). Bloquer discrètement la grille d’un château (DD 14).'
   },
   {
     nom: 'Vol à la tire',
-    usage: 'Faire les poches de quelqu’un, cacher un objet dans sa manche, échanger deux papiers sans que personne le voie.',
-    exemple: 'Prendre une clé à la ceinture d’un garde (DD 12). La remettre à sa place sans qu’il le sente (DD 14).'
+    usage: 'Vider une poche, cacher un objet dans sa manche, échanger deux papiers sous le nez de leur propriétaire.',
+    exemple: 'Voler la clé d’un garde à sa ceinture (DD 12). La lui rendre à son insu (DD 14).'
   },
   {
     nom: 'Discours',
-    usage: 'Convaincre, mentir, faire peur, faire baisser un prix, donner des ordres.',
-    exemple: 'Payer moins cher au marché (DD 10). Faire revenir des soldats qui s’enfuient (DD 13).'
+    usage: 'Persuader, mentir, menacer, marchander, commander.',
+    exemple: 'Payer moins cher au marché (DD 10). Rallier des soldats en fuite (DD 13).'
   },
   {
     nom: 'Perception',
-    usage: 'Remarquer un détail, fouiller une pièce, deviner que quelqu’un ment, réagir avant l’ennemi.',
-    exemple: 'Jouer en premier dans un combat (DD 12). Voir qu’une dalle du sol est piégée (DD 12).'
+    usage: 'Repérer un détail, un mensonge ou une embuscade, fouiller une pièce, réagir le premier.',
+    exemple: 'Jouer avant les ennemis dans un combat (DD 12). Remarquer une dalle piégée (DD 12).'
   }
 ]
 
 const MAGIQUES: readonly Competence[] = [
   {
     nom: 'Destruction',
-    usage: 'Lancer du feu, de la glace ou de la foudre, sur un ennemi ou sur un objet.',
-    exemple: 'Attaquer un ennemi (le DD est sa Garde). Faire fondre la glace autour d’une chaîne (DD 10).'
+    usage: 'Le feu, la glace et la foudre, contre un ennemi ou un objet.',
+    exemple: 'Toucher un ennemi (DD : sa Garde). Dégager une chaîne prise dans la glace (DD 10).'
   },
   {
     nom: 'Guérison',
-    usage: 'Refermer les plaies, arrêter un poison, repousser les morts-vivants.',
-    exemple: 'Rendre de la Santé à un ami avec un sort (DD 10). Soigner une Blessure, qui est plus grave, pendant une nuit de repos (DD 12, sans dépenser de Magie).'
+    usage: 'Les plaies, les poisons et la lutte contre les morts-vivants.',
+    exemple: 'Rendre de la Santé avec un sort (DD 10). Soigner une Blessure pendant une nuit sûre (DD 12, sans Magie).'
   },
   {
     nom: 'Illusion',
-    usage: 'Faire voir ou entendre des choses fausses, calmer quelqu’un ou lui faire peur, devenir invisible.',
-    exemple: 'Étouffer le bruit de vos pas (DD 10). Traverser une cour en étant invisible (DD 15).'
+    usage: 'Les mirages, les faux bruits, le calme, la peur et l’invisibilité.',
+    exemple: 'Étouffer ses pas (DD 10). Traverser une cour, invisible (DD 15).'
   },
   {
     nom: 'Conjuration',
-    usage: 'Faire venir une arme ou une créature d’Oblivion, puis la renvoyer. Oblivion est le monde des Daedra, qui sont à peu près des démons. Sert aussi à relever un mort.',
-    exemple: 'Faire apparaître une dague dans votre main quand on vous a pris vos armes (DD 10).'
+    usage: 'Appeler une arme ou une créature de l’Oblivion, le monde des Daedra, puis la renvoyer. Sert aussi à relever un mort.',
+    exemple: 'Faire apparaître une dague dans sa main vide (DD 10).'
   },
   {
     nom: 'Altération',
-    usage: 'Changer les choses autour de vous : faire de la lumière, durcir votre peau, déplacer un objet à distance, ouvrir une serrure sans outil.',
-    exemple: 'Faire voler des clés jusqu’à votre main (DD 10). Marcher sur l’eau (DD 15).'
+    usage: 'La lumière, la peau dure comme du bois, les objets déplacés à distance et les serrures ouvertes sans outil.',
+    exemple: 'Attirer des clés jusqu’à sa main (DD 10). Marcher sur l’eau (DD 15).'
   }
 ]
 
@@ -129,19 +129,23 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Grimper sur un mur mouillé, mentir à un garde qui a l’air malin, ouvrir une serrure pendant que quelqu’un arrive dans le couloir. Tout ça, ce sont des compétences. Il y en a quinze, et votre fiche donne un chiffre à côté de chacune, son niveau. Plus il est haut, plus vous avez de chances de réussir.
+          En Tamriel, tout s’apprend, l’épée comme le mensonge, et même l’art de faire naître une flamme dans sa main. Dans le jeu, ces talents tiennent en quinze compétences, chacune avec son niveau. Voici ce que valent un +2 et un 0 quand il faut quitter une auberge en vitesse.
         </p>
+        <RuleBox label="Exemple" title="Deux façons de quitter une auberge">
+          <p>
+            Nadia joue Iszara, une guerrière. Chloé joue Oriane, une mage. Des soldats montent l’escalier de l’auberge, et il ne reste que la fenêtre.
+          </p>
+          <p>
+            « Je descends le long du mur », dit Nadia. Il a plu et la pierre glisse. Le MJ demande de l’Athlétisme, DD 10. Iszara a +2 et le dé fait 9. Ça donne 11, elle touche le sol sans une égratignure.
+          </p>
+          <p>« Et moi, je saute, dit Chloé. J’ai combien en Athlétisme ? Ah. Zéro. »</p>
+          <p>
+            C’est aussi DD 10, et elle fait 7. Il lui manque 3 points, donc elle réussit avec un prix, un petit ennui.
+          </p>
+          <p>« Tu tombes sur quelque chose de mou, dit le MJ. Tu n’as rien. L’odeur, par contre, va rester un moment. »</p>
+        </RuleBox>
         <p>
-          Quand votre personnage tente quelque chose de risqué, le MJ, qui dirige la partie, vous dit quelle compétence utiliser. Il vous donne aussi un chiffre à atteindre, le DD. Vous lancez un dé à vingt faces, vous ajoutez votre niveau, et vous essayez d’atteindre ce chiffre. Les détails sont dans <Link href="/regles">la page des règles</Link>.
-        </p>
-        <p>
-          Par exemple, vous voulez grimper sur un mur mouillé. Le MJ demande de l’Athlétisme avec un DD de 10. Vous avez +2 et le dé donne 9. Ça fait 11, et vous arrivez en haut.
-        </p>
-        <p>
-          Vous avez le droit de tout tenter, même avec un niveau de 0. Un mage qui passe sa vie assis peut sauter par la fenêtre. Il a juste moins de chances de bien retomber. La seule exception, c’est la magie. Pour lancer un sort, il faut au moins +1 dans son école. Par contre, tout le monde peut faire un bandage ou recoudre une plaie avec Guérison, parce que ce n’est pas un sort.
-        </p>
-        <p>
-          Voici à quoi correspondent les niveaux. Un personnage qui débute a trois compétences à +4, trois à +2 et le reste à 0.
+          Le dé, le DD et les réussites avec un prix sont expliqués dans <Link href="/regles">les règles</Link>. Un débutant a trois compétences à +4, trois à +2 et neuf à 0.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -162,7 +166,7 @@ export default function Page() {
               </tr>
               <tr>
                 <td>+4</td>
-                <td>Vous êtes vraiment bon, on vous paie pour ça</td>
+                <td>C’est votre métier, et on vous paie bien</td>
               </tr>
               <tr>
                 <td>+6</td>
@@ -174,108 +178,149 @@ export default function Page() {
               </tr>
               <tr>
                 <td>+10</td>
-                <td>On chantera encore vos exploits dans cent ans</td>
+                <td>Vous êtes une légende, même en dehors de Tamriel</td>
               </tr>
             </tbody>
           </table>
         </div>
+        <p>
+          Tout se tente, même à 0, sauf les sorts, qui demandent au moins +1 dans leur école. Les bandages et les points de suture ne sont pas des sorts, donc n’importe qui peut les essayer avec Guérison.
+        </p>
       </BookSection>
 
       <BookSection title="Combat et terrain">
         <p>
-          Ces cinq compétences servent à se battre et à voyager. Dans le tableau, vous verrez deux mots qui viennent des règles de combat. La <strong>Garde</strong> d’un ennemi est le chiffre à atteindre pour le toucher. Son <strong>Attaque</strong> est le chiffre à atteindre pour éviter ses coups.
-        </p>
-        <p>
-          Même si personne dans le groupe n’aime la bagarre, prenez au moins quelqu’un qui a de la Survie. Vous serez contents de l’avoir le jour où il faudra allumer un feu sous la pluie.
+          Voici les compétences des guerriers et des voyageurs. Deux mots du tableau viennent du combat : la <strong>Garde</strong> d’un ennemi est le DD pour le toucher, et son <strong>Attaque</strong> le DD pour éviter ses coups.
         </p>
         <Tableau liste={MARTIALES} />
+        <p>
+          Prenez au moins un pisteur dans le groupe, avec de la Survie, car vous dormirez souvent dehors.
+        </p>
+        <RuleBox label="Exemple" title="Un feu sous la pluie">
+          <p>« Vous êtes trempés, dit le MJ. Tout le bois est mouillé, et Dro’zhan sent le chien. »</p>
+          <p>« Le chat », corrige Bastien.</p>
+          <p>
+            « Je cherche une souche morte et je prends le bois sec à l’intérieur », dit Nadia. L’idée est bonne, et le MJ demande de la Survie, DD 12. Iszara a +4. Le dé fait 11, ça donne 15, et ils dorment au chaud.
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Ruse et parole">
         <p>
-          Ces cinq compétences servent à passer inaperçu et à se débrouiller avec les gens. Elles plaisent aux voleurs et aux diplomates, qui ont plus de points communs qu’ils ne veulent l’admettre.
-        </p>
-        <p>
-          Si vous ne savez pas laquelle prendre, prenez Perception. On s’en sert à toutes les séances, et c’est elle qui dit si vous jouez en premier dans un combat.
+          Voici les compétences des voleurs, des espions et des ambassadeurs. En cas d’hésitation, choisissez Perception, utile à chaque séance et dès le début de chaque combat. Pensez aussi à un beau parleur, avec du Discours.
         </p>
         <Tableau liste={DISCRETES} />
+        <RuleBox label="Exemple" title="L’aubergiste n’a plus de chambre">
+          <p>« Complet, dit l’aubergiste sans lever les yeux. Essayez au village suivant. »</p>
+          <p>« Est-ce qu’il ment ? » demande Bastien.</p>
+          <p>
+            C’est à la Perception de le dire. Le DD est de 10 + le Discours du menteur, et l’aubergiste a +2, donc il faut faire 12. Dro’zhan a +4 et le dé fait 10. Ça donne 14, c’est réussi.
+          </p>
+          <p>
+            « Derrière lui, il y a six clés accrochées au mur, dit le MJ. Et il regarde tes oreilles. Il ne loue pas aux Khajiits. »
+          </p>
+          <p>« Dro’zhan s’assoit au comptoir, dit Bastien. Il a tout son temps. »</p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Écoles de magie">
         <p>
-          La magie est divisée en cinq écoles, selon ce qu’on veut faire. Chaque école est une compétence à part. Vous n’avez pas besoin de les prendre toutes. Un soldat peut très bien avoir appris un peu de Guérison pour soigner ses camarades, et rien d’autre.
+          Il existe cinq écoles de magie, et chacune est une compétence séparée. Une seule peut suffire, comme à ces soldats qui ne connaissent que la Guérison, apprise pour leurs camarades. Le groupe a d’ailleurs besoin d’au moins un guérisseur.
         </p>
         <Tableau liste={MAGIQUES} />
+        <RuleBox label="Exemple" title="Les clés sont de l’autre côté des barreaux">
+          <p>« Je fais voler les clés jusqu’à moi », dit Bastien.</p>
+          <p>« Avec quoi ? Tu as 0 en Altération, répond le MJ. Tu tends la main, et les clés te regardent. »</p>
+          <p>
+            Oriane, elle, a +4 en Altération. Le DD est de 10. Chloé fait 9, plus 4, ça donne 13, et le trousseau traverse la pièce.
+          </p>
+          <p>« J’allais y arriver », dit Bastien.</p>
+        </RuleBox>
         <p>
-          Chaque sort coûte des points de Magie, et vous n’en avez pas une quantité illimitée. La page <Link href="/regles/magie">Magie</Link> donne les prix et des exemples de sorts.
+          Un sort coûte des points de Magie, et ils sont limités. Les prix et d’autres exemples sont dans la page <Link href="/regles/magie">Magie</Link>.
         </p>
       </BookSection>
 
       <BookSection title="Le Savoir">
         <p>
-          En plus des quinze compétences, votre personnage connaît très bien un sujet. On appelle ça son domaine de Savoir. Il l’a peut-être appris dans son métier, avec sa famille, ou avec des gens qu’il n’aurait pas dû fréquenter.
-        </p>
-        <p>
-          Il a +4 dans ce domaine et 0 dans tous les autres. Voici ceux que propose l’assistant de création. Vous pouvez aussi en inventer un autre, si le MJ est d’accord.
+          Le Savoir est le sujet favori de votre personnage, appris dans son métier, en famille ou dans les livres. Il a +4 dans ce domaine et 0 dans les autres. Choisissez-le dans cette liste, ou inventez le vôtre avec l’accord du MJ.
         </p>
         <ul>
-          <li>les Dwemers, un peuple d’inventeurs qui a disparu il y a très longtemps en laissant des ruines pleines de machines</li>
+          <li>les Dwemers, un peuple d’inventeurs disparu, aux ruines pleines de machines</li>
           <li>la politique impériale</li>
-          <li>les Daedra, des êtres puissants et souvent dangereux qui vivent dans un autre monde, l’Oblivion</li>
+          <li>les Daedra, les êtres puissants et dangereux de l’Oblivion</li>
           <li>le ciel et les étoiles</li>
           <li>le commerce</li>
           <li>la guerre</li>
           <li>la religion</li>
-          <li>les ruines ayléides, que des elfes d’autrefois ont laissées en Cyrodiil</li>
+          <li>les ruines des Ayléides, d’anciens elfes de Cyrodiil</li>
           <li>la mer et les navires</li>
           <li>les plantes et les poisons</li>
           <li>les lois et les prisons</li>
           <li>l’histoire elfique</li>
         </ul>
         <p>
-          Le Savoir sert à lire un vieux texte, à reconnaître un objet ou à comprendre une machine. Si on tombe en plein dans votre sujet, le MJ vous dit le plus important sans vous faire lancer le dé. Vous faites un jet seulement si vous voulez en apprendre plus.
+          Devant un vieux texte, un objet étrange ou une machine de votre domaine, le MJ vous donne l’essentiel sans jet. Le dé sert à en apprendre davantage.
         </p>
-        <p>
-          Par exemple, votre personnage connaît les Dwemers, et une de leurs portes en métal bloque le passage. Le MJ vous dit tout de suite qu’elle marche à la vapeur. Vous demandez comment l’ouvrir, et là il vous fait lancer le dé. Si vous réussissez, vous trouvez quel robinet tourner.
-        </p>
+        <RuleBox label="Exemple" title="Une porte qui souffle">
+          <p>
+            Au fond d’une ruine, une porte de métal bloque le passage. Elle est tiède, et elle souffle par le bas. Dro’zhan, le voleur joué par Bastien, connaît ses constructeurs, les Dwemers.
+          </p>
+          <p>« Pas besoin de dé, dit le MJ à Bastien. Cette porte marche à la vapeur, et la vapeur arrive encore. »</p>
+          <p>« Après presque quatre mille ans ? Bon. Comment je l’ouvre ? »</p>
+          <p>
+            Là, il en demande plus, donc il lance le dé. Le DD est de 12, il fait 10, plus 4, ça donne 14. Le MJ lui montre du doigt un coin de la table. « Il y a trois robinets. C’est celui du milieu. Les deux autres, n’y touche pas. »
+          </p>
+          <p>« Il se passe quoi, avec les deux autres ? » demande Chloé.</p>
+        </RuleBox>
         <RuleBox label="Règle" title="Quand on rate un jet de Savoir">
           <p>
-            Cette règle est pour le MJ. Si le groupe a besoin d’un indice pour continuer l’histoire, donnez-le même si le jet est raté. Rester bloqué toute une soirée à cause d’un mauvais dé, ce n’est drôle pour personne.
+            Cette règle est pour le MJ. Un indice indispensable à l’histoire est toujours donné, même après un échec. L’échec ajoute seulement un ennui, par exemple :
           </p>
-          <p>
-            Ajoutez simplement un ennui. Par exemple, il a fallu des heures pour déchiffrer le texte. Ou alors le personnage a demandé de l’aide à un libraire, et ce libraire va le raconter à tout le quartier.
-          </p>
-          <p>
-            Vous pouvez aussi décider que le personnage a mal compris un passage. Dans ce cas, prévenez les joueurs qu’il y a une erreur quelque part, pour qu’ils aient une chance de la trouver.
-          </p>
+          <ul>
+            <li>le texte a demandé des heures de lecture ;</li>
+            <li>le personnage a consulté un libraire, et ce libraire va tout raconter au quartier ;</li>
+            <li>une partie de l’indice est fausse, et vous prévenez les joueurs qu’une erreur s’y cache, pour leur laisser une chance de la trouver.</li>
+          </ul>
         </RuleBox>
       </BookSection>
 
       <BookSection title="Le Sang-froid">
         <p>
-          Dans cette histoire, les personnages vont voir des choses effrayantes. Un mort se relève, ou un démon les appelle par leur nom. Dans ces moments-là, même un vieux soldat peut paniquer. Le MJ demande alors un test de Sang-froid et il annonce un DD.
+          Un mort se relève, un démon appelle quelqu’un par son nom, et même un vieux soldat peut paniquer. Le MJ demande alors un test de Sang-froid et annonce un DD.
         </p>
         <p>
-          Le Sang-froid ne fait pas partie des quinze compétences et vous n’avez pas à le choisir. Vous lancez 1d20 et vous ajoutez votre Perception ou votre meilleure école de magie, la plus haute des deux. Ce chiffre est déjà calculé sur la fiche de l’assistant de création. Quelqu’un qui observe bien, ou qui a l’habitude de la magie, se laisse moins facilement surprendre.
+          Le Sang-froid s’ajoute aux quinze compétences, sans rien à choisir. Il est égal à votre Perception ou à votre meilleure école de magie, la plus haute des deux, et l’assistant de création le calcule pour vous.
         </p>
+        <ul>
+          <li><strong>Réussite :</strong> votre personnage tient bon.</li>
+          <li><strong>Échec, même d’un point :</strong> il est sous le choc, avec -2 à tous ses jets. Une deuxième frayeur n’aggrave pas ce malus.</li>
+          <li><strong>Pour le ramener à lui :</strong> un autre personnage lui parle, et cela prend son action en plein combat. Son joueur prononce à voix haute, à la table, une phrase importante pour le personnage effrayé, et le -2 disparaît sans jet.</li>
+          <li><strong>Sans aide :</strong> le -2 disparaît après dix minutes de repos, une fois le danger passé.</li>
+        </ul>
         <p>
-          Si vous réussissez, votre personnage tient bon. Si vous ratez, il est sous le choc et il a -2 à tous ses jets. Si une deuxième chose lui fait peur ensuite, le malus reste à -2.
+          Votre personnage reste à vous, même terrifié, et vous choisissez la forme de sa peur.
         </p>
-        <p>
-          Pour l’aider, il faut qu’un autre personnage aille lui parler. Si vous êtes en plein combat, ça prend son action. Son joueur dit alors une phrase qui compte vraiment pour le personnage qui a peur, et il la dit à voix haute, autour de la table. Le -2 disparaît, sans lancer de dé. Si personne ne s’en occupe, il disparaît tout seul quand le danger est passé et que le personnage peut s’asseoir dix minutes.
-        </p>
-        <p>
-          Par exemple, l’ami du personnage le prend par les épaules : « Regarde-moi. Tu as promis à ta fille de rentrer. » Laissez-lui le temps de le dire, ce sont souvent les plus beaux moments de la partie.
-        </p>
-        <p>
-          Même quand vous ratez, votre personnage reste à vous. C’est vous qui décidez comment il a peur. Il peut trembler, crier, ou se mettre à raconter des blagues.
-        </p>
+        <RuleBox label="Exemple" title="Le mort de la crypte">
+          <p>
+            « Le couvercle du tombeau glisse, dit le MJ. Une main sort, puis une épaule. Il porte encore son casque. Sang-froid, tout le monde, DD 12. »
+          </p>
+          <p>
+            Bastien et Chloé réussissent. Nadia fait 6 et ajoute les +2 de sa Perception, ça donne 8. C’est raté, et Iszara a -2 à tous ses jets.
+          </p>
+          <p>« Comment elle a peur ? » demande le MJ.</p>
+          <p>« Elle rit, dit Nadia. Elle rit et elle n’arrive plus à s’arrêter. »</p>
+          <p>
+            Bastien pourrait tirer sur le mort. Il dépense son action autrement. « Dro’zhan l’attrape par les épaules et lui dit : Regarde-moi. Ta fille t’attend, et tu lui as promis de rentrer. »
+          </p>
+          <p>
+            Nadia avait parlé de cette fille une seule fois, le premier soir. Le MJ laisse passer un moment, puis il enlève le -2. « Le mort est debout, maintenant. À qui le tour ? »
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Quelle compétence lancer ?">
-        <p>
-          Parfois, on ne sait pas trop quelle compétence utiliser. Voici les cas où l’on hésite le plus souvent.
-        </p>
+        <p>Les hésitations les plus courantes sont dans ce tableau.</p>
         <div className="table-wrap">
           <table className="stat-table">
             <thead>
@@ -291,7 +336,7 @@ export default function Page() {
               </tr>
               <tr>
                 <td>Savoir si on vous ment</td>
-                <td>Perception. Le DD est de 10 + le Discours du menteur</td>
+                <td>Perception, contre 10 + le Discours du menteur</td>
               </tr>
               <tr>
                 <td>Lire un texte ancien, reconnaître un symbole</td>
@@ -303,22 +348,33 @@ export default function Page() {
               </tr>
               <tr>
                 <td>Soigner sans magie</td>
-                <td>Survie ou Guérison pour relever quelqu’un qui est tombé à 0 point de Santé. Guérison pour soigner une Blessure pendant la nuit</td>
+                <td>Survie ou Guérison pour relever un ami à 0 Santé, Guérison seulement pour une Blessure</td>
               </tr>
               <tr>
                 <td>Enfoncer une porte, porter un blessé</td>
                 <td>Athlétisme</td>
               </tr>
               <tr>
-                <td>Résister à la peur ou à une vision</td>
+                <td>Résister à la peur</td>
                 <td>Sang-froid</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p>
-          Si deux compétences peuvent marcher, c’est le joueur qui choisit. Le MJ peut changer le DD et ce qui se passe ensuite. Par exemple, une porte est fermée à clé. Vous pouvez l’enfoncer avec Athlétisme, et ça va vite, mais tout le couloir vous entend. Vous pouvez aussi ouvrir la serrure avec Crochetage. C’est plus long, mais plus discret.
+          Si deux compétences conviennent, le joueur choisit la sienne, et le MJ adapte le DD et les conséquences.
         </p>
+        <RuleBox label="Exemple" title="Une porte et deux idées">
+          <p>« La porte est fermée à clé, dit le MJ. Et vous entendez des bottes à l’étage du dessous. »</p>
+          <p>« Je l’enfonce », dit Nadia.</p>
+          <p>« Je l’ouvre », dit Bastien en même temps.</p>
+          <p>
+            Le MJ leur dit ce que chaque idée coûte. « Avec Athlétisme, vous êtes dehors tout de suite, mais tout le couloir vous entend. Avec Crochetage, personne n’entend rien, mais c’est long, et les bottes montent. »
+          </p>
+          <p>« Combien de bottes ? » demande Chloé.</p>
+          <p>« Beaucoup. »</p>
+          <p>« Nadia, enfonce la porte. »</p>
+        </RuleBox>
       </BookSection>
     </BookPage>
   )

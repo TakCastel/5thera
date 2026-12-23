@@ -16,44 +16,44 @@ const DESTRUCTION: readonly Sort[] = [
   { palier: 'Mineur', nom: 'Trait de feu, de givre ou de foudre', effet: 'Fait 1d6 dégâts à une personne.' },
   { palier: 'Mineur', nom: 'Étincelle', effet: 'Allume à distance une torche, une mèche ou une flaque d’huile.' },
   { palier: 'Majeur', nom: 'Lance de glace', effet: 'Fait 2d6 dégâts à une personne.' },
-  { palier: 'Majeur', nom: 'Boule de feu', effet: 'Fait 1d6 dégâts à tous les gens rassemblés au même endroit. Si vos amis sont là, ils brûlent aussi.' },
-  { palier: 'Grand', nom: 'Orage enchaîné', effet: 'Fait 4d6 dégâts à une personne. Peut aussi détruire un pont, une porte ou une machine.' }
+  { palier: 'Majeur', nom: 'Boule de feu', effet: 'Fait 1d6 dégâts à tout un groupe rassemblé. Vos amis brûlent aussi, s’ils sont au milieu.' },
+  { palier: 'Grand', nom: 'Orage enchaîné', effet: 'La foudre tombe et recommence. Fait 4d6 dégâts à une personne. Peut aussi détruire un pont, une porte ou une machine.' }
 ]
 
 const GUERISON: readonly Sort[] = [
-  { palier: 'Mineur', nom: 'Mains guérisseuses', effet: 'Vous touchez quelqu’un et vous lui rendez 1d6 Santé.' },
+  { palier: 'Mineur', nom: 'Mains guérisseuses', effet: 'Vous posez les mains sur quelqu’un et vous lui rendez 1d6 Santé.' },
   { palier: 'Mineur', nom: 'Purge', effet: 'Arrête un poison, ou une fièvre qui vient de commencer.' },
   { palier: 'Majeur', nom: 'Guérison profonde', effet: 'Rend 2d6 Santé à une personne, ou 1d6 à tout le groupe.' },
   {
     palier: 'Majeur',
     nom: 'Cercle de protection',
-    effet: 'Les morts-vivants n’entrent pas dans le cercle tant que vous y restez sans attaquer.'
+    effet: 'Une lumière dessine un cercle autour de vous. Les morts-vivants n’y entrent pas tant que vous y restez sans attaquer.'
   },
   { palier: 'Grand', nom: 'Souffle rendu', effet: 'Rend 4d6 Santé, à partager comme vous voulez entre les gens autour de vous.' }
 ]
 
 const ILLUSION: readonly Sort[] = [
-  { palier: 'Mineur', nom: 'Bruit ou lueur', effet: 'Un bruit ou une lumière apparaît là où vous voulez, et les gens regardent de ce côté.' },
+  { palier: 'Mineur', nom: 'Bruit ou lueur', effet: 'Un bruit ou une lumière surgit à l’endroit choisi, et les gens regardent de ce côté.' },
   { palier: 'Mineur', nom: 'Sourdine', effet: 'On n’entend presque plus les pas du groupe. Chacun a +2 à son prochain test de Furtivité.' },
   { palier: 'Majeur', nom: 'Invisibilité', effet: 'Une personne devient invisible quelques instants, le temps de traverser une cour. Si elle attaque, on la voit de nouveau.' },
-  { palier: 'Majeur', nom: 'Apaisement', effet: 'Une personne arrête de se battre, tant qu’on ne la menace pas.' },
+  { palier: 'Majeur', nom: 'Apaisement', effet: 'Une personne arrête de se battre, tant qu’on ne la menace pas. Un officier ou un chef ne s’arrête qu’un tour.' },
   { palier: 'Grand', nom: 'Panique', effet: 'Une foule ou une troupe entière s’enfuit, ou se calme, jusqu’à la fin de la scène.' }
 ]
 
 const CONJURATION: readonly Sort[] = [
   { palier: 'Mineur', nom: 'Dague liée', effet: 'Une arme légère (1d6) apparaît dans votre main jusqu’à la fin de la scène. Pour frapper avec, utilisez Combat au contact.' },
-  { palier: 'Mineur', nom: 'Familier', effet: 'Un petit esprit va voir derrière une porte et revient tout vous raconter.' },
+  { palier: 'Mineur', nom: 'Familier', effet: 'Un petit esprit passe derrière une porte, regarde, et revient tout vous raconter.' },
   { palier: 'Majeur', nom: 'Atronach', effet: 'Une créature de feu, de glace ou de foudre se bat avec vous jusqu’à la fin du combat (voir plus bas).' },
-  { palier: 'Majeur', nom: 'Renvoi', effet: 'Une créature d’Oblivion pas trop puissante retourne d’où elle vient.' },
+  { palier: 'Majeur', nom: 'Renvoi', effet: 'Une créature pas trop puissante, venue de l’Oblivion, retourne d’où elle vient.' },
   { palier: 'Grand', nom: 'Seuil', effet: 'Appelle un être très puissant, ou le renvoie chez lui. Si vous l’appelez, il voudra savoir pourquoi, et il se fera payer.' }
 ]
 
 const ALTERATION: readonly Sort[] = [
   { palier: 'Mineur', nom: 'Lumière', effet: 'Une lumière reste une heure là où vous l’avez posée.' },
-  { palier: 'Mineur', nom: 'Télékinésie', effet: 'Déplace à distance un objet assez léger pour être porté d’une main.' },
+  { palier: 'Mineur', nom: 'Télékinésie', effet: 'Déplace à distance un objet assez léger pour être porté d’une main, comme un trousseau de clés.' },
   { palier: 'Majeur', nom: 'Peau de chêne', effet: 'Votre peau devient dure. Chaque coup reçu vous fait 2 dégâts de moins jusqu’à la fin du combat.' },
   { palier: 'Majeur', nom: 'Marche sur l’eau', effet: 'Le groupe traverse un lac ou une rivière à pied.' },
-  { palier: 'Grand', nom: 'Matière docile', effet: 'Vous changez les objets eux-mêmes. Vous pouvez par exemple ouvrir un trou dans un mur, ou changer du fer en argent. Arrête aussi une chute.' }
+  { palier: 'Grand', nom: 'Matière docile', effet: 'Ouvre un trou dans un mur, ou change du fer en argent. Arrête aussi une chute.' }
 ]
 
 function Sorts({ liste }: { liste: readonly Sort[] }) {
@@ -90,34 +90,36 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Dans le monde du jeu, la magie s’apprend, un peu comme la menuiserie ou le violon. Certains l’étudient dans une grande école, d’autres ont une grand-mère qui rallumait le poêle en claquant des doigts. Votre personnage peut donc connaître quelques sorts, même si ce n’est pas un mage.
+          Les mages racontent qu’au début du monde, un dieu nommé Magnus s’est enfui en déchirant le ciel, et que le trou est resté ouvert. C’est le soleil. Depuis ce jour, la magie tombe par là sur les champs et sur les gens, et les mages savent en faire un feu au creux de leur main.
         </p>
         <p>
-          La magie est divisée en cinq écoles. La Destruction sert à attaquer, la Guérison à soigner, et l’Illusion à tromper les gens. Avec la Conjuration, on appelle des créatures, et avec l’Altération, on transforme ce qu’il y a autour de soi. Chaque école est une compétence, avec son niveau sur votre fiche.
+          Votre personnage l’a peut-être étudiée dans une grande école, ou chez une grand-mère qui rallumait le poêle en claquant des doigts. Un soldat ou un voleur peut aussi connaître quelques sorts.
         </p>
         <p>
-          Les sorts sont rangés en trois paliers, du plus facile au plus dur : mineurs, majeurs et grands. Dès que vous avez +1 dans une école, vous pouvez lancer ses sorts mineurs et majeurs. Pour les grands, il faut avoir +6. Si vous êtes à 0, vous ne pouvez rien lancer dans cette école.
+          Il existe cinq écoles de magie, et chacune est une compétence sur votre fiche. La Destruction attaque, la Guérison soigne, l’Illusion trompe, la Conjuration appelle des créatures et l’Altération transforme la matière.
+        </p>
+      </BookSection>
+
+      <BookSection title="Les sorts que vous connaissez">
+        <p>
+          Les sorts ont trois paliers : mineurs, majeurs et grands. Un niveau de +1 dans une école vous ouvre tous ses sorts mineurs et majeurs, et +6 vous ouvre les grands. À 0, l’école vous reste fermée.
         </p>
         <p>
-          Vous n’avez pas de sorts à choisir ni de liste à apprendre par cœur. Si vous avez le niveau qu’il faut dans une école, vous connaissez tous ses sorts. Ceux de cette page sont des exemples, et vous pouvez en inventer d’autres. Si vous voulez geler une flaque sous les pieds d’un garde, dites-le au MJ, le maître du jeu. Il vous dira si c’est un sort mineur, majeur ou grand.
+          Vous n’avez donc aucune liste à recopier, et vous pouvez même inventer. « Le garde, il est debout sur les pavés mouillés ? demande Chloé, qui joue Oriane, une mage. Je voudrais geler la flaque sous ses bottes. » Aucun tableau ne parle de flaque. Le MJ, le maître du jeu, réfléchit deux secondes et décide que c’est un sort mineur de Destruction. Chloé prend son dé.
         </p>
       </BookSection>
 
       <BookSection title="Lancer un sort">
         <p>
-          Pour lancer des sorts, on dépense des points de Magie. Voici comment savoir combien vous en avez. Additionnez vos niveaux dans les cinq écoles, puis ajoutez 4. Si vous avez +4 en Altération et +2 en Illusion, ça fait 6, plus 4, donc 10 points de Magie. Si vous n’avez appris aucune école, vous en avez 0.
+          Les sorts se paient en points de Magie. Votre maximum est la somme de vos cinq écoles, plus 4. Avec +4 en Altération et +2 en Illusion, vous avez 10 points. Un personnage sans aucune école en a 0.
         </p>
-        <p>Quand vous voulez lancer un sort, faites les choses dans cet ordre.</p>
         <ol>
-          <li>Regardez son palier dans le tableau et payez son coût en points de Magie.</li>
-          <li>Lancez 1d20, un dé à vingt faces, et ajoutez votre niveau dans l’école du sort.</li>
-          <li>Comparez le total au DD, le chiffre à atteindre. Si vous y arrivez, le sort marche.</li>
+          <li>Payez le coût du sort.</li>
+          <li>Lancez 1d20, le dé à vingt faces, et ajoutez votre niveau dans l’école.</li>
+          <li>Atteignez le DD, le chiffre de difficulté, et le sort marche.</li>
         </ol>
         <p>
-          Si vous ratez, vos points sont dépensés quand même. Et si vous êtes en plein combat, le sort prend votre action. Vous ne pourrez donc pas donner un coup d’épée dans le même tour.
-        </p>
-        <p>
-          Vous pouvez viser tous les gens et tous les objets que vous voyez, sauf quand le sort demande de toucher quelqu’un. Et vous n’avez pas besoin de poser votre arme ou votre bouclier avant.
+          Le DD de ce tableau sert aux sorts qui ne blessent personne et ne rendent pas de Santé. Les attaques et les soins ont leur propre chiffre, juste après.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -155,153 +157,150 @@ export default function Page() {
           </table>
         </div>
         <p>
-          Par exemple, vous descendez dans une cave et il y fait tout noir. Vous avez +4 en Altération et vous voulez lancer Lumière, qui est un sort mineur. Vous payez 1 point de Magie et vous lancez le dé. Il donne 8, plus 4, ça fait 12. Il fallait 10, donc la cave s’éclaire.
+          Oriane descend dans une cave obscure, et quelque chose vient de bouger au fond. Chloé choisit Lumière, un sort mineur d’Altération, et paie 1 point. Le dé donne 8, plus 4, soit 12 contre 10. La cave s’éclaire, et le MJ décrit ce qui a bougé.
         </p>
-
+        <p>
+          Un sort raté coûte ses points quand même. En combat, il prend votre action. Il atteint toute cible visible, sauf s’il demande de toucher quelqu’un, et vous pouvez le lancer l’épée à la main.
+        </p>
         <BookHeading>Attaquer avec un sort</BookHeading>
         <p>
-          Quand un sort doit blesser quelqu’un, on n’utilise pas le DD du tableau. Chaque ennemi a une Garde, c’est-à-dire un chiffre à atteindre pour le toucher. Il faut atteindre ce chiffre, exactement comme avec une épée. Et comme avec une épée, s’il vous manque un seul point, c’est raté. Si le dé tombe sur 20, vous faites le maximum de dégâts.
+          Votre total doit atteindre la Garde de l’ennemi, son chiffre de défense, comme pour un coup d’épée. Un point de moins et le sort passe à côté. Un 20 au dé fait le maximum de dégâts.
         </p>
         <p>
-          Certains sorts, comme Boule de feu, touchent tous les gens rassemblés au même endroit. On les appelle des sorts de zone. Vous lancez le dé une seule fois, et vous comparez votre total à la Garde de chacun. Si vous faites 12, vous touchez le soldat qui a 11 en Garde, mais le mage qui a 13 n’a rien.
+          Un sort de zone, comme Boule de feu, touche tout un groupe. Vous lancez le dé une fois, puis vous comparez le total à la Garde de chacun.
         </p>
-
+        <p>
+          Chloé vise un soldat et un mage qui discutent sous un porche, et elle fait 12. Le soldat a 11 en Garde, et son manteau prend feu. Le mage a 13, et il se jette derrière un pilier à temps. Il aura bientôt son tour.
+        </p>
         <BookHeading>Rendre de la Santé avec un sort</BookHeading>
         <p>
-          Quand un sort rend de la Santé, le DD est toujours de 10, pendant un combat ou au calme. Ça ne change pas, même avec un sort majeur ou un grand sort. Vous payez par contre le prix normal.
+          Le DD est toujours de 10, même pour un sort majeur ou un grand sort, au même prix que dans le tableau. Vous pouvez vous soigner vous-même, ou relever un ami tombé à 0 point de Santé.
         </p>
         <p>
-          Vous pouvez vous soigner vous-même. Vous pouvez aussi soigner un ami tombé à 0 point de Santé, et il se relève avec les points que vous lui rendez. Un sort n’enlève pas les Blessures. Pour ça, il faut une nuit de repos, et c’est expliqué dans la page <Link href="/regles/combat">Combat et blessures</Link>.
-        </p>
-
-        <BookHeading>Quand l’autre résiste</BookHeading>
-        <p>
-          Parfois, vous lancez un sort sur quelqu’un qui n’est pas d’accord. S’il est très fort, il peut rendre le sort plus difficile. Prenez le DD du sort. Calculez ensuite 10 + la compétence qui lui sert à résister, que le MJ vous donne. C’est le plus haut des deux chiffres qu’il faut atteindre.
+          Dro’zhan, l’archer du groupe, est couché dans la neige, à 0. Oriane court poser les mains sur sa poitrine. Chloé paie 1 point pour Mains guérisseuses, fait 13, puis lance 1d6 et obtient 4. Dro’zhan rouvre les yeux avec 4 points de Santé et demande où est passé son arc.
         </p>
         <p>
-          Par exemple, un officier furieux vous fonce dessus et vous voulez le calmer avec le sort Apaisement. C’est un sort majeur, donc son DD est de 15. L’officier a +4, ce qui donne 14. 15 est plus haut que 14, il faut donc faire 15.
+          Aucun sort ne soigne les Blessures, ces marques graves que laisse une chute à 0 Santé. Il faut une nuit sûre, comme l’explique la page <Link href="/regles/combat">Combat et blessures</Link>.
         </p>
-
+        <BookHeading>Quand la cible résiste</BookHeading>
+        <p>
+          Un adversaire solide peut rendre votre sort plus difficile. Comparez le DD du sort à 10 + sa compétence de résistance, et gardez le plus haut des deux.
+        </p>
+        <p>
+          Vous voulez faire entendre des pas à un officier pour qu’il quitte la porte. Bruit ou lueur est un sort mineur, de DD 10. Mais l’officier a +4 pour vous résister, ce qui donne 14. C’est donc 14 qu’il faut atteindre.
+        </p>
         <BookHeading>Quand il vous manque quelques points</BookHeading>
         <p>
-          Si votre sort n’attaque personne, il suit la règle habituelle. Quand il vous manque de 1 à 4 points, il marche quand même, mais le MJ ajoute un ennui.
+          Un sort qui n’attaque personne marche encore à 4 points près, et le MJ y ajoute un ennui.
         </p>
         <p>
-          Par exemple, votre lumière s’allume, mais elle est si forte que toute la vallée l’a vue. Ou alors votre Apaisement calme bien l’officier, mais il calme aussi le guerrier du groupe, qui pose son arme et sourit bêtement.
+          Un garde furieux charge le groupe, et vous lancez Apaisement, un sort majeur. Il fallait 15, vous faites 13. Le garde baisse son épée et vous demande pardon de s’être emporté. Mais le sort a débordé, et le guerrier du groupe pose son arme lui aussi, en souriant bêtement. Il va falloir le tirer par le bras avant l’arrivée des autres gardes.
         </p>
-
+        <BookHeading>Calmer un officier ou un chef</BookHeading>
+        <p>
+          Apaisement ne termine pas un combat contre un meneur. Un officier ou un chef baisse son arme pendant un seul tour, puis il se rappelle ses ordres. Ses soldats, eux, continuent de se battre. Ce tour suffit pour ramasser un blessé, fermer une porte ou lui poser une question.
+        </p>
         <BookHeading>Faire de la magie en armure lourde</BookHeading>
         <p>
-          Pour lancer un sort, il faut bouger les mains. Une armure lourde gêne ceux qui n’ont pas l’habitude d’en porter. Si votre niveau en Défense est à 0 et que vous portez une armure lourde, vous avez -2 à tous vos sorts.
+          Lancer un sort demande des gestes précis. Avec une armure lourde et 0 en Défense, vous avez -2 à tous vos sorts.
         </p>
-
         <BookHeading>Récupérer ses points de Magie</BookHeading>
         <p>
-          La Magie revient quand on se repose. Après un combat, si le groupe s’assoit dix minutes pour souffler, vous récupérez 2 points. Après une nuit sûre, vous les récupérez tous. Une nuit sûre, c’est une nuit avec un toit, un feu et quelqu’un qui monte la garde.
+          Dix minutes de repos après un combat vous rendent 2 points. Une nuit sûre, avec un toit, un feu et un guetteur, vous les rend tous.
         </p>
       </BookSection>
 
       <BookSection title="Les cinq écoles">
         <p>
-          Voici ce qu’on peut faire avec chaque école, et des exemples de sorts. Certains durent « jusqu’à la fin de la scène ». Ça veut dire qu’ils s’arrêtent quand le groupe change d’endroit ou passe à autre chose.
+          Les tableaux donnent quelques exemples par école. « Jusqu’à la fin de la scène » veut dire jusqu’à ce que le groupe change d’endroit ou passe à autre chose.
         </p>
         <BookHeading>Destruction</BookHeading>
         <p>
-          C’est la magie des combats. Vous lancez du feu, du givre ou de la foudre sur vos ennemis, et les armées paient très cher les gens comme vous.
+          La Destruction blesse. Les armées paient très cher ses mages, et les villages les logent loin des granges.
         </p>
         <p>
-          Choisissez selon la personne que vous avez en face. Le feu fait peur aux animaux et aux foules. Le givre ralentit ceux qu’il touche. Et les mages détestent la foudre. Les dégâts ne changent pas, mais le MJ peut s’en servir pour raconter la suite : le loup touché par le feu recule, et le soldat touché par le givre n’arrive plus à vous rattraper.
+          Le feu effraie les animaux et les foules, le givre ralentit, et les mages redoutent la foudre. Les dégâts restent les mêmes, mais le MJ s’en sert pour raconter la suite. Un loup brûlé recule, un soldat givré n’arrive plus à vous rattraper.
         </p>
         <Sorts liste={DESTRUCTION} />
-
         <BookHeading>Guérison</BookHeading>
         <p>
-          C’est la magie qui soigne. On l’apprend le plus souvent dans un temple, et les guérisseurs sont bien reçus partout où ils passent.
+          La Guérison soigne. On l’apprend souvent dans un temple, et quand un guérisseur entre dans un village, on lui amène les enfants qui toussent avant qu’il ait posé son sac.
         </p>
         <p>
-          Elle sert aussi contre les morts-vivants, parce qu’elle les brûle. Pour ça, attaquez-les comme avec un sort de Destruction, en essayant d’atteindre leur Garde. Un sort mineur leur fait 2d6 dégâts, et un sort majeur 3d6. C’est 1d6 de plus que d’habitude.
+          Elle brûle aussi les morts-vivants. Lancez 1d20, ajoutez votre Guérison et visez leur Garde. Un sort mineur leur fait 2d6 dégâts et un sort majeur 3d6, soit 1d6 de plus que contre un vivant.
         </p>
         <p>
-          Par exemple, un squelette barre l’escalier et il a 12 en Garde. Vous payez 1 point pour un sort mineur, vous faites 14 et vous lancez 2d6. Il va regretter de s’être levé.
+          Un squelette barre l’escalier d’une crypte, une hache rouillée à la main. Il a 12 en Garde. Chloé paie 1 point, le dé donne 10, et ses +4 en Guérison la portent à 14. Elle lance 2d6 et fait 9. La lumière passe entre les côtes du squelette, qui recule d’une marche en fumant.
         </p>
         <Sorts liste={GUERISON} />
-
         <BookHeading>Illusion</BookHeading>
         <p>
-          C’est la magie qui trompe les gens. Elle leur fait croire des choses. Un garde peut entendre des pas dans une pièce vide, par exemple, et partir voir ce que c’est.
+          L’Illusion trompe les sens. Un garde entend des pas dans une pièce vide, prend sa lanterne pour aller voir, et le groupe passe derrière lui.
         </p>
         <p>
-          Elle marche seulement sur ceux qui ont un esprit. Dans les vieilles ruines, vous rencontrerez des machines qui montent la garde. Elles ne pensent pas, donc l’Illusion ne leur fait rien.
-        </p>
-        <p>
-          Beaucoup de gens se méfient des illusionnistes, parce qu’on ne sait jamais ce qu’ils vous ont déjà fait croire.
+          Elle n’agit que sur les êtres pensants, donc jamais sur les machines qui gardent les vieilles ruines. Les illusionnistes, eux, ont mauvaise réputation. À l’auberge, votre voisin recomptera ses pièces.
         </p>
         <Sorts liste={ILLUSION} />
-
         <BookHeading>Conjuration</BookHeading>
         <p>
-          Avec cette magie, vous faites venir une arme ou une créature d’un autre monde, l’Oblivion. C’est là que vivent les Daedra, qui sont à peu près des démons. Quand vous n’en avez plus besoin, vous renvoyez tout ça là-bas. C’est très pratique le jour où on vous a pris votre épée à l’entrée d’un palais.
+          La Conjuration fait venir une arme ou une créature de l’Oblivion, le monde des Daedra, à peu près des démons. Votre dague repart là-bas quand la scène est finie. Vous pouvez donc entrer sans arme dans un palais et en avoir une au dessert.
         </p>
         <p>
-          On peut aussi s’en servir pour interroger un mort, ou pour le relever et lui donner des ordres. Ce sont des sorts majeurs. Si le mort se bat pour vous, il suit les règles de l’atronach, plus bas sur cette page. Attention, relever les morts est très mal vu presque partout. Si ça vous tente, parlez-en d’abord aux autres joueurs, parce que leurs personnages risquent de mal le prendre.
+          Un sort majeur permet aussi d’interroger un mort, ou de le relever pour lui donner des ordres. S’il se bat, il suit les règles de l’atronach, plus bas.
+        </p>
+        <p>
+          Presque partout, c’est un sacrilège, car ce mort est le grand-père de quelqu’un. Parlez-en aux autres joueurs avant d’essayer, leurs personnages auront sûrement un avis.
         </p>
         <Sorts liste={CONJURATION} />
-
         <BookHeading>Altération</BookHeading>
         <p>
-          Cette magie change ce qui vous entoure. Votre peau devient dure comme du bois, une clé traverse la pièce jusqu’à votre main, ou vous marchez sur un lac.
+          L’Altération transforme la matière. Votre peau durcit comme du bois, ou vous traversez un lac à pied pendant qu’un pêcheur vous regarde passer.
         </p>
         <p>
-          Tout le monde finit par demander si on peut voler. Malheureusement non. L’Empire, qui gouvernait tout le continent, l’a interdit il y a plus de deux cents ans, et presque plus personne ne sait le faire.
+          Elle permettait même de voler, et certains mages habitaient des tours sans escalier. L’Empire a interdit ces sorts il y a plus de deux cents ans, et presque plus personne ne les connaît. Votre personnage ne sait donc pas voler.
         </p>
         <Sorts liste={ALTERATION} />
       </BookSection>
 
       <RuleBox label="Règle" title="Se battre avec un atronach">
         <p>
-          Un atronach est une grande créature de feu, de glace ou de foudre. Vous pouvez en faire venir un avec un sort majeur de Conjuration, et il se bat à vos côtés jusqu’à la fin du combat. Vous ne pouvez en avoir qu’un à la fois.
+          Un atronach est un géant de feu, de glace ou de foudre. Un sort majeur de Conjuration l’appelle jusqu’à la fin du combat, un seul à la fois.
         </p>
         <p>
-          C’est vous qui le jouez. Il agit juste après votre personnage, et ça ne vous coûte pas d’action. Quand il attaque ou quand il doit éviter un coup, lancez 1d20 et ajoutez 2. Il a 8 points de Santé et il fait 1d6 dégâts.
+          Vous le jouez vous-même, juste après votre personnage et sans dépenser d’action. Il ajoute 2 à 1d20 pour attaquer comme pour éviter un coup. Il a 8 points de Santé et fait 1d6 dégâts. Si le MJ en a besoin, sa Garde et son Attaque sont de 12.
         </p>
         <p>
-          Si le MJ a besoin de ses chiffres comme pour un ennemi, il a 12 en Garde et 12 en Attaque.
-        </p>
-        <p>
-          Par exemple, à votre tour, vous lancez un éclair sur le chef des bandits. Juste après, votre géant de glace le frappe aussi.
+          Vous lancez un éclair sur le chef des bandits, qui s’abrite derrière une charrette. Votre géant de glace contourne la charrette et frappe à son tour.
         </p>
       </RuleBox>
 
       <RuleBox label="Règle" title="Peau de chêne avec une armure">
         <p>
-          Peau de chêne est un sort d’Altération qui durcit la peau. Une armure et Peau de chêne protègent toutes les deux des coups, mais on ne les additionne pas. Gardez seulement la meilleure des deux.
-        </p>
-        <p>
-          Par exemple, votre armure légère retire 1 dégât à chaque coup et le sort en retire 2. Vous en retirez donc 2. Et quelle que soit votre protection, un coup qui vous touche fait toujours au moins 1 dégât.
+          Les deux protections ne s’additionnent pas, seule la meilleure compte. Sous une armure légère, qui retire 1 dégât, Peau de chêne vous en retire 2 en tout. Un coup qui touche fait toujours au moins 1 dégât.
         </p>
       </RuleBox>
 
       <BookSection title="Préparer une potion">
         <p>
-          Pas besoin d’être mage pour préparer une potion. Il faut les bonnes plantes et une heure de calme. Faites ensuite un test de Survie ou de Guérison DD 12. Si vous réussissez, vous avez une potion, et ça ne vous a pas coûté de Magie.
+          Tout le monde peut essayer, même sans magie. Il faut les bonnes plantes, une heure de calme et un test de Survie ou de Guérison DD 12.
         </p>
         <p>
-          Celui qui boit une potion ordinaire récupère 1d6 points de Santé, ou 3 points de Magie. Ça dépend de la potion, et vous choisissez laquelle vous préparez. En plein combat, la boire prend votre action.
+          Choisissez d’abord votre potion. L’une rend 1d6 points de Santé, l’autre 3 points de Magie. En plein combat, la boire prend une action. Aucune ne soigne les Blessures.
         </p>
         <p>
-          Comme les sorts, une potion ne soigne pas les Blessures, celles qu’on reçoit quand on tombe à 0 point de Santé. Pour ça, il faut une nuit sûre.
+          Le groupe campe près d’un marais. Iszara, la guerrière, écrase des fleurs bleues dans la casserole, et Nadia, sa joueuse, fait 10. À 2 points près, la potion est bonne quand même, mais le MJ annonce que la soupe de demain aura le même goût.
         </p>
       </BookSection>
 
-      <BookSection title="Mettre de la magie dans un objet">
+      <BookSection title="Enfermer un sort dans un objet">
         <p>
-          On peut aussi enfermer un sort dans un objet. On dit alors que l’objet est enchanté. Il faut un atelier, un mage qui connaît la bonne école, et une pierre d’âme. C’est un cristal rempli de magie, qui donne sa force à l’objet.
+          Un objet enchanté contient une âme. Au moment où une bête meurt, un mage la capture dans un cristal, la pierre d’âme. Il pose ensuite le cristal sur une épée ou une paire de bottes, l’âme y passe, et le cristal tombe en poussière. Certains mages regardent ailleurs quand on leur demande si ça marche aussi avec les gens.
         </p>
         <p>
-          Le travail prend plusieurs jours. Faites-le donc entre deux scénarios, quand les personnages ont un peu de temps.
+          Pour en fabriquer un, il faut une pierre d’âme, un atelier et un mage de la bonne école. Le travail prend plusieurs jours, donc prévoyez-le entre deux scénarios.
         </p>
         <p>
-          En général, un objet enchanté donne +1 dans une situation précise. Des bottes peuvent par exemple donner +1 pour grimper. L’objet peut aussi permettre de lancer un sort mineur gratuitement, une fois par jour.
+          L’objet donne en général +1 dans une situation précise, comme des bottes pour grimper. Il peut aussi lancer un sort mineur gratuit une fois par jour, comme une bague qui s’éclaire quand on souffle dessus.
         </p>
       </BookSection>
     </BookPage>

@@ -13,29 +13,28 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Qui étiez-vous avant la prison ? Une voleuse qui a choisi la mauvaise maison, un soldat qui a dit non à son capitaine, un vieux mage qui a posé une question de trop ? Cette page vous aide à inventer votre personnage et à remplir sa fiche, la feuille où l’on note tout ce qu’il sait faire.
+          La campagne s’ouvre dans une prison, et votre personnage y dort déjà. Est-ce un voleur, un déserteur, une guérisseuse accusée d’empoisonnement ? À vous de le décider, en cinq étapes et un quart d’heure environ. Créez vos personnages ensemble si vous le pouvez. Comptez alors une demi-heure, car on se donne des idées et on découvre qui sera le voleur.
         </p>
         <p>
-          Il faut à peu près un quart d’heure. Si vous créez vos personnages tous ensemble autour de la table, comptez plutôt une demi-heure. C’est la meilleure façon de faire, parce qu’on se donne des idées et qu’on rigole.
+          L’<Link href="/creation-kit">assistant de création</Link> vous guide question par question et remplit votre fiche. Avec une feuille et un crayon, suivez simplement cette page. Dans les deux cas, lisez d’abord le début des <Link href="/regles">règles</Link>. Et si vous êtes pressé, choisissez un des <a href="#prets-a-jouer">quatre personnages prêts à jouer</a>.
         </p>
         <p>
-          Commencez par lui donner un nom, vous pourrez toujours le changer. Ensuite, vous avez deux façons de faire. L’<Link href="/creation-kit">assistant de création</Link> vous pose les questions une par une et remplit la fiche à votre place. Si vous préférez le papier et le crayon, prenez une feuille blanche et suivez les cinq étapes de cette page. Dans les deux cas, lisez d’abord <Link href="/regles">les règles</Link>. L’essentiel tient en une page.
+          À chaque étape, vous verrez Chloé créer le sien. C’est sa première partie. Ses amis Nadia et Bastien ont déjà fini leur fiche, et ils donnent leur avis sans qu’on le leur demande.
         </p>
       </BookSection>
 
       <BookSection title="1. Choisir un peuple">
         <p>
-          L’histoire se passe en Tamriel, un continent où vivent dix grands peuples. Il y a des humains, des elfes, des hommes-chats et des hommes-lézards. Choisissez celui de votre personnage dans le tableau. Si vous ne les connaissez pas, la page <Link href="/univers/cultures">Peuples et cultures</Link> vous les présente un par un.
+          Dix grands peuples vivent en Tamriel, le continent où se passe l’histoire. Il y a parmi eux des humains, des elfes, des hommes-chats et des hommes-lézards, tous présentés dans la page <Link href="/univers/cultures">Peuples et cultures</Link>. Choisissez le vôtre et notez en gros son trait, l’avantage de ce peuple. Il en existe deux sortes.
         </p>
-        <p>
-          Chaque peuple a un petit avantage, qu’on appelle son trait. Il y en a de deux sortes. Certains traits vous permettent de relancer le dé une fois par séance quand vous avez raté un jet. Les autres vous donnent +4 dans une situation précise.
-        </p>
-        <p>
-          Une séance, c’est une soirée de jeu. Vous pouvez relancer dès que votre total n’a pas atteint le chiffre demandé, même s’il ne vous manquait qu’un point. Vous gardez alors le deuxième résultat.
-        </p>
-        <p>
-          Quand un trait donne +4, il s’ajoute au niveau de votre compétence. Par exemple, les Khajiits, le peuple des hommes-chats, ont +4 en Perception dans le noir. Si le vôtre a déjà +2 en Perception, ça lui fait +6, et c’est lui qui passe devant quand on descend à la cave. Écrivez votre trait en gros sur la fiche, parce qu’on l’oublie facilement en jouant.
-        </p>
+        <ul>
+          <li>
+            <strong>La relance.</strong> Une fois par séance, donc par soirée de jeu, vous relancez un jet inférieur au DD, même d’un seul point. Vous gardez le deuxième résultat.
+          </li>
+          <li>
+            <strong>Le +4.</strong> Dans une situation précise, il s’ajoute à votre compétence. Les Khajiits, les hommes-chats, ont ainsi +4 en Perception dans le noir. Avec +2 en Perception, le vôtre passe donc à +6 à la cave.
+          </li>
+        </ul>
         <div className="table-wrap">
           <table className="stat-table">
             <thead>
@@ -58,61 +57,89 @@ export default function Page() {
             </tbody>
           </table>
         </div>
+        <RuleBox label="Exemple" title="Chloé choisit les Bretons">
+          <p>« Je veux faire de la magie, dit Chloé. Beaucoup. »</p>
+          <p>
+            « Regarde les Bretons, répond le MJ. Ces humains sont doués pour la magie, et ils y résistent bien. »
+          </p>
+          <p>
+            Elle lit leur trait, Peau de dragon. Il lui donne +4 pour éviter les sorts. « Et si on me lance une hache ? »
+          </p>
+          <p>« Là, tu te baisses. »</p>
+          <p>Chloé écrit « Bretonne » en haut de sa fiche. Son personnage s’appellera Oriane.</p>
+        </RuleBox>
         <p>
-          L’assistant de création propose aussi des origines beaucoup plus rares. Parlez-en au MJ, le maître du jeu, avant d’en choisir une. Un Dreugh, par exemple, est une créature marine avec une carapace. Quand il entre dans une auberge, tout le monde se retourne, et vos amis devront vivre avec ça pendant toute la campagne.
+          L’assistant propose aussi des origines bien plus rares, à choisir avec l’accord du MJ, le maître du jeu. Le Dreugh, par exemple, a une carapace et vient de la mer. Le jour où il pousse la porte d’une auberge, toute la salle se retourne, et vos amis devront vivre avec ça pendant toute la campagne.
         </p>
       </BookSection>
 
-      <BookSection title="2. Choisir ce qu’il sait faire">
+      <BookSection title="2. Choisir ses compétences">
         <p>
-          Le jeu compte quinze compétences, comme la Furtivité pour se cacher ou l’Archerie pour tirer à l’arc. La page <Link href="/regles/mecaniques">Compétences</Link> donne toute la liste, avec des exemples. Gardez-la ouverte à côté de vous.
+          Gardez la page <Link href="/regles/mecaniques">Compétences</Link> ouverte à côté de vous. Elle décrit les quinze compétences et les domaines de Savoir. Demandez-vous ce que votre personnage faisait de ses journées avant la prison, puis notez ceci sur votre fiche.
         </p>
+        <ul>
+          <li><strong>Trois compétences majeures à +4.</strong> C’est son métier, et le groupe comptera sur lui.</li>
+          <li><strong>Trois compétences mineures à +2.</strong> Il se débrouille, sans plus.</li>
+          <li><strong>Les neuf autres à 0.</strong> Il peut les tenter sans bonus, sauf les cinq écoles de magie. À 0 dans une école, on ne lance aucun de ses sorts.</li>
+          <li><strong>Un domaine de Savoir à +4.</strong> C’est son sujet favori. Un fils de marchande choisira le commerce, et il reconnaîtra un faux bijou.</li>
+        </ul>
         <p>
-          Choisissez d’abord trois compétences majeures. Notez +4 à côté de chacune. Votre personnage est vraiment bon dans ces trois-là, et les autres compteront sur lui.
+          Tous les mélanges sont permis. Un savant peut être bon à l’épée, et un vieux soldat connaître un sort de soin, appris une nuit sans guérisseur.
         </p>
-        <p>
-          Choisissez ensuite trois compétences mineures. Notez +2 à côté. Il se débrouille, sans plus.
-        </p>
-        <p>
-          Les neuf compétences qui restent sont à 0. Vous pourrez quand même les tenter pendant la partie, mais vous n’ajouterez rien au dé. Il y a une exception, la magie. Elle est divisée en cinq écoles, et chaque école est une compétence. Si vous êtes à 0 dans une école, vous ne pouvez lancer aucun de ses sorts.
-        </p>
-        <p>
-          Vous pouvez tout mélanger. Rien n’empêche un savant de bien se battre à l’épée, ou un vieux soldat de connaître un sort de soin.
-        </p>
-        <p>
-          Choisissez enfin un domaine de Savoir. C’est un sujet que votre personnage connaît très bien, et il y a +4. S’il a grandi dans la boutique de sa mère, prenez le commerce, et il pourra reconnaître un faux bijou. La liste des domaines est aussi dans la page Compétences. Vous pouvez en inventer un autre si le MJ est d’accord.
-        </p>
-        <RuleBox label="Conseil" title="Ce qu’il vaut mieux ne pas oublier">
+        <RuleBox label="Exemple" title="Chloé prend beaucoup de magie">
           <p>
-            Il y aura des bagarres, donc prenez de quoi attaquer et de quoi vous défendre. Pour attaquer, il faut Combat au contact, Archerie ou Destruction. Pour vous défendre, il faut Défense ou Athlétisme. Vous avez le droit de vous en passer, mais prévenez les autres joueurs, parce qu’ils devront vous protéger.
+            Pour ses majeures, Chloé choisit Destruction, Guérison et Altération, trois écoles de magie. En mineures, elle prend Illusion, puis Perception et Discours.
+          </p>
+          <p>« Tu n’as rien pour te défendre, remarque le MJ. Si quelqu’un te tape dessus, tu fais quoi ? »</p>
+          <p>« Je serai derrière Nadia. »</p>
+          <p>« Ah bon ? » dit Nadia.</p>
+          <p>
+            Pour le Savoir, elle choisit les plantes et les poisons. « Oriane a appris avec sa grand-mère, qui soignait tout le village. Enfin, presque tout le village. »
+          </p>
+        </RuleBox>
+        <RuleBox label="Conseil" title="Avant de reposer le crayon">
+          <p>
+            Attendez-vous à des bagarres, et prenez une compétence d’attaque (Combat au contact, Archerie ou Destruction) et une de défense (Défense ou Athlétisme). Si vous vous en passez, comme Chloé, prévenez les autres joueurs, car ils devront vous protéger.
           </p>
           <p>
-            Quand tout le monde a choisi, posez vos fiches côte à côte. Dans le groupe, il faut au moins quelqu’un qui remarque les choses avec Perception, quelqu’un qui sait parler avec Discours et quelqu’un qui soigne avec Guérison. S’il vous en manque un, les premiers scénarios seront pénibles.
+            Comparez ensuite vos fiches. Il vous faut au moins un guetteur (Perception), un beau parleur (Discours), un guérisseur (Guérison) et un pisteur (Survie). Sans eux, les premiers scénarios seront pénibles.
           </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="3. Calculer la Santé et la Magie">
         <p>
-          La Santé, ce sont les points de vie de votre personnage. Quand il prend un coup, il en perd. La Magie, ce sont les points qu’il dépense pour lancer des sorts. Calculez les deux et notez-les sur la fiche. Pendant la partie, vos points vont baisser et remonter, mais ils ne peuvent pas dépasser le total que vous venez de calculer. Ces totaux augmenteront plus tard, quand votre personnage progressera.
+          La Santé mesure les coups que votre personnage peut encaisser, et la Magie les sorts qu’il peut lancer.
         </p>
+        <ul>
+          <li>
+            <strong>Santé :</strong> 10 + votre Défense ou votre Athlétisme, le plus haut des deux.
+          </li>
+          <li>
+            <strong>Magie :</strong> 4 + la somme de vos cinq écoles (Destruction, Guérison, Illusion, Conjuration, Altération). Sans aucune école, elle est à 0.
+          </li>
+        </ul>
         <p>
-          <strong>La Santé.</strong> Regardez votre niveau en Défense et votre niveau en Athlétisme. Prenez le plus haut des deux et ajoutez 10. Une guerrière qui a +4 en Défense et +2 en Athlétisme commence donc à 14. Si vous avez 0 dans les deux, vous commencez à 10.
+          Ces deux totaux sont des maximums. Vos points baissent et remontent pendant la partie sans jamais les dépasser, et les totaux augmentent avec vos compétences.
         </p>
-        <p>
-          <strong>La Magie.</strong> Additionnez vos niveaux dans les cinq écoles de magie, qui sont Destruction, Guérison, Illusion, Conjuration et Altération. Puis ajoutez 4. Un mage qui a trois écoles à +4 en a 12, plus 4, donc il commence à 16. Si vous n’avez appris aucune école, votre Magie est à 0.
-        </p>
+        <RuleBox label="Exemple" title="Chloé compte ses points">
+          <p>
+            Pour la Magie, Chloé additionne ses écoles. Elle a 4, 4, 4 et 2, ce qui fait 14. Elle ajoute 4 et note 18.
+          </p>
+          <p>
+            Pour la Santé, elle regarde Défense et Athlétisme. Elle a 0 dans les deux, donc elle note 10. « Et toi, Nadia, tu as combien ? »
+          </p>
+          <p>« J’ai +4 en Défense. Ça me fait 14. »</p>
+          <p>« Voilà. Je reste derrière toi. »</p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="4. Choisir ses affaires">
         <p>
-          Votre personnage n’a rien à acheter. Donnez-lui une arme, une armure s’il en veut une, et les outils de son métier. Un voleur aura des crochets pour les serrures, une guérisseuse aura des bandages.
+          Tout est gratuit. Prenez une arme, une armure si vous en voulez une, et les outils de votre métier, comme des crochets de voleur ou des bandages. Ajoutez un souvenir sans valeur, une lettre ou un jouet d’enfant par exemple.
         </p>
         <p>
-          Ajoutez un objet qui ne vaut rien mais auquel il tient beaucoup, comme une lettre ou un jouet d’enfant.
-        </p>
-        <p>
-          La campagne commence en prison, et les gardes lui ont tout pris en arrivant. Notez ses affaires quand même. Elles sont rangées quelque part dans le bâtiment, et il pourra aller les chercher.
+          Les gardes de la prison ont tout confisqué à votre arrivée. Notez ces affaires quand même, car elles sont rangées dans le bâtiment, et vous pourrez aller les chercher.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -142,48 +169,57 @@ export default function Page() {
               <tr>
                 <td>Armure lourde</td>
                 <td>
-                  2 dégâts de moins par coup reçu. Par contre, vous avez -2 en Furtivité et vous ne pouvez plus esquiver avec Athlétisme. Si votre Défense est à 0, vous avez aussi -2 en Athlétisme et à tous vos sorts
+                  2 dégâts de moins par coup reçu, mais -2 en Furtivité, et l’esquive avec Athlétisme est impossible. Avec une Défense à 0, vous prenez aussi -2 en Athlétisme et à tous vos sorts
                 </td>
               </tr>
               <tr>
                 <td>Bouclier</td>
-                <td>+1 à vos tests de Défense, mais il vous occupe une main</td>
+                <td>+1 à vos tests de Défense, avec une main occupée</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p>
-          Si vous hésitez pour l’armure, pensez à ce que votre personnage fera le plus souvent. L’armure lourde protège très bien, mais elle fait du bruit. S’il doit traverser un camp de soldats endormis, il regrettera de l’avoir mise.
+          L’armure lourde protège très bien, mais elle fait du bruit, et vous traverserez sûrement un jour un camp de soldats endormis. Le bouclier, lui, ne va ni avec un arc, ni avec une arbalète, ni avec une arme à deux mains.
         </p>
-        <p>
-          Avec un bouclier, il vous reste une seule main. Vous ne pouvez donc pas vous servir en même temps d’un arc, d’une arbalète ou d’une arme à deux mains.
-        </p>
+        <RuleBox label="Exemple" title="Chloé emporte une cuillère">
+          <p>« Pas d’armure, dit Chloé. Une dague, des bandages, des sachets de plantes. Et une cuillère en bois. »</p>
+          <p>« C’est ton arme ? » demande Bastien.</p>
+          <p>« C’est la cuillère à doser de ma grand-mère. J’y tiens énormément. »</p>
+          <p>« Les gardes te l’ont prise avec le reste », dit le MJ.</p>
+          <p>Chloé pose son crayon. « Alors on ne part pas sans. »</p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="5. Dire pourquoi il est en prison">
         <p>
-          Au début de l’histoire, votre personnage est enfermé dans une cellule. Racontez pourquoi en deux ou trois phrases. Il est peut-être coupable, ou alors on s’est trompé de personne. Il a peut-être volé un cheval, et on l’accuse en plus d’un meurtre qu’il n’a pas commis.
+          Racontez son crime en deux ou trois phrases. Il peut être coupable, innocent, ou un peu des deux, comme un voleur de chevaux accusé d’un meurtre commis par un autre. Donnez aussi au MJ un nom, celui de son dénonciateur ou d’un proche qui l’attend dehors. Cette personne pourra apparaître plus tard dans l’histoire.
         </p>
+        <RuleBox label="Exemple" title="Chloé raconte son crime">
+          <p>
+            « Oriane a soigné un capitaine qui dormait mal, raconte Chloé. Il devait dormir une nuit. Il en a dormi six. Ses soldats ont cru qu’elle l’avait empoisonné. »
+          </p>
+          <p>« Et c’était vrai ? » demande Nadia.</p>
+          <p>« Je me suis trompée de cuillère. »</p>
+          <p>« Et lui, il s’est réveillé ? » demande le MJ.</p>
+          <p>« Oui. En pleine forme, et très en colère. »</p>
+          <p>Le MJ lui demande le nom du capitaine, et il le note sur son papier.</p>
+        </RuleBox>
         <p>
-          Donnez aussi au MJ le nom d’une personne importante pour lui. Ça peut être celle qui l’a fait arrêter, ou celle qui l’attend dehors. Le MJ pourra la faire apparaître plus tard dans l’histoire.
-        </p>
-        <p>
-          Quand tout le monde a fini, faites un tour de table et répondez chacun à ces trois questions. Ça prend cinq minutes, et vous saurez déjà un peu à qui vous avez affaire.
+          Quand toutes les fiches sont prêtes, faites un tour de table de cinq minutes avec ces trois questions. Vous saurez déjà un peu avec qui vous allez vous évader.
         </p>
         <ul>
-          <li>Qui est-ce que votre personnage connaît déjà dans le groupe, même s’il lui a seulement parlé à travers un mur ?</li>
-          <li>S’il sort d’ici, qu’est-ce qu’il fait en premier ?</li>
-          <li>Qu’est-ce qu’il ne fera jamais, même pour sauver sa peau ?</li>
+          <li>Qui votre personnage connaît-il déjà dans le groupe, même à travers un mur ?</li>
+          <li>Que fera-t-il en premier, une fois dehors ?</li>
+          <li>Que refuse-t-il de faire, même pour sauver sa peau ?</li>
         </ul>
       </BookSection>
 
-      <BookSection title="Quatre personnages prêts à jouer">
-        <p>
-          Si vous êtes pressé, ou si vous n’avez pas envie de choisir, prenez un de ces quatre personnages. Tout est déjà calculé, et vous pouvez changer ce que vous voulez.
-        </p>
-        <p>
-          Il vous reste à lui trouver un peuple, un nom et des affaires, et à dire pourquoi il est en prison.
-        </p>
+      <div id="prets-a-jouer">
+        <BookSection title="Quatre personnages prêts à jouer">
+          <p>
+            Les calculs sont faits, et tout reste modifiable. Donnez à votre personnage un nom, un peuple, des affaires et un crime, et il est prêt.
+          </p>
         <div className="table-wrap">
           <table className="stat-table">
             <thead>
@@ -239,18 +275,21 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-      </BookSection>
+        </BookSection>
+      </div>
 
       <BookSection title="Si vous n’êtes pas quatre joueurs">
         <p>
-          Cette partie est pour le MJ. Les combats de la campagne sont prévus pour quatre personnages. Si vous avez plus ou moins de joueurs, il faut faire un petit réglage.
+          Ces réglages sont pour le MJ, car les combats de la campagne sont calculés pour quatre personnages.
         </p>
-        <p>
-          Avec deux ou trois joueurs, donnez à chacun une compétence mineure de plus, donc +2 dans une compétence qui était à 0. Dans l’assistant de création, vous pouvez l’ajouter à la dernière étape, dans la partie « Progression ». Ajoutez aussi un allié au groupe, c’est-à-dire un personnage qui se bat avec eux. Prenez les chiffres du vétéran. Les joueurs lanceront ses dés chacun leur tour, et la page <Link href="/regles/combat">Combat et blessures</Link> explique comment.
-        </p>
-        <p>
-          Avec cinq joueurs, ne changez rien aux fiches. Ajoutez plutôt un ennemi dans chaque combat, un garde ou un vétéran. Leurs chiffres sont dans la page <Link href="/regles/adversaires">Bestiaire et adversaires</Link>, réservée au MJ.
-        </p>
+        <ul>
+          <li>
+            <strong>À deux ou trois joueurs :</strong> chacun reçoit une quatrième mineure à +2, à noter dans la partie « Progression » si vous utilisez l’assistant. Le groupe reçoit aussi un allié, avec les chiffres du vétéran. À chaque combat, confiez ses dés à un joueur, comme l’explique la page <Link href="/regles/combat">Combat et blessures</Link>.
+          </li>
+          <li>
+            <strong>À cinq joueurs :</strong> les fiches ne changent pas. Ajoutez un garde ou un vétéran à chaque combat. Si l’ennemi est seul, augmentez plutôt sa Santé d’un quart. Tous les chiffres sont dans la page <Link href="/regles/adversaires">Bestiaire et adversaires</Link>, réservée au MJ.
+          </li>
+        </ul>
       </BookSection>
     </BookPage>
   )

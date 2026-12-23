@@ -11,8 +11,8 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes"
   },
-  "summary": "Mira est la doyenne de Val-aux-Gerbes, un hameau de onze familles à moins d’une journée de marche de la grande ville. Elle a mis au monde la moitié des habitants. Depuis une semaine, des hommes déguisés en morts-vivants viennent piller les maisons la nuit. Un matin, elle a trouvé ses voisins, les Orsel, étranglés dans leur lit. C’est elle qui les avait mariés.\n\nElle est allée demander de l’aide à la garde de la ville. On l’a fait attendre trois heures, puis on l’a renvoyée chez elle. Au scénario 5, tout le hameau s’est cotisé, et elle demande au groupe de venir le défendre.",
-  "appearance": "C’est une Bretonne de plus de soixante-dix ans, petite et encore solide. Elle porte un manteau rapiécé par-dessus son tablier. Ses mains sont abîmées par le travail, et elle a noué ses cheveux gris à la va-vite. Elle dort mal depuis une semaine.",
+  "summary": "Mira est la doyenne de Val-aux-Gerbes, un hameau de onze familles à moins d’une journée de marche de la grande ville. Elle a mis au monde la moitié des habitants. Depuis une semaine, des hommes déguisés en morts-vivants viennent piller les maisons la nuit. Un matin, elle a poussé la porte de ses voisins, les Orsel, qu’elle avait mariés elle-même, et elle les a trouvés étranglés dans leur lit.\n\nElle est allée demander de l’aide à la garde de la ville. On l’a fait attendre trois heures, puis on l’a renvoyée chez elle. Au scénario 5, tout le hameau s’est cotisé, et elle demande au groupe de venir le défendre.",
+  "appearance": "C’est une Bretonne de plus de soixante-dix ans, petite et encore solide. Elle porte un manteau rapiécé par-dessus son tablier. Ses mains sont abîmées par le travail, et elle a noué ses cheveux gris à la va-vite, parce qu’elle s’est levée quatre fois dans la nuit pour écouter dehors.",
   "voix": "Elle parle sans détour et elle répète ce qui compte pour elle. « Ils ont laissé le grain. Je vous le dis, ils ont laissé le grain. » Quand elle a de la peine, elle change de sujet et elle propose à manger.",
   "personality": [
     "Pratique",
@@ -20,16 +20,16 @@
     "Méfiante tant qu’on n’a rien prouvé"
   ],
   "goals": [
-    "Elle veut que ces visites s’arrêtent et que personne d’autre ne meure.",
+    "Elle veut que les pillards s’en aillent et que personne d’autre ne meure.",
     "Elle veut enterrer les Orsel comme il faut. Personne n’a encore osé rester dehors assez longtemps pour le faire.",
     "Elle veut savoir pourquoi on s’en est pris à eux. En même temps, elle a peur que ses questions attirent des gens encore plus dangereux."
   ],
   "secrets": [
-    "L’an dernier, un homme bien habillé est venu au hameau. Il cherchait de la « ferraille des Nains ». Il parlait de vieux objets fabriqués par les Dwemers, un peuple disparu. Elle a répondu que personne n’en avait. Depuis les meurtres, elle se demande si c’est lui qui a envoyé les pillards. Elle a raison : le Thalmor, le parti qui gouverne les Hauts-Elfes, les paie pour retrouver ces objets."
+    "L’an dernier, un homme bien habillé est venu au hameau. Il cherchait de la « ferraille des Nains », c’est-à-dire de vieux objets fabriqués par les Dwemers, un peuple disparu. Elle a répondu que personne n’en avait. Depuis les meurtres, elle se demande si c’est lui qui a envoyé les pillards. Elle a raison : le Thalmor, le parti qui gouverne les Hauts-Elfes, les paie pour retrouver ces objets."
   ],
   "useInPlay": [
-    "C’est elle qui engage le groupe. Elle le reçoit dans sa cuisine et elle pose trente septims sur la table. Ce sont les économies de onze familles, presque tout en petites pièces.",
-    "Si les personnages capturent Skerr, le pillard qui a tué les Orsel, on l’attache au puits. La moitié du hameau veut le pendre et l’autre moitié veut le livrer à la garde. Mira demande aux personnages de décider devant tout le monde."
+    "C’est elle qui engage le groupe. Elle le reçoit dans sa cuisine et elle pose trente septims sur la table, presque tout en petites pièces. Ce sont les économies de onze familles, et si les personnages ont l’air de vouloir refuser l’argent, elle le pousse vers eux.",
+    "Si les personnages capturent Skerr, le pillard qui a tué les Orsel, on l’attache au puits. La moitié du hameau veut le pendre et l’autre moitié veut le livrer à la garde. Mira voudrait le pendre, elle le dit, puis elle demande aux personnages de décider devant tout le monde."
   ],
   "hooks": [
     "Les pillards cherchaient un coffret, et c’est Odran, le voisin des Orsel, qui le cachait. Avant le départ du groupe, Mira demande pourquoi ses amis sont morts. Les personnages peuvent se taire, mais si elle l’apprend plus tard, elle leur en voudra.",
@@ -39,12 +39,12 @@
     {
       "slug": "farmer-hadrin-sel",
       "relation": "elle le protège",
-      "note": "Odran habite à côté de la maison des Orsel. Elle le protège comme les autres, et elle sent bien qu’il lui cache quelque chose."
+      "note": "Odran habite à côté de la maison des Orsel. Elle voit bien qu’il ne dort plus et qu’il lui cache quelque chose, et elle attend qu’il vienne lui en parler."
     },
     {
       "slug": "bandit-captain-ronvek",
       "relation": "il pille son hameau",
-      "note": "Ronvek est le chef des pillards. Elle ne l’a jamais vu. Tout ce qu’elle connaît de lui, ce sont des traces de bottes dans un champ."
+      "note": "Ronvek est le chef des pillards. Elle ne l’a jamais vu, elle a seulement trouvé les traces de ses bottes dans un champ."
     }
   ],
   "scenarios": [

@@ -11,25 +11,24 @@
     "act": "II",
     "location": "L’auberge de la Lanterne sourde, dans la grande ville de l’acte II"
   },
-  "summary": "Pip a treize ans et il porte des messages dans la grande ville de l’acte II. Un hiver, il est entré à l’auberge de la Lanterne sourde pour demander du travail, et il n’en est jamais reparti. Il connaît tous les raccourcis, et il sait à qui donner une pièce pour qu’une porte s’ouvre.\n\nLes personnages le rencontrent dans cette auberge au scénario 4 et le retrouvent au scénario 5. Si on lui parle gentiment, il s’attache vite.",
-  "appearance": "C’est un gamin maigre, petit pour son âge. Il porte un manteau d’adulte aux manches roulées, et une ficelle ferme l’une de ses bottes. Il a les cheveux noirs en bataille, une dent cassée et le sourire facile.",
-  "voix": "Il parle très vite et il finit toujours par donner un prix. « Ouais, je connais, c’est derrière la fontaine. Deux septims. Je peux vous emmener, mais là c’est trois. » Quand il a peur, il ne parle plus d’argent. C’est à ça qu’on reconnaît que c’est sérieux.",
+  "summary": "Pip a treize ans. Un hiver, il est entré à l’auberge de la Lanterne sourde pour demander du travail, et il n’en est jamais reparti. Depuis, il porte les messages de toute la grande ville de l’acte II. Il en connaît les raccourcis, les toits et les portes de derrière, et il sait à qui donner une pièce pour qu’elles s’ouvrent.\n\nLes personnages le rencontrent dans cette auberge au scénario 4, au moment où ils cherchent quelqu’un sans savoir à qui parler. Pip les a entendus poser leurs questions et il compte bien gagner deux pièces en les aidant. Si on lui parle gentiment, il s’attache vite, et il fera pour eux des choses bien plus risquées au scénario 5.",
+  "appearance": "C’est un gamin maigre, petit pour son âge, dans un manteau d’adulte dont les manches lui cachent les mains. Une ficelle ferme l’une de ses bottes. Il a les cheveux noirs en bataille, une dent cassée et le sourire facile.",
+  "voix": "Il parle très vite et il finit toujours par donner un prix en septims, la monnaie de l’Empire. « Ouais, je connais, c’est derrière la fontaine. Deux septims. Je peux vous emmener, mais là c’est trois. » Quand il a peur, il ne parle plus d’argent. C’est à ça qu’on reconnaît que c’est sérieux.",
   "personality": [
-    "Bavard",
-    "Méfiant",
-    "Ambitieux"
+    "Bavard et ambitieux",
+    "méfiant tant qu’on ne l’a pas payé"
   ],
   "goals": [
-    "Il veut mettre un peu d’argent de côté. Il ne veut surtout pas retourner en prison, il y a passé une nuit et ça lui a suffi.",
+    "Il veut mettre un peu d’argent de côté. Il a déjà passé une nuit en prison et il fera tout pour ne pas y retourner.",
     "Il rêve de devenir quelqu’un d’important, comme Nahla, une libraire que toute la ville connaît."
   ],
   "secrets": [
-    "Des inconnus l’ont payé pour surveiller les nouveaux clients de l’auberge. Ils travaillent pour le Thalmor, le parti des Hauts-Elfes, qui cherche les personnages. Pip a pris l’argent, et il leur a surtout raconté des mensonges.",
+    "Des inconnus l’ont payé pour surveiller les nouveaux clients de l’auberge. Ils travaillent pour le Thalmor, le parti qui gouverne les Hauts-Elfes et qui cherche les personnages. Pip a pris l’argent et il leur a surtout raconté des mensonges.",
     "Il lit tous les messages qu’on lui confie."
   ],
   "useInPlay": [
     "Il a toujours entendu quelque chose. Servez-vous de lui quand vos joueurs ne savent plus quoi faire. Il peut leur apporter une nouvelle, ou les emmener chez Nahla, qui connaît beaucoup de monde.",
-    "Si le groupe le traite bien, il le prévient quand la garde pose des questions. S’il le paie mal, il montre ses messages à quelqu’un d’autre pour gagner une deuxième pièce."
+    "Si le groupe le traite bien, il le prévient quand la garde pose des questions. S’il le paie mal, Pip montre ses messages à quelqu’un d’autre pour gagner une deuxième pièce."
   ],
   "hooks": [
     "À la fin du scénario 5, les personnages quittent la ville. S’il les aime bien, il ment au Thalmor sur la porte par laquelle ils sont sortis. Ensuite, il a peur qu’on s’en aperçoive, et il cherche un endroit où dormir."

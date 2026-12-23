@@ -490,14 +490,14 @@
   "act-iv/resolution-activation-or-failure": {
     "colonne": {
       "titre": "La salle du Pylône après la bataille",
-      "phrase": "Le siège et l’étau sont côte à côte au pied de la colonne, face à l’arche. Le fragment est encore dans son encoche, à droite.",
+      "phrase": "Quand on entre par l’arche, on a devant soi le siège et l’étau, l’un à côté de l’autre. Le fragment brille encore dans son encoche, à droite de la colonne.",
       "l": 600,
       "h": 676,
       "joueurs": "meme"
     },
     "chemin": {
       "titre": "De la salle du Pylône au navire",
-      "phrase": "Pour sortir, on remonte le puits, on traverse l’observatoire et on suit le couloir jusqu’à la porte. Vaelion, Larethil et Jazhira sont là où ils attendent au début de la nuit.",
+      "phrase": "C’est le chemin du retour : on remonte le puits, on traverse l’observatoire et on suit le couloir jusqu’à la cendre. Vaelion, Larethil et Jazhira sont placés là où les joueurs les trouvent au début de la nuit.",
       "l": 600,
       "h": 888,
       "joueurs": "meme"

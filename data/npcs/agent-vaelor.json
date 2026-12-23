@@ -11,35 +11,35 @@
     "act": "II",
     "location": "Grande ville (Haltevoie ou Sentinelle)"
   },
-  "summary": "Vaelor est l’espion qui poursuit les personnages pendant presque toute la campagne. Il travaille pour le Thalmor, le parti qui gouverne les Hauts-Elfes. La nuit où les personnages se sont évadés de leur prison, Fort Brisegrès, le Thalmor y était venu reprendre des papiers secrets. L’officière qui devait rattraper les fugitifs est rentrée les mains vides, alors on a confié l’affaire à Vaelor.\n\nIl ne court après personne. Il les attend dans la grande ville de l’acte II, et à partir de là il ne les lâche plus. Il a commencé comme employé de bureau à Alinor, la capitale des Hauts-Elfes, et il compte sur cette affaire pour avoir enfin un meilleur poste.",
-  "appearance": "C’est un Haut-Elfe mince et assez jeune. On le prendrait pour le fils d’un bon marchand, avec son long manteau brun et ses gants propres. Il se tient toujours un peu en retrait, près d’une porte. Il a un carnet sur lui et il y note tout.",
-  "voix": "Il parle bas et poliment, comme un vendeur derrière son comptoir. Il finit parfois les phrases des autres, et il tombe souvent juste. « Excusez-moi, je crois que nous nous sommes déjà croisés. C’était sur la route, non ? »",
+  "summary": "Vaelor est l’espion qui poursuit les personnages pendant presque toute la campagne. Il travaille pour le Thalmor, le parti qui gouverne les Hauts-Elfes. Quand les personnages se sont évadés de Fort Brisegrès, leur prison, le Thalmor y était venu reprendre des papiers secrets. L’officière qui devait rattraper les fugitifs est rentrée les mains vides, et on a confié l’affaire à Vaelor.\n\nIl recopiait des lettres dans un bureau d’Alinor, la capitale des Hauts-Elfes, et il attend depuis longtemps qu’on lui donne mieux. Il a donc réfléchi avant de partir. Des gens qui transportent des papiers volés finiront par chercher quelqu’un pour les lire, et il s’est installé dans la grande ville de l’acte II pour les attendre. Dès qu’ils y entrent, il commence à les suivre, et il les suivra jusqu’à leur départ pour la lune.",
+  "appearance": "C’est un Haut-Elfe mince et assez jeune, qu’on prendrait pour le fils d’un bon marchand, avec son long manteau brun et ses gants propres. Il se tient toujours près d’une porte, et il écrit dans un petit carnet pendant que les autres parlent.",
+  "voix": "Il parle bas et poliment, comme un vendeur derrière son comptoir. Il finit parfois les phrases des autres, et il tombe souvent juste. « Excusez-moi, je crois que nous nous sommes déjà croisés. Sur la route, non ? Vous aviez l’air pressés. »",
   "personality": [
     "Toujours poli",
     "Assez patient pour suivre quelqu’un pendant des jours",
-    "Tellement sûr de lui que c’en est gênant"
+    "Très sûr de lui"
   ],
   "goals": [
-    "Il veut retrouver les évadés et les papiers secrets. Ce sont trois feuilles rangées dans un étui en cuir, qu’on appelle « le dossier ». Si le Thalmor les a déjà récupérées, on a remarqué que le cachet de cire avait été recollé. Quelqu’un a donc ouvert l’étui et sans doute recopié ce qu’il y avait dedans, et Vaelor cherche cette copie.",
-    "Il veut savoir à qui les personnages ont parlé, et il en fait la liste. Le Thalmor compte faire taire tous ceux qui ont lu le dossier.",
-    "À l’acte II, il prépare en secret une expédition vers l’Airain creux, une très vieille ruine dans la montagne. Il le fait avec un collègue, l’inquisiteur Syllandil.",
-    "À l’acte III, les personnages construisent un navire volant pour aller sur Masser, la plus grande des deux lunes. Vaelor cherche leur chantier, mais il ne veut pas empêcher le départ. Le groupe possède un petit cristal bleu, le fragment d’éthérium, et l’archimage Vaelion Sul, le maître de Vaelor, en a besoin là-haut. Il faut donc que le navire arrive sur la lune, et qu’il ne puisse pas en revenir."
+    "Il veut retrouver les évadés et les trois feuilles qu’on a volées au Thalmor. Elles sont rangées dans un étui en cuir, qu’on appelle « le dossier ». Si le Thalmor a déjà repris l’étui, on s’est aperçu que son cachet de cire avait été recollé. Vaelor cherche alors la copie que quelqu’un a dû faire.",
+    "Il veut savoir à qui les personnages ont parlé, et il en dresse la liste dans son carnet. Le Thalmor compte faire taire tous ceux dont le nom s’y trouve.",
+    "À l’acte II, il prépare en secret une expédition vers l’Airain creux, une très vieille ruine dans la montagne, avec l’inquisiteur Syllandil.",
+    "À l’acte III, les personnages construisent un navire volant pour aller sur Masser, la plus grande des deux lunes. Vaelor cherche leur chantier, et pourtant il tient à ce qu’ils partent. Ils possèdent le fragment, un petit cristal bleu dont son maître, l’archimage Vaelion Sul, a besoin là-haut. Il lui faut donc un navire capable d’arriver sur la lune et trop abîmé pour en revenir."
   ],
   "secrets": [
-    "L’acte II se passe à Haltevoie ou à Sentinelle, selon la ville que les joueurs ont choisie. À Sentinelle, le Thalmor est interdit, donc Vaelor se fait passer pour un acheteur d’antiquités. Si quelqu’un le dénonce en pleine rue, la foule le chasse de la ville.",
+    "Selon le choix des joueurs, l’acte II se passe à Haltevoie ou à Sentinelle. À Sentinelle, les habitants ont chassé le Thalmor après la guerre et il n’a plus le droit d’y entrer. Vaelor s’y fait passer pour un acheteur d’antiquités, et si quelqu’un le dénonce en pleine rue, la foule le jette hors de la ville.",
     "Il paie Lysa Venn, une femme qui rachète des objets volés, pour qu’elle lui décrive les voyageurs. Plus tard, à la Cité impériale, la capitale de l’Empire, il fait suivre le groupe par une espionne qui porte des gants fins.",
-    "Il a un complice sur le chantier du navire, Lucan Meroval. Au scénario 10, on peut le découvrir en fouillant la sacoche de Vaelor. Elle contient un billet où un complice annonce qu’on l’a engagé sur le chantier. Le billet n’est pas signé, mais l’écriture penche à gauche, et c’est celle de Lucan."
+    "Il a un complice sur le chantier du navire, Lucan Meroval. Si les joueurs fouillent la sacoche de Vaelor au scénario 10, ils y trouvent un billet où quelqu’un annonce qu’on vient de l’embaucher là-bas. Le billet n’est pas signé, mais l’écriture penche à gauche, et c’est celle de Lucan."
   ],
   "useInPlay": [
-    "Au scénario 4, montrez-le d’abord de loin. Les personnages veulent par exemple interroger quelqu’un, et ils voient Vaelor au bout de la rue qui remercie justement cette personne. Les joueurs comprendront qu’il a un peu d’avance sur eux.",
-    "À l’acte II, vous tenez un compteur de 0 à 6 qui s’appelle l’Attention. Il montre ce que le Thalmor sait du groupe. À 3, Vaelor a reçu leur description. À 6, il les fait arrêter si on est au scénario 4, et il leur envoie trois soldats pendant la nuit si on est au scénario 5.",
-    "Au scénario 10, les personnages peuvent enfin lui parler, dans une petite église de la ville de Skingrad. Il leur propose un échange. S’ils lui disent où est leur chantier, il leur dira quelles routes l’armée des Hauts-Elfes va fermer. Il tient parole et ses renseignements sont vrais.",
-    "Il n’aime pas se battre, et il s’enfuit dès qu’on le blesse. Pour lui mentir ou pour le semer, il faut réussir un jet de Discours ou de Furtivité DD 14."
+    "Au scénario 4, montrez-le d’abord de loin. Les personnages vont interroger quelqu’un, et ils aperçoivent au bout de la rue un jeune elfe en manteau brun qui remercie justement cette personne. Quand ils arrivent, il a déjà posé leurs questions.",
+    "À l’acte II, vous tenez un compteur de 0 à 6 qui s’appelle l’Attention et qui montre ce que le Thalmor sait du groupe. À 3, Vaelor a reçu leur description. À 6, il les fait arrêter au scénario 4, et au scénario 5, il leur envoie trois soldats pendant la nuit.",
+    "Au scénario 10, les personnages peuvent enfin lui parler, dans une petite église de la ville de Skingrad. Il leur propose un échange. S’ils lui disent où se trouve leur chantier, il leur dira quelles routes l’armée des Hauts-Elfes va fermer. Ses renseignements sont vrais et il tient parole.",
+    "Il n’aime pas se battre et il s’enfuit dès qu’on le blesse. Pour lui mentir ou pour le semer, il faut réussir un jet de Discours ou de Furtivité DD 14."
   ],
   "hooks": [
     "S’il meurt en cours de route, le Thalmor envoie un autre espion, qui reprend son nom, son carnet et son travail. Jouez-le de la même façon.",
-    "Si les personnages l’attaquent et qu’il s’échappe, faites-le revenir plus tard avec de quoi leur forcer la main, par exemple un mandat d’arrêt ou un otage.",
-    "Au scénario 15, la guerre est finie et plus personne ne le paie. S’il est encore libre, le groupe reçoit une lettre qui contient seulement une adresse. C’est lui qui l’envoie, il cherche du travail."
+    "Si les personnages l’attaquent et qu’il s’échappe, il revient plus tard avec de quoi leur forcer la main, par exemple un mandat d’arrêt ou un otage.",
+    "Au scénario 15, la guerre est finie et plus personne ne le paie. S’il est encore libre, le groupe reçoit une lettre qui contient seulement une adresse. C’est la sienne, et il cherche du travail."
   ],
   "connections": [
     {
@@ -49,48 +49,48 @@
     },
     {
       "slug": "justiciar-larethil",
-      "relation": "il a repris son affaire",
-      "note": "C’est à elle que les évadés ont échappé. Il a lu son rapport de très près et il compte bien ne pas refaire ses erreurs."
+      "relation": "elle avait l’affaire avant lui",
+      "note": "Les évadés ont échappé à cette officière. Il a lu son rapport plusieurs fois pour ne pas refaire ses erreurs."
     },
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "il lui fait peur",
-      "note": "Celinne garde les archives de Haltevoie. Il est venu la voir trois fois, toujours poli, et il est reparti avec des livres. Il ne sait pas qu’elle écrivait à Ammar al-Rihad, l’homme qui a volé le dossier."
+      "note": "Celinne garde les archives de Haltevoie. Il est venu la voir trois fois et il est reparti chaque fois avec des livres. Il ignore qu’elle écrivait à Ammar al-Rihad, l’homme qui a volé le dossier."
     },
     {
       "slug": "factor-salim-jarin",
       "relation": "il le surveille",
-      "note": "Salim est un marchand du port de Sentinelle, et les caisses du Thalmor passent par son quai. Vaelor le fait surveiller, mais il ne sait pas que Salim écrivait lui aussi à Ammar."
+      "note": "Salim est marchand au port de Sentinelle, et les caisses du Thalmor passent par son quai. Vaelor ne sait pas que lui aussi écrivait à Ammar."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "il lui apporte l’argent et les ordres",
-      "note": "Le Thalmor a engagé Cassian et ses mercenaires pour l’Airain creux. Trois bergers sont descendus dans la ruine avant eux et n’ont plus donné de nouvelles. Quand Cassian demande ce qu’ils sont devenus, Vaelor parle d’autre chose."
+      "note": "Le Thalmor a engagé Cassian et ses mercenaires pour l’Airain creux. Trois bergers y sont descendus avant eux et n’ont plus donné de nouvelles. Quand Cassian demande ce qu’ils sont devenus, Vaelor parle de son salaire."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "son maître",
-      "note": "Vaelor lui envoie un rapport par semaine. L’archimage répond rarement."
+      "note": "Vaelor lui envoie un rapport par semaine, et il attend des réponses qui viennent rarement."
     },
     {
       "slug": "fence-lysa-venn",
-      "relation": "il la paie pour des renseignements",
-      "note": "Elle lui décrit les voyageurs qui passent dans sa boutique. Il paie mieux quand elle donne un bon détail."
+      "relation": "il achète ses renseignements",
+      "note": "Elle lui décrit les voyageurs qui passent dans sa boutique, et il la paie mieux quand le détail est bon."
     },
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "il lui donne ses ordres de loin",
-      "note": "Il l’a fait entrer sur le chantier du groupe pour abîmer le navire. Il veut un navire qui arrive en mauvais état. Lucan, lui, voulait le brûler. Vaelor le lui a interdit sans dire pourquoi."
+      "note": "Il l’a fait entrer sur le chantier du groupe pour abîmer le navire. Lucan voulait y mettre le feu, et Vaelor le lui a interdit sans dire pourquoi."
     },
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "elle le suit",
-      "note": "À la Cité impériale, il a remarqué que quelqu’un le suivait. C’est Silene, une espionne qui travaille pour des mages de l’Empire. Il ne sait pas encore qui l’envoie."
+      "note": "À la Cité impériale, il a remarqué que quelqu’un marchait derrière lui. C’est Silene, une espionne qui travaille pour des mages de l’Empire. Il ne sait pas encore qui l’envoie."
     },
     {
       "slug": "vault-warden-hestor-valens",
-      "relation": "il lui a envoyé une fausse lettre",
-      "note": "Au scénario 11, ce vieux gardien doit donner au groupe une pièce pour le navire. Vaelor lui a fait envoyer par son complice une fausse lettre qui l’interdit, et le pauvre homme ne sait plus qui croire."
+      "relation": "il lui a fait envoyer une fausse lettre",
+      "note": "Au scénario 11, ce vieux gardien doit donner au groupe une pièce pour le navire. La fausse lettre, écrite par Lucan, le lui interdit, et le pauvre homme ne sait plus à qui obéir."
     }
   ],
   "stats": {

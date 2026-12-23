@@ -16,6 +16,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return { title: (await getNpc((await params).slug))?.name ?? 'PNJ' }
 }
 
+/** Met une minuscule au premier mot, pour les listes écrites à la suite. */
+const minuscule = (texte: string) => texte.replace(/^./, (c) => c.toLowerCase())
+
 function Liste({ title, items }: { title: string; items?: string[] }) {
   if (!items?.length) return null
   return (
@@ -40,10 +43,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   return (
     <BookPage>
       <Link href="/campagne/personnages" className="pnj text-base">
-        Tous les PNJ
+        Retour à tous les personnages
       </Link>
       <h1 className="page-title mt-4 !mb-3">{npc.name}</h1>
-      <p className="mb-6 text-ui-muted">{[npc.race, npc.faction, ...(npc.roles ?? [])].filter(Boolean).join(', ')}</p>
+      <p className="mb-6 text-ui-muted">{[npc.race, npc.faction, ...(npc.roles ?? []).map(minuscule)].filter(Boolean).join(', ')}</p>
       {npc.summary ? (
         <div className="space-y-4 text-xl leading-normal">
           {npc.summary.split(/\n\s*\n/).map((paragraphe) => (
@@ -68,12 +71,12 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         {npc.personality?.length ? (
           <>
             <dt>Caractère</dt>
-            <dd>{npc.personality.join(', ')}</dd>
+            <dd>{npc.personality.map((trait, i) => (i ? minuscule(trait) : trait)).join(', ')}</dd>
           </>
         ) : null}
         {npc.firstAppearance?.location ? (
           <>
-            <dt>Où</dt>
+            <dt>Première rencontre</dt>
             <dd>{npc.firstAppearance.location}</dd>
           </>
         ) : null}
@@ -96,13 +99,13 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
       {npc.stats ? <Adversaires titre="En combat" liste={[{ nom: npc.name, ...npc.stats }]} /> : null}
 
-      <Liste title="Ce que ce PNJ veut" items={npc.goals} />
-      <Liste title="Secrets" items={npc.secrets} />
-      <Liste title="À la table" items={npc.useInPlay} />
-      <Liste title="Pour la suite" items={npc.hooks} />
+      <Liste title="Ses envies et ses craintes" items={npc.goals} />
+      <Liste title="Ses secrets" items={npc.secrets} />
+      <Liste title="Comment jouer ses scènes" items={npc.useInPlay} />
+      <Liste title="Ce qui peut arriver ensuite" items={npc.hooks} />
 
       {npc.connections?.length ? (
-        <BookSection title="Relations">
+        <BookSection title="Les gens de son entourage">
           <ul>
             {npc.connections.map((c) => (
               <li key={`${c.slug}:${c.relation}`}>

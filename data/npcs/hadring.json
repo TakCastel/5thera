@@ -10,16 +10,16 @@
     "act": "I",
     "location": "Puits-Maigre, la forge"
   },
-  "summary": "Hadring est le forgeron de Puits-Maigre, le village où les personnages se réfugient au scénario 3. S’ils veulent des armes, c’est chez lui qu’il faut aller.\n\nIl vient de Bordeciel, un pays froid du nord, où il vivait avec son petit frère. Ce frère priait Talos, un dieu que le Thalmor, le parti qui gouverne les Hauts-Elfes, a fait interdire. Un matin, des soldats sont venus chercher le garçon, et Hadring ne l’a jamais revu. Il est parti vivre le plus loin possible, et il est toujours en colère.",
-  "appearance": "C’est un Nordique immense, d’une quarantaine d’années. Il a des brûlures plein les bras, et sa barbe blonde est roussie d’un côté. Même en pleine chaleur, il garde sa chemise fermée jusqu’au cou. Il cache dessous une amulette de Talos.",
-  "voix": "Il dit un mot ou deux et il retourne à son enclume. Il ne devient bavard que si on lui parle de métal. « Mouais. » « Posez ça là. Non, à plat, vous allez me le tordre. »",
+  "summary": "Hadring est le forgeron de Puits-Maigre, le village où les personnages se réfugient au scénario 3. S’ils veulent des armes, c’est chez lui qu’il faut aller.\n\nIl vient de Bordeciel, un pays froid du nord, où il vivait avec son petit frère. Ce frère priait Talos, un dieu que le Thalmor, le parti qui gouverne les Hauts-Elfes, a fait interdire. Un matin, des soldats sont venus chercher le garçon, et Hadring ne l’a jamais revu. Il est parti vers le sud jusqu’à trouver un pays où ces soldats n’osent pas venir en plein jour, et il y répare des roues en attendant qu’ils viennent quand même.",
+  "appearance": "C’est un Nordique immense, d’une quarantaine d’années. Il a des brûlures plein les bras, et sa barbe blonde est roussie d’un côté. Même en pleine chaleur, il garde sa chemise fermée jusqu’au cou, parce qu’il cache dessous une amulette de Talos.",
+  "voix": "Il dit un mot ou deux et il retourne à son enclume. Il ne devient bavard que si on lui parle de métal. « Mouais. » « Posez ça là. Non, à plat, vous allez me le tordre. Elle vient d’où, cette lame ? »",
   "personality": [
     "Direct",
     "Protecteur avec ses voisins",
     "Colérique dès qu’on parle du Thalmor"
   ],
   "goals": [
-    "Il répare les roues et les outils du village, et il veut continuer à le faire tranquillement.",
+    "Il veut continuer à réparer tranquillement les roues et les outils du village.",
     "Il espère que le Thalmor ne viendra jamais ici.",
     "S’il croise ces soldats, il voudra venger son frère, même si le village doit en souffrir."
   ],
@@ -29,7 +29,7 @@
   ],
   "useInPlay": [
     "Il donne une arme et une armure légère à chaque personnage qui vient le voir. En échange, il demande quelques pièces, ou une demi-heure à tirer le soufflet de la forge. Si on lui apporte une cape elfique ou une lame du Thalmor, il donne de quoi s’armer à tout le groupe.",
-    "Les personnages ont peut-être le « dossier », des papiers volés au Thalmor. On y trouve une liste d’achats de vieilles pièces de machines. Si on la lui lit, Hadring reconnaît des pièces faites pour porter un poids énorme. Il en est sûr, quelqu’un construit une machine plus grande qu’un fort. Il a raison, mais ne dites pas aux joueurs ce que c’est."
+    "Les personnages ont peut-être le « dossier », des papiers volés au Thalmor. On y trouve une liste d’achats de vieilles pièces de machines. Si on la lui lit, Hadring pose son marteau et demande qu’on recommence. Il reconnaît des pièces faites pour porter un poids énorme, et il en est sûr, quelqu’un construit une machine plus grande qu’un fort. Il a raison, mais ne dites pas aux joueurs ce que c’est."
   ],
   "hooks": [
     "Il prend toutes les armes elfiques qu’on lui rapporte, et il veut qu’on lui raconte où on les a trouvées.",
@@ -49,7 +49,7 @@
     {
       "slug": "justiciar-larethil",
       "relation": "il la déteste sans la connaître",
-      "note": "Larethil est l’officière qui poursuit les personnages. Il ne l’a jamais rencontrée, mais elle est justicière du Thalmor, comme ceux qui ont pris son frère. Ça lui suffit."
+      "note": "Larethil est l’officière qui poursuit les personnages. Il ne l’a jamais rencontrée, mais elle est justicière du Thalmor, comme ceux qui ont pris son frère."
     }
   ],
   "tags": [

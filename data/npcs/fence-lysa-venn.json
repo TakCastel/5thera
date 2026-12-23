@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Grande ville (arrière du marché)"
   },
-  "summary": "Lysa vend de la vaisselle dans une ruelle de la grande ville. C’est ce qu’elle dit, en tout cas. Elle gagne surtout sa vie en rachetant à moitié prix des objets volés.\n\nUn espion, Vaelor, la paie aussi pour qu’elle lui décrive les voyageurs. Il travaille pour le Thalmor, le parti qui gouverne les Hauts-Elfes, et il cherche les personnages. Lysa a de plus en plus peur de lui. Elle voudrait bien arrêter, mais elle n’ose pas le lui dire.",
+  "summary": "Lysa vend de la vaisselle dans une ruelle de la grande ville, et si on lui apporte autre chose, elle tire le rideau. Elle gagne surtout sa vie en rachetant à moitié prix des objets volés.\n\nUn espion, Vaelor, la paie aussi pour qu’elle lui décrive les voyageurs. Il travaille pour le Thalmor, le parti qui gouverne les Hauts-Elfes, et il cherche les personnages. Au début, elle trouvait l’argent facile. Maintenant qu’elle a compris à quoi servent ses descriptions, elle a peur de lui et elle voudrait arrêter, mais elle n’ose pas le lui dire.",
   "appearance": "C’est une petite Bretonne rousse d’une quarantaine d’années, couverte de bagues, qui ne tient pas en place. Pendant qu’elle vous parle, ses yeux clairs surveillent la rue par-dessus votre épaule.",
   "voix": "Elle parle vite et elle appelle tout le monde « mon cœur ». Le premier prix qu’elle propose est toujours ridicule, et elle est la première étonnée quand on l’accepte. « Oh, mon cœur, à ce prix-là je ferme demain. Allez, montre voir le manche. »",
   "personality": [
@@ -21,30 +21,30 @@
   ],
   "goals": [
     "Elle veut gagner de l’argent sans se faire arrêter.",
-    "Elle aime que les gens lui doivent quelque chose. Ça la rassure.",
+    "Elle aime que les gens lui doivent quelque chose, parce que ça la rassure.",
     "Elle veut pouvoir s’enfuir à tout moment. Son sac est prêt et elle sait par où sortir."
   ],
   "secrets": [
     "Le Thalmor achète en grande quantité de vieilles pièces de machines fabriquées par les Dwemers, un peuple disparu. Lysa sait qui les achète en ville et à quelle adresse on les livre."
   ],
   "useInPlay": [
-    "Au scénario 4, le groupe peut lui vendre des objets ou lui acheter de l’équipement. Elle ne pose pas de questions, mais elle n’oublie jamais un visage.",
+    "Au scénario 4, le groupe peut lui vendre des objets ou lui acheter de l’équipement. Elle ne demande jamais d’où vient la marchandise, et elle retient tous les visages.",
     "À l’acte II, l’Attention est un compteur qui montre ce que le Thalmor sait du groupe. Quand elle arrive à 3, c’est que Lysa a parlé. Si les personnages l’apprennent, ils peuvent lui donner dix septims pour qu’elle mente. Elle décrit alors à Vaelor des gens qui ne leur ressemblent pas, et l’Attention baisse de 1."
   ],
   "hooks": [
-    "Si vous cherchez une petite aventure en plus, un paquet l’attend dans une réserve fermée à clé. Elle offre un bon prix à qui ira le chercher.",
-    "Il y a une porte cachée derrière un rideau de sa boutique. Des personnages poursuivis peuvent s’échapper par là, et elle leur demandera une pièce ensuite."
+    "Il y a une porte cachée derrière un rideau de sa boutique. Des personnages poursuivis peuvent s’échapper par là, et elle leur demandera une pièce ensuite.",
+    "Si vous cherchez une petite aventure en plus, un paquet l’attend dans une réserve fermée à clé. Elle offre un bon prix à qui ira le chercher."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
-      "relation": "il la paie pour des renseignements",
-      "note": "Elle lui décrit les gens qui passent dans sa boutique. Elle aimerait bien qu’il cesse de venir."
+      "relation": "il achète ses renseignements",
+      "note": "Elle lui décrit les gens qui passent dans sa boutique, et elle compte les jours entre ses visites."
     },
     {
       "slug": "bandit-captain-ronvek",
       "relation": "elle rachète ce qu’il vole",
-      "note": "Ronvek pille les campagnes avec sa bande. Elle ne lui a jamais demandé d’où venait sa marchandise."
+      "note": "Ronvek pille les campagnes avec sa bande. Elle ne lui a jamais demandé où il avait trouvé ses marmites."
     }
   ],
   "scenarios": [

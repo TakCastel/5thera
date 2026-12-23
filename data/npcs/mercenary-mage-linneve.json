@@ -11,16 +11,15 @@
     "act": "II",
     "location": "Le goulet, à la sortie de l’Airain creux"
   },
-  "summary": "Linneve est la mage d’une petite troupe de mercenaires. Elle étudiait la magie à Haltevoie, mais sa famille n’a plus pu payer. Elle s’est engagée pour une saison chez le capitaine Cassian Vel, et elle y est toujours.\n\nAu scénario 7, le Thalmor, le parti qui gouverne les Hauts-Elfes, paie la troupe pour prendre aux personnages ce qu’ils ont trouvé dans une ruine, l’Airain creux. Il y a dans leurs sacs un petit cristal bleu, en éthérium. Or Linneve a un don étrange. Quand elle est près d’un morceau d’éthérium, elle l’entend chanter.",
-  "appearance": "C’est une petite Bretonne pâle et cernée, qui n’a pas encore trente ans. Elle a les cheveux bruns coupés court. Elle porte une armure trop grande par-dessus une robe de voyage tachée. Elle penche souvent la tête sur le côté, comme si on l’appelait de loin.",
+  "summary": "Depuis l’enfance, Linneve entend parfois une note très basse que personne d’autre n’entend. On ne l’a jamais crue. Elle étudiait la magie à Haltevoie, mais sa famille n’a plus pu payer, alors elle s’est engagée pour une saison dans la troupe de mercenaires du capitaine Cassian Vel, et plusieurs années ont passé.\n\nCette note vient de l’éthérium, un cristal bleu presque introuvable, et les personnages en ont un morceau dans leurs sacs quand la troupe leur barre la route, au scénario 7. Le Thalmor, le parti qui gouverne les Hauts-Elfes, a payé pour qu’on le leur prenne. Tandis que Cassian négocie, Linneve entend d’où vient le chant et tourne la tête vers le bon sac.",
+  "appearance": "C’est une petite Bretonne pâle et cernée, qui n’a pas encore trente ans, aux cheveux bruns coupés court. Elle porte une armure trop grande par-dessus une robe de voyage tachée. Elle penche souvent la tête sur le côté pour écouter quelque chose.",
   "personality": [
-    "Discrète",
-    "Concentrée",
-    "Curieuse, même quand elle ne devrait pas"
+    "Discrète et concentrée",
+    "curieuse, même quand elle ne devrait pas"
   ],
   "goals": [
     "Elle veut toucher sa paie et finir ses études.",
-    "Depuis qu’elle est petite, elle entend parfois une note que personne d’autre n’entend. Elle voudrait savoir d’où elle vient."
+    "Elle voudrait savoir d’où vient la note qu’elle entend, et rencontrer enfin quelqu’un qui la croie."
   ],
   "secrets": [
     "Elle entend l’éthérium à moins de dix pas. Si les joueurs donnent un faux cristal à Cassian et gardent le vrai dans un sac, elle s’en aperçoit.",
@@ -28,7 +27,7 @@
   ],
   "useInPlay": [
     "Quand le groupe discute avec Cassian, elle regarde les sacs au lieu de regarder les gens. Dites-le aux joueurs et laissez-les se demander pourquoi.",
-    "Personne ne l’a jamais crue quand elle parlait de cette note. Si un personnage la croit et lui laisse tenir le cristal un moment, elle ne dira rien à Cassian.",
+    "Si un personnage la croit quand elle parle de sa note et lui laisse tenir le cristal un moment, elle ne dira rien à Cassian.",
     "En combat, elle reste loin et elle lance de la fumée. Si quelqu’un arrive jusqu’à elle, elle se rend."
   ],
   "hooks": [

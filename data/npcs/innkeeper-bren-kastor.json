@@ -10,8 +10,8 @@
     "act": "II",
     "location": "Grande ville (auberge de la Lanterne sourde)"
   },
-  "summary": "Bren tient l’auberge de la Lanterne sourde, dans la grande ville de l’acte II. Il l’a achetée il y a vingt ans, avec l’argent qu’on lui a donné quand il a quitté l’armée, et c’est toute sa vie. Il ne pose jamais de questions aux voyageurs.\n\nLes personnages peuvent loger chez lui dès le scénario 4. Au scénario 5, il a besoin d’eux. Quelqu’un vole ses clients pendant la nuit, les gens commencent à partir, et il voudrait savoir qui c’est.",
-  "appearance": "C’est un Impérial massif de presque soixante ans, avec une moustache grise et des taches de ragoût sur son tablier. Il a la tête d’un homme qui refait ses comptes tous les soirs.",
+  "summary": "Bren tient l’auberge de la Lanterne sourde, dans la grande ville de l’acte II. Il l’a achetée il y a vingt ans, avec l’argent qu’on lui a donné quand il a quitté l’armée, et c’est toute sa vie. Il ne pose jamais de questions aux voyageurs, et beaucoup reviennent pour ça.\n\nLes personnages peuvent loger chez lui dès le scénario 4. Au scénario 5, il a besoin d’eux. Quelqu’un vole ses clients pendant la nuit, les chambres se vident, et il voudrait savoir qui c’est avant de devoir fermer.",
+  "appearance": "C’est un Impérial massif de presque soixante ans, avec une moustache grise et des taches de ragoût sur son tablier. Il garde une ardoise à portée de main et il y refait ses comptes dès que la salle se calme.",
   "voix": "Il est bourru et il prend son temps. Quand il est gêné, il parle de nourriture. « Asseyez-vous donc, il reste du ragoût. Pour l’autre chose, on verra quand la salle sera vide. » Il ne crie que pour appeler Pip, son garçon de courses.",
   "personality": [
     "Pratique",
@@ -24,11 +24,12 @@
     "Il veut protéger ses habitués, et d’abord Pip."
   ],
   "secrets": [
-    "Il a découvert que quelqu’un paie pour savoir qui dort chez lui, et il n’a prévenu personne. Il se demande si les vols ont un rapport. Il a raison. Derrière tout ça, il y a le Thalmor, le parti qui gouverne les Hauts-Elfes, qui cherche les personnages.",
+    "Il a découvert que quelqu’un paie pour savoir qui dort chez lui, et il n’a prévenu personne. Il se demande si les vols ont un rapport, et il a raison. Derrière tout ça, il y a le Thalmor, le parti qui gouverne les Hauts-Elfes, qui cherche les personnages.",
     "Le matin, il trouve souvent sa porte de derrière ouverte, et il n’ose pas chercher pourquoi. La voleuse, Kesta Rook, dort juste à côté, dans une petite pièce cachée sous l’escalier."
   ],
   "useInPlay": [
-    "Au scénario 5, il offre la chambre, les repas et cinquante septims à qui trouvera le voleur. Il pose deux conditions : on lui dit le nom avant de le dire à qui que ce soit, et on n’amène pas la garde chez lui."
+    "Au scénario 5, il offre la chambre, les repas et cinquante septims à qui trouvera le voleur. Il pose deux conditions : on lui dit le nom avant de le dire à qui que ce soit, et on n’amène pas la garde chez lui.",
+    "S’il apprend que c’est Kesta, il ne se met pas en colère. Il reste un moment devant sa marmite, puis il remplit un bol et demande où il faut le porter."
   ],
   "hooks": [
     "Si les vols s’arrêtent sans que la garde s’en mêle, il garde au groupe une chambre secrète. Il ne l’écrit pas dans ses comptes, donc personne ne saura que les personnages dorment là.",

@@ -12,8 +12,8 @@
     "act": "II",
     "location": "Grande ville (librairie de textes rares)"
   },
-  "summary": "Nahla tient une minuscule librairie dans la grande ville de l’acte II. Quand elle l’a reprise, la boutique était ruinée, et elle ne l’a pas sauvée en vendant des livres. Des gens qui ne doivent pas être vus ensemble se retrouvent dans son arrière-boutique, et elle se fait payer pour ça.\n\nAu scénario 4, les personnages cherchent la seule personne en ville qui sache lire leur carte, et cette personne se cache. Nahla peut leur arranger un rendez-vous. Elle est de leur côté, mais elle leur demandera quand même quelque chose en échange.",
-  "appearance": "C’est une Rougegarde élégante d’une quarantaine d’années, un peu ronde, toujours habillée en bleu ou en vert foncé. Elle vient vers vous en souriant. Elle regarde vos chaussures, puis vos mains, pour deviner qui vous êtes, et elle vous propose du thé.",
+  "summary": "Nahla tient une minuscule librairie dans la grande ville de l’acte II. La boutique était ruinée quand elle l’a reprise, et les livres n’ont pas suffi à la sauver. Alors elle a rangé deux fauteuils dans l’arrière-boutique, et des gens qui ne doivent pas être vus ensemble viennent s’y parler. Elle fait du thé, elle n’écoute pas, et elle se fait payer.\n\nAu scénario 4, les personnages cherchent la seule personne en ville qui sache lire leur carte, et cette personne se cache. Nahla peut leur arranger un rendez-vous. Elle leur souhaite sincèrement de réussir, et elle leur demandera quand même quelque chose en échange.",
+  "appearance": "C’est une Rougegarde élégante d’une quarantaine d’années, un peu ronde, toujours habillée en bleu ou en vert foncé. Elle vient vers vous en souriant, elle regarde vos chaussures, puis vos mains, pour deviner qui vous êtes, et elle vous propose du thé.",
   "voix": "Elle est bavarde et chaleureuse quand on parle de livres. Quand on parle d’argent, elle donne son prix et elle attend. « Celui-là, vous pouvez le toucher, il est solide. Pour l’autre affaire, ce sera vingt. Oui, vingt, je sais. »",
   "personality": [
     "Polie",
@@ -23,7 +23,7 @@
   "goals": [
     "Elle ne veut pas d’ennuis chez elle, ni avec la garde de la ville, ni avec des étrangers.",
     "Elle essaie de rester en bons termes avec tous ceux qui pourraient lui rendre service un jour.",
-    "Elle voudrait gagner assez d’argent pour ne plus vendre que des livres."
+    "Elle voudrait gagner assez d’argent pour fermer l’arrière-boutique et ne plus vendre que des livres."
   ],
   "secrets": [
     "L’an dernier, elle a loué son arrière-boutique à des « collectionneurs » étrangers. Elle a compris trop tard qu’ils travaillaient pour le Thalmor, le parti qui gouverne les Hauts-Elfes. Elle en a honte et elle n’en parle à personne.",
@@ -31,17 +31,17 @@
   ],
   "useInPlay": [
     "La personne qui sait lire la carte est Celinne Fairmont si vous jouez à Haltevoie, et Salim Jarin si vous jouez à Sentinelle. Dans les deux cas, il faut passer par Nahla pour la voir. Elle demande un service ou vingt septims, la monnaie de l’Empire.",
-    "Le Thalmor peut arrêter Celinne ou Salim au cours de l’acte II. Si ça arrive, Nahla prend sa place jusqu’au scénario 8. Si Salim cachait des papiers du groupe dans un chargement de sel, elle les a récupérés à temps et elle les rend. Elle prête aussi un vieux relevé de mines, qui donne +2 à un seul jet de Savoir dans l’Airain creux, la ruine du scénario 6."
+    "Le service, au scénario 4, est de récupérer un livre. Elle a prêté un vieux relevé de mines à une jeune apprentie, Sera Linne. Depuis, le Thalmor est venu le réclamer et Nahla a juré qu’elle ne l’avait jamais eu. Son nom est écrit dedans, donc elle veut que le groupe le lui rapporte vite.",
+    "Le Thalmor peut arrêter Celinne ou Salim au cours de l’acte II. Si ça arrive, Nahla prend sa place jusqu’au scénario 8. Si Salim cachait des papiers du groupe dans un chargement de sel, elle les a récupérés à temps et elle les rend. Elle prête aussi son relevé de mines, qui donne +2 à un seul jet de Savoir dans l’Airain creux, la ruine du scénario 6."
   ],
   "hooks": [
-    "Voici le service qu’elle demande au scénario 4. Elle a prêté son relevé de mines à une jeune apprentie, Sera Linne. Depuis, le Thalmor est venu le réclamer, et Nahla a juré qu’elle ne l’avait jamais eu. Mais son nom est écrit dedans, donc elle veut que le groupe le lui rapporte vite.",
     "Elle sait que Lysa Venn, une femme qui rachète des objets volés, décrit les voyageurs au Thalmor. Pour vingt septims, elle le dit aux personnages."
   ],
   "connections": [
     {
       "slug": "factor-salim-jarin",
       "relation": "ils font des affaires ensemble",
-      "note": "À Sentinelle, ils se rendent service. Elle lui donne des noms, et il lui dit par où passent les marchandises."
+      "note": "À Sentinelle, elle lui donne des noms, et il lui dit par où passent les marchandises."
     },
     {
       "slug": "archivist-celinne-fairmont",
@@ -51,7 +51,7 @@
     {
       "slug": "tavern-runner-pip",
       "relation": "il porte ses messages",
-      "note": "Pip est le garçon de courses de l’auberge. Il jure qu’il ne lit pas ce qu’il transporte."
+      "note": "Pip est le garçon de courses de l’auberge. Il jure qu’il ne lit pas ce qu’il transporte, et elle a pris l’habitude d’écrire en sachant qu’il le lira."
     },
     {
       "slug": "apprentice-sera-linne",

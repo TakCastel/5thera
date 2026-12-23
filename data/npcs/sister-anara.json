@@ -11,13 +11,12 @@
     "act": "I",
     "location": "Puits-Maigre, le sanctuaire de Mara"
   },
-  "summary": "Anara est la guérisseuse de Puits-Maigre, le village où les personnages se réfugient au scénario 3. Elle est aussi prêtresse de Mara, la déesse de la compassion. Elle a quatre lits de paille dans un petit sanctuaire creusé dans la roche. Elle y soigne tout le monde, et elle ne demande jamais ce que vous avez fait.\n\nC’est sa mère qui lui a appris le métier, en soignant les blessés de la guerre. Anara a d’abord travaillé dans un grand temple de Cyrodiil, où elle a vu mourir trop de jeunes gens. Elle a demandé qu’on l’envoie le plus loin possible, et on l’a envoyée ici.",
-  "appearance": "C’est une petite Impériale ronde d’une soixantaine d’années. Elle a les cheveux gris coupés court et les manches roulées au-dessus du coude. Elle a de bonnes joues et les yeux très cernés. Sa hanche lui fait mal, mais elle marche vite quand même.",
+  "summary": "Sœur Anara a appris le métier de guérisseuse auprès de sa mère, qui soignait les blessés de la guerre. Elle a ensuite travaillé dans un grand temple de Cyrodiil, où elle a vu mourir trop de jeunes gens. Un jour, elle a demandé qu’on l’envoie le plus loin possible, et on l’a envoyée à Puits-Maigre, le village de Lenclume où les personnages se réfugient au scénario 3.\n\nElle y sert Mara, la déesse de l’amour et de la compassion, devant qui les amoureux de Tamriel viennent se marier. Son sanctuaire est creusé dans la roche, avec quatre lits de paille où elle soigne tout le monde sans demander ce qu’on a fait. Elle voudrait seulement savoir ce que les personnages comptent faire de leur liberté, et leur réponse décidera de ce qu’elle leur montre.",
+  "appearance": "C’est une petite Impériale ronde d’une soixantaine d’années, aux cheveux gris coupés court, les manches roulées au-dessus du coude. Elle a de bonnes joues et les yeux très cernés. Sa hanche lui fait mal, mais elle marche vite quand même.",
   "voix": "Elle bavarde pour que ses malades pensent à autre chose. Puis elle pose une question sérieuse et elle attend la réponse. « Ne regardez pas, regardez plutôt la fenêtre. Vous avez de la famille ? » « Je vous écoute, prenez votre temps. »",
   "personality": [
-    "Compatissante",
-    "Observatrice",
-    "Très stricte sur une règle : on laisse ses armes à l’entrée"
+    "Compatissante et observatrice",
+    "très stricte sur une règle, on laisse ses armes à l’entrée"
   ],
   "goals": [
     "Elle veut garder ses malades en vie. En ce moment, elle s’inquiète pour deux caravaniers qui ont une forte fièvre.",
@@ -33,7 +32,7 @@
   ],
   "hooks": [
     "Quand le groupe repart, elle peut lui confier des remèdes, ou une lettre pour le temple de la prochaine ville.",
-    "Un de ses malades a déchargé des caisses marquées de trois plumes autour d’un œil. C’est la marque secrète du Thalmor. La fièvre le fait délirer et il en parle sans arrêt, donc un personnage peut l’entendre."
+    "Un de ses malades a déchargé des caisses marquées de trois plumes autour d’un œil, la marque secrète du Thalmor. La fièvre le fait délirer et il en parle sans arrêt, donc un personnage peut l’entendre."
   ],
   "connections": [
     {

@@ -11,22 +11,21 @@
     "act": "II",
     "location": "L’auberge de la Lanterne sourde, dans la grande ville de l’acte II"
   },
-  "summary": "Kesta a vingt-deux ans et elle vole parce qu’on l’y oblige. Son père est mort en laissant beaucoup de dettes. Le Thalmor, le parti qui gouverne les Hauts-Elfes, les a rachetées, et elle doit maintenant travailler pour lui.\n\nElle vit cachée dans l’auberge de la Lanterne sourde. La nuit, elle fouille les bagages des voyageurs pour trouver des papiers importants, et elle prend aussi leur argent, pour qu’on croie à de simples vols. Au scénario 5, l’aubergiste Bren demande aux personnages de découvrir qui vole ses clients.",
+  "summary": "Kesta a vingt-deux ans, et son père est mort en lui laissant beaucoup de dettes. Le Thalmor, le parti qui gouverne les Hauts-Elfes, les a rachetées. Depuis, elle vole pour lui. Elle vit cachée sous l’escalier de l’auberge de la Lanterne sourde, et la nuit elle fouille les bagages des voyageurs pour trouver des papiers importants. Elle prend aussi leur argent, pour qu’on croie à de simples vols.\n\nAu scénario 5, l’aubergiste Bren demande aux personnages de découvrir qui vole ses clients. Ils cherchent un voleur, et ils vont tomber sur une fille terrifiée qui leur racontera presque tout, à condition qu’ils ne la coincent pas dans son réduit.",
   "appearance": "C’est une Bretonne menue et pâle, aux ongles cassés, qui garde sa capuche même à table. Ses vêtements sont trop légers pour la saison et elle ne tient pas en place. Une broche de verre terni ferme son col. Elle est magique : dès qu’on tourne la tête, on oublie le visage de Kesta.",
-  "voix": "Au début, elle est agressive. Ensuite, elle parle trop vite et trop bas. « Je sais rien, moi. Demandez à quelqu’un d’autre. » Si on ne la bouscule pas, elle raconte presque tout, et on voit que ça la soulage.",
+  "voix": "Au début, elle est agressive. Ensuite, elle parle trop vite et trop bas, et on voit que ça la soulage. « Je sais rien, moi. Demandez à quelqu’un d’autre. »",
   "personality": [
-    "Maligne",
-    "Terrifiée",
-    "Sur la défensive"
+    "Maligne, et toujours sur la défensive",
+    "terrifiée par ceux qui la font travailler"
   ],
   "goals": [
     "Elle veut finir de payer la dette de son père, même si elle n’y croit plus vraiment.",
-    "Elle veut quitter la ville à temps. Elle sait que ces gens la tueront quand ils n’auront plus besoin d’elle."
+    "Elle veut quitter la ville à temps, parce qu’elle sait que ces gens la tueront quand ils n’auront plus besoin d’elle."
   ],
   "secrets": [
-    "Elle travaille pour Syllandil, un inquisiteur du Thalmor. Il cherche trois feuilles volées, qu’on appelle « le dossier », et les gens qui les ont lues. Ce sont les personnages. Elle doit lui signaler tous ceux qui parlent d’Ammar al-Rihad, l’homme qui a volé ces feuilles, ou des Dwemers, le peuple disparu dont parle le dossier.",
+    "Elle travaille pour Syllandil, un inquisiteur du Thalmor. Il cherche trois feuilles volées, qu’on appelle « le dossier », et les gens qui les ont lues, c’est-à-dire les personnages. Elle doit lui signaler tous ceux qui parlent d’Ammar al-Rihad, l’homme qui a volé ces feuilles, ou des Dwemers, le peuple disparu dont parle le dossier.",
     "C’est Syllandil qui lui a prêté la broche. Elle compte bien la garder.",
-    "Elle a volé une page à Syllandil. Cette page explique comment trouver l’Airain creux, la ruine que cherche le groupe. Kesta la cache là où elle dort, dans l’auberge, et elle espère s’en servir un jour contre lui."
+    "Elle a volé une page à Syllandil. Cette page explique comment trouver l’Airain creux, la ruine que cherche le groupe. Kesta la cache sous sa couverture, et elle espère s’en servir un jour contre lui."
   ],
   "useInPlay": [
     "Si les joueurs lui parlent doucement et laissent la porte libre, elle reste. S’ils essaient de l’attraper, elle s’enfuit par les toits.",
@@ -40,7 +39,7 @@
     {
       "slug": "innkeeper-bren-kastor",
       "relation": "l’aubergiste qu’elle vole",
-      "note": "Il lui offre la soupe tous les soirs, et elle s’en veut."
+      "note": "Il lui offre la soupe tous les soirs, et elle s’en veut. À cause de la broche, il est incapable de dire à quoi elle ressemble."
     },
     {
       "slug": "inquisitor-syllandil",

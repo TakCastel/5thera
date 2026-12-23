@@ -10,26 +10,25 @@
     "act": "I",
     "location": "Fort Brisegrès, la salle des casiers"
   },
-  "summary": "Elyndor est un espion du Thalmor, le parti qui gouverne les Hauts-Elfes. On l’envoie quand il faut entrer quelque part sans se battre. Il a fait du théâtre dans sa jeunesse, et il adore toujours se déguiser.\n\nAu scénario 1, pendant que ses collègues attaquent Fort Brisegrès, la prison où sont enfermés les personnages, il doit y retrouver « le dossier ». Ce sont trois feuilles volées qui révèlent un secret de son camp. On lui a interdit de les lire, et il n’a aucune envie de mourir pour elles.",
-  "appearance": "C’est un jeune Haut-Elfe, petit pour son peuple. Il cache une armure légère sous une cape de marchand un peu usée. Il sourit facilement et il a un visage aimable, qu’on oublie dès qu’il a tourné le coin de la rue.",
-  "voix": "Il parle bas et avec bonne humeur. Plus il a peur, plus il bavarde. « Attendez, attendez. On peut sûrement s’entendre. » « Merci, c’est très gentil à vous. »",
+  "summary": "Elyndor a fait du théâtre dans sa jeunesse, et la scène lui manque. Il est devenu espion pour le Thalmor, le parti qui gouverne les Hauts-Elfes, et on l’envoie quand il faut entrer quelque part sans se battre. Un déguisement réussi lui fait autant plaisir qu’une salle pleine.\n\nAu scénario 1, ses compagnons attaquent Fort Brisegrès, la prison où sont enfermés les personnages. Pendant ce temps, il doit y retrouver « le dossier », trois feuilles volées qui révèlent un secret de son camp. On lui a interdit de les lire, et il n’a aucune envie de mourir pour elles. S’il tombe sur le groupe, il cherchera donc un arrangement.",
+  "appearance": "C’est un jeune Haut-Elfe, petit pour son peuple, qui cache une armure légère sous une cape de marchand un peu usée. Il a un sourire facile et un visage aimable dont on a du mal à se souvenir une heure après.",
+  "voix": "Il parle bas et avec bonne humeur, et il bavarde de plus en plus à mesure qu’il a peur. « Attendez, attendez. On peut sûrement s’entendre. » « Merci, c’est très gentil à vous. »",
   "personality": [
-    "Méthodique",
-    "Ironique",
-    "Patient"
+    "Méthodique et patient",
+    "moqueur, surtout quand il se croit en sécurité"
   ],
   "goals": [
-    "Il doit rapporter le dossier à Larethil, l’officière qui commande l’attaque, avec son cachet de cire intact. Il ne sait pas qu’une prisonnière, S’rifa, l’a déjà ouvert puis recollé trois semaines plus tôt.",
+    "Il doit rapporter le dossier à Larethil, l’officière qui commande l’attaque, avec son cachet de cire intact. Il ne sait pas qu’une contrebandière, S’rifa, l’a déjà ouvert puis recollé trois semaines plus tôt.",
     "Il ne veut pas qu’on se souvienne de son visage. Un espion que tout le monde reconnaît ne trouve plus de travail."
   ],
   "secrets": [
     "Un mois avant l’attaque, il s’est déguisé en marchand et il a acheté un plan du fort au gardien Brolin. Le plan montre un passage secret dans les murs, et c’est par là qu’il arrive jusqu’aux casiers des prisonniers.",
-    "On lui a répété de ne jamais ouvrir le dossier. Depuis, il en meurt d’envie.",
+    "On lui a tellement répété de ne jamais ouvrir le dossier qu’il en meurt d’envie.",
     "Il a sur lui une liste de marchands de Haltevoie et de Sentinelle, les deux grandes villes de l’acte II. Ils vendent au Thalmor des morceaux de machines fabriquées par les Dwemers, un peuple disparu."
   ],
   "useInPlay": [
-    "S’il est seul contre plusieurs personnages, il propose un marché. Il tient toujours parole. Mais pendant qu’il discute, il retient leurs visages.",
-    "Au scénario 1, il laisse peut-être partir les personnages en échange du dossier. Dans ce cas, il le cache à Larethil. Il veut les rattraper au scénario 3, avant qu’elle l’apprenne.",
+    "S’il est seul contre plusieurs personnages, il propose un marché. Il tient toujours parole, mais pendant qu’il discute, il retient leurs visages.",
+    "Au scénario 1, il laisse peut-être partir les personnages en échange du dossier. Dans ce cas, il le cache à Larethil, et il veut les rattraper au scénario 3 avant qu’elle l’apprenne.",
     "Au scénario 3, il arrive au village de Puits-Maigre déguisé en marchand de tissu, et il s’amuse beaucoup. Il a seulement oublié d’emporter du tissu. Un joueur qui regarde ses sacoches peut le remarquer."
   ],
   "hooks": [

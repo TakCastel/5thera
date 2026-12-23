@@ -18,122 +18,85 @@ export default function Page() {
     <ScenarioPage id="act-i/the-pursuit">
       <BookSection title="L’essentiel">
         <p>
-          Cette séance est une longue course dans la nuit. Les personnages viennent de s’évader de Fort Brisegrès, une prison de montagne. Des soldats hauts-elfes ont attaqué le fort avec l’ordre de ne laisser aucun témoin, et leurs torches descendent maintenant la pente derrière les évadés.
+          Au pied de la montagne commence Lenclume, le pays des Rougegardes. Il y a une soixantaine d’années, quand l’Empire a signé la paix avec les Hauts-Elfes, ce peuple l’a refusée. Il a continué la guerre tout seul, pendant cinq ans, et il a chassé les Hauts-Elfes de ses terres. Depuis, un soldat elfe surpris là-bas en plein jour a peu de chances d’en revenir.
         </p>
         <p>
-          Il reste quatre heures de nuit. En bas, il y a la frontière d’un autre pays, Lenclume, où les Hauts-Elfes sont détestés. Les soldats peuvent s’y glisser dans le noir, mais ils devront faire demi-tour au lever du soleil. Le groupe doit donc leur échapper jusqu’au matin, puis marcher jusqu’à Puits-Maigre, le premier village de l’autre côté.
+          Cette nuit, vos joueurs courent vers ce pays. Ils viennent de s’évader de Fort Brisegrès, une prison impériale attaquée par des soldats hauts-elfes qui ont ordre de tuer tous les témoins. Leurs poursuivants oseront passer la frontière dans le noir, mais ils devront repartir avant le lever du soleil. Le groupe a donc quatre heures à tenir, puis une petite marche jusqu’à Puits-Maigre, le premier village de l’autre côté. Dites-le vite à vos joueurs, ils chercheront des ruses au lieu de chercher la bagarre.
         </p>
         <p>
-          En chemin, les personnages vont trouver Fenn, un soldat de dix-sept ans qui s’est enfui du fort et qui s’est démis la cheville. S’ils l’aident, ils risquent de perdre du temps. S’ils le laissent là, les soldats le trouveront.
-        </p>
-        <p>
-          Si la fuite tourne mal, la campagne ne s’arrête pas. Les personnages sont capturés, ils perdent le dossier s’ils l’avaient, et ils s’évadent juste avant l’aube.
-        </p>
-      </BookSection>
-
-      <BookSection title="Qui poursuit le groupe">
-        <p>
-          Les soldats obéissent à <Pnj slug="justiciar-larethil">Larethil</Pnj>, une Haute-Elfe très polie et très dangereuse, qui commandait l’attaque du fort. Elle est justicière du Thalmor, le parti qui gouverne les Hauts-Elfes.
-        </p>
-        <p>
-          Elle cherchait trois feuilles rangées dans un étui en cuir, qu’on appelle « le dossier ». Elles prouvent que le Thalmor achète en secret de vieilles machines, et un prisonnier du fort, <Pnj slug="ammar-al-rihad">Ammar</Pnj>, les avait volées. Selon ce qui s’est passé au scénario 1, c’est le groupe ou Larethil qui a maintenant le dossier.
-        </p>
-        <p>
-          Dans les deux cas, elle veut attraper les évadés vivants, pour savoir ce qu’ils ont lu et à qui ils en ont parlé. Après, elle les fera taire pour de bon.
+          En chemin, ils découvriront Fenn, un soldat blessé de dix-sept ans, et ils devront choisir s’ils l’emmènent. S’ils se font prendre, la campagne continue : ils perdent leurs papiers, et vous jouez leur évasion à l’aube.
         </p>
 
-        <BookHeading>Pourquoi elle s’arrêtera au matin</BookHeading>
+        <BookHeading>La route de cette nuit</BookHeading>
         <p>
-          Les habitants de Lenclume, les Rougegardes, ont fait la guerre aux Hauts-Elfes pour les chasser de chez eux. Un soldat du Thalmor qui s’y promènerait en plein jour se ferait tuer. La nuit, Larethil prend le risque, mais elle sera repartie avant que le premier berger se lève.
-        </p>
-        <p>
-          Dites-le tôt aux joueurs, parce que ça change leur façon de jouer. Personne ne leur demande de battre les soldats, il suffit de tenir jusqu’au matin.
-        </p>
-
-        <BookHeading>Le chemin jusqu’au village</BookHeading>
-        <p>
-          Le groupe descend toute la nuit vers l’ouest. Il arrive d’abord à la frontière, marquée par une rangée de pierres peintes en rouge, puis il traverse un grand champ de hautes herbes.
-        </p>
-        <p>
-          Ensuite, une longue falaise lui barre la route. À pied, on ne peut la franchir qu’à un seul endroit, un couloir étroit entre les rochers, qu’on appelle le goulet. De l’autre côté, un creux dans le terrain permet d’attendre le jour à l’abri du vent. Le village est une petite heure plus bas.
+          Le groupe descend vers l’ouest. Il lui faut deux heures pour atteindre la frontière, une rangée de pierres rouges, et une de plus pour traverser un champ de hautes herbes. Une longue falaise barre ensuite l’horizon. À pied, on ne la franchit que par un couloir étroit, le goulet, et derrière, on peut attendre le jour dans un creux abrité du vent.
         </p>
         <Plan id="act-i/the-pursuit" cle="collines" />
       </BookSection>
 
-      <BookSection title="Avant de partir">
+      <BookSection title="Larethil les veut vivants">
         <p>
-          Reprenez ce que vous avez noté à la fin du scénario 1. Vous devez savoir qui marche avec le groupe, qui lui en veut, et où est le dossier.
+          La poursuite est menée par <Pnj slug="justiciar-larethil">Larethil</Pnj>, la Haute-Elfe calme et polie qui commandait l’attaque. Elle est justicière du Thalmor, le parti au pouvoir chez les Hauts-Elfes. Elle venait reprendre « le dossier », trois feuilles dans un étui de cuir, qui prouvent que le Thalmor achète en secret de très vieilles machines. <Pnj slug="ammar-al-rihad">Ammar</Pnj>, un comptable, les avait volées pour prévenir l’Empire, et l’Empire l’avait emprisonné pour étouffer l’affaire.
+        </p>
+        <p>
+          Relisez vos notes du scénario 1 : le dossier est soit chez les personnages, soit chez elle. Dans les deux cas, elle a changé d’avis sur les témoins. Avant de les tuer, elle veut savoir ce qu’ils ont lu et à qui ils en ont parlé, et ses soldats ont l’ordre de les capturer.
         </p>
 
-        <BookHeading>Qui marche avec le groupe</BookHeading>
+        <BookHeading>Les compagnons du groupe</BookHeading>
         <p>
-          <Pnj slug="srifa">S’rifa</Pnj> est une contrebandière khajiite, donc une femme-chat, qui était dans la cellule d’en face. Elle dit « S’rifa » au lieu de dire « je ». Pendant l’attaque, sa grille est tombée, et elle a proposé aux personnages d’ouvrir la leur s’ils l’emmenaient. S’ils ont accepté, elle est là. Elle est passée des dizaines de fois dans ces collines avec sa marchandise sur le dos, alors elle peut les guider. Une seule fois dans la nuit, quand les joueurs le demandent, ses conseils donnent +2 à un jet.
+          <Pnj slug="srifa">S’rifa</Pnj> est là si les personnages l’ont emmenée. Cette contrebandière khajiite, du peuple des hommes-chats, était leur voisine de cachot. Elle dit « S’rifa » au lieu de « je », et elle connaît ces collines pour les avoir traversées cent fois de nuit, sa marchandise sur le dos.
         </p>
         <p>
-          Ammar est là si les personnages l’ont sauvé dans la cour du fort. Il a deux côtes cassées et il faut le soutenir pour qu’il avance. Il ne veut pas qu’on le porte, et il s’excuse chaque fois qu’il trébuche.
+          Ammar est là s’ils l’ont sauvé dans la cour. Il a deux côtes cassées et marche appuyé sur quelqu’un. Il ne veut pas être porté, et il demande pardon chaque fois qu’il trébuche.
         </p>
         <Autrement titre="Si le gardien Brolin ou le soldat Quintus sont sortis avec le groupe">
-          <p>
-            Brolin gardait les cachots du fort, et Quintus est le jeune soldat qui était coincé sous une poutre. Ils quittent le groupe tout de suite. Quintus a la jambe abîmée et sa famille habite dans la vallée, du côté de l’Empire. Brolin propose de le raccompagner, surtout pour ne pas passer la nuit à côté de S’rifa, qu’il a fait mettre en prison. Les elfes cherchent vers l’ouest et ne les trouveront pas.
-          </p>
+        <p>
+          Ils s’en vont dès le début de la nuit. Quintus, le jeune soldat coincé sous la poutre, boite et veut rentrer chez ses parents, dans la vallée, du côté de l’Empire. Brolin, le gardien des cachots, se propose aussitôt pour l’accompagner, trop content de s’éloigner de S’rifa, qu’il a dénoncée. S’il est seul, il prend le même chemin. Les elfes ne fouillent pas la vallée, et tous deux s’en sortent.
+        </p>
         </Autrement>
-
-        <BookHeading>Ce qui les ralentit</BookHeading>
-        <p>
-          Demandez aux joueurs si certains ont encore leurs fers de prisonnier aux poignets. S’rifa peut les ouvrir avec son épingle, mais il lui faut dix minutes par personne, et les soldats arrivent. Elle le fera au matin, sauf si le groupe trouve une clé avant.
-        </p>
-        <p>
-          Un personnage qui porte des fers ou qui soutient Ammar a -2 à ses jets d’Athlétisme. Quand tout le monde court ensemble, le groupe va à la vitesse du plus lent : si un seul personnage est gêné, le jet se fait avec -2, même si c’est un autre qui lance le dé. On ne retire jamais plus de 2.
-        </p>
-
-        <BookHeading>Les coups de sifflet</BookHeading>
-        <p>
-          Les elfes ne crient pas. Pour se parler de loin, ils donnent de petits coups de sifflet. Faites-les entendre dès le début, puis toute la nuit, un peu plus près ou un peu plus loin selon ce qui se passe. Au bout d’une heure, vos joueurs tendront l’oreille tout seuls.
-        </p>
-
-        <RuleBox title="La Distance entre le groupe et les soldats" label="Règle">
-          <p>
-            La Distance est un chiffre de 0 à 5 qui montre l’avance du groupe sur les soldats. Plus elle est haute, mieux c’est. Écrivez-la en gros sur une feuille au milieu de la table.
-          </p>
-          <p>
-            <strong>Au départ,</strong> elle dépend de la sortie choisie à la fin du scénario 1. Elle vaut 2 si le groupe est passé par les remparts, et 3 s’il est passé par l’égout ou par la porte du nord. Ajoutez 1 si le capitaine Varo, qui commandait le fort, est devenu leur allié, parce qu’il a envoyé ses hommes chercher au mauvais endroit.
-          </p>
-          <p>
-            <strong>Pour les jets,</strong> un seul personnage lance le dé au nom de tout le monde. Pour un jet de groupe, au contraire, chacun lance le dé, et ça marche si au moins la moitié des joueurs réussissent, ou ratent de 4 points ou moins.
-          </p>
-          <p>
-            <strong>S’il manque 4 points ou moins,</strong> le groupe s’en sort comme si c’était réussi, mais la Distance ne bouge pas. Ajoutez un petit ennui, comme une botte perdue dans la boue. S’il manque 5 points ou plus, appliquez ce qui est écrit après « Raté ».
-          </p>
-          <p>
-            <strong>Avant le goulet,</strong> la Distance ne peut pas dépasser 4. Si elle devait monter plus haut, chacun regagne 1d6 de Santé à la place.
-          </p>
-          <p>
-            <strong>À 0,</strong> les soldats rattrapent le groupe. Passez tout de suite à « La patrouille rattrape le groupe ». Lisez cette scène avant la partie, parce qu’elle peut tomber n’importe quand.
-          </p>
-        </RuleBox>
       </BookSection>
 
-      <BookSection title="Trois chemins pour descendre">
+      <BookSection title="Trois chemins vers la frontière">
         <p>
-          Des soldats sortent du fort avec des torches, et le groupe quitte ses rochers en courant. Un peu plus bas, il doit choisir par où descendre jusqu’à la frontière.
+          Vous reprenez à l’instant où le scénario 1 s’est arrêté, derrière les rochers. Pendant toute la séance, les elfes s’appellent et se répondent au sifflet. Rapprochez ces sifflets quand le groupe perd du terrain, éloignez-les quand il en gagne, et vos joueurs finiront par se taire pour les écouter.
         </p>
         <ALire>
-          <p>
-            Vous dévalez la pente dans la boue et vous vous arrêtez quand vos côtes n’en peuvent plus. La pluie a cessé. Là-haut, le fort brûle encore, et le bas des nuages est orange, comme si le soleil s’était trompé d’heure. Une longue ligne de torches descend vers vous.
-          </p>
-          <p>
-            En bas, il fait presque noir. Sur la gauche, vous devinez une crête de pierre. Juste en dessous, au milieu, il y a une ravine pleine de ronces. À droite, une bande de sable clair part dans la nuit. C’est sans doute une rivière à sec.
-          </p>
+        <p>
+          Les torches descendent la pente en file. Derrière elles, le fort brûle toujours, et la lueur de l’incendie s’étale sous les nuages jusqu’au-dessus de vos têtes. La pluie a cessé. Un coup de sifflet claque dans le noir, un autre lui répond, plus près, et la file de torches se sépare en trois.
+        </p>
+        <p>
+          De votre rocher, vous voyez trois chemins vers le bas. À gauche, une crête de pierre nue se découpe sur le ciel orange. Au milieu, une ravine pleine de ronces s’enfonce entre deux talus. À droite, une rivière à sec déroule une bande de sable clair dans la nuit. Des cailloux roulent déjà au-dessus de vous.
+        </p>
         </ALire>
         <Plan id="act-i/the-pursuit" cle="chemins" />
         <p>
-          Si S’rifa est là, elle s’accroupit et montre les chemins du doigt. Elle a peur et elle voudrait qu’ils se décident vite. Si elle n’est pas là, décrivez vous-même les trois chemins aux joueurs.
+          Si S’rifa est là, elle s’accroupit et montre les trois chemins du doigt. Elle voudrait être déjà partie.
         </p>
         <p>
-          « La crête, on y va vite, mais on vous verra de partout. La ravine, personne ne vous voit, mais il y a des épines jusque-là. » Elle pose la main sur son ventre. « La rivière, c’est plat, c’est facile, mais ça fait tout le tour. Alors ? Vite, s’il vous plaît. S’rifa entend déjà les sifflets. »
+          « Par la crête, on va vite, et on nous voit de partout. Par la ravine, on ne nous voit pas, mais il y a des épines jusque-là. » Elle pose la main sur son ventre. « Par la rivière, c’est plat, et ça fait tout le tour. Alors ? Vite, s’il vous plaît. »
         </p>
         <p>
-          Si le groupe a volé la carte des collines dans le bureau du capitaine Varo, elle lui donne +2 à ce jet. Ce bonus ne s’ajoute pas à celui de S’rifa, alors conseillez aux joueurs de garder le sien pour plus tard.
+          Si on lui demande son avis, elle regarde les épaules des personnages l’une après l’autre. « La ravine. Mais S’rifa, elle passe entre les ronces. Vous, elle ne sait pas. »
+        </p>
+        <p>
+          Sans elle, annoncez vous-même les avantages et les dangers de chaque chemin.
+        </p>
+        <RuleBox title="La Distance" label="Règle">
+        <p>
+          La Distance mesure l’avance du groupe, de 0 à 5. Écrivez-la en gros sur une feuille, au milieu de la table, et corrigez-la devant tout le monde.
+        </p>
+        <p>
+          <strong>Départ.</strong> 2 après une sortie par les remparts, 3 par l’égout ou la porte du nord. Ajoutez 1 si le capitaine Varo, le commandant du fort, est un allié : il a lancé ses hommes sur une fausse piste.
+        </p>
+        <p>
+          <strong>Les jets.</strong> Un joueur lance le dé pour tout le groupe. S’il manque 5 points ou plus, lisez « Raté ». S’il en manque moins, le groupe passe quand même, mais la Distance ne bouge pas et vous ajoutez un petit ennui, comme une botte perdue dans la boue.
+        </p>
+        <p>
+          <strong>Les limites.</strong> Jusqu’au goulet, elle plafonne à 4, et chaque point en trop rend 1d6 de Santé à chacun. Si elle tombe à 0, jouez aussitôt « Les soldats les rattrapent ». Lisez cette scène avant la séance.
+        </p>
+        </RuleBox>
+        <p>
+          Trois choses comptent dans ce premier jet et dans les suivants. S’rifa peut donner +2 à un jet, une seule fois dans la nuit, si les joueurs le lui demandent. La carte des collines, volée chez Varo, donne +2 ici, sans se cumuler avec S’rifa. Enfin, le groupe a -2 en Athlétisme dès qu’un des siens porte encore ses fers ou soutient Ammar, et jamais plus de -2 en tout. S’rifa sait ouvrir les fers avec son épingle, mais il lui faudrait dix minutes par personne.
         </p>
         <Choix
           titre="Un seul chemin à prendre"
@@ -141,225 +104,238 @@ export default function Page() {
             {
               quoi: 'Courir sur la crête',
               test: 'Athlétisme DD 12',
-              suite: 'Le groupe va vite et la Distance monte de 2. Mais les soldats ont aperçu des silhouettes sur le ciel, et il sera un peu plus dur de se cacher tout à l’heure, dans les hautes herbes.',
-              rate: 'les soldats les voient, et une flèche touche le dernier de la file. Il reçoit 1d8 dégâts et la Distance baisse de 1. Là aussi, il sera plus dur de se cacher tout à l’heure.'
+              suite: 'La pierre est sèche et le groupe file : +2 en Distance. Mais les soldats ont vu des silhouettes passer devant le ciel orange. Ils sauront où fouiller, et se cacher dans les hautes herbes sera plus difficile (DD 13 au lieu de 12).',
+              rate: 'une flèche touche le dernier de la file, qui perd 1d8 de Santé. Distance -1, et les hautes herbes passent aussi à DD 13.'
             },
             {
               quoi: 'Se glisser dans la ravine',
               test: 'Furtivité DD 12',
-              suite: 'Personne ne les voit et la Distance monte de 1. En plus, la ravine passe au pied d’un rocher où Larethil s’est arrêtée pour parler à son espion, et les personnages entendent tout. Jouez tout de suite « Ce que Larethil dit à son espion », un peu plus bas dans la page.',
-              rate: 'un morceau de talus s’écroule et un de leurs sacs reste accroché dans les épines. Les soldats le trouvent et la Distance baisse de 1.'
+              suite: 'Les soldats passent au-dessus sans rien voir : +1 en Distance. À mi-chemin, le groupe entend des voix. Larethil parle à son espion sur le rocher qui surplombe la ravine. Jouez tout de suite « Larethil et son espion », un peu plus bas dans la page.',
+              rate: 'le talus s’effondre sous un pied, et un sac reste pris dans les ronces, où les soldats le ramassent. Distance -1.'
             },
             {
               quoi: 'Suivre la rivière à sec',
               test: 'Survie DD 10',
               prix: 'Plus de repos cette nuit',
-              suite: 'On marche bien sur le sable et la Distance monte de 1. Mais le détour est long. Jusqu’à l’aube, le groupe n’aura plus le temps de souffler dix minutes après un combat pour récupérer.',
-              rate: 'le groupe suit le mauvais bras de la rivière et arrive devant un mur de rocher. Il doit faire demi-tour et la Distance baisse de 1.'
+              suite: 'Le sable étouffe les pas : +1 en Distance. En échange de ce long détour, le groupe ne pourra plus souffler dix minutes après un combat d’ici l’aube.',
+              rate: 'la rivière se divise, le groupe prend le mauvais bras et finit devant un mur de rocher. Le temps de revenir, Distance -1.'
             }
           ]}
         />
       </BookSection>
 
-      <BookSection title="Les pierres rouges de la frontière">
+      <BookSection title="Les pierres rouges">
         <p>
-          Les trois chemins se rejoignent à mi-pente. À cent pas devant eux, les personnages voient une rangée de pierres rouges plantées dans l’herbe. C’est la frontière, et de l’autre côté ils seront en Lenclume. À ce moment-là, des cailloux roulent derrière eux. Quelqu’un les a rattrapés.
+          Les trois chemins se rejoignent au bas de la pente. À cent pas, une rangée de pierres rouges sort de l’herbe et se perd dans la nuit des deux côtés. C’est la frontière. Chaque pierre porte le nom d’un Rougegarde tué par les Hauts-Elfes, et au printemps, les familles des villages montent les repeindre. Elles disent que leurs morts surveillent la montagne.
         </p>
         <p>
-          Si le <Pnj slug="captain-rorik-varo">capitaine Varo</Pnj> n’est pas l’allié du groupe, ce sont ses soldats qui arrivent : jouez « Un caporal qui veut venger son ami ». S’il est leur allié, il les a envoyés ailleurs, et vous jouez « Deux éclaireurs entre les rochers ».
+          Juste avant, quelqu’un rattrape le groupe. Si le <Pnj slug="captain-rorik-varo">capitaine Varo</Pnj> n’est pas un allié, ce sont ses soldats, et vous jouez « Un caporal veut venger son ami ». S’il en est un, jouez plutôt « Deux éclaireurs dans les rochers ».
         </p>
 
-        <BookHeading>Un caporal qui veut venger son ami</BookHeading>
+        <BookHeading>Un caporal veut venger son ami</BookHeading>
         <p>
-          Quatre soldats de l’Empire arrivent en glissant dans la boue. Ils travaillaient à la prison. Leur chef, le caporal Decius, est furieux. Pendant l’attaque, il a retrouvé son ami Marcus mort au pied de l’escalier des cachots, juste devant les cellules ouvertes. Ce sont les elfes qui l’ont tué, mais Decius n’a rien vu et il croit que ce sont les prisonniers.
+          Quatre soldats de la prison dévalent la pente dans la boue, menés par le caporal Decius. Il a trouvé son ami Marcus mort en haut de l’escalier des cachots, à côté de la porte ouverte. Les elfes l’ont tué d’un éclair, et vos joueurs ont vu son corps en sortant. Decius, lui, accuse les évadés, et il veut les ramener au fort.
         </p>
-        <p>« Arrêtez-vous ! Revenez avec nous et on ne vous fera rien ! »</p>
-        <p>« Ah bon ? » dit le plus jeune de ses soldats.</p>
         <p>
-          « Tais-toi. » Decius se plie en deux, les mains sur les genoux, pour reprendre son souffle. « Marcus jouait aux dés avec moi hier soir. Il ne vous avait rien fait. Il vous descendait votre soupe ! »
+          « Arrêtez-vous ! Revenez, et il ne vous arrivera rien ! »
+        </p>
+        <p>
+          « Ah bon ? » demande le plus jeune de ses soldats.
+        </p>
+        <p>
+          « Tais-toi. » Decius n’a plus de souffle, il s’appuie sur ses genoux. « Marcus vous descendait votre soupe ! Il devait trois septims à tout le monde, il n’a jamais fait de mal à personne ! Et je le retrouve avec une brûlure bleue en travers de la poitrine ! Vous lui avez fait quoi ? »
+        </p>
+        <p>
+          Laissez vos joueurs répondre. La brûlure est leur meilleur argument : ils n’avaient pas d’arme, et un mage elfe lançait des éclairs dans la cour. Ne le leur soufflez pas trop vite.
         </p>
         <Choix
           options={[
             {
               quoi: 'Courir jusqu’aux pierres rouges',
-              suite: 'C’est le choix le plus sûr. Il n’y a pas de jet et la Distance ne change pas. Un soldat de l’Empire n’a pas le droit d’entrer en Lenclume, donc Decius s’arrête à la frontière et les regarde partir.'
+              suite: 'C’est sans risque, et la Distance reste la même. Un soldat impérial n’a pas le droit d’entrer en Lenclume. Decius s’arrête à la première pierre et leur jure qu’il les retrouvera.'
             },
             {
-              quoi: 'Lui dire la vérité',
-              test: 'Discours DD 12',
-              suite: 'Decius a vu les éclairs bleus du mage elfe dans la cour du fort. Il comprend qui a tué Marcus. Il remonte la pente avec ses hommes pour se battre contre les elfes, et la Distance monte de 1. Tous ces soldats ne rentreront pas chez eux.',
-              rate: 'il se met à hurler et les elfes l’entendent. La Distance baisse de 1. Le groupe s’enfuit en Lenclume, où Decius n’a pas le droit de le suivre.'
+              quoi: 'Le convaincre que les elfes ont tué Marcus',
+              test: 'Discours DD 12, sans jet si un joueur parle de la brûlure',
+              suite: 'Decius se retourne vers les torches. « Le mage. » Il remonte la pente avec ses hommes, et bientôt on entend les épées. Leur combat retarde les elfes : +1 en Distance.',
+              rate: 'il crie si fort que les sifflets se rapprochent. Distance -1, et le groupe doit filer en Lenclume, où Decius ne le suivra pas.'
             },
             {
               quoi: 'Se battre',
               prix: 'Distance -1',
-              suite: 'Les quatre hommes sont épuisés et se rendent vite, mais le bruit a attiré les elfes.'
+              suite: 'À bout de forces, les quatre hommes se rendent dès qu’un des leurs tombe. Les elfes, eux, ont entendu les coups.'
             }
           ]}
         />
 
-        <BookHeading>Deux éclaireurs entre les rochers</BookHeading>
+        <BookHeading>Deux éclaireurs dans les rochers</BookHeading>
         <p>
-          Deux soldats elfes sont partis devant les autres pour chercher des traces. Ils avancent entre les rochers et s’arrêtent souvent pour écouter. Ils n’ont pas encore vu le groupe.
+          Varo a tenu parole et aucun soldat impérial ne suit le groupe. Mais deux éclaireurs elfes ont pris de l’avance sur leur troupe pour relever les traces. Ils avancent, s’arrêtent, écoutent. Ils viennent droit sur les personnages sans les avoir encore vus.
         </p>
         <p>
-          Ces deux-là ne s’arrêteront pas à la frontière. Prévenez les joueurs que si le groupe se met à courir, ils l’entendront et siffleront les autres, et la Distance baissera de 1.
+          La frontière ne les arrêtera pas. Prévenez vos joueurs que s’ils courent, les éclaireurs donneront l’alerte au sifflet, et ce sera Distance -1.
         </p>
         <Choix
           options={[
             {
-              quoi: 'Les envoyer ailleurs',
+              quoi: 'Les attirer ailleurs',
               test: 'Athlétisme, Furtivité ou Illusion DD 10',
-              suite: 'Le groupe peut lancer une pierre au loin, bien se cacher, ou faire un bruit avec un sort. Les elfes s’éloignent et la Distance monte de 1.',
-              rate: 'ils comprennent la ruse et ils sifflent les autres. La Distance baisse de 1.'
+              suite: 'Un caillou lancé au loin, une fausse trace ou un bruit magique, et les deux elfes s’éloignent en se faisant signe. Distance +1.',
+              rate: 'l’un d’eux sourit, se retourne vers la cachette et porte le sifflet à sa bouche. Distance -1.'
             },
             {
               quoi: 'Leur tendre une embuscade',
               prix: 'Distance -1',
-              suite: 'Le combat fait perdre du temps, mais le groupe récupère une cape elfique. Demain, le forgeron du village l’acceptera pour payer des armes. Si la Distance n’est plus que de 1, prévenez les joueurs que le reste des soldats arrivera juste après.'
+              suite: 'Le combat prend du temps, mais il rapporte une cape elfique, d’une laine si fine qu’elle paiera des armes à la forge du village. À Distance 1, prévenez les joueurs que le gros de la troupe arrivera juste après.'
             }
           ]}
         />
       </BookSection>
 
-      <BookSection title="Cachés dans les hautes herbes">
+      <BookSection title="Couchés dans les hautes herbes">
         <p>
-          Il reste deux heures de nuit. Le groupe a passé la frontière et il marche dans une herbe qui lui arrive à la taille. Larethil l’a passée aussi. Elle a coupé sa troupe en deux, et les deux moitiés avancent l’une vers l’autre en fouillant chaque buisson. Les personnages sont au milieu.
+          Le groupe est en Lenclume, à deux heures du jour. Larethil l’y a suivi. Elle a partagé ses soldats en deux lignes qui traversent le champ l’une vers l’autre, et les personnages se trouvent au milieu.
         </p>
         <ALire>
-          <p>
-            Les sifflets se sont tus. Les grillons aussi. Vous mettez un moment à vous en rendre compte. Puis vous voyez des torches à gauche, au bout de l’herbe, et d’autres torches à droite.
-          </p>
-          <p>
-            Elles viennent lentement vers vous, comme deux mains qui se referment. De temps en temps, l’une d’elles se baisse, éclaire un buisson et se relève. Vous n’avez plus le temps de courir. Il ne vous reste que l’herbe. Elle est haute et elle est trempée.
-          </p>
+        <p>
+          L’herbe vous arrive à la taille, encore lourde de pluie. Depuis les pierres rouges, les grillons chantaient autour de vous, et ils viennent de se taire. Les sifflets aussi. À gauche, au bout du champ, une torche s’allume, puis quatre autres à côté.
+        </p>
+        <p>
+          À droite, il y en a cinq aussi. Les deux lignes marchent l’une vers l’autre, au pas, et vous êtes entre les deux. De temps en temps, une torche se baisse, éclaire un buisson, se relève et repart. Vous entendez déjà les épées écarter l’herbe.
+        </p>
         </ALire>
         <Plan id="act-i/the-pursuit" cle="herbes" />
         <p>
-          Demandez à chaque joueur où son personnage se couche, et contre qui il est serré. Dites-leur aussi que Larethil a une dizaine de soldats autour d’elle, et que ce serait une folie d’attaquer. Si quelqu’un a l’idée de les attirer ailleurs, avec une pierre ou un sort, un joueur de son choix aura +2 au jet qui suit.
+          Il est trop tard pour courir, et dix soldats plus Larethil, c’est trop pour le groupe : dites-le. Puis demandez à chacun où il se couche, et contre qui il se serre. Un joueur qui détourne l’attention des soldats, avec un caillou ou un sort, donne +2 au camarade de son choix.
+        </p>
+        <p>
+          C’est un jet de groupe : chaque joueur lance le dé. Si la moitié de la table réussit, c’est gagné. Sinon, ajoutez les joueurs à qui il manque 4 points ou moins. Si cela fait la moitié, personne n’est découvert, mais la Distance ne bouge pas. En dessous, lisez « Raté ».
         </p>
         <Choix
           options={[
             {
               quoi: 'Se coucher et ne plus bouger',
-              test: 'Jet de groupe, Furtivité ou Survie DD 12 (DD 13 si le groupe est passé par la crête)',
-              suite: 'Un soldat s’arrête si près qu’ils sentent la chaleur de sa torche. Il regarde l’herbe un moment, puis il repart. La Distance monte de 1.',
-              rate: 'un éclaireur marche sur la main de quelqu’un. Le groupe a deux tours pour le mettre hors de combat. S’il est encore debout après ça, il donne l’alerte et la Distance baisse de 1.'
+              test: 'Jet de groupe, Furtivité ou Survie DD 12 (DD 13 après la crête)',
+              suite: 'Une botte se pose à côté d’une tête. Une goutte de poix tombe de la torche et grésille dans l’herbe mouillée. Le soldat écoute, puis il repart. Distance +1.',
+              rate: 'le soldat marche sur une main. C’est un éclaireur, et le groupe a deux tours pour l’assommer avant qu’il donne l’alerte. S’il siffle, Distance -1.'
             },
             {
-              quoi: 'Rester pour écouter Larethil jusqu’au bout',
+              quoi: 'Ramper derrière Larethil pour l’écouter',
               prix: 'Distance -1',
-              suite: 'Larethil parle avec son espion à quelques pas de là. Les personnages la suivent en rampant et il n’y a pas de jet à faire, mais ils perdent du temps. Si la Distance n’est plus que de 1, prévenez-les que la patrouille les rattrapera juste après. Jouez « Ce que Larethil dit à son espion ».'
+              suite: 'Elle traverse le champ avec son espion, sans se presser, et les personnages la suivent sans jet. Jouez « Larethil et son espion ». À Distance 1, prévenez-les que les soldats les rattraperont juste après.'
             }
           ]}
         />
 
-        <BookHeading>Ce que Larethil dit à son espion</BookHeading>
+        <BookHeading>Larethil et son espion</BookHeading>
         <p>
-          Les personnages l’entendent dans la ravine, au début de la nuit, ou bien ici, s’ils restent écouter. Elle annonce aux joueurs ce qui les attend au village.
+          Le groupe surprend cette conversation dans la ravine ou dans les hautes herbes. Elle vaut son prix, car les joueurs y apprennent qui viendra les chercher au village.
         </p>
         <p>
-          Larethil passe à quelques pas d’eux avec <Pnj slug="operative-elyndor">Elyndor</Pnj>, l’espion qui fouillait le fort pour elle. S’il est mort au scénario 1, c’est un autre officier qui l’accompagne. Ils parlent à voix basse, mais on entend tout.
+          Larethil marche avec <Pnj slug="operative-elyndor">Elyndor</Pnj>, son espion, un ancien comédien qui adore se déguiser. Elle veut étouffer l’affaire sans bruit. Lui voudrait surtout un beau rôle.
         </p>
         <p>
-          « Avant le lever du jour, je veux que tout le monde soit rentré côté Empire. Où en est l’avis de recherche ? » demande Larethil.
+          « Mon cavalier part tout de suite. L’avis de recherche sera cloué dans les villages avant le marché. Je le signe de votre nom ? »
         </p>
         <p>
-          « Le cavalier attend. C’est un homme du pays, je l’ai payé. L’avis sera affiché dans les villages avant le marché. »
-        </p>
-        <p>« Écrivez que ce sont des voleurs. Et surtout, ne parlez pas de nous. »</p>
-        <p>« Et si ça ne donne rien ? »</p>
-        <p>
-          « Alors vous irez les chercher vous-même, avec deux hommes, habillés en marchands. Je les veux vivants. Je veux savoir qui d’autre a lu ces feuilles. »
+          « Surtout pas, ils l’arracheraient. Et si personne ne les dénonce, vous irez les prendre vous-même, avec deux hommes, habillés en marchands. »
         </p>
         <p>
-          Si le groupe a le dossier, elle ajoute : « Et rapportez-moi les trois feuilles. »
+          « En marchands de tissu ? J’ai déjà la voix. »
         </p>
         <p>
-          Si c’est elle qui a le dossier, elle dit plutôt : « Quelqu’un avait ouvert l’étui avant nous. Le cachet de cire a été recollé. Il y a sûrement une copie quelque part, trouvez-la. » Elle a raison. C’est S’rifa qui a recopié une des feuilles, et elle ne l’a encore dit à personne. Si elle est avec le groupe, décrivez-la en train de rentrer la tête dans les épaules.
+          « Vivants, Elyndor. Je veux les entendre avant. »
         </p>
         <p>
-          Si Elyndor a croisé les personnages au fort, il décrit leurs visages un par un. Par contre, il se garde bien de dire qu’il leur a parlé.</p>
-        <p>
-          Si la scène se passe dans les hautes herbes, Larethil parle aussi d’un mage puissant, Vaelion Sul. C’est son chef, et elle va devoir lui expliquer ce qui s’est passé. Elle n’a pas l’air pressée de le revoir.
+          Ajoutez ensuite les répliques qui correspondent à votre partie.
         </p>
-        <Autrement titre="Si le groupe a déjà entendu cette conversation dans la ravine">
-          <p>
-            Ne la rejouez pas. Les personnages, couchés par terre, voient le bas de la robe de Larethil passer à un mètre de leur nez. S’ils choisissent quand même de rester écouter, elle parle seulement de Vaelion Sul.
-          </p>
+        <p>
+          Si Larethil a récupéré le dossier : « Quelqu’un avait recollé le cachet. Il existe une copie. Trouvez-la. » C’est S’rifa qui a recopié la carte. Elle la cache dans sa veste et n’ose pas l’avouer. Si elle est là, elle serre sa veste contre elle.
+        </p>
+        <p>
+          Si le dossier lui manque encore : « Et mes trois feuilles, Elyndor. Sans les avoir lues. »
+        </p>
+        <p>
+          S’il a rencontré les personnages au fort, il décrit leurs visages un par un, et elle s’arrête. « Vous les connaissez bien, pour les avoir vus de loin. » Il bafouille quelque chose sur ses bons yeux. Il lui cache qu’il a négocié avec eux, et un joueur peut s’en souvenir au scénario 3.
+        </p>
+        <p>
+          Dans les hautes herbes, Elyndor pose une dernière question : « Et l’archimage ? Qui va lui dire que des témoins courent encore ? » Larethil tire sur ses gants, qui n’en ont pas besoin. « Moi. Vaelion Sul ne crie jamais. J’aimerais mieux qu’il crie. » C’est la première fois que vos joueurs la voient avoir peur, et l’homme dont elle parle est le grand ennemi de la campagne.
+        </p>
+        <Autrement titre="Si Elyndor est mort, ou si le groupe a déjà entendu Larethil dans la ravine">
+        <p>
+          Si l’espion est mort au scénario 1, un officier prend sa place, sans la réplique du tissu.
+        </p>
+        <p>
+          Si la conversation a eu lieu dans la ravine, ne la répétez pas. Le bas de la robe de Larethil frôle seulement l’herbe à un mètre des personnages. S’ils la suivent quand même, jouez l’échange sur Vaelion Sul.
+        </p>
         </Autrement>
       </BookSection>
 
-      <BookSection title="Un garçon blessé dans un buisson">
+      <BookSection title="Un garçon dans les épines">
         <p>
-          Les soldats s’éloignent. Quand le groupe repart, lisez ce texte.
+          Les deux lignes se croisent et s’éloignent vers les bords du champ. Lisez ce texte quand le groupe repart.
         </p>
         <ALire>
-          <p>
-            Vous repartez à quatre pattes. Les sifflets ont repris, un peu plus loin. Vous alliez contourner un gros buisson d’épines quand vous entendez respirer à l’intérieur.
-          </p>
-          <p>
-            C’est un garçon maigre, dans une tunique de soldat trop grande pour lui. Il a le visage griffé, et sa cheville est tournée du mauvais côté. Il se mord le poing pour ne pas crier. Quand il vous voit, il secoue la tête très vite. Dans l’autre main, il tient une petite clé.
-          </p>
+        <p>
+          Vous avancez à quatre pattes entre les tiges mouillées. Un gros buisson d’épines vous barre la route, et quelqu’un respire à l’intérieur, très vite, par le nez.
+        </p>
+        <p>
+          C’est un garçon maigre, perdu dans une tunique de soldat impérial trop grande pour lui. Les ronces lui ont griffé le visage. Son pied gauche est tourné vers l’extérieur, et il se mord le poing pour ne pas crier. En vous voyant, il secoue la tête et recule dans les épines. Dans son autre main, il serre une petite clé.
+        </p>
         </ALire>
         <p>
-          C’est Fenn. Il a dix-sept ans et il est né à Puits-Maigre, le village où va le groupe. Au printemps, il s’est engagé dans l’armée de l’Empire parce qu’on y touche une paye et une paire de bottes, et on l’a envoyé à Fort Brisegrès.
+          Fenn a dix-sept ans, et il est né à Puits-Maigre. Au printemps, il s’est engagé dans l’armée de l’Empire pour la paye et la paire de bottes, et il s’est retrouvé gardien à Fort Brisegrès. Il y est devenu l’ami d’un prisonnier. Pendant l’attaque, il a voulu le libérer, mais il s’est trompé de clé et a pris le double de celle des fers. En haut de l’escalier des cachots, la peur l’a arrêté, et il s’est enfui.
         </p>
         <p>
-          Il s’était fait un ami parmi les prisonniers. Pendant l’attaque, il a décroché une clé pour aller le délivrer. Dans la panique, il s’est trompé et il a pris celle des fers. Et une fois en haut de l’escalier des cachots, il a eu trop peur pour descendre. Il s’est enfui, et il a honte.
+          « Vous étiez en bas ? » Il a vu les marques sur leurs poignets. « Il y avait un grand, avec l’oreille abîmée. Il est sorti ? »
         </p>
         <p>
-          « Vous étiez en bas, vous aussi ? » Il regarde leurs poignets. « Il y avait un grand, avec une oreille abîmée. C’est mon ami. Il est sorti ? »
+          C’était l’un des quatre prisonniers qui appelaient à l’aide au scénario 1. Les personnages l’ont libéré ou l’ont laissé en bas, et ils peuvent mentir. Si l’ami est sorti, Fenn desserre enfin les dents. « Il court vite, vous savez. » Si on l’a laissé, il regarde sa clé. « Moi non plus, je n’y suis pas allé. »
         </p>
         <p>
-          Cet ami était un des quatre autres prisonniers du scénario 1. Les personnages les ont peut-être libérés, ou bien laissés dans leurs cellules. Laissez les joueurs choisir ce qu’ils répondent, ils peuvent aussi mentir.
-        </p>
-        <p>
-          Si Fenn apprend que son ami est sorti, il se détend d’un coup. « Il court vite, vous savez. » S’il apprend qu’on l’a laissé en bas, il baisse les yeux. « Moi non plus, je ne suis pas descendu. » On ne reverra pas ce grand gaillard dans la campagne.
-        </p>
-        <p>
-          Faites alors entendre un sifflet à deux cents pas, puis un deuxième qui lui répond. Les soldats reviennent et il faut se décider.
+          Pendant qu’ils parlent, un sifflet part à deux cents pas, et une des lignes de torches fait demi-tour vers le buisson. Annoncez alors les deux prix. Remettre cette cheville prendra plusieurs minutes, et Fenn risque de crier. Partir sans lui, avec sa clé, donne tout de suite 1 de Distance. Laissez les joueurs en discuter, et faites avancer les torches s’ils traînent.
         </p>
         <Choix
           options={[
             {
-              quoi: 'Emmener Fenn',
+              quoi: 'Soigner Fenn et l’emmener',
               test: 'Guérison ou Survie DD 10',
-              suite: 'Quelqu’un lui remet la cheville en place et il peut marcher. Sa clé ouvre les fers de tout le monde, et il leur montre le chemin jusqu’au goulet. Demain, les gens de son village accueilleront bien le groupe.',
-              rate: 'il marchera quand même et il aidera de la même façon, mais il a crié pendant qu’on le soignait. La Distance baisse de 1.'
+              suite: 'La cheville se remet en place et il se relève. Il ouvre les fers de tout le monde, puis il guide le groupe jusqu’au goulet. À Puits-Maigre, on se souviendra de ceux qui l’ont ramené.',
+              rate: 'il hurle, et les torches se mettent à courir. Distance -1. Il peut marcher malgré tout, et il aide autant que prévu.'
             },
             {
-              quoi: 'Prendre la clé et partir',
-              suite: 'Le groupe repart tout de suite, sans fers aux poignets, et la Distance monte de 1. Quelques minutes plus tard, les soldats trouvent Fenn. Il a très peur et il leur décrit tout le monde, donc les portraits des avis de recherche seront ressemblants.'
+              quoi: 'Prendre sa clé et partir',
+              suite: 'Le groupe se débarrasse de ses fers en marchant. Distance +1. Fenn les supplie à voix basse, puis se tait. Les elfes le trouvent peu après et, terrorisé, il décrit tous ses visiteurs. Les avis de recherche auront des portraits ressemblants.'
             },
             {
-              quoi: 'Passer leur chemin',
-              suite: 'La Distance ne change pas et Fenn garde sa clé. Même si le groupe le cache mieux avant de partir, les soldats fouillent chaque buisson et finissent par le trouver. Là aussi, il décrit tout le monde.'
-            },
-            {
-              quoi: 'Le faire crier pour attirer les soldats',
-              suite: 'Tous les elfes courent vers lui et la Distance monte de 2. Le groupe l’entend crier longtemps. Lui aussi décrira tout le monde. Si S’rifa est là, elle s’en va dans le noir sans dire un mot, parce qu’elle aussi, on l’a déjà livrée à des soldats. Elle est maintenant fâchée avec le groupe.'
+              quoi: 'Le laisser avec sa clé',
+              suite: 'La Distance reste la même. On peut mieux cacher Fenn avant de partir, mais les elfes fouillent buisson par buisson et le découvrent. Il parle, avec le même résultat pour les portraits.'
             }
           ]}
         />
+        <Autrement titre="Si un joueur a l’idée de se servir de Fenn comme appât">
+        <p>
+          Ne le proposez pas vous-même. S’ils le font crier, tous les soldats se jettent sur lui et le groupe gagne 2 de Distance. Les cris durent longtemps. Fenn décrit ensuite les personnages, et leurs portraits seront ressemblants. S’rifa, qu’on a déjà livrée à des soldats, disparaît dans le noir sans un mot. Elle est fâchée avec le groupe.
+        </p>
+        </Autrement>
       </BookSection>
 
-      <BookSection title="Ralentir les soldats au goulet">
+      <BookSection title="Un dernier piège au goulet">
         <p>
-          Une heure avant l’aube, le groupe arrive devant la falaise. Le chemin s’enfonce entre deux grands rochers penchés l’un vers l’autre. C’est le goulet, un couloir de vingt pas de long où on passe un par un.
+          Une heure avant l’aube, le champ s’arrête au pied de la falaise. Deux grands rochers penchés l’un vers l’autre marquent l’entrée du goulet, un couloir de vingt pas qu’on traverse en file indienne.
         </p>
         <p>
-          Les soldats vont devoir passer par là, eux aussi. Le groupe a donc une dernière chance de les ralentir. La route des chevaux, au nord, leur ferait perdre des heures.
+          Les elfes n’ont pas d’autre passage, car la route des chevaux fait un détour de plusieurs heures par le nord. Si le groupe les bloque ici, le jour se lèvera avant qu’ils ressortent.
         </p>
         <p>
-          Au-dessus de l’entrée du couloir, un bloc de pierre gros comme une charrette tient à peine en équilibre. Juste à côté, il y a une vieille tour écroulée. En grimpant dessus, on voit les torches arriver.
+          Décrivez bien les lieux, vos joueurs vont s’en servir. Au-dessus de l’entrée, un bloc gros comme une charrette tient à peine en équilibre. À côté, du haut d’une tour de guet en ruine, on voit les torches remonter le champ.
         </p>
         <Plan id="act-i/the-pursuit" cle="goulet" />
         <p>
-          Si S’rifa est là, elle regarde le bloc avec beaucoup d’intérêt. « S’rifa passe sous ce caillou depuis des années. Elle s’est toujours demandé ce que ça ferait, s’il tombait. »
+          Si S’rifa est là, elle contemple le bloc, la tête penchée. « Dix ans que S’rifa passe là-dessous en courant. Ce serait bien, une fois, que ce soit quelqu’un d’autre qui ait peur. »
         </p>
         <p>
-          Les joueurs choisissent ensemble un seul plan et font un seul jet. À partir de maintenant, la Distance peut monter jusqu’à 5. S’ils ont une autre idée et qu’elle tient debout, acceptez-la, avec le même DD et les mêmes effets.
+          Le groupe choisit un seul plan et fait un seul jet. Toute autre bonne idée se joue avec le même DD et les mêmes effets. La Distance peut maintenant atteindre 5.
         </p>
         <Choix
           titre="Un plan pour le goulet"
@@ -367,258 +343,249 @@ export default function Page() {
             {
               quoi: 'Faire tomber le bloc',
               test: 'Athlétisme DD 12',
-              suite: 'Le groupe traverse d’abord, puis il pousse le bloc. Le couloir est bouché, et on entend les soldats jurer en elfique de l’autre côté. La Distance monte de 2.',
-              rate: 'le bloc part trop tôt et roule dans la pente sans rien boucher. Celui qui poussait reçoit 1d6 dégâts et la Distance baisse de 1.'
+              suite: 'Le groupe s’engage dans le couloir. Le dernier grimpe, pousse, et se laisse glisser du bon côté pendant que le bloc s’écrase dans l’entrée. Derrière, on jure en elfique. Distance +2.',
+              rate: 'le bloc bascule trop tôt, renverse le pousseur, qui perd 1d6 de Santé, et finit au bas de la pente. Distance -1.'
             },
             {
               quoi: 'Laisser une fausse piste',
               test: 'Survie DD 12',
-              suite: 'Un personnage laisse des traces bien visibles le long de la falaise, puis il revient. Les soldats suivent ces traces au lieu de prendre le couloir. La Distance monte de 2.',
-              rate: 'il glisse dans les cailloux et on entend sa chute de loin. Il reçoit 1d6 dégâts et la Distance baisse de 1.'
+              suite: 'Un personnage marque ses pas dans la terre le long de la falaise, puis revient par les pierres. Les elfes longent la falaise vers le nord. Distance +2.',
+              rate: 'les cailloux cèdent sous ses pieds, et toute la falaise en renvoie l’écho. Il perd 1d6 de Santé. Distance -1.'
             },
             {
               quoi: 'Faire apparaître de faux fuyards',
               test: 'Illusion DD 12',
-              suite: 'Grâce à un sort, des silhouettes courent sur la crête d’à côté. Toutes les torches partent derrière elles. La Distance monte de 2.',
-              rate: 'les silhouettes disparaissent d’un coup, et une flèche touche le lanceur du sort. Il reçoit 1d6 dégâts et la Distance baisse de 1.'
+              suite: 'Des silhouettes magiques courent sur la crête voisine, et toutes les torches partent à leur poursuite. Distance +2.',
+              rate: 'l’illusion s’éteint en pleine course, et un archer vise le magicien, qui perd 1d6 de Santé. Distance -1.'
             }
           ]}
         />
         <p>
-          Avant ce jet, un volontaire peut gagner du temps à l’entrée du couloir. Pendant que ses amis préparent le plan, il affronte tout seul un vétéran du Thalmor, un soldat solide. S’il est encore debout après trois tours de combat, le groupe a +2 à son jet. S’il tombe à 0 Santé avant, ses amis le tirent dans le couloir par les bras. Il survit avec une Blessure.
+          Un volontaire peut d’abord défendre l’entrée pendant que les autres préparent leur plan. Un vétéran du Thalmor a couru devant sa troupe, et il l’affronte en duel. Si le volontaire tient trois tours, le plan a +2. S’il tombe à 0 de Santé, ses compagnons le tirent à l’abri par les bras, vivant, avec une Blessure.
         </p>
         <p>
-          Même si le plan rate, le groupe traverse le goulet. S’il lui reste au moins 1 de Distance, il est tiré d’affaire et vous passez à « Le soleil se lève enfin ». Si la Distance est tombée à 0, jouez la scène suivante.
+          Réussi ou raté, le plan laisse au groupe le temps de traverser. À Distance 1 ou plus, la poursuite est finie et vous passez à « Le jour se lève ». À 0, continuez avec la scène qui suit.
         </p>
       </BookSection>
 
-      <BookSection title="La patrouille rattrape le groupe">
+      <BookSection title="Les soldats les rattrapent">
         <p>
-          Jouez cette scène dès que la Distance tombe à 0, où que soit le groupe. Un vétéran du Thalmor surgit du noir avec deux éclaireurs, ou trois si vous avez cinq joueurs. Au premier tour, le vétéran siffle pour appeler les autres.
+          Cette scène peut arriver partout, dès que la Distance est à 0. Un vétéran du Thalmor sort de la nuit avec deux éclaireurs, trois si vous avez cinq joueurs. Son sifflet appelle des renforts dès le premier tour.
         </p>
         <p>
-          Ils ont l’ordre de prendre tout le monde vivant. Décrivez-les en train de plaquer les gens au sol et de sortir des cordes.
+          Décrivez leurs cordes. Ils plaquent les personnages au sol, leur tordent les bras et évitent de tuer, et vos joueurs comprendront qu’on les veut vivants.
         </p>
         <Choix
           options={[
             {
               quoi: 'Se battre',
-              suite: 'Le groupe a trois tours pour gagner, parce que deux éclaireurs de plus arrivent au quatrième. S’il gagne, il peut emporter une cape elfique, que le forgeron du village acceptera pour payer des armes.'
+              suite: 'Il faut gagner en trois tours, avant les deux éclaireurs du quatrième. Les vainqueurs peuvent emporter une cape elfique, qui paiera des armes à la forge du village.'
             },
             {
               quoi: 'S’enfuir',
               test: 'Jet de groupe, Athlétisme ou Furtivité DD 13',
-              suite: 'Tout le monde s’échappe dans le noir.',
-              rate: 'personne n’arrive à se dégager et le combat continue. On peut réessayer au tour suivant.'
+              suite: 'Les personnages se dégagent et disparaissent dans la nuit.',
+              rate: 'les cordes tiennent bon et le combat reprend. Le groupe a droit à un nouvel essai au tour suivant.'
             },
             {
               quoi: 'Se rendre',
-              suite: 'Passez à « Le groupe est capturé ». C’est la même chose si le groupe perd le combat.'
+              suite: 'Jouez « Le groupe est capturé », comme après une défaite.'
             }
           ]}
         />
         <p>
-          Si le groupe gagne ou s’enfuit, la Distance remonte à 2. Reprenez l’histoire à l’endroit où elle s’était arrêtée, sans faire refaire le jet qui avait été raté.
+          S’il gagne ou s’enfuit, le groupe repart avec 2 de Distance. Reprenez la scène interrompue sans relancer le jet raté.
         </p>
       </BookSection>
 
       <Adversaires
         titre="Les soldats"
         liste={[
-          { nom: 'Vétéran du Thalmor', nombre: '1', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Il siffle au premier tour, et deux éclaireurs de plus arrivent au quatrième.' },
-          { nom: 'Éclaireur', nombre: '2, ou 3 avec cinq joueurs', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Il essaie de capturer sa cible. Il s’enfuit à la moitié de sa Santé.' },
-          { nom: 'Soldat de l’Empire', nombre: '4, sauf si Varo est un allié', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Il s’arrête aux pierres rouges et il se rend facilement. Decius a le même profil.' }
+          { nom: 'Vétéran du Thalmor', nombre: '1', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Son sifflet fait venir deux éclaireurs au quatrième tour.' },
+          { nom: 'Éclaireur', nombre: '2, ou 3 avec cinq joueurs', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Il cherche à capturer, et fuit à la moitié de sa Santé.' },
+          { nom: 'Soldat de l’Empire', nombre: '4, sauf si Varo est un allié', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Il ne passe pas la frontière et se rend vite. Decius a le même profil.' }
         ]}
       />
 
       <BookSection title="Le groupe est capturé">
         <p>
-          Jouez cette scène seulement si le groupe a perdu contre la patrouille ou s’est rendu. Elle remplace tout le reste de la nuit, et aucun personnage n’y meurt. Sinon, passez directement à « Le soleil se lève enfin ».
+          Ne jouez cette scène qu’après une défaite ou une reddition. Elle remplace la suite de la nuit, et tous les personnages en sortiront vivants.
         </p>
         <p>
-          Les soldats ramènent leurs prisonniers à la frontière, du côté de l’Empire. Ils leur mettent des fers et jettent leurs sacs et leurs armes en tas. Larethil fouille le tas elle-même. Si le groupe avait le dossier, elle le garde sur elle et il est perdu. Elle prend aussi la lettre du bureau de Varo, si le groupe l’avait volée ou reçue. C’est celle où un certain conseiller Daro ordonne de cacher Ammar.
+          Les elfes les ramènent derrière les pierres rouges, côté Empire, et leur remettent des fers. Larethil vide leurs sacs elle-même. Elle garde le dossier s’il s’y trouvait, ainsi que la lettre de Varo, où le conseiller Daro ordonnait de cacher Ammar. Ces papiers sont perdus. S’rifa et Fenn, eux, ont plongé dans les herbes au premier coup de sifflet.
         </p>
         <p>
-          S’rifa et Fenn, s’ils étaient là, se sont jetés dans les buissons dès le début du combat, et personne ne les a cherchés.
-        </p>
-        <p>
-          Si Ammar était avec le groupe, deux soldats l’emmènent tout de suite vers la côte, où un bateau l’attend. En passant, il laisse tomber la moitié d’un petit bâton en os et la pousse du pied vers les personnages. Ils apprendront au scénario 3 à quoi elle sert. S’ils l’avaient déjà ramassée au fort, ils la gardent, parce que le soldat qui les fouille la prend pour un déchet.
+          Si Ammar est pris, deux soldats l’emmènent vers un bateau, sur la côte. En passant devant les personnages, il laisse tomber la moitié d’un petit bâton en os et la pousse du pied vers eux. En ville, un de ses amis possède l’autre moitié. S’ils l’avaient déjà depuis le fort, le soldat qui les fouille la leur laisse, croyant à un os de poulet.
         </p>
 
-        <BookHeading>Larethil pose ses questions</BookHeading>
+        <BookHeading>Larethil veut un nom</BookHeading>
         <p>
-          Larethil s’accroupit devant les prisonniers, toujours très polie. Elle veut savoir si quelqu’un d’autre est au courant pour les achats de machines.
+          Larethil relève le bas de sa robe et s’accroupit devant eux. Elle sait qu’une fuite vient du fort, et elle cherche le coupable.
         </p>
         <p>
-          « Vous étiez au mauvais endroit cette nuit, je le sais bien. Dites-moi seulement ce que vous avez lu. Et qui d’autre l’a lu. »
+          « Quelqu’un, au fort, a eu ces feuilles entre les mains. Vous partagiez les cachots, vous savez qui traînait la nuit dans les couloirs. Donnez-moi un nom, et personne ne vous touchera avant l’aube. Vous avez ma parole. »
         </p>
         <p>
-          Laissez chaque joueur répondre, mentir ou se taire. Larethil ne les libérera pas, quoi qu’ils disent. Mais si S’rifa voyageait avec eux, elle est cachée dans un buisson et elle écoute. Si quelqu’un donne son nom, elle ne viendra pas les aider.
+          Elle tient toujours parole, exactement. Si un joueur lui demande ce qui se passera après l’aube, elle ajuste ses gants. « Vous écoutez bien. C’est rare. »
         </p>
         <p>
-          Larethil se relève et donne ses ordres devant eux, sans baisser la voix. Un cavalier va quand même afficher leurs portraits dans les villages, avec une prime. Si des gens à qui ils ont parlé viennent la réclamer, des soldats déguisés en marchands passeront les cueillir. Puis elle s’éloigne pour rassembler ses hommes.
+          Le nom, c’est S’rifa. Si elle voyageait avec eux, elle est couchée dans l’herbe à dix pas. Montrez aux joueurs une oreille grise qui dépasse, puis regardez-les répondre. S’ils la dénoncent, l’oreille disparaît, et S’rifa ne viendra pas les aider. S’ils se taisent ou s’ils mentent, elle l’aura entendu aussi.
+        </p>
+        <p>
+          Larethil donne ensuite ses ordres devant eux, car pour elle, ils sont déjà morts. Un cavalier ira clouer leurs portraits dans les villages, avec une prime. Les gens qui viendront la toucher sont peut-être leurs complices, et des soldats déguisés en marchands iront les arrêter.
         </p>
 
-        <BookHeading>S’évader avant l’aube</BookHeading>
+        <BookHeading>Quelqu’un rampe jusqu’aux prisonniers</BookHeading>
         <p>
-          Le ciel commence à s’éclaircir et les soldats rangent leurs affaires pour rentrer. Un seul homme garde les prisonniers, et il dort debout. Quelqu’un arrive alors en rampant derrière eux.
+          Le ciel pâlit et les elfes lèvent le camp. Un garde est resté près des prisonniers, bien réveillé, et il attend un signe pour les emmener. Derrière eux, l’herbe bouge.
         </p>
         <p>
-          Si le groupe a aidé Fenn, c’est lui. Il est revenu en boitant avec sa clé. Il tremble tellement qu’il s’y reprend à trois fois pour trouver la serrure.
+          C’est Fenn, s’ils l’ont aidé. Il est revenu avec sa clé et il tremble si fort qu’elle cogne contre les fers. Sinon, c’est S’rifa et son épingle, si elle était avec eux et si personne ne l’a dénoncée. Un personnage resté libre peut aussi s’en charger.
         </p>
         <p>
-          Sinon, c’est S’rifa avec son épingle, si elle était encore avec eux et si personne n’a donné son nom. Un personnage qui a échappé aux soldats peut aussi venir délivrer ses amis.
-        </p>
-        <p>
-          Il n’y a pas de jet à faire. Le garde dort toujours, et leur sauveur lui a déjà volé son arme. Les personnages ramassent leurs affaires en partant. Il n’y manque que le dossier et la lettre. Dites franchement aux joueurs qu’on ne pourra pas les reprendre ce matin, parce que Larethil est au milieu de ses hommes.
+          La serrure grince. Demandez à chaque joueur comment son personnage couvre le bruit ou retient le regard du garde : une quinte de toux, une dispute, une prière chantée très faux. Il n’y a pas de jet, toute idée sincère marche. Quand le dernier fer tombe, ils peuvent assommer le garde, reprendre leurs sacs et courir. Le dossier et la lettre restent avec Larethil, au milieu de ses soldats, et vous pouvez le dire franchement.
         </p>
         <Autrement titre="Si personne ne vient les aider">
-          <p>
-            Un personnage peut ouvrir les fers avec une longue épine ramassée par terre, s’il réussit un jet de Crochetage DD 12. S’il rate, il finit par y arriver, mais le garde se réveille et il faut l’assommer avant qu’il siffle.
-          </p>
-          <p>
-            Si le garde a le temps de siffler, les archers tirent pendant que tout le monde s’enfuit. Chaque personnage reçoit 1d6 dégâts, et personne n’a le temps de ramasser les sacs ni les armes.
-          </p>
+        <p>
+          Une longue épine peut servir de crochet : Crochetage DD 12, pendant que les autres occupent le garde de la même façon. À 5 points ou plus sous le DD, la serrure s’ouvre quand même, mais le garde se retourne, et il faut l’assommer avant qu’il siffle.
+        </p>
+        <p>
+          S’il siffle, chacun perd 1d6 de Santé sous les flèches, et les sacs et les armes restent sur place.
+        </p>
         </Autrement>
         <p>
-          Les personnages repassent la frontière en courant, traversent les hautes herbes et le goulet, et arrivent dans le creux abrité en même temps que le soleil. Il fait trop clair pour que Larethil les suive. Mais elle a eu le temps de bien les regarder, et les portraits des avis de recherche seront ressemblants.
+          Les elfes les poursuivent jusqu’aux pierres rouges. Là, Larethil lève la main et tout le monde s’arrête. Le soleil touche déjà le champ, et de l’autre côté, un berger la regarde. Larethil a eu toute la fin de la nuit pour retenir leurs visages, et leurs portraits seront ressemblants. Elle fait demi-tour.
+        </p>
+        <p>
+          Le groupe traverse le champ et le goulet sans se presser. Il fait grand jour quand il arrive dans le creux abrité : passez à « Le jour se lève » en sautant le texte à lire.
         </p>
         <Autrement titre="Si le groupe a été capturé avant de rencontrer Fenn">
-          <p>
-            Il le trouve maintenant, en retraversant les hautes herbes. Jouez « Un garçon blessé dans un buisson », sans les sifflets et sans changer la Distance. Les soldats sont repartis, donc emmener Fenn ne coûte plus rien.
-          </p>
+        <p>
+          Il le découvre maintenant, au milieu du champ. Jouez « Un garçon dans les épines » sans sifflets, sans torches et sans toucher à la Distance. Le soigner ne coûte plus rien.
+        </p>
         </Autrement>
       </BookSection>
 
-      <BookSection title="Le soleil se lève enfin">
+      <BookSection title="Le jour se lève">
         <p>
-          Le groupe a traversé la falaise et il s’est assis dans le creux abrité, juste derrière.
+          La falaise est derrière eux, et le groupe s’assoit dans le creux abrité. Lisez lentement, puis laissez un silence.
         </p>
         <ALire>
-          <p>
-            Vous entendez un coup de sifflet, très loin derrière les falaises. Un autre lui répond, plus loin encore. Vous attendez le suivant. Il ne vient pas. À la place, un oiseau se met à chanter.
-          </p>
-          <p>
-            Le ciel devient gris, puis rose. Les deux lunes sont encore là, la grande rouge et la petite blanche, si pâles qu’on les dirait tracées à la craie. Vous êtes assis par terre, dans un creux à l’abri du vent. Vous vous êtes tirés par le bras toute la nuit, et vous voyez enfin la tête des autres.
-          </p>
+        <p>
+          Un coup de sifflet monte de l’autre côté de la falaise. Un autre lui répond, beaucoup plus loin. Vous attendez le suivant, et il ne vient pas. À la place, un oiseau se met à chanter dans les rochers.
+        </p>
+        <p>
+          Le ciel devient gris, puis rose. Les nuages se sont ouverts, et les deux lunes apparaissent, la grande rouge et la petite blanche, pâles comme de la craie. Le vent passe au-dessus du creux sans y descendre. Il fait enfin assez clair pour voir les visages autour de vous, avec la boue, les griffures, et les brins d’herbe dans les cheveux.
+        </p>
         </ALire>
         <p>
-          Ne vous pressez pas, c’est la première fois que les personnages peuvent se parler. Proposez à chaque joueur de poser une question au personnage de son voisin. Demandez aussi qui monte la garde, et qui s’endort assis.
+          Les personnages peuvent enfin se parler sans courir, alors prenez votre temps. Chaque joueur pose une question au personnage de son voisin. Qui monte la garde ? Qui s’endort assis ?
         </p>
         <p>
-          Si des personnages ont encore leurs fers, S’rifa les ouvre avec son épingle. Si elle n’est pas là, ils devront les cacher sous leurs manches jusqu’à la forge du village.
+          S’il reste des fers, c’est le moment où S’rifa sort son épingle. Sans elle, il faudra les cacher dans ses manches jusqu’à la forge du village.
         </p>
 
-        <BookHeading>Lire le dossier</BookHeading>
+        <BookHeading>Ouvrir enfin le dossier</BookHeading>
         <p>
-          Si le groupe a encore le dossier, il peut enfin l’ouvrir tranquillement. La première feuille est une longue liste de vieilles machines, payées très cher. La deuxième est une carte, mais elle est couverte de signes que personne ne sait lire. La troisième est un ordre de faire taire tous ceux qui ont vu ces papiers, signé Vaelion Sul.
+          Si le groupe a gardé l’étui, il peut l’étudier au calme. Il contient une interminable liste de pièces de machines, livrées à prix d’or près d’Alinor, la capitale des Hauts-Elfes. Il contient aussi la carte d’une ruine, l’Airain creux, couverte de signes illisibles pour eux. Le dernier papier est un ordre de Vaelion Sul : quiconque a lu les deux autres doit disparaître.
         </p>
         <p>
-          Les personnages savent donc pourquoi on les poursuit. Ce que les elfes veulent construire, ils l’apprendront beaucoup plus tard.
+          Les joueurs savent donc pourquoi on les poursuit. Vous, vous savez à quoi servent ces machines : le Thalmor reconstruit le Numidium, un géant de métal capable d’écraser une ville en marchant dessus. Gardez-le pour vous, ils le verront au scénario 10.
         </p>
         <p>
-          Si Ammar est là, il en sait plus, mais il a du mal à respirer. Il promet de tout raconter au village, quand on aura soigné ses côtes.
+          Ammar en sait plus, mais il respire trop mal pour parler longtemps. Il leur racontera tout au village, une fois ses côtes bandées.
         </p>
 
-        <BookHeading>S’rifa cache une copie de la carte</BookHeading>
+        <BookHeading>S’rifa cache quelque chose dans sa veste</BookHeading>
         <p>
-          Jouez cette scène si le groupe n’a pas le dossier et s’il s’entend encore bien avec S’rifa.
+          Jouez cette scène si le groupe n’a pas le dossier et si S’rifa est encore son amie. Elle porte sur elle sa copie de la carte et voudrait la montrer, mais on l’a si souvent trahie qu’elle hésite. Avec un jet de Perception DD 12, un personnage voit sa main revenir sans cesse à la même couture.
         </p>
         <p>
-          Trois semaines avant l’attaque, S’rifa n’était pas encore prisonnière. Elle se promenait la nuit dans le fort et elle est tombée sur le dossier. Elle a cru que la carte menait à un trésor, alors elle l’a recopiée, puis elle a recollé le cachet de cire pour que ça ne se voie pas. La copie est cousue dans sa veste. Elle voudrait bien en parler au groupe, mais elle n’ose pas.
+          « Quoi ? S’rifa a froid, c’est tout. »
         </p>
         <p>
-          Demandez un jet de Perception DD 12. Celui qui réussit remarque qu’elle touche sans arrêt la doublure de sa veste.
-        </p>
-        <p>« Quoi ? S’rifa a froid, c’est tout. »</p>
-        <p>
-          Si on insiste un peu, elle soupire. Elle défait la couture avec une griffe et sort un papier plié, mais elle le garde dans sa main.
+          Dès qu’on insiste, elle soupire, coupe le fil d’un coup de griffe et tire un papier plié, sans le lâcher.
         </p>
         <p>
-          « Bon. Le dossier des elfes, S’rifa l’avait déjà ouvert. Il y a trois semaines. Elle a cru que c’était un trésor, alors elle a recopié la carte. Elle allait vous le dire. Elle attendait de voir si vous étiez du genre à la vendre aux soldats. »
+          « Bon. L’étui des elfes, S’rifa y a mis la patte avant eux. C’était il y a trois semaines, on ne l’avait pas encore enfermée. Elle passait. Il y avait une carte, et une carte, ça mène à un trésor, alors elle en a fait une pour elle, et elle a recollé la cire bien proprement. Elle allait vous le dire. Elle voulait d’abord voir si vous étiez des gens qui vendent les autres. »
         </p>
         <p>
-          Elle a lu les deux autres feuilles et elle peut les raconter : la liste de machines, et l’ordre signé Vaelion Sul. Elle veut bien donner la carte, mais en échange, le groupe devra lui rendre un service plus tard. Elle demande qu’on le lui promette à voix haute. Notez cette promesse, S’rifa viendra la réclamer au scénario 8.
+          Elle leur résume aussi les deux autres feuilles, une liste de machines et un ordre de tuer signé Vaelion Sul. Pour la carte, elle demande un service en échange, plus tard, promis à voix haute. Si on veut savoir lequel, elle referme la main sur le papier. « S’rifa ne sait pas encore. C’est pour ça qu’elle dit plus tard. »
         </p>
-        <Autrement titre="Si S’rifa ne donne pas la carte ce matin">
-          <p>
-            Ce n’est pas grave. Le groupe pourra encore trouver cette copie à l’auberge du village, au scénario 3.
-          </p>
-        </Autrement>
+        <p>
+          Notez cette promesse, car S’rifa la rappellera au scénario 8. Si les joueurs refusent ou ne remarquent rien, tout va bien : la copie les attendra à l’auberge, au scénario 3.
+        </p>
         <RuleBox title="S’rifa parle des lunes" label="Une légende à raconter">
-          <p>
-            Si S’rifa est là, elle regarde les deux lunes s’effacer dans le ciel du matin et elle baisse la voix. Sinon, gardez cette histoire pour un autre soir.
-          </p>
-          <p>
-            « La grande s’appelle Jode, la petite s’appelle Jone. Le soir où un petit Khajiit naît, elles le regardent, et ce sont elles qui décident. Selon la nuit, il sera grand comme un tigre, ou petit comme un chat de cuisine. S’rifa avait une sœur, née trois nuits après elle. Elle dormait dans la botte de leur père. »
-          </p>
+        <p>
+          Si S’rifa est là, elle suit des yeux les deux lunes qui s’effacent, et elle baisse la voix. Sinon, gardez cette histoire pour un autre soir.
+        </p>
+        <p>
+          « La grande, c’est Jode. La petite, c’est Jone. À la naissance, les petits Khajiits se ressemblent tous, ils tiennent dans deux mains. Mais les lunes les ont vus naître, et elles ont déjà choisi. Il y en a qui deviennent plus grands qu’un cheval. La sœur de S’rifa, elle, n’est pas née la bonne nuit. Elle est restée chat. Elle dormait dans la botte de papa, et personne n’osait lui dire d’en sortir. »
+        </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Repartir vers le village">
+      <BookSection title="Une fumée derrière la colline">
         <p>
-          Gardez dix minutes pour finir. Il n’y a rien à boire ni à manger dans le creux, alors le groupe se remet en route.
+          Gardez dix minutes pour finir. La soif et la faim remettent tout le monde debout.
         </p>
         <ALire>
-          <p>
-            Le soleil passe par-dessus les falaises et vous chauffe le dos. Devant vous, un sentier descend entre des collines jaunes et tourne derrière une bosse. Une petite fumée monte de l’autre côté. Quelqu’un vient d’allumer son feu, comme tous les matins, sans savoir que vous arrivez.
-          </p>
-          <p>
-            Vous vous levez en grimaçant. Vos vêtements ont séché sur vous et la boue craque aux genoux. Vous avez faim, et vous vous rendez compte que vous ne chuchotez plus.
-          </p>
+        <p>
+          Le soleil passe par-dessus la falaise et vous chauffe le dos. La boue a séché, et elle craque aux genoux quand vous vous levez. Devant vous, un sentier descend entre des collines jaunes. Plus loin, il y en a d’autres, de plus en plus pâles, jusqu’à une ligne claire qui doit être le désert.
+        </p>
+        <p>
+          Une chèvre vous regarde passer du haut d’un rocher. Le sentier tourne derrière une bosse, et de l’autre côté monte une petite fumée toute droite. Quelqu’un vient d’allumer son feu.
+        </p>
         </ALire>
         <p>
-          S’rifa renoue sa ceinture et leur explique ce qui va se passer maintenant.
+          S’rifa a déjà renoué sa ceinture. Elle veut arriver la première au village, pour s’assurer que personne ne l’y attend.
         </p>
         <p>
-          « Les elfes sont rentrés, mais ils ne vont pas vous oublier. Ils vont faire coller vos portraits partout, et après ils enverront leurs faux marchands. Ça vous laisse deux ou trois heures. Alors on descend au village, vous mangez, on vous soigne, et vous trouvez quelqu’un pour vous expliquer cette histoire de machines. »
+          « C’est Puits-Maigre. S’rifa part devant, elle a horreur des surprises. Laissez-lui un peu d’avance, puis demandez l’auberge du Seau percé. Et inventez-vous des noms, des noms ennuyeux. Le premier qu’on croise là-bas demande toujours comment on s’appelle. »
         </p>
         <p>
-          « S’rifa passe devant, pour voir si la place est tranquille. Comptez jusqu’à mille et venez à l’auberge, elle s’appelle le Seau percé. Et trouvez-vous des noms ! Des noms ordinaires. On va vous demander qui vous êtes, et il ne faudra pas réfléchir. »
+          Si on lui demande si les elfes ont renoncé, elle hausse les épaules. « Non. À leur place, S’rifa enverrait quelqu’un sans armure. » Elle n’en sait pas plus. Si le groupe a surpris Larethil dans la nuit, c’est à lui de parler des faux marchands, et il est le seul à pouvoir s’y préparer. Sinon, laissez-le dans l’ignorance.
         </p>
         <p>
-          Demandez à chaque joueur de choisir un faux nom, puis arrêtez la partie. Le scénario 3 commence une petite heure plus tard, à l’entrée de Puits-Maigre. Un homme avec une lance y surveille la route, et il les regarde arriver.
+          Chaque joueur choisit un faux nom, et vous arrêtez la partie là. Le scénario 3 s’ouvre une petite heure plus tard, à l’entrée du village, où un homme avec une lance les regarde arriver.
         </p>
-        <Autrement titre="Si S’rifa est partie ou ne leur parle plus">
-          <p>
-            Fenn ou Ammar peut leur dire la même chose. Si le groupe est tout seul, résumez vous-même la situation aux joueurs : les portraits, les faux marchands, et les deux ou trois heures qu’il leur reste. Demandez-leur aussi de choisir un faux nom.
-          </p>
+        <Autrement titre="Si S’rifa n’est plus avec eux">
+        <p>
+          Fenn connaît le village et l’auberge, et Ammar peut leur conseiller de cacher leurs noms. S’ils sont seuls, montrez-leur la fumée, puis demandez à vos joueurs quel nom ils donneront au premier habitant venu.
+        </p>
         </Autrement>
         <RuleBox title="Une trace de botte" label="Quelque chose cloche">
-          <p>
-            Sur le sentier, un personnage pose le pied à côté d’une vieille empreinte, dure comme de la brique. C’est la sienne. Le même clou manque au même endroit du talon. Il n’est pourtant jamais passé par ici.
-          </p>
-          <p>
-            Laissez-le comparer aussi longtemps qu’il veut, puis reprenez la route.
-          </p>
+        <p>
+          Un personnage remarque une vieille empreinte dans la terre du sentier, durcie comme une brique. Il pose le pied à côté : c’est la même semelle, avec le même clou manquant au talon. Il n’est pourtant jamais venu ici.
+        </p>
+        <p>
+          Laissez-le comparer, et n’expliquez rien. Chaque fois que le Thalmor essaie son géant de métal, on aperçoit un instant le monde tel qu’il aurait pu être. Dans celui-là, le personnage a déjà pris ce sentier. Les joueurs le comprendront au scénario 10.
+        </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="Ce qu’il faut noter pour la suite">
         <p>
-          D’abord, la récompense : chaque personnage gagne +1 dans une compétence dont il s’est servi cette nuit.
+          Chaque joueur ajoute +1 à une compétence utilisée pendant la nuit.
         </p>
         <p>
-          Ensuite, regardez la Distance. Plus le groupe a d’avance, plus il aura de temps au village avant l’arrivée des faux marchands. Ce temps se compte en crans, comme au scénario 1, mais cette fois un cran vaut une demi-heure.
-        </p>
-        <p>
-          Cochez enfin ce qui s’est passé à votre table.
+          Gardez précieusement la Distance finale. Au village, elle devient du temps, compté en crans d’une demi-heure, avant l’arrivée des faux marchands. Cochez ensuite les lignes qui correspondent à votre partie.
         </p>
         <Bilan
           lignes={[
-            { fait: 'La Distance finit à 5.', change: 'Les soldats ont perdu leur trace. Le groupe aura six crans au village.', quand: 'Scénario 3' },
-            { fait: 'La Distance finit à 3 ou 4.', change: 'Les éclaireurs ont vu dans quelle direction ils partaient. Le groupe aura cinq crans.', quand: 'Scénario 3' },
-            { fait: 'La Distance finit à 1 ou 2, ou le groupe a été capturé.', change: 'Les soldats savent très bien où ils vont. Le groupe aura quatre crans.', quand: 'Scénario 3' },
-            { fait: 'Le groupe a aidé Fenn.', change: 'Fenn rentre au village avec eux. Keld, l’homme qui surveille la route, l’a vu grandir et les laisse entrer. Le groupe a +2 à son premier jet de Discours au village.', quand: 'Scénario 3' },
-            { fait: 'Fenn a été laissé aux soldats, ou le groupe a été capturé.', change: 'Les portraits des avis de recherche seront ressemblants. En ville aussi, le Thalmor les reconnaîtra plus facilement.', quand: 'Scénarios 3 et 4' },
-            { fait: 'Le groupe a une cape elfique.', change: 'Hadring, le forgeron du village, l’échangera contre une arme et une armure légère pour chacun.', quand: 'Scénario 3' },
-            { fait: 'Le groupe a toujours le dossier.', change: 'Il a la carte de la ruine, et il peut prouver ce que prépare le Thalmor.', quand: 'Scénarios 3 et 4' },
-            { fait: 'S’rifa a donné sa copie de la carte.', change: 'Le groupe a la carte, mais il n’a pas de preuves. Il doit aussi un service à S’rifa.', quand: 'Acte II et scénario 8' },
-            { fait: 'Le groupe a fait crier Fenn, ou il a donné le nom de S’rifa à Larethil.', change: 'S’rifa est fâchée. Elle part au village sans le groupe et vend sa copie de la carte à un faussaire.', quand: 'Scénario 3' },
-            { fait: 'Le groupe n’a ni le dossier ni la copie.', change: 'Il trouvera la copie de la carte à l’auberge du village.', quand: 'Scénario 3' },
-            { fait: 'Ammar est resté avec le groupe jusqu’au matin.', change: 'Une fois soigné, il racontera toute l’histoire et donnera le nom de deux personnes qui savent lire la carte.', quand: 'Scénario 3' },
-            { fait: 'Les soldats ont repris Ammar cette nuit.', change: 'Le groupe a la moitié d’un petit bâton en os. En ville, un ami d’Ammar la reconnaîtra.', quand: 'Scénarios 3 et 4' },
-            { fait: 'Le groupe a été capturé alors qu’il avait la lettre prise chez Varo.', change: 'La lettre est perdue. Le groupe n’aura pas le +2 qu’elle devait lui donner pour convaincre le conseiller Daro ou la légate Serena.', quand: 'Scénario 8' }
+            { fait: 'Distance finale : 5.', change: 'Les soldats ont perdu leur trace. Six crans au village.', quand: 'Scénario 3' },
+            { fait: 'Distance finale : 3 ou 4.', change: 'Les éclaireurs ont vu leur direction. Cinq crans au village.', quand: 'Scénario 3' },
+            { fait: 'Distance finale : 1 ou 2, ou capture.', change: 'Les elfes connaissent leur destination. Quatre crans au village.', quand: 'Scénario 3' },
+            { fait: 'Fenn rentre avec le groupe.', change: 'Keld, le guetteur du village, l’a vu grandir. Il les laisse entrer, et leur premier jet de Discours à Puits-Maigre a +2.', quand: 'Scénario 3' },
+            { fait: 'Fenn est resté aux mains des elfes, ou le groupe a été capturé.', change: 'Les avis de recherche portent des portraits ressemblants. Le Thalmor reconnaîtra aussi plus facilement les personnages en ville.', quand: 'Scénarios 3 et 4' },
+            { fait: 'Le groupe a une cape elfique.', change: 'Le forgeron Hadring l’échangera contre une arme et une armure légère par personnage.', quand: 'Scénario 3' },
+            { fait: 'Le groupe a toujours le dossier.', change: 'Il a la carte de la ruine et la preuve des achats secrets du Thalmor.', quand: 'Scénarios 3 et 4' },
+            { fait: 'S’rifa leur a donné sa copie.', change: 'Ils ont la carte, sans aucune preuve, et ils doivent un service à S’rifa.', quand: 'Acte II et scénario 8' },
+            { fait: 'Le groupe s’est servi de Fenn comme appât, ou il a dénoncé S’rifa à Larethil.', change: 'S’rifa est fâchée. Elle descend seule au village et vend sa copie de la carte à Riven Sloane, un faussaire.', quand: 'Scénario 3' },
+            { fait: 'Le groupe n’a ni dossier ni copie.', change: 'La copie de la carte l’attend à l’auberge.', quand: 'Scénario 3' },
+            { fait: 'Ammar est encore avec eux à l’aube.', change: 'Une fois soigné, il raconte son histoire et leur donne les noms de deux personnes capables de lire la carte.', quand: 'Scénario 3' },
+            { fait: 'Les elfes ont repris Ammar cette nuit.', change: 'Il leur a laissé la moitié d’un petit bâton en os. En ville, un de ses amis la reconnaîtra.', quand: 'Scénarios 3 et 4' },
+            { fait: 'Larethil leur a pris la lettre de Varo.', change: 'Ils perdent le +2 de cette lettre face au conseiller Daro ou à la légate Serena.', quand: 'Scénario 8' }
           ]}
         />
       </BookSection>

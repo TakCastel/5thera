@@ -18,63 +18,63 @@ export default function Page() {
     <ScenarioPage id="act-i/the-refuge">
       <BookSection title="L’essentiel">
         <p>
-          Après la nuit, le pain chaud. Les personnages ont couru jusqu’au matin, et ils arrivent enfin à Puits-Maigre, un petit village avec un puits et une auberge, le Seau percé. On va les nourrir, les soigner et leur trouver des armes. Pour la première fois depuis longtemps, quelqu’un va leur demander comment ils vont.
+          Après une nuit passée à fuir dans la montagne, vos joueurs arrivent à Puits-Maigre, un petit village au bord du désert où une auberge, le Seau percé, vient d’ouvrir ses volets. On va leur donner à manger, les soigner et leur trouver des armes, et quelqu’un va leur demander ce qu’ils comptent faire de leur liberté.
         </p>
         <p>
-          Leurs ennemis tiennent énormément à une carte que personne dans le groupe ne sait lire. Au village, quelqu’un va leur donner le nom de deux personnes qui savent la lire, et qui habitent deux villes différentes. À la fin de la séance, les joueurs choisissent une des deux villes et partent en voyage.
+          Ils auront envie de rester toute la journée, et ils n’ont que deux ou trois heures. Trois hommes du Thalmor, déguisés en marchands, sont déjà en route pour les retrouver. Chaque aide que le groupe accepte au village rapproche leur arrivée, et les habitants risquent gros en cachant des fugitifs. Laissez les joueurs s’attacher à ces gens, puis faites entendre les chevaux.
         </p>
         <p>
-          Mais ils ne peuvent pas traîner. Trois ennemis déguisés en marchands arriveront dans deux ou trois heures. Si le groupe reste longtemps, il se fait des amis et il repart en pleine forme. S’il part tôt, il évite les faux marchands.
-        </p>
-      </BookSection>
-
-      <BookSection title="Ce qui s’est passé avant">
-        <p>
-          Hier soir, des soldats hauts-elfes ont attaqué Fort Brisegrès, la prison où se trouvaient les personnages. Ils obéissent au Thalmor, le parti qui gouverne les Hauts-Elfes. Ils venaient chercher <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, un comptable qui leur avait volé trois feuilles très gênantes.
-        </p>
-        <p>
-          Ces trois feuilles sont rangées dans un étui en cuir qu’on appelle « le dossier ». La première est une longue liste de morceaux de vieilles machines, que les Hauts-Elfes achètent en secret. La deuxième est une carte qui mène à une ruine, l’Airain creux. La troisième est un ordre : il faut faire taire tous ceux qui ont lu les deux autres. Il est signé Vaelion Sul, un mage haut-elfe que les joueurs ne connaissent pas encore. C’est le grand ennemi de la campagne.
-        </p>
-        <p>
-          Les personnages sont donc des témoins à supprimer, même s’ils n’ont pas le dossier sur eux. La <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, qui commandait l’attaque, les a poursuivis toute la nuit. Au lever du jour, elle a dû faire demi-tour, parce que le village est en Lenclume, un pays où un soldat du Thalmor risque de se faire tuer. Elle envoie donc des hommes déguisés.
+          Avant de repartir, ils doivent aussi trouver qui peut les aider à lire la carte volée au Thalmor. Au village, on leur donnera deux noms, dans deux villes différentes. Ils en choisiront une, et l’acte I se terminera sur leur départ.
         </p>
       </BookSection>
 
-      <BookSection title="Le village de Puits-Maigre">
+      <BookSection title="Ce que les joueurs ne savent pas">
         <p>
-          Une soixantaine de personnes vivent ici. Il n’y a pas d’autre eau à une journée de marche, alors toutes les caravanes de marchands s’y arrêtent, et c’est ce qui fait vivre le village.
+          La nuit dernière, le Thalmor, le parti qui gouverne les Hauts-Elfes, a attaqué Fort Brisegrès, la prison où dormaient les personnages. Il venait reprendre <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, un comptable, ainsi que les trois feuilles que cet homme lui avait volées. Elles sont rangées dans un étui de cuir que toute la campagne appelle « le dossier ».
         </p>
         <p>
-          Les habitants sont des Rougegardes. Il y a une soixantaine d’années, leurs grands-parents ont chassé les Hauts-Elfes du pays, et beaucoup en sont morts. L’Empire ne les a pas aidés, donc on n’aime ni les uns ni les autres. Les gens aideront quand même les personnages. Mais ils savent que des soldats suivent souvent les fugitifs de près, et il faut qu’on sente leur peur quand vous les jouez.
+          La première feuille est une longue liste de pièces de machines, achetées en secret et payées très cher. La deuxième est une carte qui mène à une ruine, l’Airain creux. La troisième ordonne de faire taire tous ceux qui ont lu les deux autres, et elle est signée Vaelion Sul. Les joueurs ne connaissent encore que ce nom. C’est un mage haut-elfe, et le grand ennemi de la campagne.
         </p>
         <p>
-          Le village est construit le long d’une seule rue en pente. On arrive par le haut, près d’un gros rocher où est creusé un petit sanctuaire. Une prêtresse y soigne les malades. La forge est au milieu de la descente.
+          Cet ordre vise maintenant les personnages, qu’ils aient le dossier sur eux ou qu’ils l’aient perdu. La <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, qui commandait l’attaque, les a poursuivis jusqu’à la frontière de Lenclume, puis le jour s’est levé et elle a dû s’arrêter. Dans ce pays, un soldat du Thalmor en armure risque de se faire tuer par le premier berger venu. Elle envoie donc au village le plus proche trois hommes habillés en marchands de tissu.
+        </p>
+      </BookSection>
+
+      <BookSection title="Un puits au bord du désert">
+        <p>
+          Lenclume est le pays des Rougegardes. Leurs ancêtres vivaient sur un autre continent, Yokuda, et ils sont arrivés ici en bateau quand la mer l’a englouti. Leurs descendants ont appris à vivre dans un pays où l’eau manque presque partout. À Puits-Maigre, on peint un œil bleu au-dessus de chaque porte pour que le désert n’ose pas regarder à l’intérieur.
         </p>
         <p>
-          En bas, la rue arrive sur une place avec le puits. L’auberge du Seau percé donne sur cette place. Derrière, il y a une cour pour les chariots, puis un enclos pour les bêtes. De l’autre côté de la place, une route sort du village vers l’ouest.
+          Une soixantaine de personnes habitent là, autour du seul puits qu’on trouve à une journée de marche. Toutes les caravanes s’y arrêtent, et le village vit de ce qu’elles achètent.
+        </p>
+        <p>
+          Il y a soixante ans, l’Empire a cédé une partie de Lenclume aux Hauts-Elfes pour obtenir la paix. Les Rougegardes ont continué la guerre tout seuls et ils ont fini par la gagner, mais chaque famille du village y a perdu quelqu’un. Les noms des morts sont inscrits sur les pierres rouges de la frontière, et on monte les repeindre au printemps. Les habitants n’aiment donc ni l’Empire ni les Hauts-Elfes. Ils aideront volontiers des gens que le Thalmor poursuit, tout en sachant ce qu’il fait aux villages qui cachent des fugitifs. Quand vous les jouez, faites-leur souvent regarder la route.
+        </p>
+        <p>
+          Le village tient dans une seule rue en pente. On arrive par le haut, à côté d’un gros rocher où l’on a creusé un sanctuaire, et une prêtresse y soigne les malades. On passe devant la forge à mi-pente, puis on débouche sur la place du puits.
+        </p>
+        <p>
+          L’auberge du Seau percé donne sur cette place. Elle a derrière elle une cour pour les chariots, puis un enclos pour les bêtes. La route de l’ouest part de l’autre côté de la place.
         </p>
         <Plan id="act-i/the-refuge" cle="village" />
-        <RuleBox title="Le temps qui reste avant les faux marchands" label="Règle">
+        <RuleBox title="L’horloge du village" label="Règle">
           <p>
-            Comme au scénario 1, dessinez un cercle et coupez-le en parts. Chaque part s’appelle un cran et représente une demi-heure. C’est l’horloge du village. Quand le groupe passe du temps quelque part, vous coloriez une part.
+            Dessinez un cercle au milieu de la table, comme au scénario 1, et coupez-le en parts. Chaque part est un cran, et cette fois un cran dure une demi-heure. Vous en coloriez un quand le groupe passe du temps quelque part. Une fois le cercle plein, les faux marchands entrent dans le village et vous jouez « Trois marchands sans marchandise », plus bas.
           </p>
           <p>
-            Le nombre de parts dépend de la Distance que vous avez notée à la fin du scénario 2. C’est l’avance que le groupe avait sur ses poursuivants.
+            Le nombre de crans dépend de la Distance notée à la fin du scénario 2, c’est-à-dire de l’avance que le groupe avait sur les soldats.
           </p>
           <p><strong>Distance 5 :</strong> six crans.</p>
           <p><strong>Distance 3 ou 4 :</strong> cinq crans.</p>
-          <p><strong>Distance 1 ou 2 :</strong> quatre crans. C’est pareil si le groupe a été capturé pendant la nuit.</p>
+          <p><strong>Distance 1 ou 2, ou groupe capturé pendant la nuit :</strong> quatre crans.</p>
           <p>
-            Quatre choses prennent du temps au village : manger à l’auberge, se faire soigner, passer à la forge et aller chercher une mule perdue. Chacune coûte 1 cran. Dites-le aux joueurs avant qu’ils décident.
+            Manger à l’auberge, se faire soigner, passer à la forge et aller chercher une mule perdue coûtent 1 cran chacun. Annoncez toujours ce prix avant que les joueurs se décident.
           </p>
           <p>
-            Le groupe peut se séparer. Si deux personnages vont chez la guérisseuse pendant que les autres sont à la forge, ça ne coûte qu’un seul cran, mais chacun ne profite que de l’endroit où il est allé.
+            Le groupe peut se séparer. Si deux personnages vont se faire soigner pendant que les autres sont à la forge, vous ne coloriez qu’un seul cran, mais chacun ne profite que de l’endroit où il est allé.
           </p>
           <p>
-            Si les joueurs demandent combien ils ont d’argent et qu’ils ont gardé leurs affaires, dites que le groupe a une vingtaine de septims, les pièces d’or du pays. Sinon, ils n’ont rien et ils paient en travaillant. Ne comptez pas les petites dépenses.
-          </p>
-          <p>
-            <strong>Quand tout est colorié,</strong> les faux marchands entrent dans le village. Jouez « Les faux marchands arrivent », plus bas.
+            Si les personnages ont gardé leurs affaires, ils ont en tout une vingtaine de septims, les pièces d’or de Tamriel. Sinon, ils n’ont rien et ils paient en travaillant. Ne comptez pas les petites dépenses.
           </p>
         </RuleBox>
       </BookSection>
@@ -82,138 +82,141 @@ export default function Page() {
       <BookSection title="Keld garde l’entrée du village">
         <ALire>
           <p>
-            Ça sent le pain chaud. Vous n’avez rien mangé depuis hier. Le chemin contourne un gros rocher, et derrière vous découvrez une rue de terre qui descend entre des maisons basses aux murs jaunes. Au-dessus de chaque porte, quelqu’un a peint un œil bleu. C’est pour que le désert n’ose pas regarder à l’intérieur.
+            Le sentier contourne un rocher haut comme une maison, et une odeur de pain chaud vous arrive en plein visage. De l’autre côté, une rue de terre descend entre des murs jaunes jusqu’à un puits, où des femmes attendent leur tour avec des seaux. Au-dessus de chaque porte, quelqu’un a peint un œil bleu.
           </p>
           <p>
-            Une petite fille vous fait bonjour de la main. Sa mère la rattrape par le col et la fait rentrer. Un homme se lève de son banc, prend sa lance et vient se mettre au milieu de la rue. Il regarde vos poignets, puis la route derrière vous.
+            Une petite fille vous fait bonjour de la main. Sa mère la rattrape par le col, la pousse à l’intérieur, et vous entendez tomber une barre derrière la porte. Un homme se lève alors de son banc, prend sa lance et vient se planter au milieu de la rue. Il regarde vos poignets, puis la route derrière vous.
           </p>
         </ALire>
         <p>
-          Cet homme, c’est <Pnj slug="watchman-keld-orrin">Keld Orrin</Pnj>, le guetteur du village. Il surveille la route, comme son père avant lui. À côté de son banc, une cloche est accrochée à un poteau. Quand il la sonne, tous les voisins arrivent.
+          C’est <Pnj slug="watchman-keld-orrin">Keld Orrin</Pnj>, le guetteur du village. Il surveille cette route comme son père avant lui, et il a près de son banc une cloche qui fait sortir tous les voisins quand il la sonne. Il a remarqué la marque des fers sur les poignets des personnages et il sait très bien d’où ils sortent. Leurs crimes ne l’intéressent pas. Il veut savoir combien de temps il lui reste avant de voir arriver des soldats.
         </p>
         <p>
-          Les personnages ont porté des fers pendant des semaines et ça se voit sur leurs poignets. Keld a compris d’où ils sortent. Leur passé ne l’intéresse pas, il veut seulement savoir si des soldats vont arriver derrière eux.
+          « Vous venez du fort. » Il attend un moment. « On l’a vu brûler d’ici. Ma sœur m’a tiré du lit, elle croyait que c’était la forge. Alors, ceux qui ont mis le feu, ils sont loin derrière vous ? »
         </p>
         <p>
-          « Vous venez du fort. Ne dites pas non, il n’y a rien d’autre, là-haut. On a vu l’incendie d’ici. Ma sœur m’a tiré du lit, elle croyait que c’était la forge. » Il regarde encore la route. « Ce que vous avez fait avant, c’est votre affaire. Est-ce qu’il y a des soldats derrière vous ? »
+          Si les joueurs demandent s’il va les chasser, il secoue la tête. « Il n’y a pas d’autre eau à une journée de marche. On ne chasse personne du puits. Moi, je veux juste savoir quand je dois faire rentrer les enfants. »
         </p>
         <p>
-          Il leur demande aussi comment ils s’appellent. C’est là que servent les faux noms choisis à la fin du scénario 2. Si un personnage donne le vrai, notez-le, parce qu’il est peut-être écrit sur une affiche un peu plus bas dans la rue.
-        </p>
-        <p>
-          Si Keld se méfie du groupe, il le surveille toute la matinée. Le DD des jets de Furtivité au village, c’est-à-dire le chiffre à atteindre, augmente alors de 2. Ça ne compte qu’une fois, même s’il a plusieurs raisons de se méfier.
+          Il leur demande aussi leurs noms. C’est le moment d’utiliser les faux noms choisis à la fin du scénario 2. Si quelqu’un donne le vrai, notez-le, car il est peut-être écrit sur un avis de recherche en bas de la rue.
         </p>
         <Choix
           options={[
             {
               quoi: 'Dire la vérité',
-              suite: 'Keld fait la grimace, il demande combien il y a de soldats, puis il les laisse passer. Il se souviendra qu’ils ont été honnêtes. Quand les faux marchands seront là, le groupe aura +2 pour lui demander de les chasser.'
+              suite: 'Keld fait la grimace, demande combien il y a de soldats et s’écarte pour les laisser passer. Il se souviendra de leur honnêteté. Quand les faux marchands seront là, le groupe aura +2 pour le convaincre de les chasser.'
             },
             {
               quoi: 'Mentir',
-              suite: 'Il n’en croit pas un mot. Il les laisse entrer quand même, mais il va les surveiller.'
+              suite: 'Il n’en croit pas un mot. Il les laisse entrer parce qu’ils ont soif, mais il les surveille.'
             },
             {
-              quoi: 'Passer par le sentier du nord pour l’éviter',
-              suite: 'Ce petit sentier fait le tour des maisons et arrive derrière l’auberge. Keld ne les voit pas tout de suite. Une heure plus tard, il les remarque sur la place et se met à les surveiller.'
+              quoi: 'Prendre le sentier du nord pour l’éviter',
+              suite: 'Ce petit sentier fait le tour des maisons et arrive derrière l’auberge. Une heure plus tard, Keld découvre sur la place des inconnus qu’il n’a pas vus entrer, et il se met à les surveiller.'
             }
           ]}
         />
+        <p>
+          Quand Keld surveille le groupe, le DD des jets de Furtivité au village, c’est-à-dire le chiffre à atteindre, augmente de 2. On ne l’augmente qu’une fois, même s’il a plusieurs raisons de se méfier.
+        </p>
 
-        <BookHeading>Fenn rentre chez lui</BookHeading>
+        <BookHeading>Fenn rentre chez sa mère</BookHeading>
         <p>
-          Au scénario 2, les personnages ont trouvé un jeune soldat blessé dans un buisson d’épines. Il s’appelle Fenn, il a dix-sept ans, et il est né à Puits-Maigre. S’il est avec le groupe, Keld le reconnaît de loin et il baisse sa lance.
+          Au scénario 2, les personnages ont trouvé dans un buisson d’épines un soldat blessé de dix-sept ans, Fenn. Il est né à Puits-Maigre, et Keld lui avait conseillé de ne pas s’engager. S’il est avec le groupe, Keld le reconnaît de loin et baisse sa lance.
         </p>
-        <p>« Ta mère te croit mort. Elle a passé la nuit dehors à regarder brûler ce fort. »</p>
-        <p>« C’est eux qui m’ont ramené », dit Fenn. Il veut ajouter quelque chose, mais il se met à pleurer.</p>
+        <p>« Ta mère te croit mort. Elle a passé la nuit dehors, à regarder brûler ce fort. »</p>
+        <p>« C’est eux qui m’ont ramené », dit Fenn. Il veut ajouter quelque chose et il se met à pleurer.</p>
         <p>
-          « Bon. Viens. On va passer par derrière, tu ne vas pas la retrouver comme ça devant tout le monde. »
+          « Bon. Viens. On va passer par derrière. Tu ne vas pas la retrouver comme ça devant tout le monde. »
         </p>
         <p>
-          Keld ne pose pas d’autre question et le groupe peut entrer. La nouvelle fait vite le tour des maisons, et le groupe a +2 à son premier jet de Discours au village.
+          Keld laisse entrer le groupe sans poser d’autre question. La nouvelle court de maison en maison, et les personnages ont +2 à leur premier jet de Discours au village.
         </p>
         <Autrement titre="Si le groupe a abandonné Fenn dans la montagne">
           <p>
-            Keld leur demande : « On a un petit d’ici qui était soldat, là-haut. Fenn. Vous ne l’auriez pas vu ? »
+            Avant de les laisser passer, Keld pose une dernière question. « On a un petit d’ici qui était soldat, là-haut. Fenn. Vous ne l’auriez pas vu ? »
           </p>
           <p>
-            Si les personnages avouent qu’ils l’ont laissé, Keld ne répond rien et il va prévenir la mère. Il les laisse boire et manger, mais ils n’auront pas de +2 pour lui demander de chasser les faux marchands, même s’ils lui ont dit la vérité sur les soldats. S’ils mentent, une femme vient leur poser la même question une heure plus tard, près du puits. C’est la mère de Fenn.
+            Si les personnages avouent qu’ils l’ont laissé, il ne répond rien et il part prévenir la mère. Ils pourront boire et manger au village, mais ils perdent le +2 qu’ils avaient peut-être gagné en lui disant la vérité sur les soldats.
+          </p>
+          <p>
+            S’ils mentent, une femme vient leur poser la même question une heure plus tard, près du puits. C’est la mère de Fenn, et elle a fait toute la rue porte après porte.
           </p>
         </Autrement>
 
-        <BookHeading>Ce qu’on raconte sur eux au village</BookHeading>
+        <BookHeading>Un muletier raconte la nuit du fort</BookHeading>
         <p>
-          Au scénario 1, un autre soldat, Quintus, était coincé sous une poutre dans l’infirmerie en feu. Si les personnages sont entrés dans cette pièce, des soldats ont vu ce qu’ils ont fait. Pendant la nuit, ils l’ont raconté à un muletier, un marchand qui voyage avec ses mules. Il est arrivé à l’auberge ce matin et il répète l’histoire à tout le monde.
+          Un muletier, un marchand qui voyage avec ses mules, est arrivé à l’auberge ce matin. Cette nuit, il a croisé des soldats de l’Empire qui fuyaient l’incendie, et il répète leur histoire à qui veut l’entendre.
         </p>
         <p>
-          Si le groupe a sauvé Quintus, on parle des prisonniers qui sont entrés dans le feu pour aider un gamin. Les gens leur sourient dans la rue, et l’aubergiste les aidera sans discuter.
+          Elle parle des personnages s’ils sont entrés dans l’infirmerie en feu, au scénario 1. Un soldat de dix-neuf ans, Quintus, y était coincé sous une poutre.
         </p>
         <p>
-          S’il l’a abandonné, on parle des évadés qui ont regardé brûler un garçon de dix-neuf ans. Personne ne les dénoncera, mais personne ne leur fera de cadeau. Pour chaque service, il faut d’abord payer quelques pièces, ou faire une corvée qui prend 1 cran de plus.
+          S’ils l’ont sauvé, on se raconte au puits que des prisonniers sont entrés dans le feu pour aider un gamin. Les gens leur sourient dans la rue, et l’aubergiste les aidera sans discuter.
+        </p>
+        <p>
+          S’ils l’ont laissé là, on se raconte que des évadés ont regardé brûler un garçon. Personne ne les dénoncera, mais pour chaque service, on leur demande d’abord quelques pièces, ou une corvée qui coûte 1 cran de plus.
         </p>
       </BookSection>
 
-      <BookSection title="Un avis de recherche sur la place">
+      <BookSection title="Deux cents septims pour les retrouver">
         <p>
-          Pour aller à l’auberge, les personnages traversent la place et passent devant le panneau où l’on accroche les annonces du village. Une des feuilles est toute neuve. C’est un avis de recherche, et c’est d’eux qu’il parle.
+          Pour aller à l’auberge, on traverse la place et on passe devant le panneau où le village accroche ses annonces. Entre une chèvre à vendre et une clé perdue, quelqu’un a cloué une feuille toute neuve. Elle promet deux cents septims, plus d’argent que personne ici n’en a jamais eu dans la main, à celui qui aidera à retrouver les « voleurs et incendiaires » de Fort Brisegrès.
         </p>
         <p>
-          Demandez un jet de Perception DD 10. S’il est réussi, ils voient l’avis avant tout le monde. S’il est raté, un enfant est déjà en train de le lire à voix haute, et le muletier écoute.
+          Demandez un jet de Perception DD 10. S’il est réussi, les personnages voient l’avis avant tout le monde. S’il est raté, un enfant est déjà en train de le lire à voix haute, et le muletier écoute.
         </p>
         <p>
-          L’avis promet deux cents septims, une belle somme, à la personne qui aidera à retrouver des « voleurs et incendiaires ». Pour toucher l’argent, il suffit de laisser un mot à l’auberge pour « des marchands de passage ».
+          Larethil l’a fait écrire pendant la nuit, et un homme du pays, payé pour ça, est venu le clouer à cheval avant l’aube. Le texte ne parle pas du Thalmor, sinon les habitants l’auraient déchiré. Il dit seulement que pour toucher la prime, il faut laisser un mot à l’auberge, au nom de « marchands de passage ». L’aubergiste n’est pas au courant.
         </p>
         <p>
-          C’est Larethil qui l’a fait écrire pendant la nuit. Elle a payé un homme du pays pour venir le clouer ici à cheval, au petit matin. Elle s’est bien gardée de le signer du nom du Thalmor, parce que les habitants l’auraient déchiré tout de suite. L’aubergiste, elle, ne sait pas qu’on se sert de son auberge.
+          Décrivez bien aux joueurs le cachet de cire en bas de la feuille. On y voit trois plumes autour d’un œil, le même dessin que sur l’étui du dossier. Larethil a pensé que personne ne le connaîtrait dans un si petit village, et ce cachet peut prouver que l’avis vient du Thalmor.
         </p>
         <p>
-          Il y a quand même un indice. En bas de la feuille, un cachet de cire montre trois plumes autour d’un œil. C’est le même dessin que sur l’étui du dossier. Larethil s’est dit que personne ne le connaîtrait au village. Décrivez bien ce dessin aux joueurs.
-        </p>
-        <p>
-          Regardez ensuite vos notes des deux premiers scénarios pour savoir si leur portrait est ressemblant. Il l’est dans quatre cas :
+          Regardez ensuite vos notes des deux premiers scénarios pour savoir si les portraits sont ressemblants. Ils le sont dans quatre cas.
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
-          <li>L’espion Elyndor a vu leurs visages au fort, quand il volait le dossier dans la salle des casiers.</li>
+          <li>L’espion Elyndor a vu les visages des personnages au fort, quand il volait le dossier dans la salle des casiers.</li>
           <li>Ils ont volé les clés de Brolin, le gardien des cachots, et ils l’ont laissé sur place.</li>
           <li>Ils ont laissé Fenn aux soldats dans la montagne.</li>
           <li>Ils ont été capturés pendant la nuit.</li>
         </ul>
         <p>
-          Dans tous les autres cas, l’avis parle seulement de gens en haillons, et ça pourrait être n’importe qui.
+          Sinon, l’avis décrit vaguement des gens en haillons, et la moitié des voyageurs y ressemble.
         </p>
         <p>
-          Leurs vrais noms sont écrits aussi, sauf s’ils ont aidé la sergente Dalia au fort. Elle les a inscrits parmi les morts, donc dans ce cas il n’y a aucun nom sur l’avis.
+          Leurs vrais noms y figurent aussi, sauf s’ils ont aidé la sergente Dalia au fort. Elle les a inscrits parmi les morts, et le Thalmor n’a donc trouvé aucun nom à recopier.
         </p>
         <Choix
           options={[
             {
               quoi: 'Arracher l’avis',
-              suite: 'Plus personne ne pourra le lire. Le groupe garde la feuille, et son cachet suffira à prouver à Keld que les faux marchands viennent du Thalmor. Elle servira encore en ville, au scénario 4. Par contre, un enfant a tout vu et il va le raconter à tout le monde.'
+              suite: 'Plus personne ne le lira, et le groupe garde la feuille. Son cachet suffira à prouver à Keld que les faux marchands viennent du Thalmor, et il servira encore en ville, au scénario 4. Mais un enfant a tout vu, et il va le raconter dans toute la rue.'
             },
             {
               quoi: 'Le laisser en place',
-              suite: 'Personne ne remarque les personnages. Mais le muletier finira par lire l’avis, et il a besoin d’argent.'
+              suite: 'Personne ne remarque les personnages. Le muletier finira par lire l’avis, et il a besoin d’argent.'
             },
             {
               quoi: 'Le remplacer par un faux',
               test: 'Vol à la tire DD 12',
-              suite: 'Un faussaire, Riven Sloane, est assis à l’auberge. Si les personnages lui parlent de l’avis, il propose d’en écrire un autre, qui décrit des gens complètement différents, partis vers le sud. Le jet sert à échanger les deux feuilles sans se faire voir. Le groupe garde le vrai avis, et il doit maintenant un service à Riven.',
+              suite: 'Un faussaire, Riven Sloane, est assis à l’auberge. Si les personnages lui parlent de l’avis, il en écrit un autre, qui décrit des gens complètement différents, partis vers le sud. Le jet sert à échanger les deux feuilles sans se faire voir. Le groupe garde le vrai avis, et il doit maintenant un service à Riven.',
               rate: 'le faux est en place, mais un habitant a vu l’échange. Il veut dix septims, sinon il racontera tout aux faux marchands.'
             }
           ]}
         />
       </BookSection>
 
-      <BookSection title="Un repas à l’auberge du Seau percé">
+      <BookSection title="À table au Seau percé">
         <p>
-          L’auberge a une grande salle avec cinq tables et un comptoir. Au fond, une porte mène à une petite salle plus tranquille. Une autre, au bout du comptoir, donne sur la cour des chariots.
+          L’auberge a une grande salle avec cinq tables et un comptoir. Une porte, au fond, mène à une salle plus petite et plus tranquille, et une autre, au bout du comptoir, donne sur la cour des chariots.
         </p>
         <p>
-          Si les personnages mangent ici, ça leur coûte 1 cran, et chacun regagne 1d6 de Santé et 2 de Magie.
+          Un repas coûte 1 cran, et chacun y regagne 1d6 de Santé et 2 de Magie.
         </p>
         <Plan id="act-i/the-refuge" cle="auberge" />
         <p>
-          La patronne s’appelle <Pnj slug="mara-lys">Mara-Lys</Pnj>. C’est une femme solide d’une quarantaine d’années. Son mari est mort et elle élève seule son fils Joss, un petit garçon qui dit tout ce qu’il voit. Elle ne refuse jamais une soupe à quelqu’un qui a faim, mais elle a peur pour Joss et elle veut savoir quel danger les personnages apportent chez elle.
+          La patronne, <Pnj slug="mara-lys">Mara-Lys</Pnj>, est une Bretonne solide d’une quarantaine d’années. Elle est venue de la province voisine avec un mari caravanier, il est mort de fièvre, et elle élève seule leur petit garçon, Joss. Elle n’a jamais refusé une soupe à quelqu’un qui avait faim. Mais elle voit entrer des gens couverts de boue et de suie, et elle veut savoir quel danger les suit chez elle.
         </p>
         <p>
           « Asseyez-vous. Non, pas là, vous allez me mettre de la boue sur le banc. » Elle les compte du doigt. « Le fort, c’est vous ? »
@@ -222,13 +225,16 @@ export default function Page() {
         <p>
           « Je vois bien. Va chercher de l’eau. » Elle attend qu’il soit sorti. « J’ai du pain et il me reste de la soupe d’hier. Vous mangerez, de toute façon. Mais mon fils dort juste au-dessus de cette salle. Alors dites-moi qui vous cherche. »
         </p>
+        <p>
+          Si on lui demande pourquoi elle les aide, elle hausse les épaules et continue à couper le pain. « Quand mon mari est tombé malade, toute la rue lui a porté à manger. Et on n’était même pas d’ici. »
+        </p>
         <Choix
           options={[
             {
               quoi: 'Rassurer Mara-Lys',
               test: 'Discours DD 10',
-              suite: 'Elle les installe dans la salle du fond, où personne ne peut les voir. Puis elle soulève un tapis et leur montre une trappe. En dessous, une cave et un passage mènent dehors, dans des buissons derrière l’enclos des bêtes. « Si des gens louches arrivent, vous filez par là. » Si le groupe a sauvé Quintus, elle fait tout ça sans jet.',
-              rate: 'elle leur sert à manger, mais à la table de la fenêtre, où toute la place les voit. Et elle envoie Joss prévenir Keld, qui se met à les surveiller.'
+              suite: 'Elle les installe dans la salle du fond, où personne ne peut les voir. Puis elle soulève un tapis et leur montre une trappe. Elle descend à une cave, et de là un passage ressort dans des buissons, derrière l’enclos des bêtes. « Si quelqu’un arrive et que je parle fort, vous filez par là. » Si le groupe a sauvé Quintus, elle fait tout ça sans jet.',
+              rate: 'elle leur sert à manger à la table de la fenêtre, où toute la place les voit, et elle envoie Joss prévenir Keld, qui se met à les surveiller.'
             },
             {
               quoi: 'Poser quelques pièces sur la table',
@@ -237,32 +243,32 @@ export default function Page() {
           ]}
         />
         <p>
-          Pendant le repas, présentez les autres clients. Ils vont tous servir dans la suite.
+          Pendant le repas, présentez les autres clients. Le groupe aura affaire à chacun d’eux.
         </p>
         <p>
-          Au comptoir, un homme-chat très élégant boit du thé. C’est <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, un marchand khajiit. Les chariots de la cour sont à lui. À côté de lui, le muletier raconte l’incendie du fort pour la dixième fois.
+          Au comptoir, un homme-chat au pelage couleur de sable boit du thé, une bague à chaque doigt. C’est <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, un marchand du peuple des Khajiits, et les chariots de la cour sont à lui. À côté de lui, le muletier recommence l’histoire de l’incendie.
         </p>
         <p>
-          À la table du coin, un homme lit une lettre, mais il ne tourne jamais la page. C’est <Pnj slug="riven-sloane">Riven Sloane</Pnj>, le faussaire. Il gagne sa vie en fabriquant de faux papiers, et il écoute tout ce que disent les personnages.
+          À la table du coin, un Breton à la barbe bien taillée lit une lettre dont il ne tourne jamais la page. C’est <Pnj slug="riven-sloane">Riven Sloane</Pnj>. Il gagne sa vie en fabriquant de faux papiers, et il écoute tout ce que disent les personnages.
         </p>
         <p>
-          Enfin, quelqu’un dort sur un banc, les bras croisés sur sa veste. C’est <Pnj slug="srifa">S’rifa</Pnj>, la contrebandière khajiite qui était dans la cellule d’en face au scénario 1. Elle est arrivée au village un peu avant les personnages, et elle fait semblant de dormir.
+          Enfin, quelqu’un dort sur un banc, les bras croisés sur sa veste. C’est <Pnj slug="srifa">S’rifa</Pnj>, la contrebandière khajiite qui était enfermée en face d’eux au scénario 1. Elle est arrivée un peu avant le groupe. Si vos joueurs l’observent, dites-leur qu’une de ses oreilles se tourne vers celui qui parle.
         </p>
         <Autrement titre="Si S’rifa est fâchée avec le groupe">
           <p>
-            C’est le cas si les personnages sont partis sans elle au scénario 1. C’est aussi le cas si, au scénario 2, ils ont fait crier Fenn pour attirer les soldats, ou s’ils ont donné le nom de S’rifa à Larethil. Elle est déjà passée à l’auberge ce matin et elle n’est pas restée. Le banc est vide.
+            Elle est fâchée si les personnages sont partis sans elle au scénario 1. Elle l’est aussi si, au scénario 2, ils ont fait crier Fenn pour attirer les soldats, ou s’ils ont donné son nom à Larethil. Dans ce cas, elle est repartie de l’auberge avant leur arrivée et le banc est vide.
           </p>
         </Autrement>
 
         <BookHeading>Le muletier veut toucher la prime</BookHeading>
         <p>
-          Le muletier doit de l’argent à la moitié des marchands de la région, et les deux cents septims de l’avis le sauveraient. S’il a lu l’avis, ou s’il l’a entendu lire, il finira par comprendre que c’est le groupe qu’on cherche.
+          Le muletier doit de l’argent à la moitié des marchands de la région, et deux cents septims effaceraient toutes ses dettes. S’il a lu l’avis, ou s’il l’a entendu lire, il finira par comprendre que c’est le groupe qu’on cherche.
         </p>
         <p>
-          Si le portrait est ressemblant, ou si un personnage se présente avec un vrai nom qui est écrit sur l’avis, il les reconnaît dès le premier cran. Si l’avis est vague, il lui faut trois crans.
+          Si le portrait est ressemblant, ou si un personnage s’est présenté sous un vrai nom écrit sur l’avis, il les reconnaît dès le premier cran. Si l’avis est vague, il lui faut trois crans.
         </p>
         <p>
-          Montrez aux joueurs qu’il se passe quelque chose. Quand ils sortent de l’auberge, par exemple, le muletier sort juste après eux. Il fait semblant de serrer une sangle sur sa mule, et ça fait cinq minutes qu’il serre la même.
+          Donnez aux joueurs une chance de s’en apercevoir. Quand ils quittent l’auberge, par exemple, il sort juste derrière eux et s’arrête pour resserrer la sangle de sa mule. S’ils se retournent un peu plus loin, il est encore en train de serrer la même sangle, et il les regarde.
         </p>
         <Choix
           options={[
@@ -276,48 +282,46 @@ export default function Page() {
               suite: 'Il devient tout pâle. Son grand-père est mort à la guerre contre les Hauts-Elfes, et il ne savait pas que c’étaient eux qui payaient. Il ne dira rien.'
             },
             {
+              quoi: 'Le menacer ou l’enfermer',
+              suite: 'S’ils le menacent, il promet tout ce qu’ils veulent, puis il parle dès que les faux marchands sont là. S’ils l’enferment, quelqu’un finit par l’entendre taper, et Keld se met à surveiller le groupe.'
+            },
+            {
               quoi: 'Le laisser faire',
-              suite: 'Il les suit de loin et il repère l’endroit où ils se cachent. Quand les faux marchands arriveront, il le leur montrera.'
+              suite: 'Il les suit de loin et repère l’endroit où ils se cachent. Quand les faux marchands arriveront, il le leur montrera.'
             }
           ]}
         />
-        <p>
-          Si les joueurs le menacent, il promet tout ce qu’ils veulent, mais il parle dès que les faux marchands sont là. S’ils l’enferment, quelqu’un finit par l’entendre taper et Keld surveille le groupe.
-        </p>
         <RuleBox title="Joss attend son histoire" label="Quelque chose cloche">
           <p>
             Joss, le fils de l’aubergiste, tire un personnage par la manche. « Tu m’avais promis une histoire. »
           </p>
           <p>
-            « Quand ça ? »
+            Si le joueur demande quand, Joss montre un tabouret près du feu. « Ben, hier. Tu étais assis là. »
           </p>
           <p>
-            « Ben, hier. Tu étais assis là. » Il montre un tabouret. Hier, ce personnage était en prison.
-          </p>
-          <p>
-            Joss n’en démord pas, et sa mère l’envoie chercher du bois. Notez le nom du personnage. Au scénario 15, le garçon viendra réclamer son histoire.
+            Hier, ce personnage était en prison. Joss n’en démord pas, jusqu’à ce que sa mère l’envoie chercher du bois. N’expliquez rien aux joueurs et notez le nom du personnage. Au scénario 15, le garçon viendra réclamer son histoire.
           </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="Trois habitants peuvent les aider">
         <p>
-          Au village, les personnages peuvent encore se faire soigner, trouver des armes, ou rendre service à un marchand qui les emmènera en voyage. Mettez l’horloge devant les joueurs et laissez-les se répartir.
+          Les personnages peuvent encore se faire soigner, trouver des armes, ou rendre service à un marchand qui les emmènera en voyage. Mettez l’horloge devant les joueurs et laissez-les se répartir.
         </p>
 
-        <BookHeading>Sœur Anara soigne les blessés</BookHeading>
+        <BookHeading>Sœur Anara soigne tout le monde</BookHeading>
         <p>
-          Le sanctuaire est la petite pièce creusée dans le gros rocher, à l’entrée du village. Il y fait frais. Au fond, il y a un autel dédié à Mara, la déesse de la compassion. Deux des quatre paillasses sont occupées par des hommes qui ont la fièvre. Ils travaillent pour Ra’zzir, le marchand khajiit de l’auberge.
+          Il fait frais dans le sanctuaire, la petite pièce creusée dans le rocher à l’entrée du village. L’autel est au fond. Deux des quatre paillasses sont occupées par des hommes brûlants de fièvre, qui travaillent pour Ra’zzir, le marchand khajiit de l’auberge.
         </p>
         <Plan id="act-i/the-refuge" cle="sanctuaire" />
         <p>
-          <Pnj slug="sister-anara">Sœur Anara</Pnj> est la prêtresse. C’est une petite femme ronde de soixante ans, et elle soigne tout le monde sans demander ce qu’on a fait. Elle a une seule règle : on laisse ses armes à l’entrée.
+          <Pnj slug="sister-anara">Sœur Anara</Pnj>, une petite femme ronde de soixante ans, est prêtresse de Mara, la déesse de la compassion. Les Rougegardes en prient une qui lui ressemble beaucoup, Morwha, et ils la représentent toujours avec quatre bras. Anara soigne n’importe qui sans demander ce qu’il a fait, à condition qu’il laisse ses armes à l’entrée. Elle bavarde pour que ses malades pensent à autre chose qu’à l’aiguille.
         </p>
         <p>
-          Pendant qu’elle travaille, elle parle beaucoup, et elle finit par poser une vraie question. « Vous étiez enfermés, vous. Ne bougez pas, ça va piquer. » Elle serre le bandage. « Et maintenant que vous êtes dehors, vous allez faire quoi ? Je ne parle pas de ce soir. »
+          « Ne regardez pas votre bras. Les gens d’ici trouvent que ma déesse n’a pas assez de mains, vous le saviez ? La leur en a quatre. Ils disent que c’est pour attraper plus de maris. » Elle serre le bandage. « Voilà. Et vous, maintenant que vous êtes dehors, vous allez faire quoi ? Je ne parle pas de ce soir. »
         </p>
         <p>
-          Laissez les joueurs prendre leur temps. Ils n’ont pas arrêté de courir depuis le début, et c’est une bonne occasion de dire qui est leur personnage et ce qu’il veut.
+          Laissez les joueurs prendre leur temps. Leurs personnages courent depuis le début de la campagne, et c’est une bonne occasion de dire qui ils sont et ce qu’ils veulent.
         </p>
         <Choix
           options={[
@@ -328,17 +332,17 @@ export default function Page() {
             },
             {
               quoi: 'Répondre franchement à sa question',
-              suite: 'Même « je n’en sais rien » lui convient, du moment que c’est sincère. Elle hoche la tête et elle pousse une dalle sous l’autel. Il y a un trou en dessous, où six personnes peuvent se cacher en se serrant. « Au cas où », dit-elle.'
+              suite: 'Même « je n’en sais rien » lui convient, du moment que c’est sincère. Elle hoche la tête, pousse une dalle sous l’autel et leur montre un trou où six personnes peuvent se cacher en se serrant. « J’en ai déjà soigné, des gens que le Thalmor avait interrogés. Alors si vous entendez des chevaux, vous venez ici. »'
             }
           ]}
         />
 
-        <BookHeading>Hadring leur donne des armes</BookHeading>
+        <BookHeading>Hadring cache des lances sous son charbon</BookHeading>
         <p>
-          La forge est au milieu de la rue. Le forgeron, <Pnj slug="hadring">Hadring</Pnj>, est un grand gaillard blond aux bras couverts de vieilles brûlures. Il vient de Bordeciel, un pays froid très au nord, et il parle peu.
+          La forge est au milieu de la rue. Le forgeron, <Pnj slug="hadring">Hadring</Pnj>, est un grand Nordique blond aux bras couverts de vieilles brûlures. Il vient de Bordeciel, un pays froid très au nord, où son petit frère priait Talos malgré l’interdiction du Thalmor. Un matin, des soldats elfes sont venus chercher le garçon, et Hadring ne l’a jamais revu.
         </p>
         <p>
-          Il déteste le Thalmor. Son frère priait Talos, un dieu que le Thalmor a fait interdire. Un matin, des soldats elfes sont venus le chercher, et Hadring ne l’a jamais revu. Depuis, il cache douze lances sous son tas de charbon, pour le jour où les elfes viendront ici.
+          Depuis, il garde douze lances sous son tas de charbon, pour le jour où ces soldats viendront ici. Il ne parle pas de son frère à des inconnus. Mais si les personnages lui disent qui les poursuit, il pose son marteau et leur demande ce qu’il leur faut.
         </p>
         <Choix
           options={[
@@ -349,30 +353,36 @@ export default function Page() {
             },
             {
               quoi: 'Lui offrir une cape ou une lame du Thalmor',
-              suite: 'Le groupe en a peut-être pris une à un soldat pendant la nuit. Hadring est ravi, il la cloue au-dessus de sa porte. Pour la peine, il donne une arme et une armure légère à tout le monde, même à ceux qui ne sont pas venus.'
+              suite: 'Le groupe en a peut-être pris une à un soldat pendant la nuit. Hadring la cloue au-dessus de sa porte et recule de trois pas pour mieux la voir. En échange, il donne une arme et une armure légère à tout le monde, même à ceux qui ne sont pas venus.'
             },
             {
               quoi: 'Lui lire la liste d’achats du dossier',
-              suite: 'Hadring s’y connaît en métal. Quand on arrive aux anneaux, il s’arrête de taper et il fait relire deux fois leur taille.'
+              suite: 'Hadring s’y connaît en métal. Il continue à taper en écoutant, puis on arrive aux anneaux. Il s’arrête et fait relire deux fois leur taille.'
             }
           ]}
         />
         <p>
-          « Non, les gros. Relisez les gros. » Il compte sur ses doigts, il se trompe, il recommence. « Ça, c’est pour une articulation, comme un genou. J’ai travaillé à la mine, j’en ai vu, des machines. Il n’y en a pas une qui aurait besoin de ça. Il faudrait qu’elle soit plus grande que votre fort. »
+          « Non, les gros. Relisez les gros. » Il compte sur ses doigts, il se trompe, il recommence. « Ça, c’est pour une articulation. Un genou, par exemple. J’ai travaillé à la mine, j’en ai vu, des machines. Il n’y en a pas une qui aurait besoin de ça. Il faudrait qu’elle soit plus grande que votre fort. »
         </p>
         <p>
-          Il a raison. Les Hauts-Elfes reconstruisent un géant de métal, le Numidium, qui peut écraser une ville en marchant dessus. Ne dites pas ce nom aux joueurs, laissez-les imaginer. Ils verront la machine au scénario 10.
+          Il a raison. Le Thalmor reconstruit le Numidium, un géant de métal qui peut écraser une ville en marchant dessus. Ne dites pas ce nom aux joueurs et laissez-les imaginer la taille du genou, car ils ne verront la machine qu’au scénario 10.
         </p>
 
         <BookHeading>Ra’zzir a perdu sa mule</BookHeading>
         <p>
-          Ra’zzir, le marchand khajiit de l’auberge, devrait déjà être reparti avec ses chariots. Mais pendant l’orage de cette nuit, sa mule Perle s’est sauvée et elle est tombée dans une ravine, à un quart d’heure du village. Les deux hommes qui s’occupent des bêtes sont au lit avec la fièvre, chez sœur Anara. Et Ra’zzir n’a plus l’âge de descendre dans une ravine.
+          Ra’zzir, le marchand khajiit, devrait déjà être loin avec ses chariots. Mais pendant l’orage de cette nuit, sa mule Perle s’est sauvée et elle est tombée dans une ravine, à un quart d’heure du village. Les deux hommes qui s’occupent des bêtes sont couchés chez sœur Anara avec la fièvre.
         </p>
         <p>
-          Il dit à tout le monde qu’il adore cette bête, et c’est vrai. Il ne dit pas qu’elle portait aussi ses carnets. Ra’zzir aide des fugitifs à passer la frontière, cachés dans ses chariots, et tous leurs noms sont écrits dedans. Si quelqu’un d’autre les trouve, ces gens sont en danger.
+          Il dit à tout le monde qu’il adore cette bête, et c’est vrai. Il ajoute moins volontiers qu’elle portait ses carnets. Ra’zzir fait passer la frontière à des fugitifs, cachés sous ses tapis, et il a noté tous leurs noms. Si quelqu’un d’autre trouve ces carnets, ces gens sont en danger.
         </p>
         <p>
-          Il aborde les personnages, et comme beaucoup de Khajiits, il dit son nom au lieu de dire « je ». « Ra’zzir voit que vous venez des collines. Des gens qui savent grimper, donc. Il y a une mule grise au fond d’une ravine, on l’entend braire d’ici. Elle s’appelle Perle. Ra’zzir donnerait beaucoup pour la revoir. Et les sacoches aussi, tant qu’on y est. »
+          Il s’approche donc des personnages. Comme S’rifa, il dit son nom au lieu de dire « je ».
+        </p>
+        <p>
+          « Ra’zzir voit que vous venez des collines. Des gens qui savent grimper, donc. Il y a une mule grise au fond d’une ravine. Elle s’appelle Perle, et Ra’zzir donnerait beaucoup pour la revoir. » Il tourne sa tasse. « Et les sacoches aussi, tant qu’on y est. »
+        </p>
+        <p>
+          Si on lui demande pourquoi il n’y va pas lui-même, il pose la main sur son petit ventre. « Ra’zzir a essayé ce matin. Il est descendu de quatre pas, et il a fallu une corde et deux enfants pour le remonter. » Si on lui demande ce qu’il y a dans les sacoches, il répond que ce sont des comptes, et que c’est très ennuyeux.
         </p>
         <Choix
           options={[
@@ -380,7 +390,7 @@ export default function Page() {
               quoi: 'Aller chercher Perle',
               test: 'Survie ou Athlétisme DD 10',
               prix: '1 cran',
-              suite: 'La mule est coincée sur un rebord, au milieu de la pente, et elle essaie de mordre ceux qui l’approchent. Une fois Perle ramenée, Ra’zzir propose aux personnages de les emmener dans ses chariots jusqu’à la ville de Sentinelle. S’ils préfèrent aller ailleurs, il leur donne de l’eau et des provisions.',
+              suite: 'La mule est coincée sur un rebord, au milieu de la pente, et elle essaie de mordre ceux qui l’approchent. Quand elle est de retour, Ra’zzir propose aux personnages de les emmener dans ses chariots jusqu’à la ville de Sentinelle. S’ils préfèrent aller ailleurs, il leur donne de l’eau et des provisions.',
               rate: 'Perle est sauvée, mais un carnet est resté au fond de la ravine. Il faut 1 cran de plus pour aller le chercher.'
             },
             {
@@ -391,65 +401,71 @@ export default function Page() {
         />
       </BookSection>
 
-      <BookSection title="Quelqu’un leur donne deux noms">
+      <BookSection title="Quelqu’un connaît deux noms">
         <p>
-          C’est la scène la plus importante du chapitre. Les personnages ont besoin de quelqu’un qui sache lire la carte du dossier. Ici, ils apprennent que deux personnes en sont capables.
+          C’est la scène à ne pas manquer. La carte du dossier est couverte de signes que personne ne comprend au village, et les personnages apprennent ici que deux personnes savent les lire.
         </p>
         <p>
-          Jouez cette conversation dès que le groupe est au calme, par exemple dans la salle du fond ou au sanctuaire. Elle ne prend pas de cran. Si les personnages doivent s’enfuir avant, elle aura lieu à la fin du chapitre, au moment des adieux.
+          Jouez cette conversation dès que le groupe est au calme, par exemple dans la salle du fond ou au sanctuaire. Elle ne prend pas de cran. Si les personnages doivent s’enfuir avant, gardez-la pour les adieux, à la fin du chapitre.
         </p>
         <p>
-          Une seule personne donne les deux noms. Si Ammar est là, c’est lui. S’il n’est pas là, c’est S’rifa. Si elle est fâchée avec le groupe, c’est Riven Sloane, le faussaire. Lisez seulement le passage qui vous concerne.
+          Une seule personne donne les deux noms. C’est Ammar s’il est là, et S’rifa s’il n’est pas là. Si elle est fâchée avec le groupe, c’est Riven Sloane, le faussaire. Lisez seulement le passage qui vous concerne.
         </p>
 
         <BookHeading>Si Ammar est avec le groupe</BookHeading>
         <p>
-          Ammar est le comptable que les personnages ont sauvé au fort. On lui a bandé les côtes, il a dormi une heure, et il peut enfin tout raconter.
+          Ammar est le comptable que les personnages ont sauvé au fort. On lui a bandé les côtes, il a dormi une heure, et il peut enfin raconter son histoire.
         </p>
         <p>
-          À Sentinelle, un grand port, il tenait les comptes d’un marchand, et il a vu que des Hauts-Elfes achetaient de la vieille ferraille au prix de l’or. Il a volé trois feuilles qui le prouvaient et il les a portées à l’Empire. L’Empire a eu peur d’une nouvelle guerre, et il l’a jeté en prison pour qu’il se taise.
+          Il tenait les comptes d’un marchand à Sentinelle, un grand port de Lenclume, quand il a vu que des Hauts-Elfes achetaient de la vieille ferraille au prix de l’or. Il a volé trois feuilles qui le prouvaient et les a portées à l’Empire. L’Empire a eu peur d’une nouvelle guerre, et il a enfermé Ammar pour qu’il se taise.
         </p>
         <p>
-          « Je croyais qu’ils me diraient merci. J’avais mis ma belle veste. » Il secoue la tête. « Écoutez. Il y a deux personnes à qui je fais confiance. On s’écrivait, je ne les ai jamais vues. Celinne Fairmont travaille aux archives de Haltevoie. Salim Jarin est marchand au port de Sentinelle. Ils savent lire cette carte, tous les deux. »
+          « Je croyais qu’ils me diraient merci. J’avais mis ma belle veste. Pardon, je reprends. Il y a deux personnes à qui je fais confiance. On s’écrivait, je ne les ai jamais vues. Celinne Fairmont travaille aux archives de Haltevoie. Salim Jarin est marchand au port de Sentinelle. Ils savent lire cette carte, tous les deux. »
         </p>
         <p>
-          Il ajoute un conseil. « Montrez-leur le dessin des trois plumes. S’ils vous disent qu’ils ne l’ont jamais vu, partez, c’est que quelqu’un les surveille. S’ils ferment la porte derrière vous, vous pouvez rester. »
+          Si les joueurs demandent comment être sûrs d’eux, il a réfléchi à la question en prison. « Montrez-leur le dessin des trois plumes. S’ils vous disent qu’ils ne l’ont jamais vu, partez, c’est que quelqu’un les surveille. S’ils ferment la porte derrière vous, vous pouvez rester. »
         </p>
 
-        <BookHeading>Si Ammar n’est pas là</BookHeading>
+        <BookHeading>Si S’rifa a quelque chose à vendre</BookHeading>
         <p>
-          <Pnj slug="srifa">S’rifa</Pnj> ouvre un œil, se lève de son banc et vient s’asseoir avec le groupe. Il y a quelques années, on l’a payée pour transporter des caisses en cachette. Il y avait trois plumes dessinées dessus. Cette nuit, elle a compris que ces caisses étaient au Thalmor. Elle n’en a pas parlé plus tôt, parce qu’un renseignement pareil, d’habitude, elle le vend.
+          <Pnj slug="srifa">S’rifa</Pnj> ouvre un œil, se lève de son banc et vient s’asseoir avec le groupe. Il y a quelques années, on l’a payée pour transporter en cachette des caisses marquées de trois plumes, et elle a compris cette nuit qu’elles étaient au Thalmor. Elle n’en a rien dit jusqu’ici, parce qu’elle a l’habitude de vendre ce genre de renseignement.
         </p>
         <p>
           « À l’époque, deux personnes posaient des questions sur ces caisses. Une dame des archives à Haltevoie, Celinne Fairmont. Et un gros monsieur du port de Sentinelle, Salim Jarin. Des gens comme ça, ils savent lire une carte. » Elle tend la main, paume ouverte. « S’rifa vous aide, alors vous aiderez S’rifa. Un service, plus tard. Dites oui tout haut. »
         </p>
         <p>
-          Si les joueurs acceptent, notez-le. Elle viendra demander ce service au scénario 8. S’ils lui en ont déjà promis un au scénario 2, elle n’en demande pas un deuxième. S’ils refusent, elle se vexe et elle va bouder près du puits. C’est alors Riven Sloane qui prend sa place.
+          Si on lui demande quel service, elle s’intéresse soudain au fond de son bol. « S’rifa ne sait pas encore. Vous ne finissez pas votre pain ? »
+        </p>
+        <p>
+          Si les joueurs acceptent, notez-le, car elle viendra réclamer ce service au scénario 8. S’ils lui en ont déjà promis un au scénario 2, elle n’en demande pas un deuxième. S’ils refusent, elle se vexe et va bouder près du puits, et Riven Sloane prend sa place.
         </p>
 
-        <BookHeading>Si S’rifa est fâchée</BookHeading>
+        <BookHeading>Si S’rifa est fâchée et que Riven s’en mêle</BookHeading>
         <p>
-          <Pnj slug="riven-sloane">Riven Sloane</Pnj> pose enfin sa lettre et se lève de la table du coin. « Je peux ? » demande-t-il, mais il est déjà assis. « Les trois plumes, sur l’affiche, je les connais. L’hiver dernier, on m’a payé pour livrer six caisses à Sentinelle sans regarder dedans. Tobin travaillait avec moi. Il a regardé. »
+          <Pnj slug="riven-sloane">Riven Sloane</Pnj> plie enfin sa lettre et quitte la table du coin. « Je peux ? » demande-t-il en s’asseyant. « Les trois plumes, sur l’avis, je les connais. L’hiver dernier, on m’a payé pour livrer six caisses à Sentinelle sans regarder dedans. Tobin travaillait avec moi. Il a regardé. »
         </p>
         <p>
-          Il plie sa lettre en deux, puis en quatre. « Ils l’ont tué. C’est moi qui suis allé le dire à sa femme. Depuis, je cherche les gens qui nous payaient, et je ne suis pas le seul. »
+          Il replie sa lettre une deuxième fois. « Ils l’ont tué. C’est moi qui suis allé le dire à sa femme. »
         </p>
         <p>
-          Riven donne alors les noms des deux autres personnes qui cherchent : Celinne Fairmont, aux archives de Haltevoie, et Salim Jarin, au port de Sentinelle. Il pense qu’elles sauront lire la carte. Il ne demande rien en échange, parce qu’il veut que quelqu’un fasse payer la mort de son ami.
+          Depuis, Riven cherche qui les payait, et il a découvert que deux autres personnes posaient les mêmes questions : Celinne Fairmont, aux archives de Haltevoie, et Salim Jarin, au port de Sentinelle. Il pense qu’elles sauront lire la carte. Il donne leurs noms sans rien demander en échange, parce qu’il veut que quelqu’un fasse payer la mort de son ami.
+        </p>
+        <p>
+          Si les joueurs lui demandent pourquoi il ne va pas les voir lui-même, il répond après un silence. « Tout le monde sait que Tobin était avec moi. Quand j’entre quelque part, les gens arrêtent de parler. Vous, ils ne vous connaissent pas encore. »
         </p>
 
         <BookHeading>Si le groupe n’a pas la carte</BookHeading>
         <p>
-          Sans la carte, les deux noms ne servent à rien. Elle est dans le dossier, et S’rifa en a aussi une copie, qu’elle a peut-être donnée aux personnages au scénario 2. S’ils n’ont ni l’un ni l’autre, c’est le moment de leur donner la copie.
+          Les deux noms ne servent à rien sans la carte, alors vérifiez que le groupe l’a. Elle est dans le dossier, et S’rifa en a aussi une copie, qu’elle a peut-être donnée aux personnages au scénario 2. S’ils n’ont ni l’un ni l’autre, elle la leur donne maintenant.
         </p>
         <p>
-          Trois semaines avant l’attaque, S’rifa se promenait la nuit dans le fort et elle est tombée sur le dossier. Elle a cru que c’était une carte au trésor et elle l’a recopiée. Depuis, la copie est cousue dans sa veste. Un peu gênée, elle défait la couture et pose la feuille sur la table. Là encore, elle veut qu’on lui promette un service. Une seule promesse suffit pour les deux noms et pour la carte.
+          Trois semaines avant l’attaque, S’rifa se promenait la nuit dans le fort et elle est tombée sur le dossier. Elle a cru que la carte menait à un trésor, elle l’a recopiée, et elle porte la copie cousue dans sa veste depuis ce jour-là. Un peu gênée, elle défait la couture d’un coup de griffe et pose la feuille sur la table. Elle veut là aussi qu’on lui promette un service, mais une seule promesse suffit pour les deux noms et pour la carte.
         </p>
         <p>
-          Elle a lu les deux autres feuilles et elle s’en souvient bien. La première était une liste interminable de morceaux de machines, avec des anneaux plus larges que des roues de chariot, à livrer près d’Alinor, la capitale des Hauts-Elfes. L’autre ordonnait de faire taire tous ceux qui avaient lu ces comptes. Elle était signée Vaelion Sul.
+          Elle a lu les deux autres feuilles et elle peut les raconter. La première était une liste interminable de morceaux de machines, avec des anneaux plus larges que des roues de chariot, à livrer près d’Alinor, la capitale des Hauts-Elfes. L’autre ordonnait de faire taire tous ceux qui avaient lu ces comptes, et elle était signée Vaelion Sul.
         </p>
         <p>
-          Expliquez bien aux joueurs que cette copie permet de trouver la ruine, mais qu’elle ne prouve rien, parce que n’importe qui aurait pu la dessiner. Pour convaincre des gens importants, il leur faudra les vraies feuilles.
+          Dites clairement aux joueurs que cette copie permet de trouver la ruine, mais que n’importe qui aurait pu la dessiner. Pour convaincre des gens importants, il leur faudra les vraies feuilles.
         </p>
         <Autrement titre="Si S’rifa est fâchée et que le groupe n’a pas la carte">
           <p>
@@ -457,55 +473,54 @@ export default function Page() {
           </p>
         </Autrement>
 
-        <BookHeading>Choisir entre Haltevoie et Sentinelle</BookHeading>
+        <BookHeading>Haltevoie ou Sentinelle</BookHeading>
         <p>
-          Celinne et Salim savent lire la carte aussi bien l’un que l’autre, donc les joueurs n’ont besoin d’en voir qu’un seul. Présentez-leur les deux villes et laissez-les choisir.
+          Celinne et Salim lisent la carte aussi bien l’un que l’autre, et les joueurs n’ont besoin d’en voir qu’un. Présentez-leur les deux villes, puis laissez-les en discuter entre eux.
         </p>
         <p>
-          <strong>Haltevoie</strong> est au nord, dans une province de l’Empire qui s’appelle Hauteroche. L’Empire est en paix avec les Hauts-Elfes, donc le Thalmor s’y promène en plein jour et la garde l’aide. C’est là que <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> travaille, au milieu des vieux registres. Elle sait qui vient se renseigner sur les vieilles machines. Riven Sloane connaît un chemin pour y aller.
+          <strong>Haltevoie</strong> est au nord, en Hauteroche, une province de l’Empire. Comme l’Empire est en paix avec les Hauts-Elfes, le Thalmor s’y promène en plein jour et la garde est obligée de l’aider. <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> y travaille au milieu des vieux registres, et elle voit passer tous ceux qui se renseignent sur les machines anciennes. Riven Sloane connaît un chemin pour y aller.
         </p>
         <p>
-          <strong>Sentinelle</strong> est un grand port à l’ouest, en Lenclume, comme Puits-Maigre. Le Thalmor n’a pas le droit d’y mettre les pieds, alors il y envoie des espions, et on ne sait jamais à qui on parle. <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> y achète et y vend toutes sortes de marchandises. Il pourra retrouver par où sont passées les caisses du Thalmor. On y va avec les chariots de Ra’zzir.
+          <strong>Sentinelle</strong> est un grand port à l’ouest, en Lenclume. Le Thalmor n’a pas le droit d’y mettre les pieds, alors il y envoie des espions, et on ne sait jamais à qui on parle. <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> y achète et y vend toutes sortes de marchandises, et il pourra retrouver par où sont passées les caisses aux trois plumes. On y va avec les chariots de Ra’zzir.
         </p>
       </BookSection>
 
-      <BookSection title="Les faux marchands arrivent">
+      <BookSection title="Trois marchands sans marchandise">
         <p>
-          Jouez cette scène quand l’horloge est entièrement coloriée. Si le groupe a déjà quitté le village, il voit seulement, de loin, trois cavaliers descendre la rue, et vous passez directement à « Les adieux sous les palmiers ». Si les personnages se sont séparés, demandez-leur d’abord où ils se retrouvent.
+          Jouez cette scène quand l’horloge est pleine. Si les personnages se sont séparés, demandez-leur d’abord où ils se retrouvent. Si le groupe a déjà quitté le village, il voit seulement, de loin, trois cavaliers descendre la rue, et vous passez aux « Adieux sous les palmiers ».
         </p>
         <ALire>
           <p>
-            Vous entendez d’abord les chevaux. Ils descendent la rue au pas, et les conversations s’arrêtent l’une après l’autre. Au puits, une femme cesse de tirer sur sa corde, et son seau reste pendu à mi-hauteur. Trois hommes s’arrêtent devant l’auberge et attachent leurs bêtes. Ils ont de beaux manteaux de marchands, presque neufs.
+            Vous entendez d’abord les chevaux. Ils descendent la rue au pas, et les conversations s’arrêtent sur leur passage. Au puits, une femme cesse de tirer sur sa corde, et son seau reste pendu à mi-hauteur. Trois hommes en manteaux presque neufs attachent leurs bêtes devant l’auberge.
           </p>
           <p>
-            Le premier est un Haut-Elfe au visage aimable. Il salue les femmes du puits et caresse le cou de son cheval. Les deux autres ne saluent personne. Ils regardent les fenêtres, et l’un d’eux va droit au panneau d’affichage.
+            Le premier est un Haut-Elfe au visage aimable. Il salue les femmes, il s’excuse pour la poussière, il caresse le cou de son cheval. Les deux autres ne saluent personne. L’un surveille les fenêtres. L’autre marche droit vers le panneau d’affichage.
           </p>
         </ALire>
         <Plan id="act-i/the-refuge" cle="place" />
         <p>
-          Le chef est l’<Pnj slug="operative-elyndor">espion Elyndor</Pnj>. Au scénario 1, c’est lui qui fouillait la salle des casiers pour voler le dossier. Si les personnages l’y ont vu, ils se reconnaissent tout de suite. Les deux autres sont des soldats éclaireurs, avec une dague sous le manteau.
+          Le chef est l’<Pnj slug="operative-elyndor">espion Elyndor</Pnj>, qui fouillait la salle des casiers au scénario 1 pour voler le dossier. Si les personnages l’y ont rencontré, ils se reconnaissent tout de suite. Il a fait du théâtre dans sa jeunesse et il adore se déguiser. Les deux autres sont des éclaireurs du Thalmor, avec une dague sous le manteau.
         </p>
         <p>
-          Elyndor veut reprendre le dossier. Si Larethil l’a déjà récupéré, elle a vu que le cachet de cire avait été recollé et elle a compris que quelqu’un avait copié la carte. Elyndor cherche alors cette copie, et tous les gens qui l’ont vue.
+          Keld les a laissés passer. Quelques Hauts-Elfes ont fui le Thalmor et vivent du commerce en Lenclume, et Elyndor lui a juré qu’il était l’un d’eux.
         </p>
         <p>
-          Il commence par l’auberge, puisque c’est là qu’on doit laisser un mot pour toucher la prime. Depuis la salle du fond, on entend toute la conversation.
+          Elyndor doit reprendre le dossier. Si Larethil l’a déjà récupéré, elle a remarqué que le cachet de cire avait été recollé, et elle a compris que quelqu’un avait copié la carte. Il cherche alors cette copie et tous ceux qui l’ont vue. Il commence par l’auberge, où l’on devait laisser un mot pour toucher la prime. Depuis la salle du fond, on entend toute la conversation.
         </p>
         <p>
-          « Nous cherchons des amis, dit Elyndor en posant une pièce sur le comptoir. Ils étaient près du fort cette nuit, nous sommes inquiets. Personne n’a laissé un mot pour nous ? »
+          « Nous cherchons des amis, dit Elyndor en posant une pièce sur le comptoir. Ils étaient près du fort quand il a brûlé, et nous sommes très inquiets. On n’aurait pas laissé un mot pour nous ? »
         </p>
-        <p>« Non. Vous êtes marchands ? » demande Mara-Lys, un peu trop fort. Elle veut que le groupe l’entende.</p>
-        <p>« Tous les trois. »</p>
-        <p>« Et vous vendez quoi ? Vos sacoches sont vides. »</p>
-        <p>Il met un moment à répondre. « Du tissu. Nous avons presque tout vendu. »</p>
+        <p>« Non. Vous êtes marchands ? » demande Mara-Lys beaucoup trop fort, pour que le groupe l’entende.</p>
+        <p>« De tissu, madame. »</p>
+        <p>« Ça tombe bien, il me faut des rideaux. Montrez-moi ça. »</p>
         <p>
-          Keld les a laissés passer, parce que des marchands, il en voit tous les jours. Mais ils sont trois et le village compte soixante habitants, donc ils n’attaqueront pas les premiers. Voici ce qu’ils font, si personne ne les arrête.
-        </p>
-        <p>
-          Si le groupe a mis le faux avis de Riven sur le panneau, ils le lisent, ils remontent à cheval et ils partent vers le sud. Il suffit que les personnages restent cachés.
+          Les sacoches d’Elyndor sont vides, et il se met à expliquer longuement qu’il a tout vendu en route. Pendant qu’il parle, les personnages doivent décider de ce qu’ils font.
         </p>
         <p>
-          Sinon, ils fouillent les maisons une par une. Et si le muletier a repéré la cachette du groupe et que personne ne l’a fait taire, il les y conduit tout droit.
+          Les trois hommes n’attaqueront pas les premiers dans un village de soixante habitants. Si le faux avis de Riven est sur le panneau, ils le lisent, remontent à cheval et partent vers le sud. Il suffit alors que les personnages restent cachés.
+        </p>
+        <p>
+          Sinon, ils fouillent les maisons une par une, en souriant et en s’excusant. Si le muletier a repéré la cachette du groupe et que personne ne l’a fait taire, il les y conduit tout droit.
         </p>
         <Choix
           options={[
@@ -515,12 +530,12 @@ export default function Page() {
             },
             {
               quoi: 'Se cacher sous l’autel de sœur Anara',
-              suite: 'Il faut qu’Anara leur ait montré la dalle. Un éclaireur entre dans le sanctuaire. Anara lui met dans les mains la bassine d’un malade, et il ressort très vite. Mais si le muletier a suivi le groupe, il va montrer la cachette aux elfes : prévenez les joueurs, ils doivent sortir avant et se glisser entre les maisons.'
+              suite: 'Il faut qu’Anara leur ait montré la dalle. Un éclaireur entre dans le sanctuaire, elle lui met dans les mains la bassine d’un malade, et il ressort très vite. Mais si le muletier a suivi le groupe, il va montrer la cachette aux trois hommes. Prévenez alors les joueurs qu’ils doivent sortir avant et se glisser entre les maisons.'
             },
             {
               quoi: 'Se glisser entre les maisons',
               test: 'Furtivité DD 12, tout le groupe',
-              suite: 'Chaque personnage fait un jet. Si au moins la moitié du groupe réussit, tout le monde sort du village pendant que les elfes fouillent la maison d’à côté.',
+              suite: 'Chaque personnage fait un jet. Si au moins la moitié du groupe réussit, tout le monde sort du village pendant que les trois hommes fouillent la maison d’à côté.',
               rate: 'un éclaireur les voit derrière l’enclos et il siffle les deux autres. Les personnages peuvent se battre sur place ou partir en courant. S’ils courent, ils s’échappent, mais le Thalmor saura à quoi ils ressemblent.'
             },
             {
@@ -531,7 +546,7 @@ export default function Page() {
             },
             {
               quoi: 'Les attaquer',
-              suite: 'Jouez « Un combat sur la place », un peu plus bas.'
+              suite: 'Jouez « Un combat autour du puits », un peu plus bas.'
             }
           ]}
         />
@@ -541,7 +556,9 @@ export default function Page() {
           </p>
         </Autrement>
         <Autrement titre="Si Elyndor est mort au fort">
-          <p>Un vieux soldat du Thalmor prend sa place, avec les mêmes chiffres. Il joue très mal les marchands.</p>
+          <p>
+            Un vieux soldat du Thalmor prend sa place, avec les mêmes chiffres. Il a appris son texte par cœur, et il le récite en regardant ses bottes.
+          </p>
         </Autrement>
         <Autrement titre="Si le groupe est assis à la table de la fenêtre">
           <p>
@@ -551,21 +568,21 @@ export default function Page() {
 
         <BookHeading>Keld sonne la cloche</BookHeading>
         <p>
-          Keld remonte à son poteau et tire sur la corde. Toutes les portes s’ouvrent. Une vingtaine d’habitants sortent avec des fourches. Le forgeron Hadring arrive en courant, noir de charbon, avec ses douze lances dans les bras.
+          Keld remonte à son poteau et tire sur la corde. Les portes s’ouvrent tout le long de la rue, et une vingtaine d’habitants sortent avec des fourches. Hadring arrive en courant, noir de charbon, ses douze lances dans les bras, et il les distribue aux premiers qui passent.
         </p>
         <p>
-          Elyndor lève les mains et explique que c’est un malentendu. Personne ne l’écoute. Les habitants ramènent les trois hommes à pied jusqu’à la frontière, et ils gardent leurs chevaux.
+          Elyndor lève les mains et explique que c’est un malentendu. Personne ne l’écoute. Les habitants ramènent les trois hommes à pied jusqu’à la frontière et ils gardent leurs chevaux.
         </p>
         <p>
-          Laissez les joueurs savourer leur victoire. Ensuite, Keld revient les voir, et il a l’air inquiet. Ces trois hommes vont tout raconter à leurs chefs, et le Thalmor voudra se venger du village. Dès ce soir, les habitants vont monter la garde à tour de rôle.
+          Laissez les joueurs savourer leur victoire. Puis Keld revient les voir, et il a l’air inquiet. Ces trois hommes vont tout raconter à leurs chefs, et le Thalmor voudra se venger du village. Dès ce soir, les habitants monteront la garde à tour de rôle.
         </p>
 
-        <BookHeading>Un combat sur la place</BookHeading>
+        <BookHeading>Un combat autour du puits</BookHeading>
         <p>
-          Dès le premier coup, les volets claquent et la place se vide. Les personnages sont seuls avec les trois hommes, autour du puits. Chacun des trois s’enfuit quand il a perdu la moitié de sa Santé.
+          Au premier coup, les volets claquent et la place se vide. Les personnages se retrouvent seuls face aux trois hommes. Chacun d’eux s’enfuit quand il a perdu la moitié de sa Santé, et celui qui s’échappe ira décrire les personnages au Thalmor.
         </p>
         <p>
-          Leurs chevaux sont attachés devant l’auberge. Si un joueur pense à les détacher avant le combat, félicitez-le : ses ennemis devront s’enfuir à pied et seront plus faciles à rattraper. Celui qui s’échappe ira décrire les personnages au Thalmor.
+          Leurs chevaux sont attachés devant l’auberge. Si un joueur pense à les détacher avant le combat, les ennemis devront s’enfuir à pied et seront plus faciles à rattraper.
         </p>
         <Autrement titre="Si le groupe attrape un des trois hommes">
           <p>
@@ -593,32 +610,32 @@ export default function Page() {
         ]}
       />
 
-      <BookSection title="Les adieux sous les palmiers">
+      <BookSection title="Adieux sous les palmiers">
         <p>
-          Tout le monde se retrouve un peu plus loin sur la route de l’ouest. Il y a là quelques palmiers, et la route se sépare en deux : une branche va vers Haltevoie, l’autre vers Sentinelle. Ra’zzir y rassemble ses chariots. Si les joueurs ne sont pas allés chercher sa mule Perle, quelqu’un du village l’a fait à leur place.
+          Tout le monde se retrouve un peu plus loin sur la route de l’ouest, sous quelques palmiers, là où le chemin de Haltevoie se sépare de celui de Sentinelle. Ra’zzir y rassemble ses chariots. Si les joueurs ne sont pas allés chercher sa mule Perle, quelqu’un du village l’a fait à leur place.
         </p>
         <p>
-          Si les faux marchands cherchent encore le groupe, on ne risque rien ici. Mara-Lys a fait semblant de craquer, elle leur a « avoué » que les fugitifs étaient partis vers le sud, et ils y sont allés au galop.
+          On ne risque plus rien ici, même si les faux marchands cherchent encore le groupe. Mara-Lys a fait semblant de craquer et leur a « avoué » que les fugitifs étaient partis vers le sud, et ils y sont allés au galop.
         </p>
         <p>
-          Gardez un quart d’heure pour cette scène, parce qu’elle termine l’acte I. Si personne n’a encore donné aux joueurs les noms de Celinne et de Salim, c’est maintenant ou jamais. Ils doivent aussi choisir leur ville.
+          Gardez un quart d’heure pour cette scène, qui termine l’acte I. Les joueurs doivent y choisir leur ville. Si personne ne leur a encore donné les noms de Celinne et de Salim, faites-le maintenant.
         </p>
         <ALire>
           <p>
-            Il fait déjà chaud. Deux hommes encore pâles serrent les dernières sangles des chariots, et une mule grise refuse d’avancer. Derrière vous, le village a l’air tout petit. En haut de la rue, un homme avec une lance est retourné s’asseoir sur son banc.
+            Il fait déjà chaud. Deux hommes encore pâles serrent les dernières sangles des chariots, et une mule grise refuse d’avancer. Derrière vous, le village tient tout entier entre deux collines. En haut de la rue, un homme avec une lance est retourné s’asseoir sur son banc.
           </p>
           <p>
-            Plus loin, au-dessus des montagnes, on voit encore la fumée du fort. Hier soir, vous étiez en cellule. Personne ne vous a demandé de rester ensemble. Vous êtes pourtant tous là, avec vos sacs à vos pieds.
+            Plus loin, au-dessus des montagnes, la fumée du fort monte encore. Hier soir, vous étiez enfermés là-haut. Ce matin, vous avez vos sacs à vos pieds, deux routes devant vous, et personne pour vous dire laquelle prendre.
           </p>
         </ALire>
         <p>
-          La personne qui a donné les deux noms résume la situation, pour que tous les joueurs repartent avec les mêmes informations.
+          La personne qui a donné les deux noms résume la situation, pour que tous les joueurs repartent avec les mêmes informations. Adaptez ces répliques à sa façon de parler.
         </p>
         <p>
-          « Bon. Le Thalmor a brûlé un fort entier pour trois feuilles de papier. Il construit quelque chose près d’Alinor, sa capitale, et on ne sait pas quoi. Il s’intéresse aussi à une ruine, l’Airain creux, et on ne sait pas pourquoi. Et un certain Vaelion Sul veut faire tuer tous ceux qui ont lu ces feuilles. »
+          « Le Thalmor a brûlé un fort entier pour trois feuilles de papier. Il construit quelque chose près d’Alinor, sa capitale, et on ne sait pas quoi. Il s’intéresse aussi à une ruine, l’Airain creux, et on ne sait pas pourquoi. Et un certain Vaelion Sul veut faire tuer tous ceux qui ont lu ces feuilles. »
         </p>
         <p>
-          Un joueur demandera sûrement s’il ne vaut pas mieux aller se cacher. La même personne lui répond : « Où ça ? L’Empire était au courant, et il a mis en prison l’homme qui l’avait prévenu. Les elfes vous chercheront tant que vous serez les seuls à connaître leur secret. Trouvez ce qu’il y a dans cette ruine et racontez-le à tout le monde. Après, ils n’auront plus de raison de vous faire taire. »
+          Un joueur demandera sûrement s’il ne vaut pas mieux aller se cacher. « Où ça ? L’Empire était au courant, et il a mis en prison l’homme qui l’avait prévenu. Les elfes vous chercheront tant que vous serez les seuls à connaître leur secret. Trouvez ce qu’il y a dans cette ruine et racontez-le à tout le monde. Après, ils n’auront plus de raison de vous faire taire. »
         </p>
         <p>
           Un autre proposera peut-être de tout raconter aux Rougegardes dès maintenant. « Raconter quoi ? Qu’on achète de la ferraille, et qu’il y a une ruine quelque part ? Allez d’abord faire lire cette carte. »
@@ -626,38 +643,38 @@ export default function Page() {
 
         <BookHeading>Ammar donne la moitié d’un petit bâton en os</BookHeading>
         <p>
-          Si Ammar est avec le groupe, il ne va pas plus loin. Trop d’espions connaissent son visage, et les personnages se feraient arrêter avec lui aux portes de la ville. Ra’zzir va le cacher sous ses tapis et le déposer chez des cousins, dans une halte de caravanes.
+          Si Ammar est avec le groupe, il s’arrête ici. Trop d’espions connaissent son visage, et les personnages se feraient arrêter avec lui aux portes de la ville. Ra’zzir va le cacher sous ses tapis et le déposer chez des cousins, dans une halte de caravanes.
         </p>
         <p>
           « Je ne sais pas ce qu’on dit dans ces cas-là, murmure-t-il. Vous n’étiez pas obligés de venir me chercher. »
         </p>
         <p>
-          Il sort de sa manche la moitié d’un petit bâton en os, fendu dans la longueur, et il la donne au personnage le plus proche. « L’autre moitié est en ville. Je l’avais envoyée avec ma première lettre. Si les deux morceaux s’emboîtent, on saura que vous venez de ma part. »
+          Il sort de sa manche la moitié d’un petit bâton en os, fendu dans la longueur, et il la donne au personnage le plus proche. Les caravaniers se servent de ces bâtons pour reconnaître les amis de leurs amis. « L’autre moitié est en ville. Je l’avais envoyée avec ma première lettre. Si les deux morceaux s’emboîtent, on saura que vous venez de ma part. »
         </p>
         <p>
-          Si Ammar n’est pas là, le groupe a déjà cet objet, parce qu’Ammar l’a laissé tomber devant les personnages quand les soldats l’ont emmené. Les caravaniers se servent de ces petits bâtons pour se reconnaître entre eux, et S’rifa ou Riven le leur explique.
+          Si Ammar n’est pas là, le groupe a déjà cet objet, parce qu’Ammar l’a laissé tomber devant les personnages quand les soldats l’ont emmené. S’rifa ou Riven leur explique alors à quoi il sert.
         </p>
         <p>
-          Dites aux joueurs de garder ce morceau précieusement. C’est la personne qu’ils iront voir, Celinne ou Salim, qui a l’autre moitié. S’ils lui montrent la leur, ils auront +2 à leur premier jet de Discours avec elle.
+          Dites aux joueurs de garder ce morceau précieusement. Celinne ou Salim, selon la ville qu’ils choisissent, a l’autre moitié. S’ils lui montrent la leur, ils auront +2 à leur premier jet de Discours avec elle ou lui.
         </p>
 
         <BookHeading>S’rifa leur dit au revoir</BookHeading>
         <p>
-          S’rifa ne part ni avec Ra’zzir ni avec le groupe, parce qu’elle a ses propres affaires à reprendre. « Vous avez de l’eau ? Prenez-en plus. Non, plus que ça. » Elle remplit une gourde elle-même, puis elle serre tout le monde dans ses bras, ce qui ne lui ressemble pas du tout. Si elle est fâchée, elle ne vient pas et vous sautez ce passage.
+          S’rifa a ses propres affaires à reprendre et elle part de son côté. « Vous avez de l’eau ? Prenez-en plus. Non, plus que ça. » Elle remplit une gourde elle-même, puis elle serre tout le monde dans ses bras, ce qu’elle n’avait encore jamais fait. Si elle est fâchée, elle ne vient pas et vous sautez ce passage.
         </p>
         <p>
-          En fait, elle vient de voler un petit objet à l’un des personnages. N’en dites rien aux joueurs, mais choisissez l’objet et notez-le. Elle viendra le rendre au scénario 15, tout à la fin de la campagne.
+          En serrant tout le monde, elle a volé un petit objet à l’un des personnages. N’en dites rien aux joueurs, choisissez l’objet et notez-le. Elle viendra le rendre au scénario 15, tout à la fin de la campagne.
         </p>
 
         <BookHeading>Dix jours de voyage</BookHeading>
         <p>
-          Racontez le voyage en quelques phrases, parce qu’il ne s’y passe rien de grave. À l’arrivée, tout le monde a retrouvé sa Santé et sa Magie, et les Blessures sont guéries.
+          Il ne se passe rien de grave en chemin, et vous pouvez raconter le voyage en quelques phrases. À l’arrivée, tout le monde a retrouvé sa Santé et sa Magie, et les Blessures sont guéries.
         </p>
         <p>
           <strong>S’ils vont à Sentinelle,</strong> ils voyagent avec Ra’zzir et dorment dans ses chariots. S’ils lui ont ramené sa mule, il leur offre le voyage. Sinon, ils le paient en montant la garde la nuit et en déchargeant les tapis.
         </p>
         <p>
-          <strong>S’ils vont à Haltevoie,</strong> Riven Sloane les guide par un petit chemin de montagne. Le soir, il leur fabrique de faux papiers à la lumière d’une bougie. Ces papiers leur donneront +2 en Discours face aux gens de la ville. Il les quitte avant d’arriver aux portes.
+          <strong>S’ils vont à Haltevoie,</strong> Riven Sloane les guide par un petit chemin de montagne. Le soir, il leur fabrique de faux papiers à la lumière d’une bougie, et ces papiers leur donneront +2 en Discours face aux gens de la ville. Il les quitte avant d’arriver aux portes.
         </p>
 
         <BookHeading>Une lettre de la sergente Dalia</BookHeading>
@@ -673,8 +690,10 @@ export default function Page() {
         <p>
           Si les joueurs ont pris la lettre dans le bureau du capitaine Varo, au fort, ils connaissent déjà le nom de Daro et ils peuvent faire le lien. Sinon, ils comprendront au moins que quelqu’un de puissant s’inquiète aussi dans l’Empire. Ils rencontreront Daro au scénario 8.
         </p>
+
+        <BookHeading>Les remparts au bout de la route</BookHeading>
         <p>
-          Que cette lettre arrive ou pas, terminez de la même façon. Le dixième jour, les personnages voient des remparts au bout de la route et une longue file de gens qui attend devant la porte. Le scénario 4 commence là.
+          Que cette lettre arrive ou non, terminez de la même façon. Le dixième jour, les personnages voient des remparts au bout de la route, et une longue file de gens qui attend devant la porte. Le scénario 4 commence là.
         </p>
       </BookSection>
 
@@ -686,7 +705,7 @@ export default function Page() {
           Donnez ensuite les récompenses. Chaque personnage gagne +1 dans une compétence dont il s’est servi aujourd’hui, et encore +1 parce que l’acte I est fini.
         </p>
         <p>
-          Enfin, cochez ce qui s’est passé à votre table. Plusieurs lignes parlent de l’Attention. C’est un compteur que vous utiliserez en ville, et il montre à quel point le Thalmor est sur la trace du groupe.
+          Enfin, cochez ce qui s’est passé à votre table. Plusieurs lignes parlent de l’Attention, un compteur que vous utiliserez en ville et qui montre à quel point le Thalmor est sur la trace du groupe.
         </p>
         <Bilan
           lignes={[

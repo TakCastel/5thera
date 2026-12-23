@@ -13,117 +13,120 @@ export default function Page() {
         art="univers"
         eyebrow="Pour les joueurs et le MJ"
         title="L’univers"
-        subtitle="Deux lunes dans le ciel, des dieux qui répondent parfois quand on les prie, et des ruines où plus personne n’ose descendre."
+        subtitle="Des villes construites dans les arbres, des automates millénaires sous les montagnes, et deux lunes au-dessus de tout ça."
       />
 
       <BookSection>
         <p>
-          Notre campagne se passe dans le monde des jeux vidéo The Elder Scrolls, celui de Skyrim. Si vous n’y avez jamais joué, aucun problème. Cette page vous explique ce qu’il faut savoir pour créer un personnage et comprendre de quoi parlent les gens autour de lui.
+          Tamriel est un continent. Si vous le traversez du nord au sud, vous partez d’un pays de neige, au pied d’un monastère de moines silencieux, et vous arrivez des semaines plus tard dans une jungle, chez un peuple d’hommes-chats. En chemin, vous aurez dormi dans des villes elfiques conquises par leurs anciens esclaves, et vous aurez marché au-dessus de cités souterraines encore inexplorées.
         </p>
         <p>
-          Votre personnage a grandi dans ce monde, donc il sait déjà tout ce que vous allez lire ici. Vous pouvez y aller tranquillement : on ne raconte rien de ce qui va arriver pendant la campagne.
+          C’est là que se passe notre campagne, dans le monde des jeux vidéo The Elder Scrolls, dont le plus connu est Skyrim. Vous n’avez pas besoin d’y avoir joué. Cette page vous donne les connaissances de n’importe quel habitant de Tamriel, et donc celles de votre personnage. Elle ne dévoile rien de l’aventure, vous pouvez tout lire.
         </p>
       </BookSection>
 
-      <BookSection title="À quoi ressemble ce monde">
+      <BookSection title="La vie à Tamriel">
         <p>
-          Le monde s’appelle Nirn. L’histoire se passe sur l’un de ses continents, Tamriel, qui est divisé en neuf grandes régions qu’on appelle des provinces. Imaginez un peu notre Moyen Âge, avec des châteaux, des villages et des épées. On voyage à pied, à cheval ou en bateau, et les villes ferment leurs portes le soir.
+          On vit à Tamriel à peu près comme dans notre Moyen Âge. On voyage à pied, à cheval ou en bateau, les villes ferment leurs portes le soir, et une lettre met des semaines à arriver. Le continent est partagé en neuf grandes régions, les provinces, et le monde entier, avec ses mers et ses autres continents, s’appelle Nirn.
         </p>
         <p>
-          Dix grands peuples vivent à Tamriel. Il y a des humains et des elfes, bien sûr. Il y a aussi les Khajiits, qui ressemblent à des chats, et les Argoniens, qui ressemblent à des lézards. Dans une grande ville, on les croise tous au marché et personne ne se retourne. Dans un petit village de montagne, par contre, tout le monde sort pour voir passer un étranger.
+          Dix grands peuples y habitent. Quatre sont des humains, quatre sont des elfes, et les deux derniers sont les Khajiits, des hommes-chats, et les Argoniens, des hommes-lézards capables de respirer sous l’eau. Dans un grand port, ils travaillent tous sur les mêmes quais. Dans un village de montagne, on n’a parfois jamais vu un Argonien, et le jour où il en passe un, les enfants le suivent jusqu’à la sortie du village.
         </p>
         <p>
-          La magie existe et tout le monde en a déjà vu. Au temple, une guérisseuse peut refermer une plaie en posant les mains dessus. Un mage peut allumer une lampe sans se lever de sa chaise. Ça s’apprend, mais c’est long, et la plupart des gens n’ont jamais essayé. Ils se méfient donc un peu des mages.
+          La magie existe, et tout le monde l’a déjà vue à l’œuvre. Au temple, une guérisseuse referme une plaie en posant les mains dessus. À la guerre, un seul mage peut brûler une rangée de soldats, et on se méfie donc de tous les mages, y compris des guérisseurs. La magie s’apprend en plusieurs années, et la plupart des habitants n’ont jamais essayé.
         </p>
         <p>
-          Les dieux existent aussi, et il leur arrive de répondre quand on les prie.
+          Les dieux existent aussi. On les prie dans les temples, et il leur arrive de répondre. D’autres êtres, les Princes daedriques, sont presque aussi puissants et vivent dans un monde voisin, Oblivion. Eux répondent beaucoup plus volontiers, mais ils réclament toujours quelque chose en échange, et leurs fidèles se cachent.
+        </p>
+      </BookSection>
+
+      <BookSection title="Les villes sous la montagne">
+        <p>
+          Avant les royaumes d’aujourd’hui, d’autres peuples ont vécu ici, et ils ont laissé des ruines partout. Les plus étranges sont celles des Dwemers, un peuple d’elfes ingénieurs installé sous les montagnes et entouré d’automates. Un jour, il y a des milliers d’années, ils ont tous disparu au même instant. On n’a retrouvé ni corps ni explication.
         </p>
         <p>
-          Enfin, il y a des ruines partout, parce que des peuples très anciens ont vécu là avant tout le monde. On y trouve des trésors, mais aussi des pièges et des monstres. La plupart des paysans préfèrent ne pas s’en approcher. Quelques courageux y descendent quand même, et certains remontent riches.
+          Leurs machines marchent encore. En collant l’oreille au rocher, les bergers entendent parfois des engrenages tourner tout en bas. Quelques pilleurs courageux ou très endettés y descendent. Les survivants racontent des salles vides mais toujours éclairées, avec des gardiens de métal qui font leur ronde, puis ils vendent leur butin et certains y retournent.
         </p>
       </BookSection>
 
       <BookSection title="L’Empire et les Hauts-Elfes">
         <p>
-          Si vous ne devez retenir qu’une chose de cette page, prenez celle-ci : deux grandes puissances se partagent une bonne partie de Tamriel, et elles se détestent.
+          Pendant des siècles, un seul empereur a gouverné presque tout le continent. L’Empire est celui des Impériaux, un peuple humain qui le gouverne depuis la province du centre, Cyrodiil. Il a construit les routes et les forts, et sa monnaie sert encore partout. Puis la famille impériale s’est éteinte, les provinces sont parties l’une après l’autre, et l’empereur d’aujourd’hui ne gouverne plus qu’un tiers du continent.
         </p>
         <p>
-          La première, c’est l’Empire. Il est dirigé par des humains, les Impériaux, depuis Cyrodiil, la province du centre. Pendant des siècles, ses empereurs ont gouverné presque tout le continent. Puis la famille impériale s’est éteinte, et les provinces sont parties l’une après l’autre. Aujourd’hui, l’Empire existe encore et il a toujours un empereur, mais il est bien plus petit et bien plus faible qu’avant.
+          Au sud-ouest, sur des îles, un autre royaume a grandi pendant ce temps. C’est le Domaine aldmeri, celui des Hauts-Elfes. Un parti le gouverne, le Thalmor. Il enseigne que les humains ont volé le monde aux elfes, et il compte bien le reprendre.
         </p>
         <p>
-          La seconde, c’est le Domaine aldmeri, le royaume des Hauts-Elfes. Il se trouve au sud-ouest, sur des îles et dans la grande forêt d’en face. Un parti le gouverne, le Thalmor. Ses membres pensent que les elfes valent mieux que les autres peuples et qu’ils devraient commander partout.
-        </p>
-        <p>
-          Il y a une soixantaine d’années, le Domaine a attaqué l’Empire. On appelle cette guerre la Grande Guerre. Elle a duré quatre ans et l’Empire a failli perdre. Pour que ça s’arrête, il a signé un traité de paix qui lui coûtait très cher. Vos grands-parents ont connu cette époque, et ils sont encore en colère quand ils en parlent.
+          Il y a une soixantaine d’années, le Domaine a attaqué l’Empire, et cette Grande Guerre a failli le détruire. Pour obtenir la paix, l’empereur a accepté les conditions du Thalmor.
         </p>
       </BookSection>
 
-      <BookSection title="Ce que le traité de paix a changé">
+      <BookSection title="Le prix de la paix">
         <p>
-          D’abord, le traité interdit de prier Talos. C’était un empereur, le plus grand de tous, et après sa mort les gens en ont fait un dieu. Les humains l’aimaient beaucoup. Les Hauts-Elfes, eux, ne supportent pas l’idée qu’un homme puisse devenir un dieu.
+          Le traité interdit de prier Talos, l’empereur qui avait réuni tout Tamriel et que les humains, après sa mort, ont adoré comme un dieu. Pour le Thalmor, un homme qui devient dieu est une insulte. On a donc retiré ses statues des temples, et beaucoup de familles ont enterré la leur au fond du jardin en notant bien l’endroit.
         </p>
         <p>
-          Ensuite, le Thalmor a le droit d’envoyer ses soldats dans l’Empire pour faire respecter cette interdiction. On les appelle des justiciers. Ils arrivent dans un village, ils posent des questions très poliment, et ils repartent parfois avec quelqu’un. Beaucoup de familles prient encore Talos, mais elles le font en cachette.
+          Pour faire respecter l’interdiction, le Thalmor a le droit d’envoyer dans l’Empire ses propres soldats, les justiciers. Ils arrivent dans un village, ils posent leurs questions sans élever la voix, et ils repartent parfois avec quelqu’un. Les gardes de l’Empire ont l’ordre de les laisser passer.
         </p>
         <p>
-          Enfin, l’Empire a donné aux Hauts-Elfes une partie de Lenclume. C’est la province des Rougegardes, un peuple humain qui vit dans le désert, à l’ouest. Les Rougegardes ont refusé. Ils ont quitté l’Empire, ils ont continué la guerre tout seuls et ils ont réussi à chasser les Hauts-Elfes. Ils en sont très fiers, et ils en veulent toujours à l’Empire de les avoir abandonnés.
+          L’Empire a aussi cédé une partie de Lenclume, la province désertique de l’ouest, sans consulter ses habitants. Les Rougegardes, le peuple du pays, ont refusé. Ils ont quitté l’Empire et chassé les Hauts-Elfes tout seuls. Aujourd’hui encore, un soldat de l’Empire est très mal reçu chez eux.
         </p>
       </BookSection>
 
-      <BookSection title="Ce qu’on raconte à l’auberge">
+      <BookSection title="Un soir à l’auberge">
         <p>
-          Pour savoir ce que les gens ont dans la tête quand la campagne commence, imaginez que votre personnage s’assoit dans une auberge de l’Empire et qu’il écoute les conversations.
+          Pour finir, imaginez que votre personnage entre dans une auberge de l’Empire, un soir d’automne, peu de temps avant le début de la campagne. Il s’assoit près du feu et il écoute.
         </p>
         <p>
-          À la première table, un marchand se plaint des routes. L’Empire n’a plus assez de soldats pour les surveiller, et il a dû payer quatre gardes pour arriver jusqu’ici. « Alors oui, ma toile a doublé de prix. Allez vous plaindre aux bandits. »
+          Un marchand de toile s’en prend à l’aubergiste, qui trouve ses prix trop élevés. « J’ai payé quatre gardes pour arriver jusqu’ici, moi ! Avant, il y avait des soldats sur la route, et c’était gratuit. » L’aubergiste lui répond qu’avant, il y avait aussi des clients.
         </p>
         <p>
-          À côté, une femme raconte à voix basse que les justiciers sont passés dans son village la semaine dernière. « Ils ont emmené le meunier. Il avait une amulette de Talos dans son tiroir. Tout le monde le savait, personne n’avait rien dit. Enfin, je croyais. »
+          À la table voisine, une femme parle bas à sa sœur. « Ils ont emmené le meunier. Il avait une amulette de Talos dans un tiroir, et on n’était que trois à le savoir. » Sa sœur compte sur ses doigts, puis elle demande qui est la troisième.
         </p>
         <p>
-          Près du feu, un vieil homme venu de Bordeciel, la province du nord, jure qu’il a vu des dragons dans sa jeunesse. Les autres sourient, mais il dit vrai. Les dragons sont vraiment revenus là-bas, il y a quelques décennies.
+          Près de la cheminée, un vieux Nordique, un homme des montagnes du nord, raconte qu’un dragon s’est posé un jour sur le toit de sa grange. Personne n’en doute, car les dragons sont revenus en Bordeciel il y a quelques décennies, après des milliers d’années d’absence. Mais il ajoute que le dragon lui a demandé son chemin, et toute la salle éclate de rire. Vexé, il recommence depuis le début.
         </p>
         <p>
-          Tout le monde répète qu’on est en paix. Pourtant, les villes réparent leurs murailles et les gens gardent du grain à la cave. Beaucoup pensent que la guerre va recommencer un jour.
+          Dehors, des maçons ont laissé leur échafaudage contre le rempart. La ville répare ses murs depuis le printemps. Quand on demande au capitaine de la garde s’il attend une guerre, il répond que c’est à cause du gel, et l’aubergiste, en l’écoutant, commande dix sacs de farine de plus.
         </p>
       </BookSection>
 
       <BookSection title="Quelle page lire ensuite">
         <p>
-          Si vous n’avez que cinq minutes, ouvrez <Link href="/univers/cultures">Peuples et cultures</Link> et lisez le passage sur le peuple de votre personnage. On y explique comment il vit et ce que les autres pensent de lui. Vous pouvez très bien jouer sans rien lire d’autre.
+          Si vous n’avez que cinq minutes, cherchez le peuple de votre personnage dans <Link href="/univers/cultures">Peuples et cultures</Link>. Vous connaîtrez sa vie, ses croyances et sa réputation. Cela suffit pour jouer.
         </p>
         <p>
-          La page <Link href="/univers/geographie">Géographie</Link> décrit les neuf provinces une par une. Elle est pratique pour choisir où votre personnage est né.
+          Pour choisir où il est né, partez en voyage avec la page <Link href="/univers/geographie">Géographie</Link>, qui traverse les neuf provinces et finit dans le ciel.
         </p>
         <p>
-          La page <Link href="/univers/histoire">Histoire</Link> raconte le passé de Tamriel depuis le début. Elle est là pour les curieux.
+          Et si vous voulez savoir comment une esclave a fondé un empire ou pourquoi les lunes ont disparu pendant deux ans, tout est dans la page <Link href="/univers/histoire">Histoire</Link>.
         </p>
       </BookSection>
 
-      <RuleBox label="Conseil" title="Si l’un de vous a joué aux jeux vidéo">
+      <RuleBox label="Conseil" title="Si l’un de vous a joué à Skyrim">
         <p>
-          Notre campagne se passe quelques décennies après le jeu Skyrim. Dans ce jeu, c’est le joueur qui décide comment certaines choses se terminent. Si quelqu’un à votre table y a joué, demandez-lui donc ce qui s’est passé dans sa partie.
+          Notre campagne commence quelques décennies après ce jeu, et c’est le joueur qui y décide comment plusieurs grandes histoires se terminent. Si quelqu’un à votre table l’a fini, demandez-lui donc ce qui s’est passé dans sa partie.
         </p>
         <p>
-          Qui a gagné la guerre civile en Bordeciel ? Qu’est-il arrivé à Titus Mede II, l’empereur qui avait signé la paix ? Qu’est devenu l’Enfant de dragon, le héros qui a combattu les dragons ? Gardez ses réponses, ce sera la vérité dans votre campagne.
+          Qui a gagné la guerre civile en Bordeciel, la province des Nordiques ? Qu’est-il arrivé à Titus Mede II, l’empereur qui avait signé la paix ? Qu’est devenu l’Enfant de dragon, le héros qui a combattu les dragons ? Notez ses réponses, elles seront vraies dans votre campagne.
         </p>
         <p>
-          Si personne n’a joué, ne vous en faites pas. Dites simplement qu’un nouvel empereur est monté sur le trône. Les gens le trouvent prudent, et on le voit rarement en public.
+          Si personne n’y a joué, dites simplement qu’un nouvel empereur est monté sur le trône. Les gens le trouvent prudent, et on le voit rarement en public.
         </p>
       </RuleBox>
 
-      <RuleBox label="Conseil" title="Ce que veulent dire les étiquettes des encadrés">
+      <RuleBox label="Conseil" title="Le sens des étiquettes">
         <p>
-          Sur ce site, certains encadrés portent une étiquette. Elle vous dit d’où vient l’information.
+          Sur ce site, certains encadrés portent une étiquette pour indiquer l’origine de l’information.
         </p>
         <p>
-          <strong>Canon</strong> veut dire que ça vient des jeux vidéo.
+          <strong>Canon</strong> veut dire qu’elle vient des jeux vidéo.
         </p>
         <p>
-          <strong>Apocryphe</strong> veut dire que ça vient d’un texte qui n’est pas officiel ou d’une idée de passionnés. Tout le monde n’est pas d’accord dessus.
+          <strong>Apocryphe</strong> veut dire qu’elle vient d’un texte non officiel ou d’une idée de passionnés, et que tout le monde n’est pas d’accord dessus.
         </p>
         <p>
-          <strong>Invention de campagne</strong> veut dire que nous l’avons inventé. Si ça ne vous plaît pas, changez-le.
+          <strong>Invention de campagne</strong> veut dire que nous l’avons imaginée. Si elle ne vous plaît pas, changez-la.
         </p>
       </RuleBox>
     </BookPage>

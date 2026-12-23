@@ -11,28 +11,27 @@
     "act": "II",
     "location": "Sur un rocher, à la sortie de l’Airain creux"
   },
-  "summary": "Tomas est l’archer d’une petite troupe de mercenaires. Il chassait le cerf en Bordeciel, dans le nord, jusqu’au jour où il a découvert que les mercenaires gagnaient mieux leur vie. Il suit depuis six ans le capitaine Cassian Vel, parce que Cassian paie toujours et ne tue jamais sans raison.\n\nAu scénario 7, le Thalmor, le parti qui gouverne les Hauts-Elfes, a payé la troupe pour prendre au groupe ce qu’il a trouvé dans une vieille ruine, l’Airain creux. Quand les personnages ressortent, Tomas les attend au-dessus du chemin, couché sur un rocher avec son arc.",
-  "appearance": "C’est un grand Nordique maigre d’une trentaine d’années. Il a le nez qui pèle et les yeux plissés. Sa cape a la couleur du rocher. Ses flèches portent deux plumes grises et une rousse.",
+  "summary": "Tomas chassait le cerf en Bordeciel, le grand pays froid du nord, jusqu’à l’hiver où il a découvert qu’un mercenaire gagnait mieux sa vie. Voilà six ans qu’il est l’archer du capitaine Cassian Vel, et il y reste parce que Cassian paie toujours et ne tue jamais sans raison.\n\nAu scénario 7, le Thalmor, le parti qui gouverne les Hauts-Elfes, a payé la troupe pour prendre aux personnages ce qu’ils ont trouvé dans une vieille ruine, l’Airain creux. Quand ils en ressortent, Tomas est couché au-dessus du chemin avec son arc, et il attend que son capitaine ait fini de parler.",
+  "appearance": "C’est un grand Nordique maigre d’une trentaine d’années, au nez qui pèle et aux yeux plissés. Sa cape a la couleur du rocher où il est couché. Ses flèches portent deux plumes grises et une rousse.",
   "personality": [
-    "Patient",
-    "Calme quand il travaille",
-    "Râleur le reste du temps"
+    "Patient et calme quand il vise",
+    "râleur le reste du temps"
   ],
   "goals": [
-    "Il doit arrêter le personnage qui porte la tablette. C’est une plaque de métal trouvée dans la ruine, avec les plans d’un navire volant et la route de la lune.",
-    "Il veut toucher sa paie et rentrer chez lui avant la neige. Sa mère l’attend pour réparer le toit.",
+    "Il doit arrêter le personnage qui porte la tablette, une plaque de métal trouvée dans la ruine, avec les plans d’un navire volant et la route de la lune.",
+    "Il veut toucher sa paie et rentrer chez lui avant la neige, parce que sa mère l’attend pour réparer le toit.",
     "Il préfère ne tuer personne, si on lui laisse le choix."
   ],
   "secrets": [
-    "Son capitaine lui a dit de viser les jambes. L’ordre écrit du Thalmor demande pourtant de tuer tous les témoins. Cassian a décidé de désobéir, et il n’a pas osé en parler à Tomas.",
+    "Son capitaine lui a dit de viser les jambes. L’ordre écrit du Thalmor demande pourtant de tuer tous les témoins. Cassian a décidé de désobéir et il n’a pas osé en parler à Tomas.",
     "Pour bien mesurer ses tirs, Tomas a coincé un jeton de laiton sous une pierre du sentier. Si un personnage le trouve et le déplace, sa première flèche rate."
   ],
   "useInPlay": [
     "Tant qu’il est en haut, tout le monde doit chercher un abri. Si un personnage arrive jusqu’à lui, il jette son arc et il se rend.",
-    "Il aime beaucoup son capitaine. Si les joueurs lui lisent l’ordre de tuer les témoins, il baisse son arme et il demande des explications à Cassian devant tout le monde."
+    "Il aime beaucoup son capitaine. Si les joueurs lui lisent l’ordre de tuer les témoins, il baisse son arme et il demande des explications à Cassian, devant tout le monde."
   ],
   "hooks": [
-    "Si le groupe l’a épargné, il lui rendra service une fois. Par exemple, une flèche à plume rousse se plante près d’un personnage avec un message.",
+    "Si le groupe l’a épargné, il lui rendra service une fois. Une flèche à plume rousse peut, par exemple, se planter près d’un personnage avec un message.",
     "Après le scénario 7, le Thalmor le recherche, et la mage Linneve aussi. Au scénario 9, Cassian peut demander au groupe de les cacher tous les deux. S’il accepte, ils s’installent dans l’écurie du bastion, la forteresse des personnages."
   ],
   "connections": [
@@ -44,7 +43,7 @@
     {
       "slug": "mercenary-mage-linneve",
       "relation": "sa compagne de route",
-      "note": "Linneve est la mage de la troupe. En combat, elle lance de la fumée et ça l’empêche de viser. Il le lui reproche à chaque contrat, mais il l’aime bien."
+      "note": "Linneve est la mage de la troupe. En combat, elle lance de la fumée qui l’empêche de viser. Il le lui reproche à chaque contrat et il prend ses tours de garde quand elle dort mal."
     }
   ],
   "tags": [

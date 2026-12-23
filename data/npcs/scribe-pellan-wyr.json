@@ -11,25 +11,24 @@
     "act": "II",
     "location": "Les archives de Haltevoie"
   },
-  "summary": "Pellan est scribe aux archives de Haltevoie, l’une des deux villes où peut se passer l’acte II. Il range ces livres depuis ses dix-sept ans et il en est fier. Les personnages le croisent au scénario 4, quand ils cherchent sa patronne, l’archiviste Celinne Fairmont.\n\nUn matin, il a trouvé neuf rayons de livres marqués « réservé », avec l’interdiction d’y toucher. Il a protesté et on lui a conseillé de rentrer chez lui. Il est rentré, mais il avait déjà noté la date et tous les titres.",
-  "appearance": "C’est un long Breton voûté d’une trentaine d’années, avec un nez pointu et des cheveux trop longs. Il a de l’encre sur les poignets de sa tunique brune et une sacoche pleine de rouleaux sur la hanche. Quand il est nerveux, il tapote la table. Il est souvent nerveux.",
-  "voix": "Il se plaint beaucoup, avec plein de détails. « Neuf rayons ! Et pas dans l’ordre, en plus. Ils ont mélangé la mécanique avec l’astronomie. » Avant de dire un nom, il baisse la voix et il regarde derrière lui.",
+  "summary": "Pellan range depuis ses dix-sept ans les livres des archives de Haltevoie, l’une des deux villes où peut se passer l’acte II. Il en est très fier. Un matin, il a trouvé neuf rayons marqués « réservé », avec l’interdiction d’y toucher. Il a protesté, on lui a conseillé de rentrer chez lui, et il est rentré en emportant la date et la liste de tous les titres.\n\nLes personnages peuvent le croiser au scénario 4, pendant qu’ils cherchent sa patronne, l’archiviste Celinne Fairmont. Il râle devant tous ceux qui veulent bien l’écouter, et s’ils l’écoutent jusqu’au bout, ils apprendront ce qu’on cache dans ces rayons.",
+  "appearance": "C’est un long Breton voûté d’une trentaine d’années, avec un nez pointu et des cheveux trop longs. Il a de l’encre sur les poignets de sa tunique brune et une sacoche pleine de rouleaux sur la hanche. Quand il est nerveux, il tapote la table, et il est nerveux presque toute la journée.",
+  "voix": "Il se plaint beaucoup, avec plein de détails. Avant de dire un nom, il baisse la voix et il regarde derrière lui. « Neuf rayons ! Et pas dans l’ordre, en plus. Ils ont mélangé la mécanique avec l’astronomie. »",
   "personality": [
-    "Nerveux",
-    "Bavard dès qu’on le plaint",
-    "Fier de son travail"
+    "Nerveux, et bavard dès qu’on le plaint",
+    "fier de son travail"
   ],
   "goals": [
     "Il veut garder sa place, parce qu’il ne sait rien faire d’autre.",
-    "Il veut comprendre ce qu’on fait à ses archives."
+    "Il veut comprendre ce qu’on fait à ses archives, et surtout qu’on les lui rende dans le bon ordre."
   ],
   "secrets": [
-    "Il a vu l’ordre qui interdit les neuf étagères. Il y avait un cachet dessus, trois plumes autour d’un œil. C’est la marque secrète du Thalmor, le parti qui gouverne les Hauts-Elfes, et les personnages l’ont déjà vue à l’acte I.",
+    "Il a vu l’ordre qui interdit les neuf rayons. Il portait un cachet, trois plumes autour d’un œil. C’est la marque secrète du Thalmor, le parti qui gouverne les Hauts-Elfes, et les personnages l’ont déjà vue à l’acte I.",
     "Il a la liste exacte des livres interdits. Ils parlent tous des lunes ou des machines des Dwemers, un peuple d’ingénieurs disparu."
   ],
   "useInPlay": [
     "Il a surtout besoin que quelqu’un l’écoute. Avec un jet de Discours DD 10, il raconte tout.",
-    "Les joueurs vont se demander ce que les lunes viennent faire dans cette histoire. Ne répondez pas encore. Ils apprendront bien plus tard que le Thalmor veut aller sur la lune.",
+    "Les joueurs vont se demander ce que les lunes viennent faire dans cette histoire. Ne leur répondez pas encore. Ils apprendront bien plus tard que le Thalmor veut aller sur la lune.",
     "Si vos joueurs ont choisi Sentinelle, l’autre ville de l’acte II, ils ne le rencontreront pas."
   ],
   "hooks": [
@@ -45,7 +44,7 @@
     {
       "slug": "agent-vaelor",
       "relation": "il l’a vu dans les archives",
-      "note": "Vaelor est un espion du Thalmor. Il était là la nuit où on a interdit les étagères. Pellan s’est caché en le voyant."
+      "note": "Vaelor est un espion du Thalmor. Il était là la nuit où on a interdit les rayons, et Pellan s’est caché en le voyant."
     }
   ],
   "scenarios": [

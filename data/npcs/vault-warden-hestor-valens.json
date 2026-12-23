@@ -11,23 +11,22 @@
     "act": "III",
     "location": "Le dépôt de Vilverin, une vieille ruine au bord d’un lac"
   },
-  "summary": "Hestor garde le dépôt de Vilverin depuis dix-neuf ans, avec deux jeunes recrues. C’est une ruine où l’Empire range les objets dangereux dont il ne sait pas quoi faire. Au scénario 11, le groupe vient y chercher la bride, un anneau de métal dont il a besoin pour son navire volant.\n\nMais Hestor a reçu deux lettres officielles. La première lui dit de donner l’anneau, et la seconde lui dit de renvoyer le groupe. Il aime les règles, il a relu tout le règlement, et cette fois il ne sait vraiment pas quoi faire.",
-  "appearance": "C’est un Impérial de soixante ans, grand et maigre, avec de grandes oreilles et un long visage sérieux. Son uniforme est démodé et parfaitement repassé. Il se tient droit malgré sa hanche qui lui fait mal. Il porte à la ceinture un gros trousseau de clés numérotées.",
+  "summary": "Au bord d’un lac de Cyrodiil, il y a une ruine blanche que les Ayléides, les anciens elfes du pays, ont bâtie bien avant l’Empire. Elle s’appelle Vilverin, et l’Empire y range les objets dangereux dont il ne sait pas quoi faire. Hestor Valens garde ce dépôt depuis dix-neuf ans, avec deux jeunes recrues et un registre où il note tout.\n\nAu scénario 11, le groupe vient y chercher la bride, un anneau de métal qui doit calmer le cœur de son navire volant. Or Hestor a reçu deux lettres officielles. L’une lui dit de donner l’anneau, l’autre lui dit de renvoyer le groupe. Il a relu tout le règlement sans y trouver ce cas, et il va demander aux personnages de l’aider à choisir.",
+  "appearance": "C’est un Impérial de soixante ans, grand et maigre, avec de grandes oreilles et un long visage sérieux. Son uniforme est démodé et parfaitement repassé. Il se tient droit malgré sa hanche qui lui fait mal, et un gros trousseau de clés numérotées pend à sa ceinture.",
   "personality": [
-    "Rigide",
-    "Calme",
-    "Mal à l’aise dès qu’il faut improviser"
+    "Rigide et calme",
+    "mal à l’aise dès qu’il faut improviser"
   ],
   "goals": [
     "Il veut obéir aux ordres, même quand ils disent le contraire l’un de l’autre.",
     "Il ne veut rien écrire de faux dans son registre. Autrefois, quelqu’un a truqué des registres pour faire accuser son chef d’un vol. Cet homme était innocent, et il est mort en prison."
   ],
   "secrets": [
-    "La bonne lettre vient de Caeso, le secrétaire d’une générale de l’Empire. Il s’occupe des embauches et du courrier sur le chantier du groupe. La fausse a été écrite par Lucan Meroval, qui abîme le navire en cachette pour le Thalmor, le parti des Hauts-Elfes.",
+    "La bonne lettre vient de Caeso, le secrétaire d’une générale de l’Empire, qui s’occupe des embauches et du courrier sur le chantier du groupe. La fausse a été écrite par Lucan Meroval, qui abîme le navire en cachette pour le Thalmor, le parti qui gouverne les Hauts-Elfes.",
     "Sur la fausse lettre, l’écriture penche vers la gauche. Lucan est gaucher et il le cache. Si Hestor donne cette lettre au groupe, elle l’aidera à démasquer le traître."
   ],
   "useInPlay": [
-    "Il fait asseoir les personnages, il pose ses deux lettres bien alignées sur la table et il leur demande ce qu’ils feraient à sa place. Il veut vraiment leur avis.",
+    "Il fait asseoir les personnages, il pose ses deux lettres bien alignées sur la table et il leur demande ce qu’ils feraient à sa place. Il veut vraiment leur avis, alors laissez les joueurs en discuter.",
     "Si les joueurs l’aident à décider, il est soulagé et il leur laisse la fausse lettre.",
     "Il ne sait pas se battre. Si le groupe passe en force ou en cachette, il porte plainte à la Légion, et Caeso perd deux jours à arranger l’affaire."
   ],
@@ -44,7 +43,7 @@
     {
       "slug": "agent-vaelor",
       "relation": "il veut lui faire perdre du temps",
-      "note": "C’est cet espion du Thalmor qui a commandé la fausse lettre. Hestor n’a jamais entendu parler de lui."
+      "note": "Cet espion du Thalmor a commandé la fausse lettre. Hestor n’a jamais entendu parler de lui."
     },
     {
       "slug": "saboteur-lucan-meroval",

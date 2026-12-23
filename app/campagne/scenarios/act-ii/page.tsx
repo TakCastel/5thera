@@ -31,142 +31,133 @@ export default function Page() {
 
       <BookSection title="L’essentiel">
         <p>
-          Une carte au trésor, une ruine sous la montagne et des ennemis qui veulent y arriver les premiers. Cet acte est une course, même quand les personnages sont assis à l’auberge.
+          Sous une montagne de l’ouest, une ruine attend depuis des milliers d’années qu’on vienne finir le travail de ses habitants. Elle s’appelle l’Airain creux. Les personnages en possèdent la carte, volée aux Hauts-Elfes pendant leur évasion, à l’acte I, et ils ne savent pas la lire.
         </p>
         <p>
-          À l’acte I, les personnages se sont évadés de prison pendant une attaque. Ils en sont sortis avec une carte volée aux Hauts-Elfes. Elle mène à une vieille ruine, l’Airain creux, mais elle est pleine de signes qu’ils ne comprennent pas.
+          Ils se rendent donc en ville pour trouver quelqu’un qui sache. Ils y apprennent que le Thalmor, le parti qui gouverne les Hauts-Elfes, prépare une expédition vers la même ruine. S’ils partent les premiers, ils découvriront au fond de la montagne les plans d’un navire capable de voler jusqu’à la lune. À la sortie, des mercenaires les attendront pour les leur prendre.
         </p>
         <p>
-          Pendant cet acte, ils vont en ville et trouvent quelqu’un qui sait la lire. Ils apprennent alors que le Thalmor, le parti qui gouverne les Hauts-Elfes, veut fouiller la même ruine. Ils décident d’y arriver les premiers.
-        </p>
-        <p>
-          Au fond de la ruine, ils découvrent les plans d’un navire capable de voler jusqu’à la lune. En ressortant, ils tombent sur des mercenaires envoyés pour tout leur prendre.
-        </p>
-        <p>
-          Le Thalmor se prépare de son côté, et chaque jour passé en ville lui profite. Les joueurs devront donc souvent choisir. S’ils prennent le temps de se renseigner ou d’aider quelqu’un, ils seront mieux préparés, mais l’ennemi se rapproche.
+          Cet acte est une course, même quand les personnages sont assis à l’auberge. Chaque jour passé à se renseigner ou à aider quelqu’un les rend plus forts, et donne aussi un jour de plus au Thalmor. Les joueurs doivent le savoir et décider eux-mêmes quand il est temps de partir.
         </p>
       </BookSection>
 
       <BookSection title="Ce que les joueurs ne savent pas">
         <p>
-          La ruine a été construite par les Dwemers. C’était un peuple d’ingénieurs très doués pour les machines, et il a disparu d’un seul coup il y a des milliers d’années. Juste avant, il construisait dans l’Airain creux un navire pour aller sur Masser, la plus grande des deux lunes.
+          Les Dwemers étaient les plus grands ingénieurs du monde. Ils avaient découvert que, sur Masser, la grande lune rouge, dormait une machine encore plus ancienne que leur peuple. Ils construisaient dans l’Airain creux un navire pour aller la voir, et ils avaient déjà taillé la clé qui la réveille, un cristal bleu gros comme un pouce. Puis ils ont tous disparu au même instant, au milieu d’une journée de travail. La clé est restée dans la ruine, avec une tablette de métal où ils avaient gravé la route de la lune.
         </p>
         <p>
-          Les Dwemers savaient qu’il y a là-haut une machine encore plus vieille qu’eux. Ils avaient taillé une clé pour la mettre en marche. C’est un petit cristal bleu, gros comme un pouce, et il est toujours au fond de la ruine.
+          L’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, l’ennemi de toute la campagne, veut se servir de cette machine. Il a son propre navire volant. Il lui manque la route et la clé, et c’est pour les trouver que le Thalmor envoie des hommes sous la montagne.
         </p>
         <p>
-          Le grand méchant de la campagne, l’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, a besoin de cette machine. Il a déjà un navire volant. Il lui manque la clé, et aussi la route de la lune, qui est gravée sur une tablette dans la ruine. Voilà pourquoi le Thalmor y envoie des hommes.
+          À la fin de l’acte, les joueurs auront compris que le Thalmor vise la lune. Ce qu’il compte y faire, ils ne l’apprendront qu’à partir du scénario 10.
+        </p>
+        <BookHeading>Deux elfes ont repris la chasse</BookHeading>
+        <p>
+          À l’acte I, la justicière Larethil poursuivait le groupe avec des soldats et des torches. Elle a échoué, et ses chefs l’ont punie. Ils ont confié l’affaire à deux hommes qui n’ont pas besoin de courir.
         </p>
         <p>
-          Les joueurs vont comprendre pendant l’acte que le Thalmor veut aller sur la lune. Par contre, ils ne sauront pas encore ce qu’il compte y faire. Ils l’apprendront petit à petit, à partir du scénario 10.
-        </p>
-        <BookHeading>Les deux elfes qui s’occupent de l’affaire</BookHeading>
-        <p>
-          À l’acte I, c’est la justicière Larethil qui poursuivait les personnages. Elle les a laissés filer, alors ses chefs l’ont punie. Deux hommes plus discrets ont pris la suite.
+          L’<Pnj slug="agent-vaelor">espion Vaelor</Pnj> doit retrouver les évadés. Ce jeune Haut-Elfe très poli fait le tour des aubergistes et des marchands, prend des notes, et attend que quelqu’un se trompe de nom. S’il est blessé, il s’en va, et on le revoit plus tard. Ne le confondez pas avec Vaelion, son maître.
         </p>
         <p>
-          Le premier est l’<Pnj slug="agent-vaelor">espion Vaelor</Pnj>, un jeune Haut-Elfe très poli. Il doit retrouver les évadés. Il ne leur court pas après. Il interroge les aubergistes et les marchands, il prend des notes, et il attend que le groupe fasse une erreur. Dès qu’il est blessé, il s’en va, et il revient plus tard. Attention à ne pas le confondre avec Vaelion, son maître.
-        </p>
-        <p>
-          Le second est l’<Pnj slug="inquisitor-syllandil">inquisiteur Syllandil</Pnj>. Il a les cheveux blancs et une voix douce. Il cherche des vieilles pièces dwemers et des savants capables de lire cette langue. Si les personnages se font arrêter, c’est lui qui les interroge. Il les relâche ensuite, pour les faire suivre.
+          L’<Pnj slug="inquisitor-syllandil">inquisiteur Syllandil</Pnj>, cheveux blancs et voix douce, cherche des pièces dwemers et des savants capables d’en lire les inscriptions. Si des personnages se font arrêter, c’est lui qui les interroge. Il les relâche ensuite, et les fait suivre.
         </p>
       </BookSection>
 
       <BookSection title="Comment commence l’acte">
         <p>
-          Les personnages ont quitté le village de Puits-Maigre il y a dix jours. Ils ont voyagé tranquillement, ils ont dormi, et leurs blessures sont guéries. Ce texte montre aux joueurs que plus personne ne leur court après, mais qu’on les cherche toujours.
+          Dix jours ont passé depuis que le groupe a quitté le village de Puits-Maigre. Les blessures sont guéries, et la route a été tranquille. Lisez ce texte pour que les joueurs profitent du calme, et qu’ils sentent qu’on les cherche encore.
         </p>
         <ALire>
           <p>
-            Il y a dix jours, vous couriez dans la montagne avec des soldats derrière vous. Aujourd’hui, vous marchez sur une grande route, au milieu des charrettes et des familles. Un prêtre vous a salués du haut de son âne. Le soir, à l’auberge, vous choisissez quand même la table d’où l’on voit la porte.
+            La route est large, maintenant, et vous n’y êtes plus seuls. Des charrettes vous dépassent, chargées de pommes et de tonneaux. Un prêtre vous a salués du haut de son âne. Il fait doux, et personne ne court derrière vous.
           </p>
           <p>
-            Ce matin, un colporteur vous a vendu du pain. Il a parlé du temps, puis de son gendre qui ne fait rien de bon. En vous rendant la monnaie, il a demandé si vous veniez de la frontière. Vous avez dit non. Il a hoché la tête et il est reparti.
+            Un colporteur marche à côté de vous depuis ce matin. Il vous a vendu du pain, il vous a parlé du temps, puis de son gendre, qui ne fait rien de bon. Il compte votre monnaie dans le creux de sa main, pièce par pièce. Avant de vous la rendre, il lève les yeux vers vos poignets.
+          </p>
+          <p>
+            « Et vous, vous arrivez d’où, comme ça ? De la frontière ? »
           </p>
         </ALire>
+        <p>
+          Laissez les joueurs répondre. L’homme est un vrai colporteur, il hoche la tête et leur souhaite bonne route. Sa curiosité n’a pas de conséquence. Mais les joueurs vont entendre la même question en ville, posée par des gens que le Thalmor paie.
+        </p>
         <BookHeading>Vous ne jouez qu’une des deux villes</BookHeading>
         <p>
-          À la fin de l’acte I, les joueurs ont choisi où aller. Dans chaque ville, il y a une personne qui peut lire leur carte. Comme les scénarios servent pour les deux villes, on appelle cette personne « le contact ». L’histoire est la même dans les deux cas, et la ruine est toujours à deux jours de marche.
+          À la fin de l’acte I, les joueurs ont choisi où faire lire leur carte. Les scénarios fonctionnent pour les deux villes, et ils appellent « le contact » la personne que le groupe vient y trouver. Dans les deux cas, la ruine est à deux jours de marche.
         </p>
         <p>
-          <strong>Haltevoie</strong> est une ville de Hauteroche, une province de l’Empire. Depuis que l’Empire a signé la paix avec les Hauts-Elfes, le Thalmor a le droit d’y mener ses enquêtes, et la garde est obligée de l’aider. Le contact s’appelle <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>. Elle travaille aux archives, et elle a remarqué que le Thalmor lui prenait tous ses livres sur les Dwemers.
+          <strong>Haltevoie</strong> est une ville de Hauteroche, une province de l’Empire. Le traité de paix y autorise le Thalmor à mener ses enquêtes, et la garde est obligée de l’aider. Le contact est <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>, une archiviste qui voit disparaître un à un ses livres sur les Dwemers.
         </p>
         <p>
-          <strong>Sentinelle</strong> est un grand port de Lenclume, le pays des Rougegardes. Ici, le Thalmor est interdit, donc ses espions se font passer pour des savants ou des acheteurs d’antiquités. Le contact s’appelle <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>. C’est un marchand, et il a vu passer sur son quai des pièces de machines que quelqu’un avait déclarées comme des chaudrons.
+          <strong>Sentinelle</strong> est le grand port de Lenclume, le pays des Rougegardes. Le Thalmor y est interdit, et ses espions s’y font passer pour des savants ou des acheteurs d’antiquités. Le contact est <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>, un marchand qui a vu passer sur son quai des morceaux de machines déclarés comme des chaudrons.
         </p>
       </BookSection>
 
       <BookSection title="Les quatre scénarios">
         <TitreScenario id="act-ii/city-of-paper-and-quiet-knives" />
         <p>
-          Les personnages entrent en ville sous un faux nom et cherchent leur contact. Il a peur et il se cache. Quand ils ont gagné sa confiance, il lit leurs papiers et comprend deux choses. Quelqu’un construit une énorme machine près d’Alinor, la capitale des Hauts-Elfes. Et le chemin de la ruine part d’une vieille borne de pierre, la borne numéro sept.
+          Le groupe entre en ville sous de faux noms. Le contact a peur, il se cache, et il faut gagner sa confiance avant qu’il accepte de lire les papiers. Il y découvre alors qu’on construit une machine énorme près d’Alinor, la capitale des Hauts-Elfes, et que le chemin de l’Airain creux part d’une vieille borne de pierre, la borne numéro sept.
         </p>
         <p>
-          Le contact a aussi entendu parler d’une réunion secrète du Thalmor, le lendemain soir. Les personnages vont l’écouter en cachette. Ils apprennent qu’une expédition va bientôt partir pour l’Airain creux. Trois bergers ont été envoyés devant pour repérer l’entrée, et ils ne sont pas revenus.
+          Il a aussi entendu parler d’une réunion secrète, le lendemain soir. Si les personnages vont l’écouter, ils surprennent Syllandil en train d’organiser l’expédition vers la ruine. Trois bergers ont été envoyés devant pour en trouver l’entrée. On est sans nouvelles d’eux.
         </p>
         <TitreScenario id="act-ii/quiet-work-and-sharp-teeth" />
         <p>
-          Il faut maintenant trouver la borne sept, et plus personne ne sait où elle est. Le contact a reçu trois lettres de gens qui demandent de l’aide. Dans un hameau, des pillards viennent toutes les nuits. Dans une auberge, quelqu’un vole les voyageurs. Sous un col, des bergers en colère bloquent une caravane.
+          Personne en ville ne sait plus où se dresse la borne sept. Le contact montre alors trois lettres de gens de la montagne qui demandent de l’aide. Un hameau est pillé toutes les nuits. Une auberge perd ses clients, que l’on vole derrière des portes fermées. Sous un col, des bergers en colère bloquent une caravane, et ils réclament leurs trois disparus.
         </p>
         <p>
-          Chacune de ces trois affaires mène à la borne, donc une seule suffit. S’ils en règlent une deuxième, les personnages gagnent de l’argent, un objet ou des amis, mais ils perdent un jour ou deux.
+          Chacune de ces affaires conduit à la borne, une seule suffit donc pour continuer. Si le groupe en règle une deuxième, il y gagne de l’argent, un objet ou des amis, et il y perd un jour ou deux.
         </p>
         <TitreScenario id="act-ii/the-hollow-brass" />
         <p>
-          Les personnages descendent dans la ruine. Les machines y marchent encore, et chaque salle est protégée par un mécanisme. S’ils prennent le temps de comprendre comment il fonctionne, ils passent sans danger. S’ils forcent le passage, le bruit réveille des gardiens de métal.
+          Dans la ruine, les lampes s’allument encore et les machines font toujours leur ronde. Chaque salle est défendue par un mécanisme. Un groupe patient qui en comprend le principe passe sans danger. Un groupe qui force les portes fait du bruit, et réveille des gardiens de métal.
         </p>
         <p>
-          Tout au fond, ils trouvent la coque du navire que les Dwemers n’ont jamais fini. Il y a trois choses à emporter : une tablette avec les plans et la route de la lune, le journal des ingénieurs, et le petit cristal bleu. C’est ce cristal qui fait marcher la ruine. Si on l’arrache sans avoir éteint les machines, il faut courir.
+          Au bout du chemin, la coque du navire repose dans son atelier, telle que les ouvriers l’ont laissée. Trois trésors l’entourent : la tablette avec les plans et la route, le journal des ingénieurs, et le petit cristal bleu. Ce cristal alimente toute la ruine. Si quelqu’un l’arrache sans avoir éteint les machines, il faudra courir jusqu’à la sortie.
         </p>
         <TitreScenario id="act-ii/courtesy-of-steel" />
         <p>
-          Dehors, un capitaine de mercenaires bloque le sentier avec ses compagnons. Il s’appelle <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> et le Thalmor le paie pour rapporter la tablette et le cristal. Il a aussi reçu l’ordre de tuer les témoins, et il n’en a aucune envie.
+          Dehors, un homme poli attend au milieu du sentier. Le <Pnj slug="mercenary-captain-cassian-vel">capitaine Cassian Vel</Pnj> et ses mercenaires doivent rapporter au Thalmor la tablette et le cristal. Ils ont aussi reçu l’ordre de tuer les témoins, et Cassian est le seul à le savoir. Il voudrait que tout le monde rentre vivant, mais il a besoin d’être payé.
         </p>
         <p>
-          Les joueurs peuvent se battre, discuter ou s’enfuir. Si Cassian leur prend quelque chose, ils ont encore la nuit pour aller le reprendre. Il doit le remettre avant l’aube à un messager du Thalmor, dans une auberge de montagne.
+          Les joueurs peuvent se battre, négocier ou s’échapper. S’ils perdent un des deux objets, ils ont la nuit pour le reprendre, avant que Cassian ne le remette à un messager du Thalmor, à l’aube, dans une auberge de montagne.
         </p>
         <p>
-          L’acte se termine le lendemain soir, autour d’un feu, avec le contact. Il leur conseille d’aller à la Cité impériale, la capitale de l’Empire, parce que les seuls mages capables de construire un tel navire sont là-bas. L’acte III commence quand ils y arrivent, trois semaines plus tard.
+          Le lendemain soir, le groupe retrouve son contact autour d’un feu et lui montre ce qu’il a trouvé. Pour construire un tel navire, il faut les mages de la Cité impériale, la capitale de l’Empire. Le voyage prendra trois semaines, et l’acte III commence à l’arrivée.
         </p>
       </BookSection>
 
       <BookSection title="Ce qu’il faut noter pour la suite">
         <p>
-          Prenez cinq minutes à la fin de chaque séance pour répondre à ces questions. Les réponses vont compter pendant l’acte III.
+          Répondez à ces questions à la fin de chaque séance. L’acte III s’en servira beaucoup.
         </p>
         <BookHeading>Qui a la tablette et le petit cristal ?</BookHeading>
         <p>
-          La tablette montre les plans du navire et la route de Masser. Si elle est perdue, l’histoire continue quand même, car le journal des ingénieurs décrit le même navire et le groupe garde toujours ce journal. Il aura seulement plus de mal à calculer la route, au scénario 10.
+          Si la tablette est perdue, le groupe garde toujours le journal des ingénieurs, qui décrit le même navire. Il aura seulement plus de mal à calculer la route, au scénario 10. Si le Thalmor a la tablette, ou une copie avec la route, notez-le aussi. Vaelion saura où se poser sur la lune, et il agira le premier dans la bataille du scénario 14.
         </p>
         <p>
-          Le petit cristal est fait d’éthérium, une pierre magique très rare. Dans la suite, on l’appelle « le fragment ». Les joueurs doivent absolument l’avoir sur la lune. S’il part avec le Thalmor, pas de panique, ils pourront le reprendre à Anvil, un port de l’Empire, au scénario 9.
+          Le petit cristal est en éthérium, une pierre magique très rare. La suite de la campagne l’appelle « le fragment », et le groupe doit absolument l’avoir sur la lune. S’il part avec le Thalmor, les personnages pourront le reprendre au scénario 9, à Anvil, un port de l’Empire.
+        </p>
+        <BookHeading>Comment ont-ils quitté Cassian ?</BookHeading>
+        <p>
+          Si les personnages l’ont convaincu, épargné ou aidé, il revient au scénario 9 leur demander un abri pour ses deux compagnons. S’ils acceptent, il se battra à leurs côtés.
         </p>
         <p>
-          Notez aussi si le Thalmor a la tablette, ou une copie avec la route. Dans ce cas, Vaelion saura où se poser sur la lune, et il agira le premier pendant la bataille du scénario 14.
+          S’ils l’ont humilié en lui prenant ses armes et ses mules après l’avoir battu, ou s’ils ont tué un de ses compagnons qui se rendait, il sera dans le camp d’en face. Dans les autres cas, on ne le revoit plus.
         </p>
-        <BookHeading>Est-ce que Cassian leur en veut ?</BookHeading>
+        <BookHeading>Ont-ils encore leurs preuves ?</BookHeading>
         <p>
-          Le capitaine des mercenaires peut revenir au scénario 9. Si les personnages l’ont convaincu, épargné ou aidé, il viendra leur demander un abri pour ses deux compagnons. S’ils acceptent, il se battra à leurs côtés.
-        </p>
-        <p>
-          Mais ils ont pu l’humilier, en lui prenant ses armes et ses mules après l’avoir battu, ou tuer un de ses compagnons qui se rendait. Dans ce cas, il sera dans le camp d’en face. S’il ne s’est rien passé de tout ça, on ne le revoit plus.
-        </p>
-        <BookHeading>Est-ce qu’ils ont encore leurs preuves ?</BookHeading>
-        <p>
-          À la capitale, il faudra convaincre des gens méfiants. Les trois feuilles du dossier, trouvées à l’acte I, les aideront beaucoup. La lettre qui donne ses ordres à Cassian aussi. Elle est signée « V. S. », pour Vaelion Sul.
+          À la capitale, il faudra convaincre des gens méfiants. Les trois feuilles d’Ammar, volées au Thalmor et rangées dans l’étui qu’on appelle « le dossier », les aideront beaucoup. L’ordre écrit que Cassian a reçu aussi. Il est signé « V. S. », pour Vaelion Sul.
         </p>
         <p>
-          Cette lettre finit par une phrase que les joueurs doivent entendre avant la fin de l’acte : « Le ciel n’attend pas les empires. » C’est la phrase préférée de Vaelion. Au scénario 9, une voix la dira en pleine bataille, et les joueurs comprendront qui parle. S’ils n’ont pas vu la lettre, le contact leur montre un billet avec la même phrase.
+          Cet ordre se termine par la phrase préférée de l’archimage : « Le ciel n’attend pas les empires. » Les joueurs doivent la connaître avant la fin de l’acte, parce qu’au scénario 9, une voix la prononcera au milieu d’une bataille et ils sauront qui parle. S’ils n’ont pas vu l’ordre, le contact leur montre un billet qui porte la même phrase.
         </p>
         <BookHeading>Qui ont-ils aidé en chemin ?</BookHeading>
         <p>
-          Les nouvelles vont vite. Si le groupe a débarrassé le hameau de ses pillards, ou ramené un berger vivant de la ruine, des gens importants de la capitale le sauront et l’écouteront mieux.
+          Si le groupe a débarrassé le hameau de ses pillards ou ramené un berger vivant de la ruine, la nouvelle arrive à la capitale avant lui, et des gens importants l’écouteront mieux.
         </p>
         <p>
-          Notez aussi si le contact a été arrêté au scénario 4, parce que le groupe l’a dénoncé. La libraire de la ville, Nahla, le remplace alors jusqu’à la fin de l’acte.
-        </p>
-        <p>
-          Regardez enfin si le groupe doit un service à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, le faussaire de Puits-Maigre. Si c’est le cas, Riven vient le réclamer à la fin du scénario 5. Il veut le nom de l’homme qui a fait tuer son ami Tobin.
+          Notez aussi si le contact a été arrêté au scénario 4 parce que le groupe l’a dénoncé. Nahla, la libraire de la ville, le remplace jusqu’à la fin de l’acte. Vérifiez enfin si le groupe doit un service à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, le faussaire de Puits-Maigre. Riven vient le réclamer à la fin du scénario 5. Il veut le nom de l’homme qui a fait tuer son ami Tobin.
         </p>
       </BookSection>
 
@@ -176,29 +167,32 @@ export default function Page() {
             Vous allez suivre deux chiffres. Écrivez-les sur une feuille que les joueurs peuvent voir.
           </p>
           <p>
-            <strong>L’Attention</strong> sert aux scénarios 4 et 5. Elle va de 0 à 6 et montre ce que le Thalmor sait du groupe. Elle commence à 0, ou à 1 si l’ennemi connaît déjà leurs visages. Elle monte quand les personnages sont maladroits en ville. À 6, le Thalmor s’en prend à eux directement.
+            <strong>L’Attention</strong> sert aux scénarios 4 et 5. Elle va de 0 à 6 et montre ce que le Thalmor sait du groupe. Elle commence à 0, ou à 1 si l’ennemi connaît déjà leurs visages. Elle monte quand les personnages se font remarquer. À 6, le Thalmor s’en prend à eux directement.
           </p>
           <p>
             <strong>L’Avance</strong> sert aux scénarios 5 à 7. Elle compte les jours que le groupe a d’avance sur l’expédition du Thalmor. Plus il en garde, moins il y aura de mercenaires à la sortie de la ruine.
           </p>
         </RuleBox>
-        <RuleBox title="La difficulté monte un peu" label="Conseil">
+        <RuleBox title="Laissez-les vivre en ville" label="Conseil">
           <p>
-            Dans cet acte, le chiffre à atteindre aux dés, le DD, va de 10 à 16. Une compétence peut monter jusqu’à 6.
+            Dans cet acte, le chiffre à atteindre aux dés, le DD, va de 10 à 16, et une compétence peut monter jusqu’à 6.
           </p>
           <p>
-            Après la fuite de l’acte I, le rythme ralentit. Laissez les joueurs se promener en ville et parler aux gens. Pour leur rappeler le danger, montrez-leur des traces du Thalmor, par exemple une étagère vidée pendant la nuit ou un artisan qui n’ose plus ouvrir sa porte.
+            Après la fuite de l’acte I, donnez aux joueurs le temps de se promener et de parler aux gens. Le danger se montrera par ses traces : une étagère d’archives vidée pendant la nuit, ou un artisan qui n’ose plus ouvrir sa porte.
           </p>
         </RuleBox>
         <RuleBox title="Ce que tout le monde doit avoir compris à la fin" label="Conseil">
           <p>
-            Pendant la scène du feu, au scénario 7, demandez aux joueurs de raconter ce qu’ils ont appris. Vérifiez qu’ils ont retenu ceci.
+            Pendant la scène du feu, au scénario 7, demandez aux joueurs de raconter ce qu’ils ont appris, et complétez s’il manque quelque chose.
           </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li>Les Dwemers voulaient aller sur la lune, et le Thalmor veut y aller aussi.</li>
+            <li>Le petit cristal est la clé d’une machine qui se trouve là-haut.</li>
+            <li>Pour faire voler le navire, il faudra un autre cristal d’éthérium, beaucoup plus gros.</li>
+            <li>Le Thalmor construit en même temps une machine énorme près d’Alinor.</li>
+          </ul>
           <p>
-            Les Dwemers voulaient aller sur la lune, et le Thalmor veut y aller aussi. Le petit cristal est la clé d’une machine qui se trouve là-haut. Pour faire voler le navire, il faudra un autre cristal d’éthérium, beaucoup plus gros. Et le Thalmor construit en même temps une machine énorme près d’Alinor.
-          </p>
-          <p>
-            Vous, vous savez que cette machine est le Numidium, un géant de métal. Gardez-le pour vous, ils le verront au scénario 10.
+            Vous savez, vous, que cette dernière machine est le Numidium, un géant de métal. Ne le dites pas encore, ils le verront au scénario 10.
           </p>
         </RuleBox>
       </BookSection>

@@ -11,12 +11,11 @@
     "act": "II",
     "location": "La réunion secrète en ville, puis la sortie de l’Airain creux"
   },
-  "summary": "Cassian est le capitaine d’une petite troupe de mercenaires. Il était soldat dans la Légion, l’armée de l’Empire, et il est parti le jour où on a cessé de le payer. On sait partout qu’il tient parole et qu’il ramène ses gens vivants.\n\nAu scénario 7, les personnages ressortent d’une ruine avec une tablette de métal et un petit cristal bleu, qu’on appelle le fragment. Le Thalmor, le parti qui gouverne les Hauts-Elfes, offre une fortune à Cassian pour les leur prendre. Il les attend donc à la sortie, et il espère vraiment que personne ne se battra.",
-  "appearance": "C’est un Impérial solide d’une quarantaine d’années, avec une barbe courte et les tempes grises. Son armure est vieille mais bien astiquée. Il porte à la main droite une grosse bague gravée de trois plumes autour d’un œil. Ce dessin est la marque secrète du Thalmor. On lui a prêté la bague pour qu’on lui obéisse, et il ne l’aime pas.",
+  "summary": "Cassian Vel était soldat dans la Légion, l’armée de l’Empire, et il l’a quittée le jour où on a cessé de le payer. Il commande maintenant une petite troupe de mercenaires, et on sait dans plusieurs provinces qu’il tient parole et qu’il ramène ses gens vivants.\n\nAu scénario 7, le Thalmor, le parti qui gouverne les Hauts-Elfes, lui offre une fortune pour prendre aux personnages une tablette de métal et un petit cristal bleu, le fragment, qu’ils viennent de trouver dans une ruine. L’ordre dit aussi de tuer tous les témoins. Cassian a accepté le travail, il a caché cette ligne à ses compagnons, et il attend le groupe à la sortie en espérant que tout le monde rentrera chez soi.",
+  "appearance": "C’est un Impérial solide d’une quarantaine d’années, à la barbe courte et aux tempes grises, dans une armure ancienne mais bien astiquée. Il porte à la main droite une grosse bague gravée de trois plumes autour d’un œil, la marque secrète du Thalmor. On la lui a prêtée pour qu’on lui obéisse, et il la cache dès qu’on la regarde.",
   "personality": [
-    "Calme",
-    "Poli, même quand il menace",
-    "Attaché à ses gens plus qu’il ne le dit"
+    "Calme, et poli même quand il menace",
+    "attaché à ses gens plus qu’il ne le dit"
   ],
   "goals": [
     "Il doit livrer la tablette et le cristal avant l’aube. Un jeune courrier haut-elfe l’attend dans une auberge de montagne, à deux heures de marche.",
@@ -24,13 +23,13 @@
     "Il veut ramener toute sa troupe et ne plus jamais travailler pour ces gens-là."
   ],
   "secrets": [
-    "Son ordre écrit lui demande de tuer tous les témoins. Il a décidé de ne pas le faire. Il n’a pas osé le dire à ses deux compagnons, l’archer Tomas et la mage Linneve. La lettre est dans la poche de sa veste.",
+    "L’ordre de tuer les témoins est dans la poche de sa veste. Il a décidé de désobéir, et il n’a pas osé le dire à ses deux compagnons, l’archer Tomas et la mage Linneve.",
     "Il ne sait pas à quoi serviront la tablette et le cristal. Dans les affaires du groupe, il y a aussi un journal écrit par les Dwemers, le peuple qui a construit la ruine. S’il tombe dessus, il le repose, parce que personne ne le lui a demandé."
   ],
   "useInPlay": [
-    "Au scénario 7, il accepte presque n’importe quel marché plutôt que de se battre. Jouez-le poli et embarrassé, et laissez-le parler longtemps.",
+    "Au scénario 7, il accepte presque n’importe quel marché plutôt que de se battre. Jouez-le embarrassé, et laissez parler les joueurs aussi longtemps qu’ils ont des idées.",
     "Quand quelqu’un dit le mot « témoin », sa main va toute seule vers la poche de sa veste. Décrivez ce geste aux joueurs qui l’observent, il leur dira où est la lettre.",
-    "S’il doit vraiment se battre, il dit « Dommage » et il tire son épée. Quand il a perdu la moitié de sa Santé, il pose son épée et il demande à partir avec ses blessés.",
+    "S’il doit vraiment se battre, il dit « Dommage » et il tire son épée. Quand il a perdu la moitié de sa Santé, il la pose et il demande à partir avec ses blessés.",
     "Il a peut-être capturé Yara, la guide du groupe. Dans ce cas, il la libère à la fin, quoi qu’il arrive."
   ],
   "hooks": [
@@ -42,7 +41,7 @@
     {
       "slug": "inquisitor-syllandil",
       "relation": "l’homme qui l’a engagé",
-      "note": "Syllandil est inquisiteur du Thalmor. C’est lui qui lui a donné l’ordre écrit et la bague."
+      "note": "Syllandil est inquisiteur du Thalmor. Il lui a remis l’ordre écrit et la bague."
     },
     {
       "slug": "agent-vaelor",
@@ -52,7 +51,7 @@
     {
       "slug": "archmage-vaelion-sul",
       "relation": "il a signé son ordre",
-      "note": "Vaelion est le chef de toute l’affaire et le grand méchant de la campagne. Cassian ne l’a jamais vu. Il connaît seulement ses initiales, V. S., au bas de la lettre."
+      "note": "Vaelion dirige toute l’affaire, et c’est le grand ennemi de la campagne. Cassian ne l’a jamais vu et ne connaît que ses initiales, V. S., au bas de la lettre."
     },
     {
       "slug": "mercenary-archer-tomas-rell",
@@ -67,7 +66,7 @@
     {
       "slug": "guide-yara-stonepath",
       "relation": "il peut la capturer",
-      "note": "Yara a guidé le groupe jusqu’à la ruine. Si Cassian l’attrape, il veille à ce qu’elle mange et qu’elle ait chaud. Il compte quand même sur elle pour que le groupe accepte de discuter."
+      "note": "Yara a guidé le groupe jusqu’à la ruine. Si Cassian l’attrape, il veille à ce qu’elle mange et qu’elle ait chaud, et il compte sur elle pour que le groupe accepte de discuter."
     }
   ],
   "tags": [

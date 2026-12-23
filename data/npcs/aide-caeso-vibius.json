@@ -12,55 +12,55 @@
     "act": "III",
     "location": "Cité impériale, antichambre de la légate"
   },
-  "summary": "Caeso est le secrétaire de la légate Serena Aquilios, une générale de l’armée de l’Empire. Si on veut la voir, il faut d’abord passer par son bureau. Les personnages font sa connaissance au scénario 8, quand ils arrivent à la capitale avec les plans d’un navire volant. Il est gentil avec tout le monde, même avec les gens qu’il surveille.\n\nAprès la bataille du scénario 9, on l’envoie vivre au bastion, la forteresse où le groupe construit son navire. Il embauche les ouvriers, il fait venir les vivres et il parle au nom de la légate quand elle n’est pas là.",
-  "appearance": "C’est un homme mince d’une quarantaine d’années, qu’on oublie facilement. Son uniforme gris est usé aux coudes. Il a les yeux cernés et il serre toujours ses papiers contre lui.",
-  "voix": "Il parle doucement, il vouvoie tout le monde et il s’excuse de poser des questions. « Je suis désolé, on va devoir reprendre depuis le début. Vous dites que c’était un mardi ? »",
+  "summary": "Caeso est le secrétaire de la légate Serena Aquilios, une générale de l’armée de l’Empire. Pour la voir, il faut passer par son bureau, et les personnages s’y retrouvent au scénario 8, quand ils arrivent à la capitale avec les plans d’un navire volant. Caeso leur offre une chaise, leur demande s’ils ont fait bonne route, puis il commence à vérifier tout ce qu’ils racontent.\n\nAprès la bataille du scénario 9, la légate l’envoie vivre au bastion, la forteresse où le groupe construit son navire. Il y embauche les ouvriers, il fait venir les vivres et il parle au nom de Serena quand elle n’est pas là. Elle lui a aussi demandé de surveiller les personnages, et plus il vit avec eux, plus cette partie du travail lui pèse.",
+  "appearance": "C’est un homme mince d’une quarantaine d’années, avec un visage qu’on oublie facilement. Son uniforme gris est usé aux coudes, il a les yeux cernés, et il serre ses papiers contre lui comme si quelqu’un allait les prendre.",
+  "voix": "Il parle doucement, il vouvoie tout le monde et il s’excuse de poser des questions, puis il les pose toutes. « Je suis désolé, on va devoir reprendre depuis le début. Vous dites que c’était un mardi ? »",
   "personality": [
     "Calme",
     "Poli même quand on lui crie dessus",
     "Méfiant à cause de son métier"
   ],
   "goals": [
-    "Au scénario 8, il veut que les plans du navire restent secrets. Le Conseil des Anciens, qui gouverne avec l’empereur, doit bientôt voter pour décider s’il les confisque au groupe.",
-    "Il protège la légate. Elle a des rivaux au palais, et ils attendent la première erreur pour se débarrasser d’elle.",
-    "À partir du scénario 10, il veut que le navire soit prêt à temps. On ne peut partir pour la lune qu’un seul soir, quand la petite lune passe devant la grande."
+    "Au scénario 8, il veut que les plans du navire restent secrets. Le Conseil des Anciens, qui gouverne avec l’empereur, doit bientôt voter pour décider s’il les confisque.",
+    "Il protège la légate. Elle a des rivaux au palais, et ils attendent sa première erreur pour se débarrasser d’elle.",
+    "À partir du scénario 10, il veut que le navire soit prêt à temps, parce qu’on ne peut partir pour la lune qu’un seul soir, quand la petite lune passe devant la grande."
   ],
   "secrets": [
-    "Même si le groupe s’entend bien avec Serena, elle a demandé à Caeso de le surveiller. Il s’est attaché aux personnages, et ça le rend malheureux.",
-    "Il sait que quelqu’un au palais vend des renseignements au Thalmor, le parti qui gouverne les Hauts-Elfes, et il n’en dort plus. Le traître s’appelle Tullus Adrio. C’est le greffier du bureau d’à côté, et Caeso déjeune avec lui chaque semaine sans se douter de rien.",
-    "Il garde dans son bureau les papiers de Fort Brisegrès, la prison d’où les personnages se sont évadés. Il a donc lu ce qu’on a écrit sur eux. Il a aussi la feuille d’arrestation de S’rifa, une contrebandière qui était enfermée avec eux."
+    "Il écrit à Serena tout ce que font les personnages, même si elle s’entend très bien avec eux. Il s’est attaché au groupe et il a honte de ces lettres.",
+    "Il sait que quelqu’un, au palais, vend des renseignements au Thalmor, le parti qui gouverne les Hauts-Elfes, et il n’en dort plus. Le traître s’appelle Tullus Adrio. C’est le greffier du bureau d’à côté, et Caeso déjeune avec lui chaque semaine sans se douter de rien.",
+    "Il garde dans son bureau les papiers de Fort Brisegrès, la prison d’où les personnages se sont évadés, et il a lu tout ce qu’on y a écrit sur eux. Il a aussi la feuille d’arrestation de S’rifa, une contrebandière enfermée au même endroit."
   ],
   "useInPlay": [
-    "Au scénario 8, il interroge les personnages un par un et il compare leurs réponses. Faites pareil à votre table : prenez vraiment chaque joueur à part pendant une minute.",
-    "S’rifa peut demander au groupe de faire disparaître sa feuille d’arrestation. Pour la voler, il faut un jet de Vol à la tire DD 13. Si les personnages ont été francs avec Caeso, il suffit de la lui demander et il la donne.",
+    "Au scénario 8, il interroge les personnages un par un et il compare leurs réponses. Faites comme lui : prenez chaque joueur à part pendant une minute, puis racontez à tous les autres ce qui ne colle pas.",
+    "S’rifa peut demander au groupe de faire disparaître sa feuille d’arrestation. Pour la voler, il faut un jet de Vol à la tire DD 13. Si les personnages ont été francs avec Caeso, ils peuvent simplement la lui demander, et il la leur donne.",
     "Au scénario 10, tout le monde se réunit au bastion pour décider quoi faire. Si Serena n’est pas venue, Caeso lit la lettre qu’elle a envoyée et il parle à sa place.",
-    "Au scénario 11, on découvre qu’un ouvrier, Lucan Meroval, abîme le navire en cachette. C’est Caeso qui l’a embauché, et il croyait avoir tout bien vérifié. Il est furieux contre lui-même."
+    "Au scénario 11, on découvre qu’un ouvrier, Lucan Meroval, abîme le navire en cachette. Caeso l’avait embauché lui-même après avoir tout vérifié, et il est furieux contre lui. Laissez-le relire ses propres registres devant les joueurs pour trouver où il s’est trompé."
   ],
   "hooks": [
-    "Si les personnages lui disent la vérité au scénario 8, il vient les voir le soir. Il leur parle du traître et leur demande de l’aider à le trouver.",
-    "S’ils se moquent de l’Empire devant lui, il se vexe. Il ne crie pas, mais il leur applique tous les règlements à la lettre.",
-    "Si Serena est devenue leur alliée, ils lui ont promis un rapport par semaine. Au scénario 15, Caeso vient les voir avec le compte exact de ceux qu’ils n’ont pas rendus."
+    "Si les personnages lui disent la vérité au scénario 8, il vient les voir le soir même. Il leur parle du traître et leur demande de l’aider à le trouver.",
+    "S’ils se moquent de l’Empire devant lui, il se vexe. Il reste poli, et ensuite il leur applique tous les règlements à la lettre.",
+    "Si Serena est devenue leur alliée, ils lui ont promis un rapport par semaine. Au scénario 15, Caeso leur rend visite avec le compte exact de ceux qu’ils n’ont jamais envoyés."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
       "relation": "il travaille pour elle",
-      "note": "Il est son secrétaire depuis onze ans. Elle donne des ordres secs, et lui, il en fait des lettres polies."
+      "note": "Il est son secrétaire depuis onze ans. Elle donne des ordres secs et il en fait des lettres polies."
     },
     {
       "slug": "agent-vaelor",
       "relation": "il se méfie de lui",
-      "note": "Vaelor est l’espion du Thalmor qui suit le groupe. Caeso ne l’a jamais vu, mais il a lu plusieurs de ses messages et ça lui a suffi."
+      "note": "Vaelor est l’espion du Thalmor qui suit le groupe. Caeso ne l’a jamais vu, mais il a lu plusieurs de ses messages et il le prend très au sérieux."
     },
     {
       "slug": "councilor-vicentius-daro",
       "relation": "il répond à ses questions",
-      "note": "Ce conseiller est le rival de la légate. Il vient souvent demander à Caeso de quelle humeur elle est. Caeso note toutes ses questions."
+      "note": "Ce conseiller est le rival de la légate, et il vient souvent demander de quelle humeur elle est. Caeso répond aimablement, puis il note chaque question pour la montrer à Serena."
     },
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "il l’a embauché",
-      "note": "Il l’a engagé pour contrôler les pièces du navire, puis il a écrit à ses anciens patrons pour vérifier. Mais Lucan recevait déjà le courrier, et c’est lui qui a répondu à leur place."
+      "note": "Il l’a engagé pour contrôler les pièces du navire, puis il a écrit à ses anciens patrons pour vérifier. Mais Lucan recevait déjà le courrier du chantier, et il a répondu à leur place."
     },
     {
       "slug": "vault-warden-hestor-valens",

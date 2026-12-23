@@ -31,141 +31,134 @@ export default function Page() {
 
       <BookSection title="L’essentiel">
         <p>
-          Tout commence par une nuit de pluie. Les personnages sont en prison quand des soldats hauts-elfes attaquent le fort et tuent tous ceux qu’ils croisent. Nos prisonniers profitent du chaos pour s’évader. Ils courent toute la nuit dans la montagne, et au matin, ils suivent une odeur de pain chaud jusqu’à un village où se cacher.
+          Entre Cyrodiil, le cœur de l’Empire, et Lenclume, le pays voisin, il existe un col que plus personne n’emprunte. Un vieux fort le garde encore, et l’Empire en a fait une prison. Vos personnages y sont enfermés. Une nuit, des soldats hauts-elfes prennent la prison d’assaut et tuent tous ceux qu’ils y trouvent. L’acte I raconte cette nuit-là et la matinée qui la suit.
         </p>
         <p>
-          L’acte I raconte cette nuit et la matinée qui suit. Il se joue en trois scénarios : l’évasion, la fuite dans la montagne, puis le village.
+          Il faut d’abord sortir d’un fort qui s’écroule, puis descendre la montagne avec une ligne de torches dans le dos, et enfin trouver un village où se cacher, manger et comprendre pourquoi on veut vous tuer. Chacune de ces trois étapes occupe un scénario.
         </p>
         <p>
-          Pendant tout l’acte, les personnages sont pressés et ils croisent des gens qui ont besoin d’eux. S’ils s’arrêtent pour les aider, leurs poursuivants se rapprochent, mais ils se font des amis qui leur serviront plus tard. À chaque fois, laissez les joueurs décider.
+          Tout au long de la fuite, des gens vont appeler les personnages à l’aide. S’ils s’arrêtent, leurs poursuivants se rapprochent. S’ils passent leur chemin, ils gagnent du temps, et ceux qu’ils ont laissés s’en souviendront. Dites aux joueurs ce qu’ils risquent, puis laissez-les choisir.
         </p>
       </BookSection>
 
       <BookSection title="Pourquoi les Hauts-Elfes attaquent la prison">
         <p>
-          Les joueurs ne le savent pas au début, mais vous, vous devez le savoir. Tout commence avec un comptable.
+          Il y a une soixantaine d’années, l’Empire a failli être écrasé par les Hauts-Elfes, et il a signé une paix humiliante pour survivre. Depuis, il vit dans la peur que cette guerre recommence. Le Thalmor, le parti qui gouverne les Hauts-Elfes, le sait très bien.
         </p>
         <p>
-          Il s’appelle <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj> et il tenait les comptes d’un marchand. Un jour, il remarque que les Hauts-Elfes achètent des chariots entiers de vieilles machines. Ces machines ont été fabriquées il y a des milliers d’années par les Dwemers, un peuple qui a disparu depuis. Ammar trouve ça louche. Il vole trois feuilles qui prouvent ces achats et il les apporte à l’Empire.
+          C’est au milieu de cette paix fragile qu’<Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, le comptable d’un marchand, remarque des achats étranges. Le Thalmor se fait livrer en secret des chariots entiers de vieilles machines dwemers. Les Dwemers étaient un peuple d’ingénieurs, disparu d’un seul coup il y a des milliers d’années, et leurs machines valent une fortune. Ammar vole trois feuilles qui prouvent ces achats et les apporte à l’Empire. On l’écoute, puis on l’enferme avec ses preuves à Fort Brisegrès, là où personne n’ira les chercher.
         </p>
         <p>
-          L’Empire est en paix avec les Hauts-Elfes, et il a très peur que la guerre recommence. Il préfère donc étouffer l’affaire. Il enferme Ammar et ses trois feuilles dans une vieille forteresse perdue en montagne, Fort Brisegrès. C’est la prison où se trouvent aussi les personnages.
+          Le Thalmor finit pourtant par le retrouver. Attaquer un fort de l’Empire en temps de paix, c’est risquer une guerre pour laquelle il n’est pas prêt. Ses soldats doivent donc reprendre Ammar et ses feuilles, puis tuer tous ceux qui pourraient raconter leur passage. Les personnages en font partie, même s’ils n’ont jamais entendu parler du prisonnier.
         </p>
         <p>
-          Les Hauts-Elfes finissent par apprendre où est Ammar. Le Thalmor, le parti qui les gouverne, envoie des soldats pour le reprendre, lui et ses feuilles. Ces soldats n’ont pas le droit d’être là. Si quelqu’un raconte ce qu’il a vu, c’est la guerre. Ils ont donc l’ordre de tuer tous les témoins, et les personnages en font partie.
-        </p>
-        <p>
-          Dernière chose, à garder pour vous jusqu’à l’acte III. Avec toutes ces vieilles machines, les Hauts-Elfes reconstruisent un géant de métal, le Numidium, capable d’écraser une ville en marchant dessus.
+          Gardez la suite pour vous jusqu’à l’acte III. Avec ces machines, le Thalmor reconstruit le Numidium, un géant de métal capable d’écraser une ville en marchant dessus.
         </p>
       </BookSection>
 
       <BookSection title="Comment commencer la partie">
         <p>
-          Les personnages sont déjà en cellule et ils ne se connaissent pas encore. Demandez à chaque joueur pourquoi le sien a été arrêté. Ensuite, lisez ce texte pour les mettre dans l’ambiance.
+          Les personnages sont en cellule depuis quelques semaines et ils ne se connaissent pas encore. Commencez par le jour où ils sont arrivés. Lisez ce texte, puis tournez-vous vers les joueurs l’un après l’autre.
         </p>
         <ALire>
           <p>
-            Vous êtes arrivé ici dans un chariot bâché, un jour de pluie. Un soldat a écrit votre nom dans un grand registre et il a emporté vos affaires. Ensuite, on vous a fait descendre un escalier.
+            On vous a fait monter dans un chariot bâché, et vous avez roulé toute une journée sous la pluie. Quand la bâche s’ouvre, vous voyez un vieux fort collé à la montagne, un drapeau de l’Empire trempé, et une cour vide. On vous passe des fers aux poignets.
           </p>
           <p>
-            Depuis, vous connaissez l’heure de la soupe et la toux de votre voisin. Certaines nuits, vous entendez quelqu’un marcher dans la pièce au-dessus. Quand vous demandez aux gardes qui c’est, ils répondent que la pièce est vide.
+            À l’intérieur, un soldat est assis derrière une table, devant un gros registre. Il a posé un seau à côté de lui, sous une fuite du toit. Il prend vos affaires, les pose derrière lui, puis il trempe sa plume.
+          </p>
+          <p>
+            « Votre nom. Et ce que vous avez fait pour finir ici. »
           </p>
         </ALire>
         <p>
-          La personne qui marche au-dessus, c’est Ammar. L’Empire le cache même aux gardes.
+          Chaque joueur répond pour son personnage. Il peut mentir, le soldat écrit ce qu’on lui dit. Demandez-lui aussi quel objet le soldat lui a pris, parce que son personnage pourra le récupérer au scénario 1.
+        </p>
+        <p>
+          Quand tout le monde est passé, racontez en quelques mots les semaines suivantes. On connaît vite l’heure de la soupe et la toux de son voisin. Certaines nuits, on entend quelqu’un marcher dans la pièce du dessus, et les gardes jurent qu’elle est vide. C’est Ammar, que l’Empire cache même à ses propres soldats. Ne confondez pas ses pas avec ceux que S’rifa entendra dans un passage secret, la nuit de l’attaque, et qui sont ceux d’un espion. Enchaînez ensuite avec la nuit de l’attaque.
         </p>
       </BookSection>
 
       <BookSection title="Les trois scénarios">
         <TitreScenario id="act-i/prison-escape" />
         <p>
-          L’attaque fait trembler les murs, et la grille de la cellule d’en face tombe. La prisonnière qui en sort, une contrebandière, propose aux personnages de leur ouvrir s’ils l’emmènent. Les voilà dehors, mais le fort est en feu et il va bientôt s’écrouler. En chemin, ils peuvent récupérer leurs affaires, voler les trois feuilles d’Ammar ou sauver un jeune soldat coincé sous une poutre. Ils n’auront pas le temps de tout faire.
+          Le premier choc arrache la grille de la cellule d’en face. Celle qui en sort est une contrebandière, <Pnj slug="srifa">S’rifa</Pnj>, une Khajiite, du peuple des hommes-chats. Elle propose aux personnages de leur ouvrir s’ils l’emmènent avec eux. Les voilà libres dans un fort en feu, où il reste beaucoup à sauver. Leurs affaires sont à l’étage, un jeune soldat est coincé sous une poutre, et les feuilles d’Ammar sont toujours là, à portée de main d’un espion du Thalmor.
         </p>
         <p>
-          Pour sortir, ils doivent traverser la cour. Ils y tombent sur <Pnj slug="justiciar-larethil">Larethil</Pnj>, la femme qui commande les soldats hauts-elfes. Elle vient de capturer Ammar et elle s’apprête à l’emmener. Aux joueurs de voir s’ils essaient de le sauver.
+          Pour sortir, ils doivent traverser la cour. La <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, qui commande les soldats, y tient Ammar à genoux devant elle. Elle est trop forte pour eux, mais elle est pressée, et un groupe rusé peut lui arracher son prisonnier.
         </p>
         <TitreScenario id="act-i/the-pursuit" />
         <p>
-          Les personnages sont dehors, sous la pluie, avec les soldats de Larethil derrière eux. En bas de la montagne, il y a la frontière d’un autre pays, Lenclume. Ses habitants, les Rougegardes, détestent les Hauts-Elfes, et les soldats n’oseront pas s’y montrer une fois le jour levé. Il faut donc arriver là-bas avant d’être rattrapé.
+          Il reste quatre heures de nuit et une montagne à descendre. En bas commence Lenclume, le pays des Rougegardes, qui détestent les Hauts-Elfes. Les soldats de Larethil devront faire demi-tour dès que le soleil se lèvera. Les personnages choisissent leur chemin, effacent leurs traces, et trouvent dans les ronces Fenn, un soldat de dix-sept ans qui ne peut plus marcher.
         </p>
         <p>
-          Des soldats de l’Empire peuvent aussi se mettre à les poursuivre. Le <Pnj slug="captain-rorik-varo">capitaine Rorik Varo</Pnj> commandait le fort. Si les personnages ne l’ont pas convaincu de leur innocence, il croit qu’ils ont aidé les Hauts-Elfes à entrer.
+          Des soldats de l’Empire peuvent aussi se lancer derrière eux. Le <Pnj slug="captain-rorik-varo">capitaine Rorik Varo</Pnj>, qui commandait le fort, a perdu ses hommes cette nuit, et il a trouvé les cellules ouvertes. Si le groupe ne l’a pas convaincu de son innocence, il le croit complice des elfes.
         </p>
         <TitreScenario id="act-i/the-refuge" />
         <p>
-          Au lever du jour, le groupe arrive à Puits-Maigre, un petit village de l’autre côté de la frontière. On peut enfin s’y asseoir, manger et soigner les blessés. C’est aussi là que les personnages comprennent ce qu’il y a sur les feuilles d’Ammar. L’une d’elles est une carte qui mène à une ruine dwemer, l’Airain creux.
+          Au matin, le chemin débouche sur Puits-Maigre, un village de soixante habitants autour d’un puits. Il y a du pain, une guérisseuse, une forge, et des gens qui aident les fugitifs tout en regardant la route. Les personnages peuvent enfin étaler les papiers d’Ammar sur une table. L’un d’eux est la carte d’une ruine dwemer, l’Airain creux, et elle est si compliquée qu’il leur faudra un savant pour la lire.
         </p>
         <p>
-          La carte est trop compliquée pour eux. Au village, on leur conseille deux personnes capables de la lire : <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>, une archiviste qui habite Haltevoie, et <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>, un marchand qui habite Sentinelle. Les joueurs choisissent dans quelle ville ils vont. L’acte II commence quand ils y arrivent, dix jours plus tard.
-        </p>
-        <p>
-          Ils ne peuvent pas traîner au village. Larethil a envoyé trois hommes déguisés en marchands pour les retrouver, et ils arrivent dans quelques heures.
+          On leur en indique deux. <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> est archiviste à Haltevoie, et <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> est marchand à Sentinelle. Les joueurs décident dans quelle ville ils vont, et l’acte II commence à leur arrivée, dix jours plus tard. Il leur faut simplement partir à temps, car trois hommes de Larethil, déguisés en marchands, seront au village dans quelques heures.
         </p>
       </BookSection>
 
       <BookSection title="Ce qu’il faut noter pour la suite">
         <p>
-          Ce que les joueurs font pendant cet acte aura des conséquences plus tard. À la fin de chaque séance, prenez cinq minutes pour noter où ils en sont sur ces quatre sujets.
+          Prenez cinq minutes à la fin de chaque séance pour répondre à ces quatre questions. Les réponses serviront pendant toute la campagne.
         </p>
-        <BookHeading>Est-ce qu’ils ont les feuilles d’Ammar ?</BookHeading>
+        <BookHeading>Ont-ils les feuilles d’Ammar ?</BookHeading>
         <p>
-          Les trois feuilles sont rangées dans un étui en cuir, qu’on appelle « le dossier » dans toute la campagne. On y trouve la liste des machines achetées par les Hauts-Elfes, la carte de l’Airain creux, et un ordre signé par un certain Vaelion Sul. Les joueurs ne le connaissent pas encore, mais ce mage haut-elfe est le grand méchant de la campagne.
-        </p>
-        <p>
-          Si les joueurs ont perdu le dossier, pas de panique, <Pnj slug="srifa">S’rifa</Pnj> a une copie de la carte. S’rifa, c’est la femme-chat de la cellule d’en face. Trois semaines avant l’attaque, elle n’était pas encore prisonnière. Elle se promenait la nuit dans le fort, là où elle n’avait rien à faire, et elle est tombée sur les papiers d’Ammar. Elle a vu une carte, elle a pensé à un trésor, et elle l’a recopiée en vitesse.
+          Elles sont rangées dans un étui de cuir qu’on appelle « le dossier ». La première dresse la liste des machines achetées par le Thalmor, la deuxième est la carte de l’Airain creux, et la troisième est un ordre signé Vaelion Sul. Cet archimage haut-elfe est l’ennemi de toute la campagne, mais les joueurs ne le savent pas encore.
         </p>
         <p>
-          Si les personnages se sont évadés avec elle, elle finira par leur montrer sa copie. S’ils sont partis sans elle, ou s’ils l’ont fâchée en route, elle s’en sortira toute seule et elle ira vendre la carte à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire de Puits-Maigre. Ils pourront la récupérer chez lui.
+          S’ils n’ont pas pu prendre le dossier, l’aventure continue grâce à S’rifa. Trois semaines avant l’attaque, elle n’était pas encore prisonnière, et elle traversait le fort la nuit avec sa marchandise. Elle est tombée sur les papiers d’Ammar, elle a pris la carte pour celle d’un trésor, et elle l’a recopiée. Si elle s’évade avec le groupe, elle finira par montrer sa copie. S’il l’a laissée ou fâchée, elle la vend à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire de Puits-Maigre, et les personnages la récupèrent chez lui.
         </p>
-        <BookHeading>Est-ce qu’Ammar est libre ?</BookHeading>
+        <BookHeading>Ammar est-il libre ?</BookHeading>
         <p>
-          Si les personnages ont sauvé Ammar, il les suit jusqu’au village et leur explique toute l’histoire. Ensuite, il part se cacher chez des amis qui voyagent en caravane.
-        </p>
-        <p>
-          Si Larethil l’a emmené, S’rifa ou Riven Sloane peuvent donner les mêmes explications, et l’histoire avance quand même.
+          S’ils l’ont sauvé, il les accompagne jusqu’au village, leur raconte tout, puis part se cacher chez des amis qui voyagent en caravane. Si Larethil l’a emmené, S’rifa ou Riven donnent les mêmes explications.
         </p>
         <p>
-          Dans tous les cas, Ammar laisse au groupe la moitié d’un petit bâton en os. Dites aux joueurs de la garder. En ville, Celinne ou Salim a l’autre moitié. Si les deux morceaux s’emboîtent, c’est que le groupe vient de la part d’Ammar.
+          Dans tous les cas, le groupe garde la moitié d’un petit bâton en os qu’Ammar avait fendu en deux. Celinne ou Salim possède l’autre moitié, et reconnaîtra ainsi ceux qui viennent de sa part.
         </p>
-        <BookHeading>Est-ce que l’ennemi connaît leurs visages ?</BookHeading>
+        <BookHeading>L’ennemi connaît-il leurs visages ?</BookHeading>
         <p>
-          Les Hauts-Elfes vont faire afficher des avis de recherche. Pour dessiner de bons portraits, ils ont besoin d’un témoin, et trois personnes peuvent leur en servir :
+          Le Thalmor fait afficher des avis de recherche. Pour que les portraits soient ressemblants, il lui faut quelqu’un qui a bien vu les personnages. Il l’a trouvé si l’une de ces choses est arrivée :
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
-          <li><Pnj slug="warden-brolin">Brolin</Pnj>, le gardien des cachots, si les personnages lui ont volé ses clés et l’ont laissé sur place.</li>
-          <li>Fenn, un jeune soldat blessé qu’ils croisent dans la montagne, s’ils l’abandonnent à leurs poursuivants.</li>
-          <li><Pnj slug="operative-elyndor">Elyndor</Pnj>, un espion haut-elfe qui fouillait le fort, s’il a eu le temps de bien les regarder.</li>
+          <li><Pnj slug="warden-brolin">Brolin</Pnj>, le gardien des cachots, s’est fait voler ses clés et abandonner sur place.</li>
+          <li>Fenn, le jeune soldat blessé, a été laissé aux poursuivants.</li>
+          <li><Pnj slug="operative-elyndor">Elyndor</Pnj>, l’espion qui fouillait le fort, a eu le temps de bien les regarder.</li>
+          <li>Le groupe a été capturé pendant la nuit.</li>
+          <li>Un des faux marchands l’a vu au village et s’est échappé.</li>
         </ul>
         <p>
-          Les portraits seront bons aussi si le groupe s’est fait capturer pendant la nuit. Et au village, un des faux marchands peut le voir et s’échapper. Dans tous ces cas, le groupe commencera l’acte II avec 1 point d’Attention. L’Attention est un compteur qui montre à quel point les Hauts-Elfes sont sur leurs traces.
+          Dans ce cas, le groupe commence l’acte II avec 1 point d’Attention. L’Attention est un compteur qui montre à quel point le Thalmor est sur sa trace.
         </p>
-        <BookHeading>À qui doivent-ils un service ?</BookHeading>
+        <BookHeading>À qui doivent-ils quelque chose ?</BookHeading>
         <p>
-          Riven Sloane et S’rifa n’aident pas toujours gratuitement. S’ils ont aidé le groupe en échange d’une promesse, ils viendront un jour la lui rappeler. Riven le fera à la fin du scénario 5, et S’rifa au scénario 8.
+          Riven et S’rifa rendent parfois service en échange d’une promesse. Riven viendra la rappeler à la fin du scénario 5, et S’rifa au scénario 8.
         </p>
         <p>
-          Notez aussi si le groupe a pris une lettre dans le bureau du capitaine Varo. Un homme important de la capitale, le conseiller Daro, y donne l’ordre de cacher Ammar et de se taire. Les personnages rencontreront Daro au scénario 8. S’ils lui rendent cette lettre, il aura du mal à leur refuser son aide.
+          Notez aussi si le groupe a pris une lettre dans le bureau du capitaine Varo. Un homme important de la capitale, le conseiller Daro, y ordonne de cacher Ammar et de se taire. Les personnages rencontreront Daro au scénario 8, et il fera beaucoup pour que cette lettre disparaisse.
         </p>
       </BookSection>
 
       <BookSection title="Avant la première séance">
-        <RuleBox title="Avec des personnages débutants" label="Conseil">
+        <RuleBox title="Avec des joueurs débutants" label="Conseil">
           <p>
-            Dans cet acte, les jets sont plutôt faciles : le chiffre à atteindre, le DD, va de 9 à 13. Un seul monte à 15, quand les joueurs essaient d’arracher Ammar aux soldats.
+            Dans cet acte, les jets sont plutôt faciles. Le chiffre à atteindre, le DD, va de 9 à 13. Un seul monte à 15, quand le groupe essaie d’arracher Ammar aux soldats.
           </p>
           <p>
-            Le groupe peut se battre contre deux ou trois gardes sans trop de risques. Par contre, il ne peut pas gagner contre Larethil et ses soldats. Dites-le franchement aux joueurs avant qu’ils essaient.
+            Les personnages peuvent affronter deux ou trois gardes sans trop de risques. Ils ne peuvent pas battre Larethil et sa troupe, et il faut le leur dire franchement avant qu’ils essaient.
           </p>
           <p>
-            Quand un jet est raté, ne bloquez pas l’histoire. Le personnage peut y arriver quand même, mais il perd du temps ou il attire un garde.
+            Un jet raté fait perdre du temps, attire un garde ou blesse quelqu’un, et l’histoire continue.
           </p>
         </RuleBox>
         <RuleBox title="Pourquoi la frontière les protège" label="Canon">
           <p>
-            Il y a une soixantaine d’années, l’Empire et les Hauts-Elfes se sont fait la guerre. On l’appelle la Grande Guerre. Pour les personnages, c’est l’époque de leurs grands-parents.
-          </p>
-          <p>
-            Pour obtenir la paix, l’Empire a donné aux Hauts-Elfes une partie de Lenclume, le pays des Rougegardes. Les Rougegardes se sont sentis trahis. Ils ont continué à se battre tout seuls, et ils ont fini par chasser les Hauts-Elfes. Depuis, ils ne laissent entrer ni les soldats de l’Empire ni ceux des Hauts-Elfes.
+            Pour obtenir la paix, à la fin de la Grande Guerre, l’Empire a cédé aux Hauts-Elfes une partie de Lenclume. Les Rougegardes, qui n’avaient rien demandé, ont refusé de partir. Ils ont quitté l’Empire, ils se sont battus seuls pendant cinq ans, et les Hauts-Elfes ont fini par rembarquer. Les plus vieux du pays s’en souviennent, et ils l’ont raconté à leurs petits-enfants.
           </p>
         </RuleBox>
       </BookSection>

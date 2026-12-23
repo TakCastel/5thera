@@ -11,27 +11,26 @@
     "act": "I",
     "location": "Puits-Maigre, l’auberge du Seau percé"
   },
-  "summary": "Mara-Lys tient le Seau percé, la seule auberge de Puits-Maigre. C’est le petit village où les personnages se réfugient au scénario 3, après s’être évadés d’un fort en feu. Elle est venue de Hauteroche, une province voisine, avec son mari, qui conduisait des caravanes. Il est mort de fièvre deux ans plus tard, et depuis elle élève seule leur fils, Joss.\n\nElle ne refuse jamais une soupe à quelqu’un qui a faim. Mais son fils dort juste au-dessus de la salle, et elle a peur de ce qui lui arriverait si on trouvait des fugitifs chez elle.",
-  "appearance": "C’est une Bretonne solide d’une quarantaine d’années. Elle a les joues rougies par le four, et du vin et de la cendre sur son tablier. Quand elle vous parle, elle vous regarde bien en face, les poings sur les hanches.",
-  "voix": "Elle parle fort, en faisant autre chose, et elle dit trois choses à la fois. « Vous avez mangé ? Bon. Et ces hommes, ils sont combien ? Joss, la porte ! »",
+  "summary": "Mara-Lys tient le Seau percé, la seule auberge de Puits-Maigre, un petit village de Lenclume où les personnages se réfugient au scénario 3, après s’être évadés d’un fort en feu. Elle est née en Hauteroche, la province voisine, et elle est arrivée ici avec son mari, qui conduisait des caravanes. Une fièvre l’a emporté deux ans plus tard. Depuis, elle élève seule leur fils, Joss.\n\nQuand quelqu’un a faim, elle remplit un bol avant de demander son nom. Mais cette fois ses clients ont du sang sur leurs vêtements, son fils dort juste au-dessus de la salle, et elle va vouloir savoir très vite qui les poursuit.",
+  "appearance": "C’est une Bretonne solide d’une quarantaine d’années, aux joues rougies par le four, avec du vin et de la cendre sur son tablier. Quand elle vous parle, elle vous regarde bien en face, les poings sur les hanches.",
+  "voix": "Elle parle fort, en faisant autre chose, et elle mélange plusieurs conversations. « Vous avez mangé ? Bon. Et ces hommes, ils sont combien ? Joss, la porte ! »",
   "personality": [
-    "Pratique",
-    "Méfiante",
-    "Généreuse avec les gens corrects"
+    "Généreuse avec ceux qui se tiennent bien",
+    "méfiante dès qu’on parle de soldats"
   ],
   "goals": [
     "Elle veut garder son auberge ouverte, parce que c’est tout ce qu’elle pourra laisser à son fils.",
     "Elle ne veut aucun soldat au village, quel que soit son camp.",
-    "Elle aide volontiers les voyageurs. Mais si elle doit choisir, elle protège d’abord Joss et ses voisins."
+    "Elle aide volontiers les voyageurs, mais si elle doit choisir, elle protégera d’abord Joss et ses voisins."
   ],
   "secrets": [
-    "Il y a une trappe dans la salle du fond. Elle descend à la cave, et de là un passage ressort derrière l’enclos des bêtes. Keld, le guetteur du village, le sait, et deux ou trois vieux habitués aussi.",
-    "Des espions du Thalmor, le parti qui gouverne les Hauts-Elfes, ont déjà dormi chez elle. Ils se disaient voyageurs. Elle a deviné qui ils étaient, elle a pris leur argent et elle n’a rien dit. Elle en a honte."
+    "Il y a une trappe dans la salle du fond. Elle descend à la cave, et de là un passage ressort derrière l’enclos des bêtes. Keld, le guetteur du village, le connaît, ainsi que deux ou trois vieux habitués.",
+    "Des espions du Thalmor, le parti qui gouverne les Hauts-Elfes, ont déjà dormi chez elle en se disant voyageurs. Elle a deviné qui ils étaient, elle a pris leur argent sans rien dire, et elle en a honte."
   ],
   "useInPlay": [
-    "Elle sert d’abord à manger et elle pose ses questions ensuite. Elle veut surtout savoir qui poursuit les personnages.",
-    "Trois hommes du Thalmor arrivent plus tard à l’auberge, déguisés en marchands. Mara-Lys fait semblant de ne rien savoir, mais elle ment très mal. Faites-la parler un peu trop fort.",
-    "Joss dit tout ce qu’il voit. Faites-le entrer au mauvais moment."
+    "Elle sert d’abord à manger, et ses questions viennent avec le pain. Elle veut surtout savoir qui suit les personnages et dans combien de temps il sera là.",
+    "Trois hommes du Thalmor arrivent plus tard à l’auberge, déguisés en marchands. Mara-Lys fait semblant de ne rien savoir et elle ment très mal, alors parlez un peu trop fort quand vous la jouez. Le groupe, s’il est caché, doit pouvoir l’entendre.",
+    "Joss dit tout ce qu’il voit. Faites-le entrer au moment où les joueurs aimeraient qu’il se taise."
   ],
   "hooks": [
     "Un voyageur trop aimable pose des questions sur ses clients. Elle le prend pour un espion, et elle demande aux personnages de le faire partir sans casser l’auberge.",
@@ -51,7 +50,7 @@
     {
       "slug": "watchman-keld-orrin",
       "relation": "ils se préviennent",
-      "note": "Keld surveille l’entrée du village. Quand un voyageur lui paraît louche, Mara-Lys envoie Joss le prévenir."
+      "note": "Keld surveille l’entrée du village. Quand un client lui paraît louche, Mara-Lys envoie Joss le prévenir."
     },
     {
       "slug": "caravan-master-razzir",
@@ -61,7 +60,7 @@
     {
       "slug": "srifa",
       "relation": "une cliente à surveiller",
-      "note": "Elle aime bien cette contrebandière khajiite, mais elle recompte les cuillères quand elle s’en va."
+      "note": "Elle aime bien cette contrebandière khajiite, et elle recompte les cuillères quand elle s’en va."
     },
     {
       "slug": "riven-sloane",

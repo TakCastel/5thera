@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import { ALire } from '@/components/ALire'
 import { BookPage } from '@/components/BookPage'
 import { BookSection } from '@/components/BookSection'
 import { Hero } from '@/components/Hero'
@@ -12,7 +11,7 @@ export default function Page() {
         art="home"
         eyebrow="Jeu de rôle dans l’univers des Elder Scrolls"
         title="Au-delà de Nirn"
-        subtitle="Ce soir, vous dormez en prison. Un jour, vous marcherez sur la lune."
+        subtitle="Une campagne de jeu de rôle dans le monde de Skyrim, d’une prison de montagne jusqu’à la lune."
       />
 
       <div className="mb-10 flex flex-wrap gap-3">
@@ -23,76 +22,94 @@ export default function Page() {
           Lire les règles
         </Link>
         <Link href="/campagne" className="ui-button">
-          Je suis le MJ
+          Je suis le maître du jeu
         </Link>
       </div>
 
-      <ALire titre="La première nuit">
+      <BookSection>
         <p>
-          Au début, vous comptiez les jours en faisant des marques sur le mur. Puis vous avez été malade, vous en avez
-          raté quelques-uns, et vous avez laissé tomber. On vous donne une soupe le matin et du pain le soir, quand le
-          gardien y pense. Votre voisin de cellule tousse. Vous ne lui avez jamais demandé son nom.
+          Deux lunes se lèvent chaque soir au-dessus de Tamriel, le continent de cette histoire. La plus grande est rouge, elle s’appelle Masser, et l’Empire des hommes y envoyait autrefois des navires volants. Ces voyages demandaient tant de magie qu’on a dû y renoncer, et aujourd’hui, l’Empire n’arrive même plus à garder ses routes.
         </p>
         <p>
-          Cette nuit, il pleut et vous n’arrivez pas à dormir. Des gens marchent au-dessus de vous. Depuis le temps, vous
-          reconnaissez le pas de chaque garde, et ce n’est aucun d’eux. Vous vous redressez dans le noir. Votre voisin ne tousse plus. Il écoute, lui aussi.
-        </p>
-      </ALire>
-
-      <BookSection title="Ce qui vous attend">
-        <p>
-          Cette nuit, des soldats attaquent le fort où vous êtes enfermé. Ils tuent tous ceux qu’ils croisent, et vous, vous vous enfuyez. Seulement, vous avez vu leurs visages. À partir de maintenant, on vous cherche partout.
+          Il y a soixante ans, les Hauts-Elfes ont failli l’écraser. Pour obtenir la paix, il leur a cédé des terres et il a interdit à son propre peuple de prier Talos, son dieu le plus aimé. Depuis, on le prie la nuit, dans les caves. Pendant ce temps, le Thalmor, le parti au pouvoir chez les Hauts-Elfes, rachète en secret les machines des Dwemers, un peuple disparu depuis des millénaires, et personne ne sait ce qu’il construit avec.
         </p>
         <p>
-          Vous vous cacherez dans un village au bord du désert, où l’on peint des yeux bleus au-dessus des portes. Vous descendrez dans une ruine qui fredonne toute seule depuis des milliers d’années. Vous mangerez du pain chaud sur un quai, un matin, juste avant que l’horizon se remplisse de voiles. Et quand il n’y aura plus un seul endroit où fuir, il restera la lune.
+          Et puis, il y a vous, enfermé à Fort Brisegrès, une prison perdue dans la montagne. Cette nuit, le Thalmor attaque le fort et massacre les gardes et les prisonniers. Si vous arrivez à sortir, il vous poursuivra à travers tout le continent. En chemin, vous découvrirez que le seul moyen de l’arrêter se trouve sur Masser, et il vous faudra reprendre la route des anciens navires.
         </p>
         <p>
-          « Au-delà de Nirn » est une campagne de jeu de rôle. On y joue à plusieurs autour d’une table, avec des dés, dans le monde des jeux vidéo The Elder Scrolls, celui de Skyrim. Vous n’avez pas besoin de les connaître.
+          Nirn est le nom de ce monde, d’où le titre de la campagne. On y joue autour d’une table, avec des dés, de trois à six personnes en comptant le maître du jeu, le narrateur de l’histoire.
         </p>
       </BookSection>
 
-      <BookSection title="Le monde où vous allez jouer">
+      <BookSection title="Qui vous serez dans cette histoire">
         <p>
-          L’histoire se passe sur un continent qui s’appelle Tamriel. On y trouve des humains, des elfes, des hommes-chats, des hommes-lézards, de la magie et des épées.
+          Quand la première partie commence, votre personnage dort déjà en prison, et c’est vous qui décidez pourquoi. Il a pu voler un cheval, prier Talos devant le mauvais voisin, ou être arrêté à la place d’un autre. Les gardes lui ont pris ses affaires, et ses compagnons de cellule sont les personnages de vos amis.
         </p>
         <p>
-          Deux grandes puissances s’y détestent. D’un côté, il y a l’Empire, dirigé par des humains depuis le centre du continent. De l’autre, il y a le royaume des Hauts-Elfes, sur des îles au sud-ouest. Le parti qui gouverne les Hauts-Elfes s’appelle le Thalmor. Il pense que les elfes valent mieux que tout le monde et qu’ils devraient commander partout.
+          Vous choisissez aussi son peuple, et l’accueil des gens en dépend beaucoup. Les Rougegardes, par exemple, sont des humains de Lenclume, un pays désertique. Ils ont continué la guerre sans l’Empire et chassé les Hauts-Elfes de chez eux. Un personnage rougegarde y trouvera facilement un toit. Un Haut-Elfe est peut-être un fugitif, chassé par le Thalmor avec toute sa famille, mais personne ne le devine, et beaucoup de portes se fermeront à son arrivée.
         </p>
         <p>
-          Du temps de vos grands-parents, l’Empire et les Hauts-Elfes se sont fait la guerre. L’Empire a failli perdre. Pour que ça s’arrête, il a donné des terres aux Hauts-Elfes, et il a même accepté d’interdire à son peuple de prier Talos, un dieu que les gens aimaient beaucoup. Dans les villages, certains le prient encore en cachette.
-        </p>
-        <p>
-          Depuis, c’est la paix, mais personne n’y croit vraiment. Le soir, à l’auberge, on raconte de drôles de choses. Un pêcheur dit qu’il a vu passer des navires sans drapeau. Un savant est parti en voyage au printemps et sa femme n’a jamais reçu de lettre.
+          Si vous n’avez pas d’idée, la page <Link href="/creation-kit">Créer un personnage</Link> vous guide pas à pas et vous propose une histoire toute prête. Comptez un quart d’heure.
         </p>
       </BookSection>
 
-      <BookSection title="Pourquoi la lune">
+      <BookSection title="À quoi ressemble une partie">
         <p>
-          Dans l’univers des Elder Scrolls, voyager dans le ciel n’a rien d’absurde. Le monde où vivent les personnages s’appelle Nirn, et c’est de là que vient le titre. Il y a deux lunes dans son ciel. Tout autour, il y a un grand espace noir qu’on appelle le Vide.
+          Chaque joueur s’occupe d’un seul personnage et décide de ses actions. Le maître du jeu, ou MJ, décrit les lieux et joue tous les autres personnages. Voici un petit morceau de partie, inventé pour l’exemple, où Louise joue Hilde, une Nordique, et Bastien joue Dro’zhan, un homme-chat.
         </p>
         <p>
-          Des gens y sont déjà allés. Il y a très longtemps, des elfes ont construit des vaisseaux magiques, les Oiseaux du soleil. Bien plus tard, l’Empire a envoyé ses propres explorateurs. Mais chaque voyage demandait une quantité folle de magie, et on a fini par abandonner.
+          <b>Le MJ.</b> « Il neige et l’auberge est pleine. La porte s’ouvre, et deux justiciers du Thalmor entrent en robe noire. Ils cherchent des fidèles de Talos. Ils vont de table en table et demandent très poliment à voir les amulettes des clients. Votre table est la prochaine. Qu’est-ce que vous faites ? »
         </p>
         <p>
-          Aujourd’hui, presque tout le monde a oublié. Il reste des carnets que plus personne ne sait lire et de vieilles machines dont on ne connaît plus l’usage. Un aubergiste en a une chez lui. Il y accroche les manteaux.
+          <b>Louise.</b> « Hilde a une amulette de Talos. Je la décroche et je la laisse tomber dans ma soupe. »
+        </p>
+        <p>
+          <b>Le MJ.</b> « Avec tout ce monde, on pourrait te voir. Lance le dé à vingt faces et ajoute ta Furtivité. Il te faut 12. »
+        </p>
+        <p>
+          <b>Louise.</b> « J’ai fait 7, et j’ai 2 en Furtivité. Ça fait 9. »
+        </p>
+        <p>
+          <b>Le MJ.</b> « Il te manque trois points. C’est tout près, alors tu réussis quand même, mais il t’arrive un petit ennui. Les justiciers n’ont rien remarqué. Ton voisin de table, lui, a reçu de la soupe dans la barbe, et il a vu l’amulette couler au fond de ton bol. »
+        </p>
+        <p>
+          <b>Bastien.</b> « Dro’zhan ramasse le bol de Hilde et tend le sien au voisin. “Prends ma soupe, l’ami. Tu n’as rien vu.” »
+        </p>
+        <p>
+          <b>Le MJ.</b> « Il accepte ta soupe sans te quitter des yeux. Tu as maintenant l’amulette devant toi, et l’un des justiciers vient de s’arrêter derrière ta chaise. »
+        </p>
+        <p>
+          La suite dépend de la réponse de Louise et de Bastien, et le MJ ne la connaît pas plus qu’eux.
+        </p>
+      </BookSection>
+
+      <BookSection title="Ce qu’on raconte sur les deux lunes">
+        <p>
+          À côté de Masser, les habitants de Tamriel voient Secunda, une lune plus petite et toute pâle.
+        </p>
+        <p>
+          Les Khajiits, le peuple des hommes-chats, prient les deux lunes. Chez eux, la forme des lunes le jour d’une naissance décide du corps de l’enfant. La plupart ont la taille d’un humain, mais certains restent petits comme des chats, et d’autres sont assez forts pour porter un cavalier. Alors, avant chaque naissance, toute la famille surveille le ciel.
+        </p>
+        <p>
+          Il y a plus d’un siècle, les lunes ont disparu pendant deux ans. À leur retour, le Thalmor a déclaré que c’était grâce à lui. Beaucoup de Khajiits l’ont cru et lui en sont encore reconnaissants. D’autres se demandent comment il pouvait en être aussi sûr.
+        </p>
+        <p>
+          Entre Nirn et les lunes s’étend un grand espace noir, le Vide. Les explorateurs de l’Empire, les Mananautes, devaient s’y préparer longtemps, car un esprit humain le supporte très mal. Bien avant eux, des Elfes avaient déjà volé jusque dans le ciel, et la page <Link href="/univers/histoire">Histoire</Link> raconte leurs voyages.
         </p>
       </BookSection>
 
       <BookSection title="Ce qu’il faut pour jouer">
         <p>
-          Il faut entre trois et six personnes. L’une d’elles raconte l’histoire et joue tous les gens que les autres rencontrent. On l’appelle le maître du jeu, ou MJ. Les autres sont les joueurs, et chacun crée un personnage.
+          Prévoyez des crayons, du papier et un jeu de dés de jeu de rôle, avec des dés à 4, 6, 8, 10 et 20 faces. Un seul jeu suffit pour toute la table. Vous n’avez pas besoin de connaître les jeux vidéo The Elder Scrolls, car on vous explique le monde au fur et à mesure.
         </p>
         <p>
-          Il faut aussi un jeu de dés de jeu de rôle, avec des dés à 4, 6, 8, 10 et 20 faces. Dans les règles, on les appelle d4, d6, d8, d10 et d20.
+          La campagne compte quinze scénarios, à jouer dans l’ordre. Chacun dure de trois à cinq heures, donc une bonne soirée. Si quinze soirées vous font peur, on peut s’arrêter après la septième. L’histoire a alors une fin, mais vos personnages n’iront pas sur la lune.
         </p>
         <p>
-          La campagne complète compte quinze scénarios. Chacun se joue en trois à cinq heures, donc comptez une bonne soirée à chaque fois.
+          Si vous êtes joueur, commencez par créer votre personnage, puis lisez les <Link href="/regles">règles</Link> avant la première partie. Et si vous êtes curieux de la vie des Argoniens ou des repas des Elfes des bois, allez vous promener dans <Link href="/univers">l’univers</Link>. Vous pouvez tout y lire sans rien apprendre de la suite.
         </p>
         <p>
-          Si vous êtes joueur, commencez par les <Link href="/regles">règles</Link>, puis allez <Link href="/creation-kit">créer votre personnage</Link>. Ça prend un quart d’heure. Si vous voulez en savoir plus sur le monde, il y a une partie sur <Link href="/univers">l’univers</Link>.
-        </p>
-        <p>
-          Par contre, n’ouvrez pas la partie « Maître du jeu » dans le menu. Elle raconte toute l’histoire et vous n’auriez plus de surprise.
+          N’ouvrez pas la partie « Maître du jeu » du menu. Elle raconte toute l’histoire jusqu’à la dernière scène, et seul le MJ doit la connaître. Si c’est vous, commencez par <Link href="/campagne">la page de la campagne</Link>.
         </p>
       </BookSection>
     </BookPage>

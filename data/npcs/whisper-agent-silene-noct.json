@@ -11,25 +11,24 @@
     "act": "III",
     "location": "Cité impériale, le Front de mer"
   },
-  "summary": "Silene est espionne pour le Collège des Murmures, l’une des deux grandes écoles de mages de l’Empire. Ses chefs jurent qu’elle n’existe pas. Au scénario 8, les personnages cherchent quelqu’un pour les aider à construire un navire volant, et elle se propose. Elle a une condition : ils ne doivent jamais écrire son nom.\n\nElle a une bonne raison. Un jour, quelqu’un l’a remerciée dans une lettre, et le Thalmor, le parti qui gouverne les Hauts-Elfes, a lu cette lettre. Elle s’est enfuie dans la nuit, mais l’ami qui la logeait a été tué.",
-  "appearance": "C’est une petite femme brune, plutôt ronde, d’environ trente-cinq ans. On la prend pour une commerçante du quartier. Selon les jours, elle vend du poisson ou elle porte du linge. Elle a un visage large et agréable, et des yeux noirs qui remarquent tout. Ses mains abîmées par le froid ne sont pas un déguisement, elle a grandi sur les quais.",
+  "summary": "Un jour, quelqu’un a remercié Silene Noct dans une lettre. Le Thalmor, le parti qui gouverne les Hauts-Elfes, a lu cette lettre. Silene a pu s’enfuir dans la nuit, mais l’ami qui la logeait a été tué. Depuis, elle demande à tous ceux qu’elle aide de ne jamais écrire son nom.\n\nElle est espionne pour le Collège des Murmures, l’une des deux grandes écoles de mages de l’Empire, et ses chefs jurent qu’elle n’existe pas. Au scénario 8, les personnages cherchent de l’aide pour construire un navire volant. Elle leur propose la sienne au fond d’une gargote du port, et elle veut en échange qu’ils l’aident à piéger un traître qui vend des noms au Thalmor.",
+  "appearance": "C’est une petite femme brune, plutôt ronde, d’environ trente-cinq ans, qu’on prend pour une commerçante du quartier. Selon les jours, elle vend du poisson ou elle porte du linge. Elle a un visage large et agréable, et des yeux noirs qui remarquent tout. Elle a grandi sur les quais, et ses mains sont vraiment abîmées par le froid.",
   "voix": "Elle parle vite et elle tutoie les gens quand ça l’arrange. Dès que quelqu’un approche, elle se met à parler de nourriture. « Non, pas ici. Tu vois le type au chapeau ? Moi non plus je ne le connais pas. On marche. »",
   "personality": [
     "Drôle sans jamais sourire",
-    "Pratique",
-    "À l’aise quand c’est dangereux"
+    "à l’aise quand la situation devient dangereuse"
   ],
   "goals": [
     "Quelqu’un vend au Thalmor les noms des gens qui viennent au palais, et ces gens disparaissent ensuite. Elle veut savoir qui c’est. Le coupable est un greffier, Tullus, et le groupe peut l’aider à le trouver au scénario 8.",
     "Elle ne veut pas que le Synode, l’autre école de mages, garde toutes les découvertes pour lui.",
-    "Il y a sur la lune une machine très puissante, le Pylône d’Aetherius. Elle veut qu’on la détruise et que personne n’en rapporte les plans. Sinon, quelqu’un en construira une autre."
+    "Il y a sur la lune une machine très puissante, le Pylône d’Aetherius. Elle veut qu’on la détruise et que personne n’en rapporte les plans. Elle a passé sa vie à voler des choses très bien gardées, et elle est sûre que quelqu’un volerait celle-là."
   ],
   "secrets": [
-    "Au scénario 11, quelqu’un abîme en cachette le navire du groupe. Silene s’en est aperçue et elle cherche le coupable toute seule. Elle n’a prévenu personne, parce qu’elle soupçonne tout le monde.",
+    "Au scénario 11, quelqu’un abîme en cachette le navire du groupe. Silene s’en est aperçue et elle cherche le coupable toute seule. Elle n’a prévenu personne, parce qu’elle soupçonne tout le monde, y compris les personnages.",
     "Elle a déjà fait disparaître des gens, et elle a truqué des registres pour qu’on croie à une erreur. Elle se souvient de chaque nom."
   ],
   "useInPlay": [
-    "Elle donne ses rendez-vous dans des endroits bruyants et elle mange dans l’assiette des autres.",
+    "Elle donne ses rendez-vous dans des endroits bruyants, elle commande pour tout le monde et elle mange dans l’assiette des autres.",
     "Elle règle les problèmes, mais il arrive qu’un innocent en souffre. Dans ce cas, faites venir devant le groupe quelqu’un de sa famille, pour que les joueurs voient ce que ça a coûté.",
     "Au scénario 11, elle se promène la nuit sur le chantier et elle ne signe jamais le registre des entrées. Les joueurs vont la soupçonner. Laissez-les faire, elle est innocente.",
     "Au scénario 14, pendant la bataille finale, l’ennemi ouvre un portail pour faire venir des soldats. Elle court le fermer à mains nues. Prévenez les joueurs que si personne ne l’aide, elle y arrivera, mais elle en mourra."
@@ -42,7 +41,7 @@
     {
       "slug": "magister-calara-vorian",
       "relation": "sa rivale",
-      "note": "Calara est une mage du Synode. Il y a des années, elles ont raté une expérience ensemble, et chacune dit que c’est la faute de l’autre. Au scénario 10, Calara propose une trêve. Silene accepte, le temps du voyage."
+      "note": "Calara est une mage du Synode. Il y a des années, elles ont raté une expérience ensemble, et chacune accuse l’autre. Au scénario 10, Calara propose une trêve. Silene accepte, le temps du voyage."
     },
     {
       "slug": "agent-vaelor",

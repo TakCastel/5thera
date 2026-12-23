@@ -11,30 +11,29 @@
     "act": "I",
     "location": "Puits-Maigre, la table du coin à l’auberge du Seau percé"
   },
-  "summary": "Riven gagne sa vie en fabriquant de faux papiers et en faisant passer des marchandises en cachette. Les personnages le rencontrent au scénario 3, à l’auberge de Puits-Maigre, le village où ils se réfugient après leur évasion.\n\nL’hiver dernier, on l’a payé pour livrer six caisses sans regarder dedans. Elles portaient un cachet de cire, trois plumes autour d’un œil. Tobin, son associé et son vieil ami, en a ouvert une, et on l’a tué. C’est Riven qui est allé l’annoncer à sa femme. Depuis, il cherche qui les avait payés.",
-  "appearance": "C’est un Breton d’une quarantaine d’années, à la barbe bien taillée. Il a l’air fatigué et plutôt sympathique. Il cache ses papiers dans la doublure d’une cape très ordinaire. On oublie facilement qu’il est dans la pièce.",
+  "summary": "L’hiver dernier, on a payé Riven Sloane pour livrer six caisses à Sentinelle sans regarder dedans. Elles portaient un cachet de cire, trois plumes autour d’un œil. Tobin, son associé et son vieil ami, en a ouvert une par curiosité, et on l’a tué. Riven est allé l’annoncer à sa femme, et depuis, il cherche qui les avait payés.\n\nLe reste du temps, il gagne sa vie avec de faux papiers et des marchandises qu’il fait passer en cachette. Les personnages le rencontrent au scénario 3 dans une auberge de Puits-Maigre, le village où ils se réfugient après leur évasion. Il lit une lettre à la table du coin, sans jamais tourner la page, et il écoute s’ils parlent des trois plumes.",
+  "appearance": "C’est un Breton d’une quarantaine d’années, à la barbe bien taillée, l’air fatigué et plutôt sympathique. Il cache ses papiers dans la doublure d’une cape très ordinaire, et on oublie facilement qu’il est dans la pièce.",
   "voix": "Il parle peu, comme un commerçant qui traite une affaire. Quand il s’agit de Tobin, il ne trouve plus ses mots. « Je peux vous le faire pour ce soir. » « C’était… enfin, il travaillait avec moi. Bref. »",
   "personality": [
-    "Maître de lui",
-    "Cynique",
-    "Serviable, si on lui doit quelque chose ensuite"
+    "Cynique et maître de lui",
+    "serviable avec ceux qui pourront le lui rendre"
   ],
   "goals": [
     "Il préfère les services à l’argent. Il aide les gens, puis il revient leur demander quelque chose le jour où il en a besoin.",
     "Il veut savoir qui a fait tuer Tobin. Il ne sait pas encore ce qu’il fera quand il l’aura trouvé."
   ],
   "secrets": [
-    "Les caisses appartenaient au Thalmor, le parti qui gouverne les Hauts-Elfes. Elles contenaient des morceaux de machines dwemers. Les personnages ont peut-être un dossier volé au Thalmor, avec le même cachet. S’ils le lui montrent, il le reconnaît tout de suite.",
+    "Les caisses appartenaient au Thalmor, le parti qui gouverne les Hauts-Elfes, et elles contenaient des morceaux de machines dwemers. Les personnages ont peut-être un dossier volé au Thalmor, avec le même cachet. S’ils le lui montrent, il le reconnaît tout de suite.",
     "Deux autres personnes posaient des questions sur ce cachet, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle. Ce sont elles que le groupe devra aller voir à l’acte II, parce qu’elles savent lire la carte du dossier.",
-    "S’rifa, une contrebandière évadée du fort avec les personnages, a une copie de cette carte. Si elle est fâchée avec eux, elle l’a vendue à Riven. Il la leur donne sans rien demander."
+    "S’rifa, une contrebandière évadée du fort avec les personnages, a une copie de cette carte. Si elle est fâchée avec eux, elle l’a vendue à Riven, et il la leur donne sans rien demander."
   ],
   "useInPlay": [
-    "Au scénario 3, il fait semblant de lire une lettre et il écoute tout. D’habitude, c’est Ammar ou S’rifa qui donne au groupe les noms de Celinne et de Salim. S’ils ne sont là ni l’un ni l’autre, Riven vient s’asseoir et il les donne lui-même.",
-    "Il peut fabriquer un faux avis de recherche pour protéger le groupe. En échange, il veut un service, plus tard. Par contre, quand il aide les personnages à cause de Tobin, il ne demande rien.",
+    "Au scénario 3, c’est d’habitude Ammar ou S’rifa qui donne au groupe les noms de Celinne et de Salim. S’ils ne sont là ni l’un ni l’autre, ou si S’rifa est fâchée, Riven vient s’asseoir et il les donne lui-même.",
+    "Il peut fabriquer un faux avis de recherche pour protéger le groupe, et il veut en échange un service, plus tard. Quand il aide les personnages à cause de Tobin, il ne demande rien.",
     "Si le groupe choisit Haltevoie, il l’accompagne sur la route et il lui fabrique de faux papiers. Il s’arrête avant les portes, parce qu’il n’aime pas se montrer en ville."
   ],
   "hooks": [
-    "Si le groupe lui doit un service, il prend le risque de venir en ville pour le réclamer, la dernière nuit du scénario 5. Il veut le nom de l’homme qui payait les caisses.",
+    "Si le groupe lui doit un service, il prend le risque de venir en ville pour le réclamer, la dernière nuit du scénario 5. Il veut le nom de l’homme qui payait les caisses. La réponse est Syllandil, l’inquisiteur du Thalmor que les personnages ont croisé en ville.",
     "Si le groupe refuse de lui répondre, il va demander ce nom aux espions du Thalmor, et il leur donne en échange l’heure du départ des personnages. Il leur laisse une lettre d’excuses, et il est vraiment désolé."
   ],
   "connections": [
@@ -46,12 +45,12 @@
     {
       "slug": "caravan-master-razzir",
       "relation": "un marchand avec qui il fait des affaires",
-      "note": "Ils prennent les mêmes routes. Ils s’échangent des nouvelles et des coups de main."
+      "note": "Ils prennent les mêmes routes et ils échangent des nouvelles et des coups de main."
     },
     {
       "slug": "srifa",
       "relation": "sa concurrente",
-      "note": "Elle fait le même métier que lui. Ils se volent des clients, mais ils s’entraident en cas d’ennuis."
+      "note": "Elle fait le même métier que lui. Ils se volent des clients, et ils s’entraident en cas d’ennuis."
     }
   ],
   "tags": [

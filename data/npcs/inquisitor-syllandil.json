@@ -11,9 +11,9 @@
     "act": "II",
     "location": "Grande ville (archives, réunions privées)"
   },
-  "summary": "Syllandil est un inquisiteur du Thalmor, le parti qui gouverne les Hauts-Elfes. Son travail, c’est d’interroger les gens. Il s’occupe aussi d’un chantier secret, près d’Alinor, la capitale, où le Thalmor construit une machine gigantesque. C’est lui qui trouve les pièces et les savants.\n\nAutrefois, il était professeur d’histoire. Il aime les livres, il est persuadé d’être quelqu’un de raisonnable, et il obtient presque tout ce qu’il veut avec un papier en règle et une conversation polie. Les personnages le voient pour la première fois au scénario 4, quand ils espionnent une réunion secrète.",
+  "summary": "Syllandil est un inquisiteur du Thalmor, le parti qui gouverne les Hauts-Elfes. Il interroge les gens, et il fournit aussi un chantier secret, près d’Alinor, la capitale, où le Thalmor construit une machine gigantesque. Il trouve les pièces, les vieux textes, et les savants capables de les lire.\n\nAutrefois, il était professeur d’histoire. Il aime les livres, il se croit raisonnable, et il obtient presque tout ce qu’il veut avec un papier en règle et une conversation polie. Les personnages le voient pour la première fois au scénario 4, quand ils espionnent une réunion secrète. S’ils se font prendre, ils se retrouveront assis en face de lui.",
   "appearance": "C’est un Haut-Elfe âgé, très grand, avec des cheveux presque blancs et un visage plutôt gentil. Il porte une armure légère sous sa robe sombre. Pendant que vous parlez, il remet en ordre les papiers qui traînent.",
-  "voix": "Il parle doucement et il s’inquiète de votre confort. « Vous n’avez pas froid ? On peut faire apporter une couverture. Bien. Reprenons au début, si vous voulez bien. » Il ne menace jamais. Il repose sa question autant de fois qu’il le faut.",
+  "voix": "Il parle doucement et il s’inquiète de votre confort. Il ne menace jamais, et il repose sa question autant de fois qu’il le faut. « Vous n’avez pas froid ? On peut faire apporter une couverture. Bien. Reprenons au début, si vous voulez bien. »",
   "personality": [
     "Cultivé",
     "Impitoyable",
@@ -22,14 +22,14 @@
   "goals": [
     "Il doit réunir les savants et les vieux textes dont le chantier a besoin.",
     "Il prépare une expédition vers l’Airain creux, une ruine construite par les Dwemers, un peuple d’ingénieurs disparu. Il a promis une date de départ et il veut la tenir.",
-    "On a volé au Thalmor des papiers secrets, qu’on appelle « le dossier ». Il doit faire taire tous ceux qui les ont lus. Pour ça, il lui faut d’abord la liste complète, donc il a besoin des personnages vivants pour qu’ils lui donnent des noms."
+    "On a volé au Thalmor des papiers secrets, qu’on appelle « le dossier », et il doit faire taire tous ceux qui les ont lus. Il lui faut d’abord la liste complète, et il a donc besoin des personnages vivants pour qu’ils lui donnent des noms."
   ],
   "secrets": [
-    "Une jeune voleuse, Kesta Rook, devait de l’argent. Il a racheté sa dette et il l’oblige à fouiller les voyageurs de l’auberge de la Lanterne sourde, là où logent les personnages.",
+    "Une jeune voleuse, Kesta Rook, devait de l’argent. Il a racheté sa dette et il l’oblige à fouiller les voyageurs de l’auberge de la Lanterne sourde, où logent les personnages.",
     "Il ne sait pas ce qu’on construit avec ses pièces. Il a posé la question deux fois, puis il a eu peur d’insister. C’est le Numidium, un géant de métal capable d’écraser une ville."
   ],
   "useInPlay": [
-    "Au scénario 4, il dirige la réunion secrète que les personnages écoutent, cachés à côté. Décrivez bien ses cheveux blancs et ses piles de papiers bien droites, ils le reverront.",
+    "Au scénario 4, il dirige la réunion secrète que les personnages écoutent, cachés à côté. Décrivez bien ses cheveux blancs et ses piles de papiers bien droites, parce que les joueurs doivent le reconnaître plus tard.",
     "S’ils se font arrêter à l’acte II, c’est lui qui les interroge. Il répète toujours la même question : qui d’autre a lu ces papiers ? Pour lui mentir, il faut un jet de Discours DD 15. De toute façon, il finit par les relâcher, et il les fait suivre.",
     "Au scénario 9, pendant la bataille d’Anvil, il commande les soldats qui viennent voler la grosse pierre d’éthérium, un cristal qui fait voler les navires. Si Cassian Vel, un capitaine mercenaire, est retourné travailler pour le Thalmor, c’est Cassian qui le remplace."
   ],
@@ -46,7 +46,7 @@
     {
       "slug": "justiciar-larethil",
       "relation": "ils servent le même maître",
-      "note": "Larethil a attaqué la prison du scénario 1 et laissé échapper les personnages. Il a lu son rapport et il a noté toutes ses erreurs. Peu après, on l’a rappelée et punie."
+      "note": "Larethil a attaqué la prison du scénario 1 et laissé échapper les personnages. Il a lu son rapport et il a noté toutes ses erreurs dans la marge. Peu après, on l’a rappelée et punie."
     },
     {
       "slug": "archmage-vaelion-sul",

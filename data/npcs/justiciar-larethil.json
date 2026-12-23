@@ -11,8 +11,8 @@
     "act": "I",
     "location": "Fort Brisegrès, la cour"
   },
-  "summary": "Larethil est la première ennemie de la campagne. C’est une officière du Thalmor, le parti qui gouverne les Hauts-Elfes. Au scénario 1, elle attaque Fort Brisegrès, la prison où sont enfermés les personnages, pour reprendre des papiers secrets et capturer l’homme qui les a volés, Ammar al-Rihad.\n\nElle a aussi l’ordre de tuer tous les témoins. Ça ne lui plaît pas, mais elle croit que son pays a raison et elle évite d’y penser. Les personnages lui échappent, on la punit pour ça, et ils la retrouveront bien plus tard, beaucoup moins sûre d’elle.",
-  "appearance": "C’est une Haute-Elfe très grande et mince. On lui donnerait quarante ans, mais les elfes vivent longtemps et elle a sans doute le triple. Elle porte une robe claire sur une armure dorée, et il n’y a jamais une tache dessus. Quand elle réfléchit, elle ajuste ses gants.",
+  "summary": "Larethil est la première ennemie de la campagne. C’est une justicière, une officière du Thalmor, le parti qui gouverne les Hauts-Elfes. Au scénario 1, elle attaque Fort Brisegrès, la prison où sont enfermés les personnages, pour reprendre des papiers secrets et capturer l’homme qui les a volés, Ammar al-Rihad.\n\nOn lui a aussi ordonné de tuer tous les témoins. Ça ne lui plaît pas, mais elle croit que son pays a raison et elle évite d’y penser. Les personnages lui échappent, on la punit, et on l’envoie dans un marais au bout du continent. Quand ils la retrouvent là-bas, au scénario 11, elle est beaucoup moins sûre d’avoir servi les bonnes personnes.",
+  "appearance": "C’est une Haute-Elfe très grande et mince. On lui donnerait quarante ans, mais les elfes vivent longtemps et elle a sans doute le triple. Elle porte une robe claire sur une armure dorée, et elle réussit à la garder propre même en pleine bataille. Quand elle réfléchit, elle ajuste ses gants.",
   "voix": "Elle est calme et polie, et elle vouvoie tout le monde. Elle a l’habitude qu’on l’écoute, donc elle n’élève jamais la voix. « Reculez, s’il vous plaît. » « Je vous ai posé une question. Prenez votre temps, mais répondez. »",
   "personality": [
     "Froide",
@@ -22,19 +22,19 @@
   "goals": [
     "Elle veut reprendre les papiers, qu’on appelle « le dossier ». Ils prouvent que le Thalmor construit en secret quelque chose d’énorme.",
     "Elle veut capturer Ammar vivant, pour savoir à qui il a parlé.",
-    "Elle veut faire taire les témoins. Son pays est en paix avec l’Empire, et elle vient d’attaquer un fort de l’Empire. Si ça se sait, c’est la guerre.",
+    "Elle veut faire taire les témoins. Son pays est en paix avec l’Empire, et elle vient d’attaquer un fort de l’Empire. Si ça se sait, la guerre recommence.",
     "À partir du scénario 11, elle a été punie et elle ne croit plus autant à tout ça. Elle veut surtout rester en vie et retrouver son rang, parce que ses deux sœurs dépendent d’elle."
   ],
   "secrets": [
-    "Un traité de paix, le Traité de l’Or Blanc, interdit ce genre d’attaque. Si l’affaire éclate, ses chefs diront qu’elle a agi sans ordre et elle sera toute seule.",
-    "Le dossier est un étui en cuir fermé par un cachet de cire. Si elle l’a récupéré, elle a vu qu’on avait recollé ce cachet. Elle se doute donc que quelqu’un a fait une copie.",
+    "Le Traité de l’Or Blanc, qui a mis fin à la guerre entre l’Empire et les Hauts-Elfes, interdit ce genre d’attaque. Si l’affaire éclate, ses chefs diront qu’elle a agi sans ordre et elle sera toute seule.",
+    "Le dossier est un étui en cuir fermé par un cachet de cire. Si elle l’a récupéré, elle a vu qu’on avait recollé ce cachet, et elle se doute que quelqu’un a fait une copie.",
     "Elle vient d’une famille modeste. Ses deux sœurs vivent à Alinor, la capitale, et c’est sa paie qui les nourrit.",
-    "Son maître, l’archimage Vaelion Sul, veut changer l’histoire du monde pour que l’Empire n’ait jamais existé. Elle se demande si elle et ses sœurs existeraient encore. Elle n’a jamais osé lui poser la question."
+    "Son maître, l’archimage Vaelion Sul, veut changer l’histoire du monde pour que l’Empire n’ait jamais existé. Elle se demande si elle et ses sœurs existeraient encore, et elle n’a jamais osé lui poser la question."
   ],
   "useInPlay": [
     "Au scénario 1, elle est trop forte pour le groupe. Dites-le aux joueurs, ils doivent lui échapper. Elle accepte d’échanger Ammar contre le dossier, et elle tient parole tant que les personnages sont dans la cour. Dès qu’ils sont sortis, elle envoie ses soldats derrière eux.",
-    "Au scénario 2, elle les poursuit dans la montagne. Elle les veut vivants, pour savoir ce qu’ils ont lu. De l’autre côté de la frontière, c’est Lenclume, le pays des Rougegardes, qui détestent les Hauts-Elfes. Elle doit donc être repartie avant l’aube, sinon ils tueront ses soldats.",
-    "Au scénario 11, on la retrouve au fond du Marais noir, où on l’a envoyée pour la punir. Elle porte un masque de cuivre contre les insectes. Le groupe et elle cherchent les mêmes plaques de verre magique, et elle propose de les partager sans se battre. Décrivez sa voix calme et la façon dont elle ajuste ses gants, et les joueurs la reconnaîtront.",
+    "Au scénario 2, elle les poursuit dans la montagne. Elle les veut vivants, pour savoir ce qu’ils ont lu. De l’autre côté de la frontière commence Lenclume, le pays des Rougegardes, qui ont chassé les Hauts-Elfes de chez eux. Elle doit donc être repartie avant l’aube, sinon ils tueront ses soldats.",
+    "Au scénario 11, on la retrouve au fond du Marais noir, et elle porte un masque de cuivre contre les insectes. Le groupe et elle cherchent les mêmes plaques de verre magique, et elle propose de les partager sans se battre. Ne dites pas son nom. Décrivez sa voix calme et la façon dont elle ajuste ses gants, et laissez les joueurs la reconnaître.",
     "Au scénario 14, si elle est libre, elle est sur la lune et elle protège Vaelion. Un joueur peut demander devant elle si elle existera encore dans le nouveau monde. Avec un jet de Discours DD 15, elle s’en va sans se battre."
   ],
   "hooks": [
@@ -55,17 +55,17 @@
     {
       "slug": "archmage-vaelion-sul",
       "relation": "son maître",
-      "note": "Il lui donne ses ordres, et elle lui doit sa carrière."
+      "note": "Il l’a remarquée quand personne ne la connaissait, et elle lui doit sa carrière."
     },
     {
       "slug": "captain-rorik-varo",
       "relation": "elle attaque son fort",
-      "note": "Il commande la prison. Pour elle, il est juste sur le chemin, et elle n’a même pas retenu son nom."
+      "note": "Il commande la prison. Elle a lu son nom dans un rapport avant l’attaque et elle l’a déjà oublié."
     },
     {
       "slug": "agent-vaelor",
       "relation": "il a pris sa suite",
-      "note": "Quand on l’a rappelée, c’est lui qui a continué à chercher les personnages. Elle y a perdu son poste, et lui, il espère en gagner un meilleur."
+      "note": "Quand on l’a rappelée, il a continué à chercher les personnages. Elle y a perdu son poste, et lui, il espère en gagner un meilleur."
     },
     {
       "slug": "inquisitor-syllandil",

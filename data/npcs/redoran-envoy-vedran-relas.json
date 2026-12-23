@@ -12,30 +12,29 @@
     "act": "III",
     "location": "Cité impériale, le quartier des délégations étrangères"
   },
-  "summary": "Vedran représente la maison Redoran à la Cité impériale, la capitale de l’Empire. C’est l’une des grandes familles qui dirigent Morrowind, le pays des Elfes noirs. Autrefois, les Dwemers vivaient là-bas, eux aussi. Ce peuple d’ingénieurs a disparu en laissant des ruines et des machines, et Vedran trouve normal que son pays en ait sa part.\n\nAu scénario 8, les personnages cherchent quelqu’un pour les aider à construire un navire volant, et il est l’un des cinq puissants qui se proposent. Il tient toujours parole, et il attend la même chose des autres.",
-  "appearance": "C’est un grand Elfe noir d’âge mûr, sec, avec une vieille brûlure sur la joue. Il porte un manteau de cuir sur une tunique de soie sombre, et une bague avec le dessin de sa Maison. Même assis, il se tient très droit. Il penche un peu la tête pour vous écouter.",
-  "voix": "Il a une voix grave et il prend le temps de finir ses phrases. Il est très poli au début, puis plus simple quand il se sent en confiance. « Je vous remercie de me recevoir. Je peux garder mon manteau ? Il fait toujours froid dans cette ville. »",
+  "summary": "Vedran Relas vient de Morrowind, le pays des Elfes noirs, où un volcan a recouvert de cendre des villes entières et où l’on demande encore conseil à ses ancêtres morts. Il représente à la Cité impériale la maison Redoran, l’une des grandes familles qui dirigent ce pays. Les Dwemers, un peuple d’ingénieurs disparu, vivaient là-bas eux aussi, et Vedran trouve normal que Morrowind ait sa part de leurs machines.\n\nAu scénario 8, les personnages cherchent quelqu’un pour les aider à construire un navire volant, et il est l’un des cinq puissants qui se proposent. En échange, il demande une copie du journal dwemer que le groupe a trouvé, ce que l’Empire interdit. Il tient toujours parole, et il attend la même chose des autres.",
+  "appearance": "C’est un grand Elfe noir d’âge mûr, sec, avec une vieille brûlure sur la joue. Il porte un manteau de cuir sur une tunique de soie sombre, et une bague au dessin de sa Maison. Même assis, il se tient très droit, et il penche un peu la tête pour vous écouter.",
+  "voix": "Il a une voix grave et il prend le temps de finir ses phrases. Il est très cérémonieux au début, puis plus simple quand il se sent en confiance. « Je vous remercie de me recevoir. Je peux garder mon manteau ? Il fait toujours froid dans cette ville. »",
   "personality": [
-    "Fier",
-    "Maître de lui",
-    "Très attaché à la parole donnée"
+    "Fier et maître de lui",
+    "très attaché à la parole donnée"
   ],
   "goals": [
     "Sa Maison a perdu de son importance. Il veut la lui rendre et laisser à sa fille un nom respecté.",
-    "Il ne veut pas que l’Empire garde pour lui tout ce que les Dwemers ont laissé. Il ne veut pas non plus que le Thalmor, le parti des Hauts-Elfes, arrive seul sur la lune.",
-    "À partir du scénario 10, le Thalmor lance un géant de métal contre l’Empire, le Numidium. Quand on l’aura arrêté, Vedran voudrait en rapporter les morceaux en Morrowind."
+    "Il refuse que l’Empire garde pour lui tout ce que les Dwemers ont laissé, et il refuse aussi que le Thalmor, le parti des Hauts-Elfes, arrive seul sur la lune.",
+    "À partir du scénario 10, le Thalmor lance contre l’Empire un géant de métal, le Numidium. Quand on l’aura arrêté, Vedran voudrait en rapporter les morceaux en Morrowind."
   ],
   "secrets": [
     "Ses hommes font déjà sortir de l’Empire des morceaux de machines dwemers, en cachette, par la ville de Cheydinhal. À la douane, ils disent que c’est de la ferraille.",
     "Les anciens de sa Maison lui ont donné une dernière chance. S’il rentre sans rien leur rapporter, il perd sa place. Il l’avoue si on lui demande pourquoi il insiste autant."
   ],
   "useInPlay": [
-    "Il ne ment pas. Quand il ne veut pas répondre, il le dit. En échange de son aide, il veut une copie complète du journal que le groupe a trouvé dans une ruine dwemer. Prévenez les joueurs qu’il va compter les pages.",
+    "Il ne ment pas, et quand il ne veut pas répondre, il le dit. Prévenez les joueurs qu’il comptera les pages du journal qu’on lui donnera.",
     "Le Thalmor achète des morceaux de vieilles machines, et personne ne sait pourquoi. Vedran, lui, y reconnaît des genoux et des coudes. Servez-vous de lui si vos joueurs ne devinent pas qu’on construit un géant.",
     "Au scénario 13, sur la lune, il glisse au bord d’un cratère. Il est trop fier pour prendre la main qu’on lui tend, et il peut en mourir."
   ],
   "hooks": [
-    "S’il manque des pages à sa copie du journal, il les réclame devant tout le monde au scénario 10. Il reste très poli, mais il ne lâche pas.",
+    "S’il manque des pages à sa copie du journal, il les réclame devant tout le monde au scénario 10. Il reste très poli et il ne change pas de sujet tant qu’on ne lui a pas répondu.",
     "Au scénario 15, il faut peut-être que quelqu’un reste sur la lune jusqu’à la fin de sa vie. Si les personnages ont sauvé Vedran au scénario 13, il accepte de le faire à leur place.",
     "S’il est mort au scénario 13, il a lancé sa bague au groupe juste avant. Quelqu’un devra la rapporter à sa fille, en Morrowind."
   ],
@@ -48,7 +47,7 @@
     {
       "slug": "guide-yara-stonepath",
       "relation": "il a entendu parler d’elle",
-      "note": "Yara a guidé le groupe dans la montagne à l’acte II. On a dit beaucoup de bien d’elle à Vedran, et il aimerait l’engager."
+      "note": "Yara a guidé le groupe dans la montagne à l’acte II. On en a dit beaucoup de bien à Vedran, et il aimerait l’engager."
     }
   ],
   "tags": [

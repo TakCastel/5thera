@@ -9,9 +9,7 @@ export default function Page() {
       <h1 className="page-title">Crédits des images</h1>
       <div className="content">
         <p>
-          Des artistes ont peint ou gravé toutes les images de ce site, il y a longtemps. Leurs œuvres sont aujourd’hui dans le
-          domaine public, et nous les avons trouvées sur Wikimedia Commons. Allez voir les originaux, ils sont encore plus
-          beaux en grand.
+          Les peintres et les graveurs de cette liste n’ont jamais entendu parler de Tamriel. Pourtant, en regardant leurs montagnes et leurs prisons, nous avons eu l’impression de reconnaître les lieux de la campagne. Leurs œuvres sont dans le domaine public, ce qui permet à tout le monde de les utiliser. Nous les avons trouvées sur Wikimedia Commons, et chaque lien vous y emmène pour les regarder en grand.
         </p>
       </div>
       <ul className="entry-list">
@@ -26,8 +24,7 @@ export default function Page() {
       </ul>
       <div className="content">
         <p className="mt-10">
-          The Elder Scrolls, Tamriel et Nirn appartiennent à Bethesda Softworks. Des fans ont fait ce site pour le plaisir.
-          Il est gratuit et n’a aucun lien avec Bethesda.
+          The Elder Scrolls, Tamriel et Nirn appartiennent à Bethesda Softworks. Ce site a été fait par des joueurs qui aiment ce monde. Il est gratuit, et Bethesda n’y a pas participé.
         </p>
       </div>
     </BookPage>

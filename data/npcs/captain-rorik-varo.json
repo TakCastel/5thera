@@ -10,9 +10,9 @@
     "act": "I",
     "location": "Fort Brisegrès, bureau du capitaine"
   },
-  "summary": "Varo commande Fort Brisegrès, la vieille prison de montagne où les personnages sont enfermés au début de la campagne. L’Empire a presque oublié cet endroit, et les trente soldats du fort n’ont pas été payés depuis quatre mois. On a ordonné à Varo d’y cacher un prisonnier, Ammar al-Rihad, sans lui expliquer pourquoi, et ça ne lui plaît pas du tout.\n\nAu scénario 1, des soldats hauts-elfes attaquent le fort pour reprendre cet homme. Quand les personnages entrent dans son bureau, Varo est en train de brûler ses papiers, et il commence à comprendre pourquoi ses hommes meurent.",
+  "summary": "Varo commande Fort Brisegrès, la vieille prison de montagne où les personnages sont enfermés au début de la campagne. L’Empire a presque oublié cet endroit, et les trente soldats du fort n’ont pas été payés depuis quatre mois. Un jour, on lui a ordonné d’y cacher un prisonnier, Ammar al-Rihad, et de n’en parler à personne.\n\nAu scénario 1, des soldats hauts-elfes attaquent le fort pour reprendre cet homme. Quand les personnages entrent dans son bureau, Varo est en train de brûler ses papiers. Il entend mourir ses hommes dans la cour, il commence à comprendre pourquoi, et la première personne sur qui il peut crier vient de passer sa porte.",
   "appearance": "C’est un Impérial de plus de cinquante ans, grand et lourd, avec les yeux rougis par la fumée. L’attaque l’a tiré du lit. Il a mis sa cuirasse par-dessus sa chemise de nuit et il a mal fermé les sangles.",
-  "voix": "Il crie avant de réfléchir. Ensuite sa voix retombe, et on entend un homme fatigué. « Qui vous a permis d’entrer ? Non, laissez. Fermez la porte, au moins. »",
+  "voix": "Il crie avant de réfléchir, puis sa voix retombe et on entend un homme fatigué. « Qui vous a permis d’entrer ? Non, laissez. Fermez la porte, au moins. »",
   "personality": [
     "Pratique",
     "Cassant quand il a peur",
@@ -24,7 +24,7 @@
     "Il devra expliquer à ses chefs comment il a perdu le fort. S’il ne croit pas les personnages, il dira que ce sont eux qui ont fait entrer les Hauts-Elfes."
   ],
   "secrets": [
-    "La lettre qui lui ordonne de cacher Ammar est posée sur sa table. Elle est signée du conseiller Daro, un homme puissant à la capitale. Elle prouve que quelqu’un de haut placé connaissait l’affaire et a voulu l’étouffer.",
+    "La lettre qui lui ordonne de cacher Ammar est posée sur sa table. C’est la seule qu’il n’arrive pas à brûler, parce qu’elle prouve qu’il a obéi à un ordre. Elle est signée du conseiller Daro, un homme puissant à la capitale, qui connaissait l’affaire et a voulu l’étouffer.",
     "Il a demandé quatre fois des renforts et on les lui a toujours refusés. Il n’a pas osé le dire à ses hommes."
   ],
   "useInPlay": [
@@ -40,12 +40,12 @@
     {
       "slug": "justiciar-larethil",
       "relation": "elle attaque son fort",
-      "note": "Cette officière haute-elfe tue ses soldats, et il n’a pas assez d’hommes pour lui résister."
+      "note": "Cette officière haute-elfe a tué ses sentinelles avant qu’il soit réveillé, et il n’a pas assez d’hommes pour lui résister."
     },
     {
       "slug": "ammar-al-rihad",
       "relation": "il le garde prisonnier",
-      "note": "Il doit le garder en secret et n’en parler à personne."
+      "note": "Il doit le garder en secret, et il n’a même pas le droit d’écrire son nom sur le registre."
     },
     {
       "slug": "sergeant-dalia-cassia",
@@ -55,7 +55,7 @@
     {
       "slug": "warden-brolin",
       "relation": "il est sous ses ordres",
-      "note": "Brolin garde les cachots. Il est malhonnête et lâche. Varo le sait, mais il n’a personne pour le remplacer."
+      "note": "Brolin garde les cachots. Il se laisse acheter par les prisonniers et Varo le sait, mais il n’a personne pour le remplacer."
     }
   ],
   "tags": [

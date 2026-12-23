@@ -63,7 +63,7 @@ function getProblem(step: StepId, pc: PlayerCharacter): string | null {
     case 'minors':
       return missing(3 - pc.secondarySkills.length, 'mineure')
     case 'story':
-      return pc.background.trim() ? null : 'Écrivez pourquoi votre personnage est en prison, ou prenez le récit proposé.'
+      return pc.background.trim() ? null : 'Racontez l’arrestation de votre personnage, ou prenez le récit proposé.'
     default:
       return null
   }
@@ -202,9 +202,8 @@ export function CharacterCreationWizard() {
       <dialog ref={confirmRef} className="creation-dialog" aria-labelledby="creation-dialog-title">
         <h2 id="creation-dialog-title">Recommencer avec un nouveau personnage ?</h2>
         <p>
-          {pc.name.trim() ? `Cette fiche, au nom de ${pc.name.trim()},` : 'La fiche en cours'} sera effacée et vous ne
-          pourrez pas la récupérer. Si vous voulez la garder, allez d’abord à la dernière étape pour l’imprimer ou la
-          télécharger.
+          {pc.name.trim() ? `Cette fiche, au nom de ${pc.name.trim()},` : 'La fiche en cours'} sera effacée
+          pour de bon. Pour la garder, imprimez-la ou téléchargez-la d’abord à la dernière étape.
         </p>
         <div>
           <Button type="button" variant="secondary" onClick={() => confirmRef.current?.close()}>
@@ -232,9 +231,10 @@ function StepName({ pc, update }: StepProps) {
   return (
     <div className="creation-narrow">
       <StepIntro title="Le nom de votre personnage">
-        Vous allez créer le personnage que vous jouerez du début à la fin de l’histoire. Ça prend un quart d’heure, et
-        vous pourrez revenir en arrière à tout moment. Quand l’histoire commence, votre personnage est en prison.
-        Imaginez un garde qui ouvre son registre et qui lui demande son nom. Qu’est-ce qu’il répond ?
+        Quand l’histoire commence, votre personnage est enfermé à Fort Brisegrès, une prison perdue dans la montagne. Le
+        soir de son arrivée, un garde a ouvert un gros registre, a trempé sa plume et lui a demandé son nom. Qu’est-ce
+        qu’il a répondu ? Commencez par là, et vous découvrirez le reste étape par étape. Comptez un quart d’heure. Vous
+        pourrez revenir en arrière à tout moment.
       </StepIntro>
       <Field label="Nom du personnage">
         <Input value={pc.name} maxLength={60} onChange={(e) => update({ name: e.target.value })} autoComplete="off" />
@@ -265,12 +265,11 @@ function StepRace({ pc, update }: StepProps) {
   return (
     <>
       <StepIntro title="Le peuple de votre personnage">
-        L’histoire se passe en Tamriel, un continent où vivent des humains, des elfes, des hommes-chats et des
-        hommes-lézards. Choisissez le peuple qui vous donne envie. Si on vous propose plusieurs lignées, c’est-à-dire
-        plusieurs familles ou plusieurs régions, prenez-en une. Chaque peuple a aussi un trait, un petit avantage qui
-        vous servira pendant la partie. « Une fois par séance » veut dire une fois par soirée de jeu. En bas de la
-        liste, il y a des peuples très rares. Pour ceux-là, demandez d’abord à votre MJ, le maître du jeu, celui qui
-        raconte l’histoire.
+        L’histoire se passe en Tamriel, un continent où des humains, des elfes, des hommes-chats et des hommes-lézards
+        se croisent sur les mêmes marchés, avec de très vieilles guerres entre eux. Le peuple de votre personnage décide
+        de son pays, de sa réputation chez les autres et de son trait, un petit avantage pour la partie.
+        Si on vous propose plusieurs lignées, c’est-à-dire plusieurs familles ou plusieurs régions, prenez-en une. Le bas
+        de la liste est réservé aux peuples très rares, et il faut en parler d’abord à votre MJ, le maître du jeu.
       </StepIntro>
       <div className="creation-race">
         <div className="md:hidden">
@@ -324,6 +323,12 @@ function StepRace({ pc, update }: StepProps) {
             <div className="creation-panel">
               <h4 className="creation-section-label">Trait : {race.trait.name}</h4>
               <p>{race.trait.rule}</p>
+              <p className="ui-field-help mt-3">
+                Un jet, c’est un dé à vingt faces qu’on lance quand votre personnage peut échouer. On ajoute au résultat son
+                niveau dans la compétence utilisée, de 0 à 4 au début du jeu. Un +4 est donc un gros avantage, et relancer
+                donne une deuxième chance. Une séance est une soirée de jeu, et une scène, un moment de l’histoire. La Santé
+                compte les points de vie.
+              </p>
             </div>
             <p>{race.lore}</p>
           </section>
@@ -349,12 +354,12 @@ function StepSkills({ kind, pc, update }: StepProps & { kind: 'majors' | 'minors
     <>
       <StepIntro title={isMajors ? 'Vos trois compétences majeures' : 'Vos trois compétences mineures'}>
         {isMajors
-          ? 'Quand votre personnage essaie quelque chose de difficile, vous lancez un dé à vingt faces, le d20, et vous ajoutez votre niveau dans la compétence qu’il utilise. Choisissez ici les trois compétences où il est vraiment bon. Il aura +4 dans chacune. Pensez à en prendre au moins une pour vous battre, comme Combat au contact, Archerie ou Destruction.'
-          : 'Choisissez maintenant trois autres compétences, où votre personnage se débrouille. Il aura +2 dans chacune. Si vous n’avez encore ni Défense ni Athlétisme, prenez-en une, elle sert à éviter les coups. Les neuf compétences qui restent seront à 0. Vous pourrez quand même les essayer pendant la partie, sauf la magie : à 0 dans une école, on ne peut pas lancer ses sorts.'}
+          ? 'Sauter d’un toit à l’autre, mentir à un officier, refermer une plaie : pour chaque action difficile, vous lancez le dé à vingt faces, le d20, et vous ajoutez un niveau de compétence. Choisissez ici les trois spécialités de votre personnage. Il aura +4 dans chacune. Prenez-en au moins une pour vous battre, comme Combat au contact, Archerie ou Destruction.'
+          : 'Votre personnage a aussi appris d’autres choses en chemin. Choisissez trois compétences de plus, il aura +2 dans chacune. S’il n’a encore ni Défense ni Athlétisme, prenez l’une des deux, car elles servent à éviter les coups. Les neuf dernières resteront à 0. Il pourra les tenter quand même, sauf les cinq écoles de magie : à 0, leurs sorts lui sont interdits.'}
       </StepIntro>
       <p className="creation-count" role="status">
         <b>{chosen.length} sur 3</b>
-        {full ? '. Si vous voulez en changer, décochez-en une d’abord.' : null}
+        {full ? '. Pour en changer, décochez-en une d’abord.' : null}
       </p>
 
       {cls ? (
@@ -363,7 +368,7 @@ function StepSkills({ kind, pc, update }: StepProps & { kind: 'majors' | 'minors
           <p className="mb-3">{cls.description}</p>
           <Field
             label="Changer le nom de la classe"
-            help="La classe résume ce que votre personnage sait faire. L’outil la trouve à partir de vos six compétences. Si le nom ne vous plaît pas, écrivez le vôtre ici."
+            help="La classe est le métier de votre personnage, déduit de ses six compétences. Si ce nom ne lui va pas, écrivez le vôtre ici."
           >
             <Input
               value={pc.customClassName}
@@ -412,8 +417,8 @@ function StaleStory({ pc, onReplace }: { pc: PlayerCharacter; onReplace: () => v
   return (
     <div className="creation-warning" role="alert">
       <p>
-        Vous avez changé votre personnage depuis que ce récit a été écrit.{' '}
-        {edited ? 'Vous pouvez prendre un nouveau récit, mais ce que vous avez écrit vous-même sera effacé.' : 'Le texte ne correspond plus à vos choix.'}
+        Votre personnage a changé depuis que ce récit a été écrit.{' '}
+        {edited ? 'Un nouveau récit est prêt, mais il effacera votre propre texte.' : 'Le texte ne correspond plus à vos choix.'}
       </p>
       <Button type="button" variant="secondary" onClick={onReplace}>
         Prendre le nouveau récit
@@ -432,10 +437,10 @@ function StepStory({ pc, update }: StepProps) {
   return (
     <div className="creation-narrow">
       <StepIntro title="Pourquoi votre personnage est en prison">
-        Au début de la campagne, tous les personnages sont enfermés dans un vieux fort de montagne. Il se trouve à la
-        frontière entre deux pays, Cyrodiil, au centre de l’Empire, et Lenclume, le pays des Rougegardes. Racontez en
-        quelques phrases ce que le vôtre a fait avant et comment on l’a arrêté. Il est peut-être coupable, ou alors
-        c’est une erreur. À vous de choisir.
+        Fort Brisegrès garde un col oublié entre Cyrodiil, la province au centre de l’Empire, et Lenclume, le pays des
+        Rougegardes. L’Empire y envoie les prisonniers qui l’encombrent, et votre personnage en fait partie. Racontez en
+        quelques phrases son origine et son arrestation. Il est peut-être coupable, ou bien le vrai coupable dort
+        tranquille chez lui. Vous pouvez le dire aux autres joueurs, ou attendre qu’ils lui posent la question.
       </StepIntro>
 
       <StaleStory pc={pc} onReplace={() => update(freshStory(pc))} />
@@ -445,15 +450,15 @@ function StepStory({ pc, update }: StepProps) {
       </Field>
       {pc.background.trim() ? null : (
         <div className="creation-panel mb-8">
-          <h3 className="creation-section-label">Une histoire toute prête si vous n’avez pas d’idée</h3>
-          <p className="mb-4">{suggestion}</p>
+          <h3 className="creation-section-label">Une histoire toute prête, tirée de vos choix</h3>
+          <p className="mb-4 whitespace-pre-line">{suggestion}</p>
           <Button type="button" variant="secondary" onClick={() => update(freshStory(pc))}>
             Prendre ce récit
           </Button>
         </div>
       )}
 
-      <Field label="Savoir" help="C’est un sujet que votre personnage connaît très bien, grâce à son métier ou à sa famille. Quand ce sujet servira pendant la partie, vous ajouterez +4 à votre jet. Choisissez dans la liste ou inventez le vôtre. Si vous voyez « Dwemers », c’est un peuple disparu qui construisait des machines.">
+      <Field label="Savoir" help="C’est le domaine d’expert de votre personnage, appris dans son métier, dans sa famille ou grâce à de mauvaises fréquentations. Il ajoute +4 aux jets sur ce sujet. Choisissez dans la liste ou inventez le vôtre. Les Dwemers, en tête de liste, sont un peuple disparu de bâtisseurs de machines.">
         <Input
           list="creation-savoirs"
           value={pc.savoir}
@@ -467,7 +472,7 @@ function StepStory({ pc, update }: StepProps) {
           <option key={s} value={s} />
         ))}
       </datalist>
-      <Field label="But" help="S’il sort de prison, qu’est-ce que votre personnage fera en premier ?">
+      <Field label="But" help="Si la porte de sa cellule s’ouvrait ce soir, où est-ce que votre personnage irait en premier ?">
         <Input
           value={pc.goal}
           maxLength={200}
@@ -475,7 +480,7 @@ function StepStory({ pc, update }: StepProps) {
           onChange={(e) => update({ goal: e.target.value })}
         />
       </Field>
-      <Field label="Peur" help="Qu’est-ce qui fait vraiment peur à votre personnage ? Le MJ, la personne qui raconte l’histoire, pourra s’en servir.">
+      <Field label="Peur" help="Qu’est-ce qui empêche votre personnage de dormir ? Le MJ lira cette ligne et pourra s’en servir pendant la partie.">
         <Input
           value={pc.fear}
           maxLength={200}
@@ -483,7 +488,7 @@ function StepStory({ pc, update }: StepProps) {
           onChange={(e) => update({ fear: e.target.value })}
         />
       </Field>
-      <Field label="Lien avec un autre personnage joueur" help="Votre personnage connaît peut-être déjà quelqu’un dans le groupe. Mettez-vous d’accord avec l’autre joueur. Si vous ne savez pas encore, laissez vide.">
+      <Field label="Lien avec un autre personnage joueur" help="Dans une prison, on se parle à travers les murs, et votre personnage connaît peut-être déjà quelqu’un du groupe. Mettez-vous d’accord avec l’autre joueur, ou laissez la ligne vide pour l’instant.">
         <Input
           value={pc.bond}
           maxLength={200}
@@ -503,11 +508,12 @@ function StepGear({ pc, update }: StepProps) {
 
   return (
     <div className="creation-narrow">
-      <StepIntro title="Ce que les gardes vous ont pris">
-        Votre personnage commence l’histoire les poches vides. Quand il est arrivé en prison, les gardes lui ont pris
-        une arme, un objet utile et un souvenir. Tout est rangé quelque part dans le fort, et il pourra essayer d’aller
-        le chercher. Écrivez ici ce que c’était. S’il portait une armure ou un bouclier, notez-les avec l’objet utile. Une armure légère retire 1 dégât à chaque
-        coup reçu. Une armure lourde en retire 2, mais elle fait du bruit et elle empêche d’esquiver.
+      <StepIntro title="Vos affaires confisquées">
+        Votre personnage commence l’histoire les poches vides. Le soir de son arrivée, les gardes lui ont fait poser sur
+        une table son arme, un objet utile et un souvenir, et ils ont tout emporté. Ses affaires sont encore quelque
+        part dans le fort, et il pourra essayer de les reprendre. Faites-en la liste ici. S’il portait une armure ou un
+        bouclier, notez-les avec l’objet utile. Une armure légère retire 1 dégât à chaque coup reçu. Une
+        armure lourde en retire 2, mais elle fait du bruit et elle empêche d’esquiver.
       </StepIntro>
       <Field label="Une arme">
         <Input
@@ -538,7 +544,7 @@ function StepGear({ pc, update }: StepProps) {
           onChange={(e) => set({ item: e.target.value })}
         />
       </Field>
-      <Field label="Un souvenir" help="C’est un objet qui ne vaut pas d’argent, mais votre personnage y tient beaucoup.">
+      <Field label="Un souvenir" help="Un objet sans valeur, pour lequel votre personnage prendrait des risques.">
         <Input
           value={confiscated.keepsake}
           maxLength={100}
@@ -630,9 +636,9 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
     <>
       <div className="creation-sheet-head">
         <StepIntro title="Votre fiche de personnage">
-          Et voilà, votre personnage est prêt. Imprimez sa fiche ou téléchargez-la, et apportez-la le jour de la partie.
-          Elle reste aussi enregistrée dans ce navigateur, sur cet appareil. Vous pourrez donc revenir la modifier
-          entre deux séances.
+          Votre personnage est prêt, et il attend derrière sa grille que la partie commence. Imprimez sa fiche ou
+          téléchargez-la, et apportez-la ce soir-là. Elle reste aussi enregistrée dans ce navigateur, sur cet appareil,
+          et vous pourrez revenir la modifier entre deux séances.
         </StepIntro>
         <div className="creation-choices">
           <Button type="button" onClick={handlePrint}>
@@ -643,13 +649,13 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
           </Button>
         </div>
         {exportError ? (
-          <p role="alert">L’image n’a pas pu être créée. Vous pouvez cliquer sur « Imprimer », puis choisir « Enregistrer en PDF ».</p>
+          <p role="alert">La création de l’image a échoué. Cliquez plutôt sur « Imprimer », puis choisissez « Enregistrer en PDF ».</p>
         ) : null}
       </div>
 
       {isStoryStale(pc) ? (
         <div className="creation-warning" role="alert">
-          <p>Vous avez changé votre personnage, et son histoire ne correspond plus à vos choix.</p>
+          <p>Votre personnage a changé, et son histoire ne correspond plus à vos choix.</p>
           <Button type="button" variant="secondary" onClick={goToStory}>
             Revoir son histoire
           </Button>
@@ -693,8 +699,8 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
           <details>
             <summary>Équipement porté</summary>
             <p className="ui-field-help mb-3">
-              Laissez tout vide au début de l’histoire, puisque les gardes ont pris vos affaires. Vous remplirez ces
-              lignes quand votre personnage retrouvera une arme ou une armure.
+              Au début de l’histoire, laissez ces lignes vides, car vos affaires sont confisquées. Remplissez-les dès que
+              votre personnage récupère une arme ou une armure.
             </p>
             {EQUIPMENT_SLOTS.map((slot) => (
               <Field key={slot.id} label={slot.name}>
@@ -751,8 +757,8 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
           <details>
             <summary>Sorts</summary>
             <p className="ui-field-help mb-3">
-              Votre personnage connaît tous les sorts mineurs et majeurs des écoles où il a au moins +1. Vous n’êtes pas
-              obligé de les noter. Écrivez seulement ceux que vous voulez retrouver vite, ou ceux que vous inventez.
+              Votre personnage connaît tous les sorts mineurs et majeurs des écoles où il a au moins +1. Notez
+              seulement vos préférés, ou vos propres inventions.
             </p>
             {pc.spells.map((spell, i) => (
               <div key={i} className="creation-row">
@@ -780,10 +786,9 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
           <details>
             <summary>Progression</summary>
             <p className="ui-field-help mb-3">
-              Votre personnage devient plus fort au fil de la campagne. À la fin de chaque scénario, choisissez une
-              compétence qui lui a servi dans un moment important et ajoutez-lui +1. La campagne est découpée en quatre
-              actes. À la fin de chaque acte, vous ajoutez encore +1 à une compétence. Il y a un maximum à ne pas
-              dépasser : 5 pendant l’acte I, 6 pendant l’acte II, 8 pendant l’acte III et 10 pendant l’acte IV.
+              Votre personnage progresse avec l’expérience. À la fin de chaque scénario, choisissez une compétence qui
+              lui a servi dans un moment important et ajoutez-lui +1. La campagne compte quatre actes, et
+              chaque fin d’acte rapporte encore +1 dans une compétence. Le maximum augmente avec les actes : 5 pendant l’acte I, 6 pendant l’acte II, 8 pendant l’acte III et 10 pendant l’acte IV.
             </p>
             {SKILLS.map((s) => {
               const gained = pc.progress[s.id] ?? 0

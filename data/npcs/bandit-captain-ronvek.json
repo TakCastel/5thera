@@ -11,8 +11,8 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes"
   },
-  "summary": "Ronvek est le chef d’une petite bande de pillards. Il a passé dix ans dans la Légion, l’armée de l’Empire, et il en est parti le jour où on a cessé de le payer. Au scénario 5, il vient chaque nuit avec quatre hommes piller un hameau, Val-aux-Gerbes, parce qu’on le paie pour y trouver un coffret de vieilles pièces de machines.\n\nIl avait interdit à ses hommes de tuer. Mais l’un d’eux, Skerr, a étranglé un couple de paysans dans leur lit, les Orsel. Ronvek a honte, et il n’a pourtant rien dit à Skerr, parce qu’il a peur de lui.",
-  "appearance": "C’est un Nordique large d’épaules, proche de la cinquantaine, avec une barbe blonde qui grisonne. La nuit, il se met de la cendre sur la figure pour qu’on le prenne pour un draugr, un mort-vivant des vieux tombeaux. Quand il l’enlève, on voit surtout un homme fatigué.",
+  "summary": "Ronvek est le chef d’une petite bande de pillards. Il a passé dix ans dans la Légion, l’armée de l’Empire, et il en est parti le jour où elle a cessé de le payer. Au scénario 5, il vient chaque nuit avec quatre hommes piller un hameau, Val-aux-Gerbes, parce qu’on lui a promis de l’argent s’il y trouvait un coffret de vieilles pièces de machines.\n\nIl avait interdit à ses hommes de tuer. Mais l’un d’eux, Skerr, a étranglé un couple de paysans dans leur lit, les Orsel. Ronvek n’a rien osé dire à Skerr, parce qu’il a peur de lui, et il revient quand même chaque nuit chercher le coffret.",
+  "appearance": "C’est un Nordique large d’épaules, proche de la cinquantaine, avec une barbe blonde qui grisonne. La nuit, il se met de la cendre sur la figure pour qu’on le prenne pour un draugr, un de ces morts-vivants qui gardent les vieux tombeaux de son pays. Quand il l’enlève, on voit un homme fatigué.",
   "voix": "Il donne des ordres courts, à voix basse, et il se répète quand il est inquiet. « On prend le coffret et on s’en va. J’ai dit on s’en va. » Si on discute avec lui, il parle franchement et il ne se cherche pas d’excuses.",
   "personality": [
     "Froid et pratique",
@@ -20,18 +20,19 @@
     "Prompt à s’enfuir quand ça tourne mal"
   ],
   "goals": [
-    "Il veut être payé, parce qu’il doit de l’argent à ses hommes.",
+    "Il veut être payé, parce qu’il doit de l’argent à ses hommes et que Skerr commence à le réclamer.",
     "Pour ça, il doit rapporter le coffret intact. Il a déjà fouillé plusieurs maisons et il ne l’a toujours pas trouvé.",
     "Il ne veut pas être pendu pour des meurtres que Skerr a commis."
   ],
   "secrets": [
-    "L’homme qui le paie travaille pour Vaelor, un espion du Thalmor, le parti qui gouverne les Hauts-Elfes. Il l’attend la nuit près d’une vieille pierre, la borne sept, sur le chemin des mines. Les personnages cherchent justement cette borne, parce que le chemin de l’Airain creux part de là. L’Airain creux, c’est la ruine où ils veulent aller.",
-    "Ronvek garde sur lui le billet de cet homme. On y voit un cachet avec trois plumes autour d’un œil, la marque secrète du Thalmor, et le chemin de la ruine. Au dos, Ronvek a noté des mots qu’il a entendus sans les comprendre, « tablette » et « vaisseau éthernautique ». C’est ce que le Thalmor cherche là-bas.",
-    "C’est lui qui a inventé l’histoire des draugr. Il pensait que les gens resteraient enfermés chez eux et que personne ne serait blessé."
+    "L’homme qui le paie travaille pour Vaelor, un espion du Thalmor, le parti qui gouverne les Hauts-Elfes. Il l’attend la nuit près d’une vieille pierre, la borne sept, sur le chemin des mines. Les personnages cherchent justement cette borne, parce que le chemin de l’Airain creux, la ruine où ils veulent aller, part de là.",
+    "Ronvek garde sur lui le billet de cet homme. On y voit le chemin de la ruine et un cachet avec trois plumes autour d’un œil, la marque secrète du Thalmor. Au dos, Ronvek a noté des mots qu’il a entendus sans les comprendre, « tablette » et « vaisseau éthernautique ». C’est ce que le Thalmor cherche là-bas.",
+    "Il a inventé lui-même l’histoire des draugr. Il pensait que les gens resteraient enfermés chez eux et que personne ne serait blessé."
   ],
   "useInPlay": [
     "Au scénario 5, les personnages le rencontrent s’ils défendent le hameau. Ils peuvent se battre, ou lui parler avec un jet de Discours DD 13. S’ils accusent Skerr du meurtre devant lui, ils ont +2.",
-    "S’ils acceptent de le laisser partir, il leur livre Skerr et il leur donne le billet."
+    "S’ils acceptent de le laisser partir, il leur livre Skerr et il leur donne le billet.",
+    "Jouez-le comme un homme qui cherche une façon de s’arrêter. Il écoute la première offre des personnages et il jette un coup d’œil à Skerr avant de répondre."
   ],
   "hooks": [
     "S’il s’échappe sans avoir été payé, vous pouvez le faire revenir plus tard. À vous de voir s’il cherche du travail auprès du groupe ou s’il veut se venger."
@@ -40,17 +41,17 @@
     {
       "slug": "fence-lysa-venn",
       "relation": "il lui vend ce qu’il vole",
-      "note": "Lysa rachète des objets volés dans la grande ville. Elle paie mal, mais elle paie toujours."
+      "note": "Lysa rachète des objets volés dans la grande ville. Elle paie mal, mais elle a toujours payé, et il ne peut pas en dire autant de l’armée."
     },
     {
       "slug": "farmer-hadrin-sel",
       "relation": "il cherche son coffret",
-      "note": "C’est Odran, un fermier du hameau, qui a le coffret. Ronvek ne savait pas dans quelle maison il était, et il a commencé par les voisins, les Orsel. C’est pour ça qu’ils sont morts."
+      "note": "C’est Odran, un fermier du hameau, qui a le coffret. Ronvek ne savait pas dans quelle maison chercher, et il a commencé par celle des voisins, les Orsel."
     },
     {
       "slug": "elder-mira-tilsen",
       "relation": "il pille son hameau",
-      "note": "Mira est la doyenne de Val-aux-Gerbes. Ronvek a laissé leur grain aux habitants, et il se dit que ça rend les choses moins graves."
+      "note": "Mira est la doyenne de Val-aux-Gerbes. Ronvek a laissé leur grain aux habitants pour qu’ils passent l’hiver, et il le rappellera si on le traite d’assassin."
     }
   ],
   "stats": {
