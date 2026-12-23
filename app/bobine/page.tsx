@@ -36,6 +36,12 @@ export default function Page() {
           </p>
         </div>
         <ul className="mb-10 divide-y divide-ui-gold/15 border-y border-ui-gold/15">
+          <li>
+            <Link href="/bobine/trailer" className="block py-4">
+              <span className="block font-semibold">The trailer</span>
+              <span className="block text-sm text-ui-muted">Pictures, movement, voices, and music, ready to make</span>
+            </Link>
+          </li>
           {episodes.map((e) => (
             <li key={e.id}>
               <Link href={`/bobine/${e.id}`} className="block py-4">
