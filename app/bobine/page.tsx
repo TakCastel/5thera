@@ -35,10 +35,10 @@ export default function Page() {
             A series in fifteen episodes. Under each shot of the script is a complete prompt, ready to paste into a video AI. It already contains the look of the series, the physical description of the characters, and the lines spoken in the shot.
           </p>
         </div>
-        <ul className="entry-list !mb-10">
+        <ul className="mb-10 divide-y divide-ui-gold/15 border-y border-ui-gold/15">
           {episodes.map((e) => (
             <li key={e.id}>
-              <Link href={`/bobine/${e.id}`}>
+              <Link href={`/bobine/${e.id}`} className="block py-4">
                 <span className="block font-semibold">{e.titre}</span>
                 <span className="block text-sm text-ui-muted">{e.scenes} scenes, {e.plans} shots</span>
               </Link>
@@ -46,7 +46,7 @@ export default function Page() {
           ))}
           {ilYAUnFilm ? (
             <li>
-              <Link href="/bobine/film">
+              <Link href="/bobine/film" className="block py-4">
                 <span className="block font-semibold">The film</span>
                 <span className="block text-sm text-ui-muted">The same story, shorter, in a single film</span>
               </Link>
