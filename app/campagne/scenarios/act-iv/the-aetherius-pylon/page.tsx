@@ -18,7 +18,7 @@ export default function Page() {
     <ScenarioPage id="act-iv/the-aetherius-pylon">
       <BookSection title="L’essentiel">
         <p>
-          C’est la grande bataille de la campagne, et elle se passe sur la lune. Un géant de métal, le Numidium, marche sur l’Empire et écrase les villes sur son passage. Une seule chose peut l’arrêter, une très vieille machine appelée le Pylône d’Aetherius. Elle est cachée sous le sol de Masser, la grande lune rouge.
+          On y est. Tout ce que les joueurs ont vécu depuis leur cellule les a menés au fond de ce puits, sur la lune, pour la grande bataille de la campagne. En bas, chez eux, un géant de métal, le Numidium, marche sur l’Empire et écrase les villes sur son passage. Une seule chose peut l’arrêter, une très vieille machine appelée le Pylône d’Aetherius. Elle est cachée ici, sous le sol de Masser, la grande lune rouge.
         </p>
         <p>
           Les personnages ont fait le voyage dans un vaisseau volant. Ils viennent d’ouvrir la porte d’un puits très profond, et le Pylône dort tout au fond. Pour le réveiller, il faut une clé, et ils l’ont déjà : c’est un petit cristal bleu qu’ils ont trouvé dans une ruine, au scénario 6. Dans toute la campagne, on l’appelle « le fragment ».

@@ -13,7 +13,7 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Dans un jeu de rôle, chaque joueur a son personnage à lui. Cette page vous aide à inventer le vôtre et à remplir sa fiche, la feuille où l’on note tout ce qu’il sait faire.
+          Qui étiez-vous avant la prison ? Une voleuse qui a choisi la mauvaise maison, un soldat qui a dit non à son capitaine, un vieux mage qui a posé une question de trop ? Cette page vous aide à inventer votre personnage et à remplir sa fiche, la feuille où l’on note tout ce qu’il sait faire.
         </p>
         <p>
           Il faut à peu près un quart d’heure. Si vous créez vos personnages tous ensemble autour de la table, comptez plutôt une demi-heure. C’est la meilleure façon de faire, parce qu’on se donne des idées et qu’on rigole.

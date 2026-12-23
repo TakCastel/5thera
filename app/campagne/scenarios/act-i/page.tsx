@@ -31,7 +31,7 @@ export default function Page() {
 
       <BookSection title="L’essentiel">
         <p>
-          Au début de la campagne, les personnages sont en prison. Une nuit, des soldats hauts-elfes attaquent le fort où on les a enfermés et tuent tous ceux qu’ils croisent. Nos prisonniers profitent du chaos pour s’évader. Ils courent toute la nuit dans la montagne, et au matin ils trouvent un village où se cacher.
+          Tout commence par une nuit de pluie. Les personnages sont en prison quand des soldats hauts-elfes attaquent le fort et tuent tous ceux qu’ils croisent. Nos prisonniers profitent du chaos pour s’évader. Ils courent toute la nuit dans la montagne, et au matin, ils suivent une odeur de pain chaud jusqu’à un village où se cacher.
         </p>
         <p>
           L’acte I raconte cette nuit et la matinée qui suit. Il se joue en trois scénarios : l’évasion, la fuite dans la montagne, puis le village.

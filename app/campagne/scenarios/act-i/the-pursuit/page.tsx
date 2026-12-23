@@ -18,7 +18,7 @@ export default function Page() {
     <ScenarioPage id="act-i/the-pursuit">
       <BookSection title="L’essentiel">
         <p>
-          Les personnages viennent de s’évader d’une prison de montagne, Fort Brisegrès. Des soldats hauts-elfes ont attaqué le fort cette nuit, avec l’ordre de ne laisser aucun témoin. Ils descendent maintenant la montagne derrière les évadés.
+          Cette séance est une longue course dans la nuit. Les personnages viennent de s’évader de Fort Brisegrès, une prison de montagne. Des soldats hauts-elfes ont attaqué le fort avec l’ordre de ne laisser aucun témoin, et leurs torches descendent maintenant la pente derrière les évadés.
         </p>
         <p>
           Il reste quatre heures de nuit. En bas, il y a la frontière d’un autre pays, Lenclume, où les Hauts-Elfes sont détestés. Les soldats peuvent s’y glisser dans le noir, mais ils devront faire demi-tour au lever du soleil. Le groupe doit donc leur échapper jusqu’au matin, puis marcher jusqu’à Puits-Maigre, le premier village de l’autre côté.

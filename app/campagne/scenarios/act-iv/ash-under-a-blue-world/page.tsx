@@ -18,7 +18,7 @@ export default function Page() {
     <ScenarioPage id="act-iv/ash-under-a-blue-world">
       <BookSection title="L’essentiel">
         <p>
-          Les personnages viennent d’atterrir sur la lune, à bord d’un vieux navire volant. Leur monde a deux lunes, et ils sont sur la plus grande, Masser, qui est toute rouge.
+          Personne n’a marché ici depuis des siècles. Les personnages viennent de se poser sur Masser, la plus grande des deux lunes de leur monde, à bord d’un vieux navire volant. Dehors, tout est rouge, et on n’entend rien.
         </p>
         <p>
           Ils sont venus y chercher une machine très ancienne, le Pylône d’Aetherius. En bas, chez eux, un géant de métal appelé le Numidium écrase tout sur son passage, et elle seule peut l’arrêter. Mais elle est éteinte depuis des siècles, et il faut la réveiller avant demain.

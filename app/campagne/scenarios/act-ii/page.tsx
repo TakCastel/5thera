@@ -31,6 +31,9 @@ export default function Page() {
 
       <BookSection title="L’essentiel">
         <p>
+          Une carte au trésor, une ruine sous la montagne et des ennemis qui veulent y arriver les premiers. Cet acte est une course, même quand les personnages sont assis à l’auberge.
+        </p>
+        <p>
           À l’acte I, les personnages se sont évadés de prison pendant une attaque. Ils en sont sortis avec une carte volée aux Hauts-Elfes. Elle mène à une vieille ruine, l’Airain creux, mais elle est pleine de signes qu’ils ne comprennent pas.
         </p>
         <p>

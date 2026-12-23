@@ -18,7 +18,7 @@ export default function Page() {
     <ScenarioPage id="act-i/the-refuge">
       <BookSection title="L’essentiel">
         <p>
-          Les personnages se sont évadés de prison et ils ont couru toute la nuit dans la montagne. Au matin, ils arrivent enfin à Puits-Maigre, un petit village avec un puits et une auberge, le Seau percé. Ils vont pouvoir manger, se faire soigner et trouver des armes.
+          Après la nuit, le pain chaud. Les personnages ont couru jusqu’au matin, et ils arrivent enfin à Puits-Maigre, un petit village avec un puits et une auberge, le Seau percé. On va les nourrir, les soigner et leur trouver des armes. Pour la première fois depuis longtemps, quelqu’un va leur demander comment ils vont.
         </p>
         <p>
           Leurs ennemis tiennent énormément à une carte que personne dans le groupe ne sait lire. Au village, quelqu’un va leur donner le nom de deux personnes qui savent la lire, et qui habitent deux villes différentes. À la fin de la séance, les joueurs choisissent une des deux villes et partent en voyage.

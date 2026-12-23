@@ -31,6 +31,9 @@ export default function Page() {
 
       <BookSection title="L’essentiel">
         <p>
+          Cet acte commence dans les couloirs d’un palais et finit au-dessus des nuages. Entre les deux, les personnages vont devenir constructeurs de navire.
+        </p>
+        <p>
           Les personnages arrivent à la Cité impériale, la capitale de l’Empire. Dans une ruine, ils ont trouvé les plans d’un navire capable de voler jusqu’à Masser, la plus grande des deux lunes. Ils savent que leurs ennemis, les Hauts-Elfes du Thalmor, veulent y aller aussi. Ils ne savent pas encore pourquoi.
         </p>
         <p>

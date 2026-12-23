@@ -15,7 +15,7 @@ export default async function Page() {
         art="personnages"
         eyebrow="Maître du jeu"
         title="Les PNJ"
-        subtitle="Ce qu’ils veulent, ce qu’ils cachent, et comment ils parlent."
+        subtitle="Une contrebandière qui ne dit jamais « je », un mercenaire trop poli, un forgeron qui cache des lances sous son charbon. Voici tous les gens que vous allez jouer."
       />
       <div className="content">
         <p>

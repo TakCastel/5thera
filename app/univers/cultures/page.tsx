@@ -140,7 +140,7 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Dix grands peuples vivent à Tamriel, le continent où se passe la campagne. Votre personnage appartient à l’un d’eux. Cette page explique comment chacun vit, et ce que les autres pensent de lui.
+          Au marché d’une grande ville, un homme-chat vous vend un tapis, une femme-lézard marchande le prix du poisson, et derrière vous, un vieil elfe se plaint que c’était mieux il y a trois cents ans. Il y était. Dix grands peuples vivent à Tamriel, le continent où se passe la campagne, et votre personnage appartient à l’un d’eux. Voici comment chacun vit, et ce que les autres en pensent.
         </p>
         <p>
           Rien ne vous oblige à suivre le modèle. Vous pouvez très bien jouer un Haut-Elfe timide ou un Nordique frileux. Mais c’est bien de savoir à quoi les gens s’attendent quand ils le voient arriver.

@@ -13,7 +13,7 @@ export default function Page() {
         art="univers"
         eyebrow="Pour les joueurs et le MJ"
         title="L’univers"
-        subtitle="Le monde où vit votre personnage, expliqué à quelqu’un qui n’y a jamais mis les pieds."
+        subtitle="Deux lunes dans le ciel, des dieux qui répondent parfois quand on les prie, et des ruines où plus personne n’ose descendre."
       />
 
       <BookSection>

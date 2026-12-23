@@ -12,7 +12,7 @@ export default function Page() {
         art="act-ii"
         eyebrow="Maître du jeu"
         title="Les scénarios"
-        subtitle="L’histoire est coupée en quinze parties, à jouer dans l’ordre."
+        subtitle="Quinze soirées pour aller d’une cellule humide jusqu’à la lune rouge."
       />
       <div className="content mb-12">
         <p>

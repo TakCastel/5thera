@@ -17,6 +17,9 @@ export default function Page() {
     <ScenarioPage id="act-iii/the-weight-of-thrones">
       <BookSection title="L’essentiel">
         <p>
+          Comment fait-on pour demander à quelqu’un de vous payer un voyage sur la lune ? C’est toute la question de cette séance.
+        </p>
+        <p>
           Les personnages arrivent à la Cité impériale, la capitale de l’Empire. Dans leurs sacs, ils ont les plans d’un navire volant. Ils veulent s’en servir pour aller sur Masser, la grande lune rouge, avant leurs ennemis. Mais un navire pareil coûte une fortune, et il faut des ouvriers et un endroit pour le construire. Ils n’ont rien de tout ça.
         </p>
         <p>

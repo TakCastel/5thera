@@ -175,7 +175,7 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Cette page raconte le passé de Tamriel, le continent où se passe la campagne. Vous n’avez pas besoin de l’apprendre pour jouer. Lisez-la si vous êtes curieux, ou si vous voulez savoir ce qui est arrivé au peuple de votre personnage.
+          Ici, un peuple entier a disparu en un après-midi. Un empereur est devenu un dieu. Et un dragon a déjà failli manger le monde. Cette page raconte tout ça, depuis le début. Vous n’avez pas besoin de l’apprendre pour jouer, mais votre personnage a grandi avec ces histoires.
         </p>
         <p>
           À Tamriel, on ne compte pas les années depuis une seule date. On compte par ères. Quand un événement énorme bouleverse tout le continent, on dit qu’une nouvelle ère commence et on repart de zéro. Il y en a eu quatre, plus une très longue période avant la première, qu’on appelle l’Ère mérethique.

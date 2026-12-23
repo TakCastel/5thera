@@ -18,6 +18,9 @@ export default function Page() {
     <ScenarioPage id="act-iii/storm-over-cyrodiil">
       <BookSection title="L’essentiel">
         <p>
+          Cette séance commence comme des vacances au bord de la mer. Laissez les joueurs en profiter. Qu’ils mangent, qu’ils se promènent, qu’ils apprennent les prénoms des gens. Le quatrième matin, ils auront une ville à défendre.
+        </p>
+        <p>
           Les personnages font construire un navire volant pour aller sur la lune. Pour qu’il vole, il leur faut une grosse pierre d’éthérium, un cristal bleu très rare et plein d’énergie. Il y en a une à Anvil, un port de l’ouest, enfermée dans un entrepôt de la douane. Ils sont donc venus la chercher.
         </p>
         <p>

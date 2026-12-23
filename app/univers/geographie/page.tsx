@@ -13,7 +13,7 @@ export default function Page() {
 
       <BookSection>
         <p>
-          La campagne se passe sur un continent qui s’appelle Tamriel. Il est divisé en neuf provinces, et chacune est le pays d’un peuple. Cette page vous les présente une par une. Elle peut vous aider à choisir où votre personnage est né.
+          Au nord, on marche dans la neige. À l’ouest, dans le sable. Et au sud-ouest, il y a une forêt où les habitants n’ont pas le droit de couper un seul arbre. Tout ça, c’est Tamriel, le continent où se passe la campagne. Il est divisé en neuf provinces, et chacune est le pays d’un peuple. Lisez cette page comme on regarde une carte avant un voyage, et choisissez où votre personnage est né.
         </p>
         <p>
           Pour vous repérer, imaginez une roue. Au milieu, il y a Cyrodiil, la province des Impériaux. Les autres sont autour. Quand on veut traverser le continent, on passe presque toujours par Cyrodiil, et c’est pour ça qu’on s’est tellement battu pour l’avoir.

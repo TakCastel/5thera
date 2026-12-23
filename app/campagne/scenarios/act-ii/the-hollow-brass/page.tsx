@@ -18,7 +18,7 @@ export default function Page() {
     <ScenarioPage id="act-ii/the-hollow-brass">
       <BookSection title="L’essentiel">
         <p>
-          Ce scénario se passe dans un donjon. C’est une ruine enterrée sous une montagne, et on l’appelle l’Airain creux. Elle a été construite par les Dwemers, un peuple d’ingénieurs qui a disparu il y a des milliers d’années. Leurs machines marchent encore toutes seules.
+          Voici le grand donjon de la campagne, et il n’est pas tout à fait mort. C’est une ruine enterrée sous une montagne, qu’on appelle l’Airain creux. Elle a été construite par les Dwemers, un peuple d’ingénieurs qui a disparu il y a des milliers d’années. Les lampes s’allument encore quand on entre, les machines font toujours leur ronde, et les murs fredonnent.
         </p>
         <p>
           Les personnages doivent aller jusqu’à la dernière salle. Ils y trouveront trois choses : une tablette de métal avec les plans d’un navire, le journal des gens qui le construisaient, et un petit cristal bleu.

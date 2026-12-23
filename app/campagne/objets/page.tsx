@@ -16,7 +16,7 @@ export default function Page() {
         art="objets"
         eyebrow="Réservé au maître du jeu"
         title="Objets et artefacts"
-        subtitle="Des papiers volés, des pierres qui chantent et deux navires qui volent."
+        subtitle="Une carte recopiée en cachette, un cristal qui chante dans le noir, un navire qui attend son équipage depuis des milliers d’années."
       />
 
       <BookSection title="L’essentiel">

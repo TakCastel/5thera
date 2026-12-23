@@ -18,7 +18,7 @@ export default function Page() {
     <ScenarioPage id="act-iii/course-to-the-stars">
       <BookSection title="L’essentiel">
         <p>
-          Ce soir, les personnages s’envolent pour la lune. Ils ont un navire volant, l’Espoir de Cyrodiil, que leurs alliés viennent de finir de réparer. Il doit les emmener sur Masser, la plus grande des deux lunes, celle qui est rouge.
+          Ce soir, on s’envole pour la lune. Les personnages embarquent sur l’Espoir de Cyrodiil, un vieux navire volant que leurs alliés viennent de finir de réparer. Il doit les emmener sur Masser, la plus grande des deux lunes, celle qui est rouge.
         </p>
         <p>
           Les Hauts-Elfes ont lancé contre l’Empire un géant de métal, le Numidium, et aucune armée n’arrive à le blesser. Mais il y a sur Masser une très vieille machine qui peut l’arrêter. Il faut aller la réveiller.

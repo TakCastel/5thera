@@ -17,7 +17,7 @@ export default function Page() {
     <ScenarioPage id="act-iv/resolution-activation-or-failure">
       <BookSection title="L’essentiel">
         <p>
-          C’est la dernière séance de la campagne. Les personnages sont sur Masser, la grande lune rouge. Ils viennent de battre l’archimage Vaelion Sul, le grand méchant de l’histoire, et de réveiller le Pylône, une très vieille machine cachée sous le sol.
+          C’est la dernière séance de la campagne, et c’est la plus calme. Les personnages sont sur Masser, la grande lune rouge. Ils viennent de battre l’archimage Vaelion Sul, le grand méchant de l’histoire, et de réveiller le Pylône, une très vieille machine cachée sous le sol. Ils sont fatigués, ils sont vivants, et il leur reste une décision à prendre.
         </p>
         <p>
           Cette machine vient d’arrêter le Numidium, un géant de métal que Vaelion avait lancé contre l’Empire. En ce moment, il est immobile au milieu d’une plaine de Cyrodiil, un pied en l’air. Mais le Pylône ne peut le retenir que jusqu’au lever du jour.

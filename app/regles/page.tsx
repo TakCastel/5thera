@@ -14,7 +14,7 @@ export default function Page() {
         art="regles"
         eyebrow="Pour les joueurs et le MJ"
         title="Les règles"
-        subtitle="Vous n’avez jamais fait de jeu de rôle ? Commencez ici. Cette page suffit pour jouer votre première séance."
+        subtitle="« Qu’est-ce que vous faites ? » On va vous poser cette question toute la soirée. Avec cette page, vous saurez y répondre, même si vous n’avez jamais joué."
       />
 
       <BookSection title="Comment se passe une partie">

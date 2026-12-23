@@ -18,7 +18,7 @@ export default function Page() {
     <ScenarioPage id="act-i/prison-escape">
       <BookSection title="L’essentiel">
         <p>
-          Les personnages sont en prison dans un vieux fort de montagne. Au milieu de la nuit, des soldats hauts-elfes attaquent le fort et tuent tout le monde. Les murs tremblent, le feu prend, et les grilles des cellules commencent à lâcher. C’est le moment de s’enfuir.
+          Ça commence dans le noir, au fond d’une prison de montagne. Les personnages s’endorment quand des soldats hauts-elfes attaquent le fort et tuent tout le monde. Les murs tremblent, le feu prend, et les grilles des cellules commencent à lâcher. C’est le moment de s’enfuir.
         </p>
         <p>
           Le fort va s’écrouler et les joueurs le savent. En chemin, ils vont pourtant avoir de bonnes raisons de s’arrêter : reprendre leurs affaires, sauver un soldat coincé sous une poutre, voler des papiers que tout le monde cherche. Ils n’auront pas le temps de tout faire. Tout le plaisir de la soirée est là.

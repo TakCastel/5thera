@@ -18,6 +18,9 @@ export default function Page() {
     <ScenarioPage id="act-iii/the-rumor-of-walk-brass">
       <BookSection title="L’essentiel">
         <p>
+          C’est ici que l’histoire devient vraiment étrange. Les joueurs vont voir le géant pour la première fois, et découvrir ce qu’il fait aux souvenirs des gens.
+        </p>
+        <p>
           Les personnages font construire un navire volant pour aller sur la lune. Il leur manquait une grosse pierre magique pour le faire voler, et ils viennent de la trouver à Anvil, un port de l’ouest. Ils la rapportent à leur forteresse, qu’on appelle « le bastion ».
         </p>
         <p>

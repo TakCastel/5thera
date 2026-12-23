@@ -18,6 +18,9 @@ export default function Page() {
     <ScenarioPage id="act-ii/city-of-paper-and-quiet-knives">
       <BookSection title="L’essentiel">
         <p>
+          Bienvenue dans une ville où tout le monde regarde par-dessus son épaule. Ici, on se bat avec de faux noms, des messages glissés sous les portes et des bouts de conversation volés à travers un mur.
+        </p>
+        <p>
           Après dix jours de route, les personnages arrivent dans une grande ville avec une carte volée aux Hauts-Elfes. Elle mène à une vieille ruine dans la montagne, mais elle est couverte de chiffres et de signes qu’ils ne comprennent pas. Une seule personne en ville saurait la lire, et elle a tellement peur qu’elle se cache.
         </p>
         <p>

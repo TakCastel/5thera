@@ -100,7 +100,7 @@ export default function Page() {
         art="act-iii"
         eyebrow="Réservé au maître du jeu"
         title="La campagne"
-        subtitle="Des prisonniers s’évadent d’un fort en feu. Quelques mois plus tard, ils marchent sur la lune."
+        subtitle="Vous allez raconter comment une bande de prisonniers a fini par marcher sur la lune."
       />
       <p className="gm-note">
         Cette page raconte toute l’histoire, y compris la fin. Si vous êtes joueur, allez plutôt lire les règles et l’univers.
@@ -108,7 +108,7 @@ export default function Page() {
 
       <BookSection title="L’essentiel">
         <p>
-          Vous êtes le maître du jeu, donc c’est vous qui allez raconter cette histoire à vos joueurs. Avant de commencer, il vaut mieux la connaître en entier. Cette page vous la raconte du début à la fin, comme on raconte un film.
+          C’est l’histoire d’une bande de prisonniers qui finit sur la lune, et c’est vous qui allez la raconter. Installez-vous bien. Avant de la jouer, il vaut mieux la connaître en entier, alors cette page vous la raconte du début à la fin, comme on raconte un film.
         </p>
         <p>
           Au début, les personnages sont enfermés dans une vieille prison de montagne. Des soldats hauts-elfes attaquent la prison, et ils en profitent pour s’enfuir avec des papiers secrets. En cherchant ce que veulent dire ces papiers, ils découvrent que les Hauts-Elfes ont reconstruit une arme terrible, un géant de métal appelé le Numidium.

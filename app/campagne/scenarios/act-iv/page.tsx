@@ -31,7 +31,7 @@ export default function Page() {
 
       <BookSection title="L’essentiel">
         <p>
-          Les personnages viennent d’arriver sur Masser, la plus grande des deux lunes, à bord d’un navire volant. Ils cherchent une très vieille machine, le Pylône d’Aetherius. C’est la seule chose capable d’arrêter le Numidium, un géant de métal qui marche en ce moment sur la capitale de l’Empire.
+          Il n’y a pas de vent, pas d’air, et le ciel est noir en plein jour. Les personnages viennent d’arriver sur Masser, la plus grande des deux lunes, à bord d’un navire volant. Ils cherchent une très vieille machine, le Pylône d’Aetherius. C’est la seule chose capable d’arrêter le Numidium, un géant de métal qui marche en ce moment sur la capitale de l’Empire.
         </p>
         <p>
           Ils ont un jour et une nuit pour la trouver et la mettre en marche. Leur ennemi, l’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, a décollé quelques heures après eux. Il veut se servir de la même machine, et il a besoin d’un objet que le groupe transporte.

@@ -18,6 +18,9 @@ export default function Page() {
     <ScenarioPage id="act-iii/dawn-of-cyrodiil">
       <BookSection title="L’essentiel">
         <p>
+          Imaginez une grande cave où un navire pend au bout de ses chaînes. On cogne, on s’engueule, on fait brûler la soupe. Et chaque soir, quelqu’un efface un trait de craie sur le mur.
+        </p>
+        <p>
           Les personnages préparent un voyage vers la lune. On répare un vieux navire volant dans leur forteresse, et ils doivent décoller dans un peu plus de deux semaines. Ils veulent atteindre Masser, la plus grande des deux lunes, parce qu’une très vieille machine y dort. Elle seule peut arrêter le Numidium, un géant de métal que les Hauts-Elfes ont lancé contre l’Empire.
         </p>
         <p>

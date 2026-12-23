@@ -18,7 +18,7 @@ export default function Page() {
     <ScenarioPage id="act-ii/courtesy-of-steel">
       <BookSection title="L’essentiel">
         <p>
-          Les personnages viennent d’explorer l’Airain creux, une vieille ruine enterrée dans la montagne. Ils y ont trouvé les plans d’un navire capable de voler jusqu’à la lune. Il ne leur reste plus qu’à sortir et à rentrer chez eux.
+          Les personnages ressortent de sous la montagne avec un trésor dans leurs sacs. Au fond de l’Airain creux, une vieille ruine, ils ont trouvé les plans d’un navire capable de voler jusqu’à la lune. Ils ont froid, ils sont fiers d’eux, et il ne leur reste plus qu’à rentrer.
         </p>
         <p>
           Dehors, des mercenaires les attendent sur le seul sentier. Ils sont payés par le Thalmor, le parti qui gouverne les Hauts-Elfes, pour lui rapporter ces trouvailles. Leur capitaine est un homme poli et fatigué, et il n’a aucune envie de se battre. On peut donc discuter avec lui, le tromper ou même retourner ses amis contre lui. Les joueurs vont devoir décider ce qu’ils acceptent de perdre pour rentrer vivants.

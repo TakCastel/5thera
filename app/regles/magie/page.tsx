@@ -90,7 +90,7 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Dans le monde du jeu, la magie s’apprend, un peu comme la menuiserie ou le violon. Certains l’étudient dans une grande école, d’autres l’ont apprise avec leur grand-mère. Votre personnage peut donc connaître quelques sorts, même si ce n’est pas un mage.
+          Dans le monde du jeu, la magie s’apprend, un peu comme la menuiserie ou le violon. Certains l’étudient dans une grande école, d’autres ont une grand-mère qui rallumait le poêle en claquant des doigts. Votre personnage peut donc connaître quelques sorts, même si ce n’est pas un mage.
         </p>
         <p>
           La magie est divisée en cinq écoles. La Destruction sert à attaquer, la Guérison à soigner, et l’Illusion à tromper les gens. Avec la Conjuration, on appelle des créatures, et avec l’Altération, on transforme ce qu’il y a autour de soi. Chaque école est une compétence, avec son niveau sur votre fiche.

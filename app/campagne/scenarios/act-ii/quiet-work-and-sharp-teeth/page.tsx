@@ -18,6 +18,9 @@ export default function Page() {
     <ScenarioPage id="act-ii/quiet-work-and-sharp-teeth">
       <BookSection title="L’essentiel">
         <p>
+          Un matin, trois lettres arrivent sur une table d’auberge. La première est écrite sur du papier d’emballage, la deuxième sent le ragoût, et il a plu sur la troisième. Les personnages vont devoir choisir laquelle ouvrir en premier.
+        </p>
+        <p>
           Les personnages ont une carte qui mène à l’Airain creux, une ruine perdue dans la montagne. Leurs ennemis, les Hauts-Elfes du Thalmor, vont bientôt partir la piller, et le groupe veut y arriver avant eux. Mais sur la carte, le chemin commence à une vieille borne de pierre qui porte le numéro sept, et personne en ville ne sait où elle se trouve.
         </p>
         <p>

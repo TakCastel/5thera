@@ -129,7 +129,7 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Une compétence, c’est quelque chose que votre personnage sait faire, comme tirer à l’arc, mentir ou ouvrir une serrure. Il y en a quinze. À côté de chacune, votre fiche donne un chiffre, son niveau. Plus il est haut, plus vous avez de chances de réussir.
+          Grimper sur un mur mouillé, mentir à un garde qui a l’air malin, ouvrir une serrure pendant que quelqu’un arrive dans le couloir. Tout ça, ce sont des compétences. Il y en a quinze, et votre fiche donne un chiffre à côté de chacune, son niveau. Plus il est haut, plus vous avez de chances de réussir.
         </p>
         <p>
           Quand votre personnage tente quelque chose de risqué, le MJ, qui dirige la partie, vous dit quelle compétence utiliser. Il vous donne aussi un chiffre à atteindre, le DD. Vous lancez un dé à vingt faces, vous ajoutez votre niveau, et vous essayez d’atteindre ce chiffre. Les détails sont dans <Link href="/regles">la page des règles</Link>.
