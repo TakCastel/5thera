@@ -1,343 +1,1543 @@
 {
-  "style": "Very dark fantasy feature film shot on grainy 35mm film stock around 1980. Bleak, haunted, menacing atmosphere. Hand-built studio sets, matte-painted skies, detailed miniatures, crawling ground fog, thick smoke, sparse torchlight, cold blue backlight. Practical latex creature makeup and animatronics, worn leather, rotting wool, tarnished blood-stained metal. Desaturated rust, ash and midnight-blue palette, crushed blacks, soft diffusion halos, anamorphic lens, slow deliberate camera. No digital look, no on-screen text.",
-  "personnages": {
-    "TITUS_PRISON": {
-      "nom": "Titus, prisoner",
-      "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags"
-    },
-    "TITUS": {
-      "nom": "Titus",
-      "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip"
-    },
-    "TITUS_HAND": {
-      "nom": "Titus, wounded",
-      "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, brown wool cloak and leather jerkin, his left hand wrapped in bloody linen with two fingers missing"
-    },
-    "TITUS_MOON": {
-      "nom": "Titus on the moon",
-      "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, bandaged left hand with two fingers missing"
-    },
-    "TITUS_DOOR": {
-      "nom": "Titus, one year of peace",
-      "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, now clean-shaven, in a plain clean white shirt and dark coat, a felt hat, two fingers missing from his healed left hand"
-    },
-    "DROZHAN_PRISON": {
-      "nom": "Dro’zhan, prisoner",
-      "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, wearing a torn grey prison tunic, barefoot, thin wrists and ankles"
-    },
-    "DROZHAN": {
-      "nom": "Dro’zhan",
-      "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, wearing a patched dark green hooded coat too large for him"
-    },
-    "DROZHAN_MOON": {
-      "nom": "Dro’zhan on the moon",
-      "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, wearing a patched dark green coat with a blanket knotted round his shoulders, red ash in his fur"
-    },
-    "DROZHAN_SEAT": {
-      "nom": "Dro’zhan in the seat",
-      "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, in a patched dark green coat, sitting small and upright in a black metal seat, threads of red light around his wrists"
-    },
-    "ILMIRIL_PRISON": {
-      "nom": "Ilmiril, prisoner",
-      "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, iron cuffs on raw wrists"
-    },
-    "ILMIRIL_FREE": {
-      "nom": "Ilmiril, out of her irons",
-      "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists"
-    },
-    "ILMIRIL": {
-      "nom": "Ilmiril",
-      "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists"
-    },
-    "ILMIRIL_MOON": {
-      "nom": "Ilmiril on the moon",
-      "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a loosened braid, wearing a dark blue cloak grey with frost, burned palms, red ash on the hem"
-    },
-    "AMMAR": {
-      "nom": "Ammar",
-      "en": "a small round-shouldered Redguard man of 50 with dark brown skin, a short grey beard and ink-stained fingers, wearing a long shabby brown coat with a thick lining"
-    },
-    "GUARD": {
-      "nom": "Young prison guard",
-      "en": "a human prison guard of about twenty with a thin moustache, dented iron breastplate, torn coat hanging open, dark blood soaking his whole left side"
-    },
-    "COOK": {
-      "nom": "The fort’s cook",
-      "en": "a fat bald human cook of 60 in a grease-stained apron and wooden clogs, a wet red face, white stubble, sweating heavily, both hands raised"
-    },
-    "SOLDIERS": {
-      "nom": "Elven soldiers",
-      "en": "tall High Elf soldiers in tarnished gilded armor with winged helmets hiding their eyes, black cloaks, holding loaded crossbows in gloved hands, very still and tall"
-    },
-    "LARETHIL": {
-      "nom": "Larethil",
-      "en": "a tall High Elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, wearing a long black officer’s coat with tarnished gold clasps, a slim curved sword at her side"
-    },
-    "LARETHIL_PLAIN": {
-      "nom": "Larethil, out of uniform",
-      "en": "a tall High Elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, wearing a plain grey traveller’s cloak and mud-stained boots, hands folded"
-    },
-    "LARETHIL_MOON": {
-      "nom": "Larethil on the moon",
-      "en": "a tall High Elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, her black officer’s coat torn and rimed with frost, a slim curved sword in her hand"
-    },
-    "VARO": {
-      "nom": "Captain Varo",
-      "en": "a stout human army captain of 45 with a red face, thinning black hair and a drooping moustache, wearing an unbuttoned dark red wool uniform"
-    },
-    "PELL": {
-      "nom": "Pell, young legionary",
-      "en": "a skinny freckled human soldier of nineteen in an oversized dark red wool uniform and iron cap, ears sticking out, thin neck, nervous pale eyes"
-    },
-    "VAELION": {
-      "nom": "Vaelion",
-      "en": "a very old, thin, stooped High Elf man with papery golden skin, long pointed ears, long white hair and kind watery eyes, wearing a plain grey wool robe with patched elbows and a heavy shawl"
-    },
-    "VAELION_MOON": {
-      "nom": "Vaelion, dying",
-      "en": "a very old, thin, stooped High Elf man with papery golden skin, long pointed ears, long white hair and kind watery eyes, grey robe scorched and frosted, skin almost transparent, a faint orange glow under his breastbone"
-    },
-    "IRIUS": {
-      "nom": "Irius",
-      "en": "a thin untidy human scholar of 60 with wild white hair, round spectacles mended with thread, ink on his cuffs and a moth-eaten dressing gown under an old coat"
-    },
-    "JAZHIRA": {
-      "nom": "Jazhira, the ghost",
-      "en": "the translucent ghost of an old Khajiit cat-woman, practical latex cat face, white whiskers, shawl and long skirt, made of faint red light and drifting dust"
-    },
-    "JAZHIRA_BONES": {
-      "nom": "Jazhira, the dead keeper",
-      "en": "the small dry skeleton of a cat-woman with a feline skull, wrapped in a crumbling shawl and long skirt, seated upright, hands on the armrests"
-    },
-    "CENTURION": {
-      "nom": "The centurion",
-      "en": "a twelve-foot soldier built of tarnished brass, a blank bearded metal mask for a face, a round glowing boiler in its chest, one arm a hammer, the other a blade, leaking steam"
-    },
-    "GIANT_HAND": {
-      "nom": "The giant’s hand",
-      "en": "an open hand made of riveted tarnished brass, as big as a house, lying palm up on the ground, each finger as thick as a tower, with jointed knuckles, brass fingernails, scaffolding and chains around it"
-    },
-    "GIANT": {
-      "nom": "The brass giant, lying down",
-      "en": "a mountain-sized man made of riveted tarnished brass lying on its back, a stern blank bearded face, hands like houses, scaffolding and chains over its limbs"
-    },
-    "GIANT_SEA": {
-      "nom": "The brass giant, walking",
-      "en": "a mountain-tall man made of riveted tarnished brass, standing in the sea up to its thighs, a stern blank bearded face among the clouds, water pouring off it, steam at every joint"
-    },
-    "SHIP": {
-      "nom": "The brass ship",
-      "en": "a small brass ship without mast or sails, a riveted hull the shape of a seed, round thick portholes, short folded metal fins and a curved ladder on its left side"
-    },
-    "BIG_STONE": {
-      "nom": "The singing stone",
-      "en": "a rough blue crystal the size of a barrel, cloudy inside, held in a ring of brass claws, giving off a faint inner blue light"
-    },
-    "CRYSTAL": {
-      "nom": "The key",
-      "en": "a small six-sided blue crystal no longer than a thumb, clear as water, with a tiny steady point of light in its very center, cold and still"
-    },
-    "PAPERS": {
-      "nom": "Ammar’s papers",
-      "en": "a bundle of folded ledger pages covered in tiny neat columns of brown ink, creased, tied with old string, one corner stained dark with blood"
-    },
-    "SENTRY": {
-      "nom": "Makela, border sentry",
-      "en": "a lean Redguard woman soldier of 50 with dark brown skin, short grey braids and a scarred chin, wearing a sand-colored headscarf, long yellow coat and curved sword, leading a thin horse"
-    },
-    "INNKEEPER": {
-      "nom": "Nazeera, innkeeper",
-      "en": "a broad tired Redguard woman of 45 with dark brown skin, sleeves rolled up, a stained blue apron, keys at her belt and flour on her forearms"
-    },
-    "INN_FATHER": {
-      "nom": "The innkeeper’s father",
-      "en": "a tiny deaf Redguard man of 85 with dark brown skin, a wispy white beard and clouded eyes, wrapped in three shawls on a chair by the fire"
-    },
-    "FERRYMAN": {
-      "nom": "Odo, ferryman",
-      "en": "a barrel-chested human ferryman of 55 with a sunburned bald head, a yellow beard, a missing front tooth and a sheepskin waistcoat, holding a long pole"
-    },
-    "GRANDMOTHER": {
-      "nom": "Brenna, pilgrim",
-      "en": "a small upright human woman of 70 with a brown wrinkled face, white hair under a black headscarf, a heavy darned shawl and one fist closed at her throat"
-    },
-    "GRANDSON": {
-      "nom": "The pilgrim’s grandson",
-      "en": "a solemn human boy of six with a shaved head, big ears and a runny nose, wearing a man’s wool jacket that reaches his knees"
-    },
-    "SANDIL": {
-      "nom": "Sandil, elven soldier",
-      "en": "a very young High Elf soldier of nineteen with pale golden skin, long pointed ears, a soft beardless face, lank blond hair and tarnished gilded armor too wide for him"
-    },
-    "ANRETH": {
-      "nom": "Anreth, housekeeper",
-      "en": "an elderly High Elf housekeeper with golden wrinkled skin, long pointed ears, grey hair in a cap and a plain white apron, carrying a basket of split logs"
-    },
-    "LANDLADY": {
-      "nom": "Betta, landlady",
-      "en": "a large human candlemaker of 60 with red scalded hands, a man’s cap over grey curls, wax drips all over her leather apron and a sharp suspicious face"
-    },
-    "KISHRA": {
-      "nom": "Kishra, caravan mother",
-      "en": "an old stout Khajiit cat-woman with a practical latex cat face, grey-striped fur, gold rings in both ears and layered red shawls, a sleeping kitten-faced baby on her arm"
-    },
-    "SHEPHERD": {
-      "nom": "Wat, shepherd",
-      "en": "a bent weathered human shepherd of 65 with a sheepskin hood, one white blind eye, a long crook and a clay pipe between his gums"
-    },
-    "SHEPHERD_GIRL": {
-      "nom": "Wat’s granddaughter",
-      "en": "a sturdy human girl of nine with chapped red cheeks, tangled brown hair, a stiff old sheepskin cloak and a newborn lamb held tight inside it"
-    },
-    "WARDEN": {
-      "nom": "Silvia, harbor warden",
-      "en": "a thickset human woman of 52 with short iron-grey hair, a wind-burned face, a blue harbor coat with brass buttons and a ring of keys"
-    },
-    "FISHERMAN": {
-      "nom": "Damian, fisherman",
-      "en": "a stooped human fisherman of 60 with a brown creased face, a white beard, a knitted cap and wet oilskins, net twine wound round one hand"
-    },
-    "MOTHER": {
-      "nom": "The boy’s mother",
-      "en": "a human woman of 40 with a plain worn face and greying brown hair pinned up, wearing a simple black dress, one hand on the door"
-    },
-    "YOUNG_ELF": {
-      "nom": "Calion",
-      "en": "a tall gangling High Elf youth of twenty with golden skin, long pointed ears, messy ash-blond hair and a borrowed coat too short in the sleeves"
-    }
+ "style": "Very dark fantasy feature film shot on grainy 35mm film stock around 1980. Bleak, haunted, menacing atmosphere. Hand-built studio sets, matte-painted skies, detailed miniatures, crawling ground fog, thick smoke, sparse torchlight, cold blue backlight. Practical latex creature makeup and animatronics, worn leather, rotting wool, tarnished blood-stained metal. Desaturated rust, ash and midnight-blue palette, crushed blacks, soft diffusion halos, anamorphic lens, slow deliberate camera. No digital look, no on-screen text.",
+ "personnages": {
+  "TITUS_PRISON": {
+   "nom": "Titus, prisoner",
+   "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags"
   },
-  "lieux": {
-    "CELL": {
-      "nom": "Prison cell",
-      "en": "a low stone prison cell with rotten straw, a thick iron-bound door, one guttering candle on the floor and rain blowing through a high barred slit"
-    },
-    "CORRIDOR": {
-      "nom": "Dungeon corridor",
-      "en": "a narrow vaulted dungeon corridor of black wet stone, a row of barred doors, one smoking torch and a worn spiral stair at the far end"
-    },
-    "KITCHEN": {
-      "nom": "The fort’s kitchens",
-      "en": "a low smoky fort kitchen with a huge hearth, a boiling iron pot, hanging hams, stacked flour sacks and an iron grate in the flagstones"
-    },
-    "DRAIN": {
-      "nom": "The drain",
-      "en": "a round brick drain barely wide enough to crawl, ankle-deep black water, slime on the walls and a disc of grey light far away"
-    },
-    "HILLS": {
-      "nom": "Rocky hills",
-      "en": "steep bare hills at night in heavy rain, a shallow overhang of black rock, streaming mud and small lantern lights moving far below in the valley"
-    },
-    "BORDER": {
-      "nom": "The red stones",
-      "en": "a wind-swept stony pass at grey dawn, a crooked line of waist-high boulders painted flaking red, wet yellow grass and low racing cloud"
-    },
-    "INN": {
-      "nom": "The inn by the well",
-      "en": "a small bare upstairs inn room with mud walls, one table, two straw beds, a clay oil lamp and a shuttered window over a stone well"
-    },
-    "OUTPOST": {
-      "nom": "Legion outpost",
-      "en": "a cramped timber guardroom with a long scarred table, a black iron stove, dark red banners gone brown with smoke and one narrow window full of night"
-    },
-    "OUTPOST_HILL": {
-      "nom": "Hill behind the outpost",
-      "en": "a steep wet hillside at night behind a small wooden palisade fort with two torches, thorn bushes, mud and drifting ground fog"
-    },
-    "FERRY": {
-      "nom": "The ferry",
-      "en": "a wide grey river in autumn mist, a flat wooden ferry on a wet rope, bare willows, and a muddy landing with a guard hut on the far bank"
-    },
-    "ELF_SHIP": {
-      "nom": "Below deck, elven ship",
-      "en": "a narrow curved ship cabin of pale wood, swinging lantern, two hammocks, a porthole full of black waves and water running along the floor"
-    },
-    "WAGON": {
-      "nom": "The caravan wagon",
-      "en": "the inside of a covered wagon hung with rugs, copper pots and drying peppers, a small charcoal brazier, canvas walls glowing amber and swaying"
-    },
-    "PASTURE": {
-      "nom": "The hill pasture",
-      "en": "a high stony pasture under low grey cloud, thin sheep, a dry-stone hut with a turf roof, and a dark cleft in the mountain above"
-    },
-    "HARBOR_OFFICE": {
-      "nom": "Harbor office",
-      "en": "a cluttered wooden harbor office with tide charts, coils of rope, a big desk, a brass bell and one wide window over masts and grey sea"
-    },
-    "DOCK_FOG": {
-      "nom": "The dock in the fog",
-      "en": "a black stone dock filled with thick sea fog, dim cliffs of scaffolding, hanging chains, small lanterns fading in and out and a dull orange glow of furnaces somewhere below"
-    },
-    "DRYDOCK": {
-      "nom": "The dry dock in Alinor",
-      "en": "a stone dry dock as long as a valley, cliffs of scaffolding, chains, cranes and furnaces, thousands of tiny lanterns, fog, a black sea behind closed gates"
-    },
-    "BEDROOM": {
-      "nom": "The children’s bedroom",
-      "en": "a tall pale marble bedroom with three small carved beds neatly made, wooden toys on a shelf, frost on the windows and a bright log fire"
-    },
-    "CAMP": {
-      "nom": "The camp",
-      "en": "a roadside camp in a bare autumn wood at night, a small dying fire, black wet trunks, dead leaves and a red moon behind thin cloud"
-    },
-    "IRIUS_ROOMS": {
-      "nom": "Irius’s rooms",
-      "en": "a cramped attic room choked with books and rolled charts, a small stove, a brass telescope at a round window and hundreds of tallow candle stubs"
-    },
-    "TAVERN_YARD": {
-      "nom": "Tavern yard",
-      "en": "a narrow cobbled yard behind a tavern at night, barrels, a wooden bench under a dripping eave, high walls and one lantern over a back door"
-    },
-    "SHAFT": {
-      "nom": "The brass shaft",
-      "en": "an immense round shaft sinking into the earth, walls of riveted green-stained brass, a narrow spiral stair without a rail and hanging broken pipes"
-    },
-    "DOOR_HALL": {
-      "nom": "The hall of the door",
-      "en": "a tall silent hall of tarnished brass with a round seamless door as wide as a cart, organ-like pipes set around it, thick dust on the floor"
-    },
-    "GALLERY": {
-      "nom": "The gallery",
-      "en": "a long black gallery with a row of tall brass alcoves on each side, a motionless metal soldier in each one, broken pipes and shallow oily water"
-    },
-    "SHIP_HALL": {
-      "nom": "The hall of the ship",
-      "en": "a round cavern of brass like the inside of a bell, workbenches, chains, a wooden cradle in the middle and an iron roof of folded petals high above"
-    },
-    "RUIN_MOUTH": {
-      "nom": "The mouth of the ruin",
-      "en": "a bare mountainside at night, a cracked brass archway half buried in rubble, dead thorn trees, cold stars and a dark river valley far below"
-    },
-    "SKY": {
-      "nom": "High sky",
-      "en": "a vast black-blue upper sky above a sea of torn cloud, the curved edge of the world glowing thinly, hard white stars"
-    },
-    "ANVIL": {
-      "nom": "The harbor of Anvil",
-      "en": "a small medieval harbor town at night, tiled roofs, a stone chapel, crowded quays, a lighthouse, hundreds of yellow windows facing a black sea"
-    },
-    "SHIP_CABIN": {
-      "nom": "Inside the ship",
-      "en": "a cramped round cabin of sweating brass, one wooden bench, a round porthole, coils of pipe furred with frost and blue light rising from a floor grille"
-    },
-    "MOON_PLAIN": {
-      "nom": "The plain of the red moon",
-      "en": "a dead plain of dark red ash under a black starry sky, broken stone ridges, an enormous blue and white world hanging overhead"
-    },
-    "MOON_VILLAGE": {
-      "nom": "The village on the moon",
-      "en": "a cluster of very small round clay houses half drowned in red ash, low doorways, broken awnings, black sky, blue light from the world above"
-    },
-    "MOON_HOUSE": {
-      "nom": "The house on the moon",
-      "en": "a tiny round clay room with a low ceiling, four small beds in a row under dusty blankets, wooden bowls on a shelf, red ash on the floor"
-    },
-    "PYLON": {
-      "nom": "The Pylon",
-      "en": "an underground cavern of black rock around a colossal column of dark crystal and black metal rising out of sight, at its foot a small worn metal seat"
-    },
-    "STREET": {
-      "nom": "The quiet street",
-      "en": "a quiet sunlit street of whitewashed houses, blue painted front door, flowerpots on the step, swept cobbles, washing on a line, clear bright noon sky"
-    }
+  "TITUS": {
+   "nom": "Titus",
+   "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip"
+  },
+  "TITUS_HAND": {
+   "nom": "Titus, wounded",
+   "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, brown wool cloak and leather jerkin, his left hand wrapped in bloody linen with two fingers missing"
+  },
+  "TITUS_MOON": {
+   "nom": "Titus on the moon",
+   "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, bandaged left hand with two fingers missing"
+  },
+  "TITUS_DOOR": {
+   "nom": "Titus, one year of peace",
+   "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, now clean-shaven, in a plain clean white shirt and dark coat, a felt hat, two fingers missing from his healed left hand"
+  },
+  "DROZHAN_PRISON": {
+   "nom": "Dro’zhan, prisoner",
+   "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, wearing a torn grey prison tunic, barefoot, thin wrists and ankles"
+  },
+  "DROZHAN": {
+   "nom": "Dro’zhan",
+   "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, wearing a patched dark green hooded coat too large for him"
+  },
+  "DROZHAN_MOON": {
+   "nom": "Dro’zhan on the moon",
+   "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, wearing a patched dark green coat with a blanket knotted round his shoulders, red ash in his fur"
+  },
+  "DROZHAN_SEAT": {
+   "nom": "Dro’zhan in the seat",
+   "en": "a lean Khajiit cat-man of 34 with a practical latex cat face, short sand-colored fur, torn left ear and large amber eyes, in a patched dark green coat, sitting small and upright in a black metal seat, threads of red light around his wrists"
+  },
+  "ILMIRIL_PRISON": {
+   "nom": "Ilmiril, prisoner",
+   "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, iron cuffs on raw wrists"
+  },
+  "ILMIRIL_FREE": {
+   "nom": "Ilmiril, out of her irons",
+   "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists"
+  },
+  "ILMIRIL": {
+   "nom": "Ilmiril",
+   "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists"
+  },
+  "ILMIRIL_MOON": {
+   "nom": "Ilmiril on the moon",
+   "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a loosened braid, wearing a dark blue cloak grey with frost, burned palms, red ash on the hem"
+  },
+  "AMMAR": {
+   "nom": "Ammar",
+   "en": "a small round-shouldered Redguard man of 50 with dark brown skin, a short grey beard and ink-stained fingers, wearing a long shabby brown coat with a thick lining"
+  },
+  "GUARD": {
+   "nom": "Marcus, prison guard",
+   "en": "a human prison guard of about twenty with a thin moustache, dented iron breastplate, torn coat hanging open, dark blood soaking his whole left side, a faint bluish burn on his chest"
+  },
+  "COOK": {
+   "nom": "The fort’s cook",
+   "en": "a fat bald human cook of 60 in a grease-stained apron and wooden clogs, a wet red face, white stubble, sweating heavily, both hands raised"
+  },
+  "SOLDIERS": {
+   "nom": "Elven soldiers",
+   "en": "tall High Elf soldiers in tarnished gilded armor with winged helmets hiding their eyes, black cloaks, holding loaded crossbows in gloved hands, very still and tall"
+  },
+  "LARETHIL": {
+   "nom": "Larethil",
+   "en": "a tall High Elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, wearing a long black officer’s coat with tarnished gold clasps, a slim curved sword at her side"
+  },
+  "LARETHIL_PLAIN": {
+   "nom": "Larethil, out of uniform",
+   "en": "a tall High Elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, wearing a plain grey traveller’s cloak and mud-stained boots, hands folded"
+  },
+  "LARETHIL_MOON": {
+   "nom": "Larethil on the moon",
+   "en": "a tall High Elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, her black officer’s coat torn and rimed with frost, a slim curved sword in her hand"
+  },
+  "VARO": {
+   "nom": "Captain Varo",
+   "en": "a stout human army captain of 45 with a red face, thinning black hair and a drooping moustache, wearing an unbuttoned dark red wool uniform"
+  },
+  "PELL": {
+   "nom": "Pell, young legionary",
+   "en": "a skinny freckled human soldier of nineteen in an oversized dark red wool uniform and iron cap, ears sticking out, thin neck, nervous pale eyes"
+  },
+  "VAELION": {
+   "nom": "Vaelion",
+   "en": "a very old, thin, stooped High Elf man with papery golden skin, long pointed ears, long white hair and kind watery eyes, wearing a plain grey wool robe with patched elbows and a heavy shawl"
+  },
+  "VAELION_MOON": {
+   "nom": "Vaelion, dying",
+   "en": "a very old, thin, stooped High Elf man with papery golden skin, long pointed ears, long white hair and kind watery eyes, grey robe scorched and frosted, skin almost transparent, a faint orange glow under his breastbone"
+  },
+  "IRIUS": {
+   "nom": "Irius",
+   "en": "a thin untidy human scholar of 60 with wild white hair, round spectacles mended with thread, ink on his cuffs and a moth-eaten dressing gown under an old coat"
+  },
+  "JAZHIRA": {
+   "nom": "Jazhira, the ghost",
+   "en": "the translucent ghost of an old Khajiit cat-woman with a practical latex cat face, a white muzzle and long whiskers, a faded blue shawl over a long skirt, made of faint light and drifting dust"
+  },
+  "JAZHIRA_BONES": {
+   "nom": "Jazhira, in the seat",
+   "en": "the small dry skeleton of a cat-woman with a feline skull, hardly bigger than a child’s, wrapped in a faded blue shawl, seated upright in a stone seat, hands on the armrests"
+  },
+  "CENTURION": {
+   "nom": "The centurion",
+   "en": "a twelve-foot soldier built of tarnished brass, a blank bearded metal mask for a face, a round glowing boiler in its chest, one arm a hammer, the other a blade, leaking steam"
+  },
+  "GIANT_HAND": {
+   "nom": "The giant’s hand",
+   "en": "an open hand made of riveted tarnished brass, as big as a house, lying palm up on the ground, each finger as thick as a tower, with jointed knuckles, brass fingernails, scaffolding and chains around it"
+  },
+  "GIANT": {
+   "nom": "The brass giant, lying down",
+   "en": "a mountain-sized man made of riveted tarnished brass lying on its back, a stern blank bearded face, hands like houses, scaffolding and chains over its limbs"
+  },
+  "GIANT_SEA": {
+   "nom": "The brass giant, walking",
+   "en": "a mountain-tall man made of riveted tarnished brass, standing in the sea up to its thighs, a stern blank bearded face among the clouds, water pouring off it, steam at every joint"
+  },
+  "SHIP": {
+   "nom": "The brass ship",
+   "en": "a small brass ship without mast or sails, a riveted hull the shape of a seed, round thick portholes, short folded metal fins and a curved ladder on its left side"
+  },
+  "BIG_STONE": {
+   "nom": "The singing stone",
+   "en": "a rough blue crystal the size of a barrel, cloudy inside, held in a ring of brass claws, giving off a faint inner blue light"
+  },
+  "CRYSTAL": {
+   "nom": "The key",
+   "en": "a small six-sided blue crystal no longer than a thumb, clear as water, with a tiny steady point of light in its very center, cold and still"
+  },
+  "PAPERS": {
+   "nom": "Ammar’s papers",
+   "en": "a bundle of folded ledger pages covered in tiny neat columns of brown ink, creased, tied with old string, one corner stained dark with blood"
+  },
+  "SENTRY": {
+   "nom": "Makela, border sentry",
+   "en": "a lean Redguard woman soldier of 50 with dark brown skin, short grey braids and a scarred chin, wearing a sand-colored headscarf, long yellow coat and curved sword, leading a thin horse"
+  },
+  "INNKEEPER": {
+   "nom": "Nazeera, innkeeper",
+   "en": "a broad tired Redguard woman of 45 with dark brown skin, sleeves rolled up, a stained blue apron, keys at her belt and flour on her forearms"
+  },
+  "INN_FATHER": {
+   "nom": "The innkeeper’s father",
+   "en": "a tiny deaf Redguard man of 85 with dark brown skin, a wispy white beard and clouded eyes, wrapped in three shawls on a chair by the fire"
+  },
+  "FERRYMAN": {
+   "nom": "Odo, ferryman",
+   "en": "a barrel-chested human ferryman of 55 with a sunburned bald head, a yellow beard, a missing front tooth and a sheepskin waistcoat, holding a long pole"
+  },
+  "GRANDMOTHER": {
+   "nom": "Brenna, pilgrim",
+   "en": "a small upright human woman of 70 with a brown wrinkled face, white hair under a black headscarf, a heavy darned shawl and one fist closed at her throat"
+  },
+  "GRANDSON": {
+   "nom": "The pilgrim’s grandson",
+   "en": "a solemn human boy of six with a shaved head, big ears and a runny nose, wearing a man’s wool jacket that reaches his knees"
+  },
+  "SANDIL": {
+   "nom": "Sandil, elven soldier",
+   "en": "a very young High Elf soldier of nineteen with pale golden skin, long pointed ears, a soft beardless face, lank blond hair and tarnished gilded armor too wide for him"
+  },
+  "ANRETH": {
+   "nom": "Anreth, housekeeper",
+   "en": "an elderly High Elf housekeeper with golden wrinkled skin, long pointed ears, grey hair in a cap and a plain white apron, carrying a basket of split logs"
+  },
+  "LANDLADY": {
+   "nom": "Betta, landlady",
+   "en": "a large human candlemaker of 60 with red scalded hands, a man’s cap over grey curls, wax drips all over her leather apron and a sharp suspicious face"
+  },
+  "KISHRA": {
+   "nom": "Kishra, caravan mother",
+   "en": "an old stout Khajiit cat-woman with a practical latex cat face, grey-striped fur, gold rings in both ears and layered red shawls, a sleeping kitten-faced baby on her arm"
+  },
+  "SHEPHERD": {
+   "nom": "Wat, shepherd",
+   "en": "a bent weathered human shepherd of 65 with a sheepskin hood, one white blind eye, a long crook and a clay pipe between his gums"
+  },
+  "SHEPHERD_GIRL": {
+   "nom": "Wat’s granddaughter",
+   "en": "a sturdy human girl of nine with chapped red cheeks, tangled brown hair, a stiff old sheepskin cloak and a newborn lamb held tight inside it"
+  },
+  "WARDEN": {
+   "nom": "Silvia, harbor warden",
+   "en": "a thickset human woman of 52 with short iron-grey hair, a wind-burned face, a blue harbor coat with brass buttons and a ring of keys"
+  },
+  "FISHERMAN": {
+   "nom": "Damian, fisherman",
+   "en": "a stooped human fisherman of 60 with a brown creased face, a white beard, a knitted cap and wet oilskins, net twine wound round one hand"
+  },
+  "MOTHER": {
+   "nom": "The boy’s mother",
+   "en": "a human woman of 40 with a plain worn face and greying brown hair pinned up, wearing a simple black dress, one hand on the door"
+  },
+  "YOUNG_ELF": {
+   "nom": "Calion",
+   "en": "a tall gangling High Elf youth of twenty with golden skin, long pointed ears, messy ash-blond hair and a borrowed coat too short in the sleeves"
+  },
+  "TITUS_BOOTS": {
+   "nom": "Titus, first nights out",
+   "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, scuffed old army boots and a plain short sword on a rope belt"
+  },
+  "ILMIRIL_CLOAK": {
+   "nom": "Ilmiril, first nights out",
+   "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and loose ash-blond hair, a dark blue cloak over a torn grey prison shift, raw red wrists"
+  },
+  "SRIFA": {
+   "nom": "S’rifa",
+   "en": "a very small quick Khajiit cat-woman of 40 with a practical latex cat face, smoky grey fur, a nicked white muzzle and narrow green eyes, wearing a tight quilted black jacket with many mended seams"
+  },
+  "BROLIN": {
+   "nom": "Brolin, jailer",
+   "en": "a fat balding human jailer of 50 with a sweating pale face, a drooping lower lip and a stained leather jerkin, an empty key ring hanging from his belt"
+  },
+  "DALIA": {
+   "nom": "Sergeant Dalia",
+   "en": "a square-shouldered human woman sergeant of 38 with cropped black hair, a flattened nose and a hoarse tired look, wearing a dented steel breastplate over a dark red wool uniform, sword in hand"
+  },
+  "WOUNDED_MEN": {
+   "nom": "The two wounded guards",
+   "en": "two wounded human soldiers in torn dark red wool coats, one grey-haired with a bandaged belly, one young with a bloody cloth round his head"
+  },
+  "TALL_PRISONER": {
+   "nom": "The man with the torn ear",
+   "en": "a tall bony human prisoner of 30 with a long tangled black beard, his right ear torn down to a stump, wearing a filthy grey prison tunic"
+  },
+  "ELYNDOR_GUARD": {
+   "nom": "Elyndor as a guard",
+   "en": "a slim handsome High Elf man with golden skin, long pointed ears, sleek brown hair and an amused mobile face, wearing a human guard’s dark red wool coat too short in the sleeves"
+  },
+  "QUINTUS": {
+   "nom": "Quintus",
+   "en": "a skinny freckled human soldier of nineteen with ears sticking out, a thin neck and nervous pale eyes, in a scorched dark red wool uniform, left leg in a wooden splint, leaning on a crutch"
+  },
+  "QUINTUS_SPLINT": {
+   "nom": "Quintus with his splint",
+   "en": "a skinny freckled human soldier of nineteen with sandy hair and ears that stick out, wrapped in an army blanket, his left leg bound between two pieces of broom handle"
+  },
+  "VARO_NIGHT": {
+   "nom": "Varo in his nightshirt",
+   "en": "a stout human army captain of 45 with a red face, thinning black hair and a drooping moustache, wearing a steel breastplate buckled crooked over a long white nightshirt, bare calves"
+  },
+  "BATTLEMAGE": {
+   "nom": "Elven battlemage",
+   "en": "a gaunt High Elf mage with a shaved golden head, long pointed ears and sunken eyes, in black robes edged with tarnished gold, both arms raised, blue sparks crawling over his fingers"
+  },
+  "CASE": {
+   "nom": "The leather case",
+   "en": "a flat scuffed brown leather document case with a broken red wax seal showing three feathers around an eye, three folded papers inside, one corner stained dark with blood"
+  },
+  "LARETHIL_COAT": {
+   "nom": "Larethil in the grass",
+   "en": "a tall High Elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, wearing a long clean pale grey coat, a slim curved sword at her side"
+  },
+  "ELYNDOR": {
+   "nom": "Elyndor, spy",
+   "en": "a slim handsome High Elf man who looks 35, golden skin, long pointed ears, a mobile smiling actor’s face and curled chestnut hair, wearing a human guard’s coat that is too short for him"
+  },
+  "ELYNDOR_MERCHANT": {
+   "nom": "Elyndor, false merchant",
+   "en": "a slim handsome High Elf man who looks 35, golden skin, long pointed ears, a mobile smiling actor’s face and curled chestnut hair, wearing a brand-new blue merchant’s coat still creased from folding"
+  },
+  "FALSE_MERCHANTS": {
+   "nom": "The two false merchants",
+   "en": "two tall silent High Elf men with golden skin and long pointed ears, standing like soldiers, wearing new brown merchant coats creased from the box and straw hats"
+  },
+  "DECIUS": {
+   "nom": "Corporal Decius",
+   "en": "a stocky human corporal of 35 with a red beard, a soot-blackened face and reddened eyes, in a torn dark red wool uniform, breathing hard, a short sword hanging from his hand"
+  },
+  "FENN": {
+   "nom": "Fenn",
+   "en": "a skinny Redguard boy of seventeen with dark brown skin covered in scratches, frightened wide eyes and short curly hair, lost inside an Imperial soldier’s dark red tunic far too big for him"
+  },
+  "MAKELA": {
+   "nom": "Makela",
+   "en": "a lean Redguard woman soldier of 50 with dark brown skin, short grey braids and a scarred chin, wearing a sand-colored headscarf, long yellow coat and curved sword, leading a thin horse"
+  },
+  "KELD": {
+   "nom": "Keld Orrin, watchman",
+   "en": "a lean Redguard man of 55 with dark brown skin, a white short beard and deep lines round calm eyes, in a faded sand-colored robe, a tall spear in his hand"
+  },
+  "FENN_MOTHER": {
+   "nom": "Fenn’s mother",
+   "en": "a thin Redguard woman of 45 with dark brown skin, a blue headscarf and flour on her dress, holding on tightly to somebody’s sleeve, eyes red from a night without sleep"
+  },
+  "JOSS": {
+   "nom": "Joss",
+   "en": "a small human boy of six with a round sunburned face, a missing front tooth, straw-colored hair standing up at the back and a long shirt without trousers, holding a crust of bread"
+  },
+  "MARA_LYS": {
+   "nom": "Mara-Lys, innkeeper",
+   "en": "a plump human innkeeper of 40 with freckled forearms, tired kind eyes and light brown hair under a yellow scarf, wearing a patched green apron, a ladle in her hand"
+  },
+  "MULETEER": {
+   "nom": "The muleteer",
+   "en": "a stringy unshaven human muleteer of 45 with yellow teeth, worried eyes and a greasy leather hat, a whip coiled at his belt, always holding a small cup"
+  },
+  "ANARA": {
+   "nom": "Sister Anara",
+   "en": "a heavy slow-moving Redguard priestess of 60 with dark brown skin, white cropped hair and a bad hip, wearing a plain rose-colored robe with the sleeves rolled, a basin in her hands"
+  },
+  "HADRING": {
+   "nom": "Hadring, smith",
+   "en": "an enormous Nord blacksmith of 50 with a braided blond beard going grey, bare arms covered in old burn scars and a scorched leather apron, a heavy hammer in one hand"
+  },
+  "RAZZIR": {
+   "nom": "Ra’zzir, merchant",
+   "en": "a very stout Khajiit cat-man of 55 with a practical latex cat face, glossy sand-colored fur, a gold ring on every finger and an embroidered crimson jacket straining at its buttons"
+  },
+  "PEARL": {
+   "nom": "Pearl, the mule",
+   "en": "a small stubborn grey mule with a pale muzzle, one bent ear, long yellow teeth and two bulging leather saddlebags, ropes of dried mud hanging from her belly"
+  },
+  "RIVEN": {
+   "nom": "Riven Sloane, forger",
+   "en": "a neat narrow-shouldered human man of 45 with a sour mouth, thin oiled black hair, ink on two fingers and a well-brushed worn grey coat, a leather satchel on his knees"
+  },
+  "KNEE": {
+   "nom": "The giant’s knee",
+   "en": "a single colossal knee joint of riveted tarnished brass, tall as a church, half bent, wrapped in scaffolding and chains, breathing steam from its seams"
+  },
+  "VAELOR": {
+   "nom": "Vaelor, spy",
+   "en": "a very young-looking slender High Elf man with smooth golden skin, long pointed ears, neat short pale hair and a charming attentive smile, wearing a long brown coat, a small notebook in his hand"
+  },
+  "OREN": {
+   "nom": "Oren Hale, gate clerk",
+   "en": "a dry stooped human clerk of 60 with a long nose, fingerless gloves and a rain-spotted black cap, bent over a thick ledger at a small table, never looking up"
+  },
+  "PELLAN": {
+   "nom": "Pellan Wyr, copyist",
+   "en": "a plump indignant human copyist of 40 with a wispy beard, a flat felt hat, a satchel of papers hugged to his chest and a dripping nose"
+  },
+  "HERB_WOMAN": {
+   "nom": "Herb seller",
+   "en": "an old toothless human woman with a yellow headscarf, a tray of dried herb bunches hanging from her neck"
+  },
+  "ELF_WATCHERS": {
+   "nom": "The two elves at the gate",
+   "en": "two tall High Elves with golden skin and long pointed ears in long black robes edged with gold, standing perfectly still with gloved hands folded"
+  },
+  "BAKER": {
+   "nom": "Baker of Main Street",
+   "en": "a big cheerful human baker of 50 with a red shining face, flour to the elbows and in his eyebrows, a white cap and a long wooden bread peel"
+  },
+  "BARBER": {
+   "nom": "Barber of Main Street",
+   "en": "a big cheerful human barber of 50 with a red shining face, oiled hair parted in the middle, a striped apron and a razor in his hand"
+  },
+  "BREN": {
+   "nom": "Bren Kastor, innkeeper",
+   "en": "a broad quiet human innkeeper of 50 with an old soldier’s straight back, a grey crew cut and a scar across his chin, sleeves rolled up, leaning on a mop"
+  },
+  "PIP": {
+   "nom": "Pip, errand boy",
+   "en": "a wiry human boy of thirteen with a sharp freckled face, scabbed knuckles and a man’s flat cap down to his eyebrows, a bundle of letters stuffed inside his short jacket"
+  },
+  "SERA": {
+   "nom": "Sera Linne",
+   "en": "a pale human girl of twenty with ink-stained hands, a thick brown braid and frightened grey eyes, wearing a plain grey dress and a yellow shawl clutched at her throat, a book under her arm"
+  },
+  "FISH_MAN": {
+   "nom": "The man with the fish",
+   "en": "a stiff-backed clean-shaven human man of 35 in a brand new brown coat, holding one limp mackerel in front of him without looking at it"
+  },
+  "FISHWIFE": {
+   "nom": "Fishmonger",
+   "en": "a short red-armed human woman of 50 in a wet leather apron, a knife in her fist, hair stuck to her forehead"
+  },
+  "MAREN": {
+   "nom": "Maren Dusk, healer",
+   "en": "a tall bony human healer of 45 with grey eyes, grey hair in a loose knot and strong red hands, wearing a white apron over a brown dress, sheets over one arm"
+  },
+  "NAHLA": {
+   "nom": "Nahla, bookseller",
+   "en": "a tiny lively Redguard woman of 50 with dark brown skin, big round spectacles pushed up into black curls, an orange shawl and quick hands, always moving between piles of books"
+  },
+  "MARELLE": {
+   "nom": "Marelle, translator",
+   "en": "a frail human scholar of 75 with a bald spotted head, trembling hands and a wine-colored velvet cap, sweating over an open book, a full glass of water beside him"
+  },
+  "LYSA": {
+   "nom": "Lysa Venn, fence",
+   "en": "a tiny red-haired human woman of 45 in a nightgown and a man’s coat, a ring on every finger, a candle in her hand"
+  },
+  "WATCH_CAPTAIN": {
+   "nom": "Captain of the watch",
+   "en": "a weary human watch captain of 50 with a grey moustache, a kettle-shaped iron helmet, a wet blue cloak and a folded paper in his glove"
+  },
+  "WATCHMEN": {
+   "nom": "The watch of Wayrest",
+   "en": "four human city watchmen in wet blue cloaks and kettle-shaped iron helmets, carrying lanterns and short halberds"
+  },
+  "BONE_STICK": {
+   "nom": "The bone stick",
+   "en": "half of a small yellowed bone stick, split lengthwise, no longer than a finger, with tiny notches along one edge that would fit another half exactly"
+  },
+  "KESTA": {
+   "nom": "Kesta Rook",
+   "en": "a slight human girl of 22 with an ordinary face that is somehow hard to keep in mind, a brown hood, bare wet feet and a dull tin brooch at her collar"
+  },
+  "MIRA": {
+   "nom": "Mira Tilsen, elder",
+   "en": "a small sturdy human village elder of 73 with a brown wrinkled face, white braids round her head, a black apron and a heavy ring of keys, very straight in the back"
+  },
+  "ODRAN": {
+   "nom": "Odran Sel, farmer",
+   "en": "a tall thin Redguard farmer of 40 with dark brown skin, hollow cheeks and eyes that slide away, in a mended ochre tunic, straw stuck to his knees"
+  },
+  "RONVEK": {
+   "nom": "Ronvek",
+   "en": "an exhausted human ex-soldier of 50 with grey ash streaked by sweat on a lined face, a grey beard and a torn burial shroud over an old army jerkin"
+  },
+  "SKERR": {
+   "nom": "Skerr",
+   "en": "a heavy placid human man of 30 with very large hands, small pale eyes and grey ash still caked in the folds of his thick neck, a torn burial shroud over his shoulders"
+  },
+  "RAIDERS": {
+   "nom": "The grey raiders",
+   "en": "five human raiders with grey ash smeared thick over faces, hands and ragged burial cloths, dark living eyes showing through, short swords and a coil of rope"
+  },
+  "VILLAGERS": {
+   "nom": "The people of Sheafdale",
+   "en": "a dozen tired Redguard farmers and wives with dark brown skin, patched wool coats, pitchforks and lanterns"
+  },
+  "PRIEST": {
+   "nom": "Priest of the dead",
+   "en": "a short round human priest of 50 in a dusty black robe and wide hat, out of breath, holding a small brass bell and a book"
+  },
+  "ZAHRASHA": {
+   "nom": "Zahrasha",
+   "en": "a sturdy warm-faced Khajiit cat-woman of 30 with a practical latex cat face, striped golden fur, gold rings in both ears and layered red shawls, a sleeping kitten-faced baby on her arm"
+  },
+  "SHEPHERDS": {
+   "nom": "The shepherds of the pass",
+   "en": "four weather-beaten human shepherds wrapped in grey blankets, frost in their hair, holding long hunting bows"
+  },
+  "DWEMER_PARTS": {
+   "nom": "The parts in the crate",
+   "en": "heavy jointed pieces of tarnished brass packed in raw wool, one shaped like a great elbow, oiled and glinting"
+  },
+  "WHEELS_BOX": {
+   "nom": "Odran’s box",
+   "en": "a battered wooden box full of small toothed brass wheels, worn shiny by children’s fingers"
+  },
+  "FISH_BOWL": {
+   "nom": "Mira’s bowl",
+   "en": "a small worn clay bowl with a chipped rim and a simple blue fish painted at the bottom"
+  },
+  "GREEN_JACKET": {
+   "nom": "The man in the green jacket",
+   "en": "a dead human shepherd of about thirty lying face down, brown hair, a green wool jacket too big for him with both sleeves turned up twice, one arm stretched toward the exit"
+  },
+  "DEAD_SHEPHERD": {
+   "nom": "The second shepherd",
+   "en": "a dead human shepherd lying on his back in a grey sheepskin coat, a square black burn in the middle of his chest"
+  },
+  "SPIDER": {
+   "nom": "The brass spider",
+   "en": "a mechanical spider the size of a large dog, tarnished brass body, eight jointed needle legs, a single dull blue lens for an eye, faint ticking and wisps of steam"
+  },
+  "TABLET": {
+   "nom": "The tablet",
+   "en": "a heavy square metal plate the size of a serving tray, engraved with the fine lines of a seed-shaped ship, circles for two moons and one long curved route"
+  },
+  "METAL_BOOK": {
+   "nom": "The engineers’ book",
+   "en": "an ancient book with thin metal pages, engraved drawings of a ship, two overlapping circles and a small stone set in a lock, angular writing in the margins"
+  },
+  "SHARD": {
+   "nom": "The small stone in the wall",
+   "en": "a small six-sided blue crystal no longer than a thumb, set in a brass mount on a wall, beating with light like a slow heart"
+  },
+  "HOLLOW_SHIP": {
+   "nom": "The unfinished ship",
+   "en": "a brass ship as big as an inn, a riveted seed-shaped hull without mast or sails, plates missing along one side, resting on heavy trestles"
+  },
+  "SPHERES": {
+   "nom": "The three spheres",
+   "en": "three metal spheres on long curved copper arms, a large one in the center, a big red-enamelled one and a small white one that slide on circular rails"
+  },
+  "TITUS_BARE": {
+   "nom": "Titus, hand just cut",
+   "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, brown wool cloak and leather jerkin, his bleeding left hand held against his chest in a wet cloth"
+  },
+  "LARETHIL_TRAVEL": {
+   "nom": "Larethil, sent away",
+   "en": "a tall High Elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, her black officer’s coat folded beside her, in a plain grey shirt"
+  },
+  "SHEPHERD_CAP": {
+   "nom": "The shepherd in the wool cap",
+   "en": "a broad human shepherd of 40 with a brown beard, chapped cheeks and red-rimmed eyes, a grey knitted wool cap pulled low, a sheepskin over his shirt and a long staff"
+  },
+  "TAMSIN": {
+   "nom": "Tamsin, shepherd",
+   "en": "a starved human shepherd of 28 with a patchy fair beard, sunken eyes and cracked hands, wearing a filthy sheepskin vest and a green knitted scarf"
+  },
+  "YARA": {
+   "nom": "Yara Stonepath, guide",
+   "en": "a small wiry human mountain woman of 50 with a face like dry leather, grey hair cut with a knife and pale unblinking eyes, a coil of blue rope across her chest"
+  },
+  "CASSIAN": {
+   "nom": "Cassian Vel",
+   "en": "a weathered human mercenary captain of 40 with a short brown beard, worried kind eyes and a scarf grey with dust knotted round his neck, a big new silver ring on one finger"
+  },
+  "LINNEVE": {
+   "nom": "Linneve, mage",
+   "en": "a slight human mage of 22 with cropped dark hair, a listening tilt of the head and large grey eyes, wearing a patched blue student’s robe tucked into travel boots"
+  },
+  "TOMAS": {
+   "nom": "Tomas Rell, archer",
+   "en": "a lanky Nord archer of 35 with a drooping blond moustache, a permanently aggrieved face and a bearskin over his shoulders, a long hunting bow in his hand"
+  },
+  "COURIER": {
+   "nom": "The young courier",
+   "en": "a very young High Elf courier with golden skin, long pointed ears, muddy boots, a spotless collar and an anxious frown, bent over a report, the tip of his tongue between his teeth"
+  },
+  "BOOT_MEN": {
+   "nom": "The two men with identical boots",
+   "en": "two stiff-backed human men with shaved chins, plain travellers’ cloaks and identical new black boots, sitting very straight with hands near hidden swords"
+  },
+  "YSOLDE": {
+   "nom": "Ysolde",
+   "en": "a rangy human shepherd woman of 40 with cracked lips, wind-burned cheeks and tangled red-brown hair, wrapped in a grey blanket, a short bow in her hand"
+  },
+  "OLD_MOTHER_A": {
+   "nom": "First mother",
+   "en": "a tiny old human woman of 75 with a soft wrinkled face, a white kerchief, a brown wool shawl crossed on her chest and swollen knuckles"
+  },
+  "OLD_MOTHER_B": {
+   "nom": "Second mother",
+   "en": "a gaunt old human woman of 70 with a long hard face, iron-grey hair scraped back, a black apron over a sheepskin coat and very straight shoulders"
+  },
+  "CELINNE": {
+   "nom": "Celinne Fairmont, archivist",
+   "en": "an upright slender human archivist of 62 with white hair pinned perfectly, a long severe face, clear blue eyes and a buttoned dark grey coat with ink on one cuff"
+  },
+  "CAESO": {
+   "nom": "Caeso Vibius, secretary",
+   "en": "a small neat human secretary of 35 with thinning sandy hair, anxious brown eyes and a buttoned grey uniform, a writing board hung round his neck, always holding a pencil"
+  },
+  "SERENA": {
+   "nom": "Legate Serena",
+   "en": "a tall human woman general of 50 with close-cropped grey hair, a straight mouth and pale steady eyes, wearing a plain polished breastplate and a long dark red cloak, always standing"
+  },
+  "DARO": {
+   "nom": "Councilor Daro",
+   "en": "a round old human councilor of 65 with pink cheeks, small soft hands and a fringe of white hair, in a rich plum-colored robe, seated behind a silver dish of pears"
+  },
+  "CALARA": {
+   "nom": "Magister Calara",
+   "en": "a thin human woman scholar of 60 with a crooked black cap on grey hair, fierce brown eyes and bare forearms covered in old burn scars, a singed leather apron over a dark green robe"
+  },
+  "SILENE": {
+   "nom": "Silene Noct, spy",
+   "en": "a solid plain human woman in her forties with watchful black eyes, a fishmonger’s oilcloth apron, a red headscarf and a short knife at her belt, usually chewing"
+  },
+  "TULLUS": {
+   "nom": "Tullus Adrio, clerk",
+   "en": "a short tidy human palace clerk of 40 with a soft tired face, a balding head and a clean frayed collar, grey uniform, a packed lunch in a napkin under his arm"
+  },
+  "VEDRAN": {
+   "nom": "Vedran Relas, envoy",
+   "en": "a tall stiff Dark Elf man of middle age with ash-grey skin, red eyes, long pointed ears and a burned left cheek, black hair in a topknot, a high-collared rust-brown ceremonial robe"
+  },
+  "GLOVE_LADY": {
+   "nom": "The lady with the gloves",
+   "en": "an elegant High Elf woman of middle age with golden skin, long pointed ears, smooth honey-colored hair, a pale green travelling dress and very fine white kid gloves"
+  },
+  "CITY_GUARD": {
+   "nom": "The gate guard",
+   "en": "a heavy human city guard of 50 with a drooping grey moustache, a polished iron helmet, a white surcoat gone yellow and a folded sheet of paper in his sleeve"
+  },
+  "OLVAR": {
+   "nom": "Captain Olvar",
+   "en": "a thickset human harbor captain of 50 with a salt-white beard, a broken front tooth and a sun-cracked face, wearing a faded blue coat with brass buttons, a spyglass under his arm"
+  },
+  "ODALIE": {
+   "nom": "Odalie, net mender",
+   "en": "a lean human net mender of 62 with a brown lined face, a long grey plait and scarred quick fingers, in a dark blue wool dress, a wooden net needle in her hand"
+  },
+  "NILO": {
+   "nom": "Nilo",
+   "en": "a serious small human boy of seven with black hair cut in a bowl, a scab on his chin and a wool jersey down to his knees, one finger raised, counting"
+  },
+  "BERTHE": {
+   "nom": "Berthe, baker",
+   "en": "a stout strong human baker of 55 with floury forearms, a red scarf on grey hair and a hard judging stare, a long wooden bread paddle or a pike held correctly in both hands"
+  },
+  "JOSSE": {
+   "nom": "Josse, militia boy",
+   "en": "a tall clumsy human boy of sixteen with pimples, a helmet too large for his head and sleeves too short, gripping a long pike with white knuckles"
+  },
+  "DOCKER_A": {
+   "nom": "First docker",
+   "en": "a bald barrel-bellied human docker of 50 with a broken front tooth, a rope over his shoulder and a sleeveless canvas shirt"
+  },
+  "DOCKER_B": {
+   "nom": "Second docker",
+   "en": "a thin tall human docker of 55 with a grey beard, a red scarf round his neck, one squinting eye and a leather hook at his belt"
+  },
+  "SYLLANDIL": {
+   "nom": "Syllandil, inquisitor",
+   "en": "a tall elderly High Elf man with pale golden skin, long pointed ears, smooth white hair and a soft professor’s face, in an immaculate black robe with thin gold piping, a pen between his fingers"
+  },
+  "MILITIA": {
+   "nom": "The harbor militia",
+   "en": "twenty frightened townspeople in mismatched helmets and aprons, fishermen, bakers and boys, holding long pikes behind a salt cart and heaped sacks, wet sand, smoke"
+  },
+  "OLD_FISHERMAN": {
+   "nom": "Old fisherman",
+   "en": "a stooped human fisherman of 70 with a brown creased face, a white beard, a knitted cap and wet oilskins"
+  },
+  "SHIELD_SOLDIERS": {
+   "nom": "Landing soldiers",
+   "en": "tall High Elf soldiers in gilded armor with winged helmets, advancing shoulder to shoulder under tall golden shields"
+  },
+  "DESKS": {
+   "nom": "Sixty desks",
+   "en": "sixty small empty wooden school desks in straight rows, each with a clean inkwell and a closed book"
+  },
+  "HEART_CRATE": {
+   "nom": "The crate",
+   "en": "a wooden crate the size of a small barrel, bound with iron, faint blue light leaking between the planks and its nails trembling"
+  },
+  "MOP_WOMAN": {
+   "nom": "Woman with the mop",
+   "en": "a tiny thin worker woman in rags with ankle chains, a mop and a wooden bucket"
+  },
+  "EYE": {
+   "nom": "The shut eye",
+   "en": "a gigantic closed eyelid of riveted tarnished brass, as high as a house, curved and smooth, water running down it"
+  },
+  "GIANT_DARK": {
+   "nom": "The giant sitting up",
+   "en": "the immense black outline of a shoulder and a head, mountain-sized, only visible because it hides the stars"
+  },
+  "QUINTUS_LATER": {
+   "nom": "Quintus, on his feet",
+   "en": "a skinny freckled human soldier of nineteen with ears sticking out, a thin neck and pale eyes, in a patched dark red wool uniform and iron cap, limping on his left leg, a lantern in his hand"
+  },
+  "LARETHIL_PALE": {
+   "nom": "Larethil, at the fort",
+   "en": "a tall High Elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, in a spotless long pale coat with gold clasps, black gloves"
+  },
+  "LARETHIL_MARSH": {
+   "nom": "Larethil, in the marsh",
+   "en": "a tall High Elf woman officer of middle age with golden skin, long pointed ears and white hair tied back, wearing a mud-caked black coat and a small copper mask pushed up on her forehead"
+  },
+  "FISH_WATCHER": {
+   "nom": "The man with the fish",
+   "en": "a tall High Elf soldier in badly fitting workman’s clothes, a wool cap pulled down over long pointed ears, a hard golden face, holding up a mackerel and not looking at it"
+  },
+  "WOOL_CAP": {
+   "nom": "The shepherd in the wool cap",
+   "en": "a hard-faced human shepherd of 35 with frost in his brown beard and a dark wool cap pulled low, a patched sheepskin coat, lying flat behind a rock or standing very still"
+  },
+  "GLOVED_LADY": {
+   "nom": "The lady in the fine gloves",
+   "en": "an elegant High Elf woman of uncertain age with flawless golden skin, long pointed ears and silver-blond hair under a grey hood, very fine dove-colored gloves, a pleasant family smile"
+  },
+  "LIVIA": {
+   "nom": "Livia Cento, courier",
+   "en": "a tall human woman of 28 with long bright red hair in a loose tail, a wide laughing mouth and a mud-splashed army courier’s leather jacket, a satchel on her hip, cards in her hand"
+  },
+  "FARMERS": {
+   "nom": "The farmer and his wife",
+   "en": "a human farming couple in their fifties, he bald and stooped with a steaming milk pail, she broad and white-faced in a torn shawl, standing apart from each other"
+  },
+  "HELVION": {
+   "nom": "Helvion Sarn, artificer",
+   "en": "a burly human artificer of 55 with a heavy jaw, grey stubble, a scorched leather cap and thick scarred fingers, brass calipers hanging from his neck, always frowning at something"
+  },
+  "MEROVAL": {
+   "nom": "Inspector Meroval",
+   "en": "a well-groomed human inspector in his forties with neatly combed brown hair, a warm smiling face and a spotless grey work coat, a quill behind his ear, a slate under one arm"
+  },
+  "LOOKOUT": {
+   "nom": "The old lookout",
+   "en": "a bony human coast lookout of 70 with a white stubbled chin, watery far-sighted eyes and a moth-eaten sailor’s coat, a tin cup shaking in his hand"
+  },
+  "TILLY": {
+   "nom": "The deserter",
+   "en": "a human woman soldier of 22 with a shaved head, a bandaged hand and hollow staring eyes, wearing a kitchen apron over a torn dark red uniform, always seated facing the door"
+  },
+  "HESTOR": {
+   "nom": "Hestor Valens, warden",
+   "en": "a conscientious human warden of 60 with a grey military moustache, a polished old breastplate and reading glasses on a cord, two letters held side by side in his hands"
+  },
+  "AYLEID_DEAD": {
+   "nom": "The sleepers of Vilverin",
+   "en": "tall ancient elven corpses, parchment skin over fine bones, long pointed ears, tarnished feathered armor, lying in white stone niches with arms at their sides"
+  },
+  "LIBRARY_CLERK": {
+   "nom": "The library clerk",
+   "en": "the translucent grey ghost of a small human clerk with a tightly buttoned collar, thin combed hair and an eager polite smile, a floating quill beside his hand, shelves visible through his body"
+  },
+  "MARSH_GUIDE": {
+   "nom": "The marsh guide",
+   "en": "an Argonian lizard-man fisherman with a practical latex reptile face, mottled green scales, a soft yellow throat, patient golden eyes and a woven reed hat, a fishing spear on his shoulder"
+  },
+  "WULEEN": {
+   "nom": "Wuleen, village elder",
+   "en": "an old Argonian lizard-woman with a practical latex reptile face, dull bronze scales, a crest of broken quills and a necklace of river shells, leaning on a paddle, half in dark water"
+  },
+  "AUDE": {
+   "nom": "Aude, young mage",
+   "en": "a young human mage of 24 with sharp grey eyes, a long pointed nose and a brown braid wound round her head, wearing a thick dark green student’s robe, a hand shading her eyes"
+  },
+  "CORVUS": {
+   "nom": "Corvus, young mage",
+   "en": "a very young human mage of 18 with a pale moon face, black fringe and bitten nails, swallowed by a dark green student’s robe, a knitted cap in his fist"
+  },
+  "TIBERIUS": {
+   "nom": "Tiberius, young mage",
+   "en": "a big good-natured human mage of 22 with red cheeks, curly fair hair and a dark green student’s robe, three people’s bags hanging from his shoulders"
+  },
+  "IMPS": {
+   "nom": "The imps",
+   "en": "a swarm of hundreds of winged demon imps the size of cats, wrinkled red-black hides, needle teeth, bat wings and ember eyes, practical puppets, moving like one cloud"
+  },
+  "KYNREEVE": {
+   "nom": "The Kynreeve",
+   "en": "a seven-foot demon captain with charcoal skin cracked with dull red light, two short backswept horns, calm yellow eyes and jagged black armor, a long notched sword held point down"
+  },
+  "NIRYA": {
+   "nom": "Nirya",
+   "en": "a High Elf woman guard of 45 with golden skin, long pointed ears, the left one badly scarred, short ash-colored hair and a weary shut face, in tarnished gilded armor under a white cloak"
+  },
+  "VAELION_GUARDS": {
+   "nom": "Vaelion’s guards",
+   "en": "three High Elf guards of middle age, golden tired faces, long pointed ears, tarnished gilded armor under white cloaks, no helmets, spears lowered, former students who do not look like soldiers"
+  },
+  "DEAD_GUARDS": {
+   "nom": "The two empty guards",
+   "en": "two suits of ancient silver-grey armor walking stiffly side by side with nobody inside them, round glass helmets full of faint blue mist, long unlit lances, dust falling from the joints"
+  },
+  "VAELION_SUNBIRD": {
+   "nom": "Vaelion, aboard and on the moon",
+   "en": "a very old, very tall, thin High Elf man with papery golden skin, long pointed ears, white hair tied at the nape and kind watery eyes, in an ivory robe with an ash-black hem"
+  },
+  "AHNISSA": {
+   "nom": "Ahnissa, Dro’zhan’s mother",
+   "en": "a tiny old Khajiit cat-woman with a practical latex cat face, faded sand-colored fur, one clouded eye, large amber eyes like her son’s and a patched blue house dress, holding a ladder"
+  },
+  "OLD_NEIGHBOR": {
+   "nom": "The old neighbor",
+   "en": "a very old bent Khajiit cat-woman with a practical latex cat face, almost white fur, no teeth and a brown striped blanket, a tabby kitten asleep in her two cupped hands"
+  },
+  "GIANT_FOOT": {
+   "nom": "The giant’s foot and knee",
+   "en": "a gigantic riveted brass foot as big as an inn standing in a boiling river, a brass shin rising into torn mist and a knee the size of a bell tower, water streaming down"
+  },
+  "GIANT_PLAIN": {
+   "nom": "The giant, standing",
+   "en": "a mountain-tall man made of riveted tarnished brass standing in dark fields, a stern blank bearded face among the clouds, eyes shut, one foot raised above tiled roofs, steam at every joint"
+  },
+  "GIANT_FALLING": {
+   "nom": "The giant coming apart",
+   "en": "a mountain-tall brass man losing its plates one by one, hundreds of curved sheets of metal floating down slowly and lying flat in dark fields without a sound, the inner frame showing"
+  },
+  "HOPE": {
+   "nom": "The Hope of Cyrodiil",
+   "en": "a honey-colored riveted brass ship without mast or sails, open deck with a railing of glass panes, a round glass cabin at the bow, two hatches, a blue glow under the hull"
+  },
+  "HULL_WRECK": {
+   "nom": "The wreck of the hull",
+   "en": "a long pierced brass hull on wooden blocks, caked with dry mud, rows of rivets along the curve, a large empty round socket at its center, big enough to sit in"
+  },
+  "SHIP_RUIN": {
+   "nom": "The unfinished ship",
+   "en": "an unfinished brass ship as big as an inn on trestles, no mast, no sails, gaps in the riveted hull, three metal spheres hanging above it on long copper arms"
+  },
+  "SUNBIRD": {
+   "nom": "The Sunbird",
+   "en": "a slender High Elf flying ship of pale gold and white wood, two long folded wings like blades, a high curved prow, a warm golden light along the keel, elegant and worn"
+  },
+  "HEART": {
+   "nom": "The heart, large blue stone",
+   "en": "a rough blue crystal the size of a human head, cloudy inside, one side split by a white crack, a faint cold inner light, everything metal near it trembling"
+  },
+  "THREE_PAPERS": {
+   "nom": "The three papers",
+   "en": "three old papers side by side: a long list in tiny neat brown handwriting, a mountain map covered in strange angular notes, and a single sheet with one elegant signature"
+  },
+  "PARDON": {
+   "nom": "The pardon",
+   "en": "a folded official sheet with a round red seal, creased and water-stained, softened by months inside a coat, a few lines of black writing and one name"
+  },
+  "LEAD_BOX": {
+   "nom": "The lead box",
+   "en": "a small plain grey lead casket with a hinged lid, heavy for its size, scratched, a thread of cold blue light showing along the edge when it is opened"
+  },
+  "CLAMP": {
+   "nom": "The clamp",
+   "en": "a thick ring of dark Dwemer brass as wide as a cartwheel, in two hinged halves with a heavy screw, angular engravings, heat stains running round it"
+  },
+  "CHART": {
+   "nom": "The star chart",
+   "en": "a large dark blue parchment with white dots, thin gold lines and the outline of a red moon with many named craters, one of them ringed in gold"
+  },
+  "WARD_GLASS": {
+   "nom": "The ward glass",
+   "en": "tall panes of faintly violet glass as high as a man, tiny silver signs along the edges, a slow shimmer moving inside like breath on a window"
+  },
+  "AIR_LANTERN": {
+   "nom": "The air lantern",
+   "en": "a heavy brass lantern with thick violet glass and a tall steady white flame, surrounded by a visible round bubble of slightly hazy air ten paces wide"
+  },
+  "BLUE_ROPE": {
+   "nom": "Yara’s blue rope",
+   "en": "a long coil of climbing rope dyed bright faded blue, frayed ends bound with thread, the only strong color in a cold grey stone landscape"
+  },
+  "BLUE_FISH_BOWL": {
+   "nom": "The bowl with the blue fish",
+   "en": "a small child’s wooden bowl worn thin from use, with a simple blue fish painted at the bottom, held carefully in two old brown hands"
+  },
+  "CALIPERS": {
+   "nom": "Helvion’s calipers",
+   "en": "a pair of old brass calipers polished by years of use, hanging by a leather cord from a rail, swinging slowly with nobody holding them"
+  },
+  "ARMY": {
+   "nom": "The elven army",
+   "en": "hundreds of High Elf soldiers in tarnished gilded armor and winged helmets with torches in heavy rain, black banners showing three white feathers round an eye, siege ladders on wet ground"
   }
+ },
+ "lieux": {
+  "CELL": {
+   "nom": "Prison cell",
+   "en": "a low stone prison cell with rotten straw, a thick iron-bound door, one guttering candle on the floor and rain blowing through a high barred slit"
+  },
+  "CORRIDOR": {
+   "nom": "Dungeon corridor",
+   "en": "a narrow vaulted dungeon corridor of black wet stone, a row of barred doors, one smoking torch and a worn spiral stair at the far end"
+  },
+  "KITCHEN": {
+   "nom": "The fort’s kitchens",
+   "en": "a low smoky fort kitchen with a huge hearth, a boiling iron pot, hanging hams, stacked flour sacks and an iron grate in the flagstones"
+  },
+  "DRAIN": {
+   "nom": "The drain",
+   "en": "a round brick drain barely wide enough to crawl, ankle-deep black water, slime on the walls and a disc of grey light far away"
+  },
+  "HILLS": {
+   "nom": "Rocky hills",
+   "en": "steep bare hills at night in heavy rain, a shallow overhang of black rock, streaming mud and small lantern lights moving far below in the valley"
+  },
+  "BORDER": {
+   "nom": "The red stones",
+   "en": "a wind-swept stony pass at grey dawn, a crooked line of waist-high boulders painted flaking red, wet yellow grass and low racing cloud"
+  },
+  "INN": {
+   "nom": "The inn by the well",
+   "en": "a small bare upstairs inn room with mud walls, one table, two straw beds, a clay oil lamp and a shuttered window over a stone well"
+  },
+  "OUTPOST": {
+   "nom": "Legion outpost",
+   "en": "a cramped timber guardroom with a long scarred table, a black iron stove, dark red banners gone brown with smoke and one narrow window full of night"
+  },
+  "OUTPOST_HILL": {
+   "nom": "Hill behind the outpost",
+   "en": "a steep wet hillside at night behind a small wooden palisade fort with two torches, thorn bushes, mud and drifting ground fog"
+  },
+  "FERRY": {
+   "nom": "The ferry",
+   "en": "a wide grey river in autumn mist, a flat wooden ferry on a wet rope, bare willows, and a muddy landing with a guard hut on the far bank"
+  },
+  "ELF_SHIP": {
+   "nom": "Below deck, elven ship",
+   "en": "a narrow curved ship cabin of pale wood, swinging lantern, two hammocks, a porthole full of black waves and water running along the floor"
+  },
+  "WAGON": {
+   "nom": "The caravan wagon",
+   "en": "the inside of a covered wagon hung with rugs, copper pots and drying peppers, a small charcoal brazier, canvas walls glowing amber and swaying"
+  },
+  "PASTURE": {
+   "nom": "The hill pasture",
+   "en": "a high stony pasture under low grey cloud, thin sheep, a dry-stone hut with a turf roof, and a dark cleft in the mountain above"
+  },
+  "HARBOR_OFFICE": {
+   "nom": "Harbor office",
+   "en": "a cluttered wooden harbor office with tide charts, coils of rope, a big desk, a brass bell and one wide window over masts and grey sea"
+  },
+  "DOCK_FOG": {
+   "nom": "The dock in the fog",
+   "en": "a black stone dock filled with thick sea fog, dim cliffs of scaffolding, hanging chains, small lanterns fading in and out and a dull orange glow of furnaces somewhere below"
+  },
+  "DRYDOCK": {
+   "nom": "The dry dock in Alinor",
+   "en": "a stone dry dock as long as a valley, cliffs of scaffolding, chains, cranes and furnaces, thousands of tiny lanterns, fog, a black sea behind closed gates"
+  },
+  "BEDROOM": {
+   "nom": "The children’s bedroom",
+   "en": "a tall pale marble bedroom with three small carved beds neatly made, wooden toys on a shelf, frost on the windows and a bright log fire"
+  },
+  "CAMP": {
+   "nom": "The camp",
+   "en": "a roadside camp in a bare autumn wood at night, a small dying fire, black wet trunks, dead leaves and a red moon behind thin cloud"
+  },
+  "IRIUS_ROOMS": {
+   "nom": "Irius’s rooms",
+   "en": "a cramped attic room choked with books and rolled charts, a small stove, a brass telescope at a round window and hundreds of tallow candle stubs"
+  },
+  "TAVERN_YARD": {
+   "nom": "Tavern yard",
+   "en": "a narrow cobbled yard behind a tavern at night, barrels, a wooden bench under a dripping eave, high walls and one lantern over a back door"
+  },
+  "SHAFT": {
+   "nom": "The brass shaft",
+   "en": "an immense round shaft sinking into the earth, walls of riveted green-stained brass, a narrow spiral stair without a rail and hanging broken pipes"
+  },
+  "DOOR_HALL": {
+   "nom": "The hall of the door",
+   "en": "a tall silent hall of tarnished brass with a round seamless door as wide as a cart, organ-like pipes set around it, thick dust on the floor"
+  },
+  "GALLERY": {
+   "nom": "The gallery",
+   "en": "a long black gallery with a row of tall brass alcoves on each side, a motionless metal soldier in each one, broken pipes and shallow oily water"
+  },
+  "SHIP_HALL": {
+   "nom": "The hall of the ship",
+   "en": "a round cavern of brass like the inside of a bell, workbenches, chains, a wooden cradle in the middle and an iron roof of folded petals high above"
+  },
+  "RUIN_MOUTH": {
+   "nom": "The mouth of the ruin",
+   "en": "a bare mountainside at night, a cracked brass archway half buried in rubble, dead thorn trees, cold stars and a dark river valley far below"
+  },
+  "SKY": {
+   "nom": "High sky",
+   "en": "a vast black-blue upper sky above a sea of torn cloud, the curved edge of the world glowing thinly, hard white stars"
+  },
+  "ANVIL": {
+   "nom": "The harbor of Anvil",
+   "en": "a small medieval harbor town at night, tiled roofs, a stone chapel, crowded quays, a lighthouse, hundreds of yellow windows facing a black sea"
+  },
+  "SHIP_CABIN": {
+   "nom": "Inside the ship",
+   "en": "a cramped round cabin of sweating brass, one wooden bench, a round porthole, coils of pipe furred with frost and blue light rising from a floor grille"
+  },
+  "MOON_PLAIN": {
+   "nom": "The plain of the red moon",
+   "en": "a dead plain of dark red ash under a black starry sky, broken stone ridges, an enormous blue and white world hanging overhead"
+  },
+  "MOON_VILLAGE": {
+   "nom": "The village on the moon",
+   "en": "a cluster of very small round clay houses half drowned in red ash, low doorways, broken awnings, black sky, blue light from the world above"
+  },
+  "MOON_HOUSE": {
+   "nom": "The house on the moon",
+   "en": "a tiny round clay room with a low ceiling, four small beds in a row under dusty blankets, wooden bowls on a shelf, red ash on the floor"
+  },
+  "PYLON": {
+   "nom": "The Pylon chamber",
+   "en": "a vast round chamber of black rock around a colossal column of dark crystal and metal, three floating stone rings, six golden beams, carved moons, a small stone seat at its foot"
+  },
+  "STREET": {
+   "nom": "The quiet street",
+   "en": "a quiet sunlit street of whitewashed houses, blue painted front door, flowerpots on the step, swept cobbles, washing on a line, clear bright noon sky"
+  },
+  "PROPERTY_ROOM": {
+   "nom": "The property room",
+   "en": "a long low stone room lined with wooden shelves and numbered lockers, an overturned bench across the door, prisoners’ bundles, one lantern, smoke along the ceiling"
+  },
+  "INFIRMARY": {
+   "nom": "The infirmary",
+   "en": "a long vaulted sickroom with two rows of iron beds burning, flaming blankets, fallen roof beams, hanging smoke and a tall window glowing orange"
+  },
+  "VARO_OFFICE": {
+   "nom": "The captain’s office",
+   "en": "a small round tower office with wide cracks in its walls, a roaring iron stove, ledgers all over the floor, a desk with one letter on it, rain through a broken window"
+  },
+  "COURTYARD": {
+   "nom": "The fort courtyard",
+   "en": "a walled fortress courtyard lit by burning stables, thousands of raindrops hanging motionless in the air, red with firelight, wet cobbles, smoke standing still"
+  },
+  "BACK_STAIR": {
+   "nom": "The soup stair",
+   "en": "a cramped servants’ staircase of worn stone inside a thick wall, grease marks at shoulder height, smoke creeping up between the steps and one small lantern"
+  },
+  "FORT_BURNING": {
+   "nom": "Fort Breakstone burning",
+   "en": "a square black stone fortress on a mountainside at night, its roofs burning, one tower fallen, sparks pouring up into heavy cloud, rain thinning"
+  },
+  "FORT_WHOLE": {
+   "nom": "Fort Breakstone unburned",
+   "en": "a square stone fortress standing whole and quiet on a mountainside at night, every tower upright, warm lamps in its small windows, no smoke, no fire, no rain"
+  },
+  "ROCKS": {
+   "nom": "The first rocks",
+   "en": "a tumble of big wet black boulders on a muddy mountain slope at night, orange firelight from behind, thin rain, darkness falling away below"
+  },
+  "GULLY": {
+   "nom": "The thorn gully",
+   "en": "a narrow mountain gully at night choked with brambles, wet black earth, a flat overhanging rock above, thin moonlight between clouds"
+  },
+  "TOLLHOUSE": {
+   "nom": "The tollhouse",
+   "en": "a cramped one-room timber tollhouse on a hill, a long scarred table, a black iron stove, a pot of soup, a lantern standing in the only window, a back door on the dark"
+  },
+  "TOLLHOUSE_STEP": {
+   "nom": "The back step",
+   "en": "the back step of a small stone tollhouse at night, a low door behind, wet nettles, a dripping gutter and black hills beyond"
+  },
+  "TALL_GRASS": {
+   "nom": "The tall grass",
+   "en": "an endless field of waist-high wet grass at night, two lines of torches closing in from either side, low mist, a black cliff in the distance"
+  },
+  "NARROWS": {
+   "nom": "The narrows below the ruin",
+   "en": "a rocky passage twenty paces long between two grey walls, a slope of loose stones on one side, a high ledge on the other, mules at the far end, frost"
+  },
+  "HOLLOW": {
+   "nom": "The sheltered hollow",
+   "en": "a small grassy hollow behind a cliff at dawn, pale yellow grass, one red painted stone, two fading moons in a white sky, no wind"
+  },
+  "PATH_DOWN": {
+   "nom": "The path down",
+   "en": "a dry stony goat path going down bare ochre hills in white morning haze, cracked mud, thorn scrub and one thread of smoke far below"
+  },
+  "LEANWELL": {
+   "nom": "Leanwell village",
+   "en": "a poor desert-edge village of yellow mud walls under a white hazy sky, one sloping dirt street, a blue eye painted above every door, a stone well"
+  },
+  "LEANWELL_NIGHT": {
+   "nom": "Leanwell at night",
+   "en": "a poor desert village of mud-brick houses at night, a blue painted eye over every door, a dusty square with a stone well, torches, dust haze, a blurred red moon"
+  },
+  "BUCKET_INN": {
+   "nom": "The Leaky Bucket",
+   "en": "a low dim village taproom with mud walls, a plank counter, a few tables, a worn striped rug, clay jars, an old bucket dripping from a beam, white light in the doorway"
+  },
+  "BACK_ROOM": {
+   "nom": "The inn’s back room",
+   "en": "a small windowless back room with mud walls, one table, sacks of lentils, three pallets on the floor and a clay oil lamp, long brown shadows"
+  },
+  "SHRINE": {
+   "nom": "The shrine of Mara",
+   "en": "a cool chamber cut in yellow rock, a worn fresco of two goddesses, one with four arms, a stone altar, four straw pallets, a single shaft of dusty light"
+  },
+  "FORGE": {
+   "nom": "Hadring’s forge",
+   "en": "a dark open-fronted village forge, red coals, a huge anvil, tools hanging in rows, a heap of coal against the back wall, white glare from the street outside"
+  },
+  "RAVINE": {
+   "nom": "The ravine",
+   "en": "a steep dry ravine of crumbling yellow rock with thorn bushes, a narrow ledge halfway down, white hazy sky above, loose stones"
+  },
+  "PALMS": {
+   "nom": "The three palms",
+   "en": "three leaning palm trees at the edge of a dark desert at night, two loaded wagons, mules, low lanterns, drifting dust and a blurred red moon"
+  },
+  "WAYREST_ROAD": {
+   "nom": "The road below Wayrest",
+   "en": "a muddy road between bare hedges under white overcast sky, the slate roofs and high grey rampart of a hill city in the distance"
+  },
+  "WAYREST_GATE": {
+   "nom": "The south gate of Wayrest",
+   "en": "a high wet stone gate in a grey city wall, slate roofs climbing a hill behind, a long line of travelers, a clerk’s table under the arch, fine rain"
+  },
+  "MAIN_STREET": {
+   "nom": "Main Street, Wayrest",
+   "en": "a crooked cobbled city street of tall narrow slate-roofed houses, hanging signs, puddles, a corner shop with a wide window, white overcast light"
+  },
+  "BARBER_SHOP": {
+   "nom": "The barber’s shop",
+   "en": "a small tidy corner shop with one worn leather chair, a basin, a cracked mirror, bottles on shelves and pale street light through a wide window"
+  },
+  "DARK_LANTERN": {
+   "nom": "The Dark Lantern",
+   "en": "a wood-paneled city inn room, upturned benches, one black iron lantern, a small table in shadow under the stairs with a full glass of wine on it"
+  },
+  "FISH_STREET": {
+   "nom": "The fish stall",
+   "en": "a narrow market street with a dripping fish stall, silver mackerel on wet slate, a green door twenty paces away, passersby and grey daylight"
+  },
+  "MARA_INFIRMARY": {
+   "nom": "Maren’s infirmary",
+   "en": "a whitewashed low infirmary built against a rampart, a row of cots, steaming copper basins, sheets drying on lines and one small lamp"
+  },
+  "CANDLE_STAIR": {
+   "nom": "The stair behind the candle shop",
+   "en": "a steep wooden staircase behind a candle shop, thousands of tallow candles hanging by their wicks, wax on every step, one weak flame"
+  },
+  "NAHLA_ROOM": {
+   "nom": "Nahla’s back room",
+   "en": "a tiny windowless back room walled with leaning stacks of old books, a round table, a small iron stove, one candle and a low back door"
+  },
+  "NAHLA_CELLAR": {
+   "nom": "Nahla’s cellar",
+   "en": "a low brick cellar crammed with crates of books, a pot steaming on a small stove, one candle on a barrel and steep wooden steps into darkness"
+  },
+  "ATTIC": {
+   "nom": "The attic on Bookbinders’ Row",
+   "en": "a cramped dusty attic under slate roof beams, a warm chimney, cobwebs and thin blades of lamplight coming up between the floorboards"
+  },
+  "MARELLE_ROOM": {
+   "nom": "Marelle’s room, from above",
+   "en": "a book-lined room seen from directly above through a gap in the ceiling, a table with one lamp, four chairs and a full glass of water"
+  },
+  "WAYREST_ALLEY": {
+   "nom": "Alley in Wayrest",
+   "en": "a narrow crooked alley at night between tall slate houses, running gutters, wet cobbles, shuttered windows and lantern light coming round a corner"
+  },
+  "SYLLANDIL_OFFICE": {
+   "nom": "The office next to the archives",
+   "en": "a small very tidy stone office with a polished desk, a lamp, a glass inkwell, papers in straight piles, two chairs and one high window"
+  },
+  "RIVER_WAYREST": {
+   "nom": "The river at Wayrest",
+   "en": "a wide cold grey river at sunrise under low mist, muddy banks, wooden washing steps and the back walls of slate houses"
+  },
+  "SHEAFDALE": {
+   "nom": "Sheafdale",
+   "en": "a hamlet of eleven stone houses in unharvested wheat at the foot of mountains, closed shutters, a well in the square, an overturned bucket, low grey sky"
+  },
+  "ORSEL_HOUSE": {
+   "nom": "The Orsels’ house",
+   "en": "a dark cold farmhouse bedroom, floorboards torn up, two still shapes under one white sheet on a wooden bed, a single blade of daylight"
+  },
+  "MIRA_KITCHEN": {
+   "nom": "Mira’s kitchen",
+   "en": "a warm crowded farmhouse kitchen with a big clay oven, a long table, straw mattresses along the wall and strings of onions"
+  },
+  "ODRAN_STABLE": {
+   "nom": "Odran’s stable",
+   "en": "a low dark farm stable with one thin cow, a wooden manger, deep straw, a hanging lantern and gaps of evening light between the planks"
+  },
+  "WHEAT": {
+   "nom": "The wheat field",
+   "en": "tall unharvested wheat at night, higher than a man’s waist, black grove behind, a sliver of moon, dry rustling, a dim village beyond"
+  },
+  "GRAVEYARD": {
+   "nom": "The graveyard of Sheafdale",
+   "en": "a small sloping field of low stones beside a hamlet at white misty morning, one fresh open grave and a heap of brown earth"
+  },
+  "PASS_WAGON": {
+   "nom": "The road up to the pass",
+   "en": "a steep mountain cart road in cold fog, three painted wagons with squeaking wheels, mules, wet heather and black rock"
+  },
+  "PASS": {
+   "nom": "The mountain pass",
+   "en": "a stony road between two steep slopes of brown heather, blocked by a rockslide taller than a man, a dead fire, fog, three covered wagons"
+  },
+  "CITY_WALL_NIGHT": {
+   "nom": "Outside the wall of Wayrest",
+   "en": "the foot of a high city rampart before dawn, a small postern door, frost on the grass, a black mountain ahead and a thin red crescent moon"
+  },
+  "LANTERN_ROOM": {
+   "nom": "A room at the Dark Lantern",
+   "en": "a small dark inn bedroom with three empty unmade beds, a window over a rampart and one candle on the sill"
+  },
+  "MINE_ROAD": {
+   "nom": "Camp on the mine road",
+   "en": "a bare stony mountain road at night with a very small fire, frost on the rocks, a huge black sky full of stars"
+  },
+  "MOONS_ALIGNED": {
+   "nom": "The two moons",
+   "en": "a black starry sky over a mountain ridge, a small white moon standing exactly in front of a big thin red crescent moon"
+  },
+  "HOLLOW_SHAFT": {
+   "nom": "The great shaft",
+   "en": "a wide round shaft going straight down into darkness, walls of smooth yellow brass without rust, a row of metal rungs and warm rising vapor"
+  },
+  "THRESHOLD": {
+   "nom": "The hall of the singing door",
+   "en": "a round room lined with clean yellow brass, a smooth door without handle, five metal bars of different lengths on the wall, a mallet on a chain"
+  },
+  "SLABS": {
+   "nom": "The corridor of slabs",
+   "en": "a long brass-walled corridor lit by small flameless lamps, its floor laid in even rows of large slabs, a copper band across the middle, white chalk crosses"
+  },
+  "JUNCTION": {
+   "nom": "The room of three doors",
+   "en": "a round brass room with three round doors of overlapping metal leaves and a metal drum on a stand in the center"
+  },
+  "KEEPER_ROOM": {
+   "nom": "The keeper’s room",
+   "en": "a small Dwemer repair workshop of dull brass, a workbench with pliers still gripping a screw, an overturned stool, pipes along the wall, one lamp"
+  },
+  "GUARDROOM": {
+   "nom": "The room of the three cubes",
+   "en": "a large square brass hall with three metal cubes on pedestals and a massive door pierced by three square holes at chest height"
+  },
+  "WORKSHOP": {
+   "nom": "The workshop of the ship",
+   "en": "a vast brass hall whose ceiling is lost in darkness, workbenches with tools sorted by size, trestles, copper arms and a slow blue glow on the far wall"
+  },
+  "PLATEAU": {
+   "nom": "The plateau",
+   "en": "a bare plateau of grey rock at the foot of a cliff with a wide round shaft of gleaming yellow metal in its center, warm vapor rising, cold still air"
+  },
+  "LEDGE": {
+   "nom": "The ledge",
+   "en": "a narrow rock ledge six meters above a gorge, dwarf thorn bushes, frost on the stone and a strip of darkening sky"
+  },
+  "PASS_ROAD": {
+   "nom": "The road over the pass",
+   "en": "a frozen mountain track at night between snow patches and black boulders, a huge clear sky full of stars and no moon"
+  },
+  "WAY_STATION": {
+   "nom": "The way station",
+   "en": "an isolated stone mountain inn at night, frozen mud yard, stable with a half door, one lit window throwing yellow light on frost"
+  },
+  "STATION_YARD": {
+   "nom": "The way station yard",
+   "en": "a frozen mud yard at night in front of a low stone inn, one lit shuttered window, a stable door, snow along the walls and a cart without wheels"
+  },
+  "STATION_STABLE": {
+   "nom": "The way station stable",
+   "en": "a dark low stable of stone and rotten beams, six mules in a row, straw, steam and a small plank door with lamplight in the cracks"
+  },
+  "SHEEPFOLD": {
+   "nom": "The sheepfold",
+   "en": "a dry-stone sheepfold at the bottom of a pass in grey dawn, breath of sheep, a turf hut, frost on the wall, two old women in black"
+  },
+  "MILESTONE": {
+   "nom": "Milestone Seven",
+   "en": "a mossy waist-high milestone beside a faded road at night, a small campfire, a two-wheeled cart with blankets, black mountains, a sky full of stars with no moon"
+  },
+  "CITY_BRIDGE": {
+   "nom": "The bridge of the Imperial City",
+   "en": "a long white stone bridge over a grey lake crowded with vegetable carts, leading to a walled island city under a white tower whose top is lost in low cloud"
+  },
+  "CITY_GATE": {
+   "nom": "The gate with nine niches",
+   "en": "a tall white stone city gate with nine arched niches above it, stone kings standing in eight, the ninth empty, fresh flowers on the ground beneath"
+  },
+  "SEAL_HALL": {
+   "nom": "The hall of seals",
+   "en": "a round windowless stone room, hundreds of bronze seals hanging on hooks, one carved armchair, a long table and iron lamps on chains"
+  },
+  "DARO_OFFICE": {
+   "nom": "Daro’s office",
+   "en": "a comfortable high office with plum velvet, a wide window over wet city roofs, a silver dish of pears, a strongbox, soft lamplight"
+  },
+  "STABLE_YARD": {
+   "nom": "The palace stable yard",
+   "en": "a brick stable yard in cold morning mist, saddled horses steaming, wet straw, red cloaks on hooks, a high grey wall"
+  },
+  "CALARA_WORKSHOP": {
+   "nom": "Calara’s workshop",
+   "en": "a scorched stone workshop crammed with glass vessels, copper rods, hanging tongs and soot-black beams, a large square glass tank in the middle"
+  },
+  "COOKSHOP": {
+   "nom": "The cookshop on the Waterfront",
+   "en": "a steamy low cookshop on a dock, frying fish, greasy tables, nets on the ceiling, fogged windows with masts beyond, evening rain"
+  },
+  "CAESO_OFFICE": {
+   "nom": "Caeso’s office",
+   "en": "a cramped palace office with shelves of tied files to the ceiling, two desks facing each other, two lunch napkins, one narrow window, grey light"
+  },
+  "DOCK_END": {
+   "nom": "The end of the dock",
+   "en": "the end of a wooden dock at night in drizzle, stacked barrels, black water and one swinging lantern"
+  },
+  "ENVOY_ROOM": {
+   "nom": "The envoy’s room",
+   "en": "a bare dim reception room with rust-red hangings, carved insect-shell lamps, a low table and incense smoke, a single chair behind the table"
+  },
+  "ELF_GARDEN": {
+   "nom": "The delegation garden",
+   "en": "a walled city garden at night, clipped hedges, a dry fountain, pale statues, wet gravel and an iron gate under a lamp"
+  },
+  "CITY_INN": {
+   "nom": "The inn in the Imperial City",
+   "en": "a narrow upstairs inn room with a sloping ceiling, three beds, one candle, a window over wet roofs and a dark tower, cloaks on the floor"
+  },
+  "LAKE_HANGAR": {
+   "nom": "The hangar on the lake",
+   "en": "a long wooden boat hangar on a misty lakeshore, tarpaulins, ropes, puddles, tall doors letting in cold white morning light"
+  },
+  "OLD_HULL": {
+   "nom": "The old hull",
+   "en": "the hull of a brass ship the shape of a seed, lying on its side, holed, green with age and packed with dried mud"
+  },
+  "ROOF_FORT": {
+   "nom": "The Roof",
+   "en": "a ruined mountain fort at night, sound stone walls and no roof, grass between the planks of a great hall open to the rain, one lit kitchen window"
+  },
+  "ROOF_CELLAR": {
+   "nom": "The Roof, the cellar",
+   "en": "an enormous black vaulted cellar like a buried cathedral, rows of thick pillars, puddles and darkness without an end"
+  },
+  "CLASSROOM": {
+   "nom": "The classroom in Alinor",
+   "en": "a tall cold white marble classroom with sixty empty dark wooden desks in perfect rows, shuttered narrow windows, thin blades of dawn light, floating dust"
+  },
+  "ANVIL_ROAD": {
+   "nom": "The mermaid",
+   "en": "the entrance to a harbor town under white overcast, a colossal weathered stone mermaid beside the road, tiled roofs and masts behind her"
+  },
+  "ANVIL_DOCK": {
+   "nom": "The dock at Anvil",
+   "en": "a long stone harbor dock with nets and barrels, a big wooden net hall at one end, a warehouse at the other, a breakwater, grey sea, low cloud"
+  },
+  "FULLERS_LANE": {
+   "nom": "Fuller’s Lane",
+   "en": "a narrow back lane of whitewashed houses under a grey sky, doors shut, one doorway nailed over with boards, a gutter, a smell of flour from a bakery"
+  },
+  "STREET_GREY": {
+   "nom": "The quiet street, bad weather",
+   "en": "a quiet street of whitewashed houses behind a chapel under heavy cloud, a blue painted front door, flowerpots on the step, wet cobbles"
+  },
+  "STREET_BATTLE": {
+   "nom": "The street of the blue door, during the battle",
+   "en": "a quiet deserted street of whitewashed houses under black storm cloud, one blue painted door standing open, flowerpots on the step, smoke above the roofs"
+  },
+  "NET_HALL": {
+   "nom": "The net hall",
+   "en": "a long tarred wooden shed hung with fishing nets and coils of rope, one narrow door, lanterns on hooks, benches and overturned boats"
+  },
+  "HALL_FIRE": {
+   "nom": "The net hall on fire",
+   "en": "a long tarred wooden shed burning from end to end beside a dock, one heavy plank door jammed in its frame, black smoke and rain of sparks"
+  },
+  "HARBOR_GATE": {
+   "nom": "The harbor gate",
+   "en": "a narrow stone gateway onto a beach blocked by a salt cart and sandbags, wet sand, golden shields coming up from longboats, smoke, wind"
+  },
+  "BREAKWATER": {
+   "nom": "The breakwater",
+   "en": "a narrow strip of wet black stone running out to sea, seaweed, breaking waves and three giant crossbows on wooden carriages"
+  },
+  "FLEET": {
+   "nom": "The fleet",
+   "en": "a line of twenty-five huge pale warships with tall curved sails like wings, filling the whole horizon of a grey sea in torn mist"
+  },
+  "CHAPEL": {
+   "nom": "The chapel",
+   "en": "a dim stone chapel at night full of wounded people on straw, hundreds of candles, tall brass candlesticks and wet cloaks hanging from the pews"
+  },
+  "NIGHT_SEA": {
+   "nom": "The dock of Alinor, gates open",
+   "en": "an enormous black stone dock with its sea gates open at night, sea water rushing in, torn chains, broken scaffolding, thick fog and hard stars above"
+  },
+  "DOCK_EMPTY": {
+   "nom": "The dock, gates open",
+   "en": "a stone dock as long as a valley, its gates standing open to a black sea, broken chains, scaffolding down like straw, drifting fog, a few lanterns burning on the ground"
+  },
+  "BREAKSTONE": {
+   "nom": "Fort Breakstone",
+   "en": "an old grey stone fortress against a mountainside at night in the rain, one leaning round tower, a burning stable yard, red firelight on wet walls, black slopes all around"
+  },
+  "INFIRMARY_FORT": {
+   "nom": "The burning infirmary",
+   "en": "a vaulted stone infirmary with two rows of iron beds on fire, a fallen ceiling beam, burning sheets, broken bottles, thick orange smoke"
+  },
+  "NARROWS_BORDER": {
+   "nom": "The narrows at the border",
+   "en": "a crack in a high cliff between two leaning rocks, a boulder as big as a cart balanced above it, a ruined watchtower, grey light before dawn"
+  },
+  "LEAKY_BUCKET": {
+   "nom": "The Leaky Bucket",
+   "en": "a low village inn room with yellow mud walls, five rough tables, a counter, a rug over a hatch, copper pans, dusty white light through half-closed shutters"
+  },
+  "PALM_ROAD": {
+   "nom": "The three palm trees",
+   "en": "three tall palm trees at a fork in a dusty road at night, a line of covered wagons with lanterns, grey hills one way, black desert the other"
+  },
+  "WAYREST_STREET": {
+   "nom": "A street in Wayrest",
+   "en": "a narrow cobbled street between tall timbered houses with slate roofs, shop signs, a baker’s corner door, wet stones, grey morning mist"
+  },
+  "NAHLA_SHOP": {
+   "nom": "Nahla’s back room",
+   "en": "a tiny back room walled with stacked books, a stove with a pot of soup, a torn map on the table under a candle, a locked door, warm brown light"
+  },
+  "BINDERS_ROOM": {
+   "nom": "Marelle’s apartment",
+   "en": "a scholar’s third-floor room seen from above through a gap in the ceiling boards, a round table with four chairs, one lamp, a perfect stack of papers"
+  },
+  "INTERROGATION": {
+   "nom": "The inquisitor’s office",
+   "en": "a bare tidy office with one lamp, a desk, a register, weapons lined up along the wall in order of size, a shuttered window, white plaster"
+  },
+  "SHEAFDALE_STABLE": {
+   "nom": "Odran’s stable",
+   "en": "a small stone stable at dusk, a manger with loose boards, deep straw, one thin cow, a crack of orange light through a plank door"
+  },
+  "SLAB_CORRIDOR": {
+   "nom": "The corridor of slabs",
+   "en": "a long brass-walled corridor lit by small flameless lamps, a floor of large slabs in rows, a copper band across the middle, three chalk crosses"
+  },
+  "CUBES_ROOM": {
+   "nom": "The room of three cubes",
+   "en": "a large square brass room with three metal cubes on three pedestals, one hissing steam, and a heavy door with three square holes at chest height"
+  },
+  "SHIP_WORKSHOP": {
+   "nom": "The ship workshop",
+   "en": "a vast dark Dwemer workshop, ceiling lost in blackness, workbenches with tools in order of size, copper arms overhead, a small blue light beating in the far wall"
+  },
+  "WAY_STATION_ROOM": {
+   "nom": "Inside the way station",
+   "en": "a low smoky inn room late at night, a fire kept by nobody, a table by the window with papers and a satchel, two untouched mugs of beer"
+  },
+  "IMPERIAL_BRIDGE": {
+   "nom": "The bridge to the Imperial City",
+   "en": "a long stone bridge over a grey lake crowded with carts, leading to a walled city on an island, an immense white tower rising into low cloud"
+  },
+  "CITY_GATE_NICHES": {
+   "nom": "The gate of nine niches",
+   "en": "a huge pale city gate with nine stone niches above the arch, eight statues and one empty, fresh flowers lying on wet paving below it"
+  },
+  "HALL_SEALS": {
+   "nom": "The hall of seals",
+   "en": "a round windowless stone hall under a tower, hundreds of wax seals in wall cases, one good chair, one long table, tall candles"
+  },
+  "CALARA_LAB": {
+   "nom": "Calara’s workshop",
+   "en": "a cluttered mage’s workshop with scorched beams, copper rods, a large glass tank on an iron stand, tongs, buckets of sand, green-shaded lamps"
+  },
+  "DELEGATION_GARDEN": {
+   "nom": "The delegation’s garden",
+   "en": "a small formal walled garden at night, white gravel, clipped dark hedges, a pale marble bench, one round paper lantern, an iron gate ajar"
+  },
+  "ROOF_YARD": {
+   "nom": "The Roof, courtyard",
+   "en": "the courtyard of an abandoned mountain fort, sound grey walls and no roofs, grass between wooden floor panels, one lit kitchen window, a great wooden gate, rain"
+  },
+  "ROOF_HALL": {
+   "nom": "The Roof, common room",
+   "en": "a big stone common room with new raw roof beams half covered in canvas, a long table, a wide hearth, mismatched chairs, lamps, rain ticking on cloth"
+  },
+  "ROOF_DOCK": {
+   "nom": "The Roof, the dry dock",
+   "en": "an enormous underground stone cellar, heavy chains, wooden scaffolding, lanterns, two moons painted on the far wall above rows of chalk marks, ceiling panels that open to the sky"
+  },
+  "IRIUS_OFFICE": {
+   "nom": "Irius’s office at the Roof",
+   "en": "a small stone tower room full of rolled charts, two old ledgers, an inkwell with a string tied to it, one lamp, a narrow window"
+  },
+  "MERMAID": {
+   "nom": "The great mermaid",
+   "en": "an immense weathered stone statue of a mermaid at the entrance to a harbor town, rain running down her face, a muddy road at her feet"
+  },
+  "CHAPEL_DIBELLA": {
+   "nom": "The chapel of Dibella",
+   "en": "a candlelit stone chapel at night, benches pushed to the walls, wounded people lying in rows, embroidered cloth cut for bandages, rain on the roof"
+  },
+  "BRIDGE_INN": {
+   "nom": "The inn by the bridge",
+   "en": "a low roadside inn beside an old stone bridge over a swollen dark river, thick mist, yellow windows, a handcart on the bridge, a thin red moon"
+  },
+  "BRIDGE_INN_ROOM": {
+   "nom": "Inside the inn by the bridge",
+   "en": "a warm crowded inn room with a card table by the fire, wet coats, a wooden staircase, small windows full of mist, lamplight on red wine"
+  },
+  "REEDS": {
+   "nom": "The reeds",
+   "en": "a flooded riverbank at night, tall black reeds, drifting ice, a broken stone bridge, lantern light on fast moving water"
+  },
+  "VILVERIN": {
+   "nom": "Vilverin, the white room",
+   "en": "a long underground hall of white carved stone lit by pale blue crystals, niches in both walls with bodies lying in them, a copper box wired to the lamps"
+  },
+  "OLD_LIBRARY": {
+   "nom": "The abandoned library",
+   "en": "an underground library with shelves as tall as houses fading into darkness, a wooden counter, an open register, an inkwell, dust like snow"
+  },
+  "BLACK_MARSH": {
+   "nom": "Black Marsh",
+   "en": "a flooded swamp under dripping giant trees, black water to the knee, houses on stilts, a plank walkway, small green lights hovering, warm grey mist"
+  },
+  "HIST_TREE": {
+   "nom": "The village tree",
+   "en": "a colossal ancient tree in a swamp clearing, smooth pale bark like skin, amber sap running slowly, roots under black water, a deep silence"
+  },
+  "SUNBIRD_CABIN": {
+   "nom": "Aboard the Sunbird",
+   "en": "a pale curved wooden cabin with gilded ribs and violet glass, white lamps, a narrow bench, a wooden toy horse on a shelf, stars outside"
+  },
+  "HOPE_DECK": {
+   "nom": "The deck of the Hope",
+   "en": "the open brass deck of a small flying ship, a railing of faintly glowing glass panes, two hatches, ropes, black sky and hard stars all round"
+  },
+  "HOPE_CABIN": {
+   "nom": "The glass cabin",
+   "en": "a round glass and brass cabin at the bow of a ship, a wooden wheel, a star chart in a frame, leather straps on the wall, red moonlight"
+  },
+  "HOPE_PASSAGE": {
+   "nom": "The passage",
+   "en": "a very narrow brass passage below deck, a row of people’s knees touching the opposite wall, one small round door in the middle, dim blue light under it"
+  },
+  "HEART_CHAMBER": {
+   "nom": "The heart chamber",
+   "en": "a cramped round brass chamber, a large blue stone held in a dark ring at its center, frost on the walls, cold blue light, a red burning mark on the door"
+  },
+  "THE_VOID": {
+   "nom": "The Void",
+   "en": "pure black space full of hard white stars, a small blue world far below on one side, an enormous dark red moon on the other, total silence"
+  },
+  "CRATER_RIDGE": {
+   "nom": "The ridge",
+   "en": "a sharp ridge of dark red rock above an immense crater, black starry sky, a huge blue world on the horizon, old footprints in ash"
+  },
+  "BURIED_DOOR": {
+   "nom": "The buried door",
+   "en": "a stone lintel almost covered in red ash at the foot of a cliff, two moons carved in it with faint blue light in the grooves, black sky"
+  },
+  "GUARDS_CORRIDOR": {
+   "nom": "The guards’ corridor",
+   "en": "a wide sloping stone corridor going down into darkness, three deep pits cut across it from wall to wall, a heavy chain on the wall, ash on the floor"
+  },
+  "OBSERVATORY": {
+   "nom": "The great hall",
+   "en": "a round domed stone hall filled by a giant instrument of nested brass and stone circles with long arms, a glowing image of a blue world hanging in the air"
+  },
+  "DORMITORY": {
+   "nom": "The dormitory",
+   "en": "a low stone room hung with forty small hammocks, a faded fresco of cats of every size walking toward two moons, a doorpost marked with children’s heights"
+  },
+  "GREENHOUSE": {
+   "nom": "The greenhouse",
+   "en": "a long underground greenhouse, empty planting beds with little name boards, walls thick with glittering sugar crystals, twenty small carved gravestones at the far end"
+  },
+  "PYLON_SHAFT": {
+   "nom": "The shaft of the Pylon",
+   "en": "an immense circular stone shaft with three ledges and four great stone blades, falling dust as slow as feathers, a pale light breathing at the bottom"
+  },
+  "WEYE": {
+   "nom": "Weye",
+   "en": "a small fishing village by a wide dark lake at night, tiled roofs, boats, carts being loaded with lanterns, the lights of a great walled city beyond"
+  },
+  "MEADOW_GATE": {
+   "nom": "The gate of the Roof, before dawn",
+   "en": "a wet grey meadow before sunrise, a high wooden gate in a stone wall with one lantern above it, mist, a sky without a moon"
+  },
+  "RIMMEN_ROOF": {
+   "nom": "The house near Rimmen",
+   "en": "a tiny two-room mud house at the end of a dusty village under a pale overcast sky, a half-mended reed roof, a ladder, a dry well"
+  }
+ }
 }
