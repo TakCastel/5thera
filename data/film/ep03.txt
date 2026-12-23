@@ -315,7 +315,7 @@ Mara. She’s only got the two. Like me.
 So they’ve let you out. Well, somebody has. What are you going to do now?
 
 [Medium close-up, static, 12s] Ilmiril has a good answer, and starts on it.
-> Medium close-up, static. {ILMIRIL}, seated on a pallet in {SHRINE}, begins to answer in a composed voice, like someone who has prepared it. Soft light from one side, painted goddesses dim behind her, sleeves rolled above raw wrists.
+> Medium close-up, static. {ILMIRIL}, seated on a pallet in {SHRINE}, begins to answer in a composed voice, her chin lifted, her hands folded. Soft light from one side, painted goddesses dim behind her, sleeves rolled above raw wrists.
 
 @ILMIRIL
 I shall find a town of a reasonable size. I’m qualified to teach. I’d want a room to myself, with a window, and after a month or two...
@@ -336,7 +336,7 @@ I don’t know. I thought there was more of it.
 And you, by the door?
 
 [Medium close-up, static, 5s] Titus had hoped she would not get to him.
-> Medium close-up, static. {TITUS}, standing by the entrance of {SHRINE}, shifts his shoulders against the rock, having hoped not to be asked. Soft light on half his face, cool rock behind, a man near a door out of habit.
+> Medium close-up, static. {TITUS}, standing by the entrance of {SHRINE}, shifts his shoulders against the rock, his eyes sliding away to the floor. Soft light on half his face, cool rock behind, a man near a door out of habit.
 
 @TITUS
 I’ve got to write a letter.
@@ -410,7 +410,7 @@ I was in a hurry.
 What do I owe you?
 
 [Medium close-up, static, 8s] Hadring is looking at the mark on the iron.
-> Medium close-up, static. {HADRING}, by the anvil in {FORGE}, holds half of the iron ring up to the light to see the maker’s stamp. Red coals on one side, white daylight on the other, a very big man being careful.
+> Medium close-up, static. {HADRING}, by the anvil in {FORGE}, holds half of the iron ring up to the light and squints at a tiny mark stamped in the metal. Red coals on one side, white daylight on the other, a very big man being careful.
 
 @HADRING
 That depends. Who’ve you got behind you? Keld won’t say.
@@ -651,7 +651,7 @@ Or it’s a siege tower. Two sides, left and right. You put it together when you
 Out of brass?
 
 [Medium close-up, static, 6s] Titus thinks about the weight of it.
-> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, thinks about the weight of it. Oil lamp from below, brown shadow, a stubborn tired face. Quiet natural acting, shallow focus, background lost in the dark.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, holds the page still and lifts one open hand slowly, as if weighing something. Oil lamp from below, brown shadow, a stubborn tired face. Quiet natural acting, shallow focus, background lost in the dark.
 
 @TITUS
 No. You’d never move it.
@@ -687,7 +687,7 @@ Hinges. Fourteen of them, and they get smaller as they go. And then fourteen mor
 It could be a gate. It’s a sea gate, for a harbor. That’s your left and your right.
 
 [Medium close-up, static, 9s] Dro’zhan shakes his head, sure of this at least.
-> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, shakes his head, sure of this at least. Oil lamp from one side, brown shadow, restless and uneasy. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, shakes his head, one claw raised. Oil lamp from one side, brown shadow, restless and uneasy. Shallow focus, small natural movements, eyes doing most of the work.
 
 @DRO’ZHAN
 I’ve been through a lot of gates. You don’t put fourteen hinges on a gate. Three. Four, if it’s a palace.
@@ -834,7 +834,7 @@ You don’t refuse the Thalmor. They run everything, at home.
 A man comes to the house with a letter, and your mother gives him tea. I had until the end of the month.
 
 [Medium close-up, static, 6s] Ilmiril seems to have finished, then has not.
-> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, seems to have finished, then has not. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, closes her lips, looks down at the lamp, then draws breath and speaks again. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear.
 
 @ILMIRIL
 It was to do with prisoners. They wanted someone who understood heat.
@@ -843,7 +843,7 @@ It was to do with prisoners. They wanted someone who understood heat.
 > Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, looks at her hands, and then away. Oil lamp from one side, brown shadow, restless and hungry. Steady frame, shallow focus, breath and small gestures only.
 
 [Medium close-up, static, 8s] Titus asks it quietly.
-> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, asks it quietly. Oil lamp from below, brown shadow, a stubborn tired face. Quiet natural acting, shallow focus, background lost in the dark.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, leans his forearms on the table and speaks low, his eyes on her face. Oil lamp from below, brown shadow, a stubborn tired face. Quiet natural acting, shallow focus, background lost in the dark.
 
 @TITUS
 And your people? What happened to them, when you’d gone?
@@ -855,7 +855,7 @@ I don’t know.
 You’ve got brothers? Sisters?
 
 [Medium close-up, static, 9s] Ilmiril is slow to answer.
-> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, is slow to answer. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear. The camera does not move, the face slightly off center, shallow focus.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, looks down at her folded hands, her lips pressed together. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear. The camera does not move, the face slightly off center, shallow focus.
 
 @ILMIRIL
 A brother.
@@ -867,7 +867,7 @@ Did he know you were going?
 Can we talk about the papers, please?
 
 [Medium close-up, static, 5s] Titus lets it drop and turns back to the thief.
-> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, lets it drop and turns back to the thief. Oil lamp from below, brown shadow, a stubborn tired face. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, lowers his eyes, then turns his head toward the other end of the table. Oil lamp from below, brown shadow, a stubborn tired face. Shallow focus, small natural movements, eyes doing most of the work.
 
 @TITUS
 And you? What would you do with two hundred septims?
@@ -900,7 +900,7 @@ I haven’t been sending it.
 Why did you go on believing in them? They locked you up. What did they ever give you?
 
 [Medium close-up, static, 5s] Titus considers the question honestly.
-> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, considers the question honestly. Oil lamp from below, brown shadow, a stubborn tired face. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, rubs his stubble and stares into the lamp flame. Oil lamp from below, brown shadow, a stubborn tired face. Shallow focus, small natural movements, eyes doing most of the work.
 
 @TITUS
 Boots.
@@ -918,7 +918,7 @@ I was sixteen. I hadn’t had any before.
 Does anybody know anybody? I’m asking. Somebody with a name, who’d open a door to us. Because I’ve got one.
 
 [Two-shot, static, 9s] Dro’zhan and Ilmiril think about it, and neither finds anybody.
-> Two-shot, static. {DROZHAN} and {ILMIRIL}, facing each other in {BACK_ROOM}, think about it, and neither finds anybody. Oil lamp behind, long shadows on mud walls, sharp and wary. Both held in frame, shallow focus, small natural movements.
+> Two-shot, static. {DROZHAN} and {ILMIRIL}, facing each other in {BACK_ROOM}, look up at the ceiling, then at each other, and both lower their eyes. Oil lamp behind, long shadows on mud walls, sharp and wary. Both held in frame, shallow focus, small natural movements.
 
 @DRO’ZHAN
 My mother, maybe.
@@ -1016,13 +1016,13 @@ All of it?
 Bandits, on the pass. I was looking for some friends of ours, who were on the same road. We’re so worried. Has nobody seen them?
 
 [Medium shot, static, 7s] The muleteer gets off his stool. He crosses the room, and stops on the rug.
-> Medium shot, static. {MULETEER}, standing on a striped rug in {LEAKY_BUCKET}, walks unsteadily across the room and stops with both boots on a striped rug, looking down at it. Lamplight, long shadows, a poor man very near to two hundred septims.
+> Medium shot, static. {MULETEER}, standing on a striped rug in {LEAKY_BUCKET}, walks unsteadily across the room and stops with both boots on a striped rug, looking down at it. Lamplight, long shadows, a nervous man swaying on his feet.
 
 [Medium close-up, static, 6s] Dro’zhan sees two boots stop just over his head.
 > Medium close-up, static. In a black cellar under {LEAKY_BUCKET}, {DROZHAN} looks straight up at the shadows of two boot soles, his ears flat. Threads of lamplight falling between floorboards, dust, three people not breathing.
 
 [Medium shot, static, 6s] The muleteer is looking for something to do with his hands. He puts them in his pockets.
-> Medium shot, static. {MULETEER}, standing on a striped rug in {LEAKY_BUCKET}, shoves his hands into his coat pockets, and one of them stops there. Lamplight, long shadows, a poor man very near to two hundred septims.
+> Medium shot, static. {MULETEER}, standing on a striped rug in {LEAKY_BUCKET}, shoves his hands into his coat pockets, and one of them stops there. Lamplight, long shadows, a nervous man swaying on his feet.
 
 [Close-up, static, 8s] The muleteer takes out his purse. He had looked for it everywhere. He counts it. There is one coin missing.
 > Close-up, static. {MULETEER}, in the lamplight of {LEAKY_BUCKET}, opens a leather purse in his palm, counts with one finger, and counts again. Sweat on his lip, a drip falling somewhere, a small private astonishment.
@@ -1173,7 +1173,7 @@ What was that?
 It’s the metal. It cools at night, and it settles.
 
 [Medium close-up, static, 7s] Larethil keeps her voice down without meaning to.
-> Medium close-up, static. {LARETHIL}, on a high wooden gantry above {DOCK_FOG}, keeps her voice down without meaning to. Orange furnace light from below, sea fog behind, obedience and unease. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {LARETHIL}, on a high wooden gantry above {DOCK_FOG}, keeps her voice down, one hand held flat at her side. Orange furnace light from below, sea fog behind, obedience and unease. Shallow focus, small natural movements, eyes doing most of the work.
 
 @LARETHIL
 One of the workers told me not to talk so loud. He said, you’ll wake him.
@@ -1236,7 +1236,7 @@ The bookkeeper’s dead. He’s under some stones, on the other side of the bord
 There are three prisoners. On paper they died in the fire, and they didn’t. So they’ve got it all with them.
 
 [Medium close-up, static, 6s] Vaelion thinks of the dead man with real regret.
-> Medium close-up, static. {VAELION}, on a high wooden gantry above {DOCK_FOG}, thinks of the dead man with real regret. Orange furnace light from below, sea fog behind, kind and very tired.
+> Medium close-up, static. {VAELION}, on a high wooden gantry above {DOCK_FOG}, closes his eyes for a moment and bows his white head. Orange furnace light from below, sea fog behind, kind and very tired.
 
 @VAELION
 Did he ever find out what it was?
@@ -1263,7 +1263,7 @@ A thief. A soldier, one of theirs. He killed Captain Ondarre, two years ago in A
 And one of ours. A mage, Ilmiril. She’d refused a post.
 
 [Medium close-up, static, 11s] Vaelion is troubled by this more than by the rest.
-> Medium close-up, static. {VAELION}, on a high wooden gantry above {DOCK_FOG}, is troubled by this more than by the rest. Orange furnace light from below, sea fog behind, kind and very tired.
+> Medium close-up, static. {VAELION}, on a high wooden gantry above {DOCK_FOG}, stops with his hand on the rail, his brow creased, his thumb rubbing the wet wood. Orange furnace light from below, sea fog behind, kind and very tired.
 
 @VAELION
 One of ours. Has she any family?
@@ -1389,7 +1389,7 @@ And afterwards they always tell you that was the last. I’d like to do it once,
 How many people live there? In the Empire.
 
 [Medium shot, static, 10s] Vaelion does not hide from the question.
-> Medium shot, static. {VAELION}, by the fire in {BEDROOM}, does not hide from the question. Warm firelight against cold blue window frost, grief grown into habit. Quiet natural acting, shallow focus, background lost in the dark.
+> Medium shot, static. {VAELION}, by the fire in {BEDROOM}, raises his watery eyes and meets her look, his hands open on his knees. Warm firelight against cold blue window frost, grief grown into habit. Quiet natural acting, shallow focus, background lost in the dark.
 
 @VAELION
 I’ve counted. I won’t tell you I haven’t.

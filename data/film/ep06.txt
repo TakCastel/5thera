@@ -75,7 +75,7 @@ I don’t know. I didn’t go.
 Jone’s in front of Jode. My mother used to call us in to see that.
 
 [Medium close-up, static, 8s] Yara does not look up. She knows what is there.
-> Medium close-up, static. {YARA} does not look up. She knows what is there. Set in {MINE_ROAD}. Small firelight on a face like leather, words that cost her. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {YARA} keeps her head bent low and stares at the stones between her boots. Set in {MINE_ROAD}. Small firelight on a face like leather, words that cost her. Shallow focus, small natural movements, eyes doing most of the work.
 
 @YARA
 Mine used to bring the goats in. Nights like that. She never said why. I still do it.
@@ -102,7 +102,7 @@ Don’t.
 My grandad whistled for his dog up here, when he was six. They found him at dark with his ear on the ground, waiting for it to do it again.
 
 [Medium close-up, static, 10s] Yara gives them the rest, since she has begun.
-> Medium close-up, static. {YARA} gives them the rest, since she has begun. Set in {MINE_ROAD}. Small firelight on a face like leather, words that cost her. Steady frame, background soft, breath and small gestures only.
+> Medium close-up, static. {YARA} goes on speaking to the embers, her fingers tight on the rope. Set in {MINE_ROAD}. Small firelight on a face like leather, words that cost her. Steady frame, background soft, breath and small gestures only.
 
 @YARA
 He went down there, later. He had a bit of magic. He made a light, and something with brass feet came to have a look.
@@ -348,13 +348,13 @@ You came straight in again after. You didn’t leave a gap.
 What gap?
 
 [Medium close-up, static, 9s] Dro’zhan is sure of this one.
-> Medium close-up, static. {DROZHAN} is sure of this one. Set in {THRESHOLD}. Steady cold lamplight, faint steam, nerves. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {DROZHAN} lifts one claw with a quick grin, his ears straight up. Set in {THRESHOLD}. Steady cold lamplight, faint steam, nerves. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
 @DRO’ZHAN
 That’s not finished, how you do it. Everyone knows that. You’ve got to wait. You leave the baby time to go off.
 
 [Medium close-up, static, 8s] Ilmiril does not follow.
-> Medium close-up, static. {ILMIRIL} does not follow. Set in {THRESHOLD}. Pale flameless light, warm brass behind. Shallow focus, small natural movements, eyes doing most of the work. The camera does not move, the face slightly off center.
+> Medium close-up, static. {ILMIRIL} frowns at him and tilts her head, one eyebrow raised. Set in {THRESHOLD}. Pale flameless light, warm brass behind. Shallow focus, small natural movements, eyes doing most of the work. The camera does not move, the face slightly off center.
 
 @ILMIRIL
 What baby?
@@ -428,7 +428,7 @@ Where is he? One, two... He’s on eleven. Why eleven?
 Three, six, nine. Then it’s twelve. It should’ve been twelve! He was only on eleven.
 
 [Medium close-up, static, 6s] Ilmiril tries to help.
-> Medium close-up, static. {ILMIRIL} tries to help. Set in {SLAB_CORRIDOR}. Pale light, brass wall close behind, nobody blinking. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {ILMIRIL} leans in beside him and points along the rows of slabs, her lips moving. Set in {SLAB_CORRIDOR}. Pale light, brass wall close behind, nobody blinking. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
 @ILMIRIL
 Perhaps he fell back.
@@ -553,7 +553,7 @@ Once. Last time I hit something, it took the edge off a shovel.
 > Wide shot, static. {DROZHAN} strikes a metal drum once, and behind him the leaves of a round door slide open in a spiral. Set in {JUNCTION}. Round brass walls, a drum nobody has struck for ages.
 
 [Medium close-up, static, 4s] Dro’zhan stays with the drum.
-> Medium close-up, static. {DROZHAN} stays with the drum. Set in {JUNCTION}. Flameless light, a hum felt in the bones. Steady frame, background soft, breath and small gestures only. Long lens, dark background, skin texture and tired eyes.
+> Medium close-up, static. {DROZHAN} stands holding a drumstick beside a metal drum, one hand flat on the skin, his ears turned to the open door. Set in {JUNCTION}. Flameless light, a hum felt in the bones. Steady frame, background soft, breath and small gestures only. Long lens, dark background, skin texture and tired eyes.
 
 @DRO’ZHAN
 I’ll stop here. In case it shuts.
@@ -663,7 +663,7 @@ Somebody was learning to write.
 That’s Edric.
 
 [Medium close-up, static, 8s] Tamsin says it as though somebody had asked.
-> Medium close-up, static. {TAMSIN} says it as though somebody had asked. Set in {CUBES_ROOM}. Cold lamplight, hiss of steam, hot metal smell. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {TAMSIN} speaks to the empty air in front of him, his sunken eyes unfocused. Set in {CUBES_ROOM}. Cold lamplight, hiss of steam, hot metal smell. Shallow focus, small natural movements, eyes doing most of the work.
 
 @TAMSIN
 He never answered. I thought he’d gone home. I thought, he’s got out, and he hasn’t told them I’m here.
@@ -678,7 +678,7 @@ He never answered. I thought he’d gone home. I thought, he’s got out, and he
 One of them’s hissing. He put that one in the middle hole, and it came back.
 
 [Medium close-up, static, 4s] Tamsin has to know.
-> Medium close-up, static. {TAMSIN} has to know. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {TAMSIN} clutches a sleeve beside him and stares down at the body, his lips trembling. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
 @TAMSIN
 What did he do wrong? Was it him?
@@ -1021,7 +1021,7 @@ You don’t look it.
 I know how I look.
 
 [Close-up, static, 10s] Titus works it out.
-> Close-up, static. {TITUS_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, works it out. Blue light and one candle, sweat on his face, pain making him truthful. Steady frame, shallow focus, breath and small gestures only.
+> Close-up, static. {TITUS_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, stares at his bandaged hand, frowning, his lips moving slowly. Blue light and one candle, sweat on his face, pain making him truthful. Steady frame, shallow focus, breath and small gestures only.
 
 @TITUS
 So you were alive for the war.

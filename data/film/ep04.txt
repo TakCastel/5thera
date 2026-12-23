@@ -173,7 +173,7 @@ What is what like?
 Being hated. I don’t mean what I get. With me they count the spoons. They really hate you. Here, and at home as well.
 
 [Close-up, static, 10s] Ilmiril takes the question seriously.
-> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, takes the question seriously. Ember light on her cheekbones, red moonlight behind, careful and lonely. The camera does not move, the face slightly off center, shallow focus.
+> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, looks down into the flames, her chin on her fist, one finger tapping her cheek. Ember light on her cheekbones, red moonlight behind, careful and lonely. The camera does not move, the face slightly off center, shallow focus.
 
 @ILMIRIL
 At home I don’t think they hate me. I think they’re very sorry about it.
@@ -194,7 +194,7 @@ That they can see I’m not one of those. When she spat, I had a sentence ready.
 What was it?
 
 [Close-up, static, 8s] Ilmiril says it carefully, as she had prepared it.
-> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, says it carefully, as she had prepared it. Ember light on her cheekbones, red moonlight behind, careful and lonely. Quiet natural acting, shallow focus, background lost in the dark.
+> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, speaks slowly, her back straight, her hands folded in her lap. Ember light on her cheekbones, red moonlight behind, careful and lonely. Quiet natural acting, shallow focus, background lost in the dark.
 
 @ILMIRIL
 “I refused them.” That was all. “I refused them, madam.”
@@ -543,7 +543,7 @@ Sixty people. And the uncle of the bride wants eels. He won’t sit down till th
 Whatever did you do?
 
 [Medium close-up, static, 12s] Dro’zhan has never been listened to like this.
-> Medium close-up, static. {DROZHAN} has never been listened to like this. Set in {DARK_LANTERN}. Low amber lantern light, rain on the glass, friendly and not safe. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {DROZHAN} sits up taller on the bench, his ears lifting, a delighted grin spreading. Set in {DARK_LANTERN}. Low amber lantern light, rain on the glass, friendly and not safe. Shallow focus, small natural movements, eyes doing most of the work.
 
 @DRO’ZHAN
 So I go up the river. I borrow a boat, don’t ask me whose. And I’m on the ferry with forty eels in a coat, and there’s this cow...
@@ -784,7 +784,7 @@ You’ve been holding that fish for half an hour. The whole street has seen you.
 She went out at eight, madam. The bookbinder, then the well. She hasn’t gone home. I was told to wait until she did.
 
 [Close-up, static, 5s] Ilmiril lets a moment go by.
-> Close-up, static. {ILMIRIL} lets a moment go by. Set in {FISH_STREET}. Cold light, chin raised, disgust kept out of sight. The camera does not move, the face slightly off center. Steady frame, background soft, breath and small gestures only.
+> Close-up, static. {ILMIRIL} stands silent with her chin raised, looking down her nose. Set in {FISH_STREET}. Cold light, chin raised, disgust kept out of sight. The camera does not move, the face slightly off center. Steady frame, background soft, breath and small gestures only.
 
 @ILMIRIL
 By whom?
@@ -936,7 +936,7 @@ We were all with him. He wasn’t alone.
 Good. That’s good. He’s shy, you know. He told me I’d got something wrong, on page forty, and he apologized for a page and a half.
 
 [Medium close-up, static, 11s] Titus forces himself to ask.
-> Medium close-up, static. {TITUS} forces himself to ask. Set in {NAHLA_SHOP}. One candle, a big man too large for the chair, ashamed of his news. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {TITUS} grips his own knees and raises his head to speak. Set in {NAHLA_SHOP}. One candle, a big man too large for the chair, ashamed of his news. Shallow focus, small natural movements, eyes doing most of the work.
 
 @TITUS
 What was his other name? We put stones on him. We didn’t know what to say.
@@ -1025,7 +1025,7 @@ I have now read it. I don’t believe I’ll go home tonight.
 Two weeks, Vaelor.
 
 [Medium close-up, static, 10s] Vaelor is not embarrassed.
-> Medium close-up, static. {VAELOR} is not embarrassed. Set in {BINDERS_ROOM}. Lamplight on a polished table, politeness with something under it. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {VAELOR} stands at ease with a notebook in his hand, smiling pleasantly. Set in {BINDERS_ROOM}. Lamplight on a polished table, politeness with something under it. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
 @VAELOR
 They can’t read what they’ve got, sir. So they’ll have to find somebody who can. I’m rather counting on them to introduce us.
@@ -1052,7 +1052,7 @@ No. Thank you. Have your men seen my girl? She didn’t come home last night.
 A lady came up to our man in the street and asked him for his report. So he gave it.
 
 [Medium close-up, static, 7s] Syllandil thinks this over.
-> Medium close-up, static. {SYLLANDIL} thinks this over. Set in {BINDERS_ROOM}. Lamplight on a polished table, politeness with something under it. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {SYLLANDIL} taps one clean fingertip on a pile of papers, his head tilted. Set in {BINDERS_ROOM}. Lamplight on a polished table, politeness with something under it. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
 @SYLLANDIL
 One of ours?
@@ -1085,7 +1085,7 @@ You sent three shepherds in ahead of us. Somebody told me. What did they find?
 > Overhead shot, static. Seen from above, {SYLLANDIL} straightens a sheet that is already straight while the other men look away. Set in {BINDERS_ROOM}. Lamplight on black robes, a glass nobody touches.
 
 [Medium close-up, static, 7s] Vaelor finds that it will have to be him.
-> Medium close-up, static. {VAELOR} finds that it will have to be him. Set in {BINDERS_ROOM}. One lamp, books in the shadows, courteous voices. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {VAELOR} glances at the lowered heads around the table and raises one hand. Set in {BINDERS_ROOM}. One lamp, books in the shadows, courteous voices. Shallow focus, small natural movements, eyes doing most of the work.
 
 @VAELOR
 They haven’t come back up.
@@ -1270,7 +1270,7 @@ You don’t know.
 Nobody’ll tell us.
 
 [Medium close-up, static, 6s] Larethil chooses not to lie.
-> Medium close-up, static. {LARETHIL_PLAIN} chooses not to lie. Set in {TAVERN_YARD}. One lantern, fine rain dripping from the eave, honest and exhausted. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {LARETHIL_PLAIN} meets his eyes, then slowly shakes her head. Set in {TAVERN_YARD}. One lantern, fine rain dripping from the eave, honest and exhausted. Shallow focus, small natural movements, eyes doing most of the work.
 
 @LARETHIL
 Then I’d leave it like that. I wish I could.
@@ -1303,7 +1303,7 @@ Then tell me yes.
 No. They’ve read them. And the soldier killed one of ours, and she... No. They won’t be left.
 
 [Medium close-up, static, 9s] Dro’zhan is almost angry with her.
-> Medium close-up, static. {DROZHAN}, on a wooden bench in {TAVERN_YARD}, is almost angry with her. One lantern, fine rain dripping from the eave, wanting and shame. Quiet natural acting, shallow focus, background lost in the dark.
+> Medium close-up, static. {DROZHAN}, on a wooden bench in {TAVERN_YARD}, bares his teeth and leans toward her, his ears flat. One lantern, fine rain dripping from the eave, wanting and shame. Quiet natural acting, shallow focus, background lost in the dark.
 
 @DRO’ZHAN
 Why did you say that? You could have just said yes. I’d have given it to you!
@@ -1530,7 +1530,7 @@ There were eleven of them, weren’t there? Captain Ondarre wrote that he’d ne
 We were very satisfied with you.
 
 [Medium close-up, static, 10s] Syllandil means it kindly.
-> Medium close-up, static. {SYLLANDIL} means it kindly. Set in {INTERROGATION}. Lamplight on clean hands, gentle, tireless, certain. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {SYLLANDIL} smiles gently and inclines his head across the desk. Set in {INTERROGATION}. Lamplight on clean hands, gentle, tireless, certain. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
 @SYLLANDIL
 I was sorry about what came after. I thought, there’s a man who did something useful, and I don’t suppose anybody explained it to him.
@@ -1628,7 +1628,7 @@ Is it because we let him go?
 It’s because I did.
 
 [Close-up, static, gently rocking, 10s] Sandil does not believe her.
-> Close-up, static, gently rocking. {SANDIL}, curled in a hammock in {ELF_SHIP}, does not believe her. Swinging lantern light, sweat on his lip, a boy who has not slept. Quiet natural acting, shallow focus, background lost in the dark.
+> Close-up, static, gently rocking. {SANDIL}, curled in a hammock in {ELF_SHIP}, looks sideways over the edge of the canvas, his wet eyebrows raised. Swinging lantern light, sweat on his lip, a boy who has not slept. Quiet natural acting, shallow focus, background lost in the dark.
 
 @SANDIL
 I was on the dock, before this. In the spring. I used to take the water round. I asked to be moved.

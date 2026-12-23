@@ -15,7 +15,7 @@ Green jacket. It’s too big for him. He turns the sleeves up twice.
 > Medium close-up, static. {DROZHAN}, lying behind a boulder on {PLATEAU}, looks for help over his shoulder and finds none. Low red sun on one side of his fur, wind, dread of what he has to say.
 
 [Medium close-up, static, 6s] Dro’zhan starts to get it over with.
-> Medium close-up, static. {DROZHAN}, lying behind a boulder on {PLATEAU}, starts to get it over with. Low red sun on one side of his fur, wind, dread of what he has to say.
+> Medium close-up, static. {DROZHAN}, lying behind a boulder on {PLATEAU}, shuts his eyes, draws a breath and begins to speak very fast. Low red sun on one side of his fur, wind, dread of what he has to say.
 
 @DRO’ZHAN
 He’s dead. I’m sorry. He’s dead, they both are, there’s only Tamsin.
@@ -24,7 +24,7 @@ He’s dead. I’m sorry. He’s dead, they both are, there’s only Tamsin.
 > Close-up, static. {WOOL_CAP}, lying behind a boulder on {PLATEAU}, stares at the cat-man as if he had spoken a foreign language. Low red sun on one side of his face, wind, a man who has been waiting for days.
 
 [Medium close-up, static, 6s] Dro’zhan hears what he has just done, and shuts his eyes.
-> Medium close-up, static. {DROZHAN}, lying behind a boulder on {PLATEAU}, hears what he has just done, and shuts his eyes. Low red sun on one side of his fur, wind, dread of what he has to say.
+> Medium close-up, static. {DROZHAN}, lying behind a boulder on {PLATEAU}, claps a hand over his mouth and shuts his eyes tight. Low red sun on one side of his fur, wind, dread of what he has to say.
 
 @DRO’ZHAN
 No. That’s not how to say it. Wait. I’ll say it again.
@@ -66,7 +66,7 @@ But there’s a strip of copper, right across. And after the copper you’ve got
 Did it hurt?
 
 [Medium close-up, static, 10s] Dro’zhan wants badly to say no.
-> Medium close-up, static. {DROZHAN}, lying behind a boulder on {PLATEAU}, wants badly to say no. Low red sun on one side of his fur, wind, dread of what he has to say.
+> Medium close-up, static. {DROZHAN}, lying behind a boulder on {PLATEAU}, opens his mouth, closes it and lays his chin on his fists, his ears flat. Low red sun on one side of his fur, wind, dread of what he has to say.
 
 @DRO’ZHAN
 Yes.
@@ -102,7 +102,7 @@ Nobody laughs at that one.
 Did you bring the jacket?
 
 [Wide shot, static, 5s] Titus, Dro’zhan and Ilmiril look at each other, ashamed, because it had not crossed anyone’s mind.
-> Wide shot, static. {TITUS_HAND}, {DROZHAN} and {ILMIRIL}, pressed low against a boulder on {PLATEAU}, look at each other, ashamed, because it had not crossed anyone’s mind. Red sunset, thin old snow, three filthy people blinking at daylight, no welcome.
+> Wide shot, static. {TITUS_HAND}, {DROZHAN} and {ILMIRIL}, pressed low against a boulder on {PLATEAU}, look at each other, then all three lower their eyes. Red sunset, thin old snow, three filthy people blinking at daylight, no welcome.
 
 @DRO’ZHAN
 No. We didn’t think of it.
@@ -117,7 +117,7 @@ It was a good jacket.
 This was his. He gave it to me the first night, I was coughing. You have it.
 
 [Medium close-up, static, 9s] The shepherd closes his hand on the scarf, and is afraid of the next question.
-> Medium close-up, static. {WOOL_CAP}, lying behind a boulder on {PLATEAU}, closes his hand on the scarf, and is afraid of the next question. Low red sun on one side of his face, wind, a man who has been waiting for days.
+> Medium close-up, static. {WOOL_CAP}, lying behind a boulder on {PLATEAU}, closes his hand on the scarf, his eyes sliding away from the faces around him. Low red sun on one side of his face, wind, a man who has been waiting for days.
 
 @SHEPHERD
 What happened to Edric?
@@ -150,7 +150,7 @@ Is there another way down?
 Not in the dark. Not with him.
 
 [Medium shot, static, 9s] Titus asks it without turning his head.
-> Medium shot, static. {TITUS_HAND}, crouched at the edge of the shaft on {PLATEAU}, asks it without turning his head. Low red sun, long shadows on bare rock, exhaustion after the dark.
+> Medium shot, static. {TITUS_HAND}, crouched at the edge of the shaft on {PLATEAU}, speaks out of the side of his mouth, his eyes on the horizon. Low red sun, long shadows on bare rock, exhaustion after the dark.
 
 @TITUS
 And Yara? The guide. She was up here.
@@ -182,13 +182,13 @@ Yes. Yes. Where is she?
 > Medium shot, static. {CASSIAN}, standing in the middle of the path in {NARROWS}, steps out into the middle of the path with his arms held wide and his hands empty. Blue dusk between rock walls, a mule’s breath behind him, a tired man being reasonable.
 
 [Medium close-up, static, 4s] Cassian counts them, and finds one more than he expected.
-> Medium close-up, static. {CASSIAN}, between the rock walls of {NARROWS}, counts them, and finds one more than he expected. Blue dusk, dust on his scarf, honest eyes and something he is not saying.
+> Medium close-up, static. {CASSIAN}, between the rock walls of {NARROWS}, counts them with one finger, stops, and raises his eyebrows. Blue dusk, dust on his scarf, honest eyes and something he is not saying.
 
 @CASSIAN
 Evening. Everybody all right? Anyone hurt?
 
 [Wide shot, static, 6s] Titus, Ilmiril and Dro’zhan stay where they are, unable to believe the question.
-> Wide shot, static. {TITUS_HAND}, {ILMIRIL} and {DROZHAN}, in single file between the walls of {NARROWS}, stay where they are, unable to believe the question. Last light far above, snow in the corners, nowhere to go but forward.
+> Wide shot, static. {TITUS_HAND}, {ILMIRIL} and {DROZHAN}, in single file between the walls of {NARROWS}, stay where they are, their mouths a little open. Last light far above, snow in the corners, nowhere to go but forward.
 
 [Medium close-up, static, 8s] Cassian sees the bandaged hand and winces for him.
 > Medium close-up, static. {CASSIAN}, between the rock walls of {NARROWS}, sees the bandaged hand and winces for him. Blue dusk, dust on his scarf, honest eyes and something he is not saying.
@@ -332,7 +332,7 @@ Nobody’s going to be killed. Why? Has somebody told you different?
 I’ve got to be at the way station before dawn. There’s a man there with the rest of the money. I can’t walk in with nothing.
 
 [Medium close-up, static, 5s] Titus thinks about the archer, the starved man, his own hand.
-> Medium close-up, static. {TITUS_HAND}, one shoulder against the rock in {NARROWS}, thinks about the archer, the starved man, his own hand. Blue dusk, bloody linen catching the last light, pain kept out of his face.
+> Medium close-up, static. {TITUS_HAND}, one shoulder against the rock in {NARROWS}, looks up at the rocks, then at the thin man against him, then down at his own bandage. Blue dusk, bloody linen catching the last light, pain kept out of his face.
 
 @TITUS
 You’re not having the stone.
@@ -448,7 +448,7 @@ Yes. It lit up a whole room this morning.
 Thank you. You’d better take it, I’ll only want to keep it.
 
 [Medium close-up, static, 7s] Cassian has watched the stone go over and come back, and has not moved.
-> Medium close-up, static. {CASSIAN}, sitting on a fallen rock in {NARROWS}, has watched the stone go over and come back, and has not moved. Edge of the lantern light, scarf up to his chin, trying to stay cheerful.
+> Medium close-up, static. {CASSIAN}, sitting on a fallen rock in {NARROWS}, sits motionless, only his eyes moving, following a small blue glow from one side to the other. Edge of the lantern light, scarf up to his chin, trying to stay cheerful.
 
 @CASSIAN
 You see? That’s all I need, that little thing. It’s not as big as my thumb.
@@ -597,7 +597,7 @@ So who’s coming along after us?
 > Close-up, static. {CASSIAN}, on his feet in {NARROWS}, opens his mouth to answer her, and there is no answer. Lantern from below, hard shadows, a decent man caught out. Steady frame, face slightly off center, a held silence.
 
 [Medium close-up, static, 9s] Ilmiril says it because nobody else will.
-> Medium close-up, static. {ILMIRIL}, back against the rock in {NARROWS}, says it because nobody else will. Lantern from below, one hand closed on her collar, cold certainty. Quiet natural acting, eyes doing most of the work.
+> Medium close-up, static. {ILMIRIL}, back against the rock in {NARROWS}, lifts her chin and speaks, looking straight at the man before her. Lantern from below, one hand closed on her collar, cold certainty. Quiet natural acting, eyes doing most of the work.
 
 @ILMIRIL
 He is quite thorough. We have read another one of his. It was for everybody who had seen a shopping list.
@@ -621,7 +621,7 @@ I’m not pointing it at anyone. I’m just holding it. What do we do, Cass?
 If I go down there with nothing, they’ll send another one with the same letter. And he’ll do what it says. To all of you as well.
 
 [Medium close-up, static, 5s] Titus hears where this is going, and tries to stop it.
-> Medium close-up, static. {TITUS_HAND}, getting to his feet in {NARROWS}, hears where this is going, and tries to stop it. Lantern from below, one good hand open, trying to keep things quiet.
+> Medium close-up, static. {TITUS_HAND}, getting to his feet in {NARROWS}, raises his open palm and shakes his head quickly. Lantern from below, one good hand open, trying to keep things quiet.
 
 @TITUS
 Come with us, then.
@@ -630,7 +630,7 @@ Come with us, then.
 Where? Where do you live?
 
 [Close-up, static, 9s] Cassian looks at the elf woman’s collar, and hates himself already.
-> Close-up, static. {CASSIAN}, on his feet in {NARROWS}, looks at the elf woman’s collar, and hates himself already. Lantern from below, hard shadows, a decent man caught out. Steady frame, face slightly off center, a held silence.
+> Close-up, static. {CASSIAN}, on his feet in {NARROWS}, looks at the elf woman’s collar, and bites his lip, his eyes narrowing in disgust. Lantern from below, hard shadows, a decent man caught out. Steady frame, face slightly off center, a held silence.
 
 @CASSIAN
 I’ve got to give them something. You see that. If I give them the stone they’ll believe the rest.
@@ -745,7 +745,7 @@ I’ve got this. What have you got?
 I’ve got his letter. It tastes of mule.
 
 [Medium close-up, static, 8s] Ilmiril tells them, since they can see it.
-> Medium close-up, static. {ILMIRIL}, standing in {NARROWS}, tells them, since they can see it. A relit lantern below her face, a torn collar, humiliation held perfectly still. Shallow focus, the background soft, natural unposed acting.
+> Medium close-up, static. {ILMIRIL}, standing in {NARROWS}, touches the torn cloth at her neck and speaks without moving her head. A relit lantern below her face, a torn collar, humiliation held perfectly still. Shallow focus, the background soft, natural unposed acting.
 
 @ILMIRIL
 He has the stone. I let that girl hold it, and he saw where I kept it.
@@ -763,7 +763,7 @@ And the girl’s paper?
 Burned, I should think. Or trodden in.
 
 [Medium close-up, static, 9s] Titus says what has to be said by somebody.
-> Medium close-up, static. {TITUS_HAND}, on his knees among spilled pans in {NARROWS}, says what has to be said by somebody. A relit lantern, smoke still hanging, taking stock. Quiet natural acting, eyes doing most of the work.
+> Medium close-up, static. {TITUS_HAND}, on his knees among spilled pans in {NARROWS}, looks round at the others and speaks with a heavy face. A relit lantern, smoke still hanging, taking stock. Quiet natural acting, eyes doing most of the work.
 
 @TITUS
 We could go home. We’ve got the plate and the book. Nobody would say anything.
@@ -1061,7 +1061,7 @@ One. Two. And the little one. Off you go, look out of the window.
 > Medium close-up, static. {CASSIAN}, bareheaded in {WAY_STATION}, comes out into the yard with a halter over his arm, clicking his tongue for a mule. Starlight on snow, lit window behind, all the friendliness worn off him.
 
 [Profile close-up, static, 6s] Cassian stops dead, because one of the shadows by the wall is a man he has just said was dead.
-> Profile close-up, static. {CASSIAN}, bareheaded in {WAY_STATION}, stops dead, because one of the shadows by the wall is a man he has just said was dead. Starlight on snow, lit window behind, all the friendliness worn off him.
+> Profile close-up, static. {CASSIAN}, bareheaded in {WAY_STATION}, stops dead, the halter slipping from his arm, staring at a big shadow by the wall. Starlight on snow, lit window behind, all the friendliness worn off him.
 
 [Two-shot, static, 7s] Titus and Cassian look at each other while a mule wanders between them and off again.
 > Two-shot, static. {TITUS_HAND} and {CASSIAN}, face to face in {WAY_STATION}, look at each other while a mule wanders between them and off again. Starlight, snow, a yellow window far behind, two men who could both shout.
@@ -1112,7 +1112,7 @@ You’d better not be here.
 No. I’d like to ask you something, though. It’s not for me.
 
 [Medium shot, static, 12s] Cassian says it badly.
-> Medium shot, static. {CASSIAN}, bareheaded in {WAY_STATION}, says it badly. Starlight on snow, lit window behind, all the friendliness worn off him. Shallow focus, the background soft, natural unposed acting.
+> Medium shot, static. {CASSIAN}, bareheaded in {WAY_STATION}, speaks to the snow at his feet, one hand rubbing the back of his neck. Starlight on snow, lit window behind, all the friendliness worn off him. Shallow focus, the background soft, natural unposed acting.
 
 @CASSIAN
 It’s those two. He’s no use for anything but shooting, and she’s not made for this at all. If I turn up one day and say, take them in.
@@ -1178,7 +1178,7 @@ What is it?
 Her paper didn’t burn. They’d hung it up to dry. I could only carry the one thing.
 
 [Medium shot, static, 6s] Ilmiril understands first.
-> Medium shot, static. {ILMIRIL}, holding a mule by the halter in {WAY_STATION}, understands first. Starlight on snow, animal breath round her, stiff and unaccustomed. Quiet natural acting, eyes doing most of the work.
+> Medium shot, static. {ILMIRIL}, holding a mule by the halter in {WAY_STATION}, looks from one man to the other, her eyebrows rising slowly. Starlight on snow, animal breath round her, stiff and unaccustomed. Quiet natural acting, eyes doing most of the work.
 
 @ILMIRIL
 Then they know the way.
@@ -1219,7 +1219,7 @@ You can come in to the fire.
 I think it would be better if they didn’t have to look at me just now.
 
 [Medium close-up, static, 6s] Dro’zhan goes across the frosted grass, and there is no end to it.
-> Medium close-up, static. {DROZHAN}, his hood pushed back, in {SHEEPFOLD}, goes across the frosted grass, and there is no end to it. Grey dawn on tired fur, breath steaming, standing where he would rather not.
+> Medium close-up, static. {DROZHAN}, his hood pushed back, in {SHEEPFOLD}, goes across the frosted grass, one slow step after another, his eyes on the ground. Grey dawn on tired fur, breath steaming, standing where he would rather not.
 
 [Medium shot, static, 12s] Dro’zhan gets down on his heels in front of the bench.
 > Medium shot, static. {DROZHAN}, his hood pushed back, in {SHEEPFOLD}, gets down on his heels in front of the bench. Grey dawn on tired fur, breath steaming, standing where he would rather not.
@@ -1306,13 +1306,13 @@ Dro’zhan.
 What do you do for a living, Dro’zhan?
 
 [Close-up, static, 4s] Dro’zhan says it as he always has.
-> Close-up, static. {DROZHAN}, his hood pushed back, in {SHEEPFOLD}, says it as he always has. Grey dawn on tired fur, breath steaming, standing where he would rather not. Shallow focus, the background soft, natural unposed acting.
+> Close-up, static. {DROZHAN}, his hood pushed back, in {SHEEPFOLD}, speaks quickly with a small shrug. Grey dawn on tired fur, breath steaming, standing where he would rather not. Shallow focus, the background soft, natural unposed acting.
 
 @DRO’ZHAN
 I’m in trade.
 
 [Medium close-up, static, 7s] Dro’zhan hears himself.
-> Medium close-up, static. {DROZHAN}, his hood pushed back, in {SHEEPFOLD}, hears himself. Grey dawn on tired fur, breath steaming, standing where he would rather not. Quiet natural acting, eyes doing most of the work.
+> Medium close-up, static. {DROZHAN}, his hood pushed back, in {SHEEPFOLD}, stops with his lips parted and slowly lowers his eyes. Grey dawn on tired fur, breath steaming, standing where he would rather not. Quiet natural acting, eyes doing most of the work.
 
 @DRO’ZHAN
 No. I’m not. I’m a thief. I was a thief. I broke into people’s houses.
@@ -1327,7 +1327,7 @@ And you went down there and looked for my boy.
 I was going down there anyway.
 
 [Close-up, static, 4s] The second mother thinks this over.
-> Close-up, static. {OLD_MOTHER_B}, standing in {SHEEPFOLD}, thinks this over. Grey dawn, turf smoke, a hard old face that has already guessed. Grain in the shadows, shallow focus, nothing else moving.
+> Close-up, static. {OLD_MOTHER_B}, standing in {SHEEPFOLD}, stands with her jaw working, her eyes fixed on his face. Grey dawn, turf smoke, a hard old face that has already guessed. Grain in the shadows, shallow focus, nothing else moving.
 
 @SECOND MOTHER
 Wait there.
@@ -1437,7 +1437,7 @@ Not yet.
 It’s a departure. They’re very plain people, they don’t say why, they say when. “When the two moons are one.”
 
 [Medium close-up, static, 8s] Dro’zhan explains it to the cheese.
-> Medium close-up, static. {DROZHAN}, a large cheese in his lap, by the fire at {MILESTONE}, explains it to the cheese. Firelight in his big eyes, stars behind his ears, comfort turning uneasy.
+> Medium close-up, static. {DROZHAN}, a large cheese in his lap, by the fire at {MILESTONE}, speaks to the round bundle in his arms, his eyes lowered. Firelight in his big eyes, stars behind his ears, comfort turning uneasy.
 
 @DRO’ZHAN
 That’s when the little one goes in front of the big one. That was the night before last.
@@ -1464,7 +1464,7 @@ Yes. That’s a key, my dear. You’ve been carrying a key round your neck.
 And there’s another one. Another stone, much larger, they call it the heart. That’s what lifts the hull. Without the heart it’s just a very handsome boat.
 
 [Medium close-up, static, 8s] Titus has been following all this with difficulty.
-> Medium close-up, static. {TITUS_HAND}, on a blanket by the fire at {MILESTONE}, has been following all this with difficulty. Firelight from below, soup steaming, bones aching, hardly awake. Grain in the shadows, shallow focus, nothing else moving.
+> Medium close-up, static. {TITUS_HAND}, on a blanket by the fire at {MILESTONE}, looks from one speaker to the other, his forehead creased, his spoon forgotten in the bowl. Firelight from below, soup steaming, bones aching, hardly awake. Grain in the shadows, shallow focus, nothing else moving.
 
 @TITUS
 Where’s that one?
@@ -1479,7 +1479,7 @@ It doesn’t say. It was theirs. I don’t suppose they thought anybody would ne
 The elves have got the way there. The girl made a copy, I let her do it. They haven’t got the key.
 
 [Medium close-up, static, 5s] Celinne looks from the book to the big man, and lets it pass.
-> Medium close-up, static. {CELINNE}, by a cooking fire at {MILESTONE}, looks from the book to the big man, and lets it pass. Firelight on small spectacles, black sky behind, exactness and relief.
+> Medium close-up, static. {CELINNE}, by a cooking fire at {MILESTONE}, looks from the book to the big man, and lowers her eyes to the page again. Firelight on small spectacles, black sky behind, exactness and relief.
 
 @CELINNE
 And who were they working for? Did you find out?
@@ -1527,7 +1527,7 @@ Where’s Masser? It ought to be up. It ought to be right there, it’s as big a
 It’s there. It’s the dark of the month. It lasts three nights, this is the first.
 
 [Medium close-up, static, 4s] Dro’zhan does not like it.
-> Medium close-up, static. {DROZHAN}, a large cheese in his lap, by the fire at {MILESTONE}, does not like it. Firelight in his big eyes, stars behind his ears, comfort turning uneasy.
+> Medium close-up, static. {DROZHAN}, a large cheese in his lap, by the fire at {MILESTONE}, hunches his shoulders and flattens his ears, his eyes on the sky. Firelight in his big eyes, stars behind his ears, comfort turning uneasy.
 
 @DRO’ZHAN
 My mum used to shut the curtains.
@@ -1545,7 +1545,7 @@ My grandmother told us they were one person. The two moons. That he was a god, a
 What had he done?
 
 [Medium shot, static, 12s] Celinne remembers it in the old words.
-> Medium shot, static. {CELINNE}, by a cooking fire at {MILESTONE}, remembers it in the old words. Firelight on small spectacles, black sky behind, exactness and relief. Quiet natural acting, eyes doing most of the work.
+> Medium shot, static. {CELINNE}, by a cooking fire at {MILESTONE}, recites with her eyes half shut, her lips moving slowly. Firelight on small spectacles, black sky behind, exactness and relief. Quiet natural acting, eyes doing most of the work.
 
 @CELINNE
 He’d had the idea. Of the world. He talked the others into making it, and it cost them too much. She said we ought to thank him, at night.
@@ -1566,7 +1566,7 @@ Yes. It’s the same story. We just don’t thank him.
 Why not?
 
 [Medium shot, static, 11s] Ilmiril says it as she learned it.
-> Medium shot, static. {ILMIRIL}, wrapped in a blanket by the fire at {MILESTONE}, says it as she learned it. Firelight on her cheekbones, black sky, old lessons coming back. Steady frame, face slightly off center, a held silence.
+> Medium shot, static. {ILMIRIL}, wrapped in a blanket by the fire at {MILESTONE}, recites with a straight back, her eyes on the flames. Firelight on her cheekbones, black sky, old lessons coming back. Steady frame, face slightly off center, a held silence.
 
 @ILMIRIL
 Because we remember being something better before. That’s what we’re told. That he tricked us into this. And that it’s his fault that anybody dies.
@@ -1575,7 +1575,7 @@ Because we remember being something better before. That’s what we’re told. T
 > Profile close-up, static. {DROZHAN}, a large cheese in his lap, by the fire at {MILESTONE}, pulls the blanket up to his chin. Firelight in his big eyes, stars behind his ears, comfort turning uneasy.
 
 [Profile close-up, static, 7s] Ilmiril adds it after a while, to the fire.
-> Profile close-up, static. {ILMIRIL}, wrapped in a blanket by the fire at {MILESTONE}, adds it after a while, to the fire. Firelight on her cheekbones, black sky, old lessons coming back.
+> Profile close-up, static. {ILMIRIL}, wrapped in a blanket by the fire at {MILESTONE}, speaks again without looking up, her chin sunk in the blanket. Firelight on her cheekbones, black sky, old lessons coming back.
 
 @ILMIRIL
 I liked the moons when I was small. I had to be quiet about it.
@@ -1587,7 +1587,7 @@ I liked the moons when I was small. I had to be quiet about it.
 Well. I can write letters about a machine in Alinor. I know who to write to. I’ll have to write to the capital, and they won’t like it.
 
 [Medium close-up, static, 4s] Celinne finishes what she was saying, quite reasonably.
-> Medium close-up, static. {CELINNE}, by a cooking fire at {MILESTONE}, finishes what she was saying, quite reasonably. Firelight on small spectacles, black sky behind, exactness and relief. Shallow focus, the background soft, natural unposed acting.
+> Medium close-up, static. {CELINNE}, by a cooking fire at {MILESTONE}, speaks calmly, her palms resting on the closed metal cover. Firelight on small spectacles, black sky behind, exactness and relief. Shallow focus, the background soft, natural unposed acting.
 
 @CELINNE
 But I can’t write to anyone up there.

@@ -45,7 +45,7 @@ Come on.
 Go on through.
 
 [Medium close-up, static, 4s] Dro’zhan is almost offended.
-> Medium close-up, static. {DROZHAN}, in the crowd before {CITY_GATE_NICHES}, is almost offended. Flat white morning, drizzle on fur, eyes going everywhere at once. Grain in the shadows, shallow focus, nothing else moving.
+> Medium close-up, static. {DROZHAN}, in the crowd before {CITY_GATE_NICHES}, jerks his head back and spreads his claws on his chest. Flat white morning, drizzle on fur, eyes going everywhere at once. Grain in the shadows, shallow focus, nothing else moving.
 
 @DRO’ZHAN
 Don’t you want our names?
@@ -119,13 +119,13 @@ There’s only yours.
 > Wide shot, static. {TITUS_HAND}, {ILMIRIL} and {DROZHAN}, in a row before a long table in {HALL_SEALS}, stand where they have stopped, dripping on the stone. Tall candles, no windows, wax seals gleaming, three beggars at an examination.
 
 [Medium close-up, static, 10s] Serena has no time for greetings.
-> Medium close-up, static. {SERENA}, at the long table in {HALL_SEALS}, has no time for greetings. Tall candles on polished steel, a woman who has not sat down in years. Shallow focus, the background soft, natural unposed acting.
+> Medium close-up, static. {SERENA}, at the long table in {HALL_SEALS}, raps her knuckles on the table without looking up from a paper. Tall candles on polished steel, a woman who has not sat down in years. Shallow focus, the background soft, natural unposed acting.
 
 @SERENA
 In three days the Council votes to take your plans away. They’ll win. Unless somebody large is standing behind you by then.
 
 [Medium close-up, static, 6s] Dro’zhan finds that good news.
-> Medium close-up, static. {DROZHAN}, before the wax seals of {HALL_SEALS}, finds that good news. Tall candles, claws behind his back so as not to touch, trying to be liked. Quiet natural acting, eyes doing most of the work.
+> Medium close-up, static. {DROZHAN}, before the wax seals of {HALL_SEALS}, breaks into a quick grin, his ears rising. Tall candles, claws behind his back so as not to touch, trying to be liked. Quiet natural acting, eyes doing most of the work.
 
 @DRO’ZHAN
 How large?
@@ -140,7 +140,7 @@ Me. Him. One or two others. They’ll write to you tonight.
 It’s a ship. I can see that it’s a ship, it’s got a bottom. Where does it go?
 
 [Close-up, static, 4s] Titus looks at his boots, since it sounds foolish even to him.
-> Close-up, static. {TITUS_HAND}, standing at attention without meaning to in {HALL_SEALS}, looks at his boots, since it sounds foolish even to him. Tall candles, the bandaged hand behind his back, plain answers.
+> Close-up, static. {TITUS_HAND}, standing at attention in {HALL_SEALS}, looks at his boots, his ears reddening, his mouth twisted to one side. Tall candles, the bandaged hand behind his back, plain answers.
 
 @TITUS
 Masser.
@@ -173,10 +173,10 @@ We don’t know. The elves want to get to it.
 They’re building something at Alinor. As long as a valley. We’ve lost four people trying to see what. And now you tell me it’s got a brother on the moon.
 
 [Medium close-up, static, 5s] Titus has no opinion on that.
-> Medium close-up, static. {TITUS_HAND}, standing at attention without meaning to in {HALL_SEALS}, has no opinion on that. Tall candles, the bandaged hand behind his back, plain answers. Quiet natural acting, eyes doing most of the work.
+> Medium close-up, static. {TITUS_HAND}, standing at attention in {HALL_SEALS}, stares straight ahead and lifts one shoulder slightly. Tall candles, the bandaged hand behind his back, plain answers. Quiet natural acting, eyes doing most of the work.
 
 [Close-up, static, 4s] Serena has already made up her mind.
-> Close-up, static. {SERENA}, at the long table in {HALL_SEALS}, has already made up her mind. Tall candles on polished steel, a woman who has not sat down in years. Grain in the shadows, shallow focus, nothing else moving.
+> Close-up, static. {SERENA}, at the long table in {HALL_SEALS}, shuts a folder with one firm hand and looks up. Tall candles on polished steel, a woman who has not sat down in years. Grain in the shadows, shallow focus, nothing else moving.
 
 @SERENA
 How soon can you leave?
@@ -194,7 +194,7 @@ We haven’t got a boat yet. We’ve got a drawing of one.
 Who else have you told? That’s what I’d like to know. Who has heard all this?
 
 [Medium close-up, static, 6s] Titus opens the leather case on the table to find the list.
-> Medium close-up, static. {TITUS_HAND}, standing at attention without meaning to in {HALL_SEALS}, opens the leather case on the table to find the list. Tall candles, the bandaged hand behind his back, plain answers.
+> Medium close-up, static. {TITUS_HAND}, standing at attention in {HALL_SEALS}, opens the leather case on the table to find the list. Tall candles, the bandaged hand behind his back, plain answers.
 
 @TITUS
 An archivist. And the man who found it out. He was a bookkeeper.
@@ -238,7 +238,7 @@ Yes. That’s my writing.
 No.
 
 [Close-up, static, 7s] Daro waits for more, and then understands that it was the whole answer.
-> Close-up, static. {DARO}, behind a small table in {DARO_OFFICE}, waits for more, and then understands that it was the whole answer. Grey window light, a coal fire, velvet, kindness with a purpose.
+> Close-up, static. {DARO}, behind a small table in {DARO_OFFICE}, leans forward with raised eyebrows, then slowly sits back in his chair. Grey window light, a coal fire, velvet, kindness with a purpose.
 
 [Two-shot, static, 12s] Titus and Daro are both looking at the letter.
 > Two-shot, static. {TITUS_HAND} and {DARO}, across a silver dish of pears in {DARO_OFFICE}, are both looking at the letter. Grey window light, a coal fire, two men being careful with each other.
@@ -250,13 +250,13 @@ I was told that the fort caught fire.
 Elves came. They had papers, so they were let in. They killed everyone, and he got a bolt in the back.
 
 [Medium shot, static, 11s] Titus tells him the rest because the man had a right to it.
-> Medium shot, static. {TITUS_HAND}, on a velvet chair too small for him in {DARO_OFFICE}, tells him the rest because the man had a right to it. Grey window light, mud on his boots, uncomfortable in warmth.
+> Medium shot, static. {TITUS_HAND}, on a velvet chair too small for him in {DARO_OFFICE}, speaks slowly, his eyes on a letter lying among pear peel. Grey window light, mud on his boots, uncomfortable in warmth.
 
 @TITUS
 He lasted till morning. He was a year in that room. He used to walk up and down, over our heads, we thought it was empty.
 
 [Close-up, static, 4s] Titus remembers one thing more.
-> Close-up, static. {TITUS_HAND}, on a velvet chair too small for him in {DARO_OFFICE}, remembers one thing more. Grey window light, mud on his boots, uncomfortable in warmth. Grain in the shadows, shallow focus, nothing else moving.
+> Close-up, static. {TITUS_HAND}, on a velvet chair too small for him in {DARO_OFFICE}, lifts his head and raises one finger from his knee. Grey window light, mud on his boots, uncomfortable in warmth. Grain in the shadows, shallow focus, nothing else moving.
 
 @TITUS
 He said his feet were cold.
@@ -289,7 +289,7 @@ I can stop the vote. I’ve an arsenal, empty, dry. Gold, whatever you need. The
 And we don’t say anything.
 
 [Medium close-up, static, 8s] Daro is sincere about this.
-> Medium close-up, static. {DARO}, behind a small table in {DARO_OFFICE}, is sincere about this. Grey window light, a coal fire, velvet, kindness with a purpose. Quiet natural acting, eyes doing most of the work.
+> Medium close-up, static. {DARO}, behind a small table in {DARO_OFFICE}, lays a soft hand on his chest and leans forward. Grey window light, a coal fire, velvet, kindness with a purpose. Quiet natural acting, eyes doing most of the work.
 
 @DARO
 Nobody says anything. It’s kept the peace for a long time, you know, people not saying things.
@@ -310,7 +310,7 @@ Well?
 It’s a good pear. No, thank you.
 
 [Medium close-up, static, 9s] Daro is not even angry.
-> Medium close-up, static. {DARO}, behind a small table in {DARO_OFFICE}, is not even angry. Grey window light, a coal fire, velvet, kindness with a purpose. Steady frame, face slightly off center, a held silence.
+> Medium close-up, static. {DARO}, behind a small table in {DARO_OFFICE}, gives a small tired smile and lets his hands drop into his lap. Grey window light, a coal fire, velvet, kindness with a purpose. Steady frame, face slightly off center, a held silence.
 
 @DARO
 I shall have to say I never saw you. I’m sorry. They’ll believe me, they always do.
@@ -366,7 +366,7 @@ That’s his order. The captain never knew what the man had done. He just knew t
 Go on. The captain.
 
 [Medium shot, static, 12s] Titus would rather not.
-> Medium shot, static. {TITUS_HAND}, holding a bridle in {STABLE_YARD}, would rather not. Cold mist, a horse’s cheek against his shoulder, more at home here than indoors. Quiet natural acting, eyes doing most of the work.
+> Medium shot, static. {TITUS_HAND}, holding a bridle in {STABLE_YARD}, shakes his head and looks away along the horse’s back. Cold mist, a horse’s cheek against his shoulder, more at home here than indoors. Quiet natural acting, eyes doing most of the work.
 
 @TITUS
 He got out, with nine men. He gave us something to eat. And there was a lantern in the window. He’d put it there for them.
@@ -387,7 +387,7 @@ Do you want him punished?
 > Profile close-up, static. {TITUS_HAND}, holding a bridle in {STABLE_YARD}, strokes the horse’s nose with two fingers and a thumb. Cold mist, a horse’s cheek against his shoulder, more at home here than indoors.
 
 [Close-up, static, 4s] Titus finds the only thing he is sure of.
-> Close-up, static. {TITUS_HAND}, holding a bridle in {STABLE_YARD}, finds the only thing he is sure of. Cold mist, a horse’s cheek against his shoulder, more at home here than indoors.
+> Close-up, static. {TITUS_HAND}, holding a bridle in {STABLE_YARD}, looks up over the horse’s nose and speaks plainly. Cold mist, a horse’s cheek against his shoulder, more at home here than indoors.
 
 @TITUS
 He gave us soup.
@@ -612,7 +612,7 @@ Why does everybody think I’m good at this?
 > Medium shot, static. {DROZHAN}, alone between two desks in {CAESO_OFFICE}, pulls open a drawer marked with the letter S, and the whole drawer comes out on his foot. Narrow grey window light, towers of files, a burglar who has lost his touch.
 
 [Medium close-up, static, 4s] Caeso has been there for some time.
-> Medium close-up, static. {CAESO}, in the doorway of {CAESO_OFFICE}, has been there for some time. Narrow grey window light, a hat in his hand, embarrassed to interrupt. Steady frame, face slightly off center, a held silence.
+> Medium close-up, static. {CAESO}, in the doorway of {CAESO_OFFICE}, leans on the doorframe with folded arms, watching. Narrow grey window light, a hat in his hand, embarrassed to interrupt. Steady frame, face slightly off center, a held silence.
 
 @CAESO
 Is it something I can help you with?
@@ -630,10 +630,10 @@ There’s a warrant. For a friend. She’s very small.
 It ought to be under K. For Khajiit. I’ve told them it’s a silly way to do it.
 
 [Medium shot, static, 5s] Dro’zhan stands with the paper in his hand, not knowing what to do about so much kindness.
-> Medium shot, static. {DROZHAN}, alone between two desks in {CAESO_OFFICE}, stands with the paper in his hand, not knowing what to do about so much kindness. Narrow grey window light, towers of files, a burglar who has lost his touch.
+> Medium shot, static. {DROZHAN}, alone between two desks in {CAESO_OFFICE}, stands with the paper in his hand, looking up with wide eyes and lowered ears. Narrow grey window light, towers of files, a burglar who has lost his touch.
 
 [Medium shot, static, 10s] Dro’zhan tells him, against orders.
-> Medium shot, static. {DROZHAN}, alone between two desks in {CAESO_OFFICE}, tells him, against orders. Narrow grey window light, towers of files, a burglar who has lost his touch. Shallow focus, the background soft, natural unposed acting.
+> Medium shot, static. {DROZHAN}, alone between two desks in {CAESO_OFFICE}, glances at the door, leans over the desk and whispers. Narrow grey window light, towers of files, a burglar who has lost his touch. Shallow focus, the background soft, natural unposed acting.
 
 @DRO’ZHAN
 And I’ve put a letter on your desk. It isn’t true. Leave it there tonight, will you? Go home like you always do.
@@ -642,7 +642,7 @@ And I’ve put a letter on your desk. It isn’t true. Leave it there tonight, w
 > Medium close-up, static. {CAESO}, in the doorway of {CAESO_OFFICE}, looks at the folded note on his pile, and slowly at the other desk. Narrow grey window light, a hat in his hand, embarrassed to interrupt.
 
 [Medium close-up, static, 5s] Caeso can hardly say it.
-> Medium close-up, static. {CAESO}, in the doorway of {CAESO_OFFICE}, can hardly say it. Narrow grey window light, a hat in his hand, embarrassed to interrupt. Grain in the shadows, shallow focus, nothing else moving.
+> Medium close-up, static. {CAESO}, in the doorway of {CAESO_OFFICE}, moves his lips without a sound, one hand gripping the doorframe. Narrow grey window light, a hat in his hand, embarrassed to interrupt. Grain in the shadows, shallow focus, nothing else moving.
 
 @CAESO
 I lock this door. There are only two keys.
@@ -682,10 +682,10 @@ I thought about it.
 It’s his chest. There’s a syrup, it comes from Black Marsh. It’s nine septims a bottle. I earn eleven.
 
 [Close-up, static, 5s] Caeso looks at the napkin, and at all the lunches they have had.
-> Close-up, static. {CAESO}, at his desk in {CAESO_OFFICE}, looks at the napkin, and at all the lunches they have had. One lamp, evening in the window, a friend forced to be a clerk.
+> Close-up, static. {CAESO}, at his desk in {CAESO_OFFICE}, looks at the napkin, and touches its folded corner with one finger. One lamp, evening in the window, a friend forced to be a clerk.
 
 [Medium close-up, static, 9s] Caeso is hurt more than angry.
-> Medium close-up, static. {CAESO}, at his desk in {CAESO_OFFICE}, is hurt more than angry. One lamp, evening in the window, a friend forced to be a clerk. Grain in the shadows, shallow focus, nothing else moving.
+> Medium close-up, static. {CAESO}, at his desk in {CAESO_OFFICE}, looks up with wet eyes, his mouth pulled down. One lamp, evening in the window, a friend forced to be a clerk. Grain in the shadows, shallow focus, nothing else moving.
 
 @CAESO
 You never said it was nine. You said he was a bit better.
@@ -700,7 +700,7 @@ He is a bit better. That’s the syrup.
 They were only names. Who came, what day. There’s a gentleman, very well dressed. He’d buy the list, and he’d give me the last one back with the spelling corrected.
 
 [Medium close-up, static, 7s] Dro’zhan cannot help it.
-> Medium close-up, static. {DROZHAN}, on a stack of files by the door in {CAESO_OFFICE}, cannot help it. Edge of the lamplight, a witness who would like to be elsewhere. Shallow focus, the background soft, natural unposed acting.
+> Medium close-up, static. {DROZHAN}, on a stack of files by the door in {CAESO_OFFICE}, leans forward sharply and speaks, his whiskers spread. Edge of the lamplight, a witness who would like to be elsewhere. Shallow focus, the background soft, natural unposed acting.
 
 @DRO’ZHAN
 He corrected it?
@@ -709,13 +709,13 @@ He corrected it?
 He was very nice about it. I do mix up my double letters.
 
 [Close-up on hands, static, 4s] Caeso has begun to write it down, because he does not know what else to do with his hands.
-> Close-up on hands, static. {CAESO}, at his desk in {CAESO_OFFICE}, has begun to write it down, because he does not know what else to do with his hands. One lamp, evening in the window, a friend forced to be a clerk.
+> Close-up on hands, static. {CAESO}, at his desk in {CAESO_OFFICE}, writes slowly with his head bent, the pencil trembling in his fingers. One lamp, evening in the window, a friend forced to be a clerk.
 
 @CAESO
 Which names?
 
 [Medium shot, static, 11s] Tullus counts back.
-> Medium shot, static. {TULLUS}, at the opposite desk in {CAESO_OFFICE}, counts back. One lamp, evening in the window, tidy clothes, relief and ruin. Steady frame, face slightly off center, a held silence.
+> Medium shot, static. {TULLUS}, at the opposite desk in {CAESO_OFFICE}, touches his fingers one after another, his lips moving. One lamp, evening in the window, tidy clothes, relief and ruin. Steady frame, face slightly off center, a held silence.
 
 @TULLUS
 An engineer. Two people from Kvatch. There was a bookkeeper, last summer, a Redguard. And the name of the fort where they’d sent him.
@@ -730,13 +730,13 @@ An engineer. Two people from Kvatch. There was a bookkeeper, last summer, a Redg
 I was in that fort. I was in the cellar.
 
 [Medium close-up, static, 6s] Tullus does not understand yet.
-> Medium close-up, static. {TULLUS}, at the opposite desk in {CAESO_OFFICE}, does not understand yet. One lamp, evening in the window, tidy clothes, relief and ruin. Quiet natural acting, eyes doing most of the work.
+> Medium close-up, static. {TULLUS}, at the opposite desk in {CAESO_OFFICE}, looks up with a polite puzzled frown, his head tilted. One lamp, evening in the window, tidy clothes, relief and ruin. Quiet natural acting, eyes doing most of the work.
 
 @TULLUS
 Is he there still? They only said they wanted to ask him something.
 
 [Medium shot, static, 12s] Dro’zhan tells him the way he would tell a child.
-> Medium shot, static. {DROZHAN}, on a stack of files by the door in {CAESO_OFFICE}, tells him the way he would tell a child. Edge of the lamplight, a witness who would like to be elsewhere.
+> Medium shot, static. {DROZHAN}, on a stack of files by the door in {CAESO_OFFICE}, bends down to eye level and speaks slowly, his hands on his knees. Edge of the lamplight, a witness who would like to be elsewhere.
 
 @DRO’ZHAN
 They came at night. There was a young one brought us our dinner, he fell down the stairs with his chest burned. There were beds on fire with people in them.
@@ -751,7 +751,7 @@ The bookkeeper got as far as the border. He was called Ammar.
 > Medium close-up, very slow push in. {TULLUS}, at the opposite desk in {CAESO_OFFICE}, squares the papers on his desk, and squares them again, and then his hands lie still. One lamp, evening in the window, tidy clothes, relief and ruin.
 
 [Medium close-up, static, 8s] Tullus asks the only thing left.
-> Medium close-up, static. {TULLUS}, at the opposite desk in {CAESO_OFFICE}, asks the only thing left. One lamp, evening in the window, tidy clothes, relief and ruin. Steady frame, face slightly off center, a held silence.
+> Medium close-up, static. {TULLUS}, at the opposite desk in {CAESO_OFFICE}, raises his eyes from his still hands and speaks. One lamp, evening in the window, tidy clothes, relief and ruin. Steady frame, face slightly off center, a held silence.
 
 @TULLUS
 Who’s going to give him his medicine? It’s at six. He won’t take it from the neighbor.
@@ -766,7 +766,7 @@ Six o’clock. With water or without?
 With a bit of honey. And you have to sit on the bed.
 
 [Profile close-up, static, 5s] Caeso writes “sit on the bed”.
-> Profile close-up, static. {CAESO}, at his desk in {CAESO_OFFICE}, writes “sit on the bed”. One lamp, evening in the window, a friend forced to be a clerk. Quiet natural acting, eyes doing most of the work.
+> Profile close-up, static. {CAESO}, at his desk in {CAESO_OFFICE}, writes one short line and stops, the pencil resting on the paper. One lamp, evening in the window, a friend forced to be a clerk. Quiet natural acting, eyes doing most of the work.
 
 ## 8. INT. THE ENVOY’S ROOM. DAY
 
@@ -783,16 +783,16 @@ You represent the owners of the metal book. I am Vedran Relas, of House Redoran.
 What for?
 
 [Medium close-up, static, 5s] Vedran has forgotten what he was going to say next.
-> Medium close-up, static. {VEDRAN}, upright behind a low table in {ENVOY_ROOM}, has forgotten what he was going to say next. Dim shell lamps, incense, perfect manners and a sleepless face.
+> Medium close-up, static. {VEDRAN}, upright behind a low table in {ENVOY_ROOM}, stands with his mouth half open, one finger raised, his eyes drifting to the side. Dim shell lamps, incense, perfect manners and a sleepless face.
 
 [Medium close-up, static, 5s] Vedran says something else instead.
-> Medium close-up, static. {VEDRAN}, upright behind a low table in {ENVOY_ROOM}, says something else instead. Dim shell lamps, incense, perfect manners and a sleepless face. Quiet natural acting, eyes doing most of the work.
+> Medium close-up, static. {VEDRAN}, upright behind a low table in {ENVOY_ROOM}, lowers his raised finger, clears his throat and speaks with a stiff nod. Dim shell lamps, incense, perfect manners and a sleepless face. Quiet natural acting, eyes doing most of the work.
 
 @VEDRAN
 Would you tell me if you think that I am mad?
 
 [Close-up, static, 4s] Dro’zhan is careful.
-> Close-up, static. {DROZHAN}, left standing in {ENVOY_ROOM}, is careful. Dim shell lamps, incense making his nose twitch, unease creeping up. Shallow focus, the background soft, natural unposed acting. The camera does not move.
+> Close-up, static. {DROZHAN}, left standing in {ENVOY_ROOM}, takes half a step back and speaks slowly, his eyes on the man before him. Dim shell lamps, incense making his nose twitch, unease creeping up. Shallow focus, the background soft, natural unposed acting. The camera does not move.
 
 @DRO’ZHAN
 I’ve only just come in.
@@ -890,7 +890,7 @@ Your note said that it was about my family.
 Won’t you sit? No. Well. I only want to say that it has all been a misunderstanding. Somebody gave you a post without asking you first. It was clumsy.
 
 [Medium close-up, static, 7s] Ilmiril is polite.
-> Medium close-up, static. {ILMIRIL}, just inside the iron gate of {DELEGATION_GARDEN}, is polite. One paper lantern far off, dark hedges, ready to leave and not leaving. Quiet natural acting, eyes doing most of the work.
+> Medium close-up, static. {ILMIRIL}, just inside the iron gate of {DELEGATION_GARDEN}, inclines her head stiffly, her hands folded in front of her. One paper lantern far off, dark hedges, ready to leave and not leaving. Quiet natural acting, eyes doing most of the work.
 
 @ILMIRIL
 They did ask me. I said no. They asked me again with two soldiers.
@@ -911,7 +911,7 @@ But you ought to know about your brother. He’s been taken into service instead
 > Close-up, static. {ILMIRIL}, in {DELEGATION_GARDEN}, does not move at all. One paper lantern, wet lashes, a face holding itself together. Shallow focus, the background soft, natural unposed acting. The camera does not move.
 
 [Medium close-up, static, 4s] Ilmiril says it as if that settled the matter.
-> Medium close-up, static. {ILMIRIL}, just inside the iron gate of {DELEGATION_GARDEN}, says it as if that settled the matter. One paper lantern far off, dark hedges, ready to leave and not leaving.
+> Medium close-up, static. {ILMIRIL}, just inside the iron gate of {DELEGATION_GARDEN}, lifts her chin and speaks, one hand closing on the iron bar of the gate. One paper lantern far off, dark hedges, ready to leave and not leaving.
 
 @ILMIRIL
 He’s nineteen.
@@ -923,19 +923,19 @@ Yes.
 Where is he?
 
 [Medium shot, static, 11s] The lady is quick to reassure her.
-> Medium shot, static. {GLOVED_LADY}, on a marble bench in {DELEGATION_GARDEN}, is quick to reassure her. One paper lantern, white gravel, a voice like family. Steady frame, face slightly off center, a held silence.
+> Medium shot, static. {GLOVED_LADY}, on a marble bench in {DELEGATION_GARDEN}, raises both gloved hands and shakes her head with a soft smile. One paper lantern, white gravel, a voice like family. Steady frame, face slightly off center, a held silence.
 
 @LADY
 In the archive. It’s quiet, that was asked for specially. He’s not hurt. He copies things. I went down to see him before I left.
 
 [Close-up, static, 4s] Ilmiril has to try twice.
-> Close-up, static. {ILMIRIL}, in {DELEGATION_GARDEN}, has to try twice. One paper lantern, wet lashes, a face holding itself together. Grain in the shadows, shallow focus, nothing else moving. The camera does not move.
+> Close-up, static. {ILMIRIL}, in {DELEGATION_GARDEN}, opens her mouth, swallows, and tries again. One paper lantern, wet lashes, a face holding itself together. Grain in the shadows, shallow focus, nothing else moving. The camera does not move.
 
 @ILMIRIL
 Did he say anything? About me?
 
 [Medium close-up, static, 7s] The lady hesitates, and it seems quite genuine.
-> Medium close-up, static. {GLOVED_LADY}, on a marble bench in {DELEGATION_GARDEN}, hesitates, and it seems quite genuine. One paper lantern, white gravel, a voice like family. Steady frame, face slightly off center, a held silence.
+> Medium close-up, static. {GLOVED_LADY}, on a marble bench in {DELEGATION_GARDEN}, looks down at her gloves and bites her lip before speaking. One paper lantern, white gravel, a voice like family. Steady frame, face slightly off center, a held silence.
 
 @LADY
 He asked if we’d found out who took you. He’s quite sure somebody took you.
@@ -1090,7 +1090,7 @@ So?
 What she said to you about me. The eleven.
 
 [Close-up, static, 4s] Dro’zhan shakes his head, though he knows nothing about it.
-> Close-up, static. {DROZHAN}, cross-legged on a narrow bed in {CITY_INN}, shakes his head, though he knows nothing about it. Candlelight from one side, a blanket round his shoulders, wanting to be somewhere else.
+> Close-up, static. {DROZHAN}, cross-legged on a narrow bed in {CITY_INN}, shakes his head, his ears flat, his claws gripping his ankles. Candlelight from one side, a blanket round his shoulders, wanting to be somewhere else.
 
 @DRO’ZHAN
 You don’t have to.
@@ -1171,7 +1171,7 @@ I stood there and I held it open for them while they came up. Eleven of them.
 They had to go past me one at a time, it was narrow. Nobody said anything.
 
 [Extreme close-up, very slow push in, 7s] Titus sees one of them more clearly than the others.
-> Extreme close-up, very slow push in. {TITUS_HAND}, sitting on the floor against a bed in {CITY_INN}, sees one of them more clearly than the others. Candlelight from one side, darkness closing round him, no self-pity.
+> Extreme close-up, very slow push in. {TITUS_HAND}, sitting on the floor against a bed in {CITY_INN}, stares at a point in the empty air before him, his eyes narrowing, his lips parted. Candlelight from one side, darkness closing round him, no self-pity.
 
 @TITUS
 There was an old man, Hersius, he couldn’t manage the steps. I gave him my arm.
@@ -1204,7 +1204,7 @@ And that’s when you...
 Yes.
 
 [Medium close-up, static, 6s] Dro’zhan says it without accusing.
-> Medium close-up, static. {DROZHAN}, cross-legged on a narrow bed in {CITY_INN}, says it without accusing. Candlelight from one side, a blanket round his shoulders, wanting to be somewhere else. Grain in the shadows, shallow focus, nothing else moving.
+> Medium close-up, static. {DROZHAN}, cross-legged on a narrow bed in {CITY_INN}, speaks softly, looking down at his own claws. Candlelight from one side, a blanket round his shoulders, wanting to be somewhere else. Grain in the shadows, shallow focus, nothing else moving.
 
 @DRO’ZHAN
 You told me he deserved it.
@@ -1282,7 +1282,7 @@ No. I’d like you to listen. I’m not going to get over this.
 I’ll hate you for it when I’m old, and that’s a very long time.
 
 [Close-up, static, 4s] Titus takes it.
-> Close-up, static. {TITUS_HAND}, sitting on the floor against a bed in {CITY_INN}, takes it. Candlelight from one side, sloping ceiling above, a confession in a flat voice. Steady frame, face slightly off center, a held silence.
+> Close-up, static. {TITUS_HAND}, sitting on the floor against a bed in {CITY_INN}, sits without raising an arm, his head bowed, his eyes open. Candlelight from one side, sloping ceiling above, a confession in a flat voice. Steady frame, face slightly off center, a held silence.
 
 @TITUS
 All right.

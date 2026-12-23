@@ -45,7 +45,7 @@ Nobody. If they see it’s from us, they’ll tear it down. Put the seal, so our
 > Close-up, static. {AMMAR}, on his side in the mud of {GULLY}, pushes his sleeve between his teeth and bites down on it, eyes shut. Faint cold light, sweat and rain on his face, a man at the end of his strength keeping quiet.
 
 [Medium close-up, static, low angle, 11s] Elyndor is looking forward to something.
-> Medium close-up, static, low angle. {ELYNDOR}, on a flat rock above {GULLY}, smooths the borrowed coat over his chest, looking forward to something. Torchlight from one side, night wind, a man in a good mood in a bad place.
+> Medium close-up, static, low angle. {ELYNDOR}, on a flat rock above {GULLY}, smooths the borrowed coat over his chest, smiling to himself. Torchlight from one side, night wind, a man in a good mood in a bad place.
 
 @ELYNDOR
 And if nobody sells them? I could go in and look. I’d take two men. We could be merchants.
@@ -359,7 +359,7 @@ A year. A bit over.
 Over our heads. Up and down, up and down.
 
 [Medium close-up, static, 9s] Ammar is embarrassed.
-> Medium close-up, static. {AMMAR}, propped on one side under a rock ledge in {HILLS}, looks down at his wet shoes, embarrassed at having disturbed people he never met. Rain dripping before him, cold blue light, a man anxious to be believed.
+> Medium close-up, static. {AMMAR}, propped on one side under a rock ledge in {HILLS}, looks down at his wet shoes, one hand rubbing the back of his neck. Rain dripping before him, cold blue light, a man anxious to be believed.
 
 @AMMAR
 That was me. I walk when I count. Did it keep you awake?
@@ -613,7 +613,7 @@ They were at the ford. Half an hour. Less, if they run.
 It’s in the report that there were two cups on the table. When you killed that officer. And a bottle he’d brought.
 
 [Medium close-up, static, 6s] Varo cannot make sense of it.
-> Medium close-up, static. {VARO}, seated at the table in {TOLLHOUSE}, looks up from the cups, honestly puzzled, after years of wondering. Lantern light on his soot-streaked face, the window behind him, a man paying for every sentence.
+> Medium close-up, static. {VARO}, seated at the table in {TOLLHOUSE}, looks up from the cups, his brow creased, his head on one side. Lantern light on his soot-streaked face, the window behind him, a man paying for every sentence.
 
 @VARO
 I couldn’t understand it. You’re not a man who...
@@ -705,13 +705,13 @@ What?
 There was a burn on it. It was blue.
 
 [Medium close-up, static, 9s] Ilmiril says it, since somebody has to.
-> Medium close-up, static. {ILMIRIL_CLOAK}, hood down, on {BORDER}, lifts her chin and says it, since somebody has to. Grey-blue light, wind in her loose hair, exact even when frightened.
+> Medium close-up, static. {ILMIRIL_CLOAK}, hood down, on {BORDER}, lifts her chin and speaks out clearly, looking straight at the armed man. Grey-blue light, wind in her loose hair, exact even when frightened.
 
 @ILMIRIL
 That’s lightning. It’s a spell. None of us can do that, and your captain was there. You can ask him.
 
 [Medium close-up, static, 9s] Decius did see it. He had not wanted to think about it.
-> Medium close-up, static. {DECIUS}, facing the camera on {BORDER}, lowers the sword a little, seeing something again in his memory. Grey-blue light, sweat and soot, wind, rage that is mostly grief.
+> Medium close-up, static. {DECIUS}, facing the camera on {BORDER}, lowers the sword a little, his eyes losing focus, staring past everyone. Grey-blue light, sweat and soot, wind, rage that is mostly grief.
 
 @DECIUS
 Somebody’d done his coat up. All the buttons. He never did it up, he said it choked him.
@@ -1169,7 +1169,7 @@ I don’t know. What do people put?
 I don’t know either.
 
 [Medium close-up, static, 12s] Ammar thinks about it seriously.
-> Medium close-up, static. {AMMAR}, sitting against a pale boulder in {HOLLOW}, thinks about it seriously. Flat grey light, wet grass, no wind at all, his skin gone ashen, gentle and terrible.
+> Medium close-up, static. {AMMAR}, sitting against a pale boulder in {HOLLOW}, frowns up at the sky, his lips moving, one inky finger tapping his knee. Flat grey light, wet grass, no wind at all, his skin gone ashen, gentle and terrible.
 
 @AMMAR
 Tell her it comes in twos. A left and a right, all the way down. I never sent her that part. I couldn’t make it add up.
@@ -1426,7 +1426,7 @@ All our kittens look the same when they’re born. It’s the moons that say wha
 S’rifa’s sister never grew at all. She stayed like a cat. She used to sleep in our father’s boot.
 
 [Medium close-up, static, 5s] Dro’zhan has his eyes shut.
-> Medium close-up, static. {DROZHAN_PRISON}, sitting in the grass of {HOLLOW}, sits with his eyes shut and nods slowly, knowing all this already. White light, earth on his hands, too tired to make a joke of it.
+> Medium close-up, static. {DROZHAN_PRISON}, sitting in the grass of {HOLLOW}, sits with his eyes shut and nods slowly, his ears lowered. White light, earth on his hands, too tired to make a joke of it.
 
 @DRO’ZHAN
 What was she called?

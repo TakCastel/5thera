@@ -33,7 +33,7 @@ I didn’t think it would have fingernails.
 No. I had a drawing to work from, and they were in the drawing.
 
 [Medium close-up, static, 12s] Vaelion comes to the reason he has sent for her.
-> Medium close-up, static. {VAELION}, standing in {DOCK_FOG}, comes to the reason he has sent for her. Orange glow through fog on one side of his face, riveted brass blurred behind, gentle and very tired.
+> Medium close-up, static. {VAELION}, standing in {DOCK_FOG}, turns to face the officer beside him and folds his hands inside his sleeves. Orange glow through fog on one side of his face, riveted brass blurred behind, gentle and very tired.
 
 @VAELION
 There’s a bookkeeper, in the Empire. He did the accounts for the man who buys our brass, and he’s worked out that it’s us who’s paying.
@@ -78,7 +78,7 @@ It does that. It isn’t awake. It’ll be some weeks before he can walk.
 And if they hear about it before then?
 
 [Medium close-up, static, 9s] Vaelion speaks without any heat.
-> Medium close-up, static. {VAELION}, standing in {DOCK_FOG}, speaks without any heat. Orange glow through fog on one side of his face, riveted brass blurred behind, gentle and very tired. Steady frame, shallow focus, breath and small gestures only.
+> Medium close-up, static. {VAELION}, standing in {DOCK_FOG}, speaks with a mild face, one palm resting on the wet brass. Orange glow through fog on one side of his face, riveted brass blurred behind, gentle and very tired. Steady frame, shallow focus, breath and small gestures only.
 
 @VAELION
 Then they’ll come here with every hammer they’ve got, and we’ll have to begin again. I’m too old to begin again.
@@ -93,7 +93,7 @@ What sort of man is he? Did you find out?
 He’s called Ammar. He’s fifty. There’s no family. He does the captain’s accounts for him, to pass the time.
 
 [Medium close-up, static, 9s] Vaelion is sorry to have been told.
-> Medium close-up, static. {VAELION}, standing in {DOCK_FOG}, is sorry to have been told. Orange glow through fog on one side of his face, riveted brass blurred behind, gentle and very tired.
+> Medium close-up, static. {VAELION}, standing in {DOCK_FOG}, lowers his eyes and slowly shakes his head. Orange glow through fog on one side of his face, riveted brass blurred behind, gentle and very tired.
 
 @VAELION
 Oh, dear.
@@ -111,7 +111,7 @@ Well. Talk to him first. Be kind about it, he’s done nothing wrong.
 And after that?
 
 [Medium close-up, static, 11s] Vaelion takes a long time to say it.
-> Medium close-up, static. {VAELION}, standing in {DOCK_FOG}, takes a long time to say it. Orange glow through fog on one side of his face, riveted brass blurred behind, gentle and very tired.
+> Medium close-up, static. {VAELION}, standing in {DOCK_FOG}, looks down at his own wet palm, his lips parting and closing. Orange glow through fog on one side of his face, riveted brass blurred behind, gentle and very tired.
 
 @VAELION
 After that I don’t think he can be left there. Or anybody he’s been talking to.
@@ -132,7 +132,7 @@ Yes. I know. I did ask how many.
 I could send somebody who wouldn’t mind doing it. I’d rather it was you. Have you slept?
 
 [Medium close-up, static, 7s] Larethil considers saying yes.
-> Medium close-up, static. {LARETHIL}, standing in {DOCK_FOG}, considers saying yes. Orange glow through fog on one side of her face, riveted brass blurred behind, duty and unease. The camera does not move, the face slightly off center, shallow focus.
+> Medium close-up, static. {LARETHIL}, standing in {DOCK_FOG}, opens her mouth, closes it and looks down at the hand on her sleeve. Orange glow through fog on one side of her face, riveted brass blurred behind, duty and unease. The camera does not move, the face slightly off center, shallow focus.
 
 @LARETHIL
 Not very much.
@@ -897,7 +897,7 @@ That’s for the little gate. Take him down to the sergeant, and go down the val
 Aren’t you coming? There’s room behind the cart.
 
 [Medium close-up, static, 8s] Ilmiril has seen it before Titus says it.
-> Medium close-up, static. {ILMIRIL_CLOAK}, crouching in the stone corridor outside {INFIRMARY_FORT}, shakes her head slowly, thinking of something she would rather not say. Orange glow behind her, frost melting on her cuffs, caught between offense and something else.
+> Medium close-up, static. {ILMIRIL_CLOAK}, crouching in the stone corridor outside {INFIRMARY_FORT}, shakes her head slowly, her eyes lowered, her lips pressed together. Orange glow behind her, frost melting on her cuffs, caught between offense and something else.
 
 @ILMIRIL
 If they stop you, you’re a cart of wounded men. With us, you’re what they came for.
@@ -995,7 +995,7 @@ Yes.
 That was me.
 
 [Close-up, static, 7s] Titus thinks of the blanket.
-> Close-up, static. {TITUS_BOOTS}, in the red half-light of {VARO_OFFICE}, lowers his eyes, thinking of something small and grey and folded. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
+> Close-up, static. {TITUS_BOOTS}, in the red half-light of {VARO_OFFICE}, lowers his eyes, his thumb rubbing the empty front of his tunic. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
 
 @TITUS
 I thought it was a mistake. I kept expecting them to come and take it back.
@@ -1013,7 +1013,7 @@ I used to get as far as the stairs. I’d have some reason ready. And then there
 No. There was never any delivery. I didn’t know what I was going to say to you.
 
 [Close-up, static, 5s] Titus answers after a while.
-> Close-up, static. {TITUS_BOOTS}, in the red half-light of {VARO_OFFICE}, answers after a while, without anger, which is worse. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
+> Close-up, static. {TITUS_BOOTS}, in the red half-light of {VARO_OFFICE}, raises his eyes slowly and speaks with a quiet, level face. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
 
 @TITUS
 You could have said hello.
@@ -1028,7 +1028,7 @@ Yes.
 > Insert, static. A long crack in the wall of {VARO_OFFICE}, widens by a finger, stones shifting on either side, ledgers sliding off a shelf. Dust pouring from it, orange firelight showing through from outside, a deep grinding noise.
 
 [Medium close-up, static, 8s] Titus looks at the ceiling, and thinks of something else.
-> Medium close-up, static. {TITUS_BOOTS}, inside the door of {VARO_OFFICE}, looks up at the falling dust, and another thought comes to him. Stove light on one side, a crack in the stone running behind his head, patience with an edge.
+> Medium close-up, static. {TITUS_BOOTS}, inside the door of {VARO_OFFICE}, looks up at the falling dust, then slowly narrows his eyes and lowers his chin. Stove light on one side, a crack in the stone running behind his head, patience with an edge.
 
 @TITUS
 Who’s in the room over our cell?

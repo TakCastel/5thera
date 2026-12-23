@@ -6,7 +6,7 @@
 > Wide shot, static. {BREN} mops between upturned benches while four people sit at the only lit table around three letters, each held flat by an empty bowl. Set in {DARK_LANTERN}. Wet floorboards, a small island of light, the rest in shadow.
 
 [Medium close-up, static, 6s] Celinne has not slept. She moves one bowl so that the three are in line.
-> Medium close-up, static. {CELINNE} has not slept. She moves one bowl so that the three are in line. Set in {DARK_LANTERN}. One iron lantern, dark room behind, too early for anybody.
+> Medium close-up, static. {CELINNE}, eyes ringed with shadow, moves one bowl so that the three are in line. Set in {DARK_LANTERN}. One iron lantern, dark room behind, too early for anybody.
 
 @CELINNE
 I’ve put them in order of distance. I didn’t know what else to go by.
@@ -78,7 +78,7 @@ On our own.
 There’s no time to do it together.
 
 [Medium close-up, static, 4s] Dro’zhan tries to make something of it.
-> Medium close-up, static. {DROZHAN} tries to make something of it. Set in {DARK_LANTERN}. Low yellow light, breath showing in the cold, tired eyes. The camera does not move, the face slightly off center.
+> Medium close-up, static. {DROZHAN} turns a letter one way and then the other, his nose wrinkled. Set in {DARK_LANTERN}. Low yellow light, breath showing in the cold, tired eyes. The camera does not move, the face slightly off center.
 
 @DRO’ZHAN
 It’ll be nice. A bed with nobody snoring in it.
@@ -99,7 +99,7 @@ I’ll do the dead men.
 I should prefer the one that’s indoors.
 
 [Medium close-up, static, 4s] Dro’zhan is left holding the shepherds.
-> Medium close-up, static. {DROZHAN} is left holding the shepherds. Set in {DARK_LANTERN}. One iron lantern, dark room behind, too early for anybody. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {DROZHAN} looks down at the one letter still in his claws, his ears sinking. Set in {DARK_LANTERN}. One iron lantern, dark room behind, too early for anybody. Shallow focus, small natural movements, eyes doing most of the work.
 
 @DRO’ZHAN
 And Dro’zhan gets the ones with the bows.
@@ -120,7 +120,7 @@ I know. Monday night, back here.
 > Insert, static. A full glass of red wine stands on a small table in shadow under a staircase, in front of an empty chair pulled slightly out. Set in {DARK_LANTERN}. One iron lantern, dark room behind, too early for anybody.
 
 [Medium close-up, static, 4s] Ilmiril has seen it too.
-> Medium close-up, static. {ILMIRIL} has seen it too. Set in {DARK_LANTERN}. Low yellow light, breath showing in the cold, tired eyes. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {ILMIRIL} turns her head slowly toward a dark corner and stops, one hand still on the table. Set in {DARK_LANTERN}. Low yellow light, breath showing in the cold, tired eyes. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
 @ILMIRIL
 Who is that for?
@@ -215,7 +215,7 @@ Then it was somebody.
 Yes.
 
 [Medium close-up, static, 6s] Mira says it again, to try it.
-> Medium close-up, static. {MIRA} says it again, to try it. Set in {ORSEL_HOUSE}. Dim cold light, dust, something nobody wants to look at. The camera does not move, the face slightly off center.
+> Medium close-up, static. {MIRA} moves her lips slowly, staring straight ahead, the keys tight in her fist. Set in {ORSEL_HOUSE}. Dim cold light, dust, something nobody wants to look at. The camera does not move, the face slightly off center.
 
 @MIRA
 I’d got used to it being the dead. You can’t be angry with them.
@@ -322,7 +322,7 @@ I heard the boards first. Then I heard her. I tried to believe it was their dog.
 > Close-up, static. {TITUS} stands motionless in the doorway, his face half dark. Set in {SHEAFDALE_STABLE}. Last light, a big man in the straw, giving nothing away. The camera does not move, the face slightly off center.
 
 [Medium close-up, static, 11s] Odran can’t stop now.
-> Medium close-up, static. {ODRAN} can’t stop now. Set in {SHEAFDALE_STABLE}. Orange dusk on hollow cheeks, eyes sliding away, shame he can’t put down. Steady frame, background soft, breath and small gestures only.
+> Medium close-up, static. {ODRAN} talks faster and faster, his head bent, his hands rubbing his knees. Set in {SHEAFDALE_STABLE}. Orange dusk on hollow cheeks, eyes sliding away, shame he can’t put down. Steady frame, background soft, breath and small gestures only.
 
 @ODRAN
 My wife had her hands over the little one’s ears. I thought, if I go out and say, here it is, take it... And I lay there.
@@ -349,7 +349,7 @@ What?
 How long did it go on?
 
 [Close-up, slow push in, 7s] Odran knows exactly.
-> Close-up, slow push in. {ODRAN} knows exactly. Set in {SHEAFDALE_STABLE}. Orange dusk on hollow cheeks, eyes sliding away, shame he can’t put down. Steady frame, background soft, breath and small gestures only.
+> Close-up, slow push in. {ODRAN} lifts his head at once, his eyes wide and wet, his lips already moving. Set in {SHEAFDALE_STABLE}. Orange dusk on hollow cheeks, eyes sliding away, shame he can’t put down. Steady frame, background soft, breath and small gestures only.
 
 @ODRAN
 I said the evening prayer. I said it through twice. And a bit of the third.
@@ -358,7 +358,7 @@ I said the evening prayer. I said it through twice. And a bit of the third.
 > Wide shot, static. {TITUS} sits down heavily in the straw next to {ODRAN}, both with their backs against the stone wall, a box of brass wheels between them. Set in {SHEAFDALE_STABLE}. Last light, a thin cow, deep straw.
 
 [Medium close-up, static, 4s] Odran waits for the rest of it.
-> Medium close-up, static. {ODRAN} waits for the rest of it. Set in {SHEAFDALE_STABLE}. Orange dusk on hollow cheeks, eyes sliding away, shame he can’t put down. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {ODRAN} turns his face sideways to the man beside him, his lips parted, hands still. Set in {SHEAFDALE_STABLE}. Orange dusk on hollow cheeks, eyes sliding away, shame he can’t put down. Shallow focus, small natural movements, eyes doing most of the work.
 
 @ODRAN
 Aren’t you going to say something?
@@ -474,7 +474,7 @@ That’s very fair of him.
 I got a look at it once, when he was called away. He puts new ones in. At the bottom.
 
 [Close-up, static, 6s] Ilmiril knows already.
-> Close-up, static. {ILMIRIL} knows already. Set in {DARK_LANTERN}. One small lamp kept close, a proud face tired of itself. Shallow focus, small natural movements, eyes doing most of the work. The camera does not move, the face slightly off center.
+> Close-up, static. {ILMIRIL} lowers her eyes and nods very slightly. Set in {DARK_LANTERN}. One small lamp kept close, a proud face tired of itself. Shallow focus, small natural movements, eyes doing most of the work. The camera does not move, the face slightly off center.
 
 @ILMIRIL
 Has he got white hair?
@@ -483,7 +483,7 @@ Has he got white hair?
 Master Syllandil. He never shouts.
 
 [Medium close-up, static, 12s] Kesta has made up her mind about something.
-> Medium close-up, static. {KESTA} has made up her mind about something. Set in {DARK_LANTERN}. Lamplight, damp hair, a girl ready to run. The camera does not move, the face slightly off center.
+> Medium close-up, static. {KESTA} sets her spoon down, sits up straight and lifts her chin. Set in {DARK_LANTERN}. Lamplight, damp hair, a girl ready to run. The camera does not move, the face slightly off center.
 
 @KESTA
 I know who you are. You and the big one and the cat. I was on the stairs, at the bookshop. It’s you he wants. I haven’t told him.
@@ -504,7 +504,7 @@ Well. What would he need me for, after?
 I took that out of his desk. In case. You can have it.
 
 [Medium close-up, static, 7s] Ilmiril says it as one gives an address.
-> Medium close-up, static. {ILMIRIL} says it as one gives an address. Set in {DARK_LANTERN}. One small lamp kept close, a proud face tired of itself. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {ILMIRIL} speaks clearly, pointing one slender finger toward the door. Set in {DARK_LANTERN}. One small lamp kept close, a proud face tired of itself. Shallow focus, small natural movements, eyes doing most of the work.
 
 @ILMIRIL
 There’s a healer by the rampart. She’d give you a bed. You’d have to carry water.
@@ -519,7 +519,7 @@ He’d find me.
 He’d have to ask people what you looked like.
 
 [Close-up, static, 6s] Kesta thinks about that. Nobody has ever put it to her that way.
-> Close-up, static. {KESTA} thinks about that. Nobody has ever put it to her that way. Set in {DARK_LANTERN}. Edge of the lamplight, an ordinary face hard to keep hold of. Steady frame, background soft, breath and small gestures only.
+> Close-up, static. {KESTA} stops chewing and looks up from under her hood, her head tilted, her brow smoothing. Set in {DARK_LANTERN}. Edge of the lamplight, an ordinary face hard to keep hold of. Steady frame, background soft, breath and small gestures only.
 
 [Medium close-up, static, 5s] Kesta wipes the bowl with the bread, and eats it.
 > Medium close-up, static. {KESTA} wipes the bowl with the bread, and eats it. Set in {DARK_LANTERN}. Lamplight, damp hair, a girl ready to run. Long lens, dark background, skin texture and tired eyes.
@@ -528,7 +528,7 @@ He’d have to ask people what you looked like.
 You’re the one who got away. From them. Did you leave anybody?
 
 [Close-up, static, 6s] Ilmiril answers at once.
-> Close-up, static. {ILMIRIL} answers at once. Set in {DARK_LANTERN}. One small lamp kept close, a proud face tired of itself. Shallow focus, small natural movements, eyes doing most of the work.
+> Close-up, static. {ILMIRIL} shakes her head quickly and leans forward to speak. Set in {DARK_LANTERN}. One small lamp kept close, a proud face tired of itself. Shallow focus, small natural movements, eyes doing most of the work.
 
 @ILMIRIL
 No.
@@ -543,7 +543,7 @@ In a minute I shan’t know who it was I told.
 No.
 
 [Close-up, slow push in, 6s] Ilmiril has to breathe in before it.
-> Close-up, slow push in. {ILMIRIL} has to breathe in before it. Set in {DARK_LANTERN}. One small lamp kept close, a proud face tired of itself. Steady frame, background soft, breath and small gestures only.
+> Close-up, slow push in. {ILMIRIL} shuts her eyes, draws in a long breath and lets it go. Set in {DARK_LANTERN}. One small lamp kept close, a proud face tired of itself. Steady frame, background soft, breath and small gestures only.
 
 @ILMIRIL
 Yes. I left somebody.
@@ -745,7 +745,7 @@ It is pepper, lady! Pepper and a little cinnamon!
 They said please and thank you. They had clean boots. They took three of ours to show them the way to the ruin, and they never came home.
 
 [Medium close-up, static, 9s] Ysolde has said this many times.
-> Medium close-up, static. {YSOLDE} has said this many times. Set in {PASS}. White fog behind, cracked lips, a bow that has been drawn too long. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {YSOLDE} speaks with a flat, weary face over her drawn arrow, her arms shaking. Set in {PASS}. White fog behind, cracked lips, a bow that has been drawn too long. Shallow focus, small natural movements, eyes doing most of the work.
 
 @YSOLDE
 They had a paper with a mark on it. Three feathers and an eye. Have you got anything with that on it?
@@ -781,7 +781,7 @@ He didn’t look. He’ll tell you that, and it’s true, he takes care not to. 
 And who are you?
 
 [Medium close-up, static, 12s] Dro’zhan begins to say one thing and says another.
-> Medium close-up, static. {DROZHAN} begins to say one thing and says another. Set in {PASS}. White fog behind, ears flat, talking to stay alive. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {DROZHAN} starts to speak, bites his lip, then speaks again with both palms raised. Set in {PASS}. White fog behind, ears flat, talking to stay alive. Shallow focus, small natural movements, eyes doing most of the work.
 
 @DRO’ZHAN
 I’m a cook... I’m a thief. We’ve got a paper with that mark on it too. They’ve been trying to kill us for it for a fortnight. There’s a poster.
@@ -817,13 +817,13 @@ I called down. I called all three of them. I couldn’t make myself put my foot 
 Their mothers come to see me every morning. They don’t say anything. They just come in and sit down.
 
 [Medium close-up, static, 5s] Dro’zhan hears himself say it.
-> Medium close-up, static. {DROZHAN} hears himself say it. Set in {PASS}. White fog behind, ears flat, talking to stay alive. Steady frame, background soft, breath and small gestures only. Long lens, dark background, skin texture and tired eyes.
+> Medium close-up, static. {DROZHAN} stops with his mouth open, his eyes widening, and slowly puts a hand over his lips. Set in {PASS}. White fog behind, ears flat, talking to stay alive. Steady frame, background soft, breath and small gestures only. Long lens, dark background, skin texture and tired eyes.
 
 @DRO’ZHAN
 We’re going there. Me and two others. I’ll look for them.
 
 [Medium close-up, static, 4s] Ysolde has heard promises.
-> Medium close-up, static. {YSOLDE} has heard promises. Set in {PASS}. Cold light, a hard face with no sleep in it. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {YSOLDE} gives a short tired snort and looks him up and down. Set in {PASS}. Cold light, a hard face with no sleep in it. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
 @YSOLDE
 And then you’ll be gone the other way.
@@ -844,7 +844,7 @@ The box stays here.
 You can have the box. I only want what’s written on the lid.
 
 [Medium close-up, static, 6s] Ra’zzir can’t help himself.
-> Medium close-up, static. {RAZZIR} can’t help himself. Set in {PASS}. Cold fog light, wind, hands gone numb. Steady frame, background soft, breath and small gestures only. Long lens, dark background, skin texture and tired eyes.
+> Medium close-up, static. {RAZZIR} leans in from the side with one ringed finger raised, eager to speak. Set in {PASS}. Cold fog light, wind, hands gone numb. Steady frame, background soft, breath and small gestures only. Long lens, dark background, skin texture and tired eyes.
 
 @RA’ZZIR
 Ra’zzir has lost a very good customer.
@@ -918,7 +918,7 @@ How many of you?
 Eleven families. They’re cross.
 
 [Medium close-up, static, 5s] Ronvek listens to the dark. He lets himself believe it.
-> Medium close-up, static. {RONVEK} listens to the dark. He lets himself believe it. Set in {WHEAT}. Dim moonlight on ash and sweat, a soldier too tired to lie. Steady frame, background soft, breath and small gestures only.
+> Medium close-up, static. {RONVEK} turns his ear to the dark, then lets his shoulders drop and breathes out. Set in {WHEAT}. Dim moonlight on ash and sweat, a soldier too tired to lie. Steady frame, background soft, breath and small gestures only.
 
 @RONVEK
 You’re Legion.
@@ -930,7 +930,7 @@ So were you.
 Till they counted the grain.
 
 [Medium close-up, static, 12s] Ronvek sounds nearly relieved to be talking.
-> Medium close-up, static. {RONVEK} sounds nearly relieved to be talking. Set in {WHEAT}. Grey face in the dark, only the eyes alive. Long lens, dark background, skin texture and tired eyes.
+> Medium close-up, static. {RONVEK} speaks with his shoulders loosening, wiping his grey forehead with his wrist. Set in {WHEAT}. Grey face in the dark, only the eyes alive. Long lens, dark background, skin texture and tired eyes.
 
 @RONVEK
 We want a box. That’s all it ever was. That’s what the ash was for. I thought, if they’re scared, they’ll stay in bed, and nobody gets hurt.
@@ -951,7 +951,7 @@ Which one of you was in the Orsels’ house?
 Me.
 
 [Medium close-up, static, 5s] Skerr explains, since he has been asked.
-> Medium close-up, static. {SKERR} explains, since he has been asked. Set in {WHEAT}. Grey ash in the folds of his neck, large hands at rest. Long lens, dark background, skin texture and tired eyes.
+> Medium close-up, static. {SKERR} speaks with a pleasant blank face, turning one large hand palm up. Set in {WHEAT}. Grey ash in the folds of his neck, large hands at rest. Long lens, dark background, skin texture and tired eyes.
 
 @SKERR
 The woman was going to scream. You could see it coming.
@@ -966,7 +966,7 @@ The woman was going to scream. You could see it coming.
 I told him not to touch anyone! I was outside!
 
 [Medium close-up, static, 5s] Skerr is not angry about it.
-> Medium close-up, static. {SKERR} is not angry about it. Set in {WHEAT}. Dim moonlight, a calm face, nothing at all behind it. Steady frame, background soft, breath and small gestures only.
+> Medium close-up, static. {SKERR} smiles faintly and lifts one shoulder. Set in {WHEAT}. Dim moonlight, a calm face, nothing at all behind it. Steady frame, background soft, breath and small gestures only.
 
 @SKERR
 You heard, though. You said, is it done. I said, nearly.
@@ -987,7 +987,7 @@ And you kept him with you.
 He sleeps next to me. Every night. I lie there and I listen to him breathe. You try telling a man like that to go home.
 
 [Medium close-up, static, 9s] Ronvek takes hold of the idea as he says it.
-> Medium close-up, static. {RONVEK} takes hold of the idea as he says it. Set in {WHEAT}. Dim moonlight on ash and sweat, a soldier too tired to lie. Steady frame, background soft, breath and small gestures only.
+> Medium close-up, static. {RONVEK} nods faster and faster, one finger rising, his eyes brightening. Set in {WHEAT}. Dim moonlight on ash and sweat, a soldier too tired to lie. Steady frame, background soft, breath and small gestures only.
 
 @RONVEK
 You take him. Take him, and I’ve never been here. Me and those three, we’ll be over the river by morning.
@@ -1049,7 +1049,7 @@ And then what do we tell the guard?
 Whichever I choose, half of them won’t speak to the other half. You choose. You’re going away.
 
 [Medium close-up, static, 5s] Titus would give a great deal not to be asked this.
-> Medium close-up, static. {TITUS} would give a great deal not to be asked this. Set in {SHEAFDALE}. White morning light, mist, voices raised and then not. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {TITUS} rubs the back of his neck and looks down at his boots. Set in {SHEAFDALE}. White morning light, mist, voices raised and then not. Shallow focus, small natural movements, eyes doing most of the work.
 
 @TITUS
 The guard.
@@ -1192,13 +1192,13 @@ It’s a ship that flies.
 > Three-shot, static. {TITUS}, {DROZHAN} and {ILMIRIL} sit without laughing, each looking down at a different sheet of paper. Set in {DARK_LANTERN}. Low yellow light, dark room behind, the last quiet evening.
 
 [Medium close-up, static, 4s] Titus tries.
-> Medium close-up, static. {TITUS} tries. Set in {DARK_LANTERN}. Lantern light from below, a map, tired faces trying to be cheerful. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {TITUS} puts one thick finger on the map and speaks, looking up hopefully. Set in {DARK_LANTERN}. Lantern light from below, a map, tired faces trying to be cheerful. Shallow focus, small natural movements, eyes doing most of the work.
 
 @TITUS
 There’s no such thing.
 
 [Medium close-up, static, 12s] Celinne would have liked to agree with him.
-> Medium close-up, static. {CELINNE} would have liked to agree with him. Set in {DARK_LANTERN}. Low yellow light, dark room behind, the last quiet evening. The camera does not move, the face slightly off center.
+> Medium close-up, static. {CELINNE} shakes her white head with a small regretful smile. Set in {DARK_LANTERN}. Low yellow light, dark room behind, the last quiet evening. The camera does not move, the face slightly off center.
 
 @CELINNE
 The Empire had some once. It’s in the old lists, between the cavalry and the bridges. They cost too much, and it was given up. Nobody cares to be reminded.
@@ -1267,7 +1267,7 @@ I’ll tell her. Tobin’s wife. And then I’ll see.
 Nothing’s gone for five nights. You found him, then. Was it one of my regulars?
 
 [Medium close-up, static, 8s] Ilmiril takes a moment to be sure of what she knows.
-> Medium close-up, static. {ILMIRIL} takes a moment to be sure of what she knows. Set in {DARK_LANTERN}. Lantern light from below, a map, tired faces trying to be cheerful. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {ILMIRIL} frowns down at her fingers, then looks up and speaks. Set in {DARK_LANTERN}. Lantern light from below, a map, tired faces trying to be cheerful. Shallow focus, small natural movements, eyes doing most of the work.
 
 @ILMIRIL
 It was a girl. I couldn’t describe her to you. She owed money. She was living under your stairs.

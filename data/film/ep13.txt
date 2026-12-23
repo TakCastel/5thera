@@ -30,7 +30,7 @@ Nothing like on a mountain? Or nothing?
 Nothing. Magister Calara tried it with a mouse.
 
 [Medium close-up, static, 5s] Aude polishes the violet glass with her cuff so as not to look at him.
-> Medium close-up, static. {AUDE} polishes the violet glass with her cuff so as not to look at him, in {HOPE_HATCH}. Hard blue light on one side, black shadow on the other, perfect silence.
+> Medium close-up, static. {AUDE} lowers her eyes and rubs the violet glass in small circles with her cuff, in {HOPE_HATCH}. Hard blue light on one side, black shadow on the other, perfect silence.
 
 @DRO’ZHAN (off)
 What happened to the mouse?
@@ -120,7 +120,7 @@ I could carry you. You’d weigh nothing.
 No, no. I’d use up your lantern. I breathe a great deal when I’m happy.
 
 [Medium close-up, static, 10s] Irius remembers what they are here for, and stops smiling.
-> Medium close-up, static. {IRIUS} remembers what they are here for, and stops smiling, in {HOPE_HATCH}. Blue light from the world above, red dust still falling. Quiet natural acting, shallow focus.
+> Medium close-up, static. {IRIUS} glances from his swollen ankle to the distant ridge, and his broad smile slowly closes, in {HOPE_HATCH}. Blue light from the world above, red dust still falling. Quiet natural acting, shallow focus.
 
 @IRIUS
 It’s tomorrow night, you know. The dark. Three nights of it, and that giant can walk for all three. So there’s only today.
@@ -150,7 +150,7 @@ I think so. Somebody tore out the next page.
 And look at things, will you? For me. What color it is close to. If there are pebbles.
 
 [Two-shot, static, 7s] Dro’zhan bends down to Irius to be sure he has understood.
-> Two-shot, static. {DROZHAN_MOON} bends down to {IRIUS} to be sure he has understood, in {HOPE_HATCH}. Hard blue light on one side, black shadow on the other, perfect silence. Face slightly off center, deep shadow behind.
+> Two-shot, static. {DROZHAN_MOON} bends down until his whiskers almost touch the spectacles of {IRIUS}, brow creased, one ear tipped forward, in {HOPE_HATCH}. Hard blue light on one side, black shadow on the other, perfect silence. Face slightly off center, deep shadow behind.
 
 @DRO’ZHAN
 You want to know about the pebbles.
@@ -296,7 +296,7 @@ What’s up there?
 Nothing. You’d see a long way.
 
 [Medium close-up, static, 4s] Dro’zhan turns round to see what they would have been looking at. The blue world is behind him, and nothing else.
-> Medium close-up, static. {DROZHAN_MOON} turns round to see what they would have been looking at. The blue world is behind him, and nothing else, on {MOON_PLAIN}. Low white light raking across the ash, long shadows.
+> Medium close-up, static. {DROZHAN_MOON} turns his back to the prints and lifts his face to the huge blue world hanging alone in the black sky, on {MOON_PLAIN}. Low white light raking across the ash, long shadows.
 
 @DRO’ZHAN
 They were waiting for somebody.
@@ -373,13 +373,13 @@ I have a daughter.
 All right.
 
 [Medium close-up, static, 9s] Vedran is speaking to the crater more than to anybody.
-> Medium close-up, static. {VEDRAN} is speaking to the crater more than to anybody, on {CRATER_RIDGE}. Blue light on wet eyes, hard stars. Face slightly off center, deep shadow behind. Held breath, small human scale.
+> Medium close-up, static. {VEDRAN} stares into the black crater, lips barely moving, his arms wrapped tightly round his ribs, on {CRATER_RIDGE}. Blue light on wet eyes, hard stars. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 @VEDRAN
 She’s eleven. I told her I’d walk on the moon. She said, don’t hop, father, somebody will write it down.
 
 [Medium close-up, static, 7s] Dro’zhan says it kindly, from behind.
-> Medium close-up, static. {DROZHAN_MOON} says it kindly, from behind, on {CRATER_RIDGE}. Cold blue light, red dust hanging over the drop. Held breath, small human scale. Quiet natural acting, shallow focus.
+> Medium close-up, static. {DROZHAN_MOON} leans in from behind a seated man, ears lowered, his mouth close to a trembling shoulder, on {CRATER_RIDGE}. Cold blue light, red dust hanging over the drop. Held breath, small human scale. Quiet natural acting, shallow focus.
 
 @DRO’ZHAN
 Nobody’s writing it down.
@@ -397,13 +397,13 @@ You didn’t stop to think.
 No.
 
 [Close-up, static, 4s] Titus has the cut end of the rope in his fingers. It is the one that broke yesterday.
-> Close-up, static. {TITUS_MOON} has the cut end of the rope in his fingers. It is the one that broke yesterday, on {CRATER_RIDGE}. Blue light on wet eyes, hard stars. The background falls away into darkness.
+> Close-up, static. {TITUS_MOON} rolls the frayed, broken end of a rope between finger and thumb, staring down at the torn strands, on {CRATER_RIDGE}. Blue light on wet eyes, hard stars. The background falls away into darkness.
 
 @TITUS
 I did yesterday.
 
 [Medium close-up, static, 10s] Dro’zhan cannot stand it, and looks for something else to talk about. He leans out over the plain side.
-> Medium close-up, static. {DROZHAN_MOON} cannot stand it, and looks for something else to talk about. He leans out over the plain side, on {CRATER_RIDGE}. Cold blue light, red dust hanging over the drop.
+> Medium close-up, static. {DROZHAN_MOON} turns his face away quickly, scratches his neck, and leans out over the edge to peer at the plain below, on {CRATER_RIDGE}. Cold blue light, red dust hanging over the drop.
 
 @DRO’ZHAN
 There’s something straight down there.
@@ -516,7 +516,7 @@ Can you read that?
 Do not leave your post. Until... until relieved.
 
 [Close-up, static, 6s] Titus looks at the two empty helmets, and something in his face changes.
-> Close-up, static. {TITUS_MOON} looks at the two empty helmets, and something in his face changes, in {GUARDS_CORRIDOR}. One white lantern, darkness below. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+> Close-up, static. {TITUS_MOON} looks from one empty round helmet to the other, his jaw loosening, his raised lantern sinking a few inches, in {GUARDS_CORRIDOR}. One white lantern, darkness below. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
 @TITUS
 They’re on watch.
@@ -528,7 +528,7 @@ Since when?
 Since somebody told them.
 
 [Medium shot, static, 7s] The four words again. Dro’zhan pulls his blanket straight, smooths the fur on his head, and steps up to the lances.
-> Medium shot, static. The four words again. {DROZHAN_MOON} pulls his blanket straight, smooths the fur on his head, and steps up to the lances, in {GUARDS_CORRIDOR}. Lantern light on old stone, dust hanging.
+> Medium shot, static. {DROZHAN_MOON} pulls his blanket straight, smooths the fur on his head with both palms, and steps up to two crossed lances, in {GUARDS_CORRIDOR}. Lantern light on old stone, dust hanging.
 
 [Medium close-up, static, 4s] Dro’zhan speaks very politely, a little too loud, as one does to the deaf.
 > Medium close-up, static. {DROZHAN_MOON} speaks very politely, a little too loud, as one does to the deaf, in {GUARDS_CORRIDOR}. White light from behind, cold blue ahead. Held breath, small human scale.
@@ -614,7 +614,7 @@ There’s a village. It’s on fire. No, it isn’t. It’s doing both.
 That was the good one. That went out.
 
 [Two-shot, static, 12s] Calara answers Titus before he has asked.
-> Two-shot, static. {CALARA} answers {TITUS_MOON} before he has asked, in {OBSERVATORY}. Blue light sliding over the dome and the faces. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+> Two-shot, static. {CALARA} shakes her head at {TITUS_MOON}, whose mouth is just opening, and holds up one burned palm to stop him, in {OBSERVATORY}. Blue light sliding over the dome and the faces. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 @CALARA
 It’s what you had at your inn. The two nights. He goes by, and there’s two of everything, and then there’s one.
@@ -653,7 +653,7 @@ After that there’s the bridge, and then it’s the city.
 > Insert, static. High above the cloud tops of {WORLD_IMAGE}, one tiny steady gold light climbs through black space toward a dark red moon. Brass circles turning softly around it. Quiet menace.
 
 [Medium close-up, static, 10s] Silene speaks with her mouth empty, and it is a different voice.
-> Medium close-up, static. {SILENE} speaks with her mouth empty, and it is a different voice, in {OBSERVATORY}. Blue light sliding over the dome and the faces. Shallow focus, the eyes do the work.
+> Medium close-up, static. {SILENE} swallows, wipes her lips with her thumb and speaks with her chin raised, her jaws still at last, in {OBSERVATORY}. Blue light sliding over the dome and the faces. Shallow focus, the eyes do the work.
 
 @SILENE
 I copied a drawing of that once. I was a week in a linen cupboard for it. It’s called a Sunbird.
@@ -668,7 +668,7 @@ Has it got a stone? Like ours?
 No. It has to be held up. By somebody. The whole way.
 
 [Medium close-up, static, 8s] Ilmiril has understood.
-> Medium close-up, static. {ILMIRIL_MOON} has understood, in {OBSERVATORY}. White lantern below, moving blue light above. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
+> Medium close-up, static. {ILMIRIL_MOON} draws in a sharp breath, her eyes fixed on a high point of golden light, her fingers tightening on her cloak, in {OBSERVATORY}. White lantern below, moving blue light above. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
 
 @ILMIRIL
 How many people know how to do that?
@@ -677,7 +677,7 @@ How many people know how to do that?
 One. He taught some others, and they’re dead.
 
 [Medium close-up, static, 6s] Dro’zhan holds his hand up to the image, finger and thumb apart, and does not like what it tells him.
-> Medium close-up, static. {DROZHAN_MOON} holds his hand up to the image, finger and thumb apart, and does not like what it tells him, in {OBSERVATORY}. Blue light sliding over the dome and the faces.
+> Medium close-up, static. {DROZHAN_MOON} measures a tiny gap in the glowing image between finger and thumb, then grimaces, his ears sinking flat, in {OBSERVATORY}. Blue light sliding over the dome and the faces.
 
 @DRO’ZHAN
 He’s done more than half.
@@ -689,7 +689,7 @@ So when?
 Tonight.
 
 [Medium shot, static, 8s] Nobody says anything. In the quiet there is another sound, very small, from behind a low door on the left. Dro’zhan is the first to turn his ear to it. Somebody is humming.
-> Medium shot, static. Nobody says anything. In the quiet there is another sound, very small, from behind a low door on the left. {DROZHAN_MOON} is the first to turn his ear to it. Somebody is humming, in {OBSERVATORY}. Glowing blue light from the image, brass gleaming in the dark.
+> Medium shot, static. A silent group stands around a glowing image. {DROZHAN_MOON} turns one ear, then his whole head, toward a small low door on the left, in {OBSERVATORY}. Glowing blue light from the image, brass gleaming in the dark.
 
 ## 6. INT. THE OBSERVATORY, THE DORMITORY. DAY
 
@@ -727,13 +727,13 @@ Yes.
 > Insert, static. Translucent old furred fingers draw a needle and thread through a torn child’s hammock in {DORMITORY}; the stitch closes, and the hole is there again, unchanged. Faint bluish light, patience.
 
 [Medium close-up, static, 8s] Jazhira shows it to them.
-> Medium close-up, static. {JAZHIRA} shows it to them, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {JAZHIRA} lifts a torn little hammock toward the camera and pokes one translucent finger through the hole, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 @JAZHIRA
 It’s that Nisha. She gets in with her boots on. Jazhira’s told her and told her.
 
 [Medium close-up, static, 9s] Jazhira has noticed the ash on their coats. She takes in the boots, the frost, the faces.
-> Medium close-up, static. {JAZHIRA} has noticed the ash on their coats. She takes in the boots, the frost, the faces, in {DORMITORY}. White lantern light through the doorway, dust in the air.
+> Medium close-up, static. {JAZHIRA} raises her eyes from ash-covered boots to a frosted hem and then to the faces above her, her needle held in the air, in {DORMITORY}. White lantern light through the doorway, dust in the air.
 
 @JAZHIRA
 You’re not from here. You’ve come up from down there! Sit down, sit down. Did you have a good crossing?
@@ -748,7 +748,7 @@ It was all right. We lost somebody.
 Oh, that’s a pity. It’s the middle that’s hard.
 
 [Medium close-up, static, 9s] Jazhira leans forward. This is what she wants to know.
-> Medium close-up, static. {JAZHIRA} leans forward. This is what she wants to know, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks. Held breath, small human scale.
+> Medium close-up, static. {JAZHIRA} leans forward over her mending, eyes wide and hopeful, both hands gripping the cloth in her lap, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks. Held breath, small human scale.
 
 @JAZHIRA
 You’ll have seen them, then. Dravi? A big fellow, he laughs before he’s got to the end of the story.
@@ -784,13 +784,13 @@ What year was it, when they went?
 It was the year King Dro’sarr died. In Rimmen.
 
 [Medium close-up, static, 5s] Dro’zhan is ashamed of it.
-> Medium close-up, static. {DROZHAN_MOON} is ashamed of it, in {DORMITORY}. Faint bluish light from the ghost, forty empty hammocks behind. Face slightly off center, deep shadow behind. Held breath, small human scale.
+> Medium close-up, static. {DROZHAN_MOON} drops his gaze to the floor and picks at a claw, his ears folding down, his voice small, in {DORMITORY}. Faint bluish light from the ghost, forty empty hammocks behind. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 @DRO’ZHAN
 I’m from near Rimmen. I don’t know him.
 
 [Medium close-up, static, 4s] Jazhira is quite shocked.
-> Medium close-up, static. {JAZHIRA} is quite shocked, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks. Held breath, small human scale. Quiet natural acting, shallow focus.
+> Medium close-up, static. {JAZHIRA} straightens up with her mouth open and presses one hand flat to her shawl, whiskers bristling, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks. Held breath, small human scale. Quiet natural acting, shallow focus.
 
 @JAZHIRA
 Everybody knew him.
@@ -814,10 +814,10 @@ Yes.
 Did something happen to the ship?
 
 [Medium close-up, static, 8s] Dro’zhan opens his mouth. It would be easy to say that they got there. He glances at the elf woman, and she does not help him.
-> Medium close-up, static. {DROZHAN_MOON} opens his mouth. It would be easy to say that they got there. He glances at the elf woman, and she does not help him, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks.
+> Medium close-up, static. {DROZHAN_MOON} opens his mouth, closes it, and glances sideways at {ILMIRIL_MOON}, who looks down at the floor, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks.
 
 [Medium close-up, static, 12s] Dro’zhan tells her.
-> Medium close-up, static. {DROZHAN_MOON} tells her, in {DORMITORY}. White lantern light through the doorway, dust in the air. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+> Medium close-up, static. {DROZHAN_MOON} lifts his eyes to the person facing him and speaks slowly, his hands pressed between his knees, in {DORMITORY}. White lantern light through the doorway, dust in the air. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
 @DRO’ZHAN
 No ship came. There’s an old man with us who’s been looking for twenty years. For any of you. He’s read everything. He never found one.
@@ -832,7 +832,7 @@ Oh.
 > Medium shot, static. {JAZHIRA} folds the hammock in two, and then in four, and holds it in her lap. {DROZHAN_MOON} stays where he is, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks.
 
 [Medium close-up, static, 9s] Jazhira asks it quietly, all the same.
-> Medium close-up, static. {JAZHIRA} asks it quietly, all the same, in {DORMITORY}. White lantern light through the doorway, dust in the air. Quiet natural acting, shallow focus. The background falls away into darkness.
+> Medium close-up, static. {JAZHIRA} smooths a folded hammock in her lap and looks up from under her brow, lips barely parting, in {DORMITORY}. White lantern light through the doorway, dust in the air. Quiet natural acting, shallow focus. The background falls away into darkness.
 
 @JAZHIRA
 What was the weather like? When you left?
@@ -850,7 +850,7 @@ Down there. Where they’d have come in.
 It was raining. It was coming down in buckets.
 
 [Medium close-up, static, 7s] Jazhira thinks about that, and it seems to please her.
-> Medium close-up, static. {JAZHIRA} thinks about that, and it seems to please her, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks. Shallow focus, the eyes do the work.
+> Medium close-up, static. {JAZHIRA} gazes up at the dark ceiling as if watching something fall, and a small smile lifts her whiskers, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks. Shallow focus, the eyes do the work.
 
 @JAZHIRA
 Zaira’s never seen rain. She was born here. She’d have stood in it.
@@ -882,19 +882,19 @@ You’ve got a stone in there. Jazhira can hear it.
 Yes. We want to wake the machine.
 
 [Medium close-up, static, 5s] Jazhira turns that over.
-> Medium close-up, static. {JAZHIRA} turns that over, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Quiet natural acting, shallow focus. The background falls away into darkness.
+> Medium close-up, static. {JAZHIRA} tilts her head one way and then the other, her needle tapping slowly against her chin, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Quiet natural acting, shallow focus. The background falls away into darkness.
 
 @JAZHIRA
 The pillar? What do you want with the pillar?
 
 [Medium close-up, static, 5s] Titus says it as shortly as he can.
-> Medium close-up, static. {TITUS_MOON} says it as shortly as he can, in {DORMITORY}. Low lantern light, hammock shadows across the wall. The background falls away into darkness. Shallow focus, the eyes do the work.
+> Medium close-up, static. {TITUS_MOON} speaks with his head bent, a few words only, rubbing his bandaged palm with his thumb, in {DORMITORY}. Low lantern light, hammock shadows across the wall. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @TITUS
 There’s a giant. Down there. It’s made of brass.
 
 [Medium close-up, static, 12s] Jazhira lowers her voice, though there is nobody to hear.
-> Medium close-up, static. {JAZHIRA} lowers her voice, though there is nobody to hear, in {DORMITORY}. One white flame, everyone’s breath showing. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {JAZHIRA} glances at both ends of the empty room, leans in and raises one translucent hand beside her mouth, in {DORMITORY}. One white flame, everyone’s breath showing. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 @JAZHIRA
 He can’t move, in the light. That’s what it’s for. There were some people made him, and some others who were frightened of him, and they made the pillar.
@@ -921,7 +921,7 @@ Didn’t anyone tell you? What do they tell people?
 You put the stone in the side. It wakes up. It makes the air, it holds the moons. One night, it’ll do. And then the stone’s empty.
 
 [Medium close-up, static, 6s] Ilmiril wants to be exact.
-> Medium close-up, static. {ILMIRIL_MOON} wants to be exact, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Quiet natural acting, shallow focus. The background falls away into darkness.
+> Medium close-up, static. {ILMIRIL_MOON} raises one straight finger, eyebrows drawn together, looking down at the lead casket and up again, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Quiet natural acting, shallow focus. The background falls away into darkness.
 
 @ILMIRIL
 For how long?
@@ -942,16 +942,16 @@ Well, yes. Somebody sits.
 Sits where?
 
 [Medium close-up, static, 12s] Jazhira is surprised by the question.
-> Medium close-up, static. {JAZHIRA} is surprised by the question, in {DORMITORY}. One white flame, everyone’s breath showing. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {JAZHIRA} stops with her needle in the air, blinks twice and raises her brows at the person in front of her, in {DORMITORY}. One white flame, everyone’s breath showing. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 @JAZHIRA
 On the seat. At the bottom. You sit there and you think of the light, and it stays lit. If you get up, it goes out.
 
 [Three-shot, static, 7s] Titus, Dro’zhan and Ilmiril say nothing. Not one of them looks at the others.
-> Three-shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} say nothing. Not one of them looks at the others, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Nobody poses, long lens, soft grain.
+> Three-shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} sit in a silent row on the floor, each staring at a different spot on the boards, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Nobody poses, long lens, soft grain.
 
 [Medium close-up, static, 11s] Dro’zhan tries to find the way out of it.
-> Medium close-up, static. {DROZHAN_MOON} tries to find the way out of it, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind. Held breath, small human scale.
+> Medium close-up, static. {DROZHAN_MOON} leans forward with both palms open, eyes darting from side to side, talking quickly, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 @DRO’ZHAN
 But you took turns.
@@ -972,7 +972,7 @@ It was nothing. We used to bring our supper down.
 Only Dravi had to have the stone. To fly the ship. And there were forty people breathing.
 
 [Medium close-up, static, 7s] Titus has understood before she finishes.
-> Medium close-up, static. {TITUS_MOON} has understood before she finishes, in {DORMITORY}. Low lantern light, hammock shadows across the wall. The background falls away into darkness. Shallow focus, the eyes do the work.
+> Medium close-up, static. {TITUS_MOON} slowly raises his head, his face hardening, and lets his hand drop from his knee to the floor, in {DORMITORY}. Low lantern light, hammock shadows across the wall. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @TITUS
 So whoever was sitting there couldn’t get up.
@@ -981,7 +981,7 @@ So whoever was sitting there couldn’t get up.
 Not till he came back.
 
 [Medium close-up, static, 11s] Jazhira speaks briskly.
-> Medium close-up, static. {JAZHIRA} speaks briskly, in {DORMITORY}. One white flame, everyone’s breath showing. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+> Medium close-up, static. {JAZHIRA} tugs her shawl straight with two quick pulls and talks with small sharp nods, in {DORMITORY}. One white flame, everyone’s breath showing. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
 @JAZHIRA
 Jazhira was the pilot. She should have been at the wheel. But it wanted somebody to sit, and her own were grown up.
@@ -999,19 +999,19 @@ So she said, go on. Two months. Jazhira can sit for two months.
 Two months.
 
 [Medium close-up, static, 12s] Jazhira has been turning something over for a very long time, and she asks Titus, because he is the nearest.
-> Medium close-up, static. {JAZHIRA} has been turning something over for a very long time, and she asks {TITUS_MOON}, because he is the nearest, in {DORMITORY}. One white flame, everyone’s breath showing.
+> Medium close-up, static. {JAZHIRA} winds a loose thread round one finger, looks up at {TITUS_MOON} and leans slowly toward him, her brow furrowed, in {DORMITORY}. One white flame, everyone’s breath showing.
 
 @JAZHIRA
 There was a tear in the left sail. She’d told him to wait and mend it. If it had been her at the wheel, would they have got there?
 
 [Close-up, static, 4s] Titus takes his time.
-> Close-up, static. {TITUS_MOON} takes his time, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Quiet natural acting, shallow focus. The background falls away into darkness.
+> Close-up, static. {TITUS_MOON} rubs his stubble with his palm, looks at the floor, then lifts his eyes and speaks, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Quiet natural acting, shallow focus. The background falls away into darkness.
 
 @TITUS
 I don’t know.
 
 [Medium close-up, static, 5s] Jazhira nods. She had not thought that he would.
-> Medium close-up, static. {JAZHIRA} nods. She had not thought that he would, in {DORMITORY}. Low lantern light, hammock shadows across the wall. The background falls away into darkness. Shallow focus, the eyes do the work.
+> Medium close-up, static. {JAZHIRA} nods slowly, her eyes dropping to the needle in her fingers, in {DORMITORY}. Low lantern light, hammock shadows across the wall. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @JAZHIRA
 No.
@@ -1026,13 +1026,13 @@ What’s it like? Sitting there?
 It’s long.
 
 [Medium close-up, static, 9s] Jazhira thinks about it honestly.
-> Medium close-up, static. {JAZHIRA} thinks about it honestly, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+> Medium close-up, static. {JAZHIRA} rests her chin on her translucent hand and gazes past the camera, lips pursed, before she speaks, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
 @JAZHIRA
 You’re not hungry, it feeds you. You sleep a bit, but you can hear. It’s cold on your feet.
 
 [Medium close-up, static, 7s] Jazhira looks at the cat-man’s face and is sorry for him.
-> Medium close-up, static. {JAZHIRA} looks at the cat-man’s face and is sorry for him, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind.
+> Medium close-up, static. {JAZHIRA} looks closely at the face before her, her ears softening, and tips her head with a small sad smile, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind.
 
 @JAZHIRA
 The first night’s bad. You think, I can’t do this. And then you sing something.
@@ -1062,7 +1062,7 @@ My mother.
 Jazhira is dead, then.
 
 [Close-up, static, 6s] Dro’zhan nods. He cannot manage the word.
-> Close-up, static. {DROZHAN_MOON} nods. He cannot manage the word, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind. Held breath, small human scale.
+> Close-up, static. {DROZHAN_MOON} nods once, his mouth working without a sound, his amber eyes shining wet, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 [Close-up, static, 4s] Jazhira puts the hand away in her shawl.
 > Close-up, static. {JAZHIRA} puts the hand away in her shawl, in {DORMITORY}. One white flame, everyone’s breath showing. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
@@ -1071,7 +1071,7 @@ Jazhira is dead, then.
 She did wonder.
 
 [Medium close-up, static, 9s] Jazhira explains it, almost in excuse.
-> Medium close-up, static. {JAZHIRA} explains it, almost in excuse, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Quiet natural acting, shallow focus. The background falls away into darkness.
+> Medium close-up, static. {JAZHIRA} shrugs with both palms turned up, a crooked little smile showing her worn teeth, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Quiet natural acting, shallow focus. The background falls away into darkness.
 
 @JAZHIRA
 They used to come down and tell her things. What there was for dinner. Who wasn’t speaking to who.
@@ -1092,7 +1092,7 @@ If the stone is full again after a year. Could somebody else sit down, then? And
 That’s how you do it. If there’s a somebody.
 
 [Medium shot, static, 11s] Jazhira turns to Titus. She has decided that he is the reliable one.
-> Medium shot, static. {JAZHIRA} turns to {TITUS_MOON}. She has decided that he is the reliable one, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Nobody poses, long lens, soft grain.
+> Medium shot, static. {JAZHIRA} turns to {TITUS_MOON}, looks him over from boots to shoulders, and points her needle at his chest, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Nobody poses, long lens, soft grain.
 
 @JAZHIRA
 When you go home, would you look for them? In our country? Somebody might have heard of them. Nisha, and Zaira.
@@ -1101,7 +1101,7 @@ When you go home, would you look for them? In our country? Somebody might have h
 I’ll look.
 
 [Two-shot, static, 6s] Jazhira is not quite sure of Titus.
-> Two-shot, static. {JAZHIRA} is not quite sure of {TITUS_MOON}, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind. Held breath, small human scale.
+> Two-shot, static. {JAZHIRA} narrows her eyes at {TITUS_MOON} and leans back, her head on one side, arms folded under her shawl, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 @JAZHIRA
 You’ll want to write it down.
@@ -1133,7 +1133,7 @@ It’s sugar. Their people grow it, they say it’s moonlight that’s fallen do
 Can we use it?
 
 [Medium close-up, static, 12s] Ilmiril would rather not have to tell him the rest.
-> Medium close-up, static. {ILMIRIL_MOON} would rather not have to tell him the rest, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {ILMIRIL_MOON} lets a broken crystal fall from her fingers and presses her lips together, looking away from the man beside her, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern. Nobody poses, long lens, soft grain.
 
 @ILMIRIL
 You breathe on it. But you take in the sugar too, and then you see things.
@@ -1202,7 +1202,7 @@ Yes.
 > Medium shot, static. {TITUS_MOON} sits on the edge of a bare planting bed in {GREENHOUSE}, smiling softly at empty air, his good hand curled as if around a spoon. Cold glittering walls, unbearable happiness.
 
 [Medium close-up, static, 8s] Ilmiril watches him. She has never seen him smile like that. She does not know where to look.
-> Medium close-up, static. {ILMIRIL_MOON} watches him. She has never seen him smile like that. She does not know where to look, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern.
+> Medium close-up, static. {ILMIRIL_MOON} stares at a smiling man just out of frame, then quickly lowers her eyes and grips the edge of the planting bed, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern.
 
 [Two-shot, static, 4s] Ilmiril takes Titus by the arm.
 > Two-shot, static. {ILMIRIL_MOON} takes {TITUS_MOON} by the arm, in {GREENHOUSE}. Cold sparkle on every side, bare earth. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
@@ -1226,7 +1226,7 @@ A minute.
 Are you sure?
 
 [Medium close-up, static, 4s] Ilmiril answers him more gently than she meant to.
-> Medium close-up, static. {ILMIRIL_MOON} answers him more gently than she meant to, in {GREENHOUSE}. Cold sparkle on every side, bare earth. The background falls away into darkness. Shallow focus, the eyes do the work.
+> Medium close-up, static. {ILMIRIL_MOON} bends her head and speaks softly, her fingers still resting on a grey wool sleeve, in {GREENHOUSE}. Cold sparkle on every side, bare earth. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @ILMIRIL
 I’m sure. It wasn’t quite a minute.
@@ -1238,7 +1238,7 @@ I’m sure. It wasn’t quite a minute.
 It was supper.
 
 [Medium close-up, static, 7s] Ilmiril waits, in case there is more. There is no more.
-> Medium close-up, static. {ILMIRIL_MOON} waits, in case there is more. There is no more, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {ILMIRIL_MOON} stands with her lips parted and her head a little forward, watching the man in front of her, breath smoking, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern. Nobody poses, long lens, soft grain.
 
 @ILMIRIL
 I won’t take any myself, if you don’t mind. We’ve got enough now.
@@ -1324,7 +1324,7 @@ He could have stopped us any day he liked.
 I’m afraid so. Yes.
 
 [Medium close-up, static, 11s] Ilmiril keeps to what matters.
-> Medium close-up, static. {ILMIRIL_MOON} keeps to what matters, at {ROUND_DOOR}. Moving blue light from above, black shadow in the grooves. Held breath, small human scale. Quiet natural acting, shallow focus.
+> Medium close-up, static. {ILMIRIL_MOON} speaks straight down into an open lead casket, brisk and upright, blue light on her chin, at {ROUND_DOOR}. Moving blue light from above, black shadow in the grooves. Held breath, small human scale. Quiet natural acting, shallow focus.
 
 @ILMIRIL
 Is it tonight, or can it wait?
@@ -1333,13 +1333,13 @@ Is it tonight, or can it wait?
 Tonight. There’s still a bit of moon for it to get hold of. Tomorrow there’s nothing there.
 
 [Medium close-up, static, 9s] Ilmiril looks at the others, and tells him.
-> Medium close-up, static. {ILMIRIL_MOON} looks at the others, and tells him, at {ROUND_DOOR}. White lantern low on the steps, brass turning slowly overhead. Quiet natural acting, shallow focus. The background falls away into darkness.
+> Medium close-up, static. {ILMIRIL_MOON} looks up at the faces on either side of her, then bends again and speaks into a glowing lead casket, at {ROUND_DOOR}. White lantern low on the steps, brass turning slowly overhead. Quiet natural acting, shallow focus. The background falls away into darkness.
 
 @ILMIRIL
 We know what was on your missing page. The stone does one night. And then it’s empty for a year.
 
 [Close-up, static, 5s] Ilmiril goes on.
-> Close-up, static. {ILMIRIL_MOON} goes on, at {ROUND_DOOR}. Raking light over carved moons, dust. The background falls away into darkness. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+> Close-up, static. {ILMIRIL_MOON} speaks on over the open lead casket, blinking hard, her thumbs moving along its rim, at {ROUND_DOOR}. Raking light over carved moons, dust. The background falls away into darkness. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 @ILMIRIL
 After that somebody has to sit down there. And stay.
@@ -1354,7 +1354,7 @@ Are you there?
 Yes. Yes, I’m here. Who told you that?
 
 [Medium close-up, static, 10s] Dro’zhan tells the box.
-> Medium close-up, static. {DROZHAN_MOON} tells the box, at {ROUND_DOOR}. White lantern low on the steps, brass turning slowly overhead. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+> Medium close-up, static. {DROZHAN_MOON} puts his whiskered mouth close to an open lead casket and speaks, claws hooked over the rim, at {ROUND_DOOR}. White lantern low on the steps, brass turning slowly overhead. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
 @DRO’ZHAN
 The last one. She’s upstairs, she’s mending. She sat down for two months and the ship never came back for her.
@@ -1410,13 +1410,13 @@ He’s being sick.
 Poor thing. Has he got a blanket?
 
 [Medium close-up, static, 8s] Vaelion makes up his mind.
-> Medium close-up, static. {VAELION_SUNBIRD} makes up his mind, in {SUNBIRD_CABIN}. Pale light on tired faces, red glow growing in the glass. Held breath, small human scale. Quiet natural acting, shallow focus.
+> Medium close-up, static. {VAELION_SUNBIRD} lifts his chin, draws a long breath and gives one small firm nod, in {SUNBIRD_CABIN}. Pale light on tired faces, red glow growing in the glass. Held breath, small human scale. Quiet natural acting, shallow focus.
 
 @VAELION
 I ought to tell you now. I haven’t been quite honest with you, about what it’s for.
 
 [Medium close-up, static, 12s] Larethil answers carefully.
-> Medium close-up, static. {LARETHIL_MOON} answers carefully, in {SUNBIRD_CABIN}. White lamps, violet glass, stars crawling past. Quiet natural acting, shallow focus. The background falls away into darkness. Shallow focus, the eyes do the work.
+> Medium close-up, static. {LARETHIL_MOON} speaks with her eyes lowered and her gloved hands folded tight, pausing between words, in {SUNBIRD_CABIN}. White lamps, violet glass, stars crawling past. Quiet natural acting, shallow focus. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @LARETHIL
 You said he’d walk once. And there’d never be another war.
@@ -1425,19 +1425,19 @@ You said he’d walk once. And there’d never be another war.
 That’s what I told the generals. It was true as far as it went.
 
 [Medium close-up, static, 8s] Vaelion looks for a simple way to put it.
-> Medium close-up, static. {VAELION_SUNBIRD} looks for a simple way to put it, in {SUNBIRD_CABIN}. Soft white light, gilded ribs trembling faintly. The background falls away into darkness. Shallow focus, the eyes do the work.
+> Medium close-up, static. {VAELION_SUNBIRD} looks up at the pale ceiling, his free hand turning slowly in the air as if shaping something round, in {SUNBIRD_CABIN}. Soft white light, gilded ribs trembling faintly. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @VAELION
 There won’t be any Empire for him to walk on. There won’t ever have been one.
 
 [Close-up, static, 6s] Larethil does not understand him, and does not pretend to.
-> Close-up, static. {LARETHIL_MOON} does not understand him, and does not pretend to, in {SUNBIRD_CABIN}. Pale light on tired faces, red glow growing in the glass. Shallow focus, the eyes do the work.
+> Close-up, static. {LARETHIL_MOON} frowns and slowly shakes her head, her tired eyes fixed on the old man in front of her, in {SUNBIRD_CABIN}. Pale light on tired faces, red glow growing in the glass. Shallow focus, the eyes do the work.
 
 @LARETHIL
 I don’t follow you, sir.
 
 [Medium close-up, static, 12s] Vaelion is patient, a teacher again.
-> Medium close-up, static. {VAELION_SUNBIRD} is patient, a teacher again, in {SUNBIRD_CABIN}. White lamps, violet glass, stars crawling past. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+> Medium close-up, static. {VAELION_SUNBIRD} raises one papery finger like a schoolmaster and speaks with a gentle smile, in {SUNBIRD_CABIN}. White lamps, violet glass, stars crawling past. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
 @VAELION
 There’s a morning, a long time ago, when a young man gets a knife in the throat before anybody has heard of him. He would have been the first emperor.
@@ -1449,13 +1449,13 @@ There’s a morning, a long time ago, when a young man gets a knife in the throa
 He died, and he didn’t die. It could be either. It’s the moons that settle it. And the machine up there tells the moons.
 
 [Medium close-up, static, 11s] Vaelion’s eyes are very bright. Nirya wipes his chin.
-> Medium close-up, static. The old elf’s eyes are very bright. {NIRYA} wipes his chin, in {SUNBIRD_CABIN}. Pale light on papery skin, stars behind violet glass, terrible hope. Held breath, small human scale.
+> Medium close-up, static. {NIRYA} wipes the chin of {VAELION_SUNBIRD} with a cloth while he gazes upward, his eyes wide, wet and very bright, in {SUNBIRD_CABIN}. Pale light on papery skin, stars behind violet glass, terrible hope. Held breath, small human scale.
 
 @VAELION (off)
 I’ve been looking for that morning since the war. I’ve found it. I only need to tie the rope there, instead of here.
 
 [Medium close-up, static, 5s] Larethil says it slowly.
-> Medium close-up, static. {LARETHIL_MOON} says it slowly, in {SUNBIRD_CABIN}. White lamps, violet glass, stars crawling past. Quiet natural acting, shallow focus. The background falls away into darkness. Shallow focus, the eyes do the work.
+> Medium close-up, static. {LARETHIL_MOON} speaks one slow word at a time, her gloved hands stiff at her sides, her eyes widening, in {SUNBIRD_CABIN}. White lamps, violet glass, stars crawling past. Quiet natural acting, shallow focus. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @LARETHIL
 And the war?
@@ -1464,7 +1464,7 @@ And the war?
 What war? Who with?
 
 [Medium shot, very slow push in, 9s] Vaelion smiles. It is the first time we have seen him happy.
-> Medium shot, very slow push in. {VAELION_SUNBIRD} smiles. It is the first time we have seen him happy, in {SUNBIRD_CABIN}. Soft white light, gilded ribs trembling faintly. The background falls away into darkness.
+> Medium shot, very slow push in. {VAELION_SUNBIRD} breaks into a wide, open smile, deep lines folding round his wet eyes, in {SUNBIRD_CABIN}. Soft white light, gilded ribs trembling faintly. The background falls away into darkness.
 
 @VAELION
 They’d be at home. All of them. They’d be nearly fifty, can you imagine? Some of them would be fat.
@@ -1479,13 +1479,13 @@ I saw the list. When you were packing.
 > Insert, static. An old folded sheet covered with a column of sixty elegant handwritten names lies under a small wooden toy horse on a shelf in {SUNBIRD_CABIN}, trembling with the ship. White light, private grief.
 
 [Medium close-up, static, 12s] Vaelion does not need to look at it.
-> Medium close-up, static. {VAELION_SUNBIRD} does not need to look at it, in {SUNBIRD_CABIN}. Soft white light, gilded ribs trembling faintly. Face slightly off center, deep shadow behind. Held breath, small human scale.
+> Medium close-up, static. {VAELION_SUNBIRD} keeps his eyes on the violet glass and gestures loosely behind him toward a sheet of paper on a shelf, in {SUNBIRD_CABIN}. Soft white light, gilded ribs trembling faintly. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 @VAELION
 Tavarion. Estre. Ondil. The army asked me for my best students. I put my own three at the top, so that nobody could say I’d kept them back.
 
 [Medium close-up, static, 6s] Larethil has two sisters. It takes her a moment.
-> Medium close-up, static. {LARETHIL_MOON} stands quite still and takes a moment before she can speak, in {SUNBIRD_CABIN}. Pale light on tired faces, red glow growing in the glass. Held breath, small human scale.
+> Medium close-up, static. {LARETHIL_MOON} stands rigid, her throat moving as she swallows, one gloved hand closing slowly, in {SUNBIRD_CABIN}. Pale light on tired faces, red glow growing in the glass. Held breath, small human scale.
 
 @LARETHIL
 Nobody would have said it.
@@ -1497,7 +1497,7 @@ No. I found that out afterwards.
 > Two-shot, static. {LARETHIL_MOON} and {VAELION_SUNBIRD} stand without speaking. The red light in the violet glass has begun to grow, in {SUNBIRD_CABIN}. White lamps, violet glass, stars crawling past. Quiet natural acting, shallow focus.
 
 [Medium close-up, static, 9s] Larethil asks it as if it were a point of procedure.
-> Medium close-up, static. {LARETHIL_MOON} asks it as if it were a point of procedure, in {SUNBIRD_CABIN}. Soft white light, gilded ribs trembling faintly. The background falls away into darkness. Shallow focus, the eyes do the work.
+> Medium close-up, static. {LARETHIL_MOON} straightens her back, clasps her hands behind her and speaks with a blank formal face, staring ahead, in {SUNBIRD_CABIN}. Soft white light, gilded ribs trembling faintly. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @LARETHIL
 What happens to the others? The people who were only born because of it?
@@ -1512,13 +1512,13 @@ Because of what?
 The Empire. If someone met someone. Because of an embassy, or a road.
 
 [Medium close-up, static, 8s] Vaelion has thought about this, and is glad to be able to reassure her.
-> Medium close-up, static. {VAELION_SUNBIRD} has thought about this, and is glad to be able to reassure her, in {SUNBIRD_CABIN}. White lamps, violet glass, stars crawling past. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {VAELION_SUNBIRD} brightens and pats the air with one open palm, nodding kindly, in {SUNBIRD_CABIN}. White lamps, violet glass, stars crawling past. Nobody poses, long lens, soft grain.
 
 @VAELION
 They won’t suffer. I’ve gone into that very carefully. There’s nobody there to suffer, you see.
 
 [Two-shot, static, 6s] Vaelion turns with affection to Nirya, and to her scarred ear.
-> Two-shot, static. {VAELION_SUNBIRD} turns with affection to {NIRYA}, and to her scarred ear, in {SUNBIRD_CABIN}. Soft white light, gilded ribs trembling faintly. Face slightly off center, deep shadow behind. Held breath, small human scale.
+> Two-shot, static. {VAELION_SUNBIRD} turns and smiles warmly at {NIRYA}, lifting two fingers toward her scarred ear, in {SUNBIRD_CABIN}. Soft white light, gilded ribs trembling faintly. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 @VAELION
 And Nirya would have her ear.
@@ -1539,7 +1539,7 @@ It’s never bothered me, sir.
 There. They’ve left a light on.
 
 [Medium close-up, static, 7s] Vaelion speaks quite sincerely.
-> Medium close-up, static. {VAELION_SUNBIRD} speaks quite sincerely, in {SUNBIRD_CABIN}. Pale light on tired faces, red glow growing in the glass. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {VAELION_SUNBIRD} lays one open hand on his chest and speaks, his wet eyes wide and clear, in {SUNBIRD_CABIN}. Pale light on tired faces, red glow growing in the glass. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 @VAELION
 All that way, and they’ve carried it for me. I must remember to thank them.
@@ -1550,10 +1550,10 @@ All that way, and they’ve carried it for me. I must remember to thank them.
 > Wide shot, high angle, static. Five small figures sink one after another through {PYLON_SHAFT}, coats and blankets floating up around them, toward a pale breathing light far below. Dreamlike descent, dread.
 
 [Medium shot, static, 6s] Dro’zhan is the last. He stands with his toes over the edge, and puts it off.
-> Medium shot, static. {DROZHAN_MOON} is the last. He stands with his toes over the edge, and puts it off, in {PYLON_SHAFT}. Breathing white light from the depths, falling dust. Face slightly off center, deep shadow behind.
+> Medium shot, static. {DROZHAN_MOON} stands alone with his toes over the edge of a deep drop, draws one foot back, and puts it forward again, in {PYLON_SHAFT}. Breathing white light from the depths, falling dust. Face slightly off center, deep shadow behind.
 
 [Medium shot, static, 8s] Jazhira is behind him, in the round doorway. She has a folded blanket at her feet. She has been trying to pick it up.
-> Medium shot, static. {JAZHIRA} is behind him, in the round doorway. She has a folded blanket at her feet. She has been trying to pick it up, in {PYLON_SHAFT}. Cold pale glow under every chin.
+> Medium shot, static. {JAZHIRA} stands in a round stone doorway, bending over a folded blanket on the floor, her fingers passing through it again and again, in {PYLON_SHAFT}. Cold pale glow under every chin.
 
 [Two-shot, static, 12s] Jazhira frowns at Dro’zhan, and at the blanket.
 > Two-shot, static. {JAZHIRA} frowns at {DROZHAN_MOON}, and at the blanket, in {PYLON_SHAFT}. Pale light swelling and fading from below. Quiet natural acting, shallow focus. The background falls away into darkness.
@@ -1571,7 +1571,7 @@ She didn’t take one. The day she sat down.
 > Insert, static. A sand-furred clawed hand lifts a small folded blanket, once blue, from dusty stone at the edge of {PYLON_SHAFT}, dust sliding off it, translucent skirts just beside it. Pale breathing light.
 
 [Close-up, static, 4s] Jazhira would like him to understand that it was not carelessness.
-> Close-up, static. {JAZHIRA} would like him to understand that it was not carelessness, in {PYLON_SHAFT}. Cold pale glow under every chin. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+> Close-up, static. {JAZHIRA} spreads her empty translucent hands, looks at them and holds them out, shaking her head, in {PYLON_SHAFT}. Cold pale glow under every chin. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 @JAZHIRA
 She only said two months.

@@ -21,7 +21,7 @@ Magister Vorian. Miss Aude. Mister Tiberius, and everybody’s bags. The lady. I
 That’s my own blanket. It’s a good one. Who taught you to fold? In three, and then over.
 
 [Medium close-up, static, 5s] Titus does it again. It isn’t any better.
-> Medium close-up, static. {TITUS_MOON}, by the gangplank in {ROOF_DOCK}, does it again. It isn’t any better. Blue light from the hull, dust shaken from the vault, loaded like a mule.
+> Medium close-up, static. {TITUS_MOON}, by the gangplank in {ROOF_DOCK}, folds a rough blanket over his arm, looks at the crooked edge and folds it again. Blue light from the hull, dust shaken from the vault, loaded like a mule.
 
 @HELVION (off)
 Leave it. Give it here. No, leave it.
@@ -48,7 +48,7 @@ You’re only saying that.
 No. It’s the moon! I’ve got my dinner up here. I’m going to get on, and I’m going to be sick over the side. You could stand next to me.
 
 [Medium close-up, static, 4s] Corvus thinks it over.
-> Medium close-up, static. {CORVUS}, at the bottom of a gangplank in {ROOF_DOCK}, thinks it over. Blue light on a pale round face, storm noise, feet that won’t go. Restrained natural acting, small breaths, nothing posed.
+> Medium close-up, static. {CORVUS}, at the bottom of a gangplank in {ROOF_DOCK}, stares up the plank, chewing his lip, his hands twisting his cap. Blue light on a pale round face, storm noise, feet that won’t go. Restrained natural acting, small breaths, nothing posed.
 
 @CORVUS
 Which side?
@@ -155,13 +155,13 @@ They might. I don’t know. But they’d need you to hit things, up there.
 And her for the heat, and him to sing. What would I do? I’d look out of the window.
 
 [Medium close-up, static, 6s] Titus says it helplessly.
-> Medium close-up, static. {TITUS_MOON}, beside a heavy iron winch in {ROOF_DOCK}, says it helplessly. Lantern swinging, rain on his face, time running out. Soft grain, dark edges, eyes doing the work.
+> Medium close-up, static. {TITUS_MOON}, beside a heavy iron winch in {ROOF_DOCK}, speaks with his arms hanging open, shaking his head. Lantern swinging, rain on his face, time running out. Soft grain, dark edges, eyes doing the work.
 
 @TITUS
 You’ve got the boy. Tullus’s boy. He has his medicine at six.
 
 [Medium close-up, static, 8s] Caeso had thought of that before anyone.
-> Medium close-up, static. {CAESO}, hanging on to an iron winch in {ROOF_DOCK}, had thought of that before anyone. Grey storm light from a gap far above, rain falling on his face, frightened and certain.
+> Medium close-up, static. {CAESO}, hanging on to an iron winch in {ROOF_DOCK}, looks up at him, soaked and pale, and gives one small nod. Grey storm light from a gap far above, rain falling on his face, frightened and certain.
 
 @CAESO
 Livia’s got the bottle. I wrote it down for her. It’s a spoon and a half.
@@ -238,7 +238,7 @@ Stop listening to each other! Listen to my foot!
 > Wide shot, handheld. Dozens of arrows with sputtering flames rise through rain past the glass rail of {HOPE_DECK}, {ARMY} tiny in the yard below. Lightning, hissing sparks, too late to stop it.
 
 [Close-up, static, 5s] Dro’zhan has found it. The wheel comes round a hand’s width, and stays.
-> Close-up, static. {DROZHAN_MOON}, both hands on the wheel in {HOPE_CABIN}, has found it. The wheel comes round a hand’s width, and stays. Rain hammering the panes, whiskers flat, talking to a ship.
+> Close-up, static. {DROZHAN_MOON}, both hands on the wheel in {HOPE_CABIN}, leans his whole body to one side. The wheel comes round a hand’s width, and stays. Rain hammering the panes, whiskers flat, talking to a ship.
 
 @DRO’ZHAN
 There. There you are. That’s it, good girl.
@@ -288,7 +288,7 @@ It went straight up. I’d always thought there’d be more of an angle.
 You’re Vaelor. You write to us. Are you going to kill me?
 
 [Medium close-up, static, 5s] Vaelor seems to look for the instruction, and not find one.
-> Medium close-up, static. {VAELOR}, sitting on the wet floor of {ROOF_DOCK}, seems to look for the instruction, and not find one. Grey storm light, notebook on his knee, looking his age for the first time.
+> Medium close-up, static. {VAELOR}, sitting on the wet floor of {ROOF_DOCK}, leafs through a small notebook, stops, and lifts his empty hand. Grey storm light, notebook on his knee, looking his age for the first time.
 
 @VAELOR
 I don’t think so. Nobody’s told me to.
@@ -300,7 +300,7 @@ I don’t think so. Nobody’s told me to.
 My orders were that they should get there. The generals had other ideas. I’ve sent them round by the wrong road twice this month.
 
 [Medium close-up, static, 5s] Caeso remembers the strip of paper.
-> Medium close-up, static. {CAESO}, on the floor against the wall of {ROOF_DOCK}, remembers the strip of paper. Rain falling in the lantern light, palms raw, hair plastered down, looking at the hole in the roof.
+> Medium close-up, static. {CAESO}, on the floor against the wall of {ROOF_DOCK}, blinks, raises one bleeding hand and turns his head to the man beside him. Rain falling in the lantern light, palms raw, hair plastered down, looking at the hole in the roof.
 
 @CAESO
 And that they shouldn’t come back.
@@ -416,7 +416,7 @@ When there’s cloud on him he walks. When it clears he stops. I make it two day
 > Medium close-up, static. {ILMIRIL_MOON}, at the rail of {HOPE_DECK} above a sea of cloud, has found one white line at the edge of the sea. She puts a bandaged finger over it, and takes it away again. Last gold light on her cheekbones, hair loose in the wind, looking west.
 
 [Medium close-up, static, 6s] Dro’zhan is looking for something that would be on the left.
-> Medium close-up, static. {DROZHAN_MOON}, chin on the rail of {HOPE_DECK} above a sea of cloud, is looking for something that would be on the left. Gold light turning red, breath smoking, a finger pointing through the glass.
+> Medium close-up, static. {DROZHAN_MOON}, chin on the rail of {HOPE_DECK} above a sea of cloud, presses his nose to the glass and slides one claw slowly to the left. Gold light turning red, breath smoking, a finger pointing through the glass.
 
 @DRO’ZHAN
 It’s all brown over there. You’d think there’d be a light on.
@@ -490,7 +490,7 @@ Did they know why, at home?
 They changed the subject.
 
 [Medium close-up, static, 11s] Calara speaks across the artificer as if he were a hole in the wall.
-> Medium close-up, static. {CALARA}, back to the wall in {HOPE_PASSAGE}, speaks across the artificer as if he were a hole in the wall. Dim blue light, burn scars, elbow in somebody’s ribs, short of sleep.
+> Medium close-up, static. {CALARA}, back to the wall in {HOPE_PASSAGE}, speaks across the stout man squeezed beside her, looking straight past his nose. Dim blue light, burn scars, elbow in somebody’s ribs, short of sleep.
 
 @CALARA
 Helvion, would you tell the lady that when this is over the machine stays in one piece? One can’t break a thing before one’s understood it.
@@ -529,7 +529,7 @@ I got into your office twice.
 Would anyone be willing to write this down? My elders will have it that no one was afraid. I have a daughter. I’d like her to have the other one.
 
 [Medium close-up, static, 4s] Dro’zhan is interested.
-> Medium close-up, static. {DROZHAN_MOON}, squeezed into {HOPE_PASSAGE}, is interested. Blue light in wide eyes, ears flattening. The camera holds still on the face. Soft grain, dark edges, eyes doing the work.
+> Medium close-up, static. {DROZHAN_MOON}, squeezed into {HOPE_PASSAGE}, pricks up his ears and leans forward with wide eyes. Blue light in wide eyes, ears flattening. The camera holds still on the face. Soft grain, dark edges, eyes doing the work.
 
 @DRO’ZHAN
 With the being sick?
@@ -538,7 +538,7 @@ With the being sick?
 With everything.
 
 [Medium close-up, static, 7s] Ilmiril says it before she has quite decided to.
-> Medium close-up, static. {ILMIRIL_MOON}, at the end of the row in {HOPE_PASSAGE}, says it before she has quite decided to. Dim blue light, bandaged hands round a cup, precise. Steady frame, one source of light, deep shadow around.
+> Medium close-up, static. {ILMIRIL_MOON}, at the end of the row in {HOPE_PASSAGE}, speaks suddenly, then looks down into her cup. Dim blue light, bandaged hands round a cup, precise. Steady frame, one source of light, deep shadow around.
 
 @ILMIRIL
 I’ll do it. I should warn you that I put in the mistakes.
@@ -547,7 +547,7 @@ I’ll do it. I should warn you that I put in the mistakes.
 I had hoped so.
 
 [Medium close-up, static, 4s] Titus has seen that one bowl is still full.
-> Medium close-up, static. {TITUS_MOON}, filling half of {HOPE_PASSAGE}, has seen that one bowl is still full. Dim blue light, bowl tiny in his hand, listening to what isn’t said. Shallow focus, the room behind falling away into shadow.
+> Medium close-up, static. {TITUS_MOON}, filling half of {HOPE_PASSAGE}, looks across at a full bowl in another man’s hands, his own spoon stopping in the air. Dim blue light, bowl tiny in his hand, listening to what isn’t said. Shallow focus, the room behind falling away into shadow.
 
 @TITUS
 Helvion. You haven’t eaten.
@@ -577,7 +577,7 @@ What did they say?
 That it carries. The stone. The noise it makes. Down there you can’t hear it past the yard. And up here there isn’t anything to stop it.
 
 [Medium close-up, static, 4s] Dro’zhan doesn’t want to ask.
-> Medium close-up, static. {DROZHAN_MOON}, squeezed into {HOPE_PASSAGE}, doesn’t want to ask. Dim blue light, a drop of soup floating in front of his nose, following it. Soft grain, dark edges, eyes doing the work.
+> Medium close-up, static. {DROZHAN_MOON}, squeezed into {HOPE_PASSAGE}, shrinks back against the wall and speaks with his eyes half shut. Dim blue light, a drop of soup floating in front of his nose, following it. Soft grain, dark edges, eyes doing the work.
 
 @DRO’ZHAN
 Who’s there to hear it?
@@ -601,7 +601,7 @@ And when were you going to tell us?
 I thought we’d be too small for them to bother with. You would have called it off.
 
 [Medium close-up, static, 5s] Titus works it through, since it deserves an honest answer.
-> Medium close-up, static. {TITUS_MOON}, filling half of {HOPE_PASSAGE}, works it through, since it deserves an honest answer. Dim blue light, bowl tiny in his hand, listening to what isn’t said.
+> Medium close-up, static. {TITUS_MOON}, filling half of {HOPE_PASSAGE}, rubs his stubble slowly, his eyes on the floor, then raises his head. Dim blue light, bowl tiny in his hand, listening to what isn’t said.
 
 @TITUS
 No. We’d have come. But we’d have closed the hatches.
@@ -690,7 +690,7 @@ Good evening. Which of you is in charge?
 What do you want?
 
 [Medium close-up, static, 12s] The Kynreeve answers what he is asked.
-> Medium close-up, static. {KYNREEVE}, standing on the stern of {HOPE_DECK}, answers what he is asked. Red glow in the cracks of his skin, yellow eyes attentive, a professional. Shallow focus, the room behind falling away into shadow.
+> Medium close-up, static. {KYNREEVE}, standing on the stern of {HOPE_DECK}, inclines his horned head and speaks calmly. Red glow in the cracks of his skin, yellow eyes attentive, a professional. Shallow focus, the room behind falling away into shadow.
 
 @KYNREEVE
 My prince has heard your stone. I have come to put his mark on the door of it. Let me pass, and none of you will be harmed.
@@ -705,7 +705,7 @@ What’s it for, the mark?
 So that we can find it again.
 
 [Medium close-up, static, 4s] Titus thinks about that, breathing hard.
-> Medium close-up, static. {TITUS_MOON}, sword in his good hand on {HOPE_DECK}, thinks about that, breathing hard. Red light on one side of his face, a rope round his waist, planted like a door.
+> Medium close-up, static. {TITUS_MOON}, sword in his good hand on {HOPE_DECK}, stands breathing hard, his brow creased, his sword point sinking a little. Red light on one side of his face, a rope round his waist, planted like a door.
 
 @TITUS
 When?
@@ -893,7 +893,7 @@ Pull him up! Pull! Titus, what are you waiting for? Pull!
 > Medium shot, static. {HELVION}, hanging in {THE_VOID} under a curved brass hull, stops reaching. He is pointing at something, hard, again and again. At the plate. Red moonlight, frost on his eyebrows, a spanner in both hands, doing it properly.
 
 [Medium close-up, static, 4s] Dro’zhan doesn’t understand at first.
-> Medium close-up, static. {DROZHAN_MOON}, hanging over the rail of {HOPE_DECK}, doesn’t understand at first. Red moonlight in his eyes, one hand on the rope, begging. The camera holds still on the face.
+> Medium close-up, static. {DROZHAN_MOON}, hanging over the rail of {HOPE_DECK}, frowns down into the dark, his head tilted, then follows something with his eyes. Red moonlight in his eyes, one hand on the rope, begging. The camera holds still on the face.
 
 @DRO’ZHAN
 What does he want? What is it?
@@ -928,7 +928,7 @@ We’re straight. Tell him that we’re straight.
 > Wide shot, static. {HOPE} hangs tiny and motionless in {THE_VOID}, a vast dim red curve of a moon filling one side of the sky. Frost on brass, silence, smallness. Soft grain, dark edges, eyes doing the work.
 
 [Medium shot, static, 8s] The three sit pressed together. It’s Helvion’s blanket. Titus has folded the edge of it over, badly, twice, and has given up.
-> Medium shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON}, huddled under one blanket in {HOPE_CABIN}, sit pressed together. It’s the burly artificer’s blanket. The big man has folded the edge of it over, badly, twice, and has given up. Dim blue light from the floor, breath freezing in the air, too tired for much talk.
+> Medium shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON}, huddled under one blanket in {HOPE_CABIN}, sit pressed together. The big man has folded the edge of it over, badly, twice, and has given up. Dim blue light from the floor, breath freezing in the air, too tired for much talk.
 
 [Medium close-up, static, 7s] Dro’zhan speaks with his chin on his knees.
 > Medium close-up, static. {DROZHAN_MOON}, huddled in {HOPE_CABIN}, speaks with his chin on his knees. Dim blue light from below, frost on his whiskers, stars in the glass behind. Steady frame, one source of light, deep shadow around.
@@ -1003,7 +1003,7 @@ I don’t know. I’ve not been there in nine years. There’s no wood. It’s a
 They can’t have made it out of sand.
 
 [Close-up, static, 6s] Dro’zhan is a little ashamed to be asking.
-> Close-up, static. {DROZHAN_MOON}, huddled in {HOPE_CABIN}, is a little ashamed to be asking. Dim blue light from below, frost on his whiskers, stars in the glass behind. Shallow focus, the room behind falling away into shadow.
+> Close-up, static. {DROZHAN_MOON}, huddled in {HOPE_CABIN}, lowers his ears and speaks into the folds of the blanket. Dim blue light from below, frost on his whiskers, stars in the glass behind. Shallow focus, the room behind falling away into shadow.
 
 @DRO’ZHAN
 Would you look at it? If we were there. It’s only two rooms.
@@ -1015,7 +1015,7 @@ Would you look at it? If we were there. It’s only two rooms.
 I’d look at it.
 
 [Close-up, static, 8s] Ilmiril is listening with her eyes shut, almost smiling, and then remembers and stops.
-> Close-up, static. {ILMIRIL_MOON}, huddled in {HOPE_CABIN}, is listening with her eyes shut, almost smiling, and then remembers and stops. Dim blue light from below, frost in her hair, stars in the glass behind.
+> Close-up, static. {ILMIRIL_MOON}, huddled in {HOPE_CABIN}, is listening with her eyes shut, almost smiling, and then her lips close and straighten. Dim blue light from below, frost in her hair, stars in the glass behind.
 
 [Close-up, static, 4s] Dro’zhan says it lightly, looking away.
 > Close-up, static. {DROZHAN_MOON}, huddled in {HOPE_CABIN}, says it lightly, looking away. Blue light on the underside of his face, a corner of rough blanket, stars. Soft grain, dark edges, eyes doing the work.
@@ -1081,7 +1081,7 @@ I should have pulled.
 > Wide shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} sit in silence under one blanket among the stars in {HOPE_CABIN}, seen from the far end. Dim blue light, frozen breath, a sentence left where it fell.
 
 [Close-up, static, 5s] Ilmiril has not talked to him, only to the work he was doing, for six weeks.
-> Close-up, static. {ILMIRIL_MOON}, huddled in {HOPE_CABIN}, has not talked to him, only to the work he was doing, for six weeks. Dim blue light from below, frost in her hair, stars in the glass behind.
+> Close-up, static. {ILMIRIL_MOON}, huddled in {HOPE_CABIN}, turns her face slowly toward the man beside her and parts her lips. Dim blue light from below, frost in her hair, stars in the glass behind.
 
 @ILMIRIL
 Give me your hand. It’ll freeze. The bad one.
@@ -1113,7 +1113,7 @@ We’re all born as big as your hand. And then it depends what’s up there. My 
 And what was up there for you?
 
 [Medium close-up, static, 7s] Dro’zhan once asked the same thing at home.
-> Medium close-up, static. {DROZHAN_MOON}, gripping the wheel in {HOPE_CABIN}, looks out at the white moon and remembers something from home. Red light flooding the glass, ears flat, ready to scream. Soft grain, dark edges, eyes doing the work.
+> Medium close-up, static. {DROZHAN_MOON}, gripping the wheel in {HOPE_CABIN}, looks out at the white moon, his lips parting, his eyes softening. Red light flooding the glass, ears flat, ready to scream. Soft grain, dark edges, eyes doing the work.
 
 @DRO’ZHAN
 My mother says there was a cloud. She said, we’ll just have to see.
@@ -1167,7 +1167,7 @@ It’s us! It’s our shadow!
 > Wide shot, static. Red ash falls slowly like snow outside the glass of {HOPE_CABIN}, revealing an empty plain and a long ridge of rock under a black sky. First hard sunlight, stars still out, a new world with nobody in it.
 
 [Medium close-up, static, 9s] Irius has got his notebook open. He’d had a sentence ready for twenty years. He looks for it, and he can’t see the page.
-> Medium close-up, static. {IRIUS}, strapped to the wall in {HOPE_CABIN}, has got his notebook open. He’d had a sentence ready for twenty years. He looks for it, and he can’t see the page. Red light filling his cracked spectacles, notebook clutched to his chest, twenty years late and on time.
+> Medium close-up, static. {IRIUS}, strapped to the wall in {HOPE_CABIN}, holds an open notebook close to his face, turning the pages back and forth, his eyes full of tears. Red light filling his cracked spectacles, notebook clutched to his chest, twenty years late and on time.
 
 [Close-up, static, 6s] Irius gives up looking.
 > Close-up, static. {IRIUS}, strapped to the wall in {HOPE_CABIN}, gives up looking. Red dust light, tears he doesn’t notice, mouth opening and shutting. Soft grain, dark edges, eyes doing the work.

@@ -27,7 +27,7 @@ He says it’s Azura. He’s wrong. It’s the Selkie of West Skerry.
 Selkies are seals. Has she got whiskers? It’s a goddess. It’s been up there for a thousand years, you don’t do that for a seal.
 
 [Medium close-up, static, 5s] Dro’zhan gives it real thought.
-> Medium close-up, static. {DROZHAN}, hood blown back, below {MERMAID}, gives it real thought. Low grey sky, sea wind in his whiskers, always glad of company. Grain in the shadows, shallow focus, nothing else moving.
+> Medium close-up, static. {DROZHAN}, hood blown back, below {MERMAID}, squints upward with one claw on his chin, his lips pursed. Low grey sky, sea wind in his whiskers, always glad of company. Grain in the shadows, shallow focus, nothing else moving.
 
 @DRO’ZHAN
 I’d say Selkie. She looks like she’s waiting for a boat.
@@ -210,7 +210,7 @@ Good morning.
 > Close-up, static. {DROZHAN}, hood pulled low, in {STREET_GREY}, opens his mouth, and nothing whatever comes out of it. Heavy cloud, wet cobbles, breath coming short, a thief in daylight. Quiet natural acting, eyes doing most of the work.
 
 [Close-up, static, 4s] The woman in black waits, thinking that he is lost.
-> Close-up, static. {MOTHER}, on the step of a blue door in {STREET_GREY}, waits, thinking that he is lost. Heavy cloud, soft grey light, a broom, a plain kind voice. Grain in the shadows, shallow focus, nothing else moving.
+> Close-up, static. {MOTHER}, on the step of a blue door in {STREET_GREY}, waits with her head on one side and a small kind smile. Heavy cloud, soft grey light, a broom, a plain kind voice. Grain in the shadows, shallow focus, nothing else moving.
 
 @MOTHER
 Are you looking for somebody?
@@ -219,7 +219,7 @@ Are you looking for somebody?
 > Two-shot, static. {DROZHAN} and {MOTHER}, a few paces apart in {STREET_GREY}, stand there, she with both hands on the broom, he shaking his head. Heavy cloud, wet cobbles, flowerpots, an ordinary morning between strangers.
 
 [Medium close-up, static, 5s] The woman in black is concerned for him.
-> Medium close-up, static. {MOTHER}, on the step of a blue door in {STREET_GREY}, is concerned for him. Heavy cloud, soft grey light, a broom, a plain kind voice. Quiet natural acting, eyes doing most of the work.
+> Medium close-up, static. {MOTHER}, on the step of a blue door in {STREET_GREY}, takes one step down with a worried frown, a hand held out. Heavy cloud, soft grey light, a broom, a plain kind voice. Quiet natural acting, eyes doing most of the work.
 
 @MOTHER
 Are you all right? Do you want some water?
@@ -245,7 +245,7 @@ You’re dead, you know. I wrote it in myself. And I go in to get my supper, and
 > Medium close-up, static. {DROZHAN}, his soup untouched, in {NET_HALL}, manages half a smile. Lantern light through hanging nets, quieter than anyone has ever seen him. Grain in the shadows, shallow focus, nothing else moving.
 
 [Medium close-up, static, 7s] Titus asks after two people he once carried.
-> Medium close-up, static. {TITUS_HAND}, a bowl on his knees in {NET_HALL}, asks after two people he once carried. Lantern light through hanging nets, a big man who is not used to being liked.
+> Medium close-up, static. {TITUS_HAND}, a bowl on his knees in {NET_HALL}, leans across the table and speaks, his spoon resting in his bowl. Lantern light through hanging nets, a big man who is not used to being liked.
 
 @TITUS
 Your two. Did they get down?
@@ -385,7 +385,7 @@ Nine. Ten. There’s another one, eleven.
 They’re out early.
 
 [Close-up, static, 4s] Nilo is very pleased.
-> Close-up, static. {NILO}, one finger pointing out to sea from {ANVIL_DOCK}, is very pleased. Pink dawn haze going grey, breath smoking, pure satisfaction. Quiet natural acting, eyes doing most of the work.
+> Close-up, static. {NILO}, one finger pointing out to sea from {ANVIL_DOCK}, grins with all his teeth and stands on tiptoe. Pink dawn haze going grey, breath smoking, pure satisfaction. Quiet natural acting, eyes doing most of the work.
 
 @NILO
 Twelve!
@@ -460,13 +460,13 @@ Stay in your homes, and I give you my word that you will all live to see the eve
 That’s him. That’s V. S. He sounds nice.
 
 [Wide shot, static, 6s] The militia do not know what to do with their hands, and one of them leans his pike against a wall.
-> Wide shot, static. {MILITIA}, bunched together on {ANVIL_DOCK}, do not know what to do with their hands, and one of them leans his pike against a wall. Grey morning, pikes at all angles, twenty people wanting to go home.
+> Wide shot, static. {MILITIA}, bunched together on {ANVIL_DOCK}, shift from foot to foot, wiping their palms on their coats, and one of them leans his pike against a wall. Grey morning, pikes at all angles, twenty people wanting to go home.
 
 @MILITIAMAN
 He gave his word. You heard him.
 
 [Medium shot, static, 12s] Dalia climbs on a crate because somebody has to.
-> Medium shot, static. {DALIA}, on a crate in front of frightened people on {ANVIL_DOCK}, climbs on a crate because somebody has to. Grey morning, hoarse voice, no gift for speeches.
+> Medium shot, static. {DALIA}, on a crate in front of frightened people on {ANVIL_DOCK}, climbs heavily onto a crate and faces the crowd. Grey morning, hoarse voice, no gift for speeches.
 
 @DALIA
 I was at Breakstone. They knocked, and they’d got papers, so we opened. There were fourteen of us on watch. I’m not good at this. That’s all I’ve got to say.
@@ -522,13 +522,13 @@ Feet apart. Not like that, you’ll sit down. Like you’re lifting a tray.
 I can’t. I can’t, I’m sorry, I need to go home.
 
 [Medium close-up, static, 9s] Titus ought to shout at him, and picks up the pike instead.
-> Medium close-up, static. {TITUS_HAND}, behind a salt cart in {HARBOR_GATE}, ought to shout at him, and picks up the pike instead. Dirty yellow light, smoke, a calm voice in the wrong place.
+> Medium close-up, static. {TITUS_HAND}, behind a salt cart in {HARBOR_GATE}, bends down, picks a long pike up off the paving and holds it out calmly. Dirty yellow light, smoke, a calm voice in the wrong place.
 
 @TITUS
 Hold mine for a minute, will you? It’s my hand. I can’t get a grip on it with this.
 
 [Close-up, static, 5s] Josse takes the pike that is held out to him, since he has been asked a favor.
-> Close-up, static. {JOSSE}, squeezed into the front rank in {HARBOR_GATE}, takes the pike that is held out to him, since he has been asked a favor. Dirty yellow light, smoke, a boy trying to swallow.
+> Close-up, static. {JOSSE}, squeezed into the front rank in {HARBOR_GATE}, takes the pike that is held out to him, and grips it with both hands, blinking. Dirty yellow light, smoke, a boy trying to swallow.
 
 [Two-shot, static, 11s] Titus and Josse stand as before, each with the other’s weapon.
 > Two-shot, static. {TITUS_HAND} and {JOSSE}, shoulder to shoulder in {HARBOR_GATE}, stand as before, each with the other’s weapon. Dirty yellow light, smoke, one breathing slowly, one hardly at all. Shallow focus, the background soft, natural unposed acting.
@@ -576,7 +576,7 @@ There’s a price on me. I thought, nobody’s going to look for me in the middl
 I said I’d turn up one day. I’ll stand here as long as you like. But you take those two home with you.
 
 [Medium close-up, static, 5s] Titus does not have to think.
-> Medium close-up, static. {TITUS_HAND}, behind a salt cart in {HARBOR_GATE}, does not have to think. Dirty yellow light, smoke, a calm voice in the wrong place. Grain in the shadows, shallow focus, nothing else moving.
+> Medium close-up, static. {TITUS_HAND}, behind a salt cart in {HARBOR_GATE}, nods at once. Dirty yellow light, smoke, a calm voice in the wrong place. Grain in the shadows, shallow focus, nothing else moving.
 
 @TITUS
 Yes. They’ll have a roof. Well. They’ll have walls.
@@ -609,7 +609,7 @@ They let you out.
 Hello, Dalia. I’ve brought thirty-one, from the forts on the way. Where do you want them?
 
 [Close-up, static, 4s] Dalia asks him what the rules say she must.
-> Close-up, static. {DALIA}, soot-streaked in {HARBOR_GATE}, asks him what the rules say she must. Dirty yellow light, smoke, counting heads, voice nearly gone. Quiet natural acting, eyes doing most of the work.
+> Close-up, static. {DALIA}, soot-streaked in {HARBOR_GATE}, speaks with a stiff face over the point of her raised sword. Dirty yellow light, smoke, counting heads, voice nearly gone. Quiet natural acting, eyes doing most of the work.
 
 @DALIA
 On whose orders?
@@ -621,10 +621,10 @@ On whose orders?
 Mine, I suppose. I was told to stay where I was.
 
 [Two-shot, static, 7s] Titus and Varo see each other through the smoke, and neither knows how to begin.
-> Two-shot, static. {TITUS_HAND} and {VARO}, face to face in {HARBOR_GATE}, see each other through the smoke, and neither knows how to begin. Dirty yellow light, smoke, twelve years of friendship and one night.
+> Two-shot, static. {TITUS_HAND} and {VARO}, face to face in {HARBOR_GATE}, see each other through the smoke, both with their mouths half open. Dirty yellow light, smoke, twelve years of friendship and one night.
 
 [Two-shot, static, 11s] Titus and Varo have about a minute.
-> Two-shot, static. {TITUS_HAND} and {VARO}, face to face in {HARBOR_GATE}, have about a minute. Dirty yellow light, smoke, twelve years of friendship and one night. Grain in the shadows, shallow focus, nothing else moving.
+> Two-shot, static. {TITUS_HAND} and {VARO}, face to face in {HARBOR_GATE}, lean close together and talk fast, their heads almost touching. Dirty yellow light, smoke, twelve years of friendship and one night. Grain in the shadows, shallow focus, nothing else moving.
 
 @VARO
 They said it was you. That got me out.
@@ -672,7 +672,7 @@ Not you.
 There’s only me. Put your arms round my neck.
 
 [Medium shot, handheld, 5s] Titus and Berthe stay like that a second longer than they can afford.
-> Medium shot, handheld. {TITUS_HAND} and {BERTHE}, in the open sand before {HARBOR_GATE}, stay like that a second longer than they can afford. Black cloud, wet sand, arrows, no dignity at all.
+> Medium shot, handheld. {TITUS_HAND} and {BERTHE}, in the open sand before {HARBOR_GATE}, stay motionless, his hand on the arrow, her eyes on his face. Black cloud, wet sand, arrows, no dignity at all.
 
 [Close-up, static, 4s] Berthe looks at him with real hatred, and with fear.
 > Close-up, static. {BERTHE}, in the front rank of {HARBOR_GATE}, looks at him with real hatred, and with fear. Dirty yellow light, flour and soot, a woman who does things properly.
@@ -710,7 +710,7 @@ Everybody behind the wall! Leave that. Leave the bird, missus. All right, bring 
 You’ve got to come now, missus. Everybody’s going up behind the wall.
 
 [Medium close-up, static, 4s] The mother has not packed anything.
-> Medium close-up, static. {MOTHER}, one hand on a blue door in {STREET_GREY}, has not packed anything. Storm dark at noon, lantern light from below, very calm. Quiet natural acting, eyes doing most of the work.
+> Medium close-up, static. {MOTHER}, one hand on a blue door in {STREET_GREY}, stands calmly in her apron with a broom in her other hand, an unpacked room behind her. Storm dark at noon, lantern light from below, very calm. Quiet natural acting, eyes doing most of the work.
 
 @MOTHER
 My husband’s gone up. I’m stopping here.
@@ -749,7 +749,7 @@ You’ll get wet.
 I’m wet already.
 
 [Close-up, static, 7s] Dro’zhan has heard it all, the churchyard too, and he cannot get his breath.
-> Close-up, static. {DROZHAN}, running, a knife in his belt, in {STREET_GREY}, has heard it all, the churchyard too, and he cannot get his breath. Storm dark at noon, smoke, wet cobbles, somebody else’s street.
+> Close-up, static. {DROZHAN}, running, a knife in his belt, in {STREET_GREY}, leans on a wall with one hand, his chest heaving, his eyes wide and wet. Storm dark at noon, smoke, wet cobbles, somebody else’s street.
 
 [Medium shot, handheld, 5s] Dro’zhan runs on, twice as fast as before.
 > Medium shot, handheld. {DROZHAN}, running, a knife in his belt, in {STREET_GREY}, runs on, twice as fast as before. Storm dark at noon, smoke, wet cobbles, somebody else’s street. Shallow focus, the background soft, natural unposed acting.
@@ -814,7 +814,7 @@ Get back from it! In there! You’re pushing it shut! Get back!
 Seventy-one. Seventy-two.
 
 [Close-up, static, 6s] Titus knows that voice, and puts his cheek to the wood.
-> Close-up, static. {TITUS_HAND}, before the jammed door of {HALL_FIRE}, knows that voice, and puts his cheek to the wood. Firelight and storm dark, sweat, one thing in the world to do.
+> Close-up, static. {TITUS_HAND}, before the jammed door of {HALL_FIRE}, jerks his head up, then presses his cheek to the wood, his eyes wide. Firelight and storm dark, sweat, one thing in the world to do.
 
 @TITUS
 Nilo?
@@ -835,7 +835,7 @@ I can take the fire out of the wood! I can’t hold it long! When I say!
 > Close-up on hands, static. The bandaged palms of {ILMIRIL} press on a burning plank door in {HALL_FIRE}, flames shrinking away from them, frost spreading over the black wood. Orange and ice blue, steam, pain.
 
 [Close-up, static, 5s] Nilo goes on, because he was told to.
-> Close-up, static. {NILO}, soot-black, inside {HALL_FIRE}, goes on, because he was told to. Red light through smoke, tears making clean lines, lips moving steadily. Shallow focus, the background soft, natural unposed acting.
+> Close-up, static. {NILO}, soot-black, inside {HALL_FIRE}, counts aloud on his small black fingers. Red light through smoke, tears making clean lines, lips moving steadily. Shallow focus, the background soft, natural unposed acting.
 
 @NILO
 Eighty-eight. Eighty-nine.
@@ -969,7 +969,7 @@ I never came down. Two years, you were under my floor. I used to ask the lad if 
 He told me.
 
 [Close-up, static, 4s] Varo wants to know something, and is shy about it.
-> Close-up, static. {VARO}, his head against a cartwheel in {HARBOR_GATE}, wants to know something, and is shy about it. Rain on his moustache, last grey light, a friend’s voice getting quieter.
+> Close-up, static. {VARO}, his head against a cartwheel in {HARBOR_GATE}, glances up from under his brow, then down at his buttons, and speaks. Rain on his moustache, last grey light, a friend’s voice getting quieter.
 
 @VARO
 That soup. Was it all right?
@@ -987,7 +987,7 @@ I thought I’d put too much salt in.
 No. It was hot. It was good.
 
 [Close-up, static, 6s] Varo is satisfied with that, and shivers.
-> Close-up, static. {VARO}, his head against a cartwheel in {HARBOR_GATE}, is satisfied with that, and shivers. Rain on his moustache, last grey light, a friend’s voice getting quieter. Grain in the shadows, shallow focus, nothing else moving.
+> Close-up, static. {VARO}, his head against a cartwheel in {HARBOR_GATE}, gives a small nod with his eyes closed, and shivers. Rain on his moustache, last grey light, a friend’s voice getting quieter. Grain in the shadows, shallow focus, nothing else moving.
 
 [Close-up, static, 4s] Varo speaks with his teeth knocking together.
 > Close-up, static. {VARO}, his head against a cartwheel in {HARBOR_GATE}, speaks with his teeth knocking together. Rain on his moustache, last grey light, a friend’s voice getting quieter. Shallow focus, the background soft, natural unposed acting.
@@ -1054,7 +1054,7 @@ And who did his coat up?
 > Close-up, static. {HEART} in wet black straw inside a broken crate on the floor of {CHAPEL_DIBELLA}, a girl’s hand held near it and not touching. Candlelight, sea water, something valuable and wounded.
 
 [Medium close-up, static, 6s] Linneve has tears in her eyes, and does not know why.
-> Medium close-up, static. {LINNEVE}, crouched beside an iron-bound crate in {CHAPEL_DIBELLA}, has tears in her eyes, and does not know why. Candlelight, a little blue in it, a girl listening to pain.
+> Medium close-up, static. {LINNEVE}, crouched beside an iron-bound crate in {CHAPEL_DIBELLA}, wipes a tear from her cheek and stares at her wet fingertip. Candlelight, a little blue in it, a girl listening to pain.
 
 @LINNEVE
 It’s hurt. It used to be one note and now it’s two.
@@ -1141,7 +1141,7 @@ I went past... I came the long way round.
 Which way?
 
 [Close-up, static, 6s] Dro’zhan looks at him, and changes his mind.
-> Close-up, static. {DROZHAN}, wet through, by the door of {CHAPEL_DIBELLA}, looks at him, and changes his mind. Candlelight, rope burns on his hands, something he is keeping to himself. Grain in the shadows, shallow focus, nothing else moving.
+> Close-up, static. {DROZHAN}, wet through, by the door of {CHAPEL_DIBELLA}, looks at the man beside him, opens his mouth, then shuts it and looks down. Candlelight, rope burns on his hands, something he is keeping to himself. Grain in the shadows, shallow focus, nothing else moving.
 
 @DRO’ZHAN
 Just round.
@@ -1174,7 +1174,7 @@ I was lying on the dock. I saw them come out. I kept thinking, he’ll let go of
 It had a spring on it.
 
 [Medium close-up, static, 8s] Berthe lets that lie there.
-> Medium close-up, static. {BERTHE}, one leg bandaged and straight, in {CHAPEL_DIBELLA}, lets that lie there. Candlelight, no scarf, grey hair down, a hard face very tired. Quiet natural acting, eyes doing most of the work.
+> Medium close-up, static. {BERTHE}, one leg bandaged and straight, in {CHAPEL_DIBELLA}, looks straight ahead at the candles, her lips closed, her hands still in her lap. Candlelight, no scarf, grey hair down, a hard face very tired. Quiet natural acting, eyes doing most of the work.
 
 @BERTHE
 I’m not saying anything. I’m not saying it’s... I’m only saying what I saw.

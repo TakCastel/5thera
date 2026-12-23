@@ -54,7 +54,7 @@ Yes. Yes, we knew that.
 That’s for breaking the stone.
 
 [Medium close-up, static, 7s] Ilmiril has read the third line by herself.
-> Medium close-up, static. {ILMIRIL_MOON} has read the third line by herself, in {PYLON}. Deep red light, a thread of daylight in the hanging picture. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {ILMIRIL_MOON} stands close to a glowing red column, pale letters reflected in her eyes, and slowly lowers her hand, in {PYLON}. Deep red light, a thread of daylight in the hanging picture. Nobody poses, long lens, soft grain.
 
 @ILMIRIL
 “Keep me, and someone must be my keeper.”
@@ -63,7 +63,7 @@ That’s for breaking the stone.
 That’s her. That’s what she said.
 
 [Two-shot, static, 9s] Titus stands in front of Irius and asks him as he would ask a doctor.
-> Two-shot, static. {TITUS_MOON} stands in front of {IRIUS} and asks him as he would ask a doctor, in {PYLON}. Red light on tired faces, frost melting in black puddles. Face slightly off center, deep shadow behind.
+> Two-shot, static. {TITUS_MOON} stands before {IRIUS} with his arms hanging and his head bent, searching the old face, in {PYLON}. Red light on tired faces, frost melting in black puddles. Face slightly off center, deep shadow behind.
 
 @TITUS
 Say we break it. What happens?
@@ -84,7 +84,7 @@ And?
 It’s the moons. They’d be knocked crooked. And the sea goes after the moons, you see. It’d go where it liked.
 
 [Medium close-up, static, 7s] Titus has understood which coast that is.
-> Medium close-up, static. {TITUS_MOON} has understood which coast that is, in {PYLON}. Red light on tired faces, frost melting in black puddles. The background falls away into darkness. Shallow focus, the eyes do the work.
+> Medium close-up, static. {TITUS_MOON} bends over a much-folded sheet of paper, one thumb stopping on it, and lifts his eyes slowly, in {PYLON}. Red light on tired faces, frost melting in black puddles. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @TITUS
 Anvil?
@@ -93,7 +93,7 @@ Anvil?
 Anvil. All down that side. We couldn’t tell them in time.
 
 [Medium close-up, static, 5s] Irius has kept the worst for the end, and does not know how to say it.
-> Medium close-up, static. {IRIUS} has kept the worst for the end, and does not know how to say it, in {PYLON}. Low red glow, one pure note, dust settled. Shallow focus, the eyes do the work.
+> Medium close-up, static. {IRIUS} opens his mouth, closes it and rubs his forehead, a creased sheet shaking in his other hand, in {PYLON}. Low red glow, one pure note, dust settled. Shallow focus, the eyes do the work.
 
 @IRIUS
 And magic would go thin. For years, I think.
@@ -134,7 +134,7 @@ Thank you.
 ## 2. INT. THE PYLON. THREE OPINIONS
 
 [Medium shot, static, 4s] Silene sits on a stone ring with her bandaged hands in her lap. It is the first time anyone has seen her not eating.
-> Medium shot, static. {SILENE} sits on a stone ring with her bandaged hands in her lap. It is the first time anyone has seen her not eating, in {PYLON}. Red glow, black shadows, one pure note.
+> Medium shot, static. {SILENE} sits on a stone ring with her bandaged hands in her lap, her jaw still, staring at the floor, in {PYLON}. Red glow, black shadows, one pure note.
 
 @SILENE
 Break it.
@@ -149,7 +149,7 @@ You heard what he said.
 I heard him. I’m sorry about his sister. Break it.
 
 [Medium close-up, static, 12s] Silene explains it without heat.
-> Medium close-up, static. {SILENE} explains it without heat, in {PYLON}. Red light, breath showing in the cold. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
+> Medium close-up, static. {SILENE} speaks with a flat calm face, turning one bandaged hand over in her lap, in {PYLON}. Red light, breath showing in the cold. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
 
 @SILENE
 I’ve spent my life getting into places nobody could get into. You put forty men in front of it, and there’s always a cook who wants to go home.
@@ -161,7 +161,7 @@ I’ve spent my life getting into places nobody could get into. You put forty me
 Somebody’ll get in here. Not this year. And he’ll sit down in that thing, and he’ll think of whatever he likes, and that giant will get up and do it.
 
 [Medium close-up, static, 9s] Dro’zhan had not thought of that.
-> Medium close-up, static. {DROZHAN_MOON} had not thought of that, in {PYLON}. Red glow, black shadows, one pure note. The background falls away into darkness. Shallow focus, the eyes do the work.
+> Medium close-up, static. {DROZHAN_MOON} blinks, his ears rising, and turns his head slowly toward an empty space beside the seat, in {PYLON}. Red glow, black shadows, one pure note. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @DRO’ZHAN
 It does what you think?
@@ -176,7 +176,7 @@ You’ve just seen it. What do you suppose the old man wanted it for?
 Six hundred people. I trained half the ones who look after them. I’m not going home to tell them it was in case somebody got in.
 
 [Close-up, static, 4s] Silene has a very quiet voice.
-> Close-up, static. {SILENE} has a very quiet voice, in {PYLON}. Red light, breath showing in the cold. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+> Close-up, static. {SILENE} speaks with her lips hardly moving, her black eyes steady, her bandaged hands quite still, in {PYLON}. Red light, breath showing in the cold. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
 @SILENE
 I know how many it is.
@@ -194,25 +194,25 @@ They are both telling the truth.
 Well, that’s no good to anybody.
 
 [Medium close-up, static, 11s] Ilmiril has been doing sums on her fingers.
-> Medium close-up, static. {ILMIRIL_MOON} has been doing sums on her fingers, in {PYLON}. The column’s light, perfectly even, on every face. Quiet natural acting, shallow focus. The background falls away into darkness.
+> Medium close-up, static. {ILMIRIL_MOON} touches her thumb to each fingertip in turn, lips moving, then stops and looks up, in {PYLON}. The column’s light, perfectly even, on every face. Quiet natural acting, shallow focus. The background falls away into darkness.
 
 @ILMIRIL
 The stone fills up again. In a year. She told us. Then one person can get up and another one can sit down.
 
 [Medium close-up, static, 10s] Irius brightens, and then goes on thinking, and it fades.
-> Medium close-up, static. {IRIUS} brightens, and then goes on thinking, and it fades, in {PYLON}. Red light, breath showing in the cold. The background falls away into darkness. Shallow focus, the eyes do the work.
+> Medium close-up, static. {IRIUS} lifts his head with a sudden bright smile and one raised finger, then the finger slowly sinks and the smile goes, in {PYLON}. Red light, breath showing in the cold. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @IRIUS
 A year. Yes. If there’s a ship. We’d have to mend the ship. And somebody would have to let us have it.
 
 [Medium close-up, static, 4s] Dro’zhan says what the rest of them are thinking.
-> Medium close-up, static. {DROZHAN_MOON} says what the rest of them are thinking, in {PYLON}. Steady deep red light, tired faces. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {DROZHAN_MOON} looks round at the lowered faces, then speaks with a shrug, his ears half flat, in {PYLON}. Steady deep red light, tired faces. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 @DRO’ZHAN
 And if somebody comes.
 
 [Close-up, static, 6s] Titus looks at the little figure in the blue shawl. She has been expecting somebody for some centuries.
-> Close-up, static. {TITUS_MOON} looks at the little figure in the blue shawl. She has been expecting somebody for some centuries, in {PYLON}. Red glow, black shadows, one pure note. Nobody poses, long lens, soft grain.
+> Close-up, static. {TITUS_MOON} looks down at a tiny skeleton in a faded blue shawl sitting upright in a stone seat, in {PYLON}. Red glow, black shadows, one pure note. Nobody poses, long lens, soft grain.
 
 [Two-shot, static, 9s] Titus turns to Irius.
 > Two-shot, static. {TITUS_MOON} turns to {IRIUS}, in {PYLON}. The column’s light, perfectly even, on every face. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
@@ -251,7 +251,7 @@ Nobody’s asking you.
 We’ve got to move her first. Whoever it is.
 
 [Close-up, static, 5s] Ilmiril hears “whoever it is”, and turns to look at him.
-> Close-up, static. {ILMIRIL_MOON} hears “whoever it is”, and turns to look at him, in {PYLON}. Steady deep red light, tired faces. Face slightly off center, deep shadow behind. Held breath, small human scale.
+> Close-up, static. {ILMIRIL_MOON} stops with one hand on her cloak and turns her head sharply to stare at the man beside her, in {PYLON}. Steady deep red light, tired faces. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 ## 3. INT. THE GREENHOUSE. BEFORE DAWN
 
@@ -277,7 +277,7 @@ Is that better?
 That’ll do.
 
 [Medium shot, static, 7s] Vedran is laying a border of stones, in his ceremonial robe. He has never done such a thing in his life.
-> Medium shot, static. {VEDRAN} is laying a border of stones, in his ceremonial robe. He has never done such a thing in his life, in {GREENHOUSE}. Soft glints from the walls, a lantern on the ground.
+> Medium shot, static. {VEDRAN} kneels in his ceremonial robe, setting small stones in a neat border round a patch of earth, each one held gingerly in two fingers, in {GREENHOUSE}. Soft glints from the walls, a lantern on the ground.
 
 @JAZHIRA (off)
 That one’s crooked. No. The next one.
@@ -301,13 +301,13 @@ That’s her son. He used to come down in the mornings, on his way to the beans.
 He never could keep his edges straight either.
 
 [Medium shot, static, 9s] Dro’zhan lays the little bundle down and pulls the shawl up over the face. He does not know what one says. He pats the shawl twice, as one pats a child to sleep.
-> Medium shot, static. {DROZHAN_MOON} lays the little bundle down and pulls the shawl up over the face. He does not know what one says. He pats the shawl twice, as one pats a child to sleep, in {GREENHOUSE}. Soft glints from the walls, a lantern on the ground.
+> Medium shot, static. {DROZHAN_MOON} lays a little bundle in the earth, pulls a faded shawl up over it and pats it twice, as one pats a child to sleep, in {GREENHOUSE}. Soft glints from the walls, a lantern on the ground.
 
 [Close-up on hands, static, 7s] Three pairs of hands push the red earth back, a big maimed one, a furred one, and a fine grey one with a ring.
 > Close-up on hands, static, high angle. A scarred hand with two fingers missing, a sand-furred clawed hand and a slim ash-grey hand push red earth over a scrap of blue cloth in {GREENHOUSE}. Lantern light, no words.
 
 [Medium close-up, static, 8s] Jazhira watches until the blue is gone. She lets out a breath, though she has none.
-> Medium close-up, static. {JAZHIRA} watches until the blue is gone. She lets out a breath, though she has none, in {GREENHOUSE}. Glittering sugar walls, breath in the air, quiet. Shallow focus, the eyes do the work.
+> Medium close-up, static. {JAZHIRA} stands with her neck stretched, watching earth cover a scrap of blue cloth, then lets her shoulders sink, in {GREENHOUSE}. Glittering sugar walls, breath in the air, quiet. Shallow focus, the eyes do the work.
 
 @JAZHIRA
 Well. That’s that.
@@ -322,13 +322,13 @@ And which of them is it going to be? That you leave down there?
 > Three-shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {VEDRAN} do not answer. The big man is wiping the spear, with great care, in {GREENHOUSE}. Cold sparkle, warm lantern light on earth. Face slightly off center, deep shadow behind.
 
 [Medium close-up, static, 11s] Jazhira does not insist. She is thinking of something else.
-> Medium close-up, static. {JAZHIRA} does not insist. She is thinking of something else, in {GREENHOUSE}. Glittering sugar walls, breath in the air, quiet. Held breath, small human scale. Quiet natural acting, shallow focus.
+> Medium close-up, static. {JAZHIRA} turns her face away from the grave and looks off to the side, one finger rubbing the edge of her shawl, in {GREENHOUSE}. Glittering sugar walls, breath in the air, quiet. Held breath, small human scale. Quiet natural acting, shallow focus.
 
 @JAZHIRA
 You can hear up here, from down there. Did Jazhira say that? She used to hear the children running about, over her head.
 
 [Medium close-up, static, 9s] Jazhira is a little ashamed of it, even now.
-> Medium close-up, static. {JAZHIRA} is a little ashamed of it, even now, in {GREENHOUSE}. Soft glints from the walls, a lantern on the ground. Quiet natural acting, shallow focus. The background falls away into darkness.
+> Medium close-up, static. {JAZHIRA} lowers her eyes and twists the corner of her shawl, a shy crooked smile on her whiskered mouth, in {GREENHOUSE}. Soft glints from the walls, a lantern on the ground. Quiet natural acting, shallow focus. The background falls away into darkness.
 
 @JAZHIRA
 She was cross with them. She thought, they’re only up there. It’s not far. They could come down.
@@ -349,13 +349,13 @@ Yes.
 Will you still be about?
 
 [Medium close-up, static, 5s] Jazhira considers the question.
-> Medium close-up, static. {JAZHIRA} considers the question, in {GREENHOUSE}. Soft glints from the walls, a lantern on the ground. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+> Medium close-up, static. {JAZHIRA} tilts her head and taps one translucent finger against her chin, gazing up at the glittering ceiling, in {GREENHOUSE}. Soft glints from the walls, a lantern on the ground. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
 @JAZHIRA
 Jazhira supposes so. She’s got all that mending.
 
 [Close-up, static, 7s] Dro’zhan nods. It seems to matter to him more than he wants to show. Titus is too busy with the rope to notice.
-> Close-up, static. {DROZHAN_MOON} nods. It seems to matter to him more than he wants to show. {TITUS_MOON} is too busy with the rope to notice, in {GREENHOUSE}. Cold sparkle, warm lantern light on earth.
+> Close-up, static. {DROZHAN_MOON} nods quickly and turns his wet eyes aside, while behind him {TITUS_MOON} coils a rope with his head down, in {GREENHOUSE}. Cold sparkle, warm lantern light on earth.
 
 [Wide shot, static, 8s] Titus and Vedran go out with the lantern. Dro’zhan stays behind for a moment, and puts one stone straight.
 > Wide shot, static. {TITUS_MOON} and {VEDRAN} go out with the lantern. {DROZHAN_MOON} stays behind for a moment, and puts one stone straight, in {GREENHOUSE}. Glittering sugar walls, breath in the air, quiet.
@@ -384,13 +384,13 @@ Was it you?
 Yes.
 
 [Medium close-up, static, 8s] Larethil nods. She looks at her gloves for a while.
-> Medium close-up, static. {LARETHIL_MOON} nods. She looks at her gloves for a while, on the steps of {OBSERVATORY}. Moving blue light from the great image, gold gone out of everything.
+> Medium close-up, static. {LARETHIL_MOON} nods and looks down at her black gloves, turning her hands over slowly, on the steps of {OBSERVATORY}. Moving blue light from the great image, gold gone out of everything.
 
 @LARETHIL
 He used to send my sisters fruit.
 
 [Medium close-up, static, 9s] Ilmiril gives the message as she promised.
-> Medium close-up, static. {ILMIRIL_MOON} gives the message as she promised, on the steps of {OBSERVATORY}. Blue light sliding over tired golden faces. Face slightly off center, deep shadow behind. Held breath, small human scale.
+> Medium close-up, static. {ILMIRIL_MOON} stands stiffly with her hands clasped in front of her and speaks, looking just past the person below, on the steps of {OBSERVATORY}. Blue light sliding over tired golden faces. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 @ILMIRIL
 He said somebody should tell Anreth that she can let the fire go out.
@@ -399,19 +399,19 @@ He said somebody should tell Anreth that she can let the fire go out.
 I’ll go and see her.
 
 [Medium close-up, static, 7s] Larethil comes to her request, and makes it as to a superior.
-> Medium close-up, static. {LARETHIL_MOON} comes to her request, and makes it as to a superior, on the steps of {OBSERVATORY}. Cold blue glow, brass circles turning without a sound. Held breath, small human scale.
+> Medium close-up, static. {LARETHIL_MOON} straightens her back where she sits, puts her hands on her knees and raises her chin to speak, on the steps of {OBSERVATORY}. Cold blue glow, brass circles turning without a sound. Held breath, small human scale.
 
 @LARETHIL
 Our ship won’t fly again. I’d like to go home, if you’ve got room.
 
 [Close-up, static, 9s] Larethil has thought about the price.
-> Close-up, static. {LARETHIL_MOON} has thought about the price, on the steps of {OBSERVATORY}. Moving blue light from the great image, gold gone out of everything. Quiet natural acting, shallow focus.
+> Close-up, static. {LARETHIL_MOON} speaks without lifting her eyes from the sword lying at her feet, one glove smoothing the other, on the steps of {OBSERVATORY}. Moving blue light from the great image, gold gone out of everything. Quiet natural acting, shallow focus.
 
 @LARETHIL
 I’ll go before a court. I’ll tell them about the fort. The kitchen, and the rest of it.
 
 [Medium close-up, static, 5s] Ilmiril has no intention of making this easy.
-> Medium close-up, static. {ILMIRIL_MOON} has no intention of making this easy, on the steps of {OBSERVATORY}. Blue light sliding over tired golden faces. The background falls away into darkness. Shallow focus, the eyes do the work.
+> Medium close-up, static. {ILMIRIL_MOON} folds her arms and looks down without a smile, her chin raised, her mouth a thin line, on the steps of {OBSERVATORY}. Blue light sliding over tired golden faces. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @ILMIRIL
 They might hang you.
@@ -420,7 +420,7 @@ They might hang you.
 Yes. They might.
 
 [Close-up, static, 6s] Ilmiril has to ask, and hates having to ask her.
-> Close-up, static. {ILMIRIL_MOON} has to ask, and hates having to ask her, on the steps of {OBSERVATORY}. Cold blue glow, brass circles turning without a sound. Shallow focus, the eyes do the work.
+> Close-up, static. {ILMIRIL_MOON} turns her face aside, jaw tight, then looks back and forces the words out, on the steps of {OBSERVATORY}. Cold blue glow, brass circles turning without a sound. Shallow focus, the eyes do the work.
 
 @ILMIRIL
 Is my brother alive?
@@ -429,13 +429,13 @@ Is my brother alive?
 He was on the day I left.
 
 [Medium close-up, static, 9s] Larethil goes on before she can be asked.
-> Medium close-up, static. {LARETHIL_MOON} goes on before she can be asked, on the steps of {OBSERVATORY}. Moving blue light from the great image, gold gone out of everything. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {LARETHIL_MOON} raises one gloved hand a few inches and speaks quickly, shaking her head, on the steps of {OBSERVATORY}. Moving blue light from the great image, gold gone out of everything. Nobody poses, long lens, soft grain.
 
 @LARETHIL
 I can get him out. If I go now. If I’m there before they know that Vaelion’s dead.
 
 [Medium close-up, static, 8s] Larethil is not sure she has the right to be talking.
-> Medium close-up, static. {LARETHIL_MOON} is not sure she has the right to be talking, on the steps of {OBSERVATORY}. Blue light sliding over tired golden faces. Face slightly off center, deep shadow behind.
+> Medium close-up, static. {LARETHIL_MOON} begins to speak, stops, looks down at her gloves and then goes on in short breaths, on the steps of {OBSERVATORY}. Blue light sliding over tired golden faces. Face slightly off center, deep shadow behind.
 
 @LARETHIL
 I still sign for the archive. I’d have to be quick, but I can do that.
@@ -453,16 +453,16 @@ Would you give me your word?
 Yes. I know what it’s been worth.
 
 [Medium close-up, static, 6s] Ilmiril thinks about it. She bends down, picks up the sword by the blade, and gives it back to her.
-> Medium close-up, static. {ILMIRIL_MOON} thinks about it. She bends down, picks up the sword by the blade, and gives it back to her, on the steps of {OBSERVATORY}. Blue light sliding over tired golden faces.
+> Medium close-up, static. {ILMIRIL_MOON} stands still for a moment, bends down, picks up a slim sword by the blade and holds the hilt out to the seated officer, on the steps of {OBSERVATORY}. Blue light sliding over tired golden faces.
 
 [Medium shot, static, 7s] Nirya has come up behind them, with the two other guards. They have taken off their white cloaks, and look like people who have missed the last ferry.
-> Medium shot, static. {NIRYA} has come up behind them, with the two other guards. They have taken off their white cloaks, and look like people who have missed the last ferry, on the steps of {OBSERVATORY}. Cold blue glow, brass circles turning without a sound.
+> Medium shot, static. {NIRYA} comes up from behind with two other tired guards, bareheaded and without their white cloaks, their arms hanging, on the steps of {OBSERVATORY}. Cold blue glow, brass circles turning without a sound.
 
 @NIRYA
 There are four of us. We’d like to take him home. We can carry him.
 
 [Two-shot, static, 8s] Nirya looks at Ilmiril, who killed him. Neither of them knows what one does in such a case.
-> Two-shot, static. {NIRYA} looks at {ILMIRIL_MOON}, who killed him. Neither of them knows what one does in such a case, on the steps of {OBSERVATORY}. Moving blue light from the great image, gold gone out of everything.
+> Two-shot, static. {NIRYA} and {ILMIRIL_MOON} face each other two steps apart, one looking at the floor, the other gripping her own wrist, on the steps of {OBSERVATORY}. Moving blue light from the great image, gold gone out of everything.
 
 @NIRYA
 He’d have hated to be left up here by himself.
@@ -512,7 +512,7 @@ Sitting down.
 Wait. We should talk about it.
 
 [Medium close-up, static, 9s] Titus does not turn round.
-> Medium close-up, static. {TITUS_MOON}, in {PYLON}, does not turn round. Unsteady red light, slow dust, a man in a hurry to be punished. Quiet natural acting, shallow focus, background lost in the dark.
+> Medium close-up, static. {TITUS_MOON}, in {PYLON}, does not turn round. Unsteady red light, slow dust, his jaw tight and his fists closed. Quiet natural acting, shallow focus, background lost in the dark.
 
 @TITUS
 What’s there to talk about? Somebody sits. I’ll sit.
@@ -581,7 +581,7 @@ You want to be locked up.
 I’ve just come out.
 
 [Medium close-up, static, 7s] Ilmiril will not be put off.
-> Medium close-up, static. {ILMIRIL_MOON}, in {PYLON}, will not be put off. Unsteady red light, tired eyes, anger with something kinder under it. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {ILMIRIL_MOON}, in {PYLON}, steps into his path and holds his gaze. Unsteady red light, tired eyes, anger with something kinder under it. Shallow focus, small natural movements, eyes doing most of the work.
 
 @ILMIRIL
 The first night. He’d got the door open, and you said close it. I was awake.
@@ -593,7 +593,7 @@ The first night. He’d got the door open, and you said close it. I was awake.
 I thought, that man’s mad, the door’s open. You didn’t want to get out of there. You liked it.
 
 [Medium close-up, static, 11s] Titus is getting angry.
-> Medium close-up, static. {TITUS_MOON}, in {PYLON}, is getting angry. Unsteady red light, slow dust, a man in a hurry to be punished. Quiet natural acting, shallow focus, background lost in the dark.
+> Medium close-up, static. {TITUS_MOON}, in {PYLON}, swings round with a red face and a clenched good hand. Unsteady red light, slow dust, his jaw tight and his fists closed. Quiet natural acting, shallow focus, background lost in the dark.
 
 @TITUS
 Nobody likes it.
@@ -608,7 +608,7 @@ You used to lie there with your face to the wall. You’d been there two years. 
 > Medium close-up, static. {TITUS_MOON}, in {PYLON}, does not answer. Unsteady red light, dust on his shoulders, a stubborn heavy stillness. The camera does not move, the face slightly off center, shallow focus.
 
 [Medium close-up, static, 8s] Ilmiril speaks more softly.
-> Medium close-up, static. {ILMIRIL_MOON}, in {PYLON}, speaks more softly. Unsteady red light, cold breath, an exact mind refusing to let go. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {ILMIRIL_MOON}, in {PYLON}, lowers her shoulders and speaks softly, her head tilted. Unsteady red light, cold breath, an exact mind refusing to let go. Shallow focus, small natural movements, eyes doing most of the work.
 
 @ILMIRIL
 And now you’ve found another one.
@@ -623,7 +623,7 @@ Yes. But not like this.
 > Medium shot, static. {DROZHAN_MOON} folds a small faded blue blanket and hangs it over the arm of the empty stone seat in {PYLON}, smoothing it flat. Unsteady red light behind him, slow dust, nobody paying attention to him.
 
 [Two-shot, static, 6s] Titus and Ilmiril argue on, their backs to the seat.
-> Two-shot, static. {TITUS_MOON} and {ILMIRIL_MOON}, facing each other in {PYLON}, argue on, their backs to the seat. Unsteady red light, slow dust, an argument between people who know each other now.
+> Two-shot, static. {TITUS_MOON} and {ILMIRIL_MOON}, facing each other in {PYLON}, lean toward each other, mouths open, hands cutting the air, their backs to an empty stone seat. Unsteady red light, slow dust, an argument between people who know each other now.
 
 @TITUS
 What difference does it make why? It’d hold. I’d sit there and it’d hold.
@@ -638,13 +638,13 @@ Would it? She said you’ve got to think of the light. All day, for a year. What
 > Medium close-up, static. {TITUS_MOON}, in {PYLON}, opens his mouth to answer, and cannot. Unsteady red light, his shadow large on the rock, temper held down. Steady frame, shallow focus, breath and small gestures only.
 
 [Medium close-up, static, 11s] Ilmiril says it for him, without cruelty.
-> Medium close-up, static. {ILMIRIL_MOON}, in {PYLON}, says it for him, without cruelty. Unsteady red light, tired eyes, anger with something kinder under it. Quiet natural acting, shallow focus, background lost in the dark.
+> Medium close-up, static. {ILMIRIL_MOON}, in {PYLON}, speaks quietly, looking up into his face, one burned hand half raised. Unsteady red light, tired eyes, anger with something kinder under it. Quiet natural acting, shallow focus, background lost in the dark.
 
 @ILMIRIL
 You’d think about that door. You’d be in there with them, every day. And when we came back for you, you’d say, no, leave me.
 
 [Medium close-up, static, 5s] Titus says it very low.
-> Medium close-up, static. {TITUS_MOON}, in {PYLON}, says it very low. Unsteady red light, half his face in darkness, a wound he keeps touching. The camera does not move, the face slightly off center, shallow focus.
+> Medium close-up, static. {TITUS_MOON}, in {PYLON}, bows his head and speaks with his lips hardly moving. Unsteady red light, half his face in darkness, a wound he keeps touching. The camera does not move, the face slightly off center, shallow focus.
 
 @TITUS
 You’d come back for me?
@@ -653,7 +653,7 @@ You’d come back for me?
 Don’t. I’m still angry.
 
 [Medium close-up, static, 10s] Titus sits on his heels, his bad hand hanging.
-> Medium close-up, static. {TITUS_MOON}, in {PYLON}, sits on his heels, his bad hand hanging. Unsteady red light, slow dust, a man in a hurry to be punished. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {TITUS_MOON}, in {PYLON}, sits on his heels, his bad hand hanging. Unsteady red light, slow dust, his jaw tight and his fists closed. Shallow focus, small natural movements, eyes doing most of the work.
 
 @TITUS
 There were eleven of them. There was an old man, I gave him my arm up the steps. So what do I do?
@@ -665,13 +665,13 @@ There were eleven of them. There was an old man, I gave him my arm up the steps.
 You tell me. I go home, and then what? What am I supposed to do with it, if it isn’t this?
 
 [Medium close-up, static, 9s] Ilmiril would like to have an answer.
-> Medium close-up, static. {ILMIRIL_MOON}, in {PYLON}, would like to have an answer. Unsteady red light, frost still in her hair, worn past politeness. Quiet natural acting, shallow focus, background lost in the dark.
+> Medium close-up, static. {ILMIRIL_MOON}, in {PYLON}, looks down at him with raised brows, her lips parted, waiting without moving. Unsteady red light, frost still in her hair, worn past politeness. Quiet natural acting, shallow focus, background lost in the dark.
 
 @ILMIRIL
 I don’t know.
 
 [Medium close-up, static, 10s] Titus nods, as if that settled it.
-> Medium close-up, static. {TITUS_MOON}, in {PYLON}, nods, as if that settled it. Unsteady red light, his shadow large on the rock, temper held down. The camera does not move, the face slightly off center, shallow focus.
+> Medium close-up, static. {TITUS_MOON}, in {PYLON}, nods once and slaps his knee, pushing himself up. Unsteady red light, his shadow large on the rock, temper held down. The camera does not move, the face slightly off center, shallow focus.
 
 @TITUS
 Well, then.
@@ -689,7 +689,7 @@ I wouldn’t have to go back to Alinor. I wouldn’t have to look at him and say
 > Medium shot, static. {DROZHAN_MOON} wipes dust off a small stone seat in {PYLON} with his sleeve, then walks quickly away toward a dark archway and sets one foot on the first stone ledge beyond it. Unsteady red light behind him, slow dust, nobody paying attention to him.
 
 [Medium close-up, static, 8s] Ilmiril makes up her mind.
-> Medium close-up, static. {ILMIRIL_MOON}, in {PYLON}, makes up her mind. Unsteady red light, tired eyes, anger with something kinder under it. Shallow focus, small natural movements, eyes doing most of the work.
+> Medium close-up, static. {ILMIRIL_MOON}, in {PYLON}, shuts her eyes, breathes out a long cloud and lifts her chin. Unsteady red light, tired eyes, anger with something kinder under it. Shallow focus, small natural movements, eyes doing most of the work.
 
 @ILMIRIL
 I’ll do it. I mean it. We live for a long time, a year isn’t very much.
@@ -784,7 +784,7 @@ We were deciding.
 You’d have gone on all night.
 
 [Close-up, static, 5s] Dro’zhan tries to sound reasonable.
-> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, tries to sound reasonable. Steady red light, dust on his fur, a frightened man telling the truth. Steady frame, shallow focus, breath and small gestures only.
+> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, shows a stiff little smile and lifts one claw from the stone, eyebrows raised. Steady red light, dust on his fur, a frightened man telling the truth. Steady frame, shallow focus, breath and small gestures only.
 
 @DRO’ZHAN
 And he wouldn’t fit. Look at it. It’s my size.
@@ -841,7 +841,7 @@ Fifty-two.
 That’s not so many.
 
 [Close-up, static, 8s] Dro’zhan thinks about it, and his face begins to go.
-> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, thinks about it, and his face begins to go. Steady deep red light, slow dust, terror sitting very still.
+> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, looks up at the dark ceiling, then his chin starts to tremble and his eyes fill. Steady deep red light, slow dust, terror sitting very still.
 
 @DRO’ZHAN
 That’s a lot.
@@ -874,7 +874,7 @@ Say yes first.
 Yes.
 
 [Close-up, static, 12s] Dro’zhan gets it out in one breath.
-> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, gets it out in one breath. Deep red glow, threads of light around his wrists, small quick breaths. Quiet natural acting, shallow focus, background lost in the dark.
+> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, speaks very fast with his eyes screwed shut, then gasps for air. Deep red glow, threads of light around his wrists, small quick breaths. Quiet natural acting, shallow focus, background lost in the dark.
 
 @DRO’ZHAN
 Go to the house. The judge’s house, you know the street. Go to the front door and knock on it. And ask them what he was called.
@@ -907,7 +907,7 @@ I can’t sit here for a year and say, the boy.
 What do I tell them? About you?
 
 [Close-up, static, 8s] Dro’zhan has not thought about this part.
-> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, has not thought about this part. Steady red light, dust on his fur, a frightened man telling the truth. Shallow focus, small natural movements, eyes doing most of the work.
+> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, opens his mouth and stops, blinking, his ears turning outward. Steady red light, dust on his fur, a frightened man telling the truth. Shallow focus, small natural movements, eyes doing most of the work.
 
 @DRO’ZHAN
 Tell them I didn’t run this time. No. Don’t say this time. Just tell them where I am.
@@ -922,7 +922,7 @@ All right.
 No, say it properly.
 
 [Medium close-up, static, 12s] Titus hears it, and has to wait before he can speak.
-> Medium close-up, static. {TITUS_MOON}, in {PYLON}, hears it, and has to wait before he can speak. Steady red light on his broken nose, helpless tenderness. The camera does not move, the face slightly off center, shallow focus.
+> Medium close-up, static. {TITUS_MOON}, in {PYLON}, presses his lips together and swallows hard, his eyes wet. Steady red light on his broken nose, helpless tenderness. The camera does not move, the face slightly off center, shallow focus.
 
 @TITUS
 I’ll go to the house. I’ll knock at the front, and I’ll ask them his name. And I’ll come back here in a year, and I’ll tell you.
@@ -943,7 +943,7 @@ She thought they were coming, Titus. She thought it was the ship.
 I know. I’ll be here.
 
 [Close-up, static, 7s] Dro’zhan cannot stop himself.
-> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, cannot stop himself. Steady deep red light, slow dust, terror sitting very still. Shallow focus, small natural movements, eyes doing most of the work.
+> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, leans forward an inch and blurts something out, whiskers trembling. Steady deep red light, slow dust, terror sitting very still. Shallow focus, small natural movements, eyes doing most of the work.
 
 @DRO’ZHAN
 What if you die?
@@ -1017,7 +1017,7 @@ What’s that? Is that the same one?
 Yes.
 
 [Close-up, static, 6s] Dro’zhan cannot turn his head far enough to read it.
-> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, cannot turn his head far enough to read it. Steady deep red light, slow dust, terror sitting very still.
+> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, strains his head sideways, one eye rolling down toward a folded paper under his hand. Steady deep red light, slow dust, terror sitting very still.
 
 @DRO’ZHAN
 You said you couldn’t make the offer again.
@@ -1038,7 +1038,7 @@ It’s the moons. All of it. Nobody’s ever finished it but me.
 Is it good?
 
 [Medium close-up, static, 4s] Irius glances up at the light, and has to be careful.
-> Medium close-up, static. {IRIUS} glances up at the light, and has to be careful, in {PYLON}. Red light on wet eyes, one low note. Held breath, small human scale. Quiet natural acting, shallow focus.
+> Medium close-up, static. {IRIUS} glances up at the glowing column, stops with his mouth open, then speaks slowly, pushing his spectacles up his nose, in {PYLON}. Red light on wet eyes, one low note. Held breath, small human scale. Quiet natural acting, shallow focus.
 
 @IRIUS
 It’s very long.
@@ -1076,7 +1076,7 @@ Leave them there a bit, though.
 ## 8. INT. THE PYLON. THE SPOONS
 
 [Two-shot, static, 11s] Titus and Dro’zhan wait, neither wanting to be the one to say it.
-> Two-shot, static. {TITUS_MOON} and {DROZHAN_SEAT}, close together at the foot of the crystal column in {PYLON}, wait, neither wanting to be the one to say it. Steady deep red light, slow dust, a goodbye nobody is good at.
+> Two-shot, static. {TITUS_MOON} and {DROZHAN_SEAT}, close together at the foot of the crystal column in {PYLON}, sit in silence, one studying the floor, the other studying his own claws. Steady deep red light, slow dust, a goodbye nobody is good at.
 
 @DRO’ZHAN
 You need me for the ship. For the singing. How are you going to get home? You’ll have to do it.
@@ -1100,7 +1100,7 @@ It’s horrible. Do it again.
 > Close-up, static. {TITUS_MOON} hums three notes with his eyes shut in {PYLON}, concentrating like a child, his rough face lit red. Steady light, slow dust, a man doing the hardest thing he knows.
 
 [Close-up, static, 6s] Dro’zhan is out of breath.
-> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, is out of breath. Steady deep red light, slow dust, terror sitting very still. Quiet natural acting, shallow focus, background lost in the dark.
+> Close-up, static. {DROZHAN_SEAT}, at the foot of the crystal column in {PYLON}, pants with his mouth open, his chest rising and falling under the green coat. Steady deep red light, slow dust, terror sitting very still. Quiet natural acting, shallow focus, background lost in the dark.
 
 @DRO’ZHAN
 It’ll do. Go on, then. Go while I’m talking. It’s easier if I’m talking.
@@ -1146,7 +1146,7 @@ I couldn’t get the drawer open all the way, it was stuck! You have to lift it,
 > Wide shot, static. {HOPE}, battered, a ragged hole in the hull, lies tilted in long wet grass in {MEADOW_GATE}, tiny figures climbing down from her. Mist, a rooster far off, the plain smell of home.
 
 [Medium shot, static, 7s] Titus steps down off the plank, and his knees give. He had forgotten how much he weighs.
-> Medium shot, static. {TITUS_MOON} steps down off the plank, and his knees give. He had forgotten how much he weighs, in {MEADOW_GATE}. Cold grey dawn, dew on wool, breath steaming.
+> Medium shot, static. {TITUS_MOON} steps down off a plank into wet grass, his knees buckle and he catches himself with one hand on the ground, in {MEADOW_GATE}. Cold grey dawn, dew on wool, breath steaming.
 
 [Medium shot, static, 7s] Ilmiril has taken off one shoe and put her bare foot in the wet grass. She stands there with her eyes shut.
 > Medium shot, static. {ILMIRIL_MOON} has taken off one shoe and put her bare foot in the wet grass. She stands there with her eyes shut, in {MEADOW_GATE}. Grey light before sunrise, wet grass, one lantern.
@@ -1185,7 +1185,7 @@ Helvion Sarn. He went outside to mend a plate. It held.
 And the other one?
 
 [Medium close-up, static, 4s] Titus has to begin twice.
-> Medium close-up, static. {TITUS_MOON} has to begin twice, in {MEADOW_GATE}. Cold grey dawn, dew on wool, breath steaming. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {TITUS_MOON} opens his mouth, stops, clears his throat into his fist and begins again, in {MEADOW_GATE}. Cold grey dawn, dew on wool, breath steaming. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 @TITUS
 Dro’zhan.
@@ -1194,7 +1194,7 @@ Dro’zhan.
 How’s it spelled?
 
 [Medium close-up, static, 6s] Titus does not know. He has never seen it written.
-> Medium close-up, static. {TITUS_MOON} does not know. He has never seen it written, in {MEADOW_GATE}. Grey light before sunrise, wet grass, one lantern. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+> Medium close-up, static. {TITUS_MOON} lifts his shoulders and shakes his head, looking down at an open register, in {MEADOW_GATE}. Grey light before sunrise, wet grass, one lantern. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
 @ILMIRIL (off)
 D, R, O. There’s a mark. Then Z, H, A, N.
@@ -1206,7 +1206,7 @@ D, R, O. There’s a mark. Then Z, H, A, N.
 Does the family have to be told that he’s dead?
 
 [Close-up, static, 6s] Titus is quick about this.
-> Close-up, static. {TITUS_MOON} is quick about this, in {MEADOW_GATE}. Cold grey dawn, dew on wool, breath steaming. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
+> Close-up, static. {TITUS_MOON} speaks quickly with his eyes on the ground, one hand already waving the matter away, in {MEADOW_GATE}. Cold grey dawn, dew on wool, breath steaming. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
 
 @TITUS
 He isn’t dead.
@@ -1218,7 +1218,7 @@ What is he, then?
 He’s sitting down.
 
 [Medium close-up, static, 7s] Dalia looks at him, and at Ilmiril, and sees that it is not a joke. She crosses something out.
-> Medium close-up, static. {DALIA} looks at him, and at {ILMIRIL_MOON}, and sees that it is not a joke. She crosses something out, in {MEADOW_GATE}. Grey light before sunrise, wet grass, one lantern.
+> Medium close-up, static. {DALIA} looks at the serious face of {TITUS_MOON}, then at {ILMIRIL_MOON}, lowers her eyes and crosses out a line with her pencil, in {MEADOW_GATE}. Grey light before sunrise, wet grass, one lantern.
 
 [Medium shot, static, 11s] Dalia finds a sheet folded in the back of the register.
 > Medium shot, static. {DALIA} finds a sheet folded in the back of the register, in {MEADOW_GATE}. Weak lantern light, mist, a sky without a moon. The background falls away into darkness.
@@ -1239,7 +1239,7 @@ Leave it like that. I’ll bring it to you.
 Where is it? I can’t see it.
 
 [Two-shot, static, 4s] Ilmiril looks up at the same place. She says it as one would of somebody who is away on business.
-> Two-shot, static. {ILMIRIL_MOON} looks up at the same place. She says it as one would of somebody who is away on business, in {MEADOW_GATE}. Weak lantern light, mist, a sky without a moon.
+> Two-shot, static. {ILMIRIL_MOON} tips her head back and speaks calmly to a patch of empty sky, a faint smile on her lips, in {MEADOW_GATE}. Weak lantern light, mist, a sky without a moon.
 
 @ILMIRIL
 Three nights. Then you’ll see him.
@@ -1256,10 +1256,10 @@ Three nights. Then you’ll see him.
 > Medium shot, static. A door opens across the yard. {ILMIRIL} comes out with a pail in each hand, and stops, in {STABLE_YARD}. Steady grey rain, wet brick, soft light. The background falls away into darkness.
 
 [Close-up, static, 6s] Ilmiril puts the pails down. Then she does not know what to do with her hands.
-> Close-up, static. {ILMIRIL} puts the pails down. Then she does not know what to do with her hands, in {STABLE_YARD}. Steady grey rain, wet brick, soft light. Shallow focus, the eyes do the work.
+> Close-up, static. {ILMIRIL} sets two pails down on wet cobbles, wipes her hands on her skirt, clasps them, then lets them hang, in {STABLE_YARD}. Steady grey rain, wet brick, soft light. Shallow focus, the eyes do the work.
 
 [Medium close-up, static, 5s] Calion stands there in the rain, and he is a head taller than she remembers.
-> Medium close-up, static. {YOUNG_ELF} stands there in the rain, and he is a head taller than she remembers, in {STABLE_YARD}. Steady grey rain, wet brick, soft light. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {YOUNG_ELF} stands very tall in the pouring rain, his arms hanging, looking down at someone shorter in front of him, in {STABLE_YARD}. Steady grey rain, wet brick, soft light. Nobody poses, long lens, soft grain.
 
 @CALION
 I kept telling them somebody had taken you.
@@ -1268,7 +1268,7 @@ I kept telling them somebody had taken you.
 > Close-up, static. {ILMIRIL} shakes her head. She makes herself look at him while she does it, in {STABLE_YARD}. Steady grey rain, wet brick, soft light. Face slightly off center, deep shadow behind.
 
 [Medium close-up, static, 4s] Calion thinks about this. The rain runs off his nose.
-> Medium close-up, static. {YOUNG_ELF} thinks about this. The rain runs off his nose, in {STABLE_YARD}. Steady grey rain, wet brick, soft light. Held breath, small human scale. Quiet natural acting, shallow focus.
+> Medium close-up, static. {YOUNG_ELF} stands frowning with his head a little bent, rain running down his nose and dripping off the end, in {STABLE_YARD}. Steady grey rain, wet brick, soft light. Held breath, small human scale. Quiet natural acting, shallow focus.
 
 @CALION
 You could have woken me up.
@@ -1280,13 +1280,13 @@ You could have woken me up.
 > Medium close-up, static. {LARETHIL_PLAIN} has already turned round, and is going back out into the rain, in {STABLE_YARD}. Steady grey rain, wet brick, soft light. The background falls away into darkness.
 
 [Medium shot, static, 10s] An inn, a grey morning, a low fire. Titus sits on a stool that is too small for him. Joss sits opposite on the floor, with his arms folded, prepared to be disappointed.
-> Medium shot, static. An inn, a grey morning, a low fire. {TITUS_DOOR} sits on a stool that is too small for him. {JOSS} sits opposite on the floor, with his arms folded, prepared to be disappointed, in {LEAKY_BUCKET}. Grey morning through half-closed shutters, a low fire.
+> Medium shot, static. {TITUS_DOOR} sits on a stool far too small for him, knees high, facing {JOSS}, who sits on the floor with folded arms and a deep scowl, in {LEAKY_BUCKET}. Grey morning through half-closed shutters, a low fire.
 
 @TITUS
 There were three of them in a cell. And one of them got the door open. He was very good at doors.
 
 [Medium close-up, static, 7s] Titus stops. He looks to see how it is being received.
-> Medium close-up, static. {TITUS_DOOR} stops. He looks to see how it is being received, in {LEAKY_BUCKET}. Grey morning through half-closed shutters, a low fire. Nobody poses, long lens, soft grain.
+> Medium close-up, static. {TITUS_DOOR} stops talking and bends his head to look closely at the small listener on the floor, in {LEAKY_BUCKET}. Grey morning through half-closed shutters, a low fire. Nobody poses, long lens, soft grain.
 
 @TITUS
 He’s the one who ought to be telling you this. He’d do the voices.
@@ -1307,7 +1307,7 @@ And they feed him, do they? In this chair?
 > Medium close-up, static. {TITUS_DOOR} nods, with the nails, at {RIMMEN_ROOF}. Flat white sky, chalky dust, stillness. The background falls away into darkness. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 [Medium close-up, static, 7s] Ahnissa is not convinced.
-> Medium close-up, static. {AHNISSA} is not convinced, at {RIMMEN_ROOF}. Pale overcast light, dust, dry reeds. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+> Medium close-up, static. {AHNISSA} squints upward with her lips pressed together and slowly shakes her head, one hand on a ladder, at {RIMMEN_ROOF}. Pale overcast light, dust, dry reeds. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
 @AHNISSA
 He was always a fidget. He never sat through a dinner in his life.
@@ -1351,7 +1351,7 @@ S’rifa was keeping it safe. It was going to come off anyway.
 ## 11. EXT. A QUIET STREET IN ANVIL. DAY
 
 [Wide shot, static, 9s] Sun. White walls, washing on a line, birds singing. At the end of the street a farmer’s cart goes by, with a brass wheel on it, for scrap.
-> Wide shot, static. {STREET}, bright and warm, neighbors sweeping their steps, and at the far end a farmer’s cart crossing slowly with one big dented brass gearwheel tied on top of the turnips. First sunshine of the story, gentle, strange peace.
+> Wide shot, static. {STREET}, bright and warm, neighbors sweeping their steps, and at the far end a farmer’s cart crossing slowly with one big dented brass gearwheel tied on top of the turnips. Golden sunshine, gentle, strange peace.
 
 [Medium shot, static, 8s] Titus walks up the street in a clean shirt, reading the houses. A woman selling eels points with her knife.
 > Medium shot, static. {TITUS_DOOR} walks slowly along {STREET}, looking at each house, while {EEL_WOMAN} points him with her knife to a door farther up. Bright sunlight, plain daily life, dread in his shoulders.

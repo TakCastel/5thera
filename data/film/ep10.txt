@@ -188,7 +188,7 @@ But I’ve a letter to hand in there tomorrow. And if I’m on time they’ll gi
 At four they get used to a person quickly. Don’t you think?
 
 [Medium close-up, static, 10s] Ilmiril considers the question seriously, because it was asked seriously.
-> Medium close-up, static. {ILMIRIL}, straight-backed at the card table in {BRIDGE_INN_ROOM}, considers the question seriously, because it was asked seriously. Firelight on one cheekbone, damp cloak, cards held very neatly.
+> Medium close-up, static. {ILMIRIL}, straight-backed at the card table in {BRIDGE_INN_ROOM}, lowers her cards and gazes into the fire, one finger resting against her lips. Firelight on one cheekbone, damp cloak, cards held very neatly.
 
 @ILMIRIL
 I had a brother of four, once. He’d go to anyone who sat still for long enough. I should sit still, if I were you.
@@ -287,7 +287,7 @@ Across.
 Nine feet across.
 
 [Medium close-up, static, 7s] Ilmiril wants very much for it to be this.
-> Medium close-up, static. {ILMIRIL}, straight-backed at the card table in {BRIDGE_INN_ROOM}, wants very much for it to be this. Lamplight, mist at the window behind her, careful distance. Steady frame, one source of light, deep shadow around.
+> Medium close-up, static. {ILMIRIL}, straight-backed at the card table in {BRIDGE_INN_ROOM}, leans over the page with her lips parted and her eyes shining. Lamplight, mist at the window behind her, careful distance. Steady frame, one source of light, deep shadow around.
 
 @ILMIRIL
 It’s a statue, then. We do like a statue.
@@ -305,7 +305,7 @@ There’s one that hasn’t got a left or a right. An upper and a lower, and a h
 > Medium close-up, static. {DROZHAN}, hunched over his cards by the fire in {BRIDGE_INN_ROOM}, puts two fingers to the side of his face, in front of the ear, and slowly opens and shuts his mouth. Firelight in amber eyes, wet fur drying in points, enjoying himself in spite of everything.
 
 [Medium close-up, static, 4s] Titus sees what he is doing.
-> Medium close-up, static. {TITUS_HAND}, sitting forward on a stool in {BRIDGE_INN_ROOM}, sees what he is doing. Lamplight, wet coats behind, a big man with small cards. Restrained natural acting, small breaths, nothing posed.
+> Medium close-up, static. {TITUS_HAND}, sitting forward on a stool in {BRIDGE_INN_ROOM}, stops with a card in the air and slowly raises his eyebrows. Lamplight, wet coats behind, a big man with small cards. Restrained natural acting, small breaths, nothing posed.
 
 @TITUS
 Stop that.
@@ -638,7 +638,7 @@ How much is that?
 Four septims.
 
 [Medium shot, static, 5s] Livia climbs the stairs yawning, her satchel open and empty at her side. She hasn’t noticed.
-> Medium shot, static. {LIVIA}, dripping by the fire in {BRIDGE_INN_ROOM}, climbs the stairs yawning, her satchel open and empty at her side. She hasn’t noticed. Low firelight, wet hair steaming, a blanket slipping off one shoulder, hands not quite steady.
+> Medium shot, static. {LIVIA}, dripping by the fire in {BRIDGE_INN_ROOM}, climbs the stairs yawning, her satchel open and empty at her side. One hand slides along the banister, her eyes half shut. Low firelight, wet hair steaming, a blanket slipping off one shoulder, hands not quite steady.
 
 @LIVIA
 I’ll pay you at breakfast. I want another game first.
@@ -670,7 +670,7 @@ She’s dead. The bridge went, and she was on it.
 Who’s dead?
 
 [Medium close-up, static, 5s] Ilmiril says it so that he won’t have to.
-> Medium close-up, static. {ILMIRIL}, muddy to the waist in {BRIDGE_INN_ROOM}, says it so that he won’t have to. Grey daylight, reeds caught in her hem, very polite, which is a bad sign.
+> Medium close-up, static. {ILMIRIL}, muddy to the waist in {BRIDGE_INN_ROOM}, steps forward past the man beside her and speaks with her hands clasped. Grey daylight, reeds caught in her hem, very polite, which is a bad sign.
 
 @ILMIRIL
 Livia. We’ve been looking for her all night.
@@ -688,7 +688,7 @@ No, she isn’t. She owes me four septims.
 I’m not being funny! I sat there with her till it got light. She told me about the little girl. She’s upstairs. She’s asleep.
 
 [Medium close-up, static, 12s] Ilmiril uses the voice she keeps for people who are being foolish.
-> Medium close-up, static. {ILMIRIL}, muddy to the waist in {BRIDGE_INN_ROOM}, uses the voice she keeps for people who are being foolish. White mist in the window, hoarse voice, holding on to what she saw.
+> Medium close-up, static. {ILMIRIL}, muddy to the waist in {BRIDGE_INN_ROOM}, speaks slowly with raised eyebrows, looking down her nose. White mist in the window, hoarse voice, holding on to what she saw.
 
 @ILMIRIL
 She put two children into our arms. She went back for the mother, and it fell. I was four yards from her. Please don’t tell me what I saw.
@@ -787,7 +787,7 @@ Stop. Stop reading! Titus, look at her.
 What were you saying, when I was on the stairs? You were talking about me.
 
 [Medium close-up, static, 8s] Ilmiril makes herself answer, since the other two won’t.
-> Medium close-up, static. {ILMIRIL}, muddy to the waist in {BRIDGE_INN_ROOM}, makes herself answer, since the other two won’t. Grey daylight, reeds caught in her hem, very polite, which is a bad sign.
+> Medium close-up, static. {ILMIRIL}, muddy to the waist in {BRIDGE_INN_ROOM}, swallows, folds her hands and raises her eyes to speak. Grey daylight, reeds caught in her hem, very polite, which is a bad sign.
 
 @ILMIRIL
 The bridge fell. You’d gone back for the mother. You got her out.
@@ -796,7 +796,7 @@ The bridge fell. You’d gone back for the mother. You got her out.
 That isn’t what I’m asking.
 
 [Medium close-up, static, 4s] Ilmiril tells her.
-> Medium close-up, static. {ILMIRIL}, muddy to the waist in {BRIDGE_INN_ROOM}, tells her. White mist in the window, hoarse voice, holding on to what she saw. Restrained natural acting, small breaths, nothing posed.
+> Medium close-up, static. {ILMIRIL}, muddy to the waist in {BRIDGE_INN_ROOM}, speaks slowly, her wet hands clasped, looking up toward the stairs. White mist in the window, hoarse voice, holding on to what she saw. Restrained natural acting, small breaths, nothing posed.
 
 @ILMIRIL
 No. You drowned.
@@ -855,7 +855,7 @@ The letter is worth more.
 Ilmiril.
 
 [Medium close-up, static, 12s] Ilmiril goes on, because she has begun.
-> Medium close-up, static. {ILMIRIL}, standing apart by the dead hearth in {BRIDGE_INN_ROOM}, goes on, because she has begun. White mist in the window, hands folded so that they won’t shake.
+> Medium close-up, static. {ILMIRIL}, standing apart by the dead hearth in {BRIDGE_INN_ROOM}, goes on speaking to the cold hearth, her shoulders rigid. White mist in the window, hands folded so that they won’t shake.
 
 @ILMIRIL
 It is. It’s forty people, and then everybody we’re building the ship for. I’ve gone round it and round it. She ought to be told that by somebody.
@@ -888,7 +888,7 @@ I don’t know.
 No. Wait. It isn’t the paper.
 
 [Medium close-up, static, 12s] Ilmiril is working it out aloud.
-> Medium close-up, static. {ILMIRIL}, standing apart by the dead hearth in {BRIDGE_INN_ROOM}, is working it out aloud. White mist in the window, hands folded so that they won’t shake. Shallow focus, the room behind falling away into shadow.
+> Medium close-up, static. {ILMIRIL}, standing apart by the dead hearth in {BRIDGE_INN_ROOM}, paces two steps and back, her lips moving, one finger raised. White mist in the window, hands folded so that they won’t shake. Shallow focus, the room behind falling away into shadow.
 
 @ILMIRIL
 Those two at the farm. They each kept telling theirs, and nobody would let go of it. That’s why it was still both.
@@ -903,7 +903,7 @@ So somebody has to stop.
 We would have to say that we weren’t there.
 
 [Medium close-up, static, 4s] Titus thinks of the hours in the reeds. Then he puts the letter down on the table.
-> Medium close-up, static. {TITUS_HAND}, holding a damp letter in {BRIDGE_INN_ROOM}, thinks of the hours in the reeds. Then he puts the letter down on the table. White mist behind him, silence, jaw working.
+> Medium close-up, static. {TITUS_HAND}, holding a damp letter in {BRIDGE_INN_ROOM}, stands with his eyes shut and his head bent. Then he puts the letter down on the table. White mist behind him, silence, jaw working.
 
 @TITUS
 All right. How does it start?
@@ -927,13 +927,13 @@ You were snoring.
 I was snoring.
 
 [Medium close-up, static, 5s] Ilmiril has more trouble than he does. She has never been able to lie.
-> Medium close-up, static. {ILMIRIL}, standing apart by the dead hearth in {BRIDGE_INN_ROOM}, has more trouble than he does. She has never been able to lie. Grey daylight, mud on her cheek, saying the unbearable thing exactly.
+> Medium close-up, static. {ILMIRIL}, standing apart by the dead hearth in {BRIDGE_INN_ROOM}, starts to speak, stops, looks at the floor and starts again with flushed cheeks. Grey daylight, mud on her cheek, saying the unbearable thing exactly.
 
 @ILMIRIL
 I was asleep upstairs. My boots were side by side.
 
 [Medium close-up, static, 8s] Livia is listening as Junia might listen to a story.
-> Medium close-up, static. {LIVIA}, sitting on the lowest stair in {BRIDGE_INN_ROOM}, is listening as Junia might listen to a story. Grey light, color coming and going in her red hair, no jokes left.
+> Medium close-up, static. {LIVIA}, sitting on the lowest stair in {BRIDGE_INN_ROOM}, listens like a child at bedtime, her chin on her knees, her eyes wide. Grey light, color coming and going in her red hair, no jokes left.
 
 @LIVIA
 I dealt.
@@ -954,7 +954,7 @@ And the letter?
 My bag was open, when I ran down to the water. I must have lost it in the river.
 
 [Medium close-up, static, 4s] Ilmiril says the end of it, quietly, for all of them.
-> Medium close-up, static. {ILMIRIL}, standing apart by the dead hearth in {BRIDGE_INN_ROOM}, says the end of it, quietly, for all of them. White mist in the window, hands folded so that they won’t shake.
+> Medium close-up, static. {ILMIRIL}, standing apart by the dead hearth in {BRIDGE_INN_ROOM}, speaks softly with her eyes closed. White mist in the window, hands folded so that they won’t shake.
 
 @ILMIRIL
 And she played cards until the morning.
@@ -1073,7 +1073,7 @@ What?
 In my book. I drew it, from the old accounts. I put it on the right, and it’s on the left.
 
 [Medium close-up, static, 9s] Irius in his tower, that evening, has a question, and is ashamed of how much he wants the answer.
-> Medium close-up, static. {IRIUS}, among rolled charts in {IRIUS_OFFICE}, in his tower, that evening, has a question, and is ashamed of how much he wants the answer. One lamp, evening blue in the narrow window, inky fingers, listening with his whole body.
+> Medium close-up, static. {IRIUS}, among rolled charts in {IRIUS_OFFICE}, in his tower, that evening, leans over his desk, twisting his inky fingers together, and looks up shyly. One lamp, evening blue in the narrow window, inky fingers, listening with his whole body.
 
 @IRIUS
 And the paper was still wet? When she was standing there quite dry?
@@ -1145,7 +1145,7 @@ It’s the same one. That’s how he took Alinor. It took him a morning.
 We don’t call it a story. They ring a bell for it every year. My school used to line up in the yard.
 
 [Medium close-up, static, 9s] Ilmiril cannot answer that.
-> Medium close-up, static. {ILMIRIL}, by the narrow window of {IRIUS_OFFICE}, cannot answer that. Blue dusk, arms folded, a school memory she does not like. Shallow focus, the room behind falling away into shadow.
+> Medium close-up, static. {ILMIRIL}, by the narrow window of {IRIUS_OFFICE}, opens her mouth, closes it and turns her face to the glass. Blue dusk, arms folded, a school memory she does not like. Shallow focus, the room behind falling away into shadow.
 
 @DRO’ZHAN (off)
 So it’s elves it killed. And it’s elves who are building it.
@@ -1216,7 +1216,7 @@ I was between its feet. I could see all the rivets. The clouds had gone, it was 
 It could have just put its foot down. It didn’t move. Why didn’t it?
 
 [Medium close-up, static, 9s] Dro’zhan does not know yet, but one of his fingers has started tapping on his knee.
-> Medium close-up, static. {DROZHAN}, on a low stool in {ROOF_HALL}, does not know yet, but one of his fingers has started tapping on his knee. Lamplight, rain ticking on canvas overhead, letting other people talk for once.
+> Medium close-up, static. {DROZHAN}, on a low stool in {ROOF_HALL}, sits listening while one of his fingers begins to tap on his knee. Lamplight, rain ticking on canvas overhead, letting other people talk for once.
 
 @DRO’ZHAN
 What’s your name?
@@ -1231,7 +1231,7 @@ You can’t write it down. I never went back to my regiment. They hang people fo
 They were going to hang me on a Thursday. What would you like to be called?
 
 [Medium close-up, static, 4s] Tilly thinks about it, and something in her shoulders comes down an inch.
-> Medium close-up, static. {TILLY}, with her back to a corner in {ROOF_HALL}, thinks about it, and something in her shoulders comes down an inch. Low light, bandaged hand held against her chest, shaking very slightly.
+> Medium close-up, static. {TILLY}, with her back to a corner in {ROOF_HALL}, stares at the floor, and slowly her raised shoulders drop. Low light, bandaged hand held against her chest, shaking very slightly.
 
 @TILLY
 Tilly. That was our cow.
@@ -1258,7 +1258,7 @@ And he opened one eye, and it was there. Beside him. As near as that door.
 And you ran.
 
 [Medium close-up, static, 12s] Ra’zzir is shocked.
-> Medium close-up, static. {RAZZIR}, filling a big chair by the hearth in {ROOF_HALL}, is shocked. Firelight on many rings, a mug of soup, telling it well and still frightened. Shallow focus, the room behind falling away into shadow.
+> Medium close-up, static. {RAZZIR}, filling a big chair by the hearth in {ROOF_HALL}, throws back his head with a hand on his silk chest, his mouth wide open. Firelight on many rings, a mug of soup, telling it well and still frightened. Shallow focus, the room behind falling away into shadow.
 
 @RA’ZZIR
 In Ra’zzir’s family, a prayer that is begun has to be finished. It’s the long one. It has forty-one verses. He was never so sorry to know them all.
@@ -1314,7 +1314,7 @@ It only walks when that moon’s down, or behind a cloud. But once a month it’
 > Insert, static. An inkwell lies tipped over on a desk in {IRIUS_OFFICE}, black ink running across star charts toward the edge, a loose string trailing after it. Lamplight, nobody moving to stop it, a demonstration gone too well.
 
 [Medium close-up, static, 12s] Ilmiril is the one who says it.
-> Medium close-up, static. {ILMIRIL}, by the narrow window of {IRIUS_OFFICE}, is the one who says it. Blue night on one cheek, lamplight on the other, sharp and unconvinced. The camera holds still on the face.
+> Medium close-up, static. {ILMIRIL}, by the narrow window of {IRIUS_OFFICE}, turns sharply from the window and speaks, one eyebrow raised. Blue night on one cheek, lamplight on the other, sharp and unconvinced. The camera holds still on the face.
 
 @ILMIRIL
 Three nights without stopping. How far can it walk?
@@ -1356,7 +1356,7 @@ Well. Yes.
 Thank you for the tea.
 
 [Medium close-up, static, 5s] Irius is not offended.
-> Medium close-up, static. {IRIUS}, at the desk in {IRIUS_OFFICE}, is not offended. Lamplight in his spectacles, ink on his chin, kind and worried. Shallow focus, the room behind falling away into shadow.
+> Medium close-up, static. {IRIUS}, at the desk in {IRIUS_OFFICE}, smiles, pushes up his spectacles and nods. Lamplight in his spectacles, ink on his chin, kind and worried. Shallow focus, the room behind falling away into shadow.
 
 @IRIUS
 No, everybody gets up at that point. It’s all right.
@@ -1368,7 +1368,7 @@ No, everybody gets up at that point. It’s all right.
 There’s a leaf missing here.
 
 [Medium close-up, static, 12s] Irius would have preferred to come to it himself.
-> Medium close-up, static. {IRIUS}, at the desk in {IRIUS_OFFICE}, would have preferred to come to it himself. One lamp, wind at the narrow window, trying not to frighten anybody. Restrained natural acting, small breaths, nothing posed.
+> Medium close-up, static. {IRIUS}, at the desk in {IRIUS_OFFICE}, puts a protective hand over the torn page and looks up with a wince. One lamp, wind at the narrow window, trying not to frighten anybody. Restrained natural acting, small breaths, nothing posed.
 
 @IRIUS
 Yes. I was going to say. It stops at “as for the price”. There is one, and I don’t know what it is. It was whole last year.
@@ -1421,19 +1421,19 @@ There’s one evening in the month. The small moon crosses the big one, and betw
 I’ve read the report from Anvil. You held a door. I’m grateful. But I’d like to give the ship to one of my officers.
 
 [Medium close-up, static, 8s] Serena is not being unkind.
-> Medium close-up, static. {SERENA}, standing at the head of the long table in {ROOF_HALL}, is not being unkind. Lamps, untouched food in front of her, courtesy without softness. Steady frame, one source of light, deep shadow around.
+> Medium close-up, static. {SERENA}, standing at the head of the long table in {ROOF_HALL}, speaks with a level voice and a steady look, one hand flat on the wood. Lamps, untouched food in front of her, courtesy without softness. Steady frame, one source of light, deep shadow around.
 
 @SERENA
 I need somebody who’ll do as he’s told. Give me a reason to send escaped prisoners instead.
 
 [Medium close-up, static, 4s] Titus looks at his hands. He has none to give her.
-> Medium close-up, static. {TITUS_HAND}, halfway down the long table in {ROOF_HALL}, looks at his hands. He has none to give her. Lamplight, big hands flat on the wood, uneasy among important people.
+> Medium close-up, static. {TITUS_HAND}, halfway down the long table in {ROOF_HALL}, looks at his open empty hands and slowly shakes his head. Lamplight, big hands flat on the wood, uneasy among important people.
 
 @TITUS
 I haven’t got one. He’d be younger.
 
 [Medium close-up, static, 11s] Ilmiril puts her knife and fork side by side.
-> Medium close-up, static. {ILMIRIL}, very straight at the long table in {ROOF_HALL}, puts her knife and fork side by side. Lamplight on cheekbones, hands folded, the only elf in a room full of the Empire.
+> Medium close-up, static. {ILMIRIL}, very straight at the long table in {ROOF_HALL}, puts her knife and fork side by side. Lamplight on cheekbones, hands folded, the only elf at a table full of humans.
 
 @ILMIRIL
 Mister Quill says that to wake the machine you have to keep one world in your mind, while all the others are trying to come in.
@@ -1445,7 +1445,7 @@ Mister Quill says that to wake the machine you have to keep one world in your mi
 We’ve done it. Over breakfast. There was a woman who was dead and she wasn’t dead, and we had to decide. We gave up the roads for her.
 
 [Medium close-up, static, 9s] Ilmiril does not lower her eyes.
-> Medium close-up, static. {ILMIRIL}, very straight at the long table in {ROOF_HALL}, does not lower her eyes. Lamplight on cheekbones, hands folded, the only elf in a room full of the Empire.
+> Medium close-up, static. {ILMIRIL}, very straight at the long table in {ROOF_HALL}, does not lower her eyes. Lamplight on cheekbones, hands folded, the only elf at a table full of humans.
 
 @ILMIRIL
 Everyone else at this table has only read about it. That’s all. I’m not saying that we did it well.
@@ -1534,7 +1534,7 @@ Someone can say I heard.
 I can’t sleep. Would you mind telling me? From the beginning. As if I sold fish, and I’d never heard any of it.
 
 [Medium close-up, static, 4s] Titus looks at the other two. They seem to have elected him.
-> Medium close-up, static. {TITUS_HAND}, sitting on a plank under the hull in {ROOF_DOCK}, looks at the other two. They seem to have elected him. One lamp below, red moonlight above, talking to his boots.
+> Medium close-up, static. {TITUS_HAND}, sitting on a plank under the hull in {ROOF_DOCK}, looks at the other two. They both stare back at him, waiting. One lamp below, red moonlight above, talking to his boots.
 
 @TITUS
 There was a bookkeeper.
@@ -1543,13 +1543,13 @@ There was a bookkeeper.
 Yes?
 
 [Medium close-up, static, 12s] Titus does his best.
-> Medium close-up, static. {TITUS_HAND}, sitting on a plank under the hull in {ROOF_DOCK}, does his best. A single lamp, great dark vault behind, slow and plain. Shallow focus, the room behind falling away into shadow.
+> Medium close-up, static. {TITUS_HAND}, sitting on a plank under the hull in {ROOF_DOCK}, speaks haltingly, his big hands moving in front of him. A single lamp, great dark vault behind, slow and plain. Shallow focus, the room behind falling away into shadow.
 
 @TITUS
 He noticed that some elves were buying a lot of brass. And they killed him for it. It was for a giant. We thought it was a pump.
 
 [Medium close-up, static, 5s] Dro’zhan cannot leave it like that.
-> Medium close-up, static. {DROZHAN}, legs hanging off a trestle in {ROOF_DOCK}, cannot leave it like that. One lamp, red light on the tips of his ears, helping the story along.
+> Medium close-up, static. {DROZHAN}, legs hanging off a trestle in {ROOF_DOCK}, swings his legs, leans forward and breaks in with one claw raised. One lamp, red light on the tips of his ears, helping the story along.
 
 @DRO’ZHAN
 You thought it was a pump. I never said pump.
@@ -1561,7 +1561,7 @@ You thought it was a pump. I never said pump.
 It’s walking to the capital. The red moon stops it. In three weeks there’s no moon. So we go up there in this, and we wake the machine.
 
 [Medium close-up, static, 12s] Irius tries it over in his mouth.
-> Medium close-up, static. {IRIUS}, on an upturned bucket under the hull in {ROOF_DOCK}, tries it over in his mouth. A single lamp, chains hanging still, tired and happy and afraid.
+> Medium close-up, static. {IRIUS}, on an upturned bucket under the hull in {ROOF_DOCK}, looks up at the hull and moves his lips slowly, half smiling. A single lamp, chains hanging still, tired and happy and afraid.
 
 @IRIUS
 Yes. That’s all of it, isn’t it? It’s not even very long. I shall have to tell my sister, she’ll want to know why I’m not coming on Sunday.
