@@ -2,7 +2,7 @@
 
 ## 1. INT. CLASSROOM IN ALINOR. BEFORE DAWN
 
-[Wide shot, very slow dolly in, 8s] A vast stone classroom, dark as a crypt. Sixty desks. On each one stands a candle, dead and blackened. Only four are burning, in front of four grey-haired elves who sit far apart from one another.
+[Wide shot, very slow dolly in, 8s] A vast stone classroom, dark as a crypt. Sixty desks, one for each pupil who sat here before the war. On each one stands a candle, dead and blackened. Only four are burning, in front of four grey-haired elves who sit far apart from one another. They are the only pupils who came back.
 > Wide shot, very slow dolly forward. {SALLE_CLASSE}. It is dark as a crypt, before dawn. A dead blackened candle stands on each desk. Only four candles burn, in front of four grey-haired elves sitting far apart. Cold blue light, fog on the floor.
 
 [Medium close-up, 6s] Vaelion stands behind his desk. He opens an old register and lays a finger on the first line.
@@ -44,9 +44,9 @@ Ilmiril.
 [Close-up, slow push in, 7s] Vaelion’s face. He waits longer for this one than for the others. Then he blows out his candle and closes the register.
 > Close-up, slow push in. {VAELION} looks up from his book toward an empty classroom and waits, hoping for an answer. Nothing comes. He blows out his candle and his face sinks into shadow. Cold blue window light on one side.
 
-There were pages left to read.
+There are pages of names left. He does not read them.
 
-[Wide shot, 6s] The four pupils rise and leave without a word. Larethil, in gilded armor, is waiting by the door.
+[Wide shot, 12s] The four pupils rise and leave without a word. Larethil, in gilded armor, is waiting by the door.
 > Wide shot, static camera. Four elderly elves in grey capes walk out of a dark stone hall in silence. Beside the tall doorway stands {LARETHIL}, perfectly still, watching them pass. Cold dawn light, long shadows on the floor.
 
 @LARETHIL
@@ -55,11 +55,17 @@ We found the bookkeeper. The Empire has him at Fort Breakstone, up in the mounta
 @VAELION
 Does he have my papers with him?
 
+[Medium close-up, 11s] Larethil keeps her voice down until the last pupil has gone.
+> Medium close-up, static camera. {LARETHIL} waits in a tall stone doorway, watches someone leave, then reports bad news in a low precise voice, hands folded. Cold blue dawn light on her golden armour, dark hall behind her, drifting candle smoke.
+
 @LARETHIL
-Yes.
+He copied every purchase. The brass. The chains. Anyone who reads them will know we are building a giant.
+
+[Close-up, 7s] Vaelion rests his hand on the closed register.
+> Close-up, slow tilt up. The long bony hand of {VAELION} lies on a closed worn register beside a smoking dead candle. His face above is calm and very tired as he weighs what he has just heard. Cold blue window light.
 
 @VAELION
-Who has read them?
+And the Empire would march on us before it can walk. Who has read them?
 
 [Medium close-up, 5s] Larethil straightens one of her gloves. She does not like what she has to say.
 > Medium close-up, static camera. {LARETHIL} adjusts one of her white gloves, avoids eye contact for a second, then looks up and speaks quietly. Dark stone doorway behind her, soft cold light.
@@ -67,7 +73,7 @@ Who has read them?
 @LARETHIL
 I don’t know. Guards, perhaps. Prisoners.
 
-[Close-up, 6s] Vaelion dips his quill and signs a sheet of parchment. He holds it out without looking at it.
+[Close-up, 7s] Vaelion dips his quill and signs a sheet of parchment. He holds it out without looking at it.
 > Close-up. The aged hand of {VAELION} dips a quill in black ink, signs a sheet of parchment, then holds it out. A white-gloved hand enters the frame and takes it. Candlelight on the wet ink.
 
 @VAELION
@@ -87,15 +93,15 @@ Sleep on the ship.
 [Medium shot from behind, slow push in, 6s] Larethil leaves. Vaelion goes to a tall window and pushes the shutter open.
 > Medium shot from behind, slow push in. {VAELION} walks to a tall window and pushes open a heavy wooden shutter. Orange furnace light and steam flood into the cold blue room and outline his bent silhouette.
 
-[Epic wide shot, low angle, 9s] Outside, among scaffolding and steam, lies a brass hand as big as a house. Chained workers, tiny, crawl across the palm with lanterns. A finger bends on its own. They run.
-> Epic low-angle wide shot, static camera. A colossal brass hand, as big as a house, lies among wooden scaffolding, steam and orange furnace glow. Tiny chained workers with lanterns crawl across its palm like insects. One giant finger slowly bends, and they run. Miniature model look, matte painted night sky.
+[Epic wide shot, low angle, 9s] Below the window, a giant made of brass is being built. It is so big that only one of its hands can be seen, lying open on the ground, as large as a house. Workers in chains are riveting the palm by lantern light. One finger moves, by itself. The workers drop their tools and run.
+> Epic wide shot, static camera. The open hand of an unfinished brass giant lies on the ground, as large as a house, amid scaffolding, steam and orange furnace glow. Tiny chained workers hammer rivets into the palm by lantern light. One giant finger slowly bends by itself. The workers drop their tools and run. Miniature look, painted night sky.
 
 = TITLE: BEYOND NIRN
 
 
 ## 2. INT. DUNGEON, FORT BREAKSTONE. NIGHT
 
-[Wide shot, slow dolly in, 8s] A low corridor, black with damp, lit by one torch. On the left, three prisoners share a cell. Across from them sits a cat-woman, alone. At the far end, behind bars, a man is counting under his breath. Water drips. No one speaks.
+[Wide shot, slow dolly in, 8s] A low corridor, black with damp, lit by one torch. On the left, three prisoners share a cell. Across from them sits a cat-woman, alone. At the far end, behind bars, a man is counting under his breath: Ammar, the bookkeeper the elves are looking for. Water drips. No one speaks.
 > Wide shot, slow dolly forward through {CACHOTS}. Three prisoners sit behind bars on the left, one cat-woman alone behind bars on the right, a hunched man barely visible in the last cell. Water drips, breath smokes in the cold, one dying torch.
 
 @AMMAR (off-screen, under his breath)
@@ -126,7 +132,7 @@ Who else has seen that?
 Nobody.
 
 @ISZARA
-Put it away. Men hang for Talos now. And you never show that to a sergeant.
+Put it away. Men hang now for praying to Talos. And you never show that to a sergeant.
 
 [Medium close-up, 9s] Quintus tucks the amulet back under his collar. He is hurt. Iszara breaks the loaf and gives him back half of it.
 > Medium close-up through iron bars. {ISZARA_PRISON} breaks a black loaf in two and pushes one half back into the hand of a hurt, ashamed young soldier in an oversized steel cap. Cold breath, weak orange light, shadows of bars.
@@ -216,11 +222,11 @@ That was in your bed. Twelve days, and you could have walked out. Why did you st
 @DRO’ZHAN
 Can you smell smoke?
 
-[Medium shot, slow push in, 10s] At the end of the corridor, Ammar grips his bars with both hands. He speaks fast and in good order, frightened as he is.
+[Medium shot, slow push in, 12s] At the end of the corridor, Ammar grips his bars with both hands. He speaks fast and in good order, frightened as he is.
 > Medium shot, slow push in. {AMMAR} clutches the bars of the last dungeon cell with both hands, speaking quickly and precisely despite his terror, eyes going to the ceiling. Dust on his shoulders, smoke above him, a weak red glow.
 
 @AMMAR
-First, those are elves up there, and they came for me. Second, they will kill anyone I talked to.
+First, those are elves, and they came for me, because of what I wrote down. Second, they will kill anyone I talked to.
 
 @DRO’ZHAN (off-screen)
 You never talked. You counted.
@@ -392,14 +398,14 @@ Please. Don’t let me burn. My mother’d want to know it was quick.
 @ISZARA (off-screen)
 No.
 
-[Medium close-up, slow push in, 10s] Iszara turns to Oriane. Oriane stands frozen, staring at the burns on her own hands.
+[Medium close-up, slow push in, 12s] Iszara turns to Oriane. Oriane stands frozen, staring at the burns on her own hands.
 > Medium close-up, slow push in. {ORIANE_PRISON} stands rigid in a burning room, staring at the old scars on her own open palms as if they belonged to a murderer. Flames reflected in her grey eyes, burning cloth falling behind her.
 
 @ISZARA (off-screen)
-Oriane. They put you in those irons for a reason.
+Oriane. Those irons were there to hold back your magic. They’re off. Lift it.
 
 @ORIANE
-Yes. They did. You don’t want me near him.
+They were on for a reason. You don’t want me near him.
 
 @ISZARA (off-screen)
 He’s burning.
@@ -442,7 +448,7 @@ The yard, then.
 > Medium shot, low angle. {SOLDAT_THALMOR} stands with both arms raised to a ceiling of motionless red raindrops, arms trembling with exhaustion, a thread of blood running from under the visor onto the golden breastplate. Burning roofs behind, ground smoke.
 
 @ORIANE (off-screen, quietly)
-He’s holding back the rain. They don’t want the fire to go out.
+He’s a mage. He’s holding back the rain, so the fire won’t go out.
 
 [Medium shot, slow dolly in, 10s] Larethil stands in the middle, perfectly dry. She straightens a white glove. At her feet kneels Ammar, caught on the stairs, a golden blade on the back of his neck. There is no sign of Dalia or S’rifa.
 > Medium shot, slow dolly in. {LARETHIL} stands immaculate under suspended red raindrops, adjusting a white glove. At her feet kneels {AMMAR}, a golden blade resting on the back of his neck. Fire behind them, smoke crawling over the mud.
@@ -552,23 +558,29 @@ Dalia and Quintus disappear among the rocks. Iszara throws the key into the blac
 [Extreme wide shot, low angle, 8s] Above them the fort comes down. A tower leans slowly into the flames. Crows circle in the smoke. Iszara turns to look.
 > Extreme wide low-angle shot. A mountain fortress collapses in fire on a black ridge, one tower slowly toppling, crows wheeling in the smoke. Miniature model, matte-painted storm sky. In the foreground, the small silhouette of a woman turns to look.
 
-[Point-of-view shot, 7s] The noise stops. For one second the fort is standing. No flames, no crows. A lamp is burning in the window of their cell. A shadow is sitting inside.
+[Point-of-view shot, 7s] The noise stops. For one second she sees the fort as if nothing had happened. It is standing. No flames, no crows. A lamp is burning in the window of their cell. A shadow is sitting inside.
 > Point-of-view shot, static camera. The same mountain fortress stands whole and silent under a clear starry sky, no fire, no smoke. One warm lamp glows behind a barred window at its base, and a motionless human shadow sits inside. Deeply wrong.
 
-[Close-up, 9s] The red glow slams back onto Iszara’s face, and the roar with it. She looks at the others. No one else has seen it.
+[Close-up, 10s] The red glow slams back onto Iszara’s face, and the roar with it. She looks at the others. No one else has seen it.
 > Close-up. The face of {ISZARA_PRISON} bathed in still blue moonlight, then red firelight slams back over her. She flinches, looks at her companions, sees that they noticed nothing, and stays silent. Ash and rain falling.
 
 @ORIANE (off-screen)
 What is it?
 
 @ISZARA
-Nothing. Which way?
+The fort. It was standing. No fire, a lamp in our cell. Did you see that?
 
-[Medium shot, 10s] S’rifa points to a ridge in the east, barely less black than the sky. Her teeth are chattering. Her other hand holds her jacket shut.
+@ORIANE (off-screen)
+No.
+
+@ISZARA
+Then which way?
+
+[Medium shot, 11s] S’rifa points to a ridge in the east, barely less black than the sky. Her teeth are chattering. Her other hand holds her jacket shut.
 > Medium shot. {SRIFA} crouches on a wet boulder and points toward a distant ridge barely lighter than the sky, shivering, her other hand holding her jacket tightly closed. Rain, blue fog in the ravine below, red glow behind.
 
 @S’RIFA
-Hammerfell. The Redguards threw the elves out by themselves, no Empire, no treaty. An elf on that side after sunrise gets a spear in him.
+Past the red stones, that’s Hammerfell. The Redguards threw the elves out by themselves. An elf on that side after sunrise gets a spear in him.
 
 [Medium close-up, 10s] Ammar is sitting on a rock. The blade has opened the back of his neck and the blood is soaking his collar. Dro’zhan looks at him the way one looks at a load too heavy to carry.
 > Medium close-up. {AMMAR} sits hunched on a rock, blood soaking his collar from a cut on the back of his neck, breathing badly. Standing over him {DROZHAN_PRISON} weighs him up coldly. Rain, blue night, distant burning ruins.
@@ -644,7 +656,7 @@ Footsteps. They fade. Only the rain is left.
 
 ## 9. EXT. THE RED STONES, HAMMERFELL BORDER. DAWN
 
-[Extreme wide shot, 9s] Dry hills under a sky of lead. A line of red stones, no taller than children, crosses the land from one horizon to the other. The wind blows through them and sounds like voices. Small figures are climbing toward it.
+[Extreme wide shot, 9s] Dry hills under a sky of lead. The border: a line of stones painted red, no taller than children, from one horizon to the other. Each carries the name of someone who died driving out the elves. The wind blows through them and sounds like voices. Small figures are climbing toward it.
 > Extreme wide shot, static camera. {PIERRES_ROUGES} before sunrise under a leaden sky, like a silent army of dead children stretching to the horizon. Tiny exhausted figures climb toward it, one carrying another. Wind, dust, dead grass.
 
 [Medium close-up, 9s] Dro’zhan leans on a stone, spent. Ammar’s blood drips from his elbow. A name is carved under the red paint. Oriane looks behind them.
@@ -739,7 +751,7 @@ Third. Third…
 > Close-up. A weak ink-stained hand draws half of a small carved bone stick, flat on one side, from a frayed blue sash and lays it in a furry clawed palm still crusted with blood. Dark table, one hard shaft of light.
 
 @AMMAR
-Irius Quill. The archives, in Wayrest. He has the other half. He can read the map.
+Irius Quill. The archives, in Wayrest. He has the other half. That’s how he’ll know you. He can read the map.
 
 [Medium close-up, 11s] Dro’zhan would like to give it back. Ammar closes the thief’s fingers over the bone.
 > Medium close-up two-shot. {AMMAR} weakly closes the clawed fingers of {DROZHAN_PRISON} around a small piece of bone. The cat-man looks trapped, turning his face toward the open door full of light. Brown shadows, dust, slow dripping water.
@@ -1025,7 +1037,7 @@ Ten days.
 
 ## 14. INT. THE GIANT’S WORKSHOP, ALINOR. NIGHT
 
-[Extreme wide shot, 9s] A huge black hall. Chains, steam, distant hammers as regular as a heart. In the middle lies the brass hand, its palm to the sky. Tiny against the thumb: a table, a lamp, an old man sitting.
+[Extreme wide shot, 9s] A huge black hall. Chains, steam, distant hammers as regular as a heart. This is where the giant is being built. Its brass hand lies in the middle, palm to the sky. Tiny against the thumb: a table, a lamp, an old man sitting.
 > Extreme wide shot, static camera. {ATELIER_GEANT}, black as a cathedral at night. Against the giant thumb, tiny in the frame, an old man in an ivory robe sits at a small table with one lamp. Miniature model look, slow steam.
 
 [Medium shot, 10s] Larethil lays the leather case in front of him and steps back. She stands at attention. Her gloves are new.
@@ -1077,7 +1089,16 @@ Who taught her?
 I didn’t think to ask.
 
 @VAELION (off-screen)
-A pity. The key we lack is at the bottom of this ruin. How many of its doors have my soldiers opened?
+A pity. The giant is no use to me without the key, and the key is at the bottom of this ruin.
+
+[Medium close-up, 12s] Larethil looks at the map, then at him.
+> Medium close-up, static camera. {LARETHIL} holds an untouched teacup and asks a careful question, looking up from a lamp-lit map. Steam drifts past her severe face. Behind her, a wall of dark riveted brass and slow furnace glow.
+
+@LARETHIL
+You have never told me what it opens.
+
+@VAELION (off-screen)
+Ask me again when you are sure you want to know. How many doors have my soldiers opened?
 
 @LARETHIL (off-screen)
 Three. With rams.
@@ -1157,8 +1178,17 @@ That’s the first lie you’ve ever told me.
 [Extreme wide shot, low angle, 9s] Steam bursts from between the knuckles. No one has given an order, and the hand is closing. Chains snap. Workers run into the dark. The rumble is so deep that the tea ripples in the cup.
 > Low angle extreme wide shot. A house-sized brass hand slowly closes its fingers with roaring jets of steam. Chains snap, scaffolding buckles, tiny workers with lanterns flee. Two small still figures remain at its foot. Miniature look, furnace glow, sacred terror.
 
-[Extreme wide shot, 8s] The noise stops. For one second there is no hand, no scaffolding, no one. All the lamps burn in their rows in a bare hall. Then the fist is there again, closed, smoking.
+[Extreme wide shot, 8s] The noise stops. For one second there is no hand, no scaffolding, no one. All the lamps burn in their rows in a bare hall. Then the giant’s fist is there again, closed, smoking.
 > Extreme wide shot, static camera. The same vast dark hall, suddenly empty and clean, no people, no machine, only rows of small lamps burning in dead silence. Then the image flickers and a colossal closed brass fist stands there, steaming. Deeply unnatural.
+
+[Medium close-up, 12s] Larethil’s cup lies broken at her feet. For the first time, she has raised her voice.
+> Medium two-shot, static camera. {LARETHIL} stands over a broken teacup, pale and shaken, questioning {VAELION}, who looks up calmly at something enormous out of frame. Steam rolls around them, furnace glow on one side, cold blue darkness on the other.
+
+@LARETHIL
+It was gone. All of it was gone. What was that?
+
+@VAELION
+It happens when he moves. For a moment the world cannot decide what is true.
 
 
 # ACT II. THE DAWN CONSPIRACY
@@ -1269,7 +1299,7 @@ Go. I’ll watch the street.
 [Wide shot, very slow dolly in, 8s] A round room, deep as a well. The books are chained to their shelves. Oriane is alone under a green lamp. Two tables away, in the dark, a very tall figure sits with his back to her.
 > Wide shot, very slow dolly forward. {ARCHIVES}. Rusted chains hold the books to their shelves. {ORIANE} sits alone in a small pool of green light. Behind her, in the darkness, the back of a huge stooped figure in brown. Dust, distant dripping.
 
-[Close-up from above, 7s] An engraving across two pages: a banquet, dozens of robes and suits of armor slumped in their chairs, and nobody inside them. Oriane’s finger follows the harsh signs from top to bottom.
+[Close-up from above, 7s] An engraving across two pages shows the day the Dwemer vanished: a banquet, dozens of robes and suits of armor slumped in their chairs, and nobody inside them. Oriane’s finger follows the harsh signs from top to bottom.
 > Close-up from above, slow drift. An ancient engraving shows a banquet hall where empty robes and armour sit collapsed on the chairs, no bodies inside. The scarred finger of a young woman follows harsh angular symbols down the page. Sickly green lamplight.
 
 @ORIANE (to herself)
@@ -1302,11 +1332,11 @@ What did she do about it?
 @VAELION
 She read with her lips moving. I told her it was vulgar. The next day she did it behind her hand. She was my fastest reader.
 
-[Close-up, 11s] He lays a magnifying glass on the book and pushes it toward her. Under the lens the engraving swells. In front of every empty robe stands a cup, still full.
+[Close-up, 12s] He lays a magnifying glass on the book and pushes it toward her. Under the lens the engraving swells. In front of every empty robe stands a cup, still full.
 > Close-up, static camera. The long bony hand of a very old elf slides {LOUPE} across an ancient engraving. Under the curved glass, empty robes at a banquet swell and distort, a full cup before each one. Green lamplight, unsettling detail.
 
 @ORIANE (off-screen)
-Is it true? All of them, on the same day?
+The Dwemer. Is it true? They all vanished on the same day?
 
 @VAELION (off-screen)
 The same breath. A whole people. They tried to correct the world and made one mistake.
@@ -1445,17 +1475,17 @@ What bakery? That’s the barber. He was there before I was born.
 
 S’rifa digs in her pocket, where she was keeping half her loaf. There is nothing in it, not even a crumb.
 
-[Medium close-up, 5s] Iszara has come to the window. She looks at the teeth behind the glass.
+[Medium close-up, 8s] Iszara has come to the window. She looks at the teeth behind the glass.
 > Medium close-up, static camera. {ISZARA} stands at a small attic window in cold blue dawn light, looking down into the street with quiet alarm, as if remembering something she never told anyone. Rain on the glass, darkness in the room behind her.
 
 @ISZARA
-I saw it too. It was warm.
+I saw it too. It’s like the fort. It was one way, and then it was the other.
 
-[Medium close-up, slow push in, 11s] Irius looks at their faces and sees they are not joking. He sits down on his bag.
+[Medium close-up, slow push in, 12s] Irius looks at their faces and sees they are not joking. He sits down on his bag.
 > Medium close-up, slow push in. {IRIUS} sits down heavily on a travel bag, the colour leaving his face, as a cold blue dawn fills the attic window behind him. Paper moons sway above his head though there is no wind. Creeping dread.
 
 @IRIUS
-This coast lost some days, once, generations ago. No one could agree what had happened in them, or who was dead. They called it the Warp.
+This coast lost some days, once, generations ago. No one could agree who was dead. They called it the Warp. They say a brass giant had walked here.
 
 ## 18. INT. BACK ROOM OF A TAVERN. NIGHT
 
@@ -1532,14 +1562,17 @@ Is this the noise?
 
 Linneve stops rocking.
 
-[Medium shot, 12s] She comes closer, the way one approaches a strange dog. The old elf in the brown coat has been sitting there from the start.
+[Medium shot, 10s] She comes closer, the way one approaches a strange dog. The old elf in the brown coat has been sitting there from the start.
 > Medium shot, static camera. {LINNEVE} bends toward the open hand of {VAELION_PROFESSEUR}, who has been sitting unseen in the blackest corner. A tiny cold blue glow lights both faces from below. She is afraid and drawn in. Shadows swallow the room.
 
 @LINNEVE
 You hear it too?
 
 @VAELION
-Not a thing. Fifty years I’ve studied it. What is it like?
+Not a thing. The Dwemer ran their machines with this stone. Fifty years I’ve studied it. What is it like?
+
+[Close-up, 8s] No one has ever asked her that. She looks for the exact words.
+> Close-up, static camera. {LINNEVE} searches for words, eyes on a tiny blue glow below her chin, one hand still pressed against her temple. Cold light trembles on her tired face, blackness and drifting lamp smoke behind her.
 
 @LINNEVE
 Low. Like someone singing with their mouth shut. They all say I’m mad.
@@ -1639,8 +1672,11 @@ The moons shape our children. The old ones know what was born in those two years
 [Wide shot, 6s] Later. Embers. Everyone is asleep but Dro’zhan, who sits against the milestone among the bones. All at once his ears turn toward the ground.
 > Wide shot, static camera. A dead campfire, sleeping shapes under frosted blankets. {DROZHAN} sits awake alone among animal bones against an ancient milestone, his ears suddenly turning toward the ground. Red and blue moonlight, creeping mist, complete silence.
 
-[Extreme close-up, 9s] He presses an ear to the frozen earth. Far below, three notes: low, high, middle. Silence. The same three again. The small bones tremble around his head.
+[Extreme close-up, 9s] He presses an ear to the frozen earth. Far below, three notes: low, high, middle. Silence. The same three again. It is the tune of his lullaby, and it is coming from the ruin. The small bones tremble around his head.
 > Extreme close-up at ground level, static camera. The feline face of a cat-man lies pressed to frozen earth, one amber eye wide open. Around his head small bones and grains of frost begin to tremble by themselves. Faint red moonlight, horror and recognition.
+
+@DRO’ZHAN (whispering)
+Who’s singing down there?
 
 [Close-up, very slow push in, 9s] He sits up. His lips move on their own, on the same three notes.
 > Close-up, very slow push in. {DROZHAN} sits up in the dark and barely sings, as if the words were being pulled out of him, then looks toward his sleeping sister, a grey shape under a blanket. Cold moonlight, breath in the air.
@@ -1679,11 +1715,11 @@ Crowbars. Fire. The elves were at this for days.
 @ORIANE (off-screen)
 They got it open once. It closed again.
 
-[Lateral tracking shot, 9s] The walls begin to sing. Three notes. Silence. Three notes. Water shivers on the metal. Oriane walks with her palm against the wall, then takes it away. It is warm as skin.
+[Lateral tracking shot, 9s] The metal walls begin to sing, by themselves. Three notes. Silence. Three notes. Water shivers on the metal. Oriane walks with her palm against the wall, then takes it away. It is warm as skin.
 > Slow lateral tracking shot. {ORIANE} walks along a curved brass wall with her scarred palm against it, then pulls away as if she had touched living skin. Beads of water shiver on the vibrating metal. Amber lamp glow, thick shadows.
 
 @ORIANE
-This isn’t a door. Well, it is, but it’s listening. It says something and it waits.
+This isn’t a door. Well, it is, but it’s listening. It sings, and it waits for us to answer.
 
 [Medium close-up, 10s] Oriane counts the bars, very fast. Behind her Dro’zhan has already taken the mallet. He is not looking at the bars. He looks afraid.
 > Medium close-up, static camera. {ORIANE} counts on her fingers before five metal bars, thinking aloud, feverish. Behind her, slightly out of focus, {DROZHAN} lifts a mallet on a rusted chain, his face grave, eyes far away. Amber light, steam.
@@ -1736,11 +1772,14 @@ Iszara picks up the jacket and takes it with her.
 
 ## 21. INT. THE CENTURION’S GALLERY. DAY
 
-[Wide shot, slow dolly in, 9s] A metal gallery as high as a temple. In a niche stands a brass soldier twice the height of a man, motionless, a thread of steam at its helmet. On the wall, the same five bars and the same mallet as at the entrance. Bodies on the floor, all facing the same way. At the far end, one small door.
+[Wide shot, slow dolly in, 9s] A metal gallery as high as a temple. In a niche stands a machine in the shape of a soldier, made of brass, twice the height of a man. It is motionless, a thread of steam at its helmet. On the wall, the same five bars and the same mallet as at the entrance. Bodies on the floor, all facing the same way. At the far end, one small door.
 > Epic wide shot, slow dolly forward. {GALERIE_AIRAIN}. In one niche stands {CENTURION}, asleep, a thread of steam at its helmet. Five metal chime bars hang on the wall nearby. Several dark bodies lie scattered on the floor. Oppressive heat and silence.
 
 [Low angle, slow tilt up, 5s] The brass soldier’s fists, as big as anvils. Old blood has dried between the rivets, with hair caught in it.
 > Low angle close-up, slow tilt up. The anvil-sized brass fist of a dormant mechanical soldier hangs at its side, dark dried blood caked between the rivets, a few strands of hair stuck to the metal. Amber light, a slow drop of condensation.
+
+@ORIANE (off-screen, whispering)
+A Dwemer guard. A machine. It’s still working.
 
 [Medium shot, 10s] Iszara kneels by the first dead man. He has been here for days. She opens his hand, touches his crook.
 > Medium shot, static camera. {ISZARA} kneels beside {BERGER_MORT} and gently opens one stiff hand. Behind her, a lantern glow and drifting steam. Farther off, other still shapes on the floor. Heat haze, amber light, funeral silence.
@@ -1804,7 +1843,7 @@ Someone built a boat inside a mountain.
 > Slow lateral close-up along an ancient workbench: tools laid in order, a cup with dried dregs, then on the floor a pair of boots standing upright, a leather apron and shirt collapsed into them, empty, with fine grey dust inside. Lantern light, horror.
 
 @ORIANE (off-screen)
-He was standing there. He’d just put down his cup.
+This is how they vanished. He was standing there. He’d just put down his cup.
 
 [Medium close-up, 10s] Oriane crouches under the hull. She reads an engraved line through the magnifying glass, her lips moving. She corrects herself, and corrects herself again.
 > Medium close-up, static camera. {ORIANE} crouches beneath the ribs of a metal hull, reading harsh engraved symbols through a copper magnifying glass, her lips moving. Lantern light and oily golden reflections slide over her face. Darkness behind her.
@@ -1925,7 +1964,7 @@ Your mother’s song! Backwards! It comes apart if you play it backwards!
 It’s singing again.
 
 @ORIANE (off-screen)
-In order. It’s singing in order.
+In order. It’s singing in order. It’s putting it back together.
 
 [Close-up at floor level, 8s] A brass finger rolls by itself among the screws. It finds an open hand and screws itself in. The hand closes. Farther off, the helmet turns toward them.
 > Close-up at floor level, static camera. A severed brass finger rolls by itself between scattered machine parts, reaches an open metal hand and screws itself into place. The hand slowly clenches. Behind it a faceless helmet turns. Eerie stop-motion movement, amber gloom.
@@ -2052,7 +2091,7 @@ They’ll come for you now, same as us. Walk with us.
 
 ## 25. EXT. MILESTONE SEVEN. MOONLESS NIGHT
 
-[Wide shot, 8s] The same milestone, the same mountain. There is no moon left. One lantern, seven figures close around it. Far down in the valleys, drums and small fires: the villages are keeping watch.
+[Wide shot, 8s] The same milestone, the same mountain. The red moon has gone dark. One lantern, seven figures close around it. Far down in the valleys, drums and small fires: the villages are keeping watch.
 > Epic wide shot, static camera. {BORNE_SEPT} in absolute darkness. Seven small figures huddle around one lantern. Far below, tiny village bonfires burn in the valleys. In the starry sky a huge perfect circle holds no stars at all. Slow distant drums.
 
 [Low angle, 12s] Irius points at a great empty circle among the stars. S’rifa refuses to look at it.
@@ -2230,17 +2269,17 @@ Keep them on, please. I have a sister who never says when she’s cold.
 @LINNEVE (off-screen)
 That’s the crystal’s song. But it’s huge.
 
-[Close-up, slow push in, 9s] Larethil is listening too. She goes to straighten her gloves. Her fingers find only her bare hands.
+[Close-up, slow push in, 10s] Larethil is listening too. She goes to straighten her gloves. Her fingers find only her bare hands.
 > Close-up, slow push in. {LARETHIL} listens to something far away in the fog, her composure cracking for one second. Her bare hands reach to straighten gloves that are no longer there, and find only skin. Pale light, ringing silence.
 
 @LARETHIL
-My grandmother had a name for it.
+That is a giant, made of brass. It’s learning to walk.
 
 @LINNEVE (off-screen)
-What name?
+Whose giant?
 
 @LARETHIL
-She used to spit after she said it.
+My master’s. The Empire used it once, to break our city.
 
 [Wide shot, 9s] The soldiers close in around them. The fog swallows everything, the yellow scarf last. What remains is the mule, the cart, and the old man, who does not dare pick up his lantern from the mud. It goes out.
 > Wide shot, static camera. {LARETHIL} leads a girl in a yellow scarf away down a muddy road, armoured shapes closing around them until white fog swallows everything. In the foreground a fallen lantern gutters in the mud beside an abandoned cart, then dies.
@@ -2261,17 +2300,17 @@ A knee. Made of brass. How tall?
 @ORIANE
 Taller than the keep at Breakstone.
 
-[Close-up, slow lateral tracking, 10s] On the table: the metal plate, the blue crystal beating like a pulse, then the order signed V. S. Serena’s finger stops on the broken black seal.
+[Close-up, slow lateral tracking, 11s] On the table: the metal plate, the blue crystal beating like a pulse, then the order signed V. S. Serena’s finger stops on the broken black seal.
 > Close-up, slow lateral tracking shot across a dark table. {TABLETTE}, then {FRAGMENT} throbbing like a pulse, then a folded paper with a broken black wax seal. The scarred finger of an old officer stops on the seal. Single candle, deep shadows.
 
 @SERENA (off-screen)
 Tiber Septim owned one. The Numidium. He walked it into Alinor, and the elves surrendered in under an hour. We teach it to cadets as a victory.
 
-[Medium close-up, 9s] Oriane leans over the table. She is shivering. Her robe drips on the flagstones.
+[Medium close-up, 12s] Oriane leans over the table. She is shivering. Her robe drips on the flagstones.
 > Medium close-up, static camera. {ORIANE} leans over a dark table, soaked and shivering, speaking fast and low. A faint blue pulse lights her face from below. Behind her, a black stone wall and a rotting red banner. Rain, distant thunder.
 
 @ORIANE
-One of them is building it again. And this opens something on the red moon. He’s killed a whole fort to get it. We have to be there first.
+One of them is building it again. This crystal opens something on the red moon. He burned a fort to find it. We must get there first.
 
 @SERENA (off-screen)
 How many are you?
@@ -2335,13 +2374,13 @@ Berric. Osla. Fenn. Maude. Tillo. Garan. Ysolde. Hamon. Pell. Rosmunde. Corin.
 @ISZARA (off-screen)
 Maude was deaf. She prayed too loud, that’s how I knew. I wrote it at my kitchen table. I moved the bread to make room.
 
-[Medium close-up, 10s] Serena could let that pass. She closes her hand on the edge of the table.
+[Medium close-up, 11s] Serena could let that pass. She closes her hand on the edge of the table.
 > Medium close-up, slow push in. {SERENA} grips the edge of a table with one scarred hand and defends herself in a hard low voice, though her eyes betray her. One candle beneath her face, eight small idols in the darkness behind. Rain on black glass.
 
 @SERENA
 I sent that order to fifty posts. Two refused. The elves went to those two villages themselves. Ask me how many hearths are lit there now.
 
-[Medium shot, 10s] The two women, with the paper between them. Iszara does not lower her eyes. It is Serena who takes a step back.
+[Medium shot, 11s] The two women, with the paper between them. Iszara does not lower her eyes. It is Serena who takes a step back.
 > Medium two-shot, static camera. {ISZARA} and {SERENA} face each other across a table with one old sheet of paper between them. The older officer slowly takes one step back. A crow taps the dark window behind them. Blue light, one candle burning low.
 
 @ISZARA
@@ -2353,20 +2392,29 @@ Why did you come back here? You were dead. You were free.
 @ISZARA
 You have ships.
 
-[Medium close-up, 10s] Serena almost smiles. Then she sees Oriane’s face and stops.
+[Medium close-up, 11s] Serena almost smiles. Then she sees Oriane’s face and stops.
 > Medium close-up, static camera. {SERENA} stands beside a narrow rain-streaked window, turning a ring of old iron keys in her scarred hand, admitting something she is not proud of. Her deep-red cloak looks black. Crows shift behind the glass. Low candle, cold dusk.
 
 @SERENA
 The bookkeeper wrote me three letters from his cell. If I’d read them out in Council, we’d have had a war by spring. I let him sit.
 
-@ORIANE (off-screen)
+[Close-up, 8s] Oriane has stopped shivering. She says it to the Legate’s face.
+> Close-up, static camera. {ORIANE} lifts her head and speaks quietly and coldly to someone taller, wet hair stuck to her cheeks, anger holding her upright. A candle flame in the lower corner, black stone behind, rain sliding down a dark window.
+
+@ORIANE
 His name was Ammar. He died on a table, in the middle of a sentence.
 
 [Close-up, 10s] Serena puts the list back in the iron box and turns the key. Then she pushes the other keys across the map, as far as a painted lake.
 > Close-up, static camera. A scarred hand closes and locks an iron box, then slowly pushes a ring of heavy rusted keys across an old map until it stops on a faded painted lake. The candle gutters. Leather sleeve, dark red cloak edge, deep shadows.
 
 @SERENA (off-screen)
-There’s a metal hull we dragged out of the lake, and an old fort no one wants. They’re yours. The hull needs a stone to lift it. Customs seized one at Anvil last week. Blue. The size of a skull.
+The Dwemer built a ship that could fly. We dragged the hull out of this lake. It’s yours, and the old fort beside it.
+
+[Medium close-up, 9s] Serena keeps one finger on the keys. She has not finished paying.
+> Medium close-up, static camera. {SERENA} leans over a map with one finger on a ring of rusted keys, speaking low like someone settling a debt. Candle from below, rain light on her scarred chin, a dark niche in the wall behind her.
+
+@SERENA
+It needs a stone to lift it. Customs seized one at Anvil last week. Blue. The size of a skull.
 
 [Medium close-up, slow push in, 9s] Oriane reaches for the keys. Halfway there, her hand stops. She pulls both palms up into her sleeves.
 > Medium close-up, slow push in. {ORIANE} reaches toward iron keys on a map, then freezes as she hears a name, and slowly hides both burned hands inside her sleeves. The color leaves her face. Weak candle, black room, rain light.
@@ -2382,13 +2430,13 @@ She taught me everything.
 
 ## 28. INT. BOATHOUSE ON THE LAKE. DAY
 
-[Wide shot, slow push in, 9s] A rotting boathouse over black water. A huge hull lies on its side like a beached whale, still wrapped in the chains that dragged it up, hung with weed and fish bones. On top, on her hands and knees, a woman is scraping off the mud.
+[Wide shot, slow push in, 9s] A rotting boathouse over black water. The hull of the Dwemer flying ship lies on its side like a beached whale, still wrapped in the chains that dragged it up, hung with weed and fish bones. On top, on her hands and knees, a woman is scraping off the mud.
 > Wide shot, slow push in. {HANGAR_LAC} in dim foggy daylight. The hull lies like a dead whale, wrapped in chains, dripping weeds and fish bones. On top of it, on her hands and knees, {CALARA} scrapes the black mud. Water drips. Fog crawls in.
 
 @CALARA (without turning)
 The door, if you please. It comes off easier wet.
 
-[Medium shot, 10s] She turns. The scraper stays in the air. She climbs down the ladder, walks straight up to Oriane and takes her by the wrists.
+[Medium shot, 12s] She turns. The scraper stays in the air. She climbs down the ladder, walks straight up to Oriane and takes her by the wrists.
 > Medium shot, static camera. {CALARA} grips the wrists of {ORIANE} and turns her scarred palms up toward a weak shaft of light, examining them like a surgeon. The young woman is rigid with hatred. Dripping black hull behind them, fog around their feet.
 
 @CALARA
@@ -2418,7 +2466,7 @@ Oriane.
 @ORIANE
 That one’s alive. The other two.
 
-[Reverse close-up, 9s] Calara looks at the black water at the far end of the boathouse.
+[Reverse close-up, 11s] Calara looks at the black water at the far end of the boathouse.
 > Reverse medium close-up, static camera. {CALARA} looks away toward black lake water and forces herself to speak two names. Her burned forearms hang at her sides, dripping mud. Dim foggy light from one side, rotting planks behind. Heavy silence.
 
 @CALARA
@@ -2427,7 +2475,7 @@ Tiberius. Aude.
 @ORIANE (off-screen)
 I pushed the stone too hard and the vat burst. That’s mine. I told it to every wall in Breakstone. But you allowed the test.
 
-[Close-up, 10s] Oriane has never told this to anyone.
+[Close-up, 11s] Oriane has never told this to anyone.
 > Close-up, static camera. {ORIANE} tells something terrible very quietly, looking through the person in front of her. One tear runs down and she ignores it. Dark boathouse, thin blue light on her cheek, water drops falling slowly behind her.
 
 @ORIANE
@@ -2438,6 +2486,9 @@ Aude went at once. Tiberius took all night. He couldn’t see. He kept asking if
 
 @ORIANE (off-screen)
 In the morning they asked who’d given permission. You said you were in your study. You looked at the floor.
+
+[Close-up, 9s] Her thumb stops. She answers as she must have answered every night since.
+> Close-up, static camera. {CALARA} raises her lined face into a weak shaft of grey light and gives an answer she has rehearsed for months, without believing it any longer. Mud on her cheek, dripping black metal behind her, cold breath.
 
 @CALARA
 They would have shut the school that day. There were forty students. Half of them had nowhere to go.
@@ -2460,16 +2511,16 @@ No one has started on the port side.
 > Medium shot, static camera. Inside the drowned cabin of an old metal ship, {SRIFA} finds a large helm with skeletal finger bones still gripping it. She loosens them one by one, respectfully, and lays them in a cloth. Greenish light through filthy glass, silt, dripping water.
 
 @S’RIFA (quietly)
-Jone and Jode light your road. It’s S’rifa’s turn now.
+The moons light your road, pilot. It’s S’rifa’s turn now.
 
 [Wide shot, 7s] Night. Calara scrapes at one end of the hull, under a lantern. At the other end, as far away as she can get, Oriane has begun to scrape too. Under the mud the metal is the color of honey.
 > Wide shot, static camera. Night in a rotting lakeside boathouse, two small lanterns. At one end of a long muddy metal hull, {CALARA} scrapes. At the far opposite end, {ORIANE} scrapes too, back turned. Under the black mud, honey-colored metal gleams. Fog, deep shadows.
 
-[Medium shot, 10s] Irius has spread a map on a barrel. Next to him Cassian is sharpening his knife, in no hurry.
+[Medium shot, 12s] Irius has spread a map on a barrel. Next to him Cassian is sharpening his knife, in no hurry.
 > Medium two-shot, static camera. {IRIUS} leans over a map on a barrel under a weak oil lamp and points at one spot. Beside him, {CASSIAN} sharpens a knife slowly, listening with kindness. Darkness all around them, black lake water glinting behind.
 
 @IRIUS
-We can’t move it. Well, we can, by night, with twenty oxen. To the old bastion, here, on the north shore. You fetch the stone from Anvil. No one else knows the place.
+We can’t move it. Well, we can, by night, with twenty oxen. To the old bastion, on the north shore. You fetch the stone. No one else knows the place.
 
 [Medium close-up, 9s] Cassian tests the edge on his thumb. Then he asks what he has been wanting to ask since they arrived.
 > Medium close-up, static camera. {CASSIAN} tests a blade on his thumb, hesitates, then asks a question, trying to sound as if it does not matter. Weak oil lamp on his tired face, fog and black water behind him, a chain creaking.
@@ -2517,7 +2568,7 @@ Tell me what you hear. Take your time.
 @LINNEVE (off-screen)
 Your stone’s note. Only it’s... it’s in my teeth. Somebody’s singing it wrong.
 
-[Epic wide shot, low angle, 10s] From behind the cliff comes a brass ankle as wide as a tower. It steps into the sea and the water splits. Torn scaffolding and chains still hang from the leg. The groan of it is so low that the sand begins to run.
+[Epic wide shot, low angle, 10s] The brass giant is finished, and it is walking. From behind the cliff comes one ankle, as wide as a tower. It steps into the sea and the water splits. Torn scaffolding and chains still hang from the leg. The groan of it is so low that the sand begins to run.
 > Epic low-angle wide shot, static camera. {NUMIDIUM}, only one gigantic brass foot and ankle visible, wide as a tower, stepping past a white cliff into the black sea. Torn scaffolding and chains hang from it. Waves split, steam bursts, sand slides. Moonless night.
 
 [Slow tilt up, 8s] The camera climbs the leg. Hundreds of seabirds circle it and not one of them cries. Above the knee there is only fog.
@@ -2526,19 +2577,22 @@ Your stone’s note. Only it’s... it’s in my teeth. Somebody’s singing it 
 [Medium close-up, 6s] Higher up the beach Nirya covers her ears, one hand of flesh and one of wood. Blood runs down under the hand of flesh.
 > Medium close-up, static camera. {NIRYA} stands alone on a dark beach, pressing her real hand and her wooden hand over her ears, eyes shut in pain. A thin line of blood runs down her wrist. Wind, black fog behind, faint light.
 
-[Medium close-up, low angle, 10s] Linneve cannot take her eyes off the leg. Vaelion is watching her.
+[Medium close-up, low angle, 11s] Linneve cannot take her eyes off the leg. Vaelion is watching her.
 > Medium two-shot, low angle, static camera. {LINNEVE_ELEVE} stares up at something gigantic off screen, terrified. {VAELION} beside her watches her face instead, like a teacher waiting. A huge dark shape moves slowly across the fog behind them. Lantern light from below.
 
 @VAELION
-The last time it walked, it came for us. We still count that hour aloud at funerals.
+The Empire’s giant. The last time it walked, it came for us. We still count that hour aloud at funerals.
 
 @LINNEVE
 Then why would you build it again?
 
+[Close-up, 9s] It is the question he hoped she would ask. He answers her as he would a colleague.
+> Close-up, low angle, static camera. {VAELION} answers a hard question softly, his long face lit from below by a lantern, sea wind pulling at his white hair. Behind him a mountainous dark shape crosses the fog without a sound.
+
 @VAELION
 Because where it walks, what happened is no longer certain. Nothing else in the world can do that.
 
-[Medium shot, 9s] The water comes back, black, up to their knees. She steps away from him.
+[Medium shot, 10s] The water comes back, black, up to their knees. She steps away from him.
 > Medium shot, static camera. {LINNEVE_ELEVE} steps back on a black beach as dark water rushes in around her knees. At the edge of the frame, the hem of a long ivory robe floats in the foam. Lantern light on the water, fog, immense shadow passing.
 
 @LINNEVE
@@ -2599,11 +2653,11 @@ Every step.
 @ISZARA (off-screen)
 Good. Then it’s still yours.
 
-[Medium shot, 10s] A long table outside, under lanterns. Dalia sticks a knife in a loaf and shoves it toward Iszara. She has not touched her own bowl.
+[Medium shot, 12s] A long table outside, under lanterns. Dalia sticks a knife in a loaf and shoves it toward Iszara. She has not touched her own bowl.
 > Medium two-shot, static camera. {DALIA} stabs a knife into a loaf and pushes it across an outdoor table to {ISZARA}, then nods toward a dark warehouse guarded by one torch. Dirty lanterns, red dusk fading, black masts, tired soldiers’ faces.
 
 @DALIA
-Eat. Thank you. Your stone’s in there till the Legate brings the order, tomorrow morning. Three men have asked me to take them off that door. They say it hums.
+Eat. Thank you. The stone to lift your ship’s in there. The Legate comes in the morning. Three men have asked to come off that door. They say it hums.
 
 [Medium close-up, 10s] Night has fallen. Dro’zhan is telling Nilo about the escape. The lantern throws the shadow of his hands across the whole wall.
 > Medium two-shot, static camera. {DROZHAN_ENTAILLE} tells a story with raised clawed hands, casting a monstrous shadow on the stone wall behind. {NILO} listens, his soup forgotten. One swinging lantern, black harbor night behind them, faces half in darkness.
@@ -2625,7 +2679,7 @@ Nearly.
 @LARETHIL
 Good evening, Captain. Leave the knife where it is, please.
 
-[Close-up, 9s] Cassian’s hand leaves the knife. A white glove holds out a yellow scarf, folded into a perfect square.
+[Close-up, 9s] Cassian’s hand leaves the knife. A white glove, brand-new, the leather still stiff, holds out a yellow scarf folded into a perfect square.
 > Close-up, static camera. The rough hand of a soldier leaves the handle of a knife. A white-gloved hand holds out {ECHARPE_JAUNE}, folded into a perfect square, the only color in the dark. His fingers stop just before touching it. Dripping, shadows.
 
 @LARETHIL (off-screen)
@@ -2643,6 +2697,9 @@ Soup, at noon. She asked for more.
 @CASSIAN
 I could open your neck, right here.
 
+[Extreme close-up, 8s] Her bare throat, between the hair and the gold. The pulse in it is slow and even.
+> Extreme close-up, static camera. The pale bare throat of an elf woman above the rim of golden armour, a calm slow pulse beating under the skin. Cold blue light from one side, black hanging nets behind, a drop of blood falling out of focus.
+
 @LARETHIL (off-screen)
 You could. If I’m not aboard when the tide turns, no one has orders to bring her supper.
 
@@ -2652,7 +2709,10 @@ You could. If I’m not aboard when the tide turns, no one has orders to bring h
 @LARETHIL
 Your friends have been given a place to build. Where, please?
 
-@CASSIAN (off-screen)
+[Medium close-up, 11s] Cassian turns his head toward the far lanterns.
+> Medium close-up, static camera. {CASSIAN} looks over his shoulder at faint warm lights far behind him, a yellow scarf crushed in his hand, speaking as if pleading for time. Black nets close around him, blue darkness, shame on his tired face.
+
+@CASSIAN
 They made room for me at that table. They’ve never asked me what I did before.
 
 @LARETHIL
@@ -2676,7 +2736,10 @@ If it stays on the ground, does anyone have to die?
 @LARETHIL
 Not by my hand. And she goes home to you. You have my word.
 
-@CASSIAN (off-screen)
+[Close-up, 7s] Cassian needs more than that.
+> Close-up, static camera. {CASSIAN} searches the face of someone in front of him for a lie, eyes red, jaw trembling, a yellow scarf held against his throat. Faint blue light, darkness and hanging nets, a slow drip nearby.
+
+@CASSIAN
 What’s that worth?
 
 @LARETHIL
@@ -2714,7 +2777,7 @@ People of Anvil, my name is Vaelion Sul.
 @VAELION (voice-over)
 There is a stone in your harbor that belongs to me. Give it back, and no one will die this morning.
 
-[Medium shot, 7s] A militiaman, hardly more than a child, watches the fish speak. He leans his pike against the wall, very gently, and backs away.
+[Medium shot, 10s] A militiaman, hardly more than a child, watches the fish speak. He leans his pike against the wall, very gently, and backs away.
 > Medium shot, static camera. A very young frightened militiaman in rotting leather stares down at a tub of water, then slowly leans his long pike against a stone wall and steps back, lips moving in prayer. Red dawn, fog around his boots.
 
 @VAELION (voice-over)
@@ -2722,13 +2785,25 @@ The sky does not wait for empires.
 
 The fish drop back into their tubs, dead.
 
-[Medium close-up, slow push in, 10s] Oriane has stopped breathing. She takes the magnifying glass with the ivory handle out of her pocket.
+@DALIA (off-screen)
+Where is he?
+
+@ORIANE (off-screen)
+On one of those ships. It’s a spell. He’s speaking through the water.
+
+[Medium close-up, slow push in, 12s] Oriane has stopped breathing. She takes the magnifying glass with the ivory handle out of her pocket.
 > Medium close-up, slow push in. {ORIANE} stands frozen in red dawn fog, then draws {LOUPE} from her pocket and stares at it in her open palm as if it were a severed finger. Horror slowly fills her face. Dark masts behind.
 
 @ORIANE
-I know that voice. The old man in the archives, at Wayrest. It’s him. He taught me to read the door.
+I know that voice. The old man in the archives, at Wayrest.
 
-[Medium close-up, 10s] She holds the glass out over the water, ready to let go. Iszara takes her by the wrist.
+@ISZARA (off-screen)
+The one who lent you that.
+
+@ORIANE
+He taught me to read the door. I should have told you.
+
+[Medium close-up, 11s] She holds the glass out over the water, ready to let go. Iszara takes her by the wrist.
 > Medium two-shot, static camera. {ORIANE} holds a copper magnifying glass over black harbor water, about to let it fall. {ISZARA} beside her closes a hand around her wrist and stops her, calm. Red fog, pale sails far behind them, dead fish floating below.
 
 @ORIANE
@@ -2743,7 +2818,7 @@ Yes.
 @ISZARA
 Then keep it.
 
-[Medium shot, 10s] Townspeople have gathered outside the warehouse. An old fisherman speaks for them, his cap in his hand. Dalia is alone in front of the door.
+[Medium shot, 12s] Townspeople have gathered outside the warehouse. An old fisherman speaks for them, his cap in his hand. Dalia is alone in front of the door.
 > Medium shot, static camera. {DALIA} stands alone before a heavy warehouse door, one hand on her sword. Facing her, the dark silhouettes of a dozen villagers led by an old bareheaded fisherman with raised open hands. Blue light leaks under the door. Red fog.
 
 @OLD FISHERMAN
@@ -2763,14 +2838,17 @@ They asked me politely too, once. I gave them what they wanted.
 
 She says no more than that. The old man looks at her face for a while. He puts his cap back on.
 
-[Medium shot, 10s] Dalia picks up the pike and gives it back to the young militiaman. She closes his fingers around it herself.
+[Medium shot, 11s] Dalia picks up the pike and gives it back to the young militiaman. She closes his fingers around it herself.
 > Medium two-shot, static camera. {DALIA} pushes a long pike back into the hands of a trembling young militiaman and firmly closes his fingers around the shaft with her own. Red dawn fog, torch smoke, silhouettes running behind them.
 
 @DALIA
 Hold that. Sharp end to the sea. Quintus! Old folk and children to the net hall, then straight back to me. By the Nine, move! Thank you!
 
+[Close-up, 8s] The boy grips the pike. The treaty has struck Talos from the list of the gods. He looks around before he whispers it.
+> Close-up, static camera. A very young frightened militiaman grips the shaft of a pike with both hands and whispers something forbidden, glancing sideways. Red dawn light on his wet face, fog behind him, torch smoke drifting past.
+
 @MILITIAMAN (quietly)
-Eight, Sergeant. We’re only allowed eight.
+Eight, Sergeant. They took Talos away. We’re only allowed eight.
 
 @DALIA
 Not today.
@@ -2875,11 +2953,11 @@ That’s it. They’re out of reach.
 @ORIANE
 Out of ours.
 
-[Close-up, 10s] Oriane opens the lead case. The blue light goes straight through her hands and shows the bones. She is shaking.
+[Close-up, 12s] Oriane opens the lead case. The blue light goes straight through her hands and shows the bones. She is shaking.
 > Close-up, static camera. In the shaking scarred hands of {ORIANE}, a lead case opens and {FRAGMENT} blazes. The blue light shines through her flesh and shows the bones of her fingers. Rain hangs trembling above her palms. Black storm behind.
 
 @ORIANE
-They’re the same stone. If this one sings, the big one has to answer.
+They’re the same stone. If this one sings, the big one answers. Loud enough to shake the nails out of that boat.
 
 @CASSIAN (off-screen)
 And you can make it stop?
@@ -2905,7 +2983,7 @@ There were nine of them.
 @CASSIAN (off-screen)
 Don’t. I counted mine, the first year. It doesn’t bring the number down.
 
-[Medium shot, 10s] S’rifa looks at the water and steps back. Her hand is on her belly.
+[Medium shot, 11s] S’rifa looks at the water and steps back. Her hand is on her belly.
 > Medium two-shot, static camera. On a rain-lashed pier, {SRIFA} steps back from the edge, one hand pressed to her belly, then snatches it away. {ORIANE} stares at her without understanding. Dark waves crash behind them, lightning, cold blue light.
 
 @ORIANE
@@ -3014,34 +3092,43 @@ The giant. He isn’t building it any more. It’s walking.
 @ISZARA (off-screen)
 And he walked it past us while we were putting out fires.
 
-[Medium shot, 10s] From under her breastplate Serena takes a bundle of letters, still dry. She has read them more than once.
+[Medium shot, 11s] From under her breastplate Serena takes a bundle of letters, still dry. She has read them more than once.
 > Medium shot, static camera. {SERENA} draws a bundle of letters from beneath her steel cuirass and unties the string, uneasy for the first time. Behind her in the candle smoke, a hooded priest stops sewing and listens. Cold blue light from stained glass.
 
 @SERENA
 Nine villages have written since the dark nights. This one’s a priest of Arkay. He buried the miller on Morndas. The miller helped carry the coffin.
 
-@DRO’ZHAN (off-screen, whispering)
+[Medium close-up, 8s] Dro’zhan has not moved from the wall, because of the child. One claw has closed on the lead case.
+> Medium close-up, static camera. {DROZHAN_ENTAILLE} sits against a stone wall with a small sleeping boy on his chest, whispering a frightened question to someone standing over him. Candlelight low on his fur, white shrouds blurred in the darkness behind.
+
+@DRO’ZHAN (whispering)
 So is he alive or dead?
 
 @SERENA
 That’s what he’s asking me.
 
-[Close-up, high angle, 10s] A map spread over a tombstone. Serena sets down nine coins, one for each village. They make a straight line from the sea to a river.
+[Close-up, high angle, 11s] A map spread over a tombstone. Serena sets down nine coins, one for each village. They make a straight line from the sea to a river.
 > Close-up from above, static camera. On an old map spread over a carved tombstone, a scarred hand places nine worn silver coins one after another. They form a perfectly straight line from the sea to a river. Candlelight, dark stone, silent dread.
 
 @SERENA (off-screen)
-The priests have a word for it. A Dragon Break. Time itself loses count of what happened.
+The priests call it a Dragon Break. A thing happens two ways, and both are true.
+
+@ORIANE (off-screen)
+The giant does that, wherever it walks.
 
 @ISZARA (off-screen)
-That’s his road.
+Then that’s its road.
 
-[Medium close-up, 10s] Serena gives her orders in a low voice, because of the child.
+[Medium close-up, 12s] Serena gives her orders in a low voice, because of the child.
 > Medium close-up, static camera. {SERENA} gives orders in a low voice, looking from one person to the next, then her hard eyes fall on a sleeping child off screen and she hesitates. Candles, shrouded bodies behind her, stormlight on wet steel.
 
 @SERENA
-Dalia takes the stone to the bastion tonight, under canvas, by the high road. You take the river road, with Quintus ahead of you. I need to know where that thing is standing.
+Dalia takes the stone to the bastion tonight, under canvas. You take the river road, with Quintus ahead of you. I need to know where that giant is standing.
 
-@DRO’ZHAN (off-screen, whispering)
+[Close-up, 6s] Dro’zhan, over the sleeping child’s hair.
+> Close-up, static camera. {DROZHAN_ENTAILLE} whispers over the dark curls of a sleeping child, amber eyes wide and serious in the candlelight. Cold stone behind him, smoke drifting, thunder light flickering faintly through stained glass.
+
+@DRO’ZHAN (whispering)
 And if it isn’t standing?
 
 Serena has no answer. She takes off her soaked cloak, turns it to the dry side and lays it over Nilo.
@@ -3060,14 +3147,14 @@ You spoke too long through the water.
 @VAELION (off-screen)
 I wanted them to have the choice.
 
-[Medium wide shot, 10s] Vaelion sits under the golden ribs of the hold as if at the bottom of a cage. Larethil stands in front of him, wet through, her hands behind her back.
+[Medium wide shot, 12s] Vaelion sits under the golden ribs of the hold as if at the bottom of a cage. Larethil stands in front of him, wet through, her hands behind her back.
 > Medium wide shot, static camera. {CALE_OISEAU} at night. {VAELION} sits slumped at its center like an old bird in a cage. {LARETHIL} stands before him, rain-soaked, at attention, hands behind her back. Lantern swinging, shadows of ribs moving across them.
 
 @LARETHIL
 We don’t have the stone. I have no excuse to offer.
 
 @VAELION
-Nine drowned, I’m told. Did you know their names?
+Nine drowned. Did you know their names?
 
 @LARETHIL
 Seven of them.
@@ -3075,14 +3162,17 @@ Seven of them.
 @VAELION
 Find out the other two. Then come and sit down.
 
-[Medium close-up, 10s] Larethil does not sit.
+[Medium close-up, 12s] Larethil does not sit.
 > Medium close-up, static camera. {LARETHIL} remains standing, water dripping from her golden armor, and asks a practical question. The shadow of a rib-like beam moves back and forth across her face with the swell. Cold white lantern, darkness behind.
 
 @LARETHIL
 Without the stone, this ship can’t leave the sea.
 
 @VAELION (off-screen)
-My pupils and I will lift it. Give me twenty-five days to mend. Then the moon goes dark, three nights, and he can walk without stopping.
+My pupils and I will lift it. I need twenty-five days. Then the moon goes dark, and nothing stops the giant.
+
+[Close-up, 7s] She asks it like an order she has not heard properly.
+> Close-up, static camera. {LARETHIL} asks a short question with a soldier’s calm, but her eyes narrow. Water runs from her pale hair down the golden collar. A swinging lantern throws the shadow of a rib across her face.
 
 @LARETHIL
 Walk where?
@@ -3111,22 +3201,28 @@ In Alinor they say you will win us the war.
 @VAELION (off-screen)
 I let them say it. It paid for the brass.
 
+[Close-up, 9s] She lowers her eyes to him. It is the first time she has asked him for anything.
+> Close-up, slow push in. {LARETHIL} lowers her gaze and speaks with great difficulty, every word correct, her jaw tight with shame. Rainwater on her cheek like sweat, golden ribs and darkness behind, cold white lantern light swaying.
+
 @LARETHIL
 This week I said please to a man whose child I had taken. I would like to know what for.
 
-[Close-up, very slow push in, 10s] Vaelion nods slowly, as he would for a good answer. He tells her.
+[Close-up, very slow push in, 11s] Vaelion nods slowly, as he would for a good answer. He tells her.
 > Close-up, very slow push in. {VAELION} nods slowly, accepting a fair point, then explains something immense in a soft patient voice. Salt cracks at the corner of his mouth and bleeds a little. White lantern light, absolute darkness around, disturbing tenderness.
 
 @VAELION
-There is a machine up there that keeps the world the way it is told. I will tell it about a boy who died of fever. He would have been Tiber Septim.
+There is an engine on the moon that keeps the world as it is told. I will tell it Tiber Septim died of fever, as a boy.
+
+[Extreme close-up, 7s] The salt on his lip has cracked. He smiles a little.
+> Extreme close-up, static camera. The cracked salt-crusted mouth and pale wet eyes of a very old elf who is almost smiling at something only he can see. A bead of blood on the lip. White lantern light, blackness all around.
 
 @LARETHIL (off-screen)
 And then?
 
 @VAELION
-No Empire. No war. Sixty children in a classroom.
+He never founds the Empire. No war. Sixty children in a classroom.
 
-[Medium close-up, 10s] Larethil sits down without noticing that she has.
+[Medium close-up, 11s] Larethil sits down without noticing that she has.
 > Medium close-up, static camera. {LARETHIL} slowly sits down on a bench without noticing it, her perfect posture gone for one moment, trying to understand what she has just heard. Lantern swinging, shadows sliding over her golden armor, black porthole behind her.
 
 @LARETHIL
@@ -3149,7 +3245,7 @@ My father was in the Legion. If there’s no Empire, there’s no Legion. So who
 @VAELION
 You should be asleep.
 
-[Close-up, 8s] Larethil pulls at a glove that was already straight. There is a tiny brown stain on one fingertip.
+[Close-up, 9s] Larethil pulls at a glove that was already straight. There is a tiny brown stain on one fingertip.
 > Close-up, static camera. The hands of {LARETHIL} pull and smooth a white glove that already fits perfectly. On one fingertip, a tiny brown stain that will not come off. The fingers stop on it. Cold swinging light, golden armor blurred behind.
 
 @LARETHIL (off-screen)
@@ -3172,16 +3268,16 @@ Go to sleep, please.
 [Wide shot, 8s] Rain on a river in flood. An old stone bridge, a crooked inn. Beside the road are two fresh graves with the same name on both markers. A rider goes past without seeing them.
 > Wide shot, static camera. {AUBERGE_PONT}, night, heavy rain, faint orange windows. In the foreground, two fresh graves side by side with identical wooden markers. A lone rider on an exhausted horse passes them on the muddy road. Mist, dead trees, crows.
 
-[Medium shot, 10s] Quintus shoulders the door open, grey with mud. There is blood on his gloves, not his. He is holding a satchel against his chest. Iszara gets up from the table.
+[Medium shot, 12s] Quintus shoulders the door open, grey with mud. There is blood on his gloves, not his. He is holding a satchel against his chest. Iszara gets up from the table.
 > Medium two-shot, static camera. {QUINTUS} staggers into a smoky low tavern, caked in mud, dried blood on his gloves, clutching a closed leather satchel. {ISZARA} rises from a table to meet him, both her forearms bandaged. Weak firelight, rain behind the open door.
 
 @QUINTUS
-A letter, Sergeant. From one of the Legate’s scouts. He’d ridden two days with an arrow in his back. He made me swear I’d put it in your hand.
+A letter, Sergeant. From one of the Legate’s scouts. He’d ridden two days with an arrow in his back. He made me swear to give it to you.
 
 @ISZARA
 Where is he?
 
-[Medium close-up, 9s] Quintus tries to take his gloves off. The blood has stuck them to his fingers.
+[Medium close-up, 12s] Quintus tries to take his gloves off. The blood has stuck them to his fingers.
 > Medium close-up, static camera. {QUINTUS} tries to pull off gloves stiff with dried blood, his freckled face exhausted, rain running from his hair. He avoids looking at them while he speaks. Firelight on one side, black open doorway and rain behind him.
 
 @QUINTUS
@@ -3192,7 +3288,7 @@ Those will do. Sit down. Eat. We’ll read it after.
 
 At the dark end of the table Cassian is looking at the satchel. His hand lies flat on his jacket.
 
-[Medium close-up, 10s] Later. A game of cards by one candle. Dro’zhan gives Quintus his cards back one at a time.
+[Medium close-up, 12s] Later. A game of cards by one candle. Dro’zhan gives Quintus his cards back one at a time.
 > Medium two-shot, static camera. By one candle, {DROZHAN_ENTAILLE} hands greasy playing cards back one at a time to {QUINTUS}, who blushes, caught. Coins and soup bowls between them. Deep darkness beyond the table, the fire almost dead, rare warmth.
 
 @DRO’ZHAN
@@ -3213,7 +3309,7 @@ They caught him.
 [Wide shot, 8s] Outside. In the middle of the bridge a woman is pulling a handcart with two children beside her. One wheel is wedged between the stones. She has not looked up yet.
 > Wide shot, static camera. In the middle of an old stone bridge at night, {FAMILLE_PONT}. One wheel is stuck between the stones and the mother pulls desperately, not looking up. Behind them, something vast and dark stands in the mist. Rain, one lantern.
 
-[Epic wide shot, low angle, 10s] Beside the bridge, the river is boiling. Dead eels turn in the foam. A brass foot as big as the inn. The leg goes straight up into the mist, and high above a knee is beginning to bend.
+[Epic wide shot, low angle, 10s] Beside the bridge, the river is boiling. Dead eels turn in the foam. The giant is standing here: a brass foot as big as the inn. The leg goes straight up into the mist, and high above a knee is beginning to bend.
 > Epic low-angle wide shot. {NUMIDIUM}, only one colossal brass foot visible, as big as a house, in a boiling river full of dead eels, beside a tiny stone bridge. The leg rises into mist where a huge knee slowly begins to bend. Night, steam.
 
 [Extreme low angle, 8s] The clouds open on half of the red moon. Its light runs down the metal like blood. The knee stops dead. The grinding stops. There is no sound left but the water.
@@ -3279,8 +3375,8 @@ Let it go! Give me your hand!
 @DRO’ZHAN
 That’s four septims you owe me.
 
-@QUINTUS
-Four? Deal again.
+@S’RIFA (off-screen)
+Pay him. If that wheel had stuck, you’d be at the bottom of the river.
 
 [Wide shot, slow lateral tracking, blue light, 10s] The riverbank. Iszara and Cassian wade through black water with one lantern. They turn over planks, sacks, an empty cloak.
 > Wide shot, slow lateral tracking, cold blue light only. {ISZARA} and {CASSIAN} wade through black reeds with one lantern, turning over planks and floating sacks. She lifts an empty cloak from the water and lets it drop. Broken bridge behind them, rain, despair.
@@ -3319,7 +3415,7 @@ Hours ago. So did Cassian. Shut the door.
 
 No music. The ash settles in the hearth. Somewhere, a drip.
 
-[Wide shot, 10s] Grey light. Dro’zhan, Oriane and S’rifa are eating last night’s bread among the cards. The door opens. Iszara stands there, soaked, a boot in her hand. Cassian is behind her.
+[Wide shot, 12s] Grey light. Dro’zhan, Oriane and S’rifa are eating last night’s bread among the cards. The door opens. Iszara stands there, soaked, a boot in her hand. Cassian is behind her.
 > Wide shot, static camera. Dead grey morning in a low tavern room, cards and burnt candles on a table. The door opens and {ISZARA} stands there, soaked, blue with cold, holding one wet boot. {CASSIAN} behind her in the fog, equally wet. Silence.
 
 @ISZARA
@@ -3346,7 +3442,7 @@ Is there any bread? I know, Dro’zhan. Four septims.
 @ORIANE (off-screen)
 Iszara. The letter. Did he give it to you?
 
-[Close-up, 10s] Iszara takes the letter from inside her tunic. It is the only dry thing on her. She opens it and reads aloud.
+[Close-up, 11s] Iszara takes the letter from inside her tunic. It is the only dry thing on her. She opens it and reads aloud.
 > Close-up, static camera. The bandaged hands of {ISZARA} unfold {LETTRE_ECLAIREUR}. She reads aloud, slowly, water dripping from her hair beside the page. Her voice slows as she reaches the last line. Grey window light, dark blurred room.
 
 @ISZARA
@@ -3363,13 +3459,16 @@ Why are you all looking at me?
 
 Iszara shuts the letter between her two hands and holds it there.
 
-[Medium close-up, slow push in, 10s] Oriane looks at the letter, then at the cards on the table. For once she speaks slowly.
+[Medium close-up, slow push in, 12s] Oriane looks at the letter, then at the cards on the table. For once she speaks slowly.
 > Medium close-up, slow push in. {ORIANE} looks from a folded letter to playing cards on a tavern table, working something out, then speaks slowly, frightened by her own words. Dead grey light on one side of her face, darkness behind her.
 
 @ORIANE
-There were two nights. In yours he gave you the letter, and he drowned. In ours the letter went in the river, and he’s alive.
+The giant did this. There were two nights. In yours he gave you the letter, and he drowned. In ours the letter went in the river, and he’s alive.
 
-@DRO’ZHAN (off-screen)
+[Medium close-up, 9s] Dro’zhan has put his bread down. He looks at the wet woman by the door, then at the dry boy on the stairs.
+> Medium close-up, static camera. {DROZHAN_ENTAILLE} sits rigid at a table of scattered cards and looks from one side of the room to the other, unable to choose what to believe. Dead grey window light, cold hearth, long silence.
+
+@DRO’ZHAN
 Which one’s true?
 
 @ORIANE
@@ -3381,13 +3480,16 @@ Neither, yet. I think it’ll be the one we all tell.
 @ISZARA
 There’s a name in here. Thirty people sleep in that shipyard.
 
+[Close-up, 12s] Oriane puts her burned hand over the letter, on top of Iszara’s.
+> Close-up, static camera. The scarred hand of {ORIANE} closes over a folded letter held in bandaged fingers, then tilt up to her pale face, whispering fast and frightened. Grey morning light, dark tavern room behind her, breath visible.
+
 @ORIANE
 If you read it, even to yourself, your night is the true one. You’ll have your traitor. And you’ll have to go and find Quintus’s body.
 
 @DRO’ZHAN (off-screen)
 A name, or him.
 
-[Medium shot, low angle, 10s] Quintus has not understood all of it. But he has seen the sergeant’s face. He stands up straight.
+[Medium shot, low angle, 12s] Quintus has not understood all of it. But he has seen the sergeant’s face. He stands up straight.
 > Medium shot from below, static camera. {QUINTUS} stands very straight on a dark staircase, pale and frightened, trying to look like a soldier while someone questions him from below. His hand grips the rail as if to be sure of it. Cold grey light.
 
 @ISZARA (off-screen)
@@ -3439,7 +3541,7 @@ No one answers. S’rifa’s hand is on the lining of her jacket. Iszara has see
 @IRIUS
 It’s very simple. Well, no. It’s dreadful. Hold this.
 
-[Medium shot, 10s] The inkwell hangs off the edge of the desk, above the map. Dro’zhan holds the other end of the string, tight.
+[Medium shot, 11s] The inkwell hangs off the edge of the desk, above the map. Dro’zhan holds the other end of the string, tight.
 > Medium two-shot, static camera. A glass inkwell hangs from a string over the edge of a cluttered desk, above a map on the floor. {DROZHAN_ENTAILLE} holds the string taut in one claw while {IRIUS} explains with nervous hands. Red moon in the window behind.
 
 @IRIUS
@@ -3454,11 +3556,14 @@ Let go.
 [Close-up at floor level, 8s] The inkwell smashes on the map. The ink creeps outward. It covers a village, then a river, then the shore of a lake.
 > Close-up at floor level, static camera. A glass inkwell shatters on an old map. Black ink spreads slowly across it, swallowing a painted village, then a river, then the shore of a lake. Red moonlight shines on the wet ink. Silence.
 
-[Medium close-up, 10s] Irius looks at the stain. Dro’zhan winds the string around one claw. He is not joking.
+[Medium close-up, 11s] Irius looks at the stain. Dro’zhan winds the string around one claw. He is not joking.
 > Medium two-shot, static camera. {IRIUS} looks down at spreading ink, his enthusiasm gone. {DROZHAN_ENTAILLE} winds a loose string around one claw and speaks quietly of an old fear. Red light on their faces from the window, bird skulls on the desk, deep shadows.
 
 @DRO’ZHAN
 We had two years of it, once. No moons at all. The Void Nights. My grandmother’s village stopped lighting candles for births. She never told us why.
+
+[Close-up, 7s] Irius does not take his eyes off the stain.
+> Close-up, static camera. {IRIUS} stares downward through scratched spectacles, red moonlight reflected in both lenses, and gives a number he has checked too many times. His ink-stained fingers press against his mouth. Deep shadow, dust falling.
 
 @IRIUS
 This is three nights. In eighteen days. He’ll walk through all three.
@@ -3472,16 +3577,16 @@ That’s us.
 @IRIUS (off-screen)
 That’s us.
 
-[Close-up, high angle, 10s] The Dwemer notebook. Etched in the copper, a column in the heart of the moon, with threads running down to the world. Beside it, a small empty outline. Dro’zhan lays the crystal on it. It fits.
+[Close-up, high angle, 11s] The Dwemer notebook. Etched in the copper, a column in the heart of the moon, with threads running down to the world. Beside it, a small empty outline. Dro’zhan lays the crystal on it. It fits.
 > Close-up from above, static camera. An ancient notebook with copper pages shows an etched drawing of a tall column inside a moon, threads falling toward a world below. A furred hand lays {FRAGMENT} on a small outlined shape beside it. It fits exactly. Blue glow.
 
 @IRIUS (off-screen)
-The Pylon. That’s what holds the string. Put the key in, and the moon pulls, dark or not.
+The Pylon. An engine, inside the moon. That’s what holds the string. Put the key in, and the moon pulls, dark or not.
 
 @DRO’ZHAN (off-screen)
 And the giant stops.
 
-[Medium close-up, 9s] Iszara has not taken her eyes off the little tower. Hammers can be heard down below, under the floor.
+[Medium close-up, 10s] Iszara has not taken her eyes off the little tower. Hammers can be heard down below, under the floor.
 > Medium close-up, static camera. {ISZARA} stares down at a map, planning like a soldier before a siege, her bandaged forearms on the table. Red moonlight on her broken nose and scar, lamp below, black rafters above. Dust falling with distant hammer blows.
 
 @ISZARA
@@ -3493,26 +3598,29 @@ The night before. The white moon crosses the red one. It’s the only night a sh
 @ISZARA
 Seventeen days.
 
-[Close-up, 10s] An old book, bound in cracked skin. Irius turns a page. At the foot of it, a few words. The page after has been cut out, very cleanly. He runs a finger down the edge, and it comes away with a bead of blood.
+[Close-up, 12s] An old book, bound in cracked skin. Irius turns a page. At the foot of it, a few words. The page after has been cut out, very cleanly. He runs a finger down the edge, and it comes away with a bead of blood.
 > Close-up, static camera. The ink-stained fingers of {IRIUS} turn a brittle page, revealing that the next one has been neatly cut out with a blade. One finger slides along the clean cut edge, and comes away with a bead of blood. Red light.
 
 @IRIUS (off-screen)
-“As for the price...” Then nothing. Someone borrowed this book before me. He had a very good knife.
+“As for the price...” Someone borrowed this book before me. He had a very good knife.
 
 @DRO’ZHAN (off-screen)
 So there’s a price.
 
 @IRIUS (off-screen)
-No. Well, yes. Nobody steals a page that says it’s free.
+No. Well, yes. And he didn’t want us to know it.
 
-[Medium shot, 10s] Iszara and Dro’zhan have gone. Oriane has stayed. On her knees, she picks the broken glass off the map, one piece at a time.
+[Medium shot, 12s] Iszara and Dro’zhan have gone. Oriane has stayed. On her knees, she picks the broken glass off the map, one piece at a time.
 > Medium two-shot, static camera. {ORIANE} kneels on an ink-stained map gathering shards of glass, not looking up, while {IRIUS} closes an ancient book on his desk. Her question sounds casual and is not. Red moonlight across the floor between them, lamp dying.
 
 @ORIANE
 What we did at the inn. All telling the same night. Could this machine do that?
 
 @IRIUS
-It’s what it’s for, I think. It keeps the world as it’s told. Only for everyone, and for good.
+I think so. It keeps the world as it’s told. For everyone, for good.
+
+[Close-up, 7s] A sliver of glass has gone into her palm. She does not look at it.
+> Close-up, static camera. The scarred palm of {ORIANE} holds shards of ink-black glass, one of them sunk into the skin, a thin line of blood running through the ink. Her face above is still, waiting for an answer. Red moonlight.
 
 @ORIANE
 Told by whom?
@@ -3537,7 +3645,7 @@ None. Mind your feet. There’s still glass.
 [Close-up, then slow pan, 9s] A soot-black hand rubs out a chalk mark on a wall. Three are left. The camera finds an immense cellar, chains, forge fires, bodies shining with sweat. In the middle, the hull, honey-colored. The hammers beat like drums.
 > Close-up, then slow pan. A soot-black hand wipes away a chalk mark on a stone wall, leaving three. The camera reveals {CALE_BASTION}, forge fires, sparks, sweating silhouettes hauling on chains. Smoke, orange fire against cold blue light.
 
-[Medium shot, 10s] The heart chamber. The big stone shakes in its iron cradle, so hard that the tools creep across the floor by themselves. Calara and Oriane face each other across it.
+[Medium shot, 10s] The heart chamber: the small cabin that holds the blue stone from Anvil, the one that will lift the ship. The stone shakes in its iron cradle, so hard that the tools creep across the floor by themselves. Calara and Oriane face each other across it.
 > Medium shot, static camera. {COEUR} vibrates in a tiny copper-walled cabin, iron tools creeping across the floor around it. On either side, {CALARA} and {ORIANE} face each other, the younger one singing with shaking hands held away. Frost on the pipes, blue light.
 
 @CALARA
@@ -3546,8 +3654,11 @@ Don’t touch it. The last man who touched one that size left the hand behind. S
 @ORIANE
 Worse?
 
+[Close-up, 8s] Calara lays a finger across her own throat to show where the note should sit.
+> Close-up, static camera. {CALARA} touches one scarred finger to her own throat like a strict singing teacher, blue light shaking over her lined face, frost on her eyebrows. Copper walls behind her, breath smoking, tools rattling out of focus.
+
 @CALARA
-Sing it true and it answers you. Sing it false and it loses interest.
+Sing it true and it pulls, and tears the ship apart. Sing it false and it calms down.
 
 [Medium close-up, 10s] Calara shows her. She sings horribly, chin high. The light drops at once. Oriane bites her lip. They come very close to laughing together.
 > Medium two-shot, static camera. {CALARA} sings horribly off key with complete dignity, chin raised. The harsh blue light on both faces suddenly dims to a glow. {ORIANE} bites her lip, fighting a laugh, then remembers and looks away. Frosted copper walls, breath in the cold.
@@ -3560,7 +3671,7 @@ No. I should have begun with it.
 
 Neither of them laughs now.
 
-[Medium shot, 10s] Later, by the forge. S’rifa comes in from the yard with snow on her shoulders. Iszara is sitting across the passage, a leather knife on her knee.
+[Medium shot, 11s] Later, by the forge. S’rifa comes in from the yard with snow on her shoulders. Iszara is sitting across the passage, a leather knife on her knee.
 > Medium two-shot, static camera. {ISZARA} sits blocking a narrow passage beside a dying forge, a short leather knife on her knee. {SRIFA} stops in front of her, snow on her shoulders, holding her jacket closed. Red ember light from below, long shadows, suspicion.
 
 @ISZARA
@@ -3572,7 +3683,7 @@ S’rifa will stand.
 @ISZARA
 Four nights in five you go out. And every time someone says the word traitor, you put your hand on that jacket.
 
-[Reverse close-up, 10s] S’rifa looks at the knife. One word would explain everything. She keeps it to herself.
+[Reverse close-up, 11s] S’rifa looks at the knife. One word would explain everything. She keeps it to herself.
 > Reverse medium close-up, static camera. {SRIFA} stares down at a knife off screen, proud and cornered, about to say something and swallowing it. Snow melts on her grey fur. Red ember glow from below, black scaffolding and chains behind her.
 
 @S’RIFA
@@ -3596,7 +3707,7 @@ Bread.
 @S’RIFA (off-screen)
 S’rifa gets hungry at night. What does the Legion give for that? Twenty years?
 
-[Medium shot, 10s] Dro’zhan is behind his sister. No one heard him come. He steps in front of her, close enough to touch the knife.
+[Medium shot, 11s] Dro’zhan is behind his sister. No one heard him come. He steps in front of her, close enough to touch the knife.
 > Medium two-shot, static camera. {DROZHAN_ENTAILLE} steps out of the darkness in front of his sister and stands almost touching {ISZARA}, no trace of humor, claws half out. She still holds bread crusts in her palm. Red ember light, chains, snow falling through a hatch.
 
 @DRO’ZHAN
@@ -3636,7 +3747,7 @@ Three rivets. She’ll shake and she won’t lift, and they’ll curse at each o
 @CALARA
 No trial tonight. The stone is tired, and so are you. We wake it in the morning. Eat, if you please.
 
-[Medium shot, 10s] Dalia goes around the table with a sheet of paper and a quill. She stops behind Iszara.
+[Medium shot, 12s] Dalia goes around the table with a sheet of paper and a quill. She stops behind Iszara.
 > Medium two-shot, static camera. {DALIA} stands behind a bench with a sheet of paper and a quill, waiting. {ISZARA} sits before her, staring at her knife, answering only after a long silence. Huge fire behind them, faces half black.
 
 @DALIA
@@ -3677,7 +3788,7 @@ My sister.
 She’s going with you.
 
 @DRO’ZHAN
-Then put the mule.
+Then leave it blank.
 
 [Medium shot, 9s] Quintus pours the wine. S’rifa covers her cup with her hand. Her brother stops chewing.
 > Medium shot, static camera. {QUINTUS} leans across a table with a wine jug. {SRIFA} covers her cup with one hand and shakes her head. {DROZHAN_ENTAILLE} beside her stops chewing and looks at her. Firelight, dark wine, black windows with snow.
@@ -3710,7 +3821,13 @@ I know. That’s why you’re staying here.
 > Medium close-up, slow push in. {DALIA} tells an old war memory, turning a knife between her fingers, eyes on the fire. No emotion in her face, which makes it worse. Dying red light, black hall, motionless listening silhouettes around the table.
 
 @DALIA
-We held a fort like this one, in the war. One of ours unbarred the postern. The elves had his boy, see. There were sixty of us asleep. I woke up because my blanket was wet.
+We held a fort like this one, in the war. One of ours unbarred the postern. The elves had his boy, see.
+
+[Close-up, 8s] The point of the knife has stopped in the wood.
+> Close-up, static camera. A short knife stands with its point in a scarred table, a soot-stained hand resting on the pommel. Tilt up to the round exhausted face of {DALIA}, speaking to no one. Last red embers, black hall behind.
+
+@DALIA
+There were sixty of us asleep. I woke up because my blanket was wet.
 
 [Close-up, 9s] Quintus holds the jug and has forgotten to pour. Dalia reaches across him for the bread.
 > Close-up, static camera. {QUINTUS} sits motionless with a wine jug in his hands, horrified by a story, firelight trembling in his eyes. The arm of a soldier in dented armor reaches across the frame and tears a piece from a black loaf. Dying fire, darkness.
@@ -3744,12 +3861,12 @@ To the ones who stay behind.
 [Medium shot from behind, 8s] The courtyard, snow. Cassian stands with his forehead against the wall. His shoulders shake without a sound. Behind him the windows are red, and the others have begun to sing under their breath.
 > Medium shot from behind, static camera. {CASSIAN} stands alone in a snowy fortress courtyard, forehead against a stone wall, shoulders shaking in silence. Behind him, dim red windows and the shadows of people singing. Snow falling, blue night, his breath smoking.
 
-[Low angle, 8s] He lifts his head to breathe. Above the rampart, among the stars, one is golden. It is bigger than the others. It is moving.
+[Low angle, 8s] He lifts his head to breathe. Above the rampart, among the stars, one is golden and it is moving. It is the lantern of the Sunbird, Vaelion’s ship. The elves have come.
 > Low-angle shot, static camera. Above the black edge of a ruined rampart, a painted winter sky full of cold stars. One golden star, larger than the rest, moves slowly and silently toward the fortress. Snow falls past the lens. Growing doom.
 
 ## 42. INT./EXT. DRY DOCK AND COURTYARD OF THE BASTION. EVENING, STORM
 
-[Wide shot, 8s] The courtyard under driving sleet. Crows wait along the walls. The great gate bulges inward at every blow, to the beat of a drum. Between two blows, someone can be heard praying.
+[Wide shot, 8s] The elves have been attacking since dawn. The courtyard under driving sleet. Crows wait along the walls. The great gate bulges inward at every blow, to the beat of a drum. Between two blows, someone can be heard praying.
 > Wide shot, static camera. {BASTION_COUR} in storm and sleet at nightfall. The heavy gate bulges inward with each slow blow from outside. Crows line the walls, waiting. Dark shapes lie under cloaks along the wall. Torches hissing, lightning.
 
 [Medium shot, 9s] Dalia and Quintus have their shoulders to a beam that braces the gate. At every blow their feet slide back in the mud.
@@ -3761,11 +3878,11 @@ Since dawn, Sergeant! She won’t last the night!
 @DALIA
 Nobody’s asking her for the night! One hour! Push! Thank you!
 
-[Epic wide shot, low angle, 10s] The clouds tear apart. The small white moon has moved to the middle of the great red one, like the pupil in an eye. The eye is looking at the fortress. A golden ship comes down out of it.
-> Epic low-angle wide shot, static camera. Black clouds tear open on a small white moon centered inside an enormous blood-red moon, like the pupil of a staring eye. From it descends {OISEAU_SOLEIL}, wings spread. Lightning, sleet, a tiny dark fortress below.
+[Epic wide shot, low angle, 10s] The clouds tear apart. The great red moon is nearly dark, a dull ember with one thin burning edge. The small white moon has moved to the middle of it, like the pupil in an eye. The eye is looking at the fortress. A golden ship comes down out of it.
+> Epic low-angle wide shot, static camera. Black clouds tear open on a small white moon centered on an enormous ember-red moon with one thin burning edge, like the pupil of an eye. From it descends {OISEAU_SOLEIL}, wings spread. Lightning, sleet, a tiny dark fortress below.
 
 @IRIUS (off-screen)
-The moons! It’s now! In an hour there’s no road!
+The moons are lined up! It’s now! In an hour no ship can climb!
 
 [Medium shot, 10s] The heart chamber. Calara and Oriane take their places on either side of the stone. Iszara is at the round door, her sword drawn.
 > Medium shot, static camera. In {CHAMBRE_COEUR}, {CALARA} and {ORIANE} stand facing each other across the light and begin to sing. The glow rises and carves their faces into skulls. Dust shakes from the ceiling with each distant blow. Urgent, sacred.
@@ -3799,7 +3916,7 @@ The thunder takes his voice.
 [Wide shot, 8s] The Hope comes out through the roof and passes right against the Sunbird. The two hulls scrape in a shower of sparks, with a scream of metal. The golden wing tears.
 > Wide shot, static camera. In storm and lightning, {ESPOIR} climbs past a golden bird-shaped ship. Their hulls scrape together in a long shower of sparks and one golden canvas wing tears open. The red moon fills the sky behind them. Detailed miniatures.
 
-[Medium shot, 10s] The deck of the Sunbird. Larethil raises her hand, and bows bend in the dark behind her. Vaelion takes her by the wrist and lowers it.
+[Medium shot, 12s] The deck of the Sunbird. Larethil raises her hand, and bows bend in the dark behind her. Vaelion takes her by the wrist and lowers it.
 > Medium two-shot, static camera. On a storm-swept golden deck, {LARETHIL} raises a white-gloved hand to give an order. {VAELION} takes her wrist and gently lowers it. Dark archers behind them. Blue light from another ship slides across their faces. Sleet, lightning.
 
 @VAELION
@@ -3826,7 +3943,7 @@ This is Linneve’s. You said she was with her aunt.
 @CASSIAN
 They took her off the road. They’ve had her the whole time.
 
-[Low angle, 10s] Dalia stands over them with the sleet in her eyes. She understood before he finished.
+[Low angle, 12s] Dalia stands over them with the sleet in her eyes. She understood before he finished.
 > Low-angle medium close-up, static camera. {DALIA} stands over someone lying at her feet, sleet running down her soot-black face, understanding a betrayal. Her hand closes on the hilt of her sword and stays there. Lantern swinging above her, black sky.
 
 @DALIA
@@ -3866,10 +3983,10 @@ Bandage him. Then lock him up. Thank you.
 @S’RIFA (quietly)
 S’rifa’s mother never looked at Jode without washing her hands first.
 
-[Medium tracking shot, 8s] The glass panels along the rail light up one after another with a cold blue glow. Behind the last one, a dead crow frozen to the hull comes loose. It rises slowly past the glass with its wings open.
+[Medium tracking shot, 8s] The glass panels that keep the air on the deck light up one after another with a cold blue glow. Behind the last one, a dead crow frozen to the hull comes loose. It rises slowly past the glass with its wings open.
 > Slow lateral tracking shot along upright glass panels lighting up one by one with cold blue light. Behind the last panel a dead frozen crow peels off the hull and rises weightless, wings spread, into black starry space. Eerie silence.
 
-[Close-up, 7s] Irius uncorks his flask. The water slides out on its own in a trembling ball and stays in front of his face. He is afraid to breathe.
+[Close-up, 9s] Irius uncorks his flask. The water slides out on its own in a trembling ball and stays in front of his face. He is afraid to breathe.
 > Close-up, static camera. {IRIUS} opens a leather flask and a trembling ball of water slides out by itself and hangs in front of his face, lit blue from the side. He stares, frightened and moved, his breath fogging.
 
 @IRIUS
@@ -3905,13 +4022,16 @@ I hope not.
 > Medium shot, static camera. In {COURSIVE_ESPOIR}, {IRIUS} and {CALARA} sit side by side against the wall with hard bread, faces half in shadow. He raises a corked leather flask. Crumbs drift in the stale lamplit air. Uneasy meal.
 
 @IRIUS
-To the ones who came before. Forty of them, up there, with their children. A ship every month. Then one year, no ship.
+To the ones who came before. Thirty families lived up there. A ship came home every month. Then one year, no ship.
+
+[Medium close-up, 11s] Dro’zhan has stopped with the bread halfway to his mouth.
+> Medium close-up, static camera. {DROZHAN_LUNE} sits braced against a riveted corridor wall, a piece of hard bread halfway to his mouth, asking an uneasy question. Crumbs float past his whiskers. One dim oil lamp, deep shadows, frost on the metal.
 
 @DRO’ZHAN
 What happened to them?
 
 @IRIUS
-I’ve been asking for twenty years. People laugh. It’s a kind of answer.
+I’ve been asking for twenty years. People laugh.
 
 @CALARA
 You might have mentioned it before we left, Master Quill.
@@ -3938,19 +4058,22 @@ I don’t know. It isn’t in the drawings.
 @S’RIFA
 The wheel is straight and she’s turning! She doesn’t listen!
 
-[Medium shot through a porthole, 7s] Outside, a great hull plate lifts, falls back and slams. It holds by one edge only. Blue light shows beneath it, like a wound.
+[Medium shot through a porthole, 8s] Outside, a great hull plate lifts, falls back and slams. It holds by one edge only. Blue light shows beneath it, like a wound.
 > Medium shot through a frosted porthole. A large honey-coloured metal hull plate lifts and slams against a ship’s flank, hanging by one edge. Sickly blue light leaks from beneath it like a wound. Endless black behind.
 
 @CALARA (off-screen)
-The seventh plate. The heart pushes against the whole hull. One plate hanging, and we go crooked.
+The seventh plate. The stone pushes on the whole hull. One plate hanging loose, and we go crooked.
 
-@ISZARA (off-screen)
+[Medium two-shot, 8s] Iszara and Dro’zhan have their faces to the same small window.
+> Medium two-shot, static camera. {ISZARA_LUNE} and {DROZHAN_LUNE} press close to a small frosted porthole, faces lit from outside by a sickly blue pulse, listening to an answer they dread. Black riveted corridor behind them, breath fogging the glass.
+
+@ISZARA
 And if it tears off?
 
 @CALARA (off-screen)
 We miss the moon.
 
-@DRO’ZHAN (off-screen)
+@DRO’ZHAN
 What’s behind the moon?
 
 @CALARA (off-screen)
@@ -3962,20 +4085,29 @@ Nothing. For ever.
 @CALARA
 This didn’t break. Somebody filed it. Somebody careful.
 
-[Medium close-up, slow push in, 10s] Dro’zhan counts on his fingers. He starts again from the thumb. At the fourth, his hand stays in the air.
+[Medium close-up, slow push in, 11s] Dro’zhan counts on his fingers. He starts again from the thumb. At the fourth, his hand stays in the air.
 > Medium close-up, slow push in. {DROZHAN_LUNE} counts silently on his clawed fingers, starts again, then freezes on the fourth. Dread spreads over his face. One swinging lamp makes his shadow move on the riveted wall behind him.
 
 @DRO’ZHAN
-The inn at the bridge. The letter said the man who sold us was in the house. We were about to read his name. And Cassian says, “I’m four septims down.”
+At the inn. The letter said the man who sold us was in the house. Before Iszara could read his name, Cassian says, “I’m four septims down.”
+
+[Medium close-up, 11s] Oriane shakes her head. She was there. She remembers the table.
+> Medium close-up, static camera. {ORIANE_LUNE} shakes her head, refusing an idea, one hand flat on a cold riveted wall. A swinging lamp lights and hides her face by turns. Behind her, the narrow metal corridor sinks into darkness.
 
 @ORIANE
-We were all playing cards.
+We all said we’d played cards. That was how we saved Quintus.
 
-@DRO’ZHAN
-It was Quintus who lost four septims. To me. Cassian never sat down. That night he was in the river, looking for a body.
+@DRO’ZHAN (off-screen)
+He said it first. And it was Quintus who lost four septims. To me.
+
+[Medium close-up, 12s] Iszara has not moved. She is back in the reeds, with the lantern.
+> Medium close-up, static camera. {ISZARA_LUNE} stands motionless in a narrow metal corridor, remembering, her jaw slowly tightening as a friend becomes an enemy. A weak lamp swings above her, sliding shadow over her scar. Cold breath, blackness behind.
+
+@DRO’ZHAN (off-screen)
+Cassian never sat down with us. He was in the river that night.
 
 @ISZARA
-Yes. I was there.
+Yes. He held my lantern.
 
 @DRO’ZHAN
 Two months he’s eaten with us.
@@ -3994,19 +4126,28 @@ Give me that, if you please.
 @ORIANE
 You’re sixty-two.
 
+[Close-up, 12s] Calara does not raise her voice.
+> Close-up, static camera. {CALARA} speaks with icy precision, chin high, one scarred hand locked around the end of a heavy wrench. A swinging lamp carves the lines of her face. Riveted metal behind her, frost, no pity, no fear.
+
 @CALARA
-And you are the only one it listens to. If you step away from that stone, we tumble until we die. That is arithmetic, not kindness.
+And you are the only one the stone obeys. If you step away from it, we tumble until we die. That is arithmetic, not kindness.
 
 @ORIANE
 It was never kindness, with you.
 
 Calara takes the blow. She does not let go of the wrench.
 
-[Close-up, very slow push in, 10s] Calara looks at the wall beside Oriane.
+[Close-up, very slow push in, 12s] Calara looks at the wall beside Oriane.
 > Close-up, very slow push in. {CALARA} stares past someone at a dark metal wall and speaks in a low flat voice, as if giving evidence. Her stern mouth trembles once. Dim amber lamplight on one cheek, the other lost in shadow.
 
 @CALARA
-The night of the vat, I told the court I was in my study. I was in the corridor. I had my hand on the door. I heard the note go sour. Forty years I’ve known that note. And I counted four breaths before I went in, because once I opened that door, it was my vat.
+The night Tiberius and Aude died, I was not in my study. I was in the corridor, with my hand on the door. I heard the note go sour.
+
+[Extreme close-up, 9s] Her hand has closed on a pipe, the way one takes hold of a door handle.
+> Extreme close-up, static camera. The burn-scarred hand of an old woman closes around a cold copper pipe as if it were a door handle and stays there, unable to turn it. Amber lamplight, frost on the metal, trembling fingers.
+
+@CALARA (off-screen)
+I waited four breaths, because once I opened that door, it was my doing. On the fourth, the vat burst.
 
 [Reverse close-up, 8s] Oriane does not move. Her eyes fill. Her hand opens and gives up the wrench.
 > Close-up, static camera. {ORIANE_LUNE} listens without moving, eyes filling with tears that cling and do not fall. Her jaw tightens, then her scarred hand slowly opens and gives up an iron wrench. Dark corridor, one weak lamp.
@@ -4021,7 +4162,12 @@ I don’t know. I’ve told myself no every night since, and I still don’t kno
 > Close-up. The burn-scarred hand of {CALARA} pushes {PAPIER_CALARA} into the pocket of a dark quilted leather coat and presses it flat, staying there a moment too long. Dim lamplight, deep shadows, breath visible in the cold.
 
 @CALARA
-For when you’re home. (She takes her by the chin.) You hold the note, Oriane. You don’t let go of it.
+For when you’re home.
+
+She takes Oriane by the chin.
+
+@CALARA
+You hold the note, Oriane. You don’t let go of it.
 
 [Medium shot, 9s] Beside the frosted hatch, Iszara ties a rope around Calara’s waist. She pulls it hard and tests the knot twice. Calara sets her cap straight.
 > Medium shot, static camera. Beside a round frosted iron hatch, {ISZARA_LUNE} ties a thick rope hard around the waist of {CALARA}, who calmly straightens her felt cap. A brass lantern glows between them. Grim, silent ritual.
@@ -4032,8 +4178,11 @@ Two strokes on the hull, you bring me in. Three, you cut the rope.
 @ISZARA
 Why would I cut it?
 
+[Medium close-up, 11s] Calara tucks a strand of white hair back under the cap. She is speaking to a soldier now.
+> Medium close-up, static camera. {CALARA} adjusts her felt cap beside a frosted iron hatch and explains a grim calculation in a level voice, a thick rope knotted at her waist. Brass lantern light from below, black metal, breath smoking.
+
 @CALARA
-If it catches under the plate and you pull, you’ll tear the plate off again. Five of you come home, or none. You were a sergeant. You can count.
+If it catches under the plate and you pull, you’ll tear the plate off again. Five of you come home, or none. You were a sergeant.
 
 Iszara does not answer. She opens the hatch. The air hisses out toward the black.
 
@@ -4075,7 +4224,7 @@ Two rivets. She isn’t finished.
 > Close-up, slow push in. {CALARA} sees her rope pinned beneath a riveted hull plate. She stays still, breathing hard, one bare hand on the frozen metal. Then she lifts a wrench to strike. Lantern flame shaking, red moonlight on her calm face.
 
 @DRO’ZHAN
-Three. (A beat.) Iszara. She gave three.
+That’s three. She wants us to cut it. Iszara.
 
 @ISZARA
 Pull.
@@ -4093,7 +4242,7 @@ In the helm window, the red moon slides slowly back to the center.
 
 ## 46. INT. HOLD OF THE SUNBIRD, IN THE VOID. NIGHT
 
-[Wide shot, slow lateral tracking, 9s] A golden hold, curved like the inside of a rib cage. Vaelion and his four old pupils stand in a circle, arms raised to the ceiling. Their magic is what carries the ship. Blood runs from their noses and floats in small beads.
+[Wide shot, slow lateral tracking, 9s] A golden hold, curved like the inside of a rib cage. Vaelion and his four old pupils stand in a circle, arms raised to the ceiling. They have no stone to lift the ship. They are carrying it by magic. Blood runs from their noses and floats in small beads.
 > Wide shot, slow lateral tracking. In {CALE_OISEAU}, {VAELION} and {ELEVES_ALTMER} stand in a circle, trembling arms raised, carrying the ship by magic. Small beads of blood float from their noses. Sickly gold light flickers in their palms. Exhausted ritual.
 
 @ERANDEL (out of breath, reciting)
@@ -4111,7 +4260,7 @@ There’s a woman out there.
 @VAELION (off-screen)
 Stop the ship.
 
-[Medium wide shot, low angle, 9s] Larethil stands before Vaelion, gloved hands folded. His arms are still raised.
+[Medium wide shot, low angle, 10s] Larethil stands before Vaelion, gloved hands folded. His arms are still raised.
 > Medium wide shot, static camera. {LARETHIL} stands stiffly before {VAELION}, whose arms are raised and shaking, golden light pouring from his palms. Low angle, cold white lantern behind them, curved golden ribs sinking into darkness.
 
 @LARETHIL
@@ -4119,6 +4268,9 @@ She is one of theirs. If we stop, your pupils may not be able to start again.
 
 @VAELION
 I know what they can carry.
+
+[Medium close-up, 8s] Larethil has seen the blood under his nose. She tries once more.
+> Medium close-up, static camera. {LARETHIL} looks up with controlled alarm at someone taller, gloved hands clasped too tightly. Unsteady golden light flickers across her severe face, small dark beads of blood float past her. Curved golden ribs behind, deep shadow.
 
 @LARETHIL
 We will land hours behind them.
@@ -4133,7 +4285,7 @@ Then we shall be late. Open the hatch, Larethil.
 Vat burns. She taught.
 
 @LARETHIL
-Tomorrow, if you succeed, this woman was never up here.
+Tomorrow, if the engine takes your story, this woman was never up here.
 
 @VAELION
 Yes.
@@ -4145,7 +4297,10 @@ Then why do you button her collar?
 > Close-up, static camera. {VAELION} looks up from below, exhausted, dried blood under his nose, his pale eyes wet in cold lantern light. He speaks gently. Behind him only darkness and the faint curve of gilded ribs.
 
 @VAELION
-Because I have not succeeded yet. (To the others.) Does anyone know her name?
+Because I have not succeeded yet.
+
+@VAELION (to the others)
+Does anyone know her name?
 
 No one answers. Something cracks. The ship lists.
 
@@ -4156,7 +4311,12 @@ No one answers. Something cracks. The ship lists.
 We can’t hold it to the moon.
 
 @VAELION
-You held a gate for nine days, Nirya. (A beat.) Nirya.
+You held a gate for nine days in the war, Nirya.
+
+She does not lift her head. He tries another way.
+
+@VAELION
+Nirya.
 
 [Close-up, 6s] She understands that this is the roll call. Eyes shut, her wooden hand raised, she answers as she does every morning.
 > Close-up, static camera. {NIRYA} stands with eyes shut, her carved wooden hand raised above her, blood drying on her upper lip. She answers in a low obedient voice. Weak golden glow from above, black all around.
@@ -4165,7 +4325,17 @@ You held a gate for nine days, Nirya. (A beat.) Nirya.
 Present.
 
 @VAELION (off-screen)
-Sorion. (Silence.) Calwen. (Silence.) Erandel.
+Sorion.
+
+Silence.
+
+@VAELION (off-screen)
+Calwen.
+
+Silence.
+
+@VAELION (off-screen)
+Erandel.
 
 @ERANDEL (off-screen)
 Present.
@@ -4174,7 +4344,12 @@ Present.
 > Slow circular tracking shot around {VAELION}, who recites names with raised arms while hooded grey figures pass blurred in the foreground. Golden light throbs with his voice, then his lips stop moving. Body on the floor, deep shadows.
 
 @VAELION
-Hyanil. (Silence.) Ilmiril.
+Hyanil.
+
+Silence.
+
+@VAELION
+Ilmiril.
 
 He stops. There is no sound but the timbers working.
 
@@ -4185,7 +4360,7 @@ He stops. There is no sound but the timbers working.
 Who comes after?
 
 @VAELION
-There are fifty more.
+Fifty more. They all sailed with her.
 
 @LINNEVE
 Do you ever say them?
@@ -4200,14 +4375,17 @@ Vaelion looks at her. The four pupils have opened their eyes and are looking at 
 [Wide shot, low angle, slow motion, 8s] Irius comes down the gangway with a lantern on his arm. He takes a step. Then a small jump, as if he could not help it. He rises, and keeps rising, higher than the ship, and fear comes into his face.
 > Low-angle wide shot, slow motion. {IRIUS}, holding a glowing brass lantern, takes one small jump and rises far too high above red ash, coat floating, joy turning to terror on his face. Black sky and a giant blue planet behind him.
 
-[Medium shot, 9s] He comes down badly. The bone can be heard. Oriane pulls off his boot. The ankle is already black. Irius looks at the ground around him and takes some ash in his hand.
+[Medium shot, 11s] He comes down badly. The bone can be heard. Oriane pulls off his boot. The ankle is already black. Irius looks at the ground around him and takes some ash in his hand.
 > Medium shot, static camera. {IRIUS} sits in dark red ash, one bare swollen ankle stretched out, grey with pain, letting ash run through his fingers in slow motion. {ORIANE_LUNE} kneels over the foot. A brass lantern glows between them.
 
 @ORIANE
 Can you stand on it?
 
 @IRIUS
-No. Leave me the small lantern. I breathe too much when I’m happy.
+No. Leave me an air lantern. There’s nothing to breathe outside its light, and I breathe too much when I’m happy.
+
+[Close-up, 9s] The ash runs out of Irius’s hand very slowly. His face is wet.
+> Close-up, static camera. {IRIUS} looks down at red ash trickling in slow motion from his fist, tears running into his grey stubble, smiling through the pain. Lantern light on scratched spectacles, a huge blue planet blurred behind him.
 
 @ORIANE
 You’re crying.
@@ -4251,8 +4429,14 @@ How long?
 @S’RIFA
 Since before the prison. S’rifa thought you’d see it. You see a purse through a coat.
 
+[Medium close-up, 10s] He looks at the ground under her feet, and takes half a step back from it.
+> Medium close-up, static camera. {DROZHAN_LUNE} stares at the red ash under his boots as if it could hear him, ears flat, suddenly afraid. Blue planet light on his white fur collar, long black shadow behind him, total stillness.
+
 @DRO’ZHAN
-You’re standing on Jode. The Lattice decides what they are. Small enough for a pocket, or big as a horse. And you’re standing on it.
+The moons decide what our children are. Small enough for a pocket, or big as a horse. And you’re standing on one.
+
+[Close-up, 7s] S’rifa says it without smiling.
+> Close-up, static camera. {SRIFA} looks straight at someone, yellow eyes wet and hard, both hands folded over her belly, red ash still clinging to her brow. Cold blue light on one side of her face, black starry sky behind.
 
 @S’RIFA
 Yes. So whatever you do in there, brother, don’t break it.
@@ -4289,7 +4473,7 @@ Tonight.
 [Medium shot, 8s] A round door, half buried. Two moons are carved on it, worn down by thousands of hands. Iszara puts her shoulder to it. Stone scrapes. Dead air comes out of the dark and flattens the lantern flame.
 > Medium shot, static camera. {ISZARA_LUNE} strains her shoulder against a half-buried round stone door carved with two worn moons. It scrapes open. A breath of dead air rolls out of the blackness and flattens the lantern flame. Ash pours inside.
 
-[Wide shot, slow dolly in, 9s] The lantern moves down the corridor. At the far end two suits of armor stand on either side of a heavy chain. Ash has settled on their shoulders like shawls.
+[Wide shot, slow dolly in, 9s] The lantern moves down the corridor. At the far end two suits of armor, with no one inside them, stand on either side of a heavy chain. Ash has settled on their shoulders like shawls.
 > Wide shot, slow dolly forward through {COULOIR_GARDES}, a single lantern revealing the way step by step. At the far end {GARDES_MORTS} stand motionless on either side of a thick chain, ash lying on their shoulders like shawls. Deep dread.
 
 @DRO’ZHAN (quietly)
@@ -4316,11 +4500,11 @@ Friends? We’re... friends. We’ve come a long way.
 @DRO’ZHAN
 It’s all I have. Somebody think of something.
 
-[Close-up, 8s] Oriane slips under the crossed lances, within reach of the gauntlets. She blows the ash off a breastplate. An old imperial dragon appears, and a line of engraving.
+[Close-up, 11s] Oriane slips under the crossed lances, within reach of the gauntlets. She blows the ash off a breastplate. An old imperial dragon appears, and a line of engraving.
 > Close-up. {ORIANE_LUNE} crouches beneath two crossed bronze lances and blows ash off an ancient breastplate, uncovering a worn dragon emblem and a line of engraving. Raking lantern light, her breath shaking, empty gauntlets looming at the edges of frame.
 
 @ORIANE
-“Do not leave your post until you are relieved.” That’s Reman’s dragon. They were Mananauts.
+“Do not leave your post until you are relieved.” That’s Reman’s dragon. They sailed here with the first ships. They died, and nobody told them to stop.
 
 [Close-up at floor level, 6s] The bronze boots. Under their heels the stone is worn into two deep hollows by the waiting.
 > Close-up at floor level, static camera. Heavy corroded bronze boots stand in two deep hollows worn into red stone by ages of standing. Ash drifts across them in slow motion. Lantern light slides over the metal, darkness behind.
@@ -4364,17 +4548,17 @@ Is that now?
 @ORIANE
 That’s now. It’s evening at home.
 
-[Medium close-up, 10s] On her knees at the pedestal, Oriane reads through the ivory-handled magnifying glass. The signs are so small that she has to hold her breath.
+[Medium close-up, 12s] On her knees at the pedestal, Oriane reads through the ivory-handled magnifying glass. The signs are so small that she has to hold her breath.
 > Medium close-up, static camera. {ORIANE_LUNE} kneels at an engraved black stone pedestal and reads minute symbols through {LOUPE}. Ghostly blue light ripples across her tense face. Her lips move as she deciphers. Darkness presses in behind her.
 
 @ORIANE
-“The engine below holds the two moons. The moons hold the world, as a rope holds a boat.” So the giant pulls at the rope. Wherever it walks, a village can have burned and not burned. When Masser shines on it, the rope goes tight and it stops.
+“The engine below holds the two moons.” Irius had it right. When the moon shines, the giant stops.
 
 @ISZARA
 And tonight there’s no moon.
 
 @ORIANE
-Unless we wake the engine.
+Unless we wake the engine with the crystal.
 
 [Extreme close-up, 8s] Oriane’s eye, enormous behind the lens. It follows one last line. It stops. It goes back to the beginning of the line.
 > Extreme close-up. One grey eye of {ORIANE_LUNE}, monstrous behind a copper-rimmed lens, follows a line of text, stops, and goes back to read it again. The pupil widens. Cold blue light trembles in it, black all around.
@@ -4382,8 +4566,11 @@ Unless we wake the engine.
 @ISZARA (off-screen)
 What does the rest say?
 
+[Medium shot, 12s] She answers without looking round.
+> Medium shot, static camera. {ORIANE_LUNE} kneels with her back half turned, one hand hiding a line of engraving on a black pedestal. {ISZARA_LUNE} stands behind her, waiting. Blue projected seas move over both of them, darkness beyond.
+
 @ORIANE
-That it keeps the world as it is told. (A beat.) Like us, at the inn. We all told the same night, and Quintus lived.
+That it keeps the world as it is told. Like us, at the inn. We all told the same night, and Quintus lived.
 
 @ISZARA
 Any story?
@@ -4393,17 +4580,17 @@ It doesn’t say.
 
 She puts the glass away a little too fast. Dro’zhan has seen it.
 
-[Medium shot, 10s] On the image, at the edge of the night, a point of brass lights up. Behind it every village shines twice, standing and in flames. Then one of the two goes out. It is the fire that stays. The point moves one step. Another village splits in two.
+[Medium shot, 10s] On the image, at the edge of the night, a point of brass lights up: the giant, walking. Behind it every village shines twice, standing and in flames. Then one of the two goes out. It is the fire that stays. The point moves one step. Another village splits in two.
 > Medium shot, static camera. On a ghostly blue relief map, a brass-coloured light crawls out of the darkness. Behind it tiny villages appear doubled, whole and burning at once, then only the burning ones remain. {ISZARA_LUNE} leans over it, fire reflected in her eyes.
 
 @DRO’ZHAN
-Those are people.
+That’s the giant. Those are people.
 
-[Close-up, 9s] Iszara’s bandaged finger follows the road ahead of the giant. The shore of a lake. A hill. The finger stops on a small square of light.
+[Close-up, 12s] Iszara’s bandaged finger follows the road ahead of the giant. The shore of a lake. A hill. The finger stops on a small square of light.
 > Close-up. The bandaged finger of {ISZARA_LUNE} traces a road across a glowing blue relief map, past the shore of a lake to a hill with one tiny speck of light. The finger stops. A brass-coloured glow creeps in from the edge of frame.
 
 @ISZARA
-The lake. The mill road. (A beat.) That’s the bastion.
+The lake. The mill road. It’s going to the bastion.
 
 @ORIANE
 Dalia won’t run. She’ll be counting them out of the gate.
@@ -4431,7 +4618,7 @@ It’s my mother’s.
 
 ## 50. INT. DORMITORY OF THE OBSERVATORY. EVENING
 
-[Wide shot, very slow dolly in, 10s] A low room. Dozens of empty hammocks hang there, most of them very small, grey with dust. On the wall, a faded painting of cats of every size walking toward two moons. At the far end an old cat-woman in a blue shawl is mending a piece of canvas. The painting shows through her.
+[Wide shot, very slow dolly in, 10s] A low room. Dozens of empty hammocks hang there, most of them very small, grey with dust. On the wall, a faded painting of cats of every size walking toward two moons. At the far end sits a ghost, an old cat-woman in a blue shawl, mending a piece of canvas. The painting shows through her.
 > Wide shot, very slow dolly forward. {DORTOIR}, the empty hammocks hanging like cocoons, grey with dust. At the far end {JAZHIRA} sits sewing, the painted wall visible through her body. Lantern light from the doorway, everything else drowned in blue darkness.
 
 @JAZHIRA
@@ -4439,13 +4626,16 @@ The door! Were you all born in a field?
 
 Dro’zhan shuts the door at once, like a child.
 
+@ORIANE (off-screen, whispering)
+She’s dead. I can see the wall through her. I don’t think she knows.
+
 [Close-up, 8s] On the doorpost there are notches at the height of children, each with a name. Iszara runs her thumb over the highest, then down to the last two, very low.
 > Close-up. The bandaged thumb of {ISZARA_LUNE} moves down a wooden post scored with old notches marking the heights of children, each with a scratched name, down to the two lowest. Thick dust falls. Lantern light, deep shadows.
 
 @JAZHIRA (off-screen)
 Nisha and Zaira. The smith’s girls. This one is Nisha’s. She climbs in with her boots on.
 
-[Close-up, 7s] The needle goes in and out of the canvas of the little hammock. The hole stays open. It does not surprise her.
+[Close-up, 8s] The needle goes in and out of the canvas of the little hammock. The hole stays open. It does not surprise her.
 > Close-up. The translucent furred hands of {JAZHIRA} push a ghostly needle through a torn child’s hammock again and again. The thread leaves nothing and the hole stays open. Cold blue light, dust undisturbed on the cloth. Quietly horrifying.
 
 @JAZHIRA
@@ -4453,20 +4643,26 @@ You come from below. Then you’ve seen ours. They went down for grain, with the
 
 No one answers. Iszara crouches in front of her.
 
-[Medium shot, 10s] Iszara and the old woman, face to face among the hammocks.
+[Medium shot, 11s] Iszara and the old woman, face to face among the hammocks.
 > Medium shot, static camera. {ISZARA_LUNE} crouches facing {JAZHIRA}, who is translucent and never stops sewing. Small dusty hammocks hang around them like cocoons. An interrogation in low voices. Warm lantern on one face, dead blue glow on the other.
 
 @ISZARA
 And you stayed.
 
 @JAZHIRA
-Somebody has to sit. Down there, by the pillar. While somebody sits, the pillar gives air, and it holds the moons steady. We took turns. Every evening, one up, one down.
+Somebody has to sit. Down there, in the seat, under the engine. While somebody sits, it holds the moons steady. We took turns.
+
+[Medium close-up, 10s] Oriane has come forward. She points to the lead case at Dro’zhan’s neck.
+> Medium close-up, static camera. {ORIANE_LUNE} steps between hanging dusty hammocks, pointing to a small lead case out of frame, speaking gently as if to someone sick. Lantern light on one side of her face, dead blue glow on the other.
 
 @ORIANE
 We’ve brought a blue stone. A small one.
 
 @JAZHIRA (her needle stops)
 Then you can wake it. One night. After that the stone sleeps for a year.
+
+[Close-up, 10s] The old woman looks Iszara up and down, as she would a sailor asking for work.
+> Close-up, static camera. {JAZHIRA}, translucent, studies someone crouching before her with cloudy severe eyes, a ghostly needle raised in her fingers. The painted cats on the wall show through her face. Cold blue light, dust hanging still.
 
 @ISZARA
 And after that night?
@@ -4477,8 +4673,11 @@ Somebody sits. Somebody who wants to. It knows if you were pushed.
 @ISZARA
 And if he gets up?
 
+[Medium close-up, 11s] The needle starts again.
+> Medium close-up, static camera. {JAZHIRA}, translucent, bends over a child’s torn hammock and sews without looking at it, answering as if it were obvious. Blue shawl glowing faintly, small empty hammocks behind her, a loneliness of centuries.
+
 @JAZHIRA
-Without a waking stone? It all lets go. The ship needed our stone to fly, so they took it. So Jazhira does not get up.
+Without a full stone? The moons let go. The ship needed our stone to fly, so they took it. So Jazhira does not get up.
 
 Iszara nods slowly. She has just found what she was looking for. Dro’zhan sees her face and does not like it.
 
@@ -4491,10 +4690,13 @@ Who taught you? Those stitches would shame a sailor.
 @DRO’ZHAN
 My sister says the same.
 
-@JAZHIRA
-Jazhira should have had the helm. Jazhira was the pilot. She told Dravi, the left sail pulls, wait until it’s mended. But the little ones were hungry, and he was proud, and it was Jazhira’s turn to sit. (A beat.) Did he get them down?
+[Medium close-up, 12s] She points her needle at the place where the ship used to stand.
+> Medium close-up, static camera. {JAZHIRA}, translucent, waves a ghostly needle toward an empty corner and scolds someone long gone, then her voice drops and she waits for news. Dim blue glow, hanging hammocks, one warm lantern out of focus.
 
-[Close-up, 9s] Dro’zhan stops sewing. He has a lie ready. We watch him give it up.
+@JAZHIRA
+Jazhira was the pilot, but it was her turn to sit. She told Dravi, the left sail pulls, mend it first. The little ones were hungry. Did he get them down?
+
+[Close-up, 10s] Dro’zhan stops sewing. He has a lie ready. We watch him give it up.
 > Close-up, static camera. {DROZHAN_LUNE} stops sewing. He starts to smile, as if to lie, and cannot. His face falls. He speaks almost without voice. Lantern light in his wet amber eyes, blackness behind him.
 
 @DRO’ZHAN
@@ -4503,7 +4705,10 @@ They didn’t come back. Not after two months. Not after a hundred years. Nobody
 @JAZHIRA (off-screen)
 Jazhira asked if they got down.
 
-He does not know what to say. So he sings. His voice is low and unsure.
+He does not know what to say. So he sings.
+
+[Medium shot, 12s] Dro’zhan sits among the empty hammocks, the needle still in his fingers. His voice is low and unsure.
+> Medium shot, static camera. {DROZHAN_LUNE} sits on a low stool among dozens of tiny empty hammocks, singing quietly with lowered head to a faint blue glow beside him. One lantern on the floor, long soft shadows, dust hanging in the air.
 
 @DRO’ZHAN (singing)
 Sleep, little one, the boat goes down,
@@ -4511,7 +4716,7 @@ down for the grain, down for the grain.
 Sleep, little one, your aunt is near,
 the boat comes home again.
 
-[Medium close-up, very slow push in, 10s] He stops there, as he always does. His throat closes. Iszara and Oriane watch him from the door. He shuts his eyes and goes on.
+[Medium close-up, very slow push in, 12s] He stops there, as he always does. His throat closes. Iszara and Oriane watch him from the door. He shuts his eyes and goes on.
 > Medium close-up, very slow push in. {DROZHAN_LUNE} sings under his breath, stops, throat tight, eyes shut, then forces himself to go on. A mended child’s hammock with red stitches lies across his knees. A single lantern, dust hanging in blue darkness.
 
 @DRO’ZHAN (singing)
@@ -4520,7 +4725,7 @@ the fields are wide, the grain is good.
 Sleep, little one, your aunt stayed behind,
 sing loud, she’ll hear you if you would.
 
-[Close-up, 10s] Jazhira’s face. She listens to the end.
+[Close-up, 12s] Jazhira’s face. She listens to the end.
 > Close-up, static camera. {JAZHIRA}, translucent, listens without moving. Her old feline face breaks slowly, laughter and weeping at once, tears that leave no mark. The painted cats on the wall show through her cheeks. Cold blue light, black surroundings.
 
 @JAZHIRA
@@ -4528,6 +4733,9 @@ Who made that second verse?
 
 @DRO’ZHAN
 Children. The ship broke coming down, and couldn’t go up again. Every mother in Elsweyr sings it. Nobody knows who the aunt is.
+
+[Close-up, 6s] It takes her a moment.
+> Close-up, slow push in. The translucent face of {JAZHIRA} lifts, cloudy eyes shining, a centuries-old worry leaving it. Her sewing sinks into her lap. Painted cats walk toward two moons on the wall behind and through her.
 
 @JAZHIRA
 They got down.
@@ -4537,11 +4745,14 @@ She reaches out to touch his cheek. Her fingers go through it. She lifts her han
 @JAZHIRA
 Ah. So that’s why the hole never closes.
 
-[Close-up, 9s] Oriane’s hand is shaking against her satchel. Jazhira notices. She shows her, with her own hand: thumb to the little finger, then to the next.
+[Close-up, 12s] Oriane’s hand is shaking against her satchel. Jazhira notices. She shows her, with her own hand: thumb to the little finger, then to the next.
 > Close-up, static camera. The translucent old furred hand of {JAZHIRA} touches thumb to little finger, then to the next. In front of it the trembling scarred hand of {ORIANE_LUNE} copies the gesture. Dim blue light, deep black background, intimate ritual.
 
 @JAZHIRA
-When it was dark, the little ones did this. One finger, one name. Somebody living. And one true thing about them. Nisha, who wears her boots to bed. You see? Now the next.
+When it was dark, the little ones did this. One finger, one name. Somebody living, and one true thing about them. Nisha, who wears her boots to bed. Now the next.
+
+[Close-up, 7s] Oriane, bent over her own hand.
+> Close-up, static camera. {ORIANE_LUNE} stares at her own scarred hand, thumb raised over an empty finger, lips parted, unable to say a name. Blue ghostly light trembles on her cheek, black room behind her, breath fogging.
 
 @ORIANE (very quietly)
 Somebody living.
@@ -4572,10 +4783,10 @@ It’s walking. Come on.
 > Epic wide shot, very slow dolly forward. {SALLE_PYLONE}. In its center stands {PYLONE}. At its foot, on a small worn stone seat, {SQUELETTE_JAZHIRA}, its feet not reaching the floor. Three tiny figures stop at the entrance, dwarfed. Sacred dread.
 
 @DRO’ZHAN
-Same shawl.
+That’s her. Same shawl.
 
 @ISZARA
-She never got up.
+She died in the seat. She never got up.
 
 [Medium close-up, 9s] Around the seat the floor is covered with small scratches, grouped in sevens, all the way to the wall. Dro’zhan steps back so as not to tread on them. He speaks too loudly, to drown out the silence.
 > Medium close-up, static camera. {DROZHAN_LUNE} steps back from thousands of tiny tally marks scratched into a stone floor around a small seat. He forces a crooked grin and speaks too loudly. Thin golden beams cross the dark behind him.
@@ -4595,7 +4806,7 @@ I want to go home.
 The light comes back, beam after beam. Oriane lets out a small nervous laugh. She is the first to stop.
 
 @ORIANE
-It knows. Every time.
+It goes dark when you lie. It knows.
 
 [Medium shot, 8s] Iszara and Dro’zhan put their shoulders to the rings. The stone growls. Each ring stops opposite a moon carved in the wall, and the floor shakes.
 > Medium shot, static camera. {ISZARA_LUNE} and {DROZHAN_LUNE} throw their shoulders against a huge floating stone ring and force it to turn, boots slipping, breath fogging. It grinds and locks with a deep shudder. Dust pours through golden beams.
@@ -4611,8 +4822,11 @@ The column begins to sing: one low note, one high, one between. A warm wind cros
 @ISZARA
 It hasn’t stopped.
 
+[Close-up, 12s] Oriane has worked it out already. She says it to the crystal, not to them.
+> Close-up, static camera. {ORIANE_LUNE} faces a glowing crystal column, blue light sliding over her pale face, explaining something quickly without turning round. Golden beams cross the dust behind her. She is hiding her fear badly.
+
 @ORIANE
-The engine’s awake. That’s all we’ve done. Now it wants to be told which world to hold. We tell it ours, as it is, and it pulls the rope tight. The giant stops.
+It’s awake, that’s all. Now it has to be told which world to hold. We tell it ours, as it is, and it stops the giant.
 
 @ISZARA
 Then tell it.
@@ -4624,9 +4838,18 @@ Then tell it.
 Oriane.
 
 @ORIANE
-It would hold any world. You asked me, up there, and I said it wasn’t written. It’s written. (A beat.) I could tell it the vat never burst. That Tiberius put out the lamps that night, and Aude complained about the stairs, and they went home.
+It would hold any world. Any story. You asked me, up there, and I said it wasn’t written. It is.
+
+[Close-up, 11s] She looks at her palm, at the old burns.
+> Close-up, static camera. {ORIANE_LUNE} looks down at the old burn scars on her open palm, blue light shining between her fingers, and confesses a wish in a very small voice. Steady golden beam on her cheek, black depth behind.
+
+@ORIANE
+I could tell it the vat never burst. That Tiberius put out the lamps that night, and Aude complained about the stairs, and they went home.
 
 The beams do not move. Everything she says is true.
+
+[Medium two-shot, 11s] Iszara has come round to face her.
+> Medium two-shot, static camera. {ISZARA_LUNE} stands close to {ORIANE_LUNE} beside a glowing crystal column, hurt more than angry, speaking low. Neither touches the other. Blue pulse between them, golden dust, an immense dark chamber around.
 
 @ISZARA
 That’s why you came.
@@ -4635,7 +4858,7 @@ That’s why you came.
 Since the inn.
 
 @ISZARA
-You let me carry the rope for Calara. You let her go out there. And you already knew.
+You let Calara go out on that hull. And you already knew.
 
 @ORIANE
 She’d be alive too.
@@ -4644,7 +4867,13 @@ She’d be alive too.
 > Medium shot, static camera. In {SALLE_PYLONE}, {DROZHAN_LUNE} walks slowly toward {ORIANE_LUNE}, open palms low, speaking gently, while her hand still hovers near the glowing column. Golden beams between them, immense darkness around.
 
 @DRO’ZHAN
-No vat, no trial. No trial, no prison. So you’re not in that cell when the wall comes down. (A beat.) And us, in your story? Where are we?
+No vat, no trial. No trial, no prison. So you’re not in that cell when the wall comes down.
+
+[Close-up, 9s] He has stopped an arm’s length from her.
+> Close-up, static camera. {DROZHAN_LUNE} asks a simple question with no anger in it, amber eyes searching the face of a friend, a golden beam across his torn ear. Behind him only darkness and one archway carved in stone.
+
+@DRO’ZHAN
+And us, in your story? Where are we?
 
 Oriane does not answer. A voice behind them answers for her.
 
@@ -4669,48 +4898,65 @@ Linneve.
 Is my father with you?
 
 @ISZARA
-He was. (To Vaelion.) How long have you had her?
+He was.
+
+@ISZARA (to Vaelion)
+How long have you had her?
+
+[Medium close-up, 12s] Vaelion looks at her at last. He answers exactly what was asked.
+> Medium close-up, static camera. {VAELION} turns his exhausted face from a distant glow and answers with grave courtesy, one long hand still on the stone arch. Behind his shoulder a girl in a grey cape stands in the shadow. Golden light.
 
 @VAELION
 Since before the winter. She has been fed, and taught, and no one has raised a hand to her. Her father was told so.
 
 @DRO’ZHAN (very quietly)
-So that’s what a rivet costs.
+Cassian. He filed the plate for her.
 
-[Medium shot, 10s] Vaelion comes forward, his hands empty and open. He stops in front of Oriane, at a teacher’s distance.
+[Medium shot, 12s] Vaelion comes forward, his hands empty and open. He stops in front of Oriane, at a teacher’s distance.
 > Medium shot, static camera. {VAELION}, stooped and immensely tall, stops with empty open hands before {ORIANE_LUNE}. A singing crystal column glows between them. Golden beams, floating dust, vast darkness. A dangerous courtesy.
 
 @VAELION
 We found a woman in the dark, on the way. I laid her above, beside the others. She had vat burns to the elbow. I would like to know her name.
 
+[Close-up, 9s] Oriane would rather not have told him. She tells him.
+> Close-up, static camera. {ORIANE_LUNE} says a name with difficulty, eyes shining with held tears, blue light on one cheek and gold on the other. The dark blurred shoulder of a very tall old man stands at the edge of the frame.
+
 @ORIANE
 Calara Vorian. She was my teacher.
 
 @VAELION
-Calara Vorian. (He gives the name its silence.) You kept my glass, I see.
+Calara Vorian.
+
+He bows his head. It takes him a moment.
+
+@VAELION
+You kept my glass, I see.
+
+[Medium close-up, 10s] Oriane’s hand has gone to the pocket where the magnifying glass is.
+> Medium two-shot, static camera. {ORIANE_LUNE}, one hand pressed over her coat pocket, accuses {VAELION} in a low voice. He listens with lowered eyes like a man hearing a fair sentence. Golden dust, blue pulse of crystal, darkness around.
 
 @ORIANE
 You taught me to read the door so we’d open it for you.
 
 @VAELION
-Yes. And I was happy that afternoon. Both things are so.
+Yes. And I was happy, that afternoon.
 
 The light stays clear.
 
-[Medium wide shot, low angle, 9s] Iszara steps between them, her hand on her sword.
+[Medium wide shot, low angle, 11s] Iszara steps between them, her hand on her sword.
 > Medium wide shot, static camera. {ISZARA_LUNE} steps in front of {VAELION}, hand on her sword. He looks down at her without fear. Low angle, golden beams crossing behind them, ghostly blue light from high above.
 
 @ISZARA
 There’s a fort under that thing’s foot. Stop it.
 
 @VAELION
-In an hour no one will have attacked that fort. No one will have needed it. Do you know what it is, Sergeant, that giant?
+In an hour no one will have attacked that fort. No one will have needed to build it.
 
-@ISZARA
-Walk-Brass. The Dwemer built it. You dug it up.
+[Medium close-up, 10s] He lifts his eyes to the giant in the image above them.
+> Medium close-up, low angle, static camera. {VAELION} raises his pale eyes toward a ghostly blue image high in the dark and speaks of an old wound without raising his voice. Golden beams cross behind his white hair. Immense shadowed vault.
 
 @VAELION
-Your Tiber Septim walked it into my city. Alinor had stood since before men could write. It fell in less than an hour. That is what you made a god of.
+Your Tiber Septim walked that giant into my city. That is what you made a god of.
 
 @ISZARA
 Osla prayed to him for rain.
@@ -4721,10 +4967,19 @@ Vaelion bows his head slightly. He grants her the point.
 > Medium close-up, slow push in. {VAELION} speaks quietly, tired and sincere, pale gold eyes shining. Golden light rests steadily on his gaunt face. Behind him a crystal column pulses blue, and the dark goes on forever.
 
 @VAELION
-Wherever it walks, the world hesitates between two stories. Tonight it hesitates everywhere. I need only tell this engine one in which that man never took a crown. No Empire. No war with it. No treaty. Sixty children stay in school.
+Where the giant walks, the world hesitates between two stories. I need only tell this engine one in which that man never took a crown.
 
-@ISZARA
-And the villages you burned to get here?
+[Close-up, 9s] The light on his face does not move. He is telling the truth.
+> Close-up, static camera. Golden light rests perfectly still on the gaunt face of {VAELION} as he describes something he has dreamed of for years. His wet pale eyes look past everyone. Blackness behind him, slow drifting dust.
+
+@VAELION
+No Empire. No war. My sixty children stay in school.
+
+@ISZARA (off-screen)
+And the villages you walked it through?
+
+[Medium close-up, 10s] He turns to her. He does not look away.
+> Medium close-up, static camera. {VAELION} faces someone shorter and answers without defending himself, shoulders bent, open hands hanging. A steady golden beam falls across his ivory robe and the red ash on its hem. Darkness all around.
 
 @VAELION
 Nine that I know of. In this world I am a murderer. I should like it not to be the one we keep.
@@ -4733,13 +4988,18 @@ Nine that I know of. In this world I am a murderer. I should like it not to be t
 > Close-up over the shoulder of {VAELION}, a dark blurred shape in the foreground. {ORIANE_LUNE} faces him, trying not to listen, lips pressed tight, eyes wet. Warm golden light creeps across her face like a sunrise. Hushed and terrible.
 
 @VAELION
-It was the Empire that paid for your vats, I think. (She does not answer.) If you could see someone you lost again tonight, whose permission would you ask?
+The Empire paid for your vats, I think.
 
-[Wide shot, very slow dolly in, 10s] In the beams above the rings, a table appears. A candle, wine, a broken loaf. Tiberius and Aude, older than she remembers them, are arguing and laughing. Between them is an empty chair, pulled out, with a shawl laid over it. Aude raises her head toward the door, as if she heard someone on the stairs.
+She does not answer.
+
+@VAELION
+If you could see someone you lost again tonight, whose permission would you ask?
+
+[Wide shot, very slow dolly in, 10s] In the beams above the rings, the engine shows her that other world. A table appears. A candle, wine, a broken loaf. Tiberius and Aude, older than she remembers them, are arguing and laughing. Between them is an empty chair, pulled out, with a shawl laid over it. Aude raises her head toward the door, as if she heard someone on the stairs.
 > Wide shot, very slow dolly forward. Within golden beams above dark floating stone rings appears a ghostly supper: {TIBERE_AUDE}, an empty chair pulled out between them. The small red-haired woman turns her head as if hearing footsteps. Blackness all around.
 
 @ORIANE
-Aude’s let her hair grow.
+Tiberius. Aude. She’s let her hair grow.
 
 @DRO’ZHAN (watching the beams)
 It isn’t going dark. Why isn’t it going dark?
@@ -4751,12 +5011,18 @@ Because I am not lying to her.
 > Medium shot, static camera. {VAELION} turns calmly to {ISZARA_LUNE}, whose hand has gone still on her sword. A ghostly golden dinner table glows out of focus behind them. She looks as if she had been struck. Deep shadows.
 
 @VAELION
-Larethil has told me about Sheafdale. Eleven neighbors. Without the war, no one ever asks you for a list. They are at supper too, tonight. You need only stand aside.
+Larethil has told me about Sheafdale. Eleven neighbors. Without the war, no one ever asks you for a list. They are at supper too, tonight.
 
-Iszara looks at the table and the candle. For a moment it seems she will say yes.
+[Close-up, 11s] Iszara looks at the table and the candle. For a moment it seems she will say yes.
+> Close-up, slow push in. {ISZARA_LUNE} stares at a warm golden glow out of frame, tempted, her hard face almost soft. Then something closes in it. Tears stand in her eyes. Blue shadow on one side, darkness behind.
 
 @ISZARA
-Osla couldn’t read. Someone had to tell her what the paper said. She asked me who’d feed her goats. (A beat.) No. I’ve made a list before.
+Osla couldn’t read. Someone had to tell her what the paper said. She asked me who’d feed her goats.
+
+She shakes her head.
+
+@ISZARA
+No. I’ve made a list before.
 
 [Medium close-up, 9s] Dro’zhan raises his hand a little, like a pupil. There is no joke left in his voice.
 > Medium close-up, static camera. {DROZHAN_LUNE} raises one hand slightly like a pupil, ears flat, speaking in a small serious voice. A thin golden beam crosses the darkness behind him. Fear he does not hide.
@@ -4793,7 +5059,19 @@ You’ll have to come and take it.
 > Medium shot, slow dolly forward. {VAELION} and {ORIANE_LUNE} lay their palms side by side on {PYLONE}. The cloudy crystal darkens around their fingers like stirred water. Golden beams start to turn slowly through the dust. A solemn, blasphemous rite.
 
 @VAELION
-Speak to it as you would to a child who has never heard the story. (To the column.) There was a boy. Some say in Atmora, some say in High Rock. His own priests never agreed. (A beat.) He was seven. There was a fever that winter. It took him in three days. His mother buried him with a wooden horse, and nobody wrote it down.
+Speak to it as you would to a child who has never heard the story.
+
+[Close-up, 11s] He turns to the column and lowers his voice.
+> Close-up, static camera. {VAELION} brings his lips close to a glowing crystal column and tells it a story in a gentle low voice, eyes half closed. Blue light moves under the crystal surface like something listening. Gold dust, deep black.
+
+@VAELION
+There was a boy named Tiber Septim. Some say in Atmora, some say in High Rock. His own priests never agreed.
+
+[Close-up, 12s] Beside him, Oriane listens. Under her hand the crystal is getting warm.
+> Close-up, static camera. {ORIANE_LUNE} listens beside a glowing column, palm flat on the crystal, torn between horror and hope. Blue light climbs her wrist beneath the skin. A tear runs down. Golden beams turn slowly behind her head.
+
+@VAELION (off-screen)
+He was seven. There was a fever that winter. It took him in three days. His mother buried him with a wooden horse, and nobody wrote it down.
 
 A shock runs through the stone, like a door closing very far away.
 
@@ -4843,7 +5121,7 @@ That’s his voice. I held that boy’s head in the snow. That’s his voice.
 I can’t feel it.
 
 @DRO’ZHAN (off-screen)
-Like Quintus. She’s going like Quintus! She isn’t in his story!
+She’s fading, like Quintus at the inn! She isn’t in his story!
 
 [Close-up, 9s] Larethil draws back her blade. She looks at her white gloves. Through her own fingers she can see the scratches on the floor.
 > Close-up. {LARETHIL} raises one white-gloved hand and sees the scratched stone floor through her own fingers, the edges trembling like an old double exposure. Her severe composure cracks for the first time. Golden beam, black background.
@@ -4897,19 +5175,28 @@ Nothing. He waits. All the other voices have stopped with hers.
 @LINNEVE (off-screen)
 He always stops there. On that one.
 
-[Medium close-up, very slow push in, 10s] Oriane comes back to his side. She does not shout. She sounds like a pupil with a question.
+[Medium close-up, very slow push in, 12s] Oriane comes back to his side. She does not shout. She sounds like a pupil with a question.
 > Medium close-up, very slow push in. {ORIANE_LUNE}, holding her burned hand to her chest, stands beside {VAELION} and asks him something quietly, like a pupil after class. One golden beam lights them both. The dark waits.
 
 @ORIANE
 Why her?
 
 @VAELION
-She made the same mistakes as you. She began at the end. (A beat.) She came to see me the night before they sailed. She had walked up from the harbor in the rain, and she would not sit down, because she would have wet the chair. She said, “Master, I am not brave. I thought I was. Would you take my name off?”
+She made the same mistakes as you. She came to see me the night before they sailed for the war. She had walked up in the rain.
+
+[Close-up, 12s] His eyes are open, but it is another room he sees.
+> Close-up, static camera. {VAELION} speaks slowly, pale eyes fixed on something remembered, one golden beam trembling on his cheek. His long fingers move as if smoothing papers on a desk. Total darkness behind him, dust barely moving.
+
+@VAELION
+She would not sit, because she would have wet the chair. She said, “Master, I am not brave. I thought I was. Would you take my name off?”
+
+[Close-up, 6s] Oriane does not look at the engine. She looks at him.
+> Close-up, static camera. {ORIANE_LUNE} watches an old man with neither hatred nor pity, waiting for an answer, a burned hand held against her chest. One thin golden beam between them. The darkness behind her seems to lean closer.
 
 @ORIANE
 And what did you say?
 
-@VAELION
+@VAELION (off-screen)
 The list had already gone.
 
 [Black screen, 9s] Everything goes out. The beams, the crystal, the image of Nirn. There is only the breathing of an old man.
@@ -4935,13 +5222,18 @@ It was still on my desk.
 Why isn’t it stopping?
 
 @ORIANE
-Because nobody’s telling it anything. It’s still waiting for a world.
+It’s waiting to be told which world. So we tell it ours. Who’s in it.
 
-[Close-up, tilt down, 10s] Oriane puts her raw palm back on the crystal. She winces. Her other hand hangs at her side. The thumb finds the little finger. It is no longer shaking.
+[Close-up, tilt down, 12s] Oriane puts her raw palm back on the crystal. She winces. Her other hand hangs at her side. The thumb finds the little finger. It is no longer shaking.
 > Close-up. The raw burned palm of {ORIANE_LUNE} presses onto glowing crystal. Tilt down to her other hand, hanging at her side: thumb touches little finger, perfectly steady. Blue light climbs her arm. Breath fogging, white light, deep shadows.
 
 @ORIANE
-Linneve. She hears the stone before I do, and she sings flat, and no one’s told her. (The next finger.) S’rifa. She eats off everyone’s plate and says she isn’t hungry.
+Linneve. She hears the stone before I do, and she sings flat, and no one’s told her.
+
+Her thumb moves to the next finger.
+
+@ORIANE
+S’rifa. She eats off everyone’s plate and says she isn’t hungry.
 
 Linneve looks at her hands. Nothing shows through them now.
 
@@ -4951,8 +5243,17 @@ Linneve looks at her hands. Nothing shows through them now.
 @ISZARA
 Quintus. He cheats at cards and he’s bad at it. Dalia. She thanks people when she’s sending them to die.
 
+[Close-up, 11s] Dro’zhan has his cheek against the crystal. He can hardly breathe.
+> Close-up, static camera. {DROZHAN_LUNE} leans his cheek against glowing crystal, one arm wrapped around his broken ribs, speaking in short painful breaths, almost smiling. Blue and white light on his wet fur, darkness beyond.
+
 @DRO’ZHAN
-Mara-Lys. Her soup’s all salt, and she gave it to us for nothing. Nilo. He counted us. All of us, forty. He went to sleep on my arm and I didn’t dare move.
+Mara-Lys. Her soup’s all salt, and she gave it to us for nothing. Nilo. He went to sleep on my arm and I didn’t dare move.
+
+[Medium close-up, 7s] A fourth hand comes down on the crystal. It is Linneve’s, and it is solid.
+> Medium close-up, static camera. {LINNEVE_ELEVE} stretches up and lays her pale hand on a glowing crystal column beside three other hands, crying and speaking firmly. White and blue light on her face, dust falling, darkness drawing back.
+
+@LINNEVE
+Cassian Vel. He can’t tie a scarf.
 
 [Medium close-up, 10s] On his knees, Vaelion shouts the names of his dead over theirs. The answers come from further and further away. Then there are none. His voice breaks. Nirya kneels in front of him.
 > Medium close-up, static camera. {VAELION}, on his knees, shouts into the darkness until his voice breaks and nothing comes out. {NIRYA} kneels before him and holds his long face between her living hand and her wooden one. Cold white light.
@@ -4965,16 +5266,21 @@ Every morning you call the dead, Master. Four of us answer. You have never once 
 
 = CUT TO
 
-[Extreme low-angle wide shot, 10s] The bastion courtyard. A brass foot as big as a village comes down out of the fog and shuts out the sky. Water falls from it like a cloudburst. In the middle of the empty yard stand Dalia and Quintus, tiny, with a single lantern. Roof tiles tear loose.
+[Extreme low-angle wide shot, 10s] The bastion courtyard. The giant is standing over the fort. Its brass foot, as big as a village, comes down out of the fog and shuts out the sky. Water falls from it like a cloudburst. In the middle of the empty yard stand Dalia and Quintus, tiny, with a single lantern. Roof tiles tear loose.
 > Extreme low-angle wide shot. {BASTION_COUR} at night. A brass foot the size of a village descends through fog and blots out the sky, water raining from its rivets. Below, two tiny soldiers stand with a single lantern. Roof tiles tear loose. Miniature look, apocalyptic.
 
 @QUINTUS
 Sergeant, we should run.
 
 @DALIA
-On that leg? (She raises the lantern.) Stand up straight. If it’s got eyes, let it see us. Thank you.
+On that leg?
 
-[Epic wide shot, low angle, 10s] The foot stops. It is a hand’s breadth from the roof. The grinding dies away. For the first time the whole giant can be seen, standing into the clouds, leaning over, its face smooth and eyeless. There is no sound now except dripping water.
+She raises the lantern.
+
+@DALIA
+Stand up straight. If it’s got eyes, let it see us. Thank you.
+
+[Epic wide shot, low angle, 10s] The giant stops. Its foot is a hand’s breadth from the roof. The grinding dies away. For the first time the whole giant can be seen, standing into the clouds, leaning over, its face smooth and eyeless. There is no sound now except dripping water.
 > Epic low-angle wide shot, static camera. {NUMIDIUM} seen whole for the first time, frozen in mid-step above a tiny hill fort, head lost among moonless clouds, one foot hanging just over a rooftop. Water dripping. A single lantern far below. Awful silence.
 
 In the chamber, the column sings its three notes, and for the first time the tune goes through to its end.
@@ -4985,7 +5291,7 @@ In the chamber, the column sings its three notes, and for the first time the tun
 > Close-up. Ancient symbols kindle one by one inside dark cloudy crystal like embers being breathed on. The burned finger of {ORIANE_LUNE} follows them. Golden glow on her drained face, everything beyond in shadow.
 
 @ORIANE
-“Held until dawn.”
+“Held until dawn.” The giant.
 
 @DRO’ZHAN
 And at dawn?
@@ -5003,45 +5309,67 @@ Then it finishes its step.
 > Medium shot, slow motion. {SRIFA} drifts down out of a dark stone shaft carrying {IRIUS} on her back, a lantern swinging from her fist. They land in ash dust. Her yellow eyes search the golden gloom, wary and fierce.
 
 @S’RIFA
-Their ship is broken. Three old elves are sitting in the ash, holding hands. S’rifa didn’t like the quiet. (She feels his ribs.) How many?
+Their ship is broken. Three old elves are sitting in the ash, holding hands.
+
+She feels his ribs.
+
+@S’RIFA
+How many?
 
 @DRO’ZHAN
 One. One and a half.
 
-[Medium close-up, slow push in, 10s] Irius hops to the column on his stick. He has waited twenty years. New signs light up as he watches. His face falls as he reads.
+[Medium close-up, slow push in, 12s] Irius hops to the column on his stick. He has waited twenty years. New signs light up as he watches. His face falls as he reads.
 > Medium close-up, slow push in. {IRIUS}, leaning on a stick, reads glowing symbols inside a towering crystal column. Golden light slides across his scratched spectacles. Wonder drains slowly from his face and leaves dread. Dust, deep shadows.
 
 @IRIUS
 “I hold the giant and the moons. Break me, all falls. Keep me, someone keeps me.”
 
 @DRO’ZHAN
-Break it, then. No engine, no giant. What falls?
+Break it, then. No engine, no giant. What is there to fall?
 
-[Close-up, 9s] Vaelion is still on the ground at the foot of the column. He draws from his sleeve a page cut out of a book with a knife. He holds it up to Irius without rising.
+[Close-up, 11s] Vaelion is still on the ground at the foot of the column. He draws from his sleeve a page cut out of a book with a knife. He holds it up to Irius without rising.
 > Close-up. The long trembling hand of {VAELION} draws {PAGE_ARRACHEE} out of an ivory sleeve and holds it up toward someone standing over him. White-gold light, dust, shame in the slow gesture.
 
 @VAELION
 This belongs to your book, I believe.
 
 @IRIUS
-“As to the price.” (He looks up.) You cut it out. You knew.
+“As for the price.”
+
+He looks up.
+
+@IRIUS
+You cut it out. You knew.
 
 @VAELION
 You would not have come, and I had no key.
 
-[Medium shot, 10s] Irius reads the page by the light of a beam. The others have come closer.
+[Medium shot, 11s] Irius reads the page by the light of a beam. The others have come closer.
 > Medium shot, static camera. {IRIUS} holds an old page up to a thin golden beam and reads aloud with a failing voice. {ISZARA_LUNE} and {SRIFA} stand close on either side, faces half lit, listening like people hearing a sentence passed.
 
 @IRIUS
-“Without the moons the sea keeps no shore.” It would go over Anvil in a night. “Without the moons the children of the cats are born with no shape at...”
+“Without the moons, the sea keeps no shore.” It would drown Anvil in a night. “The children of the cat people are born with no shape at...”
 
 He stops. Everyone has looked at S’rifa. She holds her jacket shut with both hands and says nothing.
+
+[Medium close-up, 11s] Iszara puts herself in front of S’rifa.
+> Medium close-up, static camera. {ISZARA_LUNE} steps in front of {SRIFA}, shielding her, and gives a short order to someone off screen. The cat-woman holds her jacket closed over her belly, eyes wide. White-gold light, deep shadow behind them.
 
 @ISZARA
 We don’t break it. Read the rest.
 
 @IRIUS
-“One living soul sits, because it wishes to. While it sits, the giant lies in pieces. It may rise only when the stone wakes, a year on. If it rises before, the pieces remember.”
+“One living soul sits in the seat, because it wishes to. While it sits, the giant lies in pieces.”
+
+[Close-up, 12s] The page is shaking. Irius holds it closer to the light.
+> Close-up, static camera. {IRIUS} holds a trembling old page close to his scratched spectacles and reads the last lines, his mouth dry. A golden beam shines through the paper and shows a faded drawing of a figure seated under a column.
+
+@IRIUS
+“It may rise only when the crystal is full again, a year on. If it rises before, the pieces join.”
+
+@DRO’ZHAN (off-screen)
+Like the brass soldier in the ruin.
 
 [Medium close-up, 10s] Vaelion pulls himself up by the arm of the seat. Jazhira’s small bones are next to his hand.
 > Medium close-up, static camera. {VAELION} pulls himself up against a small stone seat where an ancient tiny skeleton sits in a blue shawl. He speaks humbly, almost begging. White-gold light on his ruined face, darkness behind.
@@ -5055,10 +5383,14 @@ Whoever sits there. Does the giant listen to him?
 @IRIUS
 It obeys him.
 
-@DRO’ZHAN (to Vaelion)
-So. Some night in spring. It’s quiet, and you’ve been thinking about her. What do you do with it?
+[Medium close-up, 11s] Dro’zhan limps up to the old elf, holding his side.
+> Medium two-shot, static camera. {DROZHAN_LUNE}, holding his broken ribs, stops before {VAELION} and asks him something quietly, without hatred. The old elf leans on a small stone seat. White-gold light between them, immense darkness behind.
 
-Vaelion looks at the beams. He could lie. Everyone would see it.
+@DRO’ZHAN (to Vaelion)
+So. Some night in spring, you’re thinking about that girl. And the giant does whatever you say. What do you do?
+
+[Close-up, 10s] Vaelion looks at the beams. He could lie. Everyone would see it.
+> Close-up, slow push in. {VAELION} glances up at steady golden beams, then lowers his eyes and answers with terrible honesty. Light and shadow divide his long face. Dust drifts between him and the camera. No one else moves.
 
 @VAELION
 I would hold out a month. Perhaps six. And then I would walk it.
@@ -5071,18 +5403,21 @@ The light stays clear. He moves away from the seat of his own accord.
 @IRIUS
 Then it’s me. No, listen. I mean it, look at the light. Twenty years I’ve wanted to be in this room.
 
+[Medium close-up, 10s] Iszara lets him finish. She is sorry to have to ask.
+> Medium two-shot, static camera. {ISZARA_LUNE} questions {IRIUS} gently, and his radiant smile slowly dies as he understands. A walking stick lies on the stone at their feet. Golden beams, tally-scratched floor, darkness beyond.
+
 @ISZARA
 Who works out the way home?
 
 @IRIUS
-I do. It’s only a matter of... (He understands.) Oh.
+I do. It’s only a matter of... Oh.
 
 @ISZARA
 And the way back here, in a year?
 
 Irius bends down and picks up his stick.
 
-[Wide shot, 10s] They stand in a circle around the seat. Iszara goes through them as she would before a night watch.
+[Wide shot, 12s] They stand in a circle around the seat. Iszara goes through them as she would before a night watch.
 > Wide shot, static camera. In {SALLE_PYLONE} a loose circle of exhausted figures stands around a small stone seat holding a tiny skeleton in a blue shawl. Nobody steps forward. Golden beams between them like the bars of a cage. Heavy silence.
 
 @ISZARA
@@ -5140,7 +5475,7 @@ I’m staying!
 
 It is almost night. Somewhere a stone ring begins to slip.
 
-[Medium close-up, 9s] Oriane crouches in front of her. She speaks low.
+[Medium close-up, 10s] Oriane crouches in front of her. She speaks low.
 > Medium close-up, static camera. {ORIANE_LUNE} crouches in near darkness before a seated figure whose bandaged hands grip her own knees. She speaks low and without reproach. One last thin golden beam falls between them.
 
 @ORIANE
@@ -5162,6 +5497,9 @@ Iszara opens her mouth. She has nothing to say.
 @DRO’ZHAN
 Seventy-five days you’ve carried this. I could have had it open and shut again and you’d never have known. I didn’t.
 
+[Close-up, 8s] Iszara does not take it at once.
+> Close-up, static camera. {ISZARA_LUNE} sits in near darkness staring at a small folded letter held out to her, more frightened than she was of any blade. One weak golden beam touches her cheek. Bandaged hands locked on her knees.
+
 @ISZARA
 It’s from my brother.
 
@@ -5177,7 +5515,7 @@ I know who it’s from. You only look like that about one person.
 @ISZARA
 “Iszara. I know you crossed out my name. The eleven families know it too. I told them. We raised a stone.”
 
-[Medium shot, reverse, 9s] The others listen. Vaelion, on the ground in the shadow, has raised his head.
+[Medium shot, reverse, 10s] The others listen. Vaelion, on the ground in the shadow, has raised his head.
 > Medium shot, static camera. {ORIANE_LUNE} and {DROZHAN_LUNE} listen without moving. Behind them, seated on the ground in shadow, a very old white-haired elf slowly raises his head. Golden light creeps back along the stone floor toward them, unnoticed.
 
 @ISZARA (off-screen)
@@ -5198,7 +5536,7 @@ She folds the letter along its creases. She gets up. The seat is empty. Above th
 
 ## 57. INT. THE PYLON CHAMBER. BEFORE DAWN
 
-[Medium shot from behind, 9s] Dro’zhan is looking at the arch. Beyond it is the shaft, and one star at the very top. He shifts from foot to foot. Everyone sees him do it.
+[Medium shot from behind, 11s] Dro’zhan is looking at the arch. Beyond it is the shaft, and one star at the very top. He shifts from foot to foot. Everyone sees him do it.
 > Medium shot from behind. {DROZHAN_LUNE} stands facing a dark stone archway that leads to a distant shaft with one star visible at the top. His weight shifts from foot to foot, ready to run. Golden light at his back, his long shadow reaching the exit.
 
 @S’RIFA
@@ -5220,7 +5558,7 @@ All right. I’m sick of the lot of you. I want some peace.
 @ORIANE
 Dro’zhan. You can’t charm it.
 
-[Medium shot, 10s] S’rifa walks up to him. She has understood something, and it makes her angry.
+[Medium shot, 11s] S’rifa walks up to him. She has understood something, and it makes her angry.
 > Medium shot, static camera. {SRIFA} strides up to {DROZHAN_LUNE} and stops a hand’s breadth from his face, ears flat, furious and frightened. He leans back. Dim amber light, a black column rising behind them. Two siblings, nowhere to run.
 
 @S’RIFA
@@ -5231,6 +5569,9 @@ What?
 
 @S’RIFA
 You once took the rings off a sleeping priest. Nobody ever caught you. Not once. And then a judge catches you, with six spoons.
+
+[Close-up, 7s] The beams go out one after another while he answers.
+> Close-up, static camera. {DROZHAN_LUNE} gives a weak lie with an attempt at a shrug as golden light drains from his face, leaving only the wet shine of two amber eyes in the blackness. Dust, silence, no way out.
 
 @DRO’ZHAN
 It was dark. I slipped.
@@ -5244,10 +5585,25 @@ Say it.
 > Close-up, very slow push in. {DROZHAN_LUNE} speaks with lowered eyes, all charm gone. As he goes on, golden light rises gradually over his torn ear and wet cheeks. Darkness behind him retreats. A confession.
 
 @DRO’ZHAN
-When the bell rang at the warehouse I was already on the roof. I heard you shout my name. I kept running. (A beat.) They told me Breakstone. You can’t break into Breakstone. So I took the first thing I saw on the judge’s table, and I sat down on his stairs. I sat there an hour. A maid stepped over me. In the end I had to knock over a vase.
+When the bell rang at the warehouse I was already on the roof. I heard you shout my name. I kept running.
+
+[Close-up, 12s] S’rifa’s face. She has waited a long time for this and does not help him.
+> Close-up, static camera. {SRIFA} listens without blinking, ears flat, jaw clenched, tears gathering in her yellow eyes as faint golden light begins to return around her. The blurred shoulder of her brother at the edge of frame. Deep shadow.
+
+@DRO’ZHAN (off-screen)
+They’d sent you to Breakstone. Nobody breaks into Breakstone. So I took the first thing I saw on a judge’s table, and sat down on his stairs.
+
+[Medium close-up, 11s] He has begun to shake.
+> Medium close-up, static camera. {DROZHAN_LUNE} stands with his hands hanging open, shaking slightly, eyes on the floor, telling the shameful end of a story. Golden light now reaches his chest and torn ear. Black column rising behind him.
+
+@DRO’ZHAN
+I sat there an hour. A maid stepped over me. In the end I had to knock over a vase.
 
 @S’RIFA (off-screen)
 Twelve days you were across from S’rifa.
+
+[Close-up, 7s] He looks up at her.
+> Close-up, slow push in. {DROZHAN_LUNE} finally raises his wet amber eyes to someone close in front of him and says the simplest thing he has ever said. Full golden light on his striped fur, darkness gone from his face.
 
 @DRO’ZHAN
 I’d come to get you. I didn’t know how to say I’d come late.
@@ -5258,7 +5614,7 @@ The light is full.
 > Medium close-up, static camera. {SRIFA} strikes the chest of {DROZHAN_LUNE} with her fist, once, then more weakly, then seizes his coat and buries her face in the fur collar. He holds her head. Warm golden light, dust drifting, both shaking.
 
 @S’RIFA (muffled)
-She’ll be born and you won’t be there.
+The baby will be born and you won’t be there.
 
 @DRO’ZHAN
 I’ll be holding the moon still for her. Somebody has to.
@@ -5281,7 +5637,7 @@ Dro’zhan is staying.
 
 S’rifa shuts her eyes. She has not heard him talk like that since they were children.
 
-[Wide shot, low angle, 10s] The three rings come down and turn around him. The blackened metal opens like ribs and closes behind his back. The light passes into his eyes. In its notch, the crystal goes out and turns grey.
+[Wide shot, low angle, 11s] The three rings come down and turn around him. The blackened metal opens like ribs and closes behind his back. The light passes into his eyes. In its notch, the crystal goes out and turns grey.
 > Low-angle wide shot. Three massive stone rings descend and turn around {DROZHAN_LUNE}, seated and tiny. Plates of blackened metal unfold like ribs and close behind him. Golden light fills his eyes. A small blue crystal beside him fades to dead grey.
 
 @DRO’ZHAN
@@ -5291,16 +5647,19 @@ Oh. I can see them. There’s Quintus, with a lantern. He’s shaking.
 And the giant?
 
 @DRO’ZHAN
-I can feel every bolt.
+It does what I tell it. I can feel every bolt.
 
 [Close-up, slow push in, 9s] He shuts his eyes. He sings the three notes backwards, very quietly: the middle one, the high one, the low one. The column takes them up after him, so loud that the dust rises from the floor.
 > Close-up, slow push in. {DROZHAN_LUNE}, eyes closed, sings three soft notes. The golden light throbs with each one, and dust lifts off the stone all around him in rings. His lips barely move. Vast resonance, black surroundings.
 
-Very far away, on a knee as high as a tower, a bolt begins to turn by itself.
+@ORIANE (off-screen)
+Backwards. He’s taking it apart.
+
+Very far away, on the giant’s knee, high as a tower, a bolt begins to turn by itself.
 
 ## 58. EXT. BASTION COURTYARD. DAWN, THEN MORNING, TWO DAYS LATER
 
-[Low-angle wide shot, 9s] The foot is still hanging above the roof, black against a grey sky. High up in the fog, a bolt as big as a barrel unscrews itself and drops out. Then a plate as wide as a barn door comes loose. It sinks toward the yard as slowly as a leaf.
+[Low-angle wide shot, 9s] The giant’s foot is still hanging above the roof, black against a grey sky. High up in the fog, a bolt as big as a barrel unscrews itself and drops out. Then a plate as wide as a barn door comes loose. It sinks toward the yard as slowly as a leaf.
 > Low-angle wide shot, slow motion. The colossal brass foot of a frozen giant hangs over a small fort at grey dawn. One huge riveted plate comes loose from its ankle and sinks through fog as slowly as a falling leaf. Awed silence, miniature look.
 
 [Epic wide shot, 9s] A thousand others follow. The giant comes apart from the head down, without a crash. For a moment the smooth face floats alone above the clouds. Then it opens along its seams, and there is only sky.
@@ -5342,22 +5701,43 @@ The pen comes down. “On duty.”
 @DALIA
 Then he’ll want paying.
 
-[Medium shot, slow dolly in, 10s] Quintus takes a yellow scarf from inside his coat and gives it to Linneve. He points to a door under the arcade. She runs. At the door she stops, one hand on the frame. In the dark of the room Cassian lies on a cot with a bandage around his belly and an iron on his wrist.
+[Medium shot, slow dolly in, 11s] Linneve comes down last. Quintus gives her the yellow scarf. Larethil, gloveless, holds out a folded letter.
+> Medium shot, static camera. {LARETHIL}, gloveless and dusty, holds out a folded letter to {LINNEVE_ELEVE}, who clutches a yellow scarf to her chest. Neither smiles. Brass plates and mud around them, funeral smoke behind, flat cold daylight.
+
+@LARETHIL
+Your letter to your father. I was told to keep it for now. I kept it too long.
+
+@DALIA (off-screen)
+You’re the daughter? He’s alive. That door. Thank you.
+
+[Medium shot, slow dolly in, 10s] Linneve runs to a door under the arcade. At the door she stops, one hand on the frame. In the dark of the room Cassian lies on a cot with a bandage around his belly and an iron on his wrist.
 > Medium shot from behind, slow dolly forward. {LINNEVE_ELEVE} stops in a dark doorway, clutching {ECHARPE_JAUNE} in one fist. Beyond her in the gloom {CASSIAN} lies on a cot, bandaged, one wrist chained to the wall. One blade of cold daylight between them.
 
 @CASSIAN (trying to sit up)
 Is anyone hurt?
 
 @LINNEVE
-A woman named Calara. She went out on the hull because of a rivet.
+A woman named Calara. She went out to mend what you filed.
 
-Cassian closes his mouth. Linneve goes in. She does not embrace him. She sits down on the end of the cot, and she stays.
+[Medium close-up, 8s] Cassian closes his mouth. Linneve goes in. She does not embrace him. She sits on the end of the cot and opens the letter in front of his eyes. The words are enormous.
+> Medium close-up, static camera. {LINNEVE_ELEVE} sits on the end of a cot and holds an open letter with very large handwriting before {CASSIAN}, whose face crumples. His chained wrist lies between them. One blade of cold light, dark stone room.
+
+@LINNEVE
+You said to write big.
+
+She stays.
 
 [Medium close-up, 10s] Oriane is alone against the hull. She has unfolded Calara’s paper. She reads it moving her lips, as she would a hard text.
 > Medium close-up, static camera. {ORIANE_LUNE} leans against the frosted hull of a metal ship and reads {PAPIER_CALARA}, her burned hands perfectly steady. Snow-like ash settles on her black hair. Grey morning light, funeral smoke drifting behind her.
 
 @ORIANE
-“To the court. I allowed the test. I was at the door. I let my pupil Oriane be condemned in my place. She is the best I ever taught, and I never told her so. Calara Vorian.”
+“To the court. I allowed the test. I was at the door. I let my pupil Oriane be condemned in my place.”
+
+[Close-up, 8s] She has to stop before the last line.
+> Close-up, static camera. {ORIANE_LUNE} lowers a small grey sheet of paper, breathes, and raises it again, tears running down while her hand stays perfectly still. Frosted metal behind her head, drifting smoke, pale winter light.
+
+@ORIANE
+“She is the best I ever taught, and I never told her so. Calara Vorian.”
 
 She folds it along its creases and puts it back in the same pocket.
 
@@ -5370,15 +5750,19 @@ They will hang me, I expect. I should like some paper first. Fifty-six sheets.
 @ORIANE
 Why fifty-six?
 
-@VAELION
-The families. They were told it was an honor. I never wrote to say that one of them had asked to stay at home.
+[Close-up, 11s] He tries to straighten his back to say it.
+> Close-up, static camera. {VAELION} forces his bent back straighter and speaks plainly of his fault, grey ash in the wrinkles of his face, white hair undone in the wind. Flat cold daylight, blurred guards behind him, no more shadow to hide in.
 
-Oriane takes the magnifying glass out of her pocket and puts it into his tied hands.
+@VAELION
+One for each pupil I lost. The families were told it was an honor. One of those children had asked to stay at home.
+
+[Close-up, 7s] Oriane takes the magnifying glass out of her pocket and puts it into his tied hands.
+> Close-up, static camera. Scarred young hands place {LOUPE} into the long bony hands of an old elf, bound at the wrists with rope. The fingers close around it slowly. Grey ash on the skin, cold daylight on the copper rim.
 
 @ORIANE
-Your eyes are bad. Write large.
+You said to give it back when I’d finished.
 
-[Medium shot, 10s] Serena is standing by the gate, her red cloak grey with mud. She has not slept either. Quintus passes with a stretcher. A small bronze axe swings outside his tunic. He sees that she has seen it. He looks at Iszara.
+[Medium shot, 10s] Serena is standing by the gate, her red cloak grey with mud. She has not slept either. Quintus passes with a stretcher. A small bronze axe, the sign of the forbidden god Talos, swings outside his tunic. He sees that she has seen it. He looks at Iszara.
 > Medium shot, static camera. {SERENA} stands rigid by a heavy timber gate. {QUINTUS} has stopped in front of her, a small bronze axe-shaped amulet hanging openly on his chest. Mud, smoke, crows on the wall. A dangerous pause, cold light.
 
 @ISZARA
@@ -5401,11 +5785,22 @@ I could read the name under the line the day it reached me. I had the whole vill
 @ISZARA
 You never sent for him.
 
+[Medium close-up, 12s] Serena looks at the ruined yard, the brass, the covered dead.
+> Medium close-up, static camera. {SERENA} looks away across a yard littered with brass and covered bodies, and admits something in a hard flat voice. Wind pulls at her muddy red cloak. Grey light on her scarred chin, crows behind her.
+
 @SERENA
-No. I needed eleven to keep the peace that month. Eleven was enough. (She lets go.) I’ll say so in front of the Council. All of it, with the date.
+No. I needed eleven to keep the peace that month. Eleven was enough.
+
+She lets go of the paper.
+
+@SERENA
+I’ll say so in front of the Council. All of it.
 
 @ISZARA
 They’ll break you.
+
+[Medium two-shot, 8s] The two women stand side by side, looking at the road.
+> Medium two-shot from behind, static camera. {SERENA} and {ISZARA_LUNE} stand side by side in a broken gateway, not looking at each other, facing a muddy road between black hills. Low smoke, grey sky, a crow on the gatepost.
 
 @SERENA
 How many days is it, on foot?
@@ -5438,7 +5833,7 @@ Behind her, a bolt is drawn. Then another.
 [Wide shot, 10s] The doors open one after another. Nobody speaks. A man with a scythe. Two girls with the same red hair. A woman holding a child by the wrist. They come to their doorsteps and stop there.
 > Wide shot, static camera. Along a sun-bleached village street, wooden doors open one by one. Silent villagers in work clothes step onto their thresholds and stand motionless, staring at one figure beside a red stone. White noon glare, black doorways behind them.
 
-[Medium shot, 10s] Joren is leaning on the last door, his arms folded. He has his sister’s nose. He lets her look at him.
+[Medium shot, 10s] Joren, her brother, is leaning in the doorway of the house where they grew up, his arms folded. He has his sister’s nose. He lets her look at him.
 > Medium shot, static camera. {JOREN} leans in a sunlit doorway, jaw tight, and does not move. In the foreground, out of focus, the shoulder of a woman in a rust-red cloak. Harsh noon light, deep black interior behind him.
 
 @JOREN
@@ -5450,18 +5845,22 @@ I was.
 @JOREN
 It’s harvest.
 
+[Close-up, 11s] The sweat runs into her eyes. She does not wipe it.
+> Close-up, static camera. {ISZARA} squints in hard white noon light, sweat and dust on her scarred face, admitting something shameful in short flat sentences. Behind her, out of focus, a bright empty dirt street and heat trembling over wheat.
+
 @ISZARA
-I got as far as the river in nine days. I sat there. Then I went back and started again. (A beat.) I did that a few times.
+I got as far as the river in nine days. I sat there. Then I went back and started again. I did that a few times.
 
 Joren says nothing. He does not step aside from the door.
 
-[Medium close-up, slow push in, 10s] Iszara turns to the stone, so that she has everyone at her back. Then she changes her mind and turns to face them. She takes out the list.
+[Medium close-up, slow push in, 12s] Iszara turns to the stone, so that she has everyone at her back. Then she changes her mind and turns to face them. She takes out the list.
 > Medium close-up, slow push in. {ISZARA} stands with a tall red stone behind her, facing the camera and the unseen villagers, and unfolds {LISTE_VAL}. Her scarred palms tremble. Merciless noon sun on every line of her face, sweat, dust.
 
 @ISZARA
-This is my writing. The Legion asked every post for the names of those who prayed to Talos. They gave me three days. I did it in one evening, at my kitchen table, because I wanted it over with.
+This is my writing. The Legion asked for the names of those who prayed to Talos. They gave me three days. I did it in one evening. I wanted it done.
 
-The paper shakes. She holds it in both hands.
+[Close-up, 6s] The paper shakes. She holds it in both hands.
+> Close-up, static camera. {LISTE_VAL} trembles between two scarred rope-burned hands in blinding white sunlight. Beyond it, out of focus, silent figures stand in dark doorways along a dusty street. Wind moves the edge of the paper.
 
 @ISZARA
 Berric. Osla. Fenn. Maude. Tillo. Garan.
@@ -5480,6 +5879,9 @@ Joren. That’s my brother. I crossed him out, and I left the others.
 
 The wind goes over the wheat. A door closes, quietly. The woman with the child has gone back in.
 
+[Medium shot, 12s] She has folded the paper. Her hands hang at her sides.
+> Medium shot, static camera. {ISZARA} stands with empty hanging hands before a tall red stone, facing silent villagers off screen, with nothing left to defend herself. White noon sun, short hard shadow at her feet, wheat hissing beyond.
+
 @ISZARA
 I went after them. I found the ditch, half a day up the road. I was too late to be any use. I’ve nothing else to tell you.
 
@@ -5492,8 +5894,16 @@ You’ve put two l’s in Tillo.
 @ISZARA
 Isn’t that right?
 
+[Close-up, 9s] Hild looks up. She has to tip her head right back to see Iszara’s face.
+> Close-up, high angle, static camera. {HILD} tips back her deeply lined face to look up at someone much taller, pale eyes narrowed in the sun, folding an old paper into her black apron. White light, dust, no pity and no hatred.
+
 @HILD
-It is. The priest always wrote it with one. (She folds the paper and puts it in her apron.) Are you eating here, or are you going back?
+It is. The priest always wrote it with one.
+
+She puts the paper in her apron.
+
+@HILD
+Are you eating here, or are you going back?
 
 [Close-up, 9s] Iszara unbuckles her belt. She leans her sword against the foot of the stone, among the dry stalks other people have left there.
 > Close-up at ground level. A worn short sword in its scabbard is laid upright against the base of a flaking red stone, among dried wheat stalks and old candle stubs. The scarred hand of {ISZARA} lets go of it slowly. White noon light, dust.
@@ -5523,12 +5933,20 @@ Three hundred and sixty-six.
 > Wide shot, very slow dolly forward. In {SALLE_PYLONE}, {DROZHAN_GARDIEN} sits tiny at the foot of the towering column, feet above the floor. Against the far wall {JAZHIRA} sleeps, nearly invisible, beside a small knotted bundle. Thin steady golden beams, endless dark.
 
 @DRO’ZHAN
-She said a year. Yesterday was a year. I’m not complaining, I’m counting. (A beat.) You did two months, and then what? How did you do the day after?
+She said a year. Yesterday was a year. You did two months, and then what? How did you do the day after?
 
-Jazhira sleeps. The beams have not moved. In its notch, the crystal is blue again.
+Jazhira sleeps.
+
+[Close-up, 9s] In its notch, the crystal is blue again. It is full. Someone could take his place, if someone came.
+> Close-up, slow rack focus. In the foreground {FRAGMENT} pulses in a notch of dark crystal. Behind it, {DROZHAN_GARDIEN} stares at the empty archway and talks to himself. Thin golden beams, dust, a year of silence.
 
 @DRO’ZHAN
-She fell in the river. She fell off a horse. She’s got a husband. (He looks at the light.) She isn’t coming.
+She fell in the river. She fell off a horse. She’s got a husband.
+
+He looks at the light.
+
+@DRO’ZHAN
+She isn’t coming.
 
 The light goes down.
 
@@ -5549,7 +5967,7 @@ By a day, she says.
 
 He tries to laugh. It comes out as something else. She looks away until he has finished.
 
-[Close-up, tilt down, 10s] Iszara sits on the floor, against the seat, and unrolls the paper on his knees. Names, dozens of them. No two are in the same hand. One is only a cross with a thumbprint.
+[Close-up, tilt down, 11s] Iszara sits on the floor, against the seat, and unrolls the paper on his knees. Names, dozens of them. No two are in the same hand. One is only a cross with a thumbprint.
 > Close-up, slow tilt down. {LISTE_VOLONTAIRES} unrolls across a brown wool blanket on thin furred knees. Names in black, brown and red ink, one of them only a cross and a thumbprint. Warm golden beam sliding over the paper, dark stone beyond.
 
 @DRO’ZHAN
@@ -5564,8 +5982,16 @@ Quintus. Dalia. Linneve, Oriane. Who’s Hild?
 @ISZARA
 She’s eighty-one. She says she sits all day anyway.
 
+[Close-up, 12s] He goes slower now. His claw stops under a name written very straight.
+> Close-up, static camera. {DROZHAN_GARDIEN} reads slowly down a long paper with one claw, glances up at someone, then reads on, his gaunt face coming back to life. Warm golden light from the side, dark stone chamber behind.
+
 @DRO’ZHAN
-Joren. (He looks at her. She does not answer.) Nilo? He’s eight!
+Joren.
+
+He looks at her. She does not answer.
+
+@DRO’ZHAN
+Nilo? He’s eight!
 
 @ISZARA
 Read what’s next to it.
