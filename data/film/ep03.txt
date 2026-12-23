@@ -1311,7 +1311,7 @@ He is. He’d walk for a day or two, and then he’d stop, with everything half 
 > Close-up on hands, static. The papery golden hands of {VAELION}, a finger and thumb held a small distance apart to show the size of something, above the wet rail of a gantry over {DOCK_FOG}. Orange glow, fog, patience.
 
 @VAELION
-There’s a small blue stone, like that. It’s where that map goes. I’ve been looking for it for thirty years. With that, he needn’t stop.
+There’s a small blue stone, like that. It’s where that map goes. I’ve been looking for it since the war. With that, he needn’t stop.
 
 [Medium shot, static, 10s] Vaelion’s house, above the dock. An old housekeeper with a basket of logs waits outside a bedroom door.
 > Medium shot, static. {ANRETH} stands waiting at a half-open bedroom door in a dark cold marble corridor, warm firelight spilling over her shoes. A stooped old figure approaches down the corridor. Silence, long habit.

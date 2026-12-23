@@ -17,17 +17,23 @@ No.
 @DRO’ZHAN
 Only you’ve been cross since breakfast.
 
-[Medium close-up, static, 4s] Yara looks at the cheese and doesn’t take it.
+[Medium close-up, static, 6s] Yara looks at the cheese and doesn’t take it.
 > Medium close-up, static. {YARA} looks at the cheese and doesn’t take it. Set in {MINE_ROAD}. Ember light, eyes on the fire, blame turned inward. Long lens, dark background, skin texture and tired eyes.
 
 @YARA
-I was asked before you. To take people down there.
+I was asked before you. To take people down into the Hollow Brass.
 
 [Medium close-up, static, 10s] Yara pokes the fire with the toe of her boot.
 > Medium close-up, static. {YARA} pokes the fire with the toe of her boot. Set in {MINE_ROAD}. Small firelight on a face like leather, words that cost her. Shallow focus, small natural movements, eyes doing most of the work.
 
 @YARA
-Elves. They were ever so polite. It was too much money. When it’s too much, there’s something they’re not telling you. So I said no.
+Elves. They were very polite. It was too much money. When it’s too much, there’s something they’re not telling you. So I said no.
+
+[Medium close-up, static, 11s] Ilmiril thinks that she is owed an explanation in return.
+> Medium close-up, static. {ILMIRIL}, wrapped in her cloak beside a small fire in {MINE_ROAD}, explains something across the flames, exact and tired. Ember light on one cheek, frost on the stones, long lens, dark background.
+
+@ILMIRIL
+They want a metal plate that was left there. The plans of a ship. We would like to have it before they do.
 
 [Medium close-up, static, 4s] Titus looks up from his bootlace.
 > Medium close-up, static. {TITUS} looks up from his bootlace. Set in {MINE_ROAD}. Ember light, frost, a voice that is not used to talking. The camera does not move, the face slightly off center.
@@ -1336,7 +1342,7 @@ Dro’zhan first. It’s always Dro’zhan first, today.
 [Insert, static, 5s] A pebble rolls across the rock and stops against his hand.
 > Insert, static. A small pebble rolls across bare rock in red evening light and stops against a furry clawed hand. Set in {PLATEAU}. Last red light, icy wind, cheek against stone.
 
-[Medium shot, static, 6s] Behind a boulder The man in the wool cap is lying on his stomach. He signs with his palm. Down.
+[Medium shot, static, 6s] Behind a boulder the man in the wool cap is lying on his stomach. He signs with his palm. Down.
 > Medium shot, static. {WOOL_CAP} lies flat behind a boulder, pressing his palm downward in warning. Set in {PLATEAU}. Sunset cold, wind in the fur, whispers. Long lens, dark background, skin texture and tired eyes.
 
 [Wide shot, static, 6s] Later. Titus and Ilmiril come over the edge on the blue rope, and then Tamsin, and they all lie down flat behind the rock.

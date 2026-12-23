@@ -5,11 +5,11 @@
 [Wide shot, static, 10s] A white tower with its head in the clouds. A city on an island, a bridge, a hundred vegetable carts, and three people walking between them.
 > Wide shot, static. {IMPERIAL_BRIDGE}. Three travelers on foot move slowly among ox carts loaded with cabbages toward the walled island. Flat white light, lake mist, crows, an enormous indifferent capital.
 
-[Wide shot, static, 11s] Titus, Dro’zhan and Ilmiril walk behind a cart of turnips, and the thief has taken one to eat.
+[Wide shot, static, 12s] Titus, Dro’zhan and Ilmiril walk behind a cart of turnips, and the thief has taken one to eat.
 > Wide shot, static. {TITUS_HAND}, {DROZHAN} and {ILMIRIL}, among carts on {IMPERIAL_BRIDGE}, walk behind a cart of turnips, and the thief has taken one to eat. Flat white morning, lake mist, travel dirt on their cloaks, small people in a big city.
 
 @DRO’ZHAN
-What are we going to say? You can’t just knock on a palace.
+What are we going to say? You can’t just knock on a palace and ask for a ship.
 
 @ILMIRIL
 Celinne has written to someone. We are to say that we’re expected.
@@ -369,7 +369,7 @@ Go on. The captain.
 > Medium shot, static. {TITUS_HAND}, holding a bridle in {STABLE_YARD}, would rather not. Cold mist, a horse’s cheek against his shoulder, more at home here than indoors. Quiet natural acting, eyes doing most of the work.
 
 @TITUS
-He got out, with nine men. He gave us something to eat. He told us to stay the night. He’d put a lantern in the window, for them.
+He got out, with nine men. He gave us something to eat. And there was a lantern in the window. He’d put it there for them.
 
 [Medium close-up, static, 7s] Dro’zhan says it from behind a post.
 > Medium close-up, static. {DROZHAN}, keeping well away from the hooves in {STABLE_YARD}, says it from behind a post. Cold mist, wet straw, suspicion of all large animals. Shallow focus, the background soft, natural unposed acting.
@@ -1338,7 +1338,7 @@ It’s the same rivets. It’s the same as the one down there. Look, they do tha
 > Medium close-up, static. {DROZHAN}, ankle deep in a puddle in {LAKE_HANGAR}, has stopped at an empty round place in the middle. Cold white light, dripping tarpaulins, a chatterbox filling a silence.
 
 @DRO’ZHAN
-That’s where the big one goes. The heart. You could sit in it.
+That’s where the big one goes. The heart. You could put your head in it.
 
 [Medium close-up, static, 4s] Ilmiril speaks to the clerk only.
 > Medium close-up, static. {ILMIRIL}, apart from the others in {LAKE_HANGAR}, speaks to the clerk only. Cold white light, swollen eyes, courtesy like a shut gate. Shallow focus, the background soft, natural unposed acting.

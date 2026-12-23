@@ -72,7 +72,7 @@ That’s what I’d like you to ask him.
 > Two-shot, slow tracking. {VAELION} and {LARETHIL}, walking side by side on wet stone in {DOCK_FOG}, stand watching the finger open again. Orange glow through fog, dripping water, two courteous people and something enormous behind them.
 
 @VAELION
-It does that. It isn’t awake. It’ll be some days before he can walk.
+It does that. It isn’t awake. It’ll be some weeks before he can walk.
 
 @LARETHIL
 And if they hear about it before then?
@@ -120,7 +120,7 @@ After that I don’t think he can be left there. Or anybody he’s been talking 
 > Medium close-up, static. {LARETHIL}, standing in {DOCK_FOG}, keeps her voice level. Orange glow through fog on one side of her face, riveted brass blurred behind, duty and unease. Quiet natural acting, shallow focus, background lost in the dark.
 
 @LARETHIL
-There are fourteen guards. And there’s whoever is in the cells.
+There are fourteen guards on at night. And there’s whoever is in the cells.
 
 @VAELION (off)
 Yes. I know. I did ask how many.
@@ -686,7 +686,7 @@ The little gate at the back’s locked. The water boy has the key round his neck
 > Medium shot, static. {DALIA}, behind an overturned bench in {PROPERTY_ROOM}, a sword in both hands, stands beside the doorway and taps each passing back with two fingers, her lips moving as she counts. Lantern light from one side, smoke above her, a person at the end of a long shift.
 
 @DALIA (under her breath)
-One, two. Brolin, three. And that’s four. Five.
+One, two. Brolin, and that’s four. Five. Six.
 
 [Close-up, static, 6s] Dalia looks back along the empty shelves.
 > Close-up, static. {DALIA}, standing in {PROPERTY_ROOM}, stops with two fingers in the air and looks back along the dark shelves. Lantern light, soot in the lines of her face, tired and very practical.
@@ -919,7 +919,7 @@ Go down to the archway and wait for me.
 
 ## 7. INT. THE CAPTAIN’S OFFICE. NIGHT
 
-[Wide shot, static, 7s] Varo in a breastplate and a nightshirt, is feeding a stove with ledgers. The wall behind him has cracks you could put a hand in.
+[Wide shot, static, 7s] Varo, in a breastplate and a nightshirt, is feeding a stove with ledgers. The wall behind him has cracks you could put a hand in.
 > Wide shot, static. A round tower room, {VARO_OFFICE}, where {VARO_NIGHT} kneels among heaps of ledgers, feeding them one by one into the stove. Red stove light against orange window light, dust sifting out of the cracks, a small domestic scene in a building about to fall.
 
 [Medium shot, static, 8s] Varo hears the door and does not turn round.
@@ -1511,7 +1511,7 @@ It’s shopping. Somebody’s written down their shopping.
 > Medium close-up, static. {ILMIRIL_CLOAK}, among {ROCKS}, reads a half page held close to her face, her lips slowing toward the end. Orange light on one cheek, rain in her hair, worn out and exact.
 
 @ILMIRIL
-“Complete the purchases before winter. Silence everyone who has read these accounts.” It’s signed Vaelion Sul.
+“Complete the purchases before winter and silence everyone who has read these accounts.” It’s signed Vaelion Sul.
 
 [Medium close-up, static, 10s] Ilmiril is still looking at the signature.
 > Medium close-up, static. {ILMIRIL_CLOAK}, among {ROCKS}, goes on looking at the signature at the bottom of the half page, disturbed. Orange light on one cheek, rain in her hair, worn out and exact.

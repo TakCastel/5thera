@@ -56,11 +56,11 @@ There was a door.
 @WIFE
 Thirty years I’ve been married to him. He’s never told me a story in his life. He couldn’t make one up.
 
-[Medium close-up, static, 10s] Caeso has a pencil out, and does not know where to put it.
+[Medium close-up, static, 12s] Caeso has a pencil out, and does not know where to put it.
 > Medium close-up, static. {CAESO}, on the seat of a wagon beside {TRODDEN_BARN}, has a pencil out, and does not know where to put it. Fading grey light, rain spotting his paper, helpless good manners.
 
 @CAESO
-I’m supposed to write down damage, for the Legate. Is it damage? I mean, have they lost the cows, or haven’t they?
+I’m only meant to be getting our stone home to the ship. And writing down damage. Is it damage? Have they lost the cows, or haven’t they?
 
 [Medium shot, static, 6s] The couple face the wagon, and the husband lifts the pail a little toward the strangers.
 > Medium shot, static. {FARMERS}, in the wet yard of {TRODDEN_BARN}, face the wagon, and the husband lifts the pail a little toward the strangers. Fading grey light, steam rising from the milk, a marriage cracking in one afternoon.
@@ -563,7 +563,7 @@ Do you know what she does with her hands? Junia. When she doesn’t know you?
 > Medium close-up, static. {LIVIA}, dripping by the fire in {BRIDGE_INN_ROOM}, puts both her hands behind her back, and shows an empty front. One lamp left, empty tables behind, talk that only happens at this hour.
 
 @LIVIA
-Like that. The two of them. As if you’d come to take something off her. And she looks up at you, and she’s ever so polite.
+Like that. The two of them. As if you’d come to take something off her. And she looks up at you, and she’s so polite.
 
 [Medium close-up, static, 9s] Livia brings one hand round again, slowly, and holds it out over the table, palm down.
 > Medium close-up, static. {LIVIA}, dripping by the fire in {BRIDGE_INN_ROOM}, brings one hand round again, slowly, and holds it out over the table, palm down. Red embers, mist white against the glass, laughter wearing thin.
@@ -1481,7 +1481,7 @@ Tell the lady it’s to be smashed, and the drawings burned. And hers first.
 > Medium close-up, static. {DROZHAN}, on a bench at the long table in {ROOF_HALL}, turns to the left, and thinks better of it. Lamplight, a full plate he keeps working on, eyes missing nothing.
 
 @DRO’ZHAN
-She’s right there. She can hear you.
+I’ve got my mouth full.
 
 [Medium close-up, static, 6s] Serena speaks from the far end, putting on her cloak.
 > Medium close-up, static. {SERENA}, standing at the head of the long table in {ROOF_HALL}, speaks from the far end, putting on her cloak. Lamplight on plain steel, canvas breathing overhead, a woman who has buried too many this month.

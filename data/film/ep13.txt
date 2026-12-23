@@ -123,7 +123,7 @@ No, no. I’d use up your lantern. I breathe a great deal when I’m happy.
 > Medium close-up, static. {IRIUS} remembers what they are here for, and stops smiling, in {HOPE_HATCH}. Blue light from the world above, red dust still falling. Quiet natural acting, shallow focus.
 
 @IRIUS
-It’s tomorrow night, you know. The dark. Three nights of it, and he can walk for all three. So there’s only today.
+It’s tomorrow night, you know. The dark. Three nights of it, and that giant can walk for all three. So there’s only today.
 
 [Medium shot, static, 11s] Ilmiril comes down to them, holding a small lead casket flat in both hands.
 > Medium shot, static. {ILMIRIL_MOON} comes down to them, holding {LEAD_BOX} flat in both hands, in {HOPE_HATCH}. Hard blue light on one side, black shadow on the other, perfect silence. The background falls away into darkness.
@@ -188,10 +188,10 @@ It doesn’t know it’s shut.
 Somebody’s been here.
 
 [Insert, static, 8s] Footprints in the ash. They are small, and bare.
-> Insert, static, high angle. {MOON_CHILDREN_PRINTS}, white lantern light sliding across them from one side, a larger shadow stopping at the edge. Total stillness, a shiver of recognition.
+> Insert, static, high angle. {MOON_CHILDREN_PRINTS} in red ash, white lantern light sliding across them from one side, a larger shadow stopping at the edge. Total stillness, a shiver of recognition.
 
-[Medium shot, static, 5s] Titus crouches and lays his bandaged hand beside one of the prints.
-> Medium shot, static. {TITUS_MOON} crouches and lays his bandaged hand beside one of the prints, on {MOON_PLAIN}. Blue light from the world above, no wind, nothing moving. Held breath, small human scale.
+[Medium shot, static, 5s] Titus crouches and lays his bad hand beside one of the prints.
+> Medium shot, static. {TITUS_MOON} crouches and lays his bad hand beside one of the prints, on {MOON_PLAIN}. Blue light from the world above, no wind, nothing moving. Held breath, small human scale.
 
 @TITUS
 This morning, I’d say. The edges are sharp.
@@ -551,8 +551,14 @@ Is that all it was? You just say it?
 @TITUS
 You just say it.
 
-[Medium shot, static, 6s] Titus picks up a lance that has fallen across the way and leans it on the wall, next to its owner. Then he goes on down.
-> Medium shot, static. {TITUS_MOON} picks up a lance that has fallen across the way and leans it on the wall, next to its owner. Then he goes on down, in {GUARDS_CORRIDOR}. One white lantern, darkness below.
+[Medium shot, static, 6s] Titus picks up a lance that has fallen across the way and leans it on the wall, next to its owner.
+> Medium shot, static. {TITUS_MOON} picks up a lance that has fallen across the way and leans it on the wall, next to its owner, in {GUARDS_CORRIDOR}. One white lantern, darkness below. Quiet natural acting, shallow focus.
+
+[Medium shot, static, 8s] There is a short sword in the belt of the nearer suit. Titus has had none since last night. He draws it out, and finds that he has to say something.
+> Medium shot, static. {TITUS_MOON} crouches in front of a seated empty suit of silver-grey armor in {GUARDS_CORRIDOR}, draws a plain old short sword from its belt and hesitates before the empty collar. White lantern light, dust, an awkward courtesy.
+
+@TITUS
+Sorry. I’ve lost mine.
 
 ## 5. INT. THE OBSERVATORY, THE GREAT HALL. DAY
 
@@ -1157,7 +1163,7 @@ You’ve got the box.
 > Extreme close-up, static. A drop of melted sugar slides down glittering crystals in {GREENHOUSE}, and in it, tiny and golden, shines the reflection of an oil lamp over a kitchen table. Warmth where there is none.
 
 [Wide shot, static, 9s] A low kitchen, a lamp, rain on the window. Eleven people are packed round one table, all talking at once.
-> Wide shot, static. {ELEVEN} eat supper together in {SABINA_KITCHEN}, passing bread, laughing, talking across each other. Warm golden lamplight, rain outside, an evening like any other.
+> Wide shot, static. {ELEVEN} eat supper together in {SABINA_KITCHEN}, passing bread, laughing, talking across each other. Warm golden lamplight, rain outside, an evening like any other. Steady frame, soft grain.
 
 [Medium shot, static, 7s] Titus is standing in the doorway with rain on his shoulders. Sabina looks up from the pot.
 > Medium shot, static. {TITUS_HOME} is standing in the doorway with rain on his shoulders. {SABINA} looks up from the pot, in {SABINA_KITCHEN}. Soft yellow light, ordinary evening noise. Shallow focus, the eyes do the work.
@@ -1377,7 +1383,7 @@ Come on, then.
 ## 10. INT. THE SUNBIRD. NIGHT
 
 [Long shot, static, 9s] A slender golden ship hangs in the black with its wings folded. Nothing holds it up. It trembles all over, like an arm that has carried something for too long.
-> Long shot, static. {SUNBIRD} glides through {THE_VOID}, wings folded, its whole pale hull shivering faintly with strain, a warm gold light along the keel. Beauty, exhaustion, silence.
+> Long shot, static. {SUNBIRD} glides through {THE_VOID}, wings folded, its whole pale hull shivering faintly with strain, a warm gold light along the keel. Stars all round, beauty, exhaustion, silence.
 
 [Medium shot, static, 8s] Vaelion stands in the middle of a pale cabin with one hand flat on a gilded rib. Nirya holds a cup to his mouth, because he cannot take his hand away.
 > Medium shot, static. {VAELION_SUNBIRD} stands in the middle of a pale cabin with one hand flat on a gilded rib. {NIRYA} holds a cup to his mouth, because he cannot take his hand away, in {SUNBIRD_CABIN}. Pale light on tired faces, red glow growing in the glass.
@@ -1446,7 +1452,7 @@ He died, and he didn’t die. It could be either. It’s the moons that settle i
 > Medium close-up, static. The old elf’s eyes are very bright. {NIRYA} wipes his chin, in {SUNBIRD_CABIN}. Pale light on papery skin, stars behind violet glass, terrible hope. Held breath, small human scale.
 
 @VAELION (off)
-I’ve been looking for that morning for eleven years. I’ve found it. I only need to tie the rope there, instead of here.
+I’ve been looking for that morning since the war. I’ve found it. I only need to tie the rope there, instead of here.
 
 [Medium close-up, static, 5s] Larethil says it slowly.
 > Medium close-up, static. {LARETHIL_MOON} says it slowly, in {SUNBIRD_CABIN}. White lamps, violet glass, stars crawling past. Quiet natural acting, shallow focus. The background falls away into darkness. Shallow focus, the eyes do the work.
@@ -1479,7 +1485,7 @@ I saw the list. When you were packing.
 Tavarion. Estre. Ondil. The army asked me for my best students. I put my own three at the top, so that nobody could say I’d kept them back.
 
 [Medium close-up, static, 6s] Larethil has two sisters. It takes her a moment.
-> Medium close-up, static. {LARETHIL_MOON} has two sisters. It takes her a moment, in {SUNBIRD_CABIN}. Pale light on tired faces, red glow growing in the glass. Held breath, small human scale.
+> Medium close-up, static. {LARETHIL_MOON} stands quite still and takes a moment before she can speak, in {SUNBIRD_CABIN}. Pale light on tired faces, red glow growing in the glass. Held breath, small human scale.
 
 @LARETHIL
 Nobody would have said it.

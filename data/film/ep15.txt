@@ -652,8 +652,8 @@ You’d come back for me?
 @ILMIRIL (off)
 Don’t. I’m still angry.
 
-[Medium close-up, static, 10s] Titus sits on his heels, his bandaged hand hanging.
-> Medium close-up, static. {TITUS_MOON}, in {PYLON}, sits on his heels, his bandaged hand hanging. Unsteady red light, slow dust, a man in a hurry to be punished. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 10s] Titus sits on his heels, his bad hand hanging.
+> Medium close-up, static. {TITUS_MOON}, in {PYLON}, sits on his heels, his bad hand hanging. Unsteady red light, slow dust, a man in a hurry to be punished. Shallow focus, small natural movements, eyes doing most of the work.
 
 @TITUS
 There were eleven of them. There was an old man, I gave him my arm up the steps. So what do I do?
@@ -1079,10 +1079,7 @@ Leave them there a bit, though.
 > Two-shot, static. {TITUS_MOON} and {DROZHAN_SEAT}, close together at the foot of the crystal column in {PYLON}, wait, neither wanting to be the one to say it. Steady deep red light, slow dust, a goodbye nobody is good at.
 
 @DRO’ZHAN
-You need me for the ship. For the singing. How are you going to get home?
-
-@DRO’ZHAN
-You’ll have to do it.
+You need me for the ship. For the singing. How are you going to get home? You’ll have to do it.
 
 @TITUS
 I can’t sing.

@@ -45,7 +45,7 @@ You’re only saying that.
 > Medium close-up, static. {DROZHAN_MOON}, by the gangplank in {ROOF_DOCK}, shakes his head. Blue light on wet fur, storm booming overhead, cheerful in a way that fools nobody. Shallow focus, the room behind falling away into shadow.
 
 @DRO’ZHAN
-No. I’ve got my dinner up here. I’m going to go up there, and I’m going to be sick over the side. You could stand next to me.
+No. It’s the moon! I’ve got my dinner up here. I’m going to get on, and I’m going to be sick over the side. You could stand next to me.
 
 [Medium close-up, static, 4s] Corvus thinks it over.
 > Medium close-up, static. {CORVUS}, at the bottom of a gangplank in {ROOF_DOCK}, thinks it over. Blue light on a pale round face, storm noise, feet that won’t go. Restrained natural acting, small breaths, nothing posed.
@@ -81,7 +81,7 @@ Yes. But if I tick it, then you’ve gone.
 > Medium close-up, static. {DALIA}, in the crowd by the gangplank in {ROOF_DOCK}, has hold of the big man’s collar and is putting it straight. Lantern light, rain on her breastplate, a soldier’s goodbye.
 
 @DALIA
-I’ve learned them off by heart, the names, in case the paper gets wet. So I’ll be at the gate, and you come in by the gate.
+I’ve learned the names off by heart, in case the paper gets wet. So you stop that giant, and you come in by the gate. I’ll be there.
 
 [Medium close-up, static, 4s] Titus nods. A very heavy blow, far overhead, makes the lanterns jump.
 > Medium close-up, static. {TITUS_MOON}, by the gangplank in {ROOF_DOCK}, nods. A very heavy blow, far overhead, makes the lanterns jump. Lantern light, storm overhead, counting what they’ve forgotten. The camera holds still on the face.
@@ -729,10 +729,10 @@ Yes.
 > Medium close-up, static. {KYNREEVE}, bent under the low ceiling of {HOPE_PASSAGE}, has noticed the loop, and the hand in it. Blue light on black armor, horns scraping brass, patient as a tax collector.
 
 @KYNREEVE
-That is a bad hand to hold a door with.
+That hand will not hold.
 
 @TITUS (off)
-It’s the one I’ve got.
+No.
 
 [Medium shot, handheld, 6s] Titus hits him as hard as he has ever hit anyone. The sword stops in the black armor, and stays there.
 > Medium shot, handheld. {TITUS_MOON} swings a short sword two-handed into the black breastplate of {KYNREEVE} in {HOPE_PASSAGE}, the blade stopping dead. Blue light, sparks, nothing accomplished. Restrained natural acting, small breaths, nothing posed.
@@ -887,7 +887,7 @@ Pull him up! Pull! Titus, what are you waiting for? Pull!
 > Wide shot, static. Tiny {HELVION} against the vast dark red moon, seen past an outstretched hand from the rail of {HOPE_DECK}, the distance growing. Total silence, frost, too late already.
 
 [Insert, static, 6s] The rope. There are some yards of it left, wound round Titus’s fist. He has only just seen it.
-> Insert, static. The frayed end of a rope wound round the bandaged fist of {TITUS_MOON} at the rail of {HOPE_DECK}, several loose yards of it floating beside him. Red moonlight, frost, a thought that came too late.
+> Insert, static. The frayed end of a rope wound round the maimed fist of {TITUS_MOON} at the rail of {HOPE_DECK}, several loose yards of it floating beside him. Red moonlight, frost, a thought that came too late.
 
 [Medium shot, static, 9s] Helvion stops reaching. He is pointing at something, hard, again and again. At the plate.
 > Medium shot, static. {HELVION}, hanging in {THE_VOID} under a curved brass hull, stops reaching. He is pointing at something, hard, again and again. At the plate. Red moonlight, frost on his eyebrows, a spanner in both hands, doing it properly.
@@ -910,14 +910,17 @@ It’s holding! It’s holding, Helvion!
 [Wide shot, static, 10s] Far off, very small, he lowers his arm.
 > Wide shot, static. {HELVION}, no bigger than a grain against the stars of {THE_VOID}, slowly lowers his pointing arm and is still. A dark red moon on one side, a blue world on the other, endless quiet.
 
-[Medium close-up, static, 4s] Irius in front of him, the red moon comes back into the middle of the glass.
-> Medium close-up, static. {IRIUS}, at the wheel in {HOPE_CABIN}, in front of him, the red moon comes back into the middle of the glass. Red moonlight through the glass, spectacles cracked, the sums going wrong in front of him.
+[Medium close-up, static, 4s] Irius sees the red moon come back into the middle of the glass.
+> Medium close-up, static. {IRIUS}, at the wheel in {HOPE_CABIN}, stares ahead as a red glow slides back to the center of his spectacles. Red moonlight through frosted glass, relief that nobody can enjoy.
 
 @IRIUS
 We’re straight. Tell him that we’re straight.
 
 [Insert, static, 7s] The calipers, on the rail.
 > Insert, static. {CALIPERS} hang from the rail of {HOPE_DECK}, swinging slowly although nobody touches them. Black stars, red moonlight along the worn brass, a man’s whole life in one tool.
+
+[Close-up on hands, static, 7s] A big hand with two fingers missing comes and takes them down. It puts them inside a coat, and stays there.
+> Close-up on hands, static. The maimed left hand of {TITUS_MOON} lifts {CALIPERS} off the rail of {HOPE_DECK} and tucks them inside his jerkin, against his chest. Red moonlight, frost on the cord, something kept safe too late.
 
 ## 9. INT. THE GLASS CABIN. THE VOID, LATE
 
@@ -1083,8 +1086,8 @@ I should have pulled.
 @ILMIRIL
 Give me your hand. It’ll freeze. The bad one.
 
-[Close-up on hands, static, 8s] Titus gives her the bandaged hand. She holds it between her burned ones. Neither of them says anything about it.
-> Close-up on hands, static. The bandaged hand of {TITUS_MOON} rests between two slim burned golden hands in {HOPE_CABIN}, a faint shimmer of warmth between them, frost melting. Dim blue light, not forgiveness, only heat.
+[Close-up on hands, static, 8s] Titus gives her the bad hand. She holds it between her burned ones. Neither of them says anything about it.
+> Close-up on hands, static. The maimed left hand of {TITUS_MOON} rests between two slim burned golden hands in {HOPE_CABIN}, a faint shimmer of warmth between them, frost melting. Dim blue light, not forgiveness, only heat.
 
 ## 10. INT. THE GLASS CABIN. DAWN
 
@@ -1109,11 +1112,11 @@ We’re all born as big as your hand. And then it depends what’s up there. My 
 @AUDE
 And what was up there for you?
 
-[Medium close-up, static, 7s] Dro’zhan thinks of the woman who told him.
-> Medium close-up, static. {DROZHAN_MOON}, gripping the wheel in {HOPE_CABIN}, thinks of the woman who told him. Red light flooding the glass, ears flat, ready to scream. Soft grain, dark edges, eyes doing the work.
+[Medium close-up, static, 7s] Dro’zhan once asked the same thing at home.
+> Medium close-up, static. {DROZHAN_MOON}, gripping the wheel in {HOPE_CABIN}, looks out at the white moon and remembers something from home. Red light flooding the glass, ears flat, ready to scream. Soft grain, dark edges, eyes doing the work.
 
 @DRO’ZHAN
-She said there was a cloud. She said, we’ll just have to see.
+My mother says there was a cloud. She said, we’ll just have to see.
 
 [Insert, static, 6s] In the passage a spoon that has been hanging in the air since supper turns round, and sets off toward the bow. A cap follows it.
 > Insert, static. A spoon and a knitted cap hang in the air in {HOPE_PASSAGE}, then drift slowly and steadily together in one direction. Pale silver light through a hatch, something enormous beginning to pull.

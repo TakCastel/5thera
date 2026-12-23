@@ -61,11 +61,11 @@ I’ve got to go and see about a rope.
 @OLVAR
 No. Not without the Legate’s name on the bottom. I’m sorry. I don’t even know what’s in there. I’ve got fifty soldiers, and they’re guarding a box.
 
-[Medium close-up, static, 7s] Ilmiril holds out the safe-conduct once more.
+[Medium close-up, static, 11s] Ilmiril holds out the safe-conduct once more.
 > Medium close-up, static. {ILMIRIL}, hood held shut on {ANVIL_DOCK}, holds out the safe-conduct once more. Low grey sky, stares from every doorway, courtesy as armor. Grain in the shadows, shallow focus, nothing else moving.
 
 @ILMIRIL
-This has her seal on it.
+It’s a blue stone. We need it for our ship. This has the Legate’s seal on it.
 
 @OLVAR (off)
 It says you can walk about. You can walk about.
@@ -469,7 +469,7 @@ He gave his word. You heard him.
 > Medium shot, static. {DALIA}, on a crate in front of frightened people on {ANVIL_DOCK}, climbs on a crate because somebody has to. Grey morning, hoarse voice, no gift for speeches.
 
 @DALIA
-I was at Breakstone. They knocked, and they’d got papers, so we opened. There were fourteen of us. I’m not good at this. That’s all I’ve got to say.
+I was at Breakstone. They knocked, and they’d got papers, so we opened. There were fourteen of us on watch. I’m not good at this. That’s all I’ve got to say.
 
 [Wide shot, static, 7s] The militia stand a moment longer, and the man goes back and picks up his pike.
 > Wide shot, static. {MILITIA}, bunched together on {ANVIL_DOCK}, stand a moment longer, and the man goes back and picks up his pike. Grey morning, pikes at all angles, twenty people wanting to go home.
@@ -552,7 +552,7 @@ He moved his foot. Lean on it now. Lean.
 > Low angle, static. On a tiled roof above {HARBOR_GATE} stands {TOMAS}, legs apart, drawing his long bow again with an offended face, black clouds racing behind him. Smoke, rain starting, unexpected help.
 
 @TOMAS
-That’s one! Nobody say anything about sleeves!
+That’s one! Cass! That’s one!
 
 [Medium close-up, static, 4s] Cassian drops down behind the sacks beside the soldier.
 > Medium close-up, static. {CASSIAN}, a bruised eye and no ring, in {HARBOR_GATE}, drops down behind the sacks beside the soldier. Dirty yellow light, smoke, a man with nowhere better to be.
@@ -599,14 +599,14 @@ Sixteen. Seventeen. Where’s Pieter? Seventeen.
 [Wide shot, static, 9s] Down the north road come thirty-one men, not in step. In front of them, on foot, a stout captain with no sword belt.
 > Wide shot, static. {VARO} trudges at the head of a loose column of tired mud-covered legionaries on the road behind {HARBOR_GATE}, no belt, coat open. Black cloud, smoke, men who have walked for days.
 
-[Medium close-up, static, 7s] Dalia has not lowered the sword.
+[Medium close-up, static, 9s] Dalia has not lowered the sword.
 > Medium close-up, static. {DALIA}, soot-streaked in {HARBOR_GATE}, has not lowered the sword. Dirty yellow light, smoke, counting heads, voice nearly gone. Grain in the shadows, shallow focus, nothing else moving.
 
 @DALIA
 They let you out.
 
 @VARO (off)
-Hello, Dalia. I’ve brought thirty-one. Where do you want them?
+Hello, Dalia. I’ve brought thirty-one, from the forts on the way. Where do you want them?
 
 [Close-up, static, 4s] Dalia asks him what the rules say she must.
 > Close-up, static. {DALIA}, soot-streaked in {HARBOR_GATE}, asks him what the rules say she must. Dirty yellow light, smoke, counting heads, voice nearly gone. Quiet natural acting, eyes doing most of the work.
@@ -783,8 +783,8 @@ The hall! Come on, in the hall! Under the ropes!
 [Close-up, static, 6s] The door has opened the width of a hand, and stuck. There are fingers in the gap.
 > Close-up, static. Many fingers, old and small, grip the edge of a heavy plank door jammed open by a hand’s width in {HALL_FIRE}, smoke pouring out between them. Orange light, coughing, unbearable.
 
-[Medium close-up, static, 5s] Titus comes along the dock running, the pike still in his hand, and throws it away.
-> Medium close-up, static. {TITUS_HAND}, before the jammed door of {HALL_FIRE}, comes along the dock running, the pike still in his hand, and throws it away. Firelight and storm dark, sweat, one thing in the world to do.
+[Medium close-up, static, 5s] Titus comes along the dock running, sees the fingers in the gap, and runs faster.
+> Medium close-up, static. {TITUS_HAND}, before the jammed door of {HALL_FIRE}, comes running along the dock, sees fingers in the gap of the door, and runs faster. Firelight and storm dark, sweat, one thing in the world to do.
 
 [Wide shot, static, 8s] Two hundred paces off, at the other end of the dock, four soldiers are carrying a crate out of Warehouse 7.
 > Wide shot, static, down the whole length of {ANVIL_DOCK}. {SYLLANDIL} walks beside four golden soldiers who carry {HEART_CRATE} toward a longboat. Storm dark, nobody left to stop them, wind. Shallow focus, the background soft, natural unposed acting.

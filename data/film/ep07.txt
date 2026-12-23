@@ -77,6 +77,9 @@ Long?
 @DRO’ZHAN
 No. Not long.
 
+[Medium close-up, static, 8s] Dro’zhan has thought of something else that he can give him.
+> Medium close-up, static. {DROZHAN}, propped on his elbows behind a boulder on {PLATEAU}, leans a little closer and speaks low and earnestly. Low red sun across his whiskers, wind in his fur, trying hard to do this properly.
+
 @DRO’ZHAN
 We counted from his crosses. We’d all be lying there otherwise. She shut his eyes for him.
 
@@ -394,7 +397,7 @@ What do you hear?
 It’s like that. It’s a sort of hum. You know when there’s a wasp in another room.
 
 @ILMIRIL (off)
-I can’t hear that. I’ve carried it all day.
+I only feel it. In my teeth.
 
 @LINNEVE
 No. Nobody does.
@@ -503,6 +506,9 @@ Tell them what?
 
 @CASSIAN (off)
 I’m not going to do it. All right? I’d made up my mind, I wasn’t ever going to do it. So it doesn’t matter what it says.
+
+[Close-up on hands, static, 4s] Cassian’s hand goes into his jacket pocket, and comes out empty.
+> Close-up on hands, static. The gloved hand of {CASSIAN} digs into a worn jacket pocket in {NARROWS}, stops, and comes out empty, the fingers opening on nothing. Edge of the lantern light, cold blue rock behind, a small private alarm.
 
 @CASSIAN (off)
 Where’s...
@@ -1182,7 +1188,7 @@ Then they know the way.
 
 ## 9. EXT. THE SHEEPFOLD. DAWN
 
-[Wide shot, static, 8s] The fold wait round a turf fire, and all of them turn as three people come down the path.
+[Wide shot, static, 8s] The people of the fold wait round a turf fire, and all of them turn as three people come down the path.
 > Wide shot, static. {SHEEPFOLD}, with {YSOLDE} and a few villagers around a fire, wait round a turf fire, and all of them turn as three people come down the path. Grey dawn, frost, woodsmoke lying flat, people who have been up all night.
 
 [Medium close-up, static, 9s] Ysolde goes to meet them, counting.

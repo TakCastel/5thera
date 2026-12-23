@@ -14,6 +14,15 @@ If the elf’s sick over the side, that’s fine. If she’s sick on the boards,
 @DRO’ZHAN (off)
 She’s not sick. She’s tired.
 
+[Medium close-up, static, 11s] Titus answers for all of them, since the man is only making conversation.
+> Medium close-up, static. {TITUS}, hood up at the rail of {FERRY}, answers without taking his eyes off the grey water. White mist, creaking rope, a man who would rather not be asked anything. Shallow focus, small natural movements.
+
+@FERRYMAN (off)
+And what do you want in Wayrest?
+
+@TITUS
+There’s a woman there. A friend of hers died. We said we’d go and tell her.
+
 [Medium shot, static, 12s] Odo spits on his palms, takes hold of the rope again and nods at the far bank.
 > Medium shot, static. {FERRYMAN}, hauling the rope on {FERRY}, spits on his palms, takes hold of the rope again and nods at the far bank. Flat white mist light, wet rope, dripping willows, a working man’s grumble. Steady frame, shallow focus, breath and small gestures only.
 
@@ -492,7 +501,7 @@ It’s stew. Beds are up the stairs. I lock the back door at ten.
 > Medium shot, static. {VAELOR} gets up from a small table where he was eating alone, his bowl in one hand. Set in {DARK_LANTERN}. Lantern light, perfect manners, a wine jug near his elbow.
 
 @VAELOR
-Would you forgive me? I’ve had supper by myself for eleven days. I’ve begun talking to the spoon.
+Would you forgive me? I’ve had supper by myself for nine days. I’ve begun talking to the spoon.
 
 [Medium close-up, static, 9s] Vaelor sits down, and thanks them as though they had done him a kindness.
 > Medium close-up, static. {VAELOR} sits down, and thanks them as though they had done him a kindness. Set in {DARK_LANTERN}. Warm lantern light, a lovely smile, eyes that miss nothing. Steady frame, background soft, breath and small gestures only.
@@ -753,7 +762,7 @@ Stay here, please.
 [Medium shot, slow tracking, 6s] Ilmiril walks across the street, and people get out of her way.
 > Medium shot, slow tracking. {ILMIRIL} walks straight across a crowded wet street, and people step out of her way without knowing why. Set in {FISH_STREET}. Cold light, chin raised, disgust kept out of sight.
 
-[Over-the-shoulder shot, static, 6s] Ilmiril stops in front of The man with the fish. She does not greet him.
+[Over-the-shoulder shot, static, 6s] Ilmiril stops in front of the man with the fish. She does not greet him.
 > Over-the-shoulder shot, static. Over the shoulder of {ILMIRIL}, {FISH_WATCHER} sees her and pulls his heels together. Set in {FISH_STREET}. Grey daylight, fish scales, voices kept very low. Steady frame, background soft, breath and small gestures only.
 
 @ILMIRIL
@@ -996,7 +1005,7 @@ And there’s that one.
 > Close-up, slow push in. {CELINNE} reads a single sheet of paper once and lowers it slowly. Set in {NAHLA_SHOP}. Candlelight, a precise face losing its footing. Long lens, dark background, skin texture and tired eyes.
 
 @CELINNE
-“Every person who has read this account is to be silenced.” Vaelion Sul. I see.
+“Complete the purchases before winter and silence everyone who has read these accounts.” Vaelion Sul. I see.
 
 [Close-up on hands, static, 6s] She takes a pen, dips it, and puts in a comma that was missing.
 > Close-up on hands, static. A thin old hand dips a pen in ink and adds one small comma to a handwritten order beside a candle. Set in {NAHLA_SHOP}. One candle, walls of old books, a voice kept low.

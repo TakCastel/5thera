@@ -1135,6 +1135,7 @@ So keep him warm.
 [Two-shot, static, 9s] Ammar and Ilmiril sit close, she lays both palms on his chest and the air above them begins to shimmer.
 > Two-shot, static. {AMMAR} and {ILMIRIL_CLOAK}, close together against a pale boulder in {HOLLOW}, sit close, she lays both palms on his chest and the air above them begins to shimmer. Flat grey light, wind, tenderness between strangers.
 
+@AMMAR
 Oh. Oh, that’s nice. Thank you. That’s very kind.
 
 [Medium close-up, static, 8s] Ammar shuts his eyes for a moment, then opens them again.
@@ -1228,6 +1229,7 @@ Are the papers wet?
 No.
 
 @AMMAR
+You didn’t look.
 
 [Close-up on hands, static, 10s] Titus opens the case and looks. One corner of the list is dark with blood. He folds it under.
 > Close-up on hands, static. {TITUS_BOOTS}, kneeling beside a pale boulder in {HOLLOW}, opens {CASE} on his knee, finds a corner of paper dark with blood and folds it under, out of sight. Thin white light, thick scarred fingers trying to be careful with paper, a small kind lie.
@@ -1235,6 +1237,7 @@ No.
 @TITUS
 They’re dry.
 
+[Medium close-up, static, 9s] Ammar tries to reach the papers and cannot.
 > Medium close-up, static. {AMMAR}, sitting against a pale boulder in {HOLLOW}, tries to reach the papers and cannot. Flat grey light, wet grass, no wind at all, his skin gone ashen, gentle and terrible.
 
 @AMMAR
@@ -1276,6 +1279,7 @@ Two n’s.
 @AMMAR
 Give her that. She has the other half. So she’ll know it’s not just anybody.
 
+[Medium close-up, static, 6s] Ammar looks past him at the cat-man in the grass.
 > Medium close-up, static. {AMMAR}, sitting against a pale boulder in {HOLLOW}, looks past him at the cat-man in the grass. Flat grey light, wet grass, no wind at all, his skin gone ashen, gentle and terrible.
 
 @AMMAR
@@ -1342,9 +1346,6 @@ Not any more. The narrows are shut.
 
 @MAKELA
 Elves?
-
-@TITUS (off)
-Yes.
 
 @TITUS (off)
 Yes.

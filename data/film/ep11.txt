@@ -87,13 +87,13 @@ Say it quickly. And say it into your collar.
 > Medium close-up, static. {IRIUS}, crouched in {HEART_CHAMBER}, holds up one inky finger. Cold blue light from below, breath white, whispering much too loudly. Steady frame, one source of light, deep shadow around.
 
 @IRIUS
-Three things. A clamp. It’s a big brass ring, it goes round the stone, to stop her catching fire. There’s one in a vault on the lake.
+She can’t go to the moon without three things. A clamp. It goes round the stone, to stop her catching fire. There’s one in a vault, by the lake.
 
 [Medium close-up, static, 12s] Irius puts up a second, and forgets it.
 > Medium close-up, static. {IRIUS}, crouched in {HEART_CHAMBER}, puts up a second, and forgets it. Blue light in his spectacles, frost on his cuffs, counting on his fingers. Shallow focus, the room behind falling away into shadow.
 
 @IRIUS
-And a chart, or we shan’t know where to turn. There’s a library under the city that nobody goes to. I went once. I got as far as the stairs.
+And a chart of the sky, or we shan’t know where to turn. There’s a library under the city. I went once. I got as far as the stairs.
 
 [Medium close-up, static, 5s] Dro’zhan has his knees against his chin, there is so little room.
 > Medium close-up, static. {DROZHAN}, among coils of rope in {ROOF_DOCK}, has his knees against his chin, there is so little room. Blue glow on his whiskers, sawdust in his fur, half amused.
@@ -128,7 +128,7 @@ They’ve all gone to stand in front of it. I’ve got carpenters.
 @CALARA
 They do that. I sleep with it under my back. If anybody wants it he’ll have to turn me over.
 
-## 2. INT. VILVERIN, THE GUARD POST. D74
+## 2. INT. VILVERIN, THE GUARD POST. DAY
 
 [Wide shot, static, 7s] White steps going down under a lake shore. At the bottom, a table, a lamp and a man in a very clean breastplate.
 > Wide shot, static. {HESTOR} sits alone at a small table with an oil lamp at the top of the stairs to {VILVERIN}, wet white stone all round. Dripping water, pale blue glow from below, a post nobody visits.
@@ -330,7 +330,7 @@ That’s disgusting.
 @DRO’ZHAN (off)
 It’s wonderful! It’s like eating a saddle! Keep going, stay there. The whole village was out digging.
 
-[Insert, static, 6s] The last wire comes away. The box opens like a flower. Inside, a ring of dark brass as wide as a cartwheel.
+[Insert, static, 6s] The last wire comes away. The box opens like a flower. Inside, a ring of dark brass as wide as the top of a barrel.
 > Insert, static. {CLAMP} lies revealed as the sides of a copper box fall open on a pedestal in {VILVERIN}. Weak white light, dust sliding off dark metal, nobody cheering yet.
 
 [Medium shot, handheld, 7s] They back out, the ring between them, she last, the light in her hands no larger than a pea. All along the walls people are sitting up.
@@ -345,7 +345,7 @@ Did they find them? The cheeses?
 @DRO’ZHAN (off)
 Four.
 
-## 4. INT. THE LIBRARY UNDER THE CITY. D76
+## 4. INT. THE LIBRARY UNDER THE CITY. DAY
 
 [Wide shot, very slow push in, 9s] The bottom of a very long staircase. A counter, an open register, an inkwell. Behind it shelves go up into the dark. A pen rises by itself and dips itself in the ink.
 > Wide shot, very slow push in. {OLD_LIBRARY}, a quill rising by itself above an open register and dipping itself in an inkwell. One lamp entering from the stairs, dust falling like snow, someone has been waiting for a very long time.
@@ -458,7 +458,7 @@ It’s due back in two weeks. It’s always two weeks. Will you be bringing it b
 @TITUS
 We’ll try.
 
-## 5. INT. THE ROOF. SECOND RETURN. D78
+## 5. INT. THE ROOF. SECOND RETURN. DAY
 
 [Wide shot, static, 7s] The yard, in the rain. It is the middle of the day, and there is no hammering.
 > Wide shot, static. {ROOF_YARD} in thin rain at midday, half covered with new beams, tools lying where they were put down, nobody working, one small group round a barrel by the wall. Grey light, a silence that is wrong.
@@ -681,7 +681,7 @@ It was me that said it was Helvion. It wasn’t. I was wrong. I said it in front
 @HELVION
 Sit down. It’s getting cold.
 
-## 7. EXT. BLACK MARSH. D81
+## 7. EXT. BLACK MARSH. DUSK
 
 [Wide shot, static, 8s] Four figures walk in black water among trees as big as towers. It gets dark, and green lights come out between the trunks.
 > Wide shot, static. Four small figures wade in a line behind {MARSH_GUIDE} through {BLACK_MARSH} at dusk, green lights rising between giant trunks. Warm mist, dripping, a place that has never wanted visitors.
@@ -930,7 +930,7 @@ What did you want to ask it?
 @DRO’ZHAN
 Nothing. It wouldn’t have known.
 
-## 10. INT. THE ROOM NEXT TO THE KITCHEN. D84
+## 10. INT. THE ROOM NEXT TO THE KITCHEN. DAY
 
 [Wide shot, static, 7s] Forty people stand in line at a table. Each one writes the same sentence and goes back to work.
 > Wide shot, static. A long line of {ROOF_WORKERS} waits in {ROOF_HALL} to write one sentence each on a sheet of paper, {CAESO} blotting and stacking the pages. Lamplight, scratching pens, sidelong looks.
@@ -993,7 +993,7 @@ I buried him.
 > Medium close-up, static. {MEROVAL}, standing at a table in {MEROVAL_ROOM}, sees that they won’t shout, and it seems to help him. Lamplight, spotless cuffs, relieved to be able to talk at last.
 
 @MEROVAL
-I was fourteen when they burned the capital. My mother hung wet sheets over the windows. You could hear people in the street, and then you couldn’t.
+I was a boy when they burned the capital. My mother hung wet sheets over the windows. You could hear people in the street, and then you couldn’t.
 
 [Medium close-up, static, 12s] Meroval leans on the table with both hands, wanting them to follow.
 > Medium close-up, static. {MEROVAL}, standing at a table in {MEROVAL_ROOM}, leans on the table with both hands, wanting them to follow. One lamp, his neat face coming slowly undone. Shallow focus, the room behind falling away into shadow.
@@ -1073,7 +1073,7 @@ And what else have you done to ours?
 @MEROVAL
 That’s everything. I think that’s everything.
 
-## 11. INT. THE DRY DOCK. THE TEST. D85
+## 11. INT. THE DRY DOCK. THE TEST. DAY, THEN NIGHT
 
 [Wide shot, static, 8s] Everybody has come to watch. Children on shoulders, cooks with their sleeves up. Under the moons there are two chalk marks left.
 > Wide shot, static. {ROOF_WORKERS} crowd the floor and ladders of {ROOF_DOCK}, all looking up at a brass ship on chains. Blue light, caps in hands, like a village at a launching.
@@ -1204,7 +1204,7 @@ Why? What did I do?
 [Wide shot, static, 8s] The four of them look at the gap. Nobody dares to say anything.
 > Wide shot, static. {TITUS_HAND}, {IRIUS} and {ILMIRIL} stand very still looking down at the space beneath a floating brass hull in {ROOF_DOCK}. Blue light and lamplight, soot, held breath. Restrained natural acting, small breaths, nothing posed.
 
-## 12. INT. THE ROOF. THE EVE. D86
+## 12. INT. THE ROOF. THE EVE. NIGHT
 
 [Wide shot, static, 8s] No hammers. The workers sit in a row on the scaffold with their legs hanging down, passing a bottle. The ship floats a foot off the ground, tied down like a horse.
 > Wide shot, static. {ROOF_WORKERS} sit along a high scaffold in {ROOF_DOCK} with their legs dangling, passing a bottle, {HOPE} floating below them tied with ropes. Blue ripples on the walls, tired contentment.

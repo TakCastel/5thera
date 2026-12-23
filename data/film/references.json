@@ -11,11 +11,11 @@
   },
   "TITUS_HAND": {
    "nom": "Titus, wounded",
-   "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, brown wool cloak and leather jerkin, his left hand wrapped in bloody linen with two fingers missing"
+   "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, brown wool cloak and leather jerkin, his left hand wrapped in stained linen with two fingers missing"
   },
   "TITUS_MOON": {
    "nom": "Titus on the moon",
-   "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, bandaged left hand with two fingers missing"
+   "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, a leather loop strapped round his left hand, two fingers missing"
   },
   "TITUS_DOOR": {
    "nom": "Titus, one year of peace",
@@ -79,7 +79,7 @@
   },
   "LARETHIL_MOON": {
    "nom": "Larethil on the moon",
-   "en": "a tall High Elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, her black officer’s coat torn and rimed with frost, a slim curved sword in her hand"
+   "en": "a tall High Elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, her black officer’s coat torn and rimed with frost, a plain sword belt at her waist"
   },
   "VARO": {
    "nom": "Captain Varo",
@@ -799,7 +799,7 @@
   },
   "CLAMP": {
    "nom": "The clamp",
-   "en": "a thick ring of dark Dwemer brass as wide as a cartwheel, in two hinged halves with a heavy screw, angular engravings, heat stains running round it"
+   "en": "a thick ring of dark Dwemer brass as wide as the top of a barrel, in two hinged halves with a heavy screw, angular engravings, heat stains running round it"
   },
   "CHART": {
    "nom": "The star chart",

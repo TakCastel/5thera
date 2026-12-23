@@ -24,7 +24,7 @@ This turns those.
 > Two-shot, static. {SILENE} and {TITUS_MOON} look up at the blades going round, in {PYLON_SHAFT}. Breathing white light from the depths, falling dust. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 @SILENE
-We go down. The last one gives it a good push. And he comes down after us in the dark.
+We go down. The last one gives it a good push. And when the old man comes after us, he won’t see it.
 
 [Medium close-up, static, 7s] Titus counts the blades.
 > Medium close-up, static. {TITUS_MOON} counts the blades, in {PYLON_SHAFT}. Cold pale glow under every chin. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
@@ -54,7 +54,7 @@ No.
 > Two-shot, static. {SILENE} has taken the seed out of her mouth to argue with {TITUS_MOON}, in {PYLON_SHAFT}. Pale light swelling and fading from below. Nobody poses, long lens, soft grain.
 
 @SILENE
-He’s flattened Kvatch. He’d do it to you.
+He walked that giant over Kvatch. He’d do it to you.
 
 @TITUS
 I know what he’s done. I’m not doing it like that.
@@ -300,7 +300,7 @@ There.
 > Medium shot, very slow push in. {VAELION_SUNBIRD} stoops through a carved stone arch into {PYLON}, one hand on the wall, eyes travelling slowly up the great singing column until his head tips right back. Golden light, tears, reverence.
 
 [Wide shot, static, 8s] Behind him come three guards who are too old to be guards, and Larethil. They spread out in front of the only way out.
-> Wide shot, static. Behind him come {VAELION_GUARDS}, and {LARETHIL_MOON}. They spread out in front of the only way out, in {PYLON}. Six golden beams, the column singing low. Face slightly off center, deep shadow behind.
+> Wide shot, static. Behind him come {VAELION_GUARDS}, and {LARETHIL_MOON}, her sword sheathed. They spread out in front of the only way out, in {PYLON}. Six golden beams, the column singing low. Face slightly off center, deep shadow behind.
 
 [Three-shot, static, 6s] Titus, Dro’zhan and Ilmiril stand between him and the column, breathing hard.
 > Three-shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} stand between him and the column, breathing hard, in {PYLON}. Warm gold light on papery skin, ash in the air. Held breath, small human scale.
@@ -348,7 +348,7 @@ He means it.
 > Medium close-up, static. {VAELION_SUNBIRD} looks at the point of blue in the notch as one looks at a child that has been found, in {PYLON}. Six golden beams, the column singing low.
 
 @VAELION
-I have to thank you for that. I’d been looking for eleven years. I had people in every ruin in Tamriel.
+I have to thank you for that. I’d been looking since the war. I had people in every ruin in Tamriel.
 
 [Medium close-up, static, 10s] Dro’zhan is nearly offended.
 > Medium close-up, static. {DROZHAN_MOON} is nearly offended, in {PYLON}. Warm gold light on papery skin, ash in the air. The background falls away into darkness. Shallow focus, the eyes do the work.
@@ -801,7 +801,7 @@ I’m so sorry. I’d hoped we needn’t. Would you all stand away from it, plea
 Nirya. If you would.
 
 [Medium shot, handheld, 6s] The three guards come forward with their spears held crosswise, like people moving a crowd.
-> Medium shot, handheld. {VAELION_GUARDS} advance across {PYLON} holding their spears crosswise at chest height, tired frightened faces, trying to push rather than strike. Golden beams swinging, reluctance.
+> Medium shot, handheld. {VAELION_GUARDS} advance across {PYLON} holding their spears crosswise at chest height, tired frightened faces, trying to push rather than strike. Golden beams swinging, dust, great reluctance.
 
 @A GUARD
 Please just move.
@@ -903,7 +903,7 @@ We’re all right! We’re all right. We’ve lost the kitchen!
 > Medium shot, static. {VAELION_SUNBIRD} has begun to walk. He comes through the middle of it, toward the column, and his guards get out of his way, in {PYLON}. White frost on black rock, beams cutting through smoke.
 
 [Close-up on hands, handheld, 4s] Ilmiril pulls the stone out of the notch and pushes it into Dro’zhan’s hand.
-> Close-up, handheld. {ILMIRIL_MOON} presses {CRYSTAL} into a furred hand and folds the claws shut over it, in {PYLON}. Swinging golden beams, falling dust, a fast urgent whisper.
+> Close-up, handheld. {ILMIRIL_MOON} presses {CRYSTAL} into a furred hand and folds the claws shut over it, in {PYLON}. Swinging golden beams, falling dust, a fast urgent whisper, shallow focus.
 
 @ILMIRIL (whispering)
 Take it. Hide. Go on, go!
@@ -920,7 +920,7 @@ Take it. Hide. Go on, go!
 Tavarion. Estre. Ondil. Sarile. Earnand. Taanye, who was always late. Lorundil.
 
 [Medium shot, static, 7s] The guards have lowered their spears. They used to answer to this.
-> Medium shot, static. {VAELION_GUARDS} stand still in {PYLON}, spears lowered, faces gone slack like children hearing a school bell. Dying golden light, dust falling, old obedience.
+> Medium shot, static. {VAELION_GUARDS} stand still in {PYLON}, spears lowered, faces gone slack like children hearing a school bell. Dying golden light, dust falling, an old obedience in tired bodies.
 
 [Two-shot, slow tracking, 6s] Vaelion comes on, and Ilmiril walks backward in front of him, giving ground a step at a time.
 > Two-shot, slow tracking. {VAELION_MOON} comes on, and {ILMIRIL_MOON} walks backward in front of him, giving ground a step at a time, in {PYLON}. Weak gold from one side, breath steaming.

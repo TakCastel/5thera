@@ -456,7 +456,7 @@ Who are the letters for?
 > Medium close-up, static. {KESTA} shrugs one shoulder. Set in {DARK_LANTERN}. Lamplight, damp hair, a girl ready to run. The camera does not move, the face slightly off center. Steady frame, background soft, breath and small gestures only.
 
 @KESTA
-My father owed money. Then he died, and a gentleman bought the debt. He’s ever so kind. He gave me boots.
+My father owed money. Then he died, and a gentleman bought the debt. He’s very kind. He gave me boots.
 
 [Medium close-up, static, 10s] Kesta tucks her bare feet under the chair.
 > Medium close-up, static. {KESTA} tucks her bare feet under the chair. Set in {DARK_LANTERN}. Edge of the lamplight, an ordinary face hard to keep hold of. Steady frame, background soft, breath and small gestures only.
