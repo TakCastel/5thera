@@ -90,31 +90,28 @@ export default function Page() {
         </ALire>
         <Plan id="act-i/prison-escape" cle="cachots" />
         <p>
-          Les murs ont bougé, et les grilles remuent quand on les secoue. Dans la cellule d’en face, une prisonnière vient de s’en rendre compte elle aussi. C’est <Pnj slug="srifa">S’rifa</Pnj>, une Khajiite. Les Khajiits sont un peuple d’hommes-chats, et elle est maigre et grise comme un chat de gouttière. Elle ne dit jamais « je ». Elle dit « S’rifa ».
+          En face, une grille se décroche et tombe dans le couloir. Une femme-chat maigre et grise sort de sa cellule en marchant dessus. C’est <Pnj slug="srifa">S’rifa</Pnj>, une contrebandière. Elle est de la race des Khajiits, et elle ne dit jamais « je ». Elle dit « S’rifa ».
         </p>
         <p>
-          S’rifa a de quoi ouvrir une serrure, une épingle cachée dans sa fourrure. Mais elle ne peut pas s’en servir pour elle. Comme elle a déjà essayé de s’enfuir, on l’a enchaînée au mur du fond, et ses fers n’ont pas de serrure : le forgeron les a fermés au marteau. Il faudrait arracher la chaîne du mur, et elle n’y arrive pas toute seule. Elle propose donc un échange.
+          La voilà libre, mais elle entend qu’on se bat en haut, et elle n’a aucune envie de monter toute seule. Elle s’approche de la cellule des personnages et sort une épingle de sa fourrure.
         </p>
         <p>
-          « Hé, en face. S’rifa a une épingle. Elle vous l’envoie, vous ouvrez votre porte, et après vous venez tirer sur sa chaîne. Le mur a bougé, à deux ou trois ça viendra. Mais vous venez tout de suite, hein. Pas quand vous y penserez. »
+          « S’rifa peut vous ouvrir. Mais vous l’emmenez avec vous, et vous passez devant. »
         </p>
         <p>
-          Elle insiste pour qu’on lui promette. Elle s’est déjà fait avoir : le mois dernier, elle payait le gardien pour qu’il ferme les yeux sur ses petites affaires, et il l’a dénoncée quand même. Quand on lui a promis, elle fait glisser l’épingle sur le sol du couloir.
-        </p>
-        <p>
-          C’est une bonne alliée à avoir. S’rifa fait de la contrebande, et elle connaît le fort mieux que les gardes. Il y a un vieux passage secret dans l’épaisseur des murs, creusé du temps des sièges. Elle s’en servait pour faire entrer et sortir sa marchandise.
+          C’est une bonne affaire. Elle connaît le fort mieux que les gardes. Il y a un vieux passage secret dans l’épaisseur des murs, et elle s’en servait pour faire entrer sa marchandise. Ce soir, elle ne veut pas y aller : elle a entendu quelqu’un marcher dedans.
         </p>
         <Choix
           options={[
             {
-              quoi: 'Ouvrir les cellules',
-              test: 'Athlétisme ou Crochetage DD 10',
-              suite: 'On peut forcer la grille ou crocheter la serrure. Avec l’épingle de S’rifa, la serrure s’ouvre facilement, sans jet. Pour les fers, c’est plus long, il faudra attendre d’être au calme.',
-              rate: 'la grille tombe avec un bruit énorme. Le gardien descend voir avec un soldat, et le groupe perd 1 cran.'
+              quoi: 'Accepter son marché',
+              suite: 'S’rifa ouvre la grille sans jet. Elle accompagne le groupe dans les étages et répond à ses questions sur le fort. Juste avant la cour, elle disparaît. Les personnages la retrouveront dehors.'
             },
             {
-              quoi: 'Libérer S’rifa',
-              suite: 'L’épingle ouvre aussi sa grille. À deux ou trois, on arrache la chaîne du mur abîmé, sans jet. S’rifa accompagne le groupe dans les étages et répond à ses questions sur le fort. Juste avant la cour, elle disparaît. Les personnages la retrouveront dehors.'
+              quoi: 'Se débrouiller sans elle',
+              test: 'Athlétisme ou Crochetage DD 10',
+              suite: 'On peut forcer la grille ou crocheter la serrure. S’rifa hausse les épaules et s’en va toute seule.',
+              rate: 'la grille tombe avec un bruit énorme. Le gardien descend voir avec un soldat, et le groupe perd 1 cran.'
             },
             {
               quoi: 'Libérer aussi les quatre autres prisonniers',
@@ -134,9 +131,9 @@ export default function Page() {
             Ce soir, elle n’en dit rien à personne. Retenez-le quand même : si les joueurs n’arrivent pas à prendre le dossier, cette copie leur permettra de continuer l’aventure.
           </p>
         </RuleBox>
-        <Autrement titre="Si le groupe laisse S’rifa dans sa cellule">
+        <Autrement titre="Si le groupe part sans S’rifa">
           <p>
-            Un peu plus tard, une nouvelle secousse fait tomber sa grille et un bout du mur avec. Elle s’échappe toute seule, avec sa chaîne au pied. Elle n’oubliera pas. Les personnages la recroiseront au village du scénario 3, où elle sera arrivée avant eux.
+            Elle se débrouille, mais elle n’oubliera pas qu’on l’a plantée là. Les personnages la recroiseront au village du scénario 3, où elle sera arrivée avant eux.
           </p>
         </Autrement>
 
@@ -145,7 +142,7 @@ export default function Page() {
           On entend des pas dans l’escalier. C’est <Pnj slug="warden-brolin">Brolin</Pnj>, le gardien des cachots, un gros homme essoufflé qui serre ses clés contre lui. Il ne vient pas surveiller les prisonniers. Il a peur, là-haut, et il cherche un endroit où se cacher.
         </p>
         <p>
-          Il voit les cellules ouvertes et s’arrête sur la dernière marche. Puis il voit S’rifa et il regarde ailleurs. C’est lui qui l’a dénoncée.
+          Il voit les cellules ouvertes et s’arrête sur la dernière marche. Puis il voit S’rifa et il regarde ailleurs. Elle le payait pour qu’il ferme les yeux sur sa contrebande, et il l’a dénoncée quand même.
         </p>
         <p>
           « Bon. Bon, écoutez. Retournez là-dedans et je dirai que je n’ai rien vu. D’accord ? » Un éclair bleu traverse l’escalier derrière lui. Il rentre la tête dans les épaules. « Ils sont en bas de la tour. Vous savez vous battre, vous, non ? »
@@ -458,7 +455,7 @@ export default function Page() {
             { fait: 'Varo n’est pas de leur côté.', change: 'Des soldats de l’Empire les poursuivent aussi.', quand: 'Scénario 2' },
             { fait: 'Brolin a été volé et abandonné, ou Elyndor a vu leurs visages.', change: 'Leurs portraits seront ressemblants sur les avis de recherche.', quand: 'Scénario 3' },
             { fait: 'S’rifa est leur amie.', change: 'Elle les guide dans les collines. +2 à un jet.', quand: 'Scénario 2' },
-            { fait: 'S’rifa a été abandonnée.', change: 'Elle arrive au village avant eux et vend sa copie de la carte à un faussaire.', quand: 'Scénario 3' }
+            { fait: 'Le groupe est parti sans S’rifa.', change: 'Elle arrive au village avant eux et vend sa copie de la carte à un faussaire.', quand: 'Scénario 3' }
           ]}
         />
         <p>
