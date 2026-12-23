@@ -15,7 +15,7 @@ const DOSSIER = path.join(process.cwd(), 'data', 'film')
 const NOMS: Record<string, string> = {
   ISZARA: 'Iszara', DROZHAN: 'Dro’zhan', ORIANE: 'Oriane', SRIFA: 'S’rifa', VAELION: 'Vaelion', LARETHIL: 'Larethil', NIRYA: 'Nirya',
   AMMAR: 'Ammar', DALIA: 'Dalia', QUINTUS: 'Quintus', IRIUS: 'Irius', CALARA: 'Calara', SERENA: 'Serena', CASSIAN: 'Cassian',
-  LINNEVE: 'Linneve', NILO: 'Nilo', ODALIE: 'Odalie', JAZHIRA: 'Jazhira', JOREN: 'Joren', HILD: 'Hild'
+  TITUS: 'Titus', ILMIRIL: 'Ilmiril', VARO: 'Varo', LINNEVE: 'Linneve', NILO: 'Nilo', ODALIE: 'Odalie', JAZHIRA: 'Jazhira', JOREN: 'Joren', HILD: 'Hild'
 }
 
 function references() {
