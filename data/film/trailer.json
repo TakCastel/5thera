@@ -1,6 +1,6 @@
 {
- "duree": 69,
- "genere": 119,
+ "duree": 96.8,
+ "animes": 55,
  "portraits": [
   {
    "id": "TITUS_PRISON",
@@ -31,289 +31,792 @@
  "plans": [
   {
    "num": 1,
-   "titre": "Out of the fog",
-   "garder": 3,
-   "generer": 5,
+   "partie": "The threat",
+   "titre": "Into the fog",
+   "garder": 1.9,
+   "mode": "move",
    "joindre": [],
-   "son": "First second still black: one enormous slow metal breath. Then wind.",
+   "son": "Wind, then hammers, hundreds of them.",
    "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Epic aerial shot at night, high above a black sea of fog. Ahead, between two black cliffs, an immense dock glows orange with furnaces, chains and hundreds of tiny lanterns. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The camera dives and flies fast and low over the fog, between the cliffs, straight at the glowing dock. Fog tears past the lens. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "image": "One single film still, 16:9, no text, no frame, no split screen. High aerial view at night over a black sea, racing toward a wall of fog between two cliffs. Orange furnace light pulses inside the fog, and the tops of giant cranes and scaffolds stick out of it like dead trees. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The camera flies fast and low over the waves and plunges into the fog between the cranes. Lanterns rush past on both sides. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 0
   },
   {
    "num": 2,
+   "partie": "The threat",
    "titre": "The hand",
-   "garder": 4,
-   "generer": 5,
+   "garder": 2.2,
+   "mode": "move",
    "joindre": [],
-   "son": "Voice of a woman: “What is it?” Voice of VAELION, very calm: “A giant.”",
+   "son": "Hammers. Voice of LARETHIL: “What is it?”",
    "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle at night. An open hand made of riveted tarnished brass, as big as a house, lying palm up on the ground, each finger as thick as a tower, with jointed knuckles, brass fingernails, scaffolding and chains around it, in a black stone dock filled with thick sea fog, dim cliffs of scaffolding, hanging chains, small lanterns fading in and out and a dull orange glow of furnaces somewhere below. In the foreground, two small figures in long coats seen from behind, looking up at it. Tiny workers with lanterns all over the palm. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The camera shoots forward past the two figures, flies between the giant brass fingers like a drone, and rises above the palm. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot from above at night. An open hand made of riveted tarnished brass, as big as a house, lying palm up on the ground, each finger as thick as a tower, with jointed knuckles, brass fingernails, scaffolding and chains around it, in a black stone dock filled with thick sea fog, dim cliffs of scaffolding, hanging chains, small lanterns fading in and out and a dull orange glow of furnaces somewhere below. Hundreds of tiny chained workers with lanterns crawl over the open palm like ants, sparks pouring down between the fingers. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The camera comes out of the fog and swoops down over the palm. Workers hammer, sparks fall, chains swing, steam bursts from the knuckles. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 1.93
   },
   {
    "num": 3,
-   "titre": "The old elf",
-   "garder": 4,
-   "generer": 5,
+   "partie": "The threat",
+   "titre": "The old man",
+   "garder": 4.0,
+   "mode": "move",
    "joindre": [
     "Vaelion"
    ],
-   "son": "Furnaces roar behind him.",
-   "dit": "He says softly: “When it walks, there will be no more Empire.”",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot, low angle at night. Vaelion, a very old, thin, stooped elf man with papery golden skin, long pointed ears, long white hair and kind watery eyes, wearing a plain grey wool robe with patched elbows and a heavy shawl, standing on a high stone ledge. Behind him, filling the whole background, the colossal face of a brass giant lying in dark fog, eyes shut, barely visible. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Fast push in on the old man as he speaks, gentle and sad. Behind him, furnaces flare up and light the colossal brass face. Spoken in English, lips in sync. He says softly: “When it walks, there will be no more Empire.” Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "son": "Hammers fade under his voice.",
+   "dit": "The old man says: “A giant. When it walks, the Empire ends.”",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium close-up at night, low angle. Vaelion, a very old, thin, stooped elf man with papery golden skin, long pointed ears, long white hair and kind watery eyes, wearing a plain grey wool robe with patched elbows and a heavy shawl, standing on wet black stone. Right behind him rises a riveted brass finger as thick as a tower, lit orange by furnaces, wrapped in fog and falling sparks. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The camera pushes in on the old man as sparks rain down behind him. He looks up at the brass with love, then straight ahead, and speaks gently. Spoken in English, lips in sync. The old man says: “A giant. When it walks, the Empire ends.” Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 4.18
   },
   {
    "num": 4,
-   "titre": "It moves",
-   "garder": 2,
-   "generer": 5,
+   "partie": "The threat",
+   "titre": "The finger",
+   "garder": 2.3,
+   "mode": "move",
    "joindre": [],
-   "son": "A huge metal BOOM. Cut to black.",
+   "son": "A monstrous groan of metal. Screams.",
    "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot at night, low angle. The straight fingers of a riveted brass hand as big as a house, each as thick as a tower, above a crowd of tiny workers with lanterns. Steam, orange glow, sparks. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The giant fingers slam shut into a fist. The ground shakes, the workers run toward the camera. Violent camera shake. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle at night from the ground. A colossal riveted brass finger, thick as a tower, stands straight up in orange fog. Dozens of tiny chained workers hang on ropes along it, hammers raised, lanterns glowing. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The finger bends by itself with a violent jerk. Ropes snap, lanterns fall, workers drop and run toward the camera, which shakes and backs away. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 8.15
   },
   {
    "num": 5,
-   "titre": "The burning fort",
-   "garder": 2,
-   "generer": 5,
+   "partie": "The threat",
+   "titre": "The fist",
+   "garder": 0.9,
+   "mode": "move",
    "joindre": [],
-   "son": "Thunder. The first drum. Voice of LARETHIL, cold: “No survivors.”",
+   "son": "One enormous boom. Black. Silence.",
    "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Epic aerial shot at night in a storm. A small stone fortress on a mountain, burning, lines of soldiers with torches climbing toward it, one tall tower cracked and leaning. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The camera dives fast from the storm clouds toward the burning fortress as the tall tower collapses in a burst of sparks. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "image": "One single film still, 16:9, no text, no frame, no split screen. View from the center of a giant open brass palm at night, looking straight up. Five riveted fingers as tall as towers stand in a circle around the frame, with orange fog and a small patch of night sky between them. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "All five fingers slam shut over the camera at once. The patch of sky disappears and the picture goes completely black. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 10.45
   },
   {
    "num": 6,
-   "titre": "Thursday",
-   "garder": 3,
-   "generer": 5,
-   "joindre": [
-    "Dro’zhan"
-   ],
-   "son": "Shouts and steel outside the door. The lock clicks on the cut.",
-   "dit": "He says quickly, in a rough low voice: “They’re hanging me on Thursday.”",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Tight close-up. Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a torn grey prison tunic, rough trousers, bare feline feet, a thin tail, his face pressed close to the lock of a heavy prison door, a bent nail in the keyhole, eyes wide and sharp. Orange fire flickers through the cracks of the door. Smoke. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Fast push in on his face. He twists the nail in the lock and speaks fast, annoyed, without looking up. Sparks fall around him. Spoken in English, lips in sync. He says quickly, in a rough low voice: “They’re hanging me on Thursday.” Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "partie": "The three",
+   "titre": "The fortress",
+   "garder": 1.7,
+   "mode": "move",
+   "joindre": [],
+   "son": "Thunder, war horns. The orchestra begins.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Aerial view at night in driving rain. An old grey stone fortress against a mountainside at night in the rain, one leaning round tower, a burning stable yard, red firelight on wet walls, black slopes all around. Below its walls, hundreds of elf soldiers in tarnished gilded armor and winged helmets with torches in heavy rain, black banners showing three white feathers round an eye, siege ladders on wet ground. Lightning splits the sky behind the leaning tower, and black smoke blows across the walls. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The camera dives over the marching torches toward the fortress gate. Ladders swing up, a fireball bursts against the tower, rain whips the lens. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 11.9
   },
   {
    "num": 7,
-   "titre": "Titus fights",
-   "garder": 2,
-   "generer": 5,
+   "partie": "The three",
+   "titre": "The thief",
+   "garder": 3.4,
+   "mode": "move",
    "joindre": [
-    "Titus"
+    "Dro’zhan"
    ],
-   "son": "One hit on the drum with the blow.",
-   "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot, low angle in a burning stone corridor. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags, a heavy iron cell bar raised over his shoulder in both hands. Facing him, a tall soldier in tarnished gilded armor and a winged helmet lifts his shield. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Handheld camera. He swings the iron bar with all his weight into the shield. Sparks explode and the soldier is thrown back against the wall. Fast and heavy. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "son": "Rain, boots running overhead. A loud click at the end.",
+   "dit": "The feline creature says: “They’re hanging me on Thursday.”",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium close-up at night in a low stone prison cell with rotten straw, a thick iron-bound door, one guttering candle on the floor and rain blowing through a high barred slit. Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a torn grey prison tunic, rough trousers, bare feline feet, a thin tail, kneeling with his ear against the big iron lock, a bent nail between two claws, candlelight in his eyes. Orange fire flickers under the door. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "He turns the nail, speaks without looking up, then the lock springs open and he grins with all his teeth. The camera pushes in quickly to his eyes. Spoken in English, lips in sync. The feline creature says: “They’re hanging me on Thursday.” Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 13.59
   },
   {
    "num": 8,
-   "titre": "Ilmiril and the rain",
-   "garder": 3,
-   "generer": 5,
-   "joindre": [
-    "Ilmiril"
-   ],
-   "son": "All sound sucked out, then a blast.",
+   "partie": "The three",
+   "titre": "The soldiers",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "Metal boots on stone.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Low angle in a burning fortress courtyard at night. Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists, both hands raised, thousands of raindrops, red with firelight, hanging motionless in the air all around her. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The camera circles her fast. She throws her hands open and all the hanging rain explodes into white steam, a shock wave that rushes over the camera. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle in a dungeon at night. Tall elf soldiers in tarnished gilded armor with winged helmets hiding their eyes, black cloaks, holding loaded crossbows in gloved hands, very still and tall, charging down a stone spiral stair in torch smoke straight toward the camera. Their long winged shadows cover the wet wall. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The soldiers pour down the last steps at full speed and raise their crossbows. The camera retreats fast in front of them. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 16.98
   },
   {
    "num": 9,
-   "titre": "The jump",
-   "garder": 2,
-   "generer": 5,
-   "joindre": [
-    "Titus",
-    "Dro’zhan",
-    "Ilmiril"
-   ],
-   "son": "Drums, breath. On the leap, everything drops to silence.",
-   "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Wide side shot at night in a storm. Three figures run along a narrow mountain ridge, one stride away from a wide black gap: Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags; Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a torn grey prison tunic, rough trousers, bare feline feet, a thin tail; Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists. Far behind them, a river of torches. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The camera flies beside them at full speed as all three leap over the gap and land running. Lightning behind them. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
-  },
-  {
-   "num": 10,
-   "titre": "Up there",
-   "garder": 6,
-   "generer": 8,
-   "joindre": [
-    "Titus",
-    "Dro’zhan",
-    "Ilmiril"
-   ],
-   "son": "Almost silent, wind. Voice of TITUS: “How do we stop a giant?” Voice of ILMIRIL: “From up there.” Voice of DRO’ZHAN: “That’s the moon.”",
-   "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Wide shot at night, from behind. On a bare mountain top stand three figures, seen from the back: Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip; Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green hooded coat too large for him; Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists. The glowing lower edge of an enormous red moon hangs above them. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The woman raises one arm and points at the sky. The camera rises over their heads and tilts up until the giant red moon fills the whole frame. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
-  },
-  {
-   "num": 11,
-   "titre": "Larethil",
-   "garder": 2,
-   "generer": 5,
-   "joindre": [
-    "Larethil"
-   ],
-   "son": "The drums return, faster. The blade, very clear.",
-   "dit": "She says coldly: “Find them.”",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot, low angle. Larethil, a tall elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, wearing a long black officer’s coat with tarnished gold clasps, a slim curved sword at her side, walking calmly toward the camera through a street on fire, one hand on the hilt of her sheathed sword. Embers in the air. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The camera races backward in front of her. She draws the sword in one clean move without slowing down and gives the order. Spoken in English, lips in sync. She says coldly: “Find them.” Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
-  },
-  {
-   "num": 12,
-   "titre": "The brass soldier",
-   "garder": 2,
-   "generer": 5,
-   "joindre": [],
-   "son": "One blow on the drum.",
-   "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle in a dark flooded gallery. A twelve-foot soldier built of tarnished brass, a blank bearded metal mask for a face, a round glowing boiler in its chest, one arm a hammer, the other a blade, leaking steam, its hammer arm raised high, steam blasting from its joints, red light from its chest on black water. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The brass soldier smashes its hammer into the floor right in front of the camera. Water and stone explode, the camera is knocked back. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
-  },
-  {
-   "num": 13,
-   "titre": "Frost",
-   "garder": 2,
-   "generer": 5,
-   "joindre": [
-    "Ilmiril"
-   ],
-   "son": "Ice cracking like glass.",
-   "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot. Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists, lunging forward, both bare palms a hand’s width away from the glowing red chest of a huge brass soldier. Steam all around her. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Fast push in. Her palms hit the brass and white frost races out from them across the whole metal chest. The red light dies. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
-  },
-  {
-   "num": 14,
-   "titre": "The burning door",
-   "garder": 2,
-   "generer": 5,
+   "partie": "The three",
+   "titre": "The soldier",
+   "garder": 2.3,
+   "mode": "move",
    "joindre": [
     "Titus"
    ],
-   "son": "Fire, shouts, drums louder.",
+   "son": "A roar, one huge crash.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot at night. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip, both hands gripping the edge of a huge burning plank door, jammed shut, fire above him, smoke pouring through the cracks. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Handheld camera. He roars and rips the door open. A crowd of people bursts out past him through smoke and sparks. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Low angle at night in a narrow vaulted dungeon corridor of black wet stone, a row of barred doors, one smoking torch and a worn spiral stair at the far end. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags, both arms lifting a heavy oak bench above his head, roaring. In front of him three soldiers in winged helmets aim their crossbows. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "He charges and smashes the bench through all three soldiers. Wood explodes, helmets fly, bodies hit the bars. The camera rushes along beside him. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 18.12
   },
   {
-   "num": 15,
-   "titre": "The fleet",
-   "garder": 2,
-   "generer": 5,
+   "num": 10,
+   "partie": "The three",
+   "titre": "The tower",
+   "garder": 1.1,
+   "mode": "move",
    "joindre": [],
-   "son": "Horns. Low male choir.",
+   "son": "Stone tearing, thunder.",
    "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Epic wide shot at dawn, low over a grey sea. A line of twenty-five huge pale warships with tall curved sails like wings, filling the whole horizon of a grey sea in torn mist. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The camera races low over the waves toward the giant sails as they burst out of the mist. Spray hits the lens. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot at night in the rain. The tall round tower of a mountain fortress leans out over a burning courtyard, one window still lit, cracks racing up its stones. Tiny soldiers below look up. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The whole tower breaks and topples into the courtyard. Soldiers scatter, dust and sparks roll over the camera. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 20.4
   },
   {
-   "num": 16,
-   "titre": "The giant",
-   "garder": 3,
-   "generer": 5,
-   "joindre": [],
-   "son": "The metal breath from the start, now huge. Choir.",
+   "num": 11,
+   "partie": "The three",
+   "titre": "The hanging rain",
+   "garder": 1.2,
+   "mode": "move",
+   "joindre": [
+    "Ilmiril"
+   ],
+   "son": "Every sound stops. A single high string.",
    "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Epic wide shot from sea level in a storm. A mountain-tall man made of riveted tarnished brass, standing in the sea up to its thighs, a stern blank bearded face among the clouds, water pouring off it, steam at every joint. In the foreground, tiny fishing boats with lanterns. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The giant takes one enormous step toward the camera. A mountain of water rises in front of its leg and lifts the tiny boats. The camera is thrown upward with the wave. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Wide shot at night in a walled fortress courtyard lit by burning stables, thousands of raindrops hanging motionless in the air, red with firelight, wet cobbles, smoke standing still. In the middle, among the frozen drops, stands Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists. Facing her across the yard, a dark line of soldiers with winged helmets. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "She walks forward and lifts both hands. The motionless drops shiver and begin to glow around her fingers. The camera circles her quickly. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 21.54
   },
   {
-   "num": 17,
-   "titre": "The foot",
-   "garder": 3,
-   "generer": 5,
-   "joindre": [],
-   "son": "Half a second of nothing, then the biggest BOOM of the trailer.",
+   "num": 12,
+   "partie": "The three",
+   "titre": "The mage",
+   "garder": 2.3,
+   "mode": "move",
+   "joindre": [
+    "Ilmiril"
+   ],
+   "son": "Silence, then a blast like a thunderclap.",
    "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Epic low angle at night. A gigantic riveted brass foot, as big as an inn, hangs in the mist above a river and a small stone bridge. In the foreground, people with lanterns run toward the camera. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The giant foot comes down and crushes the empty bridge. A wall of water rises and rushes at the camera. Massive camera shake. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Close-up at night, fire behind. Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists, arms spread wide, eyes shining, surrounded by thousands of glowing red drops of rain hanging motionless in the air. Behind the drops, the blurred golden shields of soldiers. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "She slams her hands together. All the rain explodes outward in a white wave of steam that throws the soldiers off their feet. The camera is blown backward. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 22.72
   },
   {
-   "num": 18,
-   "titre": "The ship breaks free",
-   "garder": 3,
-   "generer": 5,
-   "joindre": [],
-   "son": "Full choir, brass, drums.",
-   "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Epic wide shot above a sea of storm clouds under a black sky full of stars. A honey-colored riveted brass ship without mast or sails, open deck with a railing of glass panes, a round glass cabin at the bow, two hatches, a blue glow under the hull, its bow just piercing the top of the clouds, lightning beneath it. Red moonlight on the hull. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The brass ship explodes out of the clouds, climbs straight at the camera and roars past. The camera whips around and follows it toward an enormous red moon. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
-  },
-  {
-   "num": 19,
-   "titre": "The crash",
-   "garder": 2,
-   "generer": 5,
-   "joindre": [],
-   "son": "Everything at once.",
-   "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot, low angle. A honey-colored riveted brass ship without mast or sails, open deck with a railing of glass panes, a round glass cabin at the bow, two hatches, a blue glow under the hull, tilted nose down, a few metres above a plain of dark red ash under a black starry sky, about to hit the ground. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The ship slams down and slides toward the camera, ripping a trench, a huge wave of red dust rising on both sides. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
-  },
-  {
-   "num": 20,
-   "titre": "The eye",
-   "garder": 2,
-   "generer": 5,
-   "joindre": [],
-   "son": "Metal scream. Cut to black. Silence.",
-   "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Extreme close-up at night. A colossal closed eyelid made of riveted brass plates, as big as a house, rain running down it, one tiny worker with a lantern on a rope beside it. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The giant brass eyelid snaps open. Blinding red light pours out over the camera. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
-  },
-  {
-   "num": 21,
-   "titre": "The red moon",
-   "garder": 5,
-   "generer": 8,
+   "num": 13,
+   "partie": "The three",
+   "titre": "The escape",
+   "garder": 2.3,
+   "mode": "move",
    "joindre": [
     "Titus",
     "Dro’zhan",
     "Ilmiril"
    ],
-   "son": "No sound at all. Then one voice of the choir.",
+   "son": "The main rhythm starts, drums and low strings.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Wide shot. A dead plain of dark red ash under a black starry sky, broken stone ridges, an enormous blue and white world hanging overhead. Three small figures stand side by side with their backs to the camera, looking up at the blue world: Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, a leather loop strapped round his left hand, two fingers missing; Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green coat with a blanket knotted round his shoulders, red ash in his fur; Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a loosened braid, wearing a dark blue cloak grey with frost, burned palms, red ash on the hem. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "The camera pulls back and up, faster and faster, until the three figures are dots on an endless red plain under the giant blue world. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Wide shot at night in the rain. Three figures sprint down a muddy slope toward the camera: Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags; Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a torn grey prison tunic, rough trousers, bare feline feet, a thin tail; Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists. Right behind them a burning fortress wall is tilting outward. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "They run for their lives as the whole wall crashes down behind them in a wave of fire and dust. The camera races backward in front of them. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 25.0
+  },
+  {
+   "num": 14,
+   "partie": "The three",
+   "titre": "The hunt",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "Whistles, dogs, running feet.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. High aerial view at night over an endless field of waist-high wet grass at night, two lines of torches closing in from either side, low mist, a black cliff in the distance. Three small dark figures run through the grass, bent low, between the two closing lines of torches held by soldiers. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The torch lines sweep together like jaws. The three figures dash through the last gap. The camera flies over them. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 27.27
+  },
+  {
+   "num": 15,
+   "partie": "The three",
+   "titre": "The boulder",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [
+    "Titus"
+   ],
+   "son": "A shout, a long fall, a crash.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Low angle before dawn between two cliffs. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags, high on a ledge, his back against a boulder as big as a cart, legs straining. Below, soldiers with torches run into the narrow passage. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "He pushes with a shout. The boulder tips, falls and shatters across the passage, and the soldiers leap back in the dust. The camera falls with the stone. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 28.39
+  },
+  {
+   "num": 16,
+   "partie": "The world",
+   "titre": "The red stones",
+   "garder": 1.7,
+   "mode": "move",
+   "joindre": [
+    "Titus",
+    "Dro’zhan",
+    "Ilmiril"
+   ],
+   "son": "The great theme opens. Wind.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Epic aerial view at dawn. Three small cloaked travelers walk along a mountain ridge beside a line of tall stones painted red: a big man, a hooded cat-man, a tall woman in blue. Endless blue mountains, racing clouds. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The camera sweeps past them and over the ridge, revealing an immense valley. Cloaks snap in the wind, birds of prey rise from below. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 29.52
+  },
+  {
+   "num": 17,
+   "partie": "The world",
+   "titre": "The caravan",
+   "garder": 1.2,
+   "mode": "move",
+   "joindre": [],
+   "son": "Bells, hooves, a big laugh.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Medium shot in golden mist on a mountain road. A sturdy warm-faced cat-woman of 30 with the complete head of a cat, a real furry muzzle, fur over the whole body, striped golden fur, gold rings in both ears and layered red shawls, a sleeping kitten-faced baby on her arm, standing on the seat of a brightly painted wagon, reins in her free hand, laughing. Behind her, more wagons, mules, hanging lanterns and copper pots. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "She snaps the reins and the mules surge forward. Pots swing and clash, a child waves from the roof. The camera rides alongside. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 31.22
+  },
+  {
+   "num": 18,
+   "partie": "The world",
+   "titre": "The smuggler",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "A coin-like ring, market voices.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Close shot in a dusty village street in white sun. A very small quick cat-woman of 40 with the complete head of a cat, a real furry muzzle, fur over the whole body, smoky grey fur, a nicked white muzzle and narrow green eyes, wearing a tight quilted black jacket with many mended seams, spinning a brass button on one claw, a crowd of villagers and blue painted doors behind her. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "She flips the button high, snatches it out of the air, winks and slips away into the crowd. The camera whips after her. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 32.38
+  },
+  {
+   "num": 19,
+   "partie": "The world",
+   "titre": "The great city",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "Bells of a whole city. Full brass.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Vast aerial view in the morning. A long stone bridge over a grey lake crowded with carts, leading to a walled city on an island, an immense white tower rising into low cloud. Hundreds of carts, riders with red banners and flocks of white birds, pale sunlight breaking through the clouds. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The camera flies along the bridge above the crowd and climbs the white tower up into the clouds. Birds scatter, banners stream. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 33.52
+  },
+  {
+   "num": 20,
+   "partie": "The world",
+   "titre": "The secretary",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "Hurried steps, a storm of paper.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Medium shot in a palace corridor lined with towering shelves. A small neat human secretary of 35 with thinning sandy hair, anxious brown eyes and a buttoned grey uniform, a writing board hung round his neck, always holding a pencil, running toward the camera with a swaying pile of papers up to his chin, red-cloaked soldiers striding the other way. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "He dodges the soldiers, a shoulder hits him, and the whole pile explodes into the air around him. The camera backs away fast. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 34.63
+  },
+  {
+   "num": 21,
+   "partie": "The world",
+   "titre": "The rider",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "Pounding hooves.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Low tracking shot at sunset on a road beside a river. A tall human woman of 28 with long bright red hair in a loose tail, a wide laughing mouth and a mud-splashed army courier’s leather jacket, a satchel on her hip, cards in her hand, bent over the neck of a galloping black horse, hair streaming like a flame, mud flying toward the lens. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The horse thunders past the camera, which swings round to follow her into the setting sun. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 35.77
   },
   {
    "num": 22,
-   "titre": "Title",
-   "garder": 4,
-   "generer": 0,
+   "partie": "The world",
+   "titre": "The marsh",
+   "garder": 1.7,
+   "mode": "move",
    "joindre": [],
-   "son": "One last enormous hit.",
+   "son": "Dripping water, deep frogs, a low drum.",
    "dit": "",
-   "montage": "Made in your editing software: black screen, then the title BEYOND NIRN in thin pale capitals."
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot at dusk. A flooded swamp under dripping giant trees, black water to the knee, houses on stilts, a plank walkway, small green lights hovering, warm grey mist. In the foreground, an Argonian lizard-man fisherman with the complete head of a lizard, no human face, mottled green scales, a soft yellow throat, patient golden eyes and a woven reed hat, a fishing spear on his shoulder, standing at the front of a long narrow boat gliding between the giant trunks, a lantern at his feet. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "He pushes the boat forward. Hundreds of green lights rise from the water, and lizard-folk appear on the walkways with lanterns. The camera glides beside the boat. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 36.91
   },
   {
    "num": 23,
-   "titre": "Do you know how to fly?",
-   "garder": 6,
-   "generer": 8,
+   "partie": "The world",
+   "titre": "The lizard elder",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "One drop of water. A low breath.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Close-up at water level in a dark swamp, green lights floating behind. An old Argonian lizard-woman with the complete head of a lizard, no human face, dull bronze scales, a crest of broken quills and a necklace of river shells, leaning on a paddle, half in dark water, eyes just above the surface, her crest of quills dripping, perfectly still. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "She rises slowly out of the black water, stares into the lens and blinks sideways. The camera drifts closer. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 38.6
+  },
+  {
+   "num": 24,
+   "partie": "The world",
+   "titre": "The brass ruin",
+   "garder": 1.2,
+   "mode": "move",
+   "joindre": [
+    "Titus",
+    "Dro’zhan",
+    "Ilmiril"
+   ],
+   "son": "Three deep notes from inside the walls.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Looking straight down into a wide round shaft going straight down into darkness, walls of smooth yellow brass without rust, a row of metal rungs and warm rising vapor. Three tiny figures with a lantern climb down the rungs, a big man, a cat-man and a tall woman, golden light far below them. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The camera plunges down the shaft past the climbers. Ring after ring of golden lamps lights up on its own below them. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 39.74
+  },
+  {
+   "num": 25,
+   "partie": "The world",
+   "titre": "The door like an eye",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [
+    "Dro’zhan"
+   ],
+   "son": "A metallic whirl, a rush of air.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot from behind. Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green hooded coat too large for him, a mallet in his hand, facing a huge round brass door made of overlapping metal leaves, still closed. A thin line of golden light runs round its edge. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The metal leaves spin open like the pupil of an eye and golden light floods over him. The camera flies past his shoulder through the door. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 40.9
+  },
+  {
+   "num": 26,
+   "partie": "The world",
+   "titre": "The harbor",
+   "garder": 1.7,
+   "mode": "move",
+   "joindre": [],
+   "son": "Gulls, surf, harbor bells.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Aerial view on a windy morning. An immense weathered stone statue of a mermaid at the entrance to a harbor town, rain running down her face, a muddy road at her feet. Behind her, a crowded harbor town of tiled roofs, red sails, a lighthouse and a grey sea full of white waves. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The camera circles the giant statue and swoops over the harbor. Gulls explode from her shoulders, fishing boats race in. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 42.02
+  },
+  {
+   "num": 27,
+   "partie": "The world",
+   "titre": "The net hall",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [
+    "Titus"
+   ],
+   "son": "A roar of laughter.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot at night in a long tarred wooden shed hung with fishing nets and coils of rope, one narrow door, lanterns on hooks, benches and overturned boats. At a crowded supper table, Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip, a small boy asleep on his shoulder, fishermen on both sides raising their mugs. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "Everybody bursts out laughing and mugs crash together. The big man tries not to laugh, and fails. The camera slides along the table. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 43.71
+  },
+  {
+   "num": 28,
+   "partie": "The world",
+   "titre": "The sergeant",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "Boots, one hoarse shout.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle in the yard of a mountain fort in grey morning light. A square-shouldered human woman sergeant of 38 with cropped black hair, a flattened nose and a hoarse tired look, wearing a dented steel breastplate over a dark red wool uniform, sword in hand, walking down a line of nervous recruits with long pikes, red banners snapping behind her. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "She kicks the end of a crooked pike straight without slowing down, and the whole line snaps to attention. The camera strides backward in front of her. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 44.85
+  },
+  {
+   "num": 29,
+   "partie": "The world",
+   "titre": "The captain",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "A roaring fire, falling stone.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Medium shot at night in a shaking tower office. A stout human army captain of 45 with a red face, thinning black hair and a drooping moustache, wearing an unbuttoned dark red wool uniform, throwing armfuls of ledgers into a roaring iron stove. A long crack glows orange in the wall behind him. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The wall bursts open behind him, wind and fire rush in, and he grabs his sword from the desk. The camera lurches with the blast. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 45.99
+  },
+  {
+   "num": 30,
+   "partie": "The world",
+   "titre": "The man of the moons",
+   "garder": 1.2,
+   "mode": "move",
+   "joindre": [],
+   "son": "Tiny gears, a happy gasp.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Medium shot in an attic full of charts and candles. A thin untidy human scholar of 60 with wild white hair, round spectacles mended with thread, ink on his cuffs and a moth-eaten dressing gown under an old coat, surrounded by dozens of painted moons of all sizes hanging on strings, one hand on a brass crank. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "He turns the crank with delight. All the moons begin to spin and sail round his head, and he ducks under the red one. The camera turns with them. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 47.1
+  },
+  {
+   "num": 31,
+   "partie": "The world",
+   "titre": "The hidden ship",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "Three rising notes, a huge cheer.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot inside an enormous underground stone cellar, heavy chains, wooden scaffolding, lanterns, two moons painted on the far wall above rows of chalk marks, ceiling panels that open to the sky. In the middle hangs a honey-colored riveted brass ship without mast or sails, open deck with a railing of glass panes, a round glass cabin at the bow, two hatches, a blue glow under the hull, on heavy chains, with sixty workers on the scaffolds around it, hammers raised, faces lit by forges. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The hull wakes: blue light floods the hall and the ship lifts off its chains. The workers throw their caps in the air. The camera rises with the ship. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 48.26
+  },
+  {
+   "num": 32,
+   "partie": "The silence",
+   "titre": "The question",
+   "garder": 2.5,
+   "mode": "move",
+   "joindre": [
+    "Titus",
+    "Dro’zhan",
+    "Ilmiril"
+   ],
+   "son": "The music stops. Only wind. Voice of ILMIRIL: “How do we stop a giant?”",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot at dusk on a high rampart. Side by side in the wind stand Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip; Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green hooded coat too large for him; Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists. Red light falls on their faces. They look at a distant line of burning hills. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The feline creature slowly lifts his eyes, then his whole arm, and points a claw at the sky. The two others turn to look. The camera pushes in gently. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 49.4
+  },
+  {
+   "num": 33,
+   "partie": "The silence",
+   "titre": "The red moon",
+   "garder": 2.5,
+   "mode": "move",
+   "joindre": [],
+   "son": "Voice of DRO’ZHAN: “From up there.”",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Enormous wide shot at dusk. A gigantic dark red moon, scarred with craters, fills half the sky above black mountains. On a rampart below, three tiny silhouettes, one with an arm raised toward it. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "Clouds tear away from the moon and red light rolls across the mountains toward the camera, which slowly rises. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 51.9
+  },
+  {
+   "num": 34,
+   "partie": "The silence",
+   "titre": "That’s the moon",
+   "garder": 2.5,
+   "mode": "move",
+   "joindre": [
+    "Titus"
+   ],
+   "son": "Wind. A beat of silence after the line.",
+   "dit": "The big man says: “That’s the moon.”",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Close-up at dusk. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip, wind in his cloak, red moonlight on one side of his face, looking up with his mouth slightly open, dark mountains behind him. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "He stares at the sky, then slowly turns his head toward someone beside him, appalled, and speaks flatly. The camera holds very close. Spoken in English, lips in sync. The big man says: “That’s the moon.” Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 54.4
+  },
+  {
+   "num": 35,
+   "partie": "The war",
+   "titre": "It stands up",
+   "garder": 1.7,
+   "mode": "move",
+   "joindre": [],
+   "son": "Chains exploding. The whole orchestra hits.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle at night in a stone dry dock as long as a valley, cliffs of scaffolding, chains, cranes and furnaces, thousands of tiny lanterns, fog, a black sea behind closed gates. Behind the fog rises the black outline of a colossal head and shoulders, as big as a hill against the stars. Chains as thick as trees are stretched tight. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The chains burst one after another and the giant shape stands up, blotting out the stars. The camera tilts up and up and never reaches the top. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 56.9
+  },
+  {
+   "num": 36,
+   "partie": "The war",
+   "titre": "The fleet",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "Alarm bells, war horns.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide aerial view at stormy dawn. A line of twenty-five huge pale warships with tall curved sails like wings, filling the whole horizon of a grey sea in torn mist. In front, a small harbor town with every bell tower lit and crowds of people running along the quays. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The camera races low over the waves between the huge ships as they break out of the mist, sails like blades, toward the town. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 58.62
+  },
+  {
+   "num": 37,
+   "partie": "The war",
+   "titre": "The shields",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "Hundreds of boots, a war cry.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle on a wet beach in smoke and spray. Tall elf soldiers in gilded armor with winged helmets, advancing shoulder to shoulder under tall golden shields, leaping out of longboats and forming a golden wall that fills the frame. Burning arrows cross the grey sky. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The golden wall breaks into a run straight at the camera. Waves explode around their legs, arrows bounce off the shields. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 59.75
+  },
+  {
+   "num": 38,
+   "partie": "The war",
+   "titre": "The gate",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "Voice of DALIA: “Hold!” A crash of metal.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Medium shot in a narrow stone gateway. A square-shouldered human woman sergeant of 38 with cropped black hair, a flattened nose and a hoarse tired look, wearing a dented steel breastplate over a dark red wool uniform, sword in hand, standing on a broken salt cart, sword raised. Below her, fishermen and bakers in mismatched helmets hold a bristling row of long pikes. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "She brings her sword down. The pikes drop together and the golden shields smash into them. Splinters fly, the camera shakes in the middle of the crush. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 60.89
+  },
+  {
+   "num": 39,
+   "partie": "The war",
+   "titre": "The officer",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [
+    "Larethil"
+   ],
+   "son": "A blade singing.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot at night in a burning courtyard. Larethil, a tall elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, wearing a long black officer’s coat with tarnished gold clasps, a slim curved sword at her side, walking calmly through smoke and falling sparks toward the camera, her curved sword still in its sheath, winged soldiers behind her. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "She draws the sword in one clean flash, cuts a flying arrow in two and keeps walking. The camera retreats before her. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 62.03
+  },
+  {
+   "num": 40,
+   "partie": "The war",
+   "titre": "The burning bolt",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "A deep snap, a howl of fire.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot on a sea wall lashed by waves. A crossbow as big as a wagon, its enormous bolt wrapped in roaring flames, aimed over a harbor full of masts. Its crew covers their ears. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The crossbow fires and the whole carriage jumps back. The camera chases the burning bolt over the masts until it strikes a long wooden hall. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 63.17
+  },
+  {
+   "num": 41,
+   "partie": "The war",
+   "titre": "The burning door",
+   "garder": 2.3,
+   "mode": "move",
+   "joindre": [
+    "Titus"
+   ],
+   "son": "Fire, one long roar from TITUS.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Low angle inside a long tarred wooden shed burning from end to end beside a dock, one heavy plank door jammed in its frame, black smoke and rain of sparks. In the doorway, Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip, his back braced against the heavy burning door, holding it open with his whole body, cloak smoking. Terrified townspeople crowd toward him. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "He screams with effort as men, women and children rush out under his arm. Burning beams crash down behind them. The camera is carried out with the crowd. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 64.28
+  },
+  {
+   "num": 42,
+   "partie": "The war",
+   "titre": "The brass soldier",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [
+    "Dro’zhan"
+   ],
+   "son": "Steam whistle, a blow like a bell.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Low angle in a long black gallery with a row of tall brass alcoves on each side, a motionless metal soldier in each one, broken pipes and shallow oily water. A twelve-foot soldier built of tarnished brass, a blank bearded metal mask for a face, a round glowing boiler in its chest, one arm a hammer, the other a blade, leaking steam, its hammer raised to the ceiling, looms over Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green hooded coat too large for him, who is on his back on the floor, a fallen lantern beside him. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The hammer falls. He rolls away at the last instant and the stone floor explodes where he was. The camera drops to the ground with the blow. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 66.58
+  },
+  {
+   "num": 43,
+   "partie": "The war",
+   "titre": "Frost",
+   "garder": 1.7,
+   "mode": "move",
+   "joindre": [
+    "Ilmiril"
+   ],
+   "son": "A crackle of ice, then a burst of metal and glass.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot in a black brass hall. Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists, her bare palm pressed flat against the glowing round boiler of a brass soldier twice her height, its blade raised above her head. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "White frost shoots from her hand over the whole machine. The fire in its chest dies, it freezes in mid-blow, and it shatters. The camera circles her through the flying ice. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 67.7
+  },
+  {
+   "num": 44,
+   "partie": "The war",
+   "titre": "The foot",
+   "garder": 2.3,
+   "mode": "move",
+   "joindre": [],
+   "son": "A second of silence, then one colossal impact.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle at night beside an old stone bridge over a dark river, thick mist, a thin red moon. A family with a handcart stands frozen on the bridge, staring up at a huge shadow falling over them. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "A brass foot as big as an inn crashes down into the river beside the bridge. A wall of water lifts, the bridge cracks, people run toward the camera, which tilts up the endless leg. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 69.39
+  },
+  {
+   "num": 45,
+   "partie": "The war",
+   "titre": "The giant at sea",
+   "garder": 1.7,
+   "mode": "move",
+   "joindre": [],
+   "son": "Thunder, a groan of metal as long as the sky.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Vast wide shot in a storm. A mountain-tall man made of riveted tarnished brass, standing in the sea up to its thighs, a stern blank bearded face among the clouds, water pouring off it, steam at every joint. Tiny warships around its knees lean in the waves like toys, lightning behind its head, waves breaking on its thighs. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The giant takes one step. A mountain of water rises in front of its leg and rolls over the ships and toward the camera. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 71.67
+  },
+  {
+   "num": 46,
+   "partie": "The war",
+   "titre": "The demons",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [],
+   "son": "Hundreds of wings, shrieks.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot in black starry space. A honey-colored riveted brass ship without mast or sails, open deck with a railing of glass panes, a round glass cabin at the bow, two hatches, a blue glow under the hull, very small, flying toward the camera. Above it a red tear has opened in the darkness, and in it glow a swarm of hundreds of winged demon imps the size of cats, wrinkled red-black hides, needle teeth, bat wings and ember eyes, practical puppets, moving like one cloud. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The swarm pours out of the tear and falls on the ship like a black wave. The ship rolls hard to escape. The camera spins with it. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 73.36
+  },
+  {
+   "num": 47,
+   "partie": "The war",
+   "titre": "On the deck",
+   "garder": 1.2,
+   "mode": "move",
+   "joindre": [
+    "Titus"
+   ],
+   "son": "Steel on steel.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot on the open brass deck of a small flying ship, a railing of faintly glowing glass panes, two hatches, ropes, black sky and hard stars all round. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, a leather loop strapped round his left hand, two fingers missing, sword drawn, facing a seven-foot demon captain with charcoal skin cracked with dull red light, two short backswept horns, calm yellow eyes and jagged black armor, a long notched sword held point down, who has just stepped over the rail. Winged shapes whirl around them against the stars, blue light under the glass. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The demon swings his great sword. The big man catches it on his own blade, sparks burst, and he is driven to one knee. The camera whirls round the clash. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 74.5
+  },
+  {
+   "num": 48,
+   "partie": "The war",
+   "titre": "The chase",
+   "garder": 1.7,
+   "mode": "move",
+   "joindre": [],
+   "son": "Wind screaming, thunder on both sides.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Aerial view at night between towering storm clouds. In front flies a honey-colored riveted brass ship without mast or sails, open deck with a railing of glass panes, a round glass cabin at the bow, two hatches, a blue glow under the hull. Close behind, wings open, comes a slender elf flying ship of pale gold and white wood, two long folded wings like blades, a high curved prow, a warm golden light along the keel, elegant and worn. Lightning everywhere, and a red moon far above the clouds. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The small ship dives through a wall of cloud and the golden ship slices after it, almost touching. The camera hangs on just behind both of them. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 75.66
+  },
+  {
+   "num": 49,
+   "partie": "The war",
+   "titre": "The archmage",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [
+    "Vaelion"
+   ],
+   "son": "A dry crack of lightning.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Low angle in a vast dark chamber crossed by golden beams. Vaelion, a very old, thin, stooped elf man with papery golden skin, long pointed ears, long white hair and kind watery eyes, wearing a plain grey wool robe with patched elbows and a heavy shawl, two fingers raised, white lightning gathering between them, his hair floating, his kind face lit from below. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "He flicks his fingers and a bolt of lightning tears across the chamber straight into the lens. The camera is thrown back. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 77.33
+  },
+  {
+   "num": 50,
+   "partie": "The war",
+   "titre": "Over the village",
+   "garder": 1.7,
+   "mode": "move",
+   "joindre": [],
+   "son": "The music climbs to its highest point and is cut dead.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle at night from a village street full of people with lanterns and carts, all looking up. Above the tiled roofs hangs the sole of a brass foot as big as a church, higher up a giant metal body lost in cloud. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The foot comes down toward the roofs. Tiles fly off, lanterns blow out, everyone runs. The camera falls to the ground as the sole fills the whole frame. Black. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 78.47
+  },
+  {
+   "num": 51,
+   "partie": "The moon",
+   "titre": "Above the clouds",
+   "garder": 2.2,
+   "mode": "move",
+   "joindre": [],
+   "son": "A blast of wind, then the theme, full orchestra.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Epic wide shot above an endless floor of storm clouds lit from inside by lightning. Overhead, black sky, stars and a gigantic dark red moon. One cloud swells and glows blue from within. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "A small honey-colored brass ship bursts out of the clouds in a fountain of vapor and climbs straight at the red moon. The camera soars up with it. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 80.19
+  },
+  {
+   "num": 52,
+   "partie": "The moon",
+   "titre": "The fall",
+   "garder": 1.1,
+   "mode": "move",
+   "joindre": [
+    "Titus",
+    "Dro’zhan",
+    "Ilmiril"
+   ],
+   "son": "Metal howling, one scream.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. View from the back of a round glass and brass cabin at the bow of a ship, a wooden wheel, a star chart in a frame, leather straps on the wall, red moonlight. Three figures seen from behind cling to the straps, a big man, a cat-man at the wheel, a tall woman. Red craters fill the whole window, rushing closer. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The cabin shakes violently and the ground of the moon races up. All three throw their arms in front of their faces. The camera is hurled forward at the glass. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 82.44
+  },
+  {
+   "num": 53,
+   "partie": "The moon",
+   "titre": "The crash",
+   "garder": 1.8,
+   "mode": "move",
+   "joindre": [],
+   "son": "One huge impact, then all sound disappears.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot, low to the ground. A dead plain of dark red ash under a black starry sky. A honey-colored riveted brass ship without mast or sails, open deck with a railing of glass panes, a round glass cabin at the bow, two hatches, a blue glow under the hull, tilted nose down, a few feet above the ash, coming straight at the camera, trailing sparks. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The ship strikes, bounces as high as a house, falls again and plows a long furrow, throwing up two great waves of red ash. It stops just in front of the camera. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 83.58
+  },
+  {
+   "num": 54,
+   "partie": "The moon",
+   "titre": "Another world",
+   "garder": 4,
+   "mode": "move",
+   "joindre": [
+    "Titus",
+    "Dro’zhan",
+    "Ilmiril"
+   ],
+   "son": "Complete silence. One breath.",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Immense wide shot. A dead plain of dark red ash under a black starry sky, broken stone ridges, an enormous blue and white world hanging overhead. In the foreground, seen from behind, three small figures side by side: a big man wrapped in blankets, a cat-man with a long tail, a tall woman in a blue cloak. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The three take one step forward and stop. Red ash floats up around them like snow. The camera rises slowly behind them, and the blue world fills the sky. Nobody speaks. Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 85.33
+  },
+  {
+   "num": 55,
+   "partie": "The end",
+   "titre": "Title: BEYOND NIRN",
+   "garder": 3,
+   "mode": "title",
+   "joindre": [],
+   "son": "One last chord of the full orchestra, then nothing.",
+   "dit": "",
+   "montage": "Made in the edit: black screen, then BEYOND NIRN in thin pale capitals, a thin line of red moonlight passing across the letters.",
+   "debut": 89.33
+  },
+  {
+   "num": 56,
+   "partie": "The end",
+   "titre": "You know how to fly this?",
+   "garder": 4.5,
+   "mode": "move",
    "joindre": [
     "Titus",
     "Dro’zhan"
    ],
-   "son": "Rattling metal, wind. No music. Cut to black on the drop.",
-   "dit": "The big man asks: “You know how to fly this?” The feline creature answers: “No.”",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Two-shot in a round glass and brass cabin at the bow of a flying ship at night, storm and lightning outside. At the big wooden wheel, terrified, both hands clenched on it, Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green coat with a blanket knotted round his shoulders, red ash in his fur. Beside him, gripping a rail, Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, a leather loop strapped round his left hand, two fingers missing. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Handheld camera, the whole cabin shakes. The big man turns to the feline creature and asks. A short pause. The creature answers, staring straight ahead. Then the ship drops and both are thrown upward. Spoken in English, lips in sync. The big man asks: “You know how to fly this?” The feline creature answers: “No.” Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame."
+   "son": "Voice of TITUS, before the answer: “You know how to fly this?” Then a scream, cut short.",
+   "dit": "The feline creature says only: “No.”",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium two-shot in a round glass and brass cabin at the bow of a ship, a wooden wheel, a star chart in a frame, leather straps on the wall, red moonlight. At the wheel, Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green coat with a blanket knotted round his shoulders, red ash in his fur, both hands on the spokes, staring ahead. Strapped to the wall beside him, Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, a leather loop strapped round his left hand, two fingers missing, turned toward him with deep suspicion. Epic dark fantasy film from around 1980, spectacular composition, strong backlight, sense of scale and movement, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "The feline creature takes a long look at the wheel, then answers simply. The big man shuts his eyes. The floor drops, everything flies up to the ceiling. The camera tips over. Cut to black. Spoken in English, lips in sync. The feline creature says only: “No.” Natural sounds only, no music, no subtitles. Powerful, fast, spectacular, realistic weight and physics. Keep the exact look of the first frame.",
+   "debut": 92.33
   }
  ],
  "musique": {
-  "style": "Live symphony orchestra and male choir, barbaric symphonic poem, unison horns, low brass, timpani march, gut strings, bronze bell, dark modal, natural hall reverb, 1970s tape recording",
-  "exclure": "synthesizer, synth pad, synth bass, electronic, EDM, synthwave, dubstep, drum machine, 808, drum kit, electric guitar, electric bass, sound design, risers, braams, sidechain, hybrid orchestral, modern trailer music, lo-fi, pop, lead vocal, rap, spoken word",
-  "structure": "[Intro: very quiet, cellos and double basses hold one low note, contrabassoon growls, one bronze bell struck once]\n\n[Slow March: solo timpani, heavy and steady, violas and cellos join in short bow strokes]\n\n[Main Theme: six French horns in unison, simple savage melody, wide leaps, trombones and tuba answer]\n\n[Sudden Silence: orchestra stops]\n\n[Solo: one oboe alone, fragile, the same melody played slowly]\n\n[Full Orchestra and Male Choir: horns and trumpets play the main theme, basses and baritones in unison, timpani, bass drum, crash cymbals]\nAh! Oh! Ah!\nOh! Ah! Oh!\nAh! Ah! Oh!\n\n[Abrupt Stop: complete silence, only the hall echo]\n\n[Solo: one distant French horn, first notes of the main theme, unaccompanied]\n\n[Final Chord: full orchestra, low minor chord, timpani roll, bronze bell, natural decay]\n\n[End]"
+  "style": "1970s orchestral film score, live symphony orchestra, driving 5/8 ostinato in low strings and piano, stabbing muted brass, solo trumpet with tape echo, dissonant strings, timpani, anvil, tense, austere, noble tragic theme",
+  "exclure": "synthesizer, electronic, EDM, drum kit, choir, vocals, folk instruments, accordion, marching band, cheerful, cartoon, epic trailer music, pop, lo-fi",
+  "structure": "[Short piece, about ninety seconds]\n[Intro: high dissonant strings, one distant echoing trumpet]\n[Ostinato: low strings and piano, uneven 5/8 rhythm, relentless]\n[Sudden silence]\n[Main theme: full orchestra, French horns, noble and tragic, violent percussion]\n[Abrupt cut]\n[End]"
  }
 }

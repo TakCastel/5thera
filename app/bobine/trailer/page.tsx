@@ -11,13 +11,16 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false }
 }
 
-type Plan = { num: number; titre: string; garder: number; generer: number; joindre: string[]; son: string; dit: string; image?: string; video?: string; montage?: string }
+type Plan = { num: number; partie: string; titre: string; debut: number; garder: number; mode: string; joindre: string[]; son: string; dit: string; image?: string; video?: string; montage?: string }
 type Trailer = {
   duree: number
+  animes: number
   portraits: { id: string; nom: string; prompt: string }[]
   plans: Plan[]
   musique: { style: string; exclure: string; structure: string }
 }
+
+const temps = (s: number) => `${Math.floor(s / 60)}:${(s % 60).toFixed(1).padStart(4, '0')}`
 
 function Prompt({ nom, texte }: { nom: string; texte: string }) {
   return (
@@ -39,20 +42,21 @@ export default function Page() {
         </div>
         <h1 className="page-title">The trailer</h1>
         <div className="content">
-          <p>{t.plans.length} shots, {Math.floor(t.duree / 60)} min {t.duree % 60} s. For each shot: make the picture with ChatGPT, animate it with the video AI, then keep the best seconds in the edit.</p>
+          <p>{t.plans.length} shots, {Math.floor(t.duree / 60)} min {Math.round(t.duree % 60)} s. Make each picture with ChatGPT, then animate it for 5 seconds with the video AI and keep the best part. The times follow the edited music.</p>
           <h2 className="scene-title">1. Character portraits</h2>
           <p>Make these first. Then attach them to every picture where the character appears.</p>
           {t.portraits.map((p) => <Prompt key={p.id} nom={p.nom} texte={p.prompt} />)}
           <h2 className="scene-title mt-12">2. The shots</h2>
-          {t.plans.map((p) => (
+          {t.plans.map((p, i) => (
             <section key={p.num} className="mb-10 border-t border-ui-gold/30 pt-5">
+              {p.partie !== t.plans[i - 1]?.partie ? <p className="!mb-2 text-ui-gold">{p.partie}</p> : null}
               <h3 className="!mt-0 font-semibold">{p.num}. {p.titre}</h3>
               <p className="!mb-2 text-sm text-ui-muted">
-                Keep {p.garder} s{p.generer ? `, generate about ${p.generer} s` : ''}{p.joindre.length ? `. Attach: ${p.joindre.join(', ')}` : ''}
+                At {temps(p.debut)}, keep {p.garder} s{p.joindre.length ? `. Attach: ${p.joindre.join(', ')}` : ''}
               </p>
               {p.dit ? <p className="!mb-2">{p.dit}</p> : null}
               <p className="!mb-2 text-sm">Sound: {p.son}</p>
-              {p.montage ? <p className="!mb-2">{p.montage}</p> : null}
+              {p.montage ? <p className="!mb-2 text-sm">In the edit: {p.montage}</p> : null}
               {p.image ? <Prompt nom="Picture, for ChatGPT" texte={p.image} /> : null}
               {p.video ? <Prompt nom="Movement, for the video AI" texte={p.video} /> : null}
             </section>
