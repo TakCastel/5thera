@@ -1,0 +1,76 @@
+{
+  "slug": "redoran-envoy-vedran-relas",
+  "name": "Vedran Relas",
+  "race": "Dark Elf (Dunmer)",
+  "faction": "House Redoran",
+  "roles": [
+    "Envoy from Morrowind",
+    "Potential ally",
+    "Expert on the Dwemer"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "Imperial City, the foreign delegations’ quarter"
+  },
+  "summary": "In Morrowind, ash from Red Mountain still falls on some days, and people consult their ancestors before they sign a treaty. That’s where Vedran Relas comes from. This Dark Elf ambassador represents House Redoran, one of the great families of the land, and he has been freezing ever since he arrived in the Imperial City.\n\nThe Dwemer, the vanished people of engineers, lived beneath his mountains, so he claims a share of their machines. In scenario 8, he becomes one of the party’s five possible allies, in exchange for a copy of their journal and much to the Empire’s displeasure. If the deal holds until scenario 11, he comes aboard, because he has promised his daughter to walk on the moon in his people’s name.",
+  "appearance": "Tall, lean, middle-aged, with an old burn on his cheek. He keeps his leather coat on indoors, over silk. His ring bears the emblem of his House, and his back never touches the back of a chair.",
+  "voix": "Complete sentences, a deep voice, and a politeness that warms up little by little. “I thank you for receiving me. Would you permit me to keep my coat? One could freeze to death in this city.”",
+  "personality": [
+    "Dignified to the point of recklessness",
+    "true to his word, and exacting about yours"
+  ],
+  "goals": [
+    "Restore a House in decline and leave his daughter an honorable name.",
+    "Contest the Dwemer inheritance with both the Empire and the Thalmor, the faction that rules the High Elves.",
+    "From scenario 10 on, bring home the wreckage of the Numidium, the metal giant once forged beneath his mountains."
+  ],
+  "secrets": [
+    "His smugglers get Dwemer machines out of the Empire through Cheydinhal, declared as scrap metal.",
+    "His elders have given him one last chance. If he goes home empty-handed, his career is over. Ask him why he’s so insistent, and he’ll admit it."
+  ],
+  "useInPlay": [
+    "Lying would be beneath him. He answers, or he announces that he won’t. Warn your players, too, that he numbers the pages: if any are missing, he’ll ask for them in front of the whole table in scenario 10.",
+    "Your players can’t work out what the Thalmor are building? Vedran has recognized a knee and an elbow in the delivery lists. He doesn’t dare write to his elders about it without proof.",
+    "In scenario 13, he climbs a ridge on the moon at a ceremonial pace, slips, refuses an outstretched hand, and goes flying out over the crater. He doesn’t call for help. Your players have a moment to react."
+  ],
+  "hooks": [
+    "If he’s saved, he takes the seat as the machine’s keeper in scenario 15 if one of the characters asks him to.",
+    "If he’s lost, he had time to throw his ring to the party. Someone will have to knock on his daughter’s door.",
+    "During the crossing, he looks for a volunteer to write the true story of the voyage, mistakes included, for that same daughter. Write down who promises."
+  ],
+  "connections": [
+    {
+      "slug": "legate-serena-aquilios",
+      "relation": "a worthy opponent",
+      "note": "The Imperial general will arrest anyone who hands him a copy of the journal. He finds her remarkably frank."
+    },
+    {
+      "slug": "guide-yara-stonepath",
+      "relation": "a coveted recruit",
+      "note": "Travelers have sung him the praises of this mountain guide, who appears in Act II. He has a job offer in mind for her."
+    }
+  ],
+  "tags": [
+    "Act III",
+    "Act IV",
+    "Morrowind",
+    "Great House",
+    "Patron"
+  ],
+  "stats": {
+    "garde": 14,
+    "attaque": 14,
+    "sante": 22,
+    "degats": "1d8",
+    "note": "Two attacks per round. An opponent who is down has nothing to fear from him."
+  },
+  "scenarios": [
+    "act-iii/the-weight-of-thrones",
+    "act-iii/the-rumor-of-walk-brass",
+    "act-iii/dawn-of-cyrodiil",
+    "act-iii/course-to-the-stars",
+    "act-iv/ash-under-a-blue-world",
+    "act-iv/the-aetherius-pylon",
+    "act-iv/resolution-activation-or-failure"
+  ]
+}

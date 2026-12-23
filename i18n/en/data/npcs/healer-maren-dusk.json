@@ -1,0 +1,65 @@
+{
+  "slug": "healer-maren-dusk",
+  "name": "Healer Maren Dusk",
+  "race": "Imperial",
+  "faction": "Temple of Mara",
+  "roles": [
+    "Healer",
+    "Servant of the temple"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "The big city (Mara’s infirmary)"
+  },
+  "summary": "Maren has just lied to a spy, and she is a terrible liar. A charming High Elf asked her if she had treated any burns. She recited the names of people who died last winter, and then she thought of the characters, fresh from a burning fort.\n\nShe runs the infirmary of Mara, the goddess of compassion, in the big city of Act II. She has two novices and nearly empty cupboards. Her mother dressed the wounds of both sides during the Great War, no questions asked, and Maren clings to that rule. Every week it is put to the test by the wounded who come from the Thalmor, the faction that rules the High Elves.",
+  "appearance": "A sturdy Imperial in her sixties, she has gray hair cropped with scissors and the forearms of a washerwoman. She is asleep on her feet between patients, and still looks at you as if you were the only one.",
+  "voix": "She questions, treats, and hands out chores in the same sentence, without raising her voice. “How long has he been following you? Hold the basin. Higher. And don’t tell me your name, I’d repeat it.”",
+  "personality": [
+    "Tireless",
+    "Compassionate, with no illusions",
+    "Very bad at lying"
+  ],
+  "goals": [
+    "No patient should leave without care, whatever side they are on.",
+    "She tries to keep her temple out of politics, and gives up on it a little more each day.",
+    "Weapons stay at the door. She cares about that more than about prayer."
+  ],
+  "secrets": [
+    "There is a notebook under the altar. In it she writes the name of every person hurt by the Thalmor’s interrogators, until there is a court willing to read it."
+  ],
+  "useInPlay": [
+    "In scenarios 4 and 5, she heals one Wound per night, without a roll, and lends a bed to people with no name. The rent is paid in buckets of water and laundry.",
+    "She can hide only one person, the apprentice Sera Linne in scenario 4 or the thief Kesta Rook in scenario 5. If Maren has no room for Kesta, the bookseller Nahla takes over for twenty septims."
+  ],
+  "hooks": [
+    "Her visitor will be back. His name is Vaelor, and he is looking for the party. Ask your players what lie they suggest to the worst liar in the city.",
+    "For a small extra adventure, she has medicine to deliver in a district the guard has abandoned."
+  ],
+  "connections": [
+    {
+      "slug": "sister-anara",
+      "relation": "they write to each other",
+      "note": "Her friendship with this healer in Leanwell is made of letters and ointment recipes."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "he questions her",
+      "note": "He listens to her kindly, writes everything down, and says he will drop by again."
+    },
+    {
+      "slug": "apprentice-sera-linne",
+      "relation": "she can hide her",
+      "note": "The one question she will ask her is where it hurts."
+    }
+  ],
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Act II",
+    "City",
+    "Temple of Mara",
+    "Social"
+  ]
+}

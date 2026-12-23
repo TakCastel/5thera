@@ -38,7 +38,7 @@ p.forme(rect(10.7, 8.2, 1.0, .35), '#6b5232', 2)
 p.nom(12.15, 5.5, 'L’auberge', 27)
 p.batiment(rect(12.6, 1.6, 2.4, 1.6)); p.texte(13.8, 3.65, 'écurie', 23, italique=True)
 p.nom(11.5, 9.45, 'Le groupe et Livia', 23)
-p.texte(5.6, 15.2, 'la Strid', 26, italique=True, angle=-90)
+p.texte(5.6, 15.2, 'le fleuve', 26, italique=True, angle=-90)
 p.fleche(2.2, 12.2, .7, 12.2); p.texte(1.7, 12.85, 'Anvil', 24, italique=True)
 p.fleche(13.4, 12.6, 14.9, 12.6); p.texte(13.6, 13.3, 'Skingrad', 24, italique=True)
 for g in (rect(0, 0, 3.0, 7.6), rect(0, 14, 3.1, 3), rect(8.6, 14.3, 7.4, 2.7), rect(8.7, 0, 3.2, 3)):

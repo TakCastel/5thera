@@ -1,0 +1,58 @@
+{
+  "slug": "sister-anara",
+  "name": "Sister Anara",
+  "race": "Imperial",
+  "faction": "Temple of Mara",
+  "roles": [
+    "Healer",
+    "Priestess"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Leanwell, the shrine of Mara"
+  },
+  "summary": "The Redguards of Leanwell feel that Mara, the goddess of compassion, doesn’t have enough hands. Theirs has four. Sister Anara tells that story to all her wounded while she’s sewing up an arm, and the needle has gone through before they’re done laughing. She keeps the little shrine carved into the rock at the entrance to the village where the party takes refuge in scenario 3.\n\nBefore this, she sat with the dying in a great temple in Cyrodiil, and many of them were under twenty. She asked for the most distant post there was. But since the summer, fugitives have been making it all the way here with injuries she recognizes. She never asks anyone about their crime. She’d like to know what the characters plan to do with their freedom, and she’ll help them more if they answer her sincerely.",
+  "appearance": "She’s a small, round Imperial of sixty. A long white braid hangs down her back, and she tucks it into her belt when she works. She limps, she trots around all the same, and her sleeves smell of vinegar and mint.",
+  "voix": "She chatters, she teases, and then without warning she asks a question that matters. “Don’t look at your arm. Are you married? No? With a face like that, what a waste. And now that you’re out, what are you going to do with your life? Don’t move that leg.”",
+  "personality": [
+    "Talkative and merry at the sickbed",
+    "unbending about weapons, which stay at the door"
+  ],
+  "goals": [
+    "Save the two feverish caravan hands who work for Ra’zzir, the Khajiit merchant. Their fever won’t come down, and she jokes a little too loudly to hide it.",
+    "Understand where all these fugitives are coming from, and warn the people who might stop them on the road."
+  ],
+  "secrets": [
+    "A slab under the altar covers a hole big enough for six people packed tight. She has used it before for victims of the Thalmor, the faction that rules the High Elves. That’s how she knows their methods, bone by bone.",
+    "She laughs mostly for her own sake. In the temple in Cyrodiil she sat with the dying in silence, and she decided that nobody would die in silence here."
+  ],
+  "useInPlay": [
+    "She treats one character at a time, for 1 segment on the clock: all their Health, or one Wound. The patient pays her by hauling up two buckets from the well, which her hip won’t let her do.",
+    "When she asks someone what they’re going to do with their life, look at the player as you ask, and give them time. Even “I have no idea” is enough, as long as it’s true. Then she shows the slab to the whole party.",
+    "If an enemy scout comes in to search the place, she puts a patient’s basin in his hands and calls him “dear.” He leaves very quickly."
+  ],
+  "hooks": [
+    "One of the fever patients is raving about crates marked with three feathers around an eye, the secret mark of the Thalmor. A character sitting near him can hear it.",
+    "When the party leaves, she gives them some remedies and a letter for Maren, a healer in the big city of Act II."
+  ],
+  "connections": [
+    {
+      "slug": "mara-lys",
+      "relation": "an everyday friend",
+      "note": "The innkeeper sends her the wounded travelers, and soup for the others."
+    },
+    {
+      "slug": "healer-maren-dusk",
+      "relation": "a friend she has never met",
+      "note": "Maren runs an infirmary in the city. In her letters, Anara reads about the same broken fingers she sees on her own fugitives, and that worries her more than anything."
+    }
+  ],
+  "tags": [
+    "Act I",
+    "Leanwell",
+    "Healing"
+  ],
+  "scenarios": [
+    "act-i/the-refuge"
+  ]
+}

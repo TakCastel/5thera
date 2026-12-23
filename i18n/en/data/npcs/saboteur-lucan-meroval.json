@@ -1,0 +1,79 @@
+{
+  "slug": "saboteur-lucan-meroval",
+  "name": "Lucan Meroval",
+  "race": "Imperial",
+  "faction": "Thalmor, under Imperial cover",
+  "roles": [
+    "Parts inspector",
+    "Saboteur"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "The shipyard in the cellar of the bastion"
+  },
+  "summary": "Some sixty years ago, Lucan Meroval’s parents watched the High Elves burn the Imperial City, and they told him about that night all through his childhood. He came away certain of one thing: the Empire will lose again, and a quick surrender would save thousands of people.\n\nSo he spies for the Thalmor, the faction that rules the High Elves. In scenario 11, he is the flying ship’s parts inspector, and its saboteur. The workers adore him. He learns their children’s names, he files through a bracket during the night, and in the morning he brings the bread.",
+  "appearance": "A round, reassuring face, fortyish, hair neatly combed. Among thirty workers covered in oil, his shirt stays white, and the whole crew jokes about it. He signs with his right hand. He catches with his left.",
+  "personality": [
+    "Considerate and meticulous",
+    "certain that he is sparing lives"
+  ],
+  "goals": [
+    "Keep this ship on the ground. The Numidium, the metal giant, is advancing on the capital, and Lucan believes that resisting would only make the list of the dead longer.",
+    "Afterward, go back to a counter, some forms, and people who need directions."
+  ],
+  "secrets": [
+    "His chief, the spy Vaelor, has forbidden him to burn the ship and hasn’t explained why. The Thalmor want it to reach the moon and never come back, because the party will be bringing the crystal the archmage needs.",
+    "He opens all the mail. So he knows about Vilverin, one of the party’s three destinations, and nothing about Black Marsh, which Irius mentioned in a low voice.",
+    "In scenario 8, a clerk was selling names to an anonymous buyer so finicky that he sent the lists back corrected. That was Lucan. Now he corrects the labels on the crates, in his real handwriting, which slants to the left."
+  ],
+  "useInPlay": [
+    "At the end of scenario 10, have him pass through the background. A new inspector corrects a label and holds the door for the party.",
+    "In scenario 11, a worker drops a hammer and Lucan catches it with his left hand. Mention it once, then change the subject.",
+    "Accused with proof, he sets down his pen and admits everything. Caeso then shows him the list of the dead from a town that the giant crushed while it slept, though no one there had put up any resistance. Vaelor hadn’t told him. Lucan reads the list again, then asks if he may sit down."
+  ],
+  "hooks": [
+    "As a prisoner, he points out every one of his acts of sabotage. His papers also reveal the Sunbird, the ship of the archmage Vaelion Sul, about to leave for the moon.",
+    "If he got away, he turns up in scenario 15 in an office, under another name. He is helping an old lady write her letter and asks permission to finish it."
+  ],
+  "connections": [
+    {
+      "slug": "vault-warden-hestor-valens",
+      "relation": "his dupe",
+      "note": "This vault warden received a forgery he wrote. They have never met."
+    },
+    {
+      "slug": "aide-caeso-vibius",
+      "relation": "the employer he respects",
+      "note": "Caeso had written to check his references. Lucan intercepted the letter and wrote the answer himself."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "his invisible chief",
+      "note": "They met only once. Since then there has been money, papers, and orders with no reasons given."
+    },
+    {
+      "slug": "master-artificer-helvion-sarn",
+      "relation": "his scapegoat",
+      "note": "The artificer works alone at night and makes an ideal suspect. Lucan worries about his back, sincerely, and lets the suspicions spread."
+    }
+  ],
+  "tags": [
+    "Act III",
+    "Sabotage",
+    "Bastion",
+    "Opponent"
+  ],
+  "stats": {
+    "garde": 12,
+    "attaque": 12,
+    "sante": 10,
+    "degats": "1d6",
+    "note": "He runs first. Cornered, he takes shelter among the pipes of the heart: a spell that misses punctures one, and everyone nearby is burned."
+  },
+  "voix": "He has already started doing you a favor by the time he offers to help, and he finishes your sentences if you’re looking for a word. “You’re missing a line here. There, all done. And your shoulder, is it any better?” Once he’s unmasked, his tone stays exactly the same.",
+  "scenarios": [
+    "act-iii/the-rumor-of-walk-brass",
+    "act-iii/dawn-of-cyrodiil",
+    "act-iv/resolution-activation-or-failure"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "apprentice-sera-linne",
+  "name": "Sera Linne",
+  "race": "Imperial",
+  "faction": "Independent",
+  "roles": [
+    "Apprentice translator",
+    "Errand runner",
+    "Reluctant witness"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "The big city (her master’s street)"
+  },
+  "summary": "Sera is twenty paces from her own door and doesn’t dare go home. A man has been following her since morning. She is twenty and is learning translation from Theodric Marelle, who took her in when she was twelve. The old scholar is one of the last people who can read the language of the Dwemer, a vanished people of engineers.\n\nThe Thalmor, the faction that rules the High Elves, are forcing him to translate for them, and they watch Sera to keep him in line. Even so, she has served these gentlemen tea, listened at the door, and read one of their notes. The characters meet her in scenario 4, when they come looking for a book.",
+  "appearance": "Small and dark-haired, she walks fast with her head down between her shoulders. Her gray sleeve is stained with ink, and her bag is overflowing. When she sits, she picks the chair facing the door.",
+  "voix": "She tangles two sentences together, backtracks, and whispers too loudly. “Don’t turn around! He was here on Tuesday. No, Monday, Tuesday’s market day. You turned around.” Ask her about a Dwemer word, and she forgets the man for a whole minute.",
+  "personality": [
+    "Passionate about her work",
+    "Scared to death",
+    "Incapable of keeping a secret for long"
+  ],
+  "goals": [
+    "She would like to sleep somewhere no one is watching her.",
+    "Her master is almost a father to her, and she dreams of seeing him rid of the Thalmor.",
+    "She has to return an old mine survey to the bookseller Nahla. The same High Elves are looking for it, and it is in her bag."
+  ],
+  "secrets": [
+    "Through the door she overheard the words “construction site” and “expedition” without understanding them. The site is where an enormous machine is being built, near Alinor, the capital of the High Elves. The expedition is headed for the Hollow Brass, a Dwemer ruin.",
+    "The note gave the time and place of a secret meeting. The party will go and spy on it at the end of scenario 4."
+  ],
+  "useInPlay": [
+    "Repeat her two phrases exactly as they are and let your players puzzle over them with her, without feeding them the answer.",
+    "Once she is somewhere safe, she draws them the meeting place, which gives +2 on their first roll there. Left in the street, she is abducted that same night."
+  ],
+  "hooks": [
+    "The healer Maren can hide her. Sera doesn’t dare cross the city without the characters.",
+    "When Marelle hears that she is safe, he weeps, then hands over his translation. The main gate of the Hollow Brass is sealed, and the way in is through the great shaft."
+  ],
+  "connections": [
+    {
+      "slug": "agent-vaelor",
+      "relation": "she is afraid of him",
+      "note": "This spy has had tea at her master’s house. He thanked her by name, though she had never told him what it was."
+    },
+    {
+      "slug": "bookseller-nahla-bint-sahir",
+      "relation": "she owes her a book",
+      "note": "Nahla’s name is written inside the mine survey, and Sera was horrified when she read it again."
+    },
+    {
+      "slug": "healer-maren-dusk",
+      "relation": "she can hide with her",
+      "note": "At the infirmary she will pass for a novice, and she will be hauling buckets from the first evening."
+    }
+  ],
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives"
+  ],
+  "tags": [
+    "Act II",
+    "City",
+    "Investigation",
+    "Witness"
+  ]
+}

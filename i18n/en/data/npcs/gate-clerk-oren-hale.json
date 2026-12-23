@@ -1,0 +1,59 @@
+{
+  "slug": "gate-clerk-oren-hale",
+  "name": "Clerk Oren Hale",
+  "race": "Imperial",
+  "faction": "Townsfolk",
+  "roles": [
+    "Clerk at the gate",
+    "Record keeper"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "The gate of the big city (Wayrest or Sentinel)"
+  },
+  "summary": "Oren is the clerk at the gate of the big city, and he can’t stand crossings-out. Half the travelers lie to him, which is all the same to him as long as they lie in one go. A name given twice forces him to strike out a line, and then he raises his head, and the guards come closer.\n\nHe was promised a post at the palace. He has been waiting for eleven years behind his little table, badly paid, and he takes a little money on the side. The characters, who are wanted, arrive in front of him at the start of scenario 4 and need false names very quickly.",
+  "appearance": "This pale, bald Imperial is in his forties, with a rounded back and blackened fingers. Usually all anyone sees of him is the top of his skull. When his eyes appear, someone has hesitated.",
+  "voix": "No intonation, the same words a hundred times a day. He wakes up at the first contradiction. “Name, trade, purpose of visit. Draper. A moment ago you were cousins. Draper cousins, then?”",
+  "personality": [
+    "Fussy",
+    "Observant",
+    "Petty with what little power he has"
+  ],
+  "goals": [
+    "A clean page and a line that keeps moving are all he needs to be happy.",
+    "He doesn’t forgive people who contradict him in front of everyone.",
+    "He is putting money aside for the day when the palace finally sends for him."
+  ],
+  "secrets": [
+    "He keeps a second page. For every lie he has been paid to write, the truth goes down there, and that page is for sale.",
+    "Every evening, a “very respectable” gentleman consults his register. It is Vaelor, spy for the Thalmor, the faction that rules the High Elves. Oren hasn’t suspected a thing."
+  ],
+  "useInPlay": [
+    "A false name takes a DC 11 Speech roll. If the city is Wayrest, papers from the forger Riven Sloane give +2.",
+    "For twenty septims, he writes whatever he is told. Later, the party can pay him to correct a line and lower Suspicion by 1, but only once. This counter measures how much the Thalmor suspect."
+  ],
+  "hooks": [
+    "His second page costs forty septims, or a good weapon. If the party hasn’t bought it back before the secret meeting in scenario 4, Vaelor buys it and Suspicion goes up by 1.",
+    "He once tore a page out of the register for money. Anyone who found out could blackmail him."
+  ],
+  "connections": [
+    {
+      "slug": "agent-vaelor",
+      "relation": "he informs him without knowing it",
+      "note": "This attentive reader compliments his handwriting. Oren saves the best pages for him."
+    },
+    {
+      "slug": "tavern-runner-pip",
+      "relation": "he lets him through",
+      "note": "The inn’s little errand boy comes in without being written down, and tells anyone who will listen how much a false line costs."
+    }
+  ],
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives"
+  ],
+  "tags": [
+    "Act II",
+    "City",
+    "Social"
+  ]
+}

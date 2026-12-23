@@ -1,0 +1,75 @@
+{
+  "slug": "master-artificer-helvion-sarn",
+  "name": "Helvion Sarn",
+  "race": "Imperial",
+  "faction": "Synod",
+  "roles": [
+    "Master artificer",
+    "Builder of the Hope of Cyrodiil"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "The shipyard in the cellar of the bastion"
+  },
+  "summary": "Twelve years ago, Helvion Sarn was asked to approve a mine pump. He was in a hurry, he signed without inspecting it, and it killed two men. He’s an artificer, a builder of magical machines, and these days he checks every screw three times, starting with his own work.\n\nIn scenario 11, his school of mages, the Synod, sends him to repair the party’s flying ship in a giant cellar beneath the bastion. He predicts disaster every morning. He comes aboard all the same, so he’ll be there the day it happens, and he is the one who will go out into the Void on the end of a rope.",
+  "appearance": "Fifty-five, built like a blacksmith, his back already bent. His gray beard has been hacked short with a knife, and his leather apron is full of burn holes. He’s oily to the elbows.",
+  "personality": [
+    "Gruff and anxious",
+    "brave, and convinced he isn’t"
+  ],
+  "goals": [
+    "Keep the heart, the enormous aetherium stone that carries the ship, from running wild in midair.",
+    "Bring every passenger home. He refuses to have a third death on his conscience."
+  ],
+  "secrets": [
+    "The journal of the Dwemer, the vanished engineers, has eleven warnings in its margins: in the Void, the song of the heart attracts creatures. Helvion asked the translators to skip them, for fear the voyage would be called off. He confesses over dinner in scenario 12, too late to turn back.",
+    "He comes back down at night to undo other people’s work and do it over. He’d rather be taken for the saboteur than own up to the habit."
+  ],
+  "useInPlay": [
+    "Let him become the prime suspect in scenario 11. He is innocent, and right-handed. Have him sign a receipt in front of your players, because the culprit they’re after is left-handed.",
+    "On board, give him a funny moment with one of the characters. For example, he gives them his own blanket, then scolds them for folding it badly. Your players will hold the rope tighter in scenario 12.",
+    "The day he asks for help, pause for a moment. He never asks.",
+    "If the envoy Vedran didn’t come on the voyage, Helvion is the one who slips at the edge of the crater in scenario 13."
+  ],
+  "hooks": [
+    "The Synod keeps a Dwemer tool he needs under seal. He has been asking for it for weeks, and the party can take care of it for him.",
+    "In scenario 15, he’ll become the moon machine’s keeper if a player asks him to and promises to send someone to relieve him."
+  ],
+  "connections": [
+    {
+      "slug": "magister-calara-vorian",
+      "relation": "his boss",
+      "note": "He admires her regulations and is a little afraid of her. She has also lost two people in an accident. Each knows the other’s story, and neither dares bring it up."
+    },
+    {
+      "slug": "mananaut-savant-irius-quill",
+      "relation": "his favorite scholar",
+      "note": "When a breakdown has him beaten, he goes upstairs and tells Irius about it. Between the two of them, they often find the answer."
+    },
+    {
+      "slug": "whisper-agent-silene-noct",
+      "relation": "his prime suspect",
+      "note": "The spy prowls the hold at night without saying why, and he wonders if she’s the saboteur."
+    },
+    {
+      "slug": "saboteur-lucan-meroval",
+      "relation": "the thoughtful colleague",
+      "note": "Every morning Lucan asks after his back. He also sabotages the parts Helvion will be putting back in that afternoon."
+    }
+  ],
+  "tags": [
+    "Act III",
+    "Act IV",
+    "Synod",
+    "Craft",
+    "Crew"
+  ],
+  "voix": "He grumbles, he counts, and the word “normally” gives away his doubts. “Three turns. Not four, at four it breaks. Leave it, I’ll do it.” Fear makes him very practical: he wants to know where the gloves are, or who locked the storeroom.",
+  "scenarios": [
+    "act-iii/dawn-of-cyrodiil",
+    "act-iii/course-to-the-stars",
+    "act-iv/ash-under-a-blue-world",
+    "act-iv/the-aetherius-pylon",
+    "act-iv/resolution-activation-or-failure"
+  ]
+}

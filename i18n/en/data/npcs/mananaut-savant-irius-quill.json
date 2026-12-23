@@ -1,0 +1,82 @@
+{
+  "slug": "mananaut-savant-irius-quill",
+  "name": "Irius Quill",
+  "race": "Imperial",
+  "faction": "Independent",
+  "roles": [
+    "Historian of the Mananauts",
+    "Scholar of the moons",
+    "Head of the ship’s construction"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "The bastion, the party’s fortress"
+  },
+  "summary": "Imperial ships once flew to the moons, carrying explorers called the Mananauts. Irius Quill has been saying so for twenty years, and his colleagues laugh at him. He carried on with his calculations alone, and now the Empire needs them.\n\nIn scenario 10, the Numidium, a metal giant, is marching on the Empire. Irius thinks he has worked out how to stop it, but he has been wrong in public before and doesn’t dare say so. He sends the characters to question three witnesses in his place. He has been put in charge of building the flying ship with no experience of leading anyone, and he thanks every worker for fear of doing it wrong.",
+  "appearance": "A tall, stooped Imperial in his sixties, badly shaved, with scratched spectacles on his nose and books stuffed in his pockets. He walks while he talks, bumps into ladders, and apologizes to them.",
+  "voix": "The conclusion comes out first, then he corrects himself and finds his way back to the beginning. “We can’t leave on Tuesday. Well, we can, but we’d die. Wait. Let me start again from the night of the moon.” When he has bad news, he tells you right away.",
+  "personality": [
+    "Rigorous and restless",
+    "honest, even when he’d be better off keeping quiet"
+  ],
+  "goals": [
+    "Wake the machine on Masser, the big red moon, before the new moon. The giant freezes whenever Masser shines in the sky. Soon it will go dark for three days, and nothing will hold the giant back.",
+    "Bring everyone home. The last Mananauts left Masser and never arrived, and he has spent twenty years looking for a trace of them."
+  ],
+  "secrets": [
+    "A stranger keeps borrowing his books a week before he does. It’s the work of spies for Vaelion Sul, the enemy archmage, who is after the same machine.",
+    "A page is missing from his Mananaut’s notebook, right after the words “as for the price.” He would like to read it and dreads finding it. Vaelion carries it in his sleeve."
+  ],
+  "useInPlay": [
+    "In scenario 10, never let him give away the solution. Your players find it by questioning the witnesses, and he has them say it again, delighted to hear it in a voice other than his own. If they’re stuck, he hands it over, then loses two days checking it. Mark one box.",
+    "Make him some friends at the table. During the last test in scenario 11, he holds a red-hot part in place with his bare hands, and he may die of it if no player rushes in.",
+    "Any danger you need to announce to your players can come from him. He would warn everyone even if he were forbidden to.",
+    "His first leap on the moon ends in a sprained ankle. He stays aboard in scenario 13, and his voice comes out of the shard, the blue crystal the party takes along."
+  ],
+  "hooks": [
+    "An officer accuses him of ruining the workers’ morale with his calculations. Irius agrees with him. See whether any of the characters stands up for him.",
+    "In scenario 15, the characters can ask him to be the machine’s keeper until he dies. He says yes before they finish the question and swears there’s nobody he’ll miss. He’s lying: he has a sister in the capital’s hospice. He is also the only one who can calculate a crossing."
+  ],
+  "connections": [
+    {
+      "slug": "magister-calara-vorian",
+      "relation": "his stubborn recruiter",
+      "note": "This magister of the Synod, a school of mages, invites him to join every month. He politely declines, and she takes offense."
+    },
+    {
+      "slug": "whisper-agent-silene-noct",
+      "relation": "his secret guardian",
+      "note": "The spy spends her nights near his office. He thinks she has insomnia."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "his prying reader",
+      "note": "The Thalmor spy has his letters opened. Irius has figured it out and complains about it to the whole crew, except Caeso, who handles the mail."
+    },
+    {
+      "slug": "master-artificer-helvion-sarn",
+      "relation": "his partner in crime",
+      "note": "One draws, the other builds. Put a sketch in front of them and they forget to eat."
+    },
+    {
+      "slug": "archmage-vaelion-sul",
+      "relation": "his admirer on the enemy side",
+      "note": "The archmage takes his work seriously and would like to recruit him."
+    }
+  ],
+  "tags": [
+    "Act III",
+    "Act IV",
+    "Lore",
+    "Mananauts",
+    "Masser"
+  ],
+  "scenarios": [
+    "act-iii/the-rumor-of-walk-brass",
+    "act-iii/dawn-of-cyrodiil",
+    "act-iii/course-to-the-stars",
+    "act-iv/ash-under-a-blue-world",
+    "act-iv/the-aetherius-pylon",
+    "act-iv/resolution-activation-or-failure"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "councilor-vicentius-daro",
+  "name": "Councilor Vicentius Daro",
+  "race": "Imperial",
+  "faction": "Elder Council",
+  "roles": [
+    "Member of the Elder Council",
+    "Keeper of the Seals",
+    "Potential ally"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "Imperial City, the Hall of Seals"
+  },
+  "summary": "Some winter evenings, the smell of chimneys reminds Daro of a neighborhood in flames. He was a child at the end of the Great War against the High Elves, and the mob was burning houses under his windows. Today he sits on the Elder Council, which governs the Empire alongside the emperor, and he has sworn that it will never happen again. Any lie seems justified to him for that.\n\nIn scenario 8, he offers to help the characters build their flying ship. He will honor their agreement for as long as the affair stays secret.",
+  "appearance": "Round, pink, about seventy, he wears the purple robe and always picks the best chair. He looks like a grandfather who has come to visit.",
+  "voix": "He speaks slowly and keeps filling people’s plates. An awkward question instantly reminds him of a recipe. “Do try these pears, they come from my sister’s. As I was saying, I never received any letter on the subject.”",
+  "personality": [
+    "Genial",
+    "Patient",
+    "Merciless with his opponents"
+  ],
+  "goals": [
+    "He wants a calm capital, even when it ought to be afraid.",
+    "The party’s Dwemer tablet, engraved with the plans for the ship, belongs in his strongbox as far as he is concerned.",
+    "He would gladly use the characters against Legate Serena Aquilios, his rival at the palace."
+  ],
+  "secrets": [
+    "He is the one who had Ammar al-Rihad imprisoned when he came to prove that the High Elves were preparing a weapon. His letter to Captain Varo is the only trace of it. If asked, he admits it. “It was one man in prison or a war.”",
+    "The official story of the fire at Fort Breakstone also comes from him. He had the list of survivors searched for Ammar’s name.",
+    "When war breaks out in scenario 9, he understands what his silence has cost, and tells no one."
+  ],
+  "useInPlay": [
+    "In scenario 8, the Council is due to vote on confiscating the plans, and he is the one who asked for the vote. So he is offering to withdraw his own threat. If a player points this out, he serves another pear. He throws in gold, his archives, and an old arsenal for the shipyard, in exchange for the tablet or the engineers’ journal.",
+    "If the characters bring out his letter to Varo, lay your hand flat on the table and don’t move it again. In exchange for the letter, he signs without a roll.",
+    "In scenario 10, he sends a written apology for missing the war council and asks that the people not be told about the metal giant."
+  ],
+  "hooks": [
+    "A public scandal would call for a hero or a culprit. He already knows the characters’ names.",
+    "In scenario 15, if they have kept the secret, he returns their property in a pretty little casket. If they have talked, he has never seen them before."
+  ],
+  "connections": [
+    {
+      "slug": "aide-caeso-vibius",
+      "relation": "he often questions him",
+      "note": "He believes he is worming information out of this timid secretary, who passes every question on to Serena."
+    },
+    {
+      "slug": "legate-serena-aquilios",
+      "relation": "they are rivals",
+      "note": "He once told her that she was honest, and that this made her a danger to the Empire."
+    }
+  ],
+  "tags": [
+    "Act III",
+    "Elder Council",
+    "Politics",
+    "Patron"
+  ],
+  "scenarios": [
+    "act-iii/the-weight-of-thrones",
+    "act-iii/the-rumor-of-walk-brass",
+    "act-iv/resolution-activation-or-failure"
+  ]
+}

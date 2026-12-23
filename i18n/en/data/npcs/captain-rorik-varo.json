@@ -1,0 +1,76 @@
+{
+  "slug": "captain-rorik-varo",
+  "name": "Captain Rorik Varo",
+  "race": "Imperial",
+  "faction": "Imperial Legion",
+  "roles": [
+    "Commander of the prison"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Fort Breakstone, the captain’s office"
+  },
+  "summary": "Varo is on his knees in front of his stove, in a nightshirt under his cuirass, burning his files. He commands Fort Breakstone, the mountain prison where the characters are locked up. His thirty soldiers have been waiting four months for their pay, and High Elves are killing them in the courtyard right now.\n\nHe can guess the reason for the attack. He had been ordered to hide a prisoner, Ammar al-Rihad, and to ask no questions. In scenario 1, when the characters push open his door, he needs someone to blame, and there they are.",
+  "appearance": "Tall and heavy, well past fifty, he has eyes red from the smoke. The alarm got him out of bed, and he has buckled one strap out of two.",
+  "voix": "He bellows, hears himself bellow, and goes on in a low voice. “Out! No. Stay, and push that cabinet against the door. Who are you?”",
+  "personality": [
+    "Practical",
+    "Brutal when he is afraid",
+    "Honest, if given the time"
+  ],
+  "goals": [
+    "Saving as many soldiers as he can is the one clear thought he has.",
+    "He insists on knowing who Ammar was and why his fort is dying for it.",
+    "The army will hold him to account. If he doesn’t believe the characters, he will accuse them of opening the gates to the High Elves."
+  ],
+  "secrets": [
+    "On his table is a letter that has escaped the fire. In it Councilor Daro, a powerful man in the capital, orders him to hide Ammar there. It proves that the Empire knew, and that Varo was only obeying.",
+    "He has been refused reinforcements four times, and he has kept the news to himself."
+  ],
+  "useInPlay": [
+    "His office is in the south tower, which collapses on the fourth segment of the fort’s clock. After that, his scene is lost.",
+    "A DC 12 Speech roll convinces him they are innocent, with +2 if they show him the seal on “the dossier,” the papers the High Elves are after. He then entrusts them with the letter, covers their escape with his archers, and forbids his soldiers to go after them.",
+    "If the roll fails, if they steal from him, or if they never go to see him, four of his men chase them in scenario 2."
+  ],
+  "hooks": [
+    "The letter comes back into play in scenario 8. In exchange for it, Daro agrees to an alliance without a roll. For Legate Serena, a general who was kept out of the affair, it is a good reason to help them, and it gives the party +2.",
+    "In scenario 8, Varo is in prison for losing his fort. If someone tells Serena the truth about the attack, he is free that same evening."
+  ],
+  "connections": [
+    {
+      "slug": "justiciar-larethil",
+      "relation": "she is attacking his fort",
+      "note": "His sentries were dead before the alarm was raised. He doesn’t know this officer’s name yet."
+    },
+    {
+      "slug": "ammar-al-rihad",
+      "relation": "he is holding him prisoner",
+      "note": "On orders, no register mentions this inmate."
+    },
+    {
+      "slug": "sergeant-dalia-cassia",
+      "relation": "she is under his command",
+      "note": "The fort is still standing thanks to her. He has never told her so."
+    },
+    {
+      "slug": "warden-brolin",
+      "relation": "he is under his command",
+      "note": "Everyone knows that this jailer takes money from the prisoners. Varo has no one else."
+    }
+  ],
+  "tags": [
+    "Act I",
+    "Fort Breakstone",
+    "Empire"
+  ],
+  "scenarios": [
+    "act-i/prison-escape"
+  ],
+  "stats": {
+    "garde": 14,
+    "attaque": 14,
+    "sante": 22,
+    "degats": "1d8",
+    "note": "He is exhausted and attacks only once per round."
+  }
+}

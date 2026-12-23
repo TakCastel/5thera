@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { ChoixLangue } from './ChoixLangue'
 import { navigation } from '@/lib/navigation'
 
 const clean = (p: string) => (p.length > 1 ? p.replace(/\/$/, '') : p)
@@ -40,6 +41,8 @@ export function AppSidebar({ open, onClose }: { open: boolean; onClose: () => vo
               </svg>
             </button>
           </div>
+
+          <ChoixLangue className="-mt-4 mb-6" />
 
           <nav aria-label="Menu principal" className="space-y-9">
             {navigation.map((group) => (

@@ -1,0 +1,73 @@
+{
+  "slug": "warden-brolin",
+  "name": "Warden Brolin",
+  "race": "Nord",
+  "faction": "Imperial Legion",
+  "roles": [
+    "Jailer",
+    "Keeper of the keys"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Fort Breakstone, the dungeons"
+  },
+  "summary": "A Nord dreams of Sovngarde, the great hall where warriors who died in battle drink with the heroes. Brolin left Skyrim to earn his place there. The Imperial army gave him a ring of keys and the dungeons of Fort Breakstone. Ten years later, he drinks alone, sells small favors, and resents the whole world.\n\nOn the night of scenario 1, the High Elves get into the fort thanks to a plan he sold. He has just realized it. He comes tearing down the stairs to hide among his prisoners, and finds them out of their cell. He orders them back in, then he asks them to protect him.",
+  "appearance": "Fifty, a uniform too tight across the belly, a drinker’s nose, an unkempt beard. His knees make him go down stairs sideways, like a crab. He clutches his keys to his chest.",
+  "voix": "The threat falls apart halfway through and turns into a plea. “You, you get back in… no, wait, don’t go!” “I’ve always been decent to you, haven’t I, you can tell them that.”",
+  "personality": [
+    "Petty and sniveling",
+    "ready to follow the first person who promises to protect him"
+  ],
+  "goals": [
+    "Live to see the sun come up. He’ll trade all his keys for a bodyguard.",
+    "Find someone else to blame, before anyone asks how the elves got in."
+  ],
+  "secrets": [
+    "The man who bought the plan was an elven merchant, charming, and very curious about the secret passage. His name was Elyndor, and he was spying for the enemy.",
+    "S’rifa, the smuggler in the cell across the way, was paying him for his silence. The first time she was late, he panicked and handed her over to the captain."
+  ],
+  "useInPlay": [
+    "Lower your eyes whenever S’rifa speaks. A player will ask what’s going on between them, and she’ll answer for him.",
+    "If they reassure him and bring him along, he opens every door. He’ll also end up confessing about the plan without being asked.",
+    "If they take his keys and abandon him, he describes the fugitives to the High Elves. In scenario 3, the portraits on the notices will be good likenesses.",
+    "He slips away at the start of scenario 2, out of reach of S’rifa’s claws. If young Quintus, who is wounded, is with him, he takes him home to his parents."
+  ],
+  "hooks": [
+    "If the party protected him, he can turn up again in Act II as the doorman of a disreputable house, and pay his debt with a door left open.",
+    "If he informed on them, he never got his reward. He complains about it from tavern to tavern, loudly enough to be found."
+  ],
+  "connections": [
+    {
+      "slug": "srifa",
+      "relation": "his victim",
+      "note": "He took her money and turned her in. He doesn’t dare look at her anymore."
+    },
+    {
+      "slug": "captain-rorik-varo",
+      "relation": "his captain",
+      "note": "Varo terrifies him. Brolin knows the times of his rounds by heart, so that he can be somewhere else."
+    },
+    {
+      "slug": "operative-elyndor",
+      "relation": "his most polite customer",
+      "note": "He took him for a real merchant, and he has already spent the money."
+    }
+  ],
+  "tags": [
+    "Act I",
+    "Fort Breakstone",
+    "Empire",
+    "Complication"
+  ],
+  "scenarios": [
+    "act-i/prison-escape",
+    "act-i/the-pursuit"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "At half his Health, he throws down his keys and surrenders."
+  }
+}

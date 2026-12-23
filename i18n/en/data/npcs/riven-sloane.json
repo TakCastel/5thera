@@ -1,0 +1,72 @@
+{
+  "slug": "riven-sloane",
+  "name": "Riven Sloane",
+  "race": "Breton",
+  "faction": "Independent",
+  "roles": [
+    "Smuggler",
+    "Forger"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Leanwell, the corner table at the Leaky Bucket inn"
+  },
+  "summary": "Six crates to deliver to the port of Sentinel, no looking inside. Last winter Riven Sloane took the job, and his partner Tobin looked. Tobin was killed that same evening. Riven walked all the way to his widow’s house to tell her, and he promised her a name.\n\nHe’s a forger and a smuggler who knows every pass and every seal, and he didn’t know the one on those crates: three feathers around an eye. In scenario 3, he is sitting in the inn at Leanwell over a letter whose page he never turns. The same seal has just been nailed up in the square, at the bottom of a wanted poster, and the characters are on it.",
+  "appearance": "A Breton of forty with a neat beard and tired eyes. He wears an ordinary cloak with his papers sewn into the lining, and people soon forget he’s there.",
+  "voix": "A shopkeeper’s tone, short sentences, exact deadlines. “Tonight, I can do. You’ll owe me something.” Tobin’s name stops him short. “He worked with me. He looked.”",
+  "personality": [
+    "Careful and disillusioned",
+    "punctual, with debts and promises alike"
+  ],
+  "goals": [
+    "Find out who was behind the crates. He hasn’t decided what happens after that.",
+    "Collect favors owed, which he prefers to money."
+  ],
+  "secrets": [
+    "The crates came from the Thalmor, the faction that rules the High Elves, and held Dwemer machines in pieces. He’ll recognize their seal on the characters’ dossier.",
+    "Two strangers were also interested in the three feathers: Celinne Fairmont in Wayrest and Salim Jarin in Sentinel. They’re the scholars the party needs to read their map."
+  ],
+  "useInPlay": [
+    "He gives these two names if Ammar is absent and S’rifa, the smuggler, is angry with the party. If need be, he also brings the copy of the map, which he bought from S’rifa for two septims. For Tobin’s sake, it’s all free.",
+    "A fake wanted poster, on the other hand, costs a future favor. Write it down.",
+    "If the party heads for Wayrest, he guides them along a mountain trail and forges papers for them in the evenings, by candlelight. He stops short of the gates. Too many people in the city know he worked with Tobin."
+  ],
+  "hooks": [
+    "On the last night of scenario 5, he pulls up a chair and asks for what he’s owed, the name of the man who paid. It’s Syllandil, the white-haired inquisitor the party may have seen in scenario 4.",
+    "If the party won’t say, he goes and puts the question to the Thalmor himself, and he pays with the hour of the characters’ departure. He leaves a letter of apology in his own real handwriting."
+  ],
+  "connections": [
+    {
+      "slug": "mara-lys",
+      "relation": "his discreet landlady",
+      "note": "She takes his money for the table and forgets his visitors’ faces."
+    },
+    {
+      "slug": "caravan-master-razzir",
+      "relation": "his occasional partner",
+      "note": "They travel the same roads and share some of the same customers. They trade news and lend each other a hand."
+    },
+    {
+      "slug": "srifa",
+      "relation": "his rival",
+      "note": "She takes customers from him, and he takes some back. When the guards are coming, each warns the other."
+    }
+  ],
+  "tags": [
+    "Act I",
+    "Leanwell",
+    "Smuggling",
+    "Contact"
+  ],
+  "scenarios": [
+    "act-i/the-refuge",
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "He runs at the first wound."
+  }
+}

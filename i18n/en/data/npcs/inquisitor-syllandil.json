@@ -1,0 +1,86 @@
+{
+  "slug": "inquisitor-syllandil",
+  "name": "Inquisitor Syllandil",
+  "race": "High Elf (Altmer)",
+  "faction": "Thalmor",
+  "roles": [
+    "Inquisitor",
+    "Supplier to the Alinor construction site"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "The big city (archives, private meetings)"
+  },
+  "summary": "Syllandil is an inquisitor of the Thalmor, the faction that rules the High Elves. He interrogates people, and he also supplies a secret construction site near Alinor, the capital, where the Thalmor are building a gigantic machine. He finds the parts, the old texts, and the scholars who can read them.\n\nHe used to be a history professor. He loves books, he thinks of himself as a reasonable man, and he gets nearly everything he wants with the right paperwork and a polite conversation. The characters first see him in scenario 4, when they spy on a secret meeting. If they get caught, they’ll find themselves sitting across from him.",
+  "appearance": "He’s an elderly High Elf, very tall, with nearly white hair and a rather kind face. He wears light armor under his dark robe. While you talk, he straightens any papers left lying around.",
+  "voix": "He speaks softly and worries about your comfort. He never makes threats, and he repeats his question as many times as it takes. “You’re not cold? We can have a blanket brought in. Good. Let’s start again from the beginning, if you don’t mind.”",
+  "personality": [
+    "Cultured",
+    "Ruthless",
+    "Patient"
+  ],
+  "goals": [
+    "He has to gather the scholars and old texts the project needs.",
+    "He is preparing an expedition to the Hollow Brass, a ruin built by the Dwemer, a vanished people of engineers. He has promised a departure date and means to keep it.",
+    "Secret papers known as “the dossier” were stolen from the Thalmor, and he has to silence everyone who has read them. He needs the full list first, so he wants the characters alive to give him names."
+  ],
+  "secrets": [
+    "A young thief named Kesta Rook was in debt. He bought up what she owed, and he makes her search travelers’ bags at the Dark Lantern, the inn where the characters are staying.",
+    "He doesn’t know what is being built with his parts. He asked twice, then grew too frightened to press the point. It’s the Numidium, a metal giant that can crush a city."
+  ],
+  "useInPlay": [
+    "In scenario 4, he runs the secret meeting the characters listen in on from their hiding place next door. Take care to describe his white hair and his perfectly squared stacks of paper, because your players need to recognize him later.",
+    "If they’re arrested during Act II, he is the one who interrogates them. He keeps coming back to the same question: who else has read these papers? Lying to him takes a DC 15 Speech roll. He ends up releasing them no matter what, and he has them followed.",
+    "In scenario 9, during the battle of Anvil, he commands the soldiers who come to steal the great aetherium stone, a crystal that makes ships fly. If the mercenary captain Cassian Vel has gone back to working for the Thalmor, Cassian takes his place."
+  ],
+  "hooks": [
+    "If the characters give him someone’s name during the interrogation, soldiers arrest that person the same night.",
+    "By scenario 15, the war is over. If he’s alive, he is writing a history of it. He sends the characters the chapter about them and asks whether it contains any errors. There’s one on every page, always in his favor."
+  ],
+  "connections": [
+    {
+      "slug": "agent-vaelor",
+      "relation": "his colleague",
+      "note": "They’ve worked together for a long time. Vaelor watches people, and Syllandil interrogates them."
+    },
+    {
+      "slug": "justiciar-larethil",
+      "relation": "they serve the same master",
+      "note": "Larethil attacked the prison in scenario 1 and let the characters escape. He read her report and noted all her mistakes in the margins. Shortly afterward, she was recalled and punished."
+    },
+    {
+      "slug": "archmage-vaelion-sul",
+      "relation": "his master",
+      "note": "The archmage runs the project. Syllandil gets his orders by letter, and he is afraid every time he opens one."
+    },
+    {
+      "slug": "thief-kesta-rook",
+      "relation": "he forces her to spy",
+      "note": "She works off her debt by going through luggage for him. If the party helped her hide, she breaks into his rooms at the end of scenario 5 and steals the characters’ descriptions."
+    },
+    {
+      "slug": "mercenary-captain-cassian-vel",
+      "relation": "he hired him",
+      "note": "He is paying him to go to the Hollow Brass. He gave him a ring that proves he acts for the Thalmor, and written orders to leave no witnesses."
+    }
+  ],
+  "stats": {
+    "garde": 13,
+    "attaque": 14,
+    "sante": 12,
+    "degats": "1d10",
+    "note": "He attacks at range with Destruction magic. He wraps himself in smoke and lets his soldiers finish the job. In scenario 9, if he commands the soldiers at the harbor, use the officer profile (Guard 14, Attack 14, Health 22, 1d8, 2 attacks)."
+  },
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/quiet-work-and-sharp-teeth",
+    "act-iii/storm-over-cyrodiil",
+    "act-iv/resolution-activation-or-failure"
+  ],
+  "tags": [
+    "Act II",
+    "Thalmor",
+    "Antagonist",
+    "City"
+  ]
+}

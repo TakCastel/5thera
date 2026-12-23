@@ -1,0 +1,87 @@
+{
+  "slug": "magister-calara-vorian",
+  "name": "Magister Calara Vorian",
+  "race": "Breton",
+  "faction": "Synod",
+  "roles": [
+    "Delegate of the Synod",
+    "Arcanist",
+    "Potential ally"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "Imperial City, the Synod workshop"
+  },
+  "summary": "Aetherium is a blue crystal so rare that cities have gone to war over it. Calara Vorian has studied it for forty years and owns a single grain, kept under two locks. When the characters set a piece the size of a thumb on her table in scenario 8, this bossy old scholar forgets to say hello.\n\nShe is a magister of the Synod, a school of mages, and she loathes its rival, the College of Whispers. She offers the party artificers for their flying ship, along with an endless list of safety regulations. Her last two apprentices died in her workshop. She will leave for the moon anyway with three new students, and her greatest fear is losing one of them.",
+  "appearance": "Picture a wiry Breton, very upright, well past sixty. Protective signs run across her gray robe, burn marks dot her forearms, and her cap has slipped without her noticing. She looks at your gloves first, then at your face.",
+  "voix": "Every verb is a command, followed by an icy “if you please.” Get her talking about aetherium and her voice sheds thirty years. “Put that down. Not there. Good. Now come closer and look at the edge. You see it, that glow?”",
+  "personality": [
+    "A tyrant about tools, ablaze in front of a puzzle",
+    "tender with her students, and mortified when anyone notices"
+  ],
+  "goals": [
+    "Land an Imperial ship on Masser, the larger moon, before the Thalmor, the faction that rules the High Elves, can land theirs.",
+    "Preserve the Aetherius Pylon, the ancient moon machine, so she can study it. No living mage could build a second one.",
+    "Prove the College of Whispers wrong, on this subject and all the others."
+  ],
+  "secrets": [
+    "She talks about her two dead apprentices only if someone asks, while putting away a tool that is already in its place. She knows that Helvion, her artificer, has two deaths of his own to carry. He knows her story. Neither has ever said a word about it to the other.",
+    "She was expecting the party, because her Act II contact had told her they were coming. She’ll admit it if someone wonders why the laboratory is already set up."
+  ],
+  "useInPlay": [
+    "In scenario 8, she wants to test the crystal on the spot. Warn your players: if anyone from the College of Whispers comes near her workers, she calls them back the same day.",
+    "While the ship is being built in scenario 11, she sleeps beside the shard, the small crystal, which she keeps in a lead box. She returns it to the party at launch, then comes aboard with Aude, Corvus, and Tiberius.",
+    "In scenario 12, Helvion confesses that he hid eleven warnings left by the Dwemer, the vanished engineers, about the heart, the big stone that carries the ship. He asked the translators to skip them. Calara knew nothing about it, and she is the one who asks, “Warnings about what?” Her three students spend their nights around that stone. Play her anger cold and brief. Then let your players answer.",
+    "A few hours later, Helvion has to go outside to repair the hull. Calara takes the rope out of his hands. “Give me that knot.” She ties it again herself. That is how she forgives him, and she doesn’t need to say so.",
+    "If the scholar Irius died in scenario 11, she takes over his notebooks and tells his part of the story, grumbling about his handwriting."
+  ],
+  "hooks": [
+    "Six hundred patients in the Imperial City hospice are kept alive by her colleagues’ spells. In scenario 15, destroying the Pylon would weaken magic, and she will speak for them.",
+    "A player can ask her to stay on the moon as the machine’s keeper until she dies. She agrees in exchange for a promise to look after her students, and she makes them repeat all three names."
+  ],
+  "connections": [
+    {
+      "slug": "whisper-agent-silene-noct",
+      "relation": "her best enemy",
+      "note": "An experiment they ran together went wrong years ago, and each blames the other. Fear of the metal giant drives Calara to offer a truce in scenario 10. From then on they talk through Helvion, who repeats everything."
+    },
+    {
+      "slug": "mananaut-savant-irius-quill",
+      "relation": "the colleague she envies",
+      "note": "She offers him a post at the Synod every month. She thinks his work is excellent, and his refusals sting."
+    },
+    {
+      "slug": "master-artificer-helvion-sarn",
+      "relation": "her artificer",
+      "note": "She checks his measurements behind his back, and he does the same with hers. In scenario 12, she finds out that he lied to her."
+    },
+    {
+      "slug": "archmage-vaelion-sul",
+      "relation": "the idol of her youth",
+      "note": "As a student, she knew this archmage’s books by heart. He has since built the metal giant, and she resents him the way you’d resent a friend."
+    }
+  ],
+  "tags": [
+    "Act III",
+    "Act IV",
+    "Magic",
+    "Synod",
+    "Patron"
+  ],
+  "stats": {
+    "garde": 13,
+    "attaque": 14,
+    "sante": 12,
+    "degats": "1d10",
+    "note": "Fights at range with her magic. Once per combat, her shield cancels a successful hit against an ally."
+  },
+  "scenarios": [
+    "act-iii/the-weight-of-thrones",
+    "act-iii/the-rumor-of-walk-brass",
+    "act-iii/dawn-of-cyrodiil",
+    "act-iii/course-to-the-stars",
+    "act-iv/ash-under-a-blue-world",
+    "act-iv/the-aetherius-pylon",
+    "act-iv/resolution-activation-or-failure"
+  ]
+}

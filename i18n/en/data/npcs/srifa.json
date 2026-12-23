@@ -1,0 +1,82 @@
+{
+  "slug": "srifa",
+  "name": "S’rifa",
+  "race": "Khajiit",
+  "faction": "Independent",
+  "roles": [
+    "Prisoner",
+    "Smuggler",
+    "Guide"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Fort Breakstone, the cell across the way"
+  },
+  "summary": "“S’rifa paid everything, everything paid in full!” She was a month behind. She’s a smuggler and a Khajiit, one of the cat-folk, and she used to give the jailer Brolin a cut to let her use Fort Breakstone’s secret passage. He got scared and turned her in, and now she’s in the cell across from the characters.\n\nIn scenario 1, the attack tears her cell door off. She’s free, and she doesn’t dare go up alone. So she offers to open their cell, on the condition that she walks behind them. She has been sold out so many times that she’s waiting for the next one. A party that treats her decently gains a guide, a copy of a map, and a friend who picks their pockets.",
+  "appearance": "Around thirty, scrawny, with gray fur that still has dungeon straw in it. One split ear, two yellow eyes, and a man’s jacket that’s far too big, its lining hastily sewn back up. Her paws weigh anything left lying around.",
+  "voix": "Never “I,” always “S’rifa.” She complains to buy time and changes the subject when anyone gets near her jacket. “What? S’rifa is cold, that’s all. You’re not finishing your bread?”",
+  "personality": [
+    "Cunning and whiny",
+    "brave when her back’s to the wall"
+  ],
+  "goals": [
+    "Get out of there with both her ears, and with something valuable if possible.",
+    "Never be handed over to soldiers again. At the first sign of betrayal, she vanishes."
+  ],
+  "secrets": [
+    "Three weeks before the attack, before her arrest, she was going through the prisoners’ belongings at night. That’s how she found “the dossier,” three sheets of paper stolen from the Thalmor, the faction that rules the High Elves. She copied the map, thinking it led to treasure, then stuck the seal back on. The copy is in her lining. It saves the campaign if the party loses the original.",
+    "She remembers the other two sheets: an order for machine parts, to be delivered near Alinor, and a command to silence anyone who had read these accounts, signed Vaelion Sul. That name belongs to the great enemy, and it doesn’t mean anything to anyone yet.",
+    "She once hauled crates with the same seal, three feathers around an eye. Two people kept asking her about them, Celinne Fairmont in Wayrest and Salim Jarin in Sentinel."
+  ],
+  "useInPlay": [
+    "During the escape in scenario 2, put your hand to your own jacket every time someone mentions the dossier. Sooner or later a player will notice.",
+    "Nothing is free with her. The map and the two names cost one favor, promised out loud, a single one for the lot. If the party refuses in scenario 3, she sulks by the well and Riven the forger takes her place.",
+    "Three mistakes will lose her: leaving the dungeon without her, giving her name to the soldiers, or making young Fenn, who is wounded, scream to use him as bait. In that case she sells her copy to Riven for two septims."
+  ],
+  "hooks": [
+    "In scenario 8, she calls in what she’s owed. A sheet of paper at the palace lets any soldier put her back in a cage, and the party has to burn it. If they refuse, she sells the address of their hideout to a lady with fine gloves, without knowing that she’s informing the Thalmor.",
+    "At the end of scenario 3, she says goodbye to everyone and steals a small object. Write down whose. She brings it back in scenario 15, staring at her feet."
+  ],
+  "connections": [
+    {
+      "slug": "mara-lys",
+      "relation": "her favorite inn",
+      "note": "S’rifa often sleeps at the Leaky Bucket and knows all its hiding places."
+    },
+    {
+      "slug": "warden-brolin",
+      "relation": "the man who betrayed her",
+      "note": "She paid him, and he sold her out. She looks him right in the face, and he avoids her eyes."
+    },
+    {
+      "slug": "riven-sloane",
+      "relation": "her competitor",
+      "note": "They steal each other’s customers, and help each other out when the guards are near."
+    },
+    {
+      "slug": "caravan-master-razzir",
+      "relation": "a reputation",
+      "note": "This Khajiit merchant hides fugitives under his rugs. S’rifa has heard that his silence comes at a high price."
+    }
+  ],
+  "tags": [
+    "Act I",
+    "Escape",
+    "Khajiit",
+    "Potential ally"
+  ],
+  "scenarios": [
+    "act-i/prison-escape",
+    "act-i/the-pursuit",
+    "act-i/the-refuge",
+    "act-iii/the-weight-of-thrones",
+    "act-iv/resolution-activation-or-failure"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "Claws, a knife, and above all running away."
+  }
+}

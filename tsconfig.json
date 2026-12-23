@@ -42,6 +42,9 @@
     "composables",
     "pages",
     "nuxt.config.ts",
-    "app.vue"
+    "app.vue",
+    "i18n",
+    ".langues",
+    "out"
   ]
 }

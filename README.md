@@ -45,3 +45,17 @@ npx serve out
 Les illustrations sont des œuvres du domaine public hébergées sur Wikimedia Commons, décrites dans `data/images.json`.
 `npm run images` les télécharge dans `public/assets/art` (le déploiement le fait tout seul). Sans cette étape, les pages
 les chargent directement depuis Wikimedia Commons.
+
+## Langues
+
+Le français est l'original. Chaque autre langue vit dans `i18n/<langue>/`, avec la copie traduite des fichiers au même
+chemin (`i18n/en/app/page.tsx` traduit `app/page.tsx`), et devient un site complet sous `/<langue>/`.
+
+```bash
+npm run build && npm run langues construire   # tout construire
+npm run langues verifier                      # ce qui manque, ou ce que le français a changé depuis
+npm run langues valider en                    # marquer les traductions comme à jour
+```
+
+Pour ajouter une langue : créer `i18n/<langue>/` sur le modèle de `i18n/en/` (le lexique est dans `GLOSSAIRE.md`) et
+l'ajouter à la liste de `components/ChoixLangue.tsx`.

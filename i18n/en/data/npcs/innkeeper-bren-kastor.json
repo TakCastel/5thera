@@ -1,0 +1,65 @@
+{
+  "slug": "innkeeper-bren-kastor",
+  "name": "Bren Kastor",
+  "race": "Imperial",
+  "faction": "Townsfolk",
+  "roles": [
+    "Innkeeper of the Dark Lantern"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "The big city (the Dark Lantern inn)"
+  },
+  "summary": "Bren locks his own back door every night, and every morning he finds it open. Someone is robbing his guests in their sleep. He’s an old soldier who sank all his pay into the Dark Lantern, an inn in the big city, and he is watching it empty out.\n\nThe characters can take a room there from scenario 4 on, no questions asked. In scenario 5, he’s the one who asks them for help. He wants to know who the thief is before anyone else does, because he’s fond of his regulars and afraid of the answer.",
+  "appearance": "A heavyset Imperial pushing sixty, with a gray mustache and a stained apron. He wipes tables that are already clean. In the mornings he scrubs away tracks left on all fours and hopes nobody has seen them.",
+  "voix": "The slow, gruff voice of a retired sergeant. When he’s embarrassed, he rubs the table harder and changes the subject. “Some of these folks, I’ve been feeding for years.” He rubs. “You’ll tell me first, won’t you?”",
+  "personality": [
+    "Gruff",
+    "Generous on the sly",
+    "Stubborn"
+  ],
+  "goals": [
+    "Closing the inn would kill him, and he counts his guests at every meal.",
+    "Having the guards in would scare off the last of them. He won’t hear of it.",
+    "He looks after his strays, starting with Pip, his thirteen-year-old errand boy."
+  ],
+  "secrets": [
+    "Someone is paying for information about who sleeps under his roof. He found out and has told no one. The money and the thefts both lead back to the Thalmor, the faction that rules the High Elves, who are hunting for the characters.",
+    "The thief, Kesta Rook, sleeps in a cubbyhole under his own staircase. He has been feeding her for weeks and couldn’t describe her face, because a magic brooch wipes it from people’s memories."
+  ],
+  "useInPlay": [
+    "He promises fifty septims, plus room and board, for a name. He has two conditions: no guards, and he hears it first.",
+    "Tell him it’s Kesta, and let him stir his pot for a good long while. Then he cuts some bread and asks where he should bring her bowl."
+  ],
+  "hooks": [
+    "If the matter is settled quietly, the characters get a room that doesn’t appear in his books, safe from prying eyes.",
+    "If your players are lost in scenario 4, he sends them to Nahla the bookseller, who knows the whole city."
+  ],
+  "connections": [
+    {
+      "slug": "tavern-runner-pip",
+      "relation": "works for him",
+      "note": "He scolds the boy all day long and saves him a bowl of soup every night."
+    },
+    {
+      "slug": "thief-kesta-rook",
+      "relation": "steals from his guests",
+      "note": "As far as he knows, she’s a shy girl who needs some soup set aside for her, and some bread."
+    },
+    {
+      "slug": "bookseller-nahla-bint-sahir",
+      "relation": "he sends her customers",
+      "note": "People stop at his place for a drink to work up the nerve to visit her."
+    }
+  ],
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Act II",
+    "City",
+    "Social",
+    "Temporary refuge"
+  ]
+}

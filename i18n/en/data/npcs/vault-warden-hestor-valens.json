@@ -1,0 +1,71 @@
+{
+  "slug": "vault-warden-hestor-valens",
+  "name": "Hestor Valens",
+  "race": "Imperial",
+  "faction": "Imperial Chancery",
+  "roles": [
+    "Warden of the Vilverin vault",
+    "Record keeper"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "The Vilverin vault, an old ruin beside a lake"
+  },
+  "summary": "The Ayleids, elves from before the Empire, lit their palaces with crystals. At Vilverin, beside a lake in Cyrodiil, those lamps still burn, and the Empire stores its dangerous objects there. Hestor Valens has watched over this vault for nineteen years. He writes everything down in his register, including the rain.\n\nIn scenario 11, two official letters have arrived. The first orders him to give the party the clamp, a metal ring their flying ship can’t do without. The second orders him to turn them away. He has spent the night in the regulations without finding an answer. So he is going to ask the characters for advice.",
+  "appearance": "A long, thin Imperial of sixty with big ears and a worried face. His uniform is out of fashion and perfectly pressed. His keys are numbered and kept in order.",
+  "personality": [
+    "Scrupulous and courteous",
+    "helpless when faced with the unexpected"
+  ],
+  "goals": [
+    "Obey his orders, as soon as he knows which ones are real.",
+    "Keep a register with no lies in it. A forgery once sent his superior, an innocent man, to die in prison."
+  ],
+  "secrets": [
+    "The real letter is from Caeso, Legate Serena’s secretary. The other is the work of Lucan Meroval, the saboteur aboard their ship, who serves the Thalmor, the faction that rules the High Elves.",
+    "The handwriting on the forgery slants to the left, like a left-hander’s. That sheet of paper will help the party unmask the traitor."
+  ],
+  "useInPlay": [
+    "He lines up the two letters and asks his question: which one would you throw away? Let the table debate it. Convincing him requires a DC 14 Speech roll. An order from Captain Olvar, obtained in scenario 9, gives +2, and so does Serena’s signature, if she’s their ally.",
+    "Once he’s persuaded, he opens the gate and lets the party keep the false letter.",
+    "Getting in by stealth or by force costs 1 box on the clock. Hestor files a complaint, and Caeso spends two days calming him down."
+  ],
+  "hooks": [
+    "“And on your side, who knew you were coming?” The question occurs to him as he puts his keys away. Don’t explain it to your players: the answer is in their own shipyard.",
+    "If he’s humiliated in front of his recruits, he’ll remember the party on the day of a trial, with the date and the time."
+  ],
+  "connections": [
+    {
+      "slug": "aide-caeso-vibius",
+      "relation": "his correspondent",
+      "note": "Hestor reports to him by mail."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "the source of his troubles",
+      "note": "The spy ordered the forgery to delay the party. Hestor has never heard his name."
+    },
+    {
+      "slug": "saboteur-lucan-meroval",
+      "relation": "his forger",
+      "note": "Lucan read Caeso’s letter before he did and sent his own right away."
+    }
+  ],
+  "tags": [
+    "Act III",
+    "Empire",
+    "Ayleids",
+    "Vilverin"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "He fights only to defend his register."
+  },
+  "voix": "He’s formal even with his recruits, and he looks to the regulations for support. “Article fourteen. Or fifteen. Sit down, I’ll check.” Let the silences drag on while he turns the pages.",
+  "scenarios": [
+    "act-iii/dawn-of-cyrodiil"
+  ]
+}

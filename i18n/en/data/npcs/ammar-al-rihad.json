@@ -1,0 +1,83 @@
+{
+  "slug": "ammar-al-rihad",
+  "name": "Ammar al-Rihad",
+  "race": "Redguard",
+  "faction": "Dissident wanted by the Thalmor",
+  "roles": [
+    "Political prisoner",
+    "Target of the raid"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Fort Breakstone, the cells and then the courtyard"
+  },
+  "summary": "Ammar is the bookkeeper who started it all. In the ledgers of a merchant in Sentinel, a great port, he found High Elves willing to buy scrap metal at the price of gold. The scrap was pieces of machines made by the Dwemer, a vanished people of engineers. He stole three sheets to prove it, put on his good jacket, and took everything to the Empire. He expected to be thanked.\n\nThe Empire had just spent sixty years avoiding another war. It threw Ammar in secret into a mountain prison, Fort Breakstone. In scenario 1 the High Elves come there to get him, and your players find him on his knees in the courtyard.",
+  "appearance": "This Redguard in his forties has lost so much weight that his shirt, once white, hangs off his shoulders. He still stoops as if he were at his desk. His prison beard itches, and he scratches it while he thinks.",
+  "voix": "Very fast, with numbered points, as if he were dictating accounts. He notices too late that he has gone on too long. “First, the crates. Second, who’s paying for them. Third… sorry, is someone shooting at us?”",
+  "personality": [
+    "Conscientious",
+    "Distrustful",
+    "Incapable of letting an injustice pass"
+  ],
+  "goals": [
+    "He is looking for someone brave enough to stand up to the Thalmor, the faction that rules the High Elves, and to hear his story through to the end.",
+    "Two friends were investigating with him by letter. Even under interrogation, he will never give up their names."
+  ],
+  "secrets": [
+    "All the machines are going to a construction site near Alinor, the capital of the High Elves. He doesn’t know what is being built there. It is the Numidium, a metal giant, and your players will find out in Act III.",
+    "His friends are Celinne Fairmont, an archivist in Wayrest, and Salim Jarin, a merchant in Sentinel. After months of letters, he still doesn’t know what they look like.",
+    "Up his sleeve he hides half of a small bone stick. Whichever of the two friends your players go to see has the other half, and when the pieces fit together, they prove that Ammar sent them."
+  ],
+  "useInPlay": [
+    "In scenario 1, shout his cry for help in one breath and break off in the middle of a word, when the soldier hits him. Then let your players decide what they are willing to risk for a stranger.",
+    "If they save him, he crosses the hills with them in scenario 2 with two broken ribs, apologizing every time he stumbles. If the party is captured that night, he is taken away and drops out of the adventure.",
+    "In scenario 3, he tells his story and gives the two names, then hides in the merchant Ra’zzir’s caravan. If he isn’t there, the smuggler S’rifa or the forger Riven Sloane gives the names in his place.",
+    "If the Thalmor take him away, he drops his piece of the stick at the characters’ feet."
+  ],
+  "hooks": [
+    "If he is free, he comes to dinner at one of their homes in scenario 15, a year later, and puts the two halves of the stick together on the tablecloth. He wants to know whether his three sheets did any good.",
+    "If he is a prisoner, he keeps silent to the end, and walks out of the dungeons of Alinor when the war is over.",
+    "If he is freed and then left behind in scenario 1, he dies when the fort collapses."
+  ],
+  "connections": [
+    {
+      "slug": "justiciar-larethil",
+      "relation": "she wants to capture him",
+      "note": "She is leading the attack on the prison and wants him alive, to find out who his accomplices are."
+    },
+    {
+      "slug": "captain-rorik-varo",
+      "relation": "he is his prisoner",
+      "note": "The commander of the fort has orders to hide him, without even entering him in the register."
+    },
+    {
+      "slug": "caravan-master-razzir",
+      "relation": "he hides in his wagon",
+      "note": "Ra’zzir is delighted to be traveling with a bookkeeper, until Ammar asks to see his books."
+    },
+    {
+      "slug": "operative-elyndor",
+      "relation": "he would recognize his voice",
+      "note": "In Sentinel, he heard this Thalmor spy haggling behind a door. Elyndor would like to see him disappear."
+    }
+  ],
+  "tags": [
+    "Act I",
+    "Sentinel",
+    "Clue",
+    "Potential ally"
+  ],
+  "scenarios": [
+    "act-i/prison-escape",
+    "act-i/the-pursuit",
+    "act-i/the-refuge",
+    "act-iv/resolution-activation-or-failure"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "He is very weak. He attacks only if someone gives him a weapon."
+  }
+}

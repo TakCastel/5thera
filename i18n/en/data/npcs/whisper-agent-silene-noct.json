@@ -1,0 +1,90 @@
+{
+  "slug": "whisper-agent-silene-noct",
+  "name": "Silene Noct",
+  "race": "Imperial",
+  "faction": "College of Whispers",
+  "roles": [
+    "Spy",
+    "Potential ally"
+  ],
+  "firstAppearance": {
+    "act": "III",
+    "location": "Imperial City, the Waterfront"
+  },
+  "summary": "Silene Noct’s name was written down once, in a thank-you letter. The Thalmor, the faction that rules the High Elves, opened the letter. She got out through a window, and the friend who was sheltering her was killed. That’s why she wants no signatures, no registers, and no thanks.\n\nShe spies for the College of Whispers, a school of mages whose leaders swear they’ve never heard of her. In scenario 8, an anonymous note invites the party to a greasy little cookshop on the Waterfront. There she offers to help with their flying ship in return for a favor: at the palace, a traitor is selling the names of visitors to the Thalmor.",
+  "appearance": "Short, dark-haired, plump, thirty-five. Dressed as a fishwife, she goes unnoticed. Her chapped hands are genuine: she grew up on these docks. Her black eyes have already counted the exits.",
+  "voix": "Fast and familiar, and without warning she’s talking to you like an old friend. When a stranger comes near, she talks recipes. “Not here. See the guy in the hat? Me neither. Walk. So anyway, the dill, right at the end.”",
+  "personality": [
+    "Deadpan",
+    "relaxed at the worst moments"
+  ],
+  "goals": [
+    "Unmask whoever is selling the names. It’s the clerk Tullus, and she needs the party as bait.",
+    "Stop the Synod, the rival school, from keeping everything.",
+    "Destroy the Aetherius Pylon, the machine on the moon, and burn its plans. She has spent her life stealing things that were very well guarded, and she knows that someone would end up stealing this one."
+  ],
+  "secrets": [
+    "In scenario 11, she worked out before anyone else that a saboteur was at work on the ship. She is investigating alone and hasn’t warned anyone, because the party is on her list of suspects too.",
+    "She has made people disappear, and doctored registers to cover her tracks. She can still recite their names."
+  ],
+  "useInPlay": [
+    "Order food for your players, then help yourself from their plates. She arranges her meetings in places where nobody can hear themselves talk.",
+    "Her solutions work, and sometimes an innocent person pays for them. When that happens, send that person’s family to knock on the party’s door.",
+    "Her nightly rounds of the shipyard, never entered in the register, make her a perfect culprit. Let your players hound her. She hasn’t done anything.",
+    "In scenario 14, the enemy archmage opens a portal for his reinforcements, and she grabs it with her bare hands to close it. State the stakes clearly: alone, she will succeed, and she will die."
+  ],
+  "hooks": [
+    "Once, she gets rid of the party’s pursuers for them. She’ll bring it up often.",
+    "In scenario 15, one of the characters finds her in their own locked kitchen. If her name isn’t written down anywhere, she demands dinner."
+  ],
+  "connections": [
+    {
+      "slug": "magister-calara-vorian",
+      "relation": "her old enemy",
+      "note": "A failed experiment stands between them, and each has her own version. The truce from scenario 10 holds, on the condition that they don’t speak to each other."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "her quarry",
+      "note": "She has been tracking this spy for months, hoping he’ll lead her to his masters."
+    },
+    {
+      "slug": "mananaut-savant-irius-quill",
+      "relation": "her protégé",
+      "note": "He leaves his secret notes in every hallway. She picks them up, puts them back where they belong, and guards his door at night."
+    },
+    {
+      "slug": "master-artificer-helvion-sarn",
+      "relation": "a serious suspect",
+      "note": "He works alone at impossible hours and refuses to talk about it. She wonders if he’s the saboteur."
+    },
+    {
+      "slug": "archmage-vaelion-sul",
+      "relation": "her failure",
+      "note": "She tailed him for three months, and then the campaign’s great enemy greeted her in the street. He had known from the start."
+    }
+  ],
+  "tags": [
+    "Act III",
+    "Act IV",
+    "Magic",
+    "College of Whispers",
+    "Patron"
+  ],
+  "stats": {
+    "garde": 12,
+    "attaque": 13,
+    "sante": 12,
+    "degats": "1d8",
+    "note": "On a surprise attack, +1d6 damage. At half her Health, an Illusion spell makes her disappear."
+  },
+  "scenarios": [
+    "act-iii/the-weight-of-thrones",
+    "act-iii/the-rumor-of-walk-brass",
+    "act-iii/dawn-of-cyrodiil",
+    "act-iii/course-to-the-stars",
+    "act-iv/ash-under-a-blue-world",
+    "act-iv/the-aetherius-pylon",
+    "act-iv/resolution-activation-or-failure"
+  ]
+}

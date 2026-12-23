@@ -1,0 +1,73 @@
+{
+  "slug": "archivist-celinne-fairmont",
+  "name": "Archivist Celinne Fairmont",
+  "race": "Breton",
+  "faction": "Wayrest Archives",
+  "roles": [
+    "Archivist",
+    "Contact in Wayrest"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Wayrest (the archives)"
+  },
+  "summary": "Every night, Celinne copies the books that will be taken from her the next day. She has been an archivist in Wayrest for thirty years. Last month the Thalmor, the faction that rules the High Elves, reserved nine shelves of her books. She obeyed, she is ashamed of it, and she wants to know what they are for.\n\nShe is also one of the few people who can read the characters’ map, which leads to a ruin called the Hollow Brass. They meet her in scenario 4 if your players chose Wayrest. In Sentinel, the merchant Salim Jarin plays this part.",
+  "appearance": "A Breton in her fifties, she stands very straight, with a white bun at the nape of her neck and spectacles on a cord. She keeps her coat on in the freezing rooms of the archives. A good question brings back her smile.",
+  "voix": "She speaks slowly, as if to pupils, and corrects people’s vocabulary. Fear makes her more precise still. “A register, not a notebook. And that isn’t a noise, that is two men, on the ground floor. Put out the lamp, please.”",
+  "personality": [
+    "Exacting",
+    "Hard to impress",
+    "Braver than she thinks"
+  ],
+  "goals": [
+    "She wants to keep her job. If she were dismissed, she could no longer watch what the Thalmor carry off.",
+    "The nobles at court pay for the archives, and she takes care not to upset them.",
+    "Her copies are waiting for someone who can stop these book thieves."
+  ],
+  "secrets": [
+    "Under her bed are duplicates of documents the Thalmor believe destroyed. They would send her to prison.",
+    "She used to exchange letters every month with Ammar al-Rihad, the bookkeeper who stole papers from the Thalmor, though she never met him. He had sent her half of a small bone stick. Then his letters stopped. Celinne now works with the curtains drawn, and her colleagues tell strangers she is away on a trip."
+  ],
+  "useInPlay": [
+    "In Wayrest, she is the one who deciphers “the dossier,” Ammar’s papers. First she has to be persuaded with a DC 13 Speech or Lore roll. The other half of the stick gives +2.",
+    "She offers to copy the dossier. Her duplicate will be as good as the original in scenario 8, in front of the powerful people of the capital. Mention the danger too: if Suspicion, the counter that tracks how much the Thalmor suspect, reaches 6 in scenario 5, her home is searched and the copy is lost.",
+    "Characters who are interrogated may give up her name. If they don’t manage to warn her, she is arrested, and the bookseller Nahla takes her place until scenario 8."
+  ],
+  "hooks": [
+    "At the end of scenario 5, she gives them a Dwemer manual she has translated at night. These vanished engineers built the Hollow Brass, and their text is worth +2 on one Lore roll in the ruin.",
+    "The day after scenario 7, she has lit a fire at Milestone Seven, and she translates their finds with a finger on the line. She sends them to the capital and writes ahead to announce them. The palace will open her letters."
+  ],
+  "connections": [
+    {
+      "slug": "agent-vaelor",
+      "relation": "he comes to question her",
+      "note": "This spy asks her who has been taking an interest in the Dwemer. She answers with a long lesson full of dates and without a single name."
+    },
+    {
+      "slug": "scribe-pellan-wyr",
+      "relation": "she is his superior",
+      "note": "Her scribe talks too much, and she tells him so. No one else is allowed to criticize him for it."
+    },
+    {
+      "slug": "bookseller-nahla-bint-sahir",
+      "relation": "they help each other in secret",
+      "note": "Celinne reports an endangered document as lost, and Nahla buys it."
+    },
+    {
+      "slug": "guide-yara-stonepath",
+      "relation": "she buys maps from her",
+      "note": "This mountain guide brings her old drawings of trails. Celinne pays in advance."
+    }
+  ],
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/quiet-work-and-sharp-teeth",
+    "act-ii/courtesy-of-steel"
+  ],
+  "tags": [
+    "Act II",
+    "Wayrest",
+    "Investigation",
+    "Contact"
+  ]
+}

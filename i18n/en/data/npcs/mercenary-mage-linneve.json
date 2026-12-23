@@ -1,0 +1,67 @@
+{
+  "slug": "mercenary-mage-linneve",
+  "name": "Linneve",
+  "race": "Breton",
+  "faction": "Independent",
+  "roles": [
+    "Battlemage",
+    "Illusionist"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "The narrows, at the exit of the Hollow Brass"
+  },
+  "summary": "As a child, Linneve used to ask who was singing. Nobody was, and in the end she was made to stop asking. She hears a very deep note that other people don’t. She hoped the school of magic in Wayrest would explain it, but her family could no longer pay. She joined Cassian Vel’s mercenaries for a season, and that season still isn’t over.\n\nIn scenario 7, the band is waiting outside a ruin to take an aetherium crystal from the party. While her captain negotiates, the note starts up again, ten paces away, inside a bag. Linneve finally understands what she has been hearing for twenty years, and she’ll have to choose between her companions and the only answer anyone has ever given her.",
+  "appearance": "Twenty-eight, pale, with circles under her eyes and brown hair hacked off with travel scissors. A secondhand breastplate hangs loose over her student’s robe. She tilts her head to listen to something you can’t hear.",
+  "personality": [
+    "Dreamy and diligent",
+    "dangerously curious"
+  ],
+  "goals": [
+    "Pay for her last year of studies.",
+    "Find out where the note comes from, and meet someone who believes her."
+  ],
+  "secrets": [
+    "She can hear aetherium within ten paces. A fake crystal never fools her if the real one is still in a bag.",
+    "She has noticed that Cassian has been dodging her questions since they took this contract. He is hiding the order to kill the witnesses from her."
+  ],
+  "useInPlay": [
+    "During the talks, stare at one player’s bag and never at their face. Sooner or later they’ll ask you why.",
+    "A character who believes her and lends her the crystal for a minute earns her silence. Let her close her eyes, and describe what she hears.",
+    "In combat, she fills the narrows with smoke and stays at the back. She surrenders to the first opponent who reaches her."
+  ],
+  "hooks": [
+    "If she’s taken prisoner, she tells everything she knows, including Cassian’s meeting before dawn at the inn in the pass.",
+    "If she’s free, she writes a few weeks later. The note is back, and it’s enormous, somewhere toward the sea. It’s the aetherium of Anvil, at the center of scenario 9."
+  ],
+  "connections": [
+    {
+      "slug": "mercenary-captain-cassian-vel",
+      "relation": "the captain who took her in",
+      "note": "He promised to bring her back alive from every contract, and so far he has."
+    },
+    {
+      "slug": "mercenary-archer-tomas-rell",
+      "relation": "her favorite grumbler",
+      "note": "The archer curses her smoke by day and stands her watch at night."
+    }
+  ],
+  "tags": [
+    "Act II",
+    "Antagonist",
+    "Magic",
+    "Ambush"
+  ],
+  "stats": {
+    "garde": 13,
+    "attaque": 14,
+    "sante": 12,
+    "degats": "1d10",
+    "note": "She keeps her distance and opens with her smoke."
+  },
+  "voix": "She stops in the middle of a sentence to listen, then answers the previous question. “Sorry? Yes, five days. There’s something in your bag that… no, nothing. Yes. It’s singing.”",
+  "scenarios": [
+    "act-ii/courtesy-of-steel",
+    "act-iv/resolution-activation-or-failure"
+  ]
+}

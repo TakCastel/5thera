@@ -1,0 +1,250 @@
+# NPC sheets: races and factions (use exactly these strings in the JSON)
+Haut-Elfe (Altmer), Haute-Elfe (Altmer) = High Elf (Altmer)
+Elfe noir (Dunmer) = Dark Elf (Dunmer)
+Impérial, Impériale = Imperial
+Rougegarde = Redguard
+Breton, Bretonne = Breton
+Nordique = Nord
+Indépendant, Indépendante (faction) = Independent
+Chancellerie impériale = Imperial Chancery
+Dissident recherché par le Thalmor = Dissident wanted by the Thalmor
+Archives de Haltevoie = Wayrest Archives
+Légion impériale = Imperial Legion
+Conseil des Anciens = Elder Council
+Habitants de Val-aux-Gerbes = Villagers of Sheafdale
+Habitants de Puits-Maigre = Villagers of Leanwell
+Habitants de la ville = Townsfolk
+Temple de Mara = Temple of Mara
+Synode = Synod
+Maison Redoran = House Redoran
+Thalmor, sous couverture impériale = Thalmor, under Imperial cover
+Collège des Murmures = College of Whispers
+# NPC sheets: roles shared by several NPCs (the page lowercases the first letter, so never start a role or a personality trait with a proper noun)
+Allié possible, Alliée possible = Potential ally
+Intermédiaire = Go-between
+Teneur de registre = Record keeper
+Guérisseuse = Healer
+Guetteur = Lookout
+Espion, Espionne = Spy
+Contact à Haltevoie / à Sentinelle = Contact in Wayrest / in Sentinel
+# NPC sheets: tags
+Acte I, II, III, IV = Act I, II, III, IV
+Antagoniste = Antagonist
+Adversaire = Opponent
+Ville = City
+Empire = Empire
+Cour = Court
+Liaison = Liaison
+Indice = Clue
+Enquête = Investigation
+Témoin = Witness
+Contact = Contact
+Oiseau du soleil = Sunbird
+Quête secondaire = Side quest
+Combat = Combat
+Négociation = Negotiation
+Social = Social
+Guerre = War
+Allié, Alliée = Ally
+Politique = Politics
+Commanditaire = Patron
+Campagne (la) = Countryside
+Marché = Market
+Pègre = Underworld
+Voyage = Travel
+Donjon = Dungeon
+Équipement = Equipment
+Refuge temporaire = Temporary refuge
+Embuscade = Ambush
+Artisanat = Craft
+Équipage = Crew
+Évasion = Escape
+Grande Maison = Great House
+Contrebande = Smuggling
+# NPC titles
+Archiviste Celinne = Archivist Celinne
+Archimage Vaelion = Archmage Vaelion
+Conseiller Daro = Councilor Daro
+Doyenne Mira Tilsen = Elder Mira Tilsen
+Courtier Salim Jarin = Factor Salim Jarin (in running text: merchant, broker)
+Commis Oren Hale = Clerk Oren Hale
+Guérisseuse Maren Dusk = Healer Maren Dusk
+Inquisiteur Syllandil = Inquisitor Syllandil
+Magistère Calara Vorian = Magister Calara Vorian
+Sergente Dalia = Sergeant Dalia
+Sœur Anara = Sister Anara
+Geôlier Brolin = Warden Brolin (in running text: the jailer)
+Guetteur Keld Orrin = Watchman Keld Orrin
+# Places and objects met in the NPC sheets
+Marche-Airain = Walk-Brass
+le Dieu d’airain = the Brass God
+Mantella = Mantella
+bride d’éthérium = aetherium clamp
+carte du ciel = star chart
+tige d’airain = brass rod
+pierre de Welkynd = Welkynd Stone
+ferraille des Nains = Dwarven scrap
+relevé de mines = mine survey
+notice dwemer (de Celinne) = Dwemer manual
+bague aux trois plumes = three-feather ring
+trois plumes autour d’un œil = three feathers around an eye
+Oiseau du soleil (de Vaelion) = Sunbird
+crocheter: bons crochets = good lockpicks
+la cale (chantier sous le bastion) = the dry dock
+Tibère (élève de Calara) = Tiberius
+Wuleen, Aude, Corvus, Tarn, Olvar, Tullus = unchanged
+le compas d’Helvion = Helvion’s calipers
+la coursive (l’Espoir) = the passageway
+la réserve (l’Espoir) = the storeroom
+la barre / le tissage / le pont (postes) = the helm / the weaving / the deck
+la lanterne à air = the air lantern
+une avarie (l’Espoir) = a fault ; avarie secrète = hidden fault
+diablotins = imps ; nuée = swarm
+Drémora kynreeve = Dremora Kynreeve
+la halle aux filets (Anvil) = the net hall
+la digue / la passe (Anvil) = the breakwater / the harbor mouth
+l’escouade (Dalia) = the squad
+la Selkie de West Skerry = the Selkie of West Skerry
+la nuit du fleuve / la nuit des cartes (Livia, scénario 10) = the night of the river / the night of the cards
+les frères Surilie, Tamika (vins de Skingrad) = the Surilie Brothers, Tamika
+« L’aube sans réponse » (fin, scénario 15) = “Dawn Without an Answer”
+Zénithar = Zenithar
+le goulet = the narrows
+la poterne = the postern
+la salle des casiers = the property room (casier = locker)
+le creux abrité = the sheltered hollow
+les pierres rouges = the red stones
+la porte du nord = the north door
+le conseiller Daro = Councilor Daro
+le relais du col (auberge, scénario 7) = the way station at the pass, the way station
+le berger au bonnet = the shepherd in the wool cap
+le survivant (berger) = the survivor
+l’éboulis = the scree slope
+le Front de mer = the Waterfront
+la cale sèche = the dry dock
+une avarie (l’Espoir) = a fault ; avarie secrète = hidden fault
+l’entrepôt numéro 7 = Warehouse 7
+la femme aux gants fins = the woman in the fine gloves
+Les règles (page) = The Rules
+Compétences (page) = Skills
+Création de personnage (page) = Character Creation
+Combat et blessures (page) = Combat and Wounds
+Magie (page) = Magic
+Bestiaire et adversaires (page) = Bestiary and Adversaries
+Peuples et cultures (page) = Peoples and Cultures
+assistant de création = character builder
+Progression (partie de la fiche) = Advancement
+relance / relancer = reroll
+compétences majeures / mineures = major skills / minor skills
+Peau de dragon (trait breton) = Dragonskin
+la pierre aux chèvres = the goat stone
+le vieux chemin des mines = the old mine road
+un vaisseau éthernautique = an aethernautic vessel
+le coffret d’Odran = Odran’s lockbox
+la tige d’airain = the brass rod
+la notice dwemer = the Dwemer manual
+le relevé de mines = the mine survey
+le réduit (de Kesta) = the cubbyhole
+la meneuse des bergers = the shepherds’ leader
+l’homme en gris = the man in gray
+le Seuil (Airain creux) = the Threshold
+le couloir de dalles = the slab corridor
+le carrefour (Airain creux) = the junction
+le boyau (Airain creux) = the crawlway
+la Garde (salle de l’Airain creux) = the Guardroom
+le Veilleur des plans, le Veilleur = the Keeper of the Plans, the Keeper
+la galerie du géant = the giant’s gallery
+la passerelle (galerie) = the catwalk
+le portail suspendu = the hanging gate
+l’atelier du navire = the ship workshop
+énigme des cubes « pousse », « porte », « retient » = “push,” “carry,” “grip”
+l’éboulis (scénarios 6 et 7) = the scree slope
+le berger au bonnet de laine = the shepherd in the wool cap
+# World pages
+L’univers (page) = The World ; Géographie = Geography ; Histoire = History ; Peuples et cultures = Peoples and Cultures ; Création de personnage = Character Creation
+Savoir (ciel et étoiles) = Lore (sky and stars) ; histoire elfique = elven history
+Apocryphe (étiquette) = Apocryphal ; Invention de campagne = Campaign invention
+Première, Deuxième, Troisième, Quatrième Ère = First, Second, Third, Fourth Era ; Ère mérethique = Merethic Era
+Année rouge = Red Year ; Grises-Barbes = Greybeards ; Gorge du Monde = Throat of the World ; Enfant de dragon = Dragonborn ; Sombrages = Stormcloaks ; Parjures = Forsworn
+sucrelune = moon sugar ; Pacte vert = Green Pact ; Tour de Cristal = Crystal Tower ; Treillis lunaire = Lunar Lattice ; châtellerie = hold ; orichalque = orichalcum
+Combat et blessures (page) = Combat and Wounds
+Magie (page) = Magic
+Création de personnage (page) = Character Creation
+Bestiaire et adversaires (page) = Bestiary and Adversaries
+paliers mineur / majeur / grand = Minor / Major / Grand tiers (a minor spell, a major spell, a grand spell)
+Trait de feu, de givre ou de foudre = Firebolt, Ice Spike, or Lightning Bolt
+Étincelle (sort) = Ignite
+Lance de glace = Icy Spear
+Boule de feu = Fireball
+Orage enchaîné = Lightning Storm
+Mains guérisseuses = Healing Hands
+Purge (sort) = Purge
+Cercle de protection = Circle of Protection
+Souffle rendu = Breath of Life
+Bruit ou lueur = Noise or Glimmer
+Sourdine = Muffle
+Invisibilité = Invisibility
+Panique (sort) = Hysteria
+Dague liée = Bound Dagger
+Familier = Conjure Familiar
+Atronach (sort) = Conjure Atronach
+Renvoi = Banish Daedra
+Seuil (sort) = Threshold
+Lumière (sort) = Magelight
+Télékinésie = Telekinesis
+Peau de chêne = Oakflesh
+Marche sur l’eau = Water Walking
+Matière docile = Transmute
+pierre d’âme = soul gem
+Vétéran = Veteran
+Mage de bataille = Battlemage
+Officier = Officer
+Araignée / sphère / centurion dwemer = Dwarven Spider / Dwarven Sphere / Dwarven Centurion
+Mort gardien = Tomb Guardian
+Nuée de diablotins = Swarm of Imps (diablotins = imps)
+Drémora kynreeve = Dremora Kynreeve
+Souffler (dix minutes) = Catch your breath (a ten-minute rest)
+Nuit sûre = Safe night
+Distances de combat À côté / Près / Loin = Beside you / Near / Far
+le Grand et le Roux (bandits) = Stretch and Red
+# The Pylon and the last scenario
+gardien (du Pylône, dans le siège) = keeper ; relever le gardien = relieve the keeper ; vieux gardien (prison) = old guard
+siège (du Pylône) = seat ; étau = vise ; rayons (salle du Pylône) = beams, which grow pale at a lie
+salle du Pylône = Pylon chamber ; observatoire = observatory ; serre = greenhouse ; dortoir = dormitory
+Âge du Vide = Age of the Void
+vaisseau éthernautique = aethernautic vessel
+énigme des sphères = sphere puzzle
+carnet = notebook
+receleuse (Lysa) = fence · faussaire (Riven) = forger · contrebandière (S’rifa) = smuggler
+maison de commerce = trading house
+une avarie (navire, -1 Coque) = a fault (the ship has a fault, takes a fault)
+un tour d’avance (scénarios 13 et 14) = a one-round lead, 1 round of lead
+l’ancre (d’un personnage) = anchor
+le gardien (dans le siège du Pylône) = the keeper
+Invention de campagne (label) = Campaign invention · Canon = Canon · Pour s’y retrouver = Keeping track
+tour (combat) = round
+coffret (du fragment) = casket
+accorder le fragment = tune the shard ; l’encoche = the notch ; les anneaux = the rings ; « l’esprit » (geste) = “the mind”
+mot de veille : « Relève » = watchword: “Relieved”
+canne à sucrelune = moon sugar cane
+la marque du démon (scénario 12) = the demon’s mark
+dépôt de Vilverin = the Vilverin vault
+la gargote (Front de mer) = the cookshop
+la Grande Rue (scénario 4) = Main Street
+la rue des Relieurs (Haltevoie) = Bookbinders’ Row
+le muletier (scénario 3) = the muleteer
+l’homme aux poissons = the man with the fish
+le dispensaire de Maren = Maren’s infirmary
+le registre de la porte = the gate register
+la salle d’interrogatoire = the interrogation room
+la bride (anneau dwemer, scénario 11) = the clamp, the aetherium clamp
+pince (qui tient le cœur, premier sabotage) = bracket (never “clamp”, which is la bride)
+# Map labels (plans-svg.json) for things the pages also name
+écoutille avant / arrière (l’Espoir) = forward hatch / aft hatch ; chambre du cœur = heart chamber ; cabine vitrée = glass cabin
+la trappe (atelier et galerie de l’Airain creux) = the hatch ; la grande porte (vers la corniche) = the main gate
+# Character builder (lib/character-creation.ts)
+Elfe des neiges (Falmer) = Snow Elf (Falmer) ; Falmer des profondeurs = Deep Falmer ; Akaviri de Cyrodiil = Akaviri of Cyrodiil
+Colovien = Colovian ; Nibénien = Nibenese ; Cendrais = Ashlander ; éclaireur Vinedusk = Vinedusk Ranger ; le Créateur (Skaal) = the All-Maker
+Traits : Voix de l’Empereur = Voice of the Emperor ; Cri de guerre = Battle Cry ; Poussée d’adrénaline = Adrenaline Rush ; Enfant de la cendre = Child of Ash ; Yeux de chat = Cat’s Eyes ; Haute naissance = Highborn ; Parole aux bêtes = Beast Tongue ; Rage berserk = Berserker Rage ; Sang du Marais = Marsh Blood
+Classes : Espion = Agent ; Roublard = Rogue ; Mage de guerre = Battlemage ; Lame-sorcière = Spellsword ; Lame noire = Nightblade ; Chasseur de sorcières = Witchhunter
+Fiche : But = Goal ; Peur = Fear ; Lien = Bond ; Souvenir = Keepsake ; Lignée = Lineage ; Sac = Bag

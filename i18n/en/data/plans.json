@@ -1,0 +1,529 @@
+{
+  "act-i/prison-escape": {
+    "cachots": {
+      "titre": "The Cells",
+      "phrase": "The two rows of cells face each other. The only staircase goes up to the courtyard.",
+      "l": 520,
+      "h": 440,
+      "joueurs": "autre"
+    },
+    "fort": {
+      "titre": "Fort Breakstone from Above",
+      "phrase": "The cells are under the main building. The property room and the infirmary are upstairs, and a hallway connects them to the south tower.",
+      "l": 680,
+      "h": 680,
+      "joueurs": "autre"
+    },
+    "etage": {
+      "titre": "The Upper Floor",
+      "phrase": "You come in by the stairs, at the top. The property room and the infirmary face each other, and the hallway ends at Varo’s office.",
+      "l": 588,
+      "h": 680,
+      "joueurs": "autre"
+    },
+    "cour": {
+      "titre": "The Courtyard",
+      "phrase": "The characters come in through the archway, on the left. Every way out is on the far side of the soldiers.",
+      "l": 640,
+      "h": 620,
+      "joueurs": "autre"
+    }
+  },
+  "act-i/the-pursuit": {
+    "collines": {
+      "titre": "From the Fort to the Village",
+      "phrase": "The characters start at the fort, on the right, and walk west all night. The narrows are the only way through the cliff.",
+      "l": 680,
+      "h": 600,
+      "joueurs": "autre"
+    },
+    "chemins": {
+      "titre": "The Three Routes",
+      "phrase": "The characters are on the right, behind the big rock. All three routes lead to the red stones on the border.",
+      "l": 640,
+      "h": 680,
+      "joueurs": "autre"
+    },
+    "herbes": {
+      "titre": "The Tall Grass",
+      "phrase": "The characters have come from the red stones and are in the middle of the field. The soldiers are closing in from both sides.",
+      "l": 560,
+      "h": 560,
+      "joueurs": "autre"
+    },
+    "goulet": {
+      "titre": "The Narrows",
+      "phrase": "You come in from the right, pass under the boulder, and come out in the sheltered hollow.",
+      "l": 600,
+      "h": 560,
+      "joueurs": "meme"
+    }
+  },
+  "act-i/the-refuge": {
+    "village": {
+      "titre": "The Village of Leanwell",
+      "phrase": "You arrive at the top right, and the street runs down to the square. The north path loops around to the inn’s yard.",
+      "l": 640,
+      "h": 860,
+      "joueurs": "meme"
+    },
+    "auberge": {
+      "titre": "The Leaky Bucket",
+      "phrase": "You come in from the square, at the bottom. The wagon yard is on the other side.",
+      "l": 560,
+      "h": 520,
+      "joueurs": "autre"
+    },
+    "sanctuaire": {
+      "titre": "The Shrine of Mara",
+      "phrase": "It’s a single room carved out of the rock. You enter from the street.",
+      "l": 440,
+      "h": 376,
+      "joueurs": "autre"
+    },
+    "place": {
+      "titre": "The Square When the False Merchants Arrive",
+      "phrase": "Elyndor goes into the inn while the two scouts watch the square. The corral and the bushes are behind the inn, out of their sight.",
+      "l": 580,
+      "h": 760,
+      "joueurs": "autre"
+    }
+  },
+  "act-ii/city-of-paper-and-quiet-knives": {
+    "ville": {
+      "titre": "The Great City",
+      "phrase": "You arrive at the bottom, and Main Street climbs to the market. In Wayrest, the contact’s district is a hill. In Sentinel, it’s the harbor.",
+      "l": 680,
+      "h": 880,
+      "joueurs": "autre"
+    },
+    "sera": {
+      "titre": "Sera’s Street",
+      "phrase": "Sera is at the corner of her street. The man following her is pretending to choose a fish, thirty paces away.",
+      "l": 560,
+      "h": 480,
+      "joueurs": "meme"
+    },
+    "marelle": {
+      "titre": "Marelle’s Home, Third Floor",
+      "phrase": "The meeting is in the big room, around the lamp. The attic is right above it. The two soldiers are down in the street.",
+      "l": 600,
+      "h": 520,
+      "joueurs": "autre"
+    },
+    "jarres": {
+      "titre": "The Three Jars Warehouse",
+      "phrase": "The meeting is in the office at the back, around the lamp. The wind tower is on the roof, right above it. The two soldiers are guarding the street.",
+      "l": 560,
+      "h": 640,
+      "joueurs": "autre"
+    }
+  },
+  "act-ii/courtesy-of-steel": {
+    "dehors": {
+      "titre": "The Way Out of the Ruin",
+      "phrase": "You come out of the shaft, on the right. The only path goes through the narrows and off to the left.",
+      "l": 680,
+      "h": 680,
+      "joueurs": "autre"
+    },
+    "goulet": {
+      "titre": "The Narrows",
+      "phrase": "The characters come in from the right, and Cassian blocks their way. They can escape down the scree, at the bottom, or climb up to the ledge, at the top.",
+      "l": 640,
+      "h": 680,
+      "joueurs": "autre"
+    },
+    "relais": {
+      "titre": "The Way Station at the Pass",
+      "phrase": "There are two ways in. The main door goes right past the soldiers, and the stable brings you out near the table.",
+      "l": 620,
+      "h": 496,
+      "joueurs": "meme"
+    }
+  },
+  "act-ii/quiet-work-and-sharp-teeth": {
+    "hameau": {
+      "titre": "Sheafdale",
+      "phrase": "The characters arrive by the road at the bottom. Odran’s house and the Orsel house are the closest to the fields. The canal and its sluice are only there if you’re playing near Sentinel.",
+      "l": 680,
+      "h": 720,
+      "joueurs": "autre"
+    },
+    "odran": {
+      "titre": "Odran’s House and the Orsel House",
+      "phrase": "The two houses stand side by side at the edge of the fields. To get from his house to the stable, Odran has to cross the yard.",
+      "l": 600,
+      "h": 720,
+      "joueurs": "autre"
+    },
+    "auberge": {
+      "titre": "The Taproom of the Dark Lantern",
+      "phrase": "You come in on the left, from the square. The small table is at the back, next to the back door.",
+      "l": 600,
+      "h": 480,
+      "joueurs": "autre"
+    },
+    "col": {
+      "titre": "The Blocked Pass",
+      "phrase": "The wagons are coming up from the bottom, and the rocks block the road. The trail splits off to the left, along the edge of the ravine.",
+      "l": 600,
+      "h": 800,
+      "joueurs": "autre"
+    },
+    "chambre": {
+      "titre": "Upstairs at the Inn",
+      "phrase": "You come up the stairs and follow the hallway. The party’s room is at the end, and its window looks out on the square.",
+      "l": 600,
+      "h": 444,
+      "joueurs": "autre"
+    }
+  },
+  "act-ii/the-hollow-brass": {
+    "ruine": {
+      "titre": "The Hollow Brass from Above",
+      "phrase": "You climb down the great shaft, at the bottom of the map, and work your way up the page. The crawlway and the Guardroom both lead to the gallery.",
+      "l": 640,
+      "h": 944,
+      "joueurs": "aucun"
+    },
+    "barres": {
+      "titre": "The Wall in the Threshold",
+      "phrase": "This is what the characters see in front of them at the bottom of the shaft.",
+      "l": 560,
+      "h": 412,
+      "joueurs": "autre"
+    },
+    "dalles": {
+      "titre": "The Sixteen Rows of Slabs",
+      "phrase": "The characters come in from the bottom. The man in the green jacket is lying on row 11.",
+      "l": 520,
+      "h": 696,
+      "joueurs": "autre"
+    },
+    "carrefour": {
+      "titre": "The Junction",
+      "phrase": "The slab corridor comes in at the bottom. Each door’s mark is carved right beside it.",
+      "l": 600,
+      "h": 504,
+      "joueurs": "autre"
+    },
+    "tambour": {
+      "titre": "The Wave and the Three Marks",
+      "phrase": "The wave is engraved on the drum’s stand. Below it are the three doors with their marks.",
+      "l": 560,
+      "h": 436,
+      "joueurs": "autre"
+    },
+    "veilleur": {
+      "titre": "The Keeper’s Room",
+      "phrase": "You come in on the left, right next to the spider. The shepherd is at the other end, under the workbench.",
+      "l": 520,
+      "h": 360,
+      "joueurs": "meme"
+    },
+    "garde": {
+      "titre": "The Guardroom",
+      "phrase": "You come in from the junction, at the bottom. You have to open the big door at the far end to reach the gallery.",
+      "l": 520,
+      "h": 504,
+      "joueurs": "meme"
+    },
+    "cubes": {
+      "titre": "The Three Holes and the Three Cubes",
+      "phrase": "At the top, the door, with a word under each hole. At the bottom, the cubes on their pedestals. Wait until your players have touched the cubes and looked into the holes.",
+      "l": 568,
+      "h": 440,
+      "joueurs": "autre"
+    },
+    "galerie": {
+      "titre": "The Giant’s Gallery",
+      "phrase": "You come in at the bottom, either at floor level or on the catwalk. You have to reach the small door at the very top.",
+      "l": 584,
+      "h": 824,
+      "joueurs": "autre"
+    },
+    "atelier": {
+      "titre": "The Ship Workshop",
+      "phrase": "You come in through the small door, at the bottom. The crystal is against the far wall, behind the ship.",
+      "l": 624,
+      "h": 784,
+      "joueurs": "autre"
+    },
+    "spheres": {
+      "titre": "The Three Spheres",
+      "phrase": "The two moons slide on their rails around Nirn. The stops are both on the same side.",
+      "l": 536,
+      "h": 328,
+      "joueurs": "autre"
+    },
+    "berceuse": {
+      "titre": "The Journal Page and the Small Bars",
+      "phrase": "The journal shows two songs. The small bars are right under the crystal.",
+      "l": 560,
+      "h": 296,
+      "joueurs": "autre"
+    },
+    "plateau": {
+      "titre": "The Plateau above the Ruin",
+      "phrase": "The great shaft opens in the middle. Only one path leads away from it, to the left, between two walls of rock.",
+      "l": 624,
+      "h": 496,
+      "joueurs": "autre"
+    }
+  },
+  "act-iii/course-to-the-stars": {
+    "pont": {
+      "titre": "The Deck of the Hope of Cyrodiil",
+      "phrase": "The bow is at the top of the map. The two hatches lead below deck.",
+      "l": 520,
+      "h": 772,
+      "joueurs": "meme"
+    },
+    "dessous": {
+      "titre": "Below Deck",
+      "phrase": "The two ladders come down right under the hatches. The only way into the heart chamber is through the passageway.",
+      "l": 520,
+      "h": 772,
+      "joueurs": "meme"
+    },
+    "attaque": {
+      "titre": "The Attack on the Deck",
+      "phrase": "The hole has opened behind the ship. The officer (O) will come in over the stern in the second round.",
+      "l": 520,
+      "h": 720,
+      "joueurs": "autre"
+    },
+    "coursive": {
+      "titre": "The Attack in the Passageway",
+      "phrase": "The imps come in from both ends of the passageway. One character standing in front of the door protects all the mages.",
+      "l": 528,
+      "h": 536,
+      "joueurs": "autre"
+    },
+    "corde": {
+      "titre": "The Repair",
+      "phrase": "This is the starboard side of the ship. Helvion has climbed over the rail to reach the bent plate.",
+      "l": 520,
+      "h": 620,
+      "joueurs": "autre"
+    }
+  },
+  "act-iii/dawn-of-cyrodiil": {
+    "cale": {
+      "titre": "The Dry Dock under the Bastion",
+      "phrase": "You come down the stairs, at the top left. The ship takes up the whole middle of the room, between two scaffolds.",
+      "l": 560,
+      "h": 720,
+      "joueurs": "meme"
+    },
+    "vilverin": {
+      "titre": "Vilverin",
+      "phrase": "You arrive from the lake, at the bottom, and work your way up the page. You have to get past the iron gate to reach the clamp.",
+      "l": 600,
+      "h": 880,
+      "joueurs": "autre"
+    },
+    "salle-blanche": {
+      "titre": "The White Hall",
+      "phrase": "You come in through the arch, at the bottom. A copper wire runs from each crystal to the casket.",
+      "l": 480,
+      "h": 540,
+      "joueurs": "meme"
+    },
+    "bibliotheque": {
+      "titre": "The Library under the City",
+      "phrase": "You come down the stairs, at the bottom, and walk past the counter. The star chart is at the very top, in the cabinet.",
+      "l": 560,
+      "h": 740,
+      "joueurs": "meme"
+    },
+    "marais": {
+      "titre": "Black Marsh",
+      "phrase": "The characters are hidden in the reeds, on the left. The walkway runs from the shelter where the glass is kept to the fishing village.",
+      "l": 640,
+      "h": 680,
+      "joueurs": "autre"
+    }
+  },
+  "act-iii/storm-over-cyrodiil": {
+    "port": {
+      "titre": "The Port of Anvil",
+      "phrase": "The sea is on the left. The enemy comes in from the beach, at the bottom, and the warehouse is all the way at the top of the docks.",
+      "l": 680,
+      "h": 860,
+      "joueurs": "meme"
+    },
+    "porte": {
+      "titre": "The Harbor Gate",
+      "phrase": "The squad holds the docks, and the enemy attacks from the beach. Everything in red arrives during the three waves.",
+      "l": 520,
+      "h": 580,
+      "joueurs": "autre"
+    },
+    "digue": {
+      "titre": "The Breakwater",
+      "phrase": "You can get there by rowboat across the harbor, or on foot over the seaweed. The red markers are the soldiers manning the ballistas.",
+      "l": 520,
+      "h": 620,
+      "joueurs": "meme"
+    },
+    "quai": {
+      "titre": "The Docks during the Fire",
+      "phrase": "The net hall is burning to the south while the thieves carry the crate to their longboat, to the north. Their leader is marker C.",
+      "l": 520,
+      "h": 740,
+      "joueurs": "autre"
+    }
+  },
+  "act-iii/the-rumor-of-walk-brass": {
+    "pont": {
+      "titre": "The Inn by the Bridge",
+      "phrase": "The characters come out of the inn and look west. The red moon is on that side, behind the giant.",
+      "l": 640,
+      "h": 680,
+      "joueurs": "meme"
+    },
+    "chapelle": {
+      "titre": "The Chapel in Skingrad",
+      "phrase": "There is only one door, at the bottom. The characters wait in the dark, behind the columns, and can see everything that happens near the offering box.",
+      "l": 560,
+      "h": 680,
+      "joueurs": "autre"
+    },
+    "bastion": {
+      "titre": "The Bastion",
+      "phrase": "You come in at the bottom. You have to cross the courtyard to get anywhere, and the ship is hidden underneath.",
+      "l": 680,
+      "h": 772,
+      "joueurs": "meme"
+    },
+    "salle": {
+      "titre": "The Common Room of the Bastion",
+      "phrase": "You come in from the courtyard, at the bottom. The two small rooms are next to each other, on the right.",
+      "l": 640,
+      "h": 520,
+      "joueurs": "meme"
+    },
+    "cale": {
+      "titre": "The Dry Dock under the Courtyard",
+      "phrase": "The stairs come down at the top of the map. The ship hangs from its chains, and Irius’s moon is drawn on the far wall.",
+      "l": 560,
+      "h": 740,
+      "joueurs": "meme"
+    }
+  },
+  "act-iii/the-weight-of-thrones": {
+    "ville": {
+      "titre": "The Imperial City",
+      "phrase": "You arrive by the bridge, from the west. The palace is in the middle, and the Waterfront is outside the city walls.",
+      "l": 680,
+      "h": 700,
+      "joueurs": "meme"
+    },
+    "quais": {
+      "titre": "The Waterfront",
+      "phrase": "You come down from the city by the stairs, on the right. The cookshop and the cellars look out on the docks.",
+      "l": 520,
+      "h": 520,
+      "joueurs": "meme"
+    },
+    "palais": {
+      "titre": "The Ground Floor of the Palace",
+      "phrase": "You come in on the left. At the end of the corridor, the tower stairs lead down to the Hall of Seals and up to Daro’s office.",
+      "l": 660,
+      "h": 620,
+      "joueurs": "autre"
+    },
+    "atelier": {
+      "titre": "The Synod Workshop",
+      "phrase": "The characters are between the tank and the door. The lamps are on the other side of the tank.",
+      "l": 520,
+      "h": 480,
+      "joueurs": "meme"
+    },
+    "bastion": {
+      "titre": "The Bastion",
+      "phrase": "You come in through the main gate, at the bottom. The dry dock takes up all the space under the courtyard.",
+      "l": 680,
+      "h": 772,
+      "joueurs": "meme"
+    }
+  },
+  "act-iv/ash-under-a-blue-world": {
+    "dehors": {
+      "titre": "From the Hope of Cyrodiil to the Crater",
+      "phrase": "The characters leave the ship, at the bottom, and follow the footprints toward the ridge. The red arrow shows where Vedran will go flying off.",
+      "l": 600,
+      "h": 720,
+      "joueurs": "autre"
+    },
+    "couloir": {
+      "titre": "The Corridor of the Dead Guards",
+      "phrase": "You come in through the door, at the bottom, and head down to the great hall. The two guards walk back and forth between the first pit and the second, next to the alarm chain.",
+      "l": 440,
+      "h": 660,
+      "joueurs": "meme"
+    },
+    "salle": {
+      "titre": "The Great Hall of the Observatory",
+      "phrase": "You come in from the corridor, at the bottom. The steps run under the instrument and stop at the round door.",
+      "l": 640,
+      "h": 540,
+      "joueurs": "autre"
+    },
+    "dortoir": {
+      "titre": "The Dormitory",
+      "phrase": "You come in on the right, through the low door. Jazhira is sitting at the far end, under the fresco.",
+      "l": 560,
+      "h": 424,
+      "joueurs": "autre"
+    },
+    "serre": {
+      "titre": "The Greenhouse",
+      "phrase": "You come in on the left, through the arch. Crystals cover every wall, and the graves are at the far end.",
+      "l": 560,
+      "h": 424,
+      "joueurs": "meme"
+    }
+  },
+  "act-iv/resolution-activation-or-failure": {
+    "colonne": {
+      "titre": "The Pylon Chamber after the Battle",
+      "phrase": "As you come in through the arch, the seat and the vise are in front of you, side by side. The shard still glows in its notch, to the right of the column.",
+      "l": 600,
+      "h": 676,
+      "joueurs": "meme"
+    },
+    "chemin": {
+      "titre": "From the Pylon Chamber to the Ship",
+      "phrase": "This is the way back: up the shaft, across the observatory, and along the corridor to the ash. Vaelion, Larethil, and Jazhira are shown where the players will find them at the start of the night.",
+      "l": 600,
+      "h": 888,
+      "joueurs": "meme"
+    }
+  },
+  "act-iv/the-aetherius-pylon": {
+    "puits": {
+      "titre": "The Shaft from Above",
+      "phrase": "You come in through the round door, at the bottom of the drawing, and step out onto the first landing. The other two are farther down the shaft. You jump from one to the next until you reach the arch.",
+      "l": 600,
+      "h": 728,
+      "joueurs": "meme"
+    },
+    "salle": {
+      "titre": "The Pylon Chamber",
+      "phrase": "You come in through the arch, at the bottom of the drawing. You push the rings around the column and set the shard in the notch, on the right.",
+      "l": 640,
+      "h": 696,
+      "joueurs": "meme"
+    },
+    "bataille": {
+      "titre": "The Start of the Battle",
+      "phrase": "Vaelion and his guards are standing in front of the arch, the only way out. Put the characters wherever they were when the conversation ended.",
+      "l": 640,
+      "h": 696,
+      "joueurs": "autre"
+    }
+  }
+}

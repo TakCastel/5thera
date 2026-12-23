@@ -1,0 +1,70 @@
+{
+  "slug": "hadring",
+  "name": "Hadring",
+  "race": "Nord",
+  "faction": "Villagers of Leanwell",
+  "roles": [
+    "Blacksmith"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Leanwell, the forge"
+  },
+  "summary": "Hadring keeps twelve spears under his coal heap, for the day the elven soldiers come this far. He is the blacksmith in Leanwell, the village where the characters catch their breath in scenario 3, and the only one who can arm them.\n\nHe grew up in Skyrim, far to the north. There his little brother prayed to Talos, a god banned by the Thalmor, the faction that rules the High Elves. They came to arrest him one morning. Hadring walked south until he reached the land of the Redguards, who drove the Thalmor out of their country, and he tells no one about this brother.",
+  "appearance": "A giant of a Nord in his forties, his arms covered in burns and his blond beard singed on one side. His shirt stays buttoned in the worst of the heat. It hides an amulet of Talos.",
+  "voix": "He grunts and hammers. Only metal loosens his tongue. “No, the big rings. Read me the big ones again.” He puts down his hammer. “That’s a knee.”",
+  "personality": [
+    "Gruff",
+    "Good neighbor",
+    "Furious at the mere mention of the Thalmor"
+  ],
+  "goals": [
+    "Mending wheels in peace would be enough for him, if he didn’t think about his brother every morning.",
+    "He hopes never to see golden armor in the village again.",
+    "Face to face with one of those soldiers, he would take his revenge, even if it put his neighbors in danger."
+  ],
+  "secrets": [
+    "He and his brother quarreled the day before the arrest. He had begged him to pray in secret.",
+    "Only Keld, the watchman, knows about the spears."
+  ],
+  "useInPlay": [
+    "He gives each visitor a weapon and light armor, for a few coins or a turn at the bellows. If they make him a present of a Thalmor cloak or blade, he equips the whole party, including anyone who isn’t there.",
+    "Read him the purchase list from “the dossier,” the papers stolen from the Thalmor. He recognizes a gigantic joint in it and pictures a machine taller than a fort. He is right: it is the Numidium. Don’t give your players that name."
+  ],
+  "hooks": [
+    "He offers to keep an elven prisoner in his cellar, along with his questions. It is up to the characters whether they let him.",
+    "He asks a favor of those who have earned his trust. If they ever get hold of a list of the Thalmor’s prisoners, he wants them to look for his brother on it."
+  ],
+  "connections": [
+    {
+      "slug": "mara-lys",
+      "relation": "his neighbor",
+      "note": "He mends her saucepans, she sets a plate aside for him."
+    },
+    {
+      "slug": "watchman-keld-orrin",
+      "relation": "his neighbor",
+      "note": "They are preparing the defense of the village together, and what Keld dreads most is Hadring’s temper."
+    },
+    {
+      "slug": "justiciar-larethil",
+      "relation": "he hates her without knowing her",
+      "note": "She has the same title as the Justiciars who came for his brother."
+    }
+  ],
+  "tags": [
+    "Act I",
+    "Leanwell",
+    "Equipment"
+  ],
+  "scenarios": [
+    "act-i/the-refuge"
+  ],
+  "stats": {
+    "garde": 12,
+    "attaque": 13,
+    "sante": 12,
+    "degats": "1d10",
+    "note": "He fights with a two-handed forge hammer. He won’t run from the Thalmor."
+  }
+}

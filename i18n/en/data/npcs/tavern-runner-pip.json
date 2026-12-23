@@ -1,0 +1,63 @@
+{
+  "slug": "tavern-runner-pip",
+  "name": "Pip",
+  "race": "Imperial",
+  "faction": "Townsfolk",
+  "roles": [
+    "Errand boy at the inn",
+    "Messenger"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "The Dark Lantern inn, in the big city of Act II"
+  },
+  "summary": "At thirteen, Pip knows the price of every door in the city. He turned up at the Dark Lantern inn one winter to ask for work, and the owner has never seen him leave for good. He carries messages for the whole neighborhood, and he reads them on the way.\n\nIn the big city of Act II, the characters are looking for a contact and don’t know whom to talk to. Pip was listening to them from the stairs. In scenario 4, he sells them the way to Nahla the bookseller for two coins. In scenario 5, he’ll offer them a lie free of charge, and it could cost him dearly.",
+  "appearance": "A broken tooth, a black mop of hair, one boot tied shut with string. He’s lost in a grown man’s coat, and his hands come out of the sleeves only to take a coin.",
+  "voix": "A street hawker’s patter with a price at the end. “Yeah, I know it, it’s behind the fountain. Two septims. I take you there, three.” If he forgets to name a price, he’s really scared.",
+  "personality": [
+    "Resourceful and boastful",
+    "loyal, once he has pocketed the first coin"
+  ],
+  "goals": [
+    "Fill the purse hidden under his mattress. He spent a night in jail once and is counting on that money to keep him from going back.",
+    "Become someone the city says hello to, like Nahla."
+  ],
+  "secrets": [
+    "Strangers pay him to describe the new guests. They serve the Thalmor, the faction that rules the High Elves, who are hunting for the characters. He makes up travelers for them, in great detail.",
+    "He has read a good half of the mail in Act II. A character who asks him for news will get more than they expected."
+  ],
+  "useInPlay": [
+    "Your players are going nowhere? Pip has just seen someone go by, and for a coin, he’ll tell.",
+    "If they pay him well, they get a warning when the guards start asking questions. If they pay him badly, he remembers that a message can be sold twice."
+  ],
+  "hooks": [
+    "At the end of scenario 5, if Suspicion, the counter that tracks the enemy’s search, is at 2 or less, he sends the pursuers to the wrong door. He turns down the party’s coin. “I’ve already been paid.” After that he’ll need somewhere to sleep."
+  ],
+  "connections": [
+    {
+      "slug": "innkeeper-bren-kastor",
+      "relation": "his boss",
+      "note": "Bren leaves a lamp burning until he gets back."
+    },
+    {
+      "slug": "bookseller-nahla-bint-sahir",
+      "relation": "his role model",
+      "note": "He carries the bookseller’s messages. She knows perfectly well that he reads them."
+    },
+    {
+      "slug": "gate-clerk-oren-hale",
+      "relation": "his friend at the gate",
+      "note": "Oren keeps the page of new arrivals and sells it. Pip is happy to tell that to guests who are nice to him."
+    }
+  ],
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Act II",
+    "City",
+    "Social",
+    "Messenger"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "bandit-captain-ronvek",
+  "name": "Ronvek",
+  "race": "Nord",
+  "faction": "Independent",
+  "roles": [
+    "Gang leader",
+    "Raider for hire"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "The hamlet of Sheafdale"
+  },
+  "summary": "Ronvek sleeps next to a murderer and doesn’t dare send him away. The Legion, the Empire’s army, threw Ronvek out for selling his fort’s grain. With four old comrades, he now raids a hamlet, Sheafdale, where he is being paid to find a lockbox full of Dwemer parts, old pieces of machinery.\n\nNo one was supposed to die. But Skerr, one of his men, strangled a couple in their bed, the Orsels. Ronvek is ashamed and afraid of Skerr, and he still comes back every night to look for the lockbox. The characters run into him in scenario 5.",
+  "appearance": "This broad-shouldered Nord is nearing fifty, and his blond beard is going gray. At night he smears his face with ash to look like a draugr, one of the walking dead from the tombs of his homeland. Underneath, he looks exhausted.",
+  "voix": "Short orders in a low voice. Worry makes him repeat himself. “Tonight, nobody gets hurt. Nobody.” With someone calm in front of him, he answers frankly and makes no excuses.",
+  "personality": [
+    "Practical",
+    "Ashamed",
+    "Ready to run when his luck turns"
+  ],
+  "goals": [
+    "His men are waiting for their share, and he will be paid only when he delivers the lockbox intact.",
+    "He is searching the hamlet house by house and has found nothing so far.",
+    "He refuses to hang for Skerr’s crime."
+  ],
+  "secrets": [
+    "The man paying him is a soldier in plain clothes. He works for Vaelor, spy for the Thalmor, the faction that rules the High Elves, and he collects the goods at night by a standing stone. It is Milestone Seven, which the characters have been looking for everywhere, because the path to the ruin of the Hollow Brass starts there.",
+    "He carries a note showing the way to the ruin, with a seal, three feathers around an eye, the secret mark of the Thalmor. On the back he has scribbled two terms that mean nothing to him, “tablet” and “aethernautic vessel.” The Thalmor are looking for both at the bottom of the great shaft.",
+    "The fake undead are his idea. He was counting on fear to keep the villagers indoors, safe and sound."
+  ],
+  "useInPlay": [
+    "The characters can fight him, or stop him with a DC 13 Speech roll. Accusing Skerr to Ronvek’s face gives +2.",
+    "He then offers a deal. He gives up Skerr and his note, and they let him go. Before he answers any question, he glances at Skerr."
+  ],
+  "hooks": [
+    "If he leaves with empty pockets, he can turn up again later to ask the party for work or to take revenge. Choose according to how they parted."
+  ],
+  "connections": [
+    {
+      "slug": "fence-lysa-venn",
+      "relation": "he sells her what he steals",
+      "note": "This fence pays him badly and in cash. He makes do with that."
+    },
+    {
+      "slug": "farmer-hadrin-sel",
+      "relation": "he is looking for his lockbox",
+      "note": "The lockbox is at Odran’s place. The raiders went into the house next door first, the Orsels’."
+    },
+    {
+      "slug": "elder-mira-tilsen",
+      "relation": "he is raiding her hamlet",
+      "note": "He left the elder and her people their grain, and he will say so if anyone calls him a monster."
+    }
+  ],
+  "stats": {
+    "garde": 12,
+    "attaque": 13,
+    "sante": 12,
+    "degats": "1d8",
+    "note": "Runs when two of his men are down. Surrenders if his way out is cut off."
+  },
+  "scenarios": [
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Act II",
+    "Side quest",
+    "Combat",
+    "Negotiation"
+  ]
+}

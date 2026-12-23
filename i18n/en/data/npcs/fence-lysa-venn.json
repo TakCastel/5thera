@@ -1,0 +1,59 @@
+{
+  "slug": "fence-lysa-venn",
+  "name": "Lysa Venn",
+  "race": "Breton",
+  "faction": "Independent",
+  "roles": [
+    "Fence",
+    "Go-between"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "The big city (behind the market)"
+  },
+  "summary": "Lysa asks if the ring is yours, then begs you not to answer. She sells crockery in an alley west of the market, and really makes her living as a fence. She pays half price and forgets everything except faces.\n\nA charming young man buys her recollections. He is Vaelor, spy for the Thalmor, the faction that rules the High Elves, and he is looking for the characters. In scenario 4 she takes a liking to them and will describe them to him all the same, unless they give her a good reason to lie.",
+  "appearance": "This small red-haired Breton in her forties wears so many rings that she jingles with every gesture. She never stays in her seat. While she talks to you, she is counting your jewelry.",
+  "voix": "The patter of a street hawker, a “sweetheart” in every sentence, and great surprise when anyone accepts her first price. “Oh, sweetheart, now that’s pretty. I’ll give you half, and I never saw a thing.”",
+  "personality": [
+    "Lively",
+    "A little too nice",
+    "Always ready to bolt"
+  ],
+  "goals": [
+    "She wants to get rich slowly, a long way from any dungeon.",
+    "Other people’s debts reassure her. She does favors, and she keeps count.",
+    "A packed bag is waiting for her under the counter, in case of trouble."
+  ],
+  "secrets": [
+    "She knows who in the city buys old Dwemer parts, from the machines of that vanished people, and the address where they are delivered to the Thalmor."
+  ],
+  "useInPlay": [
+    "The party can sell her what they find and buy their equipment from her, no questions asked.",
+    "Suspicion measures how much the Thalmor suspect in Act II. At 3, Lysa has talked. For ten septims, she agrees to give Vaelor a completely false description, and Suspicion drops by 1. The characters have to have found out first that she is his informant."
+  ],
+  "hooks": [
+    "There is a way out behind her curtain. Characters on the run can slip through it for a coin.",
+    "For a small extra adventure, she would pay well for someone to recover a package from a locked storeroom."
+  ],
+  "connections": [
+    {
+      "slug": "agent-vaelor",
+      "relation": "he buys information from her",
+      "note": "She used to be very fond of this customer. Now she is afraid of him and no longer dares refuse him an answer."
+    },
+    {
+      "slug": "bandit-captain-ronvek",
+      "relation": "she buys what he steals",
+      "note": "He brings her farmhouse cooking pots, and she doesn’t ask where they come from."
+    }
+  ],
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives"
+  ],
+  "tags": [
+    "Act II",
+    "City",
+    "Market",
+    "Underworld"
+  ]
+}

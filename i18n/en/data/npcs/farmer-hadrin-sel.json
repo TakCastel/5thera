@@ -1,0 +1,60 @@
+{
+  "slug": "farmer-hadrin-sel",
+  "name": "Odran Sel",
+  "race": "Redguard",
+  "faction": "Villagers of Sheafdale",
+  "roles": [
+    "Farmer",
+    "Neighbor of the Orsels"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "The hamlet of Sheafdale"
+  },
+  "summary": "Odran let his neighbors die without getting out of bed. Last year, in the ravine, this Sheafdale farmer picked up some pretty yellow cogwheels. His children spin them like tops. They are Dwemer parts, made by a vanished people of engineers, and they are worth a fortune.\n\nRaiders paid to find them are now searching every house. They killed the couple next door, the Orsels. Odran knows why the two of them died, and he says nothing. In scenario 5 the next visit is for him, and the characters arrive just before it.",
+  "appearance": "A Redguard in his forties, so tall that he bends down to listen. He hasn’t slept or touched his razor in days. A falling pitchfork makes him jump.",
+  "voix": "He talks about the rain, looks at his boots, and starts the same sentence three times. The harder he is pushed, the more he closes up. “I told myself, it’s their dog.” Silence. “They don’t have a dog.”",
+  "personality": [
+    "Honest",
+    "Eaten up with remorse",
+    "Stubborn as soon as he is pushed"
+  ],
+  "goals": [
+    "His wife and little ones are asleep in the next house on the list, and they are all he thinks about.",
+    "He would happily give up the lockbox, if only it could be made to disappear without Mira, the elder, seeing it.",
+    "He is looking for a way to make amends. At the funeral, he will insist on digging the grave."
+  ],
+  "secrets": [
+    "He heard the murder through the wall. No one knows it yet.",
+    "The treasure is under the manger in the stable, on the other side of a small yard."
+  ],
+  "useInPlay": [
+    "A DC 12 Speech roll gets his confession, the lockbox, and word of a ravine that is perfect for an ambush. On a failure, he goes back home, then tries to move his hoard during the night, in full view of the raiders.",
+    "After the battle, Mira asks why her friends are dead. Let the sound of Odran’s shovel stop, look at your players, and wait for their answer."
+  ],
+  "hooks": [
+    "If the raiders didn’t get the lockbox, he gives it to the party. The brass rod inside gives +2 on one roll involving a mechanism in the Hollow Brass, the ruin of scenario 6.",
+    "If the truth comes out, he and his family are driven from the hamlet. The characters’ contact in the city, Celinne or Salim, finds him work in a stable if someone takes him there."
+  ],
+  "connections": [
+    {
+      "slug": "elder-mira-tilsen",
+      "relation": "she protects him",
+      "note": "He has avoided her since the night of the murder, though he longs to tell her everything."
+    },
+    {
+      "slug": "bandit-captain-ronvek",
+      "relation": "he is looking for his lockbox",
+      "note": "The leader of the raiders still doesn’t know which house it is in."
+    }
+  ],
+  "scenarios": [
+    "act-ii/quiet-work-and-sharp-teeth"
+  ],
+  "tags": [
+    "Act II",
+    "Side quest",
+    "Dwemer",
+    "Countryside"
+  ]
+}

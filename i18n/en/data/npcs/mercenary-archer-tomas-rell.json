@@ -1,0 +1,66 @@
+{
+  "slug": "mercenary-archer-tomas-rell",
+  "name": "Tomas Rell",
+  "race": "Nord",
+  "faction": "Independent",
+  "roles": [
+    "Archer",
+    "Lookout"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "On a rock at the exit of the Hollow Brass"
+  },
+  "summary": "In Skyrim, snow cuts the villages off all winter, and a deer hunter sells his last hide in November. So Tomas Rell signed on with a mercenary captain, Cassian Vel, for one season. That was six years ago. He has been complaining since the first day and has never left.\n\nIn scenario 7, he is watching the exit of a ruin, lying on a ledge with his bow beside him. The characters are about to come out with the engraved plans of a flying ship, and the Thalmor, the faction that rules the High Elves, have paid to get them. Tomas hopes his captain does a good job of talking, because he doesn’t like shooting at tired people.",
+  "appearance": "A lanky Nord of thirty with a sunburned nose. His cloak is the color of the rock, and by the time you notice him it’s too late. Every one of his arrows is fletched with a red feather.",
+  "personality": [
+    "Calm on his ledge",
+    "grouchy everywhere else"
+  ],
+  "goals": [
+    "Collect his share and get home before the snow, because his mother’s roof won’t last another winter.",
+    "Stop whoever is carrying the tablet with a shot to the legs, and kill no one."
+  ],
+  "secrets": [
+    "The written orders call for the witnesses’ deaths. Tomas doesn’t know, and his captain hasn’t had the nerve to tell him.",
+    "He uses a brass token under a stone on the path to range his shots. A character who finds it and moves it makes his first arrow miss."
+  ],
+  "useInPlay": [
+    "From his ledge, he forces the whole party to take cover. In close combat, he drops his bow and puts his hands up.",
+    "When the players read the letter aloud, the bow slowly comes down. He asks his question from up there, in front of everyone, and Cassian has to answer him."
+  ],
+  "hooks": [
+    "If he’s spared, he will do them one favor, and only one. Someday an arrow with a red feather will land near one of the characters, carrying a message.",
+    "In scenario 9, the Thalmor are looking for him. Cassian will ask the party for a bed for him and one for Linneve, and they’ll end up in the bastion’s stable."
+  ],
+  "connections": [
+    {
+      "slug": "mercenary-captain-cassian-vel",
+      "relation": "the captain he follows everywhere",
+      "note": "He has trusted him completely for six years."
+    },
+    {
+      "slug": "mercenary-mage-linneve",
+      "relation": "his campfire neighbor",
+      "note": "Her smoke spoils his every shot, and he complains about it on every contract. When she’s sleeping badly, he takes her watch without waking her."
+    }
+  ],
+  "tags": [
+    "Act II",
+    "Antagonist",
+    "Ambush",
+    "Archer"
+  ],
+  "stats": {
+    "garde": 12,
+    "attaque": 13,
+    "sante": 12,
+    "degats": "1d8",
+    "note": "On his ledge, +2 Guard against ranged attacks. He aims for the legs of whoever is carrying the tablet."
+  },
+  "voix": "His voice barely carries, and he measures everything in paces. “Six. Last one’s limping. Eighty paces, say.” He complains about the cold, the mules, and the bread, and goes silent when he draws his bow.",
+  "scenarios": [
+    "act-ii/courtesy-of-steel",
+    "act-iv/resolution-activation-or-failure"
+  ]
+}

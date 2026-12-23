@@ -1,0 +1,74 @@
+{
+  "slug": "factor-salim-jarin",
+  "name": "Factor Salim Jarin",
+  "race": "Redguard",
+  "faction": "Independent",
+  "roles": [
+    "Caravan broker",
+    "Contact in Sentinel"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "Sentinel (docks and trading offices)"
+  },
+  "summary": "Salim hugs people before he knows their names, and for the past month he has jumped whenever someone knocks at the door. This Sentinel broker moves goods from the caravans to the ships, as his father did. Twenty families make their living from it, not counting his three daughters.\n\nHe can read the characters’ map, which leads to a ruin, the Hollow Brass. They meet him in scenario 4 if your players chose Sentinel. In Wayrest, the archivist Celinne Fairmont takes his place. When he looks through their papers, he recognizes his own signature, under crates bound for the enemy.",
+  "appearance": "A Redguard in his fifties, huge and perfumed, he wears several rings, two of them for sealing his letters. He reads papers at arm’s length, squinting.",
+  "voix": "Everything is too loud, greetings and disasters alike. When fear takes hold of him, he paces up and down and pleads his case to judges who aren’t there. “Cauldrons! They told me it was cauldrons! Have you eaten, at least?”",
+  "personality": [
+    "Exuberant",
+    "Careful in business",
+    "Brave, after a great deal of shouting"
+  ],
+  "goals": [
+    "His routes have to stay open, for him and for everyone they feed.",
+    "He likes to hear the news before the patrols do.",
+    "He hopes to get out of this business alive and, with a little luck, without losing money on it."
+  ],
+  "secrets": [
+    "His “cauldrons” were Dwemer parts bought by the Thalmor, the faction that rules the High Elves. Sentinel has hated them since the war. He would be tried for treason.",
+    "He rents the Three Jars warehouse to a trading house that doesn’t exist, and he goes on collecting the rent. The Thalmor will hold the secret meeting of scenario 4 there.",
+    "The bookkeeper Ammar al-Rihad, who stole the party’s papers, was his friend by letter. He had entrusted Salim with half of a small bone stick. Since Ammar went silent, Salim has believed he was arrested and is afraid of being next. His office tells callers he is away on a trip, and he can be heard shouting upstairs."
+  ],
+  "useInPlay": [
+    "In Sentinel, he explains “the dossier,” Ammar’s sheets, after a DC 13 Speech or Lore roll. Showing him the other half of the stick gives +2.",
+    "His idea is to hide the papers in a shipment of salt, safe from searches. He will give them back under a sack of dates.",
+    "Characters who are interrogated may give him away. If no one warns him, he is arrested, and the bookseller Nahla saves the papers and takes his place until scenario 8."
+  ],
+  "hooks": [
+    "At the end of scenario 5, he lends them two mules, rope, and provisions, and the journey to the ruin needs no roll. He hurries them off before he starts crying in front of his porters.",
+    "The day after scenario 7, he meets them at Milestone Seven, fills the bowls, and circles the fire while he listens to them. He advises them to go to the capital and sends letters of introduction there. The palace will read them."
+  ],
+  "connections": [
+    {
+      "slug": "caravan-master-razzir",
+      "relation": "they work together",
+      "note": "An old friendship, noisy on one side and cunning on the other."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "he is being watched by him",
+      "note": "A young buyer of antiques never haggles on his dock. Salim finds this highly suspicious, but he hasn’t guessed that the man spies for the Thalmor."
+    },
+    {
+      "slug": "bookseller-nahla-bint-sahir",
+      "relation": "they do business together",
+      "note": "She finds him people he can trust, he finds her ships."
+    },
+    {
+      "slug": "guide-yara-stonepath",
+      "relation": "he sends her customers",
+      "note": "He recommends this guide to travelers who would rather stay off the roads."
+    }
+  ],
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives",
+    "act-ii/quiet-work-and-sharp-teeth",
+    "act-ii/courtesy-of-steel"
+  ],
+  "tags": [
+    "Act II",
+    "Sentinel",
+    "Investigation",
+    "Contact"
+  ]
+}

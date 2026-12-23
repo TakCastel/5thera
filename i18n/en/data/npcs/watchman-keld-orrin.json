@@ -1,0 +1,64 @@
+{
+  "slug": "watchman-keld-orrin",
+  "name": "Watchman Keld Orrin",
+  "race": "Redguard",
+  "faction": "Villagers of Leanwell",
+  "roles": [
+    "Lookout"
+  ],
+  "firstAppearance": {
+    "act": "I",
+    "location": "Leanwell, at the top of the street"
+  },
+  "summary": "Keld Orrin’s bench is one night’s walk from the characters’ prison, and the border runs between the two. On the far side, the Empire signed a peace with the High Elves. On this side, in Hammerfell, the Redguards refused and fought on alone. Two of Keld’s uncles never came back. He guards the way into Leanwell as his father did, with a spear and a bell, for some sixty villagers.\n\nLast night he saw the fort burn. On the morning of scenario 3, strangers come up the path with shackle marks on their wrists. He doesn’t care about their crimes. He wants to know how much time he has to get the children indoors.",
+  "appearance": "A lean, weathered Redguard in his fifties, in resoled boots. The blue went out of his scarf a long time ago. He listens to you side-on, with one eye on the road.",
+  "voix": "Three words, then nothing. Liars fill the silence and give themselves away. “You’re from the fort.” “Hm.” “And whoever set the fire, are they far behind you?”",
+  "personality": [
+    "Taciturn and patient",
+    "unmoved by threats"
+  ],
+  "goals": [
+    "Keep the war out of the village. Nobody is refused water, but quarrels get settled farther down the road.",
+    "Decide nothing serious without consulting the families."
+  ],
+  "secrets": [
+    "He once bought the village’s peace by showing some bandits a different road. It led to a hamlet, and the hamlet burned. Since then he can’t stand lies, his own or anyone else’s. He has never confessed it.",
+    "Fenn, a village boy, enlisted against his advice. The party finds him in scenario 2, a wounded soldier. If they bring him home, Keld lowers his spear and asks no more questions."
+  ],
+  "useInPlay": [
+    "Ask a question, stop talking, and count to ten in your head. Telling the truth earns +2 to persuade him later. Lying earns the party a watchman on their backs all morning.",
+    "Three false merchants arrive next. He let them through, because their leader swore to him that he had fled the Thalmor, the faction that rules the High Elves, like other exiles who have settled in the area.",
+    "He needs to be certain before he’ll ring the bell: DC 12 Speech, or the wanted poster with its seal, no roll needed. Twenty neighbors come out with pitchforks and the blacksmith’s spears. They march the three men back to the border on foot, and keep the horses."
+  ],
+  "hooks": [
+    "If the party got in by trickery, they can make up for it by solving a problem in the village. A lost mule or a debt between neighbors will do.",
+    "Ringing the bell will have consequences. That same evening, Keld sets up watches, because the Thalmor will come back for revenge."
+  ],
+  "connections": [
+    {
+      "slug": "mara-lys",
+      "relation": "his eyes at the inn",
+      "note": "The innkeeper sees the customers up close, and he sees them from a distance. Her son Joss runs back and forth between them."
+    },
+    {
+      "slug": "hadring",
+      "relation": "his hot-tempered adviser",
+      "note": "He knows about the spears hidden under the coal in the forge, and he dreads the blacksmith’s rages."
+    }
+  ],
+  "tags": [
+    "Act I",
+    "Leanwell",
+    "Guard"
+  ],
+  "scenarios": [
+    "act-i/the-refuge"
+  ],
+  "stats": {
+    "garde": 11,
+    "attaque": 11,
+    "sante": 8,
+    "degats": "1d6",
+    "note": "If he rings the bell, twenty neighbors come out and the fight is over."
+  }
+}

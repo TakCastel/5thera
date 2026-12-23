@@ -33,3 +33,4 @@ logs
 public/assets/art/
 __pycache__/
 data/plans.json.verrou
+.langues

@@ -1,0 +1,59 @@
+{
+  "slug": "scribe-pellan-wyr",
+  "name": "Scribe Pellan Wyr",
+  "race": "Breton",
+  "faction": "Wayrest Archives",
+  "roles": [
+    "Scribe",
+    "Archivist’s assistant"
+  ],
+  "firstAppearance": {
+    "act": "II",
+    "location": "The Wayrest archives"
+  },
+  "summary": "Nine shelves. Pellan Wyr counted them twice, the morning he found his books marked “reserved” in the room he has kept in order since he was seventeen. He was advised to go home. First he copied down every title.\n\nThis scribe works at the archives in Wayrest, one of the two possible cities in Act II, and he tells his troubles to anyone who comes along. The characters run into him in scenario 4, while they’re looking for his boss, Celinne Fairmont. Lend him a sympathetic ear and he hands over a lead the Thalmor thought was well hidden.",
+  "appearance": "An endlessly tall Breton of thirty with a pointed nose and hair in his eyes. His brown sleeves are black with ink up to the elbow. His fingers drum on tables, on walls, and on the satchel of scrolls that knocks against his hip.",
+  "voix": "A librarian’s outrage, complete with shelf marks. “Nine shelves! And out of order, too. They’ve mixed the mechanics in with the astronomy.” He looks over his shoulder before every name he mentions.",
+  "personality": [
+    "Plaintive and precise",
+    "in love with his shelves"
+  ],
+  "goals": [
+    "Keep his job, the only trade he knows.",
+    "Get his shelves back and put them in order the way they were."
+  ],
+  "secrets": [
+    "The order reserving the books bore three feathers around an eye, the secret emblem of the Thalmor, the faction that rules the High Elves. The party has known that design since Act I.",
+    "His list is complete. The reserved works are about the moons, or about the machines of the Dwemer, the vanished engineers."
+  ],
+  "useInPlay": [
+    "A DC 10 Speech roll and a little compassion loosen his tongue.",
+    "What do the moons have to do with it? He doesn’t know, and it drives him mad. The answer comes in scenario 6: the Thalmor want to go to Masser, the larger moon.",
+    "If the party chose Sentinel, they won’t meet him."
+  ],
+  "hooks": [
+    "In exchange for a promise of protection, he hands over a copy of the order.",
+    "Once, he can deliberately misplace a document about the characters. Suspicion, the counter that tracks the enemy’s search, goes down by 1. He asks the party not to tell anyone, least of all his boss."
+  ],
+  "connections": [
+    {
+      "slug": "archivist-celinne-fairmont",
+      "relation": "his boss",
+      "note": "She works later and later and won’t tell him why. He leaves a full lamp out for her."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "the stranger from that night",
+      "note": "The spy was standing among the shelves while they were being closed off. Pellan saw him and hid."
+    }
+  ],
+  "scenarios": [
+    "act-ii/city-of-paper-and-quiet-knives"
+  ],
+  "tags": [
+    "Act II",
+    "Wayrest",
+    "Investigation",
+    "Archives"
+  ]
+}

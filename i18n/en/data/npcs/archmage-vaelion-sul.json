@@ -1,0 +1,95 @@
+{
+  "slug": "archmage-vaelion-sul",
+  "name": "Archmage Vaelion Sul",
+  "race": "High Elf (Altmer)",
+  "faction": "Thalmor",
+  "roles": [
+    "Archmage of the Thalmor",
+    "Master of the Alinor construction site",
+    "Main villain of the campaign"
+  ],
+  "firstAppearance": {
+    "act": "IV",
+    "location": "The Aetherius Pylon chamber, on Masser"
+  },
+  "summary": "Vaelion drew up the list himself: sixty students he was sending to war. He taught magic in Alinor, the capital of the High Elves, and the army wanted his best pupils to fight the Empire. Four came home. Today they are his guards.\n\nTo see the others again, he has decided to erase the Empire from the history of the world. He has rebuilt the Numidium, a metal giant that scrambles histories wherever it walks. The Pylon, an ancient machine hidden on the moon, will let him choose one in which the war never happened. All he lacks is the key, and the characters have it in their packs. He is the great enemy of the campaign, and your players finally meet him in scenario 14.",
+  "appearance": "He is so tall that he ducks to get through doors. Very old and thin, he ties his white hair back at the neck. His enchanted ivory robe protects him from the cold of the sky, and the ash of the moon has turned the hem gray. He looks people straight in the face when they answer him.",
+  "personality": [
+    "Attentive",
+    "Frank even in his threats",
+    "Determined not to see anything that might make him doubt"
+  ],
+  "goals": [
+    "He wants a world where Tiber Septim, the founder of the Empire, dies unknown, and where his students came home for dinner.",
+    "The giant shakes the history of the world loose, and the Pylon fixes the new one in place. So he needs both.",
+    "The key is the shard, a blue crystal the party finds in scenario 6. In Act III he gives up on stealing it and waits for the characters to bring it to him on the moon."
+  ],
+  "secrets": [
+    "One of his students, Ilmiril, begged him the night before they left. He told her the list had already been sent. It was still on his table.",
+    "In his new world, millions of people will never be born. He can count, and for eleven years he has gone on studying while avoiding one question: will his sixty students be born?",
+    "His ship, a Sunbird brought back by forbidden magic, is half alive and in pain. Without the big stone from Anvil, only his own magic keeps it in the air, and the archmage arrives exhausted.",
+    "Each guard has a piece of the drawing that explains the machine sewn into their sleeve. If he dies, they will finish without him."
+  ],
+  "useInPlay": [
+    "Make him known long before he appears. His name is signed on an order in scenario 1, his line “The sky does not wait for empires” closes a letter in scenario 7, and his voice speaks it above Anvil in scenario 9.",
+    "In scenario 14, he talks before he fights. He shows one character the life they would have had if they had never been arrested, and offers it to them. Describe that house in the player’s own words, then wait.",
+    "The light of the Pylon grows paler with every lie. He lies only once, to Justiciar Larethil, when he promises her that she will still exist. Pressed about whether his students will be born, he finally says “I don’t know,” and his guards turn to look at him.",
+    "Whoever lays a hand on the column chooses the history of the world, and he will let no one but himself do it. As soon as a character tries, the discussion is over. He strikes at those who touch the machine, then walks toward the crystal, calling the roll of his class."
+  ],
+  "hooks": [
+    "If he is alive in scenario 15, he offers to stay in the seat of the Pylon in a character’s place until he dies. The seat also commands the giant, and he would use it to erase the Empire. If anyone asks him about that, he admits it.",
+    "His notebook gives the exact price of the machine, copied from a book by the scholar Irius Quill. If he is dead, it is in his sleeve. If he is alive, he hands it to the characters himself when no one else can explain it to them."
+  ],
+  "connections": [
+    {
+      "slug": "justiciar-larethil",
+      "relation": "she works for him",
+      "note": "He made this officer’s career. She doesn’t dare ask him whether she and her sisters have a place in his world."
+    },
+    {
+      "slug": "agent-vaelor",
+      "relation": "he spies for him",
+      "note": "He enjoys the style of his reports and forgets to tell him so."
+    },
+    {
+      "slug": "inquisitor-syllandil",
+      "relation": "he supplies him with what he needs",
+      "note": "The parts, the books, and the translators for the site all come through him."
+    },
+    {
+      "slug": "mananaut-savant-irius-quill",
+      "relation": "he respects him",
+      "note": "They have read the same rare books. He would like to talk to him about them, through the bars of a cell if need be."
+    },
+    {
+      "slug": "magister-calara-vorian",
+      "relation": "they are opponents",
+      "note": "He admires the work of this Imperial mage and is sorry about the side she chose."
+    },
+    {
+      "slug": "whisper-agent-silene-noct",
+      "relation": "he wants her silenced",
+      "note": "She spied on him for three months. He let her, long enough to find out who she reported to, and now he regrets it."
+    }
+  ],
+  "tags": [
+    "Act IV",
+    "Thalmor",
+    "Opponent",
+    "Masser",
+    "Sunbird"
+  ],
+  "stats": {
+    "garde": 15,
+    "attaque": 16,
+    "sante": 36,
+    "degats": "1d10",
+    "note": "Two attacks per round. If he drops to 24 Health, or as soon as the party scores their fifth success on the Pylon, his Guard falls to 13 and his Attack rises to 18. Once the Pylon is awake, he stops fighting."
+  },
+  "voix": "He is a teacher. He asks a question, really waits for the answer, and acknowledges a good argument. Leave long silences. “You have lost someone too. If you could see them again tonight, whose permission would you ask? Take your time.”",
+  "scenarios": [
+    "act-iii/storm-over-cyrodiil",
+    "act-iv/the-aetherius-pylon",
+    "act-iv/resolution-activation-or-failure"
+  ]
+}
