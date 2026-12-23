@@ -93,10 +93,13 @@ export default function Page() {
           Les murs ont bougé, et les grilles remuent quand on les secoue. Dans la cellule d’en face, une prisonnière vient de s’en rendre compte elle aussi. C’est <Pnj slug="srifa">S’rifa</Pnj>, une Khajiite. Les Khajiits sont un peuple d’hommes-chats, et elle est maigre et grise comme un chat de gouttière. Elle ne dit jamais « je ». Elle dit « S’rifa ».
         </p>
         <p>
-          « Hé, en face. S’rifa a une épingle. Elle vous la prête, vous ouvrez votre porte, et juste après vous ouvrez la sienne. Juste après, hein. Pas quand vous y penserez. »
+          S’rifa a de quoi ouvrir une serrure, une épingle cachée dans sa fourrure. Mais elle ne peut pas s’en servir pour elle. Comme elle a déjà essayé de s’enfuir, on l’a enchaînée au mur du fond, et ses fers n’ont pas de serrure : le forgeron les a fermés au marteau. Il faudrait arracher la chaîne du mur, et elle n’y arrive pas toute seule. Elle propose donc un échange.
         </p>
         <p>
-          Elle insiste pour qu’on lui promette. Elle s’est déjà fait avoir : le mois dernier, elle payait le gardien pour qu’il ferme les yeux sur ses petites affaires, et il l’a dénoncée quand même.
+          « Hé, en face. S’rifa a une épingle. Elle vous l’envoie, vous ouvrez votre porte, et après vous venez tirer sur sa chaîne. Le mur a bougé, à deux ou trois ça viendra. Mais vous venez tout de suite, hein. Pas quand vous y penserez. »
+        </p>
+        <p>
+          Elle insiste pour qu’on lui promette. Elle s’est déjà fait avoir : le mois dernier, elle payait le gardien pour qu’il ferme les yeux sur ses petites affaires, et il l’a dénoncée quand même. Quand on lui a promis, elle fait glisser l’épingle sur le sol du couloir.
         </p>
         <p>
           C’est une bonne alliée à avoir. S’rifa fait de la contrebande, et elle connaît le fort mieux que les gardes. Il y a un vieux passage secret dans l’épaisseur des murs, creusé du temps des sièges. Elle s’en servait pour faire entrer et sortir sa marchandise.
@@ -106,12 +109,12 @@ export default function Page() {
             {
               quoi: 'Ouvrir les cellules',
               test: 'Athlétisme ou Crochetage DD 10',
-              suite: 'On peut forcer la grille ou crocheter la serrure. Avec l’épingle de S’rifa, la serrure s’ouvre toute seule, sans jet.',
+              suite: 'On peut forcer la grille ou crocheter la serrure. Avec l’épingle de S’rifa, la serrure s’ouvre facilement, sans jet. Pour les fers, c’est plus long, il faudra attendre d’être au calme.',
               rate: 'la grille tombe avec un bruit énorme. Le gardien descend voir avec un soldat, et le groupe perd 1 cran.'
             },
             {
               quoi: 'Libérer S’rifa',
-              suite: 'Elle accompagne le groupe dans les étages et répond à ses questions sur le fort. Juste avant la cour, elle disparaît. Les personnages la retrouveront dehors.'
+              suite: 'L’épingle ouvre aussi sa grille. À deux ou trois, on arrache la chaîne du mur abîmé, sans jet. S’rifa accompagne le groupe dans les étages et répond à ses questions sur le fort. Juste avant la cour, elle disparaît. Les personnages la retrouveront dehors.'
             },
             {
               quoi: 'Libérer aussi les quatre autres prisonniers',
@@ -133,7 +136,7 @@ export default function Page() {
         </RuleBox>
         <Autrement titre="Si le groupe laisse S’rifa dans sa cellule">
           <p>
-            Une nouvelle secousse fait tomber sa grille et elle s’échappe toute seule. Elle n’oubliera pas. Les personnages la recroiseront au village du scénario 3, où elle sera arrivée avant eux.
+            Un peu plus tard, une nouvelle secousse fait tomber sa grille et un bout du mur avec. Elle s’échappe toute seule, avec sa chaîne au pied. Elle n’oubliera pas. Les personnages la recroiseront au village du scénario 3, où elle sera arrivée avant eux.
           </p>
         </Autrement>
 
@@ -151,7 +154,7 @@ export default function Page() {
           options={[
             {
               quoi: 'L’emmener avec eux',
-              suite: 'Brolin est tellement soulagé qu’il enlève leurs fers et leur ouvre toutes les portes. Un peu plus tard, il avoue une bêtise. Le mois dernier, il a vendu un plan du fort à un marchand elfe, et le passage secret était dessus. Il vient de comprendre que ce marchand était un espion. Les joueurs savent donc que l’ennemi peut arriver par les murs.'
+              suite: 'Brolin est tellement soulagé qu’il enlève leurs fers et leur ouvre toutes les portes. Un peu plus tard, il avoue une bêtise. Le mois dernier, il a vendu un vieux plan du fort à un marchand elfe, et le passage secret était dessus. Il vient de comprendre que ce marchand était un espion. Les joueurs savent donc que l’ennemi peut arriver par les murs.'
             },
             {
               quoi: 'Lui prendre ses clés et le laisser là',
@@ -181,7 +184,7 @@ export default function Page() {
           C’est ici que sont rangées les affaires des personnages. Mais quelqu’un a poussé un banc en travers de la porte. Derrière, une femme en armure tient son épée à deux mains. C’est la <Pnj slug="sergeant-dalia-cassia">sergente Dalia Cassia</Pnj>. Elle n’a pas dormi depuis deux jours, et elle protège deux de ses soldats, blessés, assis par terre derrière elle.
         </p>
         <p>
-          « Je sais d’où vous sortez, ne vous fatiguez pas. Aidez-moi à porter ces deux-là en face, dans l’infirmerie, il y a de quoi les soigner. Après, vous reprendrez vos affaires. Et j’écrirai dans le registre que vous êtes morts cette nuit. »
+          « Je sais d’où vous sortez, ne vous fatiguez pas. Le plafond ne va pas tenir. Aidez-moi à descendre ces deux-là sous l’arcade, je ne peux pas les porter toute seule. Après, vous reprendrez vos affaires. Et j’écrirai dans le registre que vous êtes morts cette nuit. »
         </p>
         <Choix
           options={[
@@ -200,7 +203,7 @@ export default function Page() {
           Chaque personnage retrouve ses affaires dans un casier à son nom. Demandez aux joueurs ce qu’ils attrapent en premier. Près de la porte, une clé est pendue à un clou. C’est celle des fers, s’ils les ont encore aux poignets.
         </p>
         <p>
-          Demandez ensuite un jet de Perception DD 12. Ceux qui le réussissent voient une petite lumière au fond de la salle. Un homme fouille dans les étagères en cachant sa lampe avec la main. C’est <Pnj slug="operative-elyndor">Elyndor</Pnj>, un espion du Thalmor. Il est entré par le passage secret, dans le dos de Dalia, et il vient de trouver ce qu’il cherchait : le dossier d’Ammar.
+          Demandez ensuite un jet de Perception DD 12. Ceux qui le réussissent voient une petite lumière au fond de la salle. Un homme fouille dans les étagères en cachant sa lampe avec la main. C’est <Pnj slug="operative-elyndor">Elyndor</Pnj>, un espion du Thalmor. Il est entré par le passage secret, qui débouche derrière les dernières étagères, et Dalia ne l’a pas entendu avec tout ce vacarme. Il vient de trouver ce qu’il cherchait : le dossier d’Ammar.
         </p>
         <p>
           Il est seul et les personnages sont plusieurs. Il préfère discuter. « Je garde ceci, et je vous montre une porte que mes amis ont oublié de surveiller. Tout le monde rentre chez soi. »
@@ -245,7 +248,7 @@ export default function Page() {
 
         <BookHeading>Un soldat coincé sous une poutre</BookHeading>
         <p>
-          En face des casiers, quelqu’un tousse dans l’infirmerie. La pièce est en feu. Un soldat de dix-neuf ans est allongé sur le dos, avec une poutre en travers de la jambe.
+          En face des casiers, quelqu’un tousse dans l’infirmerie. La pièce est en feu. Un soldat de dix-neuf ans est allongé sur le dos, avec une poutre en travers de la jambe. Dalia l’entend aussi, mais elle ne peut pas laisser ses blessés seuls.
         </p>
         <p>
           « Par ici ! Je suis Quintus. C’est moi qui vous descendais l’eau, le mardi, vous vous rappelez ? J’ai la jambe coincée. S’il vous plaît, ne partez pas. »
@@ -315,7 +318,7 @@ export default function Page() {
           « Des prisonniers, dit Larethil à ses soldats. On m’avait dit que le sous-sol était réglé. » Puis elle s’adresse au groupe : « J’ai ce que je suis venue chercher. Rentrez vous mettre à l’abri. Personne ne vous fera de mal. »
         </p>
         <p>
-          Elle ment. Le bâtiment va s’écrouler et elle le sait très bien. Ammar aussi, et il se met à crier.
+          Elle ment. Elle a ce qu’elle veut et elle est pressée de partir avant que l’Empire envoie des renforts. Pourquoi perdre du temps à les tuer ? Le fort va s’écrouler sur eux et s’en charger à sa place. Ammar l’a compris, et il se met à crier.
         </p>
         <p>
           « Je m’appelle Ammar ! Je leur ai volé un dossier, ils tuent tout le monde pour le reprendre ! Ils construisent quelque chose à Alinor, quelque chose d’énorme ! Ne les laissez pas m’emmener ! » Un soldat le frappe et il se tait.
@@ -388,7 +391,7 @@ export default function Page() {
             {
               quoi: 'Prendre la porte du nord',
               prix: 'Distance 3',
-              suite: 'C’est la porte qu’Elyndor montre à ceux qui ont accepté son marché. Les autres ne savent pas qu’elle existe. Personne ne la surveille et on sort sans faire de jet.'
+              suite: 'C’est la porte qu’Elyndor montre à ceux qui ont accepté son marché. Elle est cachée derrière un tas de vieux tonneaux et les gardes eux-mêmes l’ont oubliée. Elyndor l’a repérée sur le vieux plan que Brolin lui a vendu. Personne ne la surveille et on sort sans faire de jet.'
             }
           ]}
         />
