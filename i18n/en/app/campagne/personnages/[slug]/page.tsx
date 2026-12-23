@@ -43,7 +43,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   return (
     <BookPage>
       <Link href="/campagne/personnages" className="pnj text-base">
-        Back to all characters
+        Back to Non-Player Characters
       </Link>
       <h1 className="page-title mt-4 !mb-3">{npc.name}</h1>
       <p className="mb-6 text-ui-muted">{[npc.race, npc.faction, ...(npc.roles ?? []).map(minuscule)].filter(Boolean).join(', ')}</p>
@@ -64,7 +64,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         ) : null}
         {npc.voix ? (
           <>
-            <dt>Voice</dt>
+            <dt>Roleplaying</dt>
             <dd>{npc.voix}</dd>
           </>
         ) : null}
@@ -76,7 +76,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         ) : null}
         {npc.firstAppearance?.location ? (
           <>
-            <dt>First meeting</dt>
+            <dt>First Encounter</dt>
             <dd>{npc.firstAppearance.location}</dd>
           </>
         ) : null}
@@ -97,15 +97,15 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         ) : null}
       </dl>
 
-      {npc.stats ? <Adversaires titre="In combat" liste={[{ nom: npc.name, ...npc.stats }]} /> : null}
+      {npc.stats ? <Adversaires titre="In Combat" liste={[{ nom: npc.name, ...npc.stats }]} /> : null}
 
-      <Liste title="Hopes and fears" items={npc.goals} />
+      <Liste title="Goals" items={npc.goals} />
       <Liste title="Secrets" items={npc.secrets} />
-      <Liste title="How to play their scenes" items={npc.useInPlay} />
-      <Liste title="What can happen next" items={npc.hooks} />
+      <Liste title="In Play" items={npc.useInPlay} />
+      <Liste title="Development" items={npc.hooks} />
 
       {npc.connections?.length ? (
-        <BookSection title="People around them">
+        <BookSection title="Relationships">
           <ul>
             {npc.connections.map((c) => (
               <li key={`${c.slug}:${c.relation}`}>

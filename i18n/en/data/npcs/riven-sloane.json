@@ -11,45 +11,45 @@
     "act": "I",
     "location": "Leanwell, the corner table at the Leaky Bucket inn"
   },
-  "summary": "Six crates to deliver to the port of Sentinel, no looking inside. Last winter Riven Sloane took the job, and his partner Tobin looked. Tobin was killed that same evening. Riven walked all the way to his widow’s house to tell her, and he promised her a name.\n\nHe’s a forger and a smuggler who knows every pass and every seal, and he didn’t know the one on those crates: three feathers around an eye. In scenario 3, he is sitting in the inn at Leanwell over a letter whose page he never turns. The same seal has just been nailed up in the square, at the bottom of a wanted poster, and the characters are on it.",
-  "appearance": "A Breton of forty with a neat beard and tired eyes. He wears an ordinary cloak with his papers sewn into the lining, and people soon forget he’s there.",
-  "voix": "A shopkeeper’s tone, short sentences, exact deadlines. “Tonight, I can do. You’ll owe me something.” Tobin’s name stops him short. “He worked with me. He looked.”",
+  "summary": "Riven Sloane is a smuggler and forger who operates out of the inn at Leanwell. Last winter, he agreed to deliver six crates to the port of Sentinel without opening them. His partner Tobin looked inside and was killed that same evening. Riven promised Tobin’s widow that he would find out who had ordered the shipment.\n\nHe has only one clue, the seal on the crates, which shows three feathers around an eye. In scenario 3, he recognizes this mark on the characters’ wanted poster and approaches them. He can provide them with forged papers, the names of two scholars, and a safe route to Wayrest.",
+  "appearance": "Riven is a forty-year-old Breton with a neat beard and tired eyes. He wears an ordinary cloak with his papers sewn inside it. He easily goes unnoticed.",
+  "voix": "He talks like a shopkeeper, in short sentences, and quotes exact delivery times. He stops short whenever Tobin is mentioned. “For tonight, it can be done. You’ll owe me something.”",
   "personality": [
-    "Careful and disillusioned",
-    "punctual, with debts and promises alike"
+    "Cautious and disillusioned",
+    "Punctual, with debts as with promises"
   ],
   "goals": [
-    "Find out who was behind the crates. He hasn’t decided what happens after that.",
-    "Collect favors owed, which he prefers to money."
+    "Identify the person who ordered the crates. He has not decided what he will do next.",
+    "Collect promises of favors, which he prefers to money."
   ],
   "secrets": [
-    "The crates came from the Thalmor, the faction that rules the High Elves, and held Dwemer machines in pieces. He’ll recognize their seal on the characters’ dossier.",
-    "Two strangers were also interested in the three feathers: Celinne Fairmont in Wayrest and Salim Jarin in Sentinel. They’re the scholars the party needs to read their map."
+    "The crates contained disassembled Dwemer machines bound for the Thalmor, the faction that rules the High Elves. He recognizes their seal on the characters’ dossier.",
+    "Two other people were interested in this seal, Celinne Fairmont in Wayrest and Salim Jarin in Sentinel. They are the scholars the party needs to read their map."
   ],
   "useInPlay": [
-    "He gives these two names if Ammar is absent and S’rifa, the smuggler, is angry with the party. If need be, he also brings the copy of the map, which he bought from S’rifa for two septims. For Tobin’s sake, it’s all free.",
-    "A fake wanted poster, on the other hand, costs a future favor. Write it down.",
-    "If the party heads for Wayrest, he guides them along a mountain trail and forges papers for them in the evenings, by candlelight. He stops short of the gates. Too many people in the city know he worked with Tobin."
+    "He gives the characters these two names if Ammar is absent and S’rifa, the smuggler, refuses to help them. If necessary, he also gives them the copy of the map, which he bought from S’rifa for two septims. In memory of Tobin, he asks for nothing in return.",
+    "A forged wanted poster, on the other hand, costs the promise of a favor. Write down this debt.",
+    "If the party travels to Wayrest, he guides them along a mountain path and prepares their forged papers during the evening halts. He stops short of the gates, because too many people in the city know that he was Tobin’s partner."
   ],
   "hooks": [
-    "On the last night of scenario 5, he pulls up a chair and asks for what he’s owed, the name of the man who paid. It’s Syllandil, the white-haired inquisitor the party may have seen in scenario 4.",
-    "If the party won’t say, he goes and puts the question to the Thalmor himself, and he pays with the hour of the characters’ departure. He leaves a letter of apology in his own real handwriting."
+    "On the last night of scenario 5, he asks the characters for the name of the person behind the shipment. It is Syllandil, the white-haired inquisitor the party may have seen in scenario 4.",
+    "If the characters refuse to answer, he turns to the Thalmor themselves and in exchange reveals the hour of the party’s departure. He leaves the characters a letter of apology, written in his real handwriting."
   ],
   "connections": [
     {
       "slug": "mara-lys",
-      "relation": "his discreet landlady",
-      "note": "She takes his money for the table and forgets his visitors’ faces."
+      "relation": "his hostess",
+      "note": "She rents him the corner table and pays no attention to his visitors."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "his occasional partner",
-      "note": "They travel the same roads and share some of the same customers. They trade news and lend each other a hand."
+      "note": "They travel the same roads, share customers, and trade news and favors."
     },
     {
       "slug": "srifa",
       "relation": "his rival",
-      "note": "She takes customers from him, and he takes some back. When the guards are coming, each warns the other."
+      "note": "They compete for the same customers, but warn each other when the guards approach."
     }
   ],
   "tags": [
@@ -67,6 +67,6 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "He runs at the first wound."
+    "note": "He flees at the first Wound."
   }
 }

@@ -1,8 +1,8 @@
 import { CharacterCreationWizard } from '@/components/CharacterCreationWizard'
 
 export const metadata = {
-  title: 'Create a character',
-  description: 'Choose your character’s people, what they are good at, and what landed them in prison. In fifteen minutes your character is ready and you can print the sheet.',
+  title: 'Create a Character',
+  description: 'Choose a people, a set of skills, and the reason your character was imprisoned. A character takes about fifteen minutes to create, and the sheet can be printed.',
 }
 
 export default function CreationKitPage() {

@@ -83,7 +83,7 @@ export default function Page() {
               </tr>
               <tr>
                 <td>De 1 à 4 points en dessous</td>
-                <td>Réussite avec complication : l’action aboutit, mais un ennui mineur s’y ajoute</td>
+                <td>Réussite avec complication : l’action aboutit, mais une complication mineure s’y ajoute</td>
               </tr>
               <tr>
                 <td>5 points ou plus en dessous</td>

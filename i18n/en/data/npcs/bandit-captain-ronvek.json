@@ -11,46 +11,46 @@
     "act": "II",
     "location": "The hamlet of Sheafdale"
   },
-  "summary": "Ronvek sleeps next to a murderer and doesn’t dare send him away. The Legion, the Empire’s army, threw Ronvek out for selling his fort’s grain. With four old comrades, he now raids a hamlet, Sheafdale, where he is being paid to find a lockbox full of Dwemer parts, old pieces of machinery.\n\nNo one was supposed to die. But Skerr, one of his men, strangled a couple in their bed, the Orsels. Ronvek is ashamed and afraid of Skerr, and he still comes back every night to look for the lockbox. The characters run into him in scenario 5.",
-  "appearance": "This broad-shouldered Nord is nearing fifty, and his blond beard is going gray. At night he smears his face with ash to look like a draugr, one of the walking dead from the tombs of his homeland. Underneath, he looks exhausted.",
-  "voix": "Short orders in a low voice. Worry makes him repeat himself. “Tonight, nobody gets hurt. Nobody.” With someone calm in front of him, he answers frankly and makes no excuses.",
+  "summary": "Ronvek leads the raiders the characters face in scenario 5 in Sheafdale, a hamlet near the great city. He is a former soldier of the Legion, the Empire’s army, which expelled him for selling his fort’s grain. He and four old comrades have been paid to find a lockbox of Dwemer parts, pieces of ancient machinery.\n\nThe raiders were only supposed to frighten the villagers, but one of them, Skerr, strangled a couple named Orsel in their sleep. Ronvek is ashamed of the crime and so afraid of Skerr that he doesn’t dare send him away. Even so, he goes on searching the hamlet every night.",
+  "appearance": "Ronvek is a broad-shouldered Nord nearing fifty whose blond beard is going gray. At night he covers his face with ash to look like a draugr, one of the undead from the tombs of his homeland.",
+  "voix": "Ronvek gives short orders in an undertone and repeats himself when he is worried. With someone who stays calm, he answers frankly and makes no excuses for himself. “Tonight, we don’t touch anyone. Not anyone.”",
   "personality": [
-    "Practical",
+    "Pragmatic",
     "Ashamed",
     "Ready to run when his luck turns"
   ],
   "goals": [
-    "His men are waiting for their share, and he will be paid only when he delivers the lockbox intact.",
-    "He is searching the hamlet house by house and has found nothing so far.",
+    "Ronvek must deliver the lockbox intact if he is to be paid and give his men their share.",
+    "He is searching the hamlet house by house and has found nothing yet.",
     "He refuses to hang for Skerr’s crime."
   ],
   "secrets": [
-    "The man paying him is a soldier in plain clothes. He works for Vaelor, spy for the Thalmor, the faction that rules the High Elves, and he collects the goods at night by a standing stone. It is Milestone Seven, which the characters have been looking for everywhere, because the path to the ruin of the Hollow Brass starts there.",
-    "He carries a note showing the way to the ruin, with a seal, three feathers around an eye, the secret mark of the Thalmor. On the back he has scribbled two terms that mean nothing to him, “tablet” and “aethernautic vessel.” The Thalmor are looking for both at the bottom of the great shaft.",
-    "The fake undead are his idea. He was counting on fear to keep the villagers indoors, safe and sound."
+    "His employer is a soldier in plain clothes working for Vaelor, a spy for the Thalmor, the faction that rules the High Elves. Goods are delivered to this man at night beside a standing stone, Milestone Seven. The path to the Hollow Brass, the ruin the characters are looking for, starts there.",
+    "He carries a note that gives the way to the ruin and bears the secret mark of the Thalmor, three feathers around an eye. On the back he has jotted down the words “tablet” and “aethernautic vessel,” which mean nothing to him. They refer to what the Thalmor are seeking at the bottom of the great shaft.",
+    "Disguising themselves as the undead was his idea. He thought that fear would keep the villagers indoors and spare them from being hurt."
   ],
   "useInPlay": [
-    "The characters can fight him, or stop him with a DC 13 Speech roll. Accusing Skerr to Ronvek’s face gives +2.",
-    "He then offers a deal. He gives up Skerr and his note, and they let him go. Before he answers any question, he glances at Skerr."
+    "The characters can fight Ronvek or persuade him to stop the raids by succeeding on a DC 13 Speech roll. They gain a +2 bonus if they accuse Skerr in front of him.",
+    "Ronvek then offers to hand over Skerr and his note, provided that he is allowed to leave. He glances at Skerr before answering any question, which betrays his fear."
   ],
   "hooks": [
-    "If he leaves with empty pockets, he can turn up again later to ask the party for work or to take revenge. Choose according to how they parted."
+    "If he leaves empty-handed, Ronvek may turn up later to ask the party for work or to take revenge, depending on how the characters treated him."
   ],
   "connections": [
     {
       "slug": "fence-lysa-venn",
-      "relation": "he sells her what he steals",
-      "note": "This fence pays him badly and in cash. He makes do with that."
+      "relation": "his fence",
+      "note": "She pays him badly, but in cash."
     },
     {
       "slug": "farmer-hadrin-sel",
-      "relation": "he is looking for his lockbox",
-      "note": "The lockbox is at Odran’s place. The raiders went into the house next door first, the Orsels’."
+      "relation": "a farmer whose lockbox he is looking for",
+      "note": "The lockbox is at Odran’s farm. The raiders searched the house of his neighbors, the Orsels, first."
     },
     {
       "slug": "elder-mira-tilsen",
-      "relation": "he is raiding her hamlet",
-      "note": "He left the elder and her people their grain, and he will say so if anyone calls him a monster."
+      "relation": "the elder of the hamlet he is raiding",
+      "note": "He has left the villagers their grain and says so if anyone calls him a monster."
     }
   ],
   "stats": {
@@ -58,7 +58,7 @@
     "attaque": 13,
     "sante": 12,
     "degats": "1d8",
-    "note": "Runs when two of his men are down. Surrenders if his way out is cut off."
+    "note": "Flees when two of his men are down. Surrenders if his escape is cut off."
   },
   "scenarios": [
     "act-ii/quiet-work-and-sharp-teeth"

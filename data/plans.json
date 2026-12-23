@@ -16,7 +16,7 @@
     },
     "etage": {
       "titre": "L’étage du logis",
-      "phrase": "On arrive par l’escalier, en haut. Les casiers et l’infirmerie se font face, et le couloir finit chez Varo.",
+      "phrase": "Le groupe arrive par l’escalier, en haut. Les casiers et l’infirmerie se font face, et le couloir finit chez Varo.",
       "l": 588,
       "h": 680,
       "joueurs": "autre"
@@ -46,14 +46,14 @@
     },
     "herbes": {
       "titre": "Les hautes herbes",
-      "phrase": "Le groupe arrive des pierres rouges et il est au milieu du champ. Les soldats s’approchent par les deux côtés.",
+      "phrase": "Le groupe arrive des pierres rouges et est au milieu du champ. Les soldats s’approchent par les deux côtés.",
       "l": 560,
       "h": 560,
       "joueurs": "autre"
     },
     "goulet": {
       "titre": "Le goulet",
-      "phrase": "On arrive par la droite, on passe sous le bloc et on ressort dans le creux abrité.",
+      "phrase": "Le groupe arrive par la droite, passe sous le bloc et ressort dans le creux abrité.",
       "l": 600,
       "h": 560,
       "joueurs": "meme"
@@ -62,21 +62,21 @@
   "act-i/the-refuge": {
     "village": {
       "titre": "Le village de Puits-Maigre",
-      "phrase": "On arrive en haut à droite, et la rue descend jusqu’à la place. Le sentier du nord fait le tour et rejoint la cour de l’auberge.",
+      "phrase": "Le groupe arrive en haut à droite, et la rue descend jusqu’à la place. Le sentier du nord fait le tour et rejoint la cour de l’auberge.",
       "l": 640,
       "h": 860,
       "joueurs": "meme"
     },
     "auberge": {
       "titre": "L’auberge du Seau percé",
-      "phrase": "On entre par la place, en bas. La cour des chariots est de l’autre côté.",
+      "phrase": "Le groupe entre par la place, en bas. La cour des chariots est de l’autre côté.",
       "l": 560,
       "h": 520,
       "joueurs": "autre"
     },
     "sanctuaire": {
       "titre": "Le sanctuaire de Mara",
-      "phrase": "C’est une seule pièce creusée dans le rocher. On y entre par la rue.",
+      "phrase": "C’est une seule pièce creusée dans le rocher. Le groupe y entre par la rue.",
       "l": 440,
       "h": 376,
       "joueurs": "autre"
@@ -92,7 +92,7 @@
   "act-ii/city-of-paper-and-quiet-knives": {
     "ville": {
       "titre": "La grande ville",
-      "phrase": "On arrive par le bas, et la Grande Rue monte jusqu’au marché. À Haltevoie, le quartier du contact est une colline. À Sentinelle, c’est le port.",
+      "phrase": "Le groupe arrive par le bas, et la Grande Rue monte jusqu’au marché. À Haltevoie, le quartier du contact est une colline. À Sentinelle, c’est le port.",
       "l": 680,
       "h": 880,
       "joueurs": "autre"
@@ -122,14 +122,14 @@
   "act-ii/courtesy-of-steel": {
     "dehors": {
       "titre": "La sortie de la ruine",
-      "phrase": "On sort par le puits, à droite. Le seul sentier traverse le goulet et repart vers la gauche.",
+      "phrase": "Le groupe sort par le puits, à droite. Le seul sentier traverse le goulet et repart vers la gauche.",
       "l": 680,
       "h": 680,
       "joueurs": "autre"
     },
     "goulet": {
       "titre": "Le goulet",
-      "phrase": "Le groupe arrive par la droite et Cassian lui barre le chemin. On peut s’enfuir par l’éboulis, en bas, ou grimper sur la corniche, en haut.",
+      "phrase": "Le groupe arrive par la droite et Cassian lui barre le chemin. Il peut s’enfuir par l’éboulis, en bas, ou grimper sur la corniche, en haut.",
       "l": 640,
       "h": 680,
       "joueurs": "autre"
@@ -159,7 +159,7 @@
     },
     "auberge": {
       "titre": "La salle de la Lanterne sourde",
-      "phrase": "On entre par la gauche, depuis la place. La petite table est au fond, à côté de la porte de derrière.",
+      "phrase": "Le groupe entre par la gauche, depuis la place. La petite table est au fond, à côté de la porte de derrière.",
       "l": 600,
       "h": 480,
       "joueurs": "autre"
@@ -173,7 +173,7 @@
     },
     "chambre": {
       "titre": "L’étage de l’auberge",
-      "phrase": "On monte par l’escalier et on suit le couloir. La chambre du groupe est au bout, et sa fenêtre donne sur la place.",
+      "phrase": "Le groupe monte par l’escalier et suit le couloir. Sa chambre est au bout, et sa fenêtre donne sur la place.",
       "l": 600,
       "h": 444,
       "joueurs": "autre"
@@ -182,7 +182,7 @@
   "act-ii/the-hollow-brass": {
     "ruine": {
       "titre": "L’Airain creux vu du dessus",
-      "phrase": "On descend par le grand puits, en bas du plan, et on avance vers le haut. Le boyau et la Garde mènent tous les deux à la galerie.",
+      "phrase": "Le groupe descend par le grand puits, en bas du plan, et avance vers le haut. Le boyau et la Garde mènent tous les deux à la galerie.",
       "l": 640,
       "h": 944,
       "joueurs": "aucun"
@@ -210,21 +210,21 @@
     },
     "tambour": {
       "titre": "La vague et les trois marques",
-      "phrase": "La vague est gravée sur le pupitre du tambour. Dessous, on voit les trois portes avec leur marque.",
+      "phrase": "La vague est gravée sur le pupitre du tambour. Dessous, le groupe voit les trois portes avec leur marque.",
       "l": 560,
       "h": 436,
       "joueurs": "autre"
     },
     "veilleur": {
       "titre": "La salle du Veilleur",
-      "phrase": "On entre par la gauche, tout près de l’araignée. Le berger est à l’autre bout, sous l’établi.",
+      "phrase": "Le groupe entre par la gauche, tout près de l’araignée. Le berger est à l’autre bout, sous l’établi.",
       "l": 520,
       "h": 360,
       "joueurs": "meme"
     },
     "garde": {
       "titre": "La Garde",
-      "phrase": "On arrive du carrefour, en bas. Il faut ouvrir la grande porte du fond pour entrer dans la galerie.",
+      "phrase": "Le groupe arrive du carrefour, en bas. Il faut ouvrir la grande porte du fond pour entrer dans la galerie.",
       "l": 520,
       "h": 504,
       "joueurs": "meme"
@@ -238,14 +238,14 @@
     },
     "galerie": {
       "titre": "La galerie du géant",
-      "phrase": "On entre en bas, par le sol ou par la passerelle. Il faut atteindre la petite porte, tout en haut.",
+      "phrase": "Le groupe entre en bas, par le sol ou par la passerelle. Il faut atteindre la petite porte, tout en haut.",
       "l": 584,
       "h": 824,
       "joueurs": "autre"
     },
     "atelier": {
       "titre": "L’atelier du navire",
-      "phrase": "On entre par la petite porte, en bas. Le cristal est contre le mur du fond, derrière le navire.",
+      "phrase": "Le groupe entre par la petite porte, en bas. Le cristal est contre le mur du fond, derrière le navire.",
       "l": 624,
       "h": 784,
       "joueurs": "autre"
@@ -303,7 +303,7 @@
     },
     "corde": {
       "titre": "La réparation",
-      "phrase": "On voit ici le côté droit du navire. Helvion a passé la rambarde pour atteindre la plaque tordue.",
+      "phrase": "Le groupe voit ici le côté droit du navire. Helvion a passé la rambarde pour atteindre la plaque tordue.",
       "l": 520,
       "h": 620,
       "joueurs": "autre"
@@ -312,28 +312,28 @@
   "act-iii/dawn-of-cyrodiil": {
     "cale": {
       "titre": "La cale sous le bastion",
-      "phrase": "On descend par l’escalier, en haut à gauche. Le navire occupe tout le milieu, entre deux échafaudages.",
+      "phrase": "Le groupe descend par l’escalier, en haut à gauche. Le navire occupe tout le milieu, entre deux échafaudages.",
       "l": 560,
       "h": 720,
       "joueurs": "meme"
     },
     "vilverin": {
       "titre": "Vilverin",
-      "phrase": "On arrive par le lac, en bas, et on avance vers le haut. Il faut passer la grille pour atteindre la bride.",
+      "phrase": "Le groupe arrive par le lac, en bas, et avance vers le haut. Il faut passer la grille pour atteindre la bride.",
       "l": 600,
       "h": 880,
       "joueurs": "autre"
     },
     "salle-blanche": {
       "titre": "La salle blanche",
-      "phrase": "On entre par l’arche, en bas. Chaque cristal est relié au coffret par un fil de cuivre.",
+      "phrase": "Le groupe entre par l’arche, en bas. Chaque cristal est relié au coffret par un fil de cuivre.",
       "l": 480,
       "h": 540,
       "joueurs": "meme"
     },
     "bibliotheque": {
       "titre": "La bibliothèque sous la ville",
-      "phrase": "On arrive par l’escalier, en bas, et on passe devant le comptoir. La carte du ciel est tout en haut, dans le meuble.",
+      "phrase": "Le groupe arrive par l’escalier, en bas, et passe devant le comptoir. La carte du ciel est tout en haut, dans le meuble.",
       "l": 560,
       "h": 740,
       "joueurs": "meme"
@@ -363,7 +363,7 @@
     },
     "digue": {
       "titre": "La digue",
-      "phrase": "On arrive en barque par le bassin, ou à pied par les algues. Les pastilles rouges sont les soldats qui servent les balistes.",
+      "phrase": "Le groupe arrive en barque par le bassin, ou à pied par les algues. Les pastilles rouges sont les soldats qui servent les balistes.",
       "l": 520,
       "h": 620,
       "joueurs": "meme"
@@ -386,21 +386,21 @@
     },
     "chapelle": {
       "titre": "La chapelle de Skingrad",
-      "phrase": "Il n’y a qu’une porte, en bas. Le groupe attend dans le noir, derrière les colonnes, et il voit tout ce qui se passe près du tronc.",
+      "phrase": "Il n’y a qu’une porte, en bas. Le groupe attend dans le noir, derrière les colonnes et voit tout ce qui se passe près du tronc.",
       "l": 560,
       "h": 680,
       "joueurs": "autre"
     },
     "bastion": {
       "titre": "Le bastion",
-      "phrase": "On entre par le bas. Il faut traverser la cour pour aller partout, et le navire est caché dessous.",
+      "phrase": "Le groupe entre par le bas. Il faut traverser la cour pour aller partout, et le navire est caché dessous.",
       "l": 680,
       "h": 772,
       "joueurs": "meme"
     },
     "salle": {
       "titre": "La salle commune du bastion",
-      "phrase": "On vient de la cour, en bas. Les deux petites pièces sont côte à côte, à droite.",
+      "phrase": "Le groupe vient de la cour, en bas. Les deux petites pièces sont côte à côte, à droite.",
       "l": 640,
       "h": 520,
       "joueurs": "meme"
@@ -416,21 +416,21 @@
   "act-iii/the-weight-of-thrones": {
     "ville": {
       "titre": "La Cité impériale",
-      "phrase": "On arrive par le pont, à l’ouest. Le palais est au milieu, et le Front de mer est en dehors des remparts.",
+      "phrase": "Le groupe arrive par le pont, à l’ouest. Le palais est au milieu, et le Front de mer est en dehors des remparts.",
       "l": 680,
       "h": 700,
       "joueurs": "meme"
     },
     "quais": {
       "titre": "Le Front de mer",
-      "phrase": "On descend de la ville par l’escalier, à droite. La gargote et les caves donnent sur les quais.",
+      "phrase": "Le groupe descend de la ville par l’escalier, à droite. La gargote et les caves donnent sur les quais.",
       "l": 520,
       "h": 520,
       "joueurs": "meme"
     },
     "palais": {
       "titre": "Le rez-de-chaussée du palais",
-      "phrase": "On entre par la gauche. Au bout du couloir, l’escalier de la tour descend à la salle des Sceaux et monte chez Daro.",
+      "phrase": "Le groupe entre par la gauche. Au bout du couloir, l’escalier de la tour descend à la salle des Sceaux et monte chez Daro.",
       "l": 660,
       "h": 620,
       "joueurs": "autre"
@@ -444,7 +444,7 @@
     },
     "bastion": {
       "titre": "Le bastion",
-      "phrase": "On entre par la grande porte, en bas. La cale occupe tout le dessous de la cour.",
+      "phrase": "Le groupe entre par la grande porte, en bas. La cale occupe tout le dessous de la cour.",
       "l": 680,
       "h": 772,
       "joueurs": "meme"
@@ -460,28 +460,28 @@
     },
     "couloir": {
       "titre": "Le couloir des gardes morts",
-      "phrase": "On entre par la porte, en bas, et on descend vers la grande salle. Les deux gardes marchent entre la première fosse et la deuxième, à côté de la chaîne d’alarme.",
+      "phrase": "Le groupe entre par la porte, en bas, et descend vers la grande salle. Les deux gardes marchent entre la première fosse et la deuxième, à côté de la chaîne d’alarme.",
       "l": 440,
       "h": 660,
       "joueurs": "meme"
     },
     "salle": {
       "titre": "La grande salle de l’observatoire",
-      "phrase": "On arrive par le couloir, en bas. Les marches passent sous l’instrument et s’arrêtent devant la porte ronde.",
+      "phrase": "Le groupe arrive par le couloir, en bas. Les marches passent sous l’instrument et s’arrêtent devant la porte ronde.",
       "l": 640,
       "h": 540,
       "joueurs": "autre"
     },
     "dortoir": {
       "titre": "Le dortoir",
-      "phrase": "On entre à droite, par la porte basse. Jazhira est assise tout au fond, sous la fresque.",
+      "phrase": "Le groupe entre à droite, par la porte basse. Jazhira est assise tout au fond, sous la fresque.",
       "l": 560,
       "h": 424,
       "joueurs": "autre"
     },
     "serre": {
       "titre": "La serre",
-      "phrase": "On entre à gauche, par l’arche. Les cristaux couvrent tous les murs, et les tombes sont au fond.",
+      "phrase": "Le groupe entre à gauche, par l’arche. Les cristaux couvrent tous les murs, et les tombes sont au fond.",
       "l": 560,
       "h": 424,
       "joueurs": "meme"
@@ -490,14 +490,14 @@
   "act-iv/resolution-activation-or-failure": {
     "colonne": {
       "titre": "La salle du Pylône après la bataille",
-      "phrase": "Quand on entre par l’arche, on a devant soi le siège et l’étau, l’un à côté de l’autre. Le fragment brille encore dans son encoche, à droite de la colonne.",
+      "phrase": "Le siège et l’étau se trouvent côte à côte, face à l’arche par laquelle entre le groupe. Le fragment brille encore dans son encoche, à droite de la colonne.",
       "l": 600,
       "h": 676,
       "joueurs": "meme"
     },
     "chemin": {
       "titre": "De la salle du Pylône au navire",
-      "phrase": "C’est le chemin du retour : on remonte le puits, on traverse l’observatoire et on suit le couloir jusqu’à la cendre. Vaelion, Larethil et Jazhira sont placés là où les joueurs les trouvent au début de la nuit.",
+      "phrase": "C’est le chemin du retour : le groupe remonte le puits, traverse l’observatoire et suit le couloir jusqu’à la cendre. Vaelion, Larethil et Jazhira sont placés là où les joueurs les trouvent au début de la nuit.",
       "l": 600,
       "h": 888,
       "joueurs": "meme"
@@ -506,14 +506,14 @@
   "act-iv/the-aetherius-pylon": {
     "puits": {
       "titre": "Le puits vu d’en haut",
-      "phrase": "On entre par la porte ronde, en bas du dessin, et on arrive sur le premier palier. Les deux autres sont plus bas dans le puits. On saute de l’un à l’autre jusqu’à l’arche.",
+      "phrase": "Le groupe entre par la porte ronde, en bas du dessin, et arrive sur le premier palier. Les deux autres sont plus bas dans le puits. Il saute de l’un à l’autre jusqu’à l’arche.",
       "l": 600,
       "h": 728,
       "joueurs": "meme"
     },
     "salle": {
       "titre": "La salle du Pylône",
-      "phrase": "On entre par l’arche, en bas du dessin. On pousse les anneaux tout autour de la colonne, et on place le fragment dans l’encoche, à droite.",
+      "phrase": "Le groupe entre par l’arche, en bas du dessin. Il pousse les anneaux tout autour de la colonne et place le fragment dans l’encoche, à droite.",
       "l": 640,
       "h": 696,
       "joueurs": "meme"

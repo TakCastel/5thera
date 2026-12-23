@@ -10,52 +10,52 @@
     "act": "I",
     "location": "Fort Breakstone, the captain’s office"
   },
-  "summary": "Varo is on his knees in front of his stove, in a nightshirt under his cuirass, burning his files. He commands Fort Breakstone, the mountain prison where the characters are locked up. His thirty soldiers have been waiting four months for their pay, and High Elves are killing them in the courtyard right now.\n\nHe can guess the reason for the attack. He had been ordered to hide a prisoner, Ammar al-Rihad, and to ask no questions. In scenario 1, when the characters push open his door, he needs someone to blame, and there they are.",
-  "appearance": "Tall and heavy, well past fifty, he has eyes red from the smoke. The alarm got him out of bed, and he has buckled one strap out of two.",
-  "voix": "He bellows, hears himself bellow, and goes on in a low voice. “Out! No. Stay, and push that cabinet against the door. Who are you?”",
+  "summary": "Captain Rorik Varo commands Fort Breakstone, the mountain prison where the characters are being held when the campaign begins. He has thirty soldiers, who have gone unpaid for four months, and had been ordered to hide a prisoner, Ammar al-Rihad, without asking questions.\n\nIn scenario 1, the High Elves attack the fort, and Varo guesses why. The characters find him in his office, burning his records. At first he suspects them of helping the attackers get in. Depending on how they behave, he becomes a temporary ally or sends his men after them.",
+  "appearance": "Varo is a tall, heavy Imperial past fifty. The alarm dragged him out of bed, and he wears a badly strapped cuirass over his nightshirt. His eyes are red from the smoke.",
+  "voix": "Varo shouts, realizes it, and continues in a low voice. Fear makes him give contradictory orders. “Out! No. Stay, and push that cabinet in front of the door.”",
   "personality": [
-    "Practical",
+    "Pragmatic",
     "Brutal when he is afraid",
-    "Honest, if given the time"
+    "Honest if given time to think"
   ],
   "goals": [
-    "Saving as many soldiers as he can is the one clear thought he has.",
-    "He insists on knowing who Ammar was and why his fort is dying for it.",
-    "The army will hold him to account. If he doesn’t believe the characters, he will accuse them of opening the gates to the High Elves."
+    "Above all, Varo wants to save as many of his soldiers as possible.",
+    "He is trying to find out who Ammar was and why his fort has been attacked.",
+    "He will have to answer to the army. If he doesn’t believe the characters, he accuses them of opening the fort to the High Elves."
   ],
   "secrets": [
-    "On his table is a letter that has escaped the fire. In it Councilor Daro, a powerful man in the capital, orders him to hide Ammar there. It proves that the Empire knew, and that Varo was only obeying.",
-    "He has been refused reinforcements four times, and he has kept the news to himself."
+    "One letter has escaped the flames. In it, Councilor Daro, an influential man in the capital, orders Varo to hide Ammar. It proves that the Empire knew about the affair and that Varo was only following orders.",
+    "He was refused reinforcements four times and has kept this from his men."
   ],
   "useInPlay": [
-    "His office is in the south tower, which collapses on the fourth segment of the fort’s clock. After that, his scene is lost.",
-    "A DC 12 Speech roll convinces him they are innocent, with +2 if they show him the seal on “the dossier,” the papers the High Elves are after. He then entrusts them with the letter, covers their escape with his archers, and forbids his soldiers to go after them.",
-    "If the roll fails, if they steal from him, or if they never go to see him, four of his men chase them in scenario 2."
+    "His office is in the south tower, which collapses when the fort clock reaches 4 segments. After that, the characters can no longer meet him.",
+    "A character can convince him that they are innocent by succeeding on a DC 12 Speech roll, with a +2 bonus for showing him the seal on the dossier, the documents the High Elves are looking for. Varo then entrusts the letter to the party, covers their escape with his archers, and forbids his soldiers to pursue them.",
+    "If the roll fails, if the characters rob him, or if they never meet him, four of his men pursue them in scenario 2."
   ],
   "hooks": [
-    "The letter comes back into play in scenario 8. In exchange for it, Daro agrees to an alliance without a roll. For Legate Serena, a general who was kept out of the affair, it is a good reason to help them, and it gives the party +2.",
-    "In scenario 8, Varo is in prison for losing his fort. If someone tells Serena the truth about the attack, he is free that same evening."
+    "The letter can be used in scenario 8. In exchange for it, Daro agrees to ally with the party without a roll. Shown to Legate Serena, a general from whom the affair was concealed, it gives a +2 bonus.",
+    "In scenario 8, Varo is in prison for the loss of his fort. If the characters tell Serena the truth about the attack, he is released that same evening."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
-      "relation": "she is attacking his fort",
-      "note": "His sentries were dead before the alarm was raised. He doesn’t know this officer’s name yet."
+      "relation": "the officer attacking his fort",
+      "note": "His sentries were killed before they could raise the alarm. He doesn’t yet know Larethil’s name."
     },
     {
       "slug": "ammar-al-rihad",
-      "relation": "he is holding him prisoner",
-      "note": "On orders, no register mentions this inmate."
+      "relation": "his prisoner",
+      "note": "In accordance with his orders, this inmate appears in no register."
     },
     {
       "slug": "sergeant-dalia-cassia",
-      "relation": "she is under his command",
-      "note": "The fort is still standing thanks to her. He has never told her so."
+      "relation": "his subordinate",
+      "note": "She is the one who keeps the fort running, but he has never told her so."
     },
     {
       "slug": "warden-brolin",
-      "relation": "he is under his command",
-      "note": "Everyone knows that this jailer takes money from the prisoners. Varo has no one else."
+      "relation": "his subordinate",
+      "note": "Varo knows that this jailer takes money from the prisoners, but he has no one to replace him."
     }
   ],
   "tags": [

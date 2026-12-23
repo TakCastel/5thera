@@ -55,15 +55,15 @@ type StepId = (typeof STEPS)[number]['id']
 function getProblem(step: StepId, pc: PlayerCharacter): string | null {
   switch (step) {
     case 'name':
-      return pc.name.trim() ? null : 'Give your character a name to continue.'
+      return pc.name.trim() ? null : 'Enter a name for your character to continue.'
     case 'race':
-      return getSubRacesForRace(pc.raceId).length > 0 && !pc.subRaceId ? 'Choose a lineage as well to continue.' : null
+      return getSubRacesForRace(pc.raceId).length > 0 && !pc.subRaceId ? 'Choose a lineage to continue.' : null
     case 'majors':
       return missing(3 - pc.primarySkills.length, 'major')
     case 'minors':
       return missing(3 - pc.secondarySkills.length, 'minor')
     case 'story':
-      return pc.background.trim() ? null : 'Tell how your character was arrested, or use the suggested story.'
+      return pc.background.trim() ? null : 'Describe your character’s arrest or use the suggested story.'
     default:
       return null
   }
@@ -148,7 +148,7 @@ export function CharacterCreationWizard() {
     <div className="creation">
       <header className="creation-header">
         <Link href="/">Back to home</Link>
-        <h1>Create a character</h1>
+        <h1>Create a Character</h1>
         <button type="button" onClick={() => confirmRef.current?.showModal()}>
           New character
         </button>
@@ -202,8 +202,8 @@ export function CharacterCreationWizard() {
       <dialog ref={confirmRef} className="creation-dialog" aria-labelledby="creation-dialog-title">
         <h2 id="creation-dialog-title">Start over with a new character?</h2>
         <p>
-          {pc.name.trim() ? `${pc.name.trim()}’s sheet` : 'The current sheet'} will be erased for good. To keep it,
-          print it or download it first at the last step.
+          {pc.name.trim() ? `The sheet for ${pc.name.trim()}` : 'The current sheet'} will be permanently erased. To
+          keep it, print it or download it first from the last step.
         </p>
         <div>
           <Button type="button" variant="secondary" onClick={() => confirmRef.current?.close()}>
@@ -230,17 +230,16 @@ function StepIntro({ title, children }: { title: string; children: React.ReactNo
 function StepName({ pc, update }: StepProps) {
   return (
     <div className="creation-narrow">
-      <StepIntro title="Your character’s name">
-        When the story begins, your character is locked up in Fort Breakstone, a prison lost in the mountains. On the
-        evening they arrived, a guard opened a big register, dipped his quill, and asked for a name. What did your
-        character answer? Start there, and you’ll discover the rest step by step. It takes about fifteen minutes. You
-        can go back at any time.
+      <StepIntro title="Your Character’s Name">
+        At the start of the campaign, your character is being held at Fort Breakstone, an Imperial fortress isolated in
+        the mountains. The following steps determine your character’s people, skills, story, and belongings. The process
+        takes about fifteen minutes, and you can return to an earlier step at any time. Begin by choosing a name.
       </StepIntro>
       <Field label="Character name">
         <Input value={pc.name} maxLength={60} onChange={(e) => update({ name: e.target.value })} autoComplete="off" />
       </Field>
       <fieldset className="ui-field">
-        <legend className="ui-field-label">When we talk about your character, we’ll say</legend>
+        <legend className="ui-field-label">Pronoun used for your character</legend>
         <div className="creation-choices">
           {PRONOUNS.map((p) => (
             <ChoiceButton key={p.id} selected={pc.pronoun === p.id} onClick={() => update({ pronoun: p.id })}>
@@ -264,12 +263,11 @@ function StepRace({ pc, update }: StepProps) {
 
   return (
     <>
-      <StepIntro title="Your character’s people">
-        The story takes place in Tamriel, a continent where humans, elves, cat-folk, and lizard-folk brush past one
-        another in the same markets, with very old wars between them. Your character’s people determines their
-        homeland, their reputation with everyone else, and their trait, a small advantage in the game. Some peoples
-        have several lineages, meaning different families or regions: choose yours. The bottom of the list is for very
-        rare peoples, and you need to talk to your GM, the game master, before choosing one.
+      <StepIntro title="Your Character’s People">
+        The campaign takes place in Tamriel, a continent shared by humans, elves, and peoples who resemble cats or
+        lizards. Your character’s people determines their origin, their reputation among others, and their trait, an
+        advantage that can be used during play. Some peoples are divided into lineages, from which you must choose. The
+        peoples at the end of the list are very rare and require the approval of the GM, the game master.
       </StepIntro>
       <div className="creation-race">
         <div className="md:hidden">
@@ -324,10 +322,10 @@ function StepRace({ pc, update }: StepProps) {
               <h4 className="creation-section-label">Trait: {race.trait.name}</h4>
               <p>{race.trait.rule}</p>
               <p className="ui-field-help mt-3">
-                A roll means throwing a twenty-sided die when your character could fail. You add their level in the
-                skill being used, from 0 to 4 at the start of the game. So +4 is a big advantage, and a reroll gives
-                you a second chance. A session is one evening of play, and a scene is one moment in the story. Health
-                is your character’s hit points.
+                A roll is made with a twenty-sided die when the outcome of an action is uncertain. You add your level in the
+                skill being used, which is between 0 and 4 at the start of the campaign. Rerolling means rolling the die a
+                second time. A session is one evening of play, and a scene is one moment in the story. Health represents
+                your character’s hit points.
               </p>
             </div>
             <p>{race.lore}</p>
@@ -352,14 +350,14 @@ function StepSkills({ kind, pc, update }: StepProps & { kind: 'majors' | 'minors
 
   return (
     <>
-      <StepIntro title={isMajors ? 'Your three major skills' : 'Your three minor skills'}>
+      <StepIntro title={isMajors ? 'Your Three Major Skills' : 'Your Three Minor Skills'}>
         {isMajors
-          ? 'Jumping from one roof to another, lying to an officer, closing a wound: for every difficult action, you roll the twenty-sided die, the d20, and add a skill level. Choose your character’s three specialties here. They will have +4 in each. Take at least one for fighting, such as Melee Combat, Archery, or Destruction.'
-          : 'Your character has picked up other things along the way. Choose three more skills, and they will have +2 in each. If they don’t have Defense or Athletics yet, take one of the two, because those are the skills for avoiding blows. The last nine will stay at 0. Your character can still try them, except for the five schools of magic: at 0, their spells are off limits.'}
+          ? 'For each difficult action, you roll a twenty-sided die, the d20, and add your level in the corresponding skill. The three major skills are your character’s specialties and give them +4 each. Choose at least one attack skill, such as Melee Combat, Archery, or Destruction.'
+          : 'The three minor skills round out your character’s training and give them +2 each. If your character does not yet have Defense or Athletics, choose one of the two, because these skills are used to avoid blows. The nine remaining skills stay at 0. Your character can still use them, with the exception of the five schools of magic, whose spells are then unavailable.'}
       </StepIntro>
       <p className="creation-count" role="status">
         <b>{chosen.length} of 3</b>
-        {full ? '. To swap one, uncheck it first.' : null}
+        {full ? '. To change your selection, first uncheck a skill.' : null}
       </p>
 
       {cls ? (
@@ -368,7 +366,7 @@ function StepSkills({ kind, pc, update }: StepProps & { kind: 'majors' | 'minors
           <p className="mb-3">{cls.description}</p>
           <Field
             label="Change the class name"
-            help="The class is your character’s profession, worked out from their six skills. If the name doesn’t fit, write your own here."
+            help="The class sums up your character’s profession, based on their six skills. You can replace this name with one of your own."
           >
             <Input
               value={pc.customClassName}
@@ -417,8 +415,8 @@ function StaleStory({ pc, onReplace }: { pc: PlayerCharacter; onReplace: () => v
   return (
     <div className="creation-warning" role="alert">
       <p>
-        Your character has changed since this story was written.{' '}
-        {edited ? 'A new story is ready, but it will erase your own text.' : 'The text no longer matches your choices.'}
+        The choices used to write this story have changed.{' '}
+        {edited ? 'A new story is available, but it will replace the text you have written.' : 'A new story is available.'}
       </p>
       <Button type="button" variant="secondary" onClick={onReplace}>
         Use the new story
@@ -436,21 +434,21 @@ function StepStory({ pc, update }: StepProps) {
   const suggestion = generateStory(pc)
   return (
     <div className="creation-narrow">
-      <StepIntro title="Why your character is in prison">
-        Fort Breakstone guards a forgotten pass between Cyrodiil, the province at the center of the Empire, and
-        Hammerfell, the land of the Redguards. The Empire sends its inconvenient prisoners there, and your character
-        is one of them. In a few sentences, tell where they come from and how they were arrested. They may be guilty,
-        or the real culprit may be sleeping soundly at home. You can tell the other players, or wait for them to ask.
+      <StepIntro title="Why Your Character Is in Prison">
+        Fort Breakstone guards a pass between Cyrodiil, the central province of the Empire, and Hammerfell, the land of
+        the Redguards. The Empire uses it to hold prisoners it wants to be rid of quietly. In a few sentences, describe
+        your character’s origin and the circumstances of their arrest. They may be guilty or innocent, and it is up to
+        you whether to reveal the truth to the other players.
       </StepIntro>
 
       <StaleStory pc={pc} onReplace={() => update(freshStory(pc))} />
 
-      <Field label="Their story">
+      <Field label="Your character’s story">
         <Textarea rows={10} value={pc.background} onChange={(e) => update({ background: e.target.value })} />
       </Field>
       {pc.background.trim() ? null : (
         <div className="creation-panel mb-8">
-          <h3 className="creation-section-label">A ready-made story, based on your choices</h3>
+          <h3 className="creation-section-label">Suggested story based on your choices</h3>
           <p className="mb-4 whitespace-pre-line">{suggestion}</p>
           <Button type="button" variant="secondary" onClick={() => update(freshStory(pc))}>
             Use this story
@@ -458,7 +456,7 @@ function StepStory({ pc, update }: StepProps) {
         </div>
       )}
 
-      <Field label="Lore" help="This is your character’s field of expertise, learned on the job, from family, or from bad company. It adds +4 to rolls on that subject. Choose from the list or make up your own. The Dwemer, at the top of the list, are a vanished people who built machines.">
+      <Field label="Lore" help="Lore is a field that your character knows particularly well through their profession, their family, or their travels. It gives +4 on rolls related to that subject. Choose a field from the list or invent your own. The Dwemer, who appear in the list, are a vanished people who built machines.">
         <Input
           list="creation-savoirs"
           value={pc.savoir}
@@ -472,7 +470,7 @@ function StepStory({ pc, update }: StepProps) {
           <option key={s} value={s} />
         ))}
       </datalist>
-      <Field label="Goal" help="If the cell door opened tonight, where would your character go first?">
+      <Field label="Goal" help="What your character wants to accomplish once free.">
         <Input
           value={pc.goal}
           maxLength={200}
@@ -480,7 +478,7 @@ function StepStory({ pc, update }: StepProps) {
           onChange={(e) => update({ goal: e.target.value })}
         />
       </Field>
-      <Field label="Fear" help="What keeps your character awake at night? The GM will read this line and may use it during the game.">
+      <Field label="Fear" help="What your character dreads most. The GM may make use of it during play.">
         <Input
           value={pc.fear}
           maxLength={200}
@@ -488,7 +486,7 @@ function StepStory({ pc, update }: StepProps) {
           onChange={(e) => update({ fear: e.target.value })}
         />
       </Field>
-      <Field label="Bond with another player character" help="In a prison, people talk through the walls, and your character may already know someone in the group. Work it out with the other player, or leave this line blank for now.">
+      <Field label="Bond with another player character" help="Your character may already know another member of the group, whom they met at the fort or before their arrest. Decide this with the player concerned, or leave this line blank.">
         <Input
           value={pc.bond}
           maxLength={200}
@@ -508,12 +506,11 @@ function StepGear({ pc, update }: StepProps) {
 
   return (
     <div className="creation-narrow">
-      <StepIntro title="Your confiscated belongings">
-        Your character starts the story with empty pockets. On the evening they arrived, the guards made them lay
-        their weapon, a useful item, and a keepsake on a table, and took it all away. Those belongings are still
-        somewhere in the fort, and your character can try to get them back. List them here. If your character wore
-        armor or carried a shield, write it down with the useful item. Light armor takes 1 damage off every hit. Heavy
-        armor takes off 2, but it’s noisy and you can’t dodge in it.
+      <StepIntro title="Your Confiscated Belongings">
+        On arrival at the fort, your character had to hand over a weapon, a useful item, and a keepsake to the guards.
+        These belongings are stored in the building, and there will be an opportunity to recover them during the first
+        scenario. If your character wore armor or carried a shield, list it with the useful item. Light armor reduces
+        the damage from each hit by 1. Heavy armor reduces it by 2, but it is noisy and makes dodging impossible.
       </StepIntro>
       <Field label="A weapon">
         <Input
@@ -544,7 +541,7 @@ function StepGear({ pc, update }: StepProps) {
           onChange={(e) => set({ item: e.target.value })}
         />
       </Field>
-      <Field label="A keepsake" help="Something worthless that your character would take risks for.">
+      <Field label="A keepsake" help="An object with no market value to which your character is attached.">
         <Input
           value={confiscated.keepsake}
           maxLength={100}
@@ -553,7 +550,7 @@ function StepGear({ pc, update }: StepProps) {
         />
       </Field>
       <Button type="button" variant="secondary" onClick={() => update({ confiscated: example })}>
-        Fill in with the examples
+        Use the examples
       </Button>
     </div>
   )
@@ -635,10 +632,9 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
   return (
     <>
       <div className="creation-sheet-head">
-        <StepIntro title="Your character sheet">
-          Your character is ready and waiting behind bars for the game to begin. Print the sheet or download it, and
-          bring it to the first session. It also stays saved in this browser, on this device, so you can come back and change
-          it between sessions.
+        <StepIntro title="Your Character Sheet">
+          Your character is ready. Print the sheet or download it so that you can bring it to the first session. It also
+          remains saved in this browser, on this device, and you can edit it between sessions.
         </StepIntro>
         <div className="creation-choices">
           <Button type="button" onClick={handlePrint}>
@@ -649,15 +645,15 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
           </Button>
         </div>
         {exportError ? (
-          <p role="alert">The image couldn’t be created. Click “Print” instead, then choose “Save as PDF.”</p>
+          <p role="alert">The image could not be created. Click “Print,” then choose “Save as PDF.”</p>
         ) : null}
       </div>
 
       {isStoryStale(pc) ? (
         <div className="creation-warning" role="alert">
-          <p>Your character has changed, and their story no longer matches your choices.</p>
+          <p>Your character’s story no longer matches your choices.</p>
           <Button type="button" variant="secondary" onClick={goToStory}>
-            Review their story
+            Review the story
           </Button>
         </div>
       ) : null}
@@ -665,7 +661,7 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
       <div className="creation-sheet">
         <div className="creation-editor">
           <details open>
-            <summary>During the game</summary>
+            <summary>During Play</summary>
             <Stepper
               label="Health"
               value={Math.min(pc.health ?? maxHealth, maxHealth)}
@@ -697,10 +693,10 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
           </details>
 
           <details>
-            <summary>Equipment worn</summary>
+            <summary>Equipment Worn</summary>
             <p className="ui-field-help mb-3">
-              At the start of the story, leave these lines blank, because your belongings have been confiscated. Fill
-              them in as soon as your character gets hold of a weapon or armor.
+              Leave these lines blank at the start of the campaign, because your character’s belongings have been
+              confiscated. Fill them in when your character recovers a weapon or armor.
             </p>
             {EQUIPMENT_SLOTS.map((slot) => (
               <Field key={slot.id} label={slot.name}>
@@ -757,8 +753,8 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
           <details>
             <summary>Spells</summary>
             <p className="ui-field-help mb-3">
-              Your character knows all the minor and major spells of any school where they have at least +1. Just
-              write down your favorites, or your own inventions.
+              Your character knows all the minor and major spells of every school in which they have at least +1. Use this
+              space for the spells they cast most often and for any spells you have invented.
             </p>
             {pc.spells.map((spell, i) => (
               <div key={i} className="creation-row">
@@ -786,10 +782,9 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
           <details>
             <summary>Advancement</summary>
             <p className="ui-field-help mb-3">
-              Your character improves with experience. At the end of each scenario, add +1 to a skill that made the
-              difference that evening, or to your field of Lore. The campaign has four acts, and the end of each act
-              gives you another +1 in a skill. The maximum rises with the acts: 5 during Act I, 6 during Act II, 8
-              during Act III, and 10 during Act IV.
+              At the end of each scenario, your character gains +1 in a skill that proved decisive during the session, or
+              in their field of Lore. The campaign has four acts, and the end of each one grants an additional +1 in a
+              skill. The maximum is 5 during Act I, 6 during Act II, 8 during Act III, and 10 during Act IV.
             </p>
             {SKILLS.map((s) => {
               const gained = pc.progress[s.id] ?? 0

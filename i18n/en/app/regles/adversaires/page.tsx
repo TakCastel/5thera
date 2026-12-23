@@ -9,14 +9,14 @@ import { RuleBox } from '@/components/RuleBox'
 export const metadata = { title: 'Bestiary and Adversaries' }
 
 const MORTELS: readonly Adversaire[] = [
-  { nom: 'Guard or bandit', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Runs away or surrenders after losing half its Health.' },
+  { nom: 'Guard or bandit', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Flees or surrenders after losing half their Health.' },
   {
     nom: 'Veteran, Thalmor soldier, archer',
     sante: 12,
     garde: 12,
     attaque: 13,
     degats: '1d8',
-    note: 'Targets whoever is carrying the object it was sent for.'
+    note: 'Attacks the bearer of the coveted item first.'
   },
   {
     nom: 'Battlemage',
@@ -24,7 +24,7 @@ const MORTELS: readonly Adversaire[] = [
     garde: 13,
     attaque: 14,
     degats: '1d10',
-    note: 'Stays far away and hides allies in smoke.'
+    note: 'Stays at a distance and conceals allies in smoke.'
   },
   { nom: 'Officer', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: '2 attacks per round.' }
 ]
@@ -37,19 +37,19 @@ const MACHINES: readonly Adversaire[] = [
     garde: 13,
     attaque: 16,
     degats: '2d6',
-    note: 'Armor 2. Loses a turn if someone cuts its steam pipe.'
+    note: 'Armor 2. Loses a turn if its steam pipe is cut.'
   }
 ]
 
 const SURNATURELS: readonly Adversaire[] = [
-  { nom: 'Tomb Guardian', sante: 14, garde: 12, attaque: 14, degats: '1d8', note: 'Restoration spells hurt it. They deal their usual amount as damage, plus 1d6.' },
+  { nom: 'Tomb Guardian', sante: 14, garde: 12, attaque: 14, degats: '1d8', note: 'Restoration spells deal it the usual damage for their tier, plus 1d6.' },
   {
     nom: 'Swarm of Imps',
     sante: 8,
     garde: 12,
     attaque: 12,
     degats: '1d4',
-    note: 'If nobody stops it, it gnaws at the party’s shelter instead of attacking the characters.'
+    note: 'If nothing stops it, gnaws at the party’s shelter rather than attacking the characters.'
   },
   { nom: 'Dremora Kynreeve', sante: 40, garde: 15, attaque: 16, degats: '1d10', note: '2 attacks per round, armor 1.' }
 ]
@@ -66,166 +66,176 @@ export default function Page() {
 
       <BookSection>
         <p>
-          On the roads of Tamriel, the people who attack you are mostly just hungry. Under the mountains, machines still guard the halls of a vanished people, and in some tombs a dead man stands waiting with an axe in his hand. Here is who they are, what they want, and how they fight.
+          This chapter describes the adversaries of the campaign: the soldiers and bandits who travel the roads of Tamriel, the machines that guard underground ruins, the dead who are bound to their tombs, and the demons that come from another world. Each entry explains what the creature is, how it behaves, and how it fights. The end of the chapter explains how to build a fight and create new adversaries.
         </p>
         <p>
-          Use them as they are, for the campaign or for fights of your own. If you’re new to this, start with the <Link href="/regles/combat">Combat and Wounds</Link> page, which walks you through an entire fight.
+          You can use these adversaries as they are in your own scenarios. The combat rules, along with a complete example, are in <Link href="/regles/combat">Combat and Wounds</Link>.
         </p>
       </BookSection>
 
-      <BookSection title="How to read an enemy’s numbers">
+      <BookSection title="Reading an Adversary’s Statistics">
         <p>
-          The players roll the twenty-sided die to attack and to defend themselves. You roll only damage, and four numbers are all you need.
+          The players roll the twenty-sided die to attack and to defend, and you roll only the damage dealt by adversaries. Four values are therefore enough to describe each one.
         </p>
         <ul>
-          <li><strong>Health</strong>: how much damage it can take. At 0, it’s out of the fight.</li>
-          <li><strong>Guard</strong>: the total needed to hit it.</li>
-          <li><strong>Attack</strong>: the total needed to avoid its blows.</li>
-          <li><strong>Damage</strong>: the dice you roll when it hits.</li>
+          <li><strong>Health.</strong> The damage the adversary can take. At 0, they are out of the fight.</li>
+          <li><strong>Guard.</strong> The difficulty class (DC), meaning the total needed, to hit the adversary.</li>
+          <li><strong>Attack.</strong> The DC to avoid the adversary’s blows.</li>
+          <li><strong>Damage.</strong> The dice you roll when the adversary hits.</li>
         </ul>
         <p>
-          A bandit has a Guard of 11 and an Attack of 11. You tell the player, “He jumps down from the wagon with a hatchet in his hand. Give me an 11 or better to avoid it.” The player gets 8. You roll 1d6, you get 4, and their character loses 4 Health.
+          The word <strong>armor</strong> is followed by the amount subtracted from the damage of each blow taken. A blow that hits always deals at least 1 damage. An adversary with <strong>2 attacks per round</strong> can strike two different characters or the same one twice.
+        </p>
+        <RuleBox label="Example" title="A Bandit’s Attack">
+          <p>
+            A bandit, whose Attack is 11, strikes at Dro’zhan. The player gets a total of 8, and the blow hits. You roll 1d6 and get a 4. Dro’zhan loses 4 Health, minus the reduction for his armor if he is wearing any.
+          </p>
+        </RuleBox>
+        <BookHeading>Choosing a Target</BookHeading>
+        <p>
+          Adversaries act according to their goals. A thief goes for the loot, and a guard goes after the character who is running away. An adversary with no particular goal attacks the nearest character. Adversaries never strike a character who is down, meaning one reduced to 0 Health.
         </p>
         <p>
-          “Armor 2” takes 2 damage off every hit, but never brings it below 1. A sword that deals 5 therefore removes only 3 Health. “2 attacks per round” means the enemy can strike two characters, or the same one twice.
+          Adversaries move the same way characters do. If their target is near, they reach it and strike in the same round. If it is far, they spend their whole turn reaching it. Archers and mages can attack without having to move.
         </p>
-        <BookHeading>Who it attacks</BookHeading>
+        <BookHeading>Deceiving an Adversary</BookHeading>
         <p>
-          Think about what it wants. A thief goes for the bag, a guard for whoever is running away. If nothing better comes to mind, it picks the closest character, and it never strikes a character who is down.
-        </p>
-        <p>
-          Enemies move the way players do: when the target is near, they run up and strike in the same turn, and when it’s far, they spend their turn running. Archers and mages don’t need to move.
-        </p>
-        <BookHeading>When the players want to fool it</BookHeading>
-        <p>
-          “We’re here to relieve the guard,” announces one of the players, whose character is wearing a helmet too big for her. To tell a lie or sneak past, the DC is 10 + the enemy’s skill. If the scenario doesn’t give one, use these:
+          When a character tries to lie to an adversary or slip past unseen, the DC is equal to 10 plus the adversary’s bonus in the skill they use to resist. If the scenario doesn’t specify this bonus, use the following values.
         </p>
         <ul>
-          <li>+1 for a guard;</li>
-          <li>+2 for a veteran;</li>
-          <li>+3 for a battlemage;</li>
+          <li>+1 for a guard.</li>
+          <li>+2 for a veteran.</li>
+          <li>+3 for a battlemage.</li>
           <li>+4 for an officer.</li>
         </ul>
         <p>
-          So she needs an 11 in Speech to convince the guard, and a 14 if the officer happens to come by.
+          A character in disguise who claims to be there to relieve the guard must therefore succeed on a DC 11 Speech roll against a guard, or DC 14 against an officer.
         </p>
       </BookSection>
 
-      <Adversaires titre="Soldiers and bandits" liste={MORTELS} />
+      <Adversaires titre="Soldiers and Bandits" liste={MORTELS} />
       <BookSection>
-        <BookHeading>Guard or bandit</BookHeading>
+        <BookHeading>Guard or Bandit</BookHeading>
         <p>
-          He took up a spear because the harvest was bad, or because his cousin got him the job. He’s badly paid, his feet are cold, and he has no wish to die. He yells when he attacks, to give himself courage and to call his friends.
+          These fighters took up arms out of necessity, after a bad harvest or on a relative’s recommendation. Poorly paid and barely trained, they have no intention of dying for their wages or their loot.
         </p>
         <p>
-          At half his Health, he runs. If someone blocks his way, he throws down his weapon, and if they spare his life, he tells them everything. “The chest, I know where it is! I’m the one who carried it!” Use him to give the players whatever piece of information they’re missing.
+          They shout as they attack, as much to give themselves courage as to alert their comrades. A guard or bandit who has lost half their Health flees. If there is no way out, they throw down their weapon and reveal what they know in exchange for their life. Use this opportunity to give the players a piece of information they are missing.
         </p>
-        <BookHeading>Veteran, Thalmor soldier, or archer</BookHeading>
+
+        <BookHeading>Veteran, Thalmor Soldier, or Archer</BookHeading>
         <p>
-          This one has been to war, and he keeps quiet. He watches the party, then goes for whoever is carrying the object his superiors want. Failing that, he attacks the most encumbered character, such as someone carrying a wounded friend.
-        </p>
-        <p>
-          Your players will often run into soldiers of the Thalmor, the faction that rules the High Elves and the great enemy of the campaign. They fight in pairs. While one attacks from the front, the other circles around behind. Tell the players it’s happening, so they can react: “The one on the left steps back without taking his eyes off you. And the other one, you can’t see him anymore.”
+          A veteran has already been to war and fights silently and methodically. The most common are the soldiers of the Thalmor, the faction that rules the High Elves and opposes the characters throughout the campaign.
         </p>
         <p>
-          When their officer gives the order, they withdraw in good order and take their wounded with them. They will be back, and there will be more of them.
+          A veteran first observes the party, then attacks whoever is carrying the item that their superiors covet. If there is no such item, they choose the most encumbered character, such as one who is carrying an injured person.
         </p>
+        <p>
+          Thalmor soldiers fight in pairs: one attacks from the front while the other circles around the target. Describe this maneuver before it is complete so that the players can react. On their officer’s orders, the soldiers withdraw with their injured and return in greater numbers.
+        </p>
+
         <BookHeading>Battlemage</BookHeading>
         <p>
-          An army pays him a fortune, and he lets other people do the fighting in front of him. He usually spends his first turn getting in the party’s way. He blinds the archer, fills a hallway with smoke, or raises a wall of ice in front of the warrior, then casts his spells from a distance.
+          Battlemages are specialists whom armies recruit at great expense. They stand behind the other combatants and rely on them for protection.
         </p>
         <p>
-          Close combat terrifies him. As soon as a character gets beside him, he wastes his turn breaking away. Show that fear from the start by having him back up every time the players take a step, and they’ll know what to do.
+          A battlemage usually spends the first round hindering the party. They blind an archer with a flash of light, fill a corridor with smoke, or raise a wall of ice in front of a warrior. They then attack from a distance with spells.
         </p>
+        <p>
+          Battlemages dread close combat. As soon as a character becomes adjacent to one, the battlemage loses a turn getting clear. Have them back away whenever the characters advance, so that the players discover this weakness.
+        </p>
+
         <BookHeading>Officer</BookHeading>
         <p>
-          The officer is in command, and the guards won’t run while their officer is still standing. Officers come for one specific thing and leave as soon as they have it. The Calm spell makes them lower their weapon for only one round. The campaign has two of them, with the same numbers and opposite personalities.
+          An officer leads troops in combat, and their guards don’t flee as long as the officer is standing. An officer pursues a specific goal and withdraws as soon as it is achieved. The Calm spell makes them lower their weapon for only one round. The campaign features two officers with identical statistics and opposite temperaments.
         </p>
         <p>
-          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> is a mercenary captain. In scenario 7, the High Elves pay him to rob the party as they come out of a ruin. He wants to bring all his people home alive, so he bargains for a long time. If that fails, he says “Pity” and draws his sword. At half his Health, he puts it down and asks to leave with his company.
+          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>, a mercenary captain, is hired by the High Elves to rob the party as it leaves a ruin in scenario 7. He is determined to bring all his men back alive and negotiates at length before drawing his sword. If he loses half his Health, he lays down his weapon and asks to withdraw with his men.
         </p>
         <p>
-          <Pnj slug="justiciar-larethil">Larethil</Pnj> is a Thalmor Justiciar, an officer whose job is to eliminate witnesses. She hunts the party from scenario 1 onward. She is courteous to everyone and never raises her voice. “Step back, if you please.” She keeps coming while her soldiers fall.
+          <Pnj slug="justiciar-larethil">Larethil</Pnj> is a Thalmor Justiciar whose task is to eliminate inconvenient witnesses. She pursues the party from scenario 1 onward. She addresses everyone formally, never raises her voice, and keeps advancing as her soldiers fall around her.
         </p>
       </BookSection>
 
-      <Adversaires titre="Dwemer machines" liste={MACHINES} />
+      <Adversaires titre="Dwemer Machines" liste={MACHINES} />
       <BookSection>
         <p>
-          The Dwemer, a people of inventors also called the Dwarves, all vanished on the same day thousands of years ago, and nobody really knows why. In their underground cities, the lamps are still lit and steam still runs through the pipes. Their machines are still working too, and they attack visitors.
+          The Dwemer were a people of inventors who lived in underground cities. They all vanished on the same day, thousands of years ago, for a reason that almost no one knows. Their lamps still burn, steam still flows through their pipes, and their machines still attack intruders.
         </p>
         <BookHeading>Spider or Sphere</BookHeading>
         <p>
-          The Spider is as big as a dog, and you hear its metal legs on the stone before you see it. The Sphere comes rolling in, then unfolds in front of you, with a blade for an arm. Some patrol their room, always along the same path. Others sleep until a noise, a source of heat, or a loose floor slab wakes them.
+          The Dwarven Spider is a machine the size of a dog, whose metal legs clatter on stone. The Sphere rolls from place to place, then unfolds in front of its target to reveal an arm fitted with a blade.
         </p>
         <p>
-          Patient players can avoid them. They only have to watch one full patrol, then slip past behind the machine.
+          Some of them patrol their room, always along the same route. Others remain inert until they are activated by a noise, a source of heat, or a loose floor slab. Patient characters can avoid them by watching one full patrol and then slipping past behind the machine.
         </p>
         <p>
-          It doesn’t speak, surrender, or run. But it never leaves its room, and a party in bad shape will be safe on the other side of the door.
+          These machines don’t communicate, surrender, or flee. However, they never leave their room, so a party in trouble is safe as soon as it is through the door.
         </p>
         <BookHeading>Centurion</BookHeading>
         <p>
-          This is the most dangerous of the machines, a steam-powered giant as tall as two men. Take your time when it wakes up. First comes a hiss. Metal plates shift in the dark, and hot water drips onto the floor. Then an enormous arm slowly rises, and centuries of dust fall from its shoulder.
+          The Centurion is the most formidable of these machines, a steam-driven metal giant as tall as two men. It is slow to wake. There is a hiss, scalding water drips onto the floor, and then an enormous arm rises in a cloud of dust.
         </p>
         <p>
-          It strikes the closest character, or the loudest. A party that stands still and trades blows with it may well lose. Show them what it can do before the fight, for instance with an old suit of armor crushed flat against the wall.
+          It attacks the nearest or the noisiest character. A party that stands its ground and trades blows with it risks defeat. Let the players see the danger before the fight, for example by showing them an ancient suit of armor flattened against a wall.
         </p>
         <p>
-          Give the players a way out, too. A thick pipe feeds the giant its steam, and a DC 12 Perception roll is enough to notice it. Someone can cut it with a DC 13 Lockpicking roll, or by striking it, which also takes a 13. Steam screams out, and the Centurion loses a turn. Also include a door too low for it, in case the party would rather run.
+          A large pipe supplies the Centurion with steam. A character notices it with a successful DC 12 Perception roll. It can be cut with a DC 13 Lockpicking roll or by an attack against a Guard of 13. The Centurion then loses a turn. Also provide an exit that is too low for it, in case the party chooses to flee.
         </p>
       </BookSection>
 
-      <Adversaires titre="The dead and the demons" liste={SURNATURELS} />
+      <Adversaires titre="The Dead and the Demons" liste={SURNATURELS} />
       <BookSection>
         <BookHeading>Tomb Guardian</BookHeading>
         <p>
-          In life, he swore to guard a door or a hall, and he is keeping his word. When someone approaches, he slowly turns his head, takes his axe down from the wall, and steps in front of the way through.
+          In life, a Tomb Guardian swore to protect a door or a room, and that oath keeps it at its post. When an intruder approaches, it slowly turns its head, takes hold of its axe, and stands in front of the passage.
         </p>
         <p>
-          The characters can persuade him instead of fighting him, with the right name, an offering, or an order in his own language. To know which one will work, they need a character whose field of Lore covers it, and a DC 13 Lore roll.
+          It can be persuaded to step aside by speaking the name it is waiting for, presenting it with an offering, or giving it an order in its own language. A character with a relevant field of Lore, meaning the subject they have studied, works out the right method with a successful DC 13 Lore roll.
         </p>
-        <p>
-          Say the dead man is guarding a king’s tomb, and the party’s historian makes the roll. She speaks the king’s name, which no one has said in that hall for centuries. The dead man lowers his axe and stands aside.
-        </p>
+        <RuleBox label="Example" title="The Guardian of the Tomb">
+          <p>
+            A dead warrior guards the tomb of a forgotten king. A character whose field of Lore is elven history succeeds on the roll and recalls the ruler’s name. When the character speaks it, the guardian sets down its axe and clears the way.
+          </p>
+        </RuleBox>
         <BookHeading>Swarm of Imps</BookHeading>
         <p>
-          Imps are small winged demons with a lot of teeth. They come ten at a time, shoving each other, and you play them as a single enemy. At 0 Health, the whole swarm has scattered.
+          Imps are small winged demons with a great many teeth. They move in groups of about ten, which you play as a single adversary. At 0 Health, the entire swarm is scattered.
         </p>
         <p>
-          Their claws don’t do much harm. They would rather gnaw at whatever is sheltering the party, a barricaded door or the hull of a ship, until it gives way. Warn the players: “Something’s scratching under the hull, and a plank just cracked.” Then ask them who’s going down to look.
+          Their claws deal little damage. They prefer to gnaw at whatever is protecting the party, such as a barricaded door or the hull of a ship, until it gives way. Point out the first signs of damage to the players, such as scratching sounds and a cracking plank, so that they can step in.
         </p>
         <BookHeading>Dremora Kynreeve</BookHeading>
         <p>
-          The Dremora are horned demon warriors with black and red skin. They come from Oblivion, the realm of the Daedra. A Kynreeve is roughly a captain in their army, and very proud of his rank. He wants an opponent worthy of him, and he introduces himself before he strikes. “I have spoken my name. I await yours.”
+          The Dremora are horned demon warriors with black and red skin. They come from Oblivion, the world of the Daedra, the powerful beings that mortals think of as demons. Kynreeve is a rank in their army, comparable to captain, and those who hold it take great pride in it.
         </p>
         <p>
-          He never refuses a duel, and once he’s in one, he forgets everything else. If a friend of the duelist interferes, even with a single arrow, the duel is broken and he turns on the whole party. He despises archers and saves the pleasure of killing them for last.
+          A Kynreeve seeks a worthy opponent. It introduces itself before striking and waits for a reply: “I have given my name. I await yours.” It never refuses a duel, and during one it takes no interest in the other characters. If any of them intervenes, even with a single arrow, the duel is broken and the Kynreeve turns on the entire party. It despises archers and saves them for last.
         </p>
         <p>
-          He keeps his promises to the letter. If the players make him swear to leave if he loses, he will leave. If they forgot to mention his soldiers, the soldiers will stay.
+          It keeps its promises to the letter. If it has sworn to leave if defeated, it leaves. Its soldiers, however, stay where they are if the oath made no mention of them.
         </p>
       </BookSection>
 
-      <Adversaires titre="The main villain of the campaign" liste={VAELION} />
+      <Adversaires titre="The Main Adversary of the Campaign" liste={VAELION} />
       <BookSection>
         <p>
-          <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> is a High Elf archmage, and every enemy in the campaign answers to him. He has had the Numidium rebuilt, a metal giant that crushes cities by walking on them. Wherever the giant goes, several histories of the world run together. What he still lacks is the Aetherius Pylon, a machine hidden on Masser, the great red moon, which would let him choose one of those histories and keep it.
+          <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, a High Elf archmage, is behind every threat in the campaign. He has had the Numidium rebuilt, a metal giant capable of leveling a city, whose passage blends several versions of the world’s history together. To choose one of them and make it permanent, he needs the Aetherius Pylon, a machine hidden on Masser, the great red moon.
         </p>
         <p>
-          He used to be a teacher. During the war against the Empire, he sent sixty students into battle, and four came back. He wants a world where the Empire never existed, where that war never happened, and where his students are still alive. Millions of people would never be born there, and he avoids thinking about it.
+          Vaelion was a teacher. During the war against the Empire, he sent sixty students into battle, and only four came back. He wants to establish a world in which the Empire never existed, that war never took place, and his students are still alive. Millions of people would never be born there, a consequence he avoids thinking about.
         </p>
         <p>
-          Your players meet him in scenario 14, <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">The Light of the Pylon</Link>. Play him as polite and attentive. He is happy to explain his idea, he answers insults without getting angry, and he truly believes he can win people over.
+          The characters meet him in scenario 14, <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">The Light of the Pylon</Link>. He is polite and attentive, explains his intentions willingly, and responds to insults without losing his temper. He sincerely believes that he can convince the people he is talking to.
         </p>
         <p>
-          When he fights, he first attacks the characters who are handling the Pylon, from the safety of a screen of burning light. So count your fighters. If two players out of four are working on the machine, only two are left to face him and his guards, and they’ll need an ally or two.
+          In combat, he shelters behind searing beams of light and attacks the characters operating the Pylon first. Take into account how many combatants are available. If two characters out of four are busy with the machine, the other two face Vaelion and his guards alone and need one or two allies.
         </p>
       </BookSection>
 
-      <BookSection title="How many enemies to put in a fight">
+      <BookSection title="Building a Fight">
         <p>
-          These results come from fights simulated a great many times, with four characters at the level of the act shown. They fought without healing or using their surroundings, so your players will do noticeably better.
+          The following table shows the results of fights that were each simulated many times, with four characters at the level of the act indicated. The simulated characters didn’t heal themselves or use their surroundings. A group of real players usually does much better.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -233,8 +243,8 @@ export default function Page() {
               <tr>
                 <th>Adversaries</th>
                 <th>Length</th>
-                <th>Characters down</th>
-                <th>Party wins</th>
+                <th>Characters Down</th>
+                <th>Party Victory</th>
               </tr>
             </thead>
             <tbody>
@@ -257,7 +267,7 @@ export default function Page() {
                 <td>95%</td>
               </tr>
               <tr>
-                <td>1 officer, 1 mage, 1 archer</td>
+                <td>1 officer, 1 battlemage, 1 archer</td>
                 <td>5 rounds</td>
                 <td>1</td>
                 <td>87%</td>
@@ -269,7 +279,7 @@ export default function Page() {
                 <td>74%</td>
               </tr>
               <tr>
-                <td>1 officer, 1 mage, 2 veterans</td>
+                <td>1 officer, 1 battlemage, 2 veterans</td>
                 <td>7 rounds</td>
                 <td>2 or 3</td>
                 <td>59%</td>
@@ -284,51 +294,46 @@ export default function Page() {
           </table>
         </div>
         <p>
-          Above all, watch out for numbers. An officer, a mage, and an archer lose almost nine times out of ten. Replace the archer with two veterans, and the party wins only six times out of ten.
+          The number of adversaries affects the difficulty more than their individual power does. The party wins almost nine times out of ten against an officer, a battlemage, and an archer. If two veterans replace the archer, it wins only six times out of ten.
         </p>
-        <BookHeading>If you don’t have four players</BookHeading>
+        <BookHeading>Defining the Stakes</BookHeading>
         <p>
-          With two or three players, add an ally, or remove an enemy if you prefer. The <Link href="/regles/creation-personnage">Character Creation</Link> page also gives them an extra skill. With five, add a guard or a veteran.
+          Before each fight, determine what the adversaries want apart from the characters’ deaths, when they will stop fighting, and which features of the location both sides can use.
         </p>
+        <RuleBox label="Example" title="Ambush in the Mountains">
+          <p>
+            Three bandits are waiting for the party on a trail. They want the mule and its load. If their leader falls, the other two flee. Behind them, a rope bridge crosses a mountain stream. With the bandit’s statistics, this fight is ready to play.
+          </p>
+        </RuleBox>
+        <BookHeading>Adjusting the Fight for the Number of Players</BookHeading>
         <p>
-          Against a single enemy, raise its Health instead, by about a quarter for each player above four. The Centurion goes from 36 to 45 for five players.
-        </p>
-        <BookHeading>If the party is already worn out</BookHeading>
-        <p>
-          Two easy fights without a night’s rest are as hard as one difficult fight. Check everyone’s Health and Wounds before you start another.
-        </p>
-        <BookHeading>If the enemy is too strong</BookHeading>
-        <p>
-          Some fights can’t be won, like the encounter with Larethil and four soldiers in the first scenario. Before the first blow, show the danger and at least one way out. “Five elves are holding the courtyard, and the guards are already on the ground. Right next to you, nobody is watching the sewer.”
+          The fights in the campaign are designed for four characters. For two or three players, add an ally or remove an adversary. Each character also gets an additional skill, as explained in <Link href="/regles/creation-personnage">Character Creation</Link>. For five players, add a guard or a veteran.
         </p>
         <p>
-          If the players insist, be blunt: “If you stay, you are going to die.” They have the right to stay, as long as they know what they’re risking.
+          When there is only one adversary, increase their Health instead, by about a quarter for each player beyond four. The Centurion’s Health therefore goes from 36 to 45 for five players.
+        </p>
+        <BookHeading>Accounting for Fatigue</BookHeading>
+        <p>
+          Two easy fights without a night’s rest in between are equivalent to one hard fight. Before you start a new fight, check the characters’ Health and their Wounds, the lasting injuries that impose a penalty on them.
+        </p>
+        <BookHeading>Overpowering Adversaries</BookHeading>
+        <p>
+          Some fights can’t be won, such as the encounter with Larethil and her four soldiers in scenario 1. Before the first blow, clearly show the players the danger and at least one way out. In this example, describe the defeated guards in the courtyard, then the sewer that no one is watching.
+        </p>
+        <p>
+          If the players persist, tell them plainly that their characters could die. They remain free to fight, knowing the risks.
         </p>
       </BookSection>
 
-      <RuleBox label="Advice" title="Three questions to ask yourself before every fight">
-        <ul>
-          <li>What do the enemies want, besides killing the characters?</li>
-          <li>When will they stop?</li>
-          <li>What can the players use in their surroundings?</li>
-        </ul>
+      <BookSection title="Creating an Adversary">
         <p>
-          Three bandits are waiting for the party on a mountain trail. They want the mule and what it’s carrying. If their leader falls, the other two will leave. Behind them, a rope bridge crosses a rushing stream. Add the bandit’s numbers, and you’re ready to play.
-        </p>
-      </RuleBox>
-
-      <BookSection title="Making up an enemy without doing the math">
-        <p>
-          For a creature that isn’t listed here, borrow the numbers of an enemy that resembles it and change the description.
+          To play a creature that isn’t in this chapter, take the statistics of a comparable adversary and change the description. If you want to adjust the values, change only one of them, by 1 or 2 points.
         </p>
         <ul>
-          <li><strong>A wolf</strong> plays like a guard. Describe two yellow eyes between the trees, then the fangs.</li>
-          <li><strong>A troll</strong> plays like an officer. It stinks of rotten meat, swings with both arms, and fears fire.</li>
-          <li><strong>A library ghost</strong> plays like a Tomb Guardian. It speaks in a very low voice, and it wants you to put the book back.</li>
+          <li><strong>Wolf.</strong> Guard’s statistics. Its yellow eyes appear among the trees before it attacks with its fangs.</li>
+          <li><strong>Troll.</strong> Officer’s statistics. It smells of rotting meat, strikes with both arms, and fears fire.</li>
+          <li><strong>Library Ghost.</strong> Tomb Guardian’s statistics. It speaks in a low voice and demands that the books be put back in their places.</li>
         </ul>
-        <p>
-          If you really want to change the numbers, change only one, by 1 or 2 points.
-        </p>
       </BookSection>
     </BookPage>
   )

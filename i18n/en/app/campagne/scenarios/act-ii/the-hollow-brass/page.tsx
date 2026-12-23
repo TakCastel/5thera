@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Adversaires } from '@/components/Adversaires'
 import { ALire } from '@/components/ALire'
-import { Autrement } from '@/components/Autrement'
 import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
-import { Choix } from '@/components/Choix'
 import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
@@ -16,666 +15,520 @@ export const metadata: Metadata = { title: 'Into the Hollow Brass' }
 export default function Page() {
   return (
     <ScenarioPage id="act-ii/the-hollow-brass">
-      <BookSection title="In short">
+      <BookSection title="Introduction">
         <p>
-          The Dwemer were the greatest engineers in Tamriel, and they all vanished on the same day, thousands of years ago. Their machines are still running under the mountains. Tonight, your players go down into one of their workshops, the Hollow Brass, the ruin drawn on the map stolen from the Thalmor.
+          In this scenario, the characters explore the Hollow Brass, the ruin marked on the map stolen from the Thalmor. This underground shipyard was built by the Dwemer, a people of engineers who vanished in a single day thousands of years ago. Its machines still run, and puzzles protect most of its rooms.
         </p>
         <p>
-          At the bottom sleeps an unfinished ship, built to go to the moon. The party can bring back its plans, engraved on a metal tablet, along with its builders’ journal and a small blue crystal. Puzzles bar the way into nearly every room. A patient party gets through unharmed. A party in a hurry can force their way past everything, but noise wakes the machines, and the last of them is a metal giant standing outside the workshop.
+          The workshop at the far end of the ruin holds an unfinished ship designed to travel to the moon. The characters can bring back its plans, which are engraved on a metal tablet, along with the builders’ journal and a small blue crystal. A party that solves the puzzles can cross the ruin unharmed. A party that forces its way through saves time, but the noise wakes the mechanical guardians, and the most dangerous of them stands between the characters and the workshop.
+        </p>
+
+        <BookHeading>Background</BookHeading>
+        <p>
+          The Dwemer believed that the world rested on a few notes of music, and they tried to reproduce those notes in order to command it. Their machines therefore obey sound. A sequence of three notes, played constantly by the walls, opens the entrance to the Hollow Brass. Played backward, it shuts down the entire ruin.
+        </p>
+        <p>
+          The engineers who worked here wanted to reach Masser, the great red moon. It is the site of the Aetherius Pylon, a machine older than the Dwemer themselves, which controls both moons. Their ship required two crystals of aetherium, a very rare magical stone. The larger one, which they called the heart, was meant to lift the ship and was never installed. The smaller one is the key to the Pylon. This campaign calls it <strong>the shard</strong>. It is still in the workshop, where it powers all the machines, and it is the source of the song in the walls.
+        </p>
+        <p>
+          Vaelion Sul, the archmage of the Thalmor, the faction that rules the High Elves, already has a flying ship. He still needs the shard and the route to Masser, which is engraved on the tablet. He plans to use the Pylon to give the world a different history, one in which the Empire never existed. During this scenario, the characters learn only that the Thalmor want to go to the moon. The journal says nothing about their reasons.
+        </p>
+        <p>
+          Ten days ago, the Thalmor paid three shepherds from the nearby pass to explore the ruin, without telling them that they were there to test the traps. The song can be heard through the rock all over the plateau, and the shepherds knew it well enough to open the entrance. The first died in the slab corridor (area 3) and the second in the Guardroom (area 7). The third is alive, trapped in the Keeper’s room (area 6). The two bodies provide clues about the traps, and the survivor knows of a second way out.
         </p>
       </BookSection>
 
-      <BookSection title="What the players don’t know">
+      <BookSection title="Running the Adventure">
         <p>
-          The Dwemer worked metal with sound as much as with hammers. They believed the world was built on a handful of notes, and they were searching for the right ones so they could give it orders. That is why a song opens this ruin, and why the same song played backward can shut it down.
-        </p>
-        <p>
-          The engineers of the Hollow Brass were aiming for Masser, the great red moon. Up there stands a machine older than they were, the Aetherius Pylon, which controls both moons. They needed two crystals of aetherium, a very rare magical stone. The small one is the key to the Pylon. The big one, which they called the heart, was meant to lift the ship, and they never installed it. The small one is still in the workshop, where it powers all the machines and sings through the walls. The other scenarios call it “the shard.”
-        </p>
-        <p>
-          Vaelion Sul is the archmage of the Thalmor, the faction in power among the High Elves, and he already has a flying ship. What he lacks is the route, which is engraved on the tablet, and the key. With the Pylon, he means to give the world a different history, one without the Empire. Tonight, your players will find out only that the Thalmor want to go to the moon. If they ask why, the journal doesn’t say.
-        </p>
-        <p>
-          Ten days ago, the Thalmor paid three shepherds from the nearby pass to test the traps, without telling them so. The song at the entrance didn’t stop them, because it can be heard in the rock all over the plateau. One trap killed the first man in a corridor, and another killed the second in front of a door. The third, shut inside a room, is banging on a pipe to call for help. The dead will serve as clues for the party, and the living man knows a way out.
-        </p>
-        <p>
-          Keep this map close at hand. After the great shaft and a trapped corridor, everything branches off from a junction, where two routes lead to the centurion’s gallery and the workshop.
+          The great shaft (area 1) leads down to the Threshold (area 2), where a trapped corridor (area 3) runs to the junction (area 4). From there, two routes lead to the giant’s gallery (area 8), the last stage before the workshop (area 9): the crawlway (area 5) and the Guardroom (area 7).
         </p>
         <Plan id="act-ii/the-hollow-brass" cle="ruine" />
-      </BookSection>
+        <p>
+          You also need the final value of <strong>Head Start</strong>, which measures the days gained on the Thalmor in scenario 5. It determines what the characters find on the plateau and how many mercenaries will be waiting for them when they come out.
+        </p>
 
-      <BookSection title="Yara has hardly said a word all day">
-        <p>
-          On the eve of the descent, the party camps beside the old mine road, half a day from the shaft. Their guide, <Pnj slug="guide-yara-stonepath">Yara Stonepath</Pnj>, a small, wiry woman of about fifty, is never talkative. Today she has spoken twice, both times to criticize their shoes. If they ask her what’s wrong, she first puts more wood on a fire that doesn’t need it.
-        </p>
-        <p>
-          “They came to me first. Elves, very polite. Way too much money for a walk. I said no.” She looks at her hands. “Next day, three shepherds said yes. I knew about it, and I didn’t warn anybody.”
-        </p>
-        <p>
-          Let your players respond. A little later, the two moons rise together, and Secunda, the small pale moon, slides right in front of Masser. Yara points at them with her chin.
-        </p>
-        <p>
-          “Look at that, two in one. My mother used to bring the goats in, nights like this.” If they want to know why, she shrugs. “No idea. I bring them in too.”
-        </p>
-        <p>
-          Draw the two circles on a sheet of paper, one in front of the other, and leave it on the table without comment. It is the solution to a puzzle in the workshop.
-        </p>
-        <RuleBox title="The mountain that whistled" label="A story to tell">
+        <RuleBox title="Noise" label="Rule">
           <p>
-            If a player asks for a story, or whistles, Yara tells them why nobody ever whistles on this plateau.
+            <strong>Noise</strong> measures how agitated the machines are, from 0 to 3. It starts at 0. Introduce it to the players when they make their first mistake, or at the latest when the door of the Threshold opens (area 2) and a clicking sound echoes from deep inside the ruin. Track its value with a die in the middle of the table, and say only that the racket is waking something up.
           </p>
           <p>
-            “My grandfather did it when he was six, to call his dog. The mountain answered him. Three notes.” She rubs her arms. “The dog came home on its own. My grandfather, they found him that evening with his ear pressed to the ground. He was waiting for it to start again.”
+            Noise goes up by 1 each time the characters make a mistake in a puzzle, force a door, or fight a combat that lasts more than two rounds. Within a single room, only the first mistake counts. A forced door always counts. The following effects occur when Noise reaches the value shown.
           </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li><strong>Noise 1.</strong> The mechanical spider in area 6 wakes up.</li>
+            <li><strong>Noise 2.</strong> The centurion in area 8, a giant mechanical soldier, wakes up.</li>
+            <li><strong>Noise 3.</strong> A second centurion joins the first, and their footsteps echo through the entire ruin. Warn the players clearly that their characters cannot defeat two centurions and will have to run. The centurions never leave area 8.</li>
+          </ul>
+        </RuleBox>
+        <RuleBox title="Puzzles" label="Rule">
           <p>
-            What he heard was the crystal, whose song opens the first door. If a character whistles those three notes on the plateau tomorrow, they hear the shaft repeat them, louder. It’s harmless, and your players will already know the tune.
+            Every puzzle comes with hints. If the players are stuck, give them the hints one at a time, in the order in which they appear in the text. If the last hint is not enough, one of the characters eventually finds the solution by trial and error, and Noise goes up by 1. Most obstacles can also be forced, at the cost indicated.
           </p>
         </RuleBox>
-        <BookHeading>The gifts from scenario 5</BookHeading>
+        <RuleBox title="Successes and Failures" label="Rule">
+          <p>
+            As in the previous scenarios, a roll is a failure only if it misses the DC by 5 or more. If it misses by 1 to 4, the action succeeds with a minor complication, such as a scratch or a broken tool. The details are in <Link href="/regles">the rules</Link>.
+          </p>
+        </RuleBox>
+      </BookSection>
+
+      <BookSection title="The Night Before the Descent">
         <p>
-          While the party packs their bags, remind your players what they’ve been given. Each gift works only once.
+          The scenario begins in the evening beside the old mine road, half a day’s walk from the shaft. The characters are camping there with their guide, <Pnj slug="guide-yara-stonepath">Yara Stonepath</Pnj>, a small, wiry mountain woman of about fifty who says little. Today she has been unusually quiet, even for her.
         </p>
-        <ul>
-          <li>
-            <strong>The brass rod</strong> from Odran the farmer, a Dwemer tool: +2 to open or jam a machine.
-          </li>
-          <li>
-            <strong>The Dwemer manual</strong> translated by Celinne, the Wayrest archivist: +2 to one Lore roll.
-          </li>
-          <li>
-            <strong>The mine survey</strong> from Nahla the bookseller, if she took over as their contact in the city: +2 to one Lore roll.
-          </li>
+        <p>
+          If the characters ask her what is wrong, Yara admits that some very polite elves offered her far too much money to take them to the ruin. She was suspicious and turned them down. The next day, three shepherds accepted in her place. She knew about it and warned no one, and she has blamed herself ever since.
+        </p>
+        <p>
+          If the party set out for the ruin without going back through the city, it does not yet know what the Thalmor are looking for. Yara tells them: the elves wanted an engraved tablet bearing the plans of a ship.
+        </p>
+
+        <BookHeading>The Two Moons</BookHeading>
+        <p>
+          Later that evening, the two moons rise together, and Secunda, the small pale moon, passes directly in front of Masser. Yara points it out and says that her mother always brought the goats in on nights like this, without ever knowing why. Yara still does the same.
+        </p>
+        <p>
+          Draw two circles on a sheet of paper, one in front of the other, and leave it on the table. This alignment is the solution to the sphere puzzle in the workshop (area 9).
+        </p>
+
+        <RuleBox title="The Mountain That Answers" label="Strange event">
+          <p>
+            If a character whistles or asks for a story, Yara explains that nobody whistles on this plateau. When her grandfather was six, he whistled for his dog here, and the mountain answered him with three notes. He was found that evening with his ear to the ground, waiting for them to start again.
+          </p>
+          <p>
+            The boy had heard the song of the shard. If a character whistles these three notes on the plateau the next day, the shaft repeats them, louder. This is harmless, and it teaches the players the tune that opens the Threshold (area 2).
+          </p>
+        </RuleBox>
+
+        <BookHeading>Help Received in Scenario 5</BookHeading>
+        <p>
+          Remind the players of the items their characters may have been given before they left. Each item’s bonus applies only once.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li><strong>The brass rod.</strong> This Dwemer tool, a gift from the farmer Odran, gives a +2 bonus on one roll to open or jam a machine.</li>
+          <li><strong>The Dwemer manual.</strong> Translated by Celinne, the archivist of Wayrest, it gives a +2 bonus on one Lore roll.</li>
+          <li><strong>The mine survey.</strong> Lent by the bookseller Nahla if she has replaced the party’s contact in the city, it gives a +2 bonus on one Lore roll.</li>
         </ul>
-        <Autrement titre="If the party came without going back to the city">
-          <p>
-            They have neither the manual nor the survey, and they don’t know what the Thalmor are after. Yara tells them this evening. Those very polite elves wanted an engraved tablet with the plans of a ship on it.
-          </p>
-        </Autrement>
       </BookSection>
 
-      <BookSection title="Someone is humming at the bottom of the shaft">
+      <BookSection title="1. The Great Shaft">
         <p>
-          At noon the next day, read this text.
+          The characters reach the plateau at noon the next day. Read or paraphrase the following text.
         </p>
         <ALire>
           <p>
-            You’ve been walking into the wind all morning. The trail squeezes through the narrows, so tight that you have to go two by two, and comes out on a plateau of bare stone at the foot of a cliff. The wind has died. Under your boots, the stone sounds hollow.
+            The path squeezes through a gap barely wide enough for two people side by side, then opens onto a plateau of bare stone at the foot of a cliff. The wind has been blowing since morning, but here it suddenly drops. The ground sounds hollow under your feet.
           </p>
           <p>
-            In the middle is the mouth of a shaft, wide enough to swallow a cart. Its walls are yellow metal without a speck of rust, and rungs lead down into the dark. Warm air rises from it, smelling of oil. And far below, someone is humming. Three notes, a silence, then the same three notes.
+            In the center of the plateau is a shaft wide enough to swallow a cart. Its walls are of yellow metal, gleaming, without a trace of rust, and a row of rungs runs down into the dark. Warm air rises from it, heavy with the smell of oil. Far below, a voice seems to hum three notes, stops, then hums the same three notes again.
           </p>
         </ALire>
         <p>
-          The shaft is empty, and it’s the walls that are singing. Hum the tune yourself during the descent, so that your players still have it in their heads when they reach the first door.
+          There is nobody in the shaft. The walls themselves are singing. Hum the tune for the players during the descent, because they will need it to open the first door.
+        </p>
+
+        <BookHeading>Signs of the Thalmor</BookHeading>
+        <p>
+          The mercenaries hired by the Thalmor will arrive in the evening. Their number and the signs of their approach depend on Head Start.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li><strong>Head Start 2 or more.</strong> The mountain is deserted. There will be three mercenaries.</li>
+          <li><strong>Head Start 1.</strong> Smoke rises from campfires far off in the valley. There will be four mercenaries.</li>
+          <li><strong>Head Start 0.</strong> New ropes are already hanging in the shaft, and scouts are watching the party from the rocks. A character who succeeds on a DC 15 Perception roll spots them. They run away and cannot be caught, but they leave behind a bag containing five cups, one for each of the mercenaries on the way.</li>
+        </ul>
+
+        <BookHeading>Yara’s Rope</BookHeading>
+        <p>
+          Yara ties her blue rope to the ring at the top of the shaft to secure the characters, but she refuses to go down with them. She reminds them that three men went into the ruin and none of them came out.
         </p>
         <p>
-          Check Head Start, the counter from scenario 5 that measures how many days ahead of the Thalmor the party is. It determines what they see from the plateau, and how many mercenaries will be outside when they leave.
+          In exchange for 30 septims or a good weapon, she agrees to watch the road. If anyone approaches, she will cut the rope before she flees. The characters will then find it at the bottom of the shaft and know that someone is waiting for them. They will still be able to climb back up the rungs. If they do not pay her, Yara goes home, relieved. In that case, make it clear to the players that the rope will stay in place even if there are enemies on the plateau.
         </p>
-        <RuleBox title="Who got here first" label="Rule">
-          <p>
-            <strong>Head Start of 2 or more.</strong> The mountain is deserted. Three mercenaries will arrive this evening.
-          </p>
-          <p>
-            <strong>Head Start of 1.</strong> Campfires are smoking far off in the valley. There will be four mercenaries.
-          </p>
-          <p>
-            <strong>Head Start of 0.</strong> New ropes are already hanging in the shaft, and scouts are spying on the party from the rocks. On a Perception roll, DC 15, a character catches sight of them. They run off too fast to be caught, but they leave behind a bag with five cups in it, one for each mercenary expected tonight.
-          </p>
-        </RuleBox>
+
+        <BookHeading>The Descent</BookHeading>
         <p>
-          Yara ties her blue rope to the ring at the top of the shaft, in case someone falls, and checks her knot twice. She won’t go any farther.
+          The shaft is thirty meters deep, and one rung in five turns under the hand. Each character makes a DC 10 Athletics roll, with a +2 bonus if the party heard about the shaft in scenario 4 and brought its own ropes. A character who succeeds points out the bad rungs to those who follow. On a failure, the character falls until the rope stops them with a violent jerk. They take 1d6 damage, and an item from their pack smashes at the bottom.
         </p>
-        <p>
-          “We said as far as the shaft. Pay me, and I’ll stay and watch the trail. If anybody comes, I cut the rope and I’m gone. You find it on the ground on your way back, you know there’s someone waiting for you.”
-        </p>
-        <p>
-          If they suggest she come down with them, she takes a step back. “Three men went that way. You see any of them up here?”
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Pay Yara to keep watch',
-              prix: '30 septims or a good weapon',
-              suite: 'She will cut the rope when the mercenaries arrive, and the party will be warned. They can still climb back up by the rungs.'
-            },
-            {
-              quoi: 'Let Yara go',
-              suite: 'She heads home, relieved. Tell your players that her rope will stay where it is, even with ten enemies up there.'
-            },
-            {
-              quoi: 'Climb down the rungs',
-              test: 'Athletics DC 10',
-              suite: 'One rung in five turns under the hand. The character points out the bad ones to those who follow.',
-              rate: 'the roll misses by 5 or more. The character falls and the rope stops them with a jerk, dealing 1d6 damage. An item from their bag smashes thirty meters below.'
-            }
-          ]}
-        />
-        <p>
-          “On a failure” has this meaning throughout the chapter. If a roll misses by only 1 to 4, the action succeeds with a minor complication, such as a scratch or a broken tool.
-        </p>
-        <Autrement titre="If the party heard about the shaft in scenario 4">
-          <p>
-            They have brought their own ropes, and everyone has +2 to this roll.
-          </p>
-        </Autrement>
       </BookSection>
 
-      <BookSection title="The door that waits for its song">
+      <BookSection title="2. The Threshold">
         <ALire>
           <p>
-            You step down onto a warm floor. A lamp comes on in the ceiling, with no flame and no sound. The room is round, all yellow metal, and behind the walls you can hear water running through pipes. There is no dust.
+            The floor is warm. On the ceiling, a lamp comes on with no flame and no sound, and lights up a round room lined entirely with yellow metal. There is not a speck of dust. Water is running through pipes behind the walls.
           </p>
           <p>
-            Facing you is a smooth door with no handle and no lock. To its right, five metal bars hang on the wall, from longest to shortest, beneath a grate that breathes out a little steam. A mallet dangles at the end of a chain. Its handle has been worn down by thousands of hands. All around you, the walls play their three notes, then fall silent.
+            In front of you is a smooth door with no handle and no lock. To its right, five metal bars are fixed to the wall, arranged from longest to shortest, below a vent that lets out a little steam. A mallet hangs from a chain, its handle worn hollow with use. The walls play their three notes, then fall silent.
           </p>
         </ALire>
-        <p>
-          For the Dwemer, this was the door they used every morning. You arrived at work, you gave the house its song back, and it let you in. This room is called the Threshold. The door is too thick to be broken down.
-        </p>
-        <RuleBox title="The five metal bars" label="Puzzle">
-          <p>
-            <strong>What they hear.</strong> A low note, a high one, a middle one, then a silence lasting two breaths. Play it on the table, over and over, with your fist, a glass, and the flat of your hand.
-          </p>
-          <p>
-            <strong>How it works.</strong> The longer the bar, the lower the note. The song of the walls has to be repeated, silence included.
-          </p>
-          <p>
-            <strong>The solution.</strong> The longest, the shortest, the middle one, then two breaths without touching anything. The door slides into the wall.
-          </p>
-          <p>
-            <strong>On a mistake.</strong> After a wrong note, or a strike during the silence, the grate spits out a jet of steam. Whoever is holding the mallet takes 2 damage and Noise goes up by 1. They can try again when the song starts over.
-          </p>
-          <p>
-            <strong>The clues.</strong> Three of the bars are more worn than the others: the first, the third, and the fifth. Next, with a Lore (Dwemer) roll, DC 10, a character remembers that the Dwemer counted silences as notes.
-          </p>
-        </RuleBox>
         <Plan id="act-ii/the-hollow-brass" cle="barres" />
-        <Choix
-          titre="If your players get tired of puzzling it out"
-          options={[
-            {
-              quoi: 'Go through the grate',
-              test: 'Lockpicking DC 12',
-              prix: '1 damage',
-              suite: 'With the grate unscrewed, one character crawls through the scalding duct, comes out behind the door, and opens it for the others.',
-              rate: 'the screws snap and steam hisses through the whole room. Noise goes up by 1.'
-            }
-          ]}
-        />
         <p>
-          On the inside, the door has an ordinary handle, so they won’t need the song on the way back.
+          The Dwemer workers came in through this door every morning by repeating the song of the walls. The door is too thick to break down. On the corridor side it opens with an ordinary handle, so the characters will not need to play the song again on the way back.
         </p>
-
-        <BookHeading>Noise wakes the machines</BookHeading>
-        <p>
-          At the first mistake, or at the latest when this door opens, something clicks far off in the ruin, then stops. That is when to explain Noise to your players.
-        </p>
-        <RuleBox title="How to track Noise" label="Rule">
+        <RuleBox title="The Song for the Door" label="Puzzle">
           <p>
-            Noise runs from 0 to 3. Show it with a die in the middle of the table.
+            The walls play a low note, a high note, and a middle note, followed by a silence two breaths long. Repeat this sequence in a loop at the table, using three clearly different sounds. Each bar produces one note, and the longer the bar, the lower the note. The whole song must be repeated, including the silence.
           </p>
           <p>
-            It goes up by 1 for a mistake in a puzzle, a door forced open, or a fight lasting more than two rounds. Within the same room, further mistakes no longer count, but a forced door always does.
+            The door opens when a character strikes the longest bar, the shortest bar, and then the middle bar, and touches nothing for the next two breaths.
           </p>
           <p>
-            Tell your players only that noise wakes things up. The rest is for you.
+            A wrong note, or a blow struck during the silence, releases a jet of steam. The character holding the mallet takes 2 damage and Noise goes up by 1. They can try again as soon as the song resumes.
           </p>
           <p>
-            <strong>At 1,</strong> a metal spider wakes in the room where the living shepherd is.
-          </p>
-          <p>
-            <strong>At 2,</strong> the giant in the gallery wakes in turn. It is a centurion, the mechanical soldier of the Dwemer.
-          </p>
-          <p>
-            <strong>At 3,</strong> a second centurion joins it, and its footsteps echo through the entire ruin. At that point, tell your players frankly that they will have to run, because nobody wins against two centurions. They never leave the gallery.
+            Examining the bars reveals that the first, third, and fifth are more worn than the others. In addition, a character who succeeds on a DC 10 Lore (Dwemer) roll remembers that this people counted silences as notes.
           </p>
         </RuleBox>
         <p>
-          Give out the puzzle clues one at a time, in order. If the last one isn’t enough, a character eventually finds the answer by trial and error, and Noise goes up by 1.
+          The characters can bypass the door by going through the vent. Unscrewing it requires a DC 12 Lockpicking roll. One character then crawls through the scalding duct, takes 1 damage, and opens the door from the other side. On a failure, the screws break, steam fills the room, and Noise goes up by 1.
         </p>
       </BookSection>
 
-      <BookSection title="The corridor where the chalk is wrong">
+      <BookSection title="3. The Slab Corridor">
         <ALire>
           <p>
-            Beyond the door is a long corridor. A small lamp comes on near you, then another a little farther along, and so the light travels all the way to the end. The floor is made of large slabs in even rows, with a copper strip running across it halfway along. Someone has drawn crosses in chalk.
+            Small lamps come on one after another and reveal a long corridor. The floor is covered with large slabs laid in even rows. A copper band runs across it halfway along, and three of the rows are marked with a chalk cross.
           </p>
           <p>
-            Under one of the last lamps, a man in a green jacket lies across the passage, one arm stretched toward the exit. The blood around him has dried. A shepherd’s staff sticks out of his pack, notched in two places.
+            Near the far end, a man in a green jacket lies across the passage in a patch of dried blood, one arm stretched toward the exit. A shepherd’s staff sticks out of his pack. There are two deep cuts in the wood.
           </p>
         </ALire>
-        <p>
-          Show your players the drawing. There are sixteen rows, with row 1 right in front of them and row 16 at the edge of the exit. Four are trapped, and blades spring out of the walls there at leg height.
-        </p>
         <Plan id="act-ii/the-hollow-brass" cle="dalles" />
-        <RuleBox title="Which slabs are trapped" label="Puzzle">
+        <p>
+          The corridor has sixteen rows, numbered from 1, right in front of the characters, to 16, at the edge of the exit. Show the drawing to the players. Four of the rows are trapped: blades shoot out of the walls at leg height when someone steps on them.
+        </p>
+        <RuleBox title="The Trapped Rows" label="Puzzle">
           <p>
-            <strong>What they see.</strong> Crosses on rows 3, 6, and 9, the copper strip between 8 and 9, the body on 11, and a small metal hatch in the right-hand wall, near row 1. Make a point of the copper strip, because everything depends on it.
+            The crosses mark rows 3, 6, and 9. The copper band lies between rows 8 and 9, and the body is on row 11. Emphasize the copper band in your description. Every third row is trapped, but the count starts over after the band.
           </p>
           <p>
-            <strong>How it works.</strong> Every third row is trapped, but the count starts again from zero after the copper strip.
+            The characters must therefore step over rows 3, 6, 11, and 14. Row 9 is safe despite its cross. Characters who know these four numbers can cross the corridor without a roll, in either direction.
           </p>
           <p>
-            <strong>The solution.</strong> Step over 3, 6, 11, and 14. Row 9 is harmless, despite its cross. With those four numbers, they can cross without a roll, both going in and coming back.
+            A character who steps on a trapped row takes 1d8 damage, and Noise goes up by 1. The blades retract immediately and are ready to strike again. If the character probes the slabs with a staff, the blades hit only the wood, but Noise still goes up by 1 the first time they snap out.
           </p>
           <p>
-            <strong>On a mistake.</strong> The blades slash at the character’s legs for 1d8 damage, and Noise goes up by 1. They slide straight back in, ready to spring out again.
-          </p>
-          <p>
-            <strong>With a staff.</strong> Probing the slabs is a good idea. The blades hit nothing but wood, but the first time they snap, Noise goes up by 1.
-          </p>
-          <p>
-            <strong>The clues.</strong> Ask why the man died on 11, when he was marking every third row. Then have them count the rows starting from the copper strip. Finally, a Perception roll, DC 12, reveals that the trapped slabs stick up by a hair.
+            To help the players, ask them why the man died on row 11 when he was marking every third row, then have them count the rows starting from the copper band. Finally, a character who succeeds on a DC 12 Perception roll notices that the trapped slabs stand very slightly higher than the others.
           </p>
         </RuleBox>
-        <Choix
-          titre="If your players get tired of puzzling it out"
-          options={[
-            {
-              quoi: 'Run across',
-              test: 'Athletics DC 14',
-              suite: 'The character gets through between two sweeps of the blades. Everyone makes their own roll.',
-              rate: 'the blades drive them back to the entrance with 1d8 damage, and Noise goes up by 1.'
-            },
-            {
-              quoi: 'Open the hatch in the right-hand wall',
-              test: 'Lockpicking DC 12',
-              suite: 'It hides a lever that stops the blades or starts them up again, including against the mercenaries in scenario 7.',
-              rate: 'the lever jams with a terrible screech. Noise goes up by 1.'
-            }
-          ]}
-        />
-
-        <BookHeading>The man in the green jacket</BookHeading>
         <p>
-          This shepherd was in the lead, probing the floor with his staff. The blades snapped against the wood at row 3, then at row 6. He thought he had it figured out, so he put the staff away and marked row 9 without testing it, for his two friends. He stepped over it, and he died two rows farther on.
+          The corridor can also be crossed at a run. Each character then makes a DC 14 Athletics roll. On a failure, the blades drive the character back to the entrance and deal 1d8 damage, and Noise goes up by 1.
         </p>
         <p>
-          He was in his thirties, with a shepherd’s hands. His jacket is too big for him, the sleeves turned back twice. Make sure your players notice this, because his brother is still looking for him.
+          A small metal hatch is visible in the right-hand wall, near row 1. A character who succeeds on a DC 12 Lockpicking roll can open it and reach a lever that stops the blades or starts them again. The lever can be used against the mercenaries in scenario 7. On a failure, it jams with a piercing screech and Noise goes up by 1.
+        </p>
+
+        <BookHeading>The Shepherd in the Green Jacket</BookHeading>
+        <p>
+          The dead man, a shepherd of about thirty, was leading the way. His staff set off the blades on row 3, then on row 6. Thinking he had understood the trap, he put the staff away, marked row 9 for his two companions, and stepped over it. He was killed two rows farther on.
+        </p>
+        <p>
+          His jacket is too big for him, and the sleeves are turned up twice. Point this detail out to the players. The jacket belongs to his brother, whom the characters will meet at the end of the scenario.
         </p>
       </BookSection>
 
-      <BookSection title="Someone is knocking behind the right-hand door">
-        <p>
-          The corridor opens into a round room, the junction. An enormous hum fills it, rising until it rattles their teeth, sinking almost to silence, then rising again, about once every ten seconds. At its lowest, they can make out someone banging on a pipe behind the right-hand door. Three knocks, a pause, three knocks.
-        </p>
-        <p>
-          Three round doors, to the left, straight ahead, and to the right, are closed by metal leaves like the pupil of an eye. In the center, a metal drum sits on a stand. To open a door, you strike this drum at the right moment in the hum.
-        </p>
+      <BookSection title="4. The Junction">
+        <ALire>
+          <p>
+            The corridor ends in a round room. A humming sound swells until it makes your teeth buzz, sinks almost to silence, then builds again. There are three round doors, one to the left, one ahead, and one to the right, each closed by overlapping metal leaves. A metal drum sits on a stand in the center of the room.
+          </p>
+          <p>
+            Each time the humming fades, you hear someone knocking on a pipe behind the door on the right. Three knocks, a pause, then three knocks.
+          </p>
+        </ALire>
         <Plan id="act-ii/the-hollow-brass" cle="carrefour" />
-        <RuleBox title="The drum that opens the doors" label="Puzzle">
+        <p>
+          The humming rises and falls about every ten seconds. The knocking comes from the shepherd trapped in area 6.
+        </p>
+        <RuleBox title="The Drum and the Three Doors" label="Puzzle">
           <p>
-            <strong>What they see.</strong> A wave engraved on the edge of the stand, with a dot on the rising slope, a solid circle at the crest, and an empty circle in the trough. The same marks appear beside the doors. On the left, the dot. Straight ahead, the solid circle. On the right, the empty circle.
+            A wave is engraved on the edge of the stand. It has a dot on its rising slope, a solid circle at its peak, and an empty circle in its trough. The same marks appear beside the doors: the dot on the left, the solid circle ahead, and the empty circle on the right. The wave represents the humming, and the mark beside a door shows when to strike the drum, once, to open that door.
           </p>
           <p>
-            <strong>How it works.</strong> The wave is a picture of the hum. The mark beside a door shows when to strike, and it takes a single blow.
+            The door on the left therefore opens if the drum is struck while the sound is getting louder, the door ahead when it is at its loudest, and the door on the right when it is at its quietest. To play out the scene, slowly raise and lower your hand in time with the sound and ask a player to tap the table at the right moment. Allow them a second either way.
           </p>
           <p>
-            <strong>The solution.</strong> For the left-hand door, strike while the hum is rising. For the one straight ahead, at its loudest. For the right-hand one, at its quietest.
+            If a character strikes more than once, or while the sound is falling, the stand gives a loud snap, no door opens, and Noise goes up by 1. If they strike at the moment that matches a different door, that door opens instead, with no other consequence.
           </p>
           <p>
-            <strong>How to play it.</strong> Raise and lower your hand slowly with the sound, and have a player tap the table at the moment they choose. Allow them a second either way.
-          </p>
-          <p>
-            <strong>On a mistake.</strong> Striking several times, or while the hum is falling, makes the stand snap. Nothing opens and Noise goes up by 1. A blow on another door’s mark simply opens that other door.
-          </p>
-          <p>
-            <strong>The clue.</strong> Trace the wave on the drawing with one finger, in time with your other hand.
+            If the players do not make the connection, trace the wave in the drawing with one finger while your other hand follows the humming.
           </p>
         </RuleBox>
         <Plan id="act-ii/the-hollow-brass" cle="tambour" />
+
+        <BookHeading>The Doors</BookHeading>
         <p>
-          Only one door stays open at a time, and each new one that opens closes the last. Behind the left-hand door and the one straight ahead, a lever on the inside lets them come back. The room on the right has no lever, which is how the shepherd got caught. Warn your players, so that they think of leaving someone at the drum.
+          The door on the left leads to the crawlway (area 5), the one ahead to the Guardroom (area 7), and the one on the right to the Keeper’s room (area 6). Only one can be open at a time, and opening a door closes the previous one. The left door and the door ahead can be reopened from the inside with a lever. The door on the right has no lever, which is how the shepherd came to be trapped. Warn the players, so that they can leave someone beside the drum.
         </p>
-        <Choix
-          titre="Where the players can go"
-          options={[
-            {
-              quoi: 'Take the left-hand door',
-              suite: 'It opens on the crawlway, a tunnel so low that they have to crawl, with heavy armor taken off and dragged behind. It bypasses the Guardroom and comes out on the catwalk in the gallery. Go to “The giant asleep in the wall.”'
-            },
-            {
-              quoi: 'Take the door straight ahead',
-              suite: 'This is the main route, through the Guardroom. Go to “Three cubes in front of a door.”'
-            },
-            {
-              quoi: 'Take the right-hand door',
-              suite: 'It’s a dead end, and the living shepherd is shut in there. Go to “A man hiding under the workbench.”'
-            },
-            {
-              quoi: 'Pry open the leaves of a door by force',
-              test: 'Athletics DC 14',
-              prix: 'Noise +1',
-              suite: 'The door gives way, broken for good. In scenario 7, the mercenaries will be able to get through it too.',
-              rate: 'the leaves snap shut on the character’s arms for 1d6 damage, and the door stays closed.'
-            },
-            {
-              quoi: 'Search the walls',
-              prix: '1 hour',
-              suite: 'Near the corridor they came in by, a pivoting panel hides a staircase. It climbs to a large door in the cliff, above the narrows, closed from the inside by two bolts. This is a second way out, and nobody is watching it.'
-            }
-          ]}
-        />
+        <p>
+          A character can also pry the leaves apart by force with a DC 14 Athletics roll. The attempt increases Noise by 1. On a success, the door is broken for good and stays open, including for the mercenaries in scenario 7. On a failure, the leaves close on the character’s arms and deal 1d6 damage, and the door remains shut.
+        </p>
+
+        <BookHeading>The Secret Passage</BookHeading>
+        <p>
+          A pivoting panel near the entrance to the corridor conceals a staircase (area 10). The characters discover it if they spend 1 hour searching the walls, or if the shepherd in area 6 shows it to them.
+        </p>
       </BookSection>
 
-      <BookSection title="A man hiding under the workbench">
+      <BookSection title="5. The Crawlway">
         <p>
-          The right-hand door opens on a repairman’s workshop. A stool lies overturned, and on the workbench at the back, a pair of pliers has been gripping the same screw since the day the Dwemer vanished. Three Dwemer words are engraved in the metal, each with a small drawing.
+          This tunnel bypasses the Guardroom (area 7) and comes out on the catwalk in the gallery (area 8). It is so low that the characters have to crawl. A character in heavy armor must take it off and drag it behind them.
         </p>
+      </BookSection>
+
+      <BookSection title="6. The Keeper’s Room">
         <p>
-          In the corner to the left of the entrance stands a metal spider the size of a dog, the Keeper of the Plans. With five or more players, a second one clings to the ceiling directly above. At Noise 0, they are asleep. From 1 up, they attack anyone standing upright, but they mistake anyone on all fours for a machine.
-        </p>
-        <p>
-          The shepherd learned this the hard way. The slam of his door had woken the spider, and he spent the first night flat on his stomach before it went back to sleep. His steady knocking on the pipe doesn’t bother it, because the old ruin is forever clanking and hissing. When he sees the party come in, he waves both hands at the floor to get everyone down.
+          The door on the right opens into a repair workshop. A stool lies overturned, and on the workbench at the back, a pair of pliers still grips a screw. The room is a dead end.
         </p>
         <Plan id="act-ii/the-hollow-brass" cle="veilleur" />
-        <Choix
-          options={[
-            {
-              quoi: 'Crawl over to him on all fours',
-              suite: 'No roll is needed. If a spider is awake, it comes and prods a character with the tip of one leg, then goes back to its corner.'
-            },
-            {
-              quoi: 'Fight the spider',
-              suite: 'If it lasts more than two rounds, Noise goes up by 1. The wreck contains a vial of oil, which gives +2 to one roll to open or jam a machine.'
-            },
-            {
-              quoi: 'Look at the words engraved on the workbench',
-              suite: 'They are an apprentice’s writing exercise. The drawings make it possible to read “push,” “carry,” and “grip,” the three words on the Guardroom door.'
-            }
-          ]}
-        />
+        <p>
+          The Keeper of the Plans, a metal spider the size of a dog, stands in the corner to the left of the entrance. If there are five or more players, a second spider clings to the ceiling directly above it. They sleep as long as Noise is at 0. At 1 or higher, they attack anyone who is standing, but they mistake anyone on all fours for a machine.
+        </p>
+        <p>
+          The surviving shepherd is hiding under the workbench. On the day he arrived, the slam of the door woke the spider, and he had to lie flat on his stomach for an entire night before it went back to sleep. His regular knocking on the pipe blends in with the sounds of the ruin and does not disturb it. When the characters come in, he signals to them with both hands to get down.
+        </p>
+        <p>
+          Characters who move on all fours reach him without a roll. If the spider is awake, it feels one of them with the tip of a leg, then returns to its corner. The characters can fight it, but Noise goes up by 1 if the combat lasts more than two rounds.
+        </p>
 
-        <BookHeading>The third shepherd wants to know where his friend is</BookHeading>
+        <BookHeading>Treasure</BookHeading>
         <p>
-          His name is Tamsin if your party comes from Wayrest, Iddar if they come from Sentinel. He dreamed of buying a flock of his own. He doesn’t come out of hiding right away, because first he checks them for pointed ears.
+          The wreck of a destroyed spider contains a vial of oil, which gives a +2 bonus on one roll to open or jam a machine.
         </p>
         <p>
-          “Are you with them? The ones who pay?” If they reassure him, he cries, and apologizes for it. “The one in the green jacket, I know. I was right behind him. But the other one? He took the door straight ahead. I called to him for two days. Have you seen him?”
+          Three Dwemer words are engraved on the workbench, each with a small drawing beside it. They are a writing exercise left behind by an apprentice. The drawings make it possible to read “push,” “carry,” and “grip,” the three words inscribed on the door in the Guardroom (area 7).
+        </p>
+
+        <BookHeading>The Survivor</BookHeading>
+        <p>
+          The shepherd is named Tamsin if the party comes from Wayrest, and Iddar if it comes from Sentinel. He was hoping to earn enough to buy a flock of his own. At first he stays under the workbench, because he is afraid that the characters were sent by the elves who paid him, and he checks them for pointed ears.
         </p>
         <p>
-          That friend died in the Guardroom, and the party may have already seen his body. Let your players choose their answer. The shepherd nods, then asks if they have any bread, and he talks while he eats.
+          Once he is reassured, he bursts into tears. He knows that the man in the green jacket is dead, but not what happened to his other companion, whom he spent two days calling. “He took the door straight ahead. Did you see him?” That man died in area 7. Let the players decide what their characters tell him.
         </p>
         <p>
-          “We ran the last bit of the corridor, didn’t even look. He was messing around with the drum, and I was poking around in here. His door opened, mine closed.” For ten days, he has been licking the water off the pipes.
+          The survivor then asks for food, since he has had nothing for ten days except the water that runs down the pipes. He explains that he and the other man ran the last stretch of the corridor. While he was searching this room, his companion was trying out the drum. When the door ahead opened, his own door closed.
         </p>
         <p>
-          He also knows about the secret staircase at the junction. “The panel swings round, near the corridor. I’d gone right up to the top. There were just two bolts to pull.” He stops chewing. “But we’d only had half the money. We’d get the rest when the job was done. So I came back down.”
+          He also tells the characters about the secret passage at the junction (area 4). He had climbed all the way up the stairs, and only two bolts stood between him and the outside. He came back down because half of their wages would be paid only when the work was finished.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Take him with them',
-              suite: 'He walks badly and needs a shoulder to lean on. If your players are worried about him, he can wait at the junction. In scenario 7, his story will make the mercenaries think twice.'
-            },
-            {
-              quoi: 'Leave him here and promise to come back',
-              suite: 'He agrees in return for a flask of water, and he asks their names, so he’ll know who to call for. His door will close the next time another one opens. One well-timed blow on the drum will be enough to free him.'
-            }
-          ]}
-        />
+        <p>
+          He is weak and needs a shoulder to lean on when he walks. The characters can take him with them or have him wait at the junction (area 4). In scenario 7, his account will make the mercenaries hesitate. He also agrees to stay in the room if the party promises to come back and leaves him a flask of water. In that case, he asks for their names, so that he knows who to call for. His door will close the next time another one opens, and the drum will have to be struck at the right moment to free him.
+        </p>
       </BookSection>
 
-      <BookSection title="Three cubes in front of a door">
-        <p>
-          The door straight ahead leads to the Guardroom, a large square chamber where three metal cubes rest on three pedestals. At the far end is a heavy door with no handle, and in it are three square holes the size of the cubes.
-        </p>
-        <p>
-          The second shepherd is lying there, in front of the middle hole, with a square burn on his chest. One of the cubes is still hissing softly on its pedestal, and the air smells of singed wool.
-        </p>
+      <BookSection title="7. The Guardroom">
+        <ALire>
+          <p>
+            Three metal cubes rest on three pedestals in the middle of a large square room. One of them is hissing softly. At the far end is a heavy door with no handle. Three square holes have been cut into it at chest height.
+          </p>
+          <p>
+            A man is lying in front of the middle hole. There is a square burn on his chest, and the air smells of singed wool.
+          </p>
+        </ALire>
         <Plan id="act-ii/the-hollow-brass" cle="garde" />
-        <RuleBox title="Which cube goes in which hole" label="Puzzle">
+        <p>
+          The body is that of the second shepherd. He put the steam cube in the middle hole, and the door threw it back at him.
+        </p>
+        <RuleBox title="The Three Cubes" label="Puzzle">
           <p>
-            <strong>What they see.</strong> The holes are at chest height, with a Dwemer word under each. From left to right: “push,” “carry,” and “grip.” The spider’s workbench teaches them to read these, or a Lore (Dwemer) roll, DC 12. Here “carry” means to hold up a weight, so tell your players that.
+            A Dwemer word is engraved under each hole: “push” on the left, “carry” in the middle, and “grip” on the right. The characters can read these words if they examined the workbench in area 6 or if they succeed on a DC 12 Lore (Dwemer) roll. Make it clear to the players that “carry” here means to hold up a weight.
           </p>
           <p>
-            <strong>What they feel when they touch them.</strong> The first cube is as heavy as a man, and it takes two people to lift it. The second is a magnet, and the weapon of whoever carries it stays stuck to it until it’s in place. The third spits steam and deals 2 damage, unless it’s handled through a wet cloth.
+            The cubes can be told apart by touch. The first weighs as much as a man, and it takes two people to lift it. The second is a magnet, and the weapon of whoever carries it stays stuck to it until the cube is in place. The third spits steam and deals 2 damage to anyone who picks it up without wrapping it in a wet cloth. The word under each hole describes what the matching cube does.
           </p>
           <p>
-            <strong>How it works.</strong> The word under the hole describes the job the cube does.
+            The steam cube, which pushes, goes on the left. The heavy cube goes in the middle, where its weight presses down on a pillar and carries the great door. The magnet, which grips metal, goes on the right. A click confirms each correct answer. At the third click, the door rises and stays open.
           </p>
           <p>
-            <strong>The solution.</strong> Steam pushes, on the left. The heavy cube presses down on a pillar and carries the great door, in the middle. The magnet grips metal, on the right. Each correct answer produces a click, and at the third, the door rises and stays up.
+            A cube placed in the wrong hole is thrown back at whoever was carrying it, who takes 1d6 damage, and Noise goes up by 1. A mechanical arm then comes down from the ceiling and returns the cube to its pedestal.
           </p>
           <p>
-            <strong>On a mistake.</strong> The hole spits the cube back at whoever was carrying it, dealing 1d6 damage, and Noise goes up by 1. A metal arm comes down from the ceiling and puts the cube back on its pedestal.
-          </p>
-          <p>
-            <strong>The clues.</strong> Suggest looking into the holes. They can see the end of a pipe on the left, the top of a pillar in the middle, and iron filings stuck to the inside on the right. Then remind them of the burn on the dead man. He had tried the steam cube in the middle.
+            If the players hesitate, suggest that they look inside the holes. The left hole contains the end of a pipe, the middle one the top of a pillar, and the right one iron filings stuck to its sides. After that, remind them of the burn on the dead man, which shows where the steam cube does not go.
           </p>
         </RuleBox>
         <Plan id="act-ii/the-hollow-brass" cle="cubes" />
-        <Choix
-          titre="If your players get tired of puzzling it out"
-          options={[
-            {
-              quoi: 'Lever the door up with a bar',
-              test: 'Athletics DC 15',
-              prix: 'Noise +1',
-              suite: 'It rises about two hand-widths. They wedge it, and everyone slides underneath.',
-              rate: 'the bar bends and the door drops back down.'
-            },
-            {
-              quoi: 'Go around by the crawlway',
-              suite: 'The party returns to the junction and opens the left-hand door.'
-            }
-          ]}
-        />
+        <p>
+          The door can be raised with a pry bar, which requires a DC 15 Athletics roll and increases Noise by 1. On a success, it lifts by two hand widths, and the characters wedge it open and slide underneath. On a failure, the bar bends and the door drops back down. The party can also return to the junction (area 4) and bypass the room through the crawlway (area 5).
+        </p>
       </BookSection>
 
-      <BookSection title="The giant asleep in the wall">
+      <BookSection title="8. The Giant’s Gallery">
         <p>
-          Only one room still lies between the party and the workshop, a gallery that takes two rounds to run through. In the first alcove on the left stands the centurion, as tall as two men, connected to the wall by three thick steam pipes.
-        </p>
-        <p>
-          Coming from the Guardroom, they enter at ground level. Coming from the crawlway, they arrive four meters up, on a catwalk fixed to the left-hand wall, with a ladder at the far end. Halfway along, a heavy iron gate hangs from the ceiling on a chain fastened to the right-hand wall. It can fall without touching the catwalk.
-        </p>
-        <p>
-          At the far end, near the ladder, a small door one and a half meters high opens by itself as the party approaches. That is the workshop. Point it out to your players as soon as they enter, and make it clear that the centurion is too big to fit through.
+          This long gallery is the last room before the workshop. It takes two rounds of running to cross it. A Dwarven Centurion, twice the height of a man, occupies the first alcove on the left, connected to the wall by three large steam pipes.
         </p>
         <Plan id="act-ii/the-hollow-brass" cle="galerie" />
-
-        <BookHeading>At Noise 0 or 1, the centurion is asleep</BookHeading>
         <p>
-          A thin stream of steam puffs from its helmet at regular intervals, and nothing else moves. Warn your players that running or a bright light will wake it.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Sneak past very quietly',
-              test: 'Stealth DC 13, group roll',
-              suite: 'It’s enough for half of them to succeed, whether on the ground or on the catwalk. The centurion’s head swivels to follow them, then returns to its place. They will have to roll again on the way back.',
-              rate: 'the centurion steps out of its alcove. The characters whose rolls succeeded act before it does.'
-            }
-          ]}
-        />
-
-        <BookHeading>At Noise 2, it is awake</BookHeading>
-        <p>
-          It advances on the nearest intruder and never runs. It can be beaten, but it is very tough, and the safest course is to slow it down and make for the small door. Its arm can reach the catwalk, so anyone who stops up there is in danger.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Cut one of its pipes',
-              test: 'Lockpicking or Athletics DC 13',
-              suite: 'Starved of steam, it loses its next turn. This works three times, once per pipe.',
-              rate: 'the pipe holds. If the roll misses by 1 to 4, it breaks anyway, and the steam deals 1d6 damage to the character.'
-            },
-            {
-              quoi: 'Drop the gate on it',
-              prix: 'The way back',
-              suite: 'One character lures it under the gate, another unhooks the chain. The centurion takes 2d6 damage and is pinned for two rounds. But the gate now blocks the room, and they will have to go back by the catwalk and the crawlway.'
-            },
-            {
-              quoi: 'Run to the small door',
-              suite: 'The run takes two rounds. On the ground, the centurion attacks one character each round. On the catwalk, it can only catch stragglers who stand still. The workshop is out of its reach.'
-            }
-          ]}
-        />
-
-        <BookHeading>At Noise 3, there are two of them</BookHeading>
-        <p>
-          If Noise reaches 3 while they are crossing, huge footsteps boom from a tunnel at the far end on the right. The second centurion arrives in two rounds, with no pipes to cut and too far from the gate. They have to reach the small door before it does.
+          Characters who come from the Guardroom (area 7) enter at floor level. Those who took the crawlway (area 5) arrive four meters higher, on a catwalk fixed to the left-hand wall, with a ladder leading down at the far end. In the middle of the room, a heavy iron gate hangs from the ceiling on a chain fastened to the right-hand wall. It can fall without touching the catwalk.
         </p>
         <p>
-          If Noise was already at 3, both of them can be heard walking from as far away as the Guardroom. Advise your players to take the crawlway. One character can run along the catwalk making a racket to draw them to the other end, at no risk as long as they don’t stop. The others climb down the ladder behind the centurions’ backs, and the runner joins them.
+          At the far end, near the ladder, a small door one and a half meters high opens by itself as the party approaches and leads into the workshop (area 9). Describe it to the players as soon as they enter, and point out that the centurion is too big to fit through it.
+        </p>
+
+        <BookHeading>The Sleeping Centurion (Noise 0 or 1)</BookHeading>
+        <p>
+          A thin stream of steam escapes from the centurion’s helmet at regular intervals. Warn the players that running or a bright light will wake it. To go unnoticed, the whole party makes a DC 13 Stealth roll, whether on the floor or on the catwalk. If at least half of the characters succeed, the centurion’s head turns to follow them, then swings back. Otherwise, it steps out of its alcove, and the characters who succeeded on their roll act before it does. The roll must be made again on the way back.
+        </p>
+
+        <BookHeading>The Waking Centurion (Noise 2)</BookHeading>
+        <p>
+          The centurion walks toward the nearest intruder and never runs. Its arm can reach the catwalk. It can be defeated, but it is extremely tough, and the party is better off slowing it down and making for the small door.
+        </p>
+        <p>
+          Cutting one of its pipes requires a DC 13 Lockpicking or Athletics roll and makes it lose its next turn. This can succeed three times, once per pipe. If the roll misses by 1 to 4, the pipe still gives way, but the steam deals 1d6 damage to the character. On a failure, the pipe holds.
+        </p>
+        <p>
+          The characters can also drop the hanging gate on the centurion. One of them lures it underneath while another unhooks the chain. No roll is needed. The centurion takes 2d6 damage and is pinned for two rounds. After that, the gate blocks the room, and the party will have to return by way of the catwalk and the crawlway. Tell the players about this consequence before they act.
+        </p>
+        <p>
+          Finally, they can run for the small door. On the floor, the centurion attacks one character in each of the two rounds it takes to get there. On the catwalk, it can reach only those who stop. The workshop is out of its reach.
+        </p>
+
+        <BookHeading>The Two Centurions (Noise 3)</BookHeading>
+        <p>
+          If Noise reaches 3 during the crossing, heavy footsteps echo from a tunnel at the far right. The second centurion enters the gallery two rounds later. It has no pipes to cut, and it is too far from the hanging gate to be caught under it. The characters must reach the small door before it does.
+        </p>
+        <p>
+          If Noise was already at 3, the characters can hear both centurions walking from the Guardroom. Advise the players to take the crawlway. One character can then run along the catwalk making as much noise as possible to draw the centurions to the other end of the room, which is safe as long as they do not stop. The others climb down the ladder behind the centurions, and the runner joins them afterward.
         </p>
       </BookSection>
 
-      <BookSection title="A ship with no mast and no sail">
+      <BookSection title="9. The Workshop">
         <ALire>
           <p>
-            You come in through the small door bent double. As you straighten up, you look for the ceiling and can’t find it. A metal ship as big as an inn rests on trestles in the middle of the room. It has no mast and no sail. On the workbenches, the tools are arranged by size, next to a cup.
+            You have to stoop to get through the small door. On the other side, the ceiling is lost in darkness. A metal ship as big as an inn rests on trestles, with no mast and no sails. Above its hull, long copper arms hold up three spheres. The workbenches are covered with tools sorted by size, and next to them is a cup.
           </p>
           <p>
-            Great copper arms hold three spheres above the hull. And at the very back, against the wall, a small blue light is pulsing in the dark. Three flashes, a pause, three flashes. It keeps time with the song, and that is where the song is coming from.
+            Against the far wall, a small blue light pulses in the dark. It flashes three times, goes out, then starts again, in time with the song. This is where the notes are coming from.
           </p>
         </ALire>
-        <p>
-          Let your players wander around, touch the hull, and look in the cup, where there’s a dry brown ring, like old tea. The machines don’t come in here. Ten minutes’ rest restores 1d6 Health and 2 Magicka to each character.
-        </p>
         <Plan id="act-ii/the-hollow-brass" cle="atelier" />
-
-        <BookHeading>The builders’ journal</BookHeading>
         <p>
-          At the foot of the hull, the engineers’ working notebook lies open on a stand. Its pages are metal, and it can be taken right away. Three of the drawings make sense even to someone who can’t read the text. Describe them one by one.
+          The machines do not enter the workshop. The characters can rest here for ten minutes, and each regains 1d6 Health and 2 Magicka. All that is left in the cup is a dry brown residue that looks like tea.
         </p>
-        <ul>
-          <li>Two circles, one in front of the other, above a ship. “Departure when the two moons are one.”</li>
-          <li>A small crystal set into a lock. “The small crystal is the key to the old machine, up there.”</li>
-          <li>An enormous crystal in the middle of the hull. “To lift the hull, a much bigger stone is needed, the heart.”</li>
+
+        <BookHeading>The Builders’ Journal</BookHeading>
+        <p>
+          The engineers’ working notebook lies open on a stand at the foot of the hull. Its pages are made of metal, and nothing prevents the characters from taking it. Three of the drawings can be understood without knowing the language of the Dwemer. Describe them one at a time.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li><strong>Two circles, one in front of the other, above a ship.</strong> “Departure when the two moons are one.”</li>
+          <li><strong>A small crystal set into a lock.</strong> “The small crystal is the key to the old machine, up there.”</li>
+          <li><strong>A huge crystal in the middle of the hull.</strong> “Lifting the hull will take a much larger stone, the heart.”</li>
         </ul>
         <p>
-          A character with knowledge of the Dwemer reads the sentences without a roll, and so does a party that has the manual or the mine survey. For anyone else, show only the drawings. Their contact in the city will read them the text at the end of scenario 7.
+          A character who is well versed in Dwemer lore reads these sentences without a roll, as does any party that has the manual or the mine survey. Otherwise, provide only the drawings. The characters’ contact in the city will translate the text at the end of scenario 7.
         </p>
-        <Choix
-          titre="Taking a closer look at the ship"
-          options={[
-            {
-              quoi: 'Study the hull and the drawings',
-              test: 'Lore (Dwemer or stars) DC 13',
-              suite: 'The character finds an empty socket in the hull, big enough to sit in. They realize that two crystals are needed, the small key and the enormous heart. In scenario 8, they will have +2 to convince a scholar.',
-              rate: 'the character comes away with the right pages and a completely wrong theory, which a scholar will correct later.'
-            }
-          ]}
-        />
 
-        <BookHeading>The tablet locked beneath the spheres</BookHeading>
+        <BookHeading>The Ship</BookHeading>
         <p>
-          Next to the journal, a locked frame protects the tablet, with the plans of the ship and the route to Masser. This is the treasure the Thalmor want. The frame is opened with the three spheres hanging above the ship, which can be reached by climbing onto the trestles.
+          A character who studies the hull and the drawings can make a DC 13 Lore (Dwemer or stars) roll. On a success, they discover an empty socket in the hull, large enough to sit in, and realize that the ship requires two crystals: the small key and an enormous heart. This discovery will give them a +2 bonus to convince a scholar in scenario 8. On a failure, they find the right pages but draw an entirely false theory from them, which a scholar will correct later.
         </p>
-        <RuleBox title="The three copper spheres" label="Puzzle">
+
+        <BookHeading>The Tablet</BookHeading>
+        <p>
+          Next to the journal, a locked frame protects the tablet, on which the plans of the ship and the route to Masser are engraved. This is the object the Thalmor have sent their mercenaries to bring back. The frame is connected to the three spheres that hang above the ship, which can be reached by climbing onto the trestles.
+        </p>
+        <RuleBox title="The Three Spheres" label="Puzzle">
           <p>
-            <strong>What they see.</strong> In the center, the biggest is Nirn, the characters’ world. Around it, two moons can be slid by hand along circular rails, Secunda on the small rail and Masser on the large one. Name them clearly.
+            The largest sphere, in the center, represents Nirn, the characters’ world. The other two are the moons, which can be slid by hand along circular rails, Secunda on the small rail and Masser on the large one. Name them clearly for the players. The moons must be returned to their position on the day of departure, one in front of the other, as in the sky the night before.
           </p>
           <p>
-            <strong>How it works.</strong> The moons have to be put back where they were on the day of departure, one in front of the other, as in the previous night’s sky.
+            A character standing with their back to the small door must push both moons all the way to the right, each against the stop at the end of its rail. Nirn, Secunda, and Masser then form a straight line. The frame opens, and a copper needle points to the place on Masser where the ship was supposed to land.
           </p>
           <p>
-            <strong>The solution.</strong> With their backs to the small door, they slide both moons all the way to the right, each against the stop on its rail. Nirn, Secunda, and Masser are then in a straight line. The frame opens, and a copper needle points to a spot on Masser, the place where the ship was supposed to land.
+            A mistake has no consequence and does not increase Noise. If the moons are lined up anywhere other than against the stops, the frame trembles but does not open. In that case, tell the players that they are getting close.
           </p>
           <p>
-            <strong>On a mistake.</strong> Nothing breaks and Noise doesn’t change. If the moons are lined up anywhere other than against the stops, the frame shudders without opening, and you can tell your players they’re almost there.
-          </p>
-          <p>
-            <strong>The clues.</strong> The first drawing in the journal, then your sheet of paper from the night before, then the two stops, which are both on the same side.
-          </p>
-          <p>
-            <strong>With a Khajiit in the party.</strong> The cat-folk live by the rhythm of the moons, whose position at a Khajiit’s birth decides what form that Khajiit will have as an adult. Give the player the solution and let them explain it to the others.
+            Three hints are available: the first drawing in the journal, the sheet you drew the night before, and the two stops, which are on the same side. The Khajiit, a people of cat-folk, grow into an adult form determined by the position of the moons at their birth. If one of the characters is a Khajiit, give the solution to that player and let them explain it to the others.
           </p>
         </RuleBox>
         <Plan id="act-ii/the-hollow-brass" cle="spheres" />
-        <Choix
-          titre="If your players get tired of puzzling it out"
-          options={[
-            {
-              quoi: 'Force the frame',
-              test: 'Lockpicking DC 14',
-              suite: 'The tablet comes out intact.',
-              rate: 'a corner of the tablet breaks off and stays in the frame, along with a piece of the route to Masser. In scenario 10, that route will be harder to calculate.'
-            }
-          ]}
-        />
-      </BookSection>
-
-      <BookSection title="The crystal that keeps the ruin alive">
         <p>
-          Against the back wall, the small crystal is set in a metal mount, cold and humming under their fingers. Just below it are five small bars and a mallet, the same as at the entrance. Point them out to your players.
+          Forcing the frame requires a DC 14 Lockpicking roll. On a success, the tablet is intact. On a failure, a corner breaks off and stays in the frame with part of the route to Masser, which will make the route harder to calculate in scenario 10.
+        </p>
+
+        <BookHeading>The Shard</BookHeading>
+        <p>
+          The shard is set in a metal mount against the far wall. It is cold and vibrates to the touch. Five small bars and a mallet, similar to those in the Threshold (area 2), are installed just below it. Point them out to the players.
         </p>
         <p>
-          Before anyone touches it, spell out the danger. The whole ruin lives off this crystal and will react if it’s torn out, even if they put a rock in its place. Advise them to take the tablet first, then let them talk it over.
+          Before anyone touches the shard, warn the players that it powers the whole ruin and that the ruin will react if it is torn out, even if another object is put in its place. Advise them to take the tablet first. The characters then have three options.
         </p>
-        <Choix
-          titre="What the players can do with the crystal"
-          options={[
-            {
-              quoi: 'Shut down the ruin before taking it',
-              suite: 'Play “The song backward.” After that the crystal comes out safely, but the traps die with the ruin and will be no use against the mercenaries.'
-            },
-            {
-              quoi: 'Tear it out and run',
-              prix: 'Noise 3 and all heavy armor',
-              suite: 'Play “Running with the crystal.” Tell them beforehand that nobody can drag heavy armor through the crawlway with two centurions behind them. The traps will work until dawn.'
-            },
-            {
-              quoi: 'Leave it there',
-              suite: 'The party leaves with the tablet and the journal, and the ruin goes on singing. But the mercenaries will come down and take the crystal, and the party will have to get it back from them in scenario 7.'
-            }
-          ]}
-        />
+        <p>
+          They can shut down the ruin by playing the song backward. The shard can then be removed safely, but the traps stop working and can no longer be used against the mercenaries.
+        </p>
+        <p>
+          They can also tear it out and run, as explained in “Tearing Out the Shard.” Noise immediately goes to 3. Warn the players that heavy armor cannot be dragged through the crawlway during the escape and that all of it will have to be left behind. The traps remain active until dawn.
+        </p>
+        <p>
+          Finally, they can leave it where it is and go back with the tablet and the journal. The ruin keeps running. The mercenaries will go down and take the shard, and the party will have to recover it from them in scenario 7. If a centurion is awake in the gallery, the party can avoid it by using the rungs and the hatch described in “Tearing Out the Shard,” then the catwalk and the crawlway. No roll is needed as long as nobody stops.
+        </p>
 
-        <BookHeading>How to shut down the ruin</BookHeading>
-        <RuleBox title="The song backward" label="Puzzle">
+        <RuleBox title="The Song Played Backward" label="Puzzle">
           <p>
-            <strong>What they see.</strong> A page of the journal shows two sequences of bars. The first is the song from the entrance, next to a door. The second is the same song backward, next to a centurion lying down. So the answer is written out for them, and that’s intentional, to reward a party that reads.
+            One page of the journal shows two sequences of bars. The first, drawn next to a door, is the song of the Threshold. The second, next to a centurion lying down, is the same sequence reversed. The song starts the ruin when it is played forward on the small bars, and shuts it down when it is played backward. Players who consult the journal therefore have the answer in front of them.
           </p>
           <p>
-            <strong>How it works.</strong> Played forward, the song starts the ruin up. Played backward, on the small bars, it stops it.
+            A character must strike the middle bar, the shortest bar, and then the longest bar, and keep silent for two breaths.
           </p>
           <p>
-            <strong>The solution.</strong> The middle one, the shortest, the longest, then two breaths of silence.
+            On a mistake, a jet of steam deals 2 damage to the character who is playing, and Noise goes up by 1.
           </p>
           <p>
-            <strong>On a mistake.</strong> A jet of steam deals 2 damage to the musician, and Noise goes up by 1.
-          </p>
-          <p>
-            <strong>The clues.</strong> The page of the journal, if nobody has turned to it. Then ask what could have happened to that centurion lying down.
+            If the players have not seen this page of the journal, show it to them. Then ask them what might have happened to the centurion lying down.
           </p>
         </RuleBox>
         <Plan id="act-ii/the-hollow-brass" cle="berceuse" />
-        <p>
-          On the last note, the humming stops, the lamps dim, the machines freeze, and all the doors open. This mountain had not been silent for thousands of years. Wait for a player to speak before you go on.
-        </p>
-        <Autrement titre="If the party wants to sleep in the silent ruin">
-          <p>
-            With at least 1 point of Head Start, they can, and they lose 1, which may add a mercenary. The company arrives in the evening, doesn’t dare go down, and camps on the trail. Scenario 7 then begins in the morning. At 0, voices are already echoing in the shaft and nobody gets a wink of sleep.
-          </p>
-        </Autrement>
 
-        <BookHeading>Running with the crystal</BookHeading>
+        <BookHeading>Shutting Down the Ruin</BookHeading>
         <p>
-          Once the crystal is torn out, the song turns into a howl and tools rain down off the workbenches. In the gallery, both centurions are up. One of them kneels at the small door and thrusts its arm through up to the shoulder, groping around.
+          When the reversed song ends, the humming stops for the first time in thousands of years. The lamps grow dim, the machines come to a halt, and all the doors open. The party can return to the junction (area 4) safely.
         </p>
         <p>
-          Your players will think they’re trapped. Show them right away the rungs above the small door, which lead up to a trapdoor. It opens onto the gallery catwalk.
+          If it has at least 1 point of Head Start left, the party can spend the night in the silent ruin. Head Start goes down by 1, which may add a mercenary to the troop. The mercenaries arrive in the evening, do not dare to come down, and camp on the path. Scenario 7 then begins in the morning. If Head Start is at 0, voices are already echoing in the shaft and no rest is possible.
+        </p>
+
+        <BookHeading>Tearing Out the Shard</BookHeading>
+        <p>
+          The song turns into a scream, and tools fall off the workbenches. Both centurions are up and moving in the gallery (area 8). One of them kneels in front of the small door and thrusts its arm through, up to the shoulder, groping for the intruders. If the characters destroyed the first centurion, the second wakes up alone and plays both parts, first at the door and then below the catwalk.
         </p>
         <p>
-          The run lasts two rounds, with the centurions right below, arms raised. Halfway across, a metal fist hits the catwalk from underneath and buckles it. Everyone makes an Athletics roll, DC 12. On a failure, the character falls to their knees and takes one attack before getting up again.
+          Immediately tell the players about the rungs fixed to the wall above the small door. They lead to a hatch that opens onto the catwalk in the gallery. The crossing takes two rounds, with the centurions directly below. Halfway across, a metal fist hits the catwalk and buckles it. Each character makes a DC 12 Athletics roll. On a failure, the character falls to their knees and suffers one attack before they can get up.
         </p>
         <p>
-          They abandon their heavy armor at the mouth of the crawlway and crawl to the junction, where the shock has jammed all three doors open. The spider is awake, but it stays in its own room. In the corridor, rows 3, 6, 11, and 14 are still trapped.
+          Heavy armor is left behind at the entrance to the crawlway (area 5), and the characters crawl back through it to the junction (area 4). There, the shock has jammed all three doors open. The spider is awake but does not leave area 6. Rows 3, 6, 11, and 14 of the corridor (area 3) are still trapped.
         </p>
-        <Autrement titre="If the party had destroyed the first centurion">
-          <p>
-            The second one wakes up alone and plays both parts, at the small door and then under the catwalk.
-          </p>
-        </Autrement>
-        <Autrement titre="If a centurion is guarding the gallery but the crystal is still in place">
-          <p>
-            The trapdoor, the catwalk, and the crawlway can be used in this case too, without a roll, as long as nobody stops.
-          </p>
-        </Autrement>
+      </BookSection>
+
+      <BookSection title="10. The Hidden Stairs">
+        <p>
+          These stairs start behind the pivoting panel at the junction (area 4) and climb to a large gate set into the cliff above the narrows. Two bolts hold it shut from the inside. The mercenaries believe the gate is sealed and do not watch it.
+        </p>
+      </BookSection>
+
+      <BookSection title="Leaving the Ruin">
+        <p>
+          The characters can catch their breath for a moment at the junction (area 4). If they promised the survivor that they would come back for him, remind the players.
+        </p>
+        <p>
+          If the shepherd is with them, he asks to see what they found, since his two friends died for it. He examines the tablet, or the journal if they do not have it, and waits for an explanation. Let the players give him one. He concludes that the elves sent the three of them to their deaths to test the traps, and he doubts that they will let the characters leave with such a thing.
+        </p>
+        <p>
+          Before you continue, make sure that the players have understood three points: the Thalmor want to go to Masser, the shard is the key to a machine located there, and the ship cannot fly without a much larger crystal. If the shepherd is not present, go over this information with them.
+        </p>
+        <p>
+          In the meantime, the mercenaries have taken up position in the narrows, west of the plateau, on the only path down to the valley. Ask the players which way their characters intend to leave.
+        </p>
+        <Plan id="act-ii/the-hollow-brass" cle="plateau" />
+        <p>
+          <strong>The shaft (area 1).</strong> If Yara was paid, her blue rope is lying at the bottom of the shaft, and the party knows that someone is waiting. If not, the rope is still in place, which is no guarantee that the plateau is deserted.
+        </p>
+        <p>
+          <strong>The hidden stairs (area 10).</strong> If the survivor shows them the pivoting panel, the characters can take the stairs right away. Without him, it takes them 1 hour to find it, unless they already know about it.
+        </p>
+        <p>
+          <strong>Waiting in the ruin.</strong> The characters can let the mercenaries come to them. This choice works in their favor mainly if the ruin is still running, because the lever in the corridor (area 3) then allows them to trigger the blades at the right moment.
+        </p>
       </BookSection>
 
       <Adversaires
@@ -687,133 +540,87 @@ export default function Page() {
             garde: 13,
             attaque: 13,
             degats: '1d6',
-            note: 'Armor 1. This is the Keeper of the Plans. It doesn’t leave its room.'
+            note: 'Armor 1. The Keeper of the Plans. Does not leave area 6.'
           },
           {
             nom: 'Dwarven Centurion',
-            nombre: '1, and a second if Noise is at 3',
+            nombre: '1, plus a second if Noise is at 3',
             sante: 36,
             garde: 13,
             attaque: 16,
             degats: '2d6',
-            note: 'Armor 2. The first loses a turn for each pipe cut. They don’t leave the gallery.'
+            note: 'Armor 2. The first loses one turn per pipe cut. Does not leave area 8.'
           }
         ]}
       />
 
-      <BookSection title="A brother waits outside">
+      <BookSection title="Conclusion">
         <p>
-          At the junction, the party can finally catch their breath. Remind your players about the shepherd shut in his room, if they promised him they’d come back.
-        </p>
-        <p>
-          If he is with them, he sits down against the drum and asks to see what they found. His two friends died for it, and nobody has told him what it was. He takes the tablet with the tips of his fingers, or the journal if they don’t have the tablet, and waits for an explanation. Let your players give it.
-        </p>
-        <p>
-          “So they wanted to go to the moon. And so do the elves.” He hands it back to them. “Us, they only sent us down to try out the traps. You think they’re going to let you go home with that?”
-        </p>
-        <p>
-          Fill in anything they miss, because what follows depends on it. The Thalmor want to go to Masser. The small crystal is the key to a machine up there. A ship like this won’t fly without a much bigger crystal. If the shepherd isn’t there, go over these points with your players before they climb out.
-        </p>
-        <p>
-          Meanwhile, the mercenaries have taken up position in the narrows, west of the plateau, on the only trail down to the valley. Ask your players which way they’re going out.
-        </p>
-        <Plan id="act-ii/the-hollow-brass" cle="plateau" />
-        <Choix
-          titre="Which way out"
-          options={[
-            {
-              quoi: 'Climb back up the shaft',
-              suite: 'Mention the blue rope. If Yara was paid, it has fallen to the bottom of the shaft, and the party knows someone is waiting for them. If not, it’s still hanging there, which proves nothing.'
-            },
-            {
-              quoi: 'Take the hidden staircase at the junction',
-              suite: 'The shepherd shows them the pivoting panel. Without him, it takes an hour to find. The staircase leads to the door in the cliff, which the mercenaries believe to be sealed.'
-            },
-            {
-              quoi: 'Wait for the mercenaries down below',
-              suite: 'It’s a good idea if the ruin is still running, for example by using the lever in the corridor to start the blades again at the right moment.'
-            }
-          ]}
-        />
-
-        <BookHeading>The shepherd in the wool cap</BookHeading>
-        <p>
-          Read this text when they come out of the shaft.
+          When the characters climb out of the shaft, read or paraphrase the following text.
         </p>
         <ALire>
           <p>
-            After all those hours underground, the icy air stings your eyes. The wind has come back, and the plateau looks deserted.
+            After the warmth of the ruin, the icy air stings your eyes. The wind has picked up again, and nothing is moving on the plateau.
           </p>
           <p>
-            A pebble rolls up against your boot. A man in a wool cap, lying flat behind a rock, signals you to get down. He counts you with his finger, counts you again, then cranes his neck to see if anyone else is coming out of the shaft.
+            A pebble rolls to your feet. Behind a rock, a man in a wool cap is lying flat on his stomach and signaling you to get down. He counts you with one finger, counts again, then stares for a long time at the mouth of the shaft.
           </p>
         </ALire>
-        <p>
-          He is a shepherd from the pass, the brother of the dead man in the green jacket. Every evening for ten days, he has climbed up here by a rock face only he knows, and he watches the shaft without daring to go down. He speaks in a whisper.
-        </p>
-        <p>
-          “There was one with a green jacket. Too big for him. It’s mine, I lent it to him because he’d be cold down there.” He wipes his nose. “He’s my brother. Did you see him?”
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Tell him the truth',
-              suite: 'He asks if his brother suffered, and what he died for. Then he points to the narrows. “There are people with weapons over there. I think it’s you they’re waiting for.” In scenario 7, the Perception roll to spot the ambush drops from DC 15 to DC 12, and the shepherd will help the party once from the heights.'
-            },
-            {
-              quoi: 'Lie or say nothing',
-              suite: 'Their faces tell him enough. He glances toward the narrows and disappears among the rocks without warning them. In scenario 7, he will try to hinder their escape.'
-            }
-          ]}
-        />
-        <p>
-          If the third shepherd is there, he breaks the news himself, and the two men hold each other for a long time. The survivor is too weak for the rock face and will follow the party down to the valley. If he is still under his workbench, the brother has to be told, and the people of the pass will go and get him. Otherwise, he will starve to death.
-        </p>
-        <p>
-          Your players may want to leave by the rock face. The shepherd looks at their packs and shakes his head. “You hang on up there by your fingertips. With that on your back, you’ll fall.”
-        </p>
-        <Autrement titre="If the party comes out by the door in the cliff">
-          <p>
-            The brother saw them open it. He joins them on the ramp outside the door, a finger to his lips, and points to an archer lying in wait below. He asks the same question, even more quietly. Skip the read-aloud text; the rest doesn’t change.
-          </p>
-        </Autrement>
-        <Autrement titre="If the party waits below">
-          <p>
-            The brother leans over the shaft and whispers his question into the dark. Since the walls carry sound, everyone hears it.
-          </p>
-        </Autrement>
-        <Autrement titre="If a shepherd died at the pass because of the party">
-          <p>
-            The people of the pass haven’t forgiven the characters for that death in scenario 5. No brother is there to wait for them or warn them, and nobody will go and fetch a shepherd left below.
-          </p>
-        </Autrement>
 
-        <BookHeading>The end of the session</BookHeading>
+        <BookHeading>The Shepherd in the Wool Cap</BookHeading>
         <p>
-          They still have to get all this back to their contact in the city, and the only trail goes through the narrows. End the session as the party sets off, or starts down the ramp from the cliff. If they have stayed underground, end it when they put out their lamps to wait in the dark. Scenario 7 picks up at that very moment.
+          This man is the brother of the shepherd in the green jacket. Every evening for ten days, he has climbed to the plateau by a rock face that only he knows, and watched the shaft without daring to go down. In a low voice, he asks the characters if they have seen a man wearing a green jacket that was too big for him. “It’s mine. I lent it to him so he wouldn’t be cold.”
         </p>
-      </BookSection>
+        <p>
+          If the characters tell him the truth, he wants to know whether his brother suffered and what he died for. He then warns them that armed people are waiting for them in the narrows. In scenario 7, the DC of the Perception roll to spot the ambush drops from 15 to 12, and the shepherd will help the party once from the heights.
+        </p>
+        <p>
+          If they lie or say nothing, he reads the answer on their faces. He glances toward the narrows and disappears among the rocks without warning them. In scenario 7, he will try to hinder their escape.
+        </p>
+        <p>
+          If the survivor is with the party, he breaks the news to the brother himself. He is too weak to climb down the rock face and will follow the characters to the valley. If he is still in area 6, the characters must tell the shepherd in the wool cap, so that the people of the pass can go and get him. Otherwise, he starves to death.
+        </p>
+        <p>
+          The characters cannot use the rock face. The shepherd explains that there is nothing to hold on to except by the fingertips, and that they would fall with everything they are carrying.
+        </p>
 
-      <BookSection title="What to write down for later">
+        <BookHeading>If the Party Does Not Leave by the Shaft</BookHeading>
         <p>
-          Each character gains +1 in a skill they used tonight. Write down the remaining Head Start, then check off what happened at your table.
+          If the characters leave by the gate in the cliff, do not read the text above. The shepherd saw them open it and joins them on the ramp outside. He signals them to keep quiet, shows them an archer lying in wait below, and asks his question in a whisper. If they wait in the ruin, he leans over the shaft and whispers it into the darkness. The walls carry his voice to the party. The rest of the encounter is unchanged.
         </p>
+
+        <BookHeading>If a Shepherd Died at the Pass</BookHeading>
         <p>
-          The party keeps the journal whatever happens, even after a disastrous escape, because Act III needs it.
+          If the characters caused the death of a shepherd in scenario 5, the people of the pass hold it against them. Nobody is waiting for them outside or warns them of the ambush, and nobody will go to fetch a survivor left in the ruin.
+        </p>
+
+        <BookHeading>End of the Scenario</BookHeading>
+        <p>
+          The characters need to bring their discoveries to their contact in the city, and the only path goes through the narrows. The scenario ends when they set out across the plateau or start down the ramp from the cliff. If they stayed in the ruin, it ends when they put out their lamps to wait for the mercenaries. Scenario 7 begins at that moment.
+        </p>
+
+        <BookHeading>Advancement</BookHeading>
+        <p>
+          Each character gains +1 in a skill they used during this scenario.
+        </p>
+
+        <BookHeading>Consequences</BookHeading>
+        <p>
+          Write down the remaining Head Start and the events that took place during the game. The characters keep the journal no matter what, even after a disastrous escape, because it is essential to Act III. The following table shows how the other events affect the rest of the campaign.
         </p>
         <Bilan
           lignes={[
-            { fait: 'The party has the whole tablet.', change: 'They have the plans of the ship and the route to Masser. The mercenaries are there to take them.', quand: 'Scenarios 7 to 10' },
-            { fait: 'The tablet lost a corner.', change: 'A piece of the route is missing, and the landing point will be harder to calculate.', quand: 'Scenario 10' },
-            { fait: 'The party shut down the ruin and took the crystal.', change: 'They have the key to the Pylon, and the traps are dead.', quand: 'Scenario 7' },
-            { fait: 'The party tore out the crystal.', change: 'They have the key to the Pylon. The traps work until dawn, and the lever in the corridor controls the blades.', quand: 'Scenario 7' },
-            { fait: 'The party left the crystal.', change: 'The mercenaries go down to get it. The party will have to take it back from them.', quand: 'Scenario 7' },
-            { fait: 'A door at the junction was forced.', change: 'It stays open, for the mercenaries too.', quand: 'Scenario 7' },
-            { fait: 'Yara was paid to keep watch.', change: 'Her cut rope warns the party. If Head Start was at 0 when they reached the shaft, the mercenaries have captured her. Otherwise, she is hiding at the top of the scree slope, a bank of loose stones in the narrows.', quand: 'Scenario 7' },
-            { fait: 'The survivor, Tamsin or Iddar, got out with the party.', change: 'He tells the mercenary captain what the Thalmor’s promises are worth. +2 to convince the captain.', quand: 'Scenario 7' },
-            { fait: 'The party told the shepherd in the cap the truth.', change: 'He helps them from the heights. If the party promised the people of the pass, in scenario 5, that they would look for the three shepherds, that promise is kept.', quand: 'Scenario 7' },
-            { fait: 'The party lied to the shepherd in the cap, or a shepherd died at the pass in scenario 5.', change: 'Stones will fall on the characters if they flee by the scree slope.', quand: 'Scenario 7' },
-            { fait: 'A character realized that the ship is missing two crystals.', change: '+2 to convince a scholar to help the party.', quand: 'Scenario 8' }
+            { fait: 'The party has the tablet, intact.', change: 'It has the plans of the ship and the route to Masser, which the mercenaries have orders to take from it.', quand: 'Scenarios 7 to 10' },
+            { fait: 'The tablet lost a corner.', change: 'Part of the route is missing, and the landing point will be harder to calculate.', quand: 'Scenario 10' },
+            { fait: 'The party shut down the ruin and took the shard.', change: 'It holds the key to the Pylon. The traps no longer work.', quand: 'Scenario 7' },
+            { fait: 'The party tore out the shard.', change: 'It holds the key to the Pylon. The traps remain active until dawn, and the lever in the corridor controls the blades.', quand: 'Scenario 7' },
+            { fait: 'The party left the shard.', change: 'The mercenaries go down and take it, and the party will have to get it back from them.', quand: 'Scenario 7' },
+            { fait: 'A door at the junction was forced.', change: 'It stays open, including for the mercenaries.', quand: 'Scenario 7' },
+            { fait: 'Yara was paid to keep watch.', change: 'Her cut rope warns the party. If Head Start was at 0 on arrival at the shaft, the mercenaries have captured Yara. Otherwise, she is hiding at the top of the scree, a slope of loose stones in the narrows.', quand: 'Scenario 7' },
+            { fait: 'The survivor, Tamsin or Iddar, got out with the party.', change: 'He tells the mercenaries’ captain what the promises of the Thalmor are worth, which gives a +2 bonus to convince the captain.', quand: 'Scenario 7' },
+            { fait: 'The party told the shepherd in the wool cap the truth.', change: 'The shepherd helps it from the heights. If, in scenario 5, the characters promised the people of the pass that they would look for the three shepherds, that promise is kept.', quand: 'Scenario 7' },
+            { fait: 'The party lied to the shepherd in the wool cap, or a shepherd died at the pass in scenario 5.', change: 'Stones fall on the characters if they escape down the scree.', quand: 'Scenario 7' },
+            { fait: 'A character realized that the ship requires two crystals.', change: 'They have a +2 bonus to convince a scholar to help the party.', quand: 'Scenario 8' }
           ]}
         />
       </BookSection>

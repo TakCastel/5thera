@@ -11,40 +11,40 @@
     "act": "III",
     "location": "The port of Anvil, on the Gold Coast"
   },
-  "summary": "Olvar knows all his men by their first names, and their children too, and in three days a fleet is going to attack his port. He commands the garrison at Anvil, on the west coast of the Empire. He has been asking for reinforcements since spring. What he got was a crate to guard in Warehouse 7, ahead of everything else, even the townspeople, with no explanation.\n\nThe characters arrive in scenario 9 for that crate. He demands an order signed by Legate Serena, the general he answers to. If he disobeys, he will be replaced by an officer capable of letting the district burn, and three hundred families live there.",
-  "appearance": "In his fifties, stocky and gray-bearded, he wears a fisherman’s coat over a cuirass spotted with rust. He sleeps three hours a night and leans on the furniture when he talks.",
-  "voix": "A big harbor voice. He talks to his soldiers like family and ends up doing it with everyone. He thinks out loud. “Right. I need people here, and I could use some over there. You, friend, can you swim?”",
+  "summary": "Captain Olvar Reet commands the garrison of Anvil, a port on the Empire’s west coast. In scenario 9, an enemy fleet is due to attack the city in three days. Olvar has been asking for reinforcements since spring, without success. His orders are to protect a crate stored in Warehouse 7 above all else, even at the expense of the townspeople.\n\nThis crate is precisely what the characters have come to collect. Olvar insists on a signed order from Legate Serena, the general he answers to. If he disobeys, he will be replaced by an officer willing to sacrifice the harbor district, where three hundred families live.",
+  "appearance": "Olvar is a stocky, gray-bearded Imperial in his fifties. He wears a fisherman’s coat over a cuirass pitted with rust. He is so exhausted that he leans on the furniture as he talks.",
+  "voix": "Olvar talks loudly, thinks aloud, and is soon on familiar terms with everyone. He knows his men by their first names. “I need people here, and I could use some over there. You, can you swim?”",
   "personality": [
-    "Blunt",
+    "Direct",
     "Under no illusions",
     "Fatherly"
   ],
   "goals": [
-    "He wants to hold the harbor gate for two hours, long enough to get the families behind the city walls.",
-    "His twenty militiamen are bakers and sailors armed with pikes. He is afraid they will run at the first assault.",
-    "He would like to know why this crate is worth more than his town. It holds the big aetherium stone, a crystal that can lift a ship."
+    "Olvar wants to hold the harbor gate for two hours, long enough to get the families to safety behind the city walls.",
+    "He is afraid that his twenty militia members, bakers and sailors armed with pikes, will run.",
+    "He wants to know why the crate matters more than his city. It contains the large aetherium stone, a crystal that can lift a ship into the air."
   ],
   "secrets": [
-    "On the morning of the battle, he disobeys and sends the warehouse guards to evacuate the townspeople. That is how the thieves get to the crate. He will admit it if he is asked why there was no guard on the door."
+    "On the morning of the battle, Olvar disobeys orders and sends the warehouse guards to evacuate the townspeople, which allows the thieves to reach the crate. He admits it if asked why the door was no longer guarded."
   ],
   "useInPlay": [
-    "The day before the attack, he unrolls a map of the port on a barrel and asks what he has forgotten. A good idea gives his militia 1 point of Morale. Morale measures their courage, and at 0 they run.",
-    "In the thick of the fighting, he needs the characters in two places, at the harbor gate and facing the enemy ballistas on the breakwater. Ask the question and let them choose.",
-    "If the gate falls, he covers his people’s escape and is killed."
+    "The day before the attack, he shows the characters the plan of the harbor and asks them what he has overlooked. A good idea gives his militia 1 point of Morale. Morale measures their courage, and they flee when it falls to 0.",
+    "During the battle, he needs the characters in two places: at the harbor gate, and on the breakwater facing the enemy ballistae. Let the players choose.",
+    "If the gate falls, he covers his militia’s retreat and loses his life doing so."
   ],
   "hooks": [
-    "If he lives, he sits down with the party after the battle and wants to know at last what was in the crate. If they tell him, he signs an order from the Legion, the Empire’s army. That paper is worth +2 in scenario 11 with Hestor Valens, a vault warden and a great stickler for the rules."
+    "If he survives, Olvar asks after the battle what was in the crate. If the characters tell him, he signs an order from the Legion, the Empire’s army. In scenario 11, this document gives a +2 bonus when dealing with Hestor Valens, a vault warden who is a stickler for regulations."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
-      "relation": "she gives him his orders",
-      "note": "He carries out almost all of them, then writes to explain why they were bad."
+      "relation": "his superior",
+      "note": "He carries out most of her orders, then writes to explain why they were bad ones."
     },
     {
       "slug": "sergeant-dalia-cassia",
-      "relation": "he relies on her",
-      "note": "This survivor of Fort Breakstone commands the gate when he is away. The militia obey her without her having to raise her voice."
+      "relation": "his second-in-command",
+      "note": "This survivor of Fort Breakstone commands the gate in his absence and has earned the militia’s respect."
     }
   ],
   "tags": [
@@ -58,7 +58,7 @@
     "attaque": 14,
     "sante": 22,
     "degats": "1d8",
-    "note": "Two attacks per round. Once per fight, he gives back 1 point of Morale to the militia defending the gate."
+    "note": "Two attacks per round. Once per combat, he restores 1 point of Morale to the militia defending the gate."
   },
   "scenarios": [
     "act-iii/storm-over-cyrodiil"

@@ -9,59 +9,59 @@
   ],
   "firstAppearance": {
     "act": "II",
-    "location": "The big city (archives, private meetings)"
+    "location": "The great city (archives, private meetings)"
   },
-  "summary": "Syllandil is an inquisitor of the Thalmor, the faction that rules the High Elves. He interrogates people, and he also supplies a secret construction site near Alinor, the capital, where the Thalmor are building a gigantic machine. He finds the parts, the old texts, and the scholars who can read them.\n\nHe used to be a history professor. He loves books, he thinks of himself as a reasonable man, and he gets nearly everything he wants with the right paperwork and a polite conversation. The characters first see him in scenario 4, when they spy on a secret meeting. If they get caught, they’ll find themselves sitting across from him.",
-  "appearance": "He’s an elderly High Elf, very tall, with nearly white hair and a rather kind face. He wears light armor under his dark robe. While you talk, he straightens any papers left lying around.",
-  "voix": "He speaks softly and worries about your comfort. He never makes threats, and he repeats his question as many times as it takes. “You’re not cold? We can have a blanket brought in. Good. Let’s start again from the beginning, if you don’t mind.”",
+  "summary": "Syllandil is an inquisitor of the Thalmor, the faction that rules the High Elves, and one of the main opponents of Act II. He conducts interrogations and supplies parts, ancient texts, and translators to a secret construction site near Alinor, the High Elf capital, where a gigantic machine is being built.\n\nA former history professor, he thinks of himself as a reasonable man and prefers proper paperwork and conversation to violence. The characters first catch sight of him in scenario 4, when they spy on a secret meeting. If they are captured, he is the one who interrogates them.",
+  "appearance": "Syllandil is an elderly, very tall High Elf with nearly white hair and a kindly face. He wears light armor under a dark robe and straightens whatever papers are in front of him.",
+  "voix": "Syllandil speaks softly and is concerned for his prisoners’ comfort. He never makes threats and repeats the same question as many times as necessary. “You’re not cold? Good. Let’s start again from the beginning, if you don’t mind.”",
   "personality": [
     "Cultured",
     "Ruthless",
     "Patient"
   ],
   "goals": [
-    "He has to gather the scholars and old texts the project needs.",
-    "He is preparing an expedition to the Hollow Brass, a ruin built by the Dwemer, a vanished people of engineers. He has promised a departure date and means to keep it.",
-    "Secret papers known as “the dossier” were stolen from the Thalmor, and he has to silence everyone who has read them. He needs the full list first, so he wants the characters alive to give him names."
+    "Syllandil must gather the scholars and ancient texts the construction site needs.",
+    "He is preparing an expedition to the Hollow Brass, a ruin built by the Dwemer, a vanished people of engineers. He has committed to a departure date and intends to keep to it.",
+    "He must silence everyone who has read the dossier, the secret documents stolen from the Thalmor. Since he first has to draw up a complete list of them, he needs the characters alive."
   ],
   "secrets": [
-    "A young thief named Kesta Rook was in debt. He bought up what she owed, and he makes her search travelers’ bags at the Dark Lantern, the inn where the characters are staying.",
-    "He doesn’t know what is being built with his parts. He asked twice, then grew too frightened to press the point. It’s the Numidium, a metal giant that can crush a city."
+    "He has bought up the debt of a young thief, Kesta Rook, and forces her to search the luggage of guests at the Dark Lantern, the inn where the characters are staying.",
+    "He doesn’t know what the parts he supplies are for. He asked twice, then no longer dared to press the matter. They are being used to rebuild the Numidium, a metal giant that can crush a city."
   ],
   "useInPlay": [
-    "In scenario 4, he runs the secret meeting the characters listen in on from their hiding place next door. Take care to describe his white hair and his perfectly squared stacks of paper, because your players need to recognize him later.",
-    "If they’re arrested during Act II, he is the one who interrogates them. He keeps coming back to the same question: who else has read these papers? Lying to him takes a DC 15 Speech roll. He ends up releasing them no matter what, and he has them followed.",
-    "In scenario 9, during the battle of Anvil, he commands the soldiers who come to steal the great aetherium stone, a crystal that makes ships fly. If the mercenary captain Cassian Vel has gone back to working for the Thalmor, Cassian takes his place."
+    "In scenario 4, he presides over the secret meeting that the characters spy on. Emphasize his white hair and his neatly aligned papers so that the players can recognize him later.",
+    "If the characters are arrested in Act II, he tries to find out who else has read the documents. Lying to him requires a DC 15 Speech roll. Whatever the result, he eventually releases them and has them followed.",
+    "In scenario 9, during the battle of Anvil, he commands the soldiers sent to steal the large aetherium stone, a crystal that can make a ship fly. If the mercenary captain Cassian Vel has returned to the service of the Thalmor, Cassian commands them instead of Syllandil."
   ],
   "hooks": [
-    "If the characters give him someone’s name during the interrogation, soldiers arrest that person the same night.",
-    "By scenario 15, the war is over. If he’s alive, he is writing a history of it. He sends the characters the chapter about them and asks whether it contains any errors. There’s one on every page, always in his favor."
+    "If the characters give up a name during the interrogation, soldiers arrest that person the same night.",
+    "If he is alive in scenario 15, he is writing a history of the war. He sends the characters the chapter that concerns them and asks them to point out the errors. There is one on every page, always in his favor."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "his colleague",
-      "note": "They’ve worked together for a long time. Vaelor watches people, and Syllandil interrogates them."
+      "note": "They have worked together for a long time. Vaelor watches the suspects, and Syllandil interrogates them."
     },
     {
       "slug": "justiciar-larethil",
-      "relation": "they serve the same master",
-      "note": "Larethil attacked the prison in scenario 1 and let the characters escape. He read her report and noted all her mistakes in the margins. Shortly afterward, she was recalled and punished."
+      "relation": "an officer who serves the same master",
+      "note": "Larethil attacked the prison in scenario 1 and let the characters escape. Syllandil annotated every mistake in her report. Shortly afterward, she was recalled and punished."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "his master",
-      "note": "The archmage runs the project. Syllandil gets his orders by letter, and he is afraid every time he opens one."
+      "note": "He receives his orders by letter from the archmage, who runs the construction site, and opens them with dread."
     },
     {
       "slug": "thief-kesta-rook",
-      "relation": "he forces her to spy",
-      "note": "She works off her debt by going through luggage for him. If the party helped her hide, she breaks into his rooms at the end of scenario 5 and steals the characters’ descriptions."
+      "relation": "a thief he forces to spy",
+      "note": "She is paying off her debt by searching luggage for him. If the party has helped her hide, she breaks into his quarters at the end of scenario 5 and steals the characters’ descriptions."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
-      "relation": "he hired him",
-      "note": "He is paying him to go to the Hollow Brass. He gave him a ring that proves he acts for the Thalmor, and written orders to leave no witnesses."
+      "relation": "a mercenary he has hired",
+      "note": "He is paying him to search the Hollow Brass. He has given him a ring proving that he acts in the name of the Thalmor, and written orders to leave no witnesses."
     }
   ],
   "stats": {
@@ -69,7 +69,7 @@
     "attaque": 14,
     "sante": 12,
     "degats": "1d10",
-    "note": "He attacks at range with Destruction magic. He wraps himself in smoke and lets his soldiers finish the job. In scenario 9, if he commands the soldiers at the harbor, use the officer profile (Guard 14, Attack 14, Health 22, 1d8, 2 attacks)."
+    "note": "Attacks at range with Destruction magic. He surrounds himself with smoke and leaves his soldiers to finish the fight. In scenario 9, if he commands the soldiers at the harbor, use the officer profile (Guard 14, Attack 14, Health 22, 1d8, 2 attacks)."
   },
   "scenarios": [
     "act-ii/city-of-paper-and-quiet-knives",

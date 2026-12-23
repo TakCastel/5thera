@@ -9,42 +9,42 @@
   ],
   "firstAppearance": {
     "act": "II",
-    "location": "The Dark Lantern inn, in the big city of Act II"
+    "location": "The Dark Lantern inn, in the great city of Act II"
   },
-  "summary": "Her master keeps a notebook. Every time Kesta Rook brings him a stolen paper, he crosses out a line of the debt her father left behind, and he asks her if she has eaten. One day she read over his arm. He was adding more at the bottom, and she understood that she would never be free.\n\nAt twenty-two, she lives in a cubbyhole under the stairs of the Dark Lantern inn. At night she opens travelers’ luggage for the Thalmor, the faction that rules the High Elves, and steals a few purses to muddy the trail. In scenario 5, Bren the innkeeper sets the party on the thief’s track. He doesn’t know that he feeds her every evening.",
-  "appearance": "A slight Breton with bitten nails, her hood up even at the table. She shivers in summer clothes. Her brooch of dull glass is magical: look away, and her face fades from your memory.",
-  "voix": "She bites first, then it all comes out at once, too low to make out. “I don’t know anything. Ask somebody else.” Have your players make her repeat it. She’ll speak more slowly the second time, and it will be the truth.",
+  "summary": "Kesta Rook is the thief at work in the Dark Lantern inn, in the great city of Act II. At twenty-two, she is paying off a debt left by her father by searching travelers’ luggage for the Thalmor, the faction that rules the High Elves. She also steals a few purses to conceal what she is really looking for. She has discovered that her master increases the debt as she repays it.\n\nIn scenario 5, the innkeeper Bren asks the party to find the thief. He does not know that it is the young woman he feeds every evening, who lives in a cubbyhole under his stairs. The characters can turn her in or help her escape her employers.",
+  "appearance": "Kesta is a frail Breton with bitten nails who keeps her hood up even at the table. She shivers in summer clothes. Her brooch of tarnished glass is magical: her face fades from the memory of anyone who looks away.",
+  "voix": "She begins by snapping at people, then confides in them all at once, too quietly to be understood. If asked to repeat herself, she speaks more slowly and tells the truth. “I don’t know anything. Ask somebody else.”",
   "personality": [
     "Quick and wary",
-    "worn out from being afraid"
+    "Exhausted by fear"
   ],
   "goals": [
-    "Leave the city before she stops being useful, because she knows how her masters dismiss people who aren’t.",
-    "Pay off a debt that keeps growing. She goes on out of habit, and because she’s told it can be done."
+    "Leave the city before her masters have no further use for her, because she knows that they would have her killed.",
+    "Repay a debt that never stops growing. She carries on out of habit, and because she is always told that it can be done."
   ],
   "secrets": [
-    "Her master is Inquisitor Syllandil. He is looking for “the dossier,” three stolen sheets of paper, and for everyone who has read them. She soon realizes that means the characters.",
-    "The brooch is on loan from Syllandil. She plans to take it with her when she leaves.",
-    "Under her blanket she keeps a page stolen from the inquisitor that shows the way to the Hollow Brass, the ruin the party is looking for. She meant to use it as a weapon against him."
+    "Her master is Inquisitor Syllandil. He is looking for the dossier and for everyone who has read its three documents. She quickly realizes that this means the characters.",
+    "Syllandil lent her the brooch. She intends to run away with it.",
+    "Under her blanket, she hides a page stolen from the inquisitor that shows the way to the Hollow Brass, the ruin the party is looking for. She was planning to use it against him."
   ],
   "useInPlay": [
-    "Leave the door clear and speak softly, and she stays. Block her way and she takes off across the rooftops, and catching her requires a DC 14 Athletics roll.",
-    "Bren’s name stops her cold. She eats his soup and robs his guests, and she’s ashamed of it."
+    "She agrees to talk if the characters speak to her calmly and leave the door clear. If they block her way, she flees across the rooftops, and catching her requires a DC 14 Athletics roll.",
+    "She stops if anyone mentions Bren. She is ashamed of stealing from the guests of the man who feeds her."
   ],
   "hooks": [
-    "If the party hid her, she comes back on the last night of scenario 5. Nobody saw her come in. She lays their own description on the table, stolen from Syllandil’s desk.",
-    "In scenario 8, the spy Silene will be quicker to trust people who helped her."
+    "If the party hid her, she returns unseen on the last night of scenario 5. She gives them the characters’ own description, stolen from Syllandil’s desk.",
+    "In scenario 8, the spy Silene is quicker to trust characters who helped Kesta."
   ],
   "connections": [
     {
       "slug": "innkeeper-bren-kastor",
-      "relation": "her benefactor, and her victim",
-      "note": "He sets aside a bowl for a shy girl he couldn’t describe if he tried."
+      "relation": "her benefactor",
+      "note": "Every evening he sets aside a bowl for a shy young woman whose face he can never recall. She steals from his guests."
     },
     {
       "slug": "inquisitor-syllandil",
       "relation": "her creditor",
-      "note": "He always speaks to her kindly, and she knows he would have her killed without hesitating."
+      "note": "He always speaks to her gently, and she knows that he would have her killed without hesitation."
     }
   ],
   "stats": {
@@ -52,7 +52,7 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Cornered, she fights back. Otherwise, she runs."
+    "note": "She tries to flee and defends herself only if cornered."
   },
   "scenarios": [
     "act-ii/quiet-work-and-sharp-teeth"

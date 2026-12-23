@@ -10,59 +10,59 @@
   ],
   "firstAppearance": {
     "act": "II",
-    "location": "The big city (rare book shop)"
+    "location": "The great city (rare book shop)"
   },
-  "summary": "Nahla has stuffed a rag into the bell on her door so that the street won’t hear her customers come in. She keeps a tiny bookshop in the big city of Act II, and there is little money in books. So she lives off the discreet meetings held in her back room.\n\nIn scenario 4, the characters are looking for the one person who can read their map, and that person is in hiding. Nahla can bring them to her shop that very evening. She likes the characters, and she asks them for a favor all the same.",
-  "appearance": "This elegant Redguard, in her forties and a little plump, dresses in dark blue or green. She studies your shoes, then your hands, and serves tea before she names a price.",
-  "voix": "She gets carried away over a binding and turns very calm the moment there is money to count. State the price, then leave a silence. “Touch it, go on, touch it, it’s survived two fires. For your friend, it’s twenty. I know. Twenty.”",
+  "summary": "Nahla bint-Sahir is a bookseller in the great city of Act II who specializes in rare texts. The trade brings in little, and she lives mainly off the discreet meetings she arranges in her back room.\n\nIn scenario 4, she puts the characters in touch with the only person able to read their map, who is hiding from the Thalmor. She likes them, but insists on payment or a favor in return.",
+  "appearance": "Nahla is an elegant, slightly plump Redguard in her forties who dresses in dark blue or green. She studies her visitors’ shoes, then their hands, and pours them tea before naming a price.",
+  "voix": "Nahla is enthusiastic about her books and becomes very calm when the talk turns to money. She names her price, then says nothing more. “For your friend, it’s twenty. I know. Twenty.”",
   "personality": [
     "Hospitable",
-    "Good at bargaining",
-    "Ready to take risks for her shop"
+    "Skilled at bargaining",
+    "Willing to take risks for her shop"
   ],
   "goals": [
-    "Her bookshop has to stay open and above suspicion.",
-    "She collects people who owe her something, just in case.",
-    "One day she would like to brick up the back room and sell nothing but books."
+    "Nahla wants her bookshop to stay open and above suspicion.",
+    "She does favors so that there will be people in her debt if she ever needs them.",
+    "She hopes one day to give up her clandestine activities and sell nothing but books."
   ],
   "secrets": [
-    "Last year she rented the back room to some foreign collectors. They were men of the Thalmor, the faction that rules the High Elves. She is ashamed of it and hides it from everyone.",
-    "She still has the list of the books they asked for, all of them about the Dwemer, a vanished people of engineers."
+    "Last year, she rented her back room to foreign collectors who were in fact working for the Thalmor, the faction that rules the High Elves. She is ashamed of it and has told no one.",
+    "She has kept the list of the books they asked for. All of them deal with the Dwemer, a vanished people of engineers."
   ],
   "useInPlay": [
-    "In Wayrest, she arranges the meeting with the archivist Celinne Fairmont, and in Sentinel with the merchant Salim Jarin. She asks for twenty septims or a favor.",
-    "The favor is to get back an old mine survey she lent to the apprentice Sera Linne. The Thalmor want it, Nahla has sworn she has never heard of it, and her name is written inside.",
-    "If Celinne or Salim is arrested, she stands in for them until scenario 8, for twenty septims, because she is risking prison. She returns the papers Salim hid and lends her survey, which gives +2 on one Lore roll in the ruin of scenario 6."
+    "Nahla arranges the meeting with the archivist Celinne Fairmont in Wayrest, or with the merchant Salim Jarin in Sentinel. She asks for twenty septims or a favor.",
+    "The favor is to recover an old mine survey she lent to the apprentice Sera Linne. The Thalmor are looking for this document, and Nahla has sworn she knows nothing about it, even though her name is written in it.",
+    "If Celinne or Salim is arrested, she takes their place until scenario 8 in return for twenty septims, because she is risking prison. She returns the papers Salim hid and lends the party her survey, which gives a +2 bonus on one Lore roll in the ruin in scenario 6."
   ],
   "hooks": [
-    "For twenty septims she sells a valuable piece of information: the fence Lysa Venn is describing the travelers to the Thalmor.",
-    "In scenario 5, she can put up the thief Kesta Rook for twenty septims if the healer Maren has no room left."
+    "For twenty septims, she reveals that the fence Lysa Venn is selling descriptions of travelers to the Thalmor.",
+    "In scenario 5, she can shelter the thief Kesta Rook for twenty septims if the healer Maren has no room left."
   ],
   "connections": [
     {
       "slug": "factor-salim-jarin",
-      "relation": "they do business together",
-      "note": "He handles the ships and she handles the people. They trade favors without keeping accounts."
+      "relation": "her business partner",
+      "note": "Salim provides the boats and Nahla the people who can be trusted."
     },
     {
       "slug": "archivist-celinne-fairmont",
-      "relation": "they help each other in secret",
-      "note": "She buys documents from the archivist that are officially lost."
+      "relation": "her secret ally",
+      "note": "She buys documents from the archivist that have been declared lost."
     },
     {
       "slug": "tavern-runner-pip",
-      "relation": "he carries her messages",
-      "note": "The errand boy reads all her mail. She knows, and she writes accordingly."
+      "relation": "her messenger",
+      "note": "Pip reads all her mail. She knows it and words her letters accordingly."
     },
     {
       "slug": "apprentice-sera-linne",
-      "relation": "she lent her a book",
-      "note": "She worries as much about the girl as about her survey, but the survey is all she talks about."
+      "relation": "an apprentice to whom she lent a book",
+      "note": "She is as worried about the young woman as she is about her survey, but the survey is all she mentions."
     },
     {
       "slug": "innkeeper-bren-kastor",
-      "relation": "he sends her customers",
-      "note": "The innkeeper sends her travelers who are too shy to push open her door."
+      "relation": "an innkeeper who sends her customers",
+      "note": "He refers travelers to her who wouldn’t dare come on their own."
     }
   ],
   "scenarios": [

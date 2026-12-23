@@ -3,26 +3,26 @@ import { BookPage } from '@/components/BookPage'
 import { Hero } from '@/components/Hero'
 import { ACTS, SCENARIOS, scenarioHref } from '@/lib/scenarios'
 
-export const metadata = { title: 'The scenarios' }
+export const metadata = { title: 'The Scenarios' }
 
 export default function Page() {
   return (
     <BookPage>
       <Hero
         art="act-ii"
-        eyebrow="Game master"
-        title="The scenarios"
-        subtitle="The road your players will travel, from their cell in Fort Breakstone to the great red moon."
+        eyebrow="Game Master"
+        title="The Scenarios"
+        subtitle="Fifteen scenarios in four acts, from the escape from Fort Breakstone to the journey to Masser."
       />
       <div className="content mb-12">
         <p>
-          You have fifteen evenings ahead of you, and each one picks up where the last left off. That matters, because people remember your players. A smuggler they left behind on the first night can still be angry with them two scenarios later, and the promises they make in the capital will be called in right up to the end.
+          The campaign consists of fifteen scenarios divided into four acts. Each one takes about one session to play and begins where the previous one ends. The party’s decisions have lasting consequences. A smuggler abandoned in scenario 1 may still hold it against the characters in scenario 3, and promises made in the capital follow them to the end of the campaign.
         </p>
         <p>
-          The scenarios are grouped into four acts. Click an act’s title to find out what happens in it, what the players don’t know yet, and what you will need to write down for later.
+          Each act has its own introduction, which you can open by selecting the act’s title. It covers the background, the course of events, any special rules, and the information to write down for later.
         </p>
         <p>
-          If you are new to the campaign, start with <Link href="/campagne">the whole story from beginning to end</Link>, then read the Act I page and the first scenario. Skim the second one too before you play, since a group in a hurry can reach it on the first evening. The others can wait until your players get close to them.
+          If you are new to the campaign, start with <Link href="/campagne">the campaign overview</Link>, then read the introduction to Act I and the first scenario. Skim the second scenario as well, since a fast-moving party can reach it during the first session. You can read the others as the characters approach them.
         </p>
       </div>
       {ACTS.map((act) => (

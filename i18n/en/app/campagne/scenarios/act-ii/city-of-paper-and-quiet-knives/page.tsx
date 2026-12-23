@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Adversaires } from '@/components/Adversaires'
 import { ALire } from '@/components/ALire'
-import { Autrement } from '@/components/Autrement'
 import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
-import { Choix } from '@/components/Choix'
 import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
@@ -16,718 +15,628 @@ export const metadata: Metadata = { title: 'Whispers in the Great City' }
 export default function Page() {
   return (
     <ScenarioPage id="act-ii/city-of-paper-and-quiet-knives">
-      <BookSection title="In short">
+      <BookSection title="Introduction">
         <p>
-          Your players enter a great port on the Iliac Bay with a map stolen from the Thalmor, the faction in power among the High Elves. It leads to a mountain ruin, the Hollow Brass, but it’s written in numbers and miners’ signs. A friend from prison gave them the name of someone who can decipher it. For weeks now, that person has been in hiding.
+          This scenario opens Act II. The characters arrive in a great city on the Iliac Bay with a map of a mountain ruin, the Hollow Brass, and no way to decipher the notes written on it. A friend of Ammar’s could read them, but that friend has been in hiding for several weeks.
         </p>
         <p>
-          They have three days to find them, win their trust, and spy on a secret Thalmor meeting. Meanwhile, a charming young elf is asking about them in every inn in town. Let your players enjoy lying, changing names, and spotting a face in the street that they saw the day before. Any bit of small talk can help them or give them away.
+          The party has three days to find this person, secure their help, and then spy on a secret meeting of the Thalmor, the faction that rules the High Elves. In the meantime, a spy is questioning the townsfolk about the characters. Every careless act brings him closer and may lead to their arrest.
+        </p>
+
+        <BookHeading>Background</BookHeading>
+        <p>
+          After Justiciar Larethil’s failure, the Thalmor handed the search for the escapees to <Pnj slug="agent-vaelor">the spy Vaelor</Pnj>, a young High Elf with charming manners. His orders are to recover the documents stolen by the bookkeeper <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, seize any copies, and identify everyone who has read them. He is certain that the fugitives will look for a scholar, and he is waiting for them in the city.
+        </p>
+        <p>
+          Vaelor poses as an antiquarian who has been robbed and promises a reward to anyone who helps him. This cover story gives him access to the gate register and an excuse to question the healers. In Wayrest, the guards know what he really does and have orders to assist him.
+        </p>
+        <p>
+          The documents prove that the Thalmor are secretly buying machines made by the Dwemer, a people of engineers who vanished thousands of years ago. The parts are being used to rebuild the Numidium, a giant made of metal. No one in the city knows that name, including Vaelor. Do not reveal it to the players.
         </p>
       </BookSection>
 
-      <BookSection title="What the players don’t know">
+      <BookSection title="Running the Adventure">
+        <BookHeading>Two Possible Cities</BookHeading>
         <p>
-          The charming elf is <Pnj slug="agent-vaelor">the spy Vaelor</Pnj>. His superiors put him in charge of hunting the escapees after Justiciar Larethil failed. She had attacked Fort Breakstone to recover three sheets stolen by the bookkeeper <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>. Vaelor doesn’t go chasing down roads. The thieves will need a scholar to read those sheets, so he waits for them where the scholars live. He wants the papers, the copy if there is one, and the name of everyone who has read them.
+          The scenario takes place in Wayrest or in Sentinel, depending on the destination chosen at the end of scenario 3. Both cities share the same map, inhabitants, and events, and the following table summarizes the differences. Passages that apply to only one city always name it. Everything else applies to both. Ammar’s friend is referred to as <strong>the contact</strong>.
         </p>
-        <p>
-          In both cities, he passes himself off as an antiques buyer who has been robbed, and he promises a reward. That’s his excuse for looking through the gate register and questioning the healers. In Wayrest, the guards know his real job and have orders to help him.
-        </p>
-        <p>
-          The three sheets prove that the Thalmor are buying up Dwemer machines everywhere they can, the work of a people of engineers who vanished thousands of years ago. They’re using them to rebuild a metal giant, the Numidium. Nobody in the city knows that name, not even Vaelor, and your players mustn’t hear it yet.
-        </p>
-      </BookSection>
+        <div className="table-wrap">
+          <table className="stat-table">
+            <thead>
+              <tr>
+                <th></th>
+                <th>Wayrest</th>
+                <th>Sentinel</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Thalmor</strong></td>
+                <td>Permitted to investigate, with the guard’s help</td>
+                <td>Banned, present under false identities</td>
+              </tr>
+              <tr>
+                <td><strong>Advantage</strong></td>
+                <td>Forged papers give +2 to Speech</td>
+                <td>A bribe gives +2 to Speech</td>
+              </tr>
+              <tr>
+                <td><strong>Contact</strong></td>
+                <td>Celinne Fairmont, archivist</td>
+                <td>Salim Jarin, merchant</td>
+              </tr>
+              <tr>
+                <td><strong>Meeting place</strong></td>
+                <td>Theodric Marelle’s apartment</td>
+                <td>The Three Jars warehouse</td>
+              </tr>
+              <tr>
+                <td><strong>Place of detention</strong></td>
+                <td>An office next to the archives</td>
+                <td>The hold of a ship</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
 
-      <BookSection title="In the characters’ bags">
+        <BookHeading>Sequence of Events</BookHeading>
         <p>
-          Have everyone empty their bags before you start. The party has either Ammar’s dossier, a leather case sealed with three feathers around an eye, or the copy of the map, drawn in prison by the smuggler S’rifa. They also have half of a small bone stick. Ammar’s friend keeps the other half, and the two pieces fitted together will serve as a password.
+          On the first day, the characters pass through the gate (area 1), find lodging, and can explore the city as they please (areas 2 to 4). On the second day, they search for the contact with the help of a bookseller (areas 5 and 6) and meet them that evening (scene 7). On the third evening, they spy on the Thalmor meeting (scenes 8 and 9). The arrest (scene 10) can happen at any time.
         </p>
-        <p>
-          The common purse holds about twenty septims, the gold coins of the Empire, or nothing if everything was left at the fort. A good weapon is worth thirty.
-        </p>
-      </BookSection>
-
-      <BookSection title="The city at the end of the road">
-        <p>
-          Open with the city chosen at the end of scenario 3. The story is the same on both sides of the bay, but people lie differently in each. We’ll use “the contact” for Ammar’s friend, who is Celinne in Wayrest and Salim in Sentinel.
-        </p>
-
-        <BookHeading>Wayrest and its bells</BookHeading>
-        <ALire>
-          <p>
-            You hear Wayrest before you see it. Every guild has its own bell, no two of them agree on the time, and everybody shouts to be heard over the din. Behind the city wall, slate roofs climb a hill. The air smells of wet wool and warm beer.
-          </p>
-          <p>
-            Bunches of dried herbs hang on the doors outside the walls. An old woman is selling them along the line. “Keeps off werewolves! Two for a septim!” Nobody laughs, and plenty of people buy. Farther on, under the arch, two High Elves in black and gold robes watch the travelers go by. The city guards are standing behind them.
-          </p>
-        </ALire>
-        <p>
-          Wayrest belongs to the Bretons of High Rock, a people descended from both humans and elves, with magic in many of their families. The province has stayed in the Empire, and the peace treaty allows the Thalmor to conduct investigations there. You need a document for everything here. A forged one gives +2 to Speech, but on a roll that falls short by 5 or more, the fraud is discovered and Suspicion, explained below, goes up by 2 instead of 1.
-        </p>
-        <p>
-          In the line, <Pnj slug="scribe-pellan-wyr">Pellan Wyr</Pnj>, a scribe at the archives, is telling his troubles to anyone who’ll listen. The Thalmor have reserved nine shelves in his library, all of them on the Dwemer and the moons. “The Dwemer, all right, that I can understand. But the moons? Who’s scared of a book about the moons?” He doesn’t have the answer. The Thalmor are preparing a voyage to Masser, the great red moon, and the party will find that out in scenario 6.
-        </p>
-
-        <BookHeading>Sentinel and its wooden swords</BookHeading>
-        <ALire>
-          <p>
-            The road runs down to the sea between two rows of horses for sale. Sentinel is white from end to end, and so noisy that you can’t tell the blacksmiths’ hammers from the hoofbeats. It smells of cumin, tar, and horse dung.
-          </p>
-          <p>
-            Against the city wall, some thirty children are practicing the same move over and over with wooden swords. Their old swordmistress corrects an elbow with the tip of her cane. A merchant with pointed ears crosses the street. The cane stops, so do the children, and thirty pairs of eyes follow him until he lowers his hood. He’s a Wood Elf. The lesson starts again.
-          </p>
-        </ALire>
-        <p>
-          The Redguards have revered the sword since Yokuda, the continent of their ancestors, which the sea swallowed. When the Empire gave up southern Hammerfell to the High Elves, they rejected the treaty, went on fighting alone, and took back their land. The Thalmor are banned from the city. A coin slipped into the right hand, though, gives +2 to Speech. On a roll that falls short by 5 or more, its new owner keeps the coin and reports the party, and Suspicion goes up by 2 instead of 1.
-        </p>
-        <p>
-          On the docks, a rumor has been going around since summer. Strangers are paying the price of silver for Dwemer scrap, and the junk dealer who refused to sell found his shop burned down.
-        </p>
-      </BookSection>
-
-      <BookSection title="The clerk at the south gate">
-        <p>
-          The line moves toward a small table and a big register. Explain the following rule to the players while they wait their turn, because it starts here.
-        </p>
-        <RuleBox title="What the Thalmor know about the party" label="Rule">
-          <p>
-            Write “Suspicion” on a sheet of paper everyone can see, with a number from 0 to 6. You’ll need it in scenario 5 too.
-          </p>
-          <p>
-            <strong>At the start.</strong> 0 points. Add 1 if the Thalmor already know their faces (end of scenario 3), and 1 if they bring weapons or a uniform of the Legion, the army of the Empire, into the city.
-          </p>
-          <p>
-            <strong>Failed roll in the city.</strong> +1 point, even for a group roll. If the roll fell short by 1 to 4 points, the character succeeds anyway, and this point is their minor complication. If it fell short by 5 or more, read “On a failure.” When a failure mentions Suspicion, that replaces this point and isn’t added to it. Fights and interrogations don’t count.
-          </p>
-          <p>
-            <strong>At 3,</strong> Vaelor has their description. Bren, the innkeeper, warns them and recommends Maren’s infirmary. From now on, the contact will only meet them in the cellar of the bookshop.
-          </p>
-          <p>
-            <strong>At 6,</strong> the party is arrested (“If the party gets arrested”), then the number drops back to 3.
-          </p>
-          <p>
-            <strong>To lower it by 1,</strong> there are three ways, each usable once: change clothes and inns, pay to have a register or a description altered, or spend a whole day in hiding.
-          </p>
-        </RuleBox>
-        <p>
-          <Pnj slug="gate-clerk-oren-hale">Oren Hale</Pnj>, the clerk, has kept this register for eleven years. He doesn’t mind lies, as long as his page stays tidy. In Wayrest, the forger <Pnj slug="riven-sloane">Riven Sloane</Pnj> left the party with false papers before turning back. In Sentinel, the merchant <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj> has gone in by the caravan gate. Either way, the characters are on their own, and they need a name, a trade, and a reason to be here. Give them two minutes to agree on it in whispers. The traveler ahead of them has just gotten his own village wrong, and two guards are walking toward him.
-        </p>
-        <p>
-          “Next. Name, trade, purpose of visit. One person talking, please.” Oren dips his pen. He only looks up at the first hesitation. “You were a draper a minute ago, back there in the line.”
-        </p>
-        <p>
-          If a player asks him about the register, he points to a column of underlined names. “There’s an antiques buyer who comes to look at it in the evening. He was robbed, he’s after the thieves. He’s underlined some very respectable people.”
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Make up a story',
-              test: 'Speech DC 11',
-              suite: 'The false names go in the register, next please. Riven’s papers give +2.',
-              rate: 'the party gets in, with the words “check again” next to their names. Suspicion +1, or +2 if they showed false papers.'
-            },
-            {
-              quoi: 'Give their real names',
-              prix: 'Suspicion +1',
-              suite: 'Vaelor has the list of the fort’s prisoners and spots them that same evening. Suspicion doesn’t change if Sergeant Dalia declared them dead in scenario 1.'
-            },
-            {
-              quoi: 'Buy a line in the register',
-              prix: '20 septims',
-              suite: 'Oren writes whatever they dictate. He also puts down their real description on a second page, which he’ll sell to Vaelor on the third evening. Suspicion will then go up by 1.'
-            },
-            {
-              quoi: 'Sneak past behind his back',
-              test: 'Stealth DC 12, group roll',
-              suite: 'A wagon tarp will do, or a horse untied at the right moment. The register holds no trace of them.',
-              rate: 'a guard drags them back to the table by the collar. Oren writes “check again.” Suspicion +1.'
-            }
-          ]}
-        />
-        <Autrement titre="If the party wants to get Oren’s second page back">
-          <p>
-            Pip, the errand boy at the inn, knows about the racket and tells anyone who treats him well. Oren will give up his page for forty septims or a good weapon, provided they come before the meeting on the third evening.
-          </p>
-        </Autrement>
-      </BookSection>
-
-      <BookSection title="A bed and a little money">
         <Plan id="act-ii/city-of-paper-and-quiet-knives" cle="ville" />
         <p>
-          Everything is within a twenty-minute walk. For this first day, let the players wander around, sell what they can, and choose where to sleep. They’ll meet the bookseller and the contact on the second day, and spy on the Thalmor on the third evening. Wherever they ask a question, show them a young elf in a brown coat at the end of the street, already thanking someone.
+          No two locations are more than a twenty-minute walk apart. Wherever the characters ask questions, mention a young elf in a brown coat at the end of the street, taking his leave of a passerby. This is Vaelor.
         </p>
 
-        <BookHeading>The elf at the Dark Lantern</BookHeading>
+        <BookHeading>What the Party Is Carrying</BookHeading>
         <p>
-          The Dark Lantern, on the market square, is the travelers’ inn. <Pnj slug="innkeeper-bren-kastor">Bren Kastor</Pnj>, the owner, an old soldier, serves a thick stew and never asks his guests where they’re from. On the first evening, if Suspicion is 2 or less, the elf in the brown coat is having dinner there alone. Even if their portrait is going around at the border, he hasn’t received it yet. All he sees is a group of tired strangers, and he pulls up a chair for them.
+          Before you begin, check what the characters have with them. They hold either the dossier or the copy of the map made by the smuggler S’rifa. They also have half of a small bone stick, and the contact keeps the other half. Their shared purse contains about twenty septims, the Empire’s gold coins, or nothing if they left everything at the fort. A good weapon is worth thirty septims.
         </p>
-        <p>
-          “Take this one, it doesn’t wobble. You’ve come a long way. Ten days? Forgive me, it’s your boots, I’m an antiquarian, I put a date on everything I see.” He orders a round. “Some old papers of mine were stolen. Worthless, except to me. If anyone were to ask you for a translator, would you think to let me know?”
-        </p>
-        <p>
-          He wants to know their names, their trade, and which road they took. Play the conversation without a roll and compare their answers with Oren’s register. At the first contradiction, he smiles and writes a line in his notebook, and Suspicion goes up by 1. If the players turn down the drink, he apologizes for bothering them. If they ask about the papers, he talks of old family letters, then pays and holds the door for them. The players will see him again at the meeting, and then they’ll know who they were drinking with.
-        </p>
-        <Autrement titre="If the party exposes Vaelor or another spy in the street">
+
+        <RuleBox title="Suspicion" label="Rule">
           <p>
-            In Wayrest, the guard arrests the accuser. Their friends have to apologize and pay to get them back. In Sentinel, the crowd throws the spy out of the city, but the whole neighborhood has seen the characters and Suspicion goes up by 2. The following night, two Thalmor soldiers in plain clothes come for revenge. If the spy was Vaelor, he gets back in by sea before the meeting, in a different coat.
+            Suspicion measures how much the Thalmor know about the party, on a scale from 0 to 6. Keep track of it where everyone can see it, and explain the rule to the players while their characters are waiting at the city gate. It is also used in scenario 5.
           </p>
-        </Autrement>
-
-        <BookHeading>Wet footprints in the morning</BookHeading>
-        <p>
-          In the morning, Bren is on his hands and knees scrubbing the floor. Wet footprints lead from the back door, which he locked himself, to the foot of the stairs. There they simply stop. “A leak,” he says when they catch him at it.
-        </p>
-        <RuleBox title="The thief under the stairs" label="For the GM">
           <p>
-            Kesta Rook lives in a cubbyhole hidden under the steps. At night she searches the luggage for the Thalmor, and her magic brooch wipes her face from everyone’s memory. The party will meet her in scenario 5. If a character keeps watch, she stays in her hiding place and the floor is dry in the morning. Bren notices, and that’s what will give him the idea of hiring the party.
+            The party begins with 0 points. Add 1 point if the Thalmor already know the characters’ faces (see the end of scenario 3), and 1 point if they carry weapons openly in the city or wear a uniform of the Legion, the Empire’s army.
+          </p>
+          <p>
+            Any missed roll in the city, including a group roll, raises Suspicion by 1. Combat and interrogation rolls are exceptions. When the text gives a different change in Suspicion on a failure, it replaces this point instead of adding to it.
+          </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li><strong>3 points.</strong> Vaelor obtains a description of the characters. The innkeeper Bren warns them and advises them to stay at the infirmary (area 4). The contact now agrees to meet them only in the cellar of the bookshop (area 5).</li>
+            <li><strong>6 points.</strong> The characters are arrested. Go to scene 10, after which Suspicion drops to 3.</li>
+          </ul>
+          <p>
+            There are three ways to lower Suspicion by 1 point, and each works only once: changing both clothes and inns, paying to have a register or a description altered, or staying hidden for a full day.
           </p>
         </RuleBox>
-
-        <BookHeading>Lysa the fence</BookHeading>
-        <p>
-          West of the market, <Pnj slug="fence-lysa-venn">Lysa Venn</Pnj>, a small red-haired Breton covered in rings, sells crockery by day and stolen goods at any hour. There’s a door behind her curtain. For a coin, she lets customers in a hurry slip out that way.
-        </p>
-        <p>
-          “Oh, sweetheart, that’s pretty. Is it yours? No, don’t answer that. Half price, and I never saw you.”
-        </p>
-        <p>
-          In fact she never forgets a face, and Vaelor buys descriptions from her. When Suspicion reaches 3, it’s because she has talked about the party. Nahla, the bookseller they’ll meet on the second day, knows this and sells the secret for twenty septims.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Sell to Lysa',
-              suite: 'Half price, cash in hand, no questions asked. A good weapon brings in fifteen septims.'
-            },
-            {
-              quoi: 'Sell to an honest merchant',
-              prix: 'Suspicion +1',
-              suite: 'The fair price, in exchange for a signature on a receipt. Vaelor reads receipts too.'
-            },
-            {
-              quoi: 'Pay Lysa to mislead Vaelor',
-              prix: '10 septims, Suspicion -1',
-              suite: 'Only possible if the party knows about her little sideline. Vaelor scares her, and she’s delighted to send him looking for two nuns and a giant. This counts as an altered description.'
-            }
-          ]}
-        />
-
-        <BookHeading>Maren and the man asking about burns</BookHeading>
-        <p>
-          To the east, against the city wall, <Pnj slug="healer-maren-dusk">Maren Dusk</Pnj> runs the infirmary of Mara, the goddess of compassion. She heals one Wound per night, with no roll. She’ll also put up people who’d rather not give a name, if they carry water and change the sheets. From the second day on, she drops a wrung-out sheet into a character’s arms and steers them aside.
-        </p>
-        <p>
-          “Hold this for me. An antiquarian came by, a High Elf, charming. He wanted to know if I’d treated any burns. Funny question for an antiquarian. I gave him three names, three people who died last winter. Sooner or later he’ll go and look at the graves.”
-        </p>
-        <p>
-          Vaelor is looking for survivors of the fire at the fort. If a player asks Maren why she takes the risk, she answers that her mother nursed the wounded of both sides during the war. “She didn’t ask them their names. Take the other end, would you?”
-        </p>
-
-        <RuleBox title="The baker on Main Street" label="Something is off">
+        <RuleBox title="Successes and Failures" label="Rule">
           <p>
-            On the first day, have the characters buy hot bread on the corner of Main Street. The next day, a barber runs the same shop. His father was already shaving customers there before him, and the whole street will vouch for it. When he gives them their change, there’s flour on the coins.
-          </p>
-          <p>
-            Offer no explanation at the table. Each test of the Numidium lets through a piece of another history of the world, and this is one of them. The players will understand in scenario 10.
+            As in the previous scenarios, a roll is a failure only if it falls short of the DC by 5 points or more. If it falls short by 1 to 4 points, the action still succeeds, and the point of Suspicion the party gains is the complication. See <Link href="/regles">the rules</Link> for details.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="The contact is away traveling">
+      <BookSection title="1. The South Gate">
         <p>
-          At the archives in Wayrest and at the trading house in Sentinel, visitors get the same answer: “Away traveling, we don’t know when they’ll be back.” While they’re being told this, a curtain moves on the second floor. Ammar’s letters stopped all at once, and the contact is afraid of having been given up. In fact Ammar hasn’t betrayed anyone.
+          The road ends at the south gate, where a line of travelers is waiting to be entered in the register. Read or paraphrase the text for the city you have chosen.
         </p>
-        <p>
-          The trail runs through Pip and Nahla. If the players start on the first day, Pip approaches them that evening and Nahla sees them in the morning.
-        </p>
-        <Autrement titre="If the players show the bone stick or watch for the contact in the street">
+
+        <BookHeading>In Wayrest</BookHeading>
+        <ALire>
           <p>
-            They save time. The contact recognizes Ammar’s stick, covers it with one hand, and looks around. “Not here! At Nahla’s, the bookseller.” They hurry off almost at a run, and they’ll come to the meeting. The party no longer needs Pip.
+            Dozens of bells are ringing at once behind a high rampart, each keeping its own time. Above the walls, houses with slate roofs climb the side of a hill. The wind carries a smell of wet wool and warm beer.
           </p>
-        </Autrement>
-
-        <BookHeading>Pip sells a shortcut</BookHeading>
+          <p>
+            Dried herbs are nailed to the doors outside the walls, and an old woman is selling bunches of them to travelers to keep werewolves away. Many people are buying. Under the archway, two High Elves in black and gold robes watch the line. The city guards stand one step behind them.
+          </p>
+        </ALire>
         <p>
-          <Pnj slug="tavern-runner-pip">Pip</Pnj>, thirteen, is the errand boy at the Dark Lantern. He has listened to the party question half the neighborhood, and he sits down at their table in a coat three sizes too big.
+          Wayrest is a city of Bretons, a people descended from both humans and elves, and magic runs in many of their families. The province belongs to the Empire, and the peace treaty allows the Thalmor to conduct investigations there. Any official business requires the proper document. A forged one gives a +2 bonus to Speech rolls, but on a failure the fraud is discovered and Suspicion rises by 2 instead of 1.
         </p>
         <p>
-          “You just go around asking that out loud? Traveling, my foot, your friend ordered a meat pie yesterday. You gotta go through Madam Nahla, the bookseller. I’ll take her a note, that’s two septims. Three if it’s urgent. Is it urgent?”
-        </p>
-        <p>
-          Pip reads all the mail he carries, the party’s included, and admits it without a blush if they ask. So far, he has lied to the strangers who pay him to watch the guests.
+          In the line, the scribe <Pnj slug="scribe-pellan-wyr">Pellan Wyr</Pnj> is complaining to anyone who will listen. The Thalmor have reserved nine shelves in the archives where he works, all on the Dwemer and the moons, and he cannot see what they want with the moons. The Thalmor are in fact preparing a voyage to Masser, the great red moon, as the characters will discover in scenario 6.
         </p>
 
-        <BookHeading>Nahla’s book</BookHeading>
+        <BookHeading>In Sentinel</BookHeading>
+        <ALire>
+          <p>
+            The road runs down to the sea between rows of horses for sale. Below lies a city of white walls. The clang of its forges reaches you along with the smells of cumin, tar, and manure.
+          </p>
+          <p>
+            At the foot of the rampart, some thirty children are drilling with wooden swords under the eye of an old woman with a cane. A merchant with pointed ears walks past, and the drill stops. Every child watches him until he lowers his hood and shows the face of a Wood Elf. The drill resumes.
+          </p>
+        </ALire>
         <p>
-          <Pnj slug="bookseller-nahla-bint-sahir">Nahla bint-Sahir</Pnj> keeps a tiny bookshop northwest of the market, and arranges discreet meetings in her back room. A rag muffles the bell over the door. She examines her visitors’ shoes, then their hands, and pours them tea. She can bring them the contact tonight, in return for a favor.
+          The Redguards have honored the sword since the days of Yokuda, the sunken continent their ancestors came from. When the Empire ceded southern Hammerfell to the High Elves, they rejected the treaty and won back their land alone. The Thalmor are banned from the city. A bribe of one coin gives a +2 bonus to Speech rolls, but on a failure the person keeps the money and reports the party, which raises Suspicion by 2 instead of 1.
         </p>
         <p>
-          “Yesterday the Thalmor asked me for a mine survey. I swore I’d never had it. It’s with young <Pnj slug="apprentice-sera-linne">Sera Linne</Pnj>, the translator’s apprentice, with my name on the first page. You bring it back to me, and tonight you see your friend.”
-        </p>
-        <p>
-          Why doesn’t she go herself? “There’s a man watching the girl, and the whole neighborhood knows me. You only got here yesterday. A little more tea?”
+          A rumor has been going around the harbor since summer. Foreigners are paying the price of silver for Dwemer scrap, and a junk dealer who refused to sell them his had his shop burned down.
         </p>
 
-        <BookHeading>The man with the fish</BookHeading>
+        <BookHeading>The Clerk</BookHeading>
         <p>
-          Sera, twenty, is standing frozen at the corner of her street, a little north of the market, hugging her bag. She lives twenty paces away with Theodric Marelle, one of the last translators of Dwemer. The Thalmor are forcing the old man to work, and have his apprentice followed to keep him in line. The man assigned to her has been planted in front of the fishmonger’s for half an hour. He has already put the same fish back four times, and the fishmonger is starting to take it personally.
+          <Pnj slug="gate-clerk-oren-hale">Oren Hale</Pnj> has kept the gate register for eleven years. He does not much mind being lied to as long as he never has to cross anything out. He asks a single spokesperson for each traveler’s name, trade, and reason for visiting, and looks up only when one answer contradicts another.
+        </p>
+        <p>
+          The characters face him on their own. In Wayrest, the forger <Pnj slug="riven-sloane">Riven Sloane</Pnj> left them before they reached the gates, after giving them forged papers. In Sentinel, the merchant <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj> has gone in through the caravan entrance. Give the players two minutes to agree on a story.
+        </p>
+        <p>
+          Registering under false identities requires a DC 11 Speech roll, with a +2 bonus for Riven’s papers. On a failure, the party is let in anyway, but Oren writes “check again” next to their names. Suspicion rises by 1, or by 2 if the characters presented forged papers.
+        </p>
+        <p>
+          If the characters give their real names, Vaelor recognizes them that very evening from his list of the fort’s prisoners, and Suspicion rises by 1. It does not change if Sergeant Dalia reported them dead in scenario 1.
+        </p>
+        <p>
+          The party can also slip past the desk with a successful DC 12 group Stealth roll, for example by hiding under the tarp of a wagon or turning a horse loose as a distraction. In that case the register holds no trace of the characters. On a failure, a guard brings them back to Oren, who enters them with the note “check again,” and Suspicion rises by 1.
+        </p>
+        <p>
+          If asked about his register, Oren shows them several names underlined by an antiquarian who comes to consult it every evening in the hope of finding the people who robbed him.
+        </p>
+
+        <BookHeading>The Second Page</BookHeading>
+        <p>
+          For twenty septims, Oren writes down whatever the characters dictate, with no questions asked. He also records their true description on a second page, however, and sells it to Vaelor on the third evening. Suspicion then rises by 1.
+        </p>
+        <p>
+          Pip, the errand boy at the inn (area 5), knows about this practice and tells characters who treat him well. Oren agrees to give up the page for forty septims or a good weapon, provided the party comes for it before the meeting on the third evening.
+        </p>
+      </BookSection>
+
+      <BookSection title="2. The Dark Lantern">
+        <p>
+          Most travelers stay at this inn on the market square. Its owner, <Pnj slug="innkeeper-bren-kastor">Bren Kastor</Pnj>, is a former soldier who never asks his guests any questions.
+        </p>
+
+        <BookHeading>The Antiquarian</BookHeading>
+        <p>
+          On the first evening, if Suspicion is 2 or lower, Vaelor is dining alone in the common room. He has not yet received the wanted poster posted at the border, and unless he has read their real names in the register, he takes the characters for ordinary travelers. He invites them to his table and buys them drinks. He tells them that some old papers were stolen from him and asks them to let him know if they hear of anyone looking for a translator.
+        </p>
+        <p>
+          Vaelor wants to know their names, their trades, and the road they took. Play out this conversation without rolls and compare the players’ answers with what they told Oren (area 1). At the first contradiction, Vaelor smiles and writes something in his notebook, and Suspicion rises by 1.
+        </p>
+        <p>
+          If the characters decline his invitation, he apologizes and does not press them. If they ask about the stolen papers, he mentions family letters and takes his leave. He does not give his name. The characters will recognize him at the meeting (scene 8).
+        </p>
+
+        <BookHeading>Exposing a Spy</BookHeading>
+        <p>
+          The characters may publicly accuse Vaelor or another Thalmor spy. In Wayrest, the guard arrests the accuser, and the rest of the party must apologize and pay to secure their release.
+        </p>
+        <p>
+          In Sentinel, the crowd drives the spy out of the city, but the whole neighborhood has seen the characters and Suspicion rises by 2. The following night, two Thalmor soldiers in plain clothes attack them in retaliation. If the spy was Vaelor, he returns by sea before the meeting, wearing a different coat.
+        </p>
+
+        <BookHeading>The Footprints</BookHeading>
+        <p>
+          In the morning, Bren is mopping up wet footprints. They start at the back door, even though he locked it, and stop at the foot of the stairs. If the characters catch him at it, he claims there is a leak.
+        </p>
+        <p>
+          The footprints belong to Kesta Rook, a thief who hides in a cubbyhole under the steps. Every night she searches the guests’ bags on behalf of the Thalmor, and a magical brooch wipes her face from the memory of anyone who sees her. If a character keeps watch, she stays in her hiding place and the floor is dry in the morning. Bren notices, and this is what will convince him to hire the party. The characters will meet Kesta in scenario 5.
+        </p>
+
+        <RuleBox title="The Baker on Main Street" label="Strange event">
+          <p>
+            On the first day, the characters walk past a bakery on the corner of Main Street and can buy warm bread there. The next day, the shop belongs to a barber. He says he inherited it from his father, who was also a barber, and all the neighbors confirm it. The coins he gives as change are covered in flour.
+          </p>
+          <p>
+            This vision is caused by the Numidium. Each time it is tested, a fragment of another history of the world shows through. Give the players no explanation before scenario 10.
+          </p>
+        </RuleBox>
+      </BookSection>
+
+      <BookSection title="3. Lysa’s Shop">
+        <p>
+          West of the market, <Pnj slug="fence-lysa-venn">Lysa Venn</Pnj>, a small red-haired Breton with rings on every finger, sells crockery as a front for her business as a fence. For one coin, she lets customers who are being chased escape through a door hidden behind a curtain.
+        </p>
+        <p>
+          Lysa buys any item at half its value and does not ask where it came from. A good weapon therefore brings fifteen septims. An honest merchant pays full price but requires a signature on a receipt. Vaelor checks these receipts, and Suspicion rises by 1.
+        </p>
+
+        <BookHeading>Lysa’s Descriptions</BookHeading>
+        <p>
+          Lysa never forgets a face, and she sells descriptions to Vaelor. When Suspicion reaches 3, she is the one who has told the spy about the party. The bookseller Nahla (area 5) knows about this arrangement and sells the secret for twenty septims.
+        </p>
+        <p>
+          Characters who have learned of it can pay Lysa ten septims to give Vaelor a false description. She is afraid of him and gladly agrees to deceive him. Suspicion drops by 1, which counts as having a register or a description altered.
+        </p>
+      </BookSection>
+
+      <BookSection title="4. The Infirmary of Mara">
+        <p>
+          This infirmary, built against the rampart, is dedicated to Mara, the goddess of compassion. <Pnj slug="healer-maren-dusk">Maren Dusk</Pnj>, who runs it, heals one Wound per night, with no roll. She also gives a bed to anyone who wishes to remain anonymous, provided they carry water and change the sheets, and she can hide a person who is being hunted. If asked why she takes the risk, she speaks of her mother, who treated the wounded of both sides during the war.
+        </p>
+        <p>
+          From the second day on, Maren takes one of the characters aside to warn them. A High Elf antiquarian came to ask whether she had treated any burns, and it made her suspicious. Vaelor is in fact looking for survivors of the fire at the fort. She gave him the names of three patients who died last winter, but sooner or later he will find their graves.
+        </p>
+      </BookSection>
+
+      <BookSection title="5. Nahla’s Bookshop">
+        <p>
+          The characters know the contact’s name, but the contact is refusing visitors. Ammar’s letters stopped without warning, and the contact fears having been named, although Ammar gave no one away. At the archives in Wayrest and at the trading office in Sentinel alike, visitors are told that the contact is traveling and that no one knows for how long. Yet a curtain moves on the floor above.
+        </p>
+        <p>
+          If the characters begin their search on the first day, Pip approaches them that evening and Nahla receives them the next morning.
+        </p>
+
+        <BookHeading>Pip</BookHeading>
+        <p>
+          <Pnj slug="tavern-runner-pip">Pip</Pnj>, thirteen, is the errand boy at the Dark Lantern. He has heard the party questioning people and tells them that the contact never left the city, having ordered a meat pie only the day before. He suggests that they speak to the bookseller Nahla and offers to carry a message to her for two septims, or three if it is urgent.
+        </p>
+        <p>
+          Pip reads every letter he is given, the party’s included, and readily admits it if asked. Strangers are paying him to watch the inn’s guests, but so far he has told them nothing but lies.
+        </p>
+
+        <BookHeading>Approaching the Contact in the Street</BookHeading>
+        <p>
+          The characters can also watch for the contact near their place of work, or show their half of the bone stick. The contact recognizes it, quickly covers it with a hand, and arranges to meet them at Nahla’s before hurrying away. The party then no longer needs Pip, and the contact will keep the appointment (scene 7).
+        </p>
+
+        <BookHeading>Nahla’s Bargain</BookHeading>
+        <p>
+          <Pnj slug="bookseller-nahla-bint-sahir">Nahla bint-Sahir</Pnj> keeps a tiny bookshop northwest of the market and arranges discreet meetings in her back room. She offers to bring the contact there that same evening in exchange for a favor.
+        </p>
+        <p>
+          The day before, the Thalmor demanded a mine survey from her, and she swore she had never owned it. The book has her name on its first page, however, and it is in the hands of <Pnj slug="apprentice-sera-linne">Sera Linne</Pnj>, a translator’s apprentice. Nahla asks the party to bring it back. She cannot go herself, because a man is watching the young woman and everyone in the neighborhood knows the bookseller.
+        </p>
+        <p>
+          The characters can pay twenty septims instead of doing the favor. A porter then fetches the book, and Sera, left without protection, is abducted the following night (see area 6).
+        </p>
+      </BookSection>
+
+      <BookSection title="6. Sera’s Street">
+        <p>
+          Sera is standing at the corner of her street, a little north of the market, too frightened to go any farther. She is twenty years old and lives twenty paces away in the home of her master, Theodric Marelle, one of the last translators of the Dwemer language. The Thalmor are forcing the old man to work for them, and they are having his apprentice followed to keep him obedient.
+        </p>
+        <p>
+          The man watching Sera, a Thalmor soldier in plain clothes, is standing at the fishmonger’s stall. He has been examining the same fish for half an hour.
         </p>
         <Plan id="act-ii/city-of-paper-and-quiet-knives" cle="sera" />
         <p>
-          “The book? Yes, sorry, it’s in my bag. Don’t turn around! I mean, you can, but not all of you. The man with the fish, he was there when I got the bread, he was there when I got the ink. If I go home, he’ll know where I live. He already knows, doesn’t he? Sorry.”
+          Sera hands the book to the characters willingly. She explains that she has seen the same man all day, begs them not to turn around, and asks if they know of a place where she could spend the night. Maren (area 4) can take her in. Without help, Sera is abducted before dawn and held hostage to control her master.
+        </p>
+
+        <BookHeading>Protecting Sera</BookHeading>
+        <p>
+          Bringing Sera to the infirmary without being followed requires a DC 12 group Stealth roll, with a +2 bonus if the characters come up with a good trick to delay the watcher. On a failure, the young woman is safe, but the man can describe the people who helped her and Suspicion rises by 1.
         </p>
         <p>
-          The book changes hands in a second, and nothing forces the party to stay. But Sera asks if they know of somewhere she could sleep tonight. Maren can hide one person. Without help, the young woman will be taken before morning, to force her master to obey.
+          The characters can also lure the watcher into the nearby alley and overpower him. He fights alone. Once defeated, he admits that Vaelor is paying him to follow Sera, and he knows nothing more. The way to the infirmary is clear, but the man’s disappearance is noticed that evening and Suspicion rises by 1.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Get her to Maren’s without being noticed',
-              test: 'Stealth DC 12, group roll',
-              suite: 'The market crowd swallows them all up. At the infirmary, Sera is handed an apron and a bucket. A good trick to delay the man gives +2.',
-              rate: 'she’s safe, but he’ll be able to describe the people who helped her. Suspicion +1.'
-            },
-            {
-              quoi: 'Knock out the man with the fish',
-              prix: 'Suspicion +1',
-              suite: 'Lured into the alley next door, this Thalmor soldier in plain clothes fights alone. He admits that Vaelor pays him to follow Sera, and that’s all he knows. The way to the infirmary is clear, but by evening he’ll be missed.'
-            },
-            {
-              quoi: 'Leave with the book',
-              suite: 'Nahla keeps her promise. In the morning, Pip brings the news that Sera has been taken, and he doesn’t ask for money.'
-            },
-            {
-              quoi: 'Pay Nahla instead of doing the favor',
-              prix: '20 septims',
-              suite: 'A porter goes to fetch the book. Sera is taken the following night.'
-            }
-          ]}
-        />
         <p>
-          Once she’s safe, Sera has something to offer. On the way she read a note from the Thalmor meant for her master. He is to translate a text tomorrow evening in front of several High Elves, at his home in Wayrest, or at the Three Jars warehouse in Sentinel. She knows the place and draws it for them, which gives +2 to the party’s first roll during the meeting.
+          Once she is safe, Sera reveals the contents of a note the Thalmor sent to her master. The next evening, Marelle must translate a text in front of several High Elves, at his home in Wayrest or at the Three Jars warehouse in Sentinel. She knows the place and draws a plan of it, which gives a +2 bonus to the party’s first roll during the meeting (scene 8).
+        </p>
+
+        <BookHeading>Abandoning Sera</BookHeading>
+        <p>
+          If the characters leave with the book without helping the young woman, Nahla keeps her promise. Pip tells them the next morning that Sera has been taken, and he asks for no payment. The characters will have a chance to free her after the meeting (scene 9).
         </p>
       </BookSection>
 
-      <BookSection title="The meeting on the second evening">
+      <BookSection title="7. The Rendezvous">
         <p>
-          Nahla lowers the bookshop’s blind and leads the party to the back room, or to the cellar if Suspicion has reached 3. The contact has kept their coat on and taken the chair nearest the way out. They haven’t touched their tea. “Who sent you?”
+          On the second evening, Nahla closes her shop and takes the party into the back room, or down to the cellar if Suspicion is 3 or higher. The contact is sitting near the way out and has not taken off their coat. They ask the characters who sent them and, if no one thinks to show the bone stick, whether their friend gave them anything to pass on. The contact then joins the two halves, which fit together perfectly.
         </p>
         <p>
-          Give the players time to think of the bone stick. If they forget, the contact presses them: “Didn’t our friend give you anything for me?” They take out their own half and bring it up to the party’s, and the stick is whole again. Their first question is about Ammar. Is he alive? Depending on scenario 3, the characters can reassure them, or tell them he’s been taken prisoner.
-        </p>
-        <p>
-          Then the contact sees the three feathers, on the dossier’s seal, on S’rifa’s copy, or on the wanted poster. They get up and go bolt the door. If Ammar gave them his advice in scenario 3, the players will recognize the sign they were waiting for: they can stay.
+          The contact’s first concern is what has become of Ammar. Depending on the outcome of the previous scenarios, the characters can offer reassurance or break the news that their friend is a prisoner. The contact then notices the three-feather seal, on the dossier, S’rifa’s copy, or the wanted poster, and gets up to lock the door. If Ammar advised the characters in scenario 3, they recognize the sign that tells an ally from a spy.
         </p>
 
-        <BookHeading>Celinne in Wayrest</BookHeading>
+        <BookHeading>In Wayrest: Celinne Fairmont</BookHeading>
         <p>
-          <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>, an archivist with a white bun and glasses on a cord, speaks slowly and corrects other people’s mistakes. She personally signed the order reserving the nine shelves for the Thalmor, and she’s ashamed of it.
-        </p>
-        <p>
-          “I’ll be frank, I very nearly didn’t come. I have a position to lose, and I’m attached to it. But they are taking my books from me one by one, and I want to know why. Put that on the table. Not on the tea, if you please.”
+          <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> is a white-haired archivist, composed and exacting, with a habit of correcting other people’s grammar. She signed the order that reserved nine shelves of books for the Thalmor, and she is ashamed of it. She is afraid of losing her position, but she wants to understand why her books are being taken from her.
         </p>
 
-        <BookHeading>Salim in Sentinel</BookHeading>
+        <BookHeading>In Sentinel: Salim Jarin</BookHeading>
         <p>
-          <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>, a big merchant on the waterfront, kisses people on both cheeks before he knows their names. He rents out his warehouse, the Three Jars, to a trading house whose seal is three feathers. He has known for months that it doesn’t exist, and he collects the rent all the same.
-        </p>
-        <p>
-          “Drink, drink first. Show me.” He holds the sheet at arm’s length and squints. “Ah. Oh no. These crates, that’s my dock, and that’s my signature. They told me it was cauldrons. Cauldrons! They’re going to hang me. I have three daughters!”
+          <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> is a harbor merchant, stout and warm, and the father of three daughters. He rents his Three Jars warehouse to a trading house whose seal bears three feathers. He has known for months that this trading house does not exist, but he still collects the rent. When he recognizes his own signature on the documents, he realizes that the cauldrons declared at his dock were machine parts, and he is afraid he will hang for it.
         </p>
 
-        <Choix
-          options={[
-            {
-              quoi: 'Win their trust',
-              test: 'Speech or Lore DC 13',
-              suite: 'Ammar’s stick gives +2. Reassured, the contact shares everything they can work out.',
-              rate: 'they explain it all the same, but they demand something as security, a fine weapon or a sheet from the dossier. They’ll give it back after the meeting.'
-            }
-          ]}
-        />
+        <BookHeading>Earning the Contact’s Trust</BookHeading>
+        <p>
+          A character can put the contact at ease with a successful DC 13 Speech or Lore roll, with a +2 bonus for Ammar’s bone stick. The contact then shares everything they understand. On a failure, they give the same explanations but demand a fine weapon or a sheet of the dossier as a pledge, to be returned after the meeting.
+        </p>
 
-        <BookHeading>The three sheets explained</BookHeading>
-        <p>
-          <strong>The list of purchases.</strong> Ball joints, copper pipes, rings as wide as wagon wheels. “Ball joints,” the contact repeats. “For knees of what size?” They work out that it’s an enormous machine, being assembled near Alinor, the capital of the High Elves, and that’s as far as they get.
-        </p>
-        <p>
-          <strong>The map.</strong> The Hollow Brass is two days’ walk away, in the mountains. The path starts at a milestone, number seven, and all of those stones were forgotten long ago. Nahla’s mine survey shows dozens of them, without a single number.
-        </p>
-        <p>
-          <strong>The order.</strong> “Complete the purchases before winter. Silence everyone who has read these accounts.” It’s signed by Vaelion Sul, a High Elf archmage and the great enemy of the campaign. The contact realizes that they have just read them too, and turns the sheet face down on the table. “How many people know about this?” Let the players count.
-        </p>
-        <Autrement titre="If some sheets are missing">
+        <RuleBox title="What the Contact Explains" label="Handout">
           <p>
-            The characters pass on what S’rifa or Ammar remembered, and the contact fills in the rest from memory. That’s enough to find the ruin. In front of a court or an Imperial councilor, though, they’ll need the originals.
+            <strong>The purchase list.</strong> It mentions ball joints, copper pipes, and seals the size of a wagon wheel. The contact concludes that the Thalmor are assembling a gigantic machine near Alinor, the High Elf capital, but does not know what it is.
           </p>
-        </Autrement>
+          <p>
+            <strong>The map.</strong> The Hollow Brass lies in the mountains, two days’ walk away. The trail to it starts at Milestone Seven, an old road marker whose location no one remembers. Nahla’s survey shows dozens of milestones, but no numbers.
+          </p>
+          <p>
+            <strong>The order.</strong> It commands that everyone who has read the accounts be silenced, and it bears the signature of Vaelion Sul, a High Elf archmage who is the main villain of the campaign. The contact realizes that this now includes them and asks how many people know.
+          </p>
+          <p>
+            If some of the documents are missing, what S’rifa or Ammar remembers of them, passed on by the characters, is enough, together with the contact’s own knowledge, to find the ruin. Only the originals, however, will count as evidence before a court or a councilor of the Empire.
+          </p>
+        </RuleBox>
 
-        <BookHeading>Three books and four chairs</BookHeading>
+        <BookHeading>News of the Meeting</BookHeading>
         <p>
-          The contact has saved the worst for last. Celinne has to have three books on the Dwemer and four chairs delivered to Marelle’s tomorrow, an hour after sunset. Salim has been told to light the lamps at the Three Jars at that same hour and send his watchman home.
+          Finally, the contact reveals that a Thalmor meeting is to be held the next evening, one hour after sunset. In Wayrest, Celinne has been ordered to have three books on the Dwemer and four chairs delivered to Marelle’s home. In Sentinel, Salim is to light the lamps at the Three Jars and send his watchman home. Four people are therefore expected.
         </p>
         <p>
-          “Four chairs, so four people. I’d have gone myself, but they know my face.”
-        </p>
-        <p>
-          The contact is waiting for the characters to offer. If nobody does, Nahla asks how much they’d charge to listen at a door. If they object that the Thalmor are looking for them too, the contact grants the point, then adds that they’re being looked for in the inns, and surely not in an attic.
+          The contact is too well known to the Thalmor to go in person and hopes that the characters will volunteer. If they do not, Nahla asks them to name their price. If they object that they are wanted too, the contact replies that Vaelor is looking for them in the inns and will not think to search an attic.
         </p>
 
-        <BookHeading>A hiding place for the papers</BookHeading>
+        <BookHeading>Putting the Dossier in Safe Hands</BookHeading>
         <p>
-          As everyone is leaving, the contact worries about a search and offers to put the dossier somewhere safe. Accepting makes them an ally: they’ll come and get the party out of jail if they’re arrested.
+          Before they part, the contact offers to protect the documents in case the characters are searched. If they accept, they gain an ally who will come to their aid if they are arrested (scene 10). If they refuse, the contact is offended and continues to give them information, but will not step in on their behalf.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Let Celinne copy the dossier (Wayrest)',
-              suite: 'The party keeps their sheets, and the archivist holds on to a duplicate at home. The Thalmor could get their hands on it.'
-            },
-            {
-              quoi: 'Let Salim hide the dossier (Sentinel)',
-              suite: 'He buries it in a shipment of salt until they leave for the ruin.'
-            },
-            {
-              quoi: 'Refuse',
-              suite: 'The contact is hurt but remains friendly and useful. They won’t step in if the party is arrested.'
-            }
-          ]}
-        />
+        <p>
+          In Wayrest, Celinne copies the dossier. The party keeps the sheets, and the archivist keeps the copy at her home, where the Thalmor could find it. In Sentinel, Salim hides the dossier in a shipment of salt until the party leaves for the ruin.
+        </p>
       </BookSection>
 
-      <BookSection title="The secret meeting">
+      <BookSection title="8. The Secret Meeting">
         <p>
-          The third day belongs to the players. They can scout the place without a roll, with the map in front of them, buy ropes, or borrow porters’ aprons. Marelle can’t be reached, because a soldier goes everywhere with him. In the evening, two soldiers in plain clothes guard the street door and pay no attention to the rest.
+          The characters have all of the third day to prepare. They can look over the location without a roll, buy rope, or borrow porters’ aprons. Show the players their version of the map. The characters cannot approach Marelle, who is accompanied by a soldier at all times.
         </p>
         <p>
-          Ask each player for their hiding place. Getting there takes no roll, and every hiding place gives a view of the room to anyone who puts an eye to the gap. If several characters share the same crack, ask who’s watching and who’s listening.
+          When evening comes, two soldiers in plain clothes guard the street door and watch no other way in. Ask each player where their character takes up position. Reaching a hiding place requires no roll, and each one allows a character to see and hear what happens in the room. If several characters share the same opening, decide who is watching and who is listening.
         </p>
 
-        <BookHeading>At Marelle’s in Wayrest</BookHeading>
+        <BookHeading>In Wayrest: Marelle’s Apartment</BookHeading>
         <p>
-          The translator lives on the fourth floor, on Bookbinders’ Row. On the landing of the back stairs, the keyhole is wide and there’s no key in it. Warn anyone going up that the sixth step creaks. The balcony across the way looks onto the lit window. In the attic, which can be reached over the rooftops, a loose floorboard by the chimney lets the light through, and the voices with it.
+          The translator lives on the third floor of a house on Bookbinders’ Row. A character can spy on him through the large keyhole of the door to the service stairs, where the sixth step creaks, or from the balcony across from the window. The attic, reached over the rooftops, offers a third hiding place: beside the chimney, a loose floorboard lets light and voices through.
         </p>
         <p>
-          The bedroom next door is empty. It opens into the main room, and its door onto the landing is locked.
+          The bedroom next door is empty and connects to the main room. Its door to the landing is locked.
         </p>
         <Plan id="act-ii/city-of-paper-and-quiet-knives" cle="marelle" />
 
-        <BookHeading>At the Three Jars in Sentinel</BookHeading>
+        <BookHeading>In Sentinel: The Three Jars Warehouse</BookHeading>
         <p>
-          The office is at the back of the warehouse, on the dock side. In the main hall, porters are finishing their day, and a fake porter can walk past the half-open door as many times as he has crates to carry. A cargo hatch leads down to the basement, and from there you can crawl to the loose planks under the office. On the roof, the wind tower, a ventilation shaft, looks straight down on the table.
+          The meeting is held in the office at the back of the warehouse, on the dock side. Porters are finishing their day’s work in the main hall, and a character disguised as one of them can walk past the half-open door several times. A cargo hatch leads to the basement, where it is possible to crawl beneath the gapped floorboards of the office. On the roof, a wind tower that ventilates the building opens directly above the table.
         </p>
         <p>
-          The storeroom next door is empty. It opens into the office, and its doors onto the dock and the main hall are locked.
+          The storeroom next door is empty and connects to the office. Its doors to the dock and to the main hall are locked.
         </p>
         <Plan id="act-ii/city-of-paper-and-quiet-knives" cle="jarres" />
 
-        <BookHeading>Four people around a lamp</BookHeading>
+        <BookHeading>The Participants</BookHeading>
+        <p>When the characters are in position, read or paraphrase the following text.</p>
         <ALire>
           <p>
-            A lamp, a table, four chairs. A tall High Elf with white hair is gathering up the others’ papers and squaring them into a neat pile. An old man is sweating over an open book, next to a full glass of water. A bearded soldier with a scarf around his neck keeps turning a big ring on his finger, a ring that looks too new.
+            A lamp lights a table with four chairs around it. A tall, white-haired High Elf is gathering papers into a perfectly straight stack. Beside him, an old man bends over an open book, sweating, a full glass of water near his hand. Across from them, a bearded soldier with a scarf knotted around his neck is turning a large new ring on his finger.
           </p>
           <p>
-            The fourth chair is empty. The man it was meant for is still standing by the door, a notebook in his hand. He’s wearing a long brown coat. The white-haired elf lines up the last sheet of paper, and without looking up, he says, “Two weeks, Vaelor.”
+            The fourth chair is empty. A young elf in a long brown coat stands near the door, holding a notebook. “Two weeks, Vaelor,” says the white-haired elf without looking up.
           </p>
         </ALire>
         <p>
-          If the party had a drink with Vaelor, they recognize him now, and learn his name. The old man is Marelle. The white-haired elf is <Pnj slug="inquisitor-syllandil">Inquisitor Syllandil</Pnj>, who is in charge of this meeting and supplies the construction site near Alinor. The soldier is <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>, a mercenary captain the players will meet again in scenario 7. Draw attention to his scarf and his ring with the three feathers.
-        </p>
-        <p>
-          They can hear the conversation without a roll. It plays out in three parts. Between them, let the characters whisper, change places, or leave.
-        </p>
-        <p>
-          “They’ll come,” Vaelor answers. “They have our papers and they can’t read them.”
-        </p>
-        <p>“And the person who reads them for them?”</p>
-        <p>“I’m counting on them to introduce us.”</p>
-        <p>
-          So the contact is in danger, and it’s the characters’ fault. Once the table has reacted, Syllandil slides the glass toward the translator.
-        </p>
-        <p>“You haven’t drunk anything, master.”</p>
-        <p>
-          “Yes, yes. In a moment.” Marelle turns a page, then turns it back. “It’s my little Sera. She didn’t come home. Your men wouldn’t have seen her?”
-        </p>
-        <p>
-          If the party has hidden Sera, Syllandil knows nothing about it and glances at Vaelor. “We’ll make inquiries. Take your time, this is a difficult passage.” If he has her, he lays a hand on the old man’s shoulder. “She’s having dinner. You’ll join her when the translation is finished.”
-        </p>
-        <p>Cassian waits for the end of the paragraph, then clears his throat.</p>
-        <p>
-          “Sorry, but I’ve got people to feed. What is it we’re going to get, in this Hollow Brass of yours?”
-        </p>
-        <p>
-          “Dwemer objects, Captain. You’ll have the list when you leave. Three shepherds from the pass went ahead to scout a week ago. You’ll follow their tracks.”
-        </p>
-        <p>“And what do they say, these shepherds?”</p>
-        <p>
-          Syllandil straightens his pile. “Nothing, for the moment,” says Vaelor. Cassian stops turning his ring.
+          Characters who met the antiquarian at the inn recognize him and learn his name. The white-haired elf is <Pnj slug="inquisitor-syllandil">Inquisitor Syllandil</Pnj>, who presides over the meeting and supplies the construction site near Alinor with parts and scholars. The old man is Marelle. The soldier is <Pnj slug="mercenary-captain-cassian-vel">Captain Cassian Vel</Pnj>, a mercenary the characters will meet again in scenario 7. Take care to describe his scarf and his ring, which bears the three feathers.
         </p>
 
-        <BookHeading>Are you staying?</BookHeading>
+        <BookHeading>The Conversation</BookHeading>
         <p>
-          Tell the players they already have the essentials: mercenaries are going to loot the Hollow Brass, and the shepherds sent in first haven’t been heard from. They can leave. If they stay, there are three more things to learn, with only one attempt per character. After each attempt, show them the Suspicion number and ask the question again. At 6, go to the end of the meeting.
+          The following exchanges can be heard without a roll. Between them, let the characters confer, change hiding places, or leave.
         </p>
-        <Choix
-          titre="Three things to learn"
-          options={[
-            {
-              quoi: 'Hear the departure date',
-              test: 'Stealth DC 12',
-              suite: 'Cassian asks for it in a low voice, so they have to get closer. The expedition leaves in eight days, and its scouts in four.',
-              rate: 'Vaelor turns his head, and the character pulls back too soon. The contact will find out the date, but will lose a day doing it, which comes out of the party’s lead.'
-            },
-            {
-              quoi: 'Follow Marelle’s translation',
-              test: 'Perception DC 12',
-              suite: 'The old text describes the ruin. The main door is sealed, and the way in is through “the great shaft.” The party will bring ropes and have +2 on the climb down, in scenario 6.',
-              rate: 'only the word “shaft” reaches them. No bonus.'
-            },
-            {
-              quoi: 'Read the sheet lying next to the lamp',
-              test: 'Lockpicking DC 13 or Illusion DC 15',
-              suite: 'By way of the room next door, once the lock is picked, or with a spell that turns eyes away. It’s a list of payments: the Dark Lantern, an amount, three dates. So someone at the inn is informing for the Thalmor. The party will have +2 on their investigation in scenario 5.',
-              rate: 'a noise, and four heads come up. The character slips away without having read a thing.'
-            }
-          ]}
-        />
+        <p>
+          <strong>Vaelor and the fugitives.</strong> Vaelor insists that the thieves will come to the city, since they cannot read the documents. When Syllandil asks who will read them on their behalf, he answers that he is counting on the fugitives to introduce him to that person. The party has therefore put the contact in danger.
+        </p>
+        <p>
+          <strong>Marelle and Sera.</strong> Syllandil remarks to the translator that he has not touched his glass. Marelle asks whether his men have seen his apprentice, who has not come home. If the characters have hidden Sera, Syllandil does not know where she is and promises to make inquiries, with a glance at Vaelor. Otherwise, he lays a hand on the old man’s shoulder and tells him that he will see her again once the translation is finished.
+        </p>
+        <p>
+          <strong>Cassian and the expedition.</strong> Cassian wants to know what his men are supposed to bring back from the Hollow Brass. Syllandil speaks of Dwemer objects and says he will hand over the list when they set out. He adds that three shepherds from the pass were sent ahead as scouts a week ago, and that the mercenaries will follow their tracks. Cassian asks what these men found, and Vaelor admits that nothing has been heard from them.
+        </p>
 
-        <Autrement titre="If the party attacks the meeting">
-          <p>
-            Warn the players that the racket will bring the whole street running. The two soldiers come up at the first shout, and Vaelor fights until he takes his first wound. Then Syllandil fills the room with smoke and takes Vaelor away with him. Cassian picks up his coat. “Sorry. Nobody paid me for this.”
-          </p>
-          <p>
-            Marelle, who has taken shelter under the table, gives the party all three pieces of information. Suspicion goes up by 2.
-          </p>
-        </Autrement>
-        <Autrement titre="If the party rouses the crowd in Sentinel">
-          <p>
-            All four people at the meeting get away along the dock before they’ve said anything useful. Suspicion goes up by 2. The crowd burns down the Three Jars, and Salim, ruined, takes refuge in Nahla’s cellar.
-          </p>
-        </Autrement>
-        <Autrement titre="If the party doesn’t go to the meeting">
-          <p>
-            A talkative porter tells the contact about the expedition. The contact needs one more day to get the date. The other two pieces of information are lost.
-          </p>
-        </Autrement>
-        <Autrement titre="If a player is surprised that the Thalmor are hiding in Wayrest">
-          <p>
-            They’re right, the law is on the Thalmor’s side. But Vaelion Sul is building his machine behind the backs of some of the Thalmor, and Syllandil is avoiding the city’s Justiciars as much as the characters.
-          </p>
-        </Autrement>
+        <BookHeading>Three Additional Pieces of Information</BookHeading>
+        <p>
+          Tell the players that their characters now know the essential point: mercenaries are going to loot the Hollow Brass. If they choose to stay, three more pieces of information are within reach. Each character can make only one attempt. After each attempt, announce the current Suspicion and ask the party whether they wish to continue. If it reaches 6, the meeting ends and you go to scene 9.
+        </p>
+        <p>
+          <strong>The departure date.</strong> Cassian asks for it in a low voice, and a character must move closer to hear it, with a successful DC 12 Stealth roll. The expedition leaves in eight days, and its scouts in four. On a failure, Vaelor turns his head and the character must back away. The contact will find out the date through other channels, but it will take a day, which reduces the party’s Head Start in scenario 5.
+        </p>
+        <p>
+          <strong>Marelle’s translation.</strong> A character who succeeds on a DC 12 Perception roll follows the old man’s reading. The text describes the ruin, whose main gate is sealed, and states that the way in is through “the great shaft.” The party will be able to bring rope and will have a +2 bonus to the descent in scenario 6. On a failure, the character catches only the word “shaft” and gains no bonus.
+        </p>
+        <p>
+          <strong>The sheet beside the lamp.</strong> A character can reach it from the adjoining room by picking the lock, with a DC 13 Lockpicking roll, or draw everyone’s eyes elsewhere with a spell, with a DC 15 Illusion roll. It is a list of payments that mentions the Dark Lantern, a sum, and three dates. Someone at the inn is therefore informing the Thalmor, and the party will have a +2 bonus to its investigation in scenario 5. On a failure, a noise alerts the four participants, and the character withdraws without having read anything.
+        </p>
+
+        <BookHeading>Interrupting the Meeting</BookHeading>
+        <p>
+          If the characters are considering an attack, warn the players that the noise will alert the whole street. The two soldiers come running at the first shout. Vaelor fights until he first loses Health, at which point Syllandil fills the room with smoke and escapes with him. Cassian, who has not been paid to fight, leaves. Marelle, who has taken shelter under the table, gives the party the three additional pieces of information. Suspicion rises by 2.
+        </p>
+        <p>
+          In Sentinel, the characters can also rouse the crowd against the Thalmor. The four participants flee along the dock before they have revealed anything useful, and Suspicion rises by 2. The crowd burns down the Three Jars. Salim, ruined, takes refuge in Nahla’s cellar.
+        </p>
+
+        <BookHeading>If the Characters Do Not Come</BookHeading>
+        <p>
+          The contact learns of the expedition from a porter, then spends an extra day finding out when it leaves. The other two pieces of information are lost.
+        </p>
+
+        <BookHeading>Syllandil’s Secret</BookHeading>
+        <p>
+          The players may wonder why the Thalmor are meeting in secret in Wayrest, where the law protects them. Part of the Thalmor does not know about the machine Vaelion Sul is building, and Syllandil distrusts the city’s Justiciars as much as he does the characters.
+        </p>
       </BookSection>
 
-      <BookSection title="One man too many in the street">
+      <BookSection title="9. After the Meeting">
         <p>
-          Vaelor is the first to leave, and he meets Oren on the corner. If the clerk had a second page to sell, add 1 point. The Suspicion number decides what happens next.
+          Vaelor is the first to leave, and he meets Oren at the corner of the street. If the clerk still has a second page on the characters (area 1), he sells it to him and Suspicion rises by 1. The total then determines what awaits the party.
         </p>
-        <p>
-          <strong>At 2 or less,</strong> the four chairs empty one by one and the street goes quiet again.
-        </p>
-        <p>
-          <strong>From 3 to 5,</strong> Vaelor has a description of the party, and he has posted a third man in a doorway. The man lets the characters come out, raises his lantern, and whistles.
-        </p>
-        <p>
-          <strong>At 6,</strong> a whole squad is waiting for them. Go to “If the party gets arrested.”
-        </p>
-        <Choix
-          titre="When the man whistles"
-          options={[
-            {
-              quoi: 'Lose him in the alleys',
-              test: 'Athletics or Stealth DC 12, group roll',
-              suite: 'Three corners, a courtyard, an overturned stall, and the market hides them.',
-              rate: 'Vaelor himself is on their heels. A bag thrown at his legs is enough to hold him up, and Suspicion doesn’t rise. If they’d rather keep their bags, he gets a look at a face in full light. Suspicion +1.'
-            }
-          ]}
-        />
-        <p>
-          At the last crossroads, Vaelor calls his men back. A character crouching behind a barrel hears him. “Leave them. One doesn’t run after guests. Tomorrow, find me their inn, and above all their friends.”
-        </p>
-        <Autrement titre="If the party follows someone after the meeting">
-          <p>
-            Stealth DC 13. Syllandil goes back to his interrogation room, described in “If Sera was taken.” Vaelor circles the market three times and vanishes. Cassian drinks a beer, leaves a tip, and goes to bed.
-          </p>
-        </Autrement>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li><strong>2 points or fewer.</strong> The participants leave one by one, and the characters slip away undisturbed.</li>
+          <li><strong>3 to 5 points.</strong> Vaelor has a description of the party and has posted a man in a doorway. The man lets the characters come out, then raises his lantern and blows a whistle to sound the alarm.</li>
+          <li><strong>6 points.</strong> An entire squad is waiting for the characters. Go to scene 10.</li>
+        </ul>
 
-        <BookHeading>Marelle and the glass of water</BookHeading>
+        <BookHeading>The Chase</BookHeading>
         <p>
-          The old translator is alone now, at home in Wayrest, or on his way back along the docks in Sentinel. When he sees strangers coming, he raises his hands. “I translated everything, I swear. Where is she?”
+          Characters who have been spotted can lose their pursuers in the alleys with a successful DC 12 group Athletics or Stealth roll, and they then disappear into the market. On a failure, Vaelor himself catches up with them. If they throw a bag in his path, they slow him down enough to escape and Suspicion does not change. If they refuse to give up any of their belongings, Vaelor gets a clear look at one of their faces and Suspicion rises by 1.
         </p>
         <p>
-          If the party saved Sera, he sits down on the ground and weeps. He won’t let them tell him the address, for fear that he’ll confess it one day. To thank the characters, he tells them about the way in through the great shaft, with the same +2 for the climb down. If they already have that, he gives them one piece of information they missed during the meeting.
+          At the last crossroads, Vaelor calls off his men. A character hidden nearby hears him order them to find the party’s inn the very next day and, above all, the party’s friends.
+        </p>
+
+        <BookHeading>Following a Participant</BookHeading>
+        <p>
+          Following one of the participants requires a DC 13 Stealth roll. Syllandil returns to the room where he interrogates his prisoners, described under “Freeing Sera.” Vaelor circles the market three times and vanishes, and Cassian goes for a beer before bed.
+        </p>
+
+        <BookHeading>Talking to Marelle</BookHeading>
+        <p>
+          After the meeting, Marelle is alone, in his apartment in Wayrest or on the dock in Sentinel. At first he takes the characters for envoys of the Thalmor, swears that he has translated everything, and asks where Sera is.
         </p>
         <p>
-          A player will probably suggest hiding him too. “And who will they go after tomorrow, if I disappear?” He’ll go on translating, as slowly as he can.
+          If they have brought her to safety, he bursts into tears and refuses to be told where she is hiding, for fear that he might one day reveal it. To thank them, he tells them about the entrance through the great shaft, which gives the same +2 bonus to the descent. If they already have this information, he gives them one that they missed during the meeting.
         </p>
-        <Autrement titre="If Sera was taken">
-          <p>
-            Marelle recognized his apprentice’s shawl over a guard’s arm, and followed him. He leads the party to Syllandil’s interrogation room, an office near the archives in Wayrest, the hold of a ship in Sentinel. A lamp is burning inside, and they can hear Sera apologizing.
-          </p>
-          <p>
-            Two soldiers in plain clothes are holding the door. The party can get around them (Stealth DC 12, group roll) or fight, which costs 1 point of Suspicion. Afterward Sera runs to Maren’s, and her master tells them about the way in through the great shaft.
-          </p>
-          <p>
-            If the characters refuse to go, Marelle watches them walk away. Syllandil will keep the young woman until the expedition leaves, then send her home. Neither she nor her master will ever speak to them again.
-          </p>
-        </Autrement>
+        <p>
+          Marelle refuses to go into hiding himself, because the Thalmor would hurt other people to find him. He will continue his work and make it take as long as he can.
+        </p>
+
+        <BookHeading>Freeing Sera</BookHeading>
+        <p>
+          If Sera was abducted, Marelle saw her shawl over a guard’s arm and followed the man. He leads the characters to Syllandil’s interrogation room, an office next to the archives in Wayrest or the hold of a ship in Sentinel. The young woman is inside.
+        </p>
+        <p>
+          Two soldiers in plain clothes guard the entrance. The characters can get past them with a successful DC 12 group Stealth roll, or fight them, which raises Suspicion by 1. Once free, Sera takes refuge with Maren, and Marelle tells the party about the entrance through the great shaft.
+        </p>
+        <p>
+          If the characters refuse to intervene, Syllandil holds Sera until the expedition leaves, then sends her back to her master. Neither of them will speak to the party again.
+        </p>
       </BookSection>
 
-      <BookSection title="If the party gets arrested">
+      <BookSection title="10. The Arrest">
         <p>
-          This scene can happen at any time, as soon as Suspicion hits 6. In Wayrest, a captain of the guard presents a stamped summons and asks them to come with him, a little embarrassed. In Sentinel, sacks come down over their heads, and they wake up in the hold of a ship. Either way, they no longer have their weapons or their bags.
+          Play this scene as soon as Suspicion reaches 6. In Wayrest, a captain of the guard presents the characters with an official summons and asks them to accompany him to an office next to the archives. In Sentinel, men pull sacks over their heads and take them to the hold of a ship. In both cases, their weapons and bags are taken from them.
         </p>
-        <Autrement titre="If the players resist">
-          <p>
-            They face four guards in Wayrest, or four soldiers in plain clothes in Sentinel. If they win or escape, they spend the night in Nahla’s cellar and Suspicion drops to 4 instead of 3. If they lose, they wake up in front of Syllandil.
-          </p>
-        </Autrement>
+        <p>
+          Characters who resist face four city guards in Wayrest, or four Thalmor soldiers in plain clothes in Sentinel. If they win or escape, they spend the night in Nahla’s cellar and Suspicion drops to 4 instead of 3. If they are defeated, they regain consciousness in front of Syllandil.
+        </p>
         <ALire>
           <p>
-            A tall High Elf with white hair is writing under a lamp. He motions for you to sit and finishes his line. Your weapons are arranged against the wall, from longest to shortest. At his right hand lies a big register, the one from the south gate.
+            A tall, white-haired High Elf is writing by lamplight. He gestures for you to sit down, then finishes his sentence. Your weapons are lined up against the wall in order of size. The register from the south gate lies at his right hand.
           </p>
           <p>
-            “Forgive me, the guard has written ‘interogation,’ with one r.” He corrects it, blots the ink, and looks up at last. “A dossier was stolen from us. You read it, that’s no great matter. Who else?”
+            He corrects a spelling mistake in the guard’s report, blots the ink, and looks up. “A dossier was stolen from us. I know that you have read it, and I do not hold it against you. Who else has read it?”
           </p>
         </ALire>
+
+        <BookHeading>The Interrogation</BookHeading>
         <p>
-          Inquisitor <Pnj slug="inquisitor-syllandil">Syllandil</Pnj> has the job of silencing everyone who has read the dossier, and he needs their names. He plans to release the characters, then have them followed. Tell the players only that they’ll get out alive, and keep the reason to yourself.
+          <Pnj slug="inquisitor-syllandil">Syllandil</Pnj> has been charged with silencing everyone who has read the dossier. He intends to release the characters so that they can be followed to their accomplices. Tell the players that their characters will leave this scene alive, but do not tell them why.
         </p>
         <p>
-          He repeats his question as many times as it takes, without raising his voice. If the players say nothing, he opens the register and runs a finger along a line. “Then I’ll ask the person who gave you a bed.” He sends for Bren, or for Maren if they were sleeping at her place. Before long, they hear footsteps they know in the next room, then the same question, asked just as gently. Ask them what they do.
+          The inquisitor calmly repeats his question. If no one answers, he announces that he will question the person who gave the party lodging and sends for Bren, or for Maren if the characters were sleeping at the infirmary. Before long, they hear Syllandil asking the same question in the next room. Ask the players how their characters react.
         </p>
         <p>
-          If they question him about the machine at Alinor, he stops writing. “I asked that myself. I don’t recommend it.” He truly knows nothing about it, and he’s afraid to find out.
+          If the characters ask about the machine near Alinor, Syllandil advises them against asking that question. He does not know what it is for, and he is afraid to find out.
         </p>
         <p>
-          Any sheet found on them is lost. Salim’s salt shipment isn’t searched. Even without a map, the party will be able to find the ruin: they studied it every evening for ten days on the road.
+          He confiscates any sheets found on the characters. Salim’s shipment of salt is not searched. Losing the map does not prevent the campaign from continuing, because the party studied it during ten days of travel and remembers where the ruin is.
         </p>
-        <Choix
-          titre="Four ways to answer"
-          options={[
-            {
-              quoi: 'Lie, or give the name of an enemy or someone dead',
-              test: 'Speech DC 15',
-              suite: 'Syllandil writes it all down and lets them go. Vaelor sets off on a false trail.',
-              rate: 'he lets them go with the same smile. He didn’t believe any of it, and Vaelor follows them. Open “If Vaelor is following the party.”'
-            },
-            {
-              quoi: 'Trade a hidden sheet for their freedom',
-              suite: 'Syllandil sends for it and keeps his word. If it was sitting in Salim’s salt, the merchant is compromised and takes refuge at Nahla’s.'
-            },
-            {
-              quoi: 'Give up a friend',
-              suite: 'The door opens at once. Soldiers leave that very night to arrest the person. Open “If the party wants to warn the friend they gave up.”'
-            },
-            {
-              quoi: 'Stay silent to the end',
-              suite: 'If the contact put their papers somewhere safe, the contact gets the guard drunk, and the door is open before dawn. Otherwise, they have to beat the two soldiers in the corridor, or wait for morning. In that last case, their host comes out when they do, with a split lip, having said nothing, and Vaelor follows them.'
-            }
-          ]}
-        />
+
+        <BookHeading>Answering Syllandil</BookHeading>
         <p>
-          They get their weapons back on the way out, and Suspicion drops to 3.
+          <strong>Lying.</strong> A character can make up a story, or give the name of an enemy or of someone dead, with a successful DC 15 Speech roll. Syllandil releases the party and sends Vaelor off on a false trail. On a failure, he also releases the characters, but he has not believed them and orders Vaelor to follow them.
         </p>
-        <Autrement titre="If Vaelor is following the party">
-          <p>
-            He’s alone and very patient. Losing him takes a Stealth roll, DC 14. Otherwise, he writes down the first door they knock on in his notebook, and Suspicion goes back up to 4.
-          </p>
-        </Autrement>
-        <Autrement titre="If the party wants to warn the friend they gave up">
-          <p>
-            It’s probably the contact, who lives above their workplace, in the north of the city. An Athletics group roll, DC 12, gets the party there ahead of the soldiers. The contact flees to Nahla’s cellar in a nightshirt and goes on helping the characters, without knowing who talked, unless they confess.
-          </p>
-          <p>
-            On a failure, they find the door broken in and the lamp still warm. The contact has been arrested, and Celinne’s duplicate seized. The sheets Salim hid are safe, because Nahla got them out of the salt in time. She’ll stand in for the contact until scenario 8.
-          </p>
-          <p>
-            If the name they gave is Nahla’s or another local’s, Pip has warned that person and the soldiers find the house empty.
-          </p>
-        </Autrement>
-        <Autrement titre="If the arrest comes before the meeting">
-          <p>
-            Release the party by the afternoon of the third day at the latest. If they haven’t met the contact yet, Pip is waiting outside the door and takes them straight to Nahla’s.
-          </p>
-        </Autrement>
+        <p>
+          <strong>Trading a sheet.</strong> Syllandil agrees to release the party in exchange for a sheet hidden elsewhere. He sends for it and keeps his word. If it was in Salim’s salt, the merchant is compromised and takes refuge with Nahla.
+        </p>
+        <p>
+          <strong>Betraying a friend.</strong> The characters are released immediately, and soldiers set out that same night to arrest the person they named. See “Warning the Betrayed Friend.”
+        </p>
+        <p>
+          <strong>Keeping silent.</strong> If the party agreed to put the dossier in safe hands (scene 7), the contact gets the guard drunk and has the door opened before dawn. Otherwise, the characters must defeat the two soldiers in the corridor or wait for morning. If they wait, they are released along with their host, who has been beaten but has confessed nothing, and Vaelor follows them.
+        </p>
+
+        <BookHeading>The Release</BookHeading>
+        <p>
+          The characters get their weapons back on the way out, and Suspicion drops to 3. If Vaelor is following them, he works alone and takes his time. Losing him requires a DC 14 Stealth roll. If they do not manage it, he takes note of the first door they knock on and Suspicion goes back up to 4.
+        </p>
+        <p>
+          If the arrest takes place before the meeting, release the party by the afternoon of the third day at the latest. If they have not yet met the contact, Pip is waiting for them outside and takes them straight to Nahla’s.
+        </p>
+
+        <BookHeading>Warning the Betrayed Friend</BookHeading>
+        <p>
+          The person betrayed is usually the contact, who lives above their place of work, in the north of the city. The characters can get there ahead of the soldiers with a successful DC 12 group Athletics roll. The contact then takes refuge in Nahla’s cellar and continues to help them. The contact does not know who gave the name, unless the characters confess.
+        </p>
+        <p>
+          On a failure, or if the party does nothing, the contact is arrested and Celinne’s copy of the dossier is seized. Any sheets entrusted to Salim are safe, because Nahla removed them from the salt in time. She takes the contact’s place until scenario 8.
+        </p>
+        <p>
+          If the characters betrayed Nahla or another of the townsfolk, Pip has warned that person and the soldiers find the house empty.
+        </p>
       </BookSection>
 
       <Adversaires
         liste={[
-          { nom: 'City guard', nombre: '4', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'In Wayrest, for the arrest. Flees at half Health.' },
-          { nom: 'Thalmor soldier in plain clothes', nombre: '1 to 4 depending on the scene', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Goes for whoever is carrying the dossier.' },
-          { nom: 'The spy Vaelor', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Two attacks per turn. Runs the first time he loses Health.' }
+          { nom: 'City guard', nombre: '4', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'In Wayrest, during the arrest. Flees at half Health.' },
+          { nom: 'Thalmor soldier in plain clothes', nombre: '1 to 4 depending on the scene', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Targets whoever is carrying the dossier.' },
+          { nom: 'The spy Vaelor', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Two attacks per round. Flees the first time he loses Health.' }
         ]}
       />
 
-      <BookSection title="Soup at the bookseller’s">
+      <BookSection title="Conclusion">
         <p>
-          The evening ends at Nahla’s, in the cellar if Suspicion is 3 or more. Take ten minutes to put the story back in order with the players.
+          The scenario ends at Nahla’s after the meeting, or the following evening if the characters spent the night in custody. She receives them in the back room, or in the cellar if Suspicion is 3 or higher. If the contact was arrested, leave out the sentence about them in the following text.
         </p>
         <ALire>
           <p>
-            The door opens before you’ve knocked. Nahla checks the street, bolts the door, and pushes you toward the warmth and the smell of onions. Between two stacks of old papers, Pip is asleep in his coat.
+            Nahla opens the door before you can knock, checks the street, and locks up behind you. The room is warm, and a pot of onion soup is steaming on the stove. Pip is asleep between two stacks of old papers, wrapped in his coat.
           </p>
           <p>
-            At the back, a candle burned almost to the end lights a map of the mountains, torn along the folds, and three letters pinned under a glass. Your contact is on their feet. They count you with their eyes, and when everyone is accounted for, they sit back down. Nahla fills the bowls. “Well?”
+            At the back of the room, a candle lights a map of the mountains, torn along its folds, and three letters tucked under a glass. Your contact, who is standing, counts you at a glance and sits back down. Nahla fills the bowls and asks what you have learned.
           </p>
         </ALire>
         <p>
-          Let the players tell the whole story. The contact gives them Syllandil’s name if they don’t have it, and returns whatever was taken as security. On learning that Vaelor is counting on the characters to lead him to the contact, Celinne and Salim react differently.
+          Let the players recount the evening and pool their information. The contact tells them Syllandil’s name if they do not know it and returns any pledge taken from them. If the contact learns that Vaelor is counting on the characters to find them, they take precautions: Celinne decides to sleep at Nahla’s, and Salim to send his daughters to their aunt’s the next morning.
         </p>
         <p>
-          “Introduce us,” Celinne repeats, very calm. “He expresses himself well, at least. Nahla, I shall be sleeping here.”
+          The contact then sums up the situation. The Thalmor are assembling a machine near Alinor, and the Hollow Brass contains something it still lacks. Their mercenaries leave in eight days, a detail the contact gives only if the party overheard the date. The characters can reach the ruin in two days, but first they must locate Milestone Seven.
         </p>
         <p>
-          “My daughters are going to their aunt’s tomorrow,” says Salim. “Tomorrow morning.” He refills everyone’s bowl, including the ones that aren’t empty.
+          There is no longer a list of the milestones in the city. The one in Wayrest was shipped to Alinor last month, on an order signed by Celinne herself. In Sentinel, the caravans stopped using the milestones in the days of Salim’s grandfather, and the list has disappeared.
+        </p>
+
+        <BookHeading>The Three Letters</BookHeading>
+        <p>
+          The contact then shows them the three letters, which are calls for help that the guard has ignored. Two come from the foot of the mountains, very close to the ruin. The third is from Bren, whose guests are being robbed and having their mail opened. The contact is convinced that one of the writers has crossed paths with the Thalmor’s men and arranges to meet the party the next morning at the Dark Lantern.
         </p>
         <p>
-          Then the contact puts a finger on the map and sums up. They only mention the eight days if the party heard the date.
+          Scenario 5 begins with that appointment, or one day later if the contact must first find out when the expedition leaves.
         </p>
+
+        <BookHeading>If the Contact Was Arrested</BookHeading>
         <p>
-          “Near Alinor, they’re putting together a machine, and there’s something in your ruin that they’re missing. Their mercenaries leave in eight days. You can be there in two. All we need is Milestone Seven.”
+          Nahla takes the contact’s place, sums up the situation herself, and presents the letters. If the characters confess to her that they betrayed the contact, she asks them when they intend to make up for it.
         </p>
-        <p>
-          “That’s all,” says Nahla, picking up the bowls.
-        </p>
-        <p>
-          The players will ask if there’s a list of the milestones. In Wayrest, it left by ship for Alinor last month, and Celinne is the one who signed the order. In Sentinel, the caravans stopped using those stones back in Salim’s grandfather’s day, and the list went with them.
-        </p>
-        <p>
-          That leaves the three letters, three calls for help that the guard has turned down. Two come from the foot of the mountains, very close to the ruin. The last is from Bren, whose guests are being robbed and having their mail read. The contact is sure that one of these poor people must have crossed paths with the Thalmor’s men. “Tomorrow morning, at the Dark Lantern. Tonight, you’re asleep on your feet.”
-        </p>
-        <p>
-          Stop there. Scenario 5 picks up at the inn the next day, or one day later if the contact has to find out the departure date. After a night in jail, play this soup scene the following evening.
-        </p>
-        <Autrement titre="If the contact has been arrested">
+
+        <RuleBox title="The Disappearance of the Dwemer" label="Legend">
           <p>
-            Their chair is empty in the text you read aloud. Nahla sits down in it, sums things up herself, and shows the letters. If the characters admit to her that they gave the contact up, she asks when they plan to put it right.
-          </p>
-        </Autrement>
-        <RuleBox title="The disappearance of the Dwemer" label="A legend to tell">
-          <p>
-            If a player asks what became of the Dwemer, the contact answers.
-          </p>
-          <p>
-            “Nobody knows. No battlefield was ever found, and no graveyard. One day they were at the table, in the workshop, in their baths. The next moment, in all their cities at once, there was nothing left but empty clothes, still buttoned. My teacher used to say they’d gotten something wrong. I’ve always been afraid they got it right.”
+            If a player asks what became of the Dwemer, the contact tells them what is known. They vanished at the same instant in all of their cities, in the middle of whatever they were doing, and left only empty clothes, still buttoned. No battlefield or graveyard was ever found. The contact’s old teacher blamed a failed experiment. The contact is more afraid that it succeeded.
           </p>
         </RuleBox>
-      </BookSection>
 
-      <BookSection title="What to write down for later">
+        <BookHeading>Advancement</BookHeading>
         <p>
-          Each character gains +1 in a skill used during these three days. Then copy the Suspicion number onto your sheet and check off the lines that apply to your table. Head Start, which appears here, counts the days left before the enemy scouts set out. Its rule opens scenario 5.
+          Each character gains +1 in one skill they used during this scenario.
+        </p>
+
+        <BookHeading>Consequences</BookHeading>
+        <p>
+          Write down the current Suspicion and the events that occurred during play. The following table shows how they affect the rest of the campaign. <strong>Head Start</strong> counts the days left before the enemy scouts depart. The rule is explained at the beginning of scenario 5.
         </p>
         <Bilan
           lignes={[
-            { fait: 'The party has at least 1 point of Suspicion.', change: 'They keep that number at the start of the next scenario.', quand: 'Scenario 5' },
-            { fait: 'They know the departure date.', change: 'They start with 4 points of Head Start.', quand: 'Scenario 5' },
-            { fait: 'They don’t know it.', change: 'They start with 3 points of Head Start, because the contact loses a day finding it out.', quand: 'Scenario 5' },
-            { fait: 'They know about the way in through the great shaft.', change: 'They bring ropes and have +2 on the climb down.', quand: 'Scenario 6' },
-            { fait: 'They read the list of payments.', change: '+2 on the investigation into the thefts at the inn.', quand: 'Scenario 5' },
-            { fait: 'Celinne copied the dossier.', change: 'Her duplicate will be as good as the originals in front of the powerful people of the Empire. If Suspicion reaches 6 before they leave, the Thalmor find it at her home.', quand: 'Scenarios 5 and 8' },
-            { fait: 'Salim hid the dossier in the salt.', change: 'It can’t be found. Salim gives it back when they leave, or Nahla does if he’s been arrested.', quand: 'Scenario 5' },
-            { fait: 'The Thalmor seized some sheets during the interrogation.', change: 'The party will have less proof to show in the capital of the Empire.', quand: 'Scenario 8' },
-            { fait: 'The contact has been arrested.', change: 'Nahla takes over, and she charges for it.', quand: 'Scenarios 5 to 8' },
-            { fait: 'Sera is hidden at Maren’s.', change: 'The infirmary has no room to hide anyone else.', quand: 'Scenario 5' },
-            { fait: 'Sera was left a prisoner.', change: 'She goes home to her master when the expedition leaves, and they both refuse to speak to the party. Maren still has a place free.', quand: 'Scenario 5' }
+            { fait: 'Suspicion is 1 or higher.', change: 'The party keeps this value at the start of the next scenario.', quand: 'Scenario 5' },
+            { fait: 'The party knows the departure date.', change: 'They begin with 4 points of Head Start.', quand: 'Scenario 5' },
+            { fait: 'The party does not know the departure date.', change: 'The contact spends a day finding it out. The party begins with 3 points of Head Start.', quand: 'Scenario 5' },
+            { fait: 'The party knows about the entrance through the great shaft.', change: 'They bring rope and have a +2 bonus to the descent.', quand: 'Scenario 6' },
+            { fait: 'The party read the list of payments.', change: 'They have a +2 bonus to the investigation of the thefts at the inn.', quand: 'Scenario 5' },
+            { fait: 'Celinne copied the dossier.', change: 'Her copy will carry the same weight as the originals with the leaders of the Empire. If Suspicion reaches 6 before the party leaves, the Thalmor find it at her home.', quand: 'Scenarios 5 and 8' },
+            { fait: 'Salim hid the dossier in the salt.', change: 'The Thalmor cannot find it. It is returned to the party on departure by Salim, or by Nahla if he was arrested.', quand: 'Scenario 5' },
+            { fait: 'Syllandil seized sheets from the dossier.', change: 'The party will have less evidence to present in the capital of the Empire.', quand: 'Scenario 8' },
+            { fait: 'The contact was arrested.', change: 'Nahla takes the contact’s place and charges for it.', quand: 'Scenarios 5 to 8' },
+            { fait: 'Sera is hidden with Maren.', change: 'The infirmary cannot hide anyone else.', quand: 'Scenario 5' },
+            { fait: 'Sera remained a prisoner.', change: 'She returns to her master when the expedition leaves, and both of them refuse to speak to the party. Maren can still hide one person.', quand: 'Scenario 5' }
           ]}
         />
       </BookSection>

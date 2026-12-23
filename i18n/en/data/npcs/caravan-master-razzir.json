@@ -12,58 +12,58 @@
     "act": "I",
     "location": "Leanwell, the inn and the caravan yard"
   },
-  "summary": "Ra’zzir has lost a gray mule, and he tells everyone about it. He says a good deal less about her saddlebags. This Khajiit merchant, one of the cat-folk, drives his wagons of cloth and spices between the border of the Empire and the port of Sentinel. He prays to the two moons every evening, as his family always has, and he won’t break off for anything.\n\nIn scenario 3, the characters run into him at the inn in Leanwell, where they are recovering from their escape. He can take them a long way, on condition that they find Pearl.",
-  "appearance": "Middle-aged, with sand-colored fur, he parades a contented little paunch under an embroidered jacket thick with dust. He has a ring on every finger. His green eyes weigh your baggage while he smiles.",
-  "voix": "He says “Ra’zzir” instead of “I.” Before any business, he asks after the family, the knees, the journey, and the real question comes last. “And your mother, still going strong? Ra’zzir is glad to hear it. By the way, who is following you?”",
+  "summary": "Ra’zzir is a merchant and a Khajiit, one of the cat-folk, who leads a caravan of cloth and spices between the Empire’s border and the port of Sentinel. He also sells information and sometimes carries fugitives under his rugs. Deeply devout, he prays to the two moons every evening and will not interrupt his prayers for any reason.\n\nThe characters meet him in scenario 3 at the inn in Leanwell, where he is looking for Pearl, his gray mule, who has gone missing along with her saddlebags. He offers them a way out of the region, then reappears in Acts II and III.",
+  "appearance": "Ra’zzir is a middle-aged Khajiit with sand-colored fur and green eyes. He wears an embroidered jacket covered in dust over a small paunch, and a ring on every finger.",
+  "voix": "Ra’zzir refers to himself in the third person. He asks after people’s families and health before raising the subject that interests him. “And your mother, still going strong? Ra’zzir is glad to hear it. By the way, who is following you?”",
   "personality": [
     "Cunning",
     "Cautious",
     "Faithful to his prayers and his friends"
   ],
   "goals": [
-    "Getting to the end of the road with his people and his animals matters more to him than the price of pepper.",
-    "Soldiers and customs men make him uneasy, because there is sometimes someone hidden under his rugs.",
-    "He sells news too, as long as it can never be traced back to him."
+    "Ra’zzir puts the safety of his people and animals before his profits.",
+    "He avoids soldiers and customs officers, since he sometimes has passengers to hide.",
+    "He sells information as long as it can’t be traced back to him."
   ],
   "secrets": [
-    "Pearl’s saddlebags hold his notebooks. In them he has written the name of every fugitive who has ever traveled under his rugs. In the wrong hands, that list would be their death sentence.",
-    "Crates marked with three feathers around an eye pass through the docks of Sentinel. It is the seal on “the dossier,” the papers stolen from the Thalmor, the faction that rules the High Elves.",
-    "In scenario 5, one of those crates is traveling in his third wagon, under the spices. He smelled the machine oil and pocketed the bonus for keeping quiet."
+    "Pearl’s saddlebags contain his notebooks, which list the name of every fugitive he has ever transported. In the wrong hands, that list would doom them all.",
+    "Crates marked with three feathers around an eye pass through the docks of Sentinel. The same symbol appears on the seal of the dossier, the documents stolen from the Thalmor, the faction that rules the High Elves.",
+    "In scenario 5, one of these crates is in his third wagon, under the spices. Ra’zzir recognized the smell of machine oil and accepted a bonus for his discretion."
   ],
   "useInPlay": [
-    "In scenario 3, bringing Pearl back earns the party free passage to Sentinel and the story of the crates. Without her, he takes them along anyway, in return for turns on watch.",
-    "In scenario 5, angry shepherds stop his wagons below a pass, and he hires the party as an escort. If he is dead or on bad terms with them, his niece Zahrasha makes the same offer.",
-    "In scenario 10, he tells them about his encounter with the Numidium. The giant stood motionless all through his prayer and put its foot down again when Masser, the great moon, had set. Take your time, because this story gives away the giant’s weakness."
+    "In scenario 3, if the characters bring Pearl back to him, he offers them passage to Sentinel and tells them about the crates. If they don’t, he still takes them along in exchange for standing watch.",
+    "In scenario 5, angry shepherds block his wagons below a pass, and he hires the party as an escort. If he is dead or on bad terms with the characters, his niece Zahrasha makes them the same offer.",
+    "In scenario 10, he describes his encounter with the Numidium. The giant stood motionless throughout his prayer and did not start walking again until Masser, the great moon, had set. This account reveals the giant’s weakness, and the players need to hear every detail of it."
   ],
   "hooks": [
-    "One evening he will bring someone who needs hiding. A refusal would hurt him for a long time.",
-    "For a small extra adventure, give the party one of his packages to deliver, with orders not to open it."
+    "Ra’zzir may ask the characters to hide someone. He holds a refusal against them for a long time.",
+    "He may also give them a package to deliver unopened, which can serve as the starting point for a side adventure."
   ],
   "connections": [
     {
       "slug": "mara-lys",
-      "relation": "he often sleeps at her inn",
-      "note": "The innkeeper of Leanwell keeps his usual room for him, the quiet one."
+      "relation": "his regular innkeeper",
+      "note": "She always keeps the same room for him in Leanwell."
     },
     {
       "slug": "srifa",
-      "relation": "he has heard about her",
-      "note": "This smuggler travels faster than his mules, and he would pay a lot to learn her route."
+      "relation": "a smuggler he knows by reputation",
+      "note": "She travels faster than his caravan, and he would pay a great deal to learn her route."
     },
     {
       "slug": "factor-salim-jarin",
-      "relation": "they work together",
-      "note": "These two old friends warn each other as soon as a road becomes dangerous."
+      "relation": "his business partner and friend",
+      "note": "They warn each other whenever a road becomes dangerous."
     },
     {
       "slug": "ammar-al-rihad",
-      "relation": "he can smuggle him out",
-      "note": "The bookkeeper travels under his rugs as far as a stopover with some cousins. In three days, he found four mistakes in the caravan’s books."
+      "relation": "a fugitive he can hide",
+      "note": "Ammar travels under his rugs as far as a stopping place run by some cousins. He finds four errors in the caravan’s accounts."
     },
     {
       "slug": "riven-sloane",
-      "relation": "they do each other favors",
-      "note": "He and the forger trade news of the road."
+      "relation": "his informant",
+      "note": "He and the forger trade news from the road."
     }
   ],
   "tags": [

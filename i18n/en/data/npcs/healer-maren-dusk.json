@@ -9,47 +9,47 @@
   ],
   "firstAppearance": {
     "act": "II",
-    "location": "The big city (Mara’s infirmary)"
+    "location": "The great city (Mara’s infirmary)"
   },
-  "summary": "Maren has just lied to a spy, and she is a terrible liar. A charming High Elf asked her if she had treated any burns. She recited the names of people who died last winter, and then she thought of the characters, fresh from a burning fort.\n\nShe runs the infirmary of Mara, the goddess of compassion, in the big city of Act II. She has two novices and nearly empty cupboards. Her mother dressed the wounds of both sides during the Great War, no questions asked, and Maren clings to that rule. Every week it is put to the test by the wounded who come from the Thalmor, the faction that rules the High Elves.",
-  "appearance": "A sturdy Imperial in her sixties, she has gray hair cropped with scissors and the forearms of a washerwoman. She is asleep on her feet between patients, and still looks at you as if you were the only one.",
-  "voix": "She questions, treats, and hands out chores in the same sentence, without raising her voice. “How long has he been following you? Hold the basin. Higher. And don’t tell me your name, I’d repeat it.”",
+  "summary": "Maren Dusk runs the infirmary of Mara, the goddess of compassion, in the great city of Act II. Assisted by two novices, she treats all the wounded without distinction, as her mother did during the Great War. The presence of wounded from the Thalmor, the faction that rules the High Elves, puts this principle to the test.\n\nShe offers the characters care and shelter in scenarios 4 and 5. A Thalmor spy recently asked her whether she had treated any burns, and she realized that he was looking for the Fort Breakstone fugitives.",
+  "appearance": "Maren is a sturdy Imperial in her sixties with close-cropped gray hair and muscular forearms. Tired as she is, she gives each patient her full attention.",
+  "voix": "Maren asks questions, treats patients, and hands out tasks in the same sentence, without raising her voice. “How long has he been following you? Hold the basin. And don’t tell me your name, I’d repeat it.”",
   "personality": [
     "Tireless",
-    "Compassionate, with no illusions",
-    "Very bad at lying"
+    "Compassionate but under no illusions",
+    "A very poor liar"
   ],
   "goals": [
-    "No patient should leave without care, whatever side they are on.",
-    "She tries to keep her temple out of politics, and gives up on it a little more each day.",
-    "Weapons stay at the door. She cares about that more than about prayer."
+    "Maren wants to treat everyone who is sick or hurt, whatever side they are on.",
+    "She tries to keep the temple out of politics, with less and less success.",
+    "She forbids weapons inside the infirmary."
   ],
   "secrets": [
-    "There is a notebook under the altar. In it she writes the name of every person hurt by the Thalmor’s interrogators, until there is a court willing to read it."
+    "Under the altar she hides a notebook in which she records the name of everyone injured by Thalmor interrogators, in the hope of presenting it to a court one day."
   ],
   "useInPlay": [
-    "In scenarios 4 and 5, she heals one Wound per night, without a roll, and lends a bed to people with no name. The rent is paid in buckets of water and laundry.",
-    "She can hide only one person, the apprentice Sera Linne in scenario 4 or the thief Kesta Rook in scenario 5. If Maren has no room for Kesta, the bookseller Nahla takes over for twenty septims."
+    "In scenarios 4 and 5, Maren heals one Wound per night, without a roll, and gives the characters a place to sleep without asking their names. They repay her by helping out at the infirmary.",
+    "She can hide only one person: the apprentice Sera Linne in scenario 4 or the thief Kesta Rook in scenario 5. If the place is already taken, the bookseller Nahla agrees to shelter Kesta for twenty septims."
   ],
   "hooks": [
-    "Her visitor will be back. His name is Vaelor, and he is looking for the party. Ask your players what lie they suggest to the worst liar in the city.",
-    "For a small extra adventure, she has medicine to deliver in a district the guard has abandoned."
+    "The spy, whose name is Vaelor, will come back to question her. Since Maren is a very bad liar, the characters have to help her prepare her answer.",
+    "She can ask them to deliver medicine to a district the guard has abandoned, which can serve as the starting point for a side adventure."
   ],
   "connections": [
     {
       "slug": "sister-anara",
-      "relation": "they write to each other",
-      "note": "Her friendship with this healer in Leanwell is made of letters and ointment recipes."
+      "relation": "a healer with whom she corresponds",
+      "note": "She exchanges letters and ointment recipes with this healer from Leanwell."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "he questions her",
-      "note": "He listens to her kindly, writes everything down, and says he will drop by again."
+      "relation": "the spy who questions her",
+      "note": "He listens to her courteously, takes notes, and promises to return."
     },
     {
       "slug": "apprentice-sera-linne",
-      "relation": "she can hide her",
-      "note": "The one question she will ask her is where it hurts."
+      "relation": "an apprentice she can hide",
+      "note": "She takes her in without asking any questions."
     }
   ],
   "scenarios": [

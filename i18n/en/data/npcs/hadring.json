@@ -10,46 +10,46 @@
     "act": "I",
     "location": "Leanwell, the forge"
   },
-  "summary": "Hadring keeps twelve spears under his coal heap, for the day the elven soldiers come this far. He is the blacksmith in Leanwell, the village where the characters catch their breath in scenario 3, and the only one who can arm them.\n\nHe grew up in Skyrim, far to the north. There his little brother prayed to Talos, a god banned by the Thalmor, the faction that rules the High Elves. They came to arrest him one morning. Hadring walked south until he reached the land of the Redguards, who drove the Thalmor out of their country, and he tells no one about this brother.",
-  "appearance": "A giant of a Nord in his forties, his arms covered in burns and his blond beard singed on one side. His shirt stays buttoned in the worst of the heat. It hides an amulet of Talos.",
-  "voix": "He grunts and hammers. Only metal loosens his tongue. “No, the big rings. Read me the big ones again.” He puts down his hammer. “That’s a knee.”",
+  "summary": "Hadring is the blacksmith of Leanwell, the village where the characters take refuge in scenario 3, and the only villager able to arm them. He comes from Skyrim, a province in the north. His younger brother was arrested there for praying to Talos, a god banned by the Thalmor, the faction that rules the High Elves.\n\nHadring then settled among the Redguards, who drove the Thalmor out of their country. He tells no one about his brother, but he is preparing for the arrival of elven soldiers and keeps twelve spears hidden under his coal heap.",
+  "appearance": "Hadring is a huge Nord in his forties with burn-scarred arms and a blond beard singed on one side. He keeps his shirt buttoned even in extreme heat to hide an amulet of Talos.",
+  "voix": "Hadring grunts more than he talks and goes on hammering during conversations. He becomes talkative only when the subject is his craft. “No, the big rings. Read me the big ones again.”",
   "personality": [
     "Gruff",
-    "Good neighbor",
+    "A good neighbor",
     "Furious at the mere mention of the Thalmor"
   ],
   "goals": [
-    "Mending wheels in peace would be enough for him, if he didn’t think about his brother every morning.",
-    "He hopes never to see golden armor in the village again.",
-    "Face to face with one of those soldiers, he would take his revenge, even if it put his neighbors in danger."
+    "Hadring wants to practice his trade in peace, but he thinks of his brother every day.",
+    "He wants to keep the Thalmor from reaching the village.",
+    "Faced with a Thalmor soldier, he would try to take revenge, even at the risk of endangering his neighbors."
   ],
   "secrets": [
-    "He and his brother quarreled the day before the arrest. He had begged him to pray in secret.",
-    "Only Keld, the watchman, knows about the spears."
+    "He and his brother quarreled the day before the arrest. Hadring had begged him to pray in secret.",
+    "Only Keld, the lookout, knows about the spears."
   ],
   "useInPlay": [
-    "He gives each visitor a weapon and light armor, for a few coins or a turn at the bellows. If they make him a present of a Thalmor cloak or blade, he equips the whole party, including anyone who isn’t there.",
-    "Read him the purchase list from “the dossier,” the papers stolen from the Thalmor. He recognizes a gigantic joint in it and pictures a machine taller than a fort. He is right: it is the Numidium. Don’t give your players that name."
+    "Hadring provides a weapon and light armor to each character who visits him, in return for a few coins or a little work at the bellows. If the party gives him a Thalmor cloak or blade, he equips all the characters, even those who aren’t there.",
+    "If the characters read him the shopping list from the dossier, the documents stolen from the Thalmor, he recognizes a giant joint in it and deduces that a machine taller than a fort must exist. This is the Numidium, but don’t reveal the name to the players."
   ],
   "hooks": [
-    "He offers to keep an elven prisoner in his cellar, along with his questions. It is up to the characters whether they let him.",
-    "He asks a favor of those who have earned his trust. If they ever get hold of a list of the Thalmor’s prisoners, he wants them to look for his brother on it."
+    "He offers to hold an elven prisoner in his cellar for questioning. The characters decide whether to let him.",
+    "If they have earned his trust, he asks them to look for his brother’s name on any list of Thalmor prisoners they may find."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "his neighbor",
-      "note": "He mends her saucepans, she sets a plate aside for him."
+      "note": "He mends her saucepans, and she saves him a portion of every meal."
     },
     {
       "slug": "watchman-keld-orrin",
-      "relation": "his neighbor",
-      "note": "They are preparing the defense of the village together, and what Keld dreads most is Hadring’s temper."
+      "relation": "his neighbor and ally",
+      "note": "They are preparing the village’s defense together. What worries Keld most is Hadring’s fits of rage."
     },
     {
       "slug": "justiciar-larethil",
-      "relation": "he hates her without knowing her",
-      "note": "She has the same title as the Justiciars who came for his brother."
+      "relation": "an officer he hates without knowing her",
+      "note": "She holds the same title as the Justiciars who arrested his brother."
     }
   ],
   "tags": [
@@ -65,6 +65,6 @@
     "attaque": 13,
     "sante": 12,
     "degats": "1d10",
-    "note": "He fights with a two-handed forge hammer. He won’t run from the Thalmor."
+    "note": "He fights with a two-handed forge hammer. He does not flee from the Thalmor."
   }
 }

@@ -11,46 +11,46 @@
     "act": "I",
     "location": "Fort Breakstone, outside the property room"
   },
-  "summary": "Dalia Cassia has been sending her pay home to her parents since she was sixteen. For four months now there has been no pay, and she writes to them that everything is fine. She commands the night guard at Fort Breakstone, the prison where the characters are held. In scenario 1, the fort is burning, the reinforcements she asked for never came, and two of her soldiers are bleeding behind her.\n\nShe is holding a door with a bench and a sword. She could use four more arms, and it’s prisoners who show up. If the party helps her, they gain a friend for the whole campaign: at the port of Anvil, and later at the gate of the bastion, where she’ll be waiting for them to come back from the moon.",
-  "appearance": "A short, stocky Imperial of about thirty. The plates of her armor come from three different suits. Under the soot, she is two nights short of sleep, and she leans against the wall whenever she thinks she’s alone.",
-  "voix": "A hoarse voice, brief orders, and a thank-you after each one. “You, under his arms. Easy, his leg’s wrecked. Thanks.” Her feelings come out as instructions. “Come back in one piece. I’ve already filled in the register.”",
+  "summary": "Dalia Cassia commands the night guard at Fort Breakstone, where the characters are imprisoned. She has been sending her pay to her parents since she was sixteen and hides from them that she has not been paid for four months. In scenario 1, the reinforcements she requested have not come, and she is defending two of her wounded soldiers alone.\n\nShe cannot carry them without help and has to rely on the escaped prisoners. If they agree, she becomes a lasting ally. She meets them again in the port of Anvil, then at the bastion, where she waits for them to return from the moon.",
+  "appearance": "Dalia is a short, stocky Imperial of about thirty. Her armor is assembled from three different suits. Covered in soot, she has not slept for two nights and leans against the wall whenever she thinks she is alone.",
+  "voix": "She gives brief orders in a hoarse voice, always followed by a thank-you, and expresses concern in the form of instructions. “You, under his arms. Easy, his leg’s wrecked. Thanks.”",
   "personality": [
-    "Clear-eyed and rough",
-    "incapable of abandoning a wounded soldier"
+    "Clear-sighted and rough",
+    "Incapable of abandoning a wounded soldier"
   ],
   "goals": [
-    "Get her two soldiers down to the courtyard alive. The rest of the fort is lost, and she knows it.",
-    "Not take the blame for the reinforcements she was refused."
+    "Get her two soldiers down to the courtyard alive. She knows that the fort is lost.",
+    "Avoid being held responsible for the absence of the reinforcements she was refused."
   ],
   "secrets": [
-    "Captain Varo had an order on his desk to hide a certain Ammar al-Rihad. She read it and kept quiet, and tonight the garrison is being slaughtered because of that man.",
-    "The prison register and the list of the dead are both kept in her own hand. Nobody checks them."
+    "On Captain Varo’s desk, she read the order to hide a certain Ammar al-Rihad, and she has told no one. She therefore knows that the garrison is being slaughtered because of this man.",
+    "She keeps the register of prisoners and the list of the dead herself, and no one checks them."
   ],
   "useInPlay": [
-    "In scenario 1, she points her sword at the party with no intention of striking. In exchange for help with her wounded, she returns their confiscated belongings and declares the characters dead. The enemy will have no names to put on their notices.",
-    "In scenario 9, she sits down at their table without asking. If they helped her, her two soldiers are doing well. If they didn’t, only one is left, and she says so before anyone asks.",
-    "On the eve of the launch, in scenario 11, she asks one of the characters who should be told if they don’t come home. Take a real sheet of paper, write down the name, and keep it until scenario 15.",
-    "If she died at the fort, her place goes to Corporal Tarn, a fisherman from Anvil turned militiaman."
+    "In scenario 1, she threatens the party with her sword but has no intention of striking. If the characters help her wounded, she returns their belongings and adds them to the list of the dead. The Thalmor’s wanted posters will then bear no names.",
+    "In scenario 9, she joins the characters at their table. If the party helped her, her two soldiers are alive. Otherwise, only one has survived, and this is the first thing she tells them.",
+    "On the eve of the launch, in scenario 11, she asks one of the characters who should be informed if they do not return. Write the name on a sheet of paper and keep it until scenario 15.",
+    "If she died at the fort, Corporal Tarn, a fisherman from Anvil turned militiaman, takes her place in later scenarios."
   ],
   "hooks": [
-    "A week after Leanwell, a rider brings the party a note from her: a man from the Elder Council came looking for a name in her register.",
-    "In scenario 15, a year later, she returns the sheet of paper, opens the prison register to one of the characters’ pages, and holds out her pen. “Correct it.”"
+    "A week after Leanwell, a rider brings the party a note from Dalia. A man from the Elder Council, which governs the Empire, has come looking for a name in her register.",
+    "In scenario 15, a year later, she returns the sheet of paper to the character. She also opens the prison register to their page and holds out a pen so that they can correct it."
   ],
   "connections": [
     {
       "slug": "captain-rorik-varo",
       "relation": "her former captain",
-      "note": "She still respects him. She has stopped believing all of his orders."
+      "note": "She still respects him, but no longer trusts his orders blindly."
     },
     {
       "slug": "justiciar-larethil",
       "relation": "the commander of the assault",
-      "note": "Dalia saw her up close and would testify in any court."
+      "note": "Dalia saw her up close and is ready to testify before any court."
     },
     {
       "slug": "captain-olvar-reet",
       "relation": "her superior in Anvil",
-      "note": "He gives her the worst posts, because she holds them."
+      "note": "He assigns her the most difficult posts, because he knows that she will hold them."
     }
   ],
   "tags": [
@@ -71,6 +71,6 @@
     "attaque": 13,
     "sante": 12,
     "degats": "1d8",
-    "note": "She defends a wounded person to the end and never gives chase."
+    "note": "She defends the wounded to the end and pursues no one."
   }
 }

@@ -12,51 +12,51 @@
     "act": "I",
     "location": "Fort Breakstone, the cell across the way"
   },
-  "summary": "“S’rifa paid everything, everything paid in full!” She was a month behind. She’s a smuggler and a Khajiit, one of the cat-folk, and she used to give the jailer Brolin a cut to let her use Fort Breakstone’s secret passage. He got scared and turned her in, and now she’s in the cell across from the characters.\n\nIn scenario 1, the attack tears her cell door off. She’s free, and she doesn’t dare go up alone. So she offers to open their cell, on the condition that she walks behind them. She has been sold out so many times that she’s waiting for the next one. A party that treats her decently gains a guide, a copy of a map, and a friend who picks their pockets.",
-  "appearance": "Around thirty, scrawny, with gray fur that still has dungeon straw in it. One split ear, two yellow eyes, and a man’s jacket that’s far too big, its lining hastily sewn back up. Her paws weigh anything left lying around.",
-  "voix": "Never “I,” always “S’rifa.” She complains to buy time and changes the subject when anyone gets near her jacket. “What? S’rifa is cold, that’s all. You’re not finishing your bread?”",
+  "summary": "S’rifa is a smuggler and a Khajiit, one of the cat-folk, held in the cell across from the characters in scenario 1. She used to pay the jailer Brolin to let her use Fort Breakstone’s secret passage. The first time she was late with a payment, he took fright and turned her in.\n\nFreed by the attack, she does not dare go upstairs alone and offers to open the characters’ cell if they walk ahead of her. She has often been betrayed and expects it to happen again. If the party treats her fairly, she serves as their guide and provides a copy of the map that allows the campaign to continue.",
+  "appearance": "S’rifa is a thin Khajiit of about thirty, with yellow eyes, a split ear, and gray fur that still has straw in it. She wears a man’s jacket that is too big for her, its lining hastily sewn back up. She weighs in her hand every object within reach.",
+  "voix": "She refers to herself in the third person and never says “I.” She complains to gain time and changes the subject as soon as anyone takes an interest in her jacket. “What? S’rifa is cold, that’s all.”",
   "personality": [
     "Cunning and whiny",
-    "brave when her back’s to the wall"
+    "Brave when she has no other choice"
   ],
   "goals": [
-    "Get out of there with both her ears, and with something valuable if possible.",
-    "Never be handed over to soldiers again. At the first sign of betrayal, she vanishes."
+    "Escape from the fort unharmed and, if possible, with something valuable.",
+    "Never be handed over to soldiers again. She disappears at the slightest sign of betrayal."
   ],
   "secrets": [
-    "Three weeks before the attack, before her arrest, she was going through the prisoners’ belongings at night. That’s how she found “the dossier,” three sheets of paper stolen from the Thalmor, the faction that rules the High Elves. She copied the map, thinking it led to treasure, then stuck the seal back on. The copy is in her lining. It saves the campaign if the party loses the original.",
-    "She remembers the other two sheets: an order for machine parts, to be delivered near Alinor, and a command to silence anyone who had read these accounts, signed Vaelion Sul. That name belongs to the great enemy, and it doesn’t mean anything to anyone yet.",
-    "She once hauled crates with the same seal, three feathers around an eye. Two people kept asking her about them, Celinne Fairmont in Wayrest and Salim Jarin in Sentinel."
+    "Three weeks before the attack, prior to her arrest, she was searching the prisoners’ belongings at night. She found the dossier, which contains three documents stolen from the Thalmor, the faction that rules the High Elves. She copied the map, which she took for a treasure map, then stuck the seal back on. The copy is sewn into the lining of her jacket and allows the campaign to continue if the party loses the original.",
+    "She remembers the other two documents: a list of machine parts to be delivered near Alinor, and an order to silence everyone who has read these accounts, signed Vaelion Sul. No one knows this name yet. It belongs to the campaign’s main villain.",
+    "She once transported crates bearing the same seal, three feathers around an eye. Two people questioned her about it, Celinne Fairmont in Wayrest and Salim Jarin in Sentinel."
   ],
   "useInPlay": [
-    "During the escape in scenario 2, put your hand to your own jacket every time someone mentions the dossier. Sooner or later a player will notice.",
-    "Nothing is free with her. The map and the two names cost one favor, promised out loud, a single one for the lot. If the party refuses in scenario 3, she sulks by the well and Riven the forger takes her place.",
-    "Three mistakes will lose her: leaving the dungeon without her, giving her name to the soldiers, or making young Fenn, who is wounded, scream to use him as bait. In that case she sells her copy to Riven for two septims."
+    "During the escape in scenario 2, she puts her hand to her jacket every time the dossier is mentioned. Describe this gesture so that the players have a chance to discover the copy.",
+    "In exchange for the map and the two names, she asks for the promise of a single favor, spoken aloud. If the characters refuse in scenario 3, she goes off by herself near the well, and Riven the forger provides them with this information in her place.",
+    "She turns against the party if they leave the dungeons without her, give her name to the soldiers, or use the screams of Fenn, a wounded young man, as bait. She then sells her copy to Riven for two septims."
   ],
   "hooks": [
-    "In scenario 8, she calls in what she’s owed. A sheet of paper at the palace lets any soldier put her back in a cage, and the party has to burn it. If they refuse, she sells the address of their hideout to a lady with fine gloves, without knowing that she’s informing the Thalmor.",
-    "At the end of scenario 3, she says goodbye to everyone and steals a small object. Write down whose. She brings it back in scenario 15, staring at her feet."
+    "In scenario 8, she calls in the promised favor. A document at the palace allows any soldier to arrest her again, and the party must burn it. If they refuse, she sells the address of their hideout to a lady in fine gloves, unaware that the woman is an informant for the Thalmor.",
+    "At the end of scenario 3, she steals a small object from one of the characters while saying goodbye. Write down which one. She returns it to them, ashamed, in scenario 15."
   ],
   "connections": [
     {
       "slug": "mara-lys",
-      "relation": "her favorite inn",
+      "relation": "her usual inn",
       "note": "S’rifa often sleeps at the Leaky Bucket and knows all its hiding places."
     },
     {
       "slug": "warden-brolin",
-      "relation": "the man who betrayed her",
-      "note": "She paid him, and he sold her out. She looks him right in the face, and he avoids her eyes."
+      "relation": "he turned her in",
+      "note": "She was paying for his silence, and he handed her over to the captain. He no longer dares to meet her eyes."
     },
     {
       "slug": "riven-sloane",
       "relation": "her competitor",
-      "note": "They steal each other’s customers, and help each other out when the guards are near."
+      "note": "They compete for the same customers and help each other when the guards approach."
     },
     {
       "slug": "caravan-master-razzir",
-      "relation": "a reputation",
-      "note": "This Khajiit merchant hides fugitives under his rugs. S’rifa has heard that his silence comes at a high price."
+      "relation": "she knows him by reputation",
+      "note": "This Khajiit merchant hides fugitives under his rugs. S’rifa has heard that he charges a high price for his silence."
     }
   ],
   "tags": [
@@ -77,6 +77,6 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Claws, a knife, and above all running away."
+    "note": "She fights with her claws and a knife, but prefers to flee."
   }
 }

@@ -11,52 +11,52 @@
     "act": "II",
     "location": "Wayrest (the archives)"
   },
-  "summary": "Every night, Celinne copies the books that will be taken from her the next day. She has been an archivist in Wayrest for thirty years. Last month the Thalmor, the faction that rules the High Elves, reserved nine shelves of her books. She obeyed, she is ashamed of it, and she wants to know what they are for.\n\nShe is also one of the few people who can read the characters’ map, which leads to a ruin called the Hollow Brass. They meet her in scenario 4 if your players chose Wayrest. In Sentinel, the merchant Salim Jarin plays this part.",
-  "appearance": "A Breton in her fifties, she stands very straight, with a white bun at the nape of her neck and spectacles on a cord. She keeps her coat on in the freezing rooms of the archives. A good question brings back her smile.",
-  "voix": "She speaks slowly, as if to pupils, and corrects people’s vocabulary. Fear makes her more precise still. “A register, not a notebook. And that isn’t a noise, that is two men, on the ground floor. Put out the lamp, please.”",
+  "summary": "Celinne Fairmont has been an archivist in Wayrest for thirty years and is one of the few people able to read the characters’ map, which leads to a ruin called the Hollow Brass. She is their contact in scenario 4 if the players chose Wayrest. In Sentinel, the merchant Salim Jarin fills this role.\n\nLast month, the Thalmor, the faction that rules the High Elves, requisitioned nine shelves of her books. Celinne complied and regrets it. Every night since then, she has copied the books due to be taken away the next day, trying to understand what they are for.",
+  "appearance": "Celinne is a Breton in her fifties with a very upright bearing. She has a white bun, spectacles on a cord, and a coat that she keeps on in the freezing rooms of the archives.",
+  "voix": "Celinne speaks slowly, as if to a class, and corrects other people’s vocabulary. Fear makes her even more precise. “A register, not a notebook.”",
   "personality": [
     "Exacting",
     "Hard to impress",
-    "Braver than she thinks"
+    "Braver than she believes"
   ],
   "goals": [
-    "She wants to keep her job. If she were dismissed, she could no longer watch what the Thalmor carry off.",
-    "The nobles at court pay for the archives, and she takes care not to upset them.",
-    "Her copies are waiting for someone who can stop these book thieves."
+    "Celinne is determined to keep her position, because without it she could no longer track what the Thalmor are taking.",
+    "She stays on good terms with the nobles at court, who fund the archives.",
+    "She hopes to give her copies to someone capable of standing up to the Thalmor."
   ],
   "secrets": [
-    "Under her bed are duplicates of documents the Thalmor believe destroyed. They would send her to prison.",
-    "She used to exchange letters every month with Ammar al-Rihad, the bookkeeper who stole papers from the Thalmor, though she never met him. He had sent her half of a small bone stick. Then his letters stopped. Celinne now works with the curtains drawn, and her colleagues tell strangers she is away on a trip."
+    "Under her bed she hides duplicates of documents that the Thalmor believe destroyed. If they were found, she would go to prison.",
+    "She used to exchange monthly letters with Ammar al-Rihad, the bookkeeper who stole the dossier, though they never met. He sent her half of a small bone stick, and then his letters stopped. She has been in hiding ever since, and her colleagues claim that she is traveling."
   ],
   "useInPlay": [
-    "In Wayrest, she is the one who deciphers “the dossier,” Ammar’s papers. First she has to be persuaded with a DC 13 Speech or Lore roll. The other half of the stick gives +2.",
-    "She offers to copy the dossier. Her duplicate will be as good as the original in scenario 8, in front of the powerful people of the capital. Mention the danger too: if Suspicion, the counter that tracks how much the Thalmor suspect, reaches 6 in scenario 5, her home is searched and the copy is lost.",
-    "Characters who are interrogated may give up her name. If they don’t manage to warn her, she is arrested, and the bookseller Nahla takes her place until scenario 8."
+    "In Wayrest, she is the one who deciphers the dossier. Convincing her requires a DC 13 Speech or Lore roll, with a +2 bonus if the characters show her the other half of the stick.",
+    "She offers to copy the dossier. The duplicate carries the same weight as the original in scenario 8, when the characters face the authorities in the capital. Make the risk clear to the players: if Suspicion, the counter that measures how suspicious the Thalmor have become, reaches 6 in scenario 5, her home is searched and the copy is lost.",
+    "If the characters are interrogated, they may give up her name. If they fail to warn her, she is arrested, and the bookseller Nahla takes her place until scenario 8."
   ],
   "hooks": [
-    "At the end of scenario 5, she gives them a Dwemer manual she has translated at night. These vanished engineers built the Hollow Brass, and their text is worth +2 on one Lore roll in the ruin.",
-    "The day after scenario 7, she has lit a fire at Milestone Seven, and she translates their finds with a finger on the line. She sends them to the capital and writes ahead to announce them. The palace will open her letters."
+    "At the end of scenario 5, she gives the characters her translation of a Dwemer manual. Written by the vanished engineers who built the Hollow Brass, it gives a +2 bonus on one Lore roll in the ruin.",
+    "The day after scenario 7, she is waiting for the party at Milestone Seven and translates what they have found. She advises them to go to the capital and writes ahead to announce them. Her letters are opened at the palace."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
-      "relation": "he comes to question her",
-      "note": "This spy asks her who has been taking an interest in the Dwemer. She answers with a long lesson full of dates and without a single name."
+      "relation": "a spy who questions her",
+      "note": "He wants to know who takes an interest in the Dwemer. She answers him with long lectures and never mentions a name."
     },
     {
       "slug": "scribe-pellan-wyr",
-      "relation": "she is his superior",
-      "note": "Her scribe talks too much, and she tells him so. No one else is allowed to criticize him for it."
+      "relation": "her subordinate",
+      "note": "She scolds him for talking too much but defends him against any other criticism."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
-      "relation": "they help each other in secret",
-      "note": "Celinne reports an endangered document as lost, and Nahla buys it."
+      "relation": "her secret ally",
+      "note": "Celinne declares endangered documents lost, and Nahla buys them."
     },
     {
       "slug": "guide-yara-stonepath",
-      "relation": "she buys maps from her",
-      "note": "This mountain guide brings her old drawings of trails. Celinne pays in advance."
+      "relation": "a guide who sells her maps",
+      "note": "Yara brings her old trail surveys, which Celinne pays for in advance."
     }
   ],
   "scenarios": [

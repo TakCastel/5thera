@@ -10,46 +10,46 @@
     "act": "I",
     "location": "Fort Breakstone, the property room"
   },
-  "summary": "Elyndor was an actor in his youth, and he misses the stage. These days he spies for the Thalmor, the faction that rules the High Elves, and he prepares every disguise as if it were a part. He works on the accent and the walk for ages, and he often forgets the props.\n\nIn scenario 1, while soldiers from his own side slaughter the garrison of Fort Breakstone, he slips upstairs to steal “the dossier,” a case of secret papers. Alone against several escaped prisoners, he won’t draw his dagger. He’ll bargain, with genuine charm, while he memorizes their faces.",
-  "appearance": "A young High Elf, rather short for his people, with a winning smile. His merchant’s cloak hides light armor. People remember his good manners and never his features.",
-  "voix": "Low, cheerful, and chattier the closer danger gets. “Wait, wait. I’m sure we can come to an arrangement.” About the dossier: “I’ve been forbidden to open it. Three times. You can imagine how much I think about it.”",
+  "summary": "Elyndor is a spy for the Thalmor, the faction that rules the High Elves. A former actor, he approaches each of his disguises as a role. He masters the accent and the walk, but often neglects the props.\n\nIn scenario 1, he takes advantage of the assault on Fort Breakstone to steal the dossier, a case of secret documents. Alone against several escaped prisoners, he prefers to negotiate, and memorizes their faces during the discussion. If he survives, he finds them again in Leanwell in scenario 3, disguised as a cloth merchant.",
+  "appearance": "Elyndor is a young High Elf with a winning smile, rather short for his people. A merchant’s cloak hides his light armor. People who have spoken with him remember his good manners, but rarely his features.",
+  "voix": "He speaks quietly, in a cheerful tone, and becomes more talkative as danger draws near. “Wait, wait. Surely we can come to an arrangement.”",
   "personality": [
-    "A charmer who plans ahead",
-    "a ham the moment he has an audience"
+    "Charming and farsighted",
+    "Theatrical whenever he has an audience"
   ],
   "goals": [
-    "Bring the case back to Larethil, his superior, with the seal intact. S’rifa, a smuggler, already opened it and stuck it shut again three weeks ago, and he has no idea.",
-    "Stay faceless, because a spy people recognize is out of work."
+    "Bring the dossier back to Larethil, his superior, with its seal intact. He does not know that S’rifa, a smuggler, opened and resealed it three weeks ago.",
+    "Preserve his anonymity, on which his profession depends."
   ],
   "secrets": [
-    "In disguise, he bought a plan of the fort, secret passage included, from Brolin, who runs the dungeons. That’s how he got in.",
-    "He carries a list of merchants in Wayrest and Sentinel. All of them supply the Thalmor with old machines made by the Dwemer, a vanished people."
+    "In disguise, he bought from Brolin, the dungeon jailer, a plan of the fort that shows the secret passage. This is how he got in.",
+    "He carries a list of merchants in Wayrest and Sentinel. All of them supply the Thalmor with ancient machines built by the Dwemer, a vanished people."
   ],
   "useInPlay": [
-    "At the fort, he offers to trade the dossier for a way out with no guards. He always honors his bargains. Afterward he hides this one from Larethil and tries to make up for his mistake before she finds out.",
-    "In scenario 3, he arrives in Leanwell with two scouts. A High Elf wouldn’t be welcome there, so he has sworn to Keld, the watchman, that he fled the Thalmor as a few others have. He claims to sell cloth, and his saddlebags are empty. Ask him for a sample and watch him improvise.",
-    "He won’t strike first in the middle of sixty villagers. He searches the houses and apologizes for the disturbance."
+    "At the fort, he offers the characters an unguarded way out if they let him have the dossier. He always honors his bargains. He hides this one from Larethil, however, and tries to make up for his failure before she learns of it.",
+    "In scenario 3, he arrives in Leanwell with two scouts. He has sworn to Keld the watchman that he fled the Thalmor, like other High Elves in the region, and claims to sell cloth. His saddlebags are empty. If a character asks him for a sample, he is forced to improvise.",
+    "He does not attack first when surrounded by sixty villagers. He searches the houses while apologizing for the disturbance."
   ],
   "hooks": [
     "His list of merchants tells the party whom to watch in the city in Act II.",
-    "If he gets away from Leanwell, the Thalmor receive an accurate portrait of every character.",
-    "If he’s still alive in scenario 15, he is playing princes at the theater. A face in the third row makes him forget his lines, and his eyes beg someone to feed them to him."
+    "If he escapes from Leanwell, the Thalmor receive an accurate portrait of each character.",
+    "If he is still alive in scenario 15, he is playing a prince on the stage. He recognizes a character in the third row, forgets his lines, and begs them with his eyes to prompt him."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
       "relation": "his superior",
-      "note": "She puts up with his costumes as long as he gets results, so he is terrified of failing."
+      "note": "She tolerates his costumes as long as he gets results. He therefore dreads failure."
     },
     {
       "slug": "ammar-al-rihad",
       "relation": "an inconvenient witness",
-      "note": "The man who stole the dossier heard him haggling behind a door in Sentinel. He would know his voice."
+      "note": "Ammar heard him negotiating behind a door in Sentinel and would recognize his voice."
     },
     {
       "slug": "warden-brolin",
       "relation": "his supplier",
-      "note": "Brolin sold him the plan without a second thought, and found him very distinguished."
+      "note": "Won over by his manners, Brolin sold him the plan of the fort without suspecting anything."
     }
   ],
   "tags": [
@@ -69,6 +69,6 @@
     "attaque": 13,
     "sante": 12,
     "degats": "1d8",
-    "note": "At half his Health, he disappears through an exit he picked out in advance."
+    "note": "At half his Health, he flees through an exit he picked out in advance."
   }
 }

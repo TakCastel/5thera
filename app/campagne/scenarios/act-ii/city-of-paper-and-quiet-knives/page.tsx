@@ -354,7 +354,7 @@ export default function Page() {
 
         <BookHeading>L’annonce de la réunion</BookHeading>
         <p>
-          Le contact révèle enfin qu’une réunion du Thalmor doit se tenir le lendemain soir, une heure après le coucher du soleil. À Haltevoie, Celinne a reçu l’ordre de faire livrer chez Marelle trois livres sur les Dwemers et quatre chaises. À Sentinelle, Salim doit allumer les lampes des Trois Jarres et renvoyer son gardien,. Quatre personnes sont donc attendues.
+          Le contact révèle enfin qu’une réunion du Thalmor doit se tenir le lendemain soir, une heure après le coucher du soleil. À Haltevoie, Celinne a reçu l’ordre de faire livrer chez Marelle trois livres sur les Dwemers et quatre chaises. À Sentinelle, Salim doit allumer les lampes des Trois Jarres et renvoyer son gardien. Quatre personnes sont donc attendues.
         </p>
         <p>
           Le contact est trop connu du Thalmor pour s’y rendre et espère que les personnages se proposeront. S’ils n’en font rien, Nahla leur demande leur prix. À ceux qui objectent qu’ils sont eux aussi recherchés, le contact répond que Vaelor les cherche dans les auberges et ne pensera pas à fouiller un grenier.

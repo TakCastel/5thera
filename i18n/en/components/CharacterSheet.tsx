@@ -113,7 +113,7 @@ export function CharacterSheet({ character: pc }: { character: PlayerCharacter }
             <SheetTitle>The roll</SheetTitle>
             <p>
               Roll 1d20, add your skill, and try to reach the DC. A 1 always fails, a 20 always succeeds. If you miss
-              by 1 to 4 points, you still succeed, with a complication on top.
+              by 1 to 4 points, you still succeed, with a complication.
             </p>
           </section>
         </div>

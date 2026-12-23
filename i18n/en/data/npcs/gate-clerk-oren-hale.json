@@ -9,43 +9,43 @@
   ],
   "firstAppearance": {
     "act": "II",
-    "location": "The gate of the big city (Wayrest or Sentinel)"
+    "location": "The gate of the great city (Wayrest or Sentinel)"
   },
-  "summary": "Oren is the clerk at the gate of the big city, and he can’t stand crossings-out. Half the travelers lie to him, which is all the same to him as long as they lie in one go. A name given twice forces him to strike out a line, and then he raises his head, and the guards come closer.\n\nHe was promised a post at the palace. He has been waiting for eleven years behind his little table, badly paid, and he takes a little money on the side. The characters, who are wanted, arrive in front of him at the start of scenario 4 and need false names very quickly.",
-  "appearance": "This pale, bald Imperial is in his forties, with a rounded back and blackened fingers. Usually all anyone sees of him is the top of his skull. When his eyes appear, someone has hesitated.",
-  "voix": "No intonation, the same words a hundred times a day. He wakes up at the first contradiction. “Name, trade, purpose of visit. Draper. A moment ago you were cousins. Draper cousins, then?”",
+  "summary": "Oren Hale is the clerk who registers travelers at the gate of the great city. At the start of scenario 4, he is the first obstacle for the characters, who are wanted and must present themselves under false names. Lies matter little to him, but he hates crossings-out: if he has to correct a line, he examines the traveler more closely and the guards move in.\n\nOren has been waiting eleven years for a position at the palace that was promised to him. Poorly paid, he supplements his income by falsifying his register and selling information.",
+  "appearance": "Oren is a pale, bald Imperial in his forties with a stooped back and ink-stained fingers. Bent over his register, he looks up only when a traveler hesitates.",
+  "voix": "Oren recites the same questions in a monotone and comes to life only at the first contradiction. “Name, trade, purpose of visit. Draper. A moment ago, you were cousins.”",
   "personality": [
-    "Fussy",
+    "Fastidious",
     "Observant",
-    "Petty with what little power he has"
+    "Petty"
   ],
   "goals": [
-    "A clean page and a line that keeps moving are all he needs to be happy.",
-    "He doesn’t forgive people who contradict him in front of everyone.",
-    "He is putting money aside for the day when the palace finally sends for him."
+    "Oren wants a register without corrections and a line that keeps moving.",
+    "He does not forgive people who contradict him in public.",
+    "He is saving up in anticipation of his appointment to the palace."
   ],
   "secrets": [
-    "He keeps a second page. For every lie he has been paid to write, the truth goes down there, and that page is for sale.",
-    "Every evening, a “very respectable” gentleman consults his register. It is Vaelor, spy for the Thalmor, the faction that rules the High Elves. Oren hasn’t suspected a thing."
+    "When someone pays him to write down a lie, he records the truth on a second page, which he puts up for sale.",
+    "A distinguished visitor consults his register every evening. This is Vaelor, a spy for the Thalmor, the faction that rules the High Elves. Oren doesn’t know this."
   ],
   "useInPlay": [
-    "A false name takes a DC 11 Speech roll. If the city is Wayrest, papers from the forger Riven Sloane give +2.",
-    "For twenty septims, he writes whatever he is told. Later, the party can pay him to correct a line and lower Suspicion by 1, but only once. This counter measures how much the Thalmor suspect."
+    "Getting a false name accepted requires a DC 11 Speech roll. In Wayrest, the forger Riven Sloane’s papers give a +2 bonus.",
+    "For twenty septims, he writes down whatever he is told. Later on, the characters can also pay him to alter a line, which reduces Suspicion by 1, once only. This counter measures how suspicious the Thalmor are of the party."
   ],
   "hooks": [
-    "His second page costs forty septims, or a good weapon. If the party hasn’t bought it back before the secret meeting in scenario 4, Vaelor buys it and Suspicion goes up by 1.",
-    "He once tore a page out of the register for money. Anyone who found out could blackmail him."
+    "Oren sells his second page for forty septims or trades it for a good weapon. If the party hasn’t bought it before the secret meeting in scenario 4, Vaelor does, and Suspicion increases by 1.",
+    "He once tore a page out of the register in exchange for money. Characters who find out can blackmail him."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
-      "relation": "he informs him without knowing it",
-      "note": "This attentive reader compliments his handwriting. Oren saves the best pages for him."
+      "relation": "the spy he unknowingly informs",
+      "note": "Flattered by Vaelor’s compliments on his handwriting, Oren saves his best pages for him."
     },
     {
       "slug": "tavern-runner-pip",
-      "relation": "he lets him through",
-      "note": "The inn’s little errand boy comes in without being written down, and tells anyone who will listen how much a false line costs."
+      "relation": "an errand runner he lets through",
+      "note": "The boy enters the city without being registered and tells anyone who asks what a false entry costs."
     }
   ],
   "scenarios": [

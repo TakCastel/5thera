@@ -11,51 +11,51 @@
     "act": "II",
     "location": "The old mine road, above Milestone Seven"
   },
-  "summary": "Yara turned down a job, and three shepherds took it in her place. Men from the Thalmor, the faction that rules the High Elves, were looking for a guide to the Hollow Brass, a ruin in the mountains. She got scared. Ten days or so later, the shepherds still haven’t come back up.\n\nAnd yet in scenario 6 she leads the characters to the same place. She has known these trails since her mother used to take her there. She doesn’t usually talk much, and this time she keeps putting wood on a fire that doesn’t need it, waiting for someone to ask her what is wrong.",
-  "appearance": "A small, wiry Redguard in her fifties, tanned by the sun, in a patched cape. A long blue rope is slung across her shoulder. Mention it the very first time you describe her, because it will serve as an alarm.",
+  "summary": "Yara Stonepath is the mountain guide who leads the characters to the Hollow Brass in scenario 6. She has known the trails to the ruin since childhood.\n\nShortly before she meets the characters, men working for the Thalmor, the faction that rules the High Elves, tried to hire her as their guide to the ruin. She was afraid and refused, and three shepherds took the job in her place. They have now been missing for about ten days. Yara feels guilty and admits it if the characters show an interest in what is troubling her.",
+  "appearance": "Yara is a small, wiry Redguard in her fifties with weathered skin and a patched cape. She carries a long blue rope over her shoulder. Mention this rope the first time you describe her, because it later serves as an alarm signal.",
   "personality": [
     "Practical",
     "Brusque",
-    "Cautious since the death of some former clients"
+    "Cautious since the deaths of former clients"
   ],
   "goals": [
-    "Winter is long when you live alone, and she is counting on the agreed price.",
-    "She won’t go down the shaft, at any price.",
-    "Her clients’ business is none of hers, especially if it has to do with the Thalmor."
+    "Yara is counting on the agreed fee to see her through the winter.",
+    "She refuses to go down the shaft, no matter how much she is offered.",
+    "She avoids getting involved in her clients’ affairs, especially when they concern the Thalmor."
   ],
   "secrets": [
-    "She had realized that those men wanted someone to set off the traps for them. She didn’t say a word to the shepherds. If she is asked gently, she admits it.",
-    "Opposite the shaft, a great scree slope runs all the way down to the valley. Almost everyone believes it can’t be crossed."
+    "She had realized that the Thalmor’s men were looking for someone to set off the traps in their place, and she did not warn the shepherds. She admits it if questioned gently.",
+    "Across from the shaft, a long scree slope runs down to the valley. Almost everyone believes it is impassable."
   ],
   "useInPlay": [
-    "The day before the descent, she points with her chin at the small moon, Secunda, in front of the large one, Masser. Draw it for your players: it is the solution to the sphere puzzle in the ruin’s workshop.",
-    "For thirty septims or a good weapon, she stands guard. When the mercenaries arrive, she cuts the blue rope, and the party finds it at the bottom of the shaft. If she isn’t paid, she goes home, and the rope is still hanging there.",
-    "In scenario 7, if she was on watch, check the party’s Head Start when they reach the shaft, meaning the days they have gained on the Thalmor. At 1 or more, she is hidden at the top of the scree and gives +2 to climb down it. At 0, she is a prisoner, and leaves with the party after the encounter."
+    "The day before the descent, she points out to the characters the small moon, Secunda, passing in front of the large one, Masser. Draw this position for the players, because it gives the solution to the sphere puzzle in the ruin’s workshop.",
+    "For thirty septims or a good weapon, she stands guard at the entrance. When the mercenaries arrive, she cuts the blue rope, which the party finds at the bottom of the shaft. If she isn’t paid, she goes home and the rope stays in place.",
+    "In scenario 7, if she was standing guard, her fate depends on the party’s Head Start when they reach the shaft, meaning the days they have gained on the Thalmor. If the Head Start is 1 or more, Yara is hiding at the top of the scree slope and gives a +2 bonus for climbing down it. If it is 0, Yara is a prisoner and leaves with the party after the encounter."
   ],
   "hooks": [
-    "One of the shepherds is still breathing, at the very bottom. If he is brought back alive, the characters have a guide free of charge for life.",
-    "If they treat her well, she will gladly take them through other mountains."
+    "One of the shepherds is still alive in the depths of the ruin. If the characters bring him back, Yara guides them free of charge from then on.",
+    "If she has been treated well, she agrees to lead them through other mountains."
   ],
   "connections": [
     {
       "slug": "factor-salim-jarin",
-      "relation": "he gives her work",
-      "note": "The merchant sends her his more discreet travelers and pays her on time."
+      "relation": "a merchant who sends her clients",
+      "note": "He entrusts discreet travelers to her and pays her promptly."
     },
     {
       "slug": "archivist-celinne-fairmont",
-      "relation": "she sells her maps",
-      "note": "Her old drawings of trails end up in the Wayrest archives, in drawers that are tidier than her house."
+      "relation": "an archivist to whom she sells maps",
+      "note": "Her old trail surveys are kept in the Wayrest archives."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "she avoids him",
-      "note": "One evening, in an inn, this spy questioned her about her clients. She has crossed the street to avoid him ever since."
+      "relation": "a spy she avoids",
+      "note": "He once questioned her about her clients in an inn."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
-      "relation": "he may capture her",
-      "note": "He gives her food and a blanket. When he announces “I have your guide,” he thinks he is reassuring everyone."
+      "relation": "a mercenary who may capture her",
+      "note": "He treats her decently and thinks he is reassuring the characters when he tells them that he is holding their guide."
     }
   ],
   "tags": [
@@ -69,9 +69,9 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "She has a sling and a rope knife. She runs as soon as she can."
+    "note": "She is armed with a sling and a rope knife. She flees as soon as she can."
   },
-  "voix": "She checks the sky, then lets out three words. She forgets to be polite. “Going to snow.” Later, without warning: “Your shoes are bad. Here, take these.”",
+  "voix": "Yara studies the sky before answering and makes do with a few words. She doesn’t bother with pleasantries but notices practical details. “It’s going to snow. Your boots are bad.”",
   "scenarios": [
     "act-ii/the-hollow-brass",
     "act-ii/courtesy-of-steel"

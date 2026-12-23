@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Adversaires } from '@/components/Adversaires'
 import { ALire } from '@/components/ALire'
-import { Autrement } from '@/components/Autrement'
 import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
-import { Choix } from '@/components/Choix'
 import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
@@ -16,653 +15,507 @@ export const metadata: Metadata = { title: 'Refuge at the Leaky Bucket' }
 export default function Page() {
   return (
     <ScenarioPage id="act-i/the-refuge">
-      <BookSection title="In short">
+      <BookSection title="Introduction">
         <p>
-          Your players have been running all night, and they stagger half starved into Leanwell, a village on the edge of the desert. The inn is called the Leaky Bucket. There they’ll find a meal, healing, weapons, and people worth knowing.
+          On the morning after their escape, the characters reach Leanwell, a Hammerfell village on the edge of the desert. They can find food, healing, and equipment there, mainly in and around the Leaky Bucket inn. Three Thalmor soldiers disguised as merchants are already on their way to find them and will arrive in two or three hours.
         </p>
         <p>
-          Three Thalmor men disguised as merchants will catch up with them in two or three hours. Every stop the party makes brings that arrival closer, and the villagers are risking their lives by hiding fugitives. Give your players time to grow fond of them, then let them hear the horses.
+          Every service requested from the villagers takes time and brings the arrival of these men closer. The party must therefore choose what it needs most, then decide how to elude its pursuers without endangering the people who took it in.
         </p>
         <p>
-          Before they move on, the party must have two things: the map stolen from the Thalmor, and the name of someone who can read it. They’ll be given two names, in two different cities. They’ll pick one, and Act I ends as they set out.
+          By the end of this scenario, which concludes Act I, the characters must have the map stolen from the Thalmor and know the names of two people who can decipher it. These two contacts live in different cities, and the party chooses which one to visit.
+        </p>
+
+        <BookHeading>Background</BookHeading>
+        <p>
+          The Thalmor, the faction that rules the High Elves, attacked Fort Breakstone to recover the bookkeeper <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj> and the three documents in the dossier: a list of machine parts bought at exorbitant prices, the map of a ruin called the Hollow Brass, and the order to eliminate everyone who has read the other two. The order is signed by Vaelion Sul, a High Elf archmage and the main villain of the campaign. The characters are therefore condemned, whether or not they have the dossier.
+        </p>
+        <p>
+          Justiciar <Pnj slug="justiciar-larethil">Larethil</Pnj>, who led the assault, cannot show herself in Hammerfell in daylight without raising the alarm. She has ordered a rider to post notices of a reward in the border villages, then sent three men out of uniform to capture the fugitives.
+        </p>
+        <p>
+          The Redguards, the people of Hammerfell, hate the Thalmor. Sixty years ago, the Empire ceded part of their country to the High Elves in exchange for peace, and they drove out the invaders alone. Every family in Leanwell lost someone in that war. The names of the dead are carved on the red stones along the border, which the villagers repaint each spring. They willingly help the enemies of the Thalmor, but they fear for their children’s lives.
         </p>
       </BookSection>
 
-      <BookSection title="What the players don’t know">
+      <BookSection title="Running the Adventure">
         <p>
-          The Thalmor, the faction that rules the High Elves, burned the prison at Fort Breakstone to recover a bookkeeper, <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, and the three sheets he had stolen from them. Those sheets are kept in a leather case, “the dossier.” They are a list of machine parts bought at enormous prices, the map of a ruin called the Hollow Brass, and an order to kill everyone who has read the other two. The order is signed by Vaelion Sul, a High Elf mage and the great enemy of the campaign.
-        </p>
-        <p>
-          So the characters are marked for death, with or without the dossier. <Pnj slug="justiciar-larethil">Justiciar Larethil</Pnj> chased them all the way into Hammerfell, but she can’t stay there in daylight, when the first shepherd to spot her would raise the alarm. She sent a rider to post a bounty in the villages, then three men out of uniform to pick up the party.
-        </p>
-        <p>
-          The people of Hammerfell, the Redguards, were abandoned by the Empire sixty years ago, when it gave the High Elves part of their country in exchange for peace. They drove out the invader on their own. Every family in the village lost someone, and each spring they climb up to repaint the red stones on the border, where the names of the dead are carved. They’ll gladly help enemies of the Thalmor, and they’ll be afraid for their children.
-        </p>
-      </BookSection>
-
-      <BookSection title="Keld guards the way in">
-        <p>
-          Leanwell has sixty inhabitants and a single sloping street. It starts at a big rock at the top, runs past the forge, and ends in the square with the well, in front of the inn.
+          Leanwell has sixty inhabitants. Its only street runs down from the rock that houses the shrine (area 4), passes the forge (area 5), and ends at the square with the well (area 2), in front of the inn (area 3). A blue eye is painted above every door. According to the villagers, the desert is curious, and it does not dare enter a house that looks back at it.
         </p>
         <Plan id="act-i/the-refuge" cle="village" />
-        <ALire>
+        <p>
+          The characters arrive at the entrance to the village (area 1), then visit the other locations in any order. Play scene 7 at the first quiet moment, and scene 8 as soon as the clock is full.
+        </p>
+
+        <RuleBox title="The Village Clock" label="Rule">
           <p>
-            You can smell bread. The path curves around a rock as tall as a house, and behind it a dirt street runs down between yellow walls to a well. There is a blue eye painted above every door.
+            A clock tracks the time left before the false merchants arrive. Each segment represents half an hour. Draw it where everyone can see it when the characters discover the wanted poster (area 2) or, at the latest, when they enter the inn. At that point, announce that someone will come to the village asking about the fugitives. If the characters spied on Larethil in scenario 2, they already know that these will be false merchants.
           </p>
           <p>
-            A little girl sitting on a doorstep waves at you with her mouth full. Her mother comes out, lifts her by the collar and carries her inside, and you hear a bar drop behind the door. Then a man gets up from his bench, takes his spear, and plants himself in the middle of the street. He studies your wrists, then the path behind you.
+            The number of segments depends on the party’s Distance at the end of scenario 2.
+          </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li><strong>Distance 5.</strong> The clock has six segments.</li>
+            <li><strong>Distance 3 or 4.</strong> The clock has five segments.</li>
+            <li><strong>Distance 1 or 2, or the party was captured.</strong> The clock has four segments.</li>
+          </ul>
+          <p>
+            A meal at the inn, treatment for one wounded character, a visit to the forge, and the search for the mule each cost 1 segment. Always announce this cost in advance. The characters can split up to carry out several activities during the same segment, but only those who are present benefit from the meal or the weapons, and treating three wounded characters costs 3 segments.
+          </p>
+        </RuleBox>
+        <RuleBox title="Successes and Failures" label="Rule">
+          <p>
+            As in the previous scenarios, a roll is a failure only if it misses the DC by 5 or more. If it misses by 1 to 4, the action still succeeds, but with a minor complication of your choice. See <Link href="/regles">the rules</Link> for details.
+          </p>
+        </RuleBox>
+        <RuleBox title="Keld’s Watch" label="Rule">
+          <p>
+            Keld, the village watchman, may have several reasons to distrust the characters. As long as he is watching them, the DC of their Stealth rolls in Leanwell increases by 2. This penalty does not stack, no matter how many reasons he has.
+          </p>
+        </RuleBox>
+        <p>
+          Characters who recovered their belongings at the fort have about twenty septims between them, the gold coins of Tamriel. The others pay for services by working. There is no need to keep track of small expenses.
+        </p>
+      </BookSection>
+
+      <BookSection title="1. The Village Entrance">
+        <p>When the characters come within sight of the first houses, read or paraphrase the following text.</p>
+        <ALire>
+          <p>
+            The smell of warm bread hangs in the dry air. Beyond a huge rock, the path becomes a dirt street lined with yellow-walled houses, sloping down toward a well. A blue eye is painted above every door.
+          </p>
+          <p>
+            On the first doorstep, a little girl is eating a piece of bread. She waves. A woman pulls her inside, and a bar drops behind the door. A little farther on, a man rises from his bench, spear in hand, and walks out into the middle of the street. His gaze settles on your wrists, then travels up the path behind you.
           </p>
         </ALire>
         <p>
-          <Pnj slug="watchman-keld-orrin">Keld Orrin</Pnj> is the lookout, as his father was before him, and the alarm bell hangs next to his bench. The marks left by the shackles have told him everything. He doesn’t care what the party did. He wants to know who’s coming after them.
+          <Pnj slug="watchman-keld-orrin">Keld Orrin</Pnj> is the village watchman, as his father was before him, and tends the alarm bell that hangs near his bench. He saw the fort burning during the night and recognizes the marks left by shackles on the characters’ wrists. Their crimes matter little to him. He wants to know whether anyone is chasing them, so that he can get the children to safety in time.
         </p>
         <p>
-          “You’re from the fort.” He says nothing for a long while. “We saw it burn. My sister thought it was the forge, she got me out of bed with a bucket. So the ones who set the fire, are they far off?”
+          Keld does not intend to turn them away, because the well is the only one within a day’s walk. “The water belongs to everyone. Just tell me who’s coming behind you.” He also asks for their names and accepts whatever he is told without argument. Note which characters give their real names, as these may appear on the wanted poster in the square (area 2).
         </p>
         <p>
-          If the players ask whether he’s going to turn them away, he shakes his head. “This is the only well for a day’s walk. Nobody gets turned away from the well. I just want to know when to call the kids in.”
+          If the characters tell him the truth, Keld asks how many pursuers they have and lets them through. He promises to warn them if any strangers arrive, and the party gains a +2 bonus to convince him to ring the bell in scene 8.
         </p>
         <p>
-          He also asks their names, and false ones get by without trouble. Make a note of anyone who gives a real one, because it may be posted in the square. If a player wonders about the blue eyes, Keld answers with a straight face that the desert is nosy, and that it doesn’t dare come in when someone’s watching.
+          If they deny that there is any danger, no roll can deceive him, because the shackle marks and the fire give them away. Tell the players so. Keld still allows them to drink, but from now on he watches them.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Tell the truth',
-              suite: 'Keld winces, asks how many are coming, and steps aside. He’ll come and warn the party if strangers show up, and the players will have +2 when they ask him to ring the bell.'
-            },
-            {
-              quoi: 'Deny there’s any danger',
-              suite: 'With those wrists and that fire, no lie can work, and you can say so to the party’s smooth talker. Keld lets them go and drink, but he keeps an eye on them.'
-            },
-            {
-              quoi: 'Take the north path to avoid him',
-              suite: 'It skirts the houses and comes out behind the inn. An hour later, Keld runs into these strangers and starts watching them.'
-            }
-          ]}
-        />
         <p>
-          As long as Keld is watching the party, add 2 to the DC, the number to reach, of their Stealth rolls in the village. It’s always 2, even if he has several reasons to be wary.
+          The characters can avoid him by taking the north path, which goes around the houses to the back of the inn (area 3). However, Keld learns that they are there an hour later and begins watching them then.
         </p>
 
-        <BookHeading>Fenn comes home to his mother</BookHeading>
+        <BookHeading>Fenn’s Return</BookHeading>
         <p>
-          Fenn is the seventeen-year-old soldier the party found hurt in the thorns in scenario 2. He was born here, and Keld had advised him not to enlist. If he’s with them, the lookout recognizes him from a distance and lowers his spear.
-        </p>
-        <p>“Your mother’s still up on the roof. She’s been watching the smoke since last night.”</p>
-        <p>“I lost my boots,” says Fenn. “She’s going to kill me.”</p>
-        <p>
-          “Yep.” Keld gets an arm under his shoulder. “We’ll go the long way around, so you can wash your face first.”
+          Fenn, the seventeen-year-old soldier whom the party may have helped in scenario 2, was born in Leanwell. Keld, who had advised him not to enlist, recognizes him from a distance and lowers his spear. He tells Fenn that his mother has been watching the smoke from the roof of their house, and takes him to wash before he goes to her.
         </p>
         <p>
-          The party walks in with no more questions asked. The news runs from door to door, and their first Speech roll in the village has +2. This bonus doesn’t stack with the one for telling the truth: if Keld is the first person they try to persuade, count +2 in all.
+          The characters are then allowed in without further questions, and the news spreads through the village. Their first Speech roll in Leanwell gains a +2 bonus. If they use this roll to convince Keld to ring the bell, the bonus does not stack with the one they earned by telling him the truth.
         </p>
-        <Autrement titre="If the party left Fenn on the mountain">
-          <p>
-            Keld holds them back a moment longer. “We had a boy from here, up at the fort. Fenn. Did you see him?”
-          </p>
-          <p>
-            If they own up, he leans his spear against the wall and heads for the mother’s house without a word. The village will still give them food and drink, but they lose the +2 for telling the truth. If they lie, the mother works her way down the street door by door, and an hour later they’re the ones she asks whether anyone has seen her son.
-          </p>
-        </Autrement>
+        <p>
+          If the characters abandoned Fenn on the mountain, Keld asks whether they saw him at the fort. If they admit what they did, he goes to tell the boy’s mother. The village still gives them food and drink, but they lose the bonus granted for their honesty. If they lie, Fenn’s mother knocks on every door and, an hour later, comes to ask them for news of her son as well.
+        </p>
       </BookSection>
 
-      <BookSection title="Two hundred septims to find them">
+      <BookSection title="2. The Well Square">
         <p>
-          The street opens onto the square, and the party walks past the notice board. Between a goat for sale and a lost key, a rider nailed up a sheet this morning, still crisp and white. It promises two hundred septims, the gold coins of Tamriel, for the “thieves and arsonists” of Fort Breakstone. Nobody here has ever held that much money.
+          The street opens onto a small square between the well and the inn. A notice board displays a few village announcements and a wanted poster, nailed up that very morning by Larethil’s rider.
         </p>
         <p>
-          Ask for a Perception roll, DC 10. On a success, the characters see the notice first. On a failure, a child is reading it out loud, very proud of himself, and a passing muleteer has stopped to listen.
+          A DC 10 Perception roll determines who sees the poster first. On a success, the characters notice it before anyone else. On a failure, a child reads it aloud, and a passing muleteer stops to listen.
         </p>
-        <p>
-          To claim the bounty, you leave a message at the inn for some “traveling merchants.” The innkeeper knows nothing about it. Larethil left out the name of the Thalmor, since people would have torn the sheet down. All she added was a wax seal, three feathers around an eye, so that her men would recognize the notice. It’s the same seal as on the dossier’s case. Describe it carefully, because it proves where the bounty comes from.
-        </p>
-        <p>
-          The portraits are good likenesses if any of these things happened in your game.
-        </p>
-        <ul className="mb-4 list-disc space-y-2 pl-6">
-          <li>At the fort, the spy Elyndor saw their faces in the property room.</li>
-          <li>They took the jailer Brolin’s keys and left him behind.</li>
-          <li>Fenn fell into the hands of the elves.</li>
-          <li>The party was captured during the night. In that case, Larethil posted the portraits to draw out their accomplices.</li>
-        </ul>
-        <p>
-          Otherwise, the notice describes a bunch of ordinary drifters. It also gives their real names, unless Sergeant Dalia listed them among the dead in scenario 1.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Tear down the notice',
-              suite: 'The party keeps the sheet and its seal. It will convince Keld that the false merchants come from the Thalmor, and it will come in handy again in the city, in scenario 4. A child saw the whole thing, and the village will know before noon.'
-            },
-            {
-              quoi: 'Leave it where it is',
-              suite: 'Nobody notices the characters, but the muleteer will get around to reading it.'
-            },
-            {
-              quoi: 'Swap it for a fake',
-              test: 'Pickpocket DC 12',
-              suite: 'First they need to talk to Riven Sloane, a forger staying at the inn. He writes a second notice, with different faces, last seen on the south trail. The roll is for switching the sheets without being noticed. The party keeps the real one, and owes Riven a favor.',
-              rate: 'the switch is made, but a villager wants ten septims to say nothing to the merchants.'
-            }
-          ]}
-        />
-        <RuleBox title="The village clock" label="Rule">
+
+        <RuleBox title="The Wanted Poster" label="Handout">
           <p>
-            As soon as the players have seen the notice, or when they enter the inn at the latest, draw a circle divided into segments of half an hour each. Tell them someone will be coming to the inn to collect any messages. If they spied on Larethil in scenario 2, they even know it will be false merchants. When the circle is full, play “Three merchants with nothing to sell.”
+            The poster promises two hundred septims for the capture of the “thieves and arsonists” of Fort Breakstone, more money than anyone in the village has ever had. To claim the reward, a person must leave a message at the inn for some “traveling merchants.” The innkeeper has not been told about this.
           </p>
           <p>
-            The number of segments depends on Distance, the lead the party had at the end of scenario 2.
-          </p>
-          <p><strong>Distance 5:</strong> six segments.</p>
-          <p><strong>Distance 3 or 4:</strong> five segments.</p>
-          <p><strong>Distance 1 or 2, or captured:</strong> four segments.</p>
-          <p>
-            A meal at the inn, a healing, a visit to the forge, or the search for a lost mule costs 1 segment. Announce the price up front. The party can split up and do everything at once, but the meal and the weapons only go to those who are there, and three wounded to heal cost three segments.
+            The name of the Thalmor does not appear anywhere, because the villagers would have torn the sheet down at once. Larethil has only added a wax seal intended for her men, which shows three feathers around an eye. It is identical to the seal on the dossier and reveals where the reward comes from. Describe it precisely to the players.
           </p>
           <p>
-            The party has about twenty septims in all if they got their belongings back at the fort. Otherwise, they pay by working. Ignore small expenses.
+            The poster gives the characters’ real names, unless Sergeant Dalia added them to the list of the dead in scenario 1. The portraits are good likenesses if at least one of the following events occurred. Otherwise, the poster describes nondescript vagrants.
           </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li>The spy Elyndor saw the characters’ faces in the property room at the fort.</li>
+            <li>The characters took the keys from Brolin, the jailer, and abandoned him.</li>
+            <li>Fenn fell into the hands of the High Elves.</li>
+            <li>The party was taken prisoner in scenario 2. In this case, Larethil is circulating the portraits to lure out its accomplices.</li>
+          </ul>
         </RuleBox>
+
+        <BookHeading>What to Do with the Poster</BookHeading>
+        <p>
+          The characters can tear down the poster and keep it. Its seal will be enough to convince Keld that the false merchants serve the Thalmor (scene 8), and it will be useful again in scenario 4. However, a child sees them do it, and the whole village hears about it before noon. If they leave the poster where it is, no one pays attention to them, but the muleteer eventually reads it.
+        </p>
+        <p>
+          They can also replace it with a fake, with the help of Riven Sloane, a forger staying at the inn (area 3). Riven produces a poster that shows different faces and reports the fugitives on the southern trail. Swapping the two sheets discreetly requires a DC 12 Pickpocket roll. On a failure, the swap still takes place, but a villager demands ten septims to say nothing to the merchants. The party keeps the original poster and owes Riven a favor.
+        </p>
       </BookSection>
 
-      <BookSection title="A meal at the Leaky Bucket">
+      <BookSection title="3. The Leaky Bucket Inn">
         <p>
-          The main room has five tables and a bar. One door leads to the back room, which is more private, and another to the courtyard, where the wagons stand.
+          The main room has five tables and a counter. One door leads to the more private back room, and another to the yard where the wagons are kept.
         </p>
         <Plan id="act-i/the-refuge" cle="auberge" />
         <p>
-          <Pnj slug="mara-lys">Mara-Lys</Pnj>, who runs the place, is a sturdy Breton of forty, the widow of a caravan driver. She is raising her son Joss alone, and Joss repeats everything he sees. She would feed anyone who was hungry, but these customers smell of smoke, and she’s afraid for the boy.
+          The innkeeper, <Pnj slug="mara-lys">Mara-Lys</Pnj>, is a forty-year-old Breton, the widow of a caravan driver. The villagers fed her when her husband fell ill, and she never refuses a meal to anyone who is hungry. She guesses that the characters have come from the fort and asks who is looking for them, because she is worried about her young son Joss, who repeats everything he sees. “You’ll get your soup either way. But my son sleeps above this room, so I want to know.”
         </p>
         <p>
-          “Sit down. Not on that one, I just washed it.” She counts them with her finger. “The fort, was that you?”
-        </p>
-        <p>“Mama, the big one’s bleeding on the chair.”</p>
-        <p>
-          “Joss, go get some water.” She waits for the door to slam. “The soup’s from yesterday, and you’ll get some whatever you tell me. But he sleeps up there, right over your heads. So tell me who’s looking for you.”
+          A character reassures her by succeeding on a DC 10 Speech roll. No roll is required if the party saved Quintus, the young soldier in the infirmary, in scenario 1. Mara-Lys then seats the characters in the back room and shows them a hatch hidden under a rug. It leads to the cellar, where a secret passage comes out in the bushes behind the corral. She advises them to take shelter there as soon as they hear her raise her voice.
         </p>
         <p>
-          If they ask why she’s helping them, she goes on slicing her bread. “When my husband got sick, the whole street brought him food. And we weren’t even from here.”
+          On a failure, she serves them at the window table, in full view of the square, and sends Joss to alert Keld, who begins watching them. A party that pays in advance gets the back room without a roll, but Mara-Lys does not mention the hatch until they have earned her trust.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Share a meal',
-              prix: '1 segment',
-              suite: 'Everyone at the table regains 1d6 Health and 2 Magicka.'
-            },
-            {
-              quoi: 'Reassure Mara-Lys',
-              test: 'Speech DC 10',
-              suite: 'She settles them in the back room and lifts a rug. Under it, a trapdoor leads down to the cellar, and a passage comes out in the bushes behind the corral. “If you hear me talking loud, that’s your way out.” No roll is needed if the party saved Quintus, the young soldier in the infirmary, in scenario 1.',
-              rate: 'she serves them at the window table, in full view of the square, and sends Joss to fetch Keld, who keeps an eye on them.'
-            },
-            {
-              quoi: 'Pay in advance',
-              suite: 'She opens the back room for them, but she doesn’t mention the trapdoor. They’ll have to earn her trust.'
-            }
-          ]}
-        />
         <p>
-          Three customers matter for what comes next. The Khajiit with the sand-colored fur, a cat-man with a ring on every finger, is <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, the caravan master. The Breton at the corner table, reading a letter without ever turning the page, is <Pnj slug="riven-sloane">Riven Sloane</Pnj>, a forger. And the Khajiit woman asleep on a bench is <Pnj slug="srifa">S’rifa</Pnj>, the smuggler who escaped with the characters in scenario 1. One of her ears swivels toward each person who speaks.
+          Eating a meal costs 1 segment. Each character at the table recovers 1d6 Health and 2 Magicka.
         </p>
-        <Autrement titre="If S’rifa is angry with the party">
-          <p>
-            She’s angry if the characters left her at the fort, gave her up to Larethil, or made Fenn scream as bait. The bench is empty: she sold her copy of the map to Riven for two septims, and she’s gone.
-          </p>
-        </Autrement>
 
-        <BookHeading>The muleteer recognizes someone</BookHeading>
+        <BookHeading>The Guests</BookHeading>
         <p>
-          At the bar, the muleteer is telling the story of the fire to pay for his drinks. He got it from some Imperial soldiers he met on the road last night. If the party went into the burning infirmary in scenario 1, the story features them and Quintus, the boy trapped under the beam.
+          <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, a Khajiit with sand-colored fur and rings on every finger, leads a merchant caravan. He is looking for someone to find his mule (area 6). His stable hands are ill, and he cannot get back on the road until they recover.
         </p>
         <p>
-          <strong>Quintus saved:</strong> people shove over to make room for the characters, and someone buys them a drink.
+          <Pnj slug="riven-sloane">Riven Sloane</Pnj>, a Breton sitting at the corner table, has been staring at the same page of a letter since the characters came in. He is a forger, and he is waiting for the caravan to depart so that he can leave the village without being followed. He can produce a fake wanted poster (area 2) and plays a part in scene 7.
         </p>
         <p>
-          <strong>Quintus abandoned:</strong> the village won’t turn them in, but every favor costs them a few coins, or a chore and 1 extra segment.
+          <Pnj slug="srifa">S’rifa</Pnj>, the Khajiit smuggler from scenario 1, is pretending to sleep on a bench and listening to every conversation. She is absent if the characters left her at the fort, gave her up to Larethil, or used Fenn as bait. In that case, she sold her copy of the map to Riven for two septims, then left the village.
+        </p>
+
+        <BookHeading>Rumors from the Fort</BookHeading>
+        <p>
+          At the counter, the muleteer tells the story of the fire in exchange for a few drinks. He heard it from Imperial soldiers he met during the night. If the characters entered the infirmary in scenario 1, the guests know how they treated Quintus. If they saved him, people make room for them and buy them drinks. If they abandoned him, no one turns them in, but every service in the village costs them a few extra coins, or else a chore and 1 additional segment.
+        </p>
+
+        <BookHeading>The Muleteer</BookHeading>
+        <p>
+          The muleteer is deep in debt, and the reward would be enough to clear everything he owes. He recognizes the characters after 1 segment if the portraits are good likenesses, or if one of them has spoken a real name in the village that appears on the poster. Otherwise, it takes him 3 segments. The characters then see him follow them outside and linger nearby, pretending to tighten the girth on his mule.
         </p>
         <p>
-          The man is up to his neck in debt, and the bounty would wipe it all out. He recognizes the party at the first segment if the portrait is a good likeness, or if someone has spoken a real name that’s on the notice. With a vague notice, it takes him three. When it happens, show him following the characters outside and tightening the strap on his mule. A hundred paces farther on he’s there again, with the same mule and the same strap.
+          Ten septims are enough to buy his silence. He also gives up the reward if the characters tell him that it comes from the Thalmor, because his grandfather’s name is carved on one of the red stones. If he is threatened, he promises to keep quiet, then talks at the first opportunity. If he is locked up, he pounds on the door until someone lets him out, and Keld begins watching the party. If no one deals with him, he finds the characters’ hiding place and leads the false merchants there in scene 8.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Buy his silence',
-              prix: '10 septims',
-              suite: 'He pockets the coins without meeting their eyes and goes back to his drink.'
-            },
-            {
-              quoi: 'Tell him the bounty comes from the Thalmor',
-              suite: 'He lets go of the strap. His grandfather’s name is on one of the red stones. He’ll keep quiet, and he’ll go spit on the notice.'
-            },
-            {
-              quoi: 'Threaten him or lock him up',
-              suite: 'Threatened, he swears to keep quiet and talks the first chance he gets. Locked up, he pounds on the door until someone lets him out, and Keld starts watching the party.'
-            },
-            {
-              quoi: 'Let him be',
-              suite: 'He works out where they’re hiding, and he’ll lead the false merchants there.'
-            }
-          ]}
-        />
-        <RuleBox title="Joss wants his story" label="Something is off">
+
+        <RuleBox title="The Promise to Joss" label="Strange event">
           <p>
-            Joss tugs on a character’s sleeve. “You promised me a story.” If they ask when, he points at a stool by the fire. “Yesterday. You were sitting right there.”
+            Joss tugs on the sleeve of a character of your choice and asks for the story they promised him the day before. He even points out the stool where the character was sitting, near the fire. Yet that day, the character was in prison.
           </p>
           <p>
-            Yesterday, that character was in prison, and yet Joss is telling the truth. Every time the Thalmor test their metal giant, another history of the world slips into ours for a moment, and in that one, the character promised. Let the players wonder until scenario 10, and write down the character’s name, because Joss will come to collect in scenario 15.
+            The child is telling the truth. When the Thalmor activate the Numidium, a metal giant they are secretly rebuilding, the world as it might have been becomes visible for a moment, and in that world the character made this promise. Do not reveal the cause, which will be explained in scenario 10. Write down the character’s name, because Joss will ask them for his story again in scenario 15.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Three villagers who can help">
+      <BookSection title="4. The Shrine of Mara">
         <p>
-          Let the players split up the errands, with the clock in front of them.
-        </p>
-        <p>
-          A cautious party may want to leave right away. Explain what’s keeping them: Ra’zzir’s caravan can’t roll until his stable hands can stand up, and Riven, the other possible guide, is waiting for it to leave so he can slip away without being followed. If they go anyway, let them wait under the palm trees on the way out of the village.
-        </p>
-
-        <BookHeading>Sister Anara heals everyone</BookHeading>
-        <p>
-          The shrine is carved into the big rock at the entrance to the village. It’s cool inside, and two of the four straw pallets are taken by Ra’zzir’s stable hands, who are burning up with fever.
+          The shrine is a cool chamber carved into the rock that overlooks the entrance to the village. It contains an altar and four pallets. Two of them are occupied by Ra’zzir’s stable hands, who are running a high fever.
         </p>
         <Plan id="act-i/the-refuge" cle="sanctuaire" />
         <p>
-          <Pnj slug="sister-anara">Sister Anara</Pnj>, a short, very round woman in her sixties, is a priestess of Mara, the goddess of compassion. She heals thieves and saints alike, as long as they leave their weapons at the door. She chatters to take her patients’ minds off the needle.
+          <Pnj slug="sister-anara">Sister Anara</Pnj>, a woman of about sixty, is a priestess of Mara, the goddess of compassion. She treats everyone who comes to her, provided that they leave their weapons at the entrance. To distract her patients, she talks them through the fresco on the wall, where Morwha, the four-armed goddess of the Redguards, appears beside Mara, who has only two.
         </p>
         <p>
-          “Look at the wall instead. See the lady with four arms? That’s Morwha, she’s the goddess around here. They say she needs all four to grab more husbands. My goddess only has two, they feel a bit sorry for her.” She snips the thread. “There. And you, now that you’re out, what are you going to do? I don’t mean tonight.”
-        </p>
-        <p>
-          Give each of them time to answer. This is often where players find out who their own character is.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Get healed',
-              prix: '1 segment per patient',
-              suite: 'Anara restores all of one character’s Health, or heals one of their Wounds. Her fee is two buckets of water, which her bad hip no longer lets her carry up from the well.'
-            },
-            {
-              quoi: 'Give her question an honest answer',
-              suite: '“I have no idea” suits her fine, if it’s sincere. She pushes aside the altar slab and uncovers a hiding place for six, at a squeeze. “I’ve stitched up people the Thalmor had questioned. If you hear horses, you come here.”'
-            }
-          ]}
-        />
-
-        <BookHeading>Hadring hides spears under his coal</BookHeading>
-        <p>
-          <Pnj slug="hadring">Hadring</Pnj>, the blacksmith, is a huge blond Nord with burn scars all over his arms. Back home in Skyrim, his little brother prayed to Talos, a god the Thalmor have outlawed. Elven soldiers took him away one morning, and he never came back. Hadring keeps twelve spears under his coal heap for the day they come this far. He says nothing about his brother, but if he learns who’s after the party, he puts down his hammer and asks what they need.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Ask for weapons',
-              prix: '1 segment',
-              suite: 'Each character present gets a weapon and a suit of light armor, for a few coins, or for 1 extra segment working the bellows. Hadring cuts off any remaining shackles for free.'
-            },
-            {
-              quoi: 'Give him a Thalmor cloak or blade',
-              suite: 'Hadring nails it up over his door and takes three steps back to admire it. He equips the whole party, even those who aren’t there.'
-            },
-            {
-              quoi: 'Read him the shopping list from the dossier',
-              suite: 'He keeps hammering as he listens, and stops at the rings. “No, the big ones. Read me the big ones again.” He counts on his fingers, loses track, and starts over. “That there’s a joint. A knee, say. Ten years I worked the mines and I never saw a machine with a knee like that. It’d stand taller than your fort.”'
-            }
-          ]}
-        />
-        <p>
-          Hadring is right. The Thalmor are rebuilding the Numidium, a metal giant that can crush a city by walking over it. Keep that name to yourself and let your players picture the knee. They’ll see the rest in scenario 10.
+          Treatment costs 1 segment per wounded character. Anara restores a character to full Health or heals one of their Wounds. As payment, she asks for two buckets of water from the well, which her bad hip no longer allows her to carry.
         </p>
 
-        <BookHeading>Ra’zzir has lost his mule</BookHeading>
+        <BookHeading>Anara’s Question</BookHeading>
         <p>
-          During the storm, Pearl, Ra’zzir’s gray mule, got loose and slid into a ravine a quarter of an hour’s walk away. He truly adores her. He’s slower to admit that she was carrying his notebooks. Ra’zzir smuggles fugitives across the border under his rugs, and he has written down all their names.
+          While she works, Anara asks each character what they intend to do with their newfound freedom. Give each player time to answer for their character. The priestess accepts any sincere answer, including the admission that they have no idea.
         </p>
         <p>
-          So he approaches the party with great courtesy. Like S’rifa, he calls himself by name instead of saying “I.”
-        </p>
-        <p>
-          “Ra’zzir noticed your boots. Climbers’ boots. There is a young lady at the bottom of a ravine, her name is Pearl, and Ra’zzir would give a great deal to see her again.” He turns his cup around. “And her saddlebags too, while we are at it.”
-        </p>
-        <p>
-          If they ask why he doesn’t go himself, he lays a hand on his little potbelly. “Ra’zzir tried this morning. He went down four steps, and it took a rope and two children to get him back up.” As for the saddlebags, he says they hold accounts, and that it’s all very boring.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Go and get Pearl',
-              test: 'Survival or Athletics DC 10',
-              prix: '1 segment',
-              suite: 'Pearl is stuck on a ledge halfway down, and she bites her rescuers. To thank them, Ra’zzir will take them to Sentinel for free. If they prefer the other city, he gives them water and provisions.',
-              rate: 'Pearl is saved, but one notebook is still at the bottom, open to a page of names. Getting it back costs 1 extra segment.'
-            },
-            {
-              quoi: 'Show him the drawing of the three feathers',
-              suite: 'If he has his mule back, he lowers his voice: he has seen that seal on crates in the port of Sentinel. So the Thalmor are moving their purchases through a city that hates them.'
-            }
-          ]}
-        />
-      </BookSection>
-
-      <BookSection title="Someone knows two names">
-        <p>
-          Play this scene at the first quiet moment, without coloring in a segment. The party learns who can read the map: Celinne Fairmont, an archivist in Wayrest, and Salim Jarin, a merchant in Sentinel. Only one person tells them.
-        </p>
-        <p><strong>Ammar is here:</strong> he does.</p>
-        <p><strong>Ammar isn’t here:</strong> S’rifa does.</p>
-        <p><strong>S’rifa is angry, absent, or refused her price:</strong> Riven does.</p>
-        <p>
-          If the false merchants arrive too soon, save this scene for the farewells.
-        </p>
-
-        <BookHeading>Ammar wanted to be thanked</BookHeading>
-        <p>
-          The bookkeeper has bandaged ribs and an hour of sleep behind him. He was keeping the books for a merchant in Sentinel when he saw High Elves paying the price of gold for scrap metal. He took the proof to the Empire, which locked him up for fear of a new war.
-        </p>
-        <p>
-          “I’d put on my good jacket. I thought they were going to thank me. Sorry, let me take this in order. You want Celinne, at the Wayrest archives, or else Salim, on the docks in Sentinel. Either one, they read those signs the way I read a column of figures. We’ve been writing to each other for years. I don’t even know if they’re tall.”
-        </p>
-        <p>
-          If they ask how they can be sure of these two, he has an answer ready, because he thought about it in prison. “Show them the three feathers. If they say they’ve never seen them before, leave, they’re being watched. If they go and lock the door, sit down.”
-        </p>
-
-        <BookHeading>S’rifa has something to sell</BookHeading>
-        <p>
-          S’rifa stops pretending to be asleep and comes to sit at their table. She once carried crates marked with three feathers, and last night she figured out who they belonged to. She has waited to bring it up, because she usually charges for this kind of information.
-        </p>
-        <p>
-          “There were curious people, back then. A lady from the archives in Wayrest, Celinne Fairmont. And Salim Jarin, a fat gentleman from the port of Sentinel, who smelled nice. They wanted to know about the crates. Your map, they will know.” She holds out her hand, palm up. “S’rifa did you a favor. You owe her one. Say yes, out loud.”
-        </p>
-        <p>
-          If they ask what favor, she takes a sudden interest in the bottom of a bowl. “S’rifa does not know yet. Are you going to finish your bread?”
-        </p>
-        <p>
-          Write the promise down, because she’ll call it in during scenario 8. A single promise covers everything she gives them, including in scenario 2. If the players refuse, she goes off to sulk by the well, and Riven gets up.
-        </p>
-
-        <BookHeading>Riven wants justice for his friend</BookHeading>
-        <p>
-          Riven Sloane folds his letter and sits down with them. “Last winter I got paid to deliver six crates to Sentinel. Three feathers on the lid, no opening them. Tobin, my partner, opened one.” He smooths the crease in the letter. “I’m the one who told his wife.”
-        </p>
-        <p>
-          He’s been looking for whoever hired him ever since. Celinne and Salim were asking about the same crates, and he gives their names for nothing, in the hope that someone will make the killers pay for Tobin. If they ask why he doesn’t go himself, he takes a moment to answer. “Everybody knows Tobin was with me. When I walk in somewhere, people stop talking. You, nobody knows yet.”
-        </p>
-
-        <BookHeading>S’rifa’s map</BookHeading>
-        <p>
-          The map is in the dossier. If the party doesn’t have it, they need the copy S’rifa made three weeks before the attack, thinking it led to treasure. She keeps it sewn into her jacket, and she’ll hand it over for the same promise of a favor. She has read the other two sheets. What she remembers best from the list is “rings wider than wagon wheels, who would buy that?” and where they were to be delivered, near Alinor, the capital of the High Elves.
-        </p>
-        <p>
-          If the players refuse to promise, Riven crosses the room, puts two septims down in front of S’rifa, and slides the copy over to them. “It’s a gift. Don’t lose it.” If S’rifa is angry or absent, he has already bought it, and gives it to them the same way.
-        </p>
-        <p>
-          Warn the players: this copy will get them to the ruin, but only the original sheets will prove their story.
-        </p>
-
-        <BookHeading>Wayrest or Sentinel</BookHeading>
-        <p>
-          Both roads lead to the same story. Present the two cities, then let the players argue it out.
-        </p>
-        <p>
-          <strong>Wayrest</strong>, to the north, belongs to the Empire. The Thalmor come and go as they please there, and the city guard obeys them. <Pnj slug="archivist-celinne-fairmont">Celinne</Pnj> sees everyone who comes asking about ancient machines. Riven would be their guide.
-        </p>
-        <p>
-          <strong>Sentinel</strong>, to the west, is a Hammerfell port. The Thalmor are banned there, so they send spies, and any buyer could be one. <Pnj slug="factor-salim-jarin">Salim</Pnj> will be able to pick up the trail of the crates. Ra’zzir is taking his caravan there.
+          If the characters speak to her frankly, Anara slides aside the altar slab and shows them a hiding place where six people can squeeze in. She has treated victims of Thalmor interrogations, and she invites the party to take refuge there if they hear horses coming.
         </p>
       </BookSection>
 
-      <BookSection title="Three merchants with nothing to sell">
+      <BookSection title="5. The Forge">
         <p>
-          The clock is full. Ask each player where their character is, then read out what can be seen of the square, through a window or a gap in the shutters. If the party is already waiting under the palm trees, all they see is three riders in the distance, and you go straight to the farewells.
+          <Pnj slug="hadring">Hadring</Pnj>, the blacksmith, is a very tall Nord whose arms are scarred with burns. In his homeland, Skyrim, elven soldiers took away his little brother, who prayed to Talos, a god banned by the Thalmor. He never saw him again. Since then, he has kept twelve spears hidden under his coal heap for the day the Thalmor come to the village. He does not talk about his brother, but he offers his help as soon as he learns who is pursuing the characters.
+        </p>
+
+        <BookHeading>Getting Equipped</BookHeading>
+        <p>
+          A visit to the forge costs 1 segment. Each character present receives a weapon and a suit of light armor in exchange for a few coins, or for 1 additional segment spent working the bellows. Hadring removes any remaining shackles free of charge.
+        </p>
+        <p>
+          If the characters offer him a cloak or a blade taken from the Thalmor, Hadring nails it above his door and equips the entire party, including anyone who is absent.
+        </p>
+
+        <BookHeading>The List of Purchases</BookHeading>
+        <p>
+          If the characters read him the list from the dossier, Hadring stops them at the largest rings. He worked in a mine for ten years, and he recognizes the parts of a joint similar to a knee. The machine they are meant for would stand taller than Fort Breakstone.
+        </p>
+        <p>
+          Hadring is right, since the machine is the Numidium. Do not reveal this name to the players, who will discover the machine in scenario 10.
+        </p>
+      </BookSection>
+
+      <BookSection title="6. The Ravine">
+        <p>
+          During last night’s storm, Pearl, Ra’zzir’s gray mule, ran away and slid into a ravine a fifteen-minute walk from the village. The merchant, who is too stout to climb down himself, asks the characters to go and get her and to bring back his saddlebags. Like S’rifa, he speaks of himself in the third person. “Ra’zzir would give a great deal to see Pearl again. And his saddlebags, since you will be there.”
+        </p>
+        <p>
+          Ra’zzir is genuinely fond of his mule, but he is more worried about his saddlebags than he admits. He helps fugitives cross the border hidden under his rugs, and his notebooks contain all their names. If asked about them, he claims that they are ordinary accounts.
+        </p>
+        <p>
+          Pearl is stuck on a ledge halfway down the slope and bites anyone who comes near her. Bringing her back up costs 1 segment and requires a DC 10 Survival or Athletics roll. On a failure, the mule is saved, but a notebook is left at the bottom of the ravine, open to a page of names. Retrieving it costs 1 additional segment.
+        </p>
+
+        <BookHeading>Reward</BookHeading>
+        <p>
+          Ra’zzir offers the party passage to Sentinel. If the characters choose the other city, he gives them water and provisions. Once he has his mule back, he also recognizes the three-feather seal if they show it to him, because he has seen it on crates in the port of Sentinel. The Thalmor are therefore moving their purchases through a city that is hostile to them.
+        </p>
+      </BookSection>
+
+      <BookSection title="7. The Two Contacts">
+        <p>
+          Play this scene at the first quiet moment, without marking a segment. In it, the party learns that two people can decipher the map: <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>, an archivist in Wayrest, and <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>, a merchant in Sentinel. If the false merchants arrive before this scene has taken place, play it during the departure (scene 9).
+        </p>
+        <p>
+          Only one person provides this information. It is Ammar if he is with the party, or S’rifa if he is not. If S’rifa has left the village, or if the characters refuse her price, Riven takes her place.
+        </p>
+
+        <BookHeading>Ammar</BookHeading>
+        <p>
+          With his ribs bandaged, Ammar finally tells his story. He was keeping the books for a merchant in Sentinel when he saw High Elves paying the price of gold for old pieces of metal. He took his evidence to the Empire expecting to be thanked, and the Empire imprisoned him for fear of a new war.
+        </p>
+        <p>
+          He has corresponded with Celinne and Salim for years without ever meeting them. He also explains how to make sure that they are free to talk. “Mention the three feathers. If they claim they’ve never heard of them, they’re being watched, and you need to leave. If they lock the door, you can stay.”
+        </p>
+
+        <BookHeading>S’rifa</BookHeading>
+        <p>
+          S’rifa once transported crates marked with three feathers, and during the night she realized whom they belonged to. Celinne and Salim had asked her about them. She gives their names in exchange for a favor that the characters must promise her aloud, though she cannot yet say what it will be.
+        </p>
+        <p>
+          Write down this promise, which S’rifa will call in during scenario 8. A single promise covers everything she gives the party, including in scenario 2. If the characters refuse, she goes out to sulk by the well, and Riven takes her place.
+        </p>
+
+        <BookHeading>Riven</BookHeading>
+        <p>
+          Last winter, Riven was paid to deliver six crates marked with three feathers to Sentinel, and was forbidden to open them. His partner Tobin opened one and was killed. Riven has been looking for the person behind the shipment ever since. Celinne and Salim were investigating the same crates, and he gives their names without asking for anything, in the hope that the characters will avenge his friend. He cannot conduct the investigation himself, because everyone knows of his connection to Tobin.
+        </p>
+
+        <BookHeading>The Copy of the Map</BookHeading>
+        <p>
+          A party that no longer has the dossier needs the copy that S’rifa made three weeks before the attack, believing that the map led to a treasure. She keeps it sewn into her jacket and hands it over in return for the same promise of a favor. She has also read the other two documents. What she remembers best is a list of rings wider than wagon wheels, delivered near Alinor, the capital of the High Elves.
+        </p>
+        <p>
+          If the characters refuse to make this promise, Riven buys the copy from S’rifa for two septims and gives it to them. If S’rifa has left the village, he already has it and gives it to them as well.
+        </p>
+        <p>
+          Make it clear to the players that this copy allows them to find the ruin, but that only the original dossier constitutes proof.
+        </p>
+
+        <BookHeading>Choosing a Destination</BookHeading>
+        <p>
+          The campaign can continue in either city. Present both to the players, then let them discuss the choice.
+        </p>
+        <p>
+          <strong>Wayrest</strong> is an Imperial city to the north. The Thalmor move about freely there and give orders to the guard. Celinne sees everyone in the city who takes an interest in ancient machines. Riven offers to guide the party there.
+        </p>
+        <p>
+          <strong>Sentinel</strong>, to the west, is a port in Hammerfell from which the Thalmor are banned. They send spies there instead, and any buyer could be one of them. Salim can trace the route the crates took. Ra’zzir’s caravan is headed there.
+        </p>
+
+        <BookHeading>If the Party Wants to Leave Early</BookHeading>
+        <p>
+          Remind the players that the caravan cannot travel while the stable hands are ill, and that Riven is waiting for it to leave before he sets out. If the characters leave the village anyway, they wait under the palm trees where the roads divide. When the clock is full, they see three riders in the distance. Go directly to scene 9.
+        </p>
+      </BookSection>
+
+      <BookSection title="8. The False Merchants">
+        <p>
+          This scene begins when the clock is full. Ask each player where their character is, then read or paraphrase the following text, which describes the square as seen from a window or between two shutters.
         </p>
         <ALire>
           <p>
-            Three horses come down the street at a walk. In front of the well, a woman is sweeping away your muddy tracks with great strokes of her broom, never looking up. An old man lays his hand on the blue eye over his door, then goes inside.
+            Hooves ring out in the street. Three riders come at a walk between the houses, where the shutters are closing one after another. Near the well, a woman sweeps away muddy footprints, her eyes on the ground.
           </p>
           <p>
-            The riders dismount in front of the inn. Their merchants’ coats still have the creases from the trunk. The first, a High Elf with a friendly smile, apologizes to the woman for the dust. The other two say nothing. One counts the windows. The other walks toward the notice board.
+            The riders stop in front of the inn. They wear brand-new merchants’ coats, still creased from being folded. The first, a smiling High Elf, greets the woman and apologizes for the dust. The second studies the windows one by one. The third heads for the notice board.
           </p>
         </ALire>
         <Plan id="act-i/the-refuge" cle="place" />
         <p>
-          Their leader is <Pnj slug="operative-elyndor">the spy Elyndor</Pnj>, a former actor who loves a disguise. He’s the one who was searching the property room in scenario 1, and if the party saw him there, they recognize each other at first glance. Two scouts are with him, daggers under their coats. They’re after the dossier, or the copy of the map if Larethil has already recovered the case and noticed that the seal had been stuck back on.
+          The <Pnj slug="operative-elyndor">spy Elyndor</Pnj>, a former actor, commands two scouts armed with daggers hidden under their coats. He is the one who was searching the property room in scenario 1. If the party met him there, they recognize each other at first glance. The three men are looking for the dossier, or for the copy of the map if Larethil recovered the case and noticed that its seal had been glued back on.
         </p>
         <p>
-          Elyndor told Keld he had fled the Thalmor, like other High Elves who have settled in Hammerfell. If the party told Keld the truth, he doesn’t believe a word of Elyndor’s story. He goes around by the courtyard and reaches the characters out of breath. “Three merchants. The one doing the talking’s a High Elf. You know him?” Let them answer before you go on.
-        </p>
-        <p>
-          Meanwhile, Elyndor leans on the bar, and the back room hears everything.
-        </p>
-        <p>
-          “I’m looking for some friends of mine, madam. They were sleeping near the fort the night of the fire, and I’m worried sick. They wouldn’t have left a message?”
-        </p>
-        <p>“No! Merchants, are you? And what do you sell?” asks Mara-Lys, much too loudly.</p>
-        <p>“Cloth.”</p>
-        <p>“Perfect, I need curtains. Let’s have a look.”</p>
-        <p>
-          Elyndor forgot to bring any cloth. He launches into a long story about bandits and bales of silk. Ask the players what they do while he talks.
-        </p>
-        <p>
-          If nobody steps in, the three men read the board. Riven’s fake notice sends them galloping south at once, and the characters only have to stay hidden. Without it, they search the houses one by one, apologizing as they go, and the muleteer leads them straight to the hiding place if he was left to his own devices. They won’t strike first in the middle of sixty Redguards.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Escape through the inn’s cellar',
-              suite: 'Possible if Mara-Lys has shown them the trapdoor. The party comes out behind the corral without a roll, and the muleteer doesn’t know about this passage.'
-            },
-            {
-              quoi: 'Hide under Sister Anara’s altar',
-              suite: 'Possible if she has shown them the slab. A scout walks in, Anara hands him a sick man’s basin, and he walks out again very fast. If the muleteer followed the party, warn the players that he’s on his way with the elves: they have to get out and slip away between the houses.'
-            },
-            {
-              quoi: 'Slip away between the houses',
-              test: 'Stealth DC 12, the whole party',
-              suite: 'Everyone rolls. If at least half succeed, they all leave the village unseen.',
-              rate: 'a scout spots them behind the corral and whistles. They can fight, or run and get away, but the Thalmor will know their faces.'
-            },
-            {
-              quoi: 'Ask Keld to ring the bell',
-              test: 'Speech DC 12',
-              suite: 'He needs proof that these men are Thalmor. The notice and its seal are enough, with no roll. Without them, he has to be persuaded. Play “Keld rings the bell.”',
-              rate: 'he won’t risk his neighbors’ lives on a hunch. He keeps the merchants busy for five minutes while the party disappears.'
-            },
-            {
-              quoi: 'Threaten to tell Larethil everything about Elyndor',
-              test: 'Speech DC 12',
-              suite: 'Possible if he struck a deal with them at the fort, because he kept it from his commander. His smile goes, he tells his men the trail leads south, and he takes them away. He won’t describe anyone.',
-              rate: 'he signals to his scouts. Play “A fight around the well.”'
-            },
-            {
-              quoi: 'Attack them',
-              suite: 'Play “A fight around the well.”'
-            }
-          ]}
-        />
-        <Autrement titre="If the players have set up an ambush with Keld">
-          <p>
-            Congratulate them. Settle the question of proof ahead of time, then let the three men come all the way down to the well before the bell rings. Ask each player where they’re waiting.
-          </p>
-        </Autrement>
-        <Autrement titre="If Elyndor died at the fort">
-          <p>
-            An old Thalmor veteran takes his place, with the same numbers. He has learned his lines by heart and recites them staring at his boots.
-          </p>
-        </Autrement>
-        <Autrement titre="If the party is at the window table">
-          <p>
-            They see the riders coming, and have just enough time to duck out through the courtyard. From there, they can slip away between the houses or join Keld.
-          </p>
-        </Autrement>
-
-        <BookHeading>Keld rings the bell</BookHeading>
-        <p>
-          Twenty villagers come out with pitchforks and surround the horses. Hadring comes running, black with coal, and hands out his twelve spears. Elyndor raises his hands, smiling with all his teeth, and everyone turns to the characters, because it’s up to them to say what happens to these men.
-        </p>
-        <p>“We keep them,” says Hadring. “I’ve got a cellar and I’ve got questions.”</p>
-        <p>“We send them back,” says Keld. “Three men don’t come home, and thirty come looking for them.” He looks at the party. “You know them better than we do. Well?”</p>
-        <Choix
-          options={[
-            {
-              quoi: 'Send them back',
-              suite: 'They’re marched to the border on foot, and their horses stay in the village. They’ll describe the characters to their superiors.'
-            },
-            {
-              quoi: 'Question them first',
-              suite: 'Elyndor would rather talk than meet Hadring in a cellar. Read “If the party catches one of the three men,” below, then Keld sends them back.'
-            },
-            {
-              quoi: 'Keep them prisoner',
-              suite: 'Keld agrees to hold them until evening, to give the party a day’s lead. After that he lets them go, and they’ll report what they saw.'
-            },
-            {
-              quoi: 'Kill them',
-              suite: 'Keld steps in front of them with his spear. “Not next to the well.” If the players insist, the characters have to do it alone, in combat. The dead won’t describe anyone, but no door in Leanwell will ever open to the party again.'
-            }
-          ]}
-        />
-        <p>
-          Whatever they choose, the Thalmor will learn that the village protected the party, and they’ll want revenge. Keld sets up a watch starting tonight. Tell the players, and let them give him a piece of advice.
+          If Elyndor died at the fort, a Thalmor Veteran takes his place with the same profile. He recites a memorized speech without conviction.
         </p>
 
-        <BookHeading>A fight around the well</BookHeading>
+        <BookHeading>Development</BookHeading>
         <p>
-          The women carry off their buckets, and the party is left facing the three men. Each of them flees as soon as he has lost half his Health, and the Thalmor will know the party’s faces if even one gets away. If a player thinks to untie their horses before striking, the men have to run for it on foot and are easily caught.
+          Elyndor has told Keld that he fled the Thalmor, like other High Elves who have settled in Hammerfell. If the characters told the watchman the truth, he is not fooled. He comes through the yard to warn them and asks whether they know this High Elf. Characters sitting at the window table see the riders arrive and have just enough time to leave through the yard, from which they can slip between the houses or join Keld.
         </p>
-        <Autrement titre="If the party catches one of the three men">
-          <p>
-            He bargains for his life, and he hasn’t much to sell. Larethil sent them to recover some papers and the people who read them. She takes her own orders from Vaelion Sul, a mage whose name he says very quietly. All he knows about the machines is that a lot of them are being bought. If the party lets him go, he’ll describe them to his superiors.
-          </p>
-        </Autrement>
-        <Autrement titre="If the party loses the fight">
-          <p>
-            Keld needs no more proof: someone is beating people on the ground next to his well. He rings, the village comes out, and the elves bolt, taking the dossier if a character was carrying it. S’rifa’s copy fits inside a lining, and they don’t find it.
-          </p>
-          <p>
-            Anara picks up the wounded. A character who dropped to 0 Health keeps a Wound, under the usual rule. If the party has no map left, don’t worry, they’ll be given one at the farewells.
-          </p>
-        </Autrement>
+        <p>
+          At the counter, Elyndor says that he is looking for friends who went missing on the night of the fire and asks whether anyone has left a message for him. Mara-Lys answers in a loud voice that carries to the back room, and asks him to show her the cloth he claims to sell. Since he has none, he invents an attack by bandits. Ask the players what their characters do during this conversation.
+        </p>
+        <p>
+          If the characters do not intervene, the three men then consult the notice board. If Riven’s fake poster is there, they gallop off to the south at once, and the characters need only stay hidden. Otherwise, they search the houses one by one. The muleteer leads them straight to the party’s hiding place if no one has dissuaded him. Surrounded by sixty Redguards, they do not attack first.
+        </p>
+
+        <BookHeading>Hiding or Fleeing</BookHeading>
+        <p>
+          If Mara-Lys showed them the hatch, the characters can escape through the cellar. They come out behind the corral without a roll, and the muleteer does not know that this passage exists.
+        </p>
+        <p>
+          If Anara showed them the hiding place in the altar, they can take refuge there. A scout enters the shrine, but the priestess hands him a sick man’s basin and he walks straight back out. If the muleteer followed the party, warn the players that he is approaching with the false merchants. The characters must then leave their hiding place and slip away between the houses.
+        </p>
+        <p>
+          Leaving the village between the houses requires a DC 12 Stealth roll from each character. If at least half of them succeed, the entire party gets away unseen. On a failure, a scout spots the party behind the corral and alerts his companions. The characters can fight or run, but the Thalmor will know their faces.
+        </p>
+
+        <BookHeading>Threatening Elyndor</BookHeading>
+        <p>
+          If Elyndor negotiated with the characters at the fort, he has concealed it from Larethil. They can threaten to tell her everything by succeeding on a DC 12 Speech roll. Elyndor then announces to his men that the trail leads south, takes them away, and does not describe the characters to anyone. On a failure, he orders his scouts to attack (see “Fighting in the Square”).
+        </p>
+
+        <BookHeading>Ringing the Bell</BookHeading>
+        <p>
+          Keld agrees to sound the alarm if he has proof that these men serve the Thalmor. The wanted poster and its seal are sufficient, without a roll. Failing that, the characters must convince him by succeeding on a DC 12 Speech roll. On a failure, he refuses to risk his neighbors’ lives on a mere suspicion, but he delays the merchants for five minutes, long enough for the party to disappear.
+        </p>
+        <p>
+          At the sound of the bell, twenty villagers armed with pitchforks surround the horses, and Hadring hands out his twelve spears. Elyndor raises his hands. Hadring wants to lock the three men in his cellar and question them. Keld would rather send them back, because their disappearance would bring thirty more. He leaves the decision to the characters, who know the enemy better.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li><strong>Sending them back.</strong> The villagers march them to the border on foot and keep their horses. The three men describe the characters to their superiors.</li>
+          <li><strong>Questioning them.</strong> Elyndor talks to avoid being handed over to Hadring (see “Questioning a Prisoner”). Keld then sends the men back under the same conditions.</li>
+          <li><strong>Holding them prisoner.</strong> Keld agrees to do so until evening, which gives the party a day’s head start. Once released, the men report what they saw.</li>
+          <li><strong>Killing them.</strong> Keld steps in and refuses to let blood be spilled near the well. If the characters insist, they must fight the men alone. The dead describe no one, but no door in Leanwell will ever open to the party again.</li>
+        </ul>
+        <p>
+          In all cases, the Thalmor will learn that the village protected the characters and will seek revenge. Keld organizes guard shifts that same evening. Tell the players this and let them give him a piece of advice.
+        </p>
+        <p>
+          The characters can also prepare an ambush with Keld before the merchants arrive. The question of proof is then settled in advance. Ask each player where their character takes position, and have the bell ring when the three men reach the well.
+        </p>
+
+        <BookHeading>Fighting in the Square</BookHeading>
+        <p>
+          The villagers clear the square and leave the party to face the three men. Each of them flees as soon as he has lost half his Health. If even one escapes, the Thalmor will know the characters’ faces. Untying the horses before the fight forces the men to flee on foot and makes them easy to catch.
+        </p>
+
+        <BookHeading>Questioning a Prisoner</BookHeading>
+        <p>
+          A captured man trades what he knows for his life. Larethil sent him to recover some documents and capture the people who read them. She takes her own orders from a mage named Vaelion Sul, whom the prisoner visibly fears. He knows that the Thalmor are buying large numbers of machines, but not why. If he is released, he describes the characters to his superiors.
+        </p>
+
+        <BookHeading>If the Characters Are Defeated</BookHeading>
+        <p>
+          If the characters are defeated, Keld rings the bell without waiting for proof. The villagers come running, and the false merchants flee with the dossier if one of the defeated characters was carrying it. They do not find S’rifa’s copy, which is hidden in a lining. Anara tends to the wounded, and each character who dropped to 0 Health keeps a Wound, as usual. A party left without a map will receive one in scene 9.
+        </p>
       </BookSection>
 
       <Adversaires
-        titre="The three false merchants"
         liste={[
-          { nom: 'The spy Elyndor', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Flees over the rooftops at half Health.' },
-          { nom: 'Scout in disguise', nombre: '2', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Dagger under the coat. Flees at half Health.' }
+          { nom: 'Elyndor, Thalmor Spy', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Flees over the rooftops at half Health.' },
+          { nom: 'Disguised Scout', nombre: '2', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Dagger hidden under his coat. Flees at half Health.' }
         ]}
       />
 
-      <BookSection title="Farewells under the palm trees">
+      <BookSection title="9. The Departure">
         <p>
-          The party meets Ra’zzir’s caravan on the way out of the village, under three palm trees, where the road to Wayrest splits from the one to Sentinel. Pearl is in harness. If the players didn’t rescue her, a neighbor went.
+          Ra’zzir’s caravan is waiting under three palm trees at the edge of the village, where the road to Wayrest splits off from the road to Sentinel. Pearl is in harness. If the characters did not rescue her, a neighbor did.
         </p>
         <p>
-          If the party hid or ran, Mara-Lys finally “confessed” to the merchants, wringing her hands, that the fugitives were headed south. They’re still galloping that way.
+          If the characters hid or fled, Mara-Lys eventually told the false merchants that the fugitives had gone south, and the men are still following that trail.
         </p>
-        <p>
-          Allow a quarter of an hour. This is the end of Act I, and the players need to leave with both names, a map, and a city chosen.
-        </p>
+        <p>When the characters join the caravan, read or paraphrase the following text.</p>
         <ALire>
           <p>
-            It’s already hot. Two stable hands, still pale, are tightening the straps on the wagons, and a gray mule refuses to budge. At the top of the street, the man with the spear is back on his bench. Behind him, above the mountains, smoke is still rising from the fort.
+            Heat is already rising from the ground. In the shade of three palm trees, two pale stable hands check the harnesses on the wagons while a gray mule pulls stubbornly backward. At the top of the street, the watchman is sitting on his bench again. A column of smoke still rises above the mountains.
           </p>
           <p>
-            The road forks in front of you. To the right, it climbs toward gray hills. To the left, it runs straight out into the sand, and the air shimmers above it. A Khajiit merchant climbs onto his seat, adjusts his rings, and shouts that Ra’zzir has never waited for anybody.
+            Here the road divides in two. The right fork climbs toward gray hills. The left runs straight into the desert, where the horizon shimmers in the sun. A Khajiit merchant with rings on his fingers climbs onto the first wagon and announces that Ra’zzir will wait for no one.
           </p>
         </ALire>
 
-        <BookHeading>Nobody leaves without the map</BookHeading>
+        <BookHeading>Checking for the Map</BookHeading>
         <p>
-          Ask the players to show you their map. If they don’t have one, or if it has just been taken from them, S’rifa’s copy turns up now. If she’s still their friend, she unpicks the seam of her jacket and asks for her promise of a favor. If they refuse, if she’s angry, or if she isn’t there, Riven pulls the copy from his cloak and gives it to them for nothing.
+          No party should finish this scenario without the map and the two names. Ask the players to confirm that they have them. If they are missing the map, S’rifa unpicks the lining of her jacket and gives them her copy in exchange for the promise of a favor. If they refuse, or if she is absent, Riven gives it to them for free.
         </p>
         <p>
-          There are no exceptions to this rule. Even a party that left without saying goodbye hears a horse behind them an hour down the road, and it’s Riven, with the map and the two names.
-        </p>
-
-        <BookHeading>Why not just hide</BookHeading>
-        <p>
-          Whoever gave them the two names sums things up, in their own way of speaking: the Thalmor burned down a fort for three sheets, they’re having machines delivered near Alinor, they’re interested in the Hollow Brass, and Vaelion Sul wants the witnesses dead. Let the players fill in the rest, and you’ll see what they remember.
-        </p>
-        <p>
-          Someone is bound to suggest disappearing. “And how will you sleep? As long as you’re the only ones who know, all they have to do is kill you. Once everybody knows, there’s no point anymore.”
-        </p>
-        <p>
-          Someone else will want to warn the Redguards. “About what? Somebody buying scrap metal? Go see what’s in that ruin first.”
+          If the characters left without telling anyone, Riven catches up with them on horseback after an hour and brings them the map and the two names.
         </p>
 
-        <BookHeading>Ammar gives them half of a small bone stick</BookHeading>
+        <BookHeading>Reasons to Continue</BookHeading>
         <p>
-          Too many spies know Ammar for him to get through a city gate. He’ll leave under Ra’zzir’s rugs and get off along the way, with some cousins who run caravans. He tries to think of something to say, can’t, and holds out half of a small bone stick, split lengthwise, to the nearest character.
+          The person who provided the two names sums up the situation: the Thalmor burned down a fort over three sheets of paper, they are having machines delivered near Alinor, they are interested in the Hollow Brass, and Vaelion Sul wants the witnesses eliminated. Let the players add to this summary with what they have learned.
         </p>
         <p>
-          “I sent the other one with my first letter. It’s what caravan people do, to recognize friends of friends. If the two halves fit together, you come from me.” He settles down under a rug, then sticks his head back out. “And thank you. For the fort. I forgot to say.”
-        </p>
-        <p>
-          If he isn’t there, he already gave the party this object in scenario 1 or 2, and S’rifa or Riven explains what it’s for. In the city, the person they’ve chosen has the other half, and this piece will give +2 to the first Speech roll with them.
+          If the characters consider disappearing, this person points out that the Thalmor have every reason to kill them as long as they are the only ones who know. Once the secret is out, there will be nothing to gain from their deaths. If they want to alert the Redguards, this person replies that a purchase of old parts will not convince anyone, and that they must first find out what the ruin contains.
         </p>
 
-        <BookHeading>S’rifa says goodbye</BookHeading>
+        <BookHeading>Ammar’s Stick</BookHeading>
         <p>
-          If she isn’t angry, S’rifa comes to see them off before going back to her own business. “You have water? Take more. No, more than that.” Then she hugs them all, one after the other, which she has never done before.
+          The spies know Ammar too well for him to pass through any city gate. He leaves hidden under Ra’zzir’s rugs and will get off along the way to stay with cousins who run caravans. He thanks the characters for getting him out of the fort and gives them half of a small bone stick, split lengthwise. Caravan folk use this token to recognize friends of their friends. He sent the other half with his first letter.
         </p>
         <p>
-          She takes the opportunity to steal a small object from one of them. Choose which one, write it down, and keep it secret. She’ll bring it back in scenario 15.
-        </p>
-
-        <BookHeading>Ten days to Sentinel</BookHeading>
-        <p>
-          The caravan rolls at night because of the heat, and everyone sleeps under the wagons by day. In the evening, the Khajiit put honey in the soup. Ra’zzir shows the characters the Serpent, the only constellation that wanders around the sky, and refuses to pitch camp beneath it. Ask each player which constellation their character was born under, and whether they believe in it.
-        </p>
-        <p>
-          The trip is free if the party rescued Pearl. If not, they stand watch and unload rugs.
+          If Ammar is absent, the party received this item in scenario 1 or 2, and S’rifa or Riven explains what it is for. The contact they choose, Celinne or Salim, has the other half. Showing the stick gives a +2 bonus on the first Speech roll made with that contact.
         </p>
 
-        <BookHeading>Ten days to Wayrest</BookHeading>
+        <BookHeading>S’rifa’s Farewell</BookHeading>
         <p>
-          Riven takes them over a pass where it freezes at night, then across a moor scattered with standing stones older than any kingdom. He always goes around them on the left, and no longer remembers who taught him to. Every evening he forges a document and dries the ink over a candle. He needs a trade for each of them: let the players choose their own.
-        </p>
-        <p>
-          These papers will give +2 to Speech with the people of the city. Riven turns back before the gates.
-        </p>
-
-        <BookHeading>A letter from Sergeant Dalia</BookHeading>
-        <p>
-          On the seventh day, if the party helped Dalia in scenario 1, a rider catches up with them. Keld showed him the road.
-        </p>
-        <p>
-          “My register still has you dead. Stay that way. I’ve been ordered to write that the fire started by itself. A man from the Elder Council came to read the list of prisoners, twice, and left angry because there was a name missing. I don’t know which. Burn this note. Dalia.”
-        </p>
-        <p>
-          He was looking for Ammar. Councilor Daro, a member of the Council that governs alongside the emperor, had him locked up in secret and now fears a scandal. A party that has read Captain Varo’s letter will make the connection. The others will at least know that the Empire is hiding something, and they’ll meet Daro in scenario 8.
-        </p>
-        <p>
-          In any case, the journey clears away fatigue and Wounds: Health and Magicka are back to maximum. On the tenth day, city walls appear at the end of the road, with a long line of people waiting at the gate, and scenario 4 begins.
+          If she is still in the village, S’rifa comes to say goodbye to the characters before returning to her business. She advises them to take more water and hugs them one by one. As she does so, she steals a small item from one of them. Choose this item, write it down, and say nothing about it to the players, because S’rifa will return it in scenario 15.
         </p>
       </BookSection>
 
-      <BookSection title="What to write down for later">
+      <BookSection title="Conclusion">
         <p>
-          Ask the players what they plan to do when they arrive. If they don’t say they’re looking for someone to read the map of the Hollow Brass, remind them.
+          The journey takes ten days, whatever the destination. It gives the characters time to recover: their Health and Magicka return to maximum, and their Wounds are healed.
+        </p>
+
+        <BookHeading>The Road to Sentinel</BookHeading>
+        <p>
+          The caravan travels by night to avoid the heat, and its members sleep under the wagons during the day. The trip is free if the party saved Pearl. Otherwise, the characters pay for their passage by standing guard and unloading rugs.
         </p>
         <p>
-          Everyone adds +1 to a skill they used today, and another +1 for the end of Act I. Then check off the lines that apply to your game. Suspicion is a counter used in scenario 4: it measures how close the Thalmor are on the party’s trail.
+          One evening, Ra’zzir shows them the Serpent, the only constellation that moves across the sky, and under which he refuses to make camp. Ask each player which constellation their character was born under and whether they believe in its influence.
+        </p>
+
+        <BookHeading>The Road to Wayrest</BookHeading>
+        <p>
+          Riven leads the party over a pass where it freezes at night, then across a moor dotted with standing stones older than any kingdom. He always walks around them on the left, following a custom whose origin he has forgotten.
+        </p>
+        <p>
+          Each evening, he works on forged papers. Ask each player what trade should appear on their character’s. These papers give a +2 bonus on Speech rolls when dealing with the people of the city. Riven turns back before reaching the gates.
+        </p>
+
+        <BookHeading>Dalia’s Letter</BookHeading>
+        <p>
+          If the party helped Sergeant Dalia in scenario 1, a rider catches up with them on the seventh day and delivers a message. Keld told him which road they had taken.
+        </p>
+        <RuleBox title="The Sergeant’s Message" label="Handout">
+          <p>
+            “You are still listed among the dead in my register. See that it stays that way. I have been ordered to write that the fire was an accident. An envoy from the Elder Council read through the list of prisoners twice, and he was angry to find a name missing. I don’t know which one. Destroy this letter. Dalia”
+          </p>
+        </RuleBox>
+        <p>
+          The envoy was looking for Ammar. Councilor Daro, a member of the council that governs alongside the Emperor, had the bookkeeper imprisoned in secret and now fears a scandal. Characters who have read Captain Varo’s letter can guess this. The others understand only that the Empire is hiding something. All of them will meet Daro in scenario 8.
+        </p>
+        <p>
+          On the tenth day, the walls of the city appear at the end of the road, and a long line of travelers is waiting outside the gate. Before ending the session, ask the players what their characters plan to do when they arrive. If necessary, remind them that they are looking for someone who can read the map of the Hollow Brass. Scenario 4 begins outside this gate.
+        </p>
+
+        <BookHeading>Advancement</BookHeading>
+        <p>
+          Each character gains +1 in one skill they used during this scenario, then a second +1 for completing Act I.
+        </p>
+
+        <BookHeading>Consequences</BookHeading>
+        <p>
+          Write down which of these events took place during the game. The following table shows how they affect the rest of the campaign. Suspicion, a counter introduced in scenario 4, measures how close the Thalmor are to finding the party.
         </p>
         <Bilan
           lignes={[
-            { fait: 'The party sets out for Wayrest.', change: 'Their contact is the archivist Celinne Fairmont. Riven’s forged papers give +2 to Speech with the people of the city.', quand: 'Scenario 4' },
-            { fait: 'The party sets out for Sentinel.', change: 'Their contact is the merchant Salim Jarin. Ra’zzir may already have told them about the crates with the three feathers.', quand: 'Scenario 4' },
-            { fait: 'The party has the three sheets of the dossier.', change: 'They have proof, and the Thalmor want it back.', quand: 'Act II' },
-            { fait: 'The party only has the copy of the map.', change: 'They can find the ruin, but they can’t prove anything. The Thalmor are still hunting everyone who read the sheets.', quand: 'Act II' },
-            { fait: 'The party kept the wanted poster.', change: 'The seal with the three feathers will help convince Celinne or Salim.', quand: 'Scenario 4' },
-            { fait: 'The portrait was a good likeness, or a false merchant was able to describe the party.', change: 'The Thalmor know their faces: start with 1 point of Suspicion, even if both are true.', quand: 'Scenario 4' },
-            { fait: 'The notice was vague and nobody was able to describe them.', change: 'Start with 0 points of Suspicion.', quand: 'Scenario 4' },
-            { fait: 'Riven wrote the fake notice.', change: 'The party owes him a favor. He’ll want the name of whoever ordered the crates, to avenge Tobin.', quand: 'End of scenario 5' },
-            { fait: 'The party promised S’rifa a favor.', change: 'She’ll ask them to make a warrant for her arrest disappear.', quand: 'Scenario 8' },
-            { fait: 'Ammar left with Ra’zzir.', change: 'He’s safe, and the party may see him again.', quand: 'Scenario 15' },
-            { fait: 'Keld rang the bell, or there was a fight in the square.', change: 'The Thalmor will come to take revenge on the village. The watch and Hadring’s spears will save it.', quand: 'Scenario 15' }
+            { fait: 'The party leaves for Wayrest.', change: 'Its contact is the archivist Celinne Fairmont. Riven’s forged papers give a +2 bonus on Speech rolls when dealing with the people of the city.', quand: 'Scenario 4' },
+            { fait: 'The party leaves for Sentinel.', change: 'Its contact is the merchant Salim Jarin. Ra’zzir may have told the party about the crates marked with three feathers.', quand: 'Scenario 4' },
+            { fait: 'The party has the dossier.', change: 'It holds evidence that the Thalmor are trying to recover.', quand: 'Act II' },
+            { fait: 'The party has only the copy of the map.', change: 'It can find the ruin, but has no proof. The Thalmor are still looking for those who read the documents.', quand: 'Act II' },
+            { fait: 'The party kept the wanted poster.', change: 'The three-feather seal helps convince Celinne or Salim.', quand: 'Scenario 4' },
+            { fait: 'The portraits were good likenesses, or a false merchant was able to describe the party.', change: 'The Thalmor know the characters’ faces. Suspicion starts at 1, even if both conditions are met.', quand: 'Scenario 4' },
+            { fait: 'The poster was vague and no one was able to describe the characters.', change: 'Suspicion starts at 0.', quand: 'Scenario 4' },
+            { fait: 'Riven produced a fake poster.', change: 'The party owes him a favor. He will ask for the name of the person behind the crates, in order to avenge Tobin.', quand: 'End of scenario 5' },
+            { fait: 'The party promised S’rifa a favor.', change: 'She will ask it to make an arrest warrant in her name disappear.', quand: 'Scenario 8' },
+            { fait: 'Ammar left with Ra’zzir.', change: 'He is safe, and the characters may see him again.', quand: 'Scenario 15' },
+            { fait: 'Keld rang the bell, or a fight took place in the square.', change: 'The Thalmor will take revenge on the village, which can be saved thanks to the guard shifts and Hadring’s spears.', quand: 'Scenario 15' }
           ]}
         />
       </BookSection>

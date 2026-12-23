@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Adversaires } from '@/components/Adversaires'
 import { ALire } from '@/components/ALire'
-import { Autrement } from '@/components/Autrement'
 import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
-import { Choix } from '@/components/Choix'
 import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
@@ -16,645 +15,444 @@ export const metadata: Metadata = { title: 'Ambush Below the Cliff' }
 export default function Page() {
   return (
     <ScenarioPage id="act-ii/courtesy-of-steel">
-      <BookSection title="In short">
+      <BookSection title="Introduction">
         <p>
-          The characters are leaving the Hollow Brass, a ruin dug under the mountain by the Dwemer, a people of engineers who vanished thousands of years ago. They are carrying the plans of a flying ship built to reach the moon.
+          This scenario begins where the previous one ends. The characters have explored the Hollow Brass, an underground ruin left by the Dwemer, a people of engineers who disappeared thousands of years ago. There they discovered the plans of a flying ship designed to reach the moon, and they must now bring them to their contact in the city.
         </p>
         <p>
-          Mercenaries are blocking the only trail. The Thalmor, the faction that rules the High Elves, are paying them to deliver those plans before dawn. Their captain, Cassian Vel, is a tired old soldier, and the first thing he’ll ask is whether anyone is hurt. The characters can bargain with him, lie to him, turn his companions against him, or run. He’ll agree to almost anything to avoid a fight, and it will take your players a while to believe it.
+          A troop of mercenaries in the pay of the Thalmor, the faction that rules the High Elves, holds the only path to the valley. Its captain must hand over the party’s discoveries to a courier before dawn, but he would rather make a deal than fight. The characters can negotiate with him, deceive him, turn his companions against him, fight him, or run. If he takes something from them, they have one night to get it back from a mountain inn. The scenario ends the following evening with the characters’ contact and concludes Act II.
+        </p>
+
+        <BookHeading>Background</BookHeading>
+        <p>
+          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> is a veteran of the Legion, the Imperial army, which he left when it stopped paying its soldiers. The characters may have seen him in scenario 4, during the secret meeting of the Thalmor, where he was to be put in charge of a large expedition to the ruin. The spy Vaelor discovered that the party had left first, and Cassian set out the same day with a few companions.
         </p>
         <p>
-          If he leaves with something, the party has one night to steal it back from a mountain inn. The following evening, their contact from the city is waiting by the roadside with a pot of soup, and Act II ends around that fire.
+          He has been told to bring back two objects. The first is <strong>the tablet</strong>, a metal plate engraved with the plans of the ship and the route to Masser, the great red moon. The second is <strong>the shard</strong>, a blue crystal the size of a thumb. It is made of aetherium, an extremely rare stone that the Dwemer cities went to war over, and it serves as the key to a machine lying dormant on Masser. The Thalmor courier is waiting for these objects at the way station at the pass, an inn two hours’ walk away, where he is to pay Cassian.
+        </p>
+        <p>
+          The party also has the engineers’ journal, a book with metal pages. The Thalmor do not know it exists, and none of the opponents try to take it. The characters keep it however the scenario turns out.
+        </p>
+        <p>
+          Cassian’s written orders also call for the death of the witnesses. He has made up his mind not to carry them out, but he has not had the courage to tell his companions. He keeps the letter in his jacket pocket, because the courier will ask to see it. It bears the initials of Archmage Vaelion Sul, the main villain of the campaign. Vaelion already has a ship, and all it lacks is the route and the key. Do not reveal the existence of this ship to the players.
         </p>
       </BookSection>
 
-      <BookSection title="What the players don’t know">
+      <BookSection title="Running the Adventure">
         <p>
-          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> left the Legion, the Empire’s army, when the pay stopped coming. The party may have seen him in scenario 4, at the Thalmor’s secret meeting, where he was to be given command of a large expedition. But Vaelor, a Thalmor spy, found out that the characters had set off first, and Cassian took to the road that same day with his own small crew.
+          Have your notes from scenarios 5 and 6 at hand, because they determine who is present. You need Head Start, which measures the time gained on the Thalmor, and Suspicion, which shows how hard the Thalmor are looking for the party.
         </p>
         <p>
-          He has been sent to take the tablet, a metal plate engraved with the plans of the ship and the route to Masser, the great red moon. He also needs the shard, a blue crystal the size of a thumb. It is made of aetherium, a stone so rare that Dwemer cities went to war over it, and it is the key to a machine lying dormant on that moon. A Thalmor courier is due to collect everything tonight at the way station at the pass, an inn two hours’ walk away, and pay Cassian.
+          Characters who have not rested since their last combat can take shelter for ten minutes before the scenario begins. Each of them regains 1d6 Health and 2 Magicka.
+        </p>
+
+        <BookHeading>The Mercenaries</BookHeading>
+        <p>
+          Cassian is accompanied by <Pnj slug="mercenary-archer-tomas-rell">Tomas Rell</Pnj>, a Nord hunter who has served him for six years and complains about everything, and <Pnj slug="mercenary-mage-linneve">Linneve</Pnj>, a young Breton mage who gave up her studies for lack of money and hates hurting people. The number of hired hands who complete the troop depends on how much Head Start the party has when it leaves the ruin.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li><strong>Head Start 2 or more.</strong> No hired hands.</li>
+          <li><strong>Head Start 1.</strong> One hired hand.</li>
+          <li><strong>Head Start 0.</strong> Two hired hands.</li>
+        </ul>
+        <p>
+          For two or three players, remove one hired hand. If there are none, remove Linneve, along with her smoke and her sensitivity to aetherium, and give her lines to Tomas. If Suspicion reached 3 or more in the city, Vaelor has supplied a description of the characters, and Cassian recognizes them immediately.
+        </p>
+
+        <BookHeading>Yara and the Shepherd</BookHeading>
+        <p>
+          The guide <Pnj slug="guide-yara-stonepath">Yara</Pnj> is present only if the party paid her to keep watch in scenario 6. In that case, she cut her blue rope to warn the characters, who found it at the bottom of the shaft. If Head Start was at least 1 when the party arrived at the shaft, she is hiding at the top of the scree. If Head Start was 0, the mercenaries have captured her and are holding her near their mules. If she was not paid, she has gone home and her rope is still hanging in the shaft. Let the players interpret this clue.
         </p>
         <p>
-          The characters also have a book with metal pages, the engineers’ journal. The Thalmor don’t know it exists, and the party keeps it whatever happens.
+          The shepherd in the wool cap, whom the party met at the end of scenario 6, follows the characters from the heights if they told him the truth about his brother’s death. He helps them once when they call on him, or twice if they saved the third shepherd, referred to here as the survivor. If the party lied to him, or if a shepherd died at the pass because of the characters, a hostile shepherd lies in wait above the scree with a supply of stones.
         </p>
-        <p>
-          Cassian has a secret. His written orders tell him to kill the witnesses. He has decided to disobey but hasn’t dared tell his companions, and the letter is in his jacket pocket. He can’t burn it, because the courier will ask for it back. It is signed with the initials of Archmage Vaelion Sul, the great enemy of the campaign, who already has a ship and lacks only the route and the key. Don’t let the players know about that ship.
-        </p>
+
+        <RuleBox title="Successes and Failures" label="Rule">
+          <p>
+            In this scenario, a roll is a failure only if it misses the DC by 5 or more. If it misses by 1 to 4, the action still succeeds, but with a minor complication. Choose one yourself when the text does not specify it. The details are in <Link href="/regles">the rules</Link>.
+          </p>
+        </RuleBox>
       </BookSection>
 
-      <BookSection title="Leaving the ruin">
+      <BookSection title="1. The Plateau">
         <p>
-          Pick up where scenario 6 left off. If the characters are outside, they have left the ruin’s entrance shaft behind them and are crossing a plateau of bare stone at the foot of a cliff, heading for the trail. If they stayed underground, their lamps are out and they are waiting for the mercenaries. Anyone who hasn’t rested since the last fight gets ten minutes in shelter and recovers 1d6 Health and 2 Magicka.
-        </p>
-        <p>
-          The trail leads straight into the narrows, a rock corridor twenty paces long and two wide. Halfway along, the left wall has collapsed into a scree slope that runs all the way down to the valley. Opposite, a ledge overlooks the passage from six meters up. Everywhere else is a sheer drop.
+          A plateau of bare stone, bordered by a cliff, stretches from the shaft of the ruin to the path. Near Wayrest, banks of fog hide the way from time to time. Near Sentinel, the setting sun dazzles travelers. To the west, the path enters the narrows (area 2), the only way through to the valley.
         </p>
         <Plan id="act-ii/courtesy-of-steel" cle="dehors" />
         <p>
-          <Pnj slug="mercenary-archer-tomas-rell">Tomas Rell</Pnj>, a Nord hunter with a peeling nose, is lying on the ledge with his bow. He complains about everything, but he has followed Cassian for six years. The captain is waiting at the far end of the narrows, near the mules, with <Pnj slug="mercenary-mage-linneve">Linneve</Pnj>, a young Breton mage too poor to finish her studies. She prefers smoke and illusions to spells that hurt people.
+          If the characters came out through the shaft, they cross this plateau toward the narrows. If they chose another way out or stayed in the ruin, see the corresponding sections below.
         </p>
-        <p>
-          Your notes from scenarios 5 and 6 will tell you who else is on the mountain tonight. Head Start counts the days the party has gained on the Thalmor, and Suspicion measures how hard the Thalmor are looking for them.
-        </p>
-        <RuleBox title="Who is here tonight" label="Check your notes">
-          <p>
-            <strong>Head Start on leaving the ruin.</strong> At 2 or more, Cassian has only Tomas and Linneve. At 1, add one hired hand. At 0, add two.
-          </p>
-          <p>
-            <strong>Only two or three players.</strong> Remove one hired hand. If there are none, remove Linneve along with her smoke and her gift, and give her lines to Tomas.
-          </p>
-          <p>
-            <strong>Suspicion at 3 or more in the city.</strong> Vaelor has described the characters, and Cassian recognizes them on sight.
-          </p>
-          <p>
-            <strong>Yara was paid to keep watch.</strong> The guide cut her blue rope, and the party found it at the bottom of the shaft. If Head Start was at least 1 on arrival, <Pnj slug="guide-yara-stonepath">Yara</Pnj> is hiding at the top of the scree slope. At 0, she is a prisoner, sitting near the mules under a blanket.
-          </p>
-          <p>
-            <strong>Yara wasn’t paid.</strong> She went home. Her rope is still hanging in the shaft, and you can let the players draw their own conclusions.
-          </p>
-          <p>
-            <strong>The shepherd in the wool cap knows the truth about his brother.</strong> He is following the party along the heights and will help once when they call, or twice if they saved the third shepherd, referred to here as the survivor.
-          </p>
-          <p>
-            <strong>The party lied to him, or a shepherd died at the pass because of them.</strong> He is lying in wait above the scree slope, with rocks.
-          </p>
-        </RuleBox>
 
-        <BookHeading>Crossing the plateau</BookHeading>
+        <BookHeading>Spotting the Ambush</BookHeading>
         <p>
-          On the Wayrest side, banks of fog keep hiding and uncovering the trail. On the Sentinel side, the setting sun is in everyone’s eyes. Wary players can look the place over, and one character is enough for each roll. If they walk on without taking any precautions, go to “Cassian blocks the way”.
+          The characters can examine the surroundings before they move on. Only one of them makes each of the following rolls. If they take no precautions, go straight to area 2.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Look at the tracks around the shaft',
-              test: 'Perception DC 12',
-              suite: 'Boots have crushed the lichen, and the prints are fresh. Give the players the exact number of mercenaries.',
-              rate: 'the shepherds, the mules and the party have trampled everything, and the prints are unreadable.'
-            },
-            {
-              quoi: 'Study the narrows from a distance',
-              test: 'Perception DC 15',
-              suite: 'A russet feather is sticking up over the ledge, and behind it lies an archer. If it comes to a fight, the party acts first, no roll needed. The DC drops to 12 if the rope, the shepherd or the tracks have already put them on their guard.',
-              rate: 'the narrows look deserted. If it comes to a fight, the mercenaries act first.'
-            },
-            {
-              quoi: 'Check the ground at the mouth of the narrows',
-              suite: 'A brass token engraved with three feathers is gleaming under a stone. Tomas is using it as a range marker. If someone moves it, his first arrow will miss.'
-            }
-          ]}
-        />
-        <Autrement titre="If the party leaves by the door in the cliff">
-          <p>
-            A hidden staircase connects the ruin to a large door in the cliff, just above the ledge. The survivor knows about it. Without him, it takes the party an hour to find. Cassian thinks the door is sealed and isn’t watching it. If the shepherd in the wool cap hasn’t spoken to the characters yet, he saw them open it and joins them on the ramp, keeping his voice down.
-          </p>
-          <p>
-            The ramp comes down behind Tomas’s back.
-          </p>
-          <Choix
-            options={[
-              {
-                quoi: 'Sneak up on Tomas',
-                test: 'Stealth DC 12, group roll',
-                suite: 'He doesn’t hear a thing. The party can strike by surprise for an extra 1d6 damage, or lay a blade on his shoulder and call down to Cassian. With a hostage, they get +2 on every Speech roll against the captain.',
-                rate: 'Tomas turns around and yells. Down below, swords come out, and Cassian has to calm his own people before he can talk.'
-              },
-              {
-                quoi: 'Call out to him calmly',
-                suite: 'He swears and puts both hands up. “Nobody move,” Cassian orders from below. There’s no bonus, but no hard feelings either.'
-              }
-            ]}
-          />
-          <p>
-            Go on to the conversation, with the captain below and the party above.
-          </p>
-        </Autrement>
-        <Autrement titre="If the party waits for the mercenaries underground">
-          <p>
-            Cassian is afraid of the traps, but his appointment with the courier is getting closer. After an hour he gives in, and the whole crew climbs down the shaft. In these corridors, only one mercenary can attack at a time.
-          </p>
-          <Choix
-            options={[
-              {
-                quoi: 'Get the ruin’s traps running again',
-                suite: 'This only works if the machines weren’t shut down in scenario 6. Each trap takes out one hired hand, or deals 1d8 damage to Cassian, Linneve or Tomas. After the first one, a voice calls out in the dark. “Stop! Let’s talk.” Play the negotiation in the corridors, with everyone groping around blind.'
-              },
-              {
-                quoi: 'Let them go by and slip out behind them',
-                test: 'Stealth DC 12',
-                suite: 'The narrows are empty. The party frees Yara if she’s a prisoner, keeps everything they found and heads for the valley without ever seeing the captain or his letter. Go to “An evening by the fire”.',
-                rate: 'someone walks straight into Cassian at a bend. He apologizes out of habit, then realizes who he’s talking to.'
-              }
-            ]}
-          />
-        </Autrement>
-        <Autrement titre="If the party slept in the ruin">
-          <p>
-            The mercenaries arrived after dark. Their appointment is for the following night, so they had no reason to climb down among the traps, and they camped on the trail. The meeting takes place in the morning, without the setting sun, and plays out the same way.
-          </p>
-        </Autrement>
-        <RuleBox title="When a roll just misses" label="Reminder">
-          <p>
-            Here, “On a failure” means missing by 5 or more. If they miss by 1 to 4, the action succeeds with a minor complication. Make one up if the option doesn’t give you one.
-          </p>
-        </RuleBox>
+        <p>
+          A character can study the tracks around the shaft with a DC 12 Perception roll. On a success, recent footprints in the crushed lichen reveal the exact number of mercenaries. On a failure, they cannot be told apart from those of the shepherds, the mules, and the party itself.
+        </p>
+        <p>
+          A character who watches the narrows from a distance and succeeds on a DC 15 Perception roll makes out a reddish feather at the edge of the ledge, then the archer lying behind it. The DC drops to 12 if the rope, the shepherd, or the tracks have already made the party suspicious. If a combat then breaks out in the narrows, the characters act first, without a roll. On a failure, they notice nothing, and the mercenaries act first.
+        </p>
+        <p>
+          At the entrance to the narrows, a character who examines the ground finds, without a roll, a brass token engraved with three feathers, wedged under a stone. Tomas uses it as a marker to gauge his shots. If the token is moved, his first arrow automatically misses.
+        </p>
+
+        <BookHeading>Leaving by the Gate in the Cliff</BookHeading>
+        <p>
+          Hidden stairs connect the ruin to a large gate set into the cliff, above the ledge that overlooks the narrows. The survivor knows about this way out. Without him, it takes an hour to find it. Cassian believes the gate is sealed and has not posted anyone there. If the shepherd in the wool cap has not yet spoken to the characters, he sees them open the gate and quietly joins them on the ramp that leads down behind Tomas.
+        </p>
+        <p>
+          The party can sneak up on the archer with a successful DC 12 Stealth group roll. It can then either attack him by surprise, which adds 1d6 to the damage, or take him hostage. As long as Tomas is held, the characters have a +2 bonus on all their Speech rolls against Cassian. On a failure, Tomas raises the alarm and the mercenaries draw their weapons. Cassian has to calm his own people down before he can talk.
+        </p>
+        <p>
+          If the characters simply call out to Tomas, he raises his hands with a curse, and Cassian orders everyone to stay where they are. The party gains no advantage from this and provokes no hostility. Whenever the two sides start talking, play area 2 with the captain at the bottom of the narrows and the characters above him.
+        </p>
+
+        <BookHeading>Waiting in the Ruin</BookHeading>
+        <p>
+          Cassian is wary of the traps, but the time of his meeting is drawing near. After waiting for an hour, he comes down the shaft with his whole troop. The corridors are so narrow that only one mercenary can attack at a time.
+        </p>
+        <p>
+          If the machines of the ruin were not shut down in scenario 6, the characters can turn its traps back on. Each trap puts one hired hand out of action or deals 1d8 damage to Cassian, Linneve, or Tomas. As soon as the first trap goes off, Cassian asks to negotiate. Play the discussion from area 2 in the darkness of the corridors.
+        </p>
+        <p>
+          The characters can also let the troop go past and slip out behind it with a successful DC 12 Stealth roll. They walk through the deserted narrows, free Yara if she is a prisoner, and reach the valley with all their discoveries. They do not meet Cassian and learn nothing about his letter. Go to area 5. On a failure, one of them bumps into Cassian at a turn in the corridor, and the captain immediately realizes who they are.
+        </p>
+
+        <BookHeading>Spending the Night in the Ruin</BookHeading>
+        <p>
+          If the party slept in the ruin, the mercenaries arrived at nightfall and camped on the path. Their meeting is set for the following night, and they had no reason to brave the traps. The encounter plays out in the same way, but in the morning and with no setting sun.
+        </p>
       </BookSection>
 
-      <BookSection title="Cassian blocks the way">
+      <BookSection title="2. The Narrows">
         <p>
-          This is the big scene of the evening. Read this text when the characters enter the narrows.
+          This rocky corridor is twenty paces long and two wide. Halfway along, the left-hand wall has collapsed into a slope of scree that runs all the way down to the valley. Opposite it, a ledge overlooks the passage from a height of six meters. Tomas is hiding there with his bow. Cassian and Linneve are waiting near the mules at the other end. When the characters enter the narrows, read or paraphrase the following text.
         </p>
         <ALire>
           <p>
-            The trail runs in between two walls of rock, so close together that you have to walk two by two. There’s fresh dung underfoot. Somewhere ahead of you, a mule snorts.
+            The rock walls close in until there is room for only two people side by side. The ground is covered with fresh droppings, and a mule is snorting somewhere up ahead.
           </p>
           <p>
-            A man steps out of the shadows and stops in the middle of the passage, arms wide, hands empty. He’s in his forties, with a short beard and a scarf the color of dust. Behind him, a young mage is staring at one of your packs. The man counts you. Then he looks up at the cliff, right above you, and gives someone a small nod.
+            A man of about forty steps into the middle of the path, his arms spread and his hands empty. He has a short beard and a scarf gray with dust. A young woman in mage’s clothing stands behind him, staring at one of your packs. The man counts you, then nods to someone at the top of the cliff.
           </p>
           <p>
-            “Everyone all right? Nobody hurt?”
+            “Everybody all right? Anyone hurt?”
           </p>
         </ALire>
         <Plan id="act-ii/courtesy-of-steel" cle="goulet" />
+
+        <BookHeading>Cassian Vel</BookHeading>
         <p>
-          Cassian really does wait for an answer. If someone is hurt, he tosses over a clean bandage before he talks business. The young mage is Linneve.
+          Cassian’s question is sincere, and he offers a clean bandage if a character is wounded. He then introduces himself, asks for the tablet and the shard, promises to let the party go, and openly mentions that he has an archer in position. He answers every question patiently, because a long discussion suits him better than a fight.
         </p>
         <p>
-          “Cassian Vel. I’m being paid for a metal tablet and a blue crystal. Put them on the ground and go home. I’ve got an archer up there. Figured you should know.”
+          He explains that he did not enter the ruin because three shepherds went down before him and his employers avoided telling him what had become of them. If the characters refuse to hand anything over, he replies that he is expected at the way station at the pass before dawn, and that he will have to answer for it if he turns up empty-handed. Make sure that he mentions the way station during the conversation, because the party may need to go there (area 4).
         </p>
         <p>
-          Let the players answer. He’s in no hurry, because as long as people are talking, nobody is bleeding. Here is what he says to the likeliest questions.
+          When asked about his orders or about what will happen to the party, he says that nobody will be killed, then asks anxiously if the characters have heard otherwise. As he speaks, his hand goes to his jacket pocket. Describe this gesture without asking for a roll, and repeat it whenever his orders or the witnesses come up.
         </p>
         <p>
-          <strong>Why didn’t he go down himself?</strong> “Three shepherds went down before us. I asked how they were doing, and I got told about the rain. I kept my people outside.”
+          Cassian also wears a heavy ring depicting an eye surrounded by three feathers, the emblem that appears on the seal of Ammar’s dossier. The Thalmor lent it to him to give him authority. If a character says the name of the Thalmor in front of him, he blushes and hides his hand. The party has a +2 bonus on its first Speech roll against him.
         </p>
         <p>
-          <strong>What if they refuse?</strong> “I’m expected at the way station at the pass before dawn. If I show up empty-handed, I’m the one who’ll be asked that.” Get him to mention the way station one way or another, since the party may have to go there tonight.
-        </p>
-        <p>
-          <strong>Will he kill them afterward? What do his orders say?</strong> “Nobody’s killing anybody.” He pauses. “Why, did somebody tell you something?” As he speaks, his hand goes up to his jacket pocket. Describe the gesture without asking for a roll, and repeat it every time someone asks about his orders or says the word “witness”.
-        </p>
-        <p>
-          He is also wearing a heavy ring, an eye surrounded by three feathers. The players have seen this design before, on the seal of Ammar’s dossier, the papers stolen from the Thalmor at the very start of the campaign. The ring is on loan, to make people obey him. If a character mentions the Thalmor to his face, Cassian blushes and hides his hand, and the party gets +2 on their first Speech roll against him.
-        </p>
-        <p>
-          If he’s holding Yara, he thinks he’s putting everyone at ease. “I’ve got your guide. She’s been fed. She leaves with you.” The players will hear a threat, but he means it, and he’ll let her go even after a fight.
+          If Yara is a prisoner, Cassian announces that she has been fed and that she will be leaving with the characters. This may sound like a threat, but he means what he says and frees her even after a combat.
         </p>
 
-        <BookHeading>Making a deal with him</BookHeading>
+        <BookHeading>Negotiating</BookHeading>
         <p>
-          He asks for both objects at first, then settles for one. The idea of a copy has to come from the players. None of these deals needs a roll, but tell the players what each will cost them, because Cassian will hand the Thalmor everything he takes away.
+          Cassian first asks for both objects, then agrees to accept only one. The following deals do not require a roll. Before the players decide, remind them that anything they give up will be handed over to the Thalmor.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Give him the tablet and the shard',
-              prix: 'The Thalmor get both',
-              suite: 'Cassian puts everything in a satchel and flattens himself against the wall to let them by. The way station is their only chance to get it all back.'
-            },
-            {
-              quoi: 'Give him the shard',
-              prix: 'The Thalmor get the key',
-              suite: '“The tablet was in pieces. That’s what I’ll tell them.” The crystal can be taken back tonight at the way station, or later in Anvil, in scenario 9.'
-            },
-            {
-              quoi: 'Offer him a copy of the tablet',
-              prix: 'The Thalmor get the route to Masser',
-              suite: 'With a sheet of paper and a stick of charcoal, it takes half an hour to make a rubbing of the whole design, and the party keeps both treasures. Warn the players that this paper will tell the Thalmor where to land on the moon. If the tablet lost a corner in the ruin, the route is missing, the copy is useless, and Cassian doesn’t notice.'
-            }
-          ]}
-        />
-        <Autrement titre="If the party left the shard in the ruin">
-          <p>
-            All they have to do is say so. Linneve, who can sense aetherium, confirms that their packs are silent. The characters have just come through the traps, so Cassian has them describe each one, lets everybody go and climbs down with her. The shard will be enough to get him paid.
-          </p>
-          <p>
-            He comes back up two hours later. If the party has stayed at the edge of the shaft, they catch him hanging from the rungs and get +2 to talk to him. Otherwise, the crystal goes off to the way station.
-          </p>
-        </Autrement>
+        <p>
+          <strong>The tablet and the shard.</strong> Cassian puts them in a satchel and lets the party through. The way station at the pass (area 4) is the only opportunity to recover both objects.
+        </p>
+        <p>
+          <strong>The shard alone.</strong> Cassian will claim that the tablet was in pieces. The Thalmor obtain the key to the machine, but the characters can take it back that same night at the way station, or later in Anvil, in scenario 9.
+        </p>
+        <p>
+          <strong>A copy of the tablet.</strong> Cassian accepts this solution if the players think of it themselves. With a sheet of paper, a stick of charcoal, and half an hour, the characters can make a rubbing of the engraving, and the party keeps both objects. Warn the players that this copy will show the Thalmor where to land on Masser. If the tablet lost a corner in scenario 6, the route is incomplete and the copy is worthless, which Cassian does not notice.
+        </p>
+        <p>
+          If the party left the shard in the ruin, all it has to do is say so. Linneve can sense aetherium and confirms that there is none in their packs. Cassian asks for a description of the traps, lets the characters go, and heads down with her, because the shard alone will be enough to earn him his pay. He comes back up two hours later. If the characters are waiting at the edge of the shaft, they catch him on the rungs and have a +2 bonus on their Speech rolls against him. Otherwise, he takes the shard to the way station at the pass.
+        </p>
 
-        <BookHeading>Fooling Cassian without fooling Linneve</BookHeading>
+        <BookHeading>Deceiving the Mercenaries</BookHeading>
         <p>
-          The captain knows nothing about the Dwemer. Linneve, on the other hand, can hear aetherium singing within ten paces, a single, very deep note. If the shard is in someone’s pack, she has been watching that pack from the start, with her head tilted.
+          Cassian knows nothing about the Dwemer, but within ten paces Linneve can hear aetherium giving off a very low note. If a character is carrying the shard, she has been watching their pack since the beginning of the encounter, and she eventually mentions the sound. When she was a child, people thought she was mad because of it. If a character believes her and lets her hold the crystal for a moment, she listens to it, gives it back, and takes their side. She says nothing to Cassian.
         </p>
         <p>
-          “There’s a noise, there, in your pack. No, it’s nothing. I mean, yes, there is.”
+          The characters can give the captain fake objects, such as a blue pebble and a scrap of brass, with a successful DC 14 Speech roll. Cassian leaves satisfied and the party keeps everything. If the roll misses by 1 to 4, he also demands a copy of the tablet. On a failure, he hands the pebble back while Linneve begins to spread her smoke, and combat begins (area 3). This trick fails automatically if the real shard is within ten paces of Linneve, unless she is on the party’s side.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Let Linneve in on it',
-              suite: 'When she was little, people thought she was crazy because of that note. If someone believes her and lends her the crystal for a moment, she holds it to her ear, gives it back and keeps quiet.'
-            },
-            {
-              quoi: 'Hand over fakes',
-              test: 'Speech DC 14',
-              suite: 'All it takes is a blue pebble, a scrap of brass and a good story. Cassian leaves happy and the party keeps everything. If they miss by 1 to 4, he also demands a copy of the tablet. As long as the real crystal is within earshot, Linneve ruins the trick, unless she’s in on it.',
-              rate: 'Cassian weighs the pebble in his hand and gives it back. Behind him, smoke is already trickling from Linneve’s fingers.'
-            },
-            {
-              quoi: 'Say they found nothing',
-              test: 'Speech DC 14',
-              suite: 'The objects must already be hidden, down in the ruin for instance. Cassian searches the packs, opens the metal journal, looks at it for a long time and closes it. “Nobody told me about a book.” At the way station, he’ll swear the ruin was empty. If they miss by 1 to 4, Tomas stands guard at the shaft until morning, and whatever they hid will have to wait.',
-              rate: 'he lets the party go, then climbs down with Linneve, who follows the crystal’s song. Within two hours, she has found the hiding place. At the edge of the shaft, the party can still stand in his way, with +2 to talk to him.'
-            }
-          ]}
-        />
+        <p>
+          They can also claim that they found nothing, provided that they have already hidden the objects, for example deep in the ruin. This lie requires a DC 14 Speech roll. Cassian searches the packs, examines the metal journal, and gives it back, since nobody told him about a book. At the way station, he will swear that the ruin was empty. If the roll misses by 1 to 4, he posts Tomas near the shaft until morning, and the party must wait for him to leave before it can recover the objects.
+        </p>
+        <p>
+          On a failure, Cassian lets the characters go, then takes Linneve down into the ruin, where the song of the crystal leads her to the hiding place in two hours. The party can still intercept him as he comes out of the shaft, with a +2 bonus on Speech rolls against him.
+        </p>
 
-        <BookHeading>Telling him how the shepherds died</BookHeading>
+        <BookHeading>Revealing What Happened to the Shepherds</BookHeading>
         <p>
-          The party found their bodies in the ruin. The Thalmor had hired these three men from the pass to set off the traps so that others wouldn’t have to, and never warned them. If a character tells the story, Cassian raises a hand to interrupt.
+          The three shepherds whose trail the characters followed through the ruin had been hired by the Thalmor to set off the traps, and nobody had warned them of the danger. If a character tells this story, Cassian interrupts and looks at his two companions. “Did they get half up front too?”
         </p>
         <p>
-          “Hold on.” He looks for Tomas up on the ledge, then for Linneve. “They got half up front too?”
+          A successful DC 14 Speech roll convinces him that his troop is headed for the same end. He breaks his contract, lets the party through without taking anything, and shows it his letter. He then keeps the letter as evidence against the Thalmor. If the roll misses by 1 to 4, he still asks for a copy of the tablet. On a failure, he thinks the story is a lie and demands the objects one last time.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Convince him his companions are next',
-              test: 'Speech DC 14',
-              suite: 'He breaks his contract and clears the way without taking anything. He even shows the party his letter, then puts it back in his pocket. It will be his proof when the Thalmor come looking for him. If they miss by 1 to 4, he still asks for a copy of the tablet.',
-              rate: 'he thinks they made the story up to play on his feelings, and demands the objects one last time.'
-            },
-            {
-              quoi: 'Have the survivor speak',
-              suite: 'He describes the death of his friend in the green jacket, in the corridor of blades. Nobody interrupts him, and the party gets +2 to convince Cassian.'
-            },
-            {
-              quoi: 'Show him an order from Vaelion Sul',
-              suite: 'One sheet in Ammar’s dossier, signed by the archmage, condemns everyone who has read his accounts. It lets the party attempt the same roll, even if they don’t know what happened to the shepherds.'
-            }
-          ]}
-        />
+        <p>
+          The testimony of the survivor, who saw his friend in the green jacket die in the corridor of blades, gives a +2 bonus on this roll. Characters who do not know what happened to the shepherds can attempt the same roll if they show Cassian the order from Vaelion Sul in Ammar’s dossier, which condemns everyone who has read his accounts.
+        </p>
 
-        <BookHeading>The letter in his pocket</BookHeading>
+        <BookHeading>The Letter</BookHeading>
         <p>
-          A player who wonders about Cassian’s hand can ask for a Perception roll, DC 13. On a success, their character spots the corner of a paper and a seal with three feathers.
+          A player who is curious about Cassian’s gesture can make a DC 13 Perception roll. On a success, their character notices a folded paper sticking out of the pocket and a seal with three feathers.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Steal the letter',
-              test: 'Pickpocket DC 14',
-              suite: 'The captain has to be within reach, bent over a pack for example. If they miss by 1 to 4, the paper tears, and the thief gets only the last sentence, the initials and the seal.',
-              rate: 'Cassian grabs their wrist. “Don’t read that,” he says under his breath, so that Tomas won’t hear.'
-            },
-            {
-              quoi: 'Turn Tomas or Linneve against him',
-              test: 'Speech DC 13',
-              suite: 'The chosen companion drops their weapon and walks away, even in the middle of a fight. If they are shown the whole letter, no roll is needed.',
-              rate: 'they hesitate for a round, then side with their captain, who heard everything.'
-            },
-            {
-              quoi: 'Read the letter out loud',
-              suite: 'The party needs the whole letter. Read the box, then play “Tomas learns the truth”. After that, none of the mercenaries will fight, and Cassian clears the way without asking for anything.'
-            }
-          ]}
-        />
-        <RuleBox title="Cassian’s letter" label="Read aloud">
+        <RuleBox title="Cassian’s Letter" label="Handout">
           <p>
             “Recover the tablet. Preserve the aetherium. Leave no witness able to speak. The sky does not wait for empires. V. S.”
           </p>
-        </RuleBox>
-        <p>
-          Slow down on the line about the sky. It is Vaelion Sul’s signature, and the players need to recognize it when he says it in scenario 9. If anyone asks about the initials, Cassian gives the archmage’s name at once. He has never met him.
-        </p>
-
-        <BookHeading>Tomas learns the truth</BookHeading>
-        <p>
-          Once the letter has been read, Tomas’s bow slowly lowers up on the ledge.
-        </p>
-        <p>
-          “Captain. What’s this about witnesses?”
-        </p>
-        <p>“I was going to tell you. After we got paid. I wasn’t going to do it, Tomas.”</p>
-        <p>“You told me to aim for the legs. I thought that was odd, and I didn’t ask. Six years I’ve been not asking.”</p>
-        <p>
-          “What about us?” says Linneve. “We’ve seen the ruin too. We’ve been sitting in front of it for hours. What’s he going to do with us, whoever signed that?”
-        </p>
-        <p>Cassian can’t find an answer and turns to the characters. Ask the players what they say.</p>
-      </BookSection>
-
-      <BookSection title="If there’s a fight in the narrows">
-        <p>
-          A drawn weapon, a lie found out or a final refusal starts the fight. “Shame,” says Cassian, and he draws his sword.
-        </p>
-        <p>
-          Ask right away who is carrying what: one character has the tablet, and another has the shard. The mercenaries go for the packs and try not to kill anyone. Linneve floods the narrows with smoke, Tomas swears at her and shoots at the legs of whoever has the tablet, and Cassian charges that same character through the smoke. If a carrier runs for it, Tomas shoots in earnest.
-        </p>
-        <RuleBox title="Fighting in the narrows" label="Rule">
           <p>
-            <strong>The smoke.</strong> Ranged attacks take -2 on both sides. The characters therefore dodge Tomas’s arrows on 11 instead of 13, and Linneve’s lightning on 12 instead of 14.
-          </p>
-          <p>
-            <strong>The narrow passage.</strong> There’s only room for two side by side.
-          </p>
-          <p>
-            <strong>The pack.</strong> A carrier hit by Cassian loses no Health, but must make an Athletics roll, DC 14, to hold on to their pack. If they miss by 1 to 4, they keep it and take the damage.
-          </p>
-          <p>
-            <strong>The retreat.</strong> As soon as he has even one pack, Cassian whistles and his whole crew runs for the mules. The party has one round left to stop him.
+            The last sentence before the initials is Vaelion Sul’s motto, which he will speak in scenario 9. Read it distinctly so that the players can recognize it. If asked about the initials, Cassian readily gives the name of the archmage, whom he has never met.
           </p>
         </RuleBox>
-        <Choix
-          options={[
-            {
-              quoi: 'Climb up to Tomas',
-              test: 'Athletics DC 12',
-              prix: '1 round',
-              suite: 'Fallen boulders make a kind of staircase, across from the scree slope. Tomas can’t fight up close. He throws down his bow and surrenders.',
-              rate: 'a rock tips over and the character slides all the way back down. They can try again next round.'
-            },
-            {
-              quoi: 'Push the boulder off the ledge',
-              suite: 'Once up there, a character can tip a big block into the narrows, one time only. Two mercenaries take 1d8 damage each.'
-            },
-            {
-              quoi: 'Call the shepherd in the wool cap',
-              suite: 'If he’s their friend, rocks come tumbling down the opposite wall and deal 1d8 damage to two mercenaries. Check off one of the times he can help.'
-            }
-          ]}
-        />
-
-        <BookHeading>Cassian lays down his sword</BookHeading>
         <p>
-          He stops at 11 Health, or as soon as both his companions are out of the fight. “All right. It’s over. Let me take my wounded and go, please.” His jacket, torn off in the scuffle, is lying on the stones with the letter in its pocket.
+          Stealing the letter requires a DC 14 Pickpocket roll and is possible only when Cassian is within arm’s reach, for example when he bends over a pack. If the roll misses by 1 to 4, the paper tears, and the thief gets only the last sentence, the initials, and the seal. On a failure, Cassian grabs the thief’s wrist and asks them, in a low voice so that Tomas will not hear, not to read this document.
         </p>
         <p>
-          How the players answer will decide which side he’s on in scenario 9.
+          The characters can turn Tomas or Linneve against their captain with a successful DC 13 Speech roll, even during a combat. The mercenary puts down their weapon and leaves. No roll is needed if the characters show them the complete letter. On a failure, the mercenary hesitates for one round, then sides with Cassian, who has heard everything.
         </p>
-        <Choix
-          titre="What to do with Cassian once he’s beaten"
-          options={[
-            {
-              quoi: 'Let him leave with his wounded',
-              suite: 'He nods his thanks and loads Tomas or Linneve onto a mule. He’ll stay away from the way station, since he has nothing left to deliver. The Thalmor will hunt him for sparing witnesses, and he’ll remember what the party did for him.'
-            },
-            {
-              quoi: 'Take his weapons and his mules',
-              suite: 'The party leaves with swords and pack animals. Cassian goes down on foot, with a wounded companion on his back. Nobody hires a mercenary without a weapon, and he’ll end up going back to the Thalmor. Write down that the party humiliated him.'
-            }
-          ]}
-        />
-        <Autrement titre="If Cassian is captured or killed">
-          <p>
-            He has the letter and the ring with the three feathers on him. With the ring, a character can pass for a Thalmor envoy in front of one of their spies, for the length of a conversation. As a prisoner, he begs them to let his companions go. Warn the players that the Thalmor are watching the city gates, and that a wanted prisoner will get them noticed. If they release him along the way, count him as spared.
-          </p>
-        </Autrement>
-
-        <BookHeading>Escaping down the scree slope</BookHeading>
         <p>
-          The characters can take the slope whenever they like, but point out the danger before anyone takes off. If Tomas is still on his ledge, he has time to shoot one arrow at each carrier, and this time he isn’t aiming for the legs. After that, everyone makes it to the bottom, even the survivor, carried on someone’s back, and the mercenaries give up the chase.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Race down the slope',
-              test: 'Athletics or Survival DC 12',
-              suite: 'Each character makes their own roll, at DC 14 if the angry shepherd is pelting them with rocks.',
-              rate: 'the player chooses between 1d6 damage and losing their pack, which snags on a rock where the mercenaries will go and pick it up.'
-            },
-            {
-              quoi: 'Follow Yara’s signals',
-              suite: 'From her hiding place at the top of the slope, she points out the solid stones. The whole party gets +2.'
-            }
-          ]}
-        />
-        <p>
-          Anything lost on the slope goes to the way station with Cassian. If Yara was a prisoner, she catches up with the party an hour later, rubbing her wrists.
-        </p>
-
-        <BookHeading>If the party loses the fight</BookHeading>
-        <p>
-          Cassian takes the tablet and the shard, has the wounded bandaged, then has everyone tied up. Before he leaves, he sticks a knife in the ground a few meters from the prisoners, and Tomas can’t believe his eyes.
-        </p>
-        <p>“You’re leaving them a knife?”</p>
-        <p>“It’s going to freeze tonight.”</p>
-        <p>“They know where we’re going, Captain. Two hours’ walk. They’ll come after us.”</p>
-        <p>“They might. Get the mules, Tomas.”</p>
-        <p>
-          Within ten minutes, the characters have crawled to the blade and cut their ropes. Now they can head for the way station.
+          If a character reads the complete letter aloud, Tomas lowers his bow and demands an explanation. Cassian admits that he did not intend to obey and that he was planning to bring it up after they were paid. Tomas now understands why he was told to aim for the legs. Linneve then points out that the mercenaries have seen the ruin too, and that whoever wrote the letter will count them as witnesses. Cassian does not know what to say and turns to the characters. Let the players step in. After this, none of the mercenaries are willing to fight, and the captain lets the party through without asking for anything.
         </p>
       </BookSection>
 
-      <BookSection title="A night at the way station">
+      <BookSection title="3. Combat in the Narrows">
         <p>
-          Play this part if Cassian got away with the tablet, the shard or a copy, and the players want them back. His mules are too fast for anyone to catch him on the road.
+          Combat breaks out if a character draws a weapon, if a deception is discovered, or if the party gives Cassian a final refusal. Immediately ask the players which characters are carrying the tablet and the shard. The two objects must have different carriers.
         </p>
         <p>
-          The way station is a big, lonely inn. An old, deaf night watchman keeps the fire going until morning for lost travelers. The entrance is on the south side and opens into the common room, which has a window onto the yard to the east. A stable is built against the common room, with an outside door to the north and a small inside door. The shepherd in the wool cap knows a shortcut that comes up behind it. If he guides the party, that counts as one of the times he helps and gives +2 on the roll to go in through the stable.
+          The mercenaries want to seize the packs and avoid killing. In the first round, Linneve fills the narrows with smoke. Tomas shoots at the legs of the character carrying the tablet, and Cassian charges that same character through the smoke. If a carrier tries to run away, Tomas stops holding back.
+        </p>
+        <RuleBox title="Fighting in the Narrows" label="Rule">
+          <p>
+            <strong>Smoke.</strong> All ranged attacks take a -2 penalty, on both sides. The DC to dodge Tomas’s arrows therefore drops from 13 to 11, and the DC to dodge Linneve’s lightning from 14 to 12.
+          </p>
+          <p>
+            <strong>Narrow passage.</strong> No more than two combatants can stand side by side.
+          </p>
+          <p>
+            <strong>Snatching a pack.</strong> When Cassian hits a carrier, he deals no damage. Instead, the character must succeed on a DC 14 Athletics roll to hold on to their pack. If the roll misses by 1 to 4, they keep it but take the damage from the attack.
+          </p>
+          <p>
+            <strong>Retreat.</strong> As soon as Cassian has a pack, he whistles and his troop runs for the mules. The party has one round to stop him.
+          </p>
+        </RuleBox>
+
+        <BookHeading>The Ledge</BookHeading>
+        <p>
+          Fallen rocks across from the scree provide a way up to Tomas. The climb takes 1 round and requires a DC 12 Athletics roll. On a failure, a stone tips over and the character slides back to the bottom, but they can try again in the next round. Tomas does not know how to fight in close combat and surrenders as soon as an opponent reaches him.
+        </p>
+        <p>
+          A character who has reached the ledge can push a large boulder into the narrows. This can be done only once and deals 1d8 damage to two mercenaries. If the shepherd in the wool cap is the party’s ally, the characters can also spend one of his offers of help to have him send stones down from the opposite wall, with the same effect.
+        </p>
+
+        <BookHeading>Cassian’s Surrender</BookHeading>
+        <p>
+          Cassian puts down his sword when his Health drops to 11 or when both of his companions are out of action. He asks for permission to take his wounded with him. His jacket was torn off during the fight and lies on the ground with the letter in its pocket. What the characters do with him determines which side he is on in scenario 9.
+        </p>
+        <p>
+          If they let him leave with his wounded, he thanks them and stays away from the way station, since he has nothing left to deliver. The Thalmor will hunt him for having spared witnesses, and he will remember the characters’ mercy. If they take his weapons and mules, the party can keep them, but Cassian leaves on foot, carrying a wounded companion. Nobody will hire an unarmed mercenary, and he will end up going back to work for the Thalmor. Note that the party humiliated him.
+        </p>
+        <p>
+          If he is captured or killed, the characters find the letter and the three-feather ring on him. The ring allows its wearer to pass for an envoy of the Thalmor with one of their spies, for the length of one conversation. As a prisoner, Cassian begs the party to free his companions. Warn the players that the Thalmor are watching the city gates and that a captive like this will draw attention to the characters. If they release him along the way, treat him as having been spared.
+        </p>
+        <p>
+          Cassian and his companions can play an important role in scenario 9. If the combat is turning into a massacre, have them retreat sooner.
+        </p>
+
+        <BookHeading>Escaping down the Scree</BookHeading>
+        <p>
+          The characters can escape down the scree at any time, before or during the combat. Tell them the risks beforehand. If Tomas is still on the ledge, he shoots one arrow at each carrier, and this time he makes no effort to spare his target.
+        </p>
+        <p>
+          Each character makes a DC 12 Athletics or Survival roll. The DC rises to 14 if a hostile shepherd is throwing stones at them. If Yara is hiding at the top of the slope, she points out the stable rocks and gives the whole party a +2 bonus. On a failure, the player chooses between taking 1d6 damage and losing their pack, which catches on a rock where the mercenaries retrieve it.
+        </p>
+        <p>
+          All the characters reach the valley, as does the survivor, whom one of them carries on their back, and the mercenaries give up the chase. Any lost objects go with Cassian to the way station at the pass (area 4). If Yara was a prisoner, she joins the party an hour later, free and unharmed.
+        </p>
+
+        <BookHeading>If the Characters Are Defeated</BookHeading>
+        <p>
+          If the characters are defeated, Cassian takes the tablet and the shard, has the wounded treated, and orders the party tied up. Before he leaves, he sticks a knife in the ground a few meters away from them, because the night will be freezing cold. Tomas protests that the prisoners know where they are going and will follow them. Cassian admits that they might, and sets off. The characters reach the knife and free themselves in ten minutes. They can then head for the way station at the pass.
+        </p>
+      </BookSection>
+
+      <BookSection title="4. The Way Station at the Pass">
+        <p>
+          Play this part if Cassian left with the tablet, the shard, or a copy, and if the characters decide to take them back. Thanks to his mules, he cannot be caught before he reaches the way station.
+        </p>
+        <p>
+          This large, isolated inn is two hours’ walk away. A deaf old watchman keeps the fire going all night for lost travelers. The main entrance, on the south side, opens into the common room, which has a window looking out on the yard to the east. The adjoining stable has an outside door to the north and a small door that connects to the common room.
+        </p>
+        <p>
+          The shepherd in the wool cap knows a shortcut to the back of the stable. If he takes the party there, this uses up one of his offers of help and gives a +2 bonus on the roll to go through the stable. When the characters reach the yard, read or paraphrase the following text.
         </p>
         <ALire>
           <p>
-            It’s late, and you can’t feel your fingers anymore. The way station is dark, except for one window that lights a square of frozen mud in the yard. In the stable, a mule stamps its foot.
+            Your fingers are numb with cold. The inn is dark, except for one window that throws its light onto the frozen mud. In the stable, a mule stamps its hoof.
           </p>
           <p>
-            Through the glass, at the back of the room, you can see Cassian sitting across from a very young High Elf, muddy to the knees. There’s a satchel on the table between them. The young elf writes, stops, blows on his ink and starts again. Near the entrance, two travelers are sitting up very straight behind two full beers. They’re wearing exactly the same boots.
+            At the back of the room, Cassian is sitting across from a very young High Elf in muddy boots, who is writing with great care. There is a satchel on the table. Near the entrance, two travelers sit with straight backs and have not touched their beer. They are wearing identical boots.
           </p>
         </ALire>
         <Plan id="act-ii/courtesy-of-steel" cle="relais" />
         <p>
-          The young elf is the courier. He got lost in the mountains and has only just arrived. This is his first serious job, and he’s so afraid of doing it wrong that he fusses over every line of his report. The two travelers are his soldiers, and the satchel holds what was taken from the party. From the window, the characters can hear everything.
+          The young elf is the Thalmor courier. He got lost in the mountains and has only just arrived. This is his first important assignment, and the fear of making a mistake has made him extremely fussy. The two travelers are soldiers charged with protecting him. The satchel contains whatever Cassian took from the party. If the characters do not have Cassian’s letter, it lies unfolded beside the satchel.
         </p>
-        <p>“And the witnesses? It says there mustn’t be any left. I have to put down that it’s been done.”</p>
-        <p>“Put down that I’d like to be paid,” says Cassian.</p>
         <p>
-          “Yes, of course. But if I leave a blank, they’ll ask me why. I’m the one who signs it, you see.”
-        </p>
-        <p>“Fine. Money first.”</p>
-        <p>
-          The witnesses are the characters, and Cassian is covering for them. Give the players time to work that out. His letter is lying open next to the satchel, if the party doesn’t already have it.
+          The conversation can be heard from the window. The courier has to record the death of the witnesses in his report and asks Cassian to confirm it. Cassian dodges the question and wants his money first. Give the players time to realize that these witnesses are their characters and that Cassian is protecting them.
         </p>
 
-        <BookHeading>Stealing the satchel</BookHeading>
-        <Choix
-          options={[
-            {
-              quoi: 'Go in through the stable',
-              test: 'Stealth DC 13',
-              suite: 'The thief makes their way between the sleeping mules to the small door, waits until the soldiers are looking elsewhere, reaches out and snatches the satchel along with the letter.',
-              rate: 'a mule starts braying, and the soldiers are on their feet before the thief gets to the table.'
-            },
-            {
-              quoi: 'Walk in like any other traveler',
-              test: 'Pickpocket DC 14',
-              suite: 'The watchman tips his chin toward the fire. The character goes over to warm up, brushes past the table on the way and walks out with the satchel and the letter under their cloak.',
-              rate: 'one of the soldiers puts a hand on their shoulder.'
-            },
-            {
-              quoi: 'Ask the shepherd in the wool cap for help',
-              suite: 'If he can still help them, he turns all the mules loose in the yard. The whole room rushes to the window, and the satchel disappears without a roll.'
-            }
-          ]}
-        />
+        <BookHeading>Stealing the Satchel</BookHeading>
         <p>
-          If they miss by 1 to 4, the theft works, but in full view of the soldiers. If it comes to a fight, the party faces only those two. The courier dives under the table. Cassian keeps his hands flat on the wood, because he has delivered the goods and doesn’t owe anyone anything. Upstairs, Tomas and Linneve open their door a crack, see their captain sitting still and shut it again.
+          A character can cross the stable without waking the mules, then reach the table through the small door with a successful DC 13 Stealth roll. On a failure, a mule starts to bray, and the soldiers are on their feet before the character gets to the satchel.
+        </p>
+        <p>
+          A character can also walk in through the main door, claiming to be a traveler. The watchman invites them to warm themselves by the fire, and a successful DC 14 Pickpocket roll allows them to grab the satchel as they pass the table. On a failure, a soldier stops them with a hand on their shoulder.
+        </p>
+        <p>
+          Finally, the characters can spend one of the shepherd’s offers of help to have him let the mules loose in the yard. Everyone inside rushes to the window, and the party takes the satchel without a roll. In all three cases, the thief also takes the letter if it is on the table.
+        </p>
+        <p>
+          If a roll to steal the satchel misses by 1 to 4, the character takes it in full view of the soldiers. If a combat breaks out, these two men are the only ones who fight the party. The courier hides under the table. Cassian has delivered his goods and does not get involved. Tomas and Linneve, who have rooms upstairs, open their door a crack, then close it again when they see that their captain is not moving.
         </p>
 
-        <BookHeading>Talking to Cassian in the yard</BookHeading>
+        <BookHeading>Talking to Cassian</BookHeading>
         <p>
-          The characters can also tap on the window. Cassian comes out alone. “You found the knife. Good,” he says, if he had tied them up. He’s had enough of the Thalmor, but he has two companions to feed and won’t walk away for nothing.
+          If a character taps quietly on the window, Cassian comes out to the yard alone. If he had the party tied up earlier, he is glad that the prisoners found the knife. He no longer wants to work for the Thalmor, but he has two companions to feed and asks for something in return for leaving.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Pay him to go away',
-              prix: '100 septims',
-              suite: 'He wakes Tomas and Linneve, tells the courier they’re going out for some air and disappears into the night. The young elf panics, and the party gets +2 on their next roll to take the satchel.'
-            },
-            {
-              quoi: 'Promise him a favor',
-              prix: 'A debt to Cassian',
-              suite: 'He leaves in the same way, with the same +2 for the party, but without a coin in his pocket. Write down the debt. He’ll call it in during scenario 9.'
-            }
-          ]}
-        />
+        <p>
+          He accepts 100 septims or the promise of a favor. In the second case, note that the party owes him a debt, which he will call in during scenario 9. Once the deal is made, he wakes Tomas and Linneve, gives the courier some excuse, and disappears with them. His departure throws the young elf into a panic, and the party has a +2 bonus on its next roll to take the satchel.
+        </p>
 
-        <BookHeading>If the satchel leaves with the courier</BookHeading>
+        <BookHeading>If the Courier Keeps the Satchel</BookHeading>
         <p>
-          In the morning, the courier meets up on the road with four soldiers and a convoy of crates, too well guarded to attack. If the characters follow him for a while, a cart driver tells them where he’s going: Anvil, an Imperial port very far to the south.
+          In the morning, the courier meets up on the road with four soldiers and a convoy of crates that is too well guarded to attack. If the characters follow him for a while, they learn from a cart driver that he is going to Anvil, a port of the Empire far to the south.
         </p>
         <p>
-          The reason is for you alone. Customs in Anvil seized an enormous aetherium stone from the Thalmor, and it’s now lost among hundreds of crates. Two pieces of aetherium vibrate when they’re brought close together, so the shard will be used to find it. The party will be able to take the shard back there, in scenario 9. The tablet is put on a ship to Alinor, the High Elves’ capital, and is gone for good.
+          The customs office in Anvil has seized an enormous aetherium stone that belongs to the Thalmor and is now lost among hundreds of crates. Two pieces of aetherium vibrate when they are brought close together, and the Thalmor plan to use the shard to locate it. Do not reveal this reason to the players. The party can recover the shard in Anvil, in scenario 9. The tablet is shipped to Alinor, the capital of the High Elves, and is lost for good.
+        </p>
+      </BookSection>
+
+      <BookSection title="5. Milestone Seven">
+        <p>
+          This scene takes place regardless of how the previous ones turned out. If the survivor is with the party, begin with his departure. His family is waiting for him in front of a sheepfold at the bottom of the pass. He turns to the character who carried him and promises the party a place at their table.
+        </p>
+        <p>
+          The following evening, the characters reach Milestone Seven, the old stone that marks the beginning of the road to the ruin. Their contact from scenario 4 is waiting for them there. This is the archivist <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> near Wayrest, or the merchant <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> near Sentinel. If this contact was arrested, the bookseller <Pnj slug="bookseller-nahla-bint-sahir">Nahla bint-Sahir</Pnj> is there instead.
+        </p>
+        <ALire>
+          <p>
+            The smell of soup drifts over the road. Near the old milestone, a fire is burning beside a small cart. A figure stands up, holds a lantern to each of your faces in turn, and lets out a long sigh. There are bread and blankets ready for everyone.
+          </p>
+          <p>
+            In the clear sky, Masser is rising behind the mountain. The moon is so large that you can make out dark patches on its surface, and its red light falls on the milestone and the valley.
+          </p>
+        </ALire>
+        <p>
+          The text below uses Celinne as an example. All three contacts provide the same information, but Celinne speaks slowly and precisely, Salim ladles out the soup while pacing around the fire, and Nahla talks very fast. The contact explains that they worked out how long the journey would take in order to meet the party here, because the Thalmor are watching the city gates.
+        </p>
+
+        <BookHeading>The Engineers’ Journal</BookHeading>
+        <p>
+          Ask the players to describe their expedition and show what they found. Celinne examines the journal and translates three sentences. The departure must take place when the two moons are one. The small crystal is the key to an old machine located “up there,” meaning on Masser. Finally, a much larger crystal, called the heart, is needed to lift the hull of the ship.
+        </p>
+        <p>
+          Let the players draw their own conclusions, then make sure that they have understood the following points.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li>The Dwemer wanted to reach Masser, and the Thalmor have the same goal.</li>
+          <li>The shard opens a machine on that moon, about which the journal says nothing more.</li>
+          <li>No ship can take off without an enormous aetherium stone. Celinne does not know where to find one.</li>
+          <li>The machine that the Thalmor are assembling near Alinor is a separate matter.</li>
+        </ul>
+
+        <BookHeading>Celinne’s Proposal</BookHeading>
+        <p>
+          Celinne wants the characters to reach the moon before the Thalmor, but she is ashamed to ask it of them. She remarks that she can still write letters to denounce the machine at Alinor, but that nobody on Masser will receive her mail. Let one of the players come up with the idea of the voyage.
+        </p>
+        <p>
+          To build a ship, she recommends going to the Imperial City, home to two schools of mages, the Synod and the College of Whispers, as well as to the representatives of the Empire. If a player points out that the Empire imprisoned Ammar al-Rihad, the bookkeeper from scenario 1, she replies that Ammar was alone and had only three sheets of paper, while the characters have a book that every scholar will want to study. She advises them to listen to the offers, to feel free to refuse them, and to sign nothing on the first day.
+        </p>
+        <p>
+          If the party has the order to imprison Ammar found in scenario 1, remind the players that the man who signed it, the powerful Councilor Daro, lives in the capital. Then ask them if their characters agree to go, and which of them will carry the plans.
+        </p>
+        <p>
+          If the characters went to the ruin without going back through the city and had hidden Ammar’s dossier with Salim, the merchant or Nahla returns it to them. The contact also tells them that the forger Riven Sloane came by to collect what he was owed. He wanted a name, got it somewhere else, and considers their debt settled.
+        </p>
+
+        <BookHeading>Lost Items and Missing Information</BookHeading>
+        <p>
+          Celinne helps the party make up for its losses. If the tablet is gone, she points out that the journal describes the same ship and will be enough to obtain an audience, and that the route can be looked for in the imperial archives. If the Thalmor have a copy of the route, she warns the characters that time is running short. If the shard was lost, she suggests that they question the customs officers of the Imperial City, because a stone that sings does not go unnoticed in a port.
+        </p>
+        <p>
+          If nobody has read Cassian’s letter, the contact shows the party a similar order that the Thalmor sent them, closed with the three-feather seal. Read the end of it, “The sky does not wait for empires. V. S.,” and give the name of Archmage Vaelion Sul. The players must know this phrase before Act III.
+        </p>
+
+        <BookHeading>The Legend of Lorkhan</BookHeading>
+        <p>
+          Later that evening, Celinne gazes at Masser and tells a legend she heard from her grandmother. The god Lorkhan had the idea of the world, and he persuaded the other gods to help him create it. It cost them almost all their power. When they realized that they would never get it back, they killed him, and his body broke in two in the sky. The two halves are Masser and Secunda, the small white moon. Humans thank Lorkhan for giving them the world, but the High Elves have never forgiven him.
         </p>
       </BookSection>
 
       <Adversaires
         liste={[
-          { nom: 'Cassian Vel', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Two attacks per round. He goes for the carrier’s pack and pulls out at 11 Health.' },
-          { nom: 'Linneve', sante: 12, garde: 13, attaque: 14, degats: '1d10', note: 'Smoke in the first round, then lightning. She surrenders in close combat.' },
-          { nom: 'Tomas Rell', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'On the ledge, he has +2 Guard against ranged attacks.' },
-          { nom: 'Hired hand', nombre: '0 to 2, depending on Head Start', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Runs away at half Health.' },
+          { nom: 'Cassian Vel', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Two attacks per round. Goes for the carrier’s pack and surrenders at 11 Health.' },
+          { nom: 'Linneve', sante: 12, garde: 13, attaque: 14, degats: '1d10', note: 'Creates smoke in the first round, then casts lightning. Surrenders in close combat.' },
+          { nom: 'Tomas Rell', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Has +2 Guard against ranged attacks while on the ledge. Surrenders in close combat.' },
+          { nom: 'Hired hand', nombre: '0 to 2, depending on Head Start', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Flees at half Health.' },
           { nom: 'Thalmor soldier', nombre: '2, at the way station', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Refuses to negotiate.' }
         ]}
       />
 
-      <BookSection title="An evening by the fire">
+      <BookSection title="Conclusion">
         <p>
-          Play this last scene whatever happened before. If the survivor is with the party, start with his goodbyes, at the bottom of the pass. His family is waiting for him outside a sheepfold. He stops and turns to the character who carried him.
+          Celinne will return to the city in the morning with some merchants. She leaves the party the cart, the blankets, and some provisions, and promises to write to both schools of mages to announce its arrival. The imperial palace will intercept these letters, and the whole city will be expecting the characters in scenario 8. Do not reveal this to the players.
         </p>
         <p>
-          “Where I’m from, we keep a place at the table for people who’ve come back from a long way off. There’s a lot of you. We’ll squeeze in.”
-        </p>
-        <p>
-          The next evening, the party is back at Milestone Seven, the old stone where the path to the ruin began. Their contact from scenario 4 has a fire going there. On the Wayrest side, that’s the archivist <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>, and on the Sentinel side, the merchant <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>. If this contact was arrested, the bookseller <Pnj slug="bookseller-nahla-bint-sahir">Nahla bint-Sahir</Pnj> has come instead.
-        </p>
-        <ALire>
-          <p>
-            You smell the soup before you see the fire. A small cart has pulled up at the side of the road, next to the old milestone. Someone gets up, holds a lantern to your faces, one after another, and lets out a long sigh. There’s bread wrapped in a cloth, and blankets for everyone.
-          </p>
-          <p>
-            It’s a clear night. Masser is rising over the mountain, so big and so red that you can make out dark patches on its surface. Its light falls on the milestone and on the valley road.
-          </p>
-        </ALire>
-        <p>
-          The lines below are written for Celinne, who is slow and precise. Salim says them while filling bowls and pacing around the fire, and Nahla says them twice as fast.
-        </p>
-        <p>
-          “The Thalmor are watching the city gates. I counted how many days you’d be walking, and I thought it best to stop you here. Eat first.”
+          Yara tells the characters about the east road, which goes around the city, and estimates that the journey will take three weeks, or a little less if there is no snow. If she is not there, Celinne provides this information. Finally, ask each player what their character looks at last before falling asleep. Scenario 8 begins on the bridge to the Imperial City.
         </p>
 
-        <BookHeading>Three sentences from the journal</BookHeading>
+        <BookHeading>Ending the Campaign Here</BookHeading>
         <p>
-          Ask the players to empty their packs in front of her and tell her everything. Meanwhile, Celinne follows the lines of the journal with her finger, then translates three of them.
+          The end of Act II can also serve as the conclusion of the campaign. In that case, the characters entrust the plans to their contact, who sees to it that they are hidden. The Thalmor are no longer the only ones who know the secret of the Dwemer, and the story ends around the fire.
         </p>
         <p>
-          “Departure when the two moons are one. The small crystal is the key to the old machine, up there. To lift the hull, a much larger stone is needed, the heart.” She looks up. “Up there means Masser. I read it three times.”
-        </p>
-        <p>
-          Let the players draw the conclusions, and fill in the gaps if you need to. The Dwemer wanted to go to the moon, and so do the Thalmor. The shard opens a machine there, and the journal says nothing more about it. No ship will take off without an enormous aetherium stone, and Celinne doesn’t know where to find one. Finally, the Thalmor are assembling another machine near Alinor, and that’s a separate matter.
+          Play area 5 up to the legend of Lorkhan, leaving out Celinne’s proposal and the preparations for the journey. Then replace the last question with this one: where will each character be the next time Masser is full? The players’ answers serve as an epilogue, and the table of consequences is no longer needed.
         </p>
 
-        <BookHeading>Celinne doesn’t dare ask them</BookHeading>
+        <BookHeading>Advancement</BookHeading>
         <p>
-          She would like them to get to the moon before the Thalmor, and she’s ashamed of having thought of it. She keeps circling the subject until a player says it for her.
-        </p>
-        <p>
-          “The machine in Alinor, I can still write letters to expose it. But up there? Who would you like me to write to?”
-        </p>
-        <p>
-          If they ask how to build a ship, she has already thought about it. “In the Imperial City. There are two schools of mages, the Synod and the College of Whispers. And there’s the Empire.”
-        </p>
-        <p>
-          Someone is bound to grumble when she names the Empire. The Empire locked up Ammar al-Rihad, the bookkeeper from scenario 1, when he came to warn it about the Thalmor’s secret purchases. Wait for a player to object before you answer.
-        </p>
-        <p>
-          “I know what they did to Ammar. He came alone, with three sheets of paper. You have a metal book that every scholar will want to touch. Listen to what they offer you. You’ll be allowed to say no. And don’t sign anything on the first day.”
-        </p>
-        <p>
-          If the party took the order to lock Ammar up, signed by Councilor Daro, in scenario 1, now is the time to bring it out again. Daro is a powerful man, and he lives in the capital. Then ask the players whether they’re going, and who will carry the plans.
-        </p>
-        <Autrement titre="If the party went to the ruin without going back through the city">
-          <p>
-            Ammar’s dossier, if it was hidden at Salim’s, turns up here under the merchant’s jacket or in Nahla’s basket. The forger Riven Sloane has also been to the city to collect what he was owed. He needed a name, he got it somewhere else, and the characters’ debt is cleared.
-          </p>
-        </Autrement>
-
-        <BookHeading>If the party has lost something</BookHeading>
-        <p>
-          <strong>The tablet.</strong> “You have the journal, and it’s the same ship. They’ll listen to you. For the route, you’ll have to dig through the Empire’s archives.”
-        </p>
-        <p>
-          <strong>The route, copied by the Thalmor.</strong> “Then you don’t have time for more soup.” She fills the bowls anyway.
-        </p>
-        <p>
-          <strong>The shard.</strong> “Ask the customs officers in the City. In a port, people notice a stone that sings.”
-        </p>
-        <p>
-          <strong>Nobody has read Cassian’s letter.</strong> Celinne pulls from her sleeve an order she received from the Thalmor, with the three feathers on the seal. Salim and Nahla have one like it. Read the end out loud, “The sky does not wait for empires. V. S.”, and give the name of Archmage Vaelion Sul. The players need to know this sentence before Act III.
+          Each character gains +1 in a skill they used during this scenario, and an additional +1 for completing Act II.
         </p>
 
-        <BookHeading>The god who fell from the sky</BookHeading>
+        <BookHeading>Consequences</BookHeading>
         <p>
-          When the conversation dies down, Celinne looks at Masser and tells the story her grandmother used to tell her at night.
-        </p>
-        <p>
-          “In the beginning, a god had the idea of the world. His name was Lorkhan, and he talked the other gods into helping him. It took nearly all the strength they had. When they realized they would never get it back, they killed him, and his body broke in two in the sky.” She points to Masser, then to Secunda, the small white moon. “There he is. Men thank him for the world. The High Elves still haven’t forgiven him.”
-        </p>
-        <p>
-          She puts another branch on the fire. “Then my grandmother would say good night. I’ve never slept well.”
-        </p>
-
-        <BookHeading>Setting out for the capital</BookHeading>
-        <p>
-          Celinne will go home in the morning with some merchants, and she gives the party the cart, the blankets and some provisions. She’ll also write to both schools of mages to announce their visit. Don’t tell the players that the palace will open those letters, and that the whole City will be expecting them in scenario 8.
-        </p>
-        <p>
-          Yara tightens a strap and points to the east road, which goes around the city. “Three weeks. A little less if it doesn’t snow.” If she isn’t here, Celinne says it.
-        </p>
-        <p>
-          To finish, ask each player what their character looks at last before falling asleep. Scenario 8 will begin on the bridge to the Imperial City.
-        </p>
-        <p>
-          Your campaign can also end here: the characters entrust the plans to their contact, who hides them, and the Thalmor are no longer the only ones who know. In that case, ask each player instead where their character will be the next time Masser is full.
-        </p>
-      </BookSection>
-
-      <BookSection title="What to write down for later">
-        <p>
-          Each character gains +1 in a skill they used tonight, and another +1 for the end of Act II. Then check the lines that are true at your table.
+          Write down the events that took place during the game. The following table shows how they affect the rest of the campaign.
         </p>
         <Bilan
           lignes={[
-            { fait: 'The party kept the tablet and the shard.', change: 'They have the route to the moon and the key to the machine. In the Imperial City, they get +2 to win over anyone interested in these objects.', quand: 'Scenario 8' },
-            { fait: 'The Thalmor have the tablet, or a copy with the route.', change: 'Vaelion Sul knows where to land on Masser, and once there, he will act first. Don’t count this line if the party took the satchel back at the way station.', quand: 'Scenario 14' },
-            { fait: 'The tablet is lost.', change: 'The journal will open the same doors in the Imperial City. However, the roll to check the route to Masser goes from DC 14 to DC 16.', quand: 'Scenarios 8 and 10' },
-            { fait: 'The shard left with the convoy.', change: 'The party can take it back in Anvil, which is also where the big stone that can lift a ship is being held.', quand: 'Scenario 9' },
-            { fait: 'The party has the letter signed V. S., whole or torn.', change: 'It proves that the Thalmor have witnesses killed. It gives +2 with Serena, a Legate in the Imperial army, and with Silene, a spy for the College of Whispers.', quand: 'Scenario 8' },
-            { fait: 'Cassian and the party parted on good terms, after a deal, a conversation or a defeat without humiliation.', change: 'The courier reported him, or the Thalmor guessed, and he is now wanted for sparing witnesses. In Anvil, he’ll ask for shelter for his surviving companions. If he gets it, he’ll fight alongside the party. Any debt owed to him is settled this way.', quand: 'Scenario 9' },
-            { fait: 'The party took the weapons and mules of a beaten Cassian, or killed one of his companions who was surrendering.', change: 'Cassian has gone back to the Thalmor, under threat of the rope. In Anvil, he’ll command the thieves after the big stone.', quand: 'Scenario 9' },
-            { fait: 'Cassian is dead, he lost both his companions, the party never met him, or they parted as enemies without having humiliated him.', change: 'He won’t be seen again. In Anvil, the thieves will answer to Syllandil, the Thalmor inquisitor from the meeting in scenario 4, or to another officer.', quand: 'Scenario 9' },
-            { fait: 'The party told the shepherd in the wool cap the truth.', change: 'Nobody at the pass will say they came through. The promise made to the shepherds’ leader, if there was one, has been kept.' },
-            { fait: 'The survivor made it home alive.', change: 'The pass stays open to the party, free of charge and for good. The story will also move Councilor Daro, with +2 to reach an agreement with him.', quand: 'Scenario 8' },
-            { fait: 'The party lied to the shepherd in the wool cap, or a shepherd died at the pass because of them.', change: 'The shepherds will go down and fetch their dead themselves, and the pass is now closed to the party.' }
+            { fait: 'The party kept the tablet and the shard.', change: 'It has the route to Masser and the key to the machine. These objects give a +2 bonus to convince those who covet them in the Imperial City.', quand: 'Scenario 8' },
+            { fait: 'The Thalmor have the tablet, or a copy that includes the route.', change: 'Vaelion Sul knows the landing point on Masser and will act first there. Ignore this line if the party recovered the satchel at the way station.', quand: 'Scenario 14' },
+            { fait: 'The tablet is lost.', change: 'The journal wins the party the same support in the Imperial City, but the DC of the roll to verify the route to Masser rises from 14 to 16.', quand: 'Scenarios 8 and 10' },
+            { fait: 'The shard left with the convoy.', change: 'The party can recover it in Anvil, where the large stone capable of lifting a ship is also located.', quand: 'Scenario 9' },
+            { fait: 'The party has the letter signed V. S., whole or torn.', change: 'It proves that the Thalmor have witnesses murdered. It gives a +2 bonus with Serena, a Legate in the Imperial army, and with Silene, a spy for the College of Whispers.', quand: 'Scenario 8' },
+            { fait: 'Cassian and the party parted on good terms, after a deal, a discussion, or a defeat without humiliation.', change: 'The Thalmor learn that he spared witnesses and hunt him. In Anvil, he asks for shelter for his surviving companions and fights alongside the party if he gets it. This help also settles any debt.', quand: 'Scenario 9' },
+            { fait: 'The party took the weapons and mules of the defeated Cassian, or killed one of his companions who was surrendering.', change: 'Cassian goes back to work for the Thalmor, who threaten him with the noose. In Anvil, he leads the thieves who are after the large stone.', quand: 'Scenario 9' },
+            { fait: 'Cassian is dead, lost both of his companions, never met the party, or left it as an enemy without being humiliated.', change: 'He does not appear again. In Anvil, the thieves take their orders from Syllandil, the Thalmor inquisitor who was at the meeting in scenario 4, or from another officer.', quand: 'Scenario 9' },
+            { fait: 'The party told the shepherd in the wool cap the truth.', change: 'The people of the pass keep quiet about its visit. If the characters made a promise to the shepherds’ leader, it is kept.' },
+            { fait: 'The survivor made it home alive.', change: 'The pass is open to the party permanently and free of charge. This story also moves Councilor Daro and gives a +2 bonus to reach an agreement with him.', quand: 'Scenario 8' },
+            { fait: 'The party lied to the shepherd in the wool cap, or a shepherd died at the pass because of the characters.', change: 'The shepherds go and get their dead themselves, and from now on they bar the party from the pass.' }
           ]}
         />
-        <RuleBox title="Keep Cassian alive if you can" label="Advice">
-          <p>
-            Friend or enemy, he comes back in Anvil, and the players will be glad to see him again. If the fight is turning into a massacre, have him retreat sooner.
-          </p>
-        </RuleBox>
       </BookSection>
     </ScenarioPage>
   )

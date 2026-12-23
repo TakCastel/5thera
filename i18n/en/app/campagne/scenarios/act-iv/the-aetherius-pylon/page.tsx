@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Adversaires } from '@/components/Adversaires'
 import { ALire } from '@/components/ALire'
-import { Autrement } from '@/components/Autrement'
 import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
-import { Choix } from '@/components/Choix'
 import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
@@ -16,722 +15,534 @@ export const metadata: Metadata = { title: 'The Light of the Pylon' }
 export default function Page() {
   return (
     <ScenarioPage id="act-iv/the-aetherius-pylon">
-      <BookSection title="In short">
+      <BookSection title="Introduction">
         <p>
-          The great battle of the campaign is fought tonight, at the bottom of a shaft, on the moon. Far below, a metal giant called the Numidium is crossing the Empire, crushing the cities in its path, and no army can beat it. Only one very old machine can, the Aetherius Pylon, which has been asleep for centuries under the ash of Masser, the great red moon.
+          This scenario contains the final battle of the campaign. The characters descend to the bottom of a shaft sunk into Masser, the great red moon, to awaken the Aetherius Pylon. This ancient machine is the only power capable of stopping the Numidium, the metal giant that is crossing the Empire and leveling the cities in its path.
         </p>
         <p>
-          Your players built a flying ship to come and wake it. They have just opened the shaft that leads down to it, and they have its key, a small blue crystal they found in scenario 6, which the whole campaign calls “the shard.”
+          The party holds the key to the Pylon, the blue crystal found in scenario 6 and known as <strong>the shard</strong>. To awaken the machine, the characters must complete six steps, represented by six boxes to fill in. Their enemy catches up with them while they work, and they must then divide their efforts between operating the machine and defending whoever is operating it. Victory depends on the six boxes. The party can win without killing its adversary.
+        </p>
+
+        <BookHeading>Background</BookHeading>
+        <p>
+          The Numidium was rebuilt by the archmage <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, a High Elf who once taught magic in Alinor, the capital of the High Elves. Some sixty years ago, during the war against the Empire, the army demanded his best students. He drew up the list of sixty names himself, and only four of them came back. Ever since, he has been searching for a world in which that war never took place. He has found it in a history where Tiber Septim, the founder of the current Empire, never came to power.
         </p>
         <p>
-          Their enemy is close behind. The archmage <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, a High Elf, rebuilt the giant, and he needs the Pylon to give the world a different history. Since he doesn’t have the key, he will first try to talk your players into leaving it to him. If they refuse, he will fight.
+          The Khajiit, the cat-folk, claim that the moons hold the world in place, and they are right. Several histories of the world could exist at once, and the moons bind it to a single one. The Numidium weakens that bond with every step. The Pylon controls the moons: once awake, it tightens the bond and brings the giant to a halt. It also allows its user to choose the history to which the world is bound, which is why Vaelion covets it. Since he does not have the shard, he first tries to persuade the characters to give it to him.
         </p>
         <p>
-          The party can win without killing him. They have to carry out six steps on the machine, and each one fills a box on a sheet of paper. At the sixth, the giant stops. So every round, the table will decide who works and who protects them.
-        </p>
-        <p>
-          Time is short, because only the light of the red moon can still bring the giant to a halt, and tomorrow is the new moon. After that, nothing will keep it from walking.
+          For now, the light of Masser is enough to hold the giant back. The new moon falls tomorrow, and after that nothing will hinder the Numidium’s advance. The Pylon must be awakened tonight.
         </p>
       </BookSection>
 
-      <BookSection title="What to prepare before the session">
+      <BookSection title="Running the Adventure">
         <p>
-          The party reaches the Pylon before Vaelion and can work for a few rounds with no enemy around. As in combat, each player has one action per round. Work out this lead from your notes on scenarios 11 to 13. Also copy the bonuses your players have earned onto slips of paper, using the list further down, and hand them out at the start of the session.
+          Gather your notes from scenarios 10 through 13. They determine the party’s lead over Vaelion, which allies are present, and what bonuses the characters have available. Also note the Hull of the Hope of Cyrodiil, the party’s flying ship, and each character’s <strong>anchor</strong>, the place or person they looked for during the takeoff in scenario 12. If you are missing an anchor, ask the player what makes their character want to go home.
         </p>
-        <RuleBox title="How many rounds before Vaelion arrives" label="Rule">
+
+        <RuleBox title="The Party’s Lead" label="Rule">
           <p>
-            The party has <strong>1 round</strong> of lead, adjusted as follows.
+            The characters reach the Pylon chamber before Vaelion and have a few rounds to work without opposition. As in combat, each character has one move and one action per round. The party has a lead of <strong>1 round</strong>, modified as follows.
           </p>
           <ul className="mb-4 list-disc space-y-2 pl-6">
-            <li><strong>+1</strong> if they went down as soon as the shaft was open, without sleeping, lingering in the observatory or going back to the ship;</li>
-            <li><strong>+1</strong> if they lined up the rings on the shaft door. They were able to close it again, and Vaelion has to force it;</li>
-            <li><strong>+1</strong> if they blocked the shaft with the cables brought from scenario 11, which requires having captured the saboteur Lucan;</li>
-            <li><strong>-1</strong> if the demon’s mark has been glowing on one of the ship’s doors since scenario 12. Its light guided Vaelion.</li>
+            <li><strong>+1</strong> if the party went down as soon as the shaft was open, without sleeping, lingering in the observatory, or returning to the ship.</li>
+            <li><strong>+1</strong> if the party aligned the rings on the shaft door. The characters were able to close it behind them, and Vaelion has to force it.</li>
+            <li><strong>+1</strong> if the party barred the shaft with the cables taken in scenario 11, which requires the saboteur Lucan to have been captured.</li>
+            <li><strong>-1</strong> if the demon’s mark from scenario 12 still glows on one of the ship’s doors. Its light guided Vaelion.</li>
           </ul>
           <p>
-            At 0, Vaelion walks in right after you describe the chamber.
+            If the lead is 0, Vaelion arrives as soon as you have described the chamber (area 2).
+          </p>
+        </RuleBox>
+        <RuleBox title="Bonuses Already Earned" label="Rule">
+          <p>
+            Write each of these bonuses on a slip of paper and hand it to the appropriate player at the start of the session. Each slip can be used only once. A single roll can benefit from no more than one +2 bonus and one reroll, not counting Help from a companion.
+          </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li><strong>+2 to tune the shard,</strong> for the character chosen at the observatory’s instrument in scenario 13.</li>
+            <li><strong>+2 to one Composure roll,</strong> for the character who told the truth to the ghost in the library in scenario 11, if they have not used it yet.</li>
+            <li><strong>One reroll of a Composure roll,</strong> if Jazhira’s ghost taught the party her gesture against fear in scenario 13.</li>
+            <li><strong>A second reroll of a Composure roll,</strong> if the party saved Livia, the Imperial courier, in scenario 10.</li>
+          </ul>
+        </RuleBox>
+        <RuleBox title="Successes and Failures" label="Rule">
+          <p>
+            In this scenario, a roll is a failure only if it falls short of the DC by 5 points or more. If it falls short by 1 to 4 points, the action succeeds with a minor complication. Attacks and Defense rolls follow the usual rule and fail if they fall short by even 1 point. Other exceptions are noted in the text. See <Link href="/regles">the rules</Link> for details.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Down the shaft">
+      <BookSection title="1. The Shaft">
+        <p>
+          The scenario begins at the edge of the shaft, beneath the observatory. Read or paraphrase the following text.
+        </p>
         <ALire>
           <p>
-            You are standing at the edge of the shaft, below the old observatory. Cold air rises out of it and blows in your faces. It is a round hole, as wide as a farmyard, and you can’t see the bottom. There are no stairs. Three stone landings jut out of the wall, one below the other, and between them, four stone blades longer than a wagon stick out of the sides. At the very bottom, a pale light comes and goes.
+            Icy air rises from a circular shaft wide enough to hold a house. No stairs lead down. Three stone landings are set one below another along the wall, separated by four immense stone blades that jut from the sides. Far below, at the very bottom, a pale glow slowly swells and fades.
           </p>
         </ALire>
         <Plan id="act-iv/the-aetherius-pylon" cle="puits" />
         <p>
-          The air in the shaft is good to breathe, so the players can put their magic lantern away. The shaft is forty meters deep, but things fall very slowly on the moon, and all the characters have to do is jump from one landing to the next.
+          The air in the shaft is breathable, and the characters no longer need their magic lantern. The bottom is forty meters down, but things fall very slowly on the moon, and the characters can simply jump from one landing to the next.
+        </p>
+
+        <BookHeading>The Blades</BookHeading>
+        <p>
+          The blades are a trap meant for thieves, controlled by a stone wheel on the first landing. They are spinning if the alarm was raised in scenario 13, during the fight against the two dead guards in the corridor. Otherwise they are motionless, and the descent requires no roll.
         </p>
         <p>
-          The blades are a trap for thieves, controlled by a stone wheel on the first landing. If the party fought the two dead soldiers in the corridor, in scenario 13, the alarm has sounded and the blades are spinning. Otherwise they are still, and everyone gets down without a roll. A player may want to set them going against Vaelion, and the third option is there for that.
+          To get past the spinning blades, each character makes a DC 14 Athletics roll. On a failure, the character is struck in midair, takes 1d10 damage, and tumbles the rest of the way down. The mechanism can also be stopped by working the wheel, which requires a DC 15 Lockpicking roll. On a failure, the wheel spins back and hits the character for 1d6 damage, and the blades keep turning. Once stopped, they let everyone through, including Vaelion.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Jump between the blades',
-              test: 'Athletics DC 14',
-              suite: 'The character waits for the blade to go by and jumps right behind it. Everyone makes their own roll. The blades keep spinning, and Vaelion will lose a guard to them.',
-              rate: 'the blade catches the character in midair. They take 1d10 damage and roll the rest of the way down.'
-            },
-            {
-              quoi: 'Stop the blades with the wheel',
-              test: 'Lockpicking DC 15',
-              suite: 'The blades slow down, then lock in place. The way is clear in both directions.',
-              rate: 'the wheel spins back and hits the character in the ribs. They take 1d6 damage, and the blades are still turning.'
-            },
-            {
-              quoi: 'Set the blades spinning behind you',
-              test: 'Athletics DC 14 for the last one down',
-              suite: 'One character holds the wheel back while the others go down, then lets go and jumps after them. Vaelion will lose a guard to the blades. Remind the players that there is no other way out.',
-              rate: 'the last one down is hit by a blade and takes 1d10 damage, but they make it to the bottom and the trap works.'
-            }
-          ]}
-        />
         <p>
-          The third landing leads to an archway with these words carved into it: “Here, what you say is heard.” Explain this to the players, because they will use it against Vaelion. In the Pylon chamber, every lie makes the light grow pale, in plain sight of everyone.
+          The party can also turn the trap against its pursuers. One character holds the wheel while the others descend, then releases it and jumps last, with a DC 14 Athletics roll. On a failure, the character takes 1d10 damage but still reaches the bottom, and the trap works. Remind the players that the shaft is the only way out. If the blades are spinning when Vaelion comes through, they kill one of his guards.
+        </p>
+
+        <BookHeading>The Arch</BookHeading>
+        <p>
+          The last landing opens onto an arch carved with these words: “Here, what you say is heard.” Explain to the players what this means. In the Pylon chamber, the light grows pale at every lie, and everyone present can see it.
         </p>
       </BookSection>
 
-      <BookSection title="The Pylon chamber">
+      <BookSection title="2. The Pylon Chamber">
         <ALire>
           <p>
-            Your footsteps echo in an immense chamber. In the middle, a column of crystal and metal rises until the dark swallows it. Three stone rings float around it at shoulder height. Golden beams shoot out from it, and on the walls, carved moons light up one after another.
+            The arch opens onto a chamber so tall that its ceiling is lost in darkness. At its center rises a column of crystal and metal, encircled by three stone rings that float at shoulder height. Six golden beams shoot out from it. Along the walls, carved moons light up one after another.
           </p>
           <p>
-            At the foot of the column, the tiny skeleton of a Khajiit woman sits in a stone seat, a blue shawl around her shoulders. Little lines are scratched all around her, in groups of seven.
+            A stone seat stands at the foot of the column. In it sits the skeleton of a Khajiit woman, hardly bigger than a child’s, wrapped in a blue shawl. All around her, the stone is covered with small scratches, in groups of seven.
           </p>
           <p>
-            The column begins to hum. A white glow passes over your faces, and in the noise, you hear a song.
+            A hum fills the chamber, and a white glow brushes your faces. Little by little, the sound becomes a song.
           </p>
         </ALire>
         <p>
-          Ask each player in turn what song their character hears. The machine plays each of them a tune from home, and the table will work that out by comparing answers. Then show the map, because this is where the battle will take place.
+          Ask each player what song their character hears. The Pylon plays everyone a tune from their homeland, which the players discover when they compare their answers.
         </p>
         <Plan id="act-iv/the-aetherius-pylon" cle="salle" />
         <p>
-          The column is the Pylon. The chamber is thirty meters wide, and the archway, to the south, is the only way out. Describe these four things to the players.
+          The chamber is thirty meters wide, and the arch on the south side is the only exit. Point out the following features to the players, as they will matter during the battle.
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
-          <li>
-            <strong>The three rings</strong> can be pushed with a shoulder. Each one has to stop facing its own moon, carved on the wall.
-          </li>
-          <li>
-            <strong>The notch,</strong> on the east side of the column, is the size of a thumb and holds the shard. Whoever tunes it is working out in the open.
-          </li>
-          <li>
-            <strong>The six beams</strong> burn. You can duck under them without a roll, but anyone pushed into one takes 1d10 damage, whatever armor they wear.
-          </li>
-          <li>
-            <strong>The seat</strong> is no use tonight, but the whole end of the campaign will turn on it.
-          </li>
+          <li><strong>The rings.</strong> Each of the three rings can be pushed with a shoulder and must be stopped in front of the carved moon that matches it.</li>
+          <li><strong>The notch.</strong> Cut into the east side of the column and no wider than a thumb, it holds the shard. A character working at the notch has no cover.</li>
+          <li><strong>The six beams.</strong> Each one comes from a glass lens fixed to the column. A character can duck under a beam without a roll, but a creature pushed into one takes 1d10 damage, which armor does not reduce.</li>
+          <li><strong>The seat.</strong> It plays no part in this scenario but is central to the next one.</li>
         </ul>
+
+        <BookHeading>The Keeper</BookHeading>
         <p>
-          The dead woman is Jazhira, a pilot. She was a Khajiit, one of the cat-folk. She spent her life in this seat to keep the machine awake, scratching one line a day. If the players talked to her ghost in the observatory, they will recognize the shawl, and one of them may have brought the blanket she told them to take. If that character wants to lay it over her knees, let them, and don’t count it as an action.
+          The skeleton is that of Jazhira, a Khajiit pilot who spent her life in this seat keeping the machine awake. She carved one scratch per day. Characters who met her ghost in the observatory recognize her shawl. If one of them brought the blanket she advised them to take, they can lay it across her knees without spending an action.
+        </p>
+
+        <BookHeading>Awakening the Pylon</BookHeading>
+        <p>
+          Draw six boxes on a sheet of paper in the center of the table, two for each of the three steps: the rings, the shard, and the mind. Then explain the following rule to the players.
+        </p>
+        <RuleBox title="The Six Boxes" label="Rule">
+          <p>
+            The Pylon awakens when all six boxes are filled. Attempting a step costs an action, and each success fills one box. The two ring boxes and the two shard boxes can be filled in any order. The two mind boxes become available only when those first four are full.
+          </p>
+          <div className="table-wrap">
+            <table className="stat-table">
+              <thead>
+                <tr>
+                  <th>Step</th>
+                  <th>Boxes</th>
+                  <th>Roll</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Push a ring</td><td>2</td><td>Athletics or Lockpicking DC 15</td></tr>
+                <tr><td>Tune the shard</td><td>2</td><td>Alteration or Lore (sky or Dwemer) DC 15</td></tr>
+                <tr><td>The mind</td><td>2</td><td>Composure DC 15</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            <strong>One box per round.</strong> Several characters can attempt a step in the same round, but only one success counts. Boxes granted by an ally or an item are in addition to this one and are filled immediately.
+          </p>
+          <p>
+            <strong>Result of the roll.</strong> If the roll falls short by 1 to 4 points, the step succeeds, but the character loses 1d6 Health or an item. If it falls short by 5 points or more, the box stays empty and the character suffers the effect described for that step. A box that has been filled is never lost.
+          </p>
+          <p>
+            <strong>The song of the Pylon.</strong> When the fourth box is filled, the column begins to sing, and the sound carries all the way to the surface. If Vaelion has not arrived yet, he sweeps aside every obstacle and enters at once, even if the party had rounds of lead remaining.
+          </p>
+        </RuleBox>
+        <p>
+          <strong>Push a ring.</strong> The ring turns with a rumble and locks in front of its moon. On a failure, it swings back sharply and throws the character into a beam for 1d10 damage. A companion standing beside the character can catch them and prevent this damage, provided that companion has not yet used their move for the round.
+        </p>
+        <p>
+          <strong>Tune the shard.</strong> The character turns the crystal in the notch, the way one tunes a lute, until the column’s note changes. On a failure, the crystal shoots out of the notch and floats through the chamber. The next creature to act, friend or foe, can use its move to grab it. Taking it back from a guard requires a Melee Combat, Athletics, or Pickpocket roll against the guard’s Guard.
+        </p>
+        <p>
+          <strong>The mind.</strong> The character places a hand on the column and thinks of the world they want to keep. The player describes a detail of Nirn, the characters’ world, that was seen during the campaign, and the Pylon binds the world to that history. On a failure, two versions of the memory overlap, and the character can no longer tell which one is real. They take a -2 penalty on all rolls until a companion shouts the name of their anchor to them, which does not cost an action.
+        </p>
+
+        <BookHeading>The Allies</BookHeading>
+        <p>
+          The allies the party brought along in scenario 13 are present in the chamber. Each of them helps once, before or during the battle, when a player asks. This help does not cost an action. The rest of the time, the allies stay under cover, and the enemies do not attack them.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li><strong><Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>,</strong> a mage and an expert on blue crystals, fills one shard box.</li>
+          <li><strong><Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>,</strong> the craftsman who built the ship, fills one ring box.</li>
+          <li><strong><Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>,</strong> an envoy of the Dark Elves and a seasoned warrior, holds off one guard until the end of the fight.</li>
+          <li><strong><Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>,</strong> the old scholar behind the voyage, has stayed on the ship and speaks through the shard. His advice grants a +2 bonus to one Composure roll.</li>
+          <li><strong><Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>,</strong> a spy, watches the walls. She steps in when the portal opens (area 4).</li>
+        </ul>
+
+        <BookHeading>The Rounds of Lead</BookHeading>
+        <p>
+          Play out the party’s lead round by round. The characters attempt steps, help each other for a +2 bonus, or take up positions for the battle. At the end of each round, fill in the box that was earned, then signal the enemy’s approach. At first, stones roll at the top of the shaft. Later, elven voices call to each other from one landing to the next.
+        </p>
+        <p>
+          If the party left the shard on the ship, it loses 1 round of lead waiting for it. Corvus, a young mage from the crew, brings it down in its casket. If he died in scenario 13, his fellow student Aude brings it instead.
         </p>
       </BookSection>
 
-      <BookSection title="How to wake the Pylon">
+      <BookSection title="3. Vaelion’s Offer">
         <p>
-          The Khajiit say that the moons hold the world in place, and they are right. Without them, the world would have several histories at once. They tie it to a single one, the way a rope ties a boat to a dock. The giant moves by rocking the boat. The Pylon controls the moons: once it is awake, it pulls the rope tight, and the giant is stuck.
-        </p>
-        <p>
-          Draw six boxes on a sheet of paper in the middle of the table, then explain the rule.
-        </p>
-        <RuleBox title="The six boxes to fill" label="Rule">
-          <p>
-            <strong>Three steps, twice each.</strong> The party has to push the rings, tune the shard, then think of the real world. This last step is called “the mind.”
-          </p>
-          <p>
-            <strong>The order.</strong> Rings and shard can be done in any order. The mind has to wait until all four of their boxes are full.
-          </p>
-          <p>
-            <strong>The price.</strong> A step costs an action. You work or you attack, so you have to choose.
-          </p>
-          <p>
-            <strong>Only one box per round.</strong> Several characters can try, but only one success counts. Boxes filled by allies come on top of that, and you fill them in immediately.
-          </p>
-          <p>
-            <strong>On a miss by 1 to 4 points,</strong> the step still succeeds, but the character loses 1d6 Health or an item.
-          </p>
-          <p>
-            <strong>On a miss by 5 points or more,</strong> the box stays empty, and you apply the “On a failure” line for that step. A box that is already full is never lost.
-          </p>
-          <p>
-            <strong>At the fourth box, the Pylon sings,</strong> and it can be heard all the way to the surface. If Vaelion isn’t there yet, he blasts through every obstacle and comes in at once, even if there were rounds of lead left.
-          </p>
-        </RuleBox>
-        <Choix
-          titre="The three steps"
-          options={[
-            {
-              quoi: 'Push a ring',
-              test: 'Athletics or Lockpicking DC 15',
-              suite: 'The ring grinds around and locks in place facing its moon.',
-              rate: 'the ring swings back and throws the character into a beam, for 1d10 damage. A companion standing next to them can catch them, if they still have their move this round.'
-            },
-            {
-              quoi: 'Tune the shard',
-              test: 'Alteration or Lore (sky or Dwemer) DC 15',
-              suite: 'The character turns the crystal gently, like the peg of a lute, and the column changes its note.',
-              rate: 'the crystal pops out of the notch and floats across the chamber. The first to act, friend or foe, grabs it with their move. Tearing it away from a guard takes a Melee Combat, Athletics or Pickpocket roll against his Guard.'
-            },
-            {
-              quoi: 'Think of the real world (the mind)',
-              test: 'Composure DC 15',
-              suite: 'The character lays a hand on the column, and their player describes a detail of Nirn, their world, something seen during the campaign. The Pylon ties the rope to that history.',
-              rate: 'the character sees two versions of their memory and can’t tell which is the real one. They have -2 on all their rolls until a companion shouts the name of their anchor to them, which costs no action.'
-            }
-          ]}
-        />
-        <p>
-          A character’s anchor is the place or person they looked for as the ship took off, in scenario 12. If you are missing one, ask the player what makes their character want to go home.
-        </p>
-
-        <BookHeading>Help from allies and bonuses already earned</BookHeading>
-        <p>
-          The allies chosen in scenario 13 are in the chamber. Each one helps the party once, before or during the battle, as soon as a player asks, and it costs no action. The rest of the time they stay under cover, and the enemy ignores them.
-        </p>
-        <RuleBox title="What each ally can do" label="Rule">
-          <p>
-            <strong><Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>,</strong> a mage and an expert on the blue crystals, fills one shard box.
-          </p>
-          <p>
-            <strong><Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>,</strong> the craftsman who built the ship, fills one ring box.
-          </p>
-          <p>
-            <strong><Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>,</strong> the Dark Elf envoy and a good fighter, keeps one guard busy until the end of the fight.
-          </p>
-          <p>
-            <strong><Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>,</strong> the old scholar, speaks through the shard from the ship. His advice gives +2 to one Composure roll.
-          </p>
-          <p>
-            <strong><Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>,</strong> the spy, is watching the walls. Her turn will come with the portal.
-          </p>
-        </RuleBox>
-        <RuleBox title="The slips to hand out" label="Your notes">
-          <ul className="mb-4 list-disc space-y-2 pl-6">
-            <li><strong>+2 to tune the shard,</strong> for the character chosen at the observatory’s instrument, in scenario 13.</li>
-            <li><strong>+2 to one Composure roll,</strong> for the character who told the truth to the ghost in the library, in scenario 11, if they haven’t spent it.</li>
-            <li><strong>One Composure reroll,</strong> if Jazhira showed the party her trick against fear.</li>
-            <li><strong>Another Composure reroll,</strong> if the party saved Livia, the Imperial courier, in scenario 10.</li>
-          </ul>
-          <p>
-            Each slip is used once, then the player gives it back to you. A single roll can take at most one +2 and one reroll, not counting Help from a companion.
-          </p>
-        </RuleBox>
-
-        <BookHeading>The first rounds, with no enemy</BookHeading>
-        <p>
-          Play out the party’s lead round by round. The characters push, tune, help each other for +2 or pick their positions for the battle. At the end of the round, fill in the box they earned, then let them hear the enemy. First, stones roll at the top of the shaft. The next round, Elven voices call to each other on the landings.
-        </p>
-        <Autrement titre="If the shard was left on the ship">
-          <p>
-            Corvus, one of the ship’s young mages, comes running with it, hugging the casket to his chest. If he died in scenario 13, his friend Aude takes his place. The wait has cost one round of lead.
-          </p>
-        </Autrement>
-      </BookSection>
-
-      <BookSection title="Vaelion Sul arrives and wants to talk">
-        <p>
-          Vaelion taught magic in Alinor, the capital of the High Elves. During the war against the Empire, some sixty years ago, the army asked for his best students. He drew up the list himself, sixty names, and four students came home. Ever since, he has been looking for a world where that war never happened, and he has found the one where Tiber Septim, the founder of the present Empire, never took power.
-        </p>
-        <p>
-          Your players read his name the night they escaped and heard his voice above the harbor at Anvil. Tonight they see his face. When their lead runs out, read this text.
+          Vaelion enters when the party’s lead runs out or when the fourth box is filled. The characters read his name on the night of their escape and heard his voice above the harbor at Anvil, but they have never seen him before.
         </p>
         <ALire>
           <p>
-            Footsteps come down the shaft. A very tall High Elf stoops to pass under the archway. He is old and thin, his white hair is tied at the nape of his neck, and the hem of his ivory robe is gray with ash. His guards come in behind him and take up positions in front of the exit.
+            Footsteps draw closer in the shaft. An aged High Elf appears beneath the arch, so tall that he has to bow his head. He is thin, his white hair is tied at the nape of his neck, and ash has blackened the hem of his ivory robe. Guards follow him in and spread out in front of the exit.
           </p>
           <p>
-            He hasn’t looked at you yet. He raises his head toward the column, searching for where it ends, and puts a hand on the wall to steady himself. Then he sees your blue crystal, and he signals to his guards not to move.
+            At first he looks only at the column, following it from its base to the point where it vanishes into the dark, one hand resting on the wall. Then his gaze moves down to the blue crystal. With a gesture, he halts his guards.
           </p>
         </ALire>
         <p>
-          “Eleven years I have been studying this place. I imagined it smaller.” The players recognize the voice from Anvil. “I had people looking everywhere for that crystal, and here you are, bringing it to me. Let us talk a little, shall we? Before anyone does something foolish.”
-        </p>
-        <p>
-          He is sincere, and exhausted from carrying his ship by magic alone. He also has good reason to chat: the rings and the shard have to be set before the mind, so the party is doing his work for him. The last step, though, he is keeping for himself, since the hand laid on the column chooses the history of the world. If a character tries it, he attacks.
+          Vaelion has studied this place for eleven years and has had people searching everywhere for the shard. He thanks the characters for bringing it to him and suggests that they talk. His offer is sincere, and he is exhausted from keeping his ship aloft by his magic alone. The conversation also serves his interests. The rings and the shard have to be set before the mind, so the party is doing part of his work for him. He reserves the last step for himself, however, since it decides the history of the world, and he attacks anyone who places a hand on the column.
         </p>
 
-        <BookHeading>The guards who came with him</BookHeading>
+        <BookHeading>The Escort</BookHeading>
         <p>
-          His three guards are former students who came back from the war. The fourth survivor stayed aboard, where he is keeping their ship in the air. If the blades were spinning, they killed one of the guards, and Vaelion has blood on his sleeve. “Her name was Nirya,” he says. “She had come home from the war.”
+          Three guards accompany the archmage. They are former students who came back from the war. The fourth survivor has remained aboard their ship, the Sunbird, to keep it in the air. If the blades in the shaft were spinning, they killed a guard named Nirya, and there is blood on Vaelion’s sleeve. He tells the characters her name and adds that she had survived the war.
         </p>
         <p>
-          If <Pnj slug="justiciar-larethil">Justiciar Larethil</Pnj> walked free at the end of scenario 11, she takes the place of one guard, who is waiting at the ship. She led the attack on the prison in scenario 1. She adjusts her gloves as she looks at the characters, and the players recognize her by that gesture.
+          If <Pnj slug="justiciar-larethil">Justiciar Larethil</Pnj>, who commanded the assault on Fort Breakstone in scenario 1, was free at the end of scenario 11, she replaces one of the guards, who waits on the ship. The characters recognize her by the way she adjusts her gloves as she studies them.
         </p>
 
-        <BookHeading>How Vaelion answers the players</BookHeading>
+        <BookHeading>The Discussion</BookHeading>
         <p>
-          Play this conversation without dice. Vaelion listens to each argument the way he used to listen to his students. He answers frankly, and he tells them what he is after from the start.
-        </p>
-        <p>
-          “I want a world where Tiber Septim dies unknown. No Empire, therefore no war. My students are at home tonight, and perhaps your own dead are too.”
+          The discussion is played without rolls, except for those given below. Vaelion states his goal from the outset: a world where Tiber Septim dies unknown, where the Empire does not exist, and where the war never broke out. His students would be alive there, and perhaps the dead whom the characters mourn would be too. He listens to every argument with a teacher’s attention and answers it frankly.
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
-          <li>
-            <strong>What about the cities you crushed?</strong> “Yes. Villages too, a great many. When I am done, they will be standing, and no one in them will ever have heard of me.”
-          </li>
-          <li>
-            <strong>Why not an Empire at peace?</strong> “Tiber Septim took Alinor in less than an hour, with this same giant. I no longer trust his heirs.”
-          </li>
-          <li>
-            <strong>What gives you the right?</strong> “You have lost someone too. If you could see them again tonight, whose permission would you ask?”
-          </li>
-          <li>
-            <strong>And the people who will never be born?</strong> Without the Empire, millions of parents would never have met, and he knows it. “They will not suffer. They will never have existed.”
-          </li>
-          <li>
-            <strong>And your sixty students, will they be born?</strong> He opens his mouth and finds nothing to say. For eleven years of study, he has avoided this question. “I don’t know,” he answers at last. The light doesn’t grow pale, and his guards turn to look at him.
-          </li>
+          <li><strong>The destroyed cities.</strong> He admits that he had them crushed, along with many villages. He maintains that all of them will be intact in the new world, where no one will ever have heard of him.</li>
+          <li><strong>An Empire at peace.</strong> He does not believe in it. Tiber Septim took Alinor in less than an hour with this same giant, and Vaelion refuses to trust his heirs.</li>
+          <li><strong>The right to decide for everyone.</strong> He asks the characters whose permission they would seek if they could see someone they have lost again tonight.</li>
+          <li><strong>The people who will never be born.</strong> He knows that without the Empire, millions of parents would never meet. He replies that these people will not suffer, since they will never have existed.</li>
+          <li><strong>The birth of his sixty students.</strong> He has avoided this question for eleven years. At first he finds nothing to say, then admits that he does not know whether his students will be born. The light stays bright, and his guards look at him.</li>
         </ul>
         <p>
-          At the table, take a quarter of an hour if you like. In the chamber, only one round goes by, including Vaelion’s offer and Larethil’s doubts. One character talks, and all the others have their action.
+          However long it lasts at the table, this entire scene, including the offer and Larethil’s doubts described below, takes up only one round. One character leads the conversation while each of the others has their action. They can continue setting the rings and the shard under the usual rules. Vaelion notices and lets them proceed. If the Pylon begins to sing, he smiles and finishes his sentence.
         </p>
-        <Choix
-          titre="While Vaelion is talking"
-          options={[
-            {
-              quoi: 'Keep working on the machine',
-              suite: 'The rings and the shard are played as before. Vaelion sees it perfectly well and lets it happen. If the Pylon starts to sing, he smiles and finishes his sentence.'
-            },
-            {
-              quoi: 'Keep him talking',
-              test: 'Speech DC 16',
-              suite: 'The party gains one more round. The character has +2 if they brought up the people who will never be born, or if they make a serious threat to break the shard. If they are bluffing, the light grows pale and they don’t get the bonus.',
-              rate: 'Vaelion runs out of patience, and the fight starts at the end of the round.'
-            },
-            {
-              quoi: 'Lay a hand on the column',
-              suite: 'Vaelion stops in the middle of a word and attacks. The fight starts.'
-            },
-            {
-              quoi: 'Attack first',
-              suite: 'Vaelion was expecting it, so nobody is surprised. The fight starts, and the party loses this round of undisturbed work.'
-            }
-          ]}
-        />
+        <p>
+          The character who is speaking can prolong the discussion by succeeding on a DC 16 Speech roll, which gives the party one additional round. They gain a +2 bonus if they raised the subject of the people who will never be born, or if they seriously threaten to break the shard. If they are bluffing, the light grows pale and the bonus is lost. On a failure, Vaelion loses patience and combat begins at the end of the round.
+        </p>
+        <p>
+          If a character places a hand on the column, Vaelion breaks off and combat begins immediately. It also begins if the party attacks first. Vaelion was expecting this: no one is surprised, and the characters lose that round of work.
+        </p>
 
-        <BookHeading>Vaelion offers a character another life</BookHeading>
+        <BookHeading>Another Life</BookHeading>
         <p>
-          Vaelion knows that ideas won’t be enough, and he looks around for the person with the most to get back. Use the character who had a vision in the greenhouse, in scenario 13, and describe the house in their player’s own words. If nobody had one, choose a character whose past the table knows well, and imagine their life without the prison.
+          Vaelion then turns to the character who has the most to regain. Choose the one who had a vision in the greenhouse in scenario 13, and describe the home in the player’s own words. If no one had a vision, pick a character whose past is well established and imagine their life without prison.
         </p>
         <p>
-          The white glow settles on the character’s face. An image appears above the rings, and the whole chamber sees their house, the table laid and their family around it. They are sitting there too, a little older.
+          The white glow settles on that character’s face, and an image visible to everyone forms above the rings. It shows their home, a table set for a meal, and their family gathered around them, with the character a little older than they are now. Vaelion explains that in that world, no one ever came to arrest them. “Give me the key and step back. You will sleep in your own home tonight.”
         </p>
         <p>
-          “In my world, no one ever came to arrest you,” Vaelion tells them. “You are having dinner, it is dark out, and my name means nothing to you. Give me the key, step aside, and you go home tonight.”
+          Point out to the players that the light stays bright, which means Vaelion is telling the truth. If the character asks whether they will be born in a world without the Empire, the archmage shows them the place they occupy at the table. Only the player concerned responds to this offer. Write down their answer word for word, as you will read it back to them at the end of the campaign.
         </p>
         <p>
-          Tell the players that the light stays bright: he isn’t lying. If the character asks whether they will be born without the Empire, Vaelion shows them their place at the table. Then wait for that player’s answer, and nobody else’s. Write it down word for word, because you will read it back to them at the end of the campaign.
+          If the character is tempted, let the party debate the matter without rolls. Vaelion needs the chamber to be empty, and a single refusal is enough to start the fight. The tempted character then chooses a side or stays out of it.
         </p>
-        <Autrement titre="If this character is tempted to accept">
-          <p>
-            Put the dice away and let the table argue it out. One refusal is enough for the fight to happen, because Vaelion needs the chamber empty. The tempted player then picks a side, or stays out of it.
-          </p>
-        </Autrement>
-        <Autrement titre="If the whole party accepts">
-          <p>
-            Tell the players that this answer ends the campaign, and ask one last time whether everyone agrees. If they do, Vaelion lays his hand on the column. The characters wake up at home, in a world without an Empire where they never met. Only one of them remembers the others. The table chooses which one, that player describes their first morning, and you stop there, without playing scenario 15.
-          </p>
-        </Autrement>
+        <p>
+          If everyone accepts, warn the players that this decision ends the campaign and ask them to confirm it. If they do, Vaelion places his hand on the column. Each character wakes up at home, in a world without the Empire where the party never existed. Only one of them remembers the others. The players decide together which one, and that character’s player describes their first morning. The campaign ends there, and scenario 15 is not played.
+        </p>
 
-        <BookHeading>Larethil begins to have doubts</BookHeading>
+        <BookHeading>Larethil’s Doubts</BookHeading>
         <p>
-          Larethil has to be present for this scene. She owes Vaelion her career, and she followed him here without admitting that she is afraid. The Empire had already existed for a long time when she was born, and she doesn’t know whether a world without it would have a place for her.
+          If Larethil is present, the characters can turn her away from her master. She owes her career to Vaelion and has followed him without confessing her fear to him. The Empire existed long before she was born, and she does not know whether a world without it would have a place for her or for her two sisters, who live in Alinor on her pay.
         </p>
         <p>
-          She won’t be the one to bring it up. If a player raises the subject, her fingers stop on her glove and she looks at her master. “Will I be there?”
+          She does not bring up the subject herself. If a character mentions it, she asks Vaelion whether she will exist in his world. He assures her that she will, and the light grows pale throughout the chamber. She then asks him about her sisters, and he says nothing.
         </p>
         <p>
-          “Of course,” says Vaelion, and the light grows pale all through the chamber.
+          From that point on, a character can persuade her to leave by spending an action and succeeding on a DC 15 Speech roll. She sheathes her sword and climbs back up to the observatory without looking at the archmage. On a failure, she stays out of loyalty and is the first to strike when combat begins. This roll can still be attempted during the battle.
         </p>
-        <p>
-          “And my sisters?” She has two in Alinor, who live on her pay. He says nothing more, and it is up to the players to talk to her.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Persuade Larethil to leave',
-              test: 'Speech DC 15',
-              prix: 'one action',
-              suite: 'She sheathes her sword and climbs back up to the observatory without a glance at Vaelion. This roll can still be attempted during the fight.',
-              rate: 'she owes this man everything, and she stays. She will be the first to strike.'
-            }
-          ]}
-        />
 
-        <BookHeading>Vaelion stops talking and attacks</BookHeading>
+        <BookHeading>The End of the Discussion</BookHeading>
         <p>
-          The conversation ends when Vaelion understands that they are not going to let him have the column. “A pity. I would have liked to have you in my class. Step away from that machine.” He gives everyone time to back off. Then he raises his hand, and his guards advance.
+          Vaelion ends the conversation when he realizes that the party will not surrender the column to him. He expresses his regret, asks the characters to move away from the machine, and gives them time to step back. He then raises his hand, and his guards advance.
         </p>
       </BookSection>
 
-      <BookSection title="The battle around the Pylon">
+      <BookSection title="4. The Battle of the Pylon">
         <p>
-          Start by reminding the players of their goal: to fill the last boxes while protecting whoever is working. Let them divide up the jobs, then put everyone in position.
+          Remind the players that their goal is to fill the remaining boxes while protecting those who are working. Place the characters where they were at the end of the discussion. Vaelion and his guards start at the arch.
         </p>
         <Plan id="act-iv/the-aetherius-pylon" cle="bataille" />
-        <RuleBox title="How a round works" label="Rule">
+        <RuleBox title="Sequence of a Round" label="Rule">
           <p>
-            Put a die next to the sheet with the six boxes to count the rounds. The enemy starts from the archway.
+            At the start of combat, each player makes a DC 12 Perception roll as usual. Characters who succeed are fast and act before the enemies. The others are slow and act after them. This order holds for the entire fight. Keep track of the rounds with a die placed near the sheet with the six boxes. Each round has five stages.
+          </p>
+          <ol className="mb-4 list-decimal space-y-2 pl-6">
+            <li><strong>Announcement.</strong> You announce the number of the round and what the enemies visibly intend to do.</li>
+            <li><strong>Fast characters.</strong> Each one has a move and an action. If a step succeeds, place a token next to its box.</li>
+            <li><strong>Enemies.</strong> Vaelion acts first, followed by his guards. The events of the round, if any, occur as indicated in the “Battle Events” table.</li>
+            <li><strong>Slow characters.</strong> They take their turns and can also earn the token.</li>
+            <li><strong>End of the round.</strong> If the token is still in place, the box is filled. The sixth box ends the combat.</li>
+          </ol>
+        </RuleBox>
+        <RuleBox title="Protecting Those Who Work" label="Rule">
+          <p>
+            A character who is wounded after succeeding on a step may lose their hold on the machine before the end of the round. They make a DC 13 Athletics roll, which fails if it falls short by even 1 point. On a failure, remove the token. A character reduced to 0 Health lets go of the machine with no roll.
           </p>
           <p>
-            Each player makes a Perception roll, DC 12, as in any combat. Players who succeed are fast and act before the enemy. The others are slow and act after them, until the end of the fight.
-          </p>
-          <p>
-            <strong>1. You announce</strong> the round and what the enemy is visibly about to do.
-          </p>
-          <p>
-            <strong>2. The fast players act.</strong> Each has one move and one action. A successful step on the machine puts a token next to its box.
-          </p>
-          <p>
-            <strong>3. The enemy acts,</strong> Vaelion first, then his guards. In the second round, a portal opens right afterward. In the fourth, the enemy ship fires.
-          </p>
-          <p>
-            <strong>4. The slow players act.</strong> They can earn a token too.
-          </p>
-          <p>
-            <strong>5. A token still in place</strong> becomes a full box. The sixth ends the fight.
+            A companion standing beside that character can cover them once per round without spending an action. The companion makes the Defense roll in their place and, on a failure, takes the damage instead.
           </p>
         </RuleBox>
-        <RuleBox title="Two things to check before the first round" label="Your notes">
+        <RuleBox title="Battle Events" label="Rule">
+          <div className="table-wrap">
+            <table className="stat-table">
+              <thead>
+                <tr>
+                  <th>Round</th>
+                  <th>Event</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>2</td><td>A portal opens immediately after the enemies’ attacks.</td></tr>
+                <tr><td>4</td><td>Irius asks for a decision at the start of the round. The Sunbird fires after the enemies’ attacks.</td></tr>
+                <tr><td>6</td><td>A second shot is fired under the same conditions, two rounds after the first, if the Thalmor obtained ward glass in scenario 11.</td></tr>
+              </tbody>
+            </table>
+          </div>
           <p>
-            <strong>Did Vaelion know where to land?</strong> He did if the party opened the buried door with the shard in scenario 13, because the light could be seen from far away. He also did if the Thalmor, his faction, stole or copied the tablet from the Hollow Brass, where the route is engraved. In that case, he and his guards act before all the players in the first round.
+            <strong>Short battle.</strong> If the first four boxes are already full when combat begins, the portal opens in round 1 and the first shot is fired in round 2.
           </p>
           <p>
-            <strong>Are the first four boxes already full?</strong> The fight will be short. Open the portal in the very first round and have the ship fire in the second.
+            <strong>Prepared enemies.</strong> Vaelion and his guards act before all the characters in the first round if he knew where to land. He knew if the party used the shard to open the buried door in scenario 13, because the light could be seen from very far away. He also knew if the Thalmor, Vaelion’s faction, stole or copied the tablet from the Hollow Brass, on which the route is engraved.
           </p>
         </RuleBox>
-        <RuleBox title="Protecting whoever is working" label="Rule">
+        <p>
+          A slow character can work in safety, since the enemies have already acted by the time their turn comes. This is a legitimate tactic. To keep the choice difficult, give slow characters other emergencies to deal with, such as the portal, which opens just before their turn, or a fallen companion.
+        </p>
+
+        <RuleBox title="A Round of Battle" label="Example">
           <p>
-            <strong>A hit can make you let go of the machine.</strong> A character who is hurt while working makes an Athletics roll, DC 13. If they miss by even one point, they let go, and you take the token away. At 0 Health, they let go without a roll.
+            Three boxes are full, and the fourth is a shard box. Nadia plays Iszara, a warrior with a shield, and Chloe plays Oriane, a mage without armor. Both are fast. Bastien plays the archer Dro’zhan, who is slow. Their ally Vedran is holding off one of the three guards.
           </p>
           <p>
-            <strong>A companion can cover them.</strong> If they are standing right next to the worker, they make the Defense roll in their place, once per round and without spending an action. On a failure, they take the hit themselves.
+            <strong>Announcement.</strong> The GM announces round 1. Vaelion is looking at the notch, and two guards are running toward the machine.
+          </p>
+          <p>
+            <strong>Fast characters.</strong> Oriane tunes the shard. Chloe rolls a 5 and adds 8, for a total of 13 against a DC of 15. She is 2 points short: the step succeeds, Oriane loses 3 Health, and the GM places a token. Iszara moves beside her and attacks a guard. Her result of 19 beats his Guard of 12, and she deals 6 damage.
+          </p>
+          <p>
+            <strong>Enemies.</strong> Vaelion casts his first lightning bolt at Oriane. Iszara covers her and gets an 18 on Defense against an Attack of 16, which deflects the bolt. The second one hits Dro’zhan, who loses 5 Health. A guard then strikes Oriane and deals 4 damage. Iszara has already covered her this round and cannot do so again. Chloe therefore makes a DC 13 Athletics roll and gets a 14, so Oriane keeps hold of the crystal.
+          </p>
+          <p>
+            <strong>Slow characters.</strong> Dro’zhan shoots at the wounded guard. He gets a 20 against a Guard of 12 and deals 7 damage, which takes the guard out of the fight.
+          </p>
+          <p>
+            <strong>End of the round.</strong> The token is still in place. The fourth box is filled, the Pylon begins to sing, and the mind boxes become available.
           </p>
         </RuleBox>
+
+        <BookHeading>Vaelion’s Tactics</BookHeading>
         <p>
-          Slow players work in safety, since the enemy has already struck. A clever table will notice, and good for them. Give the slow ones reasons to act elsewhere: the portal opens just before their turn, and a friend on the ground is waiting for someone to pick them up.
+          Vaelion wants to drive the characters away from the column. Changing the history of the world takes time and quiet, so he has to clear the chamber before he can place his hand on it. His guards will finish the settings if necessary. He stays near the arch and casts two lightning bolts per round, at any distance, against two different targets. The first is aimed at the character who is working or, if there is none, at the last one to have touched the machine. He is always careful not to hit the column.
         </p>
 
-        <BookHeading>An example of a round in play</BookHeading>
+        <BookHeading>The Guards’ Tactics</BookHeading>
         <p>
-          The table already has three full boxes, and the fourth needs a success on the shard. Nadia plays Iszara, a warrior with a shield, and Chloe plays Oriane, a mage with no armor. Both are fast. Bastien, who plays the archer Dro’zhan, is slow. Vedran, their ally, is holding off one of the three guards.
+          The guards fight bravely in spite of their fear, because Vaelion has promised them the return of their comrades. Each round, one of them rushes toward the machine while the others attack those defending it. Larethil takes on the most dangerous opponent.
         </p>
         <p>
-          “Round 1,” says the GM. “Vaelion is staring at the notch, and two guards are charging you.” Oriane tunes the shard. Chloe rolls a 5, adds 8 and gets 13 against a DC of 15. She is 2 points short, so the step succeeds, at the cost of 3 Health. The GM puts down a token.
-        </p>
-        <p>
-          Iszara moves right up next to Oriane and attacks a guard. With 19 against his Guard of 12, she takes 6 Health off him.
-        </p>
-        <p>
-          The enemy acts. Vaelion’s first lightning bolt goes for Oriane, because of the crystal. “I’m getting in front of her!” shouts Nadia. Her Defense of 18 beats the Attack of 16, and the shield turns the bolt aside. The second one hits Dro’zhan, who loses 5 points.
-        </p>
-        <p>
-          Then a guard wounds Oriane for 4 points. Iszara has already covered her once and can’t do anything more for her. So Chloe rolls Athletics against 13, gets 14, and Oriane keeps her fingers on the crystal.
-        </p>
-        <p>
-          Bastien goes last. He gets 20 against 12, and his arrow takes 7 points off the wounded guard, who falls. The token is still there, the fourth box is full, and the column begins to sing. “Only two more,” says the GM. “Who’s putting a hand on it?”
+          Sewn into each guard’s sleeve is a piece of cloth showing part of the steps, so that the guards can finish the work if the archmage dies. Larethil does not have one. When the first guard falls, his sleeve tears and reveals the cloth covered in symbols. Reading a piece costs an action and immediately fills one ring or shard box, in addition to the one earned that round. If those four boxes are full, the cloth grants a +2 bonus to the next mind roll. Each piece can be used only once.
         </p>
 
-        <BookHeading>How to play Vaelion</BookHeading>
+        <BookHeading>Using the Beams</BookHeading>
         <p>
-          While everyone was talking, the party was working for him. Now he wants them away from the column, and his guards will finish setting the machine if they have to. He can’t simply lay his own hand on it, because changing the history of the world takes a long time, and quiet. He has to empty the chamber first.
+          A character can push an enemy into a beam with a Melee Combat or Athletics roll against the enemy’s Guard. The target takes 1d10 damage, which armor does not reduce, and loses its next turn. Vaelion can lose a turn this way only once. On a failure, the character is caught between the enemy and the beam and becomes that enemy’s next target.
         </p>
         <p>
-          So he stays near the archway and casts two lightning bolts per round, at any distance, at two different people. The first is for whoever is working, or for the last person who touched the machine. He always avoids hitting the column.
+          A character can also break a lens with a DC 15 Archery, Destruction, or Melee Combat roll. The deflected beam strikes an enemy of the player’s choice for 1d10 damage, then goes out for good.
         </p>
 
-        <BookHeading>How to play his guards</BookHeading>
+        <BookHeading>The Portal</BookHeading>
         <p>
-          Vaelion has promised his guards that their comrades will come back. They fight well, and they are afraid. Every round, one of them charges the machine while the others attack its defenders. Larethil picks the most dangerous opponent.
+          In round 2, the mages aboard the Sunbird try to send a soldier as reinforcement. The air shimmers against the north wall, frost spreads over the stone, and a portal begins to open. Silene, who spied on Vaelion for three months, recognizes this frost. She warns the party and seizes the edge of the portal with her bare hands to force it shut.
         </p>
         <p>
-          Each guard has a scrap of cloth sewn inside their sleeve, with part of a drawing of the steps, so that they can finish the work if their master dies. Larethil doesn’t have one. When the first guard falls, their sleeve tears, and you show the players this cloth covered in signs.
+          Make the danger clear to the players. If no one helps Silene before the enemies next attack, she closes the portal alone and dies of cold. Slow characters can join her immediately, and fast characters at the start of the next round. Closing the portal costs an action and requires a DC 15 Athletics, Alteration, or Conjuration roll. On a success, Silene returns to cover, her hands coated in frost. On a failure, the cold drives the character back, but the others can still try within the same time limit.
         </p>
-        <Choix
-          titre="What else the players can do during the fight"
-          options={[
-            {
-              quoi: 'Read a guard’s cloth',
-              prix: 'one action',
-              suite: 'One ring or shard box is filled immediately, on top of the one for the round. If those four boxes are full, the cloth gives +2 to the next roll for the mind. Each scrap works once.'
-            },
-            {
-              quoi: 'Push an enemy into a beam',
-              test: 'Melee Combat or Athletics against their Guard',
-              suite: 'They take 1d10 damage whatever armor they wear, go flying and lose their next turn. Vaelion can only lose a turn this way once.',
-              rate: 'the character gets stuck between the enemy and the beam, and becomes their next target.'
-            },
-            {
-              quoi: 'Break a lens',
-              test: 'Archery, Destruction or Melee Combat DC 15',
-              suite: 'Each of the six beams comes out of a glass lens on the column. The broken lens sends its beam askew, into an enemy of the player’s choice, for 1d10 damage, then goes dark.'
-            }
-          ]}
-        />
+        <p>
+          If Silene is not there, the same roll closes the portal. If no one manages it, a guard steps out in the next round. This guard has no cloth in his sleeve.
+        </p>
 
-        <BookHeading>A portal opens in the second round</BookHeading>
+        <BookHeading>The Sunbird’s Shot</BookHeading>
         <p>
-          Aboard the enemy ship, mages are trying to send their master one more soldier. Right after the enemy’s attacks, the air shivers against the north wall, frost spreads over the stone, and a portal starts to open.
+          Vaelion’s ship is hovering above the observatory. In round 4, its mages try to blast through the rock to the chamber to rescue their master. At the start of the round, Irius warns the party through the shard and offers to place the Hope of Cyrodiil in the line of fire. If he is dead, the young mage Aude speaks in his place. Remind the players of their ship’s Hull, which has measured its condition since scenario 11, and tell them that it needs at least 2 points to make the trip home.
         </p>
         <p>
-          Silene spied on Vaelion for three months, and she knows that frost. “He’s bringing people in! Stay on the machine, I’ll deal with it!” She grabs the edge of the portal with her bare hands, and the frost climbs to her elbows.
+          If the party agrees, the Hope loses 2 points of Hull. A crash echoes above the chamber and a little dust falls, but no one is hurt. If the party refuses, the shot strikes the rock after the enemies’ attacks, while Vaelion shouts at his mages to spare the column. The ceiling holds, but chunks of it break loose. Each character must succeed on a DC 15 Athletics roll or take 1d10 damage.
         </p>
         <p>
-          Make the danger clear: without help before the enemy’s next attacks, she will close it, and it will kill her. Slow players can join her right now, fast ones at the start of the next round.
+          With 0 or 1 point of Hull, the Hope cannot take off, and the shot hits the rock. If the Thalmor carried off at least one plate of ward glass, the glass that protects flying ships, in scenario 11, the Sunbird fires a second time two rounds later. Irius then asks the same question again.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Close the portal',
-              test: 'Athletics, Alteration or Conjuration DC 15',
-              prix: 'one action',
-              suite: 'The portal slams shut. Silene stumbles back, swearing, her hands white with frost, and returns to cover.',
-              rate: 'the cold drives the character back. The others still have a chance before the next attacks.'
-            },
-            {
-              quoi: 'Stay on the machine',
-              suite: 'Silene closes the portal all by herself, and the cold kills her.'
-            }
-          ]}
-        />
-        <Autrement titre="If Silene isn’t here">
+        <RuleBox title="The Second Giant" label="Option">
           <p>
-            The same roll closes the portal. If nobody manages it, a guard with no cloth in his sleeve comes out the next round.
-          </p>
-        </Autrement>
-
-        <BookHeading>The enemy ship fires in the fourth round</BookHeading>
-        <p>
-          The Sunbird, Vaelion’s ship, is hovering above the observatory. Its mages can hear the battle and want to blast a hole down to the chamber to rescue their master. The Hope of Cyrodiil, the party’s ship, can get in their way. At the start of the round, Irius calls through the shard. If he is dead, give his line to the young mage Aude.
-        </p>
-        <p>
-          “They’re about to fire on your ceiling! I can put the Hope in front of it, but she’s going to take a beating. Yes or no? Quick!”
-        </p>
-        <p>
-          Remind the players of their ship’s Hull, meaning how sound it is, tracked since scenario 11. It needs at least 2 points to get home.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Tell the crew yes',
-              prix: '2 points of Hull',
-              suite: 'A tremendous crash booms from far above. A little dust falls, and nobody is hurt.'
-            },
-            {
-              quoi: 'Say no',
-              suite: 'After the enemy’s attacks, the shot rocks the chamber. “Not the column!” Vaelion screams at the ceiling. The rock holds, but chunks of it break off. Each character who fails an Athletics roll, DC 15, takes 1d10 damage.'
-            }
-          ]}
-        />
-        <p>
-          With 0 or 1 point of Hull, the Hope can’t take off, and the shot gets through. If the Thalmor made off with at least one pane of ward glass in scenario 11, the glass that protects flying ships, the Sunbird fires a second time two rounds later, and Irius asks his question again.
-        </p>
-        <Autrement titre="A second giant for Morrowind fans">
-          <p>
-            In the game Morrowind, the hero, known as the Nerevarine, faces another brass giant, Akulakhan. If your players love that hero, the Nerevarine can turn up just as the ship is about to fire, at the controls of this giant, and ram the Sunbird. The chamber shakes, and the shot never comes.
+            This option is intended for players who know the game Morrowind. Its hero, the Nerevarine, faces another brass giant in it, named Akulakhan. When the shot is about to be fired, the Nerevarine can appear at the controls of this giant and ram the Sunbird. The impact shakes the chamber and prevents the shot.
           </p>
           <p>
-            This is a campaign invention. In the game, Akulakhan is destroyed, and the Nerevarine only pilots it in an unofficial text, <em>Landfall: Day One</em>.
+            This is an invention of this campaign. Akulakhan is destroyed in the game, and the Nerevarine pilots it only in an unofficial text, <em>Landfall: Day One</em>.
           </p>
-        </Autrement>
+        </RuleBox>
 
-        <BookHeading>Vaelion tries to tear out the crystal</BookHeading>
+        <BookHeading>The Roll Call</BookHeading>
         <p>
-          At the fifth box, or as soon as he is down to 24 Health, Vaelion understands that the players are going to choose instead of him. He has one way left to stop them: take out the key. He leaves the archway and walks toward the notch without protecting himself, calling the roll of his class, one first name after another. His Guard drops to 13 and his Attack rises to 18.
+          When the fifth box is filled, or as soon as Vaelion is down to 24 Health, he decides to tear the shard free. He leaves the arch and walks toward the notch without protecting himself, reciting the first names of his former students one by one. His Guard drops to 13, but his Attack rises to 18. His guards, who used to answer this roll call, lower their weapons to listen, and so does Larethil.
         </p>
         <p>
-          His guards used to answer that roll call. They lower their weapons to listen, and so does Larethil. Every round, Vaelion casts a single bolt at whoever is working, then reaches for the crystal. Ask the players who is standing in front of the notch. It has to be someone other than the person working, and you ask for only one roll per round.
+          On each of his turns, Vaelion casts a single lightning bolt at the character who is working, then reaches for the crystal. Ask the players who is defending the notch. It must be a different character from the one who is working. The defender makes a single DC 18 Melee Combat, Defense, or Athletics roll, without spending their action. If the roll falls short by 1 to 4 points, the defender holds firm but loses 1d6 Health. On a failure, Vaelion seizes the crystal. He takes it with no roll if no one is guarding the notch.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Guard the notch',
-              test: 'Melee Combat, Defense or Athletics against 18',
-              suite: 'The character pushes Vaelion back, without spending their action. If they miss by 1 to 4 points, they hold their ground and lose 1d6 Health.',
-              rate: 'if they miss by 5 points or more, Vaelion tears out the crystal. He also gets it, with no roll, if nobody is guarding the notch.'
-            },
-            {
-              quoi: 'Take the crystal back from Vaelion',
-              test: 'Melee Combat, Athletics or Pickpocket against 13',
-              prix: 'one action',
-              suite: 'The character wrenches it from him and puts it straight back in the notch.',
-              rate: 'Vaelion clutches the crystal to his chest. As with an attack, missing by a single point is enough to fail.'
-            }
-          ]}
-        />
         <p>
-          The machine keeps running for one more round without its crystal, so a box can still be earned in that time. If Vaelion still has it on his next turn, the machine stops, and the boxes are frozen until someone takes it back from him. The guards start to believe in him again. They rejoin the fight, and from now on they act before all the players.
+          Taking the crystal back costs an action and requires a DC 13 Melee Combat, Athletics, or Pickpocket roll. As with an attack, this roll fails if it falls short by even 1 point. On a success, the character immediately puts the crystal back in the notch.
+        </p>
+        <p>
+          The machine keeps running for one round without the crystal, which allows the party to earn one more box. If Vaelion still has the crystal on his next turn, the machine stops, and no more boxes can be filled until it is recovered. The guards then regain hope and resume the fight, and from that point on they act before all the characters.
+        </p>
+
+        <BookHeading>If Vaelion Falls Before the Sixth Box</BookHeading>
+        <p>
+          Let the player who defeated him describe his fall. Vaelion collapses at the foot of the column, but he is still breathing. His guards, Larethil, and the Sunbird stop fighting at once. The empty boxes are filled without a roll: each player describes how their character completes one of the remaining steps, with a memory of Nirn for those of the mind. Then read the text in area 5 and continue from “The Student.”
+        </p>
+
+        <BookHeading>If the Party Flees</BookHeading>
+        <p>
+          A party that climbs back up the shaft with the shard can rest for ten minutes in the observatory, once only. Vaelion prefers to wait beside the machine. When the characters return, combat resumes in the same round, with the same boxes filled, and the enemies act first.
+        </p>
+        <p>
+          A party that leaves the shard behind lets Vaelion choose the history of the world. Warn the players that the campaign would end there. If they leave anyway, play the ending described in “Another Life” (area 3) for a party that accepts the offer.
+        </p>
+
+        <BookHeading>If a Character Wants to Destroy the Shard</BookHeading>
+        <p>
+          Warn the player that the Pylon would remain asleep forever and that nothing could stop the giant anymore. If the player confirms this choice, the crystal shatters. Vaelion and his guards sit down, since no one has any reason left to fight. Scenario 15 then begins directly at “Dawn Without an Answer.”
+        </p>
+
+        <BookHeading>If the Characters Are Defeated</BookHeading>
+        <p>
+          If all the characters are down, Vaelion completes the settings and touches the column. He tries to think of his students, but he can hear the wounded breathing behind him, and the Pylon can no longer make sense of his wish. The white glow leaves him and settles on a character of your choice.
+        </p>
+        <p>
+          Ask that character’s player what the character last remembers from before they lost consciousness. The Pylon binds the world to this memory, and the shock reduces Vaelion to 0 Health. Read the text in area 5. The guards, now disarmed, then revive the survivors, who come to with 1 Health.
+        </p>
+        <p>
+          The chosen character receives a Wound, which cannot kill them, and will hear the Pylon’s thoughts until the end of the campaign. The party has been unconscious for hours: the clock in scenario 15 has 4 segments instead of 6.
         </p>
       </BookSection>
 
       <Adversaires
         liste={[
-          { nom: 'Vaelion Sul', sante: 36, garde: 15, attaque: 16, degats: '1d10', note: 'Two lightning bolts per round, at any distance, at two different targets. At 24 Health or at the fifth box, he has 13 Guard, 18 Attack and only one bolt per round.' },
-          { nom: 'Archmage’s guard', nombre: 'three, or two if Larethil is here', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'One fewer if the blades in the shaft were spinning. Each has a scrap of cloth in their sleeve.' },
-          { nom: 'Justiciar Larethil', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Two attacks per round. Present if she walked free at the end of scenario 11.' }
+          { nom: 'Vaelion Sul', sante: 36, garde: 15, attaque: 16, degats: '1d10', note: 'Casts two lightning bolts per round, at any distance, against two different targets. At 24 Health or at the fifth box, his Guard becomes 13 and his Attack 18, and he casts only one bolt per round.' },
+          { nom: 'Archmage’s Guard', nombre: 'three, or two if Larethil is present', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'One fewer if the blades in the shaft were spinning. Each has a piece of cloth in their sleeve.' },
+          { nom: 'Justiciar Larethil', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Two attacks per round. Present if she was free at the end of scenario 11.' }
         ]}
       />
 
-      <BookSection title="The Pylon wakes">
+      <BookSection title="5. The Pylon Awakens">
         <p>
-          For each of the two boxes of the mind, have the player describe the memory before they roll. Ask a companion for one too, because the column hears the whole chamber. If they are short of ideas, suggest Mara-Lys’s inn and Hadring’s forge in the village of Leanwell, a market morning at the harbor in Anvil, or the character’s anchor.
+          For each of the two mind boxes, ask the player to describe their character’s memory before the roll. Ask one of the character’s companions for a memory as well, since the column hears the whole chamber. If the players are short of ideas, suggest Mara-Lys’s inn or Hadring’s forge in the village of Leanwell, a market morning in the harbor at Anvil, or the character’s anchor.
         </p>
         <p>
-          The sixth box stops everything, even a blow already on its way, and the characters on the ground are saved. Read this text.
-        </p>
-        <ALire>
-          <p>
-            The column is singing a single note now, so clear that you can feel it in your teeth. Above the rings appears Nirn, your world, as wide as the chamber. It is night over Cyrodiil, and you recognize the river.
-          </p>
-          <p>
-            A metal giant stands in the middle of the plain, one foot raised above a village. In the streets, little lanterns are running in every direction. One slows down, then stops and lifts toward the sky. Before long, none of them are moving.
-          </p>
-        </ALire>
-
-        <BookHeading>Vaelion reaches for the column</BookHeading>
-        <p>
-          Let the players cheer, then lower your voice. The guards have dropped their weapons, but Vaelion is still walking. He is still calling the roll, he is three steps from the column, and he is raising his hand to start it all over again. Tell the players, ask them what they do, and say no more.
-        </p>
-        <p>
-          The first to answer acts and succeeds, without a roll. Ask them to describe it all the way through: where they grab Vaelion, what they say to him, how the old man ends up on his knees. Your only part is Vaelion’s reaction.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Hold him back',
-              suite: 'Vaelion barely struggles. He weighs less than a child, and he goes on calling the roll in the character’s arms, more and more quietly.'
-            },
-            {
-              quoi: 'Hit him',
-              suite: 'He doesn’t even raise an arm to defend himself. He falls to his knees, his fingers still feeling for the column.'
-            },
-            {
-              quoi: 'Talk to him',
-              suite: 'His hand stops an inch from the crystal, and he waits for the rest. Let the player find the words. Whatever they are, when it is over Vaelion sits down on the floor.'
-            },
-            {
-              quoi: 'Let him do it',
-              suite: 'He lays his hand on the column, and nothing changes. The Pylon has already chosen the players’ world. Vaelion keeps his hand there for a long moment, then his legs give way.'
-            }
-          ]}
-        />
-        <p>
-          His roll call has stopped at one name, Ilmiril, and he keeps repeating it without going on to the next. Wait for a player to ask him who that is. “A student. She did not want to go. She came to see me in my office, the day before.” He looks at that player’s character. “I told her the list had already been sent. It was still on my desk.” The light doesn’t grow pale.
-        </p>
-        <p>
-          What happens to him is now up to the whole table. Have every player speak before you apply the decision, and write it down for scenario 15.
-        </p>
-        <Choix
-          titre="Vaelion’s fate"
-          options={[
-            {
-              quoi: 'Finish him',
-              suite: 'One of his guards asks to hold his hand. The players allow it or not, then whoever strikes the blow describes it.'
-            },
-            {
-              quoi: 'Treat his wounds',
-              suite: 'He looks at the bandage, then at the person tightening it. “Why?” He is waiting for a real answer.'
-            },
-            {
-              quoi: 'Leave him there',
-              suite: 'He drags himself to the wall and leans back against it. His former students sit down near him, without speaking to him.'
-            }
-          ]}
-        />
-
-        <Autrement titre="If Vaelion falls before the sixth box">
-          <p>
-            Whoever struck the blow describes his fall. Vaelion is still breathing, at the foot of the column. The guards, Larethil and the ship all stop fighting. Each player then describes how their character fills one of the empty boxes, with a memory of Nirn for the last ones, and no rolls. Read the text about the giant, then go on to Ilmiril’s name.
-          </p>
-        </Autrement>
-        <Autrement titre="If all the characters are down">
-          <p>
-            Vaelion walks between the bodies, finishes setting the machine and touches the column. He is trying to think of his students, but he can hear the wounded breathing behind him, and the Pylon no longer understands what he wishes for. The white glow leaves him and looks for another face.
-          </p>
-          <p>
-            It stops on a character of your choice. Ask their player for the character’s last memory before their eyes closed. The Pylon ties the world to that memory, and the shock drops Vaelion to 0 Health. Read the text about the giant. The guards, unarmed now, wake the survivors, who have 1 Health each.
-          </p>
-          <p>
-            The chosen character gains a Wound, which can’t kill them, and will hear the Pylon’s thoughts until the end of the campaign. The party was unconscious for hours, so the clock in scenario 15 will have 4 segments instead of 6.
-          </p>
-        </Autrement>
-        <Autrement titre="If the party flees up the shaft">
-          <p>
-            If they have the shard, they can catch their breath for ten minutes in the observatory, one time only, because Vaelion would rather wait for them by the machine. When they return, pick up at the same round with the same boxes full, and the enemy goes first.
-          </p>
-          <p>
-            If they don’t have the shard, they are leaving Vaelion free to choose his history. Warn the players that this would be the end of the campaign. If they leave all the same, play the ending for a party that agrees with Vaelion.
-          </p>
-        </Autrement>
-        <Autrement titre="If someone wants to destroy the shard">
-          <p>
-            Warn the player: the Pylon would sleep forever, and the giant would keep walking until nothing was left. If they insist, the crystal shatters. Vaelion sits down, his guards do too, and nobody has a reason to fight anymore. Scenario 15 then starts directly at “Dawn Without an Answer.”
-          </p>
-        </Autrement>
-      </BookSection>
-
-      <BookSection title="The giant is stopped for one night only">
-        <p>
-          Keep a quarter of an hour for this last scene. Let your players savor their victory, then tell them, or remind them, that the shard only has the strength for one night.
+          The sixth box ends the combat immediately, even in the middle of an attack, and any characters who are down are saved. Read or paraphrase the following text.
         </p>
         <ALire>
           <p>
-            The dust settles, and the column is still holding its note. A distant impact shakes the rock, then another, fainter. One last pebble rolls down the shaft.
+            The column’s song narrows to a single note, so pure that you feel it in your bones. An image of Nirn unfolds above the rings and fills the chamber. It is night over Cyrodiil, and the great river draws a dark line across it.
           </p>
           <p>
-            Above you, Nirn turns slowly. A bright line has appeared in the east, at the edge of the sea. On the crystal of the column, letters light up one by one: “Held until dawn.”
+            On the plain, a metal giant stands frozen, one foot suspended above the roofs of a village. Tiny lanterns dart through the streets. One of them stops moving, then lifts toward the sky. One by one, the others stop as well.
+          </p>
+        </ALire>
+
+        <BookHeading>Vaelion’s Last Attempt</BookHeading>
+        <p>
+          The guards have dropped their weapons, but Vaelion has not given up. Still calling the roll, he comes within three paces of the column and raises his hand to begin all over again. Ask the players what they do. The first character to step in succeeds without a roll, and that character’s player describes the scene up to the moment when the archmage stops struggling.
+        </p>
+        <p>
+          If the character holds him back, Vaelion barely resists and goes on reciting names in their arms, his voice growing weaker and weaker. If the character strikes him, the old man does not defend himself and falls to his knees, one hand still reaching for the column. If the character speaks to him, Vaelion stops an inch from the crystal to listen and eventually sits down on the floor, whatever words are used. If no one intervenes, he touches the column to no effect, because the Pylon has already chosen the characters’ world, and then his legs give way.
+        </p>
+
+        <BookHeading>The Student</BookHeading>
+        <p>
+          Vaelion’s roll call has stopped at the name Ilmiril, which he repeats without going on to the next. If a character asks him about it, he explains that she was one of his students and did not want to go to war. She came to tell him so the day before they left. He answered that the list had already been sent, when it was still lying on his desk. The light does not grow pale during this confession.
+        </p>
+
+        <BookHeading>Vaelion’s Fate</BookHeading>
+        <p>
+          The party decides what becomes of the archmage. Ask each player for their opinion before carrying out the decision, then write it down for scenario 15.
+        </p>
+        <p>
+          If the characters choose to finish him off, one of his guards asks to hold his hand, which they can allow or refuse. The player whose character deals the blow describes the scene. If they tend to his wounds, Vaelion asks the one bandaging him why and waits for an honest answer. If they leave him where he is, he drags himself to the wall and leans back against it. His former students sit down near him without saying a word to him.
+        </p>
+      </BookSection>
+
+      <BookSection title="Conclusion">
+        <p>
+          Once Vaelion’s fate is settled, read or paraphrase the following text.
+        </p>
+        <ALire>
+          <p>
+            The dust settles, and the column’s note still rings through the chamber. Somewhere above you, an impact shakes the rock. A second one follows, duller than the first, and a few pebbles clatter down the shaft.
+          </p>
+          <p>
+            The image of Nirn slowly turns. To the east, a thin bright line edges the sea. In the crystal of the column, letters light up one after another: “Held until dawn.”
           </p>
         </ALire>
         <p>
-          The impact is the Sunbird. The fourth student had been carrying it for hours, and with the last of his strength he brought it down hard in the ash. He is alive, but the ship will never fly again.
+          The impact came from the Sunbird. The fourth student, who had been keeping it aloft for hours, had no strength left and brought it down hard in the ash. He survived, but the ship will never fly again.
         </p>
         <p>
-          Irius has listened to it all through the shard. “It stopped. You really stopped it.” They hear him blow his nose. “And the column? Does it say anything? Read it to me, I can’t see a thing from here.”
+          Irius, who has followed everything through the shard, congratulates the characters, his voice full of emotion, and asks them to read him the inscription. If they ask what it means, he tells them that the shard has only enough power for one night. At dawn, the crystal will be empty and the giant will complete its step. The following night is the new moon, and Masser will disappear for three nights. The Numidium will therefore walk for three days and three nights, and there will be almost nothing left to save.
         </p>
         <p>
-          Have a player read the inscription aloud, and wait for them to ask what it means. “That’s what I was afraid of. Your crystal is good for one night. In the morning it’ll be empty, and the giant will finish its step.”
+          Despite his injured ankle, Irius takes the second lantern and sets out to join the party. He advises the characters to tend their wounds and rest while they wait for him, since they have until dawn to find another solution. If he is dead, Calara or Helvion provides these explanations. If neither of them is there, Vaelion does so, and the light does not grow pale. If he is dead too, give the players this information yourself.
         </p>
         <p>
-          And the night after that? “New moon. Three nights without Masser. So that’s three days and three nights of walking, and there won’t be much left to save. Right. Patch yourselves up, sit down. I’m taking the second lantern and I’m on my way. On one foot, but I’m on my way. We’ve got until dawn to come up with something better.”
+          If Larethil stayed with Vaelion until the end of the fight, she climbed back up the shaft while everyone was watching the image. In the wreck of the Sunbird she finds the ship’s mages, who have also given up the fight.
         </p>
         <p>
-          Show them the village one last time, under the giant’s foot. The people are bringing out their carts and starting to load them. Stop on that image. Scenario 15 begins in the same chamber, a few minutes later.
+          The scenario ends with the image of the village, where the inhabitants are beginning to load their carts beneath the giant’s foot. Scenario 15 opens in the same chamber, a few minutes later.
         </p>
-        <Autrement titre="If Irius is dead">
-          <p>
-            Give his explanations to Calara or Helvion. If neither is here, Vaelion provides them himself, and the light doesn’t grow pale. If he is dead too, it is up to you.
-          </p>
-        </Autrement>
-        <Autrement titre="If Larethil stayed with Vaelion to the end">
-          <p>
-            She used the moment when everyone was watching the image to climb back up the shaft. She joins the wreck of the Sunbird and its mages, who don’t want to fight anymore.
-          </p>
-        </Autrement>
-      </BookSection>
 
-      <BookSection title="What to write down for later">
+        <BookHeading>Advancement</BookHeading>
         <p>
-          Each character gains +1 in a skill they used tonight. Then check off what happened in your game, because scenario 15 depends on it.
+          Each character gains +1 in a skill they used during this scenario.
+        </p>
+
+        <BookHeading>Consequences</BookHeading>
+        <p>
+          Write down which of these events took place during the session. The following table shows how they affect the final scenario.
         </p>
         <Bilan
           lignes={[
-            { fait: 'The Pylon is awake, and at least one character was still standing.', change: 'The giant is frozen until dawn. The clock for the last night has 6 segments.', quand: 'Scenario 15' },
-            { fait: 'All the characters went down.', change: 'The Pylon chose the memory of one of them, but much of the night is gone. The clock has only 4 segments.', quand: 'Scenario 15' },
-            { fait: 'Vaelion is alive.', change: 'He is done fighting. He will offer to take the Pylon’s seat himself, and it is a trap, because whoever sits there also commands the giant.', quand: 'Scenario 15' },
-            { fait: 'Vaelion is dead.', change: 'The party will find a notebook in his sleeve, with the price the machine demands.', quand: 'Scenario 15' },
-            { fait: 'Larethil left the chamber before the end of the fight.', change: 'She is waiting in the observatory, her sword laid down in front of her, and will ask for a place on board.', quand: 'Scenario 15' },
-            { fait: 'Larethil stayed with Vaelion and survived.', change: 'She is hiding in the wreck of the enemy ship and won’t fight again.', quand: 'Scenario 15' },
-            { fait: 'Silene died closing the portal.', change: 'She wanted to destroy the machine. You will speak for her in the final discussion.', quand: 'Scenario 15' },
-            { fait: 'The shard is destroyed or lost.', change: 'The Pylon stays asleep, and the giant is still walking.', quand: 'Scenario 15' },
-            { fait: 'The Hope of Cyrodiil got in the way of the shot.', change: 'It lost 2 points of Hull for each shot. If it has fewer than 2 left, repairing it will take time.', quand: 'Scenario 15' },
+            { fait: 'The Pylon is awake and at least one character was still standing.', change: 'The giant is motionless until dawn. The night clock has 6 segments.', quand: 'Scenario 15' },
+            { fait: 'All the characters fell.', change: 'The Pylon has bound itself to the memory of one of them, but part of the night has passed. The clock has only 4 segments.', quand: 'Scenario 15' },
+            { fait: 'Vaelion is alive.', change: 'He no longer fights. He offers to take the Pylon’s seat himself. This offer is a trap, because whoever sits there also commands the giant.', quand: 'Scenario 15' },
+            { fait: 'Vaelion is dead.', change: 'The party finds a notebook in his sleeve that reveals the price demanded by the machine.', quand: 'Scenario 15' },
+            { fait: 'Larethil left the chamber before the end of the fight.', change: 'She waits in the observatory with her sword laid in front of her and asks for a place on board.', quand: 'Scenario 15' },
+            { fait: 'Larethil stayed with Vaelion and survived.', change: 'She hides in the wreck of the Sunbird and no longer fights.', quand: 'Scenario 15' },
+            { fait: 'Silene died closing the portal.', change: 'She wanted to destroy the machine. Present her opinion on her behalf during the final discussion.', quand: 'Scenario 15' },
+            { fait: 'The shard is destroyed or lost.', change: 'The Pylon remains asleep and the giant keeps walking.', quand: 'Scenario 15' },
+            { fait: 'The Hope of Cyrodiil moved into the line of fire.', change: 'It lost 2 points of Hull per shot. If it has fewer than 2 left, the party must take the time to repair it.', quand: 'Scenario 15' },
             { fait: 'The Sunbird crashed.', change: 'Its wreck is an hour’s walk away, and its parts can be used to repair the Hope.', quand: 'Scenario 15' },
-            { fait: 'The blades are still spinning in the shaft.', change: 'Reaching the wheel will take an Athletics roll, DC 14. On a failure, a blade deals 1d10 damage.', quand: 'Scenario 15' },
-            { fait: 'A character turned down the other life Vaelion offered.', change: 'Keep their answer word for word. It will help the player describe their character’s future.', quand: 'Epilogues of scenario 15' }
+            { fait: 'The blades are still spinning in the shaft.', change: 'Reaching the wheel requires a DC 14 Athletics roll. On a failure, a blade deals 1d10 damage.', quand: 'Scenario 15' },
+            { fait: 'A character refused the other life offered by Vaelion.', change: 'Their answer, recorded word for word, helps their player describe the character’s future.', quand: 'Epilogues of scenario 15' }
           ]}
         />
       </BookSection>

@@ -11,51 +11,51 @@
     "act": "III",
     "location": "Imperial City, the Hall of Seals"
   },
-  "summary": "When she was little, Serena Aquilios fell asleep to the story of a siege. Some sixty years ago, her father stood guard on the walls of a city that was supposed to be impregnable, the day the High Elves took it. She can still recite the order in which the gates fell. Now she is a Legate, which is to say a general. She commands the Legion in Cyrodiil, and she is waiting for the next attack.\n\nIn scenario 8, the characters tell her that the enemy wants to go to the moon. She doesn’t know why, and that worries her. She offers them a fort, soldiers, and food so they can build their flying ship. In return she demands a report every week, and if one is missing she’ll come in person.",
-  "appearance": "She’s in her fifties, with a porter’s shoulders, gray hair cropped short, and a scar on her chin. A plain red cloak covers the breastplate she wears even in the palace. Offer her a chair and she stays on her feet.",
-  "voix": "She asks for numbers: how many men, how many days. Kind words take her a long time to find, so she hands out supplies instead. “The people following you, how many days behind are they?” “Do you have enough blankets?”",
+  "summary": "Serena Aquilios is a Legate, a rank equivalent to general, and commands the Imperial Legion in Cyrodiil. Some sixty years ago, her father was defending the walls of a supposedly impregnable city when the High Elves captured it. She grew up on the story of that siege and has been preparing for the next attack ever since.\n\nShe is one of the allies the party can choose in scenario 8. When she learns that the enemy intends to reach the moon, she offers a fort, soldiers, and provisions for the construction of the flying ship. In exchange, she demands a weekly report, and if one is missing she comes to collect it in person.",
+  "appearance": "Serena is a broad-shouldered Imperial in her fifties, with close-cropped gray hair and a scar on her chin. She wears a plain red cloak over a breastplate that she keeps on even in the palace. When offered a chair, she remains standing.",
+  "voix": "She asks questions that call for numbers, such as how many men or how many days’ march. Pleasantries make her uncomfortable, so she shows concern by handing out supplies. “Do you have enough blankets?”",
   "personality": [
     "Blunt and tireless",
-    "loyal to the Empire, much less so to the people running it"
+    "Loyal to the Empire, much less so to its leaders"
   ],
   "goals": [
-    "Reach the moon before the High Elves, and know every week how the work is going.",
-    "Lock away anything made by the Dwemer, the vanished engineers whose machines the party brings back. Not one piece is to cross the border.",
-    "From scenario 10 on, use the Pylon, the moon machine that can stop the enemy’s metal giant, exactly once, then destroy it. She wouldn’t trust anyone with it, including her own emperor."
+    "Reach the moon before the High Elves, and receive news every week on the progress of the ship.",
+    "Lock away the artifacts of the Dwemer, the vanished people of engineers whose machines the party brings back. None of them must cross the border.",
+    "From scenario 10 onward, use the Pylon, the lunar machine capable of stopping the enemy’s metal giant, only once, then destroy it. She would trust no one with it, not even her own emperor."
   ],
   "secrets": [
-    "She has orders from the palace to confiscate the party’s finds if they refuse the deal. She thinks it’s shameful, and for days she has been claiming that the mail is running late.",
-    "Her scouts are watching the road the characters travel. She pulled them off the border to do it, and every evening she works out what would happen if the attack came from there."
+    "An order from the palace instructs her to confiscate the party’s discoveries if they refuse her terms. She considers it shameful and has been claiming for several days that the mail is late.",
+    "Her scouts are watching the road the characters travel. She pulled them from the border to do so, and every evening she weighs what an attack from that direction would cost."
   ],
   "useInPlay": [
-    "In scenario 8, receive the party in the stable yard while tightening a strap, real or imaginary. She keeps working as she talks, except when a player says something important. Then she lets go of the strap.",
-    "A letter from Councilor Daro ordered the imprisonment of Ammar, who had come to warn the Empire. If the characters show it to her, her anger lands on Daro, and she asks to keep the letter.",
-    "In scenario 11, she rides all day to reach the bastion, the party’s fortress, and give the order to launch herself. She comes even if they turned down her help. The rest of the time, her secretary Caeso speaks for her."
+    "In scenario 8, she receives the party in the stable yard, where she is tightening the straps on a horse’s harness. She goes on working during the conversation and stops only when a character says something important.",
+    "The characters can show her the letter in which Councilor Daro ordered the imprisonment of Ammar, who had come to warn the Empire. She turns her anger on Daro and asks to keep the letter.",
+    "In scenario 11, she rides all day to reach the bastion, the party’s fortress, and gives the order to launch in person. She comes even if her help was refused. The rest of the time, her secretary Caeso speaks on her behalf."
   ],
   "hooks": [
-    "Once, she will disobey orders for the characters. Warn your players that it could cost her her command.",
-    "In scenario 9, she arrives with an arrest warrant if the party has refused every ally, or let a copy of the Dwemer journal leave the country without warning her. When she understands what the enemy is preparing, she puts the paper away and asks the characters for help."
+    "She is willing to disobey her orders for the characters once. Warn the players that she could lose her command over it.",
+    "In scenario 9, she arrives with an arrest warrant if the party has refused every ally, or has let a copy of the Dwemer journal leave the country without informing her. When she understands what the enemy is preparing, she decides not to carry it out and asks the characters for help."
   ],
   "connections": [
     {
       "slug": "aide-caeso-vibius",
       "relation": "her secretary for eleven years",
-      "note": "She trusts him with everything and sometimes forgets to thank him."
+      "note": "She entrusts all her affairs to him and sometimes forgets to thank him."
     },
     {
       "slug": "captain-olvar-reet",
       "relation": "her captain in Anvil",
-      "note": "This officer’s complaints arrive every week. She reads them all and often agrees with him, though she never writes back to say so."
+      "note": "This officer sends her complaints every week. She reads them all and often finds them justified, but never writes back to say so."
     },
     {
       "slug": "councilor-vicentius-daro",
       "relation": "her opponent at the palace",
-      "note": "He sits on the Elder Council, which governs the Empire, and he buries bad news. She wants to act against the High Elves, and the Council sides with Daro more often than with her."
+      "note": "Daro sits on the Elder Council, which governs the Empire, and suppresses bad news. She wants to act against the High Elves, but the Council sides with Daro more often than with her."
     },
     {
       "slug": "redoran-envoy-vedran-relas",
       "relation": "a respected rival",
-      "note": "She’s happy to receive the envoy from Morrowind, once she has put her military maps away."
+      "note": "She is glad to receive the envoy from Morrowind, once she has put away her military maps."
     }
   ],
   "tags": [
@@ -70,7 +70,7 @@
     "attaque": 14,
     "sante": 22,
     "degats": "1d8",
-    "note": "Two attacks per round, and always an escort."
+    "note": "Two attacks per round. She is always accompanied by an escort."
   },
   "scenarios": [
     "act-iii/the-weight-of-thrones",

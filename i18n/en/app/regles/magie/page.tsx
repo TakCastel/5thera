@@ -13,47 +13,47 @@ interface Sort {
 }
 
 const DESTRUCTION: readonly Sort[] = [
-  { palier: 'Minor', nom: 'Firebolt, Ice Spike, or Lightning Bolt', effet: 'Deals 1d6 damage to one person.' },
+  { palier: 'Minor', nom: 'Firebolt, Ice Spike, or Lightning Bolt', effet: 'Deals 1d6 damage to one target.' },
   { palier: 'Minor', nom: 'Ignite', effet: 'Lights a torch, a wick, or a pool of oil from a distance.' },
-  { palier: 'Major', nom: 'Icy Spear', effet: 'Deals 2d6 damage to one person.' },
-  { palier: 'Major', nom: 'Fireball', effet: 'Deals 1d6 damage to a whole group standing close together. Your friends burn too, if they’re in the middle of it.' },
-  { palier: 'Grand', nom: 'Lightning Storm', effet: 'Lightning strikes, then strikes again and again. Deals 4d6 damage to one person. Can also destroy a bridge, a door, or a machine.' }
+  { palier: 'Major', nom: 'Icy Spear', effet: 'Deals 2d6 damage to one target.' },
+  { palier: 'Major', nom: 'Fireball', effet: 'Deals 1d6 damage to every creature in a group standing close together, including any allies among them.' },
+  { palier: 'Grand', nom: 'Lightning Storm', effet: 'A series of lightning bolts deals 4d6 damage to one target. The spell can also destroy a bridge, a door, or a machine.' }
 ]
 
 const GUERISON: readonly Sort[] = [
-  { palier: 'Minor', nom: 'Healing Hands', effet: 'You lay your hands on someone and restore 1d6 Health.' },
-  { palier: 'Minor', nom: 'Purge', effet: 'Stops a poison, or a fever that has only just set in.' },
-  { palier: 'Major', nom: 'Greater Healing', effet: 'Restores 2d6 Health to one person, or 1d6 to the whole group.' },
+  { palier: 'Minor', nom: 'Healing Hands', effet: 'Restores 1d6 Health to a creature the caster touches.' },
+  { palier: 'Minor', nom: 'Purge', effet: 'Neutralizes a poison, or a fever that has only just set in.' },
+  { palier: 'Major', nom: 'Greater Healing', effet: 'Restores 2d6 Health to one creature from a distance, or 1d6 to the whole party.' },
   {
     palier: 'Major',
     nom: 'Circle of Protection',
-    effet: 'Light traces a circle around you. The undead cannot enter it as long as you stay inside and don’t attack.'
+    effet: 'Draws a circle of light around the caster. The undead can’t enter it as long as the caster stays inside and doesn’t attack.'
   },
-  { palier: 'Grand', nom: 'Breath of Life', effet: 'Restores 4d6 Health, divided however you like among the people around you.' }
+  { palier: 'Grand', nom: 'Breath of Life', effet: 'Restores 4d6 Health, divided freely among the creatures around the caster.' }
 ]
 
 const ILLUSION: readonly Sort[] = [
-  { palier: 'Minor', nom: 'Noise or Glimmer', effet: 'A sound or a light appears wherever you choose, and people look that way.' },
-  { palier: 'Minor', nom: 'Muffle', effet: 'The party’s footsteps can barely be heard. Everyone gets +2 on their next Stealth roll.' },
-  { palier: 'Major', nom: 'Invisibility', effet: 'One person turns invisible for a few moments, long enough to cross a courtyard. If they attack, they can be seen again.' },
-  { palier: 'Major', nom: 'Calm', effet: 'One person stops fighting for as long as nobody threatens them. An officer or a leader stops for only one round.' },
-  { palier: 'Grand', nom: 'Hysteria', effet: 'A crowd or an entire troop runs away, or calms down, until the end of the scene.' }
+  { palier: 'Minor', nom: 'Noise or Glimmer', effet: 'Creates a sound or a light in a chosen place, which draws the attention of anyone present.' },
+  { palier: 'Minor', nom: 'Muffle', effet: 'Muffles the party’s footsteps. Each character gets a +2 bonus on their next Stealth roll.' },
+  { palier: 'Major', nom: 'Invisibility', effet: 'Turns one person invisible for a few moments, long enough to cross a courtyard. The effect ends if they attack.' },
+  { palier: 'Major', nom: 'Calm', effet: 'One person stops fighting for as long as they aren’t threatened. An officer or a leader stops for only one round.' },
+  { palier: 'Grand', nom: 'Hysteria', effet: 'Puts a crowd or an entire troop to flight, or calms it, until the end of the scene.' }
 ]
 
 const CONJURATION: readonly Sort[] = [
-  { palier: 'Minor', nom: 'Bound Dagger', effet: 'A light weapon (1d6) appears in your hand until the end of the scene. Use Melee Combat to strike with it.' },
-  { palier: 'Minor', nom: 'Conjure Familiar', effet: 'A small spirit slips behind a door, looks around, and comes back to tell you everything.' },
-  { palier: 'Major', nom: 'Conjure Atronach', effet: 'A creature of fire, ice, or lightning fights beside you until the end of the fight (see below).' },
-  { palier: 'Major', nom: 'Banish Daedra', effet: 'A creature from Oblivion, if it isn’t too powerful, goes back where it came from.' },
-  { palier: 'Grand', nom: 'Threshold', effet: 'Summons a very powerful being, or sends one home. If you summon it, it will want to know why, and it will expect to be paid.' }
+  { palier: 'Minor', nom: 'Bound Dagger', effet: 'Creates a light weapon (1d6) in the caster’s hand until the end of the scene. It is used with Melee Combat.' },
+  { palier: 'Minor', nom: 'Conjure Familiar', effet: 'A small spirit goes to observe a nearby place, such as the other side of a door, and returns to describe what it saw.' },
+  { palier: 'Major', nom: 'Conjure Atronach', effet: 'A creature of fire, ice, or lightning fights for the caster until the end of the fight (see “Fighting Alongside an Atronach”).' },
+  { palier: 'Major', nom: 'Banish Daedra', effet: 'Sends a creature of moderate power that comes from Oblivion back there.' },
+  { palier: 'Grand', nom: 'Threshold', effet: 'Summons a very powerful being or sends one back to its own world. A summoned being asks why it was called and demands payment.' }
 ]
 
 const ALTERATION: readonly Sort[] = [
-  { palier: 'Minor', nom: 'Magelight', effet: 'A light stays where you put it for an hour.' },
-  { palier: 'Minor', nom: 'Telekinesis', effet: 'Moves an object from a distance, if it’s light enough to carry in one hand, like a ring of keys.' },
-  { palier: 'Major', nom: 'Oakflesh', effet: 'Your skin hardens. Every hit you take deals 2 less damage until the end of the fight.' },
-  { palier: 'Major', nom: 'Water Walking', effet: 'The party crosses a lake or a river on foot.' },
-  { palier: 'Grand', nom: 'Transmute', effet: 'Opens a hole in a wall, or turns iron into silver. Can also stop a fall.' }
+  { palier: 'Minor', nom: 'Magelight', effet: 'Creates a light that remains in a chosen place for one hour.' },
+  { palier: 'Minor', nom: 'Telekinesis', effet: 'Moves an object from a distance, provided it is light enough to carry in one hand, such as a ring of keys.' },
+  { palier: 'Major', nom: 'Oakflesh', effet: 'Hardens the caster’s skin and reduces the damage of each blow taken by 2, until the end of the fight.' },
+  { palier: 'Major', nom: 'Water Walking', effet: 'Allows the party to cross a lake or a river on foot.' },
+  { palier: 'Grand', nom: 'Transmute', effet: 'Opens a passage through a wall, turns iron into silver, or stops a fall.' }
 ]
 
 function Sorts({ liste }: { liste: readonly Sort[] }) {
@@ -90,36 +90,42 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Mages say that when the world began, a god named Magnus fled it, tearing a hole in the sky on his way out, and that the hole never closed. It’s the sun. Ever since that day, magic has been falling through it onto the fields and the people below, and mages know how to turn it into a flame in the palm of their hand.
+          According to mages, magic comes from the sun, a hole that the god Magnus tore in the sky when he fled at the beginning of the world. Its energy has poured over all things ever since, and those who have studied it know how to shape it into spells.
         </p>
         <p>
-          Your character may have studied it at a great school, or with a grandmother who relit the stove by snapping her fingers. A soldier or a thief can know a few spells too.
+          Magic can be learned at an academy, in a temple, or from a relative. It isn’t reserved for mages, and a soldier or a thief may know a few spells.
         </p>
         <p>
-          There are five schools of magic, and each one is a skill on your character sheet. Destruction attacks, Restoration heals, Illusion deceives, Conjuration summons creatures, and Alteration transforms matter.
+          It is divided into five <strong>schools</strong>, each of which is a skill on your character sheet. Destruction injures, Restoration heals, Illusion deceives the senses, Conjuration summons weapons and creatures, and Alteration transforms matter.
         </p>
       </BookSection>
 
-      <BookSection title="The spells you know">
+      <BookSection title="Known Spells">
         <p>
-          Spells come in three tiers: minor, major, and grand. A level of +1 in a school gives you all of its minor and major spells, and +6 gives you the grand ones. At 0, the school is closed to you.
+          Spells are divided into three <strong>tiers</strong> according to their power: minor, major, and grand. Your character’s bonus in a school determines which tiers they can use. At +1 or higher, they know all of that school’s minor and major spells. At +6 or higher, they also know its grand spells. With a bonus of 0, they can’t cast any spells from the school.
         </p>
         <p>
-          That means you have no list to copy out, and you can even make spells up. “The guard, is he standing on those wet cobblestones?” asks Chloe, who plays a mage named Oriane. “I’d like to freeze the puddle under his boots.” None of the tables mention puddles. The GM, or game master, thinks for two seconds and decides that it’s a minor Destruction spell. Chloe picks up her die.
+          The spells described in this chapter are examples. You can suggest others that fit within a school’s domain. The game master (GM) then determines the spell’s school and tier by comparing it to those in the tables.
         </p>
+        <RuleBox label="Example" title="An Improvised Spell">
+          <p>
+            A guard is standing on wet paving stones, and Oriane wants to freeze the puddle under his boots. None of the tables describes this effect. The GM decides that it is a minor Destruction spell.
+          </p>
+        </RuleBox>
       </BookSection>
 
-      <BookSection title="Casting a spell">
+      <BookSection title="Casting a Spell">
         <p>
-          You pay for spells with Magicka. Your maximum is the sum of your five schools, plus 4. With +4 in Alteration and +2 in Illusion, you have 10 Magicka. A character with no schools at all has 0.
+          Each spell costs <strong>Magicka</strong>. Your maximum is equal to the sum of your bonuses in the five schools, plus 4. A character with +4 in Alteration and +2 in Illusion therefore has 10 Magicka. A character with 0 in all five schools has none.
         </p>
+        <p>To cast a spell, follow these steps.</p>
         <ol>
-          <li>Pay the cost of the spell.</li>
-          <li>Roll 1d20, the twenty-sided die, and add your level in the school.</li>
-          <li>Reach the DC, the difficulty number, and the spell works.</li>
+          <li>Spend the Magicka listed for the spell’s tier.</li>
+          <li>Roll 1d20, a twenty-sided die, and add your bonus in the school.</li>
+          <li>Compare the total to the difficulty class, or DC. If it equals or exceeds the DC, the spell takes effect.</li>
         </ol>
         <p>
-          The DC in this table is for spells that don’t hurt anyone and don’t restore Health. Attacks and healing have their own numbers, explained just below.
+          The following table gives the cost, DC, and power of each tier. The DC listed applies to spells that neither deal damage nor restore Health. Attack spells and healing spells follow the special rules described below.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -136,171 +142,184 @@ export default function Page() {
                 <td>Minor</td>
                 <td>1</td>
                 <td>10</td>
-                <td>1d6, or a small, useful effect</td>
+                <td>1d6, or a small useful effect</td>
               </tr>
               <tr>
                 <td>Major</td>
                 <td>3</td>
                 <td>15</td>
-                <td>2d6 to one person, 1d6 to a whole group, or a powerful effect on one character</td>
+                <td>2d6 to one target, 1d6 to an entire group, or a significant effect on one person</td>
               </tr>
               <tr>
                 <td>
                   Grand
-                  <small>requires +6 in the school</small>
+                  <small>requires a bonus of +6 in the school</small>
                 </td>
                 <td>6</td>
                 <td>18</td>
-                <td>4d6, or a powerful effect on everyone</td>
+                <td>4d6, or a significant effect on everyone present</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p>
-          Oriane is going down into a dark cellar, and something just moved at the far end. Chloe chooses Magelight, a minor Alteration spell, and pays 1 Magicka. The die shows 8, plus 4 makes 12, and she needed 10. Light fills the cellar, and the GM describes what moved.
+          The Magicka is spent even if the spell fails. In combat, casting a spell is an action. A spell can reach any visible target, unless its description requires touch, and your character can cast it with a weapon in hand.
+        </p>
+        <RuleBox label="Example" title="Lighting a Cellar">
+          <p>
+            Oriane casts Magelight, a minor Alteration spell, in a dark cellar. She spends 1 Magicka. The die shows 8, and her bonus of +4 brings the total to 12, against a DC of 10. The cellar is lit for one hour.
+          </p>
+        </RuleBox>
+
+        <BookHeading>Success with a Complication</BookHeading>
+        <p>
+          When a spell that doesn’t attack anyone misses the DC by 1 to 4 points, it takes effect, but the GM adds a minor complication.
+        </p>
+        <RuleBox label="Example" title="A Calm That Spreads Too Far">
+          <p>
+            A furious guard charges the party, and Oriane casts Calm, a DC 15 major spell. Her total is 13. The guard lowers his sword, but the effect spreads to Iszara, who also puts down her weapon.
+          </p>
+        </RuleBox>
+
+        <BookHeading>Attack Spells</BookHeading>
+        <p>
+          The DC of a spell that deals damage is the target’s <strong>Guard</strong>, the value needed to hit them, just as with a weapon attack. This roll is strict: if it falls short by even a single point, the spell misses its target. A natural 20, meaning a die that shows 20, deals maximum damage.
         </p>
         <p>
-          A failed spell still costs its Magicka. In combat, casting takes your action. A spell can reach any target you can see, unless it requires you to touch someone, and you can cast it with a sword in your hand.
+          An area spell such as Fireball targets an entire group. Make a single roll and compare the total to each target’s Guard.
         </p>
-        <BookHeading>Attacking with a spell</BookHeading>
+        <RuleBox label="Example" title="One Roll, Two Targets">
+          <p>
+            Oriane casts Fireball at a soldier and a mage who are standing side by side. Her total is 12. The soldier, whose Guard is 11, is hit. The mage, whose Guard is 13, gets to cover.
+          </p>
+        </RuleBox>
+
+        <BookHeading>Healing Spells</BookHeading>
         <p>
-          Your total must reach the enemy’s Guard, its defense number, just as it would with a sword. Fall one point short and the spell misses. A 20 on the die deals maximum damage.
-        </p>
-        <p>
-          An area spell, such as Fireball, hits a whole group. You roll the die once, then compare your total to each target’s Guard.
-        </p>
-        <p>
-          Chloe aims at a soldier and a mage talking under a porch, and she gets 12. The soldier has a Guard of 11, and his cloak catches fire. The mage has 13, and he dives behind a pillar just in time. It will be his turn soon.
-        </p>
-        <BookHeading>Restoring Health with a spell</BookHeading>
-        <p>
-          The DC is always 10, even for a major or grand spell, and the cost is the one in the table. You can heal yourself, or bring back a friend who has dropped to 0 Health.
+          The DC of a spell that restores Health is always 10, whatever its tier. Its cost is still the one in the table. Your character can heal themselves or get a companion who has dropped to 0 Health back up.
         </p>
         <p>
-          Dro’zhan, the party’s archer, is lying in the snow at 0. Oriane runs over and lays her hands on his chest. Chloe pays 1 Magicka for Healing Hands, gets 13, then rolls 1d6 and gets 4. Dro’zhan opens his eyes with 4 Health and asks where his bow went.
+          No spell heals <strong>Wounds</strong>, the lasting injuries caused by dropping to 0 Health. Treating them requires a safe night, as described in <Link href="/regles/combat">Combat and Wounds</Link>.
         </p>
+        <RuleBox label="Example" title="Getting a Companion Back Up">
+          <p>
+            Dro’zhan is at 0 Health. Oriane touches him and casts Healing Hands for 1 Magicka. Her total is 13, against a DC of 10, and she then rolls a 4 on 1d6. Dro’zhan gets up with 4 Health.
+          </p>
+        </RuleBox>
+
+        <BookHeading>Targets That Resist</BookHeading>
         <p>
-          No spell can heal Wounds, the serious injuries you take when you drop to 0 Health. That takes a safe night, as explained on the <Link href="/regles/combat">Combat and Wounds</Link> page.
+          When an opponent can resist the spell, compare the DC for its tier to 10 plus the opponent’s bonus in the skill they use to resist. The DC is the higher of the two.
         </p>
-        <BookHeading>When the target resists</BookHeading>
+        <RuleBox label="Example" title="Fooling an Officer">
+          <p>
+            Oriane casts Noise or Glimmer to lure an officer away from a door. The DC of a minor spell is 10. The officer resists with a bonus of +4, which gives 14. The DC is therefore 14.
+          </p>
+        </RuleBox>
+
+        <BookHeading>Calming an Officer or a Leader</BookHeading>
         <p>
-          A tough opponent can make your spell harder to cast. Compare the spell’s DC to 10 + the skill they resist with, and use the higher of the two.
+          The Calm spell isn’t enough to neutralize someone in command. An officer or a leader lowers their weapon for a single round and then resumes fighting. Their soldiers keep fighting in the meantime. This respite gives the party time, for example, to get an injured character back up, close a door, or ask a question.
         </p>
+
+        <BookHeading>Casting in Heavy Armor</BookHeading>
         <p>
-          You want an officer to hear footsteps so that he’ll leave the door. Noise or Glimmer is a minor spell, DC 10. But the officer has +4 to resist you, which makes 14. So 14 is what you need.
+          Spells require precise gestures. A character who wears heavy armor and has a Defense bonus of 0 takes a -2 penalty to all their spells.
         </p>
-        <BookHeading>When you’re a few points short</BookHeading>
-        <p>
-          A spell that doesn’t attack anyone still works if you fall short by 4 points or less, and the GM adds a complication.
-        </p>
-        <p>
-          A furious guard charges the party, and you cast Calm, a major spell. You needed 15 and you get 13. The guard lowers his sword and apologizes for losing his temper. But the spell has spilled over, and the party’s warrior puts down his weapon too, with a silly smile on his face. Someone will have to drag him away by the arm before the other guards arrive.
-        </p>
-        <BookHeading>Calming an officer or a leader</BookHeading>
-        <p>
-          Calm won’t end a fight against someone in command. An officer or a leader lowers their weapon for a single round, then remembers their orders. Their soldiers keep fighting the whole time. That round is long enough to pick up a wounded friend, close a door, or ask the officer a question.
-        </p>
-        <BookHeading>Casting in heavy armor</BookHeading>
-        <p>
-          Casting a spell takes precise gestures. If you wear heavy armor and have 0 in Defense, you get -2 on all your spells.
-        </p>
+
         <BookHeading>Recovering Magicka</BookHeading>
         <p>
-          Ten minutes of rest after a fight gives you back 2 Magicka. A safe night, with a roof, a fire, and someone on watch, gives you back all of it.
+          A short rest, which is ten quiet minutes after a fight, restores 2 Magicka. A safe night, spent with a roof, a fire, and someone on watch, restores all of it.
         </p>
       </BookSection>
 
-      <BookSection title="The five schools">
+      <BookSection title="The Five Schools">
         <p>
-          The tables give a few examples for each school. “Until the end of the scene” means until the party goes somewhere else or moves on to something else.
+          Each school is presented with a few spells from each tier. An effect that lasts “until the end of the scene” stops when the party moves to another location or turns to a different activity.
         </p>
         <BookHeading>Destruction</BookHeading>
         <p>
-          Destruction does harm. Armies pay a fortune for its mages, and villages put them up well away from the barns.
+          Destruction uses fire, frost, and lightning to injure or destroy. Armies pay a fortune to recruit its practitioners, while villagers dread having them anywhere near a barn.
         </p>
         <p>
-          Fire frightens animals and crowds, frost slows people down, and mages dread lightning. The damage is the same, but the GM uses the difference to describe what happens next. A burned wolf backs away, and a frozen soldier can’t keep up with you anymore.
+          The three elements deal the same damage, but the GM takes their nature into account when describing the results. Fire frightens animals and crowds, frost slows those it touches, and lightning is especially feared by mages. A burned wolf might back away, for example, and a soldier hit by frost might lose ground in a chase.
         </p>
         <Sorts liste={DESTRUCTION} />
         <BookHeading>Restoration</BookHeading>
         <p>
-          Restoration heals. People often learn it in a temple, and when a healer comes to a village, parents bring out their coughing children before the healer has even put down their pack.
+          Restoration closes injuries, counteracts poisons, and repels the undead. It is taught mainly in temples, and healers are welcome in most villages.
         </p>
         <p>
-          It also burns the undead. Roll 1d20, add your Restoration, and aim for their Guard. A minor spell deals 2d6 damage to them and a major spell 3d6, which is 1d6 more than a spell of that tier would deal to the living.
-        </p>
-        <p>
-          A skeleton blocks the stairs of a crypt, a rusty axe in its hand. Its Guard is 12. Chloe pays 1 Magicka, the die shows 10, and her +4 in Restoration brings her to 14. She rolls 2d6 and gets 9. Light shines through the skeleton’s ribs, and it backs up a step, smoking.
+          Its spells can also harm the undead. Make a Restoration roll against a DC equal to the target’s Guard. A minor spell deals 2d6 damage and a major spell 3d6, which is 1d6 more than the usual power of the tier.
         </p>
         <Sorts liste={GUERISON} />
+        <RuleBox label="Example" title="Repelling a Skeleton">
+          <p>
+            A skeleton with a Guard of 12 blocks the stairs of a crypt. Oriane spends 1 Magicka on a minor spell. The die shows 10, and her bonus of +4 in Restoration brings the total to 14. She rolls 2d6 and deals 9 damage.
+          </p>
+        </RuleBox>
         <BookHeading>Illusion</BookHeading>
         <p>
-          Illusion tricks the senses. A guard hears footsteps in an empty room, picks up his lantern to go and look, and the party walks past behind him.
+          Illusion alters perceptions and emotions. It is used to distract a guard, conceal a person, or calm a crowd. Its practitioners are viewed with suspicion and often taken for thieves.
         </p>
         <p>
-          It only affects thinking beings, so it never works on the machines that guard the old ruins. Illusionists have a bad reputation. At the inn, the person sitting next to you will count their coins again.
+          It affects only thinking beings. It therefore has no effect on the machines that guard ancient ruins.
         </p>
         <Sorts liste={ILLUSION} />
         <BookHeading>Conjuration</BookHeading>
         <p>
-          Conjuration brings a weapon or a creature out of Oblivion, the realm of the Daedra, who are more or less demons. Your dagger goes back there when the scene is over. So you can walk into a palace unarmed and have a blade in your hand by dessert.
+          Conjuration summons weapons and creatures from Oblivion, the world of the Daedra, powerful beings comparable to demons. A weapon summoned in this way returns there at the end of the scene. This makes it possible, among other things, to be armed in a place where weapons are forbidden.
         </p>
         <p>
-          A major spell also lets you question a dead person, or raise them to follow your orders. If they fight, they follow the atronach rules below.
-        </p>
-        <p>
-          Almost everywhere, this is sacrilege, because that corpse is somebody’s grandfather. Talk to the other players before you try it. Their characters will surely have opinions.
+          A major spell from this school can also be used to question a dead person, or to raise them and give them orders. If the raised dead fight, they follow the rules for the atronach described below. This practice is considered a sacrilege almost everywhere in Tamriel, the continent where the campaign takes place. Talk to the other players before you use it.
         </p>
         <Sorts liste={CONJURATION} />
+        <RuleBox label="Rule" title="Fighting Alongside an Atronach">
+          <p>
+            An atronach is a giant made of fire, ice, or lightning. A major Conjuration spell summons it until the end of the fight. A caster can control only one at a time.
+          </p>
+          <p>
+            You control the atronach, which acts right after your character without costing them an action. It has 8 Health and deals 1d6 damage. It adds a +2 bonus to its rolls, both to attack and to avoid blows. If the GM needs these values, its Guard and its Attack, the DC to avoid its blows, are both 12.
+          </p>
+        </RuleBox>
         <BookHeading>Alteration</BookHeading>
         <p>
-          Alteration transforms matter. Your skin turns as hard as wood, or you walk across a lake while a fisherman watches you go by.
+          Alteration changes the properties of matter. It hardens skin, moves objects, and makes it possible to walk on water.
         </p>
         <p>
-          It even used to let people fly, and some mages lived in towers with no stairs. The Empire banned those spells more than two hundred years ago, and almost nobody knows them now. So your character can’t fly.
+          In the past it also allowed people to fly, and some mages lived in towers without stairs. The Empire banned these spells more than two hundred years ago, and hardly anyone still knows them. Your character therefore can’t cast them.
         </p>
         <Sorts liste={ALTERATION} />
+        <RuleBox label="Rule" title="Oakflesh and Armor">
+          <p>
+            The protection from Oakflesh isn’t added to that of armor: only the better of the two applies. With light armor, which absorbs 1 damage, the spell brings the reduction to a total of 2. A blow that hits always deals at least 1 damage.
+          </p>
+        </RuleBox>
       </BookSection>
 
-      <RuleBox label="Rule" title="Fighting alongside an atronach">
+      <BookSection title="Brewing a Potion">
         <p>
-          An atronach is a giant made of fire, ice, or lightning. A major Conjuration spell summons one until the end of the fight, and you can only have one at a time.
+          Any character can brew a potion, even if they don’t know any spells. They need the right plants and an hour of quiet, and they must then succeed on a DC 12 Survival or Restoration roll.
         </p>
         <p>
-          You play it yourself, right after your character, without spending an action. Roll 1d20 and add 2, both for its attacks and to avoid a blow. It has 8 Health and deals 1d6 damage. If the GM needs them, its Guard and Attack are both 12.
+          Before the roll, choose the potion’s effect: it restores either 1d6 Health or 3 Magicka. In combat, drinking it is an action. No potion heals Wounds.
         </p>
-        <p>
-          You throw a lightning bolt at the bandit chief, who is taking cover behind a cart. Then your ice giant walks around the cart and takes a swing of its own.
-        </p>
-      </RuleBox>
-
-      <RuleBox label="Rule" title="Oakflesh and armor">
-        <p>
-          The two protections don’t stack. Only the better one counts. If you wear light armor, which stops 1 damage, Oakflesh stops 2 in total. A blow that hits always deals at least 1 damage.
-        </p>
-      </RuleBox>
-
-      <BookSection title="Brewing a potion">
-        <p>
-          Anyone can try, even without magic. You need the right plants, an hour of quiet, and a DC 12 Survival or Restoration roll.
-        </p>
-        <p>
-          Choose your potion first. One kind restores 1d6 Health, the other 3 Magicka. In the middle of a fight, drinking it takes an action. Neither one heals Wounds.
-        </p>
-        <p>
-          The party is camped near a marsh. Iszara, the warrior, crushes blue flowers in the cooking pot, and Nadia, who plays her, gets 10. She’s only 2 points short, so the potion still works, but the GM announces that tomorrow’s soup will taste the same.
-        </p>
+        <RuleBox label="Example" title="A Potion Brewed at Camp">
+          <p>
+            Iszara brews a healing potion near a marsh and gets a total of 10. She is 2 points short, which is a success with a complication. The potion works, but it leaves a bitter taste in the party’s cooking pot that will spoil the next day’s meal.
+          </p>
+        </RuleBox>
       </BookSection>
 
-      <BookSection title="Binding a spell into an object">
+      <BookSection title="Enchanting an Item">
         <p>
-          An enchanted object contains a soul. At the moment a beast dies, a mage captures its soul in a crystal called a soul gem. The mage then sets the crystal on a sword or a pair of boots, the soul passes into it, and the crystal crumbles to dust. Some mages look away when you ask whether it works on people too.
+          An enchanted item draws its power from a soul. At the moment a creature dies, a mage can capture its soul in a crystal called a <strong>soul gem</strong>. Enchanting then transfers the soul into a weapon, a garment, or a piece of jewelry, and the crystal crumbles to dust. The use of human souls is a subject that mages avoid discussing.
         </p>
         <p>
-          To make one, you need a soul gem, a workshop, and a mage of the right school. The work takes several days, so plan it between two scenarios.
+          Making an enchanted item requires a soul gem, a workshop, and a mage who practices the school that matches the desired effect. The work takes several days, so it is done between scenarios.
         </p>
         <p>
-          The object usually gives +1 in one specific situation, like boots made for climbing. Or it can cast a minor spell for free once a day, like a ring that lights up when you breathe on it.
+          An enchanted item usually gives a +1 bonus in a specific situation, like boots that make climbing easier. Alternatively, it can allow its owner to cast a minor spell once per day without spending Magicka, like a ring that produces light.
         </p>
       </BookSection>
     </BookPage>

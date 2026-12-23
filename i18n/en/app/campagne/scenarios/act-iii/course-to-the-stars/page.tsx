@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Adversaires } from '@/components/Adversaires'
 import { ALire } from '@/components/ALire'
-import { Autrement } from '@/components/Autrement'
 import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
-import { Choix } from '@/components/Choix'
 import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
@@ -16,650 +15,518 @@ export const metadata: Metadata = { title: 'Course for the Stars' }
 export default function Page() {
   return (
     <ScenarioPage id="act-iii/course-to-the-stars">
-      <BookSection title="In short">
+      <BookSection title="Introduction">
         <p>
-          Tonight, your players leave the world. At the beginning of autumn they were locked up in a mountain prison, and now they are aboard the Hope of Cyrodiil, a flying ship with a Dwemer hull, bound for Masser, the great red moon.
+          The characters board the Hope of Cyrodiil, a flying ship with a Dwemer hull, and set out for Masser, the great red moon. An ancient machine there governs the moons, and only the characters are in a position to awaken it. Meanwhile the Numidium, the High Elves’ metal giant, is marching on the Imperial City, and nothing but moonlight can hold it still.
         </p>
         <p>
-          Below them, the Numidium, a metal giant unleashed by the High Elves, is marching on the Imperial City, the capital of the Empire. Only the moons can stop it. On Masser lies a very ancient machine that controls them, and the characters are on their way to wake it.
+          The crossing takes a full night. The ship lifts off in the middle of a storm, enters the Void, the frozen expanse between Nirn and its moons, comes under attack by a band of demons, and has to be repaired in flight. It will reach Masser no matter what happens, and you can tell the players so. What is at stake is the condition of the ship on arrival and the number of passengers still alive. A ship that has taken too much damage crashes and can no longer bring anyone home, but protecting it at all costs may cost an ally their life.
+        </p>
+
+        <BookHeading>Background</BookHeading>
+        <p>
+          The departure can’t be postponed. Tonight Secunda, the small white moon, passes in front of Masser. Its pull will draw the ship to the halfway point, where Masser’s will take over. The new moon begins in two days and lasts for three, and during that time nothing will stop the Numidium.
         </p>
         <p>
-          The crossing takes one night. The ship climbs out of a storm and into the Void, the black and freezing space between Nirn and its moons. Then demons attack, and someone has to repair the hull at the end of a rope. Tell the players that the ship will get there no matter what. What they decide tonight is what shape it will be in, and who will still be on board. If they let it take too much damage, it will crash and they won’t be able to go home. If they try to protect it at any price, a friend may die.
+          The ship is powered by <strong>the heart</strong>, a large blue crystal brought back from Anvil in scenario 9. The crystal gives off a constant song that, in the Void, carries all the way to Oblivion, the world of the Daedra. Mehrunes Dagon, the Daedric Prince of Destruction, will hear it and send an officer to mark the ship so that he can find it again someday. <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, the ship’s artificer, is aware of this danger. He has kept it to himself for fear that the voyage would be called off, and he will confess during dinner (scene 4).
         </p>
         <p>
-          They can’t wait for another night. The small white moon, Secunda, passes in front of Masser this evening. It will pull the ship halfway, and then Masser will take over. In two days comes the new moon, and for three days nothing will hold the giant back.
+          <strong>The shard</strong>, the thumb-sized crystal discovered in the Hollow Brass in scenario 6, is the key to the lunar machine. <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, the High Elf archmage who rebuilt the Numidium, wants to seize it so that he can replace the history of the world with another in which the Empire does not exist. He will leave Nirn a few hours after the party, aboard a flying ship of his own. He does not appear in this scenario.
         </p>
       </BookSection>
 
-      <BookSection title="What the players don’t know">
+      <BookSection title="Running the Adventure">
         <p>
-          The ship flies thanks to a large blue crystal, its heart, which never stops singing. In the Void that song carries a very long way, as far as Oblivion, the realm of the Daedra, the demons of this universe. Prince Mehrunes Dagon, who loves destruction, will hear it and send an officer to mark the ship, so that he can find it again one day.
+          You will need the Hull points and the number of hidden faults you recorded at the end of scenario 11. The two maps below show the ship, and you can share them with the players as soon as the characters board.
         </p>
         <p>
-          <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, the ship’s artificer, knew about this danger. He kept quiet for fear that the voyage would be called off, and he will admit it at dinner.
-        </p>
-        <p>
-          Finally, <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, the High Elf archmage who rebuilt the Numidium, will take off a few hours after the party in a flying ship of his own. He wants to use the machine on the moon to replace the history of the world with another one, in which there is no Empire. What he lacks is its key, the small crystal the characters are carrying, and he means to take it from them up there. He doesn’t appear tonight.
-        </p>
-      </BookSection>
-
-      <BookSection title="Boarding">
-        <p>
-          The light is fading, and the storm is pounding on the courtyard doors. Below them, in the great cellar of the bastion, the party’s fortress, the last crates are being loaded. A pile of new blankets is waiting on the gangway, stamped with the seal of the Legion, with no note. The evening before, Legate Serena, who commands the army in the region, had asked the characters if they had enough.
-        </p>
-
-        <BookHeading>Goodbyes on the gangway</BookHeading>
-        <p>
-          Sergeant Dalia Cassia, who will be guarding the bastion’s door, has left her post for five minutes, which she isn’t used to doing. She comes to see the character who gave her a name the evening before, the person to write to if they don’t come home. She has folded the sheet of paper into her glove. “I’ve learned it by heart, in case it gets wet.” Then she points to the stairs. “When you get back, knock hard. I sleep badly, but I do sleep.”
-        </p>
-        <p>
-          Caeso, the secretary, is checking the travelers off his list as they board. When he gets to the last character, his pen stops in the air. “If I check you off, you’re gone.” Let the player answer him, or make the mark for him.
-        </p>
-        <p>
-          Then ask each player what the last thing is that their character slips into their pack.
-        </p>
-        <Autrement titre="If Dalia is dead">
-          <p>
-            Corporal Tarn, who took over from her, keeps the paper and guards the door. He makes the same promises, in a less steady voice.
-          </p>
-        </Autrement>
-
-        <BookHeading>Your traveling companions</BookHeading>
-        <p>
-          Introduce them as they come aboard. Helvion is already on deck. This burly man of fifty-five grumbles from morning to night and checks everything three times, ever since a mine pump he approved without inspecting it killed two men. His life is at risk tonight, so make the players love him: he gives a character his own blanket, then scolds them for folding it badly.
-        </p>
-        <p>
-          <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>, a magister of the Synod, one of the great schools of magic, is reciting the regulations to her three students. Sharp-eyed Aude climbs up a rope because the gangway is crowded. Tiberius is carrying his own bag and the other two’s. Corvus, the youngest, comes up, goes back down, and stays rooted at the bottom. A character can go and get him. Their work is called weaving: they take turns around the heart, calming it with spells, because without them it would race out of control.
-        </p>
-        <p>
-          <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, the spy from the rival school, the College of Whispers, found the best hammock before anyone else. She and Calara have signed a truce and no longer speak to each other. They talk through Helvion, who repeats what they say.
-        </p>
-        <p>
-          <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, the scholar behind the voyage, has settled in near the helm with his notebooks and his scratched glasses. <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>, the ambassador of the Dark Elves, comes aboard in ceremonial dress if the party is still his ally.
-        </p>
-        <Autrement titre="If Irius died in scenario 11">
-          <p>
-            Calara sits in his place with his notebooks and curses his handwriting. During the crossing, she tells the stories he used to tell, reading his notes aloud.
-          </p>
-        </Autrement>
-      </BookSection>
-
-      <BookSection title="A tour of the ship">
-        <p>
-          Show the players both maps while Helvion takes the characters around. The deck is open to the sky, with a rail along its edge. Its panes of enchanted glass will hold the air in once the ship is in the Void. At the front, a glassed-in cabin houses the helm, the pilot’s wheel.
+          The deck is open to the sky. The railing around it is fitted with panes of enchanted glass, which hold in the air once the ship is in the Void. At the bow, a glass cabin houses the helm.
         </p>
         <Plan id="act-iii/course-to-the-stars" cle="pont" />
         <p>
-          Two hatches with ladders lead below deck. The forward hatch opens into the dormitory, and the aft hatch into the storeroom, where the food and tools are kept. The passageway runs between them, a corridor so narrow that two people can’t pass each other in it. Halfway along is the only door to the heart chamber.
+          Two hatches lead belowdecks by ladder. The forward hatch opens into the dormitory, and the aft hatch into the storeroom, where the food and tools are kept. The two rooms are connected by the passageway, a corridor too narrow for two people to pass each other. The only door to the heart chamber is halfway along it.
         </p>
         <Plan id="act-iii/course-to-the-stars" cle="dessous" />
-        <p>
-          Don’t let the players confuse the heart, brought back from Anvil in scenario 9, with the shard, the thumb-sized crystal found in scenario 6 in the Hollow Brass. The shard is the key to the machine. This evening Calara gives the party back the lead casket that muffles its song. Ask who is carrying it. If nobody volunteers, it goes in the storeroom.
-        </p>
 
-        <BookHeading>The state of the ship</BookHeading>
-        <p>
-          Helvion goes below to light the heart. In the middle of the table, write down the Hull points you noted at the end of scenario 11, which measure how sound the ship is. If the saboteur Lucan did damage that nobody noticed, it shows now: a part rattles, a protective sign on the hull goes out. Take off 1 point for each fault, without going below 2.
-        </p>
-        <Autrement titre="If the players never found the saboteur">
+        <RuleBox title="Successes and Failures" label="Rule">
           <p>
-            Helvion comes back up with a split part. The break is too straight to be an accident. It was made with a saw. He takes out his inspection slips and compares the signatures.
+            Unless stated otherwise, a roll is a failure only if it falls short of the DC by 5 points or more. If it falls short by 1 to 4 points, the action succeeds with a minor complication. Station rolls, Composure rolls, and combat rolls, however, fail if they miss by even a single point. See <Link href="/regles">the rules</Link> for details.
+          </p>
+        </RuleBox>
+        <RuleBox title="Hull" label="Rule">
+          <p>
+            Hull points measure how sound the ship is. Write the total where everyone can see it and keep it up to date. The ship needs at least 2 on arrival to land undamaged and be able to make the return trip.
           </p>
           <p>
-            “Lucan Meroval. Lucan Meroval. And here, him again.” He folds the papers in four. “He used to ask me how my back was. Every morning.”
+            A ship at 0 Hull points can still fly, but it will crash on Masser. From then on, each point it would lose instead deals 1d6 damage to the nearest character.
+          </p>
+        </RuleBox>
+        <RuleBox title="The Three Stations" label="Rule">
+          <p>
+            During liftoff (scene 2) and the repair (scene 6), three stations must be manned at the same time. The players divide them up, one character to a station, and each of those characters makes a single roll. A character without a station can help another and give them a +2 bonus.
+          </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li><strong>The helm.</strong> Lore (sky and stars) or Perception.</li>
+            <li><strong>The weaving.</strong> Alteration or Composure. The ship’s mages take turns around the heart, soothing it with spells to keep it from surging out of control.</li>
+            <li><strong>The deck.</strong> Athletics, for the ropes and hatches.</li>
+          </ul>
+          <p>
+            When a roll fails, even by one point, the player chooses between two consequences: the ship loses 1 Hull point, or the character shields the ship and takes 1d6 damage.
           </p>
           <p>
-            <Pnj slug="saboteur-lucan-meroval">Lucan</Pnj>, the friendly man from the works, was working for the High Elves. He is no longer in the cellar. If the players want to go after him, Helvion holds them back: once the heart has been put out, it can’t be lit again the same evening. So Lucan escapes into the night.
-          </p>
-        </Autrement>
-
-        <RuleBox title="The three stations" label="Rule">
-          <p>
-            At takeoff, and again during the repair, three stations have to be manned at the same time. The players divide them up, one character per station, and each one rolls once.
-          </p>
-          <p>
-            <strong>The helm</strong> uses Lore (sky and stars) or Perception, <strong>the weaving</strong> uses Alteration or Composure, and <strong>the deck</strong>, with its ropes and hatches, uses Athletics. A character without a station can help someone at theirs and give them +2.
-          </p>
-          <p>
-            <strong>Failed roll, even by one point.</strong> The player chooses: the ship loses 1 point of Hull, or their character takes the blow for it and loses 1d6 Health.
-          </p>
-          <p>
-            <strong>Empty station.</strong> An ally mans it. Roll 1d20: on a 10 or less, the ship loses 1 point of Hull.
-          </p>
-          <p>
-            <strong>Hull at 0.</strong> The ship still flies, and it will crash on arrival. From now on, each point lost hurts the nearest character instead, for 1d6 Health.
+            An empty station is manned by an ally. Roll 1d20: on a 10 or lower, the ship loses 1 Hull point.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Takeoff">
-        <Autrement titre="If the enemy army has surrounded the bastion">
-          <p>
-            The clock in scenario 11 was full, and High Elf archers are watching the courtyard. Warn the players before they divide up the stations: with arrows flying, the deck station goes up to DC 15. If the Imperial fleet attacked Alinor, the enemy capital, that army has gone back to defend it and nobody shoots.
-          </p>
-        </Autrement>
+      <BookSection title="1. Boarding">
         <p>
-          When everyone is aboard, read this text and go straight into the question.
+          The scenario begins late in the afternoon in the great cellar of the bastion, the party’s stronghold. The storm is pounding on the courtyard panels above the ship while workers load the last crates. Ask each player what their character packs last.
         </p>
-        <ALire>
-          <p>
-            The courtyard doors swing open above you, and all the rain that had gathered on them crashes down on the deck at once. Beneath your feet, the heart begins to sing, a note so low that the ropes tremble.
-          </p>
-          <p>
-            The scaffolding slides downward. The workers go by one at a time, level with you, then below you. The ship is rising. The black sky widens, and a gust of wind rushes into the cellar. Everything tilts. The hull scrapes the wall in a shower of sparks. Below deck, one of the mages screams, and the heart’s note goes sour. A rope as thick as your arm snaps loose and whips across the deck at head height.
-          </p>
-        </ALire>
+
+        <BookHeading>Farewells</BookHeading>
         <p>
-          The helm, the heart, the rope. Who runs where?
+          <Pnj slug="sergeant-dalia-cassia">Sergeant Dalia Cassia</Pnj> will guard the bastion while the party is away. She is waiting near the gangplank for the character who, the day before, gave her the name of someone to notify. She has learned the name by heart in case the paper is lost, and she promises to stay at the gate until they return. If Dalia is dead, her replacement, Corporal Tarn, takes this role with less confidence.
         </p>
-        <Choix
-          titre="The three stations at takeoff"
-          options={[
-            {
-              quoi: 'Take the helm',
-              test: 'Lore (sky and stars) or Perception DC 13',
-              suite: 'The ship rights itself and shoots through the opening, a hand’s breadth from the edge. The pilot gets +2 if Irius’s calculations were checked in scenario 10 and found to be correct.'
-            },
-            {
-              quoi: 'Help the mages with the weaving',
-              test: 'Alteration or Composure DC 13',
-              suite: 'Fear has broken the four mages’ rhythm. The character beats time on the floorboards, and their voices come back together.'
-            },
-            {
-              quoi: 'See to the deck',
-              test: 'Athletics DC 13',
-              suite: 'The character catches the rope in midair, ties it down, then slams the aft hatch shut with a shoulder. Rain had been getting into the storeroom that way.'
-            }
-          ]}
-        />
         <p>
-          Once all three rolls are made, the ship is out, and those on deck see the courtyard dropping away.
+          <Pnj slug="aide-caeso-vibius">Caeso</Pnj>, the secretary, checks off the travelers’ names as they board. He hesitates over the name of the last character, because checking it would make the departure final. The player can reassure him or check off the name themselves.
         </p>
-        <ALire>
-          <p>
-            Down below, dozens of people are waving their caps in the downpour. In the middle of them, a small, drenched man clutches a list to his chest and doesn’t move. Near the door, someone is holding up a lantern at arm’s length. The faces fade first, then the courtyard, then the walls. You can still see the lantern when the clouds close.
-          </p>
-        </ALire>
+
+        <BookHeading>The Passengers</BookHeading>
         <p>
-          The small man is Caeso, and the lantern is Dalia’s, or Tarn’s. Ask if anyone answers them, and how. A light or a spell could be seen from below, and the lantern would swing in reply.
+          Introduce the party’s traveling companions as they come aboard.
+        </p>
+        <p>
+          <strong>Helvion Sarn</strong>, a sturdy artificer of fifty-five, grumbles constantly and inspects every part three times. He once approved a mine pump without checking it, and it killed two men. He gives his own blanket to one of the characters, then scolds them for folding it badly. He will risk his life in scene 6.
+        </p>
+        <p>
+          <strong><Pnj slug="magister-calara-vorian">Calara Vorian</Pnj></strong>, a magister of the Synod, one of the Empire’s two great schools of magic, directs the weaving with her three students. Aude has sharp eyes, and Tiberius carries his fellow students’ bags along with his own. Corvus, the youngest, is afraid to board and stays at the foot of the gangplank until someone comes to get him.
+        </p>
+        <p>
+          <strong><Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj></strong> is a spy for the College of Whispers, the Synod’s rival school. She and Calara have agreed to a truce, but they refuse to speak to each other and communicate through Helvion.
+        </p>
+        <p>
+          <strong><Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj></strong>, the scholar who first proposed the voyage, settles in near the helm with his notebooks. If he died in scenario 11, Calara takes his place and reads his notes aloud. She then provides all the information attributed to Irius in this scenario.
+        </p>
+        <p>
+          <strong><Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj></strong>, the Dark Elf ambassador, boards in ceremonial dress if he is still the party’s ally.
+        </p>
+
+        <BookHeading>The Shard</BookHeading>
+        <p>
+          Calara hands the characters the shard, sealed in a lead casket that muffles its song. Ask who is carrying it. If no one volunteers, the casket goes in the storeroom. Make sure the players understand the difference between the shard, which is the key to the machine, and the heart, which makes the ship fly.
+        </p>
+
+        <BookHeading>Sabotage</BookHeading>
+        <p>
+          Helvion goes below to light the heart, which reveals any faults that the saboteur Lucan caused and that went unnoticed in scenario 11. A part begins to rattle, or a protective sign goes dark on the hull. The ship loses 1 Hull point per fault, but this can’t reduce it below 2 points.
+        </p>
+        <p>
+          If the saboteur was never unmasked, Helvion finds a part that has been sawed through and compares the signatures on his inspection slips. They all point to <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, a well-liked member of the construction crew who was in fact working for the High Elves. Lucan has already left the cellar. If the characters want to go after him, Helvion talks them out of it: the heart is lit, and if it goes out, it can’t be lit again tonight. Lucan therefore gets away.
         </p>
       </BookSection>
 
-      <BookSection title="Above the clouds">
+      <BookSection title="2. Liftoff">
         <p>
-          For a few minutes there is nothing to see but gray. Everyone comes back up on deck. Leave a silence, then read slowly.
+          When all the passengers are aboard, read or paraphrase the following text.
         </p>
         <ALire>
           <p>
-            The rain stops all at once. You have just broken through the clouds, and the streaming deck is bathed in golden light. The sun is setting. The storm stretches to the horizon like a white sea, with lightning underneath. Straight ahead is Masser. From the ground you could see only a crescent of it. From here you can make out the whole disk, immense, a red that is almost black, and the small white moon is passing in front of it.
+            The courtyard panels swing open, and the rainwater pooled on top of them crashes down onto the deck. A deep note rises from the hold and sets the rigging humming. Slowly, the ship lifts between the scaffolds.
           </p>
           <p>
-            The clouds open over the Imperial City, no bigger than a coin beside its lake. On the plain, a speck of brass gleams, motionless. The clouds close. When they part again, the speck is closer to the city.
+            Then a gust of wind rushes in through the opening and knocks the ship onto its side. The hull scrapes against stone in a shower of sparks. Someone cries out belowdecks, and the note wavers off key. A rope as thick as your arm snaps and lashes through the air at head height.
           </p>
         </ALire>
         <p>
-          It is the Numidium, which moves forward whenever a cloud hides the moon from it. Let the players guess. If they need it, Calara, who is counting the seconds under her breath, tells them. “It walks when they close. In two days, it won’t need the clouds.”
+          Ask the players to divide up the three stations. Each roll has a DC of 13.
+        </p>
+        <p>
+          <strong>The helm.</strong> The pilot must right the ship and steer it through the opening without hitting the edge. They have a +2 bonus if Irius’s calculations were checked and found to be correct in scenario 10.
+        </p>
+        <p>
+          <strong>The weaving.</strong> Fear has thrown the four mages out of rhythm. The character must set the tempo so that their voices come back into harmony.
+        </p>
+        <p>
+          <strong>The deck.</strong> The character must catch and tie off the broken rope, then close the aft hatch, where water is pouring into the storeroom.
         </p>
 
-        <BookHeading>What each of them looks for</BookHeading>
+        <BookHeading>If the Enemy Army Is Besieging the Bastion</BookHeading>
         <p>
-          Corvus has come up to the rail in spite of his fear. “My mother runs an inn in that valley. I wrote and told her I was copying books.” He leans out a little farther. “Do you think she saw us go by?”
+          If the clock in scenario 11 was full, High Elf archers shoot at the ship and the deck roll becomes DC 15. Warn the players before they choose their stations. The siege does not take place if the Imperial fleet attacked Alinor, the enemy capital, because the army has gone back to defend it.
         </p>
+
+        <BookHeading>Leaving the Bastion</BookHeading>
         <p>
-          When someone has answered him, ask each player what their character is looking for down there: a house, someone they love, or the inn at Leanwell, their refuge in scenario 3. They write it on their character sheet. It is their character’s anchor, their reason to come home.
+          Once all three rolls have been made, the ship clears the cellar. Read or paraphrase the following text.
         </p>
-        <RuleBox title="What the anchor is for" label="Rule">
+        <ALire>
           <p>
-            A failed Composure roll gives -2 to all rolls, and it normally takes an ally’s action to shake it off. From now on, if an ally shouts out the character’s anchor, for example “Think of your mother’s inn!”, the -2 vanishes at once and the ally keeps their action.
+            The courtyard falls away beneath the hull. Down in the pouring rain, dozens of people are waving their caps around one small man who stands perfectly still, holding a list to his chest. Near the gate, someone is lifting a lantern at arm’s length. You can see its glow until the clouds close over the fortress.
+          </p>
+        </ALire>
+        <p>
+          The small man is Caeso, and the lantern belongs to Dalia or Tarn. If a character answers with a light or a spell, the lantern swings back and forth in reply.
+        </p>
+      </BookSection>
+
+      <BookSection title="3. Above the Clouds">
+        <p>
+          After several minutes of gray, the ship climbs above the storm and the passengers gather on deck.
+        </p>
+        <ALire>
+          <p>
+            All at once the rain stops, and golden light floods the deck. The sun is setting over a sea of white clouds that flickers with lightning and stretches to the horizon. Ahead of the bow looms Masser, an immense disk of red so dark it is almost black, with the small white moon sliding across its face.
           </p>
           <p>
-            The rule applies until the final session. For your eyes only: in scenario 15, the machine can erase an anchor forever.
+            A gap in the clouds reveals the Imperial City, tiny beside its lake. On the plain nearby gleams a speck of brass, motionless. The clouds close. When they part again, the speck is nearer to the city.
+          </p>
+        </ALire>
+        <p>
+          The speck is the Numidium, which advances whenever a cloud hides the moon from it. If the players don’t work this out, Calara, who has been timing each movement, explains it to them. She adds that in two days, the giant will no longer need the clouds.
+        </p>
+
+        <BookHeading>Anchors</BookHeading>
+        <p>
+          Corvus is searching for the valley where his mother keeps an inn. He wrote to her that he was copying books, and he asks the characters whether they think she saw the ship go by. Then ask each player what place or person their own character looks for. It might be a house, a loved one, or the inn at Leanwell, where the party took refuge in scenario 3. This is the character’s <strong>anchor</strong>, the reason they want to go home. Each player writes it down on their character sheet.
+        </p>
+        <RuleBox title="Anchors" label="Rule">
+          <p>
+            A character who fails a Composure roll has a -2 penalty on all rolls, and an ally normally has to spend their action to steady them. From now on, an ally only needs to shout the character’s anchor, for example “Think of your mother’s inn!” The penalty ends immediately, and the ally keeps their action.
+          </p>
+          <p>
+            This rule applies until the end of the campaign. Don’t tell the players that the machine will be able to erase an anchor permanently in scenario 15.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="A long night in the Void">
+      <BookSection title="4. A Night in the Void">
         <p>
-          The sky turns violet, then black. The next few hours are calm, and each character recovers 1d6 Health and 2 Magicka. Take your time, because this is where the players will grow attached to the people they will have to protect later.
+          The ship leaves Nirn’s sky and flies for several hours without incident. Each character regains 1d6 Health and 2 Magicka.
         </p>
         <ALire>
           <p>
-            The wind drops, and it doesn’t come back. Along the rail, the glass panes light up one after another. Your feet gently leave the deck. In front of Tiberius’s nose floats a drop of water the size of a walnut, escaped from his canteen. He goes cross-eyed looking at it and doesn’t dare move.
+            The wind dies away completely. One by one, the glass panes light up along the railing, and everything that isn’t tied down drifts gently off the floor. A drop of water the size of a walnut has escaped from a canteen and hangs in front of Tiberius’s face.
           </p>
           <p>
-            There are stars above you, on every side, and beneath the hull. Behind the ship floats a blue ball, and it is the entire world. Half of it is already in darkness. Cities are lighting up there by the dozen. Between the sea and the great lake, a long strip stays black.
+            Stars shine on every side, even beneath the hull. Behind the ship floats Nirn, a blue sphere half sunk in night, where the lights of cities are coming on. Between the sea and the great lake, one long strip stays dark.
           </p>
         </ALire>
         <p>
-          That strip is the path the Numidium has taken from the coast. If anyone asks, Helvion looks for Kvatch, the city that was destroyed, and points to the spot where it ought to be shining.
-        </p>
-        <p>
-          Everyone is almost weightless and gets around by pulling themselves along the ropes. Each character makes a Composure roll, DC 12, against vertigo. On a failure, they cling on with -2 to their rolls until someone shouts their anchor, which gives you a chance to try out the rule. Note who succeeds: they will get a bonus at the helm later in the night.
+          The dark strip is the path the Numidium has taken from the coast. If asked, Helvion points out where Kvatch stood, a city the giant destroyed.
         </p>
 
-        <BookHeading>Dinner in the corridor</BookHeading>
+        <BookHeading>Vertigo</BookHeading>
         <p>
-          There is no dining room, so dinner is served in the passageway, with everyone in a row, their backs against one wall and their knees against the other. To let someone through, the entire row has to get up and back into the storeroom. Put the players through this at least once, since they will be fighting here later on. And Helvion’s soup won’t stay in the bowls. It drifts out in quivering balls that have to be caught with a spoon.
+          The passengers weigh next to nothing and get around by pulling themselves along ropes. Each character makes a DC 12 Composure roll. On a failure, the character clings to whatever is within reach and has the usual -2 penalty until an ally shouts their anchor, which gives the players a chance to try out the rule. Note which characters succeed, because they will have a bonus at the helm in scene 6.
         </p>
 
-        <BookHeading>Irius talks about the lost ships</BookHeading>
+        <BookHeading>Dinner</BookHeading>
         <p>
-          Irius raises his spoon like a glass. “To the Mananauts. They hated their soup too. Sorry, I’m starting at the end.” He is talking about the Empire’s explorers of long ago. “They made the round trip twice a year. I’ve read all their notebooks. And then one year, no more ships came back from Masser. Twenty years I’ve been looking for a name, a letter. Nothing.”
+          The meal is served in the passageway, where the diners sit in a row with their backs to one wall and their knees against the other. Whenever someone wants to get by, the whole row has to stand up and back into the storeroom. Make it clear to the players how cramped the space is, because the characters may be fighting here in scene 5.
         </p>
         <p>
-          Corvus asks in a small voice if they will have to wait for the moons to get home too. “No, no!” Irius answers. “To go up, we need them to pull us. On the way back, it’s Nirn that pulls us, any night we like. All we have to do is fall. Gently, I mean.”
+          <strong>The lost ships.</strong> Irius raises a toast to the Mananauts, the Empire’s explorers of old, who traveled to Masser twice a year. One year, none of their ships returned, and he has spent twenty years trying to learn what happened to them. Make sure the players remember this story: in scenario 13, a woman will ask them about one of those ships. When Corvus worries about the trip home, Irius tells him that it doesn’t depend on the moons. Nirn itself draws the ship back, and they can make the descent on any night.
         </p>
         <p>
-          Make sure the players remember the story of the ships. In scenario 13, on the moon, a woman will ask them if one of those ships made it home.
+          <strong>The future of the machine.</strong> Calara and Silene argue by way of Helvion, who finally refuses to repeat what they say. Forced to speak to each other, they lay out their positions. Calara wants to preserve the machine and study it once the giant has been stopped. Silene wants it destroyed, since anyone who stole the plans could build another. They then ask the characters what they think. Write down their exact answers, because the two women will remind them of what they said in scenario 15, when the time comes to choose.
+        </p>
+        <p>
+          <strong>The chronicle of the voyage.</strong> If Vedran is aboard, he is looking for someone to write an account of the journey. The elders of his people will have it recorded that no one was afraid, and he would like his daughter to be able to read the truth as well, including the mistakes and the deaths. He can’t write it himself, because no one believes what an ambassador writes. Note the name of the character who accepts, for the epilogue of scenario 15.
         </p>
 
-        <BookHeading>Calara and Silene argue</BookHeading>
+        <BookHeading>Helvion’s Confession</BookHeading>
         <p>
-          Helvion is eating wedged between the two rivals. Corvus has fallen asleep, and his soup is drifting off toward the ceiling.
+          By the end of the meal, Helvion still hasn’t eaten anything. For the past hour, the song of the heart has been growing louder behind the door. He admits that the Dwemer journal from the Hollow Brass, the one that supplied the departure date, had eleven warnings in its margins, and that he asked the translators to leave them out. In the Void, the heart can be heard from very far away, and it attracts creatures. He had hoped the ship would be too small to interest them. “You would have called it off.”
         </p>
         <p>
-          “Helvion, tell the magister that her student’s dinner is leaving.”
+          Helvion accepts whatever blame the characters lay on him. The heart can’t be silenced without stopping the ship, but the characters can prepare. If they organize watches and tie themselves to the railing, the Perception roll at the start of scene 5 is DC 12. If they take no precautions, they are not tied on, and the roll becomes DC 15. Note also whether they think to close the hatches.
         </p>
-        <p>
-          “Inform that lady that article nine forbids waking a mage at rest.”
-        </p>
-        <p>
-          “This corridor’s one step wide,” says Helvion. “Sort it out yourselves.”
-        </p>
-        <p>
-          With no interpreter, they finally have it out. “When the giant has been stopped, that machine will belong to scholarship,” says Calara. “We keep it and we study it.” Silene catches Corvus’s soup in a cup. “And the first person to steal the plans builds another one. We break it.” They both turn to the characters. “What about you?”
-        </p>
-        <p>
-          Write down the answers word for word. In scenario 15 the choice will be real, and both women will remember what was said.
-        </p>
-        <Autrement titre="If Vedran is aboard">
-          <p>
-            Vedran is looking for a chronicler. “Where I come from, the elders will have it written that we were never afraid. My daughter will read that. I would like her to have the truth as well, with our mistakes and our dead.” He can’t do it himself. “I am an ambassador. Nobody believes what I write.” If a character promises, note their name for the epilogue of scenario 15.
-          </p>
-        </Autrement>
 
-        <BookHeading>Helvion admits he hid a danger</BookHeading>
+        <BookHeading>Holes in the Sky</BookHeading>
         <p>
-          Save this scene for the end of the meal. Through the door, the song of the heart has been getting louder for an hour, and Helvion hasn’t eaten a thing.
+          After the meal, the characters go back up on deck. Aude keeps watch at the stern, while Calara, Tiberius, and Corvus return to the heart. Irius tells the characters where the stars come from. When the world was being created, some of the gods realized that the work would drain them of their power, and they fled through the sky. Each one left a hole behind, the largest of which is the sun, and it is through these openings that light and magic flow down onto Nirn. Ever since he was a child, Irius has dreamed of seeing what lies on the other side. A character can reply with a legend of their own people.
         </p>
         <p>
-          “The Dwemer journal, the one from the Hollow Brass, that told us which evening to leave. There are notes in the margins. Eleven warnings. I asked the translators to skip them.”
+          If Irius is dead, Calara reads this legend from his notebooks before going below for the weaving. In the margin, he had written a reminder to ask her whether it was possible to see through the holes, and she admits that she doesn’t know. Scene 5 begins shortly afterward.
         </p>
-        <p>
-          “Warnings about what?” asks Calara.
-        </p>
-        <p>
-          “About the heart. Out here you can hear it from a long way off, and there are things that come to look. I figured we were too small to interest them. I figured. I didn’t check.” He puts down his bowl, which floats right back up. “If I’d told you, you wouldn’t have come.”
-        </p>
-        <p>
-          Let the players answer him. He accepts every reproach. There is no way to silence the heart without stopping the ship, but there is time to prepare.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Prepare for an attack',
-              suite: 'The characters set up watches and tie themselves to the rail. At the start of the fight, the Perception test to act first is DC 12. If the players think to close the hatches, note that as well.'
-            },
-            {
-              quoi: 'Hope that nothing comes',
-              suite: 'Nobody is tied on, the attack takes them by surprise, and that Perception test goes up to DC 15.'
-            }
-          ]}
-        />
-
-        <BookHeading>The holes in the sky</BookHeading>
-        <p>
-          After the meal, the characters go back up for some air. Aude is on watch at the stern. The other three mages have gone down to the heart. Irius is leaning on the rail with his nose in the air.
-        </p>
-        <p>
-          “Holes. The stars, I mean. When the gods built the world, some of them realized it was going to cost them their strength, and they ran away through the sky. Each one made a hole. The biggest is the sun. The light pours in from the other side, and all the magic with it.”
-        </p>
-        <p>
-          He wipes his glasses and puts them back on. “When I was little, I wanted to look through. I think we’d have to get closer still.” If a character has another legend about the stars, from their people or their grandmother, this is the time to tell it. Then Aude calls them.
-        </p>
-        <Autrement titre="If Irius is dead">
-          <p>
-            Calara has stayed on deck for a moment with his notebooks. She reads out the legend, then the note he added in the margin: “Ask Calara if you can look through.” She closes the notebook and answers that she doesn’t know, then goes down to the weaving.
-          </p>
-        </Autrement>
       </BookSection>
 
-      <BookSection title="Demons attack the ship">
+      <BookSection title="5. The Attack on the Ship">
+        <p>When Aude calls the characters over, read or paraphrase the following text.</p>
         <ALire>
           <p>
-            “There’s a star that’s getting bigger,” says Aude. She points it out to you, a red dot, a little to the left of Nirn.
+            Aude points to a red dot, a little to the left of Nirn. “There’s a star over there, and it’s getting bigger.” The dot stretches, then tears open.
           </p>
           <p>
-            The star stretches, then tears open. The ship lurches, something grinds beneath the hull, and you are thrown against the rail. Now there is a great hole in the sky. Out of it come the glow of a forge, a smell of burning, and hundreds of little winged beasts. They are biting each other to get to the front, and they are coming toward you.
+            A jolt heaves the ship upward and throws everyone against the railing. Metal groans somewhere in the hull. A gaping hole has opened in the sky, and out of it come a glow like a forge and the smell of burning. Hundreds of small winged creatures burst through and dive toward the deck.
           </p>
         </ALire>
         <p>
-          These are Dagon’s imps. In the second round his officer will follow them, to carve a mark on the door of the heart chamber. The grinding came from one of the hull plates, bent by the jolt. The characters will discover it after the battle.
+          These creatures are imps in the service of Mehrunes Dagon. They are clearing the way for an officer, who arrives in the second round and intends to carve a mark on the door of the heart chamber. The groaning came from a hull plate that was bent by the jolt. No one notices it until the fight is over.
+        </p>
+        <p>
+          The fight lasts no more than four rounds. The characters don’t have to defeat all their opponents. They need to limit the damage to the Hull, protect the mages, and keep the officer away from the door until the end of the fourth round.
         </p>
         <Plan id="act-iii/course-to-the-stars" cle="attaque" />
 
-        <BookHeading>Who fights on deck and who goes below</BookHeading>
+        <BookHeading>Setting Up the Fight</BookHeading>
         <p>
-          Tell the players what their characters see. Most of the imps swoop down on the deck and gnaw at the protective signs on the hull. The others head straight for the hatches. Below, Calara, Tiberius, and Corvus are weaving around the heart. If they stop, it will race out of control, so they can’t defend themselves.
+          Before the first round, each player makes a Perception roll, at DC 12 if the party prepared and DC 15 if it did not. Each round, the characters who succeeded act first, then the opponents, then the characters who failed.
         </p>
-        <Plan id="act-iii/course-to-the-stars" cle="coursive" />
-        <Choix
-          titre="Where to stand"
-          options={[
-            {
-              quoi: 'Fight on deck',
-              suite: 'This protects the Hull. A character who jumps or climbs makes an Athletics roll, DC 13. If they fail it by 5 points or more, they go overboard. If they are tied on, they climb back by themselves and lose their next action. If not, they lose 1d6 Health per round until a companion spends an action to throw them a rope.'
-            },
-            {
-              quoi: 'Hold the passageway',
-              suite: 'This protects the mages. The corridor is so narrow that a single character on their feet stops the imps, with no roll.'
-            },
-            {
-              quoi: 'Open the shard’s casket',
-              suite: 'The small crystal sings brighter than the big one. Every swarm goes for whoever is holding it, and leaves the hull and the mages alone for as long as they keep it in their hand. The officer ignores it.'
-            }
-          ]}
-        />
+        <p>
+          Next, describe the situation to the players. Most of the imps swoop down on the deck and gnaw at the protective signs on the hull, while the rest make for the hatches. In the heart chamber, Calara, Tiberius, and Corvus are keeping up the weaving. If they stop, the heart will surge out of control, so they can’t defend themselves. Ask each player whether their character fights on deck or goes down to the passageway.
+        </p>
+        <p>
+          The imps fight in swarms. Each swarm counts as a single opponent and attacks the nearest character. Allies defend themselves without rolling. Silene and Vedran can each give a +2 bonus to a character next to them, once during the fight.
+        </p>
 
-        <RuleBox title="The fight, round by round" label="Rule">
+        <BookHeading>The Deck</BookHeading>
+        <p>
+          Characters on the deck protect the Hull by destroying the swarms. Anyone who attempts a jump or a climb makes a DC 13 Athletics roll. On a failure, the character goes overboard. If they are tied on, they climb back up unaided but lose their next action. Otherwise, they take 1d6 damage per round until a companion spends an action to throw them a rope.
+        </p>
+
+        <BookHeading>The Passageway</BookHeading>
+        <Plan id="act-iii/course-to-the-stars" cle="coursive" />
+        <p>
+          Characters in the passageway protect the mages. The corridor is so narrow that a single character on their feet is enough to stop the imps, with no roll required.
+        </p>
+
+        <BookHeading>The Shard as Bait</BookHeading>
+        <p>
+          The shard’s song is clearer than the heart’s. If a character opens the casket and holds the crystal in their hand, all the swarms rush at that character and leave the hull and the mages alone. The officer pays it no attention.
+        </p>
+
+        <RuleBox title="How the Fight Unfolds" label="Rule">
           <p>
-            The imps fight in swarms, and each swarm counts as a single opponent that attacks the nearest character. The allies hold their own without any rolls. All Silene and Vedran can do is give +2 to a character next to them, once each.
+            Apply the following events in order. End-of-round effects occur once everyone in the fight has acted.
           </p>
+          <div className="table-wrap">
+            <table className="stat-table">
+              <thead>
+                <tr>
+                  <th>Round</th>
+                  <th>During the round</th>
+                  <th>At the end of the round</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1</strong></td>
+                  <td>One swarm appears for every two characters, rounded up. The first enters the passageway, and the others attack the deck. If the hatches are closed, the first swarm is held up for this round, which it spends gnawing through them.</td>
+                  <td>No effect.</td>
+                </tr>
+                <tr>
+                  <td><strong>2</strong></td>
+                  <td>The officer lands at the stern and addresses the party.</td>
+                  <td>If any swarm remains on the deck, the ship loses 1 Hull point. If a swarm is in the passageway and no one is guarding it, Tiberius is seriously injured and can’t weave for the rest of the night. If the hatches were closed, Tiberius is not in danger until the end of round 3.</td>
+                </tr>
+                <tr>
+                  <td><strong>3</strong></td>
+                  <td>One last swarm arrives on the deck. The officer goes down through the aft hatch, tearing it off if it is closed, and walks toward the door of the heart chamber.</td>
+                  <td>If any swarm remains on the deck, the ship loses 1 Hull point.</td>
+                </tr>
+                <tr>
+                  <td><strong>4</strong></td>
+                  <td>The officer continues to advance or fight.</td>
+                  <td>If he has reached the door, he carves his mark on it. In any case, he calls back his imps and the fight ends.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <p>
-            <strong>Round 1.</strong> Count one swarm for every two characters, rounded up. The first goes into the passageway and the others onto the deck. If the hatches are closed, the first one spends this round gnawing through them.
-          </p>
-          <p>
-            <strong>Round 2.</strong> The officer lands at the stern and speaks. At the end of the round, if there is still a swarm on deck, the Hull loses 1 point. If there is a swarm in the passageway and nobody is holding it, Tiberius is badly wounded and won’t weave again tonight. With the hatches closed, this only happens at the end of round 3.
-          </p>
-          <p>
-            <strong>Round 3.</strong> One last swarm arrives on deck. The officer goes below by the aft hatch, ripping it off if he has to, and walks toward the door of the heart chamber. At the end of the round, the Hull loses another 1 point if there is still a swarm on deck.
-          </p>
-          <p>
-            <strong>Round 4.</strong> If the officer has reached the door, he carves his mark there at the end of the round. Mark or no mark, he then calls back his beasts and the fight stops.
-          </p>
-          <p>
-            If the officer is driven off sooner, the hole closes, the swarms flee, and it is over at once.
+            If the officer is driven off before the end of round 4, the hole closes, the swarms flee, and the fight ends immediately.
           </p>
         </RuleBox>
 
-        <BookHeading>The demons’ officer</BookHeading>
+        <BookHeading>The Officer</BookHeading>
         <p>
-          A tall warrior in black armor steps out of the hole and comes down toward the characters, walking on the Void as if on a staircase. He is a Dremora, a demon soldier, with the rank of kynreeve, the equivalent of a captain. The imps make way for him. His eyes search for whoever is in command.
+          In round 2, a warrior in black armor steps out of the hole and comes down toward the ship, walking through the Void as if on a staircase. He is a Dremora, a Daedric soldier, and his rank of Kynreeve is equivalent to captain. He speaks to whoever appears to be in command. “Mehrunes Dagon has heard your stone. I have come to set his mark. Let me pass, and none of you will be harmed.”
         </p>
         <p>
-          “Your stone has awakened my master, Mehrunes Dagon. I come to mark its door. Stand aside, and I will not touch you.”
+          He keeps his word and strikes only those who attack him or stand in his way. If the characters ask him about the mark, he answers frankly that it will be used to find the ship again. Warn the players that no character can defeat him alone, but that they only need to delay him. They have several ways to do so.
         </p>
         <p>
-          He is telling the truth, and he only strikes those who attack him or stand in his way. If someone asks what the mark is for, he answers frankly. “To find you again.” Warn the players that one on one, he is the stronger fighter. They don’t need to kill him. They only have to delay him until the end of round 4.
+          <strong>Blocking the passageway.</strong> In round 3, and again in round 4, a character spends their action to make a DC 12 Defense roll. On a success, the officer strikes them but can’t advance. On a failure, a companion standing behind them can attempt the same roll. If that companion also fails, or if no one is there, the officer gets through. If he is stopped in both rounds, he leaves without having touched the door.
         </p>
-        <Choix
-          titre="What to do about the officer"
-          options={[
-            {
-              quoi: 'Block the passageway',
-              test: 'Defense DC 12, in round 3 and again in round 4',
-              suite: 'One character spends their action on this. If they succeed, the officer strikes them but can’t get past. Hold him like this for both rounds, and he leaves without having touched the door.',
-              rate: 'a companion standing behind them can try the same roll. If there is nobody, or if they fail too, the officer gets through.'
-            },
-            {
-              quoi: 'Challenge him to a duel',
-              suite: 'A Dremora never refuses. He forgets the door and fights only that character. If his opponent is still standing at the end of round 4, he salutes them and goes. If they fall, if they give up, or if anyone else steps in, the officer goes back to what he was doing.'
-            },
-            {
-              quoi: 'Throw him overboard',
-              test: 'Athletics DC 16',
-              suite: 'The whole party gets a single attempt, in round 2, while he is on deck. He disappears into the hole.',
-              rate: 'even by one point, he grabs the character’s wrist and twists it, for 1d10 damage. Then he goes below.'
-            },
-            {
-              quoi: 'Negotiate',
-              suite: '“A name would satisfy me. Whole, and freely given. My master will find the bearer as easily as the door.” Warn the player before they accept: giving your name to a demon means owing it a favor. If they do it, the officer repeats the name with care and calls back his beasts. He will come to collect at the end of the campaign.'
-            }
-          ]}
-        />
+        <p>
+          <strong>Challenging him to a duel.</strong> A Dremora never refuses a duel. The officer forgets the door and fights only his challenger. If the challenger is still standing at the end of round 4, he salutes them and departs. If the challenger falls or yields, or if anyone interferes, the officer resumes his advance.
+        </p>
+        <p>
+          <strong>Throwing him overboard.</strong> The party gets only one attempt, in round 2, while the officer is on the deck. A character must succeed on a DC 16 Athletics roll. On a success, the officer vanishes into the hole and the fight ends. If the roll fails, even by one point, the officer seizes the character’s wrist and twists it, dealing 1d10 damage, then goes below.
+        </p>
+        <p>
+          <strong>Bargaining.</strong> The officer agrees to forgo the mark in exchange for a name, freely given, which will allow his master to find a person instead of a door. Before the player accepts, warn them that giving a demon your name means owing it a favor. If the bargain is struck, the officer repeats the name with care and calls back his imps. He will come to collect at the end of the campaign.
+        </p>
 
-        <BookHeading>The mark on the heart chamber door</BookHeading>
+        <BookHeading>The Mark</BookHeading>
         <p>
-          The officer traces it with a fingertip, and the metal glows red. The demons will take their time and won’t be back during the campaign. But the glow shines through the hull, and Archmage Vaelion will follow it from afar. He will arrive one round sooner in scenario 14.
+          The officer traces the mark with a fingertip, and the metal glows red. The demons will not return during the campaign. However, the glow shines through the hull, and Vaelion will follow it from afar, which will cause him to arrive one round earlier in scenario 14.
         </p>
-        <Choix
-          titre="After the battle"
-          options={[
-            {
-              quoi: 'Erase the mark',
-              test: 'Alteration or Lore (Daedra) DC 15',
-              prix: '3 Magicka or 1d6 Health',
-              suite: 'It goes out and the door cools. Each character is allowed one try, and pays the price even if they fail.',
-              rate: 'it is still burning.'
-            }
-          ]}
-        />
-        <Autrement titre="If all the characters fall during the fight">
-          <p>
-            The officer steps over them, carves his mark, and calls back his beasts. Afterward the mages tend to the characters, who each keep their Wound.
-          </p>
-        </Autrement>
+        <p>
+          After the fight, the characters can try to erase the mark with a DC 15 Alteration or Lore (Daedra) roll. Each character gets only one attempt, which costs them 3 Magicka or 1d6 Health even if they fail. The mark goes out on the first success. If everyone fails, it keeps burning.
+        </p>
+
+        <BookHeading>If the Characters Are Defeated</BookHeading>
+        <p>
+          If all the characters are down, the officer carves his mark and calls back his imps. The mages then tend to the characters, each of whom keeps their Wound.
+        </p>
       </BookSection>
 
       <Adversaires
         liste={[
-          { nom: 'Swarm of Imps', nombre: 'one for every two characters, plus one in round 3', sante: 8, garde: 12, attaque: 12, degats: '1d4', note: 'An area spell always deals it maximum damage.' },
-          { nom: 'Dremora Kynreeve', nombre: '1, in round 2', sante: 40, garde: 15, attaque: 16, degats: '1d10', note: 'Two attacks per round. Armor: takes 1 less damage from every hit. Accepts any duel.' }
+          { nom: 'Swarm of Imps', nombre: 'one for every two characters, plus one in round 3', sante: 8, garde: 12, attaque: 12, degats: '1d4', note: 'An area spell always deals maximum damage to it.' },
+          { nom: 'Dremora Kynreeve', nombre: '1, in round 2', sante: 40, garde: 15, attaque: 16, degats: '1d10', note: 'Two attacks per round. His armor reduces the damage of each hit he takes by 1. Accepts any duel.' }
         ]}
       />
 
-      <BookSection title="Helvion goes out to repair the hull">
+      <BookSection title="6. The Repair">
         <p>
-          The wounded are bandaged, and scraps of wing drifting over the deck are plucked out of the air. Each character recovers 1d6 Health and 2 Magicka. If Tiberius was hurt, Silene carries him to his hammock. “He didn’t even tell me he was in pain.” Calara pulls the blanket up over the boy’s shoulder. “He never does. Thank you.”
+          The characters have time to tend their injuries. Each regains 1d6 Health and 2 Magicka. If Tiberius is injured, Silene carries him to his hammock, and Calara thanks her without going through Helvion.
         </p>
         <p>
-          Then Irius calls from the cabin. Masser is no longer dead ahead. It is sliding toward the edge of the window. The bent plate is pulling the ship off course. In less than an hour, when it draws level with Secunda, it will have to be pointing straight at the red moon, or it will miss it and keep going into the dark.
+          Irius then notices that Masser is sliding toward the edge of the window. The bent plate is pulling the ship off course. In less than an hour, when it draws level with Secunda, the ship must be pointed straight at Masser, or it will miss the moon and be lost in the Void.
         </p>
         <p>
-          So someone has to go out into the Void and straighten the plate with a wrench. Helvion is already on deck with a rope around his waist. His fingers are shaking so badly that he is tying his knot for the third time.
-        </p>
-        <p>
-          “Seventh plate from the stern. I’m the one who fitted it. Three turns of the wrench, not four. Two tugs on the rope, you pull me up. Three tugs, you cut it, because I’m dragging you down with me.”
-        </p>
-        <p>
-          “Nobody is cutting anything,” says Calara. “Give me that knot.”
-        </p>
-        <p>
-          Let the players get involved. If one of them wants to know why he is going in this state, Helvion answers that he hid the danger and that nobody is going to pay for it in his place. If someone suggests a chain, he shrugs: the chains stayed behind at the bastion, too heavy for takeoff. Then he climbs over the rail.
+          The plate can only be straightened from outside, with a wrench. Helvion has already tied a rope around his waist, but his hands are shaking. He installed this plate himself, the seventh from the stern, and he refuses to let anyone else pay for the danger he concealed. Two tugs on the rope will mean that they should pull him up, and three that they should cut it. A chain can’t be used instead of the rope, because the chains were too heavy and were left at the bastion.
         </p>
         <Plan id="act-iii/course-to-the-stars" cle="corde" />
 
-        <BookHeading>Three stations during the repair</BookHeading>
+        <BookHeading>The Three Stations</BookHeading>
         <p>
-          The rule is the same as at takeoff, except that the rope replaces the deck. Start with the rope. Here a failure, even by one point, costs neither Hull nor Health and leads to “The rope frays.” The other two stations come afterward. Having two people hold the rope or doubling its thickness gives +2, but won’t stop it from fraying, because the edge of the hull cuts like a blade.
+          The characters divide up three stations again, but this time the rope replaces the deck. Resolve the rope first.
         </p>
-        <Choix
-          titre="The three stations during the repair"
-          options={[
-            {
-              quoi: 'Hold Helvion’s rope',
-              test: 'Athletics or Survival DC 14',
-              suite: 'Three turns of the wrench, and the plate is back in place. Two tugs on the rope. Helvion is hauled up, white as a sheet, and immediately demands that someone go and check his work.',
-              rate: 'Helvion slips, and the rope runs through the character’s hands. Go to “The rope frays.”'
-            },
-            {
-              quoi: 'Help the mages with the weaving',
-              test: 'Alteration or Composure DC 14',
-              suite: 'The heart stays calm through the turn. Without Tiberius, the roll goes up to DC 16.'
-            },
-            {
-              quoi: 'Put the ship back on course',
-              test: 'Lore (sky and stars) or Perception DC 14',
-              suite: 'Masser moves back to the middle of the window. The pilot gets +2 if they fought off the vertigo before dinner. If the star chart was torn in scenario 11, the roll goes up to DC 16.',
-              rate: 'on top of the usual choice between Hull and Health, the ship will land far from the machine.'
-            }
-          ]}
-        />
+        <p>
+          <strong>The rope.</strong> A character holds on to Helvion with a DC 14 Athletics or Survival roll. Having two people hold the rope, or doubling it, gives a +2 bonus but doesn’t keep it from fraying, because the edge of the hull is sharp. On a success, Helvion straightens the plate and climbs back safe and sound. If the roll fails, even by one point, the ship loses no Hull and the character takes no damage. Instead, Helvion slips, and the scene continues under “The Rope Frays.”
+        </p>
+        <p>
+          <strong>The weaving.</strong> A DC 14 Alteration or Composure roll keeps the heart stable during the turn. The DC becomes 16 if Tiberius is injured.
+        </p>
+        <p>
+          <strong>The helm.</strong> A DC 14 Lore (sky and stars) or Perception roll brings the ship back in line with Masser. The pilot has a +2 bonus if they withstood the vertigo in scene 4. The DC becomes 16 if the star chart was torn in scenario 11. If the roll fails, the ship lands far from the machine, in addition to the usual choice between Hull and Health.
+        </p>
 
-        <BookHeading>The rope frays</BookHeading>
+        <BookHeading>The Rope Frays</BookHeading>
         <p>
-          The character has caught the rope, which is now rubbing against the edge of the hull. The strands are giving way one by one before their eyes. Farther down, Helvion holds up the wrench: he is almost done. The player holding the rope must choose right now.
+          The character has caught the rope, but it is rubbing against the edge of the hull and its strands are giving way one by one. Below, Helvion signals that he is almost finished. There is no time to pull him up, change the rope, and send him back down, because the ship will pass Secunda in a few minutes. The player whose character is holding the rope must decide immediately.
         </p>
         <p>
-          If they want to pull him up, change the rope, and send him back out, Calara shakes her head. “We pass Secunda in a few minutes. He finishes now, or we go off course.”
+          If the character pulls Helvion up, he is saved, but the course has to be corrected by forcing the helm. The bent plate tears the hull, and the ship loses 1 Hull point. If the character lets him finish, the plate is straightened and the Hull is unharmed, but the rope snaps on the last turn of the wrench and Helvion drifts away.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Pull Helvion up now',
-              prix: '1 point of Hull',
-              suite: 'He is saved, and he complains all the way up. The pilot forces the ship back on course with the helm, and the bent plate tears the hull around it.'
-            },
-            {
-              quoi: 'Let him finish',
-              suite: 'The plate is straightened and the Hull loses nothing. On the last turn of the wrench, the rope breaks, and Helvion drifts away.'
-            }
-          ]}
-        />
-        <Choix
-          titre="If the rope has broken"
-          options={[
-            {
-              quoi: 'Jump with another rope',
-              test: 'Athletics DC 15',
-              suite: 'The character catches Helvion, and they are pulled back in together. If they miss by 1 to 4 points, they still save him, but they slam into the hull and lose 1d6 Health.',
-              rate: 'by 5 points or more, they come back alone, with a Wound. Helvion is lost.'
-            },
-            {
-              quoi: 'Don’t jump',
-              suite: 'Helvion is lost. The same goes if someone cuts the rope.'
-            }
-          ]}
-        />
+        <p>
+          A character can then jump after him with another rope by making a DC 15 Athletics roll. On a success, both are brought back aboard. If the roll falls short by 1 to 4 points, Helvion is still saved, but the character hits the hull and takes 1d6 damage. On a failure, the character comes back alone, with a Wound, and Helvion is lost. He is also lost if no one jumps or if someone cuts the rope.
+        </p>
 
-        <BookHeading>If Helvion is lost</BookHeading>
+        <BookHeading>If Helvion Is Lost</BookHeading>
         <p>
-          Put down the dice and speak slowly. Helvion drifts off without any speed, and his face can be made out for a long time. He reaches for the rail, already too far away. Then he points at the plate, and keeps on pointing, until someone goes to check it.
+          Helvion drifts away slowly, and his face can be seen for a long time. At first he reaches out toward the railing. Then he points insistently at the plate until someone goes to check it. It has held. His calipers are still hanging from the railing, and a character can keep them. The characters can pay their respects before the ship continues on its way.
         </p>
+
+        <BookHeading>If a Character Takes Helvion’s Place</BookHeading>
         <p>
-          The plate has held. Helvion’s calipers, the tool he used every day, are still hanging from the rail, and a character can keep them. Ask the players if anyone wants to say a few words before the ship moves on.
+          Helvion refuses at first, then looks at his hands and gives up the wrench. Warn the player that their character could die. The rolls are the same: one companion holds the rope and, if it breaks, another can jump. If no one catches the character, Helvion dives after them with the last rope on the ship, which is too thin to hold two people. He ties it around the character, who is pulled back up with a Wound, and is himself lost in the Void.
         </p>
-        <Autrement titre="If a character goes down in Helvion’s place">
-          <p>
-            Helvion refuses, then looks at his hands and holds out the wrench. Warn the player that their character could die. The rolls are the same: one companion holds the rope and, if it breaks, another can jump.
-          </p>
-          <p>
-            If nobody catches them, Helvion dives with the last rope on board, too thin for two. He ties it around the character, who is pulled back up with a Wound, and he is the one the Void carries off.
-          </p>
-        </Autrement>
-        <Autrement titre="If nobody wants to go out">
-          <p>
-            The Hull loses 1 point, and the other two stations are played as usual. Helvion puts away the rope.
-          </p>
-        </Autrement>
+
+        <BookHeading>If No One Goes Outside</BookHeading>
+        <p>
+          The ship loses 1 Hull point, and the weaving and helm stations are played as usual.
+        </p>
       </BookSection>
 
-      <BookSection title="Between the two moons">
+      <BookSection title="7. Between the Two Moons">
         <p>
-          The ship draws level with Secunda, at the halfway point. Take your time reading this text, especially if the party has just lost someone.
+          The ship reaches Secunda, the halfway point of its journey. Read or paraphrase the following text.
         </p>
         <ALire>
           <p>
-            Secunda passes on your left, so close that it hides half the stars. From a distance it looked smooth. Now you can see white mountains with sharp ridges, and plains of dust without a single footprint. Its light falls through the hatches all the way down into the passageway.
+            Secunda glides past on the left, blotting out half the stars. White mountains with knife-sharp ridges rise over plains of dust where nothing has ever left a track. Its light falls through the hatches and brightens the passageway.
           </p>
           <p>
-            Then everything that was floating on board begins to move. A spoon, then a forgotten cap, drift across the deck toward the bow. Ahead of the ship, Masser already fills a whole side of the sky. It has just caught you.
+            Suddenly, everything that was floating aboard the ship starts to drift forward. A spoon sails the length of the deck, followed by a cap. Beyond the bow, Masser fills an entire side of the sky.
           </p>
         </ALire>
         <p>
-          Aude asks if what the Khajiit say about the moons is true. To these cat-folk, they are two gods, Jone the small one and Jode the big one. Khajiit babies are all born tiny and alike, then each grows according to the moons at their birth. One will walk like a human, and another will have four legs and be as big as a tiger. A Khajiit character can tell her all this themselves, and say which moons they were born under. Otherwise, Irius or Calara does it.
+          Masser’s pull has just taken over. Aude asks whether what the Khajiit, the cat-folk, say about the moons is true. They see them as two gods, Jone the smaller and Jode the larger. Khajiit children are all born tiny and alike, then grow according to the position of the moons at their birth: some walk upright like humans, while others become four-legged and as large as a tiger. A Khajiit character can explain this to her and reveal which moons they were born under. Otherwise, Irius or Calara does so.
         </p>
         <p>
-          There are a few hours left. Let the players act out one last scene among themselves, at the helm or beside a wounded friend’s hammock. Helvion has fallen asleep against the door of the heart chamber. If he is dead, his blanket is in a corner, folded into a neat square, and nobody dares take it in spite of the cold.
+          A few hours of travel remain, which the characters can spend talking at the helm or at the bedside of someone who is injured. Helvion is asleep with his back against the door of the heart chamber. If he is dead, his blanket still lies folded in a corner, and no one dares to use it despite the cold.
         </p>
       </BookSection>
 
-      <BookSection title="Arriving on the moon">
+      <BookSection title="8. Arrival on Masser">
         <p>
-          Everyone crowds into the helm cabin, with Aude half sitting on Silene.
+          All the passengers gather in the cabin at the helm.
         </p>
         <ALire>
           <p>
-            The moon fills the whole window. Red mountains slide by on both sides, then craters wide enough to hold a city, then an endless plain of ash. A small black spot is racing across that plain, coming to meet you. It is the shadow of your ship.
+            The red moon fills the whole window. Mountains slide by on either side, then craters big enough to hold a city, then a plain of ash. A small black patch is racing across it to meet the ship. It is the ship’s own shadow.
           </p>
           <p>
-            Your weight drops back into your knees all at once. A canteen that had been floating since last night smashes to the floor. The windows rattle. “Strap yourselves in!” someone shouts. There are straps hanging along the wall, within reach. The shadow grows, and now it is as big as the ship.
+            Your weight comes back all at once, and a canteen that has been floating since last night smashes to the floor. The windows rattle. Someone shouts to strap in. There are straps hanging along the wall, and the shadow is now as big as the ship.
           </p>
         </ALire>
         <p>
-          Ask one of the players to announce how many points of Hull are left.
+          The landing depends on how many Hull points are left. Ask a player to announce the total.
+        </p>
+        <p>
+          <strong>With 2 or more Hull points,</strong> the ship bounces twice, plows a long furrow in the ash, and comes to rest almost level. No one is hurt. It will be able to take the party home if it still has at least 2 points at the end of the campaign.
+        </p>
+        <p>
+          <strong>With 0 or 1 Hull points,</strong> the plates tear off at the first impact. The ship gouges its way across the plain and rolls onto its side, and each character takes 1d6 damage. The heart and the shard are intact and the air stays inside the ship, but the return trip is impossible without repairs.
         </p>
 
-        <BookHeading>With 2 or more points of Hull</BookHeading>
+        <BookHeading>If the Ship Lands Far from the Machine</BookHeading>
         <p>
-          The belly of the ship touches down, bounces twice in slow motion, then plows a long furrow through the ash. It comes to rest almost level, with nobody hurt. It will be able to take the party home if it keeps those 2 points to the end.
+          The ship misses the machine’s crater if the helm roll in scene 6 failed, or if Irius’s calculations were wrong or were not checked in scenario 10. The walk will be longer, and scenario 13 will begin with 5 segments of air instead of 6. The loss is still only 1 segment if both errors apply.
         </p>
-
-        <BookHeading>With 0 or 1 point of Hull</BookHeading>
-        <p>
-          A plate tears off at the first impact, and ten more follow it. The ship plows across the plain and rolls onto its side. Each character loses 1d6 Health. Both crystals are intact and the air is holding on board, but there is no going home without repairs.
-        </p>
-        <Autrement titre="If the ship lands far from the machine">
-          <p>
-            The ship misses the machine’s crater if the helm roll failed during the repair, or if Irius’s calculations were wrong or went unchecked in scenario 10. The walk will be longer. Scenario 13 will start with 5 segments of air instead of 6, only one fewer even if both mistakes apply.
-          </p>
-        </Autrement>
       </BookSection>
 
-      <BookSection title="First morning on Masser">
-        <p>
-          Keep a quarter of an hour for this ending. Nobody has left the cabin yet.
-        </p>
+      <BookSection title="Conclusion">
+        <p>Before anyone leaves the cabin, read or paraphrase the following text.</p>
         <ALire>
           <p>
-            The ship has stopped moving. The metal creaks as it cools, then it, too, falls silent. Outside, the ash you stirred up is settling slowly, like snow. Someone undoes their strap, and the buckle clinks very loudly in the stillness.
+            The ship is still. The metal ticks as it cools, and then there is silence. Outside, the ash thrown up by the landing is falling back as slowly as snow.
           </p>
           <p>
-            Little by little the dust thins and lets through a russet light. The sun is rising in a pitch-black sky, among the stars. In front of you, a red plain stretches to a long ridge of rock. Nothing moves there.
+            The dust thins and lets through a russet light. The sun is rising in a black sky full of stars. An empty red plain runs out to a long ridge of rock.
           </p>
         </ALire>
         <p>
-          Irius has his palm flat against the window. “We’re here. Sorry, you can see that. I’m saying it for me.” He has been waiting for this morning for twenty years, and it takes him a moment before he can point to the ridge. “The rim of the crater. The machine’s underneath. The entrance should be on our side, at the foot of the rock. We find it, we go down, and your little crystal does the rest.”
-        </p>
-        <Autrement titre="If Irius is dead">
-          <p>
-            Calara opens his notebook to the last page. He had prepared a sentence for this morning, after crossing out several others. She reads the only one left. “We’re here.” She keeps her finger under it for a moment, then explains where to look for the entrance.
-          </p>
-        </Autrement>
-        <p>
-          “How long do we have?” asks Aude. Today and tonight, because Nirn will still see a thin crescent of Masser this evening, and nothing tomorrow. No book describes what lies beyond this window, and nobody on board knows what they will find.
-        </p>
-        <Autrement titre="If the party knows that Vaelion has a ship">
-          <p>
-            The party knows this if they read Lucan’s papers after capturing or killing him in scenario 11. “The archmage could get here tonight or in an hour,” Silene reminds everyone. “I wouldn’t hang around.” Otherwise, keep this surprise for scenario 13.
-          </p>
-        </Autrement>
-        <p>
-          Let the characters talk. Then Corvus, still clinging to his strap, tugs at the sleeve of whoever is closest. “Can you see home from here?” Aude already has her nose against the window. “It’s right behind us. We have to go outside.”
+          Irius has been waiting for this moment for twenty years, and it takes him a while to find his voice. He points to the ridge, which forms the rim of the crater. The machine lies beneath it, and its entrance should be at the foot of the rock, on the side facing the ship. All they have to do is go down there and use the shard. If Irius is dead, Calara reads the sentence he had prepared in his notebook for this morning, “We’re here,” then gives the same explanation.
         </p>
         <p>
-          In its casket, the shard is vibrating by itself, because the machine is so near. At the side of the deck, a lever lowers the gangway. Ask which character puts their hand on it, and end the game there. Vaelion is about ten hours behind them, but don’t tell them that.
+          The characters have the day and the night. A thin crescent of Masser will still be visible from Nirn this evening, and nothing at all tomorrow. No one aboard knows what awaits them outside, because no book describes it.
         </p>
-      </BookSection>
+        <p>
+          If the characters read the papers of Lucan, captured or killed in scenario 11, they know that Vaelion has a ship. In that case, Silene reminds them that he could arrive at any time. Otherwise, save this revelation for scenario 13. Either way, don’t tell the players that the archmage is about ten hours behind them.
+        </p>
+        <p>
+          Corvus asks whether Nirn can be seen from the cabin. Aude tells him that they will have to go outside, because it is behind the ship. In its casket, the shard is vibrating on its own now that the machine is near. A lever on the side of the deck lowers the gangplank. The scenario ends when a character puts a hand on it.
+        </p>
 
-      <BookSection title="What to write down for later">
+        <BookHeading>Advancement</BookHeading>
         <p>
-          Each character gains +1 in a skill they used tonight, and a second +1 for the end of Act III. Write down the points of Hull left, then check off what happened at your table in this list.
+          Each character gains +1 in a skill they used during this scenario, and a second +1 for the end of Act III.
+        </p>
+
+        <BookHeading>Consequences</BookHeading>
+        <p>
+          Record the remaining Hull points and which of these events occurred during play. The following table shows how they affect the rest of the campaign.
         </p>
         <Bilan
           lignes={[
-            { fait: 'Every character has an anchor.', change: 'Shouting it cancels the -2 from a failed Composure roll. At the end, the machine can erase one.', quand: 'Scenarios 13 to 15' },
-            { fait: 'The ship landed with 2 or more points of Hull.', change: 'It will take everyone home if it keeps those 2 points.', quand: 'Scenario 15' },
-            { fait: 'The ship crashed.', change: 'It will have to be repaired before anyone can go home, and that takes time.', quand: 'Scenarios 13 and 15' },
-            { fait: 'The ship landed far from the machine.', change: 'The lantern starts with 5 segments of air instead of 6.', quand: 'Scenario 13' },
-            { fait: 'The officer’s mark is still burning on the heart chamber door.', change: 'Vaelion follows it and arrives one round sooner.', quand: 'Scenario 14' },
-            { fait: 'A character gave their name to the officer.', change: 'The demon will come to their door to claim a favor.', quand: 'Epilogue of scenario 15' },
+            { fait: 'Each character has an anchor.', change: 'Shouting it removes the -2 penalty from a failed Composure roll. The machine will be able to erase one at the end of the campaign.', quand: 'Scenarios 13 to 15' },
+            { fait: 'The ship landed with 2 or more Hull points.', change: 'It can take the party home if it still has at least 2 points.', quand: 'Scenario 15' },
+            { fait: 'The ship crashed.', change: 'It must be repaired before the return trip, which takes time.', quand: 'Scenarios 13 and 15' },
+            { fait: 'The ship landed far from the machine.', change: 'The party’s lantern starts with 5 segments of air instead of 6.', quand: 'Scenario 13' },
+            { fait: 'The officer’s mark is still burning on the door of the heart chamber.', change: 'Vaelion follows it and arrives one round earlier.', quand: 'Scenario 14' },
+            { fait: 'A character gave the officer their name.', change: 'The demon comes to claim a favor from them.', quand: 'Epilogue of scenario 15' },
             { fait: 'Helvion is alive.', change: 'He repairs the ship without a roll and helps turn the rings of the machine.', quand: 'Scenarios 13 to 15' },
-            { fait: 'Helvion was lost in the Void.', change: 'The party has his calipers, but will have to turn the rings without him. Repairing the ship takes a Lore (Dwemer) roll, DC 14.', quand: 'Scenarios 14 and 15' },
-            { fait: 'The party told Calara and Silene what they would do with the machine.', change: 'They will remind the characters of it when the time comes to choose.', quand: 'Scenario 15' },
-            { fait: 'The party knows the story of the ships that never came back from Masser.', change: 'A woman will ask for news of one of them.', quand: 'Scenario 13' },
-            { fait: 'A character promised Vedran to write the story of the voyage.', change: 'Vedran’s daughter will read it alongside the official version.', quand: 'Epilogue of scenario 15' },
-            { fait: 'The saboteur Lucan was only discovered at takeoff.', change: 'He got away, and the party will hear of him again.', quand: 'Epilogue of scenario 15' }
+            { fait: 'Helvion was lost in the Void.', change: 'The party has his calipers but must turn the rings without him. Repairing the ship requires a DC 14 Lore (Dwemer) roll.', quand: 'Scenarios 14 and 15' },
+            { fait: 'The party told Calara and Silene what it thinks should become of the machine.', change: 'They remind the party of this when the time comes to choose.', quand: 'Scenario 15' },
+            { fait: 'The party knows the story of the lost ships.', change: 'A woman asks for news of one of them.', quand: 'Scenario 13' },
+            { fait: 'A character promised Vedran to write the chronicle of the voyage.', change: 'Vedran’s daughter reads it alongside the official version.', quand: 'Epilogue of scenario 15' },
+            { fait: 'The saboteur Lucan was not discovered until liftoff.', change: 'He escaped and reappears under a false name.', quand: 'Epilogue of scenario 15' }
           ]}
         />
       </BookSection>

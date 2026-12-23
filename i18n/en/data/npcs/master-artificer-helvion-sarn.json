@@ -11,50 +11,50 @@
     "act": "III",
     "location": "The shipyard in the cellar of the bastion"
   },
-  "summary": "Twelve years ago, Helvion Sarn was asked to approve a mine pump. He was in a hurry, he signed without inspecting it, and it killed two men. He’s an artificer, a builder of magical machines, and these days he checks every screw three times, starting with his own work.\n\nIn scenario 11, his school of mages, the Synod, sends him to repair the party’s flying ship in a giant cellar beneath the bastion. He predicts disaster every morning. He comes aboard all the same, so he’ll be there the day it happens, and he is the one who will go out into the Void on the end of a rope.",
-  "appearance": "Fifty-five, built like a blacksmith, his back already bent. His gray beard has been hacked short with a knife, and his leather apron is full of burn holes. He’s oily to the elbows.",
+  "summary": "Helvion Sarn is a master artificer, a builder of magical machines, in the service of the Synod, a school of mages. Twelve years ago, he approved a mine pump without inspecting it, and two men died as a result. Since then, he has checked every part three times, starting with his own.\n\nIn scenario 11, the Synod sends him to repair the party’s flying ship in a vast cellar beneath the bastion. There he predicts a disaster every morning, and his behavior makes him a suspect when acts of sabotage are discovered. He later boards the ship with the characters, and he is the one who goes outside to repair the hull during the crossing.",
+  "appearance": "Helvion is a fifty-five-year-old Imperial with the build of a blacksmith and a back that is already bent. He has a gray beard trimmed with a knife and wears a leather apron full of burn holes. His arms are covered in oil up to the elbows.",
   "personality": [
     "Gruff and anxious",
-    "brave, and convinced he isn’t"
+    "Brave, but convinced otherwise"
   ],
   "goals": [
-    "Keep the heart, the enormous aetherium stone that carries the ship, from running wild in midair.",
-    "Bring every passenger home. He refuses to have a third death on his conscience."
+    "Keep the heart, the enormous aetherium stone that carries the ship, from running out of control in midair.",
+    "Bring every passenger home alive. He refuses to have a third death on his conscience."
   ],
   "secrets": [
-    "The journal of the Dwemer, the vanished engineers, has eleven warnings in its margins: in the Void, the song of the heart attracts creatures. Helvion asked the translators to skip them, for fear the voyage would be called off. He confesses over dinner in scenario 12, too late to turn back.",
-    "He comes back down at night to undo other people’s work and do it over. He’d rather be taken for the saboteur than own up to the habit."
+    "The journal of the Dwemer, a vanished people of engineers, contains eleven warnings in its margins: in the Void, the song of the heart attracts creatures. Afraid that the voyage would be canceled, Helvion asked the translators to leave them out. He confesses this over a meal in scenario 12, when it is too late to turn back.",
+    "He returns every night to undo the other workers’ work and do it again. He would rather be taken for the saboteur than admit to this compulsion."
   ],
   "useInPlay": [
-    "Let him become the prime suspect in scenario 11. He is innocent, and right-handed. Have him sign a receipt in front of your players, because the culprit they’re after is left-handed.",
-    "On board, give him a funny moment with one of the characters. For example, he gives them his own blanket, then scolds them for folding it badly. Your players will hold the rope tighter in scenario 12.",
-    "The day he asks for help, pause for a moment. He never asks.",
-    "If the envoy Vedran didn’t come on the voyage, Helvion is the one who slips at the edge of the crater in scenario 13."
+    "In scenario 11, he is the prime suspect in the sabotage. He is innocent, however, and right-handed, while the culprit is left-handed. The characters can notice this when he signs a receipt in front of them.",
+    "On board, plan a lighthearted scene that brings him closer to one of the characters. For example, he might give them his own blanket, then scold them for folding it badly. The players will be more attached to him when he goes out on the end of a rope in scenario 12.",
+    "Helvion never asks for help. If he does, the situation is serious, and characters who know him understand this.",
+    "If the envoy Vedran does not take part in the voyage, Helvion is the one who slips at the edge of the crater in scenario 13."
   ],
   "hooks": [
-    "The Synod keeps a Dwemer tool he needs under seal. He has been asking for it for weeks, and the party can take care of it for him.",
-    "In scenario 15, he’ll become the moon machine’s keeper if a player asks him to and promises to send someone to relieve him."
+    "The Synod keeps under seal a Dwemer tool that he needs. He has been requesting it in vain for weeks, and the characters can take up the matter for him.",
+    "In scenario 15, he agrees to become the keeper of the lunar machine if a character asks him to and promises that someone will come to relieve him."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
-      "relation": "his boss",
-      "note": "He admires her regulations and is a little afraid of her. She has also lost two people in an accident. Each knows the other’s story, and neither dares bring it up."
+      "relation": "his superior",
+      "note": "He admires her regulations and is a little afraid of her. She too has lost two people in an accident. Each knows the other’s story, but they do not speak of it."
     },
     {
       "slug": "mananaut-savant-irius-quill",
-      "relation": "his favorite scholar",
-      "note": "When a breakdown has him beaten, he goes upstairs and tells Irius about it. Between the two of them, they often find the answer."
+      "relation": "his closest collaborator",
+      "note": "When a fault defeats him, he goes and describes it to Irius. They often find the solution together."
     },
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "his prime suspect",
-      "note": "The spy prowls the hold at night without saying why, and he wonders if she’s the saboteur."
+      "note": "The spy prowls the dry dock at night without explaining herself, and he wonders whether she is responsible for the sabotage."
     },
     {
       "slug": "saboteur-lucan-meroval",
-      "relation": "the thoughtful colleague",
-      "note": "Every morning Lucan asks after his back. He also sabotages the parts Helvion will be putting back in that afternoon."
+      "relation": "a considerate colleague",
+      "note": "Lucan asks after his back every morning. He also sabotages the parts that Helvion will refit in the afternoon."
     }
   ],
   "tags": [
@@ -64,7 +64,7 @@
     "Craft",
     "Crew"
   ],
-  "voix": "He grumbles, he counts, and the word “normally” gives away his doubts. “Three turns. Not four, at four it breaks. Leave it, I’ll do it.” Fear makes him very practical: he wants to know where the gloves are, or who locked the storeroom.",
+  "voix": "He grumbles, counts aloud, and uses the word “normally” when he has doubts. Fear makes him very practical, and he asks where the gloves are or who locked the storeroom. “Three turns. Not four, at four it breaks.”",
   "scenarios": [
     "act-iii/dawn-of-cyrodiil",
     "act-iii/course-to-the-stars",

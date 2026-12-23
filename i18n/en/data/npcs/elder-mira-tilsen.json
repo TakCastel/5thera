@@ -11,40 +11,40 @@
     "act": "II",
     "location": "The hamlet of Sheafdale"
   },
-  "summary": "Mira performed the Orsels’ wedding, and she is the one who found them strangled in their bed. She is seventy-three and speaks for the eleven families of Sheafdale, a hamlet near the big city. Gray figures raid it every night. People take them for the undead, and she has never yet seen a dead man steal a pulley.\n\nThe city guard sent her away after a three-hour wait. So in scenario 5 she writes to the party, and waits for them in a kitchen full of terrified neighbors.",
-  "appearance": "Small and sturdy, she has kept her apron on under a patched coat. Her fingers are twisted with age. Her bun is coming down, because she gets up at night at the slightest noise.",
-  "voix": "Straight to the point, and twice when it’s serious. Grief makes her turn to practical matters. “They left the grain. The grain, you understand? Have you eaten?”",
+  "summary": "Mira Tilsen, aged seventy-three, is the elder of Sheafdale, a hamlet of eleven families near the great city. She asks the characters for help in scenario 5. Gray figures raid the hamlet every night, and they have strangled a couple of farmers, the Orsels, in their bed. The villagers take them for the undead, but Mira has her doubts, because the raiders carry off things like pulleys.\n\nThe city guard refused to hear her out. She therefore writes to the party and waits for them in her kitchen, surrounded by terrified neighbors.",
+  "appearance": "Mira is a small, sturdy Breton with fingers gnarled by age. She wears an apron under a patched coat, and her untidy bun is evidence of many sleepless nights.",
+  "voix": "Mira gets straight to the point and repeats herself when the subject is serious. She hides her grief behind practical questions. “They left the grain. The grain, do you understand?”",
   "personality": [
     "Practical",
     "Wary of fine promises",
-    "Too proud to let her people see she is afraid"
+    "Too proud to show her fear"
   ],
   "goals": [
-    "She wants nights without raiders and no more deaths.",
-    "The priest of Arkay, the god of the dead, refuses to come up while the attacks go on. The Orsels have been waiting three days for their blessing, and the whole hamlet hurries past their door.",
-    "She is trying to understand why it was them, when they owned nothing."
+    "Mira wants to put an end to the raids before anyone else dies.",
+    "She wants the Orsels, who have been dead for three days, to be buried. The priest of Arkay, the god of death, refuses to come to the hamlet as long as the attacks continue.",
+    "She is trying to understand why the Orsels, who owned nothing, were killed."
   ],
   "secrets": [
-    "Last year she told a well-dressed buyer that there was no “Dwarven scrap” around here. She doesn’t know that a child had just shown him a nice piece of it. The man worked for the Thalmor, the faction that rules the High Elves, and he is the one who sent the raiders."
+    "Last year, she assured a well-dressed buyer that there was no “Dwarven scrap” in the hamlet. She doesn’t know that a child had just shown him a piece of it. The man was working for the Thalmor, the faction that rules the High Elves, and he is the one who sent the raiders."
   ],
   "useInPlay": [
-    "Empty an imaginary purse in front of your players. Thirty septims, almost all in small change, the hamlet’s entire savings. She has counted them twice.",
-    "Skerr, the murderer, may end up tied to the well. Half the villagers call for the rope, the other half for the guard. Mira would hang him, but she will have to live with all her neighbors, so she leaves the decision to the party."
+    "Mira offers the characters thirty septims, almost entirely in small change. This is all the hamlet’s savings.",
+    "If Skerr, the Orsels’ murderer, is captured, half the villagers call for him to be hanged and the other half want to hand him over to the guard. Mira favors hanging him but is afraid of dividing the hamlet, so she leaves the decision to the characters."
   ],
   "hooks": [
-    "At the funeral, she asks the characters what the killers were looking for. It was a lockbox belonging to Odran, the Orsels’ neighbor. If they say nothing and she finds out later, she won’t forgive them easily.",
-    "If the hamlet is saved, it will always have a bed, a bowl of soup, and the news of the valley for them."
+    "At the funeral, she asks the characters what the killers were looking for. The answer is the lockbox belonging to Odran, the Orsels’ neighbor. If the party hides the truth from her and she learns it later, she finds it hard to forgive them.",
+    "If the hamlet is saved, the characters can always find a bed, a meal, and news of the valley there."
   ],
   "connections": [
     {
       "slug": "farmer-hadrin-sel",
-      "relation": "she protects him",
-      "note": "He goes out of his way to avoid her. She is waiting for him to come and tell her why."
+      "relation": "a neighbor she protects",
+      "note": "Odran has been avoiding her since the murder. She has noticed and is waiting for him to explain himself."
     },
     {
       "slug": "bandit-captain-ronvek",
-      "relation": "he is raiding her hamlet",
-      "note": "All she has seen of their leader is some boot prints at the edge of a field."
+      "relation": "the leader of the raiders",
+      "note": "She has never seen him and has found only boot prints at the edge of a field."
     }
   ],
   "scenarios": [

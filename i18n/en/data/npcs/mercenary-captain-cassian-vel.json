@@ -11,62 +11,62 @@
     "act": "II",
     "location": "The secret meeting in the city, then the exit of the Hollow Brass"
   },
-  "summary": "“Anybody hurt?” Cassian Vel always starts with that, even with people he has come to rob. He’s a former Legion soldier who left after months without pay, and he commands a small band of mercenaries. He has buried enough of them to distrust victories.\n\nThe Thalmor, the faction that rules the High Elves, hired him to empty out a ruin, the Hollow Brass. Your players may catch sight of him in scenario 4, at a secret meeting. The party got to the ruin first. So in scenario 7 he is waiting for them at the exit, with orders to kill the witnesses in his pocket and no intention of carrying them out.",
-  "appearance": "Forty and change, already gray at the temples, in old armor he takes good care of. One big, brand-new ring clashes with the rest: an eye between three feathers, his employers’ secret emblem. It’s on loan, and he turns it toward his palm when someone looks at it.",
+  "summary": "Cassian Vel is the captain of a small band of mercenaries. A former soldier of the Legion who left after months without pay, he has lost too many companions to risk their lives needlessly. The Thalmor, the faction that rules the High Elves, have hired him to empty a ruin, the Hollow Brass.\n\nThe characters may catch sight of him in scenario 4, at a secret meeting. Since they reach the ruin before he does, he waits for them at the exit in scenario 7 to seize what they have found. His orders call for the elimination of witnesses, but he has no intention of carrying them out. Depending on how this encounter ends, he becomes an ally or a recurring adversary.",
+  "appearance": "Cassian is an Imperial in his early forties, graying at the temples and dressed in old, well-maintained armor. He wears a large new ring decorated with an eye between three feathers, the secret emblem of his employers, who lent it to him. He turns it toward his palm when anyone looks at it.",
   "personality": [
     "Courteous and weary",
-    "would sooner lose his pay than one of his people"
+    "Ready to sacrifice his pay for his companions"
   ],
   "goals": [
-    "Deliver the metal tablet and the shard, a small blue crystal, to a courier before dawn, at an inn in the pass two hours’ walk away.",
-    "Close the deal without drawing a sword.",
-    "Finish this contract and never sign another one with these people."
+    "Deliver the metal tablet and the shard, a small blue crystal, to a courier who is expecting him before dawn at the way station at the pass, two hours’ walk away.",
+    "Obtain these objects without a fight.",
+    "Finish this contract and never work for the Thalmor again."
   ],
   "secrets": [
-    "The letter with his orders is in his jacket. He can’t burn it, because the courier will ask for it. Neither the archer Tomas nor the mage Linneve knows about its last line.",
-    "The party also has a Dwemer journal, written by the ruin’s vanished engineers. Nobody has told Cassian about it. If he finds it, he lets the party keep it."
+    "He keeps his letter of orders in his jacket, because the courier is supposed to take it back. Tomas the archer and Linneve the mage do not know that it ends with an order to kill the witnesses.",
+    "The party also has a journal written by the Dwemer, the vanished engineers who built the ruin. No one has mentioned it to Cassian. If he discovers it, he lets the characters keep it."
   ],
   "useInPlay": [
-    "He accepts almost any deal. Your players will look for the trap, and you can give them time to look.",
-    "At the word “witness,” his hand goes to his jacket pocket. Make the gesture yourself, without commenting on it.",
-    "If weapons are drawn, he sighs “Pity” and charges whoever is carrying the bag. At half his Health, he surrenders his sword and asks permission to take his wounded with him.",
-    "Yara, the party’s guide, may be his prisoner. He’ll release her in any case."
+    "He accepts almost any bargain. The players will probably suspect a trap, and you can give them time to discuss it.",
+    "When the word “witness” is spoken, he moves his hand to the pocket that holds his letter. Describe the gesture without explaining it.",
+    "If combat breaks out, he openly regrets it and charges the character carrying the bag. At half his Health, he surrenders his sword and asks permission to take his wounded away.",
+    "He may be holding Yara, the party’s guide. He frees her however the encounter ends."
   ],
   "hooks": [
-    "If they parted on good terms, in scenario 9 he is in the port of Anvil looking for two beds, for Tomas and Linneve. If the party owed him a favor, he calls it in that night.",
-    "Disarmed and humiliated, he had to go back into Thalmor service. In that case he leads the theft of a magic stone in Anvil, with a noose waiting for him and his companions if he fails. The promise of shelter can turn him.",
-    "In scenario 15, he keeps an inn, and there are dishcloths drying on his sword."
+    "If he and the characters parted on good terms, he asks them in scenario 9, in the port of Anvil, to shelter Tomas and Linneve. If the party owes him a favor, he calls it in on this occasion.",
+    "If he was disarmed and humiliated, he has had to return to the service of the Thalmor. He then leads the theft of a magic stone in Anvil, because he and his companions will be hanged if he refuses. The promise of shelter can convince him to change sides.",
+    "In scenario 15, he has become an innkeeper and dries his dishcloths on his sword."
   ],
   "connections": [
     {
       "slug": "inquisitor-syllandil",
       "relation": "his employer",
-      "note": "The inquisitor recruited him, and gave him the ring along with the written orders."
+      "note": "The inquisitor recruited him and gave him the ring and the written orders."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "his overseer",
-      "note": "This spy keeps telling him to hurry and never tells him why. The two men don’t like each other."
+      "relation": "his go-between",
+      "note": "This spy presses him to finish the job without telling him why. The two men dislike each other."
     },
     {
       "slug": "archmage-vaelion-sul",
-      "relation": "a signature",
-      "note": "All he knows of the campaign’s great enemy is two initials, V. S., and a line about the sky."
+      "relation": "the patron he does not know",
+      "note": "All he knows of the campaign’s main villain is his initials, V. S., and a sentence about the sky."
     },
     {
       "slug": "mercenary-archer-tomas-rell",
-      "relation": "his archer and his guilty conscience",
-      "note": "He has hidden the orders from him, for the first time in six years."
+      "relation": "his archer",
+      "note": "For the first time in six years, he has hidden the truth about an order from him."
     },
     {
       "slug": "mercenary-mage-linneve",
       "relation": "his adviser",
-      "note": "He consults her when he has doubts, and this time he has avoided doing it."
+      "note": "He usually consults her when he has doubts, and has avoided doing so for this contract."
     },
     {
       "slug": "guide-yara-stonepath",
-      "relation": "his possible hostage",
-      "note": "She’ll get a blanket and the first bowl of soup. He is counting on her to get the conversation started."
+      "relation": "his possible captive",
+      "note": "He treats her well, gives her a blanket, and serves her first. He is counting on her to open the negotiation."
     }
   ],
   "tags": [
@@ -82,7 +82,7 @@
     "degats": "1d8",
     "note": "Two attacks per round. He stops fighting at 11 Health."
   },
-  "voix": "He apologizes before every piece of bad news, then gives it to you straight. “I’m sorry. I have an archer up there. I’d rather you knew now.” He is formal with his enemies and easygoing with his companions.",
+  "voix": "He apologizes before announcing bad news, then states it plainly. He is formal with his enemies and familiar with his companions. “I’m sorry. I have an archer up there. I would rather you knew it now.”",
   "scenarios": [
     "act-ii/city-of-paper-and-quiet-knives",
     "act-ii/courtesy-of-steel",

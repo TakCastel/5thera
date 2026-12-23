@@ -11,41 +11,41 @@
     "act": "II",
     "location": "The hamlet of Sheafdale"
   },
-  "summary": "Odran let his neighbors die without getting out of bed. Last year, in the ravine, this Sheafdale farmer picked up some pretty yellow cogwheels. His children spin them like tops. They are Dwemer parts, made by a vanished people of engineers, and they are worth a fortune.\n\nRaiders paid to find them are now searching every house. They killed the couple next door, the Orsels. Odran knows why the two of them died, and he says nothing. In scenario 5 the next visit is for him, and the characters arrive just before it.",
-  "appearance": "A Redguard in his forties, so tall that he bends down to listen. He hasn’t slept or touched his razor in days. A falling pitchfork makes him jump.",
-  "voix": "He talks about the rain, looks at his boots, and starts the same sentence three times. The harder he is pushed, the more he closes up. “I told myself, it’s their dog.” Silence. “They don’t have a dog.”",
+  "summary": "Odran Sel is a farmer in Sheafdale and the unwitting cause of the attacks on the hamlet in scenario 5. Last year, in a ravine, he picked up some cogwheels made by the Dwemer, a vanished people of engineers. He gave them to his children as toys, unaware of their value.\n\nRaiders paid to find them are now searching the hamlet and have killed his neighbors, the Orsels. Odran has realized why they were murdered but says nothing. His house is the next target, and the characters arrive just before the attack.",
+  "appearance": "Odran is a Redguard in his forties, so tall that he bends down to listen. Unshaven and short of sleep for several days, he jumps at the slightest noise.",
+  "voix": "Odran talks about the rain, looks at his boots, and starts the same sentence several times. The harder he is pressed, the more he closes up. “I told myself, it’s their dog. They don’t have a dog.”",
   "personality": [
     "Honest",
-    "Eaten up with remorse",
+    "Consumed by remorse",
     "Stubborn as soon as he is pushed"
   ],
   "goals": [
-    "His wife and little ones are asleep in the next house on the list, and they are all he thinks about.",
-    "He would happily give up the lockbox, if only it could be made to disappear without Mira, the elder, seeing it.",
-    "He is looking for a way to make amends. At the funeral, he will insist on digging the grave."
+    "Odran wants to protect his wife and children, who are sleeping in the next house to be attacked.",
+    "He is willing to give up the lockbox of cogwheels, provided that Mira, the elder, never hears about it.",
+    "He is trying to make amends and insists on digging his neighbors’ grave."
   ],
   "secrets": [
-    "He heard the murder through the wall. No one knows it yet.",
-    "The treasure is under the manger in the stable, on the other side of a small yard."
+    "On the night of the murder, he heard everything through the wall and did not go out. No one knows.",
+    "The lockbox is buried under the manger in the stable, on the far side of a small yard."
   ],
   "useInPlay": [
-    "A DC 12 Speech roll gets his confession, the lockbox, and word of a ravine that is perfect for an ambush. On a failure, he goes back home, then tries to move his hoard during the night, in full view of the raiders.",
-    "After the battle, Mira asks why her friends are dead. Let the sound of Odran’s shovel stop, look at your players, and wait for their answer."
+    "A character who succeeds on a DC 12 Speech roll obtains his confession, the lockbox, and the location of a ravine well suited to an ambush. On a failure, Odran goes home and tries to move the lockbox during the night, in full view of the raiders.",
+    "After the battle, Mira asks the characters why the Orsels died. Odran is present for the conversation and stops digging while he waits for their answer."
   ],
   "hooks": [
-    "If the raiders didn’t get the lockbox, he gives it to the party. The brass rod inside gives +2 on one roll involving a mechanism in the Hollow Brass, the ruin of scenario 6.",
-    "If the truth comes out, he and his family are driven from the hamlet. The characters’ contact in the city, Celinne or Salim, finds him work in a stable if someone takes him there."
+    "If the raiders haven’t taken the lockbox, Odran gives it to the party. It contains a brass rod that gives a +2 bonus on one roll involving a mechanism in the Hollow Brass, the ruin of scenario 6.",
+    "If the truth becomes public, Odran and his family are driven out of the hamlet. The party’s contact in the city, Celinne or Salim, finds him work in a stable if the characters take him there."
   ],
   "connections": [
     {
       "slug": "elder-mira-tilsen",
-      "relation": "she protects him",
-      "note": "He has avoided her since the night of the murder, though he longs to tell her everything."
+      "relation": "the elder, who protects him",
+      "note": "He has avoided her since the night of the murder, though he longs to confess everything to her."
     },
     {
       "slug": "bandit-captain-ronvek",
-      "relation": "he is looking for his lockbox",
-      "note": "The leader of the raiders still doesn’t know which house it is in."
+      "relation": "the leader of the raiders looking for his lockbox",
+      "note": "Ronvek still doesn’t know which house it is in."
     }
   ],
   "scenarios": [

@@ -11,61 +11,61 @@
     "act": "I",
     "location": "Leanwell, the Leaky Bucket inn"
   },
-  "summary": "Mara-Lys’s husband drove caravans. He brought her to Leanwell from High Rock, the neighboring province, and two years later a fever killed him. She was an outsider, and the whole street came to bring her food. She kept the Leaky Bucket inn, their son Joss, and the habit of feeding people first.\n\nIn scenario 3, strangers covered in soot push open her door in the early morning. She can guess where they’ve come from, and she puts soup on the table. But Joss is asleep upstairs, and before the second bowl she wants to know who is after them.",
-  "appearance": "A sturdy Breton in her forties, her eyes rimmed red from the oven. Her apron is stained with wine and ash. She talks with her fists on her hips and counts her customers with a finger.",
-  "voix": "Three conversations at once, all of them very loud. “Sit down. Not there, you’re muddy. And these soldiers, how many of them? Joss, the door!” When she lowers her voice, it’s about her son.",
+  "summary": "Mara-Lys runs the Leaky Bucket, the inn at Leanwell, the village where the characters take refuge in scenario 3. She comes from the neighboring province of High Rock, and her husband, a caravanner, died of a fever two years after they settled here. She is raising their son Joss alone and has not forgotten the support the village gave her.\n\nShe guesses that the characters have escaped from the fort and offers them a meal with no conditions attached. She can provide a room, rumors, and a hiding place. Her son’s safety comes before everything else, however, and she soon insists on knowing who is after them.",
+  "appearance": "Mara-Lys is a sturdy Breton in her forties, her eyes reddened by the heat of the oven. Her apron is stained with wine and ash. She talks with her fists on her hips and counts her customers with a finger.",
+  "voix": "She talks loudly and carries on several conversations at once. She lowers her voice only to speak of her son. “Sit down. Not there, you’re muddy. And these soldiers, how many of them are there?”",
   "personality": [
-    "Motherly and brusque",
-    "fierce the moment a soldier comes near her home"
+    "Generous and brusque",
+    "Fierce as soon as a soldier comes near her home"
   ],
   "goals": [
-    "Pass the inn on to Joss with a sound roof and no debts.",
-    "Keep every uniform away from the village, Imperial or otherwise.",
-    "Help these fugitives, as long as Joss and the neighbors aren’t in danger."
+    "Leave Joss an inn in good repair and free of debt.",
+    "Keep all soldiers away from the village, including the Empire’s.",
+    "Help the fugitives, as long as Joss and the neighbors are in no danger."
   ],
   "secrets": [
-    "A rug in the back room hides a trapdoor. From the cellar, a passage leads out to the bushes behind the animal pen. Keld the watchman and a few of the elders know about it.",
-    "Spies for the Thalmor, the faction that rules the High Elves, once slept here pretending to be travelers. She recognized them and said nothing. Their coins are still in a jar behind the flour, and she has never touched them."
+    "In the back room, a rug conceals a trapdoor. A passage leads from the cellar to the bushes behind the animal pen. Keld the watchman and a few of the village elders know about it.",
+    "Spies for the Thalmor, the faction that rules the High Elves, once stayed at the inn posing as travelers. She recognized them for what they were and has told no one. She keeps their coins in a jar behind the flour and has never touched them."
   ],
   "useInPlay": [
-    "To get her to show the trapdoor, the characters must reassure her with a DC 10 Speech roll, or have saved Quintus from the fire in scenario 1. A few coins are enough for the back room, without the trapdoor.",
-    "Three false merchants will come to question her. She lies the way she talks, far too loudly, and the party can hear it from their hiding place. Practically shout her lines.",
-    "Joss announces out loud everything the adults keep quiet. Save him for the worst possible moment."
+    "She shows the characters the trapdoor if they reassure her with a DC 10 Speech roll, or if they saved Quintus from the fire in scenario 1. A few coins are enough to obtain the back room, without the trapdoor.",
+    "When three false merchants come to question her, she lies to them in far too loud a voice. If the party is hiding in the inn, they hear the whole conversation.",
+    "Joss repeats aloud what the adults would rather keep quiet. He can reveal a piece of information at the most awkward moment."
   ],
   "hooks": [
-    "A smooth-talking customer is asking too many questions. She’d gladly pay someone to throw him out, provided her chairs survive.",
-    "In scenario 15, Joss can visit one of the characters, a head taller, with some squashed bread and an old promise to collect on."
+    "An overly friendly customer is asking a lot of questions. Mara-Lys is ready to pay the characters to throw him out, provided they do not break the furniture.",
+    "In scenario 15, Joss, now a head taller, can visit one of the characters to bring them some bread and remind them of an old promise."
   ],
   "connections": [
     {
       "slug": "sister-anara",
       "relation": "her neighbor and friend",
-      "note": "She sends the wounded to the healer, along with a pot of soup for her fever patients."
+      "note": "She sends the wounded to the healer, along with a pot of soup for her patients."
     },
     {
       "slug": "hadring",
-      "relation": "her regular handyman",
-      "note": "The blacksmith fixes the hinges and eats for free. Neither of them keeps accounts."
+      "relation": "he maintains the inn",
+      "note": "The blacksmith repairs the hinges and eats for free. Neither of them keeps accounts."
     },
     {
       "slug": "watchman-keld-orrin",
-      "relation": "her ally against trouble",
-      "note": "When a customer looks shady, Joss runs to warn the watchman."
+      "relation": "her ally",
+      "note": "When a customer seems suspicious, she sends Joss to warn the watchman."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "her best customer",
-      "note": "She saves the quietest room for the Khajiit merchant. He pays her in coin and in news from the coast."
+      "note": "She reserves the quietest room for the Khajiit merchant. He pays for it in coin and in news from the coast."
     },
     {
       "slug": "srifa",
-      "relation": "a regular with quick fingers",
-      "note": "She’s fond of this smuggler, and she recounts her spoons after every visit."
+      "relation": "a regular",
+      "note": "She likes this smuggler, but counts her spoons after each of her visits."
     },
     {
       "slug": "riven-sloane",
-      "relation": "the corner table",
-      "note": "He pays in advance so it’s always his. She suspects he sells forged papers there and doesn’t ask."
+      "relation": "a regular customer",
+      "note": "He pays in advance to keep the corner table. She suspects that he sells forged papers there and asks no questions."
     }
   ],
   "tags": [

@@ -12,55 +12,55 @@
     "act": "III",
     "location": "The bastion, the party’s fortress"
   },
-  "summary": "Imperial ships once flew to the moons, carrying explorers called the Mananauts. Irius Quill has been saying so for twenty years, and his colleagues laugh at him. He carried on with his calculations alone, and now the Empire needs them.\n\nIn scenario 10, the Numidium, a metal giant, is marching on the Empire. Irius thinks he has worked out how to stop it, but he has been wrong in public before and doesn’t dare say so. He sends the characters to question three witnesses in his place. He has been put in charge of building the flying ship with no experience of leading anyone, and he thanks every worker for fear of doing it wrong.",
-  "appearance": "A tall, stooped Imperial in his sixties, badly shaved, with scratched spectacles on his nose and books stuffed in his pockets. He walks while he talks, bumps into ladders, and apologizes to them.",
-  "voix": "The conclusion comes out first, then he corrects himself and finds his way back to the beginning. “We can’t leave on Tuesday. Well, we can, but we’d die. Wait. Let me start again from the night of the moon.” When he has bad news, he tells you right away.",
+  "summary": "Irius Quill is the historian of the Mananauts, the Imperial explorers who once traveled to the moons aboard flying ships. His colleagues have mocked his research for twenty years, but now the Empire needs his calculations. He directs the construction of the party’s ship without any experience of command.\n\nIn scenario 10, as the Numidium, a metal giant, marches on the Empire, Irius believes he has found a way to stop it. Because he has been wrong in public before, he does not dare announce it and instead sends the characters to question three witnesses. From then on, he is their main source of knowledge about the moons and the crossing.",
+  "appearance": "Irius is a tall, stooped, badly shaven Imperial in his sixties. He wears scratched spectacles, and his pockets overflow with books. He paces while he talks, bumps into ladders, and apologizes to them.",
+  "voix": "He states his conclusion first, then corrects himself and works through his reasoning again from the beginning. He delivers bad news without delay. “We can’t leave on Tuesday. Well, we can, but it would kill us.”",
   "personality": [
     "Rigorous and restless",
-    "honest, even when he’d be better off keeping quiet"
+    "Honest, even to his own cost"
   ],
   "goals": [
-    "Wake the machine on Masser, the big red moon, before the new moon. The giant freezes whenever Masser shines in the sky. Soon it will go dark for three days, and nothing will hold the giant back.",
-    "Bring everyone home. The last Mananauts left Masser and never arrived, and he has spent twenty years looking for a trace of them."
+    "Awaken the machine on Masser, the large red moon, before the new moon. The giant freezes whenever Masser shines in the sky. The moon will soon vanish for three days, and nothing will hold the giant back.",
+    "Bring every traveler home. The last Mananauts left Masser and never arrived. He has spent twenty years searching for some trace of them."
   ],
   "secrets": [
-    "A stranger keeps borrowing his books a week before he does. It’s the work of spies for Vaelion Sul, the enemy archmage, who is after the same machine.",
-    "A page is missing from his Mananaut’s notebook, right after the words “as for the price.” He would like to read it and dreads finding it. Vaelion carries it in his sleeve."
+    "A stranger borrows the books he needs a week before he does. This is the work of spies for the enemy archmage, Vaelion Sul, who is looking for the same machine.",
+    "A page is missing from his Mananaut’s notebook, immediately after the words “as for the price.” He would like to read it and dreads what it contains. Vaelion keeps it in his sleeve."
   ],
   "useInPlay": [
-    "In scenario 10, never let him give away the solution. Your players find it by questioning the witnesses, and he has them say it again, delighted to hear it in a voice other than his own. If they’re stuck, he hands it over, then loses two days checking it. Mark one box.",
-    "Make him some friends at the table. During the last test in scenario 11, he holds a red-hot part in place with his bare hands, and he may die of it if no player rushes in.",
-    "Any danger you need to announce to your players can come from him. He would warn everyone even if he were forbidden to.",
-    "His first leap on the moon ends in a sprained ankle. He stays aboard in scenario 13, and his voice comes out of the shard, the blue crystal the party takes along."
+    "In scenario 10, let the players find the solution by questioning the witnesses. Irius then has them repeat it, relieved to hear someone else say it. If they cannot work it out, he gives it to them, then loses two days checking it. In that case, mark 1 segment.",
+    "The characters would do well to befriend him before the end of scenario 11. During the final test, he holds a burning-hot part in place with his bare hands and may die if none of them steps in.",
+    "You can use him to announce any danger to the players, because he warns everyone even when he has been forbidden to.",
+    "He sprains his ankle on his first leap on the moon. In scenario 13, he therefore stays aboard and communicates with the party through the shard, the blue crystal the characters have taken with them."
   ],
   "hooks": [
-    "An officer accuses him of ruining the workers’ morale with his calculations. Irius agrees with him. See whether any of the characters stands up for him.",
-    "In scenario 15, the characters can ask him to be the machine’s keeper until he dies. He says yes before they finish the question and swears there’s nobody he’ll miss. He’s lying: he has a sister in the capital’s hospice. He is also the only one who can calculate a crossing."
+    "An officer accuses his calculations of demoralizing the workers, and Irius agrees with him. A character can come to his defense.",
+    "In scenario 15, he immediately agrees to keep the machine until his death if asked, and claims that there is no one he will miss. He is lying, because his sister is being cared for in the capital’s hospice. He is also the only one who knows how to calculate a crossing."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
-      "relation": "his stubborn recruiter",
-      "note": "This magister of the Synod, a school of mages, invites him to join every month. He politely declines, and she takes offense."
+      "relation": "she wants to recruit him",
+      "note": "This magister of the Synod, a school of mages, offers him a post every month. He politely declines, and she takes offense."
     },
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "his secret guardian",
-      "note": "The spy spends her nights near his office. He thinks she has insomnia."
+      "note": "The spy spends her nights near his office. He thinks she suffers from insomnia."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "his prying reader",
-      "note": "The Thalmor spy has his letters opened. Irius has figured it out and complains about it to the whole crew, except Caeso, who handles the mail."
+      "relation": "he reads his mail",
+      "note": "The Thalmor spy has his letters opened. Irius has realized this and complains about it to everyone at the shipyard except Caeso, who is in charge of the mail."
     },
     {
       "slug": "master-artificer-helvion-sarn",
-      "relation": "his partner in crime",
-      "note": "One draws, the other builds. Put a sketch in front of them and they forget to eat."
+      "relation": "his closest collaborator",
+      "note": "Irius draws the parts and Helvion builds them. They often forget to eat."
     },
     {
       "slug": "archmage-vaelion-sul",
-      "relation": "his admirer on the enemy side",
+      "relation": "an enemy who admires him",
       "note": "The archmage takes his work seriously and would like to recruit him."
     }
   ],

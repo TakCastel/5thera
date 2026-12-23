@@ -2,14 +2,13 @@
 Repo: /home/claude/takcastel/5thera. The French is the original. English files live in `i18n/en/` at the same path (`app/regles/page.tsx` → `i18n/en/app/regles/page.tsx`).
 
 ## Voice
-Write like a native English author of published tabletop adventures: a storyteller with sweep who is instantly clear. It must read as if it had been written in English. Translate the meaning, the humour and the rhythm, never word for word. Recast sentences freely; merge or split them.
-- The narrator states facts plainly; the wit stays in the characters' mouths. No quippy paragraph endings, no aphorisms, no movie-trailer lines, no neat triplets.
-- The plain exact word, never a roundabout phrase.
-- Dialogue: each character keeps their own way of speaking. Use contractions. The Khajiit S'rifa and Ra'zzir refer to themselves by name, never "I".
-- Never use em dashes or en dashes. No "not X, but Y" for effect. Avoid AI-sounding English (delve, tapestry, testament to, whispers of, "a sense of", "couldn't help but").
-- Speak to the GM as "you". Players = "your players", characters = "the characters". Singular "they" for an unspecified player or GM.
-- British or American: American spelling. Typographic quotes in text: “ ” and ’ (in JSX text, also ’ rather than '). French « » become “ ”. No space before : ; ? !
-- Distances and everything else stay as in the French (metres stay "meters" when the French gives meters).
+The register of an official published adventure or rulebook for D&D or Pathfinder: neutral, precise, fluid, present tense, third person (“the characters”, “a character who succeeds…”). Full paragraphs that flow. Rules sit inside sentences: “Forcing the gate requires a DC 10 Athletics roll. On a failure, …”. Read-aloud text introduced by “When the players are ready, read or paraphrase the following text.”
+- No narrator humor, no chattiness, no quips, no aphorisms, no neat triplets.
+- It must read as if written in English by a professional game designer. Translate the meaning, recast sentences freely.
+- The plain exact word. Dialogue is rare; Khajiit S'rifa and Ra'zzir refer to themselves by name.
+- No em dashes or en dashes. No “not X, but Y” for effect. No AI-sounding English.
+- “the characters” or “the party” for the player characters; “players” only for people at the table. Singular “they”. “The Thalmor” is plural, “the faction that rules the High Elves”.
+- American spelling. Typographic quotes “ ” ’. French « » become “ ”.
 ## Technical rules
 - Copy the whole file, then translate only visible text (JSX text, string props such as title/label/quoi/suite/rate/fait/change/quand, metadata, aria-labels, alt). Do NOT change component names, prop names, keys, ids, slugs, hrefs, imports, numbers, dice, class names, or structure. Comments may stay French.
 - In single-quoted JS strings use ’ for apostrophes. Keep `{' '}` spacing correct around tags.
@@ -21,11 +20,12 @@ Acts: I Escape at Dusk · II The Dawn Conspiracy · III The Shadow of the Numidi
 1 The Night Breakstone Burned · 2 Hunted Through the Hills · 3 Refuge at the Leaky Bucket · 4 Whispers in the Great City · 5 Shadows over the Dark Lantern · 6 Into the Hollow Brass · 7 Ambush Below the Cliff · 8 Intrigue in the White-Gold Tower · 9 Storm over Cyrodiil · 10 The Brass Colossus Walks · 11 The Hope of Cyrodiil · 12 Course for the Stars · 13 First Steps on the Red Moon · 14 The Light of the Pylon · 15 The Price of Dawn
 « scénario 3 » = scenario 3 · séance = session
 ## Table and rules
-MJ / maître du jeu = GM / game master · PNJ = NPC · joueurs = players · feuille/fiche = character sheet · jet = roll · DD = DC · Raté = Failure (in Choix, "Raté :" = "On a failure:") · réussir avec un prix / un petit ennui = succeed at a cost / a minor complication · cran (horloge) = segment · case = box · horloge = clock · jet de groupe = group roll · Aide = Help · allié = ally
+MJ / maître du jeu = GM / game master · PNJ = NPC · joueurs = players · feuille/fiche = character sheet · jet = roll · DD = DC · Raté = Failure (in Choix, "Raté :" = "On a failure:") · réussite avec complication = success with a complication · échec = failure · jet strict = strict roll · court repos = short rest · nuit sûre = safe night · cran (horloge) = segment · case = box (only the six boxes of scenario 14) · horloge = clock · jet de groupe = group roll · Aide = Help · allié = ally
 Santé = Health · Magie (points) = Magicka, « Magie » the subject = Magic · Garde = Guard · Attaque = Attack · Blessure = Wound · Sang-froid = Composure · Savoir = Lore · dégâts = damage · septims stay septims · trait = trait
 Skills: Combat au contact = Melee Combat · Archerie = Archery · Défense = Defense · Athlétisme = Athletics · Survie = Survival · Furtivité = Stealth · Crochetage = Lockpicking · Vol à la tire = Pickpocket · Discours = Speech · Perception · Destruction · Guérison = Restoration · Illusion · Conjuration · Altération = Alteration
 Spells: Apaisement = Calm · Guérison profonde = Greater Healing (others: natural Elder Scrolls wording)
 Counters: l’Attention = Suspicion · la Distance = Distance · l’Avance = Head Start · le Bruit = Noise · la Coque = Hull · le Moral = Morale
+Section names: Introduction · Contexte = Background · Préparer la partie = Running the Adventure · Développement = Development · Trésor = Treasure · En cas de défaite = If the Characters Are Defeated · Quitter… = Leaving… · Conclusion · Progression = Advancement · Conséquences = Consequences · zone 3 = area 3 · Réussites et échecs = Successes and Failures · Événement étrange = Strange event · Document = Handout. Titles use Title Case.
 Labels: À lire aux joueurs = Read aloud · L’essentiel = In short · Ce que les joueurs ne savent pas = What the players don’t know · Avant de commencer = Before you begin · Ce qu’il faut noter pour la suite = What to write down for later · Ce que ça change pour la suite = What this changes later · Ce que les joueurs peuvent faire = What the players can do · Une légende à raconter = A legend to tell · Quelque chose cloche = Something is off · Exemple = Example · Règle = Rule · Conseil = Advice · Réussite = Success · Échec = Failure
 ## The world (official Elder Scrolls English; check UESP by WebSearch if unsure)
 Hauts-Elfes = High Elves · Elfes des bois = Wood Elves · Elfes noirs = Dark Elves · Elfes des neiges = Snow Elves · Orques = Orcs · Rougegardes = Redguards · Nordiques = Nords · Bretons, Impériaux = Imperials · Argoniens = Argonians · Khajiits = Khajiit (plural Khajiit) · Crevassais = Reachfolk · Dwemers = Dwemer · Ayléides = Ayleids · Aldmers = Aldmer

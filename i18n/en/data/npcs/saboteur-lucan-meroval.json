@@ -11,50 +11,50 @@
     "act": "III",
     "location": "The shipyard in the cellar of the bastion"
   },
-  "summary": "Some sixty years ago, Lucan Meroval’s parents watched the High Elves burn the Imperial City, and they told him about that night all through his childhood. He came away certain of one thing: the Empire will lose again, and a quick surrender would save thousands of people.\n\nSo he spies for the Thalmor, the faction that rules the High Elves. In scenario 11, he is the flying ship’s parts inspector, and its saboteur. The workers adore him. He learns their children’s names, he files through a bracket during the night, and in the morning he brings the bread.",
-  "appearance": "A round, reassuring face, fortyish, hair neatly combed. Among thirty workers covered in oil, his shirt stays white, and the whole crew jokes about it. He signs with his right hand. He catches with his left.",
+  "summary": "Lucan Meroval is the parts inspector at the flying ship’s construction site in scenario 11, and the saboteur the characters must unmask. He spies for the Thalmor, the faction that rules the High Elves. His parents witnessed the burning of the Imperial City some sixty years ago, and their account convinced him that the Empire will lose the next war and that a quick surrender would save thousands of lives.\n\nHe is well liked by all the workers, whose families he knows and to whom he brings bread every morning. His kindness is sincere. At night, he damages the ship’s tools and parts to prevent it from leaving.",
+  "appearance": "Lucan is a neatly groomed Imperial in his forties with a round, reassuring face. His shirt stays white among thirty workers covered in oil, and the whole crew jokes about it. He signs with his right hand, but catches things with his left.",
   "personality": [
     "Considerate and meticulous",
-    "certain that he is sparing lives"
+    "Certain that he is sparing lives"
   ],
   "goals": [
-    "Keep this ship on the ground. The Numidium, the metal giant, is advancing on the capital, and Lucan believes that resisting would only make the list of the dead longer.",
-    "Afterward, go back to a counter, some forms, and people who need directions."
+    "Prevent the ship from taking off. The Numidium, the metal giant, is advancing on the capital, and Lucan believes that any resistance would only add to the number of dead.",
+    "Afterward, find another office job, with members of the public to assist."
   ],
   "secrets": [
-    "His chief, the spy Vaelor, has forbidden him to burn the ship and hasn’t explained why. The Thalmor want it to reach the moon and never come back, because the party will be bringing the crystal the archmage needs.",
-    "He opens all the mail. So he knows about Vilverin, one of the party’s three destinations, and nothing about Black Marsh, which Irius mentioned in a low voice.",
-    "In scenario 8, a clerk was selling names to an anonymous buyer so finicky that he sent the lists back corrected. That was Lucan. Now he corrects the labels on the crates, in his real handwriting, which slants to the left."
+    "His superior, the spy Vaelor, has forbidden him to burn the ship and has not explained why. The Thalmor want it to reach the moon and never return, because the party will be carrying the crystal the archmage needs.",
+    "He opens all the mail. He therefore knows about Vilverin, one of the party’s three destinations, but nothing about Black Marsh, which Irius has mentioned only in a whisper.",
+    "He is the anonymous buyer to whom a clerk was selling names in scenario 8, and who sent the lists back corrected. He now corrects the labels on the crates in his real handwriting, which slants to the left."
   ],
   "useInPlay": [
-    "At the end of scenario 10, have him pass through the background. A new inspector corrects a label and holds the door for the party.",
-    "In scenario 11, a worker drops a hammer and Lucan catches it with his left hand. Mention it once, then change the subject.",
-    "Accused with proof, he sets down his pen and admits everything. Caeso then shows him the list of the dead from a town that the giant crushed while it slept, though no one there had put up any resistance. Vaelor hadn’t told him. Lucan reads the list again, then asks if he may sit down."
+    "Introduce him discreetly at the end of scenario 10. The characters pass a new inspector who is correcting a label and holds the door for them.",
+    "In scenario 11, a worker drops a hammer and Lucan catches it with his left hand. Mention this detail only once, without dwelling on it.",
+    "If he is accused with proof, he admits everything. Caeso then shows him the list of the dead from a town that the giant crushed while its inhabitants slept and offered no resistance. Vaelor had not told him about it. Lucan reads the list a second time and asks permission to sit down."
   ],
   "hooks": [
-    "As a prisoner, he points out every one of his acts of sabotage. His papers also reveal the Sunbird, the ship of the archmage Vaelion Sul, about to leave for the moon.",
-    "If he got away, he turns up in scenario 15 in an office, under another name. He is helping an old lady write her letter and asks permission to finish it."
+    "If he is captured, he points out each of his acts of sabotage. His papers also reveal the existence of the Sunbird, Archmage Vaelion Sul’s ship, which is about to leave for the moon.",
+    "If he escaped, the characters find him in scenario 15 in an office, under another name. He is helping an old lady write a letter and asks permission to finish it."
   ],
   "connections": [
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "his dupe",
-      "note": "This vault warden received a forgery he wrote. They have never met."
+      "note": "This vault warden received a letter that Lucan forged. They have never met."
     },
     {
       "slug": "aide-caeso-vibius",
-      "relation": "the employer he respects",
-      "note": "Caeso had written to check his references. Lucan intercepted the letter and wrote the answer himself."
+      "relation": "an employer he respects",
+      "note": "Caeso had written to check his references. Lucan intercepted the letter and wrote the reply himself."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "his invisible chief",
-      "note": "They met only once. Since then there has been money, papers, and orders with no reasons given."
+      "relation": "his superior",
+      "note": "They have met only once. Vaelor sends him money, papers, and orders without explanation."
     },
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "his scapegoat",
-      "note": "The artificer works alone at night and makes an ideal suspect. Lucan worries about his back, sincerely, and lets the suspicions spread."
+      "note": "The artificer works alone at night and makes an ideal suspect. Lucan is sincerely concerned about his health, but lets suspicion fall on him."
     }
   ],
   "tags": [
@@ -68,9 +68,9 @@
     "attaque": 12,
     "sante": 10,
     "degats": "1d6",
-    "note": "He runs first. Cornered, he takes shelter among the pipes of the heart: a spell that misses punctures one, and everyone nearby is burned."
+    "note": "He tries to flee first. When cornered, he takes shelter among the pipes of the heart: a spell that misses punctures one of them and burns everyone nearby."
   },
-  "voix": "He has already started doing you a favor by the time he offers to help, and he finishes your sentences if you’re looking for a word. “You’re missing a line here. There, all done. And your shoulder, is it any better?” Once he’s unmasked, his tone stays exactly the same.",
+  "voix": "He does favors before he has even offered them and finishes the sentences of people searching for a word. Once unmasked, he keeps exactly the same tone. “You’re missing a line here. There, all done. And your shoulder, is it any better?”",
   "scenarios": [
     "act-iii/the-rumor-of-walk-brass",
     "act-iii/dawn-of-cyrodiil",

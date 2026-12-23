@@ -248,3 +248,35 @@ Colovien = Colovian ; Nibénien = Nibenese ; Cendrais = Ashlander ; éclaireur V
 Traits : Voix de l’Empereur = Voice of the Emperor ; Cri de guerre = Battle Cry ; Poussée d’adrénaline = Adrenaline Rush ; Enfant de la cendre = Child of Ash ; Yeux de chat = Cat’s Eyes ; Haute naissance = Highborn ; Parole aux bêtes = Beast Tongue ; Rage berserk = Berserker Rage ; Sang du Marais = Marsh Blood
 Classes : Espion = Agent ; Roublard = Rogue ; Mage de guerre = Battlemage ; Lame-sorcière = Spellsword ; Lame noire = Nightblade ; Chasseur de sorcières = Witchhunter
 Fiche : But = Goal ; Peur = Fear ; Lien = Bond ; Souvenir = Keepsake ; Lignée = Lineage ; Sac = Bag
+Pelletine = Pellitine ; tour Direnni = Direnni Tower ; tamriélique = Tamrielic ; les Mede = the Medes ; domaine de Savoir = field of Lore
+la grande ville (acte II, Haltevoie ou Sentinelle) = the great city ; la borne sept = Milestone Seven
+« le pilier » (Jazhira, scénarios 13 à 15) = “the pillar”
+garde mort du couloir (scénario 13) = Dead Guard
+la porte aux deux lunes (observatoire) = the door of the two moons ; la porte ronde = the round door ; la porte enterrée = the buried door
+# Scenarios 8 and 9
+homme de main (de Tullus) = Hired Thug
+dépôt de la Légion, dépôt militaire (Hestor Valens) = Legion depot, military depot (gardien = keeper)
+l’ordre d’arrestation (de Serena) = the arrest warrant ; mandat de S’rifa = S’rifa’s warrant
+cuve (atelier de Calara) = tank
+la grande sirène (Anvil) = the great mermaid
+« Le marché de Syllandil » = “Syllandil’s Bargain”
+la plaque pivotante (Airain creux) = the pivoting panel ; l’escalier caché = the hidden stairs ; homme de main (de Cassian) = hired hand ; jeton de laiton = brass token
+l’enclos (Puits-Maigre) = the corral
+# Scenarios 14 and 15
+geste (du Pylône) = step ; case (scénario 14) = box ; tour d’avance = round of lead ; lames (du puits) = blades ; volant = wheel
+l’appel (de Vaelion) = the roll call ; ligne claire = bright line ; trait gravé (Jazhira) = scratch
+le dénouement (scénario 15, partie 4) = the final act ; Un rocher sous la pluie = “A Rock in the Rain” ; Une autre vie = “Another Life”
+l’hospice (Cité impériale) = the hospice ; hommes-lézards = lizard-folk ; le kynreeve = the Kynreeve
+la ravine (scénario 2) = the gully ; la ravine de la mule (scénario 3) = the ravine
+la trappe (auberge du Seau percé) = the hatch
+le dispensaire de Mara = the Infirmary of Mara ; « à revoir » (registre d’Oren) = “check again” ; la pierre de route = road marker ; les pillards (Val-aux-Gerbes) = the raiders
+la rue des Tanneurs (Kvatch) = Tanners’ Row
+l’horloge du bastion (scénario 10), l’horloge de l’armée (scénario 11) = the bastion clock, the army clock ; cocher / effacer un cran = mark / clear a segment
+la salle blanche (Vilverin) = the white room ; les plaques (verre de garde) = panes
+prêtres de la Phalène = Moth Priests
+Distances de combat Au contact / Proche / Éloigné = Adjacent / Near / Far (replaces Beside you / Near / Far)
+L’essentiel du combat = Combat Basics ; jet en opposition = opposed roll ; en état de choc = in shock ; attaque par surprise = surprise attack ; hors de combat = out of the fight ; à terre = down
+# Campaign overview, act pages, items page
+borne numéro sept = Milestone Seven ; les cinq puissants de la Cité impériale = the Five Powers of the Imperial City, the five powers
+Présentation = Overview ; Commencer l’acte = Starting the Act ; Déroulement (acte) = Course of the Act ; Informations à noter = What to Keep Track Of ; Mener cet acte = Running This Act
+ligne / voile (sujets sensibles) = line / veil ; Rappel (étiquette) = Reminder ; Objets et artefacts = Items and Artifacts

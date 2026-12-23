@@ -12,53 +12,53 @@
     "act": "III",
     "location": "Imperial City, the Synod workshop"
   },
-  "summary": "Aetherium is a blue crystal so rare that cities have gone to war over it. Calara Vorian has studied it for forty years and owns a single grain, kept under two locks. When the characters set a piece the size of a thumb on her table in scenario 8, this bossy old scholar forgets to say hello.\n\nShe is a magister of the Synod, a school of mages, and she loathes its rival, the College of Whispers. She offers the party artificers for their flying ship, along with an endless list of safety regulations. Her last two apprentices died in her workshop. She will leave for the moon anyway with three new students, and her greatest fear is losing one of them.",
-  "appearance": "Picture a wiry Breton, very upright, well past sixty. Protective signs run across her gray robe, burn marks dot her forearms, and her cap has slipped without her noticing. She looks at your gloves first, then at your face.",
-  "voix": "Every verb is a command, followed by an icy “if you please.” Get her talking about aetherium and her voice sheds thirty years. “Put that down. Not there. Good. Now come closer and look at the edge. You see it, that glow?”",
+  "summary": "Calara Vorian is a magister of the Synod, an Imperial school of mages and the rival of the College of Whispers. She has spent forty years studying aetherium, a blue crystal so rare that she owns only a single grain of it. In scenario 8, the characters show her a shard the size of a thumb, which immediately commands her full attention.\n\nShe is one of the party’s potential allies. She offers them artificers to build the flying ship and imposes a lengthy set of safety regulations in return. Her last two apprentices died in her workshop. She nevertheless sets out for the moon with three new students, and losing one of them is what she fears most.",
+  "appearance": "Calara is a wiry Breton in her sixties who holds herself very straight. Protective signs cover her gray robe, and her forearms are dotted with burns. Her cap slips without her noticing. She examines people’s gloves before she looks at their faces.",
+  "voix": "She speaks in commands and punctuates them with an icy “if you please.” As soon as the subject turns to aetherium, she becomes lively and enthusiastic.",
   "personality": [
-    "A tyrant about tools, ablaze in front of a puzzle",
-    "tender with her students, and mortified when anyone notices"
+    "Authoritarian in her workshop, passionate when faced with a puzzle",
+    "Attached to her students, and embarrassed when anyone notices"
   ],
   "goals": [
     "Land an Imperial ship on Masser, the larger moon, before the Thalmor, the faction that rules the High Elves, can land theirs.",
-    "Preserve the Aetherius Pylon, the ancient moon machine, so she can study it. No living mage could build a second one.",
-    "Prove the College of Whispers wrong, on this subject and all the others."
+    "Preserve the Aetherius Pylon, the ancient lunar machine, in order to study it. No living mage could build a second one.",
+    "Prove the College of Whispers wrong, on this subject as on all others."
   ],
   "secrets": [
-    "She talks about her two dead apprentices only if someone asks, while putting away a tool that is already in its place. She knows that Helvion, her artificer, has two deaths of his own to carry. He knows her story. Neither has ever said a word about it to the other.",
-    "She was expecting the party, because her Act II contact had told her they were coming. She’ll admit it if someone wonders why the laboratory is already set up."
+    "She speaks of her two dead apprentices only if asked. Her artificer Helvion is also responsible for two deaths. Each knows the other’s story, but they have never spoken of it.",
+    "Her contact from Act II had told her to expect the party. She admits this if the characters are surprised to find a laboratory already set up."
   ],
   "useInPlay": [
-    "In scenario 8, she wants to test the crystal on the spot. Warn your players: if anyone from the College of Whispers comes near her workers, she calls them back the same day.",
-    "While the ship is being built in scenario 11, she sleeps beside the shard, the small crystal, which she keeps in a lead box. She returns it to the party at launch, then comes aboard with Aude, Corvus, and Tiberius.",
-    "In scenario 12, Helvion confesses that he hid eleven warnings left by the Dwemer, the vanished engineers, about the heart, the big stone that carries the ship. He asked the translators to skip them. Calara knew nothing about it, and she is the one who asks, “Warnings about what?” Her three students spend their nights around that stone. Play her anger cold and brief. Then let your players answer.",
-    "A few hours later, Helvion has to go outside to repair the hull. Calara takes the rope out of his hands. “Give me that knot.” She ties it again herself. That is how she forgives him, and she doesn’t need to say so.",
-    "If the scholar Irius died in scenario 11, she takes over his notebooks and tells his part of the story, grumbling about his handwriting."
+    "In scenario 8, she asks to examine the crystal on the spot. Warn the players that if a member of the College of Whispers comes near her workers, she will recall them that same day.",
+    "While the ship is being built in scenario 11, she keeps the shard near her bed in a lead casket. She returns it to the party at launch, then boards with her students Aude, Corvus, and Tiberius.",
+    "In scenario 12, Helvion admits that he asked the translators to leave out eleven warnings from the Dwemer, the vanished engineers, about the heart, the large stone that carries the ship. Calara knew nothing of this, and she is the one who asks him what the warnings said. Since her three students spend their nights around that stone, she reacts with brief, cold anger. Then let the characters step in.",
+    "A few hours later, Helvion has to go outside to repair the hull. Calara takes his rope and reties the knot herself. She is forgiving him, though she does not say so.",
+    "If the scholar Irius died in scenario 11, she takes over his notebooks and provides his explanations in his place, complaining about his handwriting."
   ],
   "hooks": [
-    "Six hundred patients in the Imperial City hospice are kept alive by her colleagues’ spells. In scenario 15, destroying the Pylon would weaken magic, and she will speak for them.",
-    "A player can ask her to stay on the moon as the machine’s keeper until she dies. She agrees in exchange for a promise to look after her students, and she makes them repeat all three names."
+    "Six hundred patients in an Imperial City hospice are kept alive by her colleagues’ spells. In scenario 15, she speaks up for them, because destroying the Pylon would weaken magic.",
+    "A character can ask her to stay on the moon and keep the machine until she dies. She agrees if the character promises to look after her three students, and has them repeat the students’ names."
   ],
   "connections": [
     {
       "slug": "whisper-agent-silene-noct",
-      "relation": "her best enemy",
-      "note": "An experiment they ran together went wrong years ago, and each blames the other. Fear of the metal giant drives Calara to offer a truce in scenario 10. From then on they talk through Helvion, who repeats everything."
+      "relation": "her chief rival",
+      "note": "Each blames the other for the failure of an experiment they conducted together years ago. Fear of the metal giant leads Calara to propose a truce in scenario 10. From then on, they speak to each other only through Helvion."
     },
     {
       "slug": "mananaut-savant-irius-quill",
       "relation": "the colleague she envies",
-      "note": "She offers him a post at the Synod every month. She thinks his work is excellent, and his refusals sting."
+      "note": "She considers his work excellent and offers him a post at the Synod every month. His refusals offend her."
     },
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "her artificer",
-      "note": "She checks his measurements behind his back, and he does the same with hers. In scenario 12, she finds out that he lied to her."
+      "note": "Each checks the other’s measurements. In scenario 12, she discovers that he has lied to her."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "the idol of her youth",
-      "note": "As a student, she knew this archmage’s books by heart. He has since built the metal giant, and she resents him the way you’d resent a friend."
+      "note": "As a student, she knew this archmage’s books by heart. She takes his building of the metal giant as a personal betrayal."
     }
   ],
   "tags": [

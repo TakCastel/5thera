@@ -12,59 +12,59 @@
     "act": "III",
     "location": "Imperial City, the Legate’s antechamber"
   },
-  "summary": "To Caeso, nothing really exists until there is a clean copy of it. He is secretary to Legate Serena Aquilios, a general of the Legion, the Empire’s army. In scenario 8, the characters sit down at his desk with the plans for a flying ship, and he has no idea what to put next to their names. His list says “escaped prisoner.”\n\nAfter the battle in scenario 9, he moves into the bastion, the fortress where their ship is being built. He hires the workers, orders the provisions, and fills in the forms. He is the one who named the Hope of Cyrodiil, because a box on a form was empty. He still reports everything to the Legate, and as he grows fond of the party, each letter gets a little harder to write.",
-  "appearance": "Thin, in his forties, he wears a gray uniform gone shiny at the elbows and carries a ledger under his arm. The rings under his eyes reach down to his cheeks. His pen often hangs in the air above the page.",
-  "voix": "Play him flustered. He opens with an apology, corrects himself, counts again, then asks the characters to help him word it. “I’m sorry. Your friend told me Thursday, and you’re telling me Tuesday. Well, he said ‘around Thursday.’ What do I write?”",
+  "summary": "Caeso Vibius is secretary to Legate Serena Aquilios, a general in the Legion, the Empire’s army. In scenario 8, he receives the characters in the palace antechamber and takes down their statements before any audience is granted.\n\nAfter the battle in scenario 9, he becomes steward of the bastion, the fortress where the characters’ flying ship is being built. He hires the workers, orders the provisions, and keeps the books. The ship owes him its name, the Hope of Cyrodiil, which he came up with to fill in a form. He reports everything to the Legate, though spying on the party makes him more and more uncomfortable as he grows fond of them.",
+  "appearance": "Caeso is a thin Imperial of about forty with deep shadows under his eyes. He wears a gray uniform worn through at the elbows and always has a ledger under his arm.",
+  "voix": "Caeso is awkward and fussy. He apologizes before he speaks, corrects himself, then asks the people in front of him to help him word what he has to write. “I’m sorry. Your friend told me Thursday, and you’re telling me Tuesday. What should I put?”",
   "personality": [
     "Scrupulous",
-    "Kind, even when people shout",
-    "Quickly lost when a thing can’t be filed"
+    "Kindly",
+    "At a loss when something can’t be filed"
   ],
   "goals": [
-    "In scenario 8, he would like to keep the plans secret until the vote of the Elder Council, which governs alongside the emperor and is threatening to confiscate them.",
-    "The Legate’s rivals are waiting for her first slip, so he rereads everything she signs.",
-    "From scenario 10 on, he thinks of nothing but the departure date. The way to the moon opens on just one evening a month."
+    "In scenario 8, he tries to keep the ship’s plans secret until the vote of the Elder Council, which governs alongside the Emperor and is threatening to confiscate them.",
+    "He rereads everything the Legate signs, because her rivals are waiting for her to make a mistake.",
+    "From scenario 10 on, he makes sure the ship will be ready in time. The route to the moon opens only one evening a month."
   ],
   "secrets": [
-    "A traitor in the palace is selling visitors’ names to the Thalmor, the faction that rules the High Elves. Only one other person has a key to Caeso’s office: Tullus Adrio, the court clerk, his friend, with whom he has lunch every week. Caeso knows it and refuses to think about it.",
-    "In his drawer is the arrest sheet for S’rifa, a smuggler who escaped from the same prison as the party."
+    "A traitor in the palace is selling visitors’ names to the Thalmor, the faction that rules the High Elves. The only other person with a key to Caeso’s office is his friend, the clerk Tullus Adrio. Caeso knows this but refuses to draw the conclusion.",
+    "His drawer contains the arrest warrant for S’rifa, a smuggler who escaped from the same prison as the party."
   ],
   "useInPlay": [
-    "In scenario 8, question your players one at a time and don’t let the others correct them. Caeso writes down the answers, compares them, and apologizes for every contradiction. The Legate will read it all.",
-    "S’rifa may ask the party to get her arrest sheet. Stealing it takes a DC 13 Pickpocket roll. If the characters have told him the truth, all they have to do is ask.",
-    "At the war council in scenario 10, if Serena isn’t there, he blushes his way through her questions and answers on her behalf.",
-    "In scenario 11, the ship’s saboteur turns out to be Lucan Meroval, whom he hired himself, with all the paperwork in order. He still hopes there has been a mistake, and he is going through his ledger to find it."
+    "In scenario 8, Caeso questions the characters one at a time. Put your questions to each player without letting the others correct the answers. Caeso notes any contradictions and passes them on to the Legate, who reads everything.",
+    "S’rifa may ask the party to get her warrant back. Stealing it requires a DC 13 Pickpocket roll. If the characters have told Caeso the truth, all they have to do is ask for it.",
+    "At the war council in scenario 10, if Serena is absent, he asks her questions and answers on her behalf.",
+    "In scenario 11, the ship’s saboteur turns out to be Lucan Meroval, whom Caeso hired by the book. At first he refuses to believe it and searches his ledger for an error."
   ],
   "hooks": [
-    "When he checks the travelers aboard in scenario 12, ask your players what they say to him. He can’t bring himself to tick the last name.",
-    "A party that mocks the Empire in front of him will be put through every regulation, one by one, with his apologies.",
-    "If Serena is their ally, the characters owe him a weekly report. He pays them a visit in scenario 15 with the list of the missing and a stack of blank paper."
+    "In scenario 12, Caeso calls the roll of the travelers as they board and hesitates before checking off the last name. Let the players respond.",
+    "If the characters mock the Empire in front of him, he applies every regulation to them to the letter.",
+    "If Serena is their ally, the characters owe her a weekly report. In scenario 15, Caeso visits them with the list of those who are missing and the materials to write the final one."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
-      "relation": "he works for her",
-      "note": "For eleven years she has dictated three curt words and he has turned them into a polite letter."
+      "relation": "his superior",
+      "note": "He has been putting her correspondence in order for eleven years."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "he is wary of him",
-      "note": "He has never met the spy set on the party’s trail. He knows only his very neat handwriting, from intercepted messages."
+      "relation": "a spy he distrusts",
+      "note": "He has never met him and knows him only by his very neat handwriting, seen on intercepted messages."
     },
     {
       "slug": "councilor-vicentius-daro",
-      "relation": "he answers his questions",
-      "note": "The Legate’s rival often asks after her. Caeso replies pleasantly and writes down the questions."
+      "relation": "a councilor who questions him",
+      "note": "The Legate’s rival often asks him for news of her. Caeso gives polite answers and reports the questions to Serena."
     },
     {
       "slug": "saboteur-lucan-meroval",
-      "relation": "he hired him",
-      "note": "He had written twice to the man’s former employers. Lucan was opening the shipyard’s mail and answered the letters himself, both times."
+      "relation": "a worker he hired",
+      "note": "Caeso wrote twice to Lucan’s former employers. Lucan, who opened the yard’s mail, wrote both replies himself."
     },
     {
       "slug": "vault-warden-hestor-valens",
-      "relation": "he sends him orders",
-      "note": "In scenario 11, this warden of an Imperial vault receives Caeso’s order and a forged letter that says the opposite."
+      "relation": "a warden to whom he sends orders",
+      "note": "In scenario 11, this warden of an Imperial vault receives Caeso’s order and a forged letter contradicting it at the same time."
     }
   ],
   "tags": [

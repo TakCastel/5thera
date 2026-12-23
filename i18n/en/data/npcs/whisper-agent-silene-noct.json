@@ -11,57 +11,57 @@
     "act": "III",
     "location": "Imperial City, the Waterfront"
   },
-  "summary": "Silene Noct’s name was written down once, in a thank-you letter. The Thalmor, the faction that rules the High Elves, opened the letter. She got out through a window, and the friend who was sheltering her was killed. That’s why she wants no signatures, no registers, and no thanks.\n\nShe spies for the College of Whispers, a school of mages whose leaders swear they’ve never heard of her. In scenario 8, an anonymous note invites the party to a greasy little cookshop on the Waterfront. There she offers to help with their flying ship in return for a favor: at the palace, a traitor is selling the names of visitors to the Thalmor.",
-  "appearance": "Short, dark-haired, plump, thirty-five. Dressed as a fishwife, she goes unnoticed. Her chapped hands are genuine: she grew up on these docks. Her black eyes have already counted the exits.",
-  "voix": "Fast and familiar, and without warning she’s talking to you like an old friend. When a stranger comes near, she talks recipes. “Not here. See the guy in the hat? Me neither. Walk. So anyway, the dill, right at the end.”",
+  "summary": "Silene Noct is a spy for the College of Whispers, a school of mages whose leaders deny knowing her. Her name has been written down only once, in a letter of thanks that was intercepted by the Thalmor, the faction that rules the High Elves. She managed to escape, but the friend who was sheltering her was killed. Since then, she has refused all signatures, registers, and thanks.\n\nShe is one of the party’s potential allies in scenario 8, where an anonymous note invites the characters to a cookshop on the Waterfront. She offers her help in building the flying ship if they help her unmask a traitor who is selling the names of palace visitors to the Thalmor.",
+  "appearance": "Silene is a short, plump, dark-haired Imperial of thirty-five. Disguised as a fishmonger, she goes unnoticed on the docks where she grew up, and which left her with chapped hands. She identifies the exits as soon as she enters a room.",
+  "voix": "She talks fast, in a casual tone, and drops all formality without warning. When a stranger comes near, she starts talking about recipes. “See the guy in the hat? Me neither. Keep walking. So, the dill goes in at the end.”",
   "personality": [
     "Deadpan",
-    "relaxed at the worst moments"
+    "Relaxed in the most perilous situations"
   ],
   "goals": [
-    "Unmask whoever is selling the names. It’s the clerk Tullus, and she needs the party as bait.",
-    "Stop the Synod, the rival school, from keeping everything.",
-    "Destroy the Aetherius Pylon, the machine on the moon, and burn its plans. She has spent her life stealing things that were very well guarded, and she knows that someone would end up stealing this one."
+    "Unmask the person selling names, the clerk Tullus. She needs the party as bait.",
+    "Prevent the Synod, the rival school, from claiming every discovery for itself.",
+    "Destroy the Aetherius Pylon, the lunar machine, and burn its plans. She has spent her life stealing well-guarded objects and knows that this one would eventually be stolen too."
   ],
   "secrets": [
-    "In scenario 11, she worked out before anyone else that a saboteur was at work on the ship. She is investigating alone and hasn’t warned anyone, because the party is on her list of suspects too.",
-    "She has made people disappear, and doctored registers to cover her tracks. She can still recite their names."
+    "In scenario 11, she is the first to realize that a saboteur is targeting the ship. She investigates alone and warns no one, because the characters are on her list of suspects.",
+    "She has made several people disappear and falsified registers to cover her tracks. She remembers all their names."
   ],
   "useInPlay": [
-    "Order food for your players, then help yourself from their plates. She arranges her meetings in places where nobody can hear themselves talk.",
-    "Her solutions work, and sometimes an innocent person pays for them. When that happens, send that person’s family to knock on the party’s door.",
-    "Her nightly rounds of the shipyard, never entered in the register, make her a perfect culprit. Let your players hound her. She hasn’t done anything.",
-    "In scenario 14, the enemy archmage opens a portal for his reinforcements, and she grabs it with her bare hands to close it. State the stakes clearly: alone, she will succeed, and she will die."
+    "She arranges her meetings in noisy places, where no one can overhear the conversation. She orders food for the characters and helps herself from their plates.",
+    "Her solutions are effective, but an innocent person sometimes pays the price. When that happens, the victim’s family may come to the party and demand an explanation.",
+    "Her nightly rounds of the shipyard, which she never enters in the register, make her a credible suspect in scenario 11. She is innocent.",
+    "In scenario 14, the enemy archmage opens a portal for his reinforcements, and she seizes it with her bare hands to close it. State the stakes clearly to the players: if no one helps her, she succeeds, but dies as a result."
   ],
   "hooks": [
-    "Once, she gets rid of the party’s pursuers for them. She’ll bring it up often.",
-    "In scenario 15, one of the characters finds her in their own locked kitchen. If her name isn’t written down anywhere, she demands dinner."
+    "She rids the party of their pursuers once, and often reminds them of it afterward.",
+    "In scenario 15, a character finds her at home, in their own kitchen, although it was locked. If her name is not written down anywhere, she asks for dinner."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
-      "relation": "her old enemy",
-      "note": "A failed experiment stands between them, and each has her own version. The truce from scenario 10 holds, on the condition that they don’t speak to each other."
+      "relation": "her longtime rival",
+      "note": "Each blames the other for the failure of an experiment they conducted together. The truce in scenario 10 lasts as long as they do not speak to each other."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "her quarry",
-      "note": "She has been tracking this spy for months, hoping he’ll lead her to his masters."
+      "relation": "the spy she is tracking",
+      "note": "She has been following him for months in the hope of tracing him back to his masters."
     },
     {
       "slug": "mananaut-savant-irius-quill",
-      "relation": "her protégé",
-      "note": "He leaves his secret notes in every hallway. She picks them up, puts them back where they belong, and guards his door at night."
+      "relation": "her charge",
+      "note": "He leaves his secret notes in the corridors. She picks them up, puts them back in place, and guards his door at night."
     },
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "a serious suspect",
-      "note": "He works alone at impossible hours and refuses to talk about it. She wonders if he’s the saboteur."
+      "note": "He works alone at night and refuses to explain himself. She wonders whether he is the saboteur."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "her failure",
-      "note": "She tailed him for three months, and then the campaign’s great enemy greeted her in the street. He had known from the start."
+      "note": "She followed the campaign’s main villain for three months. He finally greeted her in the street, having known of her presence from the beginning."
     }
   ],
   "tags": [
@@ -76,7 +76,7 @@
     "attaque": 13,
     "sante": 12,
     "degats": "1d8",
-    "note": "On a surprise attack, +1d6 damage. At half her Health, an Illusion spell makes her disappear."
+    "note": "When attacking by surprise, +1d6 damage. At half her Health, she disappears using an Illusion spell."
   },
   "scenarios": [
     "act-iii/the-weight-of-thrones",

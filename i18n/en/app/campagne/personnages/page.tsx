@@ -4,7 +4,7 @@ import { Hero } from '@/components/Hero'
 import { getAllNpcs } from '@/lib/npcs'
 import { ACTS } from '@/lib/scenarios'
 
-export const metadata = { title: 'Non-player characters' }
+export const metadata = { title: 'Non-Player Characters' }
 
 export default async function Page() {
   const npcs = await getAllNpcs()
@@ -14,19 +14,15 @@ export default async function Page() {
       <Hero
         art="personnages"
         eyebrow="Game master"
-        title="The people you are going to play"
-        subtitle="There is a smuggler who never says “I,” and a blacksmith who hides spears under his coal. They all have a life and troubles of their own before they meet your players."
+        title="Non-Player Characters"
+        subtitle="The allies, adversaries, and witnesses of the campaign, listed by the act in which the characters meet them."
       />
       <div className="content">
         <p>
-          In a roleplaying game, each player runs a single character, and you run everyone else. These people are called
-          non-player characters, or NPCs. Each of them has a sheet here. It tells you what that person wants, what they
-          are hiding, and how to give them your voice. There are secrets everywhere, so keep this page to yourself.
+          This chapter describes the non-player characters, or NPCs, whom the game master portrays during the campaign. Each entry covers the NPC’s place in the story, appearance, goals, secrets, and relationships with other NPCs, along with advice on how to play them. This information is for the game master only.
         </p>
         <p>
-          Before a session, read only the sheets of the people the party is going to meet, and pick one thing to play for
-          each of them, such as a way of speaking or a gesture. They are listed under the act in which your players meet
-          them. Many of them come back later, and they remember how they were treated.
+          The NPCs are grouped by the act in which they first appear. Many of them return in later scenarios, where their attitude depends on how the characters have treated them. Before each session, review the entries for the NPCs who appear in the scenario.
         </p>
       </div>
       {ACTS.map((act) => (

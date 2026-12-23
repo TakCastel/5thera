@@ -472,5 +472,9 @@
   "act-ii--quiet-work-and-sharp-teeth-odran|P": "L",
   "act-ii--quiet-work-and-sharp-teeth-col|B": "S",
   "act-ii--quiet-work-and-sharp-teeth-col|M": "L",
-  "le fleuve": "the river"
+  "le fleuve": "the river",
+  "act-ii--the-hollow-brass-galerie|Passerelle": "Catwalk",
+  "act-iii--course-to-the-stars-pont|Passerelle": "Gangplank",
+  "act-iii--course-to-the-stars-coursive|Coursive": "Passageway",
+  "act-iii--course-to-the-stars-dessous|Coursive": "Passageway"
 }

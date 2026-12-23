@@ -11,40 +11,40 @@
     "act": "I",
     "location": "Leanwell, the shrine of Mara"
   },
-  "summary": "The Redguards of Leanwell feel that Mara, the goddess of compassion, doesn’t have enough hands. Theirs has four. Sister Anara tells that story to all her wounded while she’s sewing up an arm, and the needle has gone through before they’re done laughing. She keeps the little shrine carved into the rock at the entrance to the village where the party takes refuge in scenario 3.\n\nBefore this, she sat with the dying in a great temple in Cyrodiil, and many of them were under twenty. She asked for the most distant post there was. But since the summer, fugitives have been making it all the way here with injuries she recognizes. She never asks anyone about their crime. She’d like to know what the characters plan to do with their freedom, and she’ll help them more if they answer her sincerely.",
-  "appearance": "She’s a small, round Imperial of sixty. A long white braid hangs down her back, and she tucks it into her belt when she works. She limps, she trots around all the same, and her sleeves smell of vinegar and mint.",
-  "voix": "She chatters, she teases, and then without warning she asks a question that matters. “Don’t look at your arm. Are you married? No? With a face like that, what a waste. And now that you’re out, what are you going to do with your life? Don’t move that leg.”",
+  "summary": "Sister Anara is the healer of Leanwell and a priestess of Mara, the goddess of compassion. She tends a small shrine carved into the rock at the entrance to the village where the party takes refuge in scenario 3. She previously sat with the dying in a great temple in Cyrodiil, and asked for the most remote post available.\n\nShe treats the characters without asking what they are accused of. Since the summer, she has been seeing fugitives arrive with injuries she recognizes, and their number worries her. She wants to know what the characters intend to do with their freedom, and offers them a hiding place if they answer sincerely.",
+  "appearance": "Anara is a short, round, sixty-year-old Imperial. She has a long white braid, which she tucks into her belt when she works. Her limp does not keep her from trotting about, and her sleeves smell of vinegar and mint.",
+  "voix": "She chatters and teases her patients while she treats them, then asks them a serious question without warning. “Don’t look at your arm. And now that you’re out, what are you going to do with your life?”",
   "personality": [
-    "Talkative and merry at the sickbed",
-    "unbending about weapons, which stay at the door"
+    "Talkative and cheerful at the bedside",
+    "Unbending about weapons, which stay at the door"
   ],
   "goals": [
-    "Save the two feverish caravan hands who work for Ra’zzir, the Khajiit merchant. Their fever won’t come down, and she jokes a little too loudly to hide it.",
-    "Understand where all these fugitives are coming from, and warn the people who might stop them on the road."
+    "Save the two feverish caravan hands who work for Ra’zzir, the Khajiit merchant. Their fever is not coming down, and she hides her concern by joking.",
+    "Find out where all these fugitives are coming from and alert those who could help them along the way."
   ],
   "secrets": [
-    "A slab under the altar covers a hole big enough for six people packed tight. She has used it before for victims of the Thalmor, the faction that rules the High Elves. That’s how she knows their methods, bone by bone.",
-    "She laughs mostly for her own sake. In the temple in Cyrodiil she sat with the dying in silence, and she decided that nobody would die in silence here."
+    "Under the altar, a slab covers a cavity large enough for six people packed close together. Anara has already hidden victims of the Thalmor, the faction that rules the High Elves, inside it, and she recognizes the marks of their torture.",
+    "At the temple in Cyrodiil, she remained silent beside the dying, many of whom were not yet twenty. She has sworn that no one will die in silence here, and her good cheer serves first of all to keep up her own spirits."
   ],
   "useInPlay": [
-    "She treats one character at a time, for 1 segment on the clock: all their Health, or one Wound. The patient pays her by hauling up two buckets from the well, which her hip won’t let her do.",
-    "When she asks someone what they’re going to do with their life, look at the player as you ask, and give them time. Even “I have no idea” is enough, as long as it’s true. Then she shows the slab to the whole party.",
-    "If an enemy scout comes in to search the place, she puts a patient’s basin in his hands and calls him “dear.” He leaves very quickly."
+    "To distract her patients, she tells them that the Redguards give their own goddess four arms and feel that Mara, who has only two, is short of them. She treats one character at a time, which costs 1 segment. That character recovers all their Health or is healed of one Wound. As payment, they haul up two buckets of water from the well, a task that Anara’s hip no longer allows her to do.",
+    "When she asks a character what they intend to do with their life, give the player time to think. Any sincere answer will do, even an admission that the character does not know. She then shows the cavity to the whole party.",
+    "If an enemy scout comes to search the shrine, she puts a patient’s basin in his hands and treats him as an assistant. He leaves immediately."
   ],
   "hooks": [
-    "One of the fever patients is raving about crates marked with three feathers around an eye, the secret mark of the Thalmor. A character sitting near him can hear it.",
-    "When the party leaves, she gives them some remedies and a letter for Maren, a healer in the big city of Act II."
+    "In his delirium, one of the caravan hands talks about crates marked with three feathers around an eye, the secret emblem of the Thalmor. A character standing near him can hear it.",
+    "When the party leaves, she gives them remedies and a letter for Maren, a healer who lives in the great city of Act II."
   ],
   "connections": [
     {
       "slug": "mara-lys",
-      "relation": "an everyday friend",
-      "note": "The innkeeper sends her the wounded travelers, and soup for the others."
+      "relation": "a close friend",
+      "note": "The innkeeper sends her injured travelers, and soup for the patients."
     },
     {
       "slug": "healer-maren-dusk",
-      "relation": "a friend she has never met",
-      "note": "Maren runs an infirmary in the city. In her letters, Anara reads about the same broken fingers she sees on her own fugitives, and that worries her more than anything."
+      "relation": "her correspondent",
+      "note": "Maren runs an infirmary in the city. The two have never met, but in her letters Maren describes the same broken fingers that Anara sees on the fugitives, which alarms her."
     }
   ],
   "tags": [

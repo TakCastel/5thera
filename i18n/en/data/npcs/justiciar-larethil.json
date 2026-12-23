@@ -11,71 +11,71 @@
     "act": "I",
     "location": "Fort Breakstone, the courtyard"
   },
-  "summary": "Larethil always keeps her word, and that’s what makes her dangerous. She is a Justiciar of the Thalmor, the faction that rules the High Elves, and in scenario 1 she attacks Fort Breakstone, the prison where the characters are held. She has come to recover some stolen papers and the man who stole them, Ammar al-Rihad. She is also supposed to eliminate every witness, and she would rather not think about that part.\n\nThe characters slip away from her twice. Her superiors send her to rot in a swamp at the far end of the continent. When the party meets her again in scenario 11, she’s exhausted and no longer willing to die for them. She can end up an ally.",
-  "appearance": "A very tall, slender High Elf who looks forty and is probably three times that. Her pale robe covers gilded armor that stays spotless even in the middle of a fire. She adjusts her gloves when she has doubts.",
-  "voix": "Short, precise sentences, with a “please.” Say them once, without raising your voice, then wait to be obeyed. “Step back, please.” “I said my soldiers wouldn’t harm you. I said nothing about the ceiling.”",
+  "summary": "Larethil is a Justiciar of the Thalmor, the faction that rules the High Elves. In scenario 1, she leads the assault on Fort Breakstone to recover stolen documents and capture the thief, Ammar al-Rihad. She has also been ordered to eliminate every witness, a duty she carries out without approving of it. She always keeps her word, but only to the letter.\n\nShe is the campaign’s first recurring adversary. After the characters escape and her pursuit fails, her superiors reassign her to a swamp on the far side of the continent. The party meets her there again in scenario 11, exhausted and in no hurry to die for them. At that point she can become an ally.",
+  "appearance": "Larethil is a very tall, slender High Elf who looks forty and is probably three times that age. She wears a pale robe over gilded armor, both immaculate even in the middle of a fire. She adjusts her gloves when she has doubts.",
+  "voix": "She speaks in short, precise sentences, is formal with everyone, and adds “please” to her orders. She does not repeat them, never raises her voice, and waits to be obeyed.",
   "personality": [
     "Polite",
     "Efficient",
-    "True to her word, to the letter"
+    "True to the letter of her promises"
   ],
   "goals": [
-    "She wants “the dossier,” Ammar’s three sheets of paper, which prove that the Thalmor are building a weapon.",
-    "Ammar must be taken alive, along with the names of his accomplices.",
-    "Attacking an Imperial fort breaks the peace. One witness who talks, and the war starts again.",
-    "In her swamp, all she thinks about is surviving and feeding her two sisters."
+    "Recover the dossier, the case holding the three documents Ammar stole, which proves that the Thalmor are building a weapon.",
+    "Capture Ammar alive and learn the names of his accomplices.",
+    "Leave no witnesses. The attack on an Imperial fort breaks the peace, and a single account of it would be enough to restart the war.",
+    "After her disgrace, survive the swamp and keep providing for her two sisters."
   ],
   "secrets": [
-    "If the attack becomes public, her superiors will swear she acted without orders. The White-Gold Concordat, which ended the Great War, forbids this kind of attack.",
-    "She always examines seals. If she gets her hands on the case, she knows the wax has been stuck back on and that a copy exists.",
-    "Her sisters live on her pay in Alinor, the High Elves’ capital. The family has nothing else.",
-    "The archmage Vaelion Sul, her master, wants to erase the Empire from the history of the world. She was born long after the Empire was founded, and she wonders whether she would still exist. The question frightens her too much to ask it."
+    "If the attack becomes public, her superiors will claim that she acted without orders. The White-Gold Concordat, which ended the Great War, forbids operations of this kind.",
+    "She always examines seals. If she recovers the dossier, she notices that the wax has been stuck back on and concludes that a copy exists.",
+    "Her two sisters live in Alinor, the capital of the High Elves. Her pay is the family’s only income.",
+    "Her master, Archmage Vaelion Sul, wants to erase the Empire from the history of the world. Larethil was born long after the Empire was founded and fears that she would disappear along with it, but she has never dared to ask."
   ],
   "useInPlay": [
-    "In scenario 1, warn your players that she can’t be beaten. Her first promise is a trap. “Go back down. My soldiers won’t harm you. You have my word.” She’s counting on the fort to collapse. She will also trade Ammar for the dossier and let them leave the courtyard, before sending her men after them.",
-    "In scenario 2, she wants them alive for questioning. Sunrise stops her at the border of Hammerfell, where the Redguards would kill her soldiers.",
-    "In scenario 11, a copper mask protects her from the insects. Let your players recognize her voice and her gloves. She offers to split six plates of magic glass, three each, without a fight.",
-    "In scenario 14, if she was allowed to go free, she is guarding Vaelion. A player can ask her whether there will be a place for her in the new world. A DC 15 Speech roll makes her leave without fighting."
+    "In scenario 1, warn the players that their characters cannot defeat her. She gives them her word that her soldiers will not harm them if they go back down to the dungeons, knowing that the fort is about to collapse. She also agrees to trade Ammar for the dossier and lets the party leave the courtyard, then sends her soldiers after them.",
+    "In scenario 2, she tries to capture the characters alive for questioning. She gives up at sunrise, at the border of Hammerfell, where the Redguards would kill her soldiers.",
+    "In scenario 11, a copper mask protects her from the insects. The characters can recognize her by her voice and her gloves. She offers to divide six plates of magic glass without a fight, three for each side.",
+    "In scenario 14, she guards Vaelion if she was allowed to leave the swamp freely. A character can ask her whether there will be a place for her in the new world. A successful DC 15 Speech roll convinces her to leave without a fight."
   ],
   "hooks": [
-    "If she’s captured in the swamp, she waits out the war in a cell belonging to Legate Serena, an Imperial general. An ordinary guard takes her place in scenario 14.",
-    "If she has left Vaelion, she asks for a place on the ship home. A year later, she arrives on foot with her sisters. She is going to testify about Breakstone, though she may be convicted for it, and she asks one of the characters to come with her to the court."
+    "If she is captured in the swamp, she waits out the war in a cell under the authority of Legate Serena, who commands the Legion in Cyrodiil. An ordinary guard takes her place in scenario 14.",
+    "If she has deserted Vaelion, she asks for a place on the ship home. A year later, she arrives on foot with her sisters. She is about to testify about the attack on Breakstone, at the risk of being convicted herself, and asks one of the characters to go with her to the courthouse."
   ],
   "connections": [
     {
       "slug": "ammar-al-rihad",
       "relation": "she wants to capture him",
-      "note": "This bookkeeper has made her cross an entire province for three sheets of paper."
+      "note": "She has crossed an entire province to find this bookkeeper and the three documents he stole."
     },
     {
       "slug": "operative-elyndor",
       "relation": "he is under her command",
-      "note": "Her spy takes great care over his disguises. She mostly asks him to be on time."
+      "note": "She tolerates this spy’s taste for disguises as long as he is punctual."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "her master",
-      "note": "He made her career. He never shouts, and she would prefer it if he did."
+      "note": "She owes him her career. He never raises his voice, and his calm worries her more than anger would."
     },
     {
       "slug": "captain-rorik-varo",
       "relation": "she attacks his fort",
-      "note": "To her, he’s one more name in a report."
+      "note": "All she knows of him is a name in a report."
     },
     {
       "slug": "agent-vaelor",
       "relation": "he took over from her",
-      "note": "He succeeded her on the party’s trail, with some very gracious words about her work."
+      "note": "This spy replaced her on the party’s trail and discusses her work with pointed courtesy."
     },
     {
       "slug": "inquisitor-syllandil",
       "relation": "they serve the same master",
-      "note": "He annotated every page of her report. She keeps a duplicate for her defense."
+      "note": "He annotated every page of her report. She keeps a duplicate for her own defense."
     },
     {
       "slug": "sergeant-dalia-cassia",
-      "relation": "she saw everything",
-      "note": "This Imperial sergeant survived the massacre and can get her convicted."
+      "relation": "a witness to the assault",
+      "note": "This Imperial sergeant survived the massacre and could get her convicted."
     }
   ],
   "tags": [

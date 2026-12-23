@@ -1,7 +1,9 @@
 import Link from 'next/link'
+import { BookHeading } from '@/components/BookHeading'
 import { BookPage } from '@/components/BookPage'
 import { BookSection } from '@/components/BookSection'
 import { Hero } from '@/components/Hero'
+import { RuleBox } from '@/components/RuleBox'
 
 export default function Page() {
   return (
@@ -9,107 +11,106 @@ export default function Page() {
       <Hero
         tall
         art="home"
-        eyebrow="Tabletop roleplaying in the world of The Elder Scrolls"
+        eyebrow="A roleplaying game in the world of The Elder Scrolls"
         title="Beyond Nirn"
-        subtitle="A roleplaying campaign set in the world of Skyrim, from a mountain prison to the moon."
+        subtitle="A campaign in fifteen scenarios, from a mountain prison to the moon."
       />
 
       <div className="mb-10 flex flex-wrap gap-3">
         <Link href="/creation-kit" className="ui-button ui-button--primary">
-          Create a character
+          Create a Character
         </Link>
         <Link href="/regles" className="ui-button">
-          Read the rules
+          Read the Rules
         </Link>
         <Link href="/campagne" className="ui-button">
-          I’m the game master
+          Game Master
         </Link>
       </div>
 
-      <BookSection>
+      <BookSection title="Introduction">
         <p>
-          Two moons rise every evening over Tamriel, the continent where this story takes place. The larger one is red. Its name is Masser, and the Empire of men used to send flying ships there. Those voyages took so much magic that they had to be abandoned, and these days the Empire can’t even keep its roads safe.
+          Beyond Nirn is a tabletop roleplaying campaign, a long adventure that a group of people plays together around a table over about fifteen evenings. This site contains everything you need to play it: the rules of the game, a description of the world, character creation, and the fifteen scenarios written for the game master.
         </p>
         <p>
-          Sixty years ago, the High Elves came close to crushing it. To get peace, the Empire gave up land and forbade its own people to worship Talos, their best-loved god. They have prayed to him at night ever since, down in their cellars. Meanwhile the Thalmor, the faction that rules the High Elves, are secretly buying up the machines of the Dwemer, a people who vanished thousands of years ago, and nobody knows what they are building with them.
+          The story takes place in the world of The Elder Scrolls, the video game series best known for Skyrim. It is a medieval world where magic exists, where ruins house machines older than any kingdom, and where two moons light the night. You don’t need to have played the games.
+        </p>
+
+        <BookHeading>The Adventure</BookHeading>
+        <p>
+          The characters are prisoners in an isolated mountain fortress. One night, soldiers from a neighboring realm attack it with orders to leave no witnesses. The characters use the assault to escape, and it isn’t long before their pursuers pick up their trail.
         </p>
         <p>
-          And then there’s you, locked up in Fort Breakstone, a prison lost in the mountains. Tonight the Thalmor attack the fort and slaughter guards and prisoners alike. If you make it out, they will hunt you across the entire continent. Along the way you will learn that the only way to stop them is on Masser, and you will have to follow the old ships’ route.
+          As they flee, they discover the reason for the attack. The faction that ordered it is secretly rebuilding an ancient weapon, powerful enough to decide a war by itself. The means to stop it lies on the larger of the two moons. To get there, the fugitives must gather allies, recover lost knowledge, and build a ship that can leave the world behind.
         </p>
         <p>
-          Nirn is the name of this world, which is where the campaign gets its title. You play around a table, with dice, in a group of three to six people. That includes the game master, who narrates the story.
+          That world is called Nirn, and the campaign takes its title from it.
         </p>
       </BookSection>
 
-      <BookSection title="Who you will be in this story">
+      <BookSection title="What Is a Roleplaying Game?">
         <p>
-          When the first session begins, your character is already asleep in a prison cell, and you decide why. Maybe they stole a horse, prayed to Talos in front of the wrong neighbor, or were arrested in someone else’s place. The guards have taken their belongings, and their cellmates are your friends’ characters.
+          In a roleplaying game, the participants tell a story together. Each player takes the role of a single character and decides what that character does and says. One participant has a different job, that of the game master, or GM, who describes the locations, plays everyone else in the world, and applies the rules.
         </p>
         <p>
-          You also choose your character’s people, and that has a lot to do with how others will treat them. The Redguards, for example, are humans from Hammerfell, a desert country. They carried on the war without the Empire and drove the High Elves off their land. A Redguard character will easily find a roof there. A High Elf may well be a fugitive, driven out by the Thalmor along with their whole family, but no one can tell that by looking, and many doors will close when they arrive.
+          The game takes the form of a conversation. The GM presents a situation, the players say what their characters do, and the GM describes the result. When an action could fail and failure would have consequences, the player rolls a twenty-sided die, adds the character’s skill, and compares the total to a difficulty class, or DC. The harder the action, the higher the number.
         </p>
         <p>
-          If you’re short on ideas, the <Link href="/creation-kit">Create a character</Link> page takes you through it step by step and offers you a ready-made story. Allow about fifteen minutes.
+          Nobody wins or loses. The players form a party with a shared goal, and the GM is not their opponent. The party’s choices change what happens next, and an ally saved or abandoned in one scenario may reappear several sessions later.
+        </p>
+
+        <RuleBox label="Example" title="A Moment of Play">
+          <p>
+            Louise plays Hilde, a warrior from the north. Bastien plays Dro’zhan, a thief who belongs to a people of cat-folk. Their characters are having dinner at an inn.
+          </p>
+          <p>
+            <strong>GM:</strong> “Two soldiers come in. They’re looking for worshippers of Talos, a forbidden god, and they’re searching the customers one table at a time. Yours is next. What do you do?”
+          </p>
+          <p>
+            <strong>Louise:</strong> “Hilde is wearing an amulet of Talos. I slip it into my boot.”
+          </p>
+          <p>
+            <strong>GM:</strong> “Make a Stealth roll, DC 12.”
+          </p>
+          <p>
+            <strong>Louise:</strong> “I rolled a 7, and I have 2 in Stealth. That makes 9.”
+          </p>
+          <p>
+            <strong>GM:</strong> “You’re 3 points short, so it works, with a complication. The soldiers didn’t see anything, but the man at the next table did, and he’s staring right at you.”
+          </p>
+          <p>
+            <strong>Bastien:</strong> “Dro’zhan leans over and sets a gold coin down in front of the man’s glass.”
+          </p>
+          <p>
+            When a roll falls short of the DC by 1 to 4 points, the action still succeeds but causes a complication. If it falls short by more than that, the action fails.
+          </p>
+        </RuleBox>
+      </BookSection>
+
+      <BookSection title="What You Need to Play">
+        <p>
+          The campaign is designed for three to six participants, including the game master. All you need are pencils, paper, one character sheet per character, and a set of dice with 4, 6, 8, 10, and 20 sides, which the whole table can share.
+        </p>
+        <p>
+          The fifteen scenarios are played in order. Each lasts three to five hours, or one evening. A group that wants a shorter campaign can stop after the seventh, which brings the story to a first conclusion. The journey to the moon takes up the second half.
         </p>
       </BookSection>
 
-      <BookSection title="What a game looks like">
+      <BookSection title="Where to Start">
+        <BookHeading>Players</BookHeading>
         <p>
-          Each player looks after a single character and decides what that character does. The game master, or GM, describes the places and plays everyone else. Here is a short piece of a session, made up as an example, in which Louise plays Hilde, a Nord, and Bastien plays Dro’zhan, one of the catlike Khajiit.
+          Each player begins by <Link href="/creation-kit">creating a character</Link>. The character builder guides them through each step and can supply a ready-made backstory if they want one. Allow about fifteen minutes. The character is already in prison when the adventure begins, and the player decides what put them there, such as a theft, a prayer to a forbidden god, or a mistake by the judges.
         </p>
         <p>
-          <b>GM.</b> “It’s snowing and the inn is packed. The door opens, and two Thalmor Justiciars walk in, dressed in black robes. They’re looking for Talos worshippers. They go from table to table, asking very politely to see everyone’s amulets. Your table is next. What do you do?”
+          Next, we recommend reading the first few sections of the <Link href="/regles">rules</Link>, then the description of the character’s people in <Link href="/univers/cultures">Peoples and Cultures</Link>. The other pages about <Link href="/univers">the world</Link> can be read at any time and reveal nothing about the plot.
         </p>
         <p>
-          <b>Louise.</b> “Hilde has an amulet of Talos. I unhook it and drop it in my soup.”
+          The “Game Master” section of the menu is reserved for the person running the campaign. It gives away everything that happens, including the ending.
         </p>
-        <p>
-          <b>GM.</b> “With this many people around, someone might see you. Roll the twenty-sided die and add your Stealth. You need a 12.”
-        </p>
-        <p>
-          <b>Louise.</b> “I rolled a 7, and I’ve got 2 in Stealth. That makes 9.”
-        </p>
-        <p>
-          <b>GM.</b> “You’re three short. That’s very close, so you still pull it off, but with a minor complication. The Justiciars didn’t notice a thing. The man sitting next to you, though, got soup in his beard, and he saw the amulet sink to the bottom of your bowl.”
-        </p>
-        <p>
-          <b>Bastien.</b> “Dro’zhan picks up Hilde’s bowl and holds out his own to the man. ‘Take Dro’zhan’s soup, friend. You saw nothing.’”
-        </p>
-        <p>
-          <b>GM.</b> “He accepts your soup without taking his eyes off you. So now the amulet is sitting in front of you, and one of the Justiciars has just stopped behind your chair.”
-        </p>
-        <p>
-          What happens next depends on how Louise and Bastien answer, and the GM doesn’t know any more about it than they do.
-        </p>
-      </BookSection>
 
-      <BookSection title="What people say about the two moons">
+        <BookHeading>The Game Master</BookHeading>
         <p>
-          Beside Masser, the people of Tamriel see Secunda, a smaller moon, very pale.
-        </p>
-        <p>
-          The Khajiit, the cat people, worship both moons. Among them, the shape of the moons on the day of a birth decides what body the child will have. Most are the size of a human, but some stay as small as cats, and others are strong enough to carry a rider. So before every birth, the whole family watches the sky.
-        </p>
-        <p>
-          More than a century ago, the moons disappeared for two years. When they came back, the Thalmor announced that this was their doing. Many Khajiit believed them and are still grateful. Others wonder how the Thalmor could be so sure.
-        </p>
-        <p>
-          Between Nirn and the moons lies a great black expanse, the Void. The Empire’s explorers, the Mananauts, had to spend a long time preparing for it, because the human mind copes with it very badly. Long before them, elves had already flown up into the sky, and the <Link href="/univers/histoire">History</Link> page tells of their voyages.
-        </p>
-      </BookSection>
-
-      <BookSection title="What you need to play">
-        <p>
-          Have some pencils, some paper, and a set of roleplaying dice, with 4, 6, 8, 10, and 20 sides. One set is enough for the whole table. You don’t need to know The Elder Scrolls video games, because we explain the world as we go.
-        </p>
-        <p>
-          The campaign has fifteen scenarios, played in order. Each one lasts three to five hours, so a good evening. If fifteen evenings sounds like a lot, you can stop after the seventh. The story has an ending there, though your characters won’t make it to the moon.
-        </p>
-        <p>
-          If you’re a player, start by creating your character, then read the <Link href="/regles">rules</Link> before the first session. And if you’re curious about how Argonians live or what Wood Elves eat, go for a wander through <Link href="/univers">the world</Link>. You can read everything there without learning anything about what’s to come.
-        </p>
-        <p>
-          Don’t open the “Game master” section of the menu. It tells the whole story, right up to the last scene, and only the GM should know it. If that’s you, start with <Link href="/campagne">the campaign page</Link>.
+          The game master should first read the <Link href="/regles">rules</Link>, then <Link href="/campagne">the campaign overview</Link>, which summarizes the plot and explains how to prepare the first session. After that, it is enough to read each scenario before the evening when it will be played.
         </p>
       </BookSection>
     </BookPage>

@@ -9,42 +9,42 @@
   ],
   "firstAppearance": {
     "act": "II",
-    "location": "The big city (behind the market)"
+    "location": "The great city (behind the market)"
   },
-  "summary": "Lysa asks if the ring is yours, then begs you not to answer. She sells crockery in an alley west of the market, and really makes her living as a fence. She pays half price and forgets everything except faces.\n\nA charming young man buys her recollections. He is Vaelor, spy for the Thalmor, the faction that rules the High Elves, and he is looking for the characters. In scenario 4 she takes a liking to them and will describe them to him all the same, unless they give her a good reason to lie.",
-  "appearance": "This small red-haired Breton in her forties wears so many rings that she jingles with every gesture. She never stays in her seat. While she talks to you, she is counting your jewelry.",
-  "voix": "The patter of a street hawker, a “sweetheart” in every sentence, and great surprise when anyone accepts her first price. “Oh, sweetheart, now that’s pretty. I’ll give you half, and I never saw a thing.”",
+  "summary": "Lysa Venn is a fence in the great city of Act II. She runs a crockery stall in an alley west of the market as a cover for her real trade. She buys stolen goods at half their value without asking questions, and she never forgets a face.\n\nShe sells what she observes to Vaelor, a spy who is hunting the characters for the Thalmor, the faction that rules the High Elves. In scenario 4, she is useful to them as a merchant but informs on them unless they give her a good reason to lie.",
+  "appearance": "Lysa is a small, red-haired Breton in her forties who wears a great many rings and never sits still. She sizes up the jewelry of the people she talks to.",
+  "voix": "Lysa talks fast, with a street vendor’s patter, and calls everyone “sweetheart.” She is genuinely surprised when someone accepts her first price. “I’ll give you half, sweetheart, and I never saw a thing.”",
   "personality": [
     "Lively",
-    "A little too nice",
-    "Always ready to bolt"
+    "Excessively friendly",
+    "Always ready to run"
   ],
   "goals": [
-    "She wants to get rich slowly, a long way from any dungeon.",
-    "Other people’s debts reassure her. She does favors, and she keeps count.",
-    "A packed bag is waiting for her under the counter, in case of trouble."
+    "Lysa wants to get rich without ending up in prison.",
+    "She does favors to build up a stock of debtors and keeps an exact account of what she is owed.",
+    "She keeps a packed bag under the counter so that she can flee at any moment."
   ],
   "secrets": [
-    "She knows who in the city buys old Dwemer parts, from the machines of that vanished people, and the address where they are delivered to the Thalmor."
+    "She knows the local buyer of Dwemer parts, the remnants of a vanished people’s machines, and the address where they are delivered to the Thalmor."
   ],
   "useInPlay": [
-    "The party can sell her what they find and buy their equipment from her, no questions asked.",
-    "Suspicion measures how much the Thalmor suspect in Act II. At 3, Lysa has talked. For ten septims, she agrees to give Vaelor a completely false description, and Suspicion drops by 1. The characters have to have found out first that she is his informant."
+    "The characters can sell her what they find and buy equipment from her without having to explain themselves.",
+    "In Act II, Suspicion measures how suspicious the Thalmor are of the party. When it reaches 3, Lysa has talked. For ten septims, she agrees to give Vaelor a false description, which reduces Suspicion by 1. The characters must first have discovered that she is informing him."
   ],
   "hooks": [
-    "There is a way out behind her curtain. Characters on the run can slip through it for a coin.",
-    "For a small extra adventure, she would pay well for someone to recover a package from a locked storeroom."
+    "A curtain conceals a second exit. Lysa lets characters who are being chased use it in exchange for a coin.",
+    "She can hire the party to retrieve a package from a locked storeroom, which can serve as the starting point for a side adventure."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
-      "relation": "he buys information from her",
-      "note": "She used to be very fond of this customer. Now she is afraid of him and no longer dares refuse him an answer."
+      "relation": "the spy she informs",
+      "note": "She used to like this customer, but he now frightens her and she no longer dares refuse him anything."
     },
     {
       "slug": "bandit-captain-ronvek",
-      "relation": "she buys what he steals",
-      "note": "He brings her farmhouse cooking pots, and she doesn’t ask where they come from."
+      "relation": "a raider whose loot she buys",
+      "note": "He brings her farm tools, and she doesn’t ask where they come from."
     }
   ],
   "scenarios": [

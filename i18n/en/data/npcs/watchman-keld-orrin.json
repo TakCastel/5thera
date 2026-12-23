@@ -10,40 +10,40 @@
     "act": "I",
     "location": "Leanwell, at the top of the street"
   },
-  "summary": "Keld Orrin’s bench is one night’s walk from the characters’ prison, and the border runs between the two. On the far side, the Empire signed a peace with the High Elves. On this side, in Hammerfell, the Redguards refused and fought on alone. Two of Keld’s uncles never came back. He guards the way into Leanwell as his father did, with a spear and a bell, for some sixty villagers.\n\nLast night he saw the fort burn. On the morning of scenario 3, strangers come up the path with shackle marks on their wrists. He doesn’t care about their crimes. He wants to know how much time he has to get the children indoors.",
-  "appearance": "A lean, weathered Redguard in his fifties, in resoled boots. The blue went out of his scarf a long time ago. He listens to you side-on, with one eye on the road.",
-  "voix": "Three words, then nothing. Liars fill the silence and give themselves away. “You’re from the fort.” “Hm.” “And whoever set the fire, are they far behind you?”",
+  "summary": "Keld Orrin is the watchman of Leanwell, a Redguard village of some sixty inhabitants, one night’s walk from Fort Breakstone. He guards the entrance to the village as his father did before him, with a spear and a bell. Hammerfell rejected the peace the Empire signed with the High Elves and fought on alone. Two of his uncles lost their lives in that war.\n\nHe is the first person the characters meet in scenario 3. He saw the fort burn and notices the marks of the shackles on their wrists. Their crimes do not matter to him, but he wants to know how long he has before their pursuers arrive.",
+  "appearance": "Keld is a thin Redguard in his fifties, with weathered skin and resoled boots. He wears a blue scarf that has almost completely faded. He listens to people in profile, so that he can keep an eye on the road.",
+  "voix": "He speaks in sentences of a few words, then falls silent and lets liars give themselves away. “And the ones who set the fire, are they far behind you?”",
   "personality": [
     "Taciturn and patient",
-    "unmoved by threats"
+    "Unmoved by threats"
   ],
   "goals": [
-    "Keep the war out of the village. Nobody is refused water, but quarrels get settled farther down the road.",
-    "Decide nothing serious without consulting the families."
+    "Keep the war away from the village. He refuses water to no one, but insists that quarrels be settled elsewhere.",
+    "Make no serious decision without consulting the families."
   ],
   "secrets": [
-    "He once bought the village’s peace by showing some bandits a different road. It led to a hamlet, and the hamlet burned. Since then he can’t stand lies, his own or anyone else’s. He has never confessed it.",
-    "Fenn, a village boy, enlisted against his advice. The party finds him in scenario 2, a wounded soldier. If they bring him home, Keld lowers his spear and asks no more questions."
+    "He once protected the village by directing bandits down another road. It led to a hamlet, which they burned. He has never confessed this and can no longer bear lying, in himself or in others.",
+    "Fenn, a young man from the village, enlisted as a soldier against his advice. The party finds him wounded in scenario 2. If they bring him home, Keld lowers his spear and asks no more questions."
   ],
   "useInPlay": [
-    "Ask a question, stop talking, and count to ten in your head. Telling the truth earns +2 to persuade him later. Lying earns the party a watchman on their backs all morning.",
-    "Three false merchants arrive next. He let them through, because their leader swore to him that he had fled the Thalmor, the faction that rules the High Elves, like other exiles who have settled in the area.",
-    "He needs to be certain before he’ll ring the bell: DC 12 Speech, or the wanted poster with its seal, no roll needed. Twenty neighbors come out with pitchforks and the blacksmith’s spears. They march the three men back to the border on foot, and keep the horses."
+    "When he questions the characters, pause after each of his questions. If they tell the truth, they gain a +2 bonus to convince him later. If they lie, he watches them all morning.",
+    "He later lets in three false merchants. Their leader has sworn to him that he fled the Thalmor, the faction that rules the High Elves, like other exiles who have settled in the region.",
+    "The characters can convince him to ring the bell with a DC 12 Speech roll, or without a roll if they show him the wanted poster and its seal. Twenty villagers then come out with pitchforks and the blacksmith’s spears. They escort the three men back to the border on foot and keep their horses."
   ],
   "hooks": [
-    "If the party got in by trickery, they can make up for it by solving a problem in the village. A lost mule or a debt between neighbors will do.",
-    "Ringing the bell will have consequences. That same evening, Keld sets up watches, because the Thalmor will come back for revenge."
+    "If the party got in by deception, they can regain Keld’s trust by solving one of the village’s problems, such as a stray mule or a debt between neighbors.",
+    "If the bell was rung, Keld organizes watches that same evening, because the Thalmor will return to take revenge."
   ],
   "connections": [
     {
       "slug": "mara-lys",
-      "relation": "his eyes at the inn",
-      "note": "The innkeeper sees the customers up close, and he sees them from a distance. Her son Joss runs back and forth between them."
+      "relation": "his informant",
+      "note": "The innkeeper observes travelers up close, while he watches them from a distance. Her son Joss carries their messages."
     },
     {
       "slug": "hadring",
-      "relation": "his hot-tempered adviser",
-      "note": "He knows about the spears hidden under the coal in the forge, and he dreads the blacksmith’s rages."
+      "relation": "his adviser",
+      "note": "He knows that the blacksmith hides spears under the coal in his forge, and he worries about the man’s quick temper."
     }
   ],
   "tags": [
@@ -59,6 +59,6 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "If he rings the bell, twenty neighbors come out and the fight is over."
+    "note": "If he rings the bell, twenty villagers come out and the fight does not take place."
   }
 }

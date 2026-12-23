@@ -11,46 +11,46 @@
     "act": "I",
     "location": "Fort Breakstone, the dungeons"
   },
-  "summary": "A Nord dreams of Sovngarde, the great hall where warriors who died in battle drink with the heroes. Brolin left Skyrim to earn his place there. The Imperial army gave him a ring of keys and the dungeons of Fort Breakstone. Ten years later, he drinks alone, sells small favors, and resents the whole world.\n\nOn the night of scenario 1, the High Elves get into the fort thanks to a plan he sold. He has just realized it. He comes tearing down the stairs to hide among his prisoners, and finds them out of their cell. He orders them back in, then he asks them to protect him.",
-  "appearance": "Fifty, a uniform too tight across the belly, a drinker’s nose, an unkempt beard. His knees make him go down stairs sideways, like a crab. He clutches his keys to his chest.",
-  "voix": "The threat falls apart halfway through and turns into a plea. “You, you get back in… no, wait, don’t go!” “I’ve always been decent to you, haven’t I, you can tell them that.”",
+  "summary": "Brolin is the jailer of Fort Breakstone, where the characters are imprisoned at the beginning of the campaign. He left Skyrim hoping to earn in battle his place in Sovngarde, the afterlife of Nord warriors. The Empire assigned him to guard prisoners. Ten years later, he drinks alone, sells small favors, and resents the whole world.\n\nIn scenario 1, he realizes that the High Elves entered the fort with the help of a plan he sold them. He comes down to hide in the dungeons, orders the characters back to their cell, then begs them to protect him. His keys open every door in the fort.",
+  "appearance": "Brolin is a fifty-year-old Nord with a drinker’s nose, an unkempt beard, and a uniform too tight across the belly. His bad knees force him to go down stairs sideways. He clutches his keys to his chest.",
+  "voix": "He begins his sentences with a threat and ends them with a plea. “You lot, get back in your… no, wait, don’t go!”",
   "personality": [
     "Petty and sniveling",
-    "ready to follow the first person who promises to protect him"
+    "Ready to follow the first person who promises to protect him"
   ],
   "goals": [
-    "Live to see the sun come up. He’ll trade all his keys for a bodyguard.",
-    "Find someone else to blame, before anyone asks how the elves got in."
+    "Survive the night. He hands over all his keys to anyone who protects him.",
+    "Find someone else to blame before people start asking how the elves got in."
   ],
   "secrets": [
-    "The man who bought the plan was an elven merchant, charming, and very curious about the secret passage. His name was Elyndor, and he was spying for the enemy.",
-    "S’rifa, the smuggler in the cell across the way, was paying him for his silence. The first time she was late, he panicked and handed her over to the captain."
+    "He sold the plan to a very courteous elven merchant who took a close interest in the secret passage. The merchant was Elyndor, a spy in the service of the attackers.",
+    "S’rifa, the smuggler held in the cell across from the characters, was paying for his silence. The first time she was late, he took fright and reported her to the captain."
   ],
   "useInPlay": [
-    "Lower your eyes whenever S’rifa speaks. A player will ask what’s going on between them, and she’ll answer for him.",
-    "If they reassure him and bring him along, he opens every door. He’ll also end up confessing about the plan without being asked.",
-    "If they take his keys and abandon him, he describes the fugitives to the High Elves. In scenario 3, the portraits on the notices will be good likenesses.",
-    "He slips away at the start of scenario 2, out of reach of S’rifa’s claws. If young Quintus, who is wounded, is with him, he takes him home to his parents."
+    "He lowers his eyes whenever S’rifa speaks. If a character asks what happened between them, she answers for him.",
+    "If the party protects him and takes him along, he opens every door in the fort and eventually confesses of his own accord to selling the plan.",
+    "If he is stripped of his keys and abandoned, he describes the characters to the High Elves. The portraits posted in scenario 3 are then good likenesses.",
+    "He leaves the party at the beginning of scenario 2, out of fear of S’rifa. If Quintus, the wounded young soldier, is present, Brolin takes him home to his parents."
   ],
   "hooks": [
-    "If the party protected him, he can turn up again in Act II as the doorman of a disreputable house, and pay his debt with a door left open.",
-    "If he informed on them, he never got his reward. He complains about it from tavern to tavern, loudly enough to be found."
+    "If the party protected him, he can reappear in Act II as the doorman of a disreputable house. He repays his debt by leaving a door open.",
+    "If he informed on the characters, he never received his reward. He complains about it from tavern to tavern, which makes it possible to find him."
   ],
   "connections": [
     {
       "slug": "srifa",
-      "relation": "his victim",
-      "note": "He took her money and turned her in. He doesn’t dare look at her anymore."
+      "relation": "he turned her in",
+      "note": "He took her money, then handed her over. He no longer dares to look at her."
     },
     {
       "slug": "captain-rorik-varo",
       "relation": "his captain",
-      "note": "Varo terrifies him. Brolin knows the times of his rounds by heart, so that he can be somewhere else."
+      "note": "Brolin is afraid of him and has learned the times of his rounds by heart in order to avoid him."
     },
     {
       "slug": "operative-elyndor",
-      "relation": "his most polite customer",
-      "note": "He took him for a real merchant, and he has already spent the money."
+      "relation": "he sold him the plan of the fort",
+      "note": "He took him for a real merchant and has already spent the money."
     }
   ],
   "tags": [

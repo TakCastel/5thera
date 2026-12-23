@@ -11,28 +11,28 @@
     "act": "III",
     "location": "The Vilverin vault, an old ruin beside a lake"
   },
-  "summary": "The Ayleids, elves from before the Empire, lit their palaces with crystals. At Vilverin, beside a lake in Cyrodiil, those lamps still burn, and the Empire stores its dangerous objects there. Hestor Valens has watched over this vault for nineteen years. He writes everything down in his register, including the rain.\n\nIn scenario 11, two official letters have arrived. The first orders him to give the party the clamp, a metal ring their flying ship can’t do without. The second orders him to turn them away. He has spent the night in the regulations without finding an answer. So he is going to ask the characters for advice.",
-  "appearance": "A long, thin Imperial of sixty with big ears and a worried face. His uniform is out of fashion and perfectly pressed. His keys are numbered and kept in order.",
+  "summary": "For nineteen years, Hestor Valens has guarded the Vilverin vault, a ruin on the shore of a lake in Cyrodiil. It was built by the Ayleids, elves who predate the Empire, and is lit by their crystals, which still glow today. The Empire stores its dangerous objects there, and Hestor records the slightest event in his register.\n\nIn scenario 11, the characters come to collect the clamp, a metal ring their flying ship cannot do without. Hestor has received two contradictory official letters. The first orders him to give it to them, the second to send them away. Unable to determine which is authentic, he asks them for advice.",
+  "appearance": "Hestor is a tall, thin, sixty-year-old Imperial with long ears and a worried face. He wears an old-fashioned, perfectly pressed uniform and carries numbered keys arranged in order.",
   "personality": [
     "Scrupulous and courteous",
-    "helpless when faced with the unexpected"
+    "At a loss when faced with the unexpected"
   ],
   "goals": [
-    "Obey his orders, as soon as he knows which ones are real.",
-    "Keep a register with no lies in it. A forgery once sent his superior, an innocent man, to die in prison."
+    "Obey his orders, as soon as he knows which ones are authentic.",
+    "Keep an accurate register. A forged document once sent his superior, an innocent man, to die in prison."
   ],
   "secrets": [
-    "The real letter is from Caeso, Legate Serena’s secretary. The other is the work of Lucan Meroval, the saboteur aboard their ship, who serves the Thalmor, the faction that rules the High Elves.",
-    "The handwriting on the forgery slants to the left, like a left-hander’s. That sheet of paper will help the party unmask the traitor."
+    "The authentic letter comes from Caeso, Legate Serena’s secretary. The other is the work of Lucan Meroval, the ship’s saboteur, who serves the Thalmor, the faction that rules the High Elves.",
+    "The handwriting of the forged letter slants to the left, like that of a left-handed person. This document helps the party unmask the saboteur."
   ],
   "useInPlay": [
-    "He lines up the two letters and asks his question: which one would you throw away? Let the table debate it. Convincing him requires a DC 14 Speech roll. An order from Captain Olvar, obtained in scenario 9, gives +2, and so does Serena’s signature, if she’s their ally.",
-    "Once he’s persuaded, he opens the gate and lets the party keep the false letter.",
-    "Getting in by stealth or by force costs 1 box on the clock. Hestor files a complaint, and Caeso spends two days calming him down."
+    "He shows the characters the two letters and asks them which one to disregard. Convincing him requires a DC 14 Speech roll. An order from Captain Olvar, obtained in scenario 9, gives a +2 bonus, as does Serena’s signature if she is the party’s ally.",
+    "If he is convinced, he opens the gate and gives the forged letter to the characters.",
+    "Entering by stealth or by force costs 1 segment. Hestor files a complaint, and Caeso has to spend two days placating him."
   ],
   "hooks": [
-    "“And on your side, who knew you were coming?” The question occurs to him as he puts his keys away. Don’t explain it to your players: the answer is in their own shipyard.",
-    "If he’s humiliated in front of his recruits, he’ll remember the party on the day of a trial, with the date and the time."
+    "As he puts away his keys, he asks the characters who on their side knew they were coming. The question points to the shipyard, where the saboteur is hiding. Let the players draw their own conclusions.",
+    "If he was humiliated in front of his recruits, he testifies against the party at a trial, giving the date and time of the events."
   ],
   "connections": [
     {
@@ -42,13 +42,13 @@
     },
     {
       "slug": "agent-vaelor",
-      "relation": "the source of his troubles",
-      "note": "The spy ordered the forgery to delay the party. Hestor has never heard his name."
+      "relation": "the man behind the forged letter",
+      "note": "The spy ordered it to delay the party. Hestor has never heard his name."
     },
     {
       "slug": "saboteur-lucan-meroval",
-      "relation": "his forger",
-      "note": "Lucan read Caeso’s letter before he did and sent his own right away."
+      "relation": "the author of the forged letter",
+      "note": "Lucan read Caeso’s letter before it was sent and immediately dispatched his own."
     }
   ],
   "tags": [
@@ -64,7 +64,7 @@
     "degats": "1d6",
     "note": "He fights only to defend his register."
   },
-  "voix": "He’s formal even with his recruits, and he looks to the regulations for support. “Article fourteen. Or fifteen. Sit down, I’ll check.” Let the silences drag on while he turns the pages.",
+  "voix": "He is formal with everyone, including his recruits, and looks for his answers in the regulations. He leaves long silences while he turns the pages. “Article fourteen. Or fifteen. Do sit down, I’m checking.”",
   "scenarios": [
     "act-iii/dawn-of-cyrodiil"
   ]

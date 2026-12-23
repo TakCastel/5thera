@@ -9,87 +9,87 @@
   ],
   "firstAppearance": {
     "act": "II",
-    "location": "The big city (Wayrest or Sentinel)"
+    "location": "The great city (Wayrest or Sentinel)"
   },
-  "summary": "Vaelor loves guessing right. This young spy works for the Thalmor, the faction that rules the High Elves. He used to copy letters in an office in Alinor, their capital, and dream of a better job. He is already living in the big city of Act II when his superiors hand him a delicate case. Some prisoners have escaped from Fort Breakstone with stolen papers, and Justiciar Larethil lost them at the border.\n\nVaelor stayed right where he was. Escaped prisoners can’t read those papers, so they will come to the city looking for help, and he makes the rounds of the inns while he waits for them. They are your players’ characters. He will stay on their heels until they leave for the moon.",
-  "appearance": "His long brown coat and clean gloves make him look like the son of a prosperous merchant. He is slim and young, and he always sits near the door. His notebook is full of notes, with small and very lifelike sketches of the characters in the margins.",
-  "voix": "Talk fast, in a light, helpful tone. He finishes other people’s sentences, pays them compliments, and hands out practical advice like a friend of the family. “You were after a room somewhere… quiet, there, I was about to say it. Take the one at the back. The lock’s no good, but you’ve seen worse.”",
+  "summary": "Vaelor is the chief spy in the great city of Act II for the Thalmor, the faction that rules the High Elves. He began as a copyist in a government office in Alinor, the High Elf capital, and owes his rise to his gift for deduction. When Justiciar Larethil loses the trail of the Fort Breakstone fugitives at the border, her superiors hand the case to him.\n\nVaelor has worked out that the fugitives can’t decipher the stolen documents on their own and will have to come to the city for help. He waits for them there, questioning innkeepers and shopkeepers. From then on he keeps the characters under surveillance until they leave for the moon, and he is one of the campaign’s recurring opponents.",
+  "appearance": "Vaelor is a slim young High Elf whose long brown coat and clean gloves make him look like a merchant’s son. He always sits near the door. His notebook holds his case notes and, in the margins, remarkably good likenesses of the characters.",
+  "voix": "Vaelor talks fast, in a light and obliging tone. He finishes other people’s sentences, pays them compliments, and offers practical advice. “You were looking for a quiet room, weren’t you? Take the one at the back.”",
   "personality": [
     "Helpful",
-    "Very observant",
-    "A little too proud of his deductions"
+    "Highly observant",
+    "Overly proud of his deductions"
   ],
   "goals": [
-    "His first job is to recover “the dossier,” three stolen sheets kept in a leather case. If the Thalmor already have the case back, its reglued seal has given away that a copy exists, and Vaelor is looking for it.",
-    "In his notebook he also keeps a list of everyone the characters have talked to. Anyone who has read the dossier must be silenced.",
-    "With Inquisitor Syllandil, he is secretly organizing an expedition to the Hollow Brass, a ruin in the mountains.",
-    "In Act III he hunts for the yard where the characters are building their flying ship, and yet he wants them to leave. His master, Archmage Vaelion Sul, needs the shard, their little blue crystal, to reach the moon. So Vaelor wishes them a ship sound enough to get there and too damaged to come back."
+    "Vaelor must recover the dossier, three documents stolen from the Thalmor and kept in a leather case. If the Thalmor already have the case back, the reattached seal has told them that a copy exists, and the copy is what he is after.",
+    "He is compiling a list of everyone the characters have spoken to, because anyone who has read the dossier must be silenced.",
+    "He and Inquisitor Syllandil are secretly organizing an expedition to the Hollow Brass, a ruin in the mountains.",
+    "In Act III, he searches for the yard where the characters’ flying ship is being built, but he has no wish to stop them from leaving. His master, Archmage Vaelion Sul, needs the shard, the small blue crystal in their possession, to reach the moon. Vaelor therefore wants the ship to survive the voyage out and fail on the way back."
   ],
   "secrets": [
-    "Act II takes place in Wayrest or in Sentinel, whichever your players choose. Sentinel threw the Thalmor out during the war, so there Vaelor passes himself off as a buyer of antiques. If he is exposed in the street, the crowd runs him out of the city.",
-    "The fence Lysa Venn sells him the travelers’ descriptions. In the Imperial City, the capital of the Empire, a spy with very fine gloves takes over.",
-    "His saboteur, Lucan Meroval, works among the shipbuilders. Vaelor’s satchel holds an unsigned note in which Lucan reports that he has been hired. The letters slant to the left, and your players will see that handwriting again in scenario 11."
+    "Act II takes place in Wayrest or Sentinel, depending on the players’ choice. Sentinel drove out the Thalmor during the war, so there Vaelor poses as a buyer of antiquities. If he is publicly exposed, the crowd throws him out of the city.",
+    "The fence Lysa Venn sells him descriptions of travelers. In the Imperial City, the capital of the Empire, a spy in very fine gloves takes over this role.",
+    "His saboteur, Lucan Meroval, is one of the workers building the ship. Vaelor’s satchel holds an unsigned note in which Lucan reports that he has been hired. The handwriting slants to the left, and the characters can recognize it in scenario 11."
   ],
   "useInPlay": [
-    "Introduce him from a distance, in scenario 4. A witness has only just finished answering a young elf in a brown coat, and is surprised to be asked the same questions twice in one day.",
-    "Suspicion, a counter that runs from 0 to 6, measures what the Thalmor know about the party in Act II. At 3, Vaelor has their description. At 6, he has them arrested in scenario 4, or sends three soldiers after them at night in scenario 5.",
-    "In scenario 10, the characters can surprise him at night in a chapel in Skingrad. He sits down and offers a trade: the address of their shipyard for the list of roads the army is about to close. He keeps his word.",
-    "He runs at the first hit he takes. With no way out, he fights to the end. Fooling him or losing him takes a DC 14 Speech or Stealth roll."
+    "In scenario 4, the characters first see him from a distance. A witness they are questioning has just answered the same questions for a young elf in a brown coat.",
+    "In Act II, a counter called Suspicion, running from 0 to 6, measures how much the Thalmor know about the party. At 3, Vaelor has the characters’ descriptions. At 6, he has them arrested in scenario 4, or sends three soldiers after them during the night in scenario 5.",
+    "In scenario 10, the characters can surprise him at night in a chapel in Skingrad. He offers them a trade: the location of their shipyard in exchange for the roads the army is about to close. He keeps his word.",
+    "Vaelor flees as soon as he is hit. If he has no way out, he fights to the death. Deceiving him or losing him requires a DC 14 Speech or Stealth roll."
   ],
   "hooks": [
-    "If he dies, another spy replaces him and takes over his name, his job, and everything he had learned. Play the new one exactly the same way.",
-    "By scenario 15 he has no master left. If he is free, he sends the characters an address with no signature, along with the notebook he kept while tailing them, as a reference. He is looking for work."
+    "If Vaelor dies, another spy takes over his name, his duties, and everything he has learned. Play the replacement the same way.",
+    "If he is free in scenario 15, Vaelor has no master left and is looking for work. He sends the characters an unsigned address, along with his surveillance notebook by way of a reference."
   ],
   "connections": [
     {
       "slug": "inquisitor-syllandil",
       "relation": "his colleague",
-      "note": "Vaelor follows people, Syllandil questions them, and the two are planning the search of the Hollow Brass together."
+      "note": "Vaelor follows suspects and Syllandil interrogates them. Together they are preparing the search of the Hollow Brass."
     },
     {
       "slug": "justiciar-larethil",
-      "relation": "she had the case before him",
-      "note": "He has studied her report on the failure line by line, with great respect for the mistakes to avoid."
+      "relation": "the officer who had the case before him",
+      "note": "He has studied the report on her failure in detail so as not to repeat her mistakes."
     },
     {
       "slug": "archivist-celinne-fairmont",
-      "relation": "he frightens her",
-      "note": "He borrows books from this Wayrest archivist and always thanks her. He knows nothing about her letters to Ammar al-Rihad, the man who stole the dossier."
+      "relation": "an archivist he is watching",
+      "note": "He borrows books from this Wayrest archivist, who is afraid of him. He doesn’t know that she used to correspond with Ammar al-Rihad, the man who stole the dossier."
     },
     {
       "slug": "factor-salim-jarin",
-      "relation": "he is watching him",
-      "note": "The Thalmor’s crates pass through this Sentinel merchant’s dock. Here too, the friendship with Ammar has escaped him."
+      "relation": "a merchant he is watching",
+      "note": "Thalmor crates pass through this Sentinel merchant’s dock. Vaelor doesn’t know about his friendship with Ammar."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
-      "relation": "he brings him money and orders",
-      "note": "Cassian is supposed to search the Hollow Brass, where three shepherds have just disappeared. Vaelor’s answer is that the pay is guaranteed."
+      "relation": "a mercenary who receives money and orders through him",
+      "note": "Cassian is to search the Hollow Brass, where three shepherds have recently disappeared. When he asks what became of them, Vaelor replies that the pay is guaranteed."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "his master",
-      "note": "He writes to him every week and hopes for a compliment."
+      "note": "He sends him a report every week and craves his approval."
     },
     {
       "slug": "fence-lysa-venn",
-      "relation": "he buys information from her",
-      "note": "A good detail earns her an extra coin, and she is starting to dread his visits."
+      "relation": "his informant",
+      "note": "He pays her more for useful details. She is beginning to dread his visits."
     },
     {
       "slug": "saboteur-lucan-meroval",
-      "relation": "he gives him orders from afar",
-      "note": "Lucan wanted to burn the ship. Vaelor forbade it without explaining, and Lucan still can’t work out why."
+      "relation": "a saboteur under his orders",
+      "note": "Vaelor has forbidden him to burn the ship without telling him why, and Lucan doesn’t understand the order."
     },
     {
       "slug": "whisper-agent-silene-noct",
-      "relation": "she is following him",
-      "note": "He has spotted this spy from the Imperial City, but he doesn’t know she works for a school of mages."
+      "relation": "a spy who is following him",
+      "note": "He has spotted this agent from the Imperial City but doesn’t know that she works for a school of mages."
     },
     {
       "slug": "vault-warden-hestor-valens",
-      "relation": "he is tricked by Vaelor’s accomplice",
-      "note": "In scenario 11, Lucan sends this old warden a forged letter to slow the party down."
+      "relation": "a warden deceived by his accomplice",
+      "note": "In scenario 11, Lucan sends this old warden a forged letter meant to delay the party."
     }
   ],
   "stats": {
@@ -97,7 +97,7 @@
     "attaque": 14,
     "sante": 22,
     "degats": "1d8",
-    "note": "Two attacks per round. Runs as soon as he is wounded."
+    "note": "Two attacks per round. Flees as soon as he is wounded."
   },
   "scenarios": [
     "act-ii/city-of-paper-and-quiet-knives",

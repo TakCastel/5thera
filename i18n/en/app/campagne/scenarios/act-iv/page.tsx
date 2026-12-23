@@ -29,182 +29,207 @@ export default function Page() {
       <Hero art="act-iv" eyebrow={`Act ${act.roman}`} title={act.title} subtitle={act.pitch} />
       <p className="gm-note">For the game master only. Three scenarios, three to four sessions.</p>
 
-      <BookSection title="In short">
+      <BookSection title="Overview">
         <p>
-          The Khajiit, the cat-folk, say that the moons have watched over them since the first day of the world. Centuries ago, a few of them went up to live on the larger one, Masser, with explorers from the Empire. Nobody ever learned what became of them. Now your characters have landed there in their turn, on a plain of red ash where there is no wind and no air.
+          The characters have just reached Masser, the great red moon, a plain of ash without air or wind. They are looking for the Aetherius Pylon, a very ancient machine and the only one capable of stopping the Numidium, the metal giant marching on the capital of the Empire.
         </p>
         <p>
-          They’re looking for a very old machine, the Aetherius Pylon. Nothing else can stop the Numidium, the metal giant that is marching on the capital of the Empire at this very moment. They have one day and one night to find the machine and wake it. Their enemy, <Pnj slug="archmage-vaelion-sul">Archmage Vaelion Sul</Pnj>, took off a few hours after they did. He wants the same machine, he needs their key, and he is following their ship.
+          They have one day and one night to find it and wake it. <Pnj slug="archmage-vaelion-sul">Archmage Vaelion Sul</Pnj>, the main villain of the campaign, took off a few hours after them. He wants the same machine, needs their key, and is following their ship.
         </p>
         <p>
-          Once Vaelion is beaten, the players will still have to make the hardest decision of the campaign. There are two ways to stop the giant forever, and both cost a great deal. They choose, they go home if they can, and each of them tells what became of their character a year later.
-        </p>
-      </BookSection>
-
-      <BookSection title="What the players don’t know">
-        <BookHeading>What the Pylon does</BookHeading>
-        <p>
-          In Act III, the players understood part of what’s going on. The two moons hold the world to a single history, the way a rope holds a boat to its dock, and the Numidium mixes up histories wherever it goes. It stops when Masser is visible in the sky. But the new moon begins tomorrow, and Masser won’t be seen again for three days.
-        </p>
-        <p>
-          The Pylon controls the moons, and it can hold the giant in their place. Waking it takes a key, the small blue crystal found in the ruin in Act II, which we call “the shard.” That crystal gives the machine enough power for one night. After that, it needs a person. Someone has to sit down in a stone seat at its foot and never get up again. If they do, everything stops.
-        </p>
-        <BookHeading>Jazhira, left alone on the moon</BookHeading>
-        <p>
-          Centuries ago, some forty people came to settle on Masser with their children. There were Khajiit, to whom the moons are sacred, and Mananauts, the explorers the Empire used to send into the sky. They made their home in an observatory buried under the ash, right above the Pylon. This is the “Star Bastion” of the title.
-        </p>
-        <p>
-          The machine gave them air. They took turns sitting in the seat, and a crystal like the shard kept the machine awake while they changed places. Then the food ran short. Half of them left to look for grain in the only ship, and the ship needed the crystal to fly. Without it, they could no longer relieve one another. Someone had to sit down and wait for them to come back, in two months’ time. The pilot, a Khajiit named Jazhira, said she didn’t mind.
-        </p>
-        <p>
-          The ship never came back. Jazhira held on for the rest of her life, so that those who had stayed behind could breathe. Her skeleton is still in the seat, a blue shawl over its shoulders. Now a ghost, she lives in the dormitory, where she mends children’s hammocks and watches for the ship, and she doesn’t really know that she’s dead. She also has no idea that Nisha and Zaira, two little girls who left on that ship, reached Nirn alive, and that Nisha still has descendants there. The players can discover this in the closing scenes.
-        </p>
-        <BookHeading>What Vaelion has come for</BookHeading>
-        <p>
-          Vaelion taught magic. During the war against the Empire, the High Elf army asked him for his best students. He chose sixty, and four came home. They are the ones who guard him today, and they have followed him here.
-        </p>
-        <p>
-          With the Pylon, he wants to make the world live a different history, with no Empire and no war, in which the other fifty-six would have grown old. Millions of people who were born because of the Empire would then never have existed. He knows it, and he prefers not to talk about it.
-        </p>
-        <p>
-          When he arrives, he starts by talking. Play him as sincere, sad, and sure of himself. If your players hesitate for a moment before answering him, you’ve played him well.
+          Once Vaelion is defeated, the party must choose between two ways of stopping the giant for good, both of which carry a very high price. The campaign concludes with the characters’ return, if it is possible, and an epilogue set one year later.
         </p>
       </BookSection>
 
-      <BookSection title="How the act begins">
+      <BookSection title="Background">
+        <BookHeading>The Pylon</BookHeading>
         <p>
-          The ship has just landed, or crashed, and everyone is still inside. Read this text before the gangway is lowered.
+          In Act III, the characters learned that the two moons keep the world in a single history, the way a rope holds a boat to its dock, and that the Numidium tangles histories together as it passes. The giant stops when Masser is visible. The new moon, however, begins the next day, and Masser will be gone from the sky for three days.
+        </p>
+        <p>
+          The Pylon controls the moons and can hold the giant in their place. Its key is the shard, the small blue crystal found in the ruin in Act II, which powers it for one night. After that, the machine works only as long as someone remains in the stone seat at its base. If that person stands up, it stops.
+        </p>
+        <BookHeading>The Observatory and Jazhira</BookHeading>
+        <p>
+          Centuries ago, about forty people settled on Masser with their children. Among them were Khajiit, the catlike people who hold the moons sacred, and Mananauts, the explorers the Empire sent into the sky. No one on Nirn ever learned what became of them. They lived in an observatory buried under the ash, directly above the Pylon. This is the “Star Bastion” that gives the act its title.
+        </p>
+        <p>
+          The machine supplied them with air. The inhabitants took turns in the seat, and a crystal similar to the shard kept the machine awake while they changed places. When food ran short, half of them left to find grain aboard the only ship, which needed the crystal to fly. From then on, no one could be relieved. Someone had to occupy the seat until the ship came back, two months later. The pilot, a Khajiit named Jazhira, volunteered.
+        </p>
+        <p>
+          The ship never returned, and Jazhira stayed in the seat for the rest of her life so that the others could breathe. Her skeleton is still there, a blue shawl around its shoulders. Her ghost haunts the dormitory, where it mends children’s hammocks and watches for the ship, not fully aware that she is dead.
+        </p>
+        <p>
+          Jazhira does not know that Nisha and Zaira, two little girls who left aboard that ship, reached Nirn alive, and that Nisha still has descendants there. The characters can discover this during the epilogue.
+        </p>
+        <BookHeading>Vaelion’s Intentions</BookHeading>
+        <p>
+          Vaelion taught magic. During the war against the Empire, the High Elf army asked him for his best students. He chose sixty, of whom only four came back. Today they are his guards, and they have accompanied him to the moon.
+        </p>
+        <p>
+          He wants to use the Pylon to impose another history on the world, one without the Empire and without the war, in which the other fifty-six would have lived. Millions of people who owe their birth to the Empire would then never have existed. He knows this and prefers not to speak of it.
+        </p>
+        <p>
+          When he arrives, he first tries to persuade the characters. Play him as a sincere, sorrowful, and self-assured man whose arguments deserve serious thought.
+        </p>
+      </BookSection>
+
+      <BookSection title="Starting the Act">
+        <p>
+          The ship has just landed or crashed, and everyone aboard is still inside. Read or paraphrase the following text.
         </p>
         <ALire>
           <p>
-            Nothing is shaking anymore. For the first time since last night, you can hear your own breathing, and everyone else’s. A cup slides off a bench. It takes so long to fall that someone has time to reach out a hand underneath it.
+            The shaking has stopped. For the first time since yesterday, you can hear yourselves breathe. A cup slides off a bench and falls so slowly that someone has time to put a hand out beneath it.
           </p>
           <p>
-            Outside the window, the ash the ship kicked up is settling, so slowly that you can follow a single grain all the way to the ground. It’s red. Above it, the sun is shining in a black sky full of stars.
-          </p>
-          <p>
-            Around you, people are tightening straps and checking canteens. One of you has a hand on the gangway lever, and everyone turns to look. “Shall we?” asks a voice from the back.
+            Beyond the window, the red ash kicked up by the ship settles grain by grain. The sun shines in a black sky full of stars. Around you, people are tightening straps and checking waterskins. “Shall we?” asks a voice near the gangway lever.
           </p>
         </ALire>
         <p>
-          Ask each player what their character does just before the gangway comes down, then move on to scenario 13.
+          Ask each player what their character does before the gangway opens, then continue with scenario 13.
         </p>
       </BookSection>
 
-      <BookSection title="The three scenarios">
+      <BookSection title="Course of the Act">
         <TitreScenario id="act-iv/ash-under-a-blue-world" />
         <p>
-          On Masser, you can jump three times higher than at home, and you can only breathe inside the bubble of a magic lantern that is slowly running out. The characters have to choose what they have time to visit. They find the door of the observatory under the ash and then, at the back of a dormitory, a transparent old Khajiit who asks them for news of the ship.
+          On Masser, the characters can jump three times as high as on Nirn, and they can breathe only inside the bubble cast by a magic lantern whose supply of air slowly runs down. They must therefore choose which places they have time to visit. Beneath the ash, they find the entrance to the observatory, then the ghost of Jazhira, who asks them for news of the ship.
         </p>
         <p>
-          Jazhira explains what the seat is for, and the players realize that one of them may have to stay in it. At the end, they open the shaft that leads down to the Pylon. If they go right away, they’re tired and they get there before Vaelion. If they sleep, they recover all their strength, and he catches up with them.
+          Jazhira explains to them what the seat is for, and they realize that one of them may have to stay in it. At the end of the scenario, they open the shaft that leads down to the Pylon. If they descend at once, they are tired but arrive ahead of Vaelion. If they rest, they recover all their strength, but Vaelion catches up with them.
         </p>
         <TitreScenario id="act-iv/the-aetherius-pylon" />
         <p>
-          The great battle of the campaign is fought around the machine. To wake it, the party pushes huge stone rings and adjusts the crystal in its notch. Then one of the characters lays a hand on the column and thinks, as hard as they can, of the world they know.
+          The final battle of the campaign takes place around the machine. To wake it, the party must push great stone rings into position and set the crystal in its notch. A character then places a hand on the column and concentrates on the world they know.
         </p>
         <p>
-          Vaelion arrives with his guards before they’re done. He talks, then he fights to take their place. When the machine wakes, the fighting stops, and far below, the Numidium freezes with one foot raised above a village.
+          Vaelion and his guards arrive before the work is finished. He tries to persuade the characters, then fights to take their place. The battle ends when the machine awakens. The Numidium then freezes with one foot raised above a village.
         </p>
         <TitreScenario id="act-iv/resolution-activation-or-failure" />
         <p>
-          The giant will stay motionless until sunrise. The characters bury the dead, repair the ship, and talk with the survivors from both sides. Two allies who came with the party, the <Pnj slug="mananaut-savant-irius-quill">scholar Irius Quill</Pnj> and <Pnj slug="magister-calara-vorian">Magister Calara Vorian</Pnj>, explain the price of each solution. If one of them is dead, the other does it alone.
+          The giant stays motionless until sunrise. The party uses the night to bury the dead, repair the ship, and talk with the survivors on both sides. Two allies who came with the party, <Pnj slug="mananaut-savant-irius-quill">the scholar Irius Quill</Pnj> and <Pnj slug="magister-calara-vorian">Magister Calara Vorian</Pnj>, explain the price of each solution. If one of them is dead, the other does so alone.
         </p>
         <p>
-          Once the party has chosen and the return trip has been played, skip ahead a year, then give each character a short scene. Plan for a long evening.
+          Once the decision has been made and the return voyage has been played, move on to the epilogue, one year later, and give each character a short scene. Plan for a long session.
         </p>
       </BookSection>
 
-      <BookSection title="The possible endings">
+      <BookSection title="Possible Endings">
         <p>
-          There are two real solutions, and a catastrophe if nobody makes up their mind. The players must know both prices before they choose. If they discover one of them afterward, they’ll feel you tricked them.
+          The campaign offers two solutions, and it ends in catastrophe if the party chooses neither. The players must know the price of each before they decide.
         </p>
-        <BookHeading>Destroying the machine</BookHeading>
+        <BookHeading>Destroying the Machine</BookHeading>
         <p>
-          Tonight, the Pylon is holding both the giant and the moons. If someone breaks it now, the giant breaks with it, for good, and everyone can go home.
-        </p>
-        <p>
-          The moons take the shock as well. The sea, which follows them, rises and drowns entire ports. Magic weakens for years, and sick people who were being kept alive by spells die. The giant crushes the village beneath it as it falls, but the villagers have had all night to get out.
+          During this night, the Pylon is holding both the giant and the moons. Destroying it breaks the giant for good, and all the characters can go home.
         </p>
         <p>
-          It has to be done before dawn, because at sunrise the machine lets go of the giant, and breaking it would then harm only the moons. If someone sits in the seat, the party gains three days to have a few ports evacuated. After that, destroying the machine also kills whoever is sitting there.
-        </p>
-        <BookHeading>Leaving someone in the seat</BookHeading>
-        <p>
-          The machine can also be set to take the giant apart piece by piece. On Nirn, the characters’ world, people will feel almost nothing. A volunteer, whether a character or an ally, takes Jazhira’s place and stays there until they die. This person is called the keeper.
+          The moons also suffer the shock. The sea, which follows their movements, swallows entire ports. Magic weakens for years, and sick people who were being kept alive by spells die. As it falls, the giant crushes the village beneath its foot, whose inhabitants have had the night to leave.
         </p>
         <p>
-          If the keeper gets up, or dies with nobody to take over, the giant puts itself back together. Someone can come and relieve them, because the crystal keeps the machine awake during the switch. A few moments hardly drain it, but the night of the battle will have emptied it, and it will need a year to fill up again. And since the giant obeys whoever is in the seat, the party has to choose someone they trust.
+          This solution must be carried out before dawn. At sunrise, the machine releases the giant, and destroying it would then affect only the moons. If someone takes the seat, the party gains three days to have a few ports evacuated. After that, destroying the machine also kills the person sitting in it.
+        </p>
+        <BookHeading>Appointing a Keeper</BookHeading>
+        <p>
+          The machine can also be set to take the giant apart piece by piece, with almost no effect on Nirn. A volunteer, either a character or an ally, then takes Jazhira’s place and remains there until death. This person becomes the keeper.
         </p>
         <p>
-          If Vaelion is alive, he volunteers. He would hold the machine very well, and he’d use it to finish what he started. If no player asks him what he intends to do, an ally asks out loud, and Vaelion doesn’t lie. Leaving him on the moon with another keeper is still dangerous. Nobody can tear a keeper out of the seat, but Vaelion could kill them and take their place.
+          If the keeper stands up, or dies without a successor, the giant rebuilds itself. The keeper can be relieved, because the crystal keeps the machine awake while two people change places, which uses up almost none of its power. The night of the battle will have drained the crystal, however, and it takes a year to recharge. Since the giant obeys whoever is in the seat, the party must choose someone it trusts.
         </p>
-        <BookHeading>Letting dawn come</BookHeading>
         <p>
-          If the sun rises and the party has done nothing, the giant puts its foot down and starts walking again. Three days later, the world the characters knew no longer exists. Warn the players clearly before it comes to that.
+          If Vaelion is alive, he volunteers. He would fill the role perfectly, but he would use it to complete his work. If no player asks him about his intentions, an ally does so aloud, and Vaelion does not lie. Leaving him on the moon with another keeper is still dangerous. No one can tear a keeper from the seat, but Vaelion could kill the keeper and take their place.
         </p>
-      </BookSection>
-
-      <BookSection title="What to dig out of your notes">
+        <BookHeading>Making No Decision</BookHeading>
         <p>
-          Reread your notes before scenario 13 and answer these five questions.
-        </p>
-        <BookHeading>Can the ship take off again?</BookHeading>
-        <p>
-          Look at Hull, which has tracked the ship’s condition since Act III. It takes at least 2 to get home. At 0 or 1, they’ll have to repair the ship or find another way off the moon.
-        </p>
-        <BookHeading>Who came with them?</BookHeading>
-        <p>
-          Each ally who goes down to the Pylon chamber helps the party once during the battle. In scenario 15, the players can also ask one of them to sit in the seat. None of them will offer.
-        </p>
-        <BookHeading>What will help Vaelion, or get in his way?</BookHeading>
-        <p>
-          Check off what happened in your game. All of it matters in scenario 14.
-        </p>
-        <ul className="mb-4 list-disc space-y-2 pl-6">
-          <li>Larethil, the elf who attacked the prison, left the swamp free in scenario 11. She fights alongside Vaelion.</li>
-          <li>Her soldiers carried off ward glass, the enchanted panes from the swamp. Vaelion’s ship fires on the chamber twice instead of once.</li>
-          <li>A demon officer carved his mark on the door to the ship’s heart in scenario 12, and it’s still glowing. It guides Vaelion, and the party loses 1 round of lead.</li>
-          <li>Lucan, the saboteur, was taken prisoner in scenario 11. The party therefore brought cables along, and they gain 1 round of lead if they use them to block the shaft in scenario 13.</li>
-          <li>The Thalmor have the route to the moon, because the tablet was lost or copied in scenario 7, or copied by a spy in scenario 8. Vaelion acts first.</li>
-        </ul>
-        <BookHeading>What is each character’s anchor?</BookHeading>
-        <p>
-          It’s the place or person each of them looked for as they left their world in scenario 12. When a character loses their nerve and fails a Composure roll, a companion can say their anchor out loud, and the penalty goes away. During the last night, the machine may ask someone to forget theirs.
-        </p>
-        <BookHeading>What have they promised?</BookHeading>
-        <p>
-          Reread what the party promised the five powers of the capital in scenario 8, and what the characters told them about the machine in scenario 10. During the crossing, a character may also have given their name to a demon officer so that he would let the ship pass. Add whatever the party promises Jazhira. All of these people can come back in the closing scenes.
+          If the sun rises before the party has acted, the giant starts walking again. Three days later, the world the characters knew no longer exists. Give the players a clear warning before it comes to this.
         </p>
       </BookSection>
 
-      <BookSection title="Before the first session">
-        <RuleBox title="How hard this act is" label="Rule">
+      <BookSection title="Information to Gather">
+        <p>
+          Before scenario 13, reread your notes and answer the following five questions.
+        </p>
+        <BookHeading>Can the Ship Take Off Again?</BookHeading>
+        <p>
+          The return trip requires a Hull of at least 2. If it is 0 or 1, the party will have to repair the ship or find another way off the moon.
+        </p>
+        <BookHeading>Who Is with the Party?</BookHeading>
+        <p>
+          Each ally who goes down to the Pylon chamber helps the party once during the battle. In scenario 15, the characters can also ask one of them to become the keeper. None of them offers unprompted.
+        </p>
+        <BookHeading>Which Events Influence the Final Battle?</BookHeading>
+        <p>
+          Note which of these events took place in your game. All of them have an effect in scenario 14.
+        </p>
+        <div className="table-wrap">
+          <table className="stat-table">
+            <thead>
+              <tr>
+                <th>Event</th>
+                <th>Effect</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Larethil, the Justiciar who attacked the prison, left the swamp a free woman in scenario 11.</td>
+                <td>She fights alongside Vaelion.</td>
+              </tr>
+              <tr>
+                <td>Her soldiers got away with the ward glass, the enchanted panes from the swamp.</td>
+                <td>Vaelion’s ship fires on the chamber twice instead of once.</td>
+              </tr>
+              <tr>
+                <td>The mark carved by a demon officer on the door to the ship’s heart, in scenario 12, is still glowing.</td>
+                <td>It guides Vaelion. The party loses 1 round of lead.</td>
+              </tr>
+              <tr>
+                <td>Lucan, the saboteur, was taken prisoner in scenario 11.</td>
+                <td>The party has brought cables along. If it uses them to block the shaft in scenario 13, it gains 1 round of lead.</td>
+              </tr>
+              <tr>
+                <td>The Thalmor know the route to the moon, because the tablet was lost or copied in scenario 7, or copied by a spy in scenario 8.</td>
+                <td>Vaelion and his guards act before the characters in the first round.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <BookHeading>What Is Each Character’s Anchor?</BookHeading>
+        <p>
+          The anchor is the place or person each character looked for while leaving Nirn, in scenario 12. When a character fails a Composure roll, a companion can name that character’s anchor aloud, which cancels the penalty. During the final night, the machine may require someone to forget theirs.
+        </p>
+        <BookHeading>What Promises Has the Party Made?</BookHeading>
+        <p>
+          Go back over the promises made to the five powers of the capital in scenario 8, and what the party told them about the machine in scenario 10. During the crossing, a character may have given their name to a demon officer in exchange for passage. Add whatever the party promises Jazhira. All of these people may reappear in the epilogue.
+        </p>
+      </BookSection>
+
+      <BookSection title="Running This Act">
+        <RuleBox title="Difficulty" label="Rule">
           <p>
-            The target number for a roll, the DC, runs from 12 to 16. A skill can go as high as 10.
+            The DCs in this act range from 12 to 16, and a skill can reach 10.
           </p>
           <p>
-            During the battle in scenario 14, a failed roll never undoes what the party has already accomplished on the machine. The character is hurt or loses something, and play goes on.
+            During the battle in scenario 14, a failed roll never undoes progress already made on the machine. The character is wounded or loses something, and the action continues.
           </p>
         </RuleBox>
-        <RuleBox title="What comes from the games" label="Canon">
+        <RuleBox title="Elements from the Games" label="Canon">
           <p>
-            Books found in the games say that the moons are the remains of a dead god, Lorkhan, and that the Numidium was meant to run on that god’s heart. The Mananauts and the Sunbirds, the elves’ flying ships, come from the games too.
+            According to books found in the games, the moons are the remains of a dead god, Lorkhan, whose heart was meant to power the Numidium. The Mananauts and the Sunbirds, the elves’ flying ships, also come from the games.
           </p>
         </RuleBox>
-        <RuleBox title="What comes from other texts" label="Apocryphal">
+        <RuleBox title="Elements from Related Texts" label="Apocryphal">
           <p>
-            Michael Kirkbride, one of the writers of the games, has written texts on his own in which the Numidium destroys the world and the survivors take refuge on the moons. That catastrophe is called Landfall. The bad ending of the campaign comes from there.
+            Michael Kirkbride, one of the writers of the games, has written texts outside them in which the Numidium destroys the world and the survivors take refuge on the moons. This catastrophe, called Landfall, inspired the darkest ending of the campaign.
           </p>
         </RuleBox>
-        <RuleBox title="What we made up" label="Campaign invention">
+        <RuleBox title="Invented Elements" label="Campaign invention">
           <p>
-            The Pylon, the observatory, and Jazhira don’t exist in any of the games. In scenario 14, an optional scene also brings in a second giant, piloted by the hero of the game Morrowind. Players who know that game will enjoy it, and the others can do without.
+            The Pylon, the observatory, and Jazhira do not appear in any game. An optional scene in scenario 14 also features a second giant, piloted by the hero of the game Morrowind. It is mainly intended for players who know that game and can be omitted.
           </p>
         </RuleBox>
-        <RuleBox title="If you want to keep playing afterward" label="Advice">
+        <RuleBox title="Continuing the Adventure" label="Advice">
           <p>
-            The ending leaves room for another campaign. If there is a keeper on the moon, someone will have to go and replace them one day. If the machine is destroyed, children will grow up with almost no magic, under a cracked moon. At the end of the last session, ask the players which of these stories they’d like to play.
+            Either solution can serve as the starting point for a new campaign. If there is a keeper on the moon, that person will one day have to be replaced. If the machine is destroyed, a generation grows up with almost no magic, under a cracked moon. At the end of the final session, ask the players which of these situations they would like to explore.
           </p>
         </RuleBox>
       </BookSection>

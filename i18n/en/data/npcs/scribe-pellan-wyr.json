@@ -11,40 +11,40 @@
     "act": "II",
     "location": "The Wayrest archives"
   },
-  "summary": "Nine shelves. Pellan Wyr counted them twice, the morning he found his books marked “reserved” in the room he has kept in order since he was seventeen. He was advised to go home. First he copied down every title.\n\nThis scribe works at the archives in Wayrest, one of the two possible cities in Act II, and he tells his troubles to anyone who comes along. The characters run into him in scenario 4, while they’re looking for his boss, Celinne Fairmont. Lend him a sympathetic ear and he hands over a lead the Thalmor thought was well hidden.",
-  "appearance": "An endlessly tall Breton of thirty with a pointed nose and hair in his eyes. His brown sleeves are black with ink up to the elbow. His fingers drum on tables, on walls, and on the satchel of scrolls that knocks against his hip.",
-  "voix": "A librarian’s outrage, complete with shelf marks. “Nine shelves! And out of order, too. They’ve mixed the mechanics in with the astronomy.” He looks over his shoulder before every name he mentions.",
+  "summary": "Pellan Wyr is a scribe at the archives of Wayrest, one of the two possible cities in Act II, and the assistant of the archivist Celinne Fairmont. He has worked there since he was seventeen. One morning, he found nine shelves closed to access and was advised to go home. He copied down all the titles before he left.\n\nThe characters meet him in scenario 4, while they are looking for Celinne. He complains about the closure to anyone who will listen and can tell them which subjects the Thalmor, the faction that rules the High Elves, are trying to conceal.",
+  "appearance": "Pellan is a very tall, thirty-year-old Breton with a pointed nose and hair that falls into his eyes. His brown sleeves are stained with ink up to the elbow. His fingers drum constantly on tables, on walls, and on the satchel of scrolls he carries at his hip.",
+  "voix": "He voices his outrage with an archivist’s precision and looks behind him before he speaks anyone’s name. “Nine shelves! And out of order, too. They’ve mixed the mechanics in with the astronomy.”",
   "personality": [
-    "Plaintive and precise",
-    "in love with his shelves"
+    "Plaintive and exact",
+    "Deeply attached to his archives"
   ],
   "goals": [
-    "Keep his job, the only trade he knows.",
-    "Get his shelves back and put them in order the way they were."
+    "Keep his post, the only trade he knows.",
+    "Recover the nine shelves and put them back in order."
   ],
   "secrets": [
-    "The order reserving the books bore three feathers around an eye, the secret emblem of the Thalmor, the faction that rules the High Elves. The party has known that design since Act I.",
-    "His list is complete. The reserved works are about the moons, or about the machines of the Dwemer, the vanished engineers."
+    "The order closing the shelves bore three feathers around an eye, the secret emblem of the Thalmor. The party has known this seal since Act I.",
+    "His list is complete. All the forbidden works deal with the moons or with the machines of the Dwemer, a vanished people of engineers."
   ],
   "useInPlay": [
-    "A DC 10 Speech roll and a little compassion loosen his tongue.",
-    "What do the moons have to do with it? He doesn’t know, and it drives him mad. The answer comes in scenario 6: the Thalmor want to go to Masser, the larger moon.",
-    "If the party chose Sentinel, they won’t meet him."
+    "The characters can obtain his account by showing him compassion and succeeding on a DC 10 Speech roll.",
+    "He does not understand why works about the moons have been forbidden. The characters learn the reason in scenario 6: the Thalmor want to reach Masser, the larger moon.",
+    "The party does not meet him if they chose Sentinel."
   ],
   "hooks": [
-    "In exchange for a promise of protection, he hands over a copy of the order.",
-    "Once, he can deliberately misplace a document about the characters. Suspicion, the counter that tracks the enemy’s search, goes down by 1. He asks the party not to tell anyone, least of all his boss."
+    "In exchange for a promise of protection, he gives the characters a copy of the order.",
+    "Once, he can deliberately misplace a document that concerns them, which reduces Suspicion, the counter that tracks the enemy’s search, by 1. He asks them not to tell anyone, least of all Celinne."
   ],
   "connections": [
     {
       "slug": "archivist-celinne-fairmont",
-      "relation": "his boss",
-      "note": "She works later and later and won’t tell him why. He leaves a full lamp out for her."
+      "relation": "his superior",
+      "note": "She has been working later and later without telling him why. Every evening he leaves her a freshly filled lamp."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "the stranger from that night",
-      "note": "The spy was standing among the shelves while they were being closed off. Pellan saw him and hid."
+      "relation": "a stranger he saw in the archives",
+      "note": "The spy was standing among the shelves on the night they were closed. Pellan saw him and hid."
     }
   ],
   "scenarios": [
