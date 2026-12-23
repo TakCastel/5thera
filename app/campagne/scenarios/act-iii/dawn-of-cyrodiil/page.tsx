@@ -70,7 +70,7 @@ export default function Page() {
           réveiller la machine de la lune.
         </p>
         <p>
-          Calara garde le fragment sur elle, jour et nuit, dans un coffret doublé de plomb. Il reste au bastion pendant
+          Depuis le conseil, c’est Calara qui garde le fragment. Elle porte son coffret de plomb sur elle, jour et nuit, et personne d’autre ne peut s’en approcher. Il reste au bastion pendant
           les voyages, car si l’ennemi le prenait en route, il n’y aurait plus de raison de partir. Au début de la
           séance, faites-la passer avec le coffret ouvert devant le cœur du navire. Les deux pierres se mettent à vibrer
           et à chanter ensemble, la petite avec un son plus aigu. Les joueurs ne les confondront plus, et ils
@@ -78,7 +78,7 @@ export default function Page() {
         </p>
       </BookSection>
 
-      <BookSection title="L’armée qui cherche le bastion">
+      <BookSection title="Une course contre l’armée ennemie">
         <p>
           Deux compteurs vont suivre le groupe jusqu’au départ. Le premier montre l’armée ennemie qui approche. Le
           second dit si le navire est solide. Posez-les tous les deux devant les joueurs, puisque leurs décisions
@@ -88,17 +88,17 @@ export default function Page() {
           <p>
             Cette horloge est une simple rangée de cases que vous cochez à mesure que l’armée avance, et chacune
             représente environ deux jours. Reprenez celle du scénario 10 avec les cases déjà cochées, deux au maximum.
-            Elle a huit cases, ou neuf si le groupe a gardé la dépêche de Livia, la messagère de l’auberge. Effacez une
+            Elle a huit cases, ou neuf si le groupe a gardé la dépêche de Livia, la messagère de l’auberge. Cette lettre donnait les routes que l’armée allait fouiller, et de fausses traces laissées là-bas la font dévier. Effacez une
             case si au moins deux des puissants rencontrés au scénario 8, comme la légate Serena ou la magistère Calara,
-            sont encore les alliés du groupe, parce que leurs ouvriers réunis avancent plus vite. Cochez-en une si le
-            groupe s’est fâché avec celui qui lui a fourni le bastion, parce que ses ouvriers sont repartis.
+            sont encore les alliés du groupe, parce que leurs ouvriers réunis avancent plus vite. Cochez-en une, et une seule, si le groupe a rompu son accord avec celui qui lui a prêté le bastion, parce que ses ouvriers sont repartis.
           </p>
           <p>
             La date du départ ne bouge pas. On ne peut traverser que le soir où la petite lune passe devant la grande,
             et Irius a calculé que ce soir tombe deux jours avant la nouvelle lune. L’horloge mesure donc le temps que
-            met l’armée du Domaine aldmeri, le pays des Hauts-Elfes, à trouver le bastion et à l’atteindre. Elle vient
-            prendre le fragment, car l’archimage Vaelion Sul, le grand ennemi de la campagne, en a besoin pour commander
-            la machine de la lune. Il préférerait l’obtenir ici plutôt que d’aller le disputer au groupe là-haut.
+            met l’armée du Domaine aldmeri, le pays des Hauts-Elfes, à trouver le bastion et à l’atteindre. L’agent Vaelor l’a envoyée dans la bonne région sans lui donner
+            l’adresse, et il le fait exprès. Son maître, l’archimage Vaelion Sul, a besoin du fragment pour commander la
+            machine de la lune. Il veut que le groupe le lui apporte là-haut, dans un navire fini trop vite qui ne pourra
+            pas revenir. L’armée est là pour presser les ouvriers.
           </p>
           <p>
             Le voyage à Vilverin coche une case, celui de la bibliothèque une aussi, et celui du Marais noir trois. Ces
@@ -107,7 +107,7 @@ export default function Page() {
             toujours ce prix avant que les joueurs décident.
           </p>
           <p>
-            Quand toutes les cases sont cochées, l’armée est arrivée. Le groupe peut quand même finir ses voyages :
+            Quand toutes les cases sont cochées, l’agent Vaelor donne enfin l’adresse et l’armée arrive. Le groupe peut quand même finir ses voyages :
             Silene le fait entrer et sortir de nuit par un passage que les assiégeants n’ont pas vu. Le navire subit une
             avarie et décollera sous les flèches, mais les cases suivantes ne comptent plus. Si les personnages ont fait
             attaquer Alinor, la capitale des Hauts-Elfes, au scénario 10, cette armée est restée là-bas pour la
@@ -122,8 +122,7 @@ export default function Page() {
           </p>
           <p>
             Comptez tout de suite une avarie si le groupe a refusé tous les puissants du scénario 8, car son chantier
-            est mal équipé. Comptez-en une autre si la pierre d’Anvil, celle qui sert de cœur au navire, s’est fêlée au
-            scénario 9. Écrivez le total là où tout le monde le voit, et gardez pour vous les avaries que personne n’a
+            est mal équipé. Comptez-en une autre si la pierre d’Anvil, celle qui sert de cœur au navire, s’est fêlée au scénario 9, et une encore si des artisans sont partis avec la flotte qui attaque Alinor, au scénario 10. Écrivez le total là où tout le monde le voit, et gardez pour vous les avaries que personne n’a
             remarquées : vous les révélerez au décollage.
           </p>
         </RuleBox>
@@ -173,7 +172,13 @@ export default function Page() {
           Il baisse encore la voix. « Et puis du verre de garde, six plaques. C’est un verre enchanté qui retient l’air.
           Sans lui, on ne respirera pas. Calara a retrouvé dans les archives du Synode l’endroit où ses anciens en
           avaient caché. C’est au Marais noir. Il vous faudra trois jours pour y aller et trois pour revenir, je suis
-          désolé. De ce voyage-là, je n’ai parlé à personne d’autre qu’à vous. »
+          désolé. De ce voyage-là, je n’ai parlé à personne d’autre qu’à
+          vous. »
+        </p>
+        <p>
+          Il se peut que les joueurs refusent l’un de ces voyages. Caeso envoie alors quelqu’un à leur place. Les cases se
+          cochent quand même, puisqu’il faut attendre son retour, et la pièce qu’il rapporte est en mauvais état. Elle
+          servira, mais le navire subit une avarie.
         </p>
 
         <BookHeading>Trois suspects dans la cale</BookHeading>
@@ -215,22 +220,18 @@ export default function Page() {
 
         <BookHeading>Le secret de Lucan Meroval</BookHeading>
         <p>
-          Voici ce que vous seul savez. Lucan travaille pour Vaelor, l’agent du Thalmor qui suit les personnages. Ne
-          confondez pas Vaelor avec son maître, l’archimage Vaelion Sul, qui a lancé le géant et qui convoite la machine
-          de la lune. Au scénario 8, c’est déjà Lucan qui achetait la liste des visiteurs du palais au greffier Tullus
+          Voici ce que vous seul savez. Lucan travaille pour Vaelor, l’agent du Thalmor qui suit les personnages. Ne confondez pas l’agent Vaelor avec son maître, l’archimage Vaelion Sul, qui a lancé le géant et qui convoite la machine de la lune. Au scénario 8, c’est déjà Lucan qui achetait la liste des visiteurs du palais au greffier Tullus
           Adrio, et il lui rendait ses feuilles avec les fautes corrigées. Il a gardé la même manie sur le chantier, où
           il réécrit les étiquettes mal orthographiées. Si les joueurs ont l’idée de faire venir Tullus au bastion, le
           greffier le reconnaîtra tout de suite.
         </p>
         <p>
-          Comme tous les nouveaux, il ignorait l’adresse du bastion avant d’y arriver. Il vient de la transmettre à
-          Vaelor, et c’est ainsi que l’armée trouvera son chemin. Il ne connaît en revanche que les projets qui passent
-          par le courrier. Il a lu la lettre de Caeso au gardien de Vilverin et il a prévenu Vaelor. Il n’a rien lu au
+          Comme tous les nouveaux, il ignorait l’adresse du bastion avant d’y arriver. Il vient de la transmettre à l’agent Vaelor, qui la garde pour lui tant que l’horloge n’est pas pleine. Il ne connaît en revanche que les projets qui passent
+          par le courrier. Il a lu la lettre de Caeso au gardien de Vilverin et il a prévenu l’agent Vaelor. Il n’a rien lu au
           sujet du Marais noir.
         </p>
         <p>
-          Vaelor lui a demandé d’affaiblir le navire pour qu’il arrive sur Masser et ne puisse plus en repartir. Vaelion
-          Sul compte en effet reprendre le fragment au groupe là-haut si l’armée ne l’obtient pas ici. Mais Lucan a son
+          L’agent Vaelor lui a demandé d’affaiblir le navire pour qu’il arrive sur Masser et ne puisse plus en repartir. L’archimage Vaelion compte en effet prendre le fragment au groupe une fois là-haut. Mais Lucan a son
           propre plan, et il n’en a parlé à personne. Il veut que le navire se perde en route, parce qu’il croit que le
           Numidium le suivra dans le ciel et laissera les gens tranquilles. Il ne provoque donc jamais de gros accident,
           qu’on réparerait avant le départ. À chaque absence du groupe, il ajoute un petit défaut qui ne se verra qu’en
@@ -243,10 +244,11 @@ export default function Page() {
             voyages et gardez celui des retours.
           </p>
           <p>
-            À chaque retour, demandez un test de Perception au groupe pendant qu’on installe la nouvelle pièce. S’il est
-            réussi, le sabotage est découvert et réparé à temps, et les personnages trouvent un indice. S’il est raté,
-            dites seulement que tout a l’air normal et comptez une avarie en secret. Le groupe peut aussi cocher une
-            case pour faire fouiller tout le chantier. Il trouve alors le sabotage du moment et son indice sans lancer
+            À chaque retour, un seul personnage fait un test de Perception pendant qu’on installe la nouvelle pièce. Lancez
+            le dé vous-même, derrière votre main, pour que les joueurs ne sachent pas s’il y avait quelque chose à voir. Si
+            le test est réussi, le sabotage est découvert et réparé à temps, et le personnage trouve un indice. S’il est
+            raté, comptez une avarie en secret. Raté de 1 à 4 points, dites au joueur que son personnage sent que quelque
+            chose cloche, sans trouver quoi. Raté de plus, dites-lui que tout a l’air normal. Le groupe peut aussi accepter de cocher une case pour faire fouiller tout le chantier. Il trouve alors le sabotage du moment et son indice sans lancer
             de dé.
           </p>
           <p>
@@ -283,8 +285,7 @@ export default function Page() {
           place ? »
         </p>
         <p>
-          Sa question est sincère. La première lettre est celle de Caeso. La seconde est un faux. Vaelor l’a écrite pour
-          bloquer la bride, parce que Lucan, qui avait lu le courrier de Caeso, l’avait prévenu. Le groupe peut prouver
+          Sa question est sincère. La première lettre est celle de Caeso. La seconde est un faux. L’agent Vaelor l’a écrite pour retarder le chantier, parce que Lucan, qui avait lu le courrier de Caeso, l’avait prévenu. Le groupe peut prouver
           que ce sceau est faux, ou simplement convaincre Hestor de lui faire confiance. Les deux tests sont donnés dans
           « En jeu ». Un ordre de mission signé par le capitaine Olvar après la bataille d’Anvil donne +2 à l’un comme à
           l’autre. Si la légate Serena est une alliée, sa signature, que Hestor connaît bien, donne aussi +2 pour le
@@ -310,10 +311,9 @@ export default function Page() {
           fera de même s’ils lui prennent ses clés par la force, car ni lui ni ses recrues ne savent se battre.
         </p>
         <p>
-          Vaelor lira cette page et comprendra que sa fausse lettre n’a servi à rien et que le groupe a la bride. Il
-          devinera qu’il lui faut aussi du verre de garde pour respirer là-haut, puisque son maître Vaelion en cherche
+          L’agent Vaelor lira cette page et comprendra que sa fausse lettre n’a servi à rien et que le groupe a la bride. Il devinera que les personnages cherchent aussi du verre de garde pour respirer là-haut, puisque l’archimage Vaelion en cherche
           pour son propre navire, et il enverra deux soldats de plus au Marais noir. Cela n’a pas d’effet si le groupe
-          est déjà allé au marais. Il se peut aussi que Vaelor ait appris l’adresse du bastion dès la fin du scénario
+          est déjà allé au marais. Il se peut aussi que l’agent Vaelor ait appris l’adresse du bastion dès la fin du scénario
           10. Dans ce cas, il a fait suivre le groupe et il a envoyé ces deux soldats quoi qu’il arrive à Vilverin, donc
           n’en ajoutez pas d’autres.
         </p>
@@ -341,7 +341,7 @@ export default function Page() {
           Si tout le groupe tombe, les cristaux se rallument peu à peu et les morts retournent se coucher. Hestor et ses
           recrues traînent les personnages dehors, soignent leurs blessures et leur donnent la bride, que quelqu’un
           tenait encore. Cochez une case pour le temps qu’il leur faut avant de pouvoir marcher. Si Hestor est mort en
-          les accompagnant, ses recrues s’en chargent, puis racontent tout dans le registre. Vaelor lira leur récit et
+          les accompagnant, ses recrues s’en chargent, puis racontent tout dans le registre. L’agent Vaelor lira leur récit et
           enverra au Marais noir les deux soldats de plus dont il est question plus haut.
         </p>
       </BookSection>
@@ -362,9 +362,7 @@ export default function Page() {
           dans les secousses du vol.
         </p>
         <p>
-          Demandez le test de Perception qui permet de découvrir ce sabotage, DD 12. Le groupe a +2 s’il a trouvé au
-          scénario 10 la sacoche de Vaelor, car elle contenait un laissez-passer rempli par un gaucher, et il sait donc
-          quoi chercher. En cas de réussite, un personnage voit la fente. Juste à côté, au tableau où l’on accroche les
+          Demandez le test de Perception qui permet de découvrir ce sabotage, DD 12. Le personnage a +2 si le groupe a trouvé au scénario 10 la sacoche de l’agent Vaelor, car elle contenait un laissez-passer rempli par un gaucher, et il sait donc quoi chercher. Il a -2 si les ouvriers sont épuisés par un troisième retard au scénario 10, parce que plus personne ne vérifie rien. En cas de réussite, un personnage voit la fente. Juste à côté, au tableau où l’on accroche les
           outils, la lime qui a servi a été remise à l’envers, comme le ferait quelqu’un qui se sert de sa main gauche.
         </p>
         <p>
@@ -500,8 +498,7 @@ export default function Page() {
         </p>
         <p>
           Le village est au nord et l’abri au sud, à une centaine de pas, au milieu d’une tourbe où l’on s’enfonce
-          jusqu’à la taille. La passerelle relie les deux, et les soldats s’y tiennent. Ils sont trois, ou cinq si
-          Vaelor a envoyé du renfort après le voyage à Vilverin ou dès la fin du scénario 10. Le groupe est à l’ouest,
+          jusqu’à la taille. La passerelle relie les deux, et les soldats s’y tiennent. Ils sont trois, ou cinq si l’agent Vaelor a envoyé du renfort après le voyage à Vilverin ou dès la fin du scénario 10. Si le greffier Tullus lui vend de faux renseignements pour le compte du groupe depuis le scénario 8, une partie de ses soldats est partie au mauvais endroit. Il n’y en a alors que trois au lieu de cinq, ou deux au lieu de trois. Le groupe est à l’ouest,
           dans les roseaux, où un fil enchanté sert d’alarme. Pour s’approcher sans le toucher, il faut réussir un test
           de Furtivité DD 14. Au moment où il arrive, deux plaques sont déjà sur la passerelle et les quatre autres sont
           encore dans l’abri.
@@ -538,7 +535,7 @@ export default function Page() {
           Larethil est sincère et tiendra parole. Elle laisse partir les pêcheurs dès que les six plaques sont sorties,
           et chacun emporte les siennes. Le groupe rentre sans se battre et sans faire de test pour le transport. Mais
           trois plaques ne suffisent pas à bien protéger l’Espoir, qui subit une avarie, et celles de Larethil iront sur
-          le navire de Vaelion.
+          le navire de l’archimage Vaelion.
         </p>
 
         <BookHeading>À l’assaut de la passerelle</BookHeading>
@@ -547,7 +544,7 @@ export default function Page() {
           ce chemin si l’alarme a sonné et qu’il refuse de discuter. Larethil ordonne la retraite dès qu’elle a perdu la
           moitié de sa Santé. Les soldats encore debout essaient alors d’emporter les deux plaques de la passerelle. Ils
           n’y arrivent pas si un personnage s’est placé devant ou si tous les soldats sont à terre. S’ils y parviennent,
-          l’Espoir subit une avarie faute de verre, et ces plaques serviront à Vaelion.
+          l’Espoir subit une avarie faute de verre, et ces plaques serviront à l’archimage Vaelion.
         </p>
 
         <BookHeading>Embuscade dans les roseaux</BookHeading>
@@ -570,7 +567,7 @@ export default function Page() {
         </p>
         <p>
           Larethil n’a plus rien à emporter et plus personne pour creuser. Elle se retire si le groupe ne l’attaque pas.
-          C’est la meilleure solution pour le navire, puisque Vaelion n’obtient rien et que les pirogues évitent le test
+          C’est la meilleure solution pour le navire, puisque l’archimage Vaelion n’obtient rien et que les pirogues évitent le test
           de transport.
         </p>
 
@@ -598,18 +595,24 @@ export default function Page() {
         <p>
           Faites ensuite le compte une seule fois. Si une ou plusieurs des six plaques manquent ou sont fêlées, quelle
           qu’en soit la raison, le navire subit une avarie en tout. Si des soldats en ont emporté au moins une, le
-          navire de Vaelion en profitera. Il pourra rester plus longtemps au-dessus de la lune et tirera deux fois sur
-          le groupe au scénario 14, au lieu d’une. L’effet est le même si Larethil a obtenu une plaque ou quatre.
+          navire de l’archimage Vaelion en profitera. Il pourra rester plus longtemps au-dessus de la lune et tirera deux fois sur
+          le groupe au scénario 14, au lieu d’une. L’effet est le même si Larethil a obtenu une plaque
+          ou quatre.
         </p>
         <p>
-          Si Larethil s’en va libre, elle rentre à Alinor sur un navire rapide, et Vaelion la reprendra dans sa garde
+          Il peut arriver que le groupe rentre sans aucune plaque. Calara fait alors fondre les vitres de sa serre pour en
+          tirer du mauvais verre. Il gardera l’air pendant la traversée, et le navire n’a toujours qu’une avarie. Mais la
+          lanterne taillée dans ce verre, qui servira à respirer sur la lune, aura un cran d’air de moins au scénario 13.
+        </p>
+        <p>
+          Si Larethil s’en va libre, elle rentre à Alinor sur un navire rapide, et l’archimage Vaelion la reprendra dans sa garde
           même les mains vides, parce qu’il a peu de soldats prêts à le suivre sur la lune. Le groupe la reverra donc au
           scénario 14. S’il la capture, la légate Serena l’enferme et on ne la reverra pas sur la lune.
         </p>
         <p>
           Si tous les personnages tombent pendant le combat, la pluie les sauve. Larethil part en hâte avec quatre
           plaques avant que l’abri soit inondé. Les pêcheurs tirent les blessés hors de l’eau et plongent pour leur
-          rapporter les deux dernières. Le navire subit une avarie, Vaelion a du verre, et le groupe rentre vivant.
+          rapporter les deux dernières. Le navire subit une avarie, l’archimage Vaelion a du verre, et le groupe rentre vivant.
         </p>
       </BookSection>
 
@@ -628,8 +631,7 @@ export default function Page() {
           fatiguent plus vite pendant le vol.
         </p>
         <p>
-          Le test de Perception est à DD 14. Si Calara est une alliée du groupe, ses apprentis relisent les signes avec
-          lui, ce qui donne +2. En cas de réussite, on trouve le signe retourné et on s’aperçoit que le tonique a un
+          Le test de Perception est à DD 14. Si Calara est une alliée du groupe, ses apprentis relisent les signes avec le personnage, ce qui donne +2. En cas de réussite, on trouve le signe retourné et on s’aperçoit que le tonique a un
           goût fade. Les deux se réparent ensemble et ne comptent que pour un sabotage. La peinture montre que le trait
           a été tiré de droite à gauche, comme le ferait un gaucher.
         </p>
@@ -644,7 +646,7 @@ export default function Page() {
       <BookSection title="Un traître sur le chantier">
         <p>
           Cette scène arrive quand les joueurs accusent quelqu’un, après n’importe quel retour. L’enjeu est de prendre
-          vivant Lucan Meroval, le saboteur, car il peut montrer ce qu’il a abîmé et révéler ce que prépare Vaelion.
+          vivant Lucan Meroval, le saboteur, car il peut montrer ce qu’il a abîmé et révéler ce que prépare l’archimage Vaelion.
           S’ils n’accusent jamais personne, sautez cette partie. Helvion Sarn, le maître artificier, découvrira le
           coupable au scénario 12, en plein décollage.
         </p>
@@ -687,8 +689,7 @@ export default function Page() {
           avez jamais pensé. »
         </p>
         <p>
-          Il se trompe. Le géant marche vers la Cité impériale parce que Vaelion le lui a ordonné, et il ne quittera pas
-          le sol. Vaelor le sait très bien, mais il a laissé Lucan y croire, car cela le rendait plus docile. Irius peut
+          Il se trompe. Le géant marche vers la Cité impériale parce que l’archimage Vaelion le lui a ordonné, et il ne quittera pas le sol. L’agent Vaelor le sait très bien, mais il a laissé Lucan y croire, car cela le rendait plus docile. Irius peut
           le lui expliquer, et c’est à cet instant que Lucan perd son assurance.
         </p>
 
@@ -702,26 +703,23 @@ export default function Page() {
         <p>
           S’il est pris vivant, il montre tout ce qu’il a abîmé, et Helvion a le temps de réparer une avarie au choix du
           groupe, même si elle vient d’ailleurs. On trouve aussi dans sa chambre des papiers qui parlent de l’Oiseau du
-          soleil, le navire de Vaelion Sul, prêt à quitter Alinor pour Masser. Le groupe sait maintenant qu’il ne sera
+          soleil, le navire de l’archimage Vaelion Sul, prêt à quitter Alinor pour Masser. Le groupe sait maintenant qu’il ne sera
           pas seul sur la lune. Il pourra préparer ses défenses et bloquer l’entrée de la machine, ce qui lui donnera un
           tour d’avance au scénario 14.
         </p>
         <p>
-          Un détail doit inquiéter les joueurs. Si on lui demande quels étaient ses ordres, Lucan répond que Vaelor
-          tenait beaucoup à ce que le navire arrive. « Il ne voulait pas que vous puissiez revenir, c’est tout. Je n’ai
-          pas demandé pourquoi. » Helvion pense que Vaelion cherche simplement à protéger son géant. Irius n’en est pas
-          sûr, car dans ce cas il aurait suffi d’empêcher le navire de partir. « Et si Vaelion voulait se servir de la
+          Un détail doit inquiéter les joueurs. Si on lui demande quels étaient ses ordres, Lucan répond que l’agent Vaelor tenait beaucoup à ce que le navire arrive. « Il ne voulait pas que vous puissiez revenir, c’est tout. Je n’ai
+          pas demandé pourquoi. » Helvion pense que l’archimage Vaelion cherche simplement à protéger son géant. Irius n’en est pas
+          sûr, car dans ce cas il aurait suffi d’empêcher le navire de partir. « Et si l’archimage Vaelion voulait se servir de la
           machine, lui aussi ? » Il a raison, puisque l’archimage compte prendre le fragment au groupe une fois là-haut,
           mais personne ne peut encore le vérifier.
         </p>
         <p>
-          Si Lucan meurt pendant le combat, ses papiers sont encore dans sa chambre et le groupe apprend quand même
-          l’existence du navire de Vaelion, avec le tour d’avance que cela lui donne. En revanche, plus personne ne peut
-          montrer ce qui a été abîmé, et l’on ne répare rien.
+          Si Lucan meurt pendant le combat, ses papiers sont encore dans sa chambre et le groupe apprend quand même l’existence du navire de l’archimage Vaelion. En revanche, plus personne ne peut lui expliquer ce que l’archimage prépare, donc il ne gagnera pas de tour d’avance au scénario 14. Personne ne peut non plus montrer ce qui a été abîmé, et l’on ne répare rien.
         </p>
         <p>
           Si Lucan s’échappe, il brûle ses papiers avant de partir et on ne le retrouve pas. Il n’y aura plus de sabotage,
-          mais le groupe ne répare rien et n’apprend pas que Vaelion a un navire. Les joueurs reverront Lucan à
+          mais le groupe ne répare rien et n’apprend pas que l’archimage Vaelion a un navire. Les joueurs reverront Lucan à
           l’épilogue, sous un autre nom, devenu un fonctionnaire apprécié de tous.
         </p>
       </BookSection>
@@ -788,7 +786,7 @@ export default function Page() {
             situation: 'Prouver à Hestor que la seconde lettre est un faux',
             competence: 'Savoir (politique) ou Perception',
             dd: 13,
-            reussite: 'Hestor se range du côté du groupe, ouvre la grille, montre son registre et donne la fausse lettre. Elle prouve que quelqu’un, au bastion, renseigne Vaelor.',
+            reussite: 'Hestor se range du côté du groupe, ouvre la grille, montre son registre et donne la fausse lettre. Elle prouve que quelqu’un, au bastion, renseigne l’agent Vaelor.',
             echec: 'Il hésite et envoie l’une de ses recrues vérifier à la Cité. Cela coûte une case d’horloge. Elle revient avec la confirmation de la légate, et Hestor ouvre la grille.'
           },
           {
@@ -821,16 +819,16 @@ export default function Page() {
           },
           {
             situation: 'Découvrir un sabotage au retour d’un voyage',
-            competence: 'Perception',
+            competence: 'Perception, un seul personnage, dé lancé par le MJ derrière sa main',
             dd: '12, puis 13, puis 14',
             reussite: 'Le défaut est réparé à temps, et le groupe trouve un indice qui désigne un gaucher.',
-            echec: 'Personne ne remarque rien. Comptez une avarie en secret.'
+            echec: 'Comptez une avarie en secret. Raté de 1 à 4 points, le personnage sent que quelque chose cloche sans trouver quoi. Raté de plus, tout lui paraît normal.'
           },
           {
             situation: 'Faire parler Lucan une fois capturé',
             competence: 'Discours',
             dd: 15,
-            reussite: 'Il décrit l’Oiseau du soleil, le navire de Vaelion Sul, et prévient que l’archimage partira le même soir que le groupe, quelques heures après lui.',
+            reussite: 'Il décrit l’Oiseau du soleil, le navire de l’archimage Vaelion Sul, et prévient que l’archimage partira le même soir que le groupe, quelques heures après lui.',
             echec: 'Il répète la phrase qu’on lui a apprise : « Le ciel n’attend pas les empires. » Ses papiers révèlent quand même l’existence du navire.'
           },
           {
@@ -846,7 +844,7 @@ export default function Page() {
       <Adversaires
         liste={[
           { nom: 'Mort gardien', nombre: 'un par personnage, à Vilverin ou à la bibliothèque', sante: 14, garde: 12, attaque: 14, degats: '1d8', note: 'Un sort de Guérison lui inflige +1d6. À Vilverin, il ne franchit pas l’arche. À la bibliothèque, il ne dépasse pas le comptoir.' },
-          { nom: 'Soldat du Thalmor', nombre: 'trois au Marais noir, cinq si Vaelor les a renforcés', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Il vise celui qui porte les plaques.' },
+          { nom: 'Soldat du Thalmor', nombre: 'trois au Marais noir, cinq avec les renforts de l’agent Vaelor, un ou deux de moins si Tullus l’a trompé', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Il vise celui qui porte les plaques.' },
           { nom: 'Larethil', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques. Elle se replie quand elle tombe à 11 de Santé.' },
           { nom: 'Lucan Meroval', sante: 10, garde: 12, attaque: 12, degats: '1d6', note: 'On le combat au milieu des échafaudages. Un sort raté contre lui touche une conduite et inflige 1d6 à tous ceux qui sont près du cœur.' }
         ]}
@@ -914,7 +912,7 @@ export default function Page() {
         <BookHeading>Une lettre à garder</BookHeading>
         <p>
           La soirée appartient ensuite aux personnages. Demandez à chaque joueur à qui le sien va dire au revoir, et
-          jouez cette scène en quelques phrases. Il peut s’agir d’un ouvrier du chantier ou de la cuisinière du bastion.
+          jouez cette scène en quelques phrases. Il peut s’agir d’un ouvrier du chantier ou de la cuisinière du bastion. Si le groupe a abrité Tomas et Linneve, les compagnons du mercenaire Cassian, ils descendent de l’écurie avec un sac de pommes pour le voyage.
           On peut aussi écrire à quelqu’un qui se trouve loin d’ici.
         </p>
         <p>
@@ -960,13 +958,18 @@ export default function Page() {
               quand: 'Scénario 12'
             },
             {
-              fait: 'Lucan Meroval a été pris.',
-              change: 'Une avarie est réparée. Le groupe sait que Vaelion Sul viendra sur la lune avec son propre navire. Il pourra bloquer l’entrée de la machine, ce qui lui donnera un tour d’avance.',
+              fait: 'Lucan Meroval a été pris vivant.',
+              change: 'Une avarie est réparée. Le groupe sait que l’archimage Vaelion Sul viendra sur la lune avec son propre navire. Il pourra bloquer l’entrée de la machine, ce qui lui donnera un tour d’avance.',
+              quand: 'Scénario 14'
+            },
+            {
+              fait: 'Lucan est mort pendant sa capture.',
+              change: 'Rien n’est réparé. Ses papiers ont appris au groupe que l’archimage a un navire, mais sans ses explications il n’y aura pas de tour d’avance.',
               quand: 'Scénario 14'
             },
             {
               fait: 'Lucan s’est enfui.',
-              change: 'Il a brûlé ses papiers, et le groupe ignore que Vaelion a un navire. Lucan refait sa vie sous un autre nom.',
+              change: 'Il a brûlé ses papiers, et le groupe ignore que l’archimage Vaelion a un navire. Lucan refait sa vie sous un autre nom.',
               quand: 'Scénario 15'
             },
             {
@@ -986,12 +989,17 @@ export default function Page() {
             },
             {
               fait: 'Les soldats de Larethil ont emporté du verre de garde.',
-              change: 'Le navire de Vaelion pourra rester plus longtemps au-dessus de la lune. Il tirera deux fois sur le groupe au lieu d’une.',
+              change: 'Le navire de l’archimage Vaelion pourra rester plus longtemps au-dessus de la lune. Il tirera deux fois sur le groupe au lieu d’une.',
               quand: 'Scénario 14'
             },
             {
+              fait: 'Le groupe n’a rapporté aucune plaque de verre.',
+              change: 'Calara a fondu les vitres de sa serre. L’air tiendra pendant la traversée, mais la lanterne qui sert à respirer sur la lune commencera avec un cran de moins.',
+              quand: 'Scénario 13'
+            },
+            {
               fait: 'Larethil est vivante et libre.',
-              change: 'Vaelion l’a reprise dans sa garde. Le groupe la retrouvera sur Masser à la place d’un soldat ordinaire, et il pourra essayer de la faire changer de camp.',
+              change: 'L’archimage Vaelion l’a reprise dans sa garde. Le groupe la retrouvera sur Masser à la place d’un soldat ordinaire, et il pourra essayer de la faire changer de camp.',
               quand: 'Scénario 14'
             },
             {

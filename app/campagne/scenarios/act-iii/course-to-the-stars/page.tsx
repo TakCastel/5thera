@@ -30,6 +30,12 @@ export default function Page() {
           parle, où l’on a peur et où l’on regarde dehors.
         </p>
         <p>
+          Un rival suit la même route. L’archimage Vaelion Sul, qui a lancé le colosse,
+          quitte Nirn la même nuit dans son propre navire, quelques heures après le groupe. Il va sur Masser pour prendre au
+          groupe le fragment d’éthérium, la petite clé de cristal qui réveille la machine, et pour se servir de cette machine
+          à sa place. On ne le verra pas pendant cette séance, mais certaines erreurs lui feront gagner du temps.
+        </p>
+        <p>
           Le navire atteindra la lune quoi qu’il arrive. Ce qui reste à décider, c’est dans quel état. Les joueurs devront
           choisir à chaque danger entre protéger le navire et protéger les gens qu’il transporte. S’ils laissent trop
           souffrir le navire, il s’écrasera à l’arrivée et il faudra le réparer avant de pouvoir rentrer. S’ils le
@@ -74,8 +80,7 @@ export default function Page() {
         </p>
         <p>
           La sixième est <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, l’espionne du Collège des Murmures, l’assemblée
-          de mages rivale du Synode. Calara et elle se détestaient. Elles ont conclu une trêve au scénario 11, quand Calara a
-          compris ce qu’était le Numidium, et depuis elles ne se parlent que par l’intermédiaire d’Helvion.
+          de mages rivale du Synode. Calara et elle se détestaient. Elles ont conclu une trêve au scénario 10, quand Calara a compris ce qu’était le Numidium, et depuis elles ne se parlent que par l’intermédiaire d’Helvion.
         </p>
         <p>
           Deux autres personnes sont peut-être du voyage. <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, le savant
@@ -100,16 +105,15 @@ export default function Page() {
           Il y a deux pierres d’éthérium à bord, et il ne faut pas les confondre. L’éthérium est un cristal bleu et
           magique, qui émet un son que l’on appelle son chant. La grosse vient du port d’Anvil. Elle est installée dans la
           chambre du cœur et c’est elle qui fait voler le navire. Quand on parle d’allumer ou d’éteindre le cœur, il
-          s’agit d’elle. La petite est le fragment de l’Airain creux. C’est la clé qui mettra en marche la machine de la
-          lune. Elle voyage dans un coffret de plomb, rangé dans la réserve ou porté par un personnage. Tant que le
+          s’agit d’elle. La petite est le fragment de l’Airain creux, que le groupe a trouvé au scénario 6. C’est la clé qui mettra en marche la machine de la
+          lune. Calara le gardait sur elle au bastion, et elle le rend ce soir au groupe. Il voyage dans un coffret de plomb, rangé dans la réserve ou porté par un personnage. Tant que le
           coffret est fermé, le plomb étouffe le son du cristal.
         </p>
       </BookSection>
 
       <BookSection title="Adieu à la terre ferme">
         <p>
-          Commencez la séance dans la cale, l’immense cave creusée sous la cour du bastion que les joueurs ont choisi au
-          scénario 11 pour y préparer le navire. Les adieux du scénario 11 sont finis et tout le monde est monté à bord.
+          Commencez la séance dans la cale, l’immense cave creusée sous la cour du bastion, la forteresse que les joueurs ont choisie au scénario 8 et où leurs alliés ont remonté le navire. Les adieux du scénario 11 sont finis et tout le monde est monté à bord.
           Des ouvriers écartent les grands panneaux de bois qui servent de toit, et la pluie entre à flots. Helvion
           descend allumer le cœur.
         </p>
@@ -170,8 +174,7 @@ export default function Page() {
             scénario repose sur lui.
           </p>
           <p>
-            La Coque ne descend jamais sous 0. À 0, le navire continue sa route, mais il s’écrasera sur la lune, et tout
-            nouveau poste raté coûte forcément 1d6 de Santé à celui qui le tenait. Il faut au moins 2 de Coque pour se
+            La Coque ne descend jamais sous 0. À 0, le navire continue sa route, mais il s’écrasera sur la lune. Tout ce qui devrait encore l’abîmer blesse alors quelqu’un. Celui qui a raté son poste, ou celui qui se trouve le plus près du choc, perd 1d6 de Santé. Il faut au moins 2 de Coque pour se
             poser sans casse.
           </p>
         </RuleBox>
@@ -213,8 +216,7 @@ export default function Page() {
           <p>
             Pendant un long moment, vous n’entendez que la pluie et la coque qui tremble sous vos pieds. Puis les
             secousses s’espacent, le bruit de la tempête s’éloigne sous le plancher, et le navire sort des nuages. Il fait
-            beau, là-haut, et le soleil se couche. Droit devant vous, la petite lune blanche est posée au milieu de la
-            grande lune rouge, et l’on dirait un œil qui vous regarde venir.
+            beau, là-haut, et le soleil se couche. Droit devant vous, la grande lune rouge n’est plus qu’un mince croissant, mais vous devinez le reste de son disque, d’un rouge très sombre. La petite lune blanche est posée au milieu, et l’on dirait un œil qui vous regarde venir.
           </p>
           <p>
             Vous vous penchez par-dessus la rambarde. L’orage ne couvrait qu’un coin du pays, et vous découvrez tout le
@@ -278,6 +280,11 @@ export default function Page() {
             distinguez les lumières de quelques villes.
           </p>
         </ALire>
+        <p>
+          Les plaques dont parle ce texte sont le verre de garde rapporté du Marais noir au scénario 11. Si le groupe n’en a
+          rapporté aucune, ce sont celles que Calara a coulées avec les vitres de sa serre. Elles sont troubles et pleines de
+          bulles, mais l’air suffira pour la traversée.
+        </p>
         <p>
           Voir son monde entier flotter dans le noir donne le vertige à n’importe qui. Tout le monde fait un test de
           Sang-froid DD 12. Celui qui échoue s’agrippe au premier objet venu, n’arrive plus à le lâcher et subit le malus
@@ -594,9 +601,13 @@ export default function Page() {
         <p>
           Il peut aussi le laisser finir. La plaque est redressée et la Coque ne perd rien, mais la corde casse au
           troisième tour de clé. Un personnage peut alors sauter pour rattraper Helvion, à condition d’être lui-même
-          attaché, avec un test d’Athlétisme DD 15. S’il réussit, on les ramène tous les deux. S’il échoue, on ramène
-          seulement le sauteur, à bout de souffle et avec une Blessure. Si personne n’ose sauter, Helvion est perdu lui
-          aussi.
+          attaché, avec un test d’Athlétisme DD 15. S’il réussit, on les ramène tous les deux. S’il rate de 1 à 4 points, il rattrape quand même Helvion, mais il heurte
+          la coque et perd 1d6 de Santé. S’il rate de plus, on ramène seulement le sauteur, à bout de souffle et avec une
+          Blessure.
+        </p>
+        <p>
+          Helvion est perdu lui aussi si personne n’ose sauter. Il l’est encore si les joueurs coupent la corde, comme il le
+          leur avait demandé. Personne ne peut alors le rattraper, et ils sauront que c’est leur main qui l’a lâché.
         </p>
 
         <BookHeading>Perdu parmi les étoiles</BookHeading>
@@ -619,8 +630,7 @@ export default function Page() {
           personnage tient la corde et vous jouez la scène de la même façon, avec les mêmes tests.
         </p>
         <p>
-          Dites franchement au volontaire qu’il risque sa vie. Si la corde casse et que personne ne réussit à le
-          rattraper, Helvion plonge à son tour, attaché à la dernière corde du bord. Il rattrape le personnage, mais la
+          Dites franchement au volontaire qu’il risque sa vie. Si la corde casse, un compagnon attaché peut sauter pour le rattraper, avec le même test que plus haut. Si personne n’y arrive, Helvion plonge à son tour, attaché à la dernière corde du bord. Il rattrape le personnage, mais la
           corde est trop usée pour les ramener tous les deux. Il la défait de sa taille et la noue autour de lui. Le
           personnage revient avec une Blessure et l’artificier se perd dans le Vide.
         </p>
@@ -659,7 +669,7 @@ export default function Page() {
             situation: 'Effacer le glyphe après la bataille',
             competence: 'Altération ou Savoir (Daedra)',
             dd: 15,
-            reussite: 'La marque s’éteint et Vaelion Sul ne pourra pas la suivre. L’essai coûte 3 de Magie ou 1d6 de Santé.',
+            reussite: 'La marque s’éteint et l’archimage Vaelion Sul ne pourra pas la suivre. L’essai coûte 3 de Magie ou 1d6 de Santé.',
             echec: 'La marque brûle toujours et l’essai coûte le même prix. Un autre personnage peut essayer à son tour.'
           },
           {
@@ -674,7 +684,7 @@ export default function Page() {
             competence: 'Athlétisme, en étant soi-même attaché',
             dd: 15,
             reussite: 'On les ramène tous les deux sur le pont.',
-            echec: 'On ramène le sauteur avec une Blessure, et Helvion se perd dans le Vide.'
+            echec: 'Raté de 1 à 4 points, on les ramène tous les deux, mais le sauteur perd 1d6 de Santé. Raté de plus, on ramène le sauteur avec une Blessure, et Helvion se perd dans le Vide.'
           },
           {
             situation: 'Aider les mages pendant la seconde manœuvre',
@@ -710,8 +720,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            La lune rouge grandit pendant des heures. Au début, c’est encore celle que vous connaissez, celle des chansons
-            et des mauvais présages. Puis elle remplit toute la vitre de la cabine et vous voyez que c’est un pays. Il y a
+            La lune rouge grandit pendant des heures. Au début, c’est encore le croissant que vous connaissez, celui des chansons et des mauvais présages. Puis vous êtes assez près pour voir le disque entier, qui remplit toute la vitre de la cabine, et vous comprenez que c’est un pays. Il y a
             des collines, des cratères et une longue plaine grise où aucun chemin ne passe. Une petite tache sombre court
             sur cette plaine et se rapproche de vous, et vous finissez par reconnaître l’ombre de votre navire.
           </p>
@@ -743,7 +752,7 @@ export default function Page() {
 
         <BookHeading>Loin du cratère</BookHeading>
         <p>
-          Regardez enfin où le navire s’est posé. En temps normal, il est tout près du cratère où se trouve la machine. Il
+          Regardez enfin où le navire s’est posé. En temps normal, il est dans la plaine, tout près du cratère sous lequel se trouve la machine. Il
           en est loin si la vérification des calculs d’Irius a échoué au scénario 10, ou si la barre a été ratée pendant
           la seconde manœuvre. Les deux erreurs ne s’ajoutent pas. Dans l’un ou l’autre cas, le groupe marchera plus
           longtemps, usera une partie de l’air qu’il emporte pour atteindre le cratère et commencera le scénario 13 avec 5
@@ -775,8 +784,7 @@ export default function Page() {
           vrai. S’il est mort, Calara ouvre son carnet à la dernière page et dit la même chose avec ses mots à elle.
         </p>
         <p>
-          « Nous y sommes, dit-il. Pardon, je le dis surtout pour moi. La machine est de l’autre côté de cette crête.
-          C’est elle qui commande les lunes, et les lunes sont la seule chose qui arrête le Numidium. Vous avez la clé, le
+          « Nous y sommes, dit-il. Pardon, je le dis surtout pour moi. Cette crête, c’est le bord du cratère, et la machine est dessous. L’entrée doit être de notre côté, au pied de la roche. C’est elle qui commande les lunes, et les lunes sont la seule chose qui arrête le Numidium. Vous avez la clé, le
           petit cristal bleu de l’Airain creux. Il faut trouver la machine et la réveiller avec ce cristal. »
         </p>
         <p>
@@ -798,8 +806,7 @@ export default function Page() {
         </p>
         <p>
           Le scénario 13 commence au moment où cette passerelle touche le sol. C’est le matin, le groupe doit trouver
-          l’entrée d’un observatoire enterré au pied de la crête, et Vaelion Sul, l’archimage ennemi parti cette nuit dans
-          son propre navire, a encore une dizaine d’heures de retard sur lui.
+          l’entrée d’un observatoire enterré au pied de la crête du cratère, et l’archimage Vaelion, parti la même nuit dans son propre navire, a encore une dizaine d’heures de retard sur lui.
         </p>
       </BookSection>
 
@@ -833,7 +840,7 @@ export default function Page() {
             },
             {
               fait: 'Le glyphe du kynreeve est resté sur la porte.',
-              change: 'Vaelion Sul suit sa lueur dans le Vide. Le groupe aura un tour de moins pour travailler sur la machine avant son arrivée.',
+              change: 'L’archimage Vaelion Sul suit sa lueur dans le Vide. Le groupe aura un tour de moins pour travailler sur la machine avant son arrivée.',
               quand: 'Scénario 14'
             },
             {

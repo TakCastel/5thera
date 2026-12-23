@@ -18,8 +18,7 @@ export default function Page() {
         <p>
           Les personnages arrivent devant l’Airain creux, une ruine enterrée dans la montagne. Elle a été construite par les
           Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années, et ses machines marchent encore. Le groupe est
-          ici grâce à la deuxième feuille du dossier d’Ammar, qui donnait la position de la ruine, et grâce à la borne sept,
-          la vieille borne de pierre qu’il a localisée au scénario 5. Le Thalmor, c’est-à-dire les Hauts-Elfes qui le
+          ici grâce au dossier qu’Ammar al-Rihad, le prisonnier de Fort Brisegrès, avait volé au Thalmor. La deuxième feuille donnait la position de la ruine à partir de la borne sept, une vieille borne de pierre que le groupe a localisée au scénario 5. Le Thalmor, c’est-à-dire les Hauts-Elfes qui le
           poursuivent depuis le début, veut piller cet endroit lui aussi, et ses mercenaires sont en route.
         </p>
         <p>
@@ -29,8 +28,7 @@ export default function Page() {
           et passer devant un automate géant.
         </p>
         <p>
-          Tout le scénario repose sur un choix qui revient dans chaque salle : prendre le temps de comprendre le mécanisme, et
-          passer sans danger, ou bien forcer le passage, et faire du bruit. Ce bruit réveille peu à peu les machines que le
+          Tout le scénario repose sur un choix qui revient dans chaque salle : les joueurs peuvent prendre le temps de comprendre le mécanisme et passer sans danger, ou forcer le passage en faisant du bruit. Ce bruit réveille peu à peu les machines que le
           groupe rencontrera au fond. À la fin, les personnages ressortent avec leur butin, et les mercenaires les attendent
           dehors. C’est ce que raconte le scénario 7.
         </p>
@@ -51,8 +49,10 @@ export default function Page() {
           qu’à l’acte III.
         </p>
         <p>
-          Comme il se méfiait des pièges, le Thalmor a d’abord envoyé trois bergers de la région, engagés comme guides contre la promesse d’une belle somme, pour voir ce qui leur arriverait. Ils sont descendus il y a une dizaine de jours et aucun n’est remonté. Le
-          premier est mort dans le couloir piégé. Le deuxième est mort devant une porte, un peu plus loin. Le troisième est
+          Comme il se méfiait des pièges, le Thalmor a d’abord envoyé trois bergers de la région, engagés comme guides contre la promesse d’une belle somme, pour voir ce qui leur arriverait. Ils sont descendus il y a une dizaine de jours et aucun n’est remonté. Depuis, le Thalmor attendait de leurs nouvelles et la date prévue pour l’expédition. Vaelor, l’agent qui l’organise, a refusé d’envoyer d’ici là d’autres hommes à la mort, et c’est pourquoi personne n’a touché à la ruine.
+        </p>
+        <p>
+          Le premier des trois bergers est mort dans le couloir piégé. Le deuxième est mort devant une porte, un peu plus loin. Le troisième est
           encore vivant, enfermé dans une salle dont il ne peut pas ouvrir la porte. Les personnages vont trouver les trois l’un
           après l’autre, et ce que ces hommes ont laissé derrière eux les aidera à résoudre les énigmes.
         </p>
@@ -87,8 +87,7 @@ export default function Page() {
 
       <BookSection title="Le dernier bivouac avant le puits">
         <p>
-          La ruine est à deux jours de marche de la ville que le groupe vient de quitter, Haltevoie ou Sentinelle selon votre partie. Le premier soir, le groupe a déjà dépassé la borne sept, et il campe
-          sur le vieux chemin des mines. Il reste une demi-journée de montée vers le nord. Commencez la séance autour de ce feu,
+          La ruine est à deux jours de marche de la ville que le groupe vient de quitter, Haltevoie ou Sentinelle selon votre partie. Parti avant l’aube, le groupe a passé la borne sept vers midi. Il faut encore une bonne journée de montée depuis cette borne, et il en a fait la moitié quand il s’arrête pour la nuit, sur le vieux chemin des mines. Il atteindra le puits le lendemain vers midi. Commencez la séance autour de ce feu,
           parce que la soirée permet de présenter la guide, de faire le point sur les préparatifs et de glisser l’indice de la
           dernière énigme.
         </p>
@@ -113,12 +112,11 @@ export default function Page() {
         <BookHeading>Des traces au bord du plateau</BookHeading>
         <p>
           Avant d’arriver au puits, regardez où en est l’Avance. C’est le nombre de jours que le groupe a gagnés sur les gens du
-          Thalmor, compté au scénario 5. Elle dit combien d’ennemis l’attendront dehors et ce qu’il voit en arrivant.
+          Thalmor, compté au scénario 5. Vous la lirez deux fois. Sa valeur à l’arrivée au puits dit ce que le groupe voit sur le plateau et ce qui arrivera à Yara. Sa valeur à la sortie, qui aura baissé si l’on a dormi dans la ruine, dit combien de mercenaires attendent dehors.
         </p>
         <p>
-          À 2 ou plus, la montagne est vide. Mais Vaelor, l’agent du Thalmor qui organise l’expédition et qu’il ne faut pas confondre avec l’archimage Vaelion Sul, s’est aperçu que le
-          groupe avait quitté la ville. Il a aussitôt envoyé derrière lui les mercenaires qui étaient prêts à partir. Ils ne sont
-          que trois, et ils arriveront pendant que les personnages explorent. À 1, le groupe voit déjà des feux de camp dans la
+          À 2 ou plus, la montagne est vide. Mais l’agent Vaelor, qu’il ne faut pas confondre avec l’archimage Vaelion Sul, s’est aperçu que le
+          groupe avait quitté la ville. Il a aussitôt envoyé derrière lui les mercenaires qui étaient prêts à partir. Ils ne sont que trois, et ils arriveront en fin de journée, pendant que les personnages explorent. À 1, le groupe voit déjà des feux de camp dans la
           vallée, et il y aura un adversaire de plus.
         </p>
         <p>
@@ -132,8 +130,7 @@ export default function Page() {
         <p>
           Ressortez ensuite ce que les personnages ont obtenu au scénario 5. La tige d’airain que le fermier Odran avait trouvée
           dans un ravin sert de levier et donne +2 à un test sur un mécanisme. Leur contact leur a aussi fait un cadeau, et il
-          dépend de la ville. L’archiviste Celinne Fairmont leur a traduit une notice dwemer, qui donne +2 à un test de Savoir.
-          Le courtier Salim Jarin leur a fourni des mules et des cordes, si bien que le voyage s’est fait sans aucun test. Si ce
+          dépend de la ville. À Haltevoie, l’archiviste Celinne Fairmont leur a traduit une notice dwemer, qui donne +2 à un test de Savoir. À Sentinelle, le courtier Salim Jarin leur a fourni des mules et des cordes, si bien que le voyage s’est fait sans aucun test. Si ce
           contact a été arrêté, la libraire Nahla l’a remplacé et leur a prêté un relevé de mines, qui donne lui aussi +2 à un
           test de Savoir. Chacun de ces bonus ne sert qu’une fois.
         </p>
@@ -145,24 +142,24 @@ export default function Page() {
         </p>
         <RuleBox title="Le Bruit dans la ruine" label="Règle">
           <p>
-            Le Bruit est un compteur qui mesure à quel point les machines ont remarqué les intrus. Posez un dé devant vous pour le tenir à jour et commencez à 0. Le Bruit augmente de 1 quand une énigme est ratée, quand on force une porte ou quand un combat dure
+          Le Bruit est un compteur qui mesure à quel point les machines ont remarqué les intrus. Posez un dé devant vous pour le tenir à jour et commencez à 0. Le Bruit augmente de 1 quand une énigme est ratée, quand on force une porte ou quand un combat dure
             plus de deux tours. Une même salle ne peut le faire monter qu’une seule fois : dans la suite du texte, chaque fois
             qu’il est écrit que le Bruit augmente, ignorez-le si la salle l’a déjà fait monter.
           </p>
           <p>
-            À 1, l’araignée mécanique de la salle du Veilleur se réveille. À 2, le centurion, l’automate géant de la dernière galerie, est déjà debout quand le groupe y entre, ou bien il se lève si le groupe s’y trouve déjà. À 3, un second centurion arrive par un tunnel qui donne sur cette
+          À 1, l’araignée mécanique de la salle du Veilleur se réveille. À 2, le centurion, l’automate géant de la dernière galerie, est déjà debout quand le groupe y entre, ou bien il se lève si le groupe s’y trouve déjà. À 3, un second centurion arrive par un tunnel qui donne sur cette
             galerie. Si le groupe est déjà dans la galerie, il entend ses pas deux tours avant de le voir. Dites franchement aux
             joueurs qu’on ne combat pas celui-là et qu’il faut courir.
           </p>
           <p>
-            Si le Bruit atteint 3 plus tôt, les deux centurions attendent le groupe debout dans la galerie. Ils ne la quittent
+          Si le Bruit atteint 3 plus tôt, les deux centurions attendent le groupe debout dans la galerie. Ils ne la quittent
             jamais, parce qu’ils sont trop grands pour ses portes. On les entend marcher depuis la salle de la Garde, et le plus
             sage est de prendre le boyau d’entretien, qui arrive au-dessus d’eux.
           </p>
         </RuleBox>
         <RuleBox title="Des Dwemers si loin de Bordeciel" label="Canon">
           <p>
-            Les Dwemers sont surtout connus pour leurs ruines de Bordeciel et de Morrowind. L’un de leurs clans, les Rourken,
+          Les Dwemers sont surtout connus pour leurs ruines de Bordeciel et de Morrowind. L’un de leurs clans, les Rourken,
             s’est pourtant installé en Lenclume, et l’on trouve aussi des ruines dwemers en Hauteroche. Ce peuple travaillait le
             son autant que le métal, et il a disparu d’un seul coup sans laisser de corps. La ruine de l’Airain creux et la
             présence d’éthérium hors de Bordeciel sont, elles, des inventions de campagne.
@@ -173,13 +170,13 @@ export default function Page() {
       <BookSection title="Trente mètres sous la corde bleue">
         <ALire>
           <p>
-            Vous montez toute la matinée contre le vent. Il tombe d’un coup quand vous passez la crête. De l’autre côté s’étend
+          Vous montez depuis le matin contre le vent. Il tombe d’un coup quand vous passez la crête. De l’autre côté s’étend
             un plateau de pierre grise où ne pousse pas un arbre, et une falaise le ferme au fond. À mesure que vous avancez, vos
             pas se mettent à sonner creux, comme sur le plancher d’un grenier. Yara marche moins vite et regarde souvent derrière
             elle.
           </p>
           <p>
-            Le puits s’ouvre au milieu du plateau. Il est assez large pour y descendre un bœuf, et ses parois sont doublées d’un
+          Le puits s’ouvre au milieu du plateau. Il est assez large pour y descendre un bœuf, et ses parois sont doublées d’un
             métal jaune qui n’a pas une trace de rouille. Des échelons s’enfoncent dans le noir. Quand vous vous penchez, un air
             tiède vous monte au visage avec une odeur d’huile et de poussière chaude. Tout en bas, on dirait que quelqu’un
             fredonne. Vous entendez trois notes, puis une pause, puis les trois mêmes notes.
@@ -517,13 +514,13 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Vous entrez en vous courbant. De l’autre côté, vous pouvez vous redresser, et vous levez la tête, parce que la salle
+          Vous entrez en vous courbant. De l’autre côté, vous pouvez vous redresser, et vous levez la tête, parce que la salle
             est immense. Au milieu, une carcasse de métal est posée sur des tréteaux. Elle est courbée comme la coque d’un navire
             et assez longue pour quarante rameurs, mais elle n’a ni mât ni quille. Des outils sont restés rangés le long du
             bordage.
           </p>
           <p>
-            Au-dessus de la coque, trois sphères tournent lentement au bout de bras de cuivre. La plus grosse est au centre, les
+          Au-dessus de la coque, trois sphères tournent lentement au bout de bras de cuivre. La plus grosse est au centre, les
             deux autres lui tournent autour, et leur ombre passe sur vos visages. La seule lumière de la salle vient d’un berceau
             de métal, contre le mur du fond, où un cristal bleu pas plus gros qu’un pouce s’allume et s’éteint. Vous reconnaissez
             le rythme. Ce sont les trois notes que vous entendez depuis le bord du puits.
@@ -592,10 +589,7 @@ export default function Page() {
           pièges seront morts, et on ne pourra plus s’en servir contre les mercenaires.
         </p>
         <p>
-          Les personnages peuvent alors dormir sur place, si l’Avance est encore d’au moins 1. Les mercenaires n’arriveront que le
-          lendemain matin. Cela compte comme une nuit sûre et coûte 1 point d’Avance, ce qui laisse au Thalmor le temps d’envoyer
-          plus de monde si ce point fait passer le groupe sous un seuil. À 0 ou moins, les ennemis sont déjà en haut et le groupe
-          n’a pas le temps de dormir.
+          Les personnages peuvent alors dormir sur place, si l’Avance est encore d’au moins 1. Cela compte comme une nuit sûre et coûte 1 point d’Avance. Les mercenaires arrivent quand même en fin de journée. Comme ils n’osent pas descendre, ils campent dans le goulet, le passage étroit par où l’on quitte le plateau, et ils attendent le groupe au matin. Si le point dépensé fait passer l’Avance de 2 à 1, ou de 1 à 0, un homme de plus les a rejoints pendant la nuit. À 0 ou moins, des éclaireurs guettent déjà en haut, et le groupe n’a pas le temps de dormir.
         </p>
 
         <BookHeading>Une course sur la passerelle</BookHeading>
@@ -694,10 +688,10 @@ export default function Page() {
         <p>
           Le groupe a fini d’explorer et il se retrouve au carrefour, d’où partent tous les chemins de sortie. C’est le moment
           d’aller chercher le berger survivant, si on l’avait laissé sous son établi. Les joueurs doivent ensuite décider par où
-          ils quittent la ruine. Leur choix compte beaucoup, parce que les mercenaires du Thalmor surveillent maintenant le chemin qui part du puits, à l’ouest du plateau. Ils sont arrivés pendant l’exploration, ou bien ils guettaient déjà le groupe à sa descente si l’Avance était à 0 ou moins.
+          ils quittent la ruine. Leur choix compte beaucoup, parce que les mercenaires du Thalmor surveillent maintenant le chemin qui part du puits, à l’ouest du plateau. Ils sont arrivés pendant l’exploration, ou bien ils guettaient déjà le groupe à sa descente si l’Avance était à 0 ou moins. Relisez l’Avance maintenant, car c’est sa valeur à la sortie qui donne leur nombre.
         </p>
         <p>
-          La première sortie est le puits, celle qu’ils connaissent. En revenant au Seuil, ils regardent la corde bleue. Si Yara, leur guide, faisait le guet, elle l’a coupée à cause des mercenaires, et la corde est par terre. Elle s’est ensuite cachée dans les éboulis, sauf si l’Avance était à 0 ou moins, car ils étaient trop près et l’ont capturée. Si elle n’avait pas été
+          La première sortie est le puits, celle qu’ils connaissent. En revenant au Seuil, ils regardent la corde bleue. Si Yara, leur guide, faisait le guet, elle l’a coupée à cause des mercenaires, et la corde est par terre. Elle s’est ensuite cachée dans les éboulis, sauf si l’Avance était à 0 ou moins quand le groupe est arrivé au puits, car ils étaient trop près et l’ont capturée. Si elle n’avait pas été
           payée, la corde pend toujours, et cela ne prouve rien. Rappelez aux joueurs ce qu’ils avaient convenu avec elle.
         </p>
         <p>
@@ -712,20 +706,21 @@ export default function Page() {
 
         <BookHeading>Le berger au bord du plateau</BookHeading>
         <p>
-          Avant les mercenaires, quelqu’un d’autre attend le groupe. Le texte qui suit décrit la sortie à l’air libre, donc ne le lisez pas à ceux qui restent sous terre. Si la ruine est éteinte, dites que le fredonnement s’est tu. C’est l’un des gens du col voisin, le village d’où
-          venaient les trois guides. Si les personnages ont escorté la caravane de Ra’zzir au scénario 5, ils connaissent ces
+          Avant les mercenaires, quelqu’un d’autre attend le groupe. Sautez cette rencontre si un berger a été tué au col, au scénario 5, par la faute des personnages. Dans ce cas, personne ne vient les prévenir, les gens du col leur sont hostiles, et il faut emmener le survivant, puisque les siens ne sauront pas qu’il est resté en bas.
+        </p>
+        <p>
+          Le texte qui suit décrit la sortie à l’air libre, donc ne le lisez pas à ceux qui restent sous terre. Si la ruine est éteinte, dites que le fredonnement s’est tu. L’homme qui les attend est l’un des gens du col voisin, le village d’où venaient les trois guides. Si les personnages ont escorté la caravane de Ra’zzir au scénario 5, ils connaissent ces
           bergers : ce sont eux qui bloquaient la route pour savoir ce qu’étaient devenus leurs hommes. Celui-ci en a eu assez
-          d’attendre. Il a grimpé par une paroi que lui seul connaît et il s’est couché derrière un rocher, sans que les
-          mercenaires le voient.
+          d’attendre. Il a grimpé par une paroi que lui seul connaît et il s’est couché derrière un rocher. Les mercenaires l’ont aperçu de loin, mais ils l’ont pris pour un simple curieux et l’ont laissé tranquille.
         </p>
         <ALire>
           <p>
-            L’air froid vous prend au visage et vos yeux se mettent à pleurer. Après toutes ces heures sous la terre, le ciel
+          L’air froid vous prend au visage et vos yeux se mettent à pleurer. Après toutes ces heures sous la terre, le ciel
             vous paraît trop grand. Il n’y a personne en vue. Le vent fait rouler des cailloux sur la pierre grise, et derrière
             vous, on n’entend presque plus le fredonnement de la ruine.
           </p>
           <p>
-            Un caillou tombe tout près de vous. Un homme est couché derrière un rocher et vous fait signe de vous baisser. Il a un
+          Un caillou tombe tout près de vous. Un homme est couché derrière un rocher et vous fait signe de vous baisser. Il a un
             bonnet de laine et le visage brûlé par le vent. Il compte vos silhouettes, puis il les recompte. Il attend encore un
             peu, au cas où quelqu’un sortirait derrière vous.
           </p>
@@ -781,7 +776,7 @@ export default function Page() {
         <p>
           Si le survivant n’est pas là, le berger au bonnet peut poser la question à sa place : « C’est pour ce bout de métal que
           mon frère est mort ? Qu’est-ce qu’il y a dessus ? » Laissez alors les joueurs lui expliquer ce qu’ils ont compris, et
-          complétez s’ils oublient quelque chose. Si le berger est parti fâché, dites-leur vous-même les trois phrases du
+          complétez s’ils oublient quelque chose. Si le berger est parti fâché ou s’il n’est pas venu, dites-leur vous-même les trois phrases du
           paragraphe suivant.
         </p>
         <p>
@@ -842,7 +837,7 @@ export default function Page() {
             },
             {
               fait: 'Yara a été payée pour faire le guet.',
-              change: 'Sa corde coupée prévient le groupe. Elle se cache ensuite près des éboulis, sauf si l’Avance était à 0 ou moins, car les mercenaires sont alors trop près et la capturent.',
+              change: 'Sa corde coupée prévient le groupe. Elle se cache ensuite près des éboulis, sauf si l’Avance était à 0 ou moins à l’arrivée au puits, car les mercenaires sont alors trop près et la capturent.',
               quand: 'Scénario 7'
             },
             {
@@ -856,8 +851,8 @@ export default function Page() {
               quand: 'Scénario 7'
             },
             {
-              fait: 'Le groupe a menti au berger ou a refusé de répondre.',
-              change: 'Il reste sur les hauteurs et fera rouler des pierres sur eux s’ils s’enfuient par la pente d’éboulis.',
+              fait: 'Le groupe a menti au berger, a refusé de répondre, ou a causé la mort d’un des siens au col.',
+              change: 'Les gens du col sont en colère. Du haut de la montagne, ils feront rouler des pierres sur les personnages s’ils s’enfuient par la pente d’éboulis.',
               quand: 'Scénario 7'
             },
             {

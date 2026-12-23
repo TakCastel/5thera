@@ -19,7 +19,7 @@ export default function Page() {
           Les personnages viennent de se poser sur Masser, la plus grande des deux lunes, à bord de l’Espoir de Cyrodiil, leur vieux navire volant dwemer. Ils y cherchent le Pylône d’Aetherius, une machine très ancienne qui commande les lunes. Elle seule peut arrêter le Numidium, le colosse de métal que le Thalmor, le parti qui gouverne les Hauts-Elfes, a lancé contre l’Empire. Le temps presse, parce que ce colosse s’immobilise chaque fois qu’on voit Masser dans le ciel de Nirn, et que la nuit de demain sera celle de la nouvelle lune. On ne verra alors plus Masser du tout, et il marchera sans s’arrêter.
         </p>
         <p>
-          Le Pylône se trouve sous un observatoire enterré au bord d’un cratère. Le groupe doit en découvrir la porte, traverser les salles abandonnées et ouvrir le puits qui descend jusqu’à la machine. En chemin, il peut rencontrer Jazhira, le fantôme de la dernière habitante des lieux. C’est elle qui sait ce que le Pylône demande à celui qui s’en sert. Pendant ce temps, l’archimage Vaelion Sul, le grand adversaire de la campagne, vole vers la lune derrière les personnages.
+          Le Pylône se trouve sous un observatoire enterré au pied de la crête d’un cratère. Le groupe doit en découvrir la porte, traverser les salles abandonnées et ouvrir le puits qui descend jusqu’à la machine. En chemin, il peut rencontrer Jazhira, le fantôme de la dernière habitante des lieux. C’est elle qui sait ce que le Pylône demande à celui qui s’en sert. Pendant ce temps, l’archimage Vaelion Sul, le grand adversaire de la campagne, vole vers la lune derrière les personnages.
         </p>
         <p>
           Il n’y a pas d’air sur Masser, et le groupe respire grâce à une lanterne magique qui s’épuise. Chaque salle explorée lui apprend quelque chose et lui coûte un peu de cet air. À la fin vient le vrai choix du scénario : descendre tout de suite dans le puits, fatigué mais en avance sur l’ennemi, ou se reposer et laisser Vaelion le rattraper.
@@ -31,13 +31,13 @@ export default function Page() {
           Il y a des milliers d’années, des mages dont on a perdu le nom ont creusé cet observatoire et dressé le Pylône au fond d’un puits. Puis ils sont partis. Bien plus tard, une expédition venue de Nirn a retrouvé l’endroit et s’y est installée. Elle réunissait des Mananautes, les explorateurs que l’Empire envoyait autrefois dans le ciel, et des Khajiits, le peuple félin pour qui les lunes sont sacrées. Ils étaient une quarantaine, avec leurs enfants. Les premières années, leur navire faisait l’aller et retour, et c’est ainsi que quelques carnets sont arrivés sur Nirn. L’érudit du groupe, Irius Quill, les a lus, et c’est grâce à eux qu’il a su où chercher.
         </p>
         <p>
-          Ces gens respiraient grâce au Pylône. Quand la machine est éveillée, elle remplit d’air le puits et toutes les salles. Il suffit pour l’éveiller d’une petite pierre bleue, un morceau d’éthérium comme celui que le groupe apporte aujourd’hui. Mais au bout de quelques heures, la machine se rendort, à moins que quelqu’un ne reste assis dans le siège de pierre placé à son pied. Les membres de l’expédition s’y relayaient donc chaque soir. Entre deux personnes, la machine s’arrêtait un instant, et ils la réveillaient avec leur pierre.
+          Ces gens respiraient grâce au Pylône. Quand la machine est éveillée, elle remplit d’air le puits et toutes les salles. Pour l’éveiller, on pose dans son encoche une petite pierre bleue, un morceau d’éthérium comme celui que le groupe apporte aujourd’hui. Cette pierre lui donne une nuit de force. Ensuite, la machine se rendort, à moins que quelqu’un ne soit assis dans le siège de pierre placé à son pied. Les membres de l’expédition s’y relayaient donc chaque soir, et la pierre tenait la machine éveillée pendant que l’un se levait et que l’autre s’installait.
         </p>
         <p>
-          Un jour, la nourriture a manqué. La serre pouvait nourrir vingt personnes et ils étaient quarante. Le capitaine, Dravi, a décidé d’emmener la moitié des gens sur Nirn et d’en rapporter du grain avant deux mois. Le navire était à bout de forces, si bien qu’il a pris la pierre bleue pour le faire voler. Il fallait donc que quelqu’un reste assis dans le siège jusqu’à son retour, sans se lever une seule fois, puisqu’on n’aurait plus rien pour réveiller la machine. La pilote de l’expédition, une Khajiite nommée Jazhira, a accepté. Le navire est parti sans elle et il n’est jamais revenu. Elle est restée assise jusqu’à la fin de sa vie, et les compagnons restés avec elle sur Masser ont vieilli et sont morts avant elle. Le soir de sa mort, le siège s’est retrouvé vide, le Pylône s’est arrêté et l’observatoire n’a plus eu d’air. C’est dans cet état que le groupe va le trouver.
+          Un jour, la nourriture a manqué. La serre pouvait nourrir vingt personnes et ils étaient quarante. Le capitaine, Dravi, a décidé d’emmener la moitié des gens sur Nirn et d’en rapporter du grain avant deux mois. Le navire était à bout de forces, si bien qu’il a pris la pierre bleue pour le faire voler. Il fallait donc que quelqu’un reste assis dans le siège jusqu’à son retour. On peut y somnoler, mais on ne pouvait plus en descendre une seule fois, puisqu’il n’y avait plus de pierre pour tenir la machine éveillée pendant un échange. La pilote de l’expédition, une Khajiite nommée Jazhira, a accepté. Le navire est parti sans elle et il n’est jamais revenu. Elle est restée assise jusqu’à la fin de sa vie, et les compagnons restés avec elle sur Masser ont vieilli et sont morts avant elle. Le soir de sa mort, le siège s’est retrouvé vide, le Pylône s’est arrêté et l’observatoire n’a plus eu d’air. C’est dans cet état que le groupe va le trouver.
         </p>
         <p>
-          Son fantôme attend toujours, dans l’ancien dortoir. Elle ne sait pas bien qu’elle est morte. Elle se demande surtout si le navire est arrivé, parce que c’était à elle de le conduire.
+          Son fantôme attend toujours, dans l’ancien dortoir. Il a l’âge qu’elle avait le jour où elle s’est assise. Elle ne sait pas bien qu’elle est morte, et elle se demande surtout si le navire est arrivé, parce que c’était à elle de le conduire. Elle peut encore tenir les objets de cette maison où elle a passé sa vie, comme son aiguille ou un hamac, tant qu’elle n’y pense pas. Dès qu’elle fait attention à ses mains, elles passent au travers.
         </p>
 
         <BookHeading>Un navire doré dans le ciel</BookHeading>
@@ -50,7 +50,7 @@ export default function Page() {
 
         <BookHeading>De la plaine de cendre au puits</BookHeading>
         <p>
-          Le vaisseau est posé au sud, dans une plaine de cendre, parce que le bord du cratère s’effrite et n’aurait pas supporté son poids. En marchant vers le nord, on atteint une longue crête de roche, le rebord du cratère. De l’autre côté de la crête, le sol tombe à pic vers l’intérieur du cratère. De ce côté-ci, au pied de la roche et sous la cendre, se cache la porte de l’observatoire. Un couloir en pente, coupé de trois fosses, descend ensuite vers le nord jusqu’à une grande salle ronde sous une coupole.
+          Le vaisseau est posé au sud, dans une plaine de cendre, parce que le bord du cratère s’effrite et n’aurait pas supporté son poids. En marchant vers le nord, on atteint une longue crête de roche, le rebord du cratère. De l’autre côté de la crête, le sol tombe à pic vers l’intérieur du cratère. De ce côté-ci, au pied de la roche et sous la cendre, se cache la porte de l’observatoire. Un couloir en pente, coupé de trois fosses, descend ensuite vers le nord, sous le cratère, jusqu’à une grande salle ronde coiffée d’une coupole.
         </p>
         <p>
           Cette salle ronde est l’observatoire, et tout part de là. Une porte basse, à l’ouest, donne sur le dortoir où attend Jazhira. Une arche, à l’est, mène à la serre. Au centre, sous un grand instrument, quelques marches descendent à une porte de pierre ronde. Elle ferme le puits, et le Pylône est au fond. Il n’y a pas d’autre chemin pour l’atteindre.
@@ -85,7 +85,7 @@ export default function Page() {
             Il n’y a pas d’air dehors, ni dans l’observatoire tant que la porte du puits est fermée. Le groupe emporte donc une lanterne taillée dans une chute du verre de garde, le verre enchanté qui protège déjà le pont du navire. Elle entretient une bulle d’air de dix pas autour de celui qui la porte. Demandez qui la tient.
           </p>
           <p>
-            Dessinez 6 crans pour mesurer sa réserve. Dessinez-en 5 si le vaisseau s’est posé loin du cratère au scénario 12, à cause des calculs d’Irius ou d’une erreur à la barre. Effacez un cran à la fin de chaque scène, et il y en a cinq possibles : la marche dehors, la porte avec son couloir, la salle de la coupole, le dortoir et la serre. Les autres dépenses sont indiquées dans le texte. Annoncez-les toujours avant que les joueurs décident.
+            Dessinez 6 crans pour mesurer sa réserve. Dessinez-en 5 si le vaisseau s’est posé loin du cratère au scénario 12, à cause des calculs d’Irius ou d’une erreur à la barre. Retirez encore un cran si le groupe n’a rapporté aucune plaque de verre du Marais noir, au scénario 11. Calara a dû fondre les vitres de sa serre pour les remplacer, et ce mauvais verre retient moins bien l’air. Effacez ensuite un cran à la fin de chaque scène, et il y en a cinq possibles : la marche dehors, la porte avec son couloir, la salle de la coupole, le dortoir et la serre. Les autres dépenses sont indiquées dans le texte. Annoncez-les toujours avant que les joueurs décident.
           </p>
           <p>
             Quand il ne reste plus de cran, chacun perd 1d6 de Santé à la fin de chaque scène, faute d’air. Si tout le groupe s’effondre, l’équipage inquiet descend le chercher avec une lanterne de secours. Chacun se réveille à bord avec une Blessure, et l’on considère que le groupe a dormi au vaisseau : il a retrouvé sa Santé et sa Magie, la lanterne est pleine, mais Vaelion a profité de ces heures pour se rapprocher.
@@ -123,7 +123,7 @@ export default function Page() {
 
         <BookHeading>Vedran au-dessus du vide</BookHeading>
         <p>
-          Les empreintes mènent jusqu’à la crête qui borde le cratère. Le groupe la longe pour trouver l’entrée de l’observatoire, et c’est là que Vedran, l’envoyé des Elfes noirs, manque un appui. S’il n’est pas là, prenez Helvion, l’artificier. Si aucun des deux n’est venu, prenez Corvus, le plus jeune des mages du Synode. Il devait garder le cœur du navire avec Irius, mais il a supplié qu’on le laisse venir porter les cordes.
+          Les empreintes mènent jusqu’à la crête qui borde le cratère, puis elles se perdent dans les éboulis. Le groupe monte sur la crête pour chercher d’en haut l’entrée de l’observatoire, et c’est là que Vedran, l’envoyé des Elfes noirs, manque un appui. S’il n’est pas là, prenez Helvion, l’artificier. Si aucun des deux n’est venu, prenez Corvus, le plus jeune des mages du Synode. Il devait garder le cœur du navire avec Irius, mais il a supplié qu’on le laisse venir porter les cordes.
         </p>
         <p>
           Vedran marche depuis le vaisseau avec beaucoup de dignité, et il a horreur d’être ridicule. Quand un compagnon lui tend la main pour le retenir, il la repousse. « Je vous remercie, je sais encore… » Sur Nirn, ce geste n’aurait eu aucune conséquence. Ici, il pèse si peu que la poussée suffit à le décoller du sol. Il part en arrière par-dessus la crête et dérive au-dessus du cratère, où il n’y a rien à quoi se retenir. Il met une seconde ou deux à le comprendre. On retombe toujours sur Masser, mais si lentement, et le cratère est si large, qu’il manquera d’air bien avant de toucher le fond. Dans quelques instants, il sera sorti de la bulle de la lanterne et trop loin pour qu’on le rejoigne.
@@ -141,7 +141,7 @@ export default function Page() {
 
       <BookSection title="La porte aux deux lunes">
         <p>
-          D’après les carnets de l’expédition, qu’Irius a lus sur Nirn, l’entrée de l’observatoire se trouve au pied de la crête. Le groupe la cherche avec le test « Repérer l’entrée au pied de la crête », et il la trouve dans tous les cas. S’il rate, il tourne en rond et perd un cran d’air avant d’y arriver. Il découvre alors une ligne droite dans le sol, sur laquelle la cendre ne se dépose pas. C’est le haut d’une porte enfouie. Un dessin des deux lunes y est gravé. Il y a deux façons de l’ouvrir, et les joueurs doivent savoir ce que chacune leur coûtera.
+          D’après les carnets de l’expédition, qu’Irius a lus sur Nirn, l’entrée de l’observatoire se trouve au pied de la crête, du côté de la plaine. Le groupe redescend donc et la cherche avec le test « Repérer l’entrée au pied de la crête », et il la trouve dans tous les cas. S’il rate, il tourne en rond et perd un cran d’air avant d’y arriver. Il découvre alors une ligne droite dans le sol, sur laquelle la cendre ne se dépose pas. C’est le haut d’une porte enfouie. Un dessin des deux lunes y est gravé. Il y a deux façons de l’ouvrir, et les joueurs doivent savoir ce que chacune leur coûtera.
         </p>
 
         <BookHeading>Une lueur visible depuis le ciel</BookHeading>
@@ -194,10 +194,10 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Le point de laiton est le Numidium. Les joueurs voient ici, pour la première fois d’en haut, ce qu’il fait au monde : partout où il passe, plusieurs versions de l’histoire se mélangent. La lumière dorée est le navire de Vaelion. Si le groupe a capturé au scénario 11 Lucan Meroval, le saboteur du chantier, il a déjà entendu parler de ce vaisseau. Dans le cas contraire, Calara ou un autre allié reconnaît la forme d’un Oiseau du soleil, un navire des anciens Elfes, et se souvient que seul l’archimage du Thalmor aurait pu en ranimer un. Avec les graduations de l’instrument, on calcule qu’il arrivera dans une dizaine d’heures. Les joueurs doivent comprendre ce que cela implique : ils ont le temps d’ouvrir le puits, puis de se reposer ou de prendre de l’avance devant la machine, mais ils ne pourront pas faire les deux.
+          Le point de laiton est le Numidium. Les joueurs voient ici, pour la première fois d’en haut, ce qu’il fait au monde : partout où il passe, plusieurs versions de l’histoire se mélangent. La lumière dorée est le navire de Vaelion. Si le groupe a pris Lucan Meroval, le saboteur du chantier, ou ses papiers, au scénario 11, il a déjà entendu parler de ce vaisseau. Dans le cas contraire, Calara ou un autre allié reconnaît la forme d’un Oiseau du soleil, un navire des anciens Elfes, et se souvient que seul l’archimage du Thalmor aurait pu en ranimer un. Avec les graduations de l’instrument, on calcule qu’il arrivera dans une dizaine d’heures. Les joueurs doivent comprendre ce que cela implique : ils ont le temps d’ouvrir le puits, puis de se reposer ou de prendre de l’avance devant la machine, mais ils ne pourront pas faire les deux.
         </p>
         <p>
-          Des inscriptions courent autour du socle, et l’on y reconnaît les mots « ancre », « treillis » et « porter ». La carte du ciel rapportée au scénario 11 permet de les comprendre. Dites clairement aux joueurs ce qu’elles signifient. L’ancre dont parle le texte, ce sont les deux lunes. Elles obligent le monde à n’avoir qu’une seule histoire, un peu comme une corde retient un bateau au quai. Le Numidium secoue ce bateau, et c’est pour cela que les histoires se mélangent sur son passage. Le Pylône, qui commande les lunes, permet de tendre la corde, donc d’immobiliser le colosse.
+          Des inscriptions courent autour du socle, et l’on y reconnaît les mots « ancre », « treillis » et « porter ». La carte du ciel rapportée au scénario 11 permet de les comprendre. Dites clairement aux joueurs ce qu’elles signifient. L’ancre dont parle le texte, ce sont les deux lunes. Elles obligent le monde à n’avoir qu’une seule histoire, un peu comme une corde retient un bateau au quai. Le Numidium secoue ce bateau, et les histoires se mélangent sur son passage. Lui-même n’existe que là où elles se mélangent. Quand on voit Masser, elle n’en laisse plus qu’une et il s’arrête. Le Pylône, qui commande les lunes, permet de tendre la corde encore plus fort, donc d’immobiliser le colosse.
         </p>
         <p>
           Le groupe peut décider de ne pas toucher à l’instrument. Il ne risque pas d’être ébloui, mais il ne verra pas cette image et il ne saura pas dans combien de temps Vaelion arrive. Il n’aura pas non plus le bonus de +2 que la réussite du test donne au scénario 14, quand il faudra accorder le fragment au Pylône.
@@ -262,25 +262,25 @@ export default function Page() {
           Quelle que soit la réponse du groupe, Jazhira explique ce qu’elle faisait en bas du puits, au pied du Pylône. Elle a senti le fragment d’éthérium dans leurs affaires, elle comprend qu’ils veulent réveiller la machine et elle tient à ce qu’ils sachent à quoi ils s’engagent. Elle appelle le Pylône « le pilier », comme toute l’expédition.
         </p>
         <p>
-          « Pour réveiller le pilier, il faut une pierre comme la vôtre, commence-t-elle. À plusieurs, on y arrive. Il donne de l’air dans toutes les chambres, il tient les lunes bien droites, et au bout de quelques heures il se rendort. Si vous voulez qu’il reste réveillé, il faut que quelqu’un s’assoie dans le siège, juste à côté. »
+          « Pour réveiller le pilier, il faut une pierre comme la vôtre, commence-t-elle. À plusieurs, on y arrive. Il donne de l’air dans toutes les chambres et il tient les lunes bien droites. Mais la pierre lui donne de la force pour une nuit, et après il se rendort. Si vous voulez qu’il reste réveillé, il faut que quelqu’un s’assoie dans le siège, juste à côté. »
         </p>
         <p>« Et si cette personne se lève ? » demandera sans doute un joueur.</p>
         <p>
-          « Il s’endort. Au début, ce n’était pas grave. On changeait de place tous les soirs, et on le réveillait avec la pierre. Mais Dravi avait besoin de la pierre pour le navire. Après son départ, si le pilier s’arrêtait, il n’y avait plus d’air ici, et il restait des enfants dans ces hamacs. Il fallait donc quelqu’un qui ne se lève pas du tout, jusqu’à ce que Dravi revienne. Les enfants de Jazhira étaient grands, ils avaient leur vie sur Nirn. Alors elle a dit qu’elle voulait bien. Deux mois, ce n’est pas si long. »
+          « Il s’endort. Au début, ce n’était pas grave. On changeait de place tous les soirs, et la pierre le gardait réveillé pendant qu’on changeait. Mais Dravi avait besoin de la pierre pour le navire. Après son départ, si le pilier s’arrêtait, il n’y avait plus d’air ici, et il restait des enfants dans ces hamacs. Il fallait donc quelqu’un qui ne se lève pas du tout, jusqu’à ce que Dravi revienne. On peut fermer l’œil, là-dedans, mais on ne peut pas descendre. Les enfants de Jazhira étaient grands, ils avaient leur vie sur Nirn. Alors elle a dit qu’elle voulait bien. Deux mois, ce n’est pas si long. »
         </p>
         <p>Si l’un des personnages lui demande si elle est restée seule, elle secoue la tête.</p>
         <p>
-          « Oh, non. Pas au début. Les autres descendaient tous les soirs lui raconter la journée, qui s’était fâché avec qui. Le pilier vous nourrit, vous savez, on n’a jamais faim. Et puis les enfants ont grandi, les autres ont vieilli, et ils ont été moins nombreux à descendre. Le dernier était très vieux. Il fallait tout lui répéter. Après lui, Jazhira a chanté, pour ne pas s’endormir. »
+          « Oh, non. Pas au début. Les autres descendaient tous les soirs lui raconter la journée, qui s’était fâché avec qui. Le pilier vous nourrit, vous savez, on n’a jamais faim. Et puis les enfants ont grandi, les autres ont vieilli, et ils ont été moins nombreux à descendre. Le dernier était très vieux. Il fallait tout lui répéter. Après lui, Jazhira a chanté, pour ne pas être toute seule. »
         </p>
         <p>
           Si elle sait maintenant qu’elle est morte, elle termine ainsi : « Un soir, elle est morte dans le siège, et le pilier s’est arrêté. Elle a voulu le remettre en marche. Mais elle n’a plus de pierre, et ses mains passent au travers. »
         </p>
         <p>
-          Si on lui a menti et qu’elle y a cru, elle le raconte autrement : « Un soir, elle s’est endormie, et le pilier s’est arrêté. Depuis, elle n’arrive plus à le remettre en marche. Elle doit être fatiguée. » Les joueurs comprendront à sa place.
+          Si on lui a menti et qu’elle y a cru, elle le raconte autrement : « Un soir, elle s’est endormie, et le pilier s’est arrêté. D’habitude, il ne s’arrête pas quand on dort. Depuis, elle n’arrive plus à le remettre en marche, ses mains glissent dessus. Elle doit être fatiguée. » Les joueurs comprendront à sa place.
         </p>
         <RuleBox title="Le prix du siège de pierre" label="À ne pas manquer">
           <p>
-            Vérifiez que toute la table a compris, et redites-le avec vos propres mots s’il le faut. Avec le fragment, le groupe peut éveiller le Pylône pour quelques heures sans rien payer, et figer le colosse pendant ce temps. Pour que l’effet dure, quelqu’un devra s’asseoir dans le siège et y passer sa vie, ici, sur Masser. S’il se lève, la machine s’arrête et le Numidium se remet en marche.
+            Vérifiez que toute la table a compris, et redites-le avec vos propres mots s’il le faut. Le fragment donne au Pylône une nuit de force. Le groupe peut donc l’éveiller cette nuit et figer le colosse sans rien payer. Pour que l’effet dure, quelqu’un devra s’asseoir dans le siège et y passer sa vie, ici, sur Masser. S’il se lève, la machine s’arrête et le Numidium se remet en marche.
           </p>
           <p>
             Les joueurs demanderont peut-être s’ils pourraient se relayer. C’est possible en théorie, mais il faudrait que d’autres personnes vivent ici, ou refassent un jour ce voyage pour prendre la place. Jazhira y croyait elle aussi. Le scénario 15 reviendra sur cette idée.
@@ -325,7 +325,7 @@ export default function Page() {
           On peut aussi la forcer au pied-de-biche, sans test et sans perdre d’air. Les anneaux se brisent, et là encore, on ne pourra plus la fermer devant l’ennemi, ce qui fait perdre le tour qu’elle aurait donné.
         </p>
         <p>
-          Si le groupe a capturé Lucan Meroval, le saboteur du chantier, au scénario 11, il sait depuis longtemps que Vaelion doit venir et il a eu le temps de s’y préparer. Demandez à un joueur comment ses compagnons préparent une barricade de pierres en haut du puits. Elle retardera Vaelion et leur donnera un tour de plus au scénario 14.
+          Le groupe peut aussi dresser une barricade derrière lui, mais seulement s’il a pris Lucan Meroval, le saboteur du chantier, au scénario 11. Les aveux de cet homme ou ses papiers annonçaient que Vaelion viendrait se servir de la machine, et les personnages ont donc emporté des câbles pour lui barrer la route. Demandez à un joueur comment ils les tendent et y entassent des pierres, en haut du puits. Cette barricade retardera Vaelion et leur donnera un tour de plus au scénario 14.
         </p>
       </BookSection>
 
@@ -420,7 +420,7 @@ export default function Page() {
 
         <BookHeading>Descendre sans attendre</BookHeading>
         <p>
-          Les personnages gardent leurs blessures et la Magie qu’il leur reste. En échange, ils conservent toute leur avance sur Vaelion. Au scénario 14, cette avance se compte en tours, c’est-à-dire en occasions d’agir pour chaque personnage. Ils auront un tour de plus pour travailler sur le Pylône avant que l’archimage n’entre dans la salle.
+          Les personnages gardent leurs blessures et la Magie qu’il leur reste. En échange, ils conservent toute leur avance sur Vaelion. Au scénario 14, cette avance se compte en tours, c’est-à-dire en occasions d’agir pour chaque personnage. Ils auront un tour de plus pour travailler sur le Pylône avant que l’archimage n’entre dans la salle. Ce tour s’ajoute à celui de la porte refermée et à celui de la barricade, s’ils les ont gagnés.
         </p>
 
         <BookHeading>Une dernière nuit de sommeil</BookHeading>
@@ -445,7 +445,7 @@ export default function Page() {
         <Bilan
           lignes={[
             {
-              fait: 'Le groupe a ouvert la porte du cratère avec la lumière du fragment.',
+              fait: 'Le groupe a ouvert la porte aux deux lunes avec la lumière du fragment.',
               change: 'Vaelion Sul l’a vue depuis son navire et sait où se poser. Ses gardes et lui agiront avant tout le monde au premier tour du combat.',
               quand: 'Scénario 14'
             },
@@ -495,8 +495,8 @@ export default function Page() {
               quand: 'Scénario 14'
             },
             {
-              fait: 'Le groupe avait capturé Lucan Meroval au scénario 11 et a dressé une barricade en haut du puits.',
-              change: 'Elle retarde Vaelion et donne au groupe un tour de plus devant la machine.',
+              fait: 'Le groupe avait pris Lucan Meroval au scénario 11 et a dressé une barricade en haut du puits.',
+              change: 'Vaelion doit la dégager avant de descendre. Elle donne au groupe un tour de plus devant la machine.',
               quand: 'Scénario 14'
             },
             {

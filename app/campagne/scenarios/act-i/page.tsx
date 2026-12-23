@@ -97,7 +97,7 @@ export default function Page() {
         </p>
         <BookHeading>Le sort d’Ammar al-Rihad</BookHeading>
         <p>
-          Ammar peut finir l’acte libre ou prisonnier de Larethil. S’il est libre, c’est lui qui explique le dossier et donne les deux noms au village, puis il part se cacher chez des caravaniers. S’il a été emmené, S’rifa ou Riven donnent ces noms à sa place. Dans les deux cas, le groupe reçoit la moitié d’un bâtonnet d’os. Son contact en ville possède l’autre moitié, et il saura ainsi qu’on vient de la part d’Ammar.
+          Ammar peut finir l’acte libre ou prisonnier de Larethil. Il ne meurt que si le groupe le délivre puis l’abandonne dans la cour du fort au moment où tout s’écroule. S’il est libre, c’est lui qui explique le dossier et donne les deux noms au village, puis il part se cacher chez des caravaniers. S’il n’est pas là, S’rifa ou Riven donnent ces noms à sa place. Dans tous les cas, le groupe reçoit la moitié d’un bâtonnet d’os. Son contact en ville possède l’autre moitié, et il saura ainsi qu’on vient de la part d’Ammar.
         </p>
         <BookHeading>Des portraits plus ou moins ressemblants</BookHeading>
         <p>
@@ -112,7 +112,7 @@ export default function Page() {
       <BookSection title="Avant la première séance">
         <RuleBox title="Avec des personnages débutants" label="Conseil">
           <p>
-            La difficulté d’un test s’écrit DD. C’est le total à atteindre avec un dé à vingt faces, auquel on ajoute la compétence du personnage. Dans cet acte, les DD vont de 8 à 13, avec un seul test à 15, quand on essaie d’arracher Ammar à ses gardiens dans la cour du fort. Un combat contre deux ou trois gardes se passe bien. Face à Larethil et à toute son escorte, en revanche, le groupe n’a aucune chance, et il vaut mieux que les joueurs le comprennent avant d’attaquer. Dites-le franchement si nécessaire.
+            La difficulté d’un test s’écrit DD. C’est le total à atteindre avec un dé à vingt faces, auquel on ajoute la compétence du personnage. Dans cet acte, les DD vont de 9 à 13, avec un seul test à 15, quand on essaie d’arracher Ammar à ses gardiens dans la cour du fort. Un combat contre deux ou trois gardes se passe bien. Face à Larethil et à toute son escorte, en revanche, le groupe n’a aucune chance, et il vaut mieux que les joueurs le comprennent avant d’attaquer. Dites-le franchement si nécessaire.
           </p>
           <p>
             Quand un test échoue, faites quand même avancer l’histoire. Chaque scénario de l’acte a un compteur qui mesure le temps ou l’avance qu’il reste au groupe, et un échec peut simplement en coûter une part. Vous pouvez aussi faire arriver quelqu’un. Une porte qui reste fermée arrête la partie, alors qu’un garde attiré par le bruit la relance.

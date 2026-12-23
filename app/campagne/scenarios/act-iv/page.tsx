@@ -43,7 +43,7 @@ export default function Page() {
           Au début de la campagne, les personnages étaient enfermés au sous-sol d’un fort impérial et tout le monde les avait oubliés. Ils ont maintenant traversé le Vide, l’espace noir qui entoure leur monde, à bord d’un vieux navire dwemer remis en état, l’Espoir de Cyrodiil. Le vaisseau est abîmé, l’équipage est fatigué, et il manque peut-être quelqu’un à bord.
         </p>
         <p>
-          Ils ont fait ce voyage parce que le Numidium ne craint aucune arme. Il mélange les différentes versions du monde partout où il passe, et il s’arrête seulement quand on voit Masser dans le ciel. Demain, ce sera la nouvelle lune. On ne verra plus Masser, et rien ne retiendra le colosse pendant plusieurs jours. Le Pylône commande les deux lunes, et ce sont elles qui obligent le monde à garder une seule histoire. En le réveillant, on peut donc immobiliser le géant depuis là-haut.
+          Ils ont fait ce voyage parce que le Numidium ne craint aucune arme. Il mélange les différentes versions du monde partout où il passe, et il s’arrête seulement quand on voit Masser dans le ciel. Demain, ce sera la nouvelle lune. On ne verra plus Masser, et rien ne retiendra le colosse pendant plusieurs jours. Ce sont en effet les deux lunes qui obligent le monde à garder une seule histoire, et le colosse n’existe que là où plusieurs histoires se mélangent. Le Pylône commande les lunes. En le réveillant, on peut donc immobiliser le géant depuis là-haut.
         </p>
         <p>
           Pour le réveiller, il faut le fragment d’éthérium, le petit cristal bleu trouvé à l’acte II dans l’Airain creux. Les personnages l’ont emporté avec eux. Vaelion le sait, et c’est pour cela qu’il les suit.
@@ -61,10 +61,10 @@ export default function Page() {
       <BookSection title="Un jour et une nuit sur Masser">
         <TitreScenario id="act-iv/ash-under-a-blue-world" />
         <p>
-          Ce scénario est une exploration. Il n’y a pas d’air sur Masser et l’on y pèse très peu. Les personnages apprennent à marcher en faisant de grands bonds et surveillent la lanterne magique qui leur permet de respirer. Sous le bord d’un cratère, ils découvrent un observatoire enfoui que les anciens textes appellent le Bastion des étoiles. Des mages l’ont bâti il y a des milliers d’années. Bien plus tard, une expédition y a vécu avec ses enfants. Elle réunissait des Khajiits, le peuple félin qui vénère les lunes, et des Mananautes, les explorateurs que l’Empire envoyait autrefois dans le ciel. Une partie d’entre eux est repartie chercher des vivres, et l’on n’a jamais su si leur navire était arrivé.
+          Ce scénario est une exploration. Il n’y a pas d’air sur Masser et l’on y pèse très peu. Les personnages apprennent à marcher en faisant de grands bonds et surveillent la lanterne magique qui leur permet de respirer. Au pied de la crête d’un cratère, ils découvrent un observatoire enfoui que les anciens textes appellent le Bastion des étoiles. Des mages l’ont bâti il y a des milliers d’années. Bien plus tard, une expédition y a vécu avec ses enfants. Elle réunissait des Khajiits, le peuple félin qui vénère les lunes, et des Mananautes, les explorateurs que l’Empire envoyait autrefois dans le ciel. Une partie d’entre eux est repartie chercher des vivres, et l’on n’a jamais su si leur navire était arrivé.
         </p>
         <p>
-          La dernière habitante s’appelait Jazhira. Le Pylône en marche donnait de l’air à tout l’observatoire, et il ne fonctionne longtemps que si quelqu’un reste assis dans son siège. Elle s’y est installée pour que les siens puissent respirer, et elle y est restée jusqu’à sa mort. Son fantôme attend encore leur retour. C’est une femme gentille et un peu perdue, et c’est elle qui apprend au groupe cette première moitié du prix. Donnez du temps à cette rencontre, car les joueurs s’en souviendront au moment de choisir.
+          La dernière habitante s’appelait Jazhira. Le Pylône en marche donnait de l’air à tout l’observatoire, mais le fragment ne le fait marcher qu’une nuit. Ensuite, il faut que quelqu’un reste assis dans son siège. Elle s’y est installée pour que les siens puissent respirer, et elle y est restée jusqu’à sa mort. Son fantôme attend encore leur retour. C’est une femme gentille et un peu perdue, et c’est elle qui apprend au groupe cette première moitié du prix. Donnez du temps à cette rencontre, car les joueurs s’en souviendront au moment de choisir.
         </p>
         <p>
           À la fin, les personnages ouvrent le puits qui descend vers le Pylône. Ils peuvent y entrer tout de suite, fatigués mais en avance sur Vaelion, ou bien dormir et le laisser les rattraper.
@@ -78,7 +78,7 @@ export default function Page() {
           Pendant la guerre contre l’Empire, il a envoyé au combat soixante de ses élèves, et quatre seulement sont rentrés. Il veut se servir du Pylône pour choisir une autre histoire du monde, dans laquelle l’Empire n’aurait jamais existé et où ses élèves seraient vivants. Il essaiera d’abord de convaincre les personnages, avec des arguments qui méritent une réponse. Il oublie seulement tous ceux qui n’existeraient plus dans cette autre histoire.
         </p>
         <p>
-          Pendant ce temps, le groupe doit réveiller la machine. On pousse de grands anneaux de pierre, on accorde le cristal dans son encoche, puis quelqu’un pose la main sur la colonne et garde en tête l’image d’un seul monde. Dès que les anneaux et le cristal sont en place, le Pylône se met à chanter, et Vaelion entre s’il n’était pas déjà là. Quand tout est fait, le Numidium se fige sur Nirn au milieu d’un pas. Cela ne durera que jusqu’à l’aube, parce que la lumière du jour effacera le mince croissant de Masser qu’on voit encore là-bas.
+          Pendant ce temps, le groupe doit réveiller la machine. On pousse de grands anneaux de pierre, on accorde le cristal dans son encoche, puis quelqu’un pose la main sur la colonne et garde en tête l’image d’un seul monde. Dès que les anneaux et le cristal sont en place, le Pylône se met à chanter, et Vaelion entre s’il n’était pas déjà là. Quand tout est fait, le Numidium se fige sur Nirn au milieu d’un pas. Cela ne durera que jusqu’à l’aube. Le cristal aura alors donné toute sa force, et la lumière du jour effacera le mince croissant de Masser qu’on voit encore là-bas.
         </p>
 
         <TitreScenario id="act-iv/resolution-activation-or-failure" />
@@ -100,7 +100,7 @@ export default function Page() {
         </p>
         <BookHeading>Un gardien pour la lune rouge</BookHeading>
         <p>
-          On peut aussi changer le réglage du Pylône pour qu’il démonte le Numidium pièce par pièce. Nirn ne sent presque rien. Il faut cependant qu’une personne prenne la place de Jazhira dans le siège et reste sur Masser jusqu’à sa mort. Ce sera l’un des personnages ou l’un de leurs alliés, à condition qu’il accepte. La personne assise commande aussi le colosse, donc il faut lui faire entièrement confiance. Si Vaelion est vivant et propose de s’en charger, il dit la vérité quand il promet de tenir la machine, mais il s’en servirait pour finir ce qu’il a commencé.
+          On peut aussi changer le réglage du Pylône pour qu’il démonte le Numidium pièce par pièce. Nirn ne sent presque rien. Il faut cependant qu’une personne prenne la place de Jazhira dans le siège et reste sur Masser jusqu’à sa mort. Ce sera l’un des personnages ou l’un de leurs alliés, à condition qu’il accepte. La personne assise commande aussi le colosse, donc il faut lui faire entièrement confiance. Si Vaelion est vivant, il proposera de s’en charger. Il dit la vérité quand il promet de tenir la machine, mais il s’en servirait pour finir ce qu’il a commencé.
         </p>
         <BookHeading>Quand personne ne décide</BookHeading>
         <p>

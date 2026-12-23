@@ -22,13 +22,13 @@ export default function Page() {
           L’archimage Vaelion Sul, qui a fait reconstruire le colosse, arrive derrière eux. Lui aussi a besoin du Pylône, et il n’a pas de clé. Il vient donc prendre la leur. Il essaiera d’abord de les convaincre, puis il se battra.
         </p>
         <p>
-          Les joueurs doivent obtenir six réussites sur la machine. À chaque tour, chacun choisit entre la faire avancer et protéger ceux qui y travaillent, et tout le scénario repose sur ce choix. À la sixième réussite, le colosse se fige et le combat s’arrête, même si Vaelion est encore debout. Le groupe n’aura pourtant gagné qu’une nuit. Le colosse s’immobilise quand on voit Masser dans le ciel de Nirn, le monde des personnages, et le Pylône ne fait que renforcer cette prise. Au lever du jour, le soleil effacera la lune et le colosse repartira. Le scénario 15 racontera ce qu’il fait de cette nuit.
+          Les joueurs doivent obtenir six réussites sur la machine. À chaque tour, chacun choisit entre la faire avancer et protéger ceux qui y travaillent, et tout le scénario repose sur ce choix. À la sixième réussite, le colosse se fige et le combat s’arrête, même si Vaelion est encore debout. Le groupe n’aura pourtant gagné qu’une nuit. Le colosse s’immobilise quand on voit Masser dans le ciel de Nirn, le monde des personnages, et le Pylône ne fait que renforcer cette prise. Le fragment, dans son encoche, donne à la machine une nuit de force. Au lever du jour, cette force sera épuisée, le soleil effacera la lune et le colosse repartira. Le scénario 15 racontera ce qu’il fait de cette nuit.
         </p>
       </BookSection>
 
       <BookSection title="L’archimage et ses soixante élèves">
         <p>
-          Vous allez jouer <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> pendant toute la séance, et les joueurs ne l’ont encore jamais eu en face d’eux. Ils ont lu son nom au bas de l’ordre trouvé au scénario 1, celui qui demandait de tuer tous les témoins. Ils ont entendu sa voix pendant la bataille d’Anvil, au scénario 9. Prenez le temps de comprendre ce qu’il veut.
+          Vous allez jouer <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> pendant toute la séance, et les joueurs ne l’ont encore jamais eu en face d’eux. Ils ont lu son nom au bas de l’ordre trouvé au scénario 1, celui qui demandait de faire taire tous les lecteurs du dossier volé. Ils ont entendu sa voix pendant la bataille d’Anvil, au scénario 9. Prenez le temps de comprendre ce qu’il veut.
         </p>
         <p>
           Vaelion est un Haut-Elfe qui enseignait la magie à Alinor, la capitale de son peuple. Il y a des années, pendant la Grande Guerre entre les Hauts-Elfes et l’Empire, on lui a demandé ses meilleurs élèves pour l’armée. Il en a choisi soixante lui-même. Cette armée a été écrasée sous les murs de la Cité impériale, la capitale de l’Empire, et quatre élèves seulement sont rentrés.
@@ -37,7 +37,7 @@ export default function Page() {
           Il a longtemps cherché qui était responsable. Il a accusé les généraux, puis l’Empire, puis Tiber Septim, l’homme qui avait fondé cet Empire des siècles plus tôt et soumis les Hauts-Elfes en lâchant sur eux le Numidium, le même colosse que Vaelion a reconstruit depuis. Il en a conclu que si l’Empire n’avait jamais existé, cette guerre n’aurait pas eu lieu et ses élèves seraient vivants.
         </p>
         <p>
-          Or il existe un moyen de changer cela. Les deux lunes obligent le monde à n’avoir qu’une seule histoire, un peu comme une corde retient un bateau au quai, et le Pylône commande les lunes. Celui qui commande le Pylône peut donc leur faire tenir une autre histoire. Vaelion veut celle où personne n’a fondé l’Empire. Il a reconstruit le Numidium, qu’il déteste, parce que chaque pas du colosse mélange plusieurs versions du monde et rend l’histoire plus facile à changer. Il l’a lancé vers la Cité impériale, et le colosse suit cet ordre pendant que son maître est sur la lune.
+          Il existe un moyen de changer cela. Les deux lunes obligent le monde à n’avoir qu’une seule histoire, un peu comme une corde retient un bateau au quai. C’est pour cela que la vue de Masser arrête le Numidium, qui n’existe que là où plusieurs histoires se mélangent. Or le Pylône commande les lunes. Celui qui commande le Pylône peut donc leur faire tenir une autre histoire. Vaelion veut celle où personne n’a fondé l’Empire. Il a reconstruit le Numidium, qu’il déteste, parce que chaque pas du colosse mélange plusieurs versions du monde et rend l’histoire plus facile à changer. Il l’a lancé vers la Cité impériale, et le colosse suit cet ordre pendant que son maître est sur la lune.
         </p>
         <p>
           Des villes ont été écrasées et il le sait. Il se dit qu’elles seront de nouveau debout dans l’autre histoire. Son erreur est de ne pas compter ceux qui n’y seront plus du tout, tous les gens qui sont nés ou se sont rencontrés parce que l’Empire a existé. Les joueurs peuvent la lui montrer.
@@ -68,7 +68,7 @@ export default function Page() {
           Le groupe a toujours 1 tour d’avance au départ, puisqu’il est entré le premier. Il en gagne 1 s’il est descendu tout de suite au scénario 13, sans retourner au vaisseau pour dormir ou pour recharger sa lanterne d’air. Il en gagne 1 autre s’il a réussi à aligner les anneaux de la porte ronde, en haut du puits, parce qu’il peut alors la refermer au nez de l’ennemi.
         </p>
         <p>
-          Il en gagne encore 1 si Lucan Meroval a été capturé. C’était le saboteur du chantier, au scénario 11, et ses papiers annonçaient que l’archimage viendrait sur la lune. Les personnages l’ont su avant de partir et ils ont emporté des câbles pour barrer le puits. Demandez à un joueur de décrire ce barrage de câbles et de gravats que Vaelion devra dégager.
+          Il en gagne encore 1 s’il a dressé une barricade en haut du puits. Pour cela, il devait avoir pris Lucan Meroval, le saboteur du chantier, au scénario 11. Cet homme ou ses papiers avaient annoncé que l’archimage viendrait sur la lune, et le groupe avait emporté des câbles. Vaelion devra dégager ces câbles et les pierres entassées dessus avant de descendre. Tous ces tours s’ajoutent les uns aux autres.
         </p>
         <p>
           Retirez 1 tour si le glyphe est resté sur le vaisseau. C’est une marque magique qu’un officier des Daedra, les démons qui ont attaqué le navire, a pu graver sur une porte du navire, pendant la traversée du scénario 12. Elle brille de loin et Vaelion s’est guidé dessus. Le total va donc de 0 à 4, et il ne descend jamais plus bas. À 0, l’archimage descend dans le puits juste derrière les personnages, et la scène où il leur parle commence dès qu’ils ont découvert la salle.
@@ -76,7 +76,7 @@ export default function Page() {
 
         <BookHeading>Un ennemi qui connaît la route</BookHeading>
         <p>
-          Vaelion est préparé si, à un moment de la campagne, il a pu savoir exactement où se poser. Il y a trois façons d’en arriver là, et une seule suffit. Le groupe a pu ouvrir la porte du cratère avec le fragment, au scénario 13, et l’archimage a vu cette lumière depuis le ciel. Le Thalmor a pu obtenir, au scénario 7, la tablette de l’Airain creux qui indique la route de Masser, ou une copie de cette tablette. Enfin, une espionne du Thalmor a pu la recopier au scénario 8, dans la cachette du groupe. S’il est préparé, tous les ennemis agiront avant les personnages au premier tour du combat. Sinon, il a dû chercher les traces du vaisseau dans la cendre et il n’a pas cet avantage.
+          Vaelion est préparé si, à un moment de la campagne, il a pu savoir exactement où se poser. Il y a trois façons d’en arriver là, et une seule suffit. Le groupe a pu ouvrir la porte de l’observatoire avec le fragment, au scénario 13, et l’archimage a vu cette lumière depuis le ciel. Le Thalmor a pu obtenir, au scénario 7, la tablette de l’Airain creux qui indique la route de Masser, ou une copie de cette tablette. Enfin, une espionne du Thalmor a pu la recopier au scénario 8, dans la cachette du groupe. S’il est préparé, tous les ennemis agiront avant les personnages au premier tour du combat. Sinon, il a dû chercher les traces du vaisseau dans la cendre et il n’a pas cet avantage.
         </p>
         <p>
           Regardez enfin si le Thalmor a emporté des plaques de verre de garde au scénario 11. Ce verre enchanté garde l’air et protège du Vide. Si l’Oiseau du soleil, le navire volant de Vaelion, en a reçu, il pourra rester plus longtemps au-dessus du cratère et tirera deux fois sur la salle au lieu d’une.
@@ -126,7 +126,7 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Le siège est celui de Jazhira, une pilote du peuple des Khajiits, les hommes-félins, dont le groupe a pu rencontrer le fantôme au scénario 13. Elle y a passé la fin de sa vie pour garder la machine éveillée, et elle comptait les semaines. S’y asseoir ne fait rien tant que la machine dort. Ce siège comptera au scénario 15, quand le groupe cherchera comment retenir le colosse après l’aube.
+          Le siège est celui de Jazhira, une pilote du peuple des Khajiits, les hommes-félins, dont le groupe a pu rencontrer le fantôme au scénario 13. Elle y a passé la fin de sa vie pour garder la machine éveillée, et elle comptait les semaines. S’y asseoir ne fait rien tant que la machine dort. Le fragment suffit à la faire marcher une nuit, mais il lui faudra ensuite une personne assise. Ce siège comptera donc au scénario 15, quand le groupe cherchera comment retenir le colosse après l’aube.
         </p>
         <p>
           Aidez ensuite les joueurs à comprendre la salle, sans leur demander de test. Elle mesure une trentaine de mètres de large et l’arche, au sud, en est la seule entrée. On fait tourner les anneaux en les poussant à l’épaule, et les dessins sur les murs montrent jusqu’où il faut les amener. À l’est de la colonne, il y a une encoche de la taille d’un pouce. Le fragment vibre de plus en plus fort quand on l’en approche, parce que c’est sa serrure. Rien n’abrite cet endroit, et celui qui y travaille fera une cible facile.
@@ -266,7 +266,7 @@ export default function Page() {
 
         <BookHeading>La colère d’un professeur</BookHeading>
         <p>
-          Vaelion attaque deux fois par tour, avec des éclairs de magie qui portent dans toute la salle. Sa première attaque vise celui qui touche à la machine, ou celui qui y a touché au tour précédent si personne n’y est encore. Il dirige la seconde vers quelqu’un d’autre. Il reste d’abord près de l’arche et laisse ses gardes avancer. Il ne vise jamais la colonne, dont il a besoin. Il n’essaie pas non plus de faire la dernière étape lui-même pendant le combat, car elle demande de penser à une seule chose, et c’est impossible quand on se bat.
+          Vaelion attaque deux fois par tour, avec des éclairs de magie qui portent dans toute la salle. Sa première attaque vise celui qui touche à la machine, ou celui qui y a touché au tour précédent si personne n’y est encore. Il dirige la seconde vers quelqu’un d’autre. Il reste d’abord près de l’arche et laisse ses gardes avancer. Si on le pousse dans un rayon, il perd son tour suivant la première fois. Il s’en méfie ensuite, et une nouvelle poussée le brûle sans lui faire perdre de tour. Il ne vise jamais la colonne, dont il a besoin. Il n’essaie pas non plus de faire la dernière étape lui-même pendant le combat, car elle demande de penser à une seule chose, et c’est impossible quand on se bat.
         </p>
 
         <BookHeading>Trois gardes loin de chez eux</BookHeading>
@@ -277,7 +277,7 @@ export default function Page() {
           Chacun de ces gardes porte, sans que personne le sache, une partie de ce qui manque au groupe. Vaelion a retrouvé dans de vieux livres un motif, c’est-à-dire une suite de signes qui montre les bons gestes pour éveiller le Pylône. Il l’a découpé et en a fait coudre un morceau dans la manche de chaque garde, afin que ses soldats puissent finir le travail s’il mourait.
         </p>
         <p>
-          Quand le premier garde tombe, sa manche se déchire et laisse voir le tissu couvert de signes. Décrivez-le sans attendre qu’on le demande. Un personnage peut passer son action à le ramasser et à le lire, et il remplit aussitôt une case pour les anneaux ou pour le fragment, au choix. Si ces deux étapes sont déjà finies, le tissu donne +2 au prochain test de l’esprit. Les joueurs comprendront que les autres gardes en portent un aussi, et chaque morceau donne le même avantage. Larethil n’en a pas.
+          Quand le premier garde tombe, sa manche se déchire et laisse voir le tissu couvert de signes. Décrivez-le sans attendre qu’on le demande. Un personnage peut passer son action à le ramasser et à le lire, et il remplit aussitôt une case pour les anneaux ou pour le fragment, au choix. Si ces deux étapes sont déjà finies, le tissu donne +2 au prochain test de l’esprit. Les joueurs comprendront que les autres gardes en portent un aussi, et chaque morceau donne le même avantage. On peut aussi le demander à un garde qui a baissé son arme. Il le donne sans discuter, et celui qui le lit y passe son action. Larethil n’en a pas.
         </p>
 
         <BookHeading>Un tour joué à votre table</BookHeading>
@@ -291,7 +291,7 @@ export default function Page() {
           C’est à l’ennemi. Vaelion lance un éclair sur Oriane. « Je suis à côté d’elle, je me mets devant ! » dit Nadia. Elle fait 9, plus 8 en Défense et 1 pour le bouclier, soit 18 contre une Attaque de 16, et l’éclair glisse sur l’acier. La seconde attaque vise Dro’zhan. Bastien fait 6, plus 7 en Athlétisme, soit 13 contre une Attaque de 16. Il est touché, et l’éclair lui prend 5 points de Santé. Le garde blessé frappe Iszara, qui pare. Mais l’autre atteint Oriane, qu’Iszara ne peut plus couvrir puisqu’elle l’a déjà fait ce tour-ci. Chloé rate sa défense et perd 4 points de Santé. Elle teste alors Athlétisme DD 13 pour rester accrochée, fait 12, plus 2, soit 14. Le jeton reste sur la table.
         </p>
         <p>
-          Bastien joue le dernier. Il tire sur le garde blessé, fait 11, plus 9, soit 20, et lance 7 dégâts. L’homme s’écroule et sa manche se déchire sur un tissu couvert de signes. Le tour est fini, alors le MJ remplit la quatrième case. Le fragment est accordé et le Pylône se met à chanter. « Il en reste deux, dit-il, et maintenant quelqu’un doit poser la main sur la colonne. » Au tour suivant, un joueur pourra ramasser le tissu pour gagner +2 à ce test.
+          Bastien joue le dernier. Il tire sur le garde blessé, fait 11, plus 9, soit 20, et lance 7 dégâts. L’homme s’écroule et sa manche se déchire sur un tissu couvert de signes. Le tour est fini, alors le MJ remplit la quatrième case. Le fragment est accordé et le Pylône se met à chanter. « Il en reste deux, dit-il, et maintenant quelqu’un doit poser la main sur la colonne. » Au tour suivant, un joueur pourra ramasser le tissu pour gagner +2 à ce test. Le MJ se prépare de son côté, car la cinquième case changera la conduite de Vaelion, comme vous le verrez avec l’appel des élèves morts.
         </p>
 
         <BookHeading>Le portail de givre</BookHeading>
@@ -329,7 +329,7 @@ export default function Page() {
 
         <BookHeading>L’appel des élèves morts</BookHeading>
         <p>
-          Vaelion change de comportement quand il a perdu la moitié de sa Santé, c’est-à-dire quand il lui en reste 18 ou moins. Il comprend qu’il peut échouer, et avec lui la seule chance de revoir ses élèves. Il cesse de se protéger et ne parle plus aux personnages. Il appelle ses morts par leurs prénoms, comme un professeur qui fait l’appel, et il marche vers le fragment pour l’arracher. Sa Garde tombe à 13 et son Attaque monte à 18.
+          Vaelion change de comportement quand il ne lui reste que 24 de Santé ou moins, ou quand la cinquième case est remplie. Prenez ce qui arrive en premier. Il comprend qu’il peut échouer, et avec lui la seule chance de revoir ses élèves. Il cesse de se protéger et ne parle plus aux personnages. Il appelle ses morts par leurs prénoms, comme un professeur qui fait l’appel, et il marche vers le fragment pour l’arracher. Sa Garde tombe à 13 et son Attaque monte à 18.
         </p>
         <p>
           Les gardes encore debout cessent alors de se battre, et Larethil fait comme eux si elle est là. Ils entendent les noms de leurs anciens camarades, ils regardent leur maître, et ils ont de la peine pour lui.
@@ -390,6 +390,11 @@ export default function Page() {
           Des joueurs en difficulté voudront peut-être remonter le puits. S’ils emportent le fragment, Vaelion a encore besoin d’eux. Il garde la salle, puisqu’ils devront bien y revenir, et ils peuvent souffler dix minutes dans l’observatoire, en haut du puits. Quand ils redescendent, les cases remplies le sont toujours, le combat reprend au tour où il s’était arrêté et l’ennemi agit le premier. Prévenez-les qu’ils ne pourront le faire qu’une fois, car la nuit avance et le colosse aussi. S’ils laissent le fragment derrière eux, Vaelion a tout ce qu’il lui faut et vous passez à la partie suivante.
         </p>
 
+        <BookHeading>Le cristal réduit en poussière</BookHeading>
+        <p>
+          Un joueur aura peut-être l’idée de briser le fragment, ou d’aller le jeter au fond du cratère, pour que Vaelion ne l’ait jamais. Prévenez-le que plus personne ne pourra alors réveiller la machine, eux compris. S’il le fait quand même avant la sixième réussite, l’archimage a perdu lui aussi. Il s’assoit au pied de la colonne et ses gardes baissent leurs armes, puisqu’il n’y a plus rien à prendre. Rien ne retiendra plus le colosse quand Masser aura disparu du ciel. Passez au scénario 15, à la scène où l’aube se lève sans que le groupe ait de réponse.
+        </p>
+
         <BookHeading>Le matin d’un autre monde</BookHeading>
         <p>
           Vaelion a proposé aux personnages une histoire où ils n’ont jamais été arrêtés, en échange de la clé. Si tout le groupe accepte, ou s’il lui abandonne la machine et la clé, l’archimage a le temps de rassembler ses souvenirs et de choisir son histoire. Dites clairement aux joueurs que ce sera la fin de la campagne, et laissez-leur une chance de changer d’avis. S’ils confirment, racontez la suite. Les personnages se réveillent chez eux, dans un monde où l’Empire n’a jamais existé, et ils ne se connaissent plus. Un seul se souvient des autres. C’est une fin très triste, et un excellent début pour une nouvelle campagne si la table a envie de la jouer. Le scénario 15 n’a alors pas lieu.
@@ -430,7 +435,7 @@ export default function Page() {
             situation: 'Pousser un ennemi dans un rayon',
             competence: 'Combat au contact ou Athlétisme, contre sa Garde',
             dd: '12 à 15, selon la cible',
-            reussite: 'Il subit 1d10 dégâts sans que son armure compte, puis il dérive en l’air et perd son prochain tour.',
+            reussite: 'Il subit 1d10 dégâts sans que son armure compte, puis il dérive en l’air et perd son prochain tour. Vaelion ne perd un tour de cette façon qu’une seule fois.',
             echec: 'Le personnage se retrouve entre l’ennemi et le rayon. Il sera la prochaine cible.'
           }
         ]}
@@ -442,7 +447,7 @@ export default function Page() {
 
       <Adversaires
         liste={[
-          { nom: 'Vaelion Sul', sante: 36, garde: 15, attaque: 16, degats: '1d10', note: 'Deux attaques par tour, à distance ou au contact, contre deux cibles différentes s’il le peut. À 18 de Santé ou moins : Garde 13, Attaque 18, et il cherche à prendre le fragment. Une fois le Pylône éveillé : Garde 12, et il n’attaque plus.' },
+          { nom: 'Vaelion Sul', sante: 36, garde: 15, attaque: 16, degats: '1d10', note: 'Deux attaques par tour, à distance ou au contact, contre deux cibles différentes s’il le peut. À 24 de Santé ou moins, ou dès la cinquième réussite : Garde 13, Attaque 18, et il cherche à prendre le fragment. Une fois le Pylône éveillé : Garde 12, et il n’attaque plus.' },
           { nom: 'Garde de l’archimage', nombre: 'trois, ou deux avec Larethil', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Soldat du Thalmor. Retirez-en un si les lames du puits tournaient à son passage. Il porte dans sa manche un morceau du motif.' },
           { nom: 'Larethil', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques. Elle n’est là que si elle est sortie libre du scénario 11.' }
         ]}
@@ -461,13 +466,13 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Le navire qui vient de tomber est l’Oiseau du soleil. C’était la magie de Vaelion qui le portait, et l’archimage n’en a plus la force. L’épave se trouve à une heure de marche du cratère. Les mages qui en sortent n’ont plus envie de se battre.
+          Le navire qui vient de tomber est l’Oiseau du soleil. C’était la magie de Vaelion qui le portait, et l’archimage n’en a plus la force. L’épave se trouve à une heure de marche du cratère. Les mages qui en sortent n’ont plus envie de se battre. Si Larethil est vivante et que personne ne l’a fait changer de camp, elle a profité de ce que tout le monde regardait l’image pour remonter le puits, et elle part se réfugier dans cette épave.
         </p>
         <p>
           Laissez maintenant quelqu’un expliquer l’inscription à voix haute. Si Irius est en vie, c’est lui, puisqu’il a passé des années à étudier cette machine et qu’on l’entend toujours dans le fragment.
         </p>
         <p>
-          « Vous l’avez arrêté, dit-il. Je le vois d’ici, il ne bouge plus. Vous l’avez vraiment arrêté. » Il se tait un moment, et quand il reprend, il parle moins vite. « Mais ça ne durera pas. Le colosse s’arrête quand on voit Masser dans le ciel, vous vous rappelez ? Ce soir, il n’en reste qu’un croissant, trop mince pour le tenir tout seul. Le Pylône l’aide. Seulement, quand le jour va se lever là-bas, le soleil effacera ce croissant et le colosse repartira. »
+          « Vous l’avez arrêté, dit-il. Le fragment ne chante plus pareil, je l’entends d’ici. Vous l’avez vraiment arrêté. » Il se tait un moment, et quand il reprend, il parle moins vite. « Mais ça ne durera pas. Le colosse s’arrête quand on voit Masser dans le ciel, vous vous rappelez ? Ce soir, il n’en reste qu’un croissant, trop mince pour le tenir tout seul. Le Pylône l’aide, et votre cristal lui donne de la force pour une nuit. Quand le jour se lèvera là-bas, cette force sera épuisée, le soleil effacera le croissant et le colosse repartira. »
         </p>
         <p>
           « Et la nuit suivante ? » demandera sûrement un joueur.
@@ -515,8 +520,18 @@ export default function Page() {
               quand: 'Scénario 15'
             },
             {
+              fait: 'Larethil est restée fidèle à Vaelion et elle a survécu.',
+              change: 'Elle s’est enfuie vers l’épave de l’Oiseau du soleil. Elle ne reviendra pas se battre.',
+              quand: 'Scénario 15'
+            },
+            {
               fait: 'L’espionne Silene Noct est morte en fermant le portail.',
               change: 'Personne ne prendra sa place dans la discussion finale, où elle aurait demandé qu’on détruise la machine.',
+              quand: 'Scénario 15'
+            },
+            {
+              fait: 'Le fragment a été détruit ou jeté avant la fin de l’éveil.',
+              change: 'La machine ne se réveillera plus et rien n’arrêtera le colosse. Le scénario 15 commence par la fin du monde que le groupe connaissait.',
               quand: 'Scénario 15'
             },
             {

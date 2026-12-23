@@ -67,7 +67,7 @@ export default function Page() {
           Il peut être coupable, innocent, ou coupable d’autre chose que ce qu’on lui reproche. Demandez aussi quel objet on lui a confisqué en arrivant, et notez les réponses. Ces affaires sont rangées dans une salle du premier étage, et les joueurs auront envie d’aller les chercher. Placez ensuite les personnages dans les cellules du sous-sol, seuls ou à deux.
         </p>
         <p>
-          En attendant, personne n’a d’arme ni d’armure. Les personnages ont des fers aux poignets et ils les garderont toute la nuit, même une fois sortis de leur cellule. Une chaîne qu’on fait tournoyer ou un barreau descellé feront
+          En attendant, personne n’a d’arme ni d’armure. Les personnages ont aussi des fers aux poignets, qui les gênent même une fois sortis de leur cellule. Celui qui les porte subit -2 à ses tests d’Athlétisme. Une clé du trousseau de Brolin, le gardien, les ouvre en quelques secondes, et une autre est accrochée dans la salle des casiers. Sans l’une de ces clés, il faudra les garder pendant la fuite. Une chaîne qu’on fait tournoyer ou un barreau descellé feront
           l’affaire et comptent comme une arme légère (1d6).
         </p>
         <RuleBox title="L’horloge du fort en ruine" label="Règle">
@@ -118,7 +118,7 @@ export default function Page() {
           C’est là que la voisine d’en face s’en mêle. <Pnj slug="srifa">S’rifa</Pnj> est une Khajiite, une femme-chat, maigre, au pelage gris de poussière. Comme beaucoup de Khajiits, elle dit son nom au lieu de dire « je ». On l’a arrêtée pour contrebande, et elle connaît le fort bien mieux que ceux qui le gardent. Pendant des
           années, elle a fait passer ses marchandises par les gaines d’entretien, ces boyaux étroits qui courent derrière
           les murs. Elle a gardé une longue épingle en os dans la fourrure de son poignet, et elle veut bien la faire
-          glisser sur les dalles si on lui promet d’ouvrir sa porte juste après.
+          glisser sur les dalles si on lui promet d’ouvrir sa porte juste après. Cette épingle pourrait aussi venir à bout des fers, mais il faudrait plusieurs minutes de calme pour chacun, et personne ne les a cette nuit.
         </p>
         <p>
           « S’rifa a de quoi ouvrir vos serrures, chuchote-t-elle. Elle vous le prête, mais vous lui ouvrez sa porte juste après. Juste après, hein, pas quand vous y penserez. Le gardien, Brolin, elle le payait pour qu’il laisse passer ses caisses. Il prenait l’argent et il disait qu’elle pouvait compter sur lui. Et puis il a eu peur de se faire prendre, alors il l’a dénoncée, et voilà pourquoi elle est ici. Donc maintenant, S’rifa veut qu’on lui promette. Sur votre mère, sur qui vous voulez. »
@@ -132,8 +132,8 @@ export default function Page() {
           ce soir, mais grâce à elle, le groupe retrouvera la ruine de l’acte II même s’il perd le dossier.
         </p>
         <p>
-          Si les personnages prennent l’épingle et refusent ensuite de lui ouvrir, elle finit par sortir toute seule : la
-          prochaine secousse fait tomber sa grille. Elle fuira de son côté et leur en voudra au scénario suivant.
+          Si les personnages prennent l’épingle et refusent ensuite de lui ouvrir, ou s’ils partent sans elle, elle finit par sortir toute seule, parce que la
+          prochaine secousse fait tomber sa grille. Elle s’enfuit de son côté, leur en veut et arrive avant eux à Puits-Maigre, le village où ils se réfugieront au scénario 3.
         </p>
         <p>
           S’ils tiennent leur promesse, elle les accompagne dans les étages, répond à leurs questions sur le fort et passe devant dans les gaines. Elle s’éclipsera au moment d’entrer dans la cour, parce qu’elle préfère se faufiler dehors sans passer devant les soldats. Ils la retrouveront dehors, à la fin de la soirée.
@@ -163,7 +163,7 @@ export default function Page() {
           décider ce qu’ils font de lui.
         </p>
         <p>
-          S’ils l’emmènent, il leur ouvre avec ses clés toutes les portes jusqu’à la sortie. Au bout d’un moment, une fois qu’il
+          S’ils l’emmènent, il leur retire leurs fers et leur ouvre avec ses clés toutes les portes jusqu’à la sortie. Au bout d’un moment, une fois qu’il
           se sent un peu en sécurité, il finit par leur avouer une bêtise. Il y a un mois, un marchand elfe lui a offert une
           belle somme contre un plan du fort, celui où figurent les gaines d’entretien, et il le lui a vendu. Cette nuit, il
           vient de comprendre que ce marchand était un espion du Thalmor, et que les attaquants sont entrés par là. C’est
@@ -172,7 +172,7 @@ export default function Page() {
         </p>
         <p>
           Ils peuvent aussi se contenter de lui prendre ses clés, soit en les volant discrètement, soit en le menaçant. Il n’est
-          pas courageux et les donnera vite. Le danger vient après. Si on l’abandonne là, volé et humilié, il ira trouver les
+          pas courageux et les donnera vite. Une fois le trousseau en main, ils peuvent ouvrir leurs fers. Le danger vient après. Si on l’abandonne là, volé et humilié, il ira trouver les
           soldats du Thalmor pour sauver sa peau et leur décrira les évadés un par un. Au scénario 3, les personnages
           découvriront leurs têtes sur un avis de recherche placardé dans un village, avec une récompense. Grâce à Brolin, les
           portraits seront ressemblants, et il leur sera bien plus difficile de passer inaperçus.
@@ -207,14 +207,14 @@ export default function Page() {
         <p>
           L’aider à porter ses blessés prend un cran. En ouvrant l’infirmerie, on découvre qu’elle brûle et qu’un soldat y est coincé, ce que raconte la scène suivante. Dalia installe alors ses deux hommes dans le couloir et les panse sur place. Elle s’en sortira avec eux, et les personnages auront de ses nouvelles à la fin du scénario 3. Elle tient tout de même parole : elle ouvre la porte des casiers, puis elle prend le
           registre des prisonniers, demande à chacun son nom et écrit à côté qu’il est mort cette nuit dans l’incendie. C’est
-          un vrai cadeau. Le Thalmor fouillera ce registre avant de partir, il croira ces prisonniers morts, et leurs noms ne
-          figureront pas sur l’avis de recherche du scénario 3. Si le groupe préfère forcer le passage, Dalia recule pour
+          un vrai cadeau. Le Thalmor fouillera ce registre avant de partir. Il saura que des prisonniers se sont enfuis, mais il ne saura pas lesquels, et leurs noms ne
+          figureront pas sur l’avis de recherche affiché contre eux au scénario 3. Si le groupe préfère forcer le passage, Dalia recule pour
           protéger ses hommes et laisse les personnages reprendre leurs affaires, mais elle n’écrit rien, et le Thalmor
-          connaîtra leurs noms.
+          connaîtra leurs noms. Elle survit aussi dans ce cas.
         </p>
         <p>
           Dans la salle, chacun retrouve ce qu’on lui avait pris en arrivant, rangé dans un casier avec une étiquette à son nom.
-          Demandez à chaque joueur ce que son personnage attrape en premier.
+          Demandez à chaque joueur ce que son personnage attrape en premier. Une clé pendue à un clou, près de la porte, ouvre les fers de ceux qui en portent encore.
         </p>
         <p>
           Un test de Perception DD 12 permet alors de remarquer une lueur au fond de la pièce. Quelqu’un fouille les dernières
@@ -281,14 +281,14 @@ export default function Page() {
         </p>
         <p>
           « Si c’est vous qui avez fait entrer ces elfes chez moi, je vous pendrai de mes mains. » Il se retourne, voit les
-          haillons, les fers encore attachés aux poignets, et sa colère retombe d’un coup. « Non. Évidemment que non. Alors
+          haillons, les marques des fers sur les poignets, et sa colère retombe d’un coup. « Non. Évidemment que non. Alors
           dites-moi ce que vous avez vu en bas, parce que je n’arrive pas à comprendre ce qu’ils viennent chercher. »
         </p>
         <p>
           En réalité, Varo a sa petite idée. Il y a des mois, le Conseil des Anciens, qui gouverne l’Empire avec l’empereur, lui
           a envoyé une lettre. Elle lui ordonnait de garder Ammar en secret, sans donner de raison, et il a obéi. Il devine
           maintenant que c’est à cause de ce prisonnier que ses hommes sont en train de mourir, et il en a honte. Cette lettre
-          est restée sur la table. Si les joueurs la lisent, ils apprennent que quelqu’un de haut placé connaissait le dossier
+          est posée à part, sur la table. C’est le seul papier qu’il n’arrive pas à brûler, parce qu’il prouve qu’il a obéi à un ordre. Si les joueurs la lisent, ils apprennent que quelqu’un de haut placé connaissait le dossier
           et a préféré le cacher. Elle est signée du conseiller Daro. Ils le rencontreront au scénario 8, et cette lettre leur donnera alors un moyen de pression sur lui.
         </p>
         <p>
@@ -302,7 +302,7 @@ export default function Page() {
 
       <BookSection title="L’homme à genoux dans la cour">
         <p>
-          Toutes les sorties du fort donnent sur la cour, alors le groupe finit forcément par y revenir. Au début de la nuit, la
+          Toutes les sorties du fort donnent sur la cour, alors le groupe finit forcément par y revenir. Tout à l’heure, la
           fumée et la pluie le cachaient. Maintenant, les écuries brûlent et éclairent tout, si bien qu’on ne peut plus traverser sans être vu. Larethil, l’officière qui commande
           l’attaque, a rassemblé ses soldats au milieu de la cour. Ils ont sorti de sa cellule Ammar al-Rihad, l’homme qui avait volé le dossier au Thalmor et que l’Empire cachait à l’étage, et ils s’apprêtent à l’emmener. Les joueurs doivent décider s’ils risquent leur vie pour lui.
         </p>
@@ -368,6 +368,9 @@ export default function Page() {
           signe de reconnaissance de caravaniers. On coupe un os en deux dans la longueur, deux amis en gardent chacun une moitié,
           et le jour où quelqu’un présente la moitié qui manque, on sait qu’il vient de la part de l’autre. L’ami qui possède la seconde moitié vit dans la ville où se passera l’acte II. Quand les personnages lui montreront l’os, il saura qu’il peut leur faire confiance. Ce soir, ils comprennent seulement qu’Ammar tenait à leur confier cet objet. On leur expliquera à quoi il sert au scénario 3, alors assurez-vous que quelqu’un le ramasse.
         </p>
+        <p>
+          Il arrive aussi qu’un groupe délivre Ammar, puis l’abandonne dans la cour parce qu’il court trop lentement. Il leur lance alors son bâtonnet avant qu’ils disparaissent, et il meurt sous les murs quand le fort s’écroule. C’est la seule façon dont il peut mourir ici, donc prévenez les joueurs avant qu’ils se décident.
+        </p>
 
         <BookHeading>Arriver trop tard dans la cour</BookHeading>
         <p>
@@ -387,7 +390,7 @@ export default function Page() {
         <BookHeading>Course sur les remparts</BookHeading>
         <p>
           Un escalier part du coin sud-est de la cour et monte sur le mur d’enceinte, d’où l’on redescend de l’autre côté. C’est le chemin le plus rapide et il ne coûte aucun cran, mais on y court à
-          découvert, éclairé par l’incendie, et les archers ennemis voient tout. Chaque personnage réussit un test d’Athlétisme DD 11 ou reçoit une flèche (1d8 dégâts). C’est un jet pour éviter un coup, donc le rater ne fait pas avancer l’horloge. Comme on les a vus partir, la Distance commence à 2.
+          découvert, éclairé par l’incendie, et des archers ennemis tirent depuis la grande porte et le chemin qui y monte. Chaque personnage réussit un test d’Athlétisme DD 11 ou reçoit une flèche (1d8 dégâts). Le DD descend à 9 si le capitaine Varo a envoyé ses propres archers sur le mur, parce qu’ils répondent aux tirs. C’est un jet pour éviter un coup, donc le rater ne fait pas avancer l’horloge. Comme on les a vus partir, la Distance commence à 2.
         </p>
 
         <BookHeading>Le vieil égout de la poterne</BookHeading>
@@ -470,7 +473,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Vous courez jusqu’aux premiers rochers et vous vous laissez tomber derrière. Au-dessus de vous, le fort brûle. Ce qui restait de la tour sud penche lentement et s’écroule dans la cour que vous venez de traverser, et vous sentez le choc dans le sol.
+            Vous courez jusqu’aux premiers rochers et vous vous laissez tomber derrière. Au-dessus de vous, le fort brûle. Un mur entier penche lentement et s’écroule dans la cour que vous venez de traverser, et vous sentez le choc dans le sol.
           </p>
           <p>
             Il y a quelques heures, vous étiez des prisonniers et vous ne connaissiez pas toujours le nom de votre voisin de cellule. Maintenant vous êtes dehors, il pleut toujours, et le jour ne se lèvera pas avant longtemps. En haut de la pente, la grande porte s’ouvre. Des
@@ -500,7 +503,7 @@ export default function Page() {
         </p>
       </BookSection>
 
-      <BookSection title="Ce que la nuit laisse derrière elle">
+      <BookSection title="Les traces de l’incendie">
         <p>
           Avant de ranger les dés, relisez la liste des choix de la séance et gardez seulement les lignes qui correspondent à votre partie. Montrez-la
           aux joueurs si vous voulez : ils verront que chaque arrêt dans le fort leur a servi à quelque chose. Chaque personnage
@@ -510,7 +513,7 @@ export default function Page() {
           lignes={[
             {
               fait: 'Le groupe a pris le dossier.',
-              change: 'Il possède les trois feuilles et le cachet de cire. Il pourra prouver ce que prépare le Thalmor, mais Larethil le poursuivra pour les reprendre.',
+              change: 'Il possède les trois feuilles et le cachet de cire. Il pourra prouver ce que prépare le Thalmor, mais Larethil le poursuivra pour les reprendre. Si l’espion Elyndor s’est battu avec les personnages ou les a surpris en train de le voler, il peut aussi décrire leurs visages, et les portraits de l’avis de recherche seront ressemblants.',
               quand: 'Scénarios 2 à 4'
             },
             {
@@ -524,18 +527,18 @@ export default function Page() {
               quand: 'Scénarios 2 et 3'
             },
             {
-              fait: 'Ammar a été emmené par Larethil.',
+              fait: 'Ammar a été emmené par Larethil, ou abandonné dans la cour.',
               change: 'Le groupe a son bâtonnet d’os, qui le fera reconnaître en ville par un ami d’Ammar. Au village, quelqu’un d’autre lui donnera les noms des deux personnes à aller voir.',
               quand: 'Scénarios 3 et 4'
             },
             {
               fait: 'Le groupe a porté les blessés de la sergente Dalia.',
-              change: 'Pour les remercier, elle a inscrit les personnages parmi les morts du registre. Le Thalmor les croit morts, et leurs noms ne seront pas sur l’avis de recherche.',
+              change: 'Pour les remercier, elle a inscrit les personnages parmi les morts du registre. Le Thalmor ne sait pas quels prisonniers se sont enfuis, et leurs noms ne seront pas sur l’avis de recherche.',
               quand: 'Scénario 3'
             },
             {
               fait: 'Le groupe a sauvé Quintus de l’incendie.',
-              change: 'Il part soigner sa jambe chez sa famille, dans la vallée, et raconte partout que des évadés l’ont sauvé.',
+              change: 'Il part soigner sa jambe chez sa famille, dans la vallée. Des soldats en fuite ont vu la scène et la racontent sur la route, si bien qu’on accueillera mieux les personnages au village.',
               quand: 'Scénario 3'
             },
             {
@@ -559,19 +562,24 @@ export default function Page() {
               quand: 'Scénario 2'
             },
             {
+              fait: 'Le groupe a emmené le gardien Brolin.',
+              change: 'Il a avoué qu’il avait vendu le plan du fort à un espion. Il quittera le groupe sans le trahir, donc les portraits de l’avis de recherche resteront vagues si personne d’autre ne décrit les évadés.',
+              quand: 'Scénarios 2 et 3'
+            },
+            {
               fait: 'Le gardien Brolin a été volé et abandonné.',
               change: 'Il décrit les évadés au Thalmor pour sauver sa peau. Leurs portraits seront ressemblants sur l’avis de recherche affiché au village.',
               quand: 'Scénario 3'
             },
-                        {
+            {
               fait: 'Le groupe a laissé partir l’espion Elyndor avec le dossier, en échange de la porte du nord.',
               change: 'Il a bien vu leurs visages. C’est lui qui viendra les chercher au village, déguisé en marchand.',
               quand: 'Scénario 3'
             },
             {
-              fait: 'Le groupe a pris l’épingle de S’rifa et l’a laissée dans sa cellule.',
-              change: 'Elle s’est échappée toute seule et leur en veut. Elle ne les guidera pas dans les collines.',
-              quand: 'Scénario 2'
+              fait: 'Le groupe a laissé S’rifa dans sa cellule.',
+              change: 'Elle s’est échappée toute seule et leur en veut. Elle ne les guidera pas dans les collines et arrivera avant eux au village, où elle vendra sa copie de la feuille à un faussaire.',
+              quand: 'Scénarios 2 et 3'
             },
             {
               fait: 'Le groupe a tenu sa promesse à S’rifa.',

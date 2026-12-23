@@ -99,7 +99,7 @@ export default function Page() {
           Le Thalmor a remarqué que le groupe avait quitté la ville. Il a aussitôt envoyé derrière lui le capitaine <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>, un mercenaire qui devait escorter l’expédition. Plus les personnages ont été rapides, moins il a eu le temps de réunir de monde. Il les attend au pied de la falaise et leur demande la tablette et le cristal.
         </p>
         <p>
-          Les joueurs peuvent l’affronter, négocier ou s’enfuir par une pente d’éboulis. S’ils lui cèdent une copie de la tablette, ils évitent le combat, mais l’archimage Vaelion Sul connaîtra la route de la lune. S’ils perdent le fragment, ils devront le reprendre au scénario 9. Cassian se souviendra aussi de la façon dont on l’a traité, et il reviendra dans la même bataille comme allié ou comme ennemi.
+          Les joueurs peuvent l’affronter, négocier ou s’enfuir par une pente d’éboulis. S’ils lui cèdent une copie de la tablette, ils évitent le combat, mais l’archimage Vaelion Sul connaîtra la route de la lune. S’ils perdent le fragment, ils devront le reprendre au scénario 9, pendant la bataille du port d’Anvil. Cassian se souviendra aussi de la façon dont on l’a traité, et il peut revenir dans cette bataille comme allié ou comme ennemi.
         </p>
       </BookSection>
 
@@ -109,7 +109,7 @@ export default function Page() {
         </p>
         <BookHeading>Vaelor et Syllandil</BookHeading>
         <p>
-          L’agent <Pnj slug="agent-vaelor">Vaelor</Pnj> a repris la chasse aux évadés. Il les attend justement en ville, parce qu’il pense que ceux qui ont lu le dossier viendront y poser des questions sur les Dwemers. Il suit les gens et prend des notes. Si on le blesse, il s’en va et revient plus tard en s’étant mieux préparé. Si le Thalmor a déjà récupéré ses trois feuilles, il a vu que le cachet avait été recollé. Vaelor cherche alors la copie et ceux qui l’ont lue.
+          L’agent <Pnj slug="agent-vaelor">Vaelor</Pnj> a repris la chasse aux évadés. Il les attend justement en ville, parce qu’il pense que ceux qui ont lu le dossier viendront y poser des questions sur les Dwemers. Il suit les gens et prend des notes. Si on le blesse, il s’en va et revient plus tard en s’étant mieux préparé. Si le Thalmor a déjà récupéré ses trois feuilles, il a vu que le cachet avait été recollé. L’agent cherche alors la copie et ceux qui l’ont lue.
         </p>
         <p>
           L’inquisiteur <Pnj slug="inquisitor-syllandil">Syllandil</Pnj> s’occupe des achats pour le chantier d’Alinor. Il a besoin de savants pour traduire les textes dwemers et il les force à travailler pour lui, en leur parlant gentiment et en menaçant leurs proches. Si le groupe est arrêté, c’est lui qui l’interroge. Il veut savoir qui d’autre a lu les papiers, et il relâche souvent les gens pour les faire suivre.
@@ -133,10 +133,10 @@ export default function Page() {
 
       <BookSection title="En route vers la Cité impériale">
         <p>
-          À la fin du scénario 7, faites parler les joueurs de ce qu’ils ont découvert et vérifiez qu’ils ont compris l’essentiel. Les Dwemers ont dessiné un navire pour traverser le Vide, l’espace noir qui sépare leur monde des étoiles, et atteindre Masser, la plus grande des deux lunes. Le fragment d’éthérium est une clé qui sert à quelque chose au bout du voyage. Il est trop petit pour faire voler le navire, et il faudra trouver un autre morceau d’éthérium bien plus gros.
+          À la fin du scénario 7, faites parler les joueurs de ce qu’ils ont découvert et vérifiez qu’ils ont compris l’essentiel. Les Dwemers ont dessiné un navire pour traverser le Vide, l’espace noir qui sépare leur monde des étoiles, et atteindre Masser, la plus grande des deux lunes. Le fragment d’éthérium est la clé d’une machine qui se trouve là-haut, et personne ne sait encore à quoi elle sert. Il est trop petit pour faire voler le navire, et il faudra trouver un autre morceau d’éthérium bien plus gros.
         </p>
         <p>
-          Ils doivent aussi comprendre que le Thalmor poursuit deux projets. Les pièces dwemers qu’il achète partout, celles de la première feuille du dossier, servent à la machine géante d’Alinor. L’expédition vers l’Airain creux devait lui rapporter autre chose, la route de Masser et la clé. Si les joueurs ont mélangé les deux, leur contact peut les démêler dans le message qu’il envoie à la fin du scénario 7. Vous savez, vous, que la machine géante est un colosse nommé le Numidium. Eux ne l’apprendront qu’au scénario 10.
+          Ils doivent aussi comprendre que le Thalmor poursuit deux projets. Les pièces dwemers qu’il achète partout, celles de la première feuille du dossier, servent à la machine géante d’Alinor. L’expédition vers l’Airain creux devait lui rapporter autre chose, la route de Masser et la clé. Si les joueurs ont mélangé les deux, leur contact les démêle quand il les retrouve autour d’un feu, à la fin du scénario 7. Vous savez, vous, que la machine géante est un colosse nommé le Numidium. Eux ne l’apprendront qu’au scénario 10.
         </p>
         <p>
           Il peut leur manquer la tablette ou le fragment, si Cassian les a pris et qu’ils n’ont pas réussi à les récupérer. Ce n’est pas grave. Le journal des Dwemers leur reste toujours, il suffit pour intéresser les mages de l’Empire, et le fragment les attend à Anvil. Ils partent donc pour la Cité impériale, où se trouvent les seules personnes capables de comprendre ces plans jusqu’au bout.

@@ -46,13 +46,13 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Les volets sont encore fermés et les clients dorment à l’étage. L’aubergiste a poussé les bancs contre le mur pour
+          Les volets sont encore fermés et les clients dorment à l’étage. L’aubergiste a poussé les bancs contre le mur pour
             laver le sol, et il a allumé la lanterne de fer qui pend au-dessus de votre table. Elle éclaire vos mains et le bord
             des bols. Le reste de la salle est dans le noir. Tout au fond, près de la porte de derrière, vous devinez une petite
             table avec un verre de vin que personne n’a bu.
           </p>
           <p>
-            Votre contact vous attendait. Il a les yeux rouges de quelqu’un qui a peu dormi. Il pose trois lettres devant
+          Votre contact vous attendait. Il a les yeux rouges de quelqu’un qui a peu dormi. Il pose trois lettres devant
             vous, l’une après l’autre, et il met un bol sur chacune pour qu’elles restent à plat. La première est écrite sur du
             papier d’emballage, d’une main qui n’a pas l’habitude. La deuxième sent le ragoût. La troisième porte un beau cachet
             de marchand, et on l’a écrite si vite que l’encre a coulé.
@@ -87,7 +87,7 @@ export default function Page() {
         </p>
         <p>
           S’ils les refusent toutes, le contact se débrouille seul. Il passe deux jours à comparer de vieilles cartes de
-          mines, et il finit par trouver la borne. Le groupe perd alors autant de temps que s’il avait aidé le hameau, sans rien gagner en échange. Retirez donc 2 points d’Avance, selon la règle expliquée plus bas, et passez directement à la dernière veillée.
+          mines, et il finit par trouver la borne. Le groupe perd alors autant de temps que s’il avait aidé le hameau, sans rien gagner en échange. Retirez donc 2 points d’Avance, selon la règle expliquée plus bas, et passez directement à la dernière veillée. C’est le contact qui leur apprendra alors que le Thalmor cherche une tablette. Il le tient du traducteur Marelle, que le Thalmor fait travailler, ou de son apprentie Sera. Si ces deux-là ne parlent plus à personne depuis le scénario 4, il le tient de la libraire Nahla.
         </p>
         <p>
           Il se peut enfin que le contact ait été arrêté au scénario 4, parce que les personnages l’ont dénoncé à l’inquisiteur
@@ -98,19 +98,19 @@ export default function Page() {
         </p>
         <RuleBox title="L’Avance sur les éclaireurs" label="Règle">
           <p>
-            L’Avance est le nombre de jours que le groupe a gagnés sur le Thalmor. Le gros de l’expédition part dans huit jours.
+          L’Avance est le nombre de jours que le groupe a gagnés sur le Thalmor. Le gros de l’expédition part dans huit jours.
             Mais le Thalmor n’a plus de nouvelles des trois bergers qu’il a envoyés à la ruine, et il veut savoir pourquoi avant
             de déplacer tout le monde. Il enverra donc des éclaireurs dans quatre jours. Le groupe commence avec 4 points
             d’Avance. S’il n’a pas réussi à entendre la date du départ pendant la réunion du scénario 4, le contact a perdu une
             journée à l’obtenir, et le groupe commence avec 3 points seulement.
           </p>
           <p>
-            Retirez 2 points pour le hameau, 1 pour l’auberge et 2 pour le col. Ces chiffres comprennent l’aller, le retour et
+          Retirez 2 points pour le hameau, 1 pour l’auberge et 2 pour le col. Ces chiffres comprennent l’aller, le retour et
             une nuit de sommeil. Une journée de repos ou de détour coûte 1 point. Les deux jours de marche jusqu’à la ruine ne
             comptent pas, puisque les éclaireurs doivent les faire eux aussi.
           </p>
           <p>
-            Ce qui reste d’Avance décidera du nombre d’ennemis à la sortie de la ruine, au scénario 7. Dès que Vaelor, l’agent qui
+          Ce qui reste d’Avance décidera du nombre d’ennemis à la sortie de la ruine, au scénario 7. Dès que Vaelor, l’agent qui
             surveille le groupe, verra qu’il a quitté la ville, il lancera derrière lui les mercenaires qu’il aura eu le temps de réunir. S’il reste 2 points ou plus, il n’en aura trouvé que trois. À 1, il y en aura un de plus. À 0 ou moins, il y en aura deux de plus, et des
             éclaireurs seront déjà sur place. La partie n’est pas perdue pour autant. Elle sera seulement plus dure. Donnez ces
             chiffres aux joueurs avant qu’ils choisissent.
@@ -118,12 +118,12 @@ export default function Page() {
         </RuleBox>
         <RuleBox title="L’Attention du Thalmor" label="Règle">
           <p>
-            L’Attention est le compteur qui mesure ce que le Thalmor sait du groupe. Elle garde la valeur qu’elle avait à la fin du
+          L’Attention est le compteur qui mesure ce que le Thalmor sait du groupe. Elle garde la valeur qu’elle avait à la fin du
             scénario 4. Un test raté en ville l’augmente toujours de 1, et les moyens de la faire baisser qui n’ont pas encore
             servi restent disponibles. Les tests ratés au hameau ou au col ne la changent pas.
           </p>
           <p>
-            Une seule règle change. Quand elle atteint 6, le Thalmor n’envoie plus de convocation comme au scénario 4. Trois soldats attaquent les
+          Une seule règle change. Quand elle atteint 6, le Thalmor n’envoie plus de convocation comme au scénario 4. Trois soldats attaquent les
             personnages la nuit suivante, comme le raconte la dernière veillée, puis l’Attention redescend à 3. Elle cesse de
             compter quand le groupe part pour la montagne.
           </p>
@@ -188,7 +188,7 @@ export default function Page() {
           ce qu’on cherchait. Il en a si honte qu’il ne traverse plus la cour lorsque la doyenne s’y trouve.
         </p>
         <p>
-          Il ne se confie que si l’on réussit le test décrit dans « En jeu ». Il commence par parler du temps, puis il avoue, les yeux sur ses bottes.
+          Il ne se confie que si l’on réussit le test décrit dans « En jeu ». Il commence par parler du temps, puis il avoue, les yeux sur ses bottes. Il indique aussi le ravin où il a trouvé le métal. Ce ravin passe derrière le bosquet des pillards et longe le chemin qu’ils prennent. Ceux qui s’en servent pour se déplacer sans être vus ont +2 au test de Furtivité de cette nuit, pour l’embuscade comme pour la filature.
         </p>
         <p>
           « Il va pleuvoir, je crois. Enfin, peut-être pas. Écoutez, ce qu’ils cherchent, c’est moi qui l’ai. C’est de la vieille
@@ -197,10 +197,10 @@ export default function Page() {
           vous donne tout le coffret, mais ne lui dites pas qu’ils sont morts à ma place. »
         </p>
         <p>
-          Si Odran a parlé et que les pillards n’ont pas pris le coffret pendant la nuit, il tient parole au matin et le donne contre cette promesse. Le groupe y
-          trouve une tige d’airain qui donnera +2 à un seul test sur un mécanisme de la ruine, au scénario 6. S’il n’a rien
-          avoué, il essaie de déplacer le coffret tout seul à la tombée de la nuit. Les personnages postés
-          près de chez lui le verront traverser la cour avec, et les pillards aussi. Il faudra alors le protéger.
+          S’il n’a rien avoué, Odran essaie de déplacer le coffret tout seul à la tombée de la nuit. Les personnages postés près de chez lui le verront traverser la cour avec, et les pillards aussi. Il faudra alors le protéger.
+        </p>
+        <p>
+          Qu’il ait avoué ou non, Odran donne le coffret au matin à ceux qui ont empêché les pillards de le prendre, et il leur demande de garder son secret. Le groupe y trouve une tige d’airain qui donnera +2 à un seul test sur un mécanisme de la ruine, au scénario 6.
         </p>
 
         <BookHeading>Embuscade au bord du village</BookHeading>
@@ -237,7 +237,7 @@ export default function Page() {
           « La femme Orsel allait crier, répond Skerr. Vous étiez dehors, vous, chef. Elle me regardait et elle allait crier. »
         </p>
         <p>
-          Si on lui promet de le laisser partir, Ronvek livre Skerr et donne le billet de son acheteur. Il reste alors à décider
+          Si on lui promet de le laisser partir, Ronvek livre Skerr et donne le billet de son acheteur. Si on le lui refuse, il se bat, parce qu’il sait que la garde le pendrait avec Skerr. S’il obtient cette promesse, il s’en va avec le reste de sa bande. Il reste alors à décider
           du sort du prisonnier. Une partie du hameau veut le pendre tout de suite, l’autre veut l’amener à la garde. Mira
           demande aux personnages de trancher devant tout le monde, parce qu’ils n’ont perdu personne et qu’ils seront plus
           justes qu’elle. Il n’y a pas de bonne réponse prévue. Le hameau respectera leur décision, quelle qu’elle soit.
@@ -245,8 +245,7 @@ export default function Page() {
 
         <BookHeading>Filature jusqu’à la vieille pierre</BookHeading>
         <p>
-          Les joueurs peuvent enfin laisser les pillards prendre le coffret et les suivre dans le noir, avec un test de
-          Furtivité DD 12. Personne ne se bat cette nuit-là. Les pillards marchent jusqu’à une pierre dressée au bord du chemin des mines,
+          Les joueurs peuvent enfin laisser les pillards prendre le coffret et les suivre dans le noir. Un seul personnage marche devant et lance le dé pour tout le groupe, avec un test de Furtivité DD 12. Les autres le suivent d’assez loin pour qu’on ne les entende pas. Personne ne se bat cette nuit-là. Les pillards marchent jusqu’à une pierre dressée au bord du chemin des mines,
           où les attend un homme vêtu de gris. C’est un employé de Vaelor, l’agent du Thalmor que le groupe a vu à la réunion. Il
           ouvre le coffret, compte les morceaux et paie Ronvek. « Il ne manque plus que la tablette du vaisseau, dit-il, et
           celle-là n’est pas dans un village. Elle est au fond du puits d’admission. » Il parle de la tablette que le Thalmor veut prendre dans l’Airain creux, et du puits par lequel on entre dans la ruine. Puis il repart vers la ville.
@@ -300,7 +299,7 @@ export default function Page() {
           Le Thalmor la force à fouiller les voyageurs pour trouver des papiers scellés, et surtout le dossier des personnages.
           Elle porte une broche enchantée qui fait oublier son visage dès qu’on ne la regarde plus. Bren sait donc qu’il garde de la soupe pour une fille timide, mais il serait incapable de la décrire. L’affaire prend une seule
           journée et se joue en une soirée, sans quitter l’auberge. Si les joueurs ne s’en occupent jamais, Kesta signalera seulement au Thalmor que des voyageurs cherchaient
-          une borne, et c’est ainsi que Vaelor, l’agent qui surveille le groupe, devinera si vite où ils sont partis.
+          une borne, et cela aidera Vaelor, l’agent qui surveille le groupe, à deviner où ils sont partis.
         </p>
 
         <BookHeading>Une soirée à tendre l’oreille</BookHeading>
@@ -391,6 +390,9 @@ export default function Page() {
           Si Kesta est cachée ou si elle accepte de tromper Syllandil, les vols s’arrêtent sans que la garde s’en mêle, et Bren paie la somme entière. Il voudra
           tout de même savoir qui c’était. Si les personnages le lui disent, il reste un moment devant sa marmite. « Elle aurait pu me parler de cette dette », dit-il. Puis il remplit un bol et demande où il faut le lui porter.
         </p>
+        <p>
+          Il se peut enfin que Kesta se soit enfuie, par les toits ou après une discussion qui lui a fait peur. Les vols cessent aussi, mais Bren n’a personne à qui demander des comptes et il ne paie que vingt-cinq septims. L’Attention ne bouge pas, car la jeune femme se cache de Syllandil autant que du groupe et ne lui raconte rien.
+        </p>
       </BookSection>
 
       <BookSection title="Colère au col des bergers">
@@ -422,13 +424,13 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Vous montez depuis le matin entre deux pentes raides. La route tourne une dernière fois, puis elle s’arrête devant un
+          Vous montez depuis le matin entre deux pentes raides. La route tourne une dernière fois, puis elle s’arrête devant un
             tas de rochers plus hauts qu’un homme. Les trois chariots s’immobilisent derrière vous et les cochers
             serrent les freins en jurant. Vous passez la main sur la pierre la plus proche. Elle porte des marques de pioche toutes
             fraîches.
           </p>
           <p>
-            Quelqu’un vous appelle d’en haut. Ils sont cinq sur la pente de droite, enveloppés dans des couvertures, à l’abri
+          Quelqu’un vous appelle d’en haut. Ils sont cinq sur la pente de droite, enveloppés dans des couvertures, à l’abri
             de gros blocs. Une femme se lève avec un arc à la main. Elle doit dormir ici depuis plusieurs jours, car
             elle a les lèvres gercées et sa voix est enrouée. « Pas plus loin ! Dites à votre marchand de descendre aussi. Je veux
             voir tout le monde. »
@@ -475,7 +477,7 @@ export default function Page() {
           caisse, Ra’zzir décloue lui-même l’étiquette et la leur donne en les quittant, parce qu’il ne veut pas être pris avec.
         </p>
 
-        <BookHeading>La colère apaisée</BookHeading>
+        <BookHeading>La meneuse ouvre la route</BookHeading>
         <p>
           Les personnages peuvent donner la caisse à la meneuse. Elle comprend alors qu’ils ne sont pas du côté des étrangers qui ont emmené ses hommes. Elle ouvre aussitôt le passage et les conduit elle-même jusqu’à la borne, un peu plus haut sur le chemin des mines. En
           revanche, Ra’zzir perd un gros client et refuse de payer les trente septims qui restent. L’Attention monte de 1, parce
@@ -484,23 +486,20 @@ export default function Page() {
 
         <BookHeading>La promesse faite aux bergers</BookHeading>
         <p>
-          Ils peuvent aussi négocier pour que tout le monde passe et que Ra’zzir garde sa caisse. C’est un test de Discours DD 13.
+          Ils peuvent aussi négocier le passage sans prendre parti contre Ra’zzir. C’est un test de Discours DD 13.
           Pour la convaincre, les personnages doivent lui dire qu’ils vont eux-mêmes à l’Airain creux, la ruine où ses trois hommes ont disparu. C’est ce qui la décide.
         </p>
         <p>
           « Alors vous descendrez dans la ruine, vous, dit-elle. Nous, on n’a pas osé, et j’en suis malade. Nos hommes sont trois. Cherchez-les, et
-          revenez nous dire ce qu’ils sont devenus. Même s’ils sont morts. Surtout s’ils sont morts, parce que leurs mères
-          attendent. »
+          revenez nous dire ce qu’ils sont devenus. Même s’ils sont morts. Surtout s’ils sont morts, parce que leurs mères attendent. La caisse, je la garde. Vous me la redemanderez quand vous aurez quelque chose à me dire. »
         </p>
         <p>
-          Si le groupe promet, elle ouvre le passage et Ra’zzir paie la somme entière. L’Attention ne bouge pas. Notez bien cette
-          promesse. Au scénario 6, le groupe découvrira ce qui est arrivé aux trois bergers, et l’un des leurs viendra lui poser
+          Si le groupe promet, elle ouvre le passage. La caisse reste chez les bergers comme gage, et Ra’zzir traverse le col sans elle, avec l’étiquette qu’il remet aux personnages. Il paie la somme entière, parce que ses autres marchandises sont sauvées. Il écrira à son client que la caisse est retenue au col, le Thalmor croira à un simple retard et l’Attention ne bougera pas. Notez bien cette promesse. Au scénario 6, le groupe découvrira ce qui est arrivé aux trois bergers, et l’un des leurs viendra lui poser
           la question. La réponse décidera si les gens du col l’aident au scénario 7.
         </p>
         <p>
           Si le test échoue de 1 à 4 points, elle accepte aussi, mais elle exige que les personnages dégagent les rochers
-          eux-mêmes. Ils y passent l’après-midi et chacun perd 1d6 de Santé. Si l’échec est plus grave, elle garde un chariot
-          en gage jusqu’à leur retour et laisse passer les autres. Ra’zzir ne paie alors que la moitié de ce qu’il devait encore.
+          eux-mêmes. Ils y passent l’après-midi et chacun perd 1d6 de Santé. Si l’échec est plus grave, elle garde avec la caisse tout le troisième chariot et ses épices, et elle laisse passer les deux autres. Ra’zzir ne paie alors que la moitié de ce qu’il devait encore.
         </p>
 
         <BookHeading>Un chargement livré sans histoire</BookHeading>
@@ -526,8 +525,10 @@ export default function Page() {
           Ra’zzir a eu le temps d’arracher l’étiquette et la leur donne, mais il ne paie rien de plus.
         </p>
         <p>
-          Si un berger est mort par la faute des personnages, notez-le. Aucun montagnard ne les attendra à la sortie de la ruine, et les
-          gens du col les traiteront au scénario 7 comme s’ils leur avaient menti sur le sort des trois disparus.
+          Si le premier mort est un berger, les autres ramassent leur compagnon et s’écartent. Le passage est ouvert de force, et Ra’zzir va déposer sa caisse à la borne comme prévu. Notez cette mort. Aucun montagnard ne viendra parler aux personnages à la sortie de la ruine, et les gens du col leur seront hostiles au scénario 7, comme s’ils leur avaient menti sur le sort des trois disparus.
+        </p>
+        <p>
+          Si le groupe est passé sans rien promettre et sans tuer personne, les gens du col n’ont pas d’avis sur lui. Tout dépendra de ce qu’il répondra, à la sortie de la ruine, à celui des leurs qui viendra demander des nouvelles.
         </p>
       </BookSection>
 
@@ -582,13 +583,13 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Les derniers clients sont montés se coucher. La lanterne de fer est allumée au-dessus de votre table, et cette fois
+          Les derniers clients sont montés se coucher. La lanterne de fer est allumée au-dessus de votre table, et cette fois
             votre contact a étalé une carte à la place des lettres. Il l’a couverte de traits de crayon et il a
             renversé un peu de thé sur la mer. Il compare une dernière fois ses notes avec ce que vous savez du chemin des mines. Son doigt quitte la ville,
             monte le long d’un chemin presque effacé, puis s’arrête.
           </p>
           <p>
-            Il pose un petit caillou à cet endroit. « Voilà votre borne, dit-il. Elle était à moins d’une journée d’ici. Je l’ai
+          Il pose un petit caillou à cet endroit. « Voilà votre borne, dit-il. Elle était à moins d’une journée d’ici. Je l’ai
             cherchée partout, et des bergers s’assoient dessus pour manger. »
           </p>
         </ALire>
@@ -667,8 +668,7 @@ export default function Page() {
         <p>
           À 2 ou moins, il en sait peu. Pip, le garçon de courses de l’auberge, vient dire au revoir et refuse la pièce qu’on lui
           tend. « On m’a déjà payé. Un monsieur voulait savoir par quelle porte vous partiez. J’ai dit celle du nord, parce que
-          c’est celle de la montagne et qu’il m’aurait pas cru, sinon. Alors sortez par le sud et faites le tour. » Le Thalmor les
-          attendra au mauvais endroit, et le groupe quitte la ville sans être vu.
+          c’est celle de la montagne et qu’il m’aurait pas cru, sinon. Alors sortez par le sud et faites le tour. » Le Thalmor les attendra au mauvais endroit, et le groupe quitte la ville sans être vu. Vaelor trouvera leurs chambres vides dans la journée. Il connaît la ruine et il sait qu’ils ont lu la feuille qui en parle, si bien qu’il devinera où ils vont et enverra ses mercenaires derrière eux.
         </p>
         <p>
           Entre 3 et 5, le Thalmor surveille les personnages. En rentrant se coucher, un personnage croise dans une rue un visage qu’il a déjà vu le
@@ -688,8 +688,10 @@ export default function Page() {
         </p>
         <p>
           À Haltevoie, le Thalmor fouille la même nuit chez Celinne et y trouve la copie du dossier, si le groupe lui avait permis d’en faire
-          une. Tout cela n’empêche pas la suite, puisque chacun connaît maintenant le chemin de la ruine par cœur. Les
-          personnages auront seulement moins de preuves à montrer aux puissants qu’ils rencontreront au scénario 8. Si l’Attention atteint 6 plus tôt
+          une. Tout cela n’empêche pas la suite, puisque chacun connaît maintenant le chemin de la ruine par cœur. Les personnages auront seulement moins de preuves à montrer aux puissants qu’ils rencontreront au scénario 8.
+        </p>
+        <p>
+          Si l’Attention atteint 6 plus tôt
           dans la séance, jouez cette attaque la nuit suivante. L’enquête continue même si les papiers sont pris, parce que le contact se souvient de ce que disait la feuille de la ruine. La perte des papiers ne coûte alors aucun point d’Avance, puisque la borne n’y est pas encore notée.
         </p>
         <p>
@@ -699,7 +701,7 @@ export default function Page() {
         </p>
       </BookSection>
 
-      <BookSection title="Ce qu’on emporte sur le chemin des mines">
+      <BookSection title="Bagages pour le chemin des mines">
         <p>
           Avant de ranger les dés, calculez l’Avance qui reste, c’est-à-dire les jours que le groupe a gagnés sur le Thalmor. Avec 4 points au départ, un groupe qui n’a fait que l’auberge en
           garde 3. Il en garde 2 après le hameau ou le col, 1 s’il a ajouté l’auberge à l’un des deux, et 0 s’il a fait le hameau et le col. S’il a refusé les trois affaires, il en garde 2. Comptez 1 point de moins partout s’il a commencé avec 3. Retirez encore 1 pour chaque journée perdue en plus. Notez ce chiffre, puis gardez dans la liste les lignes qui
@@ -739,13 +741,13 @@ export default function Page() {
               quand: 'Scénario 8'
             },
             {
-              fait: 'Kesta a été livrée à la garde.',
-              change: 'Elle a décrit ceux qui l’ont arrêtée, et Bren ne loge plus le groupe. Le prix est déjà compté dans l’Attention.',
-              quand: 'Dès ce soir'
+              fait: 'Le groupe a promis à la meneuse du col de chercher ses trois bergers.',
+              change: 'Elle garde la caisse du Thalmor en gage. L’un des siens attendra le groupe à la sortie de la ruine pour savoir ce que les trois hommes sont devenus. S’il entend la vérité, les gens du col aideront les personnages contre les mercenaires.',
+              quand: 'Scénarios 6 et 7'
             },
             {
-              fait: 'Le groupe a promis à la meneuse du col de chercher ses trois bergers.',
-              change: 'L’un des siens l’attendra à la sortie de la ruine pour savoir ce qu’ils sont devenus. S’il entend la vérité, les gens du col aideront les personnages contre les mercenaires.',
+              fait: 'Le groupe a passé le col sans rien promettre et sans tuer personne, ou n’y est pas allé.',
+              change: 'Les gens du col n’ont rien contre lui. Leur aide dépendra de ce qu’il dira à l’homme venu demander des nouvelles des trois bergers, à la sortie de la ruine.',
               quand: 'Scénarios 6 et 7'
             },
             {

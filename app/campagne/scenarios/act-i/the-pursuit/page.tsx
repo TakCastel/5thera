@@ -67,13 +67,13 @@ export default function Page() {
 
         <BookHeading>Les compagnons d’évasion</BookHeading>
         <p>
-          <Pnj slug="srifa">S’rifa</Pnj>, la contrebandière khajiite de la cellule d’en face, guide le groupe si on lui a ouvert sa porte comme promis. Les Khajiits sont des hommes-chats et des femmes-chats, et S’rifa dit son nom au lieu de dire « je ». Elle a fait ce trajet des dizaines de fois avec des ballots de marchandises sur le dos. Une fois dans la nuit, au moment que les joueurs choisiront, ses conseils leur donnent +2 à un test. Si les personnages l’ont trahie ou laissée dans sa cellule, elle s’est échappée sans eux. Elle descend vers Puits-Maigre de son côté et ne se montre pas de la nuit.
+          <Pnj slug="srifa">S’rifa</Pnj>, la contrebandière khajiite de la cellule d’en face, guide le groupe si on lui a ouvert sa porte comme promis. Les Khajiits sont des hommes-chats et des femmes-chats, et S’rifa dit son nom au lieu de dire « je ». Elle a fait ce trajet des dizaines de fois avec des ballots de marchandises sur le dos. Une fois dans la nuit, au moment que les joueurs choisiront, ses conseils leur donnent +2 à un test. Si les personnages l’ont trahie ou laissée dans sa cellule, elle s’est échappée sans eux quand une secousse a fait tomber sa grille. Elle descend vers Puits-Maigre de son côté, ne se montre pas de la nuit et y arrivera la première.
         </p>
         <p>
           <Pnj slug="ammar-al-rihad">Ammar</Pnj>, l’homme qui avait volé le dossier au Thalmor, est là si les personnages l’ont tiré des mains de Larethil dans la cour du fort. Les soldats lui ont cassé deux côtes et il a besoin d’un bras pour marcher. Celui qui le soutient subit -2 à ses tests d’Athlétisme. Ammar refuse pourtant qu’on le porte. Il a honte de ralentir des gens qui ont risqué leur vie pour lui, et il s’excuse à peu près chaque fois qu’il trébuche.
         </p>
         <p>
-          Demandez aussi quels personnages portent encore aux poignets les fers des cachots. Ils les garderont tant que personne ne les aura ouverts. Une clé se présentera au milieu de la nuit, et sinon ils s’en débarrasseront à la halte du matin.
+          Demandez aussi quels personnages portent encore aux poignets les fers des cachots. Ils ont pu les ouvrir au fort avec une clé du gardien Brolin ou de la salle des casiers. Les autres subissent -2 à leurs tests d’Athlétisme tant qu’ils les gardent. Une clé se présentera au milieu de la nuit. Sinon, S’rifa pourra les ouvrir avec son épingle à la halte du matin, si elle est là, et le forgeron de Puits-Maigre a les outils pour le faire.
         </p>
         <p>
           Brolin, le gardien des cachots, et Quintus, un jeune soldat blessé à la jambe, ont peut-être suivi le groupe hors du fort. Dans ce cas, ils le quittent ici, sur le replat. Quintus ne peut pas courir et sa famille habite la vallée, du côté de l’Empire. Brolin n’a aucune envie d’entrer chez les Rougegardes, ni de passer la nuit à côté de S’rifa, qu’il a dénoncée aux soldats du fort. S’ils sont là tous les deux, il emmène le garçon en le tenant par l’épaule. Le Thalmor ne les suit pas, car il cherche des prisonniers en fuite vers l’ouest.
@@ -199,10 +199,10 @@ export default function Page() {
           « Je le veux. Du côté de l’Empire, le traité nous protège. En Lenclume, on tuerait nos soldats, et tout le monde saurait que nous étions au fort cette nuit. Où en est l’avis de recherche ? »
         </p>
         <p>
-          « Le cavalier est prêt. J’attends d’avoir une meilleure description des évadés. Il partira par la route une heure avant l’aube, et l’avis sera affiché dans les villages avant l’ouverture du marché. »
+          « Le cavalier est prêt. C’est un homme que nous payons, on le prendra pour un messager ordinaire. J’attends d’avoir une meilleure description des évadés. Il partira par la route une heure avant l’aube, et l’avis sera affiché dans les villages avant l’ouverture du marché. »
         </p>
         <p>
-          « Bien. Rappelez à vos hommes que je veux ces gens vivants. Je dois savoir ce qu’ils ont lu dans notre dossier et à qui ils en ont parlé. Après cela, il faudra les faire taire, comme tous ceux qui ont lu ces feuilles. »
+          « Bien. Écrivez qu’on cherche des voleurs, et ne parlez surtout pas de nous. Rappelez aussi à vos hommes que je veux ces gens vivants. Je dois savoir ce qu’ils ont lu dans notre dossier et à qui ils en ont parlé. Après cela, il faudra les faire taire, comme tous ceux qui ont lu ces feuilles. »
         </p>
         <p>
           La suite dépend de celui qui possède l’étui. Si c’est le groupe, Larethil ajoute : « Ils ont emporté l’étui avec les trois feuilles. Je veux les trois. » Si Larethil l’a repris, elle dit plutôt : « L’étui est revenu, mais quelqu’un avait décollé le cachet de cire, puis l’avait recollé. On a donc ouvert ce dossier avant nous, et on l’a peut-être recopié. S’il existe une copie, trouvez-la. Trouvez aussi la personne qui l’a faite. » Cette personne est S’rifa, la contrebandière, qui avait ouvert l’étui trois semaines avant l’attaque. Les joueurs l’apprendront à la halte du matin ou au village. Si elle est couchée près d’eux à ce moment-là, elle rentre la tête dans les épaules.
@@ -211,6 +211,9 @@ export default function Page() {
         <p>« Alors vous changerez de vêtements et vous irez les chercher ce matin, déguisés en marchands. »</p>
         <p>
           Si les personnages avaient passé un marché avec Elyndor au fort, et que c’est bien lui qui parle ici, ajoutez un échange. Larethil lui demande s’il a vu leurs visages dans la salle des casiers. « Non, répond-il. Il faisait trop sombre. » Les joueurs savent qu’il ment. Il les a laissés partir contre les ordres et il a peur que Larethil l’apprenne, donc il ne les décrira pas pour l’avis de recherche.
+        </p>
+        <p>
+          Si Elyndor s’est au contraire battu avec eux, ou s’il les a surpris en train de lui voler l’étui, il n’a pas besoin d’attendre une description. Faites-lui dire que l’avis est déjà écrit et qu’il a décrit lui-même les visages qu’il a vus.
         </p>
         <p>
           Les joueurs savent maintenant que la chasse s’arrêtera au lever du soleil, que leur description sera affichée au village et que de faux marchands viendront les y chercher. Un personnage peut rester à écouter encore un peu. Il entend alors Larethil parler de l’homme à qui elle doit rendre compte, « l’archimage Sul ». C’est Vaelion Sul, le grand adversaire de la campagne, celui qui a signé l’ordre contenu dans le dossier. Mais il faut attendre que tout le monde se soit éloigné avant de bouger, et cela coûte 1 de Distance.
@@ -244,7 +247,7 @@ export default function Page() {
 
         <BookHeading>Fenn sur le chemin de sa maison</BookHeading>
         <p>
-          Pour l’emmener, quelqu’un doit lui remettre la cheville en place et l’empêcher de crier, avec un test de Guérison ou de Survie DD 10. Si le test est vraiment raté, il crie et la Distance baisse de 1, mais il peut marcher. Fenn ouvre ensuite les fers de tout le monde avec sa clé. Il a grandi dans ces collines et il indique la suite du chemin, c’est-à-dire le goulet et le creux abrité où l’on peut attendre le jour.
+          Pour l’emmener, quelqu’un doit lui remettre la cheville en place et l’empêcher de crier, avec un test de Guérison ou de Survie DD 10. Si le test est vraiment raté, il crie et la Distance baisse de 1, mais il peut marcher. Fenn ouvre ensuite avec sa clé les fers de ceux qui en portent encore. Il a grandi dans ces collines et il indique la suite du chemin, c’est-à-dire le goulet et le creux abrité où l’on peut attendre le jour.
         </p>
         <p>
           Depuis son buisson, il a aussi entendu Larethil donner ses ordres. Si les personnages n’ont pas surpris sa conversation, il leur répète que les elfes partiront avant l’aube, qu’un avis de recherche sera affiché au village et que des soldats y viendront habillés en marchands. Au matin, Keld, le guetteur de Puits-Maigre, reconnaîtra ce garçon qu’il a vu grandir. Il laissera entrer ceux qui l’ont ramené, et les habitants les écouteront plus volontiers.
@@ -252,10 +255,10 @@ export default function Page() {
 
         <BookHeading>La clé prise à un blessé</BookHeading>
         <p>
-          Les personnages peuvent lui prendre sa clé, ouvrir leurs fers et repartir sans lui. Comme ils n’ont personne à soutenir, ils gagnent 1 de Distance. Mais les soldats du Thalmor trouvent Fenn dans son buisson quelques minutes plus tard. Il a très peur et il leur décrit tous les évadés. C’est la description qui manquait au Thalmor pour son avis de recherche, donc les portraits affichés au village seront ressemblants.
+          Les personnages peuvent lui prendre sa clé, ouvrir leurs fers et repartir sans lui. Comme ils n’ont personne à soutenir, ils gagnent 1 de Distance. Mais les soldats du Thalmor trouvent Fenn dans son buisson quelques minutes plus tard. Il a très peur et il leur décrit tous les évadés. Le Thalmor ajoute ces détails à son avis de recherche, donc les portraits affichés au village seront ressemblants.
         </p>
         <p>
-          Si le groupe s’éloigne sans rien lui prendre, il arrive la même chose à Fenn, et l’avis de recherche sera tout aussi précis. La Distance ne bouge pas, et les personnages gardent leurs fers jusqu’à la halte du matin.
+          Si le groupe s’éloigne sans rien lui prendre, il arrive la même chose à Fenn, et l’avis de recherche sera tout aussi précis. La Distance ne bouge pas, et ceux qui ont encore des fers aux poignets les gardent pour l’instant.
         </p>
 
         <BookHeading>Un cri pour attirer les soldats</BookHeading>
@@ -269,7 +272,7 @@ export default function Page() {
 
       <BookSection title="Le piège du goulet">
         <p>
-          Une bonne heure avant l’aube, le groupe a laissé les hautes herbes derrière lui et il arrive au pied des falaises qui barrent les collines. Le chemin s’enfonce entre deux grandes dalles de roche penchées l’une vers l’autre. C’est le goulet, un couloir d’une vingtaine de pas où l’on passe un par un. À pied, il n’y a pas d’autre chemin pour descendre. La route des cavaliers existe, mais elle fait un long détour par le nord et il faudrait la matinée pour la suivre en marchant.
+          Une bonne heure avant l’aube, le groupe a laissé les hautes herbes derrière lui et il arrive au pied des falaises qui barrent les collines. Le chemin s’enfonce entre deux grandes dalles de roche penchées l’une vers l’autre. C’est le goulet, un couloir d’une vingtaine de pas où l’on passe un par un. À pied, il n’y a pas d’autre chemin pour descendre. La route des cavaliers existe, mais elle fait un long détour par le nord et il faudrait la matinée pour la suivre en marchant. C’est par là que viendront les faux marchands du scénario 3. Ils mettront deux ou trois heures à cheval, même si le groupe bouche le goulet.
         </p>
         <p>
           Les soldats du Thalmor suivent toujours le groupe, et ils devront donc entrer dans ce couloir eux aussi. C’est la dernière occasion de les ralentir, et la seule de leur faire perdre complètement sa trace. À partir d’ici, la Distance peut monter jusqu’à 5.
@@ -410,7 +413,7 @@ export default function Page() {
           Si personne ne peut venir, les joueurs ouvrent leurs fers eux-mêmes avec une longue épine ramassée par terre. C’est un test de Crochetage DD 12. Un échec réveille le garde et il faut le neutraliser avant qu’il siffle. S’il siffle quand même, les personnages s’enfuient sous les traits des archers. Chacun perd 1d6 de Santé et ils partent sans arme.
         </p>
         <p>
-          Quelle que soit la façon dont il s’est libéré, le groupe repasse la frontière en courant. Larethil ne le fait pas poursuivre en Lenclume, parce que le jour se lève et que des bergers rougegardes pourraient voir ses soldats. Comme il n’a plus besoin de se cacher, il retraverse vite les herbes, passe le goulet et atteint le creux abrité au moment où le soleil paraît. Il lui reste ses vêtements, le bâtonnet d’os d’Ammar s’il l’a reçu, et l’arme du garde s’il a pu la prendre. S’il avait le dossier, il l’a perdu. Heureusement, S’rifa possède une copie de la feuille la plus utile, celle qui donne la position de la ruine, et la campagne peut continuer. Notez que le groupe a été capturé, car cela réduira le temps dont il dispose au village. De plus, Larethil a vu les personnages de près. Le cavalier qui doit afficher l’avis de recherche dans les villages attendait justement une bonne description. Elle la lui donne dès qu’elle découvre leur fuite, et les portraits seront ressemblants.
+          Quelle que soit la façon dont il s’est libéré, le groupe repasse la frontière en courant. Larethil ne le fait pas poursuivre en Lenclume, parce que le jour se lève et que des bergers rougegardes pourraient voir ses soldats. Comme il n’a plus besoin de se cacher, il retraverse vite les herbes, passe le goulet et atteint le creux abrité au moment où le soleil paraît. Il lui reste ses vêtements, le bâtonnet d’os d’Ammar s’il l’a reçu, et l’arme du garde s’il a pu la prendre. S’il avait le dossier, il l’a perdu. Heureusement, S’rifa possède une copie de la feuille la plus utile, celle qui donne la position de la ruine, et la campagne peut continuer. Notez que le groupe a été capturé, car cela réduira le temps dont il dispose au village. De plus, Larethil a vu les personnages de près. Elle avait retenu le cavalier qui doit afficher l’avis de recherche dans les villages, pour lui donner une bonne description. Il part dès qu’elle découvre leur fuite, et les portraits seront ressemblants.
         </p>
       </BookSection>
 
@@ -427,7 +430,7 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Proposez à chaque joueur de poser une question au personnage de son voisin. Il peut lui demander son nom, la raison de sa prison ou ce qu’il compte faire maintenant. Demandez aussi qui monte la garde et qui arrive à dormir un peu. S’il reste des fers aux poignets, on les ouvre ici, avec l’épingle de S’rifa ou à coups de pierre.
+          Proposez à chaque joueur de poser une question au personnage de son voisin. Il peut lui demander son nom, la raison de sa prison ou ce qu’il compte faire maintenant. Demandez aussi qui monte la garde et qui arrive à dormir un peu. S’il reste des fers aux poignets et que S’rifa est là, elle a enfin le temps de les ouvrir avec son épingle. Sans elle, il faudra les cacher sous ses manches jusqu’à la forge de Puits-Maigre.
         </p>
         <p>
           Si le groupe a encore l’étui de cuir pris au fort, il peut enfin lire les trois feuilles du dossier au calme. La liste d’achats montre que le Thalmor paie très cher des centaines de pièces de machines, livrées près d’Alinor, la capitale des Hauts-Elfes. Ces machines ont été construites par les Dwemers, un peuple disparu. La feuille de la ruine donne la position d’un lieu appelé l’Airain creux, mais dans le langage des arpenteurs, et personne ici ne sait la lire. La troisième feuille est un ordre, qui demande de faire taire quiconque a vu ces comptes. Il est signé Vaelion Sul, l’archimage du Thalmor à qui Larethil obéit. Les personnages comprennent donc pourquoi on les poursuit, sans savoir encore ce que le Thalmor construit. Si Ammar est là, il pourrait leur en dire plus, puisque c’est lui qui a volé ce dossier, mais il a trop mal pour parler longtemps. Il promet de tout leur expliquer au village, quand on lui aura bandé les côtes.
@@ -487,7 +490,7 @@ export default function Page() {
         </p>
       </BookSection>
 
-      <BookSection title="Ce que la nuit leur a coûté">
+      <BookSection title="Le prix d’une nuit de fuite">
         <p>
           Relisez cette liste avec les joueurs et gardez seulement les lignes qui correspondent à votre partie. La Distance, qui mesurait leur avance sur les soldats, se transforme en temps au village. Vous compterez ce temps sur une horloge, c’est-à-dire un cercle découpé en parts que nous appelons des crans. Chaque cran vaudra une demi-heure, et quand ils seront tous cochés, trois soldats du Thalmor déguisés en marchands entreront dans Puits-Maigre. Chaque personnage gagne aussi +1 dans une compétence qu’il a utilisée quand quelque chose était en jeu.
         </p>

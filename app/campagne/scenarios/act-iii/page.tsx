@@ -40,7 +40,7 @@ export default function Page() {
 
       <BookSection title="Des évadés invités au palais">
         <p>
-          Jusqu’ici, les personnages se cachaient. À l’acte I, ils se sont évadés d’une prison impériale pendant que le Thalmor la brûlait. À l’acte II, ils ont descendu une ruine des Dwemers, un peuple d’ingénieurs disparu, et ils en ont rapporté de quoi traverser le Vide, l’espace noir qui sépare leur monde de ses deux lunes. Ils ont la tablette où sont gravés les plans et la route, ou au moins le journal des ingénieurs. Ils ont sans doute aussi le fragment, un petit cristal bleu qui sert de clé à quelque chose.
+          Jusqu’ici, les personnages se cachaient. À l’acte I, ils se sont évadés d’une prison impériale pendant que le Thalmor la brûlait. À l’acte II, ils ont descendu une ruine des Dwemers, un peuple d’ingénieurs disparu, et ils en ont rapporté de quoi traverser le Vide, l’espace noir qui sépare leur monde de ses deux lunes. Ils ont la tablette où sont gravés les plans et la route, ou au moins le journal des ingénieurs. Ils ont sans doute aussi le fragment, un petit cristal bleu qui ouvre une machine sur Masser. Le journal ne dit pas laquelle.
         </p>
         <p>
           Ils viennent de passer trois semaines sur la route, et leur découverte a voyagé plus vite qu’eux. Leur contact de l’acte II avait écrit aux mages de la capitale pour annoncer leur visite. Au palais, on ouvre ces lettres. Des gens importants veulent maintenant les recevoir, et le Thalmor, qui a ses informateurs dans la maison, sait lui aussi qu’ils arrivent.
@@ -69,12 +69,12 @@ export default function Page() {
           Les personnages attendent depuis trois jours qu’on leur ouvre l’entrepôt d’Anvil quand la flotte des Hauts-Elfes attaque la ville. Ils défendent la porte du port ou vont détruire les machines de guerre installées sur la digue. Au cœur de la bataille, une voix sort de l’eau des seaux et des bassins pour demander aux habitants de se rendre. C’est celle de l’archimage <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, dont ils avaient lu le nom dans le dossier.
         </p>
         <p>
-          Ils comprennent en chemin que cette attaque sert surtout à détourner l’attention. Pendant que la ville se bat, cinq hommes du Thalmor viennent voler la pierre. Au même moment, un bâtiment prend feu avec quarante habitants à l’intérieur. Les joueurs doivent choisir où ils courent, et c’est la scène à préparer avec le plus de soin. Ils repartiront toujours avec la pierre, mais elle sera fêlée s’il a fallu la repêcher. Le soir, Serena les laisse partir à condition que son assistant, <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, aille vivre au bastion pour les aider et lui écrire.
+          Ils comprennent en chemin que cette attaque sert surtout à détourner l’attention. Pendant que la ville se bat, cinq hommes du Thalmor viennent voler la pierre. Au même moment, un bâtiment prend feu avec quarante habitants à l’intérieur. Les joueurs doivent choisir où ils courent, et c’est la scène à préparer avec le plus de soin. Ils repartiront toujours avec la pierre, mais elle sera fêlée s’il a fallu la repêcher. Le soir, la légate Serena les laisse partir à condition que son assistant, <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, aille vivre au bastion pour les aider et lui écrire.
         </p>
 
         <TitreScenario id="act-iii/the-rumor-of-walk-brass" />
         <p>
-          Sur la route du retour, le groupe découvre ce que le Thalmor cachait à Alinor depuis le début de la campagne. Les pièces de la liste d’achats étaient celles du Numidium. Tiber Septim, le fondateur de l’Empire, avait autrefois conquis le continent avec ce géant, et Vaelion vient de finir de le reconstruire. On ne peut pas le blesser. Il dérègle le monde autour de lui, au point que le groupe se réveille un matin avec deux souvenirs différents de la même nuit.
+          Sur la route du retour, le groupe découvre ce que le Thalmor cachait à Alinor depuis le début de la campagne. Les pièces de la liste d’achats étaient celles du Numidium. Tiber Septim, le fondateur de l’Empire, avait autrefois conquis le continent avec ce géant, et l’archimage Vaelion vient de finir de le reconstruire. On ne peut pas le blesser. Il dérègle le monde autour de lui, au point que le groupe se réveille un matin avec deux souvenirs différents de la même nuit.
         </p>
         <p>
           En interrogeant des témoins, les personnages comprennent que le géant s’arrête chaque fois qu’on voit Masser dans le ciel. Le savant <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, que Caeso a envoyé au bastion, leur explique pourquoi. Les lunes obligent le monde à garder une seule histoire, et une très vieille machine installée sur Masser commande les lunes. Les anciens explorateurs l’appelaient la Clé du Treillis. Pendant un grand conseil, les alliés du groupe se disputent sur ce qu’il faudra en faire, puis on décide de partir.
@@ -82,10 +82,10 @@ export default function Page() {
 
         <TitreScenario id="act-iii/dawn-of-cyrodiil" />
         <p>
-          Il reste moins de trois semaines. Le navire, nommé l’Espoir de Cyrodiil, est presque prêt, car ses alliés ont retrouvé une vieille coque dwemer que l’Empire gardait dans un hangar sans l’avoir identifiée. Il manque trois pièces, et le groupe va les chercher dans un dépôt militaire, dans une bibliothèque hantée et dans un marais. Dans ce marais, il retrouve la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, l’officière qui avait attaqué le fort au scénario 1. Punie pour avoir laissé fuir les évadés, elle ramasse maintenant du matériel pour le navire de Vaelion.
+          Il reste moins de trois semaines. Le navire, nommé l’Espoir de Cyrodiil, est presque prêt, car ses alliés ont retrouvé une vieille coque dwemer que l’Empire gardait dans un hangar sans l’avoir identifiée. Il manque trois pièces, et le groupe va les chercher dans un dépôt militaire, dans une bibliothèque hantée et dans un marais. Dans ce marais, il retrouve la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, l’officière qui avait attaqué le fort au scénario 1. Punie pour avoir laissé fuir les évadés, elle ramasse maintenant du matériel pour le navire de l’archimage Vaelion.
         </p>
         <p>
-          À chaque retour, on s’aperçoit que quelque chose a été abîmé sur le chantier. Un employé serviable, <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, est payé par le Thalmor. Les joueurs ont trois occasions de le démasquer. Pendant ce temps, l’armée ennemie cherche le bastion et s’en approche.
+          À chaque retour, on s’aperçoit que quelque chose a été abîmé sur le chantier. Un employé serviable, <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, est payé par le Thalmor. Les joueurs ont trois occasions de le démasquer. Pendant ce temps, l’armée ennemie cherche le bastion et s’en approche. L’archimage l’a voulu ainsi, parce qu’il a besoin que le groupe apporte le fragment sur la lune, dans un navire fini trop vite.
         </p>
 
         <TitreScenario id="act-iii/course-to-the-stars" />
@@ -99,7 +99,7 @@ export default function Page() {
           La date du départ est le point que vos joueurs discuteront le plus, alors prenez le temps de bien la comprendre. Trois faits l’expliquent, et Irius les donne tous au scénario 10.
         </p>
         <p>
-          D’abord, le colosse s’arrête quand on voit Masser. À la nouvelle lune, on ne la voit plus du tout. Il marchera donc plusieurs jours et plusieurs nuits de suite, et le monde n’aura plus le temps de se réparer derrière lui. Ensuite, c’est la première nouvelle lune depuis qu’il est entier, et c’est pour cela que la précédente n’avait rien détruit. Enfin, le journal des Dwemers dit que la route de la lune ne s’ouvre que le soir où les deux lunes s’alignent. Ce mois-ci, ce soir tombe deux jours avant la nouvelle lune. Le suivant viendra trop tard.
+          D’abord, le colosse s’arrête quand on voit Masser. À la nouvelle lune, on ne la voit plus du tout. Il marchera donc plusieurs jours et plusieurs nuits de suite, et le monde n’aura plus le temps de se réparer derrière lui. Ensuite, ce sera la première nouvelle lune depuis qu’il est entier. La précédente est tombée le jour de la bataille d’Anvil, pendant qu’on lui posait sa dernière pièce, et c’est pour cela qu’elle n’avait rien détruit. Enfin, le journal des Dwemers dit que la route de la lune ne s’ouvre que le soir où les deux lunes s’alignent. Ce mois-ci, ce soir tombe deux jours avant la nouvelle lune. Le suivant viendra trop tard.
         </p>
         <p>
           Le navire part donc ce soir-là, quoi que fassent les joueurs. Ce qui dépend d’eux, c’est l’état du vaisseau et la distance qui sépare encore l’ennemi du bastion.
@@ -109,10 +109,10 @@ export default function Page() {
             La Coque mesure la solidité du vaisseau. Elle commence à 6 et perd 1 point à chaque avarie, sans descendre sous 2 avant le décollage. Une avarie est un défaut que le navire garde. Le groupe en récolte une s’il a refusé tous les commanditaires, si la pierre d’Anvil s’est fêlée ou si le saboteur a pu agir sans être vu. Le scénario 11 en ajoute d’autres. Il faut au moins 2 points de Coque pour pouvoir rentrer de la lune.
           </p>
           <p>
-            L’horloge commence au scénario 10. C’est un cercle divisé en huit cases, qui mesure l’approche de l’armée du Domaine aldmeri, l’État des Hauts-Elfes. Il y en a neuf si les personnages ont gardé la dépêche de Livia, une courrière rencontrée au scénario 10. Vous cochez une case quand le groupe perd du temps. Le scénario 10 en coche deux au maximum, et les trois voyages du scénario 11 en prennent cinq. Si au moins deux commanditaires sont encore alliés du groupe au début du scénario 11, effacez une case.
+            L’horloge commence au scénario 10. C’est un cercle divisé en huit cases, qui mesure l’approche de l’armée du Domaine aldmeri, l’État des Hauts-Elfes. Il y en a neuf si les personnages ont gardé la dépêche de Livia, une messagère rencontrée au scénario 10, parce que cette lettre permet de détourner l’armée. Vous cochez une case quand le groupe perd du temps. Le scénario 10 en coche deux au maximum, et les trois voyages du scénario 11 en prennent cinq. Au début du scénario 11, effacez une case si au moins deux commanditaires sont encore alliés du groupe, et cochez-en une si celui qui prête le bastion a rompu l’accord.
           </p>
           <p>
-            Quand toutes les cases sont cochées, l’armée a trouvé le bastion. Le groupe termine tout de même ses voyages, mais le vaisseau devra partir sous les tirs et subira une avarie. Cela n’arrive pas si les personnages ont fait attaquer Alinor, la capitale ennemie, car cette armée est alors restée chez elle.
+            Quand toutes les cases sont cochées, l’agent Vaelor donne l’adresse du bastion à l’armée, qui l’encercle. Le groupe termine tout de même ses voyages, mais le vaisseau devra partir sous les tirs et subira une avarie. Cela n’arrive pas si les personnages ont fait attaquer Alinor, la capitale ennemie, car cette armée est alors restée chez elle.
           </p>
           <p>
             Pendant cet acte, les DD vont de 12 à 17 et les compétences peuvent monter jusqu’à 8. À la fin du dernier scénario, chaque personnage gagne un +1 supplémentaire.

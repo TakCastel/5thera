@@ -71,9 +71,9 @@ export default function Page() {
           questions. Il interroge donc les aubergistes, les guérisseurs et les marchands, et il attend.
         </p>
         <p>
-          Si les personnages ont encore l’étui, Vaelor veut le reprendre. Si le Thalmor l’a récupéré au scénario 1 ou 2, il a
+          Si les personnages ont encore l’étui, l’agent Vaelor veut le reprendre. Si le Thalmor l’a récupéré au scénario 1 ou 2, il a
           remarqué que le cachet avait été décollé puis recollé. Il sait donc qu’on a lu ces papiers et sans doute qu’on les a
-          copiés. Dans ce cas, Vaelor cherche la copie et la liste de ceux qui l’ont eue sous les yeux.
+          copiés. Dans ce cas, l’agent cherche la copie et la liste de ceux qui l’ont eue sous les yeux.
         </p>
         <RuleBox title="L’Attention" label="Règle">
           <p>
@@ -88,12 +88,12 @@ export default function Page() {
             et qu’il obtient quand même ce qu’il voulait.
           </p>
           <p>
-            À 3, Vaelor possède une description du groupe. Le contact l’apprend, prend peur et donne ses rendez-vous dans une
+            À 3, l’agent Vaelor possède une description du groupe. Le contact l’apprend, prend peur et donne ses rendez-vous dans une
             cave au lieu de la librairie. L’aubergiste, à qui l’on a posé des questions, prétend qu’il n’a plus de chambre. Le
             groupe peut alors dormir au dispensaire de Maren, où l’on ne demande pas de nom.
           </p>
           <p>
-            À 6, Vaelor fait arrêter les personnages. Jouez alors la scène « Face à l’inquisiteur », plus bas, puis redescendez
+            À 6, l’agent Vaelor fait arrêter les personnages. Jouez alors la scène « Face à l’inquisiteur », plus bas, puis redescendez
             l’Attention à 3.
           </p>
           <p>
@@ -176,7 +176,7 @@ export default function Page() {
             scribe <Pnj slug="scribe-pellan-wyr">Pellan Wyr</Pnj>, qui travaille aux archives avec Celinne. Il se plaint à qui
             veut l’entendre qu’on a réservé neuf rayons entiers en une seule nuit et qu’il n’a plus le droit d’y toucher. Tous
             ces livres parlent des Dwemers ou des lunes. Laissez les joueurs s’étonner de ces lunes. C’est le premier indice
-            d’un voyage que Vaelion Sul prépare en secret, et la ruine de l’Airain creux leur en dira plus au scénario 6.
+            d’un voyage que l’archimage Vaelion Sul prépare en secret, et la ruine de l’Airain creux leur en dira plus au scénario 6.
           </p>
         </RuleBox>
         <RuleBox title="Les faux savants de Sentinelle" label="Si vous jouez à Sentinelle">
@@ -187,9 +187,7 @@ export default function Page() {
             ils paient bien, on évite de leur poser des questions.
           </p>
           <p>
-            Dans cette ville, on avance avec de l’argent et des services rendus. Un pot-de-vin donne +2 en Discours. Mais quand
-            l’Attention atteint 3, puis quand elle atteint 6, la personne que le groupe a payée raconte au Thalmor ce qu’elle
-            sait de lui.
+            Dans cette ville, on avance avec de l’argent et des services rendus. Un pot-de-vin donne +2 en Discours. Mais la première fois que l’Attention atteint 3, la personne que le groupe a payée prend peur et raconte au Thalmor ce qu’elle sait. L’Attention monte alors de 1, et cela n’a pas d’autre conséquence.
           </p>
           <p>
             Pour annoncer le Thalmor, faites parler les marchands du port. Ils racontent que des acheteurs étrangers paient la
@@ -259,20 +257,20 @@ export default function Page() {
         </p>
         <p>
           Pour le tromper, il faut réussir un test de Discours DD 11. À Haltevoie, les faux papiers de Riven donnent +2. En cas
-          d’échec, Oren laisse entrer le groupe, mais il écrit « à revoir » dans la marge. Vaelor lira cette note, et l’Attention
+          d’échec, Oren laisse entrer le groupe, mais il écrit « à revoir » dans la marge. L’agent Vaelor lira cette note, et l’Attention
           monte de 1. Elle ne monte pas de 2, même avec les papiers de Riven, car Oren a un doute sur l’histoire des voyageurs
-          sans avoir découvert que les papiers étaient faux. Si les personnages donnent leurs vrais noms, elle monte aussi de 1, parce que Vaelor a la liste des
+          sans avoir découvert que les papiers étaient faux. Si les personnages donnent leurs vrais noms, elle monte aussi de 1, parce que l’agent a la liste des
           prisonniers du fort. Les vrais noms sont pourtant sans danger si la sergente Dalia Cassia les a déclarés morts au
           scénario 1, puisque plus personne ne les cherche sur cette liste.
         </p>
         <p>
-          Les joueurs peuvent aussi payer Oren pour qu’il écrive ce qu’ils lui dictent. Il accepte sans test, car on le lui
+          Les joueurs peuvent aussi glisser vingt septims à Oren, dans la monnaie de l’Empire, pour qu’il écrive ce qu’ils lui dictent. Il accepte sans test, car on le lui
           propose toutes les semaines. Mais il garde pour lui une seconde page, avec une description fidèle des voyageurs, et il
-          la vend ensuite. Vaelor l’achètera le soir de la réunion, et l’Attention montera de 1 à ce moment-là.
+          la vend ensuite. L’agent Vaelor l’achètera le soir de la réunion, et l’Attention montera de 1 à ce moment-là.
         </p>
         <p>
           Pip, le garçon de courses de l’auberge, connaît cette habitude d’Oren et en parlera si on est aimable avec lui. Les
-          personnages peuvent alors racheter la page avant Vaelor, pour le double de ce qu’ils ont donné à la porte. L’Attention
+          personnages peuvent alors racheter la page avant l’agent Vaelor, pour quarante septims. L’Attention
           ne monte donc pas le soir de la réunion. Comme c’est une façon de corriger un registre, elle baisse même de 1, à
           condition que le groupe n’ait pas déjà utilisé ce moyen ailleurs.
         </p>
@@ -294,22 +292,21 @@ export default function Page() {
           boutique, cache une deuxième sortie sur la ruelle de l’ouest. Elle laisse les clients s’en servir contre une pièce.
         </p>
         <p>
-          Lysa est payée par Vaelor pour lui décrire les nouveaux venus. Quand l’Attention arrive à 3, c’est elle qui a parlé du
-          groupe. La libraire Nahla, que les personnages rencontreront le lendemain, le sait et le leur dira contre un peu
-          d’argent. Ils peuvent alors retourner voir Lysa et la payer pour qu’elle donne une fausse description. Elle commence à
-          avoir peur de Vaelor et elle accepte volontiers. Cela compte comme corriger une description,
+          Lysa est payée par l’agent Vaelor pour lui décrire les nouveaux venus. Quand l’Attention arrive à 3, c’est elle qui a parlé du
+          groupe. La libraire Nahla, que les personnages rencontreront le lendemain, le sait et le leur dira contre vingt septims. Ils peuvent alors retourner voir Lysa et lui donner dix septims pour qu’elle décrive des gens qui ne leur ressemblent pas. Elle commence à
+          avoir peur de l’agent et elle accepte volontiers. Cela compte comme corriger une description,
           et l’Attention baisse de 1 si le groupe n’a pas déjà utilisé ce moyen.
         </p>
         <p>
           Les joueurs peuvent préférer un marchand honnête du marché. Il paie le juste prix, mais il exige une signature sur un
-          reçu. Vaelor se fait montrer ces reçus chaque soir, et l’Attention monte de 1.
+          reçu. L’agent Vaelor se fait montrer ces reçus chaque soir, et l’Attention monte de 1. À Haltevoie, la garde est obligée de les lui apporter. À Sentinelle, où il n’a aucun droit, il paie un employé de la douane pour les voir.
         </p>
 
         <BookHeading>Le visiteur du dispensaire</BookHeading>
         <p>
           <Pnj slug="healer-maren-dusk">Maren Dusk</Pnj> dirige un dispensaire consacré à Mara, la déesse de la compassion. Elle
           soigne une Blessure par nuit, sans test. On peut dormir chez elle sans donner de nom, à condition de porter des seaux
-          et de changer des draps avec ses aides. Vaelor est venu la voir, parce qu’il pense que les évadés du fort ont des
+          et de changer des draps avec ses aides. L’agent Vaelor est venu la voir, parce qu’il pense que les évadés du fort ont des
           brûlures à faire soigner. Le deuxième jour, elle prend un personnage à part pour le prévenir. Si le groupe ne va pas
           chez elle, elle le lui dira quand il y conduira la jeune Sera, une apprentie en danger qu’il rencontrera ce
           jour-là. S’il n’y va pas du tout, Pip, le garçon de courses, répétera l’histoire à l’auberge.
@@ -399,17 +396,16 @@ export default function Page() {
           Le groupe peut la conduire au dispensaire, où Maren acceptera de la cacher parmi ses aides. Pour semer l’homme en
           chemin, il faut un test de groupe en Furtivité DD 12, que la moitié des personnages doit réussir. S’ils échouent, ils
           finissent par le semer aussi, mais il a bien vu leurs visages et l’Attention monte de 1. S’ils préfèrent
-          l’assommer dans une ruelle, prenez le profil du soldat en civil, dans le tableau des adversaires. Vaelor s’aperçoit le soir même que son homme manque, et
+          l’assommer dans une ruelle, prenez le profil du soldat en civil, dans le tableau des adversaires. L’agent Vaelor s’aperçoit le soir même que son homme manque, et
           l’Attention monte également de 1.
         </p>
         <p>
           Une fois à l’abri, Sera rend le livre. Elle a lu un billet adressé à son maître et elle sait que les Hauts-Elfes ont
-          besoin de lui demain soir pour traduire un texte devant plusieurs personnes. Elle connaît les lieux et les décrit au
-          groupe, qui aura +2 à son premier test pendant la réunion.
+          besoin de lui demain soir pour traduire un texte devant plusieurs personnes. Elle connaît les lieux et les décrit au groupe. À Haltevoie, c’est la maison où elle habite. À Sentinelle, c’est l’entrepôt des Trois Jarres, où l’on a déjà fait travailler son maître. Grâce à elle, le groupe aura +2 à son premier test pendant la réunion.
         </p>
         <p>
           Les personnages peuvent aussi prendre le livre et la laisser dans la rue. Ils ne courent aucun risque, et Nahla
-          tient parole en leur faisant rencontrer le contact le soir même. Mais Sera disparaît la nuit suivante. Vaelor l’a fait enlever, parce qu’un vieil homme qui veut revoir son
+          tient parole en leur faisant rencontrer le contact le soir même. Mais Sera disparaît la nuit suivante. L’agent Vaelor l’a fait enlever, parce qu’un vieil homme qui veut revoir son
           apprentie ne refuse plus rien. Pip apporte la nouvelle au matin du troisième jour.
         </p>
       </BookSection>
@@ -424,7 +420,7 @@ export default function Page() {
           Avant même de les saluer, il cherche des yeux les trois plumes autour d’un œil, sur le cachet du dossier. Si le groupe a
           perdu l’étui, il regarde le dessin que S’rifa a recopié au bas de sa feuille, ou l’avis de recherche arraché à Puits-Maigre,
           qui porte la même marque. Il l’a déjà vue en ville, sur un
-          document signé par Vaelor. Il comprend
+          document signé par l’agent Vaelor. Il comprend
           que ceux qui pourchassent les personnages sont déjà à l’œuvre dans sa propre ville, et il a peur. Faites faire le test
           pour gagner sa confiance, en Discours ou en Savoir, DD 13, avec +2 si l’on montre le bâtonnet d’os d’Ammar. S’il est
           raté, le contact parle quand même, mais il demande un gage, qui peut être une arme de valeur ou une feuille du dossier.
@@ -479,8 +475,7 @@ export default function Page() {
         <p>
           La deuxième feuille place l’Airain creux dans les montagnes voisines de la ville, à deux jours de marche. Elle mesure le
           chemin à partir d’une vieille borne de pierre qui porte le numéro sept. Celui qui trouvera cette borne trouvera la
-          ruine. Mais le contact ignore où elle se dresse, et le relevé de Nahla n’aide pas, car il décrit l’intérieur des mines
-          et aucune route. Trouver la borne sera le but du scénario 5.
+          ruine. Mais le contact ignore où elle se dresse. Le relevé de mines de Nahla montre bien les galeries creusées autour de l’Airain creux et les vieilles bornes plantées au-dessus, et c’est pour cela que le Thalmor le cherche. Seulement, il ne donne ni le numéro de ces bornes ni la route qui les relie à la ville. Trouver la borne sera le but du scénario 5.
         </p>
         <p>
           La troisième feuille est l’ordre de l’archimage Vaelion Sul : quiconque a lu ces comptes ne doit plus pouvoir en parler.
@@ -515,8 +510,11 @@ export default function Page() {
         <p>
           Le soir du troisième jour, les personnages vont écouter le Thalmor. Ils savent où il se réunit, mais ils ignorent
           pourquoi. S’ils réussissent, ils sauront quand l’ennemi part pour l’Airain creux et comment il compte y entrer. S’ils
-          se font remarquer, Vaelor saura qu’ils sont dans la ville. Deux soldats en manteau civil gardent la rue, et il faut
+          se font remarquer, l’agent Vaelor saura qu’ils sont dans la ville. Deux soldats en manteau civil gardent la rue, et il faut
           d’abord choisir d’où écouter. Un petit plan détaille le lieu de la réunion dans chacune des deux villes.
+        </p>
+        <p>
+          Un joueur s’étonnera peut-être que le Thalmor se cache à Haltevoie, où il a le droit d’enquêter en plein jour. C’est que les autres justiciers de la ville ignorent tout du projet de l’archimage Vaelion Sul, et que ceux qui le préparent tiennent à ce qu’ils n’en sachent rien.
         </p>
         <p>
           Si le groupe décide de ne pas y aller, il ne risque rien. Le lendemain, le contact apprend par un porteur qu’une
@@ -607,7 +605,7 @@ export default function Page() {
           « Et ils en disent quoi, vos bergers ? »
         </p>
         <p>
-          Syllandil regarde Vaelor. « Nous n’avons pas encore de nouvelles, répond l’agent depuis la porte. Vous serez payé de
+          Syllandil regarde l’agent Vaelor. « Nous n’avons pas encore de nouvelles, répond l’agent depuis la porte. Vous serez payé de
           toute façon. »
         </p>
         <p>
@@ -643,8 +641,8 @@ export default function Page() {
 
         <BookHeading>Surgir au milieu de la réunion</BookHeading>
         <p>
-          Certains groupes voudront attaquer. Prévenez-les que cela fera beaucoup de bruit et que Vaelor se bat bien. S’ils y
-          vont quand même, les deux soldats accourent de la rue et Vaelor les aide jusqu’à sa première blessure. Syllandil remplit
+          Certains groupes voudront attaquer. Prévenez-les que cela fera beaucoup de bruit et que l’agent Vaelor se bat bien. S’ils y
+          vont quand même, les deux soldats accourent de la rue et l’agent les aide jusqu’à sa première blessure. Syllandil remplit
           la pièce de fumée par magie et s’enfuit avec lui. Cassian emmène ses affaires et s’en va, parce qu’il est payé pour une
           expédition et pas pour cette bagarre. Marelle reste caché sous la table. Il apprend au groupe les trois
           renseignements, c’est-à-dire la date, le chemin et l’existence d’un espion payé à la Lanterne sourde, mais l’Attention monte de 2 et l’expédition partira quand même à la date prévue.
@@ -654,7 +652,7 @@ export default function Page() {
       <BookSection title="Fuite dans les rues endormies">
         <p>
           Les personnages ont entendu ce qu’ils pouvaient et ils doivent maintenant repartir. La valeur de l’Attention dit si quelqu’un les a
-          remarqués. N’oubliez pas d’ajouter 1 si Vaelor a acheté ce soir la seconde page d’Oren, le commis de la porte. Si les
+          remarqués. N’oubliez pas d’ajouter 1 si l’agent Vaelor a acheté ce soir la seconde page d’Oren, le commis de la porte. Si les
           joueurs viennent d’attaquer la réunion, les conspirateurs sont déjà partis : passez directement à Marelle, sauf si
           l’Attention a atteint 6.
         </p>
@@ -662,13 +660,13 @@ export default function Page() {
           À 2 ou moins, personne n’a rien vu. Le groupe s’en va tranquillement et peut même s’attarder pour parler à Marelle.
         </p>
         <p>
-          Entre 3 et 5, Vaelor a entendu quelque chose. Une chaise racle le plancher et il dit « Là », en montrant l’endroit où
+          Entre 3 et 5, l’agent Vaelor a entendu quelque chose. Une chaise racle le plancher et il dit « Là », en montrant l’endroit où
           se cache le groupe. Il faut s’enfuir, avec un test de groupe en Athlétisme ou en Furtivité DD 12. En cas d’échec, les
           joueurs choisissent ce qu’ils perdent. Ils peuvent abandonner un sac dans la course. Ils peuvent aussi le garder, mais
-          Vaelor voit alors l’un d’eux en pleine lumière et l’Attention monte de 1.
+          l’agent voit alors l’un d’eux en pleine lumière et l’Attention monte de 1.
         </p>
         <p>
-          Vaelor arrête la poursuite au premier carrefour. Un personnage caché tout près peut l’entendre donner ses ordres.
+          L’agent Vaelor arrête la poursuite au premier carrefour. Un personnage caché tout près peut l’entendre donner ses ordres.
           « Laissez-les partir, dit-il aux soldats. Je préfère savoir où ils dorment et qui ils vont voir. Vous, vous restez ici
           cette nuit, et vous notez qui sort. » Il
           compte sur les personnages pour le mener à d’autres gens qui ont lu le dossier.
@@ -682,7 +680,7 @@ export default function Page() {
           Si personne ne les poursuit, les personnages peuvent aborder Théodric Marelle, le traducteur que le Thalmor force à
           travailler. À Haltevoie, il est chez lui. Les autres sont partis, et il reste assis devant son verre d’eau, la porte du
           palier ouverte. À Sentinelle, il quitte l’entrepôt seul et rentre à petits pas le long du quai. Si les joueurs ont attaqué la réunion, il est encore caché
-          sous la table. Il prend d’abord les personnages pour des hommes de Vaelor et il a très peur.
+          sous la table. Il prend d’abord les personnages pour des hommes de l’agent Vaelor et il a très peur.
         </p>
         <p>
           Il ne pense qu’à Sera, son apprentie, qui n’est pas rentrée la veille. Si le groupe l’a mise à l’abri au dispensaire et
@@ -708,7 +706,7 @@ export default function Page() {
 
       <BookSection title="Face à l’inquisiteur">
         <p>
-          Cette scène se joue seulement si l’Attention atteint 6, à la sortie de la réunion ou à un autre moment. Vaelor fait
+          Cette scène se joue seulement si l’Attention atteint 6, à la sortie de la réunion ou à un autre moment. L’agent Vaelor fait
           arrêter le groupe, et c’est Syllandil, l’inquisiteur aux cheveux blancs, qui l’interroge. À Haltevoie, la garde de la
           ville conduit les personnages dans une salle d’audience, avec un greffier et une convocation au nom qu’ils ont donné à
           la porte. À Sentinelle, où le Thalmor n’a pas le droit d’arrêter les gens, on les enlève de nuit et ils se retrouvent
@@ -740,8 +738,8 @@ export default function Page() {
         <BookHeading>Un mensonge bien raconté</BookHeading>
         <p>
           Les personnages peuvent inventer une réponse, avec un test de Discours DD 15. S’ils réussissent, Syllandil les croit, les
-          relâche et envoie Vaelor sur une fausse piste pendant quelques jours. S’ils échouent, il les relâche aussi, en les
-          remerciant, mais il a compris qu’ils mentaient. Vaelor les suit. Ils peuvent le semer avec un test de Furtivité DD 14. S’ils n’y pensent pas ou
+          relâche et envoie l’agent Vaelor sur une fausse piste pendant quelques jours. S’ils échouent, il les relâche aussi, en les
+          remerciant, mais il a compris qu’ils mentaient. L’agent les suit. Ils peuvent le semer avec un test de Furtivité DD 14. S’ils n’y pensent pas ou
           s’ils ratent ce test, il découvre à qui ils parlent et l’Attention, qui venait de redescendre à 3, remonte à 4.
         </p>
 
@@ -775,7 +773,7 @@ export default function Page() {
         </p>
         <p>
           Sinon, ils peuvent sortir de force, avec deux soldats du Thalmor à affronter dans le couloir. S’ils perdent ou s’ils n’essaient
-          pas, Syllandil les fait relâcher au matin et Vaelor les suit, comme après
+          pas, Syllandil les fait relâcher au matin et l’agent Vaelor les suit, comme après
           un mensonge raté, avec le même test pour le semer.
         </p>
 
@@ -795,14 +793,14 @@ export default function Page() {
             competence: 'Discours',
             dd: 11,
             reussite: 'Il se doute bien qu’on lui ment, mais tout le monde a dit la même chose. Il écrit les faux noms et appelle le suivant.',
-            echec: 'Il laisse entrer le groupe mais note « à revoir » dans la marge du registre. Vaelor lira cette note.'
+            echec: 'Il laisse entrer le groupe mais note « à revoir » dans la marge du registre. L’agent Vaelor lira cette note.'
           },
           {
             situation: 'Conduire Sera au dispensaire',
             competence: 'Furtivité, test de groupe',
             dd: 12,
             reussite: 'Le soldat qui la suivait la perd dans la foule et n’a remarqué personne.',
-            echec: 'Sera arrive à l’abri, mais le soldat a vu les personnages et les décrira à Vaelor.'
+            echec: 'Sera arrive à l’abri, mais le soldat a vu les personnages et les décrira à l’agent Vaelor.'
           },
           {
             situation: 'Gagner la confiance du contact',
@@ -816,7 +814,7 @@ export default function Page() {
             competence: 'Furtivité',
             dd: 12,
             reussite: 'Le personnage est assez près pour entendre Syllandil dire que l’expédition part dans huit jours.',
-            echec: 'Raté de 1 à 4 points, il entend la date, mais Vaelor tourne la tête vers lui. Au-delà, il doit reculer avant de l’avoir entendue.'
+            echec: 'Raté de 1 à 4 points, il entend la date, mais l’agent Vaelor tourne la tête vers lui. Au-delà, il doit reculer avant de l’avoir entendue.'
           },
           {
             situation: 'Suivre la voix du traducteur pour connaître l’entrée',
@@ -836,8 +834,8 @@ export default function Page() {
             situation: 'Mentir à Syllandil pendant l’interrogatoire',
             competence: 'Discours',
             dd: 15,
-            reussite: 'Il croit le groupe, le relâche et envoie Vaelor sur une fausse piste.',
-            echec: 'Il relâche aussi le groupe, mais il a compris le mensonge et Vaelor suit les personnages.'
+            reussite: 'Il croit le groupe, le relâche et envoie l’agent Vaelor sur une fausse piste.',
+            echec: 'Il relâche aussi le groupe, mais il a compris le mensonge et l’agent Vaelor suit les personnages.'
           }
         ]}
       >
@@ -852,11 +850,10 @@ export default function Page() {
         ]}
       />
 
-      <BookSection title="Trois lettres sous un verre">
+      <BookSection title="Soupe de minuit chez Nahla">
         <p>
           La séance se termine chez Nahla, tard dans la nuit, quand les personnages viennent raconter au contact ce qu’ils ont
-          entendu. S’ils ont été arrêtés après la réunion, la scène a lieu le lendemain soir. Si l’Attention est à 3 ou plus, elle
-          se passe dans la cave du voisinage. Gardez dix minutes pour ce moment, car les joueurs ont rencontré beaucoup de monde
+          entendu. S’ils ont été arrêtés après la réunion, la scène a lieu le lendemain soir. Si l’Attention est à 3 ou plus, elle se passe dans la cave du voisinage, avec la même table, la même bougie et les mêmes lettres. Gardez dix minutes pour ce moment, car les joueurs ont rencontré beaucoup de monde
           en trois jours et ils ont besoin de remettre l’histoire en ordre.
         </p>
         <ALire>
@@ -909,7 +906,7 @@ export default function Page() {
         </p>
       </BookSection>
 
-      <BookSection title="Ce que la ville sait de vous">
+      <BookSection title="Derniers murmures de la ville">
         <p>
           Avant de ranger les dés, notez la valeur de l’Attention, puis gardez les lignes qui correspondent à votre partie. Chaque
           personnage gagne aussi +1 dans une compétence qu’il a utilisée quand quelque chose était en jeu.

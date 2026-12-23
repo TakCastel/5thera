@@ -16,8 +16,7 @@ export default function Page() {
       <BookSection title="L’essentiel">
         <p>
           Les personnages arrivent à la Cité impériale, la capitale de l’Empire. Ils rapportent de l’Airain creux, la ruine
-          explorée au scénario 6, les plans d’un vaisseau volant dessiné par les Dwemers, un peuple d’ingénieurs disparu depuis
-          des siècles. Ce vaisseau devait emmener son équipage jusqu’à Masser, la grande lune rouge. Les personnages veulent le
+          explorée au scénario 6, les plans d’un vaisseau volant dessiné par les Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années. Ce vaisseau devait emmener son équipage jusqu’à Masser, la grande lune rouge. Les personnages veulent le
           construire, parce que le Thalmor cherche lui aussi à atteindre cette lune. Le Thalmor est le gouvernement des
           Hauts-Elfes, l’ennemi de l’Empire, et il poursuit le groupe depuis le premier scénario.
         </p>
@@ -37,8 +36,7 @@ export default function Page() {
         <p>
           À la fin de l’acte II, le contact du groupe en ville leur a dit que seules deux assemblées de mages sauraient lire ces
           plans, le Synode et le Collège des Murmures. Toutes deux ont leur siège à la capitale. Il leur a fallu trois semaines
-          de route pour y venir, et l’on est maintenant au milieu de l’automne. Avant leur départ, ce contact a écrit aux deux
-          assemblées pour annoncer leur visite. Il croyait bien faire. Mais à la Cité impériale, le Conseil fait ouvrir ce genre
+          de route pour y venir, et l’on est maintenant au milieu de l’automne. Juste après leur départ, ce contact a écrit aux deux assemblées pour annoncer leur visite. Il croyait bien faire. Mais à la Cité impériale, le Conseil fait ouvrir ce genre
           de courrier, et en quelques jours tout le palais a su que des inconnus arrivaient avec des plans dwemers. Voilà
           pourquoi cinq personnes attendent le groupe avant même qu’il ait passé la porte.
         </p>
@@ -73,7 +71,7 @@ export default function Page() {
         <p>
           Les feuilles du dossier volé au Thalmor, au scénario 1, intéressent les deux femmes qui le combattent,
           la légate Serena et l’espionne Silene. C’est aussi le cas de l’ordre de <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>. Ce capitaine de
-          mercenaires avait attaqué le groupe au scénario 7, et la lettre qu’il portait lui commandait de tuer tous les témoins.
+          mercenaires avait attaqué le groupe au scénario 7, et la lettre qu’il portait lui commandait de tuer tous les témoins. Même déchirée, elle compte.
         </p>
         <p>
           Il reste une dernière preuve possible. C’est la lettre que le groupe a pu trouver au scénario 1 à Fort Brisegrès, la prison dont il s’est évadé, dans le bureau du capitaine Varo qui commandait les lieux. Elle ordonnait à Varo de cacher un prisonnier, <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, l’homme qui
@@ -101,10 +99,9 @@ export default function Page() {
           signer quoi que ce soit.
         </p>
         <p>
-          Si Celinne avait recopié le dossier au scénario 4, elle joint cette copie à sa lettre, et elle vaut l’original pour les
+          Si Celinne avait recopié le dossier au scénario 4 et que le Thalmor n’a pas trouvé son double, elle le joint à sa lettre, et elle vaut l’original pour les
           bonus. Un groupe qui a perdu la tablette ou le fragment peut lui aussi continuer. Le journal suffit pour que les cinq
-          puissants le reçoivent. S’il manque le fragment, rassurez les joueurs pendant la visite au palais : un douanier a vu un
-          officier haut-elfe l’emporter vers Anvil, et ils pourront le reprendre là-bas au scénario 9.
+          puissants le reçoivent. S’il manque le fragment, rassurez les joueurs pendant la visite au palais : un douanier a vu passer sur la route d’Anvil un convoi du Thalmor qui transportait un petit cristal bleu, et ils pourront le reprendre là-bas au scénario 9.
         </p>
       </BookSection>
 
@@ -138,7 +135,7 @@ export default function Page() {
         <p>
           Les joueurs choisissent ce qu’ils font de cette heure. Ils peuvent suivre Caeso tout de suite, avec
           leurs trouvailles sur le dos. Il y voit une marque de confiance, et le premier test qu’ils feront face à lui gagne +2.
-          Ils peuvent aussi aller cacher leurs objets les plus précieux avant qu’on les interroge.
+          Ils peuvent aussi aller cacher leurs objets les plus précieux avant qu’on les interroge. S’ils ne se présentent pas au palais, Caeso vient leur poser ses questions le soir même à l’auberge, puis il leur conseille de le suivre chez la légate, parce que le Conseil votera avec ou sans eux.
         </p>
 
         <BookHeading>Une cave au bord du lac</BookHeading>
@@ -173,8 +170,7 @@ export default function Page() {
         <p>
           Cela ne prend pas de temps, puisque Caeso, le monsieur poli, reçoit les personnages dans son bureau ce soir. S’ils ne voient S’rifa qu’après cet entretien, ils pourront y repasser lors d’une visite au palais. Ils peuvent y voler
           la feuille avec un test de Vol à la tire DD 13. Ils peuvent aussi la demander à Caeso, qui la donnera s’ils lui ont parlé
-          franchement. S’ils refusent, S’rifa se rembourse autrement : elle vend l’adresse de leur cave à une dame aux gants fins,
-          sans savoir pour qui celle-ci travaille, et les papiers cachés sont recopiés comme on vient de le dire.
+          franchement. S’ils refusent, S’rifa se rembourse autrement : elle vend l’adresse de leur cave à une dame aux gants fins, sans savoir pour qui celle-ci travaille, et les papiers cachés sont recopiés comme on vient de le dire. S’ils n’ont pas loué de cave, elle vend celle de leur auberge, et l’espionne fouille leur chambre à la place.
         </p>
 
         <BookHeading>Trois questions dans l’antichambre</BookHeading>
@@ -241,7 +237,7 @@ export default function Page() {
         </p>
         <p>
           Il faut deux pierres d’éthérium. La première est le fragment trouvé dans l’Airain creux. Il est gros comme le pouce, et
-          le journal l’appelle la clé. Il servira une fois sur la lune, mais il est bien trop petit pour faire voler un navire. La
+          le journal l’appelle la clé. Il ouvre une machine qui se trouve sur Masser, sans que le journal dise laquelle, et il est bien trop petit pour faire voler un navire. La
           seconde doit être beaucoup plus grosse. On la place au centre du vaisseau pour lui donner son énergie, et le journal
           l’appelle le cœur. Les personnages ne l’ont pas. Caeso promet de passer ses nuits dans les registres des douanes, au cas
           où une pierre pareille serait entrée dans l’Empire.
@@ -270,7 +266,7 @@ export default function Page() {
           <p>
             Chacun a aussi une ligne rouge, une chose qu’il ne pardonne pas. Si le groupe la franchit, l’accord est rompu et l’aide
             prévue disparaît. Si c’est l’allié qui prête la forteresse du groupe, on garde les murs, mais ses ouvriers s’en vont et
-            vous cocherez une case de cette même horloge au début du scénario 11.
+            vous cocherez une case de cette même horloge au début du scénario 11. Un même allié perdu n’en coûte jamais plus d’une.
           </p>
           <p>
             Quand les quatre cases sont cochées, la dernière nuit commence. Le groupe choisit parmi les gens qu’il a vus. Il peut
@@ -325,7 +321,7 @@ export default function Page() {
         </p>
         <p>
           Les joueurs ont une bonne raison de se méfier de lui. C’est Daro qui a fait enfermer Ammar al-Rihad à Fort Brisegrès,
-          parce que son dossier pouvait déclencher une guerre. Après l’attaque du fort, il a envoyé quelqu’un vérifier la liste des morts, parce qu’il voulait savoir si le dossier circulait toujours. La sergente Dalia a peut-être prévenu le groupe de cette visite, dans un billet reçu au scénario 3. Daro a ainsi obtenu la description des personnages, et le garde de la porte la portait dans sa manche. Enfin, c’est lui qui a ordonné de raconter que le fort avait brûlé par accident.
+          parce que son dossier pouvait déclencher une guerre. Après l’attaque du fort, il a envoyé quelqu’un vérifier la liste des prisonniers, parce qu’il voulait savoir ce qu’Ammar et son dossier étaient devenus. La sergente Dalia a peut-être prévenu le groupe de cette visite, dans un billet reçu au scénario 3. Daro a ainsi obtenu la description des personnages, et le garde de la porte la portait dans sa manche. Enfin, c’est lui qui a ordonné de raconter que le fort avait brûlé par accident.
         </p>
         <p>
           Il ne ment pas si on l’interroge. « J’ai fait enfermer Ammar al-Rihad, oui. Si son dossier devenait public, nous risquions une guerre, et j’ai préféré garder un homme en prison. J’ai mal dormi, mais j’ai signé. Est-ce que vous savez s’il est vivant ? » Les joueurs lui répondent selon ce qu’Ammar est devenu dans votre partie. S’ils lui montrent la lettre adressée à Varo, il tient beaucoup à ce qu’elle ne sorte pas de la pièce, et c’est ce qui leur donne le +2 annoncé au début. La lui montrer en privé ne franchit pas sa ligne
@@ -387,7 +383,7 @@ export default function Page() {
           Poser la note ne demande ni case ni test, à condition d’avoir une raison d’entrer dans le bureau de Caeso, par exemple
           pour lui apporter une preuve. Si Caeso s’est confié au groupe, les joueurs auront sans doute mauvaise conscience, car ils
           tendent un piège dans le dos d’un homme qui les a bien traités. Ils peuvent le mettre dans le secret. Le piège marche
-          aussi bien, et Silene sera seulement vexée qu’on ait décidé sans elle.
+          aussi bien, et Silene sera seulement vexée qu’on ait décidé sans elle. Si le groupe refuse de poser la note, elle ne passe pas d’accord avec lui, mais elle finit son repas sans lui en vouloir.
         </p>
 
         <BookHeading>Un géant dans la brume de Rimmen</BookHeading>
@@ -551,8 +547,7 @@ export default function Page() {
           pouvait pas être bien méchant. »
         </p>
         <p>
-          Laissez alors les joueurs faire le lien, ou aidez-les en parlant d’Ammar al-Rihad. Au début de l’été, Tullus a vendu le nom de cet homme, venu montrer son dossier au palais. Il y a quelques semaines, il a aussi vendu la copie d’un ordre qui l’envoyait à Fort
-          Brisegrès. C’est ainsi que le Thalmor a trouvé le fort où les personnages étaient enfermés. Si quelqu’un lui apprend ce qui
+          Laissez alors les joueurs faire le lien, ou aidez-les en parlant d’Ammar al-Rihad. Au début de l’été, Tullus a vendu le nom de cet homme, venu montrer son dossier au palais. Il y a deux mois, il a aussi vendu la copie d’un vieil ordre qui l’envoyait à Fort Brisegrès. C’est ainsi que le Thalmor a trouvé le fort où les personnages étaient enfermés. Si quelqu’un lui apprend ce qui
           s’y est passé, Tullus doit s’asseoir. « Ils ont tué toute la garnison ? » demande-t-il. Il comprend qu’on va l’arrêter, et il regarde le groupe. « Et mon fils, qui va s’occuper de lui ? »
         </p>
         <p>
@@ -569,7 +564,7 @@ export default function Page() {
         </p>
         <p>
           Le groupe peut aussi laisser Tullus à son poste et lui faire vendre de faux renseignements. Il accepte si on lui promet de
-          protéger son fils et de payer les remèdes. Au scénario 11, pendant que le groupe voyagera au Marais noir, Vaelor croira ses faux renseignements et enverra une partie de ses soldats au mauvais endroit.
+          protéger son fils et de payer les remèdes. Au scénario 11, pendant que le groupe voyagera au Marais noir, l’agent Vaelor croira ces faux renseignements et enverra une partie de ses soldats au mauvais endroit.
         </p>
         <p>
           Dans les deux cas, écrivez ce que les personnages ont promis pour l’enfant. Ils reverront cette famille dans l’épilogue de
@@ -643,12 +638,12 @@ export default function Page() {
         </p>
         <p>
           « Nous vous avons vus entrer dans la ville. Nous vous verrons aussi en sortir. » La lettre est
-          signée <Pnj slug="agent-vaelor">Vaelor</Pnj>. C’est lui qui a envoyé l’espionne aux gants fins et qui faisait acheter les noms de Tullus. Ne le confondez pas avec son chef, l’archimage Vaelion Sul, dont le nom figure dans le dossier du scénario 1. Vaelor sait où les personnages dorment, mais il ignore où ils vont construire leur vaisseau. Il espère qu’en leur faisant peur, il les poussera à courir tout droit à leur chantier, où ses espions n’auront plus qu’à les suivre.
+          signée <Pnj slug="agent-vaelor">Vaelor</Pnj>. C’est lui qui a envoyé l’espionne aux gants fins et qui faisait acheter les noms de Tullus. Ne le confondez pas avec son chef, l’archimage Vaelion Sul, dont le nom figure dans le dossier du scénario 1. L’agent sait où les personnages dorment, mais il ignore où ils vont construire leur vaisseau. Il espère qu’en leur faisant peur, il les poussera à courir tout droit à leur chantier, où ses espions n’auront plus qu’à les suivre.
         </p>
         <p>
-          Si Vaelor est mort à l’acte II, un autre agent a repris son nom et sa mission, et vous le jouerez de la même manière. Les
+          Si l’agent Vaelor est mort à l’acte II, un autre agent a repris son nom et sa mission, et vous le jouerez de la même manière. Les
           joueurs voudront sans doute partir sans être suivis. Laissez-les inventer leur ruse et faites-la réussir, car c’est au
-          scénario 10 que l’on saura si Vaelor a fini par trouver le chantier.
+          scénario 10 que l’on saura si l’ennemi a fini par trouver le chantier.
         </p>
       </BookSection>
 
@@ -751,8 +746,7 @@ export default function Page() {
         <p>
           Donnez pour finir au groupe le papier qu’il montrera au port pour réclamer la caisse. Il vient de son allié principal. Serena a signé un laissez-passer, et Daro un ordre scellé du
           Conseil. Calara a rédigé une réquisition du Synode, et Vedran une réclamation au nom de Morrowind. Silene fournit un faux
-          ordre très bien imité, qui ne résistera pas à une vérification sérieuse. Un groupe sans allié entrera dans Anvil sous un
-          faux nom.
+          ordre très bien imité, qui ne résistera pas à une vérification sérieuse. Prévenez les joueurs que, depuis la saisie, la douane d’Anvil fait confirmer chaque papier officiel par un courrier de la légate, et qu’il faudra donc attendre là-bas quelques jours. Un groupe sans allié entrera dans Anvil sous un faux nom.
         </p>
         <p>
           Le scénario 9 commence à Anvil. Les personnages y attendent depuis trois jours qu’on leur ouvre l’entrepôt numéro 7, et la flotte
@@ -785,7 +779,7 @@ export default function Page() {
             },
             {
               fait: 'Le groupe s’est allié à l’espionne Silene.',
-              change: 'Son nom ne doit être écrit nulle part. Elle a décrit au groupe les gens de Vaelor, ce qui donnera +2 pour repérer ses espions sur la route du retour.',
+              change: 'Son nom ne doit être écrit nulle part. Elle a décrit au groupe les gens de l’agent Vaelor, ce qui donnera +2 pour repérer ses espions sur la route du retour.',
               quand: 'Scénario 10'
             },
             {
@@ -820,13 +814,21 @@ export default function Page() {
             },
             {
               fait: 'Le greffier Tullus vend maintenant de faux renseignements pour le groupe.',
-              change: 'Vaelor enverra une partie de ses soldats au mauvais endroit pendant le voyage au Marais noir.',
+              change: 'L’agent Vaelor enverra une partie de ses soldats au mauvais endroit pendant le voyage au Marais noir.',
               quand: 'Scénario 11'
             },
             {
               fait: 'Le groupe a promis de s’occuper du fils de Tullus.',
               change: 'L’enfant a besoin de remèdes et de quelqu’un pour veiller sur lui. Demandez de temps en temps aux joueurs qui s’en charge, car ils le reverront un an après la fin de l’aventure.',
               quand: 'Scénario 15'
+            },
+            {
+              fait: 'Le groupe a fait disparaître la feuille d’arrestation de S’rifa.',
+              change: 'La contrebandière n’est plus recherchée, et la dette que le groupe avait envers elle depuis sa fuite est payée. S’il a refusé, elle s’est remboursée en vendant son adresse, et il ne lui doit plus rien non plus.'
+            },
+            {
+              fait: 'Le groupe a raconté à Serena l’attaque de Fort Brisegrès.',
+              change: 'Le capitaine Varo, qui commandait la prison, est libéré. Il n’est plus puni pour un incendie qui n’en était pas un, et la légate sait que le Conseil lui a menti.'
             }
           ]}
         />

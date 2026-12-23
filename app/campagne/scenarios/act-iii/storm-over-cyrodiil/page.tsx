@@ -101,14 +101,12 @@ export default function Page() {
           La légate Serena leur a signé un laissez-passer de la Légion. Le conseiller Daro leur a remis un ordre scellé,
           et la magistère Calara une réquisition du Synode, la grande assemblée de mages. L’envoyé Vedran a rédigé une
           réclamation au nom de Morrowind, le pays des Elfes noirs, et Olvar est très embarrassé de recevoir la plainte
-          d’un pays étranger. L’espionne Silene leur a fabriqué un faux ordre très bien imité. Dans tous ces cas, le
-          capitaine range le papier et leur promet la caisse pour le quatrième matin, dès que l’assistant de Serena
-          l’aura confirmé.
+          d’un pays étranger. L’espionne Silene leur a fabriqué un faux ordre très bien imité. Dans tous ces cas, le capitaine range le papier et leur promet la caisse pour le quatrième matin. Depuis la saisie, il n’a le droit d’accepter aucun papier officiel, vrai ou faux, avant que l’assistant de Serena soit venu le confirmer.
         </p>
         <p>
           Si les personnages ont refusé tous les alliés, ils sont ici sous un faux nom et sans papiers. Olvar leur
           répond que la caisse partira vers la capitale le quatrième matin et que cela ne les regarde pas. Ils devront
-          donc la voler avant, comme l’explique « Cambriolage au clair de lune », ou profiter du désordre de l’attaque
+          donc la voler avant, comme l’explique « Cambriolage par une nuit sans lune », ou profiter du désordre de l’attaque
           pour vider l’entrepôt.
         </p>
         <p>
@@ -143,9 +141,7 @@ export default function Page() {
           recherche. Son camp dépend de la façon dont le groupe l’a traité.
         </p>
         <p>
-          Si on l’a épargné, si on lui a dit la vérité sur son client ou si l’on a passé un marché honnête avec lui, il
-          est à l’auberge. Il cherche un bateau pour mettre à l’abri Tomas et Linneve, l’archer et la mage de sa
-          compagnie. Il demande aux personnages de leur trouver plutôt une place au bastion, la forteresse où se
+          Si le groupe l’a convaincu d’abandonner son contrat, l’a épargné après l’avoir battu ou l’a engagé au relais, il est à l’auberge. Il y est aussi si ses compagnons avaient refusé de se battre en découvrant son ordre, car ils lui ont pardonné depuis. Il cherche un bateau pour mettre à l’abri Tomas et Linneve, l’archer et la mage de sa compagnie. Si l’un des deux est mort au scénario 7, il ne parle que de l’autre. Il demande aux personnages de leur trouver plutôt une place au bastion, la forteresse où se
           construit leur vaisseau. S’ils lui devaient un service depuis le scénario 7, c’est celui-là qu’il réclame.
           S’ils acceptent, il se battra avec l’escouade de la porte le jour de l’attaque, et la présence d’un vrai
           soldat donnera du courage aux miliciens. S’ils refusent, il embarque ses gens dans la nuit et on ne le revoit
@@ -155,8 +151,7 @@ export default function Page() {
           Si le groupe l’a humilié au scénario 7, il est retourné auprès du Thalmor et vous ne le montrez pas encore.
           L’inquisiteur Syllandil, son ancien employeur au Thalmor, lui a promis d’oublier sa désobéissance s’il
           rapporte la caisse. S’il échoue, on le pendra avec Tomas et Linneve. Il commandera donc les voleurs de la
-          pierre. Enfin, si Cassian est mort, ou si les deux groupes se sont quittés sans dette ni rancune, il n’est pas
-          à Anvil.
+          pierre. Enfin, Cassian n’est pas à Anvil s’il est mort, si les personnages ne l’ont jamais rencontré, ou s’il est reparti avec ce qu’il voulait sans dette ni rancune.
         </p>
 
         <BookHeading>L’histoire promise à Nilo</BookHeading>
@@ -207,7 +202,7 @@ export default function Page() {
           le compteur qui mesure son courage, et vous le découvrirez au moment de l’assaut.
         </p>
 
-        <BookHeading>Cambriolage au clair de lune</BookHeading>
+        <BookHeading>Cambriolage par une nuit sans lune</BookHeading>
         <p>
           Certains groupes n’auront pas envie d’attendre l’autorisation, et ceux qui n’ont pas de papiers n’ont guère
           d’autre solution. Ils peuvent entrer dans l’entrepôt cette nuit-là. Deux légionnaires en font le tour, et il
@@ -217,8 +212,7 @@ export default function Page() {
         </p>
         <p>
           Si le test est raté de 1 à 4 points, ils ont la pierre, mais la serrure est forcée et Olvar saura au matin
-          qu’on l’a volé. L’attaque ne lui laissera pas le temps de chercher les coupables. S’il est raté de plus, les
-          gardes donnent l’alerte et la caisse reste où elle est.
+          qu’on l’a volé. L’attaque ne lui laissera pas le temps de chercher les coupables. S’il est raté de plus, les gardes donnent l’alerte et la caisse reste où elle est. Les personnages ont le temps de s’enfuir sans être reconnus, et Olvar double la garde pour le reste de la nuit.
         </p>
         <p>
           Réussir ce vol change beaucoup la journée du lendemain, car les hommes que le Thalmor envoie prendre la pierre
@@ -489,9 +483,7 @@ export default function Page() {
           Il se peut enfin que les personnages aient quitté la ville avec la pierre, par la route de l’est, sans
           attendre la fin des combats. Privée de leur aide, la porte est tombée, Olvar est mort et l’on ne sort de la
           halle qu’une vingtaine de personnes sur quarante. Les cinq hommes que le Thalmor avait envoyés voler la
-          pierre, un chef et quatre soldats, ont trouvé l’entrepôt vide et rattrapent le groupe au soir sur la route.
-          Une fois ce combat joué, le groupe croise la légate Serena et son régiment qui marchent vers Anvil, et elle le
-          ramène avec elle. Passez à la dernière scène, « Veillée à la chapelle de Dibella ».
+          pierre, un chef et quatre soldats, ont trouvé l’entrepôt vide et rattrapent le groupe au soir sur la route. Si les personnages sont vaincus, les voleurs les ramènent avec la pierre jusqu’à leur navire, et vous passez à « Prisonniers dans la cale ». S’ils gagnent, ils croisent la légate Serena et son régiment qui marchent vers Anvil, et elle les ramène avec elle. Passez alors à la dernière scène, « Veillée à la chapelle de Dibella ».
         </p>
       </BookSection>
 
@@ -516,8 +508,7 @@ export default function Page() {
         </p>
         <p>
           À l’autre bout du quai, cinq hommes du Thalmor débarquent d’une chaloupe devant l’entrepôt numéro 7. Ils ont
-          attendu que tous les défenseurs soient occupés au sud. Olvar n’avait laissé que deux gardes, parce qu’il a
-          préféré envoyer les autres aider les familles, et les voleurs les ont assommés.
+          attendu que tous les défenseurs soient occupés au sud. Olvar n’a laissé que deux gardes ce matin, parce qu’il a préféré envoyer les autres aider les familles, et les voleurs les ont assommés.
         </p>
         <p>
           Leur chef est l’<Pnj slug="inquisitor-syllandil">inquisiteur Syllandil</Pnj>, un vieux Haut-Elfe aux manières de
@@ -631,7 +622,10 @@ export default function Page() {
           plaît. Le toit ne tiendra plus très longtemps. »
         </p>
         <p>
-          Il dit la vérité. Si le groupe accepte, on va chercher la pierre, les soldats dégagent la poutre avec les
+          Si c’est Cassian qui commande, il n’a pas ce calme. Il parle d’une voix lasse et il s’excuse. « Bonjour. Je suis désolé qu’on se retrouve comme ça. Ces quatre soldats n’ouvriront pas la porte tant que je n’aurai pas la pierre, et si je rentre sans elle, on pendra Tomas et Linneve avec moi. Donnez-la-moi, s’il vous plaît, et on ira tous ensemble dégager cette poutre. »
+        </p>
+        <p>
+          Dans les deux cas, le chef dit la vérité. Si le groupe accepte, on va chercher la pierre, les soldats dégagent la poutre avec les
           personnages et les quarante habitants sortent vivants. Le chef remonte ensuite le quai et repart en chaloupe.
           On peut essayer de la couler comme plus haut. Dans tous les cas, l’orage empêche les voleurs de s’éloigner, on
           repêche la pierre et elle est fêlée.
@@ -751,8 +745,7 @@ export default function Page() {
           Il peut arriver que tout le groupe tombe au combat. Le Thalmor recherche les personnages depuis le scénario 1,
           parce qu’ils ont lu le dossier volé, et il veut savoir à qui ils en ont parlé. Ses soldats les emmènent donc
           vivants. Ils se réveillent ligotés dans la cale d’un navire pendant que l’orage le pousse vers la côte.
-          Laissez-les se libérer au moment où la coque heurte les rochers, au nord du port. La pierre et le fragment
-          sont à bord, et ils peuvent s’enfuir avec eux dans la confusion.
+          Laissez-les se libérer au moment où la coque heurte les rochers, au nord du port. La pierre et le fragment sont à bord, et ils peuvent s’enfuir avec eux dans la confusion. Si le groupe avait caché la pierre avant d’être pris, les voleurs l’ont trouvée en fouillant sa chambre à l’auberge.
         </p>
         <p>
           Ils le paient tout de même. La pierre s’est fêlée dans le naufrage, ce qui compte pour une avarie, et chacun a
@@ -860,14 +853,19 @@ export default function Page() {
         </p>
         <p>
           « Lisez ça. “Occuper l’Empire jusqu’à l’assemblage, côte d’Alinor.” Ils assemblent quelque chose chez eux, et
-          toute cette flotte est venue pour que nous ne regardions pas de ce côté. Je ne sais pas ce que c’est. Et
-          pendant que nous nous battions, cinq hommes sont allés droit à cette caisse. »
+          toute cette flotte est venue pour que nous ne regardions pas de ce côté. C’est sûrement cette machine énorme dont mes espions me parlent, et je ne sais toujours pas à quoi elle ressemble. Et pendant que nous nous battions, cinq hommes sont allés droit à cette caisse. »
         </p>
         <p>
-          Elle pose la main sur le bois, qui vibre un peu. « Ils la voulaient pour la même raison que vous. Je crois
+          Rappelez ici aux joueurs le dossier volé au Thalmor, au scénario 1. Sa première feuille, la liste des pièces achetées pour Alinor, prouvait déjà que cette machine existait.
+        </p>
+        <p>
+          Serena pose ensuite la main sur le bois de la caisse, qui vibre un peu. « Ils la voulaient pour la même raison que vous. Je crois
           qu’ils veulent aller sur Masser. J’ignore ce qu’ils y cherchent, mais je veux que vous y soyez avant eux.
           Alors rentrez à votre bastion et finissez ce navire. Partez dès l’aube. Le Conseil m’ordonnera bientôt de vous
           reprendre cette pierre, et j’aimerais mieux que vous soyez déjà loin. »
+        </p>
+        <p>
+          Si le groupe avait refusé tous les alliés, il peut s’étonner qu’elle soit au courant du chantier. Elle avait vu les plans du navire dans la salle des Sceaux, au scénario 8, et elle a compris à quoi servait la pierre.
         </p>
         <p>
           Elle pose une condition à tous les groupes, même à ceux qui avaient refusé son aide au scénario 8. Caeso
@@ -913,7 +911,7 @@ export default function Page() {
         </p>
       </BookSection>
 
-      <BookSection title="Ce que la bataille a changé">
+      <BookSection title="Les cicatrices d’Anvil">
         <p>
           Relisez cette liste et gardez les lignes qui correspondent à votre partie. Chaque personnage gagne aussi +1
           dans une compétence qu’il a utilisée quand quelque chose était en jeu.
@@ -938,12 +936,12 @@ export default function Page() {
             {
               fait: 'Le groupe a fait sortir les habitants de la halle.',
               change: 'Odalie et Nilo sont vivants. Si la porte s’est ouverte trop tard, quatre de leurs voisins sont morts à l’intérieur. Le quartier du port raconte partout ce que les personnages ont fait, et le petit garçon attend toujours la fin de son histoire.',
-              quand: 'Épilogue'
+              quand: 'Scénario 15'
             },
             {
               fait: 'Vingt habitants sont morts dans la halle.',
               change: 'Odalie est parmi eux et Dalia s’occupe de Nilo, ou une voisine si Dalia est morte. Beaucoup d’habitants en veulent au groupe d’avoir pensé d’abord à une caisse.',
-              quand: 'Épilogue'
+              quand: 'Scénario 15'
             },
             {
               fait: 'La porte du port a tenu.',
@@ -957,12 +955,12 @@ export default function Page() {
             },
             {
               fait: 'Le groupe a promis une place aux gens de Cassian.',
-              change: 'Ses deux compagnons, Tomas et Linneve, vivent au bastion. Si le groupe lui devait un service depuis le scénario 7, la dette est payée, et Cassian reste un ami.',
-              quand: 'Scénario 11'
+              change: 'Ses deux compagnons, Tomas et Linneve, vivent au bastion. Si le groupe lui devait un service depuis le scénario 7, la dette est payée. Cassian reste un ami, et les personnages le reverront après la fin de l’aventure.',
+              quand: 'Scénario 15'
             },
             {
               fait: 'Cassian a commandé les voleurs jusqu’au bout.',
-              change: 'S’il a survécu, il s’enfuit avant que le Thalmor le punisse d’avoir échoué. Le groupe ne le reverra pas.'
+              change: 'S’il a survécu, il s’enfuit avec ses compagnons avant que le Thalmor les punisse d’avoir échoué. Le groupe ne le reverra pas.'
             },
             {
               fait: 'Serena a laissé repartir le groupe avec la pierre.',

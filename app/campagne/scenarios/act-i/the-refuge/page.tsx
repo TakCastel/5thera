@@ -44,7 +44,7 @@ export default function Page() {
         </p>
         <RuleBox title="Le temps avant les faux marchands" label="Règle">
           <p>
-            Dessinez une horloge, c’est-à-dire un cercle découpé en parts qu’on appelle des crans, et posez-la devant les joueurs. Chaque cran représente une demi-heure. Quand tous les crans sont cochés, les trois faux marchands entrent dans le village. Ils ne pouvaient pas arriver plus tôt, parce qu’ils ont dû repasser la frontière avant l’aube, changer de vêtements et revenir par la route.
+            Dessinez une horloge, c’est-à-dire un cercle découpé en parts qu’on appelle des crans, et posez-la devant les joueurs. Chaque cran représente une demi-heure. Quand tous les crans sont cochés, les trois faux marchands entrent dans le village. Ils ne pouvaient pas arriver plus tôt, parce qu’ils ont dû repasser la frontière avant l’aube, changer de vêtements et revenir à cheval par la route du nord, qui fait un long détour autour des falaises.
           </p>
           <p>
             Le nombre de crans dépend de la Distance, l’avance que le groupe avait sur ses poursuivants à la fin du scénario 2. Dessinez six crans si elle était à 5, cinq crans si elle était à 3 ou 4, et quatre crans si elle était plus basse ou si le groupe a été capturé pendant la nuit.
@@ -71,7 +71,7 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Cet homme est le <Pnj slug="watchman-keld-orrin">guetteur Keld Orrin</Pnj>. Il a perdu deux frères pendant la guerre contre le Domaine aldmeri, et depuis son retour il surveille cette route. Il se moque de ce que les voyageurs ont fait ailleurs. Il veut seulement savoir s’ils amènent un danger jusqu’à ses voisins.
+          Cet homme est le <Pnj slug="watchman-keld-orrin">guetteur Keld Orrin</Pnj>. Il a perdu deux frères pendant la guerre contre le Domaine aldmeri, et depuis son retour il surveille cette route. Il se moque de ce que les voyageurs ont fait ailleurs. Il veut seulement savoir s’ils amènent un danger jusqu’à ses voisins. Si certains personnages portent encore leurs fers, dites que c’est eux qu’il regarde, sous les manches tirées trop bas.
         </p>
         <p>
           « Vous venez du fort, là-haut, dit-il. Ne me répondez pas non, il n’y a rien d’autre par là. On a vu l’incendie d’ici, cette nuit. Ma sœur m’a tiré du lit, elle croyait que la forge brûlait. » Il regarde encore la route. « Ce que vous avez fait pour vous retrouver là-bas, c’est votre affaire. Mais est-ce qu’il y a des soldats derrière vous ? »
@@ -102,13 +102,16 @@ export default function Page() {
 
         <BookHeading>L’histoire de Quintus</BookHeading>
         <p>
-          Une autre histoire est arrivée au village avant les personnages. Au scénario 1, un jeune soldat nommé Quintus était coincé sous une poutre dans l’infirmerie en feu. Des soldats du fort qui fuyaient ont raconté ce qu’ils avaient vu à un muletier, et ce muletier la répète depuis ce matin au comptoir de l’auberge.
+          Une autre histoire est arrivée au village avant les personnages. Au scénario 1, un jeune soldat nommé Quintus était coincé sous une poutre dans l’infirmerie en feu. Quand des personnages sont entrés dans cette pièce, des soldats du fort qui fuyaient les ont vus faire. Ils ont raconté ce qu’ils avaient vu à un muletier qu’ils ont croisé sur la route, et ce muletier le répète depuis ce matin au comptoir de l’auberge.
         </p>
         <p>
           Si le groupe a dégagé Quintus, on raconte que des prisonniers sont entrés dans les flammes pour sauver un gamin. Mara-Lys, l’aubergiste, a elle-même un fils. Elle comprendra vite à qui elle a affaire, et elle aidera les personnages sans qu’ils aient besoin de la convaincre.
         </p>
         <p>
           S’ils l’ont laissé sous la poutre, on raconte que des évadés ont regardé brûler un garçon de dix-neuf ans, qui en est mort. Les habitants devinent que ce sont eux. Personne ne va les dénoncer, mais personne ne leur fait plus confiance : chaque service se paie d’avance, avec quelques pièces ou avec une demi-heure de travail, qui coûte un cran de plus.
+        </p>
+        <p>
+          Si le groupe n’est jamais entré dans l’infirmerie, personne ne sait ce que Quintus est devenu et le village n’en parle pas. Le muletier raconte seulement que le fort a brûlé. L’accueil n’en est ni meilleur ni plus mauvais.
         </p>
       </BookSection>
 
@@ -134,15 +137,15 @@ export default function Page() {
           S’ils n’y arrivent pas, elle leur sert la soupe à la table de la fenêtre, là où toute la place peut les voir. Elle espère qu’ils partiront vite. Elle envoie aussi Joss prévenir Keld, qui se met à les surveiller s’il ne le faisait pas déjà.
         </p>
         <p>
-          Trois clients se trouvent dans la grande salle, et chacun aura son importance. Un Khajiit élégant, c’est-à-dire un homme-chat, boit du thé au comptoir. C’est <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, le marchand à qui appartiennent les six chariots de la cour. À côté de lui, le muletier raconte son histoire à qui veut l’entendre. À la table du coin, un Breton d’allure ordinaire lit une lettre. Il s’appelle <Pnj slug="riven-sloane">Riven Sloane</Pnj>, il fabrique de faux papiers, et il ne perd pas un mot de ce que disent les personnages. Si S’rifa s’est évadée du fort et qu’elle est arrivée avant le groupe, ajoutez-la dans un coin de la salle, où elle fait semblant de dormir.
+          Trois clients se trouvent dans la grande salle, et chacun aura son importance. Un Khajiit élégant, c’est-à-dire un homme-chat, boit du thé au comptoir. C’est <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, le marchand à qui appartiennent les six chariots de la cour. À côté de lui, le muletier raconte l’incendie du fort à qui veut l’entendre. À la table du coin, un Breton d’allure ordinaire lit une lettre. Il s’appelle <Pnj slug="riven-sloane">Riven Sloane</Pnj>, il fabrique de faux papiers, et il ne perd pas un mot de ce que disent les personnages. Si S’rifa est restée en bons termes avec le groupe, ajoutez-la dans un coin de la salle, où elle fait semblant de dormir.
         </p>
 
         <BookHeading>Deux cents septims pour leur tête</BookHeading>
         <p>
-          Ce passage se joue avant la soupe, au moment où le groupe traverse la place pour aller à l’auberge et passe devant le panneau d’affichage. Un avis de recherche y a été cloué juste avant l’aube, et il parle d’eux. Un test de Perception DD 10 permet de remarquer cette feuille plus blanche que les autres avant que les habitants viennent au marché. En cas d’échec, un enfant est déjà en train de la lire à voix haute.
+          Ce passage se joue avant la soupe, au moment où le groupe traverse la place pour aller à l’auberge et passe devant le panneau d’affichage. Un avis de recherche y a été cloué au petit matin, avant leur arrivée, et il parle d’eux. Un test de Perception DD 10 permet de remarquer cette feuille plus blanche que les autres avant que les habitants viennent au marché. En cas d’échec, un enfant est déjà en train de la lire à voix haute.
         </p>
         <p>
-          C’est la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj> qui l’a fait poser par un cavalier. Cette officière du Thalmor commandait l’attaque du fort, puis la poursuite de la nuit. Elle ne peut pas envoyer de soldats elfes en Lenclume en plein jour, alors elle compte sur la pauvreté des gens. L’avis promet deux cents septims, la monnaie de l’Empire, à qui aidera à retrouver des « voleurs et incendiaires ». Pour toucher l’argent, il suffit de laisser un mot à l’auberge, où « des marchands de passage » viendront le prendre.
+          C’est la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj> qui l’a fait poser par un cavalier. C’est un homme payé pour cela, et les habitants l’ont pris pour un messager ordinaire. Cette officière du Thalmor commandait l’attaque du fort, puis la poursuite de la nuit. Elle ne peut pas envoyer de soldats elfes en Lenclume en plein jour, alors elle compte sur la pauvreté des gens. L’avis se présente comme la prime d’un particulier qu’on aurait volé, et il ne nomme pas le Thalmor. Il promet deux cents septims, la monnaie de l’Empire, à qui aidera à retrouver des « voleurs et incendiaires ». Pour toucher l’argent, il suffit de laisser un mot à l’auberge, où « des marchands de passage » viendront le prendre. Personne n’a demandé son avis à Mara-Lys, la patronne, qui ignore que son auberge sert de boîte aux lettres.
         </p>
         <p>
           La qualité du portrait dépend de ce qui s’est passé avant. Il est très ressemblant si quelqu’un a pu décrire les personnages de près. C’est le cas si Brolin, le gardien des cachots, a été volé puis abandonné au fort, si Fenn a été laissé aux soldats, si l’espion Elyndor s’est battu avec eux ou les a surpris en train de le voler, ou encore s’ils ont été capturés pendant la nuit. Sinon, l’avis donne seulement leur nombre et parle de vêtements de prisonniers. Larethil elle-même ne les a vus que quelques instants dans la fumée. Quant à Elyndor, s’il a laissé partir le groupe en échange du dossier, il s’est bien gardé de le dire à sa cheffe.
@@ -196,7 +199,7 @@ export default function Page() {
           <Pnj slug="hadring">Hadring</Pnj>, le forgeron, est un grand Nordique aux bras couverts de vieilles brûlures. Il vivait autrefois en Bordeciel avec son frère, qui priait Talos, un dieu dont le Thalmor a fait interdire le culte. Un matin, des soldats elfes ont emmené ce frère et Hadring ne l’a jamais revu. Depuis, il cache une douzaine de lances sous son tas de charbon, pour le jour où les elfes viendraient jusqu’ici.
         </p>
         <p>
-          Il fournit une arme et une armure légère à chaque personnage qui passe le voir. Il demande quelques pièces, ou une heure de travail au soufflet de la forge, ce qui prend un cran de plus. Si le groupe a rapporté des collines une cape ou une lame prise à un soldat du Thalmor, il l’accepte comme paiement pour tout le monde et il la cloue au-dessus de sa porte.
+          Il fournit une arme et une armure légère à chaque personnage qui passe le voir. Il demande quelques pièces, ou une heure de travail au soufflet de la forge, ce qui prend un cran de plus. Si le groupe a rapporté des collines une cape ou une lame prise à un soldat du Thalmor, il l’accepte comme paiement pour tout le monde et il la cloue au-dessus de sa porte. Il a aussi les outils pour ouvrir les fers de ceux qui en portent encore aux poignets, et il le fait pendant la visite sans rien demander de plus.
         </p>
         <p>
           Hadring peut aussi éclairer un morceau du mystère. La première feuille du dossier est une longue liste de pièces de machines achetées par le Thalmor. Elles ont été fabriquées par les Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années. Si les personnages lui lisent cette liste, ou s’ils se souviennent des mesures, il s’arrête de travailler.
@@ -236,12 +239,12 @@ export default function Page() {
           <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj> est l’homme qui avait volé le dossier au Thalmor, et que les personnages ont arraché à ses gardiens dans la cour du fort. On lui a bandé les côtes, il a dormi un peu, et il estime qu’il leur doit une explication. Il tenait les écritures d’un négociant de Sentinelle. Pendant un an, il a recopié des factures où des Hauts-Elfes payaient de vieilles pièces dwemers au prix de l’or. Il a fini par voler trois feuilles et les porter à l’Empire. Mais accuser le Thalmor, c’était risquer une nouvelle guerre, alors l’Empire a caché le dossier et enfermé Ammar pour qu’il se taise.
         </p>
         <p>
-          « Je croyais qu’ils me remercieraient, dit-il. J’avais mis ma belle veste. » Il secoue la tête et reprend. « Il y a deux personnes à qui je faisais confiance dans mon travail. Je les connais surtout par lettres. Celinne Fairmont est archiviste à Haltevoie, et Salim Jarin est courtier sur le port de Sentinelle. Montrez-leur les trois plumes. Si l’on vous répond qu’on n’a jamais vu ce dessin, partez, c’est qu’on les surveille. Si l’on ferme la porte pour vous parler, vous êtes au bon endroit. »
+          « Je croyais qu’ils me remercieraient, dit-il. J’avais mis ma belle veste. » Il secoue la tête et reprend. « Il y a deux personnes à qui je faisais confiance dans mon travail. Je ne les connais que par lettres. Celinne Fairmont est archiviste à Haltevoie, et Salim Jarin est courtier sur le port de Sentinelle. Montrez-leur les trois plumes. Si l’on vous répond qu’on n’a jamais vu ce dessin, partez, c’est qu’on les surveille. Si l’on ferme la porte pour vous parler, vous êtes au bon endroit. »
         </p>
 
         <BookHeading>Le marché de S’rifa</BookHeading>
         <p>
-          Si Ammar est mort ou prisonnier, c’est <Pnj slug="srifa">S’rifa</Pnj> qui prend la parole. Cette contrebandière khajiite s’est évadée du fort avec le groupe. Elle est arrivée au village un peu avant lui, pour vérifier qu’aucun soldat ne l’attendait, et elle fait semblant de dormir dans un coin de l’auberge. Autrefois, elle a transporté des caisses qui portaient les trois plumes. Elle ignorait à qui elles appartenaient, et elle l’a compris cette nuit en voyant qui attaquait le fort.
+          Si Ammar est mort au fort ou prisonnier du Thalmor, c’est <Pnj slug="srifa">S’rifa</Pnj> qui prend la parole. Cette contrebandière khajiite s’est évadée du fort avec le groupe. Elle est arrivée au village un peu avant lui, pour vérifier qu’aucun soldat ne l’attendait, et elle fait semblant de dormir dans un coin de l’auberge. Autrefois, elle a transporté des caisses qui portaient les trois plumes. Elle ignorait à qui elles appartenaient, et elle l’a compris cette nuit en voyant qui attaquait le fort.
         </p>
         <p>
           « S’rifa se souvient de deux personnes qui posaient des questions sur ces caisses, dit-elle. Une dame des archives à Haltevoie, Celinne Fairmont. Et un gros monsieur du port de Sentinelle, Salim Jarin. S’ils posaient des questions, c’est qu’ils ne sont pas avec les elfes. » Elle tend la main, la paume ouverte. « S’rifa vous aide, alors vous aiderez S’rifa. Un service, plus tard. Dites oui à voix haute. »
@@ -263,7 +266,7 @@ export default function Page() {
 
         <BookHeading>La carte cousue dans la veste</BookHeading>
         <p>
-          Vérifiez maintenant si le groupe a toujours le dossier. S’il l’a perdu au fort ou pendant la nuit, il lui faut au moins la deuxième feuille, celle qui donne la position de la ruine. Il en existe une copie, que S’rifa avait faite quand elle était prisonnière au fort. Trois semaines avant l’attaque, elle était tombée sur l’étui du dossier dans la salle des affaires confisquées. Elle avait pris cette feuille pour une carte au trésor et l’avait recopiée, avec le dessin des trois plumes, avant de recoller le cachet. La copie est cousue dans la doublure de sa veste.
+          Vérifiez maintenant si le groupe a toujours le dossier. S’il l’a perdu au fort ou pendant la nuit, il lui faut au moins la deuxième feuille, celle qui donne la position de la ruine. Il en existe une copie, que S’rifa avait faite trois semaines avant l’attaque, juste avant d’être arrêtée. En passant par les gaines du fort pour sa contrebande, elle était tombée sur l’étui du dossier dans la salle des affaires confisquées. Elle avait pris cette feuille pour une carte au trésor et l’avait recopiée, avec le dessin des trois plumes, avant de recoller le cachet. La copie est cousue dans la doublure de sa veste.
         </p>
         <p>
           Si elle ne l’a pas encore donnée au scénario 2, S’rifa l’avoue ici, un peu gênée, même quand c’est Ammar qui vient de donner les noms. Elle la cède contre la promesse de service dont on vient de parler. Si elle était déjà fâchée avec le groupe ou s’il l’a laissée derrière lui, elle est passée au village avant tout le monde et a vendu sa carte deux septims à Riven Sloane. Si elle vient seulement de se fâcher parce que les joueurs lui refusent sa promesse, elle la lui vend au même prix en sortant bouder. Dans tous les cas, Riven a reconnu les trois plumes, et il pose la carte sur la table sans rien réclamer.
@@ -275,7 +278,7 @@ export default function Page() {
           Dites clairement aux joueurs ce que vaut cette copie. Elle suffit pour trouver la ruine, mais elle ne prouve rien contre le Thalmor, puisque n’importe qui aurait pu la dessiner. Un groupe qui a encore les vraies feuilles et leur cachet se fera croire plus facilement.
         </p>
 
-        <BookHeading>Haltevoie ou Sentinelle</BookHeading>
+        <BookHeading>Deux villes à l’horizon</BookHeading>
         <p>
           La position de la ruine est écrite dans le langage des arpenteurs, ceux qui mesurent les terres et dessinent les cartes. Aucun personnage ne sait le lire. Celinne et Salim en sont tous les deux capables, donc une seule visite suffit et les joueurs choisissent la ville qui leur plaît. Donnez-leur de quoi décider.
         </p>
@@ -292,7 +295,7 @@ export default function Page() {
           Jouez cette scène quand tous les crans de l’horloge sont cochés, car c’est le moment où les trois agents du Thalmor déguisés en marchands arrivent pour retrouver les évadés. Si le groupe a quitté le village avant, il aperçoit seulement de loin trois cavaliers qui descendent la rue, et vous pouvez passer à la fin du scénario. Sinon, tout ce qu’il a préparé depuis ce matin va servir maintenant.
         </p>
         <p>
-          La lecture se termine devant le panneau où Larethil, la cheffe de ces agents, a fait clouer l’avis de recherche. Si les joueurs ont arraché cet avis, le cavalier pose le doigt sur la place vide. S’ils l’ont remplacé, il le pose sur le faux écrit par Riven Sloane.
+          À la fin du texte à lire, l’un des cavaliers cherche sur le panneau l’avis de recherche que Larethil, leur cheffe, y a fait clouer. Si les joueurs l’ont arraché, il pose le doigt sur la place vide. S’ils l’ont remplacé, il le pose sur le faux écrit par Riven Sloane.
         </p>
         <ALire>
           <p>
@@ -326,7 +329,7 @@ export default function Page() {
           Le groupe peut se cacher ou s’enfuir, demander au guetteur Keld de chasser les trois hommes, ou les combattre. Voici comment jouer chacune de ces idées.
         </p>
 
-        <BookHeading>Par la cave ou sous l’autel</BookHeading>
+        <BookHeading>Les cachettes de Puits-Maigre</BookHeading>
         <p>
           Le plus simple est de disparaître. Si Mara-Lys a montré sa trappe, le groupe descend à la cave, suit le passage et ressort derrière le corral, hors du village. Aucun test n’est nécessaire. Le muletier ne connaît pas ce passage, donc cela marche même s’il a parlé.
         </p>
@@ -451,13 +454,13 @@ export default function Page() {
 
         <BookHeading>La moitié d’un bâtonnet d’os</BookHeading>
         <p>
-          Si Ammar, l’homme qui avait volé le dossier, s’est évadé avec le groupe, c’est ici qu’il le quitte. Trop d’agents du Thalmor connaissent son visage et il les ferait arrêter aux portes de la ville. Ra’zzir le cache sous ses tapis et le déposera avant Sentinelle, chez des cousins qui tiennent une halte de caravanes. Il ne le fait pas seulement par bonté : ses livres de comptes ont pris l’eau, et Ammar sait tenir des registres. Si le groupe voyage dans le même convoi, jouez quand même les adieux ici, puisque vous ne jouerez pas la route.
+          Si Ammar, l’homme qui avait volé le dossier, est arrivé au village avec le groupe, c’est ici qu’il le quitte. Trop d’agents du Thalmor connaissent son visage et il les ferait arrêter aux portes de la ville. Ra’zzir le cache sous ses tapis et le déposera avant Sentinelle, chez des cousins qui tiennent une halte de caravanes. Il ne le fait pas seulement par bonté : ses livres de comptes ont pris l’eau, et Ammar sait tenir des registres. Si le groupe voyage dans le même convoi, jouez quand même les adieux ici, puisque vous ne jouerez pas la route.
         </p>
         <p>
           « Je ne sais pas ce qu’on dit dans ces cas-là, commence-t-il. Vous n’étiez pas obligés de venir me chercher, au fort. » Il sort de sa manche la moitié d’un petit bâtonnet d’os fendu dans la longueur et la donne au personnage le plus proche. « Les caravaniers font ça pour se reconnaître. La personne que vous allez voir en ville a l’autre moitié, je la lui avais envoyée avec ma première lettre. Si les deux morceaux s’emboîtent, elle saura que vous venez de ma part. »
         </p>
         <p>
-          Si Ammar a été emmené par le Thalmor, le groupe a déjà ce bâtonnet, puisque le prisonnier s’en est défait avant de disparaître. Celui qui a donné les deux noms reconnaît l’objet et explique à quoi il sert. Dans les deux cas, l’autre moitié se trouve chez le contact de la ville choisie, et la montrer donnera +2 au premier test de Discours avec lui.
+          Si Ammar a été emmené par le Thalmor ou s’il est mort au fort, le groupe a déjà ce bâtonnet, puisqu’il le leur a lancé avant de disparaître. Celui qui a donné les deux noms reconnaît l’objet et explique à quoi il sert. Dans les deux cas, l’autre moitié se trouve chez le contact de la ville choisie, et la montrer donnera +2 au premier test de Discours avec lui.
         </p>
         <p>
           S’rifa, la contrebandière khajiite, si elle est restée en bons termes avec le groupe, ne part avec personne. Elle a des affaires à reprendre après des semaines de prison. « Vous avez pris de l’eau ? demande-t-elle. Prenez-en plus. Non, plus que ça. » Elle finit par remplir une gourde elle-même, puis elle serre tout le monde dans ses bras, ce qui ne lui ressemble pas. Choisissez un petit objet appartenant à un personnage et notez-le sans rien dire. Elle vient de le lui voler, et elle le rendra au scénario 15.

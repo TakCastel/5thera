@@ -83,7 +83,7 @@
     "attaque": 16,
     "sante": 36,
     "degats": "1d10",
-    "note": "Deux attaques par tour. À la moitié de sa Santé, Garde 13 et Attaque 18. Pylône éveillé : Garde 12."
+    "note": "Deux attaques par tour. À 24 de Santé ou moins, ou dès la cinquième réussite du groupe sur le Pylône, Garde 13 et Attaque 18. Pylône éveillé : Garde 12."
   },
   "voix": "Il parle lentement, sans hausser le ton, comme un professeur qui veut être compris. Il pose de vraies questions et reconnaît un bon argument. « Vous avez raison sur ce point. Je n’ai pas de réponse satisfaisante. Voulez-vous que je vous dise pourquoi je continue ? »",
   "scenarios": [
