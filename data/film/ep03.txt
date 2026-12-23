@@ -1,0 +1,1507 @@
+# EPISODE 3. THE LEAKY BUCKET
+
+## 1. EXT. LEANWELL, THE FIRST DOORSTEP. MORNING
+
+[Wide shot, static, 8s] A village the color of earth. There is a blue eye painted over every door. Four people in rags are coming down the street.
+> Wide shot, static. Down the single street of {LEANWELL}, four ragged figures limp down between yellow houses, a blue eye painted above every door they pass. White haze, no shadows, dust, the kind of quiet that is made of people watching.
+
+[Wide shot, static, 6s] A small girl on a doorstep waves at them with her bread. An arm comes out and takes her inside.
+> Wide shot, static. Down the single street of {LEANWELL}, a little girl waving a piece of bread is pulled indoors by a woman’s arm, and the door shuts. White haze, no shadows, dust, the kind of quiet that is made of people watching.
+
+[Medium close-up, static, 6s] Dro’zhan waves back at the shut door.
+> Medium close-up, static. {DROZHAN_PRISON}, in the street of {LEANWELL}, waves a claw at a shut door, then looks up at the painted eye above it. White hazy light, mud drying in his fur, a smile that is not helping.
+
+@DRO’ZHAN
+Why’s there an eye on it?
+
+[Medium close-up, static, 12s] A man with a spear has got up from his bench.
+> Medium close-up, static. {KELD}, in the middle of the street in {LEANWELL}, walks out into the middle of the street with his spear upright, not pointing it at anyone. White hazy light, yellow wall behind him, calm eyes that miss nothing.
+
+@KELD
+Because the desert’s curious. It doesn’t like coming into a house that looks back at it. Good morning.
+
+[Medium close-up, static, 7s] Keld looks at their wrists, and then at the road behind them.
+> Medium close-up, static. {KELD}, in the middle of the street in {LEANWELL}, looks at their wrists, one after another, then up the empty path behind them. White hazy light, yellow wall behind him, calm eyes that miss nothing.
+
+[Medium close-up, static, 10s] Keld is not unfriendly about it.
+> Medium close-up, static. {KELD}, in the middle of the street in {LEANWELL}, rests both hands on his spear, in no hurry, not unfriendly. White hazy light, yellow wall behind him, calm eyes that miss nothing.
+
+@KELD
+The water belongs to everyone. You can go and drink. Just tell me who’s coming after you.
+
+[Medium close-up, static, 5s] Dro’zhan gets in first.
+> Medium close-up, static. {DROZHAN_PRISON}, in the street of {LEANWELL}, steps forward quickly with both palms open, talking before anyone else can. White hazy light, mud drying in his fur, a smile that is not helping.
+
+@DRO’ZHAN
+Nobody. We’re pilgrims.
+
+[Medium close-up, static, 10s] Ilmiril speaks over him.
+> Medium close-up, static. {ILMIRIL_CLOAK}, in the street of {LEANWELL}, speaks over somebody else, looking straight at the watchman. White hazy light, dust on her cloak, too tired to be anything but exact.
+
+@ILMIRIL
+The Thalmor. They burned the fort last night, that’s the smoke you can see. There were prisoners in it, and we’re three of them.
+
+[Medium close-up, static, 4s] Dro’zhan turns to look at her.
+> Medium close-up, static. {DROZHAN_PRISON}, in the street of {LEANWELL}, turns his head very slowly to stare at the person beside him, horrified. White hazy light, mud drying in his fur, a smile that is not helping.
+
+[Medium close-up, static, 11s] Ilmiril has started, so she finishes.
+> Medium close-up, static. {ILMIRIL_CLOAK}, in the street of {LEANWELL}, goes on in a level voice, her hands gripping each other under the cloak. White hazy light, dust on her cloak, too tired to be anything but exact.
+
+@ILMIRIL
+They have a list of who heard what, and we’re on it. They’ll send men here today, dressed as something else. I think as merchants.
+
+[Medium close-up, static, 7s] Keld thinks about it.
+> Medium close-up, static. {KELD}, in the middle of the street in {LEANWELL}, rubs his short white beard with one knuckle, thinking about it. White hazy light, yellow wall behind him, calm eyes that miss nothing.
+
+@KELD
+How many?
+
+@TITUS (off)
+Three.
+
+[Medium close-up, static, 7s] Keld is looking at her ears.
+> Medium close-up, static. {KELD}, in the middle of the street in {LEANWELL}, looks for a moment at the long pointed ears in front of him, choosing his words. White hazy light, yellow wall behind him, calm eyes that miss nothing.
+
+@KELD
+And you’re telling me that. You are.
+
+[Medium close-up, static, 7s] Ilmiril does not look away.
+> Medium close-up, static. {ILMIRIL_CLOAK}, in the street of {LEANWELL}, holds his gaze, her chin lifted, her mouth not quite steady. White hazy light, dust on her cloak, too tired to be anything but exact.
+
+@ILMIRIL
+There are children here. I would want to be told.
+
+[Medium close-up, static, 7s] Keld sees who is hopping along behind Titus. The spear comes down.
+> Medium close-up, static. {KELD}, in the middle of the street in {LEANWELL}, looks past the others and lowers the spear until its butt touches the dust. White hazy light, yellow wall behind him, calm eyes that miss nothing.
+
+@KELD
+Fenn?
+
+[Two-shot, static, 6s] A woman has come out of a house. She does not run.
+> Two-shot, static. {FENN} and {FENN_MOTHER}, in front of a yellow house in {LEANWELL}, the woman walking out into the street, the boy balancing on one leg, neither of them speaking. White hazy light, a blue painted eye over the door behind them, very few words.
+
+[Two-shot, static, 9s] Fenn’s mother takes hold of his sleeve. It is far too long for him. She keeps hold of it.
+> Two-shot, static. {FENN} and {FENN_MOTHER}, in front of a yellow house in {LEANWELL}, the woman gripping the long red sleeve with both floury hands, the boy looking at his feet. White hazy light, a blue painted eye over the door behind them, very few words.
+
+@FENN
+I was going to write.
+
+[Two-shot, static, 6s] Fenn’s mother looks at the three of them.
+> Two-shot, static. {FENN} and {FENN_MOTHER}, in front of a yellow house in {LEANWELL}, the woman lifting her red eyes from the boy toward strangers, still holding the sleeve. White hazy light, a blue painted eye over the door behind them, very few words.
+
+@FENN’S MOTHER
+Have they eaten?
+
+## 2. EXT. THE WELL. MORNING
+
+[Wide shot, static, 6s] They drink. Titus has his whole head in the bucket.
+> Wide shot, static. In the small square of {LEANWELL}, round the stone well, {TITUS_BOOTS} plunges his head into a wooden bucket while {DROZHAN_PRISON} drinks from cupped hands. White haze, a creaking rope, a notice board, water spilled on dust.
+
+[Insert, static, 6s] A new sheet of paper is nailed to a board. Three drawings. Two of them could be anybody. The third one is Dro’zhan.
+> Insert, static. On a wooden notice board in {LEANWELL}, a poster with three inked portraits, two vague human faces and one very exact cat face with a torn left ear. Flat white light, a fresh nail, a wax seal the color of liver at the bottom corner.
+
+[Medium close-up, static, 6s] Dro’zhan has seen it.
+> Medium close-up, static. {DROZHAN_PRISON}, by the well in {LEANWELL}, stops drinking, water running through his fingers, staring at something on a board. White hazy light, water dripping from his whiskers, cheerfulness wearing thin.
+
+@DRO’ZHAN
+That’s very good. That’s really very good.
+
+[Medium close-up, static, at child height, 10s] A small boy is reading it aloud, with his finger.
+> Medium close-up, static, at child height. {JOSS}, beside a notice board in {LEANWELL}, follows the lines of a poster with one finger, reading loudly and badly. White hazy light, breadcrumbs on his chin, total seriousness.
+
+@JOSS
+“Two hun-dred sep-tims. Thieves and ar... ars... For whoever brings them to...” There’s no name. There’s only a bird’s eye.
+
+[Medium close-up, static, 9s] Ilmiril bends to look at the seal.
+> Medium close-up, static. {ILMIRIL_CLOAK}, by a notice board in {LEANWELL}, bends to a wax seal at the bottom of the sheet and does not touch it. White hazy light, hood up, a professional interest she does not enjoy.
+
+@ILMIRIL
+Three feathers, and an eye. It’s the same as on the case. That’s so their own people will know who’s paying.
+
+[Medium close-up, static, 7s] Titus has noticed the man against the wall.
+> Medium close-up, static. {TITUS_BOOTS}, by the well in {LEANWELL}, dries his face on his arm and watches a man on the other side of the square. White hazy light, wet face, eyes going round the square.
+
+@TITUS
+Take it down. Not now. When he’s gone in.
+
+[Medium close-up, static, 6s] The muleteer is reading the poster from where he is. He gets to the end, and goes back to the number.
+> Medium close-up, static. {MULETEER}, leaning on a wall in the square of {LEANWELL}, reads something across the square, his lips stopping, then going back over it. White hazy light, a cup half way to his mouth, a sum being done behind the eyes.
+
+[Medium close-up, static, at child height, 5s] Joss takes hold of Dro’zhan by the tunic.
+> Medium close-up, static, at child height. {JOSS}, beside a notice board in {LEANWELL}, reaches up and tugs firmly at a grey prison tunic. White hazy light, breadcrumbs on his chin, total seriousness.
+
+@JOSS
+You didn’t finish.
+
+[Medium close-up, static, 6s] Dro’zhan crouches down.
+> Medium close-up, static. {DROZHAN_PRISON}, by the well in {LEANWELL}, crouches down to a child’s height, amused, his wet hands on his knees. White hazy light, water dripping from his whiskers, cheerfulness wearing thin.
+
+@DRO’ZHAN
+Didn’t finish what?
+
+@JOSS (off)
+The story.
+
+[Medium close-up, static, at child height, 12s] Joss explains it, since he has to.
+> Medium close-up, static, at child height. {JOSS}, beside a notice board in {LEANWELL}, explains patiently, with the crust in his hand, to a grown-up who has forgotten. White hazy light, breadcrumbs on his chin, total seriousness.
+
+@JOSS
+The one about the moon who had a cold. You said you’d do the end today. You were on the stool, by the fire. You did the voices.
+
+[Medium close-up, static, 7s] Dro’zhan looks up at the others, and back.
+> Medium close-up, static. {DROZHAN_PRISON}, by the well in {LEANWELL}, glances up at somebody, his smile staying on by itself, then back at the child. White hazy light, water dripping from his whiskers, cheerfulness wearing thin.
+
+@DRO’ZHAN
+When was this?
+
+@JOSS (off)
+Yesterday!
+
+[Medium close-up, static, 6s] Titus has stopped wiping his neck.
+> Medium close-up, static. {TITUS_BOOTS}, by the well in {LEANWELL}, stops with his hand on the back of his neck, looking from the child to the cat-man. White hazy light, wet face, eyes going round the square.
+
+[Medium close-up, static, at child height, 7s] Joss is not a child who is lying.
+> Medium close-up, static, at child height. {JOSS}, beside a notice board in {LEANWELL}, looks up, clear-eyed, puzzled, beginning to be hurt. White hazy light, breadcrumbs on his chin, total seriousness.
+
+@JOSS
+You had a coat. You’d got soup on it.
+
+[Medium close-up, static, 11s] Dro’zhan does not know what to do with that.
+> Medium close-up, static. {DROZHAN_PRISON}, by the well in {LEANWELL}, puts a hand on the small shoulder, searching the child’s face, his voice gentler. White hazy light, water dripping from his whiskers, cheerfulness wearing thin.
+
+@DRO’ZHAN
+I’ll tell it to you later. All right? I’ve got to... I’ve got to remember how it ends.
+
+[Medium close-up, static, at child height, 5s] Joss gives him a hard look.
+> Medium close-up, static, at child height. {JOSS}, beside a notice board in {LEANWELL}, gives a hard bargaining look and holds out a small sticky hand to shake. White hazy light, breadcrumbs on his chin, total seriousness.
+
+@JOSS
+You said that yesterday.
+
+## 3. INT. THE LEAKY BUCKET. MORNING
+
+[Wide shot, static, 6s] Five tables, a counter, and a bucket hanging from a beam, dripping. Everybody has turned round.
+> Wide shot, static. The length of {LEAKY_BUCKET}, {MARA_LYS} stands behind the counter with her ladle raised as guests turn on their benches toward the door. Dusty white light in bars, a drip falling into a pan, conversations that have just stopped.
+
+[Medium shot, static, 9s] Mara-Lys is filling bowls already.
+> Medium shot, static. {MARA_LYS}, behind the counter of {LEAKY_BUCKET}, fills three bowls one after another without looking up from the pot. Dusty white light from the shutters, steam from a pot, kindness with a question behind it.
+
+@MARA-LYS
+Shut the door, you’re letting the dust in. Sit there. No, not by the window.
+
+[Medium close-up, static, 11s] At the counter, the muleteer is telling it for the third time.
+> Medium close-up, static. {MULETEER}, on a stool at the counter of {LEAKY_BUCKET}, tells a story to the room with a wet cup in his hand, enjoying it. Dusty white light, an audience for once, a cup that keeps needing to be filled.
+
+@MULETEER
+I had it from the soldiers. The place is all on fire, and this big fellow goes in and lifts the roof off the water boy!
+
+[Medium close-up, static, 6s] Titus looks into his soup.
+> Medium close-up, static. {TITUS}, at a table in {LEAKY_BUCKET}, keeps his face down over a bowl, his ears reddening. Dusty white light, steam from a bowl, a man who does not know what to do with kindness.
+
+[Wide shot, static, 8s] A man’s voice from the end of the counter.
+> Wide shot, static. The length of {LEAKY_BUCKET}, {ILMIRIL} takes off her hood at a table and a bearded drinker turns his back on her pointedly. Dusty white light in bars, a drip falling into a pan, conversations that have just stopped.
+
+@DRINKER
+It’s two septims for a room here. And it’s two more if she’s in it.
+
+[Medium shot, static, 6s] Mara-Lys does not turn round.
+> Medium shot, static. {MARA_LYS}, behind the counter of {LEAKY_BUCKET}, goes on wiping a bowl with her back to the counter, her voice perfectly even. Dusty white light from the shutters, steam from a pot, kindness with a question behind it.
+
+@MARA-LYS
+Drink up, Orlo.
+
+[Medium close-up, static, 9s] Mara-Lys puts down the bread, and stays there, leaning on the table.
+> Medium close-up, static. {MARA_LYS}, leaning on a table in {LEAKY_BUCKET}, sets down a loaf, then leans on the table with both fists and lowers her voice. Dusty white light on one side, voice lowered, a mother doing arithmetic.
+
+@MARA-LYS
+You get the soup either way. When my husband was ill, they fed me here for a year.
+
+[Medium close-up, static, 10s] Mara-Lys points at the ceiling with her chin.
+> Medium close-up, static. {MARA_LYS}, leaning on a table in {LEAKY_BUCKET}, points at the ceiling with her chin, holding their eyes. Dusty white light on one side, voice lowered, a mother doing arithmetic.
+
+@MARA-LYS
+But my son sleeps just over this room, and he repeats everything. So I’d like to know who’s looking for you.
+
+[Medium close-up, static, 6s] Ilmiril tells her, without being asked twice.
+> Medium close-up, static. {ILMIRIL}, at a table in {LEAKY_BUCKET}, lowers her spoon and answers quietly, without decoration. Dusty white light, back very straight, feeling every eye in the room.
+
+@ILMIRIL
+The Thalmor. Three men, today.
+
+[Medium close-up, static, 6s] Mara-Lys goes on looking at Titus.
+> Medium close-up, static. {MARA_LYS}, leaning on a table in {LEAKY_BUCKET}, studies one of the guests, ignoring the others. Dusty white light on one side, voice lowered, a mother doing arithmetic.
+
+@MARA-LYS
+Was it you? With the water boy?
+
+[Medium close-up, static, 7s] Titus gets it over with.
+> Medium close-up, static. {TITUS}, at a table in {LEAKY_BUCKET}, nods once, unwillingly, his spoon still in his fist. Dusty white light, steam from a bowl, a man who does not know what to do with kindness.
+
+@TITUS
+He pulled himself out. I only held it.
+
+[Medium close-up, static, 9s] Mara-Lys straightens up. That will do.
+> Medium close-up, static. {MARA_LYS}, leaning on a table in {LEAKY_BUCKET}, straightens up and wipes her hands on her apron, her mind made up. Dusty white light on one side, voice lowered, a mother doing arithmetic.
+
+@MARA-LYS
+There’s a chest behind the counter. People leave things. You can have what fits, you can’t go about like that.
+
+[Medium shot, static, 6s] A chest. Dro’zhan has on a green coat that comes down to his ankles, and loves it.
+> Medium shot, static. In front of an open chest in {LEAKY_BUCKET}, {DROZHAN} turns round and round with his arms out in a green coat much too large for him. Dusty white light, the smell of other people’s clothes, a small comedy nobody laughs at.
+
+[Medium shot, static, 10s] Titus has a cloak with no button. He takes a dull army button out of his boot and looks at it.
+> Medium shot, static. In front of an open chest in {LEAKY_BUCKET}, {TITUS} sits on the chest with an army button in his palm and a needle and thread in his other hand. Dusty white light, the smell of other people’s clothes, a small comedy nobody laughs at.
+
+@DRO’ZHAN (off)
+What’s that?
+
+@TITUS
+It was that boy’s. Marcus. It came off in my hand.
+
+[Medium close-up, static, 8s] Dro’zhan puts a coin on the table, and then another, out of a leather purse.
+> Medium close-up, static. {DROZHAN}, at a table in {LEAKY_BUCKET}, takes coins out of a worn leather purse with great generosity and lines them up on the table. Dusty white light, steam from a bowl, comfortable for the first time in weeks.
+
+@DRO’ZHAN
+For the soup. And that’s for the bread. Keep it, keep it.
+
+[Medium close-up, static, 5s] Titus looks at the purse.
+> Medium close-up, static. {TITUS}, at a table in {LEAKY_BUCKET}, looks at the purse, then slowly at the cat-man’s face. Dusty white light, steam from a bowl, a man who does not know what to do with kindness.
+
+@TITUS
+Where did that come from?
+
+[Medium close-up, static, 6s] Dro’zhan lowers his voice.
+> Medium close-up, static. {DROZHAN}, at a table in {LEAKY_BUCKET}, leans in and answers in a whisper, his eyes sliding toward the counter. Dusty white light, steam from a bowl, comfortable for the first time in weeks.
+
+@DRO’ZHAN
+He was telling a story. He wasn’t using it.
+
+[Medium shot, static, 6s] In the corner, a neat man in a grey coat has not turned round once. He is looking at a page. He never turns it over.
+> Medium shot, static. {RIVEN}, alone at the corner table in {LEAKY_BUCKET}, stares at a single creased page, not moving, not reading. Bars of dusty light, a full glass in front of him, a man nobody sits next to.
+
+[Medium close-up, static, 11s] Mara-Lys moves a rug aside with her foot. There is a ring in the floor under it.
+> Medium close-up, static. {MARA_LYS}, leaning on a table in {LEAKY_BUCKET}, pushes a striped rug aside with one foot to show an iron ring in a wooden hatch. Dusty white light on one side, voice lowered, a mother doing arithmetic.
+
+@MARA-LYS
+That’s the cellar. If you hear me shouting, you go down there, whatever I’m shouting about. I don’t shout as a rule.
+
+## 4. INT. THE SHRINE. DAY
+
+[Wide shot, static, 7s] A room cut in the rock, cool. Two men with fever on the straw. An old priestess is washing Ilmiril’s wrists.
+> Wide shot, static. In the cool half-dark of {SHRINE}, {ANARA} bends over a basin beside {ILMIRIL}, two feverish men asleep on straw behind them. One shaft of dusty light, water dripping into a bowl, two sick men breathing heavily.
+
+[Close-up on hands, static, 6s] She lifts a bit of dirty cloth out of the wound, and lays it aside.
+> Close-up on hands, static. Over a clay basin in {SHRINE}, an old dark hand draws a thread of dirty cloth from a raw golden wrist and lays it aside. A shaft of dusty light, pink water, old hands that have done this for many people.
+
+[Medium close-up, static, 9s] Anara talks to take her mind off it.
+> Medium close-up, static. {ANARA}, on a low stool in {SHRINE}, nods toward the painted wall while her hands go on working. A shaft of dusty light behind her, wet cloth in her hands, unhurried attention.
+
+@ANARA
+Look at the wall, it’s better than looking here. The one with four arms is ours. She’s quicker with bandages.
+
+[Medium close-up, static, 7s] Ilmiril looks at the wall obediently.
+> Medium close-up, static. {ILMIRIL}, seated on a pallet in {SHRINE}, looks up at the painted figures, her jaw tight with pain. Soft light from one side, painted goddesses dim behind her, sleeves rolled above raw wrists.
+
+@ILMIRIL
+And the other one?
+
+@ANARA (off)
+Mara. She’s only got the two. Like me.
+
+[Medium close-up, static, 8s] Anara begins on the other wrist.
+> Medium close-up, static. {ANARA}, on a low stool in {SHRINE}, takes the other wrist and turns it gently to the light. A shaft of dusty light behind her, wet cloth in her hands, unhurried attention.
+
+@ANARA
+So they’ve let you out. Well, somebody has. What are you going to do now?
+
+[Medium close-up, static, 12s] Ilmiril has a good answer, and starts on it.
+> Medium close-up, static. {ILMIRIL}, seated on a pallet in {SHRINE}, begins to answer in a composed voice, like someone who has prepared it. Soft light from one side, painted goddesses dim behind her, sleeves rolled above raw wrists.
+
+@ILMIRIL
+I shall find a town of a reasonable size. I’m qualified to teach. I’d want a room to myself, with a window, and after a month or two...
+
+[Medium close-up, static, 6s] Ilmiril looks for the rest of the sentence.
+> Medium close-up, static. {ILMIRIL}, seated on a pallet in {SHRINE}, stops, her lips still parted, searching for words that are not there. Soft light from one side, painted goddesses dim behind her, sleeves rolled above raw wrists.
+
+[Medium close-up, static, 7s] Ilmiril is surprised.
+> Medium close-up, static. {ILMIRIL}, seated on a pallet in {SHRINE}, looks down at the clean bandage on her wrist, honestly surprised. Soft light from one side, painted goddesses dim behind her, sleeves rolled above raw wrists.
+
+@ILMIRIL
+I don’t know. I thought there was more of it.
+
+[Medium close-up, static, 6s] Anara nods, as if that were a proper answer.
+> Medium close-up, static. {ANARA}, on a low stool in {SHRINE}, nods, tying the knot with her teeth, as if it were a perfectly good answer. A shaft of dusty light behind her, wet cloth in her hands, unhurried attention.
+
+@ANARA
+And you, by the door?
+
+[Medium close-up, static, 5s] Titus had hoped she would not get to him.
+> Medium close-up, static. {TITUS}, standing by the entrance of {SHRINE}, shifts his shoulders against the rock, having hoped not to be asked. Soft light on half his face, cool rock behind, a man near a door out of habit.
+
+@TITUS
+I’ve got to write a letter.
+
+[Medium close-up, static, 6s] Anara looks at him.
+> Medium close-up, static. {ANARA}, on a low stool in {SHRINE}, looks across the room at him with her head on one side. A shaft of dusty light behind her, wet cloth in her hands, unhurried attention.
+
+@ANARA
+Is that all?
+
+@TITUS (off)
+It’s a hard one.
+
+[Medium close-up, static, 7s] Anara wrings out her cloth.
+> Medium close-up, static. {ANARA}, on a low stool in {SHRINE}, wrings pink water out of a cloth, asking as one asks about the weather. A shaft of dusty light behind her, wet cloth in her hands, unhurried attention.
+
+@ANARA
+Do you ever pray?
+
+[Medium close-up, static, 5s] Titus shakes his head.
+> Medium close-up, static. {TITUS}, standing by the entrance of {SHRINE}, shakes his head, looking at the row of sick men and not at her. Soft light on half his face, cool rock behind, a man near a door out of habit.
+
+@TITUS
+No.
+
+[Medium close-up, static, 11s] Titus seems to have finished.
+> Medium close-up, static. {TITUS}, standing by the entrance of {SHRINE}, looks at the painted wall for a long time before he speaks again. Soft light on half his face, cool rock behind, a man near a door out of habit.
+
+@TITUS
+I used to live near some people who did. In the same street. You could hear them, of an evening.
+
+[Medium close-up, static, 6s] Anara stops wringing the cloth.
+> Medium close-up, static. {ANARA}, on a low stool in {SHRINE}, stops with the wet cloth in her hands, hearing something in his voice. A shaft of dusty light behind her, wet cloth in her hands, unhurried attention.
+
+@ANARA
+What did they pray to?
+
+[Medium close-up, static, 7s] Titus looks at the floor.
+> Medium close-up, static. {TITUS}, standing by the entrance of {SHRINE}, lowers his eyes to the stone floor and says nothing, his throat moving. Soft light on half his face, cool rock behind, a man near a door out of habit.
+
+[Medium close-up, static, 10s] Anara leaves it.
+> Medium close-up, static. {ANARA}, on a low stool in {SHRINE}, looks at him a moment longer, then holds out an empty bucket at arm’s length. A shaft of dusty light behind her, wet cloth in her hands, unhurried attention.
+
+@ANARA
+I don’t take money. I take water. Two buckets, from the well. It’s my hip, I can’t do the hill any more.
+
+[Medium close-up, static, 6s] Titus takes the bucket at once, as if she had let him go.
+> Medium close-up, static. {TITUS}, standing by the entrance of {SHRINE}, crosses the room quickly and takes the bucket from her, relieved. Soft light on half his face, cool rock behind, a man near a door out of habit.
+
+## 5. INT. THE FORGE. DAY
+
+[Wide shot, static, 6s] The forge. Titus has his bare foot up on the anvil. There is an iron ring round the ankle.
+> Wide shot, static. From the street into {FORGE}, {TITUS} sits with one bare foot on the anvil, an iron ring round the ankle, as {HADRING} bends over it. Red coals inside, white glare outside, hammer blows, heat you can see.
+
+[Medium close-up, static, 6s] Hadring turns the ankle over.
+> Medium close-up, static. {HADRING}, by the anvil in {FORGE}, turns a big foot in one huge hand to look at the iron ring round it. Red coals on one side, white daylight on the other, a very big man being careful.
+
+@HADRING
+You’ve had your boot on over that?
+
+@TITUS (off)
+I was in a hurry.
+
+[Wide shot, static, 6s] One blow. The ring falls off in two halves.
+> Wide shot, static. From the street into {FORGE}, a hammer comes down once on a chisel and an iron ring drops from an ankle in two pieces. Red coals inside, white glare outside, hammer blows, heat you can see.
+
+[Medium close-up, static, 6s] Titus rubs the place.
+> Medium close-up, static. {TITUS}, seated by the anvil in {FORGE}, rubs a white band of skin round his ankle, reaching for a purse he does not have. Red coals behind him, white glare from the street on his face, sweat.
+
+@TITUS
+What do I owe you?
+
+[Medium close-up, static, 8s] Hadring is looking at the mark on the iron.
+> Medium close-up, static. {HADRING}, by the anvil in {FORGE}, holds half of the iron ring up to the light to see the maker’s stamp. Red coals on one side, white daylight on the other, a very big man being careful.
+
+@HADRING
+That depends. Who’ve you got behind you? Keld won’t say.
+
+[Medium close-up, static, 4s] Titus tells him.
+> Medium close-up, static. {TITUS}, seated by the anvil in {FORGE}, looks up at a much bigger man and answers him plainly. Red coals behind him, white glare from the street on his face, sweat.
+
+@TITUS
+The Thalmor.
+
+[Medium close-up, static, 7s] Hadring puts the ring down. He wipes his hands, both sides.
+> Medium close-up, static. {HADRING}, by the anvil in {FORGE}, lays the iron down very gently and wipes his hands for a long time on his apron. Red coals on one side, white daylight on the other, a very big man being careful.
+
+@HADRING
+Then you don’t owe me anything.
+
+[Close-up, static, 11s] Hadring is not a man who talks.
+> Close-up, static. {HADRING}, half lit in {FORGE}, speaks toward the coals, slowly, a man who does not talk much. Red light on his beard, soot, something he has told nobody here.
+
+@HADRING
+My little brother prayed to Talos. At home, in Skyrim. That’s all he did. He had one of those little hammers on a string.
+
+[Medium close-up, static, 6s] Titus has picked up a small hammer from the bench, to have something in his hands.
+> Medium close-up, static. {TITUS}, seated by the anvil in {FORGE}, turns a small hammer over in his hands and keeps his eyes on it. Red coals behind him, white glare from the street on his face, sweat.
+
+[Close-up, static, 11s] Hadring pumps the bellows once.
+> Close-up, static. {HADRING}, half lit in {FORGE}, presses the long handle of the bellows once, watching the coals go bright. Red light on his beard, soot, something he has told nobody here.
+
+@HADRING
+They came to the door in the daytime. Very polite. They’d wiped their feet. They had a neighbor with them, who knew which house it was.
+
+[Close-up, static, 7s] Hadring has thought about that part more than the rest.
+> Close-up, static. {HADRING}, half lit in {FORGE}, frowns into the light, stuck on one part of the story. Red light on his beard, soot, something he has told nobody here.
+
+@HADRING
+He’d eaten with us. That neighbor. He held the door for them.
+
+[Close-up, static, 8s] Titus puts the hammer down. He has to do it slowly.
+> Close-up, static. {TITUS}, in the heat of {FORGE}, sets a small hammer down on the bench very slowly, as if it had become too heavy. Red light, sweat running, a face shutting slowly like a door.
+
+[Medium close-up, static, 5s] Hadring sees the sweat on him.
+> Medium close-up, static. {HADRING}, by the anvil in {FORGE}, looks up, noticing something wrong in the other man’s face. Red coals on one side, white daylight on the other, a very big man being careful.
+
+@HADRING
+Is it the heat? You’ve gone white.
+
+[Close-up, static, 5s] Titus says it to the anvil.
+> Close-up, static. {TITUS}, in the heat of {FORGE}, wipes his mouth with the back of his hand and speaks to the anvil. Red light, sweat running, a face shutting slowly like a door.
+
+@TITUS
+It’s the heat.
+
+[Close-up on hands, static, 7s] Titus unfolds the list on the anvil.
+> Close-up on hands, static. On the black anvil in {FORGE}, {TITUS} unfolds {PAPERS} beside the hammer marks and holds the corners down with two fingers. Red light from the coals, soot on the edges, tiny brown writing.
+
+@TITUS
+Can you tell me what that is?
+
+[Medium close-up, static, 12s] Hadring follows the lines with a black finger, not touching.
+> Medium close-up, static. {HADRING}, by the anvil in {FORGE}, leans over a long list and moves one black finger down it without touching the paper. Red coals on one side, white daylight on the other, a very big man being careful.
+
+@HADRING
+Rings. Sixteen rings, and every one’s wider than my door. And a cup to go round them. I’ve seen that. I was ten years in a mine.
+
+[Medium close-up, static, 10s] Hadring shows him, with his own leg.
+> Medium close-up, static. {HADRING}, by the anvil in {FORGE}, lifts one enormous knee and bends it, tapping the joint with a finger. Red coals on one side, white daylight on the other, a very big man being careful.
+
+@HADRING
+We had it on the pump. It’s so the arm can bend. It’s a knee, sort of. That’s what we called it.
+
+[Close-up, static, 8s] Hadring works it out, and does not like the number.
+> Close-up, static. {HADRING}, half lit in {FORGE}, looks from the paper to his own spread hands, working out a size he dislikes. Red light on his beard, soot, something he has told nobody here.
+
+@HADRING
+But if that’s the knee, the rest would be higher than your fort.
+
+[Medium close-up, static, 5s] Titus decides.
+> Medium close-up, static. {TITUS}, seated by the anvil in {FORGE}, nods slowly, glad to have an answer of some kind. Red coals behind him, white glare from the street on his face, sweat.
+
+@TITUS
+It’s a pump, then.
+
+[Close-up, static, 7s] Hadring gives him the list back.
+> Close-up, static. {HADRING}, half lit in {FORGE}, holds out a folded list to somebody, still puzzled by it. Red light on his beard, soot, something he has told nobody here.
+
+@HADRING
+For what? The sea?
+
+[Wide shot, static, 9s] Hadring shifts some coal with his foot. There are spear points under it. He covers them up again.
+> Wide shot, static. From the street into {FORGE}, {HADRING} pushes coal aside with his boot, uncovering bright spear points, then slides the coal back. Red coals inside, white glare outside, hammer blows, heat you can see.
+
+@HADRING
+Twelve. I’ve had them there nine years. If you need them, you come and knock.
+
+## 6. EXT. THE RAVINE. AFTERNOON
+
+[Wide shot, static, 8s] A stout Khajiit with a ring on every finger is lying on his stomach, talking to a mule at the bottom of a hole.
+> Wide shot, static. At the edge of {RAVINE}, {RAZZIR} lies on his round belly, calling down lovingly into the ravine. White haze, crumbling yellow edges, a braying that echoes and does not stop.
+
+@RA’ZZIR
+Don’t look down, my pearl! Ra’zzir is here!
+
+[Medium close-up, static, 10s] Ra’zzir gets up, brushing at his jacket.
+> Medium close-up, static. {RAZZIR}, at the edge of {RAVINE}, gets to his knees, brushing yellow dust off a crimson jacket. White hazy light, rings flashing, real distress and something hidden behind it.
+
+@RA’ZZIR
+She was frightened by the storm. She’s very sensitive. And she has the saddlebags on, naturally. Have I mentioned the saddlebags?
+
+@S’RIFA (off)
+Twice.
+
+[Medium shot, handheld, 9s] Dro’zhan is climbing down, and talking so as not to look.
+> Medium shot, handheld. {DROZHAN}, clinging to roots on the wall of {RAVINE}, climbs down backward between thorn bushes, talking without a pause, his eyes shut. White hazy light, dust and pebbles running down, bravado and vertigo.
+
+@DRO’ZHAN
+Who puts a mule down here? How does a mule even get down here? I’m a house man. I do houses.
+
+[Medium close-up, static, 5s] S’rifa is already there.
+> Medium close-up, static. {SRIFA}, on a ledge in {RAVINE}, sits on the ledge eating a piece of dried fruit, waiting. White hazy light, yellow rock behind, at ease anywhere that is steep.
+
+@S’RIFA
+Left foot. Other left.
+
+[Medium shot, static, 6s] Pearl bites him.
+> Medium shot, static. {PEARL}, on a narrow ledge half way down {RAVINE}, stretches out her neck and snaps her long yellow teeth on a green sleeve. White hazy light, dust, pure bad temper.
+
+@DRO’ZHAN (off)
+Ow! She bit me! She’s got my coat!
+
+[Medium close-up, static, 7s] S’rifa gives the mule the rest of the fruit, and gets a rope round her while she is thinking about it.
+> Medium close-up, static. {SRIFA}, on a ledge in {RAVINE}, feeds the mule a piece of fruit with one hand and slips a rope round her neck with the other. White hazy light, yellow rock behind, at ease anywhere that is steep.
+
+[Medium close-up, static, 6s] A strap has broken. One of the bags has come open. Dro’zhan catches a notebook before it goes over.
+> Medium close-up, static. {DROZHAN}, crouched on a narrow ledge in {RAVINE}, catches a small black notebook sliding out of a torn saddlebag, just before it falls. White hazy light, an open saddlebag beside him, a temptation he knows very well.
+
+[Extreme close-up, static, 6s] He looks, because it is open. Names. A town, a date, a number of children. Name after name.
+> Extreme close-up, static. In the furred hands of {DROZHAN}, on a ledge in {RAVINE}, an open notebook shows long columns of handwritten names with little ticks beside them. Flat white light, small careful writing, column after column.
+
+[Medium close-up, static, 7s] Dro’zhan goes over two pages, and then a third. He has stopped feeling the height.
+> Medium close-up, static. {DROZHAN}, crouched on a narrow ledge in {RAVINE}, turns a page, then another, his lips parted, forgetting the drop beside him. White hazy light, an open saddlebag beside him, a temptation he knows very well.
+
+[Medium close-up, static, 9s] Dro’zhan knows to the nearest septim what this would fetch.
+> Medium close-up, static. {DROZHAN}, crouched on a narrow ledge in {RAVINE}, looks up from the notebook at nothing, his eyes narrowing as he works out a price. White hazy light, an open saddlebag beside him, a temptation he knows very well.
+
+@DRO’ZHAN
+What does he carry, this Ra’zzir? Under the rugs?
+
+[Medium close-up, static, 7s] S’rifa is looking at the mule.
+> Medium close-up, static. {SRIFA}, on a ledge in {RAVINE}, strokes the mule’s bent ear, not turning her head. White hazy light, yellow rock behind, at ease anywhere that is steep.
+
+@S’RIFA
+Rugs.
+
+[Medium close-up, static, 8s] Dro’zhan shuts the notebook. He holds it a bit longer. Then he puts it back in the bag.
+> Medium close-up, static. {DROZHAN}, crouched on a narrow ledge in {RAVINE}, closes the notebook, holds it against his chest a moment, then slides it back into the bag. White hazy light, an open saddlebag beside him, a temptation he knows very well.
+
+[Medium close-up, static, 6s] Dro’zhan mends the strap with a knot, and pulls it tight, twice.
+> Medium close-up, static. {DROZHAN}, crouched on a narrow ledge in {RAVINE}, ties the broken strap with a careful knot and tugs on it twice. White hazy light, an open saddlebag beside him, a temptation he knows very well.
+
+[Medium close-up, static, 10s] S’rifa has seen all of it.
+> Medium close-up, static. {SRIFA}, on a ledge in {RAVINE}, goes on stroking the mule, speaking to it rather than to him. White hazy light, yellow rock behind, at ease anywhere that is steep.
+
+@S’RIFA
+S’rifa was sold once. It was nine septims. She always thought it would be more.
+
+[Medium close-up, static, 5s] Dro’zhan does not answer that.
+> Medium close-up, static. {DROZHAN}, crouched on a narrow ledge in {RAVINE}, stays crouched with a hand on the saddlebag, his torn ear lowered. White hazy light, an open saddlebag beside him, a temptation he knows very well.
+
+[Medium close-up, static, 12s] S’rifa makes up her mind, and tells the mule.
+> Medium close-up, static. {SRIFA}, on a ledge in {RAVINE}, leans her forehead on the mule’s neck and confesses into its mane. White hazy light, yellow rock behind, at ease anywhere that is steep.
+
+@S’RIFA
+S’rifa has a copy of your map. In her lining. She opened that case three weeks ago, when they had her scrubbing floors. She thought it was treasure.
+
+[Medium close-up, static, 9s] Dro’zhan takes that in.
+> Medium close-up, static. {DROZHAN}, crouched on a narrow ledge in {RAVINE}, turns toward her with his mouth open, putting together several things at once. White hazy light, an open saddlebag beside him, a temptation he knows very well.
+
+@DRO’ZHAN
+You were holding your jacket. In the ditch. The whole time. Why didn’t you say?
+
+[Medium close-up, static, 11s] S’rifa shrugs.
+> Medium close-up, static. {SRIFA}, on a ledge in {RAVINE}, shrugs and starts knotting the rope, brisk again. White hazy light, yellow rock behind, at ease anywhere that is steep.
+
+@S’RIFA
+Because now there’s somebody who can tell. If you lose yours, you come and see S’rifa. Then you’ll owe her a favor. A big one.
+
+[Wide shot, static, 7s] Pearl comes over the edge, backward, complaining. Ra’zzir puts his arms round her neck. Then he counts the straps.
+> Wide shot, static. At the edge of {RAVINE}, {RAZZIR} embraces {PEARL} at the edge of the ravine while one ringed hand checks the saddlebags behind her. White haze, crumbling yellow edges, a braying that echoes and does not stop.
+
+[Medium close-up, static, 9s] Ra’zzir has found the knot. He looks at Dro’zhan for some time.
+> Medium close-up, static. {RAZZIR}, at the edge of {RAVINE}, runs a ringed thumb over a new knot in a strap, then lifts his eyes, not joking any more. White hazy light, rings flashing, real distress and something hidden behind it.
+
+@RA’ZZIR
+Somebody has tied this very well. Ra’zzir won’t forget who tied it.
+
+[Two-shot, static, 9s] Back in the village, S’rifa hugs Titus goodbye. She has to jump.
+> Two-shot, static. {SRIFA} and {TITUS}, at the edge of the street in {LEANWELL}, the tiny cat-woman hanging round the big man’s neck with both arms, his hands not knowing where to go. White haze turning grey with evening, dust, a hug that is a little too long.
+
+@S’RIFA
+You’re a very good wall. S’rifa was glad to stand behind you.
+
+[Two-shot, static, 6s] S’rifa walks off, very quick, one fist shut. Titus’s cloak falls open.
+> Two-shot, static. {SRIFA} and {TITUS}, at the edge of the street in {LEANWELL}, the little cat-woman hurrying away with one fist closed, the man looking down at a cloak that no longer fastens. White haze turning grey with evening, dust, a hug that is a little too long.
+
+## 7. INT. THE BACK ROOM. EVENING
+
+[Wide shot, static, 8s] The list lies under the lamp, between the bowls.
+> Wide shot, static. Round one lamp in {BACK_ROOM}, {TITUS}, {DROZHAN} and {ILMIRIL} lean over {PAPERS} spread flat between empty bowls. Oil light in the middle, dark corners, sacks for seats, three people who did not choose each other.
+
+@DRO’ZHAN
+A knee.
+
+@TITUS
+Sort of. For a pump.
+
+[Medium close-up, static, 7s] Ilmiril follows a line of tiny figures with one finger.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, follows a line of tiny figures with one finger. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear.
+
+@ILMIRIL
+Boiler plate, four hundred sheets. Boiler plate, four hundred. Chain. Brass, cast, left. Brass, cast, right.
+
+[Two-shot, static, 8s] Dro’zhan and Ilmiril put their heads together under the lamp.
+> Two-shot, static. {DROZHAN} and {ILMIRIL}, bent over the same page in {BACK_ROOM}, put their heads together under the lamp. Oil lamp behind, long shadows on mud walls, puzzled and wary.
+
+@DRO’ZHAN
+Left what?
+
+@ILMIRIL
+It doesn’t say. It only has a number. And then the same number again, right.
+
+[Medium close-up, static, 9s] Titus pulls one of the pages toward him and turns it the right way up.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, pulls one of the pages toward him and turns it the right way up. Oil lamp from below, brown shadow, a stubborn tired face.
+
+@TITUS
+Or it’s a siege tower. Two sides, left and right. You put it together when you get there.
+
+@DRO’ZHAN (off)
+Out of brass?
+
+[Medium close-up, static, 6s] Titus thinks about the weight of it.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, thinks about the weight of it. Oil lamp from below, brown shadow, a stubborn tired face. Quiet natural acting, shallow focus, background lost in the dark.
+
+@TITUS
+No. You’d never move it.
+
+[Medium close-up, static, 9s] Ilmiril reads another line, and then goes back over it.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, reads another line, and then goes back over it. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear.
+
+@ILMIRIL
+Here’s one piece, only one, and it took forty wagons to bring it to the harbor. That can’t be right.
+
+[Medium close-up, static, 8s] Dro’zhan comes round the table to see for himself.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, comes round the table to see for himself. Oil lamp from one side, brown shadow, restless and uneasy. The camera does not move, the face slightly off center, shallow focus.
+
+@DRO’ZHAN
+He’d have made a mistake.
+
+@ILMIRIL (off)
+He says he didn’t. He’s written it in the margin. “Counted twice.”
+
+[Two-shot, static, 10s] Dro’zhan and Ilmiril go down the page together, a claw and a finger side by side.
+> Two-shot, static. {DROZHAN} and {ILMIRIL}, bent over the same page in {BACK_ROOM}, go down the page together, a claw and a finger side by side. Oil lamp behind, long shadows on mud walls, puzzled and wary.
+
+@DRO’ZHAN
+What’s all this lot?
+
+@ILMIRIL
+Hinges. Fourteen of them, and they get smaller as they go. And then fourteen more, the other way round.
+
+[Medium close-up, static, 8s] Titus sits up a little, relieved to have found something he knows.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, sits up a little, relieved to have found something he knows. Oil lamp from below, brown shadow, a stubborn tired face.
+
+@TITUS
+It could be a gate. It’s a sea gate, for a harbor. That’s your left and your right.
+
+[Medium close-up, static, 9s] Dro’zhan shakes his head, sure of this at least.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, shakes his head, sure of this at least. Oil lamp from one side, brown shadow, restless and uneasy. Shallow focus, small natural movements, eyes doing most of the work.
+
+@DRO’ZHAN
+I’ve been through a lot of gates. You don’t put fourteen hinges on a gate. Three. Four, if it’s a palace.
+
+[Medium close-up, static, 4s] Ilmiril turns a page over and finds nothing on the back.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, turns a page over and finds nothing on the back. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear.
+
+@ILMIRIL
+And what would a gate want with boilers?
+
+[Medium close-up, static, 7s] Titus rubs his face with both hands.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, rubs his face with both hands. Oil lamp from below, brown shadow, a stubborn tired face. Steady frame, shallow focus, breath and small gestures only.
+
+@TITUS
+He said he didn’t like it.
+
+[Medium close-up, static, 10s] Dro’zhan speaks to his own knees.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, speaks to his own knees. Oil lamp from one side, brown shadow, restless and uneasy. Quiet natural acting, shallow focus, background lost in the dark.
+
+@DRO’ZHAN
+I told him I’d been better off in the cell. I said that to him. He’d got a bolt in his back.
+
+[Medium close-up, static, 7s] Titus gathers the pages together, squaring the edges carefully.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, gathers the pages together, squaring the edges carefully. Oil lamp from below, brown shadow, a stubborn tired face. Steady frame, shallow focus, breath and small gestures only.
+
+[Medium close-up, static, 6s] Ilmiril is waiting for him to say it, and he does not say it.
+> Medium close-up, static. {ILMIRIL}, seated at the table in {BACK_ROOM}, looks across the lamp, waiting for somebody to say something he has not said. Oil lamp from below, long brown shadows, order imposed on a small table.
+
+@ILMIRIL
+You wanted to take it to the Legion.
+
+[Medium close-up, static, 9s] Titus squares the edges again, though they are square.
+> Medium close-up, static. {TITUS}, seated at the table in {BACK_ROOM}, squares the edges of the pages again, although they are already square. Oil lamp from below, long brown shadows, giving up something he has carried for a long time.
+
+@TITUS
+The Legion had a lantern in its window.
+
+[Medium close-up, static, 12s] Dro’zhan gets up and walks the three steps the room allows.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, gets up and walks the three steps the room allows. Oil lamp from one side, brown shadow, restless and hungry.
+
+@DRO’ZHAN
+All right. So listen to me. That paper’s worth money. I don’t mean sell it to elves. That merchant he worked for, he’d pay to get it back.
+
+[Two-shot, static, 9s] Titus and Dro’zhan watch each other, one standing, one seated.
+> Two-shot, static. {TITUS} and {DROZHAN}, across the table from each other in {BACK_ROOM}, watch each other, one standing, one seated. Oil lamp between them, brown shadow, an argument held under its breath.
+
+@TITUS
+And then what?
+
+@DRO’ZHAN
+And then it’s two hundred septims each, and a horse.
+
+@TITUS
+And the thing they’re building?
+
+[Medium close-up, static, 7s] Dro’zhan throws out his arms.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, throws out his arms. Oil lamp from one side, brown shadow, restless and hungry. Steady frame, shallow focus, breath and small gestures only.
+
+@DRO’ZHAN
+What thing? Has anyone seen a thing? I’ve seen paper.
+
+@TITUS (off)
+He died for that paper.
+
+[Medium close-up, static, 5s] Dro’zhan answers too quickly.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, answers too quickly. Oil lamp from one side, brown shadow, restless and hungry. Quiet natural acting, shallow focus, background lost in the dark.
+
+@DRO’ZHAN
+He died because he didn’t tell us he’d been shot!
+
+[Medium close-up, static, 4s] Ilmiril speaks evenly, her hands folded on the pages.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, speaks evenly, her hands folded on the pages. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear.
+
+@ILMIRIL
+I think we should burn it.
+
+[Two-shot, static, 5s] Titus and Dro’zhan turn their heads toward her together.
+> Two-shot, static. {TITUS} and {DROZHAN}, across the table from each other in {BACK_ROOM}, turn their heads toward her together. Oil lamp between them, brown shadow, an argument held under its breath.
+
+@DRO’ZHAN
+Burn it?
+
+[Medium close-up, static, 10s] Ilmiril lifts one corner of the top page toward the lamp flame, then lays it flat again.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, lifts one corner of the top page toward the lamp flame, then lays it flat again. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear.
+
+@ILMIRIL
+If they find us with this, they’ll kill us. If it’s ash, then perhaps it was lost with him, and perhaps they stop.
+
+[Medium close-up, static, 10s] Ilmiril presses her fingertips against the table to keep them still.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, presses her fingertips against the table to keep them still. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear.
+
+@ILMIRIL
+I know how they look for people. They don’t get angry and they don’t get tired. They’ll ask everyone you’ve ever known.
+
+[Two-shot, static, 12s] Dro’zhan and Ilmiril face each other across the narrow room.
+> Two-shot, static. {DROZHAN} and {ILMIRIL}, facing each other in {BACK_ROOM}, face each other across the narrow room. Oil lamp behind, long shadows on mud walls, sharp and wary. Nobody poses, small natural gestures, the camera does not move.
+
+@DRO’ZHAN
+So it’s burned. Then what do you do?
+
+@ILMIRIL
+I go somewhere small. I can teach. Children, reading, that sort of thing.
+
+@DRO’ZHAN
+You.
+
+@ILMIRIL
+Yes. Why not?
+
+[Medium close-up, static, 5s] Dro’zhan nods at the door, at the room next to theirs.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, nods at the door, at the room next to theirs. Oil lamp from one side, brown shadow, restless and hungry. Steady frame, shallow focus, breath and small gestures only.
+
+@DRO’ZHAN
+You heard him at the counter. They’d throw stones at you.
+
+[Medium close-up, static, 9s] Ilmiril touches a place above her ear, under the braid.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, touches a place above her ear, under the braid. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear. Quiet natural acting, shallow focus, background lost in the dark.
+
+@ILMIRIL
+They have thrown stones at me. It was my second day in the Empire. I’d asked the price of a room.
+
+[Medium close-up, static, 7s] Titus watches her with new attention.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, watches her with new attention. Oil lamp from below, brown shadow, a stubborn tired face. The camera does not move, the face slightly off center, shallow focus.
+
+@TITUS
+Why did you leave?
+
+@ILMIRIL (off)
+I was offered a post.
+
+@DRO’ZHAN (off)
+That’s all? A job?
+
+[Medium close-up, static, 5s] Ilmiril straightens the lamp, which was straight already.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, straightens the lamp, which was straight already. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear.
+
+@ILMIRIL
+You don’t refuse the Thalmor. They run everything, at home.
+
+[Close-up on hands, static, 10s] Ilmiril sets her spoon straight beside the bowl, as if laying a table.
+> Close-up on hands, static. {ILMIRIL}, at the table in {BACK_ROOM}, sets her spoon straight beside the bowl, as if laying a table. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear.
+
+@ILMIRIL
+A man comes to the house with a letter, and your mother gives him tea. I had until the end of the month.
+
+[Medium close-up, static, 6s] Ilmiril seems to have finished, then has not.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, seems to have finished, then has not. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear.
+
+@ILMIRIL
+It was to do with prisoners. They wanted someone who understood heat.
+
+[Medium close-up, static, 6s] Dro’zhan looks at her hands, and then away.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, looks at her hands, and then away. Oil lamp from one side, brown shadow, restless and hungry. Steady frame, shallow focus, breath and small gestures only.
+
+[Medium close-up, static, 8s] Titus asks it quietly.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, asks it quietly. Oil lamp from below, brown shadow, a stubborn tired face. Quiet natural acting, shallow focus, background lost in the dark.
+
+@TITUS
+And your people? What happened to them, when you’d gone?
+
+@ILMIRIL (off)
+I don’t know.
+
+@TITUS
+You’ve got brothers? Sisters?
+
+[Medium close-up, static, 9s] Ilmiril is slow to answer.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, is slow to answer. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear. The camera does not move, the face slightly off center, shallow focus.
+
+@ILMIRIL
+A brother.
+
+@DRO’ZHAN (off)
+Did he know you were going?
+
+@ILMIRIL
+Can we talk about the papers, please?
+
+[Medium close-up, static, 5s] Titus lets it drop and turns back to the thief.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, lets it drop and turns back to the thief. Oil lamp from below, brown shadow, a stubborn tired face. Shallow focus, small natural movements, eyes doing most of the work.
+
+@TITUS
+And you? What would you do with two hundred septims?
+
+[Medium close-up, static, 7s] Dro’zhan sits down again, less sure of himself.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, sits down again, less sure of himself. Oil lamp from one side, brown shadow, restless and hungry. Steady frame, shallow focus, breath and small gestures only.
+
+@DRO’ZHAN
+Go home. My mother’s got a house with no roof. It came off in a storm.
+
+[Medium close-up, static, 8s] Dro’zhan picks at a loose thread on his cuff.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, picks at a loose thread on his cuff. Oil lamp from one side, brown shadow, restless and hungry. Quiet natural acting, shallow focus, background lost in the dark.
+
+@DRO’ZHAN
+I’ve been sending her money for a new one for nine years.
+
+@TITUS (off)
+Nine years. For a roof.
+
+[Medium close-up, static, 8s] Dro’zhan picks a crumb off the table and looks at it.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, picks a crumb off the table and looks at it. Oil lamp from one side, brown shadow, restless and hungry.
+
+@DRO’ZHAN
+I haven’t been sending it.
+
+[Medium close-up, static, 8s] Ilmiril looks at the soldier.
+> Medium close-up, static. {ILMIRIL}, at the table in {BACK_ROOM}, looks at the soldier. Oil lamp on her cheekbones, brown shadow, a cold composed face over real fear. The camera does not move, the face slightly off center, shallow focus.
+
+@ILMIRIL
+Why did you go on believing in them? They locked you up. What did they ever give you?
+
+[Medium close-up, static, 5s] Titus considers the question honestly.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, considers the question honestly. Oil lamp from below, brown shadow, a stubborn tired face. Shallow focus, small natural movements, eyes doing most of the work.
+
+@TITUS
+Boots.
+
+@DRO’ZHAN (off)
+Boots?
+
+@TITUS
+I was sixteen. I hadn’t had any before.
+
+[Medium close-up, static, 9s] Titus looks at each of them in turn.
+> Medium close-up, static. {TITUS}, at the table in {BACK_ROOM}, looks at each of them in turn. Oil lamp from below, brown shadow, a stubborn tired face. The camera does not move, the face slightly off center, shallow focus.
+
+@TITUS
+Does anybody know anybody? I’m asking. Somebody with a name, who’d open a door to us. Because I’ve got one.
+
+[Two-shot, static, 9s] Dro’zhan and Ilmiril think about it, and neither finds anybody.
+> Two-shot, static. {DROZHAN} and {ILMIRIL}, facing each other in {BACK_ROOM}, think about it, and neither finds anybody. Oil lamp behind, long shadows on mud walls, sharp and wary. Both held in frame, shallow focus, small natural movements.
+
+@DRO’ZHAN
+My mother, maybe.
+
+@ILMIRIL
+Where does she live?
+
+@DRO’ZHAN
+Elsweyr. It’s about six weeks.
+
+[Medium close-up, static, 10s] Titus puts half a stick of bone on the table.
+> Medium close-up, static. {TITUS}, seated at the table in {BACK_ROOM}, lays half of a small split bone stick next to the lamp. Oil lamp from below, long brown shadows, a stubborn man with one idea.
+
+@TITUS
+Celinne Fairmont, in Wayrest. It’s two n’s. She’s waiting for a letter. I can’t write it, so I’ll go and tell her.
+
+[Medium close-up, static, 8s] Ilmiril looks at the stick.
+> Medium close-up, static. {ILMIRIL}, seated at the table in {BACK_ROOM}, looks at a split stick of bone without touching it, then at the papers. Oil lamp from below, long brown shadows, reluctant sense.
+
+@ILMIRIL
+She wrote a book on old machines. She may at least know what a pump is for.
+
+[Medium close-up, static, 4s] Dro’zhan breathes out through his nose.
+> Medium close-up, static. {DROZHAN}, by the straw bed in {BACK_ROOM}, breathes out through his nose. Oil lamp from one side, brown shadow, restless and hungry. Shallow focus, small natural movements, eyes doing most of the work.
+
+@DRO’ZHAN
+All right. But Dro’zhan doesn’t go in first.
+
+[Two-shot, static, 9s] Titus and Dro’zhan look at the purse again, one pushing it across the table with a finger.
+> Two-shot, static. {TITUS} and {DROZHAN}, across the table from each other in {BACK_ROOM}, look at the purse again, one pushing it across the table with a finger. Oil lamp between them, brown shadow, an argument held under its breath.
+
+@TITUS
+Take that back down to him.
+
+@DRO’ZHAN
+He’s drunk.
+
+@TITUS
+Then he won’t ask you anything.
+
+[Medium shot, static, 8s] In the big room, the muleteer has his head on the counter. Dro’zhan slides the purse into his pocket. Then he takes it out again, takes one coin, and puts it back.
+> Medium shot, static. In a dim corner of {LEAKY_BUCKET}, {DROZHAN} slips a purse into the coat pocket of {MULETEER}, who is slumped on the counter, one coin held back in his claws. One low lamp, a drip falling into a pan, long shadows, the reverse of a robbery.
+
+[Close-up, static, 8s] “Sir”. Titus looks at it. He crosses it out, and writes “Madam”.
+> Close-up, static. On the table of {BACK_ROOM}, a sheet of paper under the lamp, a thick scarred hand crosses out one short word, writes a longer one under it, and stops with the pen in the air. Brown oil light, big clumsy letters, a blot spreading.
+
+[Medium close-up, static, 6s] Ilmiril is awake, on her sack.
+> Medium close-up, static. {ILMIRIL}, seated at the table in {BACK_ROOM}, lies on a pallet with her eyes open, watching somebody write. Oil lamp from below, long brown shadows, order imposed on a small table.
+
+@ILMIRIL
+Do you want me to do it?
+
+@TITUS (off)
+No. I said I would.
+
+[Medium close-up, static, 6s] Outside, hooves. Mara-Lys has started to shout.
+> Medium close-up, static. {TITUS}, seated at the table in {BACK_ROOM}, lifts his head from the page, the pen still in his hand, listening. Oil lamp from below, long brown shadows, giving up something he has carried for a long time.
+
+@MARA-LYS (off)
+Well, come in, come in! Mind the step!
+
+## 8. INT. THE LEAKY BUCKET. EVENING
+
+[Wide shot, static, 7s] Three elves in the doorway, in brand new coats. You can still see the folds.
+> Wide shot, static. The length of {LEAKY_BUCKET}, {ELYNDOR_MERCHANT} steps in smiling with {FALSE_MERCHANTS} stiff behind him, dusk in the open door. Evening lamps, blue dusk in the doorway, a drip falling into a pan, everybody very busy with their cups.
+
+[Medium close-up, static, 11s] Elyndor takes off his hat to the whole room.
+> Medium close-up, static. {ELYNDOR_MERCHANT}, at the counter of {LEAKY_BUCKET}, sweeps off his hat and lets his shoulders drop, a tired man among friends. Lamplight on new cloth, folds sharp as paper, a performance that is going well.
+
+@ELYNDOR
+Forgive the dust. We’re in cloth. We’re refugees too, I’m afraid, like so many of our people. They took my brother’s shop.
+
+[Medium close-up, static, 7s] Mara-Lys is very loud.
+> Medium close-up, static. {MARA_LYS}, behind the counter of {LEAKY_BUCKET}, puts a mug down hard and speaks far louder than the room needs. Lamplight, steam, a loud voice and frightened hands.
+
+@MARA-LYS
+Cloth! We never see cloth! Let’s have a look at it, then!
+
+[Medium close-up, static, 6s] Under the floor, the three look up. Dust falls on their faces at every step.
+> Medium close-up, static. In a black cellar under {LEAKY_BUCKET}, {TITUS}, {DROZHAN} and {ILMIRIL} stand pressed together looking up at the boards. Threads of lamplight falling between floorboards, dust, three people not breathing.
+
+[Medium close-up, static, 6s] Elyndor had thought of everything except cloth.
+> Medium close-up, static. {ELYNDOR_MERCHANT}, at the counter of {LEAKY_BUCKET}, keeps smiling a moment too long, his hat turning in his fingers. Lamplight on new cloth, folds sharp as paper, a performance that is going well.
+
+@ELYNDOR
+Ah. No. It was stolen.
+
+@MARA-LYS (off)
+All of it?
+
+[Medium close-up, static, 11s] Elyndor is good at this. His eyes have actually filled.
+> Medium close-up, static. {ELYNDOR_MERCHANT}, at the counter of {LEAKY_BUCKET}, lets his eyes fill with tears, a hand on his heart, thoroughly enjoying it. Lamplight on new cloth, folds sharp as paper, a performance that is going well.
+
+@ELYNDOR
+Bandits, on the pass. I was looking for some friends of ours, who were on the same road. We’re so worried. Has nobody seen them?
+
+[Medium shot, static, 7s] The muleteer gets off his stool. He crosses the room, and stops on the rug.
+> Medium shot, static. {MULETEER}, standing on a striped rug in {LEAKY_BUCKET}, walks unsteadily across the room and stops with both boots on a striped rug, looking down at it. Lamplight, long shadows, a poor man very near to two hundred septims.
+
+[Medium close-up, static, 6s] Dro’zhan sees two boots stop just over his head.
+> Medium close-up, static. In a black cellar under {LEAKY_BUCKET}, {DROZHAN} looks straight up at the shadows of two boot soles, his ears flat. Threads of lamplight falling between floorboards, dust, three people not breathing.
+
+[Medium shot, static, 6s] The muleteer is looking for something to do with his hands. He puts them in his pockets.
+> Medium shot, static. {MULETEER}, standing on a striped rug in {LEAKY_BUCKET}, shoves his hands into his coat pockets, and one of them stops there. Lamplight, long shadows, a poor man very near to two hundred septims.
+
+[Close-up, static, 8s] The muleteer takes out his purse. He had looked for it everywhere. He counts it. There is one coin missing.
+> Close-up, static. {MULETEER}, in the lamplight of {LEAKY_BUCKET}, opens a leather purse in his palm, counts with one finger, and counts again. Sweat on his lip, a drip falling somewhere, a small private astonishment.
+
+[Medium close-up, static, 6s] Elyndor has noticed him.
+> Medium close-up, static. {ELYNDOR_MERCHANT}, at the counter of {LEAKY_BUCKET}, turns graciously toward somebody, one eyebrow raised in hope. Lamplight on new cloth, folds sharp as paper, a performance that is going well.
+
+@ELYNDOR
+You, my friend. Did you want to tell me something?
+
+[Close-up, static, 9s] The muleteer looks at the purse, and at the rug, and at the folds in the coat.
+> Close-up, static. {MULETEER}, in the lamplight of {LEAKY_BUCKET}, looks at the purse, down at the rug, then at the sharp creases of a new coat. Sweat on his lip, a drip falling somewhere, a small private astonishment.
+
+@MULETEER
+No. I thought I’d lost my purse. I’ve seen nobody. Nobody comes here.
+
+[Wide shot, static, 7s] Elyndor is out in the square again, under the notice board. He lifts his own poster to read it.
+> Wide shot, static. In the square of {LEANWELL_NIGHT}, {ELYNDOR_MERCHANT} holds up the corner of a poster to the light of a torch, admiring a drawing. Torches being lit, dust, a horse shifting, doors opening one by one.
+
+[Medium shot, static, 9s] The door of the inn opens. Titus walks out, with the leather case held up in front of him.
+> Medium shot, static. {TITUS}, in the inn doorway on the square of {LEANWELL_NIGHT}, walks slowly forward holding {CASE} up at chest height, its red seal toward the light. Lamplight behind him, torchlight in front, no weapon in his hand.
+
+@TITUS
+Keld. Have you got a light there? Bring it here.
+
+[Medium close-up, static, 6s] Elyndor looks at the case the way one looks at an old friend.
+> Medium close-up, static. {ELYNDOR_MERCHANT}, by the notice board in {LEANWELL_NIGHT}, sees something behind the torches and his hand lets go of the poster. Torchlight on a brand-new coat, dust haze, a smile looking for a new part to play.
+
+[Close-up, static, 6s] The seal on the poster. The seal on the case. Three feathers, and an eye.
+> Close-up, static. Side by side in torchlight in {LEANWELL_NIGHT}, a broken wax seal on a leather case is held next to the same wax seal on a paper poster, three feathers round an eye. Red wax shining, dust drifting across, two things that match exactly.
+
+[Medium close-up, static, 8s] Keld looks at one, and at the other. He has known for a while.
+> Medium close-up, static. {KELD}, under a bronze bell in {LEANWELL_NIGHT}, looks from one side to the other without surprise, his jaw set. Torchlight, dust, a hand already on the rope.
+
+@KELD
+Cloth, was it?
+
+[Medium close-up, static, 6s] Keld rings the bell.
+> Medium close-up, static. {KELD}, under a bronze bell in {LEANWELL_NIGHT}, hauls down on the rope with his whole weight and the bell swings above him. Torchlight, dust, a hand already on the rope.
+
+## 9. EXT. THE SQUARE. NIGHT
+
+[Wide shot, static, 7s] They come out of every house, with pitchforks. Hadring walks along the line, giving out spears.
+> Wide shot, static. In the square of {LEANWELL_NIGHT}, {HADRING} hands spears to villagers closing in a ring round {FALSE_MERCHANTS}. A bell still humming, many torches, blurred red moon, breath and dust.
+
+[Medium close-up, static, 5s] Elyndor puts up his hands, gracefully.
+> Medium close-up, static. {ELYNDOR_MERCHANT}, hands raised, in {LEANWELL_NIGHT}, raises both hands with a small graceful turn of the wrists. Torchlight, spear points at the edge of the frame, a little sweat under the charm.
+
+@ELYNDOR
+There’s been a misunderstanding.
+
+[Medium close-up, static, 9s] Hadring does not take his eyes off them.
+> Medium close-up, static. {HADRING}, a spear in his fist, in {LEANWELL_NIGHT}, speaks without raising his voice, never looking away from the prisoners. Torchlight, coal dust to the elbows, nine years of waiting in his face.
+
+@HADRING
+I’ve got a cellar. It’s got a good door. Give them to me. I only want to ask them something.
+
+[Medium close-up, static, 12s] Keld has the other half of the village to think about.
+> Medium close-up, static. {KELD}, in the square of {LEANWELL_NIGHT}, shakes his head, one hand lifted toward the shut houses behind him. Torchlight on his white beard, dust, a careful man in a hurry.
+
+@KELD
+And when they don’t go home, somebody comes to see why. Three don’t come back, so they send thirty. There’s sixty of us, and half of those are children.
+
+[Medium close-up, static, 7s] Keld turns to Titus.
+> Medium close-up, static. {KELD}, in the square of {LEANWELL_NIGHT}, turns to a bigger man and really asks him. Torchlight on his white beard, dust, a careful man in a hurry.
+
+@KELD
+You know them. You’ve fought them. What do we do?
+
+[Medium close-up, static, 6s] Titus looks at the three elves. One of them is not much older than Fenn.
+> Medium close-up, static. {TITUS}, in the square of {LEANWELL_NIGHT}, looks along three faces in the torchlight, stopping at the last and youngest. Torchlight from both sides, dust, everybody waiting for him.
+
+[Medium close-up, static, 5s] Hadring waits.
+> Medium close-up, static. {HADRING}, a spear in his fist, in {LEANWELL_NIGHT}, looks at him with a terrible hope, his knuckles white on the spear. Torchlight, coal dust to the elbows, nine years of waiting in his face.
+
+@HADRING
+Go on. Say it.
+
+[Close-up, static, 8s] Titus wants to say it.
+> Close-up, static. {TITUS}, in the torchlight of {LEANWELL_NIGHT}, opens his mouth, shuts it, and wets his lips, his eyes on the smith. Half his face in the dark, dust drifting past, what he wants and what he will say.
+
+[Medium close-up, static, 11s] Titus says the other thing.
+> Medium close-up, static. {TITUS}, in the square of {LEANWELL_NIGHT}, drops his eyes and speaks to the dust, disliking every word. Torchlight from both sides, dust, everybody waiting for him.
+
+@TITUS
+Send them home. On foot. Keep the horses. Keep the coats, too, it’s cold up there. They’ll have to explain that.
+
+[Medium close-up, static, 7s] Hadring looks at him as if he had been robbed. Then he puts the point of the spear on the ground.
+> Medium close-up, static. {HADRING}, a spear in his fist, in {LEANWELL_NIGHT}, slowly lets the spear point sink to the ground, his big face working. Torchlight, coal dust to the elbows, nine years of waiting in his face.
+
+[Wide shot, static, 6s] Three elves in their shirts walk up the street between the torches. The coats are in a heap by the well.
+> Wide shot, static. In the square of {LEANWELL_NIGHT}, three tall figures in thin white shirts walk away between two lines of torches, new coats heaped by the well. A bell still humming, many torches, blurred red moon, breath and dust.
+
+[Two-shot, static, 9s] Elyndor stops for a second beside Dro’zhan.
+> Two-shot, static. {DROZHAN} and {ELYNDOR_MERCHANT}, face to face in {LEANWELL_NIGHT}, the elf leaning to whisper in passing, the cat-man clutching his green coat shut. Torchlight between them, dust, two liars who understand each other.
+
+@ELYNDOR (whispering)
+She’s going to be so disappointed in you.
+
+[Two-shot, static, 11s] Dro’zhan whispers back.
+> Two-shot, static. {DROZHAN} and {ELYNDOR_MERCHANT}, face to face in {LEANWELL_NIGHT}, the cat-man rising on his toes to whisper into a long pointed ear, the elf’s smile staying exactly where it was. Torchlight between them, dust, two liars who understand each other.
+
+@DRO’ZHAN (whispering)
+I’ll tell her about our talk, then. The buttons. The string. How you showed me the way out.
+
+[Medium close-up, static, 6s] Elyndor looks for a line, and there isn’t one.
+> Medium close-up, static. {ELYNDOR_MERCHANT}, hands raised, in {LEANWELL_NIGHT}, opens his mouth to answer, finds nothing at all, and is pushed on by a pitchfork. Torchlight, spear points at the edge of the frame, a little sweat under the charm.
+
+[Medium close-up, static, 9s] Later. Keld has a bench carried to the top of the street, and another man sits down on it next to him.
+> Medium close-up, static. {KELD}, in the square of {LEANWELL_NIGHT}, sits on his bench at the top of the street beside another man with a spear, two lanterns at their feet. Torchlight on his white beard, dust, a careful man in a hurry.
+
+@KELD
+From now on there’s two of us. Every night. And you don’t talk to me before midnight.
+
+## 10. EXT. ALINOR, THE DOCK. INT. THE CHILDREN’S ROOM. NIGHT
+
+[Wide aerial shot, very slow drift, 12s] Night, fog, a black sea. The dock again, from high up. It goes on much further than we thought. A brass knee stands up out of the fog like an island, with lanterns on it. The rest does not show.
+> Wide aerial shot, very slow drift. {DOCK_FOG}, stretching away like a valley. A single riveted brass knee the size of a hill rises through the fog with tiny lanterns on it, everything around it hidden. Silence, unease, enormous scale guessed.
+
+[Wide shot, static, 11s] The shift is over. An overseer points a line of chained workers to a row of huts, dry and warm, close against the scaffolding. They shake their heads. They go and lie down in the rain, by the outer wall.
+> Wide shot, static. Chained ragged workers turn away from warm lit huts beside tall scaffolding in {DOCK_FOG} and lie down in the rain against a distant wall instead, pulling sacks over their heads. Fog, orange glow, wordless fear.
+
+[Two-shot, slow tracking, 8s] Vaelion and Larethil climb the last steps, the old man holding the rail.
+> Two-shot, slow tracking. {VAELION} and {LARETHIL}, walking on a high wooden gantry above {DOCK_FOG}, climb the last steps, the old man holding the rail. Furnace glow from below, sea fog, soft weary voices over something half hidden.
+
+@VAELION
+Mind the rail, it’s wet. Have you been up here before?
+
+@LARETHIL
+No. I’d only seen the hand.
+
+[Two-shot, slow tracking, 5s] Vaelion and Larethil stop at the turn of the stair, the old man getting his breath with a hand on her arm.
+> Two-shot, slow tracking. {VAELION} and {LARETHIL}, walking on a high wooden gantry above {DOCK_FOG}, stop at the turn of the stair, the old man getting his breath with a hand on her arm. Furnace glow from below, sea fog, soft weary voices over something half hidden.
+
+@VAELION
+You won’t see much tonight. They finished the left knee today.
+
+[Wide shot, static, 10s] From under the fog comes a long low sound, metal, slow, going in and then out, like something very big breathing in its sleep. Every lantern stops moving. It dies away. One by one the lanterns move again.
+> Wide shot, static. {DOCK_FOG}. A curved ridge of riveted brass, perhaps a shoulder, lifts very slightly through the fog and sinks again with a deep groan, and all the tiny lanterns stop dead. Steam, held breath, dread.
+
+[Medium close-up, static, 6s] Larethil has taken a step back from the rail.
+> Medium close-up, static. {LARETHIL}, on a high wooden gantry above {DOCK_FOG}, has taken a step back from the rail. Orange furnace light from below, sea fog behind, obedience and unease.
+
+@LARETHIL
+What was that?
+
+@VAELION (off)
+It’s the metal. It cools at night, and it settles.
+
+[Medium close-up, static, 7s] Larethil keeps her voice down without meaning to.
+> Medium close-up, static. {LARETHIL}, on a high wooden gantry above {DOCK_FOG}, keeps her voice down without meaning to. Orange furnace light from below, sea fog behind, obedience and unease. Shallow focus, small natural movements, eyes doing most of the work.
+
+@LARETHIL
+One of the workers told me not to talk so loud. He said, you’ll wake him.
+
+[Medium close-up, static, 8s] Vaelion does not smile.
+> Medium close-up, static. {VAELION}, on a high wooden gantry above {DOCK_FOG}, does not smile. Orange furnace light from below, sea fog behind, kind and very tired. Steady frame, shallow focus, breath and small gestures only.
+
+@VAELION
+Yes. They say that.
+
+[Two-shot, slow tracking, 11s] Vaelion and Larethil walk on slowly along the gantry.
+> Two-shot, slow tracking. {VAELION} and {LARETHIL}, walking on a high wooden gantry above {DOCK_FOG}, walk on slowly along the gantry. Furnace glow from below, sea fog, soft weary voices over a vast machine.
+
+@VAELION
+How many did you lose, at the fort?
+
+@LARETHIL
+Two. Erranil, and a boy called Cirion.
+
+@VAELION
+Which one was he?
+
+@LARETHIL
+Tall. He had that cough.
+
+[Medium close-up, static, 7s] Vaelion stops walking.
+> Medium close-up, static. {VAELION}, on a high wooden gantry above {DOCK_FOG}, stops walking. Orange furnace light from below, sea fog behind, kind and very tired. Steady frame, shallow focus, breath and small gestures only.
+
+@VAELION
+Oh, yes. Have you written to his mother?
+
+@LARETHIL (off)
+On the boat.
+
+@VAELION
+What did you put?
+
+[Medium close-up, static, 8s] Larethil does up a clasp on her coat that was already done up.
+> Medium close-up, static. {LARETHIL}, on a high wooden gantry above {DOCK_FOG}, does up a clasp on her coat that was already done up. Orange furnace light from below, sea fog behind, obedience and unease.
+
+@LARETHIL
+That it was quick.
+
+@VAELION (off)
+Was it?
+
+@LARETHIL
+No.
+
+[Medium close-up, static, 9s] Larethil makes her report without looking at him.
+> Medium close-up, static. {LARETHIL}, on a high wooden gantry above {DOCK_FOG}, makes her report without looking at him. Orange furnace light from below, sea fog behind, obedience and unease. Quiet natural acting, shallow focus, background lost in the dark.
+
+@LARETHIL
+The bookkeeper’s dead. He’s under some stones, on the other side of the border. There were no papers on him.
+
+[Medium close-up, static, 9s] Larethil turns up her wet collar.
+> Medium close-up, static. {LARETHIL}, on a high wooden gantry above {DOCK_FOG}, turns up her wet collar. Orange furnace light from below, sea fog behind, obedience and unease. The camera does not move, the face slightly off center, shallow focus.
+
+@LARETHIL
+There are three prisoners. On paper they died in the fire, and they didn’t. So they’ve got it all with them.
+
+[Medium close-up, static, 6s] Vaelion thinks of the dead man with real regret.
+> Medium close-up, static. {VAELION}, on a high wooden gantry above {DOCK_FOG}, thinks of the dead man with real regret. Orange furnace light from below, sea fog behind, kind and very tired.
+
+@VAELION
+Did he ever find out what it was?
+
+@LARETHIL (off)
+No.
+
+@VAELION
+Poor man.
+
+[Two-shot, slow tracking, 9s] Vaelion and Larethil stand close together at the rail.
+> Two-shot, slow tracking. {VAELION} and {LARETHIL}, walking on a high wooden gantry above {DOCK_FOG}, stand close together at the rail. Furnace glow from below, sea fog, soft weary voices over a vast machine.
+
+@VAELION
+Who are they?
+
+@LARETHIL
+A thief. A soldier, one of theirs. He killed Captain Ondarre, two years ago in Anvil.
+
+[Two-shot, slow tracking, 5s] Vaelion and Larethil step aside to let a workman go by with a barrow of rivets.
+> Two-shot, slow tracking. {VAELION} and {LARETHIL}, walking on a high wooden gantry above {DOCK_FOG}, step aside to let a workman go by with a barrow of rivets. Furnace glow from below, sea fog, soft weary voices over a vast machine.
+
+@LARETHIL
+And one of ours. A mage, Ilmiril. She’d refused a post.
+
+[Medium close-up, static, 11s] Vaelion is troubled by this more than by the rest.
+> Medium close-up, static. {VAELION}, on a high wooden gantry above {DOCK_FOG}, is troubled by this more than by the rest. Orange furnace light from below, sea fog behind, kind and very tired.
+
+@VAELION
+One of ours. Has she any family?
+
+@LARETHIL (off)
+A brother. He’s been taken into service in her place. It’s the rule.
+
+@VAELION
+How old?
+
+@LARETHIL (off)
+Nineteen.
+
+[Medium close-up, static, 6s] Vaelion rubs his eyes with finger and thumb.
+> Medium close-up, static. {VAELION}, on a high wooden gantry above {DOCK_FOG}, rubs his eyes with finger and thumb. Orange furnace light from below, sea fog behind, kind and very tired.
+
+@VAELION
+Put him somewhere quiet. The archive. Nobody’s to be rough with him.
+
+[Medium close-up, static, 11s] Larethil takes a thick letter out of her coat.
+> Medium close-up, static. {LARETHIL}, on a high wooden gantry above {DOCK_FOG}, takes a thick letter out of her coat. Orange furnace light from below, sea fog behind, obedience and unease.
+
+@LARETHIL
+And there’s this. It was under his mattress, in the fort. It’s from a friend of his. An archivist in Wayrest, Celinne Fairmont.
+
+[Medium close-up, static, 6s] Vaelion holds the letter close to his nose, enjoying the neat writing.
+> Medium close-up, static. {VAELION}, on a high wooden gantry above {DOCK_FOG}, holds the letter close to his nose, enjoying the neat writing. Orange furnace light from below, sea fog behind, kind and very tired.
+
+@VAELION
+What a lovely hand. She’s corrected his commas.
+
+[Medium close-up, static, 7s] Larethil hesitates before asking.
+> Medium close-up, static. {LARETHIL}, on a high wooden gantry above {DOCK_FOG}, hesitates before asking. Orange furnace light from below, sea fog behind, obedience and unease. Shallow focus, small natural movements, eyes doing most of the work.
+
+@LARETHIL
+Do you need the papers so badly? You said he was nearly ready to walk.
+
+[Medium close-up, static, 9s] Vaelion looks down into the fog, as one looks in on a sleeper.
+> Medium close-up, static. {VAELION}, on a high wooden gantry above {DOCK_FOG}, looks down into the fog, as one looks in on a sleeper. Orange furnace light from below, sea fog behind, kind and very tired.
+
+@VAELION
+He is. He’d walk for a day or two, and then he’d stop, with everything half done. I can’t have that.
+
+[Close-up on hands, static, 12s] He holds his finger and thumb a little way apart, to show her the size of it.
+> Close-up on hands, static. The papery golden hands of {VAELION}, a finger and thumb held a small distance apart to show the size of something, above the wet rail of a gantry over {DOCK_FOG}. Orange glow, fog, patience.
+
+@VAELION
+There’s a small blue stone, like that. It’s where that map goes. I’ve been looking for it for thirty years. With that, he needn’t stop.
+
+[Medium shot, static, 10s] Vaelion’s house, above the dock. An old housekeeper with a basket of logs waits outside a bedroom door.
+> Medium shot, static. {ANRETH} stands waiting at a half-open bedroom door in a dark cold marble corridor, warm firelight spilling over her shoes. A stooped old figure approaches down the corridor. Silence, long habit.
+
+@ANRETH
+I’ve only just done it, sir. It’ll be good for an hour.
+
+@VAELION (off)
+Thank you, Anreth. Go to bed. I’ll do the night.
+
+[Wide shot, static, 8s] Vaelion and Larethil enter the warm room, one going to the fire, the other stopping at the door.
+> Wide shot, static. {VAELION} and {LARETHIL}, in {BEDROOM}, enter the warm room, one going to the fire, the other stopping at the door. Warm firelight against cold blue window frost, a great silence.
+
+[Medium shot, static, 4s] Vaelion kneels stiffly and lays a log on the fire.
+> Medium shot, static. {VAELION}, by the fire in {BEDROOM}, kneels stiffly and lays a log on the fire. Warm firelight against cold blue window frost, grief grown into habit. The camera does not move, the face slightly off center, shallow focus.
+
+@VAELION
+You can come in. It’s warm.
+
+[Medium shot, static, 4s] Larethil stays where she is.
+> Medium shot, static. {LARETHIL}, in the doorway of {BEDROOM}, stays where she is. Warm firelight on her face, dark corridor behind her, wet coat dripping. Shallow focus, small natural movements, eyes doing most of the work.
+
+@LARETHIL
+I’m wet.
+
+[Medium shot, static, 8s] Larethil looks at three small beds with the covers turned down.
+> Medium shot, static. {LARETHIL}, in the doorway of {BEDROOM}, looks at three small beds with the covers turned down. Warm firelight on her face, dark corridor behind her, wet coat dripping.
+
+@LARETHIL
+How old were they?
+
+[Medium shot, static, 12s] Vaelion sits back on his heels.
+> Medium shot, static. {VAELION}, by the fire in {BEDROOM}, sits back on his heels. Warm firelight against cold blue window frost, grief grown into habit. Steady frame, shallow focus, breath and small gestures only.
+
+@VAELION
+When they slept in here? Nine, and the twins were five. They were grown when they died. They had armor on, they were very proud of it.
+
+[Medium shot, static, 8s] Vaelion watches the log catch.
+> Medium shot, static. {VAELION}, by the fire in {BEDROOM}, watches the log catch. Warm firelight against cold blue window frost, grief grown into habit. Quiet natural acting, shallow focus, background lost in the dark.
+
+@VAELION
+I can’t see them in the armor. I do try. When I think of them, they’re in here.
+
+[Medium shot, static, 11s] Larethil speaks with difficulty.
+> Medium shot, static. {LARETHIL}, in the doorway of {BEDROOM}, speaks with difficulty. Warm firelight on her face, dark corridor behind her, wet coat dripping. The camera does not move, the face slightly off center, shallow focus.
+
+@LARETHIL
+I was there. At the Red Ring, with the second line. I didn’t know yours.
+
+@VAELION (off)
+No. There were a great many of them.
+
+[Medium shot, static, 12s] Vaelion turns a wooden horse the right way round on the shelf.
+> Medium shot, static. {VAELION}, by the fire in {BEDROOM}, turns a wooden horse the right way round on the shelf. Warm firelight against cold blue window frost, grief grown into habit.
+
+@VAELION
+I had three letters. They all came the same morning. It was the same clerk who’d written them, and it was the same letter. He’d just changed the name.
+
+[Medium shot, static, 7s] Vaelion sits down on the smallest bed, his knees too high.
+> Medium shot, static. {VAELION}, by the fire in {BEDROOM}, sits down on the smallest bed, his knees too high. Warm firelight against cold blue window frost, grief grown into habit.
+
+@VAELION
+There’s been a war with them every time I’ve got used to there not being one.
+
+[Medium close-up, static, 8s] Vaelion smooths the pillow beside him with the side of his hand.
+> Medium close-up, static. {VAELION}, by the fire in {BEDROOM}, smooths the pillow beside him with the side of his hand. Warm firelight against cold blue window frost, grief grown into habit. Shallow focus, small natural movements, eyes doing most of the work.
+
+@VAELION
+And afterwards they always tell you that was the last. I’d like to do it once, so it’s finished.
+
+[Medium shot, static, 9s] Larethil looks at the fire, not at him.
+> Medium shot, static. {LARETHIL}, in the doorway of {BEDROOM}, looks at the fire, not at him. Warm firelight on her face, dark corridor behind her, wet coat dripping. Steady frame, shallow focus, breath and small gestures only.
+
+@LARETHIL
+How many people live there? In the Empire.
+
+[Medium shot, static, 10s] Vaelion does not hide from the question.
+> Medium shot, static. {VAELION}, by the fire in {BEDROOM}, does not hide from the question. Warm firelight against cold blue window frost, grief grown into habit. Quiet natural acting, shallow focus, background lost in the dark.
+
+@VAELION
+I’ve counted. I won’t tell you I haven’t.
+
+[Medium shot, static, 12s] Larethil speaks after a silence.
+> Medium shot, static. {LARETHIL}, in the doorway of {BEDROOM}, speaks after a silence. Warm firelight on her face, dark corridor behind her, wet coat dripping. The camera does not move, the face slightly off center, shallow focus.
+
+@LARETHIL
+I gave my word in that kitchen. I said they could walk out, and one of my soldiers shot. He’s nineteen as well. He was frightened of a noise.
+
+[Wide shot, static, 4s] Vaelion and Larethil remain apart, one on the child’s bed, one at the door.
+> Wide shot, static. {VAELION} and {LARETHIL}, in {BEDROOM}, remain apart, one on the child’s bed, one at the door. Warm firelight against cold blue window frost, a great silence. Nobody poses, small natural gestures, the camera does not move.
+
+@VAELION
+Are you angry with me?
+
+@LARETHIL
+No. I’m tired.
+
+[Medium shot, static, 9s] Vaelion gets up to see to a log that has slipped.
+> Medium shot, static. {VAELION}, by the fire in {BEDROOM}, gets up from a child’s bed with difficulty and pushes a slipped log back with his foot. Warm firelight against cold blue window frost, kindness that has already decided.
+
+@VAELION
+I know. I can see it. That’s why I’ve sent the young one to Wayrest.
+
+[Medium shot, static, 7s] Larethil takes a moment to understand what she has been told.
+> Medium shot, static. {LARETHIL}, in the doorway of {BEDROOM}, stands very straight, only her eyes moving, understanding something a moment late. Warm firelight on her face, dark corridor behind her, wet coat dripping, pride and something close to fear.
+
+@LARETHIL
+To do what?
+
+@VAELION (off)
+What you were doing.
+
+[Medium shot, static, 9s] Vaelion means it kindly.
+> Medium shot, static. {VAELION}, by the fire in {BEDROOM}, turns to her with real concern, a poker in his hand. Warm firelight against cold blue window frost, kindness that has already decided.
+
+@VAELION
+You did everything properly. You’re worn out, that’s all. I ought to have seen it before.
+
+[Medium shot, static, 10s] Larethil has never asked him for anything.
+> Medium shot, static. {LARETHIL}, in the doorway of {BEDROOM}, clasps her hands behind her back so that he will not see them. Warm firelight on her face, dark corridor behind her, wet coat dripping, pride and something close to fear.
+
+@LARETHIL
+I’d like to try once more. By myself. I gave my word to those people, and I’d like it to have been worth something.
+
+[Medium shot, static, 9s] Vaelion thinks about it, and cannot find it in him to say no.
+> Medium shot, static. {VAELION}, by the fire in {BEDROOM}, looks at her for a while, then nods, unable to refuse. Warm firelight against cold blue window frost, kindness that has already decided.
+
+@VAELION
+Then go, of course. If it would let you sleep. But don’t break anyone’s door.
+
+[Wide shot, static, 8s] She goes. The old man turns down the cover of the third bed, which had got creased.
+> Wide shot, static. Across {BEDROOM}, {VAELION} smooths the cover of a small empty bed, alone, as a door closes behind him. Warm firelight against blue window frost, long shadows of small beds, a great silence.
+
+## 11. EXT. THE THREE PALMS. NIGHT
+
+[Wide shot, static, 7s] Three palm trees, where the road divides. Wagons are being loaded, without much noise.
+> Wide shot, static. Under {PALM_ROAD}, {RAZZIR} tucks a blanket round the ears of {PEARL} beside a loaded wagon. Lanterns low on the wagons, blurred red moon, dust, harness creaking, people leaving quietly.
+
+[Medium shot, static, 7s] Joss has come in his nightshirt to see that nobody forgets.
+> Medium shot, static. {JOSS}, barefoot in the dust of {PALM_ROAD}, stands with his arms folded over his long shirt, looking up sternly. Low lantern light, his mother’s shape waiting behind him, far too late for a child to be up.
+
+@JOSS
+You haven’t done the end.
+
+[Medium close-up, static, 10s] Dro’zhan puts his hand on his heart.
+> Medium close-up, static. {DROZHAN}, by a wagon wheel on {PALM_ROAD}, crouches in his enormous coat and puts one hand on his heart. Low lantern light, night wind in his fur, the green coat wrapped twice round him.
+
+@DRO’ZHAN
+Next time. I promise. I’ll do the end, and I’ll do all the voices.
+
+[Medium close-up, static, 11s] The neat man from the corner table is waiting by the last wagon, with his satchel.
+> Medium close-up, static. {RIVEN}, by the tailboard of a wagon on {PALM_ROAD}, checks the buckle of his satchel, not offering his hand to anybody. A low lantern lights him from below, dust, black desert behind, a sour man in a hurry.
+
+@RIVEN
+Sloane. I’m going to Wayrest over the pass. Mara-Lys asked me to take you, so I’m taking you. I don’t talk in the mornings.
+
+[Medium close-up, static, 5s] Titus puts the case up on the tailboard, to climb after it.
+> Medium close-up, static. {TITUS}, by a wagon on {PALM_ROAD}, lifts {CASE} onto a wagon’s tailboard next to a lantern and puts one boot on the step. Low lantern light, the leather case held against his ribs, dust and dark behind.
+
+[Close-up, very slow push in, 7s] Riven sees the seal in the light of the lantern. He does not move any more.
+> Close-up, very slow push in. {RIVEN}, in lantern light on {PALM_ROAD}, looks down at something on the tailboard and goes completely still, his hand on a buckle. All the sourness going out of his face, dust drifting past, an old fear, or an old anger.
+
+[Close-up, very slow push in, 6s] Riven has to begin twice.
+> Close-up, very slow push in. {RIVEN}, in lantern light on {PALM_ROAD}, moves his lips once without a sound, then speaks very quietly. All the sourness going out of his face, dust drifting past, an old fear, or an old anger.
+
+@RIVEN
+Where did you get that?
+
+[Medium close-up, static, 5s] Titus takes his foot off the step.
+> Medium close-up, static. {TITUS}, by a wagon on {PALM_ROAD}, stops with his foot on the step, watching the other man’s hands. Low lantern light, the leather case held against his ribs, dust and dark behind.
+
+@TITUS
+Why?
+
+[Close-up, very slow push in, 11s] Riven touches the wax with one finger, and takes the finger away.
+> Close-up, very slow push in. {RIVEN}, in lantern light on {PALM_ROAD}, reaches out one inky finger, touches broken red wax, and draws the hand back as if burned. All the sourness going out of his face, dust drifting past, an old fear, or an old anger.
+
+@RIVEN
+My partner opened a box with that on it.
+
+[Medium close-up, static, 6s] Dro’zhan waits for the rest.
+> Medium close-up, static. {DROZHAN}, by a wagon wheel on {PALM_ROAD}, looks from one man to the other, his good ear turning. Low lantern light, night wind in his fur, the green coat wrapped twice round him.
+
+@DRO’ZHAN
+And what was in it?
+
+[Close-up, very slow push in, 7s] Riven climbs up on the wagon and turns his back to them.
+> Close-up, very slow push in. {RIVEN}, in lantern light on {PALM_ROAD}, turns away without a word, his face shut, and climbs out of the lantern light. All the sourness going out of his face, dust drifting past, an old fear, or an old anger.
+
+[Wide shot, static, 8s] The wagons move off toward the grey hills. Behind them the child is still waving.
+> Wide shot, static. Under {PALM_ROAD}, the last wagon rolls away toward grey hills, one lantern swinging under it, a small child waving in the dust. Lanterns low on the wagons, blurred red moon, dust, harness creaking, people leaving quietly.
+
+= CUT TO BLACK
