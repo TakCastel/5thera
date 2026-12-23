@@ -193,6 +193,12 @@
   .replique footer { @apply mt-2 text-base not-italic text-ui-muted; }
 
   .en-jeu { @apply my-12; }
+  .bilan { @apply my-10 border-y border-ui-gold/25 py-6; }
+  .bilan-titre { @apply mb-3 text-lg font-bold; font-family: 'Cinzel', serif; }
+  .bilan-ligne { @apply grid gap-1 border-t border-ui-gold/15 py-4 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] sm:gap-6; }
+  .bilan-ligne dt { @apply font-bold; }
+  .bilan-ligne dd { @apply text-ui-text/90; }
+  .bilan-quand { @apply mt-1 block text-sm text-ui-gold; }
   .tests > li { @apply border-t border-ui-gold/20 py-4; }
   .tests p { @apply text-ui-text/90; }
   .tests em { @apply text-ui-gold; }
