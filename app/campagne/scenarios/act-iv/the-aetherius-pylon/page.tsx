@@ -8,7 +8,7 @@ import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPage } from '@/components/ScenarioPage'
 
-export const metadata: Metadata = { title: 'Le Pylône d’Aetherius' }
+export const metadata: Metadata = { title: 'La Lumière du Pylône' }
 
 export default function Page() {
   return (

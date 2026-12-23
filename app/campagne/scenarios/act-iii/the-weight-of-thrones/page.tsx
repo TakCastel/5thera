@@ -6,7 +6,7 @@ import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPage } from '@/components/ScenarioPage'
 
-export const metadata = { title: 'Le Poids des trônes' }
+export const metadata = { title: 'Intrigues à la Tour d’Or Blanc' }
 
 export default function Page() {
   return (

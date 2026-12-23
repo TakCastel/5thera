@@ -22,15 +22,14 @@ export default function Page() {
           tous les témoins, donc les personnages aussi.
         </p>
         <p>
-          Les joueurs doivent sortir vivants avant que le bâtiment s’effondre. Ils peuvent filer tout droit vers la sortie, ou
-          s’arrêter en route pour récupérer leurs affaires, prendre le dossier et sauver des gens. Chaque arrêt leur fait
+          Les joueurs doivent sortir vivants avant que le bâtiment s’effondre. S’ils font vite, ils arriveront dans la cour à temps pour sauver Ammar. Mais ils peuvent aussi s’arrêter en route pour récupérer leurs affaires, prendre le dossier et sauver des gens. Chaque arrêt leur fait
           perdre du temps, mais leur donne un avantage pour la suite de la campagne. Tout le scénario repose sur ce choix, et il
           apprend aux joueurs comment fonctionne le jeu : on n’a jamais le temps de tout faire, et ce qu’on a fait compte plus
           tard.
         </p>
       </BookSection>
 
-      <BookSection title="Un dossier volé qui vaut un massacre">
+      <BookSection title="Le secret de Fort Brisegrès">
         <p>
           Fort Brisegrès est une vieille forteresse impériale perchée sur un col, entre Cyrodiil et Lenclume. Pendant la
           Grande Guerre, on s’est battu pour elle. Aujourd’hui, l’Empire y envoie les soldats dont il ne sait plus quoi
@@ -53,7 +52,7 @@ export default function Page() {
           seulement que des gens sont prêts à tuer pour ce dossier.
         </p>
         <p>
-          Le Thalmor cherchait ses papiers depuis l’été et il a fini par apprendre où ils étaient. Il envoie la{' '}
+          Le Thalmor cherchait ses papiers depuis l’été. Un greffier du palais impérial, qui lui vend des renseignements, a fini par lui dire où ils étaient. Il envoie la{' '}
           <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, une de ses meilleures officières, avec une douzaine
           d’agents. Elle doit reprendre le dossier en priorité, puis capturer Ammar. Or l’Empire et le Thalmor sont
           officiellement en paix, depuis un accord qu’on appelle le Traité de l’Or Blanc. Si l’on apprenait que des
@@ -62,7 +61,7 @@ export default function Page() {
         </p>
       </BookSection>
 
-      <BookSection title="Préparer la table avant l’évasion">
+      <BookSection title="Avant que tout s’embrase">
         <p>
           Prenez dix minutes pour faire le tour de la table et demandez à chacun pourquoi son personnage est en prison.
           Il peut être coupable, innocent, ou coupable d’autre chose que ce qu’on lui reproche. Demandez aussi quel objet
@@ -72,7 +71,7 @@ export default function Page() {
           En attendant, personne n’a d’arme ni d’armure. Une chaîne qu’on fait tournoyer ou un barreau descellé feront
           l’affaire et comptent comme une arme légère (1d6).
         </p>
-        <RuleBox title="L’horloge du fort qui s’écroule" label="Règle">
+        <RuleBox title="L’horloge du fort en ruine" label="Règle">
           <p>
             Dessinez un cercle coupé en six parts, que nous appellerons des crans, et laissez-le bien en vue des joueurs. C’est
             votre horloge. Elle mesure le temps qu’il reste avant que le fort s’effondre.
@@ -97,8 +96,7 @@ export default function Page() {
             cour, il la verra partir sans pouvoir l’en empêcher. La scène de la cour explique comment jouer ce cas.
           </p>
           <p>
-            Au sixième cran, la poterne s’écroule. C’est la petite porte de derrière, la sortie la plus discrète. Il ne reste
-            alors que les remparts, et chaque personnage reçoit 1d6 dégâts dans l’effondrement, sauf s’il réussit un test
+            Au sixième cran, la poterne s’écroule. C’est la petite porte de derrière, la sortie la plus discrète. Il ne reste alors que les remparts, ou la porte de l’espion pour ceux qui la connaissent, et chaque personnage reçoit 1d6 dégâts dans l’effondrement, sauf s’il réussit un test
             d’Athlétisme DD 12, c’est-à-dire s’il atteint 12 en ajoutant sa compétence d’Athlétisme au résultat d’un dé à vingt
             faces.
           </p>
@@ -138,8 +136,8 @@ export default function Page() {
           S’rifa cache un secret, et vous en aurez besoin plus tard. Une de ces gaines débouche dans la salle où l’on range les
           affaires confisquées. Il y a trois semaines, juste avant son arrestation, elle y a trouvé un bel étui de cuir et l’a
           ouvert en espérant de l’argent. Il contenait trois feuilles, dont une qui ressemblait à une carte au trésor. Elle l’a
-          recopiée, puis elle a refermé l’étui pour que personne ne remarque sa visite. Elle ignore que c’est le dossier que le
-          Thalmor est venu reprendre cette nuit. La copie est toujours cousue dans la doublure de sa veste. Elle n’en parle pas
+          recopiée, puis elle a recollé le cachet de cire du mieux qu’elle a pu pour que personne ne remarque sa visite. Elle ignore que c’est le dossier que le
+          Thalmor est venu reprendre cette nuit. Elle a même recopié le dessin du cachet, trois plumes autour d’un œil, parce qu’elle le trouvait joli. La copie est toujours cousue dans la doublure de sa veste. Elle n’en parle pas
           ce soir, mais grâce à elle, le groupe retrouvera la ruine de l’acte II même s’il perd le dossier.
         </p>
         <p>
@@ -151,10 +149,10 @@ export default function Page() {
           barreaux et supplient qu’on les libère aussi. Le faire prend du temps et coûte un cran, mais cela aide le groupe :
           ces hommes partiront en courant dans tous les sens, les soldats leur courront après, et le prochain test de
           Furtivité se fera à +2. Si les personnages les abandonnent, il n’y aura pas de conséquence en jeu. Décrivez
-          simplement les visages derrière les grilles au moment où ils passent devant.
+          simplement les visages derrière les grilles au moment où ils passent devant. L’un d’eux est un grand gaillard à l’oreille abîmée, et un de ses amis leur demandera de ses nouvelles au scénario 2.
         </p>
 
-        <BookHeading>Le gardien qui a vendu le plan du fort</BookHeading>
+        <BookHeading>Le gardien aux mauvaises affaires</BookHeading>
         <p>
           Le groupe n’a pas fait vingt pas que <Pnj slug="warden-brolin">Brolin</Pnj> dévale l’escalier. C’est un gros
           homme essoufflé, qui garde les cachots et qui s’est toujours arrangé pour que son travail lui rapporte un peu plus
@@ -187,7 +185,7 @@ export default function Page() {
         </p>
       </BookSection>
 
-      <BookSection title="Fouille d’un fort qui brûle">
+      <BookSection title="À travers les étages en feu">
         <p>
           À partir d’ici, les joueurs vont où ils veulent. S’rifa ou Brolin peuvent leur expliquer ce qu’il y a dans le fort. Au
           premier étage se trouvent la salle des casiers, où l’on a rangé leurs affaires, et l’infirmerie, qui est en face. Le
@@ -195,7 +193,7 @@ export default function Page() {
           partout. Dites-leur aussi ce que chaque endroit peut leur rapporter, pour qu’ils choisissent en connaissance de cause.
         </p>
 
-        <BookHeading>L’espion caché dans la salle des casiers</BookHeading>
+        <BookHeading>Une lueur au fond des casiers</BookHeading>
         <p>
           La <Pnj slug="sergeant-dalia-cassia">sergente Dalia Cassia</Pnj> a poussé un banc en travers de la porte et elle
           se tient derrière, l’épée à la main. Elle a peut-être trente ans, le visage noir de suie, et la voix de quelqu’un
@@ -238,7 +236,7 @@ export default function Page() {
           Ils peuvent aussi lui voler l’étui ou se battre pour l’avoir. Dans ce cas, il ne cherche pas à gagner. Il s’enfuit dès
           qu’il a perdu la moitié de sa Santé, et il laisse tomber l’étui pour qu’on ne le poursuive pas.
         </p>
-        <RuleBox title="Les trois feuilles du dossier secret" label="Invention de campagne">
+        <RuleBox title="Les trois feuilles du dossier" label="Invention de campagne">
           <p>
           C’est un étui de cuir plat, fermé par un cachet de cire. On y voit trois plumes autour d’un œil, la marque de ceux qui
             préparent ce projet en secret au sein du Thalmor. Les joueurs reverront ce dessin plusieurs fois. L’étui contient
@@ -264,7 +262,7 @@ export default function Page() {
           </p>
         </RuleBox>
 
-        <BookHeading>Le soldat coincé sous une poutre</BookHeading>
+        <BookHeading>Quintus sous les décombres</BookHeading>
         <p>
           La pièce brûle déjà par un coin. Quintus Arle, un légionnaire de dix-neuf ans, est couché sur le dos avec une
           poutre en travers de la jambe, et il a cessé de crier parce que la fumée le fait tousser. « Hé ! Par ici ! » Il voit les haillons, comprend à qui il a affaire et se met à parler plus vite. « Je suis Quintus. Je vous descendais l’eau, le mardi, vous vous rappelez ? Ne partez pas. J’ai essayé de tirer dessus, ça ne bouge pas. S’il vous plaît, ne partez pas. »
@@ -277,7 +275,7 @@ export default function Page() {
           racontera que des évadés ont abandonné un gamin dans les flammes, et on les accueillera beaucoup moins bien.
         </p>
 
-        <BookHeading>Le capitaine qui brûle ses papiers</BookHeading>
+        <BookHeading>Le dernier feu du capitaine Varo</BookHeading>
         <p>
           Cette scène est facultative, et elle disparaît avec la tour au quatrième cran. Le{' '}
           <Pnj slug="captain-rorik-varo">capitaine Rorik Varo</Pnj> est agenouillé devant son poêle et y enfourne des
@@ -294,18 +292,18 @@ export default function Page() {
           a envoyé une lettre. Elle lui ordonnait de garder Ammar en secret, sans donner de raison, et il a obéi. Il devine
           maintenant que c’est à cause de ce prisonnier que ses hommes sont en train de mourir, et il en a honte. Cette lettre
           est restée sur la table. Si les joueurs la lisent, ils apprennent que quelqu’un de haut placé connaissait le dossier
-          et a préféré le cacher. Cela leur servira au scénario 8, quand ils auront affaire à ce Conseil.
+          et a préféré le cacher. Elle est signée du conseiller Daro. Ils le rencontreront au scénario 8, et cette lettre leur donnera alors un moyen de pression sur lui.
         </p>
         <p>
           Si les personnages arrivent à convaincre Varo qu’ils ont le même ennemi, il les aide. Lui montrer le cachet du dossier
           donne +2 à ce test. Il envoie alors ses derniers archers sur les remparts, ce qui rendra la scène de la cour plus
-          facile, et il ordonne à ses soldats de ne pas poursuivre les évadés. S’ils préfèrent le voler, ils peuvent prendre
+          facile, et il ordonne à ses soldats de ne pas poursuivre les évadés. Il leur donne aussi la lettre du Conseil, parce qu’il ne veut plus garder ce secret pour lui. S’ils préfèrent le voler, ils peuvent prendre
           la lettre et une carte des collines, qui donnera +2 au premier test du scénario 2. Mais Varo les prendra pour des
           complices du Thalmor et enverra ses soldats à leurs trousses.
         </p>
       </BookSection>
 
-      <BookSection title="Le prisonnier de la cour en flammes">
+      <BookSection title="L’homme à genoux dans la cour">
         <p>
           Toutes les sorties du fort donnent sur la cour, alors le groupe finit forcément par y revenir. Au début de la nuit, la
           fumée et la pluie le cachaient. Maintenant, les écuries brûlent et éclairent tout. Larethil, l’officière qui commande
@@ -349,7 +347,7 @@ export default function Page() {
           à eux.
         </p>
 
-        <BookHeading>Sauver Ammar de force</BookHeading>
+        <BookHeading>Arracher Ammar à ses gardiens</BookHeading>
         <p>
           Quelqu’un se jette sur les soldats, coupe la corde d’Ammar et repart en courant avec lui. C’est un test difficile, DD
           15. Il passe à DD 13 si le groupe reçoit de l’aide. Cette aide peut venir du capitaine Varo : s’ils l’ont convaincu
@@ -361,7 +359,7 @@ export default function Page() {
           qui demander de l’aide. Il a cependant deux côtes cassées et il ralentira le groupe pendant la fuite.
         </p>
 
-        <BookHeading>Échanger Ammar contre le dossier</BookHeading>
+        <BookHeading>Un prisonnier contre un secret</BookHeading>
         <p>
           Si le groupe a pris l’étui à Elyndor, il peut le proposer à Larethil en échange du prisonnier. Elle accepte, parce que
           le dossier compte plus que l’homme pour ses chefs. Elle rend Ammar et laisse le groupe quitter la cour. Sa parole
@@ -374,7 +372,7 @@ export default function Page() {
           soldats.
         </p>
 
-        <BookHeading>Partir sans lui</BookHeading>
+        <BookHeading>Laisser Ammar derrière soi</BookHeading>
         <p>
           Les personnages peuvent aussi décider qu’ils n’y arriveront pas. C’est une décision raisonnable, et vous n’avez pas à la
           leur faire regretter. Larethil les laisse reculer, puis emmène Ammar vivant à Alinor pour l’interroger. Personne ne le
@@ -398,7 +396,7 @@ export default function Page() {
         </p>
       </BookSection>
 
-      <BookSection title="La fuite hors du fort">
+      <BookSection title="Les chemins de la liberté">
         <p>
           Il ne reste plus qu’à sortir. Larethil a placé des soldats devant la grande porte, donc il faut passer ailleurs. Le
           chemin choisi décide de l’avance que les personnages auront sur leurs poursuivants au début du scénario 2, qui raconte
@@ -406,22 +404,21 @@ export default function Page() {
           loin devant.
         </p>
 
-        <BookHeading>Courir sur les remparts</BookHeading>
+        <BookHeading>Course sur les remparts</BookHeading>
         <p>
           L’escalier part du coin sud-est de la cour. C’est le chemin le plus rapide et il ne coûte aucun cran, mais on y court à
           découvert, éclairé par l’incendie, et les archers ennemis voient tout. Chaque personnage réussit un test d’Athlétisme DD
           11 ou reçoit une flèche (1d8 dégâts). Comme on les a vus partir, la Distance commence à 2.
         </p>
 
-        <BookHeading>Ramper sous la poterne</BookHeading>
+        <BookHeading>Le vieil égout de la poterne</BookHeading>
         <p>
           La poterne est la petite porte de derrière, percée dans le mur ouest de la cour. Elle donne sur un ancien égout où il
-          faut ramper. Ce chemin est plus long et coûte un cran, mais personne ne voit les évadés sortir, si bien que la Distance
-          commence à 3. La porte est fermée par une grille. On l’ouvre avec la clé que Quintus portait autour du cou, avec le
+          faut ramper. Ce chemin est plus long et coûte un cran, mais personne ne voit les évadés sortir, si bien que la Distance commence à 3. Si ce cran est le sixième, le groupe passe de justesse et l’égout s’effondre derrière lui sans blesser personne. La porte est fermée par une grille. On l’ouvre avec la clé que Quintus portait autour du cou, avec le
           trousseau de Brolin, ou en crochetant la serrure (DD 12).
         </p>
 
-        <BookHeading>Prendre la porte indiquée par l’espion</BookHeading>
+        <BookHeading>La porte de l’espion</BookHeading>
         <p>
           Seuls les groupes qui ont laissé Elyndor partir avec le dossier connaissent la petite porte du nord, puisque c’est ce
           qu’il leur a donné en échange. Elle ne demande aucun test, ne coûte aucun cran, et la Distance commence à 3.
@@ -448,7 +445,7 @@ export default function Page() {
             situation: 'Subtiliser le dossier à Elyndor',
             competence: 'Vol à la tire ou Furtivité',
             dd: 13,
-            reussite: 'Le groupe récupère l’étui, avec son cachet intact.',
+            reussite: 'Le groupe récupère l’étui, avec son cachet de cire.',
             echec: 'Elyndor s’échappe avec l’étui et se souviendra de son voleur. Le groupe devra compter sur la copie de S’rifa pour retrouver la ruine.'
           },
           {
@@ -484,15 +481,14 @@ export default function Page() {
         ]}
       />
 
-      <BookSection title="Un dernier regard sur le fort qui brûle">
+      <BookSection title="Sous la pluie devant le fort en feu">
         <p>
           La séance se termine quand le groupe est dehors. Gardez un quart d’heure pour cette fin, parce que les joueurs viennent
           de courir pendant trois heures et qu’ils ont besoin de comprendre ce qui leur est arrivé.
         </p>
         <ALire>
           <p>
-            Vous courez jusqu’aux premiers rochers et vous vous laissez tomber derrière. Au-dessus de vous, le fort brûle. La tour
-            penche, elle reste un moment comme ça, et elle s’écroule dans la cour que vous venez de traverser. Vous sentez le
+            Vous courez jusqu’aux premiers rochers et vous vous laissez tomber derrière. Au-dessus de vous, le fort brûle. Le dernier pan de la grande tour penche, il reste un moment comme ça, et il s’écroule dans la cour que vous venez de traverser. Vous sentez le
             choc dans le sol.
           </p>
           <p>
@@ -516,7 +512,7 @@ export default function Page() {
           auberge. Il faut y être demain matin. Vous tenez debout ? Bon. Alors on y va. »
         </p>
         <p>
-          Si S’rifa n’est pas avec eux, donnez ces informations à Ammar, à Brolin ou au soldat Quintus s’ils ont suivi le groupe.
+          Si S’rifa n’est pas avec eux, laissez parler Ammar, Brolin ou le soldat Quintus, s’ils ont suivi le groupe.
           Sinon, dites-les vous-même aux joueurs : à force d’écouter les gardes parler, leurs personnages savent où se
           trouvent la frontière et le village.
         </p>
@@ -527,7 +523,7 @@ export default function Page() {
         </p>
       </BookSection>
 
-      <BookSection title="Ce que cette nuit a changé">
+      <BookSection title="Ce que la nuit laisse derrière elle">
         <p>
           Avant de ranger les dés, relisez cette liste et gardez seulement les lignes qui correspondent à votre partie. Montrez-la
           aux joueurs si vous voulez : ils verront que chaque arrêt dans le fort leur a servi à quelque chose. Chaque personnage
@@ -574,6 +570,11 @@ export default function Page() {
               fait: 'Le capitaine Varo a cru le groupe.',
               change: 'Il envoie ses soldats chercher les évadés du mauvais côté de la montagne. Ajoutez 1 à la Distance de départ.',
               quand: 'Scénario 2'
+            },
+            {
+              fait: 'Le groupe a la lettre du Conseil trouvée chez Varo.',
+              change: 'Elle prouve que le conseiller Daro a fait enfermer Ammar en secret. Elle donnera +2 pour lui parler, à lui ou à la légate Serena.',
+              quand: 'Scénario 8'
             },
             {
               fait: 'Varo a été volé, attaqué ou n’a pas cru le groupe.',

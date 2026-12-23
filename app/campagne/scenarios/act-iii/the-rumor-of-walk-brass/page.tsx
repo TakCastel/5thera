@@ -7,7 +7,7 @@ import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPage } from '@/components/ScenarioPage'
 
-export const metadata = { title: 'La Rumeur de Marche-Airain' }
+export const metadata = { title: 'La Marche du colosse d’airain' }
 
 export default function Page() {
   return (
