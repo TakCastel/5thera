@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Grande ville (arrière du marché)"
   },
-  "summary": "Lysa vend de la vaisselle, en façade. Derrière, elle rachète tout ce qui a été volé en ville, à moitié prix. Un agent du Thalmor nommé Vaelor la paie aussi pour décrire les voyageurs. Il lui fait peur, et elle n’ose pas lui dire qu’elle arrête.",
+  "summary": "En façade, Lysa vend de la vaisselle. Derrière, elle rachète à moitié prix tout ce qu’on a volé en ville. Vaelor, un espion du Thalmor, la paie aussi pour décrire les voyageurs. Il lui fait peur, et elle n’ose pas lui dire qu’elle arrête.",
   "appearance": "Une petite Bretonne rousse d’une quarantaine d’années, couverte de bagues, incapable de rester assise. Pendant qu’elle vous parle, ses yeux clairs surveillent la rue par-dessus votre épaule.",
   "voix": "Elle parle vite et appelle tout le monde « mon cœur ». Son premier prix est toujours ridicule, et elle s’étonne quand on l’accepte. « Oh, mon cœur, à ce prix-là je ferme demain. Allez, montre voir le manche. »",
   "personality": [
@@ -25,22 +25,21 @@
     "Pouvoir filer. Son sac est prêt et elle sait par où sortir."
   ],
   "secrets": [
-    "Elle vend la description des voyageurs à qui paie bien.",
     "Elle sait qui achète des pièces dwemers en gros, et à quelle adresse on les livre."
   ],
   "useInPlay": [
-    "Au scénario 4, le groupe peut lui vendre un objet ou acheter du matériel. Elle retient les visages.",
-    "Quand l’Attention arrive à 3, c’est Lysa qui a parlé. Le groupe peut lui demander des comptes, ou la payer plus cher que Vaelor pour une fausse description."
+    "Au scénario 4, le groupe peut lui vendre un objet ou acheter de quoi s’équiper. Elle retient les visages.",
+    "Quand l’Attention arrive à 3, c’est Lysa qui a parlé. Pour dix septims, elle décrira à Vaelor des gens qui ne ressemblent pas aux personnages, et l’Attention baissera de 1."
   ],
   "hooks": [
-    "Un paquet l’attend dans une réserve fermée. Elle offre un meilleur prix à qui ira le chercher.",
-    "Derrière son rideau, un passage permet de semer des poursuivants. Elle présente la note après."
+    "Un paquet l’attend dans une réserve fermée à clé. Elle offre un bon prix à qui ira le chercher.",
+    "Derrière son rideau, une porte cachée permet de semer des poursuivants. Elle présente la note après."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "lui vend des descriptions",
-      "note": "Elle lui vend la description des voyageurs et aimerait bien qu’il cesse de venir."
+      "note": "Il la paie pour décrire les gens qui passent dans sa boutique. Elle aimerait bien qu’il cesse de venir."
     },
     {
       "slug": "bandit-captain-ronvek",

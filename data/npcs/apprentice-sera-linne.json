@@ -12,46 +12,46 @@
     "act": "II",
     "location": "Grande ville (rue de son maître)"
   },
-  "summary": "Sera a vingt ans et apprend la traduction chez maître Théodric Marelle, qui l’a recueillie à douze ans. Un jour, elle a servi le thé à des Hauts-Elfes, puis elle a écouté à la porte. Le Thalmor voulait faire traduire des textes dwemers, et son maître ne pouvait pas refuser. Au scénario 4, un homme la suit, et le groupe la croise dans la rue.",
+  "summary": "Sera a vingt ans et apprend la traduction chez maître Théodric Marelle, qui l’a recueillie à douze ans. Des Hauts-Elfes sont venus chez lui. Elle leur a servi le thé, puis elle a écouté à la porte. Ils obligent Marelle à traduire des textes dwemers. Au scénario 4, le groupe la trouve dans la rue, suivie par un homme.",
   "appearance": "Une petite brune qui marche vite en rentrant la tête. Elle a de l’encre sur la manche de sa robe grise et serre contre elle un sac beaucoup trop plein. Quand elle s’assoit, c’est toujours face à la porte.",
   "voix": "Elle parle trop vite, commence deux phrases à la fois et s’excuse. « Pardon, je recommence. Ils sont venus mardi. Non, lundi, parce que le mardi on a le marché. » Dès qu’elle parle de son travail, elle se calme et devient même drôle.",
   "personality": [
     "Enthousiaste quand elle oublie d’avoir peur",
     "Morte de trouille",
-    "Franche dès qu’on la presse"
+    "Franche dès qu’on insiste un peu"
   ],
   "goals": [
-    "Elle veut rester en vie, et que cette histoire s’arrête.",
-    "Elle veut libérer son maître du Thalmor. Il est presque un père pour elle.",
-    "Elle doit rendre un relevé de mines à la libraire Nahla, sans que l’homme qui la suit s’en aperçoive."
+    "Rester en vie, et que cette histoire s’arrête.",
+    "Libérer son maître du Thalmor. Il est presque un père pour elle.",
+    "Rendre un relevé de mines à la libraire Nahla, sans que l’homme qui la suit s’en aperçoive."
   ],
   "secrets": [
-    "À travers la porte, elle a entendu parler d’un « chantier » et d’une « expédition ». Le chantier est celui de la machine d’Alinor. L’expédition va piller l’Airain creux, une ruine dwemer.",
-    "Elle a lu un billet avant de le donner à son maître. Elle sait donc où et quand le Thalmor l’attend. C’est la réunion secrète de la fin du scénario 4."
+    "À travers la porte, elle a entendu les mots « chantier » et « expédition ». Elle ne sait pas de quoi on parlait. Le chantier est celui de la machine d’Alinor, et l’expédition va piller l’Airain creux, une ruine dwemer.",
+    "Elle a lu un billet avant de le donner à son maître. Elle sait donc où et quand aura lieu la réunion secrète du scénario 4."
   ],
   "useInPlay": [
-    "Elle ne comprend pas tout ce qu’elle a entendu. Donnez les morceaux aux joueurs et laissez-les réfléchir avec elle.",
-    "Mise à l’abri, elle donne +2 au premier test de la réunion. Laissée dans la rue, elle est enlevée par le Thalmor, qui tient ainsi son maître."
+    "Elle répète ce qu’elle a entendu sans tout comprendre. Laissez les joueurs recoller les morceaux avec elle.",
+    "Mise à l’abri, elle dessine le lieu de la réunion, et le groupe a +2 à son premier jet là-bas. Laissée dans la rue, elle est enlevée la nuit suivante."
   ],
   "hooks": [
-    "Un homme du Thalmor la suit depuis le matin. Elle demande au groupe de l’accompagner jusqu’au dispensaire de la guérisseuse Maren, où elle pourra se cacher.",
-    "Si le groupe la protège, ou promet de la chercher après l’enlèvement, son maître le remercie avec un renseignement qu’il a traduit ce soir-là. La grande porte de l’Airain creux est condamnée. Il faut entrer par le puits d’admission."
+    "Elle demande au groupe de l’accompagner chez la guérisseuse Maren, où elle pourra se cacher.",
+    "Si elle est en sécurité, son maître répète au groupe ce qu’il a traduit ce soir-là. La grande porte de l’Airain creux est condamnée, et on entre par le grand puits."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "le redoute",
-      "note": "Il était parmi les Hauts-Elfes venus chez son maître. Il a été très aimable. Elle en a encore peur."
+      "note": "Il était parmi les Hauts-Elfes venus chez son maître. Il a été très aimable, et elle en a encore peur."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
       "relation": "lui doit un livre",
-      "note": "Elle lui a emprunté un relevé de mines le mois dernier et ne l’a toujours pas rendu."
+      "note": "Le mois dernier, elle lui a emprunté un relevé de mines. Elle ne l’a toujours pas rendu."
     },
     {
       "slug": "healer-maren-dusk",
       "relation": "peut se cacher chez elle",
-      "note": "Maren peut la cacher dans son dispensaire, si le groupe l’y conduit et si la voleuse Kesta n’occupe pas déjà la place."
+      "note": "Maren la cache parmi ses aides, au dispensaire, si le groupe l’y conduit."
     }
   ],
   "scenarios": [

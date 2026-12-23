@@ -31,13 +31,13 @@ export default function Page() {
       <BookSection title="Les papiers de Fort Brisegrès">
         <BookHeading>Le dossier aux trois plumes</BookHeading>
         <p>
-          C’est un étui de cuir plat, qui se glisse sous une chemise. Son cachet de cire montre trois plumes autour d’un œil, la marque des agents qui travaillent en secret sur le colosse.
+          C’est un étui de cuir plat, qui se glisse sous une chemise. Son cachet de cire montre trois plumes autour d’un œil, la marque des hommes du Thalmor qui travaillent en secret au colosse.
         </p>
         <p>
           Il contient trois feuilles. La première est une énorme liste d’achats de pièces dwemers, pour un chantier près d’Alinor, la capitale des Hauts-Elfes. La deuxième donne la position de l’Airain creux, en langage de géomètre. La troisième, signée Vaelion Sul, ordonne de faire taire tous ceux qui ont lu ces comptes.
         </p>
         <p>
-          Montré à quelqu’un que l’affaire inquiète, il donne +2 au jet de Discours. Le contact de l’acte II reconnaîtra le cachet, même cassé.
+          Si les personnages le montrent à quelqu’un que l’affaire inquiète, ils ont +2 au jet de Discours. Le contact de l’acte II reconnaîtra le cachet, même cassé.
         </p>
         <p>
           <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj> l’a volé au Thalmor et l’Empire l’a caché. Le groupe peut le prendre au scénario <Link href={scenarioHref('act-i/prison-escape')}>La Nuit où Brisegrès brûla</Link>.
@@ -48,7 +48,10 @@ export default function Page() {
           Une simple feuille, avec la carte de la ruine et les trois plumes redessinées à la main. Elle suffit pour trouver l’Airain creux, mais elle ne prouve rien.
         </p>
         <p>
-          <Pnj slug="srifa">S’rifa</Pnj> a recopié la carte trois semaines avant l’attaque, en croyant tenir un trésor, puis elle a recollé le cachet. Elle l’avoue au scénario 2 ou 3. Si elle est fâchée ou absente, le faussaire <Pnj slug="riven-sloane">Riven Sloane</Pnj> l’a achetée et la donne au groupe à Puits-Maigre. Si le Thalmor récupère l’étui, il voit la colle et cherche la copie.
+          <Pnj slug="srifa">S’rifa</Pnj> a recopié la carte trois semaines avant l’attaque, en croyant y voir un trésor. Il a fallu décoller le cachet, et elle l’a recollé ensuite.
+        </p>
+        <p>
+          Elle avoue tout au scénario 2 ou 3. Si elle est fâchée ou absente, le faussaire <Pnj slug="riven-sloane">Riven Sloane</Pnj> l’a achetée et la donne au groupe à Puits-Maigre. Si le Thalmor récupère l’étui, il voit la colle et cherche la copie.
         </p>
 
         <BookHeading>La lettre du conseiller</BookHeading>
@@ -56,7 +59,7 @@ export default function Page() {
           Une page signée du conseiller Vicentius Daro. Elle ordonne au <Pnj slug="captain-rorik-varo">capitaine Rorik Varo</Pnj> de garder Ammar et de se taire.
         </p>
         <p>
-          Au scénario 8, elle donne +2 pour convaincre Daro ou la légate Serena Aquilios, à qui l’on avait tout caché. Elle sert une fois avec chacun.
+          Au scénario 8, elle donne +2 pour convaincre Daro ou la légate Serena Aquilios, à qui l’on avait tout caché. Ce bonus sert une seule fois avec chacun.
         </p>
         <p>
           Au scénario 1, Varo la donne si on l’a convaincu. Sinon, il faut la voler dans son bureau avant que la tour s’écroule.
@@ -64,23 +67,23 @@ export default function Page() {
 
         <BookHeading>La moitié du bâtonnet d’os</BookHeading>
         <p>
-          Un petit bout d’os coupé en deux, qui tient dans une manche. Le contact de l’acte II a l’autre moitié, et les deux s’emboîtent. Il donne +2 au premier jet de Discours avec lui.
+          Un petit bout d’os fendu en deux, qui tient dans une manche. Le contact de l’acte II a l’autre moitié, et les deux s’emboîtent. On a +2 au premier jet de Discours avec ce contact.
         </p>
         <p>
-          Il vient d’Ammar. Prisonnier, il le laisse au groupe dans la cour du fort. Libre, il le lui confie au scénario 3, et il viendra le réclamer à la fin de la campagne.
+          Il vient d’Ammar. Si les soldats l’emmènent, il le laisse tomber devant le groupe. S’il est libre, il le lui confie au scénario 3 et viendra le réclamer à la fin de la campagne.
         </p>
       </BookSection>
 
       <BookSection title="Les merveilles de l’Airain creux">
         <p>
-          Ces trois objets sont dans l’atelier au fond de la ruine, au scénario 6. Dehors, le <Pnj slug="mercenary-captain-cassian-vel">capitaine Cassian Vel</Pnj> attend le groupe pour en prendre deux.
+          Ces trois objets sont dans l’atelier au fond de la ruine, au scénario 6. Dehors, le <Pnj slug="mercenary-captain-cassian-vel">capitaine Cassian Vel</Pnj> attend le groupe pour lui prendre la tablette et le cristal.
         </p>
         <BookHeading>La tablette du navire</BookHeading>
         <p>
           Une plaque de métal large comme un plateau, gravée des plans d’un navire volant. Dans un coin, on voit la route de Masser. Elle est si lourde qu’on la porte sur le dos, avec -2 en Athlétisme et en Furtivité.
         </p>
         <p>
-          Pour la copier, on peut poser une feuille dessus et la noircir au fusain, en une demi-heure et sans jet. On peut aussi la redessiner en deux heures, avec un jet de Savoir (Dwemers) DD 13. Raté, la copie contient une erreur qu’on découvrira sur le chantier.
+          Pour la copier, on peut poser une feuille dessus et la noircir au fusain, en une demi-heure et sans jet. On peut aussi la redessiner en deux heures, avec un jet de Savoir (Dwemers) DD 13. Si le jet est raté, la copie contient une erreur qu’on découvrira sur le chantier.
         </p>
         <p>
           Si le groupe la perd, le journal suffit pour le navire et une carte du ciel remplace la route au scénario 11. Mais si le Thalmor a la tablette ou une copie, Vaelion saura où se poser et agira le premier au scénario 14.
@@ -102,13 +105,13 @@ export default function Page() {
           Un cristal d’éthérium, froid, grand comme un pouce. On l’appelle le fragment. Il chante une note très basse, qu’on sent dans les dents avant de l’entendre.
         </p>
         <p>
-          C’est la clé du Pylône d’Aetherius, une machine plus vieille que les Dwemers, qui dort sur Masser. En attendant, elle alimentait toute la ruine. Elle est trop petite pour faire voler un navire, et les joueurs voudront essayer.
+          C’est la clé du Pylône d’Aetherius, une machine plus vieille que les Dwemers, qui dort sur Masser. Les Dwemers s’en servaient pour faire tourner toute la ruine. Elle est trop petite pour faire voler un navire, mais les joueurs voudront essayer.
         </p>
         <p>
           Près d’une machine dwemer en marche, sa note monte et donne +2 en Perception pour la repérer. Les machines l’entendent aussi et attaquent d’abord son porteur. La <Pnj slug="mercenary-mage-linneve">mage Linneve</Pnj>, au service de Cassian, l’entend à moins de dix pas. Au bastion, on range le fragment dans un coffret doublé de plomb.
         </p>
         <p>
-          Perdu au scénario 7, il part pour Anvil dans les bagages du Thalmor. Le groupe le récupère toujours au scénario 9.
+          Si le groupe le perd au scénario 7, il part pour Anvil dans les bagages du Thalmor. Le groupe le récupère toujours au scénario 9.
         </p>
       </BookSection>
 
@@ -121,7 +124,7 @@ export default function Page() {
           Vaelion le voulait pour son propre navire, et la douane d’Anvil l’a saisi par hasard. Dans <Link href={scenarioHref('act-iii/storm-over-cyrodiil')}>Tempête sur Cyrodiil</Link>, des soldats viennent le reprendre.
         </p>
         <p>
-          Le groupe repart toujours avec. S’il a dû repêcher la pierre au lieu de courir à l’entrepôt, elle est fêlée et le navire a une avarie.
+          Le groupe repart toujours avec. La pierre reste intacte s’il arrête les voleurs à l’entrepôt ou s’il coule leur chaloupe dans le port. Sinon, l’orage retourne la chaloupe plus loin, la pierre se fêle et le navire aura une avarie.
         </p>
 
         <BookHeading>Trois trésors à rapporter au chantier</BookHeading>
@@ -185,7 +188,7 @@ export default function Page() {
       <BookSection title="Ce qui attend sur la lune rouge">
         <BookHeading>Le Pylône d’Aetherius</BookHeading>
         <p>
-          Une grande colonne de cristal et de métal, dans une salle ronde sous la surface de Masser. Personne ne sait qui l’a conçue. Les Mananautes, les anciens explorateurs du ciel de l’Empire, l’appelaient la Clé du Treillis.
+          Une grande colonne de cristal et de métal, dans une salle ronde sous la surface de Masser. Des mages dont on a perdu le nom l’ont construite il y a des milliers d’années. Les Mananautes, les anciens explorateurs du ciel de l’Empire, l’appelaient la Clé du Treillis.
         </p>
         <p>
           Les deux lunes gardent le monde dans une seule histoire, et le Pylône commande les lunes. Vaelion voudrait en choisir une autre. La machine agit aussi sur le Numidium. Ce colosse a été conçu pour marcher avec le Cœur de Lorkhan, un dieu mort, et les lunes seraient les restes de ce dieu.
@@ -205,7 +208,7 @@ export default function Page() {
           De loin, le navire est magnifique, tout en dorures. De près, la charpente est pourrie depuis longtemps.
         </p>
         <p>
-          Il amène Vaelion au scénario 14 et tire une fois sur la salle du Pylône, ou deux fois avec du verre de garde. L’Espoir de Cyrodiil peut prendre un tir à la place des personnages et perd alors 2 points de Coque.
+          Il amène Vaelion au scénario 14 et tire une fois sur la salle du Pylône, ou deux fois si le Thalmor a rapporté du verre de garde. L’Espoir de Cyrodiil peut prendre un tir à la place des personnages et perd alors 2 points de Coque.
         </p>
         <p>
           L’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj> a sorti d’une ruine ce navire de ses ancêtres, vieux de plusieurs milliers d’années. Sans la pierre d’Anvil, il le porte avec sa seule magie, et il arrive fatigué.
@@ -223,7 +226,7 @@ export default function Page() {
           Un géant de métal qui apparaît et disparaît en marchant. Deux témoins côte à côte ne racontent pas la même chose. On l’appelle aussi Marche-Airain ou le Dieu d’airain.
         </p>
         <p>
-          On ne le combat pas, et il n’a ni Santé ni Garde. Quand il est proche, demandez un jet de Sang-froid DD 13. Ou décrivez deux versions de la même scène et laissez les joueurs dire laquelle ils gardent. Il s’arrête dès qu’on voit Masser dans le ciel.
+          On ne le combat pas, et il n’a ni Santé ni Garde. Quand il est proche, demandez un jet de Sang-froid DD 13. Vous pouvez aussi décrire deux versions de la même scène et laisser les joueurs dire laquelle ils gardent. Il s’arrête dès qu’on voit Masser dans le ciel.
         </p>
         <p>
           On finit de l’assembler pendant la bataille d’Anvil, et il se met en marche juste après.
@@ -234,7 +237,7 @@ export default function Page() {
 
         <RuleBox label="Option, invention de campagne" title="Akulakhan et le Nérévarine">
           <p>
-            Akulakhan est une copie inachevée du Numidium, cachée sous le Mont Écarlate, le volcan de Morrowind. Dans les jeux, le Nérévarine, le héros de cette province, met fin au projet en 3E 427. Un texte apocryphe le montre pourtant aux commandes.
+            Akulakhan est une copie inachevée du Numidium, cachée sous le Mont Écarlate, le volcan de Morrowind. Dans les jeux, le Nérévarine, le héros de cette province, détruit ce colosse en 3E 427. Un texte apocryphe le montre pourtant aux commandes.
           </p>
           <p>
             Si votre table aime Morrowind, faites-le surgir au scénario 14, dans un Akulakhan reconstruit ou venu d’une Cassure du Dragon, un moment où plusieurs histoires existent ensemble. Il retient l’Oiseau du soleil, et l’Espoir de Cyrodiil ne perd pas de Coque. Le groupe s’occupe toujours de Vaelion et du Pylône.
@@ -269,7 +272,7 @@ export default function Page() {
               </tr>
               <tr>
                 <td>Bons crochets</td>
-                <td>Quand un jet de Crochetage apporte un ennui, c’est du temps perdu et l’outil ne casse pas</td>
+                <td>Si un jet de Crochetage est raté, on perd du temps mais l’outil ne casse pas</td>
               </tr>
               <tr>
                 <td>Fiole d’huile dwemer</td>
@@ -289,7 +292,7 @@ export default function Page() {
               </tr>
               <tr>
                 <td>Bague au cachet des trois plumes</td>
-                <td>Son porteur passe pour un collègue auprès d’un agent du Thalmor, le temps d’une conversation. Cassian Vel en porte une au scénario 7</td>
+                <td>Un homme du Thalmor prend son porteur pour l’un des siens, le temps d’une conversation. Cassian Vel en porte une au scénario 7</td>
               </tr>
             </tbody>
           </table>

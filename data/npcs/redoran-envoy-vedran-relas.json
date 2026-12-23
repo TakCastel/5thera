@@ -12,9 +12,9 @@
     "act": "III",
     "location": "Cité impériale, délégations étrangères"
   },
-  "summary": "Vedran représente la maison Redoran à la Cité impériale. C’est l’une des grandes familles de Morrowind, le pays des Elfes noirs, où les ruines dwemers sont partout. Pour lui, cet héritage appartient d’abord à son peuple. Au scénario 8, il est l’un des cinq puissants prêts à aider le groupe. Il tient toujours parole et il attend la même chose des autres. S’il reste leur allié, il embarque pour Masser au scénario 12.",
-  "appearance": "Un grand Elfe noir d’âge mûr, sec, une vieille brûlure sur la joue gauche. Il porte un manteau de cuir sur une tunique de soie sombre, et une chevalière aux armes de sa Maison. Même assis, il se tient très droit. Il penche un peu la tête pour vous écouter.",
-  "voix": "Une voix grave, des phrases qu’il prend le temps de finir. Il est cérémonieux au début, puis plus simple quand il se sent en confiance. « Je vous remercie de me recevoir. Je peux garder mon manteau ? Il fait toujours froid dans cette ville. »",
+  "summary": "Vedran représente la maison Redoran à la Cité impériale. C’est l’une des grandes familles de Morrowind, le pays des Elfes noirs, où l’on trouve des ruines dwemers partout. Pour lui, cet héritage appartient d’abord à son peuple. Au scénario 8, il est l’un des cinq puissants prêts à aider le groupe. Il tient toujours parole et il attend la même chose des autres.",
+  "appearance": "Un grand Elfe noir d’âge mûr, sec, une vieille brûlure sur la joue. Il porte un manteau de cuir sur une tunique de soie sombre, et une chevalière aux armes de sa Maison. Même assis, il se tient très droit. Il penche un peu la tête pour vous écouter.",
+  "voix": "Une voix grave et des phrases qu’il prend le temps de finir. Il est cérémonieux au début, puis plus simple une fois en confiance. « Je vous remercie de me recevoir. Je peux garder mon manteau ? Il fait toujours froid dans cette ville. »",
   "personality": [
     "Fier",
     "Maître de lui",
@@ -23,21 +23,20 @@
   "goals": [
     "Rendre à sa Maison son importance, et laisser à sa fille un nom respecté.",
     "Empêcher l’Empire de garder tout l’héritage dwemer, et le Thalmor d’être seul sur la lune.",
-    "À partir du scénario 10, rapporter en Morrowind les restes du Numidium, le colosse d’airain, une fois qu’on l’aura arrêté."
+    "Rapporter en Morrowind les restes du Numidium, le colosse de métal, une fois qu’on l’aura arrêté."
   ],
   "secrets": [
     "Ses passeurs sortent déjà de l’Empire des pièces de machines dwemers, par la ville de Cheydinhal. À la douane, ils déclarent de la ferraille.",
-    "Les anciens de sa Maison lui ont donné une dernière chance. S’il rentre les mains vides, il perd son poste. Il l’avoue seulement si on lui demande pourquoi il insiste autant."
+    "Les anciens de sa Maison lui ont donné une dernière chance. S’il rentre les mains vides, il perd son poste."
   ],
   "useInPlay": [
-    "Au scénario 8, il offre des spécialistes, des passeurs et un comptoir près de Cheydinhal où construire le vaisseau. Il veut en échange une copie complète du journal dwemer. Une page manquante ou falsifiée, et l’accord est rompu.",
-    "Il comprend le premier que les pièces achetées par le Thalmor sont des articulations, et qu’on construit un géant de métal à Alinor. Gardez-le sous la main si vos joueurs ne devinent pas.",
-    "Au scénario 13, il perd pied sur Masser et dérive au-dessus du vide. Si personne ne l’aide, il meurt en lançant sa chevalière au groupe. Sauvé, il occupe un garde de Vaelion pendant le combat du scénario 14."
+    "Il ne ment pas. Quand il préfère se taire, il le dit. Il veut une copie complète du journal dwemer, et il comptera les pages.",
+    "Il reconnaît des genoux et des coudes dans les pièces achetées par le Thalmor. Servez-vous de lui si vos joueurs ne devinent pas qu’on construit un géant.",
+    "Sur la lune, il est trop fier pour prendre la main qu’on lui tend. Au scénario 13, il peut en mourir."
   ],
   "hooks": [
-    "S’il découvre qu’une page manque à sa copie, il demande des explications devant tout le monde au scénario 10. Il reste très poli, et il ne lâche pas.",
-    "Il connaît quelqu’un qui a vu un bras de géant dans la brume, près de Rimmen. Il peut organiser la rencontre au scénario 8.",
-    "Au scénario 15, sauvé sur Masser, il accepte de s’asseoir pour toujours dans le siège du Pylône. S’il est mort, il faut rapporter la chevalière à sa fille."
+    "S’il manque des pages à sa copie, il les réclame devant tout le monde au scénario 10. Il reste très poli, et il ne lâche pas.",
+    "Sauvé au scénario 13, il accepte au scénario 15 de rester sur la lune à la place d’un personnage. S’il est mort, il faut rapporter sa chevalière à sa fille."
   ],
   "connections": [
     {
@@ -48,7 +47,7 @@
     {
       "slug": "guide-yara-stonepath",
       "relation": "a entendu parler de",
-      "note": "On lui a dit du bien de cette guide de l’acte II, et il aimerait l’engager."
+      "note": "On lui a dit du bien de cette guide de l’acte II et il aimerait l’engager."
     }
   ],
   "tags": [

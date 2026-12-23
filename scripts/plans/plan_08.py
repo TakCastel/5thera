@@ -72,7 +72,7 @@ T = 32
 num(v, 1.75, 6.2, 1, T); nom(v, 1.75, 7.35, 'Pont', T)
 num(v, 5.3, 8.6, 2, T); nom(v, 6.6, 9.75, 'Porte', T)
 nom(v, 11.2, 9.4, 'Palais', T); num(v, 12.85, 6.55, 3, T)
-num(v, 14.6, 6.2, 4, T); nom(v, 15.9, 7.55, 'Synode', T)
+num(v, 14.4, 6.2, 4, T); nom(v, 15.9, 7.55, 'Synode', T)
 num(v, 9.15, 4.6, 5, T); nom(v, 7.9, 6.1, 'Délégations', T)
 num(v, 12.65, 11.95, 6, T); nom(v, 14.1, 13.35, 'Auberges', T)
 num(v, 3.3, 17.1, 7, T); nom(v, 3.3, 18.3, 'Front de mer', T)

@@ -5,14 +5,13 @@
   "faction": "Synode",
   "roles": [
     "Maître artificier",
-    "Constructeur de l’Espoir de Cyrodiil",
-    "Responsable du cœur d’éthérium"
+    "Constructeur de l’Espoir de Cyrodiil"
   ],
   "firstAppearance": {
     "act": "III",
     "location": "La cale sèche du bastion"
   },
-  "summary": "Helvion est le maître artificier du Synode, l’assemblée officielle des mages. Au scénario 11, il transforme une carcasse dwemer en vaisseau, dans le bastion du groupe. Il y a douze ans, à Cheydinhal, il a signé une pompe de mine sans la vérifier et deux hommes sont morts. Il ne se fie plus à personne, même pas à lui.",
+  "summary": "Helvion est le maître artificier du Synode, la grande assemblée de mages. Au scénario 11, il remet en état un vieux navire volant dwemer, dans le bastion du groupe. Il y a douze ans, à Cheydinhal, il a signé une pompe de mine sans la vérifier, et deux hommes sont morts. Depuis, il ne se fie plus à personne, même pas à lui.",
   "appearance": "Un grand costaud de cinquante-cinq ans qui commence à se voûter, la barbe grise coupée au couteau. Il a de gros cernes, un tablier de cuir brûlé et de l’huile jusqu’aux coudes.",
   "personality": [
     "Exigeant",
@@ -20,44 +19,42 @@
     "Courageux quand personne ne regarde"
   ],
   "goals": [
-    "Faire décoller le vaisseau sans qu’il se brise. Il surveille sans arrêt le cœur, la grosse pierre d’éthérium rapportée d’Anvil, qui peut s’emballer.",
-    "Ramener tout l’équipage. Il est sûr qu’il y aura un accident, et il embarque quand même au scénario 12."
+    "Faire décoller le navire sans qu’il se brise. Il surveille sans arrêt le cœur, la grosse pierre d’éthérium rapportée d’Anvil, qui peut s’emballer.",
+    "Ramener tout le monde. Il est sûr qu’il y aura un accident, et il embarque quand même."
   ],
   "secrets": [
-    "Dans les textes dwemers de l’Airain creux, il a lu onze avertissements. La pierre fait un bruit qui peut attirer des créatures dans le Vide, l’espace entre Nirn et les lunes. Il a peur qu’on renonce à partir et l’avoue seulement au scénario 12.",
-    "La nuit, il défait et refait le travail de ses ouvriers. Il en a honte, refuse de s’expliquer et passe pour le saboteur."
+    "Dans le journal dwemer de l’Airain creux, il a lu onze avertissements. Le chant de la pierre attire des créatures dans le Vide, l’espace entre Nirn et les lunes. Il se tait, de peur qu’on renonce à partir, et n’avoue qu’au scénario 12.",
+    "La nuit, il défait et refait le travail de ses ouvriers. Il en a honte, il refuse de s’expliquer, et on le prend pour le saboteur."
   ],
   "useInPlay": [
-    "Au scénario 11, il est l’un des trois suspects du sabotage. Il est innocent, et les erreurs qu’il corrige la nuit sont de vraies erreurs. Le coupable, Lucan Meroval, est gaucher. Helvion est droitier.",
-    "Ses réparations rendent des points de Coque, le chiffre qui mesure la solidité du vaisseau. Chacune prend du temps.",
-    "Au scénario 12, il descend le long de la coque au bout d’une corde pour redresser une plaque. Si la corde glisse, les joueurs décident de le laisser finir ou de le remonter.",
-    "S’il a survécu, il accompagne le groupe au scénario 14 et offre une réussite à l’étape où il faut pousser les anneaux du Pylône."
+    "Au scénario 11, c’est un suspect idéal et il est innocent. Le saboteur est gaucher, Helvion est droitier.",
+    "Il vérifie tout trois fois et ne demande jamais d’aide. Quand il en demande, c’est grave.",
+    "Au scénario 12, il sort sur la coque au bout d’une corde. Donnez-lui une petite scène drôle avant, les joueurs tiendront la corde plus fort."
   ],
   "hooks": [
     "Il réclame depuis des semaines un outil dwemer, enfermé dans une caisse que le Synode refuse d’ouvrir.",
-    "La carcasse dormait depuis deux siècles dans un hangar de l’Empire, sur le lac Rumare. Les plans du groupe ont permis de la reconnaître.",
-    "Au scénario 15, quelqu’un devra peut-être rester pour toujours dans le siège du Pylône, la machine de la lune. Helvion a peur et le dit. Il accepte si on lui promet que quelqu’un viendra le remplacer un jour."
+    "Au scénario 15, il accepte de rester sur la lune si on lui promet que quelqu’un viendra le remplacer un jour."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
       "relation": "sous ses ordres",
-      "note": "Sa supérieure au Synode. Il trouve ses règles de sécurité bien faites et supporte mal ses querelles avec les autres mages."
+      "note": "Il trouve ses règlements bien faits et ses querelles avec les autres mages fatigantes."
     },
     {
       "slug": "mananaut-savant-irius-quill",
       "relation": "le consulte",
-      "note": "Quand la mécanique n’explique pas une panne, il va demander l’avis de ce savant."
+      "note": "Quand il ne comprend pas une panne, il va demander l’avis d’Irius."
     },
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "se méfie d’elle",
-      "note": "Il croise cette espionne la nuit dans la cale. Elle ne dit jamais ce qu’elle cherche, et il se demande si elle ne sabote pas le vaisseau."
+      "note": "Il croise cette espionne la nuit dans la cale. Elle ne dit jamais ce qu’elle cherche, et il se demande si elle n’abîme pas le navire."
     },
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "trompé par lui",
-      "note": "Lucan contrôle les pièces avant le montage et en profite pour les abîmer. Helvion le trouvait plutôt serviable."
+      "note": "Lucan contrôle les pièces avant le montage et en profite pour les abîmer. Tous les matins, il demande à Helvion des nouvelles de son dos."
     }
   ],
   "tags": [

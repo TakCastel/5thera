@@ -11,31 +11,30 @@
     "act": "II",
     "location": "Le vieux chemin des mines, au-dessus de la borne sept"
   },
-  "summary": "Yara fait passer les gens dans la montagne, comme sa mère avant elle. Il y a dix jours, des étrangers inquiétants voulaient qu’elle les mène à l’Airain creux, une ruine dwemer. Elle a refusé. Trois bergers y sont allés à sa place et ne sont pas revenus. Au scénario 6, le groupe l’engage pour le même chemin.",
+  "summary": "Yara fait passer les gens dans la montagne, comme sa mère avant elle. Il y a dix jours, des hommes du Thalmor lui ont demandé de les mener à l’Airain creux, une ruine dwemer. Elle a refusé. Trois bergers y sont allés à sa place et ne sont pas revenus. Au scénario 6, elle conduit le groupe par le même chemin.",
   "appearance": "Une Rougegarde petite et sèche, la cinquantaine, le visage creusé par le soleil. Elle porte une cape rapiécée et une longue corde bleue en travers de l’épaule.",
   "personality": [
     "Pratique",
     "Brusque",
-    "Prudente, elle a déjà perdu des clients"
+    "Prudente, elle a déjà perdu des voyageurs"
   ],
   "goals": [
     "Être payée au prix convenu. L’hiver est long et elle vit seule.",
     "Rentrer entière. Rien ne la fera descendre dans la ruine.",
-    "Rester loin des histoires de ses clients, surtout quand le Thalmor s’en mêle."
+    "Rester loin des histoires des gens qu’elle guide, surtout quand le Thalmor s’en mêle."
   ],
   "secrets": [
-    "Elle avait deviné que ces étrangers, des agents du Thalmor, cherchaient des gens à envoyer dans les pièges. Elle n’a pas prévenu les bergers, et elle s’en veut.",
-    "Elle connaît une descente par l’éboulis que presque personne n’utilise. Si les choses tournent mal, elle la montrera."
+    "Elle avait deviné que ces hommes cherchaient des gens à envoyer dans les pièges. Elle n’a pas prévenu les bergers, et elle s’en veut. Elle le raconte si on lui demande ce qui ne va pas.",
+    "Elle connaît une descente par l’éboulis que presque personne n’utilise."
   ],
   "useInPlay": [
-    "La veille de la descente, elle montre le ciel : la petite lune, Secunda, passe devant la grande, Masser. Cet indice servira à prendre la tablette dans l’atelier.",
-    "Pour trente septims ou une bonne arme, elle fait le guet. Si des mercenaires approchent, elle coupe la corde bleue du puits et se cache en haut de l’éboulis. La corde par terre prévient le groupe.",
-    "Au scénario 7, si elle a pu se cacher, elle montre aux fuyards où poser les pieds. +2 pour descendre par l’éboulis.",
-    "Si l’Avance est à 0 ou moins, les mercenaires l’ont prise. Leur capitaine, Cassian Vel, la libère de toute façon à la fin."
+    "La veille de la descente, elle montre le ciel. La petite lune, Secunda, passe devant la grande, Masser. Cet indice servira à prendre la tablette dans l’atelier.",
+    "Pour trente septims ou une bonne arme, elle fait le guet. Si des mercenaires approchent, elle coupe sa corde bleue, et les personnages la trouvent par terre au fond du puits.",
+    "Au scénario 7, si le groupe avait au moins 1 d’Avance, elle est cachée en haut de l’éboulis et donne +2 pour descendre. Sinon, les mercenaires l’ont prise, et leur capitaine, Cassian Vel, la libère à la fin."
   ],
   "hooks": [
     "Un des trois bergers est encore en vie. Si les personnages le ramènent, elle ne voudra plus jamais de leur argent.",
-    "Bien traitée, elle devient leur contact pour toutes les routes de montagne."
+    "Si on la traite bien, elle guidera de nouveau le groupe sur toutes les routes de montagne."
   ],
   "connections": [
     {

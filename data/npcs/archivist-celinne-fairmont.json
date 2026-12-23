@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Haltevoie (archives)"
   },
-  "summary": "Celinne travaille depuis trente ans aux archives de Haltevoie, dont elle dirige la partie la moins visitée. Le Thalmor est venu prendre ses livres sur les Dwemers avec un mandat. Elle a obéi et elle s’en veut. Depuis, elle recopie la nuit ce qu’on lui prend le jour. Si l’acte II se passe à Haltevoie, le groupe vient la voir au scénario 4.",
+  "summary": "Celinne travaille depuis trente ans aux archives de Haltevoie. Le Thalmor est venu prendre ses livres sur les Dwemers avec un mandat. Elle a obéi et elle s’en veut. Depuis, elle recopie la nuit ce qu’on lui prend le jour. Si l’acte II se passe à Haltevoie, le groupe la rencontre au scénario 4.",
   "appearance": "Une Bretonne d’une cinquantaine d’années, droite et maigre, avec un chignon blanc et des lunettes au bout d’un cordon. On chauffe mal les archives, et elle garde son manteau à l’intérieur. Elle a l’air sévère jusqu’à ce qu’elle sourie.",
   "voix": "Elle parle lentement, comme à des élèves, et corrige les mots mal employés. Elle dit qu’elle a peur sur le même ton que le reste. « Un registre, pas un cahier. Pardonnez-moi, je sais que ce n’est pas le moment. »",
   "personality": [
@@ -20,24 +20,22 @@
     "Difficile à impressionner"
   ],
   "goals": [
-    "Elle veut garder sa place. Après elle, plus personne ne surveillera ce qui sort des rayons.",
-    "Elle évite de fâcher les courtisans dont dépendent les archives.",
-    "Elle cherche des gens capables d’arrêter le Thalmor, pour leur confier ses copies."
+    "Garder sa place. Après elle, plus personne ne surveillera ce qui sort des rayons.",
+    "Ne pas fâcher les courtisans dont dépendent les archives.",
+    "Trouver des gens capables d’arrêter le Thalmor, pour leur confier ses copies."
   ],
   "secrets": [
     "Elle garde chez elle des copies de documents que le Thalmor a fait disparaître.",
-    "Elle a l’autre moitié du bâtonnet d’os d’Ammar, arrivée avec sa première lettre. Elle n’a jamais vu cet homme. Si le groupe lui montre le morceau qui s’emboîte, elle lui fait confiance.",
-    "Si Ammar est prisonnier, elle a peur qu’il donne son nom et se fait passer pour absente. En réalité, il ne dira rien."
+    "Elle a l’autre moitié du bâtonnet d’os d’Ammar, un homme qu’elle n’a jamais vu. Un jour, ses lettres se sont arrêtées. Elle a peur qu’il ait donné son nom et se fait passer pour absente."
   ],
   "useInPlay": [
-    "À Haltevoie, elle est le contact du groupe et lui explique le dossier du scénario 1. S’il n’a que la copie de S’rifa, elle le croit quand même. Elle prévient qu’il lui manquera des preuves.",
-    "Elle demande à recopier le dossier. Si on le vole au groupe, il en restera donc un double, qu’elle joint à sa lettre au scénario 8, à la Cité impériale. Si l’Attention du Thalmor arrive à 6 au scénario 5, il trouve cette copie chez elle.",
-    "Au scénario 4, le Thalmor peut l’arrêter si les personnages donnent son nom. La libraire Nahla la remplace alors jusqu’au scénario 8.",
-    "Elle ne se bat pas. Pour la convaincre ou lui mentir, Discours DD 13."
+    "À Haltevoie, elle est le contact du groupe et lui explique le dossier. Pour gagner sa confiance, il faut un jet de Discours ou de Savoir DD 13, avec +2 si on lui montre le bâtonnet.",
+    "Elle propose de recopier le dossier. Au scénario 8, ce double vaudra l’original. Mais si l’Attention arrive à 6 au scénario 5, le Thalmor le trouve chez elle.",
+    "Si les personnages donnent son nom au Thalmor, elle risque la prison. La libraire Nahla prend alors sa place jusqu’au scénario 8."
   ],
   "hooks": [
     "Un courtisan a emprunté un livre rare et refuse de le rendre. Elle aimerait bien que le groupe s’en occupe.",
-    "À la fin du scénario 5, elle remet au groupe la traduction d’une notice dwemer, trois soirs de travail. Elle donne +2 à un seul test de Savoir dans la ruine de l’Airain creux."
+    "À la fin du scénario 5, elle donne au groupe une notice dwemer qu’elle a passé ses soirées à traduire. +2 à un seul jet de Savoir dans l’Airain creux."
   ],
   "connections": [
     {
@@ -48,7 +46,7 @@
     {
       "slug": "scribe-pellan-wyr",
       "relation": "sa supérieure",
-      "note": "Pellan est son assistant. Elle le trouve bavard, et elle le défend dès qu’on veut le renvoyer."
+      "note": "Pellan est son scribe. Elle le trouve bavard, et elle le défend dès qu’on veut le renvoyer."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",

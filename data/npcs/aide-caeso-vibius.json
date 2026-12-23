@@ -4,15 +4,15 @@
   "race": "Impérial",
   "faction": "Administration impériale",
   "roles": [
-    "Assistant de la légate",
+    "Secrétaire de la légate",
     "Gardien des audiences",
-    "Officier de liaison"
+    "Intendant du bastion"
   ],
   "firstAppearance": {
     "act": "III",
     "location": "Cité impériale, antichambre de la légate"
   },
-  "summary": "Pour voir la légate Serena Aquilios, il faut d’abord passer par le bureau de Caeso. Ce fils de notaire aime l’ordre, et il reste gentil avec les gens qu’il signale dans ses rapports. Il interroge le groupe au scénario 8. À la fin du scénario 9, Serena l’envoie vivre au bastion, alliance ou pas. Il y gère le chantier et parle en son nom.",
+  "summary": "Caeso est le secrétaire de la légate Serena Aquilios, et on ne la voit pas sans passer par son bureau. Il est gentil avec tout le monde, même avec les gens qu’il signale dans ses rapports. Il interroge le groupe au scénario 8. Après le scénario 9, il vit au bastion, gère le chantier et parle en son nom.",
   "appearance": "Un homme mince d’une quarantaine d’années, qu’on oublie facilement. Son uniforme gris est un peu usé aux coudes. Il a les yeux cernés et serre ses papiers contre lui.",
   "voix": "Il parle doucement, vouvoie tout le monde et s’excuse de poser des questions. « Je suis désolé, on va devoir reprendre depuis le début. Vous dites que c’était un mardi ? »",
   "personality": [
@@ -21,31 +21,31 @@
     "Méfiant par métier"
   ],
   "goals": [
-    "Au scénario 8, il veut garder secrets les plans du vaisseau jusqu’au vote du Conseil des Anciens.",
-    "Il protège la légate du scandale. Ses rivaux n’attendent que ça.",
-    "Dès le scénario 10, il veut un vaisseau prêt pour le soir où les deux lunes s’aligneront. Il tient la liste de ce qui manque."
+    "Au scénario 8, garder secrets les plans du vaisseau jusqu’au vote du Conseil des Anciens.",
+    "Protéger la légate du scandale. Ses rivaux n’attendent que ça.",
+    "À partir du scénario 10, avoir un vaisseau prêt pour le soir où les deux lunes s’aligneront."
   ],
   "secrets": [
-    "Il a l’ordre de faire surveiller le groupe, quel que soit l’accord conclu au scénario 8. Au bastion, c’est lui qui s’en charge. Il s’est attaché aux personnages et ça lui pèse.",
-    "Un collègue vend des renseignements au Thalmor, et Caeso n’en dort plus. Il a déjà tendu deux pièges pour rien. Le coupable est le greffier Tullus Adrio, avec qui il déjeune une fois par semaine.",
-    "Son bureau contient les dossiers des prisonniers de Fort Brisegrès. Celui des personnages dit « mort dans l’incendie » si la sergente Dalia les a déclarés morts, sinon « évadé ». La feuille d’arrestation de S’rifa est rangée à côté."
+    "Même si le groupe s’entend avec Serena, il a l’ordre de le surveiller. Il s’est attaché aux personnages et ça lui pèse.",
+    "Il sait que quelqu’un au palais vend des renseignements au Thalmor, et il n’en dort plus. C’est le greffier Tullus Adrio. Ils déjeunent ensemble une fois par semaine, et Caeso ne se doute de rien.",
+    "Il garde dans son bureau le dossier de Fort Brisegrès et la feuille d’arrestation de S’rifa."
   ],
   "useInPlay": [
-    "Au scénario 8, il interroge les personnages un par un et compare leurs réponses. Prenez les joueurs à part, la tension monte toute seule.",
-    "Pendant ce scénario, S’rifa peut demander au groupe de faire disparaître sa feuille d’arrestation. Elle se vole dans le bureau (Vol à la tire DD 13). Caeso la donne aussi de lui-même à ceux qui lui ont parlé franchement.",
-    "Au scénario 10, si Serena n’est pas venue au conseil du bastion, il lit sa lettre et défend son avis. Si elle est l’alliée du groupe, il réclame les rapports en retard.",
-    "Au scénario 11, il fait fermer les portes du chantier quand les joueurs découvrent le saboteur, Lucan Meroval."
+    "Au scénario 8, il interroge les personnages un par un et compare leurs réponses. Prenez vraiment les joueurs à part.",
+    "S’rifa peut demander au groupe de faire disparaître sa feuille d’arrestation. On la vole avec un jet de Vol à la tire DD 13. Si les personnages ont été francs avec Caeso, il la donne quand on la lui demande.",
+    "Au conseil du scénario 10, si Serena est absente, il lit sa lettre et parle à sa place.",
+    "Au scénario 11, on découvre que Lucan Meroval sabote le navire. Caeso l’avait embauché lui-même, dans les règles, et il est livide."
   ],
   "hooks": [
-    "Si les personnages ont dit la vérité pendant l’interrogatoire, il vient leur confier ses soupçons. Il a besoin d’aide pour trouver le traître.",
-    "S’ils se moquent de l’Empire en public, il se vexe et leur applique chaque règlement à la lettre.",
-    "Au scénario 15, si le groupe avait promis un rapport par semaine à Serena, il arrive avec le compte exact de ceux qui manquent."
+    "Si les personnages lui ont dit la vérité, il leur parle du traître et leur demande de l’aide.",
+    "S’ils se moquent de l’Empire devant lui, il se vexe et leur applique chaque règlement à la lettre.",
+    "Au scénario 15, si le groupe avait promis un rapport par semaine à Serena, il apporte le compte exact de ceux qui manquent."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
       "relation": "au service de",
-      "note": "Il travaille pour elle depuis onze ans et transforme ses ordres en lettres que les gens acceptent de lire."
+      "note": "Il travaille pour elle depuis onze ans. Elle donne des ordres secs, et il en fait des lettres polies."
     },
     {
       "slug": "agent-vaelor",
@@ -55,17 +55,17 @@
     {
       "slug": "councilor-vicentius-daro",
       "relation": "consulté par lui",
-      "note": "Ce rival de la légate vient souvent demander de quelle humeur elle est. Caeso note chaque question."
+      "note": "Ce rival de la légate vient souvent lui demander de quelle humeur elle est. Caeso note chaque question."
     },
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "l’a embauché",
-      "note": "Il l’a engagé pour contrôler les pièces du chantier, après avoir écrit à ses anciens patrons. Lucan avait répondu lui-même aux lettres."
+      "note": "Il l’a engagé pour contrôler les pièces du chantier, après avoir écrit à ses anciens patrons. Lucan ouvrait son courrier et a répondu à leur place."
     },
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "lui envoie des ordres",
-      "note": "À la fin du scénario 10, il lui écrit d’ouvrir le dépôt de Vilverin au groupe. Il ignore que Hestor a reçu ensuite une fausse lettre qui dit le contraire."
+      "note": "À la fin du scénario 10, il lui écrit d’ouvrir le dépôt de Vilverin au groupe. Il ignore que Hestor a reçu aussi une fausse lettre qui dit le contraire."
     }
   ],
   "tags": [

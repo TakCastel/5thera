@@ -20,33 +20,32 @@
     "Fidèle à sa parole, à la lettre"
   ],
   "goals": [
-    "Reprendre le dossier. Il montre que le Thalmor achète des pièces dwemers pour construire en secret quelque chose d’énorme.",
+    "Reprendre le dossier. Il montre que le Thalmor construit en secret quelque chose d’énorme.",
     "Capturer Ammar vivant et savoir à qui il a parlé.",
-    "Tuer les témoins, pour que personne n’accuse son pays d’avoir attaqué un fort de l’Empire. Ce serait la guerre.",
-    "À partir du scénario 11, rester en vie et retrouver sa place. Ses deux sœurs dépendent d’elle."
+    "Faire taire les témoins. Si l’on apprend que son pays a attaqué un fort de l’Empire, c’est la guerre.",
+    "À partir du scénario 11, rester en vie et retrouver son rang. Ses deux sœurs dépendent d’elle."
   ],
   "secrets": [
     "Son attaque viole le Traité de l’Or Blanc, qui maintient la paix. Si l’affaire éclate, ses chefs diront qu’elle a agi sans ordre.",
-    "L’archimage Vaelion Sul comptera lui-même les trois feuilles. Si elle a récupéré l’étui, elle a vu que le cachet avait été recollé et que quelqu’un avait lu les papiers.",
-    "Elle vient d’une famille modeste. Ses deux sœurs vivent à Alinor grâce à sa solde, et personne ne les protégera si elle perd son rang.",
-    "Vaelion veut créer un nouveau monde. Elle n’a jamais osé lui demander si elle et ses sœurs y existeraient encore."
+    "Si elle a récupéré l’étui, elle a vu que le cachet avait été recollé. Elle se doute qu’il existe une copie.",
+    "Elle vient d’une famille modeste. Ses deux sœurs vivent à Alinor grâce à sa solde.",
+    "L’archimage Vaelion Sul veut créer un nouveau monde. Elle n’a jamais osé lui demander si elle et ses sœurs y existeraient encore."
   ],
   "useInPlay": [
     "Au scénario 1, elle est trop forte pour le groupe, qui doit lui échapper. Elle rend Ammar contre le dossier et tient parole tant qu’on est dans le fort. Dehors, elle lance la poursuite.",
-    "Au scénario 2, le groupe caché l’entend donner ses ordres. Elle veut les évadés vivants, pour savoir ce qu’ils ont lu. Elle doit rappeler ses soldats avant l’aube, sinon les Rougegardes de Lenclume les tueront.",
-    "Punie, elle réapparaît au scénario 11 au fond du Marais noir, un masque de cuivre sur le visage. Elle emporte des plaques de verre pour le navire volant de Vaelion et propose de partager sans se battre. Décrivez la voix calme et les gants qu’on ajuste, les joueurs la reconnaîtront.",
-    "Au scénario 14, libre et vivante, elle remplace l’un des gardes de Vaelion Sul sur la lune. Si on lui demande quelle place il lui réserve dans son nouveau monde, un test de Discours DD 15 la fait douter. Elle quitte la salle sans se battre."
+    "Au scénario 2, elle veut les évadés vivants, pour savoir ce qu’ils ont lu. Elle doit être repartie avant l’aube, sinon les Rougegardes de Lenclume tueront ses soldats.",
+    "Punie, elle réapparaît au scénario 11 au fond du Marais noir, un masque de cuivre sur le visage. Elle propose de partager les plaques de verre sans se battre. Décrivez la voix calme et les gants qu’on ajuste, les joueurs la reconnaîtront.",
+    "Au scénario 14, si elle est libre, elle garde Vaelion sur la lune. Quand un joueur demande devant elle si elle existera encore dans le nouveau monde, un jet de Discours DD 15 la décide à partir sans se battre."
   ],
   "hooks": [
-    "L’avis de recherche du scénario 3 porte le cachet du dossier, trois plumes autour d’un œil. Elle n’avait que celui-là sur elle.",
     "Capturée au scénario 11, elle finit dans les prisons de la légate Serena. Un garde ordinaire prend sa place au scénario 14.",
-    "Si elle a quitté la salle au scénario 14, elle attend dans l’observatoire et demande une place à bord. Ramenée, elle revient à l’épilogue avec ses deux sœurs, prête à témoigner sur Brisegrès. Elle demande qu’on l’accompagne au tribunal."
+    "Si elle a quitté la salle au scénario 14, elle attend dans l’observatoire et demande une place à bord. Ramenée, elle revient à l’épilogue avec ses deux sœurs. Elle veut témoigner sur Brisegrès et demande au groupe de l’accompagner au tribunal."
   ],
   "connections": [
     {
       "slug": "ammar-al-rihad",
       "relation": "cible",
-      "note": "Il a volé le dossier. Elle le veut vivant, une fois les papiers retrouvés."
+      "note": "Il a volé le dossier. Elle le veut vivant, pour savoir à qui il a parlé."
     },
     {
       "slug": "operative-elyndor",
@@ -56,7 +55,7 @@
     {
       "slug": "archmage-vaelion-sul",
       "relation": "au service de",
-      "note": "Il lui donne ses ordres et elle lui doit sa carrière."
+      "note": "Il lui donne ses ordres. Elle lui doit sa carrière."
     },
     {
       "slug": "captain-rorik-varo",
@@ -71,7 +70,7 @@
     {
       "slug": "inquisitor-syllandil",
       "relation": "même hiérarchie",
-      "note": "Lui aussi sert Vaelion Sul. Il a couvert de remarques son rapport sur Brisegrès. Elle en garde une copie, au cas où elle devrait se défendre."
+      "note": "Lui aussi sert Vaelion Sul. Il a couvert de remarques son rapport sur Brisegrès, et elle en garde une copie, au cas où elle devrait se défendre."
     },
     {
       "slug": "sergeant-dalia-cassia",

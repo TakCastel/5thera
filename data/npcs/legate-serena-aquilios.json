@@ -5,46 +5,43 @@
   "faction": "Légion impériale",
   "roles": [
     "Légate",
-    "Commanditaire",
-    "Responsable de la sécurité"
+    "Commanditaire"
   ],
   "firstAppearance": {
     "act": "III",
     "location": "Cité impériale, salle des Sceaux"
   },
-  "summary": "Serena est légate, autrement dit générale, et commande une partie des troupes de Cyrodiil. À vingt ans, elle a vu les Hauts-Elfes prendre une ville imprenable, et elle prépare la guerre suivante. Le groupe la rencontre au scénario 8. Elle ignore ce que le Thalmor cherche sur la lune, et elle veut y être avant lui.",
-  "appearance": "Grande, large d’épaules, la cinquantaine, une vieille entaille au menton. Même au palais, elle garde sa cuirasse sous un manteau rouge tout simple. On dirait qu’elle va repartir dans la minute.",
-  "voix": "Directe, peu de mots. Si on lui demande pourquoi, elle explique. « Asseyez-vous si vous voulez, moi j’ai passé la journée à cheval. Bon, racontez-moi ça depuis le début. »",
+  "summary": "Serena est légate, un grade de général, et commande une partie des troupes de Cyrodiil. Petite, elle a entendu cent fois son père raconter comment les Hauts-Elfes ont pris une ville imprenable. Elle est sûre qu’ils vont recommencer. Le groupe la rencontre au scénario 8. Elle ne sait pas ce que le Thalmor cherche sur la lune, mais elle veut y être avant lui.",
+  "appearance": "Grande, large d’épaules, la cinquantaine, les cheveux gris coupés court et une vieille entaille au menton. Même au palais, elle garde sa cuirasse sous un manteau rouge tout simple. On dirait toujours qu’elle va repartir dans la minute.",
+  "voix": "Directe, avec peu de mots. Elle s’explique volontiers quand on lui pose la question. « Asseyez-vous si vous voulez, moi j’ai passé la journée à cheval. Bon, racontez-moi ça depuis le début. »",
   "personality": [
     "Pragmatique",
     "Disciplinée",
     "Loyale à l’Empire avant ses chefs"
   ],
   "goals": [
-    "Empêcher les Hauts-Elfes de prendre une avance irrattrapable.",
-    "Garder les découvertes dwemers dans le pays, sous le contrôle de l’armée.",
-    "Faire détruire la machine de la lune une fois qu’elle aura arrêté le Numidium. Elle ne la confierait à personne, même à l’Empire."
+    "Rattraper les Hauts-Elfes avant qu’ils aient trop d’avance.",
+    "Garder les découvertes dwemers dans le pays, entre les mains de l’armée.",
+    "Faire détruire la machine de la lune dès qu’elle aura arrêté le Numidium. Elle ne la confierait à personne, même pas à l’Empire."
   ],
   "secrets": [
-    "Au scénario 8, elle a l’ordre de saisir les trouvailles du groupe s’il refuse de s’entendre avec l’Empire. Elle gagne du temps en racontant que le courrier a du retard.",
-    "Le Conseil des Anciens connaissait le dossier d’Ammar al-Rihad et ne lui a rien dit. La lettre du conseiller Daro, trouvée chez le capitaine Varo, le lui apprend et donne +2 pour la convaincre.",
-    "Elle a retiré des éclaireurs de la frontière pour surveiller les routes du groupe. Elle a peur que l’ennemi attaque là où ils manquent."
+    "Si le groupe refuse de s’entendre avec l’Empire, elle a l’ordre de saisir ses trouvailles. Elle gagne du temps en racontant que le courrier a du retard.",
+    "Pour surveiller les routes du groupe, elle a retiré des éclaireurs de la frontière. Elle a peur que l’ennemi attaque à cet endroit."
   ],
   "useInPlay": [
-    "Au scénario 8, elle offre des laissez-passer, une escorte et un fort au pied des monts Jerall pour construire le vaisseau. Elle veut un rapport par semaine, remis à son assistant Caeso. Si une copie des plans ou du journal part à l’étranger, elle rompt l’accord.",
-    "Au scénario 9, elle arrive à Anvil le soir, après la bataille, et le groupe lui raconte tout. Elle lui laisse la pierre, à condition que Caeso aille vivre au bastion.",
-    "Au scénario 10, alliée, elle vient au conseil du bastion. Sinon, Caeso lit sa lettre. Elle veut attaquer le chantier d’Alinor.",
-    "Au scénario 11, elle donne l’ordre de départ du navire, même à un groupe qui avait refusé son aide."
+    "Au scénario 8, elle reçoit debout, entre deux chevaux. Elle offre un vieux fort et veut un rapport par semaine.",
+    "La lettre du conseiller Daro la met en colère contre lui, jamais contre le groupe.",
+    "Elle suit l’affaire jusqu’au départ du navire, au scénario 11. Si elle ne peut pas venir, Caeso parle pour elle."
   ],
   "hooks": [
-    "Elle peut désobéir une fois à ses chefs pour aider les personnages, au risque de sa carrière.",
-    "Au scénario 9, elle a un ordre d’arrestation en poche si le groupe a refusé les cinq commanditaires du scénario 8, ou donné une copie du journal à Vedran Relas sans son accord. Elle le range quand elle comprend ce que l’ennemi prépare."
+    "Elle peut désobéir une fois à ses chefs pour aider les personnages. Elle risque sa carrière.",
+    "Si le groupe a refusé tous les alliés du scénario 8, ou donné le journal dwemer à Vedran dans son dos, elle arrive au scénario 9 avec un ordre d’arrestation. Elle le range en comprenant ce que l’ennemi prépare."
   ],
   "connections": [
     {
       "slug": "aide-caeso-vibius",
       "relation": "emploie",
-      "note": "Son assistant depuis onze ans. Elle se repose entièrement sur lui et oublie parfois de le remercier."
+      "note": "Son secrétaire depuis onze ans. Elle se repose entièrement sur lui et oublie parfois de le remercier."
     },
     {
       "slug": "captain-olvar-reet",
@@ -54,7 +51,7 @@
     {
       "slug": "councilor-vicentius-daro",
       "relation": "rival au Conseil",
-      "note": "Il siège au Conseil des Anciens. Il veut cacher ce qu’elle voudrait utiliser, et il gagne la plupart des votes."
+      "note": "Il siège au Conseil des Anciens. Elle veut se servir de ce qu’il veut cacher, et il gagne la plupart des votes."
     },
     {
       "slug": "redoran-envoy-vedran-relas",

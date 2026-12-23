@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Puits-Maigre, l’auberge du Seau percé"
   },
-  "summary": "Mara-Lys tient le Seau percé, la seule auberge de Puits-Maigre, où le groupe se réfugie au scénario 3. Elle est venue de Hauteroche avec un mari caravanier, mort de fièvre la deuxième année. Elle nourrit tous ceux qui ont faim. Mais cacher des fugitifs lui fait peur pour son fils, Joss.",
+  "summary": "Mara-Lys tient le Seau percé, la seule auberge de Puits-Maigre, où le groupe se réfugie au scénario 3. Elle est venue de Hauteroche avec son mari caravanier. Il est mort de fièvre deux ans plus tard. Elle nourrit tous ceux qui ont faim. Mais quand elle cache des fugitifs, elle a peur pour son fils, Joss.",
   "appearance": "Une Bretonne solide, la quarantaine, les joues rougies par le four et le tablier taché de vin et de cendre. Elle vous regarde bien en face, les poings sur les hanches.",
   "voix": "Elle parle fort en faisant autre chose, et mélange tout. « Vous avez mangé ? Bon. Et ces hommes, ils sont combien ? Joss, la porte ! »",
   "personality": [
@@ -25,43 +25,43 @@
     "Protéger Joss et ses voisins avant les gens de passage."
   ],
   "secrets": [
-    "Dans la salle du fond, une trappe descend à la cave, et la cave ressort derrière le corral. On peut quitter le village sans passer par la rue. Keld, le guetteur, le sait, et deux ou trois vieux clients aussi.",
-    "Des agents du Thalmor déguisés en voyageurs ont déjà dormi chez elle. Elle a deviné, elle a pris leur argent et n’a rien dit. Elle en a honte."
+    "Dans la salle du fond, une trappe descend à la cave, et un passage ressort derrière l’enclos des bêtes. Keld, le guetteur, est au courant, et deux ou trois vieux habitués aussi.",
+    "Des espions du Thalmor déguisés en voyageurs ont déjà dormi chez elle. Elle a deviné, elle a pris leur argent et n’a rien dit. Elle en a honte."
   ],
   "useInPlay": [
-    "Un test de Discours DD 10 la convainc. Elle installe le groupe dans la salle du fond et lui montre la trappe. On pourra fuir par là quand les soldats du Thalmor arriveront, déguisés en marchands.",
-    "Si le groupe a sauvé le jeune soldat Quintus au scénario 1, un muletier l’a déjà raconté à l’auberge. Elle pense à son fils et ouvre la salle du fond sans test.",
-    "Si le test échoue, elle les nourrit quand même. Elle envoie Joss prévenir Keld, qui les surveillera."
+    "Elle nourrit les gens d’abord et pose ses questions ensuite. Elle veut surtout savoir qui les poursuit.",
+    "Elle ment très mal. Devant les faux marchands, elle parle un peu trop fort.",
+    "Faites entrer Joss au mauvais moment. Il dit tout ce qu’il voit."
   ],
   "hooks": [
-    "Un client trop aimable pose des questions sur ses habitués. Elle le prend pour un espion et demande aux personnages de l’éloigner sans bagarre.",
-    "Au scénario 15, Joss peut apporter une lettre de Puits-Maigre. Le Thalmor est revenu une fois, l’hiver suivant, et les villageois l’ont repoussé."
+    "Un voyageur trop aimable pose des questions sur ses habitués. Elle le prend pour un espion et demande aux personnages de l’éloigner sans bagarre.",
+    "Au scénario 15, Joss peut apporter une lettre de Puits-Maigre."
   ],
   "connections": [
     {
       "slug": "sister-anara",
       "relation": "amie",
-      "note": "Son amie. Dès qu’un client est blessé, elle envoie chercher la guérisseuse."
+      "note": "Dès qu’un voyageur est blessé, elle envoie chercher la guérisseuse."
     },
     {
       "slug": "hadring",
       "relation": "voisin",
-      "note": "Le forgeron répare ce qui casse à l’auberge, elle lui garde une assiette."
+      "note": "Le forgeron répare ce qui casse à l’auberge et elle lui garde une assiette."
     },
     {
       "slug": "watchman-keld-orrin",
       "relation": "complice",
-      "note": "Quand un client lui paraît louche, elle envoie Joss prévenir le guetteur."
+      "note": "Quand un voyageur lui paraît louche, elle envoie Joss prévenir le guetteur."
     },
     {
       "slug": "caravan-master-razzir",
-      "relation": "cliente et logeuse",
+      "relation": "le loge",
       "note": "Elle lui garde une chambre au calme et il lui rapporte des nouvelles de la côte."
     },
     {
       "slug": "srifa",
       "relation": "connaissance",
-      "note": "Elle aime bien cette contrebandière. Elle recompte quand même les cuillères après son passage."
+      "note": "Elle aime bien cette contrebandière, mais elle recompte les cuillères après son passage."
     },
     {
       "slug": "riven-sloane",

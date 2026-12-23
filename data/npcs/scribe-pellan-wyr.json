@@ -5,13 +5,13 @@
   "faction": "Archives de Haltevoie",
   "roles": [
     "Scribe",
-    "Assistant de l’archiviste"
+    "Aide de l’archiviste"
   ],
   "firstAppearance": {
     "act": "II",
     "location": "Haltevoie (archives)"
   },
-  "summary": "Pellan classe les archives de Haltevoie depuis ses dix-sept ans, et il en est fier. Un matin, il a trouvé neuf rayons marqués « réservé », interdiction d’y toucher. Il a protesté, on lui a conseillé de rentrer chez lui, et il est rentré. Il a quand même noté la date, les tampons et les titres. Le groupe le croise au scénario 4, à Haltevoie, en cherchant l’archiviste Celinne Fairmont.",
+  "summary": "Pellan range les archives de Haltevoie depuis ses dix-sept ans, et il en est fier. Un matin, il a trouvé neuf rayons marqués « réservé », avec interdiction d’y toucher. Il a protesté. On lui a conseillé de rentrer chez lui, et il est rentré, mais il avait déjà noté la date et les titres. Le groupe le croise au scénario 4, en cherchant l’archiviste Celinne Fairmont.",
   "appearance": "Un long Breton voûté d’une trentaine d’années, le nez pointu, les cheveux trop longs. Sa tunique brune est tachée d’encre aux poignets et une sacoche de rouleaux lui bat la hanche. Quand il est nerveux, il tapote la table. Il est souvent nerveux.",
   "voix": "Il se plaint beaucoup, avec une grande précision. « Neuf rayons ! Et pas dans l’ordre, en plus. Ils ont mélangé la mécanique avec l’astronomie. » Avant de dire un nom, il baisse la voix et regarde derrière lui.",
   "personality": [
@@ -24,27 +24,28 @@
     "Comprendre ce qu’on fait à ses archives."
   ],
   "secrets": [
-    "Il a vu l’ordre de réserver les rayons. Il portait un cachet, trois plumes autour d’un œil, le même que sur le dossier du groupe. C’est celui du Thalmor.",
-    "Il a la liste exacte des ouvrages. Tous parlent de mécanique dwemer ou des lunes. C’est le premier signe que le Thalmor regarde aussi vers le ciel."
+    "Il a vu l’ordre de réserver les rayons. Il portait trois plumes autour d’un œil, le cachet du Thalmor.",
+    "Il a la liste exacte des livres. Ils parlent tous de machines dwemers ou des lunes."
   ],
   "useInPlay": [
-    "Avec lui, les joueurs découvrent que le Thalmor a fouillé les archives avant eux. Si l’acte II se passe à Sentinelle, il n’apparaît pas.",
-    "Il a surtout besoin qu’on l’écoute. Discours DD 10, et il raconte tout."
+    "Il a surtout besoin qu’on l’écoute. Discours DD 10, et il raconte tout.",
+    "Son histoire de lunes doit étonner les joueurs. Ne l’expliquez pas encore.",
+    "Si l’acte II se passe à Sentinelle, il n’apparaît pas."
   ],
   "hooks": [
-    "Promettez de le protéger et il donne une copie de l’ordre qui réservait les neuf rayons.",
-    "Une seule fois, il peut mal classer un document sur les personnages. L’Attention, la jauge de ce que le Thalmor sait d’eux, baisse de 1."
+    "Si on promet de le protéger, il donne une copie de l’ordre.",
+    "Une seule fois, il peut mal ranger un papier sur les personnages. L’Attention, le compteur de ce que le Thalmor sait d’eux, baisse de 1."
   ],
   "connections": [
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "travaille pour elle",
-      "note": "Sa supérieure. Il s’inquiète de la voir rentrer si tard."
+      "note": "Il s’inquiète de la voir rentrer si tard."
     },
     {
       "slug": "agent-vaelor",
       "relation": "l’a vu passer",
-      "note": "Il a croisé cet agent du Thalmor la nuit où l’on a réservé les rayons. Il s’est caché."
+      "note": "Il a croisé cet espion du Thalmor la nuit où l’on a réservé les rayons. Il s’est caché."
     }
   ],
   "scenarios": [

@@ -11,7 +11,7 @@
     "act": "III",
     "location": "La cale sèche du bastion"
   },
-  "summary": "Lucan contrôle les pièces et signe les bons sur le chantier du vaisseau, au scénario 11. Tout le monde l’aime bien. Il sabote le navire pour le Thalmor, une plaque décalée par-ci, un signe magique à l’envers par-là. À onze ans, il a vu l’armée des Hauts-Elfes piller la Cité impériale. Il en a gardé une idée fixe : quand l’Empire résiste, ce sont les pauvres qui paient. Il aime bien les gens qui vont mourir à bord, et il dort mal.",
+  "summary": "Lucan contrôle les pièces et signe les bons sur le chantier du vaisseau, au scénario 11. Tout le monde l’aime bien. En cachette, il abîme le navire pour le Thalmor. Ses parents ont vu l’armée des Hauts-Elfes brûler la Cité impériale, et il a grandi avec ce récit. Il en a gardé une idée fixe : quand l’Empire résiste, ce sont les pauvres qui paient. Il aime bien les gens qui vont mourir à bord, et il dort mal.",
   "appearance": "La quarantaine, un visage rond et avenant, rasé de près. Sa chemise claire reste propre au milieu des ouvriers couverts d’huile, et tout le monde en plaisante. Il signe de la main droite quand on le regarde. Pour attraper un outil ou tracer un signe magique, il se sert de la gauche.",
   "personality": [
     "Serviable",
@@ -19,41 +19,38 @@
     "Convaincu d’avoir raison"
   ],
   "goals": [
-    "Que le vaisseau décolle bien et se perde dans le Vide, entre Nirn et les lunes. Il croit que le Numidium, le colosse du Thalmor, le suivra et laissera Tamriel tranquille.",
-    "Reprendre ensuite un petit poste tranquille dans l’administration."
+    "Que le navire décolle bien et se perde dans le Vide, entre Nirn et les lunes. Il croit que le Numidium, le colosse du Thalmor, le suivra et laissera Tamriel tranquille.",
+    "Retrouver ensuite un petit poste tranquille dans un bureau de l’Empire."
   ],
   "secrets": [
-    "Il désobéit à son chef Vaelor, qui voulait un navire incapable de repartir de la lune. L’archimage Vaelion Sul a besoin du fragment d’éthérium qui voyage à bord. Lucan espère que rien n’arrivera jamais là-haut.",
-    "Il vient de découvrir où se trouve le bastion et va prévenir Vaelor. Il lit le courrier du chantier et connaît le voyage à Vilverin. Du Marais noir, dont on ne parle qu’au groupe, il ne sait rien.",
-    "Au scénario 8, il achetait la liste des visiteurs du palais au greffier Tullus Adrio, et lui rendait les feuilles avec les fautes corrigées. Il a gardé cette manie.",
-    "De temps en temps, il glisse exprès une petite erreur dans le travail. Il regarde qui la remarque.",
-    "Ses papiers parlent de l’Oiseau du soleil, le vaisseau de Vaelion Sul, qui doit quitter Alinor pour la lune."
+    "Il désobéit à Vaelor, son chef, qui veut un navire capable d’arriver sur la lune mais pas d’en revenir.",
+    "Il lit le courrier du chantier et prévient Vaelor. Il ne sait rien du Marais noir, dont on ne parle qu’au groupe.",
+    "Au scénario 8, il achetait des noms au greffier Tullus et lui rendait ses feuilles avec les fautes corrigées. Il corrige maintenant les étiquettes du chantier."
   ],
   "useInPlay": [
-    "Dès la première visite du chantier, faites-en un homme aimable et utile. Vos joueurs doivent l’apprécier. À un moment, il attrape un objet de la main gauche. N’insistez pas.",
-    "À chaque retour au chantier, les joueurs peuvent trouver un indice laissé par un gaucher. Il y en a trois, et deux suffisent pour comprendre qu’on cherche un gaucher.",
-    "Il n’a jamais pu approcher du fragment d’éthérium. Le coffret de plomb suit le groupe ou reste chez la magistère Calara."
+    "Faites-en un homme aimable et utile. Il apporte des draps propres, il connaît le prénom de tout le monde. Vos joueurs doivent l’apprécier.",
+    "Il est gaucher et il le cache. Montrez-le une fois en train d’attraper un outil de la main gauche, puis passez à autre chose.",
+    "Démasqué, il ne nie rien et s’excuse. Il croit sincèrement sauver des villes. Il se trompe, et Vaelor le savait."
   ],
   "hooks": [
-    "S’il est pris, il montre ce qu’il a abîmé et le groupe répare une avarie. On apprend aussi que Vaelion Sul part pour Masser, la lune où vont les personnages.",
-    "Si personne ne le démasque, l’artificier Helvion comprend tout pendant le décollage, au scénario 12. Il est trop tard pour réparer.",
-    "Libre au scénario 15, il est devenu un fonctionnaire apprécié de tous."
+    "Pris vivant, il montre ce qu’il a abîmé. Ses papiers parlent de l’Oiseau du soleil, le navire de l’archimage Vaelion Sul, qui part lui aussi pour la lune.",
+    "S’il s’échappe, les personnages le retrouvent au scénario 15 sous un autre nom, derrière un guichet."
   ],
   "connections": [
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "l’a berné",
-      "note": "Lucan a lu la lettre où Caeso demandait à Hestor d’ouvrir son dépôt, et il a prévenu Vaelor. Il est ensuite allé à Vilverin, quelques jours avant le groupe, examiner la bride du vaisseau."
+      "note": "Lucan est allé à Vilverin sous un faux nom, quelques jours avant le groupe, pour regarder la bride du navire."
     },
     {
       "slug": "aide-caeso-vibius",
-      "relation": "recruté puis arrêté par lui",
-      "note": "Caeso a vérifié ses références avant de l’engager. Lucan a répondu lui-même aux lettres."
+      "relation": "embauché par lui",
+      "note": "Caeso a écrit pour vérifier ses références. Lucan recevait le courrier et il a répondu lui-même."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "informateur",
-      "note": "Son chef lui envoie l’argent, les faux papiers et les consignes. Ils se sont vus une seule fois."
+      "relation": "travaille pour lui",
+      "note": "Son chef lui envoie l’argent, les faux papiers et les ordres. Ils se sont vus une seule fois."
     },
     {
       "slug": "master-artificer-helvion-sarn",
@@ -74,7 +71,7 @@
     "degats": "1d6",
     "note": "Il évite le combat. S’il y est forcé, il se bat au milieu des tuyaux qui alimentent le vaisseau, où un sort raté blesse tout le monde."
   },
-  "voix": "Aimable, un peu administratif. Il s’excuse avant de vous contredire. « Pardon, je crois qu’il manque une ligne sur ce bon. Ce n’est rien, je m’en occupe. » Une fois démasqué, il garde exactement le même ton.",
+  "voix": "Aimable, un peu guindé. Il s’excuse avant de vous contredire. « Pardon, je crois qu’il manque une ligne sur ce bon. Ce n’est rien, je m’en occupe. » Une fois démasqué, il garde exactement le même ton.",
   "scenarios": [
     "act-iii/dawn-of-cyrodiil",
     "act-iv/resolution-activation-or-failure"

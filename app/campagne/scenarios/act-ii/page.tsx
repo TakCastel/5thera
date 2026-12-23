@@ -40,7 +40,7 @@ export default function Page() {
 
       <BookSection title="Des fugitifs sur la grande route">
         <p>
-          Dix jours ont passé depuis Puits-Maigre. Les personnages sont libres, presque sans argent, et leur tête est mise à prix. Après la nuit de fuite, l’histoire ralentit. On pousse des portes d’auberge et on fait parler des gens. Puis on monte dans la montagne.
+          Dix jours ont passé depuis Puits-Maigre. Les personnages sont libres, presque sans argent, et leur tête est mise à prix. Après la nuit de fuite, l’histoire ralentit. On pousse des portes d’auberge, on fait parler les gens, et on finit par monter dans la montagne.
         </p>
         <ALire>
           <p>
@@ -58,30 +58,39 @@ export default function Page() {
         </p>
         <BookHeading>Les archives de Haltevoie</BookHeading>
         <p>
-          Haltevoie, en Hauteroche, appartient à l’Empire. Un traité de paix, le Traité de l’Or Blanc, laisse les agents du Thalmor enquêter chez lui. Ils se promènent en plein jour avec un mandat, et la garde doit les aider. L’archiviste <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> a remarqué qu’ils lui prenaient tous ses livres sur les Dwemers. Ici, la montagne est humide et noyée de brouillard.
+          Haltevoie, en Hauteroche, appartient à l’Empire. Depuis la paix, le Traité de l’Or Blanc autorise le Thalmor à enquêter dans l’Empire. Ses hommes se promènent en plein jour avec un mandat, et la garde doit les aider. L’archiviste <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> a remarqué qu’ils lui prenaient tous ses livres sur les Dwemers. Ici, la montagne est humide et noyée de brouillard.
         </p>
         <BookHeading>Les quais de Sentinelle</BookHeading>
         <p>
-          Sentinelle est un grand port de Lenclume, interdit au Thalmor. Ses agents s’y font passer pour des savants ou des acheteurs d’antiquités. Le courtier <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> a vu passer sur son quai des pièces dwemers déclarées comme des chaudrons. Ici, la montagne est sèche et battue par le vent.
+          Sentinelle est un grand port de Lenclume, interdit au Thalmor. Ses espions s’y font passer pour des savants ou des acheteurs d’antiquités. Le courtier <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> a vu passer sur son quai des pièces dwemers déclarées comme des chaudrons. Ici, la montagne est sèche et battue par le vent.
         </p>
       </BookSection>
 
       <BookSection title="De la ville à la ruine">
         <TitreScenario id="act-ii/city-of-paper-and-quiet-knives" />
         <p>
-          Le groupe retrouve son contact, qui se cache des espions, et il apprend en lisant la carte que quelqu’un construit une machine énorme près d’Alinor, la capitale des Hauts-Elfes. Le lendemain soir, il écoute une réunion secrète du Thalmor : une expédition va partir pour l’Airain creux, où trois bergers engagés comme guides ont disparu depuis une semaine.
+          Le contact du groupe se cache des espions. Une fois retrouvé, il lit les papiers et comprend que quelqu’un construit une machine énorme près d’Alinor, la capitale des Hauts-Elfes.
+        </p>
+        <p>
+          Le lendemain soir, les personnages écoutent une réunion secrète du Thalmor. Une expédition va partir pour l’Airain creux. Trois bergers sont allés repérer l’entrée il y a une semaine et ne donnent plus de nouvelles.
         </p>
         <TitreScenario id="act-ii/quiet-work-and-sharp-teeth" />
         <p>
-          Le chemin de la ruine part d’une vieille borne, la numéro sept, et plus personne ne sait où elle est. Un hameau pillé, une auberge de voleurs et une caravane bloquée cachent chacun un indice, mais chaque affaire prend un jour ou deux, et <Pnj slug="riven-sloane">Riven Sloane</Pnj> vient réclamer sa faveur la veille du départ.
+          Le chemin de la ruine part d’une vieille borne, la numéro sept, et plus personne ne sait où elle est. Un hameau se fait piller, un voleur sévit dans une auberge, une caravane est bloquée sous un col. Chacune de ces affaires mène à la borne et prend un jour ou deux.
+        </p>
+        <p>
+          La veille du départ, si le groupe doit une faveur au faussaire <Pnj slug="riven-sloane">Riven Sloane</Pnj>, il vient la réclamer.
         </p>
         <TitreScenario id="act-ii/the-hollow-brass" />
         <p>
-          Les machines de la ruine marchent encore et obéissent aux sons, alors le groupe écoute et comprend, ou bien il force le passage et réveille les automates. Au fond, près d’une coque de navire inachevée, il trouve une tablette gravée, un journal et un petit cristal bleu qu’on peut prendre vite ou prendre proprement.
+          Les machines de la ruine marchent encore. Si le groupe prend le temps de les comprendre, il passe sans danger. S’il force, le bruit réveille les automates.
+        </p>
+        <p>
+          Au fond, près d’une coque de navire inachevée, il trouve une tablette gravée, un journal et un petit cristal bleu. On peut éteindre la ruine avant de prendre le cristal, ou l’arracher et courir.
         </p>
         <TitreScenario id="act-ii/courtesy-of-steel" />
         <p>
-          Le capitaine mercenaire <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> attend le groupe au pied de la falaise et réclame la tablette et le cristal. On peut se battre, négocier ou dévaler les éboulis, et Cassian reviendra au scénario 9 en ami ou en ennemi, selon la façon dont on l’a traité.
+          Le capitaine mercenaire <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> attend le groupe au pied de la falaise et réclame la tablette et le cristal. On peut se battre, négocier ou dévaler les éboulis. Selon la façon dont on l’a traité, Cassian reviendra au scénario 9 en ami ou en ennemi.
         </p>
       </BookSection>
 
@@ -91,21 +100,24 @@ export default function Page() {
         </p>
         <BookHeading>Vaelor et Syllandil</BookHeading>
         <p>
-          L’<Pnj slug="agent-vaelor">agent Vaelor</Pnj> chasse les évadés. Il les attend en ville, il suit les gens et prend des notes. Blessé, il s’en va et revient mieux préparé. Si le Thalmor a repris le dossier, Vaelor a vu que le cachet avait été recollé, et il cherche la copie.
+          L’<Pnj slug="agent-vaelor">espion Vaelor</Pnj> chasse les évadés. Il les attend en ville, il suit les gens et prend des notes. Si on le blesse, il s’en va et revient mieux préparé. Si le Thalmor a repris le dossier, Vaelor a vu que le cachet avait été recollé, et il cherche la copie.
         </p>
         <p>
           L’<Pnj slug="inquisitor-syllandil">inquisiteur Syllandil</Pnj> fait les achats du chantier d’Alinor. Il lui faut des savants pour traduire les textes dwemers. Il leur parle gentiment et menace leur famille. Si le groupe est arrêté, c’est lui qui pose les questions. Il relâche souvent les gens pour les faire suivre.
         </p>
         <BookHeading>La signature de l’archimage</BookHeading>
         <p>
-          Leur chef est l’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>. Les joueurs n’ont encore vu que son nom. Il termine toutes ses lettres par la même phrase : « Le ciel n’attend pas les empires. » Elle figure sur l’ordre que porte Cassian, ou sur un billet perdu en ville dont le contact leur parlera. Au scénario 9, une voix la prononcera, et ils sauront qui parle.
+          Leur chef est l’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>. Les joueurs n’ont encore vu que son nom. Il termine toutes ses lettres par la même phrase : « Le ciel n’attend pas les empires. »
+        </p>
+        <p>
+          Elle figure sur l’ordre que porte Cassian, ou sur un billet perdu en ville dont le contact leur parlera. Au scénario 9, une voix la prononcera, et ils sauront qui parle.
         </p>
         <RuleBox title="Deux nombres à suivre" label="Règle">
           <p>
-            <strong>L’Attention, scénarios 4 et 5.</strong> Ce que le Thalmor sait du groupe. Elle part de 0, ou de 1 s’il a une bonne description des évadés. Plus elle monte, plus ils risquent l’arrestation.
+            <strong>L’Attention, scénarios 4 et 5.</strong> C’est ce que le Thalmor sait du groupe. Elle part de 0, ou de 1 si l’ennemi connaît déjà leurs visages. Plus elle monte, plus ils risquent d’être arrêtés.
           </p>
           <p>
-            <strong>L’Avance, scénarios 5 à 7.</strong> Les jours gagnés sur l’ennemi. Plus elle est haute, moins il y a de monde à la sortie de la ruine.
+            <strong>L’Avance, scénarios 5 à 7.</strong> Ce sont les jours gagnés sur l’ennemi. Plus elle est haute, moins il y a de mercenaires à la sortie de la ruine.
           </p>
           <p>
             Notez les deux à la vue des joueurs. Les DD vont de 10 à 15, et aucune compétence ne dépasse 6 avant l’acte III.
@@ -121,7 +133,7 @@ export default function Page() {
           Le fragment, le petit cristal bleu, est fait d’éthérium. C’est la clé d’une machine qui se trouve là-haut. Il est trop petit pour faire voler le navire, et il en faudra un bien plus gros.
         </p>
         <p>
-          Le Thalmor mène deux projets à la fois. Il achète des pièces pour sa machine géante d’Alinor, et il cherchait dans la ruine la route de la lune. Les joueurs apprendront au scénario 10 que la machine s’appelle le Numidium.
+          Le Thalmor mène deux affaires à la fois. Il achète des pièces pour sa machine géante d’Alinor, et il cherchait dans la ruine la route de la lune. Les joueurs apprendront au scénario 10 que la machine s’appelle le Numidium.
         </p>
         <p>
           Cassian a peut-être pris la tablette ou le fragment. Le journal reste toujours au groupe et suffit pour intéresser les mages de l’Empire. Le fragment, lui, se retrouvera à Anvil au scénario 9. Si Cassian a obtenu la tablette ou une copie, Vaelion connaît la route de la lune.

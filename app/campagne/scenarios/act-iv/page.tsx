@@ -54,10 +54,13 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Sous la crête d’un cratère, le groupe trouve un observatoire enfoui, le Bastion des étoiles. Des mages l’ont bâti il y a des milliers d’années. Plus tard, des Khajiits et des Mananautes, les explorateurs du ciel de l’Empire, y ont vécu avec leurs enfants. Une partie d’entre eux est repartie chercher des vivres. On n’a jamais su si leur navire était arrivé.
+          Sous la crête d’un cratère, le groupe trouve un observatoire enfoui, le Bastion des étoiles. Des mages l’ont bâti il y a des milliers d’années. Plus tard, des Khajiits et des Mananautes, les explorateurs du ciel de l’Empire, y ont vécu avec leurs enfants.
         </p>
         <p>
-          La dernière habitante s’appelait Jazhira. Le Pylône donnait de l’air à tout l’observatoire, mais le cristal ne le fait marcher qu’une nuit. Après, quelqu’un doit rester assis dans son siège. Jazhira s’y est assise pour que les siens respirent, et elle y est morte. Son fantôme les attend encore.
+          Un jour, la nourriture a manqué. La moitié d’entre eux est partie chercher du grain, et leur navire n’est jamais revenu.
+        </p>
+        <p>
+          Le Pylône donnait de l’air à tout l’observatoire, à condition que quelqu’un reste assis dans son siège. Un cristal comme le fragment permettait aux habitants de se relayer, mais le navire l’avait emporté. Une Khajiite, Jazhira, est restée assise pour que les autres respirent. Elle est morte là, la dernière, et son fantôme attend toujours le navire.
         </p>
         <p>
           Vaelion aussi a perdu les siens. Il a envoyé soixante élèves à la guerre contre l’Empire et quatre sont rentrés. Avec le Pylône, il veut choisir une autre histoire du monde, où l’Empire n’a jamais existé et où ses élèves sont vivants.
@@ -70,15 +73,21 @@ export default function Page() {
       <BookSection title="Un jour et une nuit sur Masser">
         <TitreScenario id="act-iv/ash-under-a-blue-world" />
         <p>
-          Les personnages apprennent à marcher par grands bonds, surveillent la lanterne qui leur donne de l’air et rencontrent Jazhira, qui leur apprend la première moitié du prix. Puis ils ouvrent le puits du Pylône, et ils descendent fatigués avec de l’avance ou dorment et laissent Vaelion les rattraper.
+          Les personnages apprennent à marcher par grands bonds et surveillent la lanterne qui leur donne de l’air. Dans l’observatoire, Jazhira leur parle du siège. C’est la première moitié du prix à payer.
+        </p>
+        <p>
+          Ils ouvrent enfin le puits du Pylône. S’ils descendent tout de suite, ils sont fatigués mais ils ont de l’avance. S’ils dorment, Vaelion les rattrape.
         </p>
         <TitreScenario id="act-iv/the-aetherius-pylon" />
         <p>
-          Il faut pousser de grands anneaux de pierre, accorder le cristal, puis poser la main sur la colonne en pensant à un seul monde, pendant que Vaelion essaie de prendre la place. Si le groupe réussit, le Numidium se fige au milieu d’un pas, et il restera figé jusqu’à l’aube.
+          Pour réveiller la machine, il faut pousser de grands anneaux de pierre et accorder le cristal. Ensuite, quelqu’un pose la main sur la colonne et pense à un seul monde. Vaelion se bat pour prendre sa place. Si le groupe réussit, le Numidium se fige au milieu d’un pas, jusqu’à l’aube.
         </p>
         <TitreScenario id="act-iv/resolution-activation-or-failure" />
         <p>
-          Il n’y a plus d’ennemi, et le groupe a quelques heures pour réparer le navire et choisir, une fois que le <Pnj slug="mananaut-savant-irius-quill">savant Irius Quill</Pnj> ou la <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj> a donné la seconde moitié du prix. Ensuite, chacun raconte ce que son personnage est devenu un an plus tard, et cela mérite une longue soirée.
+          Plus personne ne se bat. Le groupe a quelques heures pour réparer le navire et décider du sort de la machine. Le <Pnj slug="mananaut-savant-irius-quill">savant Irius Quill</Pnj> ou la <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj> lui apprend d’abord la seconde moitié du prix.
+        </p>
+        <p>
+          Ensuite, chacun raconte ce que son personnage est devenu un an plus tard. Prévoyez une longue soirée.
         </p>
       </BookSection>
 
@@ -89,14 +98,14 @@ export default function Page() {
           Cette nuit, le Pylône tient le colosse et les lunes en même temps. Si on le casse maintenant, le Numidium se brise pour toujours et tout le monde peut rentrer.
         </p>
         <p>
-          Mais les lunes se dérèglent. Des ports seront noyés par les marées. La magie s’affaiblira pendant des années, et des malades soignés par des sorts mourront. À l’aube, la machine lâche le colosse et la casser ne sert plus à rien.
+          Mais les lunes se dérèglent. Des ports seront noyés par les marées. La magie s’affaiblira pendant des années, et des malades que des sorts gardaient en vie mourront. Il faut aussi se décider avant l’aube. Après, la machine aura lâché le colosse et la casser ne servira plus à rien.
         </p>
         <BookHeading>Un gardien pour la lune rouge</BookHeading>
         <p>
-          On peut aussi régler le Pylône pour qu’il démonte le Numidium pièce par pièce. En bas, on ne sent presque rien. Mais quelqu’un doit prendre la place de Jazhira et rester sur Masser jusqu’à sa mort, un personnage ou un allié qui accepte.
+          On peut aussi régler le Pylône pour qu’il démonte le Numidium pièce par pièce. En bas, on ne sent presque rien. Mais quelqu’un doit prendre la place de Jazhira et rester sur Masser jusqu’à sa mort. Ce sera un personnage, ou un allié qui accepte.
         </p>
         <p>
-          La personne assise commande aussi le colosse. Si Vaelion est vivant, il se propose. Il tiendrait la machine, comme il le promet, et il finirait ce qu’il a commencé.
+          La personne assise commande aussi le colosse. Si Vaelion est vivant, il se propose. Il tiendrait la machine, comme promis, et il s’en servirait pour finir ce qu’il a commencé.
         </p>
         <BookHeading>Quand personne ne décide</BookHeading>
         <p>
@@ -113,13 +122,13 @@ export default function Page() {
             <strong>La Coque.</strong> Il en faut au moins 2 pour rentrer.
           </p>
           <p>
-            <strong>Les alliés.</strong> Chacun de ceux qui descendent avec le groupe l’aide une fois au scénario 14. Au scénario 15, on pourra demander à l’un d’eux de rester.
+            <strong>Les alliés.</strong> Chaque allié qui descend avec le groupe l’aide une fois au scénario 14. Au scénario 15, on pourra demander à l’un d’eux de rester.
           </p>
           <p>
-            <strong>Les ancres.</strong> C’est ce que chaque personnage regardait en quittant Nirn. Quand l’un d’eux perd son Sang-froid, un allié le ramène en prononçant son ancre. À la fin, l’oublier sera peut-être un prix à payer.
+            <strong>Les ancres.</strong> C’est le lieu ou la personne que chacun a cherché des yeux en quittant Nirn. Quand un personnage rate un jet de Sang-froid, un allié prononce son ancre et le malus disparaît. À la fin, l’oublier sera peut-être un prix à payer.
           </p>
           <p>
-            <strong>Les promesses.</strong> Aux puissants du scénario 8, à Jazhira, ou à l’officier daedra qui a peut-être reçu un nom en échange du passage. Ils reviennent dans les épilogues.
+            <strong>Les promesses.</strong> Relisez ce que le groupe a promis aux puissants du scénario 8. Un personnage a peut-être aussi donné son nom à un officier daedra pour que le navire passe. Ajoutez ce qu’on promettra à Jazhira. Tout revient dans les épilogues.
           </p>
           <p>
             <strong>Les jets.</strong> Les DD vont de 13 à 18 et les compétences montent jusqu’à 10. Au scénario 14, un échec blesse ou coûte quelque chose, et le groupe garde ce qu’il a déjà obtenu.
@@ -147,7 +156,7 @@ export default function Page() {
 
       <BookSection title="Les nuits qui suivront">
         <p>
-          Si le monde est sauvé, tout le monde sait maintenant qu’on peut aller sur la lune. Un gardien aura un jour besoin qu’on le remplace. Ou bien des enfants grandiront presque sans magie, sous une lune fendue. Demandez aux joueurs laquelle de ces époques ils aimeraient visiter, et notez la réponse.
+          Si le monde est sauvé, on sait maintenant qu’on peut aller sur la lune. S’il y a un gardien là-haut, il faudra un jour le remplacer. Si le Pylône est détruit, des enfants grandiront presque sans magie, sous une lune fendue. Demandez aux joueurs laquelle de ces époques ils aimeraient visiter, et notez la réponse.
         </p>
       </BookSection>
     </BookPage>

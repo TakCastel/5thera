@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Fort Brisegrès, devant les casiers"
   },
-  "summary": "Dalia commande la garde de nuit de Fort Brisegrès. Elle s’est engagée à seize ans pour envoyer sa solde à ses parents, et on ne la paie plus depuis quatre mois. Quand le Thalmor attaque, au scénario 1, elle comprend avant les autres que le fort est perdu. Il lui reste deux jeunes soldats blessés, et elle ne peut pas les porter seule. La Légion l’envoie ensuite à Anvil, où le groupe la retrouve au scénario 9, puis au bastion, où elle garde la porte du chantier au scénario 11.",
+  "summary": "Dalia commande la garde de nuit de Fort Brisegrès. Elle s’est engagée à seize ans pour envoyer sa solde à ses parents, et on ne la paie plus depuis quatre mois. Quand le Thalmor attaque, au scénario 1, elle comprend avant les autres que le fort est perdu. Il lui reste deux jeunes soldats blessés, et elle ne peut pas les porter seule. Le groupe la retrouve à Anvil au scénario 9, puis à la porte de son bastion.",
   "appearance": "Une Impériale d’une trentaine d’années, pas très grande, large d’épaules. On a réparé son armure si souvent que les plaques ne sont plus de la même couleur. Elle a de la suie plein le visage et tient debout par habitude.",
   "voix": "Une voix cassée d’avoir crié, des mots de soldate. « Toi, prends-le sous les bras. Doucement, il a la jambe foutue. » « Merci. Allez, ne traînez pas ici. »",
   "personality": [
@@ -21,20 +21,20 @@
   ],
   "goals": [
     "Sortir les survivants du fort, ses deux blessés d’abord.",
-    "Ne pas porter le chapeau. Ses chefs n’ont jamais envoyé les renforts qu’on leur demandait."
+    "Ne pas être punie à la place de ses chefs. Ils n’ont jamais envoyé les renforts qu’elle demandait."
   ],
   "secrets": [
-    "Sur le bureau du capitaine Varo, elle a vu l’ordre de garder un prisonnier au secret, Ammar al-Rihad. Elle n’en a parlé à personne.",
+    "Sur le bureau du capitaine Varo, elle a vu l’ordre de cacher un prisonnier, Ammar al-Rihad. Elle n’en a parlé à personne.",
     "Elle tient le registre des prisonniers et la liste des morts. Elle peut y écrire ce qu’elle veut, on la croira."
   ],
   "useInPlay": [
-    "Au scénario 1, si le groupe porte ses blessés à l’infirmerie, elle rend les affaires de chacun et inscrit tout le monde parmi les morts. Le Thalmor lit ce registre en partant. Au scénario 3, l’avis de recherche ne donne aucun nom.",
-    "Au scénario 9, elle défend le port d’Anvil et reconnaît les personnages. S’ils l’ont aidée, ses deux soldats sont vivants. Sinon, l’un des deux est mort.",
-    "Si elle est morte à Brisegrès, le caporal Tarn prend sa place au scénario 9."
+    "Au scénario 1, elle menace pour la forme. Elle a besoin de bras et elle respecte ceux qui l’aident.",
+    "Au scénario 9, elle s’assoit à la table du groupe sans demander. S’ils l’ont aidée, ses deux soldats sont vivants. Sinon, l’un des deux est mort.",
+    "Si elle meurt à Brisegrès, le caporal Tarn prend son rôle dans les scénarios suivants."
   ],
   "hooks": [
-    "Au scénario 3, si elle les a déclarés morts, elle les prévient par un billet. Un homme est venu vérifier la liste pour le conseiller Daro, du Conseil des Anciens. Le groupe rencontrera Daro au scénario 8.",
-    "Au scénario 15, si elle est en vie, elle arrive chez un personnage avec le vieux registre et lui tend la plume pour corriger la ligne à son nom. Elle rapporte aussi la lettre à envoyer si le groupe ne revenait pas de la lune."
+    "Si elle a déclaré les personnages morts, elle continue de les protéger et les prévient par un billet à la fin du scénario 3.",
+    "Au scénario 15, elle rapporte le vieux registre et tend sa plume à un personnage pour qu’il corrige la ligne à son nom."
   ],
   "connections": [
     {

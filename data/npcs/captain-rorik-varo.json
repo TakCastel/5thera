@@ -10,7 +10,7 @@
     "act": "I",
     "location": "Fort Brisegrès, bureau du capitaine"
   },
-  "summary": "Varo commande Fort Brisegrès, une vieille forteresse que l’Empire a presque oubliée. Ses trente soldats attendent leur solde depuis quatre mois. Sur ordre du Conseil des Anciens, il cache un prisonnier, Ammar al-Rihad, et il en a honte. Au scénario 1, pendant l’attaque, il brûle ses papiers et commence à deviner pourquoi ses hommes meurent.",
+  "summary": "Varo commande Fort Brisegrès, une vieille forteresse que l’Empire a presque oubliée. Ses trente soldats attendent leur solde depuis quatre mois. On lui a ordonné de cacher un prisonnier, Ammar al-Rihad, et il en a honte. Au scénario 1, pendant l’attaque, il brûle ses papiers et commence à deviner pourquoi ses hommes meurent.",
   "appearance": "Un Impérial de cinquante ans passés, grand et lourd, les yeux rougis par la fumée. Il a enfilé sa cuirasse par-dessus sa chemise de nuit et mal fermé les sangles.",
   "voix": "Il crie avant de réfléchir, puis sa voix retombe et on entend un homme fatigué. « Qui vous a permis d’entrer ? Non, laissez. Fermez la porte, au moins. »",
   "personality": [
@@ -19,22 +19,22 @@
     "Honnête si on lui laisse une issue"
   ],
   "goals": [
-    "Il veut sortir de là avec le plus de soldats vivants possible.",
-    "Il voudrait savoir qui est Ammar et pourquoi on le lui fait cacher.",
-    "Il devra expliquer la perte du fort à ses chefs. S’il ne croit pas les personnages, il les accusera d’avoir aidé les attaquants."
+    "Sortir de là avec le plus de soldats vivants possible.",
+    "Savoir qui est Ammar et pourquoi on le lui fait cacher.",
+    "Expliquer la perte du fort à ses chefs. S’il ne croit pas les personnages, il les accusera d’avoir aidé les attaquants."
   ],
   "secrets": [
-    "La lettre qui lui ordonne de cacher Ammar est posée sur la table de son bureau, signée du conseiller Daro. Elle prouve qu’un dirigeant de l’Empire connaissait le dossier volé au Thalmor et a voulu l’étouffer.",
-    "Il a demandé quatre fois des renforts et des réparations. On a toujours refusé, et il n’a pas osé le dire à ses hommes."
+    "La lettre qui lui ordonne de cacher Ammar est sur sa table, signée du conseiller Daro. Elle prouve qu’un puissant de l’Empire connaissait l’affaire et l’a étouffée.",
+    "Il a demandé quatre fois des renforts. On a toujours refusé, et il n’a pas osé le dire à ses hommes."
   ],
   "useInPlay": [
-    "Cette scène du scénario 1 est facultative. Elle disparaît au quatrième cran de l’horloge, quand la tour sud s’effondre avec le bureau.",
-    "Pour le convaincre qu’ils ont le même ennemi, Discours DD 12, +2 en montrant le cachet du dossier. Il donne alors la lettre de Daro et fait tirer ses archers sur le Thalmor dans la cour. Il interdit aussi à ses hommes de poursuivre les évadés, qui auront plus d’avance au scénario 2.",
-    "Si on le vole, si on l’attaque ou si le jet échoue, il prend les évadés pour des complices et lance ses soldats derrière eux. Quatre les rattrapent dans les collines au scénario 2."
+    "Sa scène, au scénario 1, disparaît au quatrième cran de l’horloge, quand la tour sud s’écroule.",
+    "Pour le convaincre qu’ils ont le même ennemi, il faut un jet de Discours DD 12, avec +2 si on lui montre le cachet du dossier. Il donne alors la lettre et laisse partir les évadés.",
+    "Si le jet échoue, ou si on le vole, il les prend pour des complices. Quatre de ses soldats les rattrapent au scénario 2."
   ],
   "hooks": [
-    "S’il survit, la Légion le met aux arrêts pour avoir perdu son fort. Au scénario 8, la légate Serena demande aux personnages ce qui s’est vraiment passé là-haut. Leur témoignage peut l’aider.",
-    "La lettre ressert au scénario 8, à la Cité impériale. Elle donne +2 pour convaincre Daro, qui ne veut pas qu’elle circule. Elle donne aussi +2 avec Serena, à qui le Conseil n’avait rien dit."
+    "La lettre ressert au scénario 8. Elle donne +2 avec le conseiller Daro, qui ne veut pas qu’elle circule, et +2 avec la légate Serena, à qui on n’avait rien dit.",
+    "S’il survit, la Légion le met aux arrêts pour avoir perdu son fort. Le témoignage des personnages pourrait l’aider."
   ],
   "connections": [
     {
@@ -55,7 +55,7 @@
     {
       "slug": "warden-brolin",
       "relation": "supérieur de",
-      "note": "Le gardien de ses cachots est malhonnête et lâche. Varo le sait, et il n’a personne pour le remplacer."
+      "note": "Le gardien de ses cachots est malhonnête et lâche. Varo le sait, mais il n’a personne pour le remplacer."
     }
   ],
   "tags": [

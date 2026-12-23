@@ -11,7 +11,7 @@
     "act": "III",
     "location": "Port d’Anvil, sur la Côte d’Or"
   },
-  "summary": "Olvar commande le port d’Anvil. Il a commencé simple soldat et connaît ses hommes par leur nom, leurs familles aussi. Depuis le printemps, il réclame des renforts. On lui a répondu de protéger d’abord un entrepôt, sans dire pourquoi, et il est furieux. Le groupe le rencontre au scénario 9, trois jours avant l’attaque des Hauts-Elfes.",
+  "summary": "Olvar commande le port d’Anvil. Il a commencé simple soldat, et il connaît le nom de tous ses hommes et de leurs enfants. Depuis le printemps, il réclame des renforts. On lui a répondu de protéger d’abord un entrepôt, sans dire pourquoi, et il est furieux. Le groupe le rencontre au scénario 9, trois jours avant l’attaque des Hauts-Elfes.",
   "appearance": "La cinquantaine, épais, un peu voûté, la barbe grise. Sa cuirasse rouille à l’air marin sous un manteau de pêcheur. Il a les yeux gonflés d’un homme qui dort trois heures par nuit.",
   "voix": "Il parle fort, tutoie ses soldats et oublie parfois qu’il s’adresse à des civils. « Qui a mangé ? Personne ? Alors on mange, et après je vous explique. »",
   "personality": [
@@ -20,21 +20,20 @@
     "Protecteur à sa manière"
   ],
   "goals": [
-    "Il veut tenir le port le temps de mettre les familles à l’abri derrière les remparts.",
-    "Il veut garder son escouade en ordre. La plupart de ses hommes n’ont jamais vu une bataille.",
-    "Il aimerait savoir ce que contient l’entrepôt numéro 7. C’est la grosse pierre d’éthérium que cherche le groupe pour son vaisseau."
+    "Tenir le port le temps de mettre les familles à l’abri derrière les remparts.",
+    "Garder ses miliciens en ordre. La plupart n’ont jamais vu une bataille.",
+    "Savoir un jour ce qu’il y a dans l’entrepôt numéro 7. C’est la grosse pierre d’éthérium que le groupe est venu chercher pour son vaisseau."
   ],
   "secrets": [
-    "Ses ordres écrits, signés de la légate Serena, lui demandent de sauver l’entrepôt avant les habitants. Elle n’a pas osé lui dire pourquoi. Il garde ce papier sur lui, au cas où on lui reprocherait un jour ce qu’il a fait.",
-    "Pendant la bataille, il voit des soldats ennemis traverser le port sans s’occuper des combats. Il ne sait pas encore qu’ils viennent voler la pierre."
+    "Ses ordres, signés de la légate Serena, lui demandent de sauver l’entrepôt avant les habitants. Elle n’a pas osé lui dire pourquoi. Il garde ce papier sur lui, au cas où on lui reprocherait un jour ce qu’il a fait."
   ],
   "useInPlay": [
-    "Au scénario 9, il propose aux personnages de défendre la porte du port ou d’aller saboter les balistes ennemies sur la digue. Il les laisse vraiment choisir.",
-    "Si la porte tombe, il fait partir les derniers habitants et meurt en couvrant la retraite de ses hommes. S’il survit, le groupe a un ami dans la Légion, et il ne lui refusera pas grand-chose."
+    "La veille de l’attaque, il montre ses défenses au groupe et demande ce qu’il a oublié. Une bonne idée donne 1 point de Moral à l’escouade, les vingt miliciens qui gardent la porte du port.",
+    "Pendant la bataille, il propose de défendre la porte ou d’aller casser les balistes ennemies sur la digue. Il laisse vraiment le choix.",
+    "Si la porte tombe, il meurt en couvrant la retraite de ses hommes."
   ],
   "hooks": [
-    "La veille de l’attaque, il demande au groupe ce qu’il pense de ses défenses. Il suit un bon conseil, et son escouade commence la bataille avec 1 point de Moral de plus. Le Moral mesure combien de temps ses hommes tiennent avant de s’enfuir.",
-    "S’il est vivant après la bataille, il signe un ordre de mission. Au scénario 11, ce papier donne +2 pour convaincre Hestor Valens, le gardien du dépôt de Vilverin."
+    "S’il est vivant après la bataille, il signe un ordre écrit qui donne +2 pour convaincre Hestor Valens, au scénario 11. Le groupe a désormais un ami dans la Légion."
   ],
   "connections": [
     {
@@ -45,7 +44,7 @@
     {
       "slug": "sergeant-dalia-cassia",
       "relation": "compte sur",
-      "note": "La Légion lui a envoyé cette sergente avec les survivants de Fort Brisegrès. Elle se fait suivre sans crier, et il lui confie l’escouade quand il s’absente."
+      "note": "La Légion lui a envoyé cette sergente avec les survivants de Fort Brisegrès. Elle se fait obéir sans crier, et il lui confie l’escouade quand il s’absente."
     }
   ],
   "tags": [

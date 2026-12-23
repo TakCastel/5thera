@@ -11,42 +11,40 @@
     "act": "II",
     "location": "Une corniche au-dessus du goulet, près de l’Airain creux"
   },
-  "summary": "Tomas chassait le cerf en Bordeciel, puis il a découvert que les mercenaires gagnaient mieux leur vie. Il suit depuis six ans le capitaine Cassian Vel, qui paie toujours et ne tue jamais sans raison. Au scénario 7, il attend le groupe sur une corniche, à la sortie de l’Airain creux.",
+  "summary": "Tomas chassait le cerf en Bordeciel, puis il a découvert que les mercenaires gagnaient mieux leur vie. Depuis six ans, il suit le capitaine Cassian Vel, qui paie toujours et ne tue jamais sans raison. Au scénario 7, il attend le groupe sur une corniche, à la sortie de l’Airain creux.",
   "appearance": "Un grand Nordique maigre, la trentaine, le nez qui pèle et les yeux plissés. Sa cape a la couleur du rocher, et ses flèches portent deux plumes grises et une rousse.",
   "personality": [
     "Patient",
     "Calme quand il travaille",
-    "Mal à l’aise dès qu’il faut parler longtemps"
+    "Râleur le reste du temps"
   ],
   "goals": [
     "Arrêter le personnage qui porte la tablette dwemer. Le Thalmor paie pour l’avoir.",
     "Toucher sa part et rentrer avant la neige. Sa mère l’attend pour réparer le toit.",
-    "Ne tuer personne, si on lui en laisse la possibilité."
+    "Ne tuer personne si on lui laisse le choix."
   ],
   "secrets": [
-    "Cassian lui a dit de viser les jambes et de ne tuer personne. L’ordre écrit demande la mort de tous les témoins. Le capitaine le lui a caché.",
-    "Il a coincé un jeton de laiton sous une pierre du sentier pour connaître la distance exacte de son tir. Si on déplace le jeton, sa première flèche rate."
+    "Cassian lui a dit de viser les jambes. Il ne sait pas que l’ordre écrit demande la mort de tous les témoins.",
+    "Il a coincé un jeton de laiton sous une pierre du sentier pour mesurer son tir. Si on déplace le jeton, sa première flèche rate."
   ],
   "useInPlay": [
-    "Dès le premier tour, ses flèches obligent les joueurs à chercher un abri.",
-    "Si quelqu’un grimpe jusqu’à lui, il jette son arc et se rend. Il n’a jamais été bon au corps à corps.",
-    "Si on lit à voix haute l’ordre caché, il baisse son arme et demande des explications à son capitaine."
+    "De loin, il oblige tout le monde à chercher un abri. De près, il jette son arc et se rend.",
+    "Il tient beaucoup à son capitaine. Si on lui lit l’ordre caché, il baisse son arme et demande des explications."
   ],
   "hooks": [
-    "Épargné, il aidera le groupe une fois. Une flèche à plume rousse peut par exemple apporter un message et signaler des soldats du Thalmor.",
-    "Au scénario 9, sa vie est en jeu même s’il n’est pas là. Cassian, s’il est l’ami du groupe, demande une place au bastion pour Tomas et la mage Linneve. S’il sert le Thalmor, on a menacé de les pendre avec lui.",
-    "Au scénario 15, si Cassian et lui sont vivants et du côté du groupe, ils tiennent une auberge avec Linneve."
+    "Épargné, il aidera le groupe une fois. Une flèche à plume rousse peut par exemple apporter un message.",
+    "Après le scénario 7, le Thalmor le recherche, lui et Linneve. Au scénario 9, Cassian peut demander au groupe de les abriter."
   ],
   "connections": [
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "sous ses ordres",
-      "note": "Six ans sous ses ordres, et jamais à s’en plaindre jusqu’à cette affaire."
+      "note": "Six ans sous ses ordres, et il n’avait jamais eu à s’en plaindre avant cette affaire."
     },
     {
       "slug": "mercenary-mage-linneve",
-      "relation": "équipière",
-      "note": "La fumée de Linneve le gêne pour viser. Il le lui répète à chaque contrat, et il l’aime bien."
+      "relation": "compagne de route",
+      "note": "La fumée de Linneve le gêne pour viser. Il le lui répète à chaque contrat, mais il l’aime bien."
     }
   ],
   "tags": [

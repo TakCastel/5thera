@@ -65,8 +65,8 @@ export default function Page() {
             groupe s’attarde, vous en coloriez une. Annoncez toujours le prix avant que les joueurs décident.
           </p>
           <p>
-            Un jet raté de 5 points ou plus coûte aussi un cran. Raté de moins que ça, le personnage y arrive quand même, mais
-            avec un ennui de votre choix. Les jets de combat ne font jamais avancer l’horloge.
+            Un jet raté de 5 points ou plus coûte aussi un cran. S’il est raté de moins que ça, le personnage y arrive
+            quand même, mais avec un ennui de votre choix. Les jets de combat ne font jamais avancer l’horloge.
           </p>
           <p>
             <strong>2 crans.</strong> La fumée descend. -2 à la Perception.
@@ -98,8 +98,10 @@ export default function Page() {
         </ALire>
         <p>
           Le choc a abîmé les murs, et les grilles bougent quand on les secoue. Dans la cellule d’en face, une prisonnière a
-          remarqué la même chose. <Pnj slug="srifa">S’rifa</Pnj> est une Khajiite, une femme-chat maigre au pelage gris. Un vieux passage secret court dans l’épaisseur des murs, il date du temps des sièges. Elle y faisait passer sa contrebande, et elle connaît le fort mieux que les gardes. Elle
-          dit toujours « S’rifa » au lieu de dire « je ».
+          remarqué la même chose. <Pnj slug="srifa">S’rifa</Pnj> est une Khajiite, une femme-chat maigre au pelage gris. Elle dit toujours « S’rifa » au lieu de dire « je ».
+        </p>
+        <p>
+          Elle connaît le fort mieux que les gardes. Du temps des sièges, on a creusé un passage secret dans l’épaisseur des murs, et elle y faisait passer sa contrebande.
         </p>
         <p>
           « Hé, en face. S’rifa a une épingle. Elle vous la prête, vous ouvrez votre porte, et juste après vous ouvrez la
@@ -385,8 +387,8 @@ export default function Page() {
         </Autrement>
         <Autrement titre="Si le groupe délivre Ammar puis l’abandonne">
           <p>
-            Prévenez-les d’abord : seul, il mourra dans l’effondrement. S’ils partent quand même, il leur lance le bâtonnet
-            d’os.
+            Prévenez d’abord les joueurs : seul, Ammar mourra dans l’effondrement. S’ils partent quand même, il leur
+            lance le bâtonnet d’os.
           </p>
         </Autrement>
       </BookSection>
@@ -478,7 +480,7 @@ export default function Page() {
             { fait: 'Quintus a été abandonné.', change: 'Le village accueillera mal le groupe.', quand: 'Scénario 3' },
             { fait: 'Le groupe a la lettre du conseiller Daro.', change: '+2 pour parler à Daro ou à la légate Serena.', quand: 'Scénario 8' },
             { fait: 'Varo est de leur côté.', change: 'Il envoie ses soldats chercher au mauvais endroit. Distance +1.', quand: 'Scénario 2' },
-            { fait: 'Varo est leur ennemi.', change: 'Des soldats de l’Empire les poursuivent aussi.', quand: 'Scénario 2' },
+            { fait: 'Varo n’est pas leur allié.', change: 'Des soldats de l’Empire les poursuivent aussi.', quand: 'Scénario 2' },
             { fait: 'Brolin a été volé et abandonné, ou Elyndor a vu leurs visages.', change: 'Leurs portraits seront ressemblants sur l’avis de recherche.', quand: 'Scénario 3' },
             { fait: 'S’rifa est leur amie.', change: 'Elle les guide dans les collines. +2 à un jet.', quand: 'Scénario 2' },
             { fait: 'S’rifa a été abandonnée.', change: 'Elle arrive au village avant eux et vend sa copie à un faussaire.', quand: 'Scénario 3' }

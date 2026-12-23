@@ -10,7 +10,7 @@
     "act": "II",
     "location": "Grande ville (auberge de la Lanterne sourde)"
   },
-  "summary": "Il y a vingt ans, Bren a mis sa prime de soldat dans la Lanterne sourde, et cette auberge est toute sa vie. Il ne se mêle jamais des affaires des clients. Le groupe loge chez lui au scénario 4. Au scénario 5, on vole ses clients, la salle se vide, et il appelle les personnages à l’aide.",
+  "summary": "Il y a vingt ans, Bren a mis sa prime de soldat dans la Lanterne sourde, et cette auberge est toute sa vie. Il ne se mêle jamais des affaires des voyageurs. Le groupe loge chez lui au scénario 4. Au scénario 5, un voleur leur vide les poches, la salle se vide aussi, et Bren appelle les personnages à l’aide.",
   "appearance": "Un Impérial massif, presque soixante ans, la moustache grise et le ragoût de la veille sur le tablier. Il a la tête d’un homme qui refait ses comptes tous les soirs.",
   "voix": "Bourru et posé. Quand il est gêné, il parle de nourriture. « Asseyez-vous donc, il reste du ragoût. Pour l’autre chose, on verra quand la salle sera vide. » Il ne crie que pour appeler Pip.",
   "personality": [
@@ -20,19 +20,19 @@
   ],
   "goals": [
     "Garder son auberge ouverte.",
-    "Ne pas voir la garde chez lui. Les clients ne reviendraient pas.",
+    "Ne pas voir la garde chez lui. Les gens ne reviendraient pas.",
     "Protéger ses habitués, et Pip en premier."
   ],
   "secrets": [
-    "Quelqu’un paie pour connaître ses nouveaux clients. Il l’a découvert et n’a prévenu personne. Il ignore que c’est le Thalmor, et il se demande si les vols ont un rapport. Il a raison.",
-    "Le matin, il trouve souvent sa porte de derrière ouverte et n’ose pas chercher pourquoi. La voleuse Kesta Rook dort dans une soupente cachée à côté."
+    "Quelqu’un paie pour savoir qui dort chez lui. Il l’a découvert et n’a prévenu personne. Il se demande si les vols ont un rapport, et il a raison. C’est le Thalmor.",
+    "Le matin, il trouve souvent sa porte de derrière ouverte et n’ose pas chercher pourquoi. La voleuse Kesta Rook dort dans une soupente cachée juste à côté."
   ],
   "useInPlay": [
-    "Si les vols cessent sans que la garde s’en mêle, il garde au groupe une chambre qui n’apparaît pas dans ses comptes."
+    "Au scénario 5, il offre la chambre, les repas et cinquante septims à qui trouvera le voleur. Il veut le nom avant tout le monde, et pas de soldats chez lui."
   ],
   "hooks": [
-    "Il offre une chambre, les repas et cinquante septims à qui trouvera le voleur discrètement.",
-    "Si les personnages n’ont pas croisé Pip, Bren peut les envoyer chez la libraire Nahla. Elle arrange les rendez-vous avec leur contact."
+    "Si les vols cessent sans que la garde s’en mêle, il garde au groupe une chambre qui n’apparaît pas dans ses comptes.",
+    "Si les personnages cherchent leur contact au scénario 4, Bren peut les envoyer chez la libraire Nahla."
   ],
   "connections": [
     {
@@ -43,7 +43,7 @@
     {
       "slug": "thief-kesta-rook",
       "relation": "volé par elle",
-      "note": "Elle vole ses clients. Il la prend pour une jeune fille timide et lui met de la soupe de côté."
+      "note": "Elle vole les voyageurs sous son toit et il n’en sait rien. Il la prend pour une jeune fille timide et lui met de la soupe de côté."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",

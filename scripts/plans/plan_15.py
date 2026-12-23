@@ -151,5 +151,5 @@ VUES = [
     ('Au pied de la colonne', 'Voilà ce qu’on voit en entrant dans la salle du Pylône. Le choix final se joue ici.', (.3, 13.5, 12.7, 23.1), [11, 12, 13]),
     ('De la salle à la porte ronde', 'La lune est coupée en deux et vue de côté. La salle est à droite, le puits remonte à gauche.', (13, 9.45, 29.9, 21.9), [8, 9, 10]),
     ('Autour de l’observatoire', 'Les salles sont vues de dessus, avec le nord en haut.', (6, 23.8, 24, 33.2), [5, 6, 7]),
-    ('Jusqu’au vaisseau', 'De nouveau vu de côté. Le couloir remonte vers la gauche.', (0, 0, 18.2, 11.5), [1, 2, 3, 4]),
+    ('Jusqu’au vaisseau', 'De nouveau vu de côté. Le couloir remonte vers la gauche.', (0, 0, 18.2, 11.2), [1, 2, 3, 4]),
 ]

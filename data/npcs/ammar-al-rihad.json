@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots puis la cour"
   },
-  "summary": "Ammar tenait les comptes d’un marchand de Sentinelle. Il a vu des Hauts-Elfes acheter au prix de l’or de vieilles pièces de machines dwemers. Il a volé trois feuilles et les a portées à l’Empire, persuadé qu’on le remercierait. Le conseiller Daro a eu peur d’une guerre et l’a enfermé en secret à Fort Brisegrès. Le groupe l’y trouve au scénario 1.",
+  "summary": "Ammar tenait les comptes d’un marchand de Sentinelle. Il a vu des Hauts-Elfes acheter au prix de l’or de vieilles pièces de machines dwemers. Il a volé trois feuilles et les a portées à l’Empire, persuadé qu’on le remercierait. Le conseiller Daro a eu peur d’une guerre et l’a fait enfermer en secret à Fort Brisegrès.",
   "appearance": "Un Rougegarde d’une quarantaine d’années, très amaigri, voûté comme devant un pupitre. Sa chemise a été blanche. Il gratte sans arrêt sa barbe de prisonnier, lui qui s’est toujours rasé.",
   "voix": "Il parle vite et bien, puis il s’excuse d’avoir été trop long. « Attendez, je reprends dans l’ordre, sinon vous n’allez rien comprendre. » « Pardon. Vous disiez ? »",
   "personality": [
@@ -20,23 +20,23 @@
     "Incapable de se taire devant une injustice"
   ],
   "goals": [
-    "Il veut confier ce qu’il sait à quelqu’un qui osera s’opposer au Thalmor. Il aimerait aussi rester en vie.",
-    "Il protège ses deux correspondants, Celinne Fairmont et Salim Jarin. Même prisonnier, il ne donnera jamais leurs noms."
+    "Confier ce qu’il sait à quelqu’un qui osera s’opposer au Thalmor. Il aimerait aussi rester en vie.",
+    "Protéger ses deux correspondants. Même prisonnier, il ne donnera jamais leurs noms."
   ],
   "secrets": [
-    "D’après le dossier, toutes les pièces partent vers un même chantier, sur la côte d’Alinor. Ammar ne sait pas ce qu’on y construit. Vous, si : c’est le Numidium, un géant de métal.",
-    "Deux personnes peuvent aider le groupe à l’acte II : Celinne Fairmont, archiviste à Haltevoie, et Salim Jarin, courtier sur le port de Sentinelle. Il ne les connaît que par leurs lettres.",
-    "Il cache dans sa manche la moitié d’un bâtonnet d’os fendu en deux. L’autre est chez le contact de la ville où se jouera l’acte II. Quand les deux morceaux s’emboîtent, on sait qu’on parle à un ami."
+    "Il sait que toutes les pièces partent vers un même chantier, près d’Alinor. Il ignore ce qu’on y construit. C’est le Numidium, un géant de métal.",
+    "Il écrivait à Celinne Fairmont, archiviste à Haltevoie, et à Salim Jarin, courtier sur le port de Sentinelle. Il ne les a jamais vus.",
+    "Il cache dans sa manche la moitié d’un bâtonnet d’os. L’autre est chez le contact de la ville que les joueurs choisiront. Quand les deux morceaux s’emboîtent, on sait qu’on parle à un ami."
   ],
   "useInPlay": [
-    "Au scénario 1, le Thalmor le tient à genoux au milieu de la cour. Il crie qu’on construit quelque chose d’énorme à Alinor et qu’il faut que quelqu’un le sache. Laissez les joueurs décider ce qu’ils risquent pour un inconnu.",
-    "S’ils l’ont sauvé, il marche avec eux au scénario 2, lentement, avec deux côtes cassées. Si tout le groupe est repris cette nuit-là, on l’emmène à part et ils le perdent.",
-    "Au scénario 3, s’il est libre, il raconte toute son histoire et donne les noms de Celinne et de Salim. Puis il part caché dans un chariot du marchand Ra’zzir, jusque chez des cousins, un peu avant Sentinelle. Il tiendra leurs comptes.",
-    "S’ils ne l’ont pas sauvé, Larethil l’emmène vivant. Il laisse tomber son bâtonnet d’os à leurs pieds. La contrebandière S’rifa ou le faussaire Riven Sloane leur donneront les deux noms."
+    "Au scénario 1, le Thalmor le tient à genoux au milieu de la cour et il appelle à l’aide. Laissez les joueurs décider ce qu’ils risquent pour un inconnu.",
+    "S’ils l’ont sauvé, il marche avec eux au scénario 2, lentement, avec deux côtes cassées. Si le groupe est capturé cette nuit-là, les soldats emmènent Ammar et on ne le revoit pas.",
+    "Au scénario 3, s’il est libre, il raconte toute son histoire et donne les deux noms. Puis il part caché dans un chariot du marchand Ra’zzir.",
+    "Quand le Thalmor l’emmène, il laisse tomber son bâtonnet d’os aux pieds du groupe. S’rifa ou le faussaire Riven Sloane donneront les deux noms à sa place."
   ],
   "hooks": [
-    "Prisonnier, il est interrogé à Alinor. À l’épilogue du scénario 15, une lettre donne la liste des prisonniers libérés, et son nom y est. Il n’a jamais parlé de Celinne ni de Salim.",
-    "Libre, il donne des nouvelles par Ra’zzir au scénario 5. Au scénario 15, il vient rechercher sa moitié de bâtonnet et reste dîner."
+    "Libre, il vient au scénario 15 rechercher sa moitié de bâtonnet, et il reste dîner.",
+    "Prisonnier, il est interrogé à Alinor et ne dit rien de ses amis. Au scénario 15, son nom est sur la liste des prisonniers libérés."
   ],
   "connections": [
     {
@@ -52,7 +52,7 @@
     {
       "slug": "caravan-master-razzir",
       "relation": "passager de",
-      "note": "S’il est libre au scénario 3, il quitte Puits-Maigre sous les tapis de ce marchand, ravi de voyager avec un homme qui sait compter."
+      "note": "S’il est libre au scénario 3, il quitte Puits-Maigre sous les tapis de ce marchand. Ra’zzir est ravi d’emmener un homme qui sait compter."
     },
     {
       "slug": "operative-elyndor",

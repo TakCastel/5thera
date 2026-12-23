@@ -4,14 +4,14 @@
   "race": "Impérial",
   "faction": "Habitants de la ville",
   "roles": [
-    "Coursier de l’auberge",
+    "Garçon de courses de l’auberge",
     "Porteur de messages"
   ],
   "firstAppearance": {
     "act": "II",
     "location": "Grande ville (auberge de la Lanterne sourde)"
   },
-  "summary": "Pip a treize ans et porte des messages dans toute la grande ville de l’acte II. Un hiver, il est entré à l’auberge de la Lanterne sourde pour demander du travail, et il n’en est jamais reparti. Il connaît les raccourcis, et les portes qui s’ouvrent contre une pièce. Le groupe le rencontre au scénario 4 et le retrouve au scénario 5. Parlez-lui correctement et il s’attache vite.",
+  "summary": "Pip a treize ans et porte des messages dans toute la grande ville de l’acte II. Un hiver, il est entré à l’auberge de la Lanterne sourde pour demander du travail, et il n’en est jamais reparti. Il connaît les raccourcis, et les portes qui s’ouvrent contre une pièce. Le groupe le rencontre au scénario 4 et le retrouve au scénario 5. Si on lui parle correctement, il s’attache vite.",
   "appearance": "Un gamin maigre, petit pour son âge, dans un manteau d’adulte aux manches roulées. Une ficelle ferme l’une de ses bottes. Il a les cheveux noirs en bataille, une dent cassée et le sourire facile.",
   "voix": "Il parle très vite, mange les négations et finit par un tarif. « Ouais, je connais, c’est derrière la fontaine. Deux septims. Je peux vous emmener, mais là c’est trois. » Quand il a peur, il ne parle plus d’argent.",
   "personality": [
@@ -24,22 +24,21 @@
     "Devenir quelqu’un d’important, comme la libraire Nahla."
   ],
   "secrets": [
-    "Des inconnus l’ont payé pour surveiller les nouveaux clients de l’auberge. Il a pris l’argent et leur a surtout raconté des mensonges.",
+    "Des inconnus l’ont payé pour surveiller les nouveaux venus à l’auberge. Il a pris l’argent et leur a surtout raconté des mensonges.",
     "Il lit tous les messages qu’il porte."
   ],
   "useInPlay": [
-    "Dans les deux villes, il explique au groupe comment rencontrer son contact. Il porte le message à la libraire Nahla, et elle arrange le rendez-vous.",
+    "Il a toujours entendu quelque chose. Servez-vous de lui pour apporter une nouvelle ou conduire le groupe chez la libraire Nahla.",
     "Bien traité, il prévient quand la garde pose des questions. Mal payé, il montre les messages du groupe à quelqu’un d’autre, contre une deuxième pièce."
   ],
   "hooks": [
-    "Il connaît un raccourci pour aller chez Nahla. C’est en supplément.",
     "À la fin du scénario 5, s’il aime bien les personnages, il ment au Thalmor sur la porte par laquelle ils sont sortis. Il a peur que ça se sache et cherche un endroit où dormir."
   ],
   "connections": [
     {
       "slug": "innkeeper-bren-kastor",
       "relation": "employé par lui",
-      "note": "Le patron. Le soir, Bren laisse une lampe allumée jusqu’à ce que Pip rentre."
+      "note": "Le soir, Bren laisse une lampe allumée jusqu’à ce que Pip rentre."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
@@ -49,7 +48,7 @@
     {
       "slug": "gate-clerk-oren-hale",
       "relation": "connaît ses tarifs",
-      "note": "Il connaît le vrai prix d’une ligne falsifiée chez ce commis."
+      "note": "Il sait combien Oren demande pour écrire un faux nom dans son registre."
     }
   ],
   "scenarios": [

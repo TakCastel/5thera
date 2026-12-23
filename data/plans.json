@@ -1797,19 +1797,19 @@
       {
         "n": "2",
         "nom": "L’épave de l’Oiseau du soleil",
-        "texte": "Le navire de Vaelion, couché dans la cendre à une heure de marche. Ses pièces peuvent servir si le vaisseau du groupe ne repart plus.",
+        "texte": "Le navire de Vaelion, à une heure de marche. Ses pièces peuvent servir.",
         "mj": false
       },
       {
         "n": "3",
-        "nom": "La porte d’entrée",
-        "texte": "Au pied du rebord du cratère. C’est la seule sortie vers la surface.",
+        "nom": "La porte sous la cendre",
+        "texte": "La seule sortie vers la surface.",
         "mj": false
       },
       {
         "n": "4",
         "nom": "Le couloir en pente",
-        "texte": "Trente mètres et trois fosses à sauter, entre la surface et l’observatoire.",
+        "texte": "Trois fosses à sauter, cette fois en remontant.",
         "mj": false
       },
       {
@@ -1821,53 +1821,97 @@
       {
         "n": "6",
         "nom": "Le dortoir",
-        "texte": "La chambre de Jazhira, derrière la porte basse de l’observatoire. Une bonne scène à deux pour dépenser un cran.",
+        "texte": "La chambre de Jazhira. Un bon endroit pour une scène à deux.",
         "mj": false
       },
       {
         "n": "7",
         "nom": "La serre",
-        "texte": "Les cristaux de sucrelune, de l’autre côté de l’observatoire.",
+        "texte": "Les cristaux de sucrelune, au calme.",
         "mj": false
       },
       {
         "n": "8",
         "nom": "La porte ronde",
-        "texte": "Au centre de l’observatoire, en bas des marches. Pendant la fuite, Jazhira la retient ouverte.",
+        "texte": "En bas des marches. Pendant la fuite, Jazhira la retient ouverte.",
         "mj": false
       },
       {
         "n": "9",
         "nom": "Le puits",
-        "texte": "Quarante mètres, trois paliers et les lames de pierre. On monte et on descend en sautant.",
+        "texte": "Trois paliers et les lames de pierre. On monte et on descend en sautant.",
         "mj": false
       },
       {
         "n": "10",
         "nom": "La salle du Pylône",
-        "texte": "C’est là qu’on discute et qu’on choisit. L’image de Nirn flotte au-dessus des anneaux, avec le point de laiton et la ligne du jour qui avance.",
+        "texte": "On discute et on choisit ici, sous l’image de Nirn.",
         "mj": false
       },
       {
         "n": "11",
         "nom": "Le siège",
-        "texte": "Face à l’entrée. La personne qui s’y assoit reconfigure la machine et ne quittera plus Masser.",
+        "texte": "La personne qui s’y assoit garde la machine éveillée. Elle ne quittera plus Masser.",
         "mj": false
       },
       {
         "n": "12",
         "nom": "L’étau",
-        "texte": "Deux mâchoires de métal apparues à côté du siège. On y broie le fragment pour détruire la machine.",
+        "texte": "Deux mâchoires de métal. On y broie le fragment pour détruire la machine.",
         "mj": false
       },
       {
         "n": "13",
         "nom": "L’encoche",
-        "texte": "Le fragment d’éthérium s’y trouve encore, du côté est de la colonne.",
+        "texte": "Le fragment d’éthérium s’y trouve encore.",
         "mj": false
       }
     ],
-    "signes": "V : Vaelion Sul, s’il est vivant. J : Jazhira. Pointillé rouge : le chemin de la fuite si le Pylône est détruit (10, 9, 8, 5, 4, 3, 1). Trait bleu : la fissure qui s’ouvre alors dans la lune. Le plan est une coupe : le sud est à gauche, le nord à droite. La pente du couloir est accentuée pour tenir sur la planche."
+    "signes": "V : Vaelion Sul, s’il est vivant. J : Jazhira. Pointillé rouge : la fuite si le Pylône est détruit. Trait bleu : la fissure qui s’ouvre alors.",
+    "schema": "Les personnages sont tout au fond, dans la salle du Pylône. Pour rentrer, ils remontent le puits, traversent l’observatoire et suivent le couloir.",
+    "vues": [
+      {
+        "titre": "Au pied de la colonne",
+        "phrase": "Voilà ce qu’on voit en entrant dans la salle du Pylône. Le choix final se joue ici.",
+        "nums": [
+          "11",
+          "12",
+          "13"
+        ],
+        "mj": false
+      },
+      {
+        "titre": "De la salle à la porte ronde",
+        "phrase": "La lune est coupée en deux et vue de côté. La salle est à droite, le puits remonte à gauche.",
+        "nums": [
+          "8",
+          "9",
+          "10"
+        ],
+        "mj": false
+      },
+      {
+        "titre": "Autour de l’observatoire",
+        "phrase": "Les salles sont vues de dessus, avec le nord en haut.",
+        "nums": [
+          "5",
+          "6",
+          "7"
+        ],
+        "mj": false
+      },
+      {
+        "titre": "Jusqu’au vaisseau",
+        "phrase": "De nouveau vu de côté. Le couloir remonte vers la gauche.",
+        "nums": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "mj": false
+      }
+    ]
   },
   "act-iv/the-aetherius-pylon": {
     "titre": "La salle du Pylône d’Aetherius",

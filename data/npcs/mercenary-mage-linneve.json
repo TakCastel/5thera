@@ -11,8 +11,8 @@
     "act": "II",
     "location": "Le goulet, à la sortie de l’Airain creux"
   },
-  "summary": "Linneve étudiait la magie à Haltevoie. Sa famille n’a plus pu payer, et elle s’est engagée chez le capitaine Cassian Vel pour une saison. Elle y est toujours. Au scénario 7, sa compagnie attend le groupe à la sortie de l’Airain creux pour lui prendre un morceau d’éthérium, un cristal magique très rare. Le Thalmor paie. Linneve a un don étrange : elle entend ce cristal chanter.",
-  "appearance": "Une petite Bretonne pâle et cernée, pas encore trente ans, les cheveux bruns coupés court. Son armure légère est trop grande et bâille sur une robe de voyage tachée. Elle penche souvent la tête sur le côté, comme si on l’appelait de loin.",
+  "summary": "Linneve étudiait la magie à Haltevoie. Sa famille n’a plus pu payer, et elle s’est engagée chez le capitaine Cassian Vel pour une saison. Elle y est toujours. Au scénario 7, elle attend le groupe avec lui à la sortie de l’Airain creux. Ils viennent prendre un morceau d’éthérium, un cristal magique très rare, et Linneve a un don étrange : elle l’entend chanter.",
+  "appearance": "Une petite Bretonne pâle et cernée, pas encore trente ans, les cheveux bruns coupés court. Son armure trop grande bâille sur une robe de voyage tachée. Elle penche souvent la tête sur le côté, comme si on l’appelait de loin.",
   "personality": [
     "Discrète",
     "Concentrée",
@@ -23,17 +23,17 @@
     "Comprendre d’où vient cette note que personne d’autre n’entend."
   ],
   "secrets": [
-    "À moins de dix pas, elle entend l’éthérium. Si le groupe donne un faux à Cassian et garde le vrai dans un sac, elle le sait.",
-    "Cassian cache un bout du contrat, et elle le sent : ils doivent tuer tous les témoins."
+    "À moins de dix pas, elle entend l’éthérium. On ne peut pas donner un faux cristal à Cassian si le vrai est dans un sac à côté.",
+    "Elle sent que Cassian leur cache un bout du contrat. Il devait aussi tuer tous les témoins."
   ],
   "useInPlay": [
-    "Au premier tour, elle lance un rideau de fumée : -2 à toutes les attaques à distance, même celles de son équipier Tomas.",
-    "Proposez-lui d’étudier le fragment et elle peut mentir à son capitaine. Au contact, elle se rend."
+    "Elle regarde les sacs plus que les gens. Laissez les joueurs se demander pourquoi.",
+    "Personne ne l’a jamais crue quand elle parlait de cette note. Un personnage qui la croit et lui laisse tenir le cristal s’en fait une complice.",
+    "En combat, elle lance de la fumée et reste loin. Au contact, elle se rend."
   ],
   "hooks": [
-    "Capturée, elle raconte tout. Cassian doit livrer les objets avant l’aube à un jeune courrier haut-elfe, dans un relais de montagne.",
-    "Libre, elle peut écrire au groupe quelques semaines plus tard. Elle entend la note, beaucoup plus forte, du côté de la mer. C’est la pierre d’éthérium du port d’Anvil, au scénario 9.",
-    "Après le scénario 7, le Thalmor la recherche. Si Cassian est l’ami du groupe au scénario 9, il demande une place au bastion pour elle et Tomas. Au scénario 15, ils tiennent une auberge tous les trois."
+    "Capturée, elle raconte tout, y compris le rendez-vous au relais de montagne avant l’aube.",
+    "Libre, elle peut écrire au groupe quelques semaines plus tard. Elle entend la note, beaucoup plus forte, du côté de la mer. C’est la pierre du port d’Anvil, au scénario 9."
   ],
   "connections": [
     {
@@ -43,7 +43,7 @@
     },
     {
       "slug": "mercenary-archer-tomas-rell",
-      "relation": "équipier",
+      "relation": "compagnon de route",
       "note": "Quand elle a mal dormi, il prend son tour de garde et n’en dit rien."
     }
   ],

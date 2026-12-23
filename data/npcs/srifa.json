@@ -12,7 +12,7 @@
     "act": "I",
     "location": "Fort Brisegrès, la cellule d’en face"
   },
-  "summary": "S’rifa est une Khajiite, une femme-chat, et elle vit de la contrebande. Pendant des années, elle a caché ses marchandises dans les conduits de Fort Brisegrès et payé le gardien Brolin pour qu’il ferme les yeux. Il a pris peur et l’a dénoncée. Au scénario 1, elle occupe la cellule d’en face. Elle se méfie de tout le monde, s’attache vite à qui la traite bien, et lui vole quand même des bricoles.",
+  "summary": "S’rifa est une Khajiite, une femme-chat, et elle vit de la contrebande. Pendant des années, elle a caché ses marchandises dans le passage secret de Fort Brisegrès et payé le gardien Brolin pour qu’il ferme les yeux. Il a pris peur et l’a dénoncée. Au scénario 1, elle occupe la cellule d’en face. Elle se méfie de tout le monde, mais elle s’attache vite aux gens qui la traitent bien. Elle leur vole quand même des bricoles.",
   "appearance": "Une Khajiite maigre d’une trentaine d’années, au pelage gris qui serait plus clair avec un bain. Elle flotte dans une veste d’homme dont elle a recousu la doublure. Elle a une oreille déchirée, de grands yeux jaunes et des mains qui touchent à tout.",
   "voix": "Elle dit « S’rifa » au lieu de « je ». Elle se plaint beaucoup et change de sujet quand on l’embarrasse. « S’rifa a froid. Vous n’avez pas une couverture ? Rien ? » « Non mais vous avez vu l’heure ? On y va ? »",
   "personality": [
@@ -22,24 +22,21 @@
   ],
   "goals": [
     "Sortir du fort vivante, avec quelque chose qui se vend cher.",
-    "Ne plus se faire livrer. On lui a déjà fait le coup plusieurs fois. Au premier soupçon, elle quitte le groupe."
+    "Ne plus se faire dénoncer. On lui a déjà fait le coup plusieurs fois. Au premier soupçon, elle quitte le groupe."
   ],
   "secrets": [
-    "Une copie de la feuille qui mène à l’Airain creux, la ruine de l’acte II, est cousue dans sa veste. Trois semaines avant l’attaque, elle a trouvé le dossier en passant par un conduit. Elle a cru voir une carte au trésor, l’a recopiée avec les trois plumes du cachet et a tout remis en place.",
+    "Trois semaines avant l’attaque, elle a trouvé le dossier du Thalmor et recopié sa carte, qui mène à l’Airain creux. Elle croyait à un trésor. La copie est cousue dans sa veste, et elle a tout remis en place.",
     "Elle a lu les deux autres feuilles. L’une est une longue liste de pièces de machines livrées près d’Alinor. Dans l’autre, un certain Vaelion Sul ordonne de faire taire les gens qui l’ont lue.",
-    "Elle a déjà transporté des caisses avec ce cachet. Deux personnes s’y intéressent, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle.",
-    "Elle sait quels gardes du fort prennent l’argent, et lesquels cognent."
+    "Elle a déjà transporté des caisses avec ce cachet. Deux personnes posaient des questions dessus, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle."
   ],
   "useInPlay": [
-    "Au scénario 1, elle prête une épingle en os qui ouvre les cellules. Il faut lui promettre d’ouvrir la sienne juste après. Elle décrit aussi le fort.",
-    "Au scénario 2, libérée et bien traitée, elle guide le groupe dans les collines et donne +2 à un test. Si le dossier est perdu, elle avoue sa copie à l’aube, contre une faveur. Si le groupe est capturé, elle peut venir le délivrer, et elle garde la feuille pour le village.",
-    "Au scénario 3, si Ammar n’est pas là, elle donne les noms de Celinne et de Salim, les deux contacts de l’acte II, contre une faveur. Si le groupe n’a toujours pas la feuille de la ruine, elle la donne ici dans tous les cas.",
-    "Si le groupe l’a trahie, elle ne se montre pas au scénario 3. Elle est passée la première et a vendu sa copie au faussaire Riven Sloane, qui la leur remet."
+    "Au scénario 1, elle prête son épingle contre une promesse : ouvrir sa cellule juste après. Si on la trompe, elle s’en souvient.",
+    "Au scénario 2, elle guide le groupe dans les collines. Quand on parle du dossier, elle touche sa doublure et change de sujet.",
+    "Elle ne donne jamais rien, elle échange. Pour la carte ou pour les deux noms, elle veut une promesse dite à voix haute. Une seule suffit pour tout."
   ],
   "hooks": [
-    "Si le groupe lui doit une faveur, elle l’attend au scénario 8, sur le Front de mer de la Cité impériale. Une feuille d’arrestation à son nom traîne dans le bureau de Caeso, l’assistant de la légate. Elle veut la voir disparaître. Même après deux coups de main, elle ne réclame qu’une faveur.",
-    "S’ils refusent, elle dit à l’espionne aux gants fins où ils rangent leurs affaires. Dans la nuit, leurs papiers sont recopiés pour le Thalmor.",
-    "Aux adieux du scénario 3, elle vole un petit objet à un personnage. Ne dites rien. Elle vient le rendre à l’épilogue du scénario 15, affreusement gênée."
+    "Elle réclame sa faveur au scénario 8. Il existe une feuille d’arrestation à son nom, et elle veut qu’on la brûle.",
+    "Aux adieux du scénario 3, elle vole un petit objet à un personnage. Elle vient le rendre au scénario 15, affreusement gênée."
   ],
   "connections": [
     {
@@ -50,12 +47,12 @@
     {
       "slug": "warden-brolin",
       "relation": "ancien complice",
-      "note": "Elle le payait, il l’a dénoncée. Elle lui en veut beaucoup."
+      "note": "Elle le payait et il l’a dénoncée. Elle lui en veut beaucoup."
     },
     {
       "slug": "riven-sloane",
       "relation": "concurrent",
-      "note": "Ils se volent des clients, puis se dépannent en cas d’ennuis."
+      "note": "Ils se volent des acheteurs, mais ils se dépannent en cas d’ennuis."
     },
     {
       "slug": "caravan-master-razzir",

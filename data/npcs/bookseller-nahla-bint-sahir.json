@@ -5,14 +5,14 @@
   "faction": "Indépendante",
   "roles": [
     "Libraire",
-    "Courtière en informations",
+    "Marchande de renseignements",
     "Étape vers le contact"
   ],
   "firstAppearance": {
     "act": "II",
     "location": "Grande ville (librairie de textes rares)"
   },
-  "summary": "Nahla a sauvé une librairie ruinée en vendant autre chose que des livres. Des gens qui ne doivent pas être vus ensemble se retrouvent dans son arrière-boutique, et elle prend une commission. Au scénario 4, elle arrange le rendez-vous du groupe avec son contact en ville. Elle a une faute à se faire pardonner. Elle fait payer quand même.",
+  "summary": "Nahla a sauvé une librairie ruinée en vendant autre chose que des livres. Des gens qui ne doivent pas être vus ensemble se retrouvent dans son arrière-boutique, et elle prend sa part. Au scénario 4, elle arrange le rendez-vous du groupe avec son contact en ville. Elle a une faute à se faire pardonner, mais elle fait payer quand même.",
   "appearance": "Une Rougegarde élégante d’une quarantaine d’années, un peu ronde, toujours en bleu ou en vert foncé. Elle vient vers vous en souriant. Elle regarde vos chaussures, puis vos mains, et elle vous propose du thé.",
   "voix": "Bavarde et chaleureuse sur les livres, très brève sur l’argent. Une fois son prix donné, elle attend. « Celui-là, vous pouvez le toucher, il est solide. Pour l’autre affaire, ce sera vingt. Oui, vingt, je sais. »",
   "personality": [
@@ -21,21 +21,21 @@
     "Prête à tout pour sa boutique"
   ],
   "goals": [
-    "Elle veut tenir la garde et les étrangers loin de sa boutique.",
-    "Elle reste en bons termes avec tous ceux qui pourraient lui rendre service un jour.",
-    "Elle voudrait gagner assez d’argent pour ne plus vendre que des livres."
+    "Tenir la garde et les étrangers loin de sa boutique.",
+    "Rester en bons termes avec tous ceux qui pourraient lui rendre service un jour.",
+    "Gagner assez d’argent pour ne plus vendre que des livres."
   ],
   "secrets": [
     "L’an passé, elle a loué son arrière-boutique à des « collectionneurs » étrangers. Elle a compris trop tard qu’ils travaillaient pour le Thalmor. Elle en a honte et n’en parle à personne.",
-    "Elle a gardé la liste des ouvrages dwemers qu’ils lui avaient demandés."
+    "Elle a gardé la liste des livres dwemers qu’ils lui avaient demandés."
   ],
   "useInPlay": [
-    "Dans les deux villes, il faut passer par elle pour rencontrer le contact du groupe. À Haltevoie, c’est Celinne Fairmont. À Sentinelle, c’est Salim Jarin.",
-    "Si le Thalmor a arrêté ce contact au scénario 4, elle le remplace jusqu’au scénario 8. Elle propose les trois affaires du scénario 5 et rend le dossier si Salim le gardait dans son sel. Elle prête aussi un relevé de mines, +2 à un seul test de Savoir dans l’Airain creux. Les lettres des scénarios 7 et 8 sont alors de sa main."
+    "Dans les deux villes, il faut passer par elle pour voir le contact du groupe, Celinne Fairmont à Haltevoie ou Salim Jarin à Sentinelle. Elle demande un service ou vingt septims.",
+    "Si le Thalmor arrête ce contact, elle le remplace jusqu’au scénario 8. Elle rend les feuilles que Salim cachait dans son sel. Elle prête aussi un relevé de mines, +2 à un seul jet de Savoir dans l’Airain creux."
   ],
   "hooks": [
-    "Elle a prêté un relevé de mines à l’apprentie Sera Linne et demande au groupe de le récupérer. Le Thalmor le cherche, et elle lui a juré qu’elle ne l’avait pas.",
-    "Contre un peu d’argent, elle prévient les personnages que la receleuse Lysa Venn vend leur description au Thalmor."
+    "Elle a prêté ce relevé à l’apprentie Sera Linne et demande au groupe de le récupérer. Le Thalmor le cherche, et Nahla lui a juré qu’elle ne l’avait jamais eu.",
+    "Pour vingt septims, elle révèle que la receleuse Lysa Venn décrit les voyageurs au Thalmor."
   ],
   "connections": [
     {
@@ -61,7 +61,7 @@
     {
       "slug": "innkeeper-bren-kastor",
       "relation": "le connaît",
-      "note": "Il lui envoie les clients qui cherchent un renseignement et n’osent pas entrer chez elle."
+      "note": "Il lui envoie les voyageurs qui cherchent un renseignement et n’osent pas entrer chez elle."
     }
   ],
   "scenarios": [

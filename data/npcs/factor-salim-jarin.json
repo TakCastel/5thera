@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Sentinelle (quais et comptoirs)"
   },
-  "summary": "Salim fait passer les marchandises des caravanes aux bateaux de Sentinelle, comme son père. Il connaît le prix de presque tous les gardes. Si l’acte II se passe à Sentinelle, le groupe lui apporte le dossier d’Ammar au scénario 4. Salim comprend alors ce qu’il a laissé passer sur son quai. Il a honte et il aide de bon cœur, surtout s’il peut y gagner quelque chose.",
+  "summary": "Salim fait passer les marchandises des caravanes aux bateaux de Sentinelle, comme son père avant lui. Si l’acte II se passe à Sentinelle, le groupe lui apporte le dossier d’Ammar au scénario 4. Salim comprend alors quelles caisses il a laissées passer sur son quai. Il a honte et il aide de bon cœur.",
   "appearance": "Un Rougegarde corpulent d’une cinquantaine d’années, qui remplit la pièce dès qu’il entre. Deux de ses bagues lui servent de sceau. Pour lire un papier, il le tient à bout de bras et plisse les yeux.",
   "voix": "Il parle fort, embrasse les gens et offre à boire avant d’écouter. « Asseyez-vous, asseyez-vous ! Vous avez mangé, au moins ? » Dès qu’on parle d’argent ou de danger, il baisse la voix et devient très précis.",
   "personality": [
@@ -20,24 +20,22 @@
     "Généreux quand c’est malin"
   ],
   "goals": [
-    "Il veut garder ses routes ouvertes. Une vingtaine de familles en vivent.",
-    "Il essaie d’en savoir toujours un peu plus que les patrouilles et les grandes Maisons.",
-    "Il voudrait tirer un bénéfice de cette affaire sans y laisser la vie."
+    "Garder ses routes ouvertes. Une vingtaine de familles en vivent.",
+    "En savoir toujours un peu plus que les patrouilles et les grandes Maisons.",
+    "Tirer un bénéfice de cette affaire sans y laisser la vie."
   ],
   "secrets": [
-    "Il y a quelques mois, il a signé pour des caisses de chaudrons sans les ouvrir. On le payait bien et il avait du retard. C’étaient des pièces dwemers achetées par le Thalmor, l’ennemi juré de sa ville. Si cela se savait, on le jugerait comme un traître.",
-    "Il loue l’entrepôt des Trois Jarres à une société qui n’existe pas. Il s’en est aperçu et il touche toujours le loyer. Le Thalmor s’en sert, notamment pour la réunion secrète du scénario 4.",
-    "Il a l’autre moitié du bâtonnet d’os d’Ammar, arrivée avec sa première lettre. Si Ammar est prisonnier, Salim a peur qu’il donne son nom et se fait passer pour absent."
+    "Il y a quelques mois, il a signé pour des caisses de chaudrons sans les ouvrir. C’étaient des pièces dwemers achetées par le Thalmor, l’ennemi juré de sa ville. Si cela se savait, on le jugerait comme un traître.",
+    "Il loue l’entrepôt des Trois Jarres à une société qui n’existe pas. Il s’en est aperçu et il touche toujours le loyer. Le Thalmor y tient sa réunion secrète du scénario 4.",
+    "Il a l’autre moitié du bâtonnet d’os d’Ammar. Un jour, les lettres d’Ammar se sont arrêtées. Salim a peur qu’il ait donné son nom et se fait passer pour absent."
   ],
   "useInPlay": [
-    "À Sentinelle, il est le contact du groupe et lui explique le dossier du scénario 1, ou la copie de S’rifa si l’original est perdu.",
-    "Il propose de cacher le dossier dans un chargement de sel. Si on fouille les personnages, on ne trouvera rien. À la fin du scénario 5, il leur rend les papiers sous une couche de dattes.",
-    "Au scénario 4, le Thalmor peut l’arrêter si les personnages donnent son nom. La libraire Nahla récupère alors le dossier dans le sel et le remplace jusqu’au scénario 8.",
-    "Pour le convaincre, Discours DD 13. Un service rendu le touche plus qu’une bourse."
+    "À Sentinelle, il est le contact du groupe et lui explique le dossier. Pour gagner sa confiance, il faut un jet de Discours ou de Savoir DD 13, avec +2 si on lui montre le bâtonnet.",
+    "Il propose de cacher les feuilles dans un chargement de sel. On peut fouiller les personnages, on ne trouvera rien. Il les rend à la fin du scénario 5, sous une couche de dattes.",
+    "Si les personnages donnent son nom au Thalmor, il risque la prison. La libraire Nahla sort alors les feuilles du sel et prend sa place jusqu’au scénario 8."
   ],
   "hooks": [
-    "Il reconnaît le cachet du dossier, trois plumes autour d’un œil, et peut dire où il l’a déjà vu dans le port.",
-    "À la fin du scénario 5, il fournit des mules, des cordes et des vivres. Le voyage jusqu’à la ruine de l’Airain creux ne demande alors aucun test."
+    "À la fin du scénario 5, il fournit des mules, des cordes et des vivres. Le voyage jusqu’à l’Airain creux se fait sans aucun jet."
   ],
   "connections": [
     {

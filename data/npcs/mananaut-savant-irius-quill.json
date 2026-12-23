@@ -5,39 +5,38 @@
   "faction": "Indépendant",
   "roles": [
     "Historien des Mananautes",
-    "Spécialiste des lunes",
+    "Savant des lunes",
     "Maître d’œuvre du vaisseau"
   ],
   "firstAppearance": {
     "act": "III",
     "location": "Le bastion des PJ"
   },
-  "summary": "Irius étudie les Mananautes, les explorateurs que l’Empire envoyait autrefois vers les lunes. On s’est moqué de lui pendant vingt ans. Au scénario 10, il comprend le premier comment arrêter le Numidium, le colosse d’airain du Thalmor. On a enfin besoin de lui, et il en est ravi et terrifié.",
-  "appearance": "Un Impérial long et voûté, la quarantaine, mal rasé, les yeux cernés derrière des lunettes rayées. Les livres ont déformé les poches de son manteau. Il marche en parlant, et bon courage pour le faire asseoir.",
-  "voix": "Il parle vite, commence par la conclusion et revient en arrière. « On ne peut pas partir mardi. Pardon. Je veux dire que j’ai refait le calcul, et mardi, c’est trop tôt. »",
+  "summary": "Irius étudie les Mananautes, les explorateurs que l’Empire envoyait autrefois vers les lunes. On se moque de lui depuis vingt ans. Au scénario 10, il aide le groupe à comprendre comment arrêter le Numidium, le colosse de métal du Thalmor. On a enfin besoin de lui. Il est ravi, et il a très peur.",
+  "appearance": "Un Impérial long et voûté, la quarantaine, mal rasé, les yeux cernés derrière des lunettes rayées. Il a tellement transporté de livres que ses poches pendent. Il marche en parlant, et bon courage pour le faire asseoir.",
+  "voix": "Il parle vite, commence par la fin et revient en arrière. « On ne peut pas partir mardi. Pardon. Je veux dire que j’ai refait le calcul, et mardi, c’est trop tôt. »",
   "personality": [
     "Précis",
     "Agité",
     "Honnête jusqu’à la gêne"
   ],
   "goals": [
-    "Trouver la machine de Masser, la lune rouge. Le Numidium s’arrête dès qu’on voit Masser, et il marchera plusieurs jours d’affilée à la prochaine nouvelle lune.",
+    "Trouver la machine de Masser, la grande lune rouge. Il faut la réveiller avant la prochaine nuit sans lune, quand le colosse marchera trois jours sans s’arrêter.",
     "Réunir les carnets des Mananautes avant le Thalmor.",
     "Que les personnages arrivent vivants sur Masser, et qu’ils en reviennent."
   ],
   "secrets": [
-    "Ses carnets parlent d’une machine appelée la Clé du Treillis. C’est le Pylône d’Aetherius des autres livres. Il s’en doute à partir du scénario 11 et n’en sera sûr qu’en la voyant.",
-    "À la bibliothèque, quelqu’un emprunte les mêmes livres que lui, toujours une semaine plus tôt. Ça lui fait peur. Ce sont les agents de l’archimage Vaelion Sul, qui cherche la même machine, et Irius ne le sait pas."
+    "À la bibliothèque, quelqu’un emprunte les mêmes livres que lui, toujours une semaine plus tôt. Il en a peur et ne sait pas qui c’est. Ce sont les espions de l’archimage Vaelion Sul, qui cherche la même machine.",
+    "Une page a été arrachée de son carnet, celle qui dit ce que coûte la machine. Il veut la retrouver et il a peur de la lire. Vaelion l’a."
   ],
   "useInPlay": [
-    "Caeso, l’assistant de la légate Serena, l’a envoyé au bastion. Au scénario 10, Irius montre deux livres de comptes authentiques. Le même marchand, le même mois, est ruiné dans l’un et riche dans l’autre. Un événement peut donc se dérouler de deux façons à la fois. Il annonce aussi le départ, le soir où les deux lunes s’aligneront.",
-    "Au scénario 11, il dirige la construction du vaisseau et risque sa vie pendant le dernier essai. Faites-le aimer avant cette scène.",
-    "S’il a survécu, il embarque. Aux scénarios 13 et 14, il reste dans le vaisseau et parle au groupe à travers le fragment d’éthérium. +2 à un test de Sang-froid.",
-    "Au scénario 15, il aide le groupe à comprendre ce que coûte la machine."
+    "Faites-le aimer dès le scénario 10. Il s’excuse sans arrêt et il remercie tous les ouvriers. Il peut mourir au scénario 11, et ça doit faire mal.",
+    "Il dit toujours la vérité sur les dangers du voyage, même quand on lui ordonne de se taire.",
+    "Sur la lune, il reste au vaisseau et parle au groupe à travers le fragment d’éthérium."
   ],
   "hooks": [
-    "Quelqu’un a arraché de ses carnets la page sur le prix à payer pour utiliser la Clé du Treillis. Il veut la retrouver et il a peur de la lire. Vaelion Sul la possède.",
-    "Il refuse de cacher les risques du voyage aux personnages, même si un supérieur le lui ordonne. Quelqu’un devra peut-être le défendre."
+    "Un supérieur lui reproche d’effrayer les gens avec ses calculs. Quelqu’un devra le défendre.",
+    "Au scénario 15, il accepte trop vite de rester sur la lune. Sa sœur, qui travaille à l’hospice de la capitale, lui manquerait."
   ],
   "connections": [
     {
@@ -53,17 +52,17 @@
     {
       "slug": "agent-vaelor",
       "relation": "surveillé par",
-      "note": "Cet agent du Thalmor ouvre son courrier. Irius l’a raconté à tout le monde, sauf à Caeso, le seul qui aurait pu agir."
+      "note": "Cet espion du Thalmor ouvre son courrier. Irius l’a raconté à tout le monde, sauf à Caeso, le seul qui aurait pu agir."
     },
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "le conseille",
-      "note": "Irius a les idées, Helvion construit. Donnez-leur un croquis et ils s’entendent très bien."
+      "note": "Irius a les idées, Helvion construit. Donnez-leur un croquis et on ne les entend plus de la soirée."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "convoité par lui",
-      "note": "Les agents de l’archimage empruntent les mêmes livres que lui. Vaelion connaît sa valeur et le voudrait à son service."
+      "note": "L’archimage connaît la valeur d’Irius et aimerait qu’il travaille pour lui."
     }
   ],
   "tags": [

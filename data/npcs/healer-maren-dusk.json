@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Grande ville (dispensaire de Mara)"
   },
-  "summary": "Maren tient le dispensaire de Mara, la déesse de la compassion, avec deux novices et presque rien dans les placards. Pendant la Grande Guerre, elle soignait les deux camps sans demander qui était qui. Aujourd’hui, on lui amène des gens abîmés par le Thalmor, et elle a du mal à rester neutre.",
+  "summary": "Maren tient le dispensaire de Mara, la déesse de la compassion, avec deux novices et presque rien dans les placards. Pendant la Grande Guerre, sa mère soignait les deux camps sans demander qui était qui. Maren essaie de faire pareil. Mais on lui amène des gens abîmés par le Thalmor, et elle a du mal à rester neutre.",
   "appearance": "Une Impériale solide, la soixantaine, les cheveux gris coupés court et des bras de lavandière. Elle a l’air épuisée, et pourtant elle s’arrête pour vous regarder quand vous lui parlez.",
   "voix": "Calme et pratique, elle vous met au travail en pleine conversation. « Tenez-moi ça. Non, plus haut. Et vous disiez qu’il vous suivait depuis quand ? » Elle ne fait la morale à personne.",
   "personality": [
@@ -25,15 +25,15 @@
     "Ne jamais voir une arme sortie dans son dispensaire."
   ],
   "secrets": [
-    "Elle soigne les victimes des « inspecteurs » du Thalmor et note leurs noms dans un carnet caché sous l’autel. Elle espère le donner un jour à quelqu’un qui fera payer les coupables."
+    "Elle note dans un carnet les noms des gens que les « inspecteurs » du Thalmor ont blessés. Il est caché sous l’autel. Elle espère le donner un jour à quelqu’un qui fera payer les coupables."
   ],
   "useInPlay": [
-    "Aux scénarios 4 et 5, elle soigne une Blessure par nuit, sans test, et offre un lit sans demander de nom.",
+    "Aux scénarios 4 et 5, elle soigne une Blessure par nuit, sans jet. Elle offre aussi un lit sans demander de nom, à condition qu’on porte les seaux.",
     "Elle peut cacher l’apprentie Sera Linne au scénario 4, ou la voleuse Kesta Rook au scénario 5. Elle n’a qu’une place."
   ],
   "hooks": [
     "Elle cherche quelqu’un pour porter des remèdes dans un quartier pauvre où la garde ne va plus.",
-    "Un visiteur très poli l’interroge sur ses patients et elle voudrait savoir qui il est. C’est Vaelor, l’agent du Thalmor."
+    "Un visiteur très poli l’interroge sur ses malades, et elle voudrait savoir qui il est. C’est Vaelor, l’espion du Thalmor."
   ],
   "connections": [
     {
@@ -44,12 +44,12 @@
     {
       "slug": "agent-vaelor",
       "relation": "questionnée par lui",
-      "note": "Il la questionne sur ses malades. Elle lui donne les noms de patients déjà morts."
+      "note": "Il veut savoir qui elle a soigné. Elle lui donne les noms de malades déjà morts."
     },
     {
       "slug": "apprentice-sera-linne",
       "relation": "peut la cacher",
-      "note": "Elle peut cacher cette jeune apprentie si le groupe la lui amène. Elle lui demandera seulement si elle est blessée."
+      "note": "Si le groupe lui amène cette jeune apprentie, elle la cache parmi ses aides. Elle lui demandera seulement si elle est blessée."
     }
   ],
   "scenarios": [

@@ -5,13 +5,13 @@
   "faction": "Indépendante",
   "roles": [
     "Voleuse",
-    "Informatrice contrainte"
+    "Espionne malgré elle"
   ],
   "firstAppearance": {
     "act": "II",
     "location": "Auberge de la Lanterne sourde (travail B)"
   },
-  "summary": "Kesta a vingt-deux ans et rembourse la dette de son père depuis qu’il est mort. Un jour, des Hauts-Elfes du Thalmor lui ont annoncé qu’ils avaient racheté cette dette, et qu’elle la paierait en travaillant pour eux. Elle fouille donc les voyageurs de la Lanterne sourde à la recherche de papiers scellés. Elle prend aussi les bourses, pour faire croire à du vol ordinaire. Au scénario 5, l’aubergiste Bren demande au groupe de trouver son voleur.",
+  "summary": "Kesta a vingt-deux ans. Quand son père est mort, il devait beaucoup d’argent, et le Thalmor a racheté la dette. Pour la payer, elle fouille les voyageurs de la Lanterne sourde à la recherche de papiers scellés. Elle prend aussi les bourses, pour faire croire à du vol ordinaire. Au scénario 5, l’aubergiste Bren demande au groupe de trouver son voleur.",
   "appearance": "Une Bretonne menue et pâle, aux ongles cassés, qui garde sa capuche même à table. Ses vêtements sont trop légers pour la saison et elle ne tient pas en place. Une broche de verre terni ferme son col. Tant qu’elle la porte, personne ne se rappelle son visage.",
   "voix": "D’abord elle mord, puis elle parle trop vite et trop bas. « Je sais rien, moi. Demandez à quelqu’un d’autre. » Si on ne la bouscule pas, elle raconte presque tout, et elle a l’air soulagée.",
   "personality": [
@@ -21,26 +21,26 @@
   ],
   "goals": [
     "Finir de payer la dette, même si elle n’y croit plus vraiment.",
-    "Quitter la ville à temps. Elle en sait trop, et ces gens la tueront quand elle ne leur servira plus."
+    "Quitter la ville à temps. Ces gens la tueront quand elle ne leur servira plus."
   ],
   "secrets": [
-    "Elle signale à l’inquisiteur Syllandil les papiers scellés, et toute personne qui parle des Dwemers ou d’Ammar al-Rihad, l’homme qui a volé le dossier du Thalmor. Syllandil veut retrouver ce dossier ou sa copie.",
-    "Syllandil lui a prêté la broche d’Illusion pour ce travail. Elle compte bien la garder.",
-    "Elle lui a volé une page de catalogue sur la tablette du « vaisseau éthernautique », un navire dwemer fait pour voyager entre les mondes. S’il la menace, elle le fera chanter avec. La page indique aussi comment trouver la ruine de l’Airain creux."
+    "L’inquisiteur Syllandil l’envoie chercher le dossier d’Ammar al-Rihad ou sa copie. Elle doit lui signaler les gens qui parlent d’Ammar ou des Dwemers.",
+    "Syllandil lui a prêté la broche pour ce travail. Elle compte bien la garder.",
+    "Elle lui a volé une page qui dit comment trouver la ruine de l’Airain creux. Elle la garde dans la soupente où elle dort, pour le faire chanter un jour."
   ],
   "useInPlay": [
-    "Toute l’enquête à l’auberge mène à elle. Son sort change l’Attention, la jauge de ce que le Thalmor sait du groupe : +2 si on la livre à la garde, +1 si on la cache, -2 si on la convainc de tromper Syllandil.",
-    "Athlétisme DD 14 pour la rattraper sur les toits. Discours DD 13 pour la faire changer de camp."
+    "Laissez-lui la porte ouverte et parlez doucement, elle reste. Si on essaie de l’attraper, elle file par les toits.",
+    "Elle a honte de voler chez Bren, qui la nourrit. C’est par là qu’on la touche."
   ],
   "hooks": [
-    "La page volée à Syllandil est cachée dans la soupente où elle dort, derrière la porte de service.",
-    "Si le groupe l’a cachée, elle paie sa dette dès la dernière nuit du scénario 5. Elle entre chez Syllandil avec sa broche et lui vole la description des personnages. L’Attention baisse de 1."
+    "Si le groupe l’a cachée, elle le remercie la dernière nuit du scénario 5. Elle vole chez Syllandil la description des personnages.",
+    "Au scénario 8, avoir aidé Kesta plaît à l’espionne Silene Noct."
   ],
   "connections": [
     {
       "slug": "innkeeper-bren-kastor",
-      "relation": "vole ses clients",
-      "note": "Elle vole ses clients. Il lui offre la soupe tous les soirs, et elle s’en veut."
+      "relation": "vole chez lui",
+      "note": "Il lui offre la soupe tous les soirs, et elle s’en veut."
     },
     {
       "slug": "inquisitor-syllandil",

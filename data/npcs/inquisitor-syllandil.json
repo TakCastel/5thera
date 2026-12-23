@@ -5,13 +5,13 @@
   "faction": "Thalmor",
   "roles": [
     "Inquisiteur",
-    "Responsable des achats du chantier"
+    "Fournisseur du chantier d’Alinor"
   ],
   "firstAppearance": {
     "act": "II",
     "location": "Grande ville (archives, réunions privées)"
   },
-  "summary": "Le Thalmor construit en secret une machine gigantesque sur la côte d’Alinor, sa capitale. Syllandil lui trouve des pièces dwemers et des savants. Cet ancien professeur d’histoire aime les livres et se croit raisonnable. Il obtient presque tout avec un document en règle et une conversation polie.",
+  "summary": "Le Thalmor construit en secret une machine gigantesque près d’Alinor, sa capitale. Syllandil lui trouve des pièces dwemers et des savants. Cet ancien professeur d’histoire aime les livres et se croit raisonnable. Il obtient presque tout avec un papier en règle et une conversation polie.",
   "appearance": "Un Haut-Elfe âgé, très grand, les cheveux presque blancs, le visage plutôt bienveillant. Sa robe sombre cache une armure légère. Pendant que vous parlez, il remet en ordre les papiers qui traînent.",
   "voix": "Doux et cultivé, il s’inquiète de votre confort. « Vous n’avez pas froid ? On peut faire apporter une couverture. Bien. Reprenons au début, si vous voulez bien. » Il ne menace jamais. Il repose sa question, autant de fois qu’il le faut.",
   "personality": [
@@ -22,21 +22,20 @@
   "goals": [
     "Réunir les savants et les textes que le chantier réclame.",
     "Faire partir à la date promise l’expédition vers l’Airain creux, une ruine dwemer.",
-    "Faire taire ceux qui ont lu le dossier volé. Il veut d’abord la liste complète, et préfère relâcher les personnages pour les faire suivre."
+    "Faire taire ceux qui ont lu le dossier volé. Il lui faut d’abord la liste complète."
   ],
   "secrets": [
-    "Il obéit directement à l’archimage Vaelion Sul et redoute chacune de ses lettres.",
-    "Il a racheté la dette de Kesta Rook pour qu’elle espionne les clients de la Lanterne sourde.",
+    "Il a racheté la dette de Kesta Rook et l’oblige à fouiller les voyageurs de la Lanterne sourde.",
     "Il ne sait pas ce qu’on construit avec ses pièces. Il a posé la question deux fois, puis il a eu peur d’insister. C’est le Numidium, un colosse de guerre."
   ],
   "useInPlay": [
-    "Au scénario 4, il préside la réunion secrète que le groupe espionne. Il y annonce que trois bergers, partis repérer la ruine la semaine précédente, ne sont pas rentrés.",
-    "Si le groupe est arrêté, il le fait fouiller et répète la même question : qui d’autre a lu ces papiers ? Lui mentir demande un test de Discours DD 15.",
-    "Au scénario 9, il débarque à Anvil avec une petite troupe pour voler la pierre d’éthérium, qu’il sait reconnaître. Si le mercenaire Cassian Vel est du côté du Thalmor, Cassian mène la troupe à sa place."
+    "Au scénario 4, il préside la réunion secrète que le groupe espionne.",
+    "Si le groupe est arrêté, il répète la même question : qui d’autre a lu ces papiers ? Pour lui mentir, il faut un jet de Discours DD 15. Il finit par relâcher les personnages et les fait suivre.",
+    "Au scénario 9, il dirige les voleurs de la pierre d’éthérium. Si le mercenaire Cassian Vel est retourné vers le Thalmor, Cassian prend sa place."
   ],
   "hooks": [
-    "Si les personnages lui donnent un nom, cette personne est arrêtée. S’ils lui disent où trouver une feuille du dossier, il les laisse partir poliment et les fait suivre.",
-    "Vivant au scénario 15, il écrit une histoire de la guerre. Par lettre, il propose aux personnages de relire le chapitre qui parle d’eux."
+    "Si les personnages lui donnent un nom, les soldats vont arrêter cette personne la nuit même.",
+    "Vivant au scénario 15, il écrit une histoire de la guerre. Il envoie aux personnages le chapitre qui parle d’eux et demande s’il y a des erreurs."
   ],
   "connections": [
     {
@@ -52,7 +51,7 @@
     {
       "slug": "archmage-vaelion-sul",
       "relation": "le sert",
-      "note": "Il reçoit ses ordres par lettre et craint de le décevoir."
+      "note": "Il reçoit ses ordres par lettre et redoute chacune d’elles."
     },
     {
       "slug": "thief-kesta-rook",

@@ -122,7 +122,7 @@ _JOUEURS = schema({**_B, 'dort': (0, 4, '?'), 'serre': (2, 4, '?')}, _L)
 SCHEMA = lambda joueurs: _JOUEURS(True) if joueurs else _MJ(False)
 VUES = [
     ('Dehors sur la plaine', 'Le nord est en haut. La porte est cachée au pied de la crête.', (3, 20.45, 20.6, 30.4), [1, 2, 3]),
-    ('Dans le couloir', 'On entre par le bas de l’image et on descend vers la coupole.', (8.4, 10.9, 17.6, 21.6), [4]),
+    ('Dans le couloir', 'On entre par le bas de l’image et on descend vers la coupole.', (8.4, 10.9, 17.6, 21.4), [4]),
     ('Sous la coupole', 'On arrive par le bas. Toutes les salles donnent ici.', (6.7, .6, 19.3, 11.55), [5, 8, 9]),
     ('Derrière la porte basse', 'La chambre où dormait toute l’expédition. Elle n’a pas d’autre issue.', (0, .1, 12, 7.5), [6]),
     ('Derrière l’arche', 'Les cristaux couvrent les murs. La serre n’a pas d’autre issue.', (0, .1, 12, 7.5), [7]),

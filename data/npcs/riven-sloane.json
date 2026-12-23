@@ -11,31 +11,31 @@
     "act": "I",
     "location": "Puits-Maigre, la table du coin au Seau percé"
   },
-  "summary": "Riven fabrique des faux papiers et passe des marchandises en fraude entre Hauteroche et Lenclume. L’hiver dernier, on l’a payé pour livrer six caisses à Sentinelle. Elles portaient un cachet, trois plumes autour d’un œil. Son vieux compère Tobin a voulu regarder dedans, et on l’a retrouvé mort. Riven est allé l’annoncer lui-même à sa femme. Le groupe le rencontre au scénario 3, à l’auberge de Puits-Maigre.",
+  "summary": "Riven fabrique de faux papiers et passe des marchandises en fraude entre Hauteroche et Lenclume. L’hiver dernier, on l’a payé pour livrer six caisses à Sentinelle. Elles portaient un cachet, trois plumes autour d’un œil. Son vieux compère Tobin a voulu regarder dedans, et on l’a retrouvé mort. Riven est allé l’annoncer lui-même à sa femme. Le groupe le rencontre au scénario 3, à l’auberge de Puits-Maigre.",
   "appearance": "Un Breton d’une quarantaine d’années, la barbe bien taillée, l’air fatigué et plutôt sympathique. Il range ses papiers dans les doubles coutures d’une cape banale. On oublie facilement qu’il est dans la pièce.",
   "voix": "Il parle peu, en homme d’affaires. Dès qu’il s’agit de Tobin, il devient maladroit. « Je peux vous le faire pour ce soir. » « C’était… enfin, il travaillait avec moi. Bref. »",
   "personality": [
     "Maître de lui",
     "Cynique",
-    "Serviable, contre une dette"
+    "Serviable, à condition qu’on lui doive quelque chose"
   ],
   "goals": [
     "Se faire payer en faveurs, et les réclamer le jour où il en a besoin.",
     "Trouver qui a fait tuer Tobin. Il ne sait pas encore ce qu’il fera ce jour-là."
   ],
   "secrets": [
-    "Les caisses contenaient des pièces de machines dwemers et appartenaient au Thalmor. Le dossier du groupe porte le même cachet, et il le reconnaît au premier coup d’œil.",
-    "Il a l’adresse des deux contacts de l’acte II, Celinne Fairmont, archiviste à Haltevoie, et Salim Jarin, courtier à Sentinelle. Tous deux posaient des questions sur ce cachet.",
-    "Si S’rifa est fâchée avec le groupe ou absente au scénario 3, elle est passée avant lui. Elle a vendu à Riven sa copie de la feuille qui mène à l’Airain creux."
+    "Les caisses contenaient des pièces de machines dwemers et appartenaient au Thalmor. Il reconnaît le cachet du dossier au premier coup d’œil.",
+    "Il connaît les deux contacts de l’acte II, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle. Tous deux posaient des questions sur ce cachet.",
+    "Si S’rifa est fâchée avec le groupe, elle lui a vendu sa copie de la carte. Il la donne aux personnages sans rien demander."
   ],
   "useInPlay": [
-    "Au scénario 3, sans Ammar ni S’rifa pour aider le groupe, il vient s’asseoir à leur table et leur donne les noms de Celinne et de Salim. S’il a la copie de S’rifa, il la pose devant eux et ne demande rien.",
-    "Contre une faveur, il écrit un faux avis de recherche et envoie le Thalmor sur une mauvaise piste.",
-    "Si le groupe choisit Haltevoie, il l’accompagne jusqu’aux portes et lui remet des faux papiers : +2 face au commis Oren Hale au scénario 4. Lui n’entre pas."
+    "Au scénario 3, il fait semblant de lire une lettre et il écoute tout. Si Ammar et S’rifa manquent, il vient s’asseoir et donne les deux noms.",
+    "Pour un faux avis de recherche, il demande une faveur. Pour Tobin, il ne demande rien.",
+    "Il guide le groupe jusqu’aux collines de Haltevoie et lui fabrique de faux papiers. Il n’entre jamais en ville."
   ],
   "hooks": [
-    "Si le groupe lui doit une faveur, il la réclame la dernière nuit du scénario 5. Il veut le nom du payeur des caisses, et les personnages le connaissent : l’inquisiteur Syllandil. S’ils le donnent, la dette est réglée. Riven va poser des questions trop directes, et l’Attention du Thalmor monte de 1.",
-    "S’ils refusent, il se paie autrement et vend l’heure de leur départ. L’Avance du groupe baisse de 1. Il leur laisse une lettre d’excuses, et elle est sincère."
+    "Il réclame sa faveur la dernière nuit du scénario 5. Il veut le nom de l’homme qui payait les caisses.",
+    "Si le groupe refuse, il vend l’heure de son départ et laisse une lettre d’excuses. Elle est sincère."
   ],
   "connections": [
     {
@@ -46,12 +46,12 @@
     {
       "slug": "caravan-master-razzir",
       "relation": "en affaires avec",
-      "note": "Ils prennent les mêmes routes et s’échangent nouvelles et coups de main."
+      "note": "Ils prennent les mêmes routes et s’échangent des nouvelles et des coups de main."
     },
     {
       "slug": "srifa",
       "relation": "concurrente",
-      "note": "Ils se volent des clients, puis se dépannent en cas d’ennuis."
+      "note": "Ils se volent des acheteurs, mais ils se dépannent en cas d’ennuis."
     }
   ],
   "tags": [

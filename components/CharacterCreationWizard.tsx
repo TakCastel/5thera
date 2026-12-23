@@ -238,7 +238,7 @@ function StepName({ pc, update }: StepProps) {
         <Input value={pc.name} maxLength={60} onChange={(e) => update({ name: e.target.value })} autoComplete="off" />
       </Field>
       <fieldset className="ui-field">
-        <legend className="ui-field-label">Le récit dira</legend>
+        <legend className="ui-field-label">Dans le récit, on dira</legend>
         <div className="creation-choices">
           {PRONOUNS.map((p) => (
             <ChoiceButton key={p.id} selected={pc.pronoun === p.id} onClick={() => update({ pronoun: p.id })}>
@@ -344,7 +344,7 @@ function StepSkills({ kind, pc, update }: StepProps & { kind: 'majors' | 'minors
       <StepIntro title={isMajors ? 'Compétences majeures' : 'Compétences mineures'}>
         {isMajors
           ? 'Qu’est-ce que vous faites mieux que les autres ? Prenez trois compétences. Chacune ajoute +4 à votre d20.'
-          : 'Prenez trois compétences apprises en chemin. Vous vous débrouillez, et chacune ajoute +2 à votre d20.'}
+          : 'Où est-ce que vous vous débrouillez, sans plus ? Prenez trois autres compétences. Chacune ajoute +2 à votre d20.'}
       </StepIntro>
       <p className="creation-count" role="status">
         <b>{chosen.length} sur 3</b>
@@ -404,7 +404,7 @@ function StaleStory({ pc, onReplace }: { pc: PlayerCharacter; onReplace: () => v
     <div className="creation-warning" role="alert">
       <p>
         Votre personnage a changé depuis ce récit.{' '}
-        {edited ? 'Si vous prenez le nouveau, vos retouches seront perdues.' : 'Le texte raconte encore l’ancien.'}
+        {edited ? 'Si vous prenez le nouveau, vos retouches seront perdues.' : 'Le texte parle encore de l’ancien.'}
       </p>
       <Button type="button" variant="secondary" onClick={onReplace}>
         Prendre le nouveau récit
@@ -617,8 +617,8 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
     <>
       <div className="creation-sheet-head">
         <StepIntro title="Fiche de personnage">
-          Et voilà. Ce navigateur se souvient de tout, vous pourrez revenir modifier la fiche entre deux soirées.
-          Elle tient sur deux pages.
+          Et voilà. La fiche tient sur deux pages. Ce navigateur la garde en mémoire, et vous pourrez revenir la modifier
+          entre deux soirées.
         </StepIntro>
         <div className="creation-choices">
           <Button type="button" onClick={handlePrint}>
@@ -629,13 +629,13 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
           </Button>
         </div>
         {exportError ? (
-          <p role="alert">L’image n’a pas marché. Essayez Imprimer, puis « Enregistrer en PDF ».</p>
+          <p role="alert">Impossible de créer l’image. Essayez Imprimer, puis « Enregistrer en PDF ».</p>
         ) : null}
       </div>
 
       {isStoryStale(pc) ? (
         <div className="creation-warning" role="alert">
-          <p>Votre personnage a changé, et son récit raconte encore l’ancien.</p>
+          <p>Votre personnage a changé, mais son récit parle encore de l’ancien.</p>
           <Button type="button" variant="secondary" onClick={goToStory}>
             Revoir le récit
           </Button>

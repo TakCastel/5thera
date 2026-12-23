@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes (la Récolte de nuit)"
   },
-  "summary": "Odran est fermier à Val-aux-Gerbes, à côté de la maison des Orsel. L’an dernier, il a trouvé dans un ravin des morceaux de machines dwemers et les a rapportés pour amuser ses enfants. Des pillards sont venus les chercher. Ils se sont trompés de maison et ont tué ses voisins. Le groupe le rencontre au scénario 5.",
+  "summary": "Odran est fermier à Val-aux-Gerbes, à côté de la maison des Orsel. L’an dernier, il a trouvé dans un ravin des morceaux de machines dwemers et les a rapportés pour amuser ses enfants. Des pillards sont venus les chercher. Ils se sont trompés de maison et ils ont tué ses voisins. Le groupe le rencontre au scénario 5.",
   "appearance": "Un Rougegarde d’une quarantaine d’années, grand et maigre, qui se courbe quand on lui parle. Il a les yeux rouges et une barbe de plusieurs jours. Il sursaute dès qu’on remue un outil.",
   "voix": "Il hésite beaucoup et commence toujours par un sujet sans importance. « Il fait lourd. Vous avez eu de la route, non ? » Laissez-le aller jusqu’au bout sans le brusquer, et il finit par dire la vérité.",
   "personality": [
@@ -20,22 +20,21 @@
     "Têtu quand on le pousse"
   ],
   "goals": [
-    "Il veut protéger sa femme et ses enfants.",
-    "Il voudrait se débarrasser du coffret sans que personne n’apprenne pourquoi on le cherchait.",
-    "Il voudrait se faire pardonner la mort des Orsel et ne sait pas comment."
+    "Protéger sa femme et ses enfants.",
+    "Se débarrasser du coffret sans que personne apprenne qu’on le cherchait.",
+    "Se faire pardonner la mort des Orsel. Il ne sait pas comment."
   ],
   "secrets": [
     "La nuit du meurtre, il a entendu du bruit chez les Orsel et il n’est pas sorti. Il n’en a parlé à personne. Depuis, il ne dort presque plus.",
-    "Le coffret que cherchent les pillards est caché chez lui, sous la mangeoire de l’étable.",
-    "Il peut conduire les personnages au ravin où il a trouvé ces morceaux de machines."
+    "Le coffret que cherchent les pillards est caché dans son étable, sous la mangeoire."
   ],
   "useInPlay": [
-    "Le groupe devra décider s’il dit au hameau pourquoi les Orsel sont morts. C’est le choix le plus difficile de cette affaire, laissez-lui du temps.",
-    "Pour qu’il avoue que le coffret est chez lui, Discours DD 12. En cas d’échec, il se ferme et essaie de déplacer le coffret la nuit même."
+    "Il avoue tout avec un jet de Discours DD 12. Si le jet est raté, il se ferme. À la tombée de la nuit, il essaie de déplacer le coffret tout seul, et les pillards le voient.",
+    "Le groupe devra décider s’il dit au hameau pourquoi les Orsel sont morts. Le choix est difficile, laissez du temps aux joueurs."
   ],
   "hooks": [
-    "Il donne le coffret à ceux qui lui promettent de se taire. On y trouve une tige d’airain, +2 à un seul test sur un mécanisme de l’Airain creux, la ruine du scénario 6.",
-    "Si les personnages révèlent ce qu’il a fait, il doit quitter le hameau avec sa famille. Il demande au groupe de les accompagner jusqu’à la ville, où le contact des personnages lui trouve un travail de palefrenier."
+    "Si les pillards n’ont pas eu le coffret, il le donne au groupe. On y trouve une tige d’airain, +2 à un seul jet sur un mécanisme de l’Airain creux, la ruine du scénario 6.",
+    "Si les personnages disent la vérité au hameau, il doit partir avec sa famille et leur demande de l’accompagner en ville. Leur contact lui trouve une place de palefrenier."
   ],
   "connections": [
     {
@@ -46,7 +45,7 @@
     {
       "slug": "bandit-captain-ronvek",
       "relation": "cherché par lui",
-      "note": "Ce chef de pillards est payé pour voler son coffret. Il ne sait pas encore qu’Odran l’a chez lui."
+      "note": "On paie ce chef de pillards pour voler le coffret. Il ne sait pas encore qu’Odran l’a chez lui."
     }
   ],
   "scenarios": [

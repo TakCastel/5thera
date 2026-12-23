@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes (la Récolte de nuit)"
   },
-  "summary": "Après dix ans de Légion, Ronvek est parti sans solde ni pension. Il pille avec quatre anciens camarades. Un acheteur l’a engagé pour retrouver un coffret dwemer à Val-aux-Gerbes. Il avait interdit de tuer, et son homme Skerr a étranglé les Orsel dans leur lit. Ronvek a honte. Il a aussi peur de Skerr, et il ne l’a pas puni.",
+  "summary": "Après dix ans de Légion, Ronvek est parti sans solde ni pension. Il pille avec quatre anciens camarades. Un acheteur l’a engagé pour retrouver un coffret dwemer à Val-aux-Gerbes. Il avait interdit de tuer, mais son homme Skerr a étranglé les Orsel dans leur lit. Ronvek a honte, et Skerr lui fait trop peur pour qu’il le punisse.",
   "appearance": "Un Nordique large d’épaules, proche de la cinquantaine, la barbe blonde qui grisonne. La nuit, il se couvre les joues de cendre pour passer pour un draugr, un mort-vivant. Sans la cendre, on voit surtout un homme fatigué.",
   "voix": "Il donne des ordres courts, à voix basse, et se répète quand il est inquiet. « On prend le coffret et on s’en va. J’ai dit on s’en va. » Si on discute, il parle franchement et ne se cherche pas d’excuses.",
   "personality": [
@@ -20,21 +20,20 @@
     "Vite parti quand ça tourne mal"
   ],
   "goals": [
-    "Il veut être payé. Il doit de l’argent à ses hommes.",
-    "Il doit livrer le coffret intact, et il ne l’a toujours pas trouvé.",
-    "Il refuse d’être pendu pour les meurtres de Skerr."
+    "Être payé. Il doit de l’argent à ses hommes.",
+    "Livrer le coffret intact. Il ne l’a toujours pas trouvé.",
+    "Ne pas être pendu pour les meurtres de Skerr."
   ],
   "secrets": [
-    "Son acheteur, un homme en gris, l’attend à la borne sept, une vieille pierre sur le chemin des mines. Il travaille pour Vaelor, l’agent du Thalmor. Son billet porte le même cachet que le dossier des personnages, trois plumes autour d’un œil.",
-    "Au dos du billet, Ronvek a noté deux mots entendus chez l’acheteur, « tablette » et « vaisseau éthernautique ». Il ne sait pas ce qu’ils veulent dire.",
+    "Son acheteur l’attend la nuit à la borne sept, une vieille pierre sur le chemin des mines. C’est un homme de Vaelor, l’espion du Thalmor.",
+    "Ronvek garde sur lui le billet de cet acheteur. On y voit le cachet aux trois plumes et le chemin de l’Airain creux. Au dos, il a noté deux mots qu’il ne comprend pas, « tablette » et « vaisseau éthernautique ».",
     "Il a lancé lui-même la rumeur des draugr, pour que les gens restent enfermés chez eux."
   ],
   "useInPlay": [
-    "Le groupe le croise au scénario 5, s’il accepte de défendre le hameau. On peut arrêter le combat en lui parlant, avec un test de Discours DD 13, et +2 si quelqu’un accuse Skerr du meurtre.",
-    "Il porte sur lui le billet de l’acheteur et un croquis du chemin qui part de la borne sept. Le groupe en a besoin pour trouver la ruine de l’Airain creux."
+    "Le groupe l’affronte au scénario 5, s’il défend le hameau. On peut arrêter le combat en lui parlant, avec un jet de Discours DD 13, et +2 si quelqu’un accuse Skerr du meurtre.",
+    "Si on le laisse partir, il livre Skerr et donne son billet."
   ],
   "hooks": [
-    "Il livre Skerr si on le laisse partir. Le hameau devra ensuite décider quoi faire de l’assassin.",
     "S’il s’échappe sans avoir été payé, faites-le revenir plus tard. Il cherchera du travail auprès du groupe, ou une revanche."
   ],
   "connections": [
@@ -46,12 +45,12 @@
     {
       "slug": "farmer-hadrin-sel",
       "relation": "cherche son coffret",
-      "note": "Odran possède le coffret. Ronvek l’a cru chez les Orsel, ses voisins, et ils en sont morts."
+      "note": "Odran a le coffret. Ronvek l’a cru chez ses voisins, les Orsel, et ils en sont morts."
     },
     {
       "slug": "elder-mira-tilsen",
       "relation": "pille son hameau",
-      "note": "Il pille le hameau dont elle est la doyenne. Il a laissé le grain aux habitants, en se disant que ce serait moins grave."
+      "note": "Il pille le hameau dont elle est la doyenne. Il a laissé le grain aux habitants et se dit que c’est moins grave."
     }
   ],
   "stats": {

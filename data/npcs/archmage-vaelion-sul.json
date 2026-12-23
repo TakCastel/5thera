@@ -12,7 +12,7 @@
     "act": "IV",
     "location": "La salle du Pylône d’Aetherius, sur Masser"
   },
-  "summary": "Vaelion enseignait la magie à Alinor. Il a envoyé soixante élèves à la Grande Guerre, et quatre sont rentrés. Depuis, il en veut à l’Empire d’exister. Devenu archimage du Thalmor, il a reconstruit le Numidium, un colosse dont les pas mélangent plusieurs versions du monde. Sur la lune Masser, le Pylône d’Aetherius permet de choisir la vraie. Il veut celle où l’Empire n’est jamais né.",
+  "summary": "Vaelion enseignait la magie à Alinor. Il a envoyé soixante élèves à la Grande Guerre, et quatre sont rentrés. Devenu archimage du Thalmor, il a reconstruit le Numidium, un colosse de métal dont les pas mélangent plusieurs histoires du monde. Sur la lune Masser, une vieille machine, le Pylône d’Aetherius, permet d’en choisir une. Il veut celle où l’Empire n’est jamais né.",
   "appearance": "Un très grand Haut-Elfe, déjà vieux, les joues creuses et les cheveux blancs attachés dans le cou. Sa robe ivoire le protège du Vide, l’espace glacé entre Nirn et les lunes. L’ourlet est taché de cendre. Il regarde les gens quand ils lui parlent.",
   "personality": [
     "Poli",
@@ -20,24 +20,25 @@
     "Incapable d’imaginer qu’il se trompe"
   ],
   "goals": [
-    "Il veut un monde sans Empire, où ses soixante élèves ne sont jamais partis à la guerre. Il ne parle d’eux que si on lui demande pourquoi il fait tout cela.",
-    "Il lui faut la clé du Pylône, le fragment d’éthérium de l’Airain creux. Il l’a fait chercher au scénario 7, l’a perdu au plus tard à Anvil et vient le prendre au groupe sur Masser.",
-    "Son projet effacerait des millions de gens. Il se répète qu’ils n’auraient jamais existé et que c’est moins grave que de les tuer."
+    "Créer un monde sans Empire, où ses soixante élèves ne sont jamais partis à la guerre. Il ne parle d’eux que si on lui demande pourquoi il fait tout cela.",
+    "Prendre au groupe le fragment d’éthérium de l’Airain creux. C’est la clé du Pylône.",
+    "Ne pas trop penser aux millions de gens que son plan effacerait. Il se répète qu’ils n’auraient jamais existé et que c’est moins grave que de les tuer."
   ],
   "secrets": [
-    "Il voyage dans un Oiseau du soleil, un très vieux navire volant des Elfes, ranimé par une magie interdite. Le vaisseau est à moitié vivant et il souffre. Vaelion n’en est pas fier. Sans la grosse pierre d’éthérium d’Anvil, il le fait voler avec sa propre magie et arrive épuisé.",
+    "Il voyage dans un Oiseau du soleil, un très vieux navire volant des Elfes, ranimé par une magie interdite. Le navire est à moitié vivant et il souffre. Sans la grosse pierre d’Anvil, Vaelion doit le porter avec sa propre magie, et il arrive épuisé.",
     "On ne peut rejoindre Masser que le soir où les deux lunes s’alignent. Il attend cette nuit depuis onze ans et part quelques heures après les personnages.",
-    "Il a retrouvé dans de vieux livres les gestes qui éveillent le Pylône. Chacun de ses gardes en porte un morceau cousu dans la manche, au cas où il mourrait avant la fin.",
-    "Il n’est pas certain que ses propres alliés existent dans le monde qu’il prépare. Si son officière Larethil lui pose la question, il ment."
+    "Il a découpé un dessin qui montre comment éveiller le Pylône et cousu les morceaux dans les manches de ses gardes. Ils pourraient finir sans lui.",
+    "Il n’est pas certain que ses alliés existent dans le monde qu’il prépare. Si son officière Larethil lui pose la question, il ment."
   ],
   "useInPlay": [
-    "Annoncez-le tôt. Il a signé l’ordre du dossier au scénario 1. Au scénario 7, sa lettre au mercenaire Cassian Vel finit par « Le ciel n’attend pas les empires ». Au scénario 9, en pleine bataille, on entend la phrase de sa bouche.",
-    "Au scénario 14, il discute d’abord. Il offre à un personnage la vie qu’il aurait eue sans son arrestation, et il peut vraiment la lui donner. Dans la salle du Pylône, les mensonges font pâlir la lumière. Elle ne pâlit qu’une fois avec lui, quand il promet que Larethil existera encore.",
-    "Dès que quelqu’un pose la main sur la colonne pour la dernière étape de l’éveil, il se tait et attaque. Il vise ceux qui travaillent sur la machine et tente d’arracher le fragment d’éthérium, la seule clé."
+    "Annoncez-le tôt. Son nom est au bas de l’ordre du scénario 1. Sa phrase « Le ciel n’attend pas les empires » termine une lettre au scénario 7, et toute la ville d’Anvil l’entend de sa bouche au scénario 9.",
+    "Au scénario 14, il discute avant de se battre. Il offre à un personnage la vie qu’il aurait eue sans son arrestation, et il peut vraiment la lui donner.",
+    "Dans la salle du Pylône, un mensonge fait pâlir la lumière. Avec lui, elle ne pâlit qu’une fois, quand il promet à Larethil qu’elle existera encore.",
+    "Dès qu’on touche la colonne pour la dernière étape, il attaque. Il vise ceux qui travaillent sur la machine et cherche à leur arracher le fragment."
   ],
   "hooks": [
-    "S’il est vivant au scénario 15, il propose de s’asseoir lui-même dans le siège du Pylône. Personne du groupe n’aurait à rester sur la lune. C’est un piège : ce siège commande aussi le Numidium, et il s’en servirait pour effacer l’Empire.",
-    "Son carnet contient une page arrachée aux notes de l’érudit Irius Quill. Elle dit ce que coûte l’usage du Pylône. Mort, il l’a sur lui. Vivant, il la tend au groupe si ni Irius ni la magistère Calara ne sont là pour l’expliquer."
+    "S’il est vivant au scénario 15, il propose de s’asseoir dans le siège du Pylône à la place d’un personnage. C’est un piège. Ce siège commande aussi le Numidium, et il s’en servirait pour effacer l’Empire.",
+    "Son carnet contient la page qui manquait à l’érudit Irius Quill, celle qui dit ce que coûte le Pylône. S’il est mort, on la trouve sur lui. Vivant, il la tend au groupe quand personne d’autre ne peut l’expliquer."
   ],
   "connections": [
     {
@@ -47,8 +48,8 @@
     },
     {
       "slug": "agent-vaelor",
-      "relation": "son agent",
-      "note": "Vaelor espionne pour lui dans l’Empire. Il lit avec plaisir ses rapports bien écrits."
+      "relation": "son espion",
+      "note": "Vaelor espionne pour lui dans l’Empire. Il lit avec plaisir ses rapports bien écrits, et il y répond rarement."
     },
     {
       "slug": "inquisitor-syllandil",
@@ -68,7 +69,7 @@
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "veut la faire taire",
-      "note": "Elle l’a suivi trois mois. Il l’avait vue dès le début et voulait savoir qui l’envoyait. Maintenant elle en sait trop, et il veut la faire taire."
+      "note": "Elle l’a suivi trois mois. Il l’avait vue dès le début et voulait savoir qui l’envoyait. Maintenant, elle en sait trop."
     }
   ],
   "tags": [

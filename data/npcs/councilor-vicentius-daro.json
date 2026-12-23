@@ -12,7 +12,7 @@
     "act": "III",
     "location": "Cité impériale, salle des Sceaux"
   },
-  "summary": "Daro siège depuis plus de vingt ans au Conseil des Anciens et garde les sceaux de l’Empire. D’un tampon, il finance un projet ou le fait disparaître. Il a vu la capitale se soulever après la Grande Guerre et il en a encore peur. Au scénario 8, il propose son aide au groupe. Si l’affaire devient publique, il l’abandonnera avec de vrais regrets.",
+  "summary": "Daro siège au Conseil des Anciens et garde les sceaux de l’Empire. D’un coup de cachet, il finance une affaire ou la fait disparaître. Enfant, après la Grande Guerre, il a vu la foule brûler un quartier de la capitale, et il en a encore peur. Au scénario 8, il propose son aide au groupe. Si l’affaire devient publique, il l’abandonnera avec de vrais regrets.",
   "appearance": "Un homme corpulent d’environ soixante-dix ans, en robe pourpre, qui s’assoit dès qu’il peut. Avec son visage rond et ses joues roses, on dirait un grand-père, et beaucoup de gens s’y sont laissé prendre.",
   "voix": "Il parle lentement, offre à manger et change de sujet quand une question le gêne. « Reprenez une poire, elles viennent de chez ma sœur. Nous disions donc que vous aviez cette tablette avec vous ? »",
   "personality": [
@@ -21,25 +21,23 @@
     "Prédateur en politique"
   ],
   "goals": [
-    "Il veut éviter la panique dans la capitale, quitte à mentir.",
-    "Il veut enfermer dans un coffre du Conseil la tablette dwemer où sont gravés les plans du vaisseau.",
-    "Il aimerait utiliser le groupe contre ses rivaux, à commencer par la légate Serena Aquilios."
+    "Éviter la panique dans la capitale, quitte à mentir.",
+    "Enfermer dans un coffre du Conseil la tablette dwemer où sont gravés les plans du vaisseau.",
+    "Se servir du groupe contre ses rivaux, à commencer par la légate Serena Aquilios."
   ],
   "secrets": [
-    "Il a signé la lettre ordonnant au capitaine Varo de cacher Ammar à Fort Brisegrès. Si on lui pose la question, il avoue et ajoute qu’il recommencerait. Après l’incendie, il a aussi envoyé un homme vérifier la liste des morts, pour savoir si le dossier circulait encore.",
-    "Après la chute du fort, le Conseil a ordonné aux survivants de parler d’un simple incendie. Daro craignait que la vérité déclenche la guerre.",
-    "Il sait qu’un bureau du palais laisse fuir des renseignements. Il envoie à chacun une fausse information différente et regarde laquelle ressort.",
-    "Au scénario 9, la guerre éclate malgré tout. Il comprend que sa prudence a fait perdre un temps précieux et n’ose pas l’avouer."
+    "Il a fait enfermer Ammar à Fort Brisegrès sans que son nom soit écrit nulle part, sauf dans sa lettre au capitaine Varo. Si on lui pose la question, il avoue et ajoute qu’il recommencerait.",
+    "Après l’incendie, le Conseil a ordonné aux survivants de parler d’un accident. Daro a aussi envoyé un homme lire la liste des prisonniers, pour savoir ce qu’Ammar était devenu.",
+    "Au scénario 9, la guerre éclate malgré tout. Il comprend que son silence a fait perdre un temps précieux et n’ose pas l’avouer."
   ],
   "useInPlay": [
-    "Au scénario 8, il demande la tablette originale, ou à défaut le journal des Dwemers. Il offre de l’or, l’accès aux archives et un vieil arsenal pour construire le vaisseau. Il fait aussi annuler le vote qui devait confisquer les trouvailles du groupe. Si l’affaire devient publique avant le départ, il rompt l’accord.",
-    "La lettre trouvée chez Varo donne +2 au test de Discours avec lui. Il ferait beaucoup pour qu’elle ne sorte pas de la pièce.",
-    "Au scénario 10, il ne se déplace pas. On lit sa lettre devant le conseil du bastion, et il demande de ne rien dire à la population."
+    "Au scénario 8, il veut la tablette originale, ou à défaut le journal des Dwemers. En échange, il fait annuler le vote qui devait confisquer les trouvailles du groupe. Il offre aussi de l’or, ses archives et un vieil arsenal pour construire le vaisseau.",
+    "La lettre trouvée chez Varo donne +2 pour le convaincre. Il ferait beaucoup pour qu’elle ne sorte pas de la pièce.",
+    "Au scénario 10, il ne se déplace pas. Il écrit au conseil du bastion qu’il faut cacher le géant à la population."
   ],
   "hooks": [
-    "Il peut faire ouvrir au groupe des archives interdites, pour une heure et sous la surveillance d’un employé.",
     "S’il lui faut un héros à montrer à la foule, ou un coupable à lui livrer, il donne le nom d’un des personnages au crieur public.",
-    "Au scénario 15, si le groupe avait un accord avec lui et si le secret a tenu jusqu’au départ, il rend la tablette. Sinon, il nie l’avoir jamais reçue."
+    "Au scénario 15, si le groupe a tenu sa langue, il rend ce qu’on lui avait confié. Sinon, il jure qu’il n’est au courant de rien."
   ],
   "connections": [
     {
@@ -50,7 +48,7 @@
     {
       "slug": "legate-serena-aquilios",
       "relation": "rivale au Conseil",
-      "note": "Ils s’opposent au Conseil depuis des années. Il la trouve honnête et dangereuse, et il le lui a déjà dit."
+      "note": "Ils se disputent au Conseil depuis des années. Il la trouve honnête et dangereuse, et il le lui a déjà dit."
     }
   ],
   "tags": [

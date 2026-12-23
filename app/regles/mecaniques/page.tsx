@@ -15,17 +15,17 @@ const MARTIALES: readonly Competence[] = [
   {
     nom: 'Combat au contact',
     usage: 'Frapper à l’épée, à la hache, à la masse, à la lance, à la dague ou à coups de poing.',
-    exemple: 'Attaquer un ennemi (contre sa Garde), ou désarmer un ivrogne sans lui faire de mal (DD 12).'
+    exemple: 'Attaquer un ennemi (le DD est sa Garde), ou désarmer un ivrogne sans lui faire de mal (DD 12).'
   },
   {
     nom: 'Archerie',
     usage: 'Tirer à l’arc, à l’arbalète ou à la fronde, lancer un javelot.',
-    exemple: 'Attaquer de loin (contre la Garde), ou couper une corde d’une flèche (DD 15).'
+    exemple: 'Attaquer de loin (le DD est la Garde de la cible), ou couper une corde d’une flèche (DD 15).'
   },
   {
     nom: 'Défense',
     usage: 'Parer, bloquer au bouclier, encaisser et bouger en armure lourde.',
-    exemple: 'Éviter un coup (contre l’Attaque), ou tenir une porte pendant que les autres passent (DD 12).'
+    exemple: 'Éviter un coup (le DD est l’Attaque de l’ennemi), ou tenir une porte pendant que les autres passent (DD 12).'
   },
   {
     nom: 'Athlétisme',
@@ -34,8 +34,8 @@ const MARTIALES: readonly Competence[] = [
   },
   {
     nom: 'Survie',
-    usage: 'Trouver son chemin, pister, chasser, camper, soigner avec des bandages et des plantes.',
-    exemple: 'Trouver de l’eau dans des collines sèches (DD 10), ou stabiliser un compagnon à terre (DD 10).'
+    usage: 'Trouver son chemin, pister, chasser, camper, faire un bandage, préparer une potion.',
+    exemple: 'Trouver de l’eau dans des collines sèches (DD 10), ou relever un compagnon tombé au combat (DD 10).'
   }
 ]
 
@@ -71,7 +71,7 @@ const MAGIQUES: readonly Competence[] = [
   {
     nom: 'Destruction',
     usage: 'Lancer du feu, du givre ou de la foudre sur un ennemi ou sur un obstacle.',
-    exemple: 'Attaquer (contre la Garde), ou dégager une chaîne prise dans la glace (DD 10).'
+    exemple: 'Attaquer (le DD est la Garde de la cible), ou dégager une chaîne prise dans la glace (DD 10).'
   },
   {
     nom: 'Guérison',
@@ -85,7 +85,7 @@ const MAGIQUES: readonly Competence[] = [
   },
   {
     nom: 'Conjuration',
-    usage: 'Appeler un serviteur ou une arme d’Oblivion, le monde des démons, et les y renvoyer. Relever un mort.',
+    usage: 'Appeler un serviteur ou une arme d’Oblivion, le monde des Daedra (des démons, ou presque), et les y renvoyer. Relever un mort.',
     exemple: 'Faire apparaître une dague magique dans votre main au fond d’un cachot (DD 10).'
   },
   {
@@ -129,10 +129,10 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Votre personnage a quinze compétences, rangées en trois familles. Quand vous faites un jet, vous ajoutez le niveau de celle qui sert. Si le jet et le DD ne vous disent rien, commencez par <Link href="/regles">la page des règles</Link>.
+          Il y a quinze compétences, rangées en trois familles. Quand vous faites un jet, vous lancez un dé à vingt faces et vous ajoutez votre niveau dans celle qui sert. Si le mot DD ne vous dit rien, commencez par <Link href="/regles">la page des règles</Link>.
         </p>
         <p>
-          Vous pouvez tout tenter, même avec 0. Un mage sans Athlétisme a le droit de sauter par la fenêtre, il aura seulement moins de chances de bien retomber. Pour un sort, en revanche, il faut au moins 1 dans son école.
+          Vous pouvez tout tenter, même avec 0. Un mage sans Athlétisme a le droit de sauter par la fenêtre, il a juste moins de chances de bien retomber. Seuls les sorts demandent au moins 1 dans leur école de magie.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -174,21 +174,21 @@ export default function Page() {
 
       <BookSection title="Compétences martiales">
         <p>
-          Elles servent à se battre et à voyager. Même un groupe de savants sera content d’avoir quelqu’un qui sait allumer un feu sous la pluie.
+          Elles servent à se battre et à voyager. Même un groupe de savants est content d’avoir avec lui quelqu’un qui sait allumer un feu sous la pluie.
         </p>
         <Tableau liste={MARTIALES} />
       </BookSection>
 
       <BookSection title="Compétences discrètes">
         <p>
-          Les voleurs et les diplomates se partagent cette famille, et ils ont plus de points communs qu’ils ne veulent l’admettre. Si vous hésitez, prenez Perception. C’est la compétence qu’on lance le plus.
+          Les voleurs et les diplomates se partagent cette famille, et ils ont plus de points communs qu’ils ne veulent l’admettre. Si vous hésitez, prenez Perception, elle sert à toutes les séances.
         </p>
         <Tableau liste={DISCRETES} />
       </BookSection>
 
       <BookSection title="Écoles de magie">
         <p>
-          Chaque école est une compétence à part. Vous pouvez n’en prendre qu’une, comme un soldat qui aurait appris à refermer les plaies entre deux batailles.
+          Il y en a cinq, et chacune est une compétence à part. Vous pouvez n’en prendre qu’une, comme un soldat qui aurait appris à refermer les plaies entre deux batailles.
         </p>
         <Tableau liste={MAGIQUES} />
         <p>
@@ -198,7 +198,7 @@ export default function Page() {
 
       <BookSection title="Le Savoir">
         <p>
-          Votre personnage connaît vraiment un sujet, grâce à son métier, à sa famille ou à de mauvaises fréquentations. Il a +4 dans ce domaine et 0 dans les autres. Choisissez dans cette liste, ou proposez autre chose au MJ.
+          En plus des quinze compétences, votre personnage connaît à fond un sujet. Il le tient de son métier, de sa famille ou de mauvaises fréquentations. Il a +4 dans ce domaine et 0 dans les autres. Choisissez dans cette liste, ou proposez autre chose au MJ.
         </p>
         <ul>
           <li>les Dwemers, un peuple d’ingénieurs disparu dont on fouille les ruines</li>
@@ -211,27 +211,27 @@ export default function Page() {
           <li>l’histoire elfique</li>
         </ul>
         <p>
-          Le Savoir sert à déchiffrer un texte, à reconnaître un objet ou à comprendre une machine. Quand le sujet est en plein dans votre domaine, le MJ vous dit l’essentiel sans jet. Vous lancez le dé pour en apprendre plus.
+          On s’en sert pour déchiffrer un texte, reconnaître un objet ou comprendre une machine. Quand le sujet est en plein dans votre domaine, le MJ vous dit l’essentiel sans jet. Vous lancez le dé si vous voulez en apprendre plus.
         </p>
         <p>
-          Vous connaissez les Dwemers et une porte de métal vous barre la route ? Le MJ vous dit qu’elle marche à la vapeur. Un jet réussi vous montre la valve à tourner.
+          Par exemple, vous connaissez les Dwemers et une de leurs portes en métal vous barre la route. Le MJ vous dit qu’elle marche à la vapeur. Si vous réussissez un jet, vous trouvez aussi quel robinet tourner.
         </p>
         <RuleBox label="Règle" title="Rater un jet de Savoir">
           <p>
-            Un mauvais dé ne doit pas bloquer l’enquête. Si le groupe a besoin d’un indice pour continuer, le MJ le donne quand même, avec un ennui. La lecture a pris des heures, ou il a fallu interroger un libraire qui ira tout répéter.
+            Un mauvais dé ne doit pas bloquer l’histoire. Si le groupe a besoin d’un indice pour continuer, le MJ le donne quand même et ajoute un ennui. La lecture a pris des heures, ou il a fallu demander à un libraire qui ira tout répéter.
           </p>
           <p>
-            Le personnage peut aussi avoir mal compris un passage. Le MJ prévient alors les joueurs qu’il y a une erreur quelque part.
+            Le MJ peut aussi décider que le personnage a mal compris un passage. Dans ce cas, il prévient les joueurs qu’il y a une erreur quelque part.
           </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="Le Sang-froid">
         <p>
-          Un mort se relève. Un Daedra vous appelle par votre nom. Même un vétéran peut perdre ses moyens, et le MJ demande un test de Sang-froid. Lancez 1d20 et ajoutez votre meilleure école de magie ou votre Perception, comme vous préférez.
+          Un mort se relève, ou un Daedra vous appelle par votre nom. Même un vieux soldat peut perdre ses moyens. Le MJ demande alors un test de Sang-froid et annonce un DD. Le Sang-froid n’a pas de niveau à lui sur votre fiche : lancez 1d20 et ajoutez votre meilleure école de magie ou votre Perception, comme vous préférez.
         </p>
         <p>
-          Si vous réussissez, vous tenez bon. Si vous ratez, vous avez -2 à tous vos jets jusqu’à ce qu’un allié vous aide. Il y passe son action et vous dit une phrase qui compte pour vous. Son joueur la dit vraiment, à voix haute, et le -2 disparaît.
+          Si vous réussissez, vous tenez bon. Si vous ratez, vous avez -2 à tous vos jets jusqu’à ce qu’un allié vienne vous aider. Il y passe son action et vous dit une phrase qui compte pour vous. Son joueur la dit vraiment, à voix haute, et le -2 disparaît.
         </p>
         <p>
           « Regarde-moi. Tu as promis à ta fille de rentrer. » Prenez votre temps, ce sont souvent les plus beaux moments de la partie.
@@ -241,7 +241,7 @@ export default function Page() {
         </p>
       </BookSection>
 
-      <BookSection title="Laquelle lancer ?">
+      <BookSection title="Quelle compétence lancer ?">
         <p>On hésite souvent entre deux compétences. Voici les cas les plus fréquents.</p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -258,7 +258,7 @@ export default function Page() {
               </tr>
               <tr>
                 <td>Savoir si on vous ment</td>
-                <td>Perception, DD 10 + le Discours du PNJ</td>
+                <td>Perception. Le DD est 10 + le Discours du menteur</td>
               </tr>
               <tr>
                 <td>Lire un texte ancien, reconnaître un symbole</td>
@@ -270,7 +270,7 @@ export default function Page() {
               </tr>
               <tr>
                 <td>Soigner sans magie</td>
-                <td>Survie, pour stabiliser seulement</td>
+                <td>Survie, seulement pour relever quelqu’un qui est à terre</td>
               </tr>
               <tr>
                 <td>Enfoncer une porte, porter un blessé</td>
@@ -284,7 +284,7 @@ export default function Page() {
           </table>
         </div>
         <p>
-          Si deux compétences conviennent, le joueur choisit. Le MJ peut changer le DD et les suites. Une porte enfoncée à l’épaule s’ouvre plus vite qu’une serrure crochetée, et tout le couloir l’a entendue.
+          Si deux compétences conviennent, le joueur choisit. Le MJ peut changer le DD et les conséquences. Enfoncer une porte va plus vite que crocheter sa serrure, mais tout le couloir l’entend.
         </p>
       </BookSection>
     </BookPage>

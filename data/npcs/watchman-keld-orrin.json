@@ -10,7 +10,7 @@
     "act": "I",
     "location": "Puits-Maigre, l’entrée de la rue"
   },
-  "summary": "Keld surveille la route de Puits-Maigre, un petit village de Lenclume. Il a perdu deux frères à la guerre contre le Domaine aldmeri, le pays des Hauts-Elfes. Il lui reste une lance, une cloche et soixante voisins à protéger. Au matin du scénario 3, le groupe arrive devant lui après une nuit de fuite. Votre passé ne l’intéresse pas. Il veut savoir si on vous suit.",
+  "summary": "Keld surveille la route de Puits-Maigre, un petit village de Lenclume. La guerre contre les Hauts-Elfes a pris deux frères de son père, et on en parle encore à table. Il a une lance, une cloche et soixante voisins à protéger. Au matin du scénario 3, le groupe arrive devant lui après une nuit de fuite. Votre passé ne l’intéresse pas. Il veut savoir si on vous suit.",
   "appearance": "Un Rougegarde sec d’une cinquantaine d’années, le visage ridé par le soleil. Son écharpe a dû être bleue et ses bottes ont été ressemelées plusieurs fois. Pendant que vous lui parlez, il regarde la route par-dessus votre épaule.",
   "voix": "Il parle lentement et laisse de longs blancs. Les gens nerveux se dépêchent de les remplir. « Vous venez d’où ? » « Hm. Et vos chevaux, ils sont restés là-bas ? »",
   "personality": [
@@ -23,16 +23,17 @@
     "Protéger les familles. Si l’affaire est grave, il leur demandera leur avis."
   ],
   "secrets": [
-    "Des bandits menaçaient Puits-Maigre. Keld a accepté leur argent et leur a indiqué une autre route. Ils ont brûlé le hameau qui s’y trouvait. Il n’en a jamais parlé, il y pense toutes les nuits, et depuis il ne supporte plus les menteurs.",
-    "Il a vu grandir Fenn, le jeune déserteur que le groupe trouve blessé dans les collines au scénario 2. Il lui avait déconseillé de s’engager. Si on lui ramène Fenn vivant, il laisse entrer tout le monde sans se méfier."
+    "Des bandits menaçaient Puits-Maigre. Keld a pris leur argent et leur a indiqué une autre route. Ils ont brûlé le hameau qui s’y trouvait. Il n’en a jamais parlé, il y pense toutes les nuits, et depuis il ne supporte plus les menteurs.",
+    "Il a vu grandir Fenn, le jeune déserteur que le groupe trouve dans les collines au scénario 2. Il lui avait déconseillé de s’engager."
   ],
   "useInPlay": [
-    "Au scénario 3, il est le premier habitant que le groupe rencontre. Dites-lui la vérité et il vous laisse entrer, prêt à vous croire plus tard. S’il découvre un mensonge, il ne vous quitte plus des yeux.",
-    "Trois soldats du Thalmor déguisés en marchands arrivent ensuite. S’il apprend qui ils sont, il sonne la cloche, et une vingtaine d’habitants les raccompagnent à la frontière. Ils rentrent vivants. S’ils ont vu les personnages, le scénario 4 commence avec 1 point d’Attention."
+    "Il pose une question, puis il attend. Dites-lui la vérité et il vous croira plus tard. S’il sent un mensonge, il laisse entrer le groupe et ne le quitte plus des yeux.",
+    "Ramenez-lui Fenn vivant et il oublie toute sa méfiance.",
+    "Il ne sonnera pas la cloche sans preuve que les marchands viennent du Thalmor. L’avis de recherche en est une."
   ],
   "hooks": [
-    "Si le groupe est entré en mentant ou en se cachant, il ferme les yeux à une condition : régler un problème du village.",
-    "Montrez-lui l’avis de recherche. Aucun officier ne l’a signé, et le cachet n’est ni celui de l’Empire ni celui de Sentinelle. Il comprend que ces recherches n’ont rien d’officiel."
+    "Si le groupe est entré en mentant ou en se cachant, il passe l’éponge à une condition : régler un problème du village.",
+    "Si la cloche a sonné, le Thalmor reviendra. Keld organise des tours de garde dès le soir même."
   ],
   "connections": [
     {
@@ -43,7 +44,7 @@
     {
       "slug": "hadring",
       "relation": "voisin",
-      "note": "Il lui demande souvent conseil et redoute ses colères. Il sait que des lances sont cachées dans la forge."
+      "note": "Il lui demande souvent conseil et redoute ses colères. Il sait que des lances sont cachées sous le charbon de la forge."
     }
   ],
   "tags": [

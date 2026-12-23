@@ -1,17 +1,16 @@
 {
   "slug": "operative-elyndor",
-  "name": "Agent Elyndor",
+  "name": "Elyndor",
   "race": "Haut-Elfe (Altmer)",
   "faction": "Thalmor",
   "roles": [
-    "Infiltré",
-    "Chargé de récupérer le dossier"
+    "Espion"
   ],
   "firstAppearance": {
     "act": "I",
     "location": "Fort Brisegrès, les casiers"
   },
-  "summary": "Quand le Thalmor veut entrer quelque part sans se battre, il envoie Elyndor. Il a fait du théâtre dans sa jeunesse et il adore toujours les costumes. Un mois avant l’attaque de Fort Brisegrès, déguisé en marchand, il a acheté au gardien Brolin le plan des conduits du fort. Il y entre par là au scénario 1 pour reprendre le dossier volé. Il préfère un arrangement à un meurtre, et il a très peur de mourir pour des papiers qu’on lui interdit de lire.",
+  "summary": "Quand le Thalmor veut entrer quelque part sans se battre, il envoie Elyndor. Il a fait du théâtre dans sa jeunesse et il adore toujours les costumes. Un mois avant l’attaque de Fort Brisegrès, déguisé en marchand, il a acheté au gardien Brolin le plan du passage secret. Au scénario 1, il entre par là pour reprendre le dossier volé. Il a très peur de mourir pour des papiers qu’on lui interdit de lire.",
   "appearance": "Un jeune Haut-Elfe, petit pour son peuple. Il cache une armure légère sous une cape de marchand un peu usée. Il a le sourire facile et un visage aimable qu’on oublie dès qu’il a tourné le coin.",
   "voix": "Il parle bas, avec bonne humeur. Plus il a peur, plus il bavarde. « Attendez, attendez. On peut sûrement s’entendre. » « Merci, c’est très gentil à vous. »",
   "personality": [
@@ -20,7 +19,7 @@
     "Patient"
   ],
   "goals": [
-    "Rapporter le dossier à l’officière Larethil, cachet intact. Il ignore que S’rifa l’a décollé puis recollé il y a trois semaines.",
+    "Rapporter le dossier à la justicière Larethil, cachet intact. Il ne sait pas que S’rifa l’a décollé puis recollé il y a trois semaines.",
     "Que personne ne retienne son visage. Un espion connu est un espion au chômage."
   ],
   "secrets": [
@@ -28,30 +27,30 @@
     "Il porte sur lui une liste de marchands de Haltevoie et de Sentinelle. Ils vendent des pièces de machines dwemers au Thalmor."
   ],
   "useInPlay": [
-    "Au scénario 1, il trouve le dossier dans la salle des casiers. Si on le laisse partir avec, il indique une petite porte oubliée au nord du fort, et il ne ment pas. On peut encore lui reprendre le dossier dans la cour, où il rejoint Larethil.",
-    "Au scénario 2, s’il a survécu, il marche dans les collines avec Larethil. Le groupe peut les entendre parler de l’avis de recherche.",
-    "Au scénario 3, il arrive à Puits-Maigre avec deux éclaireurs, déguisé en marchand de tissu, et paie à boire à tout le monde. S’il avait passé un marché avec les évadés, il veut les rattraper avant que Larethil l’apprenne."
+    "Seul contre plusieurs, il négocie. Il respecte ses marchés, et il retient tous les visages.",
+    "S’il a laissé partir les évadés, il le cache à Larethil. Au scénario 3, il veut les rattraper avant qu’elle l’apprenne.",
+    "À Puits-Maigre, il joue le marchand de tissu avec un vrai plaisir. Il a oublié d’emporter du tissu."
   ],
   "hooks": [
-    "Sa liste de marchands indique au groupe qui surveiller à Haltevoie ou à Sentinelle, à l’acte II.",
-    "S’il voit les personnages à Puits-Maigre et s’en échappe, il les décrit au Thalmor. L’acte II commence avec 1 point d’Attention, la jauge de ce que le Thalmor sait d’eux.",
-    "Vivant au scénario 15, il joue dans une troupe de théâtre à la Cité impériale. Depuis la scène, il reconnaît un personnage et oublie son texte."
+    "Sa liste de marchands dit au groupe qui surveiller en ville, à l’acte II.",
+    "S’il s’échappe de Puits-Maigre après avoir vu les personnages, il les décrit au Thalmor.",
+    "Au scénario 15, s’il est encore en vie, il joue dans une troupe de théâtre et reconnaît un personnage depuis la scène."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
       "relation": "aux ordres de",
-      "note": "Sa supérieure. Elle le laisse travailler à sa façon tant qu’il réussit."
+      "note": "Elle le laisse travailler à sa façon tant qu’il réussit."
     },
     {
       "slug": "ammar-al-rihad",
       "relation": "témoin à faire taire",
-      "note": "À Sentinelle, Ammar l’a entendu négocier derrière une porte. Il pourrait reconnaître sa voix, et Elyndor veut le faire taire."
+      "note": "À Sentinelle, Ammar l’a entendu négocier derrière une porte. Il pourrait reconnaître sa voix."
     },
     {
       "slug": "warden-brolin",
-      "relation": "acheteur",
-      "note": "Déguisé en marchand, il lui a acheté le plan des conduits."
+      "relation": "lui a acheté le plan",
+      "note": "Déguisé en marchand, il lui a payé le plan du passage secret."
     }
   ],
   "tags": [

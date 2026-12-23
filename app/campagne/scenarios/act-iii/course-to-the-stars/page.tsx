@@ -22,132 +22,110 @@ export default function Page() {
           Numidium, le géant de métal que le Thalmor a lancé sur l’Empire.
         </p>
         <p>
-          La traversée dure une nuit. Le groupe décolle en pleine tempête, puis des démons montent à bord, et il faut
-          finir par sortir réparer la coque au bout d’une corde. Entre deux frayeurs, on mange ensemble et on regarde
+          La traversée dure une nuit. Le groupe décolle en pleine tempête. Plus tard, des démons montent à bord, puis quelqu’un doit sortir réparer la coque au bout d’une corde. Entre deux frayeurs, on mange ensemble et on regarde
           dehors.
         </p>
         <p>
-          Le navire arrivera de toute façon. À chaque danger, les joueurs décident qui prend le coup, le navire ou les
-          gens. Un navire trop abîmé s’écrasera sur la lune. Un navire trop bien protégé peut coûter la vie à un ami.
+          Le navire atteindra la lune de toute façon, mais dans quel état ? À chaque danger, les joueurs choisissent entre abîmer le navire et risquer leur peau. S’il prend trop de coups, il s’écrasera à l’arrivée. S’ils le protègent à tout prix, un ami peut y rester.
         </p>
       </BookSection>
 
       <BookSection title="Le soir où les deux lunes s’alignent">
         <p>
           Deux lunes tournent autour de Nirn, la grande Masser et la petite Secunda, qui est blanche. Ce soir, Secunda
-          passe juste devant Masser. Elle va tirer le navire pendant la première moitié du voyage, et Masser fera le
-          reste. Un autre soir, on se perdrait entre les deux.
+          passe juste devant Masser. Elle attirera le navire pendant la première moitié du voyage, puis Masser prendra le relais. Un autre soir, on se perdrait entre les deux.
         </p>
         <p>
-          On ne pourra pas attendre la prochaine fois. Le Numidium s’arrête dès qu’on voit Masser dans le ciel, et
-          Masser n’est déjà plus qu’un mince croissant. Dans deux jours, ce sera la nouvelle lune. Le géant marchera
-          sans s’arrêter jusqu’à la Cité impériale.
+          Et on ne peut pas attendre le mois prochain. Le Numidium s’arrête quand on voit Masser dans le ciel, mais elle n’est déjà plus qu’un mince croissant. Dans deux jours, à la nouvelle lune, on ne la verra plus du tout. Le géant pourra alors marcher d’une traite jusqu’à la Cité impériale.
         </p>
         <p>
           Entre Nirn et Masser, il y a le Vide, noir et glacé. Personne ne l’a traversé depuis les Mananautes, des
-          explorateurs de l’Empire morts il y a des siècles. L’Oblivion, le monde des démons qu’on appelle les Daedra, est
-          tout près.
+          explorateurs de l’Empire morts il y a des siècles. L’Oblivion est tout près. C’est le monde des démons, qu’on appelle ici les Daedra.
         </p>
         <p>
           Gardez une chose pour vous. L’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, le maître du
-          Numidium, part lui aussi cette nuit, quelques heures après le groupe. Il veut leur prendre le fragment, la
-          petite clé de cristal qui réveille la machine, et s’en servir à leur place. On ne le verra pas ce soir.
+          Numidium, part lui aussi cette nuit, quelques heures après le groupe. Il veut lui voler le fragment, la petite clé de cristal qui réveille la machine, et s’en servir lui-même. Les joueurs ne le verront pas ce soir.
         </p>
 
         <BookHeading>Les visages de l’équipage</BookHeading>
         <p>
-          <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj> a remonté le navire pièce par pièce. Il est
-          massif et bougon, il a cinquante-cinq ans. Un jour, il a oublié de vérifier une machine et deux hommes sont
-          morts. Depuis, il vérifie tout trois fois.
+          <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj> a remonté le navire pièce par pièce. C’est un homme massif et bougon de cinquante-cinq ans. Un jour, il a signé pour une machine sans la vérifier, et deux hommes en sont morts. Depuis, il vérifie tout trois fois.
         </p>
         <p>
-          La <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj> dirige les mages, et elle invente un
-          règlement pour chaque porte. Elle emmène trois élèves. Aude a de bons yeux et ne tient pas en place. Tibère ne
-          se plaint jamais. Corvus est le plus jeune et il a très peur.
+          La <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj> dirige les mages du bord et adore les règlements. Elle en afficherait un sur chaque porte. Elle emmène trois élèves. Aude a de bons yeux et ne tient pas en place, alors que Tibère reste dans son coin et ne se plaint jamais. Corvus, le plus jeune, est mort de peur.
         </p>
         <p>
           <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj> est l’espionne du Collège des Murmures, l’école rivale
-          de celle de Calara. Les deux femmes ont fait la paix au scénario 10. Elles ne se parlent toujours pas, elles
-          passent par Helvion.
+          de celle de Calara. Les deux femmes ont conclu une trêve au scénario 10, mais elles ne se parlent toujours pas. Quand l’une a quelque chose à dire à l’autre, elle le dit à Helvion.
         </p>
         <p>
-          Deux autres sont peut-être à bord. <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, le savant qui a eu
+          Deux autres voyageurs sont peut-être à bord. <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, le savant qui a eu
           l’idée du voyage, est là s’il a survécu au dernier essai du scénario 11. L’Elfe noir{' '}
-          <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj> aussi, s’il est resté l’allié du groupe.
+          <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj> est là aussi, s’il est encore l’allié du groupe.
         </p>
 
         <BookHeading>Visite du navire</BookHeading>
         <p>
-          Montrez le plan, les joueurs vont courir d’un bout à l’autre de ce navire. En haut, le pont est à ciel ouvert,
-          avec une rambarde tout autour. La barre est à l’avant, dans une petite cabine vitrée. À chaque bout, une
-          écoutille descend au niveau du bas.
+          Montrez le plan aux joueurs, ils vont courir d’un bout à l’autre de ce navire. En haut, le pont est à ciel ouvert, avec une rambarde tout autour. La barre est à l’avant, dans une petite cabine vitrée. On descend à l’étage du bas par deux écoutilles, une à chaque bout.
         </p>
         <p>
-          En bas, on dort à l’avant et on range à l’arrière. Un couloir relie les deux, la coursive, tellement étroit
-          qu’on ne s’y croise pas. Au milieu, une seule porte donne sur la chambre du cœur.
+          En bas, les hamacs sont à l’avant et la réserve à l’arrière. Entre les deux, il y a la coursive, un couloir si étroit qu’on ne peut pas s’y croiser. À mi-chemin, une porte donne sur la chambre du cœur. Il n’y a pas d’autre entrée.
         </p>
         <p>
-          Le navire transporte deux cristaux d’éthérium, et tous les deux chantent. La grosse pierre d’Anvil est dans la
-          chambre du cœur et fait voler le navire.
+          Le navire transporte deux cristaux d’éthérium, et tous les deux chantent. La grosse pierre, celle d’Anvil, est installée dans la chambre du cœur et fait voler le navire.
         </p>
         <p>
           La petite, c’est le fragment de l’Airain creux, la clé de la machine. Calara la rend au groupe ce soir, dans
-          un coffret de plomb qui étouffe son chant. Demandez qui la porte, ou rangez-la dans la réserve.
+          un coffret de plomb qui étouffe son chant. Demandez qui la porte. Si personne n’en veut, le coffret va dans la réserve.
         </p>
       </BookSection>
 
       <BookSection title="Adieu à la terre ferme">
         <p>
-          Tout le monde est à bord, dans la grande cave creusée sous la cour du bastion. Des ouvriers tirent les
-          panneaux du toit et prennent toute la pluie sur la tête. Helvion descend allumer le cœur.
+          Tout le monde est à bord. Le navire est encore dans la grande cave creusée sous la cour du bastion. Des ouvriers tirent les panneaux du toit et prennent toute la pluie sur la tête. Helvion descend allumer le cœur.
         </p>
         <p>
           Annoncez la Coque, le chiffre qui dit si le navire est solide. Elle valait 6 au début du chantier, et chaque
-          avarie lui a retiré 1 point. Révélez maintenant celles que vous aviez comptées en secret. Une pince se met à
-          vibrer, une aiguille reste de travers, un signe magique s’éteint tout seul. La Coque vaut quand même au moins
-          2.
+          avarie lui a retiré 1 point. Révélez maintenant celles que vous aviez comptées en secret : une pince se met à vibrer, une aiguille reste de travers, un signe magique s’éteint tout seul. La Coque reste quand même à 2 au minimum.
         </p>
         <Autrement titre="Si Irius est mort">
           <p>
             Calara s’assoit près de la barre avec les carnets d’Irius. Elle bute sur son écriture, revient en arrière, et
-            finit par dire qu’il aurait dû être là. Puis elle reprend un peu plus fort. Toute la nuit, elle le remplacera.
+            finit par dire qu’il aurait dû être là. Puis elle reprend un peu plus fort. Pour le reste du voyage, donnez-lui les répliques d’Irius.
           </p>
         </Autrement>
 
         <BookHeading>Le traître resté à quai</BookHeading>
         <p>
           Jouez cette scène seulement si le groupe n’a jamais trouvé le saboteur du chantier. Helvion passe le pouce sur
-          une pièce cassée. La cassure est droite comme un trait de scie. Il sort de sa poche tous les bons de contrôle
-          du chantier et il les compare.
+          une pièce cassée. La cassure est droite comme un trait de scie. Sur le chantier, chacun signait un papier pour les pièces qu’il avait vérifiées. Helvion sort toute la liasse de sa poche et compare les signatures.
         </p>
         <p>
           « Celle-ci, c’est Lucan Meroval qui l’a contrôlée. Celle-là aussi. Et l’autre aussi. » Il relève la tête. « Tous
           les matins, il me demandait des nouvelles de mon dos. »
         </p>
         <p>
-          Trop tard pour s’arrêter. Si on éteint le cœur, il ne se rallumera pas ce soir. Lucan est resté à terre et il aura filé avant le matin.
+          Il est trop tard pour s’arrêter. Si on éteint le cœur, il ne se rallumera pas ce soir. Lucan, lui, est resté à terre, et il aura filé avant le matin.
         </p>
 
         <RuleBox title="Trois postes à tenir" label="Règle">
           <p>
-            Deux fois cette nuit, trois personnes différentes doivent tenir trois postes en même temps.
+            Deux fois cette nuit, il faut tenir trois postes en même temps, avec une personne à chacun.
           </p>
           <p>
             <strong>La barre.</strong> Savoir (ciel et étoiles) ou Perception.
           </p>
           <p>
-            <strong>Le tissage.</strong> Dans la chambre du cœur, avec les mages. Altération ou Sang-froid.
+            <strong>Le tissage.</strong> Dans la chambre du cœur, on aide les mages à garder le navire en l’air. Altération ou Sang-froid.
           </p>
           <p>
-            <strong>Le pont.</strong> Les cordes et les écoutilles. Athlétisme.
+            <strong>Le pont.</strong> On s’occupe des cordes et des écoutilles. Athlétisme.
           </p>
           <p>
-            <strong>Un poste vide.</strong> Un allié le tient et réussit sur 11 ou plus. Un personnage libre peut aider
-            quelqu’un et lui donner +2.
+            <strong>Un poste vide.</strong> Un allié s’en charge. Lancez 1d20, il réussit sur 11 ou plus. Un personnage qui n’a pas de poste peut aider quelqu’un et lui donner +2.
           </p>
           <p>
-            <strong>Un poste raté, même de peu.</strong> Le joueur choisit. La Coque perd 1 point, ou son personnage
-            protège le navire et perd 1d6 de Santé.
+            <strong>Un poste raté, même de peu.</strong> Le joueur choisit : la Coque perd 1 point, ou bien son personnage prend le choc à la place du navire et perd 1d6 de Santé.
           </p>
           <p>
             <strong>Coque à 0.</strong> Le navire vole encore, mais il s’écrasera. À partir de là, chaque nouveau choc
@@ -161,8 +139,7 @@ export default function Page() {
         </p>
         <Autrement titre="Si l’armée ennemie est arrivée">
           <p>
-            L’horloge du scénario 11 est pleine et personne n’a attaqué Alinor au scénario 10. Les Hauts-Elfes entourent
-            le bastion. Leurs archers tirent dès que le navire sort de terre, et le jet du pont passe à DD 15.
+            C’est le cas si l’horloge du scénario 11 est pleine et que la flotte impériale n’est pas partie attaquer Alinor. Les Hauts-Elfes entourent le bastion. Leurs archers tirent dès que le navire sort de terre, et le jet du pont passe à DD 15.
           </p>
         </Autrement>
         <Choix
@@ -171,17 +148,17 @@ export default function Page() {
             {
               quoi: 'Prendre la barre',
               test: 'Savoir (ciel et étoiles) ou Perception DD 13',
-              suite: 'Le vent pousse le navire contre le bord de la cale, et il faut passer sans toucher. +2 pour un groupe qui a bien vérifié les calculs d’Irius au scénario 10.'
+              suite: 'Le vent pousse le navire contre le bord de la cale, et il faut passer sans toucher. +2 si le groupe a vérifié les calculs d’Irius au scénario 10 et qu’ils sont bons.'
             },
             {
               quoi: 'Aider les mages au tissage',
               test: 'Altération ou Sang-froid DD 13',
-              suite: 'Un signe clignote autour du cœur et les mages perdent le rythme. Quelqu’un doit battre la mesure avec eux.'
+              suite: 'Un signe magique vacille autour du cœur et les mages perdent le rythme. Quelqu’un doit battre la mesure avec eux.'
             },
             {
               quoi: 'Rester sur le pont',
               test: 'Athlétisme DD 13',
-              suite: 'Une amarre casse et fouette l’air. L’écoutille arrière refuse de se fermer et la réserve prend l’eau.'
+              suite: 'Une amarre casse et fouette l’air. En plus, l’écoutille arrière refuse de se fermer et la réserve prend l’eau.'
             }
           ]}
         />
@@ -207,34 +184,31 @@ export default function Page() {
         </ALire>
         <p>
           La tache, c’est le Numidium. Il s’arrête quand la lune éclaire la plaine, et il marche dès qu’un nuage la
-          cache. Laissez les joueurs comprendre tout seuls. Au nuage suivant, Calara compte les secondes à voix basse. « Dans deux jours, il n’y aura plus de lune du tout. »
+          cache. Laissez les joueurs le comprendre tout seuls. Au nuage suivant, Calara compte les secondes à voix basse. « Dans deux jours, il n’y aura plus de lune du tout. »
         </p>
 
         <BookHeading>Un dernier regard vers la maison</BookHeading>
         <p>
-          Corvus montre une vallée du doigt. « Ma mère a une auberge par là. Je lui ai écrit que j’étais en stage. » Il se
+          Corvus montre une vallée du doigt. « Ma mère a une auberge par là. Je lui ai écrit que je recopiais des livres. » Il se
           penche encore un peu. « Vous croyez qu’elle nous a vus passer ? »
         </p>
         <p>
           Demandez à chaque joueur ce que son personnage cherche des yeux, en bas. Sa vieille maison, peut-être, ou
-          l’auberge de Puits-Maigre. Il l’écrit sur sa feuille. Ce lieu ou cette personne devient son ancre.
+          l’auberge de Puits-Maigre. Le joueur l’écrit sur sa feuille. Ce lieu ou cette personne devient l’ancre de son personnage.
         </p>
         <RuleBox title="L’ancre" label="Règle">
           <p>
-            Un Sang-froid raté donne -2 à tous les jets, et d’habitude un allié doit dépenser une action pour vous
-            calmer. À partir de ce soir, il lui suffit de dire votre ancre à voix haute. Le malus disparaît, sans
-            action.
+            Quand vous ratez un jet de Sang-froid, vous avez -2 à tous vos jets, et d’habitude un allié doit dépenser une action pour vous calmer. À partir de ce soir, il lui suffit de dire votre ancre à voix haute. Le -2 disparaît et l’allié garde son action.
           </p>
           <p>
-            Elle sert jusqu’à la fin de la campagne. Au scénario 15, quelqu’un devra peut-être l’oublier. N’en parlez
-            pas encore.
+            L’ancre sert jusqu’à la fin de la campagne. Au scénario 15, un personnage devra peut-être oublier la sienne, mais n’en parlez pas encore aux joueurs.
           </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="Veillée dans le Vide">
         <p>
-          Il ne va rien se passer pendant plusieurs heures. Prenez ce temps, les joueurs doivent s’attacher à l’équipage avant le combat. Chacun regagne 1d6 de Santé et 2 de Magie.
+          Il ne va rien se passer pendant plusieurs heures. Prenez votre temps, pour que les joueurs s’attachent à l’équipage avant le combat. Chacun regagne 1d6 de Santé et 2 de Magie.
         </p>
         <ALire>
           <p>
@@ -248,11 +222,11 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Tout le monde a le vertige. Chacun fait un jet de Sang-froid DD 12. En cas d’échec, on s’agrippe à ce qu’on trouve et on a -2, jusqu’à ce qu’un compagnon prononce l’ancre. Les autres apprennent à se repérer dans ce ciel et auront +2 à la barre plus tard dans la nuit.
+          Tout le monde a le vertige. Chacun fait un jet de Sang-froid DD 12. Ceux qui ratent s’agrippent à ce qu’ils trouvent et ont -2, jusqu’à ce qu’un compagnon prononce leur ancre. Ceux qui réussissent apprennent à se repérer dans ce ciel. Ils auront +2 à la barre plus tard dans la nuit.
         </p>
         <p>
           Puis on dîne dans la coursive, assis par terre, les genoux contre le mur d’en face. Quand quelqu’un veut
-          passer, tout le monde se lève et recule jusqu’à la réserve. Insistez, on se battra ici tout à l’heure.
+          passer, tout le monde se lève et recule jusqu’à la réserve. Insistez sur ce couloir trop étroit, on s’y battra tout à l’heure.
         </p>
 
         <BookHeading>Le dernier navire des Mananautes</BookHeading>
@@ -265,15 +239,13 @@ export default function Page() {
           une lettre. J’ai cherché pendant vingt ans et je n’ai rien trouvé. »
         </p>
         <p>
-          Corvus repose sa cuillère et ne mange plus. Retenez cette conversation. Au scénario 13, une
-          femme demandera des nouvelles de ce navire.
+          Corvus repose sa cuillère et ne mange plus. Retenez cette conversation. Au scénario 13, une femme demandera ce qu’est devenu le dernier navire parti de Masser.
         </p>
 
         <BookHeading>Querelle dans la coursive</BookHeading>
         <p>Helvion est assis entre Calara et Silene. Il voudrait manger.</p>
         <p>
-          « Dites à la magistère que son petit pique du nez dans sa soupe », fait Silene. « Dites à cette dame que mes
-          élèves ont un tableau de garde », répond Calara. Helvion pose son bol. « Le couloir fait un pas de large. Vous
+          « Dites à la magistère que son petit dernier pique du nez dans sa soupe », fait Silene. « Dites à cette dame que mes élèves dormiront quand ce sera leur tour », répond Calara. Helvion pose son bol. « Le couloir fait un pas de large. Vous
           vous entendez très bien toutes les deux. »
         </p>
         <p>
@@ -282,14 +254,12 @@ export default function Page() {
           groupe.
         </p>
         <p>
-          Notez ce que les joueurs répondent, mot pour mot. Au scénario 15, ils devront vraiment choisir, et elles s’en
-          souviendront.
+          Notez ce que les joueurs répondent, mot pour mot. Au scénario 15, ils devront choisir pour de vrai, et les deux femmes se souviendront de leur réponse.
         </p>
 
         <Autrement titre="Si Vedran est à bord">
           <p>
-            Vedran attend que les autres se taisent. « Chez moi, les anciens font écrire l’histoire. Ils diront que tout
-            était prévu. J’ai une fille, elle lira leur version. J’aimerais qu’elle puisse lire la vraie. »
+            Vedran attend que les autres se taisent. « Chez moi, les anciens font écrire l’histoire. Ils diront que tout était prévu. J’ai une fille, et c’est ça qu’elle lira. J’aimerais bien qu’elle puisse lire aussi la vraie version. »
           </p>
           <p>
             Il cherche quelqu’un pour raconter ce voyage, avec les erreurs et les morts. Notez le nom du volontaire pour
@@ -303,8 +273,7 @@ export default function Page() {
           l’écoute, puis il s’éclaircit la voix.
         </p>
         <p>
-          « Le journal des Dwemers, celui qui nous a donné la date. Il y a des notes dans les marges. Onze
-          avertissements. J’ai dit aux traducteurs de laisser les marges tranquilles. »
+          « Vous savez, le journal des Dwemers, celui qui nous a donné la date ? Il y a des notes dans les marges. Onze avertissements. J’ai dit aux traducteurs de ne pas s’en occuper. »
         </p>
         <p>« Des avertissements sur quoi ? » demande Calara.</p>
         <p>
@@ -313,18 +282,17 @@ export default function Page() {
           ne serait pas partis. »
         </p>
         <p>
-          Laissez les joueurs lui répondre. Il ne cherchera pas d’excuse. Quant à la pierre, on ne peut pas la faire
-          taire sans arrêter le navire.
+          Laissez les joueurs lui répondre. Il ne cherchera pas d’excuse. Si quelqu’un veut faire taire la pierre, c’est impossible : sans elle, le navire s’arrête.
         </p>
         <Choix
           options={[
             {
               quoi: 'Se préparer à recevoir de la visite',
-              suite: 'Ils organisent un tour de garde et s’attachent à la rambarde. Le jet de Perception au début du combat sera à DD 12.'
+              suite: 'Le groupe organise des tours de garde et s’attache à la rambarde. Au début du combat, le jet de Perception sera à DD 12.'
             },
             {
               quoi: 'Espérer que rien ne viendra',
-              suite: 'Ils remontent prendre l’air sans rien préparer. Ce sera une embuscade, à DD 15.'
+              suite: 'Le groupe remonte prendre l’air sans rien préparer. Ce sera une embuscade, et le jet de Perception au début du combat sera à DD 15.'
             }
           ]}
         />
@@ -342,8 +310,7 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Mehrunes Dagon, le prince daedra de la destruction, a entendu la pierre. Il envoie un officier marquer le
-          navire pour le retrouver plus tard. Le Thalmor n’y est pour rien. La secousse a aussi tordu une plaque de la
+          Mehrunes Dagon, le prince daedra de la destruction, a entendu la pierre et il a ouvert ce trou dans le ciel. Il envoie un officier marquer le navire, pour le retrouver plus tard. Le Thalmor n’y est pour rien. La secousse a aussi tordu une plaque de la
           coque, mais personne ne s’en aperçoit pour le moment.
         </p>
         <RuleBox title="L’attaque tour après tour" label="Règle">
@@ -352,7 +319,7 @@ export default function Page() {
             la Coque perd 1 point s’il reste au moins une nuée à bord.
           </p>
           <p>
-            <strong>Tour 1.</strong> Une nuée pour deux personnages, arrondi au-dessus.
+            <strong>Tour 1.</strong> Les diablotins attaquent. Comptez une nuée pour deux personnages, en arrondissant au-dessus.
           </p>
           <p>
             <strong>Tour 2.</strong> L’officier se pose à l’arrière du pont. À la fin du tour, Tibère s’écroule si
@@ -363,7 +330,7 @@ export default function Page() {
             porte du cœur.
           </p>
           <p>
-            <strong>Tour 4.</strong> Il grave sa marque et s’en va.
+            <strong>Tour 4.</strong> L’officier grave sa marque sur la porte et s’en va.
           </p>
         </RuleBox>
 
@@ -377,7 +344,7 @@ export default function Page() {
           options={[
             {
               quoi: 'Se battre sur le pont',
-              suite: 'On a de la place, et du vide tout autour. Un jet d’Athlétisme raté de 5 ou plus envoie le personnage par-dessus bord. Attaché, il revient seul et perd son action suivante. Sinon, il perd 1d6 de Santé par tour, jusqu’à ce qu’un compagnon dépense une action pour lui lancer une corde.'
+              suite: 'On a de la place, et du vide tout autour. Si un personnage rate un jet d’Athlétisme de 5 points ou plus, il passe par-dessus bord. S’il est attaché, il remonte seul et perd son action suivante. Sinon, il perd 1d6 de Santé par tour, jusqu’à ce qu’un compagnon dépense une action pour lui lancer une corde.'
             },
             {
               quoi: 'Barrer la coursive',
@@ -385,19 +352,17 @@ export default function Page() {
             },
             {
               quoi: 'Sortir le fragment de son coffret',
-              suite: 'Le petit cristal chante plus clair que la grosse pierre. Toutes les nuées lâchent le navire et se jettent sur son porteur. La Coque ne perd plus rien tant qu’il le tient en main. L’officier le remarque et le frappera en premier.'
+              suite: 'Le petit cristal chante plus clair que la grosse pierre. Toutes les nuées lâchent le navire et se jettent sur le personnage qui le tient. Tant qu’il le garde en main, la Coque ne perd plus rien. Mais l’officier l’a remarqué et le frappera en premier.'
             }
           ]}
         />
         <p>
-          Les alliés se défendent dans leur coin. Silene et Vedran peuvent chacun aider une fois un personnage à côté
-          d’eux et lui donner +2.
+          Les alliés se défendent dans leur coin. Une fois chacun, Silene et Vedran peuvent aider un personnage à côté d’eux et lui donner +2.
         </p>
 
         <BookHeading>L’officier en armure noire</BookHeading>
         <p>
-          Au deuxième tour, un Drémora descend du trou. C’est un soldat de l’Oblivion, très grand, en armure noire, et
-          il marche dans le Vide comme dans un escalier. Il a le grade de kynreeve, une sorte de capitaine. Il se pose sur le pont et
+          Au deuxième tour, un Drémora descend du trou. C’est un soldat de l’Oblivion, très grand, en armure noire, qui marche dans le Vide comme on descend un escalier. Il a le grade de kynreeve, une sorte de capitaine. Il se pose sur le pont et
           cherche le chef des yeux.
         </p>
         <p>
@@ -411,30 +376,28 @@ export default function Page() {
           options={[
             {
               quoi: 'Lui barrer la route',
-              suite: 'Il est plus fort que chacun d’eux. Mieux vaut le coincer dans la coursive, un personnage devant et un autre derrière. À 0 de Santé, il part en fumée et le trou se referme.'
+              suite: 'Seul contre lui, n’importe quel personnage perdra. Mieux vaut le coincer dans la coursive, à deux, un devant et un derrière. À 0 de Santé, il part en fumée et le trou se referme.'
             },
             {
               quoi: 'Le provoquer en duel',
-              suite: 'Son honneur lui interdit de refuser. Il s’arrête, se bat contre ce seul personnage et oublie la porte. Il reprend sa route quand son adversaire tombe, quand il abandonne ou quand un compagnon s’en mêle.'
+              suite: 'Son honneur lui interdit de refuser. Il s’arrête, se bat contre ce seul personnage et oublie la porte. Il reprend sa route si son adversaire tombe ou abandonne, ou si un compagnon s’en mêle.'
             },
             {
               quoi: 'Le rejeter dans le trou',
               test: 'Athlétisme DD 16',
-              suite: 'Tant qu’il est sur le pont, un personnage lui passe une corde autour du corps et un autre pousse. Il bascule et le trou se referme derrière lui.',
-              rate: 'il attrape un poignet et le tord, 1d10 dégâts. Puis il descend en courant et arrive à la porte un tour plus tôt.'
+              suite: 'Il faut le faire tant qu’il est sur le pont. Un personnage lui passe une corde autour du corps et un autre pousse. L’officier bascule et le trou se referme derrière lui.',
+              rate: 'l’officier attrape le poignet du personnage et le tord, 1d10 dégâts. Puis il descend en courant et arrive à la porte un tour plus tôt.'
             }
           ]}
         />
 
         <BookHeading>Le marché du Drémora</BookHeading>
         <p>
-          On peut aussi lui parler. Il accepte un échange. « Que l’un de vous me donne son nom entier, librement. Mon
-          maître saura vous retrouver avec cela. »
+          On peut aussi lui parler, et il propose alors un échange. « Que l’un de vous me donne son nom entier, de son plein gré. Avec un nom, mon maître saura le retrouver. Je n’aurai plus besoin de la porte. »
         </p>
         <p>
           Prévenez le joueur avant qu’il réponde : donner son nom à un Daedra, c’est lui devoir un service. S’il
-          accepte, le kynreeve répète le nom une fois, siffle ses bêtes et remonte dans le trou. Le combat est fini. Un
-          soir, dans l’épilogue du scénario 15, on frappera à la porte.
+          accepte, le kynreeve répète le nom une fois, siffle ses bêtes et remonte dans le trou. Le combat est fini. Dans l’épilogue du scénario 15, il viendra un soir frapper à la porte de ce personnage.
         </p>
 
         <BookHeading>La marque sur la porte</BookHeading>
@@ -451,7 +414,7 @@ export default function Page() {
               test: 'Altération ou Savoir (Daedra) DD 15',
               prix: '3 de Magie ou 1d6 de Santé',
               suite: 'La marque s’éteint et la porte redevient froide.',
-              rate: 'elle brûle toujours, et le prix est payé quand même. Un autre personnage peut essayer, une fois chacun.'
+              rate: 'la marque brûle toujours, et on paie le prix quand même. Chaque personnage peut essayer une fois.'
             }
           ]}
         />
@@ -477,9 +440,7 @@ export default function Page() {
           passer par Helvion.
         </p>
         <p>
-          Puis Calara regarde par la vitre. Masser n’est plus en face. La plaque tordue pousse le navire de travers, et
-          il s’écarte un peu plus à chaque minute. Dans moins d’une heure, on dépassera Secunda, et il faudra pointer
-          droit sur Masser.
+          Puis Calara regarde par la vitre. Masser n’est plus en face. Pendant l’attaque, la secousse a tordu une plaque de la coque, et le navire part de travers, un peu plus à chaque instant. Dans moins d’une heure, on dépassera Secunda, et il faudra pointer droit sur Masser.
         </p>
         <p>
           Quelqu’un doit sortir redresser la plaque à la main. Sur le pont, Helvion a déjà une corde autour de la
@@ -487,8 +448,7 @@ export default function Page() {
         </p>
         <p>
           « Septième plaque en partant de l’arrière. Je le sais, je l’ai posée. Trois tours de clé, surtout pas quatre.
-          Si je tire deux coups, vous me remontez. Trois coups, vous coupez. Ça voudra dire que je tombe et que je vous
-          emmène. »
+          Si je tire deux coups sur la corde, vous me remontez. Si j’en tire trois, vous coupez. Ça voudra dire que je vous entraîne avec moi. »
         </p>
         <p>
           « Personne ne coupera rien, dit Calara. Donnez-moi ce nœud, il est mal fait. » Elle le refait et tire deux fois
@@ -497,8 +457,7 @@ export default function Page() {
 
         <BookHeading>Réparation au-dessus du Vide</BookHeading>
         <p>
-          On reprend les trois postes, avec la corde à la place du pont. Commencez par elle. Un jet raté à la corde,
-          même de peu, mène à la scène suivante et ne coûte rien d’autre.
+          On reprend les trois postes, mais cette fois la corde d’Helvion remplace le pont. Commencez par la corde. Si le jet est raté, même de peu, il ne coûte ni Coque ni Santé : passez à la scène suivante.
         </p>
         <Choix
           titre="Les trois postes de la réparation"
@@ -506,18 +465,18 @@ export default function Page() {
             {
               quoi: 'Tenir la corde d’Helvion',
               test: 'Athlétisme ou Survie DD 14',
-              suite: 'Trois tours de clé, et la plaque reprend sa place. Deux coups sur la corde. On remonte Helvion tout pâle, et il demande que quelqu’un aille vérifier derrière lui.',
-              rate: 'sa botte glisse et la corde file. Voir « La corde qui s’use ».'
+              suite: 'Trois tours de clé, et la plaque reprend sa place. Helvion tire deux coups et on le remonte, tout pâle. Il demande quand même que quelqu’un aille vérifier derrière lui.',
+              rate: 'la botte d’Helvion glisse et la corde file. Voir « La corde qui s’use ».'
             },
             {
               quoi: 'Aider les mages au tissage',
               test: 'Altération ou Sang-froid DD 14',
-              suite: 'Le navire tourne et le sort tient bon. DD 16 si Tibère est blessé.'
+              suite: 'Le navire tourne et le sort tient bon. Le jet passe à DD 16 si Tibère est blessé.'
             },
             {
               quoi: 'Remettre le cap sur Masser',
               test: 'Savoir (ciel et étoiles) ou Perception DD 14',
-              suite: 'La lune rouge revient au milieu de la vitre. DD 16 si la carte du ciel a été déchirée au scénario 11. +2 pour un personnage qui a réussi son Sang-froid devant le Vide.',
+              suite: 'La lune rouge revient au milieu de la vitre. Le jet passe à DD 16 si la carte du ciel a été déchirée au scénario 11. +2 si le personnage a réussi son Sang-froid devant le Vide, avant le dîner.',
               rate: 'en plus du prix habituel, le navire se posera loin du cratère.'
             }
           ]}
@@ -525,8 +484,7 @@ export default function Page() {
 
         <BookHeading>La corde qui s’use</BookHeading>
         <p>
-          Le personnage rattrape la corde de justesse. Elle frotte maintenant contre le bord de la coque, et des fils
-          sautent l’un après l’autre. En bas, Helvion lève la main. Il a presque fini. Le joueur doit décider tout de
+          Le personnage rattrape la corde de justesse, mais elle frotte maintenant contre le bord de la coque, et des fils sautent l’un après l’autre. En bas, Helvion lève la main pour dire qu’il a presque fini. Le joueur doit décider tout de
           suite.
         </p>
         <Choix
@@ -538,12 +496,12 @@ export default function Page() {
             },
             {
               quoi: 'Le laisser finir',
-              suite: 'La plaque est redressée et la Coque ne perd rien. Au troisième tour de clé, la corde casse. Il reste une chance de le rattraper.'
+              suite: 'La plaque est redressée et la Coque ne perd rien, mais la corde casse au dernier tour de clé. Pour rattraper Helvion, il ne reste plus qu’à sauter.'
             },
             {
               quoi: 'Sauter pour le rattraper',
               test: 'Athlétisme DD 15, attaché',
-              suite: 'On les ramène tous les deux. Raté de 1 à 4, Helvion est sauvé, mais le sauteur cogne la coque et perd 1d6 de Santé.',
+              suite: 'On les ramène tous les deux. Si le jet est raté de 1 à 4, Helvion est sauvé quand même, mais le sauteur cogne la coque et perd 1d6 de Santé.',
               rate: 'le sauteur revient seul, avec une Blessure. Helvion est perdu.'
             }
           ]}
@@ -554,26 +512,23 @@ export default function Page() {
 
         <BookHeading>Perdu parmi les étoiles</BookHeading>
         <p>
-          Posez les dés et racontez. Helvion s’éloigne lentement. On voit encore bien son visage. Il tend la main vers la
-          rambarde, et il comprend qu’elle est trop loin. Alors il montre la plaque du doigt. Il veut que quelqu’un aille
-          vérifier.
+          Posez les dés et racontez. Helvion s’éloigne lentement, et on voit encore bien son visage. Il tend la main vers la rambarde, puis il comprend qu’elle est trop loin. Alors il montre la plaque du doigt. Il veut que quelqu’un aille vérifier.
         </p>
         <p>
-          Elle a tenu. Son compas est resté accroché à la rambarde, et un personnage peut le garder.
+          La plaque a tenu. Le compas d’Helvion est resté accroché à la rambarde, et un personnage peut le garder.
         </p>
         <Autrement titre="Si un personnage descend à sa place">
           <p>
-            Helvion refuse, regarde ses mains, puis accepte. Prévenez le joueur que son personnage risque sa vie. Un compagnon tient la corde et les jets sont les mêmes.
+            Helvion refuse, regarde ses mains, puis accepte. Prévenez le joueur que son personnage risque sa vie. Un compagnon tient la corde, et tout se joue avec les mêmes jets.
           </p>
           <p>
-            Si la corde casse et que personne ne le rattrape, Helvion plonge avec la dernière corde du bord. Elle ne
-            peut en remonter qu’un. Il la noue autour du personnage, qui revient avec une Blessure. Helvion se perd dans
+            Si la corde casse et que personne ne le rattrape, Helvion plonge avec la dernière corde du bord. Elle ne peut remonter qu’une seule personne. Il la noue autour du personnage, qui revient avec une Blessure. Helvion se perd dans
             le Vide.
           </p>
         </Autrement>
         <Autrement titre="Si personne ne sort">
           <p>
-            La Coque perd 1 point, et on joue quand même la barre et le tissage. Helvion range la corde. On ne l’a
+            La plaque reste tordue et la Coque perd 1 point. On joue quand même la barre et le tissage. Helvion range la corde. On ne l’a
             jamais vu aussi soulagé.
           </p>
         </Autrement>
@@ -581,14 +536,13 @@ export default function Page() {
 
       <BookSection title="La lune rouge à portée de main">
         <p>
-          Secunda est derrière eux et Masser fait le reste. Offrez aux joueurs une dernière scène entre eux, dans la
+          Secunda est derrière eux, et c’est Masser qui attire le navire maintenant. Offrez aux joueurs une dernière scène entre eux, dans la
           cabine de barre ou autour du hamac d’un blessé. Helvion dort enfin, assis contre la porte du cœur. S’il est
           mort, sa couverture est pliée dans un coin et personne n’ose la prendre.
         </p>
         <ALire>
           <p>
-            La lune grandit pendant des heures. D’abord, vous voyez un croissant. Puis un disque entier, qui remplit la
-            vitre. Puis des collines, des cratères et une longue plaine grise. Une petite tache noire court sur cette
+            La lune grandit pendant des heures. D’abord, vous voyez un croissant, puis un disque entier qui remplit la vitre. Bientôt, vous distinguez des collines, des cratères et une longue plaine grise. Une petite tache noire court sur cette
             plaine et vient à votre rencontre. C’est l’ombre du navire.
           </p>
           <p>
@@ -613,8 +567,7 @@ export default function Page() {
         </p>
         <Autrement titre="Si le navire se pose loin du cratère">
           <p>
-            Cela arrive quand la barre a été ratée pendant la réparation, ou quand la vérification des calculs d’Irius a
-            échoué au scénario 10. Les deux erreurs ne s’ajoutent pas. Le groupe marchera plus longtemps et commencera
+            C’est le cas si la barre a été ratée pendant la réparation, ou si les calculs d’Irius, au scénario 10, étaient faux ou n’ont pas été vérifiés. Si les deux sont arrivés, ne comptez l’erreur qu’une fois. Le groupe marchera plus longtemps et commencera
             le scénario 13 avec 5 crans d’air au lieu de 6.
           </p>
         </Autrement>
@@ -639,18 +592,17 @@ export default function Page() {
           le dis surtout pour moi. »
         </p>
         <p>
-          Il montre la crête. « C’est le bord du cratère. La machine est dessous, et l’entrée doit être de notre côté,
-          au pied de la roche. Vous avez le petit cristal. Il faut trouver la machine et la réveiller avec. »
+          Il montre la crête. « C’est le bord du cratère. La machine est dessous, et l’entrée doit être de notre côté, au pied de la roche. Il faut la trouver, descendre, et réveiller la machine avec votre petit cristal. »
         </p>
         <p>
           « On a combien de temps ? » demande Aude. Irius compte sur ses doigts. « Chez nous, on verra encore un peu
           Masser cette nuit. Après, le colosse ne s’arrêtera plus. Ça nous laisse aujourd’hui et cette nuit. » Il
           referme son carnet. « Et là-dehors, je ne sais pas ce qu’il y a. Mes livres s’arrêtent ici. »
         </p>
-        <Autrement titre="Si Lucan a été pris au scénario 11">
+        <Autrement titre="Si Lucan a été pris ou tué au scénario 11">
           <p>
-            Le groupe sait que l’archimage Vaelion a un navire, et Silene le rappelle à tout le monde. « Il peut arriver ce soir
-            ou dans une heure. Moi, je ne traînerais pas. » Les autres groupes l’apprendront au scénario 13.
+            Le groupe a lu les papiers du saboteur et sait que l’archimage Vaelion a un navire, lui aussi. Silene le rappelle à tout le monde. « Il peut arriver ce soir
+            ou dans une heure. Moi, je ne traînerais pas. » Les autres groupes découvriront ce navire au scénario 13.
           </p>
         </Autrement>
         <p>
@@ -671,12 +623,12 @@ export default function Page() {
         </p>
         <Bilan
           lignes={[
-            { fait: 'Chaque personnage a une ancre.', change: 'Un allié la prononce et le malus de Sang-froid disparaît. À la fin, on demandera peut-être à quelqu’un de l’oublier.', quand: 'Scénarios 13 à 15' },
+            { fait: 'Chaque personnage a une ancre.', change: 'Quand un allié la prononce, le -2 d’un Sang-froid raté disparaît. À la fin, un personnage devra peut-être oublier la sienne.', quand: 'Scénarios 13 à 15' },
             { fait: 'Le navire s’est posé avec 2 de Coque ou plus.', change: 'Il peut ramener tout le monde sur Nirn, tant qu’il garde ces 2 points.', quand: 'Scénario 15' },
             { fait: 'Le navire s’est écrasé.', change: 'Il ne repartira pas sans réparations, et elles prennent du temps.', quand: 'Scénarios 13 et 15' },
             { fait: 'Le navire s’est posé loin du cratère.', change: 'La réserve d’air commence à 5 crans au lieu de 6.', quand: 'Scénario 13' },
             { fait: 'La marque du kynreeve brûle toujours sur la porte.', change: 'Vaelion suit sa lueur. Le groupe a un tour de moins avant son arrivée.', quand: 'Scénario 14' },
-            { fait: 'Un personnage a donné son nom au kynreeve.', change: 'Il doit un service à un Daedra, qui viendra le réclamer chez lui.', quand: 'Épilogue du scénario 15' },
+            { fait: 'Un personnage a donné son nom au kynreeve.', change: 'Il doit un service à un Daedra, et l’officier viendra le réclamer chez lui.', quand: 'Épilogue du scénario 15' },
             { fait: 'Helvion est vivant.', change: 'Il répare le navire sans jet et aide à tourner les anneaux de la machine.', quand: 'Scénarios 13 à 15' },
             { fait: 'Helvion s’est perdu dans le Vide.', change: 'Le groupe garde son compas et tournera les anneaux sans lui. Réparer le navire demande un jet de Savoir (Dwemers) DD 14.', quand: 'Scénarios 14 et 15' },
             { fait: 'Le groupe a répondu à Calara et à Silene.', change: 'Elles s’en souviendront quand il faudra garder ou détruire la machine.', quand: 'Scénario 15' },

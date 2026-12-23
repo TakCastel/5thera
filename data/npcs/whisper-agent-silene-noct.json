@@ -4,16 +4,15 @@
   "race": "Impériale",
   "faction": "Collège des Murmures",
   "roles": [
-    "Agente du Collège",
-    "Renseignement",
+    "Espionne",
     "Commanditaire"
   ],
   "firstAppearance": {
     "act": "III",
     "location": "Cité impériale, Front de mer"
   },
-  "summary": "Silene espionne pour le Collège des Murmures, une assemblée de mages rivale du Synode. Ses chefs nient que son service existe. Un jour, quelqu’un l’a remerciée dans une lettre, et le Thalmor l’a lue. Elle a changé de nom dans la nuit, et l’ami qui la logeait a été tué. Au scénario 8, elle aide volontiers le groupe, à condition que son nom ne soit écrit nulle part.",
-  "appearance": "Une petite brune plutôt ronde, dans les trente-cinq ans, qu’on prend pour une commerçante du quartier. Selon les jours, elle est marchande de poisson ou lingère. Elle a un visage large et agréable, des yeux noirs très attentifs. Ses mains gercées sont vraies : elle a grandi sur les quais.",
+  "summary": "Silene espionne pour le Collège des Murmures, une assemblée de mages rivale du Synode. Ses chefs jurent qu’elle n’existe pas. Un jour, quelqu’un l’a remerciée dans une lettre, et le Thalmor l’a lue. Elle a changé de nom dans la nuit, mais l’ami qui la logeait a été tué. Au scénario 8, elle aide volontiers le groupe, à condition qu’on n’écrive jamais son nom.",
+  "appearance": "Une petite brune plutôt ronde, dans les trente-cinq ans, qu’on prend pour une commerçante du quartier. Selon les jours, elle vend du poisson ou porte du linge. Elle a un visage large et agréable, et des yeux noirs très attentifs. Ses mains gercées sont vraies : elle a grandi sur les quais.",
   "voix": "Elle parle vite, tutoie quand ça l’arrange, et se met à parler de nourriture dès que quelqu’un approche. « Non, pas ici. Tu vois le type au chapeau ? Moi non plus je ne le connais pas. On marche. »",
   "personality": [
     "Pince-sans-rire",
@@ -21,35 +20,34 @@
     "À l’aise avec le risque"
   ],
   "goals": [
-    "Trouver qui vend au Thalmor les noms des visiteurs du palais, et cacher aux Hauts-Elfes l’avancée du vaisseau.",
+    "Trouver qui vend au Thalmor les noms des visiteurs du palais.",
     "Empêcher le Synode de garder toutes les découvertes pour lui.",
-    "Que personne ne rapporte les plans du Pylône d’Aetherius, la machine de la lune qui peut changer l’histoire du monde. On en construirait un autre."
+    "Que personne ne rapporte les plans du Pylône d’Aetherius, la machine de la lune. On en construirait un autre."
   ],
   "secrets": [
-    "Elle sait qu’un employé du palais vend des renseignements au Thalmor. Il lui manque le nom : c’est le greffier Tullus Adrio.",
     "Au scénario 11, elle cherche elle aussi le saboteur du chantier. Elle n’a prévenu personne.",
-    "Elle a déjà fait disparaître des gens, en maquillant tout en erreur de l’administration. Elle se souvient de chaque nom."
+    "Elle a déjà fait disparaître des gens, en faisant croire à une erreur dans les registres. Elle se souvient de chaque nom."
   ],
   "useInPlay": [
-    "Au scénario 8, elle demande au groupe de glisser une fausse note dans le bureau de Caeso, l’assistant de la légate, pour démasquer le vendeur de noms. Elle offre des faux papiers, des caches, et une ancienne prison dans la falaise du lac où construire le vaisseau. Si l’on écrit son nom quelque part, l’accord est rompu.",
-    "Ses solutions marchent, et parfois un innocent paie. Ce jour-là, amenez un de ses proches devant le groupe.",
-    "Même sans accord, elle est sur le chantier au scénario 11 et à bord au scénario 12. Au scénario 14, elle court refermer à mains nues le portail par lequel arrivent des renforts du Thalmor. Si aucun personnage ne l’aide, elle réussit et elle en meurt."
+    "Elle donne ses rendez-vous dans des endroits bruyants et mange dans l’assiette des autres.",
+    "Ses solutions marchent, mais parfois un innocent paie. Ce jour-là, amenez un de ses proches devant le groupe.",
+    "Au scénario 11, elle traîne la nuit sur le chantier et ne signe pas le registre. Laissez les joueurs la soupçonner.",
+    "Au scénario 14, elle court fermer un portail à mains nues. Si personne ne l’aide, elle en meurt."
   ],
   "hooks": [
     "Une seule fois, elle peut débarrasser le groupe de gens qui le suivent. Elle le rappellera souvent.",
-    "Au scénario 11, elle entre la nuit sur le chantier sans signer le registre. Vos joueurs risquent de la prendre pour la saboteuse.",
-    "Au scénario 15, si les personnages ont écrit son nom, même dans un rapport, elle vient récupérer le papier. Sinon, elle passe vérifier et reste dîner."
+    "Au scénario 15, elle vient vérifier que son nom n’est écrit nulle part. S’il n’y est pas, elle reste dîner."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
       "relation": "rivale",
-      "note": "Une vieille expérience ratée ensemble, et chacune accuse l’autre. Après le scénario 10, le Numidium les pousse à une trêve. Calara la propose, Silene l’accepte le temps du voyage."
+      "note": "Une vieille expérience ratée ensemble, et chacune accuse l’autre. Au scénario 10, Calara propose une trêve. Silene l’accepte, le temps du voyage."
     },
     {
       "slug": "agent-vaelor",
       "relation": "traque",
-      "note": "Elle cherche cet agent du Thalmor depuis des mois et compte sur lui pour remonter à ses chefs."
+      "note": "Elle cherche cet espion du Thalmor depuis des mois et compte sur lui pour remonter à ses chefs."
     },
     {
       "slug": "mananaut-savant-irius-quill",
@@ -64,7 +62,7 @@
     {
       "slug": "archmage-vaelion-sul",
       "relation": "l’a suivi",
-      "note": "Elle l’a suivi en secret pendant trois mois. Un jour, il l’a saluée dans la rue. Il savait depuis le début."
+      "note": "Elle a suivi l’archimage en secret pendant trois mois. Un jour, il l’a saluée dans la rue. Il savait depuis le début."
     }
   ],
   "tags": [

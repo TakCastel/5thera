@@ -11,8 +11,8 @@
     "act": "II",
     "location": "La réunion secrète en ville, puis le goulet de l’Airain creux"
   },
-  "summary": "Cassian a quitté la Légion quand la solde a cessé d’arriver, et il a monté sa compagnie. On le connaît pour tenir parole et ramener ses gens. Au scénario 7, le Thalmor le paie très cher pour prendre au groupe une tablette dwemer et un morceau d’éthérium, un cristal magique très rare.",
-  "appearance": "Un Impérial solide, la quarantaine, les tempes grises, une vieille armure bien entretenue. Il porte à la main droite une chevalière gravée de trois plumes autour d’un œil. Son client la lui a prêtée, et il ne l’aime pas.",
+  "summary": "Cassian a quitté la Légion quand on a cessé de le payer, et il a monté sa petite compagnie. Tout le monde sait qu’il tient parole et qu’il ramène ses gens. Au scénario 7, le Thalmor lui offre une fortune pour prendre au groupe une tablette dwemer et un morceau d’éthérium, un cristal magique très rare.",
+  "appearance": "Un Impérial solide, la quarantaine, les tempes grises, dans une vieille armure bien astiquée. Il porte à la main droite une chevalière gravée de trois plumes autour d’un œil. Le Thalmor la lui a prêtée et il ne l’aime pas.",
   "personality": [
     "Mesuré",
     "Courtois, même quand il menace",
@@ -21,24 +21,22 @@
   "goals": [
     "Livrer la tablette et l’éthérium avant l’aube à un jeune courrier haut-elfe, dans un relais de montagne.",
     "Régler l’affaire sans combat. Un blessé coûte cher, et il s’en veut toujours après.",
-    "Ramener toute son équipe et ne plus travailler pour ce client."
+    "Ramener toute sa troupe et ne plus travailler pour ces gens-là."
   ],
   "secrets": [
-    "Son ordre écrit exige de ne laisser aucun témoin. Il a honte de l’avoir caché à Tomas et à Linneve.",
-    "Il a décidé de désobéir, et il sait que le Thalmor cherchera un jour à le punir.",
-    "Il ne sait pas à quoi serviront la tablette et le cristal. S’il trouve le journal de la ruine dans les sacs, il le repose. On ne le lui a pas commandé."
+    "Son ordre écrit exige de ne laisser aucun témoin. Il a décidé de désobéir et n’a pas osé le dire à Tomas et à Linneve. La lettre est dans la poche de sa veste.",
+    "Il ne sait pas à quoi serviront la tablette et le cristal. S’il trouve le journal dwemer dans les sacs, il le repose. On ne le lui a pas commandé."
   ],
   "useInPlay": [
-    "On peut l’apercevoir au scénario 4, à la réunion secrète où le Thalmor l’engage. Au scénario 7, l’Avance dit combien d’hommes l’accompagnent. Plus le groupe a été rapide au scénario 5, moins ils sont nombreux.",
-    "On peut négocier. Il accepte un faux cristal bien présenté, une copie de la tablette ou de l’argent, et il écoute quand on lui dit la vérité sur son client. Il peut aussi tout abandonner contre un service, à rendre plus tard.",
-    "Avant de se battre, il dit « Dommage » et tire son épée. Les joueurs ont un instant pour réagir. À la moitié de sa Santé, il se retire avec ses blessés.",
-    "Si la guide Yara a été capturée, il la libère à la fin du scénario, quoi qu’il arrive."
+    "Au scénario 7, il préfère n’importe quel marché à un combat. Jouez-le poli et embarrassé, et laissez-le parler longtemps.",
+    "Quand quelqu’un dit le mot « témoin », sa main va toute seule à la poche de sa veste.",
+    "Avant de se battre, il dit « Dommage ». À la moitié de sa Santé, il se retire avec ses blessés.",
+    "S’il a capturé la guide Yara, il la libère à la fin, quoi qu’il arrive."
   ],
   "hooks": [
-    "Son ordre est signé V. S., pour l’archimage Vaelion Sul, et se termine par « Le ciel n’attend pas les empires. » Cette preuve pèsera lourd à la Cité impériale, au scénario 8.",
-    "Au scénario 9, ami du groupe, il a prévenu la milice d’Anvil et donne 1 point de Moral aux défenseurs. Si le groupe lui doit un service, il demande une place au bastion pour Tomas et Linneve, que le Thalmor recherche.",
-    "S’il en veut au groupe, il mène au scénario 9 les voleurs de la pierre d’éthérium. Le Thalmor menace de le pendre avec ses gens, et il change de camp si on promet de les mettre à l’abri. Mort, ou quitté sans dette ni rancune, il n’est pas là.",
-    "Au scénario 15, vivant et du côté du groupe, il a ouvert une auberge avec Tomas et Linneve. Il refuse que les personnages paient."
+    "En bons termes avec le groupe, il est à Anvil au scénario 9 et demande un toit pour Tomas et Linneve. Une dette du scénario 7 se paie ce soir-là.",
+    "Humilié, il commande au scénario 9 les voleurs de la pierre d’éthérium. Le Thalmor menace de le pendre avec ses gens. Si on promet de les abriter, il peut changer de camp.",
+    "Au scénario 15, s’il est l’ami du groupe, il tient une auberge avec Tomas et Linneve."
   ],
   "connections": [
     {
@@ -49,12 +47,12 @@
     {
       "slug": "agent-vaelor",
       "relation": "intermédiaire",
-      "note": "Vaelor transmet les consignes et surveille les délais. Les deux hommes ne s’aiment pas."
+      "note": "Vaelor apporte les ordres et lui répète de se dépêcher. Les deux hommes ne s’aiment pas."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "signataire de ses ordres",
-      "note": "Il ne l’a jamais rencontré. Il connaît seulement sa signature au bas de l’ordre."
+      "note": "Il ne l’a jamais rencontré. Il connaît seulement ses initiales, au bas de l’ordre."
     },
     {
       "slug": "mercenary-archer-tomas-rell",
@@ -64,12 +62,12 @@
     {
       "slug": "mercenary-mage-linneve",
       "relation": "la commande",
-      "note": "La mage de l’équipe. Quand il hésite, il lui demande conseil."
+      "note": "La mage de la troupe. Quand il hésite, il lui demande conseil."
     },
     {
       "slug": "guide-yara-stonepath",
       "relation": "peut la capturer",
-      "note": "S’il la capture, il veille à ce qu’elle mange et qu’elle ait chaud, et compte sur elle pour faire céder le groupe. Il la relâche ensuite, comme promis."
+      "note": "S’il la capture, il veille à ce qu’elle mange et qu’elle ait chaud. Il compte sur elle pour faire céder le groupe."
     }
   ],
   "tags": [

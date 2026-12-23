@@ -10,7 +10,7 @@
     "act": "I",
     "location": "Puits-Maigre, la forge"
   },
-  "summary": "Hadring est le forgeron de Puits-Maigre, où le groupe se réfugie au scénario 3. Il vivait en Bordeciel avec son petit frère, qui priait Talos, un dieu interdit par le Thalmor. Un matin, des soldats ont emmené le frère. Hadring est parti loin, et il est toujours en colère.",
+  "summary": "Hadring est le forgeron de Puits-Maigre, où le groupe se réfugie au scénario 3. Il vivait en Bordeciel avec son petit frère, qui priait Talos, un dieu interdit par le Thalmor. Un matin, des soldats elfes ont emmené le frère. Hadring ne l’a jamais revu. Il est parti loin, et il est toujours en colère.",
   "appearance": "Un Nordique immense, la quarantaine, les bras brûlés et la barbe blonde roussie d’un côté. En pleine chaleur, il garde sa chemise fermée jusqu’au cou. Dessous, il cache une amulette de Talos.",
   "voix": "Un mot ou deux, et il retourne à son enclume. Il ne devient bavard que si on lui parle de métal. « Mouais. » « Posez ça là. Non, à plat, vous allez me le tordre. »",
   "personality": [
@@ -28,11 +28,11 @@
     "Une douzaine de lances dorment sous son tas de charbon, pour armer les villageois. Keld, le guetteur, est au courant."
   ],
   "useInPlay": [
-    "Il fournit une arme et une armure légère à chaque personnage. Il accepte des pièces, une heure de travail à la forge ou un objet pris au Thalmor, comme une cape elfique.",
-    "Si on lui parle de la liste d’achats du dossier volé, il reconnaît des pièces faites pour porter des charges énormes. Pour lui, quelqu’un construit une machine plus grande qu’un fort."
+    "Il donne une arme et une armure légère à chaque personnage présent, contre quelques pièces ou une demi-heure à tirer le soufflet. Pour une cape elfique ou une lame du Thalmor, il équipe tout le groupe.",
+    "Si on lui lit la liste d’achats du dossier, il reconnaît des pièces faites pour porter des charges énormes. Pour lui, quelqu’un construit une machine plus grande qu’un fort."
   ],
   "hooks": [
-    "Il achète toutes les armes elfiques qu’on lui apporte, et il veut l’histoire qui va avec.",
+    "Il prend toutes les armes elfiques qu’on lui apporte, et il veut l’histoire qui va avec.",
     "S’il fait confiance aux personnages, il leur demande de chercher le nom de son frère sur les listes du Thalmor."
   ],
   "connections": [
@@ -49,7 +49,7 @@
     {
       "slug": "justiciar-larethil",
       "relation": "ennemie",
-      "note": "Il ne l’a jamais rencontrée. Elle est justicière du Thalmor, comme ceux qui ont pris son frère, et ça lui suffit."
+      "note": "Il ne l’a jamais rencontrée. Mais elle est justicière du Thalmor, comme ceux qui ont pris son frère, et ça lui suffit."
     }
   ],
   "tags": [
