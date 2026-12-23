@@ -11,52 +11,52 @@
     "act": "II",
     "location": "Le vieux chemin des mines, au-dessus de la borne sept"
   },
-  "summary": "Yara fait passer des gens dans la montagne depuis qu’elle est adulte, et sa mère le faisait avant elle. Elle connaît les sentiers, les abris et les endroits où campent les patrouilles, et elle vend ce savoir à qui paie correctement. Une dizaine de jours avant le scénario 6, des étrangers lui ont proposé de les conduire à l’Airain creux, une ruine dwemer. C’étaient des agents du Thalmor. Elle a refusé parce qu’ils lui faisaient peur. Trois bergers du col ont accepté à sa place, et ils ne sont jamais revenus. Elle se reproche de ne pas les avoir prévenus. Le groupe l’engage au scénario 6 pour monter jusqu’à cette même ruine, et il peut avoir de nouveau besoin d’elle au scénario 7, quand il faut s’enfuir.",
-  "appearance": "Une Rougegarde d’une cinquantaine d’années, petite et sèche, avec des mollets de marcheuse. Le soleil lui a creusé le visage et elle attache ses cheveux gris dans un foulard. Elle porte une cape de laine rapiécée, des bandes de toile autour des mains et une longue corde bleue en travers de l’épaule.",
+  "summary": "Yara fait passer les gens dans la montagne, comme sa mère avant elle. Il y a dix jours, des étrangers inquiétants voulaient qu’elle les mène à l’Airain creux, une ruine dwemer. Elle a refusé. Trois bergers y sont allés à sa place et ne sont pas revenus. Au scénario 6, le groupe l’engage pour le même chemin.",
+  "appearance": "Une Rougegarde petite et sèche, la cinquantaine, le visage creusé par le soleil. Elle porte une cape rapiécée et une longue corde bleue en travers de l’épaule.",
   "personality": [
     "Pratique",
     "Brusque",
-    "Prudente, parce qu’elle a déjà perdu des clients"
+    "Prudente, elle a déjà perdu des clients"
   ],
   "goals": [
-    "Elle veut être payée au prix convenu, parce que l’hiver est long et qu’elle vit seule.",
-    "Elle tient à rentrer entière. Elle conduit les gens jusqu’à la ruine, et rien ne la fera descendre dedans.",
-    "Elle préfère rester en dehors des histoires de ses clients, surtout si le Thalmor s’y intéresse."
+    "Être payée au prix convenu. L’hiver est long et elle vit seule.",
+    "Rentrer entière. Rien ne la fera descendre dans la ruine.",
+    "Rester loin des histoires de ses clients, surtout quand le Thalmor s’en mêle."
   ],
   "secrets": [
-    "Elle se doutait que ces étrangers cherchaient des gens à envoyer dans les pièges de la ruine. Elle ne l’a dit à personne, pas même aux trois bergers qui ont pris sa place.",
-    "Elle connaît une descente par l’éboulis que très peu de gens utilisent. Elle la montrera si elle est libre et si les choses tournent mal."
+    "Elle avait deviné que ces étrangers, des agents du Thalmor, cherchaient des gens à envoyer dans les pièges. Elle n’a pas prévenu les bergers, et elle s’en veut.",
+    "Elle connaît une descente par l’éboulis que presque personne n’utilise. Si les choses tournent mal, elle la montrera."
   ],
   "useInPlay": [
-    "La veille de la descente, elle montre aux personnages que la petite lune, Secunda, passe juste devant la grande, Masser. C’est l’indice dont ils auront besoin pour prendre la tablette dans l’atelier de la ruine.",
-    "On peut la payer pour guetter pendant l’exploration (trente septims ou une bonne arme). Quand des mercenaires approchent, elle coupe la corde bleue accrochée au puits et va se cacher en haut de l’éboulis. En trouvant la corde par terre, les personnages sauront qu’on les attend dehors.",
-    "Au scénario 7, si elle s’est cachée à temps, elle leur fait signe et leur montre où poser les pieds pendant la fuite, ce qui donne +2 pour descendre par l’éboulis.",
-    "Si les mercenaires sont arrivés avant le groupe (Avance à 0 ou moins), elle a été prise. Leur capitaine, Cassian Vel, la libère de toute façon à la fin du scénario."
+    "La veille de la descente, elle montre le ciel : la petite lune, Secunda, passe devant la grande, Masser. Cet indice servira à prendre la tablette dans l’atelier.",
+    "Pour trente septims ou une bonne arme, elle fait le guet. Si des mercenaires approchent, elle coupe la corde bleue du puits et se cache en haut de l’éboulis. La corde par terre prévient le groupe.",
+    "Au scénario 7, si elle a pu se cacher, elle montre aux fuyards où poser les pieds. +2 pour descendre par l’éboulis.",
+    "Si l’Avance est à 0 ou moins, les mercenaires l’ont prise. Leur capitaine, Cassian Vel, la libère de toute façon à la fin."
   ],
   "hooks": [
-    "Elle se reproche le sort des trois bergers. Si les personnages ramènent celui qui a survécu, elle refusera désormais leur argent.",
-    "Si on l’a bien traitée, elle devient leur contact pour toutes les routes de montagne et leur envoie des nouvelles du col."
+    "Un des trois bergers est encore en vie. Si les personnages le ramènent, elle ne voudra plus jamais de leur argent.",
+    "Bien traitée, elle devient leur contact pour toutes les routes de montagne."
   ],
   "connections": [
     {
       "slug": "factor-salim-jarin",
       "relation": "affaires",
-      "note": "Ce courtier de Sentinelle fait appel à elle quand une caravane doit passer sans être vue, et il la paie toujours à temps."
+      "note": "Ce courtier de Sentinelle l’appelle quand une caravane doit passer sans être vue. Il paie toujours à temps."
     },
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "affaires",
-      "note": "Cette archiviste de Haltevoie lui achète des relevés de sentiers et les règle toujours d’avance."
+      "note": "Cette archiviste de Haltevoie lui achète des relevés de sentiers et paie d’avance."
     },
     {
       "slug": "agent-vaelor",
       "relation": "évite",
-      "note": "Il lui a posé trop de questions un soir d’auberge, et depuis elle change de chemin quand elle le voit."
+      "note": "Il lui a posé trop de questions, un soir d’auberge. Quand elle le voit, elle change de chemin."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "prisonnière possible",
-      "note": "S’il la capture au scénario 7, il la traite correctement et se sert d’elle pour faire pression sur le groupe. Il lui a promis de la relâcher et il tient parole."
+      "note": "S’il la capture au scénario 7, il la traite bien et se sert d’elle pour faire pression sur le groupe. Il a promis de la relâcher, et il tient parole."
     }
   ],
   "tags": [
@@ -72,7 +72,7 @@
     "degats": "1d6",
     "note": "Elle s’enfuit dès qu’elle le peut. Elle a une fronde et un couteau à corde."
   },
-  "voix": "Elle parle peu, avec des mots simples, et regarde le ciel avant de répondre. Elle ne dit ni bonjour ni merci, sans penser à mal. « Il va pleuvoir. On part maintenant ou on attend demain. » « Vous avez de bonnes chaussures, au moins ? »",
+  "voix": "Elle regarde le ciel avant de répondre, puis elle dit trois mots. Elle oublie bonjour et merci, sans penser à mal. « Il va pleuvoir. On part maintenant ou on attend demain. » « Vous avez de bonnes chaussures, au moins ? »",
   "scenarios": [
     "act-ii/the-hollow-brass",
     "act-ii/courtesy-of-steel"

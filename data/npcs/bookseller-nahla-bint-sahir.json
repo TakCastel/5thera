@@ -12,9 +12,9 @@
     "act": "II",
     "location": "Grande ville (librairie de textes rares)"
   },
-  "summary": "Nahla a hérité d’une librairie ruinée et elle l’a sauvée en vendant autre chose que des livres. Des gens qui ne peuvent pas se montrer ensemble se retrouvent dans son arrière-boutique, et elle prend une commission. L’an passé, elle a loué cette pièce à des « collectionneurs » étrangers, puis elle a compris trop tard qu’ils travaillaient pour le Thalmor. Elle en a honte et n’en parle à personne. Le groupe passe par elle au scénario 4, parce que c’est elle qui arrange les rendez-vous avec son contact en ville. Elle l’aide en partie pour se racheter, mais elle le fera tout de même payer.",
-  "appearance": "C’est une Rougegarde élégante d’une quarantaine d’années, un peu ronde, toujours vêtue de bleu ou de vert foncé. Elle porte ses cheveux sous un foulard et de petites boucles d’oreilles en argent. Elle vient à votre rencontre en souriant, elle regarde vos chaussures, puis vos mains, et elle vous propose du thé.",
-  "voix": "Elle est chaleureuse et un peu bavarde quand il s’agit de livres, et beaucoup plus brève quand il s’agit d’argent. « Celui-là, vous pouvez le toucher, il est solide. Pour l’autre affaire, ce sera vingt. Oui, vingt, je sais. » Une fois son prix donné, elle attend.",
+  "summary": "Nahla a sauvé une librairie ruinée en vendant autre chose que des livres. Des gens qui ne doivent pas être vus ensemble se retrouvent dans son arrière-boutique, et elle prend une commission. Au scénario 4, elle arrange le rendez-vous du groupe avec son contact en ville. Elle a une faute à se faire pardonner. Elle fait payer quand même.",
+  "appearance": "Une Rougegarde élégante d’une quarantaine d’années, un peu ronde, toujours en bleu ou en vert foncé. Elle vient vers vous en souriant. Elle regarde vos chaussures, puis vos mains, et elle vous propose du thé.",
+  "voix": "Bavarde et chaleureuse sur les livres, très brève sur l’argent. Une fois son prix donné, elle attend. « Celui-là, vous pouvez le toucher, il est solide. Pour l’autre affaire, ce sera vingt. Oui, vingt, je sais. »",
   "personality": [
     "Polie",
     "Calculatrice",
@@ -22,46 +22,46 @@
   ],
   "goals": [
     "Elle veut tenir la garde et les étrangers loin de sa boutique.",
-    "Elle entretient de bonnes relations avec tous ceux qui peuvent lui rendre service un jour.",
-    "Elle voudrait gagner assez d’argent pour ne plus avoir besoin de ce second métier."
+    "Elle reste en bons termes avec tous ceux qui pourraient lui rendre service un jour.",
+    "Elle voudrait gagner assez d’argent pour ne plus vendre que des livres."
   ],
   "secrets": [
-    "Elle a loué son arrière-boutique à des agents du Thalmor avant de comprendre qui ils étaient.",
-    "Elle a conservé la liste des ouvrages dwemers qu’ils lui avaient demandés."
+    "L’an passé, elle a loué son arrière-boutique à des « collectionneurs » étrangers. Elle a compris trop tard qu’ils travaillaient pour le Thalmor. Elle en a honte et n’en parle à personne.",
+    "Elle a gardé la liste des ouvrages dwemers qu’ils lui avaient demandés."
   ],
   "useInPlay": [
-    "Dans les deux villes, il faut passer par elle pour rencontrer le contact, c’est-à-dire Celinne Fairmont à Haltevoie ou Salim Jarin à Sentinelle.",
-    "Si le Thalmor a arrêté ce contact au scénario 4, elle tient son rôle jusqu’au scénario 8. Elle propose les trois affaires du scénario 5, rend le dossier au groupe si Salim le gardait dans son sel, et prête un relevé de mines qui donne +2 à un seul test de Savoir dans l’Airain creux. Les lettres que le groupe reçoit aux scénarios 7 et 8 sont alors de sa main."
+    "Dans les deux villes, il faut passer par elle pour rencontrer le contact du groupe. À Haltevoie, c’est Celinne Fairmont. À Sentinelle, c’est Salim Jarin.",
+    "Si le Thalmor a arrêté ce contact au scénario 4, elle le remplace jusqu’au scénario 8. Elle propose les trois affaires du scénario 5 et rend le dossier si Salim le gardait dans son sel. Elle prête aussi un relevé de mines, +2 à un seul test de Savoir dans l’Airain creux. Les lettres des scénarios 7 et 8 sont alors de sa main."
   ],
   "hooks": [
-    "Elle demande au groupe de récupérer un livre, un relevé de mines, qu’elle a prêté à l’apprentie Sera Linne. Le Thalmor le cherche, et elle lui a menti en disant qu’elle ne l’avait pas.",
+    "Elle a prêté un relevé de mines à l’apprentie Sera Linne et demande au groupe de le récupérer. Le Thalmor le cherche, et elle lui a juré qu’elle ne l’avait pas.",
     "Contre un peu d’argent, elle prévient les personnages que la receleuse Lysa Venn vend leur description au Thalmor."
   ],
   "connections": [
     {
       "slug": "factor-salim-jarin",
       "relation": "en affaires",
-      "note": "À Sentinelle, ils se rendent service : elle lui donne des noms, il lui donne des itinéraires."
+      "note": "À Sentinelle, ils se rendent service. Elle lui donne des noms, il lui donne des itinéraires."
     },
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "discrète alliée",
-      "note": "À Haltevoie, elles se font confiance. Nahla lui rachète parfois des documents que Celinne a sortis des archives en les déclarant perdus."
+      "note": "À Haltevoie, elles se font confiance. Celinne déclare parfois des documents perdus, et Nahla les lui rachète."
     },
     {
       "slug": "tavern-runner-pip",
       "relation": "l’emploie à la course",
-      "note": "Elle lui confie ses messages, qu’il jure de ne pas lire."
+      "note": "Il porte ses messages et jure qu’il ne les lit pas."
     },
     {
       "slug": "apprentice-sera-linne",
       "relation": "lui a prêté un livre",
-      "note": "Elle lui a prêté un relevé de mines et voudrait le reprendre avant que quelqu’un d’autre ne le trouve."
+      "note": "Sera a toujours son relevé de mines. Nahla voudrait le reprendre avant que quelqu’un d’autre ne le trouve."
     },
     {
       "slug": "innkeeper-bren-kastor",
       "relation": "le connaît",
-      "note": "Ils se connaissent bien. Il lui envoie les clients qui cherchent un renseignement et n’osent pas entrer chez elle."
+      "note": "Il lui envoie les clients qui cherchent un renseignement et n’osent pas entrer chez elle."
     }
   ],
   "scenarios": [

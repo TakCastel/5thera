@@ -11,41 +11,40 @@
     "act": "I",
     "location": "Puits-Maigre, la niche de Mara"
   },
-  "summary": "Anara est la guérisseuse de Puits-Maigre, le village où le groupe se réfugie au scénario 3, et une prêtresse de Mara, la déesse de l’amour et de la compassion. Pendant la guerre, elle soignait les blessés dans un grand temple de Cyrodiil, et elle y a vu mourir plus de jeunes gens qu’elle ne peut en compter. Elle a ensuite demandé qu’on l’envoie le plus loin possible. Dans son petit sanctuaire de quatre paillasses, elle soigne les caravaniers et les fugitifs. Elle ne leur demande pas ce qu’ils ont fait. Elle veut savoir, en revanche, ce qu’ils comptent faire de leur vie maintenant.",
-  "appearance": "Une Impériale d’une soixantaine d’années, petite et ronde, avec des cheveux gris coupés court pour ne pas la gêner. Sa robe est toute simple, les manches roulées au-dessus du coude. Elle a de bonnes joues, des yeux très cernés, et marche vite malgré une hanche douloureuse.",
-  "voix": "Elle bavarde pour distraire ses malades, puis pose d’un coup une question sérieuse et attend la réponse. « Ne regardez pas, regardez plutôt la fenêtre. Vous avez de la famille ? » « Je vous écoute, prenez votre temps. »",
+  "summary": "Anara est prêtresse de Mara, la déesse de l’amour et de la compassion. Pendant la guerre, elle soignait les blessés dans un grand temple de Cyrodiil. Elle y a vu mourir trop de jeunes gens et a demandé qu’on l’envoie le plus loin possible. On l’a envoyée à Puits-Maigre, où le groupe la rencontre au scénario 3. Elle soigne qui se présente, sur quatre paillasses, et ne demande jamais ce que vous avez fait.",
+  "appearance": "Une petite Impériale ronde d’une soixantaine d’années, les cheveux gris coupés court, les manches roulées au-dessus du coude. Elle a de bonnes joues et des yeux très cernés. Sa hanche lui fait mal et elle marche vite quand même.",
+  "voix": "Elle bavarde pour distraire ses malades. Puis elle pose une question sérieuse et attend la réponse. « Ne regardez pas, regardez plutôt la fenêtre. Vous avez de la famille ? » « Je vous écoute, prenez votre temps. »",
   "personality": [
     "Compatissante",
     "Observatrice",
     "Inflexible chez elle : aucune arme sortie"
   ],
   "goals": [
-    "Elle veut garder ses malades en vie. En ce moment, elle soigne deux caravaniers fiévreux qui l’inquiètent.",
-    "Elle n’accepte aucune arme sortie sous son toit et mettra dehors ceux qui l’oublient, blessés ou non.",
-    "Depuis l’été, elle voit passer beaucoup plus de fugitifs que d’habitude et aimerait comprendre ce qu’ils fuient."
+    "Garder ses malades en vie. En ce moment, deux caravaniers fiévreux l’inquiètent.",
+    "Comprendre pourquoi elle voit arriver tant de fugitifs depuis l’été."
   ],
   "secrets": [
-    "Elle a déjà soigné des gens que le Thalmor avait torturés, et elle reconnaît les marques que cela laisse.",
-    "Une cachette creusée sous l’autel peut contenir six personnes serrées. Elle y a déjà caché plusieurs fois des fugitifs."
+    "Elle a déjà soigné des gens torturés par le Thalmor. Elle reconnaît les marques.",
+    "Il y a une cachette sous l’autel. Six personnes y tiennent en se serrant."
   ],
   "useInPlay": [
-    "Au scénario 3, elle rend toute sa Santé à un personnage ou soigne une Blessure. En échange, il faut lui rapporter de l’eau du puits, qui se trouve à l’autre bout de la rue.",
-    "Elle demande à chacun quelle personne il veut devenir, maintenant qu’il n’est plus en prison. C’est une bonne occasion pour les joueurs de présenter leur personnage. À ceux qui répondent honnêtement, elle montre la cachette sous l’autel, où ils pourront attendre que les soldats du Thalmor soient partis."
+    "Au scénario 3, elle rend toute sa Santé à un personnage ou soigne une Blessure. Pour la payer, il faut aller chercher de l’eau au puits, à l’autre bout de la rue.",
+    "Elle demande à chacun qui il veut devenir, maintenant qu’il est sorti de prison. Vos joueurs peuvent en profiter pour présenter leur personnage. À ceux qui répondent franchement, elle montre la cachette sous l’autel, où attendre le départ des soldats du Thalmor."
   ],
   "hooks": [
-    "Elle peut confier aux personnages des remèdes ou une lettre pour le temple de la prochaine ville.",
-    "L’un de ses malades a déchargé des caisses marquées de trois plumes autour d’un œil, le cachet du Thalmor qui figure aussi sur le dossier des personnages. La fièvre le fait délirer et il en parle sans arrêt."
+    "Elle peut confier au groupe des remèdes ou une lettre pour le temple de la prochaine ville.",
+    "Un de ses malades a déchargé des caisses marquées de trois plumes autour d’un œil. C’est le cachet du Thalmor, le même que sur le dossier du groupe. Il délire, et il en parle sans arrêt."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "amie",
-      "note": "Elles sont amies, et l’aubergiste envoie la chercher dès qu’un client est blessé."
+      "note": "Son amie. L’aubergiste l’envoie chercher dès qu’un client saigne."
     },
     {
       "slug": "healer-maren-dusk",
       "relation": "même foi",
-      "note": "Maren dirige un dispensaire de Mara dans une autre ville. Elles s’écrivent depuis des années sans s’être jamais vues."
+      "note": "Maren tient un dispensaire dans une autre ville. Elles s’écrivent depuis des années et ne se sont jamais vues."
     }
   ],
   "tags": [

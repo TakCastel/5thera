@@ -19,8 +19,8 @@ export default async function Page() {
       />
       <div className="content">
         <p>
-          Les fiches sont rangées par acte de première apparition. Presque tous peuvent revenir plus tard, en bien ou en
-          mal, selon la façon dont le groupe les a traités.
+          Chaque personnage est rangé dans l’acte où les joueurs le rencontrent. Presque tous peuvent revenir plus tard. Ils
+          se souviendront de la façon dont le groupe les a traités.
         </p>
       </div>
       {ACTS.map((act) => (

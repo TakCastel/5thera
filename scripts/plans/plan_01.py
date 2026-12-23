@@ -55,7 +55,7 @@ c.salle(cercle(24.6, 20.2, 2.5)); c.porte(22.1, 20.2, 'v', 1.1); c.numero(24.6, 
 c.table(23.8, 19.2, 1.6, .8); c.feu(26.2, 20.4, .3); c.texte(24.6, 17.2, 'Tour sud', 16, italique=True)
 # gaines
 c.trait([(9.9, 8.6), (11.6, 14.4), (13.2, 16.9)], 3, ROUGE, '8 7', mj=True)
-c.texte(9.7, 11.6, 'gaines d’entretien', 14, ROUGE, italique=True, mj=True)
+c.texte(9.7, 11.6, 'passage secret', 14, ROUGE, italique=True, mj=True)
 
 # --- Noms écrits sur le plan ---
 c.nom(6.6, 4.5, 'Cachots'); c.nom(9.9, 18.4, 'Casiers'); c.nom(9.6, 21.95, 'Infirmerie')

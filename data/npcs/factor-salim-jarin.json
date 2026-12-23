@@ -11,44 +11,44 @@
     "act": "II",
     "location": "Sentinelle (quais et comptoirs)"
   },
-  "summary": "Salim organise le passage des marchandises entre les caravanes et les bateaux de Sentinelle, comme son père avant lui. Il connaît tous les capitaines du port et le prix de presque tous les gardes. Il y a quelques mois, il a signé pour des caisses de chaudrons sans les ouvrir, parce qu’on le payait bien et qu’il avait du retard. Elles contenaient des pièces de machines dwemers achetées par le Thalmor, l’ennemi juré de sa ville. Il échangeait des lettres avec Ammar al-Rihad, l’homme qui a volé le dossier du scénario 1. C’est pourquoi le groupe vient le trouver au scénario 4, si l’acte II se passe à Sentinelle. En lui expliquant ce dossier, il comprend ce qu’il a laissé passer. Il a honte de s’être fait avoir et peur que cela se sache, alors il aide volontiers, surtout s’il peut y gagner quelque chose au passage.",
-  "appearance": "C’est un Rougegarde corpulent d’une cinquantaine d’années, qui remplit la pièce dès qu’il y entre. Il porte un grand manteau délavé par le soleil et plusieurs bagues, dont deux lui servent de sceau. Il a la barbe bien taillée, les yeux plissés par la lumière du port, et il éloigne les papiers à bout de bras pour les lire.",
-  "voix": "Il parle fort, il embrasse les gens, et il offre à boire avant d’écouter. « Asseyez-vous, asseyez-vous ! Vous avez mangé, au moins ? » Dès qu’il est question d’argent ou de danger, il baisse la voix et devient très précis.",
+  "summary": "Salim fait passer les marchandises des caravanes aux bateaux de Sentinelle, comme son père. Il connaît le prix de presque tous les gardes. Si l’acte II se passe à Sentinelle, le groupe lui apporte le dossier d’Ammar au scénario 4. Salim comprend alors ce qu’il a laissé passer sur son quai. Il a honte et il aide de bon cœur, surtout s’il peut y gagner quelque chose.",
+  "appearance": "Un Rougegarde corpulent d’une cinquantaine d’années, qui remplit la pièce dès qu’il entre. Deux de ses bagues lui servent de sceau. Pour lire un papier, il le tient à bout de bras et plisse les yeux.",
+  "voix": "Il parle fort, embrasse les gens et offre à boire avant d’écouter. « Asseyez-vous, asseyez-vous ! Vous avez mangé, au moins ? » Dès qu’on parle d’argent ou de danger, il baisse la voix et devient très précis.",
   "personality": [
     "Pratique",
     "Prudent",
     "Généreux quand c’est malin"
   ],
   "goals": [
-    "Il veut garder ses routes ouvertes, car une vingtaine de familles en vivent.",
+    "Il veut garder ses routes ouvertes. Une vingtaine de familles en vivent.",
     "Il essaie d’en savoir toujours un peu plus que les patrouilles et les grandes Maisons.",
     "Il voudrait tirer un bénéfice de cette affaire sans y laisser la vie."
   ],
   "secrets": [
-    "Des caisses de pièces dwemers sont passées par son quai, déclarées comme chaudrons, et il a signé sans regarder. Si cela se savait, on le jugerait comme un traître.",
-    "Il loue l’entrepôt des Trois Jarres à une société qui n’existe pas. Il s’en est aperçu, et il a continué à toucher le loyer. C’est le Thalmor qui s’en sert, notamment pour la réunion secrète du scénario 4.",
-    "Il possède l’autre moitié du bâtonnet d’os d’Ammar, qui la lui avait envoyée avec sa première lettre. Si Ammar est prisonnier, Salim a peur qu’il donne son nom et se fait passer pour absent."
+    "Il y a quelques mois, il a signé pour des caisses de chaudrons sans les ouvrir. On le payait bien et il avait du retard. C’étaient des pièces dwemers achetées par le Thalmor, l’ennemi juré de sa ville. Si cela se savait, on le jugerait comme un traître.",
+    "Il loue l’entrepôt des Trois Jarres à une société qui n’existe pas. Il s’en est aperçu et il touche toujours le loyer. Le Thalmor s’en sert, notamment pour la réunion secrète du scénario 4.",
+    "Il a l’autre moitié du bâtonnet d’os d’Ammar, arrivée avec sa première lettre. Si Ammar est prisonnier, Salim a peur qu’il donne son nom et se fait passer pour absent."
   ],
   "useInPlay": [
-    "Il est le contact des personnages si la campagne passe par Sentinelle. C’est lui qui leur explique ce que contient le dossier du scénario 1, ou la copie de S’rifa s’ils ont perdu l’original.",
+    "À Sentinelle, il est le contact du groupe et lui explique le dossier du scénario 1, ou la copie de S’rifa si l’original est perdu.",
     "Il propose de cacher le dossier dans un chargement de sel. Si on fouille les personnages, on ne trouvera rien. À la fin du scénario 5, il leur rend les papiers sous une couche de dattes.",
     "Au scénario 4, le Thalmor peut l’arrêter si les personnages donnent son nom. La libraire Nahla récupère alors le dossier dans le sel et le remplace jusqu’au scénario 8.",
-    "Pour le convaincre, le test de Discours est à DD 13. Il est plus sensible à un service rendu qu’à une bourse."
+    "Pour le convaincre, Discours DD 13. Un service rendu le touche plus qu’une bourse."
   ],
   "hooks": [
     "Il reconnaît le cachet du dossier, trois plumes autour d’un œil, et peut dire où il l’a déjà vu dans le port.",
-    "À la fin du scénario 5, il fournit des mules, des cordes et des vivres, si bien que le voyage jusqu’à la ruine de l’Airain creux ne demande aucun test."
+    "À la fin du scénario 5, il fournit des mules, des cordes et des vivres. Le voyage jusqu’à la ruine de l’Airain creux ne demande alors aucun test."
   ],
   "connections": [
     {
       "slug": "caravan-master-razzir",
       "relation": "en affaires",
-      "note": "Ils sont amis autant qu’associés, et ils se préviennent l’un l’autre quand une route devient dangereuse."
+      "note": "Ils sont amis autant qu’associés. Quand une route devient dangereuse, le premier qui l’apprend prévient l’autre."
     },
     {
       "slug": "agent-vaelor",
       "relation": "surveillé par lui",
-      "note": "Vaelor se fait passer pour un acheteur d’antiquités et fait surveiller son quai. Salim s’en méfie, parce qu’il paie toujours trop cher."
+      "note": "Vaelor se fait passer pour un acheteur d’antiquités et fait surveiller son quai. Il paie toujours trop cher, et Salim s’en méfie."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",

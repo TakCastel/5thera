@@ -10,41 +10,40 @@
     "act": "I",
     "location": "Puits-Maigre, l’entrée de la rue"
   },
-  "summary": "Keld surveille la route qui entre dans Puits-Maigre, un petit village de Lenclume. Il fait ce travail depuis son retour de la guerre contre le Domaine aldmeri, le pays des Hauts-Elfes, où il a perdu deux frères. Il a une lance, une cloche pour donner l’alerte et soixante voisins à protéger. Le groupe arrive devant lui au matin, au début du scénario 3, après une nuit de fuite. Le passé des voyageurs ne l’intéresse pas, mais il veut savoir si des ennemis les suivent. Il est très dur avec les menteurs depuis qu’il a lui-même commis une faute grave : il a un jour accepté l’argent de bandits, et un hameau voisin a été brûlé à cause de lui.",
-  "appearance": "Un Rougegarde d’une cinquantaine d’années, sec, le visage ridé par le soleil. Il porte une écharpe dont le bleu est presque parti et des bottes ressemelées plusieurs fois. Il se tient très droit, sa lance à la main, et il jette souvent un œil à la route par-dessus l’épaule de celui qui lui parle.",
-  "voix": "Il parle lentement et laisse de longs blancs que les gens nerveux se dépêchent de remplir. « Vous venez d’où ? » « Hm. Et vos chevaux, ils sont restés là-bas ? »",
+  "summary": "Keld surveille la route de Puits-Maigre, un petit village de Lenclume. Il a perdu deux frères à la guerre contre le Domaine aldmeri, le pays des Hauts-Elfes. Il lui reste une lance, une cloche et soixante voisins à protéger. Au matin du scénario 3, le groupe arrive devant lui après une nuit de fuite. Votre passé ne l’intéresse pas. Il veut savoir si on vous suit.",
+  "appearance": "Un Rougegarde sec d’une cinquantaine d’années, le visage ridé par le soleil. Son écharpe a dû être bleue et ses bottes ont été ressemelées plusieurs fois. Pendant que vous lui parlez, il regarde la route par-dessus votre épaule.",
+  "voix": "Il parle lentement et laisse de longs blancs. Les gens nerveux se dépêchent de les remplir. « Vous venez d’où ? » « Hm. Et vos chevaux, ils sont restés là-bas ? »",
   "personality": [
     "Soupçonneux",
     "Pratique",
     "Difficile à intimider"
   ],
   "goals": [
-    "Il ne veut aucun combat dans le village. Si les personnages ont des ennemis, il préfère qu’ils les affrontent ailleurs.",
-    "Il essaie de savoir rapidement si un inconnu est dangereux, car une erreur de sa part mettrait tout le village en danger.",
-    "Il pense d’abord aux familles du village et leur demandera leur avis si l’affaire est grave."
+    "Aucun combat dans le village. Si vous avez des ennemis, allez les affronter ailleurs.",
+    "Protéger les familles. Si l’affaire est grave, il leur demandera leur avis."
   ],
   "secrets": [
-    "Des bandits menaçaient Puits-Maigre. Keld a accepté leur argent pour leur indiquer une autre route et ils ont brûlé le hameau qui s’y trouvait. Il ne l’a jamais dit à personne et il y pense toutes les nuits.",
-    "Il a vu grandir Fenn, le jeune soldat déserteur que les personnages trouvent blessé dans les collines au scénario 2. Il lui avait déconseillé de s’engager. Si le groupe lui ramène Fenn vivant, il le laisse entrer sans se méfier."
+    "Des bandits menaçaient Puits-Maigre. Keld a accepté leur argent et leur a indiqué une autre route. Ils ont brûlé le hameau qui s’y trouvait. Il n’en a jamais parlé, il y pense toutes les nuits, et depuis il ne supporte plus les menteurs.",
+    "Il a vu grandir Fenn, le jeune déserteur que le groupe trouve blessé dans les collines au scénario 2. Il lui avait déconseillé de s’engager. Si on lui ramène Fenn vivant, il laisse entrer tout le monde sans se méfier."
   ],
   "useInPlay": [
-    "Au scénario 3, il est le premier habitant que rencontrent les personnages. S’ils lui disent la vérité, il les laisse entrer et sera prêt à les croire plus tard. S’il découvre un mensonge, il ne les quitte plus des yeux.",
-    "Trois soldats du Thalmor déguisés en marchands viennent ensuite chercher les personnages. S’il apprend qui ils sont, il sonne la cloche, et une vingtaine d’habitants les ramènent jusqu’à la frontière. Ces éclaireurs rentrent vivants chez eux. S’ils ont vu les personnages, le groupe commence le scénario 4 avec un point d’Attention."
+    "Au scénario 3, il est le premier habitant que le groupe rencontre. Dites-lui la vérité et il vous laisse entrer, prêt à vous croire plus tard. S’il découvre un mensonge, il ne vous quitte plus des yeux.",
+    "Trois soldats du Thalmor déguisés en marchands arrivent ensuite. S’il apprend qui ils sont, il sonne la cloche, et une vingtaine d’habitants les raccompagnent à la frontière. Ils rentrent vivants. S’ils ont vu les personnages, le scénario 4 commence avec 1 point d’Attention."
   ],
   "hooks": [
-    "Si le groupe est entré au village en mentant ou en se cachant, il accepte de fermer les yeux à condition que les personnages règlent un problème du village.",
-    "Si on lui montre l’avis de recherche, il remarque qu’aucun officier ne l’a signé et que le cachet n’est ni celui de l’Empire ni celui de Sentinelle. Il comprend alors que ces recherches ne sont pas officielles."
+    "Si le groupe est entré en mentant ou en se cachant, il ferme les yeux à une condition : régler un problème du village.",
+    "Montrez-lui l’avis de recherche. Aucun officier ne l’a signé, et le cachet n’est ni celui de l’Empire ni celui de Sentinelle. Il comprend que ces recherches n’ont rien d’officiel."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "complice",
-      "note": "L’aubergiste et lui se préviennent dès qu’un inconnu leur paraît louche."
+      "note": "Ils se préviennent dès qu’un inconnu leur paraît louche."
     },
     {
       "slug": "hadring",
       "relation": "voisin",
-      "note": "Il demande souvent son avis au forgeron, mais il redoute ses colères. Il sait que des lances sont cachées dans la forge."
+      "note": "Il lui demande souvent conseil et redoute ses colères. Il sait que des lances sont cachées dans la forge."
     }
   ],
   "tags": [

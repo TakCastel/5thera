@@ -1,7 +1,15 @@
-from carte import *
+from encarts import *
 
 ID = 'act-i--the-refuge'
-c = Carte('Puits-Maigre', 36, 26, echelle='5 m dans le village', graine=41, exterieur=True)
+
+
+class Village(CarteEncarts):
+    """Le plan entier porte les deux intérieurs ; les vues d'écran ont chacune leur carte."""
+    def svg(self, joueurs=False, cadre=True):
+        return super().svg(joueurs) if cadre else Carte.svg(self, joueurs, False)
+
+
+c = Village('Puits-Maigre', 36, 27.3, echelle='5 m', graine=41, exterieur=True)
 R = c.r
 TERRE = '#6d5a3f'
 JAUNE = ('#e6c777', '#e9cf8a', '#dfbd6c')
@@ -80,11 +88,6 @@ def buisson(x, y, r=.28, mj=False):
     c.forme(g, '#aeb77f', 1.3, mj=mj)
 
 
-def touffe(x, y, s=.2):
-    for a in (-.5, 0, .5):
-        c.trait([(x + a * .3 * s, y), (x + a * s, y - s)], 1.1, '#8a8a55', amp=0)
-
-
 def champ(x, y, w, h, a=0):
     g = affinity.rotate(rect(x, y, w, h), a)
     c.masque.append(g)
@@ -94,6 +97,11 @@ def champ(x, y, w, h, a=0):
     for i in range(1, n):
         l = affinity.rotate(LineString([(x + .15, y + h * i / n), (x + w - .15, y + h * i / n)]), a, origin=(x + w / 2, y + h / 2))
         c.trait(list(l.coords), 1.3, '#8a8a55', '3 5', amp=.02)
+
+
+def num(k, x, y, n, r=20, mj=False):
+    """Pastille assez grosse pour une vue large."""
+    k._add(f'<circle cx="{x * C:.1f}" cy="{y * C:.1f}" r="{r}" fill="{SOL}" stroke="{ENCRE}" stroke-width="3"/><text x="{x * C:.1f}" y="{y * C + r * .43:.1f}" font-family="{SERIF}" font-size="{r * 1.3:.0f}" font-weight="bold" fill="{ENCRE}" text-anchor="middle">{n}</text>', mj)
 
 
 def semer(zone, pas, f, n=1200):
@@ -110,7 +118,7 @@ def semer(zone, pas, f, n=1200):
 rue = lisse([(36.6, 4.2), (35.2, 5.6), (34.4, 7.6), (32.2, 8.9), (28.5, 9.4), (24, 10.7), (19, 11.6), (14.5, 12.9), (11, 13.2)])
 haltevoie = lisse([(7, 12), (4.6, 10.4), (3.2, 7.4), (1.6, 4.6), (-.6, 2.8)])
 sentinelle = lisse([(6.5, 13.4), (3.6, 13.6), (1.4, 14.4), (-.6, 14.2)])
-piste = lisse([(8.6, 15.4), (8, 17.4), (5.2, 19.4), (4.2, 22), (4.6, 24.4), (4.2, 26.8)])
+piste = lisse([(8.6, 15.4), (8, 17.4), (5.2, 19.4), (4.2, 22), (4.6, 24.4), (4.2, 28)])
 for pts, l in ((rue, 1.35), (haltevoie, 1.1), (sentinelle, 1.1), (piste, .75)):
     c.route(pts, l)
 place = Polygon(lisse([(5.9, 11.4), (9, 10.3), (12.2, 10.8), (12.9, 13), (11.8, 15.4), (9, 16), (6.4, 15.3), (5.6, 13.3), (5.9, 11.4)], 3))
@@ -120,10 +128,6 @@ sol = unary_union([place, passage, cour])
 c.masque.append(sol)
 c._add(f'<path d="{c._path(place.union(passage).buffer(.02))}" fill="#eadbb4"/>', False, True)
 c._add(f'<path d="{c._path(cour)}" fill="#eadbb4"/>', False, True)
-for _ in range(150):      # pavés de la place
-    q = Point(R.uniform(5.8, 12.8), R.uniform(10.4, 15.9))
-    if place.buffer(-.25).contains(q):
-        c._add(f'<path d="M{c._p(q.x - .09, q.y)}q3.6,-3 7.2,0" fill="none" stroke="{TERRE}" stroke-width="1" opacity=".55"/>')
 # sentier qui contourne les maisons par le nord
 tour_nord = lisse([(34.5, 7.4), (34.6, 3.2), (31.5, 1.6), (25, 1.7), (18.5, 2.6), (13.2, 2.4)])
 c.trait(tour_nord, 2.2, TERRE, '3 9', amp=.02)
@@ -145,10 +149,8 @@ for i in range(46):
 c.forme(rect(30.6, 6.35, 1.25, 1.05), SOL, 2.6)
 c.forme(rect(31, 7.35, .45, .65), SOL, 1.4)
 c.trait([(31.22, 6.55), (31.22, 6.85)], 2, amp=0); c.trait([(31.07, 6.7), (31.37, 6.7)], 2, amp=0)
-c.texte(30.9, 4.75, 'gros rocher', 14, italique=True)
 # cloche sur son poteau
 c.forme(cercle(33.3, 9.75, .3), '#d9b878', 2); c.forme(cercle(33.3, 9.75, .1), ENCRE, 1)
-c.texte(33.3, 10.35, 'cloche', 13, italique=True)
 
 # ---------- auberge, cour, écurie, corral ----------
 aub = rect(6.6, 7.2, 5.4, 3).union(rect(12, 7.2, 1.3, 1.9))
@@ -175,7 +177,7 @@ for i in range(27):
     c.forme(cercle(q.x, q.y + .05, .07), ENCRE, 1)
 c.forme(rect(8.6, 4.05, 1.3, .3), '#eadbb4', 0)
 c.trait([(8.6, 4.2), (9.5, 3.6)], 2.6, amp=0); c.trait([(8.7, 4.05), (9.55, 3.47)], 1.6, amp=0)
-for x, y, a in ((6.4, 2.7, 20), (7.6, 2.1, -30), (8.2, 3.2, 160), (11.2, 2.3, 200), (11.7, 3.2, 40), (10.2, 3.3, 10)):
+for x, y, a in ((7.6, 2.1, -30), (11.2, 2.3, 200), (11.7, 3.2, 40), (10.2, 3.3, 10)):
     bete(x, y, a, R.choice(('#b8a07a', '#d8c8a2', '#8f7a55')))
 c.forme(rect(10.7, 1.6, 1.1, .3), EAU, 1.5)
 
@@ -185,7 +187,7 @@ c.trait([(8.35, 13.1), (10.05, 13.1)], 2.6, amp=0)
 c.trait([(9, 14.85), (9.9, 14.85)], 4, amp=0)
 c.trait([(9.05, 14.85), (9.05, 15.15)], 2, amp=0); c.trait([(9.85, 14.85), (9.85, 15.15)], 2, amp=0)
 c.forme(rect(9.2, 14.6, .22, .22), SOL, 1.1); c.forme(rect(9.5, 14.6, .2, .22), '#fffaf0', 1.1)
-for x, y in ((11.7, 14.4), (6.9, 14.6)):      # étals
+for x, y in ((6.7, 14.5),):      # étals
     c.forme(rect(x - .45, y - .28, .9, .56), '#e8d3b0', 1.6)
     for k in (-.25, 0, .25):
         c.trait([(x + k, y - .28), (x + k, y + .28)], 1.8, ROUGE, amp=0)
@@ -205,157 +207,112 @@ for _ in range(14):
     q = Point(R.uniform(22.3, 24.1), R.uniform(14.9, 15.7))
     if charbon.buffer(-.1).contains(q):
         c.trait([(q.x - .07, q.y), (q.x, q.y - .07), (q.x + .08, q.y)], 1.2, '#cdb98a', amp=0)
-c.texte(25.55, 15.35, 'charbon', 13, italique=True)
 
 # ---------- maisons ----------
 for m in ((26.7, 7.6, 2.1, 1.5, -12), (24, 8.4, 1.8, 1.7, -14, (-.9, 0, 1, 1)), (21, 9.4, 2.2, 1.5, -10), (18.3, 9.7, 1.6, 1.8, -8),
           (15.7, 10.6, 1.9, 1.5, -14), (26.6, 5.1, 1.6, 1.6, 6), (22.2, 5.9, 2.2, 1.4, -6, (0, 1.4, 1, .8)), (18.4, 6.4, 1.8, 1.5, 4),
-          (30.6, 10.9, 2, 1.5, -5), (27.9, 11.8, 1.9, 1.7, -8), (25.7, 12.4, 1.4, 1.5, -12), (18.3, 13.8, 2, 1.6, -12, (1, 1.6, 1, .8)),
-          (15.6, 14.7, 1.7, 1.7, -14), (13.4, 16.2, 1.8, 1.4, 6), (10.7, 17.3, 1.8, 1.3, -4), (4.4, 15.8, 1.9, 1.5, 10), (3.6, 11.9, 1.8, 1.4, 8),
-          (28.6, 14.6, 1.8, 1.4, 4), (17.4, 17, 1.7, 1.3, 3), (2.4, 9.3, 1.5, 1.6, -28)):
+          (27.9, 11.8, 1.9, 1.7, -8), (25.7, 12.4, 1.4, 1.5, -12), (18.3, 13.8, 2, 1.6, -12, (1, 1.6, 1, .8)),
+          (15.6, 14.7, 1.7, 1.7, -14), (13.4, 16.2, 1.8, 1.4, 6), (4.2, 15.6, 1.9, 1.5, 10), (3.6, 11.9, 1.8, 1.4, 8),
+          (17.4, 17, 1.7, 1.3, 3), (2.7, 9.8, 1.5, 1.5, -20)):
     maison(*m)
 # potagers et murets
-champ(23.4, 2.45, 2.9, 1.4, 4); champ(19.2, 3.6, 2.2, 1.5, -4); champ(32, 12, 2.9, 2.2, -4); champ(30.8, 15, 3.4, 1.8, 2); champ(.6, 16.4, 2.4, 2, 8); champ(20, 15.9, 1.6, 1.4, 5)
+champ(23.4, 2.45, 2.9, 1.4, 4); champ(19.2, 3.6, 2.2, 1.5, -4); champ(30.8, 15, 3.4, 1.8, 2); champ(20, 15.9, 1.6, 1.4, 5)
 
 # ---------- végétation ----------
-encarts = box(8.2, 18.6, 36, 26.5)
-textes = unary_union([box(8, 0, 12.8, 1.2), box(1.6, 5.8, 1.7, 6), box(3.2, 4.6, 4.9, 6.2), box(.3, 12, 2.7, 13.7), box(.3, 20.4, 4, 21.8), box(24.6, 15, 26.6, 15.8), box(32.3, 8.3, 36, 11.7), box(3.4, 3.7, 5, 6)])
-pris = unary_union([g.buffer(.1) for g in c.masque] + [encarts.buffer(.4), textes])
-libre = box(.3, .5, 35.7, 25.6).difference(pris.buffer(.36))
+T, U = 24, 27  # taille des noms à l'ouest, à l'est (la vue est plus large)
+NOMS = [box(23.8, 13, 25.2, 14.5), box(.2, 6.7, 3, 8.6), box(.3, 3.3, 4.6, 5.6), box(.2, 12, 3.6, 13.9), box(2, 17, 7, 19), box(26, 1.5, 28.4, 8), box(28.4, 1.6, 35.9, 3), box(31.5, 9, 36, 13), box(19.4, 15, 26.4, 18), box(11.6, 0, 18.3, 2), box(12, 2.6, 18, 4.4), box(4, 2, 5.4, 4.2)]
+pris = unary_union([g.buffer(.1) for g in c.masque] + [box(7, 17.8, 36, 27)] + NOMS)
 def pousse(x, y):
     k = R.random()
-    if k < .32: olivier(x, y, R.uniform(.3, .4))
-    elif k < .48: palmier(x, y, R.uniform(.42, .55))
-    elif k < .6: c.rocher(x, y, R.uniform(.15, .28))
-    elif k < .7: buisson(x, y, .24)
-    else: touffe(x, y)
-semer(libre, .98, pousse, 2600)
+    if k < .5: olivier(x, y, R.uniform(.32, .42))
+    elif k < .85: palmier(x, y, R.uniform(.45, .55))
+    else: c.rocher(x, y, R.uniform(.2, .3))
+semer(box(.3, .5, 35.7, 26.6).difference(pris.buffer(.42)), 2.1, pousse, 2600)
 
-# ---------- textes du village ----------
-c.texte(3.55, 5.25, 'vers\nHaltevoie', 14, italique=True)
-c.texte(1.5, 12.85, 'vers Sentinelle', 14, italique=True)
-c.texte(2.2, 21.1, 'piste du sud', 14, italique=True)
-c.fleche(34.2, 11.25, 35.7, 11.25)
-c.texte(34.1, 10.85, 'vers la ravine', 13, italique=True, ancre='middle')
+# ---------- réservé au MJ, sous les noms ----------
+c.trait([(10.6, 7.8), (10.4, 5.8), (10.7, 3.8), (9.9, 2.4), (9.9, .95)], 4, ROUGE, '8 7', mj=True)
+for x, y in ((9.2, .6), (10.6, .6), (8.6, .85)):
+    buisson(x, y, .34)
+c.trait([(34.9, 8.2), (32.4, 9.35), (28.6, 9.75), (24.1, 11), (19.1, 11.95), (14.4, 13.2), (12.6, 12.9)], 3, ROUGE, '10 7', mj=True)
+c.fleche(12.6, 12.9, 11.2, 11, ROUGE, mj=True)
 
-
-# ---------- encarts : trois intérieurs ----------
-def encart(x, y, w, h, titre):
-    c.forme(affinity.translate(rect(x, y, w, h), .1, .12), ENCRE, 0, opacite=.25)
-    c.forme(rect(x, y, w, h), PAPIER, 2.8)
-    c.forme(rect(x + .13, y + .13, w - .26, h - .26), 'none', 1.1)
-    c.texte(x + w / 2, y + .58, titre, 16, gras=True)
-
-
-def piece(g):
-    c.forme(g, SOL, 5)
-
-
-def ouverture(x, y, l=.8, sens='h'):
-    g = rect(x - l / 2, y - .13, l, .26) if sens == 'h' else rect(x - .13, y - l / 2, .26, l)
-    c.forme(g, SOL, 1.8)
-
-
-# le Seau percé (mêmes proportions que sur le plan du village)
-encart(8.4, 18.9, 13.6, 6.7, 'L’auberge du Seau percé')
-x0, y0 = 9, 19.95
-piece(rect(x0, y0, 9.4, 1.75)); piece(rect(x0, y0 + 1.75, 9.4, 3.3)); piece(rect(x0 + 9.4, y0, 2.9, 3.5))
-c.texte(x0 + 1.75, y0 + .5, 'salle du fond', 13, italique=True)
-c.table(x0 + 4, y0 + .5, 1.5, .7)
-for x in (4.2, 5.1):
-    for y in (.32, 1.38):
-        c.forme(cercle(x0 + x, y0 + y, .12), '#d9c59a', 1.2)
-c.lit(x0 + 8.3, y0 + .15, .8, 1.4)
-for x, y in ((1.2, 2.75), (3.1, 3.7), (1.35, 4.35), (5, 2.9), (5.2, 4.3)):      # cinq tables
-    c.forme(cercle(x0 + x, y0 + y, .36), '#d9c59a', 1.7)
-    for k in range(4):
-        a = k * math.pi / 2 + .6
-        c.forme(cercle(x0 + x + .52 * math.cos(a), y0 + y + .52 * math.sin(a), .1), SOL, 1.1)
-c.forme(poly((x0 + 7, y0 + 2.2), (x0 + 7.45, y0 + 2.2), (x0 + 7.45, y0 + 4.2), (x0 + 7, y0 + 4.2)), '#c9a552', 2)
-c.texte(x0 + 6.55, y0 + 3.2, 'comptoir', 13, italique=True, angle=-90)
-for y in (3.65, 4.2, 4.75):
-    c.tonneau(x0 + 9.02, y0 + y)
-c.texte(x0 + 10.85, y0 + .45, 'cuisine', 13, italique=True)
-c.feu(x0 + 11.8, y0 + 1.3, .3); c.table(x0 + 10.1, y0 + 1.5, 1.1, .6); c.etagere(x0 + 9.8, y0 + 2.95, 2, .35)
-ouverture(x0 + 6.6, y0 + 1.75); ouverture(x0 + 3.9, y0 + 5.05, 1.1); ouverture(x0 + 9.4, y0 + 4.05 - 1.15, .7, 'v')
-c.trait([(x0 + 1.1, y0 + 5.05), (x0 + 2.3, y0 + 5.05)], 3.5, EAU, amp=0); c.trait([(x0 + 1.1, y0 + 5.12), (x0 + 2.3, y0 + 5.12)], 1, amp=0)
-c.fleche(x0 + 3.9, y0 + 5.6, x0 + 3.9, y0 + 4.75)
-c.texte(x0 + 4.3, y0 + 5.38, 'la place', 13, italique=True, ancre='start')
-c.texte(x0 + 1.7, y0 + 5.38, 'fenêtre', 13, italique=True)
-c.numero(x0 + 3.2, y0 + 2.6, 6)
-
-# le sanctuaire : 6 m sur 5, creusé dans la roche
-encart(22.4, 18.9, 5.9, 6.7, 'Le sanctuaire')
-grotte = Polygon(lisse([(23.4, 20.4), (25.4, 20.3), (27.3, 20.4), (27.45, 22), (27.35, 24), (25.4, 24.1), (23.3, 24), (23.25, 22), (23.4, 20.4)], 1))
-for i in range(100):
-    p = grotte.exterior.interpolate(i / 100, normalized=True)
-    d = math.dist((p.x, p.y), (25.35, 22))
-    k = R.uniform(.2, .38)
-    c.trait([(p.x, p.y), (p.x + (p.x - 25.35) / d * k, p.y + (p.y - 22) / d * k)], 1.3, amp=0)
-piece(grotte)
-piece(rect(24.95, 24.05, .8, .6)); c.forme(rect(24.98, 23.9, .74, .3), SOL, 0)
-c.forme(rect(24.6, 20.6, 1.5, .55), '#d9c59a', 2)
-for x in (24.8, 25.9):
-    c.forme(cercle(x, 20.87, .09), '#d9b878', 1.2)
-c.trait([(25.35, 20.68), (25.35, 21.06)], 2, amp=0); c.trait([(25.17, 20.83), (25.53, 20.83)], 2, amp=0)
-for x in (23.55, 25.95):
-    for y in (21.75, 22.9):
-        c.lit(x, y, 1.2, .72)
-c.numero(25.35, 23.2, 2)
-c.texte(25.35, 25.05, 'vers la rue', 13, italique=True)
-
-# la forge
-encart(28.7, 18.9, 6.9, 6.7, 'La forge')
-piece(rect(29.3, 20.7, 5.7, 3.5))
-c.forme(rect(29.6, 20.55, 5.1, .3), SOL, 0)
-for x in (29.35, 31.2, 33.1, 34.95):
-    c.colonne(x, 20.7, .16)
-c.texte(32.15, 20.15, 'ouverte sur la rue', 13, italique=True)
-c.forme(rect(33.6, 22.6, 1.2, 1.3), '#b9a57c', 2); c.feu(34.2, 23.3, .34)
-c.forme(poly((32.4, 23), (33.5, 23.2), (33.5, 23.4), (32.4, 23.7)), '#c9a552', 1.7); c.trait([(32.4, 23.35), (32, 23.35)], 2.4)
-c.forme(poly((31.7, 21.75), (32.8, 21.75), (32.6, 22), (32.55, 22.3), (32, 22.3), (31.95, 22)), '#6d6353', 1.8)
-c.etagere(29.5, 21.6, .4, 2.3)
-c.trait([(30.3, 24), (31.3, 24)], 2.2); 
-for k in (.1, .35, .6, .85):
-    c.trait([(30.3 + k, 24), (30.3 + k, 23.4)], 2, amp=.01)
-c.tonneau(33.9, 21.5)
-c.numero(30.7, 21.9, 3)
-c.forme(Polygon(lisse([(30.6, 25), (31.2, 24.55), (32.6, 24.5), (33.4, 25), (32.6, 25.25), (31, 25.25), (30.6, 25)], 2)), '#5b4c3a', 1.8)
-c.texte(34.2, 24.9, 'charbon', 13, italique=True)
-
-# ---------- réservé au MJ ----------
-c.trait([(10.6, 7.8), (10.4, 5.8), (10.7, 3.8), (9.9, 2.4), (9.9, .85)], 3, ROUGE, '8 7', mj=True)
-for x, y in ((9.2, .6), (10.6, .55), (11.2, .85), (8.7, .85)):
-    buisson(x, y, .32)
-c.fleche(9.9, .9, 9.9, .35, ROUGE, mj=True)
-c.forme(rect(x0 + 2.3, y0 + .85, .65, .65), 'none', 2.4, ROUGE, mj=True)
-c.trait([(x0 + 2.3, y0 + .85), (x0 + 2.95, y0 + 1.5)], 1.6, ROUGE, mj=True, amp=0)
-c.texte(x0 + 1.35, y0 + 1.2, 'trappe', 14, ROUGE, italique=True, mj=True)
-c.ennemi(x0 + 6.72, y0 + 4.55, 'M'); c.ennemi(x0 + .4, y0 + 2.1, 'R')
-c.trait([(24.48, 20.48), (26.22, 20.48), (26.22, 21.27), (24.48, 21.27), (24.48, 20.48)], 2.4, ROUGE, '6 5', mj=True, amp=0)
-c.texte(25.35, 21.5, 'cachette', 14, ROUGE, italique=True, mj=True)
-c.piege(32, 24.85)
+# ---------- noms et pastilles ----------
+c.nom(33.6, 11.7, 'Entrée', U); num(c, 31.8, 11.7, 1); c.fleche(35.7, 5, 35, 6.3)
+c.texte(33.6, 10.6, 'cloche', 24, italique=True)
+c.nom(29.4, 2.25, 'Sanctuaire', U); num(c, 31.2, 5.55, 2)
+c.nom(21.7, 13.75, 'Forge', U); num(c, 24.45, 13.75, 3)
+c.texte(23.4, 16.4, 'charbon', 24, italique=True)
+c.nom(7.4, 12.2, 'Puits', T); num(c, 7.4, 13.2, 4)
+c.nom(11.5, 14.8, 'Panneau', T); num(c, 8.3, 14.75, 5)
+c.nom(9.5, 9.05, 'Auberge', T); num(c, 7.4, 9.1, 6)
+c.nom(8.2, 5.65, 'Cour', T); num(c, 11.9, 6.3, 7)
+c.nom(14.8, 7.7, 'Écurie', T); num(c, 14.6, 5.7, 8)
+c.nom(7.4, 2.75, 'Corral', T); num(c, 8.9, 2.75, 9)
+c.nom(13.9, .75, 'Buissons', T, mj=True); num(c, 11.7, .75, 10, mj=True)
+c.texte(1.4, 7.4, 'vers\nHaltevoie', 23, italique=True)
+c.texte(2.2, 14, 'vers Sentinelle', 23, italique=True)
+c.texte(4.7, 17.05, 'piste du sud', 23, italique=True)
+c.texte(16.1, 3.35, 'sentier', 23, italique=True)
 c.piege(23.2, 15.3)
-c.ennemi(10.35, 14.75, 'A')
-c.trait([(34.9, 8.2), (32.4, 9.35), (28.6, 9.75), (24.1, 11), (19.1, 11.95), (14.4, 13.2), (12.6, 12.9)], 2.4, ROUGE, '10 7', mj=True)
-c.fleche(12.6, 12.9, 11.2, 11.2, ROUGE, mj=True)
-c.ennemi(10.75, 10.95, 'T')
+c.texte(26.2, 15.3, 'lances', 25, ROUGE, italique=True, mj=True)
 
-# ---------- pastilles ----------
-for n, x, y in ((1, 34.9, 9), (2, 32.4, 6.9), (3, 21.9, 13.7), (4, 7.4, 12.7), (5, 8.5, 14.8), (6, 9.2, 9.3), (7, 11.9, 6.3), (8, 14.65, 4.75), (9, 9.4, 2.4 - .05)):
-    c.numero(x, y, n)
-c.numero(12.1, .75, 10, mj=True)
+# ---------- l'auberge, à l'intérieur ----------
+a = Encart('auberge', 14, 10.6, graine=4)
+a.salle(rect(1, 1.2, 8, 2.7)); a.salle(rect(1, 4.4, 9, 4.3)); a.salle(rect(10.5, 4.4, 2.8, 4.3))
+a.porte(6.8, 4.15, 'h', 1); a.porte(10.25, 7.8, 'v', 1); a.porte(5.2, 8.95, 'h', 1.3)
+a.table(5.4, 1.6, 1.6, .8); a.lit(8, 1.4, .8, 1.6)
+for x, y in ((2.2, 5.3), (4.9, 5.2), (2.1, 7.7), (3.8, 7.7), (7.1, 7.8)):
+    a.forme(cercle(x, y, .4), '#d9c59a', 1.8)
+    for k in range(4):
+        t = k * math.pi / 2 + .6
+        a.forme(cercle(x + .56 * math.cos(t), y + .56 * math.sin(t), .11), SOL, 1.2)
+a.forme(rect(8.2, 5, .5, 2.2), '#c9a552', 2)
+a.feu(12.7, 5.6, .4); a.table(11, 7.6, 1.4, .7)
+a.nom(3.3, 1.75, 'Salle du fond', 22); a.nom(5.2, 6.5, 'Grande salle', 22); a.nom(11.9, 6.7, 'Cuisine', 22)
+a.numero(2.85, 6.5, 6)
+a.fleche(5.2, 10, 5.2, 9.3); a.texte(6.9, 10, 'la place', 22, italique=True)
+a.forme(rect(1.4, 2.7, .8, .8), 'none', 3, ROUGE, mj=True); a.trait([(1.4, 2.7), (2.2, 3.5)], 2, ROUGE, mj=True, amp=0)
+a.texte(3.15, 3.15, 'trappe', 22, ROUGE, italique=True, mj=True)
+
+# ---------- le sanctuaire, à l'intérieur ----------
+q = Encart('sanctuaire', 10, 8.2, graine=6)
+q.salle(poly((2.2, 1.4), (4.9, 1.1), (7.6, 1.3), (8.3, 2.8), (8.1, 5.6), (6.6, 6.2), (3.2, 6.2), (1.8, 5.4), (1.7, 2.7)))
+q.salle(rect(4.4, 6.1, 1.2, .9)); q.forme(rect(4.48, 6.93, 1.04, .15), SOL, 0); q.fleche(5, 7.9, 5, 6.6); q.texte(6.2, 7.7, 'la rue', 18, italique=True)
+q.forme(rect(4, 1.5, 2, .7), '#d9c59a', 2.2)
+for x in (2, 6.5):
+    for y in (3, 4.5):
+        q.lit(x, y, 1.5, .8)
+q.nom(5, 2.6, 'Autel', 18); q.numero(5, 4.5, 2)
+q.trait([(3.85, 1.38), (6.15, 1.38), (6.15, 2.3), (3.85, 2.3), (3.85, 1.38)], 3, ROUGE, '6 5', mj=True, amp=0)
+q.texte(5, 3.2, 'cachette', 18, ROUGE, italique=True, mj=True)
+c.encart(a, 9.4, 18, 'Dans l’auberge du Seau percé', .74)
+c.encart(q, 23.4, 18, 'Dans le sanctuaire', .95)
 
 LEGENDE = [
-    (1, 'L’entrée du village', 'La route des collines arrive par l’est et contourne le gros rocher. Keld Orrin y monte la garde, à côté de la cloche.', False),
-    (2, 'Le sanctuaire de Mara', 'Une pièce creusée dans le rocher, avec quatre paillasses. Sœur Anara y soigne les malades. La cachette est sous l’autel, sans autre sortie.', False),
-    (3, 'La forge de Hadring', 'À mi-pente, à gauche quand on descend. Les douze lances sont cachées sous le tas de charbon, derrière l’atelier.', False),
-    (4, 'La place du puits', 'Tout en bas de la rue. Les routes de Haltevoie et de Sentinelle en partent, ainsi qu’une piste vers le sud.', False),
-    (5, 'Le panneau d’affichage', 'De l’autre côté du puits, en face de l’auberge. L’avis de recherche y est cloué.', False),
-    (6, 'L’auberge du Seau percé', 'La grande salle donne sur la place. La trappe de la cave se trouve dans la salle du fond.', False),
-    (7, 'La cour des caravanes', 'Les six chariots de Ra’zzir. On y vient de la place par le passage qui longe l’auberge à l’ouest.', False),
+    (1, 'L’entrée du village', 'La route des collines arrive ici. Keld Orrin monte la garde à côté de la cloche.', False),
+    (2, 'Le sanctuaire de Mara', 'Une petite pièce creusée dans le rocher. Sœur Anara y soigne les blessés et peut cacher le groupe sous l’autel.', False),
+    (3, 'La forge de Hadring', 'Il vend des armes et ouvre les fers. Ses lances sont sous le tas de charbon.', False),
+    (4, 'La place du puits', 'Tout en bas de la rue. Les routes de Haltevoie et de Sentinelle partent d’ici.', False),
+    (5, 'Le panneau d’affichage', 'L’avis de recherche y est cloué, juste en face de l’auberge.', False),
+    (6, 'L’auberge du Seau percé', 'On y mange, et on y entend tout. La trappe de la cave est dans la salle du fond.', False),
+    (7, 'La cour des caravanes', 'Les six chariots de Ra’zzir. On y entre par le côté de l’auberge.', False),
     (8, 'L’écurie', 'Sa porte donne sur la cour.', False),
-    (9, 'Le corral', 'L’enclos des bêtes. On peut l’atteindre depuis l’entrée du village par le sentier du nord, sans passer devant Keld.', False),
-    (10, 'La sortie de la cave', 'Le passage souterrain de l’auberge débouche dans ces buissons, derrière le corral et hors du village.', True),
+    (9, 'Le corral', 'L’enclos des bêtes. Le sentier du nord y mène sans passer devant Keld.', False),
+    (10, 'Les buissons', 'Le passage de la cave ressort ici, hors du village.', True),
 ]
-SIGNES = 'En rouge, visible du MJ seul : pointillé court, le passage souterrain de la cave ; pointillé long, le trajet des faux marchands, qui s’arrêtent en T, devant l’auberge ; A, l’avis de recherche ; M, le muletier au comptoir ; R, la table de Riven Sloane ; croix, les lances sous le charbon. La mule Perle est dans la ravine, à un quart d’heure de marche vers l’est. Les encarts montrent l’intérieur des bâtiments, agrandi.'
+SIGNES = 'Le petit pointillé rouge est le passage secret de la cave. Le grand montre l’arrivée des faux marchands.'
+CIRCULER = 'Une seule rue descend de l’entrée jusqu’à la place. Un sentier contourne les maisons par le nord.'
+SCHEMA = schema(
+    {'entree': (1, 0, 'Entrée\n(départ)'), 'sanct': (2, 0, 'Sanctuaire'), 'forge': (2, 1, 'Forge'), 'place': (1, 2, 'Place\ndu puits'),
+     'corral': (0, 2, 'Corral'), 'cour': (0, 3, 'Cour'), 'auberge': (1, 3, 'Auberge'), 'routes': (2, 3, 'Routes\ndes villes'),
+     'buissons': (1, 4, 'Buissons', True)},
+    [('entree', 'sanct', ''), ('entree', 'forge', ''), ('entree', 'place', 'la rue'), ('forge', 'place', ''), ('entree', 'corral', 'sentier'),
+     ('corral', 'cour', 'barrière'), ('place', 'cour', 'passage'), ('place', 'auberge', ''), ('place', 'routes', 'sortie'), ('auberge', 'buissons', 'cave secrète', True)], pas=(150, 105))
+VUES = [
+    ('Le haut du village', 'On arrive par la droite. La rue descend vers la gauche.', (18.8, 1.4, 35.9, 17), [1, 2, 3]),
+    ('Le bas du village', 'La rue finit sur la place, devant l’auberge.', (.2, 6.98, 13.6, 17.5), [4, 5, 6]),
+    ('Derrière l’auberge', 'On y vient de la place, ou de l’entrée par le sentier du nord.', (3.9, .1, 17.7, 10.6), [7, 8, 9, 10]),
+    ('Dans l’auberge', 'On entre par la place. Mara-Lys choisit qui va dans la salle du fond.', (.2, .3, 13.9, 10.5), [6]),
+    ('Dans le sanctuaire', 'Quatre lits et un autel, à deux pas de l’entrée du village.', (0, .2, 10, 8.1), [2]),
+]
+CARTES = {4: a, 5: q}

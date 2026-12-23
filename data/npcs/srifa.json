@@ -12,56 +12,55 @@
     "act": "I",
     "location": "Fort Brisegrès, la cellule d’en face"
   },
-  "summary": "S’rifa est une Khajiite, du peuple des hommes-chats, qui gagne sa vie en passant de la contrebande. Pendant des années, elle a fait transiter ses marchandises par Fort Brisegrès, en les cachant dans les gaines d’entretien derrière les murs. Brolin, le gardien des cachots, la laissait faire parce qu’elle le payait. Quand il a eu peur de se faire prendre, il l’a dénoncée, et c’est pour cela qu’elle occupe la cellule d’en face au scénario 1. D’autres l’avaient déjà livrée aux autorités pour s’éviter des ennuis, si bien qu’elle se méfie de tout le monde. Elle s’attache pourtant vite à ceux qui la traitent bien, même si elle leur vole de petites choses. Elle peut guider le groupe dans les collines au scénario 2 et l’aider au village au scénario 3. S’il lui doit une faveur, elle l’attend à la Cité impériale au scénario 8.",
-  "appearance": "Une Khajiite maigre d’une trentaine d’années, au pelage gris qui serait plus clair si elle pouvait se laver. Elle flotte dans une veste d’homme dont elle a recousu la doublure elle-même. Elle a une oreille un peu déchirée, de grands yeux jaunes, et des mains qui ne restent jamais tranquilles.",
-  "voix": "Elle parle d’elle-même en disant son nom, « S’rifa », se plaint beaucoup et change de sujet quand on l’embarrasse. « S’rifa a froid. Vous n’avez pas une couverture ? Rien ? » « Non mais vous avez vu l’heure ? On y va ? »",
+  "summary": "S’rifa est une Khajiite, une femme-chat, et elle vit de la contrebande. Pendant des années, elle a caché ses marchandises dans les conduits de Fort Brisegrès et payé le gardien Brolin pour qu’il ferme les yeux. Il a pris peur et l’a dénoncée. Au scénario 1, elle occupe la cellule d’en face. Elle se méfie de tout le monde, s’attache vite à qui la traite bien, et lui vole quand même des bricoles.",
+  "appearance": "Une Khajiite maigre d’une trentaine d’années, au pelage gris qui serait plus clair avec un bain. Elle flotte dans une veste d’homme dont elle a recousu la doublure. Elle a une oreille déchirée, de grands yeux jaunes et des mains qui touchent à tout.",
+  "voix": "Elle dit « S’rifa » au lieu de « je ». Elle se plaint beaucoup et change de sujet quand on l’embarrasse. « S’rifa a froid. Vous n’avez pas une couverture ? Rien ? » « Non mais vous avez vu l’heure ? On y va ? »",
   "personality": [
     "Maligne",
     "Opportuniste",
     "Courageuse quand elle est acculée"
   ],
   "goals": [
-    "Elle veut sortir du fort vivante et ne plus jamais y remettre les pieds.",
-    "Elle aimerait repartir avec quelque chose qui se vend cher, puisqu’elle a tout perdu à son arrestation.",
-    "Elle ne supporte plus que des gens la livrent pour se tirer d’affaire. Si elle pense que les personnages vont faire la même chose, elle les quitte."
+    "Sortir du fort vivante, avec quelque chose qui se vend cher.",
+    "Ne plus se faire livrer. On lui a déjà fait le coup plusieurs fois. Au premier soupçon, elle quitte le groupe."
   ],
   "secrets": [
-    "Elle a une copie de la feuille du dossier qui mène à l’Airain creux, la ruine de l’acte II. Trois semaines avant l’attaque, juste avant son arrestation, elle a trouvé l’étui dans la salle des casiers en passant par une gaine. Elle a pris cette feuille pour une carte au trésor et l’a recopiée, avec le dessin des trois plumes. Puis elle a remis l’original en place et recollé le cachet. Sa copie est cousue dans la doublure de sa veste.",
-    "Elle a lu les deux autres feuilles sans les copier. Elle peut les résumer : une longue liste de pièces de machines livrées près d’Alinor, et une lettre d’un certain Vaelion Sul qui ordonne de faire taire ceux qui l’ont lue.",
-    "Elle a déjà transporté des caisses qui portaient le même cachet, trois plumes autour d’un œil. Elle sait que Celinne Fairmont, à Haltevoie, et Salim Jarin, à Sentinelle, s’intéressent à ce signe.",
-    "Elle sait quels gardes du fort acceptent de l’argent, et lesquels sont violents."
+    "Une copie de la feuille qui mène à l’Airain creux, la ruine de l’acte II, est cousue dans sa veste. Trois semaines avant l’attaque, elle a trouvé le dossier en passant par un conduit. Elle a cru voir une carte au trésor, l’a recopiée avec les trois plumes du cachet et a tout remis en place.",
+    "Elle a lu les deux autres feuilles. L’une est une longue liste de pièces de machines livrées près d’Alinor. Dans l’autre, un certain Vaelion Sul ordonne de faire taire les gens qui l’ont lue.",
+    "Elle a déjà transporté des caisses avec ce cachet. Deux personnes s’y intéressent, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle.",
+    "Elle sait quels gardes du fort prennent l’argent, et lesquels cognent."
   ],
   "useInPlay": [
-    "Au scénario 1, elle prête l’épingle en os qui permet de crocheter les serrures des cellules, contre la promesse qu’on lui ouvre sa porte juste après. Elle explique aussi comment le fort est construit.",
-    "Au scénario 2, si on l’a libérée et bien traitée, elle guide le groupe dans les collines et lui donne +2 à un test. Si le dossier a été perdu, elle avoue à l’aube, contre une faveur, qu’elle possède une copie de la feuille de la ruine. Si le groupe est capturé, elle garde sa copie, peut venir le délivrer et lui donnera la feuille au village.",
-    "Au scénario 3, si Ammar n’est pas là, c’est elle qui donne aux personnages les noms de Celinne et de Salim, les deux contacts de l’acte II, en échange d’une faveur. Si le groupe n’a pas la feuille de la ruine et qu’elle ne l’a pas encore donnée, elle la donne ici dans tous les cas.",
-    "Si les personnages l’ont trahie, elle ne se montre pas au scénario 3. Elle est passée au village avant eux et a vendu sa copie au faussaire Riven Sloane, qui la leur remet."
+    "Au scénario 1, elle prête une épingle en os qui ouvre les cellules. Il faut lui promettre d’ouvrir la sienne juste après. Elle décrit aussi le fort.",
+    "Au scénario 2, libérée et bien traitée, elle guide le groupe dans les collines et donne +2 à un test. Si le dossier est perdu, elle avoue sa copie à l’aube, contre une faveur. Si le groupe est capturé, elle peut venir le délivrer, et elle garde la feuille pour le village.",
+    "Au scénario 3, si Ammar n’est pas là, elle donne les noms de Celinne et de Salim, les deux contacts de l’acte II, contre une faveur. Si le groupe n’a toujours pas la feuille de la ruine, elle la donne ici dans tous les cas.",
+    "Si le groupe l’a trahie, elle ne se montre pas au scénario 3. Elle est passée la première et a vendu sa copie au faussaire Riven Sloane, qui la leur remet."
   ],
   "hooks": [
-    "Si le groupe lui doit une faveur, elle la réclame au scénario 8, au Front de mer de la Cité impériale. Une feuille d’arrestation à son nom est rangée dans le bureau de Caeso, l’assistant de la légate, et elle veut que les personnages la fassent disparaître. Ils ne lui doivent qu’une seule faveur, même si elle les a aidés deux fois.",
-    "S’ils refusent, elle indique à l’espionne aux gants fins où ils rangent leurs affaires, et leurs papiers sont recopiés pendant la nuit pour le Thalmor.",
-    "Au moment des adieux, au scénario 3, elle vole un petit objet à l’un des personnages. Ne dites rien. Elle vient le lui rendre à l’épilogue du scénario 15, affreusement gênée."
+    "Si le groupe lui doit une faveur, elle l’attend au scénario 8, sur le Front de mer de la Cité impériale. Une feuille d’arrestation à son nom traîne dans le bureau de Caeso, l’assistant de la légate. Elle veut la voir disparaître. Même après deux coups de main, elle ne réclame qu’une faveur.",
+    "S’ils refusent, elle dit à l’espionne aux gants fins où ils rangent leurs affaires. Dans la nuit, leurs papiers sont recopiés pour le Thalmor.",
+    "Aux adieux du scénario 3, elle vole un petit objet à un personnage. Ne dites rien. Elle vient le rendre à l’épilogue du scénario 15, affreusement gênée."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "connaissance",
-      "note": "Elle dort souvent dans son auberge, le Seau percé, et en connaît toutes les cachettes."
+      "note": "Elle dort souvent au Seau percé et en connaît toutes les cachettes."
     },
     {
       "slug": "warden-brolin",
       "relation": "ancien complice",
-      "note": "Elle le payait pour qu’il laisse passer ses marchandises. Il l’a dénoncée quand il a eu peur d’être découvert, et elle lui en veut beaucoup."
+      "note": "Elle le payait, il l’a dénoncée. Elle lui en veut beaucoup."
     },
     {
       "slug": "riven-sloane",
       "relation": "concurrent",
-      "note": "Ce faussaire travaille sur les mêmes routes. Ils se volent des clients, puis se dépannent quand l’un des deux a des ennuis."
+      "note": "Ils se volent des clients, puis se dépannent en cas d’ennuis."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "le connaît de réputation",
-      "note": "Elle sait que ce marchand transporte des fugitifs et qu’il fait payer cher son silence."
+      "note": "Ce marchand transporte des fugitifs et fait payer cher son silence."
     }
   ],
   "tags": [

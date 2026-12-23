@@ -67,7 +67,7 @@ export function CharacterSheet({ character: pc }: { character: PlayerCharacter }
               ))}
             </div>
           </div>
-          <p>Chaque Blessure retire 1 à tous vos jets. La troisième tue.</p>
+          <p>Chaque Blessure enlève 1 à tous vos jets. À la troisième, vous mourez.</p>
         </section>
 
         <section>
@@ -99,7 +99,7 @@ export function CharacterSheet({ character: pc }: { character: PlayerCharacter }
             <SheetLine label="Sang-froid" value={`+${getComposure(pc)}`} />
           </div>
           <p className="character-sheet-note">
-            Cochez la case d’une compétence quand vous l’utilisez avec un enjeu. À la fin du scénario, l’une des
+            Une compétence vous a servi dans un moment important ? Cochez sa case. À la fin du scénario, une des
             compétences cochées gagne +1.
           </p>
         </section>
@@ -112,8 +112,8 @@ export function CharacterSheet({ character: pc }: { character: PlayerCharacter }
           <section>
             <SheetTitle>Le jet</SheetTitle>
             <p>
-              1d20 + compétence, contre le DD. Un 1 échoue toujours, un 20 réussit toujours. Raté de 1 à 4 points : vous
-              réussissez, avec un prix à payer.
+              Lancez 1d20, ajoutez votre compétence et visez le DD. Un 1 rate toujours, un 20 réussit toujours. S’il vous
+              manque de 1 à 4 points, vous réussissez quand même, avec un ennui en plus.
             </p>
           </section>
         </div>
@@ -127,7 +127,7 @@ export function CharacterSheet({ character: pc }: { character: PlayerCharacter }
             </p>
             <p>
               <b>Se défendre.</b> Défense {value('defense')}, ou Athlétisme {value('athletics')} sans armure lourde, contre
-              son Attaque.
+              l’Attaque de l’ennemi.
             </p>
             <p>
               <b>Dégâts.</b> Arme {WEAPON_TYPES.map((w) => `${w.name.toLowerCase()} ${w.damage}`).join(', ')}.
@@ -139,10 +139,10 @@ export function CharacterSheet({ character: pc }: { character: PlayerCharacter }
         </section>
 
         <section>
-          <SheetTitle>Ce qui vous fait avancer</SheetTitle>
-          <SheetLine label="Objectif" value={pc.goal} />
+          <SheetTitle>Ce que vous avez en tête</SheetTitle>
+          <SheetLine label="But" value={pc.goal} />
           <SheetLine label="Peur" value={pc.fear} />
-          <SheetLine label="Lien avec un autre PJ" value={pc.bond} />
+          <SheetLine label="Lien avec un autre personnage" value={pc.bond} />
         </section>
       </div>
     </article>

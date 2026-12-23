@@ -8,7 +8,7 @@ interface Ligne {
 }
 
 /** Récapitulatif de fin de séance : une décision, sa conséquence, le moment où elle revient. */
-export function Bilan({ lignes, titre = 'Les choix de la séance et leurs conséquences' }: { lignes: Ligne[]; titre?: string }) {
+export function Bilan({ lignes, titre = 'Ce que ça change pour la suite' }: { lignes: Ligne[]; titre?: string }) {
   return (
     <section className="bilan">
       <h3 className="bilan-titre">{titre}</h3>

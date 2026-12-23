@@ -98,8 +98,7 @@ export default function Page() {
         </ALire>
         <p>
           Le choc a abîmé les murs, et les grilles bougent quand on les secoue. Dans la cellule d’en face, une prisonnière a
-          remarqué la même chose. <Pnj slug="srifa">S’rifa</Pnj> est une Khajiite, une femme-chat maigre au pelage gris. Elle
-          passait des marchandises en fraude par les conduits du fort, et elle connaît l’endroit mieux que les gardes. Elle
+          remarqué la même chose. <Pnj slug="srifa">S’rifa</Pnj> est une Khajiite, une femme-chat maigre au pelage gris. Un vieux passage secret court dans l’épaisseur des murs, il date du temps des sièges. Elle y faisait passer sa contrebande, et elle connaît le fort mieux que les gardes. Elle
           dit toujours « S’rifa » au lieu de dire « je ».
         </p>
         <p>
@@ -135,7 +134,7 @@ export default function Page() {
         </p>
         <RuleBox title="Le secret de S’rifa" label="Pour le MJ">
           <p>
-            Il y a trois semaines, en passant par les conduits, S’rifa a trouvé le dossier d’Ammar. Elle a cru voir une carte au
+            Il y a trois semaines, en sortant du passage secret, S’rifa a trouvé le dossier d’Ammar. Elle a cru voir une carte au
             trésor et elle l’a recopiée. La copie est cousue dans sa veste.
           </p>
           <p>
@@ -165,7 +164,7 @@ export default function Page() {
           options={[
             {
               quoi: 'L’emmener',
-              suite: 'Il enlève les fers et ouvre toutes les portes. Un peu plus tard, il avoue une bêtise : le mois dernier, il a vendu un plan du fort à un marchand elfe. Il comprend cette nuit que c’était un espion. Les joueurs savent donc qu’un ennemi se promène dans les murs.'
+              suite: 'Il enlève les fers et ouvre toutes les portes. Un peu plus tard, il avoue une bêtise : le mois dernier, il a vendu à un marchand elfe un plan du fort, avec le passage secret dessus. Il comprend cette nuit que c’était un espion. Les joueurs savent donc qu’un ennemi se promène dans les murs.'
             },
             {
               quoi: 'Lui prendre ses clés',
@@ -217,8 +216,7 @@ export default function Page() {
         </p>
         <p>
           Un jet de Perception DD 12 révèle ensuite une lueur au fond de la salle. Un homme fouille les étagères en cachant sa
-          lampe avec sa main. L’<Pnj slug="operative-elyndor">espion Elyndor</Pnj> est entré par les conduits, dans le dos de
-          Dalia. Il vient de trouver le dossier.
+          lampe avec sa main. L’<Pnj slug="operative-elyndor">espion Elyndor</Pnj> est entré par le passage secret, dans le dos de Dalia. Il vient de trouver le dossier.
         </p>
         <Choix
           options={[
@@ -239,7 +237,7 @@ export default function Page() {
           ]}
         />
         <Autrement titre="Si personne ne remarque la lueur">
-          <p>Elyndor repart par les conduits avec le dossier et rejoint Larethil dans la cour.</p>
+          <p>Elyndor repart par le passage secret avec le dossier et rejoint Larethil dans la cour.</p>
         </Autrement>
         <RuleBox title="Les trois feuilles du dossier" label="Invention de campagne">
           <p>

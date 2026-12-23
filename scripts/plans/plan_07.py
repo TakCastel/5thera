@@ -1,147 +1,130 @@
-from encarts import *
+from grand import *
 
 ID = 'act-ii--courtesy-of-steel'
-c = CarteEncarts('Le goulet de l’Airain creux', 35, 25, echelle='1 case = 2 pas environ (goulet et plateau)', graine=17, exterieur=True)
-ROC, ROC2 = '#cdb98a', '#bfa877'
 
-# --- les masses de roche ---
-nord = poly((-1, -1), (36, -1), (36, 5.0), (31, 5.4), (26, 4.9), (21, 5.5), (17.6, 5.9), (14.5, 7.1), (11, 7.3), (7.6, 7.9), (4.8, 6.6), (2.6, 4.4), (-1, 3.2))
-sud1 = poly((17.4, 7.75), (14.6, 8.75), (13.9, 8.85), (13.6, 11), (14.6, 13.6), (17.4, 14.6), (18.4, 12.6), (17.6, 10.4))
-sud2 = poly((10.9, 9.05), (7.7, 9.65), (6.2, 11.2), (6.4, 13.6), (8.2, 14.4), (10.2, 13.6), (11.3, 11.4))
-vallee = poly((-1, 13.4), (3, 12.7), (6.2, 14.6), (9, 15.3), (15, 15.2), (17.4, 15.5), (36, 14.6), (36, 26), (-1, 26))
-c.forme(vallee, '#dcdcae', 0, dessous=True)
-plateau = poly((17.6, 5.9), (21, 5.5), (26, 4.9), (31, 5.4), (36, 5), (36, 13.2), (31, 13.9), (26, 13.4), (21, 14), (17.4, 14.6), (18.4, 12.6), (17.6, 10.4), (17.4, 7.75))
-c.forme(plateau, '#efe2bf', 0, dessous=True)
-for g in (nord, sud1, sud2):
-    c.forme(g, ROC, 0, dessous=True); c.masque.append(g)
+# ======================= Dehors : plateau, goulet, éboulis =======================
+g = Encart('La sortie de l’Airain creux', 28, 17.6, echelle=None, graine=17, exterieur=True)
+PIERRE = '#efe2bf'
+g.forme(rect(-1, 13.6, 30, 6), HERBE, 0, dessous=True)
+plateau = poly((17.6, 3.6), (29, 3.4), (29, 13.4), (24, 13), (17.6, 13.4))
+g.forme(plateau, PIERRE, 0, dessous=True)
+nord = poly((-1, -1), (29, -1), (29, 3.4), (23, 3.9), (17.6, 3.6), (17.4, 6.7), (12, 7.4), (6.4, 8.0), (4, 6.0), (-1, 5.2))
+est = poly((13.1, 9.5), (17.5, 8.8), (17.6, 13.4), (16.8, 14.6), (14.3, 14.4))
+ouest = poly((9.5, 10), (5.8, 10.5), (5.2, 13), (6.2, 14.6), (8.3, 14.5))
+for q in (nord, est, ouest):
+    g.forme(q, ROCHE, 0, dessous=True)
+g.route([(-1, 10.3), (3, 10.2), (6, 9.25), (12, 8.6), (17.4, 7.75), (22.3, 8.4)], 1.3)
+# l'éboulis, du goulet à la vallée
+pente = poly((9.5, 9.6), (13.1, 9.2), (14.3, 14.4), (14.8, 16.2), (7.7, 16.2), (8.3, 14.5))
+g.forme(pente, '#e3d3a8', 0, dessous=True)
+libre = [box(8.6, 11.1, 13.7, 13.3), box(10.3, 13.2, 12.1, 16.5)]
+for _ in range(150):
+    x, y = g.r.uniform(7.7, 14.8), g.r.uniform(10, 16)
+    if pente.buffer(-.25).contains(Point(x, y)) and not any(b.contains(Point(x, y)) for b in libre):
+        g.rocher(x, y, g.r.uniform(.12, .27))
+g.falaise([(-1, 5.2), (4, 6.0), (6.4, 8.0), (12, 7.4), (17.4, 6.7), (17.6, 3.6), (23, 3.9), (29, 3.4)], 1, .4)
+g.falaise([(13.1, 9.5), (17.5, 8.8)], -1, .3); g.falaise([(5.8, 10.5), (9.5, 10)], -1, .3)
+g.falaise([(13.1, 9.5), (14.3, 14.4)], 1, .3); g.falaise([(9.5, 10), (8.3, 14.5)], -1, .3)
+g.falaise([(5.8, 10.5), (5.2, 13), (6.2, 14.6)], 1, .4)
+g.trait([(17.5, 8.8), (17.6, 13.4)], 3)
+g.falaise([(29, 13.4), (24, 13), (17.6, 13.4)], -1, .7)
+# corniche et cailloux
+g.forme(poly((7.8, 4.7), (13.6, 4.1), (14.2, 4.8), (13.6, 5.9), (8.0, 6.3)), SOL, 3)
+for t in range(9):
+    g.rocher(7.6 - .24 * t + (.2 if t % 2 else -.15), 5.5 + .36 * t, .2)
+# le puits
+g.forme(cercle(22.3, 8.4, 1.5), '#e3d2a6', 2.4); g.forme(cercle(22.3, 8.4, .95), ENCRE, 3)
+for q in range(4):
+    g.trait([(21.95, 7.95 + .28 * q), (22.65, 7.95 + .28 * q)], 3, SOL, amp=0)
+# les mules
+for x, y in ((1.9, 8.8), (2.9, 8.6), (3.9, 8.8)):
+    g.forme(affinity.scale(cercle(x, y, .33), 1.3, .65), '#a98f63', 1.8, mj=True); g.forme(cercle(x + .5, y + .1, .15), '#a98f63', 1.6, mj=True)
+g.foret(poly((-.5, 13), (5, 13.4), (5.6, 15.2), (7, 16), (6.6, 18), (-.5, 18)), .8)
+g.foret(poly((15.8, 15.4), (28.5, 14.8), (28.5, 18), (15.8, 18)), .8)
+# noms
+T = 28
+num(g, 25.0, 11.1, 1, 20); nom(g, 25.0, 12.0, 'Plateau', 21)
+num(g, 22.3, 10.6, 2, 20); nom(g, 22.3, 11.45, 'Puits', 21)
+num(g, 14.6, 8.2, 3, 25); nom(g, 11.5, 8.65, 'Le goulet', T)
+num(g, 11.1, 11.7, 4, 25); nom(g, 11.1, 12.75, 'Éboulis', T)
+num(g, 1.2, 12.25, 5, 25); nom(g, 3.2, 12.25, 'Replat', T)
+num(g, 12.9, 5.1, 6, 25); nom(g, 10.4, 5.3, 'Corniche', T)
+note(g, 2.7, 7.6, 'mules', 25, True); note(g, 23.4, 2.2, 'falaise', 22); note(g, 4.0, 3.4, 'falaise', 27)
+grande_fleche(g, [(1.6, 10.3), (.4, 10.35)]); note(g, 1.4, 9.55, 'relais', 25)
+grande_fleche(g, [(11.1, 13.6), (11.1, 15.2)]); note(g, 11.1, 16.2, 'vallée', 27)
+grande_fleche(g, [(20.4, 8.2), (18.7, 7.9)]); note(g, 19.4, 6.95, 'goulet', 21)
+# ce que les joueurs ne voient pas
+g.forme(poly((11.2, 1.0), (11.7, .5), (13.3, .5), (13.8, 1.0), (13.8, 2.3), (11.2, 2.3)), ENCRE, 3, mj=True)
+g.trait([(12.5, .6), (12.5, 2.2)], 2, SOL, mj=True, amp=0)
+g.forme(poly((12.1, 2.35), (12.9, 2.35), (12.9, 4.15), (12.1, 4.25)), SOL, 2, mj=True)
+for q in range(6):
+    g.trait([(12.1, 2.6 + .29 * q), (12.9, 2.6 + .29 * q)], 1.6, mj=True, amp=0)
+num(g, 14.7, 1.4, 7, 25, mj=True); nom(g, 8.2, 1.4, 'Grande porte', T, mj=True)
+pion(g, 8.6, 5.3, .28); note(g, 10.1, 6.05 + .85, 'Tomas', 26, True)
+g.trait([(8.7, 5.6), (9.0, 6.6)], 2.5, ROUGE, mj=True)
+pion(g, 4.8, 9.7, .28); note(g, 3.6, 11.15, 'Cassian', 26, True)
+num(g, 15.6, 11.2, 8, 25, mj=True); nom(g, 15.85, 12.35, 'Berger', 26, mj=True)
+g.trait([(17.35, 7.5), (17.75, 7.9)], 5, ROUGE, mj=True, amp=0); g.trait([(17.75, 7.5), (17.35, 7.9)], 5, ROUGE, mj=True, amp=0)
 
-def roche(g, n):
-    x0, y0, x1, y1 = g.bounds
-    for _ in range(n):
-        x, y = c.r.uniform(x0, x1), c.r.uniform(y0, y1)
-        if g.buffer(-.75).contains(Point(x, y)) and not interdit.contains(Point(x, y)):
-            for k in range(c.r.randint(3, 5)):
-                q = c.r.uniform(.3, .62)
-                c.trait([(x + .15 * k, y + .05 * k), (x + .15 * k - .12, y + .05 * k + q)], 1.15, '#7d6946', amp=.01)
-interdit = unary_union([box(8.2, 4.4, 16.6, 8), box(20.4, 1.5, 29.6, 3.3), box(9.6, .7, 16.3, 4.8)])
+# ======================= Le relais du col =======================
+r = Encart('Le relais du col', 13, 9.4, echelle=None, graine=3)
+r.salle(rect(1.1, 1.4, 4, 5.8)); r.salle(rect(5.6, 1.4, 6.3, 5.8))
+r.porte(5.35, 5.6, 'v', 1.1); r.porte(3.1, 1.15, 'h', 1.3); r.porte(8.7, 7.45, 'h', 1.5, 'double')
+for y in (3.1, 4.3):
+    r.trait([(1.1, y), (2.6, y)], 2.6)
+for y in (2.5, 3.7):
+    r.paille(1.8, y)
+r.table(7.9, 2.4, 1.8, .95)
+r.forme(cercle(8.8, 2.05, .19), SOL, 1.5); r.forme(cercle(8.8, 3.7, .19), SOL, 1.5)
+r.escalier(5.75, 1.5, 1.2, 1.3, 'v')
+r.table(6.2, 6.1, .8, .7); r.table(10.3, 6.1, .8, .7)
+r.feu(11.3, 2.2, .35)
+r.forme(rect(10.1, 7.1, 1.2, .3), EAU, 2)
+num(r, 3.75, 3.6, 10, 21); nom(r, 3.4, 4.95, 'Écurie', 21)
+num(r, 7.0, 4.95, 9, 21); nom(r, 9.3, 4.95, 'Salle commune', 20)
+note(r, 6.35, 3.15, 'étage', 20)
+grande_fleche(r, [(3.1, -.1), (3.1, .55)], l=4); note(r, 5.7, .45, 'porte de derrière', 20)
+grande_fleche(r, [(8.7, 8.9), (8.7, 8.0)], l=4); note(r, 7.3, 8.5, 'entrée', 20); note(r, 10.9, 8.2, 'fenêtre', 20)
+pion(r, 8.8, 2.05, .2); note(r, 10.05, 1.95, 'Cassian', 20, True)
+pion(r, 8.8, 3.7, .2); note(r, 10.05, 3.85, 'courrier', 20, True)
+r.forme(rect(8.5, 2.7, .6, .4), ROUGE, 2, ROUGE, mj=True)
+pion(r, 7.4, 6.2, .2); pion(r, 9.95, 6.2, .2); note(r, 8.7, 6.2, 'soldats', 20, True)
 
-# --- sentier et goulet ---
-c.route([(-.5, 11.2), (2.4, 10.2), (5.2, 9.1), (7.6, 8.75), (11, 8.2), (14.5, 7.95), (17.5, 6.85), (19.8, 7.6), (25.4, 9.2)], .62)
-# --- éboulis ---
-eboulis = poly((11.0, 8.9), (13.7, 8.8), (13.6, 11), (14.4, 13.4), (15.0, 17.4), (15.3, 19.6), (14.2, 20.9), (12.6, 20.6), (11.2, 21.1), (9.4, 20.7), (8.3, 19.5), (9.2, 17.2), (10.3, 13.6), (11.35, 11.4))
-c.forme(eboulis, '#e0d0a4', 0, dessous=True)
-for _ in range(330):
-    y = 9.2 + 11.6 * c.r.random() ** .85; x = c.r.uniform(8.3, 15.2)
-    if eboulis.buffer(-.15).contains(Point(x, y)) and not cercle(12.3, 10.9, .62).contains(Point(x, y)) and not box(10.4, 14.4, 13.6, 15.4).contains(Point(x, y)):
-        t = c.r.uniform(.06, .2) * (1 + (y - 9) / 22)
-        c.forme(Polygon([(x + t * math.cos(a + c.r.uniform(-.3, .3)), y + t * .8 * math.sin(a)) for a in (0, 1.2, 2.5, 3.8, 5.1)]), '#d3c096', 1.1)
-# --- bords ---
-c.falaise([(-1, 3.2), (2.6, 4.4), (4.8, 6.6), (7.6, 7.9)], 1, .6)
-c.falaise([(17.6, 5.9), (21, 5.5), (26, 4.9), (31, 5.4), (36, 5)], 1, .75)
-c.falaise([(7.6, 7.9), (11, 7.3), (14.5, 7.1), (17.6, 5.9)], 1, .28)
-c.falaise([(13.9, 8.85), (14.6, 8.75), (17.4, 7.75)], -1, .24)
-c.falaise([(7.7, 9.65), (10.9, 9.05)], -1, .24)
-c.falaise([(13.9, 8.85), (13.6, 11), (14.6, 13.6), (17.4, 14.6)], 1, .4)
-c.falaise([(10.9, 9.05), (11.3, 11.4), (10.2, 13.6), (8.2, 14.4), (6.4, 13.6), (6.2, 11.2), (7.7, 9.65)], 1, -.4)
-c.falaise([(36, 13.2), (31, 13.9), (26, 13.4), (21, 14), (17.4, 14.6)], -1, .9)
-c.trait([(17.4, 7.75), (17.6, 10.4), (18.4, 12.6), (17.4, 14.6)], 2.4)
-# --- corniche ---
-corniche = poly((8.9, 6.2), (11, 5.75), (14.4, 5.5), (14.8, 6.0), (14.2, 6.55), (11, 6.75), (9.2, 7.0))
-c.forme(corniche, SOL, 2.6)
-c.falaise([(9.2, 7.0), (11, 6.75), (14.2, 6.55), (14.8, 6.0)], 1, .42)
-for _ in range(38):
-    t = c.r.random(); x, y = 9.1 - 2.6 * t, 6.55 + 1.55 * t
-    c.rocher(x + c.r.uniform(-.25, .25), y + c.r.uniform(-.25, .25), c.r.uniform(.08, .19))
-for crete in ([(-.5, 1.3), (1.6, 1.7), (3.2, 1.2), (5.4, 2.3), (7.6, 2.0), (9.2, 2.7)], [(16.8, 1.6), (18.6, 1.0), (20.6, 1.4), (22.6, .7), (25.6, .9), (28, .6), (30.2, 1.5), (32.4, 1.2), (35.5, 1.9)],
-              [(5.4, 4.6), (7.0, 4.2), (8.4, 4.7)], [(16.4, 4.0), (18.4, 3.5), (20.2, 3.9)], [(29.8, 3.5), (31.6, 3.1), (33.6, 3.6)], [(14.9, 11.5), (16, 12.2), (17.1, 11.9)], [(7.2, 11.4), (8.6, 11.0), (10.1, 11.5)]):
-    c.falaise(crete, 1, .4)
-roche(nord, 95); roche(sud1, 16); roche(sud2, 16)
+e = Encart('L’étage du relais', 13, 7, echelle=None, graine=5)
+e.salle(rect(1.1, 4.4, 10.8, 1.5))
+for q in range(3):
+    x = 1.1 + 3.7 * q
+    e.salle(rect(x, .9, 3.4, 3)); e.porte(x + 1.7, 4.15, 'h', 1.1); e.lit(x + .25, 1.1, 1, 1.9)
+    nom(e, x + 1.75, 3.4, 'Chambre', 20)
+e.escalier(1.25, 4.5, 1.3, 1.3); note(e, 4.1, 5.15, 'vers la salle', 19); num(e, 7.4, 5.15, 11, 20)
 
-# --- plateau : puits, dalles, rochers ---
-c.forme(cercle(25.8, 9.3, 1.75), '#e3d2a6', 2)
-for a in range(12):
-    q = a * math.pi / 6
-    c.trait([(25.8 + 1.1 * math.cos(q), 9.3 + 1.1 * math.sin(q)), (25.8 + 1.75 * math.cos(q), 9.3 + 1.75 * math.sin(q))], 1.4, amp=0)
-c.forme(cercle(25.8, 9.3, 1.1), SOL, 3); c.forme(cercle(25.8, 9.3, .8), ENCRE, 1)
-for k in range(4):
-    c.trait([(25.55, 8.65 + .2 * k), (26.05, 8.65 + .2 * k)], 2.4, SOL, amp=0)
-c.forme(cercle(27.25, 8.25, .16), 'none', 2.6)
-for p in ([(20, 9.5), (21.5, 10.4), (21.3, 11.7)], [(29.5, 11.2), (31, 10.7), (33.2, 11.6)], [(30.2, 7.2), (31.6, 7.8), (33.6, 7.4)], [(22.3, 12.2), (24, 12.5)], [(21.4, 6.9), (23, 7.2)], [(33.3, 9.2), (34.4, 9.6)]):
-    c.trait(p, 1.4, '#6d5a3f', amp=.08)
-for x, y in ((20.3, 12.9), (32.8, 12.7), (34.2, 6.4), (28.9, 12.8), (19.2, 9.4)):
-    for _ in range(3):
-        c.rocher(x + c.r.uniform(-.4, .4), y + c.r.uniform(-.25, .25), c.r.uniform(.1, .22))
-c.texte(30.8, 9.4, 'plateau de pierre nue', 15, italique=True)
-
-# --- bas du goulet et vallée ---
-for x, y in ((2.6, 7.6), (3.3, 7.3), (4.1, 7.5)):          # mules
-    c.forme(affinity.rotate(affinity.scale(cercle(x, y, .3), 1.3, .62), 20), '#a98f63', 1.6); c.forme(cercle(x + .42, y + .15, .13), '#a98f63', 1.4)
-c.trait([(2.2, 7.0), (4.5, 6.95)], 2)
-c.trait([(-1, 23.2), (3, 22), (7, 22.9), (12, 22.3), (17, 23.0), (20, 22.5)], 24, ENCRE, dessous=True, amp=0); c.trait([(-1, 23.2), (3, 22), (7, 22.9), (12, 22.3), (17, 23.0), (20, 22.5)], 19, EAU, dessous=True, amp=0)
-c.foret(poly((-.5, 13.2), (4.6, 12.6), (5.6, 15), (8.4, 17), (7.6, 21), (-.5, 21.2)), .85)
-c.foret(poly((-.5, 23.9), (3, 23), (7, 23.8), (12, 23.3), (17.4, 23.9), (17.4, 26), (-.5, 26)), .8)
-for x, y in ((15.9, 17), (16.1, 19), (15.7, 20.7), (.6, 5.6), (1.2, 8.9), (5.3, 11.7)):
-    c.arbre(x, y)
-c.texte(12, 14.9, 'l’éboulis', 15, italique=True); c.fleche(12, 18.9, 11.7, 20.4)
-c.texte(12.6, 21.4, 'la vallée', 15, italique=True)
-c.texte(2.7, 11.35, 'vers le relais,\ndeux heures de marche', 13, italique=True)
-c.texte(24.8, 2.4, 'falaise', 17, italique=True)
-
-# --- numéros ---
-c.numero(31.6, 11.9 - .1, 1); c.numero(23.2, 9.9, 2); c.numero(27.8, 2.4, 3); c.numero(16.1, 7.45, 4); c.numero(12.6, 6.12, 5)
-c.numero(12.3, 10.9, 6); c.numero(4.6, 8.4 - .1, 7)
-
-# --- réservé au MJ ---
-c.forme(poly((11.6, 3.2), (12.0, 2.75), (13.2, 2.75), (13.6, 3.2), (13.6, 4.0), (11.6, 4.0)), ENCRE, 2.4, mj=True)
-c.trait([(12.6, 2.85), (12.6, 3.95)], 1.6, SOL, mj=True, amp=0)
-c.forme(poly((13.0, 4.05), (13.7, 4.05), (14.5, 5.3), (13.8, 5.5)), SOL, 2, mj=True)
-for k in range(5):
-    c.trait([(13.05 + .17 * k, 4.3 + .26 * k), (13.72 + .15 * k, 4.24 + .23 * k)], 1.3, mj=True, amp=0)
-c.numero(10.9, 3.4, 8, mj=True)
-c.ennemi(11.1, 6.25, 'T'); c.ennemi(8.4, 8.6, 'C'); c.ennemi(7.2, 8.85, 'L')
-c.ennemi(3.3, 8.5, 'H'); c.ennemi(2.4, 8.8, 'H'); c.ennemi(1.6, 7.5, 'Y')
-c.piege(17.9, 6.95)
-pastille(c, 15.9, 10.9, 'A')
-
-# ======================= Encart : le relais du col =======================
-r = Encart('relais', 17.0, 8.6, graine=3)
-r.salle(rect(1.3, 2.2, 3.4, 4.6)); r.salle(rect(5.2, 1.6, 5, 5.2))
-r.porte(4.95, 4.6, 'v', .9); r.porte(3, 1.95, 'h', 1.2); r.porte(6.8, 7.05, 'h', 1.2, 'double')
-for y in (3.2, 4.3, 5.4):
-    r.trait([(1.3, y), (2.7, y)], 2.4)
-for y in (2.7, 3.75, 6.1):
-    r.paille(1.9, y)
-r.forme(affinity.scale(cercle(2.1, 4.85, .3), 1.5, .6), '#a98f63', 1.6)
-r.tonneau(4.3, 6.4); r.caisse(3.5, 6.1)
-r.table(7.1, 2.4, 1.5, .8)
-for x, y in ((7.85, 2.05), (7.85, 3.55), (6.0, 5.75), (6.95, 5.2), (8.9, 5.5)):
-    r.forme(cercle(x, y, .16), '#d9c59a', 1.3)
-r.table(6.2, 5.0, .55, .55); r.table(9.15, 5.0, .7, .9); r.feu(9.7, 3.6, .3)
-r.escalier(5.3, 1.7, 1.2, .75)
-r.forme(rect(8.4, 6.68, 1.1, .24), EAU, 1.8)
-r.texte(3.75, 5.3, 'écurie', 14, italique=True); r.texte(6.9, 6.5, 'entrée', 13, italique=True); r.texte(9.05, 6.35, 'fenêtre', 13, italique=True)
-r.texte(7.7, 4.4, 'salle commune', 14, italique=True); r.texte(3.1, 2.5, 'porte de derrière', 13, italique=True)
-r.salle(rect(12, 5.1, 4.6, 1.2))
-for k in range(3):
-    x = 12 + 1.6 * k
-    r.salle(rect(x, 2.0, 1.4, 2.6)); r.porte(x + .7, 4.85, 'h', .7); r.lit(x + .1, 2.1, .65, 1.3)
-r.escalier(12.1, 5.2, 1.1, 1)
-for k in (0, 1, 2):
-    r.table(12 + 1.6 * k + .85, 3.6, .45, .4)
-r.forme(rect(12.3, .4, 4, .75), '#efe3c4', 0); r.texte(14.3, .8, 'étage : trois chambres', 14, italique=True); r.texte(14.8, 5.7, 'couloir', 13, italique=True)
-r.ennemi(7.85, 2.05, 'C'); r.ennemi(7.85, 3.55, 'K'); r.ennemi(5.75, 6.1, 'S'); r.ennemi(7.9, 6.0, 'S'); r.piege(7.85, 2.8)
-c.encart(r, 17.7, 15.3, '9. Le relais du col')
+c = planche('Embuscade sous la falaise', 28, 29, [(g, 0, 0, 'La sortie de l’Airain creux'), (r, 0, 19.3, 'Le relais du col'), (e, 14.6, 19.3, 'L’étage du relais')])
 
 LEGENDE = [
-    (1, 'Le plateau', 'De la pierre nue, sans rien pour s’abriter. Le vide de tous les côtés, sauf au nord et à l’ouest.', False),
-    (2, 'Le puits de la ruine', 'On en sort un par un, par des échelons. La corde bleue de Yara était attachée à l’anneau, sur le bord.', False),
-    (3, 'La falaise', 'Elle ferme le plateau au nord et longe le goulet, à droite quand on descend.', False),
-    (4, 'Le goulet', 'Le seul chemin. Il descend vers l’ouest sur vingt pas, et deux personnes seulement y tiennent de front.', False),
-    (5, 'La corniche', 'À six mètres au-dessus du goulet. D’en bas, on y monte par son bout ouest, sur des cailloux qui roulent (Athlétisme DD 12).', False),
-    (6, 'L’éboulis', 'La paroi de gauche s’est effondrée ici. La pente descend jusqu’à la vallée (DD 12). Si le groupe a menti au berger, il fait rouler des pierres sur eux (DD 14).', False),
-    (7, 'Le bas du goulet', 'Un replat où attendent les mules de Cassian. Le sentier continue vers le relais.', False),
-    (8, 'La grande porte de la ruine', 'Cassian la croit condamnée. Une rampe descend sur la corniche, dans le dos de l’archer. De là, on rejoint le goulet par les cailloux.', True),
-    (9, 'Le relais du col', 'À jouer seulement si le groupe veut reprendre ce qu’il a perdu. La porte de derrière de l’écurie donne sur le chemin du berger.', False),
-    ('A', 'Le poste du berger', 'Si le groupe a dit la vérité aux gens du col, il attend ici et fait rouler des pierres sur les mercenaires, une fois.', True),
+    (1, 'Le plateau', 'De la pierre nue entre la falaise et le vide. On n’en part que par le goulet, à gauche.', False),
+    (2, 'Le puits', 'La sortie de la ruine. On remonte par des échelons, un par un.', False),
+    (3, 'Le goulet', 'Un passage de vingt pas entre deux parois. On y tient à deux de front, pas plus. La croix rouge, à l’entrée, marque le jeton de laiton.', False),
+    (4, 'L’éboulis', 'On peut s’enfuir par ici jusqu’à la vallée (DD 12, ou 14 si le berger est en colère).', False),
+    (5, 'Le replat', 'Cassian et Linneve attendent ici, près des mules, avec leurs hommes de main. Yara aussi, si elle a été prise.', False),
+    (6, 'La corniche', 'Tomas tire de là, six mètres au-dessus du goulet. On y grimpe par les cailloux, à gauche (DD 12).', False),
+    (7, 'La grande porte', 'Cassian la croit condamnée. Une rampe descend jusque dans le dos de Tomas.', True),
+    (8, 'Le berger', 'Si le groupe lui a dit la vérité, il fait rouler des pierres sur les mercenaires.', True),
+    (9, 'La salle commune', 'Cassian et le courrier discutent au fond. La sacoche est sur la table, entre eux. Deux soldats surveillent l’entrée.', False),
+    (10, 'L’écurie', 'Le chemin discret. On entre par derrière et une petite porte donne sur la salle.', False),
+    (11, 'Les chambres', 'Les compagnons de Cassian y dorment.', False),
 ]
-SIGNES = 'T : Tomas, l’archer. C : Cassian Vel. L : Linneve. H : les hommes de main, de zéro à deux selon l’Avance. Y : Yara, seulement si elle a été prise. Croix rouge à l’entrée du goulet : le jeton de laiton. Au relais, K : le courrier, S : ses deux soldats, croix rouge : la sacoche.'
+SIGNES = 'En rouge, ce que les joueurs ne voient pas.'
+CIRCULER = 'Il faut sortir de la ruine et rejoindre la borne sept. Cassian tient le goulet. On le traverse, on fuit par l’éboulis, ou on arrive par-dessus grâce à la grande porte.'
+SCHEMA = schema(
+    {'ruine': (1, 0, 'La ruine\n(départ)'), 'plateau': (.5, 1, 'Le plateau'), 'porte': (2, 1, 'Grande porte', True), 'goulet': (.5, 2, 'Le goulet'),
+     'corniche': (2, 2, 'La corniche'), 'replat': (0, 3, 'Le replat'), 'vallee': (1.5, 3, 'La vallée'), 'relais': (0, 4, 'Le relais'), 'borne': (1.5, 5, 'La borne sept\n(arrivée)')},
+    [('ruine', 'plateau', 'puits'), ('ruine', 'porte', 'escalier caché', True), ('porte', 'corniche', 'rampe', True), ('plateau', 'goulet', 'sentier'),
+     ('goulet', 'corniche', 'cailloux'), ('goulet', 'replat', ''), ('goulet', 'vallee', 'éboulis'), ('replat', 'relais', '2 heures'), ('replat', 'borne', 'retour'),
+     ('relais', 'borne', ''), ('vallee', 'borne', '')], pas=(150, 106))
+VUES = [
+    ('Le plateau', 'On sort du puits, au milieu. Le seul sentier part vers la gauche.', (17, 1.2, 28, 14.2), [1, 2]),
+    ('Le goulet', 'On arrive par la droite. Les mercenaires attendent en bas, à gauche, et leur archer est au-dessus.', (0, 0, 18, 17.1), [3, 4, 5, 6, 7, 8]),
+    ('Le relais du col', 'À jouer si le groupe veut reprendre ce qu’il a perdu. Il y a deux portes.', (0, -.5, 13, 9.3), [9, 10]),
+    ('L’étage du relais', 'L’escalier monte depuis la salle commune.', (0, 0, 13, 6.8), [11]),
+]
+CARTES = {1: g, 2: g, 3: r, 4: e}

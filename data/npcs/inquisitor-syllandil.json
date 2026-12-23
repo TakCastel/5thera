@@ -11,43 +11,43 @@
     "act": "II",
     "location": "Grande ville (archives, réunions privées)"
   },
-  "summary": "Le Thalmor construit en secret une machine gigantesque sur la côte d’Alinor, sa capitale. Syllandil est chargé de trouver tout ce qui manque à ce chantier, les pièces dwemers comme les savants. Il a longtemps enseigné l’histoire, il aime sincèrement les livres, et il se considère comme quelqu’un de raisonnable. Il obtient presque tout avec un document en règle et une conversation, parce que les gens qu’il reçoit ont une famille ou un métier à perdre. Au scénario 4, il préside la réunion secrète que le groupe vient espionner, et c’est lui qui interroge les personnages s’ils se font arrêter. Au scénario 5, on découvre qu’il fait chanter la voleuse Kesta. Au scénario 9, il débarque à Anvil pour voler la pierre d’éthérium, parce qu’il sait la reconnaître. Il répond directement à l’archimage Vaelion Sul, dont il a peur.",
-  "appearance": "C’est un Haut-Elfe âgé, très grand, aux cheveux presque blancs. Il porte une robe sombre impeccable par-dessus une armure légère que l’on devine à peine. Son visage est fin et plutôt bienveillant. Il remet en ordre les papiers qui traînent devant lui pendant que vous parlez, comme le ferait un vieux professeur.",
-  "voix": "Il est doux, cultivé, et il s’inquiète de votre confort. « Vous n’avez pas froid ? On peut faire apporter une couverture. Bien. Reprenons au début, si vous voulez bien. » Il ne menace pas, et il répète sa question autant de fois qu’il le faut.",
+  "summary": "Le Thalmor construit en secret une machine gigantesque sur la côte d’Alinor, sa capitale. Syllandil lui trouve des pièces dwemers et des savants. Cet ancien professeur d’histoire aime les livres et se croit raisonnable. Il obtient presque tout avec un document en règle et une conversation polie.",
+  "appearance": "Un Haut-Elfe âgé, très grand, les cheveux presque blancs, le visage plutôt bienveillant. Sa robe sombre cache une armure légère. Pendant que vous parlez, il remet en ordre les papiers qui traînent.",
+  "voix": "Doux et cultivé, il s’inquiète de votre confort. « Vous n’avez pas froid ? On peut faire apporter une couverture. Bien. Reprenons au début, si vous voulez bien. » Il ne menace jamais. Il repose sa question, autant de fois qu’il le faut.",
   "personality": [
     "Cultivé",
     "Impitoyable",
     "Patient"
   ],
   "goals": [
-    "Il doit réunir les savants et les textes que le chantier réclame, et il veut que la ville reste tranquille pendant qu’il y travaille.",
-    "Il doit faire partir l’expédition vers l’Airain creux, une ruine dwemer à piller, à la date promise à l’archimage.",
-    "L’archimage lui ordonne de faire taire tous ceux qui ont lu le dossier volé. Il pense qu’il faut d’abord en avoir la liste complète, et c’est pourquoi il préfère laisser repartir les personnages et les faire suivre."
+    "Réunir les savants et les textes que le chantier réclame.",
+    "Faire partir à la date promise l’expédition vers l’Airain creux, une ruine dwemer.",
+    "Faire taire ceux qui ont lu le dossier volé. Il veut d’abord la liste complète, et préfère relâcher les personnages pour les faire suivre."
   ],
   "secrets": [
-    "Il rend compte directement à l’archimage Vaelion Sul et redoute chacune de ses lettres.",
+    "Il obéit directement à l’archimage Vaelion Sul et redoute chacune de ses lettres.",
     "Il a racheté la dette de Kesta Rook pour qu’elle espionne les clients de la Lanterne sourde.",
-    "Il ne sait pas quelle machine on construit avec ses pièces. Il l’a demandé deux fois à l’archimage, puis il a eu peur d’insister. Il s’agit du Numidium, un colosse de guerre."
+    "Il ne sait pas ce qu’on construit avec ses pièces. Il a posé la question deux fois, puis il a eu peur d’insister. C’est le Numidium, un colosse de guerre."
   ],
   "useInPlay": [
-    "Au scénario 4, on l’entend annoncer pendant la réunion que trois bergers du col sont partis la semaine précédente repérer la ruine et ne sont pas encore revenus. C’est un premier signe que l’endroit est dangereux.",
-    "Si le groupe est arrêté, il le fait fouiller, puis il pose toujours la même question : qui d’autre a lu ces papiers ? Pour lui mentir, il faut un test de Discours DD 15.",
-    "Au scénario 9, il commande la petite troupe envoyée à l’entrepôt d’Anvil, sauf si le mercenaire Cassian Vel est passé du côté du Thalmor. Dans ce cas, c’est Cassian qui la mène, et Syllandil lui a donné les ordres."
+    "Au scénario 4, il préside la réunion secrète que le groupe espionne. Il y annonce que trois bergers, partis repérer la ruine la semaine précédente, ne sont pas rentrés.",
+    "Si le groupe est arrêté, il le fait fouiller et répète la même question : qui d’autre a lu ces papiers ? Lui mentir demande un test de Discours DD 15.",
+    "Au scénario 9, il débarque à Anvil avec une petite troupe pour voler la pierre d’éthérium, qu’il sait reconnaître. Si le mercenaire Cassian Vel est du côté du Thalmor, Cassian mène la troupe à sa place."
   ],
   "hooks": [
-    "Si les personnages lui donnent un nom, cette personne sera arrêtée, même s’il s’agit de leur contact en ville. S’ils lui disent où trouver une feuille du dossier, il les laisse partir poliment et les fait suivre.",
-    "S’il est encore en vie au scénario 15, il écrit une histoire de la guerre. Il demande par lettre aux personnages s’ils accepteraient de relire le chapitre qui les concerne."
+    "Si les personnages lui donnent un nom, cette personne est arrêtée. S’ils lui disent où trouver une feuille du dossier, il les laisse partir poliment et les fait suivre.",
+    "Vivant au scénario 15, il écrit une histoire de la guerre. Par lettre, il propose aux personnages de relire le chapitre qui parle d’eux."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "collègue",
-      "note": "Ils travaillent ensemble depuis longtemps et se partagent la besogne : Vaelor surveille les gens et Syllandil les interroge."
+      "note": "Vieux collègues. Vaelor surveille les gens, Syllandil les interroge."
     },
     {
       "slug": "justiciar-larethil",
       "relation": "même hiérarchie",
-      "note": "Il a lu son rapport sur l’attaque de Fort Brisegrès, au scénario 1, et il y a relevé toutes ses erreurs. Peu après, elle a été rappelée et punie."
+      "note": "Il a lu son rapport sur l’attaque de Fort Brisegrès et relevé toutes ses erreurs. Peu après, elle a été rappelée et punie."
     },
     {
       "slug": "archmage-vaelion-sul",
@@ -57,12 +57,12 @@
     {
       "slug": "thief-kesta-rook",
       "relation": "la fait chanter",
-      "note": "Il a racheté sa dette au prêteur et l’oblige à la rembourser en espionnant pour lui. Si le groupe a caché Kesta, elle entre chez lui à la fin du scénario 5 et lui vole la description des personnages."
+      "note": "Il a racheté sa dette, et elle rembourse en espionnant. Si le groupe l’a cachée, elle entre chez lui à la fin du scénario 5 et lui vole la description des personnages."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "l’emploie",
-      "note": "Il l’a engagé pour l’expédition de l’Airain creux. Il lui a remis un ordre écrit, qui exige de ne laisser aucun témoin, et une chevalière qui prouve qu’il agit pour le Thalmor."
+      "note": "Il l’a engagé pour l’Airain creux. Il lui a remis une chevalière qui prouve qu’il agit pour le Thalmor, et un ordre écrit : aucun témoin."
     }
   ],
   "stats": {

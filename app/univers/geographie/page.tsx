@@ -13,10 +13,11 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Imaginez un continent en forme de roue, avec Cyrodiil au milieu et les autres provinces tout autour. Presque toutes
-          ont une frontière commune avec elle, et c’est pourquoi l’on s’est tant battu pour la posséder. Une armée qui veut
-          aller du nord au sud doit passer par là, et un marchand aussi. Le tableau ci-dessous vous donne l’essentiel ; la
-          suite raconte à quoi ressemblent ces pays quand on y vit.
+          Imaginez une roue, avec Cyrodiil au milieu et les autres provinces tout autour. Pour aller du nord au sud, une armée
+          passe par Cyrodiil, et un marchand de fromages aussi. On s’est beaucoup battu pour cet endroit.
+        </p>
+        <p>
+          Voici d’abord la carte en quelques lignes. Ensuite, on part en voyage.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -51,7 +52,7 @@ export default function Page() {
                 <td>Bordeciel</td>
                 <td>Nord</td>
                 <td>Nordiques</td>
-                <td>Des jarls, qui ne s’entendent pas sur l’Empire</td>
+                <td>Des jarls divisés sur l’Empire</td>
               </tr>
               <tr>
                 <td>Morrowind</td>
@@ -91,149 +92,182 @@ export default function Page() {
       <BookSection title="Les terres de l’Empire">
         <BookHeading>Cyrodiil</BookHeading>
         <p>
-          Quand on arrive par la route, on voit la capitale longtemps avant de l’atteindre. La Cité impériale est construite
-          sur une île, au milieu du lac Rumare, et la Tour d’Or Blanc se dresse en son centre, si haute que les gens du coin
-          s’en servent pour s’orienter. Elle est plus vieille que l’Empire lui-même. Les Ayléides l’ont bâtie à l’époque où ces
-          Elfes régnaient sur la région et où les humains étaient leurs esclaves.
+          Vous verrez la capitale bien avant d’y arriver. La Cité impériale occupe une île au milieu du lac Rumare, et la Tour
+          d’Or Blanc se dresse en son centre. Elle est si haute que les bergers s’en servent pour retrouver leur chemin.
         </p>
         <p>
-          Le reste de la province change beaucoup selon le côté du lac où l’on habite. À l’ouest commence la Colovie, un pays
-          de collines et de vignes, avec des villes de garnison comme Chorrol et Skingrad. Les familles y envoient volontiers
-          un enfant à la Légion et l’on n’y aime pas les beaux parleurs. À l’est, le long du fleuve Niben, les gens sont plus
-          riches, ils commercent, et ils prennent plaisir à discuter d’un prix pendant une heure. Bruma se trouve tout au nord,
-          au pied des montagnes. Il y neige, on y mange comme en Bordeciel, et la moitié des habitants ont un grand-père
-          nordique.
+          Elle est aussi plus vieille que l’Empire. Des elfes l’ont bâtie, les Ayléides, au temps où les humains étaient leurs
+          esclaves.
         </p>
         <p>
-          Si vous continuez vers l’ouest, au-delà de Kvatch, vous finissez par atteindre la mer et Anvil, le grand port de la
-          Côte d’Or. C’est une ville qui se lève tôt et qui sent le poisson et le goudron. Des marins de tout le continent s’y
-          croisent, et l’on y apprend souvent les nouvelles avant la capitale.
+          À l’ouest du lac, vous entrez en Colovie. La route monte entre les vignes jusqu’à des villes de garnison
+          comme Chorrol et Skingrad. Chaque famille a un enfant à la Légion, et on s’y méfie des gens qui parlent bien.
+        </p>
+        <p>
+          À l’est coule le Niben, un fleuve large et lent. Ses riverains sont plus riches et ils adorent négocier. Comptez une
+          heure pour acheter un tapis, thé compris.
+        </p>
+        <p>
+          Tout au nord, Bruma se serre contre les montagnes. Il y neige, on y mange comme en Bordeciel, et la moitié des
+          habitants ont un grand-père nordique.
+        </p>
+        <p>
+          Au bout de la route de l’ouest, passé Kvatch, vous trouverez la mer et le port d’Anvil. La ville se lève tôt et sent
+          le poisson et le goudron. Des marins de tout le continent y boivent ensemble, et les nouvelles y arrivent souvent
+          avant d’atteindre la capitale.
         </p>
         <BookHeading>Hauteroche</BookHeading>
         <p>
-          La province des Bretons est une terre de landes et de forêts humides, découpée en petits royaumes qui se surveillent
-          les uns les autres. Daguefilante et Haltevoie, les plus puissants, dominent la baie d’Iliaque et son commerce, tandis
-          que Camlorn et Évermore poursuivent leurs propres querelles. En voyageant une semaine, vous pouvez donc changer
-          plusieurs fois de seigneur, de péage et de blason. Les Bretons ont l’habitude. Ils savent quel duc est fâché avec
-          quel autre, et ils gardent dans leurs archives de quoi prouver que le tort vient d’en face.
+          Les Bretons vivent dans un pays de landes et de forêts mouillées, découpé en petits royaumes qui se surveillent.
+          Daguefilante et Haltevoie sont les plus puissants et se partagent le commerce de la baie d’Iliaque. Camlorn et
+          Évermore ont leurs propres querelles.
         </p>
         <p>
-          À l’est, le pays se relève et devient la Crevasse, un massif de montagnes à cheval sur la frontière de Bordeciel. Les
-          clans qui y vivent n’obéissent ni aux rois bretons ni aux jarls, et les voyageurs prudents font le détour.
+          En une semaine de route, vous changerez trois fois de seigneur et vous paierez trois péages. Votre hôte vous
+          expliquera quel duc est fâché avec quel autre depuis cent ans. Il a gardé les lettres.
+        </p>
+        <p>
+          À l’est, le sol se relève et la Crevasse commence, un massif de montagnes à cheval sur Bordeciel. Des clans y vivent
+          sans roi ni jarl. Les voyageurs prudents font le détour.
         </p>
         <BookHeading>Bordeciel</BookHeading>
         <p>
-          C’est le pays des Nordiques, au nord, un pays de montagnes et de longs hivers. Il est partagé en neuf châtelleries,
-          et dans chacune c’est un jarl qui rend la justice, lève les hommes et reçoit les plaintes. Blancherive, au milieu des
-          plaines, est la plus facile d’accès et la plus commerçante. Vendeaume est l’ancienne capitale, et ses habitants
-          n’oublient jamais de vous le rappeler. Quant à Faillaise, au sud-est, elle a la réputation d’une ville où beaucoup
-          d’affaires se concluent après la tombée de la nuit.
+          Au nord, les Nordiques ont les montagnes et de très longs hivers. Leur pays est partagé en neuf châtelleries. Dans
+          chacune, un seigneur appelé le jarl lève les soldats et rend la justice, souvent en mangeant.
         </p>
         <p>
-          Si un Nordique vous conseille de ne pas prendre la route, écoutez-le, parce que le froid tue chaque hiver plus de
-          voyageurs que les loups. Il est d’usage de laisser entrer celui qui frappe à la porte
-          pendant une tempête, même si l’on n’aime pas sa tête.
+          Blancherive est posée au milieu des plaines, et tout le commerce y passe. Vendeaume est l’ancienne capitale, ses
+          habitants vous le diront avant de vous dire bonjour. À Faillaise, au sud-est, gardez une main sur votre bourse et
+          faites vos affaires avant la nuit.
+        </p>
+        <p>
+          Quand un Nordique vous conseille d’attendre demain pour partir, écoutez-le. Le froid tue plus de voyageurs que les
+          loups. Pendant une tempête, on ouvre à quiconque frappe à la porte, même si sa tête ne nous revient pas.
         </p>
       </BookSection>
 
       <BookSection title="Les terres libres">
         <BookHeading>Lenclume</BookHeading>
         <p>
-          La province des Rougegardes se divise en trois pays. Au nord, la côte de la baie d’Iliaque vit de ses ports, dont
-          Sentinelle, où l’on trouve des épices, des chevaux et des marchands qui parlent quatre langues. Le centre est occupé
-          par le désert de l’Alik’r. On y voyage la nuit pour échapper à la chaleur, et l’on n’y boit pas à n’importe quel
-          puits, car chacun appartient à quelqu’un. Demander la permission est la première chose que l’on apprend aux enfants.
+          Chez les Rougegardes, tout commence par la mer. Au nord, les ports de la baie d’Iliaque sentent les épices et le
+          cheval. À Sentinelle, le moindre marchand sait vous arnaquer en quatre langues.
         </p>
         <p>
-          À l’est enfin, le désert laisse place à des collines sèches puis à des montagnes, qui touchent à la fois Cyrodiil et Bordeciel. Comme on s’est beaucoup battu de ce côté, la frontière est couverte de petits forts. L’Empire en occupe encore quelques-uns et il en a abandonné d’autres. Certains sont si oubliés que les cartes récentes ne les mentionnent plus.
+          Derrière la côte s’ouvre le désert de l’Alik’r. On y marche la nuit, à la fraîche, et on dort le jour sous une toile.
+          Chaque puits appartient à quelqu’un. Avant de savoir lire, les enfants apprennent à demander la permission de boire.
+        </p>
+        <p>
+          À l’est, le sable laisse la place à des collines sèches, puis aux montagnes de la frontière. On s’y est tellement
+          battu qu’il y a un fort sur chaque bosse. L’Empire en occupe encore quelques-uns. Il en a abandonné d’autres, et les
+          cartes récentes ne les montrent même plus.
         </p>
         <BookHeading>Morrowind</BookHeading>
         <p>
-          Le pays des Elfes noirs a connu la pire catastrophe de l’époque. Au début de la Quatrième Ère, le Mont Écarlate, un
-          volcan énorme planté au milieu de l’île de Vvardenfell, est entré en éruption et a presque tout détruit autour de
-          lui. Il tombe encore de la cendre aujourd’hui. On balaie son seuil le matin, on couvre les puits, et l’on porte un
-          foulard sur la bouche dès que le vent se lève.
+          Le pays des Elfes noirs avait un volcan, le Mont Écarlate, en plein milieu de l’île de Vvardenfell. Au début de la
+          Quatrième Ère, il a explosé et presque tout détruit. La cendre tombe encore. Le matin, on balaie son seuil. Quand le
+          vent se lève, on couvre le puits et on remonte son foulard sur sa bouche.
         </p>
         <p>
-          Les survivants ont rebâti ailleurs, sur le continent, et certains sont partis jusqu’à Solstheim, une île froide au
-          nord. La province est aussi celle où l’on trouve le plus de ruines dwemers. Beaucoup d’habitants savent où elles se
-          trouvent, et quelques-uns savent même y entrer et en ressortir, ce qui leur assure un bon revenu.
+          Les survivants ont rebâti sur le continent, ou plus au nord, sur l’île froide de Solstheim. Sous leurs pieds dorment
+          plus de ruines dwemers que partout ailleurs. Dans chaque village, quelqu’un connaît une entrée. Payez-lui à boire,
+          et demandez-lui aussi comment on ressort.
         </p>
         <BookHeading>Marais noir</BookHeading>
         <p>
-          La terre des Argoniens commence là où les routes s’arrêtent. Ensuite on avance dans l’eau noire, au milieu des
-          insectes et des fièvres, sous des arbres dont les racines sont plus hautes qu’un homme. Les plus anciens sont les
-          Hist. Les Argoniens les considèrent comme des êtres vivants et pensants, plus vieux que les dieux, et chaque village
-          s’organise autour du sien.
+          La route s’arrête, et la terre des Argoniens commence. Vous avancez dans une eau noire, sous des arbres dont les
+          racines passent au-dessus de votre tête. Les insectes vous ont déjà trouvé.
         </p>
         <p>
-          L’Empire a essayé de s’installer et il a construit des forts. Les garnisons sont tombées malades et l’on a fini par
-          rappeler les hommes, de sorte que ces bâtiments s’enfoncent aujourd’hui dans la vase. Les Argoniens, qui respirent
-          sous l’eau et ne craignent pas les poisons du marais, n’ont jamais eu besoin de grandes murailles.
+          Les plus vieux de ces arbres s’appellent les Hist. Les Argoniens vous diront qu’ils pensent, et qu’ils étaient là
+          avant les dieux. Chaque village vit autour du sien.
+        </p>
+        <p>
+          L’Empire a voulu s’installer et il a bâti des forts. Les soldats ont attrapé les fièvres, on les a rappelés, et les
+          forts s’enfoncent doucement dans la vase. Les Argoniens respirent sous l’eau et les poisons ne leur font rien. Ils
+          ont regardé faire.
         </p>
       </BookSection>
 
       <BookSection title="Les terres du Domaine">
         <BookHeading>L’Archipel de l’Automne</BookHeading>
         <p>
-          Les Hauts-Elfes vivent au large, au sud-ouest du continent, sur des îles où tout paraît entretenu, des vergers
-          jusqu’aux tours de verre et de corail. Alinor est la plus belle de leurs villes, à ce que l’on dit. Il est difficile
-          de le vérifier, car on n’y admet presque aucun étranger. Ceux qui obtiennent la permission d’y débarquer sont
-          accompagnés, on note leurs allées et venues, et ils comprennent vite qu’il vaut mieux ne pas sortir seul. Les récits
-          qui circulent ailleurs sur l’Archipel sont donc vieux ou inventés, et les Hauts-Elfes ne prennent pas la peine de les
-          corriger.
+          Les Hauts-Elfes habitent des îles au large, au sud-ouest. Les vergers y sont taillés au cordeau et les tours sont en
+          verre et en corail. Alinor serait la plus belle ville du monde. Vous devrez croire les livres, on n’y laisse entrer
+          presque personne.
+        </p>
+        <p>
+          Les rares visiteurs ont un guide du matin au soir. Il est charmant et il note tout. Le premier soir, ils parlent
+          d’aller se promener seuls, et le guide sourit. Le deuxième soir, ils n’en parlent plus.
         </p>
         <BookHeading>Val-Boisé</BookHeading>
         <p>
-          C’est une forêt qui couvre toute une province. Certains arbres sont si grands que des villes entières tiennent dans
-          leurs branches, et les enfants y apprennent à marcher sur des passerelles. Les Elfes des bois ont juré de ne pas
-          blesser cette forêt. Ils ne coupent rien, ils ne cueillent rien, et ils regardent de travers le voyageur qui casse
-          une branche pour son feu. Le Thalmor gouverne le pays et tient fermement les ports. À l’intérieur, ses soldats se
-          perdent facilement et ils n’aiment pas y rester la nuit.
+          Une seule forêt couvre toute la province. Des villes entières tiennent dans les branches, et les enfants apprennent
+          à marcher sur des passerelles. Les Elfes des bois ont juré de ne jamais blesser une plante de cette forêt. Si vous
+          cassez une branche pour votre feu, vous dînerez seul.
+        </p>
+        <p>
+          Le Thalmor gouverne et tient les ports. Plus loin, sous les arbres, ses soldats se perdent en dix minutes. Ils
+          rentrent toujours avant la nuit.
         </p>
         <BookHeading>Elsweyr</BookHeading>
         <p>
-          Le pays des Khajiits en contient deux. Anequina, au nord, est une terre sèche de savanes et de canyons, parcourue par
-          des clans de caravaniers. Pelletine, au sud, est humide et verte. On y cultive la canne dont on tire le sucrelune, et
-          ses ports l’expédient, ouvertement ou non, vers le reste du continent. Les deux royaumes n’en faisaient qu’un
-          jusqu’en 4E 115. Beaucoup de Khajiits regrettent cette époque et voudraient qu’ils se réunissent, ce qui n’arrange
-          pas le Domaine.
+          Les Khajiits ont deux pays. Au nord, Anequina est une savane sèche coupée de canyons, et les caravanes la
+          traversent en file. Au sud, Pelletine est verte et moite. On y cultive la canne à sucrelune, un sucre magique. Il
+          quitte les ports dans des caisses, et certaines portent la bonne étiquette.
+        </p>
+        <p>
+          Les deux royaumes n’en faisaient qu’un jusqu’en 4E 115. Beaucoup de Khajiits voudraient les recoller, et le Domaine
+          préférerait qu’ils parlent d’autre chose.
         </p>
       </BookSection>
 
       <BookSection title="Voyager">
         <p>
-          La plupart des gens ne quittent jamais leur province. Ceux qui le font voyagent en groupe, avec une caravane s’ils le
-          peuvent, et ils s’arrêtent avant la nuit. Il faut des papiers pour franchir une frontière impériale, et il en faut
-          bien davantage pour entrer dans le Domaine, où l’on examine chaque sceau. Pour l’argent, c’est plus simple. Le
-          septim, la pièce d’or de l’Empire, est accepté à peu près partout, même par ceux qui n’aiment pas le visage gravé
-          dessus.
+          La plupart des gens meurent à une journée de marche de l’endroit où ils sont nés. Les autres voyagent en groupe, si
+          possible avec une caravane, et s’arrêtent avant la nuit.
         </p>
         <p>
-          On se comprend également partout, puisque le tamriélique se parle d’un bout à l’autre du continent. Seulement, chacun
-          le parle avec son accent. Un aubergiste saura d’où vous venez avant que vous ayez fini de demander une chambre, et
-          selon la région, cela peut changer le prix ou l’accueil.
+          Emportez vos papiers pour passer une frontière impériale. Pour le Domaine, emportez-en beaucoup plus, ils
+          regarderont chaque cachet à la lumière. Côté argent, tout est simple. On accepte le septim, la pièce d’or de
+          l’Empire, à peu près partout. Certains la prennent en retournant le visage gravé contre la table.
+        </p>
+        <p>
+          On se comprend d’un bout à l’autre du continent, tout le monde parle le tamriélique. L’accent vous trahira quand
+          même. L’aubergiste saura d’où vous venez avant la fin de votre phrase, et le prix de la chambre peut changer en
+          route.
         </p>
         <RuleBox label="Invention de campagne" title="Compter le temps">
           <p>
-            Les jeux ne donnent pas de distances fiables, alors nous avons choisi des durées faciles à retenir. Comptez une
-            journée à pied entre un village et la ville voisine, et une à deux semaines pour traverser une province par la
-            route. Par la mer, c’est moitié moins si le vent est favorable. Si le groupe coupe à travers champs, doublez le
-            temps.
+            Il faut une journée à pied entre un village et la ville voisine, et une à deux semaines pour traverser une
+            province par la route. En bateau, avec un bon vent, comptez deux fois moins. À travers champs, comptez le double.
+            Les jeux ne donnent pas de distances fiables, nous avons choisi des durées faciles à retenir.
           </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="Au-dessus de Nirn">
         <p>
-          La nuit, on voit deux lunes au-dessus de Nirn, notre monde. La grande, un peu rousse, s’appelle Masser, et la petite, plus pâle, s’appelle Secunda. Tout le monde les regarde pour savoir quand semer ou quand partir en mer, mais elles comptent davantage encore pour les Khajiits, car c’est leur phase au moment de la naissance qui décide de la forme qu’aura l’enfant. Les prêtres khajiits pensent que les deux lunes, en tournant ensemble, tissent une sorte de grille qui protège le monde. Ils l’appellent Ja-Kha’jay. Les savants disent plutôt le Treillis lunaire.
+          Levez la tête. Deux lunes brillent au-dessus de Nirn, votre monde. La grande est un peu rousse et s’appelle Masser.
+          La petite, plus pâle, s’appelle Secunda. Les paysans les regardent avant de semer, et les marins avant de prendre la
+          mer.
         </p>
         <p>
-          Un paysan à qui vous demandez ce que sont les étoiles vous parlera des signes sous lesquels on naît, et vous dira le vôtre. Un mage vous répondra que ce sont des trous. D’après lui, notre monde flotte au milieu d’Oblivion, le royaume des Princes daedriques. C’est Oblivion que l’on voit la nuit, dans le noir entre les étoiles, et les vieux récits appellent cet espace le Vide. Plus loin encore se trouve Aetherius, un monde rempli de lumière, d’où vient toute la magie. Le soleil et les étoiles seraient des ouvertures par lesquelles cette lumière traverse Oblivion et arrive jusqu’à nous.
+          Pour un Khajiit, elles comptent bien plus. Leur phase à sa naissance a décidé de la forme de son corps. Ses prêtres
+          racontent que les deux lunes tissent en tournant une grille qui protège le monde. Ils l’appellent Ja-Kha’jay. Les
+          savants disent le Treillis lunaire.
         </p>
         <p>
-          Vous ne connaissez personne qui soit allé vérifier. On trouve pourtant dans les bibliothèques quelques livres qui
-          parlent de gens qui ont essayé, et la page <Link href="/univers/histoire">Histoire</Link> leur consacre un passage.
+          Demandez à un paysan ce que sont les étoiles, il vous dira sous quel signe vous êtes né. Posez la même question à un
+          mage, il vous répondra que ce sont des trous.
+        </p>
+        <p>
+          D’après lui, notre monde flotte au milieu d’Oblivion, le royaume des Princes daedriques. Le noir de la nuit, c’est
+          Oblivion, et les vieux récits l’appellent le Vide. Derrière se trouve Aetherius, un monde de lumière et de magie. Le
+          soleil et les étoiles sont des ouvertures, et la lumière d’Aetherius passe au travers.
+        </p>
+        <p>
+          Vous ne connaissez personne qui soit allé vérifier. Quelques vieux livres parlent pourtant de gens qui ont essayé.
+          Leur aventure est racontée à la fin de la page <Link href="/univers/histoire">Histoire</Link>.
         </p>
       </BookSection>
     </BookPage>

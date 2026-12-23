@@ -1,199 +1,178 @@
 from carte import *
 
 ID = 'act-iii--dawn-of-cyrodiil'
-W, H = 36, 27
-c = Carte('Les trois voyages', W, H, echelle='1 case = 2 pas (1,5 m) dans les deux intérieurs, 10 pas dans le marais', graine=41)
+c = Carte('Les trois voyages', 30.2, 27.6, echelle='1 case = 2 pas à Vilverin et dans la bibliothèque, 10 pas dans le marais', graine=41)
 BOIS, CUIVRE, BLANC = '#d9c59a', '#b5652b', '#fbf6e8'
-DX = 5.2  # axe du dépôt
 
 
-# ================= 1. Vilverin =================
-c.texte(DX, -.5, 'Le dépôt de Vilverin', 19, italique=True)
-# lac et rivage
-c.eau(poly((-.2, 25.95), (2, 26.1), (4.6, 25.9), (7.4, 26.15), (9.3, 25.7), (11.6, 25.9), (11.4, 27.1), (8, 27.3), (4, 27.15), (0, 27.3)))
+def num(c, x, y, n, k=1.0, mj=False):
+    """Pastille numérotée, agrandie k fois pour les vues larges."""
+    c._add(f'<circle cx="{x * C:.1f}" cy="{y * C:.1f}" r="{15 * k:.1f}" fill="{SOL}" stroke="{ENCRE}" stroke-width="{2.4 * k:.1f}"/><text x="{x * C:.1f}" y="{y * C + 6.5 * k:.1f}" font-family="{SERIF}" font-size="{19 * k:.0f}" font-weight="bold" fill="{ENCRE}" text-anchor="middle">{escape(str(n))}</text>', mj)
+
+
+def pion(c, x, y, t, k=1.0, mj=True):
+    c._add(f'<circle cx="{x * C:.1f}" cy="{y * C:.1f}" r="{12 * k:.1f}" fill="{ROUGE}"/><text x="{x * C:.1f}" y="{y * C + 5.5 * k:.1f}" font-family="{SERIF}" font-size="{16 * k:.0f}" font-weight="bold" fill="{SOL}" text-anchor="middle">{escape(t)}</text>', mj)
+
+
+# ================= 1. Vilverin (x 0 à 12) =================
+T, I = 21, 20
+X = 4.9
+c.texte(5.6, -.6, 'Le dépôt de Vilverin', 24, italique=True)
 # annexe
-c.salle(rect(DX - 2.1, 1.0, 4.2, 7.4))
-for y in (2.9, 4.75, 6.6):
-    for s in (-1, 1):
-        x0 = DX - 2.95 if s < 0 else DX + 2.05
-        c.salle(rect(x0, y - .55, .9, 1.1))
-        g = rect(x0 + .2, y - .42, .45, .84)
-        c.forme(g, '#d8c8a2', 1.4)
-        cx = x0 + .43
-        c.forme(cercle(cx, y - .24, .13), SOL, 1.3, mj=True); c.trait([(cx, y - .1), (cx, y + .32)], 3, mj=True, amp=0)
-        c.trait([(cx - .14, y + .02), (cx + .14, y + .02)], 1.6, mj=True, amp=0)
-crist = [(DX + s * 1.78, y) for y in (2.0, 3.83, 5.68, 7.5) for s in (-1, 1)]
-for x, y in crist:
-    c.trait([(x, y), (DX + (x - DX) * .55, y - .35), (DX + (x - DX) * .3, 2.35)], 1.8, CUIVRE, mj=True, amp=.02)
-for x, y in crist:
-    c.forme(cercle(x, y, .36), '#dfeaea', 0, opacite=.8); c.cristal(x, y, .3)
-c.forme(cercle(DX, 1.95, .8).intersection(rect(0, 1.0, 12, 4)), '#eadfc0', 2); c.forme(cercle(DX, 1.95, .55), BLANC, 1.8)
-c.forme(rect(DX - .3, 1.75, .6, .4), '#d9b878', 2); c.trait([(DX - .3, 1.93), (DX + .3, 1.93)], 1.2, amp=0)
-for y in (4.2, 6.0, 7.6):
-    c.trait([(DX - .9, y), (DX + .9, y)], 1, '#a9966b', amp=.02)
-c.numero(DX, 3.3, 8); c.numero(DX, 6.8, 7)
-# arche
-c.porte(DX, 8.6, 'h', 1.7, 'ouverte'); c.colonne(DX - 1.05, 8.62, .22); c.colonne(DX + 1.05, 8.62, .22)
+c.salle(rect(1.9, .8, 6.0, 5.6))
+for y in (2.6, 5.0):
+    for x in (.95, 7.85):
+        c.salle(rect(x, y - .7, 1.0, 1.4)); c.forme(rect(x + .22, y - .5, .55, 1.0), '#d8c8a2', 1.6)
+        pion(c, x + .5, y, 'M')
+for x, y in ((2.4, 3.8), (7.4, 3.8), (2.4, 1.4), (7.4, 1.4)):
+    c.trait([(x, y), (X, 1.75)], 2.2, CUIVRE, amp=.02)
+    c.cristal(x, y, .4)
+c.forme(rect(X - .7, 1.2, 1.4, .9), BLANC, 2.2); c.forme(rect(X - .3, 1.42, .6, .45), '#d9b878', 2)
+num(c, 4.2, 2.8, 8); c.nom(5.35, 2.8, 'Socle', T)
+num(c, 4.0, 5.2, 7); c.nom(5.4, 5.2, 'Annexe', T)
+c.porte(X, 6.65, 'h', 1.8, 'ouverte'); c.colonne(X - 1.1, 6.65, .2); c.colonne(X + 1.1, 6.65, .2); c.texte(6.5, 7.4, 'arche', I, italique=True)
 # réserve
-c.salle(rect(DX - 2.3, 8.85, 4.6, 9.6))
-for i in range(4):
-    y = 9.1 + i * 2.1
-    c.etagere(DX - 2.2, y, .55, 1.8)
-    if i < 3:
-        c.etagere(DX + 1.65, y, .55, 1.8)
-for x, y in ((-1.45, 9.5), (-1.45, 11.7), (-1.5, 13.0), (-1.45, 15.9), (.95, 9.2), (1.0, 11.4), (.95, 12.05), (1.0, 14.3), (-2.15, 17.6), (-1.5, 17.75)):
-    c.caisse(DX + x, y, .5)
-c.numero(DX, 12.3, 5)
-c.puits(DX + 1.65, 17.65, .5)
-# galerie inondée
-gal = LineString([(DX + 1.65, 17.65), (9.3, 17.65), (10.2, 18.6), (10.2, 25.95)]).buffer(.33, join_style='round', cap_style='flat')
-c.forme(gal, EAU, 2.2, mj=True); c.puits(DX + 1.65, 17.65, .5)
-c.trait([(9.0, 17.65), (9.6, 18.0), (10.2, 19.2), (10.2, 22.0)], 1.2, tirets='3 6', mj=True)
-c.forme(rect(9.7, 22.35, 1, .5), PAPIER, 0, mj=True)
-c.trait([(9.7, 22.45), (10.05, 22.25), (10.35, 22.6), (10.7, 22.35)], 2, mj=True, amp=0); c.trait([(9.7, 22.9), (10.05, 22.7), (10.35, 23.05), (10.7, 22.8)], 2, mj=True, amp=0)
-c.numero(9.1, 18.75, 6, mj=True)
-c.texte(8.85, 24.4, 'galerie\ninondée', 14, ROUGE, italique=True, mj=True)
-# grille et poste de garde
-c.porte(DX, 18.7, 'h', 1.2, 'grille'); c.numero(DX, 17.8, 4)
-c.salle(rect(DX - 1.9, 18.95, 3.8, 3.5))
-for i in range(3):
-    c.forme(rect(DX - 1.82, 19.1 + i * 1.12, 1.25, .62), SOL, 1.6); c.forme(rect(DX - 1.76, 19.16 + i * 1.12, .28, .5), '#e3d3ab', 1.1)
-c.table(DX + .1, 20.35, 1.1, .7); c.forme(rect(DX + .35, 20.5, .42, .32), BLANC, 1.4); c.trait([(DX + .56, 20.5), (DX + .56, 20.82)], 1, amp=0)
-c.forme(rect(DX + .5, 20.0, .28, .24), SOL, 1.3); c.forme(rect(DX + .5, 21.16, .28, .24), SOL, 1.3)
-c.numero(DX + 1.42, 21.9, 3); c.ennemi(DX + 1.4, 19.5, 'H')
-# escalier et rivage
-c.porte(DX, 22.7, 'h', 1.0, 'ouverte')
-c.salle(rect(DX - .55, 22.9, 1.1, 2.3))
-for k in range(8):
-    w = .48 - .02 * (8 - k)
-    c.trait([(DX - w, 23.05 + .28 * k), (DX + w, 23.05 + .28 * k)], 1.6, amp=.01)
-for x, y in ((3.9, 25.45), (6.5, 25.45), (1.9, 25.4), (8.3, 25.35)):
-    c.forme(cercle(x, y, .3), BLANC, 2.2); c.forme(cercle(x, y, .16), 'none', 1.1)
-c.forme(affinity.rotate(rect(.35, 25.2, 1.1, .36), -14), BLANC, 1.8)
-for x in (.1, 2.7, 3.2, 9.0, 10.8, 11.1):
-    for k in range(3):
-        c.trait([(x + .1 * k, 25.75), (x + .1 * k + .05 * (k - 1), 25.4)], 1.3, '#5f7043', amp=.01)
-c.forme(rect(DX - .46, 24.95, .92, .55), SOL, 0); c.numero(7.4, 25.4, 1); c.numero(DX - 1.1, 24.0, 2)
-c.texte(3.0, 26.75, 'lac Rumare', 16, italique=True)
+c.salle(rect(2.0, 6.9, 5.8, 6.6))
+for y in (7.8, 10.2):
+    c.etagere(2.1, y, .6, 2.0)
+c.etagere(7.1, 8.0, .6, 2.6)
+for x, y in ((3.0, 8.0), (3.0, 10.6), (6.3, 8.4), (6.4, 9.8)):
+    c.caisse(x, y, .5)
+num(c, 4.0, 9.4, 5); c.nom(5.4, 9.4, 'Réserve', T)
+# galerie
+gal = LineString([(7.0, 12.4), (9.6, 12.4), (10.4, 13.4), (10.4, 20.6)]).buffer(.38, join_style='round', cap_style='flat')
+c.forme(gal, EAU, 2.4, mj=True); c.puits(6.9, 12.4, .55); c.nom(5.6, 12.4, 'Puits', T)
+num(c, 10.4, 15.4, 6, mj=True); c.nom(8.95, 15.1, 'Galerie\ninondée', T, mj=True); c.fleche(10.4, 19.7, 10.4, 18.2, ROUGE, mj=True)
+# poste de garde
+c.porte(X, 13.75, 'h', 1.3, 'grille'); num(c, 2.6, 12.85, 4); c.nom(3.85, 12.85, 'Grille', T)
+c.salle(rect(2.4, 14.0, 5.0, 2.7))
+for y in (14.15, 15.0, 15.85):
+    c.forme(rect(2.5, y, 1.3, .65), SOL, 1.6); c.forme(rect(2.57, y + .08, .3, .5), '#e3d3ab', 1.1)
+num(c, 4.3, 15.1, 3); c.nom(5.75, 14.85, 'Poste\nde garde', T); c.table(5.9, 15.95, 1.2, .6); pion(c, 6.95, 14.45, 'H')
+# escalier, rivage
+c.porte(X, 16.95, 'h', 1.2, 'ouverte'); c.salle(rect(X - .7, 17.2, 1.4, 1.9)); c.escalier(X - .65, 17.35, 1.3, 1.5, 'v')
+num(c, 3.4, 18.1, 2); c.nom(7.0, 18.1, 'Escalier', T)
+c.eau(poly((0, 20.6), (3, 20.4), (6, 20.7), (9, 20.4), (12, 20.6), (12, 21.9), (0, 21.9)))
+for x in (2.7, 3.7, 6.2, 7.2):
+    c.forme(cercle(x, 19.7, .26), BLANC, 2.2)
+c.fleche(X, 20.2, X, 19.3); num(c, 1.3, 19.6, 1); c.nom(8.6, 19.6, 'Rivage', T)
+c.texte(5.0, 21.25, 'lac Rumare', I, italique=True)
 
-# ================= 2. la bibliothèque =================
-c.texte(24.6, -.3, 'La bibliothèque sous la ville', 19, italique=True)
-c.salle(rect(13.2, 5.95, 1.7, 1.7)); c.escalier(13.25, 6.05, 1.6, 1.5)
-c.salle(rect(14.8, 3.9, 4.3, 5.8)); c.salle(rect(19.0, 1.2, 16.2, 11.2))
-c._add(f'<defs><linearGradient id="nh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{ENCRE}" stop-opacity=".72"/><stop offset="1" stop-color="{ENCRE}" stop-opacity="0"/></linearGradient>'
-       f'<linearGradient id="nb" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="{ENCRE}" stop-opacity=".72"/><stop offset="1" stop-color="{ENCRE}" stop-opacity="0"/></linearGradient></defs>')
-for y in (1.75, 3.15, 4.55, 8.45, 9.85, 11.25):
-    for x in (20.0, 24.5, 29.0):
-        c.etagere(x, y, 3.8, .6)
-c._add(f'<rect x="{19 * C}" y="{1.2 * C}" width="{16.2 * C}" height="{3.6 * C}" fill="url(#nh)"/><rect x="{19 * C}" y="{8.8 * C}" width="{16.2 * C}" height="{3.6 * C}" fill="url(#nb)"/>')
-for x in (19.55, 24.15, 28.65, 33.4):
-    for y in (6.0, 7.6):
-        c.colonne(x, y, .17)
-c.forme(rect(17.7, 5.0, .55, 3.6), BOIS, 2.2); c.forme(rect(17.78, 6.3, .4, .55), BLANC, 1.4)
-c.table(15.4, 4.3, 1.3, .6); c.table(15.4, 8.6, 1.3, .6); c.forme(rect(15.85, 5.0, .3, .25), SOL, 1.3); c.forme(rect(15.85, 8.25, .3, .25), SOL, 1.3)
-c.numero(16.3, 6.8, 9)
-c.ennemi(18.62, 6.75, 'G')
-c.forme(rect(34.35, 6.2, .75, 1.2), '#c9a06a', 2.6); c.trait([(34.35, 6.8), (35.1, 6.8)], 1.3, amp=0); c._add(f'<circle cx="{34.5 * C}" cy="{6.65 * C}" r="3" fill="{ENCRE}"/>')
-c.numero(33.75, 6.8, 10)
-c.texte(26.5, 6.8, 'allée centrale', 16, italique=True)
-for x, y in ((23.95, 4.0), (28.6, 4.0), (23.95, 9.6), (28.6, 9.6)):
-    c.ennemi(x, y, 'M')
+# rappel des temps de voyage
+c.forme(rect(1.2, 23.0, 9.6, 3.6), SOL, 2.4); c.forme(rect(1.34, 23.14, 9.32, 3.32), 'none', 1)
+c.texte(6.0, 23.75, 'Cases d’horloge', 22, gras=True)
+c.texte(6.0, 24.55, 'Vilverin : 1 case\nLa bibliothèque : 1 case\nLe Marais noir : 3 cases', 20)
 
-c.forme(rect(9.1, 10.3, 4.2, 3.2), SOL, 2.2); c.forme(rect(9.22, 10.42, 3.96, 2.96), 'none', 1)
-c.texte(11.2, 11.1, 'Cases d’horloge', 15, gras=True)
-c.texte(11.2, 11.8, 'Vilverin : 1 case\nLa bibliothèque : 1 case\nLe Marais noir : 3 cases', 14)
+# ================= 2. La bibliothèque (x 14 à 29) =================
+T, I = 23, 21
+c.texte(24.2, -.6, 'La bibliothèque sous la ville', 25, italique=True)
+c.salle(rect(14.4, 4.0, 1.9, 1.8)); c.escalier(14.5, 4.1, 1.7, 1.6)
+c.salle(rect(16.2, 2.6, 4.0, 4.6)); c.salle(rect(20.1, .6, 9.2, 8.6))
+c._add(f'<defs><linearGradient id="nh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{ENCRE}" stop-opacity=".7"/><stop offset="1" stop-color="{ENCRE}" stop-opacity="0"/></linearGradient>'
+       f'<linearGradient id="nb" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="{ENCRE}" stop-opacity=".7"/><stop offset="1" stop-color="{ENCRE}" stop-opacity="0"/></linearGradient></defs>')
+for y in (1.0, 2.4, 6.8, 8.2):
+    for x in (20.8, 24.9):
+        c.etagere(x, y, 3.5, .6)
+c._add(f'<rect x="{20.1 * C}" y="{.6 * C}" width="{9.2 * C}" height="{2.6 * C}" fill="url(#nh)"/><rect x="{20.1 * C}" y="{6.6 * C}" width="{9.2 * C}" height="{2.6 * C}" fill="url(#nb)"/>')
+c.forme(rect(19.2, 3.7, .5, 2.4), BOIS, 2.2); c.forme(rect(19.27, 4.65, .36, .5), BLANC, 1.4)
+num(c, 16.75, 3.3, 9); c.nom(18.6, 3.3, 'Comptoir', T); pion(c, 18.6, 4.9, 'G')
+c.texte(23.1, 4.9, 'allée centrale', I, italique=True); c.fleche(21.0, 5.6, 25.0, 5.6)
+c.forme(rect(28.3, 4.2, .8, 1.4), '#c9a06a', 2.6); c.trait([(28.3, 4.9), (29.1, 4.9)], 1.4, amp=0)
+num(c, 27.7, 4.0, 10); c.nom(26.8, 4.9, 'Meuble', T)
+for x, y in ((24.6, 3.7), (24.6, 6.2)):
+    pion(c, x, y, 'M')
+c.texte(15.0, 6.6, 'entrée', I, italique=True)
 
-# ================= 3. le marais =================
-X0, Y0, LW, LH = 12.7, 14.75, 23.0, 12.1
-c.texte(24.2, 14.15, 'Le Marais noir', 19, italique=True)
-c.forme(rect(X0 + .12, Y0 + .14, LW, LH), ENCRE, 0, opacite=.25)
+# ================= 3. Le Marais noir (x 13,4 à 29,8) =================
+T, I = 26, 25
+X0, Y0, LW, LH = 13.4, 11.2, 16.4, 15.8
+c.texte(21.6, 10.5, 'Le Marais noir', 26, italique=True)
 c.forme(rect(X0, Y0, LW, LH), '#dcdcb4', 3)
 c._add(f'<clipPath id="m"><path d="{c._path(rect(X0, Y0, LW, LH))}"/></clipPath><g clip-path="url(#m)">')
 
 
-def flaque(x, y, rx, ry, n=14, fond='#aac3b6'):
-    pts = [(x + rx * c.r.uniform(.84, 1.08) * math.cos(2 * math.pi * i / n), y + ry * c.r.uniform(.84, 1.08) * math.sin(2 * math.pi * i / n)) for i in range(n)]
-    g = Polygon(pts).buffer(.35).buffer(-.35)
-    c.forme(g, fond, 1.8)
-    c.forme(g.buffer(-.18), 'none', 1, opacite=0)
+def tache(x, y, rx, ry, fond, bord=ENCRE, n=24):
+    g = Polygon([(x + rx * c.r.uniform(.93, 1.05) * math.cos(2 * math.pi * i / n), y + ry * c.r.uniform(.93, 1.05) * math.sin(2 * math.pi * i / n)) for i in range(n)]).buffer(.35).buffer(-.35)
+    c.forme(g, fond, 1.8, bord)
     return g
 
 
-etang = flaque(26.2, 17.35, 5.9, 2.15, 26)
-flaque(14.7, 25.6, 1.4, .6); flaque(33.6, 21.6, 1.5, .9); flaque(15.2, 16.1, 1.3, .6); flaque(33.8, 25.9, 1.4, .55); flaque(19.9, 26.1, .8, .35)
-tourbe = Polygon([(26 + 6.1 * c.r.uniform(.93, 1.05) * math.cos(a / 10 * math.pi), 23.5 + 2.75 * c.r.uniform(.93, 1.05) * math.sin(a / 10 * math.pi)) for a in range(20)]).buffer(.4).buffer(-.4)
-c.forme(tourbe, '#b9a876', 1.8, '#6d5a3f')
-for _ in range(120):
-    x, y = c.r.uniform(19.5, 32.5), c.r.uniform(20.6, 26.4)
-    if tourbe.buffer(-.3).contains(Point(x, y)):
-        c.trait([(x, y), (x + .3, y)], 1.1, '#6d5a3f', amp=.02)
+tache(23.8, 14.2, 5.4, 2.5, '#aac3b6')
+tourbe = tache(23.8, 23.0, 5.3, 3.4, '#b9a876', '#6d5a3f')
 
 
 def passerelle(pts, l=.3):
     ln = LineString(pts)
-    c.forme(ln.buffer(l / 2, cap_style='flat'), '#cdb486', 1.6)
-    n = int(ln.length / .24)
+    c.forme(ln.buffer(l / 2, cap_style='flat'), '#cdb486', 1.8)
+    n = int(ln.length / .3)
     for i in range(1, n):
         a, b = ln.interpolate(i / n, normalized=True), ln.interpolate(min(1, i / n + .01), normalized=True)
         t = math.atan2(b.y - a.y, b.x - a.x) + math.pi / 2
-        c.trait([(a.x - l / 2 * math.cos(t), a.y - l / 2 * math.sin(t)), (a.x + l / 2 * math.cos(t), a.y + l / 2 * math.sin(t))], .9, amp=0)
+        c.trait([(a.x - l / 2 * math.cos(t), a.y - l / 2 * math.sin(t)), (a.x + l / 2 * math.cos(t), a.y + l / 2 * math.sin(t))], 1, amp=0)
 
 
-huttes = [(21.7, 16.7), (22.4, 17.9), (23.0, 15.9), (23.9, 17.0), (23.8, 18.3), (24.6, 15.95), (25.4, 16.75), (24.9, 17.9), (26.2, 15.9), (26.9, 16.7), (26.6, 18.4),
-          (27.8, 15.95), (28.3, 17.0), (27.9, 18.3), (29.3, 16.0), (29.7, 17.3), (29.3, 18.4), (30.8, 16.4), (30.9, 17.7), (31.6, 17.0)]
-passerelle([(21.7, 16.7), (22.4, 17.3), (23.9, 17.0), (25.4, 17.15), (26.9, 17.2), (28.3, 17.4), (29.7, 17.3), (31.6, 17.0)])
-passerelle([(23.0, 15.9), (23.3, 17.1)]); passerelle([(24.6, 15.95), (24.7, 17.1)]); passerelle([(26.2, 15.9), (26.3, 17.2)]); passerelle([(27.8, 15.95), (27.7, 17.3)]); passerelle([(29.3, 16.0), (29.1, 17.4)])
-passerelle([(22.4, 17.9), (22.6, 17.3)]); passerelle([(23.8, 18.3), (23.9, 17.0)]); passerelle([(27.9, 18.3), (27.9, 17.4)]); passerelle([(29.3, 18.4), (29.3, 17.4)]); passerelle([(30.9, 17.7), (30.8, 16.4)])
-passerelle([(25.9, 17.2), (25.9, 20.0), (26.1, 22.0), (26.0, 23.9)], .5)
-for x, y in huttes:
-    r = c.r.uniform(.4, .5)
-    c.forme(cercle(x + .07, y + .09, r), ENCRE, 0, opacite=.25); c.forme(cercle(x, y, r), '#d8bf83', 1.9)
+HUTTES = [(19.6, 13.4), (21.4, 12.6), (26.4, 12.6), (28.2, 13.5), (20.4, 15.3), (22.2, 15.6), (25.6, 15.6), (27.4, 15.3)]
+passerelle([(19.6, 14.4), (28.2, 14.4)])
+for x, y in HUTTES:
+    passerelle([(x, y), (x, 14.4)])
+passerelle([(23.8, 14.4), (23.8, 21.8)], .8)
+for x, y in HUTTES:
+    c.forme(cercle(x, y, .55), '#d8bf83', 2)
     for k in range(9):
         a = 2 * math.pi * k / 9
-        c.trait([(x + .1 * math.cos(a), y + .1 * math.sin(a)), (x + r * .92 * math.cos(a), y + r * .92 * math.sin(a))], 1, '#6d5a3f', amp=0)
-for x, y, a in ((23.1, 19.0, 12), (24.7, 19.15, -8), (27.0, 19.1, 6), (28.5, 19.05, -14)):
-    c.forme(affinity.rotate(affinity.scale(cercle(x, y, .5), 1.05, .26), a), '#c9a06a', 1.6); c.trait([(x - .3, y), (x + .3, y)], 1, amp=0)
-# abri
-c.forme(cercle(26.0, 24.6, 1.35), '#a8965f', 1.6, '#6d5a3f')
-c.colline(26.0, 24.6, 1.6, 1.35)
-c.forme(rect(25.15, 23.95, 1.7, 1.45), '#cdbb92', 3); c.forme(rect(25.38, 24.25, 1.24, .92), SOL, 1.8); c.forme(rect(25.72, 23.88, .56, .4), ENCRE, 1)
-for x in (25.45, 25.8, 26.15):
-    c.trait([(x, 24.9), (x + .25, 24.9)], 4, '#8fb6bd', amp=0)
-c.numero(27.95, 24.6, 12); c.numero(20.75, 17.6, 11); c.numero(27.0, 20.5, 13)
-# roseaux
-for _ in range(210):
-    x, y = c.r.uniform(13.0, 19.6), c.r.uniform(17.5, 24.9)
-    if Point(x, y).distance(Point(15.9, 21.15)) < .75 or abs(y - 21.2) < .33 and x < 15.5 or Point(x, y).distance(Point(17.6, 22.9)) < .5:
+        c.trait([(x + .12 * math.cos(a), y + .12 * math.sin(a)), (x + .5 * math.cos(a), y + .5 * math.sin(a))], 1.1, '#6d5a3f', amp=0)
+num(c, 22.7, 13.2, 11, 1.25); c.nom(24.4, 13.2, 'Village', T)
+c.forme(rect(22.8, 21.9, 2.0, 1.7), '#cdbb92', 3); c.forme(rect(23.1, 22.4, 1.4, .95), SOL, 1.8); c.forme(rect(23.45, 21.8, .7, .45), ENCRE, 1)
+num(c, 23.8, 22.9, 12, 1.2); c.nom(23.8, 24.3, 'Abri de pierre', T)
+c.texte(20.7, 22.8, 'tourbe', I, italique=True)
+num(c, 25.0, 18.6, 13, 1.25); c.nom(27.2, 18.6, 'Passerelle', T)
+for _ in range(150):
+    x, y = c.r.uniform(13.7, 17.6), c.r.uniform(14.0, 25.6)
+    if 17.2 < y < 20.9:
         continue
-    c.trait([(x, y), (x + c.r.uniform(-.06, .06), y - .55)], 1.3, '#5f7043', amp=.01)
+    c.trait([(x, y), (x + c.r.uniform(-.06, .06), y - .6)], 1.6, '#5f7043', amp=.01)
     if c.r.random() < .4:
-        c.trait([(x, y - .5), (x, y - .72)], 3.4, '#7a5a33', amp=0)
-c.fleche(13.1, 21.2, 14.9, 21.2); c.numero(15.9, 21.15, 14)
-c.trait([(18.9, 18.0), (18.6, 19.6), (18.95, 21.2), (18.6, 22.9), (18.9, 24.6)], 2.4, ROUGE, '3 6', mj=True)
-c.texte(17.6, 24.95, 'fil enchanté', 14, ROUGE, italique=True, mj=True)
-for x, y in ((25.95, 19.7), (26.05, 21.6), (26.05, 23.2)):
-    c.ennemi(x, y, 'T')
-c.ennemi(26.05, 22.4, 'L')
-for x, y in ((13.6, 15.6), (17.4, 15.9), (18.3, 16.4), (33.2, 15.7), (34.4, 16.3), (34.9, 18.4), (34.2, 19.5), (33.5, 23.9), (34.8, 24.2), (17.0, 26.0), (18.3, 26.2), (32.9, 18.9), (35.0, 22.8), (16.4, 16.7)):
-    c.arbre(x, y, .42)
+        c.trait([(x, y - .55), (x, y - .8)], 3.8, '#7a5a33', amp=0)
+num(c, 15.6, 17.8, 14, 1.25); c.nom(15.6, 18.9, 'Roseaux', T)
+c.fleche(13.6, 19.9, 15.6, 19.9); c.texte(16.7, 19.9, 'entrée', I, italique=True)
+c.trait([(18.3, 13.6), (18.1, 16), (18.4, 18.5), (18.1, 21), (18.3, 25.4)], 3, ROUGE, '4 8', mj=True)
+c.texte(20.3, 17.3, 'fil d’alarme', I, ROUGE, italique=True, mj=True)
+for x, y, t in ((23.8, 17.0, 'T'), (23.8, 18.2, 'T'), (23.8, 19.4, 'L'), (23.8, 20.6, 'T')):
+    pion(c, x, y, t, 1.2)
+c.texte(27.2, 21.6, 'pêcheurs', I, ROUGE, italique=True, mj=True)
+for x, y in ((25.6, 22.3), (26.4, 22.6), (27.2, 22.7), (28.0, 22.5)):
+    pion(c, x, y, 'P', .9)
+for x, y in ((14.3, 12.0), (15.5, 11.9), (16.6, 12.3), (29.0, 17.0), (28.9, 25.9), (27.8, 26.3), (17.0, 26.4), (18.4, 26.3)):
+    c.arbre(x, y, .45)
 c._add('</g>')
 
 LEGENDE = [
-    (1, 'Le rivage du lac Rumare', 'De vieilles colonnes blanches cassées. L’escalier s’ouvre entre deux d’entre elles.', False),
-    (2, 'L’escalier', 'Une trentaine de marches, qui descendent vers le nord jusqu’au poste de garde.', False),
-    (3, 'Le poste de garde', 'La table et le registre au centre, les trois lits contre le mur ouest. Hestor (H) y reçoit le groupe avec ses deux lettres.', False),
-    (4, 'La grille', 'Fermée à clé. Hestor porte la clé à la ceinture.', False),
-    (5, 'La réserve', 'Longue salle, avec des rayonnages et des caisses numérotées des deux côtés. Un puits s’ouvre dans l’angle sud-est.', False),
-    (6, 'La galerie inondée', 'Elle part du lac, à une centaine de pas de l’escalier, et ressort par le puits, derrière la grille. Aucun test, mais Hestor trouvera les traces mouillées.', True),
-    (7, 'L’annexe', 'Des cristaux lumineux aux murs et, entre eux, des niches où dorment les morts gardiens, un par personnage. Ils ne franchissent pas l’arche.', False),
-    (8, 'Le socle', 'La caisse 41, c’est-à-dire le coffret qui contient la bride. Des fils de cuivre le relient aux cristaux. Si on l’arrache, la lumière s’éteint et les morts se lèvent entre le groupe et l’arche.', False),
-    (9, 'Le comptoir', 'Au bas de l’escalier de la bibliothèque. Le greffier fantôme (G) y inscrit les visiteurs.', False),
-    (10, 'Le meuble fermé à clé', 'Au bout de l’allée centrale. Il contient la carte du ciel.', False),
-    (11, 'Le village sur pilotis', 'Une vingtaine de maisons de jonc, reliées par des passerelles. Les pirogues sont amarrées dessous.', False),
-    (12, 'L’abri de pierre', 'À demi enterré dans la tourbe, où l’on s’enfonce jusqu’à la taille. Les six plaques de verre de garde y sont cachées.', False),
-    (13, 'La passerelle', 'Une centaine de pas de planches entre le village et l’abri. Larethil (L) et ses soldats (T) s’y tiennent.', False),
-    (14, 'Les roseaux', 'Le groupe arrive par ici, depuis l’ouest. Un fil enchanté y sert d’alarme (Furtivité DD 14).', False),
+    (1, 'Le rivage', 'De vieilles colonnes blanches au bord du lac. L’escalier s’ouvre entre elles.', False),
+    (2, 'L’escalier', 'Il descend au poste de garde.', False),
+    (3, 'Le poste de garde', 'Hestor (H) reçoit le groupe à sa table, avec ses deux lettres.', False),
+    (4, 'La grille', 'Elle est fermée. Hestor a la clé.', False),
+    (5, 'La réserve', 'Des caisses numérotées partout, et un puits dans un coin.', False),
+    (6, 'La galerie inondée', 'Elle part du lac et ressort par le puits, derrière la grille. On y nage sans test, mais on laisse des traces mouillées.', True),
+    (7, 'L’annexe', 'Des morts gardiens (M) dorment dans les niches, un par personnage. Ils ne passent jamais l’arche.', False),
+    (8, 'Le socle', 'La bride est dans ce coffret. Si on l’arrache à ses fils de cuivre, la lumière s’éteint et les morts se lèvent.', False),
+    (9, 'Le comptoir', 'Le greffier fantôme (G) y inscrit les visiteurs. Il n’est pas dangereux.', False),
+    (10, 'Le meuble', 'La carte du ciel est dedans. Si on force la serrure, des morts (M) sortent des allées.', False),
+    (11, 'Le village', 'Une vingtaine de maisons sur pilotis. Il n’y a plus personne dedans.', False),
+    (12, 'L’abri de pierre', 'Les plaques de verre sont là, sous la boue. Les pêcheurs (P) le vident à la chaîne.', False),
+    (13, 'La passerelle', 'Cent pas de planches. Larethil (L) et ses soldats (T) s’y tiennent, avec deux plaques déjà sorties.', False),
+    (14, 'Les roseaux', 'Le groupe arrive ici. Un fil enchanté donne l’alarme, Furtivité DD 14 pour l’éviter.', False),
 ]
-SIGNES = ('L’encadré rappelle combien de cases d’horloge coûte chaque voyage. H : Hestor, le gardien du dépôt. G : le greffier fantôme, qui n’est pas dangereux. M : les morts gardiens de la bibliothèque, qui sortent des allées seulement si l’on casse la serrure. '
-          'L : la justicière Larethil, l’officière du Thalmor. T : soldats du Thalmor, trois, ou cinq s’ils sont prévenus. Traits couleur de cuivre : les fils entre le coffret et les cristaux. '
-          'La galerie inondée est dessinée plus courte qu’en réalité. Pour le chantier et le vaisseau, prenez les plans des scénarios 10 et 12.')
+SIGNES = 'Larethil a trois soldats, ou cinq si Vaelor a envoyé du renfort. La galerie est dessinée plus courte qu’en vrai. Pour le bastion et sa cale, prenez le plan du scénario 10.'
+CIRCULER = 'Le groupe part du bastion et y revient après chaque voyage. Il choisit l’ordre. La pièce à rapporter est toujours au bout du chemin.'
+SCHEMA = schema(
+    {'bastion': (1, 0, 'Le bastion\n(départ)'),
+     'poste': (0, 1.2, 'Vilverin\nposte de garde'), 'reserve': (0, 2.2, 'Réserve'), 'annexe': (0, 3.2, 'Annexe\n(la bride)'),
+     'comptoir': (1, 1.2, 'Bibliothèque\ncomptoir'), 'meuble': (1, 3.2, 'Meuble\n(la carte)'),
+     'roseaux': (2, 1.2, 'Marais noir\nroseaux'), 'pass': (2, 2.2, 'Passerelle'), 'abri': (2, 3.2, 'Abri\n(le verre)')},
+    [('bastion', 'poste', '1 case'), ('bastion', 'comptoir', '1 case'), ('bastion', 'roseaux', '3 cases'), ('poste', 'reserve', 'grille'), ('reserve', 'annexe', 'arche'),
+     ('comptoir', 'meuble', 'allée centrale'), ('roseaux', 'pass', ''), ('pass', 'abri', '')])
+VUES = [
+    ('Le dépôt de Vilverin', 'On arrive par le lac, en bas, et on remonte vers le nord jusqu’à la bride.', (0, -1.3, 12, 21.9), [1, 2, 3, 4, 5, 6, 7, 8]),
+    ('La bibliothèque sous la ville', 'On descend par la gauche. La carte est tout au bout de l’allée.', (13.8, -1.3, 29.9, 9.9), [9, 10]),
+    ('Le Marais noir', 'Le groupe est caché à gauche, dans les roseaux. Le verre est au sud.', (13.4, 11.2, 29.8, 27.0), [11, 12, 13, 14]),
+]

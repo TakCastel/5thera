@@ -16,7 +16,7 @@ const MORTELS: readonly Adversaire[] = [
     garde: 12,
     attaque: 13,
     degats: '1d8',
-    note: 'Vise celui qui porte l’objet important.'
+    note: 'Vise le porteur de l’objet important.'
   },
   {
     nom: 'Mage de bataille',
@@ -24,7 +24,7 @@ const MORTELS: readonly Adversaire[] = [
     garde: 13,
     attaque: 14,
     degats: '1d10',
-    note: 'Reste à distance et couvre les siens avec de la fumée.'
+    note: 'Reste loin et cache ses alliés dans la fumée.'
   },
   { nom: 'Officier', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: '2 attaques par tour.' }
 ]
@@ -42,14 +42,14 @@ const MACHINES: readonly Adversaire[] = [
 ]
 
 const SURNATURELS: readonly Adversaire[] = [
-  { nom: 'Mort gardien', sante: 14, garde: 12, attaque: 14, degats: '1d8', note: 'Craint la Guérison, qui lui inflige +1d6 dégâts.' },
+  { nom: 'Mort gardien', sante: 14, garde: 12, attaque: 14, degats: '1d8', note: 'Craint la Guérison, +1d6 dégâts.' },
   {
     nom: 'Nuée de diablotins',
     sante: 8,
     garde: 12,
     attaque: 12,
     degats: '1d4',
-    note: 'Ronge une protection au lieu d’attaquer, si on la laisse faire.'
+    note: 'Si on la laisse faire, ronge une protection au lieu d’attaquer.'
   },
   { nom: 'Drémora kynreeve', sante: 40, garde: 15, attaque: 16, degats: '1d10', note: '2 attaques par tour, armure 1.' }
 ]
@@ -66,17 +66,16 @@ export default function Page() {
 
       <BookSection title="Lire un profil">
         <p>
-          Un adversaire tient en quelques chiffres. Sa Garde est le total qu’un joueur doit atteindre pour le toucher, et son
-          Attaque celui qu’un joueur doit atteindre pour éviter ses coups. Vous n’avez donc jamais à lancer le dé, sauf pour les
-          dégâts, et vous pouvez garder toute votre attention pour la scène.
+          Un adversaire tient en quelques chiffres. Pour le toucher, un joueur doit atteindre sa Garde. Pour éviter ses coups, il doit atteindre son Attaque. Les joueurs lancent le dé dans les deux cas, et vous ne lancez que les dégâts.
         </p>
         <p>
-          Certains ont une armure. Retirez alors ce chiffre de chaque coup qu’ils reçoivent, en laissant toujours passer au
-          moins 1 dégât. Ceux qui ont deux attaques peuvent viser deux personnages différents, ou frapper deux fois le même.
+          Un bandit a 11 en Garde et 11 en Attaque. Vous dites : « Il te saute dessus, fais 11 ou plus pour l’éviter. » Le joueur rate, vous lancez 1d6, il perd autant de Santé.
         </p>
         <p>
-          En dehors des combats, le DD vaut 10 + la compétence du PNJ. Si sa fiche ne dit rien, comptez +1 pour un garde, +2
-          pour un vétéran, +3 pour un mage de bataille et +4 pour un officier, ce qui donne des DD de 11 à 14.
+          Certains ont une armure. Retirez ce chiffre à chaque coup reçu, en laissant toujours passer au moins 1 dégât. Une épée qui fait 5 à un centurion (armure 2) lui enlève 3. Avec deux attaques par tour, un adversaire peut frapper deux personnages ou deux fois le même.
+        </p>
+        <p>
+          Hors combat, pour lui mentir ou passer dans son dos, le DD est 10 + sa compétence. Si sa fiche ne dit rien, comptez +1 pour un garde, +2 pour un vétéran, +3 pour un mage de bataille et +4 pour un officier. Baratiner un garde demande donc 11.
         </p>
       </BookSection>
 
@@ -84,25 +83,34 @@ export default function Page() {
       <BookSection>
         <BookHeading>Garde ou bandit</BookHeading>
         <p>
-          C’est quelqu’un d’ordinaire qui fait un travail dangereux pour un peu d’argent. Il n’a aucune envie d’y laisser la
-          vie. Avant de frapper, il crie pour se donner du courage et pour que ses collègues arrivent. Dès qu’il a perdu la
-          moitié de sa Santé, il s’en va, à moins que quelqu’un ne lui barre la route. S’il est capturé, il parlera volontiers
-          en échange de la vie sauve.
+          Un type ordinaire, un travail dangereux et une paie de misère. Il n’a aucune envie de mourir ici. Il crie avant de frapper, pour se donner du courage et pour appeler ses collègues.
+        </p>
+        <p>
+          À la moitié de sa Santé, il s’enfuit. Si on lui barre la route, il se rend. Promettez-lui la vie sauve et il racontera tout ce qu’il sait.
         </p>
         <BookHeading>Vétéran, soldat du Thalmor, archer</BookHeading>
         <p>
-          Lui a déjà connu la guerre. Il garde son calme. Il repère le personnage qui compte le plus dans la scène, par exemple celui qui porte l’objet que tout le monde cherche ou celui qui soutient un blessé, et il concentre ses coups sur lui. Les soldats du Thalmor, le parti qui dirige les Hauts-Elfes, travaillent par deux. Le premier occupe la cible pendant que le second la contourne, et vous pouvez le décrire à voix haute pour que les joueurs aient une chance de réagir. Si leur chef ordonne le repli, ils se retirent en bon ordre et reviendront plus nombreux.
+          Il a fait la guerre et il garde son calme. Il cherche des yeux le personnage le plus important, celui de l’objet volé ou celui du blessé à soutenir, et il concentre ses coups sur lui.
+        </p>
+        <p>
+          Les soldats du Thalmor, le parti qui dirige les Hauts-Elfes, travaillent par deux. Le premier occupe la cible, le second la contourne. Décrivez-le à voix haute pour laisser aux joueurs une chance de réagir. Si leur chef ordonne le repli, ils reculent en bon ordre et reviennent plus nombreux.
         </p>
         <BookHeading>Mage de bataille</BookHeading>
         <p>
-          Il commence rarement par attaquer. Il lance d’abord une lumière dans les yeux des archers, il met de la fumée sur le
-          passage ou il dresse un mur de givre entre le guerrier et sa cible. Ensuite seulement, il frappe de loin. Si quelqu’un
-          parvient à son contact, il perd son sang-froid et consacre son tour à se dégager. Laissez cette satisfaction au joueur
-          qui a traversé toute la salle pour l’atteindre.
+          Il attaque rarement tout de suite. Il éblouit les archers, remplit le passage de fumée ou dresse un mur de givre devant le guerrier. Puis il frappe de loin.
+        </p>
+        <p>
+          Si quelqu’un arrive au contact, il panique et passe son tour à se dégager. Le joueur a traversé toute la salle pour ça, laissez-le en profiter.
         </p>
         <BookHeading>Officier</BookHeading>
         <p>
-          Un officier est venu chercher quelque chose, et il s’en ira dès qu’il l’aura obtenu. Tant qu’il est debout, ses gardes ne s’enfuient pas. Pour le reste, tout dépend de la personne. <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>, le capitaine mercenaire du scénario 7, essaie toujours de négocier avant de dégainer. Il se retire quand il a perdu la moitié de sa Santé, car il doit rester en vie pour payer ses hommes. <Pnj slug="justiciar-larethil">Larethil</Pnj>, la justicière du Thalmor qui poursuit le groupe dès le scénario 1, sacrifie au contraire tous ses soldats si la mission l’exige, sans élever la voix.
+          Il est venu chercher quelque chose et s’en ira dès qu’il l’aura. Tant qu’il est debout, ses gardes ne s’enfuient pas. Le reste dépend de son caractère.
+        </p>
+        <p>
+          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>, le capitaine mercenaire du scénario 7, essaie toujours de négocier avant de dégainer. À la moitié de sa Santé, il se retire. Un mort ne paie pas ses hommes.
+        </p>
+        <p>
+          <Pnj slug="justiciar-larethil">Larethil</Pnj> est la justicière du Thalmor qui poursuit le groupe dès le scénario 1. Si la mission l’exige, elle sacrifie tous ses soldats sans élever la voix.
         </p>
       </BookSection>
 
@@ -110,16 +118,20 @@ export default function Page() {
       <BookSection>
         <BookHeading>Araignée ou sphère</BookHeading>
         <p>
-          Les Dwemers, un peuple d’ingénieurs disparu, ont laissé dans leurs ruines des gardiens mécaniques qui font la même ronde depuis des milliers d’années. Ces machines réagissent au bruit, à la chaleur et aux dalles que l’on déplace. Un groupe patient peut les regarder passer une fois, repérer le trajet et se faufiler derrière elles. Une fois lancées, elles ne se rendent pas, mais elles ne poursuivent personne en dehors de leur salle. Il suffit donc parfois de franchir la porte.
+          Les Dwemers étaient un peuple d’ingénieurs. Ils ont disparu, et leurs gardiens mécaniques font toujours la même ronde dans les ruines depuis des milliers d’années. Le bruit, la chaleur ou une dalle qui bouge les réveillent.
+        </p>
+        <p>
+          Un groupe patient peut les regarder passer une fois, repérer le trajet et se faufiler derrière. Une fois lancées, ces machines ne se rendent jamais. Mais elles ne quittent pas leur salle, et il suffit parfois de passer la porte en courant.
         </p>
         <BookHeading>Centurion</BookHeading>
         <p>
-          C’est un géant de métal animé par la vapeur, le plus dangereux des gardiens dwemers. Prenez le temps de l’annoncer. On entend d’abord la vapeur, puis on voit les plaques se déplier dans l’ombre, et il lui faut plusieurs secondes pour lever le bras. Il frappe le personnage le plus proche ou celui qui fait le plus de bruit. Un groupe qui reste au milieu de la salle à échanger des coups peut tout à fait perdre, et il faut que les joueurs le comprennent avant de commencer.
+          Un géant de métal qui marche à la vapeur, le plus dangereux des gardiens dwemers. Faites-le attendre. On entend d’abord un sifflement, puis des plaques se déplient dans l’ombre, et il met plusieurs secondes à lever le bras. Il frappe le personnage le plus proche ou le plus bruyant.
         </p>
         <p>
-          Donnez-leur aussi de quoi s’en sortir. Placez toujours un conduit accessible, que l’on trouve avec Perception DD 12 et
-          que l’on coupe avec Crochetage ou avec un coup bien placé contre une Garde de 13. Le centurion perd alors un tour.
-          Prévoyez également une porte trop basse pour lui, au cas où ils préféreraient courir.
+          Un groupe planté au milieu de la salle à échanger des coups peut perdre. Les joueurs doivent le comprendre avant de commencer.
+        </p>
+        <p>
+          Donnez-leur aussi de quoi s’en sortir. Placez toujours un conduit de vapeur accessible. On le repère avec Perception DD 12, puis on le coupe avec Crochetage ou d’un coup contre une Garde de 13. Le centurion perd alors un tour. Prévoyez aussi une porte trop basse pour lui, s’ils préfèrent courir.
         </p>
       </BookSection>
 
@@ -127,33 +139,43 @@ export default function Page() {
       <BookSection>
         <BookHeading>Mort gardien</BookHeading>
         <p>
-          C’est un mort qui avait promis, de son vivant, de garder une salle ou une porte, et qui continue. On peut parfois se faire reconnaître de lui en prononçant un nom, en donnant un ordre dans la bonne langue ou en déposant une offrande. Un personnage qui possède le Savoir approprié peut ainsi faire passer tout le groupe sans combattre, avec un test DD 13.
+          De son vivant, il avait promis de garder une porte ou une salle. Personne ne lui a dit d’arrêter.
+        </p>
+        <p>
+          On peut parfois se faire reconnaître de lui, avec un nom, un ordre dans la bonne langue ou une offrande. Un personnage qui a le bon Savoir fait passer tout le groupe sans combattre avec un test DD 13. Il murmure le nom du vieux roi, et le mort s’écarte.
         </p>
         <BookHeading>Nuée de diablotins</BookHeading>
         <p>
-          Les diablotins sont de petits démons ailés. Une nuée en compte une dizaine, que l’on traite comme un seul adversaire. Ils font peu de mal, mais ils s’attaquent d’abord à ce qui protège le groupe, comme la coque d’un navire, un cercle magique ou la concentration d’un mage. Prévenez les joueurs de ce que la nuée est en train de ronger. S’ils ne s’en occupent pas, la protection finira par céder.
+          Une dizaine de petits démons ailés, à jouer comme un seul adversaire. Ils font peu de mal. Ils s’en prennent d’abord à ce qui protège le groupe, comme la coque d’un navire, un cercle magique ou la concentration d’un mage.
+        </p>
+        <p>
+          Dites aux joueurs ce que la nuée est en train de ronger. « Ça gratte sous la coque, et une planche vient de craquer. » S’ils ne font rien, la protection finira par céder.
         </p>
         <BookHeading>Drémora kynreeve</BookHeading>
         <p>
-          Les Drémoras sont des guerriers d’Oblivion, le monde des Daedra, et le kynreeve est l’un de leurs officiers. Il est fier de son rang et il se présente avant de combattre. Si quelqu’un le provoque en duel, il accepte, et il ne s’occupe plus des autres tant que ce duel dure. Il respecte aussi à la lettre toute parole donnée, et des joueurs malins peuvent donc lui faire promettre quelque chose d’utile. Il méprise ceux qui lui tirent dessus de loin et les garde pour la fin.
+          Les Drémoras sont des guerriers d’Oblivion, le monde des Daedra, et le kynreeve est l’un de leurs officiers. Il est fier de son rang et se présente avant de combattre. Provoqué en duel, il accepte et oublie tous les autres jusqu’à la fin du duel.
+        </p>
+        <p>
+          Il respecte sa parole à la lettre, et des joueurs malins lui feront promettre quelque chose d’utile. Il méprise les gens qui lui tirent dessus de loin. Il les garde pour la fin.
         </p>
       </BookSection>
 
       <Adversaires titre="L’archimage" liste={VAELION} />
       <BookSection>
         <p>
-          <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> est le grand adversaire de la campagne. Il n’apparaît en personne qu’au scénario 14, <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">La Lumière du Pylône</Link>, quand les personnages essaient de mettre en marche la machine qui peut arrêter son colosse. Il est convaincu d’avoir raison et il explique volontiers ce qu’il fait à ceux qui veulent l’écouter. Les provocations ne l’atteignent pas.
+          <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> est le grand ennemi de la campagne. On ne le rencontre en personne qu’au scénario 14, <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">La Lumière du Pylône</Link>. Les personnages essaient alors de mettre en marche la machine qui peut arrêter son colosse.
         </p>
         <p>
-          Il frappe en priorité ceux qui travaillent sur le Pylône. De dangereux rayons de lumière traversent la salle, et il se place derrière eux pour qu’on ait du mal à l’approcher. Si deux personnages sont occupés par la machine, il n’en reste que deux pour se battre. Donnez alors au groupe un ou deux alliés pour les aider.
+          Il est sûr d’avoir raison et il explique volontiers ses projets à qui veut l’écouter. Les insultes glissent sur lui.
+        </p>
+        <p>
+          Il frappe d’abord les personnages qui travaillent sur le Pylône. Des rayons de lumière dangereux traversent la salle, et il reste derrière pour qu’on ait du mal à l’approcher. Dans un groupe de quatre, si deux s’occupent de la machine, il n’en reste que deux pour se battre. Donnez-leur un ou deux alliés.
         </p>
       </BookSection>
 
       <BookSection title="Doser une rencontre">
         <p>
-          Pour établir ce tableau, nous avons simulé des combats avec quatre personnages au niveau attendu pour l’acte, sans
-          soins et sans décor. À votre table, un groupe qui prépare le terrain s’en sortira nettement mieux. Prenez donc ces
-          chiffres comme une indication du danger.
+          Nous avons simulé ces combats avec quatre personnages (les PJ du tableau) au niveau attendu pour l’acte, sans soins et sans décor. À votre table, un groupe qui prépare le terrain s’en sortira nettement mieux. Lisez ces chiffres comme une idée du danger.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -212,34 +234,34 @@ export default function Page() {
           </table>
         </div>
         <p>
-          Vous remarquerez que le nombre d’adversaires compte plus que leur force. Il suffit d’ajouter un vétéran à un combat
-          difficile pour que l’issue se joue à pile ou face. Si vous n’avez que trois joueurs, retirez un adversaire ou
-          confiez-leur un allié. À cinq, ajoutez un garde ou un vétéran. Quand l’adversaire est seul, donnez-lui plutôt environ
-          un quart de Santé en plus par joueur au-delà du quatrième.
+          Le nombre d’adversaires compte plus que leur force. Regardez l’officier, le mage et l’archer : le groupe gagne presque neuf fois sur dix. Ajoutez un seul vétéran, et il ne gagne plus que six fois sur dix.
         </p>
         <p>
-          Tenez compte aussi de la fatigue. Deux combats faciles, sans une nuit de repos entre les deux, valent un combat
-          difficile.
+          Avec trois joueurs, retirez un adversaire ou donnez-leur un allié. Avec cinq, ajoutez un garde ou un vétéran. Si l’adversaire est seul, augmentez plutôt sa Santé d’environ un quart pour chaque joueur après le quatrième. À cinq contre un centurion, il passe de 36 à 45.
         </p>
         <p>
-          Enfin, certaines rencontres sont faites pour être fuies, comme Larethil et son escouade au premier scénario. Les joueurs doivent le comprendre avant le premier coup, et ils doivent voir au moins une sortie. Dites-le franchement s’il le faut. Un groupe qui meurt parce qu’il n’avait pas compris la situation vous en voudra, et il aura raison.
+          Pensez à la fatigue. Deux combats faciles sans une nuit de repos entre les deux valent un combat difficile.
+        </p>
+        <p>
+          Enfin, certaines rencontres sont faites pour être fuies, comme Larethil et son escouade au premier scénario. Montrez le danger avant le premier coup, et montrez au moins une sortie. Dites-le franchement s’il le faut : « Si vous restez, vous allez mourir. » Un groupe tué sans avoir compris vous en voudra, et il aura raison.
         </p>
       </BookSection>
 
       <RuleBox label="Conseil" title="Trois questions avant chaque combat">
         <p>
-          Avant de sortir les dés, demandez-vous ce que veulent les adversaires, en dehors de tuer les personnages. Demandez-vous
-          ensuite à quel moment ils s’arrêteront. Cherchez enfin ce qui, dans la salle, pourrait servir aux deux camps. Une fois
-          que vous avez ces trois réponses, les quatre chiffres du profil vous suffiront pour mener la scène.
+          Que veulent les adversaires, à part tuer les personnages ? Quand vont-ils s’arrêter ? Qu’est-ce qui peut servir aux deux camps dans la salle ?
+        </p>
+        <p>
+          Trois bandits veulent la mule et son chargement. Ils partiront si leur chef tombe. Il y a un pont de corde derrière eux. Avec ça et les chiffres du profil, votre scène est prête.
         </p>
       </RuleBox>
 
       <BookSection title="Habiller un profil">
         <p>
-          Dix profils suffisent pour toute la campagne, parce que l’on peut les habiller de bien des façons. Pour un loup, prenez
-          le garde et décrivez des crocs. Pour un troll, prenez l’officier et donnez-lui peur du feu. Pour le spectre d’une
-          bibliothèque, partez du mort gardien et faites-le parler à voix basse. Si vous touchez aux chiffres, n’en changez
-          qu’un à la fois, de 1 ou 2 points.
+          Dix profils suffisent pour toute la campagne, il faut juste les déguiser. Pour un loup, prenez le garde et décrivez des crocs. Pour un troll, prenez l’officier et donnez-lui peur du feu. Pour le spectre d’une bibliothèque, prenez le mort gardien et faites-le parler tout bas.
+        </p>
+        <p>
+          Si vous touchez aux chiffres, n’en changez qu’un à la fois, de 1 ou 2 points.
         </p>
       </BookSection>
     </BookPage>

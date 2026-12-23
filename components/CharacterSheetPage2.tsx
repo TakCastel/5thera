@@ -19,11 +19,11 @@ export function CharacterSheetPage2({ character: pc }: { character: PlayerCharac
       <div className="character-sheet-page">
         <header className="character-sheet-header">
           <h2>{pc.name.trim() || 'Sans nom'}</h2>
-          <p>Possessions, sorts et histoire</p>
+          <p>Affaires, sorts et histoire</p>
         </header>
 
         <section>
-          <SheetTitle>Confisqué à votre arrivée en prison</SheetTitle>
+          <SheetTitle>Ce qu’on vous a pris en prison</SheetTitle>
           <SheetLine
             label="Arme"
             value={confiscated.weapon.trim() ? `${confiscated.weapon.trim()} (${weapon?.damage})` : ''}
@@ -61,7 +61,7 @@ export function CharacterSheetPage2({ character: pc }: { character: PlayerCharac
           </div>
           <p className="character-sheet-note">
             Mineur : 1 Magie, DD 10, 1d6. Majeur : 3 Magie, DD 15, 2d6 ou 1d6 en zone. Grand, avec une école à 6 : 6
-            Magie, DD 18, 4d6. Un sort qui attaque vise la Garde. La Magie est dépensée même en cas d’échec.
+            Magie, DD 18, 4d6. Pour attaquer avec un sort, visez la Garde. Même raté, un sort coûte sa Magie.
           </p>
         </section>
 

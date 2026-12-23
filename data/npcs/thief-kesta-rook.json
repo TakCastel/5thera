@@ -11,42 +11,41 @@
     "act": "II",
     "location": "Auberge de la Lanterne sourde (travail B)"
   },
-  "summary": "Kesta a vingt-deux ans, et son père lui a laissé une dette qu’elle rembourse depuis sa mort. Un jour, des Hauts-Elfes du Thalmor lui ont annoncé qu’ils avaient racheté cette dette, et qu’elle la paierait désormais en travaillant pour eux. Depuis, elle fouille les voyageurs de l’auberge de la Lanterne sourde à la recherche de papiers scellés, et elle prend aussi les bourses pour que cela ressemble à du vol ordinaire. C’est elle que le groupe recherche au scénario 5, quand l’aubergiste Bren lui demande de trouver son voleur. Elle a compris que ces gens la tueront quand elle ne leur servira plus, parce qu’elle en sait trop, et elle voudrait s’enfuir avant.",
-  "appearance": "C’est une Bretonne menue, aux épaules étroites, qui garde sa capuche même à table. Elle porte des vêtements sombres trop légers pour la saison, fermés au col par une broche de verre terni. Elle a le visage pâle, des ongles cassés, et elle ne tient pas en place. Tant qu’elle porte la broche, on n’arrive plus à la décrire une fois qu’elle est partie.",
-  "voix": "Elle commence par être agressive, puis elle parle trop vite et trop bas. « Je sais rien, moi. Demandez à quelqu’un d’autre. » Ensuite, si on ne la bouscule pas, elle raconte presque tout, et elle a l’air soulagée.",
+  "summary": "Kesta a vingt-deux ans et rembourse la dette de son père depuis qu’il est mort. Un jour, des Hauts-Elfes du Thalmor lui ont annoncé qu’ils avaient racheté cette dette, et qu’elle la paierait en travaillant pour eux. Elle fouille donc les voyageurs de la Lanterne sourde à la recherche de papiers scellés. Elle prend aussi les bourses, pour faire croire à du vol ordinaire. Au scénario 5, l’aubergiste Bren demande au groupe de trouver son voleur.",
+  "appearance": "Une Bretonne menue et pâle, aux ongles cassés, qui garde sa capuche même à table. Ses vêtements sont trop légers pour la saison et elle ne tient pas en place. Une broche de verre terni ferme son col. Tant qu’elle la porte, personne ne se rappelle son visage.",
+  "voix": "D’abord elle mord, puis elle parle trop vite et trop bas. « Je sais rien, moi. Demandez à quelqu’un d’autre. » Si on ne la bouscule pas, elle raconte presque tout, et elle a l’air soulagée.",
   "personality": [
     "Maligne",
     "Terrifiée",
     "Sur la défensive"
   ],
   "goals": [
-    "Elle veut rester en vie.",
-    "Elle veut finir de payer sa dette, même si elle ne croit plus vraiment qu’on la laissera faire.",
-    "Elle économise pour quitter la ville avant qu’on n’ait plus besoin d’elle."
+    "Finir de payer la dette, même si elle n’y croit plus vraiment.",
+    "Quitter la ville à temps. Elle en sait trop, et ces gens la tueront quand elle ne leur servira plus."
   ],
   "secrets": [
-    "Elle doit signaler à l’inquisiteur Syllandil les papiers scellés, ainsi que toute personne qui parle des Dwemers ou d’Ammar al-Rihad, l’homme qui a volé le dossier du Thalmor. Il espère ainsi retrouver ce dossier, ou la copie que quelqu’un en a faite.",
-    "Sa broche d’Illusion brouille le souvenir de son visage. Syllandil la lui a donnée pour ce travail. Elle est censée la rendre un jour, et elle compte bien la garder.",
-    "Elle a volé à Syllandil une page de catalogue sur la tablette du « vaisseau éthernautique », un navire dwemer fait pour voyager entre les mondes. Elle compte s’en servir pour le faire chanter s’il la menace. Cette page indique aussi comment trouver la ruine de l’Airain creux."
+    "Elle signale à l’inquisiteur Syllandil les papiers scellés, et toute personne qui parle des Dwemers ou d’Ammar al-Rihad, l’homme qui a volé le dossier du Thalmor. Syllandil veut retrouver ce dossier ou sa copie.",
+    "Syllandil lui a prêté la broche d’Illusion pour ce travail. Elle compte bien la garder.",
+    "Elle lui a volé une page de catalogue sur la tablette du « vaisseau éthernautique », un navire dwemer fait pour voyager entre les mondes. S’il la menace, elle le fera chanter avec. La page indique aussi comment trouver la ruine de l’Airain creux."
   ],
   "useInPlay": [
-    "Elle est au centre de l’enquête à l’auberge. L’Attention est le compteur qui mesure ce que le Thalmor sait du groupe. Elle monte de 2 si l’on livre Kesta à la garde et de 1 si on la cache. Elle baisse de 2 si on la convainc de tromper Syllandil.",
-    "Il faut un test d’Athlétisme DD 14 pour la rattraper sur les toits, et un test de Discours DD 13 pour la convaincre de changer de camp."
+    "Toute l’enquête à l’auberge mène à elle. Son sort change l’Attention, la jauge de ce que le Thalmor sait du groupe : +2 si on la livre à la garde, +1 si on la cache, -2 si on la convainc de tromper Syllandil.",
+    "Athlétisme DD 14 pour la rattraper sur les toits. Discours DD 13 pour la faire changer de camp."
   ],
   "hooks": [
-    "La page de catalogue volée à Syllandil est cachée dans la soupente où elle dort, derrière la porte de service.",
-    "Si les personnages l’ont cachée, elle paie sa dette dès la dernière nuit du scénario 5. Grâce à sa broche, elle entre chez Syllandil et lui vole la description du groupe. L’Attention baisse alors de 1."
+    "La page volée à Syllandil est cachée dans la soupente où elle dort, derrière la porte de service.",
+    "Si le groupe l’a cachée, elle paie sa dette dès la dernière nuit du scénario 5. Elle entre chez Syllandil avec sa broche et lui vole la description des personnages. L’Attention baisse de 1."
   ],
   "connections": [
     {
       "slug": "innkeeper-bren-kastor",
       "relation": "vole ses clients",
-      "note": "Elle vole les clients de cet aubergiste et elle s’en veut, parce qu’il lui offre la soupe tous les soirs."
+      "note": "Elle vole ses clients. Il lui offre la soupe tous les soirs, et elle s’en veut."
     },
     {
       "slug": "inquisitor-syllandil",
       "relation": "à sa merci",
-      "note": "C’est lui qui a racheté la dette de son père. Il lui parle toujours gentiment, mais elle sait qu’il la ferait tuer sans hésiter."
+      "note": "Il lui parle toujours gentiment. Elle sait qu’il la ferait tuer sans hésiter."
     }
   ],
   "stats": {

@@ -11,41 +11,41 @@
     "act": "III",
     "location": "Port d’Anvil, sur la Côte d’Or"
   },
-  "summary": "Olvar commande le port d’Anvil, sur la côte ouest de l’Empire. C’est un ancien simple soldat devenu officier, solide et estimé, qui connaît ses hommes par leur nom et leurs familles aussi, puisque beaucoup habitent le quartier. Il réclame des renforts depuis le printemps et n’a rien reçu. On vient en plus de lui ordonner de protéger un entrepôt avant tout le reste, sans lui dire pourquoi, et il en est furieux. Le groupe le rencontre au scénario 9, quand il vient chercher la pierre enfermée dans cet entrepôt. Trois jours plus tard, la flotte des Hauts-Elfes attaque, et Olvar ne pense plus qu’à tenir assez longtemps pour que les familles se mettent à l’abri derrière les remparts.",
-  "appearance": "Olvar a la cinquantaine, il est épais et un peu voûté. Sa cuirasse est piquée de rouille à cause de l’air marin et il a jeté un manteau de pêcheur par-dessus. Il a la barbe grise, le teint rouge et les yeux gonflés de quelqu’un qui dort trois heures par nuit.",
-  "voix": "Il parle fort, par phrases simples, et tutoie ses soldats. Il oublie parfois qu’il s’adresse à des civils. « Qui a mangé ? Personne ? Alors on mange, et après je vous explique. »",
+  "summary": "Olvar commande le port d’Anvil. Il a commencé simple soldat et connaît ses hommes par leur nom, leurs familles aussi. Depuis le printemps, il réclame des renforts. On lui a répondu de protéger d’abord un entrepôt, sans dire pourquoi, et il est furieux. Le groupe le rencontre au scénario 9, trois jours avant l’attaque des Hauts-Elfes.",
+  "appearance": "La cinquantaine, épais, un peu voûté, la barbe grise. Sa cuirasse rouille à l’air marin sous un manteau de pêcheur. Il a les yeux gonflés d’un homme qui dort trois heures par nuit.",
+  "voix": "Il parle fort, tutoie ses soldats et oublie parfois qu’il s’adresse à des civils. « Qui a mangé ? Personne ? Alors on mange, et après je vous explique. »",
   "personality": [
     "Direct",
     "Sans illusions",
     "Protecteur à sa manière"
   ],
   "goals": [
-    "Il veut tenir le port assez longtemps pour évacuer les familles.",
-    "Il cherche à empêcher son escouade de se débander, car la plupart de ses hommes n’ont jamais vu une bataille.",
-    "Il aimerait enfin savoir ce que contient l’entrepôt numéro 7. C’est la grosse pierre d’éthérium que les personnages sont venus chercher pour faire voler leur vaisseau."
+    "Il veut tenir le port le temps de mettre les familles à l’abri derrière les remparts.",
+    "Il veut garder son escouade en ordre. La plupart de ses hommes n’ont jamais vu une bataille.",
+    "Il aimerait savoir ce que contient l’entrepôt numéro 7. C’est la grosse pierre d’éthérium que cherche le groupe pour son vaisseau."
   ],
   "secrets": [
-    "Ses ordres écrits, envoyés par la légate Serena, lui demandent de sauver l’entrepôt avant de sauver les habitants. Elle n’a pas osé lui écrire pourquoi. Il garde ce papier sur lui, pour pouvoir le montrer si on lui reproche un jour ce qu’il a fait.",
-    "Pendant la bataille, il remarque que certains soldats ennemis traversent le port sans s’occuper des combats. Il ne sait pas encore qu’ils viennent voler la pierre de l’entrepôt."
+    "Ses ordres écrits, signés de la légate Serena, lui demandent de sauver l’entrepôt avant les habitants. Elle n’a pas osé lui dire pourquoi. Il garde ce papier sur lui, au cas où on lui reprocherait un jour ce qu’il a fait.",
+    "Pendant la bataille, il voit des soldats ennemis traverser le port sans s’occuper des combats. Il ne sait pas encore qu’ils viennent voler la pierre."
   ],
   "useInPlay": [
-    "Au scénario 9, il propose aux personnages de défendre la porte du port ou d’aller saboter les balistes ennemies sur la digue, et il les laisse vraiment choisir.",
-    "Si la porte du port tombe, il meurt en couvrant la retraite de ses hommes, après avoir fait partir les derniers habitants. S’il survit, il devient l’ami du groupe dans la Légion et ne lui refusera pas grand-chose."
+    "Au scénario 9, il propose aux personnages de défendre la porte du port ou d’aller saboter les balistes ennemies sur la digue. Il les laisse vraiment choisir.",
+    "Si la porte tombe, il fait partir les derniers habitants et meurt en couvrant la retraite de ses hommes. S’il survit, le groupe a un ami dans la Légion, et il ne lui refusera pas grand-chose."
   ],
   "hooks": [
-    "La veille de l’attaque, il demande au groupe ce qu’il pense de ses défenses. Si on lui donne un bon conseil, il le suit, et son escouade commence la bataille avec 1 point de Moral de plus. Le Moral mesure combien de temps ses hommes tiennent avant de s’enfuir.",
-    "S’il est encore en vie après la bataille, il signe un ordre de mission pour le groupe. Au scénario 11, ce papier donne +2 pour convaincre Hestor Valens, le gardien du dépôt de Vilverin."
+    "La veille de l’attaque, il demande au groupe ce qu’il pense de ses défenses. Il suit un bon conseil, et son escouade commence la bataille avec 1 point de Moral de plus. Le Moral mesure combien de temps ses hommes tiennent avant de s’enfuir.",
+    "S’il est vivant après la bataille, il signe un ordre de mission. Au scénario 11, ce papier donne +2 pour convaincre Hestor Valens, le gardien du dépôt de Vilverin."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
       "relation": "reçoit ses ordres de",
-      "note": "Il lui obéit, puis il lui écrit de longues lettres pour lui expliquer pourquoi son ordre était mauvais."
+      "note": "Il lui obéit. Ensuite, il lui écrit de longues lettres pour expliquer que son ordre était mauvais."
     },
     {
       "slug": "sergeant-dalia-cassia",
       "relation": "compte sur",
-      "note": "La Légion lui a envoyé cette sergente avec les survivants de Fort Brisegrès. Il lui confie l’escouade quand il doit s’absenter, parce que les hommes la suivent sans qu’elle ait à crier."
+      "note": "La Légion lui a envoyé cette sergente avec les survivants de Fort Brisegrès. Elle se fait suivre sans crier, et il lui confie l’escouade quand il s’absente."
     }
   ],
   "tags": [

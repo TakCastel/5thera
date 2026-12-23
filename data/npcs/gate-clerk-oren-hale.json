@@ -11,41 +11,41 @@
     "act": "II",
     "location": "Porte de la grande ville (Haltevoie ou Sentinelle)"
   },
-  "summary": "Oren tient depuis onze ans le registre de la porte par laquelle on entre dans la grande ville de l’acte II. On lui avait promis un poste au palais, et il n’en a plus jamais entendu parler. Il s’ennuie, il est mal payé, et il a découvert que son registre pouvait lui rapporter un peu d’argent et beaucoup de considération. Peu lui importe ce que les gens ont fait avant d’arriver, du moment que sa page est propre. Au scénario 4, il est la première personne à qui le groupe doit mentir, parce que les personnages sont recherchés et ne peuvent pas donner leur vrai nom. Il garde une copie de tout ce qu’il écrit, pour la vendre à ceux que cela intéresse.",
-  "appearance": "C’est un Impérial d’une quarantaine d’années, au teint pâle, assis derrière une table trop basse pour lui. Il a retroussé ses manches et ses doigts sont noirs d’encre jusqu’à la deuxième phalange. Il a le crâne dégarni et des poches sous les yeux, et il ne regarde vraiment les gens que lorsqu’ils hésitent.",
-  "voix": "Il parle d’une voix monotone, en écrivant, et pose les mêmes questions cent fois par jour. « Nom, métier, motif de la visite. Plus fort, s’il vous plaît. » Il s’anime dès qu’on discute son autorité ou qu’on se contredit.",
+  "summary": "Oren tient depuis onze ans le registre à la porte de la grande ville. On lui avait promis un poste au palais, et il attend toujours. Il s’ennuie, il est mal payé, et il corrige des lignes contre un peu d’argent. Au scénario 4, le groupe doit lui mentir pour entrer.",
+  "appearance": "Un Impérial pâle au crâne dégarni, la quarantaine, plié derrière une table trop basse. Il a les doigts noirs d’encre et écrit sans lever la tête. Si vous hésitez, il la lève.",
+  "voix": "Une voix plate, qui pose les mêmes questions cent fois par jour. « Nom, métier, motif de la visite. Plus fort, s’il vous plaît. » Il se réveille d’un coup dès qu’on se contredit ou qu’on discute son autorité.",
   "personality": [
     "Sec",
     "Observateur",
-    "Mesquin avec son pouvoir"
+    "Mesquin avec son petit pouvoir"
   ],
   "goals": [
-    "Il voudrait que la file avance et que la journée se termine.",
-    "Il aime prendre les mauvais menteurs en défaut, car c’est à peu près sa seule distraction.",
-    "Il tient à ce que personne ne le contredise devant les autres."
+    "Que la file avance et que la journée finisse.",
+    "Coincer un mauvais menteur, sa seule distraction.",
+    "Que personne ne le contredise devant les autres."
   ],
   "secrets": [
-    "Il « corrige » des registres contre de l’argent, et il garde une copie de la vraie page.",
-    "Il se souvient des visages beaucoup mieux qu’il ne le prétend."
+    "Il corrige son registre contre de l’argent, et il garde une copie de la vraie page pour la vendre.",
+    "Il se souvient des visages bien mieux qu’il ne le dit."
   ],
   "useInPlay": [
-    "C’est la première conversation délicate de la ville, avec un test de Discours DD 11. À Haltevoie, les faux papiers préparés par Riven Sloane donnent +2.",
-    "Si on le paie pour corriger une ligne, l’Attention, le compteur qui mesure ce que le Thalmor sait du groupe, baisse de 1, une seule fois."
+    "Pour passer, il faut un test de Discours DD 11. À Haltevoie, les faux papiers de Riven Sloane donnent +2.",
+    "On peut le payer pour corriger une ligne. L’Attention baisse alors de 1, une seule fois."
   ],
   "hooks": [
-    "Sa copie de la vraie page est à vendre. Il la céderait aussi bien aux personnages qu’à Vaelor, l’agent du Thalmor qui les cherche.",
-    "Il a arraché une page de son registre contre de l’argent. Si les personnages le découvrent, ils peuvent menacer de le dénoncer pour obtenir son aide."
+    "Sa copie de la vraie page est à vendre. Il la céderait aux personnages, ou à Vaelor, l’agent du Thalmor qui les cherche.",
+    "Il a arraché une page du registre contre de l’argent. Un groupe qui le découvre peut le faire chanter."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "l’informe sans le savoir",
-      "note": "Il répond à ses « questions de routine » sur les nouveaux venus, sans savoir qu’il renseigne le Thalmor."
+      "note": "Vaelor lui pose des « questions de routine » sur les nouveaux venus. Oren répond, et ne sait pas qu’il renseigne le Thalmor."
     },
     {
       "slug": "tavern-runner-pip",
       "relation": "laisse passer",
-      "note": "Il laisse passer ce jeune coursier sans l’inscrire. Pip sait combien il demande pour falsifier une ligne et le répète à tout le monde."
+      "note": "Il laisse passer ce jeune coursier sans l’inscrire. Pip connaît son tarif pour une fausse ligne et le répète à tout le monde."
     }
   ],
   "scenarios": [

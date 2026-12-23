@@ -12,40 +12,40 @@
     "act": "III",
     "location": "Cité impériale, atelier du Synode"
   },
-  "summary": "Calara représente le Synode, la grande assemblée de mages reconnue par l’Empire. Elle étudie depuis quarante ans l’éthérium, un cristal bleu très rare qui contient une énergie énorme. Elle n’en avait jamais possédé plus d’un grain, jusqu’à ce que les personnages arrivent à la Cité impériale, au scénario 8, avec un morceau entier dans un sac. Elle est autoritaire, elle ajoute des conditions à tous les accords, et ses règles de sécurité exaspèrent ceux qui travaillent avec elle. Elle les a écrites après une expérience où elle a perdu deux assistants. À partir du scénario 11, elle est du voyage dans tous les cas, avec trois jeunes mages, parce que le Synode envoie des gens au chantier même si le groupe ne s’est pas allié avec elle.",
-  "appearance": "C’est une Bretonne d’une soixantaine d’années, maigre et très droite. Elle porte une robe de travail grise brodée de signes de protection, et un bonnet d’où s’échappent des cheveux blancs. Elle a le nez fin, les yeux clairs, et de petites cicatrices de brûlure sur les avant-bras. Elle se penche vers ce qui l’intéresse et oublie alors les gens autour d’elle.",
-  "voix": "Elle est précise et impatiente, donne des ordres en pensant demander, et s’adoucit dès qu’on lui parle de son travail. « Non, reposez ça. Plus doucement. Voilà, merci. Vous voyez la petite lueur, là, sur le bord ? »",
+  "summary": "Calara représente le Synode, la grande assemblée de mages de l’Empire. Elle étudie depuis quarante ans l’éthérium, un cristal bleu bourré d’énergie, et n’en avait jamais eu plus d’un grain. Au scénario 8, le groupe en apporte un morceau entier dans un sac. Ses règles de sécurité rendent tout le monde fou.",
+  "appearance": "Une Bretonne maigre et très droite, la soixantaine, en robe grise brodée de signes de protection. Ses avant-bras portent de petites brûlures. Quand une chose l’intéresse, elle se penche dessus et oublie les gens autour.",
+  "voix": "Précise, impatiente. Elle donne des ordres en croyant demander, et s’adoucit dès qu’on parle de son travail. « Non, reposez ça. Plus doucement. Voilà, merci. Vous voyez la petite lueur, là, sur le bord ? »",
   "personality": [
     "Curieuse",
     "Autoritaire",
     "Froide en apparence"
   ],
   "goals": [
-    "Elle voudrait être la seule à étudier les plans du vaisseau dwemer trouvés par le groupe, et elle ne veut surtout pas que le Thalmor arrive le premier sur la lune.",
-    "Elle cherche à prouver que le Synode est plus utile que le Collège des Murmures, l’autre assemblée de mages.",
-    "Elle veut conserver le Pylône d’Aetherius, la machine ancienne de la lune, pour l’étudier, car personne ne saurait en reconstruire un."
+    "Être la seule à étudier les plans du vaisseau, et arriver sur la lune avant le Thalmor.",
+    "Prouver que le Synode vaut mieux que le Collège des Murmures, l’autre assemblée de mages.",
+    "Garder intact le Pylône d’Aetherius, la machine ancienne de la lune. Personne ne saurait en reconstruire un."
   ],
   "secrets": [
-    "Son laboratoire et ses traducteurs étaient prêts avant l’arrivée des personnages, parce que leur contact de l’acte II avait écrit au Synode pour annoncer leur venue.",
-    "L’accident qui a tué ses deux assistants la hante toujours. Elle n’en parle à personne sur le chantier, mais elle vérifie chaque jour que ses apprentis portent leurs gants."
+    "Son laboratoire et ses traducteurs étaient prêts avant l’arrivée du groupe. Le contact de l’acte II avait écrit au Synode pour l’annoncer.",
+    "Elle a écrit ses règles après une expérience où deux assistants sont morts. Elle n’en parle à personne, et elle vérifie chaque jour que ses apprentis portent leurs gants."
   ],
   "useInPlay": [
-    "Au scénario 8, elle demande à faire un essai sur le fragment d’éthérium du groupe, puis à ce qu’on respecte ses règles de sécurité. Elle offre des artificiers et une tour sur le lac Rumare pour construire le vaisseau. Elle rompt l’accord si un membre du Collège des Murmures entre dans son atelier.",
-    "Quand elle apprend ce qu’est le Numidium, après le scénario 10, elle écrit elle-même à sa rivale Silene Noct pour lui proposer une trêve, le temps du voyage. C’est pourquoi on les trouve toutes les deux au chantier au scénario 11.",
-    "Si le groupe a faussé son essai au scénario 8, les protections du navire sont trop légères. Au scénario 11, le dernier essai devient plus dangereux (DD 16), et elle comprend ce soir-là pourquoi.",
-    "Au scénario 14, elle offre une réussite à l’étape où il faut accorder le cristal. Au scénario 15, c’est en examinant la colonne du Pylône qu’elle découvre ce qu’il en coûterait de la détruire, et elle le dit aussitôt au groupe.",
-    "À bord du vaisseau, elle peut remplacer le savant Irius Quill s’il est mort. Elle lit alors ses notes à voix haute, et il lui arrive de s’arrêter parce qu’il lui manque."
+    "Au scénario 8, elle offre des artificiers et une tour sur le lac Rumare. Elle demande un essai sur le fragment d’éthérium et le respect de ses règles. Si un membre du Collège des Murmures entre dans son atelier, elle rompt l’accord.",
+    "Après le scénario 10, elle propose une trêve à sa rivale Silene Noct, et on les trouve toutes les deux au chantier au scénario 11. Calara est du voyage dans tous les cas, avec trois jeunes mages.",
+    "Si le groupe a faussé son essai au scénario 8, les protections du navire sont trop légères. Le dernier essai du scénario 11 passe à DD 16, et elle comprend ce soir-là pourquoi.",
+    "Au scénario 14, elle offre une réussite à l’étape où il faut accorder le cristal. Au scénario 15, elle découvre ce que coûterait la destruction du Pylône et le dit aussitôt au groupe.",
+    "À bord, si le savant Irius Quill est mort, elle le remplace. Elle lit ses notes à voix haute, et parfois elle s’arrête un moment."
   ],
   "hooks": [
-    "L’essai sur l’éthérium peut mal tourner et réveiller tout un quartier, qui voudra savoir ce qu’on fabrique dans cet atelier.",
-    "Si le groupe lui donne raison devant sa rivale Silene Noct, elle lui offre un cadeau et attend ensuite très longtemps qu’on l’en remercie.",
+    "L’essai sur l’éthérium peut mal tourner et réveiller tout un quartier.",
+    "Si le groupe lui donne raison contre Silene Noct, elle lui offre un cadeau, puis attend très longtemps qu’on la remercie.",
     "Au scénario 15, elle accepte de s’asseoir pour toujours dans le siège du Pylône si on lui promet de veiller sur ses trois jeunes mages, Aude, Corvus et Tibère."
   ],
   "connections": [
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "rivale",
-      "note": "Il y a des années, une expérience menée ensemble a mal tourné, et chacune en rend l’autre responsable. À partir du scénario 11, elles ont conclu une trêve et ne se parlent que par l’intermédiaire de l’artificier Helvion."
+      "note": "Une expérience menée ensemble a mal tourné il y a des années, et chacune accuse l’autre. Depuis la trêve du scénario 11, elles se parlent uniquement à travers l’artificier Helvion."
     },
     {
       "slug": "mananaut-savant-irius-quill",
@@ -55,12 +55,12 @@
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "le dirige",
-      "note": "C’est l’artificier qu’elle a mis au service du chantier. Elle lui fait refaire ses mesures, puis elle les refait elle-même, ce qui le vexe."
+      "note": "Elle l’a mis au service du chantier. Elle lui fait refaire ses mesures, puis les refait elle-même, et il se vexe."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "adversaire",
-      "note": "Quand elle était étudiante, elle a lu tous les livres de cet archimage du Thalmor et elle l’admirait. Aujourd’hui, il est l’ennemi."
+      "note": "Étudiante, elle a lu tous ses livres et elle l’admirait. Aujourd’hui, l’archimage du Thalmor est l’ennemi."
     }
   ],
   "tags": [

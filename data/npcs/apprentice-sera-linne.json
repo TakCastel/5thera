@@ -12,36 +12,36 @@
     "act": "II",
     "location": "Grande ville (rue de son maître)"
   },
-  "summary": "Sera a vingt ans et elle apprend la traduction chez maître Théodric Marelle, qui l’a prise chez lui quand elle en avait douze. Un jour, des Hauts-Elfes sont venus proposer du travail à son maître, et c’est elle qui a servi le thé. En écoutant derrière la porte, elle a compris que ces gens étaient du Thalmor, qu’ils voulaient lui faire traduire des textes dwemers et qu’il n’avait pas le droit de refuser. Depuis, elle ne dort plus. Elle voudrait l’aider et ne sait pas à qui le demander. Le groupe la rencontre au scénario 4, dans la rue de son maître, le jour où elle s’aperçoit qu’un homme la suit.",
-  "appearance": "C’est une jeune femme brune et assez petite, qui marche vite en rentrant la tête. Elle porte une robe de laine grise avec une tache d’encre à la manche, et un sac beaucoup trop plein qu’elle tient contre elle. Elle a de grands cernes, et elle s’assoit toujours face à la porte.",
-  "voix": "Elle parle trop vite, elle commence deux phrases à la fois et elle s’excuse beaucoup. « Pardon, je recommence. Ils sont venus mardi. Non, lundi, parce que le mardi on a le marché. » Quand elle se met à parler de son travail, elle se calme et devient même drôle.",
+  "summary": "Sera a vingt ans et apprend la traduction chez maître Théodric Marelle, qui l’a recueillie à douze ans. Un jour, elle a servi le thé à des Hauts-Elfes, puis elle a écouté à la porte. Le Thalmor voulait faire traduire des textes dwemers, et son maître ne pouvait pas refuser. Au scénario 4, un homme la suit, et le groupe la croise dans la rue.",
+  "appearance": "Une petite brune qui marche vite en rentrant la tête. Elle a de l’encre sur la manche de sa robe grise et serre contre elle un sac beaucoup trop plein. Quand elle s’assoit, c’est toujours face à la porte.",
+  "voix": "Elle parle trop vite, commence deux phrases à la fois et s’excuse. « Pardon, je recommence. Ils sont venus mardi. Non, lundi, parce que le mardi on a le marché. » Dès qu’elle parle de son travail, elle se calme et devient même drôle.",
   "personality": [
     "Enthousiaste quand elle oublie d’avoir peur",
-    "Effrayée",
+    "Morte de trouille",
     "Franche dès qu’on la presse"
   ],
   "goals": [
-    "Elle voudrait rester en vie, et que cette histoire s’arrête.",
-    "Elle veut que son maître n’ait plus à travailler pour le Thalmor, car il est pour elle ce qu’elle a de plus proche d’un père.",
-    "Elle doit rendre à la libraire Nahla un livre prêté, un relevé de mines, sans que l’homme qui la suit s’en aperçoive."
+    "Elle veut rester en vie, et que cette histoire s’arrête.",
+    "Elle veut libérer son maître du Thalmor. Il est presque un père pour elle.",
+    "Elle doit rendre un relevé de mines à la libraire Nahla, sans que l’homme qui la suit s’en aperçoive."
   ],
   "secrets": [
-    "À travers la porte, elle a entendu les Hauts-Elfes parler d’un « chantier » et d’une « expédition ». Il s’agit de la machine qu’ils construisent à Alinor et du pillage de l’Airain creux, une ruine dwemer.",
-    "Elle sait où et quand son maître est convoqué par le Thalmor, parce qu’elle a lu le billet avant de le lui donner. C’est la réunion secrète que les personnages iront espionner à la fin du scénario 4."
+    "À travers la porte, elle a entendu parler d’un « chantier » et d’une « expédition ». Le chantier est celui de la machine d’Alinor. L’expédition va piller l’Airain creux, une ruine dwemer.",
+    "Elle a lu un billet avant de le donner à son maître. Elle sait donc où et quand le Thalmor l’attend. C’est la réunion secrète de la fin du scénario 4."
   ],
   "useInPlay": [
-    "Elle ne comprend qu’une partie de ce qu’elle a entendu. Donnez ces morceaux aux joueurs et laissez-les réfléchir avec elle.",
-    "Ce que le groupe décide pour elle a des conséquences dès le scénario 4. Si on la met à l’abri, elle donne +2 au premier test de la réunion. Si on la laisse dans la rue, le Thalmor l’enlève pour faire obéir son maître."
+    "Elle ne comprend pas tout ce qu’elle a entendu. Donnez les morceaux aux joueurs et laissez-les réfléchir avec elle.",
+    "Mise à l’abri, elle donne +2 au premier test de la réunion. Laissée dans la rue, elle est enlevée par le Thalmor, qui tient ainsi son maître."
   ],
   "hooks": [
-    "Un homme du Thalmor la suit depuis le matin, et elle demande aux personnages de l’accompagner jusqu’au dispensaire de la guérisseuse Maren, où elle pourra se cacher.",
-    "Si le groupe la protège, ou promet de la chercher quand elle a été enlevée, son maître les remercie tout de suite. Il leur répète ce que le Thalmor lui a fait traduire ce soir-là : la grande porte de l’Airain creux est condamnée, et il faut entrer par le puits d’admission."
+    "Un homme du Thalmor la suit depuis le matin. Elle demande au groupe de l’accompagner jusqu’au dispensaire de la guérisseuse Maren, où elle pourra se cacher.",
+    "Si le groupe la protège, ou promet de la chercher après l’enlèvement, son maître le remercie avec un renseignement qu’il a traduit ce soir-là. La grande porte de l’Airain creux est condamnée. Il faut entrer par le puits d’admission."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "le redoute",
-      "note": "C’est l’un des Hauts-Elfes venus chez son maître. Il a été très aimable, et il lui fait peur."
+      "note": "Il était parmi les Hauts-Elfes venus chez son maître. Il a été très aimable. Elle en a encore peur."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
@@ -51,7 +51,7 @@
     {
       "slug": "healer-maren-dusk",
       "relation": "peut se cacher chez elle",
-      "note": "La guérisseuse peut la cacher dans son dispensaire, si les personnages veulent bien l’y conduire et si la voleuse Kesta n’y occupe pas déjà la place."
+      "note": "Maren peut la cacher dans son dispensaire, si le groupe l’y conduit et si la voleuse Kesta n’occupe pas déjà la place."
     }
   ],
   "scenarios": [

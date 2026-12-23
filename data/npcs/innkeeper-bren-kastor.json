@@ -10,46 +10,45 @@
     "act": "II",
     "location": "Grande ville (auberge de la Lanterne sourde)"
   },
-  "summary": "Bren a acheté la Lanterne sourde il y a vingt ans avec sa prime de soldat, et cette auberge de la grande ville est toute sa vie. Il a pour principe de ne pas se mêler des affaires des clients, et cela lui a longtemps évité des ennuis. Il a pourtant découvert que quelqu’un payait pour savoir qui dormait chez lui. C’était le Thalmor, mais il l’ignore, et il n’a rien dit à personne. Le groupe loge chez lui au scénario 4. Au scénario 5, comme on vole ses clients et que la salle se vide, il demande aux personnages de trouver le coupable sans prévenir la garde. Il se demande si les vols ont un rapport avec ces gens qui posaient des questions, et il a raison.",
-  "appearance": "C’est un Impérial massif, qui approche des soixante ans, avec un gros ventre et des avant-bras de bûcheron. Son tablier porte les taches du ragoût de la veille. Il a le visage rougeaud, une moustache grise, et l’air inquiet d’un homme qui refait ses comptes chaque soir.",
-  "voix": "Il est posé, un peu bourru, et il parle de nourriture quand il est mal à l’aise. « Asseyez-vous donc, il reste du ragoût. Pour l’autre chose, on verra quand la salle sera vide. » Il ne hausse le ton que pour appeler Pip.",
+  "summary": "Il y a vingt ans, Bren a mis sa prime de soldat dans la Lanterne sourde, et cette auberge est toute sa vie. Il ne se mêle jamais des affaires des clients. Le groupe loge chez lui au scénario 4. Au scénario 5, on vole ses clients, la salle se vide, et il appelle les personnages à l’aide.",
+  "appearance": "Un Impérial massif, presque soixante ans, la moustache grise et le ragoût de la veille sur le tablier. Il a la tête d’un homme qui refait ses comptes tous les soirs.",
+  "voix": "Bourru et posé. Quand il est gêné, il parle de nourriture. « Asseyez-vous donc, il reste du ragoût. Pour l’autre chose, on verra quand la salle sera vide. » Il ne crie que pour appeler Pip.",
   "personality": [
     "Pratique",
     "Prudent",
     "Gentil, à ses conditions"
   ],
   "goals": [
-    "Il veut garder son auberge ouverte.",
-    "Il ne veut pas voir la garde chez lui, car ses clients ne reviendraient pas.",
-    "Il tient à protéger ses habitués, et Pip en premier."
+    "Garder son auberge ouverte.",
+    "Ne pas voir la garde chez lui. Les clients ne reviendraient pas.",
+    "Protéger ses habitués, et Pip en premier."
   ],
   "secrets": [
-    "Il a découvert que quelqu’un payait pour des renseignements sur les nouveaux venus, et il n’a prévenu personne.",
-    "Il trouve souvent sa porte de derrière ouverte le matin, et il n’a jamais osé chercher qui s’en servait. C’est la voleuse Kesta Rook, qui dort dans une soupente cachée à côté."
+    "Quelqu’un paie pour connaître ses nouveaux clients. Il l’a découvert et n’a prévenu personne. Il ignore que c’est le Thalmor, et il se demande si les vols ont un rapport. Il a raison.",
+    "Le matin, il trouve souvent sa porte de derrière ouverte et n’ose pas chercher pourquoi. La voleuse Kesta Rook dort dans une soupente cachée à côté."
   ],
   "useInPlay": [
-    "Il loge les personnages au scénario 4, puis leur demande d’enquêter chez lui au scénario 5.",
-    "Si les vols cessent sans que la garde s’en mêle, il leur garde une chambre qui n’apparaît pas dans ses comptes."
+    "Si les vols cessent sans que la garde s’en mêle, il garde au groupe une chambre qui n’apparaît pas dans ses comptes."
   ],
   "hooks": [
-    "Il offre une chambre, les repas et cinquante septims à ceux qui trouveront discrètement le voleur.",
-    "S’ils n’ont pas croisé Pip, il peut envoyer les personnages chez la libraire Nahla, qui arrange les rendez-vous avec leur contact."
+    "Il offre une chambre, les repas et cinquante septims à qui trouvera le voleur discrètement.",
+    "Si les personnages n’ont pas croisé Pip, Bren peut les envoyer chez la libraire Nahla. Elle arrange les rendez-vous avec leur contact."
   ],
   "connections": [
     {
       "slug": "tavern-runner-pip",
       "relation": "l’emploie",
-      "note": "Il l’emploie comme coursier et lui garde toujours un bol de soupe."
+      "note": "Pip fait ses courses. Il y a toujours un bol de soupe pour lui."
     },
     {
       "slug": "thief-kesta-rook",
       "relation": "volé par elle",
-      "note": "C’est elle qui vole ses clients. Il la prend pour une jeune fille timide et lui met de la soupe de côté."
+      "note": "Elle vole ses clients. Il la prend pour une jeune fille timide et lui met de la soupe de côté."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
       "relation": "la connaît",
-      "note": "Les gens qui vont acheter un renseignement à cette libraire viennent souvent boire chez lui avant d’oser entrer chez elle."
+      "note": "On vient chez elle acheter des renseignements. Beaucoup boivent d’abord un verre chez lui pour se donner du courage."
     }
   ],
   "scenarios": [

@@ -12,59 +12,59 @@
     "act": "III",
     "location": "Cité impériale, Front de mer"
   },
-  "summary": "Silene est espionne pour le Collège des Murmures, une assemblée de mages rivale du Synode. Son service est secret et ses supérieurs nient qu’il existe, ce qui veut dire que personne ne viendra la chercher si elle se fait prendre. Elle a grandi sur les quais de la Cité impériale et elle y connaît tout le monde. Un jour, quelqu’un l’a remerciée dans une lettre, et le Thalmor l’a lue. Elle a dû changer de nom et déménager dans la nuit, et l’ami qui la logeait a été tué. Le groupe la rencontre au scénario 8, sur le Front de mer. Elle l’aide volontiers, à condition que son nom ne soit jamais écrit nulle part. Elle est ensuite sur le chantier au scénario 11 et à bord du vaisseau au scénario 12, même si le groupe n’a passé aucun accord avec elle.",
-  "appearance": "C’est une petite femme brune d’environ trente-cinq ans, plutôt ronde, que l’on prend facilement pour une commerçante du quartier. Elle s’habille selon l’endroit où elle va, en marchande de poisson ou en lingère. Elle a un visage large et agréable, avec des yeux noirs très attentifs. Elle a gardé les mains gercées des gens du port, et cela, elle ne le simule pas.",
-  "voix": "Elle parle vite et familièrement, tutoie quand cela l’arrange et parle de nourriture dès que quelqu’un s’approche. « Non, pas ici. Tu vois le type au chapeau ? Moi non plus je ne le connais pas. On marche. »",
+  "summary": "Silene espionne pour le Collège des Murmures, une assemblée de mages rivale du Synode. Ses chefs nient que son service existe. Un jour, quelqu’un l’a remerciée dans une lettre, et le Thalmor l’a lue. Elle a changé de nom dans la nuit, et l’ami qui la logeait a été tué. Au scénario 8, elle aide volontiers le groupe, à condition que son nom ne soit écrit nulle part.",
+  "appearance": "Une petite brune plutôt ronde, dans les trente-cinq ans, qu’on prend pour une commerçante du quartier. Selon les jours, elle est marchande de poisson ou lingère. Elle a un visage large et agréable, des yeux noirs très attentifs. Ses mains gercées sont vraies : elle a grandi sur les quais.",
+  "voix": "Elle parle vite, tutoie quand ça l’arrange, et se met à parler de nourriture dès que quelqu’un approche. « Non, pas ici. Tu vois le type au chapeau ? Moi non plus je ne le connais pas. On marche. »",
   "personality": [
     "Pince-sans-rire",
     "Pratique",
     "À l’aise avec le risque"
   ],
   "goals": [
-    "Elle veut découvrir qui vend au Thalmor des noms de visiteurs du palais, et empêcher les Hauts-Elfes de savoir où en est la construction du vaisseau.",
-    "Elle cherche à éviter que le Synode ne garde toutes les découvertes pour lui.",
-    "Quand elle apprend l’existence du Pylône d’Aetherius, la machine de la lune qui peut changer l’histoire du monde, elle ne veut pas qu’on en rapporte les plans, car on pourrait en construire un autre."
+    "Trouver qui vend au Thalmor les noms des visiteurs du palais, et cacher aux Hauts-Elfes l’avancée du vaisseau.",
+    "Empêcher le Synode de garder toutes les découvertes pour lui.",
+    "Que personne ne rapporte les plans du Pylône d’Aetherius, la machine de la lune qui peut changer l’histoire du monde. On en construirait un autre."
   ],
   "secrets": [
-    "Elle sait qu’un employé du palais vend des renseignements au Thalmor, sans savoir lequel. C’est le greffier Tullus Adrio.",
-    "Au scénario 11, elle cherche aussi le saboteur du chantier de son côté, et n’a prévenu personne.",
-    "Elle a déjà fait disparaître des gens, en s’arrangeant pour que cela ressemble à une erreur de l’administration. Elle se souvient de tous leurs noms."
+    "Elle sait qu’un employé du palais vend des renseignements au Thalmor. Il lui manque le nom : c’est le greffier Tullus Adrio.",
+    "Au scénario 11, elle cherche elle aussi le saboteur du chantier. Elle n’a prévenu personne.",
+    "Elle a déjà fait disparaître des gens, en maquillant tout en erreur de l’administration. Elle se souvient de chaque nom."
   ],
   "useInPlay": [
-    "Au scénario 8, elle demande au groupe de déposer une fausse note dans le bureau de Caeso, l’assistant de la légate, pour découvrir qui vend des renseignements. Elle offre des faux papiers, des caches et une ancienne prison dans la falaise du lac, où construire le vaisseau. Elle rompt l’accord si l’on écrit son nom quelque part.",
-    "Ses solutions fonctionnent, mais il arrive qu’un innocent en paie le prix. Quand c’est le cas, faites venir un proche de cette personne devant le groupe.",
-    "Au scénario 14, elle court refermer à mains nues le portail par lequel arrivent des renforts du Thalmor. Si aucun personnage ne l’aide, elle réussit, mais elle y laisse la vie."
+    "Au scénario 8, elle demande au groupe de glisser une fausse note dans le bureau de Caeso, l’assistant de la légate, pour démasquer le vendeur de noms. Elle offre des faux papiers, des caches, et une ancienne prison dans la falaise du lac où construire le vaisseau. Si l’on écrit son nom quelque part, l’accord est rompu.",
+    "Ses solutions marchent, et parfois un innocent paie. Ce jour-là, amenez un de ses proches devant le groupe.",
+    "Même sans accord, elle est sur le chantier au scénario 11 et à bord au scénario 12. Au scénario 14, elle court refermer à mains nues le portail par lequel arrivent des renforts du Thalmor. Si aucun personnage ne l’aide, elle réussit et elle en meurt."
   ],
   "hooks": [
-    "Une seule fois, elle peut débarrasser le groupe de gens qui le suivent, et elle ne se privera pas de le rappeler.",
-    "Au scénario 11, elle entre la nuit sur le chantier sans signer le registre. Les joueurs risquent de la prendre pour la saboteuse, alors qu’elle le cherche elle aussi.",
-    "Au scénario 15, si les personnages ont écrit son nom quelque part, même dans un rapport, elle vient récupérer le papier. Sinon, elle passe vérifier et reste dîner."
+    "Une seule fois, elle peut débarrasser le groupe de gens qui le suivent. Elle le rappellera souvent.",
+    "Au scénario 11, elle entre la nuit sur le chantier sans signer le registre. Vos joueurs risquent de la prendre pour la saboteuse.",
+    "Au scénario 15, si les personnages ont écrit son nom, même dans un rapport, elle vient récupérer le papier. Sinon, elle passe vérifier et reste dîner."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
       "relation": "rivale",
-      "note": "Il y a des années, une expérience menée ensemble a mal tourné, et chacune en rend l’autre responsable. Après le scénario 10, Calara lui a proposé une trêve à cause du Numidium, et Silene l’a acceptée le temps du voyage."
+      "note": "Une vieille expérience ratée ensemble, et chacune accuse l’autre. Après le scénario 10, le Numidium les pousse à une trêve. Calara la propose, Silene l’accepte le temps du voyage."
     },
     {
       "slug": "agent-vaelor",
       "relation": "traque",
-      "note": "Elle cherche cet agent du Thalmor depuis des mois et pense qu’il la conduira à ses chefs."
+      "note": "Elle cherche cet agent du Thalmor depuis des mois et compte sur lui pour remonter à ses chefs."
     },
     {
       "slug": "mananaut-savant-irius-quill",
       "relation": "protège",
-      "note": "Elle aime bien ce savant et s’inquiète de le voir laisser ses notes traîner partout, où un espion pourrait les lire."
+      "note": "Elle aime bien ce savant, qui laisse traîner ses notes partout."
     },
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "le surveille",
-      "note": "Il travaille seul la nuit et répond de travers quand on l’interroge. Elle se demande s’il n’est pas le saboteur, sans en être sûre."
+      "note": "Il travaille seul la nuit et répond de travers. Elle se demande si c’est lui, le saboteur."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "l’a suivi",
-      "note": "Elle a suivi cet archimage du Thalmor en secret pendant trois mois, jusqu’au jour où il l’a saluée dans la rue. Il savait depuis le début."
+      "note": "Elle l’a suivi en secret pendant trois mois. Un jour, il l’a saluée dans la rue. Il savait depuis le début."
     }
   ],
   "tags": [

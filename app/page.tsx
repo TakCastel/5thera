@@ -54,32 +54,55 @@ export default function Page() {
 
       <BookSection title="Où en est Tamriel">
         <p>
-          L’histoire commence quelques décennies après celle que raconte le jeu Skyrim, à la fin d’une époque qu’on appelle la Quatrième Ère. Deux puissances se partagent une bonne partie du continent et se détestent. La première est l’Empire, dirigé par les humains depuis la province de Cyrodiil. La seconde est le Domaine aldmeri, le royaume des Hauts-Elfes, installé sur les îles de l’Archipel de l’Automne. Il est gouverné par le Thalmor, un parti persuadé que les elfes sont supérieurs aux autres peuples et doivent leur commander.
+          Tamriel est le continent où vous êtes né. Deux grandes puissances s’y détestent. L’Empire des humains gouverne
+          depuis Cyrodiil, la province du centre. Le Domaine aldmeri, le royaume des Hauts-Elfes, règne depuis ses îles du
+          sud-ouest. Un parti y commande, le Thalmor, et il est persuadé que les elfes doivent diriger le monde.
         </p>
         <p>
-          Elles se sont affrontées pendant la Grande Guerre, du temps de vos grands-parents. L’Empire a survécu, mais pour obtenir la paix, il a dû céder des territoires et accepter des conditions humiliantes. Ses propres sujets ne le lui ont jamais vraiment pardonné.
+          Du temps de vos grands-parents, ils se sont fait la guerre. L’Empire a tenu bon, puis il a signé une paix honteuse.
+          Il a cédé des terres et interdit à son peuple de prier Talos, son dieu préféré. Dans les villages, des gens le
+          prient encore, volets fermés.
         </p>
         <p>
-          Cette paix tient encore, et la plupart des gens essaient de ne pas trop y penser. Les voyageurs racontent pourtant de drôles de choses. Des navires sans pavillon longent les côtes la nuit, et des savants partent en voyage puis cessent d’écrire à leur famille. Personne ne sait qui est derrière tout cela. Vos personnages en ont peut-être entendu parler, eux aussi, avant d’être arrêtés.
+          Cette paix dure toujours. Le soir, à l’auberge, on raconte quand même de drôles de choses. Un pêcheur a vu passer
+          des navires sans pavillon. Un savant est parti en voyage au printemps et sa femme attend toujours une lettre. Tout le
+          monde a sa petite idée, et personne ne sait rien.
         </p>
       </BookSection>
 
       <BookSection title="Ceux qui sont déjà partis">
         <p>
-          Dans cet univers, on peut quitter le monde. Autour de Nirn s’étend le Vide, l’équivalent de notre espace, et plus loin encore se trouve Aetherius, le royaume d’où vient toute la magie. On l’oublie souvent, mais des gens de Tamriel ont déjà fait le voyage.
+          Ici, on peut quitter le monde. Il s’appelle Nirn, et autour de lui s’étend le Vide, tout noir. Très loin derrière
+          brille Aetherius, le pays de lumière d’où vient la magie. Des gens ont déjà tenté le voyage.
         </p>
         <p>
-          Dans les temps les plus anciens, les Hauts-Elfes ont construit des vaisseaux magiques, les Oiseaux du soleil, pour chercher la route d’Aetherius. Bien plus tard, il y a plus de mille ans, l’Empire a envoyé à son tour des explorateurs dans le Vide. On les a appelés les Mananautes. Chaque voyage dévorait une quantité énorme de magie et l’on a fini par y renoncer. Il reste de cette époque des carnets que presque plus personne ne sait lire, et des machines dont on a oublié l’usage.
+          Les ancêtres des elfes sont partis les premiers, à bord de vaisseaux magiques, les Oiseaux du soleil. Bien plus
+          tard, l’Empire a envoyé ses propres explorateurs, les Mananautes. Chaque départ engloutissait des montagnes de
+          magie, et un jour on a arrêté.
+        </p>
+        <p>
+          Il reste des carnets que presque plus personne ne sait lire. Il reste aussi des machines, et on a
+          oublié à quoi elles servaient. Un aubergiste d’Anvil accroche ses manteaux à la sienne.
         </p>
       </BookSection>
 
       <BookSection title="Pour jouer">
         <p>
-          Il vous faut de deux à cinq joueurs, qui incarnent chacun un personnage, et un maître du jeu (le MJ), qui raconte l’histoire et joue tous les autres. Prévoyez aussi des dés à quatre, six, huit, dix et vingt faces, qu’on appelle d4, d6, d8, d10 et d20. L’essentiel des règles tient en une page, et l’on crée un personnage en un quart d’heure, même si l’on n’a jamais joué. La campagne est découpée en quinze scénarios, c’est-à-dire quinze épisodes, qui durent de trois à cinq heures chacun.
+          Réunissez de deux à cinq joueurs. Chacun joue un personnage. Une personne de plus raconte l’histoire et joue tous
+          les autres, on l’appelle le maître du jeu, ou MJ.
         </p>
         <p>
-          Si vous êtes joueur, vous pouvez lire les <Link href="/regles">règles</Link> et la page sur{' '}
-          <Link href="/univers">l’univers</Link>, puis passer à la <Link href="/creation-kit">création de personnage</Link>. Arrêtez-vous là, s’il vous plaît : la partie « Maître du jeu » du menu raconte toute l’intrigue, et ce serait dommage de la connaître avant l’heure.
+          Il vous faut aussi des dés à quatre, six, huit, dix et vingt faces. On les appelle d4, d6, d8, d10 et d20.
+          L’essentiel des règles tient sur une page et un personnage se crée en un quart d’heure, même la première fois.
+        </p>
+        <p>
+          La campagne compte quinze scénarios. Un scénario se joue en trois à cinq heures, une bonne soirée.
+        </p>
+        <p>
+          Vous êtes joueur ? Lisez les <Link href="/regles">règles</Link>, faites un tour dans{' '}
+          <Link href="/univers">l’univers</Link>, puis passez à la{' '}
+          <Link href="/creation-kit">création de personnage</Link>. N’ouvrez pas la partie « Maître du jeu » du menu. Elle
+          raconte toute l’histoire, et vous vous gâcheriez la surprise.
         </p>
       </BookSection>
     </BookPage>

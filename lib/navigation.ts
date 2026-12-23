@@ -32,7 +32,7 @@ export const navigation: NavigationGroup[] = [
       },
       {
         path: '/univers',
-        title: "L'univers",
+        title: 'L’univers',
         children: [
           { path: '/univers/geographie', title: 'Géographie' },
           { path: '/univers/histoire', title: 'Histoire' },

@@ -23,7 +23,7 @@ export function ScenarioPage({ id, children }: { id: string; children: React.Rea
         title={s.title}
         subtitle={s.pitch}
       />
-      <p className="gm-note">Réservé au maître du jeu. Durée conseillée : {s.duree}.</p>
+      <p className="gm-note">Pour le MJ seulement. Comptez {s.duree}.</p>
       {sections.slice(0, 2)}
       <Plan id={id} />
       <Plan id={`${id}-enigmes`} />

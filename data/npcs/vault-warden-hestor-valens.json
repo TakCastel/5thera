@@ -11,47 +11,47 @@
     "act": "III",
     "location": "Le dépôt impérial de Vilverin, ruine ayléide"
   },
-  "summary": "Hestor garde depuis dix-neuf ans le dépôt de Vilverin, une vieille ruine où l’Empire range des objets dangereux ou gênants. Il n’a que deux recrues pour toute compagnie. Autrefois, il était employé dans un magasin de l’armée. Quelqu’un y a truqué les registres pour faire accuser son chef d’un vol, et cet homme innocent est mort en prison. Hestor n’a jamais rien écrit de faux depuis. Au scénario 11, le groupe vient chercher chez lui la bride, une pièce indispensable au vaisseau. Il a reçu à ce sujet deux lettres contraires, l’une qui lui dit d’ouvrir et l’autre de refuser, et il ne sait vraiment pas quoi faire. On peut le convaincre de désobéir à l’une des deux, mais tout ce qui se passe chez lui finit noté dans son livre.",
-  "appearance": "C’est un homme de soixante ans, grand et maigre, qui se tient droit malgré une hanche douloureuse. Il a des cheveux blancs très courts, de grandes oreilles et un long visage sérieux. Son uniforme est démodé et parfaitement repassé, avec un gros trousseau de clés numérotées à la ceinture.",
+  "summary": "Hestor garde depuis dix-neuf ans le dépôt de Vilverin, une vieille ruine où l’Empire range ses objets dangereux ou gênants. Il a deux recrues pour toute compagnie. Au scénario 11, le groupe vient y chercher la bride, une pièce indispensable au vaisseau. Hestor a reçu deux lettres. L’une lui dit d’ouvrir, l’autre de refuser, et il ne sait vraiment pas quoi faire.",
+  "appearance": "Soixante ans, grand et maigre, de grandes oreilles et un long visage sérieux. Son uniforme est démodé et parfaitement repassé. Il se tient droit malgré une hanche douloureuse, un gros trousseau de clés numérotées à la ceinture.",
   "personality": [
     "Rigide",
     "Calme",
     "Mal à l’aise dès qu’il faut improviser"
   ],
   "goals": [
-    "Il veut protéger le dépôt et suivre les ordres, même quand ils se contredisent.",
-    "Il ne veut pas porter la faute d’un autre, comme c’est arrivé à son ancien supérieur."
+    "Suivre les ordres, même quand ils se contredisent.",
+    "Ne rien écrire de faux. Autrefois, on a truqué les registres d’un magasin de l’armée pour accuser son chef d’un vol. Cet homme innocent est mort en prison."
   ],
   "secrets": [
-    "Il sait que le dépôt sert à cacher des objets dont personne ne veut entendre parler, et que l’Empire ne s’est jamais soucié de sa sécurité.",
-    "La vraie lettre vient de Caeso, l’assistant de la légate Serena, et demande d’ouvrir au groupe. La seconde est un faux, écrit par Vaelor, un agent du Thalmor que le saboteur du chantier avait prévenu. Hestor espère que quelqu’un l’aidera à choisir.",
-    "Quelques jours avant l’arrivée du groupe, un homme muni d’un laissez-passer du bastion est venu examiner la bride. C’était Lucan Meroval, le saboteur."
+    "Il sait que l’Empire cache ici des objets dont personne ne veut entendre parler, et que la sécurité du dépôt n’intéresse personne.",
+    "La vraie lettre vient de Caeso, l’assistant de la légate Serena, et dit d’ouvrir. La fausse vient de Vaelor, un agent du Thalmor prévenu par le saboteur du chantier. Hestor ne sait pas laquelle croire et espère qu’on l’aidera à choisir.",
+    "Quelques jours avant le groupe, un homme est venu examiner la bride avec un laissez-passer du bastion. C’était Lucan Meroval, le saboteur."
   ],
   "useInPlay": [
-    "Il garde la grille du dépôt. On peut le convaincre d’ouvrir, lui prouver que la seconde lettre est un faux, ou passer sans qu’il le sache par une galerie inondée.",
-    "Un ordre de mission signé par le capitaine Olvar, s’il a survécu à la bataille d’Anvil, donne +2 pour le convaincre. La signature de Serena donne aussi +2 si elle est l’alliée du groupe.",
-    "Si on le traite avec respect, il montre dans son registre la signature de son visiteur. Elle penche à gauche, ce qui indique un gaucher et aide à trouver le saboteur.",
-    "S’il a ouvert lui-même, il n’écrit rien à personne et Vaelor croit que sa ruse a marché. Si le groupe est passé sans son accord, il inscrit les noms des personnages dans son registre. Vaelor lit cette page, comprend qu’ils ont la bride et envoie deux soldats de plus les attendre au Marais noir, à moins qu’ils n’en soient déjà revenus."
+    "Il garde la grille. On peut le convaincre d’ouvrir, lui prouver que la seconde lettre est fausse, ou passer dans son dos par une galerie inondée.",
+    "Un ordre de mission du capitaine Olvar, s’il a survécu à la bataille d’Anvil, donne +2 pour le convaincre. La signature de Serena donne aussi +2 si elle est l’alliée du groupe.",
+    "Traité avec respect, il montre dans son registre la signature de son visiteur. Elle penche à gauche, comme celle d’un gaucher. L’indice aide à trouver le saboteur.",
+    "S’il a ouvert lui-même, il n’écrit à personne et Vaelor croit que sa ruse a marché. Si le groupe est passé sans son accord, il inscrit leurs noms dans son registre. Vaelor lit la page et envoie deux soldats de plus les attendre au Marais noir, sauf s’ils en sont déjà revenus."
   ],
   "hooks": [
-    "La fausse lettre prouve que l’ennemi savait ce que le groupe allait chercher. Seuls les gens du bastion étaient au courant, et il y a donc un traître parmi eux.",
-    "Si on l’humilie devant ses recrues, il témoignera contre le groupe le jour où l’Empire l’interrogera."
+    "La fausse lettre prouve que l’ennemi savait ce que le groupe venait chercher. Seuls les gens du bastion étaient au courant. Il y a un traître parmi eux.",
+    "Humilié devant ses recrues, il témoignera contre le groupe le jour où l’Empire l’interrogera."
   ],
   "connections": [
     {
       "slug": "aide-caeso-vibius",
       "relation": "lui rend compte",
-      "note": "Caeso est l’assistant de la légate, et c’est à lui que Hestor rend compte. La lettre authentique porte sa signature."
+      "note": "L’assistant de la légate. La vraie lettre porte sa signature."
     },
     {
       "slug": "agent-vaelor",
       "relation": "manipulé par lui",
-      "note": "Vaelor s’est présenté un jour comme inspecteur, pour voir comment fonctionnait le dépôt. Hestor l’a cru et l’a trouvé très bien élevé."
+      "note": "Vaelor a visité le dépôt en se disant inspecteur. Hestor l’a trouvé très bien élevé."
     },
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "l’a laissé entrer",
-      "note": "Il l’a laissé entrer quelques jours avant le groupe, parce que ses papiers étaient en règle."
+      "note": "Il l’a laissé entrer quelques jours avant le groupe. Ses papiers étaient en règle."
     }
   ],
   "tags": [
@@ -67,7 +67,7 @@
     "degats": "1d6",
     "note": "Il ne se bat que pour défendre son registre."
   },
-  "voix": "Il est lent et courtois, vouvoie même ses recrues et cite le règlement parce que cela le rassure. « Article quatorze. Enfin, je crois que c’est le quatorze. Asseyez-vous, je vais vérifier. »",
+  "voix": "Lent et courtois, il vouvoie même ses recrues. Le règlement le rassure, alors il le cite. « Article quatorze. Enfin, je crois que c’est le quatorze. Asseyez-vous, je vais vérifier. »",
   "scenarios": [
     "act-iii/dawn-of-cyrodiil"
   ]

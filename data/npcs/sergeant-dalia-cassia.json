@@ -11,47 +11,46 @@
     "act": "I",
     "location": "Fort Brisegrès, devant les casiers"
   },
-  "summary": "Dalia commande la garde de nuit de Fort Brisegrès, la forteresse de l’Empire où les personnages sont prisonniers au scénario 1. Elle s’est engagée à seize ans pour envoyer sa solde à ses parents, et depuis quatre mois on ne la paie plus. Quand le Thalmor attaque, elle comprend avant les autres que le fort est perdu. Elle ne pense plus alors qu’à sauver deux jeunes soldats blessés qu’elle ne peut pas porter seule. Si les évadés l’aident, elle est prête à les laisser partir et à les déclarer morts pour qu’on ne les cherche pas. Après la chute du fort, la Légion l’envoie à Anvil avec les survivants, et le groupe l’y retrouve au scénario 9. Au scénario 11, on l’a fait venir au bastion pour garder la porte du chantier.",
-  "appearance": "Une Impériale d’une trentaine d’années, pas très grande, large d’épaules. Son armure a été réparée si souvent que les plaques ne sont plus de la même couleur. Elle a le visage noir de suie, des cheveux bruns attachés à la va-vite, et elle tient debout par habitude plus que par force.",
-  "voix": "Elle a la voix cassée d’avoir crié et dit les choses franchement, avec les mots d’une soldate. « Toi, prends-le sous les bras. Doucement, il a la jambe foutue. » « Merci. Allez, ne traînez pas ici. »",
+  "summary": "Dalia commande la garde de nuit de Fort Brisegrès. Elle s’est engagée à seize ans pour envoyer sa solde à ses parents, et on ne la paie plus depuis quatre mois. Quand le Thalmor attaque, au scénario 1, elle comprend avant les autres que le fort est perdu. Il lui reste deux jeunes soldats blessés, et elle ne peut pas les porter seule. La Légion l’envoie ensuite à Anvil, où le groupe la retrouve au scénario 9, puis au bastion, où elle garde la porte du chantier au scénario 11.",
+  "appearance": "Une Impériale d’une trentaine d’années, pas très grande, large d’épaules. On a réparé son armure si souvent que les plaques ne sont plus de la même couleur. Elle a de la suie plein le visage et tient debout par habitude.",
+  "voix": "Une voix cassée d’avoir crié, des mots de soldate. « Toi, prends-le sous les bras. Doucement, il a la jambe foutue. » « Merci. Allez, ne traînez pas ici. »",
   "personality": [
     "Lucide",
     "Dure sans être cruelle",
     "Protectrice envers ses blessés"
   ],
   "goals": [
-    "Elle veut faire sortir les survivants du fort, à commencer par les deux blessés qui sont avec elle.",
-    "Elle essaie de retarder le Thalmor sans sacrifier d’autres soldats.",
-    "Elle refuse qu’on l’accuse d’avoir perdu le fort, alors que ses chefs n’ont jamais envoyé les renforts demandés."
+    "Sortir les survivants du fort, ses deux blessés d’abord.",
+    "Ne pas porter le chapeau. Ses chefs n’ont jamais envoyé les renforts qu’on leur demandait."
   ],
   "secrets": [
-    "Elle a vu sur le bureau du capitaine Varo l’ordre de garder un prisonnier en secret, Ammar al-Rihad. Elle n’en a parlé à personne.",
-    "C’est elle qui tient le registre des prisonniers et la liste des morts du fort. Elle peut y écrire ce qu’elle veut, on la croira."
+    "Sur le bureau du capitaine Varo, elle a vu l’ordre de garder un prisonnier au secret, Ammar al-Rihad. Elle n’en a parlé à personne.",
+    "Elle tient le registre des prisonniers et la liste des morts. Elle peut y écrire ce qu’elle veut, on la croira."
   ],
   "useInPlay": [
-    "Au scénario 1, si les personnages l’aident à porter ses blessés à l’infirmerie, elle leur rend leurs affaires et écrit sur le registre qu’ils sont morts dans l’incendie. Le Thalmor consulte ce registre en partant. Il croit les prisonniers morts, et l’avis de recherche affiché au scénario 3 ne donne donc pas leurs noms.",
-    "Au scénario 9, elle défend le port d’Anvil et reconnaît les personnages. Si on l’a aidée, ses deux soldats sont vivants. Si on a refusé, ou si le groupe ne l’avait pas croisée, l’un des deux est mort.",
-    "Si elle est morte à Brisegrès, le caporal Tarn tient son rôle au scénario 9."
+    "Au scénario 1, si le groupe porte ses blessés à l’infirmerie, elle rend les affaires de chacun et inscrit tout le monde parmi les morts. Le Thalmor lit ce registre en partant. Au scénario 3, l’avis de recherche ne donne aucun nom.",
+    "Au scénario 9, elle défend le port d’Anvil et reconnaît les personnages. S’ils l’ont aidée, ses deux soldats sont vivants. Sinon, l’un des deux est mort.",
+    "Si elle est morte à Brisegrès, le caporal Tarn prend sa place au scénario 9."
   ],
   "hooks": [
-    "Au scénario 3, si elle les a déclarés morts, elle leur envoie un billet pour les prévenir. Un homme du Conseil des Anciens est venu vérifier la liste des morts. C’est le conseiller Daro qui l’envoyait, et le groupe rencontrera Daro au scénario 8.",
-    "Au scénario 15, si elle est en vie, elle vient chez un personnage avec le vieux registre de Fort Brisegrès et lui tend la plume pour corriger la ligne à son nom. Elle rapporte aussi la lettre qu’elle devait envoyer si le groupe ne revenait pas de la lune."
+    "Au scénario 3, si elle les a déclarés morts, elle les prévient par un billet. Un homme est venu vérifier la liste pour le conseiller Daro, du Conseil des Anciens. Le groupe rencontrera Daro au scénario 8.",
+    "Au scénario 15, si elle est en vie, elle arrive chez un personnage avec le vieux registre et lui tend la plume pour corriger la ligne à son nom. Elle rapporte aussi la lettre à envoyer si le groupe ne revenait pas de la lune."
   ],
   "connections": [
     {
       "slug": "captain-rorik-varo",
       "relation": "sous les ordres de",
-      "note": "C’est son capitaine à Fort Brisegrès. Elle le respecte, même si elle n’approuve plus toutes ses décisions."
+      "note": "Son capitaine à Brisegrès. Elle le respecte, même si elle n’approuve plus tous ses ordres."
     },
     {
       "slug": "justiciar-larethil",
       "relation": "ennemie",
-      "note": "Elle a vu cette officière mener l’attaque du fort et peut témoigner que le Thalmor en est responsable."
+      "note": "Elle l’a vue mener l’attaque du fort et peut en témoigner."
     },
     {
       "slug": "captain-olvar-reet",
       "relation": "sous ses ordres à Anvil",
-      "note": "Il commande le port d’Anvil, où la Légion l’a envoyée après la chute du fort. Il lui confie les postes les plus durs."
+      "note": "Il commande le port d’Anvil et lui confie les postes les plus durs."
     }
   ],
   "tags": [

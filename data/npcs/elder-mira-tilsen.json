@@ -11,41 +11,41 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes (la Récolte de nuit)"
   },
-  "summary": "Mira a passé toute sa vie à Val-aux-Gerbes, un hameau à moins d’une journée de la grande ville de l’acte II. Elle y a accouché la moitié des habitants et en a marié beaucoup d’autres, dont les Orsel, un couple qu’elle a retrouvé étranglé un matin, après le passage de pillards. Elle est allée elle-même demander de l’aide à la ville, où on l’a fait attendre trois heures avant de la renvoyer. Elle en est revenue furieuse et elle a organisé une quête pour payer des gens capables de défendre le hameau. Au scénario 5, c’est elle qui reçoit le groupe dans sa cuisine et lui confie ce travail. Elle a peur elle aussi, mais elle le cache pour ne pas inquiéter les autres.",
-  "appearance": "C’est une Bretonne de plus de soixante-dix ans, petite et encore solide, un peu voûtée par le travail des champs. Elle porte un manteau rapiécé par-dessus son tablier. Son visage est très ridé, ses mains sont crevassées, et elle a noué ses cheveux gris à la va-vite, parce qu’elle dort mal depuis une semaine.",
-  "voix": "Elle parle simplement, sans détour, et elle répète les choses auxquelles elle tient. « Ils ont laissé le grain. Je vous le dis, ils ont laissé le grain. » Quand elle a de la peine, elle change de sujet et propose à manger.",
+  "summary": "Mira a mis au monde la moitié de Val-aux-Gerbes. Un matin, après le passage de pillards, elle a trouvé étranglés les Orsel, un couple qu’elle avait marié. En ville, on l’a fait attendre trois heures avant de la renvoyer. Elle est rentrée furieuse et elle a fait une quête. Au scénario 5, elle reçoit le groupe dans sa cuisine.",
+  "appearance": "Une Bretonne de plus de soixante-dix ans, petite et encore solide, un manteau rapiécé par-dessus son tablier. Ses mains sont crevassées et ses cheveux gris noués à la va-vite. Elle dort mal depuis une semaine.",
+  "voix": "Elle parle sans détour et répète ce qui compte pour elle. « Ils ont laissé le grain. Je vous le dis, ils ont laissé le grain. » Quand elle a de la peine, elle change de sujet et propose à manger.",
   "personality": [
     "Pratique",
-    "Protectrice",
+    "Protectrice, elle cache sa peur pour ne pas inquiéter les autres",
     "Méfiante tant qu’on n’a rien prouvé"
   ],
   "goals": [
     "Elle veut que ces visites nocturnes s’arrêtent et que personne d’autre ne meure.",
     "Elle voudrait enterrer les Orsel comme il faut.",
-    "Elle ne veut pas que ses questions attirent sur le hameau des gens plus dangereux que ces pillards."
+    "Elle a peur d’attirer sur le hameau des gens plus dangereux que ces pillards, à force de poser des questions."
   ],
   "secrets": [
-    "Elle a remarqué que les pillards laissaient le grain. Ils cherchent donc autre chose. Elle ne l’a pas dit en ville, de peur qu’on se moque d’elle.",
-    "L’an dernier, un homme bien habillé est passé demander si quelqu’un gardait de la « ferraille des Nains », c’est-à-dire des objets dwemers. Elle a répondu non. Elle se demande maintenant s’il y a un rapport avec les pillards, et elle a raison, car c’est le Thalmor qui les paie."
+    "Les pillards ont laissé le grain. Ils cherchent donc autre chose. En ville, elle n’en a rien dit, de peur qu’on se moque d’elle.",
+    "L’an dernier, un homme bien habillé est venu demander si quelqu’un gardait de la « ferraille des Nains », des objets dwemers. Elle a répondu non. Elle soupçonne maintenant un rapport avec les pillards, et elle a raison. Le Thalmor les paie."
   ],
   "useInPlay": [
-    "C’est elle qui confie le travail au groupe. La bourse qu’elle tend contient les économies de onze familles.",
-    "Si le hameau est débarrassé de ses pillards, elle offre au groupe un toit en dehors de la ville et les nouvelles de la campagne."
+    "Elle confie le travail au groupe et lui tend une bourse. Dedans, il y a les économies de onze familles.",
+    "Si le groupe débarrasse le hameau de ses pillards, elle lui offre un toit en dehors de la ville et les nouvelles de la campagne."
   ],
   "hooks": [
-    "Si Skerr, l’homme qui a étranglé les Orsel, est livré au hameau, elle demande aux personnages de décider de son sort devant tout le monde.",
-    "Les Orsel sont morts parce que les pillards cherchaient un coffret caché chez leur voisin Odran. Avant le départ du groupe, elle lui demande pourquoi on s’en est pris à eux. Si les personnages lui cachent ce qu’ils savent et qu’elle l’apprend plus tard, elle leur en voudra."
+    "Si le groupe livre Skerr, l’homme qui a étranglé les Orsel, elle demande aux personnages de décider de son sort devant tout le monde.",
+    "Les pillards cherchaient un coffret caché chez Odran, le voisin des Orsel. Avant le départ du groupe, elle demande pourquoi on s’en est pris à eux. Si les personnages se taisent et qu’elle l’apprend plus tard, elle leur en voudra."
   ],
   "connections": [
     {
       "slug": "farmer-hadrin-sel",
       "relation": "le protège",
-      "note": "Odran habite à côté de la maison des Orsel. Elle le protège comme les autres, tout en sentant bien qu’il lui cache quelque chose."
+      "note": "Odran habite à côté de la maison des Orsel. Elle le protège comme les autres, et elle sent bien qu’il lui cache quelque chose."
     },
     {
       "slug": "bandit-captain-ronvek",
       "relation": "sa victime",
-      "note": "C’est le chef des pillards. Elle ne l’a jamais vu et ne connaît de lui que des traces dans un champ."
+      "note": "Elle n’a jamais vu le chef des pillards. Elle ne connaît de lui que des traces dans un champ."
     }
   ],
   "scenarios": [

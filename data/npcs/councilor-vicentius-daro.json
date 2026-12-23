@@ -12,8 +12,8 @@
     "act": "III",
     "location": "Cité impériale, salle des Sceaux"
   },
-  "summary": "Vicentius Daro siège depuis plus de vingt ans au Conseil des Anciens, qui gouverne l’Empire avec l’empereur. Il garde les sceaux officiels, ce qui lui permet de financer un projet ou de le faire disparaître des registres. Il a vu les habitants de la capitale se révolter après la Grande Guerre, et le souvenir de ces émeutes lui fait encore peur. C’est pourquoi il a fait enfermer Ammar al-Rihad en secret, avant le scénario 1, quand cet homme est venu apporter un dossier qui pouvait déclencher une nouvelle guerre. Le groupe le rencontre au scénario 8, à la Cité impériale, où il fait partie des cinq puissants prêts à l’aider. Il protégera les personnages tant que leur projet de vaisseau reste secret. Si l’affaire devient publique, il les abandonnera, avec de vrais regrets.",
-  "appearance": "C’est un homme d’environ soixante-dix ans, corpulent, qui se déplace lentement et s’assoit dès qu’il le peut. Il porte la robe pourpre du Conseil, ample et très bien coupée. Son visage rond et ses joues roses lui donnent l’air d’un grand-père, et beaucoup de gens s’y sont laissé prendre.",
+  "summary": "Daro siège depuis plus de vingt ans au Conseil des Anciens et garde les sceaux de l’Empire. D’un tampon, il finance un projet ou le fait disparaître. Il a vu la capitale se soulever après la Grande Guerre et il en a encore peur. Au scénario 8, il propose son aide au groupe. Si l’affaire devient publique, il l’abandonnera avec de vrais regrets.",
+  "appearance": "Un homme corpulent d’environ soixante-dix ans, en robe pourpre, qui s’assoit dès qu’il peut. Avec son visage rond et ses joues roses, on dirait un grand-père, et beaucoup de gens s’y sont laissé prendre.",
   "voix": "Il parle lentement, offre à manger et change de sujet quand une question le gêne. « Reprenez une poire, elles viennent de chez ma sœur. Nous disions donc que vous aviez cette tablette avec vous ? »",
   "personality": [
     "Mesuré",
@@ -21,25 +21,25 @@
     "Prédateur en politique"
   ],
   "goals": [
-    "Il veut éviter la panique dans la capitale, et il est prêt à mentir pour cela.",
-    "Il veut enfermer dans un coffre du Conseil la tablette dwemer où sont gravés les plans du vaisseau, pour que personne ne puisse s’en servir sans son accord.",
-    "Il aimerait se servir du groupe contre ses rivaux, à commencer par la légate Serena Aquilios."
+    "Il veut éviter la panique dans la capitale, quitte à mentir.",
+    "Il veut enfermer dans un coffre du Conseil la tablette dwemer où sont gravés les plans du vaisseau.",
+    "Il aimerait utiliser le groupe contre ses rivaux, à commencer par la légate Serena Aquilios."
   ],
   "secrets": [
-    "C’est lui qui a signé la lettre ordonnant au capitaine Varo de cacher Ammar à Fort Brisegrès. Il l’avoue si on le lui demande, et il ajoute qu’il recommencerait. C’est lui aussi qui a envoyé un homme vérifier la liste des morts après l’incendie, pour savoir si le dossier circulait encore.",
-    "Après la chute du fort, le Conseil a ordonné aux survivants de parler d’un simple incendie. Daro craignait que la vérité ne déclenche la guerre.",
-    "Il sait qu’un bureau du palais laisse fuir des renseignements. Pour découvrir lequel, il envoie de fausses informations différentes à chacun et regarde laquelle ressort.",
-    "Quand la guerre éclate malgré tout, au scénario 9, il comprend que sa prudence a fait perdre un temps précieux à tout le monde et n’ose pas l’avouer."
+    "Il a signé la lettre ordonnant au capitaine Varo de cacher Ammar à Fort Brisegrès. Si on lui pose la question, il avoue et ajoute qu’il recommencerait. Après l’incendie, il a aussi envoyé un homme vérifier la liste des morts, pour savoir si le dossier circulait encore.",
+    "Après la chute du fort, le Conseil a ordonné aux survivants de parler d’un simple incendie. Daro craignait que la vérité déclenche la guerre.",
+    "Il sait qu’un bureau du palais laisse fuir des renseignements. Il envoie à chacun une fausse information différente et regarde laquelle ressort.",
+    "Au scénario 9, la guerre éclate malgré tout. Il comprend que sa prudence a fait perdre un temps précieux et n’ose pas l’avouer."
   ],
   "useInPlay": [
-    "Au scénario 8, il demande la tablette originale, ou à défaut le journal des Dwemers. En échange, il offre de l’or, l’accès aux archives, un vieil arsenal pour y construire le vaisseau et l’annulation du vote qui devait confisquer les trouvailles du groupe. Il rompt l’accord si l’affaire devient publique avant le départ du vaisseau.",
-    "Si le groupe possède la lettre trouvée chez Varo, elle donne +2 au test de Discours avec lui, car il ferait beaucoup pour qu’elle ne sorte pas de la pièce.",
-    "Au scénario 10, il ne se déplace pas. Sa lettre est lue devant le conseil du bastion, et il y demande que l’on ne dise rien à la population."
+    "Au scénario 8, il demande la tablette originale, ou à défaut le journal des Dwemers. Il offre de l’or, l’accès aux archives et un vieil arsenal pour construire le vaisseau. Il fait aussi annuler le vote qui devait confisquer les trouvailles du groupe. Si l’affaire devient publique avant le départ, il rompt l’accord.",
+    "La lettre trouvée chez Varo donne +2 au test de Discours avec lui. Il ferait beaucoup pour qu’elle ne sorte pas de la pièce.",
+    "Au scénario 10, il ne se déplace pas. On lit sa lettre devant le conseil du bastion, et il demande de ne rien dire à la population."
   ],
   "hooks": [
     "Il peut faire ouvrir au groupe des archives interdites, pour une heure et sous la surveillance d’un employé.",
-    "S’il a besoin d’un héros à montrer à la foule, ou d’un coupable à lui livrer, il donnera le nom d’un des personnages au crieur public.",
-    "Au scénario 15, si un accord avait été conclu avec lui, il rend la tablette à condition que l’affaire soit restée secrète jusqu’au départ. Sinon, il nie l’avoir jamais reçue."
+    "S’il lui faut un héros à montrer à la foule, ou un coupable à lui livrer, il donne le nom d’un des personnages au crieur public.",
+    "Au scénario 15, si le groupe avait un accord avec lui et si le secret a tenu jusqu’au départ, il rend la tablette. Sinon, il nie l’avoir jamais reçue."
   ],
   "connections": [
     {
@@ -50,7 +50,7 @@
     {
       "slug": "legate-serena-aquilios",
       "relation": "rivale au Conseil",
-      "note": "Ils s’opposent au Conseil depuis des années. Il la trouve honnête et dangereuse, et le lui a déjà dit."
+      "note": "Ils s’opposent au Conseil depuis des années. Il la trouve honnête et dangereuse, et il le lui a déjà dit."
     }
   ],
   "tags": [

@@ -11,47 +11,46 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots"
   },
-  "summary": "Brolin garde les cachots de Fort Brisegrès depuis dix ans. Il est venu de Bordeciel pour devenir soldat, on a fait de lui un gardien de prison, et il en veut depuis à tout le monde, à commencer par ses prisonniers. Comme il est mal payé, il se laisse acheter. Il touchait une part sur la contrebande de S’rifa, une Khajiite qui cachait ses marchandises dans le fort, puis il l’a dénoncée quand il a eu peur d’être découvert. Plus récemment, il a vendu un plan du fort à un marchand elfe, qui était en réalité un espion du Thalmor. Le groupe tombe sur lui au scénario 1, dans l’escalier des cachots, le soir de l’attaque. Il est terrorisé et il espère que les personnages le protégeront en échange de ses clés.",
-  "appearance": "Un gros Nordique d’une cinquantaine d’années, large d’épaules et vite essoufflé. Il a une barbe en désordre et un nez rougi par l’alcool. Son uniforme ne ferme plus tout à fait sur le ventre, et il descend les escaliers de travers à cause de ses genoux.",
-  "voix": "Il commence par menacer, s’embrouille et finit par demander de l’aide. « Vous, vous retournez dans… non, attendez, partez pas ! » « J’ai toujours été correct avec vous, moi, vous pouvez le dire. »",
+  "summary": "Brolin a quitté Bordeciel pour devenir soldat. On en a fait un gardien de prison, et depuis dix ans il en veut à tout le monde, surtout à ses prisonniers. Il est mal payé et il se laisse acheter. La nuit de l’attaque, au scénario 1, le groupe tombe sur lui dans l’escalier des cachots. Il est terrorisé, et il serre ses clés contre lui.",
+  "appearance": "Un gros Nordique d’une cinquantaine d’années, vite essoufflé, la barbe en désordre et le nez rougi par l’alcool. Son uniforme ne ferme plus sur le ventre. À cause de ses genoux, il descend les escaliers de travers.",
+  "voix": "Il menace, s’embrouille et finit par demander de l’aide. « Vous, vous retournez dans… non, attendez, partez pas ! » « J’ai toujours été correct avec vous, moi, vous pouvez le dire. »",
   "personality": [
     "Grossier",
     "Lâche",
     "Rancunier"
   ],
   "goals": [
-    "Il veut rester en vie, et cette nuit rien d’autre ne compte pour lui.",
-    "Il refuse de donner ses clés, parce que c’est la seule chose qu’il peut offrir contre une protection.",
-    "Il cherche quelqu’un à accuser à sa place, au cas où l’on découvrirait que les attaquants sont entrés grâce au plan qu’il a vendu."
+    "Sortir du fort vivant. Il n’a que ses clés à échanger contre une protection.",
+    "Trouver quelqu’un à accuser à sa place si l’on découvre comment les attaquants sont entrés."
   ],
   "secrets": [
-    "Un mois plus tôt, un marchand elfe très poli lui a acheté le plan des gaines d’entretien, d’étroits passages derrière les murs du fort. Ce marchand était l’agent Elyndor, un espion du Thalmor, et c’est grâce à ce plan qu’il est entré dans le fort. Brolin vient de le comprendre.",
-    "S’rifa le payait pour qu’il laisse passer sa contrebande. Quand il a senti qu’on allait découvrir leur arrangement, il est allé lui-même la dénoncer au capitaine Varo. C’est à cause de lui qu’elle est en prison."
+    "Le mois dernier, un marchand elfe très poli lui a acheté le plan des conduits, les passages étroits derrière les murs du fort. C’était Elyndor, un espion du Thalmor. Brolin vient de le comprendre.",
+    "S’rifa le payait pour laisser passer sa contrebande. Il a eu peur qu’on découvre leur arrangement et il est allé la dénoncer au capitaine Varo."
   ],
   "useInPlay": [
-    "Au scénario 1, si les personnages le rassurent et l’emmènent, il ouvre toutes les portes jusqu’à la poterne, la petite porte de derrière. En chemin, il avoue qu’il a vendu le plan, ce qui les prévient qu’un espion circule déjà dans les murs.",
-    "S’il est sorti du fort avec le groupe, il le quitte au début du scénario 2, dès les premiers rochers. Il n’a aucune envie de se réfugier chez les Rougegardes ni de marcher à côté de S’rifa. Si Quintus, le jeune soldat blessé, est là aussi, il part avec lui et le soutient.",
-    "Si les personnages lui prennent ses clés et l’abandonnent, il va trouver les soldats du Thalmor pour sauver sa peau et leur décrit les évadés. Au scénario 3, un avis de recherche affiché dans le village de Puits-Maigre donnera alors un portrait très ressemblant d’eux."
+    "Au scénario 1, si le groupe le rassure et l’emmène, il ouvre toutes les portes jusqu’à la poterne, la petite porte de derrière. En chemin, il avoue qu’il a vendu le plan. Les joueurs savent alors qu’un espion circule dans les murs.",
+    "S’il sort avec le groupe, il le quitte dès les premiers rochers du scénario 2. Il n’a aucune envie d’aller chez les Rougegardes, ni de marcher à côté de S’rifa. Si le jeune soldat blessé Quintus est là, Brolin le soutient et ils partent ensemble.",
+    "Si on lui prend ses clés et qu’on l’abandonne, il va décrire les évadés au Thalmor pour sauver sa peau. Au scénario 3, l’avis de recherche affiché à Puits-Maigre est très ressemblant."
   ],
   "hooks": [
-    "Si les personnages l’ont protégé, vous pouvez le leur faire retrouver en ville à l’acte II, portier d’un établissement mal famé. Il se souviendra qu’il leur doit un service.",
-    "S’il les a dénoncés, le Thalmor ne lui a jamais versé de récompense et il s’en plaint dans toutes les tavernes. Des personnages qui le cherchent peuvent le retrouver ainsi."
+    "Si le groupe l’a protégé, il peut réapparaître à l’acte II, portier d’un établissement mal famé. Il se souvient qu’il leur doit un service.",
+    "S’il les a dénoncés, le Thalmor ne l’a jamais payé, et il s’en plaint dans toutes les tavernes. On le retrouve facilement."
   ],
   "connections": [
     {
       "slug": "srifa",
       "relation": "ancien complice",
-      "note": "Elle le payait pour passer ses marchandises, et c’est lui qui l’a dénoncée. Il n’ose plus la regarder en face."
+      "note": "Elle le payait, il l’a dénoncée. Il n’ose plus la regarder en face."
     },
     {
       "slug": "captain-rorik-varo",
       "relation": "sous les ordres de",
-      "note": "Le capitaine commande le fort. Brolin a peur de lui et l’évite autant que possible."
+      "note": "Le capitaine du fort lui fait peur, et il l’évite."
     },
     {
       "slug": "operative-elyndor",
       "relation": "a vendu à",
-      "note": "Cet espion s’est fait passer pour un marchand et lui a acheté le plan des gaines. Brolin a déjà dépensé l’argent."
+      "note": "Il l’a pris pour un marchand. L’argent est déjà dépensé."
     }
   ],
   "tags": [

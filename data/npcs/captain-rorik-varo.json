@@ -10,37 +10,37 @@
     "act": "I",
     "location": "Fort Brisegrès, bureau du capitaine"
   },
-  "summary": "Varo commande Fort Brisegrès, une vieille forteresse que l’Empire a presque oubliée et où les personnages sont prisonniers au début de la campagne. Il a été un bon officier pendant la guerre, et il a mal vécu qu’on l’envoie là. Ses trente soldats n’ont pas touché leur solde depuis quatre mois. Le Conseil des Anciens, qui gouverne l’Empire avec l’empereur, lui a aussi ordonné de garder un prisonnier en secret, Ammar al-Rihad, sans lui dire pourquoi. Il a obéi et il en a honte. Au scénario 1, le groupe peut monter jusqu’à son bureau pendant l’attaque du Thalmor. Il y brûle ses papiers dans son poêle et commence à deviner que ses hommes meurent à cause de ce prisonnier.",
-  "appearance": "Un Impérial de cinquante ans passés, grand et lourd, avec des cheveux gris coupés court. Il a enfilé sa cuirasse par-dessus sa chemise de nuit, dans la précipitation, et les sangles sont mal fermées. Ses yeux sont rougis par la fumée et par le manque de sommeil.",
-  "voix": "Il a l’habitude de donner des ordres et crie avant de réfléchir, puis sa voix retombe et il parle comme un homme fatigué. « Qui vous a permis d’entrer ? Non, laissez. Fermez la porte, au moins. »",
+  "summary": "Varo commande Fort Brisegrès, une vieille forteresse que l’Empire a presque oubliée. Ses trente soldats attendent leur solde depuis quatre mois. Sur ordre du Conseil des Anciens, il cache un prisonnier, Ammar al-Rihad, et il en a honte. Au scénario 1, pendant l’attaque, il brûle ses papiers et commence à deviner pourquoi ses hommes meurent.",
+  "appearance": "Un Impérial de cinquante ans passés, grand et lourd, les yeux rougis par la fumée. Il a enfilé sa cuirasse par-dessus sa chemise de nuit et mal fermé les sangles.",
+  "voix": "Il crie avant de réfléchir, puis sa voix retombe et on entend un homme fatigué. « Qui vous a permis d’entrer ? Non, laissez. Fermez la porte, au moins. »",
   "personality": [
     "Pragmatique",
     "Cassant quand il a peur",
     "Honnête si on lui laisse une issue"
   ],
   "goals": [
-    "Il veut sortir vivants le plus possible de ses soldats, dont il se sent responsable.",
-    "Il voudrait savoir qui est vraiment Ammar et pourquoi on lui a demandé de le cacher.",
-    "Il devra expliquer à ses chefs comment il a perdu le fort. S’il ne croit pas les personnages, il les accusera d’avoir aidé les attaquants."
+    "Il veut sortir de là avec le plus de soldats vivants possible.",
+    "Il voudrait savoir qui est Ammar et pourquoi on le lui fait cacher.",
+    "Il devra expliquer la perte du fort à ses chefs. S’il ne croit pas les personnages, il les accusera d’avoir aidé les attaquants."
   ],
   "secrets": [
-    "Il a gardé la lettre qui lui ordonne de cacher Ammar, et elle est posée sur la table de son bureau. Elle est signée du conseiller Daro. Elle prouve donc qu’un dirigeant de l’Empire connaissait le dossier volé au Thalmor et a voulu l’étouffer.",
-    "Il a demandé quatre fois des renforts et des réparations pour le fort. On les lui a toujours refusés et il n’a pas osé le dire à ses hommes."
+    "La lettre qui lui ordonne de cacher Ammar est posée sur la table de son bureau, signée du conseiller Daro. Elle prouve qu’un dirigeant de l’Empire connaissait le dossier volé au Thalmor et a voulu l’étouffer.",
+    "Il a demandé quatre fois des renforts et des réparations. On a toujours refusé, et il n’a pas osé le dire à ses hommes."
   ],
   "useInPlay": [
     "Cette scène du scénario 1 est facultative. Elle disparaît au quatrième cran de l’horloge, quand la tour sud s’effondre avec le bureau.",
-    "Si les personnages arrivent à le convaincre qu’ils ont le même ennemi (Discours DD 12, avec +2 s’ils montrent le cachet du dossier), il leur donne lui-même la lettre de Daro. Il ordonne aussi à ses archers de tirer sur les soldats du Thalmor dans la cour et interdit à ses hommes de poursuivre les évadés, qui auront plus d’avance au scénario 2.",
-    "Si on le vole, qu’on l’attaque ou qu’on échoue à le convaincre, il croit que les évadés sont complices de l’attaque et envoie ses soldats à leur poursuite. Quatre d’entre eux les rattrapent dans les collines au scénario 2."
+    "Pour le convaincre qu’ils ont le même ennemi, Discours DD 12, +2 en montrant le cachet du dossier. Il donne alors la lettre de Daro et fait tirer ses archers sur le Thalmor dans la cour. Il interdit aussi à ses hommes de poursuivre les évadés, qui auront plus d’avance au scénario 2.",
+    "Si on le vole, si on l’attaque ou si le jet échoue, il prend les évadés pour des complices et lance ses soldats derrière eux. Quatre les rattrapent dans les collines au scénario 2."
   ],
   "hooks": [
-    "S’il survit, la Légion le met aux arrêts pour avoir perdu son fort. Au scénario 8, la légate Serena demande aux personnages ce qui s’est vraiment passé là-haut, et leur témoignage peut l’aider.",
-    "Si les personnages ont sa lettre, elle leur sert au scénario 8, à la Cité impériale. Elle donne +2 pour convaincre le conseiller Daro, qui ne veut pas qu’elle circule, et +2 pour convaincre Serena, à qui le Conseil n’avait rien dit."
+    "S’il survit, la Légion le met aux arrêts pour avoir perdu son fort. Au scénario 8, la légate Serena demande aux personnages ce qui s’est vraiment passé là-haut. Leur témoignage peut l’aider.",
+    "La lettre ressert au scénario 8, à la Cité impériale. Elle donne +2 pour convaincre Daro, qui ne veut pas qu’elle circule. Elle donne aussi +2 avec Serena, à qui le Conseil n’avait rien dit."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
       "relation": "ennemie",
-      "note": "Cette officière du Thalmor attaque son fort et tue ses soldats, et il n’a pas assez d’hommes pour lui résister."
+      "note": "Cette officière du Thalmor attaque son fort et tue ses soldats. Il n’a pas assez d’hommes pour lui résister."
     },
     {
       "slug": "ammar-al-rihad",
@@ -55,7 +55,7 @@
     {
       "slug": "warden-brolin",
       "relation": "supérieur de",
-      "note": "C’est le gardien de ses cachots. Il le trouve malhonnête et lâche, mais il n’a personne pour le remplacer."
+      "note": "Le gardien de ses cachots est malhonnête et lâche. Varo le sait, et il n’a personne pour le remplacer."
     }
   ],
   "tags": [

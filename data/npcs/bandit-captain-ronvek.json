@@ -11,47 +11,47 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes (la Récolte de nuit)"
   },
-  "summary": "Ronvek a servi dix ans dans la Légion et il en est parti sans solde ni pension, comme beaucoup d’autres. Il s’est mis à piller avec quatre anciens camarades, en s’efforçant de ne blesser personne. Un acheteur l’a engagé pour retrouver un coffret de fragments dwemers caché dans le hameau de Val-aux-Gerbes. Il avait interdit de tuer, mais l’un de ses hommes, Skerr, a étranglé un couple dans son lit, les Orsel. Ronvek a honte de ce meurtre et n’a pas osé punir Skerr, parce qu’il a peur de lui et qu’il a besoin de tous ses hommes pour finir le travail. Le groupe le rencontre au scénario 5, s’il accepte de débarrasser le hameau de ses pillards.",
-  "appearance": "C’est un Nordique large d’épaules, proche de la cinquantaine, avec une barbe blonde qui grisonne. Il porte une armure légère noircie à la suie et un foulard qu’il remonte sur sa bouche. La nuit, il se couvre les joues de cendre pour passer pour un draugr, un mort-vivant des vieux tombeaux. Sans la cendre, on voit surtout un homme fatigué.",
-  "voix": "Il donne des ordres courts, à voix basse, et il répète souvent la même chose quand il est inquiet. « On prend le coffret et on s’en va. J’ai dit on s’en va. » S’il discute, il parle franchement et ne cherche pas à se faire passer pour meilleur qu’il n’est.",
+  "summary": "Après dix ans de Légion, Ronvek est parti sans solde ni pension. Il pille avec quatre anciens camarades. Un acheteur l’a engagé pour retrouver un coffret dwemer à Val-aux-Gerbes. Il avait interdit de tuer, et son homme Skerr a étranglé les Orsel dans leur lit. Ronvek a honte. Il a aussi peur de Skerr, et il ne l’a pas puni.",
+  "appearance": "Un Nordique large d’épaules, proche de la cinquantaine, la barbe blonde qui grisonne. La nuit, il se couvre les joues de cendre pour passer pour un draugr, un mort-vivant. Sans la cendre, on voit surtout un homme fatigué.",
+  "voix": "Il donne des ordres courts, à voix basse, et se répète quand il est inquiet. « On prend le coffret et on s’en va. J’ai dit on s’en va. » Si on discute, il parle franchement et ne se cherche pas d’excuses.",
   "personality": [
     "Froid et pratique",
     "Sans goût pour la cruauté",
-    "Prompt à la retraite"
+    "Vite parti quand ça tourne mal"
   ],
   "goals": [
-    "Il veut être payé, parce qu’il doit de l’argent à ses hommes.",
-    "Il doit livrer le coffret intact à son acheteur, et il ne l’a toujours pas trouvé.",
-    "Il refuse d’être pendu pour les meurtres que Skerr a commis."
+    "Il veut être payé. Il doit de l’argent à ses hommes.",
+    "Il doit livrer le coffret intact, et il ne l’a toujours pas trouvé.",
+    "Il refuse d’être pendu pour les meurtres de Skerr."
   ],
   "secrets": [
-    "Son acheteur, un homme vêtu de gris, l’attend à la borne sept, une vieille borne de pierre sur le chemin des mines. Cet homme est un employé de Vaelor, l’agent du Thalmor. Le billet qu’il a remis à Ronvek porte le même cachet que le dossier des personnages, trois plumes autour d’un œil.",
-    "Au dos de ce billet, Ronvek a noté les mots « tablette » et « vaisseau éthernautique », que l’acheteur avait prononcés devant lui. Il ne sait pas ce qu’ils veulent dire.",
-    "C’est lui qui a lancé la rumeur des draugr, les morts-vivants des vieux tombeaux, afin que les gens restent enfermés chez eux."
+    "Son acheteur, un homme en gris, l’attend à la borne sept, une vieille pierre sur le chemin des mines. Il travaille pour Vaelor, l’agent du Thalmor. Son billet porte le même cachet que le dossier des personnages, trois plumes autour d’un œil.",
+    "Au dos du billet, Ronvek a noté deux mots entendus chez l’acheteur, « tablette » et « vaisseau éthernautique ». Il ne sait pas ce qu’ils veulent dire.",
+    "Il a lancé lui-même la rumeur des draugr, pour que les gens restent enfermés chez eux."
   ],
   "useInPlay": [
-    "On peut arrêter le combat en lui parlant, avec un test de Discours DD 13, et +2 si quelqu’un accuse Skerr du meurtre.",
-    "Il porte sur lui le billet de l’acheteur, avec un croquis du chemin qui part de la borne sept. C’est le renseignement que le groupe cherche au scénario 5 pour trouver la ruine de l’Airain creux."
+    "Le groupe le croise au scénario 5, s’il accepte de défendre le hameau. On peut arrêter le combat en lui parlant, avec un test de Discours DD 13, et +2 si quelqu’un accuse Skerr du meurtre.",
+    "Il porte sur lui le billet de l’acheteur et un croquis du chemin qui part de la borne sept. Le groupe en a besoin pour trouver la ruine de l’Airain creux."
   ],
   "hooks": [
-    "Il accepte de livrer Skerr si on le laisse partir. Il faudra ensuite que le hameau décide quoi faire de l’assassin.",
-    "S’il s’échappe sans avoir été payé, vous pouvez le faire revenir plus tard, soit pour proposer ses services au groupe, soit pour se venger."
+    "Il livre Skerr si on le laisse partir. Le hameau devra ensuite décider quoi faire de l’assassin.",
+    "S’il s’échappe sans avoir été payé, faites-le revenir plus tard. Il cherchera du travail auprès du groupe, ou une revanche."
   ],
   "connections": [
     {
       "slug": "fence-lysa-venn",
       "relation": "lui revend son butin",
-      "note": "Cette receleuse de la grande ville lui rachète son butin. Elle paie mal, mais elle paie toujours."
+      "note": "Cette receleuse de la grande ville rachète son butin. Elle paie mal, mais elle paie toujours."
     },
     {
       "slug": "farmer-hadrin-sel",
       "relation": "cherche son coffret",
-      "note": "C’est Odran qui possède le coffret. Ronvek l’a cru chez les Orsel, ses voisins, et ils en sont morts."
+      "note": "Odran possède le coffret. Ronvek l’a cru chez les Orsel, ses voisins, et ils en sont morts."
     },
     {
       "slug": "elder-mira-tilsen",
       "relation": "pille son hameau",
-      "note": "Il pille le hameau dont elle est la doyenne. Il a laissé le grain aux habitants en pensant que cela rendrait la chose moins grave."
+      "note": "Il pille le hameau dont elle est la doyenne. Il a laissé le grain aux habitants, en se disant que ce serait moins grave."
     }
   ],
   "stats": {

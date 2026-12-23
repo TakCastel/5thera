@@ -16,7 +16,12 @@ export default function Page() {
       />
       <div className="content mb-12">
         <p>
-          Chaque scénario occupe une séance de trois à cinq heures et commence là où le précédent s’est arrêté. Avant de préparer le premier, lisez <Link href="/campagne">la page de la campagne</Link>, qui raconte toute l’histoire et ses raisons. La page de chaque acte vous dit ensuite d’où viennent les personnages, où ils vont et ce que vous devez noter en chemin.
+          Comptez une séance de trois à cinq heures par scénario. Chacun reprend là où le précédent s’est arrêté.
+        </p>
+        <p>
+          Avant de préparer le premier, lisez <Link href="/campagne">la page de la campagne</Link>, qui raconte toute
+          l’histoire. Ouvrez ensuite la page de l’acte que vous allez jouer. Vous y trouverez d’où viennent les personnages, où
+          ils vont et ce qu’il faut noter en chemin.
         </p>
       </div>
       {ACTS.map((act) => (
