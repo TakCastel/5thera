@@ -2,11 +2,9 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Adversaires } from '@/components/Adversaires'
 import { ALire } from '@/components/ALire'
-import { Autrement } from '@/components/Autrement'
 import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
-import { Choix } from '@/components/Choix'
 import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
@@ -17,451 +15,267 @@ export const metadata: Metadata = { title: 'La Nuit où Brisegrès brûla' }
 export default function Page() {
   return (
     <ScenarioPage id="act-i/prison-escape">
-      <BookSection title="L’essentiel">
+      <BookSection title="Introduction">
         <p>
-          Ce soir, vos joueurs s’évadent d’une prison qui s’écroule. Des soldats hauts-elfes ont attaqué le fort en pleine nuit, le feu gagne les étages, et les grilles des cellules se descellent.
+          Ce scénario ouvre la campagne. Les personnages y sont prisonniers de Fort Brisegrès, une forteresse impériale isolée dans les montagnes, la nuit où des soldats hauts-elfes la prennent d’assaut. Ils doivent s’en échapper avant que l’incendie ne la fasse s’effondrer.
         </p>
         <p>
-          Ils pourraient filer droit vers la sortie. Seulement, leurs affaires sont à l’étage, un soldat de dix-neuf ans appelle à l’aide sous une poutre, et un espion vole les papiers que les elfes sont venus chercher. Chaque détour coûte du temps, et quelques jets ratés suffisent à leur fermer une porte. Donnez-leur envie de rester alors qu’ils devraient courir, annoncez le prix de chaque détour, et laissez-les se disputer.
+          La sortie est à leur portée dès les premières minutes, mais le fort leur offre plusieurs raisons de s’attarder. Leurs affaires sont enfermées à l’étage, un soldat blessé appelle à l’aide, et les documents que recherchent les assaillants se trouvent encore dans le bâtiment. Ce que les personnages choisissent de sauver cette nuit-là aura des conséquences pendant toute la campagne.
+        </p>
+
+        <BookHeading>Contexte</BookHeading>
+        <p>
+          <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj> était le comptable d’un riche marchand. En tenant ses registres, il a découvert que les Hauts-Elfes achetaient en secret des centaines de pièces de machines anciennes. Il a volé trois documents qui le prouvaient et les a remis à l’Empire. Celui-ci, qui craint par-dessus tout une nouvelle guerre contre les Hauts-Elfes, a étouffé l’affaire. Il a enfermé Ammar à Fort Brisegrès et entreposé ses documents sur place, dans un étui de cuir que cette campagne appelle <strong>le dossier</strong>.
+        </p>
+        <p>
+          Le Thalmor, la faction qui gouverne les Hauts-Elfes, a fini par retrouver sa trace. Il a envoyé la justicière <Pnj slug="justiciar-larethil">Larethil</Pnj> à la tête d’une douzaine de soldats, avec l’ordre de récupérer Ammar et le dossier, puis d’éliminer tous les témoins.
+        </p>
+        <p>
+          Les pièces achetées servent à reconstruire le Numidium, un géant de métal capable de raser une ville. Personne au fort ne le sait, et les personnages ne le découvriront qu’au scénario 10.
         </p>
       </BookSection>
 
-      <BookSection title="Ce que les joueurs ne savent pas">
+      <BookSection title="Préparer la partie">
         <p>
-          Toute cette attaque vise un seul homme. <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, le comptable d’un marchand, a découvert que les Hauts-Elfes achetaient en secret, à prix d’or, des pièces de machines millénaires. Il a volé trois feuilles qui le prouvaient et les a portées à l’Empire, persuadé qu’on le remercierait.
+          Avant de commencer, demandez à chaque joueur pourquoi son personnage a été emprisonné et quel objet lui a été confisqué à son arrivée. Si vous avez joué l’arrivée au fort décrite dans l’<Link href="/campagne/scenarios/act-i">acte I</Link>, vous connaissez déjà ces réponses. Les objets confisqués se trouvent dans la salle des casiers (zone 2).
         </p>
-        <p>
-          Mais l’Empire avait signé la paix, et ces trois feuilles risquaient de rallumer la guerre. Il a donc enfermé Ammar à Fort Brisegrès, une prison qui garde un col oublié entre les provinces de Cyrodiil et de Lenclume. Les trois feuilles y sont aussi, dans un étui de cuir rangé à l’étage avec les affaires des prisonniers. Dans toute la suite, cet étui s’appelle « le dossier ».
-        </p>
-        <p>
-          Le Thalmor, le parti au pouvoir chez les Hauts-Elfes, a fini par retrouver Ammar. Cette nuit, il envoie <Pnj slug="justiciar-larethil">Larethil</Pnj>, une de ses justicières, avec une douzaine de soldats et un espion. Elle doit reprendre l’homme et le dossier, puis faire tuer tous les témoins, et vos joueurs en font partie.
-        </p>
-        <p>
-          Gardez le dernier secret pour vous. Avec ces pièces, le Thalmor reconstruit le Numidium, un géant de métal capable d’écraser une ville en marchant dessus. Les joueurs ne l’apprendront que bien plus tard. S’ils demandent ce soir à quoi servent les machines, répondez que personne au fort ne le sait.
-        </p>
+        <Plan id="act-i/prison-escape" cle="fort" />
+
+        <RuleBox title="L’horloge du fort" label="Règle">
+          <p>
+            Le temps dont disposent les personnages est représenté par une horloge de six crans. Lorsqu’ils sortent de leur cellule, dessinez un cercle divisé en six parts et placez-le à la vue de tous. Chaque fois que le groupe perd du temps, cochez un cran. L’horloge s’arrête pendant les combats.
+          </p>
+          <p>
+            Annoncez toujours aux joueurs le coût d’une action avant qu’ils ne se décident. Les effets suivants se produisent lorsque l’horloge atteint le nombre de crans indiqué.
+          </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li><strong>2 crans.</strong> La fumée envahit les couloirs. Les personnages subissent un malus de -2 aux jets de Perception.</li>
+            <li><strong>4 crans.</strong> La tour sud s’effondre et la zone 4 devient inaccessible. Si les personnages n’ont pas pris le dossier, l’espion Elyndor s’enfuit avec.</li>
+            <li><strong>5 crans.</strong> Larethil quitte le fort avec Ammar.</li>
+            <li><strong>6 crans.</strong> L’égout s’effondre et ne peut plus servir d’issue. Chaque personnage doit réussir un jet d’Athlétisme DD 12 ou subir 1d6 dégâts, causés par la chute de pierres.</li>
+          </ul>
+        </RuleBox>
+        <RuleBox title="Réussites et échecs" label="Règle">
+          <p>
+            Dans ce scénario, un jet n’est un échec que s’il manque au moins 5 points pour atteindre le DD. S’il en manque de 1 à 4, l’action réussit malgré tout, mais entraîne une complication mineure de votre choix. Sauf indication contraire, un échec coûte 1 cran. Le détail se trouve dans <Link href="/regles">les règles</Link>.
+          </p>
+        </RuleBox>
       </BookSection>
 
-      <BookSection title="Avant de commencer">
+      <BookSection title="1. Les cachots">
         <p>
-          Il vous faut deux réponses de chaque joueur : pourquoi son personnage est en prison, et quel objet on lui a confisqué. Vous les avez déjà si vous avez joué l’arrivée au fort, sur la page de l’acte I. Notez les objets, ils attendent leurs propriétaires dans la salle des casiers.
+          L’aventure commence dans les cachots, sous le bâtiment principal. Les personnages y sont détenus depuis plusieurs semaines. Ils partagent la même cellule, ou deux cellules voisines s’ils sont nombreux. Ils portent aux poignets des fers qui leur imposent un malus de -2 aux jets d’Athlétisme, et n’ont pour toute arme qu’une chaîne ou un barreau descellé, qui inflige 1d6 dégâts.
         </p>
-        <p>
-          Les personnages partagent une cellule, ou deux cellules voisines s’ils sont nombreux. Ils portent des fers aux poignets, et ces fers leur donnent -2 à leurs jets d’Athlétisme. Comme arme, ils n’ont qu’une chaîne ou un barreau arraché, qui inflige 1d6 dégâts.
-        </p>
-      </BookSection>
-
-      <BookSection title="Réveil dans les cachots">
-        <p>Baissez un peu la lumière si vous le pouvez, et lisez ce texte.</p>
+        <p>Lorsque les joueurs sont prêts, lisez ou paraphrasez le texte suivant.</p>
         <ALire>
           <p>
-            Il fait nuit, il fait froid, et vous dormiez. Au fond du couloir des cachots, une seule torche brûle encore. En face de votre cellule, deux mains sont posées sur une grille. Quelqu’un d’autre est réveillé.
+            Un choc sourd vous tire du sommeil. De la poussière tombe du plafond, et la torche du couloir vacille. En face de votre cellule, deux mains sont posées sur une grille. Vous n’êtes pas seuls à vous être réveillés.
           </p>
           <p>
-            Là-haut, un homme crie. Puis un choc énorme secoue le fort, le sol se soulève sous votre paillasse, et de la poussière vous tombe dans les yeux. Des bottes courent au-dessus de vos têtes.
-          </p>
-          <p>
-            Les cris s’arrêtent les uns après les autres, et bientôt vous n’entendez plus que des voix très calmes, qui parlent elfique et se rapprochent de l’escalier. Un deuxième choc fend le mur. En face de vous, la grille s’arrache de la pierre et tombe dans le couloir.
+            À l’étage, des hommes crient et des lames s’entrechoquent, puis les voix se taisent les unes après les autres. Un second choc ébranle les murs. De l’autre côté du couloir, la grille s’arrache de la pierre et s’abat sur les dalles.
           </p>
         </ALire>
         <Plan id="act-i/prison-escape" cle="cachots" />
         <p>
-          Les deux mains appartenaient à <Pnj slug="srifa">S’rifa</Pnj>, une contrebandière maigre et grise, qui enjambe la grille et se retrouve libre avant tout le monde. C’est une Khajiite, du peuple des hommes-chats, et comme beaucoup des siens, elle ne dit pas « je », elle dit « S’rifa ».
+          La cellule d’en face est celle de <Pnj slug="srifa">S’rifa</Pnj>, une contrebandière khajiite arrêtée il y a peu. Comme beaucoup de Khajiits, elle parle d’elle-même à la troisième personne. Libre, mais terrifiée à l’idée de monter seule, elle propose aux personnages de crocheter leur serrure s’ils acceptent de passer devant. « S’rifa ouvre, et vous marchez les premiers. S’rifa est petite. Les elfes viseront les gros. »
         </p>
         <p>
-          Elle pourrait filer, mais elle a entendu les cris elle aussi, et elle ne veut surtout pas monter la première. Elle vient s’accroupir devant la cellule des personnages et tire une épingle de sa fourrure.
+          S’ils concluent ce marché, S’rifa ouvre la grille sans jet. Elle accompagne ensuite le groupe dans le fort, dont elle connaît chaque pièce, puis s’éclipse au moment de traverser la cour. Les personnages la retrouvent à l’extérieur à la fin du scénario.
         </p>
         <p>
-          « S’rifa ouvre cette serrure le temps de compter jusqu’à dix. Ensuite vous l’emmenez, et c’est vous qui passez devant. »
+          Les personnages peuvent aussi s’échapper sans son aide. Forcer la grille ou crocheter la serrure demande un jet d’Athlétisme ou de Crochetage DD 10. En cas d’échec, la grille cède dans un grand fracas qui coûte 1 cran et attire un garde du fort. L’homme est seul et paniqué, et les personnages peuvent aussi bien le convaincre que le combattre. S’rifa, de son côté, s’enfuit sans eux et leur en garde rancune.
         </p>
-        <p>
-          Demandez aux joueurs ce qu’ils répondent. S’ils hésitent, elle va faire la même offre à la cellule d’à côté, assez fort pour qu’ils l’entendent.
-        </p>
-        <p>
-          Si on lui demande pourquoi elle ne part pas toute seule, elle regarde le plafond. « Parce que S’rifa est petite, et que vous, vous êtes gros. Les elfes viseront les gros. Alors, on ouvre ? »
-        </p>
-        <p>
-          Si on lui demande pourquoi elle est encore en prison avec une épingle pareille, elle baisse la voix. « Toutes les nuits, il y a un garde en haut de l’escalier. Cette nuit, S’rifa l’a appelé. Il ne répond plus. »
-        </p>
-        <p>
-          Les joueurs ont tout intérêt à dire oui, car elle connaît le fort mieux que les gardes. Un vieux passage secret court dans l’épaisseur des murs, et elle s’en servait pour monter sa marchandise à l’étage. Si on lui propose de le prendre, elle refuse tout net. « Pas ce soir. Il y a quelqu’un dedans. S’rifa l’a entendu marcher. »
-        </p>
-        <p>
-          Quatre autres prisonniers appellent depuis leurs cellules. Décrivez l’un d’eux, un grand gaillard à l’oreille abîmée, car au scénario 2, un de ses amis demandera de ses nouvelles.
-        </p>
-        <RuleBox title="L’horloge du fort" label="Règle">
-          <p>
-            Quand la première grille s’ouvre, dessinez un cercle au milieu de la table et coupez-le en six parts. C’est l’horloge du fort. Chaque fois que le groupe perd du temps, coloriez une part devant tout le monde : il vient de perdre un cran. Pendant un combat, l’horloge s’arrête.
-          </p>
-          <p>
-            Annoncez toujours le prix avant que les joueurs choisissent. « Vous pouvez dégager le soldat, mais ça vous coûte un cran. » Puis taisez-vous et laissez-les décider.
-          </p>
-          <p>
-            Certains choix demandent un jet. Le joueur lance le dé à vingt faces, ajoute sa compétence, et doit atteindre le DD, le chiffre indiqué (tout est expliqué dans <Link href="/regles">les règles</Link>). S’il lui manque de 1 à 4 points, son personnage réussit avec un petit ennui de votre invention. S’il lui en manque 5 ou plus, lisez ce qui est écrit après « Raté ». Si rien n’est écrit, le groupe perd un cran.
-          </p>
-          <p>
-            À certains crans, le fort change. Racontez d’abord l’événement, puis appliquez la règle.
-          </p>
-          <ul className="mb-4 list-disc space-y-2 pl-6">
-            <li><strong>2 crans.</strong> La fumée envahit les couloirs. Tout le monde a -2 en Perception.</li>
-            <li><strong>4 crans.</strong> La tour sud s’écroule avec le bureau du capitaine. L’espion Elyndor s’enfuit avec le dossier, sauf si le groupe l’a déjà pris.</li>
-            <li><strong>5 crans.</strong> Larethil quitte le fort en emmenant Ammar.</li>
-            <li><strong>6 crans.</strong> L’égout s’effondre et on ne peut plus sortir par là. Des pierres tombent partout : chaque personnage reçoit 1d6 dégâts, sauf s’il réussit un jet d’Athlétisme DD 12.</li>
-          </ul>
-        </RuleBox>
-        <Choix
-          options={[
-            {
-              quoi: 'Accepter le marché de S’rifa',
-              suite: 'Elle ouvre la grille sans jet. Pour les fers, il lui faudrait dix minutes par personne, et elle refuse de rester en bas aussi longtemps. Elle guide le groupe dans le fort et répond à ses questions. Au moment de traverser la cour, elle aperçoit les elfes et disparaît. Les personnages la retrouveront dehors.'
-            },
-            {
-              quoi: 'Ouvrir la cellule sans elle',
-              test: 'Athlétisme ou Crochetage DD 10',
-              suite: 'La grille cède, ou la serrure. S’rifa hausse les épaules et s’en va de son côté.',
-              rate: 'la grille s’abat avec un bruit énorme. Un garde du fort descend voir, l’épée à la main, et le groupe perd 1 cran. L’homme est seul et mort de peur. On peut le battre ou l’embobiner.'
-            },
-            {
-              quoi: 'Libérer les quatre autres prisonniers',
-              prix: '1 cran',
-              suite: 'Ils remontent l’escalier en courant et s’éparpillent dans le fort. Pendant que les soldats les poursuivent, le groupe gagne +2 à son prochain jet de Furtivité.'
-            }
-          ]}
-        />
-        <RuleBox title="S’rifa a une copie de la carte" label="Pour le MJ">
-          <p>
-            Une des trois feuilles du dossier est une carte. Il y a trois semaines, avant son arrestation, S’rifa fouillait la nuit parmi les affaires des prisonniers, et elle est tombée dessus. Elle a cru à un trésor. Elle a recopié la carte en vitesse, elle a recollé le cachet de l’étui, et la copie est cousue depuis dans la doublure de sa veste.
-          </p>
-          <p>
-            Ce soir, elle n’en parle à personne. Si les joueurs laissent échapper le dossier, c’est avec cette copie que l’aventure continuera.
-          </p>
-        </RuleBox>
-        <Autrement titre="Si le groupe part sans S’rifa">
-          <p>
-            Elle s’en sort toute seule et elle leur en veut. Au scénario 3, elle sera passée au village avant eux et n’aura pas voulu les attendre.
-          </p>
-        </Autrement>
 
-        <BookHeading>Le gardien descend se cacher</BookHeading>
+        <BookHeading>Les autres prisonniers</BookHeading>
         <p>
-          Des pas dégringolent l’escalier, et tout le monde se tait. Ce n’est que <Pnj slug="warden-brolin">Brolin</Pnj>, le gardien des cachots, un gros homme à bout de souffle qui serre ses clés contre son ventre. Il a vu le massacre et il descend se cacher chez ses prisonniers. En découvrant une cellule ouverte, il s’arrête net sur la dernière marche.
+          Quatre autres détenus appellent à l’aide, dont un homme de grande taille à l’oreille mutilée. Un de ses amis demandera de ses nouvelles au scénario 2. Libérer les quatre prisonniers coûte 1 cran. Ils se dispersent dans le fort et attirent l’attention des soldats, ce qui donne au groupe un bonus de +2 à son prochain jet de Furtivité.
+        </p>
+
+        <BookHeading>Le gardien</BookHeading>
+        <p>
+          Peu après l’ouverture de la cellule, <Pnj slug="warden-brolin">Brolin</Pnj>, le gardien des cachots, dévale l’escalier pour se cacher. Il vient de voir mourir un camarade et n’a aucune intention de se battre. Il commence par ordonner aux personnages de retourner dans leur cellule, puis les supplie de le protéger. Si S’rifa est présente, elle l’accuse de l’avoir dénoncée au capitaine alors qu’elle le payait pour son silence.
         </p>
         <p>
-          « Bon. Bon, écoutez. Vous retournez là-dedans, et moi, je dirai que je n’ai rien vu. D’accord ? »
+          Si les personnages promettent de le protéger, Brolin leur retire leurs fers, les suit et ouvre toutes les portes du fort. En chemin, il avoue avoir vendu le mois dernier un plan du bâtiment à un marchand elfe. Ce plan indiquait un passage secret dans l’épaisseur des murs, entre la cour et la salle des casiers (zone 2).
         </p>
         <p>
-          Un éclair bleu traverse l’escalier derrière lui, et il rentre la tête dans les épaules.
+          Les personnages peuvent également s’emparer de ses clés, qui ouvrent les fers et toutes les serrures du fort, en réussissant un jet de Discours ou de Vol à la tire DD 10. En cas d’échec, Brolin laisse tomber le trousseau dans une rigole, et il faut 1 cran pour l’y repêcher. S’il est abandonné sur place, Brolin est capturé par les Hauts-Elfes et leur décrit les personnages avec précision.
+        </p>
+
+        <BookHeading>Quitter les cachots</BookHeading>
+        <p>
+          L’escalier débouche sous une arcade, au bord de la cour (zone 5). Un second escalier monte à l’étage, où se trouvent la salle des casiers (zone 2), l’infirmerie (zone 3) et le bureau du capitaine (zone 4). Une épaisse fumée dissimule les personnages aux soldats qui occupent la cour.
         </p>
         <p>
-          « Ils ont tué Marcus. Là, juste en haut. Vous savez vous battre, vous, non ? »
+          Le corps d’un garde nommé Marcus repose sur les dernières marches. Son épée est restée au fourreau et sa poitrine porte une brûlure bleutée, laissée par un sort. Au scénario 2, les personnages seront accusés de ce meurtre. S’ils ont remarqué la blessure, ils pourront prouver leur innocence.
         </p>
-        <p>
-          Si S’rifa est là, il évite de la regarder. Elle le payait pour son silence, et il l’a dénoncée quand même. Elle, par contre, le regarde bien en face.
-        </p>
-        <p>
-          « Tu as vendu S’rifa. »
-        </p>
-        <p>
-          « Tu avais un mois de retard ! »
-        </p>
-        <p>
-          Laissez les joueurs s’en mêler. S’ils préfèrent écouter, S’rifa continue.
-        </p>
-        <p>
-          « Tu l’as vendue à qui ? »
-        </p>
-        <p>
-          « Au capitaine ! »
-        </p>
-        <p>
-          « Et il est vivant, le capitaine ? »
-        </p>
-        <p>
-          Brolin n’en sait rien. Il se tourne vers les personnages, prêt à suivre le premier qui lui promettra de le protéger.
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'L’emmener avec eux',
-              suite: 'De soulagement, Brolin leur retire les fers et déverrouille toutes les portes du fort. En route, il finit par avouer que le mois dernier, il a vendu un vieux plan du fort à un marchand elfe très poli, et que le passage secret y était dessiné. Il comprend seulement maintenant à qui il a eu affaire. Vos joueurs, eux, sauront que l’ennemi circule dans les murs.'
-            },
-            {
-              quoi: 'Lui prendre ses clés et le laisser là',
-              test: 'Discours ou Vol à la tire DD 10',
-              suite: 'Les clés ouvrent les fers et toutes les serrures du fort. Mais les Hauts-Elfes trouveront Brolin, et pour sauver sa peau, il leur décrira les évadés un par un. Leurs portraits seront affichés au scénario 3.',
-              rate: 'il panique et lâche les clés dans la rigole. Il faut les repêcher à tâtons, et le groupe perd 1 cran.'
-            }
-          ]}
-        />
       </BookSection>
 
-      <BookSection title="À travers le fort en feu">
-        <p>
-          L’escalier des cachots débouche sous une arcade, au bord de la cour. Le garde de nuit est couché en travers des dernières marches. C’est Marcus, le soldat qui descendait la soupe. Son épée est restée au fourreau, et une brûlure bleue lui traverse la poitrine. Montrez bien cette blessure aux joueurs : au scénario 2, son ami, le caporal Decius, les accusera de l’avoir tué, et ils auront de quoi lui répondre.
-        </p>
-        <p>
-          Une fumée épaisse remplit la cour. On y distingue seulement des silhouettes en armure dorée, et une voix de femme qui donne des ordres en elfique, sans jamais hausser le ton. Les elfes n’ont pas vu le groupe. Juste à côté de l’arcade, un autre escalier monte à l’étage.
-        </p>
-        <Plan id="act-i/prison-escape" cle="fort" />
-        <p>
-          Les joueurs vont où ils veulent. S’rifa ou Brolin leur disent ce qu’il y a là-haut : la salle des casiers, l’infirmerie et le bureau du capitaine. S’ils sont seuls, ils découvrent les trois portes dans le couloir.
-        </p>
-        <p>
-          Montrez-leur l’horloge. Avec un peu de chance, ils peuvent tout visiter, mais un ou deux jets ratés feront tomber la tour sud avant qu’ils y entrent. S’ils préfèrent partir tout de suite, passez à la scène de la cour.
-        </p>
+      <BookSection title="2. La salle des casiers">
         <Plan id="act-i/prison-escape" cle="etage" />
-
-        <BookHeading>La sergente barre la porte des casiers</BookHeading>
+        <ALire>
+          <p>
+            Un banc renversé barre l’entrée d’une longue salle garnie d’étagères et de casiers. Derrière, une femme en armure tient son épée à deux mains. À ses pieds, deux soldats blessés sont adossés au mur, dans une mare de sang.
+          </p>
+        </ALire>
         <p>
-          Quelqu’un a poussé un banc en travers de la porte. Derrière, une femme en armure tient son épée à deux mains. C’est la <Pnj slug="sergeant-dalia-cassia">sergente Dalia Cassia</Pnj>, la cheffe de la garde de nuit. Elle n’a pas dormi depuis deux jours, et derrière elle, deux de ses soldats perdent leur sang, assis contre le mur.
+          La <Pnj slug="sergeant-dalia-cassia">sergente Dalia Cassia</Pnj>, qui commande la garde de nuit, refuse d’abandonner ses deux hommes et ne peut pas les porter seule. Elle demande aux personnages de l’aider à les descendre. En échange, elle les laisse reprendre leurs affaires et inscrit leurs noms sur la liste des morts, de sorte que les Hauts-Elfes ignoreront leur identité.
         </p>
         <p>
-          « Des prisonniers. Il ne manquait plus que vous. Écoutez, le plafond ne va pas tenir, et ces deux-là, je ne peux pas les porter toute seule. Aidez-moi à les descendre dans l’escalier. Après, vous reprendrez vos affaires, et j’écrirai dans le registre que vous êtes morts cette nuit. »
-        </p>
-        <p>
-          Si on lui demande pourquoi elle ferait ça pour des prisonniers, elle montre l’escalier du menton. « Parce que vous avez des bras. Vous prenez les épaules ou les pieds ? »
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Porter les blessés',
-              prix: '1 cran',
-              suite: 'Dalia les cache au pied des marches et les fera sortir après le départ des elfes. Puis elle ouvre son registre, demande à chacun son nom et l’ajoute à la liste des morts. Les Hauts-Elfes qui le liront ne sauront pas qui s’est évadé.'
-            },
-            {
-              quoi: 'Forcer le passage',
-              suite: 'Dalia ne se bat pas. Elle se met devant ses hommes et laisse entrer le groupe. Le registre, lui, garde les vrais noms des personnages, et les Hauts-Elfes le trouveront.'
-            }
-          ]}
-        />
-        <p>
-          Chaque personnage retrouve son casier et l’objet confisqué. Demandez à chaque joueur ce que le sien attrape en premier. Près de la porte, une clé pend à un clou. C’est celle des fers, pour ceux qui les portent encore.
+          Transporter les blessés à l’abri coûte 1 cran. Si les personnages refusent et forcent le passage, Dalia s’écarte sans combattre, mais les Hauts-Elfes trouveront leurs noms dans le registre du fort.
         </p>
 
-        <BookHeading>Un espion fouille les étagères</BookHeading>
+        <BookHeading>Trésor</BookHeading>
         <p>
-          Pendant qu’ils se servent, demandez un jet de Perception DD 12. Ceux qui le réussissent voient bouger une petite lumière au fond de la salle. Un homme fouille les étagères, la main devant sa lampe.
+          Chaque personnage retrouve dans son casier l’objet qui lui a été confisqué ainsi que son équipement. La clé des fers est suspendue près de la porte.
+        </p>
+
+        <BookHeading>L’espion</BookHeading>
+        <p>
+          Un espion du Thalmor, <Pnj slug="operative-elyndor">Elyndor</Pnj>, est entré dans la salle par le passage secret, qui s’ouvre derrière les dernières étagères. Il vient de trouver le dossier. Un personnage qui réussit un jet de Perception DD 12 aperçoit la lueur de sa lampe au fond de la pièce. Si personne ne le remarque, Elyndor repart avec le dossier et rejoint Larethil dans la cour (zone 5).
         </p>
         <p>
-          C’est <Pnj slug="operative-elyndor">Elyndor</Pnj>, l’espion du Thalmor. Il est entré par le passage secret, qui débouche derrière les dernières étagères, et avec tout ce vacarme, Dalia ne l’a pas entendu. Il vient de trouver le dossier.
+          Seul contre plusieurs adversaires, Elyndor préfère négocier. Si les personnages lui laissent le dossier, il leur révèle l’existence d’une porte oubliée au nord de la cour, cachée derrière de vieux tonneaux. L’information est exacte, mais il profite de la discussion pour mémoriser leurs visages.
         </p>
         <p>
-          Il est seul, ils sont plusieurs, et il n’a aucune envie de mourir pour des papiers qu’on lui a interdit de lire. Il lève sa main libre et sourit.
+          Les personnages peuvent lui dérober le dossier en réussissant un jet de Vol à la tire ou de Furtivité DD 13. En cas d’échec, il s’enfuit par le passage secret en l’emportant. S’il est attaqué, Elyndor recule vers le passage sans riposter. Il abandonne le dossier s’il perd la moitié de sa Santé, et parvient à s’échapper avec s’il est encore debout à la fin du deuxième tour.
         </p>
-        <p>
-          « Attendez, attendez. On peut sûrement s’entendre. Vous me laissez cet étui, et je vous indique une sortie que personne ne surveille. »
-        </p>
-        <p>
-          Si on lui demande ce que contient l’étui, il a l’air sincèrement navré. « On m’a défendu de l’ouvrir. Trois fois. Vous imaginez comme j’y pense. »
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Accepter son marché',
-              suite: 'Il emporte le dossier et leur indique une petite porte au nord de la cour. Ce n’est pas un piège. Mais pendant toute la discussion, il a appris leurs visages par cœur, et il se lancera à leur recherche au scénario 3.'
-            },
-            {
-              quoi: 'Lui voler le dossier',
-              test: 'Vol à la tire ou Furtivité DD 13',
-              suite: 'Le groupe a le dossier.',
-              rate: 'il s’enfuit avec par le passage secret. Il reste une chance de le rattraper dans la cour.'
-            },
-            {
-              quoi: 'L’attaquer',
-              suite: 'À son tour, Elyndor ne frappe pas, il recule entre les étagères vers le passage secret. S’il perd la moitié de sa Santé, il lâche le dossier et s’enfuit. S’il tient encore debout à la fin du deuxième tour, il disparaît avec.'
-            }
-          ]}
-        />
-        <Autrement titre="Si personne ne remarque la lumière">
+
+        <RuleBox title="Le dossier" label="Document">
           <p>
-            L’espion repart par où il est venu, le dossier sous sa cape, et rejoint Larethil dans la cour.
-          </p>
-        </Autrement>
-        <RuleBox title="Ce qu’il y a dans le dossier" label="Invention de campagne">
-          <p>
-            Le dossier est un étui de cuir plat, fermé par un cachet de cire orné de trois plumes autour d’un œil. Ce dessin reviendra souvent dans la campagne, alors dessinez-le pour vos joueurs. L’étui contient trois feuilles.
+            Cet étui de cuir est fermé par un cachet de cire représentant trois plumes autour d’un œil, l’emblème secret du Thalmor. Il contient trois documents.
           </p>
           <p>
-            <strong>Une liste d’achats.</strong> Des centaines de pièces de machines, toutes livrées sur un même chantier près d’Alinor, la capitale des Hauts-Elfes.
+            <strong>Une liste d’achats.</strong> Elle recense des centaines de pièces de machines anciennes, toutes livrées sur un chantier proche d’Alinor, la capitale des Hauts-Elfes.
           </p>
           <p>
-            <strong>Une carte.</strong> Elle mène à une ruine appelée l’Airain creux, mais elle est couverte de chiffres et de signes illisibles pour les personnages. Il leur faudra un érudit.
+            <strong>Une carte.</strong> Elle indique l’emplacement d’une ruine appelée l’Airain creux. Ses annotations sont incompréhensibles sans l’aide d’un érudit.
           </p>
           <p>
-            <strong>Un ordre signé Vaelion Sul.</strong> « Terminez les achats avant l’hiver. Faites taire tous ceux qui ont lu ces comptes. » Les joueurs n’ont jamais entendu ce nom. C’est celui du grand ennemi de la campagne, un archimage haut-elfe.
+            <strong>Un ordre.</strong> « Terminez les achats avant l’hiver. Faites taire tous ceux qui ont lu ces comptes. » Il est signé Vaelion Sul, un archimage haut-elfe qui est l’adversaire principal de la campagne.
+          </p>
+          <p>
+            S’rifa a découvert cette carte trois semaines plus tôt et en a cousu une copie dans la doublure de sa veste. Elle n’en parle pas cette nuit, mais cette copie permet de poursuivre la campagne si les personnages perdent le dossier.
           </p>
         </RuleBox>
-
-        <BookHeading>Un soldat coincé sous une poutre</BookHeading>
-        <p>
-          De l’infirmerie, en face, vient une toux, puis un appel. Le feu a pris aux lits. Un soldat de dix-neuf ans est allongé sur le dos, une poutre en travers de la jambe, et il essaie de la repousser avec un manche à balai. Dalia l’entend aussi, mais elle ne peut pas quitter ses deux blessés.
-        </p>
-        <p>
-          « Par ici ! C’est Quintus ! C’est moi qui descends l’eau, le matin, vous vous rappelez ? J’ai la jambe coincée. S’il vous plaît, ne partez pas. »
-        </p>
-        <p>
-          Il porte autour du cou la clé de la poterne, une petite porte derrière le fort. S’il voit que les personnages l’ont remarquée, il pose la main dessus. « Elle ouvre derrière. Je vous la donne. Mais d’abord moi, et après la clé, d’accord ? »
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Soulever la poutre',
-              test: 'Athlétisme DD 12',
-              prix: '1 cran',
-              suite: 'Quintus est libre et tient parole pour la clé. Il boite, il lui faut une épaule pour marcher. Des fuyards ont vu la scène, et leur récit arrivera au village avant le groupe. Au scénario 3, on lui ouvrira les portes.',
-              rate: 'Quintus se dégage quand même, mais la poutre retombe et blesse le personnage, qui reçoit 1d6 dégâts. Le groupe perd 1 cran de plus.'
-            },
-            {
-              quoi: 'Prendre la clé et s’en aller',
-              suite: 'Des fuyards l’ont vu aussi. Au village, on racontera que les évadés ont laissé brûler un gamin.'
-            }
-          ]}
-        />
-
-        <BookHeading>Le capitaine brûle ses papiers</BookHeading>
-        <p>
-          Au bout du couloir s’ouvre la tour sud. Le commandant du fort, le <Pnj slug="captain-rorik-varo">capitaine Rorik Varo</Pnj>, a mis sa cuirasse par-dessus sa chemise de nuit. À genoux devant son poêle, il y jette ses papiers par poignées pour que les Hauts-Elfes ne les trouvent pas. Les murs craquent déjà, et la tour tombera au quatrième cran.
-        </p>
-        <p>
-          « Si c’est vous qui avez fait entrer ces elfes, je vous pendrai de mes mains », dit-il sans se retourner. Puis il voit leurs haillons de prisonniers et sa voix retombe. « Non. Évidemment que non. Mais qu’est-ce qu’ils viennent chercher, à la fin ? »
-        </p>
-        <p>
-          Il s’en doute un peu. Il a posé une lettre à part sur la table, et il n’arrive pas à la brûler. C’est l’ordre de cacher Ammar et de n’en parler à personne, signé par le conseiller Daro, un homme puissant de la capitale. Cette lettre prouve que l’Empire savait tout, et aussi que Varo n’a fait qu’obéir.
-        </p>
-        <p>
-          Si les joueurs lui parlent d’Ammar, il pose enfin ses papiers. « Je ne sais même pas ce qu’il a fait. On m’a dit de le cacher, y compris à mes gardes. J’ai demandé quatre fois des renforts, et on m’a envoyé un prisonnier. »
-        </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Le convaincre de leur innocence',
-              test: 'Discours DD 12',
-              suite: 'Varo leur confie la lettre. Il ordonne à ses soldats de les laisser partir et poste ses derniers archers sur les remparts pour couvrir leur fuite. Le groupe a +2 à ce jet s’il montre le cachet du dossier.',
-              rate: 'il appelle deux gardes et leur ordonne d’arrêter ces menteurs. Au scénario 2, ses soldats seront à leurs trousses.'
-            },
-            {
-              quoi: 'Le voler',
-              suite: 'Il tourne le dos à la table. Pendant qu’un personnage l’occupe, un autre ramasse la lettre et une carte des collines, qui donnera +2 au premier jet du scénario 2. Varo s’en aperçoit quelques minutes plus tard. Il en conclut qu’ils travaillent pour les elfes, et il envoie ses soldats les arrêter.'
-            }
-          ]}
-        />
-        <Autrement titre="Si le groupe ne passe pas voir Varo">
-          <p>
-            Il quitte la tour juste avant qu’elle tombe. Des évadés, il ne sait qu’une chose, c’est que leurs cellules sont vides, et il envoie des soldats les rattraper au scénario 2.
-          </p>
-        </Autrement>
       </BookSection>
 
-      <BookSection title="Un homme à genoux dans la cour">
+      <BookSection title="3. L’infirmerie">
+        <ALire>
+          <p>
+            Les flammes courent le long des lits et lèchent déjà le plafond. Au milieu de la pièce, un très jeune soldat est étendu sur le dos, la jambe prise sous une poutre. Il essaie de la soulever avec un manche à balai.
+          </p>
+        </ALire>
         <p>
-          Toutes les sorties sont de l’autre côté de la cour. C’est la grande scène du chapitre, alors prenez votre temps. Si l’horloge en est déjà à 5 crans, les elfes sont partis : ouvrez directement « Trop tard », un peu plus bas.
+          Quintus, un soldat de dix-neuf ans, apportait chaque matin de l’eau aux prisonniers. Il porte autour du cou la clé de la poterne, une petite porte à l’arrière du fort, et la promet aux personnages s’ils le dégagent.
+        </p>
+        <p>
+          Soulever la poutre coûte 1 cran et demande un jet d’Athlétisme DD 12. En cas d’échec, Quintus est libéré malgré tout, mais la poutre retombe : le personnage subit 1d6 dégâts et le groupe perd 1 cran supplémentaire. Quintus remet alors sa clé et suit le groupe en boitant.
+        </p>
+        <p>
+          Les personnages peuvent aussi prendre la clé et abandonner Quintus. Dans les deux cas, des fuyards ont assisté à la scène. Leur récit parviendra au village de Puits-Maigre avant les personnages et déterminera l’accueil qui leur sera réservé au scénario 3.
+        </p>
+      </BookSection>
+
+      <BookSection title="4. Le bureau du capitaine">
+        <p>
+          Cette pièce occupe la tour sud, au bout du couloir. Elle est détruite lorsque l’horloge atteint 4 crans.
         </p>
         <ALire>
           <p>
-            Le vent tourne, et la fumée se lève d’un coup. Les écuries brûlent, on y voit comme en plein jour, et les chevaux cognent contre leur porte. Au milieu de la cour, un mage elfe tient ses deux bras levés. Au-dessus de lui, la pluie s’est arrêtée. Des milliers de gouttes restent suspendues en l’air, rouges de feu.
+            De larges fissures parcourent les murs de ce bureau rond. Un homme aux cheveux gris, une cuirasse passée sur sa chemise de nuit, jette des brassées de papiers dans un poêle. Une seule lettre est restée sur la table.
+          </p>
+        </ALire>
+        <p>
+          Le <Pnj slug="captain-rorik-varo">capitaine Rorik Varo</Pnj> commande le fort. Il brûle ses archives pour qu’elles ne tombent pas aux mains des Hauts-Elfes et soupçonne d’abord les personnages d’avoir aidé ces derniers à entrer. Il ignore pourquoi Ammar est détenu, mais sait qu’on lui a ordonné de le cacher, même à ses propres hommes.
+        </p>
+        <p>
+          Un personnage peut le convaincre de leur innocence en réussissant un jet de Discours DD 12, avec un bonus de +2 s’il lui montre le cachet du dossier. Varo ordonne alors à ses soldats de laisser passer le groupe, poste ses derniers archers sur les remparts et confie la lettre aux personnages. En cas d’échec, il ordonne leur arrestation, et ses soldats les poursuivront au scénario 2.
+        </p>
+        <p>
+          Il est également possible de le voler pendant qu’un personnage détourne son attention. Aucun jet n’est nécessaire. Le groupe obtient la lettre et une carte des collines, qui donne un bonus de +2 au premier jet du scénario 2. Varo découvre rapidement le vol et lance ses soldats à leur poursuite.
+        </p>
+
+        <BookHeading>La lettre</BookHeading>
+        <p>
+          Ce courrier porte la signature du conseiller Daro, un homme influent de la Cité impériale. Il ordonne à Varo de détenir Ammar dans le plus grand secret. La lettre prouve que l’Empire connaissait les agissements du Thalmor, et sera utile au scénario 8.
+        </p>
+      </BookSection>
+
+      <BookSection title="5. La cour">
+        <p>
+          Toutes les issues du fort se trouvent de l’autre côté de la cour. Lorsque les personnages décident de la traverser, lisez ou paraphrasez le texte suivant. Si l’horloge a atteint 5 crans, reportez-vous plutôt à « Si les personnages arrivent trop tard ».
+        </p>
+        <ALire>
+          <p>
+            Le vent chasse la fumée et découvre la cour, éclairée par l’incendie des écuries. Au centre, un mage elfe garde les bras levés. Au-dessus de lui, la pluie s’est arrêtée. Des milliers de gouttes rougies par le feu restent suspendues dans les airs.
           </p>
           <p>
-            Dessous, quatre soldats en armure dorée gardent un homme à genoux, les mains liées, la chemise en morceaux. À côté d’eux, une très grande femme ajuste ses gants. Elle a traversé toute cette boue, et il n’y a pas une tache sur sa robe claire. Elle tourne la tête et vous regarde.
+            Quatre soldats en armure dorée encadrent un homme à genoux, les mains liées. Près d’eux se tient une grande femme vêtue d’une robe claire, sans une tache de boue. Elle tourne la tête et vous regarde.
           </p>
         </ALire>
         <Plan id="act-i/prison-escape" cle="cour" />
         <p>
-          La femme, c’est Larethil, et l’homme à genoux, c’est Ammar. Les joueurs les voient tous les deux pour la première fois.
+          La femme est Larethil, et le prisonnier est Ammar. Larethil a obtenu ce qu’elle voulait et souhaite partir avant l’arrivée des renforts impériaux. Elle demande poliment aux personnages de redescendre dans les cachots et leur donne sa parole que ses soldats ne leur feront aucun mal. Elle ne ment pas, mais elle sait que le bâtiment va s’effondrer sur eux.
         </p>
         <p>
-          « Des prisonniers, dit Larethil à ses soldats. On m’avait dit que le sous-sol était réglé. » Puis elle s’adresse au groupe, très poliment. « J’ai l’homme que je suis venue chercher. Redescendez, s’il vous plaît. Mes soldats ne vous feront aucun mal, vous avez ma parole. »
+          Ammar le comprend aussi. Il crie son nom aux personnages, leur apprend qu’il a volé les comptes des Hauts-Elfes et que ceux-ci construisent quelque chose d’énorme à Alinor, puis les supplie de l’aider avant qu’un soldat ne le fasse taire.
         </p>
         <p>
-          Elle tient toujours sa parole, mais jamais plus que ce qu’elle a dit. Elle veut partir avant l’arrivée des renforts de l’Empire, et elle compte sur l’écroulement du fort pour tuer les témoins à sa place. Si un joueur lui fait remarquer que le plafond ne tiendra pas, elle répond : « Je me suis engagée pour mes soldats. » Si Elyndor ne lui a pas encore apporté le dossier, elle l’attend, et elle ignore que le groupe l’a peut-être pris.
+          Les soldats du Thalmor sont trop puissants pour des personnages débutants. Prévenez clairement les joueurs que seules la ruse ou la rapidité leur permettront de sauver Ammar.
+        </p>
+
+        <BookHeading>Délivrer Ammar</BookHeading>
+        <p>
+          Les personnages peuvent arracher Ammar à ses gardes et prendre la fuite en réussissant un jet d’Athlétisme, de Discours ou d’Illusion DD 15. Le DD passe à 13 s’ils provoquent une diversion, par exemple en libérant les chevaux des écuries, ou si les archers de Varo les soutiennent. En cas d’échec, les soldats reprennent leur prisonnier, et Larethil l’emmène.
         </p>
         <p>
-          Ammar a compris, lui aussi, et il se met à crier.
+          Larethil accepte aussi d’échanger Ammar contre le dossier. Elle laisse les personnages quitter la cour, conformément à sa promesse, puis envoie ses soldats à leur poursuite dès qu’ils en sont sortis.
         </p>
         <p>
-          « Je m’appelle Ammar ! J’ai volé leurs comptes, et ils tuent tout le monde pour les reprendre ! Ils construisent une chose énorme, à Alinor ! Ne les laissez pas m’emmener ! »
+          Ammar a deux côtes cassées et ne peut pas s’enfuir seul. Si le groupe le délivre puis l’abandonne, il meurt dans l’effondrement du fort, après avoir remis aux personnages le bâton décrit ci-dessous.
+        </p>
+
+        <BookHeading>Abandonner Ammar</BookHeading>
+        <p>
+          Si les personnages renoncent à intervenir, ou s’ils tardent trop, Larethil quitte le fort avec son prisonnier. Avant de disparaître, Ammar laisse tomber à leur intention la moitié d’un petit bâton en os, fendu dans la longueur. Il s’agit d’un signe de reconnaissance : l’un de ses amis possède l’autre moitié. Les personnages l’apprendront au scénario 3.
         </p>
         <p>
-          Un soldat le frappe et il se tait. Dites franchement aux joueurs que ces soldats sont trop forts pour eux, et que pour sauver cet homme, il faudra être rapides ou malins. Puis demandez-leur ce qu’ils font. S’ils discutent trop longtemps, Larethil fait relever Ammar et s’en va : appliquez « Laisser Ammar ».
+          S’ils obéissent à Larethil et redescendent, le plafond des cachots se fissure peu après. Ils ont le temps de remonter et trouvent la cour déserte, comme s’ils étaient arrivés trop tard.
         </p>
-        <Choix
-          options={[
-            {
-              quoi: 'Arracher Ammar aux soldats et courir',
-              test: 'Athlétisme, Discours ou Illusion DD 15',
-              suite: 'Malgré deux côtes cassées, Ammar court avec eux. Le DD descend à 13 si la cour est en pagaille, par exemple parce qu’ils ont lâché les chevaux des écuries ou que les archers de Varo tirent.',
-              rate: 'les soldats le rattrapent et l’emmènent. Continuez avec « Laisser Ammar ».'
-            },
-            {
-              quoi: 'L’échanger contre le dossier',
-              suite: 'Larethil accepte aussitôt. Les personnages gagnent Ammar et perdent leurs preuves. Elle promet de les laisser sortir de la cour. Dès qu’ils en sont sortis, elle envoie ses soldats derrière eux.'
-            },
-            {
-              quoi: 'Laisser Ammar',
-              suite: 'Larethil les regarde reculer. Quand les soldats relèvent Ammar, il laisse tomber la moitié d’un petit bâton en os et la pousse du pied vers les personnages. C’est un signe de reconnaissance. Un de ses amis garde l’autre moitié en ville, et si les deux morceaux s’emboîtent, il saura qu’Ammar lui envoie le groupe. Les joueurs l’apprendront au scénario 3.'
-            },
-            {
-              quoi: 'Obéir et redescendre',
-              suite: 'Larethil s’en va avec Ammar. Les personnages sont à peine en bas quand le plafond des cachots se fend. Ils remontent en courant, et vous passez à « Trop tard ».'
-            }
-          ]}
-        />
-        <Autrement titre="Trop tard">
-          <p>
-            À 5 crans, il ne reste dans la cour que la pluie et les écuries en feu. Les derniers elfes poussent Ammar vers la grande porte. Il se retourne, aperçoit le groupe sous l’arcade et lâche dans la boue la moitié d’un petit bâton en os, fendu dans la longueur. Son usage est expliqué plus haut, à « Laisser Ammar ».
-          </p>
-        </Autrement>
-        <Autrement titre="Si l’espion Elyndor est parti avec le dossier">
-          <p>
-            Il traverse la cour pour le remettre à Larethil. Le groupe peut encore le lui prendre au passage, avec un jet de Vol à la tire ou de Furtivité DD 13. Après, il sera trop tard.
-          </p>
-        </Autrement>
-        <Autrement titre="Si les joueurs se battent et perdent">
-          <p>
-            Larethil les laisse pour morts sous un fort qui s’écroule, et elle emmène Ammar. Ils reviennent à eux sous la pluie, avec 1 point de Santé et une Blessure, et trouvent dans la boue la moitié d’un petit bâton en os. Une sentinelle elfe les verra sortir et donnera l’alerte.
-          </p>
-        </Autrement>
-        <Autrement titre="Si le groupe délivre Ammar puis l’abandonne">
-          <p>
-            Avertissez les joueurs : avec ses côtes cassées, Ammar mourra ici sans leur aide. S’ils partent quand même, il leur lance la moitié d’un petit bâton en os, et il meurt quand le fort s’écroule.
-          </p>
-        </Autrement>
+
+        <BookHeading>Si les personnages arrivent trop tard</BookHeading>
+        <p>
+          À partir de 5 crans, Larethil et le gros de ses troupes ont quitté la cour. Les personnages aperçoivent les derniers soldats qui poussent Ammar vers la grande porte, et celui-ci laisse tomber sa moitié de bâton dans la boue.
+        </p>
+
+        <BookHeading>Reprendre le dossier</BookHeading>
+        <p>
+          Si Elyndor s’est enfui avec le dossier avant que l’horloge n’atteigne 5 crans, il traverse la cour pour le remettre à Larethil. Les personnages ont alors une dernière occasion de s’en emparer, avec un jet de Vol à la tire ou de Furtivité DD 13.
+        </p>
+
+        <BookHeading>En cas de défaite</BookHeading>
+        <p>
+          Si les personnages sont vaincus, Larethil les laisse pour morts et emmène Ammar. Ils reprennent connaissance dans la cour avec 1 point de Santé et une Blessure, et trouvent près d’eux la moitié du bâton en os. Une sentinelle les aperçoit lorsqu’ils quittent le fort et donne l’alerte.
+        </p>
       </BookSection>
 
-      <BookSection title="Trois façons de quitter le fort">
+      <BookSection title="Quitter le fort">
         <p>
-          Impossible de passer par la grande porte. Même après son départ, Larethil laisse des soldats dehors pour attraper les survivants. Décrivez aux joueurs les remparts et l’égout, et la porte du nord si Elyndor la leur a indiquée.
+          Les soldats de Larethil surveillent la grande porte, même après son départ. Les personnages doivent donc emprunter l’une des issues suivantes. Chacune leur donne une certaine avance sur leurs poursuivants, appelée <strong>Distance</strong>. Notez sa valeur, car elle servira dès le début du scénario 2.
         </p>
         <p>
-          Plus la sortie est discrète, plus le groupe prend d’avance sur ses poursuivants. Cette avance se compte en points et s’appelle la Distance. Notez le chiffre, il servira dès le début du scénario 2.
+          <strong>Les remparts (Distance 2).</strong> Les personnages montent sur le mur d’enceinte et redescendent de l’autre côté, sous le tir des archers elfes. Chacun effectue un jet d’Athlétisme DD 11, ou DD 9 si les archers de Varo les couvrent. En cas d’échec, le personnage est touché par une flèche et subit 1d8 dégâts.
         </p>
-        <Choix
-          titre="Par où sortir"
-          options={[
-            {
-              quoi: 'Passer par les remparts',
-              test: 'Athlétisme DD 11',
-              prix: 'Distance 2',
-              suite: 'On grimpe l’escalier en courant et on redescend de l’autre côté du mur, à la vue des archers elfes. Chaque personnage fait son jet, à DD 9 si les archers de Varo les couvrent.',
-              rate: 'une flèche touche le personnage au passage. Il reçoit 1d8 dégâts.'
-            },
-            {
-              quoi: 'Passer par l’égout',
-              test: 'Crochetage DD 12 sans clé',
-              prix: '1 cran, Distance 3',
-              suite: 'On rampe dans l’eau sale jusqu’à la poterne, sans être vu. Sa grille s’ouvre sans jet avec la clé de Quintus ou celles de Brolin. Si l’horloge arrive à 6 crans pendant que le groupe rampe, il passe juste à temps, l’égout s’effondre derrière lui et chacun subit la chute de pierres.',
-              rate: 'la grille finit par céder, mais le groupe perd 1 cran de plus.'
-            },
-            {
-              quoi: 'Prendre la porte du nord',
-              prix: 'Distance 3',
-              suite: 'Seuls ceux qui ont accepté le marché d’Elyndor la connaissent. Il l’a repérée sur le plan de Brolin. Elle est cachée derrière un tas de vieux tonneaux, et les gardes eux-mêmes l’ont oubliée. On la franchit sans jet et sans être vu.'
-            }
-          ]}
-        />
-        <Autrement titre="Si les joueurs veulent sortir par le passage secret">
-          <p>
-            Il ne mène pas dehors. S’rifa entrait par l’égout, puis elle montait sa marchandise de la cour à l’étage par l’intérieur des murs. Il peut seulement leur servir à descendre des casiers dans la cour sans croiser personne.
-          </p>
-        </Autrement>
+        <p>
+          <strong>L’égout (Distance 3).</strong> Ce conduit mène à la poterne sans exposer les personnages, mais coûte 1 cran. La clé de Quintus et celles de Brolin ouvrent la grille. Sans clé, il faut réussir un jet de Crochetage DD 12. En cas d’échec, la grille finit par céder et le groupe perd 1 cran supplémentaire. Si l’horloge atteint 6 crans pendant la traversée, le conduit s’effondre juste derrière les personnages, qui subissent les effets de la chute de pierres.
+        </p>
+        <p>
+          <strong>La porte du nord (Distance 3).</strong> Seuls les personnages qui ont accepté le marché d’Elyndor connaissent cette issue. Ils peuvent l’emprunter sans jet et sans être vus.
+        </p>
+        <p>
+          Le passage secret relie seulement la cour à la salle des casiers et ne permet pas de sortir du fort.
+        </p>
       </BookSection>
 
       <Adversaires
@@ -473,70 +287,59 @@ export default function Page() {
         ]}
       />
 
-      <BookSection title="Enfin dehors">
-        <p>
-          Réservez un quart d’heure à cette fin. Vos joueurs ont couru toute la soirée, et ils auront envie de parler de ce qu’ils ont fait.
-        </p>
+      <BookSection title="Conclusion">
+        <p>Lorsque les personnages ont quitté l’enceinte du fort, lisez ou paraphrasez le texte suivant.</p>
         <ALire>
           <p>
-            Vous courez jusqu’aux premiers rochers et vous vous jetez derrière. Au-dessus de vous, un mur entier du fort se penche, puis il s’écroule dans la cour que vous venez de traverser. Le choc fait trembler la pente, et une gerbe d’étincelles monte dans la nuit.
+            Vous atteignez les premiers rochers et vous vous jetez à couvert. Derrière vous, un mur entier du fort bascule et s’écrase dans la cour que vous venez de traverser. Une gerbe d’étincelles monte dans la nuit.
           </p>
           <p>
-            La pluie vous coule sur le visage. Elle sent la fumée et l’herbe mouillée. Plus bas, il n’y a ni mur ni grille, seulement la montagne qui descend dans le noir. Alors, plus haut, des torches contournent les remparts, et des soldats se penchent pour chercher des traces dans la boue.
+            Devant vous, il n’y a plus ni mur ni grille, seulement la montagne qui descend dans l’obscurité. Mais des torches contournent déjà les remparts, et des soldats cherchent vos traces dans la boue.
           </p>
         </ALire>
         <p>
-          S’rifa est déjà là, trempée, accroupie derrière le même rocher. Elle attendait des gens derrière qui marcher.
+          S’rifa attend les personnages derrière les rochers, à moins qu’ils ne soient partis sans elle. Elle leur explique que les Hauts-Elfes sont officiellement en paix avec l’Empire : un seul témoin de l’attaque suffirait à déclencher une guerre. Elle propose de rejoindre Puits-Maigre, un village situé à l’ouest, de l’autre côté de la frontière. Il se trouve en Lenclume, une province dont les habitants détestent les Hauts-Elfes.
         </p>
         <p>
-          « Vous en avez mis, du temps. Debout, debout. En bas, à l’ouest, c’est Lenclume, et là-bas, un Haut-Elfe qui se montre en plein jour, on lui jette des pierres. Il y a un village, Puits-Maigre, avec une auberge. Si on part maintenant, on y mange demain matin. Allez. Vous passez devant. »
+          En l’absence de S’rifa, Ammar, Brolin ou Quintus fournit ces informations. Si les personnages sont seuls, considérez qu’ils les connaissent déjà.
         </p>
         <p>
-          Si on lui demande pourquoi les elfes les poursuivraient, elle montre le fort du pouce. « Ils sont censés être en paix avec l’Empire. Ça, là-haut, ça ressemble à la paix ? Il suffit qu’un seul de vous le raconte, et c’est la guerre. »
+          Le scénario s’achève lorsque les soldats découvrent leurs traces. Le scénario 2 commence à cet instant.
         </p>
-        <p>
-          Entre deux phrases, elle cherche les lunes derrière les nuages. Cette nuit, on ne les voit pas, et S’rifa n’aime pas ça.
-        </p>
-        <p>
-          Les soldats trouvent les traces et commencent à descendre. Arrêtez la partie ici. Le scénario 2 reprend à cet instant.
-        </p>
-        <Autrement titre="Si S’rifa n’est pas avec eux">
+
+        <RuleBox title="Une vision du fort" label="Événement étrange">
           <p>
-            Ammar, Brolin ou Quintus peut leur dire où est la frontière et pourquoi on les poursuit. S’ils sont seuls, dites-le vous-même aux joueurs : à force d’écouter bavarder les gardes, leurs personnages connaissent la région.
-          </p>
-        </Autrement>
-        <RuleBox title="Le fort n’a jamais brûlé" label="Quelque chose cloche">
-          <p>
-            Derrière les rochers, choisissez un personnage. En se retournant vers le fort, il le voit intact, sans une flamme, avec du linge qui sèche aux fenêtres. Il cligne des yeux, et le fort brûle.
+            Au moment de s’éloigner, un personnage de votre choix se retourne et voit le fort intact, sans la moindre flamme. La vision disparaît aussitôt.
           </p>
           <p>
-            N’expliquez rien aux joueurs. La vision vient du Numidium, le géant que reconstruit le Thalmor. Chaque fois qu’on l’essaie, on aperçoit un instant le monde tel qu’il aurait pu être, et dans celui-là, personne n’a attaqué le fort. D’autres visions les attendent dans les scénarios suivants, et ils comprendront au scénario 10.
+            Ce phénomène est causé par le Numidium. Chaque fois que le Thalmor l’active, le monde tel qu’il aurait pu être devient visible un instant. N’en révélez pas la cause aux joueurs. D’autres visions se produiront dans les scénarios suivants, et leur origine sera expliquée au scénario 10.
           </p>
         </RuleBox>
-      </BookSection>
 
-      <BookSection title="Ce qu’il faut noter pour la suite">
+        <BookHeading>Progression</BookHeading>
         <p>
-          Chaque personnage gagne +1 dans une compétence utilisée ce soir. Laissez chaque joueur choisir la sienne et raconter à quel moment elle lui a servi.
+          Chaque personnage gagne +1 dans une compétence qu’il a utilisée pendant ce scénario.
         </p>
+
+        <BookHeading>Conséquences</BookHeading>
         <p>
-          Cochez ensuite ce qui s’est passé à votre table. Vous en aurez besoin dès la prochaine séance.
+          Notez les événements qui se sont produits pendant la partie. Le tableau suivant indique leurs effets sur la suite de la campagne.
         </p>
         <Bilan
           lignes={[
-            { fait: 'Le groupe a le dossier.', change: 'Il tient la preuve que le Thalmor construit quelque chose en secret. Larethil veut la lui reprendre.', quand: 'Scénarios 2 à 4' },
-            { fait: 'Le Thalmor a repris le dossier.', change: 'Il reste la copie de la carte, cousue dans la veste de S’rifa. Le groupe pourra la récupérer.', quand: 'Scénario 2 ou 3' },
-            { fait: 'Ammar est libre.', change: 'Il s’enfuit avec le groupe, et au village, il racontera toute l’histoire.', quand: 'Scénarios 2 et 3' },
-            { fait: 'Ammar est prisonnier ou mort.', change: 'Le groupe garde la moitié de son petit bâton en os. En ville, un ami d’Ammar la reconnaîtra.', quand: 'Scénarios 3 et 4' },
-            { fait: 'Dalia les a inscrits sur la liste des morts.', change: 'Les avis de recherche ne donneront pas leurs noms.', quand: 'Scénario 3' },
-            { fait: 'Quintus est sauvé.', change: 'Le village les accueillera à bras ouverts.', quand: 'Scénario 3' },
-            { fait: 'Quintus a été abandonné sous la poutre.', change: 'Le village les recevra mal.', quand: 'Scénario 3' },
-            { fait: 'Le groupe a la lettre du capitaine Varo.', change: 'Elle donnera +2 pour convaincre le conseiller Daro, son auteur, ou la légate Serena, à qui il avait tout caché.', quand: 'Scénario 8' },
-            { fait: 'Varo est de leur côté.', change: 'Il lance ses soldats sur une fausse piste. Distance +1.', quand: 'Scénario 2' },
-            { fait: 'Varo n’est pas de leur côté, ou ils ne l’ont pas rencontré.', change: 'Des soldats de l’Empire les poursuivent aussi.', quand: 'Scénario 2' },
-            { fait: 'Brolin a été volé et abandonné, ou Elyndor a vu leurs visages.', change: 'Les portraits des avis de recherche seront ressemblants.', quand: 'Scénario 3' },
-            { fait: 'S’rifa est leur amie.', change: 'Elle leur sert de guide dans les collines. +2 à un jet.', quand: 'Scénario 2' },
-            { fait: 'Le groupe est parti sans S’rifa.', change: 'Elle atteint le village la première et vend sa copie de la carte à un faussaire.', quand: 'Scénario 3' }
+            { fait: 'Le groupe a le dossier.', change: 'Il détient la preuve des achats secrets du Thalmor, et Larethil cherche à la récupérer.', quand: 'Scénarios 2 à 4' },
+            { fait: 'Le Thalmor a repris le dossier.', change: 'Le groupe peut encore obtenir la copie de la carte que possède S’rifa.', quand: 'Scénario 2 ou 3' },
+            { fait: 'Ammar est libre.', change: 'Il accompagne le groupe et lui révèle toute l’affaire une fois au village.', quand: 'Scénarios 2 et 3' },
+            { fait: 'Ammar est prisonnier ou mort.', change: 'Le groupe possède la moitié d’un petit bâton en os, qu’un ami d’Ammar reconnaîtra en ville.', quand: 'Scénarios 3 et 4' },
+            { fait: 'Dalia a inscrit les personnages sur la liste des morts.', change: 'Les avis de recherche ne mentionnent pas leurs noms.', quand: 'Scénario 3' },
+            { fait: 'Quintus est sauvé.', change: 'Le village leur réserve un accueil chaleureux.', quand: 'Scénario 3' },
+            { fait: 'Quintus a été abandonné.', change: 'Le village se montre hostile.', quand: 'Scénario 3' },
+            { fait: 'Le groupe a la lettre du capitaine Varo.', change: 'Elle donne un bonus de +2 pour convaincre le conseiller Daro, son auteur, ou la légate Serena, à qui il avait dissimulé l’affaire.', quand: 'Scénario 8' },
+            { fait: 'Varo croit à l’innocence des personnages.', change: 'Il égare les poursuivants. Distance +1.', quand: 'Scénario 2' },
+            { fait: 'Varo les croit coupables, ou ils ne l’ont pas rencontré.', change: 'Des soldats impériaux les poursuivent également.', quand: 'Scénario 2' },
+            { fait: 'Brolin a été volé et abandonné, ou Elyndor a vu leurs visages.', change: 'Les portraits des avis de recherche sont ressemblants.', quand: 'Scénario 3' },
+            { fait: 'S’rifa accompagne le groupe.', change: 'Elle sert de guide dans les collines et donne un bonus de +2 à un jet.', quand: 'Scénario 2' },
+            { fait: 'Le groupe est parti sans S’rifa.', change: 'Elle atteint le village avant eux et vend sa copie de la carte à un faussaire.', quand: 'Scénario 3' }
           ]}
         />
       </BookSection>
