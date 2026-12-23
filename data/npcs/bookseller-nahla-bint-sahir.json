@@ -12,7 +12,7 @@
     "act": "II",
     "location": "Grande ville (librairie de textes rares)"
   },
-  "summary": "Nahla a hérité d’une librairie ruinée et elle l’a sauvée en vendant autre chose que des livres. Des gens qui ne peuvent pas se montrer ensemble se retrouvent dans son arrière-boutique, et elle prend une commission. L’an passé, elle l’a louée à des « collectionneurs » étrangers, et elle a mis trop longtemps à comprendre pour qui ils travaillaient. Elle ne l’avoue à personne. Elle aide le groupe en partie pour cela, mais elle le fera tout de même payer.",
+  "summary": "Nahla a hérité d’une librairie ruinée et elle l’a sauvée en vendant autre chose que des livres. Des gens qui ne peuvent pas se montrer ensemble se retrouvent dans son arrière-boutique, et elle prend une commission. L’an passé, elle a loué cette pièce à des « collectionneurs » étrangers, puis elle a compris trop tard qu’ils travaillaient pour le Thalmor. Elle en a honte et n’en parle à personne. Elle aide le groupe en partie pour se racheter, mais elle le fera tout de même payer.",
   "appearance": "C’est une Rougegarde élégante d’une quarantaine d’années, un peu ronde, toujours vêtue de bleu ou de vert foncé. Elle porte ses cheveux sous un foulard et de petites boucles d’oreilles en argent. Elle vient à votre rencontre en souriant, elle regarde vos chaussures, puis vos mains, et elle vous propose du thé.",
   "voix": "Elle est chaleureuse et un peu bavarde quand il s’agit de livres, et beaucoup plus brève quand il s’agit d’argent. « Celui-là, vous pouvez le toucher, il est solide. Pour l’autre affaire, ce sera vingt. Oui, vingt, je sais. » Une fois son prix donné, elle attend.",
   "personality": [
@@ -30,12 +30,12 @@
     "Elle a conservé la liste des ouvrages dwemers qu’ils lui avaient demandés."
   ],
   "useInPlay": [
-    "Dans les deux villes, il faut passer par elle pour rencontrer le contact.",
-    "Si le contact a été pris, c’est elle qui le remplace au scénario 5."
+    "Dans les deux villes, il faut passer par elle pour rencontrer le contact, c’est-à-dire Celinne Fairmont à Haltevoie ou Salim Jarin à Sentinelle.",
+    "Si le contact a été arrêté par le Thalmor, c’est elle qui le remplace au scénario 5 et propose les trois travaux."
   ],
   "hooks": [
-    "Elle demande au groupe de récupérer un relevé de mines qu’elle a prêté à Sera Linne.",
-    "Contre un peu d’argent, elle prévient les personnages que leur description circule et leur dit combien elle se vend."
+    "Elle demande au groupe de récupérer un livre, un relevé de mines, qu’elle a prêté à l’apprentie Sera Linne. Le Thalmor le cherche, et elle lui a menti en disant qu’elle ne l’avait pas.",
+    "Contre un peu d’argent, elle prévient les personnages que quelqu’un vend leur description au Thalmor."
   ],
   "connections": [
     {
@@ -46,7 +46,7 @@
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "discrète alliée",
-      "note": "Elles se font confiance, et Nahla lui rachète parfois des feuillets « perdus »."
+      "note": "Elles se font confiance. Nahla lui rachète parfois des documents que Celinne a sortis des archives en les déclarant perdus."
     },
     {
       "slug": "tavern-runner-pip",
@@ -61,7 +61,7 @@
     {
       "slug": "innkeeper-bren-kastor",
       "relation": "le connaît",
-      "note": "Ils se connaissent bien. Il lui envoie les clients qui n’osent pas pousser sa porte."
+      "note": "Ils se connaissent bien. Il lui envoie les clients qui cherchent un renseignement et n’osent pas entrer chez elle."
     }
   ],
   "scenarios": [

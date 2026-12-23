@@ -10,8 +10,8 @@
     "act": "I",
     "location": "Puits-Maigre, la forge"
   },
-  "summary": "Hadring ferre les mules et répare les essieux des caravanes. Il vivait en Bordeciel avec son frère cadet, qui priait Talos à voix haute malgré l’interdiction. Un matin, une inspection du Thalmor a emmené le frère, et personne n’a jamais su où. Hadring est parti le plus loin possible. Il s’est fait une place à Puits-Maigre, où on l’aime bien, mais il n’a pas cessé d’être en colère.",
-  "appearance": "Un Nordique d’une quarantaine d’années, très grand, avec des bras épais couverts de vieilles brûlures. Sa barbe blonde est roussie d’un côté. Il travaille en tablier, chemise fermée jusqu’au cou malgré la chaleur, parce qu’il porte dessous une amulette de Talos.",
+  "summary": "Hadring est le forgeron de Puits-Maigre. Il ferre les mules et répare les essieux des caravanes. Il vivait autrefois en Bordeciel avec son frère cadet, qui priait Talos, un dieu dont le Thalmor a fait interdire le culte. Un matin, des soldats du Thalmor ont emmené le frère, et personne n’a jamais su où. Hadring est parti le plus loin possible. Il s’est fait une place à Puits-Maigre, où on l’aime bien, mais il n’a pas cessé d’être en colère.",
+  "appearance": "Un Nordique d’une quarantaine d’années, très grand, avec des bras épais couverts de vieilles brûlures. Sa barbe blonde est roussie d’un côté. Il travaille en tablier, avec une chemise fermée jusqu’au cou malgré la chaleur, pour cacher l’amulette de Talos qu’il porte dessous.",
   "voix": "Il répond par un mot ou deux et retourne à son travail, sauf si on lui parle de métal. « Mouais. » « Posez ça là. Non, à plat, vous allez me le tordre. »",
   "personality": [
     "Direct",
@@ -20,19 +20,19 @@
   ],
   "goals": [
     "Il veut que le village ait des outils et des roues en état, car les caravanes sont tout ce qui le fait vivre.",
-    "Il espère que le Thalmor ne viendra jamais jusqu’ici, tout en se tenant prêt pour ce jour-là.",
-    "S’il a une occasion de venger son frère, il aura du mal à la laisser passer."
+    "Il espère que le Thalmor ne viendra jamais jusqu’au village, mais il a préparé des armes pour ce jour-là.",
+    "S’il se trouve face à des soldats du Thalmor, il voudra venger son frère, même si c’est dangereux pour lui et pour le village."
   ],
   "secrets": [
-    "Son frère a été arrêté parce qu’il priait Talos. La veille, Hadring l’avait supplié d’être plus discret, et ils s’étaient quittés fâchés.",
-    "Une douzaine de lances sont cachées sous son tas de charbon. Keld est au courant."
+    "La veille de l’arrestation de son frère, Hadring l’avait supplié de prier plus discrètement. Ils s’étaient disputés et il ne l’a jamais revu.",
+    "Une douzaine de lances sont cachées sous son tas de charbon, pour armer les villageois si le Thalmor attaque. Keld, le guetteur du village, est au courant."
   ],
   "useInPlay": [
-    "Il peut rééquiper les personnages avec une arme et une armure légère chacun, contre des pièces, du travail ou un objet pris au Thalmor.",
-    "Si on lui lit la liste d’achats du dossier, il comprend que ces pièces servent à porter des charges énormes et qu’on bâtit quelque chose de très grand."
+    "Au scénario 3, il peut fournir une arme et une armure légère à chaque personnage. Il accepte des pièces, une heure de travail à la forge ou un objet pris à un soldat du Thalmor, comme une cape elfique.",
+    "Si les personnages lui lisent la liste d’achats du dossier volé au Thalmor, il comprend que ces pièces dwemers servent à porter des charges énormes. Il en conclut qu’on construit une machine plus grande qu’un fort."
   ],
   "hooks": [
-    "Il achète toutes les lames elfiques qu’on lui apporte et veut savoir comment on les a eues.",
+    "Il achète toutes les armes elfiques qu’on lui apporte et veut savoir comment on les a prises au Thalmor.",
     "S’il fait confiance aux personnages, il leur demandera de chercher le nom de son frère sur les listes du Thalmor."
   ],
   "connections": [
@@ -44,12 +44,12 @@
     {
       "slug": "watchman-keld-orrin",
       "relation": "voisin",
-      "note": "Keld lui demande souvent son avis, mais il redoute ses colères."
+      "note": "Le guetteur du village lui demande souvent son avis, mais il redoute ses colères."
     },
     {
       "slug": "justiciar-larethil",
       "relation": "ennemie",
-      "note": "Il ne l’a jamais rencontrée. Il sait seulement qu’elle est justicière, et cela lui suffit."
+      "note": "Il ne l’a jamais rencontrée. Mais elle fait partie des justiciers du Thalmor, comme ceux qui ont arrêté son frère, et il la déteste pour cela."
     }
   ],
   "tags": [

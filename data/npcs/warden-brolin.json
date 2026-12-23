@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots"
   },
-  "summary": "Brolin garde les cachots de Fort Brisegrès depuis dix ans. Il est venu de Bordeciel avec l’idée de devenir soldat, on lui a donné un trousseau, et il en veut depuis à tout le monde, à commencer par ses prisonniers. Il arrondit sa solde en fermant les yeux contre quelques pièces. Il n’a jamais vu de vrai combat. Le soir de l’attaque, il a terriblement peur et il espère que ses clés convaincront quelqu’un de le protéger.",
+  "summary": "Brolin garde les cachots de Fort Brisegrès depuis dix ans. Il est venu de Bordeciel pour devenir soldat, on a fait de lui un gardien de prison, et il en veut depuis à tout le monde, à commencer par ses prisonniers. Comme il est mal payé, il se laisse acheter. Il touchait une part sur la contrebande de S’rifa, une Khajiite qui cachait ses marchandises dans le fort, puis il l’a dénoncée quand il a eu peur d’être découvert. Plus récemment, il a vendu un plan du fort à un marchand elfe, qui était en réalité un espion du Thalmor. Le soir de l’attaque, il est terrorisé et il espère que les personnages le protégeront en échange de ses clés.",
   "appearance": "Un gros Nordique d’une cinquantaine d’années, large d’épaules et vite essoufflé. Il a une barbe en désordre et un nez rougi par l’alcool. Son uniforme ne ferme plus tout à fait sur le ventre, et il descend les escaliers de travers à cause de ses genoux.",
   "voix": "Il commence par menacer, s’embrouille et finit par demander de l’aide. « Vous, vous retournez dans… non, attendez, partez pas ! » « J’ai toujours été correct avec vous, moi, vous pouvez le dire. »",
   "personality": [
@@ -20,21 +20,21 @@
     "Rancunier"
   ],
   "goals": [
-    "Il veut rester en vie et n’a pas d’autre projet pour cette nuit.",
-    "Il s’accroche à ses clés, parce qu’il n’a rien d’autre à échanger.",
-    "Il cherche déjà sur qui rejeter la faute, au cas où l’on découvrirait qu’il a vendu le plan."
+    "Il veut rester en vie, et cette nuit rien d’autre ne compte pour lui.",
+    "Il refuse de donner ses clés, parce que c’est la seule chose qu’il peut offrir contre une protection.",
+    "Il cherche quelqu’un à accuser à sa place, au cas où l’on découvrirait que les attaquants sont entrés grâce au plan qu’il a vendu."
   ],
   "secrets": [
-    "Un mois plus tôt, il a vendu le plan des gaines à un marchand elfe très poli. C’était Elyndor, et il commence à le comprendre.",
-    "Il laissait passer la contrebande de S’rifa contre un pourcentage. Quand il a senti qu’on allait le découvrir, il l’a dénoncée lui-même au capitaine."
+    "Un mois plus tôt, un marchand elfe très poli lui a acheté le plan des gaines d’entretien, d’étroits passages derrière les murs du fort. Ce marchand était l’agent Elyndor, un espion du Thalmor, et c’est grâce à ce plan qu’il est entré dans le fort. Brolin vient de le comprendre.",
+    "S’rifa le payait pour qu’il laisse passer sa contrebande. Quand il a senti qu’on allait découvrir leur arrangement, il est allé lui-même la dénoncer au capitaine Varo. C’est à cause de lui qu’elle est en prison."
   ],
   "useInPlay": [
-    "Si on le rassure, il ouvre toutes les portes jusqu’à la poterne et finit par avouer qu’il a vendu le plan.",
-    "Si on le vole ou qu’on l’humilie en le laissant en vie, il décrit les personnages au Thalmor, et l’avis de recherche du scénario 3 devient très ressemblant."
+    "Au scénario 1, si les personnages le rassurent et l’emmènent, il ouvre toutes les portes jusqu’à la poterne, la petite porte de derrière. En chemin, il avoue qu’il a vendu le plan, ce qui les prévient qu’un espion circule déjà dans les murs.",
+    "S’ils lui prennent ses clés et l’abandonnent, il va trouver les soldats du Thalmor pour sauver sa peau et leur décrit les évadés. Au scénario 3, un avis de recherche affiché dans le village de Puits-Maigre donnera alors un portrait très ressemblant des personnages."
   ],
   "hooks": [
-    "S’il a été épargné, on peut le retrouver portier d’une maison louche en ville. Il se souviendra qu’il doit un service aux personnages.",
-    "S’il les a dénoncés, il n’a jamais touché sa prime et s’en plaint dans toutes les tavernes, ce qui permet de le retrouver."
+    "Si les personnages l’ont protégé, ils peuvent le retrouver en ville à l’acte II, portier d’un établissement mal famé. Il se souviendra qu’il leur doit un service.",
+    "S’il les a dénoncés, le Thalmor ne lui a jamais versé de récompense et il s’en plaint dans toutes les tavernes. Des personnages qui le cherchent peuvent le retrouver ainsi."
   ],
   "connections": [
     {
@@ -45,12 +45,12 @@
     {
       "slug": "captain-rorik-varo",
       "relation": "sous les ordres de",
-      "note": "Il a peur de lui et l’évite autant que possible."
+      "note": "Le capitaine commande le fort. Brolin a peur de lui et l’évite autant que possible."
     },
     {
       "slug": "operative-elyndor",
       "relation": "a vendu à",
-      "note": "Il lui a vendu le plan des gaines et a déjà dépensé l’argent."
+      "note": "Cet espion s’est fait passer pour un marchand et lui a acheté le plan des gaines. Brolin a déjà dépensé l’argent."
     }
   ],
   "tags": [

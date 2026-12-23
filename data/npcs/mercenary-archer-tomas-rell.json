@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Une corniche au-dessus du goulet, près de l’Airain creux"
   },
-  "summary": "Tomas chassait le cerf en Bordeciel avant de découvrir que les mercenaires gagnaient mieux leur vie. Il suit Cassian Vel depuis six ans, et il lui fait confiance parce que le capitaine n’a jamais tué sans raison ni oublié de le payer. Son travail consiste à s’installer en hauteur et à empêcher les gens de partir. Personne ne lui a dit que l’ordre, cette fois, était de ne laisser aucun témoin.",
+  "summary": "Tomas chassait le cerf en Bordeciel avant de découvrir que les mercenaires gagnaient mieux leur vie. Il suit Cassian Vel depuis six ans, et il lui fait confiance parce que le capitaine n’a jamais tué sans raison ni oublié de le payer. Son travail consiste à s’installer en hauteur et à empêcher les gens de partir. Le Thalmor a engagé leur compagnie pour prendre aux personnages ce qu’ils ont trouvé dans l’Airain creux. L’ordre écrit demande de ne laisser aucun témoin, et le capitaine n’en a rien dit à Tomas.",
   "appearance": "Un grand Nordique d’une trentaine d’années, maigre et un peu voûté. Il a une barbe blonde mal taillée, le nez pelé par le soleil et des yeux clairs qu’il plisse souvent. Il porte une cape grise couleur de rocher, et ses flèches ont deux plumes grises et une rousse.",
   "personality": [
     "Patient",
@@ -19,13 +19,13 @@
     "Mal à l’aise dès qu’il faut parler longtemps"
   ],
   "goals": [
-    "Tenir le passage et empêcher le porteur de la tablette de s’enfuir, comme on le lui a demandé.",
+    "Tenir le passage et empêcher de s’enfuir le personnage qui porte la tablette dwemer, comme on le lui a demandé.",
     "Toucher sa part et rentrer avant la neige, parce que sa mère l’attend pour réparer le toit.",
     "Ne pas avoir à tirer pour tuer, si on lui en laisse la possibilité."
   ],
   "secrets": [
-    "On lui a demandé de ne tuer personne, sauf si le porteur s’enfuit. Il ignore tout de l’ordre de ne laisser aucun témoin.",
-    "Il a coincé un jeton de laiton sous une pierre du sentier pour régler son tir. Si on le déplace, sa première flèche est ratée."
+    "Cassian lui a demandé de ne tuer personne, sauf si celui qui porte la tablette s’enfuit avec. Il ignore tout de l’ordre de ne laisser aucun témoin.",
+    "Il a coincé un jeton de laiton sous une pierre du sentier, comme repère, pour connaître la distance exacte de son tir. Si on déplace ce jeton, sa première flèche est ratée."
   ],
   "useInPlay": [
     "Il oblige les joueurs à chercher un abri dès le premier tour, ce qui rend le terrain important.",
@@ -33,8 +33,8 @@
     "Si l’ordre de Cassian est lu à voix haute, il baisse son arme et demande des explications à son capitaine."
   ],
   "hooks": [
-    "Ses flèches se reconnaissent à leur plume rousse. Plus tard, l’une d’elles peut prévenir les personnages d’un danger, ou les menacer.",
-    "S’ils l’ont épargné, il leur rendra la pareille une fois, en leur faisant passer un avertissement dans une auberge."
+    "Ses flèches se reconnaissent à leur plume rousse. Plus tard, les personnages peuvent en retrouver une avec un message attaché, pour les prévenir d’un danger.",
+    "S’ils l’ont épargné, il les aidera une fois en échange. Il les préviendra, dans une auberge, que des soldats du Thalmor les attendent."
   ],
   "connections": [
     {

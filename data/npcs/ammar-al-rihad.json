@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots puis la cour"
   },
-  "summary": "Ammar tenait les écritures d’un négociant de Sentinelle, et il aimait ce métier. Pendant un an, il a recopié des achats de pièces dwemers payées au prix de l’or, jusqu’au jour où il a volé les ordres qui les accompagnaient pour les porter à l’Empire. Il pensait bien faire. L’Empire a pris peur, l’a arrêté et l’a enfermé à Fort Brisegrès sans l’inscrire nulle part. Maintenant, le Thalmor veut reprendre les papiers et savoir à qui il en a parlé.",
+  "summary": "Ammar tenait les écritures d’un négociant de Sentinelle, un grand port de Lenclume, et il aimait ce métier. Pendant un an, il a recopié des factures étranges : des Hauts-Elfes achetaient de vieilles pièces de machines dwemers, un peuple disparu, et les payaient au prix de l’or. Inquiet, il a volé une partie de ces papiers et les a portés à l’Empire, persuadé qu’on le remercierait. Mais ces acheteurs travaillaient pour le Thalmor, le parti qui gouverne le royaume des Hauts-Elfes, et l’accuser pouvait déclencher une guerre. L’Empire a préféré étouffer l’affaire et a enfermé Ammar en secret à Fort Brisegrès. Aujourd’hui, le Thalmor veut reprendre le dossier et savoir à qui Ammar en a parlé.",
   "appearance": "Un Rougegarde d’une quarantaine d’années, que la prison a beaucoup amaigri. Il porte une chemise qui a été blanche et une barbe de plusieurs mois qu’il gratte sans arrêt, parce qu’il s’est toujours rasé. Il a un visage doux, des yeux cernés, et il se tient un peu voûté, comme les gens qui ont passé leur vie à un pupitre.",
   "voix": "Il parle vite et bien, avec le vocabulaire d’un homme qui a lu, puis il s’excuse d’avoir été trop long. « Attendez, je reprends dans l’ordre, sinon vous n’allez rien comprendre. » « Pardon. Vous disiez ? »",
   "personality": [
@@ -20,43 +20,43 @@
     "Tenu par le sens du devoir"
   ],
   "goals": [
-    "Il veut transmettre ce qu’il sait à quelqu’un qui en fera quelque chose, et il aimerait rester en vie jusque-là.",
-    "Il veut empêcher le Domaine de récupérer ses preuves, même si cela doit lui coûter la liberté."
+    "Il veut transmettre ce qu’il sait du projet du Thalmor à quelqu’un qui osera s’y opposer, et il aimerait rester en vie jusque-là.",
+    "Il veut empêcher le Thalmor de récupérer le dossier, qui est la seule preuve, même s’il doit rester prisonnier pour cela."
   ],
   "secrets": [
-    "Le dossier montre que les pièces dwemers partent toutes vers un même chantier, sur la côte d’Alinor. Il ignore ce qu’on y construit.",
-    "Il connaît deux personnes de confiance, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle. Il leur a surtout écrit et ne les a presque jamais vues.",
-    "Il cache dans sa manche la moitié d’une taille en os, un bâtonnet fendu dont se servent les caravaniers pour se reconnaître. Son contact saura ce que c’est."
+    "Le dossier montre que toutes les pièces dwemers partent vers un même chantier, sur la côte d’Alinor, la capitale des Hauts-Elfes. Ammar ignore ce qu’on y construit. Vous, vous savez que c’est le Numidium, un colosse de métal.",
+    "Il connaît deux personnes qui peuvent aider les personnages à l’acte II : Celinne Fairmont, archiviste à Haltevoie, et Salim Jarin, courtier sur le port de Sentinelle. Il leur a surtout écrit et ne les a presque jamais vues.",
+    "Il cache dans sa manche la moitié d’un bâtonnet d’os fendu en deux, qu’on appelle une taille d’os. Deux amis en gardent chacun une moitié, et quand elles s’emboîtent, ils savent qu’ils peuvent se faire confiance. Celinne et Salim reconnaîtront la sienne."
   ],
   "useInPlay": [
-    "Au scénario 1, il est à genoux au milieu de la cour, et les joueurs doivent décider s’ils prennent des risques pour un inconnu. Il leur crie lui-même de sauver plutôt le dossier.",
-    "Au scénario 3, s’il est là, il raconte toute son histoire et donne les deux contacts de l’acte II. Il quitte ensuite la région caché dans la caravane de Ra’zzir.",
-    "S’il est pris, il a le temps de lancer sa taille d’os aux personnages. C’est alors S’rifa ou Riven Sloane qui leur donnera les noms."
+    "Au scénario 1, les soldats du Thalmor le tiennent à genoux au milieu de la cour du fort. Les joueurs doivent décider s’ils prennent des risques pour sauver un inconnu, et lui-même leur crie d’emporter plutôt le dossier.",
+    "Au scénario 3, s’il est libre, il raconte toute son histoire au groupe et lui donne les noms de Celinne et de Salim. Il quitte ensuite la région, caché dans un chariot du marchand Ra’zzir.",
+    "Si les personnages ne le sauvent pas, Larethil, l’officière du Thalmor, l’emmène vivant. Il a le temps de leur lancer sa taille d’os. Ce sont alors la contrebandière S’rifa ou le faussaire Riven Sloane qui leur donneront les deux noms."
   ],
   "hooks": [
-    "Prisonnier, il est emmené vers Alinor. Des joueurs qui s’en veulent de l’avoir laissé peuvent chercher à le retrouver.",
+    "S’il est prisonnier, le Thalmor l’emmène vers Alinor pour l’interroger. Des joueurs qui regrettent de l’avoir laissé peuvent chercher à le retrouver.",
     "Libre, il peut leur écrire pendant l’acte II pour leur signaler un détail des factures qui lui est revenu en mémoire."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
       "relation": "traqué par",
-      "note": "Elle le veut vivant, pour l’interroger."
+      "note": "Elle dirige l’attaque du fort et le veut vivant, pour lui faire dire à qui il a parlé du dossier."
     },
     {
       "slug": "captain-rorik-varo",
       "relation": "détenu de",
-      "note": "Le capitaine avait l’ordre de le garder sans l’inscrire sur les registres."
+      "note": "Le capitaine du fort avait l’ordre de le garder en secret, sans écrire son nom sur le registre des prisonniers."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "passager de",
-      "note": "S’il survit, il quitte Puits-Maigre caché sous ses tapis."
+      "note": "S’il est libre au scénario 3, il quitte Puits-Maigre caché sous les tapis de ce marchand."
     },
     {
       "slug": "operative-elyndor",
       "relation": "visé par lui",
-      "note": "Ammar a entendu sa voix derrière une porte, et l’agent le sait."
+      "note": "Quand il travaillait à Sentinelle, Ammar a entendu cet espion du Thalmor négocier derrière une porte. Il pourrait reconnaître sa voix, et Elyndor le sait."
     }
   ],
   "tags": [

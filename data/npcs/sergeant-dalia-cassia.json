@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Fort Brisegrès, devant les casiers"
   },
-  "summary": "Dalia commande la garde de nuit de Fort Brisegrès. Elle s’est engagée à seize ans pour envoyer sa solde à ses parents, et depuis quatre mois elle n’a plus rien à leur envoyer. Quand le fort est attaqué, elle comprend avant les autres qu’il est perdu. Elle ne pense plus alors qu’à sortir ses blessés, quitte à laisser partir des prisonniers qui l’aideraient à les porter.",
+  "summary": "Dalia commande la garde de nuit de Fort Brisegrès, une forteresse de l’Empire. Elle s’est engagée à seize ans pour envoyer sa solde à ses parents, et depuis quatre mois on ne la paie plus. Quand le Thalmor attaque, elle comprend avant les autres que le fort est perdu. Elle ne pense plus alors qu’à sauver deux jeunes soldats blessés qu’elle ne peut pas porter seule. Si des prisonniers évadés l’aident, elle est prête à les laisser partir et à les déclarer morts pour qu’on ne les cherche pas.",
   "appearance": "Une Impériale d’une trentaine d’années, pas très grande, large d’épaules. Son armure a été réparée si souvent que les plaques ne sont plus de la même couleur. Elle a le visage noir de suie, des cheveux bruns attachés à la va-vite, et elle tient debout par habitude plus que par force.",
   "voix": "Elle a la voix cassée d’avoir crié et dit les choses franchement, avec les mots d’une soldate. « Toi, prends-le sous les bras. Doucement, il a la jambe foutue. » « Merci. Allez, ne traînez pas ici. »",
   "personality": [
@@ -20,21 +20,21 @@
     "Protectrice envers ses blessés"
   ],
   "goals": [
-    "Elle veut évacuer les survivants, à commencer par les deux garçons qui sont tombés à côté d’elle.",
+    "Elle veut faire sortir les survivants du fort, à commencer par les deux blessés qui sont avec elle.",
     "Elle essaie de retarder le Thalmor sans sacrifier d’autres soldats.",
-    "Elle refuse de porter la faute d’officiers qui ne sont même pas là."
+    "Elle refuse qu’on l’accuse d’avoir perdu le fort, alors que ses chefs n’ont jamais envoyé les renforts demandés."
   ],
   "secrets": [
-    "Elle a vu passer sur le bureau de Varo des ordres qui ne figuraient dans aucun registre, et elle n’en a parlé à personne.",
-    "C’est elle qui tient la liste des morts, et l’on ne vérifiera pas ce qu’elle y écrit."
+    "Elle a vu sur le bureau du capitaine Varo l’ordre de garder un prisonnier en secret, Ammar al-Rihad. Elle n’en a parlé à personne.",
+    "C’est elle qui tient le registre des prisonniers et la liste des morts du fort. Elle peut y écrire ce qu’elle veut, on la croira."
   ],
   "useInPlay": [
-    "Si les personnages portent ses blessés, elle ouvre les casiers et les inscrit parmi les morts la nuit même, sur le registre du fort. Le Thalmor consulte ce registre en partant, et l’avis de recherche ne donne pas leurs noms.",
-    "Si elle survit à l’acte I, elle revient au scénario 9 avec la garnison d’Anvil, puis s’occupe de la sécurité au 11."
+    "Au scénario 1, si les personnages l’aident à porter ses blessés à l’infirmerie, elle leur rend leurs affaires et écrit sur le registre qu’ils sont morts dans l’incendie. Le Thalmor consulte ce registre en partant. Il croit les prisonniers morts, et l’avis de recherche affiché au scénario 3 ne donne donc pas leurs noms.",
+    "Si elle survit à l’acte I, les personnages la retrouvent au scénario 9 parmi les soldats qui défendent le port d’Anvil. Au scénario 11, elle s’occupe de la sécurité de leur chantier."
   ],
   "hooks": [
-    "Un billet d’elle rejoint les personnages après l’acte I. Quelqu’un du Conseil est venu vérifier la liste des morts et cela l’inquiète.",
-    "Elle est la seule à pouvoir prouver un jour qu’ils étaient bien détenus à Brisegrès."
+    "Après l’acte I, elle leur envoie un billet pour les prévenir. Un homme du Conseil des Anciens, qui gouverne l’Empire avec l’empereur, est venu vérifier la liste des morts, et elle craint qu’il ne les cherche.",
+    "Elle est la seule à pouvoir témoigner un jour qu’ils étaient prisonniers à Brisegrès la nuit de l’attaque, et que le Thalmor en est bien l’auteur."
   ],
   "connections": [
     {
@@ -45,12 +45,12 @@
     {
       "slug": "justiciar-larethil",
       "relation": "ennemie",
-      "note": "Elle l’a vue mener l’attaque et sait que ce n’étaient pas des bandits."
+      "note": "Elle a vu cette officière mener l’attaque et peut prouver que le Thalmor en est responsable."
     },
     {
       "slug": "captain-olvar-reet",
       "relation": "sous ses ordres à Anvil",
-      "note": "À Anvil, elle sert sous ses ordres et il lui confie les postes les plus durs."
+      "note": "Il commande le port d’Anvil. Elle est envoyée sous ses ordres après la chute du fort, et il lui confie les postes les plus durs."
     }
   ],
   "tags": [

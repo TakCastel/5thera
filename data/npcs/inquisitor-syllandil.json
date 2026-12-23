@@ -11,8 +11,8 @@
     "act": "II",
     "location": "Grande ville (archives, réunions privées)"
   },
-  "summary": "Syllandil procure au chantier d’Alinor ce qui lui manque, les pièces, les textes et les savants. Il a longtemps enseigné l’histoire, il aime sincèrement les livres, et il se considère comme quelqu’un de raisonnable. Il obtient presque tout avec un document en règle et une conversation, parce que les gens qu’il reçoit ont toujours une famille ou un métier à perdre. Il répond directement à l’archimage Vaelion Sul. Il a peur de lui, et il met d’autant plus de soin à ne jamais le décevoir.",
-  "appearance": "C’est un Haut-Elfe âgé, très grand, aux cheveux presque blancs. Il porte une robe sombre impeccable par-dessus une armure légère que l’on devine à peine. Son visage est fin et plutôt bienveillant. Il range les papiers qui traînent devant lui pendant que vous parlez, comme le ferait un vieux professeur.",
+  "summary": "Le Thalmor construit en secret une machine gigantesque sur la côte d’Alinor, sa capitale. Syllandil est chargé de trouver tout ce qui manque à ce chantier, les pièces dwemers comme les savants. Il a longtemps enseigné l’histoire, il aime sincèrement les livres, et il se considère comme quelqu’un de raisonnable. Il obtient presque tout avec un document en règle et une conversation, parce que les gens qu’il reçoit ont toujours une famille ou un métier à perdre. Il répond directement à l’archimage Vaelion Sul. Il a peur de lui, et il met d’autant plus de soin à ne jamais le décevoir.",
+  "appearance": "C’est un Haut-Elfe âgé, très grand, aux cheveux presque blancs. Il porte une robe sombre impeccable par-dessus une armure légère que l’on devine à peine. Son visage est fin et plutôt bienveillant. Il remet en ordre les papiers qui traînent devant lui pendant que vous parlez, comme le ferait un vieux professeur.",
   "voix": "Il est doux, cultivé, et il s’inquiète de votre confort. « Vous n’avez pas froid ? On peut faire apporter une couverture. Bien. Reprenons au début, si vous voulez bien. » Il ne menace pas, et il répète sa question autant de fois qu’il le faut.",
   "personality": [
     "Cultivé",
@@ -22,20 +22,20 @@
   "goals": [
     "Il doit réunir les savants et les textes que le chantier réclame.",
     "Il veut que la ville reste tranquille pendant qu’il y travaille.",
-    "Il doit faire partir l’expédition vers l’Airain creux à la date promise à l’archimage."
+    "Il doit faire partir l’expédition vers l’Airain creux, une ruine dwemer à piller, à la date promise à l’archimage."
   ],
   "secrets": [
     "Il rend compte directement à l’archimage Vaelion Sul et redoute chacune de ses lettres.",
     "Il a racheté la dette de Kesta Rook pour qu’elle espionne les clients de la Lanterne sourde.",
-    "Il ne sait pas à quoi ressemblera la machine une fois terminée. Il l’a demandé deux fois, puis il a préféré ne plus insister."
+    "Il ne sait pas quelle machine on construit avec ses pièces. Il l’a demandé deux fois à l’archimage, puis il a eu peur d’insister. Il s’agit du Numidium, un colosse de guerre."
   ],
   "useInPlay": [
     "Il dirige la réunion secrète du scénario 4, et c’est lui qui interroge les personnages s’ils se font prendre.",
     "Il aime mieux relâcher un prisonnier et le faire suivre que le garder. Pour lui mentir, il faut un test de Discours DD 15."
   ],
   "hooks": [
-    "Il veut toujours savoir la même chose, c’est-à-dire qui d’autre a lu le dossier.",
-    "Il propose aux personnages un marché honnête, un feuillet contre une semaine de tranquillité, et il tiendra parole."
+    "Il veut toujours savoir la même chose, c’est-à-dire qui d’autre a lu le dossier volé au Thalmor avant le scénario 1. Toute personne qu’on lui nomme sera arrêtée.",
+    "Il propose aux personnages un marché honnête, un feuillet du dossier contre une semaine sans poursuites, et il tiendra parole."
   ],
   "connections": [
     {
@@ -46,22 +46,22 @@
     {
       "slug": "justiciar-larethil",
       "relation": "même hiérarchie",
-      "note": "Il a lu le rapport qu’elle a écrit sur la forteresse, et il y a ajouté des remarques dans la marge."
+      "note": "Il a lu son rapport sur l’attaque du fort, au scénario 1, et il estime qu’elle a commis des erreurs."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "le sert",
-      "note": "Il le sert et le craint. Il range ses lettres à part, pour ne pas les voir en travaillant."
+      "note": "Il reçoit ses ordres par lettre et craint de le décevoir."
     },
     {
       "slug": "thief-kesta-rook",
       "relation": "la fait chanter",
-      "note": "Il la tient par sa dette. Il connaît son nom et la somme, et ne s’est pas renseigné davantage."
+      "note": "Il la tient par sa dette. Il l’a rachetée au prêteur, et il oblige Kesta à rembourser en espionnant pour lui."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "l’emploie",
-      "note": "Il l’emploie pour l’expédition. Il lui a remis l’ordre et la chevalière sans lui donner d’explication."
+      "note": "Il l’emploie pour l’expédition. Il lui a remis un ordre écrit, qui exige de ne laisser aucun témoin, et une chevalière qui prouve qu’il agit pour le Thalmor."
     }
   ],
   "stats": {

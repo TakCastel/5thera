@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Grande ville (arrière du marché)"
   },
-  "summary": "Lysa achète ce qui a été volé, tout de suite et à moitié prix, dans une boutique où elle prétend vendre de la vaisselle. Elle a grandi dans la rue derrière et n’a jamais eu envie d’en partir. Depuis quelque temps, un acheteur d’informations la paie aussi pour décrire les voyageurs, et cela rapporte davantage que la vaisselle. Elle commence pourtant à avoir peur de lui. Elle voudrait arrêter et n’ose pas le lui dire.",
+  "summary": "Lysa achète ce qui a été volé, tout de suite et à moitié prix, dans une boutique où elle prétend vendre de la vaisselle. Elle a grandi dans la rue derrière et n’a jamais eu envie d’en partir. Depuis quelque temps, un agent du Thalmor, Vaelor, la paie aussi pour décrire les voyageurs, et cela rapporte davantage que la vaisselle. Elle commence pourtant à avoir peur de lui. Elle voudrait arrêter et n’ose pas le lui dire.",
   "appearance": "C’est une petite Bretonne vive d’une quarantaine d’années, qui ne reste jamais longtemps assise. Elle porte un manteau à grandes poches et des bagues qui valent plus cher qu’elles n’en ont l’air. Elle a les cheveux roux serrés dans des épingles, des yeux clairs, et elle surveille la rue par-dessus l’épaule de ses clients.",
   "voix": "Elle est familière et rapide, et elle appelle tout le monde « mon cœur ». « Oh, mon cœur, à ce prix-là je ferme demain. Allez, montre voir le manche. » Son premier prix n’est jamais le bon, et elle s’étonne quand on l’accepte.",
   "personality": [
@@ -29,12 +29,12 @@
     "Elle sait qui achète la ferraille dwemer en gros, et à quelle adresse on la livre."
   ],
   "useInPlay": [
-    "Grâce à elle, le groupe trouve de l’argent rapidement, mais une personne de plus se souviendra de lui.",
-    "À 3 points d’Attention, c’est elle qui a parlé. Les personnages peuvent aller lui demander des comptes, ou la payer plus cher pour qu’elle donne une fausse description."
+    "Grâce à elle, le groupe trouve de l’argent rapidement, mais elle retient les visages et les décrira au Thalmor.",
+    "Quand l’Attention, le compteur qui mesure ce que le Thalmor sait du groupe, arrive à 3, c’est elle qui a parlé. Les personnages peuvent aller lui demander des comptes, ou la payer plus cher pour qu’elle donne une fausse description."
   ],
   "hooks": [
     "Elle offre un meilleur prix à ceux qui iraient chercher pour elle un paquet dans une réserve fermée.",
-    "Le passage derrière son rideau permet d’échapper à une poursuite, et elle le fait payer après coup."
+    "Le passage derrière son rideau permet d’échapper à une poursuite, et elle réclame de l’argent ensuite pour ce service."
   ],
   "connections": [
     {

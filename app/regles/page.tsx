@@ -39,11 +39,7 @@ export default function Page() {
         </ul>
         <BookHeading>Un exemple</BookHeading>
         <p>
-          Le groupe veut passer devant un poste de garde sans se faire voir, et Dro’zhan doit ramper sous la fenêtre. Il a
-          Furtivité à +4 et le MJ annonce un DD de 12. Si le joueur fait 8, son total est de 12 et le Khajiit passe
-          tranquillement. S’il fait 5, il arrive à 9. Il lui manque 3 points, donc il passe aussi, mais sa gourde s’est
-          accrochée à la palissade et elle y restera. S’il fait 2, son total n’est que de 6 et le garde ouvre le volet au
-          mauvais moment.
+          Le groupe veut passer devant un poste de garde sans se faire voir, et l’un des personnages, Dro’zhan, doit ramper sous la fenêtre. C’est un Khajiit, un homme-félin. Il a Furtivité à +4 et le MJ annonce un DD de 12. Si le joueur fait 8 au dé, son total est de 12 et Dro’zhan passe tranquillement. S’il fait 5, il arrive à 9. Il lui manque 3 points, donc il passe aussi, mais il y a un prix : sa gourde s’est accrochée à la palissade et il doit la laisser là, où un garde la trouvera. S’il fait 2, son total n’est que de 6. Il lui manque 6 points, c’est un échec, et le garde ouvre le volet au moment où il passe dessous.
         </p>
       </BookSection>
 
@@ -85,7 +81,7 @@ export default function Page() {
               <tr>
                 <td>18</td>
                 <td>Exceptionnel</td>
-                <td>Désarmer un mécanisme dwemer encore sous pression</td>
+                <td>Désarmer un piège des Dwemers, un peuple d’ingénieurs disparu, encore sous pression</td>
               </tr>
             </tbody>
           </table>
@@ -172,9 +168,7 @@ export default function Page() {
       <BookSection title="Agir à plusieurs">
         <BookHeading>Aider quelqu’un</BookHeading>
         <p>
-          Un personnage peut en aider un autre s’il explique comment il s’y prend. Celui qui agit gagne alors +2 à son jet. Un
-          seul personnage peut aider à la fois, et il partage les conséquences. Si l’on tient la corde d’un ami et que la
-          passerelle s’effondre, on tombe avec lui.
+          Un personnage peut en aider un autre s’il explique comment il s’y prend. Celui qui agit gagne alors +2 à son jet. Une seule personne peut aider à la fois, et si l’action tourne mal, elle en subit aussi les conséquences. Par exemple, si l’on tient la corde d’un ami et que la passerelle s’effondre, on tombe avec lui.
         </p>
         <BookHeading>Quand tout le groupe fait la même chose</BookHeading>
         <p>
@@ -192,10 +186,7 @@ export default function Page() {
 
       <BookSection title="Compétences, Savoir et Sang-froid">
         <p>
-          Il existe quinze compétences, qui vont de 0, pour quelqu’un qui n’a rien appris, à 10, pour une légende. Un personnage
-          qui débute en a trois à +4 et trois à +2. Il connaît aussi très bien un sujet lié à son passé, que l’on appelle son
-          domaine de Savoir et qui vaut +4. Enfin, le Sang-froid mesure sa capacité à tenir devant des choses qui le dépassent.
-          Tout cela est détaillé dans la page <Link href="/regles/mecaniques">Compétences</Link>.
+          Il existe quinze compétences, qui vont de 0, pour quelqu’un qui n’a rien appris, à 10, pour une légende. Un personnage qui débute en a trois à +4 et trois à +2. Il connaît aussi très bien un sujet lié à son passé, comme la guerre ou le commerce. C’est son domaine de Savoir, et il vaut +4. Enfin, le Sang-froid mesure sa capacité à garder son calme devant un monstre, un mort qui se relève ou une magie qui le dépasse. Tout cela est détaillé dans la page <Link href="/regles/mecaniques">Compétences</Link>.
         </p>
       </BookSection>
 
@@ -231,10 +222,7 @@ export default function Page() {
 
       <BookSection title="Progresser">
         <p>
-          Il n’y a pas de niveaux ni de points d’expérience à compter. À la fin d’un scénario, chaque joueur choisit une
-          compétence que son personnage a utilisée dans un moment important et lui ajoute +1. À la fin d’un acte, il en ajoute
-          un de plus. Le Savoir progresse de la même façon. Faites ce choix tous ensemble, avant de vous quitter, car c’est
-          l’occasion de se rappeler les bons moments de la séance.
+          Il n’y a pas de niveaux ni de points d’expérience à compter. La campagne est découpée en scénarios, qui durent environ une séance chacun, et ces scénarios sont regroupés en quatre actes. À la fin d’un scénario, chaque joueur choisit une compétence que son personnage a utilisée dans un moment important et lui ajoute +1. À la fin d’un acte, il ajoute encore +1 à une compétence. Le Savoir progresse de la même façon. Faites ce choix tous ensemble, avant de vous quitter, car c’est l’occasion de se rappeler les bons moments de la séance.
         </p>
         <div className="table-wrap">
           <table className="stat-table">

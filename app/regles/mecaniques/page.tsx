@@ -85,8 +85,8 @@ const MAGIQUES: readonly Competence[] = [
   },
   {
     nom: 'Conjuration',
-    usage: 'Appeler un serviteur ou une arme d’Oblivion, relever un mort, renvoyer ce qui a été appelé.',
-    exemple: 'Faire apparaître une dague daedrique dans une cellule vide (DD 10).'
+    usage: 'Faire venir un serviteur ou une arme d’Oblivion, le monde des démons, relever un mort, renvoyer ce que l’on a appelé.',
+    exemple: 'Faire apparaître une dague magique dans sa main alors qu’on est enfermé sans arme (DD 10).'
   },
   {
     nom: 'Altération',
@@ -201,10 +201,7 @@ export default function Page() {
 
       <BookSection title="Le Savoir">
         <p>
-          Chaque personnage connaît vraiment un sujet. Il l’a appris dans son métier, au temple, auprès de sa famille ou en
-          fréquentant des gens qu’il aurait mieux fait d’éviter. Il a +4 dans ce domaine et 0 dans tous les autres. Vous pouvez
-          choisir les Dwemers, la politique, les Daedra, le ciel et les étoiles, le commerce, la guerre, la religion,
-          l’histoire elfique, ou proposer autre chose au MJ.
+          Chaque personnage connaît vraiment un sujet. Il l’a appris dans son métier, au temple, auprès de sa famille ou en fréquentant des gens qu’il aurait mieux fait d’éviter. Il a +4 dans ce domaine et 0 dans tous les autres. Vous pouvez choisir les Dwemers (un peuple d’ingénieurs disparu, dont on fouille les ruines), les Daedra (les êtres souvent dangereux qui vivent en Oblivion, un autre monde), la politique, le ciel et les étoiles, le commerce, la guerre, la religion, l’histoire elfique, ou proposer autre chose au MJ.
         </p>
         <p>
           On teste le Savoir pour déchiffrer un texte, reconnaître un objet, se souvenir d’un détail ou comprendre à quoi sert
@@ -213,10 +210,7 @@ export default function Page() {
         </p>
         <RuleBox label="Règle" title="Rater un jet de Savoir">
           <p>
-            Une enquête ne doit pas s’arrêter parce que quelqu’un a fait un 3. Si l’indice est indispensable, le MJ le donne
-            quand même et ajoute une complication. Le personnage peut y passer des heures, être obligé d’interroger quelqu’un
-            qui ira tout répéter, ou mal comprendre une partie du texte. Dans ce dernier cas, le MJ prévient les joueurs qu’il
-            y a une erreur quelque part.
+            Une enquête ne doit pas s’arrêter parce que quelqu’un a mal lancé son dé. Si l’indice est indispensable pour continuer, le MJ le donne quand même et ajoute une complication. Le personnage peut y passer des heures, être obligé d’interroger quelqu’un qui ira tout répéter, ou mal comprendre une partie du texte. Dans ce dernier cas, le MJ prévient les joueurs qu’il y a une erreur quelque part.
           </p>
         </RuleBox>
       </BookSection>
@@ -228,9 +222,7 @@ export default function Page() {
           magie ou sa Perception, car on supporte mieux ce que l’on comprend ou ce que l’on a vu venir.
         </p>
         <p>
-          Si le test est réussi, le personnage tient bon. S’il est raté, il subit -2 à tous ses jets jusqu’à ce qu’un allié le
-          ramène. Il faut pour cela dépenser une action et trouver une phrase qui compte pour lui, que le joueur prononce
-          vraiment à la table. Ces moments sont souvent parmi les plus beaux de la partie, alors ne les expédiez pas.
+          Si le test est réussi, le personnage tient bon. S’il est raté, il subit -2 à tous ses jets jusqu’à ce qu’un allié l’aide à se reprendre. Cet allié y passe son action et lui dit une phrase qui compte pour lui, par exemple le nom de sa fille ou une promesse qu’il lui a faite. Son joueur prononce vraiment cette phrase à la table, et le -2 disparaît. Ces moments sont souvent parmi les plus beaux de la partie, alors ne les expédiez pas.
         </p>
         <p>
           Personne ne perd jamais le contrôle de son personnage. C’est le joueur qui décide comment la peur se voit, et s’il

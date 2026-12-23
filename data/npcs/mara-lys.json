@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Puits-Maigre, l’auberge du Seau percé"
   },
-  "summary": "Mara-Lys tient la seule auberge de Puits-Maigre. Elle est arrivée de Hauteroche avec un mari caravanier, qui est mort de fièvre la deuxième année, et elle est restée parce qu’elle n’avait nulle part où rentrer. Elle élève seule leur fils, Joss. Elle nourrit tous ceux qui arrivent affamés, même sans argent, mais elle réfléchit à deux fois avant de les cacher, car c’est son garçon qui serait dans la salle si les choses tournaient mal.",
+  "summary": "Mara-Lys tient le Seau percé, la seule auberge de Puits-Maigre. Elle est arrivée de Hauteroche avec un mari caravanier, qui est mort de fièvre la deuxième année, et elle est restée parce qu’elle n’avait nulle part où rentrer. Elle élève seule leur fils, Joss. Elle nourrit tous ceux qui arrivent affamés, même sans argent. Elle hésite beaucoup plus à cacher des fugitifs, parce que des soldats pourraient venir les chercher et s’en prendre à son garçon.",
   "appearance": "Une Bretonne d’une quarantaine d’années, solide, les joues rouges d’avoir passé la matinée devant le four. Ses cheveux bruns tiennent dans un foulard et son tablier porte des taches de vin et de cendre. Elle regarde les gens bien en face, les poings sur les hanches.",
   "voix": "Elle parle fort, en faisant autre chose, et mélange les questions sérieuses avec les affaires de l’auberge. « Vous avez mangé ? Bon. Et ces hommes, ils sont combien ? Joss, la porte ! »",
   "personality": [
@@ -21,51 +21,51 @@
   ],
   "goals": [
     "Elle veut garder son auberge ouverte, puisqu’elle n’a rien d’autre à laisser à son fils.",
-    "Elle ne veut pas de soldats au village, ni d’un camp ni de l’autre.",
+    "Elle ne veut aucun soldat au village, ni ceux de l’Empire ni ceux du Thalmor.",
     "Elle protège Joss et ses voisins avant de penser aux gens de passage."
   ],
   "secrets": [
-    "Sa cave débouche derrière le corral. Keld le sait, ainsi que deux ou trois clients de longue date.",
-    "Des « voyageurs » du Thalmor ont déjà dormi chez elle. Elle avait deviné qui ils étaient, elle a gardé leur argent, et elle n’en a parlé à personne."
+    "Dans la petite salle du fond, une trappe mène à la cave, et la cave a une deuxième sortie derrière le corral. On peut donc quitter le village sans passer par la rue. Keld, le guetteur, le sait, ainsi que deux ou trois clients de longue date.",
+    "Des agents du Thalmor déguisés en voyageurs ont déjà dormi chez elle. Elle avait deviné qui ils étaient, elle a pris leur argent sans rien dire à personne, et elle en a honte."
   ],
   "useInPlay": [
-    "Si les personnages la convainquent, elle leur donne la salle du fond et la trappe de la cave, par où l’on peut filer quand les éclaireurs arrivent.",
-    "Sinon, elle les nourrit quand même, mais elle envoie son fils prévenir Keld Orrin, qui les surveillera."
+    "Au scénario 3, si les personnages la convainquent (Discours DD 10), elle les installe dans la salle du fond et leur montre la trappe. Ils pourront s’enfuir par là quand les soldats du Thalmor déguisés en marchands arriveront.",
+    "S’ils ne la convainquent pas, elle les nourrit quand même, mais elle envoie son fils prévenir Keld, qui les surveillera."
   ],
   "hooks": [
-    "Un client trop aimable pose des questions dans sa salle et elle demande aux personnages de l’éloigner sans casse.",
-    "Si le village a souffert à cause d’eux, elle leur écrira pour leur raconter ce qui s’est passé et qui manque."
+    "Un client trop aimable pose des questions sur ses habitués. Elle pense que c’est un espion et demande aux personnages de l’éloigner sans provoquer de bagarre.",
+    "Si le Thalmor s’est vengé sur le village après leur passage, elle leur écrira pour leur raconter ce qui s’est passé et qui est mort."
   ],
   "connections": [
     {
       "slug": "sister-anara",
       "relation": "amie",
-      "note": "Elles sont amies, et Mara-Lys l’appelle dès qu’un client saigne."
+      "note": "Elles sont amies. Mara-Lys envoie chercher la guérisseuse dès qu’un client est blessé."
     },
     {
       "slug": "hadring",
       "relation": "voisin",
-      "note": "Il répare ce qui casse à l’auberge et elle lui garde une assiette."
+      "note": "Le forgeron répare ce qui casse à l’auberge et, en échange, elle lui garde une assiette."
     },
     {
       "slug": "watchman-keld-orrin",
       "relation": "complice",
-      "note": "Elle le prévient des arrivées suspectes en lui envoyant Joss."
+      "note": "Quand un client lui paraît suspect, elle envoie son fils Joss prévenir le guetteur."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "cliente et logeuse",
-      "note": "Elle lui garde la chambre du fond et il lui rapporte des nouvelles de la côte."
+      "note": "Elle lui garde toujours une chambre au calme et il lui rapporte des nouvelles de la côte."
     },
     {
       "slug": "srifa",
       "relation": "connaissance",
-      "note": "Elle l’aime bien, mais elle recompte les cuillères après son passage."
+      "note": "Elle aime bien cette contrebandière, mais elle recompte les cuillères après son passage."
     },
     {
       "slug": "riven-sloane",
       "relation": "arrangement",
-      "note": "Il paie sa table d’avance et elle ne lui demande pas à quoi elle sert."
+      "note": "Il paie d’avance pour garder toujours la même table. Elle se doute qu’il y vend des faux papiers et ne lui pose pas de questions."
     }
   ],
   "tags": [

@@ -10,7 +10,7 @@
     "act": "I",
     "location": "Puits-Maigre, l’entrée de la rue"
   },
-  "summary": "Keld surveille la route de Puits-Maigre depuis son retour de la guerre, où il a perdu deux frères. Il a une lance, une cloche et soixante voisins à protéger. Le passé des voyageurs ne l’intéresse pas, mais il tient à savoir qui les suit. Une fois, il a accepté de l’argent pour envoyer des bandits ailleurs et cela a mal fini pour un hameau voisin. Il n’en a jamais parlé et il est devenu beaucoup plus dur avec les menteurs.",
+  "summary": "Keld surveille la route qui entre dans Puits-Maigre, un petit village de Lenclume. Il fait ce travail depuis son retour de la guerre contre le Domaine aldmeri, où il a perdu deux frères. Il a une lance, une cloche pour donner l’alerte et soixante voisins à protéger. Le passé des voyageurs ne l’intéresse pas, mais il veut savoir si des ennemis les suivent. Il est très dur avec les menteurs depuis qu’il a lui-même commis une faute grave : il a un jour accepté l’argent de bandits, et un hameau voisin a été brûlé à cause de lui.",
   "appearance": "Un Rougegarde d’une cinquantaine d’années, sec, le visage ridé par le soleil. Il porte une écharpe dont le bleu est presque parti et des bottes ressemelées plusieurs fois. Il se tient très droit, sa lance à la main, et il jette souvent un œil à la route par-dessus l’épaule de celui qui lui parle.",
   "voix": "Il parle lentement et laisse de longs blancs que les gens nerveux se dépêchent de remplir. « Vous venez d’où ? » « Hm. Et vos chevaux, ils sont restés là-bas ? »",
   "personality": [
@@ -19,32 +19,32 @@
     "Difficile à intimider"
   ],
   "goals": [
-    "Il veut que les bagarres se passent ailleurs que dans sa rue.",
-    "Il essaie de savoir rapidement à qui il a affaire, car il n’a pas les moyens de se tromper.",
+    "Il ne veut aucun combat dans le village. Si les personnages ont des ennemis, il préfère qu’ils les affrontent ailleurs.",
+    "Il essaie de savoir rapidement si un inconnu est dangereux, car une erreur de sa part mettrait tout le village en danger.",
     "Il pense d’abord aux familles du village et leur demandera leur avis si l’affaire est grave."
   ],
   "secrets": [
-    "Il a déjà accepté de l’argent pour envoyer des bandits vers une autre route. Un hameau a brûlé et il y pense toutes les nuits.",
-    "Il connaît depuis sa naissance Fenn, le jeune déserteur du scénario 2, et lui avait déconseillé de s’engager."
+    "Des bandits menaçaient Puits-Maigre. Keld a accepté leur argent pour leur indiquer une autre route et ils ont brûlé le hameau qui s’y trouvait. Il ne l’a jamais dit à personne et il y pense toutes les nuits.",
+    "Il a vu grandir Fenn, le jeune soldat déserteur que les personnages trouvent blessé dans les collines au scénario 2. Il lui avait déconseillé de s’engager. Si le groupe lui ramène Fenn vivant, il le laisse entrer sans se méfier."
   ],
   "useInPlay": [
-    "Il juge les personnages à leur franchise. S’il découvre un mensonge, il ne les quitte plus des yeux.",
-    "S’il comprend que les trois marchands sont du Thalmor, il sonne la cloche et le village les met dehors."
+    "Au scénario 3, il est le premier habitant que rencontrent les personnages. S’ils lui disent la vérité, il les laisse entrer et sera prêt à les croire plus tard. S’il découvre un mensonge, il ne les quitte plus des yeux.",
+    "Trois soldats du Thalmor déguisés en marchands viennent ensuite chercher les personnages. S’il apprend qui ils sont, il sonne la cloche, et une vingtaine d’habitants les ramènent jusqu’à la frontière."
   ],
   "hooks": [
-    "Il veut bien oublier ce qu’il a vu si les personnages règlent un problème du village.",
-    "Il peut leur faire remarquer que l’avis de recherche ne porte aucune signature et que personne ne connaît ce sceau."
+    "Si le groupe est entré au village en mentant ou en se cachant, il accepte de fermer les yeux à condition que les personnages règlent un problème du village.",
+    "Si on lui montre l’avis de recherche, il remarque qu’aucun officier ne l’a signé et que le cachet n’est ni celui de l’Empire ni celui de Sentinelle. Il comprend alors que ces recherches ne sont pas officielles."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "complice",
-      "note": "Ils se préviennent l’un l’autre dès qu’un inconnu leur paraît louche."
+      "note": "L’aubergiste et lui se préviennent dès qu’un inconnu leur paraît louche."
     },
     {
       "slug": "hadring",
       "relation": "voisin",
-      "note": "Il lui demande souvent son avis, mais il redoute ses colères."
+      "note": "Il demande souvent son avis au forgeron, mais il redoute ses colères. Il sait que des lances sont cachées dans la forge."
     }
   ],
   "tags": [

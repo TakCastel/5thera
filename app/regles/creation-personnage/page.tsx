@@ -23,10 +23,7 @@ export default function Page() {
 
       <BookSection title="1. Un peuple">
         <p>
-          Commencez par décider d’où vient votre personnage. Les dix peuples de Tamriel sont présentés dans{' '}
-          <Link href="/univers/cultures">Peuples et cultures</Link>, et il suffit de lire le passage de celui qui vous attire.
-          L’assistant propose aussi des origines beaucoup plus rares. Parlez-en au MJ avant d’en choisir une, car un Dreugh à
-          carapace qui entre dans une auberge change le déroulement de la soirée pour tout le monde.
+          Commencez par décider d’où vient votre personnage. Les dix peuples de Tamriel, le continent où se passe l’histoire, sont présentés dans <Link href="/univers/cultures">Peuples et cultures</Link>, et il suffit de lire le passage de celui qui vous attire. L’assistant propose aussi des origines beaucoup plus rares. Parlez-en au MJ avant d’en choisir une. Un Dreugh, par exemple, est une créature marine à carapace. S’il entre dans une auberge, tout le monde ne parlera que de cela, et la partie en sera changée pour les autres joueurs aussi.
         </p>
         <p>
           Chaque peuple apporte un trait. Selon le cas, il vous permet de relancer un test raté une fois par séance, ou il
@@ -70,9 +67,7 @@ export default function Page() {
           <Link href="/regles/mecaniques">Compétences</Link>.
         </p>
         <p>
-          Votre personnage reçoit en plus, gratuitement, un domaine de Savoir à +4. C’est le sujet qu’il connaît vraiment à
-          cause de son passé. Il peut s’agir des Dwemers, de la politique, des Daedra, du ciel et des étoiles, du commerce, de
-          la guerre, ou d’un autre domaine que le MJ accepte.
+          Votre personnage reçoit en plus, gratuitement, un domaine de Savoir à +4. C’est le sujet qu’il connaît vraiment à cause de son passé. Il peut s’agir des Dwemers, ce peuple d’ingénieurs disparu dont on fouille les ruines, des Daedra, les êtres d’Oblivion que certains appellent des démons, de la politique, du ciel et des étoiles, du commerce, de la guerre, ou d’un autre domaine que le MJ accepte.
         </p>
         <RuleBox label="Conseil" title="Deux précautions">
           <p>
@@ -154,9 +149,7 @@ export default function Page() {
 
       <BookSection title="5. Pourquoi êtes-vous en prison ?">
         <p>
-          Répondez en deux ou trois phrases. Votre personnage peut être coupable, innocent, ou coupable d’autre chose que ce
-          qu’on lui reproche. Essayez de donner un nom au MJ, celui de la personne qui l’a fait arrêter ou celui de quelqu’un
-          qui l’attend dehors. C’est avec ce genre de détail qu’il pourra vous concocter des surprises.
+          La campagne commence dans les cachots d’un fort. Décidez pourquoi votre personnage s’y trouve et répondez en deux ou trois phrases. Il peut être coupable, innocent, ou coupable d’autre chose que ce qu’on lui reproche. Donnez aussi un nom au MJ, celui de la personne qui l’a fait arrêter ou celui de quelqu’un qui l’attend dehors. Le MJ pourra faire apparaître cette personne plus tard dans l’histoire.
         </p>
         <p>
           Quand tout le monde a fini, faites un tour de table et répondez à voix haute à ces trois questions. Cela prend cinq

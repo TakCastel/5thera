@@ -32,17 +32,13 @@ export default function Page() {
 
       <BookSection title="Où en est l’histoire">
         <p>
-          Voilà, ils y sont. Des gens qu’on avait enfermés au sous-sol d’un fort de frontière, et que tout le monde
-          avait oubliés, viennent de se poser sur la lune. Leur vaisseau est abîmé, l’équipage est fatigué, et il
-          manque peut-être quelqu’un à bord. Quelque part sous la cendre se trouve une très vieille machine, le Pylône
-          d’Aetherius, qui peut arrêter le Numidium. En bas, le colosse continue de marcher et la nouvelle lune
-          approche.
+          Au début de la campagne, les personnages étaient enfermés au sous-sol d’un fort impérial et tout le monde les avait oubliés. Ils viennent maintenant de se poser sur Masser, la plus grande des deux lunes, avec un vieux navire volant dwemer remis en état, l’Espoir de Cyrodiil. Le vaisseau est abîmé, l’équipage est fatigué, et il manque peut-être quelqu’un à bord.
         </p>
         <p>
-          L’acte va du plus vaste au plus petit. Il commence dans une plaine où l’on ne voit pas une trace de vie et
-          il se termine dans une seule pièce, entre des gens qui se connaissent bien et qui doivent prendre une
-          décision ensemble. Entre les deux, il y a la grande bataille que la table attend depuis le premier scénario.
-          Ne vous pressez pas. Vos joueurs ont passé des mois à en arriver là, et ils ont envie que cela dure un peu.
+          Ils sont venus pour une seule raison. Sur Nirn, leur monde, le Thalmor, le parti qui dirige les Hauts-Elfes, a relâché le Numidium. C’est un colosse de métal que personne ne peut combattre, parce qu’il mélange les différentes versions du monde partout où il passe. Il s’arrête seulement quand Masser est dans le ciel. Dans quelques jours, ce sera la nouvelle lune, et plus rien ne le retiendra. Or quelque part sous la cendre de Masser se trouve le Pylône d’Aetherius, une très vieille machine qui peut l’arrêter pour de bon.
+        </p>
+        <p>
+          L’acte compte trois scénarios. Dans le premier, les personnages explorent la lune et trouvent l’entrée du complexe où dort la machine. Dans le deuxième, ils la mettent en marche tout en affrontant Vaelion Sul, l’archimage qui a reconstruit le colosse. Dans le troisième, ils n’ont plus d’ennemi et doivent décider ensemble de ce qu’ils font du Pylône, puis chacun raconte son épilogue. Ne vous pressez pas. Vos joueurs ont passé des mois à en arriver là, et ils ont envie que cela dure un peu.
         </p>
         <ALire>
           <p>
@@ -61,45 +57,27 @@ export default function Page() {
 
       <BookSection title="D’abord, il faut trouver l’entrée">
         <p>
-          Le premier scénario est une exploration. Les personnages apprennent à marcher dans une pesanteur trop
-          faible, ils comptent leur air et finissent par découvrir, sous le bord d’un cratère, un complexe enfoui que
-          les anciens textes appellent le Bastion des étoiles. Des mages l’ont bâti à l’Ère mérethique. Bien plus
-          tard, des Mananautes et des Khajiits y ont vécu ensemble, avec leurs enfants, et ils n’en sont jamais
-          repartis.
+          Le premier scénario est une exploration. Il n’y a pas d’air sur Masser et l’on y pèse très peu. Les personnages apprennent à marcher en faisant de grands bonds, surveillent la lanterne magique qui leur permet de respirer et finissent par découvrir, sous le bord d’un cratère, un complexe enfoui que les anciens textes appellent le Bastion des étoiles. Des mages l’ont bâti il y a des milliers d’années, à l’Ère mérethique. Bien plus tard, une expédition y a vécu avec ses enfants. Elle réunissait des Khajiits, le peuple félin qui vénère les lunes, et des Mananautes, les explorateurs que l’Empire envoyait autrefois dans le ciel. Aucun n’est rentré chez lui.
         </p>
         <p>
-          La dernière d’entre eux s’appelait Jazhira. Elle est morte là, à son poste, et son fantôme n’a pas quitté
-          les lieux. C’est une femme gentille et un peu perdue, qui attend toujours des nouvelles des siens. C’est
-          elle qui apprendra au groupe la moitié de ce que coûte la machine. Donnez-lui du temps, car presque toute
-          l’émotion de la fin repose sur cette rencontre.
+          La dernière d’entre eux s’appelait Jazhira. Elle est morte assise dans le siège de la machine, qu’elle faisait fonctionner, et son fantôme n’a pas quitté les lieux. C’est une femme gentille et un peu perdue, qui attend toujours le retour des siens. Elle apprendra au groupe une chose essentielle : pour que le Pylône fonctionne longtemps, quelqu’un doit rester assis là jusqu’à sa mort. Donnez du temps à cette rencontre, car les joueurs s’en souviendront au moment de choisir.
         </p>
         <LienScenario id="act-iv/ash-under-a-blue-world" />
       </BookSection>
 
       <BookSection title="Ensuite, l’archimage arrive">
         <p>
-          <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> signait les ordres du premier scénario et sa voix est
-          sortie des seaux d’eau d’Anvil. Cette fois, il est dans la pièce. Il a perdu des gens qu’il aimait dans la
-          guerre contre l’Empire, et il a trouvé avec le Pylône un moyen de faire en sorte que cette guerre n’ait
-          jamais eu lieu. Il suffirait que l’Empire n’ait jamais existé. Il ne se considère pas comme un monstre et il
-          essaiera d’abord de convaincre les personnages, avec des arguments qui méritent une réponse.
+          <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> est le grand adversaire de la campagne. Son nom figurait sur l’ordre trouvé au scénario 1, et sa voix est sortie des seaux d’eau du port d’Anvil pendant la bataille du scénario 9. Cette fois, il est dans la pièce. Pendant la guerre contre l’Empire, il a envoyé au combat soixante de ses élèves et presque tous sont morts. Il veut se servir du Pylône pour choisir une autre histoire du monde, où l’Empire n’aurait jamais existé et où cette guerre n’aurait pas eu lieu. Il ne se considère pas comme un monstre et il essaiera d’abord de convaincre les personnages, avec des arguments qui méritent une réponse.
         </p>
         <p>
-          Pendant ce temps, le groupe doit éveiller la machine. Tout le monde sert à quelque chose dans cette séance :
-          on pousse des anneaux de pierre, on accorde un cristal, on protège celui qui travaille. À la fin, le
-          Numidium se fige au milieu d’un pas. Il n’est pas vaincu pour autant, et les joueurs s’aperçoivent que
-          l’éveil leur a seulement donné quelques heures.
+          Pendant ce temps, le groupe doit mettre la machine en marche. Tout le monde sert à quelque chose dans cette séance. On pousse de grands anneaux de pierre, on accorde un cristal, on protège celui qui travaille. Quand c’est fait, le Numidium se fige sur Nirn au milieu d’un pas. Mais les joueurs découvrent que l’effet s’arrêtera au lever du jour. Ils ont gagné quelques heures, et il leur faut une solution définitive.
         </p>
         <LienScenario id="act-iv/the-aetherius-pylon" />
       </BookSection>
 
       <BookSection title="Et il reste à choisir">
         <p>
-          On peut détruire le Pylône. Le colosse tombe avec lui et tout le monde peut rentrer, mais les lunes se
-          dérèglent et la magie recule sur Nirn pendant des années. On peut aussi le reconfigurer. Le Numidium est
-          alors défait sans dommage, à condition qu’une personne reste sur Masser jusqu’à sa mort pour tenir la
-          machine. Les joueurs connaissent les deux prix avant de se décider, et vous devez vous en assurer, faute
-          de quoi la fin leur paraîtra injuste.
+          Il y a deux solutions. Si l’on détruit le Pylône, le colosse tombe avec lui et tout le monde peut rentrer, mais les lunes se dérèglent et la magie s’affaiblit sur Nirn pendant des années. Des ports seront noyés et des malades mourront. Si on le reconfigure, c’est-à-dire si l’on change son réglage, il démonte le Numidium sans rien abîmer d’autre, à condition qu’une personne reste sur Masser jusqu’à sa mort pour le faire fonctionner. Ce sera l’un des personnages ou l’un de leurs alliés. Les joueurs doivent connaître les deux prix avant de se décider, faute de quoi la fin leur paraîtra injuste.
         </p>
         <p>
           Il n’y a plus d’ennemi à battre dans ce dernier scénario. On y parle, on se dispute sans doute, on se dit au
@@ -110,16 +88,13 @@ export default function Page() {
 
       <BookSection title="Ce que vous devez garder sous la main">
         <p>
-          Gardez la Coque du vaisseau bien visible, puisqu’il en faut 2 pour rentrer. Tenez aussi la liste des alliés
-          encore en vie. Chacun d’eux peut intervenir une fois pendant la bataille du scénario 14, et l’on pourra lui
-          demander beaucoup plus au scénario 15.
+          Gardez la Coque du vaisseau bien visible. Ce sont ses points de résistance, et il en faut au moins 2 pour rentrer sur Nirn. Tenez aussi la liste des alliés encore en vie. Chacun d’eux peut aider une fois pendant la bataille du scénario 14, et au scénario 15, le groupe pourra demander à l’un d’eux de rester sur la lune.
         </p>
         <p>
-          Relisez les ancres, ces lieux ou ces personnes que les personnages ont cherchés des yeux en quittant Nirn.
-          Elles aident ceux qui perdent leur Sang-froid, et l’un des prix à payer, tout à la fin, sera d’en oublier
-          une. Relisez enfin les promesses et les dettes. Un nom donné à un Drémora, un engagement pris auprès d’un
-          commanditaire ou d’un fantôme, tout cela revient dans les épilogues, et les joueurs seront touchés que vous
-          vous en souveniez.
+          Relisez les ancres. Au scénario 12, chaque joueur a dit quel lieu ou quelle personne son personnage cherchait des yeux en quittant Nirn, et c’est ce qu’on appelle son ancre. Quand un personnage perd son Sang-froid, un allié le ramène en prononçant son ancre. À la toute fin, l’un des prix à payer sera peut-être de l’oublier.
+        </p>
+        <p>
+          Relisez enfin les promesses et les dettes. Quelqu’un a peut-être donné son nom à un Drémora, un guerrier daedra, en échange du passage. Le groupe s’est peut-être engagé envers les puissants qui l’ont protégé, ou envers le fantôme de Jazhira. Tous ces gens reviennent dans les épilogues, et les joueurs seront touchés que vous vous en souveniez.
         </p>
         <RuleBox title="La difficulté de cet acte" label="Règle">
           <p>
@@ -133,10 +108,7 @@ export default function Page() {
       <BookSection title="Ce qui vient des jeux et ce que nous avons inventé">
         <RuleBox title="Masser et le colosse" label="Canon">
           <p>
-            Dans les livres des jeux, les deux lunes seraient les restes du dieu mort Lorkhan, et le Numidium a été
-            conçu autour de son Cœur. La campagne s’appuie sur cette parenté pour expliquer que ce qui agit sur les
-            lunes agisse aussi sur le colosse. Les Mananautes et les Oiseaux du soleil d’Alinor appartiennent
-            également à l’univers officiel.
+            Dans les livres des jeux, les deux lunes seraient les restes du dieu mort Lorkhan, et le Numidium a été conçu pour fonctionner avec le cœur de ce même dieu. La campagne s’appuie sur ce lien pour expliquer qu’une machine qui agit sur les lunes agisse aussi sur le colosse. Les Mananautes et les Oiseaux du soleil, les navires volants d’Alinor, appartiennent également à l’univers officiel.
           </p>
         </RuleBox>
         <RuleBox title="Landfall" label="Apocryphe">
@@ -148,20 +120,14 @@ export default function Page() {
         </RuleBox>
         <RuleBox title="Le Pylône et ses habitants" label="Invention de campagne">
           <p>
-            Le Pylône d’Aetherius, l’observatoire et la pilote Jazhira n’existent dans aucun jeu. La venue du
-            Nérévarine aux commandes d’Akulakhan est une option du scénario 14, à réserver aux tables que ce genre
-            d’apparition amuse.
+            Le Pylône d’Aetherius, l’observatoire et la pilote Jazhira n’existent dans aucun jeu. Le scénario 14 propose aussi une option : un héros de Morrowind, le Nérévarine, vient aider le groupe aux commandes d’un second colosse, Akulakhan. Réservez-la aux tables que ce genre d’apparition amuse.
           </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="Et après ?">
         <p>
-          Si le monde est sauvé, ses habitants savent désormais qu’on peut traverser le ciel, et il y a là de quoi
-          lancer une autre campagne. Si quelqu’un tient le Pylône, il faudra un jour que d’autres montent prendre la
-          relève. S’il a été détruit, toute une génération va grandir avec très peu de magie, sous une lune fendue.
-          Demandez aux joueurs laquelle de ces époques ils aimeraient visiter, et notez leur réponse pendant qu’ils y
-          pensent encore.
+          Si le monde est sauvé, ses habitants savent désormais qu’on peut aller sur les lunes, et il y a là de quoi lancer une autre campagne. Si quelqu’un est resté pour faire fonctionner le Pylône, il faudra un jour que d’autres montent prendre la relève. S’il a été détruit, toute une génération va grandir avec très peu de magie, sous une lune fendue. Demandez aux joueurs laquelle de ces époques ils aimeraient visiter, et notez leur réponse pendant qu’ils y pensent encore.
         </p>
       </BookSection>
     </BookPage>

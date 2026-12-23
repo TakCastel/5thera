@@ -16,25 +16,25 @@ const DEBUTS: readonly Evenement[] = [
     date: 'Ère mérethique',
     titre: 'Les Elfes, puis les hommes',
     texte:
-      'Les Aldmers s’installent à Tamriel, et leurs descendants se séparent peu à peu pour former les différents peuples elfiques. Bien plus tard, Ysgramor débarque au nord avec les hommes d’Atmora.'
+      'Les Aldmers, les ancêtres de tous les Elfes, s’installent à Tamriel, et leurs descendants se séparent peu à peu pour former les différents peuples elfiques. Bien plus tard, le chef Ysgramor débarque au nord avec des hommes venus d’Atmora, un continent glacé. Ce sont les ancêtres des Nordiques.'
   },
   {
     date: '1E 242 à 243',
     titre: 'La révolte d’Alessia',
     texte:
-      'Les humains réduits en esclavage par les Ayléides se soulèvent et leur prennent la Tour d’Or Blanc. C’est là que commence le premier empire des hommes.'
+      'Les humains réduits en esclavage par les Ayléides, les Elfes qui régnaient alors sur Cyrodiil, se soulèvent et leur prennent leur capitale, autour de la Tour d’Or Blanc. C’est là que commence le premier empire des hommes.'
   },
   {
     date: 'Vers 1E 700',
     titre: 'La bataille du Mont Écarlate',
     texte:
-      'Les Dwemers et les Chimers se font la guerre, et elle s’achève quand tous les Dwemers disparaissent au même instant. Personne n’a jamais pu l’expliquer, et les sources ne s’accordent même pas sur la date, à une trentaine d’années près. Les Chimers, de leur côté, deviennent les Elfes noirs.'
+      'Deux peuples elfiques de Morrowind se font la guerre au pied d’un grand volcan. Les Dwemers sont des ingénieurs qui vivent sous terre, les Chimers sont leurs voisins. La guerre s’achève quand tous les Dwemers disparaissent au même instant. Personne n’a jamais pu l’expliquer, et les sources ne s’accordent même pas sur la date, à une trentaine d’années près. Les Chimers, de leur côté, deviennent les Elfes noirs.'
   },
   {
     date: '1E 2703',
     titre: 'Reman Cyrodiil',
     texte:
-      'Une armée venue d’Akavir envahit le continent. Reman l’arrête, puis fonde le deuxième empire. Ses descendants règnent jusqu’en 1E 2920, quand le dernier d’entre eux est assassiné.'
+      'Une armée venue d’Akavir, un continent lointain à l’est, envahit Tamriel. Reman l’arrête, puis fonde le deuxième empire. Ses descendants règnent jusqu’en 1E 2920, quand le dernier d’entre eux est assassiné.'
   }
 ]
 
@@ -43,31 +43,31 @@ const EMPIRE: readonly Evenement[] = [
     date: 'Vers 2E 582',
     titre: 'La guerre des trois bannières',
     texte:
-      'Le trône est vide et trois alliances se battent pour l’obtenir. L’une d’elles est le premier Domaine aldmeri, une autre l’Alliance de Daguefilante.'
+      'Le trône impérial est vide et trois alliances de peuples se battent pour l’obtenir. Les Hauts-Elfes dirigent la première, qui s’appelle déjà le Domaine aldmeri. Une autre, l’Alliance de Daguefilante, réunit les Bretons, les Orques et les Rougegardes. Aucune ne gagne vraiment.'
   },
   {
     date: '2E 896',
     titre: 'Tiber Septim unifie Tamriel',
     texte:
-      'Le général Talos est devenu l’empereur Tiber Septim. Il soumet les Hauts-Elfes grâce au Numidium, un colosse construit par les Dwemers, et la Troisième Ère peut commencer. Après sa mort, on le prie sous le nom de Talos.'
+      'Le général Talos est devenu l’empereur Tiber Septim. Il soumet les Hauts-Elfes grâce au Numidium, un colosse construit par les Dwemers, et la Troisième Ère peut commencer. Après sa mort, on le prie comme un dieu, sous le nom de Talos. C’est ce culte qui sera interdit plus tard.'
   },
   {
     date: '3E 417',
     titre: 'La Distorsion de l’Ouest',
     texte:
-      'Autour de la baie d’Iliaque, des dizaines de petits royaumes n’en forment soudain plus que quelques-uns. Les gens qui l’ont vécu en donnent des récits qui se contredisent, et les archives confirment pourtant chacun d’eux.'
+      'Dans l’ouest, autour de la baie d’Iliaque, le monde change en une nuit et personne ne comprend comment. Des dizaines de petits royaumes n’en forment soudain plus que quelques-uns. Les gens qui l’ont vécu en donnent des récits qui se contredisent, et les archives confirment pourtant chacun d’eux.'
   },
   {
     date: '3E 427',
     titre: 'Le Nérévarine',
     texte:
-      'En Morrowind, un étranger est reconnu comme la réincarnation du héros Nérévar. Il met fin à la menace qui grandissait sous le Mont Écarlate.'
+      'En Morrowind, un étranger est reconnu comme la réincarnation de Nérévar, un héros de l’ancien temps, et on l’appelle le Nérévarine. Il met fin à la menace qui grandissait sous le Mont Écarlate, le grand volcan de la province.'
   },
   {
     date: '3E 433',
     titre: 'La crise d’Oblivion',
     texte:
-      'L’empereur et ses héritiers sont assassinés, et des portes d’Oblivion s’ouvrent dans toutes les provinces. Martin Septim parvient à les refermer mais il y laisse la vie. La dynastie s’éteint avec lui, et la Troisième Ère prend fin.'
+      'L’empereur et ses héritiers sont assassinés, et des portes s’ouvrent dans toutes les provinces vers Oblivion, le monde des Daedra, qui envahissent les villes. Martin Septim, le dernier fils de l’empereur, parvient à les refermer mais il y laisse la vie. La dynastie s’éteint avec lui, et la Troisième Ère prend fin.'
   }
 ]
 
@@ -76,19 +76,19 @@ const QUATRIEME: readonly Evenement[] = [
     date: '4E 5',
     titre: 'L’Année rouge',
     texte:
-      'Le Mont Écarlate explose et ravage Morrowind. Peu après, les Argoniens envahissent le sud de la province. Des milliers d’Elfes noirs partent se réfugier à Solstheim et en Bordeciel.'
+      'Le volcan de Morrowind, le Mont Écarlate, explose et ravage la province. Peu après, les Argoniens envahissent le sud de la province. Des milliers d’Elfes noirs partent se réfugier en Bordeciel et à Solstheim, une île du nord.'
   },
   {
     date: '4E 22',
     titre: 'Le Thalmor prend l’Archipel',
     texte:
-      'Le Thalmor se vante d’avoir mis fin à la crise d’Oblivion, écarte ses rivaux et rebaptise les îles Alinor. En 4E 29, il prend aussi Val-Boisé, et le Domaine aldmeri renaît.'
+      'Le Thalmor est un parti de Hauts-Elfes persuadés que leur peuple doit dominer les autres. Il se vante d’avoir mis fin à la crise d’Oblivion, écarte ses rivaux et rebaptise Alinor les îles de l’Archipel de l’Automne. En 4E 29, il prend aussi Val-Boisé, le pays des Elfes des bois. Ces terres réunies forment un nouveau Domaine aldmeri.'
   },
   {
     date: '4E 98 à 100',
     titre: 'Les nuits sans lunes',
     texte:
-      'Masser et Secunda disparaissent du ciel pendant deux ans. Le jour où elles reviennent, le Thalmor affirme que c’est grâce à lui, et beaucoup de Khajiits le croient. On ne sait toujours pas ce qui s’était passé.'
+      'Les deux lunes, Masser et Secunda, disparaissent du ciel pendant deux ans. Le jour où elles reviennent, le Thalmor affirme que c’est grâce à lui, et beaucoup de Khajiits, pour qui les lunes sont sacrées, le croient. On ne sait toujours pas ce qui s’était passé.'
   },
   {
     date: '4E 171 à 175',
@@ -106,7 +106,7 @@ const QUATRIEME: readonly Evenement[] = [
     date: '4E 201',
     titre: 'Le retour des dragons',
     texte:
-      'Alors que Bordeciel se déchire entre l’Empire et les Sombrages, les dragons reviennent. C’est à ce moment que l’Enfant de dragon entre dans la légende.'
+      'Alors que Bordeciel se déchire entre les partisans de l’Empire et les Sombrages, des rebelles nordiques qui veulent l’indépendance, les dragons, que l’on croyait disparus, reviennent. Un héros capable de les vaincre apparaît alors, et on l’appelle l’Enfant de dragon.'
   },
   {
     date: 'Aujourd’hui',
@@ -175,9 +175,7 @@ export default function Page() {
 
       <BookSection title="La Quatrième Ère">
         <p>
-          Voici l’époque dont vos parents et vos grands-parents ont fait les frais. L’Empire a perdu ses empereurs, puis ses
-          provinces l’une après l’autre, tandis que les Hauts-Elfes du Thalmor reconstruisaient le leur. La guerre entre les
-          deux a duré quatre ans, et elle a laissé presque tout le monde mécontent.
+          Voici l’époque que vos parents et vos grands-parents ont connue, et ils en ont beaucoup souffert. L’Empire a perdu ses empereurs, puis ses provinces l’une après l’autre, tandis que les Hauts-Elfes du Thalmor construisaient leur propre empire, le Domaine aldmeri. La guerre entre les deux a duré quatre ans, et presque personne n’est satisfait de la paix qui l’a suivie.
         </p>
         <Chronologie liste={QUATRIEME} />
       </BookSection>
@@ -215,21 +213,15 @@ export default function Page() {
           Ère.
         </p>
         <p>
-          Ces hommes et ces femmes ont découvert qu’un esprit mortel supporte très mal le Vide. Ils ont donc appris à s’y
-          habituer par étapes, en séjournant dans de petits mondes intermédiaires où deux choses contraires peuvent être vraies
-          en même temps. Ceux qui en sortaient n’allaient pas toujours bien, et quelques familles racontent qu’on ne leur a
-          jamais vraiment rendu la personne qui était partie. Là encore, c’est le coût qui a mis fin aux expéditions.
+          Ces hommes et ces femmes devaient traverser le Vide, l’espace noir qui s’étend entre notre monde et les étoiles, et ils ont découvert que l’esprit d’un mortel le supporte très mal. Ils ont donc appris à s’y habituer par étapes, en séjournant dans de petits mondes intermédiaires où deux choses contraires peuvent être vraies en même temps, par exemple une porte à la fois ouverte et fermée. Certains en revenaient très changés, et leurs familles ne les reconnaissaient plus. C’est le coût de ces expéditions qui a fini par les arrêter.
         </p>
         <BookHeading>Les Dwemers</BookHeading>
         <p>
-          On sait qu’ils possédaient des dirigeables, car il en reste des traces. En revanche, on ignore jusqu’où ces machines
-          pouvaient monter. Il faudrait le demander à leurs constructeurs, et ils ont tous disparu vers 1E 700.
+          Les Dwemers étaient ce peuple d’ingénieurs qui a disparu d’un coup. On sait qu’ils possédaient des navires volants, car il en reste des traces. En revanche, on ignore jusqu’où ces machines pouvaient monter, puisqu’il n’y a plus personne pour le dire.
         </p>
         <RuleBox label="Apocryphe" title="Contes de taverne">
           <p>
-            Dans le port de Stros M’Kai, on vous racontera que le capitaine Cyrus a conduit son navire jusqu’à Masser, soulevé
-            par des outres remplies de gaz sload. L’histoire est longue et elle change un peu chaque soir, selon le nombre de
-            verres offerts au conteur.
+            Dans le port de Stros M’Kai, une île de Lenclume, on vous racontera que le capitaine Cyrus a conduit son navire jusqu’à Masser, la grande lune, soulevé par des outres remplies d’un gaz fabriqué par les Sloads, un peuple de sorciers des mers du sud. L’histoire est longue et elle change un peu chaque soir, selon le nombre de verres offerts au conteur.
           </p>
           <p>
             Il circule aussi des textes interdits qui parlent du « Landfall », un jour où Nirn deviendrait inhabitable. Les

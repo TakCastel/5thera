@@ -13,60 +13,58 @@ export const metadata: Metadata = { title: 'Cendres sous un monde bleu' }
 export default function Page() {
   return (
     <ScenarioPage id="act-iv/ash-under-a-blue-world">
+      <BookSection title="L’essentiel">
+        <p>
+          Les personnages viennent de se poser sur Masser, la plus grande des deux lunes, à bord de l’Espoir de Cyrodiil, un vieux navire volant dwemer remis en état pour ce voyage. Ils cherchent une machine très ancienne, le Pylône d’Aetherius, que les vieux textes appellent aussi la Clé du Treillis. Elle seule peut arrêter le Numidium, le colosse de métal que le Thalmor, le parti qui gouverne les Hauts-Elfes, a lâché contre l’Empire. Ils savent à peu près où elle se trouve, mais pas comment on y entre ni ce qu’il en coûte de s’en servir.
+        </p>
+        <p>
+          Leur but est de trouver la porte d’un observatoire enterré avant de manquer d’air, d’y rencontrer le fantôme de sa dernière habitante, qui connaît la machine, et d’ouvrir le passage qui descend jusqu’au Pylône. L’ennemi est déjà en route vers la lune. À la fin, le groupe est devant cette dernière porte, et il a choisi entre descendre fatigué avec de l’avance, ou dormir et se laisser rattraper.
+        </p>
+      </BookSection>
+
       <BookSection title="Les gens qui vivaient ici">
         <p>
-          Il y a très longtemps, des mages de l’Ère mérethique ont creusé un observatoire sous le bord d’un cratère de
-          Masser. Des siècles plus tard, une expédition de Mananautes impériaux et de Khajiits l’a retrouvé et s’y est
-          installée. Ils étaient une quarantaine, avec leurs enfants, et ils avaient fini par comprendre à quoi
-          servait la grande colonne au fond du puits. Quand les vivres ont commencé à manquer, une partie d’entre eux
-          a pris le navire pour aller chercher du grain sur Nirn. Ils devaient être de retour avant deux mois.
+          Il y a des milliers d’années, à l’Ère mérethique, des mages ont creusé un observatoire sous le bord d’un cratère de Masser. Au fond, dans un puits, ils ont dressé une grande colonne : c’est le Pylône. Puis ils sont partis et l’endroit est resté vide. Bien plus tard, une expédition venue de Nirn l’a retrouvé et s’y est installée. Elle réunissait des Mananautes, ces explorateurs que l’Empire envoyait autrefois dans le ciel, et des Khajiits, le peuple félin pour qui les lunes sont sacrées. Ils étaient une quarantaine, avec leurs enfants, et ils avaient fini par comprendre à quoi servait la colonne. Quand les vivres ont commencé à manquer, une partie d’entre eux a pris leur unique navire pour aller chercher du grain sur Nirn. Ils devaient être de retour avant deux mois.
         </p>
         <p>
-          Personne n’est jamais revenu. Ceux qui attendaient sont morts les uns après les autres. La dernière était la
-          pilote de l’expédition, une Khajiite nommée Jazhira, et elle attend encore, parce qu’elle ne sait pas bien
-          qu’elle est morte. Elle est aussi la seule personne au monde qui puisse expliquer aux personnages ce que
-          coûte la Clé du Treillis.
+          Personne n’est jamais revenu, et l’on n’a plus eu de nouvelles du navire. Ceux qui attendaient à l’observatoire sont morts les uns après les autres. La dernière était la pilote de l’expédition, une Khajiite nommée Jazhira. Son fantôme est toujours là, dans l’ancien dortoir, et il attend le retour des autres, parce qu’elle ne sait pas bien qu’elle est morte. Elle est aussi la seule personne au monde qui puisse expliquer aux personnages comment on se sert longtemps du Pylône, et ce que cela coûte à celui qui s’en charge.
         </p>
         <p>
-          Le scénario tient donc en peu de choses. Il faut trouver l’entrée avec un air compté, traverser les lieux
-          et rencontrer Jazhira. Comme un autre navire vient de quitter Alinor, il faudra aussi décider si l’on se
-          repose ou si l’on descend tout de suite. La séance suivante sera beaucoup plus brutale, alors ne bousculez
-          pas celle-ci.
+          Le scénario tient donc en peu de choses. Il faut trouver l’entrée avant de manquer d’air, traverser l’observatoire et rencontrer Jazhira. Pendant ce temps, l’archimage Vaelion Sul, le chef du projet Numidium et le grand adversaire de la campagne, vient de quitter Alinor, la capitale des Hauts-Elfes. Il vole vers Masser à bord d’un autre navire, un vieux vaisseau elfique qu’on appelle un Oiseau du soleil. À la fin, le groupe devra décider s’il se repose ou s’il descend tout de suite vers le Pylône pour garder son avance. La séance suivante sera beaucoup plus brutale, alors ne bousculez pas celle-ci.
+        </p>
+        <BookHeading>Comment les lieux sont reliés</BookHeading>
+        <p>
+          Le vaisseau est posé au sud, dans une grande plaine de cendre. En marchant vers le nord, on arrive au rebord du cratère, une longue crête de roche. C’est au pied de cette crête que se cache la porte d’entrée, enfouie sous la poussière. Derrière elle, un couloir en pente, coupé de trois fosses, descend vers le nord et débouche dans l’observatoire, une salle ronde sous une coupole.
+        </p>
+        <p>
+          L’observatoire est le centre de tout. Une porte basse, à l’ouest, donne sur le dortoir où se trouve Jazhira. Une autre, à l’est, donne sur l’ancienne serre. Au milieu de la salle, sous le grand instrument, quelques marches descendent jusqu’à une porte ronde et fermée. Elle ouvre sur le puits, et le Pylône est au fond du puits. Il n’existe pas d’autre chemin pour y aller.
         </p>
         <RuleBox title="L’expédition de Masser" label="Invention de campagne">
           <p>
-            Dans les jeux, les Mananautes impériaux ont bien exploré le Vide et les Khajiits tiennent les lunes pour
-            sacrées. L’observatoire et l’expédition commune racontée ici sont inventés pour la campagne.
+            Dans les jeux, les Mananautes impériaux ont bien exploré le Vide, l’espace noir qui sépare Nirn des étoiles, et les Khajiits tiennent les lunes pour sacrées. L’observatoire et l’expédition commune racontée ici sont inventés pour la campagne.
           </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="Avant de sortir du vaisseau">
         <p>
-          Reprenez la Coque. Si elle est de 0 ou de 1, l’Espoir de Cyrodiil est couché sur le flanc et ne repartira
-          pas sans réparation. <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> reste à bord avec les mages
-          pour veiller sur le cœur, et on voit bien ce qu’il lui en coûte d’être arrivé si près sans pouvoir sortir.{' '}
-          <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>,{' '}
-          <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>,{' '}
-          <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj> et{' '}
-          <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj> peuvent accompagner le groupe, s’ils sont en
-          vie. Emmener tout le monde use l’air plus vite et coûte un cran dès le départ.
+          Reprenez la Coque, c’est-à-dire les points de résistance du vaisseau que vous comptez depuis le scénario 11. Si elle est de 0 ou de 1, l’Espoir de Cyrodiil est couché sur le flanc et ne repartira pas sans réparation.
         </p>
         <p>
-          Le fragment de l’Airain creux doit descendre avec les personnages. Il vibre dans son coffret depuis
-          l’atterrissage.
+          L’érudit <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, qui a compris où chercher le Pylône et tracé la route, reste à bord avec les mages pour veiller sur le cœur du navire, la pierre d’éthérium qui le fait voler. Il a rêvé toute sa vie de marcher ici, et on voit bien ce qu’il lui en coûte de ne pas pouvoir sortir.
+        </p>
+        <p>
+          Quatre alliés peuvent accompagner le groupe s’ils sont en vie : <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>, la magistère qui dirige les mages du bord ; <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, l’espionne du Collège des Murmures ; <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>, l’envoyé de la Maison Redoran, une grande famille d’Elfes noirs ; et <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, l’artificier qui a construit le vaisseau. Les emmener tous les quatre use l’air plus vite et coûte un cran de lanterne dès le départ (voir la règle ci-dessous).
+        </p>
+        <p>
+          Le groupe doit aussi emporter le fragment d’éthérium, ce cristal bleu trouvé au scénario 6 dans l’Airain creux, la ruine dwemer. C’est lui qui servira de clé pour mettre le Pylône en marche. Il vibre dans son coffret depuis l’atterrissage, parce que la machine est toute proche. Si les joueurs veulent le laisser au vaisseau, Irius insiste pour qu’ils le prennent.
         </p>
         <RuleBox title="Respirer et marcher sur Masser" label="Règle">
           <p>
-            Une lanterne en verre de garde entretient une bulle d’air de dix pas autour de celui qui la porte. Elle a
-            6 crans, ou 5 si le navire s’est posé loin du cratère. Elle en perd un par scène et un autre à chaque long
-            détour. À 0, chacun perd 1d6 de Santé par scène. Un retour au vaisseau la recharge entièrement.
+            Il n’y a pas d’air sur Masser, ni dehors ni dans l’observatoire. Le groupe emporte donc une lanterne en verre de garde, le même verre enchanté qui protège le pont du vaisseau. Elle entretient une bulle d’air de dix pas autour de celui qui la porte. Dessinez-lui 6 crans, ou 5 si le navire s’est posé loin du cratère au scénario 12. Effacez-en un à la fin de chaque scène et un autre à chaque long détour. Quand il n’en reste plus, chacun perd 1d6 de Santé par scène, faute d’air. Un retour au vaisseau recharge entièrement la lanterne.
           </p>
           <p>
-            On saute ici trois fois plus haut que sur Nirn, et une fois en l’air, on ne peut plus rien corriger. Tout
-            déplacement risqué demande un test d’Athlétisme DD 13. En cas d’échec, le personnage dérive hors de la
-            bulle. S’il est attaché à une corde, on le ramène. Sinon il doit retenir son souffle en attendant de
-            redescendre, et perd 1d6 de Santé. Les chutes sont longues et rarement mortelles.
+            On pèse aussi beaucoup moins lourd que sur Nirn. On saute trois fois plus haut, et une fois en l’air, on ne peut plus changer de direction avant de retomber. Tout déplacement risqué demande un test d’Athlétisme DD 13. En cas d’échec, le personnage s’envole trop loin et sort de la bulle d’air. S’il est attaché à une corde, les autres le ramènent. Sinon, il doit retenir son souffle jusqu’à ce qu’il redescende, et il perd 1d6 de Santé. Les chutes sont longues et rarement mortelles.
           </p>
         </RuleBox>
       </BookSection>
@@ -88,75 +86,67 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Vos joueurs voudront lancer des cailloux, ou voir jusqu’où ils peuvent sauter. Tôt ou tard, l’un d’eux
-          remarquera que les traces ne s’effacent jamais dans cette cendre et qu’il y en a d’autres que les leurs,
-          très anciennes, dont certaines ont la taille d’un pied d’enfant.
+          Vos joueurs voudront lancer des cailloux, ou voir jusqu’où ils peuvent sauter. Laissez-les faire. Tôt ou tard, l’un d’eux remarquera qu’il n’y a pas de vent pour effacer les traces dans cette cendre, et qu’il y en a d’autres que les leurs. Elles ont des siècles, et certaines ont la taille d’un pied d’enfant. Ce sont celles de l’expédition, et elles mènent vers le nord, en direction du cratère. C’est le premier signe que des familles ont vécu ici.
         </p>
         <p>
-          C’est alors que Vedran glisse. S’il n’est pas du voyage, prenez Helvion ou l’un des mages. L’envoyé redoran
-          marche depuis le début avec beaucoup de dignité, il manque un appui, et quelqu’un tend la main pour le
-          retenir. Il est vexé, il la repousse. « Je vous remercie, je sais encore… » Le geste a suffi à le décoller
-          du sol. Il part vers le bord du cratère, pas très vite, et il met une seconde ou deux à comprendre que rien
-          ne va l’arrêter.
+          Le groupe suit ces traces et longe le bord du cratère quand Vedran glisse. S’il n’est pas du voyage, prenez Helvion ou l’un des mages. L’envoyé redoran marche depuis le début avec beaucoup de dignité, il manque un appui, et quelqu’un tend la main pour le retenir. Vexé, il repousse cette main. « Je vous remercie, je sais encore… » Le geste a suffi à le décoller du sol. Il dérive au-dessus du vide, vers l’intérieur du cratère, pas très vite, et il met une seconde ou deux à comprendre que rien ne va l’arrêter. Encore quelques instants et il sera hors de la bulle d’air, sans moyen de revenir.
         </p>
         <p>
-          On peut lui lancer une corde. S’il est sauvé, il ne remerciera pas tout de suite, mais il s’en souviendra,
-          et ce qu’il dira au scénario 15 en dépend. On peut aussi sauter derrière lui avec la lanterne. Cela
-          réussit à coup sûr, en coûtant 2 crans d’air, pendant que les autres retiennent leur souffle. Si personne
-          ne bouge, il n’appelle pas à l’aide. Il retire la chevalière de sa Maison et la lance vers le groupe de
-          toutes ses forces. Elle arrive jusqu’aux personnages, et lui continue.
+          On peut lui lancer une corde, et c’est le test « Rattraper Vedran » décrit plus bas. On peut aussi sauter derrière lui avec la lanterne. Cela réussit à coup sûr, mais coûte 2 crans d’air, pendant que les autres retiennent leur souffle.
+        </p>
+        <p>
+          S’il est sauvé, il est trop humilié pour remercier tout de suite. Notez-le pourtant : au scénario 15, quand il faudra peut-être que quelqu’un reste pour toujours sur Masser, il acceptera de le faire parce que le groupe lui a sauvé la vie ce jour-là.
+        </p>
+        <p>
+          Si personne ne bouge, il n’appelle pas à l’aide. Il retire de son doigt la chevalière de sa Maison, la bague qui prouve à quelle famille il appartient, et la lance vers le groupe de toutes ses forces, pour qu’on la rapporte aux siens. Elle arrive jusqu’aux personnages. Lui continue de dériver dans le noir, et on ne le reverra pas.
         </p>
       </BookSection>
 
       <BookSection title="Une porte sous la cendre">
         <p>
-          D’après les notes d’Irius, l’entrée se trouve le long du cratère, et l’on finit par repérer une ligne trop
-          droite sur laquelle la poussière ne se dépose pas. Il y a deux façons de l’ouvrir. Si l’on approche le
-          fragment, toute la ligne s’allume et la porte se dessine aussitôt, mais cette lumière se voit de très loin
-          dans le ciel. L’Oiseau du soleil saura exactement où se poser et ses occupants agiront les premiers au
-          scénario 14. On peut aussi balayer la cendre à la main en suivant le dessin des lunes. Cela prend un cran
-          d’air, et personne ne le saura.
+          D’après les notes d’Irius, l’entrée se trouve au pied du rebord du cratère. En le longeant, on finit par repérer dans le sol une ligne trop droite pour être naturelle, sur laquelle la poussière ne se dépose pas. C’est le haut d’une porte enfouie, décorée d’un dessin des deux lunes. Il y a deux façons de l’ouvrir.
         </p>
         <p>
-          Derrière, un couloir descend en pente douce, coupé de fosses qu’il faut franchir en mesurant bien son élan.
-          Deux silhouettes y font une ronde. Elles portent de vieux casques de verre, et quand elles se tournent vers
-          la lumière, on voit qu’il n’y a rien derrière la visière. Elles s’arrêtent devant les personnages et leur
-          posent une question dans un cyrodiilique si ancien qu’il faut la leur faire répéter. Elles demandent le mot
-          de veille.
+          La plus rapide est d’approcher le fragment d’éthérium. Toute la ligne s’allume et la porte se dessine aussitôt. Seulement, cette lumière se voit de très loin dans le ciel, et Vaelion Sul l’aperçoit depuis son navire. Il saura exactement où se poser, il arrivera prêt à se battre, et au scénario 14 il agira avant les personnages au premier tour du combat.
         </p>
         <p>
-          La réponse est gravée sur leurs plastrons, à demi effacée. C’est le mot « Relève ». Quand on le prononce,
-          les deux sentinelles se regardent, défont leur casque avec des gestes engourdis et s’assoient contre le mur.
-          Elles ne se relèveront plus. On peut emporter un casque, qui permettra à celui qui le porte d’ignorer une
-          perte d’air. Si le groupe préfère éviter la rencontre, il faut un test de Furtivité DD 14 pour tout le monde
-          et une fosse à sauter dans le noir. S’il attaque, le bruit réveille des lames au fond du puits et elles
-          tourneront au scénario 14.
+          L’autre façon est de balayer la cendre à la main et de suivre du doigt le dessin des lunes, ce qui libère le battant. Cela prend un cran d’air, mais l’ennemi n’en saura rien.
+        </p>
+        <p>
+          Derrière la porte, un couloir de trois mètres de large descend en pente douce sur une quarantaine de pas. Trois fosses le coupent sur toute sa largeur. Elles sont profondes et faciles à sauter dans cette pesanteur, à condition de bien mesurer son élan pour ne pas se cogner au plafond.
+        </p>
+        <p>
+          Deux gardes marchent entre la première et la troisième fosse. Ce sont d’anciens membres de l’expédition, morts depuis des siècles, qui continuent leur ronde. Ils portent de vieux casques de verre, et quand ils se tournent vers la lumière, on voit qu’il n’y a rien derrière la visière. Ils s’arrêtent devant les personnages et leur posent une question dans un cyrodiilique, la langue de l’Empire, si ancien qu’il faut la leur faire répéter. Ils demandent le mot de veille, c’est-à-dire le mot de passe que se donnaient les sentinelles.
+        </p>
+        <p>
+          La réponse est gravée sur leurs plastrons, à demi effacée. C’est le mot « Relève ». Ces gardes attendent simplement qu’on vienne les remplacer. Quand quelqu’un le prononce, ils se regardent, défont leur casque avec des gestes engourdis et s’assoient contre le mur. Leur service est fini et ils ne se relèveront plus. On peut emporter un casque, qui garde encore un peu d’air. Une seule fois, il évitera à celui qui le porte de perdre 1d6 de Santé parce qu’il est sorti de la bulle ou que la lanterne est vide.
+        </p>
+        <p>
+          Si le groupe préfère éviter les gardes, il doit attendre qu’ils s’éloignent et passer dans leur dos. Il faut un test de Furtivité DD 14 pour tout le monde, et sauter une fosse sans lumière.
+        </p>
+        <p>
+          S’il attaque, le combat réveille le mécanisme de défense du puits. Au scénario suivant, de grandes lames de pierre tourneront dans le puits que les personnages doivent descendre, et il faudra passer entre elles.
         </p>
 
         <BookHeading>Sous la coupole</BookHeading>
         <p>
-          Le couloir débouche sur l’observatoire, une grande salle ronde occupée par un instrument de pierre et de
-          laiton arrêté au milieu d’une mesure. Si les personnages terminent la mesure, l’instrument projette sous
-          la coupole une image de Nirn. Un point couleur de laiton s’y déplace, et autour de lui des villes
-          apparaissent en double, puis il n’en reste qu’une, sans que ce soit toujours la bonne. On distingue aussi
-          une lumière dorée qui vient de quitter Alinor et monte vers la lune.
+          Le couloir débouche au sud de l’observatoire, une grande salle ronde d’une vingtaine de mètres. En entrant, on voit d’abord l’instrument qui occupe tout le centre, un assemblage de cercles de pierre et de laiton dont les bras s’arrêtent à différentes hauteurs. À gauche, il y a une porte si basse qu’il faut se pencher, celle du dortoir. À droite, une arche couverte de cristaux mène à la serre.
         </p>
         <p>
-          Des inscriptions courent sur le socle. On y reconnaît les mots « ancre », « treillis » et « porter », et le
-          sens se précise quand on les rapproche du schéma céleste. Les lunes maintiennent le monde dans une seule
-          histoire, à la façon d’une corde qui retient un bateau, et le Pylône permet de tirer sur cette corde. Le
-          groupe peut aussi décider de ne toucher à rien. Il ne risque alors pas d’être ébloui, mais il se prive de
-          l’image de Nirn, de l’avantage pour le scénario 14, et ne saura pas dans combien de temps l’ennemi arrive.
+          L’instrument servait à observer Nirn, et il s’est arrêté au milieu d’une mesure. Il suffit de ramener ses bras dans l’alignement des lunes pour la terminer, ce qui demande un test (voir « En jeu »). Il projette alors sous la coupole une grande image de Nirn. Un point couleur de laiton s’y déplace : c’est le Numidium. Autour de lui, des villes apparaissent en double, puis il n’en reste qu’une, et parfois ce n’est pas la bonne. Les joueurs voient là ce que fait le colosse. Partout où il passe, il mélange plusieurs versions du monde. On distingue aussi une lumière dorée qui vient de quitter Alinor et monte vers la lune. C’est le navire de Vaelion Sul, et on peut calculer qu’il arrivera dans une dizaine d’heures.
+        </p>
+        <p>
+          Des inscriptions courent sur le socle. On y reconnaît les mots « ancre », « treillis » et « porter », et le sens se précise quand on les rapproche du schéma céleste, la carte du ciel rapportée au scénario 11. Voici ce qu’il faut en dire aux joueurs. Les deux lunes maintiennent le monde dans une seule histoire, comme une corde retient un bateau au quai. Le Numidium secoue le bateau. Le Pylône permet de tirer sur la corde, et donc d’immobiliser le colosse.
+        </p>
+        <p>
+          Le groupe peut aussi décider de ne toucher à rien. Il ne risque alors pas d’être ébloui par l’instrument, mais il perd trois choses : l’image de Nirn, le bonus de +2 que l’essai peut donner pour mettre le Pylône en marche, et l’heure d’arrivée de l’ennemi.
         </p>
       </BookSection>
 
       <BookSection title="Jazhira">
         <ALire>
           <p>
-            La porte est si basse qu’il faut se pencher. De l’autre côté, vous vous attendiez à une crypte et vous
-            trouvez une chambre. Des hamacs pendent encore le long des murs, une quarantaine, dont plusieurs tout
-            petits. Sur l’un des montants, on a gravé des traits pour mesurer des enfants, avec un prénom à côté de
-            chacun. Une fresque maladroite montre des caravanes qui grimpent vers le ciel.
+            La porte est si basse qu’il faut se pencher. De l’autre côté, vous vous attendiez à une crypte et vous trouvez une chambre. Des hamacs pendent encore le long des murs, une quarantaine, dont plusieurs tout petits. Sur l’un des montants, on a gravé des traits pour mesurer des enfants, avec un prénom à côté de chacun. Une fresque maladroite montre des caravanes khajiites qui grimpent vers le ciel.
           </p>
           <p>
             Une femme est assise en tailleur sous la fresque et raccommode un hamac. C’est une Khajiite d’une
@@ -166,79 +156,64 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          « Fermez la porte, dit-elle sans lever les yeux, ça fait courant d’air. La petite du forgeron l’a encore
-          déchiré avant de partir. Celle-ci lui a dit cent fois de ne pas monter dedans avec ses bottes. » Elle tire
-          sur son fil, puis elle regarde les visiteurs, et son visage s’éclaire. « Ah, mais vous êtes nouveaux. Vous
-          venez de Nirn ? Alors vous les avez croisés. La caravane. Est-ce qu’elle est bien rentrée ? »
+          « Fermez la porte, dit-elle sans lever les yeux, ça fait courant d’air. La petite du forgeron a encore déchiré son hamac avant de partir. Jazhira lui a dit cent fois de ne pas monter dedans avec ses bottes. » Comme beaucoup de Khajiits, elle parle d’elle-même en disant son nom. Elle tire sur son fil, puis elle regarde les visiteurs, et son visage s’éclaire. « Ah, mais vous êtes nouveaux. Vous venez de Nirn ? Alors vous avez vu les nôtres. Ils sont partis chercher du grain, avec le navire. Est-ce qu’ils sont bien arrivés ? »
         </p>
         <p>
-          D’après toutes les archives d’Irius, aucun navire de Masser ne s’est jamais posé nulle part. Les joueurs
-          le savent et elle attend leur réponse. Si on lui dit la vérité, Jazhira repose son ouvrage. « Celle-ci
-          avait dit à Dravi d’attendre le printemps, dit-elle. Il y avait un défaut dans la voile de gauche, et il
-          emmenait les deux filles du forgeron. Il a répondu qu’on n’avait plus de grain jusqu’au printemps, et il
-          avait raison aussi. » Elle demande combien de temps cela fait. Une fois qu’elle le sait, elle parle
-          franchement. On peut aussi lui mentir pour la consoler, avec un test de Discours DD 14. Elle sera si
-          heureuse qu’elle voudra tout savoir du voyage, du temps qu’il faisait, de ce que les enfants ont mangé en
-          arrivant, et elle ne répondra ensuite qu’à une seule question sérieuse. Si un personnage est khajiit, elle
-          devine à sa forme sous quelles lunes il est né, et il gagne +2 avec elle.
+          Les joueurs connaissent la réponse. Irius a lu toutes les archives des Mananautes et le leur a dit : aucun navire venu de Masser ne s’est jamais posé nulle part. Tout laisse penser que les gens dont elle parle sont morts en route, il y a des siècles. Elle attend, et le groupe doit choisir ce qu’il lui répond.
         </p>
         <p>
-          Quoi qu’il arrive, elle doit expliquer ce qu’elle faisait ici. Si le groupe évite le dortoir, elle viendra
-          le trouver au scénario 15 pour le lui dire.
+          Si on lui dit la vérité, Jazhira repose son ouvrage. « Jazhira avait dit à Dravi d’attendre le printemps, dit-elle. C’était lui, le capitaine. Il y avait un défaut dans la voile de gauche, et il emmenait les deux filles du forgeron. Il a répondu qu’on n’avait plus de grain jusqu’au printemps, et il avait raison aussi. » Elle demande combien de temps a passé. Une fois qu’elle le sait, elle comprend qu’elle est morte elle-même, et elle parle franchement. Elle répondra à toutes les questions sur le Pylône.
         </p>
         <p>
-          « On peut accorder le pilier, raconte-t-elle. Vous verrez, ce n’est pas si dur, à plusieurs. Mais il ne
-          tient pas tout seul. Il lui faut quelqu’un dans le siège, et cette personne-là ne se lève plus. Alors
-          celle-ci a dit qu’elle voulait bien, puisque ses enfants étaient déjà grands. »
+          On peut aussi lui mentir pour la consoler, avec un test de Discours DD 14. Elle sera si heureuse qu’elle voudra tout savoir du voyage, du temps qu’il faisait, de ce que les enfants ont mangé en arrivant. Trop occupée par ces nouvelles, elle ne répondra ensuite qu’à une seule question sérieuse.
+        </p>
+        <p>
+          Si un personnage est khajiit, elle devine à sa silhouette sous quelle phase des lunes il est né, et il gagne +2 à ses tests avec elle.
+        </p>
+        <p>
+          Quoi que le groupe ait répondu, elle explique ce qu’elle faisait ici, car les joueurs en ont besoin pour la fin de la campagne. S’ils n’entrent pas dans le dortoir, elle viendra les trouver au scénario 15 pour le leur dire. Au pied du Pylône, que l’expédition appelait « le pilier », il y a un siège de pierre, et c’est de ce siège qu’elle parle.
+        </p>
+        <p>
+          « On peut réveiller le pilier, raconte-t-elle. Vous verrez, ce n’est pas si dur, à plusieurs. Mais il ne reste pas réveillé tout seul. Il lui faut quelqu’un assis dans le siège, tout le temps, jour et nuit. Si cette personne se lève, le pilier s’endort. Alors Jazhira a dit qu’elle voulait bien, puisque ses enfants étaient déjà grands. »
         </p>
         <p>« Vous êtes restée seule ? » demandera sûrement quelqu’un.</p>
         <p>
-          « Oh, non. Pas au début. Ils descendaient tous les soirs lui raconter la journée, qui s’était fâché avec
-          qui. Et puis ils ont été moins nombreux. Le dernier était très vieux, il fallait tout lui répéter. » Elle
-          reprend son aiguille. « Après, celle-ci a chanté, pour rester éveillée. Quand son corps a lâché, le pilier
-          s’est rendormi. Elle a essayé de le relancer. Ses mains passent au travers. »
+          « Oh, non. Pas au début. Les autres descendaient tous les soirs lui raconter la journée, qui s’était fâché avec qui. Et puis ils ont été moins nombreux. Le dernier était très vieux, il fallait tout lui répéter. » Elle reprend son aiguille. « Après, Jazhira a chanté, pour ne pas s’endormir. Et puis elle est morte dans le siège, et le pilier s’est arrêté. Elle a essayé de le relancer, depuis. Ses mains passent au travers. »
         </p>
         <RuleBox title="La première moitié du prix" label="À ne pas manquer">
           <p>
-            Vérifiez que toute la table a compris, en le redisant avec vos propres mots s’il le faut. Pour se servir
-            longtemps du Pylône, quelqu’un doit rester sur Masser jusqu’à sa mort. Les joueurs apprendront le reste au
-            scénario 15, avant de choisir.
+            Vérifiez que toute la table a compris, en le redisant avec vos propres mots s’il le faut. On peut réveiller le Pylône pour quelques heures sans rien payer. Mais pour qu’il fonctionne longtemps, quelqu’un doit rester assis là, sur Masser, jusqu’à sa mort. L’autre moitié du prix concerne ce qui arrive si l’on détruit la machine. Les joueurs l’apprendront au scénario 15, avant de choisir.
           </p>
         </RuleBox>
         <p>
-          Avant de les laisser partir, elle leur demande une faveur. Si jamais ils rentrent, est-ce qu’ils pourraient
-          se renseigner sur la caravane ? Quelqu’un se souvient peut-être d’un nom. Notez la réponse des personnages,
-          car c’est une promesse et elle comptera dans les épilogues.
+          Avant de les laisser partir, elle leur demande une faveur. S’ils rentrent sur Nirn, est-ce qu’ils pourraient chercher ce que sont devenus les gens du navire ? Même si tout le monde est mort, une famille se souvient peut-être d’un nom. Notez la réponse des personnages. C’est une promesse, et si l’un d’eux va jusqu’au bout, il aura droit à une scène en Elsweyr, le pays des Khajiits, dans les épilogues du scénario 15.
         </p>
       </BookSection>
 
       <BookSection title="La serre">
         <p>
-          Une salle voisine servait de serre. Il n’y pousse plus rien, mais des cristaux de sucrelune ont recouvert
-          les murs et emprisonné l’air qui s’y trouvait. En soufflant dessus, on libère cet air et la lanterne regagne
-          2 crans. Seulement, il est chargé de sucrelune, et ceux qui le respirent doivent tester leur Sang-froid, DD
-          13.
+          La salle à l’est de l’observatoire servait de serre. Il n’y pousse plus rien, mais des cristaux de sucrelune, le sucre que les Khajiits tirent d’une plante et qui donne des visions, ont recouvert les murs et emprisonné de l’air. Si l’on souffle dessus, ils fondent, cet air se libère et la lanterne regagne 2 crans. Seulement, il est chargé de sucrelune. Tous ceux qui le respirent doivent tester leur Sang-froid, DD 13.
         </p>
         <p>
-          En cas d’échec, le personnage voit la vie qu’il aurait eue si on ne l’avait jamais arrêté. Demandez au
-          joueur de vous la décrire en deux phrases : où il habite, qui se trouve dans la pièce. Ne commentez pas et
-          notez bien sa réponse. À la prochaine séance, Vaelion Sul la lui proposera.
+          En cas d’échec, le personnage voit la vie qu’il aurait eue si on ne l’avait jamais arrêté et jeté dans les cachots de Fort Brisegrès, au scénario 1. Demandez au joueur de vous la décrire en deux phrases : où il habite, qui se trouve dans la pièce. Ne commentez pas et notez bien sa réponse. À la prochaine séance, Vaelion Sul lui proposera de lui rendre exactement cette vie-là s’il accepte de le laisser faire.
         </p>
       </BookSection>
 
       <BookSection title="Descendre ou dormir">
         <p>
-          Sous le grand instrument se trouve une porte ronde, cerclée d’anneaux gravés qui servent à la fois de
-          serrure et de calendrier. Un air froid passe dessous. Si le groupe a allumé l’observatoire, il sait que la
-          lumière dorée arrivera dans une dizaine d’heures. Il est fatigué, il a sans doute des blessés, et il faut
-          maintenant décider.
+          Au centre de l’observatoire, sous le grand instrument, quelques marches descendent jusqu’à une porte de pierre ronde, dressée comme une meule. Des anneaux gravés de phases lunaires l’entourent. Ils lui servent de serrure, et il faut les tourner pour les aligner sur la phase actuelle des lunes. Un air froid passe dessous. Le puits du Pylône est juste derrière.
         </p>
         <p>
-          Entrer tout de suite permet de garder son avance et donne un tour de plus avant l’arrivée de l’ennemi au
-          scénario 14. Retourner dormir au vaisseau rend toute la Santé et toute la Magie, et Helvion, s’il est en
-          vie, en profite pour réparer 1 point de Coque. En contrepartie, l’ennemi suivra le groupe de près dans le
-          puits. On peut enfin forcer la porte sans aucun test, mais les anneaux se brisent et il sera impossible de
-          la refermer derrière soi.
+          Si le groupe a allumé l’instrument, il sait que Vaelion arrivera dans une dizaine d’heures. Il est fatigué, il a sans doute des blessés, et il doit maintenant décider.
+        </p>
+        <p>
+          S’il entre tout de suite, il garde son avance. Au scénario 14, il aura un tour de plus pour travailler sur le Pylône avant que l’ennemi n’arrive.
+        </p>
+        <p>
+          S’il retourne dormir au vaisseau, chacun récupère toute sa Santé et toute sa Magie, la lanterne se recharge, et Helvion, s’il est en vie, en profite pour réparer 1 point de Coque. En contrepartie, il perd ce tour d’avance, et Vaelion descendra dans le puits peu après lui.
+        </p>
+        <p>
+          Dans les deux cas, il faut ouvrir la porte. Aligner les anneaux demande un test, et la porte pourra ensuite être refermée au nez de l’ennemi, ce qui le retardera d’un tour. On peut aussi la forcer au pied-de-biche, sans aucun test, mais les anneaux se brisent et il sera impossible de la refermer derrière soi.
         </p>
       </BookSection>
 
@@ -249,35 +224,35 @@ export default function Page() {
             competence: 'Athlétisme ou Survie',
             dd: 13,
             reussite: 'La corde s’enroule autour de son poignet et on le ramène, furieux contre lui-même.',
-            echec: 'Il s’accroche à un rocher trop loin du groupe. Quelqu’un doit sortir de la bulle pour aller le chercher (1d6), ou le laisser partir.'
+            echec: 'Il s’accroche à un rocher trop loin du groupe. Quelqu’un doit sortir de la bulle d’air pour aller le chercher et perd 1d6 de Santé, ou bien on le laisse partir.'
           },
           {
             situation: 'Repérer l’entrée du cratère',
             competence: 'Perception ou Savoir (ciel et étoiles)',
             dd: 13,
-            reussite: 'La ligne est là, sous quelques centimètres de cendre.',
+            reussite: 'Le groupe repère aussitôt la ligne droite qui marque le haut de la porte.',
             echec: 'Le groupe la trouve aussi, après avoir tourné en rond. Il perd un cran d’air.'
           },
           {
             situation: 'Terminer la mesure de l’observatoire',
             competence: 'Savoir (ciel et étoiles) ou Altération',
             dd: 15,
-            reussite: 'L’image de Nirn s’allume. Un personnage choisi par la table gagne +2 aux tests de résonance du scénario 14.',
+            reussite: 'L’image de Nirn s’allume. Un personnage choisi par la table gagne +2 quand il devra accorder le fragment au Pylône, au scénario 14.',
             echec: 'L’image s’allume trop fort. Celui qui manipulait l’instrument est ébloui et subit -2 en Perception jusqu’au prochain repos.'
           },
           {
             situation: 'Dire la vérité à Jazhira',
             competence: 'Discours',
             dd: 13,
-            reussite: 'Elle montre le geste qui calme le Pylône. Un personnage pourra relancer un test de Sang-froid au scénario 14.',
+            reussite: 'Elle montre un geste qui aide à garder son calme près du Pylône. Un personnage pourra relancer un test de Sang-froid au scénario 14.',
             echec: 'Elle pleure, explique tout de même le prix, puis retourne à son hamac et ne répond plus.'
           },
           {
             situation: 'Aligner les anneaux de la porte',
             competence: 'Savoir (ciel et étoiles) ou Crochetage',
             dd: 14,
-            reussite: 'La porte s’ouvre et l’on pourra la refermer devant l’ennemi.',
-            echec: 'Elle s’ouvre au bout d’une heure de travail. Le groupe perd un cran d’air et l’avance d’un tour.'
+            reussite: 'La porte s’ouvre et l’on pourra la refermer devant l’ennemi, ce qui donne un tour d’avance au scénario 14.',
+            echec: 'Elle s’ouvre au bout d’une heure de travail. Le groupe perd un cran d’air et n’aura pas ce tour d’avance.'
           }
         ]}
       />
@@ -291,15 +266,13 @@ export default function Page() {
 
       <BookSection title="Quand la porte s’ouvre">
         <p>
-          Les anneaux bougent d’abord d’un doigt, puis ils font un tour complet, et un souffle froid monte du puits.
-          Tout le complexe se remet à respirer. En bas, on n’aura plus besoin de la lanterne. Finissez la séance ici,
-          au bord des marches, avec la voix de Jazhira qui fredonne quelque chose dans le dortoir et, dans le ciel,
-          une lueur dorée qui a grossi depuis tout à l’heure.
+          Les anneaux bougent d’abord d’un doigt, puis ils font un tour complet, la porte roule sur le côté et un souffle froid monte du puits. De l’air se remet à circuler dans tout le complexe, et à partir d’ici on n’a plus besoin de la lanterne. Finissez la séance à cet endroit, en haut des marches qui descendent vers le Pylône. On entend Jazhira fredonner dans le dortoir. Dehors, dans le ciel, la lueur dorée du navire de Vaelion a grossi depuis tout à l’heure.
         </p>
         <p>
-          Notez l’avance que le groupe a gagnée, l’état de la porte et celui des lames du puits. Si Vedran est mort,
-          quelqu’un porte sa chevalière dans une poche. Il faudra bien la rapporter en Morrowind, et ce sera l’affaire
-          d’un épilogue, tout comme la promesse faite à Jazhira.
+          Pour le scénario 14, notez si le groupe est entré sans dormir, si la porte peut être refermée, si l’on s’est battu contre les gardes du couloir (dans ce cas les lames du puits tournent) et si la porte du cratère a été allumée avec le fragment (dans ce cas l’ennemi agira en premier).
+        </p>
+        <p>
+          Si Vedran est mort, quelqu’un porte sa chevalière dans une poche. Il faudra la rapporter à sa fille en Morrowind, et ce sera l’affaire d’un épilogue, tout comme la promesse faite à Jazhira.
         </p>
         <p>Chaque personnage gagne +1 dans une compétence qu’il a utilisée quand quelque chose était en jeu.</p>
       </BookSection>

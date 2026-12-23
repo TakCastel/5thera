@@ -12,7 +12,7 @@
     "act": "III",
     "location": "Cité impériale, antichambre de la légate"
   },
-  "summary": "Caeso est l’assistant de la légate Serena Aquilios, et c’est par lui que passent tous ceux qui veulent la voir. Fils d’un petit notaire, il est entré dans l’administration à dix-neuf ans et il y a trouvé sa place, parce qu’il aime que les choses soient en ordre. Il traite bien les gens, même ceux qu’il doit signaler dans un rapport. Depuis quelques mois, il est persuadé que quelqu’un de la maison vend des renseignements. Cela l’empêche de dormir, d’autant qu’il ne sait plus à qui se confier.",
+  "summary": "Caeso est l’assistant de la légate Serena Aquilios, une générale de la Légion impériale, et c’est par lui que passent tous ceux qui veulent la voir. Fils d’un petit notaire, il est entré dans l’administration à dix-neuf ans et il y a trouvé sa place, parce qu’il aime que les choses soient en ordre. Il traite bien les gens, même ceux qu’il doit signaler dans un rapport. Depuis quelques mois, il est persuadé qu’un de ses collègues vend des renseignements au Thalmor, le gouvernement ennemi des Hauts-Elfes. Cela l’empêche de dormir, d’autant qu’il ne sait plus à qui en parler.",
   "appearance": "On le remarque peu au premier regard. Il a une quarantaine d’années, il est mince, bien rasé, et porte l’uniforme gris de l’administration, propre et un peu usé aux coudes. Il a le visage étroit, les yeux cernés, et des cheveux bruns qui commencent à reculer sur les tempes. Il se tient droit, les papiers serrés contre lui.",
   "voix": "Il parle doucement, vouvoie tout le monde et s’excuse souvent de poser des questions. « Je suis désolé, on va devoir reprendre depuis le début. Vous dites que c’était un mardi ? »",
   "personality": [
@@ -21,22 +21,22 @@
     "Méfiant par métier"
   ],
   "goals": [
-    "Il veut que l’affaire des reliques reste entre quelques personnes de confiance, au moins jusqu’au vote du Conseil.",
-    "Il cherche à éviter à la légate un scandale dont ses rivaux se serviraient.",
+    "Il veut que la découverte des personnages, les plans d’un vaisseau dwemer, reste un secret entre quelques personnes de confiance, au moins jusqu’au vote du Conseil des Anciens au scénario 8.",
+    "Il cherche à éviter à la légate un scandale dont ses rivaux se serviraient contre elle.",
     "Il doit surveiller les personnages, et il préférerait y parvenir sans s’en faire des ennemis."
   ],
   "secrets": [
-    "Il a reçu l’ordre de placer un surveillant auprès du groupe, quoi que celui-ci négocie. En cas de refus, il s’en chargera lui-même, à contrecœur.",
-    "Il a déjà tendu deux pièges pour trouver la fuite, sans résultat. Le coupable est le greffier Tullus Adrio, avec qui il déjeune une fois par semaine."
+    "Il a reçu l’ordre de placer quelqu’un auprès du groupe pour l’espionner, quel que soit l’accord conclu. Si personne ne peut s’en charger, il le fera lui-même, à contrecœur.",
+    "Il a déjà tendu deux pièges pour trouver le collègue qui vend des renseignements, sans résultat. C’est le greffier Tullus Adrio, avec qui il déjeune une fois par semaine."
   ],
   "useInPlay": [
-    "Au scénario 8, il interroge les personnages un par un et compare leurs réponses, ce qui fait une bonne première scène de tension.",
-    "Il rappelle ensuite les délais et réclame les rapports. Servez-vous de lui chaque fois que la légate doit faire savoir quelque chose.",
-    "Au bastion, c’est lui qui fait fermer les portes quand le saboteur est démasqué."
+    "Au scénario 8, il interroge les personnages un par un et compare leurs réponses pour savoir s’ils mentent, ce qui fait une bonne première scène de tension.",
+    "Il rappelle ensuite les délais et réclame les rapports que le groupe doit à la légate. Servez-vous de lui chaque fois qu’elle doit leur faire savoir quelque chose.",
+    "Au scénario 11, c’est lui qui fait fermer les portes du chantier quand les joueurs découvrent le saboteur, Lucan Meroval."
   ],
   "hooks": [
-    "Si les personnages ont été francs avec lui, il vient leur confier ses soupçons et leur demande de l’aider à trouver le coupable.",
-    "S’ils humilient l’Empire en public, il se vexe et leur applique chaque règlement à la lettre."
+    "Si les personnages lui ont dit la vérité pendant l’interrogatoire, il vient leur confier ses soupçons et leur demande de l’aider à trouver le traître.",
+    "S’ils se moquent de l’Empire en public, il se vexe et leur applique chaque règlement à la lettre."
   ],
   "connections": [
     {
@@ -47,22 +47,22 @@
     {
       "slug": "agent-vaelor",
       "relation": "se méfie de",
-      "note": "Il n’a jamais vu son visage, mais il a eu entre les mains plusieurs de ses billets et il s’en méfie."
+      "note": "Il n’a jamais vu cet agent du Thalmor, mais il a eu entre les mains plusieurs de ses messages et il sait qu’il est dangereux."
     },
     {
       "slug": "councilor-vicentius-daro",
       "relation": "consulté par lui",
-      "note": "Le conseiller passe souvent par lui pour connaître l’humeur de la légate, et Caeso garde une trace de chaque demande."
+      "note": "Le conseiller, qui est le rival de la légate, vient souvent lui demander de quelle humeur elle est. Caeso garde une trace écrite de chaque question."
     },
     {
       "slug": "saboteur-lucan-meroval",
       "relation": "l’a embauché",
-      "note": "Il l’a engagé pour le chantier après avoir vérifié ses références, qui étaient toutes fausses."
+      "note": "Il l’a engagé sur le chantier du vaisseau après avoir écrit à ses anciens patrons. C’est Lucan lui-même qui avait répondu à ces lettres."
     },
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "lui envoie des ordres",
-      "note": "Il lui a écrit d’ouvrir le dépôt de Vilverin au groupe et ignore qu’un second ordre, un faux, est arrivé après le sien."
+      "note": "Il lui a écrit d’ouvrir le dépôt de Vilverin au groupe. Il ignore que Hestor a ensuite reçu une fausse lettre qui dit le contraire."
     }
   ],
   "tags": [

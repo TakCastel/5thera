@@ -12,7 +12,7 @@
     "act": "III",
     "location": "Cité impériale, salle des Sceaux"
   },
-  "summary": "Serena commande une partie des troupes de Cyrodiil. Elle avait vingt ans pendant la Grande Guerre et elle a vu tomber une ville que l’on croyait imprenable, et elle se prépare à la guerre suivante depuis que la première est finie. Elle voit tout de suite l’importance de ce que rapportent les personnages. Elle leur offre une vraie protection et veut savoir en échange tout ce qu’ils font. Avec le temps, elle s’attache à eux, ce qui lui complique la vie quand elle reçoit l’ordre de les arrêter.",
+  "summary": "Serena est légate, c’est-à-dire générale, et commande une partie des troupes de Cyrodiil. Elle avait vingt ans pendant la Grande Guerre, elle a vu les Hauts-Elfes prendre une ville que l’on croyait imprenable, et elle se prépare depuis à la guerre suivante. Elle comprend tout de suite l’importance de ce que rapportent les personnages, les plans d’un vaisseau dwemer que l’Empire n’a pas. Elle leur offre une vraie protection et veut savoir en échange tout ce qu’ils font. Avec le temps, elle s’attache à eux, ce qui lui complique la vie quand elle reçoit l’ordre de les arrêter.",
   "appearance": "Grande, large d’épaules, elle a une cinquantaine d’années et paraît toujours sur le point de partir. Elle porte sa cuirasse même au palais, sous un manteau rouge sans décoration. Ses cheveux gris sont coupés court. Elle a le visage hâlé et une vieille entaille au menton.",
   "voix": "Elle est directe et plutôt économe, mais elle explique ses décisions quand on le lui demande. « Asseyez-vous si vous voulez, moi j’ai passé la journée à cheval. Bon, racontez-moi ça depuis le début. »",
   "personality": [
@@ -21,21 +21,21 @@
     "Loyale à l’Empire avant ses chefs"
   ],
   "goals": [
-    "Elle veut empêcher le Domaine aldmeri de prendre une avance que l’Empire ne rattraperait plus.",
-    "Elle tient à garder les découvertes dwemers sous le contrôle de l’armée.",
-    "Elle compte faire détruire la Clé du Treillis dès qu’elle aura servi, car elle ne fait confiance à personne pour la garder, l’Empire compris."
+    "Elle veut empêcher le Domaine aldmeri, le pays des Hauts-Elfes, de prendre une avance que l’Empire ne rattraperait plus.",
+    "Elle tient à ce que les découvertes dwemers restent sous le contrôle de l’armée, et surtout à ce qu’elles ne partent pas à l’étranger.",
+    "Elle compte faire détruire la Clé du Treillis, la machine ancienne que le groupe va chercher sur la lune, dès qu’elle aura arrêté le Numidium. Elle ne fait confiance à personne pour la garder, pas même à l’Empire."
   ],
   "secrets": [
-    "Elle a l’ordre de saisir les reliques si les négociations échouent. Elle repousse l’échéance en invoquant des retards de courrier.",
-    "Elle a retiré des éclaireurs de leur poste pour surveiller les routes que prennent les personnages, et elle redoute que cela se paie ailleurs."
+    "Elle a l’ordre de prendre de force les trouvailles du groupe s’il refuse de s’entendre avec l’Empire. Elle gagne du temps en prétendant que le courrier a du retard.",
+    "Elle a retiré des éclaireurs de la frontière pour surveiller les routes que prennent les personnages. Elle redoute que l’ennemi en profite pour attaquer là où ils ne sont plus."
   ],
   "useInPlay": [
-    "Elle demande un rapport par semaine. Elle offre des laissez-passer, une escorte et un fort au pied des monts Jerall. Elle rompt l’accord si une copie des plans part à l’étranger.",
+    "Au scénario 8, elle demande un rapport par semaine. Elle offre des laissez-passer, une escorte et un fort au pied des monts Jerall pour y construire le vaisseau. Elle rompt l’accord si une copie des plans ou du journal part à l’étranger.",
     "Elle arrive d’habitude après la bataille, avec des renforts, et c’est à elle que le groupe raconte ce qui s’est passé."
   ],
   "hooks": [
-    "Elle peut désobéir une fois pour les personnages. Elle risque sa carrière en le faisant, et il serait juste qu’ils s’en souviennent.",
-    "S’ils travaillent sur le sol impérial sans son accord, elle les fait suivre, puis arrêter."
+    "Elle peut désobéir une fois à ses chefs pour aider les personnages. Elle risque sa carrière en le faisant, et il serait juste qu’ils s’en souviennent.",
+    "S’ils construisent leur vaisseau sans son accord, elle les fait suivre, puis arrêter."
   ],
   "connections": [
     {
@@ -51,12 +51,12 @@
     {
       "slug": "councilor-vicentius-daro",
       "relation": "rival au Conseil",
-      "note": "Ils se disputent la même affaire au Conseil, où il gagne la plupart des votes."
+      "note": "Il siège au Conseil des Anciens et veut cacher ce qu’elle voudrait utiliser. Il gagne la plupart des votes."
     },
     {
       "slug": "redoran-envoy-vedran-relas",
       "relation": "adversaire courtois",
-      "note": "Elle le reçoit volontiers, mais elle range ses cartes avant qu’il n’entre."
+      "note": "Elle le reçoit volontiers, mais il représente un pays étranger, alors elle range ses cartes militaires avant qu’il n’entre."
     }
   ],
   "tags": [

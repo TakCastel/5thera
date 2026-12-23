@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Sentinelle (quais et comptoirs)"
   },
-  "summary": "Salim organise le passage des marchandises entre les caravanes et les bateaux de Sentinelle, comme son père avant lui. Il connaît tous les capitaines du port et le prix de presque tous les gardes. Il y a quelques mois, il a signé pour des caisses de chaudrons sans les ouvrir, parce qu’on le payait bien et qu’il avait du retard. Quand il comprend ce qu’elles contenaient, il a honte de s’être fait avoir et peur que cela se sache. Il aide volontiers, surtout s’il peut y gagner quelque chose au passage.",
+  "summary": "Salim organise le passage des marchandises entre les caravanes et les bateaux de Sentinelle, comme son père avant lui. Il connaît tous les capitaines du port et le prix de presque tous les gardes. Il y a quelques mois, il a signé pour des caisses de chaudrons sans les ouvrir, parce qu’on le payait bien et qu’il avait du retard. Elles contenaient en réalité des pièces de machines dwemers achetées par le Thalmor, l’ennemi juré de sa ville. Quand il le comprend, il a honte de s’être fait avoir et peur que cela se sache. Il aide volontiers, surtout s’il peut y gagner quelque chose au passage.",
   "appearance": "C’est un Rougegarde corpulent d’une cinquantaine d’années, qui remplit la pièce dès qu’il y entre. Il porte un grand manteau délavé par le soleil et plusieurs bagues, dont deux lui servent de sceau. Il a la barbe bien taillée, les yeux plissés par la lumière du port, et il éloigne les papiers à bout de bras pour les lire.",
   "voix": "Il parle fort, il embrasse les gens, et il offre à boire avant d’écouter. « Asseyez-vous, asseyez-vous ! Vous avez mangé, au moins ? » Dès qu’il est question d’argent ou de danger, il baisse la voix et devient très précis.",
   "personality": [
@@ -25,17 +25,17 @@
     "Il voudrait tirer un bénéfice de cette affaire sans y laisser la vie."
   ],
   "secrets": [
-    "Des caisses de pièces dwemers sont passées par son quai, déclarées comme chaudrons, et il a signé sans regarder.",
-    "Il loue l’entrepôt des Trois Jarres à une société qui n’existe pas. Il s’en est aperçu, et il a continué à toucher le loyer."
+    "Des caisses de pièces dwemers sont passées par son quai, déclarées comme chaudrons, et il a signé sans regarder. Si cela se savait, on le jugerait comme un traître.",
+    "Il loue l’entrepôt des Trois Jarres à une société qui n’existe pas. Il s’en est aperçu, et il a continué à toucher le loyer. C’est le Thalmor qui s’en sert, notamment pour la réunion secrète du scénario 4."
   ],
   "useInPlay": [
-    "Il est le contact des personnages si la campagne passe par Sentinelle.",
-    "Il propose de cacher le dossier dans un chargement de sel. Une fouille ne donnera plus rien, et lui y gagne un gage.",
+    "Il est le contact des personnages si la campagne passe par Sentinelle. C’est lui qui leur explique ce que contient le dossier du scénario 1.",
+    "Il propose de cacher le dossier dans un chargement de sel. Si on fouille les personnages, on ne trouvera rien. En revanche, c’est lui qui aura le dossier, et ils dépendront de lui.",
     "Pour le convaincre, le test de Discours est à DD 13. Il est plus sensible à un service rendu qu’à une bourse."
   ],
   "hooks": [
-    "Il reconnaît le cachet et peut dire qui l’utilise en ville.",
-    "À la fin du scénario 5, il fournit des mules, des cordes et des vivres, si bien que le voyage jusqu’à la ruine ne demande aucun test."
+    "Il reconnaît le cachet du dossier, trois plumes autour d’un œil, et peut dire qui l’utilise en ville.",
+    "À la fin du scénario 5, il fournit des mules, des cordes et des vivres, si bien que le voyage jusqu’à la ruine de l’Airain creux ne demande aucun test."
   ],
   "connections": [
     {
@@ -46,7 +46,7 @@
     {
       "slug": "agent-vaelor",
       "relation": "surveillé par lui",
-      "note": "Cet « acheteur d’antiquités » le fait surveiller. Salim s’en méfie, parce qu’il paie toujours trop cher."
+      "note": "Vaelor se fait passer pour un acheteur d’antiquités et fait surveiller son quai. Salim s’en méfie, parce qu’il paie toujours trop cher."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",

@@ -25,16 +25,16 @@
     "Il voudrait travailler un jour pour quelqu’un d’important."
   ],
   "secrets": [
-    "On l’a déjà payé pour surveiller des nouveaux venus. Il raconte ce qu’il veut bien raconter.",
+    "Des inconnus l’ont déjà payé pour surveiller les nouveaux venus de l’auberge. Il a pris l’argent et il leur a surtout raconté des mensonges.",
     "Il lit tous les messages qu’il porte."
   ],
   "useInPlay": [
-    "Dans les deux villes, c’est par lui qu’on commence pour arriver jusqu’au contact.",
-    "S’il est bien traité, il prévient les personnages quand la garde pose des questions. S’il est mal payé, il vend la même course à deux personnes."
+    "Dans les deux villes, c’est lui qui explique aux personnages comment rencontrer leur contact. Il porte leur message à la libraire Nahla, qui arrange le rendez-vous.",
+    "S’il est bien traité, il prévient les personnages quand la garde pose des questions. S’il est mal payé, il montre aussi leurs messages à quelqu’un d’autre, contre une deuxième pièce."
   ],
   "hooks": [
     "Il connaît un raccourci pour aller chez Nahla, et il demande un supplément.",
-    "À la fin du scénario 5, s’il aime bien les personnages, il a menti pour eux et il a besoin d’un endroit où dormir."
+    "À la fin du scénario 5, s’il aime bien les personnages, il a menti au Thalmor sur la porte par laquelle ils quittaient la ville. Il a peur que ces gens s’en aperçoivent et cherche un endroit où dormir."
   ],
   "connections": [
     {
@@ -50,7 +50,7 @@
     {
       "slug": "gate-clerk-oren-hale",
       "relation": "connaît ses tarifs",
-      "note": "Il passe par sa porte tous les jours et peut dire aux personnages combien il demande vraiment."
+      "note": "Il passe par sa porte tous les jours et peut dire aux personnages combien Oren demande vraiment pour falsifier une ligne."
     }
   ],
   "scenarios": [

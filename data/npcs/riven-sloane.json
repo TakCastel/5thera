@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Puits-Maigre, la table du coin au Seau percé"
   },
-  "summary": "Riven fabrique des faux papiers et fait passer des marchandises entre Hauteroche et Lenclume. L’hiver dernier, il a livré à Sentinelle six caisses fermées par un cachet à trois plumes. Tobin, qui travaillait avec lui depuis des années, a voulu voir ce qu’elles contenaient et on l’a retrouvé mort. Riven est allé l’annoncer lui-même à sa femme. Depuis, il cherche à savoir qui payait, et il est prêt à aider ceux qui posent la même question.",
+  "summary": "Riven fabrique des faux papiers et fait passer des marchandises en contrebande entre Hauteroche et Lenclume. L’hiver dernier, on l’a payé pour livrer à Sentinelle six caisses fermées par un cachet montrant trois plumes autour d’un œil. Il ignorait qu’elles appartenaient au Thalmor. Tobin, qui travaillait avec lui depuis des années, a voulu voir ce qu’elles contenaient et on l’a retrouvé mort. Riven est allé l’annoncer lui-même à sa femme. Depuis, il cherche à savoir qui avait payé pour ces caisses, et il est prêt à aider les personnages parce qu’ils cherchent la même chose.",
   "appearance": "Un Breton d’une quarantaine d’années, de taille moyenne, avec des cheveux châtains et une barbe bien taillée. Sa cape de voyage est ordinaire, si l’on ne fait pas attention aux doubles coutures où il range ses papiers. Il a un visage fatigué, plutôt sympathique, et l’on oublie facilement qu’il est dans la pièce.",
   "voix": "Il parle peu et sans détour, avec des phrases d’homme d’affaires, et devient maladroit dès qu’il s’agit de Tobin. « Je peux vous le faire pour ce soir. » « C’était… enfin, il travaillait avec moi. Bref. »",
   "personality": [
@@ -21,31 +21,31 @@
   ],
   "goals": [
     "Il veut gagner sa vie sans qu’on parle de lui.",
-    "Il se fait payer en services plutôt qu’en pièces, car il sait qu’il en aura besoin un jour.",
-    "Il veut découvrir qui a payé pour ces caisses, et ce qu’il fera ensuite, il ne le sait pas encore."
+    "Il se fait payer en faveurs plutôt qu’en pièces : on lui doit un service, et il le réclame le jour où il en a besoin.",
+    "Il veut découvrir qui a fait tuer Tobin. Il ne sait pas encore ce qu’il fera quand il l’aura trouvé."
   ],
   "secrets": [
-    "Il a transporté des pièces dwemers et reconnaît immédiatement le cachet du dossier.",
-    "Il possède l’adresse de Celinne Fairmont et celle de Salim Jarin."
+    "Les caisses qu’il a livrées contenaient des pièces de machines dwemers. Il reconnaît donc tout de suite le cachet du dossier que transportent les personnages, puisque c’est le même.",
+    "Il possède l’adresse de Celinne Fairmont, archiviste à Haltevoie, et celle de Salim Jarin, courtier à Sentinelle. Ce sont les deux contacts de l’acte II."
   ],
   "useInPlay": [
-    "Si S’rifa n’est plus là ou a été trahie, c’est lui qui reconnaît le cachet et donne les deux contacts de l’acte II.",
-    "Il peut écrire un faux avis de recherche, fournir des papiers et guider les personnages jusqu’à Haltevoie."
+    "Au scénario 3, si Ammar n’est pas là et que la contrebandière S’rifa est absente ou a été trahie, c’est lui qui vient parler aux personnages et leur donne les noms de Celinne et de Salim.",
+    "Contre une faveur, il écrit un faux avis de recherche qui enverra le Thalmor sur une mauvaise piste. Il fournit aussi de faux papiers et guide le groupe jusqu’à Haltevoie, si c’est la ville choisie."
   ],
   "hooks": [
-    "Il viendra réclamer sa faveur à un moment où elle tombera mal, par exemple un colis à passer ou un nom à taire devant la garde.",
-    "Si les personnages refusent de payer leur dette, il vend l’heure de leur départ, et leur laisse une lettre où il s’en excuse sincèrement."
+    "Si les personnages lui doivent une faveur, il viendra la réclamer à un moment où elle tombera mal. Il leur demandera par exemple de faire passer un colis ou de mentir à la garde pour lui.",
+    "S’ils refusent de payer leur dette, il révèle à leurs ennemis l’heure de leur départ contre de l’argent. Il leur laisse une lettre où il s’en excuse sincèrement."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "arrangement",
-      "note": "Il lui paie sa table du coin, et elle ne raconte pas qui vient s’y asseoir."
+      "note": "Il paie d’avance pour garder sa table dans son auberge, et elle ne raconte à personne qui vient s’y asseoir."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "en affaires avec",
-      "note": "Ils se rendent service entre gens du voyage et s’échangent des nouvelles."
+      "note": "Ce marchand fréquente les mêmes routes que lui. Ils se rendent service et s’échangent des nouvelles."
     },
     {
       "slug": "srifa",

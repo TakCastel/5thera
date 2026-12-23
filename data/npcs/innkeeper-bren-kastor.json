@@ -10,7 +10,7 @@
     "act": "II",
     "location": "Grande ville (auberge de la Lanterne sourde)"
   },
-  "summary": "Bren a acheté la Lanterne sourde il y a vingt ans avec sa prime de soldat, et l’auberge est toute sa vie. Il a pour principe de ne pas se mêler des affaires des clients. Cela lui a évité des ennuis, mais il s’est aussi aperçu trop tard que quelqu’un payait pour connaître les nouveaux venus. Il n’a rien dit. Maintenant qu’on vole chez lui, il se demande si les deux choses sont liées, et il préférerait qu’un autre que lui pose la question.",
+  "summary": "Bren a acheté la Lanterne sourde il y a vingt ans avec sa prime de soldat, et l’auberge est toute sa vie. Il a pour principe de ne pas se mêler des affaires des clients. Cela lui a évité des ennuis. Il a pourtant découvert que quelqu’un, le Thalmor, payait pour savoir qui dormait chez lui. Il n’a rien dit. Maintenant qu’on vole chez lui, il se demande si les deux choses sont liées, et il a raison. Il préférerait qu’un autre que lui pose la question.",
   "appearance": "C’est un Impérial massif, qui approche des soixante ans, avec un gros ventre et des avant-bras de bûcheron. Son tablier porte les taches du ragoût de la veille. Il a le visage rougeaud, une moustache grise, et l’air inquiet d’un homme qui refait ses comptes chaque soir.",
   "voix": "Il est posé, un peu bourru, et il parle de nourriture quand il est mal à l’aise. « Asseyez-vous donc, il reste du ragoût. Pour l’autre chose, on verra quand la salle sera vide. » Il ne hausse le ton que pour appeler Pip.",
   "personality": [
@@ -25,15 +25,15 @@
   ],
   "secrets": [
     "Il a découvert que quelqu’un payait pour des renseignements sur les nouveaux venus, et il n’a prévenu personne.",
-    "Des gens se donnent rendez-vous par sa porte de derrière, et il n’a jamais osé s’en mêler."
+    "Il trouve souvent sa porte de derrière ouverte le matin, et il n’a jamais osé chercher qui s’en servait. C’est la voleuse Kesta, qui dort dans une soupente cachée à côté."
   ],
   "useInPlay": [
     "Il loge les personnages au scénario 4, puis leur demande d’enquêter chez lui au scénario 5.",
-    "Si l’affaire est réglée sans bruit, il leur garde une chambre qui n’apparaît pas dans ses comptes."
+    "Si les vols cessent sans que la garde s’en mêle, il leur garde une chambre qui n’apparaît pas dans ses comptes."
   ],
   "hooks": [
     "Il offre une chambre, les repas et cinquante septims à ceux qui trouveront discrètement le voleur.",
-    "Il peut envoyer les personnages chez Nahla s’ils n’ont pas croisé Pip."
+    "S’ils n’ont pas croisé Pip, il peut envoyer les personnages chez la libraire Nahla, qui arrange les rendez-vous avec leur contact."
   ],
   "connections": [
     {

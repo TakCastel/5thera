@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Auberge de la Lanterne sourde (travail B)"
   },
-  "summary": "Kesta a vingt-deux ans, et son père lui a laissé une dette qu’elle rembourse depuis sa mort. Un jour, des Hauts-Elfes très polis lui ont annoncé qu’ils l’avaient rachetée. Depuis, elle fouille les voyageurs de la Lanterne sourde à la recherche de papiers scellés, et elle prend les bourses pour que cela ressemble à du vol. Elle sait qu’elle en a trop vu et que ces gens-là finiront par se passer d’elle. Elle voudrait partir avant.",
+  "summary": "Kesta a vingt-deux ans, et son père lui a laissé une dette qu’elle rembourse depuis sa mort. Un jour, des Hauts-Elfes du Thalmor lui ont annoncé qu’ils avaient racheté cette dette, et qu’elle la paierait désormais en travaillant pour eux. Depuis, elle fouille les voyageurs de la Lanterne sourde à la recherche de papiers scellés, et elle prend les bourses pour que cela ressemble à du vol ordinaire. Elle a compris que ces gens la tueront quand elle ne leur servira plus, parce qu’elle en sait trop. Elle voudrait s’enfuir avant.",
   "appearance": "C’est une Bretonne menue, aux épaules étroites, qui garde sa capuche même à table. Elle porte des vêtements sombres trop légers pour la saison, fermés au col par une broche de verre terni. Elle a le visage pâle, des ongles cassés, et elle ne tient pas en place. Tant qu’elle porte la broche, on n’arrive plus à la décrire une fois qu’elle est partie.",
   "voix": "Elle commence par être agressive, puis elle parle trop vite et trop bas. « Je sais rien, moi. Demandez à quelqu’un d’autre. » Ensuite, si on ne la bouscule pas, elle raconte presque tout, et elle a l’air soulagée.",
   "personality": [
@@ -25,16 +25,16 @@
     "Elle économise pour quitter la ville avant qu’on n’ait plus besoin d’elle."
   ],
   "secrets": [
-    "Elle doit signaler les papiers scellés, ainsi que toute personne qui parle des Dwemers ou d’Ammar al-Rihad.",
+    "Elle doit signaler à l’inquisiteur Syllandil les papiers scellés, ainsi que toute personne qui parle des Dwemers ou d’Ammar al-Rihad, l’homme qui a volé le dossier du Thalmor.",
     "Sa broche d’Illusion brouille le souvenir de son visage. Elle est censée la rendre un jour, et elle compte bien la garder.",
-    "Elle a volé à Syllandil une page de catalogue sur le « vaisseau éthernautique », pour avoir de quoi se défendre."
+    "Elle a volé à Syllandil une page de catalogue sur le « vaisseau éthernautique », un navire dwemer fait pour voyager entre les mondes. Elle compte s’en servir pour le faire chanter s’il la menace. Cette page indique aussi comment trouver la ruine de l’Airain creux."
   ],
   "useInPlay": [
-    "Elle est au centre de l’enquête à l’auberge. Selon que le groupe la livre, la cache ou la fait travailler contre Syllandil, l’Attention change.",
+    "Elle est au centre de l’enquête à l’auberge. Selon que le groupe la livre, la cache ou la fait travailler contre Syllandil, l’Attention, le compteur qui mesure ce que le Thalmor sait du groupe, monte ou descend.",
     "Il faut un test d’Athlétisme DD 14 pour la rattraper sur les toits, et un test de Discours DD 13 pour la convaincre de changer de camp."
   ],
   "hooks": [
-    "La page de catalogue est cachée dans la soupente où elle dort, derrière la porte de service.",
+    "La page de catalogue volée à Syllandil est cachée dans la soupente où elle dort, derrière la porte de service.",
     "Si les personnages l’ont cachée, elle leur doit un service, et elle sait encore très bien voler une clé."
   ],
   "connections": [
@@ -46,7 +46,7 @@
     {
       "slug": "inquisitor-syllandil",
       "relation": "à sa merci",
-      "note": "Il la tient par sa dette. Elle a peur de lui, justement parce qu’il est toujours aimable."
+      "note": "Il la tient par sa dette. Il lui parle toujours gentiment, mais elle sait qu’il la ferait tuer sans hésiter."
     }
   ],
   "stats": {

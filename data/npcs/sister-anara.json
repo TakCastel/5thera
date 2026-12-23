@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Puits-Maigre, la niche de Mara"
   },
-  "summary": "Anara a été guérisseuse dans un grand temple de Cyrodiil pendant la guerre, et elle y a vu mourir plus de jeunes gens qu’elle ne peut en compter. Elle a ensuite demandé le poste le plus reculé qu’on puisse lui donner. À Puits-Maigre, elle soigne les caravaniers et les fugitifs dans un sanctuaire de Mara où tiennent quatre paillasses. Elle ne demande pas ce qu’ils ont fait. Elle s’intéresse beaucoup, en revanche, à ce qu’ils comptent faire ensuite.",
+  "summary": "Anara est la guérisseuse de Puits-Maigre et une prêtresse de Mara, la déesse de l’amour et de la compassion. Pendant la guerre, elle soignait les blessés dans un grand temple de Cyrodiil, et elle y a vu mourir plus de jeunes gens qu’elle ne peut en compter. Elle a ensuite demandé qu’on l’envoie le plus loin possible. Dans son petit sanctuaire de quatre paillasses, elle soigne les caravaniers et les fugitifs. Elle ne leur demande pas ce qu’ils ont fait. Elle veut savoir, en revanche, ce qu’ils comptent faire de leur vie maintenant.",
   "appearance": "Une Impériale d’une soixantaine d’années, petite et ronde, avec des cheveux gris coupés court pour ne pas la gêner. Sa robe est toute simple, les manches roulées au-dessus du coude. Elle a de bonnes joues, des yeux très cernés, et marche vite malgré une hanche douloureuse.",
   "voix": "Elle bavarde pour distraire ses malades, puis pose d’un coup une question sérieuse et attend la réponse. « Ne regardez pas, regardez plutôt la fenêtre. Vous avez de la famille ? » « Je vous écoute, prenez votre temps. »",
   "personality": [
@@ -20,21 +20,21 @@
     "Inflexible chez elle : aucune arme sortie"
   ],
   "goals": [
-    "Elle veut garder ses malades en vie, et en ce moment elle a deux fiévreux qui l’inquiètent.",
+    "Elle veut garder ses malades en vie. En ce moment, elle soigne deux caravaniers fiévreux qui l’inquiètent.",
     "Elle n’accepte aucune arme sortie sous son toit et mettra dehors ceux qui l’oublient, blessés ou non.",
-    "Elle aimerait comprendre pourquoi elle voit passer autant de fugitifs depuis l’été."
+    "Depuis l’été, elle voit passer beaucoup plus de fugitifs que d’habitude et aimerait comprendre ce qu’ils fuient."
   ],
   "secrets": [
-    "Elle a déjà soigné des gens qui sortaient des mains du Thalmor et reconnaît les marques qu’ils portent.",
-    "Une cachette sous l’autel peut contenir six personnes serrées. Elle a servi plusieurs fois."
+    "Elle a déjà soigné des gens que le Thalmor avait torturés, et elle reconnaît les marques que cela laisse.",
+    "Une cachette creusée sous l’autel peut contenir six personnes serrées. Elle y a déjà caché plusieurs fois des fugitifs."
   ],
   "useInPlay": [
-    "Elle rend toute sa Santé à un personnage ou soigne une Blessure. Elle demande en échange qu’on lui rapporte de l’eau pour ses fiévreux.",
-    "Elle demande à chacun qui il veut être, maintenant que plus personne ne le garde. C’est une bonne occasion pour les joueurs de présenter leur personnage, et elle montre la cachette à ceux qui répondent."
+    "Au scénario 3, elle rend toute sa Santé à un personnage ou soigne une Blessure. En échange, il faut lui rapporter de l’eau du puits, qui se trouve à l’autre bout de la rue.",
+    "Elle demande à chacun quelle personne il veut devenir, maintenant qu’il n’est plus en prison. C’est une bonne occasion pour les joueurs de présenter leur personnage. À ceux qui répondent honnêtement, elle montre la cachette sous l’autel, où ils pourront attendre que les soldats du Thalmor soient partis."
   ],
   "hooks": [
     "Elle peut confier aux personnages des remèdes ou une lettre pour le temple de la prochaine ville.",
-    "L’un de ses fiévreux a déchargé des caisses au cachet à trois plumes, et il en parle dans son délire."
+    "L’un de ses malades a déchargé des caisses marquées de trois plumes autour d’un œil, le cachet du Thalmor qui figure aussi sur le dossier des personnages. La fièvre le fait délirer et il en parle sans arrêt."
   ],
   "connections": [
     {
@@ -45,7 +45,7 @@
     {
       "slug": "healer-maren-dusk",
       "relation": "même foi",
-      "note": "Elles servent la même déesse et s’écrivent depuis des années sans s’être jamais vues."
+      "note": "Maren dirige un dispensaire de Mara dans une autre ville. Elles s’écrivent depuis des années sans s’être jamais vues."
     }
   ],
   "tags": [

@@ -42,9 +42,9 @@ const ILLUSION: readonly Sort[] = [
 const CONJURATION: readonly Sort[] = [
   { palier: 'Mineur', nom: 'Dague liée', effet: 'Une arme légère (1d6) apparaît dans votre main jusqu’à la fin de la scène.' },
   { palier: 'Mineur', nom: 'Familier', effet: 'Un petit esprit va regarder derrière une porte et revient vous dire ce qu’il a vu.' },
-  { palier: 'Majeur', nom: 'Atronach', effet: 'Un serviteur combat à vos côtés jusqu’à la fin du combat (voir plus bas).' },
+  { palier: 'Majeur', nom: 'Atronach', effet: 'Une créature faite de feu, de glace ou de foudre combat à vos côtés jusqu’à la fin du combat (voir plus bas).' },
   { palier: 'Majeur', nom: 'Renvoi', effet: 'Une créature invoquée de faible rang retourne d’où elle vient.' },
-  { palier: 'Grand', nom: 'Seuil', effet: 'Appelle ou bannit une entité puissante, qui demandera des explications.' }
+  { palier: 'Grand', nom: 'Seuil', effet: 'Appelle ou bannit une entité puissante. Si vous l’appelez, elle voudra savoir pourquoi et demandera quelque chose en échange.' }
 ]
 
 const ALTERATION: readonly Sort[] = [
@@ -89,9 +89,7 @@ export default function Page() {
 
       <BookSection>
         <p>
-          À Tamriel, la magie s’apprend, comme la menuiserie ou le violon. Certains l’étudient dans un collège, d’autres la
-          tiennent d’une grand-mère. Dans les règles, chaque école est une compétence. Dès que vous y avez un point, vous
-          connaissez ses petits tours et vous pouvez tenter ses sorts majeurs. À 0, vous n’en lancez aucun.
+          À Tamriel, le continent où se passe l’histoire, la magie s’apprend, comme la menuiserie ou le violon. Certains l’étudient dans un collège, d’autres la tiennent d’une grand-mère. Elle se divise en cinq écoles, et dans les règles, chaque école est une compétence. Les sorts ont trois paliers, mineur, majeur et grand, du plus simple au plus puissant. Dès que vous avez un point dans une école, vous pouvez lancer ses sorts mineurs et tenter ses sorts majeurs. Les grands demandent au moins 6. À 0, vous n’en lancez aucun.
         </p>
         <p>
           Les listes de cette page sont des exemples et vous n’êtes pas obligé de vous y tenir. Décrivez l’effet que vous
@@ -171,9 +169,7 @@ export default function Page() {
 
         <BookHeading>Guérison</BookHeading>
         <p>
-          Elle s’apprend le plus souvent dans un temple, et ceux qui la pratiquent sont bien accueillis partout, surtout par
-          les armées. Elle peut aussi servir d’arme contre les morts-vivants. Le sort vise alors la Garde du mort et ajoute 1d6
-          aux dégâts de son palier.
+          Elle s’apprend le plus souvent dans un temple, et ceux qui la pratiquent sont bien accueillis partout, surtout par les armées. Elle peut aussi servir d’arme contre les morts-vivants, car la magie qui soigne les vivants les brûle. Vous visez alors la Garde du mort, et vous infligez les dégâts du palier (1d6 pour un sort mineur, 2d6 pour un majeur) avec 1d6 de plus.
         </p>
         <Sorts liste={GUERISON} />
 
@@ -187,9 +183,7 @@ export default function Page() {
 
         <BookHeading>Conjuration</BookHeading>
         <p>
-          Le mage appelle une arme ou un serviteur venu d’Oblivion, et le renvoie quand il n’en a plus besoin. L’école comprend
-          aussi l’art de relever les morts, qui est très mal vu dans presque toutes les provinces. Parlez-en avec les autres
-          joueurs avant de vous en servir, car leurs personnages auront certainement quelque chose à dire.
+          Le mage fait venir une arme ou un serviteur d’Oblivion, le monde où vivent les Daedra, et le renvoie quand il n’en a plus besoin. L’école comprend aussi l’art de relever les morts, qui est très mal vu dans presque toutes les provinces. Parlez-en avec les autres joueurs avant de vous en servir, car leurs personnages risquent de ne pas l’accepter.
         </p>
         <Sorts liste={CONJURATION} />
 
@@ -224,9 +218,7 @@ export default function Page() {
           Blessures, pour lesquelles il faut vraiment du repos.
         </p>
         <p>
-          Enchanter un objet est une autre affaire. Il faut une pierre d’âme, un atelier et l’école qui correspond à l’effet
-          recherché, et cela prend plusieurs jours. Gardez ce travail pour le temps qui s’écoule entre deux scénarios. Un objet
-          enchanté donne en général +1 dans une situation précise, ou bien un sort mineur gratuit par jour.
+          Enchanter un objet, c’est-à-dire y enfermer un effet magique, demande bien plus de travail. Il faut une pierre d’âme, un cristal qui sert de réserve de magie, un atelier et l’école qui correspond à l’effet recherché, et cela prend plusieurs jours. Gardez ce travail pour le temps qui s’écoule entre deux scénarios. Un objet enchanté donne en général +1 dans une situation précise, ou bien un sort mineur gratuit par jour.
         </p>
       </BookSection>
     </BookPage>

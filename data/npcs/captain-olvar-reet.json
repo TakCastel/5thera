@@ -11,7 +11,7 @@
     "act": "III",
     "location": "Port d’Anvil, sur la Côte d’Or"
   },
-  "summary": "Olvar commande le port d’Anvil. C’est un officier sorti du rang, solide et estimé, qui connaît ses hommes par leur nom et leurs familles aussi, puisque beaucoup sont du quartier. Il réclame des renforts depuis le printemps. On lui a répondu en lui ordonnant de protéger un entrepôt avant tout le reste, sans lui dire pourquoi, et il en est furieux. Le jour de l’attaque, il ne pense qu’à une chose, gagner assez de temps pour que les familles passent les remparts.",
+  "summary": "Olvar commande le port d’Anvil, sur la côte ouest de l’Empire. C’est un ancien simple soldat devenu officier, solide et estimé, qui connaît ses hommes par leur nom et leurs familles aussi, puisque beaucoup habitent le quartier. Il réclame des renforts depuis le printemps. On ne lui a rien envoyé, et on lui a ordonné de protéger un entrepôt avant tout le reste, sans lui dire pourquoi. Il en est furieux. Au scénario 9, le jour où la flotte des Hauts-Elfes attaque, il ne pense qu’à une chose, tenir assez longtemps pour que les familles se mettent à l’abri derrière les remparts.",
   "appearance": "Olvar a la cinquantaine, il est épais et un peu voûté. Sa cuirasse est piquée de rouille à cause de l’air marin et il a jeté un manteau de pêcheur par-dessus. Il a la barbe grise, le teint rouge et les yeux gonflés de quelqu’un qui dort trois heures par nuit.",
   "voix": "Il parle fort, par phrases simples, et tutoie ses soldats. Il oublie parfois qu’il s’adresse à des civils. « Qui a mangé ? Personne ? Alors on mange, et après je vous explique. »",
   "personality": [
@@ -22,25 +22,25 @@
   "goals": [
     "Il veut tenir le port assez longtemps pour évacuer les familles.",
     "Il cherche à empêcher son escouade de se débander, car la plupart de ses hommes n’ont jamais vu une bataille.",
-    "Il aimerait enfin savoir ce que contient l’entrepôt numéro 7."
+    "Il aimerait enfin savoir ce que contient l’entrepôt numéro 7. C’est la pierre d’éthérium que les personnages sont venus chercher pour leur vaisseau."
   ],
   "secrets": [
-    "Ses ordres écrits font passer l’entrepôt avant la population. Il les garde sur lui, pour pouvoir les montrer si on lui demande un jour des comptes.",
-    "Il a remarqué que certaines équipes aldmeri se déplacent sans s’occuper de la bataille, et il ne sait pas encore quoi en penser."
+    "Ses ordres écrits lui demandent de sauver l’entrepôt avant de sauver les habitants. Il garde ce papier sur lui, pour pouvoir le montrer si on lui reproche un jour ce qu’il a fait.",
+    "Il a remarqué que certains soldats ennemis traversent le port sans s’occuper de la bataille. Il ne sait pas encore qu’ils viennent voler la pierre de l’entrepôt."
   ],
   "useInPlay": [
-    "Au scénario 9, il propose aux personnages de tenir la porte ou de saboter les balistes, et il les laisse vraiment choisir.",
-    "S’il survit, il devient leur contact dans la Légion et ne leur refusera pas grand-chose."
+    "Au scénario 9, il propose aux personnages de défendre la porte du port ou d’aller saboter les balistes ennemies sur la digue, et il les laisse vraiment choisir.",
+    "S’il survit, il devient leur ami dans la Légion et ne leur refusera pas grand-chose."
   ],
   "hooks": [
-    "Si on lui donne un bon conseil sur ses défenses la veille de l’attaque, il le suit, et son escouade commence la bataille avec 1 Moral de plus.",
+    "La veille de l’attaque, il demande au groupe ce qu’il pense de ses défenses. Si on lui donne un bon conseil, il le suit, et son escouade commence la bataille avec 1 point de Moral de plus. Le Moral mesure combien de temps ses hommes tiennent avant de s’enfuir.",
     "Après la bataille, il signe un ordre de mission qui ouvre au groupe les portes des bâtiments militaires."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
       "relation": "reçoit ses ordres de",
-      "note": "Il lui obéit, puis il lui écrit pour lui expliquer pourquoi l’ordre était mauvais."
+      "note": "Il lui obéit, puis il lui écrit pour lui expliquer pourquoi son ordre était mauvais."
     },
     {
       "slug": "sergeant-dalia-cassia",
@@ -59,7 +59,7 @@
     "attaque": 14,
     "sante": 22,
     "degats": "1d8",
-    "note": "Deux attaques. Une fois par combat, il rend 1 Moral à une escouade."
+    "note": "Deux attaques. Une fois par combat, il rend 1 point de Moral à l’escouade qui défend la porte."
   },
   "scenarios": [
     "act-iii/storm-over-cyrodiil"

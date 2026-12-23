@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Grande ville (dispensaire de Mara)"
   },
-  "summary": "Maren dirige le dispensaire de Mara avec deux novices et pas assez de draps. Pendant la Grande Guerre, elle a soigné des soldats des deux camps sous une tente, et elle a gardé l’habitude de ne pas demander qui est qui. Ces derniers temps, on lui amène des gens qui ont été interrogés, et elle n’arrive plus à rester en dehors de tout cela. Elle note leurs noms. Elle ne sait pas encore à qui elle pourra les donner.",
+  "summary": "Maren dirige le dispensaire de Mara avec deux novices et pas assez de draps. Pendant la Grande Guerre, elle a soigné des soldats des deux camps sous une tente, et elle a gardé l’habitude de ne pas demander qui est qui. Ces derniers temps, on lui amène des gens blessés pendant un interrogatoire du Thalmor, et elle n’arrive plus à rester neutre. Elle note leurs noms, dans l’espoir de les donner un jour à quelqu’un qui pourra s’en servir contre les coupables.",
   "appearance": "C’est une Impériale d’une soixantaine d’années, solide, avec des bras de lavandière. Elle porte la robe simple du temple, les manches relevées, et un tablier qu’elle change plusieurs fois par jour. Elle a les cheveux gris coupés court et des yeux fatigués, mais elle s’arrête toujours pour vous regarder quand vous lui parlez.",
   "voix": "Elle parle calmement et donne des consignes pratiques, même au milieu d’une conversation. « Tenez-moi ça. Non, plus haut. Et vous disiez qu’il vous suivait depuis quand ? » Elle ne fait la morale à personne.",
   "personality": [
@@ -25,16 +25,16 @@
     "Elle ne veut pas voir une arme sortie dans son dispensaire."
   ],
   "secrets": [
-    "Elle a soigné plusieurs personnes que les « inspecteurs » avaient interrogées.",
+    "Elle a soigné plusieurs personnes que les « inspecteurs » du Thalmor avaient interrogées.",
     "Elle a écrit leurs noms dans un carnet, caché sous l’autel."
   ],
   "useInPlay": [
     "Elle soigne une Blessure par nuit, sans test, et elle offre un lit sans demander de nom.",
-    "Elle accepte de cacher Sera ou Kesta, mais elle n’a de place que pour une seule à la fois."
+    "Elle accepte de cacher l’apprentie Sera Linne ou la voleuse Kesta Rook, que le Thalmor recherche, mais elle n’a de place que pour une seule à la fois."
   ],
   "hooks": [
     "Elle cherche quelqu’un pour porter des remèdes dans un quartier pauvre où la garde ne va plus.",
-    "Un visiteur très poli l’interroge sur ses patients, et elle aimerait savoir qui il est."
+    "Un visiteur très poli l’interroge sur ses patients, et elle aimerait savoir qui il est. C’est Vaelor, l’agent du Thalmor qui recherche les personnages."
   ],
   "connections": [
     {
@@ -45,7 +45,7 @@
     {
       "slug": "agent-vaelor",
       "relation": "questionnée par lui",
-      "note": "Il vient la questionner, et elle lui répond en citant des patients déjà morts."
+      "note": "Il vient la questionner, et elle lui donne les noms de patients déjà morts pour protéger les autres."
     },
     {
       "slug": "apprentice-sera-linne",

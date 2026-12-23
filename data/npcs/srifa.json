@@ -12,9 +12,9 @@
     "act": "I",
     "location": "Fort Brisegrès, la cellule d’en face"
   },
-  "summary": "S’rifa a grandi dans une caravane et gagne sa vie en passant de la contrebande. Pendant des années, elle a caché ses marchandises dans les gaines de Fort Brisegrès, avec la complicité du geôlier Brolin, qu’elle payait. Quand il a eu peur de se faire prendre, il l’a dénoncée. On l’a souvent vendue ou échangée contre la tranquillité de quelqu’un d’autre, si bien qu’elle se méfie de tout le monde. Elle s’attache pourtant vite à ceux qui la traitent correctement. Elle leur vole quand même de petites choses.",
+  "summary": "S’rifa est une Khajiite, du peuple des hommes-chats, qui gagne sa vie en passant de la contrebande. Pendant des années, elle a fait transiter ses marchandises par Fort Brisegrès, en les cachant dans les gaines d’entretien derrière les murs. Brolin, le gardien des cachots, la laissait faire parce qu’elle le payait. Quand il a eu peur de se faire prendre, il l’a dénoncée, et c’est pour cela qu’elle est en prison au début de la campagne. D’autres l’avaient déjà livrée aux autorités pour s’éviter des ennuis, si bien qu’elle se méfie de tout le monde. Elle s’attache pourtant vite à ceux qui la traitent bien, même si elle leur vole de petites choses.",
   "appearance": "Une Khajiite maigre d’une trentaine d’années, au pelage gris qui serait plus clair si elle pouvait se laver. Elle flotte dans une veste d’homme dont elle a recousu la doublure elle-même. Elle a une oreille un peu déchirée, de grands yeux jaunes, et des mains qui ne restent jamais tranquilles.",
-  "voix": "Elle parle d’elle en disant « celle-ci », se plaint beaucoup et change de sujet quand on l’embarrasse. « Celle-ci a froid. Vous n’avez pas une couverture ? Rien ? » « Non mais vous avez vu l’heure ? On y va ? »",
+  "voix": "Elle parle d’elle-même en disant son nom, « S’rifa », se plaint beaucoup et change de sujet quand on l’embarrasse. « S’rifa a froid. Vous n’avez pas une couverture ? Rien ? » « Non mais vous avez vu l’heure ? On y va ? »",
   "personality": [
     "Maligne",
     "Opportuniste",
@@ -23,41 +23,41 @@
   "goals": [
     "Elle veut sortir du fort vivante et ne plus jamais y remettre les pieds.",
     "Elle aimerait repartir avec quelque chose qui se vend cher, puisqu’elle a tout perdu à son arrestation.",
-    "Elle ne supporte plus qu’on se serve d’elle comme monnaie d’échange et partira si elle sent que cela recommence."
+    "Elle ne supporte plus que des gens la livrent pour se tirer d’affaire. Si elle pense que les personnages vont faire la même chose, elle les quitte."
   ],
   "secrets": [
-    "Si les personnages perdent le dossier, elle a réussi à tirer le feuillet de l’Airain creux par le bas de l’étui. Elle n’ose pas l’avouer tout de suite.",
-    "Elle a déjà transporté des caisses au cachet à trois plumes et sait à qui montrer ce signe.",
-    "Elle sait lesquels des gardes du fort se laissent acheter, et lesquels frappent."
+    "Le dossier volé au Thalmor contient trois feuillets. Si les personnages le perdent au scénario 1, elle a réussi à en sortir un avant, celui qui donne la position d’une ruine appelée l’Airain creux. Elle a peur de leur réaction et attend le scénario 2 ou 3 pour l’avouer.",
+    "Elle a déjà transporté des caisses qui portaient le cachet du dossier, trois plumes autour d’un œil. Elle sait que Celinne Fairmont, à Haltevoie, et Salim Jarin, à Sentinelle, s’intéressent à ce signe.",
+    "Elle sait quels gardes du fort acceptent de l’argent, et lesquels sont violents."
   ],
   "useInPlay": [
-    "Au fort, elle prête son épingle pour crocheter les serrures et connaît le chemin des gaines. Au scénario 2, si on l’a bien traitée, elle donne +2 à un test.",
-    "Au scénario 3, si Ammar n’est pas là, elle vend les deux contacts de l’acte II contre une faveur."
+    "Au scénario 1, elle prête l’épingle en os qui permet de crocheter les serrures des cellules et explique comment le fort est construit. Au scénario 2, si on l’a libérée et bien traitée, elle guide le groupe dans les collines et lui donne +2 à un test.",
+    "Au scénario 3, si Ammar n’est pas là, c’est elle qui donne aux personnages les noms de Celinne et de Salim, les deux contacts de l’acte II. Elle demande en échange une faveur, qu’elle réclamera plus tard."
   ],
   "hooks": [
     "Si on la traite bien, on la recroisera souvent sur les routes de caravanes, toujours avec quelque chose à vendre ou à raconter.",
-    "Si on la trahit, elle vend la description des personnages. Elle en aura honte et leur rendra la moitié de l’argent."
+    "Si les personnages la trahissent, elle vend leur description au Thalmor. Elle en aura honte et leur rendra la moitié de l’argent."
   ],
   "connections": [
     {
       "slug": "mara-lys",
       "relation": "connaissance",
-      "note": "Elle passe souvent au Seau percé et en connaît toutes les cachettes."
+      "note": "Elle dort souvent dans son auberge, le Seau percé, et en connaît toutes les cachettes."
     },
     {
       "slug": "warden-brolin",
       "relation": "ancien complice",
-      "note": "Il fermait les yeux sur ses passages contre une part des bénéfices, puis il l’a dénoncée pour se couvrir. Elle lui en veut beaucoup."
+      "note": "Elle le payait pour qu’il laisse passer ses marchandises. Il l’a dénoncée quand il a eu peur d’être découvert, et elle lui en veut beaucoup."
     },
     {
       "slug": "riven-sloane",
       "relation": "concurrent",
-      "note": "Ils se volent des clients, puis se dépannent quand l’un des deux a des ennuis."
+      "note": "Ce faussaire travaille sur les mêmes routes. Ils se volent des clients, puis se dépannent quand l’un des deux a des ennuis."
     },
     {
       "slug": "caravan-master-razzir",
       "relation": "le connaît de réputation",
-      "note": "Elle sait que ce marchand fait payer cher sa discrétion."
+      "note": "Elle sait que ce marchand transporte des fugitifs et qu’il fait payer cher son silence."
     }
   ],
   "tags": [

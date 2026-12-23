@@ -12,7 +12,7 @@
     "act": "I",
     "location": "Puits-Maigre, auberge et cour des caravanes"
   },
-  "summary": "Ra’zzir conduit six chariots entre la frontière et Sentinelle depuis une vingtaine d’années. Il a commencé avec une charrette et un oncle qui le frappait, et il est très fier d’être devenu un patron que ses gens respectent. Il vend du tissu, des épices et ce qu’il a entendu en chemin. Il aide volontiers les voyageurs dans l’embarras, puisqu’un voyageur tiré d’embarras lui doit quelque chose.",
+  "summary": "Ra’zzir est un marchand khajiit, du peuple des hommes-chats. Depuis une vingtaine d’années, il conduit six chariots entre la frontière de l’Empire et Sentinelle, le grand port de Lenclume. Il a commencé avec une seule charrette et un oncle qui le frappait, et il est très fier d’être devenu un patron que ses gens respectent. Il vend du tissu, des épices et aussi des renseignements. Il aide volontiers les voyageurs qui ont des ennuis, puis il leur rappelle un jour qu’ils lui doivent un service.",
   "appearance": "Un Khajiit d’âge mûr au pelage sable, avec un léger embonpoint dont il ne se plaint pas. Il s’habille bien, d’une veste de cuir brodée et d’une longue écharpe, mais la poussière de la route a fini par tout recouvrir. Plusieurs bagues d’or serrent ses doigts, et ses yeux verts se promènent partout pendant qu’il vous sourit.",
   "voix": "Il parle doucement, à la troisième personne, et tourne longtemps autour de ce qu’il veut demander. « Ra’zzir ne voudrait pas être indiscret. » « On va s’arranger, mon ami, on s’arrange toujours. Vous avez déjeuné ? »",
   "personality": [
@@ -22,15 +22,15 @@
   ],
   "goals": [
     "Il veut arriver à Sentinelle avec tous ses chariots et tous ses gens.",
-    "Il évite les soldats et les douaniers, quelle que soit la couleur de leur uniforme.",
-    "Il cherche à vendre ce qu’il sait sans qu’on puisse remonter jusqu’à lui."
+    "Il évite les soldats et les douaniers de tous les pays, parce qu’il transporte parfois des gens et des marchandises interdits.",
+    "Il cherche à vendre les renseignements qu’il a recueillis sans que personne sache qu’ils viennent de lui."
   ],
   "secrets": [
-    "Il a vu le cachet aux trois plumes sur des caisses, le long des quais de Sentinelle, et a préféré ne pas poser de questions.",
-    "Il a déjà fait voyager des fugitifs sous ses tapis. Il sait comment s’y prendre et quel garde il faut payer."
+    "Il a vu des caisses empilées sur les quais de Sentinelle, fermées par un cachet montrant trois plumes autour d’un œil. C’est la marque du Thalmor sur le dossier volé par Ammar. Il a préféré ne pas poser de questions.",
+    "Il a déjà fait voyager des fugitifs cachés sous ses tapis. Il sait comment s’y prendre et quels gardes il faut payer. Leurs noms figurent dans ses livres de comptes."
   ],
   "useInPlay": [
-    "Au scénario 3, il offre le voyage vers Sentinelle à ceux qui lui ramènent sa mule et les livres de comptes qu’elle portait.",
+    "Au scénario 3, sa mule est tombée dans la ravine avec ses livres de comptes. À ceux qui la lui ramènent, il offre le voyage jusqu’à Sentinelle et raconte ce qu’il a vu sur les quais.",
     "Il peut revenir chaque fois que les personnages ont besoin d’une route, d’une rumeur ou d’un endroit où se cacher."
   ],
   "hooks": [
@@ -46,22 +46,22 @@
     {
       "slug": "srifa",
       "relation": "connaît de réputation",
-      "note": "Il a entendu parler d’elle et se demande comment elle voyage si vite."
+      "note": "Il a entendu parler de cette contrebandière et se demande par où elle passe pour voyager si vite."
     },
     {
       "slug": "factor-salim-jarin",
       "relation": "associé",
-      "note": "Ils travaillent ensemble depuis longtemps et se préviennent quand une route devient mauvaise."
+      "note": "Ce courtier du port de Sentinelle travaille avec lui depuis longtemps. Ils se préviennent quand une route devient dangereuse."
     },
     {
       "slug": "ammar-al-rihad",
       "relation": "passager possible",
-      "note": "Il peut le conduire à Sentinelle sous ses tapis, sans lui poser de questions."
+      "note": "Si les personnages ont sauvé Ammar, il le fait sortir de Puits-Maigre sous ses tapis, sans lui poser de questions."
     },
     {
       "slug": "riven-sloane",
       "relation": "en affaires",
-      "note": "Ils se rendent service entre gens du voyage et s’échangent des nouvelles."
+      "note": "Ce faussaire fréquente les mêmes routes que lui. Ils se rendent service et s’échangent des nouvelles."
     }
   ],
   "tags": [

@@ -27,28 +27,28 @@ function TitreActe({ id }: { id: ActId }) {
 const FIL: readonly { num: number; gain: React.ReactNode }[] = [
   {
     num: 1,
-    gain: 'Le dossier scellé et ses trois feuillets, qui parlent d’achats de pièces dwemers pour un chantier près d’Alinor, d’une ruine nommée l’Airain creux et d’un ordre signé Vaelion Sul.'
+    gain: 'Le dossier volé au Thalmor. Il contient trois feuillets : une liste d’achats de pièces dwemers pour un chantier près d’Alinor, la position d’une ruine nommée l’Airain creux et un ordre signé Vaelion Sul.'
   },
-  { num: 2, gain: 'La certitude d’être suivis. Larethil veut le dossier d’abord, et Ammar ensuite.' },
+  { num: 2, gain: 'La certitude que Larethil les poursuit. Elle veut le dossier d’abord, et Ammar ensuite.' },
   {
     num: 3,
-    gain: 'Le nom d’un contact, donné par Ammar, S’rifa ou Riven Sloane. Ce sera Celinne Fairmont à Haltevoie ou Salim Jarin à Sentinelle.'
+    gain: 'Le nom d’un contact qui saura lire le dossier, donné par Ammar, par la contrebandière S’rifa ou par Riven Sloane. Ce sera Celinne Fairmont à Haltevoie ou Salim Jarin à Sentinelle.'
   },
-  { num: 4, gain: 'Les noms de Vaelor et de Syllandil, et la preuve que le Thalmor prépare une expédition.' },
+  { num: 4, gain: 'Les noms de deux agents du Thalmor, Vaelor et Syllandil, et la preuve qu’ils préparent une expédition vers la ruine.' },
   { num: 5, gain: 'De l’argent, des gens qui leur doivent un service et le chemin de l’Airain creux.' },
-  { num: 6, gain: 'La tablette, le journal de bord et un fragment d’éthérium.' },
+  { num: 6, gain: 'La tablette où sont gravés les plans du navire, le journal des ingénieurs dwemers et un fragment d’éthérium.' },
   {
     num: 7,
-    gain: 'Un ordre au cachet des trois plumes, où figure la formule de Vaelion : « Le ciel n’attend pas les empires. »'
+    gain: 'Un ordre fermé par le même cachet que le dossier, trois plumes autour d’un œil. Vaelion y écrit une phrase qu’on retrouvera : « Le ciel n’attend pas les empires. »'
   },
-  { num: 8, gain: 'Un protecteur, un bastion qu’ils ont choisi et baptisé, et les premières rumeurs d’un géant d’airain.' },
-  { num: 9, gain: 'Une seconde source d’éthérium. Ils ont aussi entendu la voix de Vaelion au-dessus du port d’Anvil.' },
-  { num: 10, gain: 'La preuve que le Numidium marche, et l’espoir de l’arrêter grâce à la Clé du Treillis, sur Masser.' },
-  { num: 11, gain: 'Les trois pièces qui manquaient au navire, un saboteur démasqué ou non, et le décollage.' },
-  { num: 12, gain: 'La traversée du Vide. L’état de la coque à l’arrivée dépend de tout ce qui précède.' },
-  { num: 13, gain: 'L’entrée du complexe lunaire, et la moitié du prix à payer, racontée par le fantôme d’une Mananaute.' },
-  { num: 14, gain: 'Le Pylône éveillé, qui fige le Numidium pour un moment, et une rencontre avec Vaelion Sul en personne.' },
-  { num: 15, gain: 'L’autre moitié du prix, puis le choix.' }
+  { num: 8, gain: 'Un protecteur, un bastion qu’ils ont choisi et baptisé, et les premières rumeurs d’un géant de métal, le Numidium.' },
+  { num: 9, gain: 'Une seconde pierre d’éthérium, qui fera voler le navire. Ils ont aussi entendu la voix de Vaelion, transmise par magie dans tout le port d’Anvil.' },
+  { num: 10, gain: 'La preuve que le Numidium marche, et l’espoir de l’arrêter grâce à la Clé du Treillis (le Pylône), sur Masser.' },
+  { num: 11, gain: 'Les trois pièces qui manquaient au navire. Le saboteur est démasqué ou il a pu continuer son travail.' },
+  { num: 12, gain: 'L’arrivée sur Masser. Le vaisseau est plus ou moins abîmé selon ce qui s’est passé avant, et cela décidera de la façon de rentrer.' },
+  { num: 13, gain: 'L’entrée du puits qui mène au Pylône, et la première moitié du prix à payer, racontée par le fantôme de Jazhira : quelqu’un doit rester dans la machine.' },
+  { num: 14, gain: 'Le Pylône en marche, qui fige le Numidium jusqu’à l’aube, et une rencontre avec Vaelion Sul en personne.' },
+  { num: 15, gain: 'L’autre moitié du prix (ce que provoquerait la destruction du Pylône), puis le choix et les épilogues.' }
 ]
 
 export default function Page() {
@@ -66,52 +66,43 @@ export default function Page() {
 
       <BookSection title="D’abord, ce que les joueurs ne savent pas">
         <p>
-          Il y a deux siècles, un colosse a marché sur l’ouest de Tamriel. Il s’appelait le Numidium. Les Dwemers l’avaient
-          construit, Tiber Septim s’en était servi pour bâtir son empire, et il avait le pouvoir de plier la réalité à la
-          volonté de celui qui le commandait. Le jour où on l’a réveillé pour la dernière fois, en 3E 417, plusieurs versions du
-          monde ont existé en même temps, et le lendemain toutes étaient vraies. Les livres d’histoire appellent cet événement
-          la Distorsion de l’Ouest. Ils ajoutent que le colosse a été détruit.
+          Le monde s’appelle Nirn, et la campagne se déroule sur son grand continent, Tamriel. Deux puissances s’y font face. L’Empire, au centre, est affaibli. Le Domaine aldmeri, au sud-ouest, est l’État des Hauts-Elfes, dirigé par un parti qu’on appelle le Thalmor. Ils se sont fait une guerre terrible et sont officiellement en paix. Le Thalmor prépare en secret une arme pour en finir.
         </p>
         <p>
-          C’est exact, sauf que chacune de ces réalités en avait gardé un éclat. Un archimage du Thalmor, Haut-Elfe, brillant et
-          très patient, a eu l’idée d’aller les ramasser. <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> les réunit depuis
-          des années sur un chantier secret de la côte d’Alinor, et il achète partout de la ferraille dwemer pour combler les
-          manques. Le résultat tient mal. Comme ses morceaux viennent d’histoires différentes, le nouveau Numidium n’existe que
-          par à-coups, et ceux qui l’aperçoivent ne racontent jamais la même chose.
+          Cette arme est un colosse de métal, le Numidium. Il a été construit il y a très longtemps par les Dwemers, un peuple d’ingénieurs aujourd’hui disparu. Des siècles plus tard, Tiber Septim, le fondateur de l’Empire, s’en est servi pour soumettre les Hauts-Elfes. Le colosse est immense, mais surtout, il plie la réalité à la volonté de celui qui le commande. Le jour où on l’a réveillé pour la dernière fois, il y a plus de deux siècles (en 3E 417, dans le calendrier de Tamriel), plusieurs versions du monde ont existé en même temps, et le lendemain toutes étaient vraies. Les livres d’histoire appellent cet événement la Distorsion de l’Ouest. Ils ajoutent que le colosse a été détruit.
         </p>
         <p>
-          Il lui manque de quoi le stabiliser. Or il existe sur Masser, la plus grande des deux lunes, une machine très ancienne
-          qui agit sur le lien entre les lunes et Nirn. On l’appelle le Pylône d’Aetherius. Les Mananautes, ces explorateurs
-          impériaux qui voyageaient autrefois dans le Vide, lui donnaient le nom de Clé du Treillis. Celui qui la tient peut
-          fixer le colosse dans le monde ou l’en arracher. Vaelion veut s’y rendre. Les personnages finiront par y aller aussi,
-          mais au début de la campagne ils sont en prison et ne se doutent de rien.
+          C’est exact, mais dans chacune de ces versions du monde, il en est resté un morceau. Un archimage du Thalmor a eu l’idée d’aller les ramasser. Il s’appelle <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, c’est un Haut-Elfe brillant et très patient, et c’est le grand adversaire de la campagne. Depuis des années, il réunit ces morceaux sur un chantier secret, près d’Alinor, la capitale des Hauts-Elfes. Pour combler les trous, il achète partout de vieilles pièces de machines dwemers.
+        </p>
+        <p>
+          Le résultat tient mal. Comme ses morceaux viennent d’histoires différentes, le nouveau Numidium apparaît et disparaît, et ceux qui l’aperçoivent ne racontent jamais la même chose. Partout où il marche, une ville peut être à la fois debout et détruite, et il faut un moment pour que le monde se décide.
+        </p>
+        <p>
+          Ce que Vaelion veut vraiment, les joueurs ne l’apprendront qu’à la fin. Il a perdu presque tous ses élèves dans la guerre contre l’Empire, et il voudrait que l’Empire n’ait jamais existé. Le colosse mélange les versions du monde, mais il ne permet pas d’en choisir une. Pour cela, il faut une autre machine, très ancienne, qui se trouve sur Masser, la plus grande des deux lunes. On l’appelle le Pylône d’Aetherius. Autrefois, l’Empire avait des explorateurs qui voyageaient dans le ciel, les Mananautes, et eux l’appelaient la Clé du Treillis. Les deux noms désignent la même chose.
+        </p>
+        <p>
+          Celui qui tient le Pylône peut choisir l’histoire du monde. Il peut aussi arrêter le Numidium pour toujours. Vaelion veut donc s’y rendre, et les personnages finiront par devoir y arriver avant lui. Au début de la campagne, ils sont en prison et ne se doutent de rien.
         </p>
       </BookSection>
 
       <BookSection title="L’histoire, du début à la fin">
         <TitreActe id="act-i" />
         <p>
-          Tout commence dans les cachots de Fort Brisegrès, une forteresse impériale perdue à la frontière de Lenclume. À
-          l’étage, l’Empire garde en secret <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, un commis qui a volé au Thalmor des
-          papiers sur le chantier d’Alinor. Une nuit d’orage, la justicière <Pnj slug="justiciar-larethil">Larethil</Pnj>{' '}
-          attaque le fort pour les reprendre, avec l’ordre de ne laisser personne en vie. Les personnages profitent du désordre
-          pour s’évader. Ils ont une chance d’emporter le dossier et une autre d’emmener Ammar, mais les deux à la fois, c’est difficile.
+          Tout commence dans les cachots de Fort Brisegrès, une forteresse impériale perdue à la frontière de Lenclume, le pays des Rougegardes. À l’étage, l’Empire garde en secret un autre prisonnier, <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>. Ce commis de commerce a volé au Thalmor un dossier qui prouve l’existence du chantier d’Alinor. L’Empire a eu peur de déclencher une guerre et a préféré enfermer l’homme et le dossier.
         </p>
         <p>
-          Ils passent la nuit suivante à fuir dans les collines, avec Larethil derrière eux, puis ils arrivent dans un village
-          pauvre où leur signalement est déjà affiché. Ils y soignent leurs blessures, y trouvent peut-être des amis, et
-          repartent avec le nom d’une personne capable de leur expliquer ce qu’ils transportent. C’est à eux de décider s’ils
-          la cherchent à Haltevoie ou à Sentinelle.
+          Une nuit d’orage, la justicière <Pnj slug="justiciar-larethil">Larethil</Pnj>, une officière du Thalmor, attaque le fort pour les reprendre, avec l’ordre de ne laisser personne en vie. Les personnages profitent du désordre pour s’évader. Ils peuvent emporter le dossier ou emmener Ammar, et réussir les deux est difficile.
+        </p>
+        <p>
+          Ils passent le reste de la nuit à fuir dans les collines, avec Larethil derrière eux, puis ils arrivent à Puits-Maigre, un village pauvre où leurs portraits sont déjà affichés avec une récompense. Ils y soignent leurs blessures et y trouvent peut-être des amis. Ils repartent avec le nom d’une personne capable de leur expliquer ce que contient le dossier. Ils ont le choix entre deux contacts, dans deux grandes villes marchandes : Celinne Fairmont, une archiviste de Haltevoie, ou Salim Jarin, un négociant de Sentinelle.
         </p>
 
         <TitreActe id="act-ii" />
         <p>
-          L’acte II commence par une enquête en ville. Le contact lit le dossier, les personnages vont écouter une réunion
-          secrète du Thalmor et ils découvrent qu’une expédition part bientôt pour une ruine dwemer appelée l’Airain creux. Ils
-          rendent quelques services pour savoir où elle se trouve et ils y descendent les premiers. Dans l’atelier du fond, ils
-          tombent sur la carcasse et les plans d’un navire conçu pour traverser le Vide, avec un fragment d’éthérium. Le
-          capitaine mercenaire <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> les attend à la sortie pour les leur
-          prendre.
+          L’acte II commence par une enquête en ville. Le contact lit le dossier et comprend qu’il parle d’une ruine dwemer, l’Airain creux. Les personnages vont écouter une réunion secrète du Thalmor et découvrent qu’une expédition part bientôt la fouiller. Ils rendent quelques services pour savoir où elle se trouve et ils y descendent les premiers.
+        </p>
+        <p>
+          Dans l’atelier du fond, ils tombent sur la carcasse et les plans d’un navire conçu pour voler jusque dans le Vide, l’espace noir qui sépare le monde des étoiles. Ils y prennent aussi un fragment d’éthérium, un cristal bleu très rare qui alimentait toute la ruine. À la sortie, le capitaine mercenaire <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> les attend. Le Thalmor l’a payé pour leur prendre tout cela.
         </p>
         <p>
           Ces deux premiers actes forment une petite campagne qui tient toute seule. Si votre groupe ne peut pas s’engager plus
@@ -120,34 +111,30 @@ export default function Page() {
 
         <TitreActe id="act-iii" />
         <p>
-          À la Cité impériale, ces plans font des personnages des gens importants. Cinq puissants veulent les protéger ou les
-          acheter, et ils ont deux jours pour choisir. Ils y gagnent un bastion, qu’ils nomment eux-mêmes et où l’on commencera
-          à construire le navire. Puis le Domaine aldmeri relance la guerre. La flotte attaque le port d’Anvil et occupe tout le
-          monde pendant que le colosse s’assemble. Au milieu de la bataille, le groupe met la main sur une seconde source
-          d’éthérium, qui servira de cœur au vaisseau.
+          Les personnages apportent leurs découvertes à la Cité impériale, la capitale de l’Empire. Cinq puissants veulent les protéger ou leur acheter les plans du navire, et ils ont deux jours pour choisir avec qui s’entendre. Ils y gagnent un bastion, une forteresse discrète qu’ils nomment eux-mêmes, et où l’on commencera à construire le navire.
         </p>
         <p>
-          Peu après, le Numidium marche. Les personnages vivent une même nuit de deux façons différentes et gardent les deux
-          souvenirs. L’érudit <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> comprend alors que la seule riposte se
-          trouve sur Masser. Il reste environ trois semaines avant la nouvelle lune. Il faut aller chercher trois pièces, finir
-          de monter le dirigeable qu’on a baptisé l’Espoir de Cyrodiil et découvrir, si possible, qui le sabote en cachette.
-          L’acte se termine par le décollage et par la traversée du Vide, où des Daedra ont remarqué l’équipage.
+          Puis le Domaine aldmeri relance la guerre. Sa flotte attaque Anvil, un grand port de l’Empire. C’est surtout une diversion, pour que personne ne remarque que Vaelion achève d’assembler son colosse. Au milieu de la bataille, le groupe met la main sur une seconde pierre d’éthérium, plus grosse que la première, qui servira de cœur au navire.
+        </p>
+        <p>
+          Peu après, le Numidium se met en marche. En le croisant, les personnages vivent une même nuit de deux façons différentes, et ils gardent les deux souvenirs. L’érudit <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, qui étudie les Mananautes, remarque que le colosse s’arrête chaque fois que la lune Masser se lève. Il en déduit que la seule façon de l’arrêter pour de bon se trouve là-haut. Dans trois semaines environ, ce sera la nouvelle lune. Masser disparaîtra du ciel et plus rien ne retiendra le Numidium. Il faut donc partir avant.
+        </p>
+        <p>
+          Le navire est un vieux navire volant dwemer qu’on a baptisé l’Espoir de Cyrodiil. Les personnages doivent rapporter trois pièces qui manquent et découvrir, si possible, qui le sabote en cachette. L’acte se termine par le décollage et par la traversée du Vide, où des Daedra, les démons de cet univers, attaquent le vaisseau.
         </p>
 
         <TitreActe id="act-iv" />
         <p>
-          Sur Masser, les personnages marchent dans la cendre, comptent leur air et trouvent l’entrée d’un complexe abandonné
-          depuis des siècles. Une Mananaute y est morte à son poste, et son fantôme leur explique une partie de ce que coûte la
-          machine. Quand ils arrivent enfin devant le Pylône, Vaelion Sul débarque à son tour, et ils doivent l’éveiller tout en
-          se battant contre lui. S’ils y parviennent, le Numidium se fige sur Nirn. Cela ne durera que jusqu’à l’aube.
+          Sur Masser, les personnages marchent dans la cendre, comptent leur air et trouvent l’entrée d’un observatoire abandonné depuis des siècles. Le Pylône est au fond. Une Khajiite nommée Jazhira, pilote d’une ancienne expédition de Mananautes, y est morte en faisant fonctionner la machine. Son fantôme explique au groupe qu’elle ne marche longtemps que si quelqu’un y reste assis toute sa vie.
         </p>
         <p>
-          La dernière séance se passe presque entièrement en paroles. Les personnages ont deux solutions. Ils peuvent détruire
-          le Pylône, et le colosse tombe, mais les lunes se dérèglent et la magie recule sur Nirn pendant des années. Ils
-          peuvent aussi le reconfigurer, ce qui défait le colosse proprement, à condition que quelqu’un reste sur Masser pour
-          tenir la machine. Il s’agira de l’un d’entre eux, ou d’un allié. Les joueurs connaissent les deux prix avant de
-          décider, puisque le fantôme du scénario 13 leur en a dit une moitié et qu’Irius ou{' '}
-          <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj> leur apprend l’autre au scénario 15.
+          Quand ils arrivent enfin devant le Pylône, Vaelion Sul débarque à son tour. Ils doivent mettre la machine en marche tout en se battant contre lui. S’ils y parviennent, le Numidium se fige sur Nirn. Cela ne durera que jusqu’à l’aube.
+        </p>
+        <p>
+          La dernière séance se passe presque entièrement en paroles. Les personnages ont une nuit pour choisir entre deux solutions. S’ils détruisent le Pylône, le colosse tombe et tout le monde rentre, mais les lunes se dérèglent et la magie s’affaiblit sur Nirn pendant des années. S’ils le reconfigurent, la machine démonte le colosse sans faire de dégâts, mais quelqu’un doit rester sur Masser jusqu’à sa mort pour la faire fonctionner. Ce sera l’un d’entre eux, ou un allié.
+        </p>
+        <p>
+          Les joueurs connaissent les deux prix avant de décider. Jazhira leur a parlé du siège au scénario 13, et au scénario 15, Irius ou la magistère <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>, une mage de l’Empire qui les accompagne, leur explique ce que provoquerait la destruction. Une fois le choix fait, chacun raconte ce que son personnage est devenu un an plus tard, et la campagne est finie.
         </p>
       </BookSection>
 
@@ -185,20 +172,15 @@ export default function Page() {
           </table>
         </div>
         <p>
-          Un signe relie tous ces épisodes. C’est le cachet que le Thalmor utilise pour cette opération, trois plumes autour
-          d’un œil. Montrez-le dès le premier soir, dessinez-le si vous le pouvez, et ne dites rien quand il reviendra sur une bague ou au bas d’une lettre. Un joueur finira par le reconnaître.
+          Un signe relie tous ces épisodes. C’est le cachet que le Thalmor utilise pour cette opération, trois plumes autour d’un œil. Montrez-le dès le premier soir, dessinez-le si vous le pouvez, et ne dites rien quand il reviendra sur une bague ou au bas d’une lettre. Un joueur finira par le reconnaître et comprendra que tout vient des mêmes gens.
         </p>
 
         <RuleBox label="Conseil" title="Quand il manque une pièce">
           <p>
-            Si le groupe a laissé le dossier au fort, <Pnj slug="srifa">S’rifa</Pnj> en a volé un feuillet, celui qui situe
-            l’Airain creux, et elle l’échangera contre un service. Si Ammar est mort ou prisonnier, c’est elle ou{' '}
-            <Pnj slug="riven-sloane">Riven Sloane</Pnj> qui reconnaît le cachet et donne le nom du contact.
+            Si le groupe a laissé le dossier au fort, rien n’est perdu. <Pnj slug="srifa">S’rifa</Pnj>, la contrebandière khajiite qui s’évade avec lui, en a volé une feuille, celle qui donne la position de l’Airain creux. Elle l’échangera contre un service. Si Ammar est mort ou prisonnier, il ne peut plus dire à qui s’adresser. C’est alors S’rifa ou <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire rencontré à Puits-Maigre, le village du scénario 3, qui reconnaît le cachet et donne le nom du contact.
           </p>
           <p>
-            Si Cassian leur a pris la tablette, il doit la remettre dans un relais avant l’aube, ce qui leur laisse une nuit pour
-            la reprendre. En cas d’échec, le journal de bord suffit pour continuer. Le fragment perdu reparaît quant à lui à
-            Anvil, au scénario 9, dans les bagages du Thalmor.
+            Au scénario 7, le mercenaire Cassian Vel peut leur prendre la tablette où sont gravés les plans du navire. Il doit la remettre à un courrier du Thalmor avant l’aube, dans un relais de poste, ce qui leur laisse une nuit pour la reprendre. S’ils n’y arrivent pas, le journal des ingénieurs suffit pour construire le navire. S’ils ont perdu le fragment d’éthérium, ils le retrouveront au scénario 9, dans les bagages du Thalmor à Anvil.
           </p>
           <p>
             Quand un PNJ important meurt, confiez ce qu’il savait à un collègue, à un rival ou à un carnet, en faisant payer
@@ -211,26 +193,19 @@ export default function Page() {
 
       <BookSection title="Ceux qu’on reverra">
         <p>
-          Larethil est la première ennemie du groupe et la plus personnelle. Elle a échoué au fort et cherche à réparer cette
-          faute en retrouvant le dossier, puis ceux qui l’ont lu. On la fuit aux scénarios 1 et 2, elle revient masquée au 11,
-          et on la recroise au 14 si elle a survécu. <Pnj slug="agent-vaelor">Vaelor</Pnj> et{' '}
-          <Pnj slug="inquisitor-syllandil">Syllandil</Pnj> s’occupent du ravitaillement du chantier et veillent à ce qu’il n’en
-          reste aucune trace écrite. On les voit tous deux au scénario 4, on devine leur présence au 5, puis Syllandil
-          reparaît au 9 et Vaelor au 10.
+          Larethil, la justicière qui attaque le fort, est la première ennemie du groupe et la plus personnelle. Elle n’a pas réussi à faire disparaître tous les témoins, et elle cherche à réparer cette faute en retrouvant le dossier, puis ceux qui l’ont lu. On la fuit aux scénarios 1 et 2, elle revient le visage couvert d’un masque au 11, et on la recroise au 14 si elle a survécu.
         </p>
         <p>
-          Du côté de l’Empire, la légate <Pnj slug="legate-serena-aquilios">Serena Aquilios</Pnj> et le conseiller{' '}
-          <Pnj slug="councilor-vicentius-daro">Vicentius Daro</Pnj> dominent l’acte III. Ils veulent tous les deux sauver le
-          pays, et chacun entend garder la main sur le navire. Calara Vorian espère donner la première place au Synode, tandis
-          que <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, du Collège des Murmures, cherche à l’en empêcher et à
-          aveugler le Thalmor. <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>, lui, voudrait une copie des plans pour
-          la Maison Redoran. Ces trois-là accompagnent le groupe jusqu’à l’acte IV.
+          <Pnj slug="agent-vaelor">Vaelor</Pnj> et <Pnj slug="inquisitor-syllandil">Syllandil</Pnj> sont deux agents du Thalmor. Ils achètent ce qu’il faut pour le chantier du colosse et font disparaître les papiers et les gens qui pourraient en parler. On les voit tous deux au scénario 4 et l’on tombe sur leurs traces au 5. Syllandil reparaît au 9 et Vaelor au 10.
         </p>
         <p>
-          Quant à Vaelion Sul, il se rapproche peu à peu. Les joueurs lisent son nom au scénario 1 et sa formule au 7, ils
-          entendent sa voix au 9 et ne le rencontrent qu’au 14. Tous les autres sont dans la galerie des{' '}
-          <Link href="/campagne/personnages">PNJ</Link>, et les objets importants ont aussi{' '}
-          <Link href="/campagne/objets">leur page</Link>.
+          Du côté de l’Empire, deux personnes dominent l’acte III. La légate <Pnj slug="legate-serena-aquilios">Serena Aquilios</Pnj> commande la Légion, l’armée impériale. <Pnj slug="councilor-vicentius-daro">Vicentius Daro</Pnj> siège au Conseil des Anciens, qui gouverne avec l’empereur. Ils veulent tous les deux sauver le pays, et chacun entend décider seul de ce qu’on fera du navire.
+        </p>
+        <p>
+          Trois autres accompagnent le groupe jusqu’à la lune. Calara Vorian est une magistère du Synode, la grande assemblée de mages reconnue par l’Empire, et elle espère que cette découverte profitera aux siens. <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj> est une espionne du Collège des Murmures, l’assemblée de mages rivale. Elle se méfie du Synode et veut surtout empêcher le Thalmor de savoir ce qui se prépare. <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>, un Elfe noir, représente la Maison Redoran, une grande famille de Morrowind, et il voudrait lui rapporter une copie des plans.
+        </p>
+        <p>
+          Quant à Vaelion Sul, il se rapproche peu à peu. Les joueurs lisent son nom au scénario 1 et sa phrase sur le ciel et les empires au 7, ils entendent sa voix au 9 et ne le rencontrent qu’au 14. Tous les autres sont dans la galerie des <Link href="/campagne/personnages">PNJ</Link>, et les objets importants ont aussi <Link href="/campagne/objets">leur page</Link>.
         </p>
       </BookSection>
 
@@ -254,8 +229,7 @@ export default function Page() {
         </p>
         <RuleBox label="Conseil" title="Ce qu’on peut dire aux joueurs">
           <p>
-            Prévenez-les que la campagne commence par une évasion et qu’ensuite ils voyageront beaucoup, jusqu’à quitter leur pays pour de bon. Cela ne gâche rien et vous évite de vous retrouver avec un aubergiste qui refuse de voyager. Gardez pour vous
-            Masser et le Numidium.
+            Prévenez-les que la campagne commence par une évasion et qu’ensuite ils voyageront beaucoup, jusqu’à quitter leur pays pour de bon. Cela ne gâche rien et leur évitera de créer un aubergiste qui refuse de voyager. Gardez pour vous le colosse et la lune.
           </p>
         </RuleBox>
 
@@ -284,23 +258,14 @@ export default function Page() {
 
       <BookSection title="Au fil des séances">
         <p>
-          Quand un jet est raté, faites payer quelque chose et laissez l’histoire continuer par un chemin plus difficile. Les
-          scénarios sont écrits dans cet esprit et chaque test indique ce que coûte l’échec. Prenez également l’habitude de
-          noter qui les personnages ont aidé, volé ou abandonné. Vous ressortirez cette liste au scénario 8, quand tous ces
-          gens commenceront à parler d’eux à la Cité impériale.
+          Quand un jet est raté, faites payer quelque chose et laissez l’histoire continuer par un chemin plus difficile. Les scénarios sont écrits dans cet esprit et chaque test indique ce que coûte l’échec. Prenez également l’habitude de noter qui les personnages ont aidé, volé ou abandonné. Au scénario 8, à la Cité impériale, les puissants se renseigneront sur eux auprès de ces gens, et l’accueil dépendra de ce qu’ils auront entendu.
         </p>
         <p>
-          À partir du scénario 10, le temps leur est compté. Ils doivent partir avant la nouvelle lune, dans trois semaines
-          environ. Dessinez une horloge, laissez-la au milieu de la table et cochez les cases devant eux. Enfin, ne leur cachez
-          jamais ce que coûte le dernier choix. Ils auront besoin de le savoir pour en discuter entre eux, et cette discussion
-          est la scène vers laquelle toute la campagne avance.
+          À partir du scénario 10, le temps leur est compté. Le navire doit partir avant la nouvelle lune, dans trois semaines environ. Dessinez une horloge, c’est-à-dire un cercle coupé en parts, laissez-la au milieu de la table et cochez une part devant eux chaque fois que des jours passent. Enfin, ne leur cachez jamais ce que coûte le dernier choix. Ils auront besoin de le savoir pour en discuter entre eux, et cette discussion est la scène vers laquelle toute la campagne avance.
         </p>
         <RuleBox label="Invention de campagne" title="Le retour du Numidium">
           <p>
-            Dans les jeux, le Numidium est détruit après la Distorsion de l’Ouest. Les éclats récoltés dans plusieurs réalités,
-            le chantier d’Alinor, le Pylône et l’Espoir de Cyrodiil sont inventés pour la campagne. L’idée d’un voyage vers
-            Masser s’appuie sur les Mananautes et les Oiseaux du soleil, qui viennent bien des jeux, et sur des textes
-            apocryphes.
+            Dans les jeux, le Numidium est détruit après la Distorsion de l’Ouest. Les morceaux récoltés dans plusieurs réalités, le chantier d’Alinor, le Pylône et l’Espoir de Cyrodiil sont inventés pour la campagne. L’idée d’un voyage vers Masser s’appuie sur les Mananautes et sur les Oiseaux du soleil, les navires volants des Hauts-Elfes, qui viennent bien des jeux, ainsi que sur des textes apocryphes, écrits en dehors d’eux.
           </p>
         </RuleBox>
       </BookSection>

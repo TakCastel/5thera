@@ -31,3 +31,4 @@ logs
 !.env.example
 # Œuvres téléchargées par npm run images
 public/assets/art/
+__pycache__/

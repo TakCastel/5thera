@@ -57,12 +57,10 @@ export default function Page() {
           ceci.
         </p>
         <p>
-          L’Empire tient toujours Cyrodiil et il lui reste des alliés, mais ses légions manquent d’hommes. Les patrouilles
-          passent moins souvent qu’avant sur les routes, et les marchands qui en ont les moyens louent leur propre escorte. En
-          face, il y a le Domaine aldmeri, l’alliance dirigée par les Hauts-Elfes du Thalmor. Il règne sur l’Archipel de
-          l’Automne et sur Val-Boisé, et il pèse lourd dans les affaires des royaumes khajiits. Depuis le traité de paix, ses
-          justiciers ont le droit de circuler sur les terres impériales. On les voit arriver à cheval dans un bourg, poser des
-          questions, puis repartir avec quelqu’un.
+          L’Empire tient toujours Cyrodiil, la province du centre, et il lui reste des alliés, mais ses légions manquent d’hommes. Les patrouilles passent moins souvent qu’avant sur les routes, et les marchands qui en ont les moyens louent leur propre escorte. En face, il y a le Domaine aldmeri. C’est l’État des Hauts-Elfes, et il est dirigé par un parti qu’on appelle le Thalmor, persuadé que les Elfes doivent gouverner le monde. Le Domaine règne sur l’Archipel de l’Automne, les îles des Hauts-Elfes, et sur Val-Boisé, le pays des Elfes des bois. Il pèse lourd aussi dans les affaires des royaumes khajiits.
+        </p>
+        <p>
+          Depuis le traité de paix, les agents du Thalmor, qu’on appelle des justiciers, ont le droit de circuler sur les terres impériales. On les voit arriver à cheval dans un bourg, poser des questions, puis repartir avec quelqu’un.
         </p>
         <p>
           Ce qu’ils cherchent le plus souvent, ce sont des fidèles de Talos. C’était un empereur, le plus grand de tous, et
@@ -71,8 +69,7 @@ export default function Page() {
           fond du jardin.
         </p>
         <p>
-          À l’ouest, les Rougegardes de Lenclume ont refusé ce traité. Ils ont continué la guerre sans l’Empire et ils ont
-          gagné leur indépendance. Ils en sont fiers, et ils ne pardonnent que lentement à ceux qui les ont laissés seuls.
+          À l’ouest, les Rougegardes de Lenclume ont refusé ce traité, qui donnait une partie de leur pays au Domaine. Ils ont continué la guerre sans l’Empire et ils ont gagné leur indépendance. Ils en sont fiers, et ils en veulent encore aux Impériaux de les avoir laissés seuls.
         </p>
         <p>
           Officiellement, donc, tout le monde est en paix. Pourtant les marchands stockent du grain, les officiers font
@@ -93,11 +90,7 @@ export default function Page() {
 
       <RuleBox label="Conseil" title="Si l’un de vous a joué aux jeux">
         <p>
-          Les jeux laissent plusieurs questions ouvertes, comme l’issue de la guerre civile de Bordeciel, le sort de
-          l’empereur Titus Mede II ou ce qu’est devenu l’Enfant de dragon. Si quelqu’un à la table a vécu cette histoire,
-          demandez-lui comment elle s’est terminée chez lui et gardez sa version, cela lui fera plaisir. Dans le cas contraire,
-          la campagne part de l’hypothèse la plus simple : un nouveau souverain occupe le trône, il est prudent et il se montre
-          peu.
+          Les jeux laissent plusieurs questions ouvertes. Qui a gagné la guerre civile en Bordeciel ? Qu’est devenu l’empereur Titus Mede II, celui qui avait signé la paix ? Et l’Enfant de dragon, le héros qui a combattu les dragons ? Si quelqu’un à la table a joué cette histoire, demandez-lui comment elle s’est terminée chez lui et gardez sa version, cela lui fera plaisir. Dans le cas contraire, la campagne part de l’hypothèse la plus simple : un nouveau souverain occupe le trône, il est prudent et il se montre peu.
         </p>
       </RuleBox>
 

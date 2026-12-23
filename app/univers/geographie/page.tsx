@@ -145,9 +145,7 @@ export default function Page() {
           puits, car chacun appartient à quelqu’un. Demander la permission est la première chose que l’on apprend aux enfants.
         </p>
         <p>
-          À l’est enfin, le désert laisse place à des collines sèches puis à des montagnes, qui touchent à la fois Cyrodiil et
-          Bordeciel. Après tant de guerres, cette frontière est couverte de fortins. L’Empire en occupe encore quelques-uns, il
-          en a abandonné d’autres, et il en existe que les cartes récentes ne mentionnent plus du tout.
+          À l’est enfin, le désert laisse place à des collines sèches puis à des montagnes, qui touchent à la fois Cyrodiil et Bordeciel. Comme on s’est beaucoup battu de ce côté, la frontière est couverte de petits forts. L’Empire en occupe encore quelques-uns et il en a abandonné d’autres. Certains sont si oubliés que les cartes récentes ne les mentionnent plus.
         </p>
         <BookHeading>Morrowind</BookHeading>
         <p>
@@ -228,19 +226,10 @@ export default function Page() {
 
       <BookSection title="Au-dessus de Nirn">
         <p>
-          La nuit, on voit deux lunes. La grande, un peu rousse, s’appelle Masser, et la petite, plus pâle, s’appelle Secunda.
-          Tout le monde les regarde pour savoir quand semer ou quand partir en mer, mais elles comptent davantage encore pour
-          les Khajiits, car c’est leur phase au moment de la naissance qui décide de la forme qu’aura l’enfant. Les prêtres
-          khajiits appellent Ja-Kha’jay le mouvement des deux lunes ensemble. Les savants disent plutôt le Treillis lunaire.
-          Pour les premiers, c’est une protection posée autour du monde.
+          La nuit, on voit deux lunes au-dessus de Nirn, notre monde. La grande, un peu rousse, s’appelle Masser, et la petite, plus pâle, s’appelle Secunda. Tout le monde les regarde pour savoir quand semer ou quand partir en mer, mais elles comptent davantage encore pour les Khajiits, car c’est leur phase au moment de la naissance qui décide de la forme qu’aura l’enfant. Les prêtres khajiits pensent que les deux lunes, en tournant ensemble, tissent une sorte de grille qui protège le monde. Ils l’appellent Ja-Kha’jay. Les savants disent plutôt le Treillis lunaire.
         </p>
         <p>
-          Un paysan à qui vous demandez ce que sont les étoiles vous parlera des signes sous lesquels on naît, et vous dira le
-          vôtre. Un mage vous répondra que ce sont des trous. D’après lui, notre monde est entouré par Oblivion, le royaume des
-          Princes daedriques, et c’est lui que l’on voit quand on regarde le noir entre les étoiles. Les vieux récits
-          l’appellent le Vide. Au-delà se trouve Aetherius, un plan immortel rempli de lumière, d’où vient toute la magie. Le
-          soleil et les étoiles seraient des ouvertures percées dans Oblivion, par lesquelles cette lumière parvient jusqu’à
-          nous.
+          Un paysan à qui vous demandez ce que sont les étoiles vous parlera des signes sous lesquels on naît, et vous dira le vôtre. Un mage vous répondra que ce sont des trous. D’après lui, notre monde flotte au milieu d’Oblivion, le royaume des Princes daedriques. C’est Oblivion que l’on voit la nuit, dans le noir entre les étoiles, et les vieux récits appellent cet espace le Vide. Plus loin encore se trouve Aetherius, un monde rempli de lumière, d’où vient toute la magie. Le soleil et les étoiles seraient des ouvertures par lesquelles cette lumière traverse Oblivion et arrive jusqu’à nous.
         </p>
         <p>
           Vous ne connaissez personne qui soit allé vérifier. On trouve pourtant dans les bibliothèques quelques livres qui

@@ -12,7 +12,7 @@
     "act": "III",
     "location": "Cité impériale, salle des Sceaux"
   },
-  "summary": "Vicentius Daro siège au Conseil des Anciens depuis plus de vingt ans et il a la garde des sceaux, ce qui lui permet de financer un projet ou de le faire disparaître des registres. Il a vu la capitale se soulever après la Grande Guerre, et le souvenir de ces émeutes lui fait encore peur. Il croit sincèrement que la population ne doit pas tout savoir. Il protégera donc les personnages tant que leur découverte reste discrète. Dans le cas contraire, il les abandonnera, avec de vrais regrets.",
+  "summary": "Vicentius Daro siège depuis plus de vingt ans au Conseil des Anciens, qui gouverne l’Empire avec l’empereur. Il garde les sceaux officiels, ce qui lui permet de financer un projet ou de le faire disparaître des registres. Il a vu les habitants de la capitale se révolter après la Grande Guerre, et le souvenir de ces émeutes lui fait encore peur. Il croit sincèrement que la population ne doit pas tout savoir. Il protégera donc les personnages tant que leur découverte, un vaisseau capable d’aller sur les lunes, reste secrète. Si l’affaire devient publique, il les abandonnera, avec de vrais regrets.",
   "appearance": "C’est un homme d’environ soixante-dix ans, corpulent, qui se déplace lentement et s’assoit dès qu’il le peut. Il porte la robe pourpre du Conseil, ample et très bien coupée. Son visage rond et ses joues roses lui donnent l’air d’un grand-père, et beaucoup de gens s’y sont laissé prendre.",
   "voix": "Il parle lentement, offre à manger et change de sujet quand une question le gêne. « Reprenez une poire, elles viennent de chez ma sœur. Nous disions donc que vous aviez cette tablette avec vous ? »",
   "personality": [
@@ -22,20 +22,20 @@
   ],
   "goals": [
     "Il veut éviter la panique dans la capitale, et il est prêt à mentir pour cela.",
-    "Il tient à garder la tablette dwemer dans un coffre du Conseil, où personne ne pourra s’en servir sans son accord.",
-    "Il aimerait se servir du groupe contre ses rivaux, à commencer par la légate."
+    "Il veut enfermer la tablette dwemer, celle où sont gravés les plans du vaisseau, dans un coffre du Conseil où personne ne pourra s’en servir sans son accord.",
+    "Il aimerait se servir du groupe contre ses rivaux, à commencer par la légate Serena Aquilios."
   ],
   "secrets": [
-    "Il sait qu’un bureau de la cour laisse fuir des renseignements et fait circuler de fausses notes pour découvrir lequel.",
-    "Il était prêt à enterrer tout le projet pour éviter une guerre. Quand elle éclate malgré tout, il comprend qu’il a fait perdre un temps précieux à tout le monde et n’ose pas l’avouer."
+    "Il sait qu’un bureau du palais laisse fuir des renseignements. Pour découvrir lequel, il envoie de fausses informations différentes à chacun et regarde laquelle ressort.",
+    "Il était prêt à faire abandonner le vaisseau pour éviter une guerre. Quand elle éclate malgré tout, au scénario 9, il comprend qu’il a fait perdre un temps précieux à tout le monde et n’ose pas l’avouer."
   ],
   "useInPlay": [
-    "Il demande la tablette originale, ou à défaut le journal, pour un coffre du Conseil. En échange, il offre de l’or, des archives, un arsenal désaffecté et l’abandon du vote de saisie. Il rompt l’accord au moindre scandale public.",
+    "Au scénario 8, il demande la tablette originale, ou à défaut le journal des Dwemers. En échange, il offre de l’or, l’accès aux archives, un vieil arsenal pour y construire le vaisseau et l’annulation du vote qui devait confisquer les trouvailles du groupe. Il rompt l’accord si l’affaire devient publique.",
     "C’est lui qui fixe les délais, et il les raccourcit quand on le contrarie."
   ],
   "hooks": [
-    "Il peut ouvrir une archive interdite au groupe, pour une heure et sous la surveillance d’un clerc.",
-    "S’il a besoin d’un héros ou d’un coupable, il donnera le nom d’un des personnages au crieur public."
+    "Il peut faire ouvrir au groupe des archives interdites, pour une heure et sous la surveillance d’un employé.",
+    "S’il a besoin d’un héros à montrer à la foule, ou d’un coupable à lui livrer, il donnera le nom d’un des personnages au crieur public."
   ],
   "connections": [
     {

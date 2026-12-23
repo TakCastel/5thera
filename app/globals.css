@@ -209,6 +209,15 @@
   .fiche dt { @apply pt-2 text-ui-gold sm:border-t sm:border-ui-gold/15 sm:py-2; }
   .fiche dd { @apply border-b border-ui-gold/15 pb-2 sm:border-b-0 sm:border-t sm:py-2; }
 
+  .plan { @apply my-10; }
+  .plan-cadre { @apply -mx-4 overflow-x-auto sm:mx-0 lg:-mx-24; }
+  .plan-cadre img { @apply block h-auto w-full; min-width: 40rem; }
+  .plan-liens { @apply mt-3 flex flex-wrap gap-x-6 gap-y-1 text-base; }
+  .plan-liens a { @apply py-1 text-[rgb(var(--ui-gold-bright))] underline underline-offset-4 decoration-ui-gold/40 hover:decoration-ui-gold; }
+  .plan-legende { @apply mt-5 text-base; }
+  .plan-legende li { @apply grid grid-cols-[2rem_1fr] gap-x-3 py-1.5; }
+  .plan-num { @apply grid h-7 w-7 place-items-center rounded-full border border-ui-gold/50 text-sm text-ui-gold; font-variant-numeric: tabular-nums; }
+
   .pager { @apply mt-16 grid gap-6 border-t border-ui-gold/20 pt-6 sm:grid-cols-2; }
   .pager a { @apply text-lg text-[rgb(var(--ui-gold-bright))] hover:underline underline-offset-4; }
   .pager small { @apply block text-sm text-ui-muted; }

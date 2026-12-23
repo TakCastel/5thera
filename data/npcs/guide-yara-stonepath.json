@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Le vieux chemin des mines, au-dessus de la borne sept"
   },
-  "summary": "Yara fait passer des gens dans la montagne depuis qu’elle est adulte, et sa mère le faisait avant elle. Elle connaît les sentiers, les abris et les endroits où campent les patrouilles, et elle vend ce savoir à qui paie correctement. Il y a deux semaines, des étrangers lui ont proposé de les conduire à l’Airain creux. Elle a refusé parce qu’ils lui faisaient peur, trois autres guides ont accepté, et elle regrette de ne pas les avoir prévenus.",
+  "summary": "Yara fait passer des gens dans la montagne depuis qu’elle est adulte, et sa mère le faisait avant elle. Elle connaît les sentiers, les abris et les endroits où campent les patrouilles, et elle vend ce savoir à qui paie correctement. Il y a deux semaines, des étrangers lui ont proposé de les conduire à l’Airain creux, une ruine dwemer. C’étaient des agents du Thalmor. Elle a refusé parce qu’ils lui faisaient peur, trois bergers de la région ont accepté à sa place, et ils ne sont jamais revenus. Elle regrette de ne pas les avoir prévenus.",
   "appearance": "Une Rougegarde d’une cinquantaine d’années, petite et sèche, avec des mollets de marcheuse. Le soleil lui a creusé le visage et elle attache ses cheveux gris dans un foulard. Elle porte une cape de laine rapiécée, des bandes de toile autour des mains et une longue corde bleue en travers de l’épaule.",
   "personality": [
     "Pratique",
@@ -24,12 +24,12 @@
     "Rester en dehors des histoires de ses clients, surtout si le Thalmor s’y intéresse."
   ],
   "secrets": [
-    "Des « inspecteurs » étrangers ont voulu l’engager pour monter à l’Airain creux. Elle a dit non, trois autres guides ont dit oui, et elle n’a parlé de ses doutes à personne.",
+    "Des « inspecteurs » étrangers ont voulu l’engager pour monter à l’Airain creux. Elle se doutait qu’ils cherchaient des gens à envoyer dans les pièges. Elle a refusé, trois autres ont accepté, et elle n’a parlé de ses doutes à personne.",
     "Elle connaît une descente par l’éboulis que personne d’autre n’utilise. Elle la montrera si elle est libre et si les choses tournent mal."
   ],
   "useInPlay": [
-    "La veille de la descente, elle fait remarquer aux personnages que les deux lunes semblent n’en former qu’une. C’est l’indice dont ils auront besoin dans l’atelier de la ruine.",
-    "Si on la paie pour guetter (trente septims ou une bonne arme), elle coupe sa corde bleue quand des mercenaires approchent du puits.",
+    "La veille de la descente, elle montre aux personnages que la petite lune, Secunda, passe juste devant la grande, Masser. C’est l’indice dont ils auront besoin pour prendre la tablette dans l’atelier de la ruine.",
+    "Si on la paie pour guetter (trente septims ou une bonne arme), elle coupe la corde bleue accrochée au puits quand des mercenaires approchent. En la trouvant par terre, les personnages sauront qu’on les attend dehors.",
     "Si elle est libre au moment de la fuite, elle donne +2 pour descendre par l’éboulis."
   ],
   "hooks": [

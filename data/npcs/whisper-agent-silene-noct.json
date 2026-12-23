@@ -12,7 +12,7 @@
     "act": "III",
     "location": "Cité impériale, Front de mer"
   },
-  "summary": "Le Collège des Murmures est une assemblée de mages, rivale du Synode. Silene y fait du renseignement, dans une branche dont ses supérieurs nient l’existence, ce qui veut dire que personne ne viendra la chercher si elle se fait prendre. Elle a grandi sur les quais de la Cité impériale et elle y connaît tout le monde. Elle aide volontiers les personnages, à condition qu’on ne parle jamais d’elle. Elle a déjà dû changer de nom et de logement à cause d’une lettre, et un ami y a laissé la vie.",
+  "summary": "Silene est espionne pour le Collège des Murmures, une assemblée de mages rivale du Synode. Son service est secret et ses supérieurs nient qu’il existe, ce qui veut dire que personne ne viendra la chercher si elle se fait prendre. Elle a grandi sur les quais de la Cité impériale et elle y connaît tout le monde. Elle aide volontiers les personnages, à condition que son nom ne soit jamais écrit nulle part. Un jour, quelqu’un l’a remerciée dans une lettre, et le Thalmor l’a lue. Elle a dû changer de nom et déménager dans la nuit, et l’ami qui la logeait a été tué.",
   "appearance": "C’est une petite femme brune d’environ trente-cinq ans, plutôt ronde, que l’on prend facilement pour une commerçante du quartier. Elle s’habille selon l’endroit où elle va, en marchande de poisson ou en lingère. Elle a un visage large et agréable, avec des yeux noirs très attentifs. Elle a gardé les mains gercées des gens du port, et cela, elle ne le simule pas.",
   "voix": "Elle parle vite et familièrement, tutoie quand cela l’arrange et parle de nourriture dès que quelqu’un s’approche. « Non, pas ici. Tu vois le type au chapeau ? Moi non plus je ne le connais pas. On marche. »",
   "personality": [
@@ -21,47 +21,47 @@
     "À l’aise avec le risque"
   ],
   "goals": [
-    "Elle veut empêcher le Domaine aldmeri de savoir où en est le projet.",
-    "Elle cherche à éviter que le Synode ne garde tout pour lui.",
-    "Elle préférerait que personne ne redescende de Masser avec les plans du Pylône."
+    "Elle veut empêcher le Domaine aldmeri, le pays des Hauts-Elfes, de savoir où en est la construction du vaisseau.",
+    "Elle cherche à éviter que le Synode ne garde toutes les découvertes pour lui.",
+    "Elle ne veut pas que quelqu’un redescende de la lune avec les plans du Pylône d’Aetherius, la machine qui peut changer l’histoire du monde, car on pourrait en construire un autre."
   ],
   "secrets": [
-    "Elle sait que la fuite à la cour profite à de faux inspecteurs venus de l’étranger. Au bastion, elle mène sa propre enquête et n’a prévenu personne.",
-    "Elle a déjà fait disparaître des gens en maquillant l’affaire en erreur administrative. Elle se souvient de tous leurs noms."
+    "Elle sait qu’un employé du palais vend des renseignements au Thalmor. Plus tard, au bastion, elle cherche aussi le saboteur de son côté, et n’a prévenu personne.",
+    "Elle a déjà fait disparaître des gens, en s’arrangeant pour que cela ressemble à une erreur de l’administration. Elle se souvient de tous leurs noms."
   ],
   "useInPlay": [
-    "Elle demande que le groupe glisse une fausse note dans le bureau de Caeso. Elle offre des faux papiers, des caches et une ancienne prison dans la falaise du lac. Elle rompt l’accord si son nom apparaît sur un papier.",
+    "Au scénario 8, elle demande au groupe de déposer une fausse note dans le bureau de Caeso, l’assistant de la légate, pour découvrir qui vend des renseignements. Elle offre des faux papiers, des caches et une ancienne prison dans la falaise du lac, où construire le vaisseau. Elle rompt l’accord si l’on écrit son nom quelque part.",
     "Ses solutions fonctionnent, mais il arrive qu’un innocent en paie le prix. Quand c’est le cas, faites venir un proche de cette personne devant le groupe."
   ],
   "hooks": [
-    "Elle peut débarrasser le groupe d’une filature, une seule fois, et elle ne se privera pas de le rappeler.",
-    "Au chantier, elle entre dans la cale sans signer le registre, ce qui en fait une suspecte toute trouvée."
+    "Une seule fois, elle peut débarrasser le groupe de gens qui le suivent, et elle ne se privera pas de le rappeler.",
+    "Au scénario 11, elle entre la nuit sur le chantier sans signer le registre. Les joueurs risquent de la prendre pour la saboteuse, alors qu’elle le cherche elle aussi."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
       "relation": "rivale",
-      "note": "Elles se sont brouillées après une expérience ratée, et Silene la trouve plus dangereuse que bien des espions."
+      "note": "Il y a des années, une expérience menée ensemble a mal tourné, et chacune en rend l’autre responsable. Silene la trouve plus dangereuse que bien des espions."
     },
     {
       "slug": "agent-vaelor",
       "relation": "traque",
-      "note": "Elle le cherche depuis des mois et pense qu’il la conduira à ceux qui le dirigent."
+      "note": "Elle cherche cet agent du Thalmor depuis des mois et pense qu’il la conduira à ses chefs."
     },
     {
       "slug": "mananaut-savant-irius-quill",
       "relation": "protège",
-      "note": "Elle l’aime bien et s’inquiète de le voir laisser ses notes traîner partout."
+      "note": "Elle aime bien ce savant et s’inquiète de le voir laisser ses notes traîner partout, où un espion pourrait les lire."
     },
     {
       "slug": "master-artificer-helvion-sarn",
       "relation": "le surveille",
-      "note": "Il travaille la nuit et répond de travers quand on l’interroge, alors elle le soupçonne sans en être sûre."
+      "note": "Il travaille seul la nuit et répond de travers quand on l’interroge. Elle se demande s’il n’est pas le saboteur, sans en être sûre."
     },
     {
       "slug": "archmage-vaelion-sul",
       "relation": "l’a suivi",
-      "note": "Elle l’a suivi pendant trois mois, jusqu’au jour où il l’a saluée dans la rue."
+      "note": "Elle a suivi cet archimage du Thalmor en secret pendant trois mois, jusqu’au jour où il l’a saluée dans la rue. Il savait depuis le début."
     }
   ],
   "tags": [

@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Haltevoie (archives)"
   },
-  "summary": "Pellan classe les documents des archives de Haltevoie depuis qu’il a dix-sept ans, et il en est fier. Un matin, il a trouvé neuf rayons marqués « réservé », alors que personne ne l’avait prévenu. Il a protesté, on lui a conseillé de rentrer chez lui, et il est rentré. Il n’est pas courageux et il le sait. Mais il a noté la date, les tampons et la liste des ouvrages, et il attend que quelqu’un veuille bien s’y intéresser.",
+  "summary": "Pellan classe les documents des archives de Haltevoie depuis qu’il a dix-sept ans, et il en est fier. Un matin, il a trouvé neuf rayons marqués « réservé », avec interdiction d’y toucher. C’est le Thalmor qui les avait fait mettre de côté pendant la nuit. Il a protesté, on lui a conseillé de rentrer chez lui, et il a obéi. Il n’est pas courageux et il le sait. Mais il a noté la date, les tampons et la liste des ouvrages, et il attend que quelqu’un veuille bien s’y intéresser.",
   "appearance": "C’est un Breton d’une trentaine d’années, long et un peu voûté, avec une sacoche de rouleaux qui lui bat la hanche. Il porte la tunique brune des archives, tachée d’encre aux poignets. Il a un nez pointu, des cheveux qui auraient besoin d’être coupés, et il tapote la table quand il est nerveux.",
   "voix": "Il se plaint beaucoup et avec une grande précision. « Neuf rayons ! Et pas dans l’ordre, en plus. Ils ont mélangé la mécanique avec l’astronomie. » Dès qu’il doit prononcer un nom, il baisse la voix et regarde derrière lui.",
   "personality": [
@@ -25,7 +25,7 @@
     "Il voudrait comprendre ce que l’on fait à ses archives."
   ],
   "secrets": [
-    "Il a vu un ordre scellé, avec trois plumes autour d’un œil, qui portait la date du lendemain.",
+    "Il a vu l’ordre de réserver ces rayons. Il portait un cachet avec trois plumes autour d’un œil, le même que celui du dossier des personnages.",
     "Il a la liste exacte des ouvrages réservés. Tous parlent de mécanique dwemer ou des lunes."
   ],
   "useInPlay": [
@@ -33,8 +33,8 @@
     "Il a surtout besoin qu’on l’écoute, et un test de Discours DD 10 suffit à le faire parler."
   ],
   "hooks": [
-    "Si on lui promet de le protéger, il donne au groupe la copie d’un ordre.",
-    "Il peut, une seule fois, mal classer un document qui parle des personnages. L’Attention baisse alors de 1."
+    "Si on lui promet de le protéger, il donne au groupe une copie de l’ordre qui réservait les neuf rayons.",
+    "Il peut, une seule fois, mal classer un document qui parle des personnages. L’Attention, le compteur qui mesure ce que le Thalmor sait du groupe, baisse alors de 1."
   ],
   "connections": [
     {
@@ -45,7 +45,7 @@
     {
       "slug": "agent-vaelor",
       "relation": "l’a vu passer",
-      "note": "Il l’a croisé dans les couloirs des archives et il a changé d’étage."
+      "note": "Il l’a croisé dans les couloirs des archives la nuit où l’on a réservé les rayons, et il s’est caché."
     }
   ],
   "scenarios": [

@@ -13,9 +13,7 @@ export default function Page() {
 
       <BookSection>
         <p>
-          Dans ce jeu, ce sont les joueurs qui lancent tous les dés pour toucher et pour esquiver. Le MJ raconte ce que font
-          les ennemis et ne lance que leurs dégâts. Tout le monde reste ainsi concerné, même quand ce n’est pas son tour. Un
-          combat dure en général de trois à cinq tours, et personne n’est obligé d’aller jusqu’au bout.
+          Dans ce jeu, ce sont les joueurs qui lancent tous les dés pour toucher et pour esquiver. Le MJ raconte ce que font les ennemis et ne lance que leurs dégâts. Tout le monde reste ainsi concerné, même quand ce n’est pas son tour. Chaque ennemi a deux chiffres importants. Sa Garde est le total qu’il vous faut pour le toucher, et son Attaque est le total qu’il vous faut pour éviter ses coups. Un combat dure en général de trois à cinq tours, et l’on peut toujours s’enfuir, négocier ou se rendre avant la fin.
         </p>
       </BookSection>
 
@@ -186,12 +184,10 @@ export default function Page() {
           vrai résultat, comme 1d8 dégâts ou un adversaire hors jeu pendant un tour, sinon ils ne recommenceront pas.
         </p>
         <p>
-          On peut aussi parler. Le joueur teste Discours contre 10 + la compétence de l’adversaire. La plupart des gens
-          préfèrent rentrer chez eux vivants, et ils écoutent mieux quand la moitié des leurs sont à terre.
+          On peut aussi parler pour arrêter le combat. Le joueur teste Discours contre 10 + la compétence de l’adversaire à qui il s’adresse, que le MJ lui indique. La plupart des gens préfèrent rentrer chez eux vivants, et ils écoutent mieux quand la moitié des leurs sont à terre.
         </p>
         <p>
-          Quand tout le groupe veut fuir, faites un test de groupe d’Athlétisme ou de Furtivité, au DD de l’Attaque ennemie la
-          plus haute. Les ennemis qui étaient au contact frappent une dernière fois ceux qui ont raté.
+          Quand tout le groupe veut fuir, faites un test de groupe d’Athlétisme ou de Furtivité. Le DD est l’Attaque la plus haute parmi les ennemis. Si au moins la moitié des joueurs réussissent, le groupe s’échappe. Dans tous les cas, ceux qui ont raté et qui avaient un ennemi au contact reçoivent un dernier coup en partant.
         </p>
         <p>
           Enfin, si un allié se bat aux côtés du groupe, confiez-le à un joueur, qui lancera les dés pour lui. Son bonus pour
@@ -283,7 +279,7 @@ export default function Page() {
 
         <BookHeading>Avant les premiers coups</BookHeading>
         <p>
-          « Dix septims par tête, annonce le MJ en prenant une grosse voix. Et cinq de plus pour le chat. »
+          « Dix septims par tête, annonce le MJ en prenant une grosse voix. Et cinq de plus pour le chat. » Le septim est la pièce d’or de l’Empire. Le chat, c’est Dro’zhan, puisque les Khajiits sont des hommes-félins, et la cheffe vient de l’insulter.
         </p>
         <p>« Je vais discuter avec elle, dit Nadia. Je lui demande si elle a un reçu. »</p>
         <p>

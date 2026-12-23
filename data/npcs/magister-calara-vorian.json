@@ -12,36 +12,36 @@
     "act": "III",
     "location": "Cité impériale, atelier du Synode"
   },
-  "summary": "Calara représente le Synode, la grande assemblée de mages de l’Empire, et elle étudie l’éthérium depuis quarante ans. Elle n’en avait jamais possédé plus d’un grain, jusqu’à ce que les personnages arrivent avec le leur dans un sac. Elle est autoritaire, elle ajoute des clauses à tous les accords et ses protocoles exaspèrent le chantier entier. Ils viennent d’une expérience où elle a perdu deux assistants. Elle n’en parle pas facilement, mais elle vérifie chaque jour que ses apprentis portent leurs gants.",
+  "summary": "Calara représente le Synode, la grande assemblée de mages reconnue par l’Empire. Elle étudie depuis quarante ans l’éthérium, un cristal bleu très rare qui contient une énergie énorme. Elle n’en avait jamais possédé plus d’un grain, jusqu’à ce que les personnages arrivent avec un morceau entier dans un sac. Elle est autoritaire, elle ajoute des conditions à tous les accords, et ses règles de sécurité exaspèrent tous ceux qui travaillent avec elle. Elle les a écrites après une expérience où elle a perdu deux assistants. Elle n’en parle pas facilement, mais elle vérifie chaque jour que ses apprentis portent leurs gants.",
   "appearance": "C’est une Bretonne d’une soixantaine d’années, maigre et très droite. Elle porte une robe de travail grise brodée de signes de protection, et un bonnet d’où s’échappent des cheveux blancs. Elle a le nez fin, les yeux clairs, et de petites cicatrices de brûlure sur les avant-bras. Elle se penche vers ce qui l’intéresse et oublie alors les gens autour d’elle.",
   "voix": "Elle est précise et impatiente, donne des ordres en pensant demander, et s’adoucit dès qu’on lui parle de son travail. « Non, reposez ça. Plus doucement. Voilà, merci. Vous voyez la petite lueur, là, sur le bord ? »",
   "personality": [
     "Curieuse",
     "Autoritaire",
-    "D’une froideur raisonnable"
+    "Froide en apparence"
   ],
   "goals": [
-    "Elle voudrait obtenir pour elle seule l’accès aux plans.",
-    "Elle cherche à prouver que le Synode est plus utile que le Collège des Murmures.",
-    "Elle veut conserver la Clé du Treillis pour l’étudier, car on ne saurait pas la refaire."
+    "Elle voudrait être la seule à étudier les plans du vaisseau dwemer trouvés par le groupe.",
+    "Elle cherche à prouver que le Synode est plus utile que le Collège des Murmures, l’autre assemblée de mages.",
+    "Elle veut conserver la Clé du Treillis, la machine ancienne de la lune, pour l’étudier, car personne ne saurait en reconstruire une."
   ],
   "secrets": [
-    "Son laboratoire et sa liste de traducteurs étaient prêts avant l’arrivée des personnages, parce qu’elle avait été prévenue de leur découverte.",
-    "Elle connaît la fin d’une note mananaute qui parle du prix du Pylône. Elle a honte de l’avoir gardée pour elle et ne la révélera qu’au moment où le choix deviendra inévitable."
+    "Son laboratoire et ses traducteurs étaient prêts avant l’arrivée des personnages, parce qu’un informateur l’avait prévenue de leur découverte.",
+    "Elle possède la suite d’une note des Mananautes, les anciens explorateurs des lunes, qui dit ce que coûte l’utilisation du Pylône d’Aetherius (c’est l’autre nom de la Clé du Treillis). Elle a honte de l’avoir cachée et ne la révélera qu’au scénario 15, au moment où il faudra choisir."
   ],
   "useInPlay": [
-    "Elle demande une démonstration de l’éthérium, puis le respect de son protocole. Elle offre des artificiers et une tour sur le lac Rumare. Elle rompt l’accord si un membre du Collège des Murmures entre dans son atelier.",
-    "À bord du vaisseau, elle peut remplacer Irius s’il est mort. Elle lit alors ses notes à voix haute, et il lui arrive de s’interrompre."
+    "Au scénario 8, elle demande à faire un essai sur le fragment d’éthérium du groupe, puis à ce qu’on respecte ses règles de sécurité. Elle offre des artificiers et une tour sur le lac Rumare pour construire le vaisseau. Elle rompt l’accord si un membre du Collège des Murmures entre dans son atelier.",
+    "À bord du vaisseau, elle peut remplacer le savant Irius Quill s’il est mort. Elle lit alors ses notes à voix haute, et il lui arrive de s’arrêter parce qu’il lui manque."
   ],
   "hooks": [
-    "La démonstration peut mal tourner et réveiller tout un quartier, qui voudra savoir ce qu’on fabrique dans cet atelier.",
-    "Si on lui donne raison devant Silene, elle offre un cadeau au groupe et attend ensuite très longtemps qu’on l’en remercie."
+    "L’essai sur l’éthérium peut mal tourner et réveiller tout un quartier, qui voudra savoir ce qu’on fabrique dans cet atelier.",
+    "Si le groupe lui donne raison devant sa rivale Silene Noct, elle lui offre un cadeau et attend ensuite très longtemps qu’on l’en remercie."
   ],
   "connections": [
     {
       "slug": "whisper-agent-silene-noct",
       "relation": "rivale",
-      "note": "Leur dispute remonte à une expérience ratée dont chacune rend l’autre responsable."
+      "note": "Il y a des années, une expérience menée ensemble a mal tourné. Chacune en rend l’autre responsable."
     },
     {
       "slug": "mananaut-savant-irius-quill",
@@ -56,7 +56,7 @@
     {
       "slug": "archmage-vaelion-sul",
       "relation": "adversaire",
-      "note": "Elle a lu tous ses traités quand elle était étudiante et elle l’a longtemps admiré."
+      "note": "Quand elle était étudiante, elle a lu tous les livres de cet archimage du Thalmor et elle l’admirait. Aujourd’hui, il est l’ennemi."
     }
   ],
   "tags": [

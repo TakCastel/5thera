@@ -12,7 +12,7 @@
     "act": "II",
     "location": "Grande ville (Haltevoie ou Sentinelle)"
   },
-  "summary": "Vaelor retrouve ce que le Thalmor a perdu, qu’il s’agisse d’un objet ou d’une personne. Il a commencé comme commis aux écritures, à Alinor, et il en a gardé l’habitude de tout noter dans un carnet. Quand le dossier d’Ammar a disparu, c’est à lui qu’on a demandé de réparer l’erreur d’une autre, et il compte bien s’en servir pour obtenir un meilleur poste. Il ne prend pas plaisir à faire peur. Il préfère suivre les gens pendant des jours plutôt que de les arrêter trop tôt, au risque de manquer ceux qu’ils allaient voir.",
+  "summary": "Vaelor travaille pour le Thalmor, les Hauts-Elfes qui gouvernent le Domaine aldmeri. Il retrouve ce qu’ils ont perdu, qu’il s’agisse d’un objet ou d’une personne. Il a commencé comme commis aux écritures, à Alinor, et il en a gardé l’habitude de tout noter dans un carnet. Au scénario 1, la justicière Larethil devait récupérer un dossier volé par un certain Ammar al-Rihad, et elle n’a pas réussi à étouffer l’affaire. C’est lui qu’on a chargé de retrouver ces papiers et ceux qui les ont lus. S’il réussit, il aura un meilleur poste. Il ne prend pas plaisir à faire peur. Il préfère suivre les gens pendant des jours plutôt que de les arrêter trop tôt, car cela lui permet de découvrir à qui ils parlent.",
   "appearance": "C’est un Haut-Elfe mince, plus jeune que ses collègues, qu’on prendrait facilement pour le fils d’un bon marchand. Il porte un long manteau brun bien coupé, des bottes de marche et des gants propres. Il a le visage étroit, les cheveux blonds attachés sur la nuque, et il se tient toujours un peu en retrait, près d’une porte.",
   "voix": "Il parle bas et poliment, avec des phrases complètes, comme un employé derrière son guichet. « Excusez-moi, je crois que nous nous sommes déjà croisés. C’était sur la route, non ? » Il termine parfois la phrase des autres, et il se trompe rarement.",
   "personality": [
@@ -21,22 +21,22 @@
     "Sûr de lui au point de mettre mal à l’aise"
   ],
   "goals": [
-    "Il veut retrouver le dossier scellé et le rapporter complet, avec ses trois feuillets.",
+    "Il veut reprendre aux personnages le dossier volé au Thalmor et le rapporter complet, avec ses trois feuillets.",
     "Il dresse la liste de tous ceux qui ont parlé aux personnages, pour savoir jusqu’où l’information a pu aller.",
-    "Il doit faire partir l’expédition à la date prévue sans que la ville s’en aperçoive."
+    "Il doit faire partir à la date prévue l’expédition qui va piller l’Airain creux, une ruine dwemer, sans que la ville s’en aperçoive."
   ],
   "secrets": [
-    "Il garde dans sa sacoche une liste de noms liés au chantier d’Alinor et à l’Airain creux.",
+    "Il garde dans sa sacoche la liste des gens qui travaillent pour le chantier secret du Thalmor à Alinor et pour l’expédition vers la ruine de l’Airain creux.",
     "À Sentinelle, il vit sous l’identité d’un acheteur d’antiquités. Si quelqu’un le dénonçait en public, il devrait s’enfuir le jour même.",
     "C’est lui qui paie Lysa Venn pour qu’elle décrive les voyageurs."
   ],
   "useInPlay": [
     "Montrez-le d’abord de loin, au bout d’une rue, ou en train de remercier quelqu’un que les personnages venaient justement interroger.",
-    "À 3 points d’Attention, il a leur description. À 6, il vient les chercher avec Syllandil.",
+    "L’Attention est le compteur qui mesure ce que le Thalmor sait du groupe. À 3, Vaelor a leur description. À 6, il les fait arrêter, et l’inquisiteur Syllandil les interroge.",
     "Quand un personnage essaie de le tromper ou de lui échapper, le DD de Discours ou de Furtivité est de 14."
   ],
   "hooks": [
-    "Sa signature figure au bas d’un bail d’entrepôt ou d’un ordre de réserver des rayons, et les personnages peuvent tomber dessus par hasard.",
+    "Sa signature figure au bas d’un bail d’entrepôt ou d’un ordre de réserver des rayons, et les personnages peuvent tomber dessus par hasard. Ils sauront ainsi que le Thalmor a un agent en ville.",
     "S’il est touché en combat, il s’en va. Il reviendra plus tard avec un otage, un mandat, ou une information que le groupe aurait préféré garder pour lui."
   ],
   "connections": [
@@ -48,22 +48,22 @@
     {
       "slug": "justiciar-larethil",
       "relation": "même réseau",
-      "note": "Elle a laissé échapper le dossier et c’est à lui de le retrouver, ce qu’il ne manque pas de lui rappeler."
+      "note": "Elle a attaqué le fort où se trouvait le dossier, sans régler l’affaire. C’est maintenant à lui de la terminer, et il le lui rappelle volontiers."
     },
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "fait pression sur elle",
-      "note": "Il est venu la voir trois fois, toujours poliment, et il reste chaque fois un peu moins longtemps."
+      "note": "Il est venu l’interroger trois fois aux archives, toujours poliment, et il lui a pris les livres dont le Thalmor avait besoin."
     },
     {
       "slug": "factor-salim-jarin",
       "relation": "le surveille",
-      "note": "Il fait compter les caisses qui passent par son quai."
+      "note": "Il fait surveiller son quai, par où passent en cachette les caisses du Thalmor."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "le recrute",
-      "note": "Il le paie en jetons et ne lui dit jamais au nom de qui."
+      "note": "Il lui transmet les consignes et l’argent pour l’expédition, et il évite de répondre quand Cassian demande qui a signé l’ordre."
     },
     {
       "slug": "archmage-vaelion-sul",
@@ -88,7 +88,7 @@
     {
       "slug": "vault-warden-hestor-valens",
       "relation": "l’a trompé",
-      "note": "Il s’est fait passer pour un inspecteur devant lui, avec un faux sceau."
+      "note": "Hestor garde un dépôt impérial. Vaelor s’est fait passer devant lui pour un inspecteur, avec un faux sceau."
     }
   ],
   "stats": {

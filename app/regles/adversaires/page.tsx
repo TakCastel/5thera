@@ -91,10 +91,7 @@ export default function Page() {
         </p>
         <BookHeading>Vétéran, soldat du Thalmor, archer</BookHeading>
         <p>
-          Lui a déjà connu la guerre. Il garde son calme, il cherche qui porte le dossier, la tablette ou le blessé, et il
-          concentre ses coups sur cette personne. Les soldats du Thalmor travaillent par deux. Le premier occupe la cible
-          pendant que le second la contourne, et vous pouvez le décrire à voix haute pour que les joueurs aient une chance de
-          réagir. Si leur chef ordonne le repli, ils se retirent en bon ordre et reviendront plus nombreux.
+          Lui a déjà connu la guerre. Il garde son calme. Il repère le personnage qui compte le plus dans la scène, par exemple celui qui porte l’objet que tout le monde cherche ou celui qui soutient un blessé, et il concentre ses coups sur lui. Les soldats du Thalmor, le parti qui dirige les Hauts-Elfes, travaillent par deux. Le premier occupe la cible pendant que le second la contourne, et vous pouvez le décrire à voix haute pour que les joueurs aient une chance de réagir. Si leur chef ordonne le repli, ils se retirent en bon ordre et reviendront plus nombreux.
         </p>
         <BookHeading>Mage de bataille</BookHeading>
         <p>
@@ -105,12 +102,7 @@ export default function Page() {
         </p>
         <BookHeading>Officier</BookHeading>
         <p>
-          Un officier est venu chercher quelque chose, et il s’en ira dès qu’il l’aura obtenu. Tant qu’il est debout, ses gardes
-          ne s’enfuient pas. Pour le reste, tout dépend de la personne.{' '}
-          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> essaie toujours de négocier avant de dégainer, et il se
-          retire quand il a perdu la moitié de sa Santé, car il a une compagnie à faire vivre.{' '}
-          <Pnj slug="justiciar-larethil">Larethil</Pnj>, au contraire, sacrifiera tous ses hommes si la mission l’exige, sans
-          élever la voix.
+          Un officier est venu chercher quelque chose, et il s’en ira dès qu’il l’aura obtenu. Tant qu’il est debout, ses gardes ne s’enfuient pas. Pour le reste, tout dépend de la personne. <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>, le capitaine mercenaire du scénario 7, essaie toujours de négocier avant de dégainer. Il se retire quand il a perdu la moitié de sa Santé, car il doit rester en vie pour payer ses hommes. <Pnj slug="justiciar-larethil">Larethil</Pnj>, la justicière du Thalmor qui poursuit le groupe dès le scénario 1, sacrifie au contraire tous ses soldats si la mission l’exige, sans élever la voix.
         </p>
       </BookSection>
 
@@ -118,16 +110,11 @@ export default function Page() {
       <BookSection>
         <BookHeading>Araignée ou sphère</BookHeading>
         <p>
-          Ces machines font la même ronde depuis des milliers d’années. Elles réagissent au bruit, à la chaleur et aux dalles
-          que l’on déplace. Un groupe patient peut les regarder passer une fois, repérer le trajet et se faufiler derrière
-          elles. Une fois lancées, elles ne se rendent pas, mais elles ne poursuivent personne en dehors de leur salle. Il
-          suffit donc parfois de franchir la porte.
+          Les Dwemers, un peuple d’ingénieurs disparu, ont laissé dans leurs ruines des gardiens mécaniques qui font la même ronde depuis des milliers d’années. Ces machines réagissent au bruit, à la chaleur et aux dalles que l’on déplace. Un groupe patient peut les regarder passer une fois, repérer le trajet et se faufiler derrière elles. Une fois lancées, elles ne se rendent pas, mais elles ne poursuivent personne en dehors de leur salle. Il suffit donc parfois de franchir la porte.
         </p>
         <BookHeading>Centurion</BookHeading>
         <p>
-          Prenez le temps de l’annoncer. On entend d’abord la vapeur, puis on voit les plaques se déplier dans l’ombre, et il
-          lui faut plusieurs secondes pour lever le bras. Il frappe le personnage le plus proche ou celui qui fait le plus de
-          bruit. Un groupe qui reste au milieu de la salle peut tout à fait perdre, et il faut que les joueurs le sentent.
+          C’est un géant de métal animé par la vapeur, le plus dangereux des gardiens dwemers. Prenez le temps de l’annoncer. On entend d’abord la vapeur, puis on voit les plaques se déplier dans l’ombre, et il lui faut plusieurs secondes pour lever le bras. Il frappe le personnage le plus proche ou celui qui fait le plus de bruit. Un groupe qui reste au milieu de la salle à échanger des coups peut tout à fait perdre, et il faut que les joueurs le comprennent avant de commencer.
         </p>
         <p>
           Donnez-leur aussi de quoi s’en sortir. Placez toujours un conduit accessible, que l’on trouve avec Perception DD 12 et
@@ -140,35 +127,25 @@ export default function Page() {
       <BookSection>
         <BookHeading>Mort gardien</BookHeading>
         <p>
-          Il a promis de son vivant de garder une salle ou une porte, et la mort ne l’a pas délié de sa promesse. On peut
-          parfois se faire reconnaître de lui en prononçant un nom, en donnant un ordre dans la bonne langue ou en déposant une
-          offrande. Un personnage qui possède le Savoir approprié peut ainsi faire passer tout le groupe sans combattre, avec
-          un test DD 13.
+          C’est un mort qui avait promis, de son vivant, de garder une salle ou une porte, et qui continue. On peut parfois se faire reconnaître de lui en prononçant un nom, en donnant un ordre dans la bonne langue ou en déposant une offrande. Un personnage qui possède le Savoir approprié peut ainsi faire passer tout le groupe sans combattre, avec un test DD 13.
         </p>
         <BookHeading>Nuée de diablotins</BookHeading>
         <p>
-          Il s’agit d’une dizaine de petites bêtes, que l’on compte comme un seul adversaire. Elles font peu de mal, mais elles
-          s’attaquent d’abord à ce qui protège le groupe, comme la coque d’un navire, un cercle magique ou la concentration d’un
-          mage. Prévenez les joueurs de ce qu’elles sont en train de ronger. S’ils s’occupent d’autre chose, la protection
-          finira par céder.
+          Les diablotins sont de petits démons ailés. Une nuée en compte une dizaine, que l’on traite comme un seul adversaire. Ils font peu de mal, mais ils s’attaquent d’abord à ce qui protège le groupe, comme la coque d’un navire, un cercle magique ou la concentration d’un mage. Prévenez les joueurs de ce que la nuée est en train de ronger. S’ils ne s’en occupent pas, la protection finira par céder.
         </p>
         <BookHeading>Drémora kynreeve</BookHeading>
         <p>
-          Le kynreeve est un officier d’Oblivion. Il est fier de son rang et il se présente avant de combattre. Si quelqu’un le
-          provoque en duel, il accepte volontiers, et il respectera à la lettre toute parole donnée, ce que des joueurs malins
-          sauront exploiter. Il méprise ceux qui lui tirent dessus de loin et les garde pour la fin.
+          Les Drémoras sont des guerriers d’Oblivion, le monde des Daedra, et le kynreeve est l’un de leurs officiers. Il est fier de son rang et il se présente avant de combattre. Si quelqu’un le provoque en duel, il accepte, et il ne s’occupe plus des autres tant que ce duel dure. Il respecte aussi à la lettre toute parole donnée, et des joueurs malins peuvent donc lui faire promettre quelque chose d’utile. Il méprise ceux qui lui tirent dessus de loin et les garde pour la fin.
         </p>
       </BookSection>
 
       <Adversaires titre="L’archimage" liste={VAELION} />
       <BookSection>
         <p>
-          <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> n’apparaît en personne qu’au scénario{' '}
-          <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">Le Pylône d’Aetherius</Link>. Il est convaincu d’avoir
-          raison et il explique volontiers ce qu’il fait à ceux qui veulent l’écouter, même au milieu du combat. Les
-          provocations ne l’atteignent pas. Il frappe en priorité ceux qui travaillent sur le Pylône et se sert des rayons de la
-          salle comme couvert. Si deux personnages sont occupés par le Pylône, donnez au groupe un ou deux alliés pour tenir la
-          ligne.
+          <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> est le grand adversaire de la campagne. Il n’apparaît en personne qu’au scénario 14, <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">Le Pylône d’Aetherius</Link>, quand les personnages essaient de mettre en marche la machine qui peut arrêter son colosse. Il est convaincu d’avoir raison et il explique volontiers ce qu’il fait à ceux qui veulent l’écouter. Les provocations ne l’atteignent pas.
+        </p>
+        <p>
+          Il frappe en priorité ceux qui travaillent sur le Pylône. De dangereux rayons de lumière traversent la salle, et il se place derrière eux pour qu’on ait du mal à l’approcher. Si deux personnages sont occupés par la machine, il n’en reste que deux pour se battre. Donnez alors au groupe un ou deux alliés pour les aider.
         </p>
       </BookSection>
 
@@ -245,9 +222,7 @@ export default function Page() {
           difficile.
         </p>
         <p>
-          Enfin, certaines rencontres sont faites pour être fuies, comme Larethil et son escouade dans l’acte I. Les joueurs
-          doivent le comprendre avant le premier coup, et ils doivent voir au moins une sortie. Dites-le franchement s’il le
-          faut. Un groupe qui meurt parce qu’il n’avait pas compris la situation vous en voudra, et il aura raison.
+          Enfin, certaines rencontres sont faites pour être fuies, comme Larethil et son escouade au premier scénario. Les joueurs doivent le comprendre avant le premier coup, et ils doivent voir au moins une sortie. Dites-le franchement s’il le faut. Un groupe qui meurt parce qu’il n’avait pas compris la situation vous en voudra, et il aura raison.
         </p>
       </BookSection>
 
