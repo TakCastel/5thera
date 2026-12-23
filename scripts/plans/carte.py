@@ -298,6 +298,10 @@ class Carte:
         # le halo est un texte séparé, pour que tous les lecteurs de SVG l'affichent dessous
         self._add(f'{base} fill="{SOL}" stroke="{SOL}" stroke-width="5" stroke-linejoin="round" aria-hidden="true"{st}{rot}>{sp}</text>{base} fill="{couleur}"{st}{rot}>{sp}</text>', mj)
 
+    def nom(self, x, y, t, taille=21, mj=False):
+        """Nom d'un lieu écrit en gros sur le plan (\\n pour deux lignes). (x, y) : centre de la première ligne."""
+        self.texte(x, y, t, taille, gras=True, mj=mj)
+
     def numero(self, x, y, n, mj=False):
         """Pastille numérotée, à relier à la légende."""
         self._add(f'<circle cx="{x * C:.1f}" cy="{y * C:.1f}" r="15" fill="{SOL}" stroke="{ENCRE}" stroke-width="2.4"/><text x="{x * C:.1f}" y="{y * C + 6.5:.1f}" font-family="{SERIF}" font-size="19" font-weight="bold" fill="{ENCRE}" text-anchor="middle">{escape(str(n))}</text>', mj)
@@ -311,7 +315,7 @@ class Carte:
     # ---------- rendu ----------
     def _hachures(self, sol):
         """Hachures croisées autour des murs, à la manière des vieux donjons dessinés à la plume."""
-        zone = sol.buffer(.95).difference(sol)
+        zone = sol.buffer(.5).difference(sol)
         x0, y0, x1, y1 = zone.bounds
         out, pts, grille = [], [], {}
         for _ in range(int((x1 - x0) * (y1 - y0) * 40)):
@@ -329,9 +333,19 @@ class Carte:
                 cx, cy = x - dy * k, y + dx * k
                 q = .22 * self.r.uniform(.8, 1.2)
                 out.append(f'M{self._p(cx - dx * q, cy - dy * q)}L{self._p(cx + dx * q, cy + dy * q)}')
-        return f'<path d="{"".join(out)}" stroke="{ENCRE}" stroke-width="1.35" stroke-linecap="round" fill="none"/>'
+        return f'<path d="{"".join(out)}" stroke="#8d7a5c" stroke-width="1.2" stroke-linecap="round" fill="none"/>'
 
-    def svg(self, joueurs=False):
+    def vue(self, x0, y0, x1, y1, joueurs=False):
+        """Un morceau du plan, pour l'écran d'un téléphone. 9 à 13 cases de large pour rester lisible."""
+        s = self.svg(joueurs, cadre=False)
+        s = s[s.index('<g transform="translate('):]
+        s = s[s.index('>') + 1:]
+        s = s[:s.index('<!--fin-->')]
+        w, h = (x1 - x0) * C, (y1 - y0) * C
+        fond = f'<rect x="{x0 * C:.0f}" y="{y0 * C:.0f}" width="{w:.0f}" height="{h:.0f}" fill="{PAPIER}"/>'
+        return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0 * C:.0f} {y0 * C:.0f} {w:.0f} {h:.0f}" role="img"><title>{escape(self.titre)}</title>{fond}{s}</svg>'
+
+    def svg(self, joueurs=False, cadre=True):
         marge, haut = 1.3, 2.1
         w, h = (self.W + 2 * marge) * C, (self.H + haut + marge + .5) * C
         graine = self.r.getstate()
@@ -346,8 +360,8 @@ class Carte:
         sols = self.sols + ([] if joueurs else self.sols_mj)
         sol = unary_union(sols) if sols else Polygon()
         if self.ext:
-            cadre = box(0, 0, self.W, self.H)
-            o.append(f'<clipPath id="c"><path d="{self._path(cadre)}"/></clipPath><g clip-path="url(#c)"><path d="{self._path(cadre)}" fill="{SOL}"/>')
+            bord = box(0, 0, self.W, self.H)
+            o.append(f'<clipPath id="c"><path d="{self._path(bord)}"/></clipPath><g clip-path="url(#c)"><path d="{self._path(bord)}" fill="{SOL}"/>')
         if self.eaux:
             e = unary_union(self.eaux)
             o.append(f'<path d="{self._path(e)}" fill="{EAU}" stroke="{ENCRE}" stroke-width="2.6"/>')
@@ -361,8 +375,8 @@ class Carte:
         for liste in (self.dessous, self.dessus):
             o += [s for mj, s in liste if not (mj and joueurs)]
         if self.ext:
-            o.append(f'</g><path d="{self._path(cadre)}" fill="none" stroke="{ENCRE}" stroke-width="2.5"/>')
-        o.append('</g>')
+            o.append(f'</g><path d="{self._path(bord)}" fill="none" stroke="{ENCRE}" stroke-width="2.5"/>')
+        o.append('</g>' if cadre else '<!--fin-->')
         bx, by = marge * C, h - C * .95
         if self.echelle:
             o.append(f'<path d="M{bx:.0f},{by - 6:.0f}v6h{C}v-6" fill="none" stroke="{ENCRE}" stroke-width="2"/><text x="{bx + C + 10:.0f}" y="{by:.0f}" font-family="{SERIF}" font-size="16" fill="{ENCRE}">{escape(self.echelle)}</text>')
@@ -371,3 +385,43 @@ class Carte:
         o.append('</svg>')
         self.r.setstate(graine)
         return ''.join(o)
+
+
+def schema(noeuds, liens, colonnes=3, pas=(150, 118)):
+    """Schéma « comment on circule ». noeuds : {cle: (colonne, ligne, 'Nom', mj)} ; colonnes et lignes peuvent valoir 0.5.
+    liens : [(cle, cle, 'par où on passe', mj)]. Lisible sur 390 px : 3 colonnes au maximum."""
+    LX, LY = pas
+    BW, BH = 124, 52
+    def rendu(joueurs):
+        N = {k: v for k, v in noeuds.items() if not (joueurs and len(v) > 3 and v[3])}
+        h = max(v[1] for v in N.values()) * LY + BH + 24
+        w = colonnes * LX
+        P = lambda k: (N[k][0] * LX + LX / 2, N[k][1] * LY + BH / 2 + 12)
+        o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h:.0f}" role="img"><title>Comment on circule</title><rect width="100%" height="100%" fill="{PAPIER}"/>']
+        fin = []
+        for l in liens:
+            a, b, t = l[:3]
+            mj = len(l) > 3 and l[3]
+            if a not in N or b not in N or (mj and joueurs):
+                continue
+            (x1, y1), (x2, y2) = P(a), P(b)
+            coul = ROUGE if mj else ENCRE
+            o.append(f'<path d="M{x1:.0f},{y1:.0f}L{x2:.0f},{y2:.0f}" stroke="{coul}" stroke-width="3"{' stroke-dasharray="7 6"' if mj else ''}/>')
+            if t:
+                mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+                L = t.split('\n')
+                for i, x in enumerate(L):
+                    y = my + (i - (len(L) - 1) / 2) * 15 + 5
+                    c = f'<text x="{mx:.0f}" y="{y:.0f}" font-family="{SERIF}" font-size="14" font-style="italic" text-anchor="middle"'
+                    fin.append(f'{c} fill="{PAPIER}" stroke="{PAPIER}" stroke-width="7" stroke-linejoin="round">{escape(x)}</text>{c} fill="{coul}">{escape(x)}</text>')
+        o += fin
+        for k, v in N.items():
+            x, y = P(k)
+            coul = ROUGE if len(v) > 3 and v[3] else ENCRE
+            o.append(f'<rect x="{x - BW / 2:.0f}" y="{y - BH / 2:.0f}" width="{BW}" height="{BH}" rx="6" fill="{SOL}" stroke="{coul}" stroke-width="2.4"/>')
+            L = v[2].split('\n')
+            for i, t in enumerate(L):
+                o.append(f'<text x="{x:.0f}" y="{y + (i - (len(L) - 1) / 2) * 18 + 5.5:.0f}" font-family="{SERIF}" font-size="16" font-weight="bold" fill="{coul}" text-anchor="middle">{escape(t)}</text>')
+        o.append('</svg>')
+        return ''.join(o)
+    return rendu

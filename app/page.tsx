@@ -29,19 +29,26 @@ export default function Page() {
 
       <ALire>
         <p>
-          Vous êtes en prison depuis des semaines, peut-être des mois. Au début, vous comptiez les jours en faisant des marques sur le mur. Puis vous avez été malade, vous en avez manqué quelques-uns, et vous avez laissé tomber. La paille est humide. On vous apporte une soupe le matin et du pain le soir, quand le gardien y pense. Vous connaissez la toux de votre voisin de cellule, mais vous ne lui avez jamais demandé son nom.
+          Au début, vous comptiez les jours en faisant des marques sur le mur. Puis vous avez été malade, vous en avez raté
+          quelques-uns, et vous avez laissé tomber. On vous donne une soupe le matin et du pain le soir, quand le gardien y
+          pense. Votre voisin de cellule tousse. Vous ne lui avez jamais demandé son nom.
         </p>
         <p>
-          Cette nuit, un orage est tombé sur les montagnes et vous n’arrivez pas à dormir. C’est pour cela que vous entendez des pas au-dessus de votre tête. Il y en a beaucoup, et ce ne sont pas ceux des gardes, que vous connaissez par cœur. Des inconnus viennent d’entrer dans le fort. Vous vous redressez dans le noir. De l’autre côté du mur, votre voisin ne tousse plus. Il écoute, lui aussi.
+          Il pleut depuis ce soir et l’eau coule dans les murs. Vous n’arrivez pas à dormir. Au-dessus de vous, des gens
+          marchent. À force, vous connaissez le pas de tous les gardes, et ce ne sont pas eux. Vous vous redressez dans le
+          noir. Votre voisin ne tousse plus. Il écoute, lui aussi.
         </p>
       </ALire>
 
       <BookSection title="L’essentiel">
         <p>
-          « Au-delà de Nirn » est une campagne de jeu de rôle, c’est-à-dire une longue histoire qui se joue à plusieurs, sur une quinzaine de soirées. Elle se passe dans le monde des jeux vidéo The Elder Scrolls, dont le plus connu est Skyrim. Ce monde s’appelle Nirn, et le continent où l’on commence s’appelle Tamriel. Vous n’avez pas besoin de connaître les jeux.
+          « Au-delà de Nirn » est une campagne de jeu de rôle dans le monde des jeux vidéo The Elder Scrolls, celui de Skyrim.
+          Elle se joue à plusieurs, sur une quinzaine de soirées. Pas besoin de connaître les jeux.
         </p>
         <p>
-          Vos personnages sont des prisonniers qui s’évadent pendant l’attaque de leur prison. En fuyant, ils se retrouvent mêlés à un secret qui oppose deux grandes puissances, et ce secret les mènera très loin, jusqu’à quitter leur monde.
+          Vos personnages s’évadent de prison une nuit où le fort est attaqué. Ils ont vu ce qu’ils n’auraient pas dû voir. Leur
+          fuite les mènera dans des villages perdus, des ruines pleines de machines, un palais, une guerre, et pour finir sur la
+          lune.
         </p>
       </BookSection>
 

@@ -5,59 +5,99 @@
       {
         "n": "1",
         "nom": "Les cachots",
-        "texte": "Six cellules de part et d’autre d’un couloir. L’escalier monte au bord de la cour, d’où un autre mène au premier étage.",
+        "texte": "La partie commence ici. Six cellules le long d’un couloir, et un escalier qui monte vers la cour.",
         "mj": false
       },
       {
         "n": "2",
         "nom": "La salle des casiers",
-        "texte": "Les affaires confisquées et le dossier. La sergente Dalia en garde la porte, Elyndor fouille au fond.",
+        "texte": "Les affaires confisquées, le dossier secret et l’espion Elyndor. La sergente Dalia garde la porte.",
         "mj": false
       },
       {
         "n": "3",
         "nom": "L’infirmerie",
-        "texte": "En feu. Quintus est coincé sous une poutre, la clé de la poterne autour du cou.",
+        "texte": "Elle brûle. Le jeune Quintus est coincé sous une poutre.",
         "mj": false
       },
       {
         "n": "4",
         "nom": "Le bureau du capitaine",
-        "texte": "Dans la tour sud, au bout du couloir. Elle s’effondre au quatrième cran de l’horloge.",
+        "texte": "Varo y brûle ses papiers. La tour s’effondre au quatrième cran.",
         "mj": false
       },
       {
         "n": "5",
         "nom": "La cour",
-        "texte": "Larethil, son escorte et Ammar. Tous les chemins y passent.",
+        "texte": "On y passe forcément pour sortir. Larethil y tient Ammar prisonnier.",
         "mj": false
       },
       {
         "n": "6",
         "nom": "Les écuries",
-        "texte": "Elles brûlent. On peut lâcher les chevaux dans la cour.",
+        "texte": "Elles brûlent. On peut lâcher les chevaux au milieu des elfes.",
         "mj": false
       },
       {
         "n": "7",
         "nom": "L’escalier des remparts",
-        "texte": "Sortie rapide, à découvert. L’avance sur les poursuivants, qu’on appelle la Distance, commence à 2.",
+        "texte": "La sortie rapide, sous les flèches.",
         "mj": false
       },
       {
         "n": "8",
         "nom": "La poterne",
-        "texte": "Petite porte de derrière, fermée par une grille. La Distance commence à 3.",
+        "texte": "La sortie discrète. Il faut une clé et un peu de temps.",
         "mj": false
       },
       {
         "n": "9",
         "nom": "La porte nord",
-        "texte": "Elyndor est le seul à la connaître. La Distance commence à 3, sans test.",
+        "texte": "Elyndor est le seul à la connaître.",
         "mj": true
       }
     ],
-    "signes": "T : soldat du Thalmor. L : Larethil. E : Elyndor. Pointillé rouge : passage par les gaines d’entretien."
+    "signes": "Les pastilles rouges sont les ennemis. T : soldat du Thalmor. L : Larethil. E : Elyndor.",
+    "schema": "Les personnages partent des cachots, tout en bas du fort. Quel que soit leur chemin, ils finissent par traverser la cour.",
+    "vues": [
+      {
+        "titre": "Au sous-sol",
+        "phrase": "Les personnages se réveillent dans ces cellules.",
+        "nums": [
+          "1"
+        ],
+        "mj": false
+      },
+      {
+        "titre": "Au premier étage",
+        "phrase": "On y monte depuis la cour. Chaque porte cache une scène.",
+        "nums": [
+          "2",
+          "3"
+        ],
+        "mj": false
+      },
+      {
+        "titre": "Au bout du couloir",
+        "phrase": "La tour sud est la suite du même couloir.",
+        "nums": [
+          "4"
+        ],
+        "mj": false
+      },
+      {
+        "titre": "Au rez-de-chaussée",
+        "phrase": "Les deux escaliers sont en haut à gauche. Les sorties sont marquées par des flèches.",
+        "nums": [
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "mj": false
+      }
+    ]
   },
   "act-i/the-pursuit": {
     "titre": "Du col à Puits-Maigre",

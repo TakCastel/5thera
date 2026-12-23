@@ -193,6 +193,23 @@
   .replique footer { @apply mt-2 text-base not-italic text-ui-muted; }
 
   .en-jeu { @apply my-12; }
+  .choix { @apply my-8; }
+  .choix-titre { @apply mb-3 text-base text-ui-gold; }
+  .choix ul { @apply m-0 list-none p-0; }
+  .choix li { @apply m-0 border-t border-ui-gold/20 py-4 pl-0; }
+  .choix li::before { content: none; }
+  .choix li::marker { content: ''; }
+  .choix li > p { @apply mb-1; }
+  .choix-quoi { @apply text-lg font-bold; }
+  .choix-jet { @apply flex flex-wrap gap-2 py-0.5; }
+  .choix-jet span { @apply rounded border border-ui-gold/40 px-2 text-sm leading-6 text-[rgb(var(--ui-gold-bright))]; }
+  .autrement { @apply my-6 rounded border border-ui-gold/20 px-4; }
+  .autrement summary { @apply cursor-pointer py-3 text-ui-gold; }
+  .autrement > div { @apply pb-3; }
+  .autrement p { @apply mb-3; }
+  .plan-vue { @apply mt-10; }
+  .plan-vue h3 { @apply mb-1 text-xl font-bold; font-family: 'Cinzel', serif; }
+  .plan-vue img { @apply mt-3 block h-auto w-full rounded; }
   .bilan { @apply my-10 border-y border-ui-gold/25 py-6; }
   .bilan-titre { @apply mb-3 text-lg font-bold; font-family: 'Cinzel', serif; }
   .bilan-ligne { @apply grid gap-1 border-t border-ui-gold/15 py-4 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] sm:gap-6; }

@@ -23,10 +23,26 @@ for f in sorted(glob.glob(os.path.join(ICI, 'plan_*.py'))):
     for joueurs in (False, True):
         with open(os.path.join(SORTIE, f'{m.ID}{"-joueurs" if joueurs else ""}.svg'), 'w') as s:
             s.write(m.c.svg(joueurs))
+    vues = []
+    if hasattr(m, 'SCHEMA'):
+        for joueurs in (False, True):
+            with open(os.path.join(SORTIE, f'{m.ID}-schema{"-joueurs" if joueurs else ""}.svg'), 'w') as s:
+                s.write(m.SCHEMA(joueurs))
+    for i, v in enumerate(getattr(m, 'VUES', []), 1):
+        titre, phrase, cadre, nums = v[:4]
+        mj = len(v) > 4 and v[4]
+        for joueurs in (False, True):
+            if joueurs and mj:
+                continue
+            with open(os.path.join(SORTIE, f'{m.ID}-v{i}{"-joueurs" if joueurs else ""}.svg'), 'w') as s:
+                s.write(getattr(m, 'CARTES', {}).get(i, m.c).vue(*cadre, joueurs))
+        vues.append({'titre': titre, 'phrase': phrase, 'nums': [str(n) for n in nums], 'mj': bool(mj)})
     index[m.ID.replace('--', '/')] = {
         'titre': m.c.titre,
         'legende': [{'n': str(n), 'nom': nom, 'texte': t, 'mj': bool(mj)} for n, nom, t, mj in m.LEGENDE],
         **({'signes': m.SIGNES} if hasattr(m, 'SIGNES') else {}),
+        **({'schema': m.CIRCULER} if hasattr(m, 'SCHEMA') else {}),
+        **({'vues': vues} if vues else {}),
     }
     print(num, m.c.titre)
 json.dump(dict(sorted(index.items())), open(INDEX, 'w'), ensure_ascii=False, indent=2)
