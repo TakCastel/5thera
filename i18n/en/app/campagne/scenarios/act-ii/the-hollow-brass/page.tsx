@@ -390,6 +390,17 @@ export default function Page() {
         <p>
           If Noise was already at 3, the characters can hear both centurions walking from the Guardroom. Advise the players to take the crawlway. One character can then run along the catwalk making as much noise as possible to draw the centurions to the other end of the room, which is safe as long as they do not stop. The others climb down the ladder behind the centurions, and the runner joins them afterward.
         </p>
+
+        <BookHeading>If the Characters Are Defeated</BookHeading>
+        <p>
+          The machines of the ruin attack only intruders who are standing. If all the characters are down, the spider goes back to its corner and the centurions return to their places. The party regains consciousness an hour later, where it fell, with 1 Health per character. It still has its equipment and everything it has found.
+        </p>
+        <p>
+          The lost hour benefits the mercenaries, and Head Start goes down by 1. If it was already at 0, voices echo in the shaft and the characters must move on without taking a short rest.
+        </p>
+        <p>
+          As long as they stay on the ground, they can crawl without a roll to the exit of their choice, beneath the feet of the machines. Noise drops back to 1, and the centurion in the gallery goes back to sleep. If the characters tore out the shard (area 9), however, the machines stay awake, and the party must make its way to the crawlway (area 5) on hands and knees.
+        </p>
       </BookSection>
 
       <BookSection title="9. The Workshop">

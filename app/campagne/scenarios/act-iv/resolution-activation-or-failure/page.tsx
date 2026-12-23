@@ -619,7 +619,7 @@ export default function Page() {
 
         <BookHeading>Les anciens ennemis</BookHeading>
         <p>
-          <strong><Pnj slug="mercenary-captain-cassian-vel">Cassian</Pnj></strong>, le mercenaire du scénario 7, tient une auberge avec Tomas et Linneve, ou avec celui des deux qui a survécu. Il refuse que le personnage paie, attend le départ des derniers clients et lui demande s’il lui en veut encore.
+          <strong><Pnj slug="mercenary-captain-cassian-vel">Cassian</Pnj></strong>, le mercenaire du scénario 7, tient une auberge avec Tomas et Linneve, avec celui des deux qui a survécu, ou seul. Il refuse que le personnage paie, attend le départ des derniers clients et lui demande s’il lui en veut encore.
         </p>
         <p>
           <strong>Larethil</strong> arrive à pied avec ses deux sœurs. Elle va témoigner devant un tribunal, au procès de Vaelion s’il est vivant, et risque elle-même une condamnation. Elle demande au personnage de venir raconter ce qu’il a vu.

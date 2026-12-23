@@ -390,6 +390,17 @@ export default function Page() {
         <p>
           Si le Bruit était déjà à 3, les personnages entendent les deux centurions marcher depuis la Garde. Conseillez aux joueurs de passer par le boyau. Un personnage peut alors courir sur la passerelle en faisant du vacarme pour attirer les centurions à l’autre bout de la salle, sans risque tant qu’il ne s’arrête pas. Les autres descendent l’échelle derrière eux et il les rejoint ensuite.
         </p>
+
+        <BookHeading>En cas de défaite</BookHeading>
+        <p>
+          Les machines de la ruine ne s’en prennent qu’aux intrus debout. Si tous les personnages sont à terre, l’araignée regagne son coin et les centurions retournent à leur place. Le groupe reprend connaissance une heure plus tard, à l’endroit où il est tombé, avec 1 point de Santé par personnage. Il a conservé son équipement et ses découvertes.
+        </p>
+        <p>
+          Cette heure perdue profite aux mercenaires, et l’Avance diminue de 1. Si elle était déjà à 0, des voix résonnent dans le puits et les personnages doivent repartir sans prendre de court repos.
+        </p>
+        <p>
+          Tant qu’ils restent allongés, ils peuvent ramper sans jet jusqu’à la sortie de leur choix, sous les pas des machines. Le Bruit redescend à 1, et le centurion de la galerie se rendort. Si les personnages ont arraché le fragment (zone 9), les machines restent au contraire éveillées, et le groupe doit ramper jusqu’au boyau (zone 5).
+        </p>
       </BookSection>
 
       <BookSection title="9. L’atelier">

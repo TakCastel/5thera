@@ -42,9 +42,9 @@ export default function Page() {
         <ul className="mb-4 list-disc space-y-2 pl-6">
           <li><strong>La sergente Dalia a survécu au scénario 1.</strong> Elle commande les vingt miliciens chargés de la porte du port, appelés ici <strong>l’escouade</strong>.</li>
           <li><strong>Dalia est morte.</strong> Le caporal Tarn, un pêcheur entré dans la milice le mois dernier, la remplace dans toutes les scènes. Il n’a jamais combattu et le reconnaît volontiers.</li>
-          <li><strong>Cassian et le groupe se sont quittés en bons termes.</strong> Cet ancien capitaine mercenaire se cache à l’auberge avec ses compagnons Tomas et Linneve, ou avec celui des deux qui a survécu. Syllandil, un inquisiteur du Thalmor, commande les voleurs.</li>
-          <li><strong>Le groupe a dépouillé Cassian de ses armes et de ses mules, ou tué l’un de ses compagnons désarmés.</strong> Le Thalmor l’a repris à son service sous la menace de la corde. Il commande les voleurs et n’apparaît pas avant la scène 5.</li>
-          <li><strong>Dans tous les autres cas,</strong> Cassian est absent et Syllandil commande les voleurs. Si Syllandil est mort, un officier du Thalmor le remplace.</li>
+          <li><strong>Cassian et le groupe se sont quittés en bons termes, et au moins un de ses compagnons est vivant.</strong> Cet ancien capitaine mercenaire se cache à l’auberge avec ses compagnons Tomas et Linneve, ou avec celui des deux qui a survécu. Syllandil, un inquisiteur du Thalmor, commande les voleurs.</li>
+          <li><strong>Le groupe a dépouillé Cassian de ses armes et de ses mules, ou tué l’un de ses deux compagnons alors qu’il se rendait.</strong> Le Thalmor l’a repris à son service sous la menace de la corde. Il commande les voleurs et n’apparaît pas avant la scène 5.</li>
+          <li><strong>Dans tous les autres cas,</strong> notamment si Cassian est mort ou a perdu ses deux compagnons, il est absent et Syllandil commande les voleurs. Si Syllandil est mort, un officier du Thalmor le remplace.</li>
         </ul>
         <Plan id="act-iii/storm-over-cyrodiil" cle="port" />
         <p>
@@ -104,7 +104,7 @@ export default function Page() {
           Si <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> est venu en ami, il attend les personnages le deuxième soir au fond de la salle. Au scénario 7, le Thalmor l’avait engagé pour voler leur découverte et tuer les témoins. Il les a épargnés, et sa tête est désormais mise à prix, ainsi que celles de Tomas et de Linneve. Il demande au groupe d’accueillir ses compagnons au bastion, le refuge où l’on construit le navire. Si on l’invite à s’y installer lui aussi, il refuse, car il est suivi.
         </p>
         <p>
-          Si les personnages acceptent, Cassian promet de défendre la porte avec l’escouade, qui gagne aussitôt 1 point de Moral. S’il avait une dette à réclamer au groupe, elle est effacée. S’ils refusent, il embarque dans la nuit avec les siens et n’apparaît plus dans la campagne.
+          Si les personnages acceptent, Cassian promet de défendre la porte avec l’escouade, qui gagne aussitôt 1 point de Moral. S’il avait une dette à réclamer au groupe, elle est effacée. S’ils refusent, il embarque dans la nuit avec les siens et n’apparaît plus avant l’épilogue de la campagne.
         </p>
 
         <BookHeading>La troisième soirée</BookHeading>
@@ -199,7 +199,7 @@ export default function Page() {
           <li><strong>Défendre la porte.</strong> Jouez la scène 3.</li>
           <li><strong>Détruire les balistes.</strong> Jouez la scène 4. Si tous les personnages s’y rendent, les vagues ont lieu sans eux et le Moral n’est plus utilisé. Dalia conserve la porte si au moins une baliste est détruite. Dans le cas contraire, la porte est prise et Olvar est tué.</li>
           <li><strong>Se répartir entre les deux.</strong> Alternez une vague et une baliste. Prévenez les joueurs qu’un défenseur seul laissera un problème sans réponse à chaque vague, et que l’escouade ne tiendra que si leurs compagnons réussissent sur la digue.</li>
-          <li><strong>Mettre d’abord la pierre à l’abri.</strong> Si l’ordre de la légate vaut pour le groupe, Olvar fait remettre la clé. Sinon, il faut réussir un jet de Crochetage DD 14. Les personnages qui transportent la caisse manquent la première vague. Une fois la pierre cachée, l’incendie de la scène 5 donne lieu au marché de Syllandil.</li>
+          <li><strong>Mettre d’abord la pierre à l’abri.</strong> Si l’ordre de la légate vaut pour le groupe, Olvar fait remettre la clé. Sinon, il faut réussir un jet de Crochetage DD 14. Les personnages qui transportent la caisse manquent la première vague. Une fois la pierre cachée, l’incendie de la scène 5 donne lieu au marché de Syllandil. En cas d’échec, la serrure se bloque et la cloche rappelle les personnages au port. Ils ont manqué la première vague, la pierre reste dans l’entrepôt et la scène 5 se déroule normalement.</li>
         </ul>
       </BookSection>
 
@@ -503,7 +503,7 @@ export default function Page() {
             { fait: 'La porte du port a tenu.', change: 'Olvar est en vie. Son ordre écrit donne un bonus de +2 auprès de Hestor Valens, le gardien du dépôt.', quand: 'Scénario 11' },
             { fait: 'La porte du port a été prise.', change: 'Olvar est mort, et le groupe ne possède pas son ordre écrit.', quand: 'Scénario 11' },
             { fait: 'Le groupe a promis un abri à Tomas et à Linneve.', change: 'Ils s’installent au bastion, ou celui des deux qui a survécu. Cassian reste un ami, et la dette contractée envers lui au scénario 7 est effacée.', quand: 'Scénarios 11 et 15' },
-            { fait: 'Cassian a commandé les voleurs jusqu’au bout.', change: 'S’il a survécu, il disparaît avec ses compagnons et ne revient plus dans la campagne.' },
+            { fait: 'Cassian a commandé les voleurs jusqu’au bout.', change: 'S’il a survécu, il disparaît avec ses compagnons et ne revient que dans l’épilogue du scénario 15.' },
             { fait: 'Serena a laissé partir la pierre.', change: 'Caeso vit au bastion, embauche les ouvriers et parle au nom de la légate.', quand: 'Scénarios 10 et 11' },
             { fait: 'Serena avait un ordre d’arrestation.', change: 'Une éventuelle alliance avec elle est rompue, et sa signature n’aide plus le groupe.', quand: 'Scénario 11' },
             { fait: 'Le groupe a lu l’ordre de l’officier.', change: 'Il sait que la guerre dissimule l’assemblage d’une machine près d’Alinor.', quand: 'Scénario 10' }

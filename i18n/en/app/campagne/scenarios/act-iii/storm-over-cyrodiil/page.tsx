@@ -42,9 +42,9 @@ export default function Page() {
         <ul className="mb-4 list-disc space-y-2 pl-6">
           <li><strong>Sergeant Dalia survived scenario 1.</strong> She commands the twenty militia members who guard the harbor gate, referred to here as <strong>the squad</strong>.</li>
           <li><strong>Dalia is dead.</strong> Corporal Tarn, a fisherman who joined the militia last month, takes her place in every scene. He has never been in a fight and readily admits it.</li>
-          <li><strong>Cassian and the party parted on good terms.</strong> The former mercenary captain is hiding at the inn with his companions Tomas and Linneve, or with whichever of them survived. Syllandil, a Thalmor inquisitor, commands the thieves.</li>
-          <li><strong>The party stripped Cassian of his weapons and mules, or killed one of his companions while they were unarmed.</strong> The Thalmor have forced him back into their service under threat of hanging. He commands the thieves and does not appear before scene 5.</li>
-          <li><strong>In all other cases,</strong> Cassian is absent and Syllandil commands the thieves. If Syllandil is dead, a Thalmor officer takes his place.</li>
+          <li><strong>Cassian and the party parted on good terms, and at least one of his companions is alive.</strong> The former mercenary captain is hiding at the inn with his companions Tomas and Linneve, or with whichever of them survived. Syllandil, a Thalmor inquisitor, commands the thieves.</li>
+          <li><strong>The party stripped Cassian of his weapons and mules, or killed one of his two companions who was surrendering.</strong> The Thalmor have forced him back into their service under threat of hanging. He commands the thieves and does not appear before scene 5.</li>
+          <li><strong>In all other cases,</strong> including if Cassian is dead or has lost both of his companions, he is absent and Syllandil commands the thieves. If Syllandil is dead, a Thalmor officer takes his place.</li>
         </ul>
         <Plan id="act-iii/storm-over-cyrodiil" cle="port" />
         <p>
@@ -104,7 +104,7 @@ export default function Page() {
           If <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> has come as a friend, he is waiting for the characters at the back of the common room on the second evening. In scenario 7, the Thalmor had hired him to steal their discovery and kill the witnesses. He spared them, and there is now a price on his head, as well as on those of Tomas and Linneve. He asks the party to take his companions in at the bastion, the refuge where the ship is being built. If invited to move in as well, he declines, because he is being followed.
         </p>
         <p>
-          If the characters agree, Cassian promises to defend the gate with the squad, which immediately gains 1 Morale. If the party owed him a debt, it is cleared. If they refuse, he sets sail during the night with his companions and does not appear again in the campaign.
+          If the characters agree, Cassian promises to defend the gate with the squad, which immediately gains 1 Morale. If the party owed him a debt, it is cleared. If they refuse, he sets sail during the night with his companions and does not appear again until the campaign’s epilogue.
         </p>
 
         <BookHeading>The Third Evening</BookHeading>
@@ -199,7 +199,7 @@ export default function Page() {
           <li><strong>Defend the gate.</strong> Play scene 3.</li>
           <li><strong>Destroy the ballistae.</strong> Play scene 4. If all the characters go there, the waves take place without them and Morale is no longer used. Dalia holds the gate if at least one ballista is destroyed. Otherwise, the gate is taken and Olvar is killed.</li>
           <li><strong>Split up between the two.</strong> Alternate between one wave and one ballista. Warn the players that a lone defender will leave one problem unanswered in each wave, and that the squad will hold only if their companions succeed on the breakwater.</li>
-          <li><strong>Secure the stone first.</strong> If the Legate’s order applies to the party, Olvar has the key handed over. Otherwise, a successful DC 14 Lockpicking roll is needed. The characters who carry the crate miss the first wave. Once the stone has been hidden, the fire in scene 5 leads to Syllandil’s bargain.</li>
+          <li><strong>Secure the stone first.</strong> If the Legate’s order applies to the party, Olvar has the key handed over. Otherwise, a successful DC 14 Lockpicking roll is needed. The characters who carry the crate miss the first wave. Once the stone has been hidden, the fire in scene 5 leads to Syllandil’s bargain. On a failure, the lock jams and the bell calls the characters back to the harbor. They have missed the first wave, the stone stays in the warehouse, and scene 5 plays out as normal.</li>
         </ul>
       </BookSection>
 
@@ -503,7 +503,7 @@ export default function Page() {
             { fait: 'The harbor gate held.', change: 'Olvar is alive. His written order grants a +2 bonus with Hestor Valens, the keeper of the depot.', quand: 'Scenario 11' },
             { fait: 'The harbor gate was taken.', change: 'Olvar is dead, and the party does not have his written order.', quand: 'Scenario 11' },
             { fait: 'The party promised shelter to Tomas and Linneve.', change: 'They move into the bastion, or whichever of them survived does. Cassian remains a friend, and the debt owed to him from scenario 7 is cleared.', quand: 'Scenarios 11 and 15' },
-            { fait: 'Cassian commanded the thieves to the end.', change: 'If he survived, he disappears with his companions and does not return in the campaign.' },
+            { fait: 'Cassian commanded the thieves to the end.', change: 'If he survived, he disappears with his companions and returns only in the epilogue of scenario 15.' },
             { fait: 'Serena let the stone go.', change: 'Caeso lives at the bastion, hires the workers, and speaks on the Legate’s behalf.', quand: 'Scenarios 10 and 11' },
             { fait: 'Serena had an arrest warrant.', change: 'Any alliance with her is broken, and her signature no longer helps the party.', quand: 'Scenario 11' },
             { fait: 'The party read the officer’s orders.', change: 'It knows that the war is concealing the assembly of a machine near Alinor.', quand: 'Scenario 10' }

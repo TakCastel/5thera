@@ -619,7 +619,7 @@ export default function Page() {
 
         <BookHeading>Former Enemies</BookHeading>
         <p>
-          <strong><Pnj slug="mercenary-captain-cassian-vel">Cassian</Pnj></strong>, the mercenary from scenario 7, runs an inn with Tomas and Linneve, or with whichever of them survived. He refuses to let the character pay, waits for the last customers to leave, and asks whether the character still holds a grudge against him.
+          <strong><Pnj slug="mercenary-captain-cassian-vel">Cassian</Pnj></strong>, the mercenary from scenario 7, runs an inn with Tomas and Linneve, with whichever of them survived, or alone. He refuses to let the character pay, waits for the last customers to leave, and asks whether the character still holds a grudge against him.
         </p>
         <p>
           <strong>Larethil</strong> arrives on foot with her two sisters. She is on her way to testify before a court, at Vaelion’s trial if he is alive, and risks being convicted herself. She asks the character to come and tell the court what they saw.
