@@ -1,6 +1,6 @@
 {
- "duree": 105,
- "genere": 161,
+ "duree": 78,
+ "genere": 102,
  "portraits": [
   {
    "id": "TITUS_PRISON",
@@ -18,225 +18,166 @@
    "prompt": "Create one image, landscape format. Character reference sheet for a dark fantasy film: the same character shown three times on one plain dark grey background. Left: close-up of the face. Middle: three-quarter view to the waist. Right: full body from head to feet. The character is Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, iron cuffs on raw wrists. Real skin with pores, dirt and wrinkles, tired and serious, a believable person from a harsh world. Photograph on grainy 35mm film from around 1980, low side light, muted colors. Not a cartoon, not a 3D render, not a fashion photo, no modern makeup or hairstyle. No text, no labels, no frame."
   },
   {
-   "id": "VAELION",
-   "nom": "Vaelion",
-   "prompt": "Create one image, landscape format. Character reference sheet for a dark fantasy film: the same character shown three times on one plain dark grey background. Left: close-up of the face. Middle: three-quarter view to the waist. Right: full body from head to feet. The character is Vaelion, a very old, thin, stooped elf man with papery golden skin, long pointed ears, long white hair and kind watery eyes, wearing a plain grey wool robe with patched elbows and a heavy shawl. Real skin with pores, dirt and wrinkles, tired and serious, a believable person from a harsh world. Photograph on grainy 35mm film from around 1980, low side light, muted colors. Not a cartoon, not a 3D render, not a fashion photo, no modern makeup or hairstyle. No text, no labels, no frame."
-  },
-  {
-   "id": "LARETHIL",
-   "nom": "Larethil",
-   "prompt": "Create one image, landscape format. Character reference sheet for a dark fantasy film: the same character shown three times on one plain dark grey background. Left: close-up of the face. Middle: three-quarter view to the waist. Right: full body from head to feet. The character is Larethil, a tall elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, wearing a long black officer’s coat with tarnished gold clasps, a slim curved sword at her side. Real skin with pores, dirt and wrinkles, tired and serious, a believable person from a harsh world. Photograph on grainy 35mm film from around 1980, low side light, muted colors. Not a cartoon, not a 3D render, not a fashion photo, no modern makeup or hairstyle. No text, no labels, no frame."
+   "id": "SERENA",
+   "nom": "Serena",
+   "prompt": "Create one image, landscape format. Character reference sheet for a dark fantasy film: the same character shown three times on one plain dark grey background. Left: close-up of the face. Middle: three-quarter view to the waist. Right: full body from head to feet. The character is Serena, a tall human woman general of 50 with close-cropped grey hair, a straight mouth and pale steady eyes, wearing a plain polished breastplate and a long dark red cloak, always standing. Real skin with pores, dirt and wrinkles, tired and serious, a believable person from a harsh world. Photograph on grainy 35mm film from around 1980, low side light, muted colors. Not a cartoon, not a 3D render, not a fashion photo, no modern makeup or hairstyle. No text, no labels, no frame."
   }
  ],
  "plans": [
   {
    "num": 1,
-   "titre": "The hand",
-   "garder": 6,
-   "generer": 10,
-   "joindre": [],
-   "son": "Hammers on metal, far away.",
-   "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot at night. An open hand made of riveted tarnished brass, as big as a house, lying palm up on the ground, each finger as thick as a tower, with jointed knuckles, brass fingernails, scaffolding and chains around it, in a black stone dock filled with thick sea fog, dim cliffs of scaffolding, hanging chains, small lanterns fading in and out and a dull orange glow of furnaces somewhere below. Tiny workers in ankle chains climb across the open palm with lanterns and hammers. Immense scale. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Very slow push in toward the giant brass hand. The tiny workers climb and hammer, lanterns swing, steam drifts. The hand does not move. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
-  },
-  {
-   "num": 2,
-   "titre": "The fingernail",
-   "garder": 3,
-   "generer": 5,
-   "joindre": [],
-   "son": "A rag on metal. His breathing.",
-   "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Medium shot. A thin ragged worker in ankle chains polishes a riveted brass fingernail taller than himself, his lantern on the wet stone beside him, thick fog behind. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Static camera. The worker rubs the brass nail with a rag, slowly, without looking up. Fog moves behind him. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
-  },
-  {
-   "num": 3,
-   "titre": "It is a giant",
-   "garder": 6,
-   "generer": 8,
-   "joindre": [
-    "Vaelion",
-    "Larethil"
-   ],
-   "son": "Water dripping.",
-   "dit": "The woman says: “You did say it was a giant.” The old man answers: “I did, yes.”",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Two-shot at night in thick sea fog. Vaelion, a very old, thin, stooped elf man with papery golden skin, long pointed ears, long white hair and kind watery eyes, wearing a plain grey wool robe with patched elbows and a heavy shawl, stands on the left with one hand on a wall of wet riveted brass. Larethil, a tall elf woman officer of middle age with golden skin, long pointed ears, dark circles under her eyes and white hair tied back, wearing a long black officer’s coat with tarnished gold clasps, a slim curved sword at her side, stands on the right, looking up at it. Orange glow behind the fog. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Static camera. The woman looks up, then turns to the old man and speaks quietly. He answers without looking at her. Small natural gestures. Spoken in English, lips in sync. The woman says: “You did say it was a giant.” The old man answers: “I did, yes.” Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
-  },
-  {
-   "num": 4,
-   "titre": "The finger moves",
-   "garder": 4,
-   "generer": 8,
-   "joindre": [],
-   "son": "A deep groan of metal, then screams. Cut to black, one second of silence.",
-   "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot at night. The straight fingers of a riveted brass hand as big as a house, each as thick as a tower. Tiny chained workers hammer at the nearest one by lantern light. Fog, steam, orange glow. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Static camera. One giant finger slowly bends by itself. The tiny workers drop their hammers and run toward the camera. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
-  },
-  {
-   "num": 5,
    "titre": "Three prisoners",
-   "garder": 5,
-   "generer": 8,
+   "garder": 4,
+   "generer": 5,
    "joindre": [
     "Titus",
     "Dro’zhan",
     "Ilmiril"
    ],
-   "son": "Rain. Voice of DRO’ZHAN, whispering, added in editing: “Dro’zhan got the door open.”",
+   "son": "Rain.",
    "dit": "",
    "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Wide shot at night. A low stone prison cell with rotten straw, a thick iron-bound door, one guttering candle on the floor and rain blowing through a high barred slit. On the straw, facing the wall, lies Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags. By the door, his back to the camera, kneels Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a torn grey prison tunic, rough trousers, bare feline feet, a thin tail. In the far corner, alone, sits Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, iron cuffs on raw wrists. One weak candle. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Very slow push in. Nobody moves except the cat-man, who works at the lock with a bent nail. The candle flickers, rain blows through the slit. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
+   "video": "Very slow push in. Nobody moves except the feline creature, who works at the lock with a bent nail. The candle flickers, rain blows through the slit. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
   },
   {
-   "num": 6,
-   "titre": "Fourteen guards",
-   "garder": 5,
-   "generer": 8,
-   "joindre": [
-    "Titus"
-   ],
-   "son": "Rain.",
-   "dit": "The man says: “There are fourteen guards up there. You wouldn’t make it past the stairs.”",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags, sitting on straw against a wet stone wall in a dark cell, his forearms on his knees, looking at someone off camera. Low candlelight from the left. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Static camera. The big man scratches his jaw and speaks low, tired, without anger. Spoken in English, lips in sync. The man says: “There are fourteen guards up there. You wouldn’t make it past the stairs.” Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
-  },
-  {
-   "num": 7,
+   "num": 2,
    "titre": "Thursday",
-   "garder": 4,
-   "generer": 6,
+   "garder": 5,
+   "generer": 5,
    "joindre": [
     "Dro’zhan"
    ],
    "son": "Rain.",
-   "dit": "The cat-man says: “They’re hanging me on Thursday.”",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium close-up. Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a torn grey prison tunic, rough trousers, bare feline feet, a thin tail, kneeling on straw in a dark stone cell, a bent nail between his claws, looking down at the floor. His ears are lowered and his face is tired and ashamed, not angry. Candlelight in his eyes. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Static camera. The cat-man stops moving his hands, looks at the floor and speaks quietly. His torn ear turns. Spoken in English, lips in sync. The cat-man says: “They’re hanging me on Thursday.” Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
+   "dit": "He says: “They’re hanging me on Thursday.”",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium close-up. Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a torn grey prison tunic, rough trousers, bare feline feet, a thin tail, kneeling on straw in a dark stone cell, a bent nail between his claws, looking down at it. His ears are lowered and his face is tired and ashamed, not angry. Candlelight from below left, blue rain behind a barred window. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "Static camera, no zoom, no cut. The feline creature slowly rolls the bent nail between his claws. He stops and keeps looking down at it. After a short pause he almost whispers, in a low, hoarse, tired voice. His muzzle moves naturally, small movements only. His torn ear twitches once. Spoken in English, lips in sync. He says: “They’re hanging me on Thursday.” Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
   },
   {
-   "num": 8,
-   "titre": "No one left alive",
-   "garder": 7,
-   "generer": 10,
-   "joindre": [
-    "Ilmiril"
-   ],
-   "son": "A heavy blow upstairs, orders shouted in a foreign language. Voice of TITUS, added in editing, before she speaks: “What are they saying?”",
-   "dit": "The woman says: “Start with the cells. No one left alive.”",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium close-up. Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, iron cuffs on raw wrists, sitting in the dark corner of a stone cell, her chained hands in her lap, her head raised, listening to something above her. Only her face catches the candle. Dust in the air. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Very slow push in. The woman listens to the ceiling for three seconds. Slowly her face changes. Then she speaks quietly, repeating in English what she has heard. Spoken in English, lips in sync. The woman says: “Start with the cells. No one left alive.” Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
-  },
-  {
-   "num": 9,
-   "titre": "The hanging rain",
+   "num": 3,
+   "titre": "The soldiers",
    "garder": 5,
-   "generer": 8,
-   "joindre": [],
-   "son": "All sound stops. One held note.",
-   "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot at night, seen from under a dark stone archway. A walled fortress courtyard lit by burning stables, thousands of raindrops hanging motionless in the air, red with firelight, wet cobbles, smoke standing still. In the middle stands a gaunt elf mage with a shaved golden head, long pointed ears and sunken eyes, in black robes edged with tarnished gold, both arms raised, blue sparks crawling over his fingers. Soldiers in tarnished gilded armor around him. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Very slow push in. Thousands of red raindrops hang in the air and do not fall. Only the fire moves behind them. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
-  },
-  {
-   "num": 10,
-   "titre": "One drop",
-   "garder": 2,
    "generer": 5,
    "joindre": [],
-   "son": "A breath in.",
+   "son": "Slow boots, metal. Voice of ILMIRIL: “Then soldiers came. They killed all the guards.”",
    "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Extreme close-up. A single raindrop hanging motionless in the air in front of a wall of fire. The flames are upside down inside the drop. Other drops blurred behind. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Static camera. The drop trembles, then bursts into steam. The whole image turns white. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle at night, at the foot of a narrow stone spiral staircase in a prison. On the curved wall, lit orange by torches, the huge shadows of several soldiers with tall winged helmets. On the lower steps lies a dead guard, face down. Smoke. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "Static camera. The winged shadows grow larger on the wall as the soldiers come down. The dead guard does not move. Smoke drifts. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
   },
   {
-   "num": 11,
+   "num": 4,
    "titre": "Run",
    "garder": 4,
-   "generer": 8,
+   "generer": 5,
    "joindre": [
     "Titus",
     "Dro’zhan",
     "Ilmiril"
    ],
-   "son": "The drums start. Voice of TITUS, added in editing, over shots 11 and 12: “The elves have been buying brass for years, and it’s all for one thing.”",
+   "son": "The drums start, low. Voice of SERENA: “Why would they do that?”",
    "dit": "",
    "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Wide shot at night in heavy rain. Three figures run up a bare hillside toward the camera: Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags; Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a torn grey prison tunic, rough trousers, bare feline feet, a thin tail; Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists. Far below behind them, a line of lanterns. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
    "video": "Handheld camera moving backward in front of them. They run and slip in the mud, breath steaming. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
   },
   {
-   "num": 12,
-   "titre": "The brass soldier",
-   "garder": 3,
-   "generer": 8,
-   "joindre": [],
-   "son": "A huge metal blow.",
-   "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle in a dark flooded gallery. A twelve-foot soldier built of tarnished brass, a blank bearded metal mask for a face, a round glowing boiler in its chest, one arm a hammer, the other a blade, leaking steam, standing in a tall alcove, steam pouring from its joints, red light from its chest on black water. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Handheld camera, low. The brass soldier takes one heavy step out of the alcove into the water. Steam and spray fill the image. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
-  },
-  {
-   "num": 13,
-   "titre": "The voice in the water",
+   "num": 5,
+   "titre": "The answer",
    "garder": 5,
-   "generer": 8,
-   "joindre": [],
-   "son": "Voice of VAELION, calm, as if it came out of the water, added in editing, over shots 13 and 14: “Stay in your homes, and I give you my word that you will all live to see the evening.”",
-   "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. High angle on a grey harbor dock at dawn. Fishermen and children stand completely still, all staring down into buckets, puddles and jugs whose water trembles in perfect rings. No wind. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Static high angle. Nobody moves. Rings spread on the surface of every bucket and puddle. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
-  },
-  {
-   "num": 14,
-   "titre": "The fleet",
-   "garder": 4,
-   "generer": 8,
-   "joindre": [],
-   "son": "The end of Vaelion’s sentence, then a bell.",
-   "dit": "",
-   "image": "One single film still, 16:9, no text, no frame, no split screen. Epic wide shot from a stone breakwater. A grey sea under thick torn mist. Two or three huge pale curved sails, like wings, are faintly visible far away. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Static camera. The mist slowly opens and reveals more and more huge pale sails, until they fill the whole horizon. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
-  },
-  {
-   "num": 15,
-   "titre": "The door",
-   "garder": 3,
    "generer": 5,
    "joindre": [
     "Titus"
    ],
-   "son": "Drums. A voice behind the door: “Help us!”",
-   "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium close-up, night and fire. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, brown wool cloak and leather jerkin, his left hand wrapped in stained linen with two fingers missing, grips the edge of a heavy plank door jammed in its frame. A few hands of trapped people show in the gap. Sparks, black smoke. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Handheld camera. He pulls at the door with all his weight, face twisted with effort. The hands inside push against the wood. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
+   "son": "A large silent room.",
+   "dit": "The man says: “One of the prisoners had found out about this.”",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Close-up. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip, standing in a round windowless stone hall under a tower, hundreds of wax seals in wall cases, one good chair, one long table, tall candles, tired and dirty from the road, looking at someone off camera. Cold daylight from one high window. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "Static camera. The big man hesitates, then answers quietly and plainly. Spoken in English, lips in sync. The man says: “One of the prisoners had found out about this.” Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
   },
   {
-   "num": 16,
+   "num": 6,
+   "titre": "The hand",
+   "garder": 6,
+   "generer": 10,
+   "joindre": [],
+   "son": "Hammers on metal. Voice of SERENA: “What is it?” Voice of TITUS: “It’s a giant. It’s made of brass.”",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot at night. An open hand made of riveted tarnished brass, as big as a house, lying palm up on the ground, each finger as thick as a tower, with jointed knuckles, brass fingernails, scaffolding and chains around it, in a black stone dock filled with thick sea fog, dim cliffs of scaffolding, hanging chains, small lanterns fading in and out and a dull orange glow of furnaces somewhere below. Tiny workers in ankle chains climb across the open palm with lanterns and hammers. Immense scale. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "Very slow push in toward the giant brass hand. The tiny workers climb and hammer, lanterns swing, steam drifts. The hand does not move. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
+  },
+  {
+   "num": 7,
+   "titre": "The finger moves",
+   "garder": 4,
+   "generer": 5,
+   "joindre": [],
+   "son": "A deep groan of metal, screams.",
+   "dit": "",
+   "image": "One single film still, 16:9, no text, no frame, no split screen. Wide shot at night. The straight fingers of a riveted brass hand as big as a house, each as thick as a tower. Tiny chained workers hammer at the nearest one by lantern light. Fog, steam, orange glow. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "Static camera. One giant finger slowly bends by itself. The tiny workers drop their hammers and run toward the camera. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
+  },
+  {
+   "num": 8,
+   "titre": "It is coming here",
+   "garder": 5,
+   "generer": 8,
+   "joindre": [
+    "Serena"
+   ],
+   "son": "Voice of TITUS, off camera, after her question: “It’s for you. It’s coming here.”",
+   "dit": "The woman says: “And what is it for?”",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Close-up. Serena, a tall human woman general of 50 with close-cropped grey hair, a straight mouth and pale steady eyes, wearing a plain polished breastplate and a long dark red cloak, always standing, standing in a round windowless stone hall under a tower, hundreds of wax seals in wall cases, one good chair, one long table, tall candles, looking hard at someone off camera. Cold daylight from one high window. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "Static camera. The woman asks her question calmly. Then she listens, and her face slowly changes. Spoken in English, lips in sync. The woman says: “And what is it for?” Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
+  },
+  {
+   "num": 9,
    "titre": "The foot",
    "garder": 6,
    "generer": 10,
    "joindre": [],
-   "son": "The drums stop. Voice of DRO’ZHAN, added in editing: “That’s a foot. Titus, that’s a foot.”",
+   "son": "One enormous blow, then only water. No voice.",
    "dit": "",
    "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle at night in thick mist. A gigantic riveted brass foot, as big as an inn, stands in a boiling river beside a small stone bridge with a tiny handcart on it. Above the ankle everything is lost in mist. Thin red moonlight. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
    "video": "Slow tilt up from the boiling water along the brass ankle and shin into the mist. Water pours off the metal. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
   },
   {
-   "num": 17,
-   "titre": "The ship",
-   "garder": 8,
+   "num": 10,
+   "titre": "The machine",
+   "garder": 7,
    "generer": 10,
+   "joindre": [
+    "Ilmiril"
+   ],
+   "son": "Voice of SERENA, before: “Can you stop it?” and after: “Where is it?”",
+   "dit": "The woman says: “We can’t. There’s a machine that can.”",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Close-up. Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists, standing in a round windowless stone hall under a tower, hundreds of wax seals in wall cases, one good chair, one long table, tall candles, very straight, looking at someone off camera. Cold daylight from one high window. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "Static camera. The woman shakes her head slightly, then speaks calmly. At the end she says nothing and lowers her eyes. Spoken in English, lips in sync. The woman says: “We can’t. There’s a machine that can.” Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
+  },
+  {
+   "num": 11,
+   "titre": "Up there",
+   "garder": 5,
+   "generer": 8,
+   "joindre": [
+    "Titus",
+    "Dro’zhan",
+    "Ilmiril"
+   ],
+   "son": "Voice of DRO’ZHAN: “Up there.”",
+   "dit": "",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium wide shot at dusk, from behind, in a round windowless stone hall under a tower, hundreds of wax seals in wall cases, one good chair, one long table, tall candles. Three figures stand in front of a very tall window: Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip; Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green hooded coat too large for him, with one arm raised, pointing a claw at the sky; Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists. Through the window, an enormous red moon fills the sky. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "video": "Very slow push in toward the red moon in the window. The feline creature keeps pointing at it, then slowly lowers his arm. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
+  },
+  {
+   "num": 12,
+   "titre": "The ship",
+   "garder": 5,
+   "generer": 8,
    "joindre": [],
-   "son": "The choir enters. Thunder. Voice of TITUS, added in editing: “The red moon stops it. So we go up there in this, and we wake the machine.”",
+   "son": "The choir enters. Thunder. No voice.",
    "dit": "",
    "image": "One single film still, 16:9, no text, no frame, no split screen. Low angle in a storm at night. A honey-colored riveted brass ship without mast or sails, open deck with a railing of glass panes, a round glass cabin at the bow, two hatches, a blue glow under the hull, just below the open roof of a ruined fort, between tall wooden scaffolds. Lightning, sheets of rain. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
    "video": "Static low angle. The brass ship rises slowly out of the roof into the storm, water streaming off its keel. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
   },
   {
-   "num": 18,
+   "num": 13,
    "titre": "The red moon",
    "garder": 7,
    "generer": 10,
@@ -247,24 +188,11 @@
    ],
    "son": "Everything stops. Complete silence.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Epic wide shot. A dead plain of dark red ash under a black starry sky, broken stone ridges, an enormous blue and white world hanging overhead. Three tiny figures stand side by side with their backs to the camera, looking up: a big man, a slim cat-man with a tail, a tall woman in a blue cloak. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Epic wide shot. A dead plain of dark red ash under a black starry sky, broken stone ridges, an enormous blue and white world hanging overhead. Three tiny figures stand side by side with their backs to the camera, looking up: a big man, a slim cat-headed figure with a tail, a tall woman in a blue cloak. Behind them, their small brass ship. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
    "video": "Very slow pull back. The three figures do not move. Red dust falls as slowly as snow. Nobody speaks. Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
   },
   {
-   "num": 19,
-   "titre": "The question",
-   "garder": 8,
-   "generer": 10,
-   "joindre": [
-    "Vaelion"
-   ],
-   "son": "Almost nothing. The room hums.",
-   "dit": "The old man says: “May I ask you something? How many people have you seen die for the Empire?”",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium close-up. Vaelion, a very old, thin, stooped elf man with papery golden skin, long pointed ears, long white hair and kind watery eyes, grey robe scorched and frosted, skin almost transparent, a faint orange glow under his breastbone, sitting on a stone step in a vast dark hall, leaning forward with his hands on his knees, looking at someone off camera with real kindness. A faint golden light on one side. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Very slow push in. The old man speaks gently, then waits, and really wants to hear the answer. Spoken in English, lips in sync. The old man says: “May I ask you something? How many people have you seen die for the Empire?” Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
-  },
-  {
-   "num": 20,
+   "num": 14,
    "titre": "Title",
    "garder": 4,
    "generer": 0,
@@ -274,7 +202,7 @@
    "montage": "Made in your editing software: black screen, then the title BEYOND NIRN in thin pale capitals."
   },
   {
-   "num": 21,
+   "num": 15,
    "titre": "You awake?",
    "garder": 6,
    "generer": 8,
@@ -282,15 +210,15 @@
     "Titus",
     "Dro’zhan"
    ],
-   "son": "Rain. Voice of DRO’ZHAN, whispering, added in editing, before Titus: “You awake?” After the answer, cut to black.",
+   "son": "Rain. Voice of DRO’ZHAN, whispering, before Titus: “You awake?” After the answer, cut to black.",
    "dit": "The big man says only: “No.”",
    "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Two-shot at night in a dark stone cell. In front, lying on straw with his eyes closed, Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags. Behind him, a dark silhouette kneeling at the door with his back to the camera, Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a torn grey prison tunic, rough trousers, bare feline feet, a thin tail. One candle. Dark fantasy feature film from around 1980, grainy 35mm film, hand-built studio sets, matte-painted sky, ground fog, sparse torchlight and cold blue backlight, desaturated rust, ash and midnight blue, deep blacks, soft halos.",
-   "video": "Static camera. The cat-man in the background turns his head a little, his face in shadow. After a pause the big man speaks without opening his eyes. Spoken in English, lips in sync. The big man says only: “No.” Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
+   "video": "Static camera. The creature in the background turns his head a little, his face in shadow. After a pause the big man speaks without opening his eyes. Spoken in English, lips in sync. The big man says only: “No.” Natural sounds only, no music. Keep the exact look of the first frame: grainy 1980 film, dark, slow, realistic movement."
   }
  ],
  "musique": {
   "style": "Dark fantasy film trailer score, instrumental, 1980 analog synthesizers, low male choir, war drums, detuned brass, tape hiss, slow and menacing, D minor, 70 bpm, long silences, sudden stops, wordless",
   "exclure": "pop, EDM, trap, dubstep, electric guitar solo, lead vocals, cheerful",
-  "structure": "[Intro: single low synth drone, distant hammers on metal]\n[Slow build: detuned brass, cold choir, very sparse]\n[Stop: complete silence]\n[Quiet: rain-like synth texture, one repeated low note]\n[Hold: one long suspended choir note]\n[Drums enter: heavy slow war drums, brass]\n[Build: drums and choir louder and louder]\n[Stop: complete silence]\n[Choir: full male choir, vast and sad]\n[Silence]\n[Final note: one deep choir note, fades out]\n[End]"
+  "structure": "[Intro: rain-like synth texture, one low note, very sparse]\n[Low war drums enter, slow]\n[Build: detuned brass, cold choir, menacing]\n[Hit: one enormous drum, then almost nothing]\n[Quiet: one held choir note, tension]\n[Choir: full male choir, vast and sad, drums]\n[Stop: complete silence]\n[Final note: one deep choir note, fades out]\n[End]"
  }
 }
