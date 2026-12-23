@@ -115,7 +115,7 @@ export default function Page() {
           Si les joueurs ont perdu le dossier, pas de panique, <Pnj slug="srifa">S’rifa</Pnj> a une copie de la carte. S’rifa, c’est la femme-chat de la cellule d’en face. Trois semaines avant l’attaque, elle se promenait la nuit dans le fort, là où elle n’avait rien à faire, et elle est tombée sur les papiers d’Ammar. Elle a vu une carte, elle a pensé à un trésor, et elle l’a recopiée en vitesse.
         </p>
         <p>
-          Si les personnages l’ont aidée à s’évader, elle finira par leur montrer sa copie. S’ils l’ont laissée dans sa cellule, elle s’en sortira toute seule et elle ira vendre la carte à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire de Puits-Maigre. Ils pourront la récupérer chez lui.
+          Si les personnages se sont évadés avec elle, elle finira par leur montrer sa copie. S’ils l’ont plantée là, elle s’en sortira toute seule et elle ira vendre la carte à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire de Puits-Maigre. Ils pourront la récupérer chez lui.
         </p>
         <BookHeading>Est-ce qu’Ammar est libre ?</BookHeading>
         <p>
