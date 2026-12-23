@@ -120,7 +120,7 @@ export default function Page() {
             <strong>L’Avance, scénarios 5 à 7.</strong> Ce sont les jours gagnés sur l’ennemi. Plus elle est haute, moins il y a de mercenaires à la sortie de la ruine.
           </p>
           <p>
-            Notez les deux à la vue des joueurs. Les DD vont de 10 à 15, et aucune compétence ne dépasse 6 avant l’acte III.
+            Notez les deux à la vue des joueurs. Les DD vont de 10 à 16, et aucune compétence ne dépasse 6 avant l’acte III.
           </p>
         </RuleBox>
       </BookSection>

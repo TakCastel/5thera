@@ -57,7 +57,7 @@ c.salle(rect(19.4, 1.0, 3.0, 2.6)); c.salle(rect(22.9, 1.0, 4.4, 2.6)); c.salle(
 c.porte(20.9, 3.85, 'h', 1.3, 'ouverte'); c.porte(25.1, 3.85, 'h', .8); c.porte(30.2, 3.85, 'h', .8)
 c.escalier(19.7, 1.1, 2.4, 1.1, 'v'); c.texte(20.9, 2.8, 'en bas', 20, italique=True)
 num(c, 23.6, 1.7, 7); c.nom(25.3, 1.7, 'Bureau\nd’Irius', 22); c.table(24.3, 2.75, 1.4, .6)
-c.nom(30.2, 2.2, 'Administration', 21); c.texte(26, 4.6, 'couloir', 20, italique=True)
+c.nom(30.2, 2.2, 'Bureaux', 21); c.texte(26, 4.6, 'couloir', 20, italique=True)
 c.piege(25.0, 3.05)
 c.texte(26, 6.15, 'Au-dessus de la cuisine', 22, italique=True)
 for i in range(5):
@@ -149,14 +149,14 @@ LEGENDE = [
     ('6a', 'La salle commune', 'Le conseil s’y réunit autour de la grande table. Le caravanier Ra’zzir attend près de la cheminée.', False),
     ('6b', 'Les deux petites pièces', 'Le vieux guetteur est dans l’une, la soldate dans l’autre. La cloison est mince et ils s’entendent.', False),
     ('6c', 'L’escalier de la cale', 'Il descend jusqu’à la table du registre.', False),
-    (7, 'Le bureau d’Irius', 'Le savant y range ses livres. La croix rouge marque la place de la lettre de Vaelor, si l’agent connaît l’adresse.', False),
+    (7, 'Le bureau d’Irius', 'Le savant y range ses livres. La croix rouge marque la place de la lettre de Vaelor, si l’espion connaît l’adresse.', False),
     (8, 'Le vaisseau', 'Il pend à des chaînes entre deux échafaudages. Dans ce scénario, c’est encore une carcasse trouée.', False),
     ('8a', 'Le tableau d’outils', 'Au scénario 11, une lime y est rangée à l’envers.', False),
     ('8b', 'La table du registre', 'On y note tout ce qui entre. Au scénario 11, une ligne a bavé.', False),
     ('8c', 'La lune peinte', 'Au scénario 11, les ouvriers y comptent à la craie les jours qui restent.', False),
     ('8d', 'La niche', 'Elle ferme à clé. Le petit fragment d’éthérium y dort dans un coffret de plomb.', False),
     (9, 'L’auberge du pont', 'La partie de cartes avec Livia, puis le genou du géant au-dessus du fleuve.', False),
-    (10, 'Skingrad', 'Trois espions suivent le groupe dans les vignes. L’agent Vaelor relève ses messages à la chapelle.', False),
+    (10, 'Skingrad', 'Trois espions suivent le groupe dans les vignes. L’espion Vaelor relève ses messages à la chapelle.', False),
 ]
 SIGNES = 'Si votre bastion est ailleurs, gardez les mêmes pièces et changez le décor autour.'
 CIRCULER = 'Dans le bastion, on passe par la cour pour aller partout, et on descend à la cale par la salle commune.'

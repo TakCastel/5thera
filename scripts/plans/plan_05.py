@@ -120,7 +120,7 @@ SCHEMA = schema(
      ('nuit', 'borne', 'départ avant l’aube')])
 VUES = [
     ('Le hameau', 'On arrive par le bas. Les champs commencent juste à gauche de la maison d’Odran.', (11.95, 0, 25.6, 16), [1, 2, 3, 4, 5, 6]),
-    ('Les champs, la nuit', 'Les pillards sortent du bosquet, à gauche, et marchent droit vers les maisons.', (0, 0, 16.95, 14.7), [3, 4, 5, 6, 7, 8, 9]),
+    ('Les champs pendant la nuit', 'Les pillards sortent du bosquet, à gauche, et marchent droit vers les maisons.', (0, 0, 16.95, 14.7), [3, 4, 5, 6, 7, 8, 9]),
     ('La Lanterne sourde', 'L’auberge est en ville. On entre par la gauche, et la porte de derrière est tout au fond.', (0, -.2, 12, 9), [10, 11, 12]),
     ('Le col', 'Les chariots montent depuis le bas de l’image. Les rochers leur barrent la route.', (0, 0, 12, 14), [13, 14, 15, 16]),
 ]

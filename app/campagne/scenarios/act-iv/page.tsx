@@ -131,7 +131,7 @@ export default function Page() {
             <strong>Les promesses.</strong> Relisez ce que le groupe a promis aux puissants du scénario 8. Un personnage a peut-être aussi donné son nom à un officier daedra pour que le navire passe. Ajoutez ce qu’on promettra à Jazhira. Tout revient dans les épilogues.
           </p>
           <p>
-            <strong>Les jets.</strong> Les DD vont de 13 à 18 et les compétences montent jusqu’à 10. Au scénario 14, un échec blesse ou coûte quelque chose, et le groupe garde ce qu’il a déjà obtenu.
+            <strong>Les jets.</strong> Les DD vont de 12 à 16 et les compétences montent jusqu’à 10. Au scénario 14, un échec blesse ou coûte quelque chose, et le groupe garde ce qu’il a déjà obtenu.
           </p>
         </RuleBox>
       </BookSection>

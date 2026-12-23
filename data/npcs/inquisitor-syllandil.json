@@ -69,7 +69,7 @@
     "attaque": 14,
     "sante": 12,
     "degats": "1d10",
-    "note": "Magie de Destruction, à distance. Se couvre de fumée et laisse ses soldats finir. Au scénario 9, s’il dirige l’équipe du port, prenez le profil d’officier (Garde 14, Attaque 14, Santé 22, 1d8, 2 attaques)."
+    "note": "Magie de Destruction, à distance. Se couvre de fumée et laisse ses soldats finir. Au scénario 9, s’il dirige la troupe du port, prenez le profil d’officier (Garde 14, Attaque 14, Santé 22, 1d8, 2 attaques)."
   },
   "scenarios": [
     "act-ii/city-of-paper-and-quiet-knives",

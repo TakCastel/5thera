@@ -715,6 +715,7 @@ export default function Page() {
             { fait: 'Un personnage a eu une vision dans la serre.', change: 'Vaelion lui proposera cette vie. Gardez les mots exacts du joueur.', quand: 'Scénario 14' },
             { fait: 'Vedran a été rattrapé.', change: 'Il pense leur devoir la vie. Il acceptera de prendre le siège si on le lui demande.', quand: 'Scénario 15' },
             { fait: 'Vedran a disparu au-dessus du cratère.', change: 'Il manquera au combat. Quelqu’un devra rapporter sa chevalière à sa fille, en Morrowind.', quand: 'Scénarios 14 et 15' },
+            { fait: 'Helvion ou Corvus a disparu à la place de Vedran.', change: 'Il est mort. Retirez-le des scènes suivantes et donnez ses répliques à Calara ou à Silene.', quand: 'Scénarios 14 et 15' },
             { fait: 'Les anneaux de la porte ronde sont alignés.', change: 'On peut la refermer. 1 tour d’avance.', quand: 'Scénario 14' },
             { fait: 'Une barricade barre le haut du puits.', change: 'Vaelion devra la dégager. 1 tour d’avance.', quand: 'Scénario 14' },
             { fait: 'Le groupe est descendu sans se reposer.', change: 'Il garde ses blessures. 1 tour d’avance.', quand: 'Scénario 14' },

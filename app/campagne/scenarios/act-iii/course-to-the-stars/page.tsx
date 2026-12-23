@@ -122,7 +122,7 @@ export default function Page() {
             <strong>Le pont.</strong> On s’occupe des cordes et des écoutilles. Athlétisme.
           </p>
           <p>
-            <strong>Un poste vide.</strong> Un allié s’en charge. Lancez 1d20, il réussit sur 11 ou plus. Un personnage qui n’a pas de poste peut aider quelqu’un et lui donner +2.
+            <strong>Un poste vide.</strong> Un allié s’en charge. Lancez 1d20, il réussit sur 11 ou plus. S’il rate, le navire perd 1 point de Coque. Un personnage qui n’a pas de poste peut aider quelqu’un et lui donner +2.
           </p>
           <p>
             <strong>Un poste raté, même de peu.</strong> Le joueur choisit : la Coque perd 1 point, ou bien son personnage prend le choc à la place du navire et perd 1d6 de Santé.
@@ -542,7 +542,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            La lune grandit pendant des heures. D’abord, vous voyez un croissant, puis un disque entier qui remplit la vitre. Bientôt, vous distinguez des collines, des cratères et une longue plaine grise. Une petite tache noire court sur cette
+            La lune grandit pendant des heures. D’abord, vous voyez un croissant, puis un disque entier qui remplit la vitre. Bientôt, vous distinguez des collines, des cratères et une longue plaine de cendre rouge. Une petite tache noire court sur cette
             plaine et vient à votre rencontre. C’est l’ombre du navire.
           </p>
           <p>
@@ -559,7 +559,7 @@ export default function Page() {
           s’il garde ces 2 points.
         </p>
 
-        <BookHeading>Naufrage dans la plaine grise</BookHeading>
+        <BookHeading>Naufrage dans la plaine rouge</BookHeading>
         <p>
           <strong>Coque à 0 ou 1.</strong> Une plaque s’arrache, puis dix. Le navire laboure la plaine et se couche sur
           le flanc. Chacun perd 1d6 de Santé. Les cristaux sont intacts et l’air tient, mais il faudra réparer avant de

@@ -695,8 +695,8 @@ export default function Page() {
           dossier, et Syllandil a besoin d’eux pour trouver les autres. Il les laissera partir et les fera suivre.
         </p>
         <p>
-          On a fouillé les personnages. S’ils portaient des feuilles du dossier, elles sont perdues. Les papiers cachés
-          ailleurs ne risquent rien. Les personnages ont regardé la carte pendant dix jours, alors ils pourront toujours trouver la ruine. On leur rendra leurs armes à la sortie.
+          On a fouillé les personnages. S’ils portaient des feuilles du dossier, elles sont perdues. Les feuilles que garde
+          Salim ne risquent rien. Les personnages ont regardé la carte pendant dix jours, alors ils pourront toujours trouver la ruine. On leur rendra leurs armes à la sortie.
         </p>
         <Choix
           titre="Quatre réponses possibles"

@@ -59,7 +59,7 @@ export default function Page() {
           fragment, gros comme le pouce, vient de la ruine de l’Airain creux. C’est la clé de la machine de la lune.
         </p>
         <p>
-          Calara garde le fragment sur elle, dans un coffret de plomb, et il ne quittera pas le bastion avant le départ.
+          Calara a repris le fragment à Caeso. Elle le garde sur elle, dans son coffret de plomb, et il ne quittera pas le bastion avant le départ.
           En début de séance, elle passe devant le cœur avec le coffret ouvert. Les deux pierres se mettent à chanter,
           la petite plus aigu que la grosse. Insistez sur ce chant, les joueurs le reconnaîtront sur la lune.
         </p>

@@ -407,7 +407,7 @@
       },
       {
         "n": "E",
-        "nom": "Le conduit de cheminée",
+        "nom": "La cheminée",
         "texte": "Il laisse monter les voix jusqu’au grenier. On écoute de là-haut.",
         "mj": true
       }
@@ -704,7 +704,7 @@
         "mj": false
       },
       {
-        "titre": "Les champs, la nuit",
+        "titre": "Les champs pendant la nuit",
         "phrase": "Les pillards sortent du bosquet, à gauche, et marchent droit vers les maisons.",
         "nums": [
           "3",
@@ -769,7 +769,7 @@
       },
       {
         "n": "5",
-        "nom": "Le boyau d’entretien",
+        "nom": "Le boyau",
         "texte": "On y rampe, sans armure lourde. Il contourne la Garde et sort sur la passerelle.",
         "mj": false
       },
@@ -1402,7 +1402,7 @@
       {
         "n": "7",
         "nom": "Le bureau d’Irius",
-        "texte": "Le savant y range ses livres. La croix rouge marque la place de la lettre de Vaelor, si l’agent connaît l’adresse.",
+        "texte": "Le savant y range ses livres. La croix rouge marque la place de la lettre de Vaelor, si l’espion connaît l’adresse.",
         "mj": false
       },
       {
@@ -1444,7 +1444,7 @@
       {
         "n": "10",
         "nom": "Skingrad",
-        "texte": "Trois espions suivent le groupe dans les vignes. L’agent Vaelor relève ses messages à la chapelle.",
+        "texte": "Trois espions suivent le groupe dans les vignes. L’espion Vaelor relève ses messages à la chapelle.",
         "mj": false
       }
     ],
@@ -1637,7 +1637,7 @@
         "mj": false
       },
       {
-        "titre": "Le palais, au rez-de-chaussée",
+        "titre": "Le rez-de-chaussée du palais",
         "phrase": "On entre par la gauche, côté ville. L’escalier de la tour mène au sous-sol et à l’étage.",
         "nums": [
           "8",
@@ -1647,7 +1647,7 @@
         "mj": false
       },
       {
-        "titre": "Le palais, dessous et dessus",
+        "titre": "Les caves et l’étage du palais",
         "phrase": "La salle des Sceaux est au sous-sol, le cabinet de Daro au premier étage.",
         "nums": [
           "11",

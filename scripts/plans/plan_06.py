@@ -280,7 +280,7 @@ LEGENDE = [
     (2, 'Le Seuil', 'Une petite salle ronde au pied de l’échelle. Les cinq barres sont au mur, à droite de la porte.', False),
     (3, 'Le couloir de dalles', 'Seize rangées. En rouge, les quatre qui déclenchent les lames : 3, 6, 11 et 14. Le premier berger est mort sur la 11. Près de la rangée 1, une trappe cache le levier qui arrête tout.', False),
     (4, 'Le carrefour', 'Trois portes rondes autour d’un tambour. Le point mène au boyau, le cercle plein à la Garde, le cercle vide au Veilleur.', False),
-    (5, 'Le boyau d’entretien', 'On y rampe, sans armure lourde. Il contourne la Garde et sort sur la passerelle.', False),
+    (5, 'Le boyau', 'On y rampe, sans armure lourde. Il contourne la Garde et sort sur la passerelle.', False),
     (6, 'La salle du Veilleur', 'Un cul-de-sac. Le berger survivant se cache sous l’établi. L’alphabet dwemer est gravé dessus.', False),
     (7, 'La Garde', 'Trois cubes sur trois socles. La porte du fond a trois trous carrés. Le deuxième berger est mort devant.', False),
     (8, 'La galerie des géants', 'Un centurion dort dans la première niche à gauche. On peut lui lâcher le portail dessus : la chaîne est au mur de droite.', False),

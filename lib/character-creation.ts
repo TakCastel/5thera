@@ -468,6 +468,7 @@ export const SAVOIRS = [
   'Mer et navires',
   'Plantes et poisons',
   'Lois et prisons',
+  'Histoire elfique',
 ] as const
 
 /* ------------------------------------------------------------------ */

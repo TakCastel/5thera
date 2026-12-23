@@ -129,7 +129,7 @@ export default function Page() {
             <strong>Quand tout est coché.</strong> L’espion Vaelor a trouvé le bastion et l’armée l’encercle. Le groupe finit ses voyages, mais le navire part sous les tirs et subit une avarie. Si le groupe a fait attaquer Alinor au scénario 10, cette armée est rentrée défendre la ville et il ne se passe rien.
           </p>
           <p>
-            Les DD vont de 12 à 17 et les compétences montent jusqu’à 8. À la fin du scénario 12, chacun gagne un +1 supplémentaire.
+            Les DD vont de 12 à 16 et les compétences montent jusqu’à 8. À la fin du scénario 12, chacun gagne un +1 supplémentaire.
           </p>
         </RuleBox>
       </BookSection>

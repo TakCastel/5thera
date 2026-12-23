@@ -393,7 +393,7 @@ export default function Page() {
           puis d’habitants. Au bout de trois jours, plus personne ne reconnaît le monde.
         </p>
         <p>
-          Arrêtez-vous là et lisez « Un rocher sous la pluie », ou continuez la partie avec les derniers survivants. Ils sont une poignée sur la lune, avec une serre et un vaisseau à réparer. Des textes écrits en marge des jeux appellent cette catastrophe <em>Landfall</em>.
+          Arrêtez-vous là et lisez « Un rocher sous la pluie », ou continuez la partie avec les derniers survivants. Ils sont une poignée sur la lune, avec une serre qui leur donne de l’air et un vaisseau à réparer. Des textes écrits en marge des jeux appellent cette catastrophe <em>Landfall</em>.
         </p>
       </BookSection>
 
@@ -428,7 +428,7 @@ export default function Page() {
         <BookHeading>Des mois dans la cendre</BookHeading>
         <p>
           Si la Coque est à 0 ou 1 et que le Pylône est détruit, personne ne peut ouvrir de passage. Il reste l’épave de l’Oiseau du soleil, à une
-          heure de marche vers l’ouest. Avec les pièces des deux navires, on finit par en refaire un, au bout
+          heure de marche vers l’ouest. La serre donne encore de l’air, et on y dort. Dehors, on se relaie avec la lanterne. Avec les pièces des deux navires, on finit par en refaire un, au bout
           de plusieurs mois.
         </p>
         <p>Demandez à chacun ce qui l’a fait tenir, et avec qui il s’est fâché. Sur Nirn, on les croyait morts.</p>

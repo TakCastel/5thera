@@ -113,8 +113,8 @@ export default function Page() {
         </p>
         <Autrement titre="Si le groupe n’a rien appris sur le grand puits au scénario 4">
           <p>
-            Yara les mène d’abord au nord du plateau. La grande porte de la falaise n’a ni poignée ni serrure, et ils
-            perdent une heure avant de repérer le puits.
+            Yara connaît le puits depuis l’enfance et les y mène tout droit. Mais ils n’ont pas pensé à emporter des
+            cordes, et ils se débrouillent avec celle de Yara.
           </p>
           <p>Si le groupe connaissait le puits, il est venu équipé et gagne +2 au jet de descente.</p>
         </Autrement>

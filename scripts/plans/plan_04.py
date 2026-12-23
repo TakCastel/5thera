@@ -169,7 +169,7 @@ LEGENDE = [
     ('B', 'La sortie de Lysa', 'Une porte derrière un rideau, au fond de la boutique. Lysa la fait payer.', True),
     ('C', 'La cave de rechange', 'Le rendez-vous a lieu ici quand l’Attention a atteint 3.', True),
     ('D', 'L’interrogatoire', 'Une salle d’audience à Haltevoie, la cale d’un bateau à Sentinelle.', True),
-    ('E', 'Le conduit de cheminée', 'Il laisse monter les voix jusqu’au grenier. On écoute de là-haut.', True),
+    ('E', 'La cheminée', 'Il laisse monter les voix jusqu’au grenier. On écoute de là-haut.', True),
 ]
 SIGNES = 'La croix rouge est la liste de paiements, sur la table de la réunion.'
 CIRCULER = 'On entre par le sud et tout part du marché. Le quartier du contact change avec la ville : une colline à Haltevoie, un port à Sentinelle.'

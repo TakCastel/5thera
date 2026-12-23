@@ -721,7 +721,7 @@ export default function Page() {
         <BookHeading>Départ sous la pluie</BookHeading>
         <p>
           Olvar, s’il est vivant, vient s’asseoir avec le groupe. « Bon. Dites-moi ce qu’il y avait dans cette boîte.
-          » Il écoute jusqu’au bout, puis il demande une plume et signe un ordre de mission de la Légion. Au scénario
+          » Il écoute jusqu’au bout, puis il demande une plume et signe un ordre écrit de la Légion. Au scénario
           11, ce papier donnera +2 pour convaincre Hestor Valens, le gardien du dépôt de Vilverin.
         </p>
         <p>
@@ -751,8 +751,8 @@ export default function Page() {
             { fait: 'Les quarante habitants sont sortis de la halle.', change: 'Odalie et Nilo sont vivants, et tout le quartier en parle.', quand: 'Scénario 15' },
             { fait: 'Trente-six habitants sont sortis de la halle.', change: 'Odalie et Nilo sont vivants. Quatre de leurs voisins sont morts à l’intérieur.', quand: 'Scénario 15' },
             { fait: 'Vingt habitants sont morts dans la halle.', change: 'Odalie est morte. Dalia s’occupe de Nilo, ou une voisine si Dalia est morte. Beaucoup de gens du port en veulent au groupe.', quand: 'Scénario 15' },
-            { fait: 'La porte du port a tenu.', change: 'Anvil est libre et Olvar est vivant. Son ordre de mission donne +2 face à Hestor Valens.', quand: 'Scénario 11' },
-            { fait: 'La porte du port est tombée.', change: 'Olvar est mort et le groupe n’a pas d’ordre de mission.', quand: 'Scénario 11' },
+            { fait: 'La porte du port a tenu.', change: 'Anvil est libre et Olvar est vivant. Son ordre écrit donne +2 face à Hestor Valens.', quand: 'Scénario 11' },
+            { fait: 'La porte du port est tombée.', change: 'Olvar est mort et le groupe n’a pas d’ordre écrit.', quand: 'Scénario 11' },
             { fait: 'Tomas et Linneve ont une place au bastion.', change: 'Ils y vivent, et Cassian reste un ami. Une dette du scénario 7 est payée.', quand: 'Scénarios 11 et 15' },
             { fait: 'Cassian a commandé les voleurs jusqu’au bout.', change: 'S’il a survécu, il s’enfuit avec ses compagnons. Le groupe ne le reverra pas.' },
             { fait: 'Serena a laissé partir la pierre.', change: 'Caeso vit au bastion. Il recrute les ouvriers et parle au nom de la légate.', quand: 'Scénarios 10 et 11' },

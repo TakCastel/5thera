@@ -83,7 +83,7 @@ maison(v, rect(10.6, 2.0, 1.9, 1.0), '#d9b27f', mj=True)
 num(v, 13.35, 2.65, 16, 32, mj=True); nom(v, 11.7, 3.85, 'Arsenal', 32, mj=True)
 
 # ======================= Le palais, rez-de-chaussée =======================
-p = Encart('Le palais, au rez-de-chaussée', 15, 15, echelle=None, graine=2, exterieur=True)
+p = Encart('Le rez-de-chaussée du palais', 15, 15, echelle=None, graine=2, exterieur=True)
 X, Y = 7.5, 7.1
 p.forme(rect(-1, -1, 17, 17), '#ece0bd', 0, dessous=True)
 p.forme(cercle(X, Y, 6.75), SOL, 0)
@@ -107,7 +107,7 @@ grande_fleche(p, [(.1, 5.3), (1.5, 5.3)]); note(p, 1.45, 1.5, 'entrée', 24); p.
 grande_fleche(p, [(7.5, 12.9), (7.5, 14.4)]); note(p, 8.75, 14.5, 'ville', 24)
 
 # ======================= Le palais, sous-sol et étage =======================
-d = Encart('Le palais, dessous et dessus', 13, 7.6, echelle=None, graine=9)
+d = Encart('Les caves et l’étage du palais', 13, 7.6, echelle=None, graine=9)
 note(d, 3.3, .35, 'au sous-sol', 21); note(d, 9.5, .35, 'au premier étage', 21)
 d.salle(cercle(3.3, 4.1, 2.6)); d.salle(rect(6.9, 1.6, 5.2, 4.6))
 d.escalier(3.0, 1.85, .9, .9, 'v')
@@ -157,7 +157,7 @@ q.forme(cercle(5.35, 5.3, .32), SOL, 2.4, mj=True); num(q, 2.2, 4.5, 17, 22, mj=
 q.falaise([(6.0, 9.3), (7.0, 9.45), (8.0, 9.3)], 1, .4, mj=True); num(q, 6.1, 10.5, 18, 22, mj=True); nom(q, 7.6, 10.5, 'Prison', 22, mj=True)
 num(q, 10.55, 6.6, 19, 22, mj=True); nom(q, 12.3, 6.6, 'Comptoir', 22, mj=True)
 
-c = planche('La Cité impériale', 35.8, 38, [(v, 0, 0, 'La ville'), (p, 20.8, 0, 'Le palais, au rez-de-chaussée'), (d, 20.8, 16.7, 'Le palais, dessous et dessus'),
+c = planche('La Cité impériale', 35.8, 38, [(v, 0, 0, 'La ville'), (p, 20.8, 0, 'Le rez-de-chaussée du palais'), (d, 20.8, 16.7, 'Les caves et l’étage du palais'),
                                               (q, 0, 20.8, 'La province de Cyrodiil'), (f, 20.8, 26, 'Le Front de mer')])
 
 LEGENDE = [
@@ -190,8 +190,8 @@ SCHEMA = schema(
      ('auberge', 'silene', ''), ('auberge', 'calara', ''), ('auberge', 'vedran', '')], pas=(150, 108))
 VUES = [
     ('La ville', 'Une île au milieu du lac. On arrive par le pont, à gauche.', (0, 0, 20, 19), [1, 2, 3, 4, 5, 6, 7, 16]),
-    ('Le palais, au rez-de-chaussée', 'On entre par la gauche, côté ville. L’escalier de la tour mène au sous-sol et à l’étage.', (0, 0, 15, 15), [8, 9, 10]),
-    ('Le palais, dessous et dessus', 'La salle des Sceaux est au sous-sol, le cabinet de Daro au premier étage.', (0, -.2, 13, 7.6), [11, 12]),
+    ('Le rez-de-chaussée du palais', 'On entre par la gauche, côté ville. L’escalier de la tour mène au sous-sol et à l’étage.', (0, 0, 15, 15), [8, 9, 10]),
+    ('Les caves et l’étage du palais', 'La salle des Sceaux est au sous-sol, le cabinet de Daro au premier étage.', (0, -.2, 13, 7.6), [11, 12]),
     ('Le Front de mer', 'On descend de la ville par un escalier, à droite.', (0, 0, 13, 11), [13, 14]),
     ('Les cinq chantiers', 'Chaque allié propose un endroit pour construire le vaisseau. Les joueurs les découvrent au fil des visites.', (0, 0, 14, 12.4), [15, 16, 17, 18, 19]),
 ]
