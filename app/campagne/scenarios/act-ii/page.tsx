@@ -143,7 +143,7 @@ export default function Page() {
         </p>
         <BookHeading>Comment ont-ils quitté Cassian ?</BookHeading>
         <p>
-          Si les personnages l’ont convaincu, épargné ou aidé, il revient au scénario 9 leur demander un abri pour ses deux compagnons. S’ils acceptent, il se battra à leurs côtés.
+          Si les personnages l’ont convaincu, épargné ou payé, ou s’ils ont conclu un marché avec lui, il revient au scénario 9 leur demander un abri pour ses deux compagnons. S’ils acceptent, il se battra à leurs côtés.
         </p>
         <p>
           S’ils l’ont humilié en lui prenant ses armes et ses mules après l’avoir battu, ou s’ils ont tué un de ses compagnons qui se rendait, il sera dans le camp d’en face. Dans les autres cas, on ne le revoit plus.

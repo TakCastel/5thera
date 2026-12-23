@@ -146,7 +146,7 @@ export default function Page() {
           « Tais-toi. » Decius n’a plus de souffle, il s’appuie sur ses genoux. « Marcus vous descendait votre soupe ! Il devait trois septims à tout le monde, il n’a jamais fait de mal à personne ! Et je le retrouve avec une brûlure bleue en travers de la poitrine ! Vous lui avez fait quoi ? »
         </p>
         <p>
-          Laissez vos joueurs répondre. La brûlure est leur meilleur argument : ils n’avaient pas d’arme, et un mage elfe lançait des éclairs dans la cour. Ne le leur soufflez pas trop vite.
+          Laissez vos joueurs répondre. La brûlure est leur meilleur argument, car un mage elfe lançait des éclairs bleus dans tout le fort. Ne le leur soufflez pas trop vite.
         </p>
         <Choix
           options={[
@@ -194,7 +194,7 @@ export default function Page() {
 
       <BookSection title="Couchés dans les hautes herbes">
         <p>
-          Le groupe est en Lenclume, à deux heures du jour. Larethil l’y a suivi. Elle a partagé ses soldats en deux lignes qui traversent le champ l’une vers l’autre, et les personnages se trouvent au milieu.
+          Le groupe est en Lenclume, et il reste deux heures de nuit. Larethil l’y a suivi. Elle a partagé ses soldats en deux lignes qui traversent le champ l’une vers l’autre, et les personnages se trouvent au milieu.
         </p>
         <ALire>
         <p>

@@ -11,40 +11,40 @@
     "act": "II",
     "location": "Grande ville (arrière du marché)"
   },
-  "summary": "Lysa vend de la vaisselle dans une ruelle de la grande ville, et si on lui apporte autre chose, elle tire le rideau. Elle gagne surtout sa vie en rachetant à moitié prix des objets volés.\n\nUn espion, Vaelor, la paie aussi pour qu’elle lui décrive les voyageurs. Il travaille pour le Thalmor, le parti qui gouverne les Hauts-Elfes, et il cherche les personnages. Au début, elle trouvait l’argent facile. Maintenant qu’elle a compris à quoi servent ses descriptions, elle a peur de lui et elle voudrait arrêter, mais elle n’ose pas le lui dire.",
-  "appearance": "C’est une petite Bretonne rousse d’une quarantaine d’années, couverte de bagues, qui ne tient pas en place. Pendant qu’elle vous parle, ses yeux clairs surveillent la rue par-dessus votre épaule.",
-  "voix": "Elle parle vite et elle appelle tout le monde « mon cœur ». Le premier prix qu’elle propose est toujours ridicule, et elle est la première étonnée quand on l’accepte. « Oh, mon cœur, à ce prix-là je ferme demain. Allez, montre voir le manche. »",
+  "summary": "Lysa vous demande si la bague est à vous, puis vous prie de ne pas répondre. Elle vend de la vaisselle dans une ruelle, à l’ouest du marché, et vit en réalité de son commerce de receleuse. Elle paie la moitié du prix et oublie tout, sauf les visages.\n\nUn jeune homme charmant achète ses souvenirs. C’est Vaelor, l’espion du Thalmor, le parti au pouvoir chez les Hauts-Elfes, et il cherche les personnages. Au scénario 4, elle les trouve sympathiques et les décrira quand même, sauf s’ils lui donnent une bonne raison de mentir.",
+  "appearance": "Cette petite Bretonne rousse d’une quarantaine d’années tinte à chaque geste, tant elle porte de bagues. Elle ne reste jamais assise. En vous parlant, elle compte vos bijoux.",
+  "voix": "Un débit de camelot, des « mon cœur » à chaque phrase, et une grande surprise quand on accepte son premier prix. « Oh, mon cœur, c’est joli, ça. Je t’en donne la moitié et je n’ai rien vu. »",
   "personality": [
     "Vive",
-    "Un peu trop aimable",
-    "Toujours en train de surveiller la foule"
+    "Un peu trop gentille",
+    "Toujours prête à déguerpir"
   ],
   "goals": [
-    "Elle veut gagner de l’argent sans se faire arrêter.",
-    "Elle aime que les gens lui doivent quelque chose, parce que ça la rassure.",
-    "Elle veut pouvoir s’enfuir à tout moment. Son sac est prêt et elle sait par où sortir."
+    "Elle veut s’enrichir doucement, loin des cachots.",
+    "Les dettes des autres la rassurent. Elle rend service, et elle tient les comptes.",
+    "Un sac bouclé l’attend sous le comptoir, en cas de malheur."
   ],
   "secrets": [
-    "Le Thalmor achète en grande quantité de vieilles pièces de machines fabriquées par les Dwemers, un peuple disparu. Lysa sait qui les achète en ville et à quelle adresse on les livre."
+    "Elle connaît l’acheteur local de vieilles pièces dwemers, ces machines d’un peuple disparu, et l’adresse où on les livre au Thalmor."
   ],
   "useInPlay": [
-    "Au scénario 4, le groupe peut lui vendre des objets ou lui acheter de l’équipement. Elle ne demande jamais d’où vient la marchandise, et elle retient tous les visages.",
-    "À l’acte II, l’Attention est un compteur qui montre ce que le Thalmor sait du groupe. Quand elle arrive à 3, c’est que Lysa a parlé. Si les personnages l’apprennent, ils peuvent lui donner dix septims pour qu’elle mente. Elle décrit alors à Vaelor des gens qui ne leur ressemblent pas, et l’Attention baisse de 1."
+    "Le groupe peut lui vendre ses trouvailles et s’équiper chez elle, sans la moindre question.",
+    "L’Attention mesure à l’acte II les soupçons du Thalmor. À 3, Lysa a parlé. Pour dix septims, elle accepte de donner à Vaelor un portrait complètement faux, et l’Attention baisse de 1. Encore faut-il avoir découvert qu’elle le renseigne."
   ],
   "hooks": [
-    "Il y a une porte cachée derrière un rideau de sa boutique. Des personnages poursuivis peuvent s’échapper par là, et elle leur demandera une pièce ensuite.",
-    "Si vous cherchez une petite aventure en plus, un paquet l’attend dans une réserve fermée à clé. Elle offre un bon prix à qui ira le chercher."
+    "Son rideau cache une sortie. Des personnages poursuivis peuvent s’y glisser contre une pièce.",
+    "Pour une petite aventure en plus, elle paierait bien quelqu’un pour récupérer un paquet dans une réserve fermée."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "il achète ses renseignements",
-      "note": "Elle lui décrit les gens qui passent dans sa boutique, et elle compte les jours entre ses visites."
+      "note": "Elle aimait beaucoup ce client. Maintenant, elle a peur de lui et n’ose plus lui refuser une réponse."
     },
     {
       "slug": "bandit-captain-ronvek",
       "relation": "elle rachète ce qu’il vole",
-      "note": "Ronvek pille les campagnes avec sa bande. Elle ne lui a jamais demandé où il avait trouvé ses marmites."
+      "note": "Il lui apporte des marmites de campagne, et elle ne demande pas d’où."
     }
   ],
   "scenarios": [

@@ -10,46 +10,46 @@
     "act": "II",
     "location": "Grande ville (auberge de la Lanterne sourde)"
   },
-  "summary": "Bren tient l’auberge de la Lanterne sourde, dans la grande ville de l’acte II. Il l’a achetée il y a vingt ans, avec l’argent qu’on lui a donné quand il a quitté l’armée, et c’est toute sa vie. Il ne pose jamais de questions aux voyageurs, et beaucoup reviennent pour ça.\n\nLes personnages peuvent loger chez lui dès le scénario 4. Au scénario 5, il a besoin d’eux. Quelqu’un vole ses clients pendant la nuit, les chambres se vident, et il voudrait savoir qui c’est avant de devoir fermer.",
-  "appearance": "C’est un Impérial massif de presque soixante ans, avec une moustache grise et des taches de ragoût sur son tablier. Il garde une ardoise à portée de main et il y refait ses comptes dès que la salle se calme.",
-  "voix": "Il est bourru et il prend son temps. Quand il est gêné, il parle de nourriture. « Asseyez-vous donc, il reste du ragoût. Pour l’autre chose, on verra quand la salle sera vide. » Il ne crie que pour appeler Pip, son garçon de courses.",
+  "summary": "Bren verrouille lui-même sa porte de derrière chaque soir, et la retrouve ouverte chaque matin. Quelqu’un dépouille ses clients pendant leur sommeil. Il a mis toute sa solde d’ancien soldat dans la Lanterne sourde, une auberge de la grande ville, et il la regarde se vider.\n\nLes personnages peuvent y loger dès le scénario 4, sans qu’on leur pose de questions. Au scénario 5, c’est lui qui leur demande de l’aide. Il voudrait connaître le voleur avant tout le monde, parce qu’il tient à ses habitués et qu’il a peur de la réponse.",
+  "appearance": "Un Impérial massif, bientôt soixante ans, la moustache grise et le tablier taché. Il essuie des tables propres. Le matin, il efface des traces de pas à quatre pattes, en espérant qu’on ne les a pas vues.",
+  "voix": "Une voix de sergent à la retraite, bourrue et lente. Quand il est gêné, il frotte la table plus fort et change de sujet. « Il y en a que je nourris depuis des années. » Il frotte. « Vous me le direz à moi d’abord, hein ? »",
   "personality": [
-    "Pratique",
-    "Prudent",
-    "Gentil, à ses conditions"
+    "Bourru",
+    "Généreux en cachette",
+    "Têtu"
   ],
   "goals": [
-    "Il veut garder son auberge ouverte.",
-    "Il ne veut pas voir de soldats chez lui, parce que les clients ne reviendraient pas.",
-    "Il veut protéger ses habitués, et d’abord Pip."
+    "Fermer l’auberge le tuerait, et il compte ses clients à chaque repas.",
+    "La garde chez lui ferait fuir les derniers. Il n’en veut pas.",
+    "Il veille sur ses protégés, à commencer par Pip, son coursier de treize ans."
   ],
   "secrets": [
-    "Il a découvert que quelqu’un paie pour savoir qui dort chez lui, et il n’a prévenu personne. Il se demande si les vols ont un rapport, et il a raison. Derrière tout ça, il y a le Thalmor, le parti qui gouverne les Hauts-Elfes, qui cherche les personnages.",
-    "Le matin, il trouve souvent sa porte de derrière ouverte, et il n’ose pas chercher pourquoi. La voleuse, Kesta Rook, dort juste à côté, dans une petite pièce cachée sous l’escalier."
+    "Quelqu’un paie pour connaître ses dormeurs. Il l’a découvert et n’en a parlé à personne. Derrière cet argent et derrière les vols, il y a le Thalmor, le parti au pouvoir chez les Hauts-Elfes, à la recherche du groupe.",
+    "La voleuse, Kesta Rook, dort dans un réduit sous son propre escalier. Il la nourrit depuis des semaines sans pouvoir décrire son visage, qu’une broche magique efface des mémoires."
   ],
   "useInPlay": [
-    "Au scénario 5, il offre la chambre, les repas et cinquante septims à qui trouvera le voleur. Il pose deux conditions : on lui dit le nom avant de le dire à qui que ce soit, et on n’amène pas la garde chez lui.",
-    "S’il apprend que c’est Kesta, il ne se met pas en colère. Il reste un moment devant sa marmite, puis il remplit un bol et demande où il faut le porter."
+    "Il promet cinquante septims, la chambre et les repas pour un nom, à deux conditions : pas de gardes, et il l’apprend en premier.",
+    "Dites-lui que c’est Kesta, et laissez-le remuer sa marmite un long moment. Puis il coupe du pain et demande où il faut lui porter son bol."
   ],
   "hooks": [
-    "Si les vols s’arrêtent sans que la garde s’en mêle, il garde au groupe une chambre secrète. Il ne l’écrit pas dans ses comptes, donc personne ne saura que les personnages dorment là.",
-    "Au scénario 4, les personnages cherchent en ville quelqu’un qui sait lire leur carte. S’ils sont perdus, Bren peut les envoyer chez la libraire Nahla, qui connaît tout le monde."
+    "L’affaire réglée discrètement leur vaut une chambre absente de ses livres, à l’abri des curieux.",
+    "À des joueurs perdus au scénario 4, il conseille la libraire Nahla, qui connaît toute la ville."
   ],
   "connections": [
     {
       "slug": "tavern-runner-pip",
       "relation": "il travaille pour lui",
-      "note": "Pip a treize ans et il fait les courses de l’auberge. Bren lui garde toujours un bol de soupe."
+      "note": "Il gronde le garçon toute la journée et lui garde un bol de soupe tous les soirs."
     },
     {
       "slug": "thief-kesta-rook",
       "relation": "elle vole ses clients",
-      "note": "Il n’en sait rien. Il la prend pour une jeune fille timide, et il lui met de la soupe de côté tous les soirs."
+      "note": "Pour lui, c’est une jeune fille timide à qui il faut mettre une soupe de côté, et du pain."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
       "relation": "il lui envoie des clients",
-      "note": "On va chez elle pour acheter des renseignements. Beaucoup de gens boivent d’abord un verre chez Bren pour se donner du courage."
+      "note": "Avant d’aller chez elle, on vient boire un verre chez lui pour se donner du courage."
     }
   ],
   "scenarios": [

@@ -11,43 +11,43 @@
     "act": "II",
     "location": "L’auberge de la Lanterne sourde, dans la grande ville de l’acte II"
   },
-  "summary": "Pip a treize ans. Un hiver, il est entré à l’auberge de la Lanterne sourde pour demander du travail, et il n’en est jamais reparti. Depuis, il porte les messages de toute la grande ville de l’acte II. Il en connaît les raccourcis, les toits et les portes de derrière, et il sait à qui donner une pièce pour qu’elles s’ouvrent.\n\nLes personnages le rencontrent dans cette auberge au scénario 4, au moment où ils cherchent quelqu’un sans savoir à qui parler. Pip les a entendus poser leurs questions et il compte bien gagner deux pièces en les aidant. Si on lui parle gentiment, il s’attache vite, et il fera pour eux des choses bien plus risquées au scénario 5.",
-  "appearance": "C’est un gamin maigre, petit pour son âge, dans un manteau d’adulte dont les manches lui cachent les mains. Une ficelle ferme l’une de ses bottes. Il a les cheveux noirs en bataille, une dent cassée et le sourire facile.",
-  "voix": "Il parle très vite et il finit toujours par donner un prix en septims, la monnaie de l’Empire. « Ouais, je connais, c’est derrière la fontaine. Deux septims. Je peux vous emmener, mais là c’est trois. » Quand il a peur, il ne parle plus d’argent. C’est à ça qu’on reconnaît que c’est sérieux.",
+  "summary": "À treize ans, Pip connaît le prix de chaque porte de la ville. Il a débarqué un hiver à l’auberge de la Lanterne sourde pour demander du travail, et le patron ne l’a jamais vu ressortir pour de bon. Il porte les messages de tout le quartier, et il les lit en route.\n\nDans la grande ville de l’acte II, les personnages cherchent un contact sans savoir à qui parler. Pip les a écoutés depuis l’escalier. Au scénario 4, il leur vend pour deux pièces le chemin de Nahla, la libraire. Au scénario 5, il leur offrira gratuitement un mensonge qui pourrait lui coûter très cher.",
+  "appearance": "Une dent cassée, une tignasse noire, une botte fermée par une ficelle. Il flotte dans un manteau d’adulte et ses mains ne sortent des manches que pour recevoir une pièce.",
+  "voix": "Un débit de camelot, avec un tarif au bout. « Ouais, je connais, c’est derrière la fontaine. Deux septims. Je vous emmène, trois. » S’il oublie d’annoncer un prix, il a peur pour de vrai.",
   "personality": [
-    "Bavard et ambitieux",
-    "méfiant tant qu’on ne l’a pas payé"
+    "Débrouillard et vantard",
+    "loyal, une fois la première pièce encaissée"
   ],
   "goals": [
-    "Il veut mettre un peu d’argent de côté. Il a déjà passé une nuit en prison et il fera tout pour ne pas y retourner.",
-    "Il rêve de devenir quelqu’un d’important, comme Nahla, une libraire que toute la ville connaît."
+    "Remplir la bourse cachée sous sa paillasse. Il a passé une nuit en prison et compte sur cet argent pour ne pas y retourner.",
+    "Devenir quelqu’un que la ville salue, comme Nahla."
   ],
   "secrets": [
-    "Des inconnus l’ont payé pour surveiller les nouveaux clients de l’auberge. Ils travaillent pour le Thalmor, le parti qui gouverne les Hauts-Elfes et qui cherche les personnages. Pip a pris l’argent et il leur a surtout raconté des mensonges.",
-    "Il lit tous les messages qu’on lui confie."
+    "Des inconnus le paient pour décrire les nouveaux clients. Ils servent le Thalmor, le parti au pouvoir chez les Hauts-Elfes, à la recherche du groupe. Il leur invente des voyageurs, avec beaucoup de détails.",
+    "Il a lu une bonne moitié du courrier de l’acte II. Un personnage qui lui demande des nouvelles en obtiendra plus que prévu."
   ],
   "useInPlay": [
-    "Il a toujours entendu quelque chose. Servez-vous de lui quand vos joueurs ne savent plus quoi faire. Il peut leur apporter une nouvelle, ou les emmener chez Nahla, qui connaît beaucoup de monde.",
-    "Si le groupe le traite bien, il le prévient quand la garde pose des questions. S’il le paie mal, Pip montre ses messages à quelqu’un d’autre pour gagner une deuxième pièce."
+    "Vos joueurs piétinent ? Pip vient de voir passer quelqu’un, et pour une pièce, il raconte.",
+    "Une bonne paie leur vaut un avertissement quand la garde pose des questions. Une mauvaise paie lui rappelle qu’un message peut se vendre deux fois."
   ],
   "hooks": [
-    "À la fin du scénario 5, les personnages quittent la ville. S’il les aime bien, il ment au Thalmor sur la porte par laquelle ils sont sortis. Ensuite, il a peur qu’on s’en aperçoive, et il cherche un endroit où dormir."
+    "À la fin du scénario 5, si l’Attention, le compteur des recherches ennemies, est à 2 ou moins, il envoie les poursuivants à la mauvaise porte. Il refuse la pièce du groupe. « On m’a déjà payé. » Il lui faudra ensuite un endroit où dormir."
   ],
   "connections": [
     {
       "slug": "innkeeper-bren-kastor",
       "relation": "son patron",
-      "note": "Bren tient l’auberge. Le soir, il laisse une lampe allumée jusqu’à ce que Pip soit rentré."
+      "note": "Bren laisse brûler une lampe jusqu’à son retour."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
-      "relation": "il porte ses messages",
-      "note": "Nahla tient une librairie. Elle sait très bien qu’il lit tout ce qu’elle lui confie."
+      "relation": "son modèle",
+      "note": "Il porte les messages de la libraire. Elle sait très bien qu’il les lit."
     },
     {
       "slug": "gate-clerk-oren-hale",
-      "relation": "il connaît sa combine",
-      "note": "Oren écrit le nom des voyageurs à la porte de la ville. Pour quelques pièces, il écrit un faux nom, et Pip connaît le prix."
+      "relation": "son ami de la porte",
+      "note": "Oren tient la page des arrivants et la vend. Pip en parle volontiers aux clients gentils."
     }
   ],
   "scenarios": [

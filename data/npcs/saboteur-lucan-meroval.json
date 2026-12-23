@@ -11,51 +11,50 @@
     "act": "III",
     "location": "Le chantier du navire, dans la cave du bastion"
   },
-  "summary": "Les parents de Lucan ont vu l’armée des Hauts-Elfes brûler la capitale, et ils le lui ont raconté pendant toute son enfance. Il en a retenu que lorsque l’Empire résiste, ce sont les pauvres qui meurent. Il travaille donc pour le Thalmor, le parti qui gouverne les Hauts-Elfes, avec l’idée sincère de sauver des vies en aidant l’Empire à perdre plus vite.\n\nC’est lui, le traître du scénario 11. Les personnages font remettre en état un navire volant pour aller sur la lune, et Lucan contrôle les pièces à leur arrivée sur le chantier. Il signe les papiers, il connaît le prénom de tout le monde, et il abîme le navire en cachette. Il aime bien les gens qui vont monter dessus et il dort mal, mais il continuera jusqu’à ce que quelqu’un l’arrête.",
-  "appearance": "C’est un Impérial d’une quarantaine d’années, au visage rond et sympathique, rasé de près. Sa chemise claire reste propre au milieu des ouvriers couverts d’huile, et tout le monde en plaisante. Il signe de la main droite quand on le regarde. Pour attraper un outil ou tracer un signe magique, il se sert de la gauche.",
+  "summary": "Les parents de Lucan Meroval avaient vu les Hauts-Elfes brûler la Cité impériale, il y a une soixantaine d’années, et ils lui ont raconté cette nuit-là pendant toute son enfance. Il en a tiré une certitude : l’Empire perdra encore, et une reddition rapide sauverait des milliers de gens.\n\nIl espionne donc pour le Thalmor, le parti au pouvoir chez les Hauts-Elfes. Au scénario 11, il est le contrôleur des pièces du navire volant, et son saboteur. Les ouvriers l’adorent. Il apprend les prénoms de leurs enfants, il lime une pince pendant la nuit, et le matin il apporte le pain.",
+  "appearance": "Un visage rond et rassurant, la quarantaine, bien coiffé. Au milieu de trente ouvriers couverts d’huile, sa chemise reste blanche, et tout le chantier en plaisante. Il signe de la main droite. Il attrape de la gauche.",
   "personality": [
-    "Serviable et patient",
-    "convaincu d’avoir raison"
+    "Prévenant et méticuleux",
+    "certain d’épargner des vies"
   ],
   "goals": [
-    "Le Numidium, un géant de métal, marche vers la capitale. Lucan pense que l’Empire a déjà perdu, et que plus vite il se rendra, moins il y aura de morts. Il voudrait donc que le navire ne parte jamais.",
-    "Ensuite, il voudrait retrouver un petit poste tranquille dans un bureau de l’Empire."
+    "Clouer ce navire au sol. Le Numidium, le géant de métal, avance vers la capitale, et Lucan croit qu’une résistance ne ferait qu’allonger la liste des morts.",
+    "Retrouver ensuite un guichet, des formulaires et des gens à renseigner."
   ],
   "secrets": [
-    "Il n’est pas d’accord avec son chef, l’espion Vaelor. S’il ne tenait qu’à lui, il aurait brûlé le navire une nuit où il n’y avait personne. Vaelor le lui a interdit sans dire pourquoi. La raison, c’est que l’ennemi veut que le navire arrive sur la lune et qu’il ne puisse plus en repartir.",
-    "Il lit le courrier du chantier et il raconte tout à Vaelor. Une seule chose lui échappe : une des pièces du navire se trouve au Marais noir, et le savant Irius n’en a parlé qu’aux personnages.",
-    "Au scénario 8, un greffier du palais, Tullus, vendait des noms à un inconnu qui lui rendait ses feuilles avec les fautes corrigées. Cet inconnu, c’était Lucan. Maintenant, il corrige les fautes sur les étiquettes du chantier."
+    "L’espion Vaelor, son chef, lui a interdit de brûler le navire, sans explication. Le Thalmor veut le voir arriver sur la lune et ne jamais en revenir, car le groupe y apportera le cristal dont l’archimage a besoin.",
+    "Il décachette tout le courrier. Il sait donc pour Vilverin, une des trois destinations du groupe, et rien du Marais noir, dont Irius a parlé à voix basse.",
+    "Au scénario 8, un greffier vendait des noms à un acheteur anonyme, si maniaque qu’il lui rendait ses listes corrigées. C’était lui. Il corrige maintenant les étiquettes des caisses, de sa vraie écriture, penchée à gauche."
   ],
   "useInPlay": [
-    "Montrez-le une première fois à la fin du scénario 10. C’est un nouveau, il corrige une faute sur l’étiquette d’une caisse, puis il tient la porte aux personnages.",
-    "Au scénario 11, rendez-le aimable et utile. Il apporte des draps propres et il demande des nouvelles de chacun. Plus vos joueurs l’aimeront, plus la surprise sera belle.",
-    "Les indices du scénario 11 montrent que le saboteur est gaucher, et Lucan cache qu’il l’est. Montrez-le une fois en train d’attraper un outil de la main gauche, puis passez tout de suite à autre chose.",
-    "Quand on l’accuse avec des preuves, il ne nie pas et il s’excuse. Il croit avoir sauvé des villes entières, et il se trompe, car le géant écrase aussi les gens qui ne résistent pas. Vaelor le savait et ne lui en a rien dit. S’il l’apprend, il ne trouve rien à répondre."
+    "À la fin du scénario 10, faites-le passer dans le décor. Un nouveau contrôleur corrige une étiquette et tient la porte au groupe.",
+    "Au scénario 11, un ouvrier lâche un marteau et Lucan le rattrape de la main gauche. Racontez-le une seule fois, puis changez de sujet.",
+    "Accusé avec des preuves, il pose sa plume et reconnaît tout. Caeso lui montre alors la liste d’un bourg qui dormait sans résister, et que le géant a écrasé. Vaelor ne l’avait pas averti. Lucan relit la liste, puis demande s’il peut s’asseoir."
   ],
   "hooks": [
-    "Si le groupe le prend vivant, il montre tout ce qu’il a abîmé. On trouve aussi dans ses papiers que l’archimage Vaelion Sul, le grand ennemi de la campagne, a son propre navire, l’Oiseau du soleil, et qu’il part lui aussi pour la lune.",
-    "S’il s’échappe, les personnages le retrouvent au scénario 15. Il a changé de nom et il travaille derrière un guichet, où tout le monde l’apprécie."
+    "Prisonnier, il indique chacun de ses sabotages. Ses papiers révèlent aussi l’Oiseau du soleil, le navire de l’archimage Vaelion Sul, en partance pour la lune.",
+    "En fuite, il réapparaît au scénario 15 dans un bureau, sous un autre nom. Il aide une vieille dame à écrire sa lettre et demande la permission de la terminer."
   ],
   "connections": [
     {
       "slug": "vault-warden-hestor-valens",
-      "relation": "il l’a trompé",
-      "note": "Hestor garde un dépôt où se trouve une pièce du navire. Lucan a lu la lettre que Caeso lui envoyait, puis il en a écrit une fausse qui dit le contraire. Hestor ne l’a jamais vu."
+      "relation": "sa dupe",
+      "note": "Ce gardien de dépôt a reçu un faux de sa main. Ils ne se sont jamais rencontrés."
     },
     {
       "slug": "aide-caeso-vibius",
-      "relation": "l’homme qui l’a embauché",
-      "note": "Le secrétaire Caeso s’occupe des embauches et du courrier sur le chantier. Après l’avoir engagé, il a écrit à son ancien employeur pour vérifier ses recommandations. Lucan recevait le courrier, alors il a répondu lui-même."
+      "relation": "l’employeur qu’il estime",
+      "note": "Caeso avait écrit pour vérifier ses recommandations. Lucan a intercepté la lettre et a écrit lui-même la réponse."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "son chef",
-      "note": "Cet espion du Thalmor lui envoie l’argent, les faux papiers et les ordres. Ils se sont vus une seule fois."
+      "relation": "son chef invisible",
+      "note": "Une seule rencontre, puis de l’argent, des papiers et des ordres sans raisons."
     },
     {
       "slug": "master-artificer-helvion-sarn",
-      "relation": "il le laisse accuser à sa place",
-      "note": "L’artificier Helvion revient seul la nuit sur le chantier, et les gens trouvent ça bizarre. Lucan ne fait rien pour le défendre."
+      "relation": "son bouc émissaire",
+      "note": "L’artificier travaille seul la nuit et fait un suspect idéal. Lucan s’inquiète pour son dos, sincèrement, et laisse courir les soupçons."
     }
   ],
   "tags": [
@@ -69,9 +68,9 @@
     "attaque": 12,
     "sante": 10,
     "degats": "1d6",
-    "note": "Il évite de se battre. S’il n’a pas le choix, il se met au milieu des tuyaux du navire. Un sort qui le rate crève un tuyau et blesse tout le monde autour."
+    "note": "Il fuit d’abord. Coincé, il se réfugie entre les tuyaux du cœur : un sort manqué en perce un, et tout le voisinage est brûlé."
   },
-  "voix": "Il est aimable et un peu trop poli, et il s’excuse avant de vous contredire. « Pardon, je crois qu’il manque une ligne sur ce bon. Ce n’est rien, je m’en occupe. » Quand on découvre qui il est, il continue à parler exactement sur le même ton.",
+  "voix": "Il a déjà commencé à vous rendre service quand il vous propose son aide, et il termine vos phrases si vous cherchez un mot. « Il vous manque une ligne ici. Voilà, c’est fait. Et votre épaule, elle va mieux ? » Une fois démasqué, il garde exactement le même ton.",
   "scenarios": [
     "act-iii/the-rumor-of-walk-brass",
     "act-iii/dawn-of-cyrodiil",

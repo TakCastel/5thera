@@ -11,39 +11,38 @@
     "act": "II",
     "location": "Sur un rocher, à la sortie de l’Airain creux"
   },
-  "summary": "Tomas chassait le cerf en Bordeciel, le grand pays froid du nord, jusqu’à l’hiver où il a découvert qu’un mercenaire gagnait mieux sa vie. Voilà six ans qu’il est l’archer du capitaine Cassian Vel, et il y reste parce que Cassian paie toujours et ne tue jamais sans raison.\n\nAu scénario 7, le Thalmor, le parti qui gouverne les Hauts-Elfes, a payé la troupe pour prendre aux personnages ce qu’ils ont trouvé dans une vieille ruine, l’Airain creux. Quand ils en ressortent, Tomas est couché au-dessus du chemin avec son arc, et il attend que son capitaine ait fini de parler.",
-  "appearance": "C’est un grand Nordique maigre d’une trentaine d’années, au nez qui pèle et aux yeux plissés. Sa cape a la couleur du rocher où il est couché. Ses flèches portent deux plumes grises et une rousse.",
+  "summary": "En Bordeciel, la neige bloque les villages tout l’hiver, et un chasseur de cerfs vend sa dernière peau en novembre. Tomas Rell a donc suivi un capitaine de mercenaires, Cassian Vel, pour une saison. C’était il y a six ans. Il râle depuis le premier jour et ne l’a jamais quitté.\n\nAu scénario 7, il guette la sortie d’une ruine, couché sur une corniche, son arc à côté de lui. Les personnages vont en ressortir avec les plans gravés d’un navire volant, et le Thalmor, le parti au pouvoir chez les Hauts-Elfes, les a commandés. Tomas espère que son capitaine parlera bien, parce qu’il n’aime pas tirer sur des gens fatigués.",
+  "appearance": "Un Nordique de trente ans, tout en longueur, avec un coup de soleil sur le nez. Sa cape a la couleur du rocher, et on le remarque trop tard. Une plume rousse signe chacune de ses flèches.",
   "personality": [
-    "Patient et calme quand il vise",
-    "râleur le reste du temps"
+    "Posé sur sa corniche",
+    "grognon partout ailleurs"
   ],
   "goals": [
-    "Il doit arrêter le personnage qui porte la tablette, une plaque de métal trouvée dans la ruine, avec les plans d’un navire volant et la route de la lune.",
-    "Il veut toucher sa paie et rentrer chez lui avant la neige, parce que sa mère l’attend pour réparer le toit.",
-    "Il préfère ne tuer personne, si on lui laisse le choix."
+    "Toucher sa part et rentrer avant la neige, parce que le toit de sa mère ne tiendra pas un hiver de plus.",
+    "Arrêter le porteur de la tablette dans les jambes, et ne tuer personne."
   ],
   "secrets": [
-    "Son capitaine lui a dit de viser les jambes. L’ordre écrit du Thalmor demande pourtant de tuer tous les témoins. Cassian a décidé de désobéir et il n’a pas osé en parler à Tomas.",
-    "Pour bien mesurer ses tirs, Tomas a coincé un jeton de laiton sous une pierre du sentier. Si un personnage le trouve et le déplace, sa première flèche rate."
+    "L’ordre écrit réclame la mort des témoins. Tomas l’ignore, et son capitaine n’a pas osé le lui dire.",
+    "Un jeton de laiton, sous une pierre du sentier, lui sert à régler son tir. Un personnage qui le trouve et le déplace fait manquer la première flèche."
   ],
   "useInPlay": [
-    "Tant qu’il est en haut, tout le monde doit chercher un abri. Si un personnage arrive jusqu’à lui, il jette son arc et il se rend.",
-    "Il aime beaucoup son capitaine. Si les joueurs lui lisent l’ordre de tuer les témoins, il baisse son arme et il demande des explications à Cassian, devant tout le monde."
+    "Depuis sa corniche, il oblige tout le groupe à se mettre à couvert. Au corps à corps, il lâche son arc et lève les mains.",
+    "Quand les joueurs lisent la lettre à voix haute, l’arc descend lentement. Il pose sa question de là-haut, devant tout le monde, et Cassian doit lui répondre."
   ],
   "hooks": [
-    "Si le groupe l’a épargné, il lui rendra service une fois. Une flèche à plume rousse peut, par exemple, se planter près d’un personnage avec un message.",
-    "Après le scénario 7, le Thalmor le recherche, et la mage Linneve aussi. Au scénario 9, Cassian peut demander au groupe de les cacher tous les deux. S’il accepte, ils s’installent dans l’écurie du bastion, la forteresse des personnages."
+    "Épargné, il rendra un service, un seul. Une flèche à plume rousse se plantera un jour près d’un personnage, avec un message.",
+    "Au scénario 9, le Thalmor le recherche. Cassian demandera au groupe un lit pour lui et un pour Linneve, et ils finiront dans l’écurie du bastion."
   ],
   "connections": [
     {
       "slug": "mercenary-captain-cassian-vel",
-      "relation": "son capitaine",
-      "note": "Tomas le suit depuis six ans, et il n’avait jamais eu à s’en plaindre avant cette affaire."
+      "relation": "le capitaine qu’il suit partout",
+      "note": "Depuis six ans, il lui fait entièrement confiance."
     },
     {
       "slug": "mercenary-mage-linneve",
-      "relation": "sa compagne de route",
-      "note": "Linneve est la mage de la troupe. En combat, elle lance de la fumée qui l’empêche de viser. Il le lui reproche à chaque contrat et il prend ses tours de garde quand elle dort mal."
+      "relation": "sa voisine de feu de camp",
+      "note": "Ses fumées lui gâchent chaque tir, et il s’en plaint à chaque contrat. Quand elle dort mal, il prend son tour de garde sans la réveiller."
     }
   ],
   "tags": [
@@ -57,9 +56,9 @@
     "attaque": 13,
     "sante": 12,
     "degats": "1d8",
-    "note": "Tant qu’il est en hauteur, il a +2 en Garde contre les tirs. Il vise les jambes du personnage qui porte la tablette."
+    "note": "Sur sa corniche, +2 en Garde contre les tirs. Il vise les jambes du porteur de la tablette."
   },
-  "voix": "Il parle bas et il cherche ses mots. Si on lui demande son avis, il répond par une distance. « Ils sont cinq. Non, six, il y en a un derrière. À quatre-vingts pas, à peu près. » « Moi, je veux bien, mais il faut demander au capitaine. »",
+  "voix": "Sa voix porte à peine et il mesure tout en pas. « Six. Le dernier boite. À quatre-vingts pas, disons. » Il se plaint du froid, des mules, du pain, et devient muet quand il bande son arc.",
   "scenarios": [
     "act-ii/courtesy-of-steel",
     "act-iv/resolution-activation-or-failure"

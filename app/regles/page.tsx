@@ -246,7 +246,7 @@ export default function Page() {
 
       <BookSection title="Le combat en bref">
         <p>
-          Les joueurs lancent tous les dés à vingt faces, pour frapper comme pour se protéger. Le MJ lance seulement les dégâts des ennemis. Chacun d’eux a deux chiffres : sa <strong>Garde</strong>, le DD pour le toucher, et son <strong>Attaque</strong>, le DD pour éviter ses coups.
+          Les joueurs lancent tous les dés à vingt faces, pour frapper comme pour se protéger. Le MJ lance seulement les dégâts des ennemis. Chacun d’eux a deux chiffres : sa <strong>Garde</strong>, le DD pour le toucher, et son <strong>Attaque</strong>, le DD pour éviter ses coups. Les dégâts font baisser la <strong>Santé</strong>, vos points de vie.
         </p>
         <ul>
           <li><strong>Qui commence.</strong> Test de Perception DD 12. En cas de réussite, vous jouez avant les ennemis, sinon après eux.</li>
@@ -381,7 +381,7 @@ export default function Page() {
           <li><strong>Du bruit.</strong> La porte s’ouvre en grinçant, et quelqu’un l’a entendue.</li>
           <li><strong>Du temps perdu.</strong> La serrure a résisté, et des gardes arrivent au bout du couloir.</li>
           <li><strong>Un outil abîmé.</strong> Le crochet casse, ou la corde reste coincée en haut du mur.</li>
-          <li><strong>Un bobo.</strong> Le personnage perd 1d4 points de Santé, ses points de vie.</li>
+          <li><strong>Un bobo.</strong> Le personnage perd 1d4 points de Santé.</li>
           <li><strong>Une dette.</strong> Un témoin accepte de se taire, contre un service à rendre plus tard.</li>
         </ul>
 

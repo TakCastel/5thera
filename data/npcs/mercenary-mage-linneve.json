@@ -11,39 +11,39 @@
     "act": "II",
     "location": "Le goulet, à la sortie de l’Airain creux"
   },
-  "summary": "Depuis l’enfance, Linneve entend parfois une note très basse que personne d’autre n’entend. On ne l’a jamais crue. Elle étudiait la magie à Haltevoie, mais sa famille n’a plus pu payer, alors elle s’est engagée pour une saison dans la troupe de mercenaires du capitaine Cassian Vel, et plusieurs années ont passé.\n\nCette note vient de l’éthérium, un cristal bleu presque introuvable, et les personnages en ont un morceau dans leurs sacs quand la troupe leur barre la route, au scénario 7. Le Thalmor, le parti qui gouverne les Hauts-Elfes, a payé pour qu’on le leur prenne. Tandis que Cassian négocie, Linneve entend d’où vient le chant et tourne la tête vers le bon sac.",
-  "appearance": "C’est une petite Bretonne pâle et cernée, qui n’a pas encore trente ans, aux cheveux bruns coupés court. Elle porte une armure trop grande par-dessus une robe de voyage tachée. Elle penche souvent la tête sur le côté pour écouter quelque chose.",
+  "summary": "Enfant, Linneve demandait qui chantait. Personne ne chantait, et on a fini par la faire taire. Elle entend une note très grave que les autres n’entendent pas. À l’école de magie de Haltevoie, elle espérait une explication, mais sa famille n’a plus pu payer. Elle a rejoint les mercenaires de Cassian Vel, le temps d’une saison qui dure encore.\n\nAu scénario 7, la troupe attend le groupe devant une ruine pour lui prendre un cristal d’éthérium. Pendant que son capitaine négocie, la note recommence, à dix pas, dans un sac. Linneve comprend enfin ce qu’elle entend depuis vingt ans, et elle va devoir choisir entre sa troupe et la seule réponse qu’on lui ait jamais donnée.",
+  "appearance": "Vingt-huit ans, pâle, des cernes, les cheveux bruns taillés aux ciseaux de voyage. Elle flotte dans une cuirasse d’occasion passée sur sa robe d’étudiante. Elle penche la tête pour écouter quelque chose que vous n’entendez pas.",
   "personality": [
-    "Discrète et concentrée",
-    "curieuse, même quand elle ne devrait pas"
+    "Rêveuse et appliquée",
+    "d’une curiosité dangereuse"
   ],
   "goals": [
-    "Elle veut toucher sa paie et finir ses études.",
-    "Elle voudrait savoir d’où vient la note qu’elle entend, et rencontrer enfin quelqu’un qui la croie."
+    "Payer sa dernière année d’études.",
+    "Trouver l’origine de cette note, et une personne qui la croie."
   ],
   "secrets": [
-    "Elle entend l’éthérium à moins de dix pas. Si les joueurs donnent un faux cristal à Cassian et gardent le vrai dans un sac, elle s’en aperçoit.",
-    "Elle sent que Cassian cache quelque chose à sa troupe. Elle a raison : le Thalmor lui a aussi ordonné de tuer tous les témoins, et il n’a pas osé le dire."
+    "Elle entend l’éthérium dans un rayon de dix pas. Un faux cristal ne la trompe donc jamais si le vrai est resté dans un sac.",
+    "Elle a remarqué que Cassian évite ses questions depuis ce contrat. Il lui cache l’ordre de tuer les témoins."
   ],
   "useInPlay": [
-    "Quand le groupe discute avec Cassian, elle regarde les sacs au lieu de regarder les gens. Dites-le aux joueurs et laissez-les se demander pourquoi.",
-    "Si un personnage la croit quand elle parle de sa note et lui laisse tenir le cristal un moment, elle ne dira rien à Cassian.",
-    "En combat, elle reste loin et elle lance de la fumée. Si quelqu’un arrive jusqu’à elle, elle se rend."
+    "Pendant la discussion, fixez le sac d’un joueur, jamais son visage. Il finira par vous demander pourquoi.",
+    "Un personnage qui la croit et lui prête le cristal une minute gagne son silence. Laissez-la fermer les yeux et décrivez ce qu’elle écoute.",
+    "Au combat, elle remplit le goulet de fumée et reste au fond. Elle se rend au premier adversaire qui l’atteint."
   ],
   "hooks": [
-    "Si le groupe la capture, elle raconte tout. Elle dit même que Cassian a rendez-vous avant l’aube dans une auberge de montagne, pour livrer ce qu’il a pris.",
-    "Si elle est libre, elle peut écrire au groupe quelques semaines plus tard. Elle entend de nouveau la note, beaucoup plus fort, du côté de la mer. C’est la grosse pierre d’éthérium du port d’Anvil, que les personnages vont chercher au scénario 9."
+    "Prisonnière, elle dit tout ce qu’elle sait, y compris le rendez-vous de Cassian avant l’aube, dans l’auberge du col.",
+    "Libre, elle écrit quelques semaines plus tard. La note revient, énorme, du côté de la mer. C’est l’éthérium d’Anvil, au centre du scénario 9."
   ],
   "connections": [
     {
       "slug": "mercenary-captain-cassian-vel",
-      "relation": "son capitaine",
-      "note": "Elle compte sur lui pour ramener tout le monde vivant."
+      "relation": "le capitaine qui l’a recueillie",
+      "note": "Il a promis de la ramener vivante de chaque contrat, et il a tenu jusqu’ici."
     },
     {
       "slug": "mercenary-archer-tomas-rell",
-      "relation": "son compagnon de route",
-      "note": "Tomas est l’archer de la troupe. Quand elle a mal dormi, il prend son tour de garde et il n’en parle pas."
+      "relation": "son râleur préféré",
+      "note": "L’archer maudit sa fumée le jour et veille à sa place la nuit."
     }
   ],
   "tags": [
@@ -57,9 +57,9 @@
     "attaque": 14,
     "sante": 12,
     "degats": "1d10",
-    "note": "Elle reste loin de l’ennemi et elle lance de la fumée au premier tour."
+    "note": "Elle garde ses distances et commence par sa fumée."
   },
-  "voix": "Elle a une voix douce et elle ne finit pas toujours ses phrases. Parfois, elle répond à la question d’avant. « Pardon, vous disiez ? » « Il y a un bruit, là, dans votre sac. Non, rien. Enfin, si. »",
+  "voix": "Elle s’arrête au milieu de ses phrases pour écouter, puis répond à la question précédente. « Pardon ? Oui, cinq jours. Il y a quelque chose, dans votre sac, qui… non, rien. Si. Ça chante. »",
   "scenarios": [
     "act-ii/courtesy-of-steel",
     "act-iv/resolution-activation-or-failure"

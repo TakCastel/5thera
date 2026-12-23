@@ -12,56 +12,56 @@
     "act": "III",
     "location": "Le bastion, la forteresse du groupe"
   },
-  "summary": "L’Empire envoyait autrefois des explorateurs vers les lunes. On les appelait les Mananautes, et presque plus personne n’y croit. Irius Quill leur a consacré vingt ans de sa vie, au milieu des vieux registres et des moqueries de ses collègues.\n\nAu scénario 10, le Thalmor, le parti qui gouverne les Hauts-Elfes, fait marcher contre l’Empire un géant de métal, le Numidium. Irius est le seul à savoir comment l’arrêter : il faut voler jusqu’à la lune et y réveiller une très vieille machine. On lui confie donc le chantier du navire, à lui qui n’a jamais commandé personne. Il est ravi qu’on ait besoin de lui, et il a très peur de s’être trompé dans un calcul.",
-  "appearance": "C’est un grand Impérial maigre et voûté, d’une soixantaine d’années, mal rasé, avec des yeux cernés derrière des lunettes rayées. Il porte tellement de livres que ses poches pendent, et il ne sait parler qu’en marchant.",
-  "voix": "Il parle vite, il commence par la conclusion et revient ensuite en arrière. « On ne peut pas partir mardi. Pardon. Je veux dire que j’ai refait le calcul, et mardi, c’est trop tôt. »",
+  "summary": "Des navires impériaux ont volé jusqu’aux lunes, autrefois, avec à leur bord des explorateurs appelés les Mananautes. Irius Quill le répète depuis vingt ans, et ses collègues se moquent de lui. Il a continué ses calculs tout seul, et l’Empire vient d’en avoir besoin.\n\nAu scénario 10, le Numidium, un géant de métal, marche sur l’Empire. Irius croit avoir deviné comment on l’arrête, mais il s’est déjà trompé en public et il n’ose pas le dire. Il envoie donc les personnages interroger trois témoins à sa place. On lui a confié le chantier du navire volant, sans aucune expérience du commandement, et il remercie chaque ouvrier par peur de mal faire.",
+  "appearance": "Un grand Impérial voûté, la soixantaine mal rasée, des verres rayés sur le nez et des livres plein les poches. Il marche en parlant, se cogne aux échelles et leur demande pardon.",
+  "voix": "La conclusion sort en premier, puis il se corrige et retrouve le début. « On ne peut pas partir mardi. Enfin, si, mais on en mourrait. Attendez. Je reprends au soir de la lune. » Quand il connaît une mauvaise nouvelle, il la dit tout de suite.",
   "personality": [
-    "Précis et agité",
-    "incapable de cacher une mauvaise nouvelle"
+    "Rigoureux et agité",
+    "honnête, même quand il ferait mieux de se taire"
   ],
   "goals": [
-    "Il veut trouver la machine de Masser, la grande lune rouge. Le géant s’arrête tant que Masser est visible dans le ciel, mais la lune va bientôt disparaître pendant trois jours, et il marchera alors sans s’arrêter. Il faut réveiller la machine avant.",
-    "Il veut réunir les carnets des Mananautes avant que le Thalmor mette la main dessus.",
-    "Il veut que les personnages arrivent vivants sur la lune, et surtout qu’ils en reviennent. Les derniers navires des Mananautes ne sont jamais rentrés, et il n’a jamais su pourquoi."
+    "Réveiller la machine de Masser, la grande lune rouge, avant la nouvelle lune. Le géant se fige quand Masser brille dans le ciel. Elle s’effacera bientôt pendant trois jours, et rien ne le retiendra plus.",
+    "Faire revenir tout le monde. Les derniers Mananautes ont quitté Masser et ne sont jamais arrivés, et il en a cherché la trace pendant vingt ans."
   ],
   "secrets": [
-    "À la bibliothèque, quelqu’un emprunte les mêmes livres que lui, toujours une semaine plus tôt. Il ne sait pas qui, et ça lui fait peur. Ce sont les espions de l’archimage Vaelion Sul, le grand ennemi de la campagne, qui cherche la même machine.",
-    "Il possède un carnet de Mananaute qui parle de la machine, mais quelqu’un en a arraché une page. Elle disait ce que la machine coûte à ceux qui s’en servent. Irius veut la retrouver et redoute de la lire. C’est Vaelion qui l’a."
+    "Un inconnu emprunte ses livres une semaine avant lui. Il s’agit des espions de Vaelion Sul, l’archimage ennemi, sur la piste de la même machine.",
+    "Une page manque à son carnet de Mananaute, juste après les mots « quant au prix ». Il voudrait la lire et redoute de la trouver. Vaelion la porte dans sa manche."
   ],
   "useInPlay": [
-    "Faites-le aimer à vos joueurs dès le scénario 10. Il s’excuse sans arrêt et il remercie chaque ouvrier. Il peut mourir au scénario 11, pendant le dernier essai du navire, et vos joueurs doivent avoir envie de se jeter à son secours.",
-    "Il dit toujours la vérité sur les dangers du voyage, même quand on lui ordonne de se taire. Servez-vous de lui chaque fois que vous voulez prévenir les joueurs d’un risque.",
-    "Sur la lune, il saute de joie dès sa sortie, retombe de travers et se foule la cheville. Il doit rester à bord, mais il continue de parler au groupe, parce que sa voix sort du fragment, le petit cristal bleu que les personnages emportent avec eux."
+    "Au scénario 10, ne donnez jamais la solution par sa bouche. Les joueurs la trouvent en interrogeant les témoins, et il la leur fait répéter, ravi de l’entendre d’une autre voix que la sienne. S’ils sèchent, il la livre, puis perd deux jours à la vérifier. Cochez une case.",
+    "Faites-lui des amis à la table. Pendant le dernier essai du scénario 11, il retient à mains nues une pièce brûlante, et il en mourra peut-être si aucun joueur ne se précipite.",
+    "Chaque danger que vous devez annoncer aux joueurs peut passer par lui. Il préviendrait tout le monde même si on le lui interdisait.",
+    "Son premier bond sur la lune finit par une cheville foulée. Il reste à bord au scénario 13, et sa voix sort du fragment, le cristal bleu emporté par le groupe."
   ],
   "hooks": [
-    "Un officier lui reproche d’effrayer tout le monde avec ses calculs, et Irius ne sait pas se défendre. Voyez si un personnage le fait pour lui.",
-    "Au scénario 15, il faut peut-être que quelqu’un reste sur la lune jusqu’à la fin de sa vie. Irius dit oui beaucoup trop vite. Sa sœur travaille à l’hospice de la capitale et elle lui manquerait, mais il ne l’avoue que si on insiste."
+    "Un officier l’accuse de démoraliser le chantier avec ses calculs. Irius lui donne raison. Regardez si un personnage prend sa défense.",
+    "Au scénario 15, on peut lui demander de garder la machine jusqu’à sa mort. Il accepte avant la fin de la question et jure que personne ne lui manquera. Il ment, il a une sœur à l’hospice de la capitale. Il est aussi le seul à savoir calculer une traversée."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
-      "relation": "une collègue qui voudrait l’embaucher",
-      "note": "Elle dirige des mages au Synode, une grande école de magie. Elle lui propose un poste tous les mois, et tous les mois il refuse poliment."
+      "relation": "sa recruteuse obstinée",
+      "note": "Cette magistère du Synode, une école de mages, l’invite tous les mois à la rejoindre. Il décline poliment, et elle se vexe."
     },
     {
       "slug": "whisper-agent-silene-noct",
-      "relation": "elle veille sur lui",
-      "note": "Silene est une espionne. La nuit, elle monte la garde près de lui sans le lui dire, et il croit qu’elle dort mal."
+      "relation": "sa gardienne secrète",
+      "note": "L’espionne passe ses nuits près de son bureau. Il la croit insomniaque."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "il le fait surveiller",
-      "note": "Cet espion du Thalmor fait ouvrir son courrier. Irius s’en est aperçu et s’en plaint à tout le monde, sauf à Caeso, qui s’occupe des lettres et qui aurait pu l’aider."
+      "relation": "son lecteur indiscret",
+      "note": "L’espion du Thalmor fait ouvrir ses lettres. Irius l’a compris et s’en plaint à tout le chantier, sauf à Caeso, responsable du courrier."
     },
     {
       "slug": "master-artificer-helvion-sarn",
-      "relation": "son compagnon de travail",
-      "note": "Irius a les idées et Helvion les construit. Quand ils se penchent sur le même croquis, ils peuvent en oublier de manger."
+      "relation": "son complice",
+      "note": "L’un dessine, l’autre construit. Devant un croquis, ils oublient de manger."
     },
     {
       "slug": "archmage-vaelion-sul",
-      "relation": "il voudrait l’avoir de son côté",
-      "note": "L’archimage sait ce que vaut Irius et il aimerait le faire travailler pour lui."
+      "relation": "son admirateur ennemi",
+      "note": "L’archimage prend ses travaux au sérieux et voudrait le recruter."
     }
   ],
   "tags": [

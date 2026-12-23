@@ -12,52 +12,51 @@
     "act": "I",
     "location": "Fort Brisegrès, la cellule d’en face"
   },
-  "summary": "S’rifa est une contrebandière khajiite. Les Khajiits sont un peuple d’hommes-chats, et ils croient que les deux lunes décident du corps de chaque enfant le soir de sa naissance. Pendant des années, elle a fait passer sa marchandise par un passage secret dans les murs de Fort Brisegrès, et elle payait le gardien Brolin pour qu’il ferme les yeux. Il a pris peur et il l’a dénoncée.\n\nAu début de la campagne, elle est donc enfermée dans la cellule d’en face des personnages. Depuis cette trahison, elle se méfie de tout le monde, et elle s’attache pourtant très vite aux gens qui la traitent bien. Elle leur vole quand même des petites choses. Si le groupe l’emmène, elle peut devenir sa meilleure alliée de l’acte I, à condition que personne ne la vende une deuxième fois.",
-  "appearance": "C’est une Khajiite maigre d’une trentaine d’années, au pelage gris encore sali par le cachot. Elle porte une veste d’homme trop grande, dont elle a recousu la doublure. Elle a une oreille déchirée et de grands yeux jaunes, et ses doigts touchent à tout.",
-  "voix": "Elle ne dit jamais « je », elle dit « S’rifa ». Elle se plaint beaucoup et elle change de sujet quand une question la gêne. « S’rifa a froid. Vous n’avez pas une couverture ? Rien ? » « Non mais vous avez vu l’heure ? On y va ? »",
+  "summary": "« S’rifa a tout payé, tout bien payé ! » Elle avait un mois de retard. Cette contrebandière khajiite, du peuple des hommes-chats, versait une part au gardien Brolin pour utiliser le passage secret de Fort Brisegrès. Il a eu peur, il l’a dénoncée, et la voilà dans le cachot en face des personnages.\n\nAu scénario 1, l’attaque arrache sa grille. Elle est libre et n’ose pas monter seule. Elle propose donc d’ouvrir leur cellule, à condition de marcher derrière eux. On l’a si souvent vendue qu’elle s’attend à la prochaine fois. Un groupe qui la traite correctement gagne une guide, une copie de carte et une amie qui lui fait les poches.",
+  "appearance": "La trentaine, efflanquée, un pelage gris où il reste de la paille du cachot. Une oreille fendue, deux yeux jaunes, une veste d’homme trop vaste dont la doublure a été recousue à la hâte. Ses pattes soupèsent tout ce qui traîne.",
+  "voix": "Jamais « je », toujours « S’rifa ». Elle se plaint pour gagner du temps et change de sujet quand on approche de sa veste. « Quoi ? S’rifa a froid, c’est tout. Vous ne finissez pas votre pain ? »",
   "personality": [
-    "Maligne, et toujours prête à saisir une occasion",
-    "courageuse quand elle n’a plus le choix"
+    "Rusée et geignarde",
+    "courageuse au pied du mur"
   ],
   "goals": [
-    "Elle veut sortir du fort vivante, si possible avec quelque chose qui se vend cher.",
-    "On l’a déjà dénoncée plusieurs fois et elle ne veut plus que ça arrive. Si elle croit que le groupe va la trahir, elle s’en va."
+    "Sortir de là avec toutes ses oreilles, et si possible un objet de valeur.",
+    "Ne plus jamais être livrée à des soldats. Au moindre signe de trahison, elle s’évapore."
   ],
   "secrets": [
-    "Trois semaines avant l’évasion, quand elle circulait encore librement la nuit dans le fort, elle est tombée sur trois feuilles volées au Thalmor, le parti qui gouverne les Hauts-Elfes. On les appelle « le dossier ». L’une d’elles est une carte qui mène à une ruine, l’Airain creux. Elle a cru à un trésor et elle l’a recopiée. La copie est cousue dans sa veste, et si les joueurs perdent le dossier, elle leur permet de continuer l’aventure.",
-    "Elle a lu les deux autres feuilles et elle peut les raconter. L’une est une longue liste de morceaux de machines, livrés près d’Alinor, la capitale des Hauts-Elfes. L’autre ordonne de faire taire tous ceux qui ont lu ces papiers. Elle est signée Vaelion Sul, le grand ennemi de la campagne, que les joueurs ne connaissent pas encore.",
-    "Le dossier était fermé par un cachet, trois plumes autour d’un œil. Elle a déjà transporté des caisses avec ce dessin. Elle connaît deux personnes qui posaient des questions dessus, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle."
+    "Trois semaines avant l’attaque, avant son arrestation, elle fouillait la nuit les affaires des prisonniers. Elle y a trouvé « le dossier », trois feuilles volées au Thalmor, le parti au pouvoir chez les Hauts-Elfes. Elle a recopié la carte en croyant à un trésor, puis recollé le cachet. La copie est dans sa doublure. Elle sauve la campagne si le groupe perd l’original.",
+    "Elle se rappelle les deux autres feuilles : une commande de pièces de machines, à livrer près d’Alinor, et un ordre de faire taire les lecteurs de ces comptes, signé Vaelion Sul. Ce nom, celui du grand ennemi, ne dit encore rien à personne.",
+    "Autrefois, elle a transporté des caisses au même cachet, trois plumes autour d’un œil. Deux personnes l’interrogeaient à ce sujet, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle."
   ],
   "useInPlay": [
-    "Au scénario 1, sa grille tombe et elle est libre, mais elle a peur de monter toute seule. Elle propose au groupe d’ouvrir sa cellule avec son épingle s’il l’emmène et s’il passe devant. S’il part sans elle, elle s’en souviendra.",
-    "Au scénario 2, elle guide le groupe dans la montagne. Quand quelqu’un parle du dossier, faites-la toucher la doublure de sa veste et changer de sujet. Un joueur attentif comprendra qu’elle cache quelque chose.",
-    "Elle échange toujours, elle ne donne jamais. Pour montrer sa carte ou pour donner les deux noms, elle veut qu’on lui promette un service à voix haute. Une seule promesse suffit pour les deux.",
-    "Elle se fâche si le groupe est parti sans elle, s’il a donné son nom aux Hauts-Elfes, ou s’il a livré Fenn, le jeune soldat blessé du scénario 2. Elle vend alors sa copie de la carte au faussaire Riven Sloane, et c’est lui qui aide le groupe à sa place."
+    "Pendant la fuite, au scénario 2, portez la main à votre propre veste chaque fois qu’on parle du dossier. Un joueur finira par le remarquer.",
+    "Rien n’est gratuit chez elle. La carte et les deux noms valent un service, promis à voix haute, un seul pour le tout. Si on refuse au scénario 3, elle boude près du puits et le faussaire Riven prend sa place.",
+    "Trois fautes la perdent : partir du cachot sans elle, donner son nom aux soldats, ou faire crier le jeune blessé Fenn pour servir d’appât. Elle vend alors sa copie à Riven pour deux septims."
   ],
   "hooks": [
-    "Elle vient réclamer son service au scénario 8. À la capitale, il existe un papier qui permet à n’importe quel soldat de l’arrêter. Elle demande au groupe de le trouver et de le brûler. S’il refuse, elle se paie autrement et vend l’adresse de sa cachette à une dame aux gants fins, sans savoir que c’est une espionne du Thalmor.",
-    "Quand elle dit au revoir au groupe, à la fin du scénario 3, elle vole un petit objet à un personnage. Notez lequel. Elle vient le rendre au scénario 15, affreusement gênée."
+    "Au scénario 8, elle réclame son dû. Une feuille du palais autorise n’importe quel soldat à la remettre en cage, et le groupe doit la brûler. S’il refuse, elle vend l’adresse de leur cachette à une dame aux gants fins, sans savoir qu’elle renseigne le Thalmor.",
+    "À la fin du scénario 3, elle dit au revoir à tout le monde et vole un petit objet. Notez à qui. Elle le rapporte au scénario 15, les yeux sur ses pieds."
   ],
   "connections": [
     {
       "slug": "mara-lys",
-      "relation": "une aubergiste qu’elle connaît bien",
-      "note": "Mara-Lys tient le Seau percé, l’auberge du village de Puits-Maigre. S’rifa y dort souvent et elle en connaît toutes les cachettes."
+      "relation": "son auberge favorite",
+      "note": "S’rifa dort souvent au Seau percé et en connaît toutes les cachettes."
     },
     {
       "slug": "warden-brolin",
-      "relation": "le gardien qui l’a trahie",
-      "note": "Elle avait un mois de retard dans ses paiements, il a eu peur et il l’a dénoncée. Elle le regarde droit dans les yeux chaque fois qu’elle le croise."
+      "relation": "son traître",
+      "note": "Elle l’a payé, il l’a vendue. Elle le regarde bien en face, et il évite ses yeux."
     },
     {
       "slug": "riven-sloane",
       "relation": "son concurrent",
-      "note": "Ce faussaire fait aussi de la contrebande. Ils se volent des clients, et ils s’entraident en cas d’ennuis."
+      "note": "Ils se volent des clients, et s’entraident quand la garde approche."
     },
     {
       "slug": "caravan-master-razzir",
-      "relation": "elle a entendu parler de lui",
-      "note": "Ce marchand khajiit cache des fugitifs dans ses chariots, et il fait payer cher son silence."
+      "relation": "une réputation",
+      "note": "Ce marchand khajiit cache des fugitifs sous ses tapis. S’rifa a entendu dire qu’il fait payer cher son silence."
     }
   ],
   "tags": [
@@ -78,6 +77,6 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Elle se bat avec ses griffes et un couteau. Elle préfère s’enfuir, et en général elle y arrive."
+    "note": "Griffes, couteau, et surtout la fuite."
   }
 }

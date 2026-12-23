@@ -11,62 +11,62 @@
     "act": "II",
     "location": "La réunion secrète en ville, puis la sortie de l’Airain creux"
   },
-  "summary": "Cassian Vel était soldat dans la Légion, l’armée de l’Empire, et il l’a quittée le jour où on a cessé de le payer. Il commande maintenant une petite troupe de mercenaires, et on sait dans plusieurs provinces qu’il tient parole et qu’il ramène ses gens vivants.\n\nAu scénario 7, le Thalmor, le parti qui gouverne les Hauts-Elfes, lui offre une fortune pour prendre aux personnages une tablette de métal et un petit cristal bleu, le fragment, qu’ils viennent de trouver dans une ruine. L’ordre dit aussi de tuer tous les témoins. Cassian a accepté le travail, il a caché cette ligne à ses compagnons, et il attend le groupe à la sortie en espérant que tout le monde rentrera chez soi.",
-  "appearance": "C’est un Impérial solide d’une quarantaine d’années, à la barbe courte et aux tempes grises, dans une armure ancienne mais bien astiquée. Il porte à la main droite une grosse bague gravée de trois plumes autour d’un œil, la marque secrète du Thalmor. On la lui a prêtée pour qu’on lui obéisse, et il la cache dès qu’on la regarde.",
+  "summary": "« Il y a des blessés ? » Cassian Vel commence toujours par là, même face à ceux qu’il vient dépouiller. Ancien soldat de la Légion, parti après des mois sans solde, il commande une petite troupe de mercenaires. Il en a enterré assez pour se méfier des victoires.\n\nLe Thalmor, le parti au pouvoir chez les Hauts-Elfes, l’a engagé pour vider une ruine, l’Airain creux. Les joueurs peuvent l’apercevoir au scénario 4, à une réunion secrète. Le groupe y est arrivé avant lui. Au scénario 7, il l’attend donc à la sortie, avec un ordre de tuer les témoins dans sa poche et l’intention de n’en rien faire.",
+  "appearance": "Quarante ans et des poussières, les tempes déjà grises, une vieille armure entretenue avec soin. Une grosse bague toute neuve jure avec le reste : un œil entre trois plumes, l’emblème secret de ses employeurs. Ils la lui ont prêtée, et il la tourne vers sa paume quand on la regarde.",
   "personality": [
-    "Calme, et poli même quand il menace",
-    "attaché à ses gens plus qu’il ne le dit"
+    "Courtois et las",
+    "prêt à perdre sa paie plutôt qu’un de ses compagnons"
   ],
   "goals": [
-    "Il doit livrer la tablette et le cristal avant l’aube. Un jeune courrier haut-elfe l’attend dans une auberge de montagne, à deux heures de marche.",
-    "Il veut régler l’affaire sans combat. Un blessé coûte cher, et il s’en veut toujours après.",
-    "Il veut ramener toute sa troupe et ne plus jamais travailler pour ces gens-là."
+    "Remettre la tablette de métal et le fragment, un petit cristal bleu, à un courrier avant l’aube, dans une auberge du col, à deux heures de marche.",
+    "Conclure sans un coup d’épée.",
+    "Finir ce contrat et ne plus jamais en signer un avec ces gens."
   ],
   "secrets": [
-    "L’ordre de tuer les témoins est dans la poche de sa veste. Il a décidé de désobéir, et il n’a pas osé le dire à ses deux compagnons, l’archer Tomas et la mage Linneve.",
-    "Il ne sait pas à quoi serviront la tablette et le cristal. Dans les affaires du groupe, il y a aussi un journal écrit par les Dwemers, le peuple qui a construit la ruine. S’il tombe dessus, il le repose, parce que personne ne le lui a demandé."
+    "Sa lettre d’ordres se trouve dans sa veste. Il ne peut pas la brûler, car le courrier la réclamera. Ni l’archer Tomas ni la mage Linneve n’en connaissent la dernière ligne.",
+    "Le groupe possède aussi un journal dwemer, écrit par les ingénieurs disparus de la ruine. Personne n’en a parlé à Cassian. S’il le trouve, il le laisse au groupe."
   ],
   "useInPlay": [
-    "Au scénario 7, il accepte presque n’importe quel marché plutôt que de se battre. Jouez-le embarrassé, et laissez parler les joueurs aussi longtemps qu’ils ont des idées.",
-    "Quand quelqu’un dit le mot « témoin », sa main va toute seule vers la poche de sa veste. Décrivez ce geste aux joueurs qui l’observent, il leur dira où est la lettre.",
-    "S’il doit vraiment se battre, il dit « Dommage » et il tire son épée. Quand il a perdu la moitié de sa Santé, il la pose et il demande à partir avec ses blessés.",
-    "Il a peut-être capturé Yara, la guide du groupe. Dans ce cas, il la libère à la fin, quoi qu’il arrive."
+    "Il accepte presque tous les marchés. Vos joueurs chercheront le piège, et vous pouvez leur laisser le temps de le chercher.",
+    "Au mot « témoin », sa main se pose sur la poche de sa veste. Faites le geste vous-même, sans le commenter.",
+    "Si les armes sortent, il soupire « Dommage » et charge le porteur du sac. À la moitié de sa Santé, il rend son épée et demande la permission d’emporter ses blessés.",
+    "Yara, la guide du groupe, est peut-être sa prisonnière. Il la libérera de toute façon."
   ],
   "hooks": [
-    "Si le groupe l’a quitté en bons termes, il est à Anvil, un port de l’Empire, au scénario 9. Il demande aux personnages de loger Tomas et Linneve, que le Thalmor recherche. S’ils lui devaient un service depuis le scénario 7, c’est ce soir-là qu’il le réclame.",
-    "Si le groupe l’a humilié en lui prenant ses armes et ses mules après l’avoir battu, il est retourné travailler pour le Thalmor. Au scénario 9, il commande les voleurs qui viennent prendre à Anvil une grosse pierre magique. S’il échoue, on le pendra avec Tomas et Linneve. Il peut encore changer de camp si les personnages promettent de les abriter.",
-    "À la fin de la campagne, s’il est devenu l’ami du groupe, il tient une auberge avec Tomas et Linneve."
+    "Quitté en bons termes, il cherche au scénario 9 deux lits pour Tomas et Linneve, dans le port d’Anvil. Si le groupe lui devait un service, il le réclame ce soir-là.",
+    "Désarmé et humilié, il a dû reprendre du service chez le Thalmor. Il mène alors le vol d’une pierre magique à Anvil, sous la menace d’une corde pour lui et ses compagnons. La promesse d’un abri peut le retourner.",
+    "Au scénario 15, il tient une auberge, et des torchons sèchent sur son épée."
   ],
   "connections": [
     {
       "slug": "inquisitor-syllandil",
-      "relation": "l’homme qui l’a engagé",
-      "note": "Syllandil est inquisiteur du Thalmor. Il lui a remis l’ordre écrit et la bague."
+      "relation": "son employeur",
+      "note": "L’inquisiteur l’a recruté, et lui a remis la bague avec l’ordre écrit."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "il lui apporte ses consignes",
-      "note": "Cet espion du Thalmor lui répète sans arrêt de se dépêcher. Les deux hommes ne s’aiment pas."
+      "relation": "son contremaître",
+      "note": "Cet espion lui répète de se dépêcher sans jamais lui dire pourquoi. Les deux hommes ne s’aiment pas."
     },
     {
       "slug": "archmage-vaelion-sul",
-      "relation": "il a signé son ordre",
-      "note": "Vaelion dirige toute l’affaire, et c’est le grand ennemi de la campagne. Cassian ne l’a jamais vu et ne connaît que ses initiales, V. S., au bas de la lettre."
+      "relation": "une signature",
+      "note": "Il ne connaît du grand ennemi de la campagne que deux initiales, V. S., et une phrase sur le ciel."
     },
     {
       "slug": "mercenary-archer-tomas-rell",
-      "relation": "son archer",
-      "note": "Tomas le suit depuis six ans. Cassian s’en veut de lui cacher l’ordre de tuer les témoins."
+      "relation": "son archer et sa mauvaise conscience",
+      "note": "Il lui a caché l’ordre, pour la première fois en six ans."
     },
     {
       "slug": "mercenary-mage-linneve",
-      "relation": "sa mage",
-      "note": "Quand il hésite, c’est à elle qu’il demande conseil."
+      "relation": "sa conseillère",
+      "note": "Il la consulte quand il doute, et cette fois il a évité de le faire."
     },
     {
       "slug": "guide-yara-stonepath",
-      "relation": "il peut la capturer",
-      "note": "Yara a guidé le groupe jusqu’à la ruine. Si Cassian l’attrape, il veille à ce qu’elle mange et qu’elle ait chaud, et il compte sur elle pour que le groupe accepte de discuter."
+      "relation": "son otage éventuelle",
+      "note": "Elle aura une couverture et le premier bol de soupe. Il compte sur elle pour ouvrir la discussion."
     }
   ],
   "tags": [
@@ -80,9 +80,9 @@
     "attaque": 14,
     "sante": 22,
     "degats": "1d8",
-    "note": "Deux attaques par tour. Il se retire dès qu’il est à 11 de Santé ou moins."
+    "note": "Deux attaques par tour. Il arrête le combat à 11 de Santé."
   },
-  "voix": "Il parle posément, il vouvoie presque tout le monde et il s’excuse avant de dire une chose désagréable. « Je suis désolé, mais je vais devoir vous le demander. » « Il n’y a pas de blessé ? Bon. Alors on peut encore discuter. »",
+  "voix": "Il s’excuse avant chaque mauvaise nouvelle, et la donne ensuite sans détour. « Je suis désolé. J’ai un archer là-haut. Je préfère que vous le sachiez maintenant. » Il vouvoie ses ennemis et tutoie ses compagnons.",
   "scenarios": [
     "act-ii/city-of-paper-and-quiet-knives",
     "act-ii/courtesy-of-steel",

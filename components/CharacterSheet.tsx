@@ -95,7 +95,7 @@ export function CharacterSheet({ character: pc }: { character: PlayerCharacter }
             ))}
           </div>
           <div className="character-sheet-cols-2">
-            <SheetLine label="Savoir" value={pc.savoir.trim() ? `${pc.savoir.trim()} +4` : ''} />
+            <SheetLine label="Savoir" value={pc.savoir.trim() ? `${pc.savoir.trim()} +${4 + pc.savoirProgress}` : ''} />
             <SheetLine label="Sang-froid" value={`+${getComposure(pc)}`} />
           </div>
           <p className="character-sheet-note">

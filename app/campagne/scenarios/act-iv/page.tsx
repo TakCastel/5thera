@@ -127,7 +127,7 @@ export default function Page() {
           Les lunes prennent le choc, elles aussi. La mer, qui les suit, monte et noie des ports entiers. La magie s’affaiblit pendant des années, et des malades que des sorts gardaient en vie meurent. Le géant écrase en tombant le village qui se trouve sous son pied, mais les habitants ont eu la nuit pour partir.
         </p>
         <p>
-          Il faut le faire avant l’aube. Au lever du jour, la machine lâche le géant, et la casser n’abîmerait plus que les lunes.
+          Il faut le faire avant l’aube, car au lever du jour, la machine lâche le géant, et la casser n’abîmerait plus que les lunes. Si quelqu’un s’assoit dans le siège, le groupe gagne trois jours pour faire évacuer quelques ports. Passé ce délai, détruire la machine tue aussi la personne qui s’y est assise.
         </p>
         <BookHeading>Laisser quelqu’un dans le siège</BookHeading>
         <p>
@@ -137,7 +137,7 @@ export default function Page() {
           S’il se lève, ou s’il meurt sans que quelqu’un prenne la suite, le géant se reconstruit. On peut venir le relayer, car le cristal garde la machine éveillée pendant l’échange. Quelques instants l’usent à peine, mais la nuit de la bataille l’aura vidé, et il lui faudra un an pour se remplir. Et comme le géant obéit à la personne assise, le groupe doit choisir quelqu’un en qui il a confiance.
         </p>
         <p>
-          Si Vaelion est vivant, il se propose. Il tiendrait très bien la machine, et il s’en servirait pour finir ce qu’il a commencé. Si aucun joueur ne lui demande ses intentions, un allié le fait à voix haute, et Vaelion ne ment pas.
+          Si Vaelion est vivant, il se propose. Il tiendrait très bien la machine, et il s’en servirait pour finir ce qu’il a commencé. Si aucun joueur ne lui demande ses intentions, un allié le fait à voix haute, et Vaelion ne ment pas. Le laisser sur la lune avec un autre gardien reste dangereux. Personne ne peut arracher un gardien à son siège, mais Vaelion pourrait le tuer et prendre sa place.
         </p>
         <BookHeading>Laisser venir l’aube</BookHeading>
         <p>

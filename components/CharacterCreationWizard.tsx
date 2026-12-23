@@ -268,7 +268,7 @@ function StepRace({ pc, update }: StepProps) {
         L’histoire se passe en Tamriel, un continent où des humains, des elfes, des hommes-chats et des hommes-lézards
         se croisent sur les mêmes marchés, avec de très vieilles guerres entre eux. Le peuple de votre personnage décide
         de son pays, de sa réputation chez les autres et de son trait, un petit avantage pour la partie.
-        Si on vous propose plusieurs lignées, c’est-à-dire plusieurs familles ou plusieurs régions, prenez-en une. Le bas
+        Certains peuples ont plusieurs lignées, des familles ou des régions différentes : choisissez la vôtre. Le bas
         de la liste est réservé aux peuples très rares, et il faut en parler d’abord à votre MJ, le maître du jeu.
       </StepIntro>
       <div className="creation-race">
@@ -484,7 +484,7 @@ function StepStory({ pc, update }: StepProps) {
         <Input
           value={pc.fear}
           maxLength={200}
-          placeholder="L’eau noire, quand on ne voit pas le fond"
+          placeholder="L’eau noire et profonde"
           onChange={(e) => update({ fear: e.target.value })}
         />
       </Field>
@@ -492,7 +492,7 @@ function StepStory({ pc, update }: StepProps) {
         <Input
           value={pc.bond}
           maxLength={200}
-          placeholder="Brynja, dans la cellule d’à côté, partage son pain avec moi"
+          placeholder="Brynja, ma voisine de cellule, partage son pain avec moi"
           onChange={(e) => update({ bond: e.target.value })}
         />
       </Field>
@@ -786,8 +786,8 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
           <details>
             <summary>Progression</summary>
             <p className="ui-field-help mb-3">
-              Votre personnage progresse avec l’expérience. À la fin de chaque scénario, choisissez une compétence qui
-              lui a servi dans un moment important et ajoutez-lui +1. La campagne compte quatre actes, et
+              Votre personnage progresse avec l’expérience. À la fin de chaque scénario, ajoutez +1 à une
+              compétence décisive pendant la soirée, ou à votre domaine de Savoir. La campagne compte quatre actes, et
               chaque fin d’acte rapporte encore +1 dans une compétence. Le maximum augmente avec les actes : 5 pendant l’acte I, 6 pendant l’acte II, 8 pendant l’acte III et 10 pendant l’acte IV.
             </p>
             {SKILLS.map((s) => {
@@ -804,6 +804,13 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
                 />
               )
             })}
+            <Stepper
+              label={pc.savoir.trim() ? `Savoir : ${pc.savoir.trim()}` : 'Savoir'}
+              value={4 + pc.savoirProgress}
+              min={4}
+              max={SKILL_CAP}
+              onChange={(next) => update({ savoirProgress: next - 4 })}
+            />
           </details>
         </div>
 

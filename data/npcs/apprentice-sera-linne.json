@@ -12,46 +12,46 @@
     "act": "II",
     "location": "Grande ville (rue de son maître)"
   },
-  "summary": "Sera a vingt ans et elle apprend le métier de traductrice. Son maître, Théodric Marelle, l’a recueillie quand elle en avait douze. C’est un des rares savants qui lisent encore la langue des Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années, et il lui en apprend un peu chaque soir.\n\nDes hommes du Thalmor, le parti qui gouverne les Hauts-Elfes, sont venus chez lui et l’obligent à traduire de vieux textes. Sera leur a servi le thé, puis elle a écouté à la porte. Quand les personnages la trouvent dans la rue, au scénario 4, un homme la suit depuis le matin et elle n’ose plus rentrer chez elle.",
-  "appearance": "C’est une petite brune qui marche vite en rentrant la tête. Elle a de l’encre sur la manche de sa robe grise et elle serre contre elle un sac beaucoup trop plein. Quand elle s’assoit, elle choisit toujours la chaise en face de la porte.",
-  "voix": "Elle parle trop vite, elle commence deux phrases à la fois et elle s’excuse. « Pardon, je recommence. Ils sont venus mardi. Non, lundi, parce que le mardi on a le marché. Il est toujours derrière nous ? » Si on la lance sur son travail, elle oublie l’homme qui la suit pendant une minute entière et elle devient drôle.",
+  "summary": "Sera est à vingt pas de sa porte et n’ose pas rentrer chez elle. Un homme la suit depuis le matin. Elle a vingt ans et apprend la traduction chez Théodric Marelle, qui l’a recueillie à douze ans. Ce vieux savant est un des derniers à lire la langue des Dwemers, un peuple d’ingénieurs disparu.\n\nLe Thalmor, le parti au pouvoir chez les Hauts-Elfes, le force à traduire pour lui, et surveille Sera pour le tenir. Elle a pourtant servi le thé à ces messieurs, écouté à la porte et lu un de leurs billets. Les personnages la rencontrent au scénario 4, en venant chercher un livre.",
+  "appearance": "Petite et brune, elle marche vite, la tête rentrée dans les épaules. Sa manche grise est tachée d’encre, et son sac déborde. Assise, elle choisit la chaise face à la porte.",
+  "voix": "Elle mélange deux phrases, revient en arrière et chuchote trop fort. « Ne vous retournez pas ! Il était là mardi. Non, lundi, le mardi on a le marché. Vous vous êtes retourné. » Interrogez-la sur un mot dwemer, et elle oublie l’homme pendant une minute entière.",
   "personality": [
-    "Enthousiaste dès qu’elle oublie d’avoir peur",
-    "Morte de trouille le reste du temps",
-    "Franche quand on insiste un peu"
+    "Passionnée par son métier",
+    "Morte de peur",
+    "Incapable de garder un secret longtemps"
   ],
   "goals": [
-    "Elle veut échapper à l’homme qui la suit et dormir quelque part en sécurité.",
-    "Elle veut que le Thalmor laisse son maître tranquille, parce qu’il est presque un père pour elle.",
-    "Elle doit rendre un livre à la libraire Nahla. C’est un vieux relevé de mines que le Thalmor cherche aussi, et elle voudrait le rapporter sans se faire voir."
+    "Elle voudrait dormir quelque part où personne ne la surveille.",
+    "Son maître est presque un père pour elle, et elle rêve de le voir débarrassé du Thalmor.",
+    "Il lui faut rendre à la libraire Nahla un vieux relevé de mines, recherché lui aussi par ces Hauts-Elfes. Il est dans son sac."
   ],
   "secrets": [
-    "En écoutant à la porte, elle a entendu les mots « chantier » et « expédition », et elle ne sait pas de quoi on parlait. Sur le chantier, près d’Alinor, la capitale des Hauts-Elfes, le Thalmor construit une énorme machine. L’expédition doit aller fouiller l’Airain creux, une ruine dwemer dans la montagne.",
-    "Elle a porté un billet à son maître et elle l’a lu avant de le lui donner. Elle sait donc où et quand le Thalmor va tenir une réunion secrète. Les personnages iront l’espionner à la fin du scénario 4."
+    "Derrière la porte, elle a surpris les mots « chantier » et « expédition », sans les comprendre. Le chantier est celui d’une machine énorme, près d’Alinor, la capitale des Hauts-Elfes. L’expédition vise l’Airain creux, une ruine dwemer.",
+    "Le billet donnait l’heure et le lieu d’une réunion secrète. Le groupe ira l’espionner à la fin du scénario 4."
   ],
   "useInPlay": [
-    "Elle répète mot pour mot ce qu’elle a entendu, et elle demande aux personnages ce que ça veut dire. Ne donnez pas la solution, laissez les joueurs chercher avec elle.",
-    "Si les personnages la mettent à l’abri, elle leur dessine l’endroit de la réunion, et ils ont +2 à leur premier jet là-bas. S’ils la laissent dans la rue, le Thalmor l’enlève la nuit suivante."
+    "Répétez ses deux mots tels quels et laissez les joueurs chercher avec elle, sans leur souffler la réponse.",
+    "Mise à l’abri, elle leur dessine le lieu de la réunion, pour +2 à leur premier jet là-bas. Laissée dans la rue, elle est enlevée la nuit même."
   ],
   "hooks": [
-    "La meilleure cachette est le dispensaire de la guérisseuse Maren. Sera demande au groupe de l’y accompagner, parce qu’elle n’ose pas traverser la ville toute seule.",
-    "Après la réunion, les personnages peuvent parler à son maître. S’ils lui apprennent qu’elle est en sécurité, il leur répète ce qu’il a traduit : la grande porte de l’Airain creux est condamnée, et il faut entrer par le grand puits."
+    "La guérisseuse Maren peut la cacher. Sera n’ose pas traverser la ville sans eux.",
+    "Quand Marelle apprend qu’elle est en sécurité, il pleure, puis livre sa traduction. La grande porte de l’Airain creux est condamnée, et on y entre par le grand puits."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
       "relation": "elle a peur de lui",
-      "note": "Vaelor est un espion du Thalmor, et il était parmi les hommes venus chez son maître. Il l’a remerciée pour le thé en l’appelant par son prénom, alors que personne ne le lui avait dit."
+      "note": "Cet espion a pris le thé chez son maître. Il l’a remerciée par son prénom, alors qu’elle ne le lui avait pas donné."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
       "relation": "elle lui doit un livre",
-      "note": "Elle lui a emprunté le relevé de mines le mois dernier, et il est toujours dans son sac."
+      "note": "Le nom de Nahla est écrit dans le relevé de mines, et Sera l’a relu avec horreur."
     },
     {
       "slug": "healer-maren-dusk",
       "relation": "elle peut se cacher chez elle",
-      "note": "Si le groupe amène Sera au dispensaire, Maren la fait passer pour une de ses aides et lui met tout de suite un seau dans les mains."
+      "note": "Au dispensaire, elle passera pour une novice et portera des seaux dès le premier soir."
     }
   ],
   "scenarios": [

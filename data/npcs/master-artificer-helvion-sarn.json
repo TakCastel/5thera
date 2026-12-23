@@ -11,49 +11,50 @@
     "act": "III",
     "location": "Le chantier du navire, dans la cave du bastion"
   },
-  "summary": "Helvion construit et répare des machines magiques, un métier qu’on appelle artificier. Il y a douze ans, il a donné son accord pour une pompe de mine sans l’avoir vérifiée, et deux hommes en sont morts. Depuis, il contrôle tout trois fois et il ne fait plus confiance à personne, à commencer par lui-même.\n\nLe Synode, la grande école de mages qui l’emploie, l’envoie au scénario 11 sur le chantier des personnages. Un navire volant dort dans une cave immense, sous le bastion, leur forteresse, et c’est à Helvion de le remettre en état pour aller jusqu’à la lune. Il est sûr qu’il y aura un accident. Il embarque quand même, et pendant la traversée, c’est lui qui prendra le plus gros risque.",
-  "appearance": "C’est un grand costaud de cinquante-cinq ans qui commence à se voûter. Il taille sa barbe grise au couteau, il a de gros cernes, et son tablier de cuir est brûlé par endroits. L’huile lui monte jusqu’aux coudes.",
+  "summary": "Il y a douze ans, on a demandé à Helvion Sarn d’approuver une pompe de mine. Il était pressé, il a signé sans la contrôler, et elle a tué deux hommes. Cet artificier, un constructeur de machines magiques, vérifie désormais chaque vis trois fois, en commençant par son propre travail.\n\nSon école de mages, le Synode, l’envoie au scénario 11 réparer le navire volant du groupe, dans une cave géante, sous le bastion. Il prédit une catastrophe tous les matins. Il embarque quand même, pour être sur place le jour où elle arrivera, et c’est lui qui sortira dans le vide au bout d’une corde.",
+  "appearance": "Cinquante-cinq ans, une carrure de forgeron, le dos déjà rond. Sa barbe grise a été raccourcie au couteau et son tablier de cuir porte des trous de brûlure. L’huile lui monte jusqu’aux coudes.",
   "personality": [
-    "Exigeant et nerveux",
-    "courageux sans jamais s’en rendre compte"
+    "Bourru et inquiet",
+    "brave, et persuadé du contraire"
   ],
   "goals": [
-    "Il veut que le navire décolle sans se casser. Ce qui l’inquiète le plus, c’est le cœur, une grosse pierre magique qui le fait voler et qui peut s’emballer.",
-    "Il veut ramener tout le monde vivant, parce qu’il ne supporterait pas deux morts de plus."
+    "Empêcher le cœur, l’énorme pierre d’éthérium qui porte le navire, de s’emballer en plein ciel.",
+    "Ramener chaque passager. Il refuse d’avoir une troisième mort sur la conscience."
   ],
   "secrets": [
-    "Le groupe a rapporté un journal écrit par les Dwemers, le peuple disparu qui a construit la coque. Helvion y a trouvé onze avertissements. La pierre du navire chante, et ce chant attire des créatures dans le Vide, l’espace entre le monde et les lunes. Il n’en parle à personne, de peur qu’on annule le voyage, et il ne l’avoue qu’au scénario 12, quand le navire est déjà parti.",
-    "La nuit, il démonte le travail de ses ouvriers et il le refait. Il en a honte et il refuse de s’expliquer, si bien qu’on le prend pour l’homme qui abîme le navire."
+    "Le journal des Dwemers, ces ingénieurs disparus, contient onze avertissements dans ses marges : dans le Vide, le chant du cœur attire des créatures. Helvion a demandé aux traducteurs de les sauter, par peur d’une annulation. Il l’avoue à table au scénario 12, trop tard pour faire demi-tour.",
+    "Il redescend la nuit défaire le travail des autres et le recommencer. Il préfère passer pour le saboteur que de reconnaître cette manie."
   ],
   "useInPlay": [
-    "Au scénario 11, quelqu’un sabote le navire, et Helvion a tout du coupable. Il est innocent : les indices montrent que le saboteur est gaucher, alors qu’il est droitier. Faites-lui signer un papier devant les joueurs, pour qu’ils puissent s’en souvenir.",
-    "Il ne demande jamais d’aide. Le jour où il en demande, les joueurs doivent comprendre que c’est grave.",
-    "Au scénario 12, il sort réparer la coque en plein vol, au bout d’une corde. Avant ce moment, donnez-lui une petite scène drôle avec un personnage. Les joueurs se battront bien plus pour cette corde s’ils ont ri avec l’homme qui y est accroché."
+    "Laissez-le devenir le suspect principal du scénario 11. Il est innocent, et droitier. Faites-lui signer un reçu sous les yeux des joueurs, car leur coupable est gaucher.",
+    "À bord, offrez-lui un moment drôle avec un personnage. Il lui donne sa propre couverture, par exemple, puis lui reproche de l’avoir mal pliée. Vos joueurs serreront plus fort la corde du scénario 12.",
+    "Le jour où il demande de l’aide, marquez un silence. Il n’en demande jamais.",
+    "Si l’envoyé Vedran n’est pas du voyage, c’est Helvion qui glisse au bord du cratère au scénario 13."
   ],
   "hooks": [
-    "Il a besoin d’un outil dwemer. Le Synode en a un, enfermé dans une caisse, et refuse de l’ouvrir. Helvion le réclame depuis des semaines, et le groupe peut s’en mêler.",
-    "Au scénario 15, il faut peut-être que quelqu’un reste sur la lune pour garder une machine. Helvion accepte si on lui promet que quelqu’un viendra le remplacer un jour."
+    "Le Synode garde sous scellés un outil dwemer dont il a besoin. Il le réclame depuis des semaines, et le groupe peut s’en charger à sa place.",
+    "Au scénario 15, il gardera la machine de la lune si un joueur le lui demande et lui promet une relève."
   ],
   "connections": [
     {
       "slug": "magister-calara-vorian",
-      "relation": "sa cheffe",
-      "note": "Elle dirige les mages du chantier. Il trouve ses règlements très bien faits, et ses disputes avec les autres mages le fatiguent."
+      "relation": "sa patronne",
+      "note": "Il admire ses règlements et la redoute un peu. Elle aussi a perdu deux personnes dans un accident. Chacun connaît l’histoire de l’autre, et aucun n’ose en parler."
     },
     {
       "slug": "mananaut-savant-irius-quill",
-      "relation": "le savant qui dessine les plans",
-      "note": "Quand Helvion ne comprend pas une panne, il va lui demander son avis."
+      "relation": "son savant préféré",
+      "note": "Quand une panne lui résiste, il monte la raconter à Irius. À deux, ils trouvent souvent la solution."
     },
     {
       "slug": "whisper-agent-silene-noct",
-      "relation": "il se méfie d’elle",
-      "note": "Il croise cette espionne la nuit sur le chantier. Elle ne dit jamais ce qu’elle y cherche, et il se demande si ce n’est pas elle qui abîme le navire."
+      "relation": "sa principale suspecte",
+      "note": "L’espionne rôde la nuit dans la cale sans dire pourquoi, et il se demande si c’est elle, le saboteur."
     },
     {
       "slug": "saboteur-lucan-meroval",
-      "relation": "l’homme qui le trompe",
-      "note": "Le vrai saboteur, c’est Lucan. Il contrôle les pièces avant qu’on les monte et il en profite pour les abîmer. Tous les matins, il demande gentiment à Helvion des nouvelles de son dos."
+      "relation": "le collègue attentionné",
+      "note": "Lucan prend chaque matin des nouvelles de son dos. Il sabote aussi les pièces que Helvion remontera l’après-midi."
     }
   ],
   "tags": [
@@ -63,7 +64,7 @@
     "Artisanat",
     "Équipage"
   ],
-  "voix": "Il bougonne et il met des chiffres partout. Quand il n’est pas sûr, il dit « normalement ». « Trois tours, pas quatre. Quatre, ça casse. Non, laissez, je vais le faire. » Quand il a peur, il pose des questions très pratiques.",
+  "voix": "Il grogne, il compte, et le mot « normalement » trahit ses doutes. « Trois tours. Pas quatre, à quatre ça casse. Laissez, je le fais. » La peur le rend très pratique : il demande alors où sont les gants, ou qui a fermé la réserve.",
   "scenarios": [
     "act-iii/dawn-of-cyrodiil",
     "act-iii/course-to-the-stars",

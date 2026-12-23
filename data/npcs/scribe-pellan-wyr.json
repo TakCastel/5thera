@@ -11,40 +11,40 @@
     "act": "II",
     "location": "Les archives de Haltevoie"
   },
-  "summary": "Pellan range depuis ses dix-sept ans les livres des archives de Haltevoie, l’une des deux villes où peut se passer l’acte II. Il en est très fier. Un matin, il a trouvé neuf rayons marqués « réservé », avec l’interdiction d’y toucher. Il a protesté, on lui a conseillé de rentrer chez lui, et il est rentré en emportant la date et la liste de tous les titres.\n\nLes personnages peuvent le croiser au scénario 4, pendant qu’ils cherchent sa patronne, l’archiviste Celinne Fairmont. Il râle devant tous ceux qui veulent bien l’écouter, et s’ils l’écoutent jusqu’au bout, ils apprendront ce qu’on cache dans ces rayons.",
-  "appearance": "C’est un long Breton voûté d’une trentaine d’années, avec un nez pointu et des cheveux trop longs. Il a de l’encre sur les poignets de sa tunique brune et une sacoche pleine de rouleaux sur la hanche. Quand il est nerveux, il tapote la table, et il est nerveux presque toute la journée.",
-  "voix": "Il se plaint beaucoup, avec plein de détails. Avant de dire un nom, il baisse la voix et il regarde derrière lui. « Neuf rayons ! Et pas dans l’ordre, en plus. Ils ont mélangé la mécanique avec l’astronomie. »",
+  "summary": "Neuf rayons. Pellan Wyr les a comptés deux fois, le matin où il a trouvé ses livres marqués « réservé », dans la salle qu’il range depuis l’âge de dix-sept ans. On lui a conseillé de rentrer chez lui. Il a d’abord recopié tous les titres.\n\nCe scribe des archives de Haltevoie, une des deux villes possibles de l’acte II, raconte son malheur au premier venu. Les personnages le croisent au scénario 4, pendant qu’ils cherchent sa patronne, Celinne Fairmont. Offrez-lui une oreille compatissante et il livre une piste que le Thalmor croyait bien cachée.",
+  "appearance": "Un Breton de trente ans, interminable, le nez pointu, les cheveux dans les yeux. Ses manches brunes sont noires d’encre jusqu’au coude. Ses doigts pianotent sur les tables, les murs et la sacoche de rouleaux qui lui bat la hanche.",
+  "voix": "Une indignation de bibliothécaire, avec les cotes. « Neuf rayons ! Et pas dans l’ordre, en plus. Ils ont mélangé la mécanique avec l’astronomie. » Il regarde derrière lui avant chaque nom propre.",
   "personality": [
-    "Nerveux, et bavard dès qu’on le plaint",
-    "fier de son travail"
+    "Plaintif et exact",
+    "amoureux de ses étagères"
   ],
   "goals": [
-    "Il veut garder sa place, parce qu’il ne sait rien faire d’autre.",
-    "Il veut comprendre ce qu’on fait à ses archives, et surtout qu’on les lui rende dans le bon ordre."
+    "Garder son poste, le seul métier qu’il connaisse.",
+    "Récupérer ses rayons et les ranger comme avant."
   ],
   "secrets": [
-    "Il a vu l’ordre qui interdit les neuf rayons. Il portait un cachet, trois plumes autour d’un œil. C’est la marque secrète du Thalmor, le parti qui gouverne les Hauts-Elfes, et les personnages l’ont déjà vue à l’acte I.",
-    "Il a la liste exacte des livres interdits. Ils parlent tous des lunes ou des machines des Dwemers, un peuple d’ingénieurs disparu."
+    "L’ordre d’interdiction portait trois plumes autour d’un œil, l’emblème secret du Thalmor, le parti au pouvoir chez les Hauts-Elfes. Le groupe connaît ce dessin depuis l’acte I.",
+    "Sa liste est complète. Les ouvrages interdits traitent des lunes, ou des machines des Dwemers, les ingénieurs disparus."
   ],
   "useInPlay": [
-    "Il a surtout besoin que quelqu’un l’écoute. Avec un jet de Discours DD 10, il raconte tout.",
-    "Les joueurs vont se demander ce que les lunes viennent faire dans cette histoire. Ne leur répondez pas encore. Ils apprendront bien plus tard que le Thalmor veut aller sur la lune.",
-    "Si vos joueurs ont choisi Sentinelle, l’autre ville de l’acte II, ils ne le rencontreront pas."
+    "Un jet de Discours DD 10 et un peu de compassion lui délient la langue.",
+    "Que viennent faire les lunes là-dedans ? Il l’ignore, et cela l’exaspère. La réponse arrive au scénario 6 : le Thalmor veut aller sur Masser, la grande lune.",
+    "Si le groupe a choisi Sentinelle, il ne le rencontrera pas."
   ],
   "hooks": [
-    "Si le groupe promet de le protéger, il lui donne une copie de l’ordre.",
-    "Il peut faire exprès, une seule fois, de mal ranger un papier qui parle des personnages. L’Attention baisse alors de 1. C’est le compteur qui montre à quel point le Thalmor est sur leurs traces."
+    "Contre une promesse de protection, il remet une copie de l’ordre.",
+    "Une fois, il peut égarer exprès un papier sur les personnages. L’Attention, le compteur des recherches ennemies, baisse de 1. Il demande au groupe de n’en parler à personne, surtout pas à sa patronne."
   ],
   "connections": [
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "sa patronne",
-      "note": "Elle rentre chez elle de plus en plus tard, et il s’inquiète pour elle."
+      "note": "Elle travaille de plus en plus tard et ne lui dit pas pourquoi. Il lui laisse une lampe garnie."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "il l’a vu dans les archives",
-      "note": "Vaelor est un espion du Thalmor. Il était là la nuit où on a interdit les rayons, et Pellan s’est caché en le voyant."
+      "relation": "l’inconnu de cette nuit-là",
+      "note": "L’espion se tenait entre les rayons pendant qu’on les fermait. Pellan l’a vu et s’est caché."
     }
   ],
   "scenarios": [

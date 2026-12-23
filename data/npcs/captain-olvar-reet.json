@@ -11,40 +11,40 @@
     "act": "III",
     "location": "Port d’Anvil, sur la Côte d’Or"
   },
-  "summary": "Olvar commande le port d’Anvil, une ville de l’Empire au bord de la mer. Il a commencé comme simple soldat, et il connaît le nom de tous ses hommes et de leurs enfants. Depuis le printemps, il réclame des renforts pour défendre la ville. Pour toute réponse, on lui a ordonné de protéger d’abord un entrepôt, sans lui dire ce qu’il y avait dedans.\n\nLes personnages le rencontrent au scénario 9, trois jours avant que la flotte des Hauts-Elfes attaque son port. Il a quelques soldats, des boulangers à qui l’on vient de donner une pique, et il cherche encore comment sauver tout le monde.",
-  "appearance": "Il a la cinquantaine, il est costaud, un peu voûté, avec une barbe grise. Sa cuirasse rouille à cause de l’air de la mer, et il porte un manteau de pêcheur par-dessus. Il dort trois heures par nuit et ça se voit à ses yeux.",
-  "voix": "Il parle fort et il tutoie ses soldats. Il oublie parfois qu’il s’adresse à des civils. « Qui a mangé ? Personne ? Alors on mange, et après je vous explique pourquoi il faut être fou pour rester ici. »",
+  "summary": "Olvar connaît tous ses hommes par leur prénom, et leurs enfants aussi, et dans trois jours, une flotte va attaquer son port. Il commande la garnison d’Anvil, sur la côte ouest de l’Empire. Il réclame des renforts depuis le printemps. On lui a envoyé une caisse à garder dans l’entrepôt numéro 7, avant tout le reste et même avant les habitants, sans explication.\n\nLes personnages arrivent au scénario 9 pour cette caisse. Il exige un ordre signé de la légate Serena, la générale dont il dépend. S’il désobéit, on le remplacera par un officier capable de laisser brûler le quartier, et trois cents familles y vivent.",
+  "appearance": "La cinquantaine, trapu, la barbe grise, il porte un manteau de pêcheur sur une cuirasse piquée de rouille. Il dort trois heures par nuit et s’appuie sur les meubles en parlant.",
+  "voix": "Une grosse voix de port, qui tutoie les soldats et finit par tutoyer tout le monde. Il pense tout haut. « Bon. Il me faut du monde ici, et il m’en faudrait là-bas. Toi, tu sais nager ? »",
   "personality": [
     "Direct",
     "Sans illusions",
-    "Protecteur à sa façon"
+    "Paternel"
   ],
   "goals": [
-    "Le quartier du port est en dehors des remparts. Quand l’attaque commence, il veut tenir assez longtemps pour mettre les familles à l’abri derrière.",
-    "Ses miliciens sont des boulangers et des marins, et la plupart n’ont jamais vu une bataille. Il doit les empêcher de s’enfuir.",
-    "Il aimerait savoir ce qu’il y a dans l’entrepôt numéro 7. C’est la grosse pierre d’éthérium, un cristal magique qui peut faire voler un navire, et le groupe est justement venu la chercher."
+    "Il veut tenir la porte du port deux heures, le temps d’abriter les familles derrière les remparts.",
+    "Ses vingt miliciens sont des boulangers et des marins armés de piques. Il craint de les voir s’enfuir au premier assaut.",
+    "Il aimerait savoir pourquoi cette caisse vaut plus que sa ville. Elle contient la grosse pierre d’éthérium, un cristal capable de soulever un navire."
   ],
   "secrets": [
-    "Ses ordres sont signés de la légate Serena, la générale dont il dépend, et ils disent clairement de sauver l’entrepôt avant les habitants. Elle ne lui a pas expliqué pourquoi, et elle n’en est pas fière. Il garde ce papier sur lui, au cas où on lui reprocherait un jour ce qu’il a fait."
+    "Le matin de la bataille, il désobéit et envoie les gardes de l’entrepôt évacuer les habitants. C’est comme ça que les voleurs atteignent la caisse. Il l’avouera si on lui demande pourquoi la porte n’était plus gardée."
   ],
   "useInPlay": [
-    "La veille de l’attaque, il montre ses défenses au groupe et il demande ce qu’il a oublié. Si un joueur a une bonne idée, les vingt miliciens qui gardent la porte du port gagnent 1 point de Moral. Le Moral, c’est leur courage, et s’il tombe à 0, ils s’enfuient.",
-    "Pendant la bataille, il propose deux choses aux personnages : défendre la porte, ou aller casser les machines de guerre ennemies sur la digue. Il les laisse vraiment choisir.",
-    "Si la porte tombe, il reste le dernier pour que ses hommes aient le temps de partir, et il meurt."
+    "La veille de l’attaque, il déplie un plan du port sur un tonneau et demande ce qu’il a oublié. Une bonne idée donne 1 point de Moral à ses miliciens. Le Moral mesure leur courage, et à 0, ils s’enfuient.",
+    "En plein combat, il a besoin d’eux à deux endroits, à la porte du port et devant les balistes ennemies sur la digue. Posez la question et laissez choisir.",
+    "Si la porte tombe, il couvre la fuite des siens et il est tué."
   ],
   "hooks": [
-    "S’il est vivant après la bataille, il écrit un ordre et il le signe. Ce papier donne +2 au scénario 11, pour convaincre Hestor Valens, un gardien têtu, d’ouvrir son dépôt. Le groupe a désormais un ami dans la Légion, l’armée de l’Empire."
+    "Vivant, il s’assoit avec le groupe après la bataille et veut enfin connaître le contenu de la caisse. Si on le lui dit, il signe un ordre de la Légion, l’armée de l’Empire. Ce papier vaut +2 au scénario 11 devant Hestor Valens, un gardien de dépôt très à cheval sur le règlement."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
       "relation": "elle lui donne ses ordres",
-      "note": "Il lui obéit, puis il lui écrit de longues lettres pour expliquer que son ordre était mauvais."
+      "note": "Il les exécute presque tous, puis lui explique par lettre pourquoi ils étaient mauvais."
     },
     {
       "slug": "sergeant-dalia-cassia",
       "relation": "il compte sur elle",
-      "note": "Dalia gardait la prison d’où les personnages se sont évadés, et la Légion l’a envoyée ici avec les survivants. Elle se fait obéir sans crier. Quand Olvar s’absente, c’est elle qui commande les miliciens de la porte."
+      "note": "Cette survivante de Fort Brisegrès commande la porte en son absence. Les miliciens lui obéissent sans qu’elle hausse le ton."
     }
   ],
   "tags": [

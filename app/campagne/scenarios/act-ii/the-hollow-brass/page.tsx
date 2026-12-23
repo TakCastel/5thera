@@ -18,223 +18,175 @@ export default function Page() {
     <ScenarioPage id="act-ii/the-hollow-brass">
       <BookSection title="L’essentiel">
         <p>
-          Les Dwemers étaient un peuple d’ingénieurs, et ils ont tous disparu le même jour, il y a des milliers d’années. Ils ont laissé sous les montagnes de Tamriel des villes et des ateliers où les machines continuent de travailler. Ce soir, vos joueurs descendent dans l’un de ces ateliers, l’Airain creux, la ruine dessinée sur la carte volée au Thalmor. Les lampes s’y allument encore quand quelqu’un entre, et ses murs fredonnent une chanson de trois notes.
+          Les Dwemers étaient les plus grands ingénieurs de Tamriel, et ils ont tous disparu le même jour, il y a des milliers d’années. Leurs machines, elles, tournent encore sous les montagnes. Ce soir, vos joueurs descendent dans un de leurs ateliers, l’Airain creux, la ruine dessinée sur la carte volée au Thalmor.
         </p>
         <p>
-          Tout au fond, dans un atelier, un navire attend de partir pour la lune. Il ne peut pas voler, mais le groupe peut emporter ses plans, gravés sur une tablette de métal, avec le journal de ceux qui l’ont construit et un cristal bleu gros comme un pouce. On a parlé de la tablette aux personnages. Les deux autres seront une surprise.
-        </p>
-        <p>
-          Pour arriver jusque-là, il faut traverser des salles fermées par des énigmes. Un groupe qui observe et qui réfléchit passe sans une égratignure. Un groupe pressé peut forcer le passage, mais il fait du bruit, et le bruit réveille un géant de métal qui dort juste devant l’atelier. Rappelez-leur ce danger souvent, et laissez-les choisir entre la patience et la barre de fer.
-        </p>
-        <p>
-          Pendant qu’ils sont sous terre, des mercenaires payés par le Thalmor prennent position dehors pour leur reprendre ce qu’ils auront trouvé. Le groupe les rencontrera au scénario 7.
+          Au fond dort un navire inachevé, construit pour aller sur la lune. Le groupe peut rapporter ses plans, gravés sur une tablette de métal, le journal de ses constructeurs et un petit cristal bleu. Des énigmes ferment presque toutes les salles. Un groupe patient passe indemne. Un groupe pressé peut tout forcer, mais le bruit réveille les machines, et la dernière est un géant de métal posté devant l’atelier.
         </p>
       </BookSection>
 
       <BookSection title="Ce que les joueurs ne savent pas">
         <p>
-          Les Dwemers travaillaient le métal avec des sons autant qu’avec des marteaux. Ils pensaient que le monde entier repose sur quelques notes, et qu’en jouant les bonnes on pouvait lui donner des ordres. C’est pour cela qu’on entre dans cette ruine en jouant une chanson, et qu’on peut l’éteindre en la jouant à l’envers.
+          Les Dwemers travaillaient le métal avec des sons autant qu’avec des marteaux. Ils croyaient le monde bâti sur quelques notes, et ils cherchaient les bonnes pour lui donner des ordres. C’est pour cela qu’une chanson ouvre cette ruine, et que la même chanson, à l’envers, peut l’éteindre.
         </p>
         <p>
-          Ceux de l’Airain creux voulaient aller sur Masser, la plus grande des deux lunes, parce qu’il y a là-haut une machine plus vieille qu’eux, le Pylône d’Aetherius, qui commande les lunes. Ils construisaient un navire pour le voyage. Ils avaient aussi taillé la clé de cette machine dans de l’éthérium, une pierre magique très rare, et c’est le petit cristal bleu. La suite de la campagne l’appelle « le fragment ».
+          Les ingénieurs de l’Airain creux visaient Masser, la grande lune rouge. Il y a là-haut une machine plus ancienne qu’eux, le Pylône d’Aetherius, qui commande les deux lunes. Il leur fallait deux cristaux d’éthérium, une pierre magique très rare. Le petit est la clé du Pylône. Le gros, qu’ils appelaient le cœur, devait soulever le navire, et ils ne l’ont jamais posé. Le petit est toujours dans l’atelier, où il alimente toutes les machines et chante à travers les murs. Dans les autres scénarios, on l’appelle « le fragment ».
         </p>
         <p>
-          Ils ont disparu avant le départ, en pleine journée de travail, et personne n’a jamais su pourquoi. Le cristal est resté dans son support. Depuis ce jour, c’est lui qui donne leur force à toutes les machines de la ruine, et la chanson qu’on entend dans les murs vient de lui.
+          Vaelion Sul, l’archimage du Thalmor, le parti au pouvoir chez les Hauts-Elfes, possède déjà un navire volant. Il lui manque la route, gravée sur la tablette, et la clé. Avec le Pylône, il veut donner au monde une autre histoire, sans Empire. Ce soir, les joueurs découvriront seulement que le Thalmor veut aller sur la lune. S’ils demandent pourquoi, le journal n’en dit rien.
         </p>
         <p>
-          Le Thalmor, le parti qui gouverne les Hauts-Elfes, veut la tablette et le cristal. Son archimage, Vaelion Sul, possède déjà un navire volant, et il lui manque la route et la clé. Il compte se servir du Pylône pour donner au monde une autre histoire, où l’Empire n’aurait jamais existé. En lisant le journal, les joueurs comprendront que le Thalmor veut aller sur la lune. S’ils demandent ce qu’il veut y faire, répondez que le journal n’en dit rien. Ils l’apprendront à l’acte III.
-        </p>
-
-        <BookHeading>Trois bergers sont descendus avant eux</BookHeading>
-        <p>
-          Le Thalmor se doutait que la ruine était piégée. Il y a dix jours, il a payé trois bergers des environs pour descendre les premiers et voir ce qui leur arriverait. Aucun n’est remonté.
+          Il y a dix jours, le Thalmor a payé trois bergers du col voisin pour essayer les pièges, sans le leur dire. La chanson de l’entrée ne les a pas arrêtés, car on l’entend dans la roche de tout le plateau. Un piège a tué le premier dans un couloir, un autre le deuxième devant une porte. Le troisième, enfermé dans une salle, tape sur un tuyau pour appeler à l’aide. Les morts serviront d’indices au groupe, et le vivant connaît une sortie.
         </p>
         <p>
-          La première porte ne leur a posé aucun problème. Elle s’ouvre quand on joue la chanson des murs, et les bergers du plateau l’entendent sous leurs pieds depuis qu’ils sont petits. Le premier est mort plus loin, dans un couloir, et le deuxième devant une porte. Le troisième est vivant, enfermé dans une salle, et il tape sur un tuyau pour qu’on vienne le chercher. Le groupe va les trouver l’un après l’autre, et chacun l’aidera à passer un piège ou à trouver son chemin.
-        </p>
-
-        <BookHeading>Par où on passe</BookHeading>
-        <p>
-          Le groupe descend par un grand puits, ouvre une porte avec une chanson, traverse un couloir piégé et arrive dans une salle ronde à trois portes, le carrefour.
-        </p>
-        <p>
-          La porte d’en face mène à la Garde, une salle fermée par une énigme, puis à la galerie où dort le géant. Celle de gauche rejoint la même galerie par le boyau, un tunnel où il faut ramper. Celle de droite donne sur la salle où le troisième berger est enfermé, et cette salle n’a pas d’autre issue. L’atelier du navire se trouve au bout de la galerie.
+          Gardez ce plan près de vous. Après le grand puits et un couloir piégé, tout part d’un carrefour, d’où deux chemins mènent à la galerie du centurion et à l’atelier.
         </p>
         <Plan id="act-ii/the-hollow-brass" cle="ruine" />
       </BookSection>
 
       <BookSection title="Yara n’a presque rien dit aujourd’hui">
         <p>
-          La partie commence la veille au soir. Le groupe a passé à midi la borne sept, la vieille pierre qu’il cherchait au scénario 5, et il campe au bord du chemin des mines. Il atteindra le puits demain à midi.
+          La veille de la descente, le groupe campe au bord du vieux chemin des mines, à une demi-journée du puits. <Pnj slug="guide-yara-stonepath">Yara Stonepath</Pnj>, leur guide, une petite femme sèche d’une cinquantaine d’années, n’est jamais bavarde. Aujourd’hui, elle a parlé deux fois, et c’était pour critiquer leurs chaussures. Interrogée, elle remet d’abord du bois dans un feu qui n’en a pas besoin.
         </p>
         <p>
-          <Pnj slug="guide-yara-stonepath">Yara Stonepath</Pnj>, la guide engagée pour les conduire, s’occupe du feu. C’est une petite femme sèche d’une cinquantaine d’années, qui marche dans cette montagne depuis l’enfance. Elle parle peu d’habitude, et aujourd’hui elle a à peine ouvert la bouche. Si un personnage lui demande ce qui ne va pas, elle remet d’abord du bois sur le feu, alors qu’il n’en a pas besoin.
+          « Ils étaient venus me voir en premier. Des elfes, très polis. Beaucoup trop d’argent pour une promenade. J’ai refusé. » Elle regarde ses mains. « Le lendemain, trois bergers ont dit oui. Je le savais, et je n’ai prévenu personne. »
         </p>
         <p>
-          « Le travail des bergers, c’est à moi qu’on l’avait proposé. Des elfes, très polis. Beaucoup trop d’argent. J’ai eu peur et j’ai dit non. » Elle regarde ses mains. « Après, j’ai su qu’ils en avaient trouvé trois autres. Je n’ai prévenu personne. »
+          Laissez les joueurs lui répondre. Un peu plus tard, les deux lunes se lèvent ensemble, et Secunda, la petite lune pâle, vient se placer juste devant Masser. Yara les montre du menton.
         </p>
         <p>
-          Pendant la soirée, les deux lunes se lèvent ensemble. Secunda, la petite, est toute pâle, et elle vient se placer juste devant Masser, la grande lune rouge. Yara les montre du menton.
+          « Tiens, les deux en une. Ma mère rentrait les chèvres, ces soirs-là. » Si on veut savoir pourquoi, elle hausse les épaules. « Aucune idée. Je les rentre aussi. »
         </p>
         <p>
-          « Regardez ça. La petite est pile devant la grande. Ces nuits-là, ma mère rentrait les chèvres. » Si on lui demande pourquoi, elle hausse les épaules. « Je n’ai jamais su. Je les rentre aussi. »
-        </p>
-        <p>
-          Prenez une feuille, dessinez les deux ronds l’un devant l’autre et laissez-la sur la table sans rien ajouter. Ce dessin est la solution d’une énigme qui les attend tout au fond, dans l’atelier, et ils seront ravis d’y penser tout seuls.
+          Dessinez les deux ronds l’un devant l’autre sur une feuille et laissez-la sur la table, sans commentaire. C’est la solution d’une énigme de l’atelier.
         </p>
         <RuleBox title="La montagne qui a sifflé" label="Une histoire à raconter">
           <p>
-            Si un joueur siffle, chante ou demande des histoires, Yara lui fait signe de baisser la voix. Ici, les enfants apprennent très tôt qu’on ne siffle pas sur le plateau.
+            Si un joueur demande une histoire, ou s’il siffle, Yara lui raconte pourquoi on ne siffle jamais sur ce plateau.
           </p>
           <p>
-            « Mon grand-père l’a fait, à six ans, pour appeler son chien. Trois notes. La montagne a sifflé la suite. » Elle se frotte les bras. « Le chien est rentré tout seul. Mon grand-père, on l’a retrouvé le soir, l’oreille collée par terre. Il attendait que ça recommence. »
+            « Mon grand-père l’a fait, à six ans, pour appeler son chien. La montagne lui a répondu. Trois notes. » Elle se frotte les bras. « Le chien est rentré tout seul. Mon grand-père, on l’a retrouvé le soir, l’oreille collée par terre. Il attendait que ça recommence. »
+          </p>
+          <p>
+            Il avait entendu le cristal, dont la chanson ouvre la première porte. Un personnage qui siffle ces trois notes sur le plateau, demain, entend le puits les reprendre plus fort. C’est sans danger, et les joueurs connaissent déjà l’air.
           </p>
         </RuleBox>
-
-        <BookHeading>Ce qu’on leur a donné pour la route</BookHeading>
+        <BookHeading>Les cadeaux du scénario 5</BookHeading>
         <p>
-          Au scénario 5, plusieurs personnes ont pu offrir un objet au groupe. Regardez dans vos notes ce qu’il a reçu, et rappelez-le aux joueurs. Chaque cadeau sert une seule fois.
+          Pendant que le groupe prépare ses sacs, rappelez aux joueurs ce qu’on leur a offert. Chaque cadeau sert une seule fois.
         </p>
         <ul>
           <li>
-            <strong>La tige d’airain</strong> est un outil dwemer donné par Odran, un fermier que le groupe a pu aider. Elle donne +2 à un jet pour ouvrir ou bloquer une machine.
+            <strong>La tige d’airain</strong> du fermier Odran, un outil dwemer : +2 pour ouvrir ou bloquer une machine.
           </li>
           <li>
-            <strong>La notice dwemer</strong> a été traduite par Celinne, l’archiviste de la ville de Haltevoie. Elle donne +2 à un jet de Savoir.
+            <strong>La notice dwemer</strong> traduite par Celinne, l’archiviste de Haltevoie : +2 à un jet de Savoir.
           </li>
           <li>
-            <strong>Le relevé de mines</strong> est un vieux plan annoté, prêté par la libraire Nahla si elle a remplacé leur contact en ville. Il donne aussi +2 à un jet de Savoir.
+            <strong>Le relevé de mines</strong> de la libraire Nahla, si elle a remplacé leur contact en ville : +2 à un jet de Savoir.
           </li>
         </ul>
         <Autrement titre="Si le groupe est venu sans repasser par la ville">
           <p>
-            Il n’a ni la notice ni le relevé, et personne ne lui a dit ce qu’il y a au fond. C’est Yara qui le lui apprend ce soir. Les hommes du Thalmor lui avaient parlé d’une tablette de métal où sont gravés les plans d’un navire, et ils étaient prêts à payer très cher pour l’avoir.
+            Il n’a ni notice ni relevé, et il ignore ce que cherche le Thalmor. Yara le lui apprend ce soir. Ces elfes si polis voulaient une tablette gravée, avec les plans d’un navire.
           </p>
         </Autrement>
-
-        <BookHeading>Qui est arrivé le premier</BookHeading>
-        <p>
-          Le groupe fait la course avec le Thalmor. À la fin du scénario 5, vous avez noté combien de jours il a gagnés sur lui, et c’est ce qu’on appelle l’Avance. Elle décide de ce qu’il trouvera demain en arrivant au puits, et du nombre de mercenaires qui l’attendront à la sortie.
-        </p>
-        <RuleBox title="Ce que change l’Avance" label="Règle">
-          <p>
-            <strong>2 ou plus.</strong> La montagne est vide. Trois mercenaires arriveront en fin de journée, quand le groupe sera sous terre.
-          </p>
-          <p>
-            <strong>1.</strong> Les personnages voient des feux de camp au loin, dans la vallée. Il y aura quatre mercenaires.
-          </p>
-          <p>
-            <strong>0.</strong> Des cordes toutes neuves pendent déjà au bord du puits. Les éclaireurs qui les ont posées regardent le groupe descendre, cachés dans les rochers. Si un personnage les repère avec un jet de Perception DD 15, ils s’enfuient vers la vallée et on ne peut pas les rattraper. Il y aura cinq mercenaires.
-          </p>
-        </RuleBox>
       </BookSection>
 
       <BookSection title="Quelqu’un fredonne au fond du puits">
         <p>
-          Le lendemain à midi, le chemin s’arrête au-dessus de la ruine. Lisez ce texte.
+          Le lendemain à midi, lisez ce texte.
         </p>
         <ALire>
           <p>
-            Vous montez contre le vent depuis ce matin. Le sentier se glisse entre deux murs de roche, si serrés que vous marchez deux par deux, et il débouche sur un plateau de pierre nue, au pied d’une falaise. Le vent est tombé. Sous vos bottes, la pierre sonne creux.
+            Toute la matinée, vous avez marché contre le vent. Le sentier traverse un goulet, si étroit que vous marchez deux par deux, et débouche sur un plateau de pierre nue, au pied d’une falaise. Le vent est tombé. Sous vos bottes, la pierre sonne creux.
           </p>
           <p>
-            Au milieu du plateau s’ouvre un puits assez large pour y descendre un bœuf. Ses parois sont en métal jaune, sans une tache de rouille, et des échelons s’enfoncent dans le noir. Un air tiède en sort, avec une odeur d’huile. Et tout en bas, quelqu’un fredonne. Vous entendez trois notes, puis un silence, puis les trois mêmes notes.
+            Au milieu s’ouvre un puits, assez large pour avaler une charrette. Ses parois de métal jaune n’ont pas une tache de rouille, et des échelons descendent dans le noir. Il en monte un air tiède, avec une odeur d’huile. Et tout en bas, quelqu’un fredonne. Trois notes, un silence, puis les trois mêmes notes.
           </p>
         </ALire>
         <p>
-          Il n’y a personne au fond. Ce sont les murs de la ruine qui chantent, et cette chanson ouvrira la première porte, alors rappelez-la aux joueurs pendant toute la descente. Retenez aussi le passage étroit entre les deux murs de roche. C’est le seul chemin pour redescendre, et les mercenaires s’y posteront au scénario 7.
+          Le puits est vide, et ce sont les murs qui chantent. Fredonnez l’air vous-même pendant la descente, pour que les joueurs l’aient encore en tête devant la première porte.
         </p>
         <p>
-          Le puits fait trente mètres de profondeur. Yara attache sa corde bleue à l’anneau du bord pour retenir ceux qui glisseraient, vérifie son nœud, puis le vérifie encore. Elle, elle ne descend pas, et elle a une offre à leur faire.
+          Regardez l’Avance, le compteur du scénario 5 qui mesure les jours gagnés sur le Thalmor. Elle change ce que le groupe voit du plateau, et le nombre de mercenaires à la sortie.
+        </p>
+        <RuleBox title="Qui est arrivé le premier" label="Règle">
+          <p>
+            <strong>Avance de 2 ou plus.</strong> La montagne est déserte. Trois mercenaires arriveront ce soir.
+          </p>
+          <p>
+            <strong>Avance de 1.</strong> Des feux de camp fument au loin, dans la vallée. Les mercenaires seront quatre.
+          </p>
+          <p>
+            <strong>Avance de 0.</strong> Des cordes neuves pendent déjà dans le puits, et des éclaireurs épient le groupe depuis les rochers. Sur un jet de Perception DD 15, un personnage les surprend. Ils s’enfuient trop vite pour être rattrapés, mais ils abandonnent un sac avec cinq gobelets, un par mercenaire attendu ce soir.
+          </p>
+        </RuleBox>
+        <p>
+          Yara noue sa corde bleue à l’anneau du puits, en cas de chute, et vérifie deux fois son nœud. Elle n’ira pas plus loin.
         </p>
         <p>
-          « On avait dit jusqu’au puits, on y est. Maintenant, si vous me payez, je reste et je surveille le chemin. S’il vient du monde, je coupe la corde et je file me cacher. Si vous la trouvez par terre en revenant, vous saurez qu’on vous attend là-haut. »
+          « On avait dit jusqu’au puits. Si vous me payez, je reste et je surveille le chemin. S’il vient du monde, je coupe la corde et je file. Vous la trouvez par terre en revenant, vous savez qu’on vous attend. »
         </p>
         <p>
-          Si on lui demande pourquoi elle ne vient pas avec eux, elle s’écarte du bord. « Il y en a trois qui sont descendus. Vous en voyez un ici, vous ? »
+          Si on lui propose de descendre, elle recule d’un pas. « Trois hommes sont passés par là. Vous en voyez un ici, vous ? »
         </p>
         <Choix
           options={[
             {
               quoi: 'Payer Yara pour qu’elle monte la garde',
               prix: '30 septims ou une bonne arme',
-              suite: 'Les septims sont les pièces d’or de l’Empire. Quand les mercenaires arriveront, Yara coupera sa corde et le groupe sera prévenu. Il pourra quand même remonter par les échelons.'
+              suite: 'Elle coupera la corde à l’arrivée des mercenaires, et le groupe sera averti. Il lui restera les échelons pour remonter.'
             },
             {
               quoi: 'Laisser partir Yara',
-              suite: 'Elle rentre chez elle, plutôt soulagée. Prévenez les joueurs que la corde restera accrochée quoi qu’il arrive, même si dix ennemis les attendent là-haut.'
+              suite: 'Elle rentre chez elle, soulagée. Prévenez les joueurs que sa corde restera en place, même avec dix ennemis là-haut.'
             },
             {
               quoi: 'Descendre les échelons',
               test: 'Athlétisme DD 10',
-              suite: 'Un échelon sur cinq tourne quand on s’y accroche. Le personnage repère les mauvais et il prévient les suivants.',
-              rate: 'il tombe et la corde le retient d’un coup sec. Il reçoit 1d6 dégâts, et un objet de son sac va se casser tout en bas.'
+              suite: 'Un échelon sur cinq tourne sous la main. Le personnage signale les mauvais aux suivants.',
+              rate: 'il manque 5 points ou plus. Le personnage tombe et la corde l’arrête d’un coup sec, avec 1d6 dégâts. Un objet de son sac se brise trente mètres plus bas.'
             }
           ]}
         />
+        <p>
+          Dans tout le chapitre, « Raté » a ce sens. S’il ne manque que 1 à 4 points, l’action réussit avec un petit ennui, une égratignure ou un outil cassé par exemple.
+        </p>
         <Autrement titre="Si le groupe avait entendu parler du puits au scénario 4">
           <p>
-            Il savait qu’il faudrait descendre et il a apporté ses propres cordes. Chacun a +2 à son jet de descente.
+            Il a apporté ses propres cordes, et chacun a +2 à ce jet.
           </p>
         </Autrement>
-
-        <BookHeading>Le bruit réveille les machines</BookHeading>
-        <p>
-          Pendant la descente, un échelon se décroche et rebondit longtemps contre le métal. Très loin sous les personnages, quelque chose cliquette, puis se tait. Profitez-en pour expliquer cette règle aux joueurs.
-        </p>
-        <RuleBox title="Comment on compte le Bruit" label="Règle">
-          <p>
-            Le Bruit commence à 0 et ne dépasse jamais 3. Posez un dé au milieu de la table quand il passe à 1, et tournez-le chaque fois qu’il monte.
-          </p>
-          <p>
-            Le Bruit monte de 1 quand le groupe se trompe dans une énigme, quand il force une porte, ou quand un combat dure plus de deux tours. Une même salle ne peut le faire monter qu’une fois.
-          </p>
-          <p>
-            Dans les choix, « Raté » veut dire qu’il manque 5 points ou plus. S’il manque de 1 à 4 points, le personnage y arrive quand même, avec un petit ennui comme une égratignure ou un outil cassé.
-          </p>
-          <p>
-            Dites aux joueurs que le bruit réveille des choses. Ce qui suit est seulement pour vous.
-          </p>
-          <p>
-            <strong>À 1,</strong> une araignée de métal se réveille dans la salle où est enfermé le troisième berger.
-          </p>
-          <p>
-            <strong>À 2,</strong> le géant de métal de la galerie se réveille aussi. On appelle ces géants des centurions.
-          </p>
-          <p>
-            <strong>À 3,</strong> un second centurion entre dans la galerie, et toute la ruine entend ses pas. Dites franchement aux joueurs qu’ils ne gagneront pas contre deux géants et qu’il faudra courir. Les centurions ne sortent jamais de la galerie.
-          </p>
-        </RuleBox>
-        <p>
-          Chaque énigme est suivie de quelques indices, à donner un par un et dans l’ordre quand les joueurs piétinent. S’ils sont toujours bloqués après le dernier, un personnage finit par trouver à force d’essayer, le Bruit monte de 1, et la soirée continue.
-        </p>
       </BookSection>
 
       <BookSection title="La porte qui attend sa chanson">
+        <ALire>
+          <p>
+            Vous posez le pied sur un sol tiède. Une lampe s’allume au plafond, sans flamme et sans bruit. La salle est ronde, toute en métal jaune, et derrière les parois, vous entendez l’eau courir dans des tuyaux. Il n’y a pas de poussière.
+          </p>
+          <p>
+            Face à vous se dresse une porte lisse, sans poignée ni serrure. À sa droite, cinq barres de métal sont accrochées au mur, de la plus longue à la plus courte, sous une grille qui souffle un peu de vapeur. Un maillet pend au bout d’une chaîne. Des milliers de mains ont creusé son manche. Tout autour de vous, les murs jouent leurs trois notes, puis ils se taisent.
+          </p>
+        </ALire>
         <p>
-          Au pied des échelons, le groupe se tient dans une petite salle ronde, le Seuil. Il y fait aussi chaud que dans une boulangerie, et on entend maintenant que la chanson sort des murs. Une seule porte mène plus loin, bien trop épaisse pour qu’on l’enfonce.
-        </p>
-        <p>
-          Les Dwemers accueillaient leurs visiteurs avec une chanson, et le visiteur devait la rejouer pour qu’on lui ouvre.
+          Pour les Dwemers, c’était la porte de tous les matins. On arrivait au travail, on rendait sa chanson à la maison, et elle ouvrait. Cette salle s’appelle le Seuil. La porte est trop épaisse pour être enfoncée.
         </p>
         <RuleBox title="Les cinq barres de métal" label="Énigme">
           <p>
-            <strong>Ce que les joueurs voient.</strong> La porte est lisse, sans poignée ni serrure. À sa droite, cinq barres de métal sont accrochées au mur, de la plus longue à la plus courte, et un petit maillet pend au bout d’une chaîne. Au-dessus des barres, un peu de vapeur sort d’un trou grillagé.
+            <strong>Ce qu’on entend.</strong> Une note grave, une aiguë, une moyenne, puis un silence de deux respirations. Jouez-le sur la table, en boucle, avec le poing, un verre et le plat de la main.
           </p>
           <p>
-            <strong>Ce qu’ils entendent.</strong> Les murs jouent une note grave, une note aiguë, une note moyenne, puis se taisent un moment et recommencent. Jouez-le sur la table, avec un coup de poing, un verre qui tinte et le plat de la main. Attendez le temps de deux respirations, puis refaites-le.
+            <strong>Comment ça marche.</strong> Plus une barre est longue, plus sa note est grave. Il faut répéter la chanson des murs, silence compris.
           </p>
           <p>
-            <strong>Comment ça marche.</strong> Chaque barre fait une note quand on la frappe. La plus longue est la plus grave, la plus courte est la plus aiguë. Il faut rejouer la chanson des murs, en respectant le silence de la fin.
+            <strong>La solution.</strong> La plus longue, la plus courte, celle du milieu, puis deux respirations sans toucher à rien. La porte glisse dans le mur.
           </p>
           <p>
-            <strong>La solution.</strong> On frappe la barre la plus longue, puis la plus courte, puis celle du milieu. Ensuite, on ne touche plus à rien pendant deux respirations, et la porte glisse dans le mur.
+            <strong>En cas d’erreur.</strong> Après une fausse note, ou un coup pendant le silence, la grille crache un jet de vapeur. Le joueur de maillet reçoit 2 dégâts et le Bruit monte de 1. On peut réessayer à la reprise de la chanson.
           </p>
           <p>
-            <strong>S’ils se trompent.</strong> Une mauvaise note, ou un coup pendant le silence, et un jet de vapeur sort de la grille. La personne la plus proche reçoit 2 dégâts et le Bruit monte de 1. Ils peuvent recommencer dès que la chanson repart.
-          </p>
-          <p>
-            <strong>S’ils ne trouvent pas.</strong> Faites-leur remarquer que trois barres brillent plus que les autres, parce qu’on les a souvent frappées. Ce sont la première, la troisième et la cinquième. Ensuite, un personnage qui réussit un jet de Savoir (Dwemers) DD 10 se rappelle que pour ce peuple, un silence compte comme une note.
+            <strong>Les indices.</strong> Trois barres sont plus usées que les autres, la première, la troisième et la cinquième. Puis, avec un jet de Savoir (Dwemers) DD 10, un personnage se souvient que ce peuple comptait les silences comme des notes.
           </p>
         </RuleBox>
         <Plan id="act-ii/the-hollow-brass" cle="barres" />
@@ -242,140 +194,165 @@ export default function Page() {
           titre="Si les joueurs en ont assez de chercher"
           options={[
             {
-              quoi: 'Passer par le trou de la vapeur',
+              quoi: 'Passer par la grille',
               test: 'Crochetage DD 12',
               prix: '1 dégât',
-              suite: 'On dévisse la grille, et un personnage rampe dans le tuyau brûlant. Il ressort derrière la porte et il ouvre aux autres.',
+              suite: 'Une fois la grille dévissée, un personnage rampe dans le conduit brûlant, ressort derrière la porte et ouvre aux autres.',
               rate: 'les vis cassent et la vapeur siffle dans toute la salle. Le Bruit monte de 1.'
             }
           ]}
         />
         <p>
-          De l’autre côté, la porte a une poignée toute simple, et on pourra ressortir sans rejouer la chanson.
+          À l’intérieur, la porte a une simple poignée, donc le retour se fera sans chanson.
+        </p>
+
+        <BookHeading>Le bruit réveille les machines</BookHeading>
+        <p>
+          À la première erreur, ou au plus tard quand cette porte s’ouvre, quelque chose cliquette loin dans la ruine, puis se tait. Expliquez alors le Bruit aux joueurs.
+        </p>
+        <RuleBox title="Comment on compte le Bruit" label="Règle">
+          <p>
+            Le Bruit va de 0 à 3. Montrez-le avec un dé au milieu de la table.
+          </p>
+          <p>
+            Il monte de 1 pour une erreur dans une énigme, une porte forcée ou un combat de plus de deux tours. Dans une même salle, les erreurs suivantes ne comptent plus, mais une porte forcée compte toujours.
+          </p>
+          <p>
+            Dites seulement aux joueurs que le bruit réveille des choses. Le reste est pour vous.
+          </p>
+          <p>
+            <strong>À 1,</strong> une araignée de métal se réveille dans la salle du berger vivant.
+          </p>
+          <p>
+            <strong>À 2,</strong> le géant de la galerie se réveille à son tour. C’est un centurion, le soldat mécanique des Dwemers.
+          </p>
+          <p>
+            <strong>À 3,</strong> un second centurion le rejoint, et ses pas résonnent dans toute la ruine. Dites alors franchement aux joueurs qu’il faudra courir, car personne ne gagne contre deux centurions. Ils ne quittent jamais la galerie.
+          </p>
+        </RuleBox>
+        <p>
+          Donnez les indices des énigmes un par un, dans l’ordre. Si le dernier ne suffit pas, un personnage finit par trouver à force d’essais, et le Bruit monte de 1.
         </p>
       </BookSection>
 
       <BookSection title="Le couloir où la craie se trompe">
         <ALire>
           <p>
-            La porte s’ouvre sur un couloir droit. Une petite lampe s’allume près de vous, puis une autre un peu plus loin, et la lumière avance ainsi de mur en mur jusqu’au bout. Le sol est fait de grandes dalles, en rangées bien régulières. Quelqu’un a tracé des croix à la craie sur certaines d’entre elles.
+            Derrière la porte, il y a un long couloir. Une petite lampe s’allume près de vous, puis une autre un peu plus loin, et la lumière avance ainsi jusqu’au bout. Le sol est fait de grandes dalles, en rangées régulières, et une bande de cuivre le coupe à mi-chemin. Quelqu’un a tracé des croix à la craie.
           </p>
           <p>
-            La dernière lampe éclaire un homme en veste verte, couché en travers du passage, le bras tendu vers la sortie. Autour de lui, le sang a séché. À côté de sa main, il y a un morceau de craie.
+            Sous l’une des dernières lampes, un homme en veste verte est couché en travers du passage, un bras tendu vers la sortie. Autour de lui, le sang a séché. Un bâton de berger dépasse de son sac, entaillé à deux endroits.
           </p>
         </ALire>
         <p>
-          Le couloir compte seize rangées de dalles, et quatre sont piégées. Des lames sortent des murs quand on marche dessus. Montrez le dessin aux joueurs. La rangée 1 est devant eux et la rangée 16 touche la sortie.
+          Montrez le dessin aux joueurs. Il y a seize rangées, la 1 devant eux et la 16 au bord de la sortie. Quatre sont piégées, et des lames y jaillissent des murs à hauteur de jambes.
         </p>
         <Plan id="act-ii/the-hollow-brass" cle="dalles" />
         <RuleBox title="Quelles dalles sont piégées" label="Énigme">
           <p>
-            <strong>Ce que les joueurs voient.</strong> Il y a une croix à la craie sur les rangées 3, 6 et 9. Une bande de cuivre traverse le sol entre la 8 et la 9. Le mort est couché sur la 11. Dans le mur de droite, à côté de la rangée 1, il y a une petite trappe en métal. Parlez de la bande de cuivre dès le début, parce que tout dépend d’elle.
+            <strong>Ce qu’on voit.</strong> Des croix sur les rangées 3, 6 et 9, la bande de cuivre entre la 8 et la 9, le corps sur la 11, et une petite trappe de métal dans le mur de droite, près de la rangée 1. Insistez sur la bande de cuivre, car tout dépend d’elle.
           </p>
           <p>
-            <strong>Comment ça marche.</strong> On avance en comptant « un, deux, trois », puis on recommence. À chaque « trois », la rangée est piégée. Mais la bande de cuivre remet le compte à zéro, et la rangée qui la suit est de nouveau un « un ».
+            <strong>Comment ça marche.</strong> Une rangée sur trois est piégée, mais le compte repart de zéro après la bande de cuivre.
           </p>
           <p>
-            <strong>La solution.</strong> Les rangées piégées sont la 3, la 6, la 11 et la 14, et il suffit de les enjamber. La 9 porte une croix, mais elle n’est pas dangereuse.
+            <strong>La solution.</strong> Il faut enjamber la 3, la 6, la 11 et la 14. La 9 est inoffensive malgré sa croix. Avec ces quatre numéros, on traverse sans jet, à l’aller comme au retour.
           </p>
           <p>
-            <strong>S’ils se trompent.</strong> Celui qui marche sur une rangée piégée reçoit un coup de lame dans les jambes. Il subit 1d8 dégâts et le Bruit monte de 1. Les lames rentrent aussitôt dans les murs, prêtes à ressortir.
+            <strong>En cas d’erreur.</strong> Les lames fauchent les jambes du personnage, 1d8 dégâts, et le Bruit monte de 1. Elles rentrent aussitôt, prêtes à ressortir.
           </p>
           <p>
-            <strong>S’ils tapent les dalles avec un bâton.</strong> C’est une bonne idée et elle marche. Les lames ne touchent que le bâton, mais le premier claquement fait monter le Bruit de 1.
+            <strong>Avec un bâton.</strong> Sonder les dalles est une bonne idée. Les lames ne frappent que le bois, mais leur premier claquement fait monter le Bruit de 1.
           </p>
           <p>
-            <strong>S’ils ne trouvent pas.</strong> Demandez-leur pourquoi l’homme est mort sur la 11, alors qu’il avait marqué une rangée sur trois. Si ça ne suffit pas, faites-leur compter les rangées depuis la bande de cuivre, et ils verront que la 11 est la troisième. Enfin, avec un jet de Perception DD 12, un personnage remarque que les dalles piégées dépassent un tout petit peu.
+            <strong>Les indices.</strong> Demandez pourquoi l’homme est mort sur la 11, lui qui marquait une rangée sur trois. Puis faites compter les rangées depuis la bande de cuivre. Enfin, un jet de Perception DD 12 révèle que les dalles piégées dépassent d’un cheveu.
           </p>
         </RuleBox>
-        <p>
-          Quand les joueurs ont les quatre bons numéros, ils traversent sans lancer de dé, à l’aller comme au retour.
-        </p>
         <Choix
           titre="Si les joueurs en ont assez de chercher"
           options={[
             {
               quoi: 'Traverser en courant',
               test: 'Athlétisme DD 14',
-              suite: 'Le personnage passe entre les coups de lame. Chacun fait son jet.',
-              rate: 'les lames le touchent et il doit reculer jusqu’à l’entrée. Il reçoit 1d8 dégâts et le Bruit monte de 1.'
+              suite: 'Le personnage passe entre deux coups de lame. Chacun fait son jet.',
+              rate: 'les lames le repoussent jusqu’à l’entrée, avec 1d8 dégâts, et le Bruit monte de 1.'
             },
             {
               quoi: 'Ouvrir la trappe dans le mur de droite',
               test: 'Crochetage DD 12',
-              suite: 'Derrière la trappe, un levier arrête les lames ou les remet en marche. Le groupe pourra s’en servir contre les mercenaires au scénario 7.',
-              rate: 'le levier reste coincé et grince très fort. Le Bruit monte de 1.'
+              suite: 'Elle cache un levier pour arrêter les lames ou les remettre en marche, y compris contre les mercenaires au scénario 7.',
+              rate: 'le levier se coince dans un grincement terrible. Le Bruit monte de 1.'
             }
           ]}
         />
 
         <BookHeading>L’homme à la veste verte</BookHeading>
         <p>
-          C’est le premier des trois bergers. Il ouvrait la marche et tapait chaque dalle avec son bâton. La 3 a bougé, puis la 6. Il a pensé qu’il fallait se méfier d’une rangée sur trois, et il a tracé ses croix jusqu’à la 9 pour que ses deux amis puissent le suivre. Sûr de son calcul, il a rangé son bâton et il a continué sans regarder la bande de cuivre, jusqu’à la 11.
+          Ce berger marchait le premier et sondait le sol avec son bâton. Les lames ont claqué contre le bois à la rangée 3, puis à la 6. Il a cru comprendre, il a rangé le bâton et il a coché la 9 de confiance, pour ses deux amis. Il l’a enjambée, et il est mort deux rangées plus loin.
         </p>
         <p>
-          Il avait une trentaine d’années et les mains abîmées de ceux qui travaillent dehors. Sa veste est trop grande pour lui, avec les manches retournées deux fois. Décrivez-la bien aux joueurs, car un homme leur demandera, à la sortie, s’ils l’ont vue.
+          Il avait la trentaine et des mains de berger. Sa veste est trop grande pour lui, les manches retournées deux fois. Insistez sur ce détail, car son frère le cherche encore.
         </p>
       </BookSection>
 
       <BookSection title="Quelqu’un tape derrière la porte de droite">
         <p>
-          Le couloir débouche dans une salle ronde, le carrefour. Un bourdonnement y couvre presque la chanson. Il enfle jusqu’à faire vibrer les dents, redescend presque à rien, puis repart, et chaque vague dure une dizaine de secondes. Quand il est au plus bas, on entend des coups sur un tuyau, derrière la porte de droite. Quelqu’un frappe trois fois, s’arrête, et recommence.
+          Le couloir débouche sur une salle ronde, le carrefour. Un bourdonnement énorme y monte jusqu’à faire vibrer les dents, retombe presque au silence, puis remonte, toutes les dix secondes environ. Au plus bas, on distingue des coups sur un tuyau, derrière la porte de droite. Trois coups, une pause, trois coups.
         </p>
         <p>
-          Il y a trois portes rondes, à gauche, en face et à droite. Elles sont fermées par des lamelles de métal qui se resserrent comme la pupille d’un œil. Au milieu de la salle, un tambour de métal est posé sur un pupitre, et c’est lui qui ouvre les portes.
+          Trois portes rondes, à gauche, en face et à droite, sont fermées par des lamelles comme une pupille. Au centre, un tambour de métal est posé sur un pupitre. Pour ouvrir une porte, il faut frapper ce tambour au bon moment du bourdonnement.
         </p>
         <Plan id="act-ii/the-hollow-brass" cle="carrefour" />
         <RuleBox title="Le tambour qui ouvre les portes" label="Énigme">
           <p>
-            <strong>Ce que les joueurs voient.</strong> Une marque est gravée à côté de chaque porte. La porte de gauche a un point, celle d’en face un rond plein, celle de droite un rond vide. Sur le bord du pupitre, on a gravé une vague avec les mêmes marques. Le point est sur la pente qui monte, le rond plein est tout en haut, et le rond vide tout en bas.
+            <strong>Ce qu’on voit.</strong> Une vague gravée sur le bord du pupitre, avec un point sur la pente montante, un rond plein au sommet et un rond vide au creux. On retrouve ces marques à côté des portes. À gauche, c’est le point. En face, le rond plein. À droite, le rond vide.
           </p>
           <p>
-            <strong>Comment ça marche.</strong> La vague représente le bourdonnement, qui monte et qui descend. On frappe le tambour une seule fois, au moment indiqué par la marque de la porte qu’on veut ouvrir.
+            <strong>Comment ça marche.</strong> La vague dessine le bourdonnement. La marque d’une porte dit à quel moment frapper, d’un seul coup.
           </p>
           <p>
-            <strong>La solution.</strong> Pour ouvrir à gauche, on frappe pendant que le son monte. Pour ouvrir en face, on frappe quand il est au plus fort. Pour ouvrir à droite, on attend qu’il soit au plus bas.
+            <strong>La solution.</strong> À gauche, on frappe pendant la montée. En face, au plus fort. À droite, au plus bas.
           </p>
           <p>
-            <strong>Comment le jouer.</strong> Levez et baissez lentement la main pour montrer le bourdonnement. Un joueur tape sur la table quand il pense que c’est le bon moment. Soyez généreux, à une seconde près, ça passe.
+            <strong>Comment le jouer.</strong> Votre main monte et descend lentement avec le son, et un joueur tape sur la table au moment choisi. Accordez-lui une seconde d’écart.
           </p>
           <p>
-            <strong>S’ils se trompent.</strong> S’ils frappent plusieurs fois, ou pendant que le son redescend, le pupitre claque, rien ne s’ouvre et le Bruit monte de 1. S’ils frappent au moment d’une autre marque, c’est une autre porte qui s’ouvre, sans danger.
+            <strong>En cas d’erreur.</strong> Frapper plusieurs fois, ou pendant la descente, fait claquer le pupitre. Rien ne s’ouvre et le Bruit monte de 1. Un coup sur la marque d’une autre porte ouvre simplement cette autre porte.
           </p>
           <p>
-            <strong>S’ils ne trouvent pas.</strong> Suivez la vague du doigt sur le dessin, au même rythme que votre main qui monte et qui descend.
+            <strong>L’indice.</strong> Suivez du doigt la vague du dessin, au rythme de votre autre main.
           </p>
         </RuleBox>
         <Plan id="act-ii/the-hollow-brass" cle="tambour" />
         <p>
-          Une seule porte peut rester ouverte, et quand on en ouvre une, celle d’avant se referme. À gauche et en face, un levier permet de rouvrir de l’autre côté. À droite, il n’y en a pas, et c’est ainsi que le troisième berger s’est retrouvé enfermé. Prévenez les joueurs, pour qu’ils pensent à laisser quelqu’un près du tambour.
+          Une seule porte reste ouverte à la fois, et chaque nouvelle ouverture referme la précédente. À gauche et en face, un levier intérieur permet de revenir. La salle de droite n’en a pas, et le berger s’y est fait prendre. Prévenez les joueurs, pour qu’ils pensent à laisser quelqu’un au tambour.
         </p>
         <Choix
           titre="Où les joueurs peuvent aller"
           options={[
             {
               quoi: 'Prendre la porte de gauche',
-              suite: 'Elle donne sur le boyau, un tunnel où il faut ramper. Celui qui porte une armure lourde doit l’enlever et la traîner derrière lui. Le boyau évite la Garde et son énigme, et il débouche sur une passerelle, en haut de la galerie du géant. Continuez avec « Le géant qui dort dans le mur ».'
+              suite: 'Elle ouvre sur le boyau, un tunnel si bas qu’on y rampe, armure lourde retirée et traînée derrière soi. Il contourne la Garde et arrive sur la passerelle de la galerie. Allez à « Le géant qui dort dans le mur ».'
             },
             {
               quoi: 'Prendre la porte d’en face',
-              suite: 'C’est le chemin normal, et il mène à la Garde. Continuez avec « Trois cubes devant une porte ».'
+              suite: 'C’est le chemin principal, par la salle de la Garde. Allez à « Trois cubes devant une porte ».'
             },
             {
               quoi: 'Prendre la porte de droite',
-              suite: 'C’est là que le troisième berger est enfermé, et c’est lui qui tape sur le tuyau. Continuez avec « Un homme caché sous l’établi ».'
+              suite: 'C’est un cul-de-sac, et le berger vivant y est enfermé. Allez à « Un homme caché sous l’établi ».'
             },
             {
               quoi: 'Écarter les lamelles d’une porte de force',
               test: 'Athlétisme DD 14',
               prix: 'Bruit +1',
-              suite: 'La porte cède, mais elle est cassée et elle ne se refermera plus. Au scénario 7, les mercenaires pourront y passer aussi.',
-              rate: 'les lamelles se resserrent d’un coup. Le personnage reçoit 1d6 dégâts et la porte reste fermée.'
+              suite: 'La porte cède, cassée pour de bon. Au scénario 7, les mercenaires y passeront aussi.',
+              rate: 'les lamelles se resserrent d’un coup sur ses bras, 1d6 dégâts, et la porte reste fermée.'
             },
             {
               quoi: 'Fouiller les murs',
               prix: '1 heure',
-              suite: 'Près du couloir par où ils sont arrivés, les personnages trouvent une plaque qui tourne. Derrière, un escalier caché monte jusqu’à une grande porte, dans la falaise, au-dessus du passage étroit. Deux verrous la ferment de l’intérieur et on les tire à la main. C’est une deuxième sortie, et personne dehors ne la surveille.'
+              suite: 'Près du couloir d’arrivée, une plaque pivotante cache un escalier. Il monte jusqu’à une grande porte dans la falaise, au-dessus du goulet, fermée de l’intérieur par deux verrous. C’est une seconde sortie, et personne ne la surveille.'
             }
           ]}
         />
@@ -383,60 +360,57 @@ export default function Page() {
 
       <BookSection title="Un homme caché sous l’établi">
         <p>
-          La porte de droite s’ouvre sur l’atelier d’un réparateur dwemer. Un tabouret est renversé. Au fond, sur l’établi, une pince tient encore une vis, à l’endroit où son propriétaire l’a lâchée le jour où tout son peuple a disparu. Juste à côté, trois mots sont gravés dans le métal, chacun avec un petit dessin.
+          La porte de droite s’ouvre sur l’atelier d’un réparateur. Un tabouret est renversé, et sur l’établi du fond, une pince serre encore une vis depuis le jour de la disparition. Trois mots dwemers sont gravés dans le métal, chacun avec un petit dessin.
         </p>
         <p>
-          Le réparateur a laissé une machine derrière lui, une araignée de métal grosse comme un chien, tapie dans le coin à gauche de l’entrée. On l’appelle le Veilleur. Si vous avez cinq joueurs ou plus, une deuxième est accrochée au plafond, juste au-dessus.
+          Dans le coin gauche de l’entrée se tient une araignée de métal grosse comme un chien, le Veilleur des plans. À cinq joueurs ou plus, une autre est accrochée au plafond juste au-dessus. À Bruit 0, elles dorment. À partir de 1, elles attaquent toute personne debout, mais elles prennent pour une machine quiconque marche à quatre pattes.
         </p>
         <p>
-          Regardez le Bruit. S’il est à 0, l’araignée dort. S’il est à 1 ou plus, elle est réveillée et elle attaque tous ceux qui se tiennent debout. Elle laisse tranquilles ceux qui marchent à quatre pattes, parce qu’elle les prend pour des machines comme elle.
-        </p>
-        <p>
-          Sous l’établi, un homme a cessé de taper sur son tuyau. Il a eu dix jours pour comprendre comment l’araignée choisit ses proies, et il fait de grands gestes vers le sol pour que les personnages se baissent.
+          Le berger l’a appris à ses dépens. Le claquement de sa porte avait réveillé l’araignée, et il a passé la première nuit à plat ventre avant qu’elle se rendorme. Ses coups réguliers sur le tuyau ne la dérangent pas, car la vieille ruine cogne et siffle sans arrêt. En voyant entrer le groupe, il agite les deux mains vers le sol pour que tout le monde se baisse.
         </p>
         <Plan id="act-ii/the-hollow-brass" cle="veilleur" />
         <Choix
           options={[
             {
               quoi: 'Avancer à quatre pattes jusqu’à lui',
-              suite: 'Il n’y a pas de jet à faire. Si l’araignée est réveillée, elle s’approche, tâte un personnage du bout d’une patte, puis retourne dans son coin.'
+              suite: 'Aucun jet n’est nécessaire. Une araignée réveillée vient tâter un personnage du bout d’une patte, puis retourne dans son coin.'
             },
             {
               quoi: 'Se battre contre l’araignée',
-              suite: 'Si le combat dure plus de deux tours, le Bruit monte de 1. Une fois l’araignée détruite, on trouve dedans une petite bouteille d’huile. Elle donne +2 à un jet pour ouvrir ou bloquer une machine.'
+              suite: 'Au-delà de deux tours, le Bruit monte de 1. La carcasse contient une fiole d’huile, qui donne +2 à un jet pour ouvrir ou bloquer une machine.'
             },
             {
               quoi: 'Regarder les mots gravés sur l’établi',
-              suite: 'Un apprenti dwemer s’y entraînait à écrire. Grâce aux dessins, les personnages apprennent à lire « pousse », « porte » et « retient ». Ces trois mots servent à ouvrir la porte de la Garde.'
+              suite: 'C’est l’exercice d’écriture d’un apprenti. Ses dessins permettent de lire « pousse », « porte » et « retient », les trois mots de la porte de la Garde.'
             }
           ]}
         />
 
         <BookHeading>Le troisième berger veut savoir où est son ami</BookHeading>
         <p>
-          Il s’appelle Tamsin si votre groupe est passé par la ville de Haltevoie, et Iddar s’il est passé par celle de Sentinelle. Avec l’argent du Thalmor, il voulait s’acheter ses propres bêtes. Il commence par regarder les oreilles des personnages, pour voir s’il y a des elfes parmi eux.
+          Il s’appelle Tamsin si votre groupe vient de Haltevoie, Iddar s’il vient de Sentinelle. Il rêvait d’acheter son propre troupeau. Il ne sort pas tout de suite de sa cachette, parce qu’il cherche d’abord des oreilles pointues.
         </p>
         <p>
-          « Vous êtes avec eux ? Ceux qui paient ? » Quand on lui dit que non, il se met à pleurer, et il s’excuse de pleurer. « Celui à la veste verte, je sais. J’étais derrière lui. Mais l’autre ? Il est parti par la porte d’en face. Je l’ai appelé pendant deux jours. Vous l’avez vu ? »
+          « Vous êtes avec eux ? Ceux qui paient ? » Si on le rassure, il pleure, et il s’en excuse. « Celui à la veste verte, je sais. J’étais derrière lui. Mais l’autre ? Il a pris la porte d’en face. Je l’ai appelé pendant deux jours. Vous l’avez vu ? »
         </p>
         <p>
-          Cet autre ami est mort dans la Garde, et le groupe l’a peut-être déjà trouvé. Laissez les joueurs décider de ce qu’ils répondent. Ensuite, le berger regarde leurs sacs et demande s’ils ont du pain.
+          Cet ami est mort dans la Garde, et le groupe a peut-être déjà vu son corps. Laissez les joueurs choisir leur réponse. Le berger hoche la tête, puis il demande s’ils ont du pain, et il parle en mangeant.
         </p>
         <p>
-          Il raconte la suite en mangeant. Après la mort du premier, ils ont fini le couloir en courant. Il fouillait cette salle pendant que son ami essayait le tambour. La porte d’en face s’est ouverte, et celle-ci s’est refermée sur lui. Depuis, il boit les gouttes qui se forment sur les tuyaux.
+          « On a fini le couloir en courant, sans regarder. Lui, il jouait avec le tambour, et moi je fouillais ici. Sa porte s’est ouverte, la mienne s’est fermée. » Depuis dix jours, il lèche l’eau sur les tuyaux.
         </p>
         <p>
-          Il connaît aussi l’escalier caché du carrefour, et il en parle dès qu’on lui demande comment sortir. « Il y a une plaque qui tourne dans la salle ronde, près du couloir. J’étais monté jusqu’en haut. Deux verrous à tirer, et j’étais dehors. » Il s’arrête de mâcher. « Mais on n’était payés qu’à la fin. Alors je suis redescendu. »
+          Il connaît aussi l’escalier secret du carrefour. « La plaque pivote, près du couloir. J’étais monté jusqu’en haut. Il restait deux verrous à tirer. » Il s’arrête de mâcher. « Mais on n’avait touché que la moitié. Le reste, c’était à la fin du travail. Alors je suis redescendu. »
         </p>
         <Choix
           options={[
             {
               quoi: 'L’emmener avec eux',
-              suite: 'Il est très faible et quelqu’un doit le soutenir pour marcher. Si les joueurs ont peur pour lui, il peut les attendre au carrefour. Au scénario 7, il racontera aux mercenaires ce que le Thalmor lui a fait.'
+              suite: 'Il marche mal et il lui faut une épaule. Si les joueurs craignent pour lui, il peut attendre au carrefour. Au scénario 7, son récit fera réfléchir les mercenaires.'
             },
             {
               quoi: 'Le laisser ici et promettre de revenir',
-              suite: 'Il accepte si on lui laisse de l’eau, et il demande son nom à chacun pour savoir qui appeler. Sa porte se refermera dès que le groupe en ouvrira une autre. Pour revenir le chercher, il suffira de frapper le tambour au bon moment.'
+              suite: 'Il accepte contre une gourde d’eau, et il demande leurs noms, pour savoir qui appeler. Sa porte se refermera à la prochaine ouverture. Un coup de tambour au bon moment suffira pour le délivrer.'
             }
           ]}
         />
@@ -444,39 +418,33 @@ export default function Page() {
 
       <BookSection title="Trois cubes devant une porte">
         <p>
-          La porte d’en face mène à la Garde, une grande salle carrée. Trois cubes de métal y sont posés sur trois socles. Au fond, une grande porte sans poignée est percée de trois trous carrés, juste à la taille des cubes.
+          La porte d’en face mène à la Garde, une grande salle carrée où trois cubes de métal reposent sur trois socles. Au fond, une lourde porte sans poignée est percée de trois trous carrés à leur taille.
         </p>
         <p>
-          Un homme est mort au pied de cette porte, devant le trou du milieu. C’est le deuxième berger, celui que son ami a appelé pendant deux jours. Il a sur la poitrine une brûlure carrée, large comme une tête.
+          Le deuxième berger est couché là, devant le trou du milieu, une brûlure carrée sur la poitrine. Un des cubes siffle encore doucement sur son socle, et l’air sent la laine roussie.
         </p>
         <Plan id="act-ii/the-hollow-brass" cle="garde" />
         <RuleBox title="Quel cube va dans quel trou" label="Énigme">
           <p>
-            <strong>Ce que les joueurs voient.</strong> Les trois trous sont à hauteur de poitrine, et sous chacun d’eux, un mot est gravé en dwemer. Les cubes se ressemblent, et il faut les toucher pour voir la différence.
+            <strong>Ce qu’on voit.</strong> Les trous sont à hauteur de poitrine, avec un mot dwemer sous chacun. De gauche à droite, « pousse », « porte » et « retient ». L’établi de l’araignée apprend à les lire, ou un jet de Savoir (Dwemers) DD 12. « Porte » a ici le sens de soutenir un poids, dites-le aux joueurs.
           </p>
           <p>
-            <strong>Les cubes.</strong> Le premier est aussi lourd qu’un homme. Le deuxième est un aimant, et les épées viennent se coller dessus. Le troisième souffle de la vapeur brûlante.
+            <strong>Ce qu’on sent au toucher.</strong> Le premier cube est lourd comme un homme, et il faut deux personnes pour le lever. Le deuxième est un aimant, et l’arme de son porteur y reste collée jusqu’à ce qu’il soit en place. Le troisième crache de la vapeur et inflige 2 dégâts, sauf à travers un tissu mouillé.
           </p>
           <p>
-            <strong>Les mots.</strong> De gauche à droite, on lit « pousse », « porte » et « retient ». Les personnages peuvent les lire s’ils ont regardé l’établi du Veilleur, ou s’ils réussissent un jet de Savoir (Dwemers) DD 12. Précisez que « porte » veut dire ici « soutient », comme quand on porte un sac.
+            <strong>Comment ça marche.</strong> Le mot sous le trou décrit le travail du cube.
           </p>
           <p>
-            <strong>Comment ça marche.</strong> Chaque mot dit ce que le cube doit faire une fois dans le trou.
+            <strong>La solution.</strong> La vapeur pousse, à gauche. Le cube lourd appuie sur un pilier et porte la grande porte, au milieu. L’aimant retient le métal, à droite. Chaque bonne réponse donne un déclic, et au troisième, la porte se lève pour de bon.
           </p>
           <p>
-            <strong>La solution.</strong> À gauche va le cube à vapeur, parce que la vapeur pousse. Au milieu va le cube lourd, qui appuie sur un pilier et soutient la porte. À droite va l’aimant, parce qu’il retient le métal. On entend un déclic chaque fois qu’un cube est à sa place, et au troisième, la porte se lève et reste ouverte.
+            <strong>En cas d’erreur.</strong> Le trou recrache le cube sur son porteur, 1d6 dégâts, et le Bruit monte de 1. Un bras de métal descend du plafond et remet le cube sur son socle.
           </p>
           <p>
-            <strong>S’ils se trompent.</strong> La porte recrache le cube. La personne qui est devant reçoit 1d6 dégâts et le Bruit monte de 1. Un bras de métal descend du plafond, ramasse le cube et le repose sur son socle, et ils peuvent recommencer.
-          </p>
-          <p>
-            <strong>S’ils ne trouvent pas.</strong> Proposez-leur de regarder au fond des trous. À gauche, on voit le bout d’un tuyau. Au milieu, on voit le haut d’un pilier. À droite, de la poussière de fer est restée collée. S’ils hésitent encore, rappelez-leur la brûlure du mort. Il avait mis le cube à vapeur dans le trou du milieu, et la porte le lui a renvoyé.
+            <strong>Les indices.</strong> Proposez de regarder dans les trous. On y voit un bout de tuyau à gauche, le sommet d’un pilier au milieu, de la limaille de fer collée à droite. Puis rappelez la brûlure du mort. Il avait essayé le cube à vapeur au milieu.
           </p>
         </RuleBox>
         <Plan id="act-ii/the-hollow-brass" cle="cubes" />
-        <p>
-          Demandez aux joueurs comment ils portent les cubes. Celui à vapeur brûle les mains et inflige 2 dégâts, sauf si on le tient avec un tissu mouillé. Il faut être deux pour soulever le cube lourd. L’aimant attrape l’arme de celui qui le porte, et il ne la lâche plus tant qu’on ne l’a pas mis dans son trou.
-        </p>
         <Choix
           titre="Si les joueurs en ont assez de chercher"
           options={[
@@ -484,12 +452,12 @@ export default function Page() {
               quoi: 'Soulever la porte avec une barre',
               test: 'Athlétisme DD 15',
               prix: 'Bruit +1',
-              suite: 'La porte monte juste assez pour qu’on se glisse dessous, et on la cale avec ce qu’on trouve.',
+              suite: 'Elle monte de deux mains. On la cale, et tout le monde se glisse dessous.',
               rate: 'la barre se tord et la porte retombe.'
             },
             {
               quoi: 'Faire le tour par le boyau',
-              suite: 'Les personnages retournent au carrefour et prennent la porte de gauche.'
+              suite: 'Le groupe retourne au carrefour et ouvre la porte de gauche.'
             }
           ]}
         />
@@ -497,136 +465,124 @@ export default function Page() {
 
       <BookSection title="Le géant qui dort dans le mur">
         <p>
-          Il ne reste plus qu’une salle avant l’atelier, une galerie si longue qu’il faut deux tours pour la traverser en courant. Les Dwemers y ont laissé un gardien. C’est un centurion, un guerrier de métal haut comme deux hommes, debout dans un creux du mur, le premier à gauche. Trois gros tuyaux lui envoient la vapeur qui le fait bouger.
+          Une seule salle sépare encore le groupe de l’atelier, une galerie longue de deux tours de course. Dans la première niche à gauche se dresse le centurion, haut comme deux hommes, relié au mur par trois gros tuyaux de vapeur.
         </p>
         <p>
-          Si les personnages viennent de la Garde, ils entrent par le sol. S’ils viennent du boyau, ils arrivent quatre mètres plus haut, sur une passerelle de métal qui longe tout le mur de gauche. Une échelle permet d’en descendre à l’autre bout.
+          En venant de la Garde, on entre au niveau du sol. En venant du boyau, on arrive quatre mètres plus haut, sur une passerelle fixée au mur de gauche, avec une échelle à l’autre bout. Au milieu, un lourd portail de fer est suspendu au plafond par une chaîne, attachée au mur de droite. Il peut tomber sans toucher la passerelle.
         </p>
         <p>
-          Au milieu de la salle, un lourd portail en fer pend au plafond, sous le niveau de la passerelle. Une chaîne le retient, accrochée au mur de droite juste après lui. Si on la décroche, il tombe.
-        </p>
-        <p>
-          La porte de l’atelier est tout au fond, près de l’échelle. Elle ne fait qu’un mètre cinquante de haut et elle s’ouvre dès qu’on s’approche. Dites tout de suite aux joueurs que le géant est trop grand pour y passer, afin qu’ils sachent où courir.
+          Au fond, près de l’échelle, une petite porte d’un mètre cinquante s’ouvre toute seule à l’approche du groupe. C’est l’atelier. Montrez-la aux joueurs dès leur entrée, et précisez que le centurion est trop grand pour la franchir.
         </p>
         <Plan id="act-ii/the-hollow-brass" cle="galerie" />
-        <p>
-          Regardez maintenant le Bruit. À 0 ou 1, le centurion dort. À 2, il est réveillé. À 3, ils sont deux.
-        </p>
 
-        <BookHeading>Si le centurion dort encore</BookHeading>
+        <BookHeading>À Bruit 0 ou 1 le centurion dort</BookHeading>
         <p>
-          Un filet de vapeur sort de son casque à intervalles réguliers, et tout le reste est immobile. Le groupe peut passer devant lui en silence. Prévenez les joueurs qu’il se réveillera si quelqu’un court ou allume une lumière vive.
+          Son casque souffle un filet de vapeur, régulièrement, et rien d’autre ne bouge. Avertissez les joueurs qu’une course ou une lumière vive le réveillera.
         </p>
         <Choix
           options={[
             {
               quoi: 'Passer tout doucement',
               test: 'Furtivité DD 13, tout le groupe',
-              suite: 'Le jet est le même par le sol et par la passerelle, et il suffit que la moitié du groupe réussisse. La tête du géant tourne pour les suivre, puis elle revient à sa place. Il faudra refaire ce jet au retour.',
-              rate: 'le centurion se réveille et sort de son creux. Les personnages qui avaient réussi leur jet agissent avant lui.'
+              suite: 'La moitié de réussites suffit, par le sol comme par la passerelle. La tête du centurion pivote pour les suivre, puis reprend sa place. Le jet sera à refaire au retour.',
+              rate: 'le centurion sort de sa niche. Les personnages au jet réussi agissent avant lui.'
             }
           ]}
         />
 
-        <BookHeading>Si le centurion est réveillé</BookHeading>
+        <BookHeading>À Bruit 2 il est réveillé</BookHeading>
         <p>
-          Il chasse tous ceux qu’il voit, sans colère et sans se presser. On peut le battre, mais il est très solide, et il vaut mieux le ralentir et courir vers la petite porte. En levant le bras, il attrape aussi ceux qui s’arrêtent sur la passerelle.
+          Il avance sur l’intrus le plus proche, sans jamais courir. On peut le vaincre, mais il est très solide, et le plus sûr est de le ralentir puis de filer vers la petite porte. Son bras atteint la passerelle, donc gare à qui s’y arrête.
         </p>
         <Choix
           options={[
             {
               quoi: 'Couper un de ses tuyaux',
               test: 'Crochetage ou Athlétisme DD 13',
-              suite: 'La vapeur s’échappe et il perd son prochain tour. Il a trois tuyaux, donc on peut le faire trois fois.',
-              rate: 'le tuyau tient bon. Si le jet est raté de moins de 5 points, il est coupé quand même, mais la vapeur brûle le personnage et lui inflige 1d6 dégâts.'
+              suite: 'Privé de vapeur, il perd son prochain tour. Le coup marche trois fois, une par tuyau.',
+              rate: 'le tuyau tient bon. De 1 à 4 points manqués, il cède quand même, et la vapeur inflige 1d6 dégâts au personnage.'
             },
             {
               quoi: 'Lui faire tomber le portail dessus',
               prix: 'Le chemin du retour',
-              suite: 'Il faut être deux. Un personnage attire le géant sous le portail, et l’autre décroche la chaîne au bon moment. Le centurion reçoit 2d6 dégâts et reste coincé pendant deux tours. Mais le portail coupe la salle en deux, et le groupe devra rentrer par la passerelle et le boyau.'
+              suite: 'Un personnage l’attire sous le portail, un autre décroche la chaîne. Le centurion subit 2d6 dégâts et reste coincé deux tours. Mais le portail barre maintenant la salle, et le retour se fera par la passerelle et le boyau.'
             },
             {
               quoi: 'Courir jusqu’à la petite porte',
-              suite: 'Il faut deux tours. Par le sol, le géant attaque un personnage à chaque tour. Par la passerelle, il n’attrape que ceux qui s’arrêtent. Une fois dans l’atelier, plus rien ne peut suivre le groupe.'
+              suite: 'La course prend deux tours. Au sol, le centurion attaque un personnage à chaque tour. Sur la passerelle, il n’attrape que les retardataires à l’arrêt. L’atelier est hors de sa portée.'
             }
           ]}
         />
-        <Autrement titre="Si le Bruit monte à 3 pendant qu’ils sont dans la galerie">
-          <p>
-            Des pas très lourds résonnent dans un tunnel, au fond à droite. Le second centurion arrive, et le groupe a deux tours pour passer la petite porte avant qu’il soit là. Celui-là n’a pas de tuyaux à couper, et il est trop loin du portail.
-          </p>
-        </Autrement>
-        <Autrement titre="Si le Bruit était déjà à 3 avant d’arriver ici">
-          <p>
-            Depuis la Garde, on entend déjà les deux centurions qui vont et viennent derrière la porte. Conseillez aux joueurs de passer par le boyau. Sur la passerelle, un personnage peut courir en faisant du bruit pour attirer les géants à l’autre bout. Tant qu’il ne s’arrête pas, il ne risque rien. Les autres en profitent pour passer la petite porte, et il les rejoint en courant.
-          </p>
-        </Autrement>
+
+        <BookHeading>À Bruit 3 ils sont deux</BookHeading>
+        <p>
+          Si le Bruit passe à 3 pendant la traversée, des pas énormes résonnent dans un tunnel, au fond à droite. Le second centurion arrive dans deux tours, sans tuyau à couper et trop loin du portail. Il faut atteindre la petite porte avant lui.
+        </p>
+        <p>
+          Si le Bruit était déjà à 3, on les entend marcher tous les deux depuis la Garde. Conseillez le boyau aux joueurs. Un personnage peut courir sur la passerelle en faisant du vacarme pour les attirer à l’autre bout, sans risque tant qu’il ne s’arrête pas. Les autres descendent l’échelle dans leur dos, et il les rejoint.
+        </p>
       </BookSection>
 
       <BookSection title="Un navire sans mât ni voile">
-        <p>
-          Voici la salle pour laquelle ils ont fait tout ce chemin. Lisez lentement.
-        </p>
         <ALire>
           <p>
-            Vous passez la petite porte pliés en deux, et quand vous vous redressez, le plafond a disparu dans le noir. Devant vous, sur des tréteaux, il y a un navire de métal grand comme une auberge. Il n’a ni mât, ni voile. Autour de lui, les outils sont rangés par taille. Sur un établi, quelqu’un a laissé une tasse.
+            Vous entrez pliés en deux par la petite porte. En vous redressant, vous cherchez le plafond et vous ne le trouvez pas. Un navire de métal, grand comme une auberge, repose sur des tréteaux au milieu de la salle. Il n’a ni mât, ni voile. Sur les établis, les outils sont rangés par taille, à côté d’une tasse.
           </p>
           <p>
-            Trois sphères pendent au-dessus de la coque, au bout de grands bras de cuivre. Et contre le mur du fond, un petit cristal bleu s’allume, s’éteint et s’allume encore. Trois éclats, puis le noir. C’est le rythme de la chanson que vous entendez depuis le puits.
+            De grands bras de cuivre tiennent trois sphères au-dessus de la coque. Et tout au fond, contre le mur, une petite lumière bleue bat dans le noir. Trois éclats, une pause, trois éclats. Elle bat au rythme de la chanson, et la chanson vient de là.
           </p>
         </ALire>
         <p>
-          Laissez les joueurs se promener. Ils voudront toucher la coque et regarder dans la tasse, où il reste un rond brun et sec, comme du vieux thé. Aucune machine n’entre ici, et si le groupe se repose dix minutes, chaque personnage récupère 1d6 de Santé et 2 de Magie.
+          Laissez les joueurs se promener, toucher la coque, regarder dans la tasse, où il reste un rond brun et sec, comme du vieux thé. Les machines n’entrent pas ici. Dix minutes de repos rendent 1d6 de Santé et 2 de Magie à chacun.
         </p>
         <Plan id="act-ii/the-hollow-brass" cle="atelier" />
 
         <BookHeading>Le journal des constructeurs</BookHeading>
         <p>
-          Devant la coque, un livre aux pages de métal est ouvert sur un pupitre. Les Dwemers qui construisaient le navire y notaient leur travail, et les personnages peuvent le prendre tout de suite.
+          Au pied de la coque, le carnet de travail des ingénieurs est ouvert sur un pupitre. Ses pages sont en métal, et on peut l’emporter tout de suite. Trois dessins se comprennent sans savoir lire. Décrivez-les un par un.
         </p>
+        <ul>
+          <li>Deux ronds l’un devant l’autre, au-dessus d’un navire. « Départ quand les deux lunes n’en font qu’une. »</li>
+          <li>Un petit cristal enfoncé dans une serrure. « Le petit cristal est la clé de la vieille machine, là-haut. »</li>
+          <li>Un cristal énorme au milieu de la coque. « Pour soulever la coque, il faut une pierre beaucoup plus grosse, le cœur. »</li>
+        </ul>
         <p>
-          On comprend ses dessins sans savoir lire. Le premier montre deux ronds l’un devant l’autre, au-dessus d’un navire. Sur le deuxième, un petit cristal est enfoncé dans une serrure. Sur le troisième, un énorme cristal est installé au milieu de la coque.
+          Un personnage savant en Dwemers lit les phrases sans jet, tout comme un groupe muni de la notice ou du relevé de mines. Aux autres, montrez seulement les dessins. Leur contact en ville leur lira le texte à la fin du scénario 7.
         </p>
-        <p>
-          Une phrase accompagne chaque dessin. Le groupe peut les lire sans jet si un personnage connaît les Dwemers, ou s’il a reçu la notice de Celinne ou le relevé de Nahla. Sinon, les dessins disent la même chose, et quelqu’un leur lira les phrases à la fin du scénario 7.
-        </p>
-        <p>« Départ quand les deux lunes n’en font qu’une. »</p>
-        <p>« Le petit cristal est la clé de la vieille machine, là-haut. »</p>
-        <p>« Pour soulever la coque, il faut une pierre beaucoup plus grosse, le cœur. »</p>
         <Choix
           titre="Regarder le navire de plus près"
           options={[
             {
               quoi: 'Étudier la coque et les dessins',
               test: 'Savoir (Dwemers ou étoiles) DD 13',
-              suite: 'Le personnage comprend qu’il manque deux cristaux à ce navire, un petit pour la clé et un énorme pour le faire voler. Au scénario 8, il aura +2 pour convaincre un savant d’aider le groupe.',
-              rate: 'il emporte les bonnes pages, mais il a tout compris de travers. Un savant le corrigera plus tard.'
+              suite: 'Le personnage trouve dans la coque un logement vide, assez grand pour s’y asseoir. Il comprend qu’il faut deux cristaux, la petite clé et l’énorme cœur. Au scénario 8, il aura +2 pour convaincre un savant.',
+              rate: 'il repart avec les bonnes pages et une théorie entièrement fausse, qu’un savant corrigera plus tard.'
             }
           ]}
         />
 
         <BookHeading>La tablette enfermée sous les sphères</BookHeading>
         <p>
-          À côté du journal, une tablette de métal est enfermée dans un cadre. Les plans du navire y sont gravés, avec la route à suivre pour rejoindre Masser, et c’est surtout elle que le Thalmor veut récupérer. Pour ouvrir le cadre, il faut se servir des trois sphères qui pendent au-dessus du navire.
+          À côté du journal, un cadre verrouillé protège la tablette, avec les plans du navire et la route de Masser. C’est le trésor que réclame le Thalmor. Le cadre s’ouvre grâce aux trois sphères suspendues au-dessus du navire, qu’on atteint en montant sur les tréteaux.
         </p>
         <RuleBox title="Les trois sphères de cuivre" label="Énigme">
           <p>
-            <strong>Ce que les joueurs voient.</strong> La grosse sphère du centre représente Nirn, le monde où vivent les personnages. Les deux autres sont les lunes, et chacune tourne autour de Nirn sur un rail rond. Secunda, la petite, est sur le rail le plus proche. Masser, la grande, est sur le plus éloigné. Dites clairement aux joueurs laquelle est laquelle.
+            <strong>Ce qu’on voit.</strong> Au centre, la plus grosse est Nirn, le monde des personnages. Autour d’elle, deux lunes glissent à la main sur des rails ronds, Secunda sur le petit rail et Masser sur le grand. Nommez-les clairement.
           </p>
           <p>
-            <strong>Comment ça marche.</strong> En montant sur les tréteaux, on peut pousser les lunes à la main. Le cadre s’ouvre quand elles sont placées comme le jour du départ, l’une devant l’autre. C’est ce que Yara a montré aux personnages dans le ciel, la veille au soir.
+            <strong>Comment ça marche.</strong> Il faut replacer les lunes comme au jour du départ, l’une devant l’autre, comme dans le ciel de la veille.
           </p>
           <p>
-            <strong>La solution.</strong> On pousse Masser vers la droite, jusqu’à une petite butée qui l’arrête. On fait la même chose avec Secunda, du même côté. Secunda se trouve alors juste entre Nirn et Masser, sur une ligne droite. Le cadre s’ouvre, et une aiguille de cuivre s’arrête sur un point de Masser, là où le navire devait se poser.
+            <strong>La solution.</strong> Le dos à la petite porte, on amène les deux lunes tout à droite, chacune contre la butée de son rail. Nirn, Secunda et Masser sont alors en ligne droite. Le cadre s’ouvre, et une aiguille de cuivre désigne un point de Masser, là où le navire devait se poser.
           </p>
           <p>
-            <strong>S’ils se trompent.</strong> Il ne se passe rien, et ils peuvent essayer autant de fois qu’ils veulent. S’ils alignent bien les deux lunes, mais ailleurs que sur les butées, le cadre tremble sans s’ouvrir. Dites-leur qu’ils y sont presque.
+            <strong>En cas d’erreur.</strong> Rien ne casse et le Bruit ne bouge pas. Si les lunes sont alignées ailleurs que contre les butées, le cadre tremble sans s’ouvrir, et vous pouvez dire aux joueurs qu’ils y sont presque.
           </p>
           <p>
-            <strong>S’ils ne trouvent pas.</strong> Rappelez-leur le premier dessin du journal, et posez à côté celui que vous avez fait la veille. Faites-leur ensuite remarquer que chaque rail a une butée, et que les deux sont du même côté.
+            <strong>Les indices.</strong> Le premier dessin du journal, puis votre feuille de la veille, puis les deux butées, placées du même côté.
           </p>
           <p>
-            <strong>Si l’un d’eux est un Khajiit.</strong> Les Khajiits sont un peuple d’hommes-chats, et l’apparence qu’ils auront une fois adultes dépend des lunes sous lesquelles ils sont nés. Ce personnage lit la position des sphères au premier coup d’œil. Donnez-lui la solution et laissez-le l’expliquer aux autres.
+            <strong>Avec un Khajiit dans le groupe.</strong> Ce peuple d’hommes-chats vit au rythme des lunes, car leur position à la naissance décide de la forme qu’il aura adulte. Donnez la solution au joueur et laissez-le l’expliquer aux autres.
           </p>
         </RuleBox>
         <Plan id="act-ii/the-hollow-brass" cle="spheres" />
@@ -636,8 +592,8 @@ export default function Page() {
             {
               quoi: 'Forcer le cadre',
               test: 'Crochetage DD 14',
-              suite: 'La tablette sort en un seul morceau.',
-              rate: 'la tablette sort, mais un coin casse et reste coincé dans le cadre. Une partie de la route de Masser était gravée dessus. Il faudra la compléter aux scénarios 10 et 11.'
+              suite: 'La tablette sort intacte.',
+              rate: 'un coin de la tablette casse et reste dans le cadre, avec un bout de la route de Masser. Au scénario 10, le calcul de cette route sera plus difficile.'
             }
           ]}
         />
@@ -645,26 +601,26 @@ export default function Page() {
 
       <BookSection title="Le cristal qui fait vivre la ruine">
         <p>
-          Il reste le petit cristal, au fond de l’atelier, posé dans un support de métal à sa mesure. Il est froid quand on approche la main, et il vibre. Juste en dessous, il y a cinq petites barres de métal et un maillet, comme à l’entrée de la ruine. Montrez-les bien aux joueurs.
+          Contre le mur du fond, le petit cristal est serti dans un support de métal, froid et vibrant sous les doigts. Juste en dessous attendent cinq petites barres et un maillet, les mêmes qu’à l’entrée. Montrez-les aux joueurs.
         </p>
         <p>
-          Prévenez-les aussi avant que quelqu’un l’attrape. C’est ce cristal qui fait marcher toute la ruine, et elle réagira si on l’arrache, même si on pose un caillou à la place. Conseillez-leur de prendre d’abord la tablette, car ils n’auront peut-être plus le temps après. Puis laissez-les discuter.
+          Avant que quelqu’un y touche, annoncez le danger. Toute la ruine vit de ce cristal et réagira si on l’arrache, même avec un caillou à la place. Conseillez de prendre d’abord la tablette, puis laissez-les discuter.
         </p>
         <Choix
           titre="Ce que les joueurs peuvent faire du cristal"
           options={[
             {
               quoi: 'Éteindre la ruine avant de le prendre',
-              suite: 'Il faut résoudre une dernière énigme, « La chanson à l’envers ». Le groupe prend ensuite le cristal sans danger. Mais les pièges s’arrêtent pour toujours, et ils ne serviront plus contre les mercenaires.'
+              suite: 'Jouez « La chanson à l’envers ». Le cristal vient ensuite sans danger, mais les pièges meurent avec la ruine et ne serviront plus contre les mercenaires.'
             },
             {
               quoi: 'L’arracher et courir',
-              prix: 'Bruit 3 tout de suite',
-              suite: 'Les deux centurions se réveillent et il faut s’enfuir. Jouez « La fuite avec le cristal ». Les pièges continueront de marcher jusqu’à l’aube.'
+              prix: 'Bruit 3 et toute armure lourde',
+              suite: 'Jouez « La fuite avec le cristal ». Dites avant qu’on ne pourra pas traîner une armure lourde dans le boyau avec deux centurions derrière soi. Les pièges marcheront jusqu’à l’aube.'
             },
             {
               quoi: 'Le laisser là',
-              suite: 'Le groupe repart avec la tablette et le journal, et la ruine continue de marcher. Mais les mercenaires viendront chercher le cristal, et il faudra le leur reprendre au scénario 7.'
+              suite: 'Le groupe repart avec la tablette et le journal, et la ruine continue de chanter. Mais les mercenaires descendront prendre le cristal, et il faudra le leur reprendre au scénario 7.'
             }
           ]}
         />
@@ -672,55 +628,52 @@ export default function Page() {
         <BookHeading>Comment éteindre la ruine</BookHeading>
         <RuleBox title="La chanson à l’envers" label="Énigme">
           <p>
-            <strong>Ce que les joueurs voient.</strong> Dans le journal, une page montre deux suites de barres. La première est la chanson de l’entrée, la longue, la courte, puis celle du milieu, avec une porte dessinée à côté. La deuxième est la même, écrite à l’envers, et à côté, un géant de métal est couché par terre.
+            <strong>Ce qu’on voit.</strong> Une page du journal montre deux suites de barres. La première est la chanson de l’entrée, à côté d’une porte. La seconde est la même à l’envers, à côté d’un centurion couché. La réponse est donc écrite, et c’est voulu, pour récompenser un groupe qui lit.
           </p>
           <p>
-            <strong>Comment ça marche.</strong> À l’entrée, la chanson a mis la porte en marche. Jouée à l’envers sur les petites barres, sous le cristal, elle arrête les machines.
+            <strong>Comment ça marche.</strong> À l’endroit, la chanson met la ruine en marche. À l’envers, sur les petites barres, elle l’arrête.
           </p>
           <p>
-            <strong>La solution.</strong> On frappe la barre du milieu, puis la plus courte, puis la plus longue. Ensuite, on attend deux respirations sans rien toucher.
+            <strong>La solution.</strong> Celle du milieu, la plus courte, la plus longue, puis deux respirations de silence.
           </p>
           <p>
-            <strong>S’ils se trompent.</strong> Un jet de vapeur inflige 2 dégâts à celui qui joue et le Bruit monte de 1. Ils peuvent recommencer.
+            <strong>En cas d’erreur.</strong> Un jet de vapeur, 2 dégâts au musicien, et le Bruit monte de 1.
           </p>
           <p>
-            <strong>S’ils ne trouvent pas.</strong> Montrez-leur la page du journal. Demandez-leur ensuite ce qui a pu arriver au géant couché.
+            <strong>Les indices.</strong> La page du journal, si personne ne l’a tournée. Puis demandez ce qui a pu arriver à ce centurion couché.
           </p>
         </RuleBox>
         <Plan id="act-ii/the-hollow-brass" cle="berceuse" />
         <p>
-          Si les joueurs réussissent, les murs cessent de fredonner. L’araignée, les géants et les lames s’arrêtent, et toutes les portes s’ouvrent. Décrivez ce silence, le premier sous cette montagne depuis la disparition des Dwemers, et attendez qu’un joueur parle avant de reprendre.
+          À la dernière note, le fredonnement s’arrête, les lampes baissent, les machines s’immobilisent et toutes les portes s’ouvrent. Cette montagne ne s’était pas tue depuis des milliers d’années. Attendez qu’un joueur parle avant de reprendre.
         </p>
         <Autrement titre="Si le groupe veut dormir dans la ruine éteinte">
           <p>
-            C’est possible s’il lui reste au moins 1 point d’Avance. La nuit est tranquille, mais elle coûte 1 point d’Avance, et il y aura peut-être un mercenaire de plus. Les mercenaires arrivent le soir et campent sur le chemin sans oser descendre, et le scénario 7 commencera au matin. Si l’Avance est à 0, les personnages entendent déjà du monde là-haut et ils n’arrivent pas à dormir.
+            Avec au moins 1 point d’Avance, il peut le faire et en perd 1, ce qui ajoute peut-être un mercenaire. La troupe arrive le soir, n’ose pas descendre et campe sur le chemin. Le scénario 7 commence au matin. À 0, des voix résonnent déjà dans le puits et personne ne ferme l’œil.
           </p>
         </Autrement>
 
         <BookHeading>La fuite avec le cristal</BookHeading>
         <p>
-          Dès que quelqu’un arrache le cristal, la chanson devient un hurlement et les outils tombent des établis. Dans la galerie, les deux centurions sont debout. L’un d’eux s’est agenouillé devant la petite porte et il y a passé le bras jusqu’à l’épaule, si bien qu’on ne peut plus sortir par là.
+          Le cristal arraché, la chanson tourne au hurlement et les outils pleuvent des établis. Dans la galerie, les deux centurions sont debout. L’un d’eux s’agenouille devant la petite porte et y enfonce le bras jusqu’à l’épaule, en cherchant à tâtons.
         </p>
         <p>
-          Les joueurs vont croire qu’ils sont coincés, alors montrez-leur tout de suite les échelons fixés au-dessus de la petite porte. Ils montent jusqu’à une trappe qui s’ouvre sur la passerelle de la galerie.
+          Les joueurs vont se croire coincés. Montrez-leur tout de suite les échelons au-dessus de la petite porte, qui montent à une trappe. Elle s’ouvre sur la passerelle de la galerie.
         </p>
         <p>
-          La course dure deux tours, avec les géants qui marchent juste en dessous et lèvent les bras pour attraper les personnages. À mi-chemin, un poing de métal frappe la passerelle par-dessous et la tord. Chacun fait un jet d’Athlétisme DD 12. Celui qui rate tombe à genoux et un centurion l’attaque une fois, puis il se relève et repart.
+          La course dure deux tours, avec les centurions juste en dessous, bras levés. À mi-chemin, un poing de métal frappe la passerelle par-dessous et la tord. Chacun fait un jet d’Athlétisme DD 12. En cas d’échec, le personnage tombe à genoux et subit une attaque avant de se relever.
         </p>
         <p>
-          Au bout, il reste à ramper dans le boyau jusqu’au carrefour. Cette fois, on n’a plus le temps de traîner une armure lourde derrière soi, et ceux qui en portent une doivent l’abandonner.
-        </p>
-        <p>
-          La secousse a ouvert les trois portes du carrefour, et elles ne se refermeront plus. L’araignée est réveillée, mais elle reste dans sa salle. Si le groupe repart par le couloir aux dalles, il devra encore enjamber les rangées 3, 6, 11 et 14.
+          On abandonne les armures lourdes à l’entrée du boyau et on rampe jusqu’au carrefour, où la secousse a bloqué les trois portes en position ouverte. L’araignée est réveillée, mais elle reste chez elle. Dans le couloir, les rangées 3, 6, 11 et 14 sont toujours piégées.
         </p>
         <Autrement titre="Si le groupe avait détruit le premier centurion">
           <p>
-            Seul le second se réveille. Jouez la même fuite, c’est lui qui bloque la petite porte et qui frappe la passerelle.
+            Le second se réveille seul et joue les deux rôles, à la petite porte puis sous la passerelle.
           </p>
         </Autrement>
-        <Autrement titre="Si un centurion les attend alors qu’ils n’ont pas pris le cristal">
+        <Autrement titre="Si un centurion garde la galerie alors que le cristal est resté en place">
           <p>
-            Il s’est réveillé à cause du Bruit, et il garde la galerie. Les personnages peuvent passer eux aussi par la trappe, la passerelle et le boyau. Il n’y a pas de jet à faire tant que personne ne s’arrête en route.
+            La trappe, la passerelle et le boyau servent aussi dans ce cas, sans jet, tant que personne ne s’arrête.
           </p>
         </Autrement>
       </BookSection>
@@ -734,7 +687,7 @@ export default function Page() {
             garde: 13,
             attaque: 13,
             degats: '1d6',
-            note: 'Armure 1. C’est le Veilleur. Elle ne quitte pas sa salle.'
+            note: 'Armure 1. C’est le Veilleur des plans. Elle ne quitte pas sa salle.'
           },
           {
             nom: 'Centurion dwemer',
@@ -743,17 +696,26 @@ export default function Page() {
             garde: 13,
             attaque: 16,
             degats: '2d6',
-            note: 'Armure 2. Le premier perd un tour chaque fois qu’on coupe un de ses tuyaux. Ils ne quittent pas la galerie.'
+            note: 'Armure 2. Le premier perd un tour à chaque tuyau coupé. Ils ne quittent pas la galerie.'
           }
         ]}
       />
 
       <BookSection title="Un frère attend à la sortie">
         <p>
-          Voilà le groupe de retour au carrefour. S’il avait promis au troisième berger de revenir, rappelez-le aux joueurs avant qu’ils s’en aillent.
+          Au carrefour, le groupe peut enfin souffler. Rappelez aux joueurs le berger enfermé, s’ils lui avaient promis de revenir.
         </p>
         <p>
-          Pendant ce temps, les mercenaires sont arrivés. Ils se sont postés à l’ouest du plateau, là où le seul sentier passe entre les deux murs de roche, et ils ne se montrent pas encore. Demandez aux joueurs par où ils veulent sortir.
+          S’il est avec eux, il s’assoit contre le tambour et demande à voir ce qu’ils ont trouvé. Ses deux amis sont morts pour cela, et personne ne lui a dit ce que c’était. Il prend la tablette du bout des doigts, ou le journal à défaut, et attend une explication. Laissez les joueurs la donner.
+        </p>
+        <p>
+          « Alors ils voulaient aller sur la lune. Et les elfes aussi. » Il leur rend l’objet. « Nous, ils nous ont envoyés en bas juste pour essayer les pièges. Vous croyez qu’ils vont vous laisser rentrer avec ça ? »
+        </p>
+        <p>
+          Complétez si besoin, car la suite en dépend. Le Thalmor veut aller sur Masser. Le petit cristal est la clé d’une machine, là-haut. Un navire pareil ne volera pas sans un cristal bien plus gros. Sans le berger, faites ce point avec les joueurs avant la montée.
+        </p>
+        <p>
+          Pendant ce temps, les mercenaires se sont postés dans le goulet, à l’ouest du plateau, sur le seul sentier vers la vallée. Demandez aux joueurs par où ils sortent.
         </p>
         <Plan id="act-ii/the-hollow-brass" cle="plateau" />
         <Choix
@@ -761,31 +723,33 @@ export default function Page() {
           options={[
             {
               quoi: 'Remonter par le puits',
-              suite: 'Parlez-leur de la corde bleue de Yara. S’ils l’ont payée pour monter la garde, la corde est par terre au fond du puits, et ils savent qu’on les attend là-haut. S’ils ne l’ont pas payée, la corde pend toujours, et ça ne prouve rien.'
+              suite: 'Parlez de la corde bleue. Si Yara était payée, elle est tombée au fond du puits, et le groupe se sait attendu. Sinon, elle pend toujours, ce qui ne prouve rien.'
             },
             {
               quoi: 'Prendre l’escalier caché du carrefour',
-              suite: 'Si le troisième berger est avec eux, il leur montre la plaque qui tourne. Sinon, il faut la chercher pendant une heure. L’escalier monte à la grande porte de la falaise. Les mercenaires la croient condamnée, donc personne ne la surveille.'
+              suite: 'Le berger montre la plaque pivotante. Sans lui, il faut une heure pour la trouver. L’escalier mène à la porte de la falaise, que les mercenaires croient condamnée.'
             },
             {
               quoi: 'Attendre les mercenaires en bas',
-              suite: 'C’est une bonne idée si la ruine marche encore. Le levier du couloir, par exemple, remet les lames en marche au bon moment.'
+              suite: 'L’idée est bonne si la ruine marche encore, avec par exemple le levier du couloir pour relancer les lames au bon moment.'
             }
           ]}
         />
+
+        <BookHeading>Le berger au bonnet de laine</BookHeading>
         <p>
-          Lisez ce texte quand le groupe sort.
+          Lisez ce texte à la sortie du puits.
         </p>
         <ALire>
           <p>
-            L’air froid vous pique les yeux et le ciel paraît immense après toutes ces heures sous terre. Le plateau est vide. Le vent est revenu, et il pousse quelques cailloux devant lui.
+            Après toutes ces heures sous terre, l’air glacé vous pique les yeux. Le vent est revenu, et le plateau paraît désert.
           </p>
           <p>
-            L’un d’eux vous touche la botte. Il ne venait pas du vent. Un homme en bonnet de laine est couché derrière un rocher, et il vous fait signe de vous baisser. Il vous compte du doigt, il recommence, puis il se penche pour regarder derrière vous s’il ne vient pas encore quelqu’un.
+            Un caillou vient rouler contre votre botte. Un homme en bonnet de laine, couché derrière un rocher, vous fait signe de vous baisser. Il vous compte du doigt, il recommence, puis il se penche pour voir si quelqu’un d’autre sort du puits.
           </p>
         </ALire>
         <p>
-          Cet homme est un berger du col voisin. Depuis dix jours, il grimpe jusqu’ici tous les soirs par une paroi que lui seul connaît, il se couche derrière ce rocher et il regarde le puits, sans trouver le courage d’y descendre. L’homme à la veste verte était son frère, et il ne sait pas encore qu’il est mort.
+          C’est un berger du col, le frère du mort à la veste verte. Depuis dix jours, il grimpe chaque soir jusqu’ici par une paroi connue de lui seul, et il surveille le puits sans oser descendre. Il chuchote.
         </p>
         <p>
           « Il y en avait un avec une veste verte. Trop grande. C’est la mienne, je la lui ai prêtée parce qu’il aurait froid, là-dessous. » Il s’essuie le nez. « C’est mon frère. Vous l’avez vu ? »
@@ -794,77 +758,61 @@ export default function Page() {
           options={[
             {
               quoi: 'Lui dire la vérité',
-              suite: 'Il demande si son frère a souffert, et il écoute la réponse jusqu’au bout. Puis il les remercie. « Il y a des gens armés, là où le chemin se resserre. Je crois que c’est vous qu’ils attendent. » Au scénario 7, le groupe est prévenu, et le jet de Perception pour voir l’embuscade passe de DD 15 à DD 12. Le berger les suivra aussi depuis les hauteurs et il les aidera une fois.'
+              suite: 'Il demande si son frère a souffert, et pour quoi il est mort. Puis il montre le goulet. « Il y a des gens armés, là-bas. Je crois que c’est vous qu’ils attendent. » Au scénario 7, le jet de Perception pour repérer l’embuscade passe de DD 15 à DD 12, et le berger aidera le groupe une fois depuis les hauteurs.'
             },
             {
               quoi: 'Mentir ou ne rien dire',
-              suite: 'Il comprend en voyant leurs visages. Il jette un coup d’œil vers le sentier, où attendent les mercenaires, puis il s’en va dans les rochers sans rien leur dire. Au scénario 7, il fera tout pour gêner leur fuite.'
+              suite: 'Leurs visages lui suffisent. Il jette un coup d’œil vers le goulet et disparaît dans les rochers sans les avertir. Au scénario 7, il essaiera de gêner leur fuite.'
             }
           ]}
         />
         <p>
-          Si le troisième berger est avec le groupe, il raconte tout lui-même et on ne peut plus mentir. Les deux hommes se serrent longtemps dans les bras. Le rescapé est trop faible pour repartir par la paroi, alors il reste avec les personnages jusqu’à la vallée.
+          Si le troisième berger est là, il lui apprend la nouvelle lui-même, et les deux hommes se serrent longtemps dans les bras. Trop faible pour la paroi, le rescapé suivra le groupe jusqu’à la vallée. S’il est resté sous son établi, il faut le dire au frère, et les gens du col iront le chercher. Sinon, il mourra de faim.
         </p>
         <p>
-          S’il est encore sous son établi, le groupe doit le dire, et les gens du col iront le chercher. Si personne n’en parle, il mourra de faim.
+          Les joueurs voudront peut-être passer par la paroi. Le berger regarde leurs sacs et secoue la tête. « On s’y tient par le bout des doigts. Avec ça sur le dos, vous tombez. »
         </p>
-        <p>
-          Les joueurs demanderont sûrement à passer eux aussi par la paroi. Le berger au bonnet regarde leurs sacs et secoue la tête. « On s’y tient par le bout des doigts. Avec ça sur le dos, vous tombez. »
-        </p>
-        <Autrement titre="Si le groupe est resté en bas pour attendre les mercenaires">
+        <Autrement titre="Si le groupe sort par la porte de la falaise">
           <p>
-            Le berger au bonnet se penche au-dessus du puits et pose sa question tout bas. La suite ne change pas.
+            Le frère les a vus ouvrir. Il les rejoint sur la rampe, derrière la porte, un doigt sur les lèvres, et montre un archer couché en contrebas. Il pose la même question, plus bas encore. Sautez le texte à lire, le reste ne change pas.
+          </p>
+        </Autrement>
+        <Autrement titre="Si le groupe attend en bas">
+          <p>
+            Le frère se penche au-dessus du puits et chuchote sa question dans le noir. Comme les murs portent les sons, tout le monde l’entend.
           </p>
         </Autrement>
         <Autrement titre="Si un berger est mort au col à cause du groupe">
           <p>
-            Ça a pu arriver au scénario 5, et les gens du col leur en veulent. Personne ne les attend dehors et personne ne les prévient de l’embuscade. S’ils laissent le troisième berger en bas, on n’ira pas le chercher.
+            Après ce drame du scénario 5, les gens du col en veulent aux personnages. Aucun frère ne les attend ni ne les avertit, et personne n’ira chercher un berger laissé en bas.
           </p>
         </Autrement>
 
-        <BookHeading>À quoi servait ce navire</BookHeading>
+        <BookHeading>La fin de la soirée</BookHeading>
         <p>
-          Avant de finir la séance, il faut que les joueurs disent eux-mêmes ce qu’ils ont découvert, et l’un des deux bergers va le leur demander.
-        </p>
-        <p>
-          Si le troisième berger est là, il veut voir pour quoi on l’a envoyé en bas. On lui montre la tablette, ou le journal si le groupe n’a pas la tablette, et il tient l’objet du bout des doigts, de peur de l’abîmer. Laissez les joueurs lui expliquer les dessins.
-        </p>
-        <p>
-          « Alors ils voulaient aller sur la lune. Et les elfes aussi. » Il leur rend l’objet. « Nous, ils nous ont envoyés en bas juste pour voir où étaient les pièges. Vous croyez qu’ils vont vous laisser rentrer avec ça ? »
-        </p>
-        <p>
-          S’il n’est pas là, c’est le berger au bonnet qui montre leur sac du menton. « C’est pour ça que mon frère est mort ? Qu’est-ce qu’il y a dessus ? »
-        </p>
-        <p>
-          À la fin de cette conversation, tout le monde doit savoir que le Thalmor veut aller sur Masser, et que le petit cristal est la clé d’une machine qui se trouve là-haut. Il faut aussi qu’ils aient retenu qu’un navire comme celui-là ne vole pas sans une pierre bien plus grosse, car ils la chercheront à l’acte III.
-        </p>
-        <p>
-          Les personnages doivent maintenant rapporter tout cela à la personne qui les aide en ville depuis le scénario 4. S’ils sont dehors, ils se mettent en marche vers le sentier. S’ils sont restés en bas, ils éteignent leurs lampes et attendent dans le noir. Arrêtez la partie ici. Le scénario 7 reprend à cet instant.
+          Il reste à rapporter tout cela à leur contact en ville, et le seul sentier passe par le goulet. Arrêtez la partie au moment où le groupe se met en marche, ou descend la rampe de la falaise. S’il est resté sous terre, arrêtez quand il éteint ses lampes pour attendre dans le noir. Le scénario 7 reprend à cet instant.
         </p>
       </BookSection>
 
       <BookSection title="Ce qu’il faut noter pour la suite">
         <p>
-          Chaque personnage gagne +1 dans une compétence dont il s’est servi ce soir. Notez aussi l’Avance qui reste au groupe.
+          Chaque personnage gagne +1 dans une compétence utilisée ce soir. Notez l’Avance restante, puis cochez ce qui s’est passé à votre table.
         </p>
         <p>
-          Le groupe a toujours le journal. Même si la fuite s’est très mal passée, quelqu’un le retrouve au fond de son sac, et il servira à l’acte III.
-        </p>
-        <p>
-          Cochez ensuite ce qui s’est passé à votre table. Le troisième berger y est appelé « le survivant ».
+          Le journal reste au groupe quoi qu’il arrive, même après une fuite catastrophique, car l’acte III en a besoin.
         </p>
         <Bilan
           lignes={[
-            { fait: 'Le groupe a la tablette entière.', change: 'Il a les plans du navire et la route de Masser. Les mercenaires sont payés pour la lui prendre.', quand: 'Scénarios 7 à 10' },
-            { fait: 'La tablette a perdu un coin.', change: 'Il manque un bout de la route. Un savant aura plus de mal à la calculer, et il faudra une carte du ciel.', quand: 'Scénarios 10 et 11' },
-            { fait: 'Le groupe a éteint la ruine et pris le cristal.', change: 'Il a la clé de la machine de la lune. Les pièges ne marchent plus.', quand: 'Scénario 7' },
-            { fait: 'Le groupe a arraché le cristal.', change: 'Il a la clé de la machine de la lune. Les pièges marchent jusqu’à l’aube, et le levier du couloir peut remettre les lames en marche.', quand: 'Scénario 7' },
+            { fait: 'Le groupe a la tablette entière.', change: 'Il possède les plans du navire et la route de Masser. Les mercenaires sont là pour les lui prendre.', quand: 'Scénarios 7 à 10' },
+            { fait: 'La tablette a perdu un coin.', change: 'Il manque un bout de la route, et le calcul du point d’arrivée sera plus difficile.', quand: 'Scénario 10' },
+            { fait: 'Le groupe a éteint la ruine et pris le cristal.', change: 'Il a la clé du Pylône, et les pièges sont morts.', quand: 'Scénario 7' },
+            { fait: 'Le groupe a arraché le cristal.', change: 'Il a la clé du Pylône. Les pièges marchent jusqu’à l’aube, et le levier du couloir commande les lames.', quand: 'Scénario 7' },
             { fait: 'Le groupe a laissé le cristal.', change: 'Les mercenaires descendent le chercher. Il faudra le leur reprendre.', quand: 'Scénario 7' },
-            { fait: 'Une porte du carrefour a été forcée.', change: 'Elle ne se referme plus, et les mercenaires y passent sans effort.', quand: 'Scénario 7' },
-            { fait: 'Yara a été payée pour monter la garde.', change: 'Sa corde coupée prévient le groupe. Si l’Avance était à 0 à l’arrivée au puits, les mercenaires ont attrapé Yara. Sinon, elle a eu le temps de se cacher en haut de l’éboulis, une pente de cailloux près du sentier.', quand: 'Scénario 7' },
-            { fait: 'Le survivant, Tamsin ou Iddar, est sorti avec le groupe.', change: 'Il raconte au capitaine des mercenaires ce que le Thalmor fait des gens qu’il paie. +2 pour convaincre ce capitaine.', quand: 'Scénario 7' },
-            { fait: 'Le groupe a dit la vérité au berger au bonnet.', change: 'Il les suit par les hauteurs pour les aider. Si le groupe avait promis aux gens du col, au scénario 5, de chercher les trois bergers, il a tenu parole.', quand: 'Scénario 7' },
-            { fait: 'Le groupe a menti au berger au bonnet, ou un berger est mort au col au scénario 5.', change: 'Si les personnages s’enfuient par l’éboulis, on leur fera tomber des pierres dessus.', quand: 'Scénario 7' },
+            { fait: 'Une porte du carrefour a été forcée.', change: 'Elle reste ouverte, y compris pour les mercenaires.', quand: 'Scénario 7' },
+            { fait: 'Yara a été payée pour monter la garde.', change: 'Sa corde coupée avertit le groupe. Si l’Avance était à 0 à l’arrivée au puits, les mercenaires l’ont capturée. Sinon, elle est cachée en haut de l’éboulis, une pente de cailloux dans le goulet.', quand: 'Scénario 7' },
+            { fait: 'Le survivant, Tamsin ou Iddar, est sorti avec le groupe.', change: 'Il raconte au capitaine des mercenaires ce que valent les promesses du Thalmor. +2 pour convaincre ce capitaine.', quand: 'Scénario 7' },
+            { fait: 'Le groupe a dit la vérité au berger au bonnet.', change: 'Il l’aide depuis les hauteurs. Si le groupe avait promis aux gens du col, au scénario 5, de chercher les trois bergers, sa promesse est tenue.', quand: 'Scénario 7' },
+            { fait: 'Le groupe a menti au berger au bonnet, ou un berger est mort au col au scénario 5.', change: 'Des pierres tomberont sur les personnages s’ils fuient par l’éboulis.', quand: 'Scénario 7' },
             { fait: 'Un personnage a compris qu’il manque deux cristaux au navire.', change: '+2 pour convaincre un savant d’aider le groupe.', quand: 'Scénario 8' }
           ]}
         />

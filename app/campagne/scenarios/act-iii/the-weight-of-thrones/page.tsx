@@ -368,7 +368,7 @@ export default function Page() {
           « Vous l’avez transporté dans quoi ? Dans un sac ? Un sac en toile ? Asseyez-vous là. Non, pas là, c’est mouillé. » Elle déplace le tabouret. « Un essai dans ma cuve. Un seul. Ensuite, je vous prête mes artificiers. »
         </p>
         <p>
-          Ses artificiers sont des forgerons magiciens, les meilleurs ouvriers possibles pour ce navire. Ils viennent avec onze pages de consignes de sécurité, obligatoires pour tout le chantier. Et le Collège des Murmures, l’école de mages rivale, doit en rester loin. « Ils nous volent nos travaux, et ils ne préviennent pas quand ça explose. »
+          Ses artificiers sont des forgerons magiciens, les meilleurs ouvriers possibles pour ce navire. Ils viennent avec des pages entières de consignes de sécurité, obligatoires pour tout le chantier. Et le Collège des Murmures, l’école de mages rivale, doit en rester loin. « Ils nous volent nos travaux, et ils ne préviennent pas quand ça explose. »
         </p>
         <p>
           « Le cristal risque de casser ? » demandera un joueur prudent. « Le cristal ? Jamais. La cuve, oui. Mettez ces gants. »
@@ -390,7 +390,7 @@ export default function Page() {
 
         <BookHeading>Le cristal se met à chanter</BookHeading>
         <p>
-          L’essai fait partie de la visite. Calara dépose le fragment au fond d’une grande cuve de verre, entre des tiges de cuivre, devant deux lampes. Elle vérifie les gants de son jeune apprenti, puis les vérifie encore. Ses deux derniers élèves sont morts dans un accident, ici même. Elle n’en parle que si on l’interroge, en rangeant un outil déjà rangé.
+          L’essai fait partie de la visite. Calara dépose le fragment au fond d’une grande cuve de verre, entre des tiges de cuivre, devant deux lampes. Elle vérifie les gants de son jeune apprenti, puis les vérifie encore. Ses deux derniers élèves sont morts dans un accident. Elle n’en parle que si on l’interroge, en rangeant un outil déjà rangé.
         </p>
         <ALire>
           <p>
@@ -438,7 +438,7 @@ export default function Page() {
           « Mange, on nous regarde. Les visiteurs de la légate disparaissent, un par un. Le Thalmor a leurs noms avant qu’ils aient quitté la ville. » Elle sort un papier de sous son assiette. « Un faux rendez-vous. Il me faut une main pour le poser chez Caeso. Si le Thalmor y vient, c’est qu’on lit son courrier. »
         </p>
         <p>
-          « Pourquoi ne pas prévenir Caeso ? » dira un joueur. « Et si c’est lui ? » Elle pique un morceau de poisson dans l’assiette voisine. « Autre chose. Mon nom, tu ne l’écris jamais. L’ami qui me logeait m’a remerciée dans une lettre. Le Thalmor l’a ouverte. Il n’y a plus d’ami. »
+          « Pourquoi ne pas prévenir Caeso ? » dira un joueur. « Et si c’est lui ? » Elle pique un morceau de poisson dans l’assiette voisine. « Autre chose. Mon nom, tu ne l’écris jamais. Une fois, on m’a remerciée par lettre. Le Thalmor l’a ouverte. J’ai eu le temps de filer. L’ami qui me logeait, non. »
         </p>
         <RuleBox title="L’accord avec Silene" label="Pour conclure">
           <p>
@@ -489,7 +489,7 @@ export default function Page() {
           On le lui a raconté hier, et depuis, il va à la fenêtre au passage de chaque charrette. Demandez aux joueurs ce qu’ils lui répondent. S’ils sortent la liste d’achats d’Ammar, il en suit les dessins du doigt. « Chez moi, on trouve ces pièces sur de vieilles machines dwemers, en plus petit. Ce sont des genoux et des coudes. »
         </p>
         <p>
-          Il se rappelle alors les bonnes manières, offre du thé et garde son manteau. Dans son pays de volcans, on n’a jamais froid. Il parle pour la maison Redoran, une des grandes familles de Morrowind. Les Dwemers vivaient sous les mêmes montagnes que ses ancêtres, et il réclame pour les siens une part de l’héritage, en l’occurrence une copie du journal. « J’ai demandé deux fois à l’Empire. On m’a offert du vin. »
+          Il se rappelle alors les bonnes manières et offre du thé, sans quitter son manteau. Il vient d’un pays de volcans, et la capitale lui paraît glaciale. Il parle pour la maison Redoran, une des grandes familles de Morrowind. Les Dwemers vivaient sous les mêmes montagnes que ses ancêtres, et il réclame pour les siens une part de l’héritage : une copie du journal. « J’ai demandé deux fois à l’Empire. On m’a offert du vin. »
         </p>
         <RuleBox title="Si un joueur s’écrie que c’est le Numidium" label="Pour le MJ">
           <p>
@@ -649,7 +649,7 @@ export default function Page() {
           Laissez-les se réjouir, puis donnez la mauvaise nouvelle. La caisse appartient au Thalmor, et Tullus lui a vendu cette page la semaine dernière. L’ennemi sait donc où chercher, et Anvil est à huit jours de route. Caeso a écrit au capitaine du port de garder la caisse et de n’ouvrir que sur un ordre de la légate, apporté par lui en personne.
         </p>
         <p>
-          Voilà pourquoi un faux de Silene ne suffira pas. Un ordre de Serena serait plus simple, même pour ses alliés, mais elle est partie à l’aube inspecter les forts de l’ouest, avant la découverte du registre. Caeso part la rattraper et rejoindra le groupe à Anvil.
+          Voilà pourquoi un faux de Silene ne suffira pas. Le sauf-conduit de Serena non plus, car il ne mentionne pas la caisse, et la légate est partie à l’aube inspecter les forts de l’ouest. Caeso ira la rattraper dès qu’il aura installé le groupe au chantier, puis il le rejoindra à Anvil.
         </p>
         <Autrement titre="Si le groupe n’a pas démasqué Tullus">
           <p>

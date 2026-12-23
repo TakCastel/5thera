@@ -12,51 +12,53 @@
     "act": "III",
     "location": "Cité impériale, atelier du Synode"
   },
-  "summary": "Calara étudie depuis quarante ans l’éthérium, un cristal bleu si rare qu’elle n’en a jamais possédé qu’un seul grain, enfermé dans une boîte à double tour. Elle est magistère au Synode, l’une des deux écoles de mages nées d’une ancienne guilde qui s’est brisée. L’autre s’appelle le Collège des Murmures, et les deux se détestent.\n\nAu scénario 8, les personnages cherchent de l’aide pour remettre en état un navire volant, et ils ont dans un sac un morceau d’éthérium gros comme le pouce. Calara a les ouvriers qu’il leur faut. Elle les leur prête volontiers si on la laisse étudier ce cristal, à condition que tout le chantier suive son règlement de sécurité, qui fait des pages et des pages.",
-  "appearance": "C’est une Bretonne maigre et très droite, d’une soixantaine d’années. Sa robe grise est brodée de signes de protection, son bonnet penche toujours d’un côté, et de petites brûlures lui couvrent les avant-bras. Quand une chose l’intéresse, elle se penche dessus et elle oublie les gens autour.",
-  "voix": "Elle est précise et impatiente. Elle croit demander gentiment, et ce sont des ordres. Sa voix s’adoucit dès qu’on l’interroge sur son travail. « Non, reposez ça. Plus doucement. Voilà, merci. Vous voyez la petite lueur, là, sur le bord ? »",
+  "summary": "L’éthérium est un cristal bleu si rare que des cités se sont battues pour lui. Calara Vorian l’étudie depuis quarante ans et n’en possède qu’un grain, sous double serrure. Quand les personnages posent sur sa table un morceau de la taille d’un pouce, au scénario 8, cette vieille savante autoritaire en oublie de leur dire bonjour.\n\nElle est magistère du Synode, une école de mages, et déteste l’école rivale, le Collège des Murmures. Elle offre au groupe des artificiers pour son navire volant, et un règlement de sécurité interminable. Ses deux derniers apprentis sont morts dans son atelier. Elle partira pourtant pour la lune avec trois nouveaux élèves, et sa plus grande peur est d’en perdre un.",
+  "appearance": "Imaginez une Bretonne sèche, très droite, la soixantaine passée. Des signes de protection courent sur sa robe grise, des brûlures constellent ses avant-bras, et son bonnet a glissé sans qu’elle s’en aperçoive. Elle regarde d’abord vos gants, ensuite votre visage.",
+  "voix": "Tous ses verbes sont à l’impératif, suivis d’un « je vous prie » glacial. Parlez-lui d’éthérium et sa voix rajeunit de trente ans. « Reposez cela. Pas là. Voilà. Approchez, maintenant, et regardez le bord. Vous la voyez, la lueur ? »",
   "personality": [
-    "Autoritaire et très curieuse",
-    "froide en apparence, inquiète pour tous ceux qui travaillent avec elle"
+    "Tyrannique avec les outils, passionnée devant une énigme",
+    "tendre avec ses élèves, et très gênée quand on le remarque"
   ],
   "goals": [
-    "Elle veut étudier les plans du navire avant tout le monde, et que l’Empire arrive sur la lune avant le Thalmor, le parti qui gouverne les Hauts-Elfes.",
-    "Elle veut prouver que le Synode vaut mieux que le Collège des Murmures.",
-    "Il y a sur la lune une machine très ancienne, le Pylône d’Aetherius. Elle veut qu’on la garde entière pour l’étudier, parce que personne au monde ne saurait en construire une autre."
+    "Poser sur Masser, la grande lune, un navire de l’Empire avant celui du Thalmor, le parti au pouvoir chez les Hauts-Elfes.",
+    "Conserver le Pylône d’Aetherius, l’antique machine lunaire, pour l’étudier. Aucun mage vivant ne saurait en bâtir un second.",
+    "Donner tort au Collège des Murmures, sur ce sujet comme sur les autres."
   ],
   "secrets": [
-    "Son laboratoire et ses traducteurs étaient déjà prêts quand le groupe a frappé à sa porte. L’ami qui avait aidé les personnages à l’acte II avait écrit au Synode pour annoncer leur visite.",
-    "Deux de ses apprentis sont morts dans une expérience, et elle a écrit son règlement juste après. Elle en parle à peine, en rangeant un outil déjà rangé, mais elle vérifie chaque jour les gants de ses élèves."
+    "Elle parle de ses deux morts seulement si on l’interroge, en rangeant un outil déjà rangé. Elle sait qu’Helvion, son artificier, en porte deux lui aussi. Il connaît son histoire à elle. Aucun des deux n’en a jamais dit un mot à l’autre.",
+    "Elle attendait la visite du groupe, prévenue par son contact de l’acte II. Elle l’avouera si on s’étonne de trouver un laboratoire déjà prêt."
   ],
   "useInPlay": [
-    "Au scénario 8, elle veut essayer sa magie sur le cristal tout de suite. Prévenez les joueurs qu’elle ne supporte pas les gens du Collège des Murmures : si l’un d’eux approche de ses ouvriers, elle les rappelle tous le jour même.",
-    "À partir du scénario 11, elle vit sur le chantier. Elle garde le petit cristal sur elle dans un coffret de plomb, même pour dormir, et elle le rend au groupe au moment du départ. Elle embarque avec lui, suivie de ses trois élèves, Aude, Corvus et Tibère.",
-    "Irius, le savant qui a eu l’idée du voyage, peut mourir au scénario 11. Dans ce cas, c’est elle qui lit ses carnets à voix haute pendant la traversée. Elle déchiffre mal son écriture, elle l’aimait bien, et elle doit parfois s’arrêter avant de reprendre un peu plus fort."
+    "Au scénario 8, elle veut tester le cristal séance tenante. Avertissez les joueurs : si un membre du Collège des Murmures approche de ses ouvriers, elle les rappelle le jour même.",
+    "Pendant le chantier du scénario 11, elle dort avec le fragment, le petit cristal, dans un coffret de plomb. Elle le rend au groupe au départ, puis embarque avec Aude, Corvus et Tibère.",
+    "Au scénario 12, Helvion avoue avoir caché onze avertissements des Dwemers, les ingénieurs disparus, au sujet du cœur, la grosse pierre qui porte le navire. Il a demandé aux traducteurs de les sauter. Calara n’en savait rien, et c’est elle qui demande : « Des avertissements sur quoi ? » Or ses trois élèves passent la nuit autour de cette pierre. Jouez sa colère froide et courte. Laissez ensuite répondre les joueurs.",
+    "Quelques heures plus tard, Helvion doit sortir réparer la coque. Calara lui prend la corde des mains. « Donnez-moi ce nœud. » Elle le refait elle-même, et vous tenez là son pardon, sans qu’elle ait besoin de le dire.",
+    "Si le savant Irius est mort au scénario 11, elle reprend ses carnets et raconte à sa place, en pestant contre son écriture."
   ],
   "hooks": [
-    "Elle se dispute souvent avec Silene, l’espionne du Collège des Murmures. Si le groupe lui donne raison, elle lui fait un cadeau, puis elle attend des remerciements sans jamais les réclamer.",
-    "Au scénario 15, il faut peut-être que quelqu’un reste sur la lune jusqu’à la fin de sa vie pour s’occuper de la machine. Calara accepte si on lui promet de veiller sur ses trois élèves, et elle fait répéter leurs prénoms."
+    "Six cents malades de l’hospice, à la Cité impériale, vivent grâce aux sorts de ses confrères. Au scénario 15, détruire le Pylône affaiblirait la magie, et elle parlera pour eux.",
+    "Un joueur peut lui demander de rester sur la lune et de garder la machine jusqu’à sa mort. Elle accepte contre une promesse, veiller sur ses élèves, et fait répéter les trois prénoms."
   ],
   "connections": [
     {
       "slug": "whisper-agent-silene-noct",
-      "relation": "sa rivale",
-      "note": "Il y a des années, elles ont raté une expérience ensemble, et chacune accuse l’autre. Au scénario 10, Calara a si peur du géant de métal qu’elle propose une trêve. Depuis, quand elles ont quelque chose à se dire, elles passent par l’artificier Helvion."
+      "relation": "sa meilleure ennemie",
+      "note": "Une expérience commune a mal tourné il y a des années, et chacune accuse l’autre. La peur du géant de métal pousse Calara à proposer une trêve au scénario 10. Elles se parlent ensuite par Helvion, qui répète."
     },
     {
       "slug": "mananaut-savant-irius-quill",
-      "relation": "un savant qu’elle admire",
-      "note": "Il étudie les anciens voyages vers la lune. Elle trouve son travail excellent, et elle est vexée qu’il refuse toujours de venir au Synode."
+      "relation": "le collègue qu’elle envie",
+      "note": "Elle lui offre un poste au Synode tous les mois. Elle trouve ses travaux excellents, et ses refus la vexent."
     },
     {
       "slug": "master-artificer-helvion-sarn",
-      "relation": "l’artificier qu’elle dirige",
-      "note": "Elle l’a envoyé sur le chantier du navire. Elle lui fait refaire ses mesures, puis elle les refait elle-même, et il le prend mal."
+      "relation": "son artificier",
+      "note": "Elle vérifie ses mesures derrière lui, et il fait pareil avec les siennes. Au scénario 12, elle découvre qu’il lui a menti."
     },
     {
       "slug": "archmage-vaelion-sul",
-      "relation": "son ennemi",
-      "note": "Vaelion est l’archimage qui a construit le géant de métal. Quand elle était étudiante, elle a lu tous ses livres et elle rêvait de travailler avec lui."
+      "relation": "l’idole de sa jeunesse",
+      "note": "Étudiante, elle connaissait par cœur les livres de cet archimage. Il a depuis construit le géant de métal, et elle lui en veut comme à un ami."
     }
   ],
   "tags": [
@@ -71,7 +73,7 @@
     "attaque": 14,
     "sante": 12,
     "degats": "1d10",
-    "note": "Elle se bat de loin, avec sa magie. Une fois par combat, son bouclier annule un coup qui allait toucher un allié."
+    "note": "À distance, avec sa magie. Une fois par combat, son bouclier annule un coup réussi contre un allié."
   },
   "scenarios": [
     "act-iii/the-weight-of-thrones",

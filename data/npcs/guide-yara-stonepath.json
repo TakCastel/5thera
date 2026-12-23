@@ -11,51 +11,51 @@
     "act": "II",
     "location": "Le vieux chemin des mines, au-dessus de la borne sept"
   },
-  "summary": "Yara est guide de montagne, comme sa mère avant elle. C’est elle qui conduit les personnages jusqu’à l’Airain creux, la vieille ruine qu’ils vont explorer au scénario 6. Elle n’est jamais très bavarde, mais cette fois elle marche devant sans presque rien dire, parce que quelque chose la tracasse.\n\nIl y a une dizaine de jours, des hommes du Thalmor, le parti qui gouverne les Hauts-Elfes, lui ont demandé de les mener là-bas. Elle a eu peur et elle a refusé. Trois bergers y sont allés à sa place, et ils ne sont pas revenus.",
-  "appearance": "C’est une Rougegarde petite et sèche, d’une cinquantaine d’années, avec un visage creusé par le soleil. Elle porte une cape rapiécée et une longue corde bleue en travers de l’épaule. Parlez de cette corde aux joueurs dès la première rencontre, parce qu’elle leur servira de signal.",
+  "summary": "Yara a refusé un travail, et trois bergers l’ont accepté à sa place. Des hommes du Thalmor, le parti au pouvoir chez les Hauts-Elfes, cherchaient un guide pour l’Airain creux, une ruine de montagne. Elle a pris peur. Une dizaine de jours plus tard, les bergers ne sont toujours pas remontés.\n\nAu scénario 6, elle conduit pourtant les personnages au même endroit. Elle connaît ces sentiers depuis que sa mère l’y emmenait. D’ordinaire elle parle peu, et cette fois elle remet du bois dans un feu qui n’en a pas besoin, en attendant qu’on lui demande ce qui ne va pas.",
+  "appearance": "Petite Rougegarde sèche, la cinquantaine tannée par le soleil, sous une cape rapiécée. Une longue corde bleue lui barre l’épaule. Signalez-la dès votre première description, elle servira d’alarme.",
   "personality": [
     "Pratique",
     "Brusque",
-    "Prudente, parce qu’elle a déjà perdu des voyageurs"
+    "Prudente depuis la mort d’anciens clients"
   ],
   "goals": [
-    "Elle veut être payée au prix convenu, parce que l’hiver est long et qu’elle vit seule.",
-    "Elle veut rentrer chez elle entière, et rien ne la fera descendre dans la ruine.",
-    "Elle ne veut pas se mêler des histoires des gens qu’elle guide, surtout quand le Thalmor est dans le coup."
+    "L’hiver est long quand on vit seule, et elle compte sur le prix convenu.",
+    "Elle ne descendra pas dans le puits, à aucun tarif.",
+    "Les affaires de ses clients ne la regardent pas, surtout si elles concernent le Thalmor."
   ],
   "secrets": [
-    "Elle avait deviné que ces hommes cherchaient des gens à envoyer dans les pièges à leur place. Elle n’a pas prévenu les bergers et elle s’en veut beaucoup. Si un personnage lui demande ce qui ne va pas, elle le raconte.",
-    "Elle connaît un chemin par l’éboulis, une grande pente de cailloux que presque personne n’utilise."
+    "Elle avait compris que ces hommes cherchaient quelqu’un pour déclencher les pièges à leur place. Elle n’a rien dit aux bergers. Si on l’interroge avec douceur, elle l’avoue.",
+    "En face du puits, un grand éboulis de cailloux descend jusqu’à la vallée. Presque tout le monde le croit impraticable."
   ],
   "useInPlay": [
-    "La veille de la descente, autour du feu, elle montre le ciel aux personnages. Il y a deux lunes dans ce monde, et ce soir-là la petite, Secunda, passe juste devant la grande, Masser. Faites un dessin pour les joueurs. C’est la solution d’une énigme qui les attend tout au fond de la ruine, dans l’atelier.",
-    "Pour trente septims ou une bonne arme, elle accepte de surveiller l’entrée pendant que le groupe est en bas. Si des mercenaires arrivent, elle coupe sa corde bleue. En revenant au fond du puits, les personnages trouvent la corde par terre et ils savent qu’on les attend là-haut.",
-    "Au scénario 7, regardez combien il restait d’Avance quand le groupe est arrivé au puits. L’Avance compte les jours gagnés sur le Thalmor. S’il en restait au moins 1, Yara a eu le temps de se cacher en haut de l’éboulis, et elle donne +2 pour descendre par là. Sinon, les mercenaires l’ont prise, et leur capitaine, Cassian Vel, la libère à la fin."
+    "La veille de la descente, elle montre du menton la petite lune, Secunda, devant la grande, Masser. Dessinez-le pour les joueurs : c’est la solution de l’énigme des sphères, dans l’atelier de la ruine.",
+    "Contre trente septims ou une bonne arme, elle monte la garde. À l’arrivée de mercenaires, elle coupe la corde bleue, et le groupe la retrouve au fond du puits. Impayée, elle rentre chez elle, et la corde pend toujours.",
+    "Au scénario 7, si elle faisait le guet, regardez l’Avance du groupe à son arrivée au puits, c’est-à-dire ses jours gagnés sur le Thalmor. Avec 1 ou plus, elle est cachée en haut de l’éboulis et donne +2 pour y descendre. À 0, elle est prisonnière, et repart avec le groupe après la rencontre."
   ],
   "hooks": [
-    "Un des trois bergers est encore en vie dans la ruine. Si les personnages le ramènent, elle ne voudra plus jamais de leur argent.",
-    "S’ils l’ont bien traitée, elle les guidera à nouveau chaque fois qu’ils devront passer par la montagne."
+    "Un des bergers respire encore, tout en bas. Ramené vivant, il vaut aux personnages une guide gratuite pour toujours.",
+    "Bien traitée, elle les conduira volontiers à travers d’autres montagnes."
   ],
   "connections": [
     {
       "slug": "factor-salim-jarin",
       "relation": "il lui donne du travail",
-      "note": "Ce marchand de Sentinelle l’appelle quand une caravane doit passer sans être vue, et il la paie toujours à temps."
+      "note": "Le marchand lui confie ses voyageurs discrets et la paie sans retard."
     },
     {
       "slug": "archivist-celinne-fairmont",
       "relation": "elle lui vend des cartes",
-      "note": "Celinne travaille aux archives de Haltevoie. Elle lui achète de vieux dessins des sentiers et elle paie d’avance."
+      "note": "Ses vieux dessins de sentiers finissent aux archives de Haltevoie, où on les range dans des tiroirs mieux tenus que sa maison."
     },
     {
       "slug": "agent-vaelor",
       "relation": "elle l’évite",
-      "note": "Cet espion du Thalmor lui a posé trop de questions, un soir, dans une auberge. Depuis, quand elle le voit, elle change de chemin."
+      "note": "Un soir, dans une auberge, cet espion l’a questionnée sur ses clients. Elle change de trottoir depuis."
     },
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "il peut la capturer",
-      "note": "Si les mercenaires la prennent, Cassian la nourrit et la traite bien. Quand il parlera d’elle aux personnages, ils croiront sans doute à une menace, alors qu’il a promis de la relâcher et qu’il le fera."
+      "note": "Il lui donne à manger et une couverture. Quand il annonce « J’ai votre guide », il croit rassurer tout le monde."
     }
   ],
   "tags": [
@@ -71,7 +71,7 @@
     "degats": "1d6",
     "note": "Elle a une fronde et un couteau à corde. Elle s’enfuit dès qu’elle le peut."
   },
-  "voix": "Elle regarde le ciel avant de répondre, puis elle dit trois mots. Elle oublie de dire bonjour et merci, sans méchanceté. « Il va pleuvoir. On part maintenant ou on attend demain. » « Vous avez de bonnes chaussures, au moins ? »",
+  "voix": "Elle consulte le ciel, puis lâche trois mots. Les politesses lui sortent de l’esprit. « Il va neiger. » Plus tard, sans prévenir : « Vos chaussures sont mauvaises. Tenez, prenez celles-là. »",
   "scenarios": [
     "act-ii/the-hollow-brass",
     "act-ii/courtesy-of-steel"

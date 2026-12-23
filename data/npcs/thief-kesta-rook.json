@@ -11,40 +11,40 @@
     "act": "II",
     "location": "L’auberge de la Lanterne sourde, dans la grande ville de l’acte II"
   },
-  "summary": "Kesta a vingt-deux ans, et son père est mort en lui laissant beaucoup de dettes. Le Thalmor, le parti qui gouverne les Hauts-Elfes, les a rachetées. Depuis, elle vole pour lui. Elle vit cachée sous l’escalier de l’auberge de la Lanterne sourde, et la nuit elle fouille les bagages des voyageurs pour trouver des papiers importants. Elle prend aussi leur argent, pour qu’on croie à de simples vols.\n\nAu scénario 5, l’aubergiste Bren demande aux personnages de découvrir qui vole ses clients. Ils cherchent un voleur, et ils vont tomber sur une fille terrifiée qui leur racontera presque tout, à condition qu’ils ne la coincent pas dans son réduit.",
-  "appearance": "C’est une Bretonne menue et pâle, aux ongles cassés, qui garde sa capuche même à table. Ses vêtements sont trop légers pour la saison et elle ne tient pas en place. Une broche de verre terni ferme son col. Elle est magique : dès qu’on tourne la tête, on oublie le visage de Kesta.",
-  "voix": "Au début, elle est agressive. Ensuite, elle parle trop vite et trop bas, et on voit que ça la soulage. « Je sais rien, moi. Demandez à quelqu’un d’autre. »",
+  "summary": "Son maître tient un carnet. Chaque fois que Kesta Rook lui rapporte un papier volé, il raye une ligne de la dette laissée par son père, et il lui demande si elle a mangé. Un jour, elle a lu par-dessus son bras. Il en rajoutait en bas, et elle a compris qu’elle ne serait jamais libre.\n\nÀ vingt-deux ans, elle vit dans un réduit, sous l’escalier de l’auberge de la Lanterne sourde. La nuit, elle ouvre les bagages des voyageurs pour le Thalmor, le parti au pouvoir chez les Hauts-Elfes, et vole quelques bourses pour brouiller la piste. Au scénario 5, l’aubergiste Bren lance le groupe sur les traces du voleur. Il ignore qu’il le nourrit tous les soirs.",
+  "appearance": "Une Bretonne fluette, les ongles rongés, la capuche rabattue même à table. Elle grelotte dans des habits d’été. Sa broche de verre terni est magique : détournez les yeux, et son visage s’efface de votre mémoire.",
+  "voix": "Elle mord d’abord, puis tout sort d’un coup, trop bas pour être compris. « Je sais rien, moi. Demandez à quelqu’un d’autre. » Faites-la répéter. Elle parlera plus lentement la deuxième fois, et ce sera la vérité.",
   "personality": [
-    "Maligne, et toujours sur la défensive",
-    "terrifiée par ceux qui la font travailler"
+    "Vive et sur ses gardes",
+    "épuisée d’avoir peur"
   ],
   "goals": [
-    "Elle veut finir de payer la dette de son père, même si elle n’y croit plus vraiment.",
-    "Elle veut quitter la ville à temps, parce qu’elle sait que ces gens la tueront quand ils n’auront plus besoin d’elle."
+    "Quitter la ville avant de devenir inutile, car elle sait comment ses maîtres congédient les gens inutiles.",
+    "Rembourser une dette qui grandit. Elle continue par habitude, et parce qu’on lui dit que c’est possible."
   ],
   "secrets": [
-    "Elle travaille pour Syllandil, un inquisiteur du Thalmor. Il cherche trois feuilles volées, qu’on appelle « le dossier », et les gens qui les ont lues, c’est-à-dire les personnages. Elle doit lui signaler tous ceux qui parlent d’Ammar al-Rihad, l’homme qui a volé ces feuilles, ou des Dwemers, le peuple disparu dont parle le dossier.",
-    "C’est Syllandil qui lui a prêté la broche. Elle compte bien la garder.",
-    "Elle a volé une page à Syllandil. Cette page explique comment trouver l’Airain creux, la ruine que cherche le groupe. Kesta la cache sous sa couverture, et elle espère s’en servir un jour contre lui."
+    "Son maître est l’inquisiteur Syllandil. Il cherche « le dossier », trois feuilles volées, et tous ceux qui les ont lues. Elle comprend vite que ce sont les personnages.",
+    "La broche est un prêt de Syllandil. Elle a prévu de partir avec.",
+    "Elle garde sous sa couverture une page volée à l’inquisiteur, avec le chemin de l’Airain creux, la ruine recherchée par le groupe. Elle voulait s’en faire une arme contre lui."
   ],
   "useInPlay": [
-    "Si les joueurs lui parlent doucement et laissent la porte libre, elle reste. S’ils essaient de l’attraper, elle s’enfuit par les toits.",
-    "Bren lui donne à manger tous les soirs, et elle a honte de voler chez lui. Si un personnage lui parle de Bren, elle l’écoute."
+    "Laissez la porte libre et parlez doucement, elle reste. Barrez-lui le passage, elle file par les toits, et la rattraper demande un jet d’Athlétisme DD 14.",
+    "Le nom de Bren l’arrête net. Elle mange sa soupe et vole ses clients, et elle en a honte."
   ],
   "hooks": [
-    "Si le groupe l’a aidée à se cacher, elle vient le remercier la dernière nuit du scénario 5. Syllandil avait écrit une description des personnages, et elle la lui a volée.",
-    "Au scénario 8, le groupe rencontre Silene, une espionne qui combat le Thalmor. Si les personnages ont aidé Kesta, Silene leur fait plus facilement confiance."
+    "Cachée par le groupe, elle revient la dernière nuit du scénario 5. Personne ne l’a vue entrer. Elle pose sur la table leur propre signalement, volé sur le bureau de Syllandil.",
+    "L’espionne Silene, au scénario 8, accordera plus vite sa confiance à ceux qui l’ont aidée."
   ],
   "connections": [
     {
       "slug": "innkeeper-bren-kastor",
-      "relation": "l’aubergiste qu’elle vole",
-      "note": "Il lui offre la soupe tous les soirs, et elle s’en veut. À cause de la broche, il est incapable de dire à quoi elle ressemble."
+      "relation": "son bienfaiteur, et sa victime",
+      "note": "Il met un bol de côté pour une jeune fille timide qu’il serait incapable de décrire."
     },
     {
       "slug": "inquisitor-syllandil",
-      "relation": "l’homme qui la tient",
-      "note": "Il lui parle toujours gentiment. Elle sait qu’il la ferait tuer sans hésiter."
+      "relation": "son créancier",
+      "note": "Il lui parle toujours gentiment, et elle sait qu’il la ferait tuer sans hésiter."
     }
   ],
   "stats": {
@@ -52,7 +52,7 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Elle se bat seulement si elle est coincée. Elle s’enfuit dès qu’elle peut."
+    "note": "Acculée, elle se défend. Autrement, elle court."
   },
   "scenarios": [
     "act-ii/quiet-work-and-sharp-teeth"

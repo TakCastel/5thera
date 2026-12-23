@@ -11,47 +11,46 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes"
   },
-  "summary": "Ronvek est le chef d’une petite bande de pillards. Il a passé dix ans dans la Légion, l’armée de l’Empire, et il en est parti le jour où elle a cessé de le payer. Au scénario 5, il vient chaque nuit avec quatre hommes piller un hameau, Val-aux-Gerbes, parce qu’on lui a promis de l’argent s’il y trouvait un coffret de vieilles pièces de machines.\n\nIl avait interdit à ses hommes de tuer. Mais l’un d’eux, Skerr, a étranglé un couple de paysans dans leur lit, les Orsel. Ronvek n’a rien osé dire à Skerr, parce qu’il a peur de lui, et il revient quand même chaque nuit chercher le coffret.",
-  "appearance": "C’est un Nordique large d’épaules, proche de la cinquantaine, avec une barbe blonde qui grisonne. La nuit, il se met de la cendre sur la figure pour qu’on le prenne pour un draugr, un de ces morts-vivants qui gardent les vieux tombeaux de son pays. Quand il l’enlève, on voit un homme fatigué.",
-  "voix": "Il donne des ordres courts, à voix basse, et il se répète quand il est inquiet. « On prend le coffret et on s’en va. J’ai dit on s’en va. » Si on discute avec lui, il parle franchement et il ne se cherche pas d’excuses.",
+  "summary": "Ronvek dort à côté d’un assassin et n’ose pas le renvoyer. La Légion, l’armée de l’Empire, l’a chassé pour avoir vendu le grain de son fort. Avec quatre anciens camarades, il pille maintenant un hameau, Val-aux-Gerbes, où on lui paie la recherche d’un coffret de pièces dwemers, de vieux morceaux de machines.\n\nPersonne ne devait mourir. Mais Skerr, un de ses hommes, a étranglé un couple dans son lit, les Orsel. Ronvek a honte, il a peur de Skerr, et il revient quand même chaque nuit chercher ce coffret. Les personnages le trouvent sur leur chemin au scénario 5.",
+  "appearance": "Ce Nordique aux larges épaules approche de la cinquantaine, et sa barbe blonde vire au gris. La nuit, il se couvre le visage de cendre pour ressembler à un draugr, un mort-vivant des tombeaux de son pays. Dessous, il a l’air épuisé.",
+  "voix": "Des ordres brefs, à mi-voix. L’inquiétude le fait se répéter. « Cette nuit, on ne touche à personne. À personne. » En face de quelqu’un de calme, il répond franchement et sans excuse.",
   "personality": [
-    "Froid et pratique",
-    "Pas cruel",
-    "Prompt à s’enfuir quand ça tourne mal"
+    "Pratique",
+    "Honteux",
+    "Prêt à fuir quand la chance tourne"
   ],
   "goals": [
-    "Il veut être payé, parce qu’il doit de l’argent à ses hommes et que Skerr commence à le réclamer.",
-    "Pour ça, il doit rapporter le coffret intact. Il a déjà fouillé plusieurs maisons et il ne l’a toujours pas trouvé.",
-    "Il ne veut pas être pendu pour des meurtres que Skerr a commis."
+    "Ses hommes attendent leur part, et il ne sera payé qu’en livrant le coffret intact.",
+    "Il fouille le hameau maison par maison et n’a encore rien trouvé.",
+    "Il refuse de finir pendu pour le crime de Skerr."
   ],
   "secrets": [
-    "L’homme qui le paie travaille pour Vaelor, un espion du Thalmor, le parti qui gouverne les Hauts-Elfes. Il l’attend la nuit près d’une vieille pierre, la borne sept, sur le chemin des mines. Les personnages cherchent justement cette borne, parce que le chemin de l’Airain creux, la ruine où ils veulent aller, part de là.",
-    "Ronvek garde sur lui le billet de cet homme. On y voit le chemin de la ruine et un cachet avec trois plumes autour d’un œil, la marque secrète du Thalmor. Au dos, Ronvek a noté des mots qu’il a entendus sans les comprendre, « tablette » et « vaisseau éthernautique ». C’est ce que le Thalmor cherche là-bas.",
-    "Il a inventé lui-même l’histoire des draugr. Il pensait que les gens resteraient enfermés chez eux et que personne ne serait blessé."
+    "Son commanditaire est un soldat en civil. Il travaille pour Vaelor, l’espion du Thalmor, le parti au pouvoir chez les Hauts-Elfes, et reçoit la marchandise la nuit près d’une pierre dressée. C’est la borne sept, que les personnages cherchent partout, car le chemin de la ruine de l’Airain creux y commence.",
+    "Il porte un billet avec le chemin de la ruine et un cachet, trois plumes autour d’un œil, la marque secrète du Thalmor. Il a griffonné au dos deux mots mystérieux pour lui, « tablette » et « vaisseau éthernautique ». Le Thalmor les cherche au fond du grand puits.",
+    "Les faux morts-vivants sont son idée. Il comptait sur la peur pour garder les habitants chez eux, sains et saufs."
   ],
   "useInPlay": [
-    "Au scénario 5, les personnages le rencontrent s’ils défendent le hameau. Ils peuvent se battre, ou lui parler avec un jet de Discours DD 13. S’ils accusent Skerr du meurtre devant lui, ils ont +2.",
-    "S’ils acceptent de le laisser partir, il leur livre Skerr et il leur donne le billet.",
-    "Jouez-le comme un homme qui cherche une façon de s’arrêter. Il écoute la première offre des personnages et il jette un coup d’œil à Skerr avant de répondre."
+    "On peut le combattre, ou l’arrêter par un jet de Discours DD 13. Accuser Skerr devant lui donne +2.",
+    "Il propose alors un marché. Il abandonne Skerr et son billet, et on le laisse filer. Avant de répondre à quoi que ce soit, il jette un coup d’œil vers Skerr."
   ],
   "hooks": [
-    "S’il s’échappe sans avoir été payé, vous pouvez le faire revenir plus tard. À vous de voir s’il cherche du travail auprès du groupe ou s’il veut se venger."
+    "Reparti les poches vides, il peut réapparaître plus tard, pour demander du travail au groupe ou pour se venger. Choisissez selon la façon dont ils se sont quittés."
   ],
   "connections": [
     {
       "slug": "fence-lysa-venn",
       "relation": "il lui vend ce qu’il vole",
-      "note": "Lysa rachète des objets volés dans la grande ville. Elle paie mal, mais elle a toujours payé, et il ne peut pas en dire autant de l’armée."
+      "note": "Cette receleuse le paie mal et comptant. Il s’en contente."
     },
     {
       "slug": "farmer-hadrin-sel",
       "relation": "il cherche son coffret",
-      "note": "C’est Odran, un fermier du hameau, qui a le coffret. Ronvek ne savait pas dans quelle maison chercher, et il a commencé par celle des voisins, les Orsel."
+      "note": "Le coffret est chez Odran. Les pillards sont entrés d’abord chez ses voisins, les Orsel."
     },
     {
       "slug": "elder-mira-tilsen",
       "relation": "il pille son hameau",
-      "note": "Mira est la doyenne de Val-aux-Gerbes. Ronvek a laissé leur grain aux habitants pour qu’ils passent l’hiver, et il le rappellera si on le traite d’assassin."
+      "note": "Il a épargné le grain de la doyenne et des siens, et il le rappellera si on le traite de monstre."
     }
   ],
   "stats": {

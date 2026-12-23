@@ -11,51 +11,51 @@
     "act": "III",
     "location": "Cité impériale, salle des Sceaux"
   },
-  "summary": "Serena commande la Légion, l’armée de l’Empire, dans toute la province de Cyrodiil, celle de la capitale. Son grade est légate, ce qui revient à général. Il y a une soixantaine d’années, pendant la Grande Guerre, les Hauts-Elfes ont pris une ville que tout le monde croyait imprenable, et son père était sur les remparts. Il lui a raconté ce siège tant de fois qu’elle le connaît rue par rue, et elle est certaine que les Hauts-Elfes recommenceront.\n\nQuand les personnages arrivent à la capitale, au scénario 8, avec les plans d’un navire capable d’atteindre la lune, elle ignore ce que l’ennemi cherche là-haut. Il a tué pour en apprendre le chemin, et ça lui suffit pour vouloir que quelqu’un y soit avant lui. Elle offre donc son aide au groupe, et elle compte bien qu’il lui rende des comptes.",
-  "appearance": "C’est une grande femme aux épaules larges, d’une cinquantaine d’années, avec des cheveux gris coupés court et une vieille cicatrice au menton. Même au palais, elle garde sa cuirasse sous un manteau rouge tout simple, et elle reste debout quand on lui propose une chaise.",
-  "voix": "Elle parle peu et franchement, mais elle répond toujours quand on lui pose une question. Elle est plus à l’aise pour demander des chiffres que pour dire une gentillesse. « Ceux qui vous suivent, ils sont à combien de jours ? » « Asseyez-vous si vous voulez, moi j’ai passé la journée à cheval. »",
+  "summary": "Petite, Serena Aquilios s’endormait avec le récit d’un siège. Son père gardait les remparts d’une ville réputée imprenable, il y a une soixantaine d’années, le jour où les Hauts-Elfes l’ont prise. Elle connaît encore l’ordre dans lequel les portes sont tombées. Devenue légate, c’est-à-dire générale, elle commande la Légion en Cyrodiil, et elle attend la prochaine attaque.\n\nAu scénario 8, les personnages lui apprennent que l’ennemi veut aller sur la lune. Elle ignore pourquoi, et cela ne la rassure pas. Elle leur propose un fort, des soldats et de la nourriture pour construire leur navire volant. En échange, elle exige un rapport par semaine, et elle viendra elle-même s’il en manque un.",
+  "appearance": "Elle a la cinquantaine, les épaules d’un porteur, les cheveux gris coupés court et une cicatrice au menton. Un manteau rouge sans broderie couvre sa cuirasse, qu’elle garde même au palais. Elle reste debout quand on lui propose une chaise.",
+  "voix": "Elle questionne par chiffres : combien d’hommes, combien de jours. Les gentillesses, elle les cherche longtemps et les remplace par du matériel. « Ceux qui vous suivent, ils sont à combien de jours ? » « Vous avez assez de couvertures ? »",
   "personality": [
-    "Franche et disciplinée",
-    "plus fidèle à l’Empire qu’aux gens qui le dirigent"
+    "Directe et endurante",
+    "loyale envers l’Empire, beaucoup moins envers ses dirigeants"
   ],
   "goals": [
-    "Elle veut un navire prêt à partir avant celui des Hauts-Elfes, et des nouvelles du chantier chaque semaine.",
-    "Le groupe rapporte des objets fabriqués par les Dwemers, un peuple d’ingénieurs disparu depuis des millénaires. Elle veut que ces objets restent dans l’Empire, sous la garde de l’armée.",
-    "À partir du scénario 10, tout le monde sait qu’une très vieille machine, sur la lune, peut arrêter le Numidium, le géant de métal des Hauts-Elfes. Serena veut qu’on s’en serve une fois, puis qu’on la détruise, parce qu’elle ne voit personne à qui la confier, pas même l’Empire."
+    "Arriver sur la lune avant les Hauts-Elfes, et savoir chaque semaine où en est le chantier.",
+    "Mettre sous clé les objets des Dwemers, ces ingénieurs disparus dont le groupe rapporte les machines. Aucun ne doit passer la frontière.",
+    "À partir du scénario 10, se servir une seule fois du Pylône, la machine lunaire capable d’arrêter le géant de métal ennemi, puis le détruire. Elle ne le confierait à personne, même à son empereur."
   ],
   "secrets": [
-    "Si le groupe refuse de s’entendre avec l’Empire, elle a l’ordre de lui prendre tout ce qu’il a trouvé. Cet ordre lui déplaît, et pour gagner du temps, elle raconte au palais que le courrier a du retard.",
-    "Elle fait surveiller les routes que prend le groupe. Elle a retiré pour cela des soldats de la frontière, et elle craint que l’ennemi attaque justement à cet endroit."
+    "Un ordre du palais lui commande de confisquer les trouvailles du groupe s’il refuse l’accord. Elle le trouve honteux et prétend depuis des jours que le courrier a du retard.",
+    "Ses éclaireurs surveillent la route des personnages. Elle les a pris à la frontière, et elle calcule chaque soir ce qui arriverait si l’attaque venait par là."
   ],
   "useInPlay": [
-    "Au scénario 8, elle reçoit les personnages dans la cour des écuries, en vérifiant elle-même les sangles des chevaux. Elle leur propose un vieux fort dans la montagne pour y construire le navire, et elle demande en échange un rapport par semaine.",
-    "Les personnages possèdent peut-être une lettre signée du conseiller Daro, un homme puissant de la capitale. Il y ordonne d’enfermer Ammar, l’homme qui voulait prévenir l’Empire. S’ils la montrent à Serena, toute sa colère va à Daro, et elle ne leur reproche rien.",
-    "Elle les accompagne jusqu’au départ du navire, à la fin du scénario 11, et c’est elle qui en donne l’ordre. Quand elle ne peut pas être là, son secrétaire Caeso parle à sa place."
+    "Recevez le groupe dans la cour des écuries, au scénario 8, en resserrant une sangle réelle ou imaginaire. Elle parle sans s’arrêter de travailler, sauf quand un joueur dit quelque chose d’important. Là, elle lâche la sangle.",
+    "Une lettre du conseiller Daro ordonnait d’emprisonner Ammar, venu avertir l’Empire. Si les personnages la lui montrent, sa colère tombe sur Daro, et elle demande à garder la lettre.",
+    "Au scénario 11, elle chevauche toute la journée pour venir au bastion, la forteresse du groupe, et donner elle-même l’ordre de départ. Elle vient même si on avait refusé son aide. Le reste du temps, son secrétaire Caeso parle en son nom."
   ],
   "hooks": [
-    "Elle peut désobéir une fois à ses chefs pour aider les personnages. Dites bien aux joueurs qu’elle y risque sa place.",
-    "Au scénario 9, elle peut arriver avec un ordre d’arrestation contre le groupe, s’il a refusé tous les alliés du scénario 8, ou s’il a donné sans le lui dire une copie du journal des Dwemers à Vedran, l’envoyé de Morrowind. Quand elle comprend ce que l’ennemi prépare, elle range son papier et leur parle du géant."
+    "Une fois, elle désobéira pour les personnages. Prévenez les joueurs que son commandement est en jeu.",
+    "Au scénario 9, elle arrive avec un ordre d’arrestation si le groupe a refusé tous les alliés, ou laissé sortir du pays une copie du journal des Dwemers sans l’avertir. Quand elle comprend ce que l’ennemi prépare, elle range le papier et demande l’aide des personnages."
   ],
   "connections": [
     {
       "slug": "aide-caeso-vibius",
-      "relation": "son secrétaire",
-      "note": "Il travaille pour elle depuis onze ans. Elle lui confie tout, et il lui arrive d’oublier de le remercier."
+      "relation": "son secrétaire depuis onze ans",
+      "note": "Elle lui confie tout et oublie parfois de le remercier."
     },
     {
       "slug": "captain-olvar-reet",
-      "relation": "un capitaine sous ses ordres",
-      "note": "Il commande le port d’Anvil et lui écrit souvent pour se plaindre. Elle lit toutes ses lettres et elle lui donne raison plus souvent qu’il ne le croit."
+      "relation": "son capitaine à Anvil",
+      "note": "Les plaintes de cet officier arrivent chaque semaine. Elle les lit toutes, et lui donne souvent raison sans le lui écrire."
     },
     {
       "slug": "councilor-vicentius-daro",
-      "relation": "son rival au palais",
-      "note": "Il siège au Conseil des Anciens, qui dirige l’Empire. Elle veut agir contre les Hauts-Elfes, lui préfère cacher ce qu’on sait d’eux, et le Conseil suit le plus souvent Daro."
+      "relation": "son adversaire au palais",
+      "note": "Ce membre du Conseil des Anciens, qui dirige l’Empire, étouffe les mauvaises nouvelles. Elle veut agir contre les Hauts-Elfes, et le Conseil donne plus souvent raison à Daro."
     },
     {
       "slug": "redoran-envoy-vedran-relas",
-      "relation": "un adversaire qu’elle respecte",
-      "note": "Vedran représente Morrowind, un pays voisin. Elle le reçoit volontiers, et elle range ses cartes militaires avant qu’il entre."
+      "relation": "un rival estimé",
+      "note": "Elle reçoit volontiers l’envoyé de Morrowind, après avoir rangé ses cartes militaires."
     }
   ],
   "tags": [
@@ -70,7 +70,7 @@
     "attaque": 14,
     "sante": 22,
     "degats": "1d8",
-    "note": "Deux attaques par tour. Elle ne se bat jamais sans une escorte."
+    "note": "Deux attaques par tour, et toujours une escorte."
   },
   "scenarios": [
     "act-iii/the-weight-of-thrones",

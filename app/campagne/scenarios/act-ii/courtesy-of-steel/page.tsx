@@ -45,7 +45,7 @@ export default function Page() {
 
       <BookSection title="La sortie de la ruine">
         <p>
-          Reprenez là où le scénario 6 s’est arrêté. Si les personnages sont dehors, ils traversent un plateau de pierre nue, au pied d’une falaise, et marchent vers le sentier. S’ils sont restés sous terre, leurs lampes sont éteintes et ils attendent les mercenaires. Ceux qui ne se sont pas reposés depuis le dernier combat ont droit à dix minutes à l’abri, et récupèrent 1d6 de Santé et 2 de Magie.
+          Reprenez là où le scénario 6 s’est arrêté. Si les personnages sont dehors, ils ont laissé derrière eux le puits d’entrée de la ruine, et ils traversent un plateau de pierre nue, au pied d’une falaise, en direction du sentier. S’ils sont restés sous terre, leurs lampes sont éteintes et ils attendent les mercenaires. Ceux qui ne se sont pas reposés depuis le dernier combat ont droit à dix minutes à l’abri, et récupèrent 1d6 de Santé et 2 de Magie.
         </p>
         <p>
           Le sentier s’engage tout de suite dans le goulet, un couloir de roche de vingt pas sur deux. À mi-chemin, sa paroi gauche s’est écroulée et a laissé un éboulis, une grande pente de cailloux jusqu’à la vallée. En face, une corniche domine le passage de six mètres. Partout ailleurs, c’est le vide.
@@ -151,7 +151,7 @@ export default function Page() {
         </Autrement>
         <Autrement titre="Si le groupe a dormi dans la ruine">
           <p>
-            Les mercenaires sont arrivés à la nuit tombée. Leur rendez-vous est pour la nuit suivante, donc rien ne les obligeait à descendre parmi les pièges, et ils ont campé sur le chemin. Au matin, la rencontre se joue de la même façon.
+            Les mercenaires sont arrivés à la nuit tombée. Leur rendez-vous est pour la nuit suivante, donc rien ne les obligeait à descendre parmi les pièges, et ils ont campé sur le chemin. La rencontre a lieu au matin, sans soleil couchant, et se joue de la même façon.
           </p>
         </Autrement>
         <RuleBox title="Quand un jet est raté de peu" label="Rappel">
@@ -227,7 +227,7 @@ export default function Page() {
         />
         <Autrement titre="Si le groupe a laissé le fragment dans la ruine">
           <p>
-            Il suffit de l’avouer. Linneve, sensible à l’éthérium, confirme que leurs sacs sont muets. Cassian se fait décrire les pièges par le groupe, puisqu’il vient de les franchir, laisse tout le monde partir et descend avec elle. Le fragment suffira pour sa paie.
+            Il suffit de l’avouer. Linneve, sensible à l’éthérium, confirme que leurs sacs sont muets. Les personnages viennent de franchir les pièges, alors Cassian se les fait décrire un par un, laisse tout le monde partir et descend avec elle. Le fragment suffira pour sa paie.
           </p>
           <p>
             Il remonte deux heures plus tard. Un groupe resté au bord du puits le trouve suspendu aux échelons, avec +2 pour lui parler. Sinon, le cristal part au relais du col.
@@ -267,7 +267,7 @@ export default function Page() {
           Le groupe a trouvé leurs corps dans la ruine. Le Thalmor avait engagé ces trois hommes du col pour déclencher les pièges à la place des autres, sans les prévenir. Si un personnage le raconte, Cassian lève la main pour l’interrompre.
         </p>
         <p>
-          « Attendez. » Il cherche Tomas des yeux sur la corniche, puis Linneve. « Eux aussi, on les avait payés d’avance ? »
+          « Attendez. » Il cherche Tomas des yeux sur la corniche, puis Linneve. « Eux aussi, on leur avait payé la moitié d’avance ? »
         </p>
         <Choix
           options={[
@@ -341,7 +341,7 @@ export default function Page() {
           Une arme tirée, un mensonge découvert ou un dernier refus déclenchent le combat. « Dommage », dit Cassian, et il dégaine.
         </p>
         <p>
-          Demandez tout de suite le nom des deux porteurs, un pour la tablette et un autre pour le fragment. Les mercenaires visent les sacs et cherchent à ne tuer personne. Linneve noie le goulet dans la fumée, Tomas peste contre elle et tire dans les jambes du porteur de la tablette, et Cassian fonce sur lui à travers le brouillard. Si un porteur s’enfuit, Tomas tire pour de bon.
+          Demandez tout de suite le nom des deux porteurs, un pour la tablette et un autre pour le fragment. Les mercenaires visent les sacs et cherchent à ne tuer personne. Linneve noie le goulet dans la fumée, Tomas peste contre elle et tire dans les jambes du porteur de la tablette, et Cassian fonce sur lui à travers la fumée. Si un porteur s’enfuit, Tomas tire pour de bon.
         </p>
         <RuleBox title="Se battre dans le goulet" label="Règle">
           <p>
@@ -405,7 +405,7 @@ export default function Page() {
 
         <BookHeading>S’enfuir par l’éboulis</BookHeading>
         <p>
-          La pente est ouverte à tout moment, mais annoncez le danger avant que quelqu’un s’élance. Tomas a le temps de tirer une vraie flèche sur chaque porteur. Ensuite, tout le monde arrive en bas, même le survivant, porté sur un dos, et les mercenaires renoncent à les suivre.
+          La pente est ouverte à tout moment, mais annoncez le danger avant que quelqu’un s’élance. Si Tomas est encore sur sa corniche, il a le temps de tirer une flèche sur chaque porteur, et cette fois il ne vise pas les jambes. Ensuite, tout le monde arrive en bas, même le survivant, porté sur un dos, et les mercenaires renoncent à les suivre.
         </p>
         <Choix
           options={[
@@ -464,7 +464,7 @@ export default function Page() {
         </p>
         <p>« Très bien. L’argent d’abord. »</p>
         <p>
-          Les témoins, ce sont les personnages, et Cassian est en train de les couvrir. Laissez aux joueurs le temps de le comprendre. Sa lettre est dépliée à côté de la sacoche, si le groupe ne l’a pas déjà.
+          Les témoins, ce sont les personnages, et Cassian les couvre. Laissez aux joueurs le temps de le comprendre. Sa lettre est dépliée à côté de la sacoche, si le groupe ne l’a pas déjà.
         </p>
 
         <BookHeading>Voler la sacoche</BookHeading>
@@ -621,7 +621,7 @@ export default function Page() {
           Celinne rentrera au matin avec des marchands, et elle offre au groupe la carriole, les couvertures et des provisions. Elle écrira aussi aux deux écoles de mages pour annoncer sa visite. Ne dites pas aux joueurs que le palais ouvrira ces lettres, et que toute la Cité les attendra au scénario 8.
         </p>
         <p>
-          Yara resserre une sangle et indique la route de l’est, qui contourne la ville. « Trois semaines. Un peu moins s’il ne neige pas. » En son absence, Celinne connaît le chemin.
+          Yara resserre une sangle et indique la route de l’est, qui contourne la ville. « Trois semaines. Un peu moins s’il ne neige pas. » En son absence, c’est Celinne qui le dit.
         </p>
         <p>
           Terminez en demandant à chaque joueur la dernière chose que son personnage regarde avant de s’endormir. Le scénario 8 commencera sur le pont de la Cité impériale.

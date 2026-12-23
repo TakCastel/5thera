@@ -11,41 +11,41 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes"
   },
-  "summary": "Odran est fermier à Val-aux-Gerbes, un petit hameau. L’an dernier, il a trouvé dans un ravin des morceaux de vieilles machines, et il les a rapportés parce que ça amusait ses enfants. Il ne savait pas que c’étaient des pièces dwemers, fabriquées par un peuple d’ingénieurs disparu, et que des gens les paient très cher.\n\nDes pillards sont venus les chercher sans savoir dans quelle maison elles étaient. Ils sont entrés d’abord chez ses voisins, les Orsel, et l’un d’eux les a tués. Odran sait qu’on le cherchait, lui, et il n’a rien dit à personne. Au scénario 5, les personnages viennent défendre le hameau, et il tourne autour d’eux sans arriver à leur parler.",
-  "appearance": "C’est un Rougegarde d’une quarantaine d’années, grand et maigre, qui se courbe quand on lui parle. Il a les yeux rouges et une barbe de plusieurs jours. Il sursaute dès qu’on remue un outil.",
-  "voix": "Il hésite beaucoup et il commence toujours par parler d’autre chose. « Il fait lourd. Vous avez eu de la route, non ? » Si on le laisse aller jusqu’au bout sans le brusquer, il finit par dire la vérité.",
+  "summary": "Odran a laissé mourir ses voisins sans sortir de son lit. Ce fermier de Val-aux-Gerbes a ramassé l’an dernier, dans le ravin, de jolis rouages jaunes. Ses enfants les font tourner comme des toupies. Ce sont des pièces dwemers, l’œuvre d’un peuple d’ingénieurs disparu, et elles valent une fortune.\n\nDes pillards payés pour les retrouver fouillent maintenant toutes les maisons. Chez les Orsel, le couple d’à côté, ils ont tué. Odran a compris la raison de ces deux morts et se tait. Au scénario 5, la visite suivante est pour lui, et les personnages arrivent juste avant.",
+  "appearance": "Rougegarde, la quarantaine, si grand qu’il se courbe pour écouter. Il n’a ni dormi ni touché son rasoir depuis des jours. Une fourche qui tombe le fait bondir.",
+  "voix": "Il parle de la pluie, regarde ses bottes et recommence trois fois la même phrase. Plus on le presse, plus il se ferme. « Je me suis dit, c’est leur chien. » Silence. « Ils n’ont pas de chien. »",
   "personality": [
     "Honnête",
-    "Anxieux",
-    "Têtu quand on le pousse"
+    "Rongé par le remords",
+    "Têtu dès qu’on le bouscule"
   ],
   "goals": [
-    "Il veut protéger sa femme et ses enfants.",
-    "Il veut se débarrasser du coffret où il a rangé ses trouvailles, sans que personne n’apprenne que les pillards le cherchaient.",
-    "Il voudrait se faire pardonner la mort des Orsel, et il ne sait pas comment."
+    "Sa femme et ses petits dorment dans la prochaine maison visée, et il ne pense qu’à eux.",
+    "Il donnerait volontiers le coffret, si seulement on pouvait le faire disparaître sans que Mira, la doyenne, le voie.",
+    "Il cherche une manière de réparer. À l’enterrement, il insistera pour creuser la tombe."
   ],
   "secrets": [
-    "La nuit du meurtre, il a entendu du bruit chez les Orsel et il n’est pas sorti. Il s’est dit que c’était leur chien, alors qu’ils n’ont pas de chien. Depuis, il ne dort presque plus.",
-    "Le coffret est dans son étable, sous la mangeoire."
+    "À travers le mur, il a entendu le meurtre. Personne ne le sait encore.",
+    "Le trésor est sous la mangeoire de l’étable, de l’autre côté d’une petite cour."
   ],
   "useInPlay": [
-    "Si les personnages lui parlent, il avoue tout avec un jet de Discours DD 12. Si le jet est raté, il rentre chez lui. La nuit venue, il essaie de changer le coffret de cachette tout seul, et les pillards le voient.",
-    "À la fin, le groupe doit décider s’il dit au hameau pourquoi les Orsel sont morts. Odran attend leur réponse à deux pas, avec sa pelle dans les mains. Laissez aux joueurs le temps d’en discuter."
+    "Un jet de Discours DD 12 obtient ses aveux, le coffret et l’existence d’un ravin idéal pour une embuscade. Raté, il rentre chez lui, puis essaie dans la nuit de déplacer sa cachette, sous les yeux des pillards.",
+    "Après la bataille, Mira demande pourquoi ses amis sont morts. Faites taire la pelle d’Odran, regardez les joueurs et attendez leur réponse."
   ],
   "hooks": [
-    "Si les pillards n’ont pas eu le coffret, il le donne au groupe. On y trouve une tige d’airain, qui donne +2 à un seul jet sur un mécanisme de l’Airain creux, la ruine dwemer du scénario 6.",
-    "Si les personnages disent la vérité, les voisins ne veulent plus de lui. Il doit partir le jour même avec sa famille, et il demande au groupe de l’accompagner en ville. Celinne Fairmont ou Salim Jarin, l’allié du groupe là-bas, lui trouve du travail dans une écurie."
+    "Si le coffret a échappé aux pillards, il l’offre au groupe. La tige d’airain rangée dedans donne +2 à un jet sur un mécanisme de l’Airain creux, la ruine du scénario 6.",
+    "La vérité publique le chasse du hameau avec sa famille. Leur contact en ville, Celinne ou Salim, lui trouve une place dans une écurie, si on l’y conduit."
   ],
   "connections": [
     {
       "slug": "elder-mira-tilsen",
       "relation": "elle le protège",
-      "note": "Mira est la doyenne du hameau. Elle veille sur lui sans savoir ce qu’il cache, et il n’arrive plus à la regarder en face."
+      "note": "Il l’évite depuis la nuit du meurtre, alors qu’il voudrait tout lui dire."
     },
     {
       "slug": "bandit-captain-ronvek",
       "relation": "il cherche son coffret",
-      "note": "On paie ce chef de pillards pour voler le coffret, et il ne sait pas encore qu’il se trouve chez Odran."
+      "note": "Le chef des pillards ignore encore dans quelle maison il se trouve."
     }
   ],
   "scenarios": [
