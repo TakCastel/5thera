@@ -1,0 +1,109 @@
+# ACTE I. L’ÉVASION DU CRÉPUSCULE
+
+## 1. INT. SALLE DE CLASSE D’ALINOR, PETIT MATIN
+
+[Plan d’ensemble, travelling avant très lent, 8 s] Une immense salle de classe en pierre, sombre comme une crypte. Soixante pupitres. Une bougie éteinte et noircie est posée sur chacun. Seules quatre brûlent, devant quatre élèves aux cheveux gris, assis loin les uns des autres.
+> Wide shot, very slow dolly forward. {SALLE_CLASSE}. It is dark as a crypt, before dawn. A dead blackened candle stands on each desk. Only four candles burn, in front of four grey-haired elves sitting far apart. Cold blue light, fog on the floor.
+
+[Plan rapproché, 6 s] Vaelion est debout derrière son bureau. Il ouvre un vieux registre et pose le doigt sur la première ligne.
+> Medium close-up, static camera. {VAELION} stands behind a teacher’s desk, opens a large worn register and places one finger on the first line. Candle on the desk, cold dawn light from the side. Calm and tired.
+
+@VAELION
+Nirya.
+~ Nirya.
+
+[Plan rapproché, 4 s] Nirya est assise très droite. Sa main de bois repose sur le pupitre.
+> Medium close-up, static camera. {NIRYA} sits upright at an old school desk, her wooden hand resting on the desktop. Empty dusty desks blurred behind her. She answers quietly, looking straight ahead.
+
+@NIRYA
+Present.
+~ Présente.
+
+@VAELION (hors champ)
+Sorion.
+~ Sorion.
+
+[Plan moyen, 5 s] Un pupitre vide, noir de poussière. Une petite cape d’élève, mangée par les mites, pend encore au dossier de la chaise. Personne ne répond.
+> Medium shot, static camera. A single empty school desk, black with dust, a dead candle on it. A small moth-eaten student cape still hangs on the chair. A thin beam of cold blue light, darkness all around. Total stillness.
+
+@VAELION (hors champ)
+Calwen.
+~ Calwen.
+
+[Travelling latéral, 7 s] La caméra glisse le long d’une rangée de pupitres vides, de bougies mortes et de capes pourries. Un vieil élève apparaît au bout, derrière sa flamme.
+> Slow lateral tracking shot along a row of empty dusty school desks in a dark stone hall, each with a dead candle and a rotting cape on the chair, one after another, until an old grey-haired elf comes into frame at the end of the row, sitting alone behind one small flame, head lowered.
+
+@VAELION (hors champ)
+Erandel.
+~ Erandel.
+
+@ERANDEL
+Present.
+~ Présent.
+
+[Gros plan, 6 s] Le doigt de Vaelion descend le long de la liste. Il s’arrête sur un nom.
+> Close-up from above. The long thin finger of a very old elf moves slowly down a handwritten list of names on yellowed paper, then stops on one line and stays there. Warm candlelight, deep shadows.
+
+@VAELION (hors champ)
+Ilmiril.
+~ Ilmiril.
+
+[Gros plan, 7 s] Le visage de Vaelion. Il attend la réponse plus longtemps que pour les autres. Puis il souffle sa bougie et ferme le registre.
+> Close-up, slow push in. {VAELION} looks up from his book toward an empty classroom and waits, hoping for an answer. Nothing comes. He blows out his candle and his face sinks into shadow. Cold blue window light on one side, candle glow on the other.
+
+Il restait des pages à lire.
+
+[Plan large, 6 s] Les quatre élèves se lèvent et sortent en silence. Larethil, en armure dorée, attend près de la porte.
+> Wide shot, static camera. Four elderly elves in grey capes walk out of {SALLE_CLASSE} in silence. Beside the tall doorway stands {LARETHIL}, perfectly still, watching them pass. Dawn light, long shadows on the stone floor.
+
+@LARETHIL
+We found the bookkeeper. The Empire has him at Fort Breakstone, up in the mountains.
+~ On a retrouvé le comptable. L’Empire le garde à Fort Brisegrès, dans les montagnes.
+
+@VAELION
+Does he have my papers with him?
+~ Il a mes papiers avec lui ?
+
+@LARETHIL
+Yes.
+~ Oui.
+
+@VAELION
+Who has read them?
+~ Qui les a lus ?
+
+[Plan rapproché, 5 s] Larethil ajuste un de ses gants. Elle n’aime pas ce qu’elle doit dire.
+> Medium close-up, static camera. {LARETHIL} adjusts one of her white gloves, avoids eye contact for a second, then looks up and speaks quietly. Stone doorway behind her, soft cold light.
+
+@LARETHIL
+I don’t know. Guards, perhaps. Prisoners.
+~ Je ne sais pas. Des gardiens, peut-être. Des prisonniers.
+
+[Gros plan, 6 s] Vaelion trempe sa plume et signe une feuille. Il la tend sans la regarder.
+> Close-up. The aged hand of {VAELION} dips a quill in ink, signs a sheet of parchment, then holds it out. A white-gloved hand enters the frame and takes it. Candlelight on the wet ink.
+
+@VAELION
+Then no one leaves that fort alive.
+~ Alors personne ne sort vivant de ce fort.
+
+Larethil plie l’ordre. Elle va partir.
+
+@VAELION
+Larethil. Have you slept?
+~ Larethil. Vous avez dormi ?
+
+@LARETHIL (après un temps)
+A little.
+~ Un peu.
+
+@VAELION
+Sleep on the ship.
+~ Dormez sur le bateau.
+
+[Plan moyen, de dos, 6 s] Larethil sort. Vaelion va jusqu’à une haute fenêtre et pousse le volet.
+> Medium shot from behind, slow push in. {VAELION} walks to a tall window and pushes open a heavy wooden shutter. Orange furnace light and steam flood into the cold blue classroom and outline his bent silhouette.
+
+[Plan d’ensemble, contre-plongée, 9 s] Dehors, au milieu des échafaudages et de la vapeur, une main de laiton grande comme une maison. Des ouvriers enchaînés, minuscules, rampent dans la paume avec des lanternes. Un doigt se plie tout seul. Ils s’enfuient.
+> Epic low-angle wide shot, static camera. A colossal brass hand, as big as a house, lies among wooden scaffolding, steam and orange furnace glow. Tiny chained workers with lanterns crawl across its palm like insects. One giant finger slowly bends, and they run. Miniature model look, matte painted night sky.
+
+= TITRE À L’ÉCRAN : AU-DELÀ DE NIRN

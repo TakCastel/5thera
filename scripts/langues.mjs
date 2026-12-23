@@ -32,7 +32,7 @@ const propres = new Set(['suivi.json', 'plans-svg.json', 'GLOSSAIRE.md', 'noms.t
 const traduits = (l) => fichiers(path.join(I18N, l)).filter((f) => !propres.has(f))
 /** Les fichiers français qui contiennent du texte. */
 const aTraduire = () => [
-  ...fichiers(path.join(RACINE, 'app')).filter((f) => f.endsWith('.tsx')).map((f) => path.join('app', f)),
+  ...fichiers(path.join(RACINE, 'app')).filter((f) => f.endsWith('.tsx') && !f.startsWith('bobine')).map((f) => path.join('app', f)),
   ...fichiers(path.join(RACINE, 'data', 'npcs')).map((f) => path.join('data', 'npcs', f)),
   'data/plans.json',
   'data/images.json',

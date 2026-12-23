@@ -1,0 +1,602 @@
+{
+ "style": "Very dark fantasy feature film shot on grainy 35mm film stock around 1980. Bleak, haunted, menacing atmosphere. Hand-built studio sets, matte-painted skies, detailed miniatures, crawling ground fog, thick smoke, sparse torchlight, cold blue backlight. Practical latex creature makeup and animatronics, worn leather, rotting wool, tarnished blood-stained metal. Desaturated rust, ash and midnight-blue palette, crushed blacks, soft diffusion halos, anamorphic lens, slow deliberate camera. No digital look, no on-screen text.",
+ "personnages": {
+  "ISZARA_PRISON": {
+   "nom": "Iszara, prisonnière",
+   "fr": "Femme de 38 ans, grande, épaules larges, nez cassé, cheveux blond foncé ras, cicatrice au sourcil gauche, tunique grise de prison.",
+   "en": "a tall broad-shouldered woman of 38 with a weathered square face, broken nose, cropped dark blond hair and a pale scar through her left eyebrow, wearing a torn grey prison tunic and rag-wrapped feet"
+  },
+  "ISZARA": {
+   "nom": "Iszara",
+   "fr": "La même, en manteau de laine rouille sur un vieux plastron de cuir, épée courte à la hanche.",
+   "en": "a tall broad-shouldered woman of 38 with a weathered square face, broken nose, cropped dark blond hair and a pale scar through her left eyebrow, wearing a rust-red wool cloak over a scuffed leather breastplate, short sword at her hip"
+  },
+  "ISZARA_LUNE": {
+   "nom": "Iszara, tenue de lune",
+   "fr": "La même, en long manteau de cuir brun matelassé à col de fourrure grise, épée courte.",
+   "en": "a tall broad-shouldered woman of 38 with a weathered square face, broken nose, cropped dark blond hair and a pale scar through her left eyebrow, wearing a long quilted brown leather coat with a grey fur collar, short sword at her belt"
+  },
+  "ISZARA_TRANSPARENTE": {
+   "nom": "Iszara qui s’efface",
+   "fr": "Iszara en tenue de lune, transparente, le décor visible à travers elle.",
+   "en": "a tall broad-shouldered woman of 38 with a weathered square face, broken nose, cropped dark blond hair and a pale scar through her left eyebrow, in a long quilted brown leather coat with grey fur collar, half-transparent like an old double exposure, the background visible through her body"
+  },
+  "DROZHAN_PRISON": {
+   "nom": "Dro’zhan, prisonnier",
+   "fr": "Homme-chat mince de 34 ans, pelage sable rayé, yeux ambre, tunique grise de prison.",
+   "en": "a lean cat-man of 34, practical-effects latex feline face with sandy striped fur, amber eyes and long whiskers, wearing a torn grey prison tunic, thin tail, two undamaged pointed ears"
+  },
+  "DROZHAN": {
+   "nom": "Dro’zhan",
+   "fr": "Le même, veste courte de cuir vert sombre, foulard ocre (séquences 11 à 23).",
+   "en": "a lean cat-man of 34, practical-effects latex feline face with sandy striped fur, amber eyes and long whiskers, wearing a short dark-green leather jacket and an ochre neck scarf, thin tail. Lithe, slightly slouched posture"
+  },
+  "DROZHAN_ENTAILLE": {
+   "nom": "Dro’zhan, oreille entaillée",
+   "fr": "Le même à partir de la séquence 24 : oreille droite entaillée, veste de cuir vert sombre, foulard ocre.",
+   "en": "a lean cat-man of 34, practical-effects latex feline face with sandy striped fur, amber eyes and long whiskers, wearing a short dark-green leather jacket and an ochre neck scarf, thin tail. A torn notch in his right ear"
+  },
+  "DROZHAN_LUNE": {
+   "nom": "Dro’zhan, tenue de lune",
+   "fr": "Le même, oreille droite entaillée, long manteau de cuir vert sombre matelassé à col de fourrure blanche.",
+   "en": "a lean cat-man of 34, practical-effects latex feline face with sandy striped fur, amber eyes and long whiskers, torn notch in his right ear, wearing a long quilted dark-green leather coat with a white fur collar"
+  },
+  "DROZHAN_GARDIEN": {
+   "nom": "Dro’zhan, gardien",
+   "fr": "Le même un an plus tard, amaigri, poil terne, entaille à l’oreille droite, couverture brune sur les épaules.",
+   "en": "a lean cat-man of 34, practical-effects latex feline face with sandy striped fur, amber eyes and long whiskers, gaunt after a year alone, dull matted fur, torn notch in his right ear, faded green coat and a worn brown wool blanket around his shoulders"
+  },
+  "ORIANE_PRISON": {
+   "nom": "Oriane, prisonnière",
+   "fr": "Femme menue de 24 ans, longs cheveux noirs emmêlés, yeux gris, paumes brûlées, tunique grise.",
+   "en": "a slight young woman of 24 with a narrow pale face, large grey eyes, long tangled black hair and old burn scars on both palms, wearing a torn grey prison tunic"
+  },
+  "ORIANE": {
+   "nom": "Oriane",
+   "fr": "La même, tresse noire, robe de laine bleu nuit usée et sacoche de cuir.",
+   "en": "a slight young woman of 24 with a narrow pale face, large grey eyes, long black braided hair and old burn scars on both palms, wearing a worn midnight-blue wool robe and a leather satchel"
+  },
+  "ORIANE_LUNE": {
+   "nom": "Oriane, tenue de lune",
+   "fr": "La même, tresse noire, long manteau de cuir bleu nuit matelassé à col de fourrure noire.",
+   "en": "a slight young woman of 24 with a narrow pale face, large grey eyes, long black braided hair and old burn scars on both palms, wearing a long quilted midnight-blue leather coat with a black fur collar"
+  },
+  "SRIFA": {
+   "nom": "S’rifa",
+   "fr": "Femme-chat maigre de 31 ans, pelage gris, yeux jaunes, oreille gauche fendue, veste d’homme trop grande recousue.",
+   "en": "a thin cat-woman of 31, practical-effects latex feline face with smoky grey fur, bright yellow eyes and a split left ear, wearing an oversized patched brown man's jacket with crude visible stitching"
+  },
+  "BEBE_BOTTE": {
+   "nom": "La fille de S’rifa",
+   "fr": "Un chaton gris endormi, emmailloté, dans une vieille botte de cuir.",
+   "en": "a tiny sleeping grey-furred kitten-like baby puppet, wrapped in white linen, nestled inside an old brown leather boot, only its small round face and one paw visible"
+  },
+  "VAELION": {
+   "nom": "Vaelion Sul",
+   "fr": "Très vieil elfe, immense, voûté, maigre, cheveux blancs noués, robe ivoire, yeux dorés fatigués.",
+   "en": "a very old, extremely tall and stooped elf man with a long gaunt face, pointed ears, tired pale gold eyes, white hair tied at the nape, wearing a plain floor-length ivory robe"
+  },
+  "VAELION_PROFESSEUR": {
+   "nom": "Vaelion en voyageur",
+   "fr": "Le même, manteau brun usé de savant, écharpe grise, sacoche.",
+   "en": "a very old, extremely tall and stooped elf man with a long gaunt face, pointed ears, tired pale gold eyes, white hair tied at the nape, wearing a shabby brown scholar's travelling coat and grey scarf"
+  },
+  "LARETHIL": {
+   "nom": "Larethil",
+   "fr": "Grande elfe mince à l’allure de quarante ans, chignon blond serré, robe claire sur armure dorée, gants blancs.",
+   "en": "a tall slender elf woman who looks forty, severe angular face, pointed ears, tight pale-blond bun, wearing a spotless cream robe over fluted golden armour and immaculate white gloves"
+  },
+  "NIRYA": {
+   "nom": "Nirya",
+   "fr": "Vieille élève elfe, visage sévère, cheveux gris courts, main gauche de bois, cape grise.",
+   "en": "an aging elf woman with a stern lined face, pointed ears, short iron-grey hair and a carved wooden left hand, wearing a plain grey hooded student cape with a small brass clasp"
+  },
+  "ELEVES_ALTMER": {
+   "nom": "Les autres élèves",
+   "fr": "Trois hommes elfes grisonnants en capes grises d’élèves, toujours en silhouette.",
+   "en": "three aging elf men with pointed ears and grey hair, wearing identical plain grey student capes, seen mostly as weary silhouettes"
+  },
+  "AMMAR": {
+   "nom": "Ammar",
+   "fr": "Comptable de 50 ans, peau brune, barbe grise soignée, dos rond, tunique de lin tachée.",
+   "en": "a round-shouldered brown-skinned man of 50 with a neat grey beard, anxious dark eyes and ink-stained fingers, wearing a dirty cream linen tunic with a frayed blue sash"
+  },
+  "DALIA": {
+   "nom": "Dalia Cassia",
+   "fr": "Sergente trapue de 35 ans, visage couvert de suie, courts cheveux bruns, armure faite de trois armures.",
+   "en": "a short stocky woman sergeant of 35 with a soot-streaked round face, dark circles, chin-length brown hair, wearing mismatched dented armour pieces over a faded red tunic, a leather ledger at her belt"
+  },
+  "QUINTUS": {
+   "nom": "Quintus",
+   "fr": "Soldat de 19 ans, visage rond, taches de rousseur, cheveux roux, casque trop grand, boite.",
+   "en": "a lanky 19-year-old soldier with a round freckled face, messy copper hair and an open honest smile, wearing an oversized steel cap, a faded red tunic and a splint on his left leg"
+  },
+  "QUINTUS_TRANSPARENT": {
+   "nom": "Quintus qui s’efface",
+   "fr": "Quintus, transparent, la rampe de l’escalier visible à travers lui.",
+   "en": "a lanky 19-year-old soldier with a round freckled face and messy copper hair in a faded red tunic, half-transparent like an old double exposure, the wooden staircase visible through his chest"
+  },
+  "IRIUS": {
+   "nom": "Irius Quill",
+   "fr": "Archiviste de 60 ans, grand, voûté, mal rasé, lunettes rayées, poches pleines de livres.",
+   "en": "a tall stooped man of 60 with an unshaven long face, wild thinning white hair and scratched round brass spectacles, wearing a moth-eaten mustard-yellow coat with books bulging from every pocket"
+  },
+  "CALARA": {
+   "nom": "Calara Vorian",
+   "fr": "Mage de 62 ans, sèche, très droite, bonnet de travers, robe grise brodée de signes, avant-bras brûlés.",
+   "en": "a wiry upright woman of 62 with a sharp lined face, a crooked grey felt cap, white hair and scarred burnt forearms, wearing a grey work robe embroidered with faded protective symbols"
+  },
+  "SERENA": {
+   "nom": "Serena Aquilios",
+   "fr": "Générale de 52 ans, épaules larges, cheveux gris très courts, cicatrice au menton, manteau rouge.",
+   "en": "a broad-shouldered woman general of 52 with short-cropped grey hair, a hard square face and a scar on her chin, wearing a dark steel cuirass and a plain deep-red cloak"
+  },
+  "CASSIAN": {
+   "nom": "Cassian Vel",
+   "fr": "Mercenaire de 44 ans, tempes grises, barbe courte, foulard gris, vieille armure de cuir soignée.",
+   "en": "a tired kind-faced mercenary of 44 with greying temples, short brown beard and gentle dark eyes, wearing a dusty grey neckerchief and well-kept old brown leather armour"
+  },
+  "LINNEVE": {
+   "nom": "Linneve",
+   "fr": "Fille de 17 ans, pâle, cheveux bruns coupés de travers, écharpe jaune, tête penchée.",
+   "en": "a pale girl of 17 with tired hazel eyes and unevenly cut short brown hair, head slightly tilted as if listening, wearing a bright yellow knitted scarf and an oversized brown coat"
+  },
+  "LINNEVE_ELEVE": {
+   "nom": "Linneve en élève",
+   "fr": "La même, cape grise d’élève, sans écharpe.",
+   "en": "a pale girl of 17 with tired hazel eyes and unevenly cut short brown hair, head slightly tilted as if listening, wearing a plain grey hooded student cape far too large for her"
+  },
+  "LINNEVE_TRANSPARENTE": {
+   "nom": "Linneve qui s’efface",
+   "fr": "La même en cape grise, transparente.",
+   "en": "a pale girl of 17 with unevenly cut short brown hair in an oversized grey student cape, half-transparent like an old double exposure, golden light and stone visible through her face and hands"
+  },
+  "NILO": {
+   "nom": "Nilo",
+   "fr": "Garçon de 7 ans, peau brune, boucles noires, une dent en moins, pull de pêcheur trop grand.",
+   "en": "a small brown-skinned boy of 7 with black curls, a missing front tooth and serious dark eyes, wearing an oversized cream fisherman's sweater and bare feet"
+  },
+  "ODALIE": {
+   "nom": "Odalie",
+   "fr": "Grand-mère pêcheuse, peau brune, cheveux blancs sous un fichu bleu, mains noueuses.",
+   "en": "a sturdy brown-skinned grandmother of 70 with white hair under a faded blue headscarf, deeply wrinkled face and knotted hands, wearing a patched dark wool dress and a net-mender's apron"
+  },
+  "JAZHIRA": {
+   "nom": "Jazhira",
+   "fr": "Fantôme d’une vieille femme-chat, petite, museau blanc, châle bleu, transparente.",
+   "en": "the ghost of a tiny old cat-woman, practical-effects latex feline face with white muzzle and cloudy eyes, a bright blue knitted shawl on her shoulders, softly transparent like an old double exposure with a faint blue halo"
+  },
+  "SQUELETTE_JAZHIRA": {
+   "nom": "Les os de Jazhira",
+   "fr": "Petit squelette félin assis, sous un châle bleu fané.",
+   "en": "a very small ancient cat-like skeleton seated upright, dry and dignified, wrapped in a faded blue knitted shawl covered with dust"
+  },
+  "MARA_LYS": {
+   "nom": "Mara-Lys",
+   "fr": "Aubergiste de 40 ans, robuste, chignon châtain, tablier de lin, manches retroussées.",
+   "en": "a sturdy innkeeper woman of 40 with a tired warm face, loose chestnut bun and rolled-up sleeves, wearing a stained linen apron over an ochre dress"
+  },
+  "FAUX_MARCHAND": {
+   "nom": "Le faux marchand",
+   "fr": "Elfe souriant de 35 ans, manteau de marchand vert tout neuf aux plis marqués.",
+   "en": "a smiling elf man of 35 with smooth handsome features, pointed ears and slick dark hair, wearing a brand-new emerald merchant's coat with sharp fold creases, a dagger hidden at his back"
+  },
+  "SOLDAT_THALMOR": {
+   "nom": "Soldat elfe",
+   "fr": "Soldat grand et mince, armure dorée cannelée, casque à visière fermée, cape noire.",
+   "en": "a tall slender soldier in fluted tarnished-gold armour with a closed winged visor hiding the face and a long black cape"
+  },
+  "BERGER_MORT": {
+   "nom": "Le berger mort",
+   "fr": "Corps d’un berger en veste de laine verte, couché sur les dalles, sans sang visible.",
+   "en": "the body of a shepherd lying still on metal floor tiles, face turned away, wearing a green wool jacket too large for him, a notched wooden crook beside him"
+  },
+  "FAMILLE_PONT": {
+   "nom": "La famille du pont",
+   "fr": "Une mère et deux enfants en manteaux de pluie avec une charrette, toujours en silhouette.",
+   "en": "a mother and two small children in dark hooded rain cloaks beside a wooden handcart, seen as silhouettes in mist"
+  },
+  "TIBERE_AUDE": {
+   "nom": "Tibère et Aude",
+   "fr": "Deux jeunes gens de 25 ans en robes d’étudiants, un grand blond et une petite rousse, à table.",
+   "en": "two smiling students of 25 in midnight-blue robes, a tall blond young man and a small red-haired young woman, seated at a candlelit dinner table, glowing with soft golden haze"
+  },
+  "JOREN": {
+   "nom": "Joren",
+   "fr": "Paysan de 33 ans, même nez que sa sœur, cheveux blond foncé, barbe, bras croisés.",
+   "en": "a broad-shouldered farmer of 33 with a square weathered face, dark blond hair and short beard, wearing a sun-bleached linen shirt and leather braces, arms folded"
+  },
+  "HILD": {
+   "nom": "Hild",
+   "fr": "Vieille villageoise de 80 ans, très petite, fichu blanc, robe noire.",
+   "en": "a very small village woman of 80 with a deeply lined face, pale clear eyes and a white headscarf, wearing a plain black mourning dress"
+  },
+  "CENTURION": {
+   "nom": "Le centurion",
+   "fr": "Soldat mécanique de laiton haut de quatre mètres, casque lisse, bras énormes, vapeur.",
+   "en": "a four-metre-tall mechanical brass soldier, animatronic and steam-driven, smooth faceless helmet, massive piston arms, riveted plates with green patina, thin steam leaking from its joints"
+  },
+  "GARDES_MORTS": {
+   "nom": "Les gardes vides",
+   "fr": "Deux armures anciennes vides, visières transparentes sur le noir, longues lances, châles de cendre.",
+   "en": "two ancient empty suits of corroded bronze armour standing upright, hollow darkness behind their glass visors, holding long lances, shoulders covered in red ash"
+  },
+  "NUMIDIUM": {
+   "nom": "Le Numidium",
+   "fr": "Géant de laiton haut comme une montagne, visage lisse sans regard, plaques rivetées, ruisselant dans la brume.",
+   "en": "a colossal mountain-high brass giant shot as a detailed miniature from very low angle, calm smooth mask-like face without eyes, thousands of riveted plates, water and steam pouring down its limbs, half hidden in mist"
+  },
+  "ESPOIR": {
+   "nom": "L’Espoir",
+   "fr": "Navire volant à coque de métal couleur miel, rivetée, sans mât, cabine vitrée à l’avant, vitres le long du bord, lueur bleue dessous.",
+   "en": "a riveted honey-coloured metal flying ship without masts, whale-shaped hull, small glazed cabin at the bow, upright glass panels along the deck rail, soft blue glow beneath the keel, detailed miniature model"
+  },
+  "NAVIRE_DWEMER": {
+   "nom": "Le navire inachevé",
+   "fr": "Coque de métal jaune inachevée sur des tréteaux, côtes apparentes.",
+   "en": "an unfinished riveted yellow-metal ship hull resting on trestles, ribs exposed at one end, no mast or sail, long copper arms above it holding three metal spheres"
+  },
+  "OISEAU_SOLEIL": {
+   "nom": "L’Oiseau du soleil",
+   "fr": "Navire elfe doré en forme de héron, ailes de toile et de lattes, lanternes blanches.",
+   "en": "an ornate golden elven airship shaped like a long-necked heron, vast wings of ribbed ivory canvas, white lanterns at the prow, tarnished gilding, detailed miniature model"
+  },
+  "FLOTTE_DOREE": {
+   "nom": "La flotte elfe",
+   "fr": "Rangée de hautes voiles dorées dans la brume du matin.",
+   "en": "a line of tall pale-gold sails emerging from pink dawn mist on a flat sea, painted backdrop and miniatures, distant and silent"
+  },
+  "PYLONE": {
+   "nom": "Le Pylône",
+   "fr": "Colonne de cristal et de métal noirci, trois anneaux de pierre flottants, rayons dorés.",
+   "en": "a towering ancient column of cloudy crystal and blackened metal, three heavy carved stone rings floating around it at shoulder height, warm golden light beams radiating from small glass lenses"
+  },
+  "FRAGMENT": {
+   "nom": "Le fragment",
+   "fr": "Cristal bleu brut, long comme un pouce, qui palpite.",
+   "en": "a raw thumb-sized blue crystal, rough facets, glowing from within with a soft pulsing cold blue light"
+  },
+  "COEUR": {
+   "nom": "La pierre d’Anvil",
+   "fr": "Pierre bleue brute de la taille d’une tête, lumière profonde.",
+   "en": "a rough head-sized blue crystal boulder glowing with a deep slow inner light, held in a heavy iron cradle"
+  },
+  "ETUI_PLOMB": {
+   "nom": "L’étui de plomb",
+   "fr": "Petit étui cylindrique de plomb terni, au bout d’un lacet de cuir.",
+   "en": "a small dull lead cylinder case on a leather cord, dented and scratched, faint blue light leaking from its lid"
+  },
+  "TABLETTE": {
+   "nom": "La tablette",
+   "fr": "Plaque de métal jaune gravée de plans de navire et de cercles.",
+   "en": "a book-sized plate of yellow metal engraved with fine ship diagrams and intersecting circles, edges worn, no legible text"
+  },
+  "LOUPE": {
+   "nom": "La loupe",
+   "fr": "Loupe ronde à monture de cuivre et manche d’ivoire.",
+   "en": "a round antique magnifying glass with a copper rim and a yellowed ivory handle"
+  },
+  "LETTRE_JOREN": {
+   "nom": "La lettre de Joren",
+   "fr": "Lettre pliée, papier jauni, cachet de cire verte.",
+   "en": "a small folded letter of yellowed paper, worn at the corners, closed with an unbroken dark-green wax seal"
+  },
+  "REGISTRE": {
+   "nom": "Le registre de Dalia",
+   "fr": "Gros registre de cuir noirci par le feu.",
+   "en": "a thick leather-bound ledger with scorched edges and a red cloth ribbon, open on lined pages of brown handwriting"
+  },
+  "DOSSIER": {
+   "nom": "Le dossier d’Ammar",
+   "fr": "Étui de cuir brun, cachet noir à trois plumes autour d’un œil.",
+   "en": "a flat brown leather document case tied with cord, closed with a black wax seal showing three feathers around an eye"
+  },
+  "CARTE_COPIE": {
+   "nom": "La copie de la carte",
+   "fr": "Carte au charbon sur un tissu de doublure froissé.",
+   "en": "a crumpled charcoal map of mountains drawn on a piece of cream lining cloth, loose threads at its edges"
+  },
+  "BATON_OS": {
+   "nom": "Le bâton en os",
+   "fr": "Petit bâton d’os gravé, fendu dans la longueur en deux moitiés.",
+   "en": "a finger-long carved bone stick split lengthwise into two matching halves, yellowed and polished by use"
+  },
+  "AIGUILLE": {
+   "nom": "L’aiguille de S’rifa",
+   "fr": "Grande aiguille courbe en os avec un fil rouge.",
+   "en": "a large curved bone sewing needle threaded with thick red thread"
+  },
+  "ORDRE_CASSIAN": {
+   "nom": "L’ordre de Cassian",
+   "fr": "Papier plié en quatre, cachet noir brisé à trois plumes.",
+   "en": "a stiff cream paper folded in four with a broken black wax seal showing three feathers around an eye"
+  },
+  "LISTE_VAL": {
+   "nom": "La liste de Val-aux-Gerbes",
+   "fr": "Feuille jaunie, douze lignes d’écriture, une rayée.",
+   "en": "a yellowed sheet of paper with twelve short handwritten lines in brown ink, one of them crossed out with a single hard stroke"
+  },
+  "LETTRE_ECLAIREUR": {
+   "nom": "La lettre de l’éclaireur",
+   "fr": "Papier taché d’eau, encre qui pâlit.",
+   "en": "a water-stained crumpled letter whose brown ink is fading and returning, damp edges"
+  },
+  "ECHARPE_JAUNE": {
+   "nom": "L’écharpe jaune",
+   "fr": "Écharpe de laine jaune vif, tricotée à la main.",
+   "en": "a bright yellow hand-knitted wool scarf with uneven stitches and frayed ends"
+  },
+  "PAPIER_CALARA": {
+   "nom": "Le papier de Calara",
+   "fr": "Feuille grise pliée petit, taches de brûlure.",
+   "en": "a small tightly folded sheet of grey paper with tiny burn marks along one edge"
+  },
+  "PAGE_ARRACHEE": {
+   "nom": "La page du prix",
+   "fr": "Page de vieux livre coupée au couteau.",
+   "en": "a single old book page cut cleanly along one side, showing a faded drawing of a figure seated under a column"
+  },
+  "LANTERNE_AIR": {
+   "nom": "La lanterne d’air",
+   "fr": "Grosse lanterne de laiton à verres épais, flamme pâle, halo rond.",
+   "en": "a heavy brass lantern with thick greenish glass panes and a pale steady flame, casting a round visible bubble of misty light"
+  },
+  "COUVERTURE": {
+   "nom": "La couverture",
+   "fr": "Couverture de laine brune, pliée, usée.",
+   "en": "a neatly folded worn brown wool blanket with a faded cream stripe"
+  },
+  "LISTE_VOLONTAIRES": {
+   "nom": "La liste des volontaires",
+   "fr": "Long rouleau de papier couvert de noms aux écritures toutes différentes, bas vide.",
+   "en": "a long unrolled paper scroll covered with dozens of handwritten names, each in a different hand and ink, the bottom lines left empty"
+  },
+  "MASSER": {
+   "nom": "Masser",
+   "fr": "Lune rouge immense, cratères, ciel peint.",
+   "en": "an enormous dusty-red cratered moon filling the sky, matte-painted, with a much smaller white moon nearby"
+  },
+  "NIRN": {
+   "nom": "Nirn",
+   "fr": "Immense boule bleue peinte, nuages blancs, dans un ciel noir.",
+   "en": "an immense blue world with swirling white clouds hanging in a black starry sky, matte-painted, casting cold blue light"
+  }
+ },
+ "lieux": {
+  "SALLE_CLASSE": {
+   "nom": "Salle de classe d’Alinor",
+   "fr": "Haute salle blanche et froide, soixante pupitres de bois vides, hautes fenêtres aux volets clos.",
+   "en": "a tall cold white marble classroom with sixty empty dark wooden desks in perfect rows, shuttered narrow windows, thin blades of blue dawn light, floating dust"
+  },
+  "ATELIER_GEANT": {
+   "nom": "Atelier du géant",
+   "fr": "Hangar immense, échafaudages, vapeur, main de laiton posée au sol.",
+   "en": "a cavernous dark workshop with scaffolding and hanging chains, a house-sized brass hand resting palm up on the floor, steam, furnace glow, tiny lanterns giving scale"
+  },
+  "CACHOTS": {
+   "nom": "Cachots de Fort Brisegrès",
+   "fr": "Deux rangées de cellules basses, paille, une seule torche.",
+   "en": "a low vaulted medieval dungeon corridor with facing barred cells, wet black stone, dirty straw, a single wall torch, thick shadows and drifting dust"
+  },
+  "SALLE_CASIERS": {
+   "nom": "Salle des casiers",
+   "fr": "Longue pièce d’étagères et de casiers de bois, banc renversé, fumée.",
+   "en": "a long narrow fortress storeroom lined with numbered wooden lockers and iron-bound shelves, an overturned bench, smoke along the ceiling, orange fire light through the doorway"
+  },
+  "INFIRMERIE": {
+   "nom": "Infirmerie",
+   "fr": "Petite salle à lits de bois, poutres en feu.",
+   "en": "a small timber-roofed fortress infirmary with narrow wooden beds, burning ceiling beams, hanging sheets, embers falling through orange smoke"
+  },
+  "COUR_FORT": {
+   "nom": "Cour du fort",
+   "fr": "Cour boueuse entourée d’arcades, écurie en feu, pluie.",
+   "en": "a muddy fortress courtyard at night surrounded by stone arcades, burning stables behind, heavy rain lit red by the flames, thick ground smoke"
+  },
+  "EGOUT": {
+   "nom": "Égout du fort",
+   "fr": "Conduit de brique bas, eau noire, grille rouillée.",
+   "en": "a low round brick drain tunnel with knee-deep black water, slimy walls and a rusted iron grate opening on blue moonlight"
+  },
+  "COLLINES": {
+   "nom": "Collines et ravine",
+   "fr": "Pente de rochers et de ronces, fort en feu au loin.",
+   "en": "a steep dark hillside of boulders and thorn bushes under a stormy painted sky, a burning fortress on the ridge behind, blue fog in the ravine"
+  },
+  "PIERRES_ROUGES": {
+   "nom": "Pierres rouges de la frontière",
+   "fr": "Ligne de pierres levées peintes en rouge, collines jaunes.",
+   "en": "a long line of waist-high standing stones painted deep red, each with a carved name, crossing dry yellow hills under a wide painted sky"
+  },
+  "PUITS_MAIGRE": {
+   "nom": "Place de Puits-Maigre",
+   "fr": "Petit village de terre ocre, puits au centre, yeux bleus peints sur les portes.",
+   "en": "a small desert village square of ochre mud-brick houses around a stone well, a blue eye painted above every door, hard dusty light"
+  },
+  "AUBERGE_SEAU": {
+   "nom": "Auberge du Seau percé",
+   "fr": "Salle basse, murs ocre, longue table, seau troué suspendu.",
+   "en": "a low ochre-walled inn room with a long scarred wooden table, a pierced bucket hanging from a beam, small shuttered windows, warm dusty light shafts"
+  },
+  "HALTEVOIE": {
+   "nom": "Haltevoie",
+   "fr": "Ville de pierre noire, toits pointus, porte à double tour, brouillard.",
+   "en": "a steep black-stone medieval city with crooked slate roofs and bell towers, a twin-towered gate, wet cobblestones, thick grey fog and lantern halos"
+  },
+  "ARCHIVES": {
+   "nom": "Salle de lecture des archives",
+   "fr": "Haute salle circulaire de livres, tables, lampes vertes.",
+   "en": "a high circular library reading room, walls of ancient leather books, curved iron ladders, long oak tables with small green oil lamps, dusty silence"
+  },
+  "APPARTEMENT_IRIUS": {
+   "nom": "Appartement d’Irius",
+   "fr": "Grenier encombré de globes lunaires, dessins et livres.",
+   "en": "a cramped attic apartment crammed with books, hanging paper moons, lunar globes and star charts, a round skylight, one candle, blue night light"
+  },
+  "ARRIERE_SALLE": {
+   "nom": "Arrière-salle de taverne",
+   "fr": "Petite pièce sans fenêtre, tonneaux, une lampe.",
+   "en": "a small windowless tavern back room with wine barrels, a round table under one low hanging oil lamp, faces emerging from deep darkness"
+  },
+  "BORNE_SEPT": {
+   "nom": "Borne sept",
+   "fr": "Vieille borne moussue au bord d’un chemin de montagne, feu de camp.",
+   "en": "an old mossy milestone carved with seven notches beside a lonely mountain track, small campfire, black pine silhouettes, vast painted night sky"
+  },
+  "GRAND_PUITS": {
+   "nom": "Grand puits",
+   "fr": "Puits large de métal jaune au milieu d’un plateau nu.",
+   "en": "a huge round shaft lined with gleaming yellow metal opening in a bare stone plateau under a cliff, rungs descending into darkness, warm vapour rising"
+  },
+  "SEUIL_AIRAIN": {
+   "nom": "Seuil de l’Airain creux",
+   "fr": "Salle ronde de métal jaune, porte lisse, cinq barres sonores.",
+   "en": "a round chamber of riveted yellow metal with a smooth handleless door, five hanging metal chime bars of different lengths, a chained mallet, amber lamps, steam"
+  },
+  "GALERIE_AIRAIN": {
+   "nom": "Galerie du centurion",
+   "fr": "Longue galerie de métal, niches, tuyaux, vapeur, petite porte au fond.",
+   "en": "a long high underground gallery of riveted brass walls, deep niches, thick copper pipes, drifting steam, amber light, a tiny square door at the far end"
+  },
+  "ATELIER_AIRAIN": {
+   "nom": "Atelier des Dwemers",
+   "fr": "Caverne-atelier, navire sur tréteaux, établis, sphères suspendues.",
+   "en": "a vast underground brass workshop lost in darkness, tidy workbenches with ancient tools, copper arms holding hanging spheres, a small pulsing blue light on the back wall"
+  },
+  "GOULET": {
+   "nom": "Goulet sous la falaise",
+   "fr": "Couloir de roche étroit, éboulis, lumière du soir.",
+   "en": "a narrow rock gorge between two tall grey cliffs, loose scree on one side, low red evening light at the far end, cold mist"
+  },
+  "ROUTE_BRUME": {
+   "nom": "Route de Skingrad",
+   "fr": "Route boueuse entre des haies, brouillard blanc.",
+   "en": "an empty muddy country road between bare hedges at dawn, dense white fog, black leafless trees"
+  },
+  "BUREAU_SERENA": {
+   "nom": "Bureau de Serena",
+   "fr": "Pièce ronde de pierre blanche, table nue, cartes, une chaise vide, haute fenêtre.",
+   "en": "a round austere white-stone office in a tower, bare table covered with maps, one unused chair, tall narrow window with grey daylight, red military banners"
+  },
+  "HANGAR_LAC": {
+   "nom": "Hangar du lac",
+   "fr": "Hangar de bois au bord de l’eau, bâche, vase.",
+   "en": "a decaying wooden lakeside boathouse, huge tarpaulin, mud-caked metal hull on blocks, reflections of water on the rafters, pale light through gaps"
+  },
+  "RIVAGE_ALINOR": {
+   "nom": "Rivage d’Alinor",
+   "fr": "Plage noire, falaises blanches, tours fines, brume.",
+   "en": "a black sand shore beneath white cliffs and thin elven spires, moonless night, heavy sea mist, foam glowing faintly"
+  },
+  "QUAI_ANVIL": {
+   "nom": "Quai d’Anvil",
+   "fr": "Vieux quai de pierre, filets, barques, statue de sirène.",
+   "en": "an old stone fishing quay with hanging nets, small boats and a weathered giant mermaid statue, damp planks, lanterns, painted sea horizon"
+  },
+  "HALLE_FILETS": {
+   "nom": "Halle aux filets",
+   "fr": "Grande halle de bois goudronné pleine de filets, une seule porte.",
+   "en": "a big tarred wooden net shed on a quay, hanging fishing nets inside like curtains, one heavy double door, roof on fire, black smoke"
+  },
+  "BASSIN_ANVIL": {
+   "nom": "Bassin du port",
+   "fr": "Eau noire entre deux digues, vagues, ciel d’orage.",
+   "en": "a dark harbour basin between stone breakwaters under a storm sky, choppy black water, rain, burning reflections, studio-tank look"
+  },
+  "CHAPELLE_ANVIL": {
+   "nom": "Chapelle d’Anvil",
+   "fr": "Petite nef de pierre, bancs poussés, bougies, draps.",
+   "en": "a small stone chapel nave with benches pushed aside, rows of pallets under white sheets, hundreds of candles, rain on dark stained glass"
+  },
+  "CALE_OISEAU": {
+   "nom": "Cale de l’Oiseau du soleil",
+   "fr": "Chambre blanche et or courbée comme une cage thoracique, hublot rond.",
+   "en": "a curved white-and-gold ship interior ribbed like a birdcage, tarnished gilding, one round porthole, polished floor, cold white lantern light"
+  },
+  "AUBERGE_PONT": {
+   "nom": "Auberge du pont",
+   "fr": "Auberge à colombages au bord d’un fleuve, vieux pont de pierre, brume.",
+   "en": "a crooked timber-framed riverside inn beside an old three-arched stone bridge, swollen dark river, dense mist, inside a low smoky card room with a wooden staircase"
+  },
+  "BUREAU_IRIUS": {
+   "nom": "Bureau d’Irius au bastion",
+   "fr": "Petite pièce ronde sous les toits, table de papiers, encrier, lucarne.",
+   "en": "a small round fortress study under the rafters, a table buried in papers, one inkwell, tall window with a red moon outside, single lamp"
+  },
+  "CALE_BASTION": {
+   "nom": "Cale du bastion",
+   "fr": "Cave immense sous la cour, chaînes, échafaudages, toit ouvrant.",
+   "en": "an enormous vaulted cellar shipyard with heavy chains and wooden scaffolding around a honey-coloured metal hull, chalk tally marks on the wall, hatched roof above, blue glow"
+  },
+  "BASTION_SALLE": {
+   "nom": "Grande salle du bastion",
+   "fr": "Salle de garde aux poutres noires, longue table, cheminée.",
+   "en": "a rough fortress hall with blackened beams, one long table, a huge fireplace, simple meal, warm orange light against cold blue windows"
+  },
+  "BASTION_COUR": {
+   "nom": "Cour du bastion",
+   "fr": "Cour de vieux fort de colline, portail de bois, lanterne, murs bas.",
+   "en": "a small old hill-fort courtyard with crumbling grey walls, a heavy timber gate, one hanging lantern above it, wet cobbles, dark forested hills behind"
+  },
+  "PONT_ESPOIR": {
+   "nom": "Pont de l’Espoir",
+   "fr": "Pont étroit de métal couleur miel, rambarde de vitres, cabine vitrée.",
+   "en": "the narrow riveted honey-coloured metal deck of a flying ship, glass panels glowing along the rail, a small glazed helm cabin, black starry void beyond"
+  },
+  "COURSIVE_ESPOIR": {
+   "nom": "Coursive de l’Espoir",
+   "fr": "Couloir de métal très étroit, lampes, porte de la chambre bleue.",
+   "en": "a cramped riveted metal ship corridor barely wide enough for one person, small swaying oil lamps, blue light leaking from a round door halfway along"
+  },
+  "CHAMBRE_COEUR": {
+   "nom": "Chambre de la pierre",
+   "fr": "Petite cabine ronde de cuivre, berceau de fer, lumière bleue.",
+   "en": "a tiny round copper-walled cabin with an iron cradle at its centre holding a glowing blue boulder, frost on the pipes, trembling light"
+  },
+  "COQUE_VIDE": {
+   "nom": "Dehors, sur la coque",
+   "fr": "Flanc de métal courbe, noir étoilé, corde, énorme lune.",
+   "en": "the curved riveted outer hull of a metal ship drifting in a black starry void, one taut rope, sharp plate edges, a giant red moon looming"
+  },
+  "PLAINE_CENDRE": {
+   "nom": "Plaine de cendre",
+   "fr": "Désert de cendre rouge, ciel noir, horizon proche, crête de roche.",
+   "en": "a studio-built plain of fine red ash with small craters, too-close curved horizon, jagged rock ridge, black starry sky, long raking low sunlight, no wind"
+  },
+  "COULOIR_GARDES": {
+   "nom": "Couloir des gardes",
+   "fr": "Couloir de pierre rouge, porte aux deux lunes, chaîne.",
+   "en": "a wide rough-hewn red stone corridor half filled with ash, a round door carved with two moons, a thick rusted chain, absolute darkness ahead"
+  },
+  "OBSERVATOIRE": {
+   "nom": "Grande salle de l’observatoire",
+   "fr": "Rotonde sous coupole, anneaux de laiton géants, projection du monde.",
+   "en": "a circular domed stone hall with a gigantic antique armillary instrument of nested brass rings at its centre, dust, faint blue light projected on the dome"
+  },
+  "DORTOIR": {
+   "nom": "Dortoir",
+   "fr": "Salle basse, dizaines de hamacs d’enfants, fresque de chats et de lunes.",
+   "en": "a low cave-like dormitory hung with dozens of small empty hammocks, a faded mural of cats walking toward two moons, soft blue ghostly light"
+  },
+  "SALLE_PYLONE": {
+   "nom": "Salle du Pylône",
+   "fr": "Salle ronde très haute, puits au-dessus, arche gravée, lunes sculptées aux murs.",
+   "en": "an immense round subterranean stone chamber, ceiling lost in darkness, one carved archway, rows of carved moon phases on the walls, golden beams through dusty air"
+  },
+  "SIEGE": {
+   "nom": "Le siège",
+   "fr": "Petit siège de pierre au pied de la colonne, entouré de traits gravés par sept.",
+   "en": "a small worn stone seat at the foot of a towering crystal column, surrounded by thousands of tiny scratched tally marks grouped in sevens"
+  },
+  "VAL_AUX_GERBES": {
+   "nom": "Val-aux-Gerbes",
+   "fr": "Hameau de pierre claire dans les blés mûrs, plein soleil.",
+   "en": "a small pale-stone hamlet surrounded by ripe golden wheat, eleven wooden doors along one dirt street, full bright noon sunlight, deep blue sky"
+  },
+  "PIERRE_ONZE": {
+   "nom": "La pierre des onze",
+   "fr": "Pierre levée peinte en rouge passé, onze noms.",
+   "en": "a man-high standing stone painted faded red with eleven short carved names, a pot of fresh red paint and a brush at its foot, wheat behind"
+  }
+ }
+}
