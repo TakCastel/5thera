@@ -44,7 +44,13 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </Link>
       <h1 className="page-title mt-4 !mb-3">{npc.name}</h1>
       <p className="mb-6 text-ui-muted">{[npc.race, npc.faction, ...(npc.roles ?? [])].filter(Boolean).join(', ')}</p>
-      {npc.summary ? <p className="text-xl leading-normal">{npc.summary}</p> : null}
+      {npc.summary ? (
+        <div className="space-y-4 text-xl leading-normal">
+          {npc.summary.split(/\n\s*\n/).map((paragraphe) => (
+            <p key={paragraphe}>{paragraphe}</p>
+          ))}
+        </div>
+      ) : null}
 
       <dl className="fiche">
         {npc.appearance ? (

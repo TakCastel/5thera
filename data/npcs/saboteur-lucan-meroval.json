@@ -11,7 +11,7 @@
     "act": "III",
     "location": "Le chantier du navire, dans la cave du bastion"
   },
-  "summary": "Au scénario 11, les personnages font construire un navire volant pour aller sur la lune. Lucan travaille sur le chantier. Il vérifie les pièces à leur arrivée et il signe les papiers. Tout le monde l’aime bien. En vrai, il est payé par le Thalmor, le parti des Hauts-Elfes, et il abîme le navire en cachette. Il ne le fait pas par méchanceté. Ses parents ont vu l’armée des Hauts-Elfes brûler la capitale, et ils le lui ont raconté toute son enfance. Il en a retenu une chose : quand l’Empire résiste, ce sont les pauvres qui meurent. Il aime bien les gens qui vont voyager sur ce navire, et il dort mal.",
+  "summary": "Lucan est le traître du scénario 11. Les personnages font construire un navire volant pour aller sur la lune, et lui, il travaille sur le chantier. Il contrôle les pièces à leur arrivée, il signe les papiers, et tout le monde l’aime bien. En vrai, il est payé par le Thalmor, le parti qui gouverne les Hauts-Elfes, et il abîme le navire en cachette.\n\nIl ne le fait pas par méchanceté. Ses parents ont vu l’armée des Hauts-Elfes brûler la capitale, et ils le lui ont raconté pendant toute son enfance. Il en a retenu que lorsque l’Empire résiste, ce sont les pauvres qui meurent. Il aime bien les gens qui vont monter sur ce navire, et il dort mal.",
   "appearance": "C’est un Impérial d’une quarantaine d’années, au visage rond et sympathique, rasé de près. Sa chemise claire reste propre au milieu des ouvriers couverts d’huile, et tout le monde en plaisante. Il signe de la main droite quand on le regarde. Mais pour attraper un outil ou tracer un signe magique, il se sert de la gauche.",
   "personality": [
     "Serviable",
@@ -28,7 +28,8 @@
     "Au scénario 8, un greffier du palais, Tullus, vendait des noms à un inconnu qui lui rendait ses feuilles avec les fautes corrigées. Cet inconnu, c’était Lucan. Maintenant, il corrige les fautes sur les étiquettes du chantier."
   ],
   "useInPlay": [
-    "Rendez-le aimable et utile. Il apporte des draps propres et il connaît le prénom de tout le monde. Il faut que vos joueurs l’aiment bien, la surprise n’en sera que meilleure.",
+    "Montrez-le une première fois à la fin du scénario 10. C’est un nouveau, il corrige une faute sur l’étiquette d’une caisse, puis il tient la porte aux personnages.",
+    "Au scénario 11, rendez-le aimable et utile. Il apporte des draps propres et il connaît le prénom de tout le monde. Il faut que vos joueurs l’aiment bien, la surprise n’en sera que meilleure.",
     "Les indices du scénario 11 montrent que le saboteur est gaucher, et Lucan cache qu’il l’est. Une fois, montrez-le en train d’attraper un outil de la main gauche, puis passez tout de suite à autre chose.",
     "Quand on l’accuse avec des preuves, il ne nie pas et il s’excuse. Il croit sincèrement qu’il sauve des villes entières. Il se trompe : le géant écrase aussi les gens qui ne résistent pas. Vaelor le savait et ne lui a rien dit."
   ],
@@ -73,6 +74,7 @@
   },
   "voix": "Il est aimable et un peu trop poli. Il s’excuse avant de vous contredire. « Pardon, je crois qu’il manque une ligne sur ce bon. Ce n’est rien, je m’en occupe. » Quand on découvre qui il est, il continue à parler exactement sur le même ton.",
   "scenarios": [
+    "act-iii/the-rumor-of-walk-brass",
     "act-iii/dawn-of-cyrodiil",
     "act-iv/resolution-activation-or-failure"
   ]

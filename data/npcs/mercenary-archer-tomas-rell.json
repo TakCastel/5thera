@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Sur un rocher, à la sortie de l’Airain creux"
   },
-  "summary": "Tomas est l’archer d’une petite troupe de mercenaires. Avant, il chassait le cerf en Bordeciel, puis il a découvert que les mercenaires gagnaient mieux leur vie. Il suit depuis six ans le capitaine Cassian Vel, parce que Cassian paie toujours et ne tue jamais sans raison. Au scénario 7, le groupe ressort d’une vieille ruine, l’Airain creux, avec des objets que le Thalmor, le parti des Hauts-Elfes, veut récupérer. Le Thalmor a payé Cassian pour les lui prendre. Tomas attend au-dessus du chemin, couché sur un rocher, avec son arc.",
+  "summary": "Tomas est l’archer d’une petite troupe de mercenaires. Il chassait le cerf en Bordeciel, dans le nord, jusqu’au jour où il a découvert que les mercenaires gagnaient mieux leur vie. Il suit depuis six ans le capitaine Cassian Vel, parce que Cassian paie toujours et ne tue jamais sans raison.\n\nAu scénario 7, le Thalmor, le parti qui gouverne les Hauts-Elfes, a payé la troupe pour prendre au groupe ce qu’il a trouvé dans une vieille ruine, l’Airain creux. Quand les personnages ressortent, Tomas les attend au-dessus du chemin, couché sur un rocher avec son arc.",
   "appearance": "C’est un grand Nordique maigre d’une trentaine d’années. Il a le nez qui pèle et les yeux plissés. Sa cape a la couleur du rocher. Ses flèches portent deux plumes grises et une rousse.",
   "personality": [
     "Patient",
@@ -33,7 +33,7 @@
   ],
   "hooks": [
     "Si le groupe l’a épargné, il lui rendra service une fois. Par exemple, une flèche à plume rousse se plante près d’un personnage avec un message.",
-    "Après le scénario 7, le Thalmor le recherche, et la mage Linneve aussi. Au scénario 9, Cassian peut demander au groupe de les cacher tous les deux."
+    "Après le scénario 7, le Thalmor le recherche, et la mage Linneve aussi. Au scénario 9, Cassian peut demander au groupe de les cacher tous les deux. S’il accepte, ils s’installent dans l’écurie du bastion, la forteresse des personnages."
   ],
   "connections": [
     {

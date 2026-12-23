@@ -58,7 +58,7 @@ export default function Page() {
             Dites toujours aux joueurs ce qu’une action va leur coûter avant qu’ils décident. C’est ce qui rend le choix difficile.
           </p>
           <p>
-            Un jet complètement raté, de 5 points ou plus, coûte aussi un cran. Si le jet est raté de moins que ça, le personnage y arrive quand même, mais vous lui ajoutez un petit ennui. Pendant un combat, l’horloge ne bouge pas.
+            Un jet complètement raté, de 5 points ou plus, coûte aussi un cran. Si le choix vous dit déjà combien de crans on perd, comptez seulement ceux-là. Si le jet est raté de moins que ça, le personnage y arrive quand même, mais vous lui ajoutez un petit ennui. Pendant un combat, l’horloge ne bouge pas.
           </p>
           <p>
             Voici ce qui arrive quand elle se remplit.
@@ -99,7 +99,7 @@ export default function Page() {
           « S’rifa peut vous ouvrir. Mais vous l’emmenez avec vous, et vous passez devant. »
         </p>
         <p>
-          C’est une bonne affaire. Elle connaît le fort mieux que les gardes. Il y a un vieux passage secret dans l’épaisseur des murs, et elle s’en servait pour faire entrer sa marchandise. Ce soir, elle ne veut pas y aller : elle a entendu quelqu’un marcher dedans.
+          C’est une bonne affaire. Elle connaît le fort mieux que les gardes. Il y a un vieux passage secret dans l’épaisseur des murs, et elle s’en servait pour monter sa marchandise à l’étage. Ce soir, elle ne veut pas y aller : elle a entendu quelqu’un marcher dedans.
         </p>
         <Choix
           options={[
@@ -111,7 +111,7 @@ export default function Page() {
               quoi: 'Se débrouiller sans elle',
               test: 'Athlétisme ou Crochetage DD 10',
               suite: 'On peut forcer la grille ou crocheter la serrure. S’rifa hausse les épaules et s’en va toute seule.',
-              rate: 'la grille tombe avec un bruit énorme. Le gardien descend voir avec un soldat, et le groupe perd 1 cran.'
+              rate: 'la grille tombe avec un bruit énorme. Un garde descend voir, l’épée à la main, et le groupe perd 1 cran. Il est tout seul, on peut se battre ou l’embobiner.'
             },
             {
               quoi: 'Libérer aussi les quatre autres prisonniers',
@@ -142,7 +142,7 @@ export default function Page() {
           On entend des pas dans l’escalier. C’est <Pnj slug="warden-brolin">Brolin</Pnj>, le gardien des cachots, un gros homme essoufflé qui serre ses clés contre lui. Il ne vient pas surveiller les prisonniers. Il a peur, là-haut, et il cherche un endroit où se cacher.
         </p>
         <p>
-          Il voit les cellules ouvertes et s’arrête sur la dernière marche. Puis il voit S’rifa et il regarde ailleurs. Elle le payait pour qu’il ferme les yeux sur sa contrebande, et il l’a dénoncée quand même.
+          Il voit les cellules ouvertes et s’arrête sur la dernière marche. Si S’rifa est là, il regarde vite ailleurs. Elle le payait pour qu’il ferme les yeux sur sa contrebande, et il l’a dénoncée quand même.
         </p>
         <p>
           « Bon. Bon, écoutez. Retournez là-dedans et je dirai que je n’ai rien vu. D’accord ? » Un éclair bleu traverse l’escalier derrière lui. Il rentre la tête dans les épaules. « Ils sont en bas de la tour. Vous savez vous battre, vous, non ? »
@@ -392,6 +392,11 @@ export default function Page() {
             }
           ]}
         />
+        <Autrement titre="Si les joueurs veulent sortir par le passage secret">
+          <p>
+            Il ne mène pas dehors. Il relie seulement la cour à l’étage, dans l’épaisseur des murs. S’rifa faisait entrer sa marchandise par l’égout, puis elle la montait par là sans croiser les gardes. Le groupe peut s’en servir pour redescendre des casiers jusqu’à la cour.
+          </p>
+        </Autrement>
       </BookSection>
 
       <Adversaires

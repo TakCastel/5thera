@@ -145,7 +145,11 @@ export default function Page() {
           options={[
             {
               quoi: 'Rester devant l’auberge',
-              suite: 'La brume se referme sur le géant. Quand elle se lève, il a disparu.'
+              suite: 'La brume se referme sur le géant et on ne voit plus rien à trois pas. Quand elle se lèvera, il sera parti.'
+            },
+            {
+              quoi: 'Courir aider la famille sur le pont',
+              suite: 'C’est l’idée la plus naturelle, et Livia l’a en même temps. Ne demandez pas de jet. Le personnage s’élance, la brume l’avale, et vous vous arrêtez là. Vous raconterez la suite dans un instant, à part.'
             },
             {
               quoi: 'S’approcher du géant',
@@ -186,6 +190,9 @@ export default function Page() {
             Vous rentrez vous sécher près du feu, et Livia redistribue les cartes. Elle perd jusqu’à l’aube.
           </p>
         </ALire>
+        <p>
+          Si un personnage avait couru vers le pont, ajoutez-le dans l’histoire de son groupe. La nuit du fleuve, il a porté un des enfants pendant que Livia prenait l’autre. La nuit des cartes, c’est lui qui a crié à la famille de reculer. La fin ne change pas.
+        </p>
       </BookSection>
 
       <BookSection title="Le petit déjeuner où Livia revient">
@@ -193,7 +200,7 @@ export default function Page() {
           Réunissez toute la table. C’est le matin, et les personnages prennent leur petit déjeuner dans la salle de l’auberge. Demandez-leur de quoi ils parlent, puis taisez-vous. Très vite, les uns vont dire que Livia est morte, et les autres qu’elle est montée se coucher.
         </p>
         <p>
-          Laissez-les se disputer deux minutes. Demandez ensuite à celui qui avait reçu la lettre de regarder dans sa poche. Elle est là, et le papier est encore mouillé.
+          Laissez-les se disputer deux minutes. S’ils vont chercher des preuves, ils en trouvent pour les deux nuits. La mère et ses enfants dorment à l’étage, et on les voit aussi sur l’autre rive, en train de réparer leur charrette. Demandez ensuite à celui qui avait reçu la lettre de regarder dans sa poche. Elle est là, et le papier est encore mouillé.
         </p>
         <p>
           À ce moment-là, l’escalier grince et Livia descend en bâillant. « Qui a pris ma lettre ? Ce n’est pas drôle, je dois être à Skingrad ce soir. »
@@ -230,6 +237,11 @@ export default function Page() {
             }
           ]}
         />
+        <Autrement titre="Si les joueurs veulent garder Livia et la lettre">
+          <p>
+            Ils vont sûrement essayer de recopier la lettre, ou de l’apprendre par cœur. Ça ne marche pas. Si la lettre n’a jamais existé, la copie s’efface avec elle, et personne ne se rappelle ce qu’il a lu. Ils ne peuvent pas non plus inventer une troisième nuit où tout finit bien. Le monde ne garde que ce que quelqu’un a vraiment vécu.
+          </p>
+        </Autrement>
         <Autrement titre="Si le groupe choisit le fleuve et va voir Junia">
           <p>
             Junia, c’est la fille de Livia. Sa grand-mère ouvre la porte avec la petite sur le bras. Elle a mis un couvert de plus pour ce soir. Personne ne l’a encore prévenue, et elle demande aux personnages s’ils ont croisé sa fille sur la route.
@@ -286,12 +298,12 @@ export default function Page() {
             },
             {
               quoi: 'Attraper le colporteur',
-              suite: 'Les deux autres s’enfuient. Le colporteur vend des rubans, il avait besoin d’argent et il raconte tout ce qu’il sait. Chaque soir, il écrit où se trouve le groupe sur un petit papier. Il le glisse dans le tronc à offrandes d’une chapelle de Skingrad, et quelqu’un vient le prendre pendant la nuit.'
+              suite: 'Les deux autres s’enfuient et on ne les reverra pas. Le colporteur vend des rubans, il avait besoin d’argent et il raconte tout ce qu’il sait. Il n’a jamais vu son patron. Il doit écrire où se trouve le groupe sur un petit papier, et le glisser ce soir dans le tronc à offrandes d’une chapelle de Skingrad. Quelqu’un viendra le prendre pendant la nuit. Si le colporteur est mort dans une bagarre, le papier est dans sa poche, avec le nom de la chapelle.'
             }
           ]}
         />
         <p>
-          Si le colporteur a parlé, les joueurs ont deux idées possibles. Ils peuvent glisser un faux message dans le tronc. Vaelor le croira et il cherchera dans le nord pendant des semaines. Ils peuvent aussi se cacher dans la chapelle et attendre de voir qui vient. Dans ce cas, jouez la scène qui suit. Sinon, passez à l’arrivée au bastion.
+          Si les joueurs connaissent la chapelle, ils ont deux idées possibles. Ils peuvent glisser un faux message dans le tronc. Vaelor le croira et il cherchera leur chantier dans le nord pendant des semaines. L’horloge ne change pas. Ils peuvent aussi se cacher dans la chapelle et attendre de voir qui vient. Dans ce cas, jouez la scène qui suit. Sinon, passez à l’arrivée au bastion.
         </p>
 
         <BookHeading>Un marché dans la chapelle</BookHeading>
@@ -319,6 +331,12 @@ export default function Page() {
               suite: 'Il tient parole, et ce qu’il dit sur les deux routes est vrai. Les chariots du groupe passeront ailleurs. Effacez une case.'
             },
             {
+              quoi: 'Lui donner une fausse adresse',
+              test: 'Discours DD 15',
+              suite: 'Il les croit et il leur donne les deux routes. Effacez une case. Il cherchera longtemps au mauvais endroit.',
+              rate: 'il écoute jusqu’au bout, très poliment. « C’est joliment raconté. » Il se lève et il s’en va sans rien dire des routes.'
+            },
+            {
               quoi: 'Refuser',
               suite: 'Il les salue et il s’en va les mains vides.'
             },
@@ -330,9 +348,17 @@ export default function Page() {
             }
           ]}
         />
+        <Autrement titre="Si les joueurs bloquent la porte">
+          <p>
+            C’est la seule sortie, donc Vaelor est coincé et il se bat jusqu’au bout. Le groupe peut le tuer, ou l’assommer et le remettre aux gardes de la ville. Il ne dira rien, mais il a sa sacoche sur lui. Le Thalmor enverra un autre espion, qui reprendra son nom et son travail. Tout ce que le premier savait, le deuxième le sait aussi.
+          </p>
+        </Autrement>
         <RuleBox title="Vaelor ne dit pas tout à l’armée" label="Pour vous seul">
           <p>
-            Même s’il apprend où est le bastion, Vaelor ne le dit pas aux généraux du Thalmor. Il leur indique seulement la bonne région. L’armée ne saura où aller que le jour où l’horloge sera pleine.
+            Écrivez dans vos notes si Vaelor sait où est le bastion. Il le sait si personne n’a remarqué ses trois espions, ou si le groupe le lui a dit. Dans tous les autres cas, il cherche encore.
+          </p>
+          <p>
+            Même s’il l’apprend, il ne le dit pas aux généraux du Thalmor. Il leur indique seulement la bonne région. L’armée ne saura où aller que le jour où l’horloge sera pleine.
           </p>
           <p>
             Il obéit à son maître, l’archimage Vaelion, qui a une idée derrière la tête. Le groupe possède un petit cristal, et ce cristal est la clé de la machine de Masser. Il l’a fait chercher partout, sans réussir à le reprendre. Alors il préfère que le groupe le lui apporte là-haut, et il faut donc que leur navire parte. Il voudrait seulement qu’il parte trop vite, mal réparé, et qu’il ne puisse pas revenir.
@@ -343,7 +369,7 @@ export default function Page() {
       <Adversaires
         titre="Si l’on se bat contre Vaelor et ses hommes"
         liste={[
-          { nom: 'Espion Vaelor', nombre: 'à la chapelle', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques par tour. S’enfuit dès qu’il est touché.' },
+          { nom: 'Espion Vaelor', nombre: 'à la chapelle', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques par tour. S’enfuit dès qu’il est touché, sauf si la porte est bloquée.' },
           { nom: 'Les trois espions de la route', nombre: '3', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Le colporteur, la nonne et le garçon d’écurie. Ils fuient à la moitié de leur Santé.' },
           { nom: 'Soldat du Thalmor', nombre: '2', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Ils attendent Vaelor dans la rue. Si la surprise a réussi, ils arrivent au troisième tour, et seulement si le combat fait du bruit.' }
         ]}
@@ -419,7 +445,7 @@ export default function Page() {
         </p>
         <Plan id="act-iii/the-rumor-of-walk-brass" cle="salle" />
         <p>
-          Le guetteur et la soldate ont encore peur. Pour qu’ils racontent tout, il faut les mettre en confiance. Faites faire ce jet une fois pour chacun.
+          Le guetteur et la soldate ont encore peur. Pour qu’ils racontent tout, il faut les mettre en confiance. Faites faire ce jet une fois pour chacun, avant de lire ce qu’ils racontent.
         </p>
         <Choix
           titre="Avec le guetteur et avec la soldate"
@@ -428,7 +454,7 @@ export default function Page() {
               quoi: 'Les aider à raconter leur histoire',
               test: 'Discours ou Guérison DD 12',
               suite: 'Le témoin raconte tout, y compris ce que faisait la lune.',
-              rate: 'le témoin commence son histoire, puis il fond en larmes avant d’avoir parlé de la lune.'
+              rate: 'le témoin commence son histoire, puis il fond en larmes. Arrêtez de lire juste avant le passage où il parle de la lune. Il n’en dira pas plus aujourd’hui, mais les autres témoins suffisent pour trouver.'
             }
           ]}
         />
@@ -545,13 +571,16 @@ export default function Page() {
         <p>
           Pour ça, on compare ses calculs avec la route de la lune. Elle est gravée sur une tablette dwemer que le groupe a trouvée à l’Airain creux, au scénario 6. Une copie de la tablette marche aussi. Si le groupe n’a ni la tablette ni une copie, ou si un coin de la tablette est cassé, c’est plus difficile et le DD monte à 16.
         </p>
+        <p>
+          Si un personnage veut l’aider, lancez le dé à sa place et ne montrez pas le résultat. Sinon, le joueur saurait tout de suite s’il s’est trompé.
+        </p>
         <Choix
           options={[
             {
               quoi: 'Passer la nuit à vérifier avec lui',
               test: 'Savoir DD 14',
               suite: 'On sait exactement où se poser. Au scénario 12, le pilote aura +2 à son premier jet. Si le conseiller Daro est un allié du groupe, il a envoyé de vieilles cartes, et elles donnent +2 à ce jet de Savoir.',
-              rate: 'il reste une petite erreur. Ne le dites pas aux joueurs, notez-le pour vous. Le navire se posera loin de la machine. Au scénario 13, où l’on compte l’air qui reste, le groupe commencera avec 5 d’air au lieu de 6.'
+              rate: 'il reste une petite erreur, même si le jet est raté d’un seul point. Dites que tout a l’air juste et notez-le pour vous. Le navire se posera loin de la machine. Au scénario 13, où l’on compte l’air qui reste, le groupe commencera avec 5 d’air au lieu de 6.'
             },
             {
               quoi: 'Faire confiance à Irius',
@@ -608,7 +637,7 @@ export default function Page() {
             {
               quoi: 'Envoyer la flotte de Serena attaquer Alinor',
               prix: 'Des centaines de marins',
-              suite: 'Avant que les joueurs décident, dites-leur que ces marins ne reviendront pas. En échange, l’armée ennemie rentrera défendre sa capitale, et personne ne tirera sur le navire au départ. Il faut du temps pour préparer la flotte, alors cochez des cases jusqu’à ce qu’il y en ait deux. S’il y en avait déjà deux, des artisans du bastion partent avec la flotte. Il manquera des bras, et le navire aura une avarie au scénario 11.'
+              suite: 'Serena est d’accord, puisque l’idée vient d’elle. Si elle n’est pas là, Caeso lui envoie un cavalier. Avant que les joueurs décident, dites-leur que ces marins ne reviendront pas. En échange, l’armée ennemie rentrera défendre sa capitale, et personne ne tirera sur le navire au départ. Il faut du temps pour préparer la flotte, alors cochez des cases jusqu’à ce qu’il y en ait deux. S’il y en avait déjà deux, des artisans du bastion partent avec la flotte. Il manquera des bras, et le navire aura une avarie au scénario 11.'
             }
           ]}
         />
@@ -695,6 +724,9 @@ export default function Page() {
         <p>
           Irius a trouvé l’enveloppe dans son bureau, posée sur ses calculs. Il avait pourtant fermé la porte à clé, et la serrure n’est pas abîmée. Quelqu’un du bastion a donc un double de la clé.
         </p>
+        <p>
+          Les joueurs vont vouloir chercher qui. Caeso gardait les doubles dans un tiroir, et une trentaine d’ouvriers sont arrivés cette semaine. Ce soir, on ne trouvera pas. L’enquête aura lieu au scénario 11.
+        </p>
         <Choix
           options={[
             {
@@ -704,7 +736,7 @@ export default function Page() {
             },
             {
               quoi: 'Ne rien changer',
-              suite: 'Les hommes de Vaelor restent dans les collines et notent chaque départ. Au scénario 11, le groupe devra aller au Marais noir, et deux soldats de plus l’attendront là-bas.'
+              suite: 'Les hommes de Vaelor restent dans les collines et notent chaque départ. Au scénario 11, le groupe devra aller au Marais noir, et deux soldats le suivront jusque là-bas.'
             }
           ]}
         />
@@ -724,6 +756,9 @@ export default function Page() {
           </p>
           <p>
             Certains joueurs vont peut-être sursauter. Au scénario 8, ils ont pu interroger Tullus, un greffier du palais qui vendait des noms à un inconnu. Tullus racontait que cet inconnu lui rendait ses feuilles avec les fautes corrigées. L’inconnu, c’était Lucan. Si un joueur fait le lien, laissez-le se méfier.
+          </p>
+          <p>
+            Ils voudront peut-être l’accuser dès ce soir. Ses papiers sont en règle, et il écrit devant eux d’une belle écriture droite. Caeso a besoin de lui et refuse de l’enfermer sans preuve. Ils le surveilleront au scénario 11.
           </p>
           <p>
             Si la lettre était dans le bureau d’Irius, c’est Lucan qui l’a posée. Il lit aussi le courrier de Caeso. Il ne sait pas, en revanche, ce qu’Irius raconte aux personnages de vive voix. Ça comptera au scénario 11, quand Irius leur parlera du Marais noir.
@@ -800,7 +835,7 @@ export default function Page() {
           lignes={[
             { fait: 'Le groupe a raconté la nuit du fleuve.', change: 'Livia est morte dans le fleuve. Sa lettre permet d’égarer l’armée, et l’horloge a neuf cases.', quand: 'Scénario 11' },
             { fait: 'Le groupe a raconté la nuit des cartes.', change: 'Livia est vivante, au bastion. Une fois par scénario, on peut relancer un jet de Sang-froid raté face à une distorsion.', quand: 'Scénarios 11 à 15' },
-            { fait: 'Vaelor connaît le bastion et le chantier n’a pas bougé.', change: 'Deux soldats de plus attendent le groupe au Marais noir.', quand: 'Scénario 11' },
+            { fait: 'Vaelor connaît le bastion et le chantier n’a pas bougé.', change: 'Deux soldats suivent le groupe jusqu’au Marais noir.', quand: 'Scénario 11' },
             { fait: 'Le groupe a la sacoche de Vaelor.', change: 'Il a un billet du traître et il connaît son écriture penchée. +2 au premier jet pour repérer un sabotage.', quand: 'Scénario 11' },
             { fait: 'Il aurait fallu cocher une troisième case.', change: 'Les ouvriers sont épuisés. -2 au premier jet pour repérer un sabotage.', quand: 'Scénario 11' },
             { fait: 'Les calculs d’Irius ont été vérifiés et ils sont bons.', change: 'Le pilote a +2 à son premier jet.', quand: 'Scénario 12' },

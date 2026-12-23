@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes"
   },
-  "summary": "Ronvek est le chef d’une petite bande de pillards. Il a passé dix ans dans la Légion, l’armée de l’Empire, puis il est parti parce qu’on ne le payait plus. Au scénario 5, il pille chaque nuit le hameau de Val-aux-Gerbes avec quatre hommes. Quelqu’un le paie pour y retrouver un coffret de vieilles pièces de machines. Il avait interdit de tuer, mais un de ses hommes, Skerr, a étranglé un couple de paysans, les Orsel, dans leur lit. Ronvek en a honte. Il n’a pourtant pas puni Skerr, parce qu’il a peur de lui.",
+  "summary": "Ronvek est le chef d’une petite bande de pillards. Il a passé dix ans dans la Légion, l’armée de l’Empire, et il en est parti le jour où on a cessé de le payer. Au scénario 5, il vient chaque nuit avec quatre hommes piller un hameau, Val-aux-Gerbes, parce qu’on le paie pour y trouver un coffret de vieilles pièces de machines.\n\nIl avait interdit à ses hommes de tuer. Mais l’un d’eux, Skerr, a étranglé un couple de paysans dans leur lit, les Orsel. Ronvek a honte, et il n’a pourtant rien dit à Skerr, parce qu’il a peur de lui.",
   "appearance": "C’est un Nordique large d’épaules, proche de la cinquantaine, avec une barbe blonde qui grisonne. La nuit, il se met de la cendre sur la figure pour qu’on le prenne pour un draugr, un mort-vivant des vieux tombeaux. Quand il l’enlève, on voit surtout un homme fatigué.",
   "voix": "Il donne des ordres courts, à voix basse, et il se répète quand il est inquiet. « On prend le coffret et on s’en va. J’ai dit on s’en va. » Si on discute avec lui, il parle franchement et il ne se cherche pas d’excuses.",
   "personality": [
@@ -45,7 +45,7 @@
     {
       "slug": "farmer-hadrin-sel",
       "relation": "il cherche son coffret",
-      "note": "C’est Odran, un fermier du hameau, qui a le coffret. Ronvek a cru qu’il était chez ses voisins, les Orsel, et c’est pour ça qu’ils sont morts."
+      "note": "C’est Odran, un fermier du hameau, qui a le coffret. Ronvek ne savait pas dans quelle maison il était, et il a commencé par les voisins, les Orsel. C’est pour ça qu’ils sont morts."
     },
     {
       "slug": "elder-mira-tilsen",

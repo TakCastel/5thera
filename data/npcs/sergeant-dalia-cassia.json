@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Fort Brisegrès, devant la salle des casiers"
   },
-  "summary": "Dalia est sergente à Fort Brisegrès, la prison où sont enfermés les personnages au début de la campagne. Elle commande la garde de nuit. Elle s’est engagée à seize ans pour envoyer sa paie à ses parents, et on ne la paie plus depuis quatre mois. Au scénario 1, des soldats hauts-elfes attaquent le fort, et elle comprend avant les autres que tout est perdu. Il lui reste deux jeunes soldats blessés, et elle ne peut pas les porter toute seule. Le groupe la retrouve plus tard, au port d’Anvil, puis à la porte de son propre bastion.",
+  "summary": "Dalia commande la garde de nuit à Fort Brisegrès, la prison où sont enfermés les personnages au début de la campagne. Elle s’est engagée à seize ans pour envoyer sa paie à ses parents, et on ne la paie plus depuis quatre mois. Au scénario 1, quand les soldats hauts-elfes attaquent, elle comprend avant les autres que le fort est perdu. Elle veut au moins sauver deux jeunes soldats blessés, et elle ne peut pas les porter toute seule.\n\nLe groupe la retrouve plus tard au port d’Anvil, où elle défend la ville. Ensuite, elle viendra garder la porte du bastion, la forteresse des personnages, pendant qu’ils seront sur la lune.",
   "appearance": "C’est une Impériale d’une trentaine d’années, pas très grande, avec de larges épaules. On a réparé son armure si souvent que les plaques ne sont plus de la même couleur. Elle a de la suie plein le visage. Elle n’a pas dormi depuis deux jours et elle tient debout par habitude.",
   "voix": "Elle a la voix cassée d’avoir trop crié, et elle parle comme une soldate. « Toi, prends-le sous les bras. Doucement, il a la jambe foutue. » « Merci. Allez, ne traînez pas ici. »",
   "personality": [
@@ -30,6 +30,7 @@
   "useInPlay": [
     "Au scénario 1, elle menace le groupe avec son épée, mais elle ne se battra pas. Elle a besoin d’aide pour porter ses blessés. Si les personnages l’aident, elle les laisse reprendre leurs affaires et elle les inscrit sur la liste des morts. Plus personne ne cherchera leurs vrais noms.",
     "Au scénario 9, elle s’assoit à la table du groupe sans demander. S’ils l’avaient aidée, ses deux soldats sont vivants. Sinon, l’un des deux est mort en route, et elle le raconte.",
+    "Le dernier soir du scénario 11, elle vient garder la porte du bastion. Elle demande à un personnage le nom de quelqu’un à qui écrire, s’il ne revenait pas. C’est elle qui accueille le groupe à son retour, au scénario 15.",
     "Si elle meurt au fort, un pêcheur devenu soldat, le caporal Tarn, prend son rôle dans les scénarios suivants."
   ],
   "hooks": [

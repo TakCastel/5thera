@@ -81,7 +81,10 @@ export default function Page() {
           Le groupe a normalement un papier pour se faire ouvrir l’entrepôt. C’est l’allié qu’il a choisi au scénario 8 qui le lui a donné, et le papier change selon la personne. La légate Serena, qui commande la Légion, a signé un sauf-conduit. Le conseiller Daro a fait un ordre scellé, et la mage Calara une réquisition. Vedran, l’envoyé de Morrowind, a écrit une plainte officielle. L’espionne Silene a fabriqué un très beau faux. Demandez aux joueurs lequel ils tendent à Olvar.
         </p>
         <p>
-          Olvar lit le papier et le met dans sa poche. La caisse est arrivée ici avec de faux papiers, alors il a la consigne de ne l’ouvrir pour personne sans un ordre de la légate Serena. Elle fait le tour des forts de l’ouest, et son secrétaire, Caeso, est parti la chercher pour qu’elle signe. Il ne devrait plus tarder. Il faut donc attendre.
+          Olvar lit le papier et le met dans sa poche. La caisse est arrivée ici avec de faux papiers, alors il a la consigne de ne l’ouvrir pour personne sans un ordre de la légate Serena. Elle fait le tour des forts de l’ouest, et son secrétaire, Caeso, est parti la chercher pour qu’elle signe. Il ne devrait plus tarder.
+        </p>
+        <p>
+          Les joueurs vont essayer de le convaincre d’ouvrir tout de suite. Ne demandez pas de jet. Si Olvar désobéit, on l’enferme, et le port n’a plus de capitaine. Il n’y a que deux solutions, attendre ou voler la caisse.
         </p>
         <Autrement titre="Si le groupe a refusé tous les alliés au scénario 8">
           <p>
@@ -119,10 +122,18 @@ export default function Page() {
         />
         <Autrement titre="Si Cassian n’est pas un ami du groupe">
           <p>
-            Au scénario 7, le groupe a peut-être battu Cassian et lui a pris ses armes et ses mules, ou bien il a tué un de ses compagnons qui se rendait. Dans ce cas, Cassian est retourné travailler pour le Thalmor, parce que personne d’autre n’engage une troupe sans armes. On lui a promis que s’il échouait encore, il serait pendu avec Tomas et Linneve. C’est lui qui commandera les voleurs demain. Ne le montrez pas ce soir.
+            Au scénario 7, le groupe a peut-être battu Cassian et lui a pris ses armes et ses mules, ou bien il a tué un de ses compagnons qui se rendait. Dans ce cas, Cassian est retourné travailler pour le Thalmor, parce que personne d’autre n’engage une troupe sans armes. On lui a promis que s’il échouait encore, il serait pendu avec Tomas et Linneve. C’est lui qui commandera les voleurs demain. Ses deux compagnons se cachent en ville et l’attendent. Ne montrez personne ce soir.
           </p>
           <p>
             Si Cassian est mort, ou si le groupe ne l’a jamais rencontré, il n’est pas à Anvil.
+          </p>
+        </Autrement>
+        <Autrement titre="Si Tomas ou Linneve est mort au scénario 7">
+          <p>
+            Cassian parle seulement de celui qui reste, et il ne demande qu’un lit. Dans tout le chapitre, oubliez le nom de l’autre. Le reste se joue pareil.
+          </p>
+          <p>
+            Si les deux sont morts, Cassian n’a plus personne à protéger et il ne vient pas à Anvil. C’est Syllandil, un inquisiteur du Thalmor présenté plus bas, qui commandera les voleurs.
           </p>
         </Autrement>
         <Autrement titre="Si Dalia est morte pendant l’acte I">
@@ -156,7 +167,10 @@ export default function Page() {
           Il a oublié deux choses. D’abord, une charrette de sel est coincée dans la porte du port, et un des deux battants ne ferme plus. Ensuite, presque personne ne surveille la digue, alors que de là-bas on peut tirer sur tout le quai.
         </p>
         <p>
-          Montrez le plan aux joueurs et laissez-les chercher. S’ils trouvent une bonne idée pour la porte ou pour la digue, Olvar y met des hommes cette nuit, et l’escouade gagne 1 point de Moral.
+          Montrez le plan aux joueurs et laissez-les chercher. S’ils trouvent une bonne idée pour la porte ou pour la digue, Olvar y met des hommes cette nuit, et l’escouade gagne 1 point de Moral. Elle n’en gagne qu’un seul, même s’ils trouvent les deux.
+        </p>
+        <p>
+          Ils voudront peut-être mettre les familles à l’abri dès ce soir. Olvar envoie quelqu’un frapper aux portes. Les gens répondent qu’on voit des voiles au large toutes les semaines, et ils retournent se coucher.
         </p>
 
         <BookHeading>Voler la pierre pendant la nuit</BookHeading>
@@ -171,7 +185,7 @@ export default function Page() {
             {
               quoi: 'Voler la pierre cette nuit',
               test: 'Crochetage DD 14',
-              suite: 'Le groupe a la pierre et la cache où il veut. Demain, les voleurs du Thalmor trouveront l’entrepôt vide, et leur chef viendra négocier. Quand la halle prendra feu, vous jouerez « Syllandil propose un échange ».',
+              suite: 'Le groupe a la pierre et la cache où il veut. Olvar ne s’en apercevra pas avant la bataille. Demain, les voleurs du Thalmor trouveront l’entrepôt vide, et leur chef viendra négocier. Quand la halle prendra feu, vous jouerez « Syllandil propose un échange ».',
               rate: 'un garde donne l’alerte. Les personnages s’enfuient sans être reconnus, mais la caisse reste là et Olvar double la garde.'
             },
             {
@@ -206,7 +220,7 @@ export default function Page() {
           C’est la première fois que les joueurs entendent leur grand ennemi, alors aidez-les à le reconnaître. Son nom était au bas de l’ordre qu’ils ont pu trouver au scénario 1, dans la prison. Et sa dernière phrase, sur le ciel et les empires, terminait la lettre que Cassian avait reçue du Thalmor au scénario 7.
         </p>
         <p>
-          Vaelion est à bord d’un des navires. Il s’est épuisé en parlant à toute une ville, et il ne se montrera pas de la journée.
+          Vaelion est à bord d’un des navires. Si les joueurs veulent aller le chercher, il y a vingt-cinq navires au large et personne ne sait lequel est le sien. Il s’est épuisé en parlant à toute une ville, et il ne se montrera pas de la journée.
         </p>
         <p>
           Sur le quai, plus personne ne court. Cent miliciens viennent d’entendre qu’ils auront la vie sauve s’ils rentrent chez eux, et ils y pensent très fort.
@@ -254,7 +268,7 @@ export default function Page() {
           « Ils ont mis des balistes sur ma digue. Trois. »
         </p>
         <p>
-          Une baliste est une énorme arbalète posée sur un socle, qui lance des traits gros comme des troncs. Des soldats ennemis ont débarqué sur la digue pendant que tout le monde regardait la plage. Si Olvar y avait envoyé des hommes pendant la nuit, ils n’étaient que dix et ils rentrent à la nage. Leurs balistes visent la porte du port.
+          Une baliste est une énorme arbalète posée sur un socle, qui lance des traits gros comme des troncs. Des soldats ennemis ont débarqué sur la digue pendant que tout le monde regardait la plage. Si Olvar y avait envoyé des hommes pendant la nuit, ils n’étaient que dix et ils rentrent à la nage. Leurs balistes visent la porte du port. Si personne ne va les détruire, l’escouade peut tenir quand même. Mais chaque baliste en moins lui redonne du courage.
         </p>
         <p>
           « Je ne suis pas votre capitaine et je ne peux rien vous ordonner, dit Olvar. Mais il me faut du monde ici, et il m’en faudrait là-bas. Vous voulez faire quoi ? »
@@ -358,7 +372,7 @@ export default function Page() {
           ]}
         />
         <p>
-          Avant la troisième vague, montrez ce qui se passe dans le quartier. Un trait de baliste arrache la façade d’une maison, qui s’écroule en travers de la rue du sud. C’était par là que les dernières familles rejoignaient les remparts. Elles ne peuvent plus passer et font demi-tour vers le quai.
+          Avant la troisième vague, montrez ce qui se passe dans le quartier. Un énorme trait tiré depuis un navire arrache la façade d’une maison, qui s’écroule en travers de la rue du sud. C’était par là que les dernières familles rejoignaient les remparts. Elles font demi-tour vers le quai, mais la grande rue est pleine de monde et on n’y avance presque plus.
         </p>
 
         <BookHeading>Troisième vague par les toits</BookHeading>
@@ -386,18 +400,23 @@ export default function Page() {
           ]}
         />
         <p>
-          Pendant cette vague, dites aux joueurs qu’Odalie passe derrière eux en tenant Nilo par la manche. La rue du sud est bouchée, alors elle va se réfugier dans la halle aux filets avec ses voisins. Ils sont quarante en tout.
+          Pendant cette vague, dites aux joueurs qu’Odalie passe derrière eux en tenant Nilo par la manche. Elle marche mal et elle a peur d’être bousculée dans la grande rue, alors elle va attendre dans la halle aux filets avec ses voisins. Ils sont quarante en tout.
         </p>
+        <Autrement titre="Si un joueur veut les emmener ailleurs">
+          <p>
+            Son personnage peut quitter la porte et les conduire jusqu’aux remparts, en portant Nilo sur ses épaules. Il ne fait pas de jet, mais il n’est pas là pour cette vague. Odalie et Nilo sont sauvés, et plus rien ne peut leur arriver aujourd’hui. Leurs voisins, eux, sont entrés dans la halle.
+          </p>
+        </Autrement>
         <p>
           Puis l’ennemi recule et l’escouade peut souffler. Passez à « L’incendie de la halle aux filets ».
         </p>
 
         <BookHeading>Attaquer les balistes sur la digue</BookHeading>
         <p>
-          Jouez cette scène si des personnages veulent détruire les balistes. La digue est glissante et large de quelques pas seulement. Les trois balistes sont alignées dessus, à trente pas l’une de l’autre. Il y a deux ou trois soldats autour de chacune. Ils sont occupés à tirer et ne regardent que la porte du port.
+          Jouez cette scène si des personnages veulent détruire les balistes. La digue est glissante et large de quelques pas seulement. Les trois balistes sont alignées dessus, à trente pas l’une de l’autre. Il y a deux soldats autour de chacune. Ils sont occupés à tirer et ne regardent que la porte du port.
         </p>
         <p>
-          Il y a deux chemins pour y aller. On peut traverser le bassin couché au fond d’une barque, sous une bâche. On peut aussi y aller à pied par l’autre côté, celui du large. La marée est basse, et elle a découvert un banc d’algues qui longe la digue.
+          Il y a deux chemins pour y aller. On peut traverser le bassin couché au fond d’une barque, sous une bâche. On peut aussi y aller à pied par l’autre côté, celui du large. La marée est basse, et elle a découvert un banc d’algues qui longe la digue. Ce chemin part de la plage, donc il faut sortir par la porte du port avant que la première vague arrive.
         </p>
         <Plan id="act-iii/storm-over-cyrodiil" cle="digue" />
         <Choix
@@ -406,13 +425,17 @@ export default function Page() {
               quoi: 'S’approcher sans bruit',
               test: 'Furtivité DD 13, test de groupe',
               suite: 'Aucun soldat ne se retourne. Le groupe a +2 à son premier jet contre une baliste.',
-              rate: 'un guetteur vient voir. Il faut le faire taire tout de suite, sinon il donne l’alerte.'
+              rate: 'un soldat vient voir. Un personnage a droit à un seul jet DD 14 pour le faire taire, avec la compétence qu’il veut. S’il le rate, l’alerte est donnée.'
             },
             {
               quoi: 'Saboter une baliste',
               test: 'Crochetage ou Athlétisme DD 14',
               suite: 'On retire une goupille, ou on tranche le gros câble. La baliste ne tire plus et l’escouade gagne 1 point de Moral. Il faut un jet par baliste.',
               rate: 'la baliste tire toujours. Au deuxième jet raté, même de peu, l’alerte est donnée.'
+            },
+            {
+              quoi: 'Attaquer les soldats d’une baliste',
+              suite: 'Jouez le combat contre les deux soldats. S’il en reste un debout à la fin du deuxième tour, il donne l’alerte. Une fois la place libre, on casse la baliste sans jet et l’escouade gagne 1 point de Moral.'
             },
             {
               quoi: 'Mettre le feu à la réserve d’huile',
@@ -423,7 +446,10 @@ export default function Page() {
           ]}
         />
         <p>
-          Quand l’alerte est donnée, trois soldats et un mage de bataille arrivent en courant depuis la plage. Le groupe peut se battre contre eux pour finir le travail. Il peut aussi plonger dans le bassin et rentrer à la nage, sans jet.
+          Un joueur voudra sûrement retourner une baliste contre la plage. Laissez-le faire, c’est très amusant. Pour le Moral, ça compte comme une baliste détruite.
+        </p>
+        <p>
+          Quand l’alerte est donnée, trois soldats et un mage de bataille arrivent en courant depuis la plage. Leurs chiffres sont dans le tableau des adversaires, après le dernier assaut. Le groupe peut se battre contre eux pour finir le travail. Il peut aussi plonger dans le bassin et rentrer à la nage, sans jet.
         </p>
         <Autrement titre="Si tout le groupe est sur la digue">
           <p>
@@ -462,7 +488,7 @@ export default function Page() {
         </ALire>
         <Plan id="act-iii/storm-over-cyrodiil" cle="quai" />
         <p>
-          Au sud, il y a donc quarante personnes enfermées dans la halle. Un voisin crie qu’Odalie et Nilo sont dedans. Au nord, la pierre s’en va. Entre les deux, il y a deux cents pas, et personne ne peut être aux deux endroits.
+          Au sud, il y a donc quarante personnes enfermées dans la halle. Un voisin crie qu’Odalie et Nilo sont dedans, sauf si un personnage les a déjà mis à l’abri. Au nord, la pierre s’en va. Entre les deux, il y a deux cents pas, et personne ne peut être aux deux endroits.
         </p>
         <p>
           Laissez les joueurs se disputer une minute, puis demandez à chacun où il court. Si l’ennemi a pris la porte du port, ses soldats laissent quand même les gens approcher du feu.
@@ -484,7 +510,7 @@ export default function Page() {
             },
             {
               quoi: 'Courir à l’entrepôt',
-              suite: 'Le groupe arrive avant que la caisse soit à bord. Jouez « Se battre pour la pierre ». Pendant ce temps, les derniers hommes d’Olvar essaient d’ouvrir la halle, mais ils ne sauvent que vingt personnes sur quarante. Nilo est vivant. Odalie est morte.'
+              suite: 'Le groupe arrive avant que la caisse soit à bord. Jouez « Se battre pour la pierre ». Pendant ce temps, les derniers hommes d’Olvar essaient d’ouvrir la halle, mais ils ne sauvent que vingt personnes sur quarante. Si Odalie et Nilo étaient dedans, Nilo est vivant et Odalie est morte.'
             },
             {
               quoi: 'Se séparer',
@@ -498,7 +524,10 @@ export default function Page() {
           La halle n’a qu’une seule porte, et à l’intérieur une poutre du toit est tombée en travers. Les gens poussent et n’arrivent pas à l’ouvrir. Quand les personnages s’approchent, ils voient des doigts passer par la fente, puis de la fumée.
         </p>
         <p>
-          Il faut dégager la porte. Si un autre personnage est libre, il peut encore courir vers le nord et empêcher la chaloupe de partir.
+          Le groupe a un seul jet pour les sortir de là, et les autres personnages peuvent Aider celui qui le fait. Les joueurs préféreront peut-être ouvrir un trou dans le mur de planches, à la hache ou par magie. C’est le même jet, avec la compétence qui convient.
+        </p>
+        <p>
+          Si un personnage est libre, il peut encore courir vers le nord et empêcher la chaloupe de partir.
         </p>
         <Choix
           options={[
@@ -533,16 +562,16 @@ export default function Page() {
         </p>
         <Autrement titre="Si Cassian commande les voleurs">
           <p>
-            On peut lui parler, parce qu’il n’a aucune envie d’être là. Il obéit seulement pour sauver ses compagnons, Tomas et Linneve. Si le groupe promet de les abriter et réussit un jet de Discours DD 14, Cassian baisse son épée, puis il se retourne contre les quatre soldats. Si le jet est raté, ou si le groupe ne promet rien, il s’excuse et il attaque.
+            On peut lui parler, parce qu’il n’a aucune envie d’être là. Il obéit seulement pour sauver ses compagnons, Tomas et Linneve. Si le groupe promet de les abriter et réussit un jet de Discours DD 14, Cassian baisse son épée, puis il se bat aux côtés du groupe contre les quatre soldats. Demain, ses compagnons partiront pour le bastion. Si le jet est raté, ou si le groupe ne promet rien, il s’excuse et il attaque.
           </p>
         </Autrement>
         <Autrement titre="Si les voleurs gagnent ou si personne ne bouge">
           <p>
-            La chaloupe part avec la pierre. L’orage la retourne dans la passe et des pêcheurs retrouvent la caisse le soir, avec la pierre fêlée. Si personne n’est allé aider à la halle, vingt personnes y meurent, dont Odalie.
+            La chaloupe part avec la pierre. L’orage la retourne dans la passe et des pêcheurs retrouvent la caisse le soir, avec la pierre fêlée. Si personne n’est allé aider à la halle, vingt personnes y meurent, dont Odalie si elle était dedans.
           </p>
         </Autrement>
         <p>
-          Si le groupe a choisi la pierre, ne lui faites pas la leçon. Montrez simplement Nilo sur le quai. Il demande à tous les passants où est sa grand-mère. Il finit par le demander au personnage qui lui racontait l’évasion hier soir.
+          Si Odalie est morte parce que le groupe a choisi la pierre, ne faites pas la leçon aux joueurs. Montrez simplement Nilo sur le quai. Il demande à tous les passants où est sa grand-mère. Il finit par le demander au personnage qui lui racontait l’évasion hier soir.
         </p>
 
         <BookHeading>Syllandil propose un échange</BookHeading>
@@ -560,11 +589,15 @@ export default function Page() {
             },
             {
               quoi: 'Se battre devant la halle',
-              suite: 'Il faut battre les cinq, puis dégager la porte avec un jet d’Athlétisme ou d’Altération DD 15, comme dans « Sauver les gens de la halle ». La pierre reste intacte. La porte du port est juste à côté, donc le groupe peut encore y retourner pour le dernier assaut.'
+              suite: 'Les voleurs abandonnent dans les mêmes conditions que dans « Se battre pour la pierre ». Ensuite, il faut dégager la porte avec un jet d’Athlétisme ou d’Altération DD 15, comme dans « Sauver les gens de la halle ». La pierre reste intacte. La porte du port est juste à côté, donc le groupe peut encore y retourner pour le dernier assaut.'
+            },
+            {
+              quoi: 'Lui donner une fausse caisse',
+              suite: 'Syllandil pose la main dessus et ne sent rien vibrer. « Une autre idée ? » Derrière lui, un morceau du toit tombe. Il faut donner la vraie pierre ou se battre.'
             },
             {
               quoi: 'S’en aller',
-              suite: 'Syllandil attend. Quand il comprend que personne ne viendra, il fait ouvrir la porte, mais il est trop tard pour la moitié des gens. Vingt personnes sortent. Odalie n’est pas parmi elles.'
+              suite: 'Syllandil attend. Quand il comprend que personne ne viendra, il fait ouvrir la porte, mais il est trop tard pour la moitié des gens. Vingt personnes sortent. Si Odalie était dedans, elle est morte.'
             }
           ]}
         />
@@ -631,7 +664,7 @@ export default function Page() {
           Laissez-les défaire leurs liens. À ce moment-là, l’orage jette le navire contre les rochers, au nord du port. Dans la panique, ils prennent la pierre et le fragment, et ils rentrent à pied sous la pluie.
         </p>
         <p>
-          La pierre est fêlée, et chaque personnage a perdu une partie de ses affaires. Il faut aussi savoir ce qui s’est passé à Anvil sans eux. Si le dernier assaut n’avait pas encore eu lieu, l’escouade l’a subi toute seule, et vous appliquez « Laisser l’escouade seule ». Si le groupe n’avait pas ouvert la halle, vingt habitants sont morts, dont Odalie.
+          La pierre est fêlée, et chaque personnage a perdu une partie de ses affaires. Il faut aussi savoir ce qui s’est passé à Anvil sans eux. Si le dernier assaut n’avait pas encore eu lieu, l’escouade l’a subi toute seule, et vous appliquez « Laisser l’escouade seule ». Si le groupe n’avait pas ouvert la halle, vingt habitants sont morts, dont Odalie si elle était dedans.
         </p>
       </BookSection>
 
@@ -732,10 +765,10 @@ export default function Page() {
             { fait: 'Le groupe a retrouvé le fragment, le petit cristal perdu au scénario 7.', change: 'Il a de nouveau la clé de la machine qui se trouve sur la lune.', quand: 'Scénario 14' },
             { fait: 'Les quarante habitants sont sortis de la halle.', change: 'Odalie et Nilo sont vivants, et tout le quartier parle de ce que le groupe a fait.', quand: 'Scénario 15' },
             { fait: 'Trente-six habitants sont sortis de la halle.', change: 'Odalie et Nilo sont vivants. Quatre de leurs voisins sont morts à l’intérieur.', quand: 'Scénario 15' },
-            { fait: 'Vingt habitants sont morts dans la halle.', change: 'Odalie est morte. Dalia s’occupe de Nilo, ou une voisine si Dalia est morte. Beaucoup de gens du port en veulent au groupe.', quand: 'Scénario 15' },
+            { fait: 'Vingt habitants sont morts dans la halle.', change: 'Odalie est morte, sauf si un personnage l’avait mise à l’abri avant l’incendie. Si elle est morte, Dalia s’occupe de Nilo, ou une voisine si Dalia est morte. Beaucoup de gens du port en veulent au groupe.', quand: 'Scénario 15' },
             { fait: 'La porte du port a tenu.', change: 'Anvil est libre et Olvar est vivant. Son ordre écrit donne +2 pour convaincre Hestor Valens, le gardien du dépôt.', quand: 'Scénario 11' },
             { fait: 'L’ennemi a pris la porte du port.', change: 'Olvar est mort et le groupe n’a pas d’ordre écrit.', quand: 'Scénario 11' },
-            { fait: 'Tomas et Linneve ont une place au bastion.', change: 'Ils y vivent, et Cassian reste un ami. Si le groupe lui devait un service depuis le scénario 7, c’est réglé.', quand: 'Scénarios 11 et 15' },
+            { fait: 'Tomas et Linneve ont une place au bastion.', change: 'Ils y vivent. Si l’un des deux est mort au scénario 7, l’autre y vit seul. Cassian reste un ami. Si le groupe lui devait un service depuis le scénario 7, c’est réglé.', quand: 'Scénarios 11 et 15' },
             { fait: 'Cassian a commandé les voleurs jusqu’au bout.', change: 'S’il a survécu, il s’enfuit avec ses compagnons. Le groupe ne le reverra pas.' },
             { fait: 'Serena a laissé partir la pierre.', change: 'Caeso vit au bastion. Il recrute les ouvriers et parle au nom de la légate.', quand: 'Scénarios 10 et 11' },
             { fait: 'Le groupe a lu le papier de l’officier.', change: 'Il sait que la guerre sert à cacher une machine, près d’Alinor.', quand: 'Scénario 10' }

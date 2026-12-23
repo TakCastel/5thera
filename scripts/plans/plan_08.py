@@ -126,27 +126,34 @@ a.nom(6.3, 8.4, 'Le groupe', 22)
 a.forme(cercle(3.4, 7.2, .3), '#d9c59a', 1.8); a.texte(3.7, 7.9, 'tabouret', 20, italique=True)
 a.texte(.65, 5.8, 'outils', 20, italique=True, angle=-90); a.texte(12.4, 5.8, 'outils', 20, italique=True, angle=-90)
 
-# ---------- Le bastion ----------
-b = Carte('Le bastion', 16, 17, graine=31)
-b.falaise([(.3, 1.5), (3, 1.3), (6.5, 1.55), (11, 1.35), (13, 1.5), (15.7, 1.4)], -1, .7)
-b.texte(8, .35, 'falaise', 24, italique=True)
-b.salle(rect(1.2, 2.2, 7.4, 3.2)); b.salle(rect(9.1, 2.2, 5.7, 3.2)); b.porte(8.85, 4.2, 'v', 1)
-b.nom(5.6, 3.8, 'Salle commune', 25); b.nom(12, 3.8, 'Bureaux', 25)
-b.escalier(1.35, 2.3, 1.5, 1.1, 'h'); b.texte(2.2, 4.6, 'cale', 24, italique=True)
-b.salle(rect(5.2, 5.9, 5.8, 8.6)); b.porte(7, 5.65, 'h', 1.2, 'double')
-b.forme(rect(6, 7.9, 4.2, 5), '#dcc79c', 2.8)
-for i in range(1, 8):
-    b.trait([(6 + .525 * i, 7.9), (6 + .525 * i, 12.9)], 1, '#b59d6c', amp=.01)
-b.nom(8.1, 6.9, 'Cour', 27); b.nom(8.1, 9.7, 'Panneaux\nde bois', 25); b.texte(8.1, 11.7, 'cale dessous', 23.5, italique=True)
-b.salle(rect(1.2, 5.9, 3.5, 4)); b.porte(4.95, 8.6, 'v', 1.3, 'double'); b.nom(2.95, 7, 'Forge', 25); b.feu(2, 8.6, .45)
-b.forme(rect(2.9, 8.5, .8, .45), ENCRE, 1)
-b.salle(rect(1.2, 10.4, 3.5, 4.1)); b.porte(4.95, 12.6, 'v', 1.5, 'double'); b.nom(2.95, 11.3, 'Écurie', 25)
-for y in (12.2, 13, 13.8):
-    b.trait([(1.2, y), (2.8, y)], 2.4, amp=.01)
-b.salle(rect(11.5, 5.9, 3.3, 8.6)); b.porte(11.25, 8.6, 'v', 1.1); b.nom(13.15, 7, 'Cuisine', 25); b.feu(14.2, 8.7, .45)
-b.table(12.4, 9.8, 1.5, .9)
-b.escalier(12.4, 12.5, 1.6, 1.6, 'v'); b.texte(13.15, 11.9, 'chambres', 23.5, italique=True)
-b.porte(8.1, 14.75, 'h', 2, 'double'); b.fleche(8.1, 16.7, 8.1, 15.4); b.nom(10.8, 15.8, 'Grande porte', 25)
+# ---------- Le bastion : mêmes murs, mêmes portes et mêmes escaliers que dans plan_10.py ----------
+b = Carte('Le bastion', 17, 19.3, graine=31)
+b.falaise([(0, 1.3), (3, 1.1), (6.5, 1.35), (11, 1.1), (14, 1.3), (17, 1.15)], 1, .8)
+b.texte(8.5, .45, 'falaise', 25, italique=True)
+b.salle(rect(1, 2, 10.6, 4.4)); b.porte(8.5, 6.65, 'h', 1.5, 'double')      # salle commune
+b.salle(rect(12.1, 2, 3.9, 2.1)); b.salle(rect(12.1, 4.3, 3.9, 2.1))        # les deux petites pièces
+b.porte(11.85, 3.05, 'v', .9); b.porte(11.85, 5.35, 'v', .9)
+b.texte(14.1, 3.05, 'petite pièce', 24, italique=True); b.texte(14.1, 5.35, 'petite pièce', 24, italique=True)
+b.escalier(1.2, 2.15, 1.7, 1.1); b.texte(2.4, 3.75, 'vers la\ncale', 24, italique=True)
+b.escalier(9.6, 2.15, 1.8, 1.1); b.texte(10.2, 3.75, 'vers\nl’étage', 24, italique=True)
+b.nom(6.3, 3, 'Salle commune', 28); b.table(4.6, 4.3, 3.4, .9)
+b.salle(rect(5, 6.9, 7, 9))                                      # cour
+b.nom(8.5, 7.8, 'Cour', 30)
+b.forme(rect(6.1, 8.6, 4.8, 5.6), '#dcc79c', 3)
+for i in range(1, 10):
+    b.trait([(6.1 + .48 * i, 8.6), (6.1 + .48 * i, 14.2)], 1, '#b59d6c', amp=.01)
+b.nom(8.5, 10.2, 'Panneaux\nde bois', 27); b.texte(8.5, 12.1, 'cale dessous', 24, italique=True)
+b.puits(11.3, 15.2, .45)
+b.salle(rect(1, 6.9, 3.5, 4.3)); b.porte(4.75, 9, 'v', 1.4, 'double'); b.nom(2.75, 7.8, 'Forge', 27); b.feu(1.7, 10.2, .5)
+b.forme(rect(2.6, 9.4, .9, .55), BOIS, 2)
+b.salle(rect(1, 11.7, 3.5, 4.2)); b.porte(4.75, 13.8, 'v', 1.6, 'double'); b.nom(2.75, 12.5, 'Écurie', 27)
+for y in (13.4, 14.2, 15):
+    b.trait([(1, y), (2.6, y)], 2.4, amp=.01)
+b.paille(3.4, 15.2)
+b.salle(rect(12.5, 6.9, 3.5, 9)); b.porte(12.25, 10, 'v', 1.3); b.nom(14.25, 7.8, 'Cuisine', 27); b.feu(15.3, 9.2, .5)
+b.table(13.3, 10, 1.8, .9)
+b.escalier(12.8, 14, 1.7, 1.2); b.texte(14.25, 12.7, 'chambres\nau-dessus', 24, italique=True)
+b.porte(8.5, 16.15, 'h', 2.0, 'double'); b.fleche(8.5, 18.4, 8.5, 17); b.nom(11.2, 17.4, 'Grande porte', 27)
 
 PLANS = [
     dict(cle='ville', carte=v, titre='La Cité impériale', phrase='On arrive par le pont, à l’ouest. Le palais est au milieu, et le Front de mer est en dehors des remparts.'),

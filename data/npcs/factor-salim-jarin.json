@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Sentinelle (quais et comptoirs)"
   },
-  "summary": "Salim est un marchand du port de Sentinelle. Il fait passer les marchandises des caravanes aux bateaux, comme son père avant lui. Il peut aider les personnages à lire la carte qu’ils ont sur eux, celle d’une vieille ruine appelée l’Airain creux. Si les joueurs ont choisi Sentinelle pour l’acte II, ils le rencontrent au scénario 4. S’ils ont choisi Haltevoie, c’est Celinne Fairmont qui joue son rôle. En regardant leurs papiers, Salim comprend qu’il a laissé passer des caisses du Thalmor sur son propre quai. Il a honte, et il aide le groupe de bon cœur.",
+  "summary": "Salim est un marchand du port de Sentinelle. Comme son père avant lui, il fait passer les marchandises des caravanes aux bateaux. Les personnages ont une carte qu’ils ne savent pas lire, celle d’une vieille ruine appelée l’Airain creux, et lui, il peut les aider. Ils le rencontrent au scénario 4 si les joueurs ont choisi d’aller à Sentinelle. S’ils ont choisi l’autre ville, Haltevoie, c’est Celinne Fairmont qui joue son rôle.\n\nEn regardant leurs papiers, Salim comprend qu’il a laissé passer sur son propre quai les caisses du Thalmor, le parti qui gouverne les Hauts-Elfes. Il a honte, il a très peur, et il aide le groupe de bon cœur.",
   "appearance": "C’est un Rougegarde corpulent d’une cinquantaine d’années, qui remplit la pièce dès qu’il entre. Il porte plusieurs bagues, et deux d’entre elles lui servent à cacheter ses lettres. Il voit mal de près. Pour lire un papier, il le tient à bout de bras et il plisse les yeux.",
   "voix": "Il parle fort, il embrasse les gens et il leur offre à boire avant de les écouter. « Asseyez-vous, asseyez-vous ! Vous avez mangé, au moins ? » Dès qu’on parle d’argent ou de danger, il baisse la voix et il devient très précis.",
   "personality": [
@@ -26,7 +26,7 @@
   ],
   "secrets": [
     "Il y a quelques mois, il a signé pour des caisses de chaudrons sans les ouvrir. En fait, elles contenaient de vieilles pièces de machines achetées par le Thalmor, le parti qui gouverne les Hauts-Elfes. À Sentinelle, on déteste le Thalmor depuis la guerre. Si ça se savait, on jugerait Salim comme un traître.",
-    "Il loue un entrepôt, les Trois Jarres, à une maison de commerce. Il a découvert qu’elle n’existait pas, mais il continue à toucher le loyer. C’est là que le Thalmor tient la réunion secrète que le groupe ira espionner au scénario 4.",
+    "Il loue un entrepôt, les Trois Jarres, à une maison de commerce. Il a compris qu’elle n’existait pas, mais il continue à toucher le loyer. C’est là que le Thalmor tient la réunion secrète que le groupe ira espionner au scénario 4.",
     "Il écrivait à Ammar al-Rihad, le comptable qui a volé des papiers secrets au Thalmor. Ils ne se sont jamais vus, mais Ammar lui avait envoyé la moitié d’un petit bâton en os. Les personnages ont l’autre moitié. Un jour, les lettres se sont arrêtées. Salim a peur qu’Ammar ait donné son nom, alors il fait dire partout qu’il est en voyage."
   ],
   "useInPlay": [
@@ -35,7 +35,8 @@
     "Si les personnages se font interroger et donnent son nom, des soldats viennent l’arrêter. La libraire Nahla sort alors les papiers du sel et elle le remplace jusqu’au scénario 8."
   ],
   "hooks": [
-    "À la fin du scénario 5, il offre au groupe des mules, des cordes et des vivres. Grâce à lui, le voyage jusqu’à l’Airain creux se fait sans aucun jet."
+    "À la fin du scénario 5, il offre au groupe des mules, des cordes et des vivres. Grâce à lui, le voyage jusqu’à l’Airain creux se fait sans aucun jet.",
+    "À la fin du scénario 7, il attend le groupe près d’un feu, sur le chemin du retour. Il l’aide à comprendre ce qu’il a trouvé et lui conseille d’aller à la capitale. Il écrit aussi aux mages pour annoncer sa visite. Il croit bien faire, mais on ouvre ses lettres au palais."
   ],
   "connections": [
     {
@@ -61,7 +62,8 @@
   ],
   "scenarios": [
     "act-ii/city-of-paper-and-quiet-knives",
-    "act-ii/quiet-work-and-sharp-teeth"
+    "act-ii/quiet-work-and-sharp-teeth",
+    "act-ii/courtesy-of-steel"
   ],
   "tags": [
     "Acte II",

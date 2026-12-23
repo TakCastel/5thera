@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Haltevoie (archives)"
   },
-  "summary": "Celinne travaille depuis trente ans aux archives de Haltevoie, une grande ville de la province de Hauteroche. Elle peut aider les personnages à lire la carte qu’ils ont sur eux, celle d’une vieille ruine appelée l’Airain creux. Le mois dernier, le Thalmor, le parti qui gouverne les Hauts-Elfes, est venu avec un ordre officiel réquisitionner ses livres. Elle a obéi et elle s’en veut. Depuis, elle recopie la nuit ce qu’on lui prend le jour. Si les joueurs ont choisi Haltevoie pour l’acte II, ils la rencontrent au scénario 4. S’ils ont choisi Sentinelle, c’est Salim Jarin qui joue son rôle.",
+  "summary": "Celinne travaille depuis trente ans aux archives de Haltevoie, une grande ville de la province de Hauteroche. Les personnages ont une carte qu’ils ne savent pas lire, celle d’une vieille ruine appelée l’Airain creux. Elle, elle sait. Ils la rencontrent au scénario 4 si les joueurs ont choisi d’aller à Haltevoie. S’ils ont choisi l’autre ville, Sentinelle, c’est Salim Jarin qui joue son rôle.\n\nLe mois dernier, le Thalmor, le parti qui gouverne les Hauts-Elfes, lui a ordonné de lui réserver neuf rayons de livres. Elle a obéi et elle s’en veut. Depuis, elle recopie la nuit ce qu’on lui prend le jour.",
   "appearance": "C’est une Bretonne d’une cinquantaine d’années, droite et maigre, avec un chignon blanc et des lunettes au bout d’un cordon. Les archives sont mal chauffées, alors elle garde son manteau à l’intérieur. Elle a l’air sévère, jusqu’au moment où elle sourit.",
   "voix": "Elle parle lentement, comme une institutrice, et elle corrige les gens quand ils emploient un mauvais mot. Quand elle a peur, elle le dit très calmement. « Un registre, pas un cahier. Pardonnez-moi, je sais que ce n’est pas le moment. »",
   "personality": [
@@ -34,6 +34,7 @@
     "Si les personnages se font interroger et donnent son nom, des soldats viennent l’arrêter. La libraire Nahla la remplace alors jusqu’au scénario 8."
   ],
   "hooks": [
+    "À la fin du scénario 7, elle attend le groupe près d’un feu, sur le chemin du retour. Elle l’aide à comprendre ce qu’il a trouvé et lui conseille d’aller à la capitale. Elle écrit aussi aux mages pour annoncer sa visite. Elle croit bien faire, mais on ouvre ses lettres au palais.",
     "Un homme de la cour lui a emprunté un livre rare et refuse de le rendre. Si vous cherchez une petite aventure en plus, elle peut demander au groupe de s’en occuper.",
     "À la fin du scénario 5, elle offre au groupe un vieux texte dwemer qu’elle a passé ses soirées à traduire. Les Dwemers sont le peuple qui a construit l’Airain creux. Ce texte donne +2 à un seul jet de Savoir dans la ruine."
   ],
@@ -61,7 +62,8 @@
   ],
   "scenarios": [
     "act-ii/city-of-paper-and-quiet-knives",
-    "act-ii/quiet-work-and-sharp-teeth"
+    "act-ii/quiet-work-and-sharp-teeth",
+    "act-ii/courtesy-of-steel"
   ],
   "tags": [
     "Acte II",

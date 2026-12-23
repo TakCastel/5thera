@@ -41,16 +41,13 @@ export default function Page() {
 
         <BookHeading>Comment ils respiraient</BookHeading>
         <p>
-          Quand le Pylône est réveillé, il remplit l’observatoire d’air. Pour le réveiller, on glisse un petit cristal bleu dans une encoche. Le cristal suffit pour une nuit. Après, la machine s’arrête, sauf si quelqu’un est assis dans le siège de pierre qui se trouve à son pied.
+          Quand le Pylône est réveillé, il remplit l’observatoire d’air. Pour le réveiller, on glisse un petit cristal bleu dans une encoche. Le cristal suffit pour une nuit. Après, la machine s’arrête, sauf si quelqu’un est assis dans le siège de pierre qui se trouve à son pied. Les habitants s’asseyaient donc chacun leur tour, et le cristal gardait la machine éveillée pendant qu’ils changeaient de place.
         </p>
         <p>
-          Les habitants s’asseyaient donc chacun leur tour. Le soir, une personne se levait et une autre prenait sa place. Le cristal gardait la machine éveillée pendant ce petit moment où le siège était vide, puis il reprenait doucement des forces jusqu’au lendemain.
+          Puis la nourriture a manqué. Le capitaine, un homme nommé Dravi, a emmené la moitié des gens chercher du grain sur Nirn, le monde des personnages. Son navire était en mauvais état et il lui fallait le cristal pour voler. Il l’a emporté en promettant de revenir dans deux mois.
         </p>
         <p>
-          Puis la nourriture a manqué. Le capitaine, un homme nommé Dravi, a pris la moitié des gens à bord de leur navire pour aller chercher du grain sur Nirn. Nirn, c’est le monde des personnages. Le navire était en mauvais état et il lui fallait le cristal pour voler. Dravi l’a emporté en promettant de revenir dans deux mois.
-        </p>
-        <p>
-          Mais sans le cristal, on ne pouvait plus changer de place. Si la personne assise se levait, la machine s’arrêtait et tout le monde manquait d’air. Il fallait donc que quelqu’un reste assis pendant deux mois, sans se lever une seule fois. La pilote du navire, une Khajiite nommée Jazhira, a dit qu’elle voulait bien.
+          Mais sans le cristal, on ne pouvait plus se relayer. Si la personne assise se levait, la machine s’arrêtait et tout le monde manquait d’air. Il fallait que quelqu’un reste assis deux mois, sans se lever une seule fois. La pilote du navire, une Khajiite nommée Jazhira, a dit qu’elle voulait bien.
         </p>
         <p>
           Le navire n’est jamais revenu. Jazhira est restée dans le siège pendant toute sa vie. Autour d’elle, les autres ont vieilli et ils sont morts un par un. Quand elle est morte à son tour, la machine s’est arrêtée et l’air a disparu.
@@ -126,7 +123,7 @@ export default function Page() {
 
         <RuleBox title="Combien d’air il reste dans la lanterne" label="Règle">
           <p>
-            La lanterne crée une bulle d’air tout autour d’elle, sur dix pas. Demandez aux joueurs qui la porte. Ensuite, dessinez 6 cases sur une feuille et posez-la au milieu de la table. Chaque case est un cran d’air. Quand le groupe dépense de l’air, vous barrez un cran.
+            La lanterne crée une bulle d’air tout autour d’elle, sur dix pas. Demandez aux joueurs qui la porte. Il y en a une deuxième à bord, mais l’équipage la garde pour venir les chercher en cas de malheur. Ensuite, dessinez 6 cases sur une feuille et posez-la au milieu de la table. Chaque case est un cran d’air. Quand le groupe dépense de l’air, vous barrez un cran.
           </p>
           <p>
             Dites toujours aux joueurs ce qu’une action va leur coûter avant qu’ils décident.
@@ -218,6 +215,9 @@ export default function Page() {
           ]}
         />
         <p>
+          Si les joueurs avaient pensé à attacher tout le monde à la même corde, Vedran compris, la corde se tend et ils le ramènent sans jet. Ils l’ont sauvé quand même.
+        </p>
+        <p>
           Si le groupe le sauve, Vedran s’assoit et regarde longtemps ses mains. Plus tard, pendant la marche, il dit merci à voix basse. Notez-le, parce qu’il pense maintenant qu’il doit la vie aux personnages. Au scénario 15, il sera prêt à faire un énorme sacrifice pour eux.
         </p>
         <Autrement titre="Si Vedran n’est pas là">
@@ -267,7 +267,7 @@ export default function Page() {
           Ces deux hommes gardaient la porte pour ouvrir au capitaine Dravi quand il rentrerait. Ils sont morts depuis des siècles, mais personne n’est venu les remplacer, alors ils continuent. Ils ne sont pas méchants. Ils barrent seulement le passage, et ils posent une question dans une langue si ancienne qu’il faut les faire répéter. « Le mot de veille ? »
         </p>
         <p>
-          Ils veulent un mot de passe. La réponse est écrite sur eux, et il suffit de lever la lanterne pour la lire. Sur leurs armures, il y a une consigne à moitié effacée : « Ne quitte ton poste qu’à la relève. » Le mot de passe est « Relève ».
+          Ils veulent un mot de passe. La réponse est écrite sur eux, et il suffit de lever la lanterne pour la lire. Sur leurs armures, il y a une consigne à moitié effacée : « Ne quitte ton poste qu’à la relève. » Le mot de passe est « Relève ». Si un joueur leur annonce avec d’autres mots que leur garde est finie, ça marche aussi.
         </p>
         <p>
           Si un joueur se trompe de mot, les gardes ne se fâchent pas. Ils reposent la question, toujours sur le même ton.
@@ -281,16 +281,23 @@ export default function Page() {
             {
               quoi: 'Passer dans leur dos',
               test: 'Furtivité DD 14, puis Athlétisme DD 13',
-              suite: 'Les personnages cachent la lanterne, attendent que les gardes s’éloignent, puis sautent la fosse suivante dans le noir.',
+              suite: 'Tout le groupe fait les deux jets, et il suffit que la moitié des joueurs réussissent. Les personnages cachent la lanterne, attendent que les gardes s’éloignent, puis sautent la fosse suivante dans le noir.',
               rate: 'les gardes reviennent et redemandent le mot.'
             },
             {
               quoi: 'Se battre',
-              suite: 'Les gardes se défendent, mais ils laissent partir ceux qui reculent. Leurs chiffres sont plus bas, dans « Si le groupe se bat contre les gardes ». Dès le premier coup, l’un des deux tire la chaîne du mur. C’est l’alarme. Le sol gronde, et loin en dessous, de grandes lames de pierre se mettent à tourner dans le puits du Pylône, pour empêcher les voleurs de descendre. Au scénario 14, le groupe devra passer entre elles.'
+              suite: 'Les gardes se défendent, mais ils laissent partir ceux qui reculent. Leurs chiffres sont juste en dessous. Dès le premier coup, l’un des deux tire la chaîne du mur. C’est l’alarme. Le sol gronde, et loin en dessous, de grandes lames de pierre se mettent à tourner dans le puits du Pylône, pour empêcher les voleurs de descendre. Au scénario 14, le groupe devra passer entre elles.'
             }
           ]}
         />
       </BookSection>
+
+      <Adversaires
+        titre="Si le groupe se bat contre les gardes"
+        liste={[
+          { nom: 'Garde mort du couloir', nombre: 'deux', sante: 14, garde: 12, attaque: 14, degats: '1d8', note: 'Un sort de Guérison lui inflige 1d6 dégâts de plus. Il s’arrête dès qu’on dit « Relève ».' }
+        ]}
+      />
 
       <BookSection title="La grande salle de l’observatoire">
         <p>
@@ -544,7 +551,7 @@ export default function Page() {
               quoi: 'Aligner les anneaux',
               test: 'Savoir (ciel et étoiles) ou Crochetage DD 14',
               suite: 'La porte s’ouvre et le groupe pourra la refermer derrière lui. Vaelion devra la forcer. Le groupe gagne 1 tour d’avance.',
-              rate: 'un anneau se tord. La porte s’ouvre au bout d’une heure et ne se referme plus. Le groupe perd 1 cran.'
+              rate: 'un anneau se tord. La porte s’ouvre au bout d’une heure et ne se referme plus. Le groupe ne gagne pas de tour d’avance.'
             },
             {
               quoi: 'La forcer au pied-de-biche',
@@ -557,13 +564,6 @@ export default function Page() {
           ]}
         />
       </BookSection>
-
-      <Adversaires
-        titre="Si le groupe se bat contre les gardes"
-        liste={[
-          { nom: 'Garde mort du couloir', nombre: 'deux', sante: 14, garde: 12, attaque: 14, degats: '1d8', note: 'Un sort de Guérison lui inflige 1d6 dégâts de plus. Il s’arrête dès qu’on dit « Relève ».' }
-        ]}
-      />
 
       <BookSection title="Descendre tout de suite ou dormir">
         <p>
@@ -581,6 +581,10 @@ export default function Page() {
           Rangez la feuille des crans d’air, vous n’en avez plus besoin. L’air du puits remplit maintenant tout l’observatoire, et il y en a pour plusieurs jours. La porte du dehors s’est refermée et elle le garde à l’intérieur. On peut l’ouvrir de ce côté en la poussant. La lanterne s’est remplie aussi, donc on peut retourner au navire sans danger.
         </p>
 
+        <p>
+          Les joueurs voudront peut-être visiter maintenant une salle qu’ils ont laissée de côté. Ça ne leur coûte plus d’air, seulement du temps. Ils peuvent en voir une. S’ils en visitent deux, ils n’auront plus le tour d’avance de ceux qui descendent tout de suite.
+        </p>
+
         <BookHeading>La voix d’Irius sort du coffret</BookHeading>
         <p>
           À ce moment-là, le coffret se met à parler. Le fragment vibre en même temps que la grosse pierre du navire, et la voix passe de l’un à l’autre. C’est Irius, resté à bord. Il vient de voir quelque chose dans le ciel.
@@ -593,6 +597,9 @@ export default function Page() {
         </p>
         <p>
           Les joueurs voudront peut-être lui raconter ce que Jazhira a dit du siège. Il ne répond pas tout de suite. « Elle est restée longtemps toute seule ? » demande-t-il enfin.
+        </p>
+        <p>
+          Ils demanderont aussi si le navire risque quelque chose. Vaelion ne s’en occupera pas, parce que tout ce qu’il veut est dans leur coffret. Irius va quand même éteindre les lampes.
         </p>
         <Choix
           titre="Ce que le groupe décide"

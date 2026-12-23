@@ -19,7 +19,7 @@ export default function Page() {
           Pour vous repérer, imaginez une roue. Au milieu, il y a Cyrodiil, la province des Impériaux. Les autres sont autour. Quand on veut traverser le continent, on passe presque toujours par Cyrodiil, et c’est pour ça qu’on s’est tellement battu pour l’avoir.
         </p>
         <p>
-          Deux noms vont revenir souvent. L’Empire est dirigé par des humains depuis Cyrodiil. Il gouvernait autrefois presque tout Tamriel, mais beaucoup de provinces l’ont quitté. En face, il y a le Domaine aldmeri, le royaume des Hauts-Elfes, dans le sud-ouest. Il est gouverné par le Thalmor, un parti qui pense que les elfes devraient commander partout.
+          Deux noms vont revenir souvent. Le premier, c’est l’Empire. Des humains le dirigent depuis Cyrodiil, et il gouvernait autrefois presque tout Tamriel, mais beaucoup de provinces l’ont quitté. Le second, c’est le Domaine aldmeri, le royaume des Hauts-Elfes, dans le sud-ouest. Il est gouverné par le Thalmor, un parti qui pense que les elfes devraient commander partout.
         </p>
         <p>
           Il y a une soixantaine d’années, ces deux-là se sont fait la guerre pendant quatre ans. On l’appelle la Grande Guerre. Ils sont en paix depuis, mais ils se détestent toujours.
@@ -155,7 +155,7 @@ export default function Page() {
         </p>
         <BookHeading>Morrowind</BookHeading>
         <p>
-          C’est le pays des Elfes noirs, au nord-est. Une grande partie d’entre eux vivait sur une île, Vvardenfell, autour d’un volcan qu’on appelle le Mont Écarlate. Il y a un peu plus de deux siècles, ce volcan a explosé et il a presque tout détruit.
+          C’est le pays des Elfes noirs, au nord-est. Beaucoup vivaient sur une île, Vvardenfell, autour d’un volcan qu’on appelle le Mont Écarlate. Il y a un peu plus de deux siècles, ce volcan a explosé et il a presque tout détruit.
         </p>
         <p>
           La cendre retombe encore aujourd’hui. Le matin, on balaie devant sa porte. Quand le vent se lève, on couvre le puits et on se met un foulard sur la bouche. Beaucoup d’habitants sont partis, et certains vivent maintenant à Solstheim, une île froide plus au nord. Ceux qui sont restés ont reconstruit leurs villes sur le continent.
@@ -177,7 +177,7 @@ export default function Page() {
 
       <BookSection title="Les provinces du Domaine aldmeri">
         <p>
-          Dans ces trois provinces, c’est le Thalmor qui commande, ou presque.
+          Dans ces trois provinces, c’est le Thalmor qui commande. En Elsweyr, il laisse les rois sur leur trône, mais ils l’écoutent beaucoup.
         </p>
         <BookHeading>L’Archipel de l’Automne</BookHeading>
         <p>
@@ -239,7 +239,7 @@ export default function Page() {
           Le monde où se trouve Tamriel s’appelle Nirn. Il a deux lunes. La grande est un peu rousse et s’appelle Masser. La petite est plus pâle et s’appelle Secunda. Tout le monde les connaît, et les paysans comme les marins les regardent pour savoir quand semer ou prendre la mer.
         </p>
         <p>
-          Pour les Khajiits, elles sont sacrées. Selon la forme des lunes la nuit de sa naissance, un Khajiit devient petit comme un chat ou grand comme un tigre. Leurs prêtres disent aussi que les deux lunes protègent le monde en tournant autour, comme si elles tissaient une grille. Ils appellent cette grille Ja-Kha’jay. Les savants, eux, parlent du Treillis lunaire.
+          Pour les Khajiits, elles sont sacrées. Selon la forme des lunes la nuit de sa naissance, un Khajiit devient petit comme un chat ou grand comme un tigre. Leurs prêtres disent aussi que les deux lunes protègent le monde en tournant autour, comme si elles tissaient une grille. Ils l’appellent Ja-Kha’jay. Les savants, eux, disent le Treillis lunaire.
         </p>
         <p>
           Le noir entre les étoiles s’appelle le Vide. D’après les mages, il fait partie d’Oblivion, un autre monde où vivent des êtres très puissants, les Princes daedriques. On peut les voir comme des dieux dont il vaut mieux se méfier.

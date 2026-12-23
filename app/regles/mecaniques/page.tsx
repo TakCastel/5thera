@@ -138,7 +138,7 @@ export default function Page() {
           Par exemple, vous voulez grimper sur un mur mouillé. Le MJ demande de l’Athlétisme avec un DD de 10. Vous avez +2 et le dé donne 9. Ça fait 11, et vous arrivez en haut.
         </p>
         <p>
-          Vous avez le droit de tout tenter, même avec un niveau de 0. Un mage qui n’a jamais fait de sport peut sauter par la fenêtre, il a juste moins de chances de bien retomber. La seule exception, c’est la magie. Pour lancer un sort, il faut au moins +1 dans son école. Par contre, tout le monde peut faire un bandage ou recoudre une plaie avec Guérison, parce que ce n’est pas un sort.
+          Vous avez le droit de tout tenter, même avec un niveau de 0. Un mage qui passe sa vie assis peut sauter par la fenêtre. Il a juste moins de chances de bien retomber. La seule exception, c’est la magie. Pour lancer un sort, il faut au moins +1 dans son école. Par contre, tout le monde peut faire un bandage ou recoudre une plaie avec Guérison, parce que ce n’est pas un sort.
         </p>
         <p>
           Voici à quoi correspondent les niveaux. Un personnage qui débute a trois compétences à +4, trois à +2 et le reste à 0.
@@ -181,7 +181,7 @@ export default function Page() {
         </div>
       </BookSection>
 
-      <BookSection title="Compétences martiales">
+      <BookSection title="Combat et terrain">
         <p>
           Ces cinq compétences servent à se battre et à voyager. Dans le tableau, vous verrez deux mots qui viennent des règles de combat. La <strong>Garde</strong> d’un ennemi est le chiffre à atteindre pour le toucher. Son <strong>Attaque</strong> est le chiffre à atteindre pour éviter ses coups.
         </p>
@@ -191,7 +191,7 @@ export default function Page() {
         <Tableau liste={MARTIALES} />
       </BookSection>
 
-      <BookSection title="Compétences discrètes">
+      <BookSection title="Ruse et parole">
         <p>
           Ces cinq compétences servent à passer inaperçu et à se débrouiller avec les gens. Elles plaisent aux voleurs et aux diplomates, qui ont plus de points communs qu’ils ne veulent l’admettre.
         </p>
@@ -216,7 +216,7 @@ export default function Page() {
           En plus des quinze compétences, votre personnage connaît très bien un sujet. On appelle ça son domaine de Savoir. Il l’a peut-être appris dans son métier, avec sa famille, ou avec des gens qu’il n’aurait pas dû fréquenter.
         </p>
         <p>
-          Il a +4 dans ce domaine et 0 dans tous les autres. Choisissez dans cette liste, ou proposez autre chose au MJ.
+          Il a +4 dans ce domaine et 0 dans tous les autres. Voici quelques idées. L’assistant de création en donne d’autres, et vous pouvez aussi proposer la vôtre au MJ.
         </p>
         <ul>
           <li>les Dwemers, un peuple d’inventeurs qui a disparu il y a très longtemps en laissant des ruines pleines de machines</li>
@@ -236,7 +236,7 @@ export default function Page() {
         </p>
         <RuleBox label="Règle" title="Quand on rate un jet de Savoir">
           <p>
-            Cette règle est pour le MJ. Si le groupe a besoin d’un indice pour continuer l’histoire, donnez-le même si le jet est raté. Sinon, tout le monde reste bloqué à cause d’un mauvais dé, et ce n’est drôle pour personne.
+            Cette règle est pour le MJ. Si le groupe a besoin d’un indice pour continuer l’histoire, donnez-le même si le jet est raté. Rester bloqué toute une soirée à cause d’un mauvais dé, ce n’est drôle pour personne.
           </p>
           <p>
             Ajoutez simplement un ennui. Par exemple, il a fallu des heures pour déchiffrer le texte. Ou alors le personnage a demandé de l’aide à un libraire, et ce libraire va le raconter à tout le quartier.
@@ -261,7 +261,7 @@ export default function Page() {
           Pour l’aider, il faut qu’un autre personnage aille lui parler. Si vous êtes en plein combat, ça prend son action. Son joueur dit alors une phrase qui compte vraiment pour le personnage qui a peur, et il la dit à voix haute, autour de la table. Le -2 disparaît, sans lancer de dé. Si personne ne s’en occupe, il disparaît tout seul quand le danger est passé et que le personnage peut s’asseoir dix minutes.
         </p>
         <p>
-          Par exemple, l’ami du personnage le prend par les épaules : « Regarde-moi. Tu as promis à ta fille de rentrer. » Prenez votre temps, ce sont souvent les plus beaux moments de la partie.
+          Par exemple, l’ami du personnage le prend par les épaules : « Regarde-moi. Tu as promis à ta fille de rentrer. » Laissez-lui le temps de le dire, ce sont souvent les plus beaux moments de la partie.
         </p>
         <p>
           Même quand vous ratez, votre personnage reste à vous. C’est vous qui décidez comment il a peur. Il peut trembler, crier, ou se mettre à raconter des blagues.

@@ -22,7 +22,7 @@ export default function Page() {
           Chaque ennemi a deux chiffres, et le MJ vous les donne quand vous en avez besoin. Sa <strong>Garde</strong> est le total que vous devez faire pour le toucher. Son <strong>Attaque</strong> est le total que vous devez faire pour éviter ses coups. Plus ces chiffres sont hauts, plus l’ennemi est dangereux.
         </p>
         <p>
-          Un combat se joue par tours. Pendant un tour, chacun agit une fois, les joueurs comme les ennemis. Ensuite, on recommence. En général, c’est fini en trois à cinq tours. Et vous n’êtes pas obligé d’aller jusqu’au bout, vous pouvez aussi vous enfuir, discuter ou vous rendre.
+          Un combat se joue par tours. Pendant un tour, chacun agit une fois, les joueurs comme les ennemis. Ensuite, on recommence. En général, c’est fini en trois à cinq tours. Vous n’êtes pas obligé d’aller jusqu’au bout. Vous pouvez aussi vous enfuir, discuter ou vous rendre.
         </p>
       </BookSection>
 
@@ -127,13 +127,13 @@ export default function Page() {
           Le bouclier, lui, vous aide à éviter les coups. Il ajoute +1 à vos tests de Défense, mais il vous occupe une main.
         </p>
         <p>
-          L’armure lourde a aussi des défauts, par exemple elle fait du bruit. Ils sont dans le tableau de la page <Link href="/regles/creation-personnage">Création de personnage</Link>.
+          L’armure lourde a aussi des défauts. Elle fait du bruit, par exemple. Vous les trouverez tous dans le tableau de la page <Link href="/regles/creation-personnage">Création de personnage</Link>.
         </p>
       </BookSection>
 
       <BookSection title="Quand on tombe à 0 Santé">
         <p>
-          Si votre Santé arrive à 0, votre personnage s’écroule et il reçoit une <strong>Blessure</strong>. Notez-la sur votre fiche. Une Blessure est plus grave qu’un coup ordinaire. Tant que personne ne l’a soignée, vous avez -1 à tous vos jets. Avec deux Blessures, c’est -2. À la troisième, le personnage meurt.
+          Si votre Santé arrive à 0, votre personnage s’écroule et il reçoit une <strong>Blessure</strong>. Notez-la sur votre fiche. Une Blessure est plus grave qu’un coup ordinaire. Tant que personne ne l’a soignée, vous avez -1 à tous vos jets. Avec deux Blessures, c’est -2. À la troisième, votre personnage meurt.
         </p>
         <p>
           Quand il est à terre, votre personnage ne peut plus rien faire, à part tenir le coup. À chacun de vos tours, faites un test d’Athlétisme DD 10. Si vous réussissez, il tient jusqu’au tour suivant. Si vous ratez, il reçoit une Blessure de plus. Il faut donc que quelqu’un vienne l’aider rapidement.
@@ -222,7 +222,7 @@ export default function Page() {
           Le groupe décide de s’enfuir au début d’un tour, avant que quelqu’un ait joué. Pendant ce tour, les joueurs ne font rien d’autre. Chacun fait un test d’Athlétisme pour courir ou de Furtivité pour disparaître. Le DD est l’Attaque de l’ennemi le plus fort.
         </p>
         <p>
-          <strong>Si au moins la moitié des joueurs réussissent,</strong> tout le groupe s’échappe et le combat est fini. Il manque de 1 à 4 points à quelqu’un ? Il compte parmi ceux qui réussissent.
+          <strong>Si au moins la moitié des joueurs réussissent,</strong> tout le groupe s’échappe et le combat est fini. Ceux à qui il manque de 1 à 4 points comptent parmi ceux qui réussissent.
         </p>
         <p>
           Il y a quand même un risque pour ceux qui n’ont pas atteint le DD, même s’il ne leur manquait qu’un point. S’ils avaient un ennemi juste à côté d’eux, il leur donne un dernier coup pendant qu’ils partent. Ils peuvent essayer de l’éviter, avec Défense ou Athlétisme comme d’habitude.

@@ -232,10 +232,9 @@ function StepName({ pc, update }: StepProps) {
   return (
     <div className="creation-narrow">
       <StepIntro title="Le nom de votre personnage">
-        Vous allez créer le personnage que vous jouerez pendant toute la campagne, c’est-à-dire toute l’histoire, soirée
-        après soirée. Ça prend un quart d’heure, et vous
-        pourrez revenir en arrière à tout moment. Au début de l’histoire, il est en prison. Imaginez un garde qui ouvre
-        son registre et qui lui demande son nom. Qu’est-ce qu’il répond ?
+        Vous allez créer le personnage que vous jouerez du début à la fin de l’histoire. Ça prend un quart d’heure, et
+        vous pourrez revenir en arrière à tout moment. Quand l’histoire commence, votre personnage est en prison.
+        Imaginez un garde qui ouvre son registre et qui lui demande son nom. Qu’est-ce qu’il répond ?
       </StepIntro>
       <Field label="Nom du personnage">
         <Input value={pc.name} maxLength={60} onChange={(e) => update({ name: e.target.value })} autoComplete="off" />
@@ -267,11 +266,11 @@ function StepRace({ pc, update }: StepProps) {
     <>
       <StepIntro title="Le peuple de votre personnage">
         L’histoire se passe en Tamriel, un continent où vivent des humains, des elfes, des hommes-chats et des
-        hommes-lézards. Choisissez le peuple qui vous donne envie. Certains ont plusieurs lignées, c’est-à-dire
-        plusieurs familles ou plusieurs régions, et il faudra en choisir une. Chaque peuple a aussi un trait, un petit
-        avantage qui vous servira pendant la partie. Quand un trait marche « une fois par séance », ça veut dire une fois
-        par soirée de jeu. En bas de la liste, il y a des peuples très rares. Pour ceux-là,
-        demandez d’abord à votre MJ, le maître du jeu. C’est la personne qui raconte l’histoire.
+        hommes-lézards. Choisissez le peuple qui vous donne envie. Si on vous propose plusieurs lignées, c’est-à-dire
+        plusieurs familles ou plusieurs régions, prenez-en une. Chaque peuple a aussi un trait, un petit avantage qui
+        vous servira pendant la partie. « Une fois par séance » veut dire une fois par soirée de jeu. En bas de la
+        liste, il y a des peuples très rares. Pour ceux-là, demandez d’abord à votre MJ, le maître du jeu, celui qui
+        raconte l’histoire.
       </StepIntro>
       <div className="creation-race">
         <div className="md:hidden">
@@ -350,7 +349,7 @@ function StepSkills({ kind, pc, update }: StepProps & { kind: 'majors' | 'minors
     <>
       <StepIntro title={isMajors ? 'Vos trois compétences majeures' : 'Vos trois compétences mineures'}>
         {isMajors
-          ? 'Quand votre personnage essaie quelque chose de difficile, vous lancez un dé à vingt faces, le d20, et vous ajoutez votre niveau dans la compétence qui sert. Choisissez ici les trois compétences où il est vraiment bon. Il aura +4 dans chacune. Pensez à en prendre au moins une pour vous battre, comme Combat au contact, Archerie ou Destruction.'
+          ? 'Quand votre personnage essaie quelque chose de difficile, vous lancez un dé à vingt faces, le d20, et vous ajoutez votre niveau dans la compétence qu’il utilise. Choisissez ici les trois compétences où il est vraiment bon. Il aura +4 dans chacune. Pensez à en prendre au moins une pour vous battre, comme Combat au contact, Archerie ou Destruction.'
           : 'Choisissez maintenant trois autres compétences, où votre personnage se débrouille. Il aura +2 dans chacune. Si vous n’avez encore ni Défense ni Athlétisme, prenez-en une, elle sert à éviter les coups. Les neuf compétences qui restent seront à 0. Vous pourrez quand même les essayer pendant la partie, sauf la magie : à 0 dans une école, on ne peut pas lancer ses sorts.'}
       </StepIntro>
       <p className="creation-count" role="status">
@@ -454,7 +453,7 @@ function StepStory({ pc, update }: StepProps) {
         </div>
       )}
 
-      <Field label="Savoir" help="C’est un sujet que votre personnage connaît très bien, grâce à son métier ou à sa famille. Quand il faudra s’y connaître, vous ajouterez +4 à votre jet. Choisissez dans la liste ou inventez le vôtre. Les Dwemers, par exemple, sont un peuple disparu qui construisait des machines.">
+      <Field label="Savoir" help="C’est un sujet que votre personnage connaît très bien, grâce à son métier ou à sa famille. Quand ce sujet servira pendant la partie, vous ajouterez +4 à votre jet. Choisissez dans la liste ou inventez le vôtre. Si vous voyez « Dwemers », c’est un peuple disparu qui construisait des machines.">
         <Input
           list="creation-savoirs"
           value={pc.savoir}
@@ -506,9 +505,8 @@ function StepGear({ pc, update }: StepProps) {
     <div className="creation-narrow">
       <StepIntro title="Ce que les gardes vous ont pris">
         Votre personnage commence l’histoire les poches vides. Quand il est arrivé en prison, les gardes lui ont pris
-        trois choses, une arme, un objet utile et un souvenir. Elles sont rangées quelque part dans le fort, et il
-        pourra essayer d’aller les chercher. Écrivez ici ce que c’était.
-        S’il portait une armure ou un bouclier, notez-les avec l’objet utile. Une armure légère retire 1 dégât à chaque
+        une arme, un objet utile et un souvenir. Tout est rangé quelque part dans le fort, et il pourra essayer d’aller
+        le chercher. Écrivez ici ce que c’était. S’il portait une armure ou un bouclier, notez-les avec l’objet utile. Une armure légère retire 1 dégât à chaque
         coup reçu. Une armure lourde en retire 2, mais elle fait du bruit et elle empêche d’esquiver.
       </StepIntro>
       <Field label="Une arme">
@@ -762,7 +760,7 @@ function StepSheet({ pc, update, goToStory }: StepProps & { goToStory: () => voi
                   aria-label={`Sort ${i + 1}`}
                   value={spell}
                   maxLength={100}
-                  placeholder="Flammes, Destruction, mineur"
+                  placeholder="Trait de feu, Destruction, mineur"
                   onChange={(e) => update({ spells: pc.spells.map((s, j) => (j === i ? e.target.value : s)) })}
                 />
                 <button

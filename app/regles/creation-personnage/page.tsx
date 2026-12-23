@@ -16,10 +16,10 @@ export default function Page() {
           Dans un jeu de rôle, chaque joueur a son personnage à lui. Cette page vous aide à inventer le vôtre et à remplir sa fiche, la feuille où l’on note tout ce qu’il sait faire.
         </p>
         <p>
-          Il faut à peu près un quart d’heure. Si vous créez vos personnages tous ensemble autour de la table, comptez plutôt une demi-heure. C’est mieux comme ça, on se donne des idées et on rigole.
+          Il faut à peu près un quart d’heure. Si vous créez vos personnages tous ensemble autour de la table, comptez plutôt une demi-heure. C’est la meilleure façon de faire, parce qu’on se donne des idées et qu’on rigole.
         </p>
         <p>
-          Commencez par lui donner un nom, vous pourrez toujours le changer. Ensuite, vous avez deux façons de faire. L’<Link href="/creation-kit">assistant de création</Link> vous pose les questions une par une et remplit la fiche à votre place. Si vous préférez le papier et le crayon, prenez une feuille blanche et suivez les cinq étapes de cette page. Dans les deux cas, lisez d’abord <Link href="/regles">les règles</Link>, elles tiennent en une page.
+          Commencez par lui donner un nom, vous pourrez toujours le changer. Ensuite, vous avez deux façons de faire. L’<Link href="/creation-kit">assistant de création</Link> vous pose les questions une par une et remplit la fiche à votre place. Si vous préférez le papier et le crayon, prenez une feuille blanche et suivez les cinq étapes de cette page. Dans les deux cas, lisez d’abord <Link href="/regles">les règles</Link>. L’essentiel tient en une page.
         </p>
       </BookSection>
 
@@ -31,10 +31,10 @@ export default function Page() {
           Chaque peuple a un petit avantage, qu’on appelle son trait. Il y en a de deux sortes. Certains traits vous permettent de relancer le dé une fois par séance quand vous avez raté un jet. Les autres vous donnent +4 dans une situation précise.
         </p>
         <p>
-          Une séance, c’est une soirée de jeu. Vous pouvez relancer dès que votre total n’a pas atteint le chiffre demandé, même s’il ne vous manquait qu’un point. Vous gardez alors le deuxième résultat. Quand un trait donne +4, il s’ajoute au niveau de votre compétence. Un Khajiit qui a +2 en Perception a donc +6 dans le noir.
+          Une séance, c’est une soirée de jeu. Vous pouvez relancer dès que votre total n’a pas atteint le chiffre demandé, même s’il ne vous manquait qu’un point. Vous gardez alors le deuxième résultat.
         </p>
         <p>
-          Par exemple, les Khajiits sont le peuple des hommes-chats et ils voient bien la nuit. Ils ont +4 en Perception dans le noir, donc c’est le Khajiit du groupe qui passe devant quand on descend à la cave. Écrivez votre trait en gros sur la fiche, parce qu’on l’oublie facilement en jouant.
+          Quand un trait donne +4, il s’ajoute au niveau de votre compétence. Par exemple, les Khajiits, le peuple des hommes-chats, ont +4 en Perception dans le noir. Si le vôtre a déjà +2 en Perception, ça lui fait +6, et c’est lui qui passe devant quand on descend à la cave. Écrivez votre trait en gros sur la fiche, parce qu’on l’oublie facilement en jouant.
         </p>
         <div className="table-wrap">
           <table className="stat-table">

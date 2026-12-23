@@ -10,7 +10,7 @@
     "act": "I",
     "location": "Fort Brisegrès, bureau du capitaine"
   },
-  "summary": "Varo commande Fort Brisegrès, la vieille prison de montagne où les personnages sont enfermés au début de la campagne. L’Empire a presque oublié cet endroit, et ses trente soldats n’ont pas été payés depuis quatre mois. On lui a ordonné de cacher là un prisonnier, Ammar al-Rihad, sans lui expliquer pourquoi. Il en a honte. Au scénario 1, des soldats hauts-elfes attaquent le fort pour reprendre cet homme. Varo est dans son bureau, il brûle ses papiers et il commence à comprendre pourquoi ses hommes meurent.",
+  "summary": "Varo commande Fort Brisegrès, la vieille prison de montagne où les personnages sont enfermés au début de la campagne. L’Empire a presque oublié cet endroit, et les trente soldats du fort n’ont pas été payés depuis quatre mois. On a ordonné à Varo d’y cacher un prisonnier, Ammar al-Rihad, sans lui expliquer pourquoi, et ça ne lui plaît pas du tout.\n\nAu scénario 1, des soldats hauts-elfes attaquent le fort pour reprendre cet homme. Quand les personnages entrent dans son bureau, Varo est en train de brûler ses papiers, et il commence à comprendre pourquoi ses hommes meurent.",
   "appearance": "C’est un Impérial de plus de cinquante ans, grand et lourd, avec les yeux rougis par la fumée. L’attaque l’a tiré du lit. Il a mis sa cuirasse par-dessus sa chemise de nuit et il a mal fermé les sangles.",
   "voix": "Il crie avant de réfléchir. Ensuite sa voix retombe, et on entend un homme fatigué. « Qui vous a permis d’entrer ? Non, laissez. Fermez la porte, au moins. »",
   "personality": [
@@ -29,7 +29,7 @@
   ],
   "useInPlay": [
     "Au scénario 1, vous tenez une horloge qui montre le temps qui reste avant que le fort s’écroule. Le bureau de Varo est dans la tour sud, et cette tour tombe au quatrième cran. Après, on ne peut plus jouer sa scène.",
-    "Les personnages peuvent le convaincre qu’ils n’y sont pour rien, avec un jet de Discours DD 12. Ils ont +2 s’ils lui montrent le cachet de cire du « dossier », l’étui de papiers secrets que les Hauts-Elfes sont venus chercher. Si le jet est réussi, Varo leur donne la lettre et il les laisse partir.",
+    "Les personnages peuvent le convaincre qu’ils n’y sont pour rien, avec un jet de Discours DD 12. Ils ont +2 s’ils lui montrent le cachet de cire du « dossier », l’étui de papiers secrets que les Hauts-Elfes sont venus chercher. Si le jet est réussi, Varo leur donne la lettre, il envoie ses archers les aider à sortir, et ses soldats iront les chercher au mauvais endroit.",
     "Si le jet est raté, ou s’ils le volent, il est sûr qu’ils sont complices des attaquants. Quatre de ses soldats les poursuivent au scénario 2."
   ],
   "hooks": [

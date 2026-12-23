@@ -445,8 +445,8 @@
     "bastion": {
       "titre": "Le bastion",
       "phrase": "On entre par la grande porte, en bas. La cale occupe tout le dessous de la cour.",
-      "l": 640,
-      "h": 680,
+      "l": 680,
+      "h": 772,
       "joueurs": "meme"
     }
   },

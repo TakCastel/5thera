@@ -74,7 +74,7 @@ export default function Page() {
           Il baisse la voix. « Je ne sais pas où est votre borne. Mais je suis sûr que le Thalmor est derrière tout ça. Il fait porter des caisses quelque part dans la montagne. L’un de ces gens a forcément vu où. »
         </p>
         <p>
-          Dites clairement aux joueurs que les trois affaires mènent à la borne. Ils peuvent donc prendre celle qui leur plaît, il n’y a pas de mauvais choix. Une affaire se joue en une heure ou deux, et avec deux affaires vous avez déjà une longue soirée.
+          Dites clairement aux joueurs que les trois affaires mènent à la borne, et qu’une seule suffit. Ils peuvent donc prendre celle qui leur plaît. Une affaire se joue en une heure ou deux, et avec deux affaires vous avez déjà une longue soirée.
         </p>
         <RuleBox title="Combien de jours d’avance a le groupe" label="Règle">
           <p>
@@ -84,7 +84,7 @@ export default function Page() {
             L’Avance commence à 4. Elle commence à 3 si, au scénario 4, les personnages n’ont pas entendu la date du départ en espionnant la réunion du Thalmor, parce que le contact a perdu une journée à la trouver.
           </p>
           <p>
-            Chaque affaire prend du temps et fait baisser l’Avance. Dites aux joueurs combien elle coûte avant qu’ils choisissent.
+            Chaque affaire prend du temps et fait baisser l’Avance. Dites aux joueurs combien elle coûte avant qu’ils choisissent. Le retour en ville est compris.
           </p>
           <p>
             <strong>Aider le hameau</strong> prend 2 jours, donc 2 points.
@@ -99,6 +99,9 @@ export default function Page() {
             <strong>Se reposer une journée ou faire un détour</strong> coûte 1 point.
           </p>
           <p>
+            Si le groupe se sépare pour régler deux affaires en même temps, comptez seulement la plus longue. Prévenez quand même les joueurs qu’il y a cinq hommes armés au hameau et cinq archers au col.
+          </p>
+          <p>
             L’Avance servira quand le groupe ressortira de la ruine, à la fin du scénario 6. Des mercenaires payés par le Thalmor l’attendront dehors. Ils seront trois s’il reste 2 points ou plus, quatre s’il reste 1 point, et cinq s’il ne reste rien. Dans ce dernier cas, des éclaireurs seront même déjà sur place quand le groupe arrivera.
           </p>
         </RuleBox>
@@ -107,7 +110,7 @@ export default function Page() {
             Depuis le scénario 4, vous avez un compteur qui va de 0 à 6 et qu’on appelle l’Attention. Il montre à quel point le Thalmor est sur les traces du groupe. Reprenez-le au chiffre où il était à la fin du scénario 4.
           </p>
           <p>
-            Quand les personnages sont en ville, chaque jet raté fait monter l’Attention de 1, même s’il est raté de peu. Quand ils sont au hameau ou au col, un jet raté ne change rien.
+            En ville, la règle est la même qu’avant. Chaque jet raté fait monter l’Attention de 1. S’il manque de 1 à 4 points, le personnage réussit quand même et ce point est son petit ennui. Au hameau et au col, un jet raté ne fait pas monter l’Attention, sauf si le texte le dit.
           </p>
           <p>
             Si l’Attention arrive à 6, trois soldats du Thalmor habillés comme tout le monde attaquent le groupe la nuit suivante. La scène est décrite plus bas, dans « La nuit avant le départ ». Après l’attaque, l’Attention redescend à 3.
@@ -146,7 +149,7 @@ export default function Page() {
         </p>
         <Plan id="act-ii/quiet-work-and-sharp-teeth" cle="hameau" />
         <p>
-          Les champs changent un peu selon votre partie. Près de Haltevoie, le blé est haut et trempé, et personne n’ose le moissonner. On peut s’y cacher facilement. Près de Sentinelle, on cultive de l’orge, qui est trop basse pour bien se cacher. Par contre, un canal passe au nord, avec une vanne. Si les personnages l’ouvrent, l’eau inonde le champ et les pillards pataugent dans la boue.
+          Les champs changent un peu selon votre partie. Près de Haltevoie, le blé est haut et trempé, et personne n’ose le moissonner. On peut s’y cacher facilement. Près de Sentinelle, on cultive de l’orge, qui est trop basse pour ça. Par contre, un canal passe au nord, avec une vanne. Si les personnages l’ouvrent avant la nuit, l’eau inonde le champ, les pillards pataugent dans la boue et le groupe joue avant eux pendant tout le combat.
         </p>
         <p>
           La lettre vient de <Pnj slug="elder-mira-tilsen">Mira Tilsen</Pnj>, la doyenne du hameau. Elle a plus de soixante-dix ans et elle s’occupe de tout le monde. Elle reçoit le groupe dans sa cuisine, au milieu des couvertures, parce que ses voisins ont trop peur pour dormir chez eux. Avant même de dire bonjour, elle pose trente septims sur la table, presque tous en petites pièces.
@@ -205,8 +208,8 @@ export default function Page() {
           options={[
             {
               quoi: 'Tendre une embuscade',
-              test: 'Furtivité DD 12',
-              suite: 'On peut se cacher sur le toit d’Odran, dans la grange ou au milieu du champ. La première attaque fait 1d6 dégâts de plus. Dès que deux pillards sont à terre, Ronvek crie à ses hommes de s’enfuir. Si on lui coupe la route, il se rend.',
+              test: 'Furtivité DD 12, en groupe',
+              suite: 'On peut se cacher sur le toit d’Odran, dans la grange, ou au milieu du blé près de Haltevoie. Si les joueurs ont préparé un piège ou posé le coffret bien en vue pour attirer les pillards, ils ont +2. La première attaque de chacun fait 1d6 dégâts de plus. Dès que deux pillards sont à terre, Ronvek crie à ses hommes de s’enfuir. Si on lui coupe la route, il se rend.',
               rate: 'les pillards aperçoivent quelqu’un. Le combat commence quand même, mais sans les dégâts en plus.'
             },
             {
@@ -218,7 +221,7 @@ export default function Page() {
             {
               quoi: 'Les laisser faire et les suivre',
               test: 'Furtivité DD 12',
-              suite: 'Un seul personnage lance le dé pour tout le groupe. Les pillards fouillent chez Odran, trouvent le coffret dans l’étable et repartent avec vers la montagne. Continuez avec « Suivre les pillards jusqu’à la borne ».',
+              suite: 'Prévenez les joueurs qu’il faut d’abord envoyer Odran et sa famille dormir chez Mira. Un seul personnage lance le dé pour tout le groupe. Les pillards fouillent la maison, trouvent le coffret dans l’étable et repartent avec vers la montagne. Continuez avec « Suivre les pillards jusqu’à la borne ».',
               rate: 'les pillards entendent quelqu’un derrière eux à mi-chemin. Il faut se battre ou leur parler.'
             }
           ]}
@@ -263,18 +266,23 @@ export default function Page() {
           « Il ne manque plus que la tablette du vaisseau, dit-il. Celle-là, on ne la trouvera pas dans un village. Elle est au fond du grand puits. » Puis il repart vers la ville avec le coffret.
         </p>
         <p>
-          La pierre dressée, c’est la borne sept. Le groupe l’a trouvée sans se battre, mais la tige d’airain est partie avec le coffret. Les pillards ont été payés et ils ne reviendront plus au hameau.
+          La pierre dressée, c’est la borne sept. Le groupe l’a trouvée sans se battre, mais le coffret est parti. Il contenait surtout une tige d’airain, un outil dwemer qui aurait servi dans la ruine. Les pillards ont été payés et ils ne reviendront plus au hameau.
         </p>
+        <Autrement titre="Si le groupe attaque l’homme en gris">
+          <p>
+            S’il attend que les pillards soient partis, l’homme est seul sur le chemin. C’est un soldat du Thalmor en civil. Le groupe récupère le coffret avec la tige d’airain. Mais Vaelor ne voit pas revenir son messager, et l’Attention monte de 1. S’il attaque tout de suite, les cinq pillards se battent aussi.
+          </p>
+        </Autrement>
 
         <BookHeading>L’enterrement des Orsel</BookHeading>
         <p>
-          Si le groupe a passé la nuit au hameau, il peut remonter les traces des pillards au lever du jour. Elles le mènent à la pierre que les habitants appellent « la pierre aux chèvres ». En grattant la mousse, on trouve un sept. C’est la borne.
+          Quoi qu’il se soit passé, les pillards ne reviendront pas. Si le groupe est resté au hameau, il peut remonter leurs traces au lever du jour. Elles le mènent à la pierre que les habitants appellent « la pierre aux chèvres ». En grattant la mousse, on trouve un sept. C’est la borne.
         </p>
         <p>
-          Si Ronvek a parlé ou s’il a été pris, le groupe a aussi son billet. On y voit le même cachet que sur le dossier volé au Thalmor, trois plumes autour d’un œil. Le billet montre le chemin des mines, depuis la borne jusqu’à un « grand puits ». Au dos, Ronvek a noté des mots qu’il ne comprenait pas : « Tablette. Vaisseau éthernautique. » Les joueurs ne comprendront pas non plus. Dites-leur que le contact saura peut-être.
+          Si Ronvek a parlé, s’il a été pris ou s’il est mort, le groupe a aussi son billet. On y voit le même cachet que sur le dossier volé au Thalmor, trois plumes autour d’un œil. Le billet montre le chemin des mines, depuis la borne jusqu’à un « grand puits ». Au dos, Ronvek a noté des mots qu’il ne comprenait pas : « Tablette. Vaisseau éthernautique. » Les joueurs ne comprendront pas non plus. Dites-leur que le contact saura peut-être.
         </p>
         <p>
-          Pendant ce temps, tout le hameau est dehors. On enterre enfin les Orsel, et Odran creuse la tombe. Mira remercie les personnages, puis elle leur pose une question. « Pourquoi eux ? Ils n’avaient rien, chez eux. » Juste derrière elle, Odran s’arrête de creuser.
+          Quand les personnages reviennent, tout le hameau est dehors. On enterre enfin les Orsel, et Odran creuse la tombe. Mira remercie les personnages, puis elle leur pose une question. « Pourquoi eux ? Ils n’avaient rien, chez eux. » Juste derrière elle, Odran s’arrête de creuser.
         </p>
         <p>
           Si les joueurs savent que le coffret était chez Odran, ils doivent décider quoi répondre. Laissez-leur le temps d’en parler.
@@ -337,7 +345,8 @@ export default function Page() {
             {
               quoi: 'Examiner la porte de derrière',
               test: 'Perception ou Crochetage DD 12',
-              suite: 'Un petit loquet est caché dans le cadre de la porte. Il ouvre un panneau de bois, juste à côté. Derrière, sous l’escalier, il y a un réduit où quelqu’un dort, avec une couverture trop courte.'
+              suite: 'Un petit loquet est caché dans le cadre de la porte. Il ouvre un panneau de bois, juste à côté. Derrière, sous l’escalier, il y a un réduit où quelqu’un dort, avec une couverture trop courte. Si les personnages attendent là, Kesta vient se coucher et ils la trouvent sans autre jet.',
+              rate: 'ils ne trouvent rien, à part des traces de pas mouillés qui s’arrêtent devant un mur de bois.'
             },
             {
               quoi: 'Tendre un piège au voleur',
@@ -396,7 +405,7 @@ export default function Page() {
             {
               quoi: 'La convaincre de mentir à Syllandil',
               test: 'Discours DD 13',
-              suite: 'Elle reste à l’auberge, elle arrête de voler et elle décrit à Syllandil des voyageurs qui n’existent pas. L’Attention baisse de 2. Si le jet est raté de peu, l’Attention baisse aussi, mais Syllandil comprendra le mensonge au bout d’une semaine. Kesta se sera enfuie avant.',
+              suite: 'Elle reste à l’auberge, elle arrête de voler et elle décrit à Syllandil des voyageurs qui n’existent pas. L’Attention baisse de 2, ou seulement de 1 s’il manquait de 1 à 4 points.',
               rate: 'elle prend peur et elle s’enfuit. Pour une fois, ce jet raté ne fait pas monter l’Attention.'
             },
             {
@@ -500,7 +509,7 @@ export default function Page() {
             {
               quoi: 'Promettre de chercher ses trois hommes',
               test: 'Discours DD 13',
-              suite: 'Elle garde la caisse jusqu’à ce qu’ils reviennent, et elle laisse passer les chariots. Ra’zzir paie tout et écrit à son client que la caisse est bloquée au col. Si le jet est raté de peu, elle accepte aussi, mais le groupe doit enlever les rochers lui-même et chaque personnage perd 1d6 de Santé.',
+              suite: 'Elle garde la caisse jusqu’à ce qu’ils reviennent, et elle laisse passer les chariots. Ra’zzir paie tout et écrit à son client que la caisse est bloquée au col. S’il manque de 1 à 4 points, elle accepte aussi, mais personne ne l’aidera à enlever les rochers et le groupe y passe la nuit.',
               rate: 'elle laisse passer les deux premiers chariots et garde le troisième avec tout ce qu’il y a dedans. Ra’zzir ne paie plus que quinze septims à l’arrivée.'
             },
             {
@@ -510,7 +519,7 @@ export default function Page() {
             },
             {
               quoi: 'Passer de force',
-              suite: 'Les cinq bergers sont cachés derrière de gros blocs, dix mètres au-dessus de la route, et ils tirent sur le groupe. Ils arrêtent de se battre au premier mort, dans un camp ou dans l’autre.'
+              suite: 'Les cinq bergers sont cachés derrière de gros blocs, dix mètres au-dessus de la route, et ils tirent sur le groupe. Pour les frapper au corps à corps, il faut d’abord passer un tour à grimper. Ils arrêtent de se battre au premier mort, dans un camp ou dans l’autre.'
             }
           ]}
         />
@@ -523,7 +532,7 @@ export default function Page() {
 
         <BookHeading>Passer par le sentier des chèvres</BookHeading>
         <p>
-          Un peu avant les rochers, un sentier quitte la route sur la gauche. Il longe un ravin et rejoint la route plus loin. Le groupe attend la nuit, puis pousse les chariots à la main et sans lumière. Tout le monde fait un jet de Survie DD 12, et il faut que la moitié du groupe réussisse.
+          Un peu avant les rochers, un sentier part sur la gauche, longe un ravin et rejoint la route plus loin. Le groupe attend la nuit, puis pousse les chariots à la main et sans lumière. C’est là que tout le monde fait le jet de Survie DD 12.
         </p>
         <p>
           Si c’est raté, la roue qui grinçait casse et le deuxième chariot tombe dans le ravin. Le groupe passe quand même, mais Ra’zzir ne paie plus que quinze septims à l’arrivée.
@@ -565,6 +574,14 @@ export default function Page() {
         <p>
           Si Bren est fâché et ne veut plus d’eux dans son auberge, tout se passe chez la libraire Nahla, entre les piles de livres.
         </p>
+        <Autrement titre="Si le groupe veut aller à la ruine sans repasser par la ville">
+          <p>
+            Au hameau ou au col, les personnages sont déjà tout près de la borne, et ils auront peut-être envie de continuer. Prévenez-les que le contact leur prépare du matériel. S’ils y vont quand même, sautez cette soirée et rendez-leur 1 point d’Avance. Ils n’ont pas le cadeau du contact.
+          </p>
+          <p>
+            Mira ou la meneuse des bergers leur trouve la même guide, Yara, et fait prévenir le contact. C’est Yara qui leur dit que la grande porte est bouchée et qu’il faut descendre par le puits. Si Salim gardait le dossier, il le leur apportera à la fin du scénario 7.
+          </p>
+        </Autrement>
         <ALire>
           <p>
             Les derniers clients sont montés se coucher. Sous la lanterne de fer, une carte a remplacé les lettres. Elle est couverte de traits de crayon, et quelqu’un a renversé du thé sur la mer. Votre contact pose le doigt sur la ville, suit un chemin presque effacé et s’arrête.
@@ -604,7 +621,7 @@ export default function Page() {
         </p>
         <Autrement titre="Si Nahla remplace le contact">
           <p>
-            Elle leur prête une vieille carte de mines, qui donne +2 à un seul jet de Savoir dans la ruine.
+            Elle leur prête son vieux relevé de mines, qui donne +2 à un seul jet de Savoir dans la ruine.
           </p>
           <p>
             À Sentinelle, si Salim avait caché le dossier dans un chargement de sel, elle l’en a sorti juste avant que le Thalmor vienne fouiller. Elle le rend au groupe.
@@ -622,7 +639,7 @@ export default function Page() {
           « Vous me devez quelque chose, et je ne veux pas d’argent. Je veux un nom. J’ai promis à la femme de Tobin de lui dire qui a fait ça. Vous avez approché ces gens-là de plus près que moi. C’est lequel qui paie les autres ? »
         </p>
         <p>
-          La réponse est Syllandil, l’inquisiteur aux cheveux blancs. Si les joueurs donnent son nom, Riven ira se mettre en danger.
+          La réponse est Syllandil, l’inquisiteur aux cheveux blancs. Si les joueurs donnent son nom, Riven ira se mettre en danger. S’ils en donnent un autre, il voit bien qu’ils mentent, et vous faites comme s’ils avaient refusé.
         </p>
         <Choix
           options={[
@@ -707,10 +724,10 @@ export default function Page() {
           D’abord, la récompense : chaque personnage gagne +1 dans une compétence dont il s’est servi pendant ce chapitre.
         </p>
         <p>
-          Ensuite, calculez l’Avance qui reste. Si le groupe est parti de 4 points, il lui en reste 3 après l’auberge seule, et 2 après le hameau seul ou le col seul. S’il a réglé l’auberge et une autre affaire, il lui reste 1 point. S’il a fait le hameau et le col, il ne lui reste rien. S’il est parti de 3 points, enlevez 1 à ces chiffres. Enlevez aussi les points perdus en chemin.
+          Ensuite, calculez l’Avance qui reste. Partez de 4 points, ou de 3 si le groupe n’avait pas entendu la date. Enlevez 1 pour l’auberge, 2 pour le hameau et 2 pour le col, puis les points perdus en chemin. Si vous tombez en dessous de 0, comptez 0.
         </p>
         <p>
-          Enfin, cochez ce qui s’est passé à votre table.
+          Cochez enfin ce qui s’est passé à votre table.
         </p>
         <Bilan
           lignes={[
@@ -725,7 +742,7 @@ export default function Page() {
             { fait: 'Le groupe n’a rien promis, et aucun berger n’est mort au col.', change: 'Un berger viendra quand même demander des nouvelles. Si le groupe lui dit la vérité, les gens du col l’aideront aussi.', quand: 'Scénarios 6 et 7' },
             { fait: 'Un berger est mort à cause du groupe.', change: 'Aucun berger ne viendra leur parler. Si le groupe s’enfuit par la pente de cailloux près de la ruine, ce sera plus difficile.', quand: 'Scénarios 6 et 7' },
             { fait: 'Le Thalmor a reçu la caisse de Ra’zzir ou le coffret d’Odran.', change: 'Vedran Relas, un envoyé de la province de Morrowind, verra cette livraison dans une liste. Il demandera au groupe s’il savait ce que c’était.', quand: 'Scénario 8' },
-            { fait: 'Le contact, ou Nahla, a fait son cadeau.', change: 'La notice de Celinne ou la carte de mines de Nahla donne +2 à un seul jet de Savoir. Avec les mules de Salim, le voyage se fait sans jet.', quand: 'Scénario 6' },
+            { fait: 'Le contact, ou Nahla, a fait son cadeau.', change: 'La notice de Celinne ou le relevé de mines de Nahla donne +2 à un seul jet de Savoir. Avec les mules de Salim, le voyage se fait sans jet.', quand: 'Scénario 6' },
             { fait: 'Les soldats du Thalmor ont pris les papiers.', change: 'Le groupe connaît le chemin par cœur, mais il a perdu ses preuves contre le Thalmor.', quand: 'Scénario 8' }
           ]}
         />

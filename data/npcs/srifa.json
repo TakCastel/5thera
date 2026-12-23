@@ -12,7 +12,7 @@
     "act": "I",
     "location": "Fort Brisegrès, la cellule d’en face"
   },
-  "summary": "S’rifa est une contrebandière khajiite. Les Khajiits sont un peuple d’hommes-chats. Au début de la campagne, les personnages sont en prison à Fort Brisegrès, et elle est enfermée dans la cellule d’en face. Il y a un passage secret dans les murs du fort. Pendant des années, elle y a caché ses marchandises, et elle payait le gardien Brolin pour qu’il ne dise rien. Il a pris peur et il l’a dénoncée. Depuis, elle se méfie de tout le monde. Elle s’attache pourtant vite aux gens qui la traitent bien. Ça ne l’empêche pas de leur voler des petites choses.",
+  "summary": "S’rifa est une contrebandière khajiite, donc une femme-chat. Au début de la campagne, les personnages sont en prison à Fort Brisegrès, et elle est enfermée dans la cellule d’en face. Elle connaît le fort par cœur. Pendant des années, elle y a fait passer sa marchandise par un passage secret, et elle payait le gardien Brolin pour qu’il ne dise rien. Il a pris peur et il l’a dénoncée.\n\nDepuis, elle se méfie de tout le monde. Elle s’attache pourtant vite aux gens qui la traitent bien, et ça ne l’empêche pas de leur voler des petites choses.",
   "appearance": "C’est une Khajiite maigre d’une trentaine d’années. Son pelage est gris, et il serait plus clair si elle prenait un bain. Elle porte une veste d’homme trop grande, dont elle a recousu la doublure. Elle a une oreille déchirée et de grands yeux jaunes. Elle touche à tout.",
   "voix": "Elle ne dit jamais « je ». Elle dit « S’rifa ». Elle se plaint beaucoup et elle change de sujet quand une question la gêne. « S’rifa a froid. Vous n’avez pas une couverture ? Rien ? » « Non mais vous avez vu l’heure ? On y va ? »",
   "personality": [
@@ -36,7 +36,7 @@
     "Elle se fâche si le groupe est parti sans elle, s’il a donné son nom aux Hauts-Elfes, ou s’il a livré Fenn, le jeune soldat blessé du scénario 2. Elle vend alors sa copie de la carte à Riven Sloane, et c’est lui qui aide le groupe à sa place."
   ],
   "hooks": [
-    "Elle vient réclamer son service au scénario 8. À la capitale, il existe un papier qui permet à n’importe quel soldat de l’arrêter. Elle demande au groupe de le trouver et de le brûler.",
+    "Elle vient réclamer son service au scénario 8. À la capitale, il existe un papier qui permet à n’importe quel soldat de l’arrêter. Elle demande au groupe de le trouver et de le brûler. S’il refuse, elle se paie autrement et vend l’adresse de sa cachette à une dame aux gants fins. Elle ne sait pas que c’est une espionne du Thalmor.",
     "Quand elle dit au revoir au groupe, à la fin du scénario 3, elle vole un petit objet à un personnage. Notez lequel. Elle vient le rendre au scénario 15, affreusement gênée."
   ],
   "connections": [

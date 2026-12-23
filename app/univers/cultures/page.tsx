@@ -68,7 +68,7 @@ const ELFES: readonly Peuple[] = [
     texte: [
       'Ils viennent de Morrowind, au nord-est. Ils ont la peau grise et les yeux rouges. Le pays est dirigé par quelques familles très puissantes, les Grandes Maisons. En ce moment, la plus forte s’appelle Redoran.',
       'Au début de la Quatrième Ère, il y a un peu plus de deux siècles, le grand volcan du pays a explosé. On appelle cette catastrophe l’Année rouge. Beaucoup d’Elfes noirs ont dû partir, et leurs familles vivent encore à l’étranger, souvent dans les quartiers pauvres.',
-      'Les ancêtres comptent énormément pour eux. On garde leurs cendres et on leur demande conseil. Les Elfes noirs prient aussi trois Princes daedriques, Azura, Boethia et Mephala. Ce sont des êtres aussi puissants que des dieux, et ailleurs on les prend pour des démons. Ça n’aide pas les Elfes noirs à se faire aimer de leurs voisins.'
+      'Chez eux, les ancêtres comptent énormément. On garde leurs cendres et on leur demande conseil. Les Elfes noirs prient aussi trois Princes daedriques, Azura, Boethia et Mephala. Ce sont des êtres aussi puissants que des dieux, et ailleurs on les prend pour des démons. Ça n’aide pas les Elfes noirs à se faire aimer de leurs voisins.'
     ],
     table:
       'Si vous jouez un Elfe noir, choisissez s’il a grandi en Morrowind ou en exil. Ensuite, imaginez qu’il parle à ses ancêtres le soir. Qu’est-ce qu’ils pensent des gens avec qui il voyage ?'
@@ -180,7 +180,7 @@ export default function Page() {
       <BookSection title="Qui commande à Tamriel">
         <BookHeading>L’Empire</BookHeading>
         <p>
-          L’Empire est dirigé par un empereur, qui vit dans la capitale, la Cité impériale. Il ne décide pas de tout. Il est entouré d’une assemblée de gens puissants, le Conseil des Anciens. Il a besoin de son accord pour lever un impôt, par exemple. Quand il n’y a plus d’empereur, c’est le Conseil qui gouverne.
+          L’Empire est dirigé par un empereur, qui vit dans la capitale, la Cité impériale. Mais il ne décide pas de tout. S’il veut lever un impôt, par exemple, il lui faut l’accord du Conseil des Anciens, une assemblée de gens puissants. Et quand il n’y a plus d’empereur, c’est ce Conseil qui gouverne.
         </p>
         <p>
           La plupart des gens ne verront jamais l’empereur. Pour eux, l’Empire, c’est surtout le soldat fatigué qui garde le pont. Il fait partie de la Légion, l’armée impériale. Elle surveille les routes et les forts, et elle manque d’hommes.
@@ -197,20 +197,20 @@ export default function Page() {
         </p>
         <BookHeading>Le Domaine aldmeri</BookHeading>
         <p>
-          C’est donc le royaume des Hauts-Elfes, gouverné par le Thalmor. En plus de leurs îles, il contrôle Val-Boisé, le pays des Elfes des bois, et il a beaucoup d’influence chez les Khajiits.
+          C’est le royaume des Hauts-Elfes, celui que gouverne le Thalmor. En plus de ses îles, il contrôle Val-Boisé, le pays des Elfes des bois, et il a beaucoup d’influence chez les Khajiits.
         </p>
         <p>
           Depuis le traité de paix, le Thalmor a le droit d’envoyer des justiciers dans l’Empire. Ce sont des soldats qui arrêtent ceux qui prient Talos. Ils en profitent parfois pour emmener d’autres gens, et les gardes de l’Empire ont l’ordre de les laisser faire.
         </p>
         <p>
-          Il a aussi des espions habillés comme tout le monde, qui écoutent et qui paient les bavards. Votre personnage en a peut-être croisé un sans le savoir.
+          Le Thalmor a aussi des espions habillés comme tout le monde, qui écoutent et qui paient les bavards. Votre personnage en a peut-être croisé un sans le savoir.
         </p>
         <BookHeading>Les gens du coin</BookHeading>
         <p>
           Dans la vie de tous les jours, ceux qui comptent sont beaucoup plus proches. Il y a le percepteur qui passe chaque automne prendre l’impôt, et la capitaine du port qui décide quel bateau peut décharger.
         </p>
         <p>
-          Il y a aussi des gens prêts à rendre service. Une prêtresse cache parfois un fugitif dans sa réserve, et certains passeurs font traverser la rivière sans demander les papiers. Si votre personnage a des ennuis, c’est chez eux qu’il faut aller.
+          Il y a aussi des gens prêts à rendre service. Certaines prêtresses cachent un fugitif dans leur réserve, et certains passeurs font traverser la rivière sans demander les papiers. Si votre personnage a des ennuis, c’est chez eux qu’il faut aller.
         </p>
       </BookSection>
 
@@ -222,7 +222,7 @@ export default function Page() {
           Un jour, il y a des milliers d’années, ils ont tous disparu au même moment. On n’a jamais su pourquoi. Leurs villes sont vides, mais leurs machines marchent encore, et certaines attaquent ceux qui entrent.
         </p>
         <p>
-          Des pilleurs y descendent quand même, parce que le métal dwemer se vend très cher. L’Empire n’aime pas ce commerce et il le surveille. Il se fait donc surtout en cachette, et beaucoup de contrebandiers en vivent.
+          Des pilleurs y descendent quand même, parce que le métal dwemer se vend très cher. L’Empire surveille ce commerce de près, alors il se fait surtout en cachette, et beaucoup de contrebandiers en vivent.
         </p>
       </BookSection>
 

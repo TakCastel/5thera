@@ -124,6 +124,9 @@ export default function Page() {
           La convocation accuse le groupe de posséder des « reliques illégales ». C’est surtout un prétexte pour les faire venir au palais. Caeso, lui, a très envie d’entendre leur histoire.
         </p>
         <p>
+          Si les joueurs décident de ne pas y aller, Caeso revient les chercher à l’auberge avec deux gardes, et il s’excuse encore plus.
+        </p>
+        <p>
           Derrière eux, une femme élégante aux gants fins s’est arrêtée devant un étalage. C’est l’espionne du Thalmor, et elle les suit depuis la porte. N’en parlez pas aux joueurs tant que personne ne se retourne.
         </p>
         <Choix
@@ -140,17 +143,20 @@ export default function Page() {
             {
               quoi: 'Vérifier si on les suit',
               test: 'Perception DD 13',
-              suite: 'Ils remarquent la femme aux gants fins. Ils peuvent la semer dans les ruelles, ou la suivre à leur tour. S’ils la suivent, ils la voient le soir devant le palais, à la sortie des bureaux. Un petit employé lui donne une enveloppe et s’en va très vite.',
+              suite: 'Ils remarquent la femme aux gants fins. Ils peuvent la semer dans les ruelles, ou la suivre à leur tour. S’ils la suivent, ils la voient le soir devant le palais, à la sortie des bureaux. Un petit employé lui donne une enveloppe et s’en va très vite. S’ils le rattrapent et l’emmènent chez Caeso, jouez tout de suite « Les aveux de Tullus ». S’ils attrapent la femme, les gardes la relâchent au bout d’une heure, parce qu’elle fait partie de la délégation des Hauts-Elfes. Mais elle est repérée, et elle ne viendra pas fouiller leurs affaires.',
               rate: 'ils ne voient personne. Dites que la rue a l’air tranquille.'
             }
           ]}
         />
         <RuleBox title="Ce que fait l’espionne la nuit suivante" label="Pour le MJ">
           <p>
-            Si personne ne l’a semée, l’espionne attend la nuit entre les deux jours de visites. Elle fouille alors leur cave, ou leur chambre d’auberge s’ils n’ont pas loué de cave. Elle recopie tout ce qu’elle trouve et remet chaque chose à sa place. Au matin, il ne manque rien.
+            Si personne ne l’a semée ni attrapée, l’espionne attend la nuit entre les deux jours de visites. Elle fouille alors leur cave, ou leurs bagages à l’auberge s’ils n’ont pas loué de cave. Elle recopie tout ce qu’elle trouve et remet chaque chose à sa place. Au matin, il ne manque rien.
           </p>
           <p>
-            Si la tablette était là, le Thalmor connaît maintenant la route de Masser. Notez-le, ça comptera au scénario 14.
+            Si quelqu’un monte la garde, ou si les personnages dorment avec leurs plans sous la chemise, elle repart sans rien.
+          </p>
+          <p>
+            Si elle a trouvé la tablette, le Thalmor connaît maintenant la route de Masser. Notez-le, ça comptera au scénario 14.
           </p>
         </RuleBox>
 
@@ -249,7 +255,7 @@ export default function Page() {
 
         <BookHeading>Il manque une pierre pour faire voler le navire</BookHeading>
         <p>
-          Serena demande qu’on lui lise le passage du journal qui explique comment le navire décolle. On y apprend qu’il faut deux cristaux d’éthérium. Prenez le temps de bien les expliquer aux joueurs, parce que tout le monde les confond.
+          Serena demande qu’on lui lise le passage du journal qui explique comment le navire décolle. On y apprend qu’il faut deux cristaux d’éthérium. Expliquez-les bien aux joueurs, tout le monde les confond.
         </p>
         <p>
           <strong>Le petit cristal</strong> s’appelle la clé. C’est le fragment de l’Airain creux, gros comme un pouce. Il ouvre une machine qui se trouve sur Masser. Le journal ne dit pas laquelle.
@@ -283,7 +289,10 @@ export default function Page() {
         </p>
         <RuleBox title="Comment se passent les visites" label="Règle">
           <p>
-            Dessinez quatre cases devant les joueurs : deux matins et deux après-midi. Chaque visite coche une case. Il y a cinq personnes et seulement quatre cases, donc il faudra renoncer à quelqu’un ou se séparer en deux groupes.
+            Dessinez quatre cases devant les joueurs : deux matins et deux après-midi. Chaque visite coche une case. Il y a cinq personnes et seulement quatre cases, donc il faudra sans doute renoncer à quelqu’un.
+          </p>
+          <p>
+            Les personnages peuvent aussi se séparer et faire deux visites pendant la même case. Mais leurs preuves ne sont pas à deux endroits à la fois. Demandez-leur qui emporte quoi.
           </p>
           <p>
             Pendant la visite, la personne explique ce qu’elle veut et ce qu’elle donne. Un encadré vous le résume à chaque fois. Si les joueurs sont d’accord, demandez un jet de Discours DD 13 pour conclure.
@@ -381,11 +390,15 @@ export default function Page() {
           options={[
             {
               quoi: 'Lui montrer sa lettre en privé',
-              suite: 'Il pose la main dessus et ne la retire plus. Cette lettre prouve qu’il a fait cacher un témoin, et il ferait beaucoup pour qu’elle ne sorte pas de la pièce. Mais si le groupe la lit sur une place publique, l’accord est rompu.'
+              suite: 'Il pose la main dessus et ne la retire plus. Cette lettre prouve qu’il a fait cacher un témoin. Si le groupe la lui rend, il signe l’accord sans jet. Si le groupe s’en sert pour le menacer, il signe aussi, mais il ajoute une condition, comme après un jet raté de peu. Et si quelqu’un la lit un jour sur une place publique, l’accord est rompu.'
             },
             {
               quoi: 'Lui parler d’Ammar',
               suite: 'Il ne ment pas. « Oui, je l’ai fait enfermer. C’était un homme en prison ou une guerre. J’ai mal dormi et j’ai signé. Est-ce qu’il est vivant ? » Il avoue aussi qu’il a inventé l’histoire de l’incendie. Ensuite, il a envoyé un homme se renseigner sur les prisonniers du fort. C’est comme ça que le garde de la porte avait leur description dans sa manche. Il s’excuse et reprend une poire.'
+            },
+            {
+              quoi: 'Lui donner une fausse tablette',
+              suite: 'Daro n’est pas arrivé là en croyant les gens sur parole. Il fait monter un vieux graveur du palais, qui gratte le métal avec son ongle et secoue la tête. « Vous avez bien fait d’essayer, dit Daro. L’autre, maintenant. » Le groupe a -2 pour conclure avec lui.'
             }
           ]}
         />
@@ -499,7 +512,7 @@ export default function Page() {
           options={[
             {
               quoi: 'Poser le papier en cachette',
-              suite: 'Il suffit de trouver une excuse pour passer au bureau. On ne lance pas le dé et on ne coche pas de case. Caeso leur sert un thé pendant qu’ils font ça dans son dos.'
+              suite: 'Il suffit de trouver une excuse pour passer au bureau. On ne lance pas le dé et on ne coche pas de case. Caeso leur sert un thé pendant qu’ils font ça dans son dos. Le soir même, quelqu’un vient au rendez-vous : lisez « Qui vend des noms au Thalmor ? », un peu plus bas.'
             },
             {
               quoi: 'Mettre Caeso dans le secret',
@@ -511,6 +524,11 @@ export default function Page() {
             }
           ]}
         />
+        <Autrement titre="Si le groupe a déjà démasqué le traître">
+          <p>
+            Silene n’a plus besoin de son piège. Elle est vexée d’avoir été plus lente qu’eux, et elle signe l’accord sans jet.
+          </p>
+        </Autrement>
         <Autrement titre="Si l’espionne du Thalmor connaît leur cachette">
           <p>
             Silene les prévient qu’une dame aux gants fins a posé des questions sur eux dans le quartier. Si on est encore le premier jour, ils ont le temps de déménager leurs affaires avant la fouille. Ça leur coûte 1 case.
@@ -577,7 +595,7 @@ export default function Page() {
           Après deux ou trois visites, les joueurs vont s’apercevoir que ça coince. Vedran veut emporter une copie du journal, et Serena l’interdit. Calara ne veut voir personne du Collège des Murmures, et Silene en fait partie.
         </p>
         <p>
-          Ils peuvent bien sûr choisir un camp et dire non à l’autre. C’est honnête, mais ils auront un allié de moins. Il y a aussi deux autres solutions.
+          Ils peuvent choisir un camp et dire non à l’autre. Ils auront un allié de moins. Il y a aussi deux autres solutions.
         </p>
         <Choix
           options={[
@@ -589,8 +607,8 @@ export default function Page() {
               quoi: 'Réunir les deux rivaux',
               test: 'Discours DD 13',
               prix: '1 case',
-              suite: 'Laissez-les se disputer un peu, puis demandez aux joueurs ce qu’ils proposent. Vedran pourrait lire le journal sur le chantier, sous les yeux de Caeso. Silene pourrait surveiller les environs, loin des ouvriers de Calara. Ce jet remplace les deux autres : s’il réussit, les deux rivaux signent.',
-              rate: 'les deux rivaux s’en vont chacun de leur côté. Il faudra choisir.'
+              suite: 'Laissez-les se disputer un peu, puis demandez aux joueurs ce qu’ils proposent. Vedran pourrait lire le journal sur le chantier, sous les yeux de Caeso. Silene pourrait surveiller les environs, loin des ouvriers de Calara. Ce jet remplace les deux autres : s’il réussit, les deux rivaux signent. Le groupe a un seul +2, s’il apporte une preuve qui compte pour l’un des deux.',
+              rate: 'les deux rivaux s’en vont chacun de leur côté. Si l’un d’eux avait déjà signé, son accord tient toujours. L’autre ne signera plus.'
             }
           ]}
         />
@@ -601,8 +619,13 @@ export default function Page() {
           Cette enquête n’est pas obligatoire. Jouez-la si les joueurs s’y intéressent, parce que Caeso ou Silene leur ont parlé d’un traître au palais. Le coupable est Tullus, le greffier du bureau d’à côté. Il y a trois pistes, et une seule suffit pour le trouver.
         </p>
         <p>
-          <strong>Le faux rendez-vous de Silene.</strong> Si le groupe a posé le papier sur le bureau de Caeso, trois hommes du Thalmor viennent au rendez-vous le soir même. Le traître a donc lu ce papier. Or, à part Caeso, une seule personne a la clé de ce bureau, et c’est Tullus. Caeso n’avait jamais voulu y penser, parce que c’est son ami.
+          <strong>Le faux rendez-vous de Silene.</strong> Si le groupe a posé le papier sur le bureau de Caeso, trois hommes payés par le Thalmor viennent au rendez-vous le soir même, au bout d’un quai du Front de mer. Le traître a donc lu ce papier. Or, à part Caeso, une seule personne a la clé de ce bureau, et c’est Tullus. Caeso n’avait jamais voulu y penser, parce que c’est son ami.
         </p>
+        <Autrement titre="Si les joueurs veulent attraper ces trois hommes">
+          <p>
+            Ce sont des costauds payés à la soirée. Chacun a 8 de Santé, 11 de Garde, 11 d’Attaque et fait 1d6 dégâts. Ils s’enfuient dès que l’un d’eux est à terre. Celui qu’on attrape ne sait pas grand-chose : un monsieur très correct lui a donné l’heure et l’endroit par écrit, sans une faute.
+          </p>
+        </Autrement>
         <p>
           <strong>La femme aux gants fins.</strong> Si le groupe l’a suivie le premier soir, il a vu un petit employé lui donner une enveloppe. En passant devant le bureau du greffier, les personnages le reconnaissent.
         </p>
@@ -666,7 +689,7 @@ export default function Page() {
         </p>
         <Autrement titre="S’ils choisissent Serena ou Daro sans être allés les voir">
           <p>
-            C’est possible. Caeso va porter leur demande dans la nuit. Le groupe fait le jet de Discours DD 13, sans aucun bonus.
+            C’est possible. Caeso va porter leur demande dans la nuit. Le groupe fait le jet de Discours DD 13, sans aucun bonus. S’il est vraiment raté, choisissez un autre allié qui a signé. S’il n’y en a pas, lisez le cas suivant.
           </p>
         </Autrement>
         <Autrement titre="S’ils refusent tout le monde ou s’ils n’ont aucun accord">
@@ -707,7 +730,7 @@ export default function Page() {
           Il a une autre bonne nouvelle. Depuis deux siècles, l’Empire garde dans un hangar du lac une grande carcasse de métal dwemer, et personne n’a jamais su ce que c’était. Elle ressemble beaucoup au navire des plans. Des artificiers vont aller vérifier. Si c’est bien ça, une partie du navire est déjà construite.
         </p>
         <p>
-          La mauvaise nouvelle, c’est que cette caisse appartenait au Thalmor. Il savait qu’on la lui avait prise à Anvil, mais il ignorait dans quel entrepôt elle était. Or, la semaine dernière, la page que tient Caeso est passée par le bureau de Tullus, qui l’a recopiée et vendue. L’ennemi connaît donc le numéro. Et Anvil est à huit jours de route.
+          La mauvaise nouvelle, c’est que cette caisse appartenait au Thalmor. Il savait qu’on la lui avait prise à Anvil, mais il ignorait dans quel entrepôt elle était. Or, la semaine dernière, la page que tient Caeso est passée par le bureau de Tullus, qui l’a recopiée et vendue. L’ennemi connaît donc le numéro. Et Anvil est à huit jours de route. Caeso a déjà envoyé un cavalier au capitaine du port, avec l’ordre de garder cet entrepôt avant tout le reste.
         </p>
         <Autrement titre="Si le groupe n’a pas démasqué Tullus">
           <p>
@@ -785,7 +808,7 @@ export default function Page() {
           Il leur donne ensuite le papier qui doit leur ouvrir l’entrepôt. C’est l’allié principal qui l’a préparé. Notez lequel c’est, on le leur demandera à Anvil : un sauf-conduit de Serena, un ordre scellé de Daro, une réquisition de Calara, une plainte de Vedran au nom de Morrowind, ou un très beau faux de Silene.
         </p>
         <p>
-          Prévenez les joueurs qu’ils devront attendre quelques jours sur place. La caisse est arrivée à Anvil avec de faux papiers, alors la douane ne l’ouvrira pour personne sans un ordre de la légate Serena. Or Serena vient de partir faire le tour des forts de l’ouest. Caeso va la chercher, lui faire signer cet ordre et l’apporter à Anvil. Le groupe part devant pour garder un œil sur l’entrepôt.
+          Prévenez les joueurs qu’ils devront attendre quelques jours sur place. La caisse est arrivée à Anvil avec de faux papiers, alors la douane ne l’ouvrira pour personne sans un ordre de la légate Serena. Or Serena est partie juste après le vote faire le tour des forts de l’ouest, avant que quelqu’un pense à le lui demander. Caeso va la rattraper, lui faire signer cet ordre et l’apporter à Anvil. Le groupe part devant pour garder un œil sur l’entrepôt.
         </p>
         <Autrement titre="Si le groupe n’a pas d’allié officiel">
           <p>

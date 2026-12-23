@@ -12,8 +12,8 @@
     "act": "III",
     "location": "Le bastion, la forteresse du groupe"
   },
-  "summary": "Irius est un savant. Il étudie les Mananautes, des explorateurs que l’Empire envoyait autrefois vers les lunes. Ses collègues se moquent de lui depuis vingt ans. Au scénario 10, le Thalmor, le parti des Hauts-Elfes, lance contre l’Empire un géant de métal appelé le Numidium. Irius est le seul à comprendre comment l’arrêter : il faut aller sur la lune et y réveiller une très vieille machine. C’est donc lui qui dirige la construction du navire. On a enfin besoin de lui. Il est ravi, et il a très peur.",
-  "appearance": "C’est un grand Impérial maigre et voûté, d’une quarantaine d’années. Il est mal rasé et il a les yeux cernés derrière des lunettes rayées. Il transporte tellement de livres que ses poches pendent. Il marche en parlant, et bon courage pour le faire asseoir.",
+  "summary": "Irius est un savant. Il étudie les Mananautes, des explorateurs que l’Empire envoyait autrefois vers les lunes, et ça fait vingt ans que ses collègues se moquent de lui.\n\nAu scénario 10, le Thalmor, le parti qui gouverne les Hauts-Elfes, lance contre l’Empire un géant de métal, le Numidium. Irius est le seul à savoir comment l’arrêter. Il faut aller sur la lune et y réveiller une très vieille machine. On lui confie donc le chantier du navire volant. Pour la première fois de sa vie, on a besoin de lui. Il est ravi, et il a très peur.",
+  "appearance": "C’est un grand Impérial maigre et voûté, d’une soixantaine d’années. Il est mal rasé et il a les yeux cernés derrière des lunettes rayées. Il transporte tellement de livres que ses poches pendent. Il marche en parlant, et bon courage pour le faire asseoir.",
   "voix": "Il parle vite. Il commence par la fin, puis il revient en arrière. « On ne peut pas partir mardi. Pardon. Je veux dire que j’ai refait le calcul, et mardi, c’est trop tôt. »",
   "personality": [
     "Précis",
@@ -32,7 +32,7 @@
   "useInPlay": [
     "Faites aimer Irius à vos joueurs dès le scénario 10. Il s’excuse sans arrêt et il dit merci à tous les ouvriers. Il peut mourir au scénario 11 pendant un essai du navire, et il faut que ça leur fasse quelque chose.",
     "Il dit toujours la vérité sur les dangers du voyage, même quand on lui ordonne de se taire. Servez-vous de lui pour prévenir les joueurs.",
-    "Sur la lune, il reste à bord pour surveiller le navire. Il parle quand même au groupe, parce que sa voix sort du fragment, le petit cristal bleu que les personnages emportent avec eux."
+    "Sur la lune, il se foule la cheville dès le premier saut et il doit rester à bord. Il parle quand même au groupe, parce que sa voix sort du fragment, le petit cristal bleu que les personnages emportent avec eux."
   ],
   "hooks": [
     "Un officier lui reproche de faire peur à tout le monde avec ses calculs. Irius ne sait pas se défendre. Voyez si un personnage le fait pour lui.",

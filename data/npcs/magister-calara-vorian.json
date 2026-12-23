@@ -12,7 +12,7 @@
     "act": "III",
     "location": "Cité impériale, atelier du Synode"
   },
-  "summary": "Calara est magistère au Synode, l’une des deux grandes écoles de mages de l’Empire. Elle étudie depuis quarante ans l’éthérium, un cristal bleu rempli d’énergie, si rare qu’elle n’en a jamais eu plus d’un grain. Au scénario 8, les personnages lui en apportent un morceau gros comme le pouce, au fond d’un sac. Ils cherchent quelqu’un pour les aider à construire un navire volant. Elle a les ouvriers qu’il leur faut, et elle a très envie d’étudier leur cristal. Elle a aussi un règlement pour tout, et il rend les gens fous.",
+  "summary": "Calara est magistère au Synode, l’une des deux grandes écoles de mages de l’Empire. Elle étudie depuis quarante ans l’éthérium, un cristal bleu plein d’énergie, si rare qu’elle n’en a jamais eu plus d’un grain. Au scénario 8, les personnages lui en apportent un morceau gros comme le pouce, au fond d’un sac.\n\nIls cherchent quelqu’un pour les aider à construire un navire volant. Elle a les ouvriers qu’il leur faut, et elle a très envie d’étudier leur cristal. Elle a aussi un règlement pour tout, et il rend les gens fous.",
   "appearance": "C’est une Bretonne maigre et très droite, d’une soixantaine d’années. Sa robe grise est brodée de signes de protection et son bonnet est toujours de travers. Elle a de petites brûlures plein les avant-bras. Quand une chose l’intéresse, elle se penche dessus et elle oublie les gens autour.",
   "voix": "Elle est précise et impatiente. Elle croit demander gentiment, mais elle donne des ordres. Si on lui parle de son travail, elle s’adoucit. « Non, reposez ça. Plus doucement. Voilà, merci. Vous voyez la petite lueur, là, sur le bord ? »",
   "personality": [
@@ -31,7 +31,7 @@
   ],
   "useInPlay": [
     "Au scénario 8, elle veut faire un essai de magie sur le cristal, tout de suite. Dites aussi aux joueurs qu’elle ne supporte pas les gens du Collège des Murmures. Si l’un d’eux approche de ses ouvriers, elle les rappelle tous le jour même.",
-    "À partir du scénario 11, elle vit sur le chantier du navire, puis elle embarque avec le groupe. Ses trois élèves, Aude, Corvus et Tibère, la suivent partout.",
+    "À partir du scénario 11, elle vit sur le chantier du navire. Elle garde le petit cristal sur elle dans un coffret de plomb, même pour dormir, et elle le rend au groupe au moment du départ. Ensuite, elle embarque avec lui. Ses trois élèves, Aude, Corvus et Tibère, la suivent partout.",
     "Irius, le savant qui a eu l’idée du voyage, peut mourir au scénario 11. Dans ce cas, c’est elle qui lit ses notes à voix haute pendant la traversée. Faites-la s’arrêter un moment de temps en temps, parce qu’elle l’aimait bien."
   ],
   "hooks": [

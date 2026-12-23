@@ -351,6 +351,9 @@ export default function Page() {
             }
           ]}
         />
+        <p>
+          Si les joueurs pensent à fermer les deux écoutilles, c’est une bonne idée. Les démons mettront un tour à les ronger avant d’entrer dans la coursive. Notez-le pour le combat.
+        </p>
       </BookSection>
 
       <BookSection title="Des démons attaquent le navire">
@@ -392,7 +395,7 @@ export default function Page() {
             },
             {
               quoi: 'Bloquer la coursive',
-              suite: 'Le couloir est si étroit qu’un seul personnage suffit à empêcher les bêtes d’atteindre les mages. Si personne n’y va, Tibère est gravement blessé à la fin du deuxième tour. Il survivra, mais il ne pourra plus aider les autres mages cette nuit.'
+              suite: 'Le couloir est si étroit qu’un seul personnage suffit à empêcher les bêtes d’atteindre les mages. Si personne n’y va, Tibère est gravement blessé à la fin du deuxième tour, ou du troisième si les écoutilles étaient fermées. Il survivra, mais il ne pourra plus aider les autres mages cette nuit.'
             },
             {
               quoi: 'Sortir le fragment de son coffret',
@@ -408,13 +411,13 @@ export default function Page() {
             Il y a trop de diablotins pour les compter un par un. On les regroupe en nuées, et une nuée se joue comme un seul adversaire. À la fin de chaque tour, s’il reste au moins une nuée sur le navire, la Coque perd 1 point.
           </p>
           <p>
-            <strong>Tour 1.</strong> Les diablotins arrivent. Mettez une nuée pour deux personnages, en arrondissant au-dessus. Un groupe de trois personnages en affronte donc deux.
+            <strong>Tour 1.</strong> Les diablotins arrivent. Mettez une nuée pour deux personnages, en arrondissant au-dessus. Un groupe de cinq personnages en affronte donc trois. Placez-en une dans la coursive et les autres sur le pont.
           </p>
           <p>
-            <strong>Tour 2.</strong> L’officier sort du trou et se pose à l’arrière du pont. À la fin du tour, Tibère est blessé si personne ne protège les mages.
+            <strong>Tour 2.</strong> L’officier sort du trou et se pose à l’arrière du pont. À la fin du tour, Tibère est blessé si personne ne protège les mages et si les écoutilles étaient ouvertes.
           </p>
           <p>
-            <strong>Tour 3.</strong> Une nouvelle nuée sort du trou, sauf si les joueurs ont réussi à le refermer. L’officier est descendu et il arrive devant la porte de la chambre du cœur.
+            <strong>Tour 3.</strong> Une nouvelle nuée arrive sur le pont, sauf si les joueurs ont refermé le trou en se débarrassant de l’officier. L’officier est descendu et il arrive devant la porte de la chambre du cœur.
           </p>
           <p>
             <strong>Tour 4.</strong> L’officier grave sa marque sur la porte et s’en va avec toutes ses bêtes. Le combat est fini.
@@ -442,7 +445,7 @@ export default function Page() {
             },
             {
               quoi: 'Le provoquer en duel',
-              suite: 'Pour un Drémora, refuser un duel serait une honte. Il s’arrête, se bat contre ce seul personnage et oublie la porte. C’est un bon moyen de gagner du temps. Il se remet en marche si son adversaire tombe ou abandonne, ou si quelqu’un d’autre se mêle du combat.'
+              suite: 'Pour un Drémora, refuser un duel serait une honte. Il s’arrête, se bat contre ce seul personnage et oublie la porte. Si ce personnage est encore debout à la fin du quatrième tour, l’officier le salue et repart avec ses bêtes sans rien graver. Il se remet en marche vers la porte si son adversaire tombe ou abandonne, ou si quelqu’un d’autre se mêle du combat.'
             },
             {
               quoi: 'Le rejeter dans le trou',
@@ -523,6 +526,9 @@ export default function Page() {
         </p>
         <p>
           Commencez par ce jet-là. S’il est raté, même d’un seul point, il ne coûte ni Coque ni Santé. Vous jouez à la place la scène « La corde commence à casser », juste après. Faites ensuite les deux autres jets.
+        </p>
+        <p>
+          Les joueurs vont proposer d’attacher Helvion avec deux cordes, ou de tenir la corde à deux. Accordez +2 à ce jet, comme pour n’importe quelle aide. Mais le bord de la coque coupe, et il usera deux cordes aussi bien qu’une.
         </p>
         <Choix
           titre="Les trois postes de la réparation"

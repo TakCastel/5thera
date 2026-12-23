@@ -10,7 +10,7 @@
     "act": "I",
     "location": "Fort Brisegrès, la salle des casiers"
   },
-  "summary": "Elyndor est un espion du Thalmor, le parti qui gouverne les Hauts-Elfes. On l’envoie quand il faut entrer quelque part sans se battre. Il a fait du théâtre dans sa jeunesse et il adore toujours se déguiser. Au scénario 1, le Thalmor attaque Fort Brisegrès, la prison où sont enfermés les personnages. Elyndor doit y reprendre « le dossier », trois feuilles volées qui révèlent un secret de son camp. On lui a interdit de les lire, et il a très peur de mourir pour elles.",
+  "summary": "Elyndor est un espion du Thalmor, le parti qui gouverne les Hauts-Elfes. On l’envoie quand il faut entrer quelque part sans se battre. Il a fait du théâtre dans sa jeunesse, et il adore toujours se déguiser.\n\nAu scénario 1, pendant que ses collègues attaquent Fort Brisegrès, la prison où sont enfermés les personnages, il doit y retrouver « le dossier ». Ce sont trois feuilles volées qui révèlent un secret de son camp. On lui a interdit de les lire, et il n’a aucune envie de mourir pour elles.",
   "appearance": "C’est un jeune Haut-Elfe, petit pour son peuple. Il cache une armure légère sous une cape de marchand un peu usée. Il sourit facilement et il a un visage aimable, qu’on oublie dès qu’il a tourné le coin de la rue.",
   "voix": "Il parle bas et avec bonne humeur. Plus il a peur, plus il bavarde. « Attendez, attendez. On peut sûrement s’entendre. » « Merci, c’est très gentil à vous. »",
   "personality": [
@@ -23,7 +23,7 @@
     "Il ne veut pas qu’on se souvienne de son visage. Un espion que tout le monde reconnaît ne trouve plus de travail."
   ],
   "secrets": [
-    "Un mois avant l’attaque, il s’est déguisé en marchand et il a acheté un plan du fort au gardien Brolin. Le plan montre un passage secret dans les murs, et c’est par là qu’il entre.",
+    "Un mois avant l’attaque, il s’est déguisé en marchand et il a acheté un plan du fort au gardien Brolin. Le plan montre un passage secret dans les murs, et c’est par là qu’il arrive jusqu’aux casiers des prisonniers.",
     "On lui a répété de ne jamais ouvrir le dossier. Depuis, il en meurt d’envie.",
     "Il a sur lui une liste de marchands de Haltevoie et de Sentinelle, les deux grandes villes de l’acte II. Ils vendent au Thalmor des morceaux de machines fabriquées par les Dwemers, un peuple disparu."
   ],

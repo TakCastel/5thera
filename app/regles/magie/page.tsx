@@ -176,7 +176,7 @@ export default function Page() {
 
         <BookHeading>Quand l’autre résiste</BookHeading>
         <p>
-          Parfois, vous lancez un sort sur quelqu’un qui n’est pas d’accord. C’est lui qui peut rendre le sort plus difficile. Prenez le DD du sort. Calculez ensuite 10 + la compétence qui lui sert à résister, que le MJ vous donne. Gardez le plus haut des deux chiffres.
+          Parfois, vous lancez un sort sur quelqu’un qui n’est pas d’accord. S’il est très fort, il peut rendre le sort plus difficile. Prenez le DD du sort. Calculez ensuite 10 + la compétence qui lui sert à résister, que le MJ vous donne. C’est le plus haut des deux chiffres qu’il faut atteindre.
         </p>
         <p>
           Par exemple, un officier furieux vous fonce dessus et vous voulez le calmer avec le sort Apaisement. C’est un sort majeur, donc son DD est de 15. L’officier a +4, ce qui donne 14. 15 est plus haut que 14, il faut donc faire 15.
@@ -234,7 +234,7 @@ export default function Page() {
           Elle marche seulement sur ceux qui ont un esprit. Dans les vieilles ruines, vous rencontrerez des machines qui montent la garde. Elles ne pensent pas, donc l’Illusion ne leur fait rien.
         </p>
         <p>
-          Beaucoup de gens se méfient des illusionnistes. On ne sait jamais ce qu’ils vous ont déjà fait croire.
+          Beaucoup de gens se méfient des illusionnistes, parce qu’on ne sait jamais ce qu’ils vous ont déjà fait croire.
         </p>
         <Sorts liste={ILLUSION} />
 
@@ -283,13 +283,13 @@ export default function Page() {
 
       <BookSection title="Préparer une potion">
         <p>
-          Pas besoin d’être mage pour préparer une potion. Il faut les bonnes plantes, une heure de calme, et réussir un test de Survie ou de Guérison DD 12. Ça vous donne une potion. Ça ne coûte pas de Magie.
+          Pas besoin d’être mage pour préparer une potion. Il faut les bonnes plantes et une heure de calme. Faites ensuite un test de Survie ou de Guérison DD 12. Si vous réussissez, vous avez une potion, et ça ne vous a pas coûté de Magie.
         </p>
         <p>
           Celui qui boit une potion ordinaire récupère 1d6 points de Santé, ou 3 points de Magie. Ça dépend de la potion, et vous choisissez laquelle vous préparez. En plein combat, la boire prend votre action.
         </p>
         <p>
-          Une potion ne soigne pas les Blessures. Une Blessure, c’est ce qu’on reçoit quand on tombe à 0 point de Santé, et il faut une nuit sûre pour la soigner.
+          Comme les sorts, une potion ne soigne pas les Blessures, celles qu’on reçoit quand on tombe à 0 point de Santé. Pour ça, il faut une nuit sûre.
         </p>
       </BookSection>
 

@@ -10,7 +10,7 @@
     "act": "I",
     "location": "Puits-Maigre, la forge"
   },
-  "summary": "Hadring est le forgeron de Puits-Maigre, le village où les personnages se réfugient au scénario 3. C’est chez lui qu’ils peuvent trouver des armes. Il vient de Bordeciel, un pays froid du nord, et il y vivait avec son petit frère. Ce frère priait Talos, un dieu que le Thalmor a fait interdire. Le Thalmor, c’est le parti qui gouverne les Hauts-Elfes. Un matin, ses soldats sont venus chercher le garçon, et Hadring ne l’a jamais revu. Il est parti vivre très loin, et il est toujours en colère.",
+  "summary": "Hadring est le forgeron de Puits-Maigre, le village où les personnages se réfugient au scénario 3. S’ils veulent des armes, c’est chez lui qu’il faut aller.\n\nIl vient de Bordeciel, un pays froid du nord, où il vivait avec son petit frère. Ce frère priait Talos, un dieu que le Thalmor, le parti qui gouverne les Hauts-Elfes, a fait interdire. Un matin, des soldats sont venus chercher le garçon, et Hadring ne l’a jamais revu. Il est parti vivre le plus loin possible, et il est toujours en colère.",
   "appearance": "C’est un Nordique immense, d’une quarantaine d’années. Il a des brûlures plein les bras, et sa barbe blonde est roussie d’un côté. Même en pleine chaleur, il garde sa chemise fermée jusqu’au cou. Il cache dessous une amulette de Talos.",
   "voix": "Il dit un mot ou deux et il retourne à son enclume. Il ne devient bavard que si on lui parle de métal. « Mouais. » « Posez ça là. Non, à plat, vous allez me le tordre. »",
   "personality": [
@@ -28,7 +28,7 @@
     "Il a douze lances sous son tas de charbon, pour armer les villageois si les Hauts-Elfes attaquent. Keld, l’homme qui surveille la route, est au courant."
   ],
   "useInPlay": [
-    "Il donne une arme et une armure légère à chaque personnage qui vient le voir. En échange, il demande quelques pièces, ou une demi-heure à tirer le soufflet de la forge. Si on lui apporte une cape elfique ou une lame du Thalmor, il équipe tout le groupe.",
+    "Il donne une arme et une armure légère à chaque personnage qui vient le voir. En échange, il demande quelques pièces, ou une demi-heure à tirer le soufflet de la forge. Si on lui apporte une cape elfique ou une lame du Thalmor, il donne de quoi s’armer à tout le groupe.",
     "Les personnages ont peut-être le « dossier », des papiers volés au Thalmor. On y trouve une liste d’achats de vieilles pièces de machines. Si on la lui lit, Hadring reconnaît des pièces faites pour porter un poids énorme. Il en est sûr, quelqu’un construit une machine plus grande qu’un fort. Il a raison, mais ne dites pas aux joueurs ce que c’est."
   ],
   "hooks": [

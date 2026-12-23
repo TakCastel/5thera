@@ -36,13 +36,10 @@ export default function Page() {
       <BookSection title="Ce qu’il faut savoir avant de commencer">
         <BookHeading>Pourquoi ils n’ont qu’une nuit</BookHeading>
         <p>
-          Le géant ne peut pas bouger quand Masser brille assez fort au-dessus de lui. Ce soir, la lune n’est plus qu’un croissant très mince, et ça ne suffirait pas. C’est le Pylône qui fait le reste du travail.
+          Le Pylône marche grâce au fragment, un petit cristal bleu que le groupe a trouvé au scénario 6 dans une ruine. Il est posé dans son encoche, sur la colonne, et il n’a de la force que pour une nuit.
         </p>
         <p>
-          Pour marcher, le Pylône a besoin du fragment. C’est un petit cristal bleu, gros comme un pouce, que le groupe a trouvé au scénario 6 dans une ruine, l’Airain creux. Il est posé dans son encoche, sur la colonne, et il n’a de la force que pour une nuit.
-        </p>
-        <p>
-          Au matin, le cristal sera vide et le soleil effacera le croissant de lune. Le géant reposera donc son pied et se remettra à marcher. La nuit suivante, c’est la nouvelle lune. On ne verra plus Masser du tout, et plus rien ne pourra l’arrêter.
+          Au matin, le cristal sera vide. Le géant reposera son pied et se remettra à marcher. D’habitude, il s’arrête quand la lune rouge brille au-dessus de lui, mais la nuit prochaine, c’est la nouvelle lune. On ne la verra plus du tout, et plus rien ne pourra l’arrêter.
         </p>
 
         <BookHeading>Le siège et l’étau</BookHeading>
@@ -216,7 +213,7 @@ export default function Page() {
 
       <BookSection title="Irius explique le prix des deux solutions">
         <p>
-          Les joueurs ne savent pas encore ce que coûte chaque solution. C’est dans cette scène qu’ils l’apprennent. Jouez-la quand il ne reste plus que deux crans, ou avant si un personnage s’approche du siège ou de l’étau. Elle ne coûte pas de temps.
+          Les joueurs ne savent pas encore ce que coûte chaque solution. C’est dans cette scène qu’ils l’apprennent. Jouez-la dès que les joueurs demandent ce qu’ils doivent faire, ou quand un personnage s’approche du siège ou de l’étau. S’ils ne le font pas, jouez-la quand il ne reste plus que deux crans. Elle ne coûte pas de temps, et le groupe garde les crans qui restent pour la suite de la nuit.
         </p>
         <p>
           Deux savants ont fait le voyage avec le groupe. <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> étudie depuis vingt ans les anciens explorateurs des lunes. La magistère <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj> est une mage qui connaît tout sur les cristaux bleus. De nouvelles lettres se sont allumées sur la colonne pendant la nuit. Ils viennent de finir de les lire, et ils appellent tout le monde. Irius a les yeux rouges.
@@ -282,6 +279,9 @@ export default function Page() {
         </p>
         <p>
           <strong>Est-ce que Jazhira peut se rasseoir ?</strong> Elle a essayé, et ses mains passent au travers. La machine a besoin de quelqu’un de vivant.
+        </p>
+        <p>
+          <strong>Est-ce qu’on peut obliger quelqu’un à s’asseoir, un prisonnier par exemple ?</strong> Non. Il faut que la personne accepte pour de bon, sinon la machine n’en veut pas. Et comme le géant lui obéit, ce serait une très mauvaise idée. Les gardes de Vaelion et Larethil, son officière, refusent tous. Ils ont des gens à retrouver en bas.
         </p>
         <p>
           <strong>Est-ce qu’on peut casser la machine demain ?</strong> Non, sauf si quelqu’un est assis dans le siège. À l’aube, elle aura lâché le géant. Si on la casse après, on abîme les lunes pour rien, et le géant continue à marcher.
@@ -414,7 +414,7 @@ export default function Page() {
               quoi: 'S’ils détruisent le Pylône, protéger un endroit',
               test: 'Au choix du joueur, DD 15',
               suite: 'Quand la machine va casser, des éclairs vont partir vers Nirn. Le personnage en détourne un. Son joueur nomme un port, un peuple ou les malades d’un hospice, et ceux-là seront épargnés.',
-              rate: 'l’endroit n’est pas protégé, et la machine prend quelque chose au personnage.'
+              rate: 'l’endroit n’est pas protégé, et la machine prend quelque chose au personnage. S’il ne manquait que 1 à 4 points, l’endroit est sauvé, mais la machine se sert quand même.'
             },
             {
               quoi: 'S’il y a un gardien, aider à régler la machine',
@@ -426,7 +426,7 @@ export default function Page() {
         />
         <RuleBox title="Ce que la machine prend" label="Règle">
           <p>
-            Quand un joueur rate son jet, il choisit une de ces trois pertes. Le groupe entier peut prendre chacune deux fois au maximum.
+            Quand un joueur rate son jet, même d’un seul point, il choisit une de ces trois pertes. Le groupe entier peut prendre chacune deux fois au maximum.
           </p>
           <p>
             <strong>Le navire est abîmé.</strong> La secousse lui arrache des plaques, là-haut. Il perd 1 point de Coque. On ne peut pas choisir cette perte si la Coque est déjà à 0.
@@ -570,7 +570,7 @@ export default function Page() {
           <strong>S’il y a un gardien :</strong> « Il est en morceaux, et il le restera tant qu’il y a quelqu’un là-haut. » Elle dit le nom du gardien et cherche la lune, mais le ciel est déjà trop clair. « Pour toute sa vie ? Alors il faudra y retourner. Je l’écris aussi, sinon ils feront semblant de ne pas y avoir pensé. »
         </p>
         <p>
-          Faites une vraie pause à ce moment-là. Servez à boire, et profitez-en pour préparer la suite. Vous allez avoir besoin de choisir des visiteurs, et on vous explique comment juste après.
+          Faites une vraie pause à ce moment-là. Servez à boire, et profitez-en pour préparer la suite. Vous allez choisir qui vient voir chaque personnage, et la partie « Qui frappe à la porte » vous explique comment.
         </p>
       </BookSection>
 
@@ -606,16 +606,33 @@ export default function Page() {
           Pour l’aider, relisez-lui vos notes. Au scénario 11, dans une vieille bibliothèque, le fantôme d’un greffier a demandé à chacun ce qu’il voulait réparer dans sa vie. Qu’est-ce que le personnage avait répondu ? Et si Vaelion lui a proposé une autre vie au scénario 14, qu’est-ce qu’il lui a dit ?
         </p>
         <p>
-          Ensuite, on frappe à la porte. C’est quelqu’un que le personnage a connu pendant la campagne. Choisissez un visiteur par joueur, deux au maximum, dans la liste qui suit. Prenez des gens que le groupe a vraiment rencontrés et qui sont encore en vie. Si c’est un ancien ennemi, vérifiez aussi qu’il n’est pas en prison.
+          Ensuite, on frappe à la porte. C’est quelqu’un que le personnage a connu pendant la campagne. Jouez cette visite pendant cinq ou dix minutes, puis passez au joueur suivant.
         </p>
       </BookSection>
 
       <BookSection title="Qui frappe à la porte">
         <p>
-          Vous n’allez pas jouer toute cette liste. Lisez-la pendant la pause et gardez les visiteurs qui toucheront le plus vos joueurs.
+          Il faut un visiteur par joueur, deux au maximum. Vous n’allez donc pas jouer tout ce qui suit. Choisissez pendant la pause, parmi des gens que le groupe a vraiment rencontrés, qui sont vivants et qui sont revenus de la lune.
         </p>
+        <RuleBox title="Choisir en deux minutes" label="Conseil">
+          <p>
+            Prenez vos joueurs un par un, et arrêtez-vous à la première ligne qui correspond à leur personnage.
+          </p>
+          <ul className="mb-4 list-disc space-y-2 pl-6">
+            <li>Il a donné son nom au démon pendant la traversée : le kynreeve.</li>
+            <li>Il a promis à Jazhira de chercher les siens : la chanson de Jazhira.</li>
+            <li>Il a promis à Vedran d’écrire l’histoire du voyage : la fille de Vedran.</li>
+            <li>S’rifa lui a volé quelque chose au scénario 3 : S’rifa.</li>
+            <li>C’est lui qui a négocié avec un puissant de la capitale : ce puissant.</li>
+            <li>Il a épargné un ennemi, ou il lui en veut encore : cet ennemi.</li>
+            <li>Rien de tout ça : Dalia, Ammar ou Joss.</li>
+          </ul>
+          <p>
+            Terminez les visites par le petit Nilo, avec toute la table.
+          </p>
+        </RuleBox>
 
-        <BookHeading>Les gens du début de la campagne</BookHeading>
+        <BookHeading>Les visites qui marchent avec tout le monde</BookHeading>
         <p>
           <strong>Dalia, la sergente de Fort Brisegrès.</strong> Avant le départ, le personnage lui avait donné le nom de quelqu’un à qui écrire s’il ne revenait pas. La lettre était prête, et elle la lui rend. Puis elle ouvre le vieux registre de la prison à la page du personnage et lui tend sa plume. « Corrigez. » Si elle est morte, le caporal Tarn vient à sa place.
         </p>
@@ -629,107 +646,111 @@ export default function Page() {
           <strong>
             <Pnj slug="ammar-al-rihad">Ammar</Pnj>, l’homme qui a tout découvert.
           </strong>{' '}
-          C’est lui qui avait volé les papiers du Thalmor, le parti qui gouverne les Hauts-Elfes. Il avait laissé au groupe la moitié d’un petit bâton en os. Il vient la rechercher et il reste dîner, et les deux moitiés passent la soirée côte à côte sur la nappe.
+          Il avait volé les papiers des Hauts-Elfes et laissé au groupe la moitié d’un petit bâton en os. Il vient la rechercher et il reste dîner, et les deux moitiés passent la soirée côte à côte sur la nappe. Si le Thalmor, le parti qui gouverne les Hauts-Elfes, l’avait emmené, c’est une lettre qui arrive, avec la liste des prisonniers libérés. Son nom est dessus. Il n’a jamais dit à personne chez qui il avait envoyé le groupe.
         </p>
         <p>
-          Si le Thalmor l’avait emmené, c’est une lettre qui arrive, avec la liste des prisonniers libérés. Son nom est dessus. Il n’a jamais dit à personne chez qui il avait envoyé le groupe.
+          <strong>Joss, le fils de l’aubergiste de Puits-Maigre.</strong> C’est le village où les personnages se sont cachés après leur évasion. Joss a grandi d’une tête. Il apporte une lettre et une miche de pain écrasée par le voyage. Au village, on demande quand ils repassent.
         </p>
         <p>
-          <strong>Joss, le fils de l’aubergiste de Puits-Maigre.</strong> Puits-Maigre, c’est le village où les personnages se sont cachés après leur évasion. Joss a grandi d’une tête. Il apporte une lettre et une miche de pain écrasée par le voyage. Au village, on demande quand ils repassent.
+          Si le village a sonné la cloche au scénario 3, ou si on s’est battu sur la place, le Thalmor est revenu se venger cet hiver. Keld, le guetteur, avait organisé des tours de garde, et le forgeron Hadring avait distribué ses lances. Le village a tenu bon, et Joss raconte tout ça la bouche pleine.
         </p>
-        <p>
-          Au scénario 3, le village a peut-être sonné la cloche pour chasser les hommes du Thalmor, ou le groupe s’est battu sur la place. Dans ce cas, le Thalmor est revenu se venger cet hiver. Keld, le guetteur, avait organisé des tours de garde, et le forgeron Hadring avait distribué ses lances. Le village a tenu bon.
-        </p>
-
-        <BookHeading>Les amis rencontrés en chemin</BookHeading>
         <p>
           <strong>Nilo, le petit garçon d’Anvil.</strong> Il avait sept ans quand la flotte ennemie a attaqué son port, au scénario 9. À l’époque, il apprenait à compter. Maintenant, il compte jusqu’à mille et il tient à le prouver. Sa grand-mère Odalie l’accompagne. Si elle est morte à Anvil, c’est Dalia ou une voisine qui vient avec lui. Si la mer a noyé le port, ils vivent sur la colline.
         </p>
         <p>
-          La veille de l’attaque, un personnage lui racontait leur évasion de Brisegrès. Nilo veut la fin de l’histoire. Laissez un joueur la raconter. Si vous ne jouez qu’une seule visite avec toute la table, prenez celle-là, et gardez-la pour la fin.
-        </p>
-        <p>
-          <strong>
-            <Pnj slug="mercenary-captain-cassian-vel">Cassian</Pnj>, l’ancien mercenaire.
-          </strong>{' '}
-          Au scénario 7, le Thalmor l’avait payé pour prendre au groupe ce qu’il avait trouvé dans l’Airain creux. Aujourd’hui, il tient une auberge avec ses deux compagnons, Tomas et Linneve. Son épée est accrochée au-dessus du comptoir et on y fait sécher les torchons. Il refuse qu’on paie. Tard le soir, il demande si on lui en veut encore.
-        </p>
-        <p>
-          <strong>Irius, le savant.</strong> Il a passé l’année à l’hospice avec sa sœur, et ses manches sentent la tisane. S’il y a un gardien là-haut, il sort de sa poche des calculs pliés en huit. C’est la date du prochain départ pour la lune, et il voudrait que quelqu’un vérifie.
-        </p>
-        <p>
-          <strong>Helvion, l’artificier.</strong> Il pousse les assiettes et déroule le dessin d’un nouveau navire sur la table. « Dites-moi ce qui ne va pas. Les autres disent que c’est très bien. Ils sont gentils. »
-        </p>
-        <p>
-          <strong>La fille de Vedran, l’envoyé des Elfes noirs.</strong> Pendant la traversée, un personnage avait promis à son père d’écrire la vraie histoire du voyage, avec les erreurs et les morts. Elle vient la chercher. Elle la pose à côté de la version officielle, celle des anciens de son pays, et elle lit debout, sans enlever son manteau.
+          La veille de l’attaque, un personnage lui racontait leur évasion de Brisegrès. Nilo veut la fin de l’histoire. Laissez les joueurs la lui raconter ensemble.
         </p>
 
-        <BookHeading>Les puissants à qui ils avaient fait des promesses</BookHeading>
+        <BookHeading>Les autres visiteurs</BookHeading>
         <p>
-          Au scénario 8, le groupe a passé des accords avec des gens importants de la Cité impériale. Plus tard, chacun a dit ce qu’il voulait faire du Pylône. Serena, la générale, et Silene, l’espionne, voulaient le détruire. La mage Calara voulait le garder. Vedran voulait récupérer les restes du géant. Quoi que le groupe ait choisi, quelqu’un est déçu.
+          Ouvrez seulement ceux dont vous avez besoin.
         </p>
-        <p>
-          Si le groupe lui avait parlé franchement, on discute un peu fort, puis on finit la bouteille ensemble. Si le groupe lui avait menti, le visiteur ne s’assoit même pas. Et il a déjà tout raconté à la moitié de la ville.
-        </p>
-        <p>
-          Voici de quoi jouer chacun d’eux. Prenez seulement ceux qui avaient un accord avec le groupe, et un accord que le groupe a respecté.
-        </p>
-        <p>
-          <strong>Serena, la légate.</strong> Elle avait demandé un rapport par semaine. Son secrétaire Caeso apporte le compte exact de ceux qui manquent, et du papier pour les écrire. Au scénario 10, le groupe a peut-être caché une jeune soldate qui avait fui le géant. Dans ce cas, Serena vient elle-même. Elle le sait, et elle attend qu’on lui en parle.
-        </p>
-        <p>
-          <strong>
-            <Pnj slug="councilor-vicentius-daro">Daro</Pnj>, le vieux conseiller.
-          </strong>{' '}
-          Il avait gardé en échange de son aide un objet de l’Airain creux, la tablette de métal ou le journal des Dwemers, le peuple disparu qui avait construit cette ruine. Il le rend dans un joli coffret. Si le groupe a parlé de l’affaire partout, il jure qu’il n’est au courant de rien. C’est aussi lui qui avait fait enfermer Ammar à Brisegrès, et un personnage a peut-être envie de lui en parler.
-        </p>
-        <p>
-          <strong>Calara, la magistère.</strong> Ce sont ses trois élèves qui viennent, Aude, Corvus et Tibère. Ils cherchent du travail sur le prochain chantier de navire. Ils apportent le règlement de leur maîtresse, avec un signet à chaque page que le groupe n’a pas respectée. Si le groupe avait truqué l’essai de Calara sur le fragment, au scénario 8, personne ne vient.
-        </p>
-        <p>
-          <strong>Silene, l’espionne.</strong> Quand le personnage rentre chez lui, elle est déjà dans la cuisine et elle a fouillé les tiroirs. Elle avait demandé qu’on n’écrive son nom nulle part. Si quelqu’un l’a fait, elle a retrouvé le papier et elle le brûle devant lui. Sinon, elle reste dîner. Si elle est morte sur la lune, un inconnu vient demander où elle est enterrée.
-        </p>
-        <p>
-          <strong>Vedran, l’envoyé des Elfes noirs.</strong> Le groupe lui avait donné une copie du journal des Dwemers, et sa Maison s’en est servie pour construire une machine. Si le groupe avait enlevé des pages, la machine marche à reculons, et un ancien très digne voudrait comprendre pourquoi.
-        </p>
-        <p>
-          <strong>Tullus, le greffier du palais.</strong> Il vendait des noms au Thalmor pour payer les remèdes de son petit garçon, qui a les poumons malades. Cette fois, c’est le personnage qui va frapper chez lui. Si le groupe a protégé l’enfant comme il l’avait promis, le petit arrive en courant pour ouvrir, et il n’est même pas essoufflé. Si le groupe n’a pas tenu sa promesse, c’est Tullus qui ouvre. Il est seul, et il ne fait entrer personne.
-        </p>
-
-        <BookHeading>Les anciens ennemis</BookHeading>
-        <p>
-          <strong>Larethil, l’officière qui avait attaqué Brisegrès.</strong> Elle est venue à pied avec ses deux sœurs. Elle veut raconter cette nuit-là devant un tribunal. Si Vaelion a été ramené sur Nirn, ce sera à son procès. Les anciens prisonniers sont les seuls témoins, et elle leur demande de l’accompagner.
-        </p>
-        <p>
-          <strong>
-            <Pnj slug="agent-vaelor">Vaelor</Pnj>, l’espion qui les a suivis pendant toute la campagne.
-          </strong>{' '}
-          Le personnage reçoit une lettre avec une adresse et rien d’autre. S’il y va, il trouve Vaelor. Il n’a plus de maître et il cherche du travail. Pour montrer ce qu’il sait faire, il offre le carnet où il notait leurs déplacements. Il y a de petits dessins dans les marges.
-        </p>
-        <p>
-          <strong>
-            <Pnj slug="saboteur-lucan-meroval">Lucan</Pnj>, le saboteur du chantier.
-          </strong>{' '}
-          Il abîmait leur navire en cachette, au scénario 11. Le personnage attend un papier dans un bureau de la ville. Dans la pièce d’à côté, quelqu’un rassure gentiment une vieille dame, et le personnage reconnaît sa voix. C’est Lucan, mais il y a un autre nom sur la porte.
-        </p>
-        <p>
-          <strong>
-            <Pnj slug="inquisitor-syllandil">Syllandil</Pnj>, l’inquisiteur du Thalmor.
-          </strong>{' '}
-          C’est lui qui trouvait des pièces pour construire le géant. Il écrit maintenant une histoire de la guerre. Il envoie au personnage son chapitre sur le groupe, avec un mot très poli, et il demande s’il y a des erreurs. Il y en a une par page, toujours à son avantage.
-        </p>
-        <p>
-          <strong>
-            <Pnj slug="operative-elyndor">Elyndor</Pnj>, l’espion qui fouillait les casiers de Brisegrès.
-          </strong>{' '}
-          Il est devenu acteur et il joue les princes, en collants. Le personnage est dans la salle. Au milieu de sa grande tirade, Elyndor le reconnaît au troisième rang, et il en oublie son texte.
-        </p>
-        <p>
-          <strong>Le kynreeve, un officier daedra.</strong> Les Daedra sont les démons de cet univers. Pendant la traversée vers la lune, celui-ci est monté à bord, et un personnage a peut-être accepté de lui donner son nom. Donner son nom à un Daedra, c’est lui devoir un service. Il frappe donc trois coups, baisse la tête pour passer la porte et vient réclamer son dû. Le joueur invente ce qu’il demande.
-        </p>
-        <p>
-          Il a aussi pu graver une marque sur le navire. Si le navire est rentré avec, elle se rallume une nuit, toute seule, dans le hangar.
-        </p>
+        <Autrement titre="Les compagnons de voyage (Irius, Helvion, la fille de Vedran)">
+          <p>
+            <strong>Irius, le savant.</strong> Il a passé l’année à l’hospice avec sa sœur, et ses manches sentent la tisane. S’il y a un gardien là-haut, il sort de sa poche des calculs pliés en huit. C’est la date du prochain départ pour la lune, et il voudrait que quelqu’un vérifie.
+          </p>
+          <p>
+            <strong>Helvion, l’artificier.</strong> Il pousse les assiettes et déroule le dessin d’un nouveau navire sur la table. « Dites-moi ce qui ne va pas. Les autres disent que c’est très bien. Ils sont gentils. »
+          </p>
+          <p>
+            <strong>La fille de Vedran, l’envoyé des Elfes noirs.</strong> Un personnage avait promis à son père d’écrire la vraie histoire du voyage, avec les erreurs et les morts. Elle vient la chercher. Elle la pose à côté de la version officielle, celle des anciens de son pays, et elle lit debout, sans enlever son manteau.
+          </p>
+        </Autrement>
+        <Autrement titre="Les puissants de la capitale (Serena, Daro, Calara, Silene, Vedran, Tullus)">
+          <p>
+            Prenez seulement ceux qui avaient passé un accord avec le groupe au scénario 8. Chacun avait aussi dit ce qu’il voulait faire du Pylône. Serena et Silene voulaient le détruire, Calara voulait le garder, et Vedran voulait récupérer les restes du géant. Quoi que le groupe ait choisi, quelqu’un est déçu.
+          </p>
+          <p>
+            Si le groupe lui avait parlé franchement, on discute un peu fort, puis on finit la bouteille ensemble. Si le groupe lui avait menti, le visiteur ne s’assoit même pas, et il a déjà tout raconté à la moitié de la ville.
+          </p>
+          <p>
+            <strong>Serena, la légate.</strong> Elle avait demandé un rapport par semaine. Son secrétaire Caeso apporte le compte exact de ceux qui manquent, et du papier pour les écrire. Il a aussi gardé ceux où le groupe avait menti. Si le groupe a caché une jeune soldate qui avait fui le géant, au scénario 10, Serena vient elle-même. Elle le sait, et elle attend qu’on lui en parle.
+          </p>
+          <p>
+            <strong>
+              <Pnj slug="councilor-vicentius-daro">Daro</Pnj>, le vieux conseiller.
+            </strong>{' '}
+            Il avait gardé en échange de son aide un objet de l’Airain creux, la tablette de métal ou le journal des Dwemers, le peuple disparu qui avait construit cette ruine. Il le rend dans un joli coffret. Si le groupe a parlé de l’affaire partout, il jure qu’il n’est au courant de rien. C’est aussi lui qui avait fait enfermer Ammar à Brisegrès, et un personnage a peut-être envie de lui en parler.
+          </p>
+          <p>
+            <strong>Calara, la magistère.</strong> Ce sont ses trois élèves qui viennent, Aude, Corvus et Tibère. Ils cherchent du travail sur le prochain chantier de navire. Ils apportent le règlement de leur maîtresse, avec un signet à chaque page que le groupe n’a pas respectée. Si le groupe avait truqué l’essai de Calara sur le fragment, au scénario 8, personne ne vient.
+          </p>
+          <p>
+            <strong>Silene, l’espionne.</strong> Quand le personnage rentre chez lui, elle est déjà dans la cuisine et elle a fouillé les tiroirs. Elle avait demandé qu’on n’écrive son nom nulle part. Si quelqu’un l’a fait, elle a retrouvé le papier et elle le brûle devant lui. Sinon, elle reste dîner. Si elle est morte sur la lune, un inconnu vient demander où elle est enterrée.
+          </p>
+          <p>
+            <strong>Vedran, l’envoyé des Elfes noirs.</strong> Le groupe lui avait donné une copie du journal des Dwemers, et sa Maison s’en est servie pour construire une machine. Si le groupe avait enlevé des pages, la machine marche à reculons, et un ancien très digne voudrait comprendre pourquoi.
+          </p>
+          <p>
+            <strong>Tullus, le greffier du palais.</strong> Il vendait des noms au Thalmor pour payer les remèdes de son petit garçon, qui a les poumons malades. Cette fois, c’est le personnage qui va frapper chez lui. Si le groupe a protégé l’enfant comme il l’avait promis, le petit arrive en courant pour ouvrir, et il n’est même pas essoufflé. Si le groupe n’a pas tenu sa promesse, c’est Tullus qui ouvre. Il est seul, et il ne fait entrer personne.
+          </p>
+        </Autrement>
+        <Autrement titre="Les anciens ennemis (Cassian, Larethil, Vaelor, Lucan, Syllandil, Elyndor)">
+          <p>
+            Vérifiez dans vos notes que celui que vous choisissez n’est ni mort ni en prison.
+          </p>
+          <p>
+            <strong>
+              <Pnj slug="mercenary-captain-cassian-vel">Cassian</Pnj>, l’ancien mercenaire.
+            </strong>{' '}
+            Au scénario 7, le Thalmor l’avait payé pour prendre au groupe ce qu’il avait trouvé dans l’Airain creux. Aujourd’hui, il tient une auberge avec ses deux compagnons, Tomas et Linneve. Son épée est accrochée au-dessus du comptoir et on y fait sécher les torchons. Il refuse qu’on paie. Tard le soir, il demande si on lui en veut encore.
+          </p>
+          <p>
+            <strong>Larethil, l’officière qui avait attaqué Brisegrès.</strong> Elle est venue à pied avec ses deux sœurs. Elle veut raconter cette nuit-là devant un tribunal. Si Vaelion a été ramené sur Nirn, ce sera à son procès. Les anciens prisonniers sont les seuls témoins, et elle leur demande de l’accompagner.
+          </p>
+          <p>
+            <strong>
+              <Pnj slug="agent-vaelor">Vaelor</Pnj>, l’espion qui les a suivis pendant toute la campagne.
+            </strong>{' '}
+            Le personnage reçoit une lettre avec une adresse et rien d’autre. S’il y va, il trouve Vaelor. Il n’a plus de maître et il cherche du travail. Pour montrer ce qu’il sait faire, il offre le carnet où il notait leurs déplacements. Il y a de petits dessins dans les marges.
+          </p>
+          <p>
+            <strong>
+              <Pnj slug="saboteur-lucan-meroval">Lucan</Pnj>, le saboteur du chantier.
+            </strong>{' '}
+            Il abîmait leur navire en cachette, au scénario 11. Le personnage attend un papier dans un bureau de la ville. Dans la pièce d’à côté, quelqu’un rassure gentiment une vieille dame, et le personnage reconnaît sa voix. C’est Lucan, mais il y a un autre nom sur la porte.
+          </p>
+          <p>
+            <strong>
+              <Pnj slug="inquisitor-syllandil">Syllandil</Pnj>, l’inquisiteur du Thalmor.
+            </strong>{' '}
+            C’est lui qui trouvait des pièces pour construire le géant. Il écrit maintenant une histoire de la guerre. Il envoie au personnage son chapitre sur le groupe, avec un mot très poli, et il demande s’il y a des erreurs. Il y en a une par page, toujours à son avantage.
+          </p>
+          <p>
+            <strong>
+              <Pnj slug="operative-elyndor">Elyndor</Pnj>, l’espion qui fouillait les casiers de Brisegrès.
+            </strong>{' '}
+            Il est devenu acteur et il joue les princes, en collants. Le personnage est dans la salle. Au milieu de sa grande tirade, Elyndor le reconnaît au troisième rang, et il en oublie son texte.
+          </p>
+        </Autrement>
+        <Autrement titre="Le démon qui vient réclamer son dû (le kynreeve)">
+          <p>
+            Pendant la traversée vers la lune, un officier des Daedra, les démons de cet univers, est monté à bord. Un personnage a peut-être accepté de lui donner son nom, et donner son nom à un Daedra, c’est lui devoir un service. Il frappe trois coups, baisse la tête pour passer la porte et vient réclamer son dû. Le joueur invente ce qu’il demande.
+          </p>
+          <p>
+            Il a aussi pu graver une marque sur le navire. Si le navire est rentré avec, elle se rallume une nuit, toute seule, dans le hangar.
+          </p>
+        </Autrement>
 
         <BookHeading>La chanson de Jazhira</BookHeading>
         <p>
@@ -762,7 +783,7 @@ export default function Page() {
 
         <BookHeading>La visite au gardien</BookHeading>
         <p>
-          S’il y a un gardien, finissez par lui. Il a gravé un trait par jour sur l’accoudoir du siège, à la suite de ceux de Jazhira. Il voit si bien Nirn qu’il sait à quelle heure on allume les lampes à Anvil. Demandez à son joueur ce qu’il a fait des cadeaux de ses compagnons. Si le gardien est un allié, racontez-le vous-même.
+          S’il y a un gardien, finissez par lui, après toutes les autres visites. Il a gravé un trait par jour sur l’accoudoir du siège, à la suite de ceux de Jazhira. Il voit si bien Nirn qu’il sait à quelle heure on allume les lampes à Anvil. Demandez à son joueur ce qu’il a fait des cadeaux de ses compagnons. Si le gardien est un allié, racontez-le vous-même.
         </p>
         <p>
           Ce jour-là, il entend des pas dans le puits. Quelqu’un a refait le voyage, à bord de l’Espoir ou d’un nouveau navire, plus petit. Demandez à la table qui descend. Le cristal a eu un an pour se remplir, donc on peut changer de gardien. Est-ce que ce visiteur vient dire bonjour, ou prendre la place ? Ensuite, taisez-vous et laissez-les jouer.

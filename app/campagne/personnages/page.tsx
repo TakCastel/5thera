@@ -19,8 +19,12 @@ export default async function Page() {
       />
       <div className="content">
         <p>
-          Chaque personnage est rangé dans l’acte où les joueurs le rencontrent. Presque tous peuvent revenir plus tard. Ils
-          se souviendront de la façon dont le groupe les a traités.
+          Voici tous les gens que vous allez jouer pendant la campagne. On les appelle les personnages non joueurs, ou PNJ.
+          Leurs fiches contiennent des secrets, alors gardez-les pour vous.
+        </p>
+        <p>
+          Chacun est rangé dans l’acte où les joueurs le rencontrent. Beaucoup reviennent plus tard, et ils se souviennent de
+          la façon dont le groupe les a traités.
         </p>
       </div>
       {ACTS.map((act) => (

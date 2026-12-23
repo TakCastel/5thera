@@ -124,13 +124,13 @@ export default function Page() {
         </p>
         <BookHeading>Vétéran, soldat du Thalmor ou archer</BookHeading>
         <p>
-          C’est un soldat qui a déjà fait la guerre, et il garde son calme. Il réfléchit avant de frapper. Si un personnage porte un objet que l’ennemi veut récupérer, il attaque celui-là. Il s’en prend aussi à ceux qui sont gênés, par exemple parce qu’ils soutiennent un blessé.
+          C’est un soldat d’expérience, et il garde son calme. Il réfléchit avant de frapper. Si un personnage porte un objet que ses chefs veulent récupérer, il attaque celui-là. Il s’en prend aussi à ceux qui sont gênés, par exemple parce qu’ils soutiennent un blessé.
         </p>
         <p>
           Vous croiserez souvent des soldats du Thalmor. C’est le parti qui gouverne les Hauts-Elfes, et ce sont les grands ennemis de la campagne. Leurs soldats se battent par deux. Le premier attaque de face, et pendant ce temps le second passe derrière. Dites-le aux joueurs quand ça arrive, pour qu’ils aient une chance de réagir.
         </p>
         <p>
-          Si leur chef leur ordonne de reculer, ils obéissent sans paniquer. Ils reviendront plus tard, et ils seront plus nombreux.
+          Si leur officier leur ordonne de reculer, ils obéissent sans paniquer. Ils reviendront plus tard, et ils seront plus nombreux.
         </p>
         <BookHeading>Mage de bataille</BookHeading>
         <p>
@@ -147,7 +147,7 @@ export default function Page() {
           Il y a deux officiers importants dans la campagne. Ils ont les mêmes chiffres, mais ils ne se jouent pas du tout de la même façon.
         </p>
         <p>
-          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> est un capitaine de mercenaires. Au scénario 7, les Hauts-Elfes le paient pour prendre au groupe ce qu’il a trouvé dans une ruine. Il essaie toujours de discuter avant de se battre. Quand il a perdu la moitié de sa Santé, il abandonne et s’en va. Il a des hommes à payer, et il ne pourra pas le faire s’il est mort.
+          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> est un capitaine de mercenaires. Au scénario 7, le groupe sort d’une ruine avec deux objets précieux, et les Hauts-Elfes ont payé Cassian pour les lui prendre. Il essaie toujours de discuter avant de se battre. Quand il a perdu la moitié de sa Santé, il abandonne. Il a des gens à payer, et il ne pourra pas le faire s’il est mort.
         </p>
         <p>
           <Pnj slug="justiciar-larethil">Larethil</Pnj> travaille pour le Thalmor. Elle porte le titre de justicière, et son travail consiste à faire disparaître ceux qui en savent trop. Elle poursuit le groupe dès le scénario 1. Elle reste toujours très calme, et elle est prête à sacrifier tous ses soldats s’il le faut.
@@ -161,7 +161,7 @@ export default function Page() {
         </p>
         <BookHeading>Araignée ou sphère</BookHeading>
         <p>
-          Ce sont des gardiens de métal, bien moins forts que le centurion dont on parle plus bas. Certains font le tour de leur salle, toujours par le même chemin. D’autres dorment, et ils se réveillent s’ils sentent du bruit, de la chaleur ou une dalle qui bouge.
+          Ce sont de petits gardiens de métal. Certains font le tour de leur salle, toujours par le même chemin. D’autres dorment, et ils se réveillent s’ils sentent du bruit, de la chaleur ou une dalle qui bouge.
         </p>
         <p>
           On peut les éviter. Si les joueurs prennent le temps de regarder passer la machine une fois, ils connaissent son chemin et ils peuvent se glisser derrière elle.
@@ -227,10 +227,10 @@ export default function Page() {
           Les joueurs le rencontrent en personne seulement au scénario 14, <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">La Lumière du Pylône</Link>. Ils sont alors sur la lune, devant une autre machine, le Pylône, qui peut arrêter le géant. Pendant le combat, une partie du groupe essaie de la mettre en marche, et Vaelion essaie de les en empêcher.
         </p>
         <p>
-          Il est persuadé d’avoir raison, et il explique volontiers pourquoi à ceux qui l’écoutent. Si on l’insulte, il ne s’énerve pas.
+          Il était professeur, et presque tous ses élèves sont morts à la guerre contre l’Empire. Avec le géant et le Pylône, il veut changer le passé. Si l’Empire n’a jamais existé, il n’y a pas eu de guerre, et ses élèves sont toujours en vie. Il est persuadé d’avoir raison, et il l’explique volontiers à ceux qui l’écoutent. Si on l’insulte, il ne s’énerve pas.
         </p>
         <p>
-          Il attaque d’abord les personnages qui travaillent sur le Pylône. Des rayons de lumière brûlants traversent la salle, et il se place derrière eux pour qu’on ait du mal à l’approcher.
+          Il attaque d’abord les personnages qui travaillent sur le Pylône. Des rayons de lumière brûlants traversent la salle, et il reste derrière ces rayons pour qu’on ait du mal à l’approcher.
         </p>
         <p>
           Faites attention au nombre de personnages qui se battent vraiment. Si deux joueurs sur quatre s’occupent de la machine, il n’en reste que deux contre Vaelion et ses gardes. Donnez-leur un ou deux alliés pour les aider.

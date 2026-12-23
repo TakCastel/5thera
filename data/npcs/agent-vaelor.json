@@ -11,7 +11,7 @@
     "act": "II",
     "location": "Grande ville (Haltevoie ou Sentinelle)"
   },
-  "summary": "Vaelor est un espion du Thalmor, le parti qui gouverne les Hauts-Elfes. Au début de la campagne, les personnages se sont évadés d’une prison, Fort Brisegrès, la nuit où le Thalmor est venu y reprendre des papiers secrets. L’officière qui devait les rattraper les a laissés filer, alors on a confié l’affaire à Vaelor. Il les attend dans la grande ville de l’acte II, et il ne les lâchera plus. Au départ, il était simple employé de bureau à Alinor, la capitale des Hauts-Elfes. Il espère que cette chasse lui vaudra un meilleur poste.",
+  "summary": "Vaelor est l’espion qui poursuit les personnages pendant presque toute la campagne. Il travaille pour le Thalmor, le parti qui gouverne les Hauts-Elfes. La nuit où les personnages se sont évadés de leur prison, Fort Brisegrès, le Thalmor y était venu reprendre des papiers secrets. L’officière qui devait rattraper les fugitifs est rentrée les mains vides, alors on a confié l’affaire à Vaelor.\n\nIl ne court après personne. Il les attend dans la grande ville de l’acte II, et à partir de là il ne les lâche plus. Il a commencé comme employé de bureau à Alinor, la capitale des Hauts-Elfes, et il compte sur cette affaire pour avoir enfin un meilleur poste.",
   "appearance": "C’est un Haut-Elfe mince et assez jeune. On le prendrait pour le fils d’un bon marchand, avec son long manteau brun et ses gants propres. Il se tient toujours un peu en retrait, près d’une porte. Il a un carnet sur lui et il y note tout.",
   "voix": "Il parle bas et poliment, comme un vendeur derrière son comptoir. Il finit parfois les phrases des autres, et il tombe souvent juste. « Excusez-moi, je crois que nous nous sommes déjà croisés. C’était sur la route, non ? »",
   "personality": [
@@ -37,6 +37,7 @@
     "Il n’aime pas se battre, et il s’enfuit dès qu’on le blesse. Pour lui mentir ou pour le semer, il faut réussir un jet de Discours ou de Furtivité DD 14."
   ],
   "hooks": [
+    "S’il meurt en cours de route, le Thalmor envoie un autre espion, qui reprend son nom, son carnet et son travail. Jouez-le de la même façon.",
     "Si les personnages l’attaquent et qu’il s’échappe, faites-le revenir plus tard avec de quoi leur forcer la main, par exemple un mandat d’arrêt ou un otage.",
     "Au scénario 15, la guerre est finie et plus personne ne le paie. S’il est encore libre, le groupe reçoit une lettre qui contient seulement une adresse. C’est lui qui l’envoie, il cherche du travail."
   ],
@@ -49,7 +50,7 @@
     {
       "slug": "justiciar-larethil",
       "relation": "il a repris son affaire",
-      "note": "C’est elle qui a laissé filer les évadés. Il a lu son rapport de très près et il compte bien ne pas refaire ses erreurs."
+      "note": "C’est à elle que les évadés ont échappé. Il a lu son rapport de très près et il compte bien ne pas refaire ses erreurs."
     },
     {
       "slug": "archivist-celinne-fairmont",
@@ -64,7 +65,7 @@
     {
       "slug": "mercenary-captain-cassian-vel",
       "relation": "il lui apporte l’argent et les ordres",
-      "note": "Le Thalmor a engagé Cassian et ses mercenaires pour l’Airain creux. Trois guides sont partis avant eux et n’ont plus donné de nouvelles. Quand Cassian demande ce qu’ils sont devenus, Vaelor parle d’autre chose."
+      "note": "Le Thalmor a engagé Cassian et ses mercenaires pour l’Airain creux. Trois bergers sont descendus dans la ruine avant eux et n’ont plus donné de nouvelles. Quand Cassian demande ce qu’ils sont devenus, Vaelor parle d’autre chose."
     },
     {
       "slug": "archmage-vaelion-sul",

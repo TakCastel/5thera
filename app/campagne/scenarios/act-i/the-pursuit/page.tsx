@@ -27,7 +27,7 @@ export default function Page() {
           En chemin, les personnages vont trouver Fenn, un soldat de dix-sept ans qui s’est enfui du fort et qui s’est démis la cheville. S’ils s’arrêtent pour l’aider, ils risquent de perdre du temps. S’ils le laissent là, les soldats le trouveront.
         </p>
         <p>
-          Si la fuite tourne mal, la campagne ne s’arrête pas. Les personnages sont capturés, on leur prend leurs affaires, et ils ont une chance de s’évader juste avant l’aube.
+          Si la fuite tourne mal, la campagne ne s’arrête pas. Les personnages sont capturés, on leur reprend le dossier s’ils l’avaient, et ils s’évadent juste avant l’aube.
         </p>
       </BookSection>
 
@@ -44,10 +44,7 @@ export default function Page() {
 
         <BookHeading>Pourquoi elle s’arrêtera au matin</BookHeading>
         <p>
-          Les habitants de Lenclume s’appellent les Rougegardes. Ils ont fait la guerre aux Hauts-Elfes pour les chasser de chez eux, et ils y ont perdu des milliers de gens. Un soldat du Thalmor qui se promènerait là-bas en plein jour se ferait tuer.
-        </p>
-        <p>
-          La nuit, Larethil veut bien prendre le risque, parce que personne ne la voit. Mais elle sera repartie avant que le premier berger se lève.
+          Les habitants de Lenclume, les Rougegardes, ont fait la guerre aux Hauts-Elfes pour les chasser de chez eux. Un soldat du Thalmor qui se promènerait là-bas en plein jour se ferait tuer. La nuit, Larethil veut bien prendre le risque, mais elle sera repartie avant que le premier berger se lève.
         </p>
         <p>
           Dites-le tôt aux joueurs, parce que ça change leur façon de jouer. Ils n’ont pas besoin de battre les soldats. Il leur suffit de tenir jusqu’au matin.
@@ -73,7 +70,7 @@ export default function Page() {
           <Pnj slug="srifa">S’rifa</Pnj> est une contrebandière khajiite, donc une femme-chat, qui était dans la cellule d’en face. Elle parle d’elle en disant « S’rifa » au lieu de « je ». Pendant l’attaque, sa grille est tombée, et elle a proposé aux personnages d’ouvrir la leur s’ils l’emmenaient. S’ils ont accepté, elle est là. Sinon, elle est partie de son côté. Elle est passée des dizaines de fois dans ces collines avec sa marchandise sur le dos, alors elle peut les guider. Une seule fois dans la nuit, quand les joueurs le demandent, ses conseils donnent +2 à un jet.
         </p>
         <p>
-          Ammar est là si les personnages l’ont sauvé dans la cour du fort. Il a deux côtes cassées et il ne peut pas marcher seul. Un personnage doit le soutenir, et celui-là a -2 à ses jets d’Athlétisme. Ammar ne veut pas qu’on le porte, et il s’excuse chaque fois qu’il trébuche.
+          Ammar est là si les personnages l’ont sauvé dans la cour du fort. Il a deux côtes cassées et il ne peut pas marcher seul. Un personnage doit donc le soutenir, et ça le ralentit. Ammar ne veut pas qu’on le porte, et il s’excuse chaque fois qu’il trébuche.
         </p>
         <Autrement titre="Si le gardien Brolin ou le soldat Quintus sont sortis avec le groupe">
           <p>
@@ -86,10 +83,10 @@ export default function Page() {
 
         <BookHeading>Ce qui les ralentit</BookHeading>
         <p>
-          Demandez aux joueurs si leurs personnages ont encore leurs fers de prisonnier aux poignets. Si c’est le cas, ils ont toujours -2 à leurs jets d’Athlétisme. Si S’rifa est là, elle peut les ouvrir avec son épingle, mais il lui faut dix minutes par personne et les soldats arrivent. Elle le fera au matin. En attendant, ils pourront peut-être trouver une clé plus tard dans la nuit.
+          Demandez aux joueurs si certains ont encore leurs fers de prisonnier aux poignets. Il faudrait dix minutes par personne pour les ouvrir, même à S’rifa avec son épingle, et les soldats arrivent. Elle le fera au matin, sauf si le groupe trouve une clé avant.
         </p>
         <p>
-          Une armure lourde fait du bruit et donne -2 en Furtivité. Pour enlever ce malus, il suffit que le joueur pense à emballer les boucles dans du tissu.
+          Les fers donnent -2 aux jets d’Athlétisme, et soutenir Ammar aussi. Quand il faut courir tous ensemble, le groupe va à la vitesse du plus lent. Si un seul personnage est gêné, le jet se fait avec -2, même si c’est un autre qui lance le dé. Mais on ne retire jamais plus de 2, même s’ils sont plusieurs à être gênés.
         </p>
 
         <BookHeading>Les coups de sifflet</BookHeading>
@@ -105,13 +102,13 @@ export default function Page() {
             <strong>Au départ,</strong> elle dépend de la sortie choisie à la fin du scénario 1. Elle vaut 2 si le groupe est passé par les remparts, et 3 s’il est passé par l’égout ou par la porte du nord. Ajoutez 1 si le capitaine Varo, qui commandait le fort, est devenu leur allié. Il a envoyé ses hommes chercher au mauvais endroit.
           </p>
           <p>
-            <strong>Pour les jets,</strong> un seul personnage lance le dé au nom de tout le monde. Il y a une exception, le jet de groupe. Dans ce cas, chacun lance le dé, et ça marche si au moins la moitié des joueurs réussissent.
+            <strong>Pour les jets,</strong> un seul personnage lance le dé au nom de tout le monde. Il y a une exception, le jet de groupe. Dans ce cas, chacun lance le dé, et ça marche si au moins la moitié des joueurs réussissent. Ceux à qui il manque 4 points ou moins comptent parmi ceux qui réussissent.
           </p>
           <p>
-            <strong>Si le jet est raté de moins de 5 points,</strong> le groupe passe quand même et la Distance ne bouge pas. Ajoutez seulement un petit ennui, comme une botte perdue dans la boue. S’il est raté de 5 points ou plus, appliquez ce qui est écrit après « Raté ». Pour un jet de groupe, appliquez-le dès que plus de la moitié des joueurs échouent.
+            <strong>S’il manque 4 points ou moins,</strong> le groupe s’en sort comme si c’était réussi, mais la Distance ne bouge pas. Ajoutez un petit ennui, comme une botte perdue dans la boue. S’il manque 5 points ou plus, appliquez ce qui est écrit après « Raté ».
           </p>
           <p>
-            <strong>Avant le goulet,</strong> la Distance ne peut pas dépasser 4. Si le groupe devait monter plus haut, il en profite pour souffler, et chacun regagne 1d6 de Santé à la place.
+            <strong>Avant le goulet,</strong> la Distance ne peut pas dépasser 4. Si elle devait monter plus haut, chacun regagne 1d6 de Santé à la place.
           </p>
           <p>
             <strong>À 0,</strong> les soldats rattrapent le groupe. Arrêtez ce que vous étiez en train de jouer et passez à « La patrouille rattrape le groupe ». Lisez cette scène avant la partie, parce qu’elle peut tomber n’importe quand.
@@ -142,7 +139,7 @@ export default function Page() {
           Si elle n’est pas là, expliquez vous-même les trois chemins aux joueurs.
         </p>
         <p>
-          Si le groupe a volé la carte des collines dans le bureau du capitaine Varo, elle lui donne +2 à ce jet. Ce bonus ne s’ajoute pas à celui de S’rifa. Dites-le aux joueurs, pour qu’ils gardent les conseils de S’rifa pour plus tard.
+          Si le groupe a volé la carte des collines dans le bureau du capitaine Varo, elle lui donne +2 à ce jet. Elle dit la même chose que S’rifa, donc les deux bonus ne s’ajoutent pas. Conseillez aux joueurs de garder celui de S’rifa pour plus tard.
         </p>
         <Choix
           titre="Un seul chemin à prendre"
@@ -197,7 +194,7 @@ export default function Page() {
           options={[
             {
               quoi: 'Courir jusqu’aux pierres rouges',
-              suite: 'Ça marche sans jet, et la Distance ne change pas. Un soldat de l’Empire n’a pas le droit d’entrer en Lenclume, donc Decius s’arrête à la frontière et les regarde partir. Puis il voit les torches des elfes et il remmène ses hommes.'
+              suite: 'C’est le choix le plus sûr. Ça marche sans jet, mais le groupe ne gagne pas d’avance et la Distance ne change pas. Un soldat de l’Empire n’a pas le droit d’entrer en Lenclume, donc Decius s’arrête à la frontière et les regarde partir. Puis il voit les torches des elfes et il remmène ses hommes.'
             },
             {
               quoi: 'Lui dire la vérité',
@@ -218,7 +215,7 @@ export default function Page() {
           Deux soldats elfes sont partis devant les autres pour chercher des traces. Ils avancent entre les rochers et s’arrêtent souvent pour écouter. Ils n’ont pas encore vu le groupe.
         </p>
         <p>
-          Prévenez les joueurs que ces deux-là ne s’arrêteront pas à la frontière. Larethil leur a donné l’ordre de la passer.
+          Prévenez les joueurs que ces deux-là ne s’arrêteront pas à la frontière. Si le groupe se met simplement à courir, ils l’entendent, ils sifflent pour appeler les autres, et la Distance baisse de 1.
         </p>
         <Choix
           options={[
@@ -251,7 +248,7 @@ export default function Page() {
         </ALire>
         <Plan id="act-i/the-pursuit" cle="herbes" />
         <p>
-          Demandez à chaque joueur où son personnage se couche, et contre qui il est serré. Dites-leur aussi franchement que ce serait une folie d’attaquer ici. Larethil a une dizaine de soldats autour d’elle.
+          Demandez à chaque joueur où son personnage se couche, et contre qui il est serré. Dites-leur aussi franchement que ce serait une folie d’attaquer ici. Larethil a une dizaine de soldats autour d’elle. Si quelqu’un veut plutôt les attirer ailleurs, avec une pierre ou un sort, un joueur de son choix aura +2 au jet qui suit.
         </p>
         <Choix
           options={[
@@ -264,7 +261,7 @@ export default function Page() {
             {
               quoi: 'Rester pour écouter Larethil jusqu’au bout',
               prix: 'Distance -1',
-              suite: 'Larethil parle avec son espion à quelques pas de là. Jouez « Ce que Larethil dit à son espion », juste après. Comme il reste plus longtemps, le groupe l’entend aussi parler d’un mage puissant, Vaelion Sul. C’est son chef, et elle va devoir lui expliquer ce qui s’est passé. Elle n’a pas l’air pressée de le revoir.'
+              suite: 'Larethil parle avec son espion à quelques pas de là. Les personnages la suivent en rampant et personne ne les voit, donc il n’y a pas de jet à faire. Mais ils perdent du temps. Si la Distance n’est plus que de 1, prévenez-les que la patrouille les rattrapera juste après. Jouez « Ce que Larethil dit à son espion », juste après. Comme il reste plus longtemps, le groupe l’entend aussi parler d’un mage puissant, Vaelion Sul. C’est son chef, et elle va devoir lui expliquer ce qui s’est passé. Elle n’a pas l’air pressée de le revoir.'
             }
           ]}
         />
@@ -343,11 +340,11 @@ export default function Page() {
             },
             {
               quoi: 'Prendre la clé et partir',
-              suite: 'Les personnages enlèvent leurs fers et avancent plus vite. La Distance monte de 1. Quelques minutes plus tard, les soldats trouvent Fenn. Il a très peur et il leur décrit tout le monde. Sur les avis de recherche, les portraits seront ressemblants.'
+              suite: 'Le groupe repart tout de suite, sans fers aux poignets, et la Distance monte de 1. Quelques minutes plus tard, les soldats trouvent Fenn. Il a très peur et il leur décrit tout le monde. Sur les avis de recherche, les portraits seront ressemblants.'
             },
             {
               quoi: 'Passer leur chemin',
-              suite: 'La Distance ne change pas et Fenn garde sa clé. Les soldats le trouvent et lui font décrire tout le monde. Là aussi, les portraits seront ressemblants.'
+              suite: 'La Distance ne change pas et Fenn garde sa clé. Même si le groupe le cache mieux avant de partir, les soldats fouillent chaque buisson. Ils le trouvent et lui font décrire tout le monde. Là aussi, les portraits seront ressemblants.'
             },
             {
               quoi: 'Le faire crier pour attirer les soldats',
@@ -410,7 +407,7 @@ export default function Page() {
 
       <BookSection title="La patrouille rattrape le groupe">
         <p>
-          Jouez cette scène dès que la Distance tombe à 0, où que soit le groupe. Un vétéran du Thalmor et deux ou trois éclaireurs surgissent du noir. Au premier tour, le vétéran siffle pour appeler les autres.
+          Jouez cette scène dès que la Distance tombe à 0, où que soit le groupe. Un vétéran du Thalmor surgit du noir avec deux éclaireurs, ou trois si vous avez cinq joueurs. Au premier tour, le vétéran siffle pour appeler les autres.
         </p>
         <p>
           Ils ont l’ordre de prendre tout le monde vivant. Décrivez-les en train de plaquer les gens au sol et de sortir des cordes pour leur attacher les mains.
@@ -424,8 +421,8 @@ export default function Page() {
             {
               quoi: 'S’enfuir',
               test: 'Jet de groupe, Athlétisme ou Furtivité DD 13',
-              suite: 'Tout le monde s’échappe. Mais si un personnage a raté son propre jet alors qu’un ennemi était au contact, cet ennemi lui donne un dernier coup.',
-              rate: 'personne n’arrive à se dégager et le combat continue.'
+              suite: 'Tout le monde s’échappe dans le noir.',
+              rate: 'personne n’arrive à se dégager et le combat continue. On peut réessayer au tour suivant.'
             },
             {
               quoi: 'Se rendre',
@@ -439,10 +436,10 @@ export default function Page() {
       </BookSection>
 
       <Adversaires
-        titre="Les soldats (pour quatre joueurs)"
+        titre="Les soldats"
         liste={[
           { nom: 'Vétéran du Thalmor', nombre: '1', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Il siffle au premier tour, et deux éclaireurs de plus arrivent au quatrième.' },
-          { nom: 'Éclaireur', nombre: '2 ou 3', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Il essaie de capturer sa cible. Il s’enfuit à la moitié de sa Santé.' },
+          { nom: 'Éclaireur', nombre: '2, ou 3 avec cinq joueurs', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Il essaie de capturer sa cible. Il s’enfuit à la moitié de sa Santé.' },
           { nom: 'Soldat de l’Empire', nombre: '4, sauf si Varo est un allié', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Il s’arrête aux pierres rouges et il se rend facilement. Decius a le même profil.' }
         ]}
       />
@@ -452,7 +449,7 @@ export default function Page() {
           Jouez cette scène seulement si le groupe a perdu contre la patrouille ou s’est rendu. Elle remplace tout le reste de la nuit, et aucun personnage n’y meurt. Si le groupe n’a pas été capturé, passez directement à « Le soleil se lève enfin ».
         </p>
         <p>
-          Les soldats ramènent leurs prisonniers aux pierres rouges de la frontière, du côté de l’Empire. Ils leur mettent des fers et leur prennent toutes leurs affaires. Si le groupe avait le dossier, il l’a perdu. S’il avait volé ou reçu la lettre du bureau de Varo, celle où un certain conseiller Daro ordonne de cacher Ammar, il l’a perdue aussi.
+          Les soldats ramènent leurs prisonniers aux pierres rouges de la frontière, du côté de l’Empire. Ils leur mettent des fers et jettent leurs sacs et leurs armes en tas. Larethil fouille le tas elle-même. Si le groupe avait le dossier, elle le garde sur elle et il est perdu. S’il avait la lettre du bureau de Varo, celle où un certain conseiller Daro ordonne de cacher Ammar, elle la prend aussi.
         </p>
         <p>
           S’rifa et Fenn, s’ils étaient là, se sont jetés dans les buissons dès le début du combat. Personne ne les a cherchés.
@@ -489,14 +486,14 @@ export default function Page() {
           Sinon, c’est S’rifa, avec l’épingle qui lui sert à ouvrir les serrures. Elle vient si elle était encore avec eux et si personne n’a donné son nom. Et si un personnage a échappé aux soldats, il peut aussi venir délivrer ses amis.
         </p>
         <p>
-          Dans tous ces cas, il n’y a pas de jet à faire. Le garde dort toujours, et leur sauveur lui a déjà volé son arme.
+          Dans tous ces cas, il n’y a pas de jet à faire. Le garde dort toujours, et leur sauveur lui a déjà volé son arme. Les personnages ramassent leurs affaires en partant. Il n’y manque que le dossier et la lettre, et Larethil est au milieu de ses hommes. Dites franchement aux joueurs qu’on ne pourra pas les lui reprendre ce matin.
         </p>
         <Autrement titre="Si personne ne vient les aider">
           <p>
             Un personnage peut ramasser une longue épine par terre et s’en servir pour ouvrir les fers, avec un jet de Crochetage DD 12. S’il rate, il finit par y arriver, mais le garde se réveille. Il faut l’assommer avant qu’il siffle.
           </p>
           <p>
-            Si le garde a le temps de siffler, les archers tirent pendant que tout le monde s’enfuit. Chaque personnage reçoit 1d6 dégâts, et le groupe part sans arme.
+            Si le garde a le temps de siffler, les archers tirent pendant que tout le monde s’enfuit. Chaque personnage reçoit 1d6 dégâts, et personne n’a le temps de ramasser les sacs ni les armes.
           </p>
         </Autrement>
         <p>

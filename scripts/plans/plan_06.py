@@ -306,7 +306,9 @@ for i, (nom, suite) in enumerate((('chanson de la porte', (3, 1, 2)), ('la même
     yy = 1.1 + i * 2.5
     n6.texte(3.65, yy, nom, 21, italique=True)
     for j, h in enumerate(suite): n6.forme(rect(1.5 + j * 1.05, yy + .45, .4, .45 * h), BOIS, 1)
-    n6.trait([(4.7, yy + .7), (5.7, yy + .7)], 3, BOIS, '3 9', amp=0)
+    n6.trait([(4.3, yy + .7), (5.1, yy + .7)], 3, BOIS, '3 9', amp=0)
+    if i == 0: n6.forme(rect(5.55, yy + .4, .8, 1.25), LAITON, 2.4); n6.forme(rect(5.55, yy + .4, .4, 1.25), '#3a2e22', 2)
+    else: n6.corps(5.9, yy + 1.1, LAITON, 0, 1.15)
 n6.texte(3.65, 6.35, 'page du journal', 22, italique=True)
 BX = [8 + i * 1.15 for i in range(5)]
 n6.forme(rect(7.5, 2, 5.6, .22), CUIVRE, 2); n6.barres(BX, 2.25, 3.2, .5, .55)

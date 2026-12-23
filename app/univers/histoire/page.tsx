@@ -42,7 +42,7 @@ const DEBUTS: readonly Evenement[] = [
     titre: 'Reman fonde le deuxième empire',
     texte: [
       'Le premier empire s’est effondré depuis longtemps quand une armée débarque d’Akavir, un continent lointain, à l’est. Un chef de guerre, Reman Cyrodiil, l’arrête. Tout le monde veut le suivre, et il en profite pour fonder un nouvel empire.',
-      'Sa famille règne pendant deux siècles, jusqu’à ce que le dernier empereur soit assassiné.'
+      'Sa famille règne pendant deux siècles, jusqu’au jour où le dernier empereur est assassiné.'
     ]
   }
 ]
@@ -61,7 +61,7 @@ const EMPIRE: readonly Evenement[] = [
     titre: 'Tiber Septim réunit tout Tamriel',
     texte: [
       'Un général nommé Talos devient empereur et prend le nom de Tiber Septim. Il conquiert les provinces l’une après l’autre, et bientôt il n’y a plus que les Hauts-Elfes pour lui résister.',
-      'Pour en finir, il envoie contre eux le Numidium, un géant de métal construit autrefois par les Dwemers. Les Hauts-Elfes ne peuvent rien contre lui et ils se rendent. Ils ne l’ont jamais pardonné.',
+      'Pour en finir, il envoie contre eux le Numidium, un géant de métal construit autrefois par les Dwemers. Les Hauts-Elfes ne peuvent rien contre lui et ils se rendent. Ils ne le lui ont jamais pardonné.',
       'Pour la première fois, tout le continent a le même empereur. Une nouvelle ère commence, la Troisième. Après la mort de Tiber Septim, les gens se mettent à le prier comme un dieu, sous son ancien nom, Talos.'
     ]
   },
@@ -77,7 +77,7 @@ const EMPIRE: readonly Evenement[] = [
     date: 'An 427 de la Troisième Ère',
     titre: 'Un héros sauve Morrowind',
     texte: [
-      'Un prisonnier inconnu débarque en Morrowind, le pays des Elfes noirs. Une vieille prophétie annonce le retour de Nérévar, un héros mort depuis des milliers d’années, et on finit par comprendre que c’est lui.',
+      'Un prisonnier inconnu débarque en Morrowind, le pays des Elfes noirs. Une vieille prophétie annonce qu’un héros mort depuis des milliers d’années, Nérévar, va revenir. On finit par comprendre que le prisonnier, c’est lui.',
       'On l’appelle le Nérévarine. Il bat une créature très dangereuse qui se cachait sous le volcan du pays. C’est l’histoire du jeu Morrowind.'
     ]
   },
@@ -190,7 +190,7 @@ export default function Page() {
 
       <BookSection title="Le temps des premiers peuples">
         <p>
-          Au début, ce sont les elfes qui commandent. Ils sont arrivés les premiers et ils ont construit de grandes villes. Les humains débarquent après eux, et beaucoup deviennent leurs esclaves. Ensuite, les humains se révoltent et ils fondent leurs propres royaumes. Les elfes et les humains s’en veulent encore aujourd’hui.
+          Au début, ce sont les elfes qui commandent, et beaucoup d’humains sont leurs esclaves. Puis les humains se révoltent et ils fondent leurs propres royaumes. Les uns et les autres s’en veulent encore aujourd’hui.
         </p>
         <Chronologie liste={DEBUTS} />
       </BookSection>
@@ -210,7 +210,7 @@ export default function Page() {
           C’est l’ère où vit votre personnage, et elle a plus de deux cents ans. Pendant tout ce temps, l’Empire s’est affaibli. Il a perdu sa famille d’empereurs, puis plusieurs provinces. Les Hauts-Elfes, eux, sont devenus de plus en plus puissants.
         </p>
         <p>
-          Les deux ont fini par se faire la guerre. Elle s’est terminée il y a une soixantaine d’années.
+          L’Empire et les Hauts-Elfes ont fini par se faire la guerre. Elle s’est terminée il y a une soixantaine d’années.
         </p>
         <Chronologie liste={QUATRIEME} />
       </BookSection>

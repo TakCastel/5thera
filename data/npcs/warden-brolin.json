@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots"
   },
-  "summary": "Brolin est le gardien des cachots de Fort Brisegrès, la prison où sont enfermés les personnages au début de la campagne. Il est venu de Bordeciel pour devenir soldat, et on en a fait un gardien de prison. Depuis dix ans, il en veut à tout le monde, surtout à ses prisonniers. Il est mal payé, alors il accepte volontiers un peu d’argent pour fermer les yeux. Au scénario 1, des soldats hauts-elfes attaquent le fort. Il descend se cacher dans les cachots, et il tombe sur les personnages en train de s’évader. Il est terrorisé et il serre ses clés contre lui.",
+  "summary": "Brolin garde les cachots de Fort Brisegrès, la prison où sont enfermés les personnages au début de la campagne. Il était venu de Bordeciel pour devenir soldat, et on en a fait un gardien de prison. Depuis dix ans, il en veut à tout le monde. Comme il est mal payé, il accepte volontiers un peu d’argent pour fermer les yeux.\n\nAu scénario 1, des soldats hauts-elfes attaquent le fort. Brolin est terrorisé, il descend se cacher dans ses cachots avec ses clés serrées contre lui, et il tombe sur les personnages en train de s’évader.",
   "appearance": "C’est un gros Nordique d’une cinquantaine d’années, vite essoufflé. Il a la barbe en désordre et le nez rougi par l’alcool. Son uniforme ne ferme plus sur le ventre. Il a mal aux genoux et il descend les escaliers de travers.",
   "voix": "Il menace, il s’embrouille, et il finit par demander de l’aide. « Vous, vous retournez dans… non, attendez, partez pas ! » « J’ai toujours été correct avec vous, moi, vous pouvez le dire. »",
   "personality": [
@@ -30,10 +30,11 @@
   "useInPlay": [
     "Au début, il menace les personnages. À la fin, il les supplie. Il ne regarde jamais S’rifa, et les joueurs peuvent se demander pourquoi.",
     "Si le groupe le rassure et l’emmène, il ouvre toutes les portes. Un peu plus tard, il avoue qu’il a vendu le plan.",
-    "Si le groupe lui prend ses clés et l’abandonne, il décrit les évadés aux Hauts-Elfes pour sauver sa peau. Leurs portraits seront affichés au scénario 3."
+    "Si le groupe lui prend ses clés et l’abandonne, il décrit les évadés aux Hauts-Elfes pour sauver sa peau. Leurs portraits seront affichés au scénario 3.",
+    "S’il sort du fort avec le groupe, il le quitte dès le début du scénario 2. Il n’a aucune envie de passer la nuit à côté de S’rifa, alors il raccompagne chez lui Quintus, un jeune soldat blessé."
   ],
   "hooks": [
-    "Si le groupe l’a protégé, il peut revenir à l’acte II. Il garde la porte d’une maison louche, en ville, et il se souvient qu’il leur doit un service.",
+    "Si le groupe l’a protégé, vous pouvez le faire revenir à l’acte II. Il garde la porte d’une maison louche, en ville, et il se souvient qu’il leur doit un service.",
     "S’il les a dénoncés, les Hauts-Elfes ne l’ont jamais payé. Il s’en plaint dans toutes les tavernes, donc le groupe peut le retrouver facilement."
   ],
   "connections": [

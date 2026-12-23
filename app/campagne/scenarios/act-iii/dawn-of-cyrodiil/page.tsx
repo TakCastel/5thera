@@ -50,7 +50,7 @@ export default function Page() {
           La grosse pierre vient d’Anvil, le port du scénario 9. Elle est déjà installée au milieu du navire et c’est elle qui le fera voler. Les ouvriers l’appellent « le cœur ». La petite est grosse comme le pouce et on l’appelle « le fragment ». Les personnages l’ont trouvée au scénario 6, dans une ruine dwemer, l’Airain creux. C’est la clé qui réveille la machine de la lune.
         </p>
         <p>
-          Au scénario 10, Caeso avait enfermé le fragment au fond de la cale, dans un coffret de plomb. Depuis la lettre de menace de l’espion Vaelor, Calara ne fait plus confiance aux serrures. Elle garde le coffret sur elle, même pour dormir, et il ne quittera pas le bastion avant le départ. Au début de la séance, faites-la passer près du cœur avec son coffret ouvert. Les deux pierres se mettent à chanter ensemble, la petite plus aigu que la grosse. Décrivez bien ce chant, parce que les joueurs l’entendront de nouveau sur la lune.
+          Au scénario 10, Caeso avait enfermé le fragment au fond de la cale, dans un coffret de plomb. Depuis la lettre de menace de l’espion Vaelor, Calara ne fait plus confiance aux serrures. Elle garde le coffret sur elle, même pour dormir, et il ne quittera pas le bastion avant le départ. Au début de la séance, faites-la passer près du cœur avec son coffret ouvert. Si un personnage préfère garder le fragment lui-même, elle le lui confie quand il est au bastion, et elle le reprend avant chaque voyage. Les deux pierres se mettent à chanter ensemble, la petite plus aigu que la grosse. Décrivez bien ce chant, parce que les joueurs l’entendront de nouveau sur la lune.
         </p>
       </BookSection>
 
@@ -129,6 +129,14 @@ export default function Page() {
         <p>
           Laissez les joueurs choisir par où commencer. Retenez la dernière phrase d’Irius, elle compte : le traître est au courant pour Vilverin, mais il ne sait rien du Marais noir.
         </p>
+        <Autrement titre="Si les joueurs veulent se séparer pour aller plus vite">
+          <p>
+            Vilverin et la bibliothèque sont tous les deux près de la capitale. Deux petits groupes peuvent y aller en même temps, et ça ne coûte qu’une case en tout. Jouez les deux voyages l’un après l’autre. Prévenez-les qu’ils seront moins nombreux en cas de problème. Au retour, jouez le premier sabotage, puis le deuxième le lendemain matin.
+          </p>
+          <p>
+            Pour le Marais noir, dites-leur franchement qu’il faut y aller tous ensemble. Six jours de route avec des soldats au bout, c’est trop pour deux personnes.
+          </p>
+        </Autrement>
         <Autrement titre="Si le groupe refuse d’aller chercher une pièce">
           <p>
             Caeso envoie quelqu’un d’autre. Cochez quand même les cases du voyage. La pièce arrive en mauvais état, et le navire a une avarie de plus.
@@ -169,17 +177,14 @@ export default function Page() {
           Les joueurs ont peut-être déjà entendu parler de Lucan sans connaître son nom. Au scénario 8, Tullus, un greffier du palais, vendait des listes de noms à un inconnu, et cet inconnu les lui rendait avec les fautes corrigées. C’était Lucan. Sur le chantier, il corrige aussi les fautes sur les étiquettes des caisses. Si les joueurs lui amènent Tullus, le greffier le reconnaît tout de suite.
         </p>
         <p>
-          L’espion Vaelor obéit lui-même à l’archimage Vaelion Sul, le grand ennemi de la campagne. Leurs noms se ressemblent, alors dites bien « l’espion » et « l’archimage » quand vous en parlez. C’est l’archimage qui a lancé le Numidium. Il veut lui aussi se servir de la machine de la lune, et pour ça, il a besoin du fragment.
+          L’espion Vaelor obéit lui-même à l’archimage Vaelion Sul, le grand ennemi de la campagne. Leurs noms se ressemblent, alors dites bien « l’espion » et « l’archimage » quand vous en parlez. L’archimage veut lui aussi se servir de la machine de la lune, et il a besoin du fragment. Il va laisser le groupe le lui apporter là-haut, dans un navire trop abîmé pour repartir. Voilà pourquoi Lucan abîme le navire sans le détruire.
         </p>
         <p>
-          Il a déjà essayé de le faire voler, et au bastion, il est trop bien gardé. Il va donc laisser le groupe le lui apporter sur la lune, dans un navire trop abîmé pour repartir. Là-haut, il n’aura plus qu’à le prendre. Voilà pourquoi Lucan abîme le navire sans le détruire. L’armée sert surtout à faire peur aux ouvriers, pour qu’ils travaillent vite et mal.
-        </p>
-        <p>
-          On n’a pas dit tout ça à Lucan. Lui, il voudrait que le navire ne parte jamais. Il pense que l’Empire a déjà perdu, et que plus vite il se rendra, moins il y aura de morts. S’il ne tenait qu’à lui, il aurait mis le feu à la coque. L’espion le lui a interdit sans dire pourquoi.
+          Lucan ne connaît pas ce plan. Il pense que l’Empire a déjà perdu, et que plus vite il se rendra, moins il y aura de morts. Il aurait préféré mettre le feu à la coque, mais l’espion le lui a interdit sans dire pourquoi.
         </p>
         <RuleBox title="Un sabotage à chaque retour" label="Règle">
           <p>
-            Chaque fois que le groupe rentre au bastion, le traître a fait quelque chose au navire. Un personnage, un seul, l’inspecte avec un jet de Perception. Lancez le dé vous-même, sans montrer le résultat.
+            Chaque fois que le groupe rentre au bastion, le traître a fait quelque chose au navire. Un personnage, un seul, peut l’inspecter avec un jet de Perception. Rappelez-le aux joueurs à chaque retour. Lancez le dé vous-même, sans montrer le résultat. S’ils n’inspectent rien, comptez le jet comme raté.
           </p>
           <p>
             <strong>Si le jet est réussi.</strong> On trouve le sabotage et on le répare à temps. Le groupe découvre aussi un indice.
@@ -192,6 +197,9 @@ export default function Page() {
           </p>
           <p>
             <strong>Si le groupe fouille tout le chantier.</strong> Il n’y a pas de jet à faire. On trouve le sabotage et l’indice, mais vous cochez une case de l’horloge.
+          </p>
+          <p>
+            <strong>Si un personnage reste au bastion pour surveiller.</strong> Il manque le voyage, et il ne peut pas tout voir au milieu de quarante ouvriers. Le sabotage a lieu quand même, mais il a +2 au jet pour le trouver.
           </p>
           <p>
             Quand Lucan est pris, mort ou en fuite, les sabotages s’arrêtent.
@@ -270,7 +278,7 @@ export default function Page() {
         </p>
         <Plan id="act-iii/dawn-of-cyrodiil" cle="salle-blanche" />
         <p>
-          Dès que quelqu’un frôle un fil, la lumière baisse et l’un des morts bouge la main. Les joueurs doivent comprendre comment ça marche, alors dites-le clairement : ces morts sont les gardiens de la salle, et ils dorment tant qu’il fait clair. Si on enlève le coffret n’importe comment, la lumière s’éteint et ils se réveillent.
+          Dès que quelqu’un frôle un fil, la lumière baisse et l’un des morts bouge la main. Les joueurs doivent comprendre comment ça marche, alors dites-le clairement : ces morts sont les gardiens de la salle, et ils dorment tant qu’il fait clair. Les fils ferment aussi le couvercle. On ne peut donc ni ouvrir le coffret ni l’emporter sans les toucher, et si on s’y prend mal, la lumière s’éteint et les morts se réveillent.
         </p>
         <Choix
           options={[
@@ -284,6 +292,10 @@ export default function Page() {
               quoi: 'Éclairer la salle par magie',
               prix: '3 de Magie',
               suite: 'Un personnage qui sait faire de la lumière éclaire la salle à la place des cristaux. Ça dure dix minutes. Le groupe a le temps de prendre le coffret et de sortir.'
+            },
+            {
+              quoi: 'Éclairer les niches avec des torches',
+              suite: 'Bonne idée. Une torche n’éclaire pas toute la salle, mais elle endort le mort devant lequel on la tient. Chaque personnage s’occupe d’une niche, sauf celui qui porte le coffret. Un seul mort se lève, et il faut le battre ou passer l’arche avant lui.'
             },
             {
               quoi: 'Arracher le coffret et courir',
@@ -452,7 +464,10 @@ export default function Page() {
           « Vous ? Ici ? » Elle n’attendait personne. « J’ai lu tellement de rapports à votre sujet. » Elle regarde l’eau noire. « Il y a six plaques. Trois pour vous, trois pour moi, et personne ne se bat. J’ai deux sœurs à Alinor qui vivent de ma solde. Je ne peux pas rentrer les mains vides. Décidez-vous avant la pluie. »
         </p>
         <p>
-          Elle est sincère. Les joueurs peuvent accepter, ou bien agir avant même qu’elle les ait vus. Mais s’ils s’approchent en cachette, il y a un piège : les soldats ont tendu dans les roseaux un fil enchanté qui donne l’alarme.
+          Elle est sincère. Les joueurs peuvent accepter, ou bien agir avant même qu’elle les ait vus. Mais s’ils s’approchent en cachette, il y a un piège : les soldats ont tendu dans les roseaux un fil enchanté qui donne l’alarme. S’ils refusent son marché, elle se bat, et tout se passe comme dans « Attaquer tout de suite ».
+        </p>
+        <p>
+          Elle a trois soldats avec elle. Il peut en arriver deux autres. Si vous avez noté au scénario 10 que l’espion Vaelor connaît le bastion et que le chantier n’a pas déménagé, deux de ses hommes ont suivi le groupe de loin. Ils débouchent des roseaux au deuxième tour du combat.
         </p>
         <Choix
           options={[
@@ -467,7 +482,7 @@ export default function Page() {
             {
               quoi: 'Tendre une embuscade',
               test: 'Furtivité DD 14',
-              suite: 'Le groupe reste caché, attend que les soldats partent avec les plaques dans les bras et leur tombe dessus. Attention, quand un soldat tombe, les plaques qu’il porte se brisent. Un personnage placé juste à côté peut les rattraper, mais il ne fait rien d’autre pendant ce tour.',
+              suite: 'Le groupe reste caché, attend que les soldats partent avec les six plaques dans les bras et leur tombe dessus. Partagez les plaques entre eux. Attention, quand un soldat tombe, les plaques qu’il porte se brisent. Un personnage placé juste à côté peut les rattraper, mais il ne fait rien d’autre pendant ce tour.',
               rate: 'quelqu’un accroche le fil enchanté. Les soldats sont prévenus, et des nuages d’insectes s’envolent. Tout le monde a -2 en Archerie. Larethil propose son marché.'
             },
             {
@@ -513,7 +528,7 @@ export default function Page() {
           Si le groupe a conclu le marché de Larethil ou s’il a les pirogues des pêcheurs, le verre arrive au bastion sans problème. Sinon, il faut porter les plaques à dos d’homme, dans la vase, jusqu’au bateau.
         </p>
         <p>
-          Dans ce cas, tout le groupe fait un jet de Survie ou d’Athlétisme DD 14. Il a +2 si Vedran Relas est un allié. Vedran est l’envoyé des Elfes noirs, rencontré au scénario 8, et il prête des passeurs qui connaissent le marais. Si le jet est raté, une plaque se fêle.
+          Dans ce cas, faites un jet de groupe, Survie ou Athlétisme DD 14. Chacun lance le dé, et il faut qu’au moins la moitié réussisse. Il a +2 si Vedran Relas est un allié. Vedran est l’envoyé des Elfes noirs, rencontré au scénario 8, et il prête des passeurs qui connaissent le marais. Si le jet est raté, une plaque se fêle.
         </p>
         <RuleBox title="Combien de plaques le groupe rapporte" label="Règle">
           <p>
@@ -559,7 +574,7 @@ export default function Page() {
 
       <BookSection title="Quand les joueurs accusent quelqu’un">
         <p>
-          Cette scène peut arriver après n’importe quel retour, dès que les joueurs pensent avoir trouvé le traître. S’ils n’accusent personne, ne la jouez pas. Helvion découvrira le coupable au scénario 12, en plein décollage.
+          Cette scène peut arriver à n’importe quel moment, même avant le premier voyage, dès que les joueurs pensent avoir trouvé le traître. S’ils tendent un piège, par exemple en faisant écrire tout le monde devant eux ou en se cachant la nuit près du navire, faites-le marcher : c’est Lucan qui se fait prendre. S’ils n’accusent personne, ne la jouez pas. Helvion découvrira le coupable au scénario 12, en plein décollage.
         </p>
         <Choix
           titre="Qui les joueurs accusent"
@@ -576,7 +591,7 @@ export default function Page() {
             },
             {
               quoi: 'Accuser Lucan',
-              suite: 'C’est bien lui. Si les joueurs préviennent Caeso avant d’aller le voir, Caeso fait fermer les portes de la cale. Sinon, Lucan a une chance de s’enfuir.'
+              suite: 'C’est bien lui. Dans son tiroir, on trouve la cire qui lui sert à recacheter les lettres de Caeso. Si les joueurs préviennent Caeso avant d’aller le voir, Caeso fait fermer les portes de la cale. Sinon, Lucan a une chance de s’enfuir.'
             }
           ]}
         />
@@ -603,14 +618,14 @@ export default function Page() {
 
         <BookHeading>Lucan essaie de s’enfuir</BookHeading>
         <p>
-          Si les portes sont fermées et que les personnages lui parlent avant de frapper, Lucan se rend. Sinon, il lâche les caisses qu’il était en train de contrôler et il court vers l’escalier, à l’autre bout de la cale, en passant par les échafaudages. Il lui faut trois tours pour y arriver. Les personnages peuvent le combattre ou lui barrer la route.
+          Si les portes sont fermées et que les personnages lui parlent avant de frapper, Lucan se rend. Sinon, il lâche les caisses qu’il était en train de contrôler et il court vers l’escalier, à l’autre bout de la cale, en passant par les échafaudages. Il lui faut trois tours pour y arriver. Les personnages peuvent le combattre ou lui barrer la route. S’il tombe à 0 de Santé, le joueur qui l’a frappé choisit s’il l’a tué ou assommé.
         </p>
         <p>
           Prévenez ceux qui font de la magie, parce qu’on est tout près du cœur. Si un sort rate Lucan, il crève un des tuyaux de cuivre qui courent partout, et tous ceux qui sont autour reçoivent 1d6 dégâts.
         </p>
         <RuleBox title="Ce que devient Lucan" label="Pour le MJ">
           <p>
-            <strong>S’il est pris vivant.</strong> Il montre tout ce qu’il a abîmé, et Helvion peut réparer une avarie, celle que le groupe veut. On fouille ses papiers. Ils parlent de l’Oiseau du soleil, le navire volant de l’archimage, et le groupe comprend que l’archimage ira lui aussi sur la lune. Les personnages emportent donc des câbles pour lui bloquer le passage. Au scénario 14, ça leur donnera un tour d’avance.
+            <strong>S’il est pris vivant.</strong> Caeso l’enferme dans une petite pièce à côté de la salle commune. Lucan montre tout ce qu’il a abîmé, et Helvion peut réparer une avarie, celle que le groupe veut. On fouille ses papiers. Ils parlent de l’Oiseau du soleil, le navire volant de l’archimage, et le groupe comprend que l’archimage ira lui aussi sur la lune. Les personnages emportent donc des câbles pour lui bloquer le passage. Au scénario 14, ça leur donnera un tour d’avance.
           </p>
           <p>
             <strong>S’il est mort.</strong> On trouve les mêmes papiers dans sa chambre, et le groupe apprend quand même que l’archimage a un navire. Mais on ne sait pas ce que Lucan a abîmé, donc rien n’est réparé, et il n’y aura pas de tour d’avance.
@@ -649,7 +664,7 @@ export default function Page() {
           « Ne me touchez pas ! Je le tiens, je le tiens. Est-ce que quelqu’un peut… Non. Je ne crois pas que je le tienne. »
         </p>
         <p>
-          Dites aux joueurs ce qu’ils peuvent faire et ce que ça coûte. Puis comptez jusqu’à dix à voix haute. À dix, ils doivent avoir choisi.
+          Dites aux joueurs ce qu’ils peuvent faire et ce que ça coûte. Le groupe n’a le temps que pour une seule de ces actions. Comptez jusqu’à dix à voix haute. À dix, ils doivent avoir choisi.
         </p>
         <Choix
           options={[
@@ -675,6 +690,11 @@ export default function Page() {
             }
           ]}
         />
+        <Autrement titre="Si un joueur a une autre idée">
+          <p>
+            Il peut par exemple lancer un sort de froid sur la bride, ou la serrer avec une chaîne. Traitez-le comme « Prendre sa place », avec le même DD et la compétence qui convient. Si le jet est réussi, Irius est vivant avec les mains brûlées.
+          </p>
+        </Autrement>
         <Autrement titre="Si le groupe a trompé Calara au scénario 8">
           <p>
             Au scénario 8, les joueurs ont pu fausser un essai de Calara pour lui faire croire que le fragment était faible. Elle s’est fiée à ce résultat et elle a construit des protections trop légères. Prendre la place d’Irius passe donc à DD 16.
@@ -693,7 +713,7 @@ export default function Page() {
       <Adversaires
         liste={[
           { nom: 'Mort gardien', nombre: 'un par personnage', sante: 14, garde: 12, attaque: 14, degats: '1d8', note: 'On en trouve à Vilverin et à la bibliothèque. Un sort de Guérison lui inflige 1d6 dégâts de plus. À Vilverin, il ne franchit pas l’arche. À la bibliothèque, il ne dépasse pas le comptoir.' },
-          { nom: 'Soldat du Thalmor', nombre: '3 au Marais noir, 5 avec les renforts', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Vise celui qui porte les plaques. Si le groupe a demandé au greffier Tullus de vendre de faux noms, au scénario 8, une partie des soldats s’est trompée d’endroit : il y en a 2 au lieu de 3, ou 3 au lieu de 5.' },
+          { nom: 'Soldat du Thalmor', nombre: '3 au Marais noir, plus 2 au deuxième tour s’ils ont suivi le groupe', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Vise celui qui porte les plaques. Si le groupe a demandé au greffier Tullus de vendre de faux noms, au scénario 8, une partie des soldats s’est trompée d’endroit : ils sont 2 au départ, et il en arrive un seul de plus au lieu de deux.' },
           { nom: 'Justicière Larethil', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Au Marais noir. Deux attaques par tour. Se replie quand il lui reste 11 de Santé.' },
           { nom: 'Lucan Meroval', sante: 10, garde: 12, attaque: 12, degats: '1d6', note: 'Dans la cale. Cherche à atteindre l’escalier plutôt qu’à se battre.' }
         ]}

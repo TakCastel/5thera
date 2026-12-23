@@ -48,10 +48,10 @@ export default function Page() {
           Si vous ne devez retenir qu’une chose de cette page, prenez celle-ci : deux grandes puissances se partagent une bonne partie de Tamriel, et elles se détestent.
         </p>
         <p>
-          La première, c’est l’Empire. Il est dirigé par des humains, les Impériaux, depuis Cyrodiil, la province du centre. Pendant des siècles, ses empereurs ont gouverné presque tout le continent. Puis la famille impériale s’est éteinte, et les provinces sont parties l’une après l’autre. L’Empire a toujours un empereur aujourd’hui, mais il est beaucoup plus petit et beaucoup plus faible qu’avant.
+          La première, c’est l’Empire. Il est dirigé par des humains, les Impériaux, depuis Cyrodiil, la province du centre. Pendant des siècles, ses empereurs ont gouverné presque tout le continent. Puis la famille impériale s’est éteinte, et les provinces sont parties l’une après l’autre. Aujourd’hui, l’Empire existe encore et il a toujours un empereur, mais il est bien plus petit et bien plus faible qu’avant.
         </p>
         <p>
-          La seconde, c’est le Domaine aldmeri, le royaume des Hauts-Elfes. Il se trouve au sud-ouest, sur des îles et dans les forêts d’en face. Il est gouverné par un parti, le Thalmor. Ses membres pensent que les elfes valent mieux que les autres peuples et qu’ils devraient commander partout.
+          La seconde, c’est le Domaine aldmeri, le royaume des Hauts-Elfes. Il se trouve au sud-ouest, sur des îles et dans la grande forêt d’en face. Un parti le gouverne, le Thalmor. Ses membres pensent que les elfes valent mieux que les autres peuples et qu’ils devraient commander partout.
         </p>
         <p>
           Il y a une soixantaine d’années, le Domaine a attaqué l’Empire. On appelle cette guerre la Grande Guerre. Elle a duré quatre ans et l’Empire a failli perdre. Pour que ça s’arrête, il a signé un traité de paix qui lui coûtait très cher. Vos grands-parents ont connu cette époque, et ils sont encore en colère quand ils en parlent.
@@ -63,7 +63,7 @@ export default function Page() {
           D’abord, le traité interdit de prier Talos. C’était un empereur, le plus grand de tous, et après sa mort les gens en ont fait un dieu. Les humains l’aimaient beaucoup. Les Hauts-Elfes, eux, ne supportent pas l’idée qu’un homme puisse devenir un dieu.
         </p>
         <p>
-          Ensuite, le Thalmor a le droit d’envoyer ses soldats dans l’Empire pour faire respecter cette interdiction. On les appelle des justiciers. Ils arrivent dans un village, ils posent des questions très poliment, et ils repartent parfois avec quelqu’un. Il suffit qu’ils trouvent une amulette de Talos oubliée dans un tiroir. Beaucoup de familles le prient encore, mais elles le font en cachette.
+          Ensuite, le Thalmor a le droit d’envoyer ses soldats dans l’Empire pour faire respecter cette interdiction. On les appelle des justiciers. Ils arrivent dans un village, ils posent des questions très poliment, et ils repartent parfois avec quelqu’un. Beaucoup de familles prient encore Talos, mais elles le font en cachette.
         </p>
         <p>
           Enfin, l’Empire a donné aux Hauts-Elfes une partie de Lenclume. C’est la province des Rougegardes, un peuple humain qui vit dans le désert, à l’ouest. Les Rougegardes ont refusé. Ils ont quitté l’Empire, ils ont continué la guerre tout seuls et ils ont réussi à chasser les Hauts-Elfes. Ils en sont très fiers, et ils en veulent toujours à l’Empire de les avoir abandonnés.
@@ -72,7 +72,7 @@ export default function Page() {
 
       <BookSection title="Ce qu’on raconte à l’auberge">
         <p>
-          Voilà où on en est quand la campagne commence. Pour savoir ce que les gens ont dans la tête, imaginez que votre personnage s’assoit dans une auberge de l’Empire et qu’il écoute les conversations.
+          Pour savoir ce que les gens ont dans la tête quand la campagne commence, imaginez que votre personnage s’assoit dans une auberge de l’Empire et qu’il écoute les conversations.
         </p>
         <p>
           À la première table, un marchand se plaint des routes. L’Empire n’a plus assez de soldats pour les surveiller, et il a dû payer quatre gardes pour arriver jusqu’ici. « Alors oui, ma toile a doublé de prix. Allez vous plaindre aux bandits. »

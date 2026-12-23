@@ -113,7 +113,7 @@ export default function Page() {
           L’un des morts avait un frère, berger lui aussi. C’est un homme en bonnet de laine, et on l’appelle le berger au bonnet. À la fin du scénario 6, il vient demander aux personnages s’ils ont vu son frère. Si vous n’avez pas encore joué cette rencontre, jouez-la maintenant.
         </p>
         <p>
-          Si le groupe lui a dit la vérité, le berger au bonnet l’a prévenu que des gens armés l’attendaient, puis il est remonté dans les rochers. Il aidera les personnages une fois, quand les joueurs le voudront. Il peut faire rouler des pierres sur deux mercenaires (1d8 dégâts chacun), ou leur montrer un chemin que personne ne surveille pour aller au relais du col.
+          Si le groupe lui a dit la vérité, le berger au bonnet l’a prévenu que des gens armés l’attendaient, puis il est remonté dans les rochers. Il aidera les personnages une fois, quand les joueurs le voudront. Il peut faire rouler des pierres sur deux mercenaires (1d8 dégâts chacun), ou leur montrer un raccourci vers le relais du col. Ils y arrivent alors par derrière, et ils ont +2 à leur jet pour passer par l’écurie.
         </p>
         <p>
           Si le groupe lui a menti ou n’a pas voulu répondre, il est là-haut aussi, mais il est furieux. Si les personnages s’enfuient par la pente de cailloux, c’est sur eux qu’il fera rouler ses pierres.
@@ -141,7 +141,7 @@ export default function Page() {
           Voici à quoi ressemble l’extérieur. Le puits s’ouvre au milieu d’un plateau de pierre nue, au pied d’une falaise. Un seul sentier en part, vers l’ouest. Il entre tout de suite dans un couloir de roche, long de vingt pas et large de deux. On l’appelle le goulet.
         </p>
         <p>
-          Au milieu du goulet, la paroi de gauche s’est effondrée. À sa place, il y a une grande pente de cailloux qui descend jusqu’à la vallée. C’est l’éboulis, et on peut s’enfuir par là. En face, à droite, une corniche longe la falaise, six mètres au-dessus du sentier.
+          Au milieu du goulet, la paroi de gauche s’est effondrée. À sa place, il y a une grande pente de cailloux qui descend jusqu’à la vallée. C’est l’éboulis, et on peut s’enfuir par là. En face, à droite, une corniche longe la falaise, six mètres au-dessus du sentier. Partout ailleurs, le plateau tombe à pic. Les bergers grimpent par une paroi, mais avec un sac sur le dos, on s’y tuerait.
         </p>
         <Plan id="act-ii/courtesy-of-steel" cle="dehors" />
         <p>
@@ -179,7 +179,7 @@ export default function Page() {
             {
               quoi: 'Observer le goulet de loin',
               test: 'Perception DD 15',
-              suite: 'Le personnage voit Tomas couché sur sa corniche et il avertit les autres. S’il y a une bagarre, le groupe agira en premier. Le DD descend à 12 si le groupe se doute déjà de quelque chose, parce qu’il a trouvé la corde de Yara par terre, parlé au berger ou compté les traces de bottes.',
+              suite: 'Le personnage voit Tomas couché sur sa corniche et il avertit les autres. S’il y a une bagarre, le groupe agira en premier, sans faire le jet habituel. Le DD descend à 12 si le groupe se doute déjà de quelque chose, parce qu’il a trouvé la corde de Yara par terre, parlé au berger ou compté les traces de bottes.',
               rate: 'personne ne voit l’archer. S’il y a une bagarre, les mercenaires agiront en premier.'
             },
             {
@@ -316,8 +316,14 @@ export default function Page() {
             {
               quoi: 'Donner de faux objets',
               test: 'Discours DD 14',
-              suite: 'Un caillou bleu, un bout de laiton et une bonne histoire suffisent. Cassian s’en va avec, et le groupe garde tout. S’il manque de 1 à 4 points, il a un doute et il demande aussi une copie de la tablette. Attention, si Linneve entend le vrai cristal, elle prévient son capitaine et la ruse échoue. Il faut donc la mettre de leur côté avant, ou éloigner le fragment.',
+              suite: 'Un caillou bleu, un bout de laiton et une bonne histoire suffisent. Cassian s’en va avec, et le groupe garde tout. S’il manque de 1 à 4 points, il a un doute et il demande aussi une copie de la tablette. Attention, si Linneve entend le vrai cristal, elle prévient son capitaine et la ruse échoue. Il faut donc la mettre de leur côté avant, ou avoir caché le fragment ailleurs.',
               rate: 'Cassian soupire et leur rend le caillou. Derrière lui, Linneve prépare un sort.'
+            },
+            {
+              quoi: 'Dire qu’ils n’ont rien trouvé',
+              test: 'Discours DD 14',
+              suite: 'Il faut avoir caché les objets avant de sortir, au fond de la ruine par exemple. Cassian fait ouvrir les sacs et ne trouve qu’un livre dont il ne veut pas. Il va annoncer au relais que la ruine était vide, et le groupe n’a plus qu’à revenir chercher ses affaires. S’il manque de 1 à 4 points, il laisse Tomas près du puits, et il faut attendre le matin.',
+              rate: 'il n’en croit pas un mot. Il laisse partir le groupe et descend fouiller avec Linneve, qui entend le cristal de loin. Deux heures plus tard, il remonte par les échelons avec tout ce qui était caché. Si les personnages l’attendent en haut, il est mal placé pour discuter et ils ont +2 pour lui parler.'
             },
             {
               quoi: 'Mettre Linneve dans la confidence',
@@ -411,13 +417,16 @@ export default function Page() {
         </p>
         <RuleBox title="Se battre dans le goulet" label="Règle">
           <p>
-            <strong>La fumée.</strong> Tout le monde a -2 pour attaquer à distance, dans les deux camps. Pour esquiver une flèche de Tomas, il suffit donc de faire 11 au lieu de 13.
+            <strong>La fumée.</strong> Tout le monde a -2 pour attaquer à distance, dans les deux camps. Pour esquiver une flèche de Tomas, il suffit donc de faire 11 au lieu de 13, et 12 au lieu de 14 pour les éclairs de Linneve.
           </p>
           <p>
             <strong>Le passage étroit.</strong> Deux personnes seulement peuvent se tenir côte à côte.
           </p>
           <p>
-            <strong>Le sac.</strong> Quand le porteur rate sa défense contre Cassian, il ne reçoit pas de dégâts. Par contre, il doit réussir un jet d’Athlétisme DD 14 pour garder son sac. Dès que Cassian a le sac, il siffle et tous les mercenaires s’en vont.
+            <strong>Le sac.</strong> Quand le porteur rate sa défense contre Cassian, il ne reçoit pas de dégâts. Par contre, il doit réussir un jet d’Athlétisme DD 14 pour garder son sac. S’il manque de 1 à 4 points, il garde le sac et reçoit les dégâts.
+          </p>
+          <p>
+            <strong>La retraite.</strong> Dès que Cassian a un des deux sacs, il siffle et tous les mercenaires courent vers les mules. Les joueurs ont un seul tour pour l’arrêter. Après, il est trop loin.
           </p>
         </RuleBox>
         <Choix
@@ -499,7 +508,7 @@ export default function Page() {
 
       <BookSection title="Reprendre les objets au relais du col">
         <p>
-          Jouez cette partie si Cassian est reparti avec la tablette, le fragment ou une copie, et si les joueurs veulent les reprendre. Sinon, passez directement à la soirée autour du feu.
+          Jouez cette partie si Cassian est reparti avec la tablette, le fragment ou une copie, et si les joueurs veulent les reprendre. Sinon, passez directement à la soirée autour du feu. Sur la route, ils ne le rattrapent pas, parce qu’il a des mules et qu’il connaît le chemin.
         </p>
         <p>
           Le relais du col est une grosse auberge au bord de la route, tenue par un vieux veilleur sourd. La porte d’entrée, au sud, donne dans la salle commune. À côté de la salle, il y a une écurie. On peut y entrer de l’extérieur par une porte de derrière, au nord, et une petite porte la relie à la salle.
@@ -703,7 +712,7 @@ export default function Page() {
             { fait: 'Le groupe a la lettre signée V. S., entière ou déchirée.', change: 'Elle prouve ce que fait le Thalmor. Elle donnera +2 pour parler à la légate Serena, qui commande des soldats de l’Empire, ou à Silene, une espionne du Collège des Murmures.', quand: 'Scénario 8' },
             { fait: 'Cassian s’est laissé convaincre, ses compagnons l’ont lâché, le groupe l’a épargné après sa défaite, ou il est parti du relais après leur marché.', change: 'Le Thalmor le recherche. À Anvil, il demandera un abri pour Tomas et Linneve. S’il l’obtient, il se battra aux côtés du groupe. Si les personnages lui doivent un service, c’est celui-là qu’il leur demandera.', quand: 'Scénario 9' },
             { fait: 'Le groupe a humilié Cassian en lui prenant ses armes et ses mules après sa défaite, ou il a tué un de ses compagnons qui se rendait.', change: 'Cassian retourne travailler pour le Thalmor, qui menace de le pendre s’il échoue. À Anvil, il commandera les hommes qui viennent voler la grosse pierre.', quand: 'Scénario 9' },
-            { fait: 'Cassian est mort, il n’a jamais croisé le groupe, ou il est reparti avec un objet, un faux ou une copie et ils ne se sont rien promis d’autre.', change: 'On ne le revoit plus. À Anvil, les voleurs seront commandés par Syllandil, l’inquisiteur du Thalmor qui dirigeait la réunion du scénario 4, ou par un autre officier.', quand: 'Scénario 9' },
+            { fait: 'Cassian est mort, il n’a jamais croisé le groupe, ou il est reparti les mains vides, ou avec un objet, un faux ou une copie, et ils ne se sont rien promis d’autre.', change: 'On ne le revoit plus. À Anvil, les voleurs seront commandés par Syllandil, l’inquisiteur du Thalmor qui dirigeait la réunion du scénario 4, ou par un autre officier.', quand: 'Scénario 9' },
             { fait: 'Le groupe a dit la vérité au berger au bonnet.', change: 'Les gens du col ne diront à personne que les personnages sont passés par là. Au scénario 5, le groupe avait peut-être promis à leur meneuse de chercher les trois bergers. Cette promesse est tenue.' },
             { fait: 'Le survivant est rentré vivant.', change: 'Les bergers laisseront toujours passer le groupe par leur col, sans rien demander. Cette histoire touchera aussi le conseiller Daro, et le groupe aura +2 pour conclure un accord avec lui.', quand: 'Scénario 8' },
             { fait: 'Le groupe a menti au berger au bonnet, ou un berger est mort au col par sa faute.', change: 'Les bergers iront chercher leurs morts eux-mêmes. Ils ne laisseront plus jamais passer le groupe par leur col.' }

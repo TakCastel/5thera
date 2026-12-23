@@ -66,7 +66,7 @@ export default function Page() {
           Le dé à vingt faces sert à savoir si on réussit. Les dés à 4, 6, 8 et 10 faces servent surtout à compter les dégâts quand quelqu’un prend un coup, ou les points qu’il récupère quand on le soigne.
         </p>
         <p>
-          Dans les règles, on écrit les dés en abrégé. Le « d » veut dire « dé », le chiffre d’après donne le nombre de faces, et celui d’avant le nombre de dés à lancer. 1d20, c’est un dé à vingt faces. 2d6, ce sont deux dés à six faces, et vous additionnez les deux résultats. Si vous faites 3 et 5, ça donne 8.
+          Dans les règles, on écrit les dés en abrégé. 1d20, c’est un dé à vingt faces. 2d6, ce sont deux dés à six faces, et vous additionnez les deux résultats. Si vous faites 3 et 5, ça donne 8.
         </p>
         <p>
           Un jeu de dés pour toute la table suffit. Si vous n’en avez pas, une application de dés sur un téléphone marche aussi très bien.
@@ -115,7 +115,7 @@ export default function Page() {
           Cette partie est pour le MJ. Dans les scénarios, presque tous les DD sont déjà écrits. Mais les joueurs auront des idées que personne n’avait prévues, et il faudra parfois en choisir un vous-même.
         </p>
         <p>
-          Imaginez quelqu’un d’ordinaire à la place du personnage et demandez-vous s’il aurait du mal. Ensuite, prenez la ligne du tableau qui y ressemble le plus. Ne cherchez pas trop longtemps, à un ou deux points près personne ne verra la différence.
+          Imaginez quelqu’un d’ordinaire à la place du personnage et demandez-vous s’il aurait du mal. Ensuite, prenez la ligne du tableau qui y ressemble le plus. Ne cherchez pas trop longtemps. À un ou deux points près, personne ne verra la différence.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -207,7 +207,7 @@ export default function Page() {
           </table>
         </div>
         <p>
-          En vrai, vos chances sont encore meilleures, parce que le tableau ne compte pas les fois où l’on réussit avec un prix. Ça ajoute jusqu’à 20 %. Prenez un personnage qui a +2 contre un DD de 12. Il obtient ce qu’il veut trois fois sur quatre, et une fois sur cinq il a un ennui en plus.
+          En vrai, vos chances sont encore meilleures, parce que le tableau ne compte pas les fois où l’on réussit avec un prix. Ça ajoute jusqu’à 20 %. Prenez un personnage qui a +2 contre un DD de 12. Il obtient ce qu’il veut trois fois sur quatre. Dans le lot, il y a une fois sur cinq où il a un ennui en plus.
         </p>
       </BookSection>
 
@@ -224,12 +224,12 @@ export default function Page() {
           Imaginez que tout le groupe doive traverser un camp où des soldats dorment. Chaque joueur fait son jet de Furtivité. Si au moins la moitié des joueurs réussissent, tout le monde passe.
         </p>
         <p>
-          Si vous êtes quatre, il suffit donc de deux réussites. Le guerrier peut faire du bruit avec son armure, ses amis plus discrets s’arrangent pour le faire passer quand même.
+          Si vous êtes quatre, il suffit donc de deux réussites. Le guerrier fait peut-être du bruit avec son armure, mais ses amis plus discrets s’arrangent pour le faire passer quand même.
         </p>
         <p>
           S’il vous manque de 1 à 4 points, vous comptez parmi ceux qui réussissent, et il vous arrive un petit ennui comme d’habitude. Si plus de la moitié des joueurs ratent, c’est raté pour tout le groupe.
         </p>
-        <BookHeading>Quand quelqu’un essaie de vous en empêcher</BookHeading>
+        <BookHeading>Quand quelqu’un vous résiste</BookHeading>
         <p>
           Les gens que joue le MJ s’appellent des PNJ, pour « personnages non joueurs ». Ça peut être un garde, une aubergiste ou un roi. Quand vous essayez de tromper un PNJ ou de lui résister, c’est lui qui rend le jet plus ou moins difficile. Le DD est de 10 + sa compétence.
         </p>

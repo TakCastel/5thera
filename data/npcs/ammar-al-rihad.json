@@ -11,7 +11,7 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots puis la cour"
   },
-  "summary": "Ammar tenait les comptes d’un marchand à Sentinelle, un grand port. Un jour, il a vu des Hauts-Elfes acheter au prix de l’or de vieux morceaux de machines. Ces machines viennent des Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années. Il a trouvé ça louche. Il a volé trois feuilles qui prouvaient ces achats et il les a apportées à l’Empire, en pensant qu’on le remercierait. Mais l’Empire a eu peur que la guerre recommence avec les Hauts-Elfes, et il l’a enfermé en secret dans une vieille prison, Fort Brisegrès. Les personnages le rencontrent là, au scénario 1.",
+  "summary": "C’est à cause d’Ammar que toute l’histoire commence. Il tenait les comptes d’un marchand à Sentinelle, un grand port, quand il a vu des Hauts-Elfes acheter de vieux morceaux de machines au prix de l’or. Ces machines viennent des Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années. Il a trouvé ça louche, il a volé trois feuilles qui le prouvaient, et il les a portées à l’Empire en pensant qu’on lui dirait merci.\n\nMais l’Empire a eu peur que la guerre recommence avec les Hauts-Elfes. Il a préféré enfermer Ammar en secret dans une vieille prison de montagne, Fort Brisegrès. C’est là que les personnages le rencontrent, au scénario 1.",
   "appearance": "C’est un Rougegarde d’une quarantaine d’années. Il a beaucoup maigri en prison, et il se tient voûté comme s’il était encore à son bureau. Sa chemise a été blanche. Il s’est toujours rasé de près, alors sa barbe de prisonnier le gêne et il la gratte sans arrêt.",
   "voix": "Il parle vite et bien, puis il s’excuse d’avoir été trop long. « Attendez, je reprends dans l’ordre, sinon vous n’allez rien comprendre. » « Pardon. Vous disiez ? »",
   "personality": [
@@ -36,6 +36,7 @@
   ],
   "hooks": [
     "S’il est resté libre, il vient voir les personnages au scénario 15, un an après la fin de l’aventure. Il vient rechercher sa moitié du petit bâton en os, et il reste dîner.",
+    "Si le groupe le délivre au scénario 1 et l’abandonne ensuite, il meurt quand le fort s’écroule.",
     "S’il a été emmené, on l’interroge à Alinor, mais il ne dit rien sur ses amis. Au scénario 15, son nom est sur la liste des prisonniers libérés."
   ],
   "connections": [

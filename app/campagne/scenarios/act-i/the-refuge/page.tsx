@@ -30,19 +30,13 @@ export default function Page() {
 
       <BookSection title="Ce qui s’est passé avant">
         <p>
-          Voici un petit rappel, au cas où vous auriez laissé passer deux semaines depuis la dernière séance.
-        </p>
-        <p>
           Hier soir, des soldats hauts-elfes ont attaqué Fort Brisegrès, la prison où se trouvaient les personnages. Ils obéissent au Thalmor, le parti qui gouverne les Hauts-Elfes. Ils venaient chercher un prisonnier, <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>. C’est un comptable qui leur avait volé trois feuilles très gênantes.
         </p>
         <p>
           Ces trois feuilles sont rangées dans un étui en cuir qu’on appelle « le dossier ». La première est une longue liste de morceaux de vieilles machines, que les Hauts-Elfes achètent en secret. La deuxième est une carte qui mène à une ruine, l’Airain creux. La troisième est un ordre : il faut faire taire tous ceux qui ont lu les deux autres.
         </p>
         <p>
-          Les personnages sont donc des témoins à supprimer, même s’ils n’ont pas le dossier sur eux. La femme qui commandait l’attaque, la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, les a poursuivis toute la nuit avec ses soldats. Elle a dû faire demi-tour au lever du jour.
-        </p>
-        <p>
-          Elle ne pouvait pas aller plus loin, parce que le village se trouve en Lenclume. C’est le pays des Rougegardes, un peuple qui a chassé les Hauts-Elfes de chez lui il y a une soixantaine d’années. Un soldat du Thalmor qui s’y montre en plein jour risque de se faire tuer. Larethil envoie donc des hommes déguisés.
+          Les personnages sont donc des témoins à supprimer, même s’ils n’ont pas le dossier sur eux. La <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, qui commandait l’attaque, les a poursuivis toute la nuit. Au lever du jour, elle a dû faire demi-tour, parce que le village est en Lenclume, un pays où un soldat du Thalmor risque de se faire tuer. Elle envoie donc des hommes déguisés.
         </p>
       </BookSection>
 
@@ -51,10 +45,7 @@ export default function Page() {
           Une soixantaine de personnes vivent ici. Il n’y a pas d’autre eau à une journée de marche, alors toutes les caravanes de marchands s’arrêtent au village, et c’est ce qui le fait vivre.
         </p>
         <p>
-          Les habitants sont des Rougegardes. Leurs grands-parents se sont battus contre les Hauts-Elfes, et beaucoup en sont morts. L’Empire aurait dû les aider et il ne l’a pas fait. Ici, on n’aime donc ni les uns ni les autres.
-        </p>
-        <p>
-          Des fugitifs, ils en ont déjà vu passer. Ils savent que des soldats les suivent souvent de près. Ils aideront quand même les personnages, mais ils auront peur, et il faut que ça se sente quand vous les jouez.
+          Les habitants sont des Rougegardes. Il y a une soixantaine d’années, leurs grands-parents ont chassé les Hauts-Elfes du pays, et beaucoup en sont morts. L’Empire aurait dû les aider et il ne l’a pas fait, donc on n’aime ni les uns ni les autres. Ils aideront quand même les personnages. Mais ils savent que des soldats suivent souvent les fugitifs de près, et il faut qu’on sente leur peur quand vous les jouez.
         </p>
         <p>
           Le village est construit le long d’une seule rue en pente. On arrive par le haut. Il y a d’abord un gros rocher, et dans ce rocher on a creusé un petit sanctuaire, où une prêtresse soigne les malades. La forge est au milieu de la descente.
@@ -78,6 +69,9 @@ export default function Page() {
           </p>
           <p>
             Le groupe peut se séparer. Si deux personnages vont chez la guérisseuse pendant que les autres sont à la forge, ça ne coûte qu’un seul cran. Mais chacun ne profite que de l’endroit où il est allé.
+          </p>
+          <p>
+            Les joueurs vont demander combien ils ont d’argent. S’ils ont gardé leurs affaires, dites que le groupe a une vingtaine de septims, les pièces d’or du pays. Sinon, ils n’ont rien et ils paient en travaillant. Ne comptez pas les petites dépenses.
           </p>
           <p>
             <strong>Quand tout est colorié,</strong> les faux marchands entrent dans le village. Jouez « Les faux marchands arrivent », plus bas.
@@ -109,6 +103,9 @@ export default function Page() {
         <p>
           Il leur demande aussi comment ils s’appellent. C’est là que servent les faux noms choisis à la fin du scénario 2. Si un personnage donne le vrai, notez-le, parce qu’il est peut-être écrit sur une affiche un peu plus bas dans la rue.
         </p>
+        <p>
+          Si Keld se méfie du groupe, il le surveille toute la matinée. Tant qu’il surveille, le DD des jets de Furtivité au village, c’est-à-dire le chiffre à atteindre, augmente de 2. Ça ne compte qu’une fois, même si les personnages lui donnent plusieurs raisons de se méfier.
+        </p>
         <Choix
           options={[
             {
@@ -117,11 +114,11 @@ export default function Page() {
             },
             {
               quoi: 'Mentir',
-              suite: 'Il n’en croit pas un mot. Il les laisse entrer quand même, mais il va les surveiller toute la matinée. Au village, le DD de leurs jets de Furtivité, c’est-à-dire le chiffre à atteindre, augmente de 2.'
+              suite: 'Il n’en croit pas un mot. Il les laisse entrer quand même, mais il va les surveiller.'
             },
             {
               quoi: 'Passer par le sentier du nord pour l’éviter',
-              suite: 'Ce petit sentier part avant le rocher, fait le tour des maisons et arrive derrière l’auberge. Keld ne les voit pas tout de suite. Une heure plus tard, il les remarque sur la place et se met à les surveiller. Le DD de leur prochain jet de Furtivité augmente de 2.'
+              suite: 'Ce petit sentier part avant le rocher, fait le tour des maisons et arrive derrière l’auberge. Keld ne les voit pas tout de suite. Une heure plus tard, il les remarque sur la place et se met à les surveiller.'
             }
           ]}
         />
@@ -240,7 +237,7 @@ export default function Page() {
               quoi: 'Rassurer Mara-Lys',
               test: 'Discours DD 10',
               suite: 'Elle les installe dans la salle du fond, où personne ne peut les voir. Puis elle soulève un tapis et leur montre une trappe. En dessous, il y a une cave, et de la cave un passage mène dehors, dans des buissons derrière l’enclos des bêtes. « Si des gens louches arrivent, vous filez par là. » Si le groupe a sauvé Quintus, elle fait tout ça sans jet.',
-              rate: 'elle leur sert à manger, mais à la table de la fenêtre, où toute la place les voit. Et elle envoie Joss prévenir Keld. Si le guetteur ne les surveillait pas encore, il commence maintenant, et le DD de leurs jets de Furtivité au village augmente de 2.'
+              rate: 'elle leur sert à manger, mais à la table de la fenêtre, où toute la place les voit. Et elle envoie Joss prévenir Keld. À partir de maintenant, le guetteur les surveille.'
             },
             {
               quoi: 'Poser quelques pièces sur la table',
@@ -296,6 +293,9 @@ export default function Page() {
             }
           ]}
         />
+        <p>
+          Si les joueurs préfèrent le menacer, il promet tout ce qu’ils veulent. Mais dès que les faux marchands sont là, il se sent protégé et il parle. S’ils l’enferment quelque part, il ne dira rien, mais quelqu’un du village finira par l’entendre taper et Keld surveillera le groupe.
+        </p>
       </BookSection>
 
       <BookSection title="Trois habitants peuvent les aider">
@@ -472,7 +472,7 @@ export default function Page() {
 
       <BookSection title="Les faux marchands arrivent">
         <p>
-          Jouez cette scène quand l’horloge est entièrement coloriée. Si le groupe a déjà quitté le village, il voit seulement, de loin, trois cavaliers descendre la rue. Dans ce cas, passez directement à « Les adieux sous les palmiers ».
+          Jouez cette scène quand l’horloge est entièrement coloriée. Si le groupe a déjà quitté le village, il voit seulement, de loin, trois cavaliers descendre la rue. Dans ce cas, passez directement à « Les adieux sous les palmiers ». Si les personnages se sont séparés, demandez-leur d’abord où ils se retrouvent.
         </p>
         <ALire>
           <p>
@@ -500,7 +500,7 @@ export default function Page() {
         <p>« Et vous vendez quoi ? Vos sacoches sont vides. »</p>
         <p>Il met un moment à répondre. « Du tissu. Nous avons presque tout vendu. »</p>
         <p>
-          Les faux marchands sont trois et le village compte soixante habitants. Ils n’attaqueront donc pas les premiers. Voici ce qu’ils font ensuite, si personne ne les arrête.
+          Keld les a laissés passer, parce que des marchands, il en voit tous les jours. Mais ils sont trois et le village compte soixante habitants. Ils n’attaqueront donc pas les premiers. Voici ce qu’ils font ensuite, si personne ne les arrête.
         </p>
         <p>
           Si le groupe a mis le faux avis de Riven sur le panneau, ils le lisent, ils remontent à cheval et ils partent vers le sud. Il suffit que les personnages restent cachés.
@@ -536,6 +536,11 @@ export default function Page() {
             }
           ]}
         />
+        <Autrement titre="Si les joueurs ont prévenu Keld avant leur arrivée">
+          <p>
+            C’est une très bonne idée. Faites tout de suite le jet de Discours pour convaincre Keld, ou passez-vous du jet si le groupe lui montre l’avis. S’il est d’accord, il laisse les trois hommes descendre jusqu’à la place, puis il sonne. Jouez directement « Keld sonne la cloche ».
+          </p>
+        </Autrement>
         <Autrement titre="Si Elyndor est mort au fort">
           <p>Un vieux soldat du Thalmor prend sa place, avec les mêmes chiffres. Il joue très mal les marchands.</p>
         </Autrement>
@@ -563,12 +568,17 @@ export default function Page() {
         <p>
           Leurs chevaux sont attachés devant l’auberge. Si un joueur pense à les détacher avant le combat, félicitez-le : ses ennemis devront s’enfuir à pied et seront plus faciles à rattraper. Celui qui s’échappe ira décrire les personnages au Thalmor.
         </p>
+        <Autrement titre="Si le groupe attrape un des trois hommes">
+          <p>
+            Il parle si on lui promet la vie sauve. Larethil l’a envoyé chercher les feuilles, ou la copie de la carte, et tous ceux qui les ont lues. L’ordre vient de plus haut, d’un mage nommé Vaelion Sul, et cet homme-là lui fait peur. Il sait qu’on achète de vieilles machines, mais on ne lui a jamais dit pourquoi. Ensuite, Keld le fait ramener à la frontière, parce que personne ici ne veut garder un elfe en prison. Il décrira donc les personnages à ses chefs.
+          </p>
+        </Autrement>
         <Autrement titre="Si le groupe perd le combat">
           <p>
             Keld voit des elfes frapper des gens à terre au milieu de son village. Il sonne la cloche sans rien demander à personne, et les trois hommes s’enfuient.
           </p>
           <p>
-            Si le groupe avait le dossier, ils l’emportent. Par contre, ils ne trouvent pas la copie de la carte. La personne qui la garde l’avait bien cachée, pliée en quatre dans la doublure d’un vêtement. L’aventure peut donc continuer.
+            Si un personnage avait le dossier sur lui, ils l’emportent. Par contre, ils ne trouvent pas la copie de la carte. La personne qui la garde l’avait bien cachée, pliée en quatre dans la doublure d’un vêtement. L’aventure peut donc continuer.
           </p>
           <p>
             Sœur Anara remet tout le monde debout. Les personnages qui sont tombés à 0 Santé ont quand même une Blessure, comme d’habitude.
@@ -686,7 +696,7 @@ export default function Page() {
             { fait: 'Le groupe a les trois feuilles du dossier.', change: 'Il peut prouver ce qu’il raconte, et le Thalmor veut les lui reprendre.', quand: 'Acte II' },
             { fait: 'Le groupe a seulement la copie de la carte.', change: 'Il peut trouver la ruine, mais il ne peut rien prouver. Le Thalmor cherche tous ceux qui ont lu les feuilles.', quand: 'Acte II' },
             { fait: 'Le groupe a gardé l’avis de recherche.', change: 'Le cachet aux trois plumes l’aidera à convaincre Celinne ou Salim.', quand: 'Scénario 4' },
-            { fait: 'Le portrait était ressemblant, ou un faux marchand a vu le groupe et s’est échappé.', change: 'Le Thalmor connaît leurs visages. Ils commencent avec 1 point d’Attention. Si les deux sont vrais, ça ne fait quand même qu’un seul point.', quand: 'Scénario 4' },
+            { fait: 'Le portrait était ressemblant, ou un faux marchand a vu le groupe et a pu le raconter.', change: 'Le Thalmor connaît leurs visages. Ils commencent avec 1 point d’Attention. Si les deux sont vrais, ça ne fait quand même qu’un seul point.', quand: 'Scénario 4' },
             { fait: 'L’avis était vague et aucun faux marchand ne les a vus.', change: 'Ils commencent avec 0 point d’Attention.', quand: 'Scénario 4' },
             { fait: 'Riven a écrit le faux avis.', change: 'Le groupe lui doit un service. Riven voudra connaître le nom de l’homme qui payait pour les caisses, parce que son ami Tobin en est mort.', quand: 'Fin du scénario 5' },
             { fait: 'Le groupe a promis un service à S’rifa.', change: 'Il existe un ordre d’arrestation à son nom. Elle demandera au groupe de le faire disparaître.', quand: 'Scénario 8' },
