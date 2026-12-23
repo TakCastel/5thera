@@ -31,10 +31,10 @@ export default function Page() {
 
       <BookSection title="L’essentiel">
         <p>
-          Les Khajiits, le peuple des hommes-chats, racontent que les lunes veillent sur eux depuis le premier jour du monde. Il y a des siècles, quelques-uns sont montés vivre sur la plus grande, Masser, avec des explorateurs de l’Empire. Aucun n’est redescendu. Vos personnages viennent de s’y poser à leur tour, dans une plaine de cendre rouge où il n’y a ni vent ni air.
+          Les Khajiits, le peuple des hommes-chats, racontent que les lunes veillent sur eux depuis le premier jour du monde. Il y a des siècles, quelques-uns sont montés vivre sur la plus grande, Masser, avec des explorateurs de l’Empire. On n’a jamais su ce qu’ils étaient devenus. Vos personnages viennent de s’y poser à leur tour, dans une plaine de cendre rouge où il n’y a ni vent ni air.
         </p>
         <p>
-          Ils y cherchent une très vieille machine, le Pylône d’Aetherius. Elle seule peut arrêter le Numidium, le géant de métal qui marche en ce moment sur la capitale de l’Empire. Ils ont un jour et une nuit pour la trouver et la réveiller. Leur ennemi, l’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, a décollé quelques heures après eux. Il veut la même machine, et il a besoin de la clé qu’ils transportent.
+          Ils y cherchent une très vieille machine, le Pylône d’Aetherius. Elle seule peut arrêter le Numidium, le géant de métal qui marche en ce moment sur la capitale de l’Empire. Ils ont un jour et une nuit pour la trouver et la réveiller. Leur ennemi, l’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, a décollé quelques heures après eux. Il veut la même machine, il a besoin de leur clé, et il suit leur navire.
         </p>
         <p>
           Une fois Vaelion battu, les joueurs auront encore à prendre la décision la plus difficile de la campagne. Il existe deux façons d’arrêter le géant pour toujours, et elles coûtent très cher toutes les deux. Ils choisissent, ils rentrent s’ils le peuvent, et chacun raconte ce que son personnage est devenu un an plus tard.
@@ -57,14 +57,14 @@ export default function Page() {
           La machine leur donnait de l’air. Ils s’asseyaient dans le siège chacun leur tour, et un cristal pareil au fragment la gardait éveillée pendant qu’ils changeaient de place. Puis la nourriture a manqué. La moitié d’entre eux est partie chercher du grain, avec le seul navire, et le navire avait besoin du cristal pour voler. Sans lui, on ne pouvait plus se relayer. Il fallait que quelqu’un s’asseye et attende leur retour, dans deux mois. La pilote, une Khajiite nommée Jazhira, a dit qu’elle voulait bien.
         </p>
         <p>
-          Le navire n’est jamais revenu. Jazhira a tenu toute sa vie, pour que ceux qui restaient puissent respirer. Son squelette est encore dans le siège, un châle bleu sur les épaules. Son fantôme, lui, habite le dortoir, où il recoud des hamacs d’enfants en guettant le navire. Il ne sait pas vraiment qu’elle est morte.
+          Le navire n’est jamais revenu. Jazhira a tenu toute sa vie, pour que ceux qui restaient puissent respirer. Son squelette est encore dans le siège, un châle bleu sur les épaules. Devenue fantôme, elle habite le dortoir, où elle recoud des hamacs d’enfants en guettant le navire, et elle ne sait pas vraiment qu’elle est morte. Elle ignore aussi que Nisha et Zaïra, deux petites filles parties avec ce navire, sont arrivées vivantes sur Nirn, où Nisha a encore des descendants. Les joueurs peuvent le découvrir dans les scènes de la fin.
         </p>
         <BookHeading>Ce que Vaelion est venu chercher</BookHeading>
         <p>
           Vaelion enseignait la magie. Pendant la guerre contre l’Empire, l’armée des Hauts-Elfes lui a demandé ses meilleurs élèves. Il en a choisi soixante, et quatre sont rentrés. Ce sont eux qui le gardent aujourd’hui, et ils l’ont suivi jusqu’ici.
         </p>
         <p>
-          Avec le Pylône, il veut faire vivre au monde une autre histoire, sans Empire et sans guerre, où les cinquante-six autres seraient devenus vieux. Des milliers de gens nés grâce à l’Empire n’auraient alors jamais existé. Il le sait, et il préfère ne pas en parler.
+          Avec le Pylône, il veut faire vivre au monde une autre histoire, sans Empire et sans guerre, où les cinquante-six autres seraient devenus vieux. Des millions de gens nés grâce à l’Empire n’auraient alors jamais existé. Il le sait, et il préfère ne pas en parler.
         </p>
         <p>
           Quand il arrive, il commence par discuter. Jouez-le sincère, triste et sûr de lui. Si vos joueurs hésitent un instant avant de lui répondre, vous l’avez bien joué.
@@ -73,7 +73,7 @@ export default function Page() {
 
       <BookSection title="Comment commence l’acte">
         <p>
-          Le navire vient de se poser, ou de s’écraser, et tout le monde est encore à l’intérieur. Il a fallu des mois pour arriver ici. Avant d’ouvrir la porte, laissez aux joueurs le temps de s’en rendre compte.
+          Le navire vient de se poser, ou de s’écraser, et tout le monde est encore à l’intérieur. Lisez ce texte avant qu’on abaisse la passerelle.
         </p>
         <ALire>
           <p>
@@ -108,7 +108,7 @@ export default function Page() {
         </p>
         <TitreScenario id="act-iv/resolution-activation-or-failure" />
         <p>
-          Le géant restera immobile jusqu’au lever du jour. On enterre les morts, on répare le navire, on parle avec ceux qui sont encore là, amis ou ennemis. Deux alliés venus avec le groupe, le <Pnj slug="mananaut-savant-irius-quill">savant Irius Quill</Pnj> et la <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj>, expliquent le prix de chaque solution. Si l’un des deux est mort, l’autre s’en charge.
+          Le géant restera immobile jusqu’au lever du jour. On enterre les morts, on répare le navire, on parle avec les survivants des deux camps. Deux alliés venus avec le groupe, le <Pnj slug="mananaut-savant-irius-quill">savant Irius Quill</Pnj> et la <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj>, expliquent le prix de chaque solution. Si l’un des deux est mort, l’autre s’en charge.
         </p>
         <p>
           Quand le groupe a choisi et que le voyage de retour est joué, passez un an, puis offrez une courte scène à chaque personnage. Prévoyez une longue soirée.
@@ -131,7 +131,7 @@ export default function Page() {
         </p>
         <BookHeading>Laisser quelqu’un dans le siège</BookHeading>
         <p>
-          On peut aussi régler la machine pour qu’elle démonte le géant pièce par pièce. Sur Nirn, le monde des personnages, on ne sentira presque rien. Un personnage, ou un allié qui accepte, prend la place de Jazhira et y reste jusqu’à sa mort. On l’appelle le gardien.
+          On peut aussi régler la machine pour qu’elle démonte le géant pièce par pièce. Sur Nirn, le monde des personnages, on ne sentira presque rien. Un volontaire, personnage ou allié, prend la place de Jazhira et y reste jusqu’à sa mort. On l’appelle le gardien.
         </p>
         <p>
           S’il se lève, ou s’il meurt sans que quelqu’un prenne la suite, le géant se reconstruit. On peut venir le relayer, car le cristal garde la machine éveillée pendant l’échange. Quelques instants l’usent à peine, mais la nuit de la bataille l’aura vidé, et il lui faudra un an pour se remplir. Et comme le géant obéit à la personne assise, le groupe doit choisir quelqu’un en qui il a confiance.
@@ -147,16 +147,27 @@ export default function Page() {
 
       <BookSection title="Ce qu’il faut ressortir de vos notes">
         <p>
-          Cet acte se nourrit de tout ce que les joueurs ont fait depuis la première nuit. Relisez vos notes avant le scénario 13 et cherchez ces quatre réponses.
+          Relisez vos notes avant le scénario 13 et répondez à ces cinq questions.
         </p>
         <BookHeading>Le navire peut-il repartir ?</BookHeading>
         <p>
-          Regardez la Coque, le chiffre qui montre l’état du navire depuis l’acte III. Il en faut au moins 2 pour rentrer. À 0 ou 1, il faudra le réparer, ou trouver un autre moyen de quitter la lune.
+          Regardez la Coque, l’état du navire depuis l’acte III. Il en faut au moins 2 pour rentrer. À 0 ou 1, il faudra le réparer, ou trouver un autre moyen de quitter la lune.
         </p>
         <BookHeading>Qui est venu avec eux ?</BookHeading>
         <p>
           Chaque allié qui descend dans la salle du Pylône aide le groupe une fois pendant la bataille. Au scénario 15, les joueurs pourront aussi demander à l’un d’eux de s’asseoir dans le siège. Aucun ne le proposera de lui-même.
         </p>
+        <BookHeading>Qu’est-ce qui aidera Vaelion, ou le gênera ?</BookHeading>
+        <p>
+          Cochez les faits de votre partie. Ils servent tous au scénario 14.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li>Larethil, l’elfe qui avait attaqué la prison, est repartie libre du marais, au scénario 11. Elle combat aux côtés de Vaelion.</li>
+          <li>Ses soldats ont emporté du verre de garde, les plaques enchantées du marais. Le navire de Vaelion tire deux fois sur la salle au lieu d’une.</li>
+          <li>Un officier des démons a gravé sa marque sur la porte du cœur du navire, au scénario 12, et elle brille encore. Elle guide Vaelion, et le groupe perd un tour d’avance.</li>
+          <li>Lucan, le saboteur, a été fait prisonnier au scénario 11. Le groupe a donc emporté des câbles, et il gagne un tour d’avance s’il barre le puits avec, au scénario 13.</li>
+          <li>Le Thalmor a la route de la lune, parce que la tablette a été perdue ou recopiée au scénario 7, ou recopiée par une espionne au scénario 8. Vaelion agit le premier.</li>
+        </ul>
         <BookHeading>Quelle est l’ancre de chaque personnage ?</BookHeading>
         <p>
           C’est le lieu ou la personne que chacun a cherché des yeux en quittant son monde, au scénario 12. Quand un personnage perd son calme et rate un jet de Sang-froid, un compagnon peut dire son ancre à voix haute, et le malus disparaît. Pendant la dernière nuit, la machine demandera peut-être à quelqu’un d’oublier la sienne.
@@ -193,7 +204,7 @@ export default function Page() {
         </RuleBox>
         <RuleBox title="Si vous voulez rejouer après" label="Conseil">
           <p>
-            La fin laisse de quoi commencer une autre campagne. S’il y a un gardien sur la lune, il faudra un jour aller le remplacer. Si la machine est détruite, des enfants grandiront presque sans magie, sous une lune fendue. À la fin de la dernière séance, demandez aux joueurs laquelle de ces histoires leur ferait envie.
+            La fin ouvre sur une autre campagne. S’il y a un gardien sur la lune, il faudra un jour aller le remplacer. Si la machine est détruite, des enfants grandiront presque sans magie, sous une lune fendue. À la fin de la dernière séance, demandez aux joueurs laquelle de ces histoires leur ferait envie.
           </p>
         </RuleBox>
       </BookSection>

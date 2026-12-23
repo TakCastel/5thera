@@ -34,7 +34,7 @@ export default function Page() {
           Sous une montagne de l’ouest, une ruine attend depuis des milliers d’années qu’on vienne finir le travail de ses habitants. Elle s’appelle l’Airain creux. Les personnages en possèdent la carte, volée aux Hauts-Elfes pendant leur évasion, à l’acte I, et ils ne savent pas la lire.
         </p>
         <p>
-          Ils se rendent donc en ville pour trouver quelqu’un qui sache. Ils y apprennent que le Thalmor, le parti qui gouverne les Hauts-Elfes, prépare une expédition vers la même ruine. S’ils partent les premiers, ils découvriront au fond de la montagne les plans d’un navire capable de voler jusqu’à la lune. À la sortie, des mercenaires les attendront pour les leur prendre.
+          Ils se rendent donc en ville pour trouver un savant. Ils y apprennent que le Thalmor, le parti qui gouverne les Hauts-Elfes, prépare une expédition vers la même ruine. S’ils partent les premiers, ils découvriront au fond de la montagne les plans d’un navire capable de voler jusqu’à la lune. À la sortie, des mercenaires les attendront pour les leur prendre.
         </p>
         <p>
           Cet acte est une course, même quand les personnages sont assis à l’auberge. Chaque jour passé à se renseigner ou à aider quelqu’un les rend plus forts, et donne aussi un jour de plus au Thalmor. Les joueurs doivent le savoir et décider eux-mêmes quand il est temps de partir.
@@ -43,10 +43,13 @@ export default function Page() {
 
       <BookSection title="Ce que les joueurs ne savent pas">
         <p>
-          Les Dwemers étaient les plus grands ingénieurs du monde. Ils avaient découvert que, sur Masser, la grande lune rouge, dormait une machine encore plus ancienne que leur peuple. Ils construisaient dans l’Airain creux un navire pour aller la voir, et ils avaient déjà taillé la clé qui la réveille, un cristal bleu gros comme un pouce. Puis ils ont tous disparu au même instant, au milieu d’une journée de travail. La clé est restée dans la ruine, avec une tablette de métal où ils avaient gravé la route de la lune.
+          Les Dwemers étaient les plus grands ingénieurs du monde. Ils avaient découvert que, sur Masser, la grande lune rouge, dormait une machine encore plus ancienne que leur peuple, le Pylône d’Aetherius. Ils construisaient dans l’Airain creux un navire pour aller la voir, et ils avaient déjà taillé sa clé, un cristal bleu gros comme un pouce. Puis ils ont tous disparu au même instant, au milieu d’une journée de travail. La clé est restée dans la ruine, avec une tablette de métal où ils avaient gravé la route de la lune.
         </p>
         <p>
           L’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, l’ennemi de toute la campagne, veut se servir de cette machine. Il a son propre navire volant. Il lui manque la route et la clé, et c’est pour les trouver que le Thalmor envoie des hommes sous la montagne.
+        </p>
+        <p>
+          Ne confondez pas le Pylône avec l’autre machine dont on parlera pendant cet acte. Celle-là se construit près d’Alinor, la capitale des Hauts-Elfes. C’est le Numidium, un géant de métal, et Vaelion a besoin des deux pour réécrire l’histoire du monde.
         </p>
         <p>
           À la fin de l’acte, les joueurs auront compris que le Thalmor vise la lune. Ce qu’il compte y faire, ils ne l’apprendront qu’à partir du scénario 10.
@@ -79,11 +82,11 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Laissez les joueurs répondre. L’homme est un vrai colporteur, il hoche la tête et leur souhaite bonne route. Sa curiosité n’a pas de conséquence. Mais les joueurs vont entendre la même question en ville, posée par des gens que le Thalmor paie.
+          Laissez les joueurs répondre. L’homme est un vrai colporteur, il hoche la tête et leur souhaite bonne route. Sa curiosité n’a pas de conséquence. Mais les joueurs vont entendre la même question en ville, posée par des informateurs du Thalmor.
         </p>
         <BookHeading>Vous ne jouez qu’une des deux villes</BookHeading>
         <p>
-          À la fin de l’acte I, les joueurs ont choisi où faire lire leur carte. Les scénarios fonctionnent pour les deux villes, et ils appellent « le contact » la personne que le groupe vient y trouver. Dans les deux cas, la ruine est à deux jours de marche.
+          À la fin de l’acte I, les joueurs ont choisi où faire lire leur carte. Les scénarios fonctionnent pour les deux villes, et leur savant s’y appelle « le contact ». Dans les deux cas, la ruine est à deux jours de marche.
         </p>
         <p>
           <strong>Haltevoie</strong> est une ville de Hauteroche, une province de l’Empire. Le traité de paix y autorise le Thalmor à mener ses enquêtes, et la garde est obligée de l’aider. Le contact est <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>, une archiviste qui voit disparaître un à un ses livres sur les Dwemers.
@@ -103,7 +106,7 @@ export default function Page() {
         </p>
         <TitreScenario id="act-ii/quiet-work-and-sharp-teeth" />
         <p>
-          Personne en ville ne sait plus où se dresse la borne sept. Le contact montre alors trois lettres de gens de la montagne qui demandent de l’aide. Un hameau est pillé toutes les nuits. Une auberge perd ses clients, que l’on vole derrière des portes fermées. Sous un col, des bergers en colère bloquent une caravane, et ils réclament leurs trois disparus.
+          Personne en ville ne sait plus où se dresse la borne sept. Le contact montre alors trois lettres de gens de la montagne qui demandent de l’aide. Un hameau est pillé toutes les nuits. Dans une auberge, on vole les clients dans leurs chambres fermées à clé. Sous un col, des bergers en colère bloquent une caravane, et ils réclament leurs trois disparus.
         </p>
         <p>
           Chacune de ces affaires conduit à la borne, une seule suffit donc pour continuer. Si le groupe en règle une deuxième, il y gagne de l’argent, un objet ou des amis, et il y perd un jour ou deux.
@@ -154,7 +157,7 @@ export default function Page() {
         </p>
         <BookHeading>Qui ont-ils aidé en chemin ?</BookHeading>
         <p>
-          Si le groupe a débarrassé le hameau de ses pillards ou ramené un berger vivant de la ruine, la nouvelle arrive à la capitale avant lui, et des gens importants l’écouteront mieux.
+          Si le groupe a débarrassé le hameau de ses pillards ou ramené un berger vivant de la ruine, la nouvelle arrive à la capitale avant lui, et des gens importants l’écouteront mieux. S’il a caché Kesta, la voleuse de l’auberge, ou si elle ment pour lui au Thalmor, l’espionne Silene lui fera plus facilement confiance au scénario 8.
         </p>
         <p>
           Notez aussi si le contact a été arrêté au scénario 4 parce que le groupe l’a dénoncé. Nahla, la libraire de la ville, le remplace jusqu’à la fin de l’acte. Vérifiez enfin si le groupe doit un service à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, le faussaire de Puits-Maigre. Riven vient le réclamer à la fin du scénario 5. Il veut le nom de l’homme qui a fait tuer son ami Tobin.
@@ -167,7 +170,7 @@ export default function Page() {
             Vous allez suivre deux chiffres. Écrivez-les sur une feuille que les joueurs peuvent voir.
           </p>
           <p>
-            <strong>L’Attention</strong> sert aux scénarios 4 et 5. Elle va de 0 à 6 et montre ce que le Thalmor sait du groupe. Elle commence à 0, ou à 1 si l’ennemi connaît déjà leurs visages. Elle monte quand les personnages se font remarquer. À 6, le Thalmor s’en prend à eux directement.
+            <strong>L’Attention</strong> sert surtout aux scénarios 4 et 5. Elle va de 0 à 6 et mesure ce que le Thalmor sait du groupe. Elle commence à 0, ou à 1 si l’ennemi connaît déjà leurs visages. Elle monte quand les personnages se font remarquer. À 6, le Thalmor s’en prend à eux directement. Notez sa valeur finale, car à 3 ou plus, Cassian les reconnaîtra du premier coup d’œil au scénario 7.
           </p>
           <p>
             <strong>L’Avance</strong> sert aux scénarios 5 à 7. Elle compte les jours que le groupe a d’avance sur l’expédition du Thalmor. Plus il en garde, moins il y aura de mercenaires à la sortie de la ruine.
@@ -175,7 +178,7 @@ export default function Page() {
         </RuleBox>
         <RuleBox title="Laissez-les vivre en ville" label="Conseil">
           <p>
-            Dans cet acte, le chiffre à atteindre aux dés, le DD, va de 10 à 16, et une compétence peut monter jusqu’à 6.
+            Dans cet acte, le chiffre à atteindre aux dés, le DD, va de 10 à 15, et une compétence peut monter jusqu’à 6.
           </p>
           <p>
             Après la fuite de l’acte I, donnez aux joueurs le temps de se promener et de parler aux gens. Le danger se montrera par ses traces : une étagère d’archives vidée pendant la nuit, ou un artisan qui n’ose plus ouvrir sa porte.
@@ -192,7 +195,7 @@ export default function Page() {
             <li>Le Thalmor construit en même temps une machine énorme près d’Alinor.</li>
           </ul>
           <p>
-            Vous savez, vous, que cette dernière machine est le Numidium, un géant de métal. Ne le dites pas encore, ils le verront au scénario 10.
+            Ne leur donnez pas encore le nom de cette dernière machine, le Numidium. Ils la verront marcher au scénario 10.
           </p>
         </RuleBox>
       </BookSection>

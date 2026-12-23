@@ -49,7 +49,7 @@ export default function Page() {
           C’est au milieu de cette paix fragile qu’<Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, le comptable d’un marchand, remarque des achats étranges. Le Thalmor se fait livrer en secret des chariots entiers de vieilles machines dwemers. Les Dwemers étaient un peuple d’ingénieurs, disparu d’un seul coup il y a des milliers d’années, et leurs machines valent une fortune. Ammar vole trois feuilles qui prouvent ces achats et les apporte à l’Empire. On l’écoute, puis on l’enferme avec ses preuves à Fort Brisegrès, là où personne n’ira les chercher.
         </p>
         <p>
-          Le Thalmor finit pourtant par le retrouver. Attaquer un fort de l’Empire en temps de paix, c’est risquer une guerre pour laquelle il n’est pas prêt. Ses soldats doivent donc reprendre Ammar et ses feuilles, puis tuer tous ceux qui pourraient raconter leur passage. Les personnages en font partie, même s’ils n’ont jamais entendu parler du prisonnier.
+          Le Thalmor finit pourtant par le retrouver. Attaquer un fort de l’Empire en temps de paix, c’est risquer une guerre pour laquelle il n’est pas prêt. Ses soldats doivent donc reprendre Ammar et ses feuilles, puis tuer tous les témoins. Les personnages en font partie, même s’ils n’ont jamais entendu parler du prisonnier.
         </p>
         <p>
           Gardez la suite pour vous jusqu’à l’acte III. Avec ces machines, le Thalmor reconstruit le Numidium, un géant de métal capable d’écraser une ville en marchant dessus.
@@ -72,7 +72,7 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Chaque joueur répond pour son personnage. Il peut mentir, le soldat écrit ce qu’on lui dit. Demandez-lui aussi quel objet le soldat lui a pris, parce que son personnage pourra le récupérer au scénario 1.
+          Chaque joueur répond pour son personnage. Il peut mentir, le soldat écrit ce qu’on lui dit. Demandez-lui aussi quel objet le soldat lui a pris, parce que son personnage pourra le récupérer au scénario 1. Cette scène remplace les premières questions du scénario 1.
         </p>
         <p>
           Quand tout le monde est passé, racontez en quelques mots les semaines suivantes. On connaît vite l’heure de la soupe et la toux de son voisin. Certaines nuits, on entend quelqu’un marcher dans la pièce du dessus, et les gardes jurent qu’elle est vide. C’est Ammar, que l’Empire cache même à ses propres soldats. Ne confondez pas ses pas avec ceux que S’rifa entendra dans un passage secret, la nuit de l’attaque, et qui sont ceux d’un espion. Enchaînez ensuite avec la nuit de l’attaque.
@@ -82,14 +82,14 @@ export default function Page() {
       <BookSection title="Les trois scénarios">
         <TitreScenario id="act-i/prison-escape" />
         <p>
-          Le premier choc arrache la grille de la cellule d’en face. Celle qui en sort est une contrebandière, <Pnj slug="srifa">S’rifa</Pnj>, une Khajiite, du peuple des hommes-chats. Elle propose aux personnages de leur ouvrir s’ils l’emmènent avec eux. Les voilà libres dans un fort en feu, où il reste beaucoup à sauver. Leurs affaires sont à l’étage, un jeune soldat est coincé sous une poutre, et les feuilles d’Ammar sont toujours là, à portée de main d’un espion du Thalmor.
+          Le deuxième choc arrache la grille de la cellule d’en face. Une contrebandière en sort, <Pnj slug="srifa">S’rifa</Pnj>, une Khajiite, du peuple des hommes-chats. Elle propose aux personnages de leur ouvrir s’ils l’emmènent avec eux. Les voilà libres dans un fort en feu, où il reste beaucoup à sauver. Leurs affaires sont à l’étage, un jeune soldat est coincé sous une poutre, et les feuilles d’Ammar sont toujours là, à portée de main d’un espion du Thalmor.
         </p>
         <p>
           Pour sortir, ils doivent traverser la cour. La <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, qui commande les soldats, y tient Ammar à genoux devant elle. Elle est trop forte pour eux, mais elle est pressée, et un groupe rusé peut lui arracher son prisonnier.
         </p>
         <TitreScenario id="act-i/the-pursuit" />
         <p>
-          Il reste quatre heures de nuit et une montagne à descendre. En bas commence Lenclume, le pays des Rougegardes, qui détestent les Hauts-Elfes. Les soldats de Larethil devront faire demi-tour dès que le soleil se lèvera. Les personnages choisissent leur chemin, effacent leurs traces, et trouvent dans les ronces Fenn, un soldat de dix-sept ans qui ne peut plus marcher.
+          Il reste quatre heures de nuit et une montagne à descendre. En bas commence Lenclume, le pays des Rougegardes, qui détestent les Hauts-Elfes. Les soldats de Larethil devront faire demi-tour dès que le soleil se lèvera. Les personnages choisissent leur chemin, effacent leurs traces, et trouvent dans les ronces Fenn, un soldat de dix-sept ans à la cheville démise.
         </p>
         <p>
           Des soldats de l’Empire peuvent aussi se lancer derrière eux. Le <Pnj slug="captain-rorik-varo">capitaine Rorik Varo</Pnj>, qui commandait le fort, a perdu ses hommes cette nuit, et il a trouvé les cellules ouvertes. Si le groupe ne l’a pas convaincu de son innocence, il le croit complice des elfes.
@@ -116,14 +116,14 @@ export default function Page() {
         </p>
         <BookHeading>Ammar est-il libre ?</BookHeading>
         <p>
-          S’ils l’ont sauvé, il les accompagne jusqu’au village, leur raconte tout, puis part se cacher chez des amis qui voyagent en caravane. Si Larethil l’a emmené, S’rifa ou Riven donnent les mêmes explications.
+          S’ils l’ont sauvé, il les accompagne jusqu’au village, leur raconte tout, puis un marchand le cache sous ses tapis et l’emmène chez des cousins, dans une halte de caravanes. Si Larethil l’a emmené, S’rifa ou Riven donnent les mêmes explications.
         </p>
         <p>
-          Dans tous les cas, le groupe garde la moitié d’un petit bâton en os qu’Ammar avait fendu en deux. Celinne ou Salim possède l’autre moitié, et reconnaîtra ainsi ceux qui viennent de sa part.
+          Dans tous les cas, le groupe garde la moitié d’un petit bâton en os qu’Ammar avait fendu en deux. Celinne ou Salim possède l’autre moitié, et reconnaîtra ainsi ses envoyés.
         </p>
         <BookHeading>L’ennemi connaît-il leurs visages ?</BookHeading>
         <p>
-          Le Thalmor fait afficher des avis de recherche. Pour que les portraits soient ressemblants, il lui faut quelqu’un qui a bien vu les personnages. Il l’a trouvé si l’une de ces choses est arrivée :
+          Le Thalmor fait afficher des avis de recherche. Pour des portraits ressemblants, il lui faut un témoin. Il l’a trouvé si l’une de ces choses est arrivée :
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
           <li><Pnj slug="warden-brolin">Brolin</Pnj>, le gardien des cachots, s’est fait voler ses clés et abandonner sur place.</li>
@@ -133,14 +133,14 @@ export default function Page() {
           <li>Un des faux marchands l’a vu au village et s’est échappé.</li>
         </ul>
         <p>
-          Dans ce cas, le groupe commence l’acte II avec 1 point d’Attention. L’Attention est un compteur qui montre à quel point le Thalmor est sur sa trace.
+          Dans ce cas, le groupe commence l’acte II avec 1 point d’Attention. Plus ce compteur monte, plus le Thalmor est proche.
         </p>
         <BookHeading>À qui doivent-ils quelque chose ?</BookHeading>
         <p>
           Riven et S’rifa rendent parfois service en échange d’une promesse. Riven viendra la rappeler à la fin du scénario 5, et S’rifa au scénario 8.
         </p>
         <p>
-          Notez aussi si le groupe a pris une lettre dans le bureau du capitaine Varo. Un homme important de la capitale, le conseiller Daro, y ordonne de cacher Ammar et de se taire. Les personnages rencontreront Daro au scénario 8, et il fera beaucoup pour que cette lettre disparaisse.
+          Notez aussi si le groupe a pris une lettre dans le bureau du capitaine Varo. Un homme important de la capitale, le conseiller Daro, y ordonne de cacher Ammar et de se taire. Les personnages rencontreront Daro au scénario 8, et il fera beaucoup pour que cette lettre disparaisse. Elle servira aussi à convaincre la légate Serena, une générale à qui il avait tout caché.
         </p>
       </BookSection>
 

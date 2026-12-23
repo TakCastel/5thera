@@ -36,7 +36,7 @@ export default function Page() {
 
       <BookSection title="Ce qu’il faut préparer avant la séance">
         <p>
-          Le groupe arrive au Pylône avant Vaelion et peut travailler sans ennemi pendant quelques tours. Comme en combat, chaque joueur a une action par tour. Calculez cette avance avec vos notes des scénarios 12 et 13. Recopiez aussi sur des petits papiers les bonus gagnés par vos joueurs, dont la liste est plus bas, et distribuez-les au début de la séance.
+          Le groupe arrive au Pylône avant Vaelion et peut travailler sans ennemi pendant quelques tours. Comme en combat, chaque joueur a une action par tour. Calculez cette avance avec vos notes des scénarios 11 à 13. Recopiez aussi sur des petits papiers les bonus gagnés par vos joueurs, dont la liste est plus bas, et distribuez-les au début de la séance.
         </p>
         <RuleBox title="Combien de tours avant l’arrivée de Vaelion" label="Règle">
           <p>
@@ -45,7 +45,7 @@ export default function Page() {
           <ul className="mb-4 list-disc space-y-2 pl-6">
             <li><strong>+1</strong> s’il est descendu dès l’ouverture du puits, sans dormir, ni traîner dans l’observatoire, ni repasser par le navire ;</li>
             <li><strong>+1</strong> s’il a aligné les anneaux de la porte du puits. Il a pu la refermer, et Vaelion doit la forcer ;</li>
-            <li><strong>+1</strong> s’il a bâti une barricade en haut du puits ;</li>
+            <li><strong>+1</strong> s’il a barré le puits avec les câbles emportés du scénario 11, ce qui demande d’avoir capturé le saboteur Lucan ;</li>
             <li><strong>-1</strong> si la marque du démon brille encore sur une porte du navire depuis le scénario 12. Sa lueur a guidé Vaelion.</li>
           </ul>
           <p>
@@ -57,7 +57,7 @@ export default function Page() {
       <BookSection title="La descente dans le puits">
         <ALire>
           <p>
-            Vous êtes au bord du puits, sous le vieil observatoire. Un courant d’air froid en remonte et soulève vos cheveux. C’est un trou rond, large comme une cour de ferme, et vous n’en voyez pas le fond. Il n’y a pas d’escalier. Trois paliers de pierre dépassent de la paroi, l’un sous l’autre, et entre eux, quatre lames de pierre plus longues qu’une charrette sortent des murs. Tout en bas, une lumière pâle s’allume et s’éteint.
+            Vous êtes au bord du puits, sous le vieil observatoire. Un courant d’air froid en remonte et vous souffle au visage. C’est un trou rond, large comme une cour de ferme, et vous n’en voyez pas le fond. Il n’y a pas d’escalier. Trois paliers de pierre dépassent de la paroi, l’un sous l’autre, et entre eux, quatre lames de pierre plus longues qu’une charrette sortent des murs. Tout en bas, une lumière pâle s’allume et s’éteint.
           </p>
         </ALire>
         <Plan id="act-iv/the-aetherius-pylon" cle="puits" />
@@ -252,7 +252,7 @@ export default function Page() {
           « Onze ans que j’étudie cet endroit. Je l’imaginais plus petit. » Les joueurs reconnaissent la voix d’Anvil. « J’ai fait chercher ce cristal partout, et c’est vous qui me l’apportez. Parlons un peu, voulez-vous ? Avant de faire une bêtise. »
         </p>
         <p>
-          Il est sincère, et épuisé d’avoir porté son navire par sa seule magie. Il a aussi intérêt à bavarder, parce que les anneaux et le fragment doivent être réglés avant l’esprit, et que le groupe travaille pour lui. Le dernier geste, par contre, il se le réserve, puisque la main posée sur la colonne choisit l’histoire du monde. Il attaquera pour l’empêcher.
+          Il est sincère, et épuisé d’avoir porté son navire par sa seule magie. Il a aussi intérêt à bavarder, parce que les anneaux et le fragment doivent être réglés avant l’esprit, et que le groupe travaille pour lui. Le dernier geste, par contre, il se le réserve, puisque la main posée sur la colonne choisit l’histoire du monde. Si un personnage essaie, il attaque.
         </p>
 
         <BookHeading>Les gardes qui l’accompagnent</BookHeading>
@@ -340,13 +340,13 @@ export default function Page() {
 
         <BookHeading>Larethil commence à douter</BookHeading>
         <p>
-          Cette scène demande la présence de Larethil. Vaelion a fait sa carrière, et elle l’a suivi jusqu’ici sans lui avouer sa peur. L’Empire existait déjà depuis longtemps à sa naissance, et elle ignore si un monde sans lui aurait une place pour elle.
+          Cette scène demande la présence de Larethil. Elle doit sa carrière à Vaelion, et elle l’a suivi jusqu’ici sans lui avouer sa peur. L’Empire existait déjà depuis longtemps à sa naissance, et elle ignore si un monde sans lui aurait une place pour elle.
         </p>
         <p>
           Elle n’en parlera pas la première. Si un joueur aborde le sujet, ses doigts s’arrêtent sur son gant et elle regarde son maître. « Est-ce que j’y serai ? »
         </p>
         <p>
-          « Bien sûr », dit Vaelion, et toute la salle pâlit.
+          « Bien sûr », dit Vaelion, et la lumière pâlit dans toute la salle.
         </p>
         <p>
           « Et mes sœurs ? » Elle en a deux à Alinor, qui vivent de sa paie. Il ne dit plus rien, et c’est aux joueurs de lui parler.
@@ -399,7 +399,7 @@ export default function Page() {
         </RuleBox>
         <RuleBox title="Deux vérifications avant le premier tour" label="Vos notes">
           <p>
-            <strong>Vaelion savait-il où se poser ?</strong> C’est le cas si le groupe a ouvert la porte enterrée avec le fragment au scénario 13, car la lumière s’est vue de loin. C’est aussi le cas si le Thalmor, son parti, a volé ou recopié à l’acte II la tablette de l’Airain creux, où la route est gravée. Ses gardes et lui agissent alors avant tous les joueurs au premier tour.
+            <strong>Vaelion savait-il où se poser ?</strong> C’est le cas si le groupe a ouvert la porte enterrée avec le fragment au scénario 13, car la lumière s’est vue de loin. C’est aussi le cas si le Thalmor, son parti, a volé ou recopié la tablette de l’Airain creux, où la route est gravée. Ses gardes et lui agissent alors avant tous les joueurs au premier tour.
           </p>
           <p>
             <strong>Les quatre premières cases sont-elles déjà pleines ?</strong> Le combat sera court. Ouvrez le portail dès le premier tour et faites tirer le navire au deuxième.

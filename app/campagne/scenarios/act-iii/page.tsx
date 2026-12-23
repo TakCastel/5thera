@@ -31,20 +31,20 @@ export default function Page() {
 
       <BookSection title="L’essentiel">
         <p>
-          Il fut un temps où l’Empire envoyait des explorateurs vers les lunes. On les appelait les Mananautes. Leurs voyages dévoraient tant de magie qu’on y a renoncé, et depuis des siècles, plus personne n’a quitté le monde. Vos joueurs vont le faire à la fin de cet acte, à bord d’un navire qu’ils auront construit dans une cave.
+          Autrefois, l’Empire envoyait des explorateurs vers les lunes, les Mananautes. Leurs voyages dévoraient tant de magie qu’on y a renoncé, et depuis des siècles, plus personne n’a quitté le monde. Vos joueurs vont le faire à la fin de cet acte, à bord d’un navire construit dans leur cave.
         </p>
         <p>
-          Quand il commence, ils arrivent à la Cité impériale, la capitale de l’Empire, avec les plans d’un navire volant trouvés dans une ruine. Ils savent que leurs ennemis, les Hauts-Elfes du Thalmor, veulent atteindre Masser, la grande lune rouge. Ils ignorent pourquoi, et ils veulent y être les premiers.
+          Au début de l’acte, ils arrivent à la Cité impériale, la capitale de l’Empire, avec les plans d’un navire volant trouvés dans une ruine. Ils savent que leurs ennemis, les Hauts-Elfes du Thalmor, veulent atteindre Masser, la grande lune rouge. Ils ignorent pourquoi, et ils veulent y être les premiers.
         </p>
         <p>
-          Ils vont découvrir la raison en la voyant marcher. Le Thalmor a reconstruit le Numidium, un géant de métal qu’aucune arme ne blesse, et il l’envoie contre l’Empire. La seule chose au monde qui puisse l’arrêter est une très vieille machine, et elle se trouve sur Masser. Il faut des alliés, des ouvriers, des pièces, et tout doit être prêt en trois semaines. Chaque aide se paie d’une promesse. Notez-les toutes, car ceux qui les ont reçues viendront en reparler.
+          Ils vont découvrir la raison en la voyant marcher. Le Thalmor a reconstruit le Numidium, un géant de métal qu’aucune arme ne blesse, et il l’envoie contre l’Empire. Seule une très vieille machine, sur Masser, peut l’arrêter. Il faut des alliés, des ouvriers, des pièces, et tout doit être prêt en trois semaines. Chaque aide se paie d’une promesse. Notez-les toutes, car vos alliés viendront en reparler.
         </p>
       </BookSection>
 
       <BookSection title="Ce que les joueurs ne savent pas">
         <BookHeading>Le géant qui mélange les histoires</BookHeading>
         <p>
-          Les Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années, avaient construit le Numidium. Tiber Septim, le fondateur de l’Empire, s’en est servi pour conquérir le continent. Il a été détruit il y a plus de deux cents ans, et l’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, l’ennemi de toute la campagne, a passé sa vie à en rassembler les morceaux près d’Alinor, la capitale des Hauts-Elfes.
+          Les Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années, avaient construit le Numidium. Tiber Septim, le fondateur de l’Empire, s’en est servi pour achever la conquête du continent. Il a été détruit il y a plus de deux cents ans, et l’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, l’ennemi de toute la campagne, en rassemble les morceaux depuis la fin de la Grande Guerre près d’Alinor, la capitale des Hauts-Elfes.
         </p>
         <p>
           Partout où marche ce géant, une même nuit peut se dérouler de deux façons à la fois. Au matin, des voisins se souviennent de choses contraires, et ils ont tous raison. Au bout de quelques heures, le monde garde une des deux versions et oublie l’autre, avec ceux qui ne vivaient que dans celle-là.
@@ -55,10 +55,10 @@ export default function Page() {
         </p>
         <BookHeading>Ce que Vaelion veut faire là-haut</BookHeading>
         <p>
-          Vaelion enseignait la magie, et il a perdu presque tous ses élèves dans la guerre contre l’Empire. Avec le Pylône, il compte remplacer l’histoire du monde par une autre, où l’Empire n’a jamais existé et où ses élèves sont en vie. Il a déjà un navire volant. Il lui manque la clé de la machine, le petit cristal bleu que les personnages ont trouvé dans la ruine.
+          Vaelion enseignait la magie, et il a perdu presque tous ses élèves dans la guerre contre l’Empire. Le géant relâche la corde qui tient le monde dans son histoire. Le Pylône permet de la nouer ailleurs, et Vaelion compte ainsi remplacer l’histoire du monde par une autre, où l’Empire n’a jamais existé et où ses élèves sont en vie. Il a déjà un navire volant. Il lui manque la clé de la machine, le petit cristal bleu que les personnages ont trouvé dans la ruine.
         </p>
         <p>
-          Il a donc intérêt à ce que le groupe atteigne la lune avec cette clé, et à ce qu’il ne puisse pas en revenir. C’est pour cela qu’un saboteur travaille sur le chantier, et qu’une armée approche pour que les ouvriers se pressent et fassent des erreurs.
+          Il a donc intérêt à ce que le groupe atteigne la lune avec cette clé, et à ce qu’il ne puisse pas en revenir. C’est pour cela qu’il a un saboteur sur le chantier. Ses généraux ignorent ce plan, et leur armée cherche le navire pour le détruire. L’espion Vaelor s’arrange pour les retarder.
         </p>
       </BookSection>
 
@@ -80,16 +80,16 @@ export default function Page() {
         <p>
           Laissez les joueurs lui répondre. L’histoire n’est pas encore sortie du palais, et personne n’y parle de la lune. Il y a six semaines, les personnages mangeaient la soupe d’une prison. Demain, une légate et un conseiller de l’Empire voudront leur parler avant tous les autres.
         </p>
-        <BookHeading>Les cinq personnes qui proposent leur aide</BookHeading>
+        <BookHeading>Les cinq puissants de la capitale</BookHeading>
         <p>
-          Elles entrent en scène au scénario 8 et restent jusqu’à la fin de la campagne. Prenez une feuille pour chacune.
+          Ils entrent en scène au scénario 8 et restent jusqu’à la fin de la campagne. Prenez une feuille pour chacun.
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
-          <li>La <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj> commande une partie de la Légion, l’armée de l’Empire. Elle est sûre que les Hauts-Elfes vont refaire la guerre, et elle veut des rapports réguliers.</li>
-          <li>Le <Pnj slug="councilor-vicentius-daro">conseiller Vicentius Daro</Pnj> aide à gouverner l’Empire. Il ferait n’importe quoi pour éviter une guerre, et il exige le secret. C’est lui qui avait fait enfermer Ammar, le comptable du scénario 1.</li>
-          <li>La <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj> étudie l’éthérium, la pierre magique dont est fait le petit cristal. Elle travaille pour le Synode, une grande école de mages.</li>
-          <li><Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj> espionne pour le Collège des Murmures, l’école rivale. Calara et elle ne se supportent pas.</li>
-          <li><Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>, un Elfe noir, représente une grande famille de Morrowind. Il voudrait lui rapporter une copie du journal des Dwemers.</li>
+          <li>La <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj> est une générale de la Légion, l’armée de l’Empire. Elle a cinquante ans, elle reçoit debout, en cuirasse, et elle attend la prochaine guerre contre les Hauts-Elfes. Elle prête un fort et exige des rapports réguliers.</li>
+          <li>Le <Pnj slug="councilor-vicentius-daro">conseiller Vicentius Daro</Pnj> est un vieil homme rond aux joues roses, qui sert des poires avant toute discussion. Il siège au Conseil des Anciens, il ferait n’importe quoi pour éviter une guerre, et il exige le secret. Il avait fait enfermer Ammar, le comptable du scénario 1.</li>
+          <li>La <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj> porte son bonnet de travers et des brûlures plein les avant-bras. Cette savante du Synode, une grande école de mages, étudie l’éthérium depuis quarante ans, et n’en possède qu’un grain. Le petit cristal du groupe la fait trembler d’envie.</li>
+          <li><Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj> espionne pour le Collège des Murmures, l’école rivale, et ses propres chefs jurent qu’elle n’existe pas. Elle reçoit déguisée en marchande de poisson. Calara et elle ne se supportent pas.</li>
+          <li><Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>, l’envoyé très digne d’une grande famille de Morrowind, le pays des Elfes noirs, voudrait lui rapporter une copie du journal des Dwemers. Serena arrêtera le groupe si cette copie passe la frontière.</li>
         </ul>
       </BookSection>
 
@@ -99,7 +99,7 @@ export default function Page() {
           Le groupe a deux jours pour rencontrer ces cinq personnes et choisir ses alliés. Il peut s’entendre avec plusieurs d’entre elles ou les refuser toutes. Mais s’il n’a aucun protecteur, le Conseil des Anciens, qui dirige l’Empire, lui prendra ses plans.
         </p>
         <p>
-          Il s’installe ensuite dans une forteresse discrète, au-dessus d’une cave assez grande pour contenir un navire. Dans la suite, on appelle cet endroit « le bastion ». On retrouve aussi, dans un hangar de l’Empire, une vieille coque dwemer qui dort là depuis deux siècles et qui ressemble beaucoup à celle des plans.
+          Il s’installe ensuite dans une forteresse discrète, au-dessus d’une cave grande comme un navire. Dans la suite, on appelle cet endroit « le bastion ». On retrouve aussi, dans un hangar de l’Empire, une vieille coque dwemer qui dort là depuis deux siècles et qui ressemble beaucoup à celle des plans.
         </p>
         <TitreScenario id="act-iii/storm-over-cyrodiil" />
         <p>
@@ -123,7 +123,7 @@ export default function Page() {
           Le navire s’appelle maintenant l’Espoir de Cyrodiil, et il lui manque trois pièces. Le groupe va les chercher dans un vieux dépôt de l’armée, dans une bibliothèque hantée et dans un marais lointain, où il retombe sur la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, l’elfe qui avait attaqué sa prison.
         </p>
         <p>
-          Chaque fois qu’il s’absente, quelqu’un abîme le navire en cachette. C’est <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, un employé que tout le monde trouve très gentil. Au retour de chaque voyage, les joueurs peuvent trouver un indice contre lui.
+          Chaque fois qu’il s’absente, quelqu’un abîme le navire en cachette. C’est <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, un employé aimé de tout le chantier. Au retour de chaque voyage, les joueurs peuvent trouver un indice contre lui.
         </p>
         <TitreScenario id="act-iii/course-to-the-stars" />
         <p>
@@ -142,7 +142,7 @@ export default function Page() {
           Une fois par mois vient la nouvelle lune, et on ne voit plus du tout Masser pendant trois jours. Rien n’arrêtera alors le géant. Il marchera trois jours et trois nuits de suite, et il mélangera tant d’histoires que le monde ne retrouvera plus la sienne. Ce n’est pas arrivé le mois précédent, parce que le Thalmor venait à peine de finir le géant quand a eu lieu la bataille d’Anvil. Cette nouvelle lune sera la première.
         </p>
         <p>
-          Le navire, de son côté, ne peut faire la traversée qu’un seul soir par mois, quand la petite lune, Secunda, passe juste devant la grande. Ce mois-ci, c’est deux jours avant la nouvelle lune. Le groupe part donc ce soir-là quoi qu’il arrive, et ses choix décident de l’état du navire.
+          Le navire, de son côté, ne peut monter vers Masser qu’un seul soir par mois, quand la petite lune, Secunda, passe juste devant la grande. Ce mois-ci, c’est deux jours avant la nouvelle lune. Le groupe part donc ce soir-là quoi qu’il arrive, et ses choix décident de l’état du navire. Pour le retour, il n’a pas besoin d’attendre. Nirn, bien plus grosse que les lunes, attire le navire, et il lui suffit de se laisser descendre.
         </p>
       </BookSection>
 
@@ -166,6 +166,10 @@ export default function Page() {
         <p>
           Pendant le décollage, au scénario 12, demandez à chaque joueur quel lieu ou quelle personne son personnage cherche des yeux en bas. On appelle cela son ancre. Écrivez-la, elle servira jusqu’à la dernière séance.
         </p>
+        <BookHeading>De quoi l’ennemi dispose-t-il ?</BookHeading>
+        <p>
+          Trois faits de cet acte pèseront sur la bataille finale : la liberté de Larethil et le verre enchanté emporté par ses soldats au scénario 11, puis la marque laissée sur le navire par un démon au scénario 12. La page de l’acte IV en donne la liste complète, avec leurs effets.
+        </p>
       </BookSection>
 
       <BookSection title="Avant la première séance">
@@ -187,7 +191,7 @@ export default function Page() {
         </RuleBox>
         <RuleBox title="L’armée qui cherche le bastion" label="Règle">
           <p>
-            À partir du scénario 10, une armée du Thalmor cherche l’endroit où l’on construit le navire. Dessinez un cercle coupé en huit cases et posez-le sur la table. C’est l’horloge. Quand le groupe perd du temps ou laisse une piste, cochez une case, et annoncez toujours aux joueurs combien une décision va leur en coûter.
+            À partir du scénario 10, une armée du Thalmor cherche le chantier. Dessinez un cercle coupé en huit cases et posez-le sur la table. C’est l’horloge. Quand le groupe perd du temps ou laisse une piste, cochez une case, et annoncez toujours aux joueurs combien une décision va leur en coûter.
           </p>
           <p>
             Au scénario 10, vous ne pouvez pas en cocher plus de deux. Au scénario 11, les trois voyages en prennent cinq à eux seuls. Certains choix changent le compte :
@@ -195,7 +199,7 @@ export default function Page() {
           <ul className="mb-4 list-disc space-y-2 pl-6">
             <li>si le groupe garde la lettre de Livia, une messagère du scénario 10 qui transportait un rapport sur l’armée, l’horloge a neuf cases au lieu de huit ;</li>
             <li>au début du scénario 11, effacez une case si le groupe a encore au moins deux alliés ;</li>
-            <li>au même moment, cochez-en une s’il s’est fâché avec celui qui lui prêtait le bastion.</li>
+            <li>au même moment, cochez-en une s’il s’est fâché avec le propriétaire du bastion.</li>
           </ul>
           <p>
             Quand tout est coché, l’armée encercle le bastion. Le navire a une avarie de plus et il décolle sous les flèches. Si le groupe a envoyé la flotte de l’Empire attaquer Alinor au scénario 10, l’armée est rentrée défendre sa capitale et il ne se passe rien.

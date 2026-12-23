@@ -496,7 +496,10 @@ export default function Page() {
 
         <BookHeading>Si le navire peut voler</BookHeading>
         <p>
-          Avec 2 de Coque ou plus, l’Espoir de Cyrodiil décolle. S’il y a un gardien sur Masser, le voyage dure une nuit, tout se passe bien, et le navire se pose dans un pré. Pendant qu’il s’éloigne, montrez aux joueurs le petit point bleu qui brille au pied du cratère. C’est la lumière du Pylône, et ils la verront encore depuis le sol.
+          Avec 2 de Coque ou plus, l’Espoir de Cyrodiil décolle. Un joueur demandera peut-être pourquoi on peut repartir tout de suite, alors que le voyage n’était possible qu’un soir par mois. Il fallait que les deux lunes soient alignées pour monter jusqu’à Masser. Au retour, c’est Nirn qui attire le navire, et il suffit de se laisser descendre.
+        </p>
+        <p>
+          S’il y a un gardien sur Masser, le voyage dure une nuit, tout se passe bien, et le navire se pose dans un pré. Pendant qu’il s’éloigne, montrez aux joueurs le petit point bleu qui brille au pied du cratère. C’est la lumière du Pylône, et ils la verront encore depuis le sol.
         </p>
         <p>
           Si le Pylône est détruit, la magie s’affaiblit, et la grosse pierre bleue qui fait voler le navire s’éteint en pleine descente. Il faut planer jusqu’au sol. Tout le groupe fait un jet d’Athlétisme ou de Survie DD 14.

@@ -41,7 +41,7 @@ const FIL: readonly { num: number; gain: string }[] = [
   },
   {
     num: 3,
-    gain: 'Il a une carte que personne ne sait lire, et le nom de quelqu’un qui y arrivera, dans la ville de son choix. Il sait que les Hauts-Elfes construisent quelque chose près d’Alinor.'
+    gain: 'Il a une carte illisible, et le nom d’un savant capable de la lire, dans la ville de son choix. Il sait que les Hauts-Elfes construisent quelque chose près d’Alinor.'
   },
   {
     num: 4,
@@ -49,7 +49,7 @@ const FIL: readonly { num: number; gain: string }[] = [
   },
   {
     num: 5,
-    gain: 'Il a trouvé la borne numéro sept, où commence le chemin de la ruine. Les gens qu’il a aidés lui ont donné un peu d’argent, un objet ou un coup de main pour plus tard.'
+    gain: 'Il a trouvé la borne numéro sept, au départ du chemin de la ruine, et il sait que l’Airain creux cache les plans d’un navire capable de voyager dans le Vide. Les gens qu’il a aidés lui ont donné un peu d’argent, un objet ou un coup de main pour plus tard.'
   },
   {
     num: 6,
@@ -108,10 +108,10 @@ export default function Page() {
 
       <BookSection title="L’essentiel">
         <p>
-          Quelque part dans la montagne, une prison brûle, et des inconnus s’enfuient dans la nuit avec une carte qui ne leur appartient pas. Trois mois plus tard, les mêmes poseront le pied sur la grande lune rouge, et ils devront y décider du sort du monde entier. Ce sont vos joueurs, et c’est vous qui allez les emmener de l’un à l’autre.
+          Quelque part dans la montagne, une prison brûle, et des inconnus s’enfuient dans la nuit avec une carte qui ne leur appartient pas. Trois mois plus tard, les mêmes poseront le pied sur la grande lune rouge, et ils devront y décider du sort du monde entier. Ces inconnus sont les personnages de vos joueurs, et c’est vous qui allez les conduire de cette prison à la lune.
         </p>
         <p>
-          Installez-vous confortablement. Vous allez lire ici toute l’histoire, avec ses secrets et sa fin, pour ne jamais être surpris par ce que cache un personnage ou par ce qui se prépare dans son dos. Personne ne vous demande de tout retenir. Chaque scénario vous redira ce dont vous avez besoin le soir où vous le jouerez.
+          Installez-vous confortablement. Vous allez lire ici toute l’histoire, avec ses secrets et sa fin. Personne ne vous demande de la retenir, car chaque scénario rappelle les faits utiles à la soirée. Si vous jouez cette semaine, commencez par <a href="#premiere-seance">préparer la première séance</a>, puis revenez ici.
         </p>
         <p>
           La campagne compte quinze scénarios, rangés en quatre actes. On les joue dans l’ordre, à raison d’un par soirée, et l’ensemble demande 55 à 60 heures de jeu.
@@ -145,21 +145,21 @@ export default function Page() {
           <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, l’ennemi de toute la campagne, est un archimage haut-elfe. Avant la Grande Guerre, il enseignait la magie à Alinor. Quand l’armée est venue lui demander ses meilleurs élèves, il en a choisi soixante lui-même. Quatre sont revenus. Ils ont vieilli à ses côtés, et ils sont devenus ses gardes.
         </p>
         <p>
-          Pendant des années, Vaelion a cherché qui devait payer pour les cinquante-six autres, et il a fini par accuser l’Empire. Sans Empire, se dit-il, il n’y aurait pas eu de guerre, et ses élèves auraient eu une vie. Pour les ramener, il a décidé de remplacer l’histoire du monde par une autre, où l’Empire n’a jamais existé. Des milliers de gens nés grâce à l’Empire disparaîtraient d’un coup, et il évite d’en parler.
+          Pendant des années, Vaelion a cherché qui devait payer pour les cinquante-six autres, et il a fini par accuser l’Empire. Sans Empire, se dit-il, il n’y aurait pas eu de guerre, et ses élèves auraient eu une vie. Pour les ramener, il a décidé de remplacer l’histoire du monde par une autre, où l’Empire n’a jamais existé. Des millions de gens nés grâce à l’Empire disparaîtraient d’un coup, et il évite d’en parler.
         </p>
         <BookHeading>Les lunes tiennent l’histoire du monde</BookHeading>
         <p>
           Dans cet univers, son idée n’a rien d’une folie. Le monde pourrait vivre plusieurs histoires à la fois, et ce sont les deux lunes qui l’obligent à n’en garder qu’une, un peu comme une corde retient un bateau à son quai.
         </p>
         <p>
-          Or il existe sur Masser une machine plus vieille que tous les royaumes, qui commande les lunes. Elle s’appelle le Pylône d’Aetherius. Celui qui la dirige peut détacher la corde et la nouer ailleurs, c’est-à-dire choisir une autre histoire pour tout le monde. Encore faut-il que le nœud se desserre, et pour cela, Vaelion a besoin d’un monstre.
+          Or il existe sur Masser une machine plus vieille que tous les royaumes, qui commande les lunes. Elle s’appelle le Pylône d’Aetherius. Son maître peut détacher la corde et la nouer ailleurs, c’est-à-dire choisir une autre histoire pour tout le monde. Mais le nœud est trop serré pour lui, et Vaelion a besoin d’un monstre pour le relâcher.
         </p>
         <BookHeading>Le géant que les Dwemers avaient construit</BookHeading>
         <p>
-          Ce monstre est le Numidium, le dieu de métal que les Dwemers avaient fabriqué avant de disparaître. Tiber Septim l’a retrouvé, et il s’en est servi pour conquérir le continent. Lorsqu’il l’a envoyé contre Alinor, la ville des Hauts-Elfes s’est rendue en moins d’une heure.
+          Ce monstre est le Numidium, le dieu de métal que les Dwemers avaient fabriqué avant de disparaître. Tiber Septim l’a obtenu alors qu’il avait déjà conquis presque tout le continent. Il l’a envoyé contre Alinor, et la ville des Hauts-Elfes s’est rendue en moins d’une heure.
         </p>
         <p>
-          Le géant écrase tout ce qui se trouve sous ses pieds, et il fait pire encore. Là où il passe, les histoires du monde se mélangent. Une même nuit se déroule de deux façons, et au matin, deux voisins se disputent sans qu’aucun des deux ne mente. La dernière fois qu’on l’a réveillé, il y a plus de deux cents ans, plusieurs royaumes ennemis ont tous gagné la même guerre.
+          Le géant écrase des villes, et il fait pire encore. Sur son passage, les histoires du monde se mélangent. Une même nuit se déroule de deux façons, et au matin, deux voisins se disputent sans qu’aucun des deux ne mente. À son dernier réveil, il y a plus de deux cents ans, plusieurs royaumes ennemis ont tous gagné la même guerre. Plus il marche, plus la corde se relâche. Quand elle sera assez lâche, Vaelion pourra la nouer où il veut.
         </p>
         <p>
           Il a été détruit cette année-là, et ses morceaux ont été dispersés entre toutes ces histoires. Vaelion les a retrouvés un par un. Il les assemble en secret sur un chantier, près d’Alinor, et comme il en manque, le Thalmor achète partout de vieilles pièces dwemers pour boucher les trous.
@@ -175,7 +175,7 @@ export default function Page() {
           Il cherche aussi une pierre d’éthérium beaucoup plus grosse, capable de porter un navire à elle seule. Sans elle, il devra soulever l’Oiseau du soleil avec sa propre magie, et il arrivera là-haut épuisé.
         </p>
         <p>
-          Les personnages vont lui prendre la clé, puis la pierre. Il choisira alors de les laisser partir pour la lune, et de les y suivre pour récupérer ce qu’ils transportent.
+          Les personnages vont lui prendre la clé, puis la pierre. Il choisira alors de les laisser partir pour la lune, et de suivre leur navire pour leur reprendre la clé.
         </p>
       </BookSection>
 
@@ -186,21 +186,21 @@ export default function Page() {
 
         <TitreActe id="act-i" />
         <p>
-          Tout commence avec un homme qui sait bien compter. <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj> tient les livres d’un marchand, et il découvre que les Hauts-Elfes achètent en secret, à prix d’or, des chariots entiers de vieilles machines. Il vole trois feuilles qui le prouvent et les porte à l’Empire, persuadé qu’on le remerciera. L’Empire l’enferme, avec ses trois feuilles, à Fort Brisegrès, une prison perdue dans la montagne. C’est là que vos personnages purgent leur peine, chacun pour ses propres raisons.
+          <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, le comptable d’un marchand, découvre que les Hauts-Elfes achètent en secret, à prix d’or, des chariots entiers de vieilles machines. Il vole trois feuilles qui le prouvent et les porte à l’Empire, persuadé qu’on le remerciera. L’Empire l’enferme, avec ses trois feuilles, à Fort Brisegrès, une prison perdue dans la montagne. C’est là que vos personnages purgent leur peine, chacun pour ses propres raisons.
         </p>
         <p>
-          <strong><Scenario num={1} />.</strong> Le Thalmor a retrouvé Ammar. Une nuit, la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj> attaque le fort avec une douzaine de soldats pour reprendre l’homme et les feuilles, et elle a l’ordre de ne laisser aucun témoin. Les murs se fendent, les grilles tombent, et les personnages se retrouvent libres au milieu d’un incendie. La sortie est toute proche, mais leurs affaires sont à l’étage, un jeune soldat est coincé sous une poutre et on emmène Ammar. Le fort s’écroulera avant qu’ils aient eu le temps de tout faire.
+          <strong><Scenario num={1} />.</strong> Le Thalmor a retrouvé Ammar. Une nuit, la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj> attaque le fort avec une douzaine de soldats pour reprendre l’homme et les feuilles, et elle a l’ordre de ne laisser aucun témoin. Les murs se fendent, et la grille d’en face s’arrache de la pierre. La prisonnière qui en sort, <Pnj slug="srifa">S’rifa</Pnj>, une contrebandière khajiite, ouvre aux personnages s’ils l’emmènent. Ils pourraient courir vers la sortie, mais leurs affaires sont à l’étage, un jeune soldat est coincé sous une poutre et on emmène Ammar. Le fort s’écroulera avant qu’ils aient eu le temps de tout faire.
         </p>
         <p>
           <strong><Scenario num={2} />.</strong> Larethil lance ses soldats derrière eux, et une ligne de torches descend la montagne. En bas passe la frontière de Lenclume, le pays des Rougegardes. Ce peuple a continué seul la guerre que l’Empire avait abandonnée, et il a chassé les Hauts-Elfes de chez lui. Aucun soldat du Thalmor n’ose s’y montrer en plein jour. Pour rester en vie, les personnages doivent donc courir jusqu’au matin.
         </p>
         <p>
-          <strong><Scenario num={3} />.</strong> À l’aube, ils arrivent à Puits-Maigre, un village où l’on fait du pain et où l’on peint un œil bleu au-dessus des portes pour se protéger du désert. Ils mangent, ils soignent leurs blessés, et ils regardent enfin la carte d’Ammar. Elle mène à une ruine, l’Airain creux, mais elle est couverte de signes que personne ne comprend. On leur indique deux personnes capables de la lire, dans deux grandes villes différentes. Avant que les hommes de Larethil n’arrivent, déguisés en marchands, les joueurs choisissent une ville et reprennent la route.
+          <strong><Scenario num={3} />.</strong> À l’aube, ils arrivent à Puits-Maigre, un village au bord du désert, avec un œil bleu peint au-dessus de chaque porte. Ils mangent, ils soignent leurs blessés, et ils regardent enfin la carte d’Ammar. Elle mène à une ruine, l’Airain creux, mais elle est couverte de signes que personne ne comprend. On leur indique deux personnes capables de la lire, dans deux grandes villes différentes. Avant que les hommes de Larethil n’arrivent, déguisés en marchands, les joueurs choisissent une ville et reprennent la route.
         </p>
 
         <TitreActe id="act-ii" />
         <p>
-          <strong><Scenario num={4} />.</strong> Dix jours plus tard, ils entrent en ville sous de faux noms. Celui qu’ils cherchent se cache, car le Thalmor surveille tous ceux qui savent lire les écrits des Dwemers. À Haltevoie, c’est une archiviste, <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>. À Sentinelle, c’est un marchand du port, <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>. S’ils gagnent sa confiance, il déchiffre la carte et leur parle d’une réunion secrète, le lendemain soir. En l’écoutant à travers un mur, ils apprennent que le Thalmor s’apprête à fouiller l’Airain creux. S’ils veulent savoir ce qu’il y cherche, ils doivent y arriver avant lui.
+          <strong><Scenario num={4} />.</strong> Dix jours plus tard, ils entrent en ville sous de faux noms. Leur savant se cache, car le Thalmor surveille tous les spécialistes des Dwemers. À Haltevoie, c’est une archiviste, <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>. À Sentinelle, c’est un marchand du port, <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>. S’ils gagnent sa confiance, il déchiffre la carte et leur parle d’une réunion secrète, le lendemain soir. En l’écoutant à travers un mur, ils apprennent que le Thalmor s’apprête à fouiller l’Airain creux. Ils doivent y arriver avant lui.
         </p>
         <p>
           <strong><Scenario num={5} />.</strong> Le chemin de la ruine part d’une vieille borne de pierre, la borne numéro sept, et plus personne en ville ne sait où elle se trouve. Les gens de la montagne pourraient les y conduire, mais ils ont leurs propres malheurs. Un hameau se fait piller la nuit, un voleur entre dans les chambres fermées d’une auberge, et des bergers bloquent une route parce que trois des leurs ont disparu. Il suffit d’aider les uns ou les autres pour retrouver la borne.
@@ -223,10 +223,10 @@ export default function Page() {
           <strong><Scenario num={10} />.</strong> Le Numidium est achevé, et il marche vers la Cité impériale. Sur la route du retour, le groupe joue aux cartes dans une auberge avec Livia, une messagère bavarde, quand le géant sort de la brume tout près de la maison. Au matin, la moitié du groupe a vu Livia mourir dans le fleuve. L’autre moitié a joué avec elle jusqu’à l’aube. Le monde ne gardera qu’une de ces deux nuits, et c’est au groupe de dire laquelle. De retour au bastion, un savant, <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, les aide à comprendre pourquoi le géant s’arrête sous la lune, et comment le Pylône pourrait l’arrêter pour toujours.
         </p>
         <p>
-          Il ne reste que trois semaines. Ensuite viendra la nouvelle lune : pendant trois jours, on ne verra plus Masser du tout, et le géant marchera sans s’arrêter, jusqu’à ce que le monde n’ait plus de vraie histoire à laquelle revenir. Un navire ne peut faire la traversée qu’un seul soir par mois, quand Secunda passe devant Masser. Ce soir-là tombe deux jours avant la nouvelle lune.
+          Il ne reste que trois semaines. Ensuite viendra la nouvelle lune : pendant trois jours, on ne verra plus Masser du tout, et le géant marchera sans s’arrêter, jusqu’à ce que le monde n’ait plus de vraie histoire à laquelle revenir. Or un navire ne peut monter vers Masser qu’un seul soir par mois, quand Secunda passe devant elle. Ce soir-là tombe deux jours avant la nouvelle lune.
         </p>
         <p>
-          <strong><Scenario num={11} />.</strong> Au bastion, une quarantaine d’ouvriers travaillent jour et nuit sur le navire, qu’on a baptisé l’Espoir de Cyrodiil. Il lui manque trois pièces, et le groupe part les chercher dans un ancien dépôt de l’armée, dans une bibliothèque hantée et au fond d’un marais. Pendant ces voyages, un homme payé par le Thalmor abîme le navire en cachette, et une armée ennemie fouille la région pour trouver le chantier.
+          <strong><Scenario num={11} />.</strong> Au bastion, une quarantaine d’ouvriers travaillent jour et nuit sur le navire, qu’on a baptisé l’Espoir de Cyrodiil. Il lui manque trois pièces, et le groupe part les chercher dans un ancien dépôt de l’armée, dans une bibliothèque hantée et au fond d’un marais. Pendant ces voyages, un saboteur payé par le Thalmor abîme le navire, et une armée ennemie fouille la région pour trouver le chantier.
         </p>
         <p>
           <strong><Scenario num={12} />.</strong> Le soir venu, l’Espoir décolle en pleine tempête. Il traverse toute la nuit le Vide, l’espace noir et glacé qui sépare Nirn des lunes, et que personne n’a franchi depuis des siècles. Des Daedra, les démons de cet univers, entendent chanter la pierre du navire et montent à l’abordage. Au matin, l’Espoir se pose dans la cendre rouge de Masser. S’il a trop souffert, il s’y écrase.
@@ -243,22 +243,22 @@ export default function Page() {
           <strong><Scenario num={15} />.</strong> Le cristal sera vide au lever du jour, et le géant reposera son pied. Le groupe a la nuit pour choisir entre deux solutions.
         </p>
         <p>
-          Il peut détruire le Pylône. Le géant se brise avec lui et tout le monde rentre, mais les lunes se dérèglent. La mer noie des ports entiers, la magie s’affaiblit pendant des années, et des malades que des sorts gardaient en vie vont mourir.
+          Il peut détruire le Pylône. Le géant se brise avec lui, sur le village déserté qui se trouve sous son pied, et tout le monde peut rentrer. Mais les lunes se dérèglent, et avec elles la forme des enfants khajiits. La mer noie des ports entiers, la magie s’affaiblit pendant des années, et des malades que des sorts gardaient en vie vont mourir.
         </p>
         <p>
-          Il peut aussi régler la machine pour qu’elle démonte le géant pièce par pièce. Personne n’en souffrira sur Nirn, mais un personnage ou un allié devra prendre la place de Jazhira et y passer sa vie, à moins qu’on ne revienne un jour le relayer.
+          Il peut aussi régler la machine pour qu’elle démonte le géant pièce par pièce. Personne n’en souffrira sur Nirn, mais un personnage ou un allié devra prendre la place de Jazhira et y passer sa vie, à moins qu’on ne revienne un jour le relayer. Le géant obéit à ce gardien. Vaelion, s’il est encore en vie, se proposera, et il finirait son œuvre.
         </p>
         <p>
           Donnez les deux prix aux joueurs avant qu’ils choisissent, puis laissez-les parler aussi longtemps qu’ils le veulent. Quand c’est fait, passez un an. Chacun raconte ce que son personnage est devenu, et ceux que le groupe a aidés ou trahis en chemin viennent frapper à sa porte.
         </p>
         <RuleBox title="Si quinze scénarios sont trop pour vous" label="Conseil">
           <p>
-            Vous pouvez vous arrêter à la fin du scénario 7. Le groupe a trouvé les plans du navire avant le Thalmor, et il les confie à son contact en ville, qui les cache. L’histoire a une vraie fin, et vous pourrez la reprendre plus tard si l’envie de voir la lune vous revient.
+            Vous pouvez vous arrêter à la fin du scénario 7. Le groupe a trouvé les plans du navire avant le Thalmor, et il les confie à son contact en ville, qui les cache. Sans la route ni la clé, Vaelion est bloqué au sol, et les personnages l’ont battu de vitesse. Dans ce cas, oubliez le géant, sauf si vous reprenez la campagne plus tard.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Ce qu’on confond facilement">
+      <BookSection title="Les confusions faciles">
         <BookHeading>Les deux pierres bleues</BookHeading>
         <p>
           Les deux sont en éthérium. La petite tient dans la main, on la trouve au scénario 6 et elle sert de clé au Pylône. Les scénarios l’appellent « le fragment ». La grosse a la taille d’une tête, elle vient d’Anvil, au scénario 9, et elle fait voler le navire des personnages. On l’appelle « le cœur ».
@@ -275,7 +275,7 @@ export default function Page() {
 
       <BookSection title="Où en est le groupe après chaque scénario">
         <p>
-          Laissez vos joueurs sortir du chemin prévu, c’est souvent là que naissent les meilleurs souvenirs. À la fin de la séance, vérifiez seulement qu’ils ont ce qui est écrit dans ce tableau. S’il leur manque quelque chose, l’encadré qui suit explique comment le leur rendre.
+          Laissez vos joueurs sortir du chemin prévu, c’est souvent là que naissent les meilleurs souvenirs. À la fin de la séance, comparez leur situation avec ce tableau. L’encadré qui suit explique comment leur rendre un objet perdu.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -306,19 +306,19 @@ export default function Page() {
         </div>
         <RuleBox label="Conseil" title="Si le groupe perd quelque chose d’important">
           <p>
-            <strong>Le dossier d’Ammar.</strong> C’est l’étui de cuir qui contient ses trois feuilles, dont la carte de la ruine. <Pnj slug="srifa">S’rifa</Pnj>, une contrebandière khajiite enfermée dans la même prison que les personnages, a recopié cette carte trois semaines avant l’attaque. Elle la leur montre au scénario 2 ou 3. S’ils sont partis sans elle ou s’ils l’ont fâchée, elle a vendu sa copie à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire de Puits-Maigre, et ils la récupèrent chez lui. Une copie suffit pour trouver la ruine, mais elle ne prouvera rien devant les puissants de la capitale.
+            <strong>Le dossier d’Ammar.</strong> C’est l’étui de cuir qui contient ses trois feuilles, dont la carte de la ruine. <Pnj slug="srifa">S’rifa</Pnj>, la contrebandière, a recopié cette carte avant d’être arrêtée, une nuit où elle passait sa marchandise par le fort. Elle la leur montre au scénario 2 ou 3. S’ils sont partis sans elle ou s’ils l’ont fâchée, elle a vendu sa copie à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire de Puits-Maigre, et ils la récupèrent chez lui. Une copie suffit pour trouver la ruine, mais elle ne prouvera rien devant les puissants de la capitale.
           </p>
           <p>
             <strong>Ammar.</strong> Si les soldats l’ont emmené, S’rifa ou Riven racontent son histoire à sa place et donnent les noms de Celinne et de Salim.
           </p>
           <p>
-            <strong>La tablette de l’Airain creux.</strong> Cassian peut la prendre au scénario 7, et le groupe a une nuit pour la lui reprendre. S’il n’y arrive pas, le journal des ingénieurs suffit pour construire le navire, et une carte du ciel trouvée au scénario 11 aide à calculer la route.
+            <strong>La tablette de l’Airain creux.</strong> Cassian peut la prendre au scénario 7, et le groupe a une nuit pour la lui reprendre. S’il n’y arrive pas, le journal des ingénieurs suffit pour construire le navire, et le calcul de la route sera plus difficile au scénario 10.
           </p>
           <p>
             <strong>Le fragment.</strong> Sans lui, le Pylône ne se réveillera pas. Si Cassian l’a emporté pour de bon au scénario 7, le Thalmor l’envoie à Anvil, et le groupe le retrouve là-bas au scénario 9.
           </p>
           <p>
-            <strong>Une personne que vous jouez.</strong> Si quelqu’un d’important meurt, un collègue ou un rival sait la même chose que lui, et il se fait payer plus cher.
+            <strong>Un de vos personnages.</strong> Si quelqu’un d’important meurt, un collègue ou un rival sait la même chose que lui, et il se fait payer plus cher.
           </p>
           <p>
             <strong>Un personnage joueur.</strong> Son joueur en crée un nouveau, ou il reprend quelqu’un que le groupe connaît déjà. Donnez-lui autant de points de compétence que les autres.
@@ -328,17 +328,17 @@ export default function Page() {
 
       <BookSection title="Les gens qui reviennent souvent">
         <p>
-          Les personnes que vous jouez s’appellent des PNJ, pour « personnages non joueurs ». Voici ceux que vos joueurs croiseront plusieurs fois. Les autres vous seront présentés au moment où ils arrivent.
+          Vos personnages à vous s’appellent des PNJ, pour « personnages non joueurs ». Voici ceux que vos joueurs croiseront plusieurs fois. Les autres vous seront présentés au moment où ils arrivent.
         </p>
-        <BookHeading>Ceux qui poursuivent le groupe</BookHeading>
+        <BookHeading>Les poursuivants</BookHeading>
         <p>
           <strong>Larethil</strong> mène la chasse aux scénarios 1 et 2. Elle laisse échapper des témoins, et ses chefs la punissent en l’envoyant chercher du verre enchanté dans un marais, où le groupe tombe sur elle au scénario 11. Si elle en repart libre, elle suivra Vaelion jusque sur la lune.
         </p>
         <p>
-          <strong><Pnj slug="agent-vaelor">Vaelor</Pnj></strong> prend sa suite à l’acte II. Il est très poli, il paie des informateurs et il attend que le groupe fasse une erreur. Si les joueurs le tuent, un autre espion reprend son nom et son travail.
+          <strong><Pnj slug="agent-vaelor">Vaelor</Pnj></strong> prend sa suite à l’acte II. Il est très poli, il paie des informateurs et il guette la première erreur du groupe. Si les joueurs le tuent, un autre espion reprend son nom et son travail.
         </p>
         <p>
-          <strong><Pnj slug="inquisitor-syllandil">Syllandil</Pnj></strong>, un inquisiteur à la voix douce, procure à Vaelion les pièces et les savants dont il a besoin. Il dirige la réunion secrète du scénario 4 et, le plus souvent, c’est lui qui vient chercher la grosse pierre à Anvil, au scénario 9.
+          <strong><Pnj slug="inquisitor-syllandil">Syllandil</Pnj></strong>, un inquisiteur à la voix douce, fournit à Vaelion ses pièces et ses savants. Il dirige la réunion secrète du scénario 4 et, le plus souvent, c’est lui qui vient chercher la grosse pierre à Anvil, au scénario 9.
         </p>
         <p>
           <strong>Vaelion</strong> approche lentement. Les joueurs lisent son nom au bas d’une feuille d’Ammar, puis sa phrase préférée au scénario 7, « Le ciel n’attend pas les empires ». Au scénario 9, une voix la prononce en pleine bataille. Ils ne le rencontrent qu’au scénario 14.
@@ -356,7 +356,7 @@ export default function Page() {
           <li><Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj> est un Elfe noir, l’envoyé d’une grande famille de Morrowind, le pays où vivaient les Dwemers. Il embarque s’il est resté l’allié du groupe.</li>
         </ul>
 
-        <BookHeading>Ceux qui se souviennent du groupe</BookHeading>
+        <BookHeading>Les vieilles connaissances</BookHeading>
         <p>
           Un service rendu finit par se payer. Si le groupe leur doit quelque chose, Riven vient le réclamer à la fin du scénario 5, et S’rifa au scénario 8. Cassian se présente au scénario 9, s’il a quitté le groupe en bons termes, pour demander un abri pour ses compagnons.
         </p>
@@ -369,6 +369,7 @@ export default function Page() {
       </BookSection>
 
       <BookSection title="Préparer la première séance">
+        <span id="premiere-seance" />
         <p>
           Lisez en entier le premier scénario, <Link href={scenarioHref('act-i/prison-escape')}>La Nuit où Brisegrès brûla</Link>, et parcourez le deuxième, car un groupe rapide peut y arriver dès le premier soir. Relisez <Link href="/regles">les règles</Link>, et regardez l’exemple de combat de la page <Link href="/regles/combat">Combat et blessures</Link>.
         </p>
@@ -379,7 +380,7 @@ export default function Page() {
           Si vous aimez fabriquer des accessoires, commencez par le dossier d’Ammar, qui passera de main en main pendant plusieurs séances. Il vous faut trois feuilles, une enveloppe et un peu de cire, sur laquelle vous dessinerez trois plumes autour d’un œil.
         </p>
         <p>
-          C’est la marque de ceux qui, au Thalmor, travaillent en secret pour Vaelion. Les joueurs la reverront sur des caisses, sur des lettres et sur un avis de recherche. Ne l’expliquez pas, et attendez que l’un d’eux la reconnaisse.
+          C’est la marque des complices de Vaelion au Thalmor. Les joueurs la reverront sur des caisses, sur des lettres et sur un avis de recherche. Ne l’expliquez pas, et attendez que l’un d’eux la reconnaisse.
         </p>
         <BookHeading>Ce que vous pouvez dire aux joueurs</BookHeading>
         <p>
