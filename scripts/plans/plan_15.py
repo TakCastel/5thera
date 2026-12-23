@@ -307,7 +307,7 @@ c.ennemi(R1 - .6, 23.75, 'V')
 c.numero(9.75, pente(9.75) - .47, 4)
 
 LEGENDE = [
-    (1, 'L’Espoir de Cyrodiil', 'Posé dans la plaine de cendre. Le réparer coûte un cran et rend 1 point de Coque.', False),
+    (1, 'L’Espoir de Cyrodiil', 'Posé dans la plaine de cendre. Le réparer coûte un cran de l’horloge et rend 1 point de Coque.', False),
     (2, 'L’épave de l’Oiseau du soleil', 'Le navire de Vaelion, couché dans la cendre à une heure de marche. Ses pièces peuvent servir si le vaisseau du groupe ne repart plus.', False),
     (3, 'La porte d’entrée', 'Au pied du rebord du cratère. C’est la seule sortie vers la surface.', False),
     (4, 'Le couloir en pente', 'Trente mètres et trois fosses à sauter, entre la surface et l’observatoire.', False),

@@ -58,6 +58,7 @@ class Carte:
         self.titre, self.W, self.H, self.echelle, self.ext = titre, largeur, hauteur, echelle, exterieur
         self.r = random.Random(graine)
         self.sols, self.eaux, self.dessus, self.dessous = [], [], [], []
+        self.sols_mj = []  # passages secrets, absents du plan des joueurs
         self.masque = []
 
     # ---------- outils de tracé ----------
@@ -95,9 +96,9 @@ class Carte:
         self._add(f'<path d="{self._path(g)}" fill="{fond}" fill-opacity="{opacite}" stroke="{couleur}" stroke-width="{l}" stroke-linejoin="round"/>', mj, dessous)
 
     # ---------- intérieurs ----------
-    def salle(self, g):
+    def salle(self, g, mj=False):
         """Ajoute un sol (rect, cercle, poly, couloir). Les sols qui se touchent fusionnent."""
-        self.sols.append(g)
+        (self.sols_mj if mj else self.sols).append(g)
         return g
 
     def eau(self, g):
@@ -113,7 +114,7 @@ class Carte:
         e = 0.5
         g = box(x - e / 2, y - l / 2, x + e / 2, y + l / 2) if sens == 'v' else box(x - l / 2, y - e / 2, x + l / 2, y + e / 2)
         if type != 'secrete':
-            self.sols.append(g.buffer(0.02))
+            (self.sols_mj if mj else self.sols).append(g.buffer(0.02))
         ep = 0.17
         d = box(x - ep, y - l / 2, x + ep, y + l / 2) if sens == 'v' else box(x - l / 2, y - ep, x + l / 2, y + ep)
         if type in ('simple', 'double'):
@@ -342,7 +343,8 @@ class Carte:
         o.append(f'<rect x="14" y="14" width="{w - 28:.0f}" height="{h - 28:.0f}" fill="none" stroke="{ENCRE}" stroke-width="3"/><rect x="21" y="21" width="{w - 42:.0f}" height="{h - 42:.0f}" fill="none" stroke="{ENCRE}" stroke-width="1"/>')
         o.append(f'<text x="{w / 2:.0f}" y="{C * 1.35:.0f}" font-family="{SERIF}" font-size="30" font-weight="bold" fill="{ENCRE}" text-anchor="middle">{escape(self.titre)}</text>')
         o.append(f'<g transform="translate({marge * C:.0f} {haut * C:.0f})">')
-        sol = unary_union(self.sols) if self.sols else Polygon()
+        sols = self.sols + ([] if joueurs else self.sols_mj)
+        sol = unary_union(sols) if sols else Polygon()
         if self.ext:
             cadre = box(0, 0, self.W, self.H)
             o.append(f'<clipPath id="c"><path d="{self._path(cadre)}"/></clipPath><g clip-path="url(#c)"><path d="{self._path(cadre)}" fill="{SOL}"/>')

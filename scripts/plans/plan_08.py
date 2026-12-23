@@ -233,16 +233,16 @@ fin()
 
 LEGENDE = [
     (1, 'Le pont', 'Longue chaussée de pierre au-dessus du lac, à l’ouest. C’est la seule entrée par la terre.', False),
-    (2, 'La porte de la ville', 'Caeso y attend le groupe au pied d’une colonne, avec la convocation. L’espionne aux gants fins suit les personnages à partir d’ici (Perception DD 13).', False),
+    (2, 'La porte de la ville', 'Caeso, l’assistant de la légate Serena, y attend le groupe au pied d’une colonne, avec la convocation. L’espionne aux gants fins suit les personnages à partir d’ici (Perception DD 13).', False),
     (3, 'Le palais et la Tour d’Or Blanc', 'Au centre de l’île. L’encart de droite montre l’intérieur.', False),
     ('3a', 'L’antichambre de Caeso', 'Rez-de-chaussée, côté ouest. C’est ici que Caeso interroge les personnages un par un. Le bureau du greffier Tullus Adrio est la pièce voisine, au sud.', False),
     ('3b', 'La salle des Sceaux', 'Ronde, sans fenêtre, au sous-sol, sous la tour. On y descend par l’escalier voisin de l’antichambre. Serena et Daro y reçoivent le groupe.', False),
     ('3c', 'Le cabinet du conseiller Daro', 'Au premier étage, côté nord.', False),
     ('3d', 'La cour des écuries', 'Au sud du palais. La légate Serena y reçoit dehors, pendant qu’on selle les chevaux.', False),
     (4, 'L’atelier du Synode', 'Quartier est, grand bâtiment à cheminée. La magistère Calara y fait l’essai du fragment, dans sa cuve de verre.', False),
-    (5, 'Les délégations étrangères', 'Quartier ouest, un peu au nord de la rue principale. Vedran Relas y loge.', False),
-    (6, 'Les auberges', 'Quartier sud. Le groupe y passe sa dernière nuit, et trouve la lettre de Vaelor sur l’oreiller.', False),
-    (7, 'Le Front de mer', 'Hors des remparts, au sud-ouest, derrière une petite porte et un escalier. Silene attend dans une gargote face aux quais. Les caves à louer, où l’on peut cacher ses trouvailles, sont juste derrière.', False),
+    (5, 'Les délégations étrangères', 'Quartier ouest, un peu au nord de la rue principale. Vedran Relas, l’envoyé de Morrowind, y loge.', False),
+    (6, 'Les auberges', 'Quartier sud. Le groupe y passe sa dernière nuit, et trouve sur l’oreiller une lettre de Vaelor, l’agent du Thalmor.', False),
+    (7, 'Le Front de mer', 'Hors des remparts, au sud-ouest, derrière une petite porte et un escalier. Silene, l’espionne du Collège des Murmures, attend dans une gargote face aux quais. Les caves à louer, où l’on peut cacher ses trouvailles, sont juste derrière.', False),
 ]
 SIGNES = ('Pointillé rouge et E : l’espionne qui suit le groupe jusqu’à sa cachette. T : Tullus Adrio, le greffier qui vend la liste des visiteurs. '
           'Lettres dans un carré, les bâtiments proposés pour le chantier : A, le fort de Serena, au pied des monts Jerall. B, le vieil arsenal de Daro, en ville, contre le rempart nord. '

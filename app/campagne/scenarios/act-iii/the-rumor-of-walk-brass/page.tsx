@@ -173,8 +173,7 @@ export default function Page() {
         <p>
           S’ils choisissent la dépêche, Livia disparaît, et plus personne ne se souvient d’elle en dehors du
           groupe. L’aubergiste trouve une assiette de trop sur la table, essaie de se rappeler pour qui il
-          l’avait mise, puis la remporte en cuisine. En échange, les personnages peuvent lire la lettre. C’est
-          la liste des routes que le Thalmor va fermer, avec les lieux et les dates. Ils sauront lesquelles
+          l’avait mise, puis la remporte en cuisine. En échange, les personnages peuvent lire la lettre. C’est la liste des routes que l’armée du Thalmor va bloquer, avec les lieux et les dates. Ils sauront lesquelles
           éviter et gagneront du temps, alors ajoutez une neuvième case à l’horloge.
         </p>
         <p>
@@ -197,9 +196,7 @@ export default function Page() {
           bastion. Sur cette dernière partie du trajet, trois personnes suivent le groupe à tour de rôle : un
           colporteur, une nonne et un garçon d’écurie. Elles sont payées
           par <Pnj slug="agent-vaelor">Vaelor</Pnj>, l’agent du Thalmor qui surveille les personnages depuis
-          l’acte II. Il ne sait pas où se trouve leur bastion et il compte sur ces espions pour le découvrir. Un
-          test de Perception DD 13 permet de les remarquer.
-        </p>
+          l’acte II. Il ne sait pas où se trouve leur bastion et il compte sur ces espions pour le découvrir. Un test de Perception DD 13 permet de les remarquer. S’il est raté, cochez une case. Les espions suivent le groupe jusqu’au bastion et préviennent Vaelor. </p>
         <p>
           Si le test est réussi, les joueurs ont le choix. Ils peuvent semer leurs suiveurs dans les vignes,
           sans autre test. Ils peuvent attraper le colporteur, un pauvre homme qui ne connaît pas le nom de son
@@ -226,8 +223,7 @@ export default function Page() {
           pouvez refuser, bien sûr, je trouverai autrement, cela me prendra simplement plus de temps. »
         </p>
         <p>
-          S’ils acceptent, il dit la vérité au sujet des routes. Le groupe gagne du temps, et vous effacez une
-          case cochée sur l’horloge. Mais Vaelor sait désormais où se trouve le bastion. Vous verrez à la fin du
+          S’ils acceptent, il dit la vérité au sujet des routes. Le groupe gagne du temps, et vous effacez une case cochée sur l’horloge. Si aucune ne l’est encore, vous ne cocherez pas la prochaine. Mais Vaelor sait désormais où se trouve le bastion. Vous verrez à la fin du
           scénario ce qu’il en fait.
         </p>
         <p>
@@ -254,8 +250,7 @@ export default function Page() {
           bâtiment principal, d’où un escalier descend à la cale sèche, l’immense cave creusée sous la cour.
         </p>
         <p>
-          Pendant leur absence, leurs alliés y ont transporté la carcasse d’un vieux navire volant dwemer, dont ils
-          vont se servir pour fabriquer le vaisseau. Des ouvriers que les personnages n’ont jamais vus les
+          Pendant leur absence, leurs alliés y ont transporté la grande carcasse de métal que le groupe avait vue dans l’atelier de l’Airain creux, au scénario 6. C’est la coque d’un navire volant dwemer jamais terminé, et ils vont s’en servir pour fabriquer le vaisseau. Des ouvriers que les personnages n’ont jamais vus les
           saluent par leur nom.
         </p>
         <p>
@@ -321,8 +316,7 @@ export default function Page() {
           Irius a une solution. Les Khajiits racontent que les deux lunes, Masser et Secunda, forment un
           Treillis, une sorte de grille invisible qui protège le monde du Vide, l’espace qui l’entoure. Les
           Mananautes ont découvert que c’était vrai. Dans leurs notes, ils parlent d’une très vieille machine
-          bâtie sur Masser, qui commande ce Treillis, et ils la nomment la Clé du Treillis. Irius pense qu’elle
-          peut obliger le monde à ne garder qu’une seule version des événements. Or le Numidium est fait de
+          bâtie sur Masser, qui commande ce Treillis, et ils la nomment la Clé du Treillis. Irius pense que les lunes obligent le monde à ne garder qu’une seule version des événements, et que c’est pour cela que le géant s’arrête quand Masser se lève. La machine ferait la même chose en beaucoup plus fort. Or le Numidium est fait de
           morceaux de plusieurs versions. Si la machine fonctionne, il ne tiendra plus debout.
         </p>
         <p>

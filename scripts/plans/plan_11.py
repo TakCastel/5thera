@@ -194,6 +194,6 @@ LEGENDE = [
     (13, 'La passerelle', 'Une centaine de pas de planches entre le village et l’abri. Larethil (L) et ses soldats (T) s’y tiennent.', False),
     (14, 'Les roseaux', 'Le groupe arrive par ici, depuis l’ouest. Un fil enchanté y sert d’alarme (Furtivité DD 14).', False),
 ]
-SIGNES = ('L’encadré rappelle combien de cases d’horloge coûte chaque voyage. H : Hestor. G : le greffier fantôme, qui n’est pas dangereux. M : les morts gardiens de la bibliothèque, qui sortent des allées seulement si l’on casse la serrure. '
-          'L : Larethil. T : soldats du Thalmor, trois, ou cinq s’ils sont prévenus. Traits couleur de cuivre : les fils entre le coffret et les cristaux. '
+SIGNES = ('L’encadré rappelle combien de cases d’horloge coûte chaque voyage. H : Hestor, le gardien du dépôt. G : le greffier fantôme, qui n’est pas dangereux. M : les morts gardiens de la bibliothèque, qui sortent des allées seulement si l’on casse la serrure. '
+          'L : la justicière Larethil, l’officière du Thalmor. T : soldats du Thalmor, trois, ou cinq s’ils sont prévenus. Traits couleur de cuivre : les fils entre le coffret et les cristaux. '
           'La galerie inondée est dessinée plus courte qu’en réalité. Pour le chantier et le vaisseau, prenez les plans des scénarios 10 et 12.')

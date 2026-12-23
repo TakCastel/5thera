@@ -31,7 +31,7 @@ export default function Page() {
         <p>
           Fort Brisegrès est une vieille forteresse impériale perchée sur un col, entre Cyrodiil et Lenclume. Pendant la
           Grande Guerre, on s’est battu pour elle. Aujourd’hui, l’Empire y envoie les soldats dont il ne sait plus quoi
-          faire et les prisonniers qu’il préfère oublier. Il reste une trentaine de légionnaires, qui attendent leur solde
+          faire et les prisonniers qu’il préfère oublier. Il reste une trentaine de légionnaires, les soldats de l’Empire, qui attendent leur solde
           depuis quatre mois, et une poignée de détenus au sous-sol. Les personnages en font partie. Ils sont là pour des
           raisons qui n’ont aucun rapport entre elles, et la plupart ne se sont encore jamais parlé autrement qu’à travers
           un mur.
@@ -39,8 +39,7 @@ export default function Page() {
         <p>
           Ce qu’ils ignorent, c’est qu’un autre prisonnier est enfermé à l’étage, en secret : son nom n’est écrit dans aucun
           registre. <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj> était employé aux écritures chez un négociant de
-          Sentinelle. Pendant un an, il a recopié des factures étranges. Des Hauts-Elfes achetaient des chariots entiers de
-          vieilles pièces de machines dwemers et les payaient au prix de l’or. Inquiet, il a volé une partie de ces papiers
+          Sentinelle. Pendant un an, il a recopié des factures étranges. Des Hauts-Elfes achetaient des chariots entiers de vieilles pièces de machines et les payaient au prix de l’or. Ces machines avaient été construites par les Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années. Inquiet, il a volé une partie de ces papiers
           et les a apportés à l’Empire, persuadé qu’on le remercierait. Mais accuser le Thalmor, c’était risquer une nouvelle
           guerre. L’Empire a donc préféré étouffer l’affaire : on a enfermé le dossier dans une salle du fort et Ammar dans
           une cellule, sans rien dire à personne.
@@ -64,8 +63,7 @@ export default function Page() {
         <p>
           Prenez dix minutes pour faire le tour de la table et demandez à chacun pourquoi son personnage est en prison.
           Il peut être coupable, innocent, ou coupable d’autre chose que ce qu’on lui reproche. Demandez aussi quel objet
-          on lui a confisqué en arrivant. Notez les réponses, parce que ces affaires existent : elles sont rangées sur des
-          étagères, deux étages plus haut, et les joueurs auront envie d’aller les chercher.
+          on lui a confisqué en arrivant. Notez les réponses, parce que ces affaires existent : elles sont rangées dans une salle du premier étage, et les joueurs auront envie d’aller les chercher. Placez ensuite les personnages dans les cellules du sous-sol, seuls ou à deux.
         </p>
         <p>
           En attendant, personne n’a d’arme ni d’armure. Une chaîne qu’on fait tournoyer ou un barreau descellé feront
@@ -74,8 +72,7 @@ export default function Page() {
         <RuleBox title="Le fort s’écroule petit à petit" label="Règle">
           <p>
           Le temps est compté. Dessinez un cercle coupé en six parts, que nous appellerons des crans, et laissez-le bien en vue
-            des joueurs. Vous cochez un cran chaque fois qu’un test est raté, et chaque fois que le groupe fait quelque chose
-            de long. Rappelez-vous aussi qu’un test raté de 1 à 4 points est une réussite avec un prix : ici, le prix le plus
+            des joueurs. C’est votre horloge. Vous cochez un cran chaque fois qu’un test est raté, et chaque fois que le groupe fait quelque chose de long. Rappelez-vous aussi qu’un test raté de 1 à 4 points est une réussite avec un prix : ici, le prix le plus
             simple est de cocher un cran. Plus l’horloge avance, plus le fort est dangereux.
         </p>
           <p>
@@ -83,8 +80,7 @@ export default function Page() {
             tour sud s’effondre : le bureau du capitaine disparaît, et si les joueurs n’ont pas encore trouvé le dossier, un
             agent du Thalmor l’a déjà emporté. Au cinquième, Larethil quitte le fort avec ce qu’elle a pu prendre, le dossier,
             Ammar ou les deux. Au sixième, la poterne s’écroule. C’est la petite porte de derrière, la sortie la plus sûre. Il
-            ne reste alors plus que les remparts, et chacun encaisse 1d6 dégâts dans l’effondrement à moins de réussir un test
-            d’Athlétisme DD 12.
+            ne reste alors plus que les remparts, et chacun encaisse 1d6 dégâts dans l’effondrement à moins de réussir un test d’Athlétisme DD 12, c’est-à-dire d’atteindre 12 en ajoutant sa compétence d’Athlétisme au résultat d’un dé à vingt faces.
         </p>
         </RuleBox>
       </BookSection>
@@ -100,9 +96,7 @@ export default function Page() {
           <p>
             Vous étiez en train de vous endormir quand le sol a bougé. Un choc énorme, quelque part dans les étages, puis
             de la poussière qui tombe du plafond et vous colle au visage. Pendant quelques secondes, plus personne ne
-            parle dans le couloir. Ensuite les cris commencent. Des ordres, d’abord, dans la langue de la Légion. Puis
-            d’autres voix leur répondent, plus calmes, dans une langue que vous n’avez pas entendue depuis la fin de la
-            guerre.
+            parle dans le couloir. Ensuite les cris commencent. Des ordres, d’abord, lancés par les soldats du fort. Puis d’autres voix leur répondent, plus calmes, et celles-là parlent la langue des Hauts-Elfes. Personne ici ne devrait la parler.
           </p>
         </ALire>
         <p>
@@ -112,8 +106,7 @@ export default function Page() {
           chose pour le faire.
         </p>
         <p>
-          C’est là que la voisine d’en face s’en mêle. <Pnj slug="srifa">S’rifa</Pnj> est une Khajiite maigre au pelage gris
-          de poussière, arrêtée pour contrebande, et elle connaît le fort bien mieux que ceux qui le gardent. Pendant des
+          C’est là que la voisine d’en face s’en mêle. <Pnj slug="srifa">S’rifa</Pnj> est une Khajiite, une femme-chat, maigre, au pelage gris de poussière. Comme beaucoup de Khajiits, elle dit son nom au lieu de dire « je ». On l’a arrêtée pour contrebande, et elle connaît le fort bien mieux que ceux qui le gardent. Pendant des
           années, elle a fait passer ses marchandises par les gaines d’entretien, ces boyaux étroits qui courent derrière
           les murs. Elle a gardé une longue épingle en os dans la fourrure de son poignet, et elle veut bien la faire
           glisser sur les dalles si on lui promet d’ouvrir sa porte juste après.
@@ -138,7 +131,7 @@ export default function Page() {
         <p>
           « Bon. Bon, écoutez, retournez là-dedans et je dirai que je n’ai rien vu. D’accord ? C’est moi qui ai les clés,
           alors c’est moi qui… » Un éclair bleu passe dans la cage d’escalier derrière lui, sans un bruit de tonnerre. Il
-          rentre la tête dans les épaules. « Par les Huit, ils sont déjà en bas de la tour. Vous savez vous battre, vous,
+          rentre la tête dans les épaules. « Par tous les dieux, ils sont déjà en bas de la tour. Vous savez vous battre, vous,
           non ? »
         </p>
         <p>
@@ -166,8 +159,7 @@ export default function Page() {
         <p>
           À partir d’ici, les joueurs vont où ils veulent. S’rifa ou Brolin peuvent leur expliquer ce qu’il y a dans le fort. Au
           premier étage se trouvent la salle des casiers, où l’on a rangé leurs affaires, et l’infirmerie, qui est en face. Le
-          bureau du capitaine est dans la tour sud. Pour sortir, il faudra de toute façon passer par la cour, au
-          rez-de-chaussée. Montrez-leur l’horloge et dites-leur franchement qu’ils n’auront pas le temps d’aller
+          bureau du capitaine est dans la tour sud. Pour sortir, il faudra de toute façon passer par la cour, au rez-de-chaussée. L’escalier des cachots débouche sous une arcade, au bord de cette cour, et un second escalier, tout près, monte au premier étage. À ce moment-là, la fumée et la pluie cachent les personnages, et ils peuvent passer de l’un à l’autre sans test. Les gaines d’entretien de S’rifa relient aussi le sous-sol à la salle des casiers. Montrez-leur l’horloge et dites-leur franchement qu’ils n’auront pas le temps d’aller
           partout.
         </p>
 
@@ -184,7 +176,7 @@ export default function Page() {
           « L’infirmerie est juste en face. Aidez-moi à les y emmener et vous reprendrez vos affaires. Le registre est là, sous le banc. Je vous marque morts dans l’incendie, cette nuit, devant vous si vous voulez. »
         </p>
         <p>
-          L’aider à porter ses blessés prend un cran. Elle tient parole : elle ouvre la porte des casiers, puis elle prend le
+          L’aider à porter ses blessés prend un cran. En ouvrant l’infirmerie, on découvre qu’elle brûle et qu’un soldat y est coincé, ce que raconte la scène suivante. Dalia installe alors ses deux hommes dans le couloir et les panse sur place. Elle tient tout de même parole : elle ouvre la porte des casiers, puis elle prend le
           registre des prisonniers, demande à chacun son nom et écrit à côté qu’il est mort cette nuit dans l’incendie. C’est
           un vrai cadeau. Le Thalmor fouillera ce registre avant de partir, il croira ces prisonniers morts, et leurs noms ne
           figureront pas sur l’avis de recherche du scénario 3. Si le groupe préfère forcer le passage, Dalia recule pour
@@ -196,7 +188,7 @@ export default function Page() {
           Demandez à chaque joueur ce que son personnage attrape en premier.
         </p>
         <p>
-          Pendant ce temps, un test de Perception DD 12 permet de remarquer une lueur au fond de la pièce. Quelqu’un fouille les
+          Pendant ce temps, un test de Perception DD 12 permet de remarquer une lueur au fond de la pièce. Dalia, qui gardait la porte, ne sait pas qu’il y a quelqu’un. Quelqu’un fouille les
           étagères en cachant sa lampe avec sa main. C’est l’<Pnj slug="operative-elyndor">agent Elyndor</Pnj>, l’espion à qui
           Brolin a vendu le plan. Il porte encore son costume de marchand. Il est entré par les gaines avant tous les autres,
           avec une seule mission, et il vient de la remplir : il tient le dossier. Si personne ne le remarque, il s’en va
@@ -260,7 +252,7 @@ export default function Page() {
           a envoyé une lettre. Elle lui ordonnait de garder Ammar en secret, sans donner de raison, et il a obéi. Il devine
           maintenant que c’est à cause de ce prisonnier que ses hommes sont en train de mourir, et il en a honte. Cette lettre
           est restée sur la table. Si les joueurs la lisent, ils apprennent que quelqu’un de haut placé connaissait le dossier
-          et a préféré le cacher. Cela leur servira au scénario 8.
+          et a préféré le cacher. Cela leur servira au scénario 8, quand ils auront affaire à ce Conseil.
         </p>
         <p>
           Si les personnages arrivent à convaincre Varo qu’ils ont le même ennemi, il les aide. Lui montrer le cachet du dossier
@@ -273,8 +265,7 @@ export default function Page() {
 
       <BookSection title="La cour">
         <p>
-          Quel que soit le chemin choisi, le groupe finit par déboucher au rez-de-chaussée, sous une arcade. C’est la grande
-          scène du scénario.
+          Quand le groupe redescend des étages pour s’en aller, il se retrouve sous l’arcade, au bord de la cour. Larethil y a maintenant rassemblé ses hommes et son prisonnier. C’est la grande scène du scénario.
         </p>
         <ALire>
           <p>
@@ -298,7 +289,7 @@ export default function Page() {
           perdre du temps à se battre.
         </p>
         <p>
-          L’homme à genoux est Ammar. Il a relevé la tête. Il comprend que ces inconnus sont sa dernière chance et il parle très
+          La vapeur vient d’un mage de bataille, posté près d’elle, qui protège l’escorte avec un sort. L’homme à genoux est Ammar. Il a relevé la tête. Il comprend que ces inconnus sont sa dernière chance et il parle très
           vite, pendant qu’un soldat le secoue pour le faire taire. « Le dossier ! Ne leur laissez pas le dossier, même si vous
           me laissez, moi. Ils construisent quelque chose là-bas. Vous m’entendez ? Ils construisent quelque chose ! »
         </p>
@@ -312,9 +303,7 @@ export default function Page() {
           affolés dans la cour. Il faut faire vite, car un soldat de plus arrive à chaque tour.
         </p>
         <p>
-          Si le groupe a le dossier, il peut aussi proposer un échange. Larethil accepte de rendre Ammar contre l’étui, et elle
-          tient parole tant qu’ils sont dans le fort. Une fois dehors, elle les fera poursuivre. S’rifa aura eu le temps de
-          garder une feuille. Si au contraire c’est Elyndor qui a pris le dossier dans la salle des casiers, il traverse
+          Si le groupe a le dossier, il peut aussi proposer un échange. Larethil accepte de rendre Ammar contre l’étui, et elle tient parole tant qu’ils sont dans le fort. Une fois dehors, elle les fera poursuivre. Le groupe ne perd pas tout, car S’rifa aura eu le temps de sortir de l’étui la feuille qui indique la ruine. Si au contraire c’est Elyndor qui a pris le dossier dans la salle des casiers, il traverse
           justement la cour pour le remettre à Larethil, et c’est la dernière occasion de le lui prendre.
         </p>
         <p>
@@ -334,17 +323,17 @@ export default function Page() {
           ceux qui les poursuivent au scénario 2. Cette avance s’appelle la Distance.
         </p>
         <p>
-          Par les remparts, on sort vite, mais on court à découvert devant l’incendie et les archers ennemis vous voient. Il faut
+          Par les remparts, dont l’escalier part du coin sud-est de la cour, on sort vite, mais on court à découvert devant l’incendie et les archers ennemis vous voient. Il faut
           réussir un test d’Athlétisme DD 11 ou prendre une flèche (1d8 dégâts). La Distance de départ sera de 2.
         </p>
         <p>
-          Par la poterne, la petite porte de derrière, on rampe dans un ancien égout. C’est plus long, et cela coûte un cran, mais
+          Par la poterne, la petite porte de derrière percée dans le mur ouest de la cour, on rampe dans un ancien égout. C’est plus long, et cela coûte un cran, mais
           personne ne voit les évadés sortir : la Distance de départ sera de 3. Il faut la clé, celle de Quintus ou celle de
           Brolin, ou bien crocheter la grille (DD 12). Ceux qui ont accepté le marché d’Elyndor peuvent passer par sa porte au
           nord. Elle donne aussi une Distance de 3, sans test et sans perdre de cran.
         </p>
         <p>
-          S’rifa attend le groupe dehors. Elle est trempée et elle tremble de froid. « Il y a encore des soldats devant la grande
+          Si les personnages ont ouvert à S’rifa, elle s’est faufilée dehors pendant la scène de la cour et elle les attend. Elle est trempée et elle tremble de froid. « Il y a encore des soldats devant la grande
           porte, dit-elle. S’rifa a compté neuf torches. Venez, on descend, venez. »
         </p>
       </BookSection>
@@ -391,7 +380,7 @@ export default function Page() {
             competence: 'Athlétisme, Discours ou Illusion',
             dd: '15 (13 avec de l’aide)',
             reussite: 'Ammar court avec le groupe, les poignets encore liés.',
-            echec: 'Larethil l’emmène vivant. Il a juste le temps de lancer sa taille d’os au personnage le plus proche.'
+            echec: 'Larethil l’emmène vivant. Il a juste le temps de lancer son bâtonnet d’os au personnage le plus proche.'
           }
         ]}
       />

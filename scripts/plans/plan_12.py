@@ -419,14 +419,14 @@ LEGENDE = [
     (2, 'Le pont', 'À ciel ouvert, bordé d’une rambarde, avec les cordes et les amarres sur les deux côtés. C’est le poste « pont ». Les diablotins s’y posent d’abord.', False),
     (3, 'L’écoutille avant', 'Une trappe et une échelle, qui descendent aux couchettes (7).', False),
     (4, 'La trappe du cœur', 'Juste au-dessus de la chambre du cœur (9). Elle reste fermée et verrouillée pendant le voyage.', False),
-    (5, 'L’écoutille arrière', 'Une trappe et une échelle, qui descendent à la réserve (10). C’est elle qui refuse de se fermer au décollage, et le kynreeve passera par là.', False),
+    (5, 'L’écoutille arrière', 'Une trappe et une échelle, qui descendent à la réserve (10). C’est elle qui refuse de se fermer au décollage, et l’officier daedra passera par là.', False),
     (6, 'Les plaques de verre de garde', 'Six, trois de chaque côté, dressées le long de la rambarde. Elles retiennent l’air. Il en manque si le groupe en a cédé ou perdu au Marais noir.', False),
     (7, 'Les couchettes', 'Des hamacs et une table. On en sort par l’échelle ou par la coursive.', False),
     (8, 'La coursive', 'Couloir d’un seul pas de large, le long du flanc gauche. Deux personnes ne peuvent pas s’y croiser. C’est ici qu’on barre la route aux Daedra.', False),
-    (9, 'La chambre du cœur', 'La grosse pierre d’éthérium dans son berceau de pinces, avec la bride autour et les coussins des mages en cercle. C’est le poste « tissage ». Une seule porte, sur la coursive.', False),
+    (9, 'La chambre du cœur', 'La grosse pierre d’éthérium dans son berceau de pinces, avec la bride autour et les coussins des mages en cercle. C’est le poste « tissage », où l’on aide les mages à maintenir le sort qui porte le navire. Une seule porte, sur la coursive.', False),
     (10, 'La réserve', 'Vivres, outils, et le coffret de plomb du fragment si personne ne le porte sur soi.', False),
 ]
-SIGNES = ('Pointillé rouge : le trajet du kynreeve, de la déchirure à la porte du cœur, qu’il atteint au troisième tour. Rond rouge sur cette porte : l’endroit où il grave son glyphe. '
+SIGNES = ('Pointillé rouge : le trajet du kynreeve, l’officier daedra qui attaque le navire, depuis la déchirure ouverte dans le Vide jusqu’à la porte du cœur, qu’il atteint au troisième tour. Rond rouge sur cette porte : l’endroit où il grave son glyphe, une marque magique. '
           'Petites ailes rouges : les diablotins, qui arrivent par l’arrière. Plaque rouge : la septième en partant de l’arrière, sur le flanc droit, celle qu’Helvion descend redresser. '
           'Croix rouges : ce que le saboteur a pu abîmer, c’est-à-dire la carte du ciel, une pince du berceau et un signe magique de la coque. '
           'Plaques plus claires : les réparations récentes. Les deux flèches entre les niveaux relient chaque écoutille à son échelle.')

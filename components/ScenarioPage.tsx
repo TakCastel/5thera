@@ -9,8 +9,8 @@ export function ScenarioPage({ id, children }: { id: string; children: React.Rea
   const s = getScenario(id)
   if (!s) throw new Error(`Scénario inconnu : ${id}`)
   const act = getAct(s.act)!
-  // Le plan se place juste après la première section, « L’essentiel ».
-  const [intro, ...suite] = Children.toArray(children)
+  // Le plan se place après les deux premières sections, quand le lecteur sait qui est qui.
+  const sections = Children.toArray(children)
   return (
     <article className="page">
       <Hero
@@ -24,10 +24,10 @@ export function ScenarioPage({ id, children }: { id: string; children: React.Rea
         subtitle={s.pitch}
       />
       <p className="gm-note">Réservé au maître du jeu. Durée conseillée : {s.duree}.</p>
-      {intro}
+      {sections.slice(0, 2)}
       <Plan id={id} />
       <Plan id={`${id}-enigmes`} />
-      {suite}
+      {sections.slice(2)}
       <ScenarioPager id={id} />
     </article>
   )

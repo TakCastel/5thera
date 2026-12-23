@@ -262,8 +262,7 @@ export default function Page() {
         <p>
           Si le glyphe est gravé, on peut encore l’effacer après le combat, avec un test d’Altération ou de
           Savoir (Daedra) DD 15. Celui qui s’en charge perd 3 de Magie ou 1d6 de Santé. Si on le laisse sur la
-          porte, l’archimage Vaelion Sul, qui suit les personnages vers la lune avec son propre vaisseau, saura
-          lui aussi s’en servir pour les retrouver. Il arrivera un tour plus tôt au scénario 14.
+          porte, elle servira aussi à l’archimage Vaelion Sul, le grand ennemi de la campagne, qui va partir pour la lune à son tour avec son propre vaisseau. La marque se voit de loin et le guidera jusqu’à eux. Il arrivera un tour plus tôt au scénario 14.
         </p>
       </BookSection>
 

@@ -9,6 +9,9 @@ interface PlanData {
 
 const ALL = plans as unknown as Record<string, PlanData>
 
+/** Espaces insécables avant la ponctuation double, pour éviter un « : » seul en début de ligne. */
+const insecable = (t: string) => t.replace(/ (?=[:;?!»])/g, '\u00a0').replace(/« /g, '«\u00a0')
+
 /** Plan du lieu, version MJ, avec sa légende et un lien vers la version à montrer aux joueurs. */
 export function Plan({ id }: { id: string }) {
   const plan = ALL[id]
@@ -36,13 +39,13 @@ export function Plan({ id }: { id: string }) {
           <li key={l.n}>
             <span className="plan-num">{l.n}</span>
             <span>
-              <strong>{l.nom}.</strong> {l.texte}
+              <strong>{l.nom}.</strong> {insecable(l.texte)}
               {l.mj ? <em> Les joueurs ne voient pas cet endroit sur leur plan.</em> : null}
             </span>
           </li>
         ))}
       </ol>
-      {plan.signes ? <p className="gm-note">{plan.signes}</p> : null}
+      {plan.signes ? <p className="gm-note">{insecable(plan.signes)}</p> : null}
     </section>
   )
 }

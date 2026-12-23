@@ -99,7 +99,7 @@ export default function Page() {
           Dans les deux cas, ce repas au calme compte comme un repos : il rend 1d6 de Santé et 2 de Magie à chacun.
         </p>
         <p>
-          Deux autres personnes importantes se trouvent dans la grande salle. Au comptoir, un Khajiit élégant et poussiéreux boit du thé en examinant leurs armes. C’est <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, un marchand à qui appartiennent les six chariots garés dans la cour. À la table du coin, un Breton très ordinaire lit une lettre et paraît ne s’intéresser à rien. Il s’appelle <Pnj slug="riven-sloane">Riven Sloane</Pnj>, il fabrique des faux papiers, et il a écouté tout ce que les personnages ont dit.
+          Deux autres personnes importantes se trouvent dans la grande salle. Au comptoir, un Khajiit, un homme-chat, élégant et poussiéreux, boit du thé en examinant leurs armes. C’est <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, un marchand à qui appartiennent les six chariots garés dans la cour. Comme beaucoup de Khajiits, il dit son nom au lieu de dire « je ». À la table du coin, un Breton très ordinaire lit une lettre et paraît ne s’intéresser à rien. Il s’appelle <Pnj slug="riven-sloane">Riven Sloane</Pnj>, il fabrique des faux papiers, et il a écouté tout ce que les personnages ont dit.
         </p>
 
         <BookHeading>La feuille près du puits</BookHeading>
@@ -125,7 +125,7 @@ export default function Page() {
           Ils peuvent arracher l’avis. Plus personne ne risque de les reconnaître en le lisant, et ils ont la preuve en main. Mais un gamin les a vus faire, il le raconte, et l’on commence à se demander pourquoi ces étrangers ont enlevé une affiche.
         </p>
         <p>
-          Ils peuvent le laisser en place pour ne pas attirer l’attention. Cela marche jusqu’au troisième cran de l’horloge. À ce moment-là, un muletier couvert de dettes, qui voudrait bien toucher la prime, comprend que l’avis parle d’eux et se met à les suivre pour savoir où ils se cachent. S’ils ne s’en occupent pas, il dira aux faux marchands où les trouver.
+          Ils peuvent le laisser en place pour ne pas attirer l’attention. Cela marche jusqu’au troisième cran de l’horloge. À ce moment-là, un muletier couvert de dettes, assis au comptoir de l’auberge depuis le matin et qui voudrait bien toucher la prime, comprend que l’avis parle d’eux et se met à les suivre pour savoir où ils se cachent. S’ils ne s’en occupent pas, il dira aux faux marchands où les trouver.
         </p>
         <p>
           Ils peuvent enfin remplacer l’avis par un faux qui décrit d’autres gens, partis vers le sud. Riven Sloane, le faussaire de l’auberge, en écrit un très convaincant en un quart d’heure. En échange, le groupe lui devra une faveur, c’est-à-dire un service qu’il viendra réclamer plus tard. Il reste à changer la feuille sans être vu (Vol à la tire DD 12). Si cela réussit, les faux marchands chercheront les mauvaises personnes pendant une journée entière, et le groupe garde l’original.
@@ -142,7 +142,7 @@ export default function Page() {
           Le sanctuaire de Mara, la déesse de l’amour et de la compassion, est une petite pièce fraîche creusée dans le gros rocher, en haut de la rue. On y trouve un autel au fond et quatre paillasses le long des murs. Deux caravaniers fiévreux occupent les premières. <Pnj slug="sister-anara">Sœur Anara</Pnj> s’en occupe seule depuis onze jours. C’est une Impériale d’une soixantaine d’années, petite et ronde, toujours debout. Elle interdit qu’on sorte une arme chez elle.
         </p>
         <p>
-          Elle rend toute sa Santé à un personnage, ou soigne une Blessure. En échange, elle voudrait qu’on lui rapporte de l’eau, parce que le puits est à l’autre bout de la rue et qu’elle a du mal à remonter deux seaux pleins. Pendant qu’elle travaille, elle bavarde, puis elle finit par poser la question qui l’intéresse.
+          Elle rend toute sa Santé à un personnage, ou soigne une Blessure, celle qu’on reçoit quand on tombe à 0 Santé et qui gêne tous les tests ensuite. En échange, elle voudrait qu’on lui rapporte de l’eau, parce que le puits est à l’autre bout de la rue et qu’elle a du mal à remonter deux seaux pleins. Pendant qu’elle travaille, elle bavarde, puis elle finit par poser la question qui l’intéresse.
         </p>
         <p>
           « Vous étiez en prison, n’est-ce pas ? Ce sont les fers qui font ces marques aux poignets. Ne bougez pas, ça va piquer. » Elle serre le bandage. « Et maintenant que vous êtes dehors, qu’est-ce que vous allez faire ? Je ne parle pas de ce soir. Je veux dire, quel genre de personne vous voulez être, maintenant que plus personne ne décide pour vous ? »
@@ -191,7 +191,7 @@ export default function Page() {
           Si Ammar est mort ou prisonnier, c’est <Pnj slug="srifa">S’rifa</Pnj>, la contrebandière khajiite évadée avec le groupe, qui donne les noms. Elle est à l’auberge, endormie dans un coin, ou faisant semblant de l’être. Par le passé, elle a transporté des caisses qui portaient ce cachet, et elle a remarqué que deux personnes s’y intéressaient de près. Elle les nomme en échange d’une faveur. Si elle a sauvé pendant l’évasion le feuillet qui donne la position de la ruine, et qu’elle ne l’a pas encore dit, elle l’avoue maintenant et le rend, un peu gênée.
         </p>
         <p>
-          Si S’rifa n’est plus là, ou si le groupe l’a trahie, c’est Riven Sloane, le faussaire, qui replie sa lettre et vient s’asseoir à leur table. Lui aussi a transporté les caisses du Thalmor sans le savoir, et l’un de ses employés en est mort.
+          Si S’rifa n’est plus là, ou si le groupe l’a trahie, c’est Riven Sloane, le faussaire, qui replie sa lettre et vient s’asseoir à leur table. Lui aussi a transporté les caisses du Thalmor sans savoir pour qui il travaillait.
         </p>
         <p>
           « Je peux ? » Il s’assoit déjà. « Ce cachet avec les plumes, je le connais. L’hiver dernier, on m’a payé pour livrer six caisses qui le portaient à Sentinelle. On m’avait dit de ne pas regarder dedans. J’ai un gars qui a regardé quand même, Tobin. On l’a retrouvé mort. Il avait une femme à Haltevoie, c’est moi qui suis allé lui dire. » Il se tait un moment. « Je veux savoir qui nous payait. Vous cherchez les mêmes gens que moi, je crois. »
@@ -200,7 +200,7 @@ export default function Page() {
           Dans tous les cas, les personnages reçoivent les deux mêmes noms, et ils doivent choisir vers lequel aller. <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> est archiviste à Haltevoie, une grande ville de Hauteroche, au nord. Elle saura lire les repères d’arpenteur du deuxième feuillet, qui indiquent où se trouve la ruine de l’Airain creux, et dire qui d’autre a demandé à les consulter. <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> est courtier sur le port de Sentinelle, une grande ville de Lenclume, à l’ouest. Il sait par quels entrepôts passent les caisses du Thalmor.
         </p>
         <p>
-          Si le feuillet de la ruine a été perdu, celui qui parle en a gardé une copie et la leur donne. Enfin, pensez à la taille d’os d’Ammar, ce bâtonnet fendu en deux dont chaque ami garde une moitié pour se faire reconnaître. Le contact choisi possède l’autre moitié. Le personnage qui lui montrera celle d’Ammar aura +2 à son premier test de Discours avec lui. Si Ammar est libre, il la donnera au moment du départ.
+          Si le feuillet de la ruine a été perdu, celui qui parle en a gardé une copie et la leur donne. Enfin, pensez au bâtonnet d’os d’Ammar. Il est fendu en deux, et deux amis en gardent chacun une moitié pour se faire reconnaître. L’autre moitié est chez le contact que les joueurs vont voir, quelle que soit la ville choisie. Le personnage qui lui montrera celle d’Ammar aura +2 à son premier test de Discours avec lui. Si Ammar est libre, il la donnera au moment du départ.
         </p>
       </BookSection>
 
@@ -285,7 +285,7 @@ export default function Page() {
           Ammar, s’il est là, quitte les personnages ici. Trop de gens connaissent son visage, et il les ferait repérer. Il part se mettre à l’abri, caché sous les tapis d’un chariot de Ra’zzir, et ne les accompagnera pas dans leur enquête, même s’ils vont à Sentinelle avec la même caravane. Il serre la main de chacun, maladroitement, en se trompant dans un des noms.
         </p>
         <p>
-          « Je ne sais pas ce qu’on dit dans ces cas-là. Vous n’étiez pas obligés de venir me chercher, au fort. » Il cherche dans sa manche, il en tire sa moitié de bâtonnet d’os et la donne au plus proche. « Tenez, montrez-leur ça, à Celinne ou à Salim. Ils ont l’autre moitié, ils sauront que vous venez de ma part. Et si vous passez à Sentinelle, ma sœur habite derrière le marché aux grains… enfin, non. Non, il ne faut pas aller la voir, on la surveille peut-être. Je lui écrirai. »
+          « Je ne sais pas ce qu’on dit dans ces cas-là. Vous n’étiez pas obligés de venir me chercher, au fort. » Il cherche dans sa manche, il en tire sa moitié de bâtonnet d’os et la donne au plus proche. « Tenez, montrez ça à la personne que vous allez voir. C’est elle qui a l’autre moitié, elle saura que vous venez de ma part. Et si vous passez à Sentinelle, ma sœur habite derrière le marché aux grains… enfin, non. Non, il ne faut pas aller la voir, on la surveille peut-être. Je lui écrirai. »
         </p>
         <p>
           S’rifa ne part avec personne et retourne à ses affaires. Elle regarde le groupe charger ses sacs, assise sur la margelle du puits, en mangeant un pain qu’elle n’a sûrement pas payé. « Vous avez pris de l’eau ? demande-t-elle. Prenez-en plus. Non, plus que ça. » Elle finit par se lever et par remplir une gourde elle-même.
@@ -300,7 +300,7 @@ export default function Page() {
           Il reste un message à leur donner si la sergente Dalia a survécu et qu’elle les a déclarés morts, au scénario 1, pour les remercier d’avoir porté ses blessés. Un messager les rejoint en chemin avec un billet écrit à la hâte : « Vous êtes toujours morts sur mon registre, comme promis. Mais un homme du Conseil des Anciens est venu vérifier la liste hier. Il avait l’air de chercher quelqu’un. Faites attention à vous. »
         </p>
         <p>
-          Le Conseil des Anciens gouverne l’Empire avec l’empereur, et c’est lui qui avait fait enfermer Ammar en secret. Les joueurs comprennent ainsi que quelqu’un de haut placé, dans leur propre camp, surveille aussi ce qu’est devenu ce dossier. Cela leur servira au scénario 8.
+          Le Conseil des Anciens gouverne l’Empire avec l’empereur, et c’est lui qui avait fait enfermer Ammar en secret. Les joueurs comprennent ainsi que quelqu’un de haut placé, dans leur propre camp, surveille aussi ce qu’est devenu ce dossier. Cela leur servira au scénario 8, quand ils auront affaire à ce Conseil.
         </p>
         <p>
           Chaque personnage gagne +1 dans une compétence qu’il a utilisée quand quelque chose était en jeu, et un autre +1 pour la fin de l’acte.

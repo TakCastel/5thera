@@ -24,7 +24,7 @@ export default function Page() {
 
       <BookSection title="Deux façons de sauver le monde">
         <p>
-          Au fond du puits se dresse la machine que tout le monde cherche depuis des mois. Si les personnages parviennent à la mettre en marche, ce que nous appellerons l’éveiller, le Numidium se figera là où il se trouve, sur Nirn, et ils auront quelques heures pour décider de son sort. L’archimage <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> arrive au même moment avec une petite garde. Lui aussi veut se servir du Pylône, mais pour effacer l’Empire de l’histoire.
+          Dans ce scénario, « éveiller » le Pylône veut dire le mettre en marche. Les personnages veulent l’éveiller pour figer le Numidium. L’archimage <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> veut s’en servir pour effacer l’Empire de l’histoire.
         </p>
         <p>
           Il faut que vous compreniez cet homme avant de le jouer. Vaelion est un Haut-Elfe qui enseignait la magie à Alinor, la capitale de son peuple. Il y a plusieurs décennies, pendant la Grande Guerre entre les Hauts-Elfes et l’Empire, on lui a demandé ses meilleurs élèves pour l’armée qui se battait en Cyrodiil. Il en a choisi soixante lui-même, et cette armée a été anéantie sous les murs de la Cité impériale. Quatre sont rentrés.
@@ -168,7 +168,7 @@ export default function Page() {
 
       <BookSection title="Se battre et travailler en même temps">
         <p>
-          Une fois la conversation finie, Vaelion essaie d’arrêter l’éveil et de prendre la machine. Le groupe doit donc faire deux choses en même temps : obtenir les six réussites et tenir l’ennemi à distance. Vaelion vise d’abord celui qui touche à la machine. Un personnage blessé pendant qu’il y travaille doit réussir un test d’Athlétisme DD 13, sinon il lâche prise et son travail de ce tour est perdu. Dites-le dès le premier tour, afin que les joueurs puissent décider qui protège qui. Le combat s’arrête à la sixième réussite.
+          Une fois la conversation finie, Vaelion essaie d’arrêter l’éveil et de prendre la machine. Le groupe doit donc faire deux choses en même temps : obtenir les six réussites et tenir l’ennemi à distance. Vaelion vise d’abord celui qui touche à la machine. Un personnage blessé pendant qu’il y travaille doit réussir un test d’Athlétisme DD 13, sinon il lâche prise et son travail de ce tour est perdu. Dites-le dès le premier tour, afin que les joueurs puissent décider qui protège qui. Comptez les tours à partir de maintenant, car deux événements arrivent à un tour précis, le deuxième et le quatrième. Le combat s’arrête à la sixième réussite.
         </p>
         <p>
           Les gardes ne sont pas des fanatiques. Ils ont suivi l’archimage jusqu’ici parce qu’il les a presque tous instruits, et ils ont aussi peur que les personnages.
@@ -177,7 +177,7 @@ export default function Page() {
           Ils transportent aussi quelque chose d’utile. Pour éveiller le Pylône, Vaelion a retrouvé dans de vieux livres un motif, une suite de signes qui indique les bons gestes. Par prudence, il l’a découpé et en a fait coudre un morceau dans la manche de chaque garde, au cas où il mourrait avant d’avoir fini. Quand le premier garde tombe, sa manche se déchire et laisse voir le tissu couvert de signes. Un personnage peut passer une action à le ramasser et à le lire. Le groupe gagne aussitôt une réussite à l’étape de son choix, et les joueurs comprendront que les autres gardes en portent un aussi.
         </p>
         <p>
-          Au deuxième tour de Vaelion, des renforts essaient d’arriver. Les mages restés à bord de l’Oiseau du soleil ouvrent un portail contre le mur nord, derrière la colonne, pour faire passer des soldats. L’air se met à trembler à cet endroit. Si Silene est là, elle a déjà traversé la moitié de la pièce avant que les autres comprennent ce qu’ils regardent. « Occupez-vous de la machine ! crie-t-elle. Je m’en charge, allez ! » Elle attrape le bord du passage à mains nues pour le refermer.
+          Au deuxième tour du combat, quand vient le moment d’agir pour Vaelion, des renforts essaient d’arriver. Les mages restés à bord de l’Oiseau du soleil ouvrent un portail contre le mur nord, derrière la colonne, pour faire passer des soldats. L’air se met à trembler à cet endroit. Si Silene est là, elle a déjà traversé la moitié de la pièce avant que les autres comprennent ce qu’ils regardent. « Occupez-vous de la machine ! crie-t-elle. Je m’en charge, allez ! » Elle attrape le bord du passage à mains nues pour le refermer.
         </p>
         <p>
           Un personnage peut l’aider avec un test d’Athlétisme, d’Altération ou de Conjuration DD 15. Elle en revient alors couverte de givre, elle claque des dents et elle jure comme un docker. Si personne ne l’aide, elle réussit quand même, mais le portail se referme sur elle et elle meurt. Si Silene n’est pas dans la salle, c’est à un personnage de fermer le portail, avec le même test, faute de quoi un soldat du Thalmor de plus rejoint le combat.
@@ -192,7 +192,7 @@ export default function Page() {
           Quand Vaelion a perdu la moitié de sa Santé, il perd aussi son calme. Il cesse de se protéger et il ne parle plus aux personnages. Il appelle ses élèves morts par leurs prénoms, l’un après l’autre, sur le ton d’un professeur qui fait l’appel, et il marche droit sur le fragment pour l’arracher de son encoche. Sa Garde tombe à 13 et son Attaque monte à 18.
         </p>
         <p>
-          S’il tient le fragment au début de son tour, l’éveil s’arrête et plus personne ne peut marquer de réussite tant qu’on ne le lui a pas repris. Ses gardes reprennent courage et agissent désormais avant les personnages. Tant qu’il n’y est pas arrivé, ceux qui sont encore debout le regardent faire, et ils ont de la peine pour lui.
+          S’il tient le fragment au début de son tour, l’éveil s’arrête et plus personne ne peut marquer de réussite tant qu’on ne le lui a pas repris. Ses gardes reprennent courage et agissent désormais avant les personnages. Tant qu’il n’y est pas arrivé, ceux qui sont encore debout cessent de se battre. Ils le regardent faire, et ils ont de la peine pour lui.
         </p>
         <RuleBox title="Un second colosse" label="Option, invention de campagne">
           <p>
@@ -270,10 +270,10 @@ export default function Page() {
 
       <BookSection title="Quelques heures de répit">
         <p>
-          Le Pylône est éveillé et le Numidium est figé, mais une inscription s’allume sur la colonne, que tout le monde peut lire : « Tenu jusqu’à l’aube ». Expliquez bien ce que cela veut dire. Le Pylône agit sur le colosse à travers la lune Masser, et seulement tant qu’elle est dans le ciel au-dessus de lui. Sur l’image de Nirn, on voit la ligne du jour avancer vers la plaine où il se trouve. Quand elle l’atteindra, Masser se couchera là-bas et il se remettra en marche. Demain, ce sera la nouvelle lune, et il n’y aura plus rien pour l’arrêter. Le groupe a donc une nuit pour choisir une solution définitive.
+          Le Pylône est éveillé et le Numidium est figé, mais une inscription s’allume sur la colonne, que tout le monde peut lire : « Tenu jusqu’à l’aube ». Expliquez bien ce que cela veut dire. Le Pylône agit sur le colosse à travers la lune Masser, et seulement tant qu’elle est dans le ciel au-dessus de lui. Un joueur demandera peut-être pourquoi il a fallu la machine, puisque Masser suffisait jusqu’ici à arrêter le géant. C’est que la nouvelle lune approche. Il ne reste de Masser qu’un croissant très mince, trop faible pour le retenir sans aide. Sur l’image de Nirn, on voit la ligne du jour avancer vers la plaine où il se trouve. Quand elle l’atteindra, Masser se couchera là-bas et il se remettra en marche. Demain, ce sera la nouvelle lune, et il n’y aura plus rien pour l’arrêter. Le groupe a donc une nuit pour choisir une solution définitive.
         </p>
         <p>
-          C’est une bonne dernière image pour la séance. Notez aussi que l’Oiseau du soleil, privé de son maître, s’est posé dans la cendre à une heure de marche du cratère. Son épave pourra servir à ceux qui n’ont plus de vaisseau.
+          C’est une bonne dernière image pour la séance. Notez aussi que l’Oiseau du soleil, privé de son maître, est tombé dans la cendre à une heure de marche du cratère. Il ne volera plus, et les mages qui restent à bord n’ont plus envie de se battre. Son épave pourra servir à ceux qui n’ont plus de vaisseau.
         </p>
         <p>
           Si tous les personnages sont tombés pendant le combat, l’histoire continue quand même. Le Pylône se sert de l’un d’eux pour terminer l’éveil tout seul, et le choc terrasse Vaelion au moment où il touchait la colonne. Ce personnage se réveille avec une Blessure, et il entend la machine penser. Au scénario 15, le groupe aura moins de temps avant l’aube : 4 crans au lieu de 6.

@@ -17,16 +17,13 @@ export default function Page() {
           La scène se passe dans la salle du Pylône d’Aetherius, au fond d’un puits creusé sous la surface de Masser. Le combat est fini. Les personnages ont vaincu l’archimage Vaelion Sul et mis la machine en marche, ce qui a figé le Numidium, le colosse de métal qui ravageait Nirn. Mais l’effet s’arrête à l’aube. Il leur reste une nuit pour choisir une solution définitive.
         </p>
         <p>
-          Il y en a deux. Détruire la machine débarrasse le monde du colosse, mais affaiblit la magie et dérègle les lunes. La reconfigurer ne fait de mal à personne, sauf à celui qui devra rester sur Masser pour toujours. Les joueurs apprennent tout cela, en discutent, choisissent, puis se disent au revoir. La séance se termine par un épilogue pour chaque personnage. C’est la fin de la campagne.
+          Il y en a deux. Détruire la machine débarrasse le monde du colosse, mais affaiblit la magie et dérègle les lunes. La reconfigurer, c’est-à-dire changer son réglage, lui fait démonter le colosse pièce par pièce sans rien abîmer d’autre. Mais il faut que quelqu’un reste assis dans le siège du Pylône, sur Masser, jusqu’à la fin de sa vie. Les joueurs apprennent tout cela, en discutent, choisissent, puis se disent au revoir. La séance se termine par un épilogue pour chaque personnage. C’est la fin de la campagne.
         </p>
       </BookSection>
 
       <BookSection title="La dernière nuit">
         <p>
-          Le Pylône fonctionne, et le Numidium est immobile sur Nirn, un pied en l’air. À l’aube, il se remettra en marche. D’ici là, les personnages doivent décider ce qu’ils font de la machine. Ils peuvent la détruire, et le colosse tombera avec elle, mais les lunes et la magie en souffriront pendant des années. Ils peuvent aussi la reconfigurer, c’est-à-dire changer son réglage pour qu’elle démonte le colosse sans rien abîmer d’autre. Il faut alors que quelqu’un reste assis dans le siège du Pylône, sur Masser, jusqu’à la fin de sa vie. Les deux solutions fonctionnent, et aucune n’est bonne pour tout le monde.
-        </p>
-        <p>
-          Il n’y a plus personne à combattre ce soir. La séance se joue presque entièrement en paroles, avec un seul test par personnage au moment d’agir, après quoi chacun raconte ce qu’il est devenu. Vos joueurs vont peut-être se disputer pour de bon, sur ce qui compte pour leurs personnages, et toute la campagne servait à en arriver là. N’intervenez que pour rappeler un fait qu’ils auraient oublié.
+          Les deux solutions fonctionnent, et aucune n’est bonne pour tout le monde. Il n’y a plus personne à combattre ce soir. La séance se joue presque entièrement en paroles, avec un seul test par personnage au moment d’agir, après quoi chacun raconte ce qu’il est devenu. Vos joueurs vont peut-être se disputer pour de bon, sur ce qui compte pour leurs personnages, et toute la campagne servait à en arriver là. N’intervenez que pour rappeler un fait qu’ils auraient oublié.
         </p>
         <ALire>
           <p>
@@ -112,7 +109,7 @@ export default function Page() {
           Irius préfère qu’on reconfigure la machine. Si on lui demande de prendre le siège, il accepte beaucoup trop vite. Il dit qu’il a toujours rêvé de vivre ici, ce qui est vrai, puis il jure qu’il ne regrettera rien, et les rayons pâlissent. « Bon, reconnaît-il. Ma sœur, un peu. » Il restera si on le lui demande vraiment.
         </p>
         <p>
-          Calara refuse qu’on détruise une chose que personne ne saurait refaire, et elle veut donc aussi la reconfigurer. Elle accepterait de rester si un personnage lui promettait de protéger ses apprentis, qu’elle a laissés sur Nirn au milieu des querelles du Synode, son assemblée de mages. Elle voudrait même qu’on lui répète leurs prénoms, Aude, Corvus et Tibère, pour être sûre qu’on les a retenus.
+          Calara refuse qu’on détruise une chose que personne ne saurait refaire, et elle veut donc aussi la reconfigurer. Elle accepterait de rester si un personnage lui promettait de protéger ses trois apprentis, les jeunes mages qui attendent à bord du vaisseau. Sans elle, ils rentreraient seuls au milieu des querelles du Synode, son assemblée de mages. Elle voudrait même qu’on lui répète leurs prénoms, Aude, Corvus et Tibère, pour être sûre qu’on les a retenus.
         </p>
         <p>
           <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, l’espionne du Collège des Murmures, veut au contraire détruire le Pylône. Elle a passé sa vie à voler des choses qu’on croyait bien gardées. « Si vous le laissez debout, on mettra des soldats autour, et puis on signera un traité, et dans vingt ans quelqu’un comme moi entrera quand même et s’en servira. » Quand on lui demande si elle prendrait le siège, elle secoue la tête. « Je tiendrais six mois. Ensuite j’ouvrirais à n’importe qui, pour avoir de la compagnie. Je préfère vous le dire. »
@@ -240,7 +237,7 @@ export default function Page() {
           Si le Pylône est détruit, le Domaine aldmeri, l’État des Hauts-Elfes, perd son colosse et une grande partie du pouvoir de ses mages, et la guerre s’éteint faute de moyens. Dans les temples, les guérisseurs réapprennent à se servir des plantes. La lune rouge porte une cicatrice bleue et les pêcheurs ne se fient plus à leurs tables de marées. Partout, on remercie les personnages. Dans certains ports noyés par la mer, on leur demande aussi s’ils savaient ce qui allait arriver. En jeu, toute magie coûte le double pendant les années qui suivent.
         </p>
         <p>
-          S’il a été reconfiguré, le Numidium se démonte tout seul et les paysans retrouveront des engrenages dans leurs champs pendant un siècle. La guerre s’arrête sur une trêve, avec un Domaine humilié mais dont l’armée est intacte. Par nuit claire, on voit un point bleu sur Masser, la lumière du Pylône, et les enfants lui ont donné un nom. À la Cité impériale, on se dispute déjà à son sujet. La légate <Pnj slug="legate-serena-aquilios">Serena Aquilios</Pnj>, qui commande la Légion, voudrait installer des soldats là-haut pour le garder. Son secrétaire, <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, voudrait que personne n’en parle. Celui qui est assis dans le siège a sûrement un avis, et il faudra penser à le lui demander.
+          S’il a été reconfiguré, le Numidium se démonte tout seul et les paysans retrouveront des engrenages dans leurs champs pendant un siècle. La guerre s’arrête sur une trêve, avec un Domaine humilié mais dont l’armée est intacte. Par nuit claire, on voit un point bleu sur Masser, la lumière du Pylône, et les enfants lui ont donné un nom. À la Cité impériale, on se dispute déjà à son sujet. La légate <Pnj slug="legate-serena-aquilios">Serena Aquilios</Pnj>, qui commande la Légion, voudrait installer des soldats là-haut pour le garder. Son assistant, <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, voudrait que personne n’en parle. Celui qui est assis dans le siège a sûrement un avis, et il faudra penser à le lui demander.
         </p>
         <p>
           Reste le cas où l’aube arrive sans que personne ait choisi. Prévenez clairement la table au dernier cran, car c’est la pire des fins. Le Numidium repose le pied, il reprend sa marche et le monde se défait ville après ville sous les yeux de ceux qui sont sur la lune. La campagne peut continuer. Il reste une poignée de survivants sur Masser, un vaisseau à réparer, la serre pour faire de l’air et tout un monde à reconquérir. Des textes apocryphes, écrits en dehors des jeux, appellent cette catastrophe <em>Landfall</em>.
@@ -307,7 +304,7 @@ export default function Page() {
         </p>
         <RuleBox title="L’Âge du Vide" label="Pour une autre campagne">
           <p>
-            Tout le monde sait maintenant qu’on peut quitter Nirn. L’Empire ressort les archives des Mananautes, ses anciens explorateurs du ciel. Alinor redessine ses Oiseaux du soleil et des Khajiits réclament le droit d’aller en pèlerinage sur leurs propres lunes. Au Marais noir, des Argoniens font pousser une coque. Il faudra un jour prendre la relève sur Masser, ou apprendre à vivre sous une lune fendue.
+            Tout le monde sait maintenant qu’on peut quitter Nirn. L’Empire ressort les archives des Mananautes, ses anciens explorateurs du ciel. Alinor redessine ses Oiseaux du soleil et des Khajiits réclament le droit d’aller en pèlerinage sur leurs propres lunes. Au Marais noir, les Argoniens, le peuple reptile, font pousser un arbre en forme de coque de navire. Il faudra un jour prendre la relève sur Masser, ou apprendre à vivre sous une lune fendue.
           </p>
         </RuleBox>
       </BookSection>

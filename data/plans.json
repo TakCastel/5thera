@@ -5,7 +5,7 @@
       {
         "n": "1",
         "nom": "Les cachots",
-        "texte": "Six cellules de part et d’autre d’un couloir. L’escalier monte vers la cour.",
+        "texte": "Six cellules de part et d’autre d’un couloir. L’escalier monte au bord de la cour, d’où un autre mène au premier étage.",
         "mj": false
       },
       {
@@ -23,7 +23,7 @@
       {
         "n": "4",
         "nom": "Le bureau du capitaine",
-        "texte": "Dans la tour sud, qui s’effondre au quatrième cran.",
+        "texte": "Dans la tour sud, au bout du couloir. Elle s’effondre au quatrième cran de l’horloge.",
         "mj": false
       },
       {
@@ -41,19 +41,19 @@
       {
         "n": "7",
         "nom": "L’escalier des remparts",
-        "texte": "Sortie rapide, à découvert. Distance de départ : 2.",
+        "texte": "Sortie rapide, à découvert. L’avance sur les poursuivants, qu’on appelle la Distance, commence à 2.",
         "mj": false
       },
       {
         "n": "8",
         "nom": "La poterne",
-        "texte": "Petite porte de derrière, fermée par une grille. Distance de départ : 3.",
+        "texte": "Petite porte de derrière, fermée par une grille. La Distance commence à 3.",
         "mj": false
       },
       {
         "n": "9",
         "nom": "La porte nord",
-        "texte": "Elyndor est le seul à la connaître. Distance de départ : 3, sans test.",
+        "texte": "Elyndor est le seul à la connaître. La Distance commence à 3, sans test.",
         "mj": true
       }
     ],
@@ -599,7 +599,7 @@
       {
         "n": "5",
         "nom": "L’écoutille arrière",
-        "texte": "Une trappe et une échelle, qui descendent à la réserve (10). C’est elle qui refuse de se fermer au décollage, et le kynreeve passera par là.",
+        "texte": "Une trappe et une échelle, qui descendent à la réserve (10). C’est elle qui refuse de se fermer au décollage, et l’officier daedra passera par là.",
         "mj": false
       },
       {
@@ -623,7 +623,7 @@
       {
         "n": "9",
         "nom": "La chambre du cœur",
-        "texte": "La grosse pierre d’éthérium dans son berceau de pinces, avec la bride autour et les coussins des mages en cercle. C’est le poste « tissage ». Une seule porte, sur la coursive.",
+        "texte": "La grosse pierre d’éthérium dans son berceau de pinces, avec la bride autour et les coussins des mages en cercle. C’est le poste « tissage », où l’on aide les mages à maintenir le sort qui porte le navire. Une seule porte, sur la coursive.",
         "mj": false
       },
       {
@@ -633,7 +633,7 @@
         "mj": false
       }
     ],
-    "signes": "Pointillé rouge : le trajet du kynreeve, de la déchirure à la porte du cœur, qu’il atteint au troisième tour. Rond rouge sur cette porte : l’endroit où il grave son glyphe. Petites ailes rouges : les diablotins, qui arrivent par l’arrière. Plaque rouge : la septième en partant de l’arrière, sur le flanc droit, celle qu’Helvion descend redresser. Croix rouges : ce que le saboteur a pu abîmer, c’est-à-dire la carte du ciel, une pince du berceau et un signe magique de la coque. Plaques plus claires : les réparations récentes. Les deux flèches entre les niveaux relient chaque écoutille à son échelle."
+    "signes": "Pointillé rouge : le trajet du kynreeve, l’officier daedra qui attaque le navire, depuis la déchirure ouverte dans le Vide jusqu’à la porte du cœur, qu’il atteint au troisième tour. Rond rouge sur cette porte : l’endroit où il grave son glyphe, une marque magique. Petites ailes rouges : les diablotins, qui arrivent par l’arrière. Plaque rouge : la septième en partant de l’arrière, sur le flanc droit, celle qu’Helvion descend redresser. Croix rouges : ce que le saboteur a pu abîmer, c’est-à-dire la carte du ciel, une pince du berceau et un signe magique de la coque. Plaques plus claires : les réparations récentes. Les deux flèches entre les niveaux relient chaque écoutille à son échelle."
   },
   "act-iii/dawn-of-cyrodiil": {
     "titre": "Les trois voyages",
@@ -723,7 +723,7 @@
         "mj": false
       }
     ],
-    "signes": "L’encadré rappelle combien de cases d’horloge coûte chaque voyage. H : Hestor. G : le greffier fantôme, qui n’est pas dangereux. M : les morts gardiens de la bibliothèque, qui sortent des allées seulement si l’on casse la serrure. L : Larethil. T : soldats du Thalmor, trois, ou cinq s’ils sont prévenus. Traits couleur de cuivre : les fils entre le coffret et les cristaux. La galerie inondée est dessinée plus courte qu’en réalité. Pour le chantier et le vaisseau, prenez les plans des scénarios 10 et 12."
+    "signes": "L’encadré rappelle combien de cases d’horloge coûte chaque voyage. H : Hestor, le gardien du dépôt. G : le greffier fantôme, qui n’est pas dangereux. M : les morts gardiens de la bibliothèque, qui sortent des allées seulement si l’on casse la serrure. L : la justicière Larethil, l’officière du Thalmor. T : soldats du Thalmor, trois, ou cinq s’ils sont prévenus. Traits couleur de cuivre : les fils entre le coffret et les cristaux. La galerie inondée est dessinée plus courte qu’en réalité. Pour le chantier et le vaisseau, prenez les plans des scénarios 10 et 12."
   },
   "act-iii/storm-over-cyrodiil": {
     "titre": "Le port d’Anvil",
@@ -851,7 +851,7 @@
       {
         "n": "6b",
         "nom": "Les deux petites pièces",
-        "texte": "Les témoins d’Irius y attendent. La cloison est mince : le vieux guetteur (G) entend tout si le groupe livre la déserteuse.",
+        "texte": "Les témoins d’Irius y attendent. La cloison est mince : le vieux guetteur (G) entend tout si le groupe livre la soldate qui a déserté.",
         "mj": false
       },
       {
@@ -869,7 +869,7 @@
       {
         "n": "8",
         "nom": "La cale sèche",
-        "texte": "Immense cave creusée sous la cour, haute de quinze pas. Le vaisseau y pend à des chaînes, entre deux échafaudages. Au scénario 10, il n’y a encore que la carcasse du dirigeable.",
+        "texte": "Immense cave creusée sous la cour, haute de quinze pas. Le vaisseau y pend à des chaînes, entre deux échafaudages. Au scénario 10, il n’y a encore que la carcasse du navire dwemer.",
         "mj": false
       },
       {
@@ -881,7 +881,7 @@
       {
         "n": "8b",
         "nom": "La table du registre",
-        "texte": "Au pied de l’escalier. C’est la place de Lucan. Au scénario 11, on y trouve la ligne à l’encre bavée.",
+        "texte": "Au pied de l’escalier. C’est la place de Lucan, l’employé qui sabote le vaisseau. Au scénario 11, on y trouve la ligne à l’encre bavée.",
         "mj": false
       },
       {
@@ -909,7 +909,7 @@
         "mj": false
       }
     ],
-    "signes": "Croix rouges : la lettre de Vaelor sur le bureau d’Irius, les deux indices contre le saboteur dans la cale et, sur la route, l’endroit où le géant apparaît. A : les archers ennemis du scénario 12, si l’horloge était pleine et sans attaque sur Alinor. Si le chantier est installé dans l’arsenal de la Cité, la falaise devient le vieux rempart. Placez le bastion au bout de la route selon le lieu choisi."
+    "signes": "Croix rouges : la lettre de Vaelor, l’agent du Thalmor, sur le bureau d’Irius, les deux indices contre le saboteur dans la cale et, sur la route, l’endroit où le géant apparaît. A : les archers ennemis du scénario 12, si l’horloge était pleine et sans attaque sur Alinor. Si le chantier est installé dans l’arsenal de la Cité, la falaise devient le vieux rempart. Placez le bastion au bout de la route selon le lieu choisi."
   },
   "act-iii/the-weight-of-thrones": {
     "titre": "La Cité impériale",
@@ -923,7 +923,7 @@
       {
         "n": "2",
         "nom": "La porte de la ville",
-        "texte": "Caeso y attend le groupe au pied d’une colonne, avec la convocation. L’espionne aux gants fins suit les personnages à partir d’ici (Perception DD 13).",
+        "texte": "Caeso, l’assistant de la légate Serena, y attend le groupe au pied d’une colonne, avec la convocation. L’espionne aux gants fins suit les personnages à partir d’ici (Perception DD 13).",
         "mj": false
       },
       {
@@ -965,19 +965,19 @@
       {
         "n": "5",
         "nom": "Les délégations étrangères",
-        "texte": "Quartier ouest, un peu au nord de la rue principale. Vedran Relas y loge.",
+        "texte": "Quartier ouest, un peu au nord de la rue principale. Vedran Relas, l’envoyé de Morrowind, y loge.",
         "mj": false
       },
       {
         "n": "6",
         "nom": "Les auberges",
-        "texte": "Quartier sud. Le groupe y passe sa dernière nuit, et trouve la lettre de Vaelor sur l’oreiller.",
+        "texte": "Quartier sud. Le groupe y passe sa dernière nuit, et trouve sur l’oreiller une lettre de Vaelor, l’agent du Thalmor.",
         "mj": false
       },
       {
         "n": "7",
         "nom": "Le Front de mer",
-        "texte": "Hors des remparts, au sud-ouest, derrière une petite porte et un escalier. Silene attend dans une gargote face aux quais. Les caves à louer, où l’on peut cacher ses trouvailles, sont juste derrière.",
+        "texte": "Hors des remparts, au sud-ouest, derrière une petite porte et un escalier. Silene, l’espionne du Collège des Murmures, attend dans une gargote face aux quais. Les caves à louer, où l’on peut cacher ses trouvailles, sont juste derrière.",
         "mj": false
       }
     ],
@@ -1001,7 +1001,7 @@
       {
         "n": "3",
         "nom": "La porte sous la cendre",
-        "texte": "Trois mètres de large, décorée de deux lunes. Le fragment l’ouvre aussitôt, mais Vaelion voit la lumière. Dégagée à la main, elle coûte un cran d’air et personne ne la remarque.",
+        "texte": "Trois mètres de large, décorée de deux lunes. Le fragment l’ouvre aussitôt, mais l’archimage Vaelion voit la lumière depuis son navire. Dégagée à la main, elle coûte un cran d’air et personne ne la remarque.",
         "mj": false
       },
       {
@@ -1041,7 +1041,7 @@
         "mj": true
       }
     ],
-    "signes": "G : garde mort au casque vide. J : Jazhira. V : l’endroit où Vedran glisse, avec sa dérive en pointillé rouge. Rond en pointillé : le puits, sous le sol de l’observatoire. Les noms du dortoir et de la serre, les hamacs et les cristaux n’apparaissent pas sur le plan des joueurs."
+    "signes": "G : garde mort au casque vide. J : le fantôme de Jazhira. V : l’endroit où Vedran, l’un des compagnons du groupe, glisse, avec sa dérive en pointillé rouge. Rond en pointillé : le puits, sous le sol de l’observatoire. Les noms du dortoir et de la serre, les hamacs et les cristaux n’apparaissent pas sur le plan des joueurs."
   },
   "act-iv/resolution-activation-or-failure": {
     "titre": "Le Bastion des étoiles, de la surface au Pylône",
@@ -1049,7 +1049,7 @@
       {
         "n": "1",
         "nom": "L’Espoir de Cyrodiil",
-        "texte": "Posé dans la plaine de cendre. Le réparer coûte un cran et rend 1 point de Coque.",
+        "texte": "Posé dans la plaine de cendre. Le réparer coûte un cran de l’horloge et rend 1 point de Coque.",
         "mj": false
       },
       {
@@ -1209,6 +1209,6 @@
         "mj": true
       }
     ],
-    "signes": "V : Vaelion Sul. G : ses gardes (Larethil remplace l’un d’eux si elle a survécu). Flèches rouges : sens des lames quand elles tournent. Au quatrième tour, l’Oiseau du soleil tire sur toute la salle, et si le vaisseau du groupe ne s’interpose pas, le plafond s’effondre en partie."
+    "signes": "V : Vaelion Sul. G : ses gardes (la justicière Larethil remplace l’un d’eux si elle a survécu). Flèches rouges : sens des lames quand elles tournent. Au quatrième tour, l’Oiseau du soleil, le navire de Vaelion, tire sur toute la salle, et si le vaisseau du groupe ne s’interpose pas, le plafond s’effondre en partie."
   }
 }

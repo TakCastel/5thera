@@ -67,9 +67,7 @@ export default function Page() {
             caravane 2. Chaque journée de repos ou de détour en coûte 1.
           </p> <p> Le hameau et le col se trouvent déjà sur la route de la montagne, à moins d’une journée de la ville, et ces chiffres comprennent l’aller et le retour. Les trois jours de marche de la ville à la ruine n’entrent pas dans le compte, puisque les éclaireurs doivent les faire aussi. </p>
           <p>
-            S’il lui reste au moins 2 jours, le groupe arrivera le premier à la ruine et pourra préparer sa sortie. Avec
-            un seul jour, il verra des feux de camp dans la vallée en arrivant. À 0 ou moins, des éclaireurs l’auront
-            précédé, et des cordes neuves pendront déjà près de l’entrée. Annoncez ces chiffres aux joueurs avant qu’ils choisissent.
+            Ce chiffre décide du nombre d’ennemis qui attendront le groupe à la sortie de la ruine, au scénario 7. S’il lui reste au moins 2 jours, le groupe arrivera le premier et n’aura affaire qu’à trois mercenaires. Avec un seul jour, il verra leurs feux de camp dans la vallée en arrivant, et il y aura un adversaire de plus. À 0 ou moins, des éclaireurs l’auront précédé, des cordes neuves pendront déjà près de l’entrée, et il y aura deux adversaires de plus. Annoncez ces chiffres aux joueurs avant qu’ils choisissent.
           </p>
           <p>
             L’Attention, le compteur qui mesure ce que le Thalmor sait des personnages, garde sa valeur et ses règles du scénario précédent.
@@ -130,7 +128,7 @@ export default function Page() {
           dans « En jeu ».
         </p>
         <p>
-          « Il va pleuvoir, je crois. Enfin, peut-être pas. » Il garde les yeux sur ses bottes. « Écoutez, c’est moi qui l’ai, ce qu’ils cherchent.
+          « Il va pleuvoir, je crois. Enfin, peut-être pas. » Odran garde les yeux sur ses bottes. « Écoutez, c’est moi qui l’ai, ce qu’ils cherchent.
           C’était de la ferraille. Du métal qui rouille pas comme il faut. Je me suis dit que c’était vieux et que ça ferait plaisir
           aux petits. J’ai entendu du bruit chez les Orsel, cette nuit-là. J’ai cru… Non, j’ai pas cru, j’ai bien su. J’y suis pas
           allé. »
@@ -167,7 +165,7 @@ export default function Page() {
           Ronvek ou négocié avec lui, ils obtiennent aussi le billet de l’acheteur. Il est fermé par un cachet aux trois plumes,
           le même que celui du dossier. On y voit un croquis du vieux chemin des mines, de la borne jusqu’à un point marqué
           « puits d’admission ». C’est l’entrée de la ruine. Au dos, Ronvek a noté des mots que son acheteur a prononcés et
-          qu’il ne comprend pas : « Tablette. Vaisseau éthernautique. » Les joueurs apprennent ainsi ce que le Thalmor cherche là-bas.
+          qu’il ne comprend pas : « Tablette. Vaisseau éthernautique. » Un vaisseau éthernautique est un navire capable de voyager dans le Vide, l’espace entre les mondes. Les joueurs apprennent ainsi ce que le Thalmor cherche là-bas : les plans d’un tel navire, gravés sur une tablette.
         </p>
         <p>
           Si le coffret est encore là, Odran veut bien le donner, à condition que le groupe ne dise pas à Mira que les Orsel sont
@@ -200,7 +198,7 @@ export default function Page() {
           caché ouvre un panneau, et derrière, une soupente sous l’escalier lui sert de chambre.
         </p>
         <p>
-          « Moi, je ne demande pas grand-chose, dit-il. Vous vous installez, vous mangez, vous regardez. Le ragoût est
+          « Moi, je ne demande pas grand-chose, dit Bren. Vous vous installez, vous mangez, vous regardez. Le ragoût est
           bon, ce soir. Si vous trouvez qui c’est, vous venez me le dire à moi, d’accord ? À moi d’abord. »
         </p>
         <p>
@@ -244,7 +242,7 @@ export default function Page() {
         </p>
         <p>
           Les joueurs doivent maintenant décider ce qu’ils font d’elle. S’ils la livrent à la garde, elle racontera tout en
-          cellule, y compris qui l’a arrêtée, et l’Attention monte de 2. Bren voulait justement éviter la garde. Il ne paie que
+          cellule, y compris qui l’a arrêtée, et l’Attention monte de 2. Bren voulait justement éviter de voir la garde chez lui. Mécontent, il ne paie que
           la moitié de la somme et ne loge plus le groupe.
         </p>
         <p>
@@ -262,15 +260,14 @@ export default function Page() {
         <p>
           Cette page est ce que le groupe cherchait. Kesta l’a volée à Syllandil lui-même, en se disant qu’elle pourrait
           un jour s’en servir pour le faire chanter. C’est un extrait du catalogue des objets que le Thalmor veut trouver. Une ligne y est entourée : « Tablette, dite du vaisseau éthernautique. Provenance : puits d’admission, une
-          demi-journée au nord de la borne sept, vieux chemin des mines. » L’archiviste ou le courtier connaît ce vieux chemin,
+          demi-journée au nord de la borne sept, vieux chemin des mines. » Le mot « éthernautique » désigne un navire fait pour voyager dans le Vide, l’espace entre les mondes. L’archiviste ou le courtier connaît ce vieux chemin,
           et avec cette ligne il peut enfin retrouver la borne sur une carte.
         </p>
       </BookSection>
 
       <BookSection title="Le col fermé">
         <p>
-          La troisième affaire est un travail d’escorte. <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, un marchand khajiit,
-          doit faire passer trois chariots par un col de montagne, à moins d’une journée de la ville. Plus personne n’emprunte ce
+          La troisième affaire est un travail d’escorte. <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, un marchand khajiit, du peuple des hommes-chats, doit faire passer trois chariots par un col de montagne, à moins d’une journée de la ville. Plus personne n’emprunte ce
           col, parce que des gens armés en bloquent le passage. Les personnages ont sans doute rencontré Ra’zzir au scénario 3,
           dans le village de Puits-Maigre. Si la campagne se passe à Haltevoie, il est arrivé de Sentinelle par la mer et il a
           loué des chariots sur place, ce dont il se plaint beaucoup. S’il est mort ou fâché avec le groupe depuis l’acte I, c’est

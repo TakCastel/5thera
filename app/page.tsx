@@ -47,10 +47,10 @@ export default function Page() {
 
       <BookSection title="Où en est Tamriel">
         <p>
-          L’histoire commence quelques décennies après les événements de Skyrim, à la fin d’une époque qu’on appelle la Quatrième Ère. Deux puissances se partagent une bonne partie du continent et se détestent. La première est l’Empire, dirigé par les humains depuis la province de Cyrodiil. La seconde est le Domaine aldmeri, le royaume des Hauts-Elfes, installé sur les îles de l’Archipel de l’Automne. Il est gouverné par le Thalmor, un parti persuadé que les elfes sont supérieurs aux autres peuples et doivent leur commander.
+          L’histoire commence quelques décennies après celle que raconte le jeu Skyrim, à la fin d’une époque qu’on appelle la Quatrième Ère. Deux puissances se partagent une bonne partie du continent et se détestent. La première est l’Empire, dirigé par les humains depuis la province de Cyrodiil. La seconde est le Domaine aldmeri, le royaume des Hauts-Elfes, installé sur les îles de l’Archipel de l’Automne. Il est gouverné par le Thalmor, un parti persuadé que les elfes sont supérieurs aux autres peuples et doivent leur commander.
         </p>
         <p>
-          Elles se sont affrontées pendant la Grande Guerre. L’Empire a survécu, mais pour obtenir la paix, il a dû céder des territoires et accepter des conditions humiliantes. Ses propres sujets ne le lui ont jamais vraiment pardonné.
+          Elles se sont affrontées pendant la Grande Guerre, du temps de vos grands-parents. L’Empire a survécu, mais pour obtenir la paix, il a dû céder des territoires et accepter des conditions humiliantes. Ses propres sujets ne le lui ont jamais vraiment pardonné.
         </p>
         <p>
           Cette paix tient encore, et la plupart des gens essaient de ne pas trop y penser. Les voyageurs racontent pourtant de drôles de choses. Des navires sans pavillon longent les côtes la nuit, et des savants partent en voyage puis cessent d’écrire à leur famille. Personne ne sait qui est derrière tout cela. Vos personnages en ont peut-être entendu parler, eux aussi, avant d’être arrêtés.
@@ -68,7 +68,7 @@ export default function Page() {
 
       <BookSection title="Pour jouer">
         <p>
-          Il vous faut de deux à cinq joueurs, qui incarnent chacun un personnage, et un maître du jeu (le MJ), qui raconte l’histoire et joue tous les autres. Prévoyez aussi des dés à quatre, six, huit, dix et vingt faces, qu’on appelle d4, d6, d8, d10 et d20. L’essentiel des règles tient en une page, et l’on crée un personnage en un quart d’heure, même si l’on n’a jamais joué. La campagne compte quinze scénarios, et il faut en général une soirée pour chacun.
+          Il vous faut de deux à cinq joueurs, qui incarnent chacun un personnage, et un maître du jeu (le MJ), qui raconte l’histoire et joue tous les autres. Prévoyez aussi des dés à quatre, six, huit, dix et vingt faces, qu’on appelle d4, d6, d8, d10 et d20. L’essentiel des règles tient en une page, et l’on crée un personnage en un quart d’heure, même si l’on n’a jamais joué. La campagne est découpée en quinze scénarios, c’est-à-dire quinze épisodes, qui durent de trois à cinq heures chacun.
         </p>
         <p>
           Si vous êtes joueur, vous pouvez lire les <Link href="/regles">règles</Link> et la page sur{' '}

@@ -30,7 +30,7 @@ export default function Page() {
           Personne n’est jamais revenu, et l’on n’a plus eu de nouvelles du navire. Ceux qui attendaient à l’observatoire sont morts les uns après les autres. La dernière était la pilote de l’expédition, une Khajiite nommée Jazhira. Son fantôme est toujours là, dans l’ancien dortoir, et il attend le retour des autres, parce qu’elle ne sait pas bien qu’elle est morte. Elle est aussi la seule personne au monde qui puisse expliquer aux personnages comment on se sert longtemps du Pylône, et ce que cela coûte à celui qui s’en charge.
         </p>
         <p>
-          Le scénario tient donc en peu de choses. Il faut trouver l’entrée avant de manquer d’air, traverser l’observatoire et rencontrer Jazhira. Pendant ce temps, l’archimage Vaelion Sul, le chef du projet Numidium et le grand adversaire de la campagne, vient de quitter Alinor, la capitale des Hauts-Elfes. Il vole vers Masser à bord d’un autre navire, un vieux vaisseau elfique qu’on appelle un Oiseau du soleil. À la fin, le groupe devra décider s’il se repose ou s’il descend tout de suite vers le Pylône pour garder son avance. La séance suivante sera beaucoup plus brutale, alors ne bousculez pas celle-ci.
+          Pendant que le groupe explore, l’archimage Vaelion Sul, le chef du projet Numidium et le grand adversaire de la campagne, vient de quitter Alinor, la capitale des Hauts-Elfes. Il vole vers Masser à bord d’un autre navire, un vieux vaisseau elfique qu’on appelle un Oiseau du soleil. Vaelion n’arrivera qu’au scénario 14. Cette séance-là sera beaucoup plus brutale, alors ne bousculez pas celle-ci.
         </p>
         <BookHeading>Comment les lieux sont reliés</BookHeading>
         <p>
@@ -51,13 +51,13 @@ export default function Page() {
           Reprenez la Coque, c’est-à-dire les points de résistance du vaisseau que vous comptez depuis le scénario 11. Si elle est de 0 ou de 1, l’Espoir de Cyrodiil est couché sur le flanc et ne repartira pas sans réparation.
         </p>
         <p>
-          L’érudit <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, qui a compris où chercher le Pylône et tracé la route, reste à bord avec les mages pour veiller sur le cœur du navire, la pierre d’éthérium qui le fait voler. Il a rêvé toute sa vie de marcher ici, et on voit bien ce qu’il lui en coûte de ne pas pouvoir sortir.
+          L’érudit <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, qui a compris où chercher le Pylône et tracé la route, reste à bord, s’il est encore en vie, avec les mages pour veiller sur le cœur du navire, la pierre d’éthérium qui le fait voler. Il a rêvé toute sa vie de marcher ici, et on voit bien ce qu’il lui en coûte de ne pas pouvoir sortir.
         </p>
         <p>
           Quatre alliés peuvent accompagner le groupe s’ils sont en vie : <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>, la magistère qui dirige les mages du bord ; <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, l’espionne du Collège des Murmures ; <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>, l’envoyé de la Maison Redoran, une grande famille d’Elfes noirs ; et <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, l’artificier qui a construit le vaisseau. Les emmener tous les quatre use l’air plus vite et coûte un cran de lanterne dès le départ (voir la règle ci-dessous).
         </p>
         <p>
-          Le groupe doit aussi emporter le fragment d’éthérium, ce cristal bleu trouvé au scénario 6 dans l’Airain creux, la ruine dwemer. C’est lui qui servira de clé pour mettre le Pylône en marche. Il vibre dans son coffret depuis l’atterrissage, parce que la machine est toute proche. Si les joueurs veulent le laisser au vaisseau, Irius insiste pour qu’ils le prennent.
+          Le groupe doit aussi emporter le fragment d’éthérium, ce cristal bleu trouvé au scénario 6 dans l’Airain creux, la ruine dwemer. C’est lui qui servira de clé pour mettre le Pylône en marche. Il vibre dans son coffret depuis l’atterrissage, parce que la machine est toute proche. Si les joueurs veulent le laisser au vaisseau, Irius ou Calara insiste pour qu’ils le prennent.
         </p>
         <RuleBox title="Respirer et marcher sur Masser" label="Règle">
           <p>
@@ -159,10 +159,10 @@ export default function Page() {
           « Fermez la porte, dit-elle sans lever les yeux, ça fait courant d’air. La petite du forgeron a encore déchiré son hamac avant de partir. Jazhira lui a dit cent fois de ne pas monter dedans avec ses bottes. » Comme beaucoup de Khajiits, elle parle d’elle-même en disant son nom. Elle tire sur son fil, puis elle regarde les visiteurs, et son visage s’éclaire. « Ah, mais vous êtes nouveaux. Vous venez de Nirn ? Alors vous avez vu les nôtres. Ils sont partis chercher du grain, avec le navire. Est-ce qu’ils sont bien arrivés ? »
         </p>
         <p>
-          Les joueurs connaissent la réponse. Irius a lu toutes les archives des Mananautes et le leur a dit : aucun navire venu de Masser ne s’est jamais posé nulle part. Tout laisse penser que les gens dont elle parle sont morts en route, il y a des siècles. Elle attend, et le groupe doit choisir ce qu’il lui répond.
+          Les personnages connaissent la réponse, alors rappelez-la aux joueurs. Irius, qui a lu toutes les archives des Mananautes, leur en a parlé pendant le voyage ou l’a écrit dans ses notes : aucune ne signale le retour d’un navire venu de Masser. Tout laisse penser que les gens dont elle parle sont morts en route, il y a des siècles. Elle attend, et le groupe doit choisir ce qu’il lui répond.
         </p>
         <p>
-          Si on lui dit la vérité, Jazhira repose son ouvrage. « Jazhira avait dit à Dravi d’attendre le printemps, dit-elle. C’était lui, le capitaine. Il y avait un défaut dans la voile de gauche, et il emmenait les deux filles du forgeron. Il a répondu qu’on n’avait plus de grain jusqu’au printemps, et il avait raison aussi. » Elle demande combien de temps a passé. Une fois qu’elle le sait, elle comprend qu’elle est morte elle-même, et elle parle franchement. Elle répondra à toutes les questions sur le Pylône.
+          On peut lui dire la vérité, avec un test de Discours DD 13 pour trouver les mots. Jazhira repose son ouvrage. « Jazhira avait dit à Dravi d’attendre le printemps, dit-elle. C’était lui, le capitaine. Il y avait un défaut dans la voile de gauche, et il emmenait les deux filles du forgeron. Il a répondu qu’on n’avait plus de grain jusqu’au printemps, et il avait raison aussi. » Elle demande combien de temps a passé. Une fois qu’elle le sait, elle comprend qu’elle est morte elle-même, et elle parle franchement. Si le test est réussi, elle répond à toutes les questions sur le Pylône. S’il est raté, elle pleure, donne l’explication qui suit, puis ne dit plus rien.
         </p>
         <p>
           On peut aussi lui mentir pour la consoler, avec un test de Discours DD 14. Elle sera si heureuse qu’elle voudra tout savoir du voyage, du temps qu’il faisait, de ce que les enfants ont mangé en arrivant. Trop occupée par ces nouvelles, elle ne répondra ensuite qu’à une seule question sérieuse.
@@ -178,7 +178,11 @@ export default function Page() {
         </p>
         <p>« Vous êtes restée seule ? » demandera sûrement quelqu’un.</p>
         <p>
-          « Oh, non. Pas au début. Les autres descendaient tous les soirs lui raconter la journée, qui s’était fâché avec qui. Et puis ils ont été moins nombreux. Le dernier était très vieux, il fallait tout lui répéter. » Elle reprend son aiguille. « Après, Jazhira a chanté, pour ne pas s’endormir. Et puis elle est morte dans le siège, et le pilier s’est arrêté. Elle a essayé de le relancer, depuis. Ses mains passent au travers. »
+          « Oh, non. Pas au début. Les autres descendaient tous les soirs lui raconter la journée, qui s’était fâché avec qui. Et puis ils ont été moins nombreux. Le dernier était très vieux, il fallait tout lui répéter. » Elle reprend son aiguille. « Après, Jazhira a chanté, pour ne pas s’endormir. Et puis elle est morte dans le siège, et le pilier s’est arrêté. Elle a essayé de le relancer, depuis. Ses mains passent au travers. » </p>
+        <p>
+          Si on lui a menti, elle ne sait toujours pas qu’elle est morte. Remplacez alors la fin par ceci : elle
+          s’est endormie dans le siège, le pilier s’est arrêté, et depuis elle n’arrive plus à le relancer. Les
+          joueurs comprendront.
         </p>
         <RuleBox title="La première moitié du prix" label="À ne pas manquer">
           <p>

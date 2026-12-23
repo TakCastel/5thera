@@ -41,7 +41,7 @@ const FIL: readonly { num: number; gain: React.ReactNode }[] = [
     num: 7,
     gain: 'Un ordre fermé par le même cachet que le dossier, trois plumes autour d’un œil. Vaelion y écrit une phrase qu’on retrouvera : « Le ciel n’attend pas les empires. »'
   },
-  { num: 8, gain: 'Un protecteur, un bastion qu’ils ont choisi et baptisé, et les premières rumeurs d’un géant de métal, le Numidium.' },
+  { num: 8, gain: 'Un protecteur, un bastion qu’ils ont choisi et baptisé, et les premières rumeurs d’un géant de métal. C’est le Numidium, mais les joueurs n’en seront sûrs qu’au scénario 10.' },
   { num: 9, gain: 'Une seconde pierre d’éthérium, qui fera voler le navire. Ils ont aussi entendu la voix de Vaelion, transmise par magie dans tout le port d’Anvil.' },
   { num: 10, gain: 'La preuve que le Numidium marche, et l’espoir de l’arrêter grâce à la Clé du Treillis (le Pylône), sur Masser.' },
   { num: 11, gain: 'Les trois pièces qui manquaient au navire. Le saboteur est démasqué ou il a pu continuer son travail.' },
@@ -117,7 +117,7 @@ export default function Page() {
           Puis le Domaine aldmeri relance la guerre. Sa flotte attaque Anvil, un grand port de l’Empire. C’est surtout une diversion, pour que personne ne remarque que Vaelion achève d’assembler son colosse. Au milieu de la bataille, le groupe met la main sur une seconde pierre d’éthérium, plus grosse que la première, qui servira de cœur au navire.
         </p>
         <p>
-          Peu après, le Numidium se met en marche. En le croisant, les personnages vivent une même nuit de deux façons différentes, et ils gardent les deux souvenirs. L’érudit <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, qui étudie les Mananautes, remarque que le colosse s’arrête chaque fois que la lune Masser se lève. Il en déduit que la seule façon de l’arrêter pour de bon se trouve là-haut. Dans trois semaines environ, ce sera la nouvelle lune. Masser disparaîtra du ciel et plus rien ne retiendra le Numidium. Il faut donc partir avant.
+          Peu après, le Numidium se met en marche. En le croisant, les personnages vivent une même nuit de deux façons différentes, et ils gardent les deux souvenirs. L’érudit <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, qui étudie les Mananautes, remarque que le colosse s’arrête chaque fois que la lune Masser se lève. Les deux lunes empêchent le monde de se défaire, et le Pylône, installé là-haut, peut rendre cet effet beaucoup plus fort. Il en déduit qu’il faut aller s’en servir pour arrêter le géant pour de bon. Dans trois semaines environ, ce sera la nouvelle lune. Masser disparaîtra du ciel et plus rien ne retiendra le Numidium. Il faut donc partir avant.
         </p>
         <p>
           Le navire est un vieux navire volant dwemer qu’on a baptisé l’Espoir de Cyrodiil. Les personnages doivent rapporter trois pièces qui manquent et découvrir, si possible, qui le sabote en cachette. L’acte se termine par le décollage et par la traversée du Vide, où des Daedra, les démons de cet univers, attaquent le vaisseau.

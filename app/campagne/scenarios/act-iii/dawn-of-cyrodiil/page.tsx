@@ -177,7 +177,7 @@ export default function Page() {
       <BookSection title="Vilverin, ou le gardien qui avait deux ordres">
         <p>
           Le premier voyage est court et prend une case d’horloge. Vilverin est une ruine construite par les
-          Ayléides, d’anciens elfes disparus, au bord du lac Rumare, à une journée du bastion. L’Empire y a
+          Ayléides, d’anciens elfes disparus, au bord du lac Rumare, celui qui entoure la Cité impériale, à une journée du bastion. L’Empire y a
           installé un dépôt où il range les objets dangereux ou gênants, puis il l’a presque
           oublié. <Pnj slug="vault-warden-hestor-valens">Hestor Valens</Pnj> le garde depuis dix-neuf ans avec
           deux jeunes recrues. C’est un homme de soixante ans, droit et lent, qui note tout ce qui se passe dans
@@ -232,8 +232,7 @@ export default function Page() {
         </p>
         <p>
           Il y a deux façons d’éviter le combat. On peut débrancher les fils dans le bon ordre, avec un test de
-          Savoir (Ayléides ou Dwemers) ou d’Altération DD 14. On peut aussi créer une lumière magique à la place
-          du coffret. Elle coûte 3 de Magie et dure dix minutes, ce qui laisse le temps de ressortir.
+          Savoir (Ayléides ou Dwemers) ou d’Altération DD 14. Si le test est raté, la lumière s’éteint et les morts se lèvent. On peut aussi créer une lumière magique, qui remplace celle des cristaux quand on prend le coffret. Elle coûte 3 de Magie et dure dix minutes, ce qui laisse le temps de ressortir.
         </p>
       </BookSection>
 
@@ -308,11 +307,9 @@ export default function Page() {
           Leur officière porte un masque de cuivre contre les insectes. Elle donne deux ou trois ordres d’une
           voix égale, elle ajuste ses gants, et les joueurs la reconnaîtront sans doute avant que vous ne la
           nommiez. C’est la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, qui avait attaqué le fort
-          Brisegrès au scénario 1, la nuit de leur évasion. Elle a mal fini cette mission, et ses chefs l’ont
+          Brisegrès au scénario 1, la nuit de leur évasion. Elle avait l’ordre de ne laisser aucun témoin en vie, les personnages lui ont échappé, et ses chefs l’ont
           punie en l’envoyant dans ce marais. Elle doit rapporter les plaques à l’archimage Vaelion Sul, le
-          grand ennemi de la campagne. Il a son propre vaisseau, l’Oiseau du soleil, et il en a besoin pour les
-          mêmes raisons que les personnages.
-        </p>
+          grand ennemi de la campagne. Il a son propre vaisseau, l’Oiseau du soleil, et il a besoin de ce verre, lui aussi, pour garder de l’air à bord. Si Larethil est morte plus tôt dans la campagne, prenez une autre officière, qui fera la même offre. </p>
         <p>
           « Je me demandais si ce serait vous, dit-elle en voyant arriver les personnages. J’ai lu tellement de
           rapports à votre sujet. » Elle regarde les pêcheurs, puis l’eau noire. « Il y a six plaques de verre.
@@ -368,10 +365,8 @@ export default function Page() {
           se sert de sa main gauche.
         </p>
         <p>
-          Au deuxième retour (DD 13), une plaque de la carte du ciel a été décalée d’un cheveu, assez pour faire
-          dévier le navire. Dans le registre, la ligne qui parle de cette plaque a été réécrite. L’encre a bavé,
-          comme il arrive aux gauchers, dont la main frotte ce qu’ils viennent d’écrire.
-        </p>
+          Au deuxième retour (DD 13), la carte du ciel, qu’on vient de fixer près de la barre, a été décalée d’un cheveu, assez pour faire dévier le navire. Dans le registre, la ligne qui note son arrivée a été réécrite. L’encre a bavé,
+          comme il arrive aux gauchers, dont la main frotte ce qu’ils viennent d’écrire. Si le groupe n’a pas encore rapporté la carte, échangez ce sabotage avec le suivant et gardez les DD dans l’ordre. </p>
         <p>
           Au troisième retour (DD 14), l’un des signes magiques qui protègent la coque a été tracé à l’envers,
           de droite à gauche. De plus, quelqu’un a mis de l’eau dans le tonique qui aide les mages à garder leur

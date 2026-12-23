@@ -58,9 +58,7 @@ export default function Page() {
       <BookSection title="Trois jours à attendre">
         <p>
           Racontez rapidement les trois journées d’attente. L’entrepôt est gardé et il faut une autorisation
-          pour l’ouvrir. Si le groupe a des papiers signés par la légate Serena Aquilios ou par le conseiller
-          Daro, deux de ses alliés possibles du scénario 8, on lui promet d’ouvrir le quatrième jour, quand la
-          confirmation arrivera de la capitale. S’il n’a pas de papiers, on refuse.
+          pour l’ouvrir. Si le groupe a des papiers fournis par l’un de ses alliés du scénario 8, la légate Serena Aquilios ou le conseiller Daro par exemple, on lui promet d’ouvrir le quatrième jour, quand la confirmation arrivera de la capitale. S’il est venu sans allié et sous un faux nom, on refuse. Il lui reste à chercher un moyen d’entrer, et l’un d’eux est donné plus bas, dans « La dernière soirée ».
         </p>
         <p>
           C’est le <Pnj slug="captain-olvar-reet">capitaine Olvar Reet</Pnj>, le commandant du port, qui leur
@@ -85,7 +83,7 @@ export default function Page() {
           <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> peut également reparaître. C’est le
           mercenaire que le Thalmor avait payé, au scénario 7, pour prendre leurs trouvailles aux personnages.
           S’il les a quittés en bons termes, il vient se battre à leurs côtés le jour de l’attaque, et
-          l’escouade commencera la bataille avec 1 point de Moral de plus. S’il leur en veut, il travaille
+          l’escouade commencera la bataille avec 1 point de Moral de plus. Le Moral est un compteur qui mesure le courage des miliciens, et vous vous en servirez pendant l’assaut. S’il leur en veut, il travaille
           toujours pour le Thalmor, et c’est lui qui commandera la petite troupe chargée de voler la caisse. On
           pourra encore le convaincre de changer de camp en lui offrant mieux.
         </p>
@@ -163,7 +161,7 @@ export default function Page() {
         <p>
           Vaelion Sul est un archimage du Thalmor, et c’est le grand adversaire de la campagne. Les personnages
           ont pu lire son nom au bas d’un ordre, dans le dossier secret du scénario 1. Sa dernière phrase, « Le
-          ciel n’attend pas les empires », figurait aussi dans l’ordre de tuer les témoins donné à Cassian. Si
+          ciel n’attend pas les empires », figurait aussi au scénario 7, dans l’ordre écrit que le mercenaire Cassian avait reçu et qui commandait de tuer les témoins. Si
           les joueurs ne font pas le lien, dites-le-leur.
         </p>
         <p>
@@ -268,15 +266,17 @@ export default function Page() {
           s’enfuir et se battre afin d’atteindre la dernière machine.
         </p>
         <p>
-          Chaque baliste encore en état fait perdre 1 point de Moral à l’escouade qui défend la porte sous les
-          ordres de Dalia ou de Tarn. Si les trois fonctionnent encore, la porte et les quais sont perdus.
+          Voyez ensuite ce que cela change à la porte. Si tout le groupe est parti sur la digue, c’est Dalia ou Tarn qui défend la porte, et vous ne jouez pas les vagues d’assaut. La porte tient dès qu’une baliste au moins est détruite. Si les trois fonctionnent encore, la porte et les quais sont perdus. </p>
+        <p>
+          Si le groupe s’est séparé, l’équipe de la porte joue les trois vagues, puis l’escouade perd 1 point de
+          Moral pour chaque baliste encore en état. Si personne n’est allé sur la digue, ne retirez rien. Les
+          balistes tirent, mais la difficulté des vagues en tient déjà compte.
         </p>
       </BookSection>
 
       <BookSection title="La halle aux filets">
         <p>
-          Voici la scène que tout le reste prépare. Elle arrive au plus fort de l’assaut, que les personnages
-          soient à la porte ou sur la digue, car on voit tout le port des deux endroits. Cinq hommes du Thalmor
+          Voici la scène que tout le reste prépare. Lancez-la à la porte juste après la troisième vague, avant que l’officier n’attaque, ou sur la digue quand le sort des balistes est réglé. On voit tout le port des deux endroits, et de la digue on revient au quai en barque. L’officier attaquera ensuite ceux qui sont restés à la porte. S’il n’y a plus personne, Dalia ou Tarn le repousse, et vous passez ce combat. Cinq hommes du Thalmor
           débarquent d’une chaloupe à l’extrémité nord du quai. Ils ne s’occupent pas du tout de la bataille.
           Ils marchent tranquillement jusqu’à l’entrepôt numéro 7 et en forcent la porte. Ils viennent prendre
           la pierre d’éthérium.

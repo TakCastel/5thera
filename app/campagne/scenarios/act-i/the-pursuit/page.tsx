@@ -56,7 +56,7 @@ export default function Page() {
           Les soldats de l’Empire s’y ajoutent si le groupe s’est fait un ennemi du <Pnj slug="captain-rorik-varo">capitaine Varo</Pnj>, qui commandait le fort, en le volant, en l’attaquant ou en échouant à le convaincre. Varo prend alors les évadés pour des complices de l’attaque et il envoie ses derniers hommes valides. Quatre d’entre eux ont trouvé la bonne piste. Ils sont furieux, parce qu’un de leurs camarades, Marcus, vient de mourir et qu’ils croient que les évadés l’ont tué. Si au contraire les personnages ont convaincu Varo qu’ils avaient le même ennemi, il a envoyé exprès ses soldats du mauvais côté de la montagne.
         </p>
         <p>
-          <Pnj slug="srifa">S’rifa</Pnj>, la contrebandière khajiite de la cellule d’en face, guide le groupe si on l’a libérée et bien traitée. Elle a fait ce trajet des dizaines de fois avec des ballots de marchandises sur le dos. Une fois dans la nuit, au moment que les joueurs choisiront, ses conseils leur donneront +2 à un test. Si on l’a trompée ou laissée dans sa cellule, elle s’est échappée sans eux et fait la même route toute seule, un peu plus loin dans le noir.
+          <Pnj slug="srifa">S’rifa</Pnj>, la contrebandière de la cellule d’en face, guide le groupe si on l’a libérée et bien traitée. C’est une Khajiite, une femme-chat, et elle dit son nom au lieu de dire « je ». Elle a fait ce trajet des dizaines de fois avec des ballots de marchandises sur le dos. Une fois dans la nuit, au moment que les joueurs choisiront, ses conseils leur donneront +2 à un test. Si on l’a trompée ou laissée dans sa cellule, elle s’est échappée sans eux et fait la même route toute seule, un peu plus loin dans le noir.
         </p>
         <p>
           <Pnj slug="ammar-al-rihad">Ammar</Pnj>, le prisonnier qui avait volé le dossier au Thalmor, est là si les personnages l’ont arraché à ses gardiens. Il a deux côtes cassées et il a besoin d’un bras pour marcher : celui qui le soutient subit -2 à ses tests d’Athlétisme. Il refuse en revanche qu’on le porte. Il a honte de ralentir des gens qui ont risqué leur vie pour lui, et il s’excuse à peu près chaque fois qu’il trébuche.
@@ -98,7 +98,7 @@ export default function Page() {
           La crête est le chemin le plus rapide. Un test réussi y fait gagner 2 de Distance au lieu de 1. En revanche, les soldats auront aperçu des silhouettes, et il sera plus difficile de leur échapper quand ils fouilleront les collines, plus tard dans la nuit.
         </p>
         <p>
-          La ravine est le chemin le plus discret. Elle passe juste sous le rocher où Larethil s’est installée pour donner ses ordres. Si le test est réussi, le groupe l’entend parler sans courir de risque : jouez tout de suite la conversation qui se trouve dans « Quand les sifflets s’arrêtent », un peu plus loin.
+          La ravine est le chemin le plus discret. Elle passe juste sous le rocher où Larethil s’est installée pour donner ses ordres. Si le test est réussi, le groupe l’entend parler sans courir de risque : jouez tout de suite la conversation qui se trouve dans « Quand les sifflets s’arrêtent », un peu plus loin. Comme il est plus tôt dans la nuit, Elyndor annonce alors trois heures avant le jour, et non deux.
         </p>
         <p>
           Le lit de la rivière est le chemin le plus facile et aussi le plus long. Personne n’aura le temps de souffler avant l’aube. D’habitude, dix minutes de repos après un combat rendent un peu de Santé et de Magie. Cette nuit, un groupe passé par la rivière n’y aura pas droit.
@@ -124,7 +124,7 @@ export default function Page() {
           Les quatre légionnaires se retournent alors contre le Thalmor pour venger leur camarade. Cela retarde la poursuite et le groupe gagne aussi 1 de Distance. Mais ils sont fatigués et moins nombreux. Les personnages entendent le combat dans la pente, qui ne dure pas longtemps, et un ou deux de ces soldats y laissent la vie.
         </p>
         <p>
-          Si Varo n’a envoyé personne de ce côté, ce sont deux éclaireurs du Thalmor, partis en avant pour chercher des traces. Ils ne sont pas certains d’avoir trouvé la bonne piste, et un bruit de pierres sur l’autre versant suffit à les éloigner. Un sort mineur d’Illusion, à DD 10, peut créer ce bruit et fait gagner 1 de Distance.
+          Si Varo n’a envoyé personne de ce côté, ce sont deux éclaireurs du Thalmor, partis en avant pour chercher des traces. Ils ne sont pas certains d’avoir trouvé la bonne piste, et un bruit de pierres sur l’autre versant suffit à les éloigner. On peut lancer des pierres ou créer ce bruit avec un sort mineur d’Illusion, à DD 10 dans les deux cas. Si cela marche, le groupe gagne 1 de Distance.
         </p>
         <p>
           Les joueurs préféreront peut-être leur tendre une embuscade. La bagarre leur prend du temps et réduit la Distance de 1, mais elle leur rapporte une cape elfique. À Puits-Maigre, le forgeron Hadring, qui déteste le Thalmor, acceptera cette cape comme paiement pour leur fournir des armes et des armures.
@@ -139,7 +139,7 @@ export default function Page() {
           C’est un test de groupe : chacun lance les dés, et il faut que la moitié des personnages réussisse. La difficulté est de 12, ou de 13 s’ils sont passés par la crête et qu’on a vu leurs silhouettes. Demandez à chacun où il s’est caché et contre qui il est serré.
         </p>
         <p>
-          Ceux qui réussissent sont assez près pour entendre Larethil, qui s’est arrêtée à une dizaine de pas. Elle parle avec l’<Pnj slug="operative-elyndor">agent Elyndor</Pnj>, l’espion qui fouillait la salle des casiers au fort, ou avec un autre officier s’il est mort. Un groupe passé par la ravine a déjà surpris cette conversation, et vous n’avez pas à la rejouer.
+          Ceux qui réussissent sont assez près pour entendre Larethil, qui s’est arrêtée à une dizaine de pas. Elle est descendue de son rocher pour suivre la fouille. Elle parle avec l’<Pnj slug="operative-elyndor">agent Elyndor</Pnj>, l’espion qui fouillait la salle des casiers au fort, ou avec un autre officier s’il est mort. Un groupe passé par la ravine a déjà surpris cette conversation, et vous n’avez pas à la rejouer.
         </p>
         <p>« Combien de temps encore ? » demande-t-elle.</p>
         <p>« Deux heures avant qu’il fasse jour. Un peu moins, si vous voulez que nous ayons repassé la frontière. »</p>
@@ -209,7 +209,7 @@ export default function Page() {
           Les personnages ont passé la nuit à se tirer par le bras et à se faire la courte échelle, et certains ne savent toujours pas comment s’appelle celui qui les a aidés. Proposez à chaque joueur de poser une question au personnage de son voisin. Quand la conversation retombe, demandez qui prend le premier tour de garde et qui arrive à dormir. Si le groupe a le dossier, c’est aussi le premier endroit calme pour ouvrir l’étui et lire les trois feuillets.
         </p>
         <p>
-          S’il l’a perdu au fort, c’est le moment où S’rifa peut avouer qu’elle en a sauvé une partie. Pendant l’évasion, elle a fait glisser hors de l’étui le feuillet qui donne la position d’une ruine appelée l’Airain creux, et elle l’a caché dans sa veste. Si elle accompagne le groupe, elle a du mal à tenir en place. Un test de Perception DD 12 permet de remarquer qu’elle touche sans arrêt la doublure de sa veste.
+          Si le groupe a perdu le dossier au fort, c’est le moment où S’rifa peut avouer qu’elle en a sauvé une partie. Pendant l’évasion, elle a fait glisser hors de l’étui le feuillet qui donne la position d’une ruine appelée l’Airain creux, et elle l’a caché dans sa veste. Si elle accompagne le groupe, elle a du mal à tenir en place. Un test de Perception DD 12 permet de remarquer qu’elle touche sans arrêt la doublure de sa veste.
         </p>
         <p>« Quoi ? dit-elle quand on la regarde. S’rifa a froid, c’est tout. »</p>
         <p>

@@ -209,7 +209,7 @@ c.texte(27.8, 18.75, 'au centre de la salle', 14, italique=True); c.numero(25.4,
 LEGENDE = [
     (1, 'La plaine de cendre', 'Le vaisseau est posé ici, en plein vide. Des traces de pas vieilles de plusieurs siècles, dont des pieds d’enfants, mènent vers le nord et la porte.', False),
     (2, 'Le rebord du cratère', 'Une longue crête de roche. À l’ouest de la porte, le sol tombe vers l’intérieur du cratère : c’est là que Vedran décolle et dérive.', False),
-    (3, 'La porte sous la cendre', 'Trois mètres de large, décorée de deux lunes. Le fragment l’ouvre aussitôt, mais Vaelion voit la lumière. Dégagée à la main, elle coûte un cran d’air et personne ne la remarque.', False),
+    (3, 'La porte sous la cendre', 'Trois mètres de large, décorée de deux lunes. Le fragment l’ouvre aussitôt, mais l’archimage Vaelion voit la lumière depuis son navire. Dégagée à la main, elle coûte un cran d’air et personne ne la remarque.', False),
     (4, 'Le couloir en pente', 'Trente mètres vers le nord, coupés par trois fosses qu’il faut sauter. Deux gardes morts font leur ronde entre la première et la troisième. Leur mot de passe est « Relève ».', False),
     (5, 'L’observatoire', 'Une salle ronde de vingt mètres sous une coupole. Quand on termine la mesure de l’instrument central, il montre Nirn, le Numidium et le navire de Vaelion.', False),
     (6, 'Le dortoir', 'Derrière une porte très basse, à l’ouest. Quarante hamacs, et le fantôme de Jazhira assis sous la fresque du fond. Pas d’autre issue.', False),
@@ -217,4 +217,4 @@ LEGENDE = [
     (8, 'La porte ronde', 'En bas de quelques marches, sous l’instrument. Si l’on aligne ses anneaux, on pourra la refermer derrière soi. Si on la force, elle reste ouverte.', False),
     (9, 'Le haut du puits', 'Juste derrière la porte ronde, sous le sol de l’observatoire. C’est le début du plan du scénario 14.', True),
 ]
-SIGNES = 'G : garde mort au casque vide. J : Jazhira. V : l’endroit où Vedran glisse, avec sa dérive en pointillé rouge. Rond en pointillé : le puits, sous le sol de l’observatoire. Les noms du dortoir et de la serre, les hamacs et les cristaux n’apparaissent pas sur le plan des joueurs.'
+SIGNES = 'G : garde mort au casque vide. J : le fantôme de Jazhira. V : l’endroit où Vedran, l’un des compagnons du groupe, glisse, avec sa dérive en pointillé rouge. Rond en pointillé : le puits, sous le sol de l’observatoire. Les noms du dortoir et de la serre, les hamacs et les cristaux n’apparaissent pas sur le plan des joueurs.'

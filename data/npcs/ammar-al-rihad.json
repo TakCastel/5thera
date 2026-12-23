@@ -26,12 +26,12 @@
   "secrets": [
     "Le dossier montre que toutes les pièces dwemers partent vers un même chantier, sur la côte d’Alinor, la capitale des Hauts-Elfes. Ammar ignore ce qu’on y construit. Vous, vous savez que c’est le Numidium, un colosse de métal.",
     "Il connaît deux personnes qui peuvent aider les personnages à l’acte II : Celinne Fairmont, archiviste à Haltevoie, et Salim Jarin, courtier sur le port de Sentinelle. Il leur a surtout écrit et ne les a presque jamais vues.",
-    "Il cache dans sa manche la moitié d’un bâtonnet d’os fendu en deux, qu’on appelle une taille d’os. Deux amis en gardent chacun une moitié, et quand elles s’emboîtent, ils savent qu’ils peuvent se faire confiance. Celinne et Salim reconnaîtront la sienne."
+    "Il cache dans sa manche la moitié d’un bâtonnet d’os fendu en deux. Deux amis en gardent chacun une moitié, et quand elles s’emboîtent, ils savent qu’ils peuvent se faire confiance. Celinne et Salim reconnaîtront la sienne."
   ],
   "useInPlay": [
     "Au scénario 1, les soldats du Thalmor le tiennent à genoux au milieu de la cour du fort. Les joueurs doivent décider s’ils prennent des risques pour sauver un inconnu, et lui-même leur crie d’emporter plutôt le dossier.",
     "Au scénario 3, s’il est libre, il raconte toute son histoire au groupe et lui donne les noms de Celinne et de Salim. Il quitte ensuite la région, caché dans un chariot du marchand Ra’zzir.",
-    "Si les personnages ne le sauvent pas, Larethil, l’officière du Thalmor, l’emmène vivant. Il a le temps de leur lancer sa taille d’os. Ce sont alors la contrebandière S’rifa ou le faussaire Riven Sloane qui leur donneront les deux noms."
+    "Si les personnages ne le sauvent pas, Larethil, l’officière du Thalmor, l’emmène vivant. Il a le temps de leur lancer son bâtonnet d’os. Ce sont alors la contrebandière S’rifa ou le faussaire Riven Sloane qui leur donneront les deux noms."
   ],
   "hooks": [
     "S’il est prisonnier, le Thalmor l’emmène vers Alinor pour l’interroger. Des joueurs qui regrettent de l’avoir laissé peuvent chercher à le retrouver.",

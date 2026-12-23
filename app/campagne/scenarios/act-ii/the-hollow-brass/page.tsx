@@ -76,8 +76,7 @@ export default function Page() {
       <BookSection title="Avant de descendre">
         <p>
           Regardez d’abord où en est l’Avance. C’est le nombre de jours que le groupe a gagnés sur les éclaireurs du Thalmor,
-          compté au scénario 5. À 2 ou plus, il est seul dans la montagne et il aura le temps de préparer sa sortie. À 1, on
-          aperçoit des feux de camp dans la vallée. À 0 ou moins, des cordes toutes neuves pendent déjà au bord du puits. Les
+          compté au scénario 5. À 2 ou plus, il est seul dans la montagne. Les mercenaires arriveront pendant qu’il explore, et ils ne seront que trois. À 1, on aperçoit des feux de camp dans la vallée. À 0 ou moins, des cordes toutes neuves pendent déjà au bord du puits. Les
           éclaireurs qui les ont posées sont cachés sur la crête et regardent les personnages descendre sans se montrer. Cela
           les arrange que d’autres aillent prendre les risques à leur place, puisqu’il suffira de les attendre à la sortie.
         </p>
@@ -455,8 +454,7 @@ export default function Page() {
         </p>
         <p>
           Si les joueurs ne pensent pas à Yara, relisez-leur la phrase du journal, « quand les deux lunes n’en font qu’une ».
-          Montrez-leur aussi que chaque rail a une butée usée, et que les deux butées sont du même côté. Un Khajiit, dont le
-          peuple vit au rythme des lunes, comprend tout de suite.
+          Montrez-leur aussi que chaque rail a une butée usée, et que les deux butées sont du même côté. Un personnage khajiit, dont le peuple vit au rythme des lunes, comprend tout de suite.
         </p>
         <p>
           On peut également forcer le cadre avec un test de Crochetage DD 14. En cas d’échec, la tablette vient quand même, mais
@@ -487,8 +485,7 @@ export default function Page() {
         <p>
           La deuxième est d’arracher le cristal et de courir. Le Bruit passe aussitôt à 3 et le second centurion sort de son
           tunnel, juste devant la porte basse. Heureusement, une trappe s’ouvre dans le mur sud de l’atelier, au-dessus de cette
-          porte. Elle se déverrouille seulement de l’intérieur et donne sur la passerelle. De là, on repart par le boyau jusqu’au
-          carrefour, où le centurion est trop gros pour suivre. Ceux qui portent une armure lourde devront l’abandonner. Les
+          porte. Elle se déverrouille seulement de l’intérieur et donne sur la passerelle. De là, on repart par le boyau jusqu’au carrefour, et le centurion est trop gros pour s’y glisser. La porte du boyau s’est bloquée en position ouverte au moment où le cristal a quitté son berceau, même si le groupe était arrivé par un autre chemin. Ceux qui portent une armure lourde devront l’abandonner. Les
           pièges garderont assez de pression pour fonctionner jusqu’à l’aube.
         </p>
         <p>

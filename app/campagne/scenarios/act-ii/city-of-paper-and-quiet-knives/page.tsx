@@ -97,8 +97,7 @@ export default function Page() {
           <p>
             Si vous voulez faire sentir la présence du Thalmor avant de le montrer, placez sur le chemin du groupe le
             scribe <Pnj slug="scribe-pellan-wyr">Pellan Wyr</Pnj>, qui travaille avec Celinne. Il se plaint à qui veut l’entendre
-            qu’en une seule nuit, des inconnus ont mis neuf rayons de ses archives sous réserve, et qu’il n’a plus le droit d’y
-            toucher. Tous parlent des Dwemers ou des lunes.
+            qu’en une seule nuit, des inconnus ont fait réserver neuf rayons entiers de ses archives, et qu’il n’a plus le droit d’y toucher. Tous parlent des Dwemers ou des lunes.
           </p>
           <p>
             Dans cette ville, on obéit aux gens qui ont un titre ou un document tamponné. Un faux papier crédible donne +2 en
@@ -108,7 +107,7 @@ export default function Page() {
         </RuleBox>
         <RuleBox title="Sentinelle, où le Thalmor se cache aussi" label="Au choix">
           <p>
-            Pendant la Grande Guerre, il y a une génération, le Domaine aldmeri a envahi Lenclume. L’Empire a fini par signer la
+            Pendant la Grande Guerre, il y a deux générations, le Domaine aldmeri a envahi Lenclume. L’Empire a fini par signer la
             paix et l’abandonner. Les Rougegardes, eux, ont continué à se battre et ont chassé les Hauts-Elfes tout seuls.
             Aucun justicier n’a le droit de mettre les pieds ici. Les agents se font donc passer pour des savants ou pour des
             acheteurs d’antiquités, et comme ils paient bien, on évite de leur poser trop de questions.
@@ -180,7 +179,7 @@ export default function Page() {
           Les joueurs peuvent donc lui mentir, avec le test décrit dans « En jeu ». Ils peuvent aussi le payer, et il écrit alors
           ce qu’on lui dicte. Il a l’habitude, on le lui propose toutes les semaines. Seulement, il garde pour lui une seconde
           page, avec une description fidèle des voyageurs, et il la vend à qui en offre un bon prix. Le Thalmor finira par
-          l’acheter. Si les personnages l’apprennent, par exemple grâce à Pip, le garçon de courses de l’auberge, ils peuvent la racheter avant lui. Cela compte comme faire « corriger » un registre, et l’Attention baisse de 1.
+          l’acheter. Si les personnages apprennent que cette page existe, par exemple grâce à Pip, le garçon de courses de l’auberge, ils peuvent l’acheter avant le Thalmor. Cela compte comme faire « corriger » un registre, et l’Attention baisse de 1.
         </p>
       </BookSection>
 
@@ -319,7 +318,7 @@ export default function Page() {
 
       <BookSection title="La réunion">
         <p>
-          Elle a lieu le lendemain, une heure après le coucher du soleil. Les personnages n’y sont évidemment pas invités et doivent
+          La réunion secrète du Thalmor a lieu le lendemain, une heure après le coucher du soleil. Les personnages n’y sont évidemment pas invités et doivent
           trouver un endroit d’où écouter. Deux soldats du Thalmor en manteau civil gardent la rue.
         </p>
         <p>
@@ -371,7 +370,7 @@ export default function Page() {
           « Moi, j’aimerais bien qu’on se presse un peu, dit l’Impérial. J’ai des hommes à nourrir. On va chercher quoi, au juste, dans cette ruine ? »
         </p>
         <p>
-          « Des objets dwemers, capitaine. Vous aurez la liste avant de partir. L’Airain creux n’a jamais été pillé, et le chantier d’Alinor attend. »
+          « Des objets dwemers, capitaine. Vous aurez la liste avant de partir. L’Airain creux n’a jamais été pillé, et le chantier d’Alinor attend. Trois guides du col partent demain repérer l’entrée. Vous n’aurez qu’à suivre. »
         </p>
         <p>
           « Et si on ne trouve rien ? »
@@ -415,7 +414,7 @@ export default function Page() {
           ils vont voir. Vous, vous restez ici cette nuit, et vous notez qui sort. »
         </p>
         <p>
-          À 6, des soldats les attendent déjà au pied de la maison, et vous passez à la scène suivante.
+          À 6, des soldats les attendent déjà en bas, devant la porte, et vous passez à la scène suivante.
         </p>
       </BookSection>
 
@@ -440,8 +439,7 @@ export default function Page() {
           suivra pour voir où ils vont.
         </p>
         <p>
-          Ils peuvent donner à Syllandil un feuillet du dossier. Il tient parole et les laisse partir. Seulement, en lisant
-          celui-là, il devinera ce qu’ils ont appris dans les deux autres.
+          Ils peuvent donner à Syllandil un feuillet du dossier. Il tient parole et les laisse partir. Seulement, le groupe perd ce feuillet, et Syllandil a maintenant la preuve qu’ils ont eu tout le dossier en main. Il sait donc qu’ils ont entendu parler du chantier d’Alinor et de l’Airain creux.
         </p>
         <p>
           Ils peuvent dénoncer quelqu’un. Des soldats iront chercher cette personne la nuit même. S’il s’agit du contact, il sera

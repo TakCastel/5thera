@@ -161,4 +161,4 @@ LEGENDE = [
     (12, 'Les murs gravés', 'Les phases des lunes s’y allument et montrent jusqu’où tourner chaque anneau.', False),
     ('P', 'Le portail ennemi', 'Il s’ouvre contre le mur nord, derrière la colonne, au deuxième tour de Vaelion. Seuls ses renforts passent par là. Pour le fermer : Athlétisme, Altération ou Conjuration DD 15.', True),
 ]
-SIGNES = 'V : Vaelion Sul. G : ses gardes (Larethil remplace l’un d’eux si elle a survécu). Flèches rouges : sens des lames quand elles tournent. Au quatrième tour, l’Oiseau du soleil tire sur toute la salle, et si le vaisseau du groupe ne s’interpose pas, le plafond s’effondre en partie.'
+SIGNES = 'V : Vaelion Sul. G : ses gardes (la justicière Larethil remplace l’un d’eux si elle a survécu). Flèches rouges : sens des lames quand elles tournent. Au quatrième tour, l’Oiseau du soleil, le navire de Vaelion, tire sur toute la salle, et si le vaisseau du groupe ne s’interpose pas, le plafond s’effondre en partie.'

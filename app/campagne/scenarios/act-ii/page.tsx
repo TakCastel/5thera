@@ -43,7 +43,7 @@ export default function Page() {
         <p>
           Après les courses et les incendies de l’acte précédent, le rythme change. On commence par une enquête, avec des
           auberges, des registres et des gens qu’il faut convaincre de parler. Puis on prend la route des montagnes, on descend
-          dans une ruine dwemer, et l’on en ressort avec les plans d’un vaisseau conçu pour quitter Nirn, le monde où vivent les personnages.
+          dans la ruine, et l’on en ressort avec les plans d’un vaisseau conçu pour quitter Nirn, le monde où vivent les personnages.
         </p>
         <ALire>
           <p>
@@ -181,11 +181,10 @@ export default function Page() {
           scénario 7. Vous savez, vous, que ce géant est le Numidium. Eux ne l’apprendront qu’à l’acte III.
         </p>
         <p>
-          S’il leur manque un des trois objets, le scénario 7 explique où ils pourront le retrouver. Même avec le seul journal, ils
+          S’il leur manque un des trois objets rapportés de la ruine, la tablette des plans, le journal ou le fragment, le scénario 7 explique où ils pourront le retrouver. Même avec le seul journal, ils
           ont une bonne raison d’aller à la Cité impériale, la capitale de l’Empire. Plusieurs personnes influentes y ont entendu
           parler de leur découverte et voudront les recevoir.
-          Pendant le trajet, glissez quelques conversations d’auberge. On y parle de soldats que l’Empire recrute en vitesse, et des étoiles qui
-          brillent trop fort depuis quelque temps.
+          Pendant le trajet, glissez quelques conversations d’auberge. On y parle des soldats que l’Empire recrute en vitesse, parce que la guerre approche, et des astrologues qui annoncent la fin de l’ère sans réussir à se mettre d’accord sur la date.
         </p>
       </BookSection>
     </BookPage>

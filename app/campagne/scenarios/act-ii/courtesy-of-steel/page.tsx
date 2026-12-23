@@ -58,13 +58,12 @@ export default function Page() {
           scénarios 5 et 6. À 2 ou plus, Cassian est venu en éclaireur, avec deux personnes seulement :{' '}
           <Pnj slug="mercenary-mage-linneve">Linneve</Pnj>, sa mage, et{' '}
           <Pnj slug="mercenary-archer-tomas-rell">Tomas Rell</Pnj>, son archer. À 1, ajoutez un homme de main. À 0 ou moins,
-          ajoutez-en deux. S’il n’y a que trois joueurs à votre table, retirez un homme de main, ou bien Linneve s’il n’y en a
+          ajoutez-en deux. S’il n’y a que deux ou trois joueurs à votre table, retirez un homme de main, ou bien Linneve s’il n’y en a
           aucun.
         </p>
         <p>
           Au scénario 4, les personnages ont pu espionner une réunion secrète du Thalmor en ville. Cassian y était. Ceux qui l’ont
-          vu reconnaissent son foulard et sa chevalière, gravée de trois plumes autour d’un œil, la marque de ceux qui dirigent
-          le projet du Thalmor. S’ils lui disent en face pour qui il travaille, il perd son assurance, parce qu’il en a honte.
+          vu reconnaissent son foulard et sa chevalière, gravée de trois plumes autour d’un œil, la marque de ceux qui dirigent le projet du Thalmor. Ce sont eux qui lui ont prêté cette bague, pour prouver qu’il agit en leur nom. S’ils lui disent en face pour qui il travaille, il perd son assurance, parce qu’il en a honte.
           Le groupe gagne alors +2 à son premier test de Discours avec lui. Pensez aussi à proposer aux joueurs de souffler avant de sortir, s’ils ne l’ont pas fait depuis leur dernier combat. Dix minutes de pause rendent 1d6 de Santé et 2 de Magie.
         </p>
         <p>
@@ -131,11 +130,10 @@ export default function Page() {
           plateau et l’on s’engage dans le goulet. En Hauteroche, donc si vous jouez Haltevoie, il est plein de boue et de
           brouillard, et l’on tire au jugé au-delà de dix pas. En Lenclume, du côté de Sentinelle, la pierre est sèche et le
           soleil se couche à l’ouest, derrière les mercenaires. Il éblouit ceux qui descendent, à moins qu’ils ne parviennent à
-          passer de l’autre côté. On ne peut monter sur la corniche de Tomas que par un bout, et les cailloux y roulent sous les
-          pieds. C’est avec cette sortie que la scène est la plus longue, car Cassian vient parler avant de tirer son épée.
+          passer de l’autre côté. D’en bas, on ne peut monter sur la corniche de Tomas que par son bout ouest, et les cailloux y roulent sous les pieds. C’est avec cette sortie que la scène est la plus longue, car Cassian vient parler avant de tirer son épée.
         </p>
         <p>
-          La grande porte débouche juste au-dessus de la corniche, d’où l’on descend ensuite dans le goulet par une rampe taillée dans la roche. Cassian a vu cette porte de l’extérieur, il la croit condamnée et
+          La grande porte s’ouvre dans la falaise, juste au-dessus de la corniche. Une rampe taillée dans la roche descend de la porte jusqu’à cette corniche, et l’on rejoint ensuite le bas du goulet par les cailloux de son bout ouest. Cassian a vu cette porte de l’extérieur, il la croit condamnée et
           il n’y a mis personne. Le groupe arrive donc dans le dos de Tomas. S’il réussit un test de Furtivité DD 12, il peut
           attaquer en premier, avec +1d6 dégâts, ou bien interpeller le capitaine depuis les hauteurs. Comme son archer est
           alors à la merci des personnages, ils ont +2 en Discours.

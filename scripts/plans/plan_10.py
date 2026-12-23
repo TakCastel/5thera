@@ -207,17 +207,17 @@ LEGENDE = [
     (5, 'La cuisine et le garde-manger', 'Un escalier intérieur monte aux chambres.', False),
     ('5a', 'Les chambres', 'À l’étage, au-dessus de la cuisine. Une par personnage, plus un dortoir.', False),
     ('6a', 'La salle commune', 'Au rez-de-chaussée du bâtiment principal. Le conseil du soir s’y tient.', False),
-    ('6b', 'Les deux petites pièces', 'Les témoins d’Irius y attendent. La cloison est mince : le vieux guetteur (G) entend tout si le groupe livre la déserteuse.', False),
+    ('6b', 'Les deux petites pièces', 'Les témoins d’Irius y attendent. La cloison est mince : le vieux guetteur (G) entend tout si le groupe livre la soldate qui a déserté.', False),
     ('6c', 'L’escalier de la cale', 'Au fond de la salle commune. Il arrive en bas à côté de la table 8b.', False),
     (7, 'Le bureau d’Irius', 'À l’étage du bâtiment principal, à côté de l’administration du chantier. Si Vaelor connaît le bastion, sa lettre est posée ici, alors que la porte est fermée à clé.', False),
-    (8, 'La cale sèche', 'Immense cave creusée sous la cour, haute de quinze pas. Le vaisseau y pend à des chaînes, entre deux échafaudages. Au scénario 10, il n’y a encore que la carcasse du dirigeable.', False),
+    (8, 'La cale sèche', 'Immense cave creusée sous la cour, haute de quinze pas. Le vaisseau y pend à des chaînes, entre deux échafaudages. Au scénario 10, il n’y a encore que la carcasse du navire dwemer.', False),
     ('8a', 'Le tableau d’outils', 'Contre le mur ouest. Au scénario 11, on y trouve le compas rangé à l’envers.', False),
-    ('8b', 'La table du registre', 'Au pied de l’escalier. C’est la place de Lucan. Au scénario 11, on y trouve la ligne à l’encre bavée.', False),
+    ('8b', 'La table du registre', 'Au pied de l’escalier. C’est la place de Lucan, l’employé qui sabote le vaisseau. Au scénario 11, on y trouve la ligne à l’encre bavée.', False),
     ('8c', 'Le mur du fond', 'Une lune peinte, et les jours comptés à la craie.', False),
     ('8d', 'La niche', 'Fermée à clé. Le fragment de l’Airain creux y est rangé dans son coffret de plomb.', False),
     (9, 'L’auberge du pont', 'Sur la route du retour, au bord de la Strid. Le genou du géant apparaît au-dessus du pont.', False),
     (10, 'Skingrad', 'Les vignes où semer les espions, et la chapelle où Vaelor (V) vient prendre leurs messages à la nuit tombée.', False),
 ]
-SIGNES = ('Croix rouges : la lettre de Vaelor sur le bureau d’Irius, les deux indices contre le saboteur dans la cale et, sur la route, l’endroit où le géant apparaît. '
+SIGNES = ('Croix rouges : la lettre de Vaelor, l’agent du Thalmor, sur le bureau d’Irius, les deux indices contre le saboteur dans la cale et, sur la route, l’endroit où le géant apparaît. '
           'A : les archers ennemis du scénario 12, si l’horloge était pleine et sans attaque sur Alinor. '
           'Si le chantier est installé dans l’arsenal de la Cité, la falaise devient le vieux rempart. Placez le bastion au bout de la route selon le lieu choisi.')

@@ -30,8 +30,7 @@ export default function Page() {
 
       <BookSection title="Un trésor trop grand pour eux">
         <p>
-          C’est un scénario de discussions, où l’on ne se bat presque pas. Les cinq commanditaires ont des
-          raisons différentes d’aider le groupe, dont certaines sont bonnes, et chacun compte bien garder une
+          C’est un scénario de discussions, où l’on ne se bat presque pas. Les cinq personnes qui proposent leur aide seront appelées ici les commanditaires. Elles ont des raisons différentes d’aider le groupe, dont certaines sont bonnes, et chacune compte bien garder une
           part de la découverte. Le problème, c’est que leurs demandes se contredisent. Dire oui à l’un, c’est
           souvent fâcher l’autre, et vos joueurs vont devoir négocier, mentir ou choisir un camp.
         </p>
@@ -53,7 +52,7 @@ export default function Page() {
           Thalmor pour leur prendre ces trouvailles au scénario 7.
         </p>
         <p>
-          Chaque preuve montrée à une personne qu’elle intéresse donne +2 au test de Discours. Un service rendu
+          Chaque preuve montrée à une personne qu’elle intéresse donne +2 au test de Discours. Les feuillets et l’ordre de Cassian intéressent ceux qui surveillent le Thalmor, c’est-à-dire la légate Serena et l’espionne Silene. La tablette intéresse le conseiller Daro, le fragment la magistère Calara, et le journal l’envoyé Vedran. Vous ferez leur connaissance plus bas. Un service rendu
           pendant l’acte II donne aussi +2, si l’interlocuteur en a entendu parler. Le bonus total ne dépasse
           jamais +4.
         </p>
@@ -130,8 +129,7 @@ export default function Page() {
           beaucoup mieux ce soir, de ma part, que demain, de la part d’un garde. »
         </p>
         <p>
-          Si les personnages se sont mis d’accord sur un mensonge, demandez un test de Discours à tout le
-          groupe. S’il échoue, Caeso comprend qu’on lui cache quelque chose et le rapporte à la légate.
+          Si les personnages se sont mis d’accord sur un mensonge, demandez un test de Discours DD 12 à tout le groupe. S’il échoue, Caeso comprend qu’on lui cache quelque chose et le rapporte à la légate.
         </p>
         <p>
           Si l’un d’eux avoue franchement la vérité, Caeso se met à lui faire confiance. Il revient le voir le
@@ -196,8 +194,7 @@ export default function Page() {
         </p>
         <p>
           Serena, Daro et la salle des Sceaux se trouvent au palais, au centre de la ville. L’atelier du Synode
-          est dans un quartier de l’est et les délégations étrangères logent à l’ouest. Le Front de mer, où
-          attend l’espionne, est en dehors des remparts, au sud-ouest, au bord du lac.
+          est dans un quartier de l’est et les délégations étrangères logent à l’ouest. Le Front de mer, où attend l’espionne du Collège des Murmures, est en dehors des remparts, au sud-ouest, au bord du lac.
         </p>
         <p>
           Pour conclure un accord, il faut réussir un test de Discours DD 13. Chaque commanditaire a aussi une
@@ -258,7 +255,7 @@ export default function Page() {
           « Vous avez transporté ce cristal dans quoi ? Dans un sac ? Un sac en toile ? Asseyez-vous là. Non,
           pas là, c’est mouillé. » Elle déplace elle-même le tabouret. « Je voudrais voir votre fragment réagir,
           une seule fois, dans ma cuve. Si c’est bien de l’éthérium, je vous envoie mes artificiers pour
-          construire le vaisseau. Le Synode a aussi une vieille tour de garde, sur une île du lac Rumare, dont
+          construire le vaisseau. Le Synode a aussi une vieille tour de garde, sur une île du lac Rumare, le lac qui entoure la ville, dont
           personne ne se sert. Vous pourriez vous y installer. »
         </p>
         <p>« Et sur le chantier, qui décide ? »</p>
@@ -423,8 +420,7 @@ export default function Page() {
           d’Altération ou de Sang-froid DD 14.
         </p>
         <p>
-          Le groupe peut aussi saboter l’essai en secret, pour que le Synode ne sache pas à quel point le
-          fragment est puissant. Calara croit alors qu’il est faible et signe l’accord sans insister. Mais elle
+          Le groupe peut aussi saboter l’essai en secret, pour que le Synode ne sache pas à quel point le fragment est puissant. Celui qui aide Calara étouffe le son au lieu de le garder régulier, avec le même test. S’il réussit, Calara croit qu’il est faible et signe l’accord sans insister. Mais elle
           fera installer sur le vaisseau des protections trop légères, et le jour où elle comprendra pourquoi,
           elle ne l’oubliera pas.
         </p>
@@ -432,8 +428,7 @@ export default function Page() {
 
       <BookSection title="Celui qui vend la liste">
         <p>
-          Il y a bien un traître au palais. On peut le découvrir de deux façons, soit en déposant la fausse note
-          de Silene, soit en passant une demi-journée à enquêter avec Caeso. Les deux mènent au même homme,
+          Il y a bien un traître au palais. On peut le découvrir de trois façons. Si le groupe a déposé la fausse note de Silene, des agents du Thalmor se présentent au faux rendez-vous, et une seule personne a pu lire cette note en dehors de Caeso. On peut aussi passer une demi-journée à enquêter avec Caeso, ou suivre l’espionne aux gants fins, qui retrouve son informateur à la sortie du palais. Tout mène au même homme,
           Tullus Adrio, un greffier qui travaille à côté de Caeso depuis vingt-deux ans. Il a un petit garçon
           malade des poumons, dont les remèdes coûtent plus que son salaire. Pour les payer, il recopie la liste
           des gens qui rendent visite à la légate et la vend à un inconnu. Quand on le met devant le fait, il
@@ -495,9 +490,13 @@ export default function Page() {
           </p>
           <p>
             Les joueurs désignent tout de même l’un des cinq commanditaires, celui avec qui ils se sont le mieux
-            entendus. Il viendra les aider en cachette, sans en parler à son camp.
-          </p>
+            entendus. Il viendra les aider en cachette, sans en parler à son camp. </p>
         </RuleBox>
+        <p>
+          Si le groupe a trouvé un commanditaire, quel qu’il soit, le vote se passe bien. Daro le fait annuler s’il
+          est de son côté. Sinon, le Conseil n’ose pas voler des gens que protège quelqu’un d’aussi puissant, et il
+          remet sa décision à plus tard. La guerre éclatera avant qu’il n’y revienne.
+        </p>
       </BookSection>
 
       <EnJeu
@@ -548,8 +547,7 @@ export default function Page() {
           vaisseau. La caisse est enfermée dans l’entrepôt numéro 7, sur le port.
         </p>
         <p>
-          Malheureusement, Tullus Adrio, le greffier qui vendait des informations, a vu passer ce registre lui
-          aussi. Il faut donc supposer que le Thalmor est au courant. Le groupe doit partir pour Anvil sans
+          Malheureusement, Tullus Adrio, le greffier qui vend des informations au Thalmor, a vu passer ce registre lui aussi, que le groupe l’ait démasqué ou non. Il faut donc supposer que le Thalmor est au courant. Le groupe doit partir pour Anvil sans
           attendre, pendant que les ouvriers de ses alliés commencent les travaux au bastion.
         </p>
         <p>
