@@ -121,7 +121,7 @@ export default function Page() {
           ]}
         />
         <p>
-          Si les joueurs libèrent les quatre autres, décrivez-leur l’un d’eux, un grand gaillard à l’oreille abîmée. Demain, au village, un de ses amis leur demandera s’ils l’ont vu.
+          Si les joueurs libèrent les quatre autres, décrivez-leur l’un d’eux, un grand gaillard à l’oreille abîmée. Plus tard dans la nuit, au scénario 2, un de ses amis leur demandera s’ils l’ont vu.
         </p>
         <RuleBox title="S’rifa a une copie de la carte" label="Pour le MJ">
           <p>

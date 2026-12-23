@@ -30,1690 +30,462 @@
     }
   },
   "act-i/the-pursuit": {
-    "titre": "Du fort à Puits-Maigre",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "Fort Brisegrès",
-        "texte": "Il brûle, en haut du col. La fuite commence ici et descend vers l’ouest.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "Le replat",
-        "texte": "Le groupe souffle derrière un gros rocher et choisit son chemin.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "La crête",
-        "texte": "À gauche quand on descend. On y va vite, et tout le monde vous voit.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "La ravine",
-        "texte": "Un fossé plein d’épines. On y est bien caché, juste sous le rocher de Larethil.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "La rivière à sec",
-        "texte": "À droite quand on descend. C’est facile et très long. Le petit bras du haut finit contre un mur.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "Les bornes rouges",
-        "texte": "La frontière de Lenclume. Des poursuivants rattrapent le groupe ici. Les légionnaires ne la passent pas.",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "Les herbes hautes",
-        "texte": "Les soldats les fouillent des deux côtés à la fois. Le groupe se couche et attend.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "Le goulet",
-        "texte": "Le seul passage dans la falaise. On y marche un par un, sous un bloc qui tient à peine.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "Le creux abrité",
-        "texte": "On y attend le lever du soleil.",
-        "mj": false
-      },
-      {
-        "n": "10",
-        "nom": "Puits-Maigre",
-        "texte": "Le village du scénario suivant, à moins d’une heure de marche.",
-        "mj": false
-      }
-    ],
-    "signes": "Les pointillés noirs sont les chemins. Ce qui est en rouge est réservé au MJ.",
-    "schema": "Les trois chemins mènent aux bornes. Après, il n’y a plus qu’une route, et elle passe par le goulet.",
-    "vues": [
-      {
-        "titre": "Trois chemins vers la frontière",
-        "phrase": "On part du fort, à droite, et on descend vers la gauche jusqu’aux bornes.",
-        "nums": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5",
-          "6"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "De la frontière au village",
-        "phrase": "Le groupe arrive par la droite, au milieu des herbes.",
-        "nums": [
-          "6",
-          "7",
-          "8",
-          "9",
-          "10"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Dans le goulet",
-        "phrase": "Le même passage, vu de près. On peut y piéger les soldats.",
-        "nums": [
-          "8",
-          "9"
-        ],
-        "mj": false
-      }
-    ]
+    "collines": {
+      "titre": "Du fort jusqu’au village",
+      "phrase": "Le groupe part du fort, à droite, et marche toute la nuit vers la gauche. Le goulet est le seul passage dans la falaise.",
+      "l": 680,
+      "h": 600,
+      "joueurs": "autre"
+    },
+    "chemins": {
+      "titre": "Les trois chemins",
+      "phrase": "Les personnages sont à droite, derrière le gros rocher. Les trois chemins mènent aux pierres rouges de la frontière.",
+      "l": 640,
+      "h": 680,
+      "joueurs": "autre"
+    },
+    "herbes": {
+      "titre": "Les hautes herbes",
+      "phrase": "Le groupe arrive des pierres rouges et il est au milieu du champ. Les soldats s’approchent par les deux côtés.",
+      "l": 560,
+      "h": 560,
+      "joueurs": "autre"
+    },
+    "goulet": {
+      "titre": "Le goulet",
+      "phrase": "On arrive par la droite, on passe sous le bloc et on ressort dans le creux abrité.",
+      "l": 600,
+      "h": 560,
+      "joueurs": "meme"
+    }
   },
   "act-i/the-refuge": {
-    "titre": "Puits-Maigre",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "L’entrée du village",
-        "texte": "La route des collines arrive ici. Keld Orrin monte la garde à côté de la cloche.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "Le sanctuaire de Mara",
-        "texte": "Une petite pièce creusée dans le rocher. Sœur Anara y soigne les blessés et peut cacher le groupe sous l’autel.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "La forge de Hadring",
-        "texte": "Il vend des armes et ouvre les fers. Ses lances sont sous le tas de charbon.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "La place du puits",
-        "texte": "Tout en bas de la rue. Les routes de Haltevoie et de Sentinelle partent d’ici.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "Le panneau d’affichage",
-        "texte": "L’avis de recherche y est cloué, juste en face de l’auberge.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "L’auberge du Seau percé",
-        "texte": "On y mange, et on y entend tout. La trappe de la cave est dans la salle du fond.",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "La cour des caravanes",
-        "texte": "Les six chariots de Ra’zzir. On y entre par le côté de l’auberge.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "L’écurie",
-        "texte": "Sa porte donne sur la cour.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "Le corral",
-        "texte": "L’enclos des bêtes. Le sentier du nord y mène sans passer devant Keld.",
-        "mj": false
-      },
-      {
-        "n": "10",
-        "nom": "Les buissons",
-        "texte": "Le passage de la cave ressort ici, hors du village.",
-        "mj": true
-      }
-    ],
-    "signes": "Le petit pointillé rouge est le passage secret de la cave. Le grand montre l’arrivée des faux marchands.",
-    "schema": "Une seule rue descend de l’entrée jusqu’à la place. Un sentier contourne les maisons par le nord.",
-    "vues": [
-      {
-        "titre": "Le haut du village",
-        "phrase": "On arrive par la droite. La rue descend vers la gauche.",
-        "nums": [
-          "1",
-          "2",
-          "3"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le bas du village",
-        "phrase": "La rue finit sur la place, devant l’auberge.",
-        "nums": [
-          "4",
-          "5",
-          "6"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Derrière l’auberge",
-        "phrase": "On y vient de la place, ou de l’entrée par le sentier du nord.",
-        "nums": [
-          "7",
-          "8",
-          "9",
-          "10"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Dans l’auberge",
-        "phrase": "On entre par la place. Mara-Lys choisit qui va dans la salle du fond.",
-        "nums": [
-          "6"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Dans le sanctuaire",
-        "phrase": "Quatre lits et un autel, à deux pas de l’entrée du village.",
-        "nums": [
-          "2"
-        ],
-        "mj": false
-      }
-    ]
+    "village": {
+      "titre": "Le village de Puits-Maigre",
+      "phrase": "On arrive en haut à droite, et la rue descend jusqu’à la place. Le sentier du nord fait le tour et rejoint la cour de l’auberge.",
+      "l": 640,
+      "h": 860,
+      "joueurs": "meme"
+    },
+    "auberge": {
+      "titre": "L’auberge du Seau percé",
+      "phrase": "On entre par la place, en bas. La cour des chariots est de l’autre côté.",
+      "l": 560,
+      "h": 520,
+      "joueurs": "autre"
+    },
+    "sanctuaire": {
+      "titre": "Le sanctuaire de Mara",
+      "phrase": "C’est une seule pièce creusée dans le rocher. On y entre par la rue.",
+      "l": 440,
+      "h": 376,
+      "joueurs": "autre"
+    },
+    "place": {
+      "titre": "La place à l’arrivée des faux marchands",
+      "phrase": "Elyndor entre dans l’auberge pendant que les deux éclaireurs surveillent la place. L’enclos et les buissons sont derrière l’auberge, hors de leur vue.",
+      "l": 580,
+      "h": 760,
+      "joueurs": "autre"
+    }
   },
   "act-ii/city-of-paper-and-quiet-knives": {
-    "titre": "La grande ville",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "La porte du sud",
-        "texte": "On arrive ici. Oren Hale inscrit les voyageurs sur son registre.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "La place du marché",
-        "texte": "Le centre de la ville. Toutes les rues y mènent.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "La Lanterne sourde",
-        "texte": "L’auberge de Bren Kastor. Elle a une porte de derrière, sur une petite cour.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "La boutique de Lysa Venn",
-        "texte": "Elle rachète les objets volés, à moitié prix.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "La librairie de Nahla",
-        "texte": "Nahla arrange les rendez-vous. Le contact reçoit le groupe dans la pièce du fond.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "Le dispensaire de Mara",
-        "texte": "Maren Dusk y soigne les blessés et cache les gens qui en ont besoin.",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "Le coin de rue de Sera",
-        "texte": "L’apprentie de Marelle attend là. Un homme la suit à trente pas.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "Là où travaille le contact",
-        "texte": "Les archives pour Celinne, à Haltevoie. Le comptoir pour Salim, à Sentinelle.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "Le lieu de la réunion",
-        "texte": "Chez Marelle à Haltevoie. À l’entrepôt des Trois Jarres à Sentinelle.",
-        "mj": false
-      },
-      {
-        "n": "10",
-        "nom": "La porte du nord",
-        "texte": "Elle mène à la montagne. On la prend à la fin du scénario suivant.",
-        "mj": false
-      },
-      {
-        "n": "A",
-        "nom": "La cachette de la voleuse",
-        "texte": "Kesta dort sous l’escalier de l’auberge, près de la porte de derrière.",
-        "mj": true
-      },
-      {
-        "n": "B",
-        "nom": "La sortie de Lysa",
-        "texte": "Une porte derrière un rideau, au fond de la boutique. Lysa la fait payer.",
-        "mj": true
-      },
-      {
-        "n": "C",
-        "nom": "La cave de rechange",
-        "texte": "Le rendez-vous a lieu ici quand l’Attention a atteint 3.",
-        "mj": true
-      },
-      {
-        "n": "D",
-        "nom": "L’interrogatoire",
-        "texte": "Une salle d’audience à Haltevoie, la cale d’un bateau à Sentinelle.",
-        "mj": true
-      },
-      {
-        "n": "E",
-        "nom": "La cheminée",
-        "texte": "Il laisse monter les voix jusqu’au grenier. On écoute de là-haut.",
-        "mj": true
-      }
-    ],
-    "signes": "La croix rouge est la liste de paiements, sur la table de la réunion.",
-    "schema": "On entre par le sud et tout part du marché. Le quartier du contact change avec la ville : une colline à Haltevoie, un port à Sentinelle.",
-    "vues": [
-      {
-        "titre": "La ville",
-        "phrase": "On arrive par le bas. La Grande Rue monte jusqu’au marché.",
-        "nums": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5",
-          "6",
-          "10",
-          "A",
-          "B",
-          "C"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le quartier du contact à Haltevoie",
-        "phrase": "C’est la colline des archives, au nord du marché.",
-        "nums": [
-          "7",
-          "8",
-          "9",
-          "D"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le quartier du contact à Sentinelle",
-        "phrase": "C’est le port, au nord du marché.",
-        "nums": [
-          "7",
-          "8",
-          "9",
-          "D"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "La réunion à Haltevoie",
-        "phrase": "Elle se tient au troisième étage. On peut l’écouter du palier, du balcon d’en face ou du grenier.",
-        "nums": [
-          "9",
-          "E"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "La réunion à Sentinelle",
-        "phrase": "Elle se tient dans le bureau. On peut l’écouter de la grande salle, par la trappe du plancher ou par la tour à vent.",
-        "nums": [
-          "9"
-        ],
-        "mj": false
-      }
-    ]
+    "ville": {
+      "titre": "La grande ville",
+      "phrase": "On arrive par le bas, et la Grande Rue monte jusqu’au marché. À Haltevoie, le quartier du contact est une colline. À Sentinelle, c’est le port.",
+      "l": 680,
+      "h": 880,
+      "joueurs": "autre"
+    },
+    "sera": {
+      "titre": "La rue de Sera",
+      "phrase": "Sera est au coin de sa rue. L’homme qui la suit fait semblant de choisir un poisson, à trente pas d’elle.",
+      "l": 560,
+      "h": 480,
+      "joueurs": "meme"
+    },
+    "marelle": {
+      "titre": "Chez Marelle au troisième étage",
+      "phrase": "La réunion se tient dans la grande pièce, autour de la lampe. Le grenier est juste au-dessus. Les deux soldats sont en bas, dans la rue.",
+      "l": 600,
+      "h": 520,
+      "joueurs": "autre"
+    },
+    "jarres": {
+      "titre": "L’entrepôt des Trois Jarres",
+      "phrase": "La réunion se tient dans le bureau, au fond, autour de la lampe. La tour à vent est sur le toit, juste au-dessus. Les deux soldats gardent la rue.",
+      "l": 560,
+      "h": 640,
+      "joueurs": "autre"
+    }
   },
   "act-ii/courtesy-of-steel": {
-    "titre": "Embuscade sous la falaise",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "Le plateau",
-        "texte": "De la pierre nue entre la falaise et le vide. On n’en part que par le goulet, à gauche.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "Le puits",
-        "texte": "La sortie de la ruine. On remonte par des échelons, un par un.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "Le goulet",
-        "texte": "Un passage de vingt pas entre deux parois. On y tient à deux de front, pas plus. La croix rouge, à l’entrée, marque le jeton de laiton.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "L’éboulis",
-        "texte": "On peut s’enfuir par ici jusqu’à la vallée (DD 12, ou 14 si le berger est en colère).",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "Le replat",
-        "texte": "Cassian et Linneve attendent ici, près des mules, avec leurs hommes de main. Yara aussi, si elle a été prise.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "La corniche",
-        "texte": "Tomas tire de là, six mètres au-dessus du goulet. On y grimpe par les cailloux, à gauche (DD 12).",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "La grande porte",
-        "texte": "Cassian la croit condamnée. Une rampe descend jusque dans le dos de Tomas.",
-        "mj": true
-      },
-      {
-        "n": "8",
-        "nom": "Le berger",
-        "texte": "Si le groupe lui a dit la vérité, il fait rouler des pierres sur les mercenaires.",
-        "mj": true
-      },
-      {
-        "n": "9",
-        "nom": "La salle commune",
-        "texte": "Cassian et le courrier discutent au fond. La sacoche est sur la table, entre eux. Deux soldats surveillent l’entrée.",
-        "mj": false
-      },
-      {
-        "n": "10",
-        "nom": "L’écurie",
-        "texte": "Le chemin discret. On entre par derrière et une petite porte donne sur la salle.",
-        "mj": false
-      },
-      {
-        "n": "11",
-        "nom": "Les chambres",
-        "texte": "Les compagnons de Cassian y dorment.",
-        "mj": false
-      }
-    ],
-    "signes": "En rouge, ce que les joueurs ne voient pas.",
-    "schema": "Il faut sortir de la ruine et rejoindre la borne sept. Cassian tient le goulet. On le traverse, on fuit par l’éboulis, ou on arrive par-dessus grâce à la grande porte.",
-    "vues": [
-      {
-        "titre": "Le plateau",
-        "phrase": "On sort du puits, au milieu. Le seul sentier part vers la gauche.",
-        "nums": [
-          "1",
-          "2"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le goulet",
-        "phrase": "On arrive par la droite. Les mercenaires attendent en bas, à gauche, et leur archer est au-dessus.",
-        "nums": [
-          "3",
-          "4",
-          "5",
-          "6",
-          "7",
-          "8"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le relais du col",
-        "phrase": "À jouer si le groupe veut reprendre ce qu’il a perdu. Il y a deux portes.",
-        "nums": [
-          "9",
-          "10"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "L’étage du relais",
-        "phrase": "L’escalier monte depuis la salle commune.",
-        "nums": [
-          "11"
-        ],
-        "mj": false
-      }
-    ]
+    "dehors": {
+      "titre": "La sortie de la ruine",
+      "phrase": "On sort par le puits, à droite. Le seul sentier traverse le goulet et repart vers la gauche.",
+      "l": 680,
+      "h": 680,
+      "joueurs": "autre"
+    },
+    "goulet": {
+      "titre": "Le goulet",
+      "phrase": "Le groupe arrive par la droite et Cassian lui barre le chemin. On peut s’enfuir par l’éboulis, en bas, ou grimper sur la corniche, en haut.",
+      "l": 640,
+      "h": 680,
+      "joueurs": "autre"
+    },
+    "relais": {
+      "titre": "Le relais du col",
+      "phrase": "Il y a deux façons d’entrer. La porte principale passe devant les soldats, et l’écurie permet d’arriver près de la table.",
+      "l": 620,
+      "h": 496,
+      "joueurs": "meme"
+    }
   },
   "act-ii/quiet-work-and-sharp-teeth": {
-    "titre": "Les trois affaires",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "La place et le puits",
-        "texte": "Le milieu du hameau. Le groupe arrive ici par le chemin du sud, dans l’après-midi.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "La maison de Mira",
-        "texte": "La doyenne reçoit dans sa cuisine, au milieu des voisins qui n’osent plus dormir chez eux.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "La maison des Orsel",
-        "texte": "Le couple a été étranglé dans son lit. Le plancher est arraché.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "La maison d’Odran",
-        "texte": "Les pillards viennent ici cette nuit. Le toit est plat, on peut s’y cacher pour les attendre.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "L’étable d’Odran",
-        "texte": "Le coffret que tout le monde cherche est sous la mangeoire, au point rouge.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "La grange",
-        "texte": "Les pillards y ont pris de la corde, de l’huile et deux poulies. On peut s’y cacher aussi.",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "Les champs",
-        "texte": "Les tiges cassées montrent par où passent les pillards. Le point rouge est une bonne cachette.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "Le bosquet",
-        "texte": "Les cinq pillards en sortent au milieu de la nuit, Ronvek en tête.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "La vanne",
-        "texte": "Seulement à Sentinelle. On l’ouvre, le champ est inondé et les pillards pataugent.",
-        "mj": false
-      },
-      {
-        "n": "10",
-        "nom": "La salle commune",
-        "texte": "On entre par la place. Bren tient le comptoir, à droite.",
-        "mj": false
-      },
-      {
-        "n": "11",
-        "nom": "La petite table",
-        "texte": "Kesta s’y assoit tous les soirs et personne ne s’en souvient.",
-        "mj": false
-      },
-      {
-        "n": "12",
-        "nom": "La soupente",
-        "texte": "Kesta dort là, sous l’escalier. Un loquet caché dans la porte de derrière ouvre le panneau.",
-        "mj": true
-      },
-      {
-        "n": "13",
-        "nom": "L’éboulement",
-        "texte": "Les bergers ont fait tomber ces rochers à la pioche. Les chariots ne passent plus.",
-        "mj": false
-      },
-      {
-        "n": "14",
-        "nom": "Le sentier de chèvres",
-        "texte": "Il contourne les rochers par la gauche, au bord du ravin. Il faut attendre la nuit et pousser les chariots à la main.",
-        "mj": false
-      },
-      {
-        "n": "15",
-        "nom": "Les bergers",
-        "texte": "Ils sont cinq derrière de gros blocs, dix mètres au-dessus de la route.",
-        "mj": false
-      },
-      {
-        "n": "16",
-        "nom": "La caisse du Thalmor",
-        "texte": "Elle est sous les épices, dans le troisième chariot.",
-        "mj": true
-      }
-    ],
-    "signes": "En rouge, ce que les joueurs ne voient pas.",
-    "schema": "Tout commence à l’auberge. Les joueurs choisissent une affaire, ou deux, et chacune mène à la borne sept. Les jours sont ceux qu’ils perdent sur leur Avance.",
-    "vues": [
-      {
-        "titre": "Le hameau",
-        "phrase": "On arrive par le bas. Les champs commencent juste à gauche de la maison d’Odran.",
-        "nums": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5",
-          "6"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Les champs pendant la nuit",
-        "phrase": "Les pillards sortent du bosquet, à gauche, et marchent droit vers les maisons.",
-        "nums": [
-          "3",
-          "4",
-          "5",
-          "6",
-          "7",
-          "8",
-          "9"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "La Lanterne sourde",
-        "phrase": "L’auberge est en ville. On entre par la gauche, et la porte de derrière est tout au fond.",
-        "nums": [
-          "10",
-          "11",
-          "12"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le col",
-        "phrase": "Les chariots montent depuis le bas de l’image. Les rochers leur barrent la route.",
-        "nums": [
-          "13",
-          "14",
-          "15",
-          "16"
-        ],
-        "mj": false
-      }
-    ]
+    "hameau": {
+      "titre": "Val-aux-Gerbes",
+      "phrase": "Le groupe arrive par le chemin du bas. Les maisons d’Odran et des Orsel sont les plus proches des champs. Le canal et sa vanne n’existent que près de Sentinelle.",
+      "l": 680,
+      "h": 720,
+      "joueurs": "autre"
+    },
+    "odran": {
+      "titre": "La maison d’Odran et celle des Orsel",
+      "phrase": "Les deux maisons sont voisines, au bord des champs. Pour aller de chez lui à l’étable, Odran doit traverser la cour.",
+      "l": 600,
+      "h": 720,
+      "joueurs": "autre"
+    },
+    "auberge": {
+      "titre": "La salle de la Lanterne sourde",
+      "phrase": "On entre par la gauche, depuis la place. La petite table est au fond, à côté de la porte de derrière.",
+      "l": 600,
+      "h": 480,
+      "joueurs": "autre"
+    },
+    "col": {
+      "titre": "Le col bloqué",
+      "phrase": "Les chariots montent depuis le bas et les rochers leur barrent la route. Le sentier part sur la gauche, au bord du ravin.",
+      "l": 600,
+      "h": 800,
+      "joueurs": "autre"
+    },
+    "chambre": {
+      "titre": "L’étage de l’auberge",
+      "phrase": "On monte par l’escalier et on suit le couloir. La chambre du groupe est au bout, et sa fenêtre donne sur la place.",
+      "l": 600,
+      "h": 460,
+      "joueurs": "autre"
+    }
   },
   "act-ii/the-hollow-brass": {
-    "titre": "L’Airain creux",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "Le puits",
-        "texte": "Trente mètres d’échelons depuis le plateau. C’est l’entrée. On peut aussi ressortir par là.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "Le Seuil",
-        "texte": "Une petite salle ronde au pied de l’échelle. Les cinq barres sont au mur, à droite de la porte.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "Le couloir de dalles",
-        "texte": "Seize rangées. En rouge, les quatre qui déclenchent les lames : 3, 6, 11 et 14. Le premier berger est mort sur la 11. Près de la rangée 1, une trappe cache le levier qui arrête tout.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "Le carrefour",
-        "texte": "Trois portes rondes autour d’un tambour. Le point mène au boyau, le cercle plein à la Garde, le cercle vide au Veilleur.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "Le boyau",
-        "texte": "On y rampe, sans armure lourde. Il contourne la Garde et sort sur la passerelle.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "La salle du Veilleur",
-        "texte": "Un cul-de-sac. Le berger survivant se cache sous l’établi. L’alphabet dwemer est gravé dessus.",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "La Garde",
-        "texte": "Trois cubes sur trois socles. La porte du fond a trois trous carrés. Le deuxième berger est mort devant.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "La galerie des géants",
-        "texte": "Un centurion dort dans la première niche à gauche. On peut lui lâcher le portail dessus : la chaîne est au mur de droite.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "La passerelle",
-        "texte": "Elle longe le mur de gauche, à quatre mètres du sol. Au bout, une échelle descend près de la petite porte.",
-        "mj": false
-      },
-      {
-        "n": "10",
-        "nom": "L’atelier",
-        "texte": "Les machines n’entrent pas ici. La tablette et le journal sont sur le pupitre, sous les sphères. Le cristal brille contre le mur du fond.",
-        "mj": false
-      },
-      {
-        "n": "11",
-        "nom": "L’escalier caché",
-        "texte": "Une plaque pivote dans le mur du carrefour, juste à gauche du couloir. L’escalier monte jusqu’à la falaise.",
-        "mj": true
-      },
-      {
-        "n": "12",
-        "nom": "La grande porte",
-        "texte": "La seconde sortie, au-dessus du plateau. Ses deux verrous se tirent de l’intérieur.",
-        "mj": true
-      }
-    ],
-    "signes": "V : l’araignée qu’on appelle le Veilleur. B : le berger survivant. C : le centurion. La croix rouge est une trappe qui va de l’atelier à la passerelle. Elle s’ouvre du côté de l’atelier.",
-    "schema": "On descend par le puits et on avance tout droit vers le nord. Au carrefour, on choisit entre la Garde et le boyau. Les deux chemins se retrouvent dans la galerie.",
-    "vues": [
-      {
-        "titre": "La montagne vue de côté",
-        "phrase": "Le puits descend tout droit. En bas, les salles se suivent du sud au nord.",
-        "nums": [
-          "1",
-          "12"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le Seuil et le couloir",
-        "phrase": "Les personnages arrivent en bas du dessin et avancent vers le haut.",
-        "nums": [
-          "2",
-          "3"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le carrefour et la salle du Veilleur",
-        "phrase": "Le couloir arrive par le bas. Une seule porte ronde s’ouvre à la fois.",
-        "nums": [
-          "4",
-          "6",
-          "11"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "La Garde et le boyau",
-        "phrase": "Deux chemins partent du carrefour et vont tous les deux à la galerie.",
-        "nums": [
-          "5",
-          "7"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "La galerie des géants",
-        "phrase": "On entre en bas, par la porte de la Garde ou par la passerelle. Il faut atteindre la petite porte, tout en haut.",
-        "nums": [
-          "8",
-          "9"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le fond de la galerie vu de face",
-        "phrase": "La petite porte passe sous la passerelle. Le centurion est trop grand pour la franchir.",
-        "nums": [
-          "9"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "L’atelier",
-        "phrase": "On entre par le bas. La coque du vaisseau occupe toute la salle.",
-        "nums": [
-          "10"
-        ],
-        "mj": false
-      }
-    ]
-  },
-  "act-ii/the-hollow-brass-enigmes": {
-    "titre": "Les énigmes de l’Airain creux",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "La porte aux cinq barres",
-        "texte": "L’indice est dans les murs. Ils fredonnent une note grave, une aiguë, une moyenne, puis se taisent. On répète la même chose avec le maillet, silence compris. Trois barres brillent, polies par l’usage.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "Le couloir de dalles",
-        "texte": "L’indice, c’est le mort. Ses croix tombent toutes les trois rangées, et il est tombé sur la 11. La bande de cuivre remet le compte à zéro. À droite, en rouge, ce compte : chaque 3 est un piège.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "Le tambour du carrefour",
-        "texte": "L’indice est gravé sur le pupitre. La vague montre le bourdonnement qui enfle et retombe. On frappe le tambour une seule fois, au moment dessiné, et la porte qui a la même marque s’ouvre.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "La porte aux trois cubes",
-        "texte": "L’indice est au fond des trous. Le cube brûlant va à gauche, le lourd au milieu (« porte » veut dire « soutient »), l’aimant à droite. Montrez ce dessin quand quelqu’un a pris les cubes en main.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "Les trois sphères",
-        "texte": "L’indice, c’est le ciel que Yara a montré au bivouac. On pousse les deux lunes contre leurs butées. Secunda passe devant Masser et la tablette se libère.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "La berceuse du cristal",
-        "texte": "L’indice est dans le journal. Le premier motif ouvre la porte, le même à l’envers endort la ruine : la barre du milieu, la courte, la longue, puis deux respirations.",
-        "mj": false
-      }
-    ],
-    "signes": "La solution est en rouge. Elle n’apparaît pas sur les dessins à montrer aux joueurs.",
-    "vues": [
-      {
-        "titre": "Première énigme",
-        "phrase": "Au Seuil, une porte lisse et cinq barres de métal.",
-        "nums": [
-          "1"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Deuxième énigme",
-        "phrase": "Seize rangées de dalles à traverser, vues de dessus.",
-        "nums": [
-          "2"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Troisième énigme",
-        "phrase": "Au carrefour, une vague gravée et trois portes rondes.",
-        "nums": [
-          "3"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Quatrième énigme",
-        "phrase": "Dans la Garde, trois trous dans la porte et trois cubes.",
-        "nums": [
-          "4"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Cinquième énigme",
-        "phrase": "Dans l’atelier, deux lunes tournent autour de Nirn.",
-        "nums": [
-          "5"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Sixième énigme",
-        "phrase": "Avant de prendre le cristal, on peut endormir la ruine.",
-        "nums": [
-          "6"
-        ],
-        "mj": false
-      }
-    ]
+    "ruine": {
+      "titre": "L’Airain creux vu du dessus",
+      "phrase": "On descend par le grand puits, en bas du plan, et on avance vers le haut. Le boyau et la Garde mènent tous les deux à la galerie.",
+      "l": 640,
+      "h": 944,
+      "joueurs": "aucun"
+    },
+    "barres": {
+      "titre": "Le mur du Seuil",
+      "phrase": "Voilà ce que le groupe a devant lui en bas du puits.",
+      "l": 560,
+      "h": 412,
+      "joueurs": "autre"
+    },
+    "dalles": {
+      "titre": "Les seize rangées de dalles",
+      "phrase": "Le groupe arrive par le bas. L’homme à la veste verte est couché sur la rangée 11.",
+      "l": 520,
+      "h": 696,
+      "joueurs": "autre"
+    },
+    "carrefour": {
+      "titre": "Le carrefour",
+      "phrase": "Le couloir de dalles arrive en bas. La marque de chaque porte est gravée juste à côté d’elle.",
+      "l": 600,
+      "h": 504,
+      "joueurs": "autre"
+    },
+    "tambour": {
+      "titre": "La vague et les trois marques",
+      "phrase": "La vague est gravée sur le pupitre du tambour. Dessous, on voit les trois portes avec leur marque.",
+      "l": 560,
+      "h": 436,
+      "joueurs": "autre"
+    },
+    "veilleur": {
+      "titre": "La salle du Veilleur",
+      "phrase": "On entre par la gauche, tout près de l’araignée. Le berger est à l’autre bout, sous l’établi.",
+      "l": 520,
+      "h": 360,
+      "joueurs": "meme"
+    },
+    "garde": {
+      "titre": "La Garde",
+      "phrase": "On arrive du carrefour, en bas. Il faut ouvrir la grande porte du fond pour entrer dans la galerie.",
+      "l": 520,
+      "h": 504,
+      "joueurs": "meme"
+    },
+    "cubes": {
+      "titre": "Les trois trous et les trois cubes",
+      "phrase": "En haut, la porte avec un mot sous chaque trou. En bas, les cubes sur leurs socles.",
+      "l": 568,
+      "h": 440,
+      "joueurs": "autre"
+    },
+    "galerie": {
+      "titre": "La galerie du géant",
+      "phrase": "On entre en bas, par le sol ou par la passerelle. Il faut atteindre la petite porte, tout en haut.",
+      "l": 584,
+      "h": 824,
+      "joueurs": "autre"
+    },
+    "atelier": {
+      "titre": "L’atelier du navire",
+      "phrase": "On entre par la petite porte, en bas. Le cristal est contre le mur du fond, derrière le navire.",
+      "l": 624,
+      "h": 784,
+      "joueurs": "autre"
+    },
+    "spheres": {
+      "titre": "Les trois sphères",
+      "phrase": "Les deux lunes glissent sur leurs rails autour de Nirn. Les butées sont du même côté.",
+      "l": 536,
+      "h": 328,
+      "joueurs": "autre"
+    },
+    "berceuse": {
+      "titre": "La page du journal et les petites barres",
+      "phrase": "Le journal montre deux chansons. Les petites barres sont juste sous le cristal.",
+      "l": 560,
+      "h": 296,
+      "joueurs": "autre"
+    },
+    "plateau": {
+      "titre": "Le plateau au-dessus de la ruine",
+      "phrase": "Le grand puits s’ouvre au milieu. Un seul sentier descend du plateau, vers la gauche.",
+      "l": 624,
+      "h": 496,
+      "joueurs": "autre"
+    }
   },
   "act-iii/course-to-the-stars": {
-    "titre": "L’Espoir de Cyrodiil",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "Le poste de barre",
-        "texte": "La petite cabine vitrée, à l’avant. On y tient la barre, avec la carte du ciel à côté de la roue.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "Le pont",
-        "texte": "À ciel ouvert, bordé d’une rambarde. On y tient les cordes et les amarres.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "L’écoutille avant",
-        "texte": "Une échelle descend aux couchettes.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "La trappe du cœur",
-        "texte": "Juste au-dessus de la chambre du cœur. Elle reste verrouillée pendant tout le voyage.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "L’écoutille arrière",
-        "texte": "Une échelle descend à la réserve. Au décollage, elle refuse de se fermer.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "Le verre de garde",
-        "texte": "Six plaques le long de la rambarde. Elles retiennent l’air autour du navire.",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "Les couchettes",
-        "texte": "Des hamacs partout. On en sort par l’échelle ou par la coursive.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "La coursive",
-        "texte": "Un couloir d’un pas de large. Une personne suffit à le barrer.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "La chambre du cœur",
-        "texte": "La grosse pierre qui fait voler le navire. Les mages tissent leur sort autour. Une seule porte, sur la coursive.",
-        "mj": false
-      },
-      {
-        "n": "10",
-        "nom": "La réserve",
-        "texte": "Les vivres, les outils et le coffret de plomb du fragment.",
-        "mj": false
-      }
-    ],
-    "signes": "K : le kynreeve, l’officier daedra. D : les diablotins. Pointillé rouge : le chemin du kynreeve jusqu’à la porte du cœur. Plaque rouge : la septième en partant de l’arrière, celle qu’Helvion va redresser.",
-    "schema": "Le navire a deux niveaux. Pour aller du pont à la chambre du cœur, il faut descendre par une écoutille puis suivre la coursive.",
-    "vues": [
-      {
-        "titre": "En haut sur le pont",
-        "phrase": "L’avant du navire est en haut de l’image. Deux écoutilles descendent au niveau du bas.",
-        "nums": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5",
-          "6"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "En bas sous le pont",
-        "phrase": "Les deux échelles arrivent juste sous les écoutilles.",
-        "nums": [
-          "7",
-          "8",
-          "9",
-          "10"
-        ],
-        "mj": false
-      }
-    ]
+    "pont": {
+      "titre": "Le pont de l’Espoir de Cyrodiil",
+      "phrase": "L’avant du navire est en haut du plan. Les deux écoutilles descendent sous le pont.",
+      "l": 520,
+      "h": 772,
+      "joueurs": "meme"
+    },
+    "dessous": {
+      "titre": "Sous le pont",
+      "phrase": "Les deux échelles arrivent juste sous les écoutilles. Pour entrer dans la chambre du cœur, il faut passer par la coursive.",
+      "l": 520,
+      "h": 772,
+      "joueurs": "meme"
+    },
+    "attaque": {
+      "titre": "L’attaque sur le pont",
+      "phrase": "Le trou s’est ouvert derrière le navire. L’officier (O) arrivera par l’arrière au deuxième tour.",
+      "l": 520,
+      "h": 720,
+      "joueurs": "autre"
+    },
+    "coursive": {
+      "titre": "L’attaque dans la coursive",
+      "phrase": "Les diablotins entrent par les deux bouts du couloir. Un personnage devant la porte protège tous les mages.",
+      "l": 528,
+      "h": 536,
+      "joueurs": "autre"
+    },
+    "corde": {
+      "titre": "La réparation",
+      "phrase": "On voit ici le côté droit du navire. Helvion a passé la rambarde pour atteindre la plaque tordue.",
+      "l": 520,
+      "h": 620,
+      "joueurs": "autre"
+    }
   },
   "act-iii/dawn-of-cyrodiil": {
-    "titre": "Les trois voyages",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "Le rivage",
-        "texte": "De vieilles colonnes blanches au bord du lac. L’escalier s’ouvre entre elles.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "L’escalier",
-        "texte": "Il descend au poste de garde.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "Le poste de garde",
-        "texte": "Hestor (H) reçoit le groupe à sa table, avec ses deux lettres.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "La grille",
-        "texte": "Elle est fermée. Hestor a la clé.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "La réserve",
-        "texte": "Des caisses numérotées partout, et un puits dans un coin.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "La galerie inondée",
-        "texte": "Elle part du lac et ressort par le puits, derrière la grille. On y nage sans test, mais on laisse des traces mouillées.",
-        "mj": true
-      },
-      {
-        "n": "7",
-        "nom": "L’annexe",
-        "texte": "Des morts gardiens (M) dorment dans les niches, un par personnage. Ils ne passent jamais l’arche.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "Le socle",
-        "texte": "La bride est dans ce coffret. Si on l’arrache à ses fils de cuivre, la lumière s’éteint et les morts se lèvent.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "Le comptoir",
-        "texte": "Le greffier fantôme (G) y inscrit les visiteurs. Il n’est pas dangereux.",
-        "mj": false
-      },
-      {
-        "n": "10",
-        "nom": "Le meuble",
-        "texte": "La carte du ciel est dedans. Si on force la serrure, des morts (M) sortent des allées.",
-        "mj": false
-      },
-      {
-        "n": "11",
-        "nom": "Le village",
-        "texte": "Une vingtaine de maisons sur pilotis. Il n’y a plus personne dedans.",
-        "mj": false
-      },
-      {
-        "n": "12",
-        "nom": "L’abri de pierre",
-        "texte": "Les plaques de verre sont là, sous la boue. Les pêcheurs (P) le vident à la chaîne.",
-        "mj": false
-      },
-      {
-        "n": "13",
-        "nom": "La passerelle",
-        "texte": "Cent pas de planches. Larethil (L) et ses soldats (T) s’y tiennent, avec deux plaques déjà sorties.",
-        "mj": false
-      },
-      {
-        "n": "14",
-        "nom": "Les roseaux",
-        "texte": "Le groupe arrive ici. Un fil enchanté donne l’alarme, Furtivité DD 14 pour l’éviter.",
-        "mj": false
-      }
-    ],
-    "signes": "Larethil a trois soldats, ou cinq si Vaelor a envoyé du renfort. La galerie est dessinée plus courte qu’en vrai. Pour le bastion et sa cale, prenez le plan du scénario 10.",
-    "schema": "Le groupe part du bastion et y revient après chaque voyage. Il choisit l’ordre. La pièce à rapporter est toujours au bout du chemin.",
-    "vues": [
-      {
-        "titre": "Le dépôt de Vilverin",
-        "phrase": "On arrive par le lac, en bas, et on remonte vers le nord jusqu’à la bride.",
-        "nums": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5",
-          "6",
-          "7",
-          "8"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "La bibliothèque sous la ville",
-        "phrase": "On descend par la gauche. La carte est tout au bout de l’allée.",
-        "nums": [
-          "9",
-          "10"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le Marais noir",
-        "phrase": "Le groupe est caché à gauche, dans les roseaux. Le verre est au sud.",
-        "nums": [
-          "11",
-          "12",
-          "13",
-          "14"
-        ],
-        "mj": false
-      }
-    ]
+    "cale": {
+      "titre": "La cale sous le bastion",
+      "phrase": "On descend par l’escalier, en haut à gauche. Le navire occupe tout le milieu, entre deux échafaudages.",
+      "l": 560,
+      "h": 720,
+      "joueurs": "meme"
+    },
+    "vilverin": {
+      "titre": "Vilverin",
+      "phrase": "On arrive par le lac, en bas, et on avance vers le haut. Il faut passer la grille pour atteindre la bride.",
+      "l": 600,
+      "h": 880,
+      "joueurs": "autre"
+    },
+    "salle-blanche": {
+      "titre": "La salle blanche",
+      "phrase": "On entre par l’arche, en bas. Chaque cristal est relié au coffret par un fil de cuivre.",
+      "l": 480,
+      "h": 540,
+      "joueurs": "meme"
+    },
+    "bibliotheque": {
+      "titre": "La bibliothèque sous la ville",
+      "phrase": "On arrive par l’escalier, en bas, et on passe devant le comptoir. La carte du ciel est tout en haut, dans le meuble.",
+      "l": 560,
+      "h": 740,
+      "joueurs": "meme"
+    },
+    "marais": {
+      "titre": "Le Marais noir",
+      "phrase": "Le groupe est caché dans les roseaux, à gauche. La passerelle relie l’abri où dort le verre au village des pêcheurs.",
+      "l": 640,
+      "h": 680,
+      "joueurs": "autre"
+    }
   },
   "act-iii/storm-over-cyrodiil": {
-    "titre": "Le port d’Anvil",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "La digue",
-        "texte": "Une longue bande de pierre glissante qui ferme le bassin. L’ennemi y a installé trois balistes, et elles tirent sur la porte du port.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "Le bassin",
-        "texte": "De l’eau calme et des barques de pêche. On peut le traverser caché sous une bâche.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "La plage",
-        "texte": "L’ennemi débarque ici. Pour entrer en ville, il doit passer par la porte du port.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "La porte du port",
-        "texte": "L’escouade la défend. Un battant ne se ferme plus, une charrette de sel est coincée dedans.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "Le quai",
-        "texte": "Deux cents pas de long. La porte est au sud, l’entrepôt au nord.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "La halle aux filets",
-        "texte": "Un grand hangar en bois avec une seule porte. Quarante habitants y seront pris dans l’incendie.",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "L’entrepôt numéro 7",
-        "texte": "La pierre d’éthérium est dedans. Les voleurs du Thalmor arrivent en chaloupe.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "Le quartier du port",
-        "texte": "Trois cents familles vivent là, hors des remparts. Il faut deux heures pour les mettre à l’abri.",
-        "mj": false
-      },
-      {
-        "n": "8a",
-        "nom": "L’auberge",
-        "texte": "Le groupe y dort. Le quai est à deux rues.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "La passe",
-        "texte": "La seule sortie du bassin pour un bateau. La chaloupe des voleurs doit passer par là.",
-        "mj": false
-      },
-      {
-        "n": "10",
-        "nom": "La porte des remparts",
-        "texte": "Derrière, on est à l’abri dans la ville. La route de l’est part d’ici.",
-        "mj": false
-      },
-      {
-        "n": "11",
-        "nom": "La chapelle de Dibella",
-        "texte": "Tout le monde s’y retrouve après la bataille.",
-        "mj": false
-      }
-    ],
-    "signes": "En rouge, ce que les joueurs ne voient pas. T : soldat du Thalmor. S : leur chef, Syllandil ou Cassian. M : le mage. B : Berthe, la milicienne blessée.",
-    "schema": "La journée se joue en trois temps. On défend la porte ou on attaque la digue, puis il faut choisir entre la halle en feu et la pierre volée, et l’ennemi tente un dernier assaut.",
-    "vues": [
-      {
-        "titre": "Le port en entier",
-        "phrase": "Le nord est en haut et la mer est à gauche. Tout se passe le long du quai.",
-        "nums": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5",
-          "6",
-          "7",
-          "8",
-          "8a",
-          "9",
-          "10",
-          "11"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Devant la porte du port",
-        "phrase": "L’escouade tient derrière ses sacs de sable. Les trois vagues arrivent par la plage, au sud, dans l’ordre des chiffres rouges.",
-        "nums": [
-          "3",
-          "4",
-          "5",
-          "6"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Sur la digue",
-        "phrase": "Deux chemins mènent aux balistes. On y va en barque depuis le quai, ou à pied par les algues depuis la plage.",
-        "nums": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "mj": true
-      },
-      {
-        "titre": "Le choix sur le quai",
-        "phrase": "La halle brûle au sud pendant que la pierre part au nord. Personne ne peut être aux deux endroits.",
-        "nums": [
-          "4",
-          "6",
-          "7",
-          "9"
-        ],
-        "mj": true
-      }
-    ]
+    "port": {
+      "titre": "Le port d’Anvil",
+      "phrase": "La mer est à gauche. L’ennemi arrive par la plage, en bas, et l’entrepôt est tout en haut du quai.",
+      "l": 680,
+      "h": 860,
+      "joueurs": "meme"
+    },
+    "porte": {
+      "titre": "La porte du port",
+      "phrase": "L’escouade tient le quai et l’ennemi attaque depuis la plage. En rouge, ce qui arrive pendant les trois vagues.",
+      "l": 520,
+      "h": 580,
+      "joueurs": "autre"
+    },
+    "digue": {
+      "titre": "La digue",
+      "phrase": "On arrive en barque par le bassin, ou à pied par les algues. Les pastilles rouges sont les soldats qui servent les balistes.",
+      "l": 520,
+      "h": 620,
+      "joueurs": "meme"
+    },
+    "quai": {
+      "titre": "Le quai pendant l’incendie",
+      "phrase": "La halle brûle au sud pendant que les voleurs portent la caisse à leur chaloupe, au nord. Leur chef est la pastille C.",
+      "l": 520,
+      "h": 740,
+      "joueurs": "autre"
+    }
   },
   "act-iii/the-rumor-of-walk-brass": {
-    "titre": "Le bastion",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "La porte",
-        "texte": "La seule entrée du bastion. Le corps de garde (1a) est juste à côté.",
-        "mj": false
-      },
-      {
-        "n": "1a",
-        "nom": "Le corps de garde",
-        "texte": "Une table, un lit et quelqu’un qui surveille la route.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "La cour",
-        "texte": "Toutes les portes donnent dessus. Au milieu, de grands panneaux de bois couvrent la cale (2a).",
-        "mj": false
-      },
-      {
-        "n": "2a",
-        "nom": "Les panneaux",
-        "texte": "On les écarte le jour du départ, et le vaisseau sort par là.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "La forge",
-        "texte": "Son monte-charge descend les grosses pièces dans la cale.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "L’écurie",
-        "texte": "Les chevaux et les chariots du chantier.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "La cuisine",
-        "texte": "Son escalier monte aux chambres. Le garde-manger est derrière.",
-        "mj": false
-      },
-      {
-        "n": "5a",
-        "nom": "Les chambres",
-        "texte": "Une par personnage, et un dortoir au bout.",
-        "mj": false
-      },
-      {
-        "n": "6a",
-        "nom": "La salle commune",
-        "texte": "Le conseil s’y réunit autour de la grande table. Le caravanier Ra’zzir attend près de la cheminée.",
-        "mj": false
-      },
-      {
-        "n": "6b",
-        "nom": "Les deux petites pièces",
-        "texte": "Le vieux guetteur est dans l’une, la soldate dans l’autre. La cloison est mince et ils s’entendent.",
-        "mj": false
-      },
-      {
-        "n": "6c",
-        "nom": "L’escalier de la cale",
-        "texte": "Il descend jusqu’à la table du registre.",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "Le bureau d’Irius",
-        "texte": "Le savant y range ses livres. La croix rouge marque la place de la lettre de Vaelor, si l’espion connaît l’adresse.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "Le vaisseau",
-        "texte": "Il pend à des chaînes entre deux échafaudages. Dans ce scénario, c’est encore une carcasse trouée.",
-        "mj": false
-      },
-      {
-        "n": "8a",
-        "nom": "Le tableau d’outils",
-        "texte": "Au scénario 11, une lime y est rangée à l’envers.",
-        "mj": false
-      },
-      {
-        "n": "8b",
-        "nom": "La table du registre",
-        "texte": "On y note tout ce qui entre. Au scénario 11, une ligne a bavé.",
-        "mj": false
-      },
-      {
-        "n": "8c",
-        "nom": "La lune peinte",
-        "texte": "Au scénario 11, les ouvriers y comptent à la craie les jours qui restent.",
-        "mj": false
-      },
-      {
-        "n": "8d",
-        "nom": "La niche",
-        "texte": "Elle ferme à clé. Le petit fragment d’éthérium y dort dans un coffret de plomb.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "L’auberge du pont",
-        "texte": "La partie de cartes avec Livia, puis le genou du géant au-dessus du fleuve.",
-        "mj": false
-      },
-      {
-        "n": "10",
-        "nom": "Skingrad",
-        "texte": "Trois espions suivent le groupe dans les vignes. L’espion Vaelor relève ses messages à la chapelle.",
-        "mj": false
-      }
-    ],
-    "signes": "Si votre bastion est ailleurs, gardez les mêmes pièces et changez le décor autour.",
-    "schema": "Dans le bastion, on passe par la cour pour aller partout, et on descend à la cale par la salle commune.",
-    "vues": [
-      {
-        "titre": "La route du retour",
-        "phrase": "On part d’Anvil, à gauche, et on arrive au bastion, à droite.",
-        "nums": [
-          "9",
-          "10"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le bastion au rez-de-chaussée",
-        "phrase": "On entre par le sud. Le bâtiment du fond est adossé à la falaise.",
-        "nums": [
-          "1",
-          "1a",
-          "2",
-          "2a",
-          "3",
-          "4",
-          "5",
-          "6a",
-          "6b",
-          "6c"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "À l’étage",
-        "phrase": "Deux étages séparés, avec chacun son escalier.",
-        "nums": [
-          "5a",
-          "7"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Dans la cale",
-        "phrase": "C’est une immense cave sous la cour. L’escalier et le monte-charge arrivent en haut du plan.",
-        "nums": [
-          "8",
-          "8a",
-          "8b",
-          "8c",
-          "8d"
-        ],
-        "mj": false
-      }
-    ]
+    "pont": {
+      "titre": "L’auberge du pont",
+      "phrase": "Le groupe sort de l’auberge et regarde vers l’ouest. La lune rouge est de ce côté-là, derrière le géant.",
+      "l": 640,
+      "h": 680,
+      "joueurs": "meme"
+    },
+    "chapelle": {
+      "titre": "La chapelle de Skingrad",
+      "phrase": "Il n’y a qu’une porte, en bas. Le groupe attend dans le noir, derrière les colonnes, et il voit tout ce qui se passe près du tronc.",
+      "l": 560,
+      "h": 680,
+      "joueurs": "autre"
+    },
+    "bastion": {
+      "titre": "Le bastion",
+      "phrase": "On entre par le bas. Il faut traverser la cour pour aller partout, et le navire est caché dessous.",
+      "l": 680,
+      "h": 772,
+      "joueurs": "meme"
+    },
+    "salle": {
+      "titre": "La salle commune du bastion",
+      "phrase": "On vient de la cour, en bas. Les deux petites pièces sont côte à côte, à droite.",
+      "l": 640,
+      "h": 520,
+      "joueurs": "meme"
+    },
+    "cale": {
+      "titre": "La cale sous la cour",
+      "phrase": "L’escalier arrive en haut du plan. Le navire pend à ses chaînes, et la lune d’Irius est dessinée sur le mur du fond.",
+      "l": 560,
+      "h": 740,
+      "joueurs": "meme"
+    }
   },
   "act-iii/the-weight-of-thrones": {
-    "titre": "La Cité impériale",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "Le pont",
-        "texte": "La seule entrée par la terre. Le groupe arrive par là dans l’après-midi.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "La porte",
-        "texte": "Caeso attend au pied d’une colonne avec une convocation. L’espionne aux gants fins suit le groupe à partir d’ici (Perception DD 13).",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "Le palais",
-        "texte": "Au pied de la Tour d’Or Blanc. Serena et Daro reçoivent ici.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "L’atelier du Synode",
-        "texte": "Calara y plonge le fragment dans sa cuve. On le reconnaît à sa haute cheminée.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "Les délégations",
-        "texte": "Vedran habite ici, un peu au nord de la porte.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "Les auberges",
-        "texte": "Le groupe y dort. La dernière nuit, une lettre de Vaelor l’attend sur l’oreiller.",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "Le Front de mer",
-        "texte": "Hors des remparts, derrière une petite porte. Silene y donne rendez-vous.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "L’antichambre",
-        "texte": "Caeso y interroge les personnages un par un. Les papiers de Fort Brisegrès sont chez lui.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "Le bureau du greffier",
-        "texte": "Tullus Adrio travaille ici. C’est lui qui vend la liste des visiteurs.",
-        "mj": false
-      },
-      {
-        "n": "10",
-        "nom": "Les écuries",
-        "texte": "Serena reçoit dehors, dans la cour, pendant qu’on selle les chevaux.",
-        "mj": false
-      },
-      {
-        "n": "11",
-        "nom": "La salle des Sceaux",
-        "texte": "Ronde et sans fenêtre, sous la tour. Serena et Daro s’y disputent devant le groupe.",
-        "mj": false
-      },
-      {
-        "n": "12",
-        "nom": "Le cabinet de Daro",
-        "texte": "Le conseiller y offre des poires et demande la tablette.",
-        "mj": false
-      },
-      {
-        "n": "13",
-        "nom": "La gargote",
-        "texte": "Silene est assise au fond, habillée en marchande de poisson.",
-        "mj": false
-      },
-      {
-        "n": "14",
-        "nom": "Les caves",
-        "texte": "On les loue à la semaine et personne ne pose de questions. L’espionne finit par les fouiller si on ne l’a pas semée.",
-        "mj": false
-      },
-      {
-        "n": "15",
-        "nom": "Le fort de Serena",
-        "texte": "Au pied des monts Jerall. Les murs sont bons, le toit est à refaire.",
-        "mj": true
-      },
-      {
-        "n": "16",
-        "nom": "L’arsenal de Daro",
-        "texte": "En pleine ville, contre le rempart nord.",
-        "mj": true
-      },
-      {
-        "n": "17",
-        "nom": "La tour de Calara",
-        "texte": "Une vieille tour de garde sur une île du lac.",
-        "mj": true
-      },
-      {
-        "n": "18",
-        "nom": "La prison de Silene",
-        "texte": "Creusée dans la falaise, au-dessus du lac. C’est humide et personne n’y va.",
-        "mj": true
-      },
-      {
-        "n": "19",
-        "nom": "Le comptoir de Vedran",
-        "texte": "Un comptoir fortifié près de Cheydinhal, à l’est.",
-        "mj": true
-      }
-    ],
-    "signes": "En rouge, ce que les joueurs ne voient pas. La mine inondée, si le groupe refuse tout le monde, se place où vous voulez à une journée de la ville.",
-    "schema": "Le premier soir, Caeso mène le groupe jusqu’à la salle des Sceaux. Ensuite les joueurs ont deux jours, avec quatre visites au plus, et vont où ils veulent.",
-    "vues": [
-      {
-        "titre": "La ville",
-        "phrase": "Une île au milieu du lac. On arrive par le pont, à gauche.",
-        "nums": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5",
-          "6",
-          "7",
-          "16"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le rez-de-chaussée du palais",
-        "phrase": "On entre par la gauche, côté ville. L’escalier de la tour mène au sous-sol et à l’étage.",
-        "nums": [
-          "8",
-          "9",
-          "10"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Les caves et l’étage du palais",
-        "phrase": "La salle des Sceaux est au sous-sol, le cabinet de Daro au premier étage.",
-        "nums": [
-          "11",
-          "12"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Le Front de mer",
-        "phrase": "On descend de la ville par un escalier, à droite.",
-        "nums": [
-          "13",
-          "14"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Les cinq chantiers",
-        "phrase": "Chaque allié propose un endroit pour construire le vaisseau. Les joueurs les découvrent au fil des visites.",
-        "nums": [
-          "15",
-          "16",
-          "17",
-          "18",
-          "19"
-        ],
-        "mj": false
-      }
-    ]
+    "ville": {
+      "titre": "La Cité impériale",
+      "phrase": "On arrive par le pont, à l’ouest. Le palais est au milieu, et le Front de mer est en dehors des remparts.",
+      "l": 680,
+      "h": 700,
+      "joueurs": "meme"
+    },
+    "quais": {
+      "titre": "Le Front de mer",
+      "phrase": "On descend de la ville par l’escalier, à droite. La gargote et les caves donnent sur les quais.",
+      "l": 520,
+      "h": 520,
+      "joueurs": "meme"
+    },
+    "palais": {
+      "titre": "Le rez-de-chaussée du palais",
+      "phrase": "On entre par la gauche. Au bout du couloir, l’escalier de la tour descend à la salle des Sceaux et monte chez Daro.",
+      "l": 660,
+      "h": 620,
+      "joueurs": "autre"
+    },
+    "atelier": {
+      "titre": "L’atelier du Synode",
+      "phrase": "Le groupe est entre la cuve et la porte. Les lampes sont de l’autre côté de la cuve.",
+      "l": 520,
+      "h": 480,
+      "joueurs": "meme"
+    },
+    "bastion": {
+      "titre": "Le bastion",
+      "phrase": "On entre par la grande porte, en bas. La cale occupe tout le dessous de la cour.",
+      "l": 640,
+      "h": 680,
+      "joueurs": "meme"
+    }
   },
   "act-iv/ash-under-a-blue-world": {
-    "titre": "L’observatoire enterré sous le cratère",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "La plaine de cendre",
-        "texte": "Le vaisseau est posé là. De très vieilles traces de pas mènent à la crête. Certaines sont des pieds d’enfants.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "Le rebord du cratère",
-        "texte": "Derrière la crête, le sol tombe à pic. C’est ici que Vedran décolle et part à la dérive.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "La porte sous la cendre",
-        "texte": "Deux lunes sont gravées dessus. Le fragment l’ouvre tout de suite, mais Vaelion voit la lumière. À la main, elle coûte un cran d’air.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "Le couloir en pente",
-        "texte": "Trois fosses à sauter. Deux gardes morts font leur ronde et demandent le mot de veille. C’est « Relève ».",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "L’observatoire",
-        "texte": "La salle ronde sous sa coupole. L’instrument du centre montre Nirn, le Numidium et le navire de Vaelion.",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "Le dortoir",
-        "texte": "Quarante hamacs. Le fantôme de Jazhira est assis sous la fresque.",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "La serre",
-        "texte": "Les cristaux rendent 2 crans d’air. En échange, chacun teste son Sang-froid DD 13.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "La porte ronde",
-        "texte": "En bas des marches, sous l’instrument. Alignez ses anneaux et vous pourrez la refermer derrière vous.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "Le haut du puits",
-        "texte": "Juste derrière la porte ronde. Le scénario 14 commence ici.",
-        "mj": true
-      }
-    ],
-    "signes": "V : Vedran. G : un garde mort. J : Jazhira. Les joueurs ne voient ni les noms du dortoir et de la serre, ni le puits.",
-    "schema": "Le groupe part du vaisseau, trouve la porte au pied de la crête et descend le couloir. Dans l’observatoire, il choisit où aller.",
-    "vues": [
-      {
-        "titre": "Dehors sur la plaine",
-        "phrase": "Le nord est en haut. La porte est cachée au pied de la crête.",
-        "nums": [
-          "1",
-          "2",
-          "3"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Dans le couloir",
-        "phrase": "On entre par le bas de l’image et on descend vers la coupole.",
-        "nums": [
-          "4"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Sous la coupole",
-        "phrase": "On arrive par le bas. Toutes les salles donnent ici.",
-        "nums": [
-          "5",
-          "8",
-          "9"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Derrière la porte basse",
-        "phrase": "La chambre où dormait toute l’expédition. Elle n’a pas d’autre issue.",
-        "nums": [
-          "6"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Derrière l’arche",
-        "phrase": "Les cristaux couvrent les murs. La serre n’a pas d’autre issue.",
-        "nums": [
-          "7"
-        ],
-        "mj": false
-      }
-    ]
+    "dehors": {
+      "titre": "De l’Espoir de Cyrodiil au cratère",
+      "phrase": "Le groupe part du vaisseau, en bas, et suit les empreintes vers la crête. La flèche rouge montre où Vedran va s’envoler.",
+      "l": 600,
+      "h": 720,
+      "joueurs": "autre"
+    },
+    "couloir": {
+      "titre": "Le couloir des gardes morts",
+      "phrase": "On entre par la porte, en bas, et on descend vers la grande salle. Les deux gardes marchent entre la première fosse et la deuxième.",
+      "l": 440,
+      "h": 660,
+      "joueurs": "meme"
+    },
+    "salle": {
+      "titre": "La grande salle de l’observatoire",
+      "phrase": "On arrive par le couloir, en bas. Les marches passent sous l’instrument et s’arrêtent devant la porte ronde.",
+      "l": 640,
+      "h": 540,
+      "joueurs": "autre"
+    },
+    "dortoir": {
+      "titre": "Le dortoir",
+      "phrase": "On entre à droite, par la porte basse. Jazhira est assise tout au fond, sous la fresque.",
+      "l": 560,
+      "h": 424,
+      "joueurs": "autre"
+    },
+    "serre": {
+      "titre": "La serre",
+      "phrase": "On entre à gauche, par l’arche. Les cristaux couvrent tous les murs.",
+      "l": 560,
+      "h": 424,
+      "joueurs": "meme"
+    }
   },
   "act-iv/resolution-activation-or-failure": {
     "titre": "Le Bastion des étoiles, de la surface au Pylône",
@@ -1844,117 +616,26 @@
     ]
   },
   "act-iv/the-aetherius-pylon": {
-    "titre": "La salle du Pylône d’Aetherius",
-    "legende": [
-      {
-        "n": "1",
-        "nom": "La porte ronde",
-        "texte": "Elle vient de l’observatoire. Si ses anneaux sont alignés, le groupe la referme derrière lui et gagne un tour.",
-        "mj": false
-      },
-      {
-        "n": "2",
-        "nom": "Le premier palier et le volant",
-        "texte": "Le volant commande les lames. Crochetage DD 15 pour les arrêter ou les mettre en marche.",
-        "mj": false
-      },
-      {
-        "n": "3",
-        "nom": "Les lames de pierre",
-        "texte": "Elles tournent si le groupe s’est battu contre les gardes morts. Pour passer, Athlétisme DD 14, ou 1d10 dégâts.",
-        "mj": false
-      },
-      {
-        "n": "4",
-        "nom": "Le deuxième palier",
-        "texte": "À mi-hauteur, sur la paroi d’en face. On saute de palier en palier.",
-        "mj": false
-      },
-      {
-        "n": "5",
-        "nom": "Le dernier palier",
-        "texte": "Une phrase est gravée sur l’arche. « Ici, ce que vous dites est entendu. »",
-        "mj": false
-      },
-      {
-        "n": "6",
-        "nom": "L’arche",
-        "texte": "La seule entrée de la salle. Vaelion Sul et ses gardes arrivent par là.",
-        "mj": false
-      },
-      {
-        "n": "7",
-        "nom": "La colonne",
-        "texte": "Du cristal et du métal. On pose la main dessus pour l’étape de l’esprit.",
-        "mj": false
-      },
-      {
-        "n": "8",
-        "nom": "Les trois anneaux",
-        "texte": "Ils flottent autour de la colonne. On les pousse à l’épaule.",
-        "mj": false
-      },
-      {
-        "n": "9",
-        "nom": "Le siège",
-        "texte": "Au pied de la colonne, face à l’arche. Ses accoudoirs sont usés.",
-        "mj": false
-      },
-      {
-        "n": "10",
-        "nom": "L’encoche",
-        "texte": "On y pose le fragment et on l’accorde. Le personnage qui s’en charge est à découvert.",
-        "mj": false
-      },
-      {
-        "n": "11",
-        "nom": "Les rayons",
-        "texte": "Ils brûlent. En traverser un coûte 1d10 dégâts. Si l’on brise une lentille, son rayon dévie.",
-        "mj": false
-      },
-      {
-        "n": "12",
-        "nom": "Les murs gravés",
-        "texte": "Des lunes s’y allument et montrent jusqu’où pousser les anneaux.",
-        "mj": false
-      },
-      {
-        "n": "P",
-        "nom": "Le portail ennemi",
-        "texte": "Il s’ouvre au deuxième tour, contre le mur nord. Athlétisme, Altération ou Conjuration DD 15 pour le fermer.",
-        "mj": true
-      }
-    ],
-    "signes": "V : Vaelion Sul. G : ses gardes. P : le portail. Pointillé brun : les sauts d’un palier à l’autre.",
-    "schema": "On descend le puits en sautant, puis on passe l’arche. Dans la salle, trois endroits servent à éveiller la machine.",
-    "vues": [
-      {
-        "titre": "Dans le puits",
-        "phrase": "Le puits est vu de côté. On entre en haut à gauche et on sort en bas à droite.",
-        "nums": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "mj": false
-      },
-      {
-        "titre": "Dans la salle du Pylône",
-        "phrase": "La salle est vue de dessus, avec le nord en haut. On entre par l’arche, en bas.",
-        "nums": [
-          "6",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "P"
-        ],
-        "mj": false
-      }
-    ]
+    "puits": {
+      "titre": "Le puits vu d’en haut",
+      "phrase": "On entre par la porte ronde, en bas du dessin, et on arrive sur le premier palier. Les deux autres sont plus bas dans le puits. On saute de l’un à l’autre jusqu’à l’arche.",
+      "l": 600,
+      "h": 728,
+      "joueurs": "meme"
+    },
+    "salle": {
+      "titre": "La salle du Pylône",
+      "phrase": "On entre par l’arche, en bas du dessin. On pousse les anneaux tout autour de la colonne, et on place le fragment dans l’encoche, à droite.",
+      "l": 640,
+      "h": 696,
+      "joueurs": "meme"
+    },
+    "bataille": {
+      "titre": "Le début de la bataille",
+      "phrase": "Vaelion et ses gardes sont devant l’arche, la seule sortie. Placez les personnages là où ils se trouvaient à la fin de la discussion.",
+      "l": 640,
+      "h": 696,
+      "joueurs": "autre"
+    }
   }
 }
