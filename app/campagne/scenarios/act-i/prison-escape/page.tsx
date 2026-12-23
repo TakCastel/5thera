@@ -58,7 +58,7 @@ export default function Page() {
             Dites toujours aux joueurs ce qu’une action va leur coûter avant qu’ils décident. C’est ce qui rend le choix difficile.
           </p>
           <p>
-            Un jet complètement raté, de 5 points ou plus, coûte aussi un cran. Si le choix vous dit déjà combien de crans on perd, comptez seulement ceux-là. Si le jet est raté de moins que ça, le personnage y arrive quand même, mais vous lui ajoutez un petit ennui. Pendant un combat, l’horloge ne bouge pas.
+            Quand un jet est raté de 5 points ou plus, le groupe perd aussi un cran, sauf si le choix vous dit déjà combien on en perd. Quand il est raté de moins que ça, le personnage y arrive quand même, mais vous lui ajoutez un petit ennui. Pendant un combat, l’horloge ne bouge pas.
           </p>
           <p>
             Voici ce qui arrive quand elle se remplit.
@@ -105,7 +105,7 @@ export default function Page() {
           options={[
             {
               quoi: 'Accepter son marché',
-              suite: 'S’rifa ouvre la grille sans jet. Pour les fers, il lui faudrait dix minutes par personne, et elle refuse d’attendre ici. Elle accompagne le groupe dans les étages et répond à ses questions sur le fort. Juste avant la cour, elle disparaît. Les personnages la retrouveront dehors.'
+              suite: 'S’rifa ouvre la grille sans jet. Pour les fers, il lui faudrait dix minutes par personne, et elle refuse d’attendre ici. Elle accompagne le groupe dans le fort et répond à ses questions sur le fort. Juste avant la cour, elle disparaît. Les personnages la retrouveront dehors.'
             },
             {
               quoi: 'Se débrouiller sans elle',
@@ -277,7 +277,7 @@ export default function Page() {
           Sans se retourner, il lance : « Si c’est vous qui avez fait entrer ces elfes, je vous pendrai de mes mains. » Puis il voit leurs haillons de prisonniers et sa colère retombe. « Non. Évidemment que non. Qu’est-ce qu’ils viennent chercher, à la fin ? »
         </p>
         <p>
-          Il s’en doute un peu. Il a posé une lettre à part sur la table, la seule qu’il n’arrive pas à brûler. On lui ordonne de cacher Ammar et de n’en parler à personne. Elle est signée du conseiller Daro, un homme puissant à la capitale. C’est la preuve que l’Empire était au courant.
+          Il s’en doute un peu. Il a posé une lettre à part sur la table, la seule qu’il n’arrive pas à brûler. C’est l’ordre de cacher Ammar et de n’en parler à personne, signé par le conseiller Daro, un homme puissant à la capitale. C’est la preuve que l’Empire était au courant.
         </p>
         <Choix
           options={[
@@ -434,7 +434,7 @@ export default function Page() {
         </p>
         <Autrement titre="Si S’rifa n’est pas avec eux">
           <p>
-            Ammar, Brolin ou Quintus peut leur dire la même chose. S’ils sont seuls, expliquez-le vous-même aux joueurs. À force d’écouter parler les gardes, leurs personnages connaissent la région.
+            Ammar, Brolin ou Quintus peut leur dire la même chose. S’ils sont seuls, expliquez-le vous-même aux joueurs. Leurs personnages ont assez écouté parler les gardes pour connaître la région.
           </p>
         </Autrement>
       </BookSection>
@@ -444,7 +444,7 @@ export default function Page() {
           D’abord, la récompense : chaque personnage gagne +1 dans une compétence dont il s’est servi ce soir.
         </p>
         <p>
-          Ensuite, ce que les joueurs ont fait va changer la suite de l’histoire. Cochez ce qui s’est passé à votre table.
+          Cochez ensuite ce qui s’est passé à votre table, parce que ça va changer la suite de l’histoire.
         </p>
         <Bilan
           lignes={[

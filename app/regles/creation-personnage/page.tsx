@@ -229,7 +229,7 @@ export default function Page() {
               <tr>
                 <td>
                   <strong>Négociateur</strong>
-                  <small>Savoir : politique</small>
+                  <small>Savoir : politique impériale</small>
                 </td>
                 <td>Discours, Perception, Illusion</td>
                 <td>Défense, Vol à la tire, Guérison</td>

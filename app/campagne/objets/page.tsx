@@ -67,7 +67,7 @@ export default function Page() {
           Cette copie vous sert de roue de secours. Si le groupe n’a pas le dossier, elle suffit pour trouver l’Airain creux et l’aventure continue. Par contre, elle ne prouve rien, parce que n’importe qui aurait pu la dessiner.
         </p>
         <p>
-          Si les personnages en ont besoin, S’rifa finit par la leur donner, au scénario 2 ou 3. Si elle est fâchée avec eux, elle la vend à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire. Il est à Puits-Maigre, le village où le groupe se réfugie au scénario 3, et il leur donne la carte.
+          Si les personnages en ont besoin, S’rifa la leur donne au scénario 2 ou 3, en échange d’un service. S’ils se sont évadés sans elle, ou s’ils l’ont fâchée en route, elle la vend à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire. Il est à Puits-Maigre, le village où le groupe se réfugie au scénario 3, et il leur donne la carte.
         </p>
         <p>
           Il y a une conséquence. Si le Thalmor récupère le dossier, il voit que la cire a été recollée. Il comprend que quelqu’un a fait une copie, et il se met à la chercher.
@@ -81,7 +81,7 @@ export default function Page() {
           On la trouve au scénario 1, dans le bureau de Varo. Si les personnages arrivent à convaincre le capitaine qu’ils sont innocents, il la leur donne. Sinon, ils peuvent la voler. Dans les deux cas, ils doivent passer avant que la tour s’écroule.
         </p>
         <p>
-          Elle servira au scénario 8, quand le groupe cherchera des alliés à la capitale. Elle donne +2 pour convaincre Daro, qui n’a pas envie qu’on la lise. Elle donne aussi +2 avec la <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj>, une générale à qui il avait tout caché. Le bonus sert une seule fois avec chacun.
+          Elle servira au scénario 8, quand le groupe cherchera des alliés à la capitale. Daro n’a pas envie qu’on la lise. Si le groupe la lui montre, il a +2 pour le convaincre, et s’il la lui rend, Daro accepte sans jet. Elle donne aussi +2 avec la <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj>, une générale à qui il avait tout caché.
         </p>
 
         <BookHeading>La moitié d’un petit bâton en os</BookHeading>
@@ -114,7 +114,10 @@ export default function Page() {
           Elle est très lourde et il faut la porter sur le dos. Le personnage qui s’en charge a -2 en Athlétisme et en Furtivité.
         </p>
         <p>
-          On peut en faire une copie. Le plus simple est de poser une feuille dessus et de frotter avec du fusain. Ça prend une demi-heure et il n’y a pas de jet à faire. On peut aussi la redessiner à la main, en deux heures, avec un jet de Savoir (Dwemers) DD 13. Si ce jet est raté, il y a une erreur dans le dessin, et on ne s’en apercevra que sur le chantier du navire.
+          On peut en faire une copie. Il suffit de poser une feuille dessus et de frotter avec du fusain. Ça prend une demi-heure et il n’y a pas de jet à faire.
+        </p>
+        <p>
+          Si les personnages la sortent de son cadre en forçant, un coin peut casser. Il leur manquera alors un bout de la route, et le savant Irius Quill aura plus de mal à la calculer au scénario 10.
         </p>
         <p>
           Si le groupe perd la tablette, l’aventure continue. Le journal des ingénieurs, juste en dessous, suffit pour construire le navire. Pour la route, une carte du ciel trouvée au scénario 11 fera l’affaire.
@@ -151,7 +154,15 @@ export default function Page() {
           D’autres peuvent l’entendre. <Pnj slug="mercenary-mage-linneve">Linneve</Pnj>, la mage qui accompagne Cassian, le remarque à moins de dix pas. Plus tard, le groupe le rangera dans un coffret doublé de plomb, au bastion, la forteresse où il construit son navire.
         </p>
         <p>
-          Si les mercenaires le prennent au scénario 7, le Thalmor l’envoie à Anvil, un port de l’Empire. Le groupe y va au scénario 9 et il le récupère à coup sûr.
+          Si les mercenaires le prennent au scénario 7, le groupe a une nuit pour le leur reprendre. S’il n’y arrive pas, le Thalmor l’envoie à Anvil, un port de l’Empire. Le groupe y va au scénario 9 et il le récupère à coup sûr.
+        </p>
+
+        <BookHeading>Les ordres du capitaine Cassian</BookHeading>
+        <p>
+          Cassian garde une lettre dans la poche de sa veste. Elle lui demande de rapporter la tablette et le cristal, et de tuer tous les témoins. Il n’a pas l’intention d’obéir à cette partie-là. Les personnages peuvent la lui voler, ou la trouver sur lui après un combat.
+        </p>
+        <p>
+          Elle est signée V. S., pour Vaelion Sul, et elle finit par sa phrase préférée : « Le ciel n’attend pas les empires. » Lisez-la lentement aux joueurs, parce qu’ils l’entendront de sa bouche au scénario 9. À la capitale, au scénario 8, cette lettre donne +2 pour convaincre la légate Serena, ou l’espionne <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>.
         </p>
       </BookSection>
 
@@ -161,7 +172,7 @@ export default function Page() {
         </p>
         <BookHeading>La grosse pierre d’Anvil</BookHeading>
         <p>
-          C’est un gros bloc d’éthérium, le même cristal que le fragment. Il a la taille d’un tonnelet et il faut être deux pour le porter. On l’installe au milieu du navire et il le fait voler. C’est pour ça qu’on l’appelle aussi « le cœur ».
+          C’est un bloc d’éthérium gros comme une tête, le même cristal que le fragment. Dans sa caisse, il faut être deux pour le porter. On l’installe au milieu du navire et il le fait voler. C’est pour ça qu’on l’appelle aussi « le cœur ».
         </p>
         <p>
           Vaelion l’avait acheté pour son propre navire. Mais la douane d’Anvil a saisi la caisse par hasard et elle l’a mise dans un entrepôt. Au scénario 9, <Link href={scenarioHref('act-iii/storm-over-cyrodiil')}>Tempête sur Cyrodiil</Link>, le groupe vient la chercher, et la flotte des Hauts-Elfes attaque la ville pour la reprendre.
@@ -184,7 +195,7 @@ export default function Page() {
                 <th>Pièce</th>
                 <th>Où la trouver</th>
                 <th>À quoi elle sert</th>
-                <th>Si elle est abîmée</th>
+                <th>Ce qui peut lui arriver</th>
               </tr>
             </thead>
             <tbody>
@@ -194,7 +205,7 @@ export default function Page() {
                 </td>
                 <td>À Vilverin, une vieille ruine elfique près de la capitale, où l’Empire a un dépôt</td>
                 <td>Elle empêche la grosse pierre de s’emballer</td>
-                <td>Le navire tremble et on l’entend de loin</td>
+                <td>Rien, si le groupe va la chercher lui-même</td>
               </tr>
               <tr>
                 <td>
@@ -202,7 +213,7 @@ export default function Page() {
                 </td>
                 <td>Dans une bibliothèque hantée, sous la capitale</td>
                 <td>Elle montre la route de Masser</td>
-                <td>Le navire dévie et il répond en retard</td>
+                <td>Elle se déchire si on se bat pour l’avoir, et le navire sera plus dur à piloter au scénario 12</td>
               </tr>
               <tr>
                 <td>
@@ -210,16 +221,16 @@ export default function Page() {
                 </td>
                 <td>Dans un abri du Marais noir, que des soldats du Thalmor sont en train de vider</td>
                 <td>Ce verre magique garde l’air et la chaleur autour du navire</td>
-                <td>L’équipage a froid et il entend des voix</td>
+                <td>S’il en manque, ou si l’une d’elles est fêlée, le navire a une avarie</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p>
-          Si une pièce est abîmée ou sabotée, comptez une avarie.
+          Si le groupe refuse d’aller chercher une pièce, quelqu’un d’autre y va à sa place. Elle arrive en mauvais état, et ça compte aussi pour une avarie.
         </p>
         <p>
-          Les plaques de verre sont fragiles. Pour leur faire traverser le marais à pied, il faut un jet de groupe d’Athlétisme ou de Survie. Attention aussi à celles que le Thalmor emporte, parce qu’elles vont sur le navire de Vaelion. Au scénario 14, ce navire pourra tirer deux fois sur les personnages au lieu d’une.
+          Il faut six plaques de verre. Celles que le Thalmor emporte vont sur le navire de Vaelion, et une seule suffit pour qu’il tire deux fois sur les personnages au scénario 14, au lieu d’une.
         </p>
 
         <BookHeading>L’Espoir de Cyrodiil</BookHeading>
@@ -230,7 +241,7 @@ export default function Page() {
           Ils l’ont réparée avec du vieux laiton et du bois si neuf qu’il sent encore la résine. Le pont est étroit, et tout vibre quand on accélère. Une quinzaine de personnes peuvent monter à bord, avec peu de bagages.
         </p>
         <p>
-          La solidité du navire se compte en points, qu’on appelle la Coque. Elle commence à 6, et chaque avarie lui enlève 1 point. Dites aux joueurs combien il en reste, et rappelez-leur qu’il en faut au moins 2 pour rentrer chez eux. Au scénario 12, <Link href={scenarioHref('act-iii/course-to-the-stars')}>Cap sur les étoiles</Link>, vous verrez comment ils peuvent la protéger pendant le voyage, et ce qui se passe si elle tombe à 0.
+          La solidité du navire se compte en points, qu’on appelle la Coque. Elle commence à 6, et chaque avarie lui enlève 1 point. Le saboteur en cause peut-être quelques-unes que personne n’a vues, et vous les annoncez au décollage. Dites aux joueurs combien il en reste, et rappelez-leur qu’il en faut au moins 2 pour rentrer chez eux. Au scénario 12, <Link href={scenarioHref('act-iii/course-to-the-stars')}>Cap sur les étoiles</Link>, vous verrez comment ils peuvent la protéger pendant le voyage, et ce qui se passe si elle tombe à 0.
         </p>
       </BookSection>
 
@@ -252,10 +263,10 @@ export default function Page() {
           Il leur reste donc une nuit pour trouver mieux. C’est le scénario 15, <Link href={scenarioHref('act-iv/resolution-activation-or-failure')}>Le Prix de l’aube</Link>. Ils ont deux solutions, et chacune coûte cher. Expliquez bien les deux aux joueurs avant qu’ils choisissent.
         </p>
         <p>
-          <strong>Détruire le Pylône.</strong> Le géant se brise, et le fragment aussi. Mais les lunes se dérèglent, et la magie reste faible dans le monde entier pendant des années.
+          <strong>Détruire le Pylône.</strong> Le géant se brise, et le fragment aussi. Mais les lunes se dérèglent, la mer noie des ports, et la magie reste faible dans le monde entier pendant des années.
         </p>
         <p>
-          <strong>Changer son réglage.</strong> La machine démonte le géant petit à petit, et personne n’en souffre en bas. Le fragment reste en place. Mais il faut que quelqu’un s’assoie dans le siège du Pylône, sur la lune, et qu’il y reste jusqu’à sa mort.
+          <strong>Changer son réglage.</strong> La machine démonte le géant petit à petit, et personne n’en souffre en bas. Le fragment reste en place. Mais il faut que quelqu’un s’assoie dans le siège de pierre, au pied de la colonne, et qu’il y passe sa vie. Une pilote khajiite, Jazhira, l’a fait il y a des siècles, et son corps y est encore.
         </p>
 
         <BookHeading>Le navire de Vaelion</BookHeading>
@@ -290,7 +301,7 @@ export default function Page() {
           Comme il est fait de morceaux de plusieurs mondes, il tient mal. Il apparaît et il disparaît en marchant. Deux témoins qui étaient côte à côte ne racontent pas la même chose, et aucun des deux ne ment.
         </p>
         <p>
-          On ne peut pas le combattre, donc il n’a ni Santé ni Garde. Quand il est tout près, demandez un jet de Sang-froid DD 13. Vous pouvez aussi raconter deux versions de la même scène, et laisser les joueurs dire laquelle leurs personnages ont vécue.
+          On ne peut pas le combattre, donc il n’a ni Santé ni Garde. Un personnage qui veut s’approcher de lui fait un jet de Sang-froid DD 15 à chaque tour. Quand le groupe s’aperçoit qu’il a vécu deux versions de la même nuit, chacun fait un jet de Sang-froid DD 13. Tout est expliqué au scénario 10.
         </p>
         <p>
           Il a un seul point faible. Il s’arrête dès qu’on voit Masser dans le ciel, et il repart quand elle se couche. C’est aux joueurs de le remarquer, au scénario 10.

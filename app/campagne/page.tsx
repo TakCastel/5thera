@@ -145,7 +145,7 @@ export default function Page() {
         </p>
         <BookHeading>Un professeur qui a perdu ses élèves</BookHeading>
         <p>
-          Le grand méchant s’appelle <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>. C’est un archimage haut-elfe, et il enseignait la magie à Alinor. Pendant la Grande Guerre, l’armée lui a demandé ses meilleurs élèves. Il en a choisi soixante. Quatre seulement sont rentrés.
+          Le grand méchant s’appelle <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>. C’est un archimage haut-elfe, et il enseignait la magie à Alinor. Pendant la Grande Guerre, l’armée lui a demandé ses meilleurs élèves. Il en a choisi soixante. Quatre seulement sont rentrés, et ils sont devenus ses gardes.
         </p>
         <p>
           Il ne s’en est jamais remis, et il a longtemps cherché qui était responsable. Il a fini par se dire que c’était l’Empire. Si l’Empire n’avait jamais existé, il n’y aurait pas eu de guerre, et ses élèves seraient encore en vie. Alors il a décidé de faire en sorte que l’Empire n’ait jamais existé.
@@ -226,7 +226,7 @@ export default function Page() {
           <strong><Scenario num={10} />.</strong> Le Numidium est terminé et il marche vers la Cité impériale. Le groupe le croise sur la route. Le lendemain matin, les personnages ne sont plus d’accord sur ce qui s’est passé dans la nuit. Au bastion, un savant, <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, les aide à comprendre que la lune arrête le géant et que le Pylône peut l’arrêter pour toujours.
         </p>
         <p>
-          Il faut faire vite. Dans trois semaines, ce sera la nouvelle lune. On ne verra plus Masser pendant trois jours, donc plus rien ne retiendra le géant. Et le navire ne peut faire le voyage qu’un seul soir, deux jours avant.
+          Il faut faire vite. Dans trois semaines, ce sera la nouvelle lune. On ne verra plus Masser pendant trois jours, donc plus rien ne retiendra le géant. Et le navire ne peut faire le voyage qu’un seul soir par mois. Ce mois-ci, ça tombe deux jours avant.
         </p>
         <p>
           <strong><Scenario num={11} />.</strong> L’Espoir de Cyrodiil, c’est le nom du navire. Il lui manque encore trois pièces, et le groupe part les chercher dans des endroits dangereux. Pendant ce temps, un traître payé par le Thalmor abîme le navire en cachette, et une armée ennemie cherche le bastion.
@@ -237,19 +237,19 @@ export default function Page() {
 
         <TitreActe id="act-iv" />
         <p>
-          <strong><Scenario num={13} />.</strong> Les personnages explorent la lune. Sous la cendre, ils trouvent un observatoire abandonné et le fantôme d’une femme-chat, Jazhira. Des gens ont habité ici il y a très longtemps, et le Pylône leur donnait de l’air. Elle leur explique que le petit cristal ne fait marcher la machine qu’une seule nuit. Ensuite, quelqu’un doit s’asseoir dans un siège, à son pied, et ne plus jamais en bouger. Jazhira l’a fait, et elle y a passé sa vie.
+          <strong><Scenario num={13} />.</strong> Les personnages explorent la lune. Sous la cendre, ils trouvent un observatoire abandonné et le fantôme d’une femme-chat, Jazhira. Des gens ont habité ici il y a très longtemps, et le Pylône leur donnait de l’air. Elle leur explique que le petit cristal ne fait marcher la machine qu’une seule nuit. Ensuite, quelqu’un doit s’asseoir dans un siège, à son pied, et ne plus jamais en bouger. Jazhira l’a fait. Elle y a passé sa vie, et son corps y est encore.
         </p>
         <p>
-          <strong><Scenario num={14} />.</strong> Vaelion arrive quelques heures après eux. Il leur raconte l’histoire de ses élèves et leur demande de le laisser faire. S’ils refusent, il se bat. Les personnages doivent mettre la machine en marche pendant le combat. Quand ils y arrivent, tout en bas, le Numidium se fige au milieu d’un pas.
+          <strong><Scenario num={14} />.</strong> Vaelion arrive juste derrière eux, avec ses anciens élèves pour gardes. Il explique ce qu’il veut et demande aux personnages de le laisser faire. S’ils refusent, il se bat. Les personnages doivent mettre la machine en marche pendant le combat. Quand ils y arrivent, tout en bas, le Numidium se fige au milieu d’un pas.
         </p>
         <p>
           <strong><Scenario num={15} />.</strong> Au lever du jour, le cristal sera vide et le géant repartira. Les joueurs ont donc une nuit pour trouver une vraie solution, et il y en a deux.
         </p>
         <p>
-          Ils peuvent détruire le Pylône. Le géant se brise avec lui et tout le monde peut rentrer. Mais les lunes se dérèglent, la mer noie des ports, et la magie s’affaiblit pendant des années. Des malades que des sorts gardaient en vie en mourront.
+          Ils peuvent détruire le Pylône. Le géant se brise avec lui et tout le monde peut rentrer. Mais les lunes se dérèglent, la mer noie des ports, et la magie s’affaiblit pendant des années. Des malades que des sorts gardaient en vie vont mourir.
         </p>
         <p>
-          Ils peuvent aussi régler le Pylône pour qu’il démonte le géant sans faire de dégâts. Dans ce cas, un personnage ou un allié doit prendre la place de Jazhira et rester sur la lune jusqu’à la fin de sa vie.
+          Ils peuvent aussi régler le Pylône pour qu’il démonte le géant sans faire de dégâts. Dans ce cas, un personnage ou un allié doit prendre la place de Jazhira. Il y restera jusqu’à la fin de sa vie, sauf si quelqu’un revient un jour le remplacer.
         </p>
         <p>
           Expliquez bien les deux prix aux joueurs, puis laissez-les discuter aussi longtemps qu’ils veulent. À la fin, chacun raconte ce que son personnage est devenu un an plus tard. Les gens qu’ils ont aidés ou trahis pendant la campagne viennent leur rendre visite.
@@ -283,7 +283,7 @@ export default function Page() {
           Il y a deux pierres d’éthérium dans l’histoire, et tout le monde les mélange. La petite est grosse comme un pouce et vient de l’Airain creux, la ruine du scénario 6. C’est la clé du Pylône. Dans les scénarios, on l’appelle « le fragment ».
         </p>
         <p>
-          La grosse est grande comme une tête et vient du port d’Anvil, au scénario 9. Elle fait voler le navire des personnages. On l’appelle « le cœur ».
+          La grosse a la taille d’une tête et vient du port d’Anvil, au scénario 9. Elle fait voler le navire des personnages. On l’appelle « le cœur ».
         </p>
         <BookHeading>Deux navires à ne pas confondre non plus</BookHeading>
         <p>
@@ -327,16 +327,16 @@ export default function Page() {
         </div>
         <RuleBox label="Conseil" title="Si les joueurs perdent quelque chose d’important">
           <p>
-            <strong>Le dossier d’Ammar.</strong> C’est l’étui en cuir qui contient ses trois feuilles, dont la carte de la ruine. S’ils l’ont perdu, <Pnj slug="srifa">S’rifa</Pnj>, une contrebandière enfermée dans la même prison qu’eux, a recopié la carte. Elle la leur montre au scénario 2 ou 3. S’ils l’ont abandonnée dans sa cellule, elle a vendu sa copie à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire du village de Puits-Maigre, et ils la récupèrent chez lui. La copie suffit pour trouver la ruine, mais elle ne prouve rien.
+            <strong>Le dossier d’Ammar.</strong> C’est l’étui en cuir qui contient ses trois feuilles, dont la carte de la ruine. S’ils l’ont perdu, <Pnj slug="srifa">S’rifa</Pnj>, une contrebandière enfermée dans la même prison qu’eux, a recopié la carte. Elle la leur montre au scénario 2 ou 3. S’ils se sont évadés sans elle, ou s’ils l’ont fâchée en route, elle a vendu sa copie à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire du village de Puits-Maigre, et ils la récupèrent chez lui. La copie suffit pour trouver la ruine, mais elle ne prouve rien.
           </p>
           <p>
             <strong>Ammar lui-même.</strong> Si les soldats l’ont emmené, S’rifa ou Riven expliquent l’histoire à sa place. Ce sont eux qui donnent les noms de Celinne et de Salim, les deux personnes capables de lire la carte.
           </p>
           <p>
-            <strong>La tablette de la ruine.</strong> Elle montre les plans du navire et la route de la lune. Au scénario 7, le mercenaire Cassian peut la prendre. Le groupe a alors une nuit pour aller la lui voler. S’il n’y arrive pas, le journal des ingénieurs dwemers suffit pour construire le navire, et une carte du ciel trouvée au scénario 11 aide à trouver la route.
+            <strong>La tablette de la ruine.</strong> Elle montre les plans du navire et la route de la lune. Au scénario 7, le mercenaire Cassian peut la prendre. Le groupe a alors une nuit pour aller la lui reprendre. S’il n’y arrive pas, le journal des ingénieurs dwemers suffit pour construire le navire, et une carte du ciel trouvée au scénario 11 aide à trouver la route.
           </p>
           <p>
-            <strong>Le petit cristal.</strong> Il le faut absolument sur la lune, sinon la machine ne marche pas. Si Cassian l’a pris au scénario 7, le Thalmor l’emporte à Anvil, et les personnages le retrouvent là-bas au scénario 9.
+            <strong>Le petit cristal.</strong> Il le faut absolument sur la lune, sinon la machine ne marche pas. Si Cassian l’a pris au scénario 7 et que le groupe n’a pas pu le lui reprendre, le Thalmor l’emporte à Anvil. Les personnages le retrouvent là-bas au scénario 9.
           </p>
           <p>
             <strong>Quelqu’un que vous jouez.</strong> Si une personne importante meurt, trouvez-lui un remplaçant. Un collègue ou un rival sait la même chose, et il se fait payer plus cher.
@@ -353,13 +353,13 @@ export default function Page() {
         </p>
         <BookHeading>Ceux qui poursuivent le groupe</BookHeading>
         <p>
-          <strong>Larethil</strong> commande l’attaque de la prison et la poursuite, aux scénarios 1 et 2. Comme elle laisse filer des témoins, ses chefs la punissent. Le groupe la retrouve au scénario 11, dans un marais où elle fait un travail pénible. Si elle s’en sort, elle sera aussi sur la lune avec Vaelion.
+          <strong>Larethil</strong> commande l’attaque de la prison et la poursuite, aux scénarios 1 et 2. Comme elle laisse filer des témoins, ses chefs la punissent. Le groupe la retrouve au scénario 11, dans un marais où on l’a envoyée chercher du verre magique. Si elle en repart libre, elle sera aussi sur la lune avec Vaelion.
         </p>
         <p>
-          <strong><Pnj slug="agent-vaelor">Vaelor</Pnj></strong> la remplace à partir de l’acte II. C’est un espion jeune et très poli. Il préfère suivre les gens et payer des informateurs plutôt que se battre. Faites attention, son nom ressemble à celui de Vaelion, qui est son maître.
+          <strong><Pnj slug="agent-vaelor">Vaelor</Pnj></strong> la remplace à partir de l’acte II. C’est un espion jeune et très poli. Il préfère suivre les gens et payer des informateurs plutôt que se battre. Si les joueurs le tuent, un autre espion reprend son nom et son travail. Faites attention, son nom ressemble à celui de Vaelion, qui est son maître.
         </p>
         <p>
-          <strong><Pnj slug="inquisitor-syllandil">Syllandil</Pnj></strong> trouve les pièces et les savants dont Vaelion a besoin pour son géant. C’est lui qui mène la réunion secrète du scénario 4. Il vient ensuite à Anvil, au scénario 9, pour reprendre la grosse pierre.
+          <strong><Pnj slug="inquisitor-syllandil">Syllandil</Pnj></strong> trouve les pièces et les savants dont Vaelion a besoin pour son géant. C’est lui qui mène la réunion secrète du scénario 4. D’habitude, c’est aussi lui qui vient reprendre la grosse pierre à Anvil, au scénario 9.
         </p>
         <p>
           <strong>Vaelion</strong> n’apparaît pas tout de suite. Les joueurs lisent son nom sur une des feuilles d’Ammar. Au scénario 7, ils découvrent sa phrase préférée, « Le ciel n’attend pas les empires ». Au scénario 9, ils entendent sa voix. Ils le rencontrent enfin au scénario 14.
@@ -379,7 +379,7 @@ export default function Page() {
 
         <BookHeading>Ceux qui ont rendu service au groupe</BookHeading>
         <p>
-          Certaines personnes aident les personnages et viennent un jour leur demander quelque chose en échange. Riven, le faussaire, vient à la fin du scénario 5. S’rifa, la contrebandière, vient au scénario 8. Cassian, le mercenaire, vient au scénario 9.
+          Certaines personnes aident les personnages en échange d’un service, et elles viennent un jour le réclamer. Riven, le faussaire, vient à la fin du scénario 5, et S’rifa, la contrebandière, au scénario 8. Cassian, le mercenaire, arrive au scénario 9. Si le groupe et lui se sont quittés en bons termes, il cherche un abri pour ses compagnons.
         </p>
         <p>
           La <Pnj slug="sergeant-dalia-cassia">sergente Dalia Cassia</Pnj> ne réclame rien, mais on la revoit souvent. Au scénario 1, elle protège ses soldats blessés dans la prison en feu. Elle se bat ensuite à Anvil, puis elle garde la porte du bastion pendant que le groupe est sur la lune.

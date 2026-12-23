@@ -464,6 +464,7 @@ export const SAVOIRS = [
   'Ciel et étoiles',
   'Commerce',
   'Guerre',
+  'Religion',
   'Ruines ayléides',
   'Mer et navires',
   'Plantes et poisons',

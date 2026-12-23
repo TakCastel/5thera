@@ -1,7 +1,5 @@
 import Link from 'next/link'
-import { Children } from 'react'
 import { Hero } from './Hero'
-import { PlanAncien } from './PlanAncien'
 import { ScenarioPager } from './ScenarioPager'
 import { getAct, getScenario, scenarioHref } from '@/lib/scenarios'
 
@@ -9,7 +7,6 @@ export function ScenarioPage({ id, children }: { id: string; children: React.Rea
   const s = getScenario(id)
   if (!s) throw new Error(`Scénario inconnu : ${id}`)
   const act = getAct(s.act)!
-  const sections = Children.toArray(children)
   return (
     <article className="page">
       <Hero
@@ -23,10 +20,7 @@ export function ScenarioPage({ id, children }: { id: string; children: React.Rea
         subtitle={s.pitch}
       />
       <p className="gm-note">Pour le MJ seulement. Comptez {s.duree}.</p>
-      {sections.slice(0, 2)}
-      <PlanAncien id={id} />
-      <PlanAncien id={`${id}-enigmes`} />
-      {sections.slice(2)}
+      {children}
       <ScenarioPager id={id} />
     </article>
   )

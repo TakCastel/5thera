@@ -120,7 +120,7 @@ export default function Page() {
           Dehors, un capitaine de mercenaires bloque le sentier avec ses compagnons. Il s’appelle <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> et le Thalmor le paie pour rapporter la tablette et le cristal. Il a aussi reçu l’ordre de tuer les témoins, et il n’en a aucune envie.
         </p>
         <p>
-          Les joueurs peuvent se battre, discuter ou s’enfuir. Si Cassian leur prend quelque chose, ils ont encore la nuit pour aller le lui voler dans un relais de montagne, avant qu’il le remette à un messager du Thalmor.
+          Les joueurs peuvent se battre, discuter ou s’enfuir. Si Cassian leur prend quelque chose, ils ont encore la nuit pour aller le reprendre. Il doit le remettre avant l’aube à un messager du Thalmor, dans une auberge de montagne.
         </p>
         <p>
           L’acte se termine le lendemain soir, autour d’un feu, avec le contact. Il leur conseille d’aller à la Cité impériale, la capitale de l’Empire, parce que les seuls mages capables de construire un tel navire sont là-bas. L’acte III commence quand ils y arrivent, trois semaines plus tard.
@@ -143,11 +143,14 @@ export default function Page() {
         </p>
         <BookHeading>Est-ce que Cassian leur en veut ?</BookHeading>
         <p>
-          Le capitaine des mercenaires peut revenir au scénario 9. Si le groupe et lui se sont quittés en bons termes, il se battra à leurs côtés. Si les personnages l’ont humilié en lui prenant ses armes et ses mules après l’avoir battu, ou s’ils ont tué un de ses compagnons qui se rendait, il sera dans le camp d’en face.
+          Le capitaine des mercenaires peut revenir au scénario 9. Si les personnages l’ont convaincu, épargné ou aidé, il viendra leur demander un abri pour ses deux compagnons. S’ils acceptent, il se battra à leurs côtés.
+        </p>
+        <p>
+          Mais ils ont pu l’humilier, en lui prenant ses armes et ses mules après l’avoir battu, ou tuer un de ses compagnons qui se rendait. Dans ce cas, il sera dans le camp d’en face. S’il ne s’est rien passé de tout ça, on ne le revoit plus.
         </p>
         <BookHeading>Est-ce qu’ils ont encore leurs preuves ?</BookHeading>
         <p>
-          À la capitale, il faudra convaincre des gens méfiants. Les trois feuilles du dossier, volées au Thalmor à l’acte I, les aideront beaucoup. La lettre qui donne ses ordres à Cassian aussi. Elle est signée « V. S. », pour Vaelion Sul.
+          À la capitale, il faudra convaincre des gens méfiants. Les trois feuilles du dossier, trouvées à l’acte I, les aideront beaucoup. La lettre qui donne ses ordres à Cassian aussi. Elle est signée « V. S. », pour Vaelion Sul.
         </p>
         <p>
           Cette lettre finit par une phrase que les joueurs doivent entendre avant la fin de l’acte : « Le ciel n’attend pas les empires. » C’est la phrase préférée de Vaelion. Au scénario 9, une voix la dira en pleine bataille, et les joueurs comprendront qui parle. S’ils n’ont pas vu la lettre, le contact leur montre un billet avec la même phrase.
@@ -157,7 +160,10 @@ export default function Page() {
           Les nouvelles vont vite. Si le groupe a débarrassé le hameau de ses pillards, ou ramené un berger vivant de la ruine, des gens importants de la capitale le sauront et l’écouteront mieux.
         </p>
         <p>
-          Regardez aussi s’il doit un service à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, le faussaire de Puits-Maigre. Si c’est le cas, Riven vient le réclamer à la fin du scénario 5. Il veut le nom de l’homme qui a fait tuer son ami Tobin.
+          Notez aussi si le contact a été arrêté au scénario 4, parce que le groupe l’a dénoncé. La libraire de la ville, Nahla, le remplace alors jusqu’à la fin de l’acte.
+        </p>
+        <p>
+          Regardez enfin si le groupe doit un service à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, le faussaire de Puits-Maigre. Si c’est le cas, Riven vient le réclamer à la fin du scénario 5. Il veut le nom de l’homme qui a fait tuer son ami Tobin.
         </p>
       </BookSection>
 

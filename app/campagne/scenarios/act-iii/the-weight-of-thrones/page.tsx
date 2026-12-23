@@ -26,7 +26,7 @@ export default function Page() {
           Et il faut faire vite. Dans trois jours, le Conseil des Anciens, l’assemblée qui dirige l’Empire, doit voter pour confisquer les plans. Le groupe a deux jours pour rencontrer tout le monde et se trouver un protecteur.
         </p>
         <p>
-          Ce soir, on va donc surtout discuter. Il y a aussi un traître à démasquer dans le palais, et une expérience de magie qui peut très mal finir.
+          On va donc surtout discuter, mais il y a aussi un traître à démasquer dans le palais, et une expérience de magie qui peut très mal finir.
         </p>
       </BookSection>
 
@@ -35,13 +35,13 @@ export default function Page() {
           Les ennemis du groupe, ce sont les Hauts-Elfes du Thalmor, le parti qui gouverne leur pays. Eux aussi veulent aller sur Masser. Personne ne sait ce qu’ils vont y chercher. Mais ils ont massacré tous les gens d’un fort pour garder leur secret, alors ça doit être important.
         </p>
         <p>
-          Les personnages ont trouvé leurs plans à l’acte II, dans une ruine appelée l’Airain creux. Elle a été bâtie par les Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années. L’ami savant qui les aidait leur a conseillé de venir ici, parce que les seuls mages capables de comprendre ces plans vivent à la capitale. Le voyage a pris trois semaines, et l’automne est déjà bien avancé.
+          Les personnages ont trouvé leurs plans à l’acte II, dans une ruine appelée l’Airain creux. Elle a été bâtie par les Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années. Un ami savant leur a conseillé de montrer ces plans aux mages de la capitale, les seuls capables de les comprendre. Le voyage a pris trois semaines, et l’automne est déjà bien avancé.
         </p>
         <p>
-          Pendant ce temps, cet ami a écrit aux mages pour annoncer leur visite. Il voulait rendre service. Mais au palais, on ouvre le courrier des mages. Tout le monde sait donc que des inconnus arrivent avec les plans d’un navire volant.
+          Pendant ce temps, cet ami a écrit aux mages pour annoncer leur visite. Il voulait rendre service, mais au palais, on ouvre le courrier des mages. Tout le monde sait donc que des inconnus arrivent avec les plans d’un navire volant.
         </p>
         <p>
-          Le Thalmor le sait aussi, parce qu’il paie quelqu’un au palais. C’est Tullus Adrio, un petit greffier qui recopie les papiers et vend les noms des visiteurs. Les joueurs pourront le démasquer s’ils cherchent un peu.
+          Le Thalmor le sait aussi, parce qu’il paie quelqu’un au palais. C’est Tullus Adrio, un petit greffier qui recopie les papiers et vend les noms des visiteurs. Les joueurs pourront le démasquer.
         </p>
         <p>
           Enfin, une espionne du Thalmor surveille la porte de la ville. On la reconnaît à ses gants très fins. Elle obéit à l’espion <Pnj slug="agent-vaelor">Vaelor</Pnj>, qui suit les personnages depuis l’acte II. Vaelor n’a pas envie de les arrêter. Il préfère les laisser construire leur navire et les suivre jusqu’au chantier.
@@ -50,7 +50,7 @@ export default function Page() {
 
       <BookSection title="Avant de commencer">
         <p>
-          Demandez aux joueurs ce qu’il leur reste des deux premiers actes, et notez-le. Ces objets vont les aider à convaincre les gens. Voici ce qu’ils peuvent avoir.
+          Demandez aux joueurs ce qu’il leur reste des deux premiers actes, et notez-le. Ces objets vont les aider à convaincre les gens.
         </p>
         <p>
           <strong>La tablette.</strong> C’est une plaque de métal gravée par les Dwemers. On y voit les plans du navire et la route de Masser.
@@ -62,10 +62,10 @@ export default function Page() {
           <strong>Le fragment.</strong> C’est un cristal bleu gros comme un pouce. Il est en éthérium, une pierre très rare et pleine d’énergie.
         </p>
         <p>
-          <strong>Le dossier d’Ammar.</strong> Ammar est un comptable qui avait volé trois feuilles au Thalmor. Il les avait portées à l’Empire, et l’Empire l’avait enfermé à Fort Brisegrès, la prison d’où les personnages se sont évadés au scénario 1.
+          <strong>Le dossier d’Ammar.</strong> Ammar est un comptable qui avait volé trois feuilles au Thalmor. Il les avait portées à l’Empire, et pour tout merci, on l’avait enfermé à Fort Brisegrès. C’est la prison d’où les personnages se sont évadés au scénario 1.
         </p>
         <p>
-          <strong>La lettre du conseiller Daro.</strong> C’est l’ordre de cacher Ammar et de se taire. Le groupe a pu la prendre au scénario 1, dans le bureau du capitaine Varo, qui commandait la prison.
+          <strong>La lettre du conseiller Daro.</strong> C’est l’ordre de cacher Ammar et de se taire. Au scénario 1, le groupe a pu la prendre dans le bureau du capitaine Varo, qui commandait la prison.
         </p>
         <p>
           <strong>L’ordre signé V. S.</strong> Au scénario 7, le Thalmor avait payé un mercenaire, le capitaine Cassian, pour reprendre la tablette. Cet ordre lui demandait aussi de tuer les témoins. Les initiales sont celles de l’archimage Vaelion Sul, le grand ennemi de la campagne.
@@ -75,22 +75,17 @@ export default function Page() {
             Ce n’est pas grave. Le journal parle du même navire, et il suffit pour être reçu partout.
           </p>
           <p>
-            Si le fragment est perdu, un douanier vient raconter au palais ce qu’il a vu sur la route d’Anvil, un port de l’ouest. Un convoi du Thalmor y passait avec un petit cristal bleu. Le groupe pourra le reprendre là-bas, au scénario 9.
+            Si le fragment est perdu, un douanier vient raconter au palais ce qu’il a vu près d’Anvil, un port de l’ouest. Un convoi du Thalmor passait sur la route avec un petit cristal bleu. Le groupe pourra le reprendre là-bas, au scénario 9.
           </p>
         </Autrement>
 
         <BookHeading>Une lettre d’excuses à la porte de la ville</BookHeading>
         <p>
-          Un garde remet une lettre aux personnages quand ils arrivent. Elle vient de leur ami de l’acte II, qui les prévient de ce qui les attend. Cet ami est <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>, une archiviste, ou <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>, un marchand. Ça dépend de la ville que les joueurs avaient choisie.
+          Un garde remet une lettre aux personnages quand ils arrivent. Elle vient de leur ami de l’acte II, l’archiviste <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> ou le marchand <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>, selon la ville que les joueurs avaient choisie.
         </p>
         <p>
-          « On a lu mon courrier et j’en suis malade. On va vous offrir des fortunes et vous mettre une plume dans la main. Voyez tout le monde avant de signer. »
+          « On a lu mon courrier et j’en suis malade. On va vous offrir des fortunes et vous mettre une plume dans la main. Voyez tout le monde avant de signer. » Si cet ami a été arrêté au scénario 4, c’est la libraire <Pnj slug="bookseller-nahla-bint-sahir">Nahla</Pnj> qui écrit à sa place.
         </p>
-        <Autrement titre="Si cet ami a été arrêté au scénario 4">
-          <p>
-            C’est la libraire <Pnj slug="bookseller-nahla-bint-sahir">Nahla</Pnj> qui a écrit la lettre. Elle a pris sa place.
-          </p>
-        </Autrement>
         <Autrement titre="Si Celinne avait recopié le dossier d’Ammar">
           <p>
             Sa copie est dans l’enveloppe, sauf si le Thalmor l’a trouvée chez elle à l’acte II. Elle vaut autant que l’original pour convaincre les gens d’ici.
@@ -100,7 +95,7 @@ export default function Page() {
 
       <BookSection title="L’arrivée à la Cité impériale">
         <p>
-          La capitale est construite sur une île, au milieu du lac Rumare. On y entre par un grand pont. Quand les joueurs sont prêts, lisez ce texte.
+          La capitale est construite sur une île, au milieu du lac Rumare. On y entre par un grand pont.
         </p>
         <ALire>
           <p>
@@ -121,10 +116,7 @@ export default function Page() {
           « Bonjour. Vous avez fait bonne route ? Je suis désolé de vous tomber dessus comme ça. » Il tend une enveloppe. « C’est une convocation. Vous avez une heure pour poser vos bagages. Moi, je prendrais un bain. »
         </p>
         <p>
-          La convocation accuse le groupe de posséder des « reliques illégales ». C’est surtout un prétexte pour les faire venir au palais. Caeso, lui, a très envie d’entendre leur histoire.
-        </p>
-        <p>
-          Si les joueurs décident de ne pas y aller, Caeso revient les chercher à l’auberge avec deux gardes, et il s’excuse encore plus.
+          La convocation accuse le groupe de posséder des « reliques illégales ». C’est surtout un prétexte pour le faire venir au palais. Si les joueurs n’y vont pas, Caeso revient à l’auberge avec deux gardes, et il s’excuse encore plus.
         </p>
         <p>
           Derrière eux, une femme élégante aux gants fins s’est arrêtée devant un étalage. C’est l’espionne du Thalmor, et elle les suit depuis la porte. N’en parlez pas aux joueurs tant que personne ne se retourne.
@@ -143,17 +135,19 @@ export default function Page() {
             {
               quoi: 'Vérifier si on les suit',
               test: 'Perception DD 13',
-              suite: 'Ils remarquent la femme aux gants fins. Ils peuvent la semer dans les ruelles, ou la suivre à leur tour. S’ils la suivent, ils la voient le soir devant le palais, à la sortie des bureaux. Un petit employé lui donne une enveloppe et s’en va très vite. S’ils le rattrapent et l’emmènent chez Caeso, jouez tout de suite « Les aveux de Tullus ». S’ils attrapent la femme, les gardes la relâchent au bout d’une heure, parce qu’elle fait partie de la délégation des Hauts-Elfes. Mais elle est repérée, et elle ne viendra pas fouiller leurs affaires.',
+              suite: 'Ils remarquent la femme aux gants fins. S’ils la sèment dans les ruelles, elle ne viendra pas fouiller leurs affaires. S’ils la suivent à leur tour, ils la retrouvent le soir devant le palais. Un petit employé lui donne une enveloppe et s’en va très vite.',
               rate: 'ils ne voient personne. Dites que la rue a l’air tranquille.'
             }
           ]}
         />
+        <Autrement titre="S’ils attrapent l’employé ou la femme">
+          <p>
+            L’employé, c’est Tullus, le greffier qui vend des noms. Si les personnages l’emmènent chez Caeso, jouez « Les aveux de Tullus ». La femme, elle, est relâchée au bout d’une heure, parce qu’elle fait partie de la délégation des Hauts-Elfes. Mais elle est repérée et ne viendra pas fouiller.
+          </p>
+        </Autrement>
         <RuleBox title="Ce que fait l’espionne la nuit suivante" label="Pour le MJ">
           <p>
-            Si personne ne l’a semée ni attrapée, l’espionne attend la nuit entre les deux jours de visites. Elle fouille alors leur cave, ou leurs bagages à l’auberge s’ils n’ont pas loué de cave. Elle recopie tout ce qu’elle trouve et remet chaque chose à sa place. Au matin, il ne manque rien.
-          </p>
-          <p>
-            Si quelqu’un monte la garde, ou si les personnages dorment avec leurs plans sous la chemise, elle repart sans rien.
+            Si personne ne l’a semée ni attrapée, l’espionne revient la nuit entre les deux jours de visites. Elle fouille la cave que le groupe a louée, ou ses bagages à l’auberge. Elle recopie ce qu’elle trouve et remet tout à sa place. Si quelqu’un monte la garde, ou si les personnages dorment avec leurs plans sous la chemise, elle repart sans rien.
           </p>
           <p>
             Si elle a trouvé la tablette, le Thalmor connaît maintenant la route de Masser. Notez-le, ça comptera au scénario 14.
@@ -162,10 +156,10 @@ export default function Page() {
 
         <BookHeading>S’rifa vient réclamer un service</BookHeading>
         <p>
-          Jouez cette scène seulement si le groupe doit un service à <Pnj slug="srifa">S’rifa</Pnj>. C’est la contrebandière qui était enfermée avec eux à Fort Brisegrès. Elle fait partie des Khajiits, un peuple d’hommes-chats, et elle ne dit jamais « je ». À l’acte I, elle a peut-être donné aux personnages sa copie d’une carte, en leur disant qu’ils la paieraient plus tard.
+          Jouez cette scène seulement si le groupe doit un service à <Pnj slug="srifa">S’rifa</Pnj>, la contrebandière qui était enfermée avec eux à Fort Brisegrès. Elle fait partie des Khajiits, un peuple d’hommes-chats, et elle ne dit jamais « je ». À l’acte I, elle a peut-être donné aux personnages sa copie d’une carte, en leur disant qu’ils la paieraient plus tard.
         </p>
         <p>
-          Elle les attend au Front de mer. Le quartier est en dehors des remparts, au bord du lac. On sort de la ville par une petite porte et on descend un escalier. En bas, il y a les quais, une gargote qui sent le poisson, et les caves à louer. S’rifa est assise sur une caisse, juste devant.
+          Elle les attend au Front de mer, un quartier en dehors des remparts, au bord du lac. On y descend par un escalier. En bas, il y a les quais, une gargote qui sent le poisson et des caves à louer. S’rifa est assise sur une caisse, juste devant.
         </p>
         <Plan id="act-iii/the-weight-of-thrones" cle="quais" />
         <p>
@@ -176,34 +170,34 @@ export default function Page() {
         </p>
         <Autrement titre="Si le groupe ne passe pas par les quais">
           <p>
-            S’rifa les attend le soir, devant leur auberge. Ils pourront retourner au bureau de Caeso le lendemain, entre deux visites, et ça ne leur coûtera pas de temps.
+            S’rifa les attend le soir, devant leur auberge. Ils pourront repasser au bureau de Caeso le lendemain, entre deux visites, sans perdre de temps.
           </p>
         </Autrement>
         <Autrement titre="S’ils refusent de l’aider">
           <p>
-            S’rifa se paie autrement. Une dame aux gants fins cherche où ils ont rangé leurs affaires, et S’rifa lui vend l’adresse. Elle ne sait pas que cette dame travaille pour le Thalmor. Même si le groupe avait semé l’espionne, elle viendra donc fouiller la nuit suivante.
+            S’rifa se paie autrement. Une dame aux gants fins cherche où ils ont rangé leurs affaires, et S’rifa lui vend l’adresse sans savoir qu’elle travaille pour le Thalmor. Même si le groupe avait semé l’espionne, elle viendra donc fouiller la nuit suivante.
           </p>
         </Autrement>
 
         <BookHeading>Caeso pose ses questions</BookHeading>
         <p>
-          Le palais est au milieu de la ville, au pied de la Tour d’Or Blanc. Caeso reçoit les personnages au rez-de-chaussée, dans son petit bureau. Dans la pièce d’à côté, un greffier recopie des papiers. Dites-le aux joueurs en passant, sans insister. C’est Tullus, le traître.
+          Le palais est au milieu de la ville, au pied de la Tour d’Or Blanc. Caeso reçoit les personnages au rez-de-chaussée, dans son petit bureau. Dites en passant qu’un greffier recopie des papiers dans la pièce d’à côté, sans insister. C’est Tullus, le traître.
         </p>
         <Plan id="act-iii/the-weight-of-thrones" cle="palais" />
         <p>
-          Caeso fait entrer les personnages un par un, pour voir s’ils racontent tous la même chose. Faites pareil à votre table. Prenez chaque joueur à part une minute et posez à tous les trois mêmes questions. Où avez-vous trouvé ces objets ? Qui est au courant ? Qui vous a suivis jusqu’ici ?
+          Caeso fait entrer les personnages un par un, pour voir s’ils racontent tous la même chose. Faites pareil à votre table : prenez chaque joueur à part une minute, et posez à tous les trois mêmes questions. Où avez-vous trouvé ces objets ? Qui est au courant ? Qui vous a suivis jusqu’ici ?
         </p>
         <p>
-          Devant lui, il y a un gros paquet de feuilles avec « Fort Brisegrès » écrit dessus. C’est la liste des prisonniers. À côté du nom de chaque personnage, on lit « évadé ». Si la sergente Dalia les avait inscrits parmi les morts au scénario 1, on lit « mort dans l’incendie ». Caeso a bien compris que c’était eux.
+          Devant lui, il y a la liste des prisonniers de Fort Brisegrès. À côté du nom de chaque personnage, on lit « évadé ». Si la sergente Dalia les avait inscrits parmi les morts au scénario 1, on lit « mort dans l’incendie ». Caeso a bien compris que c’était eux.
         </p>
         <p>
-          « J’ai lu votre page. » Il glisse le paquet sous une pile. « Je n’en parlerai pas. Mais aidez-moi un peu, s’il vous plaît. La légate lit tout ce que je note, et je préfère qu’elle apprenne les choses par moi que par un garde. »
+          « J’ai lu votre page. » Il la glisse sous une pile. « Je n’en parlerai pas. Mais aidez-moi un peu, s’il vous plaît. La légate lit tout ce que je note, et je préfère qu’elle apprenne les choses par moi que par un garde. »
         </p>
         <Choix
           options={[
             {
               quoi: 'Dire la vérité',
-              suite: 'Caeso leur fait confiance. Le soir, il vient leur avouer ce qui l’empêche de dormir. Quelqu’un, dans ces bureaux, vend des renseignements au Thalmor. Il ne sait pas qui, et il n’ose plus en parler à personne.'
+              suite: 'Caeso leur fait confiance. Le soir, il vient leur avouer ce qui l’empêche de dormir. Quelqu’un, dans ces bureaux, vend des renseignements au Thalmor, et il ne sait pas qui.'
             },
             {
               quoi: 'Mentir tous ensemble',
@@ -214,7 +208,7 @@ export default function Page() {
             {
               quoi: 'Voler la feuille de S’rifa',
               test: 'Vol à la tire DD 13',
-              suite: 'La feuille disparaît dans une manche. Une fois brûlée, le groupe ne doit plus rien à S’rifa. S’ils ont dit la vérité à Caeso, ils n’ont même pas besoin de la voler. Il la donne si on la lui demande.',
+              suite: 'La feuille disparaît dans une manche. Une fois qu’elle est brûlée, le groupe ne doit plus rien à S’rifa. S’il a dit la vérité à Caeso, il n’a même pas besoin de la voler : Caeso la donne si on la lui demande.',
               rate: 'Caeso attrape la main du voleur, et il est très gêné pour lui. Il donne quand même la feuille si on lui explique à qui elle sert. Le groupe a -2 à son prochain jet devant lui.'
             }
           ]}
@@ -229,7 +223,7 @@ export default function Page() {
           La première est la <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj>, la générale pour qui Caeso travaille. Elle a les cheveux gris coupés court et elle reste debout, en cuirasse. Elle veut aider le groupe, parce qu’elle a peur de ce que prépare le Thalmor.
         </p>
         <p>
-          Le second a pris la seule bonne chaise. C’est le <Pnj slug="councilor-vicentius-daro">conseiller Vicentius Daro</Pnj>, un membre important du Conseil des Anciens. Il a soixante-dix ans, des joues roses et un sourire de grand-père. C’est lui qui a demandé de confisquer les plans. Il veut que cette histoire reste secrète, pour éviter une nouvelle guerre.
+          Le second a pris la seule bonne chaise. C’est le <Pnj slug="councilor-vicentius-daro">conseiller Vicentius Daro</Pnj>, un membre important du Conseil des Anciens. Il a soixante-dix ans, des joues roses et un sourire de grand-père. C’est lui qui a demandé de confisquer les plans, parce qu’il a peur que cette histoire ramène la guerre.
         </p>
         <p>« Ceux qui vous suivent, dit Serena, ils sont à combien de jours ? »</p>
         <p>
@@ -246,7 +240,7 @@ export default function Page() {
         </p>
         <Autrement titre="Si le groupe montre la liste d’achats d’Ammar">
           <p>
-            C’est une des trois feuilles du dossier. Le Thalmor y commande des articulations en laiton, larges comme des roues de chariot. Un navire n’a pas besoin de ça. Tout le monde comprend donc que le Thalmor prépare deux choses différentes, un voyage et une machine.
+            Sur cette feuille du dossier, le Thalmor commande des articulations en laiton, larges comme des roues de chariot. Un navire n’a pas besoin de ça. Tout le monde comprend donc que le Thalmor prépare deux choses, un voyage et une machine.
           </p>
           <p>
             Daro reconnaît la feuille, puisque c’est lui qui a fait enfermer Ammar. Il regarde ailleurs. Dites-le aux joueurs.
@@ -255,7 +249,7 @@ export default function Page() {
 
         <BookHeading>Il manque une pierre pour faire voler le navire</BookHeading>
         <p>
-          Serena demande qu’on lui lise le passage du journal qui explique comment le navire décolle. On y apprend qu’il faut deux cristaux d’éthérium. Expliquez-les bien aux joueurs, tout le monde les confond.
+          Serena demande qu’on lui lise le passage du journal qui explique comment le navire décolle. On y apprend qu’il y a deux cristaux d’éthérium à ne pas confondre. Expliquez-les bien aux joueurs, ils vont en entendre parler jusqu’au bout.
         </p>
         <p>
           <strong>Le petit cristal</strong> s’appelle la clé. C’est le fragment de l’Airain creux, gros comme un pouce. Il ouvre une machine qui se trouve sur Masser. Le journal ne dit pas laquelle.
@@ -295,31 +289,31 @@ export default function Page() {
             Les personnages peuvent aussi se séparer et faire deux visites pendant la même case. Mais leurs preuves ne sont pas à deux endroits à la fois. Demandez-leur qui emporte quoi.
           </p>
           <p>
-            Pendant la visite, la personne explique ce qu’elle veut et ce qu’elle donne. Un encadré vous le résume à chaque fois. Si les joueurs sont d’accord, demandez un jet de Discours DD 13 pour conclure.
+            Pendant la visite, la personne explique ce qu’elle veut et ce qu’elle donne, et un encadré vous le résume. Si les joueurs sont d’accord, demandez un jet de Discours DD 13 pour conclure.
           </p>
           <p>
-            <strong>Le bonus.</strong> Le groupe a +2 pour chaque preuve qu’il montre ou chaque service qu’il a rendu, avec +4 au maximum. L’encadré vous dit ce qui compte pour chacun.
+            <strong>Le bonus.</strong> Le groupe a +2 pour chaque preuve qu’il montre ou chaque service qu’il a rendu, avec +4 au maximum. L’encadré dit ce qui compte.
           </p>
           <p>
             <strong>Si le jet est réussi,</strong> l’accord est conclu.
           </p>
           <p>
-            <strong>Si le jet est raté de peu,</strong> c’est-à-dire de moins de 5 points, l’accord est conclu aussi, mais la personne ajoute une condition. Elle peut demander un surveillant sur le chantier, une date limite ou un service. Notez-la bien, elle la rappellera au scénario 10. Si le groupe refuse à ce moment-là, il perdra son aide.
+            <strong>Si le jet est raté de peu,</strong> c’est-à-dire de moins de 5 points, l’accord est conclu aussi, mais la personne ajoute une condition : un surveillant sur le chantier, une date limite ou un service. Notez-la, elle la rappellera au scénario 10. Si le groupe refuse à ce moment-là, il perdra son aide.
           </p>
           <p>
-            <strong>Si le jet est vraiment raté,</strong> la personne ne signe pas aujourd’hui. Le groupe peut revenir la voir avec un meilleur argument, mais il faut cocher une autre case.
+            <strong>Si le jet est vraiment raté,</strong> la personne ne signe pas aujourd’hui. Le groupe peut revenir avec un meilleur argument, mais il faut cocher une autre case.
           </p>
           <p>
-            <strong>La chose à ne pas faire.</strong> Chacun a une chose qu’il ne pardonne pas. Si le groupe la fait, l’accord est rompu.
+            <strong>Ce qui casse l’accord.</strong> Chacun a une chose qu’il ne pardonne pas. Si le groupe la fait, il perd cet allié.
           </p>
         </RuleBox>
 
         <BookHeading>Serena offre un fort dans les montagnes</BookHeading>
         <p>
-          La légate reçoit le groupe dans la cour des écuries, au sud du palais. Une patrouille va partir, et Serena vérifie les sangles des chevaux pendant qu’elle parle.
+          La légate reçoit le groupe dans la cour des écuries, au sud du palais. Elle vérifie les sangles des chevaux pendant qu’elle parle.
         </p>
         <p>
-          Il y a une soixantaine d’années, pendant la Grande Guerre, les Hauts-Elfes ont pris une ville que tout le monde croyait imprenable. Le père de Serena était sur les remparts. Elle a grandi avec cette histoire, et elle est sûre qu’ils vont recommencer.
+          Il y a une soixantaine d’années, pendant la Grande Guerre, les Hauts-Elfes ont pris une ville que tout le monde croyait imprenable. Le père de Serena était sur les remparts. Elle est sûre qu’ils vont recommencer.
         </p>
         <p>
           « J’ai un fort vide au pied des monts Jerall. Le toit est à refaire, les murs sont bons. Il est à vous. Je veux un rapport par semaine. »
@@ -349,18 +343,18 @@ export default function Page() {
           options={[
             {
               quoi: 'Raconter l’attaque de Fort Brisegrès',
-              suite: 'On avait parlé à Serena d’un simple incendie. Le capitaine Varo, qui commandait la prison, a même été arrêté pour avoir perdu son fort. Elle écoute jusqu’au bout sans dire un mot, et le soir même, elle le fait libérer.'
+              suite: 'On avait parlé à Serena d’un simple incendie. Le capitaine Varo a même été arrêté pour avoir perdu son fort. Elle écoute jusqu’au bout sans dire un mot, et le soir même, elle le fait libérer.'
             },
             {
               quoi: 'Montrer la lettre de Daro',
-              suite: 'Elle la lit deux fois. « Il était assis à côté de moi, l’autre soir. Il m’a écoutée vous parler du Thalmor, et il ne m’a pas dit qu’il avait enfermé un témoin. » Elle selle son cheval elle-même et part au galop. L’accord n’est pas perdu pour autant, elle est en colère contre Daro et pas contre le groupe.'
+              suite: 'Elle la lit deux fois. « Il était assis à côté de moi, l’autre soir. Il m’a écoutée vous parler du Thalmor, et il ne m’a pas dit qu’il avait enfermé un témoin. » Elle selle son cheval elle-même et part au galop. L’accord peut encore se faire : c’est à Daro qu’elle en veut.'
             }
           ]}
         />
 
         <BookHeading>Daro offre de l’or et des poires</BookHeading>
         <p>
-          On monte chez le conseiller par l’escalier de la tour. Il invite le groupe à finir un plat de poires dans son cabinet. Sous ses airs de grand-père, c’est un homme très puissant, et il a l’habitude qu’on lui obéisse.
+          Pour aller chez le conseiller, on monte par l’escalier de la tour. Il invite le groupe à finir un plat de poires dans son cabinet. Il a peut-être l’air d’un grand-père, mais il a l’habitude qu’on lui obéisse.
         </p>
         <p>
           Il était enfant à la fin de la Grande Guerre, et il a vu la foule brûler un quartier de la capitale. Il a tellement peur de revoir ça qu’il est prêt à mentir à tout le pays pour garder la paix.
@@ -382,7 +376,7 @@ export default function Page() {
             <strong>Ce qui casse l’accord :</strong> l’affaire devient publique avant le départ du navire.
           </p>
           <p>
-            <strong>Ce qui donne +2 :</strong> la tablette, la lettre qu’il avait écrite au capitaine Varo, ou le berger que le groupe a ramené vivant de l’Airain creux. On a raconté cette histoire à Daro et il l’adore.
+            <strong>Ce qui donne +2 :</strong> la tablette, la lettre qu’il avait écrite au capitaine Varo, ou le berger que le groupe a ramené vivant de l’Airain creux. On a raconté cette histoire à Daro, et il l’adore.
           </p>
         </RuleBox>
         <Choix
@@ -390,11 +384,11 @@ export default function Page() {
           options={[
             {
               quoi: 'Lui montrer sa lettre en privé',
-              suite: 'Il pose la main dessus et ne la retire plus. Cette lettre prouve qu’il a fait cacher un témoin. Si le groupe la lui rend, il signe l’accord sans jet. Si le groupe s’en sert pour le menacer, il signe aussi, mais il ajoute une condition, comme après un jet raté de peu. Et si quelqu’un la lit un jour sur une place publique, l’accord est rompu.'
+              suite: 'Il pose la main dessus et ne la retire plus, parce qu’elle prouve qu’il a fait cacher un témoin. Si le groupe la lui rend, il signe l’accord sans jet. Si le groupe s’en sert pour le menacer, il signe aussi, mais il ajoute une condition. Et si quelqu’un la lit un jour sur une place publique, l’accord est rompu.'
             },
             {
               quoi: 'Lui parler d’Ammar',
-              suite: 'Il ne ment pas. « Oui, je l’ai fait enfermer. C’était un homme en prison ou une guerre. J’ai mal dormi et j’ai signé. Est-ce qu’il est vivant ? » Il avoue aussi qu’il a inventé l’histoire de l’incendie. Ensuite, il a envoyé un homme se renseigner sur les prisonniers du fort. C’est comme ça que le garde de la porte avait leur description dans sa manche. Il s’excuse et reprend une poire.'
+              suite: 'Il ne ment pas. « Oui, je l’ai fait enfermer. C’était un homme en prison ou une guerre. J’ai mal dormi et j’ai signé. Est-ce qu’il est vivant ? » Il avoue que l’incendie, c’est lui qui l’a inventé, et qu’il s’est renseigné ensuite sur les prisonniers du fort. Voilà pourquoi le garde de la porte les a reconnus. Il s’excuse et reprend une poire.'
             },
             {
               quoi: 'Lui donner une fausse tablette',
@@ -411,10 +405,10 @@ export default function Page() {
           « Vous l’avez transporté dans quoi ? Dans un sac ? Un sac en toile ? Asseyez-vous là. Non, pas là, c’est mouillé. » Elle déplace le tabouret. « Je veux le voir réagir une fois dans ma cuve. Une seule. Après, je vous donne mes artificiers. »
         </p>
         <p>
-          Les artificiers sont des ouvriers qui savent travailler le métal avec la magie. Le groupe en a vraiment besoin. Mais avec eux viennent les règles de sécurité de Calara. Il y en a des pages entières, et tout le monde devra les suivre sur le chantier. Elle les a écrites après un accident qui a tué ses deux apprentis. Elle en parle en rangeant un outil déjà rangé.
+          Les artificiers sont des ouvriers qui savent travailler le métal avec la magie, et le groupe en a vraiment besoin. Mais ils viennent avec des pages entières de règles de sécurité, que tout le monde devra suivre sur le chantier. Calara les a écrites après un accident qui a tué ses deux apprentis. Elle en parle en rangeant un outil déjà rangé.
         </p>
         <p>
-          Elle a une autre condition. Le Collège des Murmures, l’école de mages rivale, ne doit pas s’approcher du chantier. « Ils volent nos travaux et ils ne préviennent pas quand ça explose. Si j’en vois un près de mes ouvriers, je rappelle tout le monde le jour même. »
+          Elle a une autre condition. Le Collège des Murmures, l’école de mages rivale, ne doit pas s’approcher du chantier. « Ils volent nos travaux et ils ne préviennent pas quand ça explose. »
         </p>
         <RuleBox title="L’accord avec Calara" label="Pour conclure">
           <p>
@@ -458,7 +452,7 @@ export default function Page() {
             {
               quoi: 'Étouffer la note sans le dire',
               test: 'Altération ou Sang-froid DD 14',
-              suite: 'Le groupe peut vouloir cacher à Calara la force du cristal. Elle le croit alors très faible, et elle veut bien négocier. Mais à cause de ça, les protections qu’elle prévoira pour le navire seront trop légères. On s’en apercevra au scénario 11, le jour du dernier essai.',
+              suite: 'Le groupe peut vouloir cacher à Calara la force du cristal. Elle le croit alors très faible, et elle veut bien négocier. Mais les protections qu’elle prévoira pour le navire seront trop légères. On s’en apercevra au scénario 11, le jour du dernier essai.',
               rate: 'la cuve éclate et tout le monde reçoit 1d6 dégâts. Calara a quand même vu de quoi le cristal est capable, et elle négocie.'
             },
             {
@@ -467,32 +461,27 @@ export default function Page() {
             }
           ]}
         />
-        <Autrement titre="Si la cuve éclate et que Daro est leur allié">
-          <p>
-            Toutes les vitres du quartier ont tremblé, et les voisins posent des questions. Daro déteste qu’on parle de l’affaire, mais il ne dira rien pour cette fois. L’accord tient.
-          </p>
-        </Autrement>
         <Autrement titre="Si le groupe n’a plus le fragment">
           <p>
-            Calara va chercher son unique grain d’éthérium, dans une boîte fermée à double tour. La scène se joue de la même façon.
+            Calara va chercher son unique grain d’éthérium, dans une boîte fermée à double tour. La scène se joue pareil.
           </p>
         </Autrement>
 
         <BookHeading>Silene tend un piège au traître</BookHeading>
         <p>
-          L’invitation sans signature vient de <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>. Elle attend au fond d’une gargote du Front de mer, déguisée en marchande de poisson. Le plan du quartier est plus haut, dans la scène de S’rifa. C’est une petite femme brune aux mains gercées. Elle commande à manger pour tout le monde sans demander l’avis de personne.
+          L’invitation sans signature vient de <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, une petite femme brune aux mains gercées. Elle attend au fond de la gargote du Front de mer, déguisée en marchande de poisson, et elle commande à manger pour tout le monde sans demander l’avis de personne. Le plan du quartier est plus haut, dans la scène de S’rifa.
         </p>
         <p>
-          En vrai, elle est espionne pour le Collège des Murmures, l’école de mages que Calara déteste. Ses chefs jurent qu’elle n’existe pas. Elle cherche la personne qui vend des noms au Thalmor, et elle a besoin du groupe pour la piéger.
+          En vrai, elle est espionne pour le Collège des Murmures, l’école de mages que Calara déteste. Ses chefs jurent qu’elle n’existe pas. Elle cherche la personne qui vend des noms au Thalmor, et elle a besoin du groupe pour lui tendre un piège.
         </p>
         <p>
           « Mange, sinon on va nous regarder. Chez la légate, quelqu’un vend la liste des visiteurs au Thalmor. Des gens passent la voir, et puis on ne les revoit plus. » Elle sort un papier de sous l’assiette. « Ça, c’est un faux rendez-vous. Tu le poses sur le bureau de Caeso, et moi, je regarde qui vient. Je le ferais bien moi-même, mais les marchandes de poisson, on ne les laisse pas entrer au palais. »
         </p>
         <p>
-          Seul quelqu’un qui a lu les papiers de Caeso peut connaître ce rendez-vous. Si des hommes du Thalmor s’y présentent, on saura que le traître travaille tout près de lui.
+          Si des hommes du Thalmor se présentent à ce faux rendez-vous, c’est qu’ils l’ont appris de quelqu’un qui lit les papiers de Caeso.
         </p>
         <p>
-          Les joueurs proposeront peut-être de prévenir Caeso. « Si c’est lui le traître, on est mal. Je ne crois pas, mais je me suis déjà trompée. » Elle pousse le pain vers son voisin. « Autre chose. Tu n’écris mon nom nulle part. Un jour, quelqu’un m’a remerciée dans une lettre. Le Thalmor l’a lue, et l’ami qui me logeait en est mort. »
+          Les joueurs proposeront peut-être de prévenir Caeso. « Si c’est lui le traître, on est mal. » Elle pousse le pain vers son voisin. « Et tu n’écris mon nom nulle part. Un jour, quelqu’un m’a remerciée dans une lettre. Le Thalmor l’a lue, et l’ami qui me logeait en est mort. »
         </p>
         <RuleBox title="L’accord avec Silene" label="Pour conclure">
           <p>
@@ -512,7 +501,7 @@ export default function Page() {
           options={[
             {
               quoi: 'Poser le papier en cachette',
-              suite: 'Il suffit de trouver une excuse pour passer au bureau. On ne lance pas le dé et on ne coche pas de case. Caeso leur sert un thé pendant qu’ils font ça dans son dos. Le soir même, quelqu’un vient au rendez-vous : lisez « Qui vend des noms au Thalmor ? », un peu plus bas.'
+              suite: 'Il suffit d’une excuse pour passer au bureau. On ne lance pas le dé et on ne coche pas de case. Caeso leur sert un thé pendant qu’ils font ça dans son dos. Le soir même, quelqu’un vient au rendez-vous : lisez « Qui vend des noms au Thalmor ? », un peu plus bas.'
             },
             {
               quoi: 'Mettre Caeso dans le secret',
@@ -531,34 +520,31 @@ export default function Page() {
         </Autrement>
         <Autrement titre="Si l’espionne du Thalmor connaît leur cachette">
           <p>
-            Silene les prévient qu’une dame aux gants fins a posé des questions sur eux dans le quartier. Si on est encore le premier jour, ils ont le temps de déménager leurs affaires avant la fouille. Ça leur coûte 1 case.
+            Silene les prévient qu’une dame aux gants fins a posé des questions sur eux dans le quartier. Si on est encore le premier jour, ils peuvent déménager leurs affaires avant la fouille. Ça leur coûte 1 case.
           </p>
         </Autrement>
 
         <BookHeading>Vedran a entendu parler d’un géant</BookHeading>
         <p>
-          <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj> loge dans le quartier des délégations, où vivent les envoyés des autres pays. C’est un peu au nord de la porte de la ville. Ce grand Elfe noir à la joue brûlée trouve la capitale glaciale et garde son manteau même à l’intérieur.
+          <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj> loge dans le quartier des délégations, un peu au nord de la porte de la ville. Ce grand Elfe noir à la joue brûlée trouve la capitale glaciale et garde son manteau même à l’intérieur.
         </p>
         <p>
-          Il représente la maison Redoran, une grande famille de Morrowind. Les Dwemers vivaient autrefois dans son pays. Il trouve donc normal que son peuple ait sa part de ce qu’ils ont laissé, et il voudrait une copie complète de leur journal.
+          Il représente la maison Redoran, une grande famille de Morrowind. Les Dwemers vivaient autrefois dans son pays, alors il trouve normal que son peuple ait sa part de ce qu’ils ont laissé. Il voudrait une copie complète de leur journal.
         </p>
         <p>
-          Il est aussi le premier à comprendre un morceau du secret. Si le groupe lui montre la liste d’achats du Thalmor, ou lui en parle, il se lève, ferme la porte et se rassoit. « Chez moi, j’ai vu des pièces de cette forme sur de vieilles machines. En plus petit. Ce sont des genoux et des coudes. »
+          Il est aussi le premier à comprendre un morceau du secret. Si le groupe lui parle de la liste d’achats du Thalmor, il se lève, ferme la porte et se rassoit. « Chez moi, j’ai vu des pièces de cette forme sur de vieilles machines. En plus petit. Ce sont des genoux et des coudes. »
         </p>
         <p>
           Dans tous les cas, il raconte ceci avant la fin de la visite. « Près de Rimmen, à la frontière du sud, une patrouille a vu un bras de métal sortir de la brume. Il était plus haut qu’un clocher. Au matin, l’herbe n’était même pas couchée. On me l’a raconté hier et je n’ai pas dormi. »
         </p>
         <RuleBox title="Vedran a deviné juste" label="Pour le MJ">
           <p>
-            Il pense au Numidium, un géant de métal construit par les Dwemers, dont parlent les vieilles légendes. Et il a raison, c’est bien ce que le Thalmor fabrique à Alinor. Mais il veut d’abord écrire aux anciens de sa famille, et il refuse d’en dire plus.
-          </p>
-          <p>
-            Ne dites pas ce nom aux joueurs. Ils l’apprendront au scénario 10.
+            Il pense au Numidium, un géant de métal des vieilles légendes, construit par les Dwemers. Et il a raison, c’est bien ce que le Thalmor fabrique à Alinor. Mais il veut d’abord écrire aux anciens de sa famille, et il refuse d’en dire plus. Ne dites pas ce nom aux joueurs, ils l’apprendront au scénario 10.
           </p>
         </RuleBox>
         <Autrement titre="Si le Thalmor a reçu les pièces dwemers du scénario 5">
           <p>
-            Au scénario 5, une caisse et un coffret de vieilles pièces dwemers pouvaient tomber entre les mains du Thalmor. Vedran a vu passer cette livraison dans une liste. Il demande au groupe, très calmement, s’il savait ce qu’il laissait partir.
+            Une caisse et un coffret de vieilles pièces dwemers ont pu tomber entre ses mains. Vedran a vu passer cette livraison dans une liste. Il demande au groupe, très calmement, s’il savait ce qu’il laissait partir.
           </p>
         </Autrement>
         <RuleBox title="L’accord avec Vedran" label="Pour conclure">
@@ -579,7 +565,7 @@ export default function Page() {
           options={[
             {
               quoi: 'Donner la copie complète',
-              suite: 'Il la prend à deux mains et remercie chacun par son nom. Mais rappelez-vous que Serena interdit de sortir une copie du pays. Ses douaniers fouillent les bagages à la frontière. Si elle n’a pas donné son accord, elle apprendra tout.'
+              suite: 'Il la prend à deux mains et remercie chacun par son nom. Mais Serena interdit de sortir une copie du pays, et ses douaniers fouillent les bagages à la frontière. Si elle n’a pas donné son accord, elle apprendra tout.'
             },
             {
               quoi: 'Enlever quelques pages sans le dire',
@@ -592,22 +578,19 @@ export default function Page() {
 
         <BookHeading>Quand deux alliés ne se supportent pas</BookHeading>
         <p>
-          Après deux ou trois visites, les joueurs vont s’apercevoir que ça coince. Vedran veut emporter une copie du journal, et Serena l’interdit. Calara ne veut voir personne du Collège des Murmures, et Silene en fait partie.
-        </p>
-        <p>
-          Ils peuvent choisir un camp et dire non à l’autre. Ils auront un allié de moins. Il y a aussi deux autres solutions.
+          Après deux ou trois visites, les joueurs vont s’apercevoir que ça coince. Vedran veut emporter une copie du journal, et Serena l’interdit. Calara ne veut voir personne du Collège des Murmures, et Silene en fait partie. Le plus simple est de choisir un camp et de dire non à l’autre. Sinon, il y a deux autres solutions.
         </p>
         <Choix
           options={[
             {
               quoi: 'Dire oui aux deux et se taire',
-              suite: 'Les deux accords tiennent, jusqu’au jour où l’un des rivaux apprend ce qu’on a promis à l’autre. La liste à la fin du chapitre vous dit quand ça arrive.'
+              suite: 'Les deux accords tiennent, jusqu’au jour où l’un des rivaux apprend ce qu’on a promis à l’autre. La liste à la fin du chapitre dit quand ça arrive.'
             },
             {
               quoi: 'Réunir les deux rivaux',
               test: 'Discours DD 13',
               prix: '1 case',
-              suite: 'Laissez-les se disputer un peu, puis demandez aux joueurs ce qu’ils proposent. Vedran pourrait lire le journal sur le chantier, sous les yeux de Caeso. Silene pourrait surveiller les environs, loin des ouvriers de Calara. Ce jet remplace les deux autres : s’il réussit, les deux rivaux signent. Le groupe a un seul +2, s’il apporte une preuve qui compte pour l’un des deux.',
+              suite: 'Laissez-les se disputer un peu, puis demandez aux joueurs ce qu’ils proposent. Vedran pourrait lire le journal sur le chantier, sous les yeux de Caeso. Silene pourrait surveiller les environs, loin des ouvriers de Calara. Ce jet remplace les deux autres, et le groupe a +2 s’il apporte une preuve qui compte pour l’un des deux. S’il réussit, les deux rivaux signent.',
               rate: 'les deux rivaux s’en vont chacun de leur côté. Si l’un d’eux avait déjà signé, son accord tient toujours. L’autre ne signera plus.'
             }
           ]}
@@ -616,26 +599,26 @@ export default function Page() {
 
       <BookSection title="Qui vend des noms au Thalmor ?">
         <p>
-          Cette enquête n’est pas obligatoire. Jouez-la si les joueurs s’y intéressent, parce que Caeso ou Silene leur ont parlé d’un traître au palais. Le coupable est Tullus, le greffier du bureau d’à côté. Il y a trois pistes, et une seule suffit pour le trouver.
+          Cette enquête n’est pas obligatoire. Jouez-la si Caeso ou Silene ont parlé du traître et que les joueurs veulent le trouver. C’est Tullus, le greffier du bureau d’à côté. Il y a trois pistes, et une seule suffit.
         </p>
         <p>
-          <strong>Le faux rendez-vous de Silene.</strong> Si le groupe a posé le papier sur le bureau de Caeso, trois hommes payés par le Thalmor viennent au rendez-vous le soir même, au bout d’un quai du Front de mer. Le traître a donc lu ce papier. Or, à part Caeso, une seule personne a la clé de ce bureau, et c’est Tullus. Caeso n’avait jamais voulu y penser, parce que c’est son ami.
+          <strong>Le faux rendez-vous de Silene.</strong> Si le groupe a posé le papier sur le bureau de Caeso, trois hommes payés par le Thalmor se présentent le soir même, au bout d’un quai du Front de mer. Le traître a donc lu ce papier. Or, à part Caeso, une seule personne a la clé de ce bureau, et c’est Tullus. Caeso n’avait jamais voulu y penser, parce que c’est son ami.
         </p>
         <Autrement titre="Si les joueurs veulent attraper ces trois hommes">
           <p>
-            Ce sont des costauds payés à la soirée. Chacun a 8 de Santé, 11 de Garde, 11 d’Attaque et fait 1d6 dégâts. Ils s’enfuient dès que l’un d’eux est à terre. Celui qu’on attrape ne sait pas grand-chose : un monsieur très correct lui a donné l’heure et l’endroit par écrit, sans une faute.
+            Ce sont des costauds payés à la soirée. Chacun a 8 de Santé, 11 de Garde, 11 d’Attaque et fait 1d6 dégâts. Ils s’enfuient dès que l’un d’eux est à terre. Si on en attrape un, il sait seulement qu’un monsieur très correct lui a donné l’heure et l’endroit par écrit, sans une faute.
           </p>
         </Autrement>
         <p>
           <strong>La femme aux gants fins.</strong> Si le groupe l’a suivie le premier soir, il a vu un petit employé lui donner une enveloppe. En passant devant le bureau du greffier, les personnages le reconnaissent.
         </p>
         <p>
-          <strong>Les écritures.</strong> Caeso garde des messages volés au Thalmor. Le groupe peut les comparer avec les papiers du palais, et il reconnaît l’écriture de Tullus. C’est long, et ça coûte 1 case.
+          <strong>Les écritures.</strong> Caeso garde des messages volés au Thalmor. En les comparant avec les papiers du palais, le groupe reconnaît l’écriture de Tullus. C’est long, et ça coûte 1 case.
         </p>
 
         <BookHeading>Les aveux de Tullus</BookHeading>
         <p>
-          Tullus Adrio est un homme discret, qui déjeune avec Caeso chaque semaine depuis des années. Son petit garçon a les poumons malades, et les remèdes coûtent plus que son salaire. C’est pour ça qu’il s’est mis à vendre des noms.
+          Tullus déjeune avec Caeso chaque semaine depuis des années. Son petit garçon a les poumons malades, et les remèdes coûtent plus que son salaire. C’est pour ça qu’il s’est mis à vendre des noms.
         </p>
         <p>
           Quand il voit entrer le groupe et Caeso avec les papiers, il comprend tout de suite. Il s’assoit et repousse son encrier.
@@ -646,10 +629,10 @@ export default function Page() {
           « Un homme d’ici, très correct. Quand il ne peut pas venir, il envoie une dame avec des gants. Des fois, il me rend mes feuilles avec les fautes corrigées. Je me disais qu’un homme qui corrige les fautes ne pouvait pas être bien méchant. »
         </p>
         <p>
-          Tullus ne sait pas tout le mal qu’il a fait. Au début de l’été, il a vendu le nom d’Ammar. Plus tard, il a recopié l’ordre qui envoyait Ammar à Fort Brisegrès. C’est grâce à lui que le Thalmor a su quel fort attaquer.
+          Tullus ne sait pas tout le mal qu’il a fait. Au début de l’été, il a vendu le nom d’Ammar. Plus tard, il a recopié l’ordre qui l’envoyait à Fort Brisegrès, et le Thalmor a su quel fort attaquer.
         </p>
         <p>
-          Demandez-lui de parler de ses dernières ventes, et laissez les joueurs faire le lien eux-mêmes. Ils étaient dans ce fort. C’est à eux de lui dire ce qui s’y est passé.
+          Demandez-lui de parler de ses dernières ventes, et laissez les joueurs faire le lien eux-mêmes. Ils étaient dans ce fort, et c’est à eux de lui dire ce qui s’y est passé.
         </p>
         <p>
           « Toute la garnison ? » Il regarde ses mains, puis la porte. « Et mon fils, qui va s’occuper de lui ? »
@@ -672,69 +655,57 @@ export default function Page() {
         </p>
         <RuleBox title="Qui corrigeait les fautes de Tullus" label="Pour le MJ">
           <p>
-            L’acheteur s’appelle Lucan Meroval et il travaille pour l’espion Vaelor. Si les joueurs le cherchent, il a déjà disparu.
-          </p>
-          <p>
-            Ils le croiseront plus tard sans le savoir. Il se fera embaucher sur leur propre chantier pour saboter le navire, et ils le démasqueront peut-être au scénario 11. Insistez donc un peu sur cette manie de corriger les fautes, c’est elle qui le trahira.
+            L’acheteur s’appelle Lucan Meroval et il travaille pour l’espion Vaelor. Si les joueurs le cherchent, il a déjà disparu. Ils le croiseront plus tard sans le savoir, parce qu’il se fera embaucher sur leur propre chantier pour saboter le navire. Insistez donc un peu sur sa manie de corriger les fautes. C’est elle qui pourra le trahir au scénario 11.
           </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="Choisir un allié avant le vote">
         <p>
-          Les quatre cases sont cochées. Le groupe se retrouve à l’auberge, et le Conseil vote demain matin. Relisez à voix haute tout ce que les joueurs ont promis depuis deux jours. Ensuite, laissez-les se disputer entre eux.
+          Les quatre cases sont cochées, et le Conseil vote demain matin. Le groupe se retrouve à l’auberge. Relisez à voix haute tout ce que les joueurs ont promis depuis deux jours, puis laissez-les se disputer entre eux.
         </p>
         <p>
-          Ils doivent choisir un allié principal parmi ceux qui ont signé. C’est dans son bâtiment qu’on construira le navire. Les autres accords continuent quand même, chacun aidera à sa façon.
+          Ils doivent choisir un allié principal parmi ceux qui ont signé. C’est dans son bâtiment qu’on construira le navire. Les autres accords continuent, et chacun aidera à sa façon.
         </p>
         <Autrement titre="S’ils choisissent Serena ou Daro sans être allés les voir">
           <p>
-            C’est possible. Caeso va porter leur demande dans la nuit. Le groupe fait le jet de Discours DD 13, sans aucun bonus. S’il est vraiment raté, choisissez un autre allié qui a signé. S’il n’y en a pas, lisez le cas suivant.
+            Caeso porte leur demande dans la nuit, et le groupe fait le jet de Discours DD 13 sans aucun bonus. S’il est vraiment raté, il faut prendre un autre allié qui a signé. S’il n’y en a pas, lisez le cas suivant.
           </p>
         </Autrement>
         <Autrement titre="S’ils refusent tout le monde ou s’ils n’ont aucun accord">
           <p>
-            Demandez aux joueurs lequel des cinq ils ont préféré. Celui-là vient les réveiller au milieu de la nuit. Il leur annonce que le Conseil va voter la confiscation, et il les fait sortir par le Front de mer avec toutes leurs affaires.
+            Demandez aux joueurs lequel des cinq ils ont préféré. Celui-là vient les réveiller au milieu de la nuit et leur annonce que le Conseil va voter la confiscation. Il les fait sortir par le Front de mer avec toutes leurs affaires, et il les conduit dans une vieille mine à moitié inondée, à une journée de la ville. C’est là qu’ils construiront leur navire.
           </p>
           <p>
-            Il les conduit dans une vieille mine à moitié inondée, à une journée de la ville. C’est là qu’ils construiront leur navire.
+            Cette personne devient leur allié secret. Elle les aide sans le dire à son propre camp, et elle ne demande rien en échange. Par contre, le groupe n’a pas l’avantage prévu pour cet allié dans la liste à la fin du chapitre.
           </p>
           <p>
-            Cette personne devient leur allié secret. Elle les aide sans le dire à son propre camp, et elle ne demande rien en échange. Par contre, le groupe n’a pas l’avantage que cet allié donne d’habitude, celui qui est écrit dans la liste à la fin du chapitre.
-          </p>
-          <p>
-            Ce choix a un prix. La Légion recherche maintenant le groupe, même si elle n’y met pas beaucoup d’énergie. Et comme les bons outils vont manquer, le navire partira avec un défaut. Au scénario 11, on appelle ça une avarie. Notez-en une.
+            La Légion recherche maintenant les personnages, même si elle n’y met pas beaucoup d’énergie. Et comme les bons outils vont manquer, le navire partira avec un défaut. Au scénario 11, on appelle ça une avarie. Notez-en une.
           </p>
         </Autrement>
 
         <BookHeading>Le matin du vote</BookHeading>
         <p>
-          Si le groupe a un allié, le vote n’a pas lieu. Racontez aux joueurs comment il s’y est pris.
-        </p>
-        <p>
-          Avec Daro, la séance est annulée et personne n’ose demander pourquoi. Avec Serena, Calara ou Vedran, le Conseil reporte la séance, parce qu’il ne veut pas se fâcher avec l’armée, les mages ou Morrowind.
-        </p>
-        <p>
-          Avec Silene, les papiers du vote ont disparu pendant la nuit. Vingt conseillers très dignes les cherchent sous les tables.
+          Si le groupe a un allié, le vote n’a pas lieu. Avec Daro, la séance est annulée et personne n’ose demander pourquoi. Avec Serena, Calara ou Vedran, le Conseil la reporte, parce qu’il ne veut pas se fâcher avec l’armée, les mages ou Morrowind. Avec Silene, les papiers du vote ont disparu pendant la nuit, et vingt conseillers très dignes les cherchent sous les tables.
         </p>
       </BookSection>
 
       <BookSection title="Caeso a retrouvé la grosse pierre">
         <p>
-          Juste après, Caeso rattrape le groupe dans l’escalier du palais. Il a les yeux rouges, parce qu’il a passé ses nuits dans les registres des douaniers. Il tient une page à la main.
+          Juste après, Caeso rattrape le groupe dans l’escalier du palais, une page à la main. Il a les yeux rouges, parce qu’il a passé ses nuits dans les registres des douaniers.
         </p>
         <p>
           « Je crois que j’ai trouvé le cœur de votre navire. À Anvil, le mois dernier, la douane a saisi une caisse avec de faux papiers. Dedans, il y a une pierre bleue de la taille d’une tête, qui fait sonner tout le métal autour. Le douanier l’a enfermée dans l’entrepôt numéro 7. Les clous de son bureau vibraient et ça lui faisait peur. »
         </p>
         <p>
-          Il a une autre bonne nouvelle. Depuis deux siècles, l’Empire garde dans un hangar du lac une grande carcasse de métal dwemer, et personne n’a jamais su ce que c’était. Elle ressemble beaucoup au navire des plans. Des artificiers vont aller vérifier. Si c’est bien ça, une partie du navire est déjà construite.
+          Il a une autre bonne nouvelle. Depuis deux siècles, l’Empire garde dans un hangar du lac une grande carcasse de métal dwemer, sans savoir ce que c’est. Elle ressemble beaucoup au navire des plans. Si les artificiers le confirment, une partie du navire est déjà construite.
         </p>
         <p>
-          La mauvaise nouvelle, c’est que cette caisse appartenait au Thalmor. Il savait qu’on la lui avait prise à Anvil, mais il ignorait dans quel entrepôt elle était. Or, la semaine dernière, la page que tient Caeso est passée par le bureau de Tullus, qui l’a recopiée et vendue. L’ennemi connaît donc le numéro. Et Anvil est à huit jours de route. Caeso a déjà envoyé un cavalier au capitaine du port, avec l’ordre de garder cet entrepôt avant tout le reste.
+          La mauvaise nouvelle, c’est que cette caisse appartenait au Thalmor. Il ignorait dans quel entrepôt on l’avait mise, mais la semaine dernière, la page que tient Caeso est passée par le bureau de Tullus, qui l’a recopiée et vendue. L’ennemi connaît donc le numéro, et Anvil est à huit jours de route. Caeso a déjà envoyé un cavalier au capitaine du port, avec l’ordre de garder cet entrepôt avant tout le reste.
         </p>
         <Autrement titre="Si le groupe n’a pas démasqué Tullus">
           <p>
-            Caeso ne donne pas de nom. Il dit seulement que cette page a traîné plusieurs jours dans les bureaux, et que quelqu’un l’a sûrement recopiée pour le Thalmor.
+            Caeso sait seulement que cette page a traîné plusieurs jours dans les bureaux, et que quelqu’un l’a sûrement recopiée pour le Thalmor.
           </p>
         </Autrement>
         <Autrement titre="Si le groupe a refusé tout le monde">
@@ -745,30 +716,22 @@ export default function Page() {
 
         <BookHeading>Une lettre sur l’oreiller</BookHeading>
         <p>
-          Le groupe dort une dernière fois à l’auberge. Demandez aux joueurs qui prend quel lit, et si quelqu’un ferme la porte à clé. Quoi qu’ils répondent, une enveloppe est posée sur un des oreillers quand ils vont se coucher.
+          Le groupe dort une dernière fois à l’auberge. Demandez aux joueurs qui prend quel lit, et si quelqu’un ferme la porte à clé. Quoi qu’ils répondent, une enveloppe est posée sur un des oreillers quand ils vont se coucher. Si le groupe s’est enfui vers la mine, il a trouvé cette lettre la nuit de sa fuite, en ramassant ses affaires.
         </p>
         <p>« Nous vous avons vus entrer dans la ville. Nous vous verrons aussi en sortir. »</p>
         <p>
-          C’est signé Vaelor, l’espion du Thalmor qui les suit depuis l’acte II. Il ne sait pas encore où sera leur chantier. Il espère qu’ils vont prendre peur et y courir tout droit, avec ses hommes derrière eux.
-        </p>
-        <p>
-          Laissez les joueurs inventer une ruse pour quitter la ville sans être suivis. Faites-la marcher, même si elle est un peu bête.
+          C’est signé Vaelor, l’espion du Thalmor qui les suit depuis l’acte II. Il ne sait pas encore où sera leur chantier. Il espère qu’ils vont prendre peur et y courir tout droit, avec ses hommes derrière eux. Laissez les joueurs inventer une ruse pour quitter la ville sans être suivis, et faites-la marcher, même si elle est un peu bête.
         </p>
         <Autrement titre="Si l’espion Vaelor est mort à l’acte II">
           <p>
             Un autre espion a pris son nom et son travail.
           </p>
         </Autrement>
-        <Autrement titre="Si le groupe s’est enfui vers la mine">
-          <p>
-            Il a trouvé cette lettre la nuit de sa fuite, au moment de ramasser ses affaires.
-          </p>
-        </Autrement>
       </BookSection>
 
       <BookSection title="Première nuit au bastion">
         <p>
-          Avant de partir pour Anvil, le groupe passe déposer une copie des plans dans le bâtiment de son allié. C’est là qu’on va construire le navire. Dans toute la suite de la campagne, on appelle cet endroit le bastion. Ne comptez pas les jours de trajet.
+          Avant de partir pour Anvil, le groupe passe déposer une copie des plans dans le bâtiment de son allié, là où on va construire le navire. Dans toute la suite de la campagne, on appelle cet endroit le bastion. Ne comptez pas les jours de trajet.
         </p>
         <ALire>
           <p>
@@ -779,11 +742,11 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Quel que soit l’allié, gardez toujours le même plan, ce sera plus simple pour vous. Le bastion est une cour carrée, fermée par un mur. On entre par le sud. La forge et l’écurie sont à gauche, la cuisine est à droite, avec les chambres au-dessus. Au fond, contre la falaise, il y a la salle commune et les bureaux.
+          Quel que soit l’allié, gardez toujours le même plan, ce sera plus simple pour vous. Le bastion est une cour carrée, fermée par un mur. On entre par le sud. La forge et l’écurie sont à gauche, la cuisine est à droite, avec les chambres au-dessus. Au fond, contre la falaise, il y a la salle commune, avec deux petites pièces à côté.
         </p>
         <Plan id="act-iii/the-weight-of-thrones" cle="bastion" />
         <p>
-          Le plus important est sous la cour. C’est une cave immense, qu’on appelle la cale sèche, et le navire sera construit dedans. On y descend par l’escalier de la salle commune. Au-dessus, le sol de la cour est fait de grands panneaux de bois. On les écartera le jour du départ pour laisser sortir le navire.
+          Le plus important est sous la cour. C’est une cave immense, qu’on appelle la cale sèche, et on y descend par l’escalier de la salle commune. Le navire sera construit dedans. Le jour du départ, on écartera les grands panneaux de bois qui forment le sol de la cour, et il sortira par là.
         </p>
         <Autrement titre="Si leur bastion est l’arsenal ou la mine">
           <p>
@@ -796,23 +759,23 @@ export default function Page() {
 
         <BookHeading>On fait le point devant le feu</BookHeading>
         <p>
-          Tout le monde s’installe dans la cuisine, et quelqu’un résume la situation. Si l’allié principal est Serena ou Daro, c’est Caeso qui est venu à sa place. Calara, Silene, Vedran ou l’allié secret viennent eux-mêmes et disent la même chose à leur façon.
+          Tout le monde s’installe dans la cuisine, et quelqu’un résume la situation. Si l’allié principal est Serena ou Daro, c’est Caeso qui est venu à sa place. Les autres viennent eux-mêmes et disent la même chose à leur façon.
         </p>
         <p>
-          « On reprend depuis le début, dit Caeso en tendant les mains vers le feu. Le Thalmor fabrique une machine énorme à Alinor, et on ne sait pas laquelle. Il veut aller sur Masser, et on ne sait pas pourquoi. Vous, vous avez les plans d’un navire. Depuis ce soir, vous avez aussi une cave. »
+          « On reprend depuis le début, dit Caeso en tendant les mains vers le feu. Le Thalmor fabrique une machine énorme à Alinor, et il veut aller sur Masser. On ne sait pas pourquoi. Vous, vous avez les plans d’un navire. Depuis ce soir, vous avez aussi une cave. »
         </p>
         <p>
-          « Il vous manque la pierre. Elle est à Anvil, entrepôt numéro 7, et vous n’êtes plus les seuls à le savoir. Laissez-nous les plans, on répare le toit et on commence. Vous, vous ramenez cette pierre. Sinon, on aura le plus beau bateau du monde au fond d’un trou. »
+          « Il vous manque la pierre. Elle est à Anvil, entrepôt numéro 7. Laissez-nous les plans, on répare le toit et on commence. Vous, vous ramenez cette pierre. Sinon, on aura le plus beau bateau du monde au fond d’un trou. »
         </p>
         <p>
-          Il leur donne ensuite le papier qui doit leur ouvrir l’entrepôt. C’est l’allié principal qui l’a préparé. Notez lequel c’est, on le leur demandera à Anvil : un sauf-conduit de Serena, un ordre scellé de Daro, une réquisition de Calara, une plainte de Vedran au nom de Morrowind, ou un très beau faux de Silene.
+          Il leur donne ensuite le papier qui doit leur ouvrir l’entrepôt. C’est l’allié principal qui l’a préparé : un sauf-conduit de Serena, un ordre scellé de Daro, une réquisition de Calara, une plainte de Vedran au nom de Morrowind, ou un très beau faux de Silene. Notez lequel c’est, on le leur demandera à Anvil.
         </p>
         <p>
-          Prévenez les joueurs qu’ils devront attendre quelques jours sur place. La caisse est arrivée à Anvil avec de faux papiers, alors la douane ne l’ouvrira pour personne sans un ordre de la légate Serena. Or Serena est partie juste après le vote faire le tour des forts de l’ouest, avant que quelqu’un pense à le lui demander. Caeso va la rattraper, lui faire signer cet ordre et l’apporter à Anvil. Le groupe part devant pour garder un œil sur l’entrepôt.
+          Prévenez les joueurs qu’ils devront attendre quelques jours sur place, parce que la douane n’ouvrira pas cette caisse sans un ordre de la légate Serena. Or Serena est partie juste après le vote faire le tour des forts de l’ouest, avant que quelqu’un pense à le lui demander. Caeso va la rattraper et apporter l’ordre signé à Anvil. Le groupe part devant pour garder un œil sur l’entrepôt.
         </p>
         <Autrement titre="Si le groupe n’a pas d’allié officiel">
           <p>
-            Il n’a pas de papier. Il entrera à Anvil sous un faux nom et devra trouver un autre moyen d’ouvrir l’entrepôt.
+            Il n’a pas de papier. Il entrera à Anvil sous un faux nom et devra ouvrir l’entrepôt autrement.
           </p>
         </Autrement>
         <p>
@@ -828,7 +791,7 @@ export default function Page() {
           Ensuite, recopiez toutes les promesses du groupe, avec les conditions ajoutées après un jet raté. Les alliés vont en reparler jusqu’au scénario 15.
         </p>
         <p>
-          Enfin, cochez ce qui s’est passé à votre table. Vous allez voir plusieurs fois le mot « horloge ». C’est un cercle coupé en cases, qui montre l’armée du Thalmor en train de s’approcher du bastion. Il commence au scénario 10, où la règle est expliquée. Pour l’instant, retenez seulement que cocher une case est mauvais pour le groupe.
+          Enfin, cochez ce qui s’est passé à votre table. Vous allez lire plusieurs fois le mot « horloge ». C’est un cercle coupé en cases, qui montre l’armée du Thalmor en train de s’approcher du bastion. La règle est expliquée au scénario 10. Pour l’instant, retenez seulement que cocher une case est mauvais pour le groupe.
         </p>
         <Bilan
           lignes={[

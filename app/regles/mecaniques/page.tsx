@@ -216,17 +216,21 @@ export default function Page() {
           En plus des quinze compétences, votre personnage connaît très bien un sujet. On appelle ça son domaine de Savoir. Il l’a peut-être appris dans son métier, avec sa famille, ou avec des gens qu’il n’aurait pas dû fréquenter.
         </p>
         <p>
-          Il a +4 dans ce domaine et 0 dans tous les autres. Voici quelques idées. L’assistant de création en donne d’autres, et vous pouvez aussi proposer la vôtre au MJ.
+          Il a +4 dans ce domaine et 0 dans tous les autres. Voici ceux que propose l’assistant de création. Vous pouvez aussi en inventer un autre, si le MJ est d’accord.
         </p>
         <ul>
           <li>les Dwemers, un peuple d’inventeurs qui a disparu il y a très longtemps en laissant des ruines pleines de machines</li>
+          <li>la politique impériale</li>
           <li>les Daedra, des êtres puissants et souvent dangereux qui vivent dans un autre monde, l’Oblivion</li>
-          <li>la politique</li>
           <li>le ciel et les étoiles</li>
           <li>le commerce</li>
           <li>la guerre</li>
           <li>la religion</li>
-          <li>l’histoire des elfes</li>
+          <li>les ruines ayléides, que des elfes d’autrefois ont laissées en Cyrodiil</li>
+          <li>la mer et les navires</li>
+          <li>les plantes et les poisons</li>
+          <li>les lois et les prisons</li>
+          <li>l’histoire elfique</li>
         </ul>
         <p>
           Le Savoir sert à lire un vieux texte, à reconnaître un objet ou à comprendre une machine. Si on tombe en plein dans votre sujet, le MJ vous dit le plus important sans vous faire lancer le dé. Vous faites un jet seulement si vous voulez en apprendre plus.

@@ -63,11 +63,11 @@ export default function Page() {
           Un jour, il n’y a plus eu assez à manger. La moitié des gens est partie chercher du grain, et leur navire avait besoin du cristal pour voler. Sans le cristal, on ne pouvait plus se relayer. Une Khajiite, Jazhira, s’est assise dans le siège pour que les autres puissent respirer. Elle devait y rester deux mois. Le navire n’est jamais revenu, et elle y a passé toute sa vie.
         </p>
         <p>
-          Elle est morte dans ce siège. Son fantôme est toujours là, il recoud des hamacs d’enfants et il attend le navire. Jazhira ne sait pas bien qu’elle est morte.
+          Elle est morte dans ce siège, et son squelette y est encore, avec un châle bleu sur les épaules. Son fantôme, lui, est dans le dortoir de l’observatoire. Il recoud des hamacs d’enfants en attendant le navire. Jazhira ne sait pas bien qu’elle est morte.
         </p>
         <BookHeading>Pourquoi Vaelion fait tout ça</BookHeading>
         <p>
-          Vaelion était professeur de magie. Pendant la guerre contre l’Empire, l’armée des Hauts-Elfes lui a demandé ses meilleurs élèves. Il en a choisi soixante, et quatre seulement sont rentrés. Il ne s’en est jamais remis.
+          Vaelion était professeur de magie. Pendant la guerre contre l’Empire, l’armée des Hauts-Elfes lui a demandé ses meilleurs élèves. Il en a choisi soixante, et quatre seulement sont rentrés. Il ne s’en est jamais remis. Ces quatre-là sont devenus ses gardes, et ils l’ont suivi jusqu’ici.
         </p>
         <p>
           Avec le Pylône, il veut choisir une autre histoire du monde, dans laquelle l’Empire n’a jamais existé. Il n’y aurait pas eu de guerre, et ses élèves seraient vivants. Mais des milliers de gens qui sont nés grâce à l’Empire disparaîtraient d’un coup. Il le sait, et il préfère ne pas en parler.
@@ -97,7 +97,7 @@ export default function Page() {
           Il n’y a pas d’air sur Masser, et on y saute trois fois plus haut que d’habitude. Les personnages sortent avec une lanterne magique qui fabrique de l’air autour d’eux, et ils surveillent ce qu’il en reste. Ils trouvent la porte de l’observatoire sous la cendre, puis ils rencontrent Jazhira.
         </p>
         <p>
-          Elle leur explique le siège. Les joueurs comprennent alors que pour arrêter le géant pour de bon, quelqu’un devra peut-être rester ici toute sa vie.
+          Elle leur explique à quoi sert le siège. Les joueurs comprennent alors que quelqu’un devra peut-être rester ici toute sa vie pour retenir le géant.
         </p>
         <p>
           À la fin, ils ouvrent le puits qui descend au Pylône et ils ont un choix à faire. S’ils descendent tout de suite, ils sont fatigués, mais ils arrivent avant Vaelion. S’ils dorment, ils sont en pleine forme, mais Vaelion les rattrape.
@@ -127,7 +127,7 @@ export default function Page() {
           Cette nuit, le Pylône tient à la fois le géant et les lunes. Si on le casse maintenant, le géant se brise avec lui, pour toujours. Tout le monde peut rentrer.
         </p>
         <p>
-          Mais les lunes prennent le choc, elles aussi. La mer monte et noie des ports. La magie s’affaiblit pendant des années, et des malades que des sorts gardaient en vie meurent. Le village qui se trouve sous le pied du géant est écrasé.
+          Mais les lunes prennent le choc, elles aussi. La mer monte et noie des ports. La magie s’affaiblit pendant des années, et des malades que des sorts gardaient en vie meurent. Le village qui se trouve sous le pied du géant est écrasé, mais ses habitants ont eu la nuit pour partir.
         </p>
         <p>
           Il faut le faire avant l’aube. Au lever du jour, la machine lâche le géant, et la casser ne servirait plus à rien.
@@ -137,7 +137,7 @@ export default function Page() {
           On peut aussi changer le réglage de la machine pour qu’elle démonte le géant pièce par pièce. En bas, personne n’en souffre. Mais quelqu’un doit s’asseoir dans le siège à la place de Jazhira et y rester jusqu’à sa mort. Ça peut être un personnage, ou un allié qui accepte. On l’appelle le gardien.
         </p>
         <p>
-          S’il se lève, ou s’il meurt sans que quelqu’un prenne la suite, le géant se reconstruit. Et la personne assise commande aussi le géant, donc il faut quelqu’un de confiance.
+          S’il se lève, ou s’il meurt sans que quelqu’un prenne la suite, le géant se reconstruit. On peut venir le remplacer un jour, mais pas avant un an, le temps que le cristal se recharge. Et la personne assise commande aussi le géant, donc il faut quelqu’un de confiance.
         </p>
         <p>
           Si Vaelion est vivant, il propose de s’asseoir. Il tiendrait très bien la machine, mais il s’en servirait pour finir ce qu’il a commencé. Si les joueurs ne se méfient pas, un de leurs alliés pose la question à voix haute, et Vaelion ne ment pas.
@@ -158,7 +158,7 @@ export default function Page() {
         </p>
         <BookHeading>Qui est venu avec eux ?</BookHeading>
         <p>
-          Chaque allié qui descend dans la salle du Pylône aide le groupe une fois pendant la bataille. Au scénario 15, les joueurs pourront aussi demander à l’un d’eux de s’asseoir dans le siège. Aucun ne se proposera tout seul.
+          Chaque allié qui descend dans la salle du Pylône aide le groupe une fois pendant la bataille. Au scénario 15, les joueurs pourront aussi demander à l’un d’eux de s’asseoir dans le siège. Aucun ne le proposera de lui-même.
         </p>
         <BookHeading>Quelle est l’ancre de chaque personnage ?</BookHeading>
         <p>
@@ -166,7 +166,7 @@ export default function Page() {
         </p>
         <BookHeading>Qu’ont-ils promis ?</BookHeading>
         <p>
-          Relisez ce que le groupe a promis aux cinq puissants de la capitale, au scénario 8, et ce qu’il leur a dit de la machine au scénario 10. Pendant le voyage, un personnage a peut-être aussi donné son nom à un officier des démons pour qu’il laisse passer le navire. Ajoutez ce qu’on promettra à Jazhira. Tous ces gens peuvent revenir dans les scènes de la fin.
+          Relisez ce que le groupe a promis aux cinq puissants de la capitale, au scénario 8, et ce qu’il leur a dit de la machine au scénario 10. Pendant le voyage, un personnage a peut-être aussi donné son nom à un officier des démons pour qu’il laisse passer le navire. Ajoutez ce qu’il promettra à Jazhira. Tous ces gens peuvent revenir dans les scènes de la fin.
         </p>
       </BookSection>
 

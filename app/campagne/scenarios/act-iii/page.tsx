@@ -58,7 +58,7 @@ export default function Page() {
         </p>
         <BookHeading>Ce que Vaelion veut faire là-haut</BookHeading>
         <p>
-          Vaelion a perdu presque tous ses élèves pendant la guerre contre l’Empire. Avec la machine, il veut choisir une autre histoire du monde, dans laquelle l’Empire n’a jamais existé. Il a déjà un navire volant, et il lui manque la clé de la machine. C’est le petit cristal bleu que les personnages ont trouvé dans la ruine.
+          Vaelion était professeur de magie, et il a perdu presque tous ses élèves pendant la guerre contre l’Empire. Avec la machine, il veut choisir une autre histoire du monde, dans laquelle l’Empire n’a jamais existé. Il a déjà un navire volant, et il lui manque la clé de la machine. C’est le petit cristal bleu que les personnages ont trouvé dans la ruine.
         </p>
         <p>
           Il a donc besoin que le groupe arrive sur la lune avec cette clé, pour la lui prendre. Par contre, il ne veut pas qu’il en revienne. Il a placé un saboteur sur le chantier pour abîmer le navire, et il envoie une armée pour que les ouvriers travaillent trop vite.
@@ -109,7 +109,7 @@ export default function Page() {
           Pendant la bataille, des voleurs du Thalmor emportent la pierre. Au même moment, quarante habitants sont coincés dans un bâtiment en feu. Les joueurs doivent choisir où courir. De toute façon, ils repartiront avec la pierre, mais elle sera peut-être fêlée.
         </p>
         <p>
-          C’est aussi là que les joueurs entendent Vaelion pour la première fois. Sa voix sort de l’eau du port et demande aux habitants de se rendre. Le soir, Serena laisse partir le groupe avec la pierre. En échange, son secrétaire, <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, ira vivre au bastion pour les aider et tout lui raconter.
+          C’est aussi là que les joueurs entendent Vaelion pour la première fois. Sa voix sort de l’eau du port et demande aux habitants de se rendre. Le soir, Serena laisse partir le groupe avec la pierre. En échange, son secrétaire, <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, ira vivre au bastion pour embaucher les ouvriers, et il lui racontera tout ce qui s’y passe.
         </p>
         <TitreScenario id="act-iii/the-rumor-of-walk-brass" />
         <p>
@@ -123,7 +123,7 @@ export default function Page() {
           Le chantier avance, et le navire porte maintenant un nom, l’Espoir de Cyrodiil. Il lui manque encore trois pièces. Le groupe va les chercher dans un vieux dépôt de l’armée, dans une bibliothèque hantée et dans un marais. Au fond du marais, il retrouve la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, l’elfe qui avait attaqué sa prison au scénario 1.
         </p>
         <p>
-          Chaque fois que les personnages s’absentent, quelqu’un abîme le navire en cachette. C’est <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, un nouvel employé que tout le monde trouve très gentil. Les joueurs ont trois occasions de le démasquer.
+          Chaque fois que les personnages s’absentent, quelqu’un abîme le navire en cachette. C’est <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, un nouvel employé que tout le monde trouve très gentil. Au retour de chaque voyage, les joueurs peuvent trouver un indice.
         </p>
         <TitreScenario id="act-iii/course-to-the-stars" />
         <p>
@@ -155,7 +155,7 @@ export default function Page() {
           Pour chacune des cinq personnes du scénario 8, écrivez ce qu’elle donne, ce que le groupe lui a promis et ce qui la fâcherait. Tant que l’accord tient, elle aide le groupe. S’il casse, elle s’en va avec ses ouvriers.
         </p>
         <p>
-          Au scénario 10, chacune dira aussi ce qu’elle veut qu’on fasse de la machine après la victoire. Certaines veulent la détruire, d’autres la garder. Notez la réponse des joueurs mot pour mot. Au scénario 15, tout le monde s’en souviendra.
+          Au scénario 10, les alliés diront aussi ce qu’ils veulent qu’on fasse de la machine après la victoire. Les uns veulent la détruire, les autres la garder. Notez la réponse des joueurs mot pour mot. Au scénario 15, tout le monde s’en souviendra.
         </p>
         <BookHeading>Dans quel état est le navire ?</BookHeading>
         <p>

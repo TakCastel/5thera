@@ -18,93 +18,93 @@ export default function Page() {
     <ScenarioPage id="act-iii/the-rumor-of-walk-brass">
       <BookSection title="L’essentiel">
         <p>
-          Les personnages font construire un navire volant pour aller sur la lune. Il leur manquait une grosse pierre magique pour le faire voler, et ils viennent de la trouver à Anvil, un port de l’ouest. Ils la rapportent maintenant à leur forteresse, qu’on appelle « le bastion ».
+          Les personnages font construire un navire volant pour aller sur la lune. Il leur manquait une grosse pierre magique pour le faire voler, et ils viennent de la trouver à Anvil, un port de l’ouest. Ils la rapportent à leur forteresse, qu’on appelle « le bastion ».
         </p>
         <p>
           Un soir, devant une auberge, ils voient passer un géant de métal plus haut que les collines. Le lendemain matin, ils ne sont plus d’accord sur ce qui s’est passé ensuite. La moitié du groupe a vu mourir une femme pendant la nuit. L’autre moitié a joué aux cartes avec elle jusqu’à l’aube.
         </p>
         <p>
-          Au bastion, ils vont mener une petite enquête et découvrir que le géant s’arrête dès qu’on voit Masser, la grande lune rouge. C’est une bonne nouvelle, mais dans trois semaines, Masser disparaîtra du ciel pendant trois jours. Il faudra être sur la lune avant.
+          Au bastion, une petite enquête va leur apprendre que le géant s’arrête dès qu’on voit Masser, la grande lune rouge. C’est une bonne nouvelle, mais dans trois semaines, Masser disparaîtra du ciel pendant trois jours. Il faudra être sur la lune avant.
         </p>
       </BookSection>
 
       <BookSection title="Ce que les joueurs ne savent pas">
         <p>
-          Le géant s’appelle le Numidium. Il a été fabriqué il y a très longtemps par les Dwemers, un peuple d’ingénieurs qui a disparu depuis. C’est une arme de guerre, et aucune armée ne peut l’arrêter.
+          Le géant s’appelle le Numidium. C’est une arme de guerre fabriquée il y a très longtemps par les Dwemers, un peuple d’ingénieurs disparu depuis. Aucune armée ne peut l’arrêter.
         </p>
         <p>
           Il a aussi un défaut très étrange. Partout où il marche, la même journée peut se passer de plusieurs façons à la fois. Il y a deux siècles, quelqu’un l’a réveillé dans l’ouest, et plusieurs royaumes ennemis ont tous gagné la même guerre. Les historiens s’en arrachent encore les cheveux.
         </p>
         <p>
-          Le géant a été détruit cette année-là, et ses morceaux se sont éparpillés dans toutes ces versions de l’histoire. Le Thalmor, le parti qui gouverne les Hauts-Elfes, les a tous ramassés. Il a remonté le géant en secret sur un chantier d’Alinor, sa capitale. La dernière pièce a été posée il y a trois jours. Pendant les travaux, on en voyait déjà des bouts apparaître très loin de là. Au scénario 8, on racontait au groupe qu’une patrouille avait aperçu un bras de métal dans la brume.
+          Le géant a été détruit cette année-là, et ses morceaux se sont éparpillés dans toutes ces versions de l’histoire. Le Thalmor, le parti qui gouverne les Hauts-Elfes, les a ramassés un par un. Il a remonté le géant en secret près d’Alinor, sa capitale, et il a posé la dernière pièce il y a trois jours. Pendant les travaux, on en voyait déjà des bouts apparaître très loin de là, comme ce bras de métal aperçu dans la brume au scénario 8.
         </p>
         <p>
-          Comme il est fait de morceaux de plusieurs histoires, il les traîne toutes avec lui. Quand on se trouve près de lui, on peut donc vivre deux nuits différentes en même temps. Dans la campagne, on appelle ça une distorsion. Au bout de quelques heures, le monde garde une des deux nuits et oublie l’autre.
+          Comme il est fait de morceaux de plusieurs histoires, il les traîne toutes avec lui. Près de lui, on peut donc vivre deux nuits différentes en même temps. Dans la campagne, on appelle ça une distorsion. Au bout de quelques heures, le monde garde une des deux nuits et oublie l’autre.
         </p>
         <RuleBox title="Qui a envoyé le géant" label="Pour vous seul">
           <p>
-            C’est l’archimage Vaelion Sul, un mage du Thalmor. Les joueurs ont lu son nom au scénario 1, et ils ont entendu sa voix au scénario 9. C’est le grand ennemi de la campagne.
+            C’est l’archimage Vaelion Sul, un mage du Thalmor et le grand ennemi de la campagne. Les joueurs ont lu son nom au scénario 1, et ils ont entendu sa voix au scénario 9.
           </p>
           <p>
             Il a envoyé le Numidium vers la Cité impériale, la capitale de l’Empire. Personne ne le conduit. Il marche, il disparaît, il réapparaît ailleurs, et il mettra des semaines à arriver.
           </p>
           <p>
-            Vaelion ne veut pas seulement écraser la capitale. Il rêve d’un monde où l’Empire n’a jamais existé. Pour l’obtenir, il a besoin du géant, et aussi d’une très vieille machine cachée sur Masser. Les joueurs commenceront à s’en douter ce soir. Ils comprendront tout aux scénarios 11 et 13.
+            Vaelion ne veut pas seulement écraser la capitale. Il rêve d’un monde où l’Empire n’a jamais existé. Pour l’obtenir, il a besoin du géant, et aussi d’une très vieille machine cachée sur Masser. Les joueurs le comprendront peu à peu, d’ici au scénario 13.
           </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="Avant de commencer">
         <p>
-          Ressortez vos notes du scénario 8. Ce jour-là, à la capitale, cinq personnes puissantes ont proposé leur aide pour construire le navire : la légate Serena, le conseiller Daro, la magistère Calara, l’espionne Silene et l’envoyé Vedran. Regardez avec qui le groupe a conclu un accord. Ces alliés-là vont parler pendant ce scénario, et on vous redira qui ils sont le moment venu.
+          Ressortez vos notes du scénario 8. Ce jour-là, à la capitale, cinq personnes puissantes ont proposé leur aide pour construire le navire : la légate Serena, le conseiller Daro, la magistère Calara, l’espionne Silene et l’envoyé Vedran. Regardez avec qui le groupe a conclu un accord. On vous redira qui ils sont quand ils prendront la parole.
         </p>
         <Autrement titre="Si le groupe avait refusé tout le monde">
           <p>
-            Au scénario 8, les joueurs vous ont dit lequel des cinq ils préféraient, et celui-là les aide en cachette. Il est venu seul au bastion, de nuit, sans prévenir son camp. Quand on parle des « alliés » dans ce chapitre, c’est donc de lui qu’il s’agit.
+            Au scénario 8, les joueurs vous ont dit lequel des cinq ils préféraient. Celui-là les aide en cachette, et il est venu seul au bastion sans prévenir son camp. Quand ce chapitre parle des « alliés », c’est donc de lui qu’il s’agit.
           </p>
         </Autrement>
         <p>
-          Il vous faut aussi un compteur. Le Thalmor sait qu’un navire se construit quelque part en Cyrodiil, la province où se trouve le bastion. Son armée fouille la région pour le trouver.
+          Il vous faut aussi un compteur. Le Thalmor sait qu’un navire se construit quelque part en Cyrodiil, la province du bastion, et son armée fouille la région.
         </p>
         <RuleBox title="L’armée qui cherche le bastion" label="Règle">
           <p>
-            Dessinez un cercle sur une feuille, coupez-le en huit cases et posez-le au milieu de la table. C’est l’horloge de l’armée. Quand le groupe perd du temps ou laisse des traces derrière lui, vous cochez une case. Gardez bien la feuille, elle servira encore au scénario 11.
+            Dessinez un cercle sur une feuille, coupez-le en huit cases et posez-le au milieu de la table. C’est l’horloge de l’armée. Quand le groupe perd du temps ou laisse des traces derrière lui, vous cochez une case. Gardez bien la feuille pour le scénario 11.
           </p>
           <p>
             Si les huit cases sont cochées, l’armée a trouvé le bastion, et le navire devra décoller sous ses flèches.
           </p>
           <p>
-            Certaines actions font reculer l’armée. Dans ce cas, vous effacez une case. S’il n’y a encore rien à effacer, retenez-le : la prochaine case à cocher ne comptera pas.
+            Certaines actions font reculer l’armée, et vous effacez alors une case. S’il n’y a rien à effacer, la prochaine case à cocher ne comptera pas.
           </p>
           <p>
-            Pendant ce scénario, ne cochez jamais plus de deux cases. Les voyages du scénario 11 en prendront déjà cinq, il faut leur laisser de la place.
+            Pendant ce scénario, ne cochez jamais plus de deux cases. Les voyages du scénario 11 en prendront déjà cinq.
           </p>
           <p>
-            Si vous deviez en cocher une troisième, laissez l’horloge comme elle est. Ce sont les ouvriers du bastion qui paient : ils s’épuisent à rattraper le retard. Au scénario 11, le groupe aura -2 à son premier jet pour repérer un sabotage. Cette pénalité ne compte qu’une fois.
+            Si vous deviez en cocher une troisième, laissez l’horloge comme elle est. Ce sont les ouvriers du bastion qui s’épuisent à rattraper le retard. Au scénario 11, le groupe aura -2 à son premier jet pour repérer un sabotage. Cette pénalité ne compte qu’une fois.
           </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="Sur la route on parle d’un géant">
         <p>
-          La bataille d’Anvil a eu lieu il y a trois jours. La flotte des Hauts-Elfes a attaqué le port, et le groupe est reparti avec la grosse pierre dans son chariot. Il voyage vers l’est.
+          La bataille d’Anvil a eu lieu il y a trois jours. La flotte des Hauts-Elfes a attaqué le port, et le groupe est reparti vers l’est avec la grosse pierre dans son chariot.
         </p>
         <p>
-          Sur la route, tout le monde parle d’un géant. Un soldat l’a vu au sud et un berger l’a vu au nord, le même soir et à la même heure. Plus loin, une femme pleure parce que le géant a écrasé sa grange. Son mari la regarde sans comprendre. Il a dormi dans cette grange la nuit dernière, et elle allait très bien.
+          Sur la route, on ne parle que d’un géant. Un soldat l’a vu au sud et un berger l’a vu au nord, le même soir et à la même heure. Plus loin, une femme pleure parce que le géant a écrasé sa grange. Son mari la regarde sans comprendre. Il a dormi dans cette grange la nuit dernière, et elle allait très bien.
         </p>
         <p>
-          Personne ne ment. Tous ces gens ont vraiment vu ce qu’ils racontent, à cause de la distorsion. Faites-les parler comme des gens fatigués, qui ne cherchent pas à convaincre. Si les joueurs n’y croient pas, tant mieux. Ils y croiront ce soir.
+          Personne ne ment. À cause de la distorsion, tous ces gens ont vraiment vu ce qu’ils racontent. Si les joueurs n’y croient pas, tant mieux. Ils y croiront ce soir.
         </p>
       </BookSection>
 
       <BookSection title="Une soirée à l’auberge du pont">
         <p>
-          Le soir du troisième jour, le groupe traverse un fleuve, la Strid, sur un vieux pont de pierre. Il y a une auberge juste de l’autre côté, et tout le monde s’y arrête pour dormir. Il pleut depuis des jours. Le fleuve passe à dix pas des murs, et on l’entend gronder depuis la salle.
+          Le soir, le groupe traverse un fleuve, la Strid, sur un vieux pont de pierre. Il y a une auberge juste de l’autre côté, et tout le monde s’y arrête pour dormir. Il pleut depuis des jours. Le fleuve passe à dix pas des murs, et on l’entend gronder depuis la salle.
         </p>
 
         <BookHeading>Une partie de cartes avec Livia</BookHeading>
         <p>
-          Avant la fin de la soupe, une femme vient s’asseoir à leur table sans demander la permission. Elle s’appelle Livia Cento. C’est une grande rousse de vingt-huit ans, avec de la boue jusqu’aux genoux. Elle porte le courrier de la Légion, l’armée de l’Empire, et elle ne quitte jamais sa sacoche, même pour manger. Elle adore les cartes et elle joue comme un pied.
+          Avant la fin de la soupe, une femme vient s’asseoir à leur table sans demander la permission. Livia Cento est une grande rousse de vingt-huit ans, avec de la boue jusqu’aux genoux. Elle porte le courrier de la Légion, l’armée de l’Empire, et elle ne quitte jamais sa sacoche. Elle adore les cartes et elle joue comme un pied.
         </p>
         <p>
           Livia propose une partie et elle bavarde en distribuant.
@@ -118,10 +118,10 @@ export default function Page() {
           Elle tape sur sa sacoche. « J’ai une lettre à livrer là-bas demain soir. Si elle arrive à l’heure, ils me donnent un poste en ville et je ne repars plus. Ils ont promis. »
         </p>
         <p>
-          Prenez votre temps, c’est important. Demain, les joueurs devront décider si Livia vit ou si elle meurt, et il faut qu’ils l’aiment bien. Elle perd, elle triche mal, elle demande à chacun d’où il vient.
+          Prenez votre temps. Demain, les joueurs devront décider si Livia vit ou si elle meurt, et il faut qu’ils l’aiment bien. Elle perd, elle triche mal, elle demande à chacun d’où il vient.
         </p>
         <p>
-          Quand vous sentez que les joueurs se sont attachés à elle, un grand coup sourd monte du sol. Sur la table, tous les verres glissent du même côté.
+          Quand vous sentez qu’ils se sont attachés à elle, un grand coup sourd monte du sol. Sur la table, tous les verres glissent du même côté.
         </p>
 
         <BookHeading>Le géant au-dessus du pont</BookHeading>
@@ -139,7 +139,7 @@ export default function Page() {
         </ALire>
         <Plan id="act-iii/the-rumor-of-walk-brass" cle="pont" />
         <p>
-          Les joueurs viennent de voir ce qui arrête le géant : c’est la lune. Ne le leur faites pas remarquer. Ils chercheront la réponse au bastion, et vous pourrez leur relire ce passage à ce moment-là.
+          Les joueurs viennent de voir ce qui arrête le géant : c’est la lune. Ne le leur faites pas remarquer. Ils chercheront la réponse au bastion.
         </p>
         <Choix
           options={[
@@ -149,24 +149,24 @@ export default function Page() {
             },
             {
               quoi: 'Courir aider la famille sur le pont',
-              suite: 'C’est l’idée la plus naturelle, et Livia l’a en même temps. Ne demandez pas de jet. Le personnage s’élance, la brume l’avale, et vous vous arrêtez là. Vous raconterez la suite dans un instant, à part.'
+              suite: 'Livia a la même idée en même temps. Ne demandez pas de jet. Le personnage s’élance, la brume l’avale, et vous vous arrêtez là. Vous raconterez la suite dans un instant.'
             },
             {
               quoi: 'S’approcher du géant',
               test: 'Sang-froid DD 15 à chaque tour',
               suite: 'Le personnage arrive tout près du pied. Il sent le froid du métal et il entend l’eau tomber de très haut. Puis la brume se referme et il n’y a plus rien.',
-              rate: 'le personnage passe pendant un moment dans une autre version de la nuit. Ses compagnons ne le voient plus et ne l’entendent plus. Il revient quand l’un d’eux l’appelle par son nom.'
+              rate: 'le personnage passe un moment dans une autre version de la nuit, et ses compagnons ne le voient plus. Il revient quand l’un d’eux l’appelle par son nom.'
             },
             {
               quoi: 'L’attaquer',
-              suite: 'La flèche ou le sort part droit sur lui et ne traverse que de la brume. Le géant est déjà un peu plus loin. Rien ne peut le blesser, c’est pour ça que vous ne trouverez pas ses chiffres dans ce chapitre.'
+              suite: 'La flèche ou le sort part droit sur lui et ne traverse que de la brume. Le géant est déjà un peu plus loin. Rien ne peut le blesser, donc ne cherchez pas ses chiffres dans ce chapitre.'
             }
           ]}
         />
 
         <BookHeading>Deux groupes et deux nuits</BookHeading>
         <p>
-          Arrêtez la scène ici et séparez vos joueurs en deux groupes. Emmenez chaque groupe dans une autre pièce et racontez-lui la fin de sa nuit. Les deux histoires sont différentes, mais ne le dites à personne. Ils vont s’en rendre compte tout seuls.
+          Arrêtez la scène ici et séparez vos joueurs en deux groupes. Emmenez-les l’un après l’autre dans une autre pièce et racontez à chacun la fin de sa nuit. Les deux histoires sont différentes, mais ne le dites à personne. Ils vont s’en rendre compte tout seuls.
         </p>
         <p>
           Au premier groupe, racontez la nuit du fleuve.
@@ -191,7 +191,7 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Si un personnage avait couru vers le pont, ajoutez-le dans l’histoire de son groupe. La nuit du fleuve, il a porté un des enfants pendant que Livia prenait l’autre. La nuit des cartes, c’est lui qui a crié à la famille de reculer. La fin ne change pas.
+          Si un personnage avait couru vers le pont, ajoutez-le dans l’histoire de son groupe. La nuit du fleuve, il a porté un des enfants. La nuit des cartes, c’est lui qui a crié à la famille de reculer. La fin ne change pas.
         </p>
       </BookSection>
 
@@ -200,16 +200,16 @@ export default function Page() {
           Réunissez toute la table. C’est le matin, et les personnages prennent leur petit déjeuner dans la salle de l’auberge. Demandez-leur de quoi ils parlent, puis taisez-vous. Très vite, les uns vont dire que Livia est morte, et les autres qu’elle est montée se coucher.
         </p>
         <p>
-          Laissez-les se disputer deux minutes. S’ils vont chercher des preuves, ils en trouvent pour les deux nuits. La mère et ses enfants dorment à l’étage, et on les voit aussi sur l’autre rive, en train de réparer leur charrette. Demandez ensuite à celui qui avait reçu la lettre de regarder dans sa poche. Elle est là, et le papier est encore mouillé.
+          Laissez-les se disputer deux minutes. S’ils cherchent des preuves, ils en trouvent pour les deux nuits. La mère et ses enfants dorment à l’étage, et on les voit aussi sur l’autre rive, en train de réparer leur charrette. Demandez ensuite à celui qui avait reçu la lettre de regarder dans sa poche. Elle est là, et le papier est encore mouillé.
         </p>
         <p>
           À ce moment-là, l’escalier grince et Livia descend en bâillant. « Qui a pris ma lettre ? Ce n’est pas drôle, je dois être à Skingrad ce soir. »
         </p>
         <p>
-          C’est un choc pour tout le monde. Chaque personnage fait un jet de Sang-froid DD 13. S’il le rate, il se met à trembler et il a -2 à tous ses jets. Ça s’arrête quand un compagnon le calme en lui rappelant un souvenir qu’ils ont en commun, comme leur évasion de prison au tout début de la campagne. Redemandez ce jet chaque fois que les personnages vivent une distorsion.
+          C’est un choc pour tout le monde. Chaque personnage fait un jet de Sang-froid DD 13. S’il le rate, il se met à trembler et il a -2 à tous ses jets, jusqu’à ce qu’un compagnon le calme en lui rappelant un souvenir commun, comme leur évasion de prison. Redemandez ce jet chaque fois que les personnages vivent une distorsion.
         </p>
         <p>
-          Montrez ensuite que les deux nuits ne peuvent pas exister ensemble. Livia tend la main vers la lettre, et l’encre s’efface. Elle recule, et les mots reviennent. Si quelqu’un lit la lettre à voix haute, c’est Livia qui commence à s’effacer. On voit la rampe de l’escalier à travers son épaule.
+          Montrez ensuite que les deux nuits ne peuvent pas exister ensemble. Livia tend la main vers la lettre, et l’encre s’efface. Elle recule, et les mots reviennent. Si quelqu’un lit la lettre à voix haute, c’est Livia qui s’efface. On voit la rampe de l’escalier à travers son épaule.
         </p>
         <p>
           Elle regarde ses mains et elle comprend. « Je suis tombée dans l’eau, c’est ça ? » Elle s’assoit. « Je ne me rappelle pas l’eau. Je me rappelle les cartes. Dites-moi que c’était les cartes. »
@@ -217,10 +217,10 @@ export default function Page() {
 
         <BookHeading>Choisir quelle nuit est la vraie</BookHeading>
         <p>
-          Expliquez maintenant la règle aux joueurs, sans rien cacher. Les deux nuits ont eu lieu, mais le monde ne va en garder qu’une. Il gardera celle que tous les personnages raconteront ensemble, à voix haute. Dans la première, Livia est morte et sa lettre existe. Dans la deuxième, Livia est vivante et sa lettre n’existe plus.
+          Expliquez maintenant la règle aux joueurs, sans rien cacher. Les deux nuits ont eu lieu, mais le monde ne va en garder qu’une. Ce sera celle que tous les personnages raconteront ensemble, à voix haute. Dans la première, Livia est morte et sa lettre existe. Dans la deuxième, Livia est vivante et sa lettre n’existe plus.
         </p>
         <p>
-          La lettre est précieuse. C’est le rapport d’un éclaireur de la Légion, et il y a noté quelles routes l’armée du Thalmor va fouiller. Livia ne l’a jamais ouverte. Dites aux joueurs ce qu’elle contient avant qu’ils choisissent.
+          Dites-leur aussi ce que contient la lettre. C’est le rapport d’un éclaireur de la Légion, qui a noté quelles routes l’armée du Thalmor va fouiller. Livia ne l’a jamais ouverte.
         </p>
         <Choix
           titre="Quelle nuit racontent-ils ?"
@@ -228,48 +228,45 @@ export default function Page() {
             {
               quoi: 'Raconter la nuit du fleuve',
               prix: 'Livia disparaît',
-              suite: 'La chaise de Livia est vide. L’aubergiste enlève l’assiette de trop et dit que c’est bien triste, cette petite du courrier qui s’est noyée. Il l’a cherchée toute la nuit avec eux, il s’en souvient. Les personnages gardent la lettre. Comme ils savent où l’armée va chercher, ils peuvent laisser de fausses traces sur ces routes. Ajoutez une neuvième case à l’horloge.'
+              suite: 'La chaise de Livia est vide. L’aubergiste enlève l’assiette de trop et dit que c’est bien triste, cette petite du courrier qui s’est noyée. Il se souvient de l’avoir cherchée toute la nuit avec eux. Les personnages gardent la lettre. Elle leur permet de laisser de fausses traces là où l’armée va chercher. Ajoutez une neuvième case à l’horloge.'
             },
             {
               quoi: 'Raconter la nuit des cartes',
               prix: 'La lettre s’efface',
-              suite: 'La feuille devient blanche. Livia est vivante, et elle rit et pleure en même temps. Elle s’arrête à Skingrad pour embrasser sa fille, puis elle rejoint le groupe au bastion. Penser à elle donne du courage : une fois par scénario, un personnage qui rate un jet de Sang-froid face à une distorsion peut le relancer.'
+              suite: 'La feuille devient blanche. Livia est vivante, et elle rit et pleure en même temps. Elle va embrasser sa fille, puis elle rejoint le groupe au bastion. Penser à elle donne du courage : une fois par scénario, un personnage qui rate un jet de Sang-froid face à une distorsion peut le relancer.'
             }
           ]}
         />
         <Autrement titre="Si les joueurs veulent garder Livia et la lettre">
           <p>
-            Ils vont sûrement essayer de recopier la lettre, ou de l’apprendre par cœur. Ça ne marche pas. Si la lettre n’a jamais existé, la copie s’efface avec elle, et personne ne se rappelle ce qu’il a lu. Ils ne peuvent pas non plus inventer une troisième nuit où tout finit bien. Le monde ne garde que ce que quelqu’un a vraiment vécu.
+            Ils vont sûrement essayer de recopier la lettre, ou de l’apprendre par cœur. Ça ne marche pas. Si la lettre n’a jamais existé, la copie s’efface et personne ne se rappelle ce qu’il a lu. Ils ne peuvent pas non plus inventer une troisième nuit où tout finit bien. Le monde ne garde que ce que quelqu’un a vraiment vécu.
           </p>
         </Autrement>
         <Autrement titre="Si le groupe choisit le fleuve et va voir Junia">
           <p>
-            Junia, c’est la fille de Livia. Sa grand-mère ouvre la porte avec la petite sur le bras. Elle a mis un couvert de plus pour ce soir. Personne ne l’a encore prévenue, et elle demande aux personnages s’ils ont croisé sa fille sur la route.
+            Junia, c’est la fille de Livia. Sa grand-mère ouvre la porte avec la petite sur le bras. Elle a mis un couvert de plus pour ce soir, et elle demande aux personnages s’ils ont croisé sa fille sur la route.
           </p>
         </Autrement>
         <Autrement titre="Si les joueurs n’arrivent pas à se mettre d’accord">
           <p>
-            À midi, le monde choisit tout seul. La lettre s’efface dans tous les cas, et vous lancez un dé pour savoir ce que devient Livia.
+            À midi, le monde choisit tout seul. La lettre s’efface dans tous les cas, et vous lancez un dé pour Livia.
           </p>
           <p>
-            Si le résultat est pair, elle disparaît au milieu d’une phrase, et tout le monde se souvient de l’avoir vue se noyer. S’il est impair, elle reste en vie, mais elle se souvient de s’être noyée. Elle rentre chez elle sans se retourner et ne rejoint pas le bastion. Le groupe ne gagne donc ni la neuvième case ni la possibilité de relancer un jet.
+            Si le résultat est pair, elle disparaît au milieu d’une phrase, et tout le monde se souvient de l’avoir vue se noyer. S’il est impair, elle reste en vie, mais elle se souvient de s’être noyée. Elle rentre chez elle sans se retourner. Dans les deux cas, le groupe ne gagne ni la neuvième case ni la possibilité de relancer un jet.
           </p>
         </Autrement>
-        <p>
-          Retenez bien cette scène. Les personnages viennent de choisir, tous ensemble, laquelle de deux histoires devient vraie. La machine cachée sur Masser fait exactement la même chose, pour le monde entier. On en reparlera à la fin du chapitre.
-        </p>
       </BookSection>
 
       <BookSection title="Trois espions sur la route de Skingrad">
         <p>
-          Skingrad est une ville entourée de vignes, à une journée de l’auberge. Après, il reste encore quatre jours de route jusqu’au bastion.
+          Skingrad est une ville entourée de vignes, à une journée de l’auberge. Après, il reste quatre jours de route jusqu’au bastion.
         </p>
         <p>
-          Depuis ce matin, trois personnes suivent le groupe en se relayant : un colporteur, une nonne et un garçon d’écurie. Ils sont payés par l’<Pnj slug="agent-vaelor">espion Vaelor</Pnj>, un Haut-Elfe qui travaille pour le Thalmor. Il court après les personnages depuis l’acte II, et il voudrait savoir où se cache leur chantier.
+          Depuis ce matin, trois personnes suivent le groupe en se relayant : un colporteur, une nonne et un garçon d’écurie. Ils sont payés par l’<Pnj slug="agent-vaelor">espion Vaelor</Pnj>, un Haut-Elfe au service du Thalmor. Il court après les personnages depuis l’acte II, et il voudrait savoir où se cache leur chantier.
         </p>
         <Autrement titre="Si Vaelor est mort à l’acte II">
           <p>
-            Le Thalmor a envoyé un autre espion, qui a repris son nom, son carnet et son travail. Il est aussi poli que le premier. Dans toute la suite de la campagne, c’est lui que vous jouez quand on parle de Vaelor.
+            Le Thalmor a envoyé un autre espion, qui a repris son nom, son carnet et son travail. Il est aussi poli que le premier. Dans toute la suite de la campagne, quand on parle de Vaelor, c’est lui.
           </p>
         </Autrement>
         <Choix
@@ -278,8 +275,8 @@ export default function Page() {
             {
               quoi: 'Surveiller la route',
               test: 'Perception DD 13',
-              suite: 'Le groupe s’aperçoit qu’il croise la même nonne pour la troisième fois. Il repère vite les deux autres, et il peut décider quoi faire d’eux. Si l’espionne Silene est son alliée depuis le scénario 8, elle lui avait décrit les gens de Vaelor, et il a +2 à ce jet.',
-              rate: 'personne ne remarque rien. Les trois espions suivent le groupe jusqu’au bout. Vaelor sait maintenant où est le bastion, et vous cochez 1 case. Passez directement à l’arrivée au bastion.'
+              suite: 'Le groupe s’aperçoit qu’il croise la même nonne pour la troisième fois. Il repère vite les deux autres, et il peut décider quoi faire d’eux. Si l’espionne Silene est son alliée, elle lui avait décrit les gens de Vaelor, et il a +2 à ce jet.',
+              rate: 'les trois espions suivent le groupe jusqu’au bout. Vaelor sait maintenant où est le bastion, et vous cochez 1 case. Passez directement à l’arrivée au bastion.'
             }
           ]}
         />
@@ -288,31 +285,31 @@ export default function Page() {
           options={[
             {
               quoi: 'Les semer dans les vignes',
-              suite: 'Les vignes sont hautes, et les vendangeurs n’aiment pas les curieux. Le groupe disparaît entre les rangs, sans faire de jet.'
+              suite: 'Les vignes sont hautes, et les vendangeurs n’aiment pas les curieux. Le groupe disparaît entre les rangs, sans jet.'
             },
             {
               quoi: 'Les emmener vers une fausse cachette',
               test: 'Discours ou Illusion DD 13',
-              suite: 'Le groupe s’installe dans un vieux fort abandonné, et un personnage crie des ordres à des ouvriers qui n’existent pas. Les espions y croient et l’armée ira fouiller là-bas. Effacez une case.',
+              suite: 'Dans un vieux fort abandonné, un personnage crie des ordres à des ouvriers qui n’existent pas. Les espions y croient et l’armée ira fouiller là-bas. Effacez une case.',
               rate: 'les espions n’y croient pas une seconde. Pour les perdre, il faut faire un détour de deux jours. Cochez 1 case.'
             },
             {
               quoi: 'Attraper le colporteur',
-              suite: 'Les deux autres s’enfuient et on ne les reverra pas. Le colporteur vend des rubans, il avait besoin d’argent et il raconte tout ce qu’il sait. Il n’a jamais vu son patron. Il doit écrire où se trouve le groupe sur un petit papier, et le glisser ce soir dans le tronc à offrandes d’une chapelle de Skingrad. Quelqu’un viendra le prendre pendant la nuit. Si le colporteur est mort dans une bagarre, le papier est dans sa poche, avec le nom de la chapelle.'
+              suite: 'Les deux autres s’enfuient. Le colporteur avait juste besoin d’argent, et il raconte tout. Il doit écrire où se trouve le groupe sur un petit papier, et le glisser ce soir dans le tronc à offrandes d’une chapelle de Skingrad. Quelqu’un viendra le prendre pendant la nuit. Si le colporteur est mort dans la bagarre, le papier est dans sa poche, avec le nom de la chapelle.'
             }
           ]}
         />
         <p>
-          Si les joueurs connaissent la chapelle, ils ont deux idées possibles. Ils peuvent glisser un faux message dans le tronc. Vaelor le croira et il cherchera leur chantier dans le nord pendant des semaines. L’horloge ne change pas. Ils peuvent aussi se cacher dans la chapelle et attendre de voir qui vient. Dans ce cas, jouez la scène qui suit. Sinon, passez à l’arrivée au bastion.
+          Si les joueurs connaissent la chapelle, ils peuvent glisser un faux message dans le tronc. Vaelor le croira et il cherchera leur chantier dans le nord pendant des semaines. L’horloge ne change pas. Ils peuvent aussi se cacher dans la chapelle pour voir qui vient. Dans ce cas, jouez la scène qui suit. Sinon, passez à l’arrivée au bastion.
         </p>
 
         <BookHeading>Un marché dans la chapelle</BookHeading>
         <p>
-          La chapelle est petite et elle n’a qu’une porte. Deux rangées de bancs mènent à l’autel, et le tronc à offrandes est juste à côté. Sur les bords, derrière les colonnes, il fait assez noir pour s’asseoir sans être vu.
+          La chapelle est petite et elle n’a qu’une porte. Deux rangées de bancs mènent à l’autel, avec le tronc à offrandes juste à côté. Derrière les colonnes, il fait assez noir pour s’asseoir sans être vu.
         </p>
         <Plan id="act-iii/the-rumor-of-walk-brass" cle="chapelle" />
         <p>
-          Au milieu de la nuit, Vaelor entre seul. Il est mince et très poli, et on le prendrait pour un fils de marchand. Il va jusqu’au tronc et il l’ouvre. C’est là qu’il aperçoit le groupe. Il ne sursaute pas. Il finit de compter les pièces des fidèles, il les remet à leur place, puis il s’assoit sur un banc.
+          Au milieu de la nuit, Vaelor entre seul. Il est mince et très poli, et on le prendrait pour un fils de marchand. Il ouvre le tronc, et c’est là qu’il aperçoit le groupe. Il ne sursaute pas. Il finit de compter les pièces des fidèles, il les remet à leur place, puis il s’assoit sur un banc.
         </p>
         <p>
           Il est venu chercher un papier, mais il a mieux à proposer.
@@ -343,25 +340,25 @@ export default function Page() {
             {
               quoi: 'L’attaquer par surprise',
               test: 'Furtivité DD 14',
-              suite: 'Vaelor s’enfuit dès le premier coup reçu, et il laisse tomber sa sacoche. Dedans, il y a un billet sans signature, d’une écriture qui penche à gauche : « J’ai la place. On m’emmène au chantier cette semaine, dans un chariot bâché. Je ne verrai pas la route. » Vaelor a donc un complice parmi les gens que Caeso vient d’engager. Au scénario 11, cet indice donnera +2 au premier jet pour repérer un sabotage.',
-              rate: 'Vaelor les a vus venir, et ses deux soldats sont déjà à la porte. Il faut se battre. Vaelor s’enfuit quand même au premier coup reçu, et il laisse sa sacoche.'
+              suite: 'Vaelor s’enfuit au premier coup reçu et laisse tomber sa sacoche. Dedans, il y a un billet sans signature, d’une écriture qui penche à gauche : « J’ai la place. On m’emmène au chantier cette semaine, dans un chariot bâché. Je ne verrai pas la route. » Vaelor a donc un complice parmi les nouveaux ouvriers. Au scénario 11, cet indice donnera +2 au premier jet pour repérer un sabotage.',
+              rate: 'Vaelor les a vus venir, et ses deux soldats sont déjà à la porte. Il faut se battre. Lui s’enfuit quand même au premier coup reçu et laisse tomber sa sacoche.'
             }
           ]}
         />
         <Autrement titre="Si les joueurs bloquent la porte">
           <p>
-            C’est la seule sortie, donc Vaelor est coincé et il se bat jusqu’au bout. Le groupe peut le tuer, ou l’assommer et le remettre aux gardes de la ville. Il ne dira rien, mais il a sa sacoche sur lui. Le Thalmor enverra un autre espion, qui reprendra son nom et son travail. Tout ce que le premier savait, le deuxième le sait aussi.
+            C’est la seule sortie, donc Vaelor est coincé et il se bat jusqu’au bout. Le groupe peut le tuer, ou l’assommer et le remettre aux gardes de la ville. Il ne dira rien, mais il a sa sacoche sur lui. Le Thalmor enverra un autre espion, qui reprendra son nom et saura tout ce que le premier savait.
           </p>
         </Autrement>
         <RuleBox title="Vaelor ne dit pas tout à l’armée" label="Pour vous seul">
           <p>
-            Écrivez dans vos notes si Vaelor sait où est le bastion. Il le sait si personne n’a remarqué ses trois espions, ou si le groupe le lui a dit. Dans tous les autres cas, il cherche encore.
+            Notez si Vaelor sait où est le bastion. Il le sait si personne n’a remarqué ses trois espions, ou si le groupe le lui a dit. Dans tous les autres cas, il cherche encore.
           </p>
           <p>
-            Même s’il l’apprend, il ne le dit pas aux généraux du Thalmor. Il leur indique seulement la bonne région. L’armée ne saura où aller que le jour où l’horloge sera pleine.
+            Même s’il l’apprend, il indique seulement la bonne région aux généraux du Thalmor. L’armée ne saura où aller que le jour où l’horloge sera pleine.
           </p>
           <p>
-            Il obéit à son maître, l’archimage Vaelion, qui a une idée derrière la tête. Le groupe possède un petit cristal, et ce cristal est la clé de la machine de Masser. Il l’a fait chercher partout, sans réussir à le reprendre. Alors il préfère que le groupe le lui apporte là-haut, et il faut donc que leur navire parte. Il voudrait seulement qu’il parte trop vite, mal réparé, et qu’il ne puisse pas revenir.
+            C’est son maître, l’archimage Vaelion, qui le veut ainsi. Le groupe possède un petit cristal, la clé de la machine de Masser, et Vaelion n’a jamais réussi à le lui reprendre. Alors il préfère que le groupe le lui apporte là-haut, et il faut donc que leur navire parte. Il voudrait seulement qu’il parte trop vite, mal réparé, et qu’il ne puisse pas revenir.
           </p>
         </RuleBox>
       </BookSection>
@@ -377,30 +374,30 @@ export default function Page() {
 
       <BookSection title="L’arrivée au bastion">
         <p>
-          Quatre jours plus tard, le groupe arrive chez lui. Le bastion est la forteresse où se construit le navire. Les joueurs l’ont vue au scénario 8 et ils lui ont inventé un nom et des détails. Ressortez-les, ça leur fera plaisir.
+          Quatre jours plus tard, le groupe arrive chez lui. Le bastion est la forteresse où se construit le navire. Au scénario 8, les joueurs lui ont inventé un nom et des détails. Ressortez-les, ça leur fera plaisir.
         </p>
         <p>
-          On entre par la porte du sud, dans une grande cour. La forge et l’écurie sont à gauche. La cuisine est à droite, avec les chambres au-dessus. Au fond, contre la falaise, il y a la salle commune, avec deux petites pièces à côté. Le sol de la cour est en partie fait de grands panneaux de bois, parce que le navire est juste en dessous, dans une cave immense qu’on appelle la cale.
+          On entre par la porte du sud, dans une grande cour. La forge et l’écurie sont à gauche. La cuisine est à droite, avec les chambres au-dessus. Au fond, contre la falaise, il y a la salle commune, avec deux petites pièces à côté. De grands panneaux de bois ferment une partie du sol de la cour. Le navire est juste en dessous, dans une cave immense qu’on appelle la cale.
         </p>
         <Plan id="act-iii/the-rumor-of-walk-brass" cle="bastion" />
         <p>
-          La dernière fois, tout était vide. Aujourd’hui, il y a des ouvriers partout, et des gens que les personnages n’ont jamais vus les saluent par leur nom.
+          La dernière fois, tout était vide. Aujourd’hui, des gens que les personnages n’ont jamais vus les saluent par leur nom.
         </p>
         <p>
-          <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj> les attend à la porte avec une liste à la main. C’est le secrétaire de la légate Serena, une générale de l’Empire. Il s’est installé au bastion après la bataille d’Anvil, et il s’occupe de trouver les ouvriers et la nourriture. Il est impatient de leur montrer quelque chose.
+          <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj> les attend à la porte avec une liste à la main. C’est le secrétaire de la légate Serena, une générale de l’Empire. Il s’est installé au bastion après la bataille d’Anvil, et il s’occupe des ouvriers et de la nourriture. Il est impatient de leur montrer quelque chose.
         </p>
         <p>
           « Descendez voir ! Vous vous rappelez la vieille carcasse du lac Rumare, celle qui dormait dans un hangar de l’Empire ? » Il est tellement content qu’il en a oublié sa liste. « Eh bien, c’est votre navire. »
         </p>
         <p>
-          On descend à la cale par un escalier, au fond de la salle commune. En bas, une vieille coque de métal est suspendue à des chaînes. Elle est trouée et couverte de vase sèche. Ce sont les Dwemers qui l’ont construite.
+          On descend par un escalier, au fond de la salle commune. En bas, une vieille coque de métal est suspendue à des chaînes, trouée et couverte de vase sèche. Ce sont les Dwemers qui l’ont construite.
         </p>
         <p>
-          Au scénario 6, le groupe avait trouvé les plans d’un navire volant dans une ruine dwemer, l’Airain creux. En les lisant, les artisans ont reconnu la carcasse que l’Empire gardait depuis deux siècles sans savoir ce que c’était. Il n’y a donc plus qu’à la réparer. Jusqu’ici, le navire n’était qu’un dessin. Laissez les joueurs en faire le tour.
+          Au scénario 6, le groupe avait trouvé les plans d’un navire volant dans une ruine dwemer, l’Airain creux. En les lisant, les artisans ont reconnu la carcasse que l’Empire gardait depuis deux siècles sans savoir ce que c’était. Il n’y a plus qu’à la réparer. Laissez les joueurs en faire le tour.
         </p>
         <RuleBox title="La grosse pierre et le petit cristal" label="Pour s’y retrouver">
           <p>
-            Le groupe a deux pierres bleues, et tout le monde les confond. Profitez de cette visite pour les ranger.
+            Le groupe a deux pierres bleues, et tout le monde les confond. Profitez de cette visite pour rappeler laquelle fait quoi.
           </p>
           <p>
             <strong>La grosse pierre</strong> vient d’Anvil. On va l’installer au centre du navire, et c’est elle qui le fera voler.
@@ -411,16 +408,16 @@ export default function Page() {
         </RuleBox>
         <Autrement titre="Si Tomas et Linneve ont été invités au bastion">
           <p>
-            Ce sont les deux compagnons de Cassian, le capitaine mercenaire que le groupe a rencontré au scénario 7. Au scénario 9, les joueurs ont pu leur offrir une place ici. Ils sont arrivés avec Caeso. Montrez-les en passant, à l’écurie, avec du foin dans les cheveux.
+            Ce sont les deux compagnons de Cassian, le capitaine mercenaire du scénario 7. Au scénario 9, les joueurs ont pu leur offrir une place ici, et ils sont arrivés avec Caeso. Montrez-les en passant, à l’écurie, avec du foin dans les cheveux. S’il n’en reste qu’un, montrez celui-là.
           </p>
         </Autrement>
 
         <BookHeading>Le savant qui les croit</BookHeading>
         <p>
-          Caeso a engagé quelqu’un pour diriger le chantier. <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> est un grand savant maigre et mal rasé, avec des lunettes rayées. Il étudie les Mananautes, des explorateurs que l’Empire envoyait autrefois vers les lunes. Ça fait vingt ans que ses collègues se moquent de lui. Il a installé son bureau à l’étage, au-dessus de la salle commune, et il l’a déjà rempli de livres.
+          Caeso a engagé quelqu’un pour diriger le chantier. <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> est un grand savant maigre et mal rasé, avec des lunettes rayées. Il étudie les Mananautes, des explorateurs que l’Empire envoyait autrefois vers les lunes, et ça fait vingt ans que ses collègues se moquent de lui. Il a déjà rempli de livres son bureau, à l’étage, au-dessus de la salle commune.
         </p>
         <p>
-          Les personnages vont sûrement lui raconter ce qui s’est passé à l’auberge. Irius ne rit pas. Il va chercher deux vieux livres de comptes et les ouvre côte à côte sur la table.
+          Les personnages vont sûrement lui raconter leur nuit à l’auberge. Irius ne rit pas. Il va chercher deux vieux livres de comptes et les ouvre côte à côte sur la table.
         </p>
         <p>
           « Regardez. C’est un marchand de Sentinelle, il y a deux siècles. Même homme, même mois. Dans ce livre-ci, il est ruiné. Dans celui-là, il est riche et il marie sa fille. J’ai vérifié l’encre et le papier. Les deux sont vrais. »
@@ -429,23 +426,23 @@ export default function Page() {
           « Cette année-là, un géant de métal a marché là-bas. On l’appelait le Numidium. C’est son genou que vous avez vu. » Il enlève ses lunettes. « Vous n’êtes pas fous. Pardon, j’aurais dû commencer par ça. »
         </p>
         <p>
-          Laissez les joueurs respirer, puis aidez-les à faire un lien. La toute première nuit de la campagne, dans leur prison de Fort Brisegrès, il y avait un dossier que le Thalmor voulait à tout prix. On y trouvait une liste d’achats : des centaines de morceaux de vieilles machines, livrés à Alinor. Les soldats du fort sont morts à cause de cette liste. Maintenant, on sait à quoi servaient ces morceaux. C’étaient ceux du géant.
+          Laissez les joueurs respirer, puis aidez-les à faire un lien. La toute première nuit de la campagne, à Fort Brisegrès, le Thalmor a massacré une garnison pour reprendre un dossier. On y trouvait une liste d’achats : des centaines de morceaux de vieilles machines, livrés à Alinor. Maintenant, on sait à quoi ils servaient. C’étaient ceux du géant.
         </p>
       </BookSection>
 
       <BookSection title="Trois témoins qui ont vu le géant">
         <p>
-          Irius a une idée sur ce qui peut arrêter le Numidium, mais il veut en être sûr. En rentrant d’Anvil, Caeso a recueilli sur la route trois personnes qui ont vu le géant de près. Irius demande au groupe de les interroger à sa place. « Allez-y, vous. Moi, je leur ferais dire ce que j’ai envie d’entendre. »
+          Irius a une idée sur ce qui peut arrêter le Numidium, mais il veut en être sûr. En rentrant d’Anvil, Caeso a recueilli trois personnes qui ont vu le géant de près. Irius demande au groupe de les interroger à sa place. « Allez-y, vous. Moi, je leur ferais dire ce que j’ai envie d’entendre. »
         </p>
         <p>
-          Les joueurs vont donc mener une petite enquête. Les trois témoins ont vu la même chose sans s’en rendre compte : quand la lune rouge est dans le ciel, le géant ne bouge plus.
+          Les trois témoins ont vu la même chose sans s’en rendre compte : quand la lune rouge est dans le ciel, le géant ne bouge plus. Gardez-le pour vous, c’est aux joueurs de le trouver.
         </p>
         <p>
-          Deux des témoins, un vieux guetteur et une soldate, attendent dans deux petites pièces à côté de la salle commune. Le mur qui les sépare est très mince, et chacun entend ce qui se dit chez l’autre. Le troisième se chauffe devant la cheminée de la salle commune.
+          Un vieux guetteur et une soldate attendent dans les deux petites pièces à côté de la salle commune. Le mur qui les sépare est très mince, et chacun entend ce qui se dit chez l’autre. Le troisième témoin se chauffe devant la cheminée de la salle commune.
         </p>
         <Plan id="act-iii/the-rumor-of-walk-brass" cle="salle" />
         <p>
-          Le guetteur et la soldate ont encore peur. Pour qu’ils racontent tout, il faut les mettre en confiance. Faites faire ce jet une fois pour chacun, avant de lire ce qu’ils racontent.
+          Le guetteur et la soldate ont encore peur, et il faut les mettre en confiance. Faites faire ce jet une fois pour chacun, avant de lire ce qu’ils racontent.
         </p>
         <Choix
           titre="Avec le guetteur et avec la soldate"
@@ -454,14 +451,14 @@ export default function Page() {
               quoi: 'Les aider à raconter leur histoire',
               test: 'Discours ou Guérison DD 12',
               suite: 'Le témoin raconte tout, y compris ce que faisait la lune.',
-              rate: 'le témoin commence son histoire, puis il fond en larmes. Arrêtez de lire juste avant le passage où il parle de la lune. Il n’en dira pas plus aujourd’hui, mais les autres témoins suffisent pour trouver.'
+              rate: 'le témoin commence son histoire, puis il fond en larmes. Arrêtez de lire juste avant qu’il parle de la lune. Les autres témoins suffisent pour trouver.'
             }
           ]}
         />
 
         <BookHeading>Le vieux guetteur</BookHeading>
         <p>
-          C’est un vieil homme qui tourne son bonnet entre ses mains. Pendant quarante ans, il a surveillé la mer du haut d’une tour, sur la côte. Le soir où le groupe était à l’auberge, il a vu le géant lui aussi, à la même heure, debout dans la mer à plusieurs jours de marche de là.
+          C’est un vieil homme qui tourne son bonnet entre ses mains. Pendant quarante ans, il a surveillé la mer du haut d’une tour, sur la côte. Le soir où le groupe était à l’auberge, il a vu le géant lui aussi, à la même heure et à plusieurs jours de marche de là, debout dans la mer.
         </p>
         <p>
           « L’eau bouillait autour de ses jambes. Et puis elle est devenue dure, on aurait dit du verre. Il venait vers ma tour. Un pas, et encore un. » Il s’arrête pour reprendre son souffle. « Là, les nuages se sont ouverts et j’ai vu la lune, la rouge. Juste un croissant. Et lui, il est resté le pied en l’air. Alors j’ai couru. »
@@ -475,13 +472,13 @@ export default function Page() {
           « Il nous a envoyé une espèce de lumière. Moi, j’étais gelée. Rufio, juste à côté de moi, criait que ça brûlait. Après, je ne sais plus. Je me suis réveillée le lendemain soir, couchée entre ses pieds. Le ciel était dégagé, il y avait la lune rouge au-dessus des arbres. J’ai rampé pendant une heure pour m’éloigner. Il n’a pas bougé une seule fois. »
         </p>
         <p>
-          Elle a aussi quelque chose à avouer. Après ça, elle s’est enfuie au lieu de rejoindre l’armée, et la Légion punit durement les déserteurs. « Ne dites rien à monsieur Caeso. S’il vous plaît. »
+          Elle a aussi quelque chose à avouer. Au lieu de rejoindre l’armée, elle s’est enfuie, et la Légion punit durement les déserteurs. « Ne dites rien à monsieur Caeso. S’il vous plaît. »
         </p>
         <Choix
           options={[
             {
               quoi: 'Garder son secret',
-              suite: 'La soldate change de nom et reste au bastion, où elle épluche les légumes à la cuisine. La légate Serena finira par l’apprendre. Elle en parlera au groupe au scénario 15.'
+              suite: 'La soldate change de nom et reste au bastion, où elle épluche les légumes à la cuisine. La légate Serena l’apprendra, et elle en parlera au scénario 15.'
             },
             {
               quoi: 'La dénoncer à Caeso',
@@ -492,10 +489,10 @@ export default function Page() {
 
         <BookHeading>Ra’zzir et sa prière</BookHeading>
         <p>
-          Les personnages connaissent le troisième témoin. <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj> est un marchand qui voyage avec sa caravane, et ils l’ont rencontré au village de Puits-Maigre, à l’acte I. C’est un Khajiit, un homme-chat. Les Khajiits parlent souvent d’eux-mêmes par leur prénom, et ils prient les deux lunes.
+          Les personnages connaissent le troisième témoin. <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj> est un marchand à la tête d’une caravane, rencontré au village de Puits-Maigre, à l’acte I. C’est un Khajiit, un homme-chat. Les Khajiits parlent souvent d’eux-mêmes par leur prénom, et ils prient les deux lunes.
         </p>
         <p>
-          Lui n’a pas besoin qu’on le rassure. Il raconte son histoire à qui veut l’entendre, sans faire de jet. Un soir, il faisait sa prière à genoux au bord d’une plaine, et le géant était debout devant lui.
+          Lui raconte son histoire à qui veut l’entendre, sans jet. Un soir, il faisait sa prière à genoux au bord d’une plaine, et le géant était debout devant lui.
         </p>
         <p>
           « Ra’zzir avait très envie de courir. Mais une prière commencée, on la finit. Quand il était petit et qu’il s’arrêtait au milieu, sa mère lui tirait les oreilles. Alors Ra’zzir a prié longtemps, et le géant n’a pas bougé. Et puis Masser s’est couchée derrière la montagne. » Il pose sa tasse. « Et le géant a reposé son pied. »
@@ -505,22 +502,17 @@ export default function Page() {
             Sa nièce Zahrasha, ou un autre marchand de la caravane, a vécu la même chose. Changez seulement le nom dans la réplique.
           </p>
         </Autrement>
-        <Autrement titre="Si Ra’zzir a perdu une caisse au scénario 5">
-          <p>
-            Il n’a pas oublié. Avant de parler du géant, il rappelle au groupe combien elle valait.
-          </p>
-        </Autrement>
 
         <BookHeading>Laissez les joueurs trouver</BookHeading>
         <p>
-          La réponse est donc celle-ci : le géant se fige quand on voit Masser, et il repart quand elle se couche ou quand un nuage la cache. Laissez les joueurs comparer les trois histoires avec ce qu’ils ont vu devant l’auberge. S’ils veulent réentendre la description du géant sur le pont, relisez-la-leur.
+          Laissez les joueurs comparer les trois histoires avec ce qu’ils ont vu devant l’auberge. S’ils veulent réentendre la description du géant sur le pont, relisez-la-leur. La réponse complète est celle-ci : le géant se fige quand on voit Masser, et il repart quand elle se couche ou quand un nuage la cache.
         </p>
         <p>
-          Surtout, ne donnez pas la réponse. L’un d’eux finira par la dire tout haut, et ce sera le meilleur moment de la soirée.
+          Ne la donnez surtout pas. L’un d’eux finira par la dire tout haut, et ce sera le meilleur moment de la soirée.
         </p>
         <Autrement titre="Si personne ne trouve">
           <p>
-            Irius finit par donner son idée lui-même. Mais il ne veut pas envoyer des gens sur la lune sans être sûr de lui, et il passe deux jours à vérifier ses dates. Cochez une case.
+            Irius finit par donner son idée lui-même. Mais il passe deux jours à vérifier ses dates avant d’oser envoyer des gens sur la lune. Cochez une case.
           </p>
         </Autrement>
       </BookSection>
@@ -536,21 +528,21 @@ export default function Page() {
           Il ouvre son almanach pour vérifier une date, et il ne dit plus rien pendant un moment. « Dans trois semaines, c’est la nouvelle lune. On ne verra plus Masser pendant trois jours. »
         </p>
         <p>
-          Les joueurs comprennent tout de suite le problème. Pendant ces trois jours, plus rien n’arrêtera le géant.
+          Pendant ces trois jours, plus rien n’arrêtera le géant.
         </p>
 
         <BookHeading>La machine qui dort sur Masser</BookHeading>
         <p>
-          Le groupe voulait déjà aller sur Masser. Il sait que le Thalmor y cherche quelque chose et il veut y être avant lui, mais il ne sait pas ce qu’il y a là-haut. Irius, lui, en a une idée. Il ferme la porte de son bureau et sort d’une caisse un carnet tout moisi. C’est le journal de bord d’un Mananaute, un de ces explorateurs qui sont allés sur la lune.
+          Le groupe voulait déjà aller sur Masser. Il sait que le Thalmor y cherche quelque chose, sans savoir quoi. Irius en a une idée. Il ferme la porte de son bureau et sort d’une caisse un carnet tout moisi. C’est le journal de bord d’un Mananaute, un de ces explorateurs qui sont allés sur la lune.
         </p>
         <p>
           « Ils ont trouvé une machine. Plus vieille que les Dwemers. Plus vieille que tout. » Il montre la ficelle, qui est restée sur la table. « C’est elle qui tire là-dessus. Pour l’instant, elle dort. Si on la réveille, elle tiendra le géant même les nuits sans lune. Il tombera peut-être même en morceaux. »
         </p>
         <p>
-          Dans le carnet, cette machine s’appelle la Clé du Treillis. À la table, dites plutôt « la machine ». Il y a déjà une clé dans l’histoire, c’est le petit cristal, et les joueurs s’y perdraient.
+          Dans le carnet, cette machine s’appelle la Clé du Treillis. À la table, dites plutôt « la machine ». Il y a déjà une clé dans l’histoire, et les joueurs s’y perdraient.
         </p>
         <p>
-          Justement, Irius demande à voir ce cristal dans son coffret de plomb, et il le compare avec un dessin du carnet. C’est bien lui. Le petit cristal sert à réveiller la machine de Masser.
+          Justement, Irius demande à voir ce cristal et le compare avec un dessin du carnet. C’est bien lui. Le petit cristal sert à réveiller la machine de Masser.
         </p>
 
         <BookHeading>Une page manque dans le carnet</BookHeading>
@@ -558,7 +550,7 @@ export default function Page() {
           Irius a une dernière chose à dire, et il en a un peu honte. Il manque une page.
         </p>
         <p>
-          « La page d’avant s’arrête sur “quant au prix”. Donc cette machine coûte quelque chose à celui qui s’en sert, et je ne sais pas quoi. Je voulais vous le dire avant que vous disiez oui. » Il passe le doigt sur le bord du papier. « La déchirure est récente. Aux archives, il y a quelqu’un qui emprunte les mêmes livres que moi, toujours une semaine avant. »
+          « La page d’avant s’arrête sur “quant au prix”. Donc cette machine coûte quelque chose à celui qui s’en sert, et je ne sais pas quoi. Je voulais vous le dire avant que vous disiez oui. » Il passe le doigt sur le bord du papier. « La déchirure est récente. Aux archives, quelqu’un emprunte les mêmes livres que moi, toujours une semaine avant. »
         </p>
         <p>
           Ce quelqu’un, c’est l’archimage Vaelion. Les joueurs peuvent le deviner, mais personne au bastion ne pourra le prouver. Ils découvriront le prix sur la lune.
@@ -566,13 +558,13 @@ export default function Page() {
 
         <BookHeading>Où se poser sur la lune</BookHeading>
         <p>
-          Avec le carnet, on peut calculer où se trouve la machine. Irius a essayé trois fois et il a trouvé trois endroits différents, assez proches les uns des autres. Il aimerait bien que quelqu’un vérifie avec lui.
+          Avec le carnet, on peut calculer où se trouve la machine. Irius a essayé trois fois et il a trouvé trois endroits différents. Il aimerait bien que quelqu’un vérifie avec lui.
         </p>
         <p>
-          Pour ça, on compare ses calculs avec la route de la lune. Elle est gravée sur une tablette dwemer que le groupe a trouvée à l’Airain creux, au scénario 6. Une copie de la tablette marche aussi. Si le groupe n’a ni la tablette ni une copie, ou si un coin de la tablette est cassé, c’est plus difficile et le DD monte à 16.
+          Pour ça, on compare ses calculs avec la route de la lune, gravée sur une tablette dwemer que le groupe a trouvée au scénario 6. Une copie marche aussi. Si le groupe n’a ni l’une ni l’autre, ou si un coin de la tablette est cassé, le DD monte à 16.
         </p>
         <p>
-          Si un personnage veut l’aider, lancez le dé à sa place et ne montrez pas le résultat. Sinon, le joueur saurait tout de suite s’il s’est trompé.
+          Lancez le dé à la place du joueur et ne montrez pas le résultat. Sinon, il saurait tout de suite s’il s’est trompé.
         </p>
         <Choix
           options={[
@@ -580,7 +572,7 @@ export default function Page() {
               quoi: 'Passer la nuit à vérifier avec lui',
               test: 'Savoir DD 14',
               suite: 'On sait exactement où se poser. Au scénario 12, le pilote aura +2 à son premier jet. Si le conseiller Daro est un allié du groupe, il a envoyé de vieilles cartes, et elles donnent +2 à ce jet de Savoir.',
-              rate: 'il reste une petite erreur, même si le jet est raté d’un seul point. Dites que tout a l’air juste et notez-le pour vous. Le navire se posera loin de la machine. Au scénario 13, où l’on compte l’air qui reste, le groupe commencera avec 5 d’air au lieu de 6.'
+              rate: 'même raté d’un seul point, il reste une petite erreur. Dites que tout a l’air juste et notez-le pour vous. Le navire se posera loin de la machine. Au scénario 13, où l’on compte l’air qui reste, le groupe commencera avec 5 d’air au lieu de 6.'
             },
             {
               quoi: 'Faire confiance à Irius',
@@ -595,15 +587,15 @@ export default function Page() {
           Le lendemain, en fin d’après-midi, tous les alliés du groupe se réunissent autour de la grande table de la salle commune. Il faut décider si on part pour la lune, et quand.
         </p>
         <p>
-          C’est la <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj> qui dirige la réunion. Elle commande la Légion dans la région, elle a l’habitude de donner des ordres, et personne ne lui a rien demandé. Si le groupe n’a pas d’accord avec elle, elle n’est pas venue. Son secrétaire Caeso lit une lettre d’elle et parle à sa place.
+          C’est la <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj> qui dirige la réunion. Elle commande la Légion dans la région, et personne ne lui a rien demandé. Si le groupe n’a pas d’accord avec elle, elle n’est pas venue. Son secrétaire Caeso lit une lettre d’elle et parle à sa place.
         </p>
         <p>
-          Le <Pnj slug="councilor-vicentius-daro">conseiller Daro</Pnj>, un homme puissant de la capitale, a seulement écrit. Il a peur des émeutes et il voudrait qu’on cache au peuple l’existence du géant. Quelqu’un pose une chope sur sa lettre et on passe à la suite.
+          Le <Pnj slug="councilor-vicentius-daro">conseiller Daro</Pnj>, un homme puissant de la capitale, a seulement écrit. Il a peur des émeutes et il voudrait qu’on cache l’existence du géant. Quelqu’un pose une chope sur sa lettre et on passe à la suite.
         </p>
 
         <BookHeading>Faut-il vraiment aller sur la lune</BookHeading>
         <p>
-          Serena est une militaire et elle cherche d’abord une solution militaire. Jouez cette discussion entre Irius et elle. Elle répond à toutes les questions que vos joueurs pourraient se poser.
+          Serena cherche d’abord une solution militaire. Jouez sa discussion avec Irius, elle répond aux questions que vos joueurs pourraient se poser.
         </p>
         <p>
           « Et si ma flotte rasait leur chantier d’Alinor ? » demande Serena.
@@ -618,13 +610,13 @@ export default function Page() {
           « Le jour d’Anvil, ils n’avaient pas fini de le monter. Cette fois, il marchera trois jours et trois nuits sans s’arrêter. » Irius se tourne vers les personnages. « À l’auberge, vous avez vécu deux nuits à la fois. Imaginez-en mille, pour tout le monde. Quand la lune reviendra, elle ne saura plus laquelle garder. »
         </p>
         <p>
-          Il faut donc partir avant la nouvelle lune. D’après un journal dwemer que le groupe a rapporté de l’Airain creux, la route de Masser s’ouvre un seul soir par mois, quand la petite lune passe devant la grande. Le prochain soir tombe dans un peu moins de trois semaines, deux jours avant la nouvelle lune. Le mois suivant, il n’y aura plus rien à sauver. La date du départ est donc fixée, et on ne peut pas la changer.
+          Il faut donc partir avant la nouvelle lune. D’après un journal dwemer rapporté de l’Airain creux, la route de Masser s’ouvre un seul soir par mois, quand la petite lune passe devant la grande. Le prochain soir tombe dans un peu moins de trois semaines, deux jours avant la nouvelle lune. Le mois suivant, il n’y aura plus rien à sauver. On ne peut donc pas changer la date du départ.
         </p>
         <p>
           Serena regarde les personnages, puis Irius. « D’accord. Et pourquoi eux ? »
         </p>
         <p>
-          Taisez-vous et regardez vos joueurs. Faites un tour de table et laissez chacun répondre pour son personnage. Vous savez tous qu’ils vont y aller, sinon la campagne s’arrête. Cette scène sert à entendre pourquoi.
+          Taisez-vous et regardez vos joueurs. Faites un tour de table et laissez chacun répondre pour son personnage. Vous savez tous qu’ils vont y aller. Cette scène sert à entendre pourquoi.
         </p>
         <Choix
           options={[
@@ -632,18 +624,18 @@ export default function Page() {
               quoi: 'Convaincre les alliés de les laisser partir',
               test: 'Discours DD 14',
               suite: 'Tous les alliés restent, et ils reconnaissent que le navire appartient aux personnages.',
-              rate: 'un allié menace de partir avec ses ouvriers. Il reste si le groupe lui promet de faire ce qu’il veut de la machine (voir « Ce que chaque allié veut faire de la machine », un peu plus bas). Si le groupe refuse, l’allié s’en va et vous cochez 1 case.'
+              rate: 'un allié menace de partir avec ses ouvriers. Il reste si le groupe lui promet de faire ce qu’il veut de la machine (la liste est un peu plus bas). Si le groupe refuse, l’allié s’en va et vous cochez 1 case.'
             },
             {
               quoi: 'Envoyer la flotte de Serena attaquer Alinor',
               prix: 'Des centaines de marins',
-              suite: 'Serena est d’accord, puisque l’idée vient d’elle. Si elle n’est pas là, Caeso lui envoie un cavalier. Avant que les joueurs décident, dites-leur que ces marins ne reviendront pas. En échange, l’armée ennemie rentrera défendre sa capitale, et personne ne tirera sur le navire au départ. Il faut du temps pour préparer la flotte, alors cochez des cases jusqu’à ce qu’il y en ait deux. S’il y en avait déjà deux, des artisans du bastion partent avec la flotte. Il manquera des bras, et le navire aura une avarie au scénario 11.'
+              suite: 'Avant que les joueurs décident, dites-leur que ces marins ne reviendront pas. En échange, l’armée ennemie rentrera défendre sa capitale, et personne ne tirera sur le navire au départ. Si Serena n’est pas là, Caeso lui envoie un cavalier. Préparer la flotte prend du temps, alors cochez des cases jusqu’à ce qu’il y en ait deux. S’il y en avait déjà deux, des artisans du bastion partent avec elle, et le navire aura une avarie au scénario 11.'
             }
           ]}
         />
         <Autrement titre="Si l’allié qui s’en va est celui qui prête le bastion">
           <p>
-            Il laisse les murs au groupe, mais ses ouvriers font leurs bagages. Ne cochez pas la case ce soir. Vous la cocherez au début du scénario 11.
+            Il laisse les murs au groupe, mais ses ouvriers font leurs bagages. Ne cochez cette case qu’au début du scénario 11.
           </p>
         </Autrement>
         <Autrement titre="Si les joueurs refusent d’aller sur la lune">
@@ -651,7 +643,7 @@ export default function Page() {
             Serena envoie ses troupes contre le géant. Deux jours plus tard, un cavalier vient raconter la bataille. Les soldats ont chargé dans la brume toute la matinée sans rien toucher. La moitié d’entre eux jurent qu’ils sont morts écrasés, et pourtant ils sont là pour le dire. Cochez une case et reprenez le conseil.
           </p>
           <p>
-            S’ils refusent encore, prévenez-les que la campagne va s’arrêter là, puis respectez leur choix. La nouvelle lune arrive et plus rien n’arrête le géant. Allez au scénario 15, à la fin qui s’appelle « L’aube sans réponse ».
+            S’ils refusent encore, prévenez-les que la campagne va s’arrêter là, puis respectez leur choix. Allez au scénario 15, à la fin qui s’appelle « L’aube sans réponse ».
           </p>
         </Autrement>
 
@@ -660,7 +652,7 @@ export default function Page() {
           Pendant que les autres parlent, Irius réfléchit tout haut. « À l’auberge, vous avez choisi laquelle des deux nuits resterait. Cette machine fait pareil, en plus grand. Alors, celui qui s’en sert pourrait choisir pour tout le monde. » Il lève la tête. Plus personne ne mange.
         </p>
         <p>
-          Avec cette machine, on pourrait changer l’histoire du monde. Chaque allié a tout de suite un avis sur ce qu’il faudra en faire une fois le géant arrêté. Faites parler ceux qui sont là. Les absents donneront leur avis plus tard.
+          Chaque allié a tout de suite un avis sur ce qu’il faudra faire de cette machine une fois le géant arrêté. Faites parler ceux qui sont là. Les absents donneront leur avis plus tard.
         </p>
         <RuleBox title="Ce que chaque allié veut faire de la machine" label="Pour le MJ">
           <p>
@@ -682,13 +674,13 @@ export default function Page() {
 
         <BookHeading>Calara propose une trêve à Silene</BookHeading>
         <p>
-          Ces deux femmes se détestent, parce que leurs deux assemblées de mages sont rivales. Au scénario 8, Calara menaçait même de partir si elle croisait un mage des Murmures. Mais elle vient d’apprendre ce que fait le géant, et elle est toute pâle.
+          Ces deux femmes se détestent, parce que leurs assemblées de mages sont rivales. Au scénario 8, Calara menaçait même de partir si elle croisait un mage des Murmures. Mais elle vient d’apprendre ce que fait le géant, et elle est toute pâle.
         </p>
         <p>
           « Je propose une trêve à Silene, le temps du voyage. Je ne lui demande pas de m’aimer. »
         </p>
         <p>
-          Silene accepte. Si Calara n’est pas là, elle a écrit la même chose et Caeso lit sa lettre. À partir du scénario 11, elles travailleront toutes les deux au bastion.
+          Silene accepte. Si Calara n’est pas là, Caeso lit la même chose dans une lettre d’elle. À partir du scénario 11, elles travailleront toutes les deux au bastion.
         </p>
 
         <BookHeading>Les alliés réclament ce qu’on leur a promis</BookHeading>
@@ -697,32 +689,32 @@ export default function Page() {
         </p>
         <Autrement titre="Si Serena attend un rapport par semaine">
           <p>
-            Caeso demande celui de cette semaine. Un joueur doit le dicter en trois phrases. S’il cache quelque chose à la légate, ou s’il refuse, notez-le. Elle s’en souviendra au scénario 15.
+            Caeso demande celui de cette semaine. Un joueur doit le dicter en trois phrases. S’il cache quelque chose à la légate, ou s’il refuse, notez-le pour le scénario 15.
           </p>
         </Autrement>
         <Autrement titre="Si Vedran a reçu un journal incomplet">
           <p>
-            Vedran voulait une copie du journal dwemer trouvé à l’Airain creux, et le groupe a retiré des pages avant de la lui donner. Il a compté, et il demande devant tout le monde où elles sont passées. Si le groupe les lui donne, on n’en parle plus. Sinon, il rompt l’accord et repart avec ses savants. Cochez une case.
+            Vedran voulait une copie du journal dwemer trouvé à l’Airain creux, et le groupe en a retiré des pages. Il a compté, et il demande devant tout le monde où elles sont passées. Si le groupe les lui donne, on n’en parle plus. Sinon, il rompt l’accord et repart avec ses savants. Cochez une case.
           </p>
         </Autrement>
         <Autrement titre="Si un allié a aidé le groupe contre un service">
           <p>
-            Il réclame ce service ce soir. Il a par exemple un neveu à faire embaucher, ou il veut voir le petit cristal. Si le groupe refuse, l’allié s’en va et vous cochez une case.
+            Il réclame ce service ce soir. Il a par exemple un neveu à faire embaucher, ou il veut voir le petit cristal. Si le groupe refuse, il s’en va et vous cochez une case.
           </p>
         </Autrement>
       </BookSection>
 
       <BookSection title="Une lettre de menace">
         <p>
-          Pendant qu’on range les bancs, Irius apporte une lettre qui vient d’être trouvée. Elle est signée Vaelor, l’espion du Thalmor qui suit le groupe depuis l’acte II. Il n’y a qu’une ligne : « Votre prochain voyage sera plus court que vous ne l’espérez. »
+          Pendant qu’on range les bancs, Irius apporte une lettre qui vient d’être trouvée. Elle est signée Vaelor, l’espion du Thalmor. Il n’y a qu’une ligne : « Votre prochain voyage sera plus court que vous ne l’espérez. »
         </p>
         <p>
-          Vaelor veut leur faire peur, parce que des gens qui ont peur travaillent mal. La façon dont la lettre est arrivée change selon ce qu’il sait. Regardez dans vos notes s’il a appris où est le bastion, et jouez la bonne version.
+          Vaelor veut leur faire peur, parce que des gens qui ont peur travaillent mal. Regardez dans vos notes s’il a appris où est le bastion, et jouez la bonne version.
         </p>
 
         <BookHeading>Si Vaelor sait où est le bastion</BookHeading>
         <p>
-          Irius a trouvé l’enveloppe dans son bureau, posée sur ses calculs. Il avait pourtant fermé la porte à clé, et la serrure n’est pas abîmée. Quelqu’un du bastion a donc un double de la clé.
+          Irius a trouvé l’enveloppe dans son bureau, posée sur ses calculs. Il avait pourtant fermé la porte à clé, et la serrure n’est pas abîmée. Quelqu’un au bastion a donc un double.
         </p>
         <p>
           Les joueurs vont vouloir chercher qui. Caeso gardait les doubles dans un tiroir, et une trentaine d’ouvriers sont arrivés cette semaine. Ce soir, on ne trouvera pas. L’enquête aura lieu au scénario 11.
@@ -736,39 +728,36 @@ export default function Page() {
             },
             {
               quoi: 'Ne rien changer',
-              suite: 'Les hommes de Vaelor restent dans les collines et notent chaque départ. Au scénario 11, le groupe devra aller au Marais noir, et deux soldats le suivront jusque là-bas.'
+              suite: 'Les hommes de Vaelor restent dans les collines et notent chaque départ. Au scénario 11, deux soldats suivront le groupe jusqu’au Marais noir.'
             }
           ]}
         />
 
         <BookHeading>Si Vaelor cherche encore le bastion</BookHeading>
         <p>
-          La lettre est arrivée à la capitale, et le courrier de Caeso l’a apportée avec le reste. Elle est adressée au faux nom que le groupe utilise en voyage. Les personnages croyaient que personne ne le connaissait. Vaelor sait donc comment leur écrire, mais il ne sait pas où ils dorment. Il n’y a rien à décider, c’est juste inquiétant.
+          La lettre est arrivée à la capitale, et le courrier de Caeso l’a apportée avec le reste. Elle est adressée au faux nom que le groupe utilise en voyage, et que personne n’était censé connaître. Vaelor sait donc comment leur écrire, mais il ne sait pas où ils dorment. Il n’y a rien à décider, c’est juste inquiétant.
         </p>
 
         <BookHeading>Un nouveau venu trop serviable</BookHeading>
         <p>
-          Montrez encore quelqu’un, dans les deux cas. Quand le groupe traverse la cour, un homme bien coiffé s’arrête devant une caisse. Il sort sa plume, corrige une faute sur l’étiquette, puis il tient la porte aux personnages avec un sourire. N’en dites pas plus. Si on vous demande qui c’est, répondez que c’est un nouveau.
+          Montrez encore quelqu’un, dans les deux cas. Quand le groupe traverse la cour, un homme bien coiffé s’arrête devant une caisse. Il sort sa plume, corrige une faute sur l’étiquette, puis il tient la porte aux personnages avec un sourire. Si on vous demande qui c’est, répondez que c’est un nouveau.
         </p>
         <RuleBox title="Qui est cet homme" label="Pour vous seul">
           <p>
-            Il s’appelle Lucan Meroval et il travaille pour Vaelor. C’est le traître du chantier, et les joueurs devront le démasquer au scénario 11. Caeso l’a engagé à la capitale, avant de partir pour Anvil, pour contrôler les pièces du navire. Il est arrivé cette semaine dans un chariot bâché, sans voir la route. C’est pour ça qu’il n’a pas pu dire à Vaelor où est le bastion.
+            Il s’appelle Lucan Meroval et il travaille pour Vaelor. C’est le traître du chantier, et les joueurs devront le démasquer au scénario 11. Caeso l’a engagé à la capitale pour contrôler les pièces du navire. Il est arrivé cette semaine dans un chariot bâché, sans voir la route, donc il n’a pas pu dire à Vaelor où est le bastion. Si la lettre était dans le bureau d’Irius, c’est lui qui l’a posée.
           </p>
           <p>
-            Certains joueurs vont peut-être sursauter. Au scénario 8, ils ont pu interroger Tullus, un greffier du palais qui vendait des noms à un inconnu. Tullus racontait que cet inconnu lui rendait ses feuilles avec les fautes corrigées. L’inconnu, c’était Lucan. Si un joueur fait le lien, laissez-le se méfier.
+            Certains joueurs vont peut-être sursauter. Au scénario 8, Tullus, un greffier du palais, vendait des noms à un inconnu qui lui rendait ses feuilles avec les fautes corrigées. L’inconnu, c’était Lucan. Si un joueur fait le lien, laissez-le se méfier.
           </p>
           <p>
-            Ils voudront peut-être l’accuser dès ce soir. Ses papiers sont en règle, et il écrit devant eux d’une belle écriture droite. Caeso a besoin de lui et refuse de l’enfermer sans preuve. Ils le surveilleront au scénario 11.
-          </p>
-          <p>
-            Si la lettre était dans le bureau d’Irius, c’est Lucan qui l’a posée. Il lit aussi le courrier de Caeso. Il ne sait pas, en revanche, ce qu’Irius raconte aux personnages de vive voix. Ça comptera au scénario 11, quand Irius leur parlera du Marais noir.
+            S’ils veulent l’accuser dès ce soir, ses papiers sont en règle, et il écrit devant eux d’une belle écriture droite. Caeso a besoin de lui et refuse de l’enfermer sans preuve.
           </p>
         </RuleBox>
       </BookSection>
 
       <BookSection title="La veillée dans la cale">
         <p>
-          Gardez vingt minutes pour cette dernière scène. Les joueurs ont appris beaucoup de choses ce soir, et elle sert à tout remettre en ordre. Irius n’arrive pas à dormir. Il demande aux personnages de descendre avec lui voir le navire.
+          Gardez vingt minutes pour cette dernière scène, qui sert à tout remettre en ordre. Irius n’arrive pas à dormir. Il demande aux personnages de descendre avec lui voir le navire.
         </p>
         <ALire>
           <p>
@@ -783,11 +772,11 @@ export default function Page() {
           « Racontez-moi tout, dans l’ordre, demande Irius. J’ai besoin de l’entendre de quelqu’un d’autre. »
         </p>
         <p>
-          Laissez un joueur résumer l’histoire avec ses mots, et les autres compléter. Irius n’intervient que s’ils oublient quelque chose. Voici ce qu’il faut que tout le monde ait compris en partant.
+          Laissez un joueur résumer l’histoire avec ses mots, et les autres compléter. Irius n’intervient que s’ils oublient quelque chose. Voici ce que tout le monde doit avoir compris en partant.
         </p>
         <RuleBox title="Les questions que vos joueurs vont poser" label="Conseil">
           <p>
-            <strong>C’est quoi, ce géant ?</strong> Une vieille machine de guerre dwemer. Le Thalmor l’a remontée et l’envoie écraser la capitale de l’Empire.
+            <strong>C’est quoi, ce géant ?</strong> Une vieille machine de guerre dwemer que le Thalmor envoie écraser la capitale de l’Empire.
           </p>
           <p>
             <strong>Pourquoi on a vécu deux nuits ?</strong> Le géant est fait de morceaux de plusieurs histoires. Près de lui, on peut en vivre deux à la fois.
@@ -796,10 +785,10 @@ export default function Page() {
             <strong>Qu’est-ce qui l’arrête ?</strong> Il ne peut plus bouger quand on voit Masser, la grande lune rouge.
           </p>
           <p>
-            <strong>Pourquoi aller là-haut ?</strong> Il y a une machine qui dort sur Masser. Si on la réveille, elle arrêtera le géant même quand on ne voit plus la lune.
+            <strong>Pourquoi aller là-haut ?</strong> Une machine dort sur Masser. Si on la réveille, elle arrêtera le géant même quand on ne voit plus la lune.
           </p>
           <p>
-            <strong>Pourquoi maintenant ?</strong> Dans trois semaines, on ne verra plus Masser pendant trois jours. Le géant marchera sans s’arrêter et le monde ne s’en remettra pas. La route de la lune s’ouvre un seul soir, deux jours avant.
+            <strong>Pourquoi maintenant ?</strong> Dans trois semaines, on ne verra plus Masser pendant trois jours, et le monde ne s’en remettra pas. La route de la lune s’ouvre un seul soir, deux jours avant.
           </p>
           <p>
             <strong>Pourquoi nous ?</strong> Le groupe a la clé de la machine, c’est le petit cristal. Et il a déjà réussi à choisir entre deux nuits.
@@ -810,14 +799,14 @@ export default function Page() {
         </p>
         <Autrement titre="Si le monde a choisi tout seul à l’auberge">
           <p>
-            Les personnages ne se sont pas mis d’accord ce matin-là. Irius dit plutôt : « Vous avez essayé une fois, au petit déjeuner. Il faudra y arriver, là-haut. »
+            Irius dit plutôt : « Vous avez essayé une fois, au petit déjeuner. Il faudra y arriver, là-haut. »
           </p>
         </Autrement>
         <p>
-          Puis il sort une liste. Il manque trois pièces pour que le navire vole et garde son air, et elles se trouvent dans trois endroits dangereux. Le premier est un dépôt de l’Empire, et Caeso écrit ce soir au gardien. Irius ne veut pas parler des deux autres ici, n’importe qui pourrait entendre. Il le fera au scénario 11.
+          Puis il sort une liste. Il manque trois pièces au navire, et elles se trouvent dans trois endroits dangereux. Le premier est un dépôt de l’Empire, et Caeso écrit ce soir au gardien. Irius ne veut pas parler des deux autres ici, n’importe qui pourrait entendre. Il le fera au scénario 11.
         </p>
         <p>
-          Terminez avec la lune. Pendant qu’on discute, elle descend derrière le mur de la cour. Sa lumière rouge remonte lentement le long de la coque, touche les chaînes et disparaît. Il ne reste que la lampe.
+          Terminez avec la lune. Pendant qu’on discute, elle descend derrière le mur de la cour. Sa lumière rouge remonte le long de la coque, touche les chaînes et disparaît. Il ne reste que la lampe.
         </p>
         <p>
           Laissez un silence. Quelqu’un à la table va comprendre que la lune vient de se coucher, et que le géant, quelque part dans l’ouest, s’est remis à marcher. Arrêtez la partie ici. Le scénario 11 reprend quatre jours plus tard.
@@ -829,7 +818,7 @@ export default function Page() {
           D’abord, la récompense : chaque personnage gagne +1 dans une compétence dont il s’est servi ce soir.
         </p>
         <p>
-          Notez ensuite combien de cases sont cochées sur l’horloge. Il y en a deux au maximum. Puis cochez ce qui s’est passé à votre table.
+          Notez ensuite combien de cases sont cochées sur l’horloge, puis cochez ce qui s’est passé à votre table.
         </p>
         <Bilan
           lignes={[

@@ -125,7 +125,7 @@ export default function Page() {
           Si Larethil l’a emmené, S’rifa ou Riven Sloane peuvent donner les mêmes explications, et l’histoire avance quand même.
         </p>
         <p>
-          Dans les deux cas, Ammar laisse au groupe la moitié d’un petit bâton en os. Dites aux joueurs de la garder. En ville, Celinne ou Salim a l’autre moitié. En voyant que les deux morceaux s’emboîtent, ils sauront que le groupe vient de la part d’Ammar.
+          Dans tous les cas, Ammar laisse au groupe la moitié d’un petit bâton en os. Dites aux joueurs de la garder. En ville, Celinne ou Salim a l’autre moitié. Si les deux morceaux s’emboîtent, c’est que le groupe vient de la part d’Ammar.
         </p>
         <BookHeading>Est-ce que l’ennemi connaît leurs visages ?</BookHeading>
         <p>
@@ -137,14 +137,14 @@ export default function Page() {
           <li><Pnj slug="operative-elyndor">Elyndor</Pnj>, un espion haut-elfe qui fouillait le fort, s’il a eu le temps de bien les regarder.</li>
         </ul>
         <p>
-          Si l’un des trois a parlé, ou si le groupe s’est fait capturer pendant la nuit, il commencera l’acte II avec 1 point d’Attention. L’Attention est un compteur qui montre à quel point les Hauts-Elfes sont sur leurs traces.
+          Les portraits seront bons aussi si le groupe s’est fait capturer pendant la nuit. Et au village, un des faux marchands peut le voir et s’échapper. Dans tous ces cas, le groupe commencera l’acte II avec 1 point d’Attention. L’Attention est un compteur qui montre à quel point les Hauts-Elfes sont sur leurs traces.
         </p>
         <BookHeading>À qui doivent-ils un service ?</BookHeading>
         <p>
-          Riven Sloane et S’rifa n’aident pas toujours gratuitement. S’ils ont rendu un service au groupe, ils viendront un jour demander quelque chose en échange. Riven le fera à la fin du scénario 5, et S’rifa au scénario 8.
+          Riven Sloane et S’rifa n’aident pas toujours gratuitement. S’ils ont aidé le groupe en échange d’une promesse, ils viendront un jour la lui rappeler. Riven le fera à la fin du scénario 5, et S’rifa au scénario 8.
         </p>
         <p>
-          Notez aussi si le groupe a pris une lettre dans le bureau du capitaine Varo. Un homme important de la capitale, le conseiller Daro, y donne l’ordre de cacher Ammar et de se taire. Les personnages rencontreront Daro au scénario 8. Avec cette lettre, il aura du mal à leur refuser son aide.
+          Notez aussi si le groupe a pris une lettre dans le bureau du capitaine Varo. Un homme important de la capitale, le conseiller Daro, y donne l’ordre de cacher Ammar et de se taire. Les personnages rencontreront Daro au scénario 8. S’ils lui rendent cette lettre, il aura du mal à leur refuser son aide.
         </p>
       </BookSection>
 
