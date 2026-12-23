@@ -34,76 +34,65 @@ export default function Page() {
           gardien y pense. Votre voisin de cellule tousse. Vous ne lui avez jamais demandé son nom.
         </p>
         <p>
-          Il pleut depuis ce soir et l’eau coule dans les murs. Vous n’arrivez pas à dormir. Au-dessus de vous, des gens
-          marchent. À force, vous connaissez le pas de tous les gardes, et ce ne sont pas eux. Vous vous redressez dans
-          le noir. Votre voisin ne tousse plus. Il écoute, lui aussi.
+          Cette nuit, il pleut et vous n’arrivez pas à dormir. Des gens marchent au-dessus de vous. Depuis le temps, vous
+          reconnaissez le pas de chaque garde, et ce n’est aucun d’eux. Vous vous redressez dans le noir. Votre voisin ne tousse plus. Il écoute, lui aussi.
         </p>
       </ALire>
 
-      <BookSection title="L’essentiel">
+      <BookSection title="De quoi ça parle">
         <p>
-          « Au-delà de Nirn » est une campagne de jeu de rôle dans le monde des jeux vidéo The Elder Scrolls, celui de
-          Skyrim. Elle se joue à plusieurs, sur une quinzaine de soirées. Pas besoin de connaître les jeux.
+          « Au-delà de Nirn » est un jeu de rôle qui se passe dans le monde des jeux vidéo The Elder Scrolls, celui de Skyrim. On y joue à plusieurs autour d’une table, avec des dés et des feuilles de personnage. Vous n’avez pas besoin de connaître les jeux vidéo.
         </p>
         <p>
-          Vos personnages s’évadent de prison la nuit où leur fort est attaqué, et ils voient des choses qu’ils
-          n’auraient pas dû voir. Leur fuite les mènera dans des villages perdus, des ruines pleines de machines, un
-          palais, une guerre, et pour finir sur la lune.
-        </p>
-      </BookSection>
-
-      <BookSection title="Où en est Tamriel">
-        <p>
-          Tamriel est le continent où vous êtes né. Deux grandes puissances s’y détestent. L’Empire des humains gouverne
-          depuis Cyrodiil, la province du centre. Le Domaine aldmeri, le royaume des Hauts-Elfes, règne depuis ses îles
-          du sud-ouest. Un parti y commande, le Thalmor, et il est persuadé que les elfes doivent diriger le monde.
+          Au début de l’histoire, vos personnages sont en prison. Une nuit, le fort est attaqué et ils en profitent pour s’évader. En s’enfuyant, ils découvrent un secret que des gens très puissants voulaient cacher. À partir de là, on les cherche partout.
         </p>
         <p>
-          Du temps de vos grands-parents, ils se sont fait la guerre. L’Empire a tenu bon, mais il n’en pouvait plus et
-          il a signé une paix honteuse. Il a cédé des terres et interdit à son peuple de prier Talos, son dieu préféré.
-          Dans les villages, des gens le prient encore, volets fermés.
-        </p>
-        <p>
-          Cette paix dure toujours. Le soir, à l’auberge, on raconte quand même de drôles de choses. Un pêcheur a vu
-          passer des navires sans pavillon. Un savant est parti en voyage au printemps et sa femme attend toujours une
-          lettre. Tout le monde a sa petite idée, et personne ne sait rien.
+          Pour s’en sortir, ils devront traverser des villages perdus, explorer des ruines pleines de vieilles machines et se retrouver au milieu d’une guerre. Et à la fin, ils iront sur la lune. Pour de vrai.
         </p>
       </BookSection>
 
-      <BookSection title="Ceux qui sont déjà partis">
+      <BookSection title="Le monde où vous allez jouer">
         <p>
-          Dans cet univers, on peut quitter le monde. Le vôtre s’appelle Nirn, et tout autour s’étend le Vide, un grand
-          espace noir. Très loin derrière brille Aetherius, le pays de lumière d’où vient la magie. Des gens ont déjà
-          tenté le voyage.
+          L’histoire se passe sur un continent qui s’appelle Tamriel. On y trouve des humains, des elfes, des hommes-chats, des hommes-lézards, de la magie et des épées.
         </p>
         <p>
-          Les ancêtres des elfes sont partis les premiers, à bord de vaisseaux magiques, les Oiseaux du soleil. Bien
-          plus tard, l’Empire a envoyé ses propres explorateurs, les Mananautes. Chaque départ engloutissait des
-          montagnes de magie, et un jour on a arrêté.
+          Deux grandes puissances s’y détestent. D’un côté, il y a l’Empire, dirigé par des humains depuis le centre du continent. De l’autre, il y a le royaume des Hauts-Elfes, sur des îles au sud-ouest. Le parti qui gouverne les Hauts-Elfes s’appelle le Thalmor. Il pense que les elfes valent mieux que tout le monde et qu’ils devraient commander partout.
         </p>
         <p>
-          De ces voyages, il reste des carnets que presque plus personne ne sait lire, et des machines dont on a oublié
-          l’usage. Un aubergiste d’Anvil en a une chez lui. Il y accroche les manteaux.
+          Du temps de vos grands-parents, l’Empire et les Hauts-Elfes se sont fait la guerre. L’Empire a failli perdre. Pour que ça s’arrête, il a donné des terres aux Hauts-Elfes, et il a même accepté d’interdire à son peuple de prier Talos, un dieu que les gens aimaient beaucoup. Dans les villages, certains le prient encore en cachette.
+        </p>
+        <p>
+          Depuis, c’est la paix, mais personne n’y croit vraiment. Le soir, à l’auberge, on raconte de drôles de choses. Un pêcheur dit qu’il a vu passer des navires sans drapeau. Un savant est parti en voyage au printemps et sa femme n’a jamais reçu de lettre.
         </p>
       </BookSection>
 
-      <BookSection title="Pour jouer">
+      <BookSection title="Pourquoi la lune">
         <p>
-          Réunissez de deux à cinq joueurs, avec un personnage chacun. Il faut une personne de plus pour raconter
-          l’histoire et jouer tous les autres rôles. On l’appelle le maître du jeu, ou MJ.
+          Dans l’univers des Elder Scrolls, voyager dans le ciel n’a rien d’absurde. Le monde où vivent les personnages s’appelle Nirn, et c’est de là que vient le titre. Il y a deux lunes dans son ciel. Tout autour, il y a un grand espace noir qu’on appelle le Vide.
         </p>
         <p>
-          Prévoyez aussi des dés à quatre, six, huit, dix et vingt faces. On les appelle d4, d6, d8, d10 et d20.
-          L’essentiel des règles tient sur une page et un personnage se crée en un quart d’heure, même la première fois.
+          Des gens y sont déjà allés. Il y a très longtemps, des elfes ont construit des vaisseaux magiques, les Oiseaux du soleil. Bien plus tard, l’Empire a envoyé ses propres explorateurs. Mais chaque voyage demandait une quantité folle de magie, et on a fini par abandonner.
         </p>
         <p>
-          La campagne compte quinze scénarios. Un scénario se joue en trois à cinq heures, une bonne soirée.
+          Aujourd’hui, presque tout le monde a oublié. Il reste des carnets que plus personne ne sait lire et de vieilles machines dont on ne connaît plus l’usage. Un aubergiste en a une chez lui. Il y accroche les manteaux.
+        </p>
+      </BookSection>
+
+      <BookSection title="Ce qu’il faut pour jouer">
+        <p>
+          Il faut entre trois et six personnes. L’une d’elles raconte l’histoire et joue tous les gens que les autres rencontrent. On l’appelle le maître du jeu, ou MJ. Les autres sont les joueurs, et chacun crée un personnage.
         </p>
         <p>
-          Vous êtes joueur ? Lisez les <Link href="/regles">règles</Link>, faites un tour dans{' '}
-          <Link href="/univers">l’univers</Link>, puis passez à la{' '}
-          <Link href="/creation-kit">création de personnage</Link>. N’ouvrez pas la partie « Maître du jeu » du menu. Elle
-          raconte toute l’histoire, et vous vous gâcheriez la surprise.
+          Il faut aussi un jeu de dés de jeu de rôle, avec des dés à 4, 6, 8, 10 et 20 faces. Dans les règles, on les appelle d4, d6, d8, d10 et d20.
+        </p>
+        <p>
+          La campagne complète compte quinze scénarios. Chacun se joue en trois à cinq heures, donc comptez une bonne soirée à chaque fois.
+        </p>
+        <p>
+          Si vous êtes joueur, commencez par les <Link href="/regles">règles</Link>, puis allez <Link href="/creation-kit">créer votre personnage</Link>. Ça prend un quart d’heure. Si vous voulez en savoir plus sur le monde, il y a une partie sur <Link href="/univers">l’univers</Link>.
+        </p>
+        <p>
+          Par contre, n’ouvrez pas la partie « Maître du jeu » dans le menu. Elle raconte toute l’histoire et vous n’auriez plus de surprise.
         </p>
       </BookSection>
     </BookPage>

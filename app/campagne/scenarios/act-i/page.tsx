@@ -109,13 +109,13 @@ export default function Page() {
         </p>
         <BookHeading>Est-ce qu’ils ont les feuilles d’Ammar ?</BookHeading>
         <p>
-          Les trois feuilles sont rangées dans un étui en cuir, qu’on appelle « le dossier » dans toute la campagne. La première est la liste des machines achetées par les Hauts-Elfes. La deuxième est la carte de l’Airain creux. La troisième est un ordre signé par Vaelion Sul, un très puissant mage haut-elfe. C’est lui, le grand méchant de la campagne, et c’est la première fois que les joueurs voient son nom.
+          Les trois feuilles sont rangées dans un étui en cuir, qu’on appelle « le dossier » dans toute la campagne. On y trouve la liste des machines achetées par les Hauts-Elfes, la carte de l’Airain creux, et un ordre signé par un certain Vaelion Sul. Les joueurs ne le connaissent pas encore, mais ce mage haut-elfe est le grand méchant de la campagne.
         </p>
         <p>
-          Si les personnages n’ont pas réussi à prendre le dossier, ou si on le leur a repris, l’aventure continue quand même, car il existe une copie de la carte. Elle a été faite par <Pnj slug="srifa">S’rifa</Pnj>, une femme-chat enfermée dans la cellule en face de la leur. Trois semaines avant l’attaque, elle est tombée sur le dossier en se faufilant dans le fort. Elle a cru que c’était une carte au trésor et elle l’a recopiée.
+          Si les joueurs ont perdu le dossier, pas de panique, <Pnj slug="srifa">S’rifa</Pnj> a une copie de la carte. S’rifa, c’est la femme-chat de la cellule d’en face. Trois semaines avant l’attaque, elle se promenait la nuit dans le fort, là où elle n’avait rien à faire, et elle est tombée sur les papiers d’Ammar. Elle a vu une carte, elle a pensé à un trésor, et elle l’a recopiée en vitesse.
         </p>
         <p>
-          Si S’rifa aime bien le groupe, elle finira par en parler et elle leur donnera sa copie. S’ils l’ont laissée tomber pendant l’évasion, elle sera fâchée et elle l’aura vendue à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire de Puits-Maigre. C’est alors lui qui la donnera aux personnages quand ils arriveront au village.
+          Si les personnages l’ont aidée à s’évader, elle finira par leur montrer sa copie. S’ils l’ont laissée dans sa cellule, elle s’en sortira toute seule et elle ira vendre la carte à <Pnj slug="riven-sloane">Riven Sloane</Pnj>, un faussaire de Puits-Maigre. Ils pourront la récupérer chez lui.
         </p>
         <BookHeading>Est-ce qu’Ammar est libre ?</BookHeading>
         <p>
