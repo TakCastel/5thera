@@ -99,7 +99,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Vous voyez la tour depuis hier. Elle est blanche, et si haute que les nuages cachent son sommet. Vous traversez le pont, coincés entre une charrette de choux et une famille qui se dispute.
+            Vous voyez la tour depuis hier. Elle est blanche, et si haute que les nuages en font le tour. Des elfes l’ont bâtie avant l’arrivée des hommes, et plus personne ne sait comment. Les gens d’ici disent que tant qu’elle est debout, le ciel ne tombera pas. Vous traversez le pont, coincés entre une charrette de choux et une famille qui se dispute.
           </p>
           <p>
             À la porte, un garde sort une feuille de sa manche. Il vous regarde l’un après l’autre, puis il vous fait signe d’entrer. Il n’a pas demandé vos noms.

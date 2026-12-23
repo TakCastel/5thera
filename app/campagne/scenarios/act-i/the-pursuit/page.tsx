@@ -119,7 +119,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Vous dévalez la pente dans la boue et vous vous arrêtez quand vos côtes n’en peuvent plus. La pluie a cessé. Là-haut, le fort brûle encore et le bas des nuages est orange. Une longue ligne de torches descend vers vous.
+            Vous dévalez la pente dans la boue et vous vous arrêtez quand vos côtes n’en peuvent plus. La pluie a cessé. Là-haut, le fort brûle encore, et le bas des nuages est orange, comme si le soleil s’était trompé d’heure. Une longue ligne de torches descend vers vous.
           </p>
           <p>
             En bas, il fait presque noir. Sur la gauche, vous devinez une crête de pierre. Juste en dessous, au milieu, il y a une ravine pleine de ronces. À droite, une bande de sable clair part dans la nuit. C’est sans doute une rivière à sec.
@@ -228,10 +228,10 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Les sifflets se sont tus. Vous mettez un moment à vous en rendre compte. Puis vous voyez des torches à gauche, au bout de l’herbe, et d’autres torches à droite.
+            Les sifflets se sont tus. Les grillons aussi. Vous mettez un moment à vous en rendre compte. Puis vous voyez des torches à gauche, au bout de l’herbe, et d’autres torches à droite.
           </p>
           <p>
-            Elles viennent lentement vers vous. De temps en temps, l’une d’elles se baisse, éclaire un buisson et se relève. Vous n’avez plus le temps de courir. Il ne vous reste que l’herbe. Elle est haute et elle est trempée.
+            Elles viennent lentement vers vous, comme deux mains qui se referment. De temps en temps, l’une d’elles se baisse, éclaire un buisson et se relève. Vous n’avez plus le temps de courir. Il ne vous reste que l’herbe. Elle est haute et elle est trempée.
           </p>
         </ALire>
         <Plan id="act-i/the-pursuit" cle="herbes" />
@@ -496,10 +496,10 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Vous entendez un coup de sifflet, très loin derrière les falaises. Un autre lui répond, plus loin encore. Vous attendez le suivant. Il ne vient pas.
+            Vous entendez un coup de sifflet, très loin derrière les falaises. Un autre lui répond, plus loin encore. Vous attendez le suivant. Il ne vient pas. À la place, un oiseau se met à chanter.
           </p>
           <p>
-            Le ciel devient gris, puis rose. De la fumée monte encore à l’endroit du fort. Vous êtes assis par terre, dans un creux à l’abri du vent. Vous vous êtes tirés par le bras toute la nuit, et vous voyez enfin la tête des autres.
+            Le ciel devient gris, puis rose. Les deux lunes sont encore là, la grande rouge et la petite blanche, si pâles qu’on les dirait tracées à la craie. Vous êtes assis par terre, dans un creux à l’abri du vent. Vous vous êtes tirés par le bras toute la nuit, et vous voyez enfin la tête des autres.
           </p>
         </ALire>
         <p>
@@ -545,6 +545,14 @@ export default function Page() {
             Ce n’est pas grave. Le groupe pourra encore trouver cette copie à l’auberge du village, au scénario 3.
           </p>
         </Autrement>
+        <RuleBox title="S’rifa parle des lunes" label="Une légende à raconter">
+          <p>
+            Si S’rifa est là, elle regarde les deux lunes s’effacer dans le ciel du matin et elle baisse la voix. Sinon, gardez cette histoire pour un autre soir.
+          </p>
+          <p>
+            « La grande s’appelle Jode, la petite s’appelle Jone. Le soir où un petit Khajiit naît, elles le regardent, et ce sont elles qui décident. Selon la nuit, il sera grand comme un tigre, ou petit comme un chat de cuisine. S’rifa avait une sœur, née trois nuits après elle. Elle dormait dans la botte de leur père. »
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Repartir vers le village">
@@ -553,7 +561,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Le soleil passe par-dessus les falaises et vous chauffe le dos. Devant vous, un sentier descend entre des collines jaunes et tourne derrière une bosse. Une petite fumée monte de l’autre côté. Quelqu’un vient d’allumer son feu.
+            Le soleil passe par-dessus les falaises et vous chauffe le dos. Devant vous, un sentier descend entre des collines jaunes et tourne derrière une bosse. Une petite fumée monte de l’autre côté. Quelqu’un vient d’allumer son feu, comme tous les matins, sans savoir que vous arrivez.
           </p>
           <p>
             Vous vous levez en grimaçant. Vos vêtements ont séché sur vous et la boue craque aux genoux. Vous avez faim, et vous vous rendez compte que vous ne chuchotez plus.
@@ -576,6 +584,14 @@ export default function Page() {
             Fenn ou Ammar peut leur dire la même chose. Si le groupe est tout seul, résumez vous-même la situation aux joueurs : les portraits, les faux marchands, et les deux ou trois heures qu’il leur reste. Demandez-leur aussi de choisir un faux nom.
           </p>
         </Autrement>
+        <RuleBox title="Une trace de botte" label="Quelque chose cloche">
+          <p>
+            Sur le sentier, un personnage pose le pied à côté d’une vieille empreinte, dure comme de la brique. C’est la sienne. Le même clou manque au même endroit du talon. Il n’est pourtant jamais passé par ici.
+          </p>
+          <p>
+            Laissez-le comparer aussi longtemps qu’il veut, puis reprenez la route.
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Ce qu’il faut noter pour la suite">

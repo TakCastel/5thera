@@ -449,6 +449,14 @@ export default function Page() {
             Dans les jeux, le Numidium est détruit il y a plus de deux cents ans, pendant un événement qu’on appelle la Distorsion de l’Ouest. Son retour, le chantier d’Alinor, le Pylône et l’Espoir de Cyrodiil ont été inventés pour cette campagne. L’idée d’aller vivre sur Masser vient de textes écrits à côté des jeux.
           </p>
         </RuleBox>
+        <RuleBox title="Les légendes et les choses qui clochent" label="Conseil">
+          <p>
+            Dans plusieurs scénarios, vous trouverez deux sortes de petits encadrés. Les légendes sont des histoires qu’un personnage raconte au coin du feu : d’où viennent les étoiles, pourquoi il y a deux lunes. Racontez-les avec vos mots, sans vous presser.
+          </p>
+          <p>
+            Les autres s’appellent « Quelque chose cloche ». Le géant du Thalmor mélange les histoires du monde, et de temps en temps, une autre histoire passe à travers la nôtre. Glissez ces détails l’air de rien et n’expliquez jamais. Au scénario 10, les joueurs comprendront ce qu’ils voyaient depuis le début.
+          </p>
+        </RuleBox>
       </BookSection>
     </BookPage>
   )

@@ -107,7 +107,7 @@ export default function Page() {
             En quatre jours, la cale a changé. Le navire est toujours suspendu à ses chaînes, avec sa vieille coque couleur de miel et des plaques neuves là où il y avait des trous. On cogne, on s’engueule en trois langues, et ça sent l’huile chaude jusque dans l’escalier.
           </p>
           <p>
-            Une lumière bleue sort par une écoutille ouverte, sur le pont du navire. Les ouvriers font un détour pour l’éviter. Sur le mur du fond, quelqu’un a peint deux lunes et tracé à la craie un trait pour chaque jour qui reste. Il en a déjà effacé quatre.
+            Une lumière bleue sort par une écoutille ouverte, sur le pont du navire. Les ouvriers font un détour pour l’éviter. Ceux qui sont passés dedans disent qu’ils ont senti une odeur de neige. Sur le mur du fond, quelqu’un a peint deux lunes et tracé à la craie un trait pour chaque jour qui reste. Il en a déjà effacé quatre.
           </p>
         </ALire>
         <Plan id="act-iii/dawn-of-cyrodiil" cle="cale" />
@@ -442,7 +442,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Depuis hier, vous marchez dans l’eau. Il fait lourd, et des insectes gros comme le pouce se posent sur vous dès que vous vous arrêtez. Votre guide vous fait signe de vous baisser. Derrière les roseaux, vous voyez son village sur pilotis. C’est l’heure du repas et aucun toit ne fume.
+            Depuis hier, vous marchez dans l’eau. Cette nuit, des lumières vertes se sont promenées entre les arbres, et personne ne les portait. Votre guide leur a dit bonsoir. Maintenant il vous fait signe de vous baisser. Derrière les roseaux, vous voyez son village sur pilotis. C’est l’heure du repas et aucun toit ne fume.
           </p>
           <p>
             Les habitants sont plus loin, dans la tourbe jusqu’à la taille. Ils se passent des paniers de boue qui sortent d’une porte de pierre. Des soldats en armure dorée les regardent depuis une passerelle. L’un d’eux s’ennuie et jette des cailloux dans l’eau.
@@ -545,6 +545,14 @@ export default function Page() {
           </p>
           <p>
             <strong>Le groupe n’en rapporte aucune.</strong> Calara fait fondre les vitres de sa serre pour les remplacer. Le navire a une seule avarie, mais au scénario 13, la lanterne qui sert à respirer sur la lune aura un cran de moins.
+          </p>
+        </RuleBox>
+        <RuleBox title="L’arbre qui connaît les noms" label="Une légende à raconter">
+          <p>
+            Une fois le village libre, les pêcheurs emmènent les personnages voir leur arbre. Il est plus vieux que les maisons, et on l’appelle le Hist. Les Argoniens lui parlent, et ils disent qu’il répond.
+          </p>
+          <p>
+            Le guide pose la main sur l’écorce et ferme les yeux. Il répète les noms des personnages, l’un après l’autre, les vrais. Aucun d’eux ne les lui avait dits. « Il vous attendait, explique-t-il. Il dit que là où vous allez, il n’y a pas d’arbres, et que c’est triste. »
           </p>
         </RuleBox>
       </BookSection>

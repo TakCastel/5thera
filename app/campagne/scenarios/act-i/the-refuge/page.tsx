@@ -82,7 +82,7 @@ export default function Page() {
       <BookSection title="Keld garde l’entrée du village">
         <ALire>
           <p>
-            Ça sent le pain chaud. Vous n’avez rien mangé depuis hier. Le chemin contourne un gros rocher, et derrière vous découvrez une rue de terre qui descend entre des maisons basses aux murs jaunes. Tout en bas, des femmes bavardent autour d’un puits.
+            Ça sent le pain chaud. Vous n’avez rien mangé depuis hier. Le chemin contourne un gros rocher, et derrière vous découvrez une rue de terre qui descend entre des maisons basses aux murs jaunes. Au-dessus de chaque porte, quelqu’un a peint un œil bleu. C’est pour que le désert n’ose pas regarder à l’intérieur.
           </p>
           <p>
             Une petite fille vous fait bonjour de la main. Sa mère la rattrape par le col et la fait rentrer. Un homme se lève de son banc, prend sa lance et vient se mettre au milieu de la rue. Il regarde vos poignets, puis la route derrière vous.
@@ -284,6 +284,20 @@ export default function Page() {
         <p>
           Si les joueurs le menacent, il promet tout ce qu’ils veulent, mais il parle dès que les faux marchands sont là. S’ils l’enferment, quelqu’un finit par l’entendre taper et Keld surveille le groupe.
         </p>
+        <RuleBox title="Joss attend son histoire" label="Quelque chose cloche">
+          <p>
+            Joss, le fils de l’aubergiste, tire un personnage par la manche. « Tu m’avais promis une histoire. »
+          </p>
+          <p>
+            « Quand ça ? »
+          </p>
+          <p>
+            « Ben, hier. Tu étais assis là. » Il montre un tabouret. Hier, ce personnage était en prison.
+          </p>
+          <p>
+            Joss n’en démord pas, et sa mère l’envoie chercher du bois. Notez le nom du personnage. Au scénario 15, le garçon viendra réclamer son histoire.
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Trois habitants peuvent les aider">
@@ -461,7 +475,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Vous entendez d’abord les chevaux. Ils descendent la rue au pas, et les conversations s’arrêtent l’une après l’autre. Trois hommes s’arrêtent devant l’auberge et attachent leurs bêtes. Ils ont de beaux manteaux de marchands, presque neufs.
+            Vous entendez d’abord les chevaux. Ils descendent la rue au pas, et les conversations s’arrêtent l’une après l’autre. Au puits, une femme cesse de tirer sur sa corde, et son seau reste pendu à mi-hauteur. Trois hommes s’arrêtent devant l’auberge et attachent leurs bêtes. Ils ont de beaux manteaux de marchands, presque neufs.
           </p>
           <p>
             Le premier est un Haut-Elfe au visage aimable. Il salue les femmes du puits et caresse le cou de son cheval. Les deux autres ne saluent personne. Ils regardent les fenêtres, et l’un d’eux va droit au panneau d’affichage.

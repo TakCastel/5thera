@@ -255,6 +255,14 @@ export default function Page() {
             Si le résultat est pair, elle disparaît au milieu d’une phrase, et tout le monde se souvient de l’avoir vue se noyer. S’il est impair, elle reste en vie, mais elle se souvient de s’être noyée. Elle rentre chez elle sans se retourner. Dans les deux cas, le groupe ne gagne ni la neuvième case ni la possibilité de relancer un jet.
           </p>
         </Autrement>
+        <RuleBox title="Les petites choses qui clochaient" label="Pour le MJ">
+          <p>
+            Depuis le premier scénario, vous avez peut-être glissé de petites étrangetés : le fort intact, l’empreinte de botte, l’histoire promise à Joss, la farine sur les pièces, le bol au poisson bleu. C’était déjà ça. Des morceaux d’autres histoires passaient à travers la nôtre.
+          </p>
+          <p>
+            Ne le dites pas. Si un joueur s’en souvient tout seul, laissez-le raconter aux autres, et regardez leurs têtes.
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Trois espions sur la route de Skingrad">

@@ -120,6 +120,14 @@ export default function Page() {
             <strong>Si l’Avance est de 0,</strong> des cordes toutes neuves pendent déjà au bord du puits. Des éclaireurs les ont posées, et ils regardent le groupe descendre, cachés dans les rochers. Si un personnage les repère, avec un jet de Perception DD 15, ils détalent vers la vallée et on ne peut pas les rattraper. Il y aura cinq mercenaires.
           </p>
         </RuleBox>
+        <RuleBox title="La montagne qui chante" label="Une légende à raconter">
+          <p>
+            Yara remue les braises avec un bâton. Sa famille garde des chèvres ici depuis toujours, et les enfants apprennent une règle avant de savoir marcher.
+          </p>
+          <p>
+            « On ne siffle pas sur ce plateau. Mon grand-père l’a fait, une fois, quand il avait six ans. Trois notes, comme ça, pour appeler son chien. » Elle regarde vers la montagne. « La montagne lui a répondu. Elle a sifflé la suite. »
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="La descente dans le grand puits">
@@ -134,7 +142,7 @@ export default function Page() {
             Au milieu du plateau, il y a un puits si large qu’on pourrait y descendre un bœuf. Ses parois sont en métal jaune, sans une trace de rouille. Des échelons s’enfoncent dans le noir.
           </p>
           <p>
-            Un air tiède vous monte au visage, avec une odeur d’huile. Tout en bas, on dirait que quelqu’un fredonne. Trois notes, puis plus rien. Et ça recommence.
+            Un air tiède vous monte au visage, avec une odeur d’huile. Tout en bas, on dirait que quelqu’un fredonne. Trois notes, puis plus rien. Et ça recommence. Le plus étrange, c’est que vous avez envie de répondre.
           </p>
         </ALire>
         <p>
@@ -251,7 +259,7 @@ export default function Page() {
       <BookSection title="Le couloir aux dalles piégées">
         <ALire>
           <p>
-            La porte s’ouvre sur un couloir droit. Le sol est fait de grandes dalles, une rangée après l’autre, jusqu’à une lueur tout au bout. Quelqu’un a tracé des croix à la craie sur certaines dalles.
+            La porte s’ouvre sur un couloir droit. De petites lampes s’éveillent le long des murs, l’une après l’autre, comme si la maison vous avait entendus entrer. Le sol est fait de grandes dalles, une rangée après l’autre, jusqu’à une lueur tout au bout. Quelqu’un a tracé des croix à la craie sur certaines dalles.
           </p>
           <p>
             Plus loin, un homme est couché en travers du passage. Il porte une veste verte. Il y a du sang par terre, sec depuis longtemps.
@@ -556,10 +564,10 @@ export default function Page() {
       <BookSection title="Le navire dans l’atelier">
         <ALire>
           <p>
-            Vous passez la petite porte pliés en deux. De l’autre côté, vous vous redressez et vous levez la tête. La salle est immense. Au milieu, un navire de métal est posé sur des tréteaux. Il n’a pas de mât et pas de voile.
+            Vous passez la petite porte pliés en deux. De l’autre côté, vous vous redressez et vous levez la tête. La salle est immense. Au milieu, un navire de métal est posé sur des tréteaux. Il n’a pas de mât et pas de voile. Tout autour, les outils sont bien rangés, et une tasse est restée sur un établi. On dirait que les ouvriers viennent de sortir. Ils sont sortis il y a des milliers d’années.
           </p>
           <p>
-            Au-dessus de lui, trois sphères sont accrochées à de grands bras de cuivre. Contre le mur du fond, un petit cristal bleu s’allume et s’éteint. Vous reconnaissez le rythme. C’est la chanson que vous entendez depuis le puits.
+            Au-dessus du navire, trois sphères sont accrochées à de grands bras de cuivre. Contre le mur du fond, un petit cristal bleu s’allume et s’éteint. Vous reconnaissez le rythme. C’est la chanson que vous entendez depuis le puits. C’était donc lui qui chantait, tout seul, dans le noir.
           </p>
         </ALire>
         <p>

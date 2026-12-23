@@ -112,10 +112,13 @@ export default function Page() {
       <BookSection title="La salle du Pylône">
         <ALire>
           <p>
-            Vous entrez dans une salle ronde, si haute que vous n’en voyez pas le plafond. Au milieu se dresse une colonne de cristal et de métal, plus large qu’une tour de garde. Trois anneaux de pierre flottent autour, à hauteur d’épaule. Des rayons dorés partent de la colonne et vont toucher les murs, où des lunes gravées s’allument puis s’éteignent.
+            Vous entrez, et l’écho de vos pas met longtemps à revenir. Au milieu de la salle, une colonne de cristal et de métal monte si haut qu’elle se perd dans le noir. Trois anneaux de pierre flottent autour, à hauteur d’épaule, et rien ne les tient. Des rayons dorés partent de la colonne et vont toucher les murs. Là-bas, des lunes gravées s’allument l’une après l’autre, comme si quelqu’un faisait le tour de la pièce avec une bougie.
           </p>
           <p>
-            Au pied de la colonne, il y a un vieux siège de pierre, et quelqu’un y est encore assis. C’est un squelette de Khajiite, tout petit, avec un châle bleu sur les épaules. Des petits traits sont gravés tout autour, par paquets de sept, jusque sur le sol. Une lueur blanche passe sur vos visages, l’un après l’autre, et la machine se met à bourdonner.
+            Au pied de la colonne, il y a un vieux siège de pierre, et quelqu’un y est encore assis. C’est un squelette de Khajiite, tout petit, avec un châle bleu sur les épaules. Des petits traits sont gravés tout autour, par paquets de sept, jusque sur le sol.
+          </p>
+          <p>
+            Une lueur blanche passe sur vos visages, et la machine se met à bourdonner. Au fond de ce bruit, il y a un air que vous aviez oublié. On vous le chantait quand vous étiez petit. Vous regardez les autres, et vous comprenez que chacun entend le sien.
           </p>
         </ALire>
         <Plan id="act-iv/the-aetherius-pylon" cle="salle" />

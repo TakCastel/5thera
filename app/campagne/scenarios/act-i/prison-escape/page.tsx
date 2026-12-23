@@ -82,10 +82,10 @@ export default function Page() {
         <p>Quand tout le monde est prêt, lisez ce texte.</p>
         <ALire>
           <p>
-            Il fait noir et vous avez froid. Une seule torche brûle au fond du couloir. Elle éclaire la paille mouillée, les barreaux rouillés et les mains de votre voisin d’en face, posées sur sa grille.
+            Il fait noir et vous avez froid. Au fond du couloir, une seule torche brûle encore. Elle éclaire juste assez pour que vous voyiez les mains de votre voisin d’en face, posées sur sa grille.
           </p>
           <p>
-            Vous alliez vous endormir quand le sol a tremblé. De la poussière tombe du plafond. En haut, les gardes crient. Des voix très calmes leur répondent dans une langue étrangère. C’est de l’elfique.
+            La flamme se couche. Il n’y a pourtant pas de vent. Puis le sol se soulève d’un doigt, comme si le fort prenait une grande inspiration, et de la poussière vous tombe dans les yeux. En haut, les gardes hurlent. D’autres voix leur répondent, si calmes qu’on dirait qu’elles chantent. C’est de l’elfique.
           </p>
         </ALire>
         <Plan id="act-i/prison-escape" cle="cachots" />
@@ -301,10 +301,10 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Vous vous arrêtez sous l’arcade. Les écuries brûlent et on y voit comme en plein jour. Au milieu de la cour, un mage elfe garde les bras levés, et la pluie se change en vapeur au-dessus de lui. Quatre soldats en armure dorée entourent un homme à genoux. Il a les mains liées et la chemise déchirée.
+            Vous vous arrêtez sous l’arcade. Les écuries brûlent et on y voit comme en plein jour. Au milieu de la cour, un mage elfe garde les bras levés, et au-dessus de lui, la pluie ne tombe plus. Des milliers de gouttes restent en l’air, rouges de feu, puis elles partent en vapeur.
           </p>
           <p>
-            À côté d’eux se tient une grande femme en robe claire. Il n’y a pas une tache sur sa robe. Elle tourne la tête et vous regarde.
+            Sous cette pluie arrêtée, quatre soldats en armure dorée entourent un homme à genoux. Il a les mains liées et la chemise déchirée. À côté d’eux se tient une grande femme en robe claire. Elle a traversé toute cette boue, et il n’y a pas une tache sur sa robe. Elle tourne la tête et vous regarde.
           </p>
         </ALire>
         <Plan id="act-i/prison-escape" cle="cour" />
@@ -414,10 +414,10 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            Vous courez jusqu’aux premiers rochers et vous vous laissez tomber derrière. Il pleut toujours. Au-dessus de vous, un mur entier se penche et s’écroule dans la cour que vous venez de traverser. Vous le sentez dans le sol.
+            Vous courez jusqu’aux premiers rochers et vous vous laissez tomber derrière. Au-dessus de vous, un mur entier se penche, hésite, et s’écroule dans la cour que vous venez de traverser. Vous le sentez dans le sol. Un nuage d’étincelles monte dans la nuit.
           </p>
           <p>
-            Hier soir, vous ne connaissiez même pas le nom de votre voisin de cellule. En haut de la pente, la grande porte s’ouvre. Des soldats sortent avec des torches. Ils regardent vers le bas.
+            Vous levez la tête et la pluie vous coule sur le visage. Vous aviez oublié ce que ça fait. Vous restez là, la bouche ouverte, comme des enfants. Alors, en haut de la pente, la grande porte s’ouvre. Des soldats sortent avec des torches. Ils regardent vers le bas.
           </p>
         </ALire>
         <p>
@@ -437,6 +437,14 @@ export default function Page() {
             Ammar, Brolin ou Quintus peut leur dire la même chose. S’ils sont seuls, expliquez-le vous-même aux joueurs. Leurs personnages ont assez écouté parler les gardes pour connaître la région.
           </p>
         </Autrement>
+        <RuleBox title="Le fort n’a jamais brûlé" label="Quelque chose cloche">
+          <p>
+            Pendant que le groupe reprend son souffle, choisissez un personnage. Il se retourne vers le fort et il le voit entier, sans une flamme, avec du linge qui sèche aux fenêtres. Il cligne des yeux. Le fort brûle.
+          </p>
+          <p>
+            N’expliquez rien. Le géant que construit le Thalmor mélange les histoires du monde. Il n’est pas fini, mais chaque fois qu’on l’essaie, une autre histoire passe à travers la nôtre, le temps d’un battement de cils. Vous trouverez d’autres petites choses comme celle-ci dans les scénarios suivants. Les joueurs comprendront au scénario 10.
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Ce qu’il faut noter pour la suite">

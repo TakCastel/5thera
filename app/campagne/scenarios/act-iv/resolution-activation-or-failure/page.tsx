@@ -646,7 +646,7 @@ export default function Page() {
           Il avait volé les papiers des Hauts-Elfes et laissé au groupe la moitié d’un petit bâton en os. Il vient la rechercher et il reste dîner, et les deux moitiés passent la soirée côte à côte sur la nappe. Si le Thalmor, le parti qui gouverne les Hauts-Elfes, l’avait emmené, on reçoit plutôt une lettre avec la liste des prisonniers libérés, et son nom est dessus. Il n’a jamais dit à personne chez qui il avait envoyé le groupe.
         </p>
         <p>
-          <strong>Joss, le fils de l’aubergiste de Puits-Maigre.</strong> C’est le village où les personnages se sont cachés après leur évasion. Joss a grandi d’une tête. Il apporte une lettre et une miche de pain écrasée par le voyage. Au village, on demande quand ils repassent.
+          <strong>Joss, le fils de l’aubergiste de Puits-Maigre.</strong> C’est le village où les personnages se sont cachés après leur évasion. Joss a grandi d’une tête. Il apporte une lettre et une miche de pain écrasée par le voyage. Au village, on demande quand ils repassent. Avant de partir, il va voir le personnage qui lui devait une histoire depuis le scénario 3. « Alors ? » Cette fois, il a de quoi raconter. Laissez le joueur commencer par la phrase qu’il veut.
         </p>
         <p>
           Si le village a sonné la cloche au scénario 3, ou si on s’est battu sur la place, le Thalmor est revenu se venger cet hiver. Le forgeron Hadring avait distribué ses lances et le village a tenu bon. Joss raconte tout ça la bouche pleine.

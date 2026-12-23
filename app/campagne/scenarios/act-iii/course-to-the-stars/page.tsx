@@ -354,6 +354,17 @@ export default function Page() {
         <p>
           Si les joueurs pensent à fermer les deux écoutilles, les démons mettront un tour à les ronger avant d’entrer dans la coursive. Notez-le pour le combat.
         </p>
+        <RuleBox title="Les trous dans le ciel" label="Une légende à raconter">
+          <p>
+            Au milieu de la nuit, un personnage qui ne dort pas trouve Irius accoudé à la rambarde, le nez levé.
+          </p>
+          <p>
+            « Vous savez ce que c’est, une étoile ? Un trou. Quand les dieux ont construit le monde, certains ont pris peur et se sont sauvés. Ils ont traversé le ciel en courant, et ils ont laissé des trous derrière eux. Le plus gros, c’est le soleil. Il y a de la lumière de l’autre côté, alors elle coule. Toute la magie vient de là. »
+          </p>
+          <p>
+            Il se tait un moment. « Quand j’étais petit, je me demandais si on voyait quelque chose, en regardant bien. » Il plisse les yeux. « Eh bien non. Mais c’est beau quand même. »
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Des démons attaquent le navire">

@@ -254,6 +254,14 @@ export default function Page() {
             Les joueurs la rencontreront au scénario 5. Si l’un d’eux monte la garde dès maintenant, Kesta le voit et ne sort pas. Le matin, il n’y a aucune trace, et Bren le remarque. Il leur demandera bientôt de s’occuper de cette affaire.
           </p>
         </RuleBox>
+        <RuleBox title="Le boulanger de la Grande Rue" label="Quelque chose cloche">
+          <p>
+            Le premier jour, montrez aux joueurs une boulangerie qui sent bon, au coin de la Grande Rue. Le lendemain, il y a un barbier. Il coupe les cheveux ici depuis trente ans, et son père avant lui. Tous les voisins vous le diront.
+          </p>
+          <p>
+            Quand il rend la monnaie, il y a de la farine sur les pièces.
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Le contact se cache">
@@ -460,7 +468,7 @@ export default function Page() {
         <p>Une fois tout le monde caché, lisez ce texte.</p>
         <ALire>
           <p>
-            Une seule lampe éclaire la table. Un Haut-Elfe aux cheveux blancs, en robe sombre, range les papiers des autres en une pile bien droite. Un elfe plus jeune se tient près de la porte. Il a gardé son manteau.
+            Une seule lampe éclaire la table. Un Haut-Elfe aux cheveux blancs, en robe sombre, range les papiers des autres en une pile bien droite. Il parle tout bas. Chaque fois qu’il ouvre la bouche, la flamme se penche un peu vers lui, comme si elle écoutait. Un elfe plus jeune se tient près de la porte. Il a gardé son manteau.
           </p>
           <p>
             En face, un vieil homme transpire devant un livre ouvert. On lui a servi un verre d’eau et il n’y a pas touché. Le quatrième est un Impérial solide, avec un foulard au cou et une bague toute neuve. Il est assis de travers sur sa chaise et il regarde par la fenêtre.
@@ -732,6 +740,14 @@ export default function Page() {
             Nahla ouvre la porte, puis elle s’assoit à la place du contact. C’est elle qui résume l’affaire et qui montre les lettres. Elle ne demande pas qui l’a dénoncé.
           </p>
         </Autrement>
+        <RuleBox title="Comment les Dwemers ont disparu" label="Une légende à raconter">
+          <p>
+            Si les joueurs demandent où sont passés les gens qui construisaient toutes ces machines, le contact repose sa cuillère.
+          </p>
+          <p>
+            « Personne n’en sait rien, et c’est ce qui me tient éveillé la nuit. Ils ne sont pas morts, on n’a jamais trouvé leurs tombes. Un après-midi, ils étaient tous là. Dans toutes leurs villes, au même instant, ils n’y étaient plus. Un peuple entier. On a retrouvé des vêtements par terre, encore boutonnés. On dit qu’ils avaient réussi quelque chose, ce jour-là. »
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Ce qu’il faut noter pour la suite">

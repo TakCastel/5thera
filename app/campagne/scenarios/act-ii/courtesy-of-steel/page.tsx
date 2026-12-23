@@ -602,7 +602,7 @@ export default function Page() {
             Il y a un feu à côté de la borne, et une carriole au bord du chemin. Quelqu’un se lève et tend une lanterne vers vos visages, l’un après l’autre. Vous entendez un long soupir. Il y a de la soupe, du pain dans un linge et des couvertures pour tout le monde.
           </p>
           <p>
-            La nuit est claire. Masser est montée au-dessus de la montagne, énorme et rouge. Vous l’avez vue toute votre vie. Un jour, des gens ont commencé à construire un bateau pour y aller.
+            La nuit est claire. Masser est montée au-dessus de la montagne, énorme et rouge. Vous l’avez vue toute votre vie, et vous n’aviez jamais pensé que c’était un endroit. Un jour, des gens ont commencé à construire un bateau pour y aller.
           </p>
         </ALire>
         <p>
@@ -678,6 +678,17 @@ export default function Page() {
         <p>
           Pour finir, demandez à chaque joueur ce que son personnage regarde avant de s’endormir. Arrêtez la séance sur la dernière réponse. Le scénario 8 reprend trois semaines plus tard, sur le pont de la Cité impériale, où quelqu’un les attend déjà.
         </p>
+        <RuleBox title="Le dieu tombé du ciel" label="Une légende à raconter">
+          <p>
+            Quelqu’un finira par regarder la lune. Le contact raconte alors ce que sa grand-mère lui disait pour l’endormir.
+          </p>
+          <p>
+            « Au commencement, un dieu a eu l’idée du monde. Les autres dieux lui en ont voulu, parce qu’il leur avait fait perdre presque toute leur force. Alors ils l’ont tué, et ils ont jeté son corps dans le ciel. Il s’est cassé en deux. » Il montre Masser, puis Secunda, la petite lune blanche. « Le voilà. »
+          </p>
+          <p>
+            Il remet une branche dans le feu. « Ma grand-mère me disait bonne nuit après ça. Je n’ai jamais bien dormi. »
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Ce qu’il faut noter pour la suite">

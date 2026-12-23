@@ -280,6 +280,14 @@ export default function Page() {
             }
           ]}
         />
+        <RuleBox title="Un bol de trop" label="Quelque chose cloche">
+          <p>
+            Le soir, Mira met la table pour tout le monde et elle reste debout, un bol à la main. Il y en a un de trop.
+          </p>
+          <p>
+            « C’est drôle, dit-elle. J’ai mis celui de mon fils. » Elle fronce les sourcils. « Je n’ai pas eu de fils. » Elle regarde le bol encore un moment. Il est petit, avec un poisson bleu peint au fond. Puis elle le range tout en haut du buffet, derrière les autres, et elle n’en parle plus.
+          </p>
+        </RuleBox>
       </BookSection>
 
       <BookSection title="Le voleur de l’auberge">
@@ -671,7 +679,7 @@ export default function Page() {
             Il fait encore nuit et les rues sont vides. Derrière les remparts, une petite femme sèche vous attend, une corde bleue en travers de l’épaule. Elle vous compte, puis elle regarde longuement vos chaussures et ne dit rien.
           </p>
           <p>
-            Elle se met en marche sans vérifier que vous suivez. Dans votre dos, une cloche sonne et quelqu’un ouvre un volet. La montagne est devant vous, toute noire, avec un peu de jour derrière.
+            Elle se met en marche sans vérifier que vous suivez. Dans votre dos, une cloche sonne et quelqu’un ouvre un volet. La montagne est devant vous, toute noire, avec un peu de jour derrière. Une dernière étoile est posée sur la crête, juste à l’endroit où vous allez.
           </p>
         </ALire>
         <p>
