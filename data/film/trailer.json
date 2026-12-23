@@ -312,8 +312,8 @@
   }
  ],
  "musique": {
-  "style": "Epic dark fantasy film trailer, instrumental, huge war drums, deep brass hits, low male choir, 1980 analog synthesizers, metallic impacts, sudden silences, starts quiet and menacing, becomes massive and fast, D minor, 90 bpm then 130 bpm",
-  "exclure": "pop, EDM, trap, dubstep, electric guitar solo, lead vocals, cheerful",
-  "structure": "[Intro: deep metallic breathing, low drone]\n[Hit: enormous impact, silence]\n[Build: slow war drums, brass growl]\n[Drums louder, faster]\n[Sudden silence: one cold high note]\n[Drop: full war drums, brass, male choir, fast]\n[Climax: everything, choir at full power]\n[Sudden stop: complete silence]\n[One lonely voice]\n[Final hit]\n[End]"
+  "style": "Live symphony orchestra and male choir, barbaric symphonic poem, unison horns, low brass, timpani march, gut strings, bronze bell, dark modal, natural hall reverb, 1970s tape recording",
+  "exclure": "synthesizer, synth pad, synth bass, electronic, EDM, synthwave, dubstep, drum machine, 808, drum kit, electric guitar, electric bass, sound design, risers, braams, sidechain, hybrid orchestral, modern trailer music, lo-fi, pop, lead vocal, rap, spoken word",
+  "structure": "[Intro: very quiet, cellos and double basses hold one low note, contrabassoon growls, one bronze bell struck once]\n\n[Slow March: solo timpani, heavy and steady, violas and cellos join in short bow strokes]\n\n[Main Theme: six French horns in unison, simple savage melody, wide leaps, trombones and tuba answer]\n\n[Sudden Silence: orchestra stops]\n\n[Solo: one oboe alone, fragile, the same melody played slowly]\n\n[Full Orchestra and Male Choir: horns and trumpets play the main theme, basses and baritones in unison, timpani, bass drum, crash cymbals]\nAh! Oh! Ah!\nOh! Ah! Oh!\nAh! Ah! Oh!\n\n[Abrupt Stop: complete silence, only the hall echo]\n\n[Solo: one distant French horn, first notes of the main theme, unaccompanied]\n\n[Final Chord: full orchestra, low minor chord, timpani roll, bronze bell, natural decay]\n\n[End]"
  }
 }
