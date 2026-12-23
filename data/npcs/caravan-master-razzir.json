@@ -12,58 +12,58 @@
     "act": "I",
     "location": "Puits-Maigre, auberge et cour des caravanes"
   },
-  "summary": "Ra’zzir est un Khajiit, un homme-chat, qui conduit six chariots entre la frontière de l’Empire et Sentinelle. Il a commencé avec une seule charrette, et il en est très fier. Il vend du tissu, des épices et des renseignements. Le groupe le rencontre à Puits-Maigre au scénario 3, le jour où il a perdu une mule.",
-  "appearance": "Un Khajiit d’âge mûr au pelage sable, avec un petit ventre dont il ne se plaint pas. La poussière couvre sa veste brodée et ses bagues d’or. Il vous sourit, et pendant ce temps ses yeux verts font le tour de vos affaires.",
-  "voix": "Il parle doucement, à la troisième personne, et tourne longtemps autour de ce qu’il veut demander. « Ra’zzir ne voudrait pas être indiscret. » « On va s’arranger, mon ami, on s’arrange toujours. Vous avez déjeuné ? »",
+  "summary": "Ra’zzir est un marchand khajiit. Les Khajiits sont un peuple d’hommes-chats. Il a commencé avec une seule charrette, et il conduit aujourd’hui six chariots entre la frontière de l’Empire et le port de Sentinelle. Il vend du tissu et des épices, et aussi des renseignements. Les personnages le rencontrent au scénario 3, à l’auberge de Puits-Maigre, le village où ils se réfugient après leur évasion. Il devrait déjà être parti, mais il a perdu une mule.",
+  "appearance": "C’est un Khajiit d’âge mûr au pelage couleur de sable, avec un petit ventre dont il est plutôt content. Il porte une veste brodée et des bagues en or, le tout couvert de poussière. Il vous sourit, et pendant ce temps ses yeux verts regardent ce que vous transportez.",
+  "voix": "Il parle doucement et il dit « Ra’zzir » au lieu de dire « je ». Il tourne longtemps autour de ce qu’il veut demander. « Ra’zzir ne voudrait pas être indiscret. » « On va s’arranger, mon ami, on s’arrange toujours. Vous avez déjeuné ? »",
   "personality": [
     "Rusé",
     "Prudent",
-    "Généreux quand cela peut lui servir plus tard"
+    "Généreux quand ça peut lui servir plus tard"
   ],
   "goals": [
-    "Arriver à Sentinelle avec tous ses chariots et tous ses gens.",
-    "Éviter les soldats et les douaniers de tous les pays. Il transporte parfois des gens et des marchandises interdits.",
-    "Vendre ce qu’il sait sans que personne puisse remonter jusqu’à lui."
+    "Il veut arriver à Sentinelle avec tous ses chariots et tous ses gens.",
+    "Il évite les soldats et les douaniers, d’où qu’ils viennent. Il lui arrive de transporter des gens ou des marchandises interdits.",
+    "Il veut bien vendre ce qu’il sait, à condition que personne ne puisse deviner que ça vient de lui."
   ],
   "secrets": [
-    "Sur les quais de Sentinelle, il a vu des caisses marquées de trois plumes autour d’un œil, comme le cachet du dossier d’Ammar. C’est la marque du Thalmor. Il n’a pas posé de questions.",
-    "Au scénario 5, il transporte une de ces caisses sous ses épices. Il a reconnu l’odeur d’huile, mais on le payait bien pour ne pas regarder.",
-    "Il fait passer des fugitifs sous ses tapis et note leurs noms dans ses carnets."
+    "Sur les quais de Sentinelle, il a vu des caisses marquées d’un dessin, trois plumes autour d’un œil. C’est le même que sur le cachet du « dossier », les papiers secrets que les personnages ont peut-être emportés en s’évadant. C’est la marque du Thalmor, le parti qui gouverne les Hauts-Elfes. Ra’zzir n’a pas posé de questions.",
+    "Au scénario 5, il transporte lui-même une de ces caisses, cachée sous ses épices. Il a bien senti une odeur d’huile de machine. Mais on le payait bien pour ne pas regarder, alors il n’a pas regardé.",
+    "Il aide des gens en fuite en les cachant sous ses tapis, et il écrit leurs noms dans ses carnets. Si quelqu’un les lisait, tous ces gens seraient en danger."
   ],
   "useInPlay": [
-    "Au scénario 3, sa mule Perle est tombée dans une ravine avec les carnets. À ceux qui la ramènent, il offre le voyage jusqu’à Sentinelle et parle des caisses. Les autres peuvent venir aussi, s’ils montent la garde la nuit.",
-    "Au scénario 5, il paie le groupe pour faire passer trois chariots par un col que des bergers ont fermé. S’il est mort ou fâché, sa nièce Zahrasha prend sa place.",
-    "Au scénario 10, il raconte au bastion ce qu’il a vu. Il priait les lunes au bord d’une plaine, et le Numidium est resté immobile devant lui jusqu’au coucher de Masser."
+    "Au scénario 3, sa mule Perle est tombée dans une ravine, et c’est elle qui portait les carnets. Si les personnages la ramènent, il leur offre le voyage jusqu’à Sentinelle et il leur parle des caisses. S’ils ne la ramènent pas, ils peuvent voyager avec lui quand même, mais ils devront monter la garde la nuit.",
+    "Au scénario 5, des bergers ont fermé un col et ses chariots sont bloqués dessous. Il paie le groupe pour les faire passer. S’il est mort ou s’il est fâché avec les personnages, c’est sa nièce Zahrasha qui les engage.",
+    "Au scénario 10, il vient raconter ce qu’il a vu. Un soir, il priait les lunes au bord d’une plaine quand un géant de métal est arrivé devant lui, le Numidium. Le géant est resté immobile jusqu’à ce que Masser, la grande lune, se couche. Ce récit est important, il aide les personnages à comprendre que la lune arrête le géant."
   ],
   "hooks": [
-    "Il propose de petits travaux bien payés, comme porter un colis dont il vaut mieux ne rien savoir.",
-    "Un jour, il demandera aux personnages de cacher quelqu’un à leur tour. Il prendrait mal un refus."
+    "Si vous cherchez une petite aventure en plus, il propose souvent des travaux bien payés, comme porter un colis sans demander ce qu’il y a dedans.",
+    "Un jour, il demandera aux personnages de cacher quelqu’un à leur tour. S’ils refusent, il le prendra mal."
   ],
   "connections": [
     {
       "slug": "mara-lys",
-      "relation": "habitué",
-      "note": "Il loue toujours la même chambre, la plus calme de l’auberge."
+      "relation": "il dort souvent chez elle",
+      "note": "Mara-Lys tient l’auberge de Puits-Maigre. Il loue toujours la même chambre, la plus calme."
     },
     {
       "slug": "srifa",
-      "relation": "connaît de réputation",
-      "note": "Il a entendu parler de cette contrebandière et se demande par où elle passe pour voyager si vite."
+      "relation": "il a entendu parler d’elle",
+      "note": "S’rifa fait de la contrebande. Il se demande par où elle passe pour voyager si vite."
     },
     {
       "slug": "factor-salim-jarin",
-      "relation": "associé",
-      "note": "Ils travaillent ensemble depuis longtemps et se préviennent quand une route devient dangereuse."
+      "relation": "ils travaillent ensemble",
+      "note": "Salim est marchand à Sentinelle. Ils se connaissent depuis longtemps, et ils se préviennent quand une route devient dangereuse."
     },
     {
       "slug": "ammar-al-rihad",
-      "relation": "passager possible",
-      "note": "Si les personnages ont sauvé Ammar, Ra’zzir le sort de Puits-Maigre sous ses tapis et le dépose chez des cousins, un peu avant Sentinelle. En chemin, Ammar refait ses comptes et trouve des erreurs. Ra’zzir est très mal à l’aise."
+      "relation": "il peut l’emmener en cachette",
+      "note": "Ammar est l’homme qui a volé le dossier au Thalmor. Si les personnages l’ont sauvé, Ra’zzir le fait sortir du village sous ses tapis et le dépose chez des cousins, un peu avant Sentinelle. En chemin, Ammar refait les comptes de Ra’zzir et il y trouve des erreurs. Ra’zzir est très mal à l’aise."
     },
     {
       "slug": "riven-sloane",
-      "relation": "en affaires",
-      "note": "Ce faussaire fréquente les mêmes routes. Ils se rendent service et échangent des nouvelles."
+      "relation": "ils se rendent service",
+      "note": "Ce faussaire prend les mêmes routes que lui. Quand ils se croisent, ils échangent des nouvelles."
     }
   ],
   "tags": [

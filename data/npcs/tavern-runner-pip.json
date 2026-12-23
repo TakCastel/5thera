@@ -9,46 +9,46 @@
   ],
   "firstAppearance": {
     "act": "II",
-    "location": "Grande ville (auberge de la Lanterne sourde)"
+    "location": "L’auberge de la Lanterne sourde, dans la grande ville de l’acte II"
   },
-  "summary": "Pip a treize ans et porte des messages dans toute la grande ville de l’acte II. Un hiver, il est entré à l’auberge de la Lanterne sourde pour demander du travail, et il n’en est jamais reparti. Il connaît les raccourcis, et les portes qui s’ouvrent contre une pièce. Le groupe le rencontre au scénario 4 et le retrouve au scénario 5. Si on lui parle correctement, il s’attache vite.",
-  "appearance": "Un gamin maigre, petit pour son âge, dans un manteau d’adulte aux manches roulées. Une ficelle ferme l’une de ses bottes. Il a les cheveux noirs en bataille, une dent cassée et le sourire facile.",
-  "voix": "Il parle très vite, mange les négations et finit par un tarif. « Ouais, je connais, c’est derrière la fontaine. Deux septims. Je peux vous emmener, mais là c’est trois. » Quand il a peur, il ne parle plus d’argent.",
+  "summary": "Pip est un garçon de treize ans qui porte des messages dans la grande ville de l’acte II. Un hiver, il est entré à l’auberge de la Lanterne sourde pour demander du travail, et il n’en est jamais reparti. Il connaît tous les raccourcis. Il sait aussi à qui donner une pièce pour qu’une porte s’ouvre. Le groupe loge dans cette auberge et le rencontre au scénario 4, puis le retrouve au scénario 5. Si on lui parle gentiment, il s’attache vite.",
+  "appearance": "C’est un gamin maigre, petit pour son âge. Il porte un manteau d’adulte aux manches roulées, et une ficelle ferme l’une de ses bottes. Il a les cheveux noirs en bataille, une dent cassée et le sourire facile.",
+  "voix": "Il parle très vite et il finit toujours par donner un prix. « Ouais, je connais, c’est derrière la fontaine. Deux septims. Je peux vous emmener, mais là c’est trois. » Quand il a peur, il ne parle plus d’argent. C’est à ça qu’on reconnaît que c’est sérieux.",
   "personality": [
     "Bavard",
     "Méfiant",
     "Ambitieux"
   ],
   "goals": [
-    "Mettre quelques pièces de côté, et ne pas retourner en prison. Il y a passé une nuit et ça lui a suffi.",
-    "Devenir quelqu’un d’important, comme la libraire Nahla."
+    "Il veut mettre un peu d’argent de côté. Il ne veut surtout pas retourner en prison, il y a passé une nuit et ça lui a suffi.",
+    "Il rêve de devenir quelqu’un d’important, comme Nahla, une libraire que toute la ville connaît."
   ],
   "secrets": [
-    "Des inconnus l’ont payé pour surveiller les nouveaux venus à l’auberge. Il a pris l’argent et leur a surtout raconté des mensonges.",
-    "Il lit tous les messages qu’il porte."
+    "Des inconnus l’ont payé pour surveiller les nouveaux clients de l’auberge. Ils travaillent pour le Thalmor, le parti des Hauts-Elfes, qui cherche les personnages. Pip a pris l’argent, et il leur a surtout raconté des mensonges.",
+    "Il lit tous les messages qu’on lui confie."
   ],
   "useInPlay": [
-    "Il a toujours entendu quelque chose. Servez-vous de lui pour apporter une nouvelle ou conduire le groupe chez la libraire Nahla.",
-    "Bien traité, il prévient quand la garde pose des questions. Mal payé, il montre les messages du groupe à quelqu’un d’autre, contre une deuxième pièce."
+    "Il a toujours entendu quelque chose. Servez-vous de lui quand vos joueurs ne savent plus quoi faire. Il peut leur apporter une nouvelle, ou les emmener chez Nahla, qui connaît beaucoup de monde.",
+    "Si le groupe le traite bien, il le prévient quand la garde pose des questions. S’il le paie mal, il montre ses messages à quelqu’un d’autre pour gagner une deuxième pièce."
   ],
   "hooks": [
-    "À la fin du scénario 5, s’il aime bien les personnages, il ment au Thalmor sur la porte par laquelle ils sont sortis. Il a peur que ça se sache et cherche un endroit où dormir."
+    "À la fin du scénario 5, les personnages quittent la ville. S’il les aime bien, il ment au Thalmor sur la porte par laquelle ils sont sortis. Ensuite, il a peur qu’on s’en aperçoive, et il cherche un endroit où dormir."
   ],
   "connections": [
     {
       "slug": "innkeeper-bren-kastor",
-      "relation": "employé par lui",
-      "note": "Le soir, Bren laisse une lampe allumée jusqu’à ce que Pip rentre."
+      "relation": "son patron",
+      "note": "Bren tient l’auberge. Le soir, il laisse une lampe allumée jusqu’à ce que Pip soit rentré."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
-      "relation": "fait ses courses",
-      "note": "Il porte ses messages. Elle sait très bien qu’il les lit."
+      "relation": "il porte ses messages",
+      "note": "Nahla tient une librairie. Elle sait très bien qu’il lit tout ce qu’elle lui confie."
     },
     {
       "slug": "gate-clerk-oren-hale",
-      "relation": "connaît ses tarifs",
-      "note": "Il sait combien Oren demande pour écrire un faux nom dans son registre."
+      "relation": "il connaît sa combine",
+      "note": "Oren écrit le nom des voyageurs à la porte de la ville. Pour quelques pièces, il écrit un faux nom, et Pip connaît le prix."
     }
   ],
   "scenarios": [

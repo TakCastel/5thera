@@ -9,42 +9,42 @@
   ],
   "firstAppearance": {
     "act": "I",
-    "location": "Puits-Maigre, la niche de Mara"
+    "location": "Puits-Maigre, le sanctuaire de Mara"
   },
-  "summary": "Anara est prêtresse de Mara, la déesse de l’amour et de la compassion. Sa mère soignait les blessés de la guerre et lui a appris le métier. Anara a travaillé dans un grand temple de Cyrodiil. Elle y a vu mourir trop de jeunes gens et a demandé qu’on l’envoie le plus loin possible. On l’a envoyée à Puits-Maigre, où le groupe la rencontre au scénario 3. Elle n’a que quatre paillasses, elle soigne tout le monde et ne demande jamais ce que vous avez fait.",
-  "appearance": "Une petite Impériale ronde d’une soixantaine d’années, les cheveux gris coupés court, les manches roulées au-dessus du coude. Elle a de bonnes joues et des yeux très cernés. Sa hanche lui fait mal et elle marche vite quand même.",
-  "voix": "Elle bavarde pour distraire ses malades. Puis elle pose une question sérieuse et attend la réponse. « Ne regardez pas, regardez plutôt la fenêtre. Vous avez de la famille ? » « Je vous écoute, prenez votre temps. »",
+  "summary": "Anara est la guérisseuse de Puits-Maigre, le village où les personnages se réfugient au scénario 3. Elle est aussi prêtresse de Mara, la déesse de l’amour et de la compassion. Sa mère soignait les blessés de la guerre et elle lui a appris le métier. Anara a d’abord travaillé dans un grand temple de Cyrodiil, où elle a vu mourir trop de jeunes gens. Elle a demandé qu’on l’envoie le plus loin possible, et on l’a envoyée ici. Elle a seulement quatre lits de paille. Elle soigne tout le monde et elle ne demande jamais ce que vous avez fait.",
+  "appearance": "C’est une petite Impériale ronde d’une soixantaine d’années. Elle a les cheveux gris coupés court et les manches roulées au-dessus du coude. Elle a de bonnes joues et les yeux très cernés. Sa hanche lui fait mal, mais elle marche vite quand même.",
+  "voix": "Elle bavarde pour que ses malades pensent à autre chose. Puis elle pose une question sérieuse et elle attend la réponse. « Ne regardez pas, regardez plutôt la fenêtre. Vous avez de la famille ? » « Je vous écoute, prenez votre temps. »",
   "personality": [
     "Compatissante",
     "Observatrice",
-    "Inflexible chez elle : on laisse ses armes à l’entrée"
+    "Très stricte sur une règle : on laisse ses armes à l’entrée"
   ],
   "goals": [
-    "Garder ses malades en vie. En ce moment, deux caravaniers fiévreux l’inquiètent.",
-    "Comprendre pourquoi elle voit arriver tant de fugitifs depuis l’été."
+    "Elle veut garder ses malades en vie. En ce moment, elle s’inquiète pour deux caravaniers qui ont une forte fièvre.",
+    "Depuis l’été, elle voit arriver beaucoup de fugitifs, et elle voudrait comprendre pourquoi."
   ],
   "secrets": [
-    "Elle a déjà soigné des gens torturés par le Thalmor. Elle reconnaît les marques.",
-    "Il y a une cachette sous l’autel. Six personnes y tiennent en se serrant."
+    "Elle a déjà soigné des gens torturés par le Thalmor, le parti qui gouverne les Hauts-Elfes. Elle reconnaît les marques.",
+    "Il y a une cachette sous l’autel de Mara. Six personnes peuvent y tenir en se serrant."
   ],
   "useInPlay": [
-    "Elle soigne d’abord, et on la paie en seaux d’eau. Sa hanche ne la laisse plus aller au puits.",
-    "Elle demande à chacun ce qu’il va faire, maintenant qu’il est sorti de prison. Laissez le silence durer, vos joueurs peuvent présenter leur personnage. À ceux qui répondent franchement, elle montre la cachette."
+    "Elle soigne d’abord. Pour la payer, il faut lui rapporter deux seaux d’eau du puits, parce que sa hanche l’empêche d’y aller.",
+    "Elle demande à chacun ce qu’il va faire, maintenant qu’il est sorti de prison. Laissez aux joueurs le temps de répondre, c’est une bonne occasion de présenter leur personnage. Si quelqu’un lui répond franchement, elle lui montre la cachette. Le groupe en aura besoin quand trois espions du Thalmor arriveront au village."
   ],
   "hooks": [
-    "Elle peut confier au groupe des remèdes ou une lettre pour le temple de la prochaine ville.",
-    "Un de ses malades a déchargé des caisses marquées de trois plumes autour d’un œil, le cachet du Thalmor. La fièvre le fait délirer et il en parle sans arrêt."
+    "Quand le groupe repart, elle peut lui confier des remèdes, ou une lettre pour le temple de la prochaine ville.",
+    "Un de ses malades a déchargé des caisses marquées de trois plumes autour d’un œil. C’est la marque secrète du Thalmor. La fièvre le fait délirer et il en parle sans arrêt, donc un personnage peut l’entendre."
   ],
   "connections": [
     {
       "slug": "mara-lys",
-      "relation": "amie",
-      "note": "L’aubergiste l’envoie chercher dès qu’un voyageur saigne."
+      "relation": "une amie",
+      "note": "Mara-Lys tient l’auberge du village. Elle l’envoie chercher dès qu’un voyageur est blessé."
     },
     {
       "slug": "healer-maren-dusk",
-      "relation": "même foi",
-      "note": "Maren tient un dispensaire dans une autre ville. Elles s’écrivent depuis des années et ne se sont jamais vues."
+      "relation": "une amie qu’elle n’a jamais vue",
+      "note": "Maren est guérisseuse dans une grande ville et elle prie la même déesse. Elles s’écrivent depuis des années."
     }
   ],
   "tags": [

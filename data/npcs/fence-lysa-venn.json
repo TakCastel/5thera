@@ -11,40 +11,40 @@
     "act": "II",
     "location": "Grande ville (arrière du marché)"
   },
-  "summary": "En façade, Lysa vend de la vaisselle. Derrière, elle rachète à moitié prix tout ce qu’on a volé en ville. Vaelor, un espion du Thalmor, la paie aussi pour décrire les voyageurs. Il lui fait peur, et elle n’ose pas lui dire qu’elle arrête.",
-  "appearance": "Une petite Bretonne rousse d’une quarantaine d’années, couverte de bagues, incapable de rester assise. Pendant qu’elle vous parle, ses yeux clairs surveillent la rue par-dessus votre épaule.",
-  "voix": "Elle parle vite et appelle tout le monde « mon cœur ». Son premier prix est toujours ridicule, et elle s’étonne quand on l’accepte. « Oh, mon cœur, à ce prix-là je ferme demain. Allez, montre voir le manche. »",
+  "summary": "Lysa tient une boutique de vaisselle dans une ruelle de la grande ville. La vaisselle sert surtout à cacher son vrai métier. Elle rachète à moitié prix les objets volés, et c’est ce qu’on appelle une receleuse. Vaelor la paie aussi pour qu’elle lui décrive les voyageurs. C’est un espion du Thalmor, le parti qui gouverne les Hauts-Elfes, et il cherche les personnages. Lysa a de plus en plus peur de lui, et elle n’ose pas lui dire qu’elle voudrait arrêter.",
+  "appearance": "C’est une petite Bretonne rousse d’une quarantaine d’années, couverte de bagues, qui ne tient pas en place. Pendant qu’elle vous parle, ses yeux clairs surveillent la rue par-dessus votre épaule.",
+  "voix": "Elle parle vite et elle appelle tout le monde « mon cœur ». Le premier prix qu’elle propose est toujours ridicule, et elle est la première étonnée quand on l’accepte. « Oh, mon cœur, à ce prix-là je ferme demain. Allez, montre voir le manche. »",
   "personality": [
     "Vive",
     "Un peu trop aimable",
-    "Toujours un œil sur la foule"
+    "Toujours en train de surveiller la foule"
   ],
   "goals": [
-    "Gagner de l’argent sans se faire arrêter.",
-    "Que les gens lui doivent quelque chose. Elle dort mieux comme ça.",
-    "Pouvoir filer. Son sac est prêt et elle sait par où sortir."
+    "Elle veut gagner de l’argent sans se faire arrêter.",
+    "Elle aime que les gens lui doivent quelque chose. Ça la rassure.",
+    "Elle veut pouvoir s’enfuir à tout moment. Son sac est prêt et elle sait par où sortir."
   ],
   "secrets": [
-    "Elle sait qui achète des pièces dwemers en gros, et à quelle adresse on les livre."
+    "Le Thalmor achète en grande quantité de vieilles pièces de machines fabriquées par les Dwemers, un peuple disparu. Lysa sait qui les achète en ville et à quelle adresse on les livre."
   ],
   "useInPlay": [
-    "Au scénario 4, le groupe peut lui vendre un objet ou acheter de quoi s’équiper. Elle retient les visages.",
-    "Quand l’Attention arrive à 3, c’est Lysa qui a parlé. Pour dix septims, elle décrira à Vaelor des gens qui ne ressemblent pas aux personnages, et l’Attention baissera de 1."
+    "Au scénario 4, le groupe peut lui vendre des objets ou lui acheter de l’équipement. Elle ne pose pas de questions, mais elle n’oublie jamais un visage.",
+    "À l’acte II, l’Attention est un compteur qui montre ce que le Thalmor sait du groupe. Quand elle arrive à 3, c’est que Lysa a parlé. Si les personnages l’apprennent, ils peuvent lui donner dix septims pour qu’elle mente. Elle décrit alors à Vaelor des gens qui ne leur ressemblent pas, et l’Attention baisse de 1."
   ],
   "hooks": [
-    "Un paquet l’attend dans une réserve fermée à clé. Elle offre un bon prix à qui ira le chercher.",
-    "Derrière son rideau, une porte cachée permet de semer des poursuivants. Elle présente la note après."
+    "Si vous cherchez une petite aventure en plus, un paquet l’attend dans une réserve fermée à clé. Elle offre un bon prix à qui ira le chercher.",
+    "Il y a une porte cachée derrière un rideau de sa boutique. Des personnages poursuivis peuvent s’échapper par là, et elle leur demandera une pièce ensuite."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
-      "relation": "lui vend des descriptions",
-      "note": "Il la paie pour décrire les gens qui passent dans sa boutique. Elle aimerait bien qu’il cesse de venir."
+      "relation": "il la paie pour des renseignements",
+      "note": "Elle lui décrit les gens qui passent dans sa boutique. Elle aimerait bien qu’il cesse de venir."
     },
     {
       "slug": "bandit-captain-ronvek",
-      "relation": "lui achète son butin",
-      "note": "Il pille les campagnes, elle achète. Elle ne lui a jamais demandé d’où ça venait."
+      "relation": "elle rachète ce qu’il vole",
+      "note": "Ronvek pille les campagnes avec sa bande. Elle ne lui a jamais demandé d’où venait sa marchandise."
     }
   ],
   "scenarios": [

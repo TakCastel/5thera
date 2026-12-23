@@ -11,45 +11,45 @@
     "act": "II",
     "location": "Grande ville (dispensaire de Mara)"
   },
-  "summary": "Maren tient le dispensaire de Mara, la déesse de la compassion, avec deux novices et presque rien dans les placards. Pendant la Grande Guerre, sa mère soignait les deux camps sans demander qui était qui. Maren essaie de faire pareil. Mais on lui amène des gens abîmés par le Thalmor, et elle a du mal à rester neutre.",
-  "appearance": "Une Impériale solide, la soixantaine, les cheveux gris coupés court et des bras de lavandière. Elle a l’air épuisée, et pourtant elle s’arrête pour vous regarder quand vous lui parlez.",
-  "voix": "Calme et pratique, elle vous met au travail en pleine conversation. « Tenez-moi ça. Non, plus haut. Et vous disiez qu’il vous suivait depuis quand ? » Elle ne fait la morale à personne.",
+  "summary": "Maren soigne les malades dans la grande ville de l’acte II. Elle dirige le dispensaire de Mara, la déesse de la compassion, avec deux novices et presque rien dans les placards. Pendant la Grande Guerre, sa mère soignait les blessés des deux camps sans demander qui était qui, et Maren essaie de faire pareil. Mais on lui amène des gens blessés par le Thalmor, le parti qui gouverne les Hauts-Elfes, et elle a de plus en plus de mal à ne pas prendre parti. Les personnages peuvent venir chez elle pour se soigner ou se cacher.",
+  "appearance": "C’est une Impériale solide, d’une soixantaine d’années, avec des cheveux gris coupés court et des bras de lavandière. Elle a l’air épuisée. Pourtant, quand on lui parle, elle s’arrête et elle vous regarde.",
+  "voix": "Elle est calme et pratique, et elle vous met au travail en pleine conversation. « Tenez-moi ça. Non, plus haut. Et vous disiez qu’il vous suivait depuis quand ? » Elle ne fait la morale à personne.",
   "personality": [
     "Solide",
-    "Compatissante et réaliste",
+    "Pleine de compassion mais réaliste",
     "Observatrice"
   ],
   "goals": [
-    "Soigner tous ceux qui passent la porte.",
-    "Tenir le temple loin de la politique. Elle y arrive de moins en moins.",
-    "Ne jamais voir une arme sortie dans son dispensaire."
+    "Elle veut soigner tous ceux qui passent la porte.",
+    "Elle voudrait que le temple reste en dehors de la politique. Elle y arrive de moins en moins.",
+    "Elle ne veut voir aucune arme sortie dans son dispensaire."
   ],
   "secrets": [
-    "Elle note dans un carnet les noms des gens que les « inspecteurs » du Thalmor ont blessés. Il est caché sous l’autel. Elle espère le donner un jour à quelqu’un qui fera payer les coupables."
+    "Le Thalmor envoie des « inspecteurs » qui interrogent les gens et les blessent. Elle écrit les noms des victimes dans un carnet, caché sous l’autel. Elle espère le donner un jour à quelqu’un qui fera payer les coupables."
   ],
   "useInPlay": [
-    "Aux scénarios 4 et 5, elle soigne une Blessure par nuit, sans jet. Elle offre aussi un lit sans demander de nom, à condition qu’on porte les seaux.",
-    "Elle peut cacher l’apprentie Sera Linne au scénario 4, ou la voleuse Kesta Rook au scénario 5. Elle n’a qu’une place."
+    "Aux scénarios 4 et 5, elle soigne une Blessure par nuit, sans jet. Elle offre aussi un lit et elle ne demande pas de nom. En échange, on porte les seaux.",
+    "Elle a une seule place pour cacher quelqu’un. Au scénario 4, le groupe peut lui confier Sera Linne, une apprentie que le Thalmor veut enlever. Au scénario 5, il peut lui confier Kesta Rook, une voleuse qui cherche à fuir le Thalmor. Si Sera est déjà là, il faudra trouver une autre cachette pour Kesta."
   ],
   "hooks": [
-    "Elle cherche quelqu’un pour porter des remèdes dans un quartier pauvre où la garde ne va plus.",
-    "Un visiteur très poli l’interroge sur ses malades, et elle voudrait savoir qui il est. C’est Vaelor, l’espion du Thalmor."
+    "Si vous cherchez une petite aventure en plus, elle a besoin de quelqu’un pour porter des remèdes dans un quartier pauvre où la garde ne va plus.",
+    "Un visiteur très poli vient lui poser des questions sur ses malades, et elle voudrait savoir qui il est. C’est Vaelor, l’espion du Thalmor qui cherche le groupe."
   ],
   "connections": [
     {
       "slug": "sister-anara",
-      "relation": "même foi",
-      "note": "Anara soigne les gens de Puits-Maigre. Elles s’écrivent souvent et ne se sont jamais vues."
+      "relation": "elles s’écrivent",
+      "note": "Anara est guérisseuse au village de Puits-Maigre, et elle sert la même déesse. Elles s’écrivent souvent, mais elles ne se sont jamais vues."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "questionnée par lui",
+      "relation": "il l’interroge",
       "note": "Il veut savoir qui elle a soigné. Elle lui donne les noms de malades déjà morts."
     },
     {
       "slug": "apprentice-sera-linne",
-      "relation": "peut la cacher",
-      "note": "Si le groupe lui amène cette jeune apprentie, elle la cache parmi ses aides. Elle lui demandera seulement si elle est blessée."
+      "relation": "elle peut la cacher",
+      "note": "Si le groupe lui amène cette jeune fille, elle la fait passer pour une de ses aides. Elle lui demande seulement si elle est blessée."
     }
   ],
   "scenarios": [

@@ -12,52 +12,52 @@
     "act": "I",
     "location": "Fort Brisegrès, la cellule d’en face"
   },
-  "summary": "S’rifa est une Khajiite, une femme-chat, et elle vit de la contrebande. Pendant des années, elle a caché ses marchandises dans le passage secret de Fort Brisegrès et payé le gardien Brolin pour qu’il ferme les yeux. Il a pris peur et l’a dénoncée. Au scénario 1, elle occupe la cellule d’en face. Elle se méfie de tout le monde, mais elle s’attache vite aux gens qui la traitent bien. Elle leur vole quand même des bricoles.",
-  "appearance": "Une Khajiite maigre d’une trentaine d’années, au pelage gris qui serait plus clair avec un bain. Elle flotte dans une veste d’homme dont elle a recousu la doublure. Elle a une oreille déchirée, de grands yeux jaunes et des mains qui touchent à tout.",
-  "voix": "Elle dit « S’rifa » au lieu de « je ». Elle se plaint beaucoup et change de sujet quand on l’embarrasse. « S’rifa a froid. Vous n’avez pas une couverture ? Rien ? » « Non mais vous avez vu l’heure ? On y va ? »",
+  "summary": "S’rifa est une contrebandière khajiite. Les Khajiits sont un peuple d’hommes-chats. Au début de la campagne, les personnages sont en prison à Fort Brisegrès, et elle est enfermée dans la cellule d’en face. Il y a un passage secret dans les murs du fort. Pendant des années, elle y a caché ses marchandises, et elle payait le gardien Brolin pour qu’il ne dise rien. Il a pris peur et il l’a dénoncée. Depuis, elle se méfie de tout le monde. Elle s’attache pourtant vite aux gens qui la traitent bien. Ça ne l’empêche pas de leur voler des petites choses.",
+  "appearance": "C’est une Khajiite maigre d’une trentaine d’années. Son pelage est gris, et il serait plus clair si elle prenait un bain. Elle porte une veste d’homme trop grande, dont elle a recousu la doublure. Elle a une oreille déchirée et de grands yeux jaunes. Elle touche à tout.",
+  "voix": "Elle ne dit jamais « je ». Elle dit « S’rifa ». Elle se plaint beaucoup et elle change de sujet quand une question la gêne. « S’rifa a froid. Vous n’avez pas une couverture ? Rien ? » « Non mais vous avez vu l’heure ? On y va ? »",
   "personality": [
     "Maligne",
-    "Opportuniste",
-    "Courageuse quand elle est acculée"
+    "Toujours prête à saisir une occasion",
+    "Courageuse quand elle n’a plus le choix"
   ],
   "goals": [
-    "Sortir du fort vivante, avec quelque chose qui se vend cher.",
-    "Ne plus se faire dénoncer. On lui a déjà fait le coup plusieurs fois. Au premier soupçon, elle quitte le groupe."
+    "Elle veut sortir du fort vivante, si possible avec quelque chose qui se vend cher.",
+    "On l’a déjà dénoncée plusieurs fois et elle ne veut plus que ça arrive. Si elle croit que le groupe va la trahir, elle s’en va."
   ],
   "secrets": [
-    "Trois semaines avant l’attaque, elle a trouvé le dossier du Thalmor et recopié sa carte, qui mène à l’Airain creux. Elle croyait à un trésor. La copie est cousue dans sa veste, et elle a tout remis en place.",
-    "Elle a lu les deux autres feuilles. L’une est une longue liste de pièces de machines livrées près d’Alinor. Dans l’autre, un certain Vaelion Sul ordonne de faire taire les gens qui l’ont lue.",
-    "Elle a déjà transporté des caisses avec ce cachet. Deux personnes posaient des questions dessus, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle."
+    "Trois semaines avant l’évasion, elle se promenait la nuit dans le fort et elle est tombée sur trois feuilles volées au Thalmor, le parti des Hauts-Elfes. On les appelle « le dossier ». L’une d’elles est une carte qui mène à une ruine, l’Airain creux. Elle a cru à un trésor et elle l’a recopiée. La copie est cousue dans sa veste. Si les joueurs perdent le dossier, cette copie leur permet de continuer l’aventure.",
+    "Elle a lu les deux autres feuilles et elle peut les raconter. L’une est une longue liste de morceaux de machines, livrés près d’Alinor, la capitale des Hauts-Elfes. L’autre ordonne de faire taire tous ceux qui ont lu ces papiers. Elle est signée Vaelion Sul. C’est le grand méchant de la campagne, et les joueurs ne le connaissent pas encore.",
+    "Le dossier était fermé par un cachet, trois plumes autour d’un œil. Elle a déjà transporté des caisses avec ce dessin. Elle connaît deux personnes qui posaient des questions dessus, Celinne Fairmont à Haltevoie et Salim Jarin à Sentinelle."
   ],
   "useInPlay": [
-    "Au scénario 1, elle prête son épingle contre une promesse : ouvrir sa cellule juste après. Si on la trompe, elle s’en souvient.",
-    "Au scénario 2, elle guide le groupe dans les collines. Quand on parle du dossier, elle touche sa doublure et change de sujet.",
-    "Elle ne donne jamais rien, elle échange. Pour la carte ou pour les deux noms, elle veut une promesse dite à voix haute. Une seule suffit pour tout."
+    "Au scénario 1, elle prête une épingle au groupe pour ouvrir sa cellule. En échange, il doit ouvrir la sienne juste après. S’il ne le fait pas, elle s’en souviendra.",
+    "Au scénario 2, elle guide le groupe dans la montagne. Quand quelqu’un parle du dossier, faites-la toucher la doublure de sa veste et changer de sujet. Un joueur attentif comprendra qu’elle cache quelque chose.",
+    "Elle ne donne jamais rien, elle échange. Pour montrer sa carte ou pour donner les deux noms, elle veut qu’on lui promette un service à voix haute. Une seule promesse suffit pour les deux."
   ],
   "hooks": [
-    "Elle réclame sa faveur au scénario 8. Il existe une feuille d’arrestation à son nom, et elle veut qu’on la brûle.",
-    "Aux adieux du scénario 3, elle vole un petit objet à un personnage. Elle vient le rendre au scénario 15, affreusement gênée."
+    "Elle vient réclamer son service au scénario 8. À la capitale, il existe un papier qui permet à n’importe quel soldat de l’arrêter. Elle demande au groupe de le trouver et de le brûler.",
+    "Quand elle dit au revoir au groupe, à la fin du scénario 3, elle vole un petit objet à un personnage. Notez lequel. Elle vient le rendre au scénario 15, affreusement gênée."
   ],
   "connections": [
     {
       "slug": "mara-lys",
-      "relation": "connaissance",
-      "note": "Elle dort souvent au Seau percé et en connaît toutes les cachettes."
+      "relation": "une aubergiste qu’elle connaît bien",
+      "note": "Mara-Lys tient le Seau percé, l’auberge du village de Puits-Maigre. S’rifa y dort souvent et elle en connaît toutes les cachettes."
     },
     {
       "slug": "warden-brolin",
-      "relation": "ancien complice",
-      "note": "Elle le payait et il l’a dénoncée. Elle lui en veut beaucoup."
+      "relation": "le gardien qui l’a trahie",
+      "note": "Elle le payait, et il l’a dénoncée quand même. Elle lui en veut beaucoup."
     },
     {
       "slug": "riven-sloane",
-      "relation": "concurrent",
-      "note": "Ils se volent des acheteurs, mais ils se dépannent en cas d’ennuis."
+      "relation": "son concurrent",
+      "note": "Ce faussaire fait aussi de la contrebande. Ils se volent des clients, mais ils s’entraident en cas d’ennuis."
     },
     {
       "slug": "caravan-master-razzir",
-      "relation": "le connaît de réputation",
-      "note": "Ce marchand transporte des fugitifs et fait payer cher son silence."
+      "relation": "elle a entendu parler de lui",
+      "note": "Ce marchand khajiit cache des fugitifs dans ses chariots, et il fait payer cher son silence."
     }
   ],
   "tags": [
@@ -78,6 +78,6 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Griffes et lame courte. Préfère fuir, et y arrive."
+    "note": "Elle se bat avec ses griffes et un couteau. Elle préfère s’enfuir, et en général elle y arrive."
   }
 }

@@ -11,52 +11,52 @@
     "act": "II",
     "location": "Sentinelle (quais et comptoirs)"
   },
-  "summary": "Salim fait passer les marchandises des caravanes aux bateaux de Sentinelle, comme son père avant lui. Si l’acte II se passe à Sentinelle, le groupe lui apporte le dossier d’Ammar au scénario 4. Salim comprend alors quelles caisses il a laissées passer sur son quai. Il a honte et il aide de bon cœur.",
-  "appearance": "Un Rougegarde corpulent d’une cinquantaine d’années, qui remplit la pièce dès qu’il entre. Deux de ses bagues lui servent de sceau. Pour lire un papier, il le tient à bout de bras et plisse les yeux.",
-  "voix": "Il parle fort, embrasse les gens et offre à boire avant d’écouter. « Asseyez-vous, asseyez-vous ! Vous avez mangé, au moins ? » Dès qu’on parle d’argent ou de danger, il baisse la voix et devient très précis.",
+  "summary": "Salim est un marchand du port de Sentinelle. Il fait passer les marchandises des caravanes aux bateaux, comme son père avant lui. Il peut aider les personnages à lire la carte qu’ils ont sur eux, celle d’une vieille ruine appelée l’Airain creux. Si les joueurs ont choisi Sentinelle pour l’acte II, ils le rencontrent au scénario 4. S’ils ont choisi Haltevoie, c’est Celinne Fairmont qui joue son rôle. En regardant leurs papiers, Salim comprend qu’il a laissé passer des caisses du Thalmor sur son propre quai. Il a honte, et il aide le groupe de bon cœur.",
+  "appearance": "C’est un Rougegarde corpulent d’une cinquantaine d’années, qui remplit la pièce dès qu’il entre. Il porte plusieurs bagues, et deux d’entre elles lui servent à cacheter ses lettres. Il voit mal de près. Pour lire un papier, il le tient à bout de bras et il plisse les yeux.",
+  "voix": "Il parle fort, il embrasse les gens et il leur offre à boire avant de les écouter. « Asseyez-vous, asseyez-vous ! Vous avez mangé, au moins ? » Dès qu’on parle d’argent ou de danger, il baisse la voix et il devient très précis.",
   "personality": [
     "Pratique",
     "Prudent",
-    "Généreux quand c’est malin"
+    "Généreux quand c’est malin de l’être"
   ],
   "goals": [
-    "Garder ses routes ouvertes. Une vingtaine de familles en vivent.",
-    "En savoir toujours un peu plus que les patrouilles et les grandes Maisons.",
-    "Tirer un bénéfice de cette affaire sans y laisser la vie."
+    "Il veut garder ses routes ouvertes, parce qu’une vingtaine de familles en vivent.",
+    "Il aime savoir les choses avant les patrouilles et avant les grandes familles de la ville.",
+    "Si cette histoire peut lui rapporter un peu d’argent, tant mieux. Il veut surtout en sortir vivant."
   ],
   "secrets": [
-    "Il y a quelques mois, il a signé pour des caisses de chaudrons sans les ouvrir. C’étaient des pièces dwemers achetées par le Thalmor, l’ennemi juré de sa ville. Si cela se savait, on le jugerait comme un traître.",
-    "Il loue l’entrepôt des Trois Jarres à une société qui n’existe pas. Il s’en est aperçu et il touche toujours le loyer. Le Thalmor y tient sa réunion secrète du scénario 4.",
-    "Il a l’autre moitié du bâtonnet d’os d’Ammar. Un jour, les lettres d’Ammar se sont arrêtées. Salim a peur qu’il ait donné son nom et se fait passer pour absent."
+    "Il y a quelques mois, il a signé pour des caisses de chaudrons sans les ouvrir. En fait, elles contenaient de vieilles pièces de machines achetées par le Thalmor, le parti qui gouverne les Hauts-Elfes. À Sentinelle, on déteste le Thalmor depuis la guerre. Si ça se savait, on jugerait Salim comme un traître.",
+    "Il loue un entrepôt, les Trois Jarres, à une maison de commerce. Il a découvert qu’elle n’existait pas, mais il continue à toucher le loyer. C’est là que le Thalmor tient la réunion secrète que le groupe ira espionner au scénario 4.",
+    "Il écrivait à Ammar al-Rihad, le comptable qui a volé des papiers secrets au Thalmor. Ils ne se sont jamais vus, mais Ammar lui avait envoyé la moitié d’un petit bâton en os. Les personnages ont l’autre moitié. Un jour, les lettres se sont arrêtées. Salim a peur qu’Ammar ait donné son nom, alors il fait dire partout qu’il est en voyage."
   ],
   "useInPlay": [
-    "À Sentinelle, il est le contact du groupe et lui explique le dossier. Pour gagner sa confiance, il faut un jet de Discours ou de Savoir DD 13, avec +2 si on lui montre le bâtonnet.",
-    "Il propose de cacher les feuilles dans un chargement de sel. On peut fouiller les personnages, on ne trouvera rien. Il les rend à la fin du scénario 5, sous une couche de dattes.",
-    "Si les personnages donnent son nom au Thalmor, il risque la prison. La libraire Nahla sort alors les feuilles du sel et prend sa place jusqu’au scénario 8."
+    "À Sentinelle, c’est lui qui explique au groupe les papiers volés par Ammar, qu’on appelle « le dossier ». Il faut d’abord gagner sa confiance, avec un jet de Discours ou de Savoir DD 13. Si les personnages lui montrent leur moitié du petit bâton en os, ils ont +2.",
+    "Il propose de cacher les papiers dans un chargement de sel. Si on fouille les personnages, on ne trouvera rien. Il les leur rend à la fin du scénario 5, sous une couche de dattes.",
+    "Si les personnages se font interroger et donnent son nom, des soldats viennent l’arrêter. La libraire Nahla sort alors les papiers du sel et elle le remplace jusqu’au scénario 8."
   ],
   "hooks": [
-    "À la fin du scénario 5, il fournit des mules, des cordes et des vivres. Le voyage jusqu’à l’Airain creux se fait sans aucun jet."
+    "À la fin du scénario 5, il offre au groupe des mules, des cordes et des vivres. Grâce à lui, le voyage jusqu’à l’Airain creux se fait sans aucun jet."
   ],
   "connections": [
     {
       "slug": "caravan-master-razzir",
-      "relation": "en affaires",
-      "note": "Ils sont amis autant qu’associés. Quand une route devient dangereuse, le premier qui l’apprend prévient l’autre."
+      "relation": "ils travaillent ensemble",
+      "note": "Ra’zzir conduit des caravanes, et ils sont aussi amis. Quand une route devient dangereuse, le premier qui l’apprend prévient l’autre."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "surveillé par lui",
-      "note": "Vaelor se fait passer pour un acheteur d’antiquités et fait surveiller son quai. Il paie toujours trop cher, et Salim s’en méfie."
+      "relation": "il est surveillé par lui",
+      "note": "Vaelor est un espion du Thalmor. Il se fait passer pour un acheteur d’antiquités et il fait surveiller le quai. Salim ne sait pas qui il est, mais il s’en méfie, parce que cet homme paie toujours trop cher."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
-      "relation": "en affaires",
+      "relation": "ils font des affaires ensemble",
       "note": "Ils se rendent service. Elle connaît les gens, et lui connaît les bateaux."
     },
     {
       "slug": "guide-yara-stonepath",
-      "relation": "la recommande",
-      "note": "Il envoie à cette guide de montagne les voyageurs qui veulent éviter les routes."
+      "relation": "il lui envoie des clients",
+      "note": "Yara est guide de montagne. Il lui envoie les voyageurs qui veulent éviter les routes."
     }
   ],
   "scenarios": [

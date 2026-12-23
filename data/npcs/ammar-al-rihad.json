@@ -11,53 +11,53 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots puis la cour"
   },
-  "summary": "Ammar tenait les comptes d’un marchand de Sentinelle. Il a vu des Hauts-Elfes acheter au prix de l’or de vieilles pièces de machines dwemers. Il a volé trois feuilles et les a portées à l’Empire, persuadé qu’on le remercierait. Le conseiller Daro a eu peur d’une guerre et l’a fait enfermer en secret à Fort Brisegrès.",
-  "appearance": "Un Rougegarde d’une quarantaine d’années, très amaigri, voûté comme devant un pupitre. Sa chemise a été blanche. Il gratte sans arrêt sa barbe de prisonnier, lui qui s’est toujours rasé.",
+  "summary": "Ammar tenait les comptes d’un marchand à Sentinelle, un grand port. Un jour, il a vu des Hauts-Elfes acheter au prix de l’or de vieux morceaux de machines. Ces machines viennent des Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années. Il a trouvé ça louche. Il a volé trois feuilles qui prouvaient ces achats et il les a apportées à l’Empire, en pensant qu’on le remercierait. Mais l’Empire a eu peur que la guerre recommence avec les Hauts-Elfes, et il l’a enfermé en secret dans une vieille prison, Fort Brisegrès. Les personnages le rencontrent là, au scénario 1.",
+  "appearance": "C’est un Rougegarde d’une quarantaine d’années. Il a beaucoup maigri en prison, et il se tient voûté comme s’il était encore à son bureau. Sa chemise a été blanche. Il s’est toujours rasé de près, alors sa barbe de prisonnier le gêne et il la gratte sans arrêt.",
   "voix": "Il parle vite et bien, puis il s’excuse d’avoir été trop long. « Attendez, je reprends dans l’ordre, sinon vous n’allez rien comprendre. » « Pardon. Vous disiez ? »",
   "personality": [
-    "Scrupuleux",
+    "Très consciencieux",
     "Méfiant",
     "Incapable de se taire devant une injustice"
   ],
   "goals": [
-    "Confier ce qu’il sait à quelqu’un qui osera s’opposer au Thalmor. Il aimerait aussi rester en vie.",
-    "Protéger ses deux correspondants. Même prisonnier, il ne donnera jamais leurs noms."
+    "Il veut raconter ce qu’il sait à quelqu’un qui osera s’opposer au Thalmor, le parti qui gouverne les Hauts-Elfes. Il aimerait aussi rester en vie.",
+    "Il veut protéger les deux amis à qui il écrivait au sujet de ces achats. Même si on l’interroge, il ne donnera jamais leurs noms au Thalmor."
   ],
   "secrets": [
-    "Il sait que toutes les pièces partent vers un même chantier, près d’Alinor. Il ignore ce qu’on y construit. C’est le Numidium, un géant de métal.",
-    "Il écrivait à Celinne Fairmont, archiviste à Haltevoie, et à Salim Jarin, courtier sur le port de Sentinelle. Il ne les a jamais vus.",
-    "Il cache dans sa manche la moitié d’un bâtonnet d’os. L’autre est chez le contact de la ville que les joueurs choisiront. Quand les deux morceaux s’emboîtent, on sait qu’on parle à un ami."
+    "Il sait que tous les morceaux de machines partent vers un même chantier, près d’Alinor, la capitale des Hauts-Elfes. Il ne sait pas ce qu’on y construit. Vous, vous le savez : c’est le Numidium, un géant de métal capable d’écraser une ville. Gardez-le pour vous.",
+    "Ses deux amis s’appellent Celinne Fairmont et Salim Jarin. Celinne est archiviste dans la ville de Haltevoie, et Salim est marchand sur le port de Sentinelle. Ammar leur a écrit pendant des mois, mais il ne les a jamais vus.",
+    "Il cache dans sa manche la moitié d’un petit bâton en os. À l’acte II, les joueurs iront voir Celinne ou Salim, et la personne qu’ils auront choisie aura l’autre moitié. Si les deux morceaux s’emboîtent, elle saura que le groupe vient de la part d’Ammar."
   ],
   "useInPlay": [
-    "Au scénario 1, le Thalmor le tient à genoux au milieu de la cour et il appelle à l’aide. Laissez les joueurs décider ce qu’ils risquent pour un inconnu.",
-    "S’ils l’ont sauvé, il marche avec eux au scénario 2, lentement, avec deux côtes cassées. Si le groupe est capturé cette nuit-là, les soldats emmènent Ammar et on ne le revoit pas.",
-    "Au scénario 3, s’il est libre, il raconte toute son histoire et donne les deux noms. Puis il part caché dans un chariot du marchand Ra’zzir.",
-    "Quand le Thalmor l’emmène, il laisse tomber son bâtonnet d’os aux pieds du groupe. S’rifa ou le faussaire Riven Sloane donneront les deux noms à sa place."
+    "Au scénario 1, le Thalmor attaque la prison pour le reprendre. Quand les personnages arrivent dans la cour, il est à genoux entre des soldats et il les appelle à l’aide. Ils ne le connaissent pas. Laissez les joueurs décider ce qu’ils veulent risquer pour lui.",
+    "S’ils l’ont sauvé, il s’enfuit avec eux dans la montagne au scénario 2. Il marche lentement, parce qu’il a deux côtes cassées. Si le groupe se fait capturer cette nuit-là, les soldats emmènent Ammar et on ne le revoit pas pendant l’aventure.",
+    "S’il est toujours là au scénario 3, il raconte toute son histoire et il donne les noms de ses deux amis. Ensuite, il part se cacher dans un chariot de Ra’zzir, un marchand qui voyage en caravane.",
+    "Si le Thalmor l’emmène, il laisse tomber son petit bâton en os devant les personnages. Au scénario 3, c’est quelqu’un d’autre qui leur donne les deux noms : S’rifa, une contrebandière évadée avec eux, ou Riven Sloane, un faussaire."
   ],
   "hooks": [
-    "Libre, il vient au scénario 15 rechercher sa moitié de bâtonnet, et il reste dîner.",
-    "Prisonnier, il est interrogé à Alinor et ne dit rien de ses amis. Au scénario 15, son nom est sur la liste des prisonniers libérés."
+    "S’il est resté libre, il vient voir les personnages au scénario 15, un an après la fin de l’aventure. Il vient rechercher sa moitié du petit bâton en os, et il reste dîner.",
+    "S’il a été emmené, on l’interroge à Alinor, mais il ne dit rien sur ses amis. Au scénario 15, son nom est sur la liste des prisonniers libérés."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
-      "relation": "traqué par",
-      "note": "Elle attaque le fort et le veut vivant, pour savoir à qui il a parlé."
+      "relation": "elle veut le capturer",
+      "note": "Larethil commande les soldats qui attaquent la prison. Elle le veut vivant, pour savoir à qui il a parlé."
     },
     {
       "slug": "captain-rorik-varo",
-      "relation": "détenu de",
-      "note": "Le capitaine a l’ordre de le cacher. Son nom n’est pas sur le registre des prisonniers."
+      "relation": "il est son prisonnier",
+      "note": "Varo commande la prison. Il a l’ordre de cacher Ammar, et il n’a même pas le droit d’écrire son nom sur le registre."
     },
     {
       "slug": "caravan-master-razzir",
-      "relation": "passager de",
-      "note": "S’il est libre au scénario 3, il quitte Puits-Maigre sous les tapis de ce marchand. Ra’zzir est ravi d’emmener un homme qui sait compter."
+      "relation": "il se cache dans son chariot",
+      "note": "Si Ammar est libre au scénario 3, il quitte le village caché sous les tapis de ce marchand. Ra’zzir est ravi d’emmener quelqu’un qui sait compter."
     },
     {
       "slug": "operative-elyndor",
-      "relation": "visé par lui",
-      "note": "À Sentinelle, Ammar a entendu cet espion négocier derrière une porte. Il reconnaîtrait sa voix, et Elyndor le sait."
+      "relation": "il reconnaîtrait sa voix",
+      "note": "À Sentinelle, Ammar a entendu cet espion du Thalmor négocier derrière une porte. Elyndor le sait et il aimerait bien le faire taire."
     }
   ],
   "tags": [
@@ -77,6 +77,6 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Affaibli, il n’attaque que si on lui donne une arme."
+    "note": "Il est très affaibli. Il n’attaque que si on lui donne une arme."
   }
 }

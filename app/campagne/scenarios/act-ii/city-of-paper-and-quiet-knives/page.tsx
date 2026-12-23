@@ -6,6 +6,7 @@ import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
 import { Choix } from '@/components/Choix'
+import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPage } from '@/components/ScenarioPage'
@@ -17,545 +18,476 @@ export default function Page() {
     <ScenarioPage id="act-ii/city-of-paper-and-quiet-knives">
       <BookSection title="L’essentiel">
         <p>
-          Après dix jours de route, les personnages arrivent dans une grande ville, Haltevoie ou Sentinelle. Ils ont sur
-          eux une carte volée au Thalmor, le parti des Hauts-Elfes. Elle mène à une ruine, mais ils n’arrivent pas à la
-          lire. Une seule personne en ville saurait le faire, et elle se cache.
+          Après dix jours de route, les personnages arrivent dans une grande ville. Ils ont sur eux une carte volée aux Hauts-Elfes. Elle mène à une vieille ruine perdue dans la montagne, mais elle est pleine de chiffres et de signes qu’ils ne comprennent pas. Une seule personne en ville saurait la lire, et cette personne a tellement peur qu’elle se cache.
         </p>
         <p>
-          Il faut la trouver, gagner sa confiance, puis aller écouter une réunion secrète du Thalmor. Les joueurs y
-          apprendront que l’ennemi part bientôt piller cette ruine, l’Airain creux.
+          Les personnages vont donc devoir la trouver et gagner sa confiance. Elle leur lira la carte, puis elle leur parlera d’une réunion secrète que les Hauts-Elfes tiennent le lendemain soir. Le groupe ira écouter, et il apprendra que l’ennemi s’apprête à aller fouiller la même ruine.
         </p>
         <p>
-          Pendant trois jours, ils hésiteront entre poser une question de plus et rentrer se cacher. S’ils prennent des
-          risques, ils en apprennent plus sur le Thalmor. S’ils sont maladroits, c’est le Thalmor qui en apprend plus
-          sur eux.
+          Tout ça dure trois jours, et pendant ces trois jours, on les cherche. Chaque fois qu’ils poseront une question, ils en sauront un peu plus, mais ils risqueront aussi de se faire remarquer. C’est ce qui fait le sel du chapitre.
         </p>
       </BookSection>
 
-      <BookSection title="Un dossier que personne ne sait lire">
+      <BookSection title="Ce que les joueurs ne savent pas">
         <p>
-          Au village de Puits-Maigre, les personnages ont appris le nom d’une personne de confiance dans cette ville.
-          Nous l’appellerons le contact. <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, le comptable qui a volé le
-          dossier, lui écrivait tous les mois, mais ils ne se sont jamais vus.
+          D’abord, un petit rappel. Les Hauts-Elfes sont gouvernés par un parti, le Thalmor. Il achète en secret des morceaux de très vieilles machines, et il s’en sert pour reconstruire un géant de métal, le Numidium. Un comptable, <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, a découvert ces achats. Il a volé trois feuilles qui les prouvaient.
         </p>
         <p>
-          Faites l’inventaire avec les joueurs. Le dossier compte trois feuilles : une liste de pièces de machines
-          dwemers, la carte de l’Airain creux et l’ordre de faire taire tous les lecteurs. Les Dwemers sont un peuple
-          d’ingénieurs disparu depuis des milliers d’années.
+          Au premier scénario, le Thalmor a attaqué Fort Brisegrès, la prison où l’on gardait Ammar et ses feuilles. Les personnages y étaient enfermés, eux aussi, et ils se sont évadés cette nuit-là. Le Thalmor les recherche parce qu’ils savent ce qu’il y a sur ces feuilles.
         </p>
         <p>
-          L’étui est fermé par un cachet de cire qui montre trois plumes autour d’un œil. Si le groupe a perdu le
-          dossier, il lui reste au moins la copie de la carte, faite par S’rifa, la contrebandière du fort.
+          La justicière qui les poursuivait, Larethil, les a laissés filer. Ses chefs l’ont rappelée pour la punir, et ils ont confié l’affaire à l’<Pnj slug="agent-vaelor">espion Vaelor</Pnj>. C’est un jeune Haut-Elfe très poli, qui vivait déjà en ville. Il ne court après personne. Il s’est dit que des gens avec des papiers pareils viendraient forcément les faire lire ici, et il les attend.
         </p>
         <p>
-          Les personnages ont aussi la moitié d’un bâtonnet d’os. Le contact garde l’autre, qu’Ammar lui avait envoyée
-          avec sa première lettre.
+          En attendant, il fait tous les jours le tour des aubergistes, des guérisseurs et des marchands, et il leur demande s’ils ont vu passer des inconnus. Il veut récupérer les trois feuilles. Si le Thalmor les a déjà reprises, il cherche la copie de la carte, et il veut savoir qui d’autre l’a lue.
+        </p>
+      </BookSection>
+
+      <BookSection title="Avant de commencer">
+        <p>
+          Demandez aux joueurs ce que leurs personnages ont dans leurs sacs. Selon ce qui s’est passé dans les premiers scénarios, ils n’ont pas tous les mêmes papiers.
         </p>
         <p>
-          Au Thalmor, un nouveau chasseur a repris l’affaire. La justicière Larethil, qui a brûlé le fort, a laissé
-          filer les évadés, et ses chefs l’ont rappelée pour la punir. <Pnj slug="agent-vaelor">L’espion Vaelor</Pnj> la
-          remplace. Il est jeune, très poli, et il vivait déjà en ville.
+          <strong>Ils ont peut-être le dossier.</strong> C’est l’étui en cuir où sont rangées les trois feuilles d’Ammar. La première est une longue liste de pièces de machines. La deuxième est la carte d’une ruine qui s’appelle l’Airain creux. La troisième est un ordre : il faut faire taire tous ceux qui ont lu ces papiers. L’étui est fermé par un cachet de cire, et sur ce cachet, on voit trois plumes autour d’un œil.
         </p>
         <p>
-          Il s’est dit que des gens avec un dossier pareil viendraient forcément poser des questions en ville. Alors il
-          fait le tour des aubergistes, des guérisseurs et des marchands.
+          <strong>Sinon, ils ont une copie de la carte.</strong> Elle vient de S’rifa, une contrebandière qui était en prison avec eux. S’rifa avait recopié la carte en cachette, avant l’attaque.
         </p>
         <p>
-          Il veut reprendre le dossier. Si le Thalmor l’a déjà récupéré, Vaelor cherche les copies et les noms des gens
-          qui les ont lues.
+          <strong>Ils ont aussi la moitié d’un petit bâton en os.</strong> Il est à Ammar. Il l’avait fendu en deux, et il avait envoyé l’autre moitié à une personne de confiance, ici, en ville. Si les deux morceaux s’emboîtent, cette personne saura que le groupe vient de la part d’Ammar.
         </p>
-        <RuleBox title="L’Attention" label="Règle">
+        <p>
+          C’est elle que les personnages viennent voir. Son nom dépend de la ville que les joueurs ont choisie, alors dans tout le chapitre, on l’appellera « le contact ». Ammar et le contact s’écrivaient tous les mois, mais ils ne se sont jamais rencontrés.
+        </p>
+        <RuleBox title="Ce que le Thalmor sait du groupe" label="Règle">
           <p>
-            C’est un compteur de 0 à 6, à poser bien en vue sur la table. Il mesure ce que le Thalmor sait du groupe.
+            Pendant ce chapitre et le suivant, vous allez compter les points d’Attention. C’est un chiffre qui va de 0 à 6. Plus il est haut, plus Vaelor est près de trouver les personnages. Écrivez-le sur une feuille que tout le monde peut voir, pour que les joueurs sachent où ils en sont.
           </p>
           <p>
-            <strong>Au départ.</strong> 0, ou 1 si le bilan du scénario 3 le dit. Ajoutez 1 si le groupe se promène avec
-            des armes ou des habits de la Légion, l’armée de l’Empire.
+            <strong>Au départ,</strong> le groupe a 0 point. Il en a 1 si le Thalmor connaît déjà les visages des personnages, c’est noté à la fin du scénario 3. Ajoutez encore 1 si le groupe se promène en ville avec des armes, ou avec des habits de la Légion, l’armée de l’Empire.
           </p>
           <p>
-            <strong>À chaque jet raté en ville.</strong> +1, même si le jet est raté de peu. Quand un choix annonce déjà ce +1, ne le comptez pas deux fois. Les jets de combat et d’interrogatoire ne comptent pas.
+            <strong>Chaque jet raté en ville</strong> ajoute 1 point, même s’il est raté de peu. Certains choix vous disent déjà d’ajouter 1 point quand on rate. Dans ce cas, comptez-le une seule fois. Les jets faits pendant un combat ou un interrogatoire n’ajoutent rien.
           </p>
           <p>
-            <strong>À 3.</strong> Vaelor a leur description. L’aubergiste n’a soudain plus de chambre, mais on peut
-            encore dormir au dispensaire de Maren. Le contact, lui, donne désormais ses rendez-vous dans une cave (C sur
-            le plan).
+            <strong>À 3 points,</strong> Vaelor a leur description. L’aubergiste dit soudain qu’il n’a plus de chambre, et il faut aller dormir chez Maren, la guérisseuse de la ville. Le contact devient très prudent lui aussi, et il ne veut plus les voir que dans la cave de la librairie.
           </p>
           <p>
-            <strong>À 6.</strong> Vaelor les fait arrêter. Jouez « Face à l’inquisiteur », puis redescendez à 3.
+            <strong>À 6 points,</strong> Vaelor les fait arrêter. Jouez la partie « Si le groupe se fait arrêter », plus bas sur cette page, puis redescendez à 3.
           </p>
           <p>
-            <strong>Pour la faire baisser.</strong> On retire 1 en changeant de tenue et d’auberge, 1 en payant
-            quelqu’un pour corriger un registre ou une description, et 1 en restant caché une journée entière. Chaque
-            moyen ne marche qu’une fois.
+            <strong>On peut aussi faire baisser ce chiffre.</strong> Le groupe perd 1 point s’il change de vêtements et d’auberge. Il en perd 1 s’il paie quelqu’un pour corriger un registre ou une description, et 1 s’il reste caché une journée entière. Chacun de ces trois moyens ne marche qu’une fois.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Deux villes au bout de la route">
+      <BookSection title="Haltevoie ou Sentinelle">
         <p>
-          Vous ne jouez qu’une seule ville, celle que le groupe a choisie à la fin du scénario 3. Gardez sa colonne sous
-          les yeux et oubliez l’autre. Quand le texte dit « le contact », lisez Celinne ou Salim.
+          À la fin du scénario 3, les joueurs ont choisi dans quelle ville aller. L’histoire est presque la même dans les deux, il y a seulement quelques différences. Lisez la partie qui vous concerne et sautez l’autre.
         </p>
-        <div className="table-wrap">
-          <table className="stat-table">
-            <thead>
-              <tr>
-                <th />
-                <th>Haltevoie, en Hauteroche</th>
-                <th>Sentinelle, en Lenclume</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Le contact</td>
-                <td>Celinne Fairmont, archiviste</td>
-                <td>Salim Jarin, courtier</td>
-              </tr>
-              <tr>
-                <td>Où il travaille (8 sur le plan)</td>
-                <td>Les archives, sur la colline</td>
-                <td>Son comptoir, sur le quai</td>
-              </tr>
-              <tr>
-                <td>Le Thalmor en ville</td>
-                <td>Depuis la paix, il a le droit d’enquêter. La garde est obligée de l’aider et personne n’ose protester.</td>
-                <td>Il est interdit depuis la guerre. Ses espions se font passer pour des acheteurs d’antiquités.</td>
-              </tr>
-              <tr>
-                <td>Ce qui ouvre les portes</td>
-                <td>Un faux papier donne +2 en Discours. Un faux découvert coûte 2 points d’Attention.</td>
-                <td>Un pot-de-vin donne +2 en Discours. Mais la première fois que l’Attention arrive à 3, l’homme qu’on a payé bavarde : +1.</td>
-              </tr>
-              <tr>
-                <td>La rumeur du jour</td>
-                <td>Le Thalmor a réservé neuf rayons de livres en une nuit, sur les Dwemers et sur les lunes.</td>
-                <td>Des étrangers paient la ferraille dwemer au poids de l’argent et menacent ceux qui refusent de vendre.</td>
-              </tr>
-              <tr>
-                <td>La réunion (9 sur le plan)</td>
-                <td>Chez le traducteur Marelle, rue des Relieurs</td>
-                <td>L’entrepôt des Trois Jarres, sur le quai</td>
-              </tr>
-              <tr>
-                <td>L’interrogatoire (D sur le plan)</td>
-                <td>Une salle d’audience, avec un greffier</td>
-                <td>La cale d’un bateau à quai</td>
-              </tr>
-              <tr>
-                <td>Une cachette pour le dossier</td>
-                <td>Celinne le recopie dans la nuit</td>
-                <td>Salim le cache dans un chargement de sel</td>
-              </tr>
-              <tr>
-                <td>Pourquoi la borne sept est introuvable</td>
-                <td>Le registre des bornes est parti avec les livres du Thalmor</td>
-                <td>Les caravanes ne prennent plus cette route depuis l’époque du grand-père de Salim</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+
+        <BookHeading>Si vous jouez à Haltevoie</BookHeading>
         <p>
-          À Haltevoie, la rumeur vient de <Pnj slug="scribe-pellan-wyr">Pellan Wyr</Pnj>, un scribe des archives qui
-          râle après ses neuf rayons. Si les joueurs se demandent ce que les lunes viennent faire là, laissez-les
-          chercher. La réponse viendra plus tard. À Sentinelle, tous les marchands du port racontent l’histoire de la
-          ferraille.
+          Haltevoie est une ville de la province de Hauteroche, qui appartient à l’Empire. Le contact s’appelle <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>. Elle est archiviste, et elle travaille en haut de la colline, au nord de la ville.
         </p>
+        <p>
+          L’Empire a perdu une guerre contre les Hauts-Elfes, et il a signé la paix. Depuis, le Thalmor a le droit d’enquêter ici. Il se promène en plein jour, la garde est obligée de l’aider et personne n’ose protester.
+        </p>
+        <p>
+          Dans cette ville, on vous demande des papiers pour tout. Un faux papier donne donc +2 aux jets de Discours. Mais si quelqu’un s’aperçoit qu’il est faux, le groupe prend 2 points d’Attention.
+        </p>
+        <p>
+          Le premier jour, faites entendre une rumeur aux joueurs. <Pnj slug="scribe-pellan-wyr">Pellan Wyr</Pnj>, un scribe des archives, râle contre le Thalmor devant tous ceux qui veulent l’écouter. En une nuit, on lui a réservé neuf rayons de livres, et il n’a plus le droit d’y toucher. Ils parlent tous des Dwemers ou des lunes. Les Dwemers sont le peuple qui a construit les vieilles machines, et il a disparu depuis des milliers d’années. Si les joueurs demandent ce que les lunes viennent faire là, laissez-les chercher. Ils l’apprendront dans les scénarios suivants.
+        </p>
+
+        <BookHeading>Si vous jouez à Sentinelle</BookHeading>
+        <p>
+          Sentinelle est un grand port de Lenclume, le pays des Rougegardes. Le contact s’appelle <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>. Il est courtier, c’est-à-dire qu’il fait passer les marchandises des caravanes aux bateaux. Son comptoir est sur le quai, au nord de la ville.
+        </p>
+        <p>
+          Ici, on déteste les Hauts-Elfes, et le Thalmor est interdit depuis la guerre. Ses espions se font passer pour des acheteurs d’antiquités.
+        </p>
+        <p>
+          Dans cette ville, tout s’achète. Si le groupe glisse une pièce à quelqu’un, il a +2 à son jet de Discours. Le problème, c’est que les gens qu’on a payés parlent aussi aux autres. La première fois que l’Attention arrive à 3, l’un d’eux bavarde, et vous ajoutez 1 point de plus.
+        </p>
+        <p>
+          Le premier jour, faites entendre une rumeur aux joueurs. Tous les marchands du port la racontent. Des étrangers achètent de la vieille ferraille dwemer, et ils la paient aussi cher que de l’argent. Les Dwemers sont le peuple qui a construit les vieilles machines, et il a disparu depuis des milliers d’années. Quand un marchand refuse de vendre, ces étrangers le menacent.
+        </p>
+
         <Autrement titre="Si le groupe dénonce un espion du Thalmor en pleine rue">
           <p>
-            À Haltevoie, la garde arrête le personnage qui a crié. Les autres devront s’excuser et payer pour le faire
-            sortir.
+            À Haltevoie, c’est une mauvaise idée. La garde arrête le personnage qui a crié. Pour le faire sortir, les autres doivent s’excuser et payer.
           </p>
           <p>
-            À Sentinelle, la foule poursuit l’espion jusqu’aux remparts et il quitte la ville. Attention +2. La nuit
-            suivante, deux soldats du Thalmor en civil attaquent le groupe pour le venger.
+            À Sentinelle, la foule court après l’espion jusqu’aux remparts, et il quitte la ville. Mais tout le monde a vu les personnages, et l’Attention monte de 2. La nuit suivante, deux soldats du Thalmor habillés en civil viennent les attaquer pour se venger.
           </p>
         </Autrement>
       </BookSection>
 
-      <BookSection title="Sous les remparts de la grande ville">
+      <BookSection title="La ville et les trois jours à venir">
         <p>
-          On entre par la porte du sud (1) et la Grande Rue monte jusqu’à la place du marché (2). L’auberge de la
-          Lanterne sourde (3) donne sur la place. La boutique de Lysa (4) est dans une ruelle à l’ouest, le dispensaire
-          de Maren (6) à l’est, contre le rempart.
+          Le groupe arrive par la porte du sud. La Grande Rue monte tout droit jusqu’à la place du marché, au milieu de la ville. Sur cette place, il y a la Lanterne sourde, l’auberge où dorment la plupart des voyageurs.
         </p>
         <p>
-          La librairie de Nahla (5) se trouve au nord-ouest, dans une rue étroite. Le contact travaille tout au nord
-          (8), et la réunion aura lieu dans son quartier (9). On traverse la ville en vingt minutes.
+          Trois autres adresses vont servir. Lysa, qui rachète les objets volés, a une boutique dans une ruelle à l’ouest du marché. Maren, la guérisseuse, a son dispensaire à l’est, contre le rempart. Nahla, la libraire, est au nord-ouest, dans une rue étroite.
         </p>
         <p>
-          L’histoire dure trois jours. Le premier, on passe la porte et on trouve un lit. Le deuxième, on rend service à
-          Nahla et on rencontre le contact le soir. Le troisième, on se prépare ou on se cache jusqu’au soir, puis on
-          part écouter la réunion.
+          Le contact travaille tout au nord, et la réunion secrète aura lieu dans son quartier. On traverse toute la ville à pied en vingt minutes.
+        </p>
+        <Plan id="act-ii/city-of-paper-and-quiet-knives" cle="ville" />
+        <p>
+          Voici comment les trois jours se déroulent. Le premier jour, les personnages passent la porte et trouvent un lit. Le deuxième, ils rendent un service à la libraire, et le soir, elle leur fait rencontrer le contact. Le troisième, ils se préparent ou ils se cachent en attendant la nuit, puis ils vont écouter la réunion.
         </p>
       </BookSection>
 
-      <BookSection title="De faux noms pour le registre">
+      <BookSection title="Un greffier note les noms à la porte">
+        <p>Le groupe attend devant la porte du sud. Lisez ce texte aux joueurs.</p>
         <ALire>
           <p>
-            La file avance de trois pas et s’arrête. Devant vous, un marchand de tissus s’éponge le front, et une
-            famille empêche sa chèvre de manger le chargement du voisin.
+            La file avance de trois pas et s’arrête. Devant vous, un marchand de tissus s’éponge le front, et une famille empêche sa chèvre de manger le chargement du voisin.
           </p>
           <p>
-            Sous l’arche, un homme assis derrière une table remplit un grand registre. Parfois, il lève la tête, et le
-            voyageur d’en face reprend toute son histoire au début. La chèvre passe. Il reste quatre personnes avant
-            vous, et vous n’avez pas encore décidé comment vous vous appelez.
+            Sous l’arche, un homme est assis derrière une table et remplit un grand registre. De temps en temps, il lève la tête, et le voyageur d’en face reprend toute son histoire au début. La chèvre passe. Il reste quatre personnes avant vous, et vous n’avez pas encore décidé comment vous vous appelez.
           </p>
         </ALire>
         <p>
-          Les personnages n’ont plus de guide. Vers Haltevoie, le faussaire <Pnj slug="riven-sloane">Riven Sloane</Pnj>{' '}
-          les a quittés dans les dernières collines, en leur laissant de faux papiers. À Sentinelle, le marchand{' '}
-          <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj> est parti vers la porte des caravanes. Pendant que la file
-          avance, laissez les joueurs s’inventer des noms, un métier et une raison de venir.
+          Les personnages n’ont plus personne pour les guider. Si vous jouez à Haltevoie, c’est <Pnj slug="riven-sloane">Riven Sloane</Pnj> qui les a amenés jusqu’ici. C’est un faussaire, et avant de partir, il leur a laissé de faux papiers. Si vous jouez à Sentinelle, ils ont voyagé avec le marchand <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj>, qui vient de les quitter pour entrer par la porte des caravanes.
         </p>
         <p>
-          <Pnj slug="gate-clerk-oren-hale">Oren Hale</Pnj> tient ce registre depuis onze ans. La moitié des voyageurs
-          lui mentent et il s’en moque, tant que sa page est propre.
+          Pendant que la file avance, laissez les joueurs s’inventer des noms, un métier et une raison de venir.
         </p>
         <p>
-          « Nom, métier, motif de la visite. » Il trempe sa plume. « Vous êtes ensemble, tous ? Alors un seul qui parle,
-          s’il vous plaît, sinon on y est encore ce soir. Vous venez vendre quoi ? Ah, vous ne vendez pas. Vous rendez
-          visite à quelqu’un, alors. À qui ? »
+          L’homme au registre s’appelle <Pnj slug="gate-clerk-oren-hale">Oren Hale</Pnj>. Il est greffier, et il fait ce travail depuis onze ans. Il sait que la moitié des voyageurs lui mentent et ça lui est égal. Tout ce qu’il veut, c’est une page bien propre et une file qui avance.
+        </p>
+        <p>
+          « Nom, métier, motif de la visite. » Il trempe sa plume. « Vous êtes ensemble, tous ? Alors un seul qui parle, s’il vous plaît, sinon on y est encore ce soir. Vous venez vendre quoi ? Ah, vous ne vendez pas. Vous rendez visite à quelqu’un, alors. À qui ? »
         </p>
         <Choix
           options={[
             {
               quoi: 'Lui raconter une histoire',
               test: 'Discours DD 11',
-              suite: 'Oren écrit les faux noms et appelle le suivant. Les papiers de Riven donnent +2.',
-              rate: 'il les laisse entrer, mais il note « à revoir » dans la marge. Attention +1, même avec de faux papiers.'
+              suite: 'Oren écrit les faux noms et appelle le suivant. S’ils ont les faux papiers de Riven, ils ont +2 à ce jet.',
+              rate: 'Oren les laisse entrer, mais il écrit « à revoir » à côté de leurs noms. L’Attention monte de 1. Elle monte seulement de 1 même s’ils ont montré de faux papiers.'
             },
             {
               quoi: 'Donner ses vrais noms',
               prix: 'Attention +1',
-              suite: 'Vaelor a la liste des prisonniers du fort et il lit ce registre. Si la sergente Dalia a inscrit le groupe parmi les morts au scénario 1, plus personne ne cherche ces noms et l’Attention ne monte pas.'
+              suite: 'Vaelor a la liste des prisonniers du fort et il vient lire ce registre, donc il reconnaît les noms. Il y a une exception. Au scénario 1, Dalia, une sergente du fort, a peut-être inscrit les personnages sur la liste des morts. Dans ce cas, personne ne cherche plus ces noms, et l’Attention ne monte pas.'
             },
             {
-              quoi: 'Payer pour qu’il écrive ce qu’on lui dicte',
+              quoi: 'Le payer pour qu’il écrive ce qu’on lui dicte',
               prix: '20 septims',
-              suite: 'Il a l’habitude et il accepte. Mais il écrit aussi leur vraie description sur une deuxième page, qu’il garde pour lui. Vaelor l’achètera le soir du troisième jour, et l’Attention montera de 1.'
+              suite: 'Oren a l’habitude et il prend l’argent. Mais il ne dit pas tout. Il note aussi la vraie description des personnages sur une deuxième page, qu’il garde pour lui. Il la vendra à Vaelor le soir du troisième jour, et l’Attention montera de 1 à ce moment-là.'
             }
           ]}
         />
-        <Autrement titre="Pour récupérer la deuxième page d’Oren">
+        <Autrement titre="Si le groupe veut récupérer la deuxième page d’Oren">
           <p>
-            Pip, le garçon de courses de l’auberge, connaît la combine d’Oren et la raconte volontiers aux gens
-            aimables. Si le groupe retourne voir Oren avant la réunion, il lui vend cette page quarante septims.
+            Encore faut-il savoir qu’elle existe. Pip, un gamin qui fait les courses pour l’auberge, connaît la combine d’Oren, et il la raconte volontiers aux gens qui sont gentils avec lui. Si le groupe retourne voir Oren avant la réunion du troisième soir, il lui vend cette page quarante septims.
           </p>
         </Autrement>
       </BookSection>
 
-      <BookSection title="Première nuit à la Lanterne sourde">
+      <BookSection title="Trouver un lit et un peu d’argent">
         <p>
-          Il faut maintenant de l’argent, un lit et l’adresse d’une guérisseuse, au cas où. Laissez les joueurs se
-          promener. Vaelor est déjà passé partout, et ils vont s’en apercevoir petit à petit.
+          Les personnages sont en ville. Il leur faut maintenant de l’argent, un endroit où dormir et l’adresse d’une guérisseuse, au cas où. Laissez les joueurs se promener et aller voir qui ils veulent. L’espion Vaelor est déjà passé partout, et ils vont s’en rendre compte petit à petit.
         </p>
 
-        <BookHeading>Les bonnes affaires de Lysa Venn</BookHeading>
+        <BookHeading>Lysa rachète les objets volés</BookHeading>
         <p>
-          <Pnj slug="fence-lysa-venn">Lysa Venn</Pnj> vend de la vaisselle dans une ruelle. Elle rachète surtout des
-          objets volés. C’est une petite femme bavarde qui appelle tout le monde « mon cœur » et n’oublie jamais un
-          visage. Pour une pièce, elle laisse les gens filer par une porte cachée derrière un rideau.
+          <Pnj slug="fence-lysa-venn">Lysa Venn</Pnj> vend de la vaisselle dans une ruelle. C’est ce qu’elle dit, en tout cas, parce qu’elle gagne surtout sa vie en rachetant des objets volés. C’est une petite femme bavarde, elle appelle tout le monde « mon cœur » et elle n’oublie jamais un visage. Au fond de sa boutique, derrière un rideau, il y a une porte cachée. Pour une pièce, elle laisse les gens filer par là.
         </p>
         <p>
           « Oh, mon cœur, c’est joli, ça. C’est à toi ? Non, ne réponds pas. Je t’en donne la moitié et je n’ai rien vu. »
         </p>
         <p>
-          En vérité, elle a tout vu. Vaelor la paie pour décrire les nouveaux venus. Quand l’Attention arrive à 3, c’est
-          Lysa qui a parlé du groupe.
+          En vérité, elle a tout vu. Vaelor la paie pour qu’elle lui décrive les nouveaux venus. Le jour où l’Attention arrive à 3, c’est que Lysa lui a parlé du groupe. Les joueurs ne le savent pas, mais la libraire Nahla, qu’ils rencontreront le lendemain, est au courant. Elle leur vendra ce renseignement vingt septims s’ils lui demandent qui parle au Thalmor.
         </p>
         <Choix
           options={[
             {
-              quoi: 'Vendre à Lysa',
-              suite: 'Elle paie tout de suite, à moitié prix, sans poser de questions.'
+              quoi: 'Vendre quelque chose à Lysa',
+              suite: 'Elle paie tout de suite et ne pose aucune question. Par contre, elle ne donne que la moitié du prix.'
             },
             {
               quoi: 'Vendre à un marchand honnête',
               prix: 'Attention +1',
-              suite: 'Il paie le juste prix et fait signer un reçu. Vaelor se fait montrer les reçus tous les soirs.'
+              suite: 'Il paie le juste prix, mais il leur fait signer un reçu. Tous les soirs, Vaelor passe chez les marchands et se fait montrer les reçus.'
             },
             {
-              quoi: 'Payer Lysa pour qu’elle mente',
-              prix: '10 septims',
-              suite: 'Vaelor commence à lui faire peur, alors elle accepte avec plaisir. Elle lui décrira des gens qui ne leur ressemblent pas. Attention -1, comme pour toute description corrigée. Mais il faut d’abord savoir qu’elle renseigne Vaelor. La libraire Nahla vend l’information vingt septims.'
+              quoi: 'Payer Lysa pour qu’elle mente à Vaelor',
+              prix: '10 septims, Attention -1',
+              suite: 'Les joueurs peuvent le faire une fois qu’ils savent que Lysa le renseigne. Elle accepte avec plaisir, parce que Vaelor commence à lui faire peur. Elle lui décrira des gens qui ne leur ressemblent pas du tout. Cela compte comme une description corrigée, donc le groupe ne pourra plus faire baisser l’Attention de cette façon.'
             }
           ]}
         />
 
-        <BookHeading>Le visiteur du dispensaire</BookHeading>
+        <BookHeading>Un homme trop poli chez la guérisseuse</BookHeading>
         <p>
-          <Pnj slug="healer-maren-dusk">Maren Dusk</Pnj> soigne une Blessure par nuit, sans jet. On peut dormir chez
-          elle sans donner son nom, si on porte les seaux et qu’on change les draps. Le deuxième jour, elle prend un
-          personnage à part.
+          <Pnj slug="healer-maren-dusk">Maren Dusk</Pnj> tient le dispensaire de la ville. Elle soigne une Blessure par nuit, et il n’y a pas de jet à faire. On peut aussi dormir chez elle sans donner son nom. En échange, il faut porter les seaux d’eau et changer les draps.
         </p>
         <p>
-          « Il y a un monsieur qui vient me voir, un Haut-Elfe. Très poli. Il me demande si j’ai soigné des brûlures.
-          J’ai pensé à vous. » Elle essore son linge. « Je lui ai donné des noms de gens qui sont morts l’hiver dernier.
-          Mais il reviendra, et je mens très mal, vous savez. »
+          Le deuxième jour, elle prend un des personnages à part. Elle a quelque chose à lui dire, et ça l’inquiète.
+        </p>
+        <p>
+          « Il y a un monsieur qui vient me voir, un Haut-Elfe. Très poli. Il me demande si j’ai soigné des brûlures. J’ai pensé à vous. » Elle essore son linge. « Je lui ai donné des noms de gens qui sont morts l’hiver dernier. Mais il reviendra, et je mens très mal, vous savez. »
+        </p>
+        <p>
+          Ce monsieur, c’est Vaelor. Il parle de brûlures parce que les évadés sortent d’un fort en feu. Laissez les joueurs faire le lien.
         </p>
 
-        <BookHeading>Des pas mouillés au pied de l’escalier</BookHeading>
+        <BookHeading>Des traces de pas à l’auberge</BookHeading>
         <p>
-          La plupart des voyageurs dorment à la Lanterne sourde. Le patron, <Pnj slug="innkeeper-bren-kastor">Bren
-          Kastor</Pnj>, ferme lui-même la porte de derrière tous les soirs. Le matin, des traces de pas mouillés partent
-          de cette porte et s’arrêtent net au pied de l’escalier. Décrivez-les et passez à autre chose.
+          La Lanterne sourde est tenue par <Pnj slug="innkeeper-bren-kastor">Bren Kastor</Pnj>, un ancien soldat. Tous les soirs, il ferme lui-même la porte de derrière. Pourtant, le matin, il y a des traces de pas mouillés par terre. Elles partent de cette porte et elles s’arrêtent net au pied de l’escalier, comme si la personne avait disparu.
         </p>
-        <RuleBox title="La voleuse de l’escalier" label="Pour le MJ">
+        <p>
+          Décrivez ces traces aux joueurs, puis passez à autre chose. Elles préparent le scénario suivant.
+        </p>
+        <RuleBox title="Une voleuse vit sous l’escalier" label="Pour le MJ">
           <p>
-            Kesta Rook vit cachée sous les marches et fouille les bagages pour le Thalmor. Sa broche enchantée fait
-            oublier son visage, alors personne ne se souvient de l’avoir croisée.
+            Elle s’appelle Kesta Rook. Elle dort dans une cachette sous les marches, et la nuit, elle fouille les bagages des voyageurs pour le compte du Thalmor. Elle porte une broche magique qui fait oublier son visage. C’est pour ça que personne ne se rappelle l’avoir vue.
           </p>
           <p>
-            Elle entre en scène au scénario 5. Si les joueurs enquêtent dès maintenant, dites-leur qu’il faudrait
-            guetter toute une soirée. Bren leur demandera bientôt de le faire.
+            Les joueurs la rencontreront au scénario 5. S’ils veulent enquêter dès maintenant, dites-leur qu’il faudrait surveiller la salle pendant toute une soirée, et qu’ils ont plus urgent à faire. Bren leur demandera bientôt de s’en occuper.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Du thé chez la libraire Nahla">
+      <BookSection title="Le contact se cache">
         <p>
-          Le deuxième jour, les personnages cherchent le contact. À son travail, on leur répond qu’il est en voyage, et
-          Bren dit la même chose.
+          Le deuxième jour, les personnages cherchent le contact, Celinne à Haltevoie ou Salim à Sentinelle. S’ils vont à son travail, on leur répond qu’il est en voyage. S’ils demandent à Bren, l’aubergiste, il leur dit la même chose.
         </p>
         <p>
-          En réalité, le contact a peur. Les lettres d’Ammar se sont arrêtées d’un coup, il y a des mois. Et si Ammar
-          avait donné des noms ? Il n’en a donné aucun, mais le contact ne le sait pas.
+          Ce n’est pas vrai. Le contact est bien en ville, mais il a peur. Il recevait une lettre d’Ammar tous les mois, et il y a des mois, les lettres se sont arrêtées d’un coup. Il se dit qu’Ammar a été arrêté et qu’il a peut-être donné des noms. En réalité, Ammar n’a parlé de personne.
         </p>
 
-        <BookHeading>Un gamin au manteau trop grand</BookHeading>
+        <BookHeading>Pip connaît quelqu’un</BookHeading>
         <p>
-          <Pnj slug="tavern-runner-pip">Pip</Pnj> fait les courses de l’auberge. Il a treize ans et porte un manteau
-          d’adulte dont les manches lui cachent les mains. Il a entendu les personnages poser leurs questions et il
-          flaire deux pièces à gagner.
+          <Pnj slug="tavern-runner-pip">Pip</Pnj> fait les courses de l’auberge. Il a treize ans, et il porte un manteau d’adulte dont les manches lui cachent les mains. Il a entendu les personnages poser leurs questions. Il sait comment les aider, et il compte bien gagner deux pièces au passage.
         </p>
         <p>
-          « Faut pas demander ça tout haut au comptoir ! Bien sûr qu’il est pas en voyage, votre ami. Mais faut passer
-          par madame Nahla, la libraire. On lui écrit un mot et on paie quelqu’un qui le porte. Moi je peux, hein. C’est
-          deux septims. Trois si c’est pressé. C’est pressé ? »
-        </p>
-        <p>
-          <Pnj slug="bookseller-nahla-bint-sahir">Nahla bint-Sahir</Pnj> arrange des rencontres entre des gens qui ne
-          doivent pas être vus ensemble. Sa boutique est minuscule, il y fait très chaud, et la clochette de la porte
-          est bourrée de feutre pour ne plus sonner. Nahla sert le thé. Elle veut bien organiser un rendez-vous pour ce
-          soir, contre un service.
-        </p>
-        <p>
-          « J’ai prêté un vieux relevé de mines à la petite <Pnj slug="apprentice-sera-linne">Sera Linne</Pnj>,
-          l’apprentie du traducteur. Hier, le Thalmor est venu me le demander. J’ai dit que je ne l’avais jamais eu,
-          sauf que mon nom est écrit dedans. Rapportez-le-moi, et ce soir vous voyez votre ami. »
+          « Faut pas demander ça tout haut au comptoir ! Bien sûr qu’il est pas en voyage, votre ami. Mais faut passer par madame Nahla, la libraire. On lui écrit un mot et on paie quelqu’un qui le porte. Moi je peux, hein. C’est deux septims. Trois si c’est pressé. C’est pressé ? »
         </p>
 
-        <BookHeading>Une jeune fille suivie dans la rue</BookHeading>
+        <BookHeading>La libraire demande un service</BookHeading>
         <p>
-          Sera a vingt ans. Son maître, Théodric Marelle, sait lire la langue des Dwemers, et le Thalmor le force à
-          travailler pour lui. Quand le groupe la trouve, elle est debout au coin de sa rue (7), son sac serré contre
-          elle, et elle n’ose pas rentrer. À trente pas, un homme met beaucoup de temps à choisir un poisson.
+          <Pnj slug="bookseller-nahla-bint-sahir">Nahla bint-Sahir</Pnj> vend des livres, et elle arrange aussi des rendez-vous entre des gens qui ne doivent pas être vus ensemble. Sa boutique est minuscule et il y fait très chaud. Elle a bourré la clochette de la porte avec du tissu, pour qu’on n’entende pas les clients entrer.
         </p>
         <p>
-          « C’est vous qui venez pour le livre ? Il est dans mon sac. Vous le voyez, l’homme, derrière moi, devant les
-          poissons ? Ne vous retournez pas ! Il était déjà là quand je suis sortie acheter le pain. »
+          Elle sert du thé à tout le monde. Elle veut bien faire venir le contact ce soir même, mais elle a un ennui, et elle voudrait que le groupe s’en occupe d’abord.
+        </p>
+        <p>
+          « J’ai prêté un vieux livre à la petite <Pnj slug="apprentice-sera-linne">Sera Linne</Pnj>, l’apprentie du traducteur. C’est un relevé de mines, avec les galeries et les chemins. Hier, le Thalmor est venu me le demander. J’ai dit que je ne l’avais jamais eu, sauf que mon nom est écrit dedans. Rapportez-le-moi, et ce soir vous voyez votre ami. »
+        </p>
+
+        <BookHeading>Sera n’ose plus rentrer chez elle</BookHeading>
+        <p>
+          Sera a vingt ans. Elle vit chez son maître, Théodric Marelle, un vieux traducteur qui sait lire la langue des Dwemers. Le Thalmor a besoin de lui et l’oblige à travailler. Il fait aussi surveiller Sera, pour que le vieil homme se tienne tranquille.
+        </p>
+        <p>
+          Quand le groupe la trouve, elle est debout au coin de sa rue, son sac serré contre elle. Sa porte est toute proche, mais elle n’ose pas y aller. Un homme la suit depuis ce matin. Il est à trente pas, devant l’étal du poissonnier, et il met vraiment beaucoup de temps à choisir un poisson.
+        </p>
+        <Plan id="act-ii/city-of-paper-and-quiet-knives" cle="sera" />
+        <p>
+          « C’est vous qui venez pour le livre ? Il est dans mon sac. Vous le voyez, l’homme, derrière moi, devant les poissons ? Ne vous retournez pas ! Il était déjà là quand je suis sortie acheter le pain. »
+        </p>
+        <p>
+          Le groupe peut prendre le livre et s’en aller. Il peut aussi aider Sera. Maren, la guérisseuse, a de la place pour cacher une personne.
         </p>
         <Choix
           options={[
             {
               quoi: 'La conduire chez Maren sans être suivi',
               test: 'Furtivité DD 12, en groupe',
-              suite: 'L’homme la perd dans la foule. Maren cache Sera parmi ses aides.',
-              rate: 'Sera arrive à l’abri, mais l’homme a bien vu les personnages. Attention +1.'
+              suite: 'L’homme la perd dans la foule du marché. Maren lui donne un tablier, et Sera passe pour une de ses aides.',
+              rate: 'Sera arrive à l’abri, mais l’homme a bien vu les personnages. L’Attention monte de 1.'
             },
             {
               quoi: 'Assommer l’homme aux poissons',
               prix: 'Attention +1',
-              suite: 'C’est un soldat du Thalmor en civil. Le combat se joue dans une ruelle. Le soir, Vaelor remarque qu’il lui manque quelqu’un.'
+              suite: 'C’est un soldat du Thalmor habillé en civil. On l’attire dans la ruelle d’à côté et le combat se joue là. Ensuite, Sera peut aller chez Maren tranquillement. Mais le soir, Vaelor voit qu’il lui manque quelqu’un, et c’est pour ça que l’Attention monte.'
             },
             {
               quoi: 'Prendre le livre et la laisser là',
-              suite: 'Le groupe ne risque rien et Nahla tient parole. Mais dans la nuit, Vaelor fait enlever Sera pour que son maître obéisse. Pip apporte la nouvelle au matin.'
+              suite: 'Le groupe ne risque rien et Nahla tient parole. Mais dans la nuit, Vaelor fait enlever Sera pour obliger son maître à obéir. Au matin, c’est Pip qui apporte la nouvelle.'
             },
             {
               quoi: 'Payer Nahla et ne pas s’en mêler',
               prix: '20 septims',
-              suite: 'Nahla organise le rendez-vous et envoie Pip chercher le livre. Personne n’aide Sera, et elle est enlevée la nuit suivante.'
+              suite: 'Nahla accepte l’argent à la place du service, et elle envoie Pip chercher le livre. Personne n’aide Sera, donc elle est enlevée la nuit suivante.'
             }
           ]}
         />
         <p>
-          Si Sera est à l’abri, elle raconte tout. Demain soir, son maître doit traduire un texte devant plusieurs
-          Hauts-Elfes. Elle connaît l’endroit et elle le dessine aux personnages. Grâce à elle, le groupe aura +2 à son
-          premier jet pendant la réunion.
+          Si Sera est à l’abri chez Maren, elle raconte ce qu’elle sait. Demain soir, son maître doit traduire un texte devant plusieurs Hauts-Elfes. Elle connaît l’endroit et elle le dessine aux personnages. Grâce à ce dessin, le groupe aura +2 à son premier jet pendant la réunion.
         </p>
       </BookSection>
 
-      <BookSection title="Rendez-vous dans l’arrière-boutique">
+      <BookSection title="Le rendez-vous avec le contact">
         <p>
-          Le soir, Nahla ferme sa librairie et les fait passer dans la pièce du fond. Le contact est assis près de la
-          lampe et ne dit pas bonjour. Il cherche des yeux les trois plumes, sur l’étui, sur la copie de S’rifa ou sur
-          l’avis de recherche. Quand il les voit, il pâlit.
+          Le soir du deuxième jour, Nahla ferme sa librairie et fait passer les personnages dans la pièce du fond. Si l’Attention est déjà à 3 ou plus, elle les fait plutôt descendre à la cave, juste en dessous.
+        </p>
+        <p>
+          Le contact est assis près de la lampe et ne dit pas bonjour. Il veut d’abord voir le dessin aux trois plumes. Le groupe peut lui montrer le cachet du dossier, la copie de S’rifa, où elle avait aussi recopié le dessin, ou l’avis de recherche du scénario 3, qui porte le même cachet. Quand il reconnaît les plumes, il devient tout pâle, parce qu’il les a déjà vues.
         </p>
 
-        <BookHeading>Celinne sous la lampe</BookHeading>
+        <BookHeading>Celinne à Haltevoie</BookHeading>
         <p>
-          À Haltevoie, <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> a la cinquantaine et une patience
-          d’institutrice. Le mois dernier, elle a reçu l’ordre de réserver neuf rayons de livres au Thalmor, avec le
-          cachet aux trois plumes. Elle a obéi et elle en a honte.
+          <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> a la cinquantaine, et elle vous parle comme une institutrice très patiente. C’est elle qui a réservé les neuf rayons de livres au Thalmor, le mois dernier. L’ordre portait le cachet aux trois plumes. Elle a obéi, et elle en a honte.
         </p>
         <p>
-          « Asseyez-vous. Je vais être franche, j’ai failli ne pas venir. J’ai une place à perdre et je l’aime beaucoup. »
-          Elle met ses lunettes. « Mais ces gens me prennent mes livres depuis un mois, et je voudrais bien savoir
-          pourquoi. Montrez-moi vos papiers. »
+          « Asseyez-vous. Je vais être franche, j’ai failli ne pas venir. J’ai une place à perdre et je l’aime beaucoup. » Elle met ses lunettes. « Mais ces gens me prennent mes livres depuis un mois, et je voudrais bien savoir pourquoi. Montrez-moi vos papiers. »
         </p>
 
-        <BookHeading>Salim et les caisses de chaudrons</BookHeading>
+        <BookHeading>Salim à Sentinelle</BookHeading>
         <p>
-          À Sentinelle, <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> est un gros homme qui embrasse tout le monde et
-          ferme la porte d’un coup de talon. Il loue l’entrepôt des Trois Jarres à une maison de commerce, et le bail
-          porte les trois plumes. Il a bien vu que cette maison n’existait pas, mais il a continué à toucher le loyer.
+          <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> est un gros homme qui embrasse tout le monde et ferme la porte d’un coup de talon. Lui aussi a quelque chose sur la conscience. Il possède un entrepôt sur le quai, les Trois Jarres, et il le loue à une maison de commerce. Il a vu les trois plumes sur le contrat. Il a aussi compris que cette maison de commerce n’existait pas, mais il a continué à encaisser le loyer.
         </p>
         <p>
-          « Vous venez de la part d’Ammar ? Il va bien ? Non, buvez d’abord. » Il déplie une feuille à bout de bras.
-          « Ah. Ah non. Ces caisses-là sont passées par mon quai, et c’est moi qui ai signé. On m’avait dit des chaudrons.
-          Des chaudrons ! On va me pendre. J’ai trois filles, moi. »
+          « Vous venez de la part d’Ammar ? Il va bien ? Non, buvez d’abord. » Il déplie une feuille à bout de bras. « Ah. Ah non. Ces caisses-là sont passées par mon quai, et c’est moi qui ai signé. On m’avait dit des chaudrons. Des chaudrons ! On va me pendre. J’ai trois filles, moi. »
         </p>
+
         <Choix
           options={[
             {
               quoi: 'Gagner sa confiance',
               test: 'Discours ou Savoir DD 13',
-              suite: 'Il explique tout ce qu’il comprend. La moitié du bâtonnet d’os donne +2 : il sort l’autre de sa poche et les deux s’emboîtent.',
-              rate: 'il parle quand même, mais il garde en gage une belle arme ou une feuille du dossier. Il la rendra après la réunion.'
+              suite: 'Le contact explique tout ce qu’il comprend. Si les personnages lui montrent leur moitié du petit bâton en os, ils ont +2 à ce jet. Le contact sort l’autre moitié de sa poche, et les deux morceaux s’emboîtent.',
+              rate: 'il parle quand même, mais il n’est pas rassuré. Il garde en gage une belle arme ou une feuille du dossier, et il la rendra après la réunion.'
             }
           ]}
         />
 
-        <BookHeading>Le secret des trois feuilles</BookHeading>
+        <BookHeading>Ce que disent les trois feuilles</BookHeading>
         <p>
-          <strong>La liste d’achats.</strong> Des rotules, des tuyaux de cuivre, des joints larges comme des roues de
-          chariot. Quelqu’un construit une énorme machine près d’Alinor, la capitale des Hauts-Elfes. Le contact ne sait
-          pas laquelle. Vous, vous savez que c’est le Numidium, le géant de métal.
+          <strong>La liste d’achats.</strong> On y trouve des rotules, des tuyaux de cuivre, des joints larges comme des roues de chariot. Le contact en conclut que quelqu’un construit une machine énorme près d’Alinor, la capitale des Hauts-Elfes. Il ne sait pas laquelle. Vous, vous savez que c’est le Numidium, le géant de métal. Gardez-le pour vous.
         </p>
         <p>
-          <strong>La carte.</strong> L’Airain creux est dans la montagne, à deux jours de marche. Le chemin part d’une
-          vieille borne de pierre qui porte le numéro sept. Personne ne sait où elle est, et il faudra la trouver au
-          scénario 5.
+          <strong>La carte.</strong> Le contact arrive à la lire. La ruine de l’Airain creux est dans la montagne, à deux jours de marche. Le chemin part d’une vieille borne de pierre, au bord d’une route, qui porte le numéro sept. Malheureusement, personne ne sait plus où se trouve cette borne. Les personnages la chercheront au scénario 5.
         </p>
         <p>
-          Le vieux relevé de mines de Nahla ne suffit pas : il montre des galeries et des bornes, mais sans leurs
-          numéros.
+          Un joueur pensera sûrement au vieux relevé de mines de Nahla. Le contact l’a regardé. On y voit bien des galeries et des bornes, mais leurs numéros ne sont pas écrits.
         </p>
         <p>
-          <strong>L’ordre.</strong> « Quiconque a lu ces comptes ne doit plus pouvoir en parler. » Le contact lit la
-          ligne et repose la feuille. Il vient de tout lire, lui aussi. C’est signé de l’archimage Vaelion Sul.
+          <strong>L’ordre.</strong> « Quiconque a lu ces comptes ne doit plus pouvoir en parler. » C’est signé Vaelion Sul, un archimage haut-elfe. Les joueurs ne l’ont jamais rencontré, mais c’est lui, le grand ennemi de la campagne. Le contact lit la phrase et repose la feuille tout doucement. Il vient de lire ces comptes, lui aussi.
         </p>
-        <p>
-          Le contact a encore une chose à dire, et elle l’empêche de dormir. À Haltevoie, Celinne a reçu l’ordre de
-          faire porter trois livres dwemers chez Marelle, demain, une heure après le coucher du soleil, avec quatre
-          chaises.
-        </p>
-        <p>
-          À Sentinelle, on a demandé à Salim de laisser des lampes aux Trois Jarres pour la même heure et de renvoyer le
-          gardien.
-        </p>
-        <p>
-          « Ils vont se réunir là-bas, j’en suis sûr. Moi, ils me connaissent, je ne peux pas y aller. » Il regarde les
-          personnages et il attend.
-        </p>
-        <Autrement titre="S’il leur manque des feuilles">
+        <Autrement titre="S’il manque des feuilles">
           <p>
-            Les joueurs racontent ce qu’Ammar ou S’rifa leur en a dit, et le contact complète avec ce qu’il a vu. Lui
-            les croit, mais il les prévient : sans les vraies feuilles, il sera bien le seul.
+            S’rifa avait vu les deux autres feuilles en recopiant la carte, et elle a dit au groupe ce qu’il y avait dessus. Ammar a pu le raconter aussi. Les personnages le répètent, et le contact complète avec ce qu’il a vu de son côté. Il les croit, mais il les prévient : sans les vraies feuilles, personne d’autre ne les croira.
           </p>
         </Autrement>
 
-        <BookHeading>Une cachette pour le dossier</BookHeading>
+        <BookHeading>Une réunion secrète demain soir</BookHeading>
         <p>
-          Avant de partir, le contact propose de mettre les papiers à l’abri. Si le groupe lui fait confiance, il s’en souviendra et viendra à son secours en prison.
+          Le contact a encore une chose à dire, et elle l’empêche de dormir.
+        </p>
+        <p>
+          À Haltevoie, Celinne a reçu un ordre du Thalmor. Demain, une heure après le coucher du soleil, elle doit faire porter trois livres sur les Dwemers et quatre chaises chez le traducteur Marelle, le maître de Sera. À Sentinelle, on a demandé à Salim de laisser des lampes allumées à l’entrepôt des Trois Jarres, à la même heure, et de renvoyer le gardien chez lui.
+        </p>
+        <p>
+          « Ils vont se réunir là-bas, j’en suis sûr. Moi, ils me connaissent, je ne peux pas y aller. » Le contact regarde les personnages et il attend.
+        </p>
+
+        <BookHeading>Le contact propose de cacher les papiers</BookHeading>
+        <p>
+          Avant de partir, le contact propose de mettre les papiers à l’abri, au cas où le groupe se ferait fouiller. Ça lui fait plaisir qu’on lui fasse confiance, et il s’en souviendra. Si les personnages sont arrêtés, il les aidera à sortir de prison.
         </p>
         <Choix
           options={[
             {
-              quoi: 'Laisser Celinne recopier le dossier',
-              suite: 'À Haltevoie. Le groupe garde ses feuilles et Celinne garde un double. Le Thalmor pourrait un jour le trouver chez elle.'
+              quoi: 'Laisser Celinne recopier les papiers',
+              suite: 'C’est possible à Haltevoie. Elle les recopie pendant la nuit. Le groupe garde ses feuilles et Celinne garde un double chez elle. Le risque, c’est que le Thalmor le trouve un jour.'
             },
             {
-              quoi: 'Laisser Salim cacher les feuilles',
-              suite: 'À Sentinelle. Elles restent dans le sel jusqu’au départ. Si on fouille les personnages, on ne trouvera rien.'
+              quoi: 'Laisser Salim cacher les papiers',
+              suite: 'C’est possible à Sentinelle. Il les glisse dans un chargement de sel, et ils y restent jusqu’au départ vers la ruine. Si on fouille les personnages, on ne trouvera rien sur eux.'
             },
             {
               quoi: 'Refuser',
-              suite: 'Le contact est vexé. Il continue d’aider le groupe, mais si on l’arrête, il n’enverra personne le sortir de prison.'
+              suite: 'Le contact est vexé. Il continue d’aider le groupe, mais si les personnages sont arrêtés, il n’enverra personne les sortir de prison.'
             }
           ]}
         />
       </BookSection>
 
-      <BookSection title="Complot à la lueur d’une lampe">
+      <BookSection title="Le Thalmor se réunit en secret">
         <p>
-          La nuit du troisième jour, le groupe va écouter la réunion. Deux soldats du Thalmor en civil gardent la rue.
-          Montrez le plan du bâtiment et demandez à chaque joueur où il se cache.
+          La nuit du troisième jour, le groupe va écouter la réunion. Elle se tient à Haltevoie chez le traducteur Marelle, ou à Sentinelle dans l’entrepôt des Trois Jarres. Deux soldats du Thalmor habillés en civil gardent la rue.
+        </p>
+        <p>
+          Décrivez le bâtiment, montrez le plan aux joueurs et demandez à chacun où son personnage se cache. De toutes ces cachettes, on entend ce qui se dit.
         </p>
 
-        <BookHeading>Sur les toits de la rue des Relieurs</BookHeading>
+        <BookHeading>À Haltevoie chez le traducteur</BookHeading>
         <p>
-          À Haltevoie, on se réunit chez Marelle, au troisième étage. On peut monter jusqu’au palier par l’escalier de
-          service, mais la sixième marche grince. On peut aussi s’installer sur le balcon d’en face, ou passer par les
-          toits et entrer dans le grenier, où les voix montent par la cheminée.
+          Marelle habite au troisième étage d’une maison de la rue des Relieurs. Les quatre personnes sont dans sa grande pièce, autour d’une table. Il y a trois façons de les écouter.
         </p>
-
-        <BookHeading>Dans l’ombre des Trois Jarres</BookHeading>
         <p>
-          À Sentinelle, on se réunit dans le bureau d’un entrepôt, au fond d’une grande salle pleine de caisses. On peut
-          se mêler aux porteurs de nuit, ou se glisser sous le plancher par la trappe du monte-charge. Sur le toit, une
-          tour à vent fait descendre l’air frais dans le bureau, et les conversations remontent par le même chemin.
+          On peut monter par l’escalier de service jusqu’au palier et coller son oreille à la porte. Prévenez les joueurs que la sixième marche grince, ça les fera transpirer un peu. On peut aussi s’installer sur le balcon de la maison d’en face, de l’autre côté de la rue. Enfin, on peut passer par les toits et entrer dans le grenier, juste au-dessus. Les voix y montent par la cheminée.
         </p>
+        <p>
+          À côté de la grande pièce, il y a la chambre de Marelle. Elle est vide, et sa porte sur le palier est fermée à clé.
+        </p>
+        <Plan id="act-ii/city-of-paper-and-quiet-knives" cle="marelle" />
 
-        <BookHeading>Les bergers perdus de la montagne</BookHeading>
+        <BookHeading>À Sentinelle dans l’entrepôt</BookHeading>
+        <p>
+          Les Trois Jarres, c’est surtout une grande salle pleine de caisses. On y entre par la rue. Au fond, du côté du quai, il y a un bureau, et c’est là que les quatre personnes sont assises. Ici aussi, il y a trois façons de les écouter.
+        </p>
+        <p>
+          Quelques porteurs travaillent encore dans la grande salle, et on peut faire semblant d’en être un. On peut aussi soulever la trappe par où l’on descend les caisses au sous-sol, puis ramper sous le plancher jusque sous le bureau. Enfin, on peut monter sur le toit. Il y a là-haut une tour à vent, une sorte de grande cheminée qui fait descendre l’air frais dans le bureau. Les voix remontent par le même chemin.
+        </p>
+        <p>
+          À côté du bureau, il y a une réserve. Elle est vide, et sa porte sur la grande salle est fermée à clé. Une autre porte donne sur le quai.
+        </p>
+        <Plan id="act-ii/city-of-paper-and-quiet-knives" cle="jarres" />
+
+        <BookHeading>Quatre personnes autour d’une lampe</BookHeading>
+        <p>Une fois tout le monde caché, lisez ce texte.</p>
         <ALire>
           <p>
-            Une seule lampe éclaire la table. Un Haut-Elfe aux cheveux blancs, en robe sombre, range les papiers des
-            autres en une pile bien droite. Un elfe plus jeune se tient près de la porte. Il a gardé son manteau.
+            Une seule lampe éclaire la table. Un Haut-Elfe aux cheveux blancs, en robe sombre, range les papiers des autres en une pile bien droite. Un elfe plus jeune se tient près de la porte. Il a gardé son manteau.
           </p>
           <p>
-            En face, un vieil homme transpire devant un livre ouvert. On lui a servi un verre d’eau et il n’y a pas
-            touché. Le quatrième est un Impérial solide, avec un foulard au cou et une bague toute neuve. Assis de
-            travers sur sa chaise, il regarde la fenêtre.
+            En face, un vieil homme transpire devant un livre ouvert. On lui a servi un verre d’eau et il n’y a pas touché. Le quatrième est un Impérial solide, avec un foulard au cou et une bague toute neuve. Il est assis de travers sur sa chaise et il regarde par la fenêtre.
           </p>
         </ALire>
         <p>
-          L’elfe aux cheveux blancs est l’<Pnj slug="inquisitor-syllandil">inquisiteur Syllandil</Pnj>. Il fournit des pièces et
-          des savants au chantier d’Alinor. Le jeune est Vaelor, le vieil homme est Marelle. L’Impérial s’appelle{' '}
-          <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>. Il commande des mercenaires, et le groupe le retrouvera
-          au scénario 7.
+          L’elfe aux cheveux blancs, c’est l’<Pnj slug="inquisitor-syllandil">inquisiteur Syllandil</Pnj>. C’est lui qui trouve des pièces et des savants pour le chantier d’Alinor, et c’est lui qui commande ici. Le jeune elfe près de la porte, c’est Vaelor, l’espion qui cherche le groupe. Le vieil homme, c’est Marelle, le traducteur.
         </p>
-        <p>Tout le monde entend le début sans jet. Jouez-le en entier.</p>
+        <p>
+          Le quatrième s’appelle <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>. C’est un capitaine de mercenaires. Le Thalmor le paie pour aller fouiller la ruine, et il n’en sait pas beaucoup plus. Décrivez-le bien, les joueurs le retrouveront sur leur route au scénario 7.
+        </p>
+        <p>
+          Tout le monde entend le début de la conversation, sans faire de jet. Jouez-la en entier.
+        </p>
         <p>« Avant de commencer, Vaelor. Des nouvelles des évadés de Fort Brisegrès ? » demande Syllandil.</p>
         <p>
-          « Larethil les a perdus à la frontière, répond le jeune elfe. Ils ont lu nos papiers. Ils viendront poser des
-          questions ici, et je les attends. »
+          « Larethil les a perdus à la frontière, répond le jeune elfe. Ils ont lu nos papiers. Ils viendront poser des questions ici, et je les attends. »
         </p>
         <p>« Bien. Vous n’avez pas bu, maître Marelle. L’eau n’est pas bonne ? »</p>
         <p>
-          « Si, si. Très bonne. » Le vieil homme tourne une page, puis revient en arrière. « Ma petite Sera, mon
-          apprentie, elle n’est pas rentrée hier soir. Je me demandais si vos gens l’avaient vue. »
+          « Si, si. Très bonne. » Le vieil homme tourne une page, puis revient en arrière. « Ma petite Sera, mon apprentie, elle n’est pas rentrée hier soir. Je me demandais si vos gens l’avaient vue. »
         </p>
         <p>« Nous allons nous renseigner. Prenez votre temps pour ce passage, il est difficile. »</p>
         <p>
-          « Moi, j’aimerais bien qu’on se presse, dit Cassian. J’ai des hommes à nourrir. On va chercher quoi, dans
-          votre Airain creux ? »
+          « Moi, j’aimerais bien qu’on se presse, dit Cassian. J’ai des hommes à nourrir. On va chercher quoi, dans votre Airain creux ? »
         </p>
         <p>
-          « Des objets dwemers, capitaine. Vous aurez la liste avant de partir. Trois bergers du col sont allés repérer
-          l’entrée il y a une semaine. Vous n’aurez qu’à suivre leurs traces. »
+          « Des objets dwemers, capitaine. Vous aurez la liste avant de partir. Trois bergers du col sont allés repérer l’entrée il y a une semaine. Vous n’aurez qu’à suivre leurs traces. »
         </p>
         <p>« Et ils en disent quoi, vos bergers ? »</p>
         <p>
           Syllandil regarde Vaelor. « Nous n’avons pas encore de nouvelles, dit Vaelor. Vous serez payé de toute façon. »
         </p>
 
-        <BookHeading>À portée de voix des conspirateurs</BookHeading>
+        <BookHeading>Rester pour en apprendre plus</BookHeading>
         <p>
-          Le groupe sait déjà l’essentiel : le Thalmor envoie des mercenaires dans la ruine, et trois bergers n’en sont
-          pas revenus. Pour en apprendre plus, il faut s’approcher. Chaque personnage a droit à un seul essai. Après
-          chaque essai, montrez le compteur d’Attention et demandez : « Vous restez ? »
+          Les personnages savent déjà le plus important. Le Thalmor va envoyer des mercenaires dans la ruine, et trois bergers y sont entrés sans revenir. Ils peuvent très bien s’en aller maintenant.
+        </p>
+        <p>
+          S’ils veulent en savoir plus, ils doivent s’approcher ou tendre l’oreille. Il y a trois choses à apprendre, et chaque personnage a droit à un seul essai. Comme partout en ville, un jet raté ajoute 1 point d’Attention. Après chaque essai, montrez le chiffre aux joueurs et demandez-leur : « Vous restez ? » S’il arrive à 6, la réunion est finie pour eux, et vous passez à la partie suivante.
         </p>
         <Choix
           titre="Trois choses à apprendre"
@@ -563,140 +495,127 @@ export default function Page() {
             {
               quoi: 'Entendre la date du départ',
               test: 'Furtivité DD 12',
-              suite: 'L’expédition part dans huit jours. Des éclaireurs partiront dans quatre.',
-              rate: 'Vaelor tourne la tête et il faut reculer. Le contact trouvera la date tout seul, mais il y perdra une journée.'
+              suite: 'Il faut s’approcher, parce que Cassian parle bas. Son expédition part dans huit jours, et des éclaireurs partiront devant dans quatre jours.',
+              rate: 'Vaelor tourne la tête et le personnage doit reculer. Le contact trouvera la date tout seul, mais ça lui prendra une journée, et le groupe aura un jour de moins pour se préparer.'
             },
             {
               quoi: 'Suivre la traduction de Marelle',
               test: 'Perception DD 12',
-              suite: 'La grande porte de la ruine est condamnée. On entre par « le grand puits ». Le groupe emportera des cordes et aura +2 pour descendre au scénario 6.',
-              rate: 'on n’attrape que le mot « puits », et le bonus est perdu.'
+              suite: 'Le vieux livre parle de la ruine. Sa grande porte est condamnée, et on ne peut entrer que par « le grand puits ». Le groupe saura qu’il faut emporter des cordes, et il aura +2 pour descendre dans ce puits au scénario 6.',
+              rate: 'le personnage n’entend que le mot « puits ». Il n’aura pas ce bonus.'
             },
             {
               quoi: 'Lire la feuille près de la lampe',
               test: 'Crochetage DD 13 ou Illusion DD 15',
-              suite: 'On entre par la pièce voisine, ou on détourne les regards avec un sort. La feuille est une liste de paiements. On y lit le nom de la Lanterne sourde, une somme et trois dates : le Thalmor a un espion à l’auberge. +2 à l’enquête du scénario 5.',
-              rate: 'le loquet claque, les têtes se lèvent, et il faut partir sans avoir rien lu.'
+              suite: 'On peut crocheter la porte de la pièce voisine et regarder de là, ou détourner les regards avec un sort. La feuille est une liste de paiements. On y lit le nom de l’auberge, la Lanterne sourde, une somme et trois dates. Le Thalmor paie donc quelqu’un à l’auberge pour espionner. Le groupe aura +2 à son enquête là-bas au scénario 5.',
+              rate: 'un bruit fait lever toutes les têtes. Le personnage doit partir sans avoir rien lu.'
             }
           ]}
         />
 
-        <Autrement titre="Surgir au milieu de la réunion">
+        <Autrement titre="Si le groupe attaque la réunion">
           <p>
-            Prévenez les joueurs que toute la rue va entendre. S’ils y vont quand même, les deux soldats accourent et
-            Vaelor se bat jusqu’à sa première blessure. Syllandil remplit alors la pièce de fumée et s’enfuit avec lui.
-            Cassian ramasse son manteau et rentre chez lui. On ne l’a pas payé pour se battre en ville.
+            Prévenez d’abord les joueurs que toute la rue va entendre. S’ils y vont quand même, les deux soldats de la rue accourent, et Vaelor se bat jusqu’à ce qu’il soit blessé une première fois. Syllandil remplit alors la pièce de fumée et s’enfuit avec lui. Cassian, lui, ramasse son manteau et rentre chez lui, parce qu’on ne l’a pas payé pour se battre en ville.
           </p>
           <p>
-            Marelle est resté sous la table. Il donne aux personnages les trois renseignements. L’Attention monte de 2,
-            et l’expédition partira quand même.
+            Marelle s’est caché sous la table. Il donne aux personnages les trois renseignements qu’ils auraient pu apprendre en écoutant. L’Attention monte de 2, et l’expédition partira quand même.
           </p>
         </Autrement>
-        <Autrement titre="Si le groupe amène une foule en colère aux Trois Jarres">
+        <Autrement titre="Si le groupe amène une foule en colère à Sentinelle">
           <p>
-            Salim les supplie de ne pas le faire, l’entrepôt est à lui. S’ils insistent, Syllandil et les autres
-            s’enfuient par le quai sans avoir rien dit d’utile. Attention +2. Salim perd son commerce et aidera
-            désormais le groupe depuis la cave de Nahla.
+            Les gens de Sentinelle détestent les Hauts-Elfes, et les joueurs peuvent avoir l’idée de les amener à l’entrepôt. Salim les supplie de ne pas le faire, parce que l’entrepôt est à lui. S’ils insistent, Syllandil et les autres s’enfuient par le quai, et le groupe n’apprend rien d’utile. L’Attention monte de 2. Salim perd son commerce, et il se cache dans la cave de Nahla. Il continuera d’aider le groupe de là-bas.
           </p>
         </Autrement>
-        <Autrement titre="Si le groupe préfère rester au lit">
+        <Autrement titre="Si le groupe ne va pas à la réunion">
           <p>
-            Le lendemain, un porteur parle au contact d’une expédition vers la ruine. Le contact met un jour de plus à
-            trouver la date. Les autres renseignements sont perdus.
+            Le lendemain, un porteur parle au contact d’une expédition vers la ruine. Le contact met un jour de plus à trouver la date du départ. Le groupe n’aura pas les deux autres renseignements.
           </p>
         </Autrement>
-        <Autrement titre="Pourquoi le Thalmor se cache à Haltevoie">
+        <Autrement titre="Si un joueur demande pourquoi le Thalmor se cache à Haltevoie">
           <p>
-            Les autres justiciers de la ville ne savent rien du plan de Vaelion Sul, et Syllandil n’a aucune envie de
-            leur en parler.
+            C’est une bonne question, puisqu’il a le droit d’être là. Mais les autres justiciers de la ville ne savent rien de la machine que construit Vaelion Sul, et Syllandil n’a aucune envie de leur en parler.
           </p>
         </Autrement>
       </BookSection>
 
-      <BookSection title="Fuite dans les rues endormies">
+      <BookSection title="Repartir sans se faire prendre">
         <p>
-          Regardez le compteur. Ajoutez 1 si Vaelor a acheté ce soir la deuxième page d’Oren.
+          La réunion se termine. Pour savoir si on a repéré les personnages, on regarde l’Attention. Vérifiez d’abord une chose. Le groupe a peut-être payé Oren, le greffier de la porte, pour qu’il écrive de faux noms. Si c’est le cas et que personne ne lui a racheté sa deuxième page, Vaelor vient de l’acheter, et vous ajoutez 1 point. Regardez ensuite le chiffre.
         </p>
         <p>
-          <strong>À 2 ou moins.</strong> Personne n’a rien vu. Le groupe repart tranquillement et peut aller parler à
-          Marelle.
+          <strong>À 2 points ou moins,</strong> personne n’a rien vu. Le groupe repart tranquillement.
         </p>
         <p>
-          <strong>De 3 à 5.</strong> Une chaise racle le plancher. « Là », dit Vaelor en montrant leur cachette. Il faut
-          courir.
+          <strong>De 3 à 5 points,</strong> Vaelor a entendu quelque chose. Une chaise racle le plancher, il montre leur cachette du doigt et il dit : « Là. » Il faut courir.
         </p>
         <p>
-          <strong>À 6.</strong> Des soldats les attendent à la sortie. Passez à « Face à l’inquisiteur ».
+          <strong>À 6 points,</strong> des soldats les attendent à la sortie. Passez à la partie « Si le groupe se fait arrêter ».
         </p>
         <Choix
-          titre="Quand Vaelor les a entendus"
+          titre="Si Vaelor les a entendus"
           options={[
             {
-              quoi: 'Filer dans les ruelles',
+              quoi: 'S’enfuir par les ruelles',
               test: 'Athlétisme ou Furtivité DD 12, en groupe',
-              suite: 'Ils le sèment avant le marché.',
-              rate: 'ils doivent choisir. S’ils abandonnent un sac pour courir plus vite, ils s’en tirent. S’ils gardent tout, Vaelor voit l’un d’eux en pleine lumière et l’Attention monte de 1.'
+              suite: 'Ils le sèment avant d’arriver au marché.',
+              rate: 'Vaelor est juste derrière eux et ils doivent choisir. S’ils abandonnent un sac pour courir plus vite, ils s’en sortent. S’ils gardent tout, Vaelor voit l’un d’eux en pleine lumière, et l’Attention monte de 1.'
             }
           ]}
         />
         <p>
-          Vaelor s’arrête au premier carrefour. Un personnage caché tout près l’entend parler à ses hommes, à peine
-          essoufflé.
+          Que le jet soit réussi ou raté, Vaelor finit par s’arrêter à un carrefour. Il est à peine essoufflé. Un personnage caché tout près l’entend parler à ses hommes.
         </p>
         <p>
-          « Laissez-les partir. Je préfère savoir où ils dorment et qui ils vont voir. Vous deux, vous restez ici cette
-          nuit et vous notez qui sort. »
+          « Laissez-les partir. Je préfère savoir où ils dorment et qui ils vont voir. Vous deux, vous restez ici cette nuit et vous notez qui sort. »
         </p>
 
-        <BookHeading>Le vieux traducteur et son apprentie</BookHeading>
+        <BookHeading>Marelle cherche son apprentie</BookHeading>
         <p>
-          Quand tout est calme, Marelle est seul. À Haltevoie, il est resté assis devant son verre d’eau, la porte
-          ouverte. À Sentinelle, il rentre à petits pas le long du quai. Il prend les personnages pour des hommes de
-          Vaelor et lève les mains.
+          Quand tout est calme, le groupe peut aller parler au vieux traducteur. Il est seul. À Haltevoie, il est resté assis chez lui devant son verre d’eau, la porte ouverte. À Sentinelle, il rentre à petits pas le long du quai.
+        </p>
+        <p>
+          Il ne connaît pas les personnages. Il les prend pour des hommes de Vaelor, et il lève les mains.
         </p>
         <p>
           « J’ai tout traduit, je vous jure, j’ai tout traduit. Dites-moi seulement où elle est. »
         </p>
         <p>
-          Si on lui apprend que Sera est chez Maren, il se met à pleurer et répète aussitôt au groupe le passage sur le
-          grand puits. Il continuera pourtant de travailler pour le Thalmor. S’il disparaissait, on chercherait Sera
-          partout.
+          Il parle de Sera. Si le groupe l’a cachée chez Maren et qu’il le lui dit, il se met à pleurer. Pour les remercier, il leur répète tout de suite ce qu’il a traduit sur la ruine : la grande porte est condamnée, et il faut entrer par le grand puits. Le groupe a donc ce renseignement même si personne ne l’avait entendu.
+        </p>
+        <p>
+          Marelle continuera pourtant de travailler pour le Thalmor. S’il disparaissait maintenant, on chercherait Sera partout.
         </p>
         <Autrement titre="Si Sera a été enlevée">
           <p>
-            Marelle a vu son châle au bras d’un garde, là où Syllandil mène ses interrogatoires (D sur le plan). Il y
-            conduit le groupe.
+            Marelle a vu un garde passer avec le châle de Sera sur le bras, et il sait donc où elle est. C’est là que Syllandil interroge les gens. À Haltevoie, c’est une salle d’audience, près des archives. À Sentinelle, c’est la cale d’un bateau à quai. Marelle y conduit le groupe.
           </p>
           <p>
-            Deux soldats en civil gardent la porte. On passe avec un jet de Furtivité DD 12 en groupe, ou en se battant,
-            mais l’Attention monte alors de 1. Une fois libre, Sera part se cacher chez Maren, et Marelle parle du grand
-            puits.
+            Deux soldats en civil gardent la porte. On peut passer sans être vu avec un jet de Furtivité DD 12 en groupe. On peut aussi se battre, mais l’Attention monte alors de 1. Une fois libre, Sera part se cacher chez Maren, et Marelle parle du grand puits au groupe.
           </p>
           <p>
-            Si le groupe ne l’aide pas, Sera reste prisonnière et Syllandil la rendra au départ de l’expédition. Le
-            maître et l’apprentie ne voudront plus jamais parler aux personnages.
+            Si le groupe refuse de l’aider, Sera reste prisonnière jusqu’au départ de l’expédition, puis Syllandil la relâche. Le maître et l’apprentie ne voudront plus jamais parler aux personnages.
           </p>
         </Autrement>
       </BookSection>
 
-      <BookSection title="Face à l’inquisiteur">
+      <BookSection title="Si le groupe se fait arrêter">
         <p>
-          Cette scène se joue seulement quand l’Attention arrive à 6, à n’importe quel moment. À Haltevoie, la garde
-          vient chercher les personnages avec une convocation en règle. À Sentinelle, on leur met un sac sur la tête et
-          ils se réveillent dans une cale. Syllandil leur avance des chaises.
+          Jouez cette scène seulement si l’Attention arrive à 6. Ça peut tomber à n’importe quel moment du chapitre. Si ça n’arrive pas, allez directement à la soupe chez Nahla.
         </p>
         <p>
-          « Je suis désolé de vous recevoir ici. Vous devez être fatigués. Je n’accuse personne. On nous a volé un
-          dossier, et je pense que vous l’avez eu entre les mains. » Il attend un peu. « Je voudrais seulement savoir
-          une chose. À part vous, qui d’autre l’a lu ? »
+          À Haltevoie, la garde vient chercher les personnages avec une convocation en règle, et elle les emmène dans une salle d’audience. À Sentinelle, on leur met un sac sur la tête, et ils se réveillent dans la cale d’un bateau. Dans les deux cas, on les a fouillés et on a pris leurs armes.
         </p>
         <p>
-          Rassurez les joueurs, leurs personnages sortiront vivants. L’archimage veut faire taire tous les lecteurs du
-          dossier, et Syllandil a besoin d’eux pour trouver les autres. Il les laissera partir et les fera suivre.
+          Un Haut-Elfe aux cheveux blancs leur avance des chaises. C’est l’inquisiteur Syllandil, celui qui dirige la réunion secrète. Il ne crie pas et il ne menace personne. Il veut une seule chose, la liste de tous les gens qui ont lu le dossier.
         </p>
         <p>
-          On a fouillé les personnages. S’ils portaient des feuilles du dossier, elles sont perdues. Les feuilles que garde
-          Salim ne risquent rien. Les personnages ont regardé la carte pendant dix jours, alors ils pourront toujours trouver la ruine. On leur rendra leurs armes à la sortie.
+          « Je suis désolé de vous recevoir ici. Vous devez être fatigués. Je n’accuse personne. On nous a volé un dossier, et je pense que vous l’avez eu entre les mains. » Il attend un peu. « Je voudrais seulement savoir une chose. À part vous, qui d’autre l’a lu ? »
+        </p>
+        <p>
+          Dites aux joueurs que leurs personnages sortiront vivants d’ici, pour qu’ils ne se jettent pas sur les gardes. Syllandil a reçu l’ordre de faire taire tous les lecteurs du dossier, mais il a besoin du groupe pour trouver les autres. Il compte donc le laisser partir et le faire suivre. Ça, ne le dites pas.
+        </p>
+        <p>
+          Si les personnages avaient des feuilles du dossier sur eux, elles sont perdues. Celles que Salim a cachées dans le sel ne risquent rien. Même sans la carte, le groupe pourra trouver la ruine, parce qu’il l’a regardée tous les soirs pendant dix jours et qu’il la connaît par cœur. On leur rendra leurs armes à la sortie.
         </p>
         <Choix
           titre="Quatre réponses possibles"
@@ -704,47 +623,45 @@ export default function Page() {
             {
               quoi: 'Raconter un beau mensonge',
               test: 'Discours DD 15',
-              suite: 'Syllandil les croit, les relâche et envoie Vaelor sur une fausse piste.',
-              rate: 'il les remercie et les relâche aussi, mais il a compris qu’ils mentaient. Vaelor les suit. Voir « Avec Vaelor sur les talons ».'
+              suite: 'Syllandil les croit. Il les relâche et il envoie Vaelor suivre une fausse piste.',
+              rate: 'Syllandil les remercie et les relâche aussi. Mais il a compris qu’ils mentaient, et Vaelor les suit. Ouvrez « Si Vaelor suit le groupe », juste en dessous.'
             },
             {
               quoi: 'Échanger une feuille cachée contre la liberté',
-              suite: 'Syllandil envoie chercher la feuille et tient parole. Elle est perdue pour le groupe. Si Salim la gardait, il doit se cacher chez Nahla.'
+              suite: 'Si le groupe a caché une feuille quelque part, Syllandil l’envoie chercher, et il tient parole. Cette feuille est perdue. Si c’était Salim qui la gardait, le Thalmor sait maintenant qu’il est mêlé à l’affaire, et il doit se cacher chez Nahla.'
             },
             {
               quoi: 'Donner le nom d’un ami',
-              suite: 'Ils sont libres, et les soldats partent arrêter cette personne la nuit même. Voir « Pour prévenir l’ami dénoncé ».'
+              suite: 'Les personnages sont libres tout de suite. Mais les soldats partent arrêter cette personne la nuit même. Ouvrez « Si le groupe veut prévenir l’ami qu’il a dénoncé ».'
             },
             {
               quoi: 'Se taire et attendre',
-              suite: 'S’ils ont confié leurs papiers au contact, il paie à boire au garde et ils trouvent la porte ouverte avant l’aube. Sinon, pour s’enfuir, il faut battre deux soldats dans le couloir. Ceux qui préfèrent attendre sont relâchés au matin, et Vaelor les suit.'
+              suite: 'S’ils ont confié leurs papiers au contact, il ne les oublie pas. Il paie à boire au garde, et avant l’aube, ils trouvent la porte ouverte. Sinon, ils peuvent s’enfuir en battant les deux soldats du couloir. S’ils préfèrent attendre, on les relâche au matin et Vaelor les suit.'
             }
           ]}
         />
-        <Autrement titre="Avec Vaelor sur les talons">
+        <p>
+          N’oubliez pas de redescendre l’Attention à 3 quand ils sortent.
+        </p>
+        <Autrement titre="Si Vaelor suit le groupe">
           <p>
-            L’Attention vient de redescendre à 3. Un jet de Furtivité DD 14 suffit à le semer. Sinon, il découvre à qui
-            ils parlent et l’Attention remonte à 4.
+            Les personnages peuvent le semer avec un jet de Furtivité DD 14. S’ils n’y arrivent pas, il découvre à qui ils parlent, et l’Attention remonte à 4.
           </p>
         </Autrement>
-        <Autrement titre="Pour prévenir l’ami dénoncé">
+        <Autrement titre="Si le groupe veut prévenir l’ami qu’il a dénoncé">
           <p>
-            Le contact dort au-dessus de son travail. Pour y arriver avant les soldats, il faut un jet d’Athlétisme DD
-            12 en groupe. Si le jet est réussi, le contact se cache dans la cave de Nahla et continue d’aider le groupe.
+            Les joueurs ont sans doute donné le nom du contact. Il dort au-dessus de son lieu de travail, au nord de la ville. Pour arriver chez lui avant les soldats, il faut réussir un jet d’Athlétisme DD 12 en groupe. Si c’est réussi, le contact court se cacher dans la cave de Nahla, et il continue d’aider le groupe.
           </p>
           <p>
-            S’ils arrivent trop tard, la porte est enfoncée. Le contact est arrêté et le double de Celinne est saisi. Si
-            Salim cachait les feuilles, Nahla les a sorties du sel à temps. C’est elle qui remplace le contact jusqu’au
-            scénario 8.
+            S’ils arrivent trop tard, ils trouvent la porte enfoncée. Le contact a été arrêté. Si Celinne avait recopié les papiers, les soldats ont pris son double. Si Salim cachait les feuilles, Nahla a eu le temps de les sortir du sel. C’est elle qui aidera le groupe à la place du contact, jusqu’au scénario 8.
           </p>
           <p>
-            Si le groupe a dénoncé Nahla, elle s’échappe de toute façon. Pip a l’oreille qui traîne et il l’a prévenue.
+            Si le groupe a donné le nom de Nahla, elle s’échappe quoi qu’il arrive. Pip écoute à toutes les portes, et il l’a prévenue.
           </p>
         </Autrement>
-        <Autrement titre="Si on les arrête avant la réunion">
+        <Autrement titre="Si l’arrestation a lieu avant la réunion">
           <p>
-            On les relâche au plus tard l’après-midi du troisième jour, et la réunion a lieu comme prévu. S’ils n’ont
-            pas encore vu le contact, Pip les attend à la sortie et les emmène tout droit chez Nahla.
+            On relâche les personnages au plus tard l’après-midi du troisième jour, et la réunion a lieu le soir comme prévu. S’ils n’ont pas encore rencontré le contact, Pip les attend à la sortie et les emmène tout droit chez Nahla.
           </p>
         </Autrement>
       </BookSection>
@@ -752,86 +669,77 @@ export default function Page() {
       <Adversaires
         liste={[
           { nom: 'Garde de la ville', nombre: '2 à 4', sante: 8, garde: 11, attaque: 11, degats: '1d6', note: 'Fuit à la moitié de sa Santé. À Haltevoie, blesser un garde coûte 2 points d’Attention.' },
-          { nom: 'Soldat du Thalmor en civil', nombre: '2', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Vise le porteur du dossier.' },
+          { nom: 'Soldat du Thalmor en civil', nombre: '2', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Vise celui qui porte le dossier.' },
           { nom: 'Espion Vaelor', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques par tour. Il s’en va à la première blessure.' }
         ]}
       />
 
-      <BookSection title="Soupe de minuit chez Nahla">
+      <BookSection title="On fait le point autour d’une soupe">
         <p>
-          La soirée finit chez Nahla, ou dans la cave (C sur le plan) à partir de 3 points d’Attention. Gardez dix
-          minutes pour cette scène. Les joueurs ont rencontré beaucoup de monde, et c’est le moment de remettre
-          l’histoire en ordre.
+          La soirée finit chez Nahla, la libraire. Gardez dix minutes pour cette scène. Les joueurs ont rencontré beaucoup de monde en trois jours, et ils ont besoin de remettre l’histoire en ordre.
         </p>
         <ALire>
           <p>
-            Nahla ouvre avant que vous ayez frappé. Elle regarde la rue derrière vous, tire le verrou et vous pousse
-            vers le fond. Il fait chaud et il reste de la soupe. Pip dort sur un tas de vieux papiers, enroulé dans son
-            manteau.
+            Nahla ouvre avant que vous ayez frappé. Elle regarde la rue derrière vous, tire le verrou et vous pousse vers le fond. Il fait chaud et il reste de la soupe. Pip dort sur un tas de vieux papiers, enroulé dans son manteau.
           </p>
           <p>
-            Votre contact vous attend depuis des heures à la petite table. La bougie est presque finie. À côté, il y a
-            une carte des montagnes déchirée aux plis et trois lettres coincées sous un verre. On remplit vos bols.
+            Votre contact vous attend depuis des heures à la petite table. La bougie est presque finie. À côté, il y a une carte des montagnes déchirée aux plis et trois lettres coincées sous un verre. On remplit vos bols.
           </p>
         </ALire>
         <p>
-          Laissez les joueurs raconter la réunion avec leurs mots. Quand ils décrivent l’elfe aux cheveux blancs, le
-          contact donne son nom, Syllandil. Puis il pose le doigt sur la carte et reprend tout depuis le début. Si le
-          groupe n’a pas entendu la date, ne la donnez pas ici.
+          Si l’Attention est à 3 ou plus, tout le monde descend à la cave avec sa soupe, et la scène est la même.
         </p>
         <p>
-          « Bon. À Alinor, ils construisent une machine, et ils achètent toutes les pièces qu’ils trouvent. Et
-          maintenant ils veulent vider votre ruine. On ne sait pas ce qu’il y a dedans. Ils y envoient des mercenaires
-          dans huit jours, et vous, vous pouvez y être en deux. Il nous manque juste la borne sept. »
+          Laissez d’abord les joueurs raconter la réunion avec leurs mots. Quand ils décrivent l’elfe aux cheveux blancs, le contact leur apprend son nom, Syllandil. Ensuite, il pose le doigt sur la carte et il reprend tout depuis le début. Si le groupe n’a pas entendu la date du départ, enlevez les huit jours de sa réplique.
+        </p>
+        <p>
+          « Bon. À Alinor, ils construisent une machine, et ils achètent toutes les pièces qu’ils trouvent. Et maintenant ils veulent vider votre ruine. On ne sait pas ce qu’il y a dedans. Ils y envoient des mercenaires dans huit jours, et vous, vous pouvez y être en deux. Il nous manque juste la borne sept. »
         </p>
         <p>
           « Juste », répète Nahla en débarrassant les bols.
         </p>
         <p>
-          Le contact explique pourquoi personne ne trouve cette borne (la raison est dans le tableau des deux villes).
-          Puis il sort les trois lettres de sous le verre. Elles viennent de gens qui ont appelé la garde à l’aide et
-          qu’elle a renvoyés chez eux.
+          La borne sept, c’est la vieille pierre d’où part le chemin de la ruine. Le contact explique pourquoi personne ne la trouve. À Haltevoie, il y avait un registre avec la place de toutes les bornes, mais le Thalmor l’a emporté avec les autres livres. À Sentinelle, les caravanes ne prennent plus cette route depuis l’époque du grand-père de Salim, et tout le monde a oublié.
         </p>
         <p>
-          Deux ont été écrites près de l’ancienne route des mines, celle des bornes. La troisième est de Bren, le patron
-          de la Lanterne sourde. On vole chez lui les voyageurs qui arrivent de là-bas.
+          Il a quand même une idée. Il sort les trois lettres de sous le verre. Elles viennent de gens qui ont demandé de l’aide à la garde, et la garde les a renvoyés chez eux. Deux de ces lettres ont été écrites près de l’ancienne route des mines, celle où se trouvent les bornes. La troisième est de Bren, le patron de la Lanterne sourde. Chez lui, on vole les voyageurs qui arrivent de là-bas.
         </p>
         <p>
-          « L’un d’eux a forcément vu passer quelque chose. On les lira ensemble demain matin, à la Lanterne sourde. Là,
-          vous dormez debout. »
+          « L’un d’eux a forcément vu passer quelque chose. On les lira ensemble demain matin, à la Lanterne sourde. Là, vous dormez debout. »
         </p>
         <p>
-          Le scénario 5 commence à l’auberge le lendemain matin, ou un jour plus tard s’il a fallu chercher la date.
+          Arrêtez la partie ici. Le scénario 5 commence à l’auberge, le lendemain matin. S’il a fallu une journée au contact pour trouver la date du départ, il commence un jour plus tard.
         </p>
         <Autrement titre="Si le contact a été arrêté">
           <p>
-            Nahla ouvre la porte, puis s’assoit à sa place. Elle dit qu’on a emmené le contact et qu’elle prend la suite. Elle
-            ne demande pas qui l’a dénoncé. Elle résume l’affaire à sa façon et montre les lettres.
+            Nahla ouvre la porte, puis elle s’assoit à la place du contact. Elle dit qu’on l’a emmené et qu’elle s’occupe de la suite. Elle ne demande pas qui l’a dénoncé. C’est elle qui résume l’affaire, à sa façon, et qui montre les lettres.
           </p>
         </Autrement>
-        <Autrement titre="Si le groupe sort d’un interrogatoire">
-          <p>Jouez la scène le lendemain soir. La soupe est la même.</p>
+        <Autrement titre="Si le groupe a passé la nuit en prison">
+          <p>Jouez la même scène le lendemain soir.</p>
         </Autrement>
       </BookSection>
 
-      <BookSection title="Derniers murmures de la ville">
+      <BookSection title="Ce qu’il faut noter pour la suite">
         <p>
-          Notez la valeur de l’Attention et cochez ce qui s’est passé à votre table. Chaque personnage gagne aussi +1
-          dans une compétence qu’il a utilisée pendant ces trois jours.
+          D’abord, la récompense : chaque personnage gagne +1 dans une compétence dont il s’est servi pendant ces trois jours.
+        </p>
+        <p>
+          Notez ensuite combien le groupe a de points d’Attention, et cochez ce qui s’est passé à votre table. Vous allez lire plusieurs fois le mot « Avance ». C’est le nombre de jours que le groupe a devant lui avant le départ des éclaireurs ennemis. La règle est expliquée au début du scénario 5.
         </p>
         <Bilan
           lignes={[
-            { fait: 'L’Attention est à 1 ou plus.', change: 'Le compteur reste où il est. Les moyens de le faire baisser qui n’ont pas encore servi marchent toujours.', quand: 'Scénario 5' },
-            { fait: 'Le groupe a entendu la date.', change: 'L’expédition part dans huit jours et ses éclaireurs dans quatre. Le groupe a quatre jours devant lui : il commence avec 4 points d’Avance.', quand: 'Scénario 5' },
-            { fait: 'Le groupe n’a pas la date.', change: 'Le contact perd une journée à la trouver. Le groupe commence avec 3 points d’Avance.', quand: 'Scénario 5' },
-            { fait: 'Le groupe a entendu parler du grand puits.', change: 'Il emporte des cordes. +2 pour descendre dans la ruine.', quand: 'Scénario 6' },
-            { fait: 'Le groupe a lu la liste de paiements.', change: 'Le Thalmor a un espion à la Lanterne sourde. +2 à l’enquête sur les vols.', quand: 'Scénario 5' },
-            { fait: 'Celinne a recopié le dossier.', change: 'Son double vaut les originaux devant les puissants de l’Empire. Si l’Attention atteint 6 avant le départ, le Thalmor le trouve.', quand: 'Scénarios 5 et 8' },
-            { fait: 'Salim a caché le dossier dans le sel.', change: 'Personne ne peut le voler. Salim le rend au départ, ou Nahla s’il a été arrêté.', quand: 'Scénario 5' },
-            { fait: 'Des feuilles ont été perdues pendant l’interrogatoire.', change: 'Le groupe peut toujours trouver la ruine. Il aura moins de preuves à montrer à la Cité impériale.', quand: 'Scénario 8' },
-            { fait: 'Le contact a été arrêté.', change: 'Nahla prend sa place et se fait payer.', quand: 'Scénarios 5 à 8' },
-            { fait: 'Sera est cachée chez Maren.', change: 'Le dispensaire n’a plus de place pour une autre personne en fuite.', quand: 'Scénario 5' },
-            { fait: 'Sera est restée prisonnière.', change: 'Elle rentrera chez son maître au départ de l’expédition. Ils ne parleront plus au groupe. Maren a une place libre.', quand: 'Scénario 5' }
+            { fait: 'Le groupe a au moins 1 point d’Attention.', change: 'Il commence le scénario suivant avec le même nombre. Il peut encore le faire baisser avec les moyens qu’il n’a pas utilisés.', quand: 'Scénario 5' },
+            { fait: 'Le groupe a entendu la date du départ.', change: 'L’expédition part dans huit jours et ses éclaireurs dans quatre. Le groupe commence avec 4 points d’Avance.', quand: 'Scénario 5' },
+            { fait: 'Le groupe n’a pas entendu la date.', change: 'Le contact perd une journée à la trouver. Le groupe commence avec 3 points d’Avance.', quand: 'Scénario 5' },
+            { fait: 'Le groupe sait qu’on entre dans la ruine par le grand puits.', change: 'Il emporte des cordes, et il a +2 pour descendre.', quand: 'Scénario 6' },
+            { fait: 'Le groupe a lu la liste de paiements.', change: 'Il sait que le Thalmor paie un espion à la Lanterne sourde. Il a +2 à l’enquête sur les vols de l’auberge.', quand: 'Scénario 5' },
+            { fait: 'Celinne a recopié le dossier.', change: 'Son double vaut les vraies feuilles quand il faudra convaincre les puissants de l’Empire. Mais si l’Attention arrive à 6 avant le départ, le Thalmor le trouve chez elle.', quand: 'Scénarios 5 et 8' },
+            { fait: 'Salim a caché le dossier dans le sel.', change: 'Personne ne peut le voler. Salim le rend au moment du départ. S’il a été arrêté, c’est Nahla qui le rend.', quand: 'Scénario 5' },
+            { fait: 'Le Thalmor a pris des feuilles pendant l’interrogatoire.', change: 'Le groupe peut toujours trouver la ruine, mais il aura moins de preuves à montrer à la capitale de l’Empire.', quand: 'Scénario 8' },
+            { fait: 'Le contact a été arrêté.', change: 'Nahla prend sa place, et elle se fait payer.', quand: 'Scénarios 5 à 8' },
+            { fait: 'Sera est cachée chez Maren.', change: 'Le dispensaire n’a plus de place pour cacher quelqu’un d’autre.', quand: 'Scénario 5' },
+            { fait: 'Sera est restée prisonnière.', change: 'Elle rentrera chez son maître quand l’expédition partira. Tous les deux refuseront de parler au groupe. Maren a encore une place pour cacher quelqu’un.', quand: 'Scénario 5' }
           ]}
         />
       </BookSection>

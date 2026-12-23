@@ -9,42 +9,42 @@
   ],
   "firstAppearance": {
     "act": "II",
-    "location": "Auberge de la Lanterne sourde (travail B)"
+    "location": "L’auberge de la Lanterne sourde, dans la grande ville de l’acte II"
   },
-  "summary": "Kesta a vingt-deux ans. Quand son père est mort, il devait beaucoup d’argent, et le Thalmor a racheté la dette. Pour la payer, elle fouille les voyageurs de la Lanterne sourde à la recherche de papiers scellés. Elle prend aussi les bourses, pour faire croire à du vol ordinaire. Au scénario 5, l’aubergiste Bren demande au groupe de trouver son voleur.",
-  "appearance": "Une Bretonne menue et pâle, aux ongles cassés, qui garde sa capuche même à table. Ses vêtements sont trop légers pour la saison et elle ne tient pas en place. Une broche de verre terni ferme son col. Tant qu’elle la porte, personne ne se rappelle son visage.",
-  "voix": "D’abord elle mord, puis elle parle trop vite et trop bas. « Je sais rien, moi. Demandez à quelqu’un d’autre. » Si on ne la bouscule pas, elle raconte presque tout, et elle a l’air soulagée.",
+  "summary": "Kesta est une voleuse de vingt-deux ans, et on la force à l’être. Son père est mort en laissant beaucoup de dettes. Le Thalmor, le parti des Hauts-Elfes, a racheté ces dettes, et elle doit maintenant travailler pour lui. À l’auberge de la Lanterne sourde, elle fouille les voyageurs pour trouver des papiers importants. Elle prend aussi leur argent, pour qu’on croie à de simples vols. Au scénario 5, l’aubergiste Bren demande aux personnages de découvrir qui vole ses clients.",
+  "appearance": "C’est une Bretonne menue et pâle, aux ongles cassés, qui garde sa capuche même à table. Ses vêtements sont trop légers pour la saison et elle ne tient pas en place. Une broche de verre terni ferme son col. Elle est magique : dès qu’on tourne la tête, on oublie le visage de Kesta.",
+  "voix": "Au début, elle est agressive. Ensuite, elle parle trop vite et trop bas. « Je sais rien, moi. Demandez à quelqu’un d’autre. » Si on ne la bouscule pas, elle raconte presque tout, et on voit que ça la soulage.",
   "personality": [
     "Maligne",
     "Terrifiée",
     "Sur la défensive"
   ],
   "goals": [
-    "Finir de payer la dette, même si elle n’y croit plus vraiment.",
-    "Quitter la ville à temps. Ces gens la tueront quand elle ne leur servira plus."
+    "Elle veut finir de payer la dette de son père, même si elle n’y croit plus vraiment.",
+    "Elle veut quitter la ville à temps. Elle sait que ces gens la tueront quand ils n’auront plus besoin d’elle."
   ],
   "secrets": [
-    "L’inquisiteur Syllandil l’envoie chercher le dossier d’Ammar al-Rihad ou sa copie. Elle doit lui signaler les gens qui parlent d’Ammar ou des Dwemers.",
-    "Syllandil lui a prêté la broche pour ce travail. Elle compte bien la garder.",
-    "Elle lui a volé une page qui dit comment trouver la ruine de l’Airain creux. Elle la garde dans la soupente où elle dort, pour le faire chanter un jour."
+    "Elle travaille pour Syllandil, un inquisiteur du Thalmor. Il cherche trois feuilles volées, qu’on appelle « le dossier », et les gens qui les ont lues. Ce sont les personnages. Elle doit lui signaler tous ceux qui parlent d’Ammar al-Rihad, l’homme qui a volé ces feuilles, ou des Dwemers, le peuple disparu dont parle le dossier.",
+    "C’est Syllandil qui lui a prêté la broche. Elle compte bien la garder.",
+    "Elle a volé une page à Syllandil. Cette page explique comment trouver l’Airain creux, la ruine que cherche le groupe. Kesta la cache là où elle dort, dans l’auberge, et elle espère s’en servir un jour contre lui."
   ],
   "useInPlay": [
-    "Laissez-lui la porte ouverte et parlez doucement, elle reste. Si on essaie de l’attraper, elle file par les toits.",
-    "Elle a honte de voler chez Bren, qui la nourrit. C’est par là qu’on la touche."
+    "Si les joueurs lui parlent doucement et laissent la porte libre, elle reste. S’ils essaient de l’attraper, elle s’enfuit par les toits.",
+    "Bren lui donne à manger tous les soirs, et elle a honte de voler chez lui. Si un personnage lui parle de Bren, elle l’écoute."
   ],
   "hooks": [
-    "Si le groupe l’a cachée, elle le remercie la dernière nuit du scénario 5. Elle vole chez Syllandil la description des personnages.",
-    "Au scénario 8, avoir aidé Kesta plaît à l’espionne Silene Noct."
+    "Si le groupe l’a aidée à se cacher, elle vient le remercier la dernière nuit du scénario 5. Syllandil avait écrit une description des personnages, et elle la lui a volée.",
+    "Au scénario 8, le groupe rencontre Silene, une espionne qui combat le Thalmor. Si les personnages ont aidé Kesta, Silene leur fait plus facilement confiance."
   ],
   "connections": [
     {
       "slug": "innkeeper-bren-kastor",
-      "relation": "vole chez lui",
+      "relation": "l’aubergiste qu’elle vole",
       "note": "Il lui offre la soupe tous les soirs, et elle s’en veut."
     },
     {
       "slug": "inquisitor-syllandil",
-      "relation": "à sa merci",
+      "relation": "l’homme qui la tient",
       "note": "Il lui parle toujours gentiment. Elle sait qu’il la ferait tuer sans hésiter."
     }
   ],
@@ -53,7 +53,7 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Ne se bat que coincée. Fuit à la première occasion."
+    "note": "Elle se bat seulement si elle est coincée. Elle s’enfuit dès qu’elle peut."
   },
   "scenarios": [
     "act-ii/quiet-work-and-sharp-teeth"

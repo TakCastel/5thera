@@ -9,42 +9,42 @@
   ],
   "firstAppearance": {
     "act": "II",
-    "location": "Une corniche au-dessus du goulet, près de l’Airain creux"
+    "location": "Sur un rocher, à la sortie de l’Airain creux"
   },
-  "summary": "Tomas chassait le cerf en Bordeciel, puis il a découvert que les mercenaires gagnaient mieux leur vie. Depuis six ans, il suit le capitaine Cassian Vel, qui paie toujours et ne tue jamais sans raison. Au scénario 7, il attend le groupe sur une corniche, à la sortie de l’Airain creux.",
-  "appearance": "Un grand Nordique maigre, la trentaine, le nez qui pèle et les yeux plissés. Sa cape a la couleur du rocher, et ses flèches portent deux plumes grises et une rousse.",
+  "summary": "Tomas est l’archer d’une petite troupe de mercenaires. Avant, il chassait le cerf en Bordeciel, puis il a découvert que les mercenaires gagnaient mieux leur vie. Il suit depuis six ans le capitaine Cassian Vel, parce que Cassian paie toujours et ne tue jamais sans raison. Au scénario 7, le groupe ressort d’une vieille ruine, l’Airain creux, avec des objets que le Thalmor, le parti des Hauts-Elfes, veut récupérer. Le Thalmor a payé Cassian pour les lui prendre. Tomas attend au-dessus du chemin, couché sur un rocher, avec son arc.",
+  "appearance": "C’est un grand Nordique maigre d’une trentaine d’années. Il a le nez qui pèle et les yeux plissés. Sa cape a la couleur du rocher. Ses flèches portent deux plumes grises et une rousse.",
   "personality": [
     "Patient",
     "Calme quand il travaille",
     "Râleur le reste du temps"
   ],
   "goals": [
-    "Arrêter le personnage qui porte la tablette dwemer. Le Thalmor paie pour l’avoir.",
-    "Toucher sa part et rentrer avant la neige. Sa mère l’attend pour réparer le toit.",
-    "Ne tuer personne si on lui laisse le choix."
+    "Il doit arrêter le personnage qui porte la tablette. C’est une plaque de métal trouvée dans la ruine, avec les plans d’un navire volant et la route de la lune.",
+    "Il veut toucher sa paie et rentrer chez lui avant la neige. Sa mère l’attend pour réparer le toit.",
+    "Il préfère ne tuer personne, si on lui laisse le choix."
   ],
   "secrets": [
-    "Cassian lui a dit de viser les jambes. Il ne sait pas que l’ordre écrit demande la mort de tous les témoins.",
-    "Il a coincé un jeton de laiton sous une pierre du sentier pour mesurer son tir. Si on déplace le jeton, sa première flèche rate."
+    "Son capitaine lui a dit de viser les jambes. L’ordre écrit du Thalmor demande pourtant de tuer tous les témoins. Cassian a décidé de désobéir, et il n’a pas osé en parler à Tomas.",
+    "Pour bien mesurer ses tirs, Tomas a coincé un jeton de laiton sous une pierre du sentier. Si un personnage le trouve et le déplace, sa première flèche rate."
   ],
   "useInPlay": [
-    "De loin, il oblige tout le monde à chercher un abri. De près, il jette son arc et se rend.",
-    "Il tient beaucoup à son capitaine. Si on lui lit l’ordre caché, il baisse son arme et demande des explications."
+    "Tant qu’il est en haut, tout le monde doit chercher un abri. Si un personnage arrive jusqu’à lui, il jette son arc et il se rend.",
+    "Il aime beaucoup son capitaine. Si les joueurs lui lisent l’ordre de tuer les témoins, il baisse son arme et il demande des explications à Cassian devant tout le monde."
   ],
   "hooks": [
-    "Épargné, il aidera le groupe une fois. Une flèche à plume rousse peut par exemple apporter un message.",
-    "Après le scénario 7, le Thalmor le recherche, lui et Linneve. Au scénario 9, Cassian peut demander au groupe de les abriter."
+    "Si le groupe l’a épargné, il lui rendra service une fois. Par exemple, une flèche à plume rousse se plante près d’un personnage avec un message.",
+    "Après le scénario 7, le Thalmor le recherche, et la mage Linneve aussi. Au scénario 9, Cassian peut demander au groupe de les cacher tous les deux."
   ],
   "connections": [
     {
       "slug": "mercenary-captain-cassian-vel",
-      "relation": "sous ses ordres",
-      "note": "Six ans sous ses ordres, et il n’avait jamais eu à s’en plaindre avant cette affaire."
+      "relation": "son capitaine",
+      "note": "Tomas le suit depuis six ans, et il n’avait jamais eu à s’en plaindre avant cette affaire."
     },
     {
       "slug": "mercenary-mage-linneve",
-      "relation": "compagne de route",
-      "note": "La fumée de Linneve le gêne pour viser. Il le lui répète à chaque contrat, mais il l’aime bien."
+      "relation": "sa compagne de route",
+      "note": "Linneve est la mage de la troupe. En combat, elle lance de la fumée et ça l’empêche de viser. Il le lui reproche à chaque contrat, mais il l’aime bien."
     }
   ],
   "tags": [
@@ -58,9 +58,9 @@
     "attaque": 13,
     "sante": 12,
     "degats": "1d8",
-    "note": "En hauteur, il a +2 en Garde contre les tirs. Il vise les jambes du porteur."
+    "note": "Tant qu’il est en hauteur, il a +2 en Garde contre les tirs. Il vise les jambes du personnage qui porte la tablette."
   },
-  "voix": "Il parle bas et cherche ses mots. Demandez-lui son avis, il vous donne une distance. « Ils sont cinq. Non, six, il y en a un derrière. À quatre-vingts pas, à peu près. » « Moi, je veux bien, mais il faut demander au capitaine. »",
+  "voix": "Il parle bas et il cherche ses mots. Si on lui demande son avis, il répond par une distance. « Ils sont cinq. Non, six, il y en a un derrière. À quatre-vingts pas, à peu près. » « Moi, je veux bien, mais il faut demander au capitaine. »",
   "scenarios": [
     "act-ii/courtesy-of-steel",
     "act-iv/resolution-activation-or-failure"

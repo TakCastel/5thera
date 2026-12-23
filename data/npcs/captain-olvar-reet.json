@@ -11,40 +11,40 @@
     "act": "III",
     "location": "Port d’Anvil, sur la Côte d’Or"
   },
-  "summary": "Olvar commande le port d’Anvil. Il a commencé simple soldat, et il connaît le nom de tous ses hommes et de leurs enfants. Depuis le printemps, il réclame des renforts. On lui a répondu de protéger d’abord un entrepôt, sans dire pourquoi, et il est furieux. Le groupe le rencontre au scénario 9, trois jours avant l’attaque des Hauts-Elfes.",
-  "appearance": "La cinquantaine, épais, un peu voûté, la barbe grise. Sa cuirasse rouille à l’air marin sous un manteau de pêcheur. Il a les yeux gonflés d’un homme qui dort trois heures par nuit.",
-  "voix": "Il parle fort, tutoie ses soldats et oublie parfois qu’il s’adresse à des civils. « Qui a mangé ? Personne ? Alors on mange, et après je vous explique. »",
+  "summary": "Olvar commande le port d’Anvil, une ville de l’Empire au bord de la mer. Il a commencé comme simple soldat, et il connaît le nom de tous ses hommes et de leurs enfants. Depuis le printemps, il réclame des renforts pour défendre la ville. On lui a répondu de protéger d’abord un entrepôt, sans lui dire pourquoi, et il est furieux. Les personnages le rencontrent au scénario 9, trois jours avant l’attaque des Hauts-Elfes.",
+  "appearance": "Il a la cinquantaine, il est costaud, un peu voûté, avec une barbe grise. Sa cuirasse rouille à cause de l’air de la mer, et il porte un manteau de pêcheur par-dessus. Il a les yeux gonflés, parce qu’il ne dort que trois heures par nuit.",
+  "voix": "Il parle fort et il tutoie ses soldats. Il oublie parfois qu’il s’adresse à des civils. « Qui a mangé ? Personne ? Alors on mange, et après je vous explique. »",
   "personality": [
     "Direct",
     "Sans illusions",
-    "Protecteur à sa manière"
+    "Protecteur à sa façon"
   ],
   "goals": [
-    "Tenir le port le temps de mettre les familles à l’abri derrière les remparts.",
-    "Garder ses miliciens en ordre. La plupart n’ont jamais vu une bataille.",
-    "Savoir un jour ce qu’il y a dans l’entrepôt numéro 7. C’est la grosse pierre d’éthérium que le groupe est venu chercher pour son vaisseau."
+    "Le quartier du port est en dehors des remparts. Quand l’attaque commence, il veut tenir assez longtemps pour mettre les familles à l’abri derrière.",
+    "Ses miliciens sont des boulangers et des marins à qui on a donné une pique. La plupart n’ont jamais vu une bataille, et il doit les empêcher de s’enfuir.",
+    "Il aimerait savoir ce qu’il y a dans l’entrepôt numéro 7. C’est la grosse pierre d’éthérium, un cristal magique qui peut faire voler un navire. Le groupe est justement venu la chercher."
   ],
   "secrets": [
-    "Ses ordres, signés de la légate Serena, lui demandent de sauver l’entrepôt avant les habitants. Elle n’a pas osé lui dire pourquoi. Il garde ce papier sur lui, au cas où on lui reprocherait un jour ce qu’il a fait."
+    "Ses ordres sont signés de la légate Serena, la générale dont il dépend. Ils disent clairement de sauver l’entrepôt avant les habitants. Elle ne lui a pas expliqué pourquoi, et elle n’en est pas fière. Il garde ce papier sur lui, au cas où on lui reprocherait un jour ce qu’il a fait."
   ],
   "useInPlay": [
-    "La veille de l’attaque, il montre ses défenses au groupe et demande ce qu’il a oublié. Une bonne idée donne 1 point de Moral à l’escouade, les vingt miliciens qui gardent la porte du port.",
-    "Pendant la bataille, il propose de défendre la porte ou d’aller casser les balistes ennemies sur la digue. Il laisse vraiment le choix.",
-    "Si la porte tombe, il meurt en couvrant la retraite de ses hommes."
+    "La veille de l’attaque, il montre ses défenses au groupe et il demande ce qu’il a oublié. Si un joueur a une bonne idée, les vingt miliciens qui gardent la porte du port gagnent 1 point de Moral. Le Moral, c’est leur courage. S’il tombe à 0, ils s’enfuient.",
+    "Pendant la bataille, il propose deux choses aux personnages : défendre la porte, ou aller casser les machines de guerre ennemies sur la digue. Il les laisse vraiment choisir.",
+    "Si la porte tombe, il reste le dernier pour que ses hommes aient le temps de partir, et il meurt."
   ],
   "hooks": [
-    "S’il est vivant après la bataille, il signe un ordre écrit qui donne +2 pour convaincre Hestor Valens, au scénario 11. Le groupe a désormais un ami dans la Légion."
+    "S’il est vivant après la bataille, il écrit un ordre et il le signe. Ce papier donne +2 au scénario 11, pour convaincre Hestor Valens, un gardien têtu, d’ouvrir son dépôt. Le groupe a désormais un ami dans la Légion, l’armée de l’Empire."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
-      "relation": "reçoit ses ordres de",
+      "relation": "elle lui donne ses ordres",
       "note": "Il lui obéit. Ensuite, il lui écrit de longues lettres pour expliquer que son ordre était mauvais."
     },
     {
       "slug": "sergeant-dalia-cassia",
-      "relation": "compte sur",
-      "note": "La Légion lui a envoyé cette sergente avec les survivants de Fort Brisegrès. Elle se fait obéir sans crier, et il lui confie l’escouade quand il s’absente."
+      "relation": "il compte sur elle",
+      "note": "Dalia gardait la prison d’où les personnages se sont évadés, et la Légion l’a envoyée ici avec les survivants. Elle se fait obéir sans crier. Quand Olvar s’absente, c’est elle qui commande les miliciens de la porte."
     }
   ],
   "tags": [
@@ -58,7 +58,7 @@
     "attaque": 14,
     "sante": 22,
     "degats": "1d8",
-    "note": "Deux attaques. Une fois par combat, il rend 1 point de Moral à l’escouade qui défend la porte."
+    "note": "Deux attaques par tour. Une fois par combat, il rend 1 point de Moral aux miliciens qui défendent la porte."
   },
   "scenarios": [
     "act-iii/storm-over-cyrodiil"

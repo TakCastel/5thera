@@ -12,46 +12,46 @@
     "act": "II",
     "location": "Grande ville (rue de son maître)"
   },
-  "summary": "Sera a vingt ans et apprend la traduction chez maître Théodric Marelle, qui l’a recueillie à douze ans. Des Hauts-Elfes sont venus chez lui. Elle leur a servi le thé, puis elle a écouté à la porte. Ils obligent Marelle à traduire des textes dwemers. Au scénario 4, le groupe la trouve dans la rue, suivie par un homme.",
-  "appearance": "Une petite brune qui marche vite en rentrant la tête. Elle a de l’encre sur la manche de sa robe grise et serre contre elle un sac beaucoup trop plein. Quand elle s’assoit, c’est toujours face à la porte.",
-  "voix": "Elle parle trop vite, commence deux phrases à la fois et s’excuse. « Pardon, je recommence. Ils sont venus mardi. Non, lundi, parce que le mardi on a le marché. » Dès qu’elle parle de son travail, elle se calme et devient même drôle.",
+  "summary": "Sera a vingt ans et elle apprend le métier de traductrice. Son maître, Théodric Marelle, l’a recueillie quand elle avait douze ans. C’est un des rares savants à lire la langue des Dwemers, un peuple d’ingénieurs disparu. Le Thalmor, le parti qui gouverne les Hauts-Elfes, est venu chez lui et l’oblige à traduire de vieux textes. Sera leur a servi le thé, puis elle a écouté à la porte. Elle en sait maintenant trop, et un homme la suit dans la rue. C’est là que les personnages la rencontrent, au scénario 4.",
+  "appearance": "C’est une petite brune qui marche vite en rentrant la tête. Elle a de l’encre sur la manche de sa robe grise et elle serre contre elle un sac beaucoup trop plein. Quand elle s’assoit, elle choisit toujours la chaise en face de la porte.",
+  "voix": "Elle parle trop vite, elle commence deux phrases à la fois et elle s’excuse. « Pardon, je recommence. Ils sont venus mardi. Non, lundi, parce que le mardi on a le marché. » Quand elle parle de son travail, elle se calme et elle devient même drôle.",
   "personality": [
-    "Enthousiaste quand elle oublie d’avoir peur",
-    "Morte de trouille",
-    "Franche dès qu’on insiste un peu"
+    "Enthousiaste dès qu’elle oublie d’avoir peur",
+    "Morte de trouille le reste du temps",
+    "Franche quand on insiste un peu"
   ],
   "goals": [
-    "Rester en vie, et que cette histoire s’arrête.",
-    "Libérer son maître du Thalmor. Il est presque un père pour elle.",
-    "Rendre un relevé de mines à la libraire Nahla, sans que l’homme qui la suit s’en aperçoive."
+    "Elle veut rester en vie et que cette histoire s’arrête.",
+    "Elle veut que le Thalmor laisse son maître tranquille. Il est presque un père pour elle.",
+    "Elle doit rendre un livre à la libraire Nahla. C’est un vieux relevé de mines, et le Thalmor le cherche. Elle voudrait le rapporter sans que l’homme qui la suit s’en aperçoive."
   ],
   "secrets": [
-    "À travers la porte, elle a entendu les mots « chantier » et « expédition ». Elle ne sait pas de quoi on parlait. Le chantier est celui de la machine d’Alinor, et l’expédition va piller l’Airain creux, une ruine dwemer.",
-    "Elle a lu un billet avant de le donner à son maître. Elle sait donc où et quand aura lieu la réunion secrète du scénario 4."
+    "En écoutant à la porte, elle a entendu les mots « chantier » et « expédition ». Elle ne sait pas de quoi on parlait. Le chantier, c’est celui où le Thalmor construit une énorme machine, près d’Alinor. L’expédition doit aller fouiller l’Airain creux, une ruine dwemer dans la montagne.",
+    "Elle a porté un billet à son maître, et elle l’a lu avant de le lui donner. Elle sait donc où et quand le Thalmor va tenir une réunion secrète. C’est cette réunion que les personnages iront espionner à la fin du scénario 4."
   ],
   "useInPlay": [
-    "Elle répète ce qu’elle a entendu sans tout comprendre. Laissez les joueurs recoller les morceaux avec elle.",
-    "Mise à l’abri, elle dessine le lieu de la réunion, et le groupe a +2 à son premier jet là-bas. Laissée dans la rue, elle est enlevée la nuit suivante."
+    "Elle répète ce qu’elle a entendu, mais elle n’a pas tout compris. Ne donnez pas la solution, laissez les joueurs réfléchir avec elle.",
+    "Si les personnages la mettent à l’abri, elle leur dessine l’endroit de la réunion, et ils ont +2 à leur premier jet là-bas. S’ils la laissent dans la rue, le Thalmor l’enlève la nuit suivante."
   ],
   "hooks": [
-    "Elle demande au groupe de l’accompagner chez la guérisseuse Maren, où elle pourra se cacher.",
-    "Si elle est en sécurité, son maître répète au groupe ce qu’il a traduit ce soir-là. La grande porte de l’Airain creux est condamnée, et on entre par le grand puits."
+    "La meilleure cachette, c’est le dispensaire de la guérisseuse Maren. Sera demande au groupe de l’y accompagner, parce qu’elle n’ose pas traverser la ville toute seule.",
+    "Après la réunion, les personnages peuvent parler à son maître. S’ils lui apprennent qu’elle est en sécurité, il leur répète ce qu’il a traduit : la grande porte de l’Airain creux est condamnée, et il faut entrer par le grand puits."
   ],
   "connections": [
     {
       "slug": "agent-vaelor",
-      "relation": "le redoute",
-      "note": "Il était parmi les Hauts-Elfes venus chez son maître. Il a été très aimable, et elle en a encore peur."
+      "relation": "elle a peur de lui",
+      "note": "Vaelor est un espion du Thalmor. Il était parmi les Hauts-Elfes venus chez son maître. Il a été très aimable avec elle, et elle en a encore froid dans le dos."
     },
     {
       "slug": "bookseller-nahla-bint-sahir",
-      "relation": "lui doit un livre",
-      "note": "Le mois dernier, elle lui a emprunté un relevé de mines. Elle ne l’a toujours pas rendu."
+      "relation": "elle lui doit un livre",
+      "note": "Le mois dernier, elle lui a emprunté le vieux relevé de mines, et elle ne l’a toujours pas rendu."
     },
     {
       "slug": "healer-maren-dusk",
-      "relation": "peut se cacher chez elle",
-      "note": "Maren la cache parmi ses aides, au dispensaire, si le groupe l’y conduit."
+      "relation": "elle peut se cacher chez elle",
+      "note": "Si le groupe amène Sera au dispensaire, Maren la fait passer pour une de ses aides."
     }
   ],
   "scenarios": [

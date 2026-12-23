@@ -1,21 +1,13 @@
-from grand import *
+"""La Cité impériale. Le nord est en haut. On arrive par le pont, à l'ouest ; le palais est au centre,
+le Front de mer au pied des remparts, au sud-ouest. Le bastion garde l'orientation du scénario 10 : porte au sud."""
+from carte import *
 
 ID = 'act-iii--the-weight-of-thrones'
-BLANC, OR = '#fbf6e8', '#d9b878'
+BLANC, OR, BOIS = '#fbf6e8', '#d9b878', '#6b5232'
 
-
-def tour(m, x, y, r=.38, fond=BLANC, l=2.4):
-    m.forme(cercle(x, y, r), fond, l)
-
-
-def bateau_simple(m, x, y, a=0, k=1.0):
-    q = Polygon([(-.8, 0), (-.4, -.3), (.45, -.28), (.8, 0), (.45, .28), (-.4, .3)])
-    m.forme(affinity.translate(affinity.rotate(affinity.scale(q, k, k, origin=(0, 0)), a, origin=(0, 0)), x, y), '#d9c59a', 2)
-
-
-# ======================= La ville =======================
-v = Encart('La Cité impériale', 20, 19, echelle=None, graine=8, exterieur=True)
-CX, CY, R = 11.2, 8.6, 7.2
+# ---------- La ville, vue du ciel ----------
+v = Carte('La Cité impériale', 17, 17.5, graine=8, exterieur=True)
+CX, CY, R = 10.2, 7.7, 6
 
 
 def pol(a, r, x=CX, y=CY):
@@ -28,171 +20,138 @@ def secteur(a0, a1, r0, r1):
     return Polygon([pol(a, r1) for a in ar] + [pol(a, r0) for a in reversed(ar)])
 
 
-terre = unary_union([cercle(CX, CY, R + .8), secteur(112, 156, 6, R + 2.9), poly((-3, -3), (.3, -3), (.6, 5), (.3, 12), (.5, 22), (-3, 22))])
-v.eau(box(-4, -4, 24, 23).difference(terre))
-for a in (0, 90):
-    v.route([pol(a, 2), pol(a, R)], .7)
-v.route([(-1, CY), (9, CY)], 1)
-v.route([(6.1, 9.0), (6.2, 13.6)], .6)
-# maisons, seulement là où il n'y a ni rue ni nom
-libre = [box(4, 7.7, 9, 11), box(5.6, 3.6, 10.7, 7), box(13.6, 4.9, 18, 8.1), box(11.6, 11, 16.6, 14.1), cercle(CX, CY, 3.0), box(10.75, 10, 11.65, 16),
-         box(9.9, 1.4, 14.3, 4.5), box(5.2, 8, 7, 14.5), box(6, 10.9, 9.5, 12.5), box(11, 8.1, 19, 9.1)]
-for r in (6.35, 5.3, 4.2):
-    a = 3
-    while a < 360:
-        d = math.degrees(1.15 / r)
-        q = affinity.scale(secteur(a, a + d, r - .4, r + .4).minimum_rotated_rectangle, .92, .92)
-        if not any(q.intersects(b) for b in libre):
-            v.batiment(q, '#e4d4ae')
+terre = unary_union([cercle(CX, CY, R + .6), secteur(98, 149, 5, R + 2.1), poly((-3, -3), (.5, -3), (.8, 5), (.5, 11), (.7, 21), (-3, 21))])
+v.eau(box(-4, -4, 21, 22).difference(terre))
+for a in (0, 90, 270):
+    v.route([pol(a, 2.2), pol(a, R)], .6)
+v.route([(-1, CY), (8.2, CY)], .8)
+v.route([pol(180, 4.4), pol(150, 4.6), pol(135, R + 1)], .6)
+libre = [cercle(CX, CY, 2.7), box(4, 7, 8, 9.4), box(5.5, 3.3, 9.4, 6.4), box(12.8, 4.2, 16, 7.3), box(11.4, 9.6, 15.2, 12.1),
+         box(9.8, 1.5, 10.6, 14), box(12, 7.3, 17, 8.1), cercle(*pol(150, 4.8), .8), cercle(*pol(136, 5.4), .9), cercle(*pol(165, 4.4), .7)]
+for r in (5.2, 4.2, 3.25):
+    a = 4
+    while a < 358:
+        d = math.degrees(1.1 / r)
+        g = affinity.scale(secteur(a, a + d, r - .38, r + .38).minimum_rotated_rectangle, .9, .9)
+        if not any(g.intersects(b) for b in libre):
+            v.batiment(g, '#e4d4ae')
         a += d
-# remparts, porte, pont
-v.forme(cercle(CX, CY, R + .22).difference(cercle(CX, CY, R - .22)), BLANC, 2.6)
+v.forme(cercle(CX, CY, R + .2).difference(cercle(CX, CY, R - .2)), BLANC, 2.4)
 for a in range(0, 360, 30):
     if a != 180:
-        tour(v, *pol(a, R), .45)
-v.forme(rect(CX - R - .4, CY - .5, .8, 1), '#eadbb4', 0)
-tour(v, CX - R, CY - .85, .5); tour(v, CX - R, CY + .85, .5)
-v.forme(rect(.4, CY - .5, 3.0, 1), '#eadbb4', 3)
-# palais
-v.forme(cercle(CX, CY, 2.5), '#eadbb4', 0); v.forme(cercle(CX, CY, 2.3), BLANC, 3)
-v.forme(cercle(CX, CY - .85, .95), SOL, 3); v.forme(cercle(CX, CY - .85, .5), OR, 2.2)
-# grands bâtiments
-maison(v, rect(6.4, 4.0, 1.9, 1.1), '#e8c9a0'); maison(v, rect(15.1, 5.6, 2.0, 1.2), '#d9b27f'); v.forme(rect(16.2, 5.05, .35, .8), ENCRE, 1)
-maison(v, rect(13.5, 11.4, 2, 1.1), '#d8b083')
-# Front de mer
-v.forme(cercle(*pol(134, R), .5), '#eadbb4', 2.6)
-for a in (118, 125, 140, 147):
-    v.batiment(affinity.scale(secteur(a, a + 5.5, R + 1, R + 1.8).minimum_rotated_rectangle, .95, .95), '#d6bd8c')
-for a in (117, 128, 139, 150):
-    v.forme(LineString([pol(a, R + 2.85), pol(a, R + 3.8)]).buffer(.16, cap_style='flat'), '#cdb486', 2)
-for x, y, a in ((2.6, 2.0, -20), (18.4, 17.0, 10), (15.2, 17.9, -8)):
-    bateau_simple(v, x, y, a)
-# noms
-T = 32
-num(v, 1.75, 6.2, 1, T); nom(v, 1.75, 7.35, 'Pont', T)
-num(v, 5.3, 8.6, 2, T); nom(v, 6.6, 9.75, 'Porte', T)
-nom(v, 11.2, 9.4, 'Palais', T); num(v, 12.85, 6.55, 3, T)
-num(v, 14.4, 6.2, 4, T); nom(v, 15.9, 7.55, 'Synode', T)
-num(v, 9.15, 4.6, 5, T); nom(v, 7.9, 6.1, 'Délégations', T)
-num(v, 12.65, 11.95, 6, T); nom(v, 14.1, 13.35, 'Auberges', T)
-num(v, 3.3, 17.1, 7, T); nom(v, 3.3, 18.3, 'Front de mer', T)
-note(v, 16.9, 1.1, 'Lac Rumare', 31)
-# ce que les joueurs ne voient pas
-grande_fleche(v, [(5.9, 10.4), (6.1, 12.9), (5.3, 14.0)], ROUGE, True, '10 8'); note(v, 8.0, 11.75, 'espionne', 31, True)
-maison(v, rect(10.6, 2.0, 1.9, 1.0), '#d9b27f', mj=True)
-num(v, 13.35, 2.65, 16, 32, mj=True); nom(v, 11.7, 3.85, 'Arsenal', 32, mj=True)
+        v.forme(cercle(*pol(a, R), .38), BLANC, 2.2)
+v.forme(rect(CX - R - .4, CY - .42, .8, .84), '#eadbb4', 0)
+for s in (-1, 1):
+    v.forme(cercle(CX - R, CY + s * .75, .42), BLANC, 2.4)
+v.forme(rect(.6, CY - .45, 3.25, .9), '#eadbb4', 2.8)
+v.forme(cercle(*pol(136, R), .36), BOIS, 2.4)
+v.forme(cercle(CX, CY, 2.1), BLANC, 3)
+v.forme(cercle(CX, CY - .85, .8), SOL, 2.8); v.forme(cercle(CX, CY - .85, .4), OR, 2)
+v.batiment(rect(6.3, 3.9, 1.9, 1), '#e8c9a0'); v.batiment(rect(13.2, 4.7, 1.9, 1.1), '#d9b27f'); v.forme(rect(14.4, 4.3, .35, .75), ENCRE, 1)
+v.batiment(rect(12, 9.9, 1.9, 1), '#d8b083')
+for a in (102, 111, 120, 141):
+    v.batiment(affinity.scale(secteur(a, a + 6, R + .75, R + 1.5).minimum_rotated_rectangle, .92, .92), '#d6bd8c')
+for a in (103, 116, 129, 142):
+    v.forme(LineString([pol(a, R + 2), pol(a, R + 2.9)]).buffer(.14, cap_style='flat'), '#cdb486', 2)
+v.nom(2.2, 6.6, 'Pont', 27); v.nom(5.9, 9, 'Porte', 26); v.nom(CX, 8.55, 'Palais', 28)
+v.nom(7.45, 5.65, 'Délégations', 25); v.nom(14.05, 6.6, 'Synode', 26); v.nom(12.65, 11.5, 'Auberges', 25)
+v.nom(3.3, 15.9, 'Front de mer', 27)
+v.texte(2.35, 10.4, 'petite\nporte', 25, italique=True); v.trait([(3.35, 11), (5.5, 11.75)], 2)
+v.texte(13.4, 16, 'lac Rumare', 26, italique=True)
+v.fleche(.3, 7.7, 2.6, 7.7)
 
-# ======================= Le palais, rez-de-chaussée =======================
-p = Encart('Le rez-de-chaussée du palais', 15, 15, echelle=None, graine=2, exterieur=True)
-X, Y = 7.5, 7.1
-p.forme(rect(-1, -1, 17, 17), '#ece0bd', 0, dessous=True)
-p.forme(cercle(X, Y, 6.75), SOL, 0)
-p.forme(cercle(X, Y, 6.95).difference(cercle(X, Y, 6.6)), BLANC, 2.8)
-for a in (20, 65, 115, 160, 215, 250, 290, 335):
-    tour(p, *pol(a, 6.78, X, Y), .45)
-p.forme(rect(.4, 4.75, 1.2, 1.1), SOL, 0); p.forme(rect(6.9, 13.4, 1.2, .9), SOL, 0)
-p.forme(rect(2.1, 4.1, 4.4, 2.4), BLANC, 6); p.forme(rect(2.1, 6.5, 4.4, 2.4), BLANC, 6)
-for q in (rect(1.95, 4.85, .3, .9), rect(6.35, 4.85, .3, .9), rect(3.1, 6.35, .9, .3)):
-    p.forme(q, SOL, 2.4)
-p.forme(cercle(10.2, 6.0, 2.75), BLANC, 6)
-p.forme(rect(7.35, 4.9, .3, .9), SOL, 2.4)
-p.forme(rect(4.3, 10.5, 6.4, 1.6), '#dcc79c', 4)
-num(p, 2.95, 4.75, 8, 24); nom(p, 4.3, 5.75, 'Antichambre', 24)
-num(p, 5.6, 7.2, 9, 24); nom(p, 4.3, 8.2, 'Greffier', 24)
-num(p, 5.3, 11.3, 10, 24); nom(p, 8.0, 11.3, 'Écuries', 25)
-nom(p, 10.2, 4.35, 'Tour\nd’Or Blanc', 23)
-p.escalier(9.3, 5.95, 1.8, .8); note(p, 10.2, 7.2, 'salle des Sceaux\net étage', 22)
-note(p, 7.4, 9.75, 'cour', 24)
-grande_fleche(p, [(.1, 5.3), (1.5, 5.3)]); note(p, 1.45, 1.5, 'entrée', 24); p.trait([(1.1, 2.0), (.6, 4.8)], 2)
-grande_fleche(p, [(7.5, 12.9), (7.5, 14.4)]); note(p, 8.75, 14.5, 'ville', 24)
+# ---------- Le Front de mer ----------
+f = Carte('Le Front de mer', 13, 13, graine=12, exterieur=True)
+f.eau(poly((-1, -1), (3.2, -1), (3.2, 14), (-1, 14)))
+f.route([(4.2, -1), (4.2, 14)], 1.4); f.route([(4.2, 2.4), (10.2, 2.4)], 1.1)
+f.rempart([(11, -1), (11, 14)], .9)
+f.forme(rect(10.45, 1.9, 1.1, 1), BOIS, 2.6)
+f.escalier(7.9, 1.8, 2.2, 1.2, 'h')
+for y in (1.6, 5.9, 10.4):
+    f.forme(rect(.9, y, 2.4, .55), '#cdb486', 2.2)
+for y in (3.9, 8.4):
+    f.forme(affinity.translate(Polygon([(-1, 0), (-.5, -.4), (.6, -.36), (1, 0), (.6, .36), (-.5, .4)]), 1.9, y), '#d9c59a', 2.2)
+f.batiment(rect(5.6, 4.3, 4.2, 2.6), '#e8c9a0')
+f.batiment(rect(5.9, 9, 4.2, 2.8), '#d9b27f')
+for y in (9.3, 10.2, 11.1):
+    f.forme(rect(5.75, y, .3, .55), BOIS, 1.8)
+f.caisse(4.75, 9.6, .6); f.caisse(4.85, 10.3, .5)
+f.nom(7.7, 5.1, 'Gargote', 22); f.nom(8.1, 9.85, 'Caves', 22); f.nom(5, 8.6, 'S’rifa', 21)
+f.texte(8.1, 11.2, 'à louer', 20, italique=True)
+f.texte(8.9, 3.5, 'escalier', 20, italique=True); f.nom(8.8, 1.2, 'Petite porte', 20)
+f.fleche(12.6, 2.4, 11.8, 2.4); f.texte(12.2, 3.2, 'la ville', 19, italique=True)
+f.texte(1.6, .7, 'lac', 21, italique=True); f.texte(1.9, 7.1, 'quais', 21, italique=True)
+f.texte(11.95, 8, 'remparts', 21, italique=True, angle=-90)
 
-# ======================= Le palais, sous-sol et étage =======================
-d = Encart('Les caves et l’étage du palais', 13, 7.6, echelle=None, graine=9)
-note(d, 3.3, .35, 'au sous-sol', 21); note(d, 9.5, .35, 'au premier étage', 21)
-d.salle(cercle(3.3, 4.1, 2.6)); d.salle(rect(6.9, 1.6, 5.2, 4.6))
-d.escalier(3.0, 1.85, .9, .9, 'v')
-num(d, 3.3, 3.55, 11, 21); nom(d, 3.3, 4.55, 'Salle\ndes Sceaux', 21)
-d.table(9.8, 2.1, 1.7, .9); d.etagere(7.2, 1.7, 1.9, .45)
-num(d, 9.5, 3.85, 12, 21); nom(d, 9.5, 4.85, 'Cabinet de Daro', 20.5)
-d.porte(9.5, 6.45, 'h', 1.1)
+# ---------- Le rez-de-chaussée du palais ----------
+p = Carte('Le palais', 16, 15.5, graine=2)
+p.salle(rect(1.2, 6.2, 9.9, 1.8)); p.porte(1, 7.1, 'v', 1.4, 'double'); p.fleche(-.3, 7.1, .6, 7.1)
+p.salle(rect(1.2, 1.6, 4.3, 4.1)); p.porte(3.3, 5.95, 'h', 1.1)
+p.salle(rect(6, 1.6, 3.5, 4.1)); p.porte(7.7, 5.95, 'h', 1.1); p.porte(5.75, 4.6, 'v', 1)
+p.salle(cercle(12.6, 6, 2.7))
+p.table(2.3, 3.4, 2, .8); p.etagere(1.3, 1.7, 3, .45); p.table(6.9, 3.4, 1.7, .8); p.etagere(6.1, 1.7, 3.2, .45)
+p.nom(3.35, 2.8, 'Caeso', 24); p.nom(7.75, 2.8, 'Greffier', 23); p.texte(7.75, 4.95, 'Tullus', 23, ROUGE, gras=True, mj=True)
+p.escalier(11.1, 4.2, 1.3, 1.3, 'v'); p.escalier(13, 4.2, 1.3, 1.3, 'v')
+p.nom(12.6, 7.3, 'La tour', 24)
+p.trait([(11.7, 4), (11.2, 2.4)], 1.8); p.texte(11.2, 1.3, 'salle des\nSceaux', 23, italique=True)
+p.trait([(13.7, 4), (14.2, 2.4)], 1.8); p.texte(14.3, 1.3, 'cabinet\nde Daro', 23, italique=True)
+p.texte(5.7, 7.1, 'couloir', 23, italique=True)
+p.salle(rect(1.2, 8.5, 9.2, 5.1)); p.porte(6, 8.25, 'h', 1.3)
+p.porte(6.4, 13.85, 'h', 2, 'double'); p.fleche(6.4, 14.3, 6.4, 15.2); p.texte(7.9, 14.8, 'la ville', 23, italique=True)
+for y in (9.8, 11.1, 12.4):
+    p.trait([(8.4, y), (10.4, y)], 2.6, amp=.01)
+for y in (9.15, 10.45, 11.75):
+    p.paille(9.5, y)
+p.nom(4.7, 10.1, 'Cour des écuries', 25); p.nom(4.7, 11.6, 'Serena', 24)
+p.texte(12.2, 11.1, 'chevaux', 23, italique=True)
 
-# ======================= Le Front de mer =======================
-f = Encart('Le Front de mer', 13, 11, echelle=None, graine=12, exterieur=True)
-f.eau(poly((-1, -1), (3.4, -1), (3.4, 12), (-1, 12)))
-f.forme(rect(3.4, -1, 11, 14), '#efe2bf', 0, dessous=True)
-f.route([(4.5, -1), (4.5, 12)], 1.2); f.route([(4.5, 3.2), (10.6, 3.2)], 1.1)
-f.forme(rect(10.6, -1, .9, 14), BLANC, 3); f.forme(rect(10.5, 2.6, 1.1, 1.2), '#eadbb4', 3)
-f.escalier(8.9, 2.65, 1.6, 1.1)
-for y in (1.5, 5.3, 9.1):
-    f.forme(rect(1.3, y, 2.1, .5), '#cdb486', 2.4)
-bateau_simple(f, 1.9, 3.1, 0, .95); bateau_simple(f, 2.0, 7.0, 0, .95)
-maison(f, rect(5.6, 5.2, 4.2, 1.9), '#e8c9a0'); maison(f, rect(5.6, 7.7, 4.2, 1.9), '#d9b27f')
-f.batiment(rect(5.7, .3, 1.6, 1.5)); f.batiment(rect(7.6, .3, 1.6, 1.5))
-num(f, 6.2, 6.15, 13, 21); nom(f, 8.3, 6.15, 'Gargote', 21)
-num(f, 6.2, 8.65, 14, 21); nom(f, 8.2, 8.65, 'Caves', 21)
-note(f, 7.3, 2.2, 'escalier', 20); note(f, 1.7, .5, 'lac', 22); note(f, 1.7, 8.4, 'quais', 21)
-grande_fleche(f, [(11.8, 3.2), (12.7, 3.2)], l=4); note(f, 12.25, 2.45, 'ville', 20)
-f.texte(12.2, 7.8, 'rempart', 21, italique=True, angle=-90)
+# ---------- L'atelier du Synode ----------
+a = Carte('L’atelier du Synode', 13, 12, graine=4)
+a.salle(rect(1.2, 1.4, 10.6, 8.6)); a.porte(6.5, 10.25, 'h', 1.6, 'double'); a.fleche(6.5, 11.7, 6.5, 10.8)
+a.etagere(1.3, 3, .6, 5.6); a.etagere(11.1, 3, .6, 5.6)
+a.forme(rect(1.3, 1.45, 1.9, .85), '#6b5232', 2.2); a.feu(2.25, 1.85, .28); a.texte(4.55, 1.95, 'cheminée', 20, italique=True)
+for x in (5.1, 7.9):
+    a.forme(cercle(x, 3.2, .22), OR, 2)
+    for k in range(8):
+        t = k * math.pi / 4
+        a.trait([(x + .32 * math.cos(t), 3.2 + .32 * math.sin(t)), (x + .5 * math.cos(t), 3.2 + .5 * math.sin(t))], 1.5, amp=0)
+a.texte(9.3, 3.2, 'lampes', 20, italique=True)
+a.forme(cercle(6.5, 5, 1.15), '#d3e2e0', 3); a.forme(cercle(6.5, 5, .95), EAU, 1.3)
+for k in range(6):
+    t = k * math.pi / 3
+    a.trait([(6.5 + .9 * math.cos(t), 5 + .9 * math.sin(t)), (6.5 + .45 * math.cos(t), 5 + .45 * math.sin(t))], 3, '#a8622f', amp=0)
+a.cristal(6.5, 5, .35)
+a.nom(8.6, 5, 'Cuve', 22); a.nom(4, 5, 'Calara', 22); a.nom(9.2, 6.9, 'Apprenti', 21)
+a.nom(6.3, 8.4, 'Le groupe', 22)
+a.forme(cercle(3.4, 7.2, .3), '#d9c59a', 1.8); a.texte(3.7, 7.9, 'tabouret', 20, italique=True)
+a.texte(.65, 5.8, 'outils', 20, italique=True, angle=-90); a.texte(12.4, 5.8, 'outils', 20, italique=True, angle=-90)
 
-# ======================= La province et les cinq chantiers =======================
-q = Encart('La province de Cyrodiil', 14, 12.4, echelle=None, graine=21, exterieur=True)
-mer = poly((-1, 8.2), (1.2, 8.6), (1.9, 10.2), (3.4, 11.2), (3.8, 14), (-1, 14))
-lac = Polygon([pol(a, 2.75 + .15 * math.sin(a / 14), 7, 6.4) for a in range(0, 360, 8)])
-sol_p = box(-1, -1, 15, 14).difference(unary_union([mer, lac]))
-q.eau(mer); q.eau(lac)
-q.forme(sol_p, '#ece8c4', 0, dessous=True)
-for x, y, k in ((1.2, 2.2, 1.2), (2.7, 1.9, 1.4), (4.3, 2.1, 1.3), (9.6, 2.1, 1.3), (11.2, 1.9, 1.4), (12.8, 2.2, 1.2)):
-    q.forme(poly((x - .75 * k, y), (x, y - 1.1 * k), (x + .75 * k, y)), SOL, 2.4)
-    q.trait([(x, y - 1.1 * k), (x + .15 * k, y - .3 * k)], 1.6, amp=.01)
-q.trait([(1.9, 9.6), (3.1, 7.8), (4.4, 6.5), (6.2, 6.3)], 3, '#6d5a3f', '7 7'); q.trait([(7.6, 3.4), (9.8, 3.7), (11.6, 4.5)], 3, '#6d5a3f', '7 7')
-q.forme(cercle(7, 6.1, .85), BLANC, 3); q.forme(cercle(7, 6.1, .3), OR, 2)
-for x, y in ((1.95, 9.55), (11.8, 4.55)):
-    q.forme(rect(x - .22, y - .2, .44, .4), '#c9a06a', 2.4)
-nom(q, 7, 7.45, 'Cité impériale', 22); nom(q, 3.1, 9.6, 'Anvil', 22); nom(q, 11.9, 5.3, 'Cheydinhal', 22)
-note(q, 2.7, 2.8, 'monts Jerall', 21); note(q, 11.2, 9.0, 'lac Rumare', 21); q.trait([(10.0, 8.7), (9.2, 7.8)], 2)
-note(q, .85, 11.6, 'mer', 21)
-num(q, 7, 1.3, 15, 22, mj=True); nom(q, 7, 2.3, 'Fort', 22, mj=True)
-num(q, 6.35, 4.5, 16, 20, mj=True); nom(q, 7.85, 4.5, 'Arsenal', 21, mj=True)
-q.forme(cercle(5.35, 5.3, .32), SOL, 2.4, mj=True); num(q, 2.2, 4.5, 17, 22, mj=True); nom(q, 3.3, 4.5, 'Tour', 22, mj=True); q.trait([(3.95, 4.65), (5.0, 5.15)], 2.4, ROUGE, mj=True)
-q.falaise([(6.0, 9.3), (7.0, 9.45), (8.0, 9.3)], 1, .4, mj=True); num(q, 6.1, 10.5, 18, 22, mj=True); nom(q, 7.6, 10.5, 'Prison', 22, mj=True)
-num(q, 10.55, 6.6, 19, 22, mj=True); nom(q, 12.3, 6.6, 'Comptoir', 22, mj=True)
+# ---------- Le bastion ----------
+b = Carte('Le bastion', 16, 17, graine=31)
+b.falaise([(.3, 1.5), (3, 1.3), (6.5, 1.55), (11, 1.35), (13, 1.5), (15.7, 1.4)], -1, .7)
+b.texte(8, .35, 'falaise', 24, italique=True)
+b.salle(rect(1.2, 2.2, 7.4, 3.2)); b.salle(rect(9.1, 2.2, 5.7, 3.2)); b.porte(8.85, 4.2, 'v', 1)
+b.nom(5.6, 3.8, 'Salle commune', 25); b.nom(12, 3.8, 'Bureaux', 25)
+b.escalier(1.35, 2.3, 1.5, 1.1, 'h'); b.texte(2.2, 4.6, 'cale', 24, italique=True)
+b.salle(rect(5.2, 5.9, 5.8, 8.6)); b.porte(7, 5.65, 'h', 1.2, 'double')
+b.forme(rect(6, 7.9, 4.2, 5), '#dcc79c', 2.8)
+for i in range(1, 8):
+    b.trait([(6 + .525 * i, 7.9), (6 + .525 * i, 12.9)], 1, '#b59d6c', amp=.01)
+b.nom(8.1, 6.9, 'Cour', 27); b.nom(8.1, 9.7, 'Panneaux\nde bois', 25); b.texte(8.1, 11.7, 'cale dessous', 23.5, italique=True)
+b.salle(rect(1.2, 5.9, 3.5, 4)); b.porte(4.95, 8.6, 'v', 1.3, 'double'); b.nom(2.95, 7, 'Forge', 25); b.feu(2, 8.6, .45)
+b.forme(rect(2.9, 8.5, .8, .45), ENCRE, 1)
+b.salle(rect(1.2, 10.4, 3.5, 4.1)); b.porte(4.95, 12.6, 'v', 1.5, 'double'); b.nom(2.95, 11.3, 'Écurie', 25)
+for y in (12.2, 13, 13.8):
+    b.trait([(1.2, y), (2.8, y)], 2.4, amp=.01)
+b.salle(rect(11.5, 5.9, 3.3, 8.6)); b.porte(11.25, 8.6, 'v', 1.1); b.nom(13.15, 7, 'Cuisine', 25); b.feu(14.2, 8.7, .45)
+b.table(12.4, 9.8, 1.5, .9)
+b.escalier(12.4, 12.5, 1.6, 1.6, 'v'); b.texte(13.15, 11.9, 'chambres', 23.5, italique=True)
+b.porte(8.1, 14.75, 'h', 2, 'double'); b.fleche(8.1, 16.7, 8.1, 15.4); b.nom(10.8, 15.8, 'Grande porte', 25)
 
-c = planche('La Cité impériale', 35.8, 38, [(v, 0, 0, 'La ville'), (p, 20.8, 0, 'Le rez-de-chaussée du palais'), (d, 20.8, 16.7, 'Les caves et l’étage du palais'),
-                                              (q, 0, 20.8, 'La province de Cyrodiil'), (f, 20.8, 26, 'Le Front de mer')])
-
-LEGENDE = [
-    (1, 'Le pont', 'La seule entrée par la terre. Le groupe arrive par là dans l’après-midi.', False),
-    (2, 'La porte', 'Caeso attend au pied d’une colonne avec une convocation. L’espionne aux gants fins suit le groupe à partir d’ici (Perception DD 13).', False),
-    (3, 'Le palais', 'Au pied de la Tour d’Or Blanc. Serena et Daro reçoivent ici.', False),
-    (4, 'L’atelier du Synode', 'Calara y plonge le fragment dans sa cuve. On le reconnaît à sa haute cheminée.', False),
-    (5, 'Les délégations', 'Vedran habite ici, un peu au nord de la porte.', False),
-    (6, 'Les auberges', 'Le groupe y dort. La dernière nuit, une lettre de Vaelor l’attend sur l’oreiller.', False),
-    (7, 'Le Front de mer', 'Hors des remparts, derrière une petite porte. Silene y donne rendez-vous.', False),
-    (8, 'L’antichambre', 'Caeso y interroge les personnages un par un. Les papiers de Fort Brisegrès sont chez lui.', False),
-    (9, 'Le bureau du greffier', 'Tullus Adrio travaille ici. C’est lui qui vend la liste des visiteurs.', False),
-    (10, 'Les écuries', 'Serena reçoit dehors, dans la cour, pendant qu’on selle les chevaux.', False),
-    (11, 'La salle des Sceaux', 'Ronde et sans fenêtre, sous la tour. Serena et Daro s’y disputent devant le groupe.', False),
-    (12, 'Le cabinet de Daro', 'Le conseiller y offre des poires et demande la tablette.', False),
-    (13, 'La gargote', 'Silene est assise au fond, habillée en marchande de poisson.', False),
-    (14, 'Les caves', 'On les loue à la semaine et personne ne pose de questions. L’espionne finit par les fouiller si on ne l’a pas semée.', False),
-    (15, 'Le fort de Serena', 'Au pied des monts Jerall. Les murs sont bons, le toit est à refaire.', True),
-    (16, 'L’arsenal de Daro', 'En pleine ville, contre le rempart nord.', True),
-    (17, 'La tour de Calara', 'Une vieille tour de garde sur une île du lac.', True),
-    (18, 'La prison de Silene', 'Creusée dans la falaise, au-dessus du lac. C’est humide et personne n’y va.', True),
-    (19, 'Le comptoir de Vedran', 'Un comptoir fortifié près de Cheydinhal, à l’est.', True),
+PLANS = [
+    dict(cle='ville', carte=v, titre='La Cité impériale', phrase='On arrive par le pont, à l’ouest. Le palais est au milieu, et le Front de mer est en dehors des remparts.'),
+    dict(cle='quais', carte=f, titre='Le Front de mer', phrase='On descend de la ville par l’escalier, à droite. La gargote et les caves donnent sur les quais.'),
+    dict(cle='palais', carte=p, cadre=(-.5, 0, 16, 15.5), titre='Le rez-de-chaussée du palais', phrase='On entre par la gauche. Au bout du couloir, l’escalier de la tour descend à la salle des Sceaux et monte chez Daro.'),
+    dict(cle='atelier', carte=a, titre='L’atelier du Synode', phrase='Le groupe est entre la cuve et la porte. Les lampes sont de l’autre côté de la cuve.'),
+    dict(cle='bastion', carte=b, titre='Le bastion', phrase='On entre par la grande porte, en bas. La cale occupe tout le dessous de la cour.'),
 ]
-SIGNES = 'En rouge, ce que les joueurs ne voient pas. La mine inondée, si le groupe refuse tout le monde, se place où vous voulez à une journée de la ville.'
-CIRCULER = 'Le premier soir, Caeso mène le groupe jusqu’à la salle des Sceaux. Ensuite les joueurs ont deux jours, avec quatre visites au plus, et vont où ils veulent.'
-SCHEMA = schema(
-    {'porte': (1, 0, 'Pont et porte\n(départ)'), 'anti': (1, 1, 'Antichambre\nde Caeso'), 'sceaux': (1, 2, 'Salle\ndes Sceaux'), 'auberge': (1, 3, 'L’auberge'),
-     'serena': (0, 3, 'Écuries\nSerena'), 'daro': (2, 3, 'Cabinet\nDaro'), 'silene': (0, 4, 'Front de mer\nSilene'), 'calara': (1, 4, 'Synode\nCalara'), 'vedran': (2, 4, 'Délégations\nVedran')},
-    [('porte', 'anti', 'le premier soir'), ('anti', 'sceaux', 'escalier'), ('sceaux', 'auberge', 'le lendemain'), ('auberge', 'serena', ''), ('auberge', 'daro', ''),
-     ('auberge', 'silene', ''), ('auberge', 'calara', ''), ('auberge', 'vedran', '')], pas=(150, 108))
-VUES = [
-    ('La ville', 'Une île au milieu du lac. On arrive par le pont, à gauche.', (0, 0, 20, 19), [1, 2, 3, 4, 5, 6, 7, 16]),
-    ('Le rez-de-chaussée du palais', 'On entre par la gauche, côté ville. L’escalier de la tour mène au sous-sol et à l’étage.', (0, 0, 15, 15), [8, 9, 10]),
-    ('Les caves et l’étage du palais', 'La salle des Sceaux est au sous-sol, le cabinet de Daro au premier étage.', (0, -.2, 13, 7.6), [11, 12]),
-    ('Le Front de mer', 'On descend de la ville par un escalier, à droite.', (0, 0, 13, 11), [13, 14]),
-    ('Les cinq chantiers', 'Chaque allié propose un endroit pour construire le vaisseau. Les joueurs les découvrent au fil des visites.', (0, 0, 14, 12.4), [15, 16, 17, 18, 19]),
-]
-CARTES = {1: v, 2: p, 3: d, 4: f, 5: q}

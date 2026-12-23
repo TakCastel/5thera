@@ -12,60 +12,60 @@
     "act": "III",
     "location": "Cité impériale, antichambre de la légate"
   },
-  "summary": "Caeso est le secrétaire de la légate Serena Aquilios, et on ne la voit pas sans passer par son bureau. Il est gentil avec tout le monde, même avec les gens qu’il signale dans ses rapports. Il interroge le groupe au scénario 8. Après le scénario 9, il vit au bastion, gère le chantier et parle en son nom.",
-  "appearance": "Un homme mince d’une quarantaine d’années, qu’on oublie facilement. Son uniforme gris est un peu usé aux coudes. Il a les yeux cernés et serre ses papiers contre lui.",
-  "voix": "Il parle doucement, vouvoie tout le monde et s’excuse de poser des questions. « Je suis désolé, on va devoir reprendre depuis le début. Vous dites que c’était un mardi ? »",
+  "summary": "Caeso est le secrétaire de la légate Serena Aquilios, une générale de la Légion, l’armée de l’Empire. Pour la voir, il faut d’abord passer par son bureau à lui. Il est gentil avec tout le monde, même avec les gens qu’il surveille. Les personnages le rencontrent au scénario 8, quand ils arrivent à la capitale avec les plans d’un navire volant. Après le scénario 9, il vient vivre au bastion, la forteresse où le groupe construit ce navire. Il s’occupe des ouvriers et des vivres, et il parle au nom de la légate.",
+  "appearance": "C’est un homme mince d’une quarantaine d’années, qu’on oublie facilement. Son uniforme gris est usé aux coudes. Il a les yeux cernés et il serre toujours ses papiers contre lui.",
+  "voix": "Il parle doucement, il vouvoie tout le monde et il s’excuse de poser des questions. « Je suis désolé, on va devoir reprendre depuis le début. Vous dites que c’était un mardi ? »",
   "personality": [
-    "Maître de lui",
+    "Calme",
     "Poli même quand on lui crie dessus",
-    "Méfiant par métier"
+    "Méfiant à cause de son métier"
   ],
   "goals": [
-    "Au scénario 8, garder secrets les plans du vaisseau jusqu’au vote du Conseil des Anciens.",
-    "Protéger la légate du scandale. Ses rivaux n’attendent que ça.",
-    "À partir du scénario 10, avoir un vaisseau prêt pour le soir où les deux lunes s’aligneront."
+    "Au scénario 8, il veut que les plans du navire restent secrets. Le Conseil des Anciens, qui gouverne avec l’empereur, doit bientôt voter pour décider s’il les confisque au groupe.",
+    "Il protège la légate. Elle a des rivaux au palais, et ils attendent la première erreur pour se débarrasser d’elle.",
+    "À partir du scénario 10, il veut que le navire soit prêt à temps. On ne peut partir pour la lune qu’un seul soir, quand la petite lune passe devant la grande."
   ],
   "secrets": [
-    "Même si le groupe s’entend avec Serena, il a l’ordre de le surveiller. Il s’est attaché aux personnages et ça lui pèse.",
-    "Il sait que quelqu’un au palais vend des renseignements au Thalmor, et il n’en dort plus. C’est le greffier Tullus Adrio. Ils déjeunent ensemble une fois par semaine, et Caeso ne se doute de rien.",
-    "Il garde dans son bureau le dossier de Fort Brisegrès et la feuille d’arrestation de S’rifa."
+    "Même si le groupe s’entend bien avec Serena, elle a demandé à Caeso de le surveiller. Il s’est attaché aux personnages, et ça le rend malheureux.",
+    "Il sait que quelqu’un au palais vend des renseignements au Thalmor, le parti qui gouverne les Hauts-Elfes, et il n’en dort plus. Le traître s’appelle Tullus Adrio. C’est le greffier du bureau d’à côté, et Caeso déjeune avec lui chaque semaine sans se douter de rien.",
+    "Il garde dans son bureau les papiers de Fort Brisegrès, la prison d’où les personnages se sont évadés. Il a donc lu ce qu’on a écrit sur eux. Il a aussi la feuille d’arrestation de S’rifa, une contrebandière qui était enfermée avec eux."
   ],
   "useInPlay": [
-    "Au scénario 8, il interroge les personnages un par un et compare leurs réponses. Prenez vraiment les joueurs à part.",
-    "S’rifa peut demander au groupe de faire disparaître sa feuille d’arrestation. On la vole avec un jet de Vol à la tire DD 13. Si les personnages ont été francs avec Caeso, il la donne quand on la lui demande.",
-    "Au conseil du scénario 10, si Serena est absente, il lit sa lettre et parle à sa place.",
-    "Au scénario 11, on découvre que Lucan Meroval sabote le navire. Caeso l’avait embauché lui-même, dans les règles, et il est livide."
+    "Au scénario 8, il interroge les personnages un par un et il compare leurs réponses. Faites pareil à votre table : prenez vraiment chaque joueur à part pendant une minute.",
+    "S’rifa peut demander au groupe de faire disparaître sa feuille d’arrestation. Pour la voler, il faut un jet de Vol à la tire DD 13. Si les personnages ont été francs avec Caeso, il suffit de la lui demander et il la donne.",
+    "Au scénario 10, tout le monde se réunit au bastion pour décider quoi faire. Si Serena n’est pas venue, Caeso lit la lettre qu’elle a envoyée et il parle à sa place.",
+    "Au scénario 11, on découvre qu’un ouvrier, Lucan Meroval, abîme le navire en cachette. C’est Caeso qui l’a embauché, et il croyait avoir tout bien vérifié. Il est furieux contre lui-même."
   ],
   "hooks": [
-    "Si les personnages lui ont dit la vérité, il leur parle du traître et leur demande de l’aide.",
-    "S’ils se moquent de l’Empire devant lui, il se vexe et leur applique chaque règlement à la lettre.",
-    "Au scénario 15, si le groupe avait promis un rapport par semaine à Serena, il apporte le compte exact de ceux qui manquent."
+    "Si les personnages lui disent la vérité au scénario 8, il vient les voir le soir. Il leur parle du traître et leur demande de l’aider à le trouver.",
+    "S’ils se moquent de l’Empire devant lui, il se vexe. Il ne crie pas, mais il leur applique tous les règlements à la lettre.",
+    "Si Serena est devenue leur alliée, ils lui ont promis un rapport par semaine. Au scénario 15, Caeso vient les voir avec le compte exact de ceux qu’ils n’ont pas rendus."
   ],
   "connections": [
     {
       "slug": "legate-serena-aquilios",
-      "relation": "au service de",
-      "note": "Il travaille pour elle depuis onze ans. Elle donne des ordres secs, et il en fait des lettres polies."
+      "relation": "il travaille pour elle",
+      "note": "Il est son secrétaire depuis onze ans. Elle donne des ordres secs, et lui, il en fait des lettres polies."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "se méfie de",
-      "note": "Il ne l’a jamais vu. Il a lu plusieurs de ses messages, et ça lui a suffi."
+      "relation": "il se méfie de lui",
+      "note": "Vaelor est l’espion du Thalmor qui suit le groupe. Caeso ne l’a jamais vu, mais il a lu plusieurs de ses messages et ça lui a suffi."
     },
     {
       "slug": "councilor-vicentius-daro",
-      "relation": "consulté par lui",
-      "note": "Ce rival de la légate vient souvent lui demander de quelle humeur elle est. Caeso note chaque question."
+      "relation": "il répond à ses questions",
+      "note": "Ce conseiller est le rival de la légate. Il vient souvent demander à Caeso de quelle humeur elle est. Caeso note toutes ses questions."
     },
     {
       "slug": "saboteur-lucan-meroval",
-      "relation": "l’a embauché",
-      "note": "Il l’a engagé pour contrôler les pièces du chantier, après avoir écrit à ses anciens patrons. Lucan ouvrait son courrier et a répondu à leur place."
+      "relation": "il l’a embauché",
+      "note": "Il l’a engagé pour contrôler les pièces du navire, après avoir écrit à ses anciens patrons. Mais Lucan ouvrait son courrier, et c’est lui qui a répondu à leur place."
     },
     {
       "slug": "vault-warden-hestor-valens",
-      "relation": "lui envoie des ordres",
-      "note": "À la fin du scénario 10, il lui écrit d’ouvrir le dépôt de Vilverin au groupe. Il ignore que Hestor a reçu aussi une fausse lettre qui dit le contraire."
+      "relation": "il lui envoie des ordres",
+      "note": "Hestor garde un dépôt de l’Empire à Vilverin. À la fin du scénario 10, Caeso lui écrit de laisser entrer le groupe. Il ignore que Hestor a reçu en même temps une fausse lettre qui dit le contraire."
     }
   ],
   "tags": [

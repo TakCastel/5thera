@@ -8,49 +8,50 @@
   ],
   "firstAppearance": {
     "act": "I",
-    "location": "Fort Brisegrès, les casiers"
+    "location": "Fort Brisegrès, la salle des casiers"
   },
-  "summary": "Quand le Thalmor veut entrer quelque part sans se battre, il envoie Elyndor. Il a fait du théâtre dans sa jeunesse et il adore toujours les costumes. Un mois avant l’attaque de Fort Brisegrès, déguisé en marchand, il a acheté au gardien Brolin le plan du passage secret. Au scénario 1, il entre par là pour reprendre le dossier volé. Il a très peur de mourir pour des papiers qu’on lui interdit de lire.",
-  "appearance": "Un jeune Haut-Elfe, petit pour son peuple. Il cache une armure légère sous une cape de marchand un peu usée. Il a le sourire facile et un visage aimable qu’on oublie dès qu’il a tourné le coin.",
-  "voix": "Il parle bas, avec bonne humeur. Plus il a peur, plus il bavarde. « Attendez, attendez. On peut sûrement s’entendre. » « Merci, c’est très gentil à vous. »",
+  "summary": "Elyndor est un espion du Thalmor, le parti qui gouverne les Hauts-Elfes. On l’envoie quand il faut entrer quelque part sans se battre. Il a fait du théâtre dans sa jeunesse et il adore toujours se déguiser. Au scénario 1, le Thalmor attaque Fort Brisegrès, la prison où sont enfermés les personnages. Elyndor doit y reprendre « le dossier », trois feuilles volées qui révèlent un secret de son camp. On lui a interdit de les lire, et il a très peur de mourir pour elles.",
+  "appearance": "C’est un jeune Haut-Elfe, petit pour son peuple. Il cache une armure légère sous une cape de marchand un peu usée. Il sourit facilement et il a un visage aimable, qu’on oublie dès qu’il a tourné le coin de la rue.",
+  "voix": "Il parle bas et avec bonne humeur. Plus il a peur, plus il bavarde. « Attendez, attendez. On peut sûrement s’entendre. » « Merci, c’est très gentil à vous. »",
   "personality": [
     "Méthodique",
     "Ironique",
     "Patient"
   ],
   "goals": [
-    "Rapporter le dossier à la justicière Larethil, cachet intact. Il ne sait pas que S’rifa l’a décollé puis recollé il y a trois semaines.",
-    "Que personne ne retienne son visage. Un espion connu est un espion au chômage."
+    "Il doit rapporter le dossier à Larethil, l’officière qui commande l’attaque, avec son cachet de cire intact. Il ne sait pas qu’une prisonnière, S’rifa, l’a déjà ouvert puis recollé trois semaines plus tôt.",
+    "Il ne veut pas qu’on se souvienne de son visage. Un espion que tout le monde reconnaît ne trouve plus de travail."
   ],
   "secrets": [
+    "Un mois avant l’attaque, il s’est déguisé en marchand et il a acheté un plan du fort au gardien Brolin. Le plan montre un passage secret dans les murs, et c’est par là qu’il entre.",
     "On lui a répété de ne jamais ouvrir le dossier. Depuis, il en meurt d’envie.",
-    "Il porte sur lui une liste de marchands de Haltevoie et de Sentinelle. Ils vendent des pièces de machines dwemers au Thalmor."
+    "Il a sur lui une liste de marchands de Haltevoie et de Sentinelle, les deux grandes villes de l’acte II. Ils vendent au Thalmor des morceaux de machines fabriquées par les Dwemers, un peuple disparu."
   ],
   "useInPlay": [
-    "Seul contre plusieurs, il négocie. Il respecte ses marchés, et il retient tous les visages.",
-    "S’il a laissé partir les évadés, il le cache à Larethil. Au scénario 3, il veut les rattraper avant qu’elle l’apprenne.",
-    "À Puits-Maigre, il joue le marchand de tissu avec un vrai plaisir. Il a oublié d’emporter du tissu."
+    "S’il est seul contre plusieurs personnages, il propose un marché. Il tient toujours parole. Mais pendant qu’il discute, il retient leurs visages.",
+    "Au scénario 1, il laisse peut-être partir les personnages en échange du dossier. Dans ce cas, il le cache à Larethil. Il veut les rattraper au scénario 3, avant qu’elle l’apprenne.",
+    "Au scénario 3, il arrive au village de Puits-Maigre déguisé en marchand de tissu, et il s’amuse beaucoup. Il a seulement oublié d’emporter du tissu. Un joueur qui regarde ses sacoches peut le remarquer."
   ],
   "hooks": [
-    "Sa liste de marchands dit au groupe qui surveiller en ville, à l’acte II.",
-    "S’il s’échappe de Puits-Maigre après avoir vu les personnages, il les décrit au Thalmor.",
-    "Au scénario 15, s’il est encore en vie, il joue dans une troupe de théâtre et reconnaît un personnage depuis la scène."
+    "Si le groupe lui prend sa liste de marchands, il sait déjà qui surveiller en ville, à l’acte II.",
+    "S’il a vu les personnages à Puits-Maigre et qu’il s’échappe, il les décrit au Thalmor.",
+    "S’il est encore vivant au scénario 15, il est devenu acteur. Un personnage est dans la salle, et Elyndor le reconnaît au milieu de sa grande tirade."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
-      "relation": "aux ordres de",
+      "relation": "sa supérieure",
       "note": "Elle le laisse travailler à sa façon tant qu’il réussit."
     },
     {
       "slug": "ammar-al-rihad",
-      "relation": "témoin à faire taire",
-      "note": "À Sentinelle, Ammar l’a entendu négocier derrière une porte. Il pourrait reconnaître sa voix."
+      "relation": "un témoin qu’il doit faire taire",
+      "note": "C’est Ammar qui a volé les trois feuilles. À Sentinelle, il a entendu Elyndor négocier derrière une porte, et il pourrait reconnaître sa voix."
     },
     {
       "slug": "warden-brolin",
-      "relation": "lui a acheté le plan",
-      "note": "Déguisé en marchand, il lui a payé le plan du passage secret."
+      "relation": "il lui a acheté le plan du fort",
+      "note": "Brolin est le gardien des cachots. Il croyait vendre son plan à un vrai marchand."
     }
   ],
   "tags": [
@@ -70,6 +71,6 @@
     "attaque": 13,
     "sante": 12,
     "degats": "1d8",
-    "note": "Fuit à la moitié de sa Santé, par un chemin qu’il a repéré à l’avance."
+    "note": "Quand il a perdu la moitié de sa Santé, il s’enfuit par un chemin qu’il a repéré à l’avance."
   }
 }

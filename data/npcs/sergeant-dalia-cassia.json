@@ -9,48 +9,48 @@
   ],
   "firstAppearance": {
     "act": "I",
-    "location": "Fort Brisegrès, devant les casiers"
+    "location": "Fort Brisegrès, devant la salle des casiers"
   },
-  "summary": "Dalia commande la garde de nuit de Fort Brisegrès. Elle s’est engagée à seize ans pour envoyer sa solde à ses parents, et on ne la paie plus depuis quatre mois. Quand le Thalmor attaque, au scénario 1, elle comprend avant les autres que le fort est perdu. Il lui reste deux jeunes soldats blessés, et elle ne peut pas les porter seule. Le groupe la retrouve à Anvil au scénario 9, puis à la porte de son bastion.",
-  "appearance": "Une Impériale d’une trentaine d’années, pas très grande, large d’épaules. On a réparé son armure si souvent que les plaques ne sont plus de la même couleur. Elle a de la suie plein le visage et tient debout par habitude.",
-  "voix": "Une voix cassée d’avoir crié, des mots de soldate. « Toi, prends-le sous les bras. Doucement, il a la jambe foutue. » « Merci. Allez, ne traînez pas ici. »",
+  "summary": "Dalia est sergente à Fort Brisegrès, la prison où sont enfermés les personnages au début de la campagne. Elle commande la garde de nuit. Elle s’est engagée à seize ans pour envoyer sa paie à ses parents, et on ne la paie plus depuis quatre mois. Au scénario 1, des soldats hauts-elfes attaquent le fort, et elle comprend avant les autres que tout est perdu. Il lui reste deux jeunes soldats blessés, et elle ne peut pas les porter toute seule. Le groupe la retrouve plus tard, au port d’Anvil, puis à la porte de son propre bastion.",
+  "appearance": "C’est une Impériale d’une trentaine d’années, pas très grande, avec de larges épaules. On a réparé son armure si souvent que les plaques ne sont plus de la même couleur. Elle a de la suie plein le visage. Elle n’a pas dormi depuis deux jours et elle tient debout par habitude.",
+  "voix": "Elle a la voix cassée d’avoir trop crié, et elle parle comme une soldate. « Toi, prends-le sous les bras. Doucement, il a la jambe foutue. » « Merci. Allez, ne traînez pas ici. »",
   "personality": [
     "Lucide",
     "Dure sans être cruelle",
     "Protectrice envers ses blessés"
   ],
   "goals": [
-    "Sortir les survivants du fort, ses deux blessés d’abord.",
-    "Ne pas être punie à la place de ses chefs. Ils n’ont jamais envoyé les renforts qu’elle demandait."
+    "Elle veut faire sortir les survivants du fort, en commençant par ses deux blessés.",
+    "Elle avait demandé des renforts et ses chefs ne les ont jamais envoyés. Elle ne veut pas être punie à leur place."
   ],
   "secrets": [
-    "Sur le bureau du capitaine Varo, elle a vu l’ordre de cacher un prisonnier, Ammar al-Rihad. Elle n’en a parlé à personne.",
+    "Elle a vu un ordre sur le bureau du capitaine Varo, qui commande le fort. Il disait de cacher un prisonnier, Ammar al-Rihad, et de n’en parler à personne. C’est justement l’homme que les Hauts-Elfes viennent chercher. Elle n’a rien dit à personne.",
     "Elle tient le registre des prisonniers et la liste des morts. Elle peut y écrire ce qu’elle veut, on la croira."
   ],
   "useInPlay": [
-    "Au scénario 1, elle menace pour la forme. Elle a besoin de bras et elle respecte ceux qui l’aident.",
-    "Au scénario 9, elle s’assoit à la table du groupe sans demander. S’ils l’ont aidée, ses deux soldats sont vivants. Sinon, l’un des deux est mort.",
-    "Si elle meurt à Brisegrès, le caporal Tarn prend son rôle dans les scénarios suivants."
+    "Au scénario 1, elle menace le groupe avec son épée, mais elle ne se battra pas. Elle a besoin d’aide pour porter ses blessés. Si les personnages l’aident, elle les laisse reprendre leurs affaires et elle les inscrit sur la liste des morts. Plus personne ne cherchera leurs vrais noms.",
+    "Au scénario 9, elle s’assoit à la table du groupe sans demander. S’ils l’avaient aidée, ses deux soldats sont vivants. Sinon, l’un des deux est mort en route, et elle le raconte.",
+    "Si elle meurt au fort, un pêcheur devenu soldat, le caporal Tarn, prend son rôle dans les scénarios suivants."
   ],
   "hooks": [
-    "Si elle a déclaré les personnages morts, elle continue de les protéger et les prévient par un billet à la fin du scénario 3.",
-    "Au scénario 15, elle rapporte le vieux registre et tend sa plume à un personnage pour qu’il corrige la ligne à son nom."
+    "Si elle a inscrit les personnages parmi les morts, elle continue à les protéger. À la fin du scénario 3, un cavalier leur apporte un mot d’elle, pour les prévenir que quelqu’un d’important cherche le nom d’Ammar.",
+    "Au scénario 15, un an après le voyage, elle rapporte le vieux registre du fort. Elle l’ouvre à la page d’un personnage et elle lui tend sa plume, pour qu’il corrige lui-même ce qui est écrit sur lui."
   ],
   "connections": [
     {
       "slug": "captain-rorik-varo",
-      "relation": "sous les ordres de",
-      "note": "Son capitaine à Brisegrès. Elle le respecte, même si elle n’approuve plus tous ses ordres."
+      "relation": "son capitaine au fort",
+      "note": "Elle le respecte, même si elle n’est plus d’accord avec tous ses ordres."
     },
     {
       "slug": "justiciar-larethil",
-      "relation": "ennemie",
-      "note": "Elle l’a vue mener l’attaque du fort et peut en témoigner."
+      "relation": "son ennemie",
+      "note": "Larethil commandait l’attaque du fort. Dalia l’a vue et elle pourrait le raconter devant un tribunal."
     },
     {
       "slug": "captain-olvar-reet",
-      "relation": "sous ses ordres à Anvil",
-      "note": "Il commande le port d’Anvil et lui confie les postes les plus durs."
+      "relation": "son capitaine à Anvil",
+      "note": "Il commande le port et il lui confie les postes les plus durs."
     }
   ],
   "tags": [
@@ -71,6 +71,6 @@
     "attaque": 13,
     "sante": 12,
     "degats": "1d8",
-    "note": "Se bat pour couvrir un blessé, jamais pour poursuivre."
+    "note": "Elle se bat pour protéger un blessé, jamais pour poursuivre quelqu’un."
   }
 }

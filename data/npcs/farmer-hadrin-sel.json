@@ -5,47 +5,47 @@
   "faction": "Habitants de Val-aux-Gerbes",
   "roles": [
     "Fermier",
-    "Collectionneur sans le vouloir"
+    "Voisin des Orsel"
   ],
   "firstAppearance": {
     "act": "II",
     "location": "Hameau de Val-aux-Gerbes"
   },
-  "summary": "Odran est fermier à Val-aux-Gerbes, à côté de la maison des Orsel. L’an dernier, il a trouvé dans un ravin des morceaux de machines dwemers et les a rapportés pour amuser ses enfants. Des pillards sont venus les chercher. Ils se sont trompés de maison et ils ont tué ses voisins. Le groupe le rencontre au scénario 5.",
-  "appearance": "Un Rougegarde d’une quarantaine d’années, grand et maigre, qui se courbe quand on lui parle. Il a les yeux rouges et une barbe de plusieurs jours. Il sursaute dès qu’on remue un outil.",
-  "voix": "Il hésite beaucoup et commence toujours par un sujet sans importance. « Il fait lourd. Vous avez eu de la route, non ? » Laissez-le aller jusqu’au bout sans le brusquer, et il finit par dire la vérité.",
+  "summary": "Odran est fermier à Val-aux-Gerbes, un petit hameau. L’an dernier, il a trouvé dans un ravin des morceaux de vieilles machines et il les a rapportés pour amuser ses enfants. Ces machines viennent des Dwemers, un peuple d’ingénieurs disparu, et des gens paient très cher pour en avoir. Des pillards sont venus les chercher. Ils se sont trompés de maison et l’un d’eux a tué ses voisins, les Orsel. Odran sait que c’était lui qu’on cherchait. Les personnages le rencontrent au scénario 5, quand ils viennent défendre le hameau.",
+  "appearance": "C’est un Rougegarde d’une quarantaine d’années, grand et maigre, qui se courbe quand on lui parle. Il a les yeux rouges et une barbe de plusieurs jours. Il sursaute dès qu’on remue un outil.",
+  "voix": "Il hésite beaucoup et il commence toujours par parler d’autre chose. « Il fait lourd. Vous avez eu de la route, non ? » Si on le laisse aller jusqu’au bout sans le brusquer, il finit par dire la vérité.",
   "personality": [
     "Honnête",
     "Anxieux",
     "Têtu quand on le pousse"
   ],
   "goals": [
-    "Protéger sa femme et ses enfants.",
-    "Se débarrasser du coffret sans que personne apprenne qu’on le cherchait.",
-    "Se faire pardonner la mort des Orsel. Il ne sait pas comment."
+    "Il veut protéger sa femme et ses enfants.",
+    "Il veut se débarrasser du coffret où il a rangé ses trouvailles, sans que personne n’apprenne que les pillards le cherchaient.",
+    "Il voudrait se faire pardonner la mort des Orsel, et il ne sait pas comment."
   ],
   "secrets": [
     "La nuit du meurtre, il a entendu du bruit chez les Orsel et il n’est pas sorti. Il n’en a parlé à personne. Depuis, il ne dort presque plus.",
-    "Le coffret que cherchent les pillards est caché dans son étable, sous la mangeoire."
+    "Le coffret est dans son étable, sous la mangeoire."
   ],
   "useInPlay": [
-    "Il avoue tout avec un jet de Discours DD 12. Si le jet est raté, il se ferme. À la tombée de la nuit, il essaie de déplacer le coffret tout seul, et les pillards le voient.",
-    "Le groupe devra décider s’il dit au hameau pourquoi les Orsel sont morts. Le choix est difficile, laissez du temps aux joueurs."
+    "Si les personnages lui parlent, il avoue tout avec un jet de Discours DD 12. Si le jet est raté, il rentre chez lui. La nuit venue, il essaie de changer le coffret de cachette tout seul, et les pillards le voient.",
+    "À la fin, le groupe doit décider s’il dit au hameau pourquoi les Orsel sont morts. Il n’y a pas de bonne réponse, alors laissez aux joueurs le temps d’en discuter."
   ],
   "hooks": [
-    "Si les pillards n’ont pas eu le coffret, il le donne au groupe. On y trouve une tige d’airain, +2 à un seul jet sur un mécanisme de l’Airain creux, la ruine du scénario 6.",
-    "Si les personnages disent la vérité au hameau, il doit partir avec sa famille et leur demande de l’accompagner en ville. Leur contact lui trouve une place de palefrenier."
+    "Si les pillards n’ont pas eu le coffret, il le donne au groupe. On y trouve une tige d’airain. Elle donne +2 à un seul jet sur un mécanisme de l’Airain creux, la ruine dwemer du scénario 6.",
+    "Si les personnages disent la vérité, les voisins ne veulent plus de lui. Il doit partir le jour même avec sa famille, et il demande au groupe de l’accompagner en ville. Celinne Fairmont ou Salim Jarin, l’allié du groupe là-bas, lui trouve du travail dans une écurie."
   ],
   "connections": [
     {
       "slug": "elder-mira-tilsen",
-      "relation": "protégé par elle",
-      "note": "Elle le protège sans savoir ce qu’il cache, et il n’arrive plus à la regarder en face."
+      "relation": "elle le protège",
+      "note": "Mira est la doyenne du hameau. Elle le protège sans savoir ce qu’il cache, et il n’arrive plus à la regarder en face."
     },
     {
       "slug": "bandit-captain-ronvek",
-      "relation": "cherché par lui",
-      "note": "On paie ce chef de pillards pour voler le coffret. Il ne sait pas encore qu’Odran l’a chez lui."
+      "relation": "il cherche son coffret",
+      "note": "On paie ce chef de pillards pour voler le coffret. Il ne sait pas encore que c’est Odran qui l’a."
     }
   ],
   "scenarios": [

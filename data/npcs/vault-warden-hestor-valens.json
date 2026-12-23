@@ -9,47 +9,47 @@
   ],
   "firstAppearance": {
     "act": "III",
-    "location": "Le dépôt impérial de Vilverin, ruine ayléide"
+    "location": "Le dépôt de Vilverin, une vieille ruine au bord d’un lac"
   },
-  "summary": "Hestor garde depuis dix-neuf ans le dépôt de Vilverin, une vieille ruine où l’Empire range ses objets dangereux ou gênants. Il a deux jeunes recrues pour toute compagnie. Au scénario 11, le groupe vient y chercher la bride, un anneau dwemer indispensable au navire volant. Hestor a reçu deux lettres. L’une lui dit d’ouvrir, l’autre de refuser, et il ne sait vraiment pas quoi faire.",
-  "appearance": "Soixante ans, grand et maigre, de grandes oreilles et un long visage sérieux. Son uniforme est démodé et parfaitement repassé. Il se tient droit malgré une hanche douloureuse, un gros trousseau de clés numérotées à la ceinture.",
+  "summary": "Hestor garde le dépôt de Vilverin depuis dix-neuf ans. C’est une ruine où l’Empire range les objets dangereux dont il ne sait pas quoi faire. Il vit là avec deux jeunes recrues. Au scénario 11, le groupe vient y chercher la bride, un anneau de métal dont il a besoin pour son navire volant. Mais Hestor a reçu deux lettres officielles. La première lui dit de donner l’anneau, la seconde lui dit de refuser. Il aime les règles, et cette fois il ne sait vraiment pas quoi faire.",
+  "appearance": "C’est un Impérial de soixante ans, grand et maigre, avec de grandes oreilles et un long visage sérieux. Son uniforme est démodé et parfaitement repassé. Il se tient droit malgré sa hanche qui lui fait mal. Il porte à la ceinture un gros trousseau de clés numérotées.",
   "personality": [
     "Rigide",
     "Calme",
     "Mal à l’aise dès qu’il faut improviser"
   ],
   "goals": [
-    "Suivre les ordres, même quand ils se contredisent.",
-    "Ne rien écrire de faux. Autrefois, on a truqué des registres pour accuser son chef d’un vol. Cet homme innocent est mort en prison."
+    "Il veut obéir aux ordres, même quand ils disent le contraire l’un de l’autre.",
+    "Il ne veut rien écrire de faux dans son registre. Autrefois, quelqu’un a truqué des registres pour faire accuser son chef d’un vol. Cet homme était innocent, et il est mort en prison."
   ],
   "secrets": [
-    "La bonne lettre vient de Caeso, le secrétaire de la légate Serena. La fausse vient de Vaelor, un espion du Thalmor.",
-    "Quelques jours avant le groupe, un homme du bastion est venu regarder la bride. C’était Lucan Meroval, le saboteur, sous un faux nom. Sa signature penche vers la gauche."
+    "La bonne lettre vient de Caeso, le secrétaire d’une générale de l’Empire. Il s’occupe des embauches et du courrier sur le chantier du groupe. La fausse vient de Vaelor, un espion du Thalmor, le parti des Hauts-Elfes.",
+    "Quelques jours avant le groupe, un homme du chantier est venu regarder l’anneau. Il a signé le registre d’un faux nom, avec une écriture qui penche vers la gauche. C’était Lucan Meroval, le traître qui abîme le navire en cachette. Le groupe peut recopier la signature, elle l’aidera à le démasquer."
   ],
   "useInPlay": [
-    "Il demande sincèrement conseil. Il fait asseoir les gens et aligne ses deux lettres sur la table.",
-    "Il respecte les gens qui respectent son registre. À ceux-là, il montre la signature de son visiteur.",
-    "Il ne se bat pas. Si on passe en force ou dans son dos, il écrit tout, et Vaelor le lira."
+    "Il fait asseoir les personnages, il pose ses deux lettres bien alignées sur la table et il leur demande ce qu’ils feraient à sa place. Il veut vraiment leur avis.",
+    "Si les joueurs sont polis et prennent son registre au sérieux, il leur montre la page signée par son visiteur.",
+    "Il ne sait pas se battre. Si le groupe passe en force ou en cachette, il écrit leurs noms dans son registre. L’espion Vaelor les lira."
   ],
   "hooks": [
-    "Il se demande qui savait que le groupe viendrait. Seuls les gens du bastion étaient au courant.",
-    "Humilié devant ses recrues, il témoignera contre le groupe le jour où l’Empire l’interrogera."
+    "Il demande au groupe qui savait qu’il allait venir. Laissez les joueurs y réfléchir. Seuls les gens du chantier étaient au courant, donc le traître est parmi eux.",
+    "Si le groupe l’a humilié devant ses recrues, il témoignera contre lui le jour où l’Empire lui posera des questions."
   ],
   "connections": [
     {
       "slug": "aide-caeso-vibius",
-      "relation": "lui rend compte",
-      "note": "Le secrétaire de la légate. La bonne lettre porte sa signature."
+      "relation": "il lui a écrit la bonne lettre",
+      "note": "Caeso est le secrétaire de la légate Serena, une générale de l’Empire. C’est à lui qu’Hestor rend des comptes."
     },
     {
       "slug": "agent-vaelor",
-      "relation": "trompé par lui",
-      "note": "Vaelor a visité le dépôt en se disant inspecteur. Hestor l’a trouvé très bien élevé."
+      "relation": "il l’a trompé",
+      "note": "Vaelor a visité le dépôt en se disant inspecteur, puis il a envoyé la fausse lettre. Hestor l’a trouvé très bien élevé."
     },
     {
       "slug": "saboteur-lucan-meroval",
-      "relation": "l’a laissé entrer",
-      "note": "Les papiers de ce visiteur étaient en règle."
+      "relation": "il l’a laissé entrer",
+      "note": "Ses papiers avaient l’air en règle, alors Hestor lui a montré l’anneau."
     }
   ],
   "tags": [
@@ -63,9 +63,9 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Il ne se bat que pour défendre son registre."
+    "note": "Il se bat seulement pour défendre son registre."
   },
-  "voix": "Lent et courtois, il vouvoie même ses recrues. Le règlement le rassure, alors il le cite. « Article quatorze. Enfin, je crois que c’est le quatorze. Asseyez-vous, je vais vérifier. »",
+  "voix": "Il est lent et poli, et il vouvoie même ses recrues. Le règlement le rassure, alors il en parle tout le temps. « Article quatorze. Enfin, je crois que c’est le quatorze. Asseyez-vous, je vais vérifier. »",
   "scenarios": [
     "act-iii/dawn-of-cyrodiil"
   ]

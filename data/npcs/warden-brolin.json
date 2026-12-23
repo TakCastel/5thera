@@ -11,46 +11,46 @@
     "act": "I",
     "location": "Fort Brisegrès, les cachots"
   },
-  "summary": "Brolin a quitté Bordeciel pour devenir soldat. On en a fait un gardien de prison, et depuis dix ans il en veut à tout le monde, surtout à ses prisonniers. Il est mal payé et il se laisse acheter. La nuit de l’attaque, au scénario 1, le groupe tombe sur lui dans l’escalier des cachots. Il est terrorisé et il serre ses clés contre lui.",
-  "appearance": "Un gros Nordique d’une cinquantaine d’années, vite essoufflé, la barbe en désordre et le nez rougi par l’alcool. Son uniforme ne ferme plus sur le ventre. À cause de ses genoux, il descend les escaliers de travers.",
-  "voix": "Il menace, s’embrouille et finit par demander de l’aide. « Vous, vous retournez dans… non, attendez, partez pas ! » « J’ai toujours été correct avec vous, moi, vous pouvez le dire. »",
+  "summary": "Brolin est le gardien des cachots de Fort Brisegrès, la prison où sont enfermés les personnages au début de la campagne. Il est venu de Bordeciel pour devenir soldat, et on en a fait un gardien de prison. Depuis dix ans, il en veut à tout le monde, surtout à ses prisonniers. Il est mal payé, alors il accepte volontiers un peu d’argent pour fermer les yeux. Au scénario 1, des soldats hauts-elfes attaquent le fort. Il descend se cacher dans les cachots, et il tombe sur les personnages en train de s’évader. Il est terrorisé et il serre ses clés contre lui.",
+  "appearance": "C’est un gros Nordique d’une cinquantaine d’années, vite essoufflé. Il a la barbe en désordre et le nez rougi par l’alcool. Son uniforme ne ferme plus sur le ventre. Il a mal aux genoux et il descend les escaliers de travers.",
+  "voix": "Il menace, il s’embrouille, et il finit par demander de l’aide. « Vous, vous retournez dans… non, attendez, partez pas ! » « J’ai toujours été correct avec vous, moi, vous pouvez le dire. »",
   "personality": [
     "Grossier",
     "Lâche",
     "Rancunier"
   ],
   "goals": [
-    "Sortir du fort vivant. Il n’a que ses clés à offrir contre une protection.",
-    "Trouver quelqu’un à accuser à sa place si l’on découvre comment les elfes sont entrés."
+    "Il veut sortir du fort vivant. Il n’a que ses clés à offrir à ceux qui voudront bien le protéger.",
+    "Les Hauts-Elfes sont entrés à cause de lui. Il cherche quelqu’un à accuser à sa place, au cas où ça se saurait."
   ],
   "secrets": [
-    "Le mois dernier, il a vendu un plan du fort, avec le passage secret, à un marchand elfe très poli. C’était l’espion Elyndor. Brolin vient de le comprendre.",
-    "S’rifa le payait pour laisser passer sa contrebande. Il a eu peur qu’on découvre leur arrangement et il est allé la dénoncer au capitaine Varo."
+    "Le mois dernier, il a vendu un plan du fort à un marchand elfe très poli. Il y a un passage secret dans les murs, et il était dessiné dessus. Ce marchand s’appelait Elyndor, et c’était un espion. Brolin vient de le comprendre.",
+    "S’rifa, la contrebandière de la cellule d’en face, le payait pour qu’il ne dise rien de ses affaires. Il a eu peur que ça se sache, et il est allé la dénoncer au capitaine du fort."
   ],
   "useInPlay": [
-    "Il commence par menacer et il finit par supplier. Il ne regarde jamais S’rifa.",
-    "Si on le rassure et qu’on l’emmène, il ouvre toutes les portes et finit par avouer pour le plan.",
-    "Si on l’abandonne, il décrit les évadés au Thalmor pour sauver sa peau."
+    "Au début, il menace les personnages. À la fin, il les supplie. Il ne regarde jamais S’rifa, et les joueurs peuvent se demander pourquoi.",
+    "Si le groupe le rassure et l’emmène, il ouvre toutes les portes. Un peu plus tard, il avoue qu’il a vendu le plan.",
+    "Si le groupe lui prend ses clés et l’abandonne, il décrit les évadés aux Hauts-Elfes pour sauver sa peau. Leurs portraits seront affichés au scénario 3."
   ],
   "hooks": [
-    "Protégé par le groupe, il peut réapparaître à l’acte II, portier d’une maison mal famée. Il se souvient qu’il leur doit un service.",
-    "S’il les a dénoncés, le Thalmor ne l’a jamais payé, et il s’en plaint dans toutes les tavernes. On le retrouve facilement."
+    "Si le groupe l’a protégé, il peut revenir à l’acte II. Il garde la porte d’une maison louche, en ville, et il se souvient qu’il leur doit un service.",
+    "S’il les a dénoncés, les Hauts-Elfes ne l’ont jamais payé. Il s’en plaint dans toutes les tavernes, donc le groupe peut le retrouver facilement."
   ],
   "connections": [
     {
       "slug": "srifa",
-      "relation": "ancien complice",
-      "note": "Elle le payait et il l’a dénoncée. Il n’ose plus la regarder en face."
+      "relation": "il l’a trahie",
+      "note": "Elle le payait et il l’a dénoncée quand même. Il n’ose plus la regarder en face."
     },
     {
       "slug": "captain-rorik-varo",
-      "relation": "sous les ordres de",
-      "note": "Le capitaine du fort lui fait peur, et il l’évite."
+      "relation": "son capitaine",
+      "note": "Varo commande le fort. Il fait peur à Brolin, qui l’évite le plus possible."
     },
     {
       "slug": "operative-elyndor",
-      "relation": "lui a vendu le plan",
-      "note": "Il l’a pris pour un marchand. L’argent est déjà dépensé."
+      "relation": "il lui a vendu le plan du fort",
+      "note": "Brolin l’a pris pour un marchand. Il a déjà dépensé l’argent."
     }
   ],
   "tags": [
@@ -68,6 +68,6 @@
     "attaque": 11,
     "sante": 8,
     "degats": "1d6",
-    "note": "Se rend à la moitié de sa Santé."
+    "note": "Il se rend quand il a perdu la moitié de sa Santé."
   }
 }

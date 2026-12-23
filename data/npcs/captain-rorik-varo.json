@@ -4,58 +4,58 @@
   "race": "Impérial",
   "faction": "Légion impériale",
   "roles": [
-    "Commandant de la garnison"
+    "Commandant de la prison"
   ],
   "firstAppearance": {
     "act": "I",
     "location": "Fort Brisegrès, bureau du capitaine"
   },
-  "summary": "Varo commande Fort Brisegrès, une vieille forteresse que l’Empire a presque oubliée. Ses trente soldats attendent leur solde depuis quatre mois. On lui a ordonné de cacher un prisonnier, Ammar al-Rihad, et il en a honte. Au scénario 1, pendant l’attaque, il brûle ses papiers et commence à deviner pourquoi ses hommes meurent.",
-  "appearance": "Un Impérial de cinquante ans passés, grand et lourd, les yeux rougis par la fumée. Il a enfilé sa cuirasse par-dessus sa chemise de nuit et mal fermé les sangles.",
-  "voix": "Il crie avant de réfléchir, puis sa voix retombe et on entend un homme fatigué. « Qui vous a permis d’entrer ? Non, laissez. Fermez la porte, au moins. »",
+  "summary": "Varo commande Fort Brisegrès, la vieille prison de montagne où les personnages sont enfermés au début de la campagne. L’Empire a presque oublié cet endroit, et ses trente soldats n’ont pas été payés depuis quatre mois. On lui a ordonné de cacher là un prisonnier, Ammar al-Rihad, sans lui expliquer pourquoi. Il en a honte. Au scénario 1, des soldats hauts-elfes attaquent le fort pour reprendre cet homme. Varo est dans son bureau, il brûle ses papiers et il commence à comprendre pourquoi ses hommes meurent.",
+  "appearance": "C’est un Impérial de plus de cinquante ans, grand et lourd, avec les yeux rougis par la fumée. L’attaque l’a tiré du lit. Il a mis sa cuirasse par-dessus sa chemise de nuit et il a mal fermé les sangles.",
+  "voix": "Il crie avant de réfléchir. Ensuite sa voix retombe, et on entend un homme fatigué. « Qui vous a permis d’entrer ? Non, laissez. Fermez la porte, au moins. »",
   "personality": [
-    "Pragmatique",
+    "Pratique",
     "Cassant quand il a peur",
-    "Honnête si on lui laisse une issue"
+    "Honnête si on ne le met pas au pied du mur"
   ],
   "goals": [
-    "Sortir de là avec le plus de soldats vivants possible.",
-    "Savoir qui est Ammar et pourquoi on le lui fait cacher.",
-    "Expliquer la perte du fort à ses chefs. S’il ne croit pas les personnages, il les accusera d’avoir aidé les attaquants."
+    "Il veut sortir de là avec le plus de soldats vivants possible.",
+    "Il veut savoir qui est Ammar et pourquoi on le lui fait cacher.",
+    "Il devra expliquer à ses chefs comment il a perdu le fort. S’il ne croit pas les personnages, il dira que ce sont eux qui ont fait entrer les Hauts-Elfes."
   ],
   "secrets": [
-    "La lettre qui lui ordonne de cacher Ammar est sur sa table, signée du conseiller Daro. Elle prouve qu’un puissant de l’Empire connaissait l’affaire et l’a étouffée.",
-    "Il a demandé quatre fois des renforts. On a toujours refusé, et il n’a pas osé le dire à ses hommes."
+    "La lettre qui lui ordonne de cacher Ammar est posée sur sa table. Elle est signée du conseiller Daro, un homme puissant à la capitale. Elle prouve que quelqu’un de haut placé connaissait l’affaire et a voulu l’étouffer.",
+    "Il a demandé quatre fois des renforts et on les lui a toujours refusés. Il n’a pas osé le dire à ses hommes."
   ],
   "useInPlay": [
-    "Sa scène, au scénario 1, disparaît au quatrième cran de l’horloge, quand la tour sud s’écroule.",
-    "Pour le convaincre qu’ils ont le même ennemi, il faut un jet de Discours DD 12, avec +2 si on lui montre le cachet du dossier. Il donne alors la lettre et laisse partir les évadés.",
-    "Si le jet échoue, ou si on le vole, il les prend pour des complices. Quatre de ses soldats les rattrapent au scénario 2."
+    "Au scénario 1, vous tenez une horloge qui montre le temps qui reste avant que le fort s’écroule. Le bureau de Varo est dans la tour sud, et cette tour tombe au quatrième cran. Après, on ne peut plus jouer sa scène.",
+    "Les personnages peuvent le convaincre qu’ils n’y sont pour rien, avec un jet de Discours DD 12. Ils ont +2 s’ils lui montrent le cachet de cire du « dossier », l’étui de papiers secrets que les Hauts-Elfes sont venus chercher. Si le jet est réussi, Varo leur donne la lettre et il les laisse partir.",
+    "Si le jet est raté, ou s’ils le volent, il est sûr qu’ils sont complices des attaquants. Quatre de ses soldats les poursuivent au scénario 2."
   ],
   "hooks": [
-    "La lettre ressert au scénario 8. Elle donne +2 avec le conseiller Daro, qui ne veut pas qu’elle circule, et +2 avec la légate Serena, à qui on n’avait rien dit.",
-    "S’il survit, la Légion le met aux arrêts pour avoir perdu son fort. Le témoignage des personnages pourrait l’aider."
+    "La lettre servira au scénario 8, quand les personnages iront chercher des alliés à la capitale. Elle donne +2 pour convaincre le conseiller Daro, qui ne veut surtout pas qu’elle circule. Elle donne aussi +2 avec la légate Serena, une générale à qui on avait tout caché.",
+    "L’armée le met aux arrêts pour avoir perdu son fort. Au scénario 8, si les personnages racontent à Serena ce qui s’est vraiment passé, elle le fait libérer."
   ],
   "connections": [
     {
       "slug": "justiciar-larethil",
-      "relation": "ennemie",
-      "note": "Cette officière du Thalmor attaque son fort et tue ses soldats. Il n’a pas assez d’hommes pour lui résister."
+      "relation": "elle attaque son fort",
+      "note": "Cette officière haute-elfe tue ses soldats, et il n’a pas assez d’hommes pour lui résister."
     },
     {
       "slug": "ammar-al-rihad",
-      "relation": "gardien de",
-      "note": "Il devait garder cet homme en secret et n’en parler à personne."
+      "relation": "il le garde prisonnier",
+      "note": "Il doit le garder en secret et n’en parler à personne."
     },
     {
       "slug": "sergeant-dalia-cassia",
-      "relation": "supérieur de",
-      "note": "Il se repose beaucoup sur elle et ne le lui a jamais dit."
+      "relation": "elle est sous ses ordres",
+      "note": "Il se repose beaucoup sur cette sergente, et il ne le lui a jamais dit."
     },
     {
       "slug": "warden-brolin",
-      "relation": "supérieur de",
-      "note": "Le gardien de ses cachots est malhonnête et lâche. Varo le sait, mais il n’a personne pour le remplacer."
+      "relation": "il est sous ses ordres",
+      "note": "Brolin garde les cachots. Il est malhonnête et lâche. Varo le sait, mais il n’a personne pour le remplacer."
     }
   ],
   "tags": [
@@ -71,6 +71,6 @@
     "attaque": 14,
     "sante": 22,
     "degats": "1d8",
-    "note": "Épuisé : une seule attaque par tour."
+    "note": "Il est épuisé et n’attaque qu’une fois par tour."
   }
 }

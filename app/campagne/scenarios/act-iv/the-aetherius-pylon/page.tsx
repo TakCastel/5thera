@@ -6,6 +6,7 @@ import { Bilan } from '@/components/Bilan'
 import { BookHeading } from '@/components/BookHeading'
 import { BookSection } from '@/components/BookSection'
 import { Choix } from '@/components/Choix'
+import { Plan } from '@/components/Plan'
 import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPage } from '@/components/ScenarioPage'
@@ -17,545 +18,507 @@ export default function Page() {
     <ScenarioPage id="act-iv/the-aetherius-pylon">
       <BookSection title="L’essentiel">
         <p>
-          Les personnages sont sur Masser, la grande lune rouge. Ils viennent d’ouvrir une porte ronde, et derrière, un
-          puits descend jusqu’au Pylône d’Aetherius. Cette très vieille machine commande les lunes. Une fois réveillée,
-          elle peut arrêter le Numidium, le géant de métal qui marche sur l’Empire.
+          C’est la grande bataille de la campagne, et elle se passe sur la lune. Un géant de métal, le Numidium, marche sur l’Empire et écrase les villes sur son passage. Aucune armée ne peut l’arrêter. Il existe pourtant une très vieille machine qui en est capable, le Pylône d’Aetherius. Elle est cachée sous le sol de Masser, la grande lune rouge.
         </p>
         <p>
-          Il faut une clé pour la réveiller, et le groupe l’a déjà : un petit cristal bleu ramassé au scénario 6, qu’on
-          appelle le fragment.
+          Les personnages ont fait le voyage dans un vaisseau volant. Ils viennent d’ouvrir la porte d’un puits très profond, et le Pylône est tout au fond. Il dort. Pour le réveiller, il faut une clé, et ils l’ont déjà : c’est un petit cristal bleu qu’ils ont trouvé dans une ruine, au scénario 6. Dans toute la campagne, on l’appelle « le fragment ».
         </p>
         <p>
-          L’archimage Vaelion Sul arrive juste derrière eux. Il a reconstruit le géant et il veut aussi la machine, mais
-          il lui manque la clé. Il essaiera d’abord de convaincre le groupe. Si ça ne marche pas, il se battra.
+          Le grand méchant arrive juste derrière eux. Vaelion Sul est un mage haut-elfe, et c’est lui qui a reconstruit le géant. Il a besoin de la machine lui aussi, mais il n’a pas la clé. Il va d’abord essayer de convaincre les personnages de le laisser faire. S’ils refusent, il se battra.
         </p>
         <p>
-          Il faut six réussites pour réveiller le Pylône. À chaque tour, les joueurs choisissent entre faire avancer la
-          machine et protéger ceux qui y travaillent. À la sixième, le géant se fige et le combat s’arrête, même si
-          Vaelion est encore debout. Le groupe aura gagné une nuit.
+          Les joueurs n’ont pas besoin de le tuer pour gagner. Ils doivent réussir six gestes sur la machine pendant que Vaelion essaie de les en empêcher. À la sixième réussite, le Pylône se réveille, le géant s’arrête et la bataille est finie.
         </p>
       </BookSection>
 
-      <BookSection title="L’archimage et ses soixante élèves">
+      <BookSection title="Qui est Vaelion Sul et ce qu’il veut">
         <p>
-          Les joueurs ont lu le nom de <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> au bas d’un ordre, la nuit de
-          leur évasion. Ils ont entendu sa voix pendant la bataille d’Anvil. Ce soir, ils le rencontrent, et vous allez
-          le jouer jusqu’à la fin de la séance.
+          Les joueurs connaissent <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> sans l’avoir jamais vu. Son nom était en bas d’un ordre, dans les papiers trouvés la nuit de leur évasion. Plus tard, pendant la bataille du port d’Anvil, ils ont entendu sa voix, qu’il faisait porter par magie dans toute la ville. Ce soir, ils le rencontrent enfin, et vous allez le jouer pendant presque toute la séance. Prenez donc le temps de le comprendre.
         </p>
         <p>
-          Vaelion est un Haut-Elfe. Il enseignait la magie à Alinor, la capitale de son peuple. Pendant la Grande Guerre
-          contre l’Empire, du temps des grands-parents de vos personnages, l’armée lui a demandé ses meilleurs élèves.
-          Il en a choisi soixante lui-même. Quatre sont rentrés.
+          Vaelion était professeur de magie à Alinor, la capitale des Hauts-Elfes. Il y a une soixantaine d’années, son peuple a fait la guerre à l’Empire. On l’appelle la Grande Guerre. L’armée lui a demandé ses meilleurs élèves, et il en a choisi soixante lui-même. Quatre sont revenus.
         </p>
         <p>
-          Il a cherché un coupable pendant des années. Il en a voulu aux généraux, puis à Tiber Septim, l’homme qui a
-          fondé l’Empire il y a des siècles. Et un jour, il s’est dit que sans Empire, il n’y aurait pas eu de guerre et
-          que ses élèves seraient vivants.
+          Il a passé des années à chercher à qui la faute. Il en a d’abord voulu aux généraux. Puis il a pensé à Tiber Septim, l’homme qui a fondé l’Empire il y a des siècles. Si l’Empire n’avait jamais existé, il n’y aurait pas eu de guerre, et ses élèves seraient encore vivants. Depuis ce jour-là, il cherche comment effacer l’Empire.
         </p>
         <p>
-          Le Pylône peut lui donner ce monde-là. Les deux lunes obligent le monde à n’avoir qu’une seule histoire, un
-          peu comme une corde retient un bateau au quai. Avec la machine, on peut attacher la corde à une autre
-          histoire. Vaelion a choisi la sienne, où personne n’a fondé l’Empire.
+          Il est devenu l’archimage du Thalmor, le parti qui gouverne les Hauts-Elfes, et il a trouvé la solution dans de vieux livres. Le Pylône commande les deux lunes, et ce sont les lunes qui obligent le monde à n’avoir qu’une seule histoire. Imaginez un bateau attaché au quai par une corde : le bateau, c’est le monde, et la corde, ce sont les lunes. Avec le Pylône, on peut détacher la corde et l’attacher à une autre histoire. Vaelion a choisi une histoire où personne n’a fondé l’Empire.
         </p>
         <p>
-          Le Numidium lui sert à desserrer le nœud. Là où le géant passe, plusieurs histoires du monde se mélangent et
-          la vraie devient plus facile à changer. Le géant ne s’arrête que si Masser brille au-dessus de lui. Cette
-          nuit, il ne reste qu’un croissant de lune, et demain il n’y aura plus rien.
+          Le Numidium lui sert à desserrer le nœud. Partout où le géant passe, plusieurs histoires du monde se mélangent, et la vraie devient plus facile à changer.
         </p>
         <p>
-          Le géant a déjà écrasé des villes. Vaelion connaît leurs noms, mais il se dit qu’elles seront debout dans
-          l’autre histoire. Il pense moins aux gens qui n’y seront pas, tous ceux qui sont nés ou se sont rencontrés
-          grâce à l’Empire. Les joueurs peuvent le lui dire en face.
+          D’habitude, le géant s’arrête quand Masser brille au-dessus de lui. Mais cette nuit, il ne reste qu’un mince croissant de lune, et demain ce sera la nouvelle lune : on ne verra plus Masser du tout. Il faut donc que le Pylône soit réveillé cette nuit.
         </p>
-        <RuleBox title="Les ancres des personnages" label="À préparer">
+        <p>
+          Vaelion sait que son géant a tué beaucoup de gens. Il se dit que ce n’est pas grave, puisqu’ils seront en vie dans l’autre histoire. Il pense moins à tous ceux qui n’y seront pas, parce que leurs parents ne se seraient jamais rencontrés sans l’Empire. C’est le gros défaut de son plan, et les joueurs peuvent le lui dire en face.
+        </p>
+        <RuleBox title="L’ancre de chaque personnage" label="À préparer">
           <p>
-            Au départ du vaisseau, au scénario 12, chaque joueur a noté un lieu ou une personne que son personnage
-            cherchait des yeux en bas. C’est son ancre. Elle servira ce soir, si la machine lui embrouille l’esprit.
+            Au scénario 12, quand le vaisseau a décollé, vous avez demandé à chaque joueur quel lieu ou quelle personne son personnage cherchait des yeux, en bas. On appelle ça son ancre. Elle va servir ce soir. Quand la machine embrouille l’esprit d’un personnage, un compagnon peut lui crier le nom de son ancre pour le ramener à lui.
           </p>
           <p>
-            Si un joueur n’en a pas, posez-lui la question maintenant : à qui ou à quoi pense ton personnage quand il
-            veut rentrer chez lui ?
+            Vérifiez que chacun en a une. Si ce n’est pas le cas, posez la question maintenant : à qui ou à quoi pense ton personnage quand il a envie de rentrer chez lui ?
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="Une course jusqu’au fond du puits">
+      <BookSection title="Ce qu’il faut préparer avant la séance">
         <p>
-          Les personnages arrivent les premiers. Pendant quelques tours, ils vont pouvoir travailler sur la machine sans
-          que personne les attaque. Reprenez vos notes et comptez ces tours d’avance.
+          Les personnages arrivent au Pylône avant Vaelion. Pendant quelques tours, ils pourront donc travailler sur la machine sans que personne les attaque. Un tour, c’est le temps que chaque joueur fasse une action, comme en combat.
         </p>
-        <RuleBox title="Les tours gagnés sur Vaelion" label="Règle">
-          <p><strong>1 tour</strong> dans tous les cas.</p>
+        <p>
+          Le nombre de tours dépend de ce que le groupe a fait dans les scénarios précédents. Reprenez vos notes et faites le compte.
+        </p>
+        <RuleBox title="Combien de tours avant l’arrivée de Vaelion" label="Règle">
           <p>
-            <strong>+1 tour</strong> si le groupe est descendu tout de suite, sans dormir ni repasser par le vaisseau.
+            Le groupe a <strong>1 tour</strong> d’avance dans tous les cas. Ajoutez ou retirez ensuite ce qui suit.
           </p>
           <p>
-            <strong>+1 tour</strong> si le groupe a aligné les anneaux de la porte ronde. Il l’a refermée derrière lui
-            et Vaelion doit la forcer.
+            <strong>+1 tour</strong> si le groupe est descendu dans le puits dès qu’il l’a ouvert, sans dormir et sans être repassé par le vaisseau.
           </p>
           <p>
-            <strong>+1 tour</strong> si une barricade de câbles barre le haut du puits. Pour ça, il fallait avoir pris
-            le saboteur Lucan Meroval vivant au scénario 11.
+            <strong>+1 tour</strong> si le groupe a ouvert la porte du puits en alignant ses anneaux, à la fin du scénario 13. Une porte ouverte de cette façon peut se refermer. Le groupe l’a refermée derrière lui, et Vaelion perd du temps à la forcer.
           </p>
           <p>
-            <strong>-1 tour</strong> si la marque du démon brille encore sur le vaisseau depuis le scénario 12. Vaelion
-            a suivi sa lueur.
+            <strong>+1 tour</strong> si le groupe a construit une barricade en haut du puits. Il fallait pour ça avoir pris vivant Lucan Meroval, un saboteur du Thalmor, au scénario 11.
           </p>
-          <p>Si le total tombe à 0, l’archimage entre dès que le groupe a découvert la salle.</p>
+          <p>
+            <strong>-1 tour</strong> si une marque magique brille encore sur la porte du vaisseau. Un démon l’a gravée pendant le voyage, au scénario 12. Vaelion n’a eu qu’à suivre sa lueur.
+          </p>
+          <p>
+            Si vous arrivez à 0, Vaelion entre juste après la description de la salle.
+          </p>
         </RuleBox>
 
-        <BookHeading>Un ennemi qui connaît la route</BookHeading>
+        <BookHeading>Est-ce que Vaelion a pu se préparer ?</BookHeading>
         <p>
-          Vaelion savait peut-être où se poser. Si le groupe a ouvert l’observatoire avec le fragment, l’archimage a vu
-          la lumière de loin. Si le Thalmor a volé ou recopié la tablette de l’Airain creux, aux scénarios 7 et 8, il
-          connaissait déjà la route.
+          Il y a deux façons pour lui d’avoir su d’avance où se poser. Au scénario 13, si le groupe a ouvert la première porte avec le fragment, un rayon de lumière est monté dans le ciel et Vaelion l’a vu. Aux scénarios 7 et 8, le Thalmor a aussi pu voler ou recopier la tablette de l’Airain creux, la plaque de métal où est gravée la route de Masser.
         </p>
         <p>
-          Dans un cas comme dans l’autre, ses gardes et lui agiront avant
-          tout le monde au premier tour du combat.
+          Si l’une de ces deux choses est arrivée, Vaelion et ses gardes agiront avant tous les joueurs au premier tour du combat.
         </p>
         <p>
-          Regardez aussi si le Thalmor a emporté du verre de garde au scénario 11. Ce verre protège les navires du Vide.
-          Si Vaelion en a, le sien, l’Oiseau du soleil, pourra tirer deux fois sur la salle au lieu d’une.
+          Vérifiez aussi si le Thalmor a emporté des plaques de verre de garde, au scénario 11. C’est un verre enchanté qui protège les navires pendant le voyage entre les mondes. Le navire de Vaelion s’appelle l’Oiseau du soleil, et il va tirer sur la salle pendant la bataille. Avec ce verre, il est plus solide et il tirera deux fois au lieu d’une.
         </p>
 
-        <RuleBox title="Les alliés dans la bataille" label="Règle">
+        <BookHeading>Les alliés qui sont descendus avec le groupe</BookHeading>
+        <p>
+          Au scénario 13, les joueurs ont choisi quels alliés les accompagnaient. Chacun peut les aider une fois pendant la bataille. Il suffit qu’un joueur le lui demande, et ça ne coûte pas d’action. Le reste du temps, les alliés restent à l’abri et l’ennemi ne s’occupe pas d’eux.
+        </p>
+        <RuleBox title="Ce que chaque allié peut faire" label="Règle">
           <p>
-            Les alliés descendus avec le groupe aident une fois chacun, quand un joueur le leur demande. Ça ne coûte pas
-            d’action. Le reste du temps, ils s’abritent et l’ennemi les oublie.
+            Certains alliés donnent « une réussite ». C’est un des six gestes à accomplir sur la machine, et on vous explique lesquels un peu plus bas.
           </p>
           <p>
-            <strong><Pnj slug="magister-calara-vorian">Calara Vorian</Pnj>.</strong> La magistère offre une réussite
-            pour accorder le fragment.
+            <strong><Pnj slug="magister-calara-vorian">Calara Vorian</Pnj></strong> est une grande mage de l’Empire. Elle étudie ce genre de cristal depuis quarante ans. Elle donne une réussite sur le fragment.
           </p>
           <p>
-            <strong><Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>.</strong> L’artificier offre une
-            réussite sur les anneaux.
+            <strong><Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj></strong> est l’artisan qui répare le vaisseau. Il donne une réussite sur les anneaux.
           </p>
           <p>
-            <strong><Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>.</strong> L’envoyé des Elfes noirs occupe
-            un garde jusqu’à la fin du combat.
+            <strong><Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj></strong> est l’envoyé des Elfes noirs, et il sait se battre. Il occupe un garde jusqu’à la fin du combat.
           </p>
           <p>
-            <strong><Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>.</strong> L’espionne surveille les murs. Son
-            moment viendra au deuxième tour.
+            <strong><Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj></strong> est une espionne. Elle surveille les murs, et vous n’avez pas besoin d’attendre qu’on l’appelle : elle aura une scène à elle au deuxième tour du combat.
           </p>
           <p>
-            <strong><Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>.</strong> Le savant est resté au vaisseau,
-            mais on entend sa voix dans le fragment. Il donne +2 à un jet de Sang-froid.
+            <strong><Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj></strong> est le savant de l’expédition. Il est resté à bord du vaisseau, mais on entend sa voix sortir du fragment. Il donne +2 à un jet de Sang-froid.
           </p>
         </RuleBox>
       </BookSection>
 
-      <BookSection title="La descente entre les lames">
+      <BookSection title="La descente dans le puits">
         <p>
-          La séance commence en haut du puits. L’air est revenu et on peut ranger la lanterne. Le trou fait dix mètres
-          de large et quarante de profondeur, avec trois paliers accrochés à la paroi. Sur Masser, on tombe lentement,
-          alors on descend en sautant d’un palier à l’autre.
+          La séance commence en haut du puits. Les personnages arrivent d’un vieil observatoire bâti juste au-dessus, et ils viennent d’ouvrir la porte de pierre ronde qui le séparait du puits. Jusqu’ici, il leur fallait une lanterne magique pour respirer. Elle ne sert plus à rien, parce que le puits est plein d’air.
         </p>
         <p>
-          Entre le premier palier et le dernier, quatre grandes lames de pierre sortent des murs. Les bâtisseurs les ont
-          mises là contre les intrus.
+          C’est un grand trou rond, de dix mètres de large et quarante de profondeur. Trois paliers de pierre sont accrochés à la paroi, un en haut, un au milieu et un tout en bas. Il n’y a pas d’escalier. Mais sur la lune on tombe très lentement, alors on descend en sautant d’un palier à l’autre.
+        </p>
+        <Plan id="act-iv/the-aetherius-pylon" cle="puits" />
+        <p>
+          Entre le palier du haut et celui du bas, quatre grandes lames de pierre sortent des murs. Les gens qui ont construit cet endroit les ont mises là contre les voleurs. Un volant de pierre, sur le premier palier, sert à les mettre en marche et à les arrêter.
         </p>
         <p>
-          D’habitude, elles dorment et on descend sans jet. Mais si le groupe s’est battu contre les gardes morts du
-          scénario 13, le bruit les a réveillées et elles balaient tout le puits. Un volant de pierre les commande, sur
-          le premier palier.
+          Regardez vos notes du scénario 13. Dans le couloir de l’observatoire, le groupe a croisé deux gardes morts qui tournaient encore. S’il ne les a pas combattus, les lames ne bougent pas et tout le monde descend sans faire de jet. S’il s’est battu contre eux, le bruit a réveillé les lames, et elles balaient tout le puits.
         </p>
         <Choix
           options={[
             {
               quoi: 'Sauter entre les lames',
               test: 'Athlétisme DD 14',
-              suite: 'Chacun fait son jet. On regarde passer la pierre, on compte et on saute.',
-              rate: 'une lame frappe le personnage au passage, 1d10 dégâts. Il atterrit quand même en bas.'
+              suite: 'Chaque personnage fait son jet. Il regarde passer la lame, il compte dans sa tête et il saute au bon moment. Les lames continuent de tourner derrière le groupe, et Vaelion y perdra un garde en descendant.',
+              rate: 'une lame le frappe au passage et lui inflige 1d10 dégâts. Il arrive quand même en bas.'
             },
             {
-              quoi: 'Arrêter les lames',
+              quoi: 'Arrêter les lames avec le volant',
               test: 'Crochetage DD 15',
-              suite: 'Le volant se bloque. Tout le monde descend sans danger, et la remontée sera sans danger aussi.',
-              rate: 'le volant repart en arrière et cogne le personnage dans les côtes, 1d6 dégâts. Les lames tournent toujours.'
+              suite: 'Les lames s’immobilisent. Tout le monde descend sans danger, et le groupe pourra remonter sans danger lui aussi.',
+              rate: 'le volant repart en arrière et cogne le personnage dans les côtes. Il reçoit 1d6 dégâts et les lames tournent toujours.'
             },
             {
-              quoi: 'Les laisser tourner pour Vaelion',
-              suite: 'Un personnage reste au volant pendant que les autres descendent. Il met ensuite les lames en marche et saute le dernier, avec un jet d’Athlétisme DD 14. Vaelion y perdra un garde. Prévenez les joueurs qu’il faudra repasser par là pour ressortir.'
+              quoi: 'Laisser tourner les lames pour gêner Vaelion',
+              test: 'Athlétisme DD 14 pour le dernier',
+              suite: 'Un personnage reste au volant et bloque les lames pendant que les autres descendent. Ensuite, il les remet en marche et il saute à son tour, en faisant son jet. Vaelion devra passer entre les lames et il y perdra un garde. Prévenez les joueurs que le groupe devra repasser par là pour ressortir.',
+              rate: 'une lame frappe le personnage. Il reçoit 1d10 dégâts, mais il arrive en bas et les lames tournent bien.'
             }
           ]}
         />
         <p>
-          Le dernier palier s’ouvre sur une arche. Une phrase est gravée dessus : « Ici, ce que vous dites est entendu.
-          » Expliquez-la tout de suite aux joueurs : quand quelqu’un ment dans la salle, la lumière de la machine pâlit
-          et tout le monde le voit.
+          Sur le dernier palier, on passe sous une arche pour entrer dans la salle du Pylône. Une phrase est gravée dessus : « Ici, ce que vous dites est entendu. » Dites tout de suite aux joueurs ce que ça signifie. Quand quelqu’un ment dans cette salle, la lumière de la machine pâlit, et tout le monde le voit. Ça vaut pour eux et pour Vaelion.
         </p>
       </BookSection>
 
-      <BookSection title="La machine qui commande les lunes">
+      <BookSection title="La salle du Pylône">
         <ALire>
           <p>
-            Vous entrez dans une salle ronde, si haute que vous n’en voyez pas le plafond. Au milieu se dresse une
-            colonne de cristal et de métal, plus large qu’une tour de garde. Trois anneaux de pierre flottent autour, à
-            hauteur d’épaule. Des rayons dorés partent de la colonne et vont toucher les murs, où des lunes gravées
-            s’allument puis s’éteignent.
+            Vous entrez dans une salle ronde, si haute que vous n’en voyez pas le plafond. Au milieu se dresse une colonne de cristal et de métal, plus large qu’une tour de garde. Trois anneaux de pierre flottent autour, à hauteur d’épaule. Des rayons dorés partent de la colonne et vont toucher les murs, où des lunes gravées s’allument puis s’éteignent.
           </p>
           <p>
-            Il y a un vieux siège au pied de la colonne. Quelqu’un a gravé des traits tout autour, par paquets de sept,
-            jusque sur le sol. Une lueur blanche passe sur vos visages, l’un après l’autre, et la machine se met à
-            bourdonner.
+            Il y a un vieux siège de pierre au pied de la colonne. Quelqu’un a gravé des petits traits tout autour, par paquets de sept, jusque sur le sol. Une lueur blanche passe sur vos visages, l’un après l’autre, et la machine se met à bourdonner.
           </p>
         </ALire>
-        <p>Montrez le plan. La salle fait trente mètres de large et on n’y entre que par l’arche, au sud.</p>
+        <Plan id="act-iv/the-aetherius-pylon" cle="salle" />
         <p>
-          On pousse les anneaux avec l’épaule, et les dessins des murs montrent où les arrêter. À l’est de la colonne,
-          il y a une encoche grande comme un pouce. C’est la place du fragment, et il vibre quand on l’en approche. Pour
-          l’accorder, un personnage devra rester là, à découvert.
+          Montrez ce plan aux joueurs. La colonne, au milieu, c’est le Pylône. La salle fait trente mètres de large et on n’y entre que par l’arche, au sud. Expliquez ensuite à quoi sert chaque chose.
         </p>
         <p>
-          Les rayons brûlent, mais on passe dessous en se baissant. Si on pousse quelqu’un dedans, ami ou ennemi, il
-          prend 1d10 dégâts et son armure n’y change rien.
+          <strong>Les trois anneaux</strong> tournent autour de la colonne quand on les pousse avec l’épaule. Il faut les arrêter au bon endroit, et les lunes gravées sur les murs montrent où.
         </p>
         <p>
-          Le siège est celui de Jazhira, la pilote khajiite dont le fantôme habite là-haut. Elle y a passé la fin de sa
-          vie à garder la machine éveillée, et elle gravait un trait par jour. Le siège ne sert à rien ce soir, mais il
-          comptera beaucoup au scénario 15.
+          <strong>L’encoche</strong> est un trou grand comme un pouce, creusé dans la colonne, du côté est. C’est là que va le fragment. Le cristal vibre dès qu’on l’en approche. Le personnage qui s’en occupe doit rester devant l’encoche, et il n’a rien pour s’abriter.
         </p>
+        <p>
+          <strong>Les six rayons</strong> brûlent. On passe dessous en se baissant, sans jet. Mais si quelqu’un est poussé dans un rayon, ami ou ennemi, il reçoit 1d10 dégâts et son armure ne le protège pas.
+        </p>
+        <p>
+          <strong>Le siège</strong> ne sert à rien ce soir, mais décrivez-le bien, parce qu’il sera très important au scénario 15. C’était celui de Jazhira, une vieille pilote khajiite. Les personnages ont peut-être rencontré son fantôme dans l’observatoire. Elle a passé la fin de sa vie dans ce siège pour garder la machine éveillée, et elle gravait un trait par jour.
+        </p>
+      </BookSection>
 
-        <RuleBox title="Éveiller le Pylône" label="Règle">
+      <BookSection title="Comment réveiller le Pylône">
+        <p>
+          Dessinez six cases sur une feuille et posez-la au milieu de la table. Chaque geste réussi sur la machine remplit une case. Quand les six sont pleines, le Pylône est réveillé et les joueurs ont gagné.
+        </p>
+        <RuleBox title="Les six cases à remplir" label="Règle">
           <p>
-            Dessinez six cases sur une feuille et posez-la au milieu de la table. Chaque réussite en remplit une. Il y a
-            trois étapes, les anneaux, le fragment et l’esprit, et chacune prend deux cases.
+            <strong>Il y a trois étapes, et chacune prend deux cases.</strong> Il faut pousser les anneaux deux fois, accorder le fragment deux fois, puis penser deux fois au vrai monde. On appelle cette dernière étape « l’esprit ».
           </p>
           <p>
-            <strong>Les anneaux et le fragment.</strong> Les joueurs font ces deux étapes dans l’ordre qu’ils veulent,
-            ou en même temps.
+            <strong>L’ordre.</strong> Les anneaux et le fragment se font dans l’ordre qu’on veut, ou en même temps. L’esprit vient toujours en dernier, quand les quatre premières cases sont pleines.
           </p>
           <p>
-            <strong>L’esprit.</strong> On ne peut commencer cette étape qu’une fois les quatre premières cases remplies.
+            <strong>Un geste prend une action.</strong> Le personnage qui travaille sur la machine ne peut donc pas attaquer dans le même tour.
           </p>
           <p>
-            <strong>Une seule case par tour.</strong> Un essai prend toute l’action. Plusieurs personnages peuvent
-            tenter leur chance dans le même tour, mais une seule réussite compte. Celles que donnent les alliés viennent
-            en plus.
+            <strong>On remplit une case par tour au maximum.</strong> Plusieurs personnages peuvent essayer dans le même tour pour avoir plus de chances, mais une seule réussite compte. Les réussites données par les alliés s’ajoutent à celle-là.
           </p>
           <p>
-            <strong>Le prix.</strong> Un jet raté de moins de 5 points remplit quand même la case, mais le personnage y
-            laisse 1d6 de Santé ou un objet. S’il rate de 5 points ou plus, la case reste vide et vous appliquez la
-            ligne « Raté » ci-dessous.
+            <strong>Si le jet est raté de 1 à 4 points,</strong> la case se remplit quand même, mais le personnage le paie. Il perd 1d6 de Santé ou un objet.
           </p>
           <p>
-            <strong>Le chant.</strong> À la quatrième case, le Pylône chante si fort qu’on l’entend à la surface. Si
-            Vaelion n’est pas encore là, il fait sauter tout ce qui le retient et entre aussitôt, même s’il restait des
-            tours d’avance.
+            <strong>Si le jet est raté de 5 points ou plus,</strong> la case reste vide et il arrive un ennui. Il est écrit à la ligne « Raté » de chaque geste, juste en dessous.
+          </p>
+          <p>
+            <strong>À la quatrième case, le Pylône se met à chanter.</strong> On l’entend jusqu’à la surface. Si Vaelion n’est pas encore là, il comprend ce qui se passe. Il fait sauter la porte et tout ce qui le retient, et il entre aussitôt, même s’il restait des tours d’avance.
           </p>
         </RuleBox>
         <Choix
-          titre="Les gestes qui réveillent la machine"
+          titre="Les trois gestes"
           options={[
             {
               quoi: 'Pousser un anneau',
               test: 'Athlétisme ou Crochetage DD 15',
-              suite: 'La pierre s’enclenche avec un bruit de porte de château.',
-              rate: 'l’anneau revient d’un coup et jette le personnage dans un rayon, 1d10 dégâts. Un compagnon tout proche peut le rattraper, à condition de ne pas s’être encore déplacé ce tour-ci.'
+              suite: 'L’anneau tourne et se bloque au bon endroit, avec un bruit de porte de château.',
+              rate: 'l’anneau revient d’un coup et jette le personnage dans un rayon. Il reçoit 1d10 dégâts. Un compagnon juste à côté peut le rattraper avant, s’il ne s’est pas encore déplacé pendant ce tour.'
             },
             {
               quoi: 'Accorder le fragment',
               test: 'Altération ou Savoir (ciel ou Dwemers) DD 15',
-              suite: 'On tourne le cristal dans l’encoche, comme la cheville d’un luth, et la colonne change de note.',
-              rate: 'le cristal saute et part flotter dans la salle. Le prochain qui agit, ami ou ennemi, peut l’attraper en se déplaçant. Si un garde l’a pris, il faut le lui arracher avec un jet de Combat au contact, d’Athlétisme ou de Vol à la tire contre sa Garde.'
+              suite: 'Le personnage tourne doucement le cristal dans l’encoche, comme on accorde un luth. La colonne change de note.',
+              rate: 'le cristal saute de l’encoche et part flotter dans la salle. Le prochain qui agit, ami ou ennemi, peut l’attraper en se déplaçant. Si c’est un garde qui l’a, un personnage peut le lui arracher avec un jet de Combat au contact, d’Athlétisme ou de Vol à la tire. Le chiffre à atteindre est la Garde du garde.'
             },
             {
-              quoi: 'Penser au vrai monde',
+              quoi: 'Penser au vrai monde (l’esprit)',
               test: 'Sang-froid DD 15',
-              suite: 'Le personnage pose la main sur la colonne. Son joueur raconte un détail de Nirn qu’il a vu pendant la campagne.',
-              rate: 'il voit deux versions de ce détail et ne sait plus laquelle est la bonne. -2 à tous ses jets, jusqu’à ce qu’un compagnon lui crie le nom de son ancre. Crier ne coûte pas d’action.'
+              suite: 'Le personnage pose la main sur la colonne et pense au monde qu’il connaît. Son joueur raconte un petit détail de Nirn, leur monde, que le personnage a vu pendant la campagne. C’est comme ça que la machine sait à quelle histoire attacher la corde.',
+              rate: 'le personnage voit deux versions de ce détail et ne sait plus laquelle est la vraie. Il a -2 à tous ses jets, jusqu’à ce qu’un compagnon lui crie le nom de son ancre. Crier ne coûte pas d’action.'
             }
           ]}
         />
 
-        <BookHeading>Au travail avant l’orage</BookHeading>
+        <BookHeading>Les bonus gagnés dans les scénarios précédents</BookHeading>
         <p>
-          Jouez les tours d’avance un par un. Un ou deux personnages travaillent pendant que les autres les aident, ce
-          qui donne +2, ou choisissent leur place pour la bataille. À la fin de chaque tour, remplissez la case gagnée
-          et décrivez un bruit dans le puits. D’abord, quelqu’un déplace des pierres, tout là-haut. Au tour suivant, on
-          entend des voix.
+          Regardez dans vos notes si le groupe a droit à un de ces coups de pouce, et rappelez-les aux joueurs. Ils ne penseront pas tous à les demander.
         </p>
-        <RuleBox title="Les avantages gagnés en route" label="Rappel">
+        <RuleBox title="Qui a droit à quoi" label="Rappel">
           <p>
-            <strong>La mesure de l’observatoire.</strong> Le personnage que la table a choisi au scénario 13 a +2 pour
-            accorder le fragment.
+            <strong>+2 pour accorder le fragment.</strong> Au scénario 13, le groupe a pu remettre en marche le grand instrument de l’observatoire. S’il a réussi, la table a choisi un personnage, et c’est lui qui a ce bonus.
           </p>
           <p>
-            <strong>La vérité dite au greffier fantôme.</strong> Le personnage qui lui a parlé au scénario 11 a +2 à un
-            jet de Sang-froid, s’il ne s’en est pas déjà servi.
+            <strong>+2 à un jet de Sang-froid.</strong> Au scénario 11, un greffier fantôme demandait la vérité dans une bibliothèque. Le personnage qui la lui a dite a ce bonus, s’il ne s’en est pas déjà servi.
           </p>
           <p>
-            <strong>Le geste de Jazhira.</strong> Si elle l’a montré au groupe dans le dortoir, un personnage peut
-            relancer un jet de Sang-froid.
+            <strong>Un jet de Sang-froid à relancer.</strong> Au scénario 13, le fantôme de Jazhira a pu montrer au groupe un geste contre la peur. Dans ce cas, un personnage peut relancer un jet.
           </p>
           <p>
-            <strong>Livia vivante.</strong> Si le groupe a sauvé cette courrière au scénario 10, il peut relancer un
-            autre jet de Sang-froid.
+            <strong>Un autre jet de Sang-froid à relancer.</strong> Au scénario 10, le groupe a pu sauver Livia, une messagère de l’Empire. Si elle est vivante, un personnage pense à elle et relance son jet.
           </p>
-          <p>Sur un même jet, on prend un seul de ces +2 et une seule relance. L’aide d’un compagnon s’ajoute.</p>
+          <p>
+            Sur un même jet, on ne prend qu’un seul de ces +2 et une seule relance. L’aide d’un compagnon s’ajoute.
+          </p>
         </RuleBox>
+
+        <BookHeading>Les premiers tours sans ennemi</BookHeading>
+        <p>
+          Jouez maintenant les tours d’avance, un par un. À chaque tour, un ou deux personnages travaillent sur la machine. Les autres peuvent les aider, ce qui donne +2 au jet, ou choisir où ils se placeront pour la bataille.
+        </p>
+        <p>
+          À la fin de chaque tour, remplissez la case si quelqu’un l’a gagnée. Ensuite, faites entendre un bruit qui vient du puits, pour que les joueurs sentent que l’ennemi approche. Au premier tour, quelqu’un déplace des pierres, tout là-haut. Au tour suivant, on entend des voix.
+        </p>
         <Autrement titre="Si le fragment est resté au vaisseau">
           <p>
-            Corvus, le plus jeune des mages du bord, arrive essoufflé avec le coffret du cristal dans les bras, puis il
-            remonte se cacher dans l’observatoire. Le groupe a perdu un tour d’avance à l’attendre.
+            Le groupe est peut-être descendu sans le cristal. Dans ce cas, Corvus arrive en courant, tout essoufflé, avec le coffret dans les bras. C’est le plus jeune des mages qui étaient restés à bord. Il donne le coffret et il remonte se cacher dans l’observatoire. Le groupe a perdu un tour d’avance à l’attendre.
+          </p>
+          <p>
+            Si Corvus est mort au scénario 13, c’est Aude, une autre jeune mage du bord, qui apporte le coffret.
           </p>
         </Autrement>
       </BookSection>
 
-      <BookSection title="Face à face avec Vaelion Sul">
+      <BookSection title="Vaelion Sul arrive et veut discuter">
         <p>
-          On entend des pas dans le puits, puis Vaelion passe sous l’arche avec trois gardes. Il est très grand et très
-          maigre, les cheveux blancs attachés dans le cou. Le bas de sa robe ivoire est gris de cendre. Il lève les yeux
-          vers la colonne, et pendant un moment il oublie qu’il n’est pas seul.
+          Quand les tours d’avance sont finis, on entend des pas dans le puits. Vaelion passe sous l’arche avec trois gardes. C’est un très grand Haut-Elfe, maigre, avec des cheveux blancs attachés dans le cou. Le bas de sa robe ivoire est gris de cendre. Il lève les yeux vers la colonne, et pendant un moment il oublie qu’il n’est pas seul.
         </p>
         <p>
-          « Onze ans que j’étudie cet endroit. Je ne pensais pas qu’il serait si beau. » Il fait signe à ses gardes de
-          ne pas bouger, puis il voit le cristal. « Je l’ai fait chercher partout, et c’est vous qui me l’apportez.
-          Est-ce qu’on peut se parler, avant de faire une bêtise ? »
+          « Onze ans que j’étudie cet endroit. Je ne pensais pas qu’il serait si beau. » Il fait signe à ses gardes de ne pas bouger. Puis il voit le cristal. « Je l’ai fait chercher partout, et c’est vous qui me l’apportez. Est-ce qu’on peut se parler, avant de faire une bêtise ? »
         </p>
         <p>
-          Vaelion a porté son navire jusqu’ici par sa seule magie et il est épuisé. Il croit avoir raison, mais il
-          calcule aussi : tant que les personnages poussent les anneaux et accordent le fragment, ils travaillent pour
-          lui.
+          Il est sincère, et il est aussi très fatigué, parce qu’il a fait voler son navire jusqu’ici avec sa seule magie. Mais il a une autre raison de discuter. Il a besoin que les anneaux et le fragment soient en place, et les personnages sont en train de le faire pour lui. Tant qu’ils travaillent à ces deux étapes, ça l’arrange.
         </p>
         <p>
-          Seule la dernière étape lui fait peur. La main posée sur la colonne choisira l’histoire du monde, et il veut
-          que ce soit sa main à lui.
+          La dernière étape, l’esprit, c’est autre chose. La personne qui pose la main sur la colonne choisit l’histoire du monde, et Vaelion veut que ce soit lui. C’est pour ça qu’il finira par attaquer.
         </p>
         <p>
-          Si la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj> est sortie libre du scénario 11, elle remplace
-          l’un des gardes. Les joueurs la reconnaissent tout de suite. Elle commandait l’attaque de leur prison.
+          Regardez si la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj> est sortie libre du scénario 11. C’est l’officière du Thalmor qui commandait l’attaque de la prison, au tout début de la campagne. Si elle est libre, elle est venue avec Vaelion et elle remplace un des trois gardes. Les joueurs la reconnaissent tout de suite.
         </p>
 
-        <BookHeading>Le rêve de l’archimage</BookHeading>
-        <p>Jouez un vrai débat. Vaelion commence par dire clairement ce qu’il est venu faire.</p>
+        <BookHeading>Ce que Vaelion répond aux joueurs</BookHeading>
         <p>
-          « Je vais choisir une histoire où Tiber Septim n’a jamais fondé l’Empire. Il n’y a pas de guerre et mes élèves
-          sont en vie. Les gens que vous avez perdus aussi, peut-être. »
+          Jouez une vraie discussion, et laissez les joueurs chercher leurs arguments. Vaelion ne cache rien. Il commence par dire ce qu’il est venu faire.
         </p>
         <p>
-          Les joueurs lui parleront des villes écrasées. « Oui. Et il y a eu beaucoup de villages, aussi. Laissez-moi
-          finir, et ce soir tous ces gens dormiront chez eux. »
+          « Je vais choisir une histoire où Tiber Septim n’a jamais fondé l’Empire. Il n’y a pas de guerre et mes élèves sont en vie. Les gens que vous avez perdus aussi, peut-être. »
         </p>
         <p>
-          Ils lui demanderont de quel droit il décide pour les autres. « Vous avez perdu quelqu’un, vous aussi. Si on
-          vous donnait le moyen de le revoir, vous iriez demander la permission ? »
+          Si les joueurs lui parlent des villes que son géant a écrasées, il ne nie pas. « Oui. Et il y a eu beaucoup de villages, aussi. Laissez-moi finir, et ce soir tous ces gens dormiront chez eux. »
         </p>
         <p>
-          Un joueur pensera peut-être aux enfants nés depuis, et aux couples qui ne se seraient jamais croisés. Vaelion
-          met du temps à répondre. « Ils ne souffriront pas. Ils n’auront jamais existé. »
+          S’ils lui demandent de quel droit il décide pour tout le monde, il leur retourne la question. « Vous avez perdu quelqu’un, vous aussi. Si on vous donnait le moyen de le revoir, vous iriez demander la permission ? »
         </p>
-        <p>« Vous vous entendez parler ? » dit Calara, si elle est descendue avec le groupe.</p>
-        <p>« Oui, magistère. J’ai eu soixante élèves, et eux ont souffert. »</p>
-        <p>La conversation dure un tour, et pendant qu’un personnage parle, les autres peuvent agir.</p>
+        <p>
+          Un joueur pensera peut-être aux gens qui n’existeront pas dans l’autre histoire, comme les enfants nés de deux personnes qui ne se seraient jamais croisées. C’est la seule question qui le gêne, et il met du temps à répondre. « Ils ne souffriront pas. Ils n’auront jamais existé. »
+        </p>
+        <p>
+          Si la mage Calara est descendue avec le groupe, elle n’en croit pas ses oreilles. « Vous vous entendez parler ? »
+        </p>
+        <p>
+          « Oui, magistère, répond Vaelion. J’ai eu soixante élèves, et eux ont souffert. »
+        </p>
+        <p>
+          La discussion dure un tour. Pendant qu’un personnage parle avec Vaelion, les autres ont le droit d’agir.
+        </p>
         <Choix
           titre="Pendant que Vaelion parle"
           options={[
             {
-              quoi: 'Continuer à travailler',
-              suite: 'Les anneaux et le fragment se jouent comme avant. Vaelion voit tout et laisse faire. Quand le Pylône se met à chanter, il sourit et finit sa phrase.'
+              quoi: 'Continuer à travailler sur la machine',
+              suite: 'Les anneaux et le fragment se jouent comme avant. Vaelion voit très bien ce qu’ils font et il les laisse faire. Si le Pylône se met à chanter, il sourit et il finit sa phrase.'
             },
             {
-              quoi: 'Retenir Vaelion',
+              quoi: 'Faire durer la discussion',
               test: 'Discours DD 16',
-              suite: 'Il reste un tour de plus à discuter. Le personnage a +2 s’il lui a parlé des gens qui n’existeraient plus.',
-              rate: 'Vaelion en a assez de discuter. Le combat commence à la fin de ce tour.'
+              suite: 'Vaelion reste un tour de plus à discuter. Le personnage a +2 à ce jet s’il lui a parlé des gens qui n’existeraient plus.',
+              rate: 'Vaelion en a assez. Le combat commence à la fin de ce tour.'
             },
             {
               quoi: 'Poser la main sur la colonne',
-              suite: 'Vaelion se tait au milieu d’un mot et attaque. Le combat commence.'
+              suite: 'C’est le geste de la dernière étape, celui que Vaelion se réserve. Il s’arrête au milieu d’un mot et il attaque. Le combat commence.'
             },
             {
-              quoi: 'Frapper les premiers',
-              suite: 'Vaelion s’y attendait et personne n’est surpris. Le combat commence, et le groupe a perdu un tour de travail tranquille.'
+              quoi: 'Attaquer les premiers',
+              suite: 'Vaelion s’y attendait, donc il n’y a pas d’effet de surprise. Le combat commence, et le groupe a perdu un tour où il aurait pu travailler tranquillement.'
             }
           ]}
         />
 
-        <BookHeading>La vie qu’on vous a volée</BookHeading>
+        <BookHeading>Vaelion propose une autre vie à un personnage</BookHeading>
         <p>
-          Avant la fin de la discussion, Vaelion se tourne vers un seul personnage. Si l’un d’eux a rêvé d’une autre vie
-          dans la serre, au scénario 13, prenez-le et répétez les mots exacts de son joueur. Sinon, choisissez un
-          personnage dont vous connaissez bien le passé, et rappelez-vous pourquoi il était en prison.
+          Avant la fin de la discussion, Vaelion se tourne vers un seul personnage et lui fait une offre. Choisissez bien lequel. Au scénario 13, dans la serre de l’observatoire, un personnage a peut-être eu une vision : il a vu la vie qu’il aurait eue si on ne l’avait jamais arrêté. Si c’est le cas, prenez celui-là, et reprenez les mots exacts de son joueur.
         </p>
         <p>
-          « Il y a une histoire où personne n’est venu vous arrêter. Vous habitez la même maison. Vous y avez vieilli,
-          et vous ne savez pas qui je suis. Je peux choisir celle-là. Laissez-moi la clé et reculez, c’est tout. »
+          Si personne n’a eu de vision, choisissez un personnage dont vous connaissez bien le passé. Rappelez-vous pourquoi il était en prison, et imaginez sa vie sans cette arrestation.
         </p>
         <p>
-          La lumière ne pâlit pas. Il dit la vérité, et toute la table le voit. Taisez-vous et attendez la réponse de ce
-          joueur, même si les autres ont déjà la leur.
+          « Il y a une histoire où personne n’est venu vous arrêter. Vous habitez la même maison. Vous y avez vieilli, et vous ne savez pas qui je suis. Je peux choisir celle-là. Laissez-moi la clé et reculez, c’est tout. »
         </p>
-        <Autrement titre="Si ce personnage est tenté">
+        <p>
+          Dites aux joueurs que la lumière ne pâlit pas. Vaelion dit donc la vérité, il peut vraiment le faire. Ensuite, taisez-vous et attendez la réponse de ce joueur, même si les autres veulent répondre à sa place. Notez ce qu’il dit, vous vous en servirez à la fin de la campagne.
+        </p>
+        <Autrement titre="Si ce personnage a envie d’accepter">
           <p>
-            Laissez les joueurs en parler entre eux, sans dé. Vaelion a besoin que tout le groupe s’écarte. Si un seul
-            personnage refuse, le combat a lieu quand même, et le joueur tenté décide de ce que le sien y fait.
+            Laissez les joueurs en parler entre eux, sans lancer de dé. Vaelion a besoin que tout le groupe s’écarte. Si un seul personnage refuse, le combat a lieu quand même. Le joueur qui était tenté décide alors de ce que fait le sien pendant la bataille.
           </p>
         </Autrement>
         <Autrement titre="Si tout le groupe accepte">
           <p>
-            Dites-leur franchement que la campagne s’arrête là, et laissez-leur une chance de changer d’avis. S’ils
-            confirment, les personnages se réveillent chez eux, dans un monde sans Empire. Ils ne se connaissent pas. Un
-            seul se souvient des autres.
+            Dites franchement aux joueurs que la campagne s’arrête là s’ils acceptent, et laissez-leur une chance de changer d’avis. S’ils sont sûrs d’eux, Vaelion réveille la machine et choisit son histoire. Les personnages se réveillent chez eux, dans un monde où l’Empire n’a jamais existé. Ils ne se connaissent pas. Un seul se souvient des autres.
           </p>
           <p>
-            C’est une fin très triste, mais vous pouvez en faire le début d’une autre campagne. Le scénario 15 n’a pas
-            lieu.
+            C’est une fin très triste, mais vous pouvez en faire le début d’une autre campagne. On ne joue pas le scénario 15.
           </p>
         </Autrement>
 
-        <BookHeading>Le doute de Larethil</BookHeading>
+        <BookHeading>Larethil commence à douter</BookHeading>
         <p>
-          Cette scène se joue si Larethil est là. Elle est née bien après la fondation de l’Empire. Existera-t-elle
-          encore dans ce nouveau monde ? Elle n’a jamais osé poser la question. Si un joueur la pose devant elle, elle
-          se tourne vers son maître.
+          Ne jouez cette scène que si Larethil est là. Elle obéit à Vaelion depuis des années, mais une question lui fait peur. Elle est née longtemps après la fondation de l’Empire. Dans un monde sans Empire, est-ce qu’elle existera encore ? Elle n’a jamais osé le demander.
         </p>
-        <p>« Bien sûr », dit Vaelion, et la lumière de la colonne pâlit.</p>
-        <p>« Et mes sœurs ? » Elle en a deux, à Alinor. Cette fois, il ne répond pas.</p>
+        <p>
+          Si un joueur pose cette question devant elle, elle se tourne vers son maître et attend sa réponse.
+        </p>
+        <p>
+          « Bien sûr », dit Vaelion. La lumière de la colonne pâlit, et tout le monde voit qu’il ment.
+        </p>
+        <p>
+          « Et mes sœurs ? » Elle en a deux, à Alinor. Cette fois, il ne répond pas.
+        </p>
         <Choix
           options={[
             {
-              quoi: 'La convaincre de partir',
+              quoi: 'Convaincre Larethil de partir',
               test: 'Discours DD 15',
               prix: 'une action',
-              suite: 'Elle range son épée et remonte dans l’observatoire. Vaelion se battra sans elle. On peut aussi tenter ce jet plus tard, au milieu du combat.',
-              rate: 'elle doit toute sa carrière à cet homme. Elle reste, et elle frappera la première.'
+              suite: 'Elle range son épée et elle remonte dans l’observatoire. Vaelion se battra sans elle. On peut aussi tenter ce jet plus tard, au milieu du combat.',
+              rate: 'elle doit toute sa carrière à cet homme et elle n’arrive pas à le quitter. Elle reste, et elle sera la première à frapper.'
             }
           ]}
         />
 
-        <BookHeading>Les armes à la main</BookHeading>
+        <BookHeading>Vaelion arrête de parler et attaque</BookHeading>
         <p>
-          La discussion se termine. Vaelion a compris que le groupe ne lui laissera pas la dernière étape. « Dommage.
-          J’aurais aimé vous avoir dans ma classe, il y a trente ans. Écartez-vous de cette colonne. »
+          Au bout d’un moment, Vaelion comprend que les personnages ne le laisseront pas poser la main sur la colonne. « Dommage. J’aurais aimé vous avoir dans ma classe, il y a trente ans. Écartez-vous de cette machine. »
         </p>
-        <p>Il baisse la main, et ses gardes avancent.</p>
+        <p>
+          Il baisse la main et ses gardes avancent. Le combat commence.
+        </p>
       </BookSection>
 
-      <BookSection title="Bataille au pied de la colonne">
+      <BookSection title="La bataille autour du Pylône">
         <p>
-          Dites clairement aux joueurs ce qu’ils ont à faire : remplir les cases qui restent, et tenir l’ennemi loin de
-          la machine. Laissez-les se répartir les rôles avant de lancer les dés.
+          Rappelez aux joueurs ce qu’ils ont à faire. Il faut remplir les cases qui restent, et empêcher l’ennemi d’approcher de la machine. Ils ne sont pas obligés de battre Vaelion. Laissez-les décider qui travaille et qui protège, puis lancez les dés.
         </p>
-        <RuleBox title="Un tour de bataille pas à pas" label="Aide de jeu">
+        <Plan id="act-iv/the-aetherius-pylon" cle="bataille" />
+        <RuleBox title="Comment se passe un tour" label="Règle">
           <p>
-            Posez le plan au milieu, avec la feuille aux six cases et un dé qui compte les tours. Vaelion et ses gardes
-            sont devant l’arche. Tout le monde teste Perception DD 12, comme au début de chaque combat. Les joueurs qui
-            réussissent sont rapides, les autres sont lents.
-          </p>
-          <p><strong>1. Annoncez.</strong> Le numéro du tour, et ce que l’ennemi prépare.</p>
-          <p>
-            <strong>2. Les joueurs rapides agissent.</strong> Un déplacement et une action. Quand l’un d’eux réussit un
-            geste sur la machine, posez un jeton à côté de la case suivante.
+            Posez au milieu de la table le plan, la feuille aux six cases et un dé qui montre le numéro du tour. Vaelion et ses gardes commencent devant l’arche.
           </p>
           <p>
-            <strong>3. L’ennemi agit.</strong> Vaelion, puis les gardes, puis l’événement du tour. Le portail s’ouvre au
-            deuxième, le navire tire au quatrième.
+            Comme au début de chaque combat, tous les joueurs font un jet de Perception DD 12. Ceux qui réussissent jouent avant l’ennemi, et les autres jouent après lui. On garde cet ordre jusqu’à la fin. Ensuite, chaque tour se déroule comme ceci.
           </p>
           <p>
-            <strong>4. Les joueurs lents agissent.</strong> L’ennemi a déjà frappé, et plus personne ne peut les
-            interrompre.
+            <strong>1. Vous annoncez</strong> le numéro du tour et ce que l’ennemi a l’air de préparer.
           </p>
           <p>
-            <strong>5. Regardez le jeton.</strong> S’il est toujours là, remplissez la case. À la sixième, le combat est
-            fini.
+            <strong>2. Les joueurs rapides agissent.</strong> Chacun a un déplacement et une action. Si l’un d’eux réussit un geste sur la machine, ne remplissez pas la case tout de suite. Posez un jeton à côté : la case est gagnée si le personnage tient jusqu’à la fin du tour.
           </p>
           <p>
-            <strong>Lâcher prise.</strong> Un personnage blessé par l’ennemi pendant qu’il travaille teste Athlétisme DD
-            13. S’il rate, même d’un point, il lâche et on retire le jeton. À 0 de Santé, il lâche sans jet.
+            <strong>3. L’ennemi agit.</strong> Vaelion joue d’abord, puis ses gardes. S’il y a un événement prévu ce tour-ci, il arrive juste après. Il y en a deux : un portail s’ouvre au deuxième tour, et le navire ennemi tire au quatrième.
           </p>
           <p>
-            <strong>Couvrir un compagnon.</strong> Une fois par tour, un personnage peut se défendre à la place d’un
-            compagnon juste à côté de lui. S’il rate, il prend les coups. Ça ne coûte pas d’action.
+            <strong>4. Les joueurs lents agissent.</strong> Ils peuvent aussi travailler sur la machine. L’ennemi a déjà frappé, donc personne ne viendra les déranger.
+          </p>
+          <p>
+            <strong>5. Vous remplissez la case</strong> si le jeton est toujours là. À la sixième case, le combat est fini.
+          </p>
+        </RuleBox>
+        <RuleBox title="Protéger ceux qui travaillent" label="Règle">
+          <p>
+            <strong>Quand on blesse un personnage qui travaille,</strong> il risque de lâcher la machine. Il fait un jet d’Athlétisme DD 13. S’il le rate, même d’un seul point, il lâche et vous retirez le jeton. S’il tombe à 0 de Santé, il lâche sans faire de jet.
+          </p>
+          <p>
+            <strong>Un compagnon peut le couvrir.</strong> Une fois par tour, un personnage placé juste à côté de lui peut faire le jet de Défense à sa place. S’il rate, c’est lui qui prend le coup. Ça ne coûte pas d’action.
           </p>
         </RuleBox>
 
-        <BookHeading>Un tour joué à votre table</BookHeading>
+        <BookHeading>Un exemple de tour joué</BookHeading>
         <p>
-          Nadia joue Iszara, une guerrière au bouclier. Chloé joue Oriane, une mage sans armure. Bastien joue Dro’zhan,
-          un archer. Trois cases sont remplies et il manque une réussite sur le fragment. Vedran retient un garde. Nadia
-          et Chloé sont rapides, Bastien est lent.
+          Voici un tour entier, pour voir comment tout s’enchaîne. Nadia joue Iszara, une guerrière avec un bouclier. Chloé joue Oriane, une mage sans armure. Bastien joue Dro’zhan, un archer. Trois cases sont déjà remplies, et il manque une réussite sur le fragment. Leur allié Vedran occupe un des trois gardes. Nadia et Chloé sont rapides, Bastien est lent.
         </p>
         <p>
-          « Tour 1. Vaelion regarde l’encoche et deux gardes courent vers vous. » Oriane accorde le fragment. Chloé fait
-          5, plus 8, soit 13 contre 15. Raté de peu : la case compte, mais la vibration coûte 3 de Santé à la mage. Le
-          MJ pose un jeton.
+          « Tour 1, annonce le MJ. Vaelion regarde l’encoche et deux gardes courent vers vous. » Chloé commence, et sa mage essaie d’accorder le fragment. Elle fait 5, plus 8, soit 13 contre 15. C’est raté de 2 points seulement, donc ça marche quand même, mais la vibration du cristal coûte 3 points de Santé à Oriane. Le MJ pose un jeton à côté de la quatrième case.
         </p>
         <p>
-          Iszara se place à côté d’elle et frappe un garde. Nadia fait 19 contre une Garde de 12, et le garde perd 6 de
-          Santé.
+          Nadia place Iszara juste à côté d’Oriane et frappe un garde. Elle fait 19 contre une Garde de 12, et le garde perd 6 points de Santé.
         </p>
         <p>
-          C’est à l’ennemi. Vaelion lance un éclair sur Oriane. « Je me mets devant ! » dit Nadia. Elle fait 18 en
-          Défense contre une Attaque de 16, et l’éclair glisse sur le bouclier.
+          C’est au tour de l’ennemi. Vaelion lance un premier éclair sur Oriane, puisque c’est elle qui touche à la machine. « Je me mets devant ! » dit Nadia. Elle fait 18 en Défense contre une Attaque de 16, et l’éclair glisse sur le bouclier. Le second éclair part sur Dro’zhan. Bastien rate son esquive et perd 5 points de Santé.
         </p>
         <p>
-          Le second éclair coûte 5 de Santé à Dro’zhan. Iszara pare le premier garde, mais l’autre touche Oriane, qui
-          perd 4 de Santé. Il lui faut un jet d’Athlétisme DD 13 pour ne pas lâcher le cristal. Chloé fait 14 et le
-          jeton reste.
+          Les gardes attaquent ensuite. Iszara pare le premier. L’autre touche Oriane, qui perd 4 points de Santé, et Nadia ne peut plus la couvrir parce qu’elle l’a déjà fait ce tour-ci. Oriane doit donc réussir un jet d’Athlétisme DD 13 pour ne pas lâcher le cristal. Chloé fait 14, et le jeton reste.
         </p>
         <p>
-          Bastien joue en dernier. Dro’zhan tire sur le garde blessé, avec 20 contre 12, et lui inflige 7 dégâts.
-          L’homme tombe. Le MJ remplit la quatrième case et le Pylône se met à chanter. « Encore deux. Qui met la main
-          sur la colonne ? »
+          Bastien joue en dernier. Dro’zhan tire sur le garde déjà blessé. Il fait 20 contre 12 et lui inflige 7 dégâts. Le garde tombe.
+        </p>
+        <p>
+          Le tour est fini et le jeton est toujours là. Le MJ remplit la quatrième case, et le Pylône se met à chanter. « Encore deux. Qui met la main sur la colonne ? »
         </p>
 
-        <BookHeading>La colère d’un professeur</BookHeading>
+        <BookHeading>Comment jouer Vaelion</BookHeading>
         <p>
-          Vaelion lance deux éclairs par tour, d’un bout à l’autre de la salle. Le premier vise le personnage qui touche
-          à la machine, ou le dernier à y avoir touché. Le second part sur quelqu’un d’autre. Il reste près de l’arche
-          et vise avec soin, pour ne jamais abîmer la colonne.
+          Vaelion lance deux éclairs par tour, et il peut toucher n’importe qui dans la salle. Le premier vise le personnage qui travaille sur la machine, ou le dernier à y avoir touché. Le second vise quelqu’un d’autre. Il reste près de l’arche et il fait très attention, parce qu’il ne veut surtout pas abîmer la colonne.
         </p>
 
-        <BookHeading>Trois gardes loin de chez eux</BookHeading>
+        <BookHeading>Comment jouer ses gardes</BookHeading>
         <p>
-          Ces soldats sont presque tous d’anciens élèves. Ils ont suivi leur professeur jusque sur la lune et ils ont
-          peur, eux aussi. L’un d’eux va droit sur la machine. Les autres occupent les personnages qui la protègent.
-          Larethil, si elle est là, attaque le plus dangereux du groupe.
+          Ces soldats sont presque tous d’anciens élèves de Vaelion. Ils ont suivi leur professeur jusque sur la lune, et ils ont peur, eux aussi. À chaque tour, l’un d’eux va droit vers la machine. Les autres attaquent les personnages qui la protègent. Si Larethil est là, elle s’en prend au personnage le plus dangereux.
         </p>
         <p>
-          Quand le premier garde tombe, sa manche se déchire. Dessous, il y a un morceau de tissu couvert de signes.
-          Vaelion avait trouvé dans ses livres un dessin des gestes qui réveillent le Pylône. Il l’a découpé et cousu
-          dans les manches de ses gardes, pour qu’ils puissent finir le travail s’il mourait. Larethil n’en a pas.
+          Les gardes portent quelque chose d’utile. Vaelion avait trouvé dans ses livres un dessin qui montre comment réveiller le Pylône. Il l’a découpé en morceaux et il les a fait coudre dans leurs manches, pour qu’ils puissent finir le travail s’il mourait.
+        </p>
+        <p>
+          Quand le premier garde tombe, dites aux joueurs que sa manche se déchire et qu’on voit dessous un bout de tissu couvert de signes. Larethil n’en a pas.
         </p>
         <Choix
-          titre="Ce que la salle permet"
+          titre="Ce que les joueurs peuvent aussi faire pendant le combat"
           options={[
             {
               quoi: 'Lire le tissu d’un garde',
               prix: 'une action',
-              suite: 'Une case se remplit aussitôt, pour les anneaux ou pour le fragment. Si ces deux étapes sont finies, le tissu donne +2 au prochain jet de l’esprit. Un garde qui s’est rendu donne le sien sans discuter.'
+              suite: 'Le dessin montre le bon geste. Une case se remplit aussitôt, pour les anneaux ou pour le fragment, en plus de celle du tour. Si ces deux étapes sont finies, le tissu donne +2 au prochain jet de l’esprit. Chaque morceau sert une seule fois. Si un garde s’est rendu, il donne le sien sans discuter.'
             },
             {
               quoi: 'Pousser un ennemi dans un rayon',
               test: 'Combat au contact ou Athlétisme contre sa Garde',
-              suite: 'L’ennemi prend 1d10 dégâts malgré son armure, part en l’air et perd son prochain tour. Vaelion ne perd son tour que la première fois. Ensuite, le rayon le brûle sans l’arrêter.',
-              rate: 'le personnage se retrouve entre l’ennemi et le rayon. Il sera la prochaine cible.'
+              suite: 'L’ennemi reçoit 1d10 dégâts malgré son armure. Il part en l’air et il perd son prochain tour. Avec Vaelion, ça ne marche complètement qu’une fois. Ensuite, le rayon le brûle toujours, mais il ne perd plus son tour.',
+              rate: 'le personnage se retrouve coincé entre l’ennemi et le rayon. C’est lui que l’ennemi attaquera en premier.'
             },
             {
-              quoi: 'Briser une lentille',
+              quoi: 'Casser une lentille',
               test: 'Attaque DD 15',
-              suite: 'Les rayons sortent de six lentilles fixées sur la colonne. Quand on en casse une, son rayon part de travers et frappe l’ennemi choisi, 1d10 dégâts. Chaque lentille sert une fois.'
+              suite: 'Chaque rayon sort d’une lentille de verre fixée sur la colonne. Il y en a six. Quand on en casse une, son rayon part de travers et frappe l’ennemi que le joueur choisit, pour 1d10 dégâts. Chaque lentille ne sert qu’une fois.'
             }
           ]}
         />
 
-        <BookHeading>Le portail de givre</BookHeading>
+        <BookHeading>Un portail s’ouvre au deuxième tour</BookHeading>
         <p>
-          Au deuxième tour, juste après les attaques de l’ennemi, l’air se met à trembler contre le mur nord et du givre
-          couvre la pierre. Les mages restés dans l’Oiseau du soleil ouvrent un passage pour envoyer un soldat de plus.
+          Les mages de Vaelion sont restés dans son navire, et ils essaient de lui envoyer un soldat de plus. Au deuxième tour, juste après les attaques de l’ennemi, l’air se met à trembler contre le mur nord et du givre couvre la pierre. Un passage magique est en train de s’ouvrir.
         </p>
         <p>
-          Silene a espionné Vaelion pendant trois mois, autrefois, et elle a déjà vu ce tour-là. « Il fait venir du
-          monde ! Restez sur la machine, je le ferme ! » Elle court vers le mur et attrape le bord du passage à mains
-          nues.
+          L’espionne Silene comprend la première, si elle est descendue avec le groupe. Autrefois, elle a espionné Vaelion pendant trois mois, et elle l’a déjà vu faire ça. « Il fait venir du monde ! Restez sur la machine, je le ferme ! » Elle court vers le mur et attrape le bord du portail à mains nues.
         </p>
         <p>
-          Prévenez les joueurs : si personne ne l’aide, elle fermera le passage, mais elle en mourra. Ils ont jusqu’aux
-          prochaines attaques de l’ennemi pour intervenir.
+          Prévenez tout de suite les joueurs. Si personne ne vient l’aider, Silene fermera le portail, mais elle en mourra. Ils ont jusqu’aux prochaines attaques de l’ennemi. Les joueurs lents peuvent donc agir à ce tour-ci, et les joueurs rapides au début du tour suivant.
         </p>
         <Choix
           options={[
@@ -563,254 +526,232 @@ export default function Page() {
               quoi: 'Fermer le portail',
               test: 'Athlétisme, Altération ou Conjuration DD 15',
               prix: 'une action',
-              suite: 'Le passage claque. Silene revient couverte de givre. Elle claque des dents et jure comme un charretier.',
+              suite: 'Le portail claque. Silene revient couverte de givre, elle claque des dents et elle jure comme un charretier.',
               rate: 'le froid repousse le personnage. Un autre peut essayer avant les prochaines attaques de l’ennemi.'
             },
             {
               quoi: 'Rester sur la machine',
-              suite: 'Le portail se referme sur Silene et elle meurt. Si elle n’était pas du voyage, personne ne ferme le portail et un garde de plus entre au troisième tour. Il n’a pas de tissu dans la manche.'
+              suite: 'Le portail se referme sur Silene et elle meurt.'
             }
           ]}
         />
+        <Autrement titre="Si Silene n’est pas là">
+          <p>
+            Les personnages voient quand même le portail s’ouvrir, et ils peuvent essayer de le fermer avec le même jet. S’ils n’y arrivent pas, un garde de plus entre au troisième tour. Celui-là n’a pas de tissu dans la manche.
+          </p>
+        </Autrement>
 
-        <BookHeading>Sous le feu de l’Oiseau du soleil</BookHeading>
+        <BookHeading>Le navire de Vaelion tire au quatrième tour</BookHeading>
         <p>
-          Au début du quatrième tour, une voix sort du fragment. C’est Irius, à bord de l’Espoir de Cyrodiil, ou la
-          jeune mage Aude si Irius est mort. « Leur navire descend sur vous, il va tirer ! Je peux nous mettre en
-          travers, mais dites-le maintenant ! » Derrière, on entend courir l’équipage.
+          Au-dessus de leurs têtes, les mages restés dans l’Oiseau du soleil ont reçu un ordre. Si la machine se met à obéir à quelqu’un d’autre, ils doivent faire tomber le plafond de la salle, même si leur maître est dessous.
         </p>
         <p>
-          À bord du navire doré, les mages de Vaelion ont un ordre : si la machine répond à quelqu’un d’autre, ils font
-          tomber le plafond, même sur leur maître. Rappelez aux joueurs combien de Coque il reste à leur vaisseau. Il en
-          faut au moins 2 pour rentrer.
+          Le groupe a un moyen de l’éviter. Son vaisseau, l’Espoir de Cyrodiil, peut se mettre en travers du tir. Au début du quatrième tour, on entend dans le fragment la voix d’Irius, le savant resté à bord. S’il est mort, c’est la jeune mage Aude qui parle. Derrière, on entend courir l’équipage.
+        </p>
+        <p>
+          « Leur navire descend sur vous, il va tirer ! Je peux nous mettre en travers, mais dites-le maintenant ! »
+        </p>
+        <p>
+          Avant que les joueurs répondent, rappelez-leur combien de Coque il reste à leur vaisseau. La Coque, c’est sa solidité, et vous la comptez depuis le scénario 11. Il en faut au moins 2 pour rentrer.
         </p>
         <Choix
           options={[
             {
               quoi: 'Dire oui à l’équipage',
               prix: '2 points de Coque',
-              suite: 'Un choc énorme, très loin au-dessus. Un peu de poussière tombe, et c’est tout.'
+              suite: 'On entend un choc énorme, très loin au-dessus. Un peu de poussière tombe dans la salle, et c’est tout.'
             },
             {
-              quoi: 'Refuser',
-              suite: 'Après les attaques de l’ennemi, le plafond s’écroule par morceaux. Chaque personnage fait un jet d’Athlétisme DD 15 et prend 1d10 dégâts s’il rate. Un vaisseau à 0 ou 1 de Coque ne peut plus décoller pour s’interposer. Dans ce cas, le plafond tombe de toute façon.'
+              quoi: 'Dire non',
+              suite: 'Après les attaques de l’ennemi, des morceaux de plafond s’écroulent. Chaque personnage fait un jet d’Athlétisme DD 15. S’il le rate, il reçoit 1d10 dégâts.'
             }
           ]}
         />
         <p>
-          Si le Thalmor a emporté du verre de garde au scénario 11, son navire revient au sixième tour et la voix repose
-          la question.
+          Si le vaisseau n’a plus que 0 ou 1 point de Coque, il ne peut pas décoller. La voix prévient seulement que le tir arrive, et le plafond tombe.
         </p>
-        <RuleBox title="Un second colosse dans le ciel" label="Option, invention de campagne">
+        <p>
+          Si le Thalmor a emporté du verre de garde au scénario 11, l’Oiseau du soleil revient au sixième tour. La voix repose alors la même question.
+        </p>
+        <RuleBox title="Un autre géant vient les aider" label="Option, invention de campagne">
           <p>
-            Pour les tables qui aiment Morrowind. Au quatrième tour, une masse de laiton percute l’Oiseau du soleil
-            avant qu’il tire. C’est Akulakhan, un second colosse, piloté par le Nérévarine, le héros de Morrowind.
-            Dans la salle, on sent le choc et le tir ne vient jamais.
+            Cette option est pour les joueurs qui aiment Morrowind, un des jeux de la série Elder Scrolls. Dans ce jeu, on incarne un héros appelé le Nérévarine, et il y a un deuxième géant de laiton, Akulakhan.
           </p>
           <p>
-            Dans les jeux, le Nérévarine a détruit Akulakhan. Son rôle de pilote vient d’un texte apocryphe,{' '}
-            <em>Landfall: Day One</em>.
+            Au quatrième tour, Akulakhan percute l’Oiseau du soleil avant qu’il tire. C’est le Nérévarine qui le dirige. Dans la salle, les personnages sentent un grand choc et le tir n’arrive jamais.
+          </p>
+          <p>
+            Dans le jeu, le Nérévarine a détruit Akulakhan. L’idée qu’il le dirige vient d’un texte écrit en marge des jeux, <em>Landfall: Day One</em>.
           </p>
         </RuleBox>
 
-        <BookHeading>L’appel des élèves morts</BookHeading>
+        <BookHeading>Vaelion essaie d’arracher le cristal</BookHeading>
         <p>
-          À 24 de Santé, ou dès que la cinquième case est remplie, Vaelion change. Il ne se protège plus et n’écoute
-          plus personne. Il marche vers le fragment en appelant ses élèves par leurs prénoms, dans l’ordre où il faisait
-          l’appel. Sa Garde tombe à 13, son Attaque monte à 18.
+          Vers la fin du combat, Vaelion perd son calme. Ça arrive quand il n’a plus que 24 points de Santé, ou dès que la cinquième case est remplie. Il marche vers le fragment sans plus se protéger, et il appelle ses élèves morts par leurs prénoms, dans l’ordre où il faisait l’appel. À partir de là, il a 13 en Garde et 18 en Attaque.
         </p>
         <p>
-          Les gardes s’arrêtent de se battre, Larethil aussi. Ils connaissaient ces noms. Ils regardent leur maître et
-          ils ont de la peine pour lui.
+          Ses gardes connaissaient ces élèves. Ils arrêtent de se battre et ils regardent leur maître avec de la peine. Larethil s’arrête elle aussi.
         </p>
         <p>
-          À chaque tour, son premier éclair vise toujours le personnage qui travaille sur la machine. Au lieu de lancer
-          le second, il essaie d’arracher le cristal.
+          À chaque tour, Vaelion lance encore un éclair sur le personnage qui travaille. Mais il n’en lance plus de second. À la place, il essaie d’arracher le cristal de l’encoche, et il faut que quelqu’un l’en empêche. Dites-le aux joueurs.
         </p>
         <Choix
           options={[
             {
               quoi: 'Garder l’encoche',
               test: 'Combat au contact, Défense ou Athlétisme contre 18',
-              suite: 'Le personnage posté devant l’encoche repousse Vaelion. Ce jet ne prend pas son action.',
-              rate: 'Vaelion arrache le cristal. Il l’arrache aussi, sans jet, si personne ne garde l’encoche.'
+              suite: 'Un personnage se met devant l’encoche. Quand Vaelion s’approche, il fait ce jet et il le repousse. Ça ne prend pas son action.',
+              rate: 'Vaelion arrache le cristal. Si personne ne garde l’encoche, il l’arrache sans que vous demandiez de jet.'
             },
             {
-              quoi: 'Lui reprendre le cristal',
+              quoi: 'Reprendre le cristal à Vaelion',
               test: 'Combat au contact, Athlétisme ou Vol à la tire contre 13',
               prix: 'une action',
-              suite: 'Le personnage remet aussitôt le fragment dans l’encoche. La machine garde son élan pendant un tour sans cristal, et les autres peuvent encore remplir une case.',
-              rate: 'Vaelion s’accroche. S’il a encore le cristal à son tour suivant, le Pylône s’arrête et plus aucune case ne se remplit tant qu’on ne le lui a pas repris. Les gardes se remettent aussi à se battre, et ils agissent avant tout le monde.'
+              suite: 'Le personnage récupère le cristal et le remet aussitôt dans l’encoche.',
+              rate: 'Vaelion s’accroche au cristal et ne le lâche pas.'
             }
           ]}
         />
+        <p>
+          Sans le cristal, la machine continue à tourner pendant un tour, et les autres peuvent encore remplir une case. Mais si Vaelion a toujours le cristal quand son tour revient, le Pylône s’arrête. On ne peut alors plus remplir de case tant qu’on ne lui a pas repris le cristal. Ses gardes reprennent aussi courage : ils se remettent à se battre, et ils agissent avant tout le monde.
+        </p>
       </BookSection>
 
       <Adversaires
         liste={[
-          { nom: 'Vaelion Sul', sante: 36, garde: 15, attaque: 16, degats: '1d10', note: 'Deux attaques par tour, à toute distance, sur deux cibles. À 24 de Santé ou à la cinquième case : Garde 13, Attaque 18.' },
-          { nom: 'Garde de l’archimage', nombre: 'trois, ou deux avec Larethil', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Un de moins si les lames tournaient à leur passage. Un morceau de tissu dans la manche.' },
-          { nom: 'Justicière Larethil', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques par tour. Présente si elle est sortie libre du scénario 11.' }
+          { nom: 'Vaelion Sul', sante: 36, garde: 15, attaque: 16, degats: '1d10', note: 'Deux attaques par tour, à toute distance, sur deux cibles différentes. À 24 de Santé ou à la cinquième case, il passe à 13 en Garde et 18 en Attaque.' },
+          { nom: 'Garde de l’archimage', nombre: 'trois, ou deux si Larethil est là', sante: 12, garde: 12, attaque: 13, degats: '1d8', note: 'Il y en a un de moins si les lames du puits tournaient à leur passage. Chacun a un morceau de tissu dans la manche.' },
+          { nom: 'Justicière Larethil', sante: 22, garde: 14, attaque: 14, degats: '1d8', note: 'Deux attaques par tour. Elle est là si elle est sortie libre du scénario 11.' }
         ]}
       />
 
-      <BookSection title="Le souvenir qui retient le monde">
+      <BookSection title="Le Pylône se réveille">
         <p>
-          Pour les deux dernières cases, un personnage pose la main sur la colonne et pense au vrai monde, celui qu’il
-          connaît, avec ses défauts. Avant de lancer le dé, demandez au joueur un détail précis, puis un autre à l’un de
-          ses compagnons, même en plein combat. La colonne entend tout ce qu’on dit autour d’elle.
+          Les deux dernières cases sont celles de l’esprit. Un personnage pose la main sur la colonne et pense au vrai monde, celui qu’il connaît, même avec ses défauts. Avant qu’il lance le dé, demandez à son joueur un souvenir précis de la campagne. Demandez-en un autre à l’un de ses compagnons, même en plein combat, parce que la colonne entend tout ce qu’on dit autour d’elle.
         </p>
         <p>
-          Si la table sèche, rappelez l’auberge de Mara-Lys à Puits-Maigre, la forge de Hadring ou le port d’Anvil un
-          matin de marché. Les ancres marchent très bien aussi.
+          Si les joueurs n’ont pas d’idée, rappelez-leur des endroits où ils sont passés. Il y a l’auberge de Mara-Lys et la forge de Hadring à Puits-Maigre, le village où ils se sont réfugiés après la prison. Il y a aussi le port d’Anvil, un matin de marché. L’ancre de leur personnage marche très bien aussi.
         </p>
         <p>
-          À la sixième case, arrêtez le combat au milieu des coups. Les blessés à terre sont hors de danger. Lisez ce
-          texte.
+          À la sixième case, arrêtez le combat, même si quelqu’un était en train de frapper. Les personnages à terre sont hors de danger. Lisez ce texte.
         </p>
         <ALire>
           <p>
-            Le chant de la colonne devient une seule note, très claire. Vous la sentez dans vos dents. Une image de Nirn
-            s’allume au-dessus des anneaux, grande comme la salle. Il fait nuit sur Cyrodiil. Vous reconnaissez le
-            fleuve.
+            Le chant de la colonne devient une seule note, très claire. Vous la sentez dans vos dents. Une image de Nirn, votre monde, s’allume au-dessus des anneaux, grande comme la salle. Il fait nuit sur Cyrodiil. Vous reconnaissez le fleuve.
           </p>
           <p>
-            Le colosse est dans la plaine, arrêté au milieu d’un pas. Son pied est levé au-dessus d’un village entier.
-            Des gens courent dans les rues avec des lanternes. L’un d’eux ralentit, se retourne et lève sa lumière. Les
-            autres s’arrêtent à leur tour et regardent en l’air.
+            Le géant de métal est dans la plaine, arrêté au milieu d’un pas. Son pied est levé au-dessus d’un village entier. Des gens courent dans les rues avec des lanternes. L’un d’eux ralentit, se retourne et lève sa lumière. Les autres s’arrêtent à leur tour et regardent en l’air.
           </p>
         </ALire>
 
-        <BookHeading>Les dernières forces de Vaelion</BookHeading>
+        <BookHeading>Que faire de Vaelion</BookHeading>
         <p>
-          Vaelion voit la même image. Ses gardes baissent leurs armes et lui n’attaque plus personne, mais il marche
-          encore vers la colonne pour y poser la main et tout recommencer.
+          Vaelion voit la même image que les autres. Ses gardes baissent leurs armes. Lui n’attaque plus personne, mais il marche encore vers la colonne, parce qu’il veut poser la main dessus et tout recommencer.
         </p>
         <p>
-          Demandez au joueur le plus proche ce qu’il fait. Qu’il le retienne ou qu’il le frappe, ça suffit, sans jet.
-          L’archimage tombe à genoux. S’il était déjà à 0 de Santé, il est couché au pied de la colonne et il respire
-          encore.
+          Demandez au joueur le plus proche ce que fait son personnage. Il peut le retenir ou le frapper, les deux marchent, et il n’y a pas de jet à faire. Vaelion tombe à genoux. S’il était déjà à 0 de Santé, il est couché au pied de la colonne et il respire encore.
         </p>
         <p>
-          « J’avais une élève, Ilmiril. Elle ne voulait pas partir. Elle est venue me le dire dans mon bureau. » Il
-          reprend son souffle. « Je l’ai laissée sur la liste. »
+          Il ne se bat plus. Il pense à une de ses soixante élèves. « J’avais une élève, Ilmiril. Elle ne voulait pas partir. Elle est venue me le dire dans mon bureau. » Il reprend son souffle. « Je l’ai laissée sur la liste. »
         </p>
-        <p>Le groupe décide de l’achever, de le soigner ou de le laisser là.</p>
+        <p>
+          Les joueurs décident de ce qu’ils font de lui. Ils peuvent l’achever, le soigner ou le laisser là. Notez-le, ça changera des choses au scénario 15.
+        </p>
 
         <Autrement titre="Si Vaelion tombe avant la sixième case">
           <p>
-            Ses gardes se rendent, Larethil comprise, et son navire ne tire plus. Rangez les dés. Laissez le groupe
-            raconter les étapes qui manquent, avec ses souvenirs de Nirn pour la dernière, puis lisez le texte du
-            colosse arrêté.
+            Le combat est gagné. Ses gardes se rendent, Larethil aussi, et son navire ne tire plus. Vous pouvez ranger les dés. Laissez les joueurs raconter comment ils remplissent les cases qui manquent, avec leurs souvenirs de Nirn pour les dernières. Lisez ensuite le texte du géant arrêté.
           </p>
         </Autrement>
         <Autrement titre="Si tous les personnages sont à terre">
           <p>
-            Vaelion enjambe les corps et finit de préparer la machine. Il pose la main sur la colonne et pense à ses
-            élèves. Mais il les voit vivants et morts à la fois, et le Pylône ne sait pas quelle histoire choisir.
+            Vaelion enjambe les corps et finit de préparer la machine. Il pose la main sur la colonne et il pense à ses élèves. Mais il les voit à la fois vivants et morts, et le Pylône ne sait pas quelle histoire choisir.
           </p>
           <p>
-            La lueur blanche fait le tour de la salle et s’arrête sur un visage. Demandez à ce joueur à quoi pense son
-            personnage, étendu par terre.
+            La machine cherche alors quelqu’un d’autre. La lueur blanche fait le tour de la salle et s’arrête sur le visage d’un personnage. Choisissez lequel, et demandez à son joueur à quoi il pense, étendu par terre.
           </p>
           <p>
-            La machine choisit ce souvenir-là, et le choc jette Vaelion au sol, à 0 de Santé. Lisez le texte du colosse
-            arrêté. Les gardes ont lâché leurs armes et relèvent les blessés. Tous ceux qui étaient encore en vie se
-            réveillent avec 1 point de Santé.
+            Le Pylône choisit ce souvenir-là. Le choc jette Vaelion au sol, à 0 de Santé. Lisez le texte du géant arrêté. Les gardes ont lâché leurs armes et ils relèvent les blessés. Tous ceux qui étaient encore en vie se réveillent avec 1 point de Santé.
           </p>
           <p>
-            Le personnage choisi reçoit une Blessure de plus, qui ne peut pas le tuer, et il entendra penser le Pylône
-            jusqu’à la fin de la campagne. Des heures ont passé. L’horloge du scénario 15 aura 4 crans au lieu de 6.
+            Le personnage choisi reçoit une Blessure de plus, mais elle ne peut pas le tuer. Jusqu’à la fin de la campagne, il entendra penser le Pylône. Comme des heures ont passé, le groupe aura moins de temps au scénario 15 : l’horloge de la nuit aura 4 crans au lieu de 6.
           </p>
         </Autrement>
-        <Autrement titre="Si le groupe remonte le puits">
+        <Autrement titre="Si le groupe s’enfuit par le puits">
           <p>
-            S’il emporte le fragment, il peut souffler dix minutes dans l’observatoire pendant que Vaelion l’attend en
-            bas. À son retour, les cases sont toujours remplies. Le combat reprend au tour où il s’était arrêté, et
-            l’ennemi agit le premier. Ça ne marche qu’une fois.
+            Si les personnages emportent le fragment, ils peuvent souffler dix minutes dans l’observatoire. Vaelion a besoin du cristal et il les attend en bas. Quand ils redescendent, les cases remplies le sont toujours. Le combat reprend au tour où il s’était arrêté, et l’ennemi agit le premier. Ils ne peuvent faire ça qu’une fois.
           </p>
           <p>
-            S’il laisse le fragment en bas, Vaelion a tout ce qu’il lui faut. Prévenez les joueurs que la campagne
-            s’arrête, puis jouez la même fin que pour un groupe qui accepte son offre.
+            S’ils laissent le fragment en bas, Vaelion a tout ce qu’il lui faut pour réveiller la machine et choisir son histoire. Prévenez les joueurs que la campagne s’arrête là. S’ils partent quand même, jouez la même fin que pour un groupe qui accepte son offre : ils se réveillent chacun chez soi, dans un monde sans Empire.
           </p>
         </Autrement>
-        <Autrement titre="Si quelqu’un détruit le fragment">
+        <Autrement titre="Si quelqu’un veut détruire le fragment">
           <p>
-            Prévenez-le avant : sans le fragment, plus personne ne pourra réveiller la machine. S’il le casse quand
-            même, Vaelion s’assoit au pied de la colonne et ses gardes baissent leurs armes. Rien ne retiendra le
-            colosse. Allez au scénario 15, à « L’aube sans réponse ».
+            Prévenez le joueur avant qu’il le fasse. Sans le fragment, plus personne ne pourra réveiller la machine, et rien n’arrêtera le géant. S’il le casse quand même, Vaelion s’assoit au pied de la colonne et ses gardes baissent leurs armes. Le combat est fini, mais le géant continue de marcher. Passez au scénario 15 et allez à la partie « L’aube sans réponse ».
           </p>
         </Autrement>
       </BookSection>
 
-      <BookSection title="Une seule nuit avant l’aube">
+      <BookSection title="Le géant est arrêté pour une nuit seulement">
         <p>
-          Gardez un quart d’heure pour cette dernière scène. Les joueurs croient sans doute qu’ils ont gagné la
-          campagne. Même si Jazhira leur a dit que le cristal ne tient qu’une nuit, la bataille le leur a fait oublier.
+          Gardez un quart d’heure pour cette dernière scène. Les joueurs pensent sûrement qu’ils ont gagné la campagne. Vous allez leur apprendre, ou leur rappeler, que le fragment ne donne de la force au Pylône que pour une nuit. Jazhira le leur a peut-être dit dans l’observatoire, mais après une bataille pareille, ils l’ont oublié.
         </p>
         <ALire>
           <p>
-            Vous n’entendez plus que la note de la colonne et votre propre souffle. La poussière retombe lentement. Au
-            loin, un choc sourd fait trembler la roche. Le navire doré vient de tomber quelque part dans la cendre.
+            Vous n’entendez plus que la note de la colonne et votre propre souffle. La poussière retombe lentement. Au loin, un choc sourd fait trembler la roche. Le navire doré de Vaelion vient de tomber quelque part dans la cendre.
           </p>
           <p>
-            L’image de Nirn tourne au-dessus de vous. À l’est, au bord de la mer, il y a maintenant une ligne claire.
-            Des lettres s’allument une par une sur le cristal : « Tenu jusqu’à l’aube. »
+            L’image de Nirn tourne au-dessus de vous. À l’est, au bord de la mer, il y a maintenant une ligne claire. Des lettres s’allument une par une sur le cristal de la colonne : « Tenu jusqu’à l’aube. »
           </p>
         </ALire>
         <p>
-          La voix d’Irius sort du fragment. « Il s’est arrêté. Vous l’avez vraiment arrêté. » Puis il ne dit plus rien
-          pendant un moment. « Il y a quelque chose d’écrit, non ? Lisez-le-moi. »
-        </p>
-        <p>Laissez un joueur lire l’inscription à voix haute.</p>
-        <p>
-          « C’est ce que je craignais. Votre cristal donne de la force au Pylône pour une nuit. Au matin, il sera vide,
-          le soleil effacera la lune et le colosse finira son pas. »
+          La voix du savant Irius sort du fragment. Il a tout suivi depuis le vaisseau. « Il s’est arrêté. Vous l’avez vraiment arrêté. » Puis il ne dit plus rien pendant un moment. « Il y a quelque chose d’écrit, non ? Lisez-le-moi. »
         </p>
         <p>
-          Quelqu’un demandera ce qui se passe la nuit d’après. « C’est la nouvelle lune. Plus de Masser du tout. Il
-          marchera trois jours et trois nuits, et après ça il n’y aura plus grand-chose à sauver. Soignez-vous,
-          asseyez-vous. J’arrive. On a jusqu’à l’aube pour trouver mieux. »
+          Laissez un joueur lire l’inscription à voix haute. Irius comprend tout de suite.
         </p>
         <p>
-          Les personnages tiennent le Pylône et ils n’ont plus d’ennemi. Sur l’image, sous le pied levé, les gens du
-          village commencent à charger des charrettes. Le scénario 15 reprend dans cette salle, quelques minutes plus
-          tard.
+          « C’est ce que je craignais. Votre cristal donne de la force au Pylône pour une nuit. Au matin, il sera vide, le soleil effacera la lune et le colosse finira son pas. »
+        </p>
+        <p>
+          Un joueur demandera sans doute ce qui se passe la nuit d’après. « C’est la nouvelle lune. Plus de Masser du tout. Il marchera trois jours et trois nuits, et après ça il n’y aura plus grand-chose à sauver. Soignez-vous, asseyez-vous. J’arrive. On a jusqu’à l’aube pour trouver mieux. »
+        </p>
+        <p>
+          Terminez en montrant l’image de Nirn une dernière fois. Sous le pied levé du géant, les gens du village commencent à charger des charrettes. Arrêtez la partie ici. Le scénario 15 reprend dans cette salle, quelques minutes plus tard.
         </p>
         <Autrement titre="Si Irius est mort">
           <p>
-            Calara ou Helvion explique la même chose. S’ils ne sont pas là, Vaelion s’en charge, assis contre le mur, et
-            la lumière ne pâlit pas. S’il est mort lui aussi, dites-le vous-même aux joueurs, en leur montrant la ligne
-            claire sur l’image.
+            La mage Calara ou l’artisan Helvion explique la même chose. S’ils ne sont pas là, c’est Vaelion qui le fait, assis contre le mur. La lumière ne pâlit pas, donc les joueurs savent qu’il dit vrai. S’il est mort lui aussi, expliquez-le vous-même aux joueurs, en leur montrant la ligne claire sur l’image.
           </p>
         </Autrement>
-        <Autrement titre="Si Larethil est restée jusqu’au bout">
+        <Autrement titre="Si Larethil est restée jusqu’au bout avec Vaelion">
           <p>
-            Pendant que tout le monde regardait l’image, elle a remonté le puits. Elle marche vers l’épave de l’Oiseau
-            du soleil, à une heure de là, où quelques mages attendent sans aucune envie de se battre.
+            Pendant que tout le monde regardait l’image, elle a remonté le puits. Elle marche vers l’épave de l’Oiseau du soleil, à une heure de là. Quelques mages de Vaelion y attendent, et ils n’ont aucune envie de se battre.
           </p>
         </Autrement>
       </BookSection>
 
-      <BookSection title="Ce qu’il reste de la bataille">
+      <BookSection title="Ce qu’il faut noter pour la suite">
         <p>
-          Cochez ce qui s’est passé à votre table. Chaque personnage gagne aussi +1 dans une compétence qu’il a utilisée
-          ce soir.
+          D’abord, la récompense : chaque personnage gagne +1 dans une compétence dont il s’est servi ce soir.
+        </p>
+        <p>
+          Cochez ensuite ce qui s’est passé à votre table. Presque tout va servir dès la prochaine séance, qui est la dernière.
         </p>
         <Bilan
           lignes={[
-            { fait: 'Le Pylône est éveillé et au moins un personnage est resté debout.', change: 'Le Numidium est figé jusqu’à l’aube. L’horloge de la dernière nuit aura 6 crans.', quand: 'Scénario 15' },
+            { fait: 'Le Pylône est réveillé et au moins un personnage est resté debout.', change: 'Le géant est arrêté jusqu’à l’aube. L’horloge de la dernière nuit aura 6 crans.', quand: 'Scénario 15' },
             { fait: 'Tous les personnages sont tombés.', change: 'La machine s’est servie du souvenir de l’un d’eux, et des heures ont passé. L’horloge n’aura que 4 crans.', quand: 'Scénario 15' },
             { fait: 'Vaelion est vivant.', change: 'Il ne se battra plus. Il proposera de s’asseoir dans le siège du Pylône, et cette offre cache un danger.', quand: 'Scénario 15' },
-            { fait: 'Vaelion est mort.', change: 'On trouvera dans sa manche un carnet où il a noté le prix de la machine.', quand: 'Scénario 15' },
-            { fait: 'Larethil a quitté la salle.', change: 'Elle attend dans l’observatoire, son arme posée devant elle. Elle demandera une place à bord.', quand: 'Scénario 15' },
-            { fait: 'Larethil est restée avec Vaelion et elle a survécu.', change: 'Elle s’est réfugiée dans l’épave. Elle ne reviendra pas se battre.', quand: 'Scénario 15' },
-            { fait: 'Silene est morte en fermant le portail.', change: 'Elle voulait détruire la machine. Pendant la discussion, vous rappellerez son avis à sa place.', quand: 'Scénario 15' },
-            { fait: 'Le fragment est détruit ou perdu.', change: 'Le Pylône ne se réveillera plus et le colosse continue sa route.', quand: 'Scénario 15' },
-            { fait: 'L’Espoir de Cyrodiil a pris le tir.', change: 'Il a perdu 2 points de Coque à chaque fois. Il lui en faut 2 pour rentrer, et le réparer prendra du temps.', quand: 'Scénario 15' },
-            { fait: 'L’Oiseau du soleil s’est écrasé.', change: 'Il ne volera plus. Son épave est à une heure de marche, et ses pièces peuvent servir à réparer.', quand: 'Scénario 15' },
-            { fait: 'Les lames tournent encore dans le puits.', change: 'Athlétisme DD 14 pour remonter jusqu’au volant et les arrêter, ou 1d10 dégâts.', quand: 'Scénario 15' },
-            { fait: 'Un personnage a refusé la vie que Vaelion lui offrait.', change: 'Notez sa réponse. Elle aidera le joueur à raconter ce qu’il est devenu.', quand: 'Épilogues du scénario 15' }
+            { fait: 'Vaelion est mort.', change: 'On trouvera dans sa manche un carnet où il a noté ce que la machine fait payer à ceux qui s’en servent.', quand: 'Scénario 15' },
+            { fait: 'Larethil a quitté la salle avant la fin du combat.', change: 'Elle attend dans l’observatoire, son épée posée devant elle. Elle demandera une place à bord du vaisseau.', quand: 'Scénario 15' },
+            { fait: 'Larethil est restée avec Vaelion et elle a survécu.', change: 'Elle s’est réfugiée dans l’épave du navire ennemi. Elle ne reviendra pas se battre.', quand: 'Scénario 15' },
+            { fait: 'Silene est morte en fermant le portail.', change: 'Elle voulait détruire la machine. Quand le groupe discutera de ce qu’il faut en faire, vous rappellerez son avis à sa place.', quand: 'Scénario 15' },
+            { fait: 'Le fragment est détruit ou perdu.', change: 'Le Pylône ne se réveillera plus et le géant continue de marcher.', quand: 'Scénario 15' },
+            { fait: 'L’Espoir de Cyrodiil s’est mis en travers du tir.', change: 'Le vaisseau a perdu 2 points de Coque à chaque tir. Il lui en faut au moins 2 pour rentrer, et le réparer prendra du temps.', quand: 'Scénario 15' },
+            { fait: 'L’Oiseau du soleil s’est écrasé.', change: 'Le navire de Vaelion ne volera plus. Son épave est à une heure de marche, et on peut y prendre des pièces pour réparer l’Espoir.', quand: 'Scénario 15' },
+            { fait: 'Les lames tournent encore dans le puits.', change: 'Il faudra remonter jusqu’au volant pour les arrêter, avec un jet d’Athlétisme DD 14. Si le jet est raté, une lame inflige 1d10 dégâts.', quand: 'Scénario 15' },
+            { fait: 'Un personnage a refusé la vie que Vaelion lui offrait.', change: 'Gardez les mots de sa réponse. Ils aideront le joueur à raconter ce que son personnage est devenu.', quand: 'Épilogues du scénario 15' }
           ]}
         />
       </BookSection>

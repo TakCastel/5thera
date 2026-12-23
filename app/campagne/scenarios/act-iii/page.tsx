@@ -31,144 +31,191 @@ export default function Page() {
 
       <BookSection title="L’essentiel">
         <p>
-          Les personnages arrivent à la capitale avec les plans d’un navire pour la lune. Ils veulent y arriver avant le Thalmor, sans savoir ce qu’il va y chercher.
+          Les personnages arrivent à la Cité impériale, la capitale de l’Empire. Dans une ruine, ils ont trouvé les plans d’un navire capable de voler jusqu’à Masser, la plus grande des deux lunes. Ils savent que leurs ennemis, les Hauts-Elfes du Thalmor, veulent y aller aussi. Ils ne savent pas encore pourquoi.
         </p>
         <p>
-          En chemin, ils comprennent. Le Thalmor a remis debout le Numidium, un colosse de métal qui défait le monde en marchant. La seule machine capable de l’arrêter se trouve sur Masser. Il faut des alliés, des pièces, un vaisseau, et les joueurs vont devoir faire des promesses qu’on leur rappellera.
+          Pendant cet acte, ils le découvrent. Le Thalmor a reconstruit le Numidium, un géant de métal qu’aucune arme ne peut blesser, et il l’envoie contre l’Empire. Sur Masser, il y a une très vieille machine, la seule chose au monde qui puisse l’arrêter.
+        </p>
+        <p>
+          Il faut donc construire le navire, et vite. Les personnages cherchent des alliés, des ouvriers et des pièces, et ils finissent par décoller. À chaque étape, on les aide en échange d’une promesse. Notez bien ces promesses, car on viendra leur en reparler.
         </p>
       </BookSection>
 
-      <BookSection title="Des évadés invités au palais">
+      <BookSection title="Ce que les joueurs ne savent pas">
+        <BookHeading>Le géant qui mélange les histoires</BookHeading>
         <p>
-          Jusqu’ici, le groupe se cachait. Son contact a écrit aux mages de la capitale pour annoncer sa visite, et au palais on ouvre le courrier. Des gens puissants veulent le recevoir. Le Thalmor a des oreilles dans la maison et sait qu’il arrive.
+          Le Numidium a été construit il y a des milliers d’années par les Dwemers, un peuple d’ingénieurs disparu. Plus tard, l’homme qui a fondé l’Empire s’en est servi pour conquérir le continent. Le géant a fini en morceaux. L’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, le grand méchant de la campagne, a retrouvé ces morceaux et les a remontés près d’Alinor, la capitale des Hauts-Elfes.
         </p>
         <p>
-          Cinq puissants proposent leur aide. Dans ces pages, on les appelle les commanditaires. La <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj> commande l’armée. Le <Pnj slug="councilor-vicentius-daro">conseiller Vicentius Daro</Pnj> exige le secret. Il avait fait enfermer Ammar au scénario 1. La <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj> et l’<Pnj slug="whisper-agent-silene-noct">espionne Silene Noct</Pnj> viennent de deux assemblées de mages rivales. <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj> parle pour une grande famille de Morrowind.
+          Ce géant est très fort, et en plus il dérègle le monde autour de lui. Quand il passe quelque part, une même nuit peut se dérouler de deux façons différentes en même temps. Le matin, des voisins ne se souviennent plus de la même chose, et ils ont tous raison. Au bout de quelques heures, le monde garde une des deux versions et oublie l’autre.
+        </p>
+        <BookHeading>Pourquoi la lune l’arrête</BookHeading>
+        <p>
+          Dans l’univers de la campagne, ce sont les deux lunes qui obligent le monde à n’avoir qu’une seule histoire. Imaginez une corde qui retient un bateau au quai. Le bateau, c’est le monde. La corde, ce sont les lunes.
+        </p>
+        <p>
+          Quand Masser brille dans le ciel, elle tire sur la corde et le géant ne peut plus bouger. Dès qu’elle se couche ou qu’un nuage la cache, il repart. La machine qui se trouve sur Masser commande les lunes. Si on la réveille, elle peut tenir le géant même quand on ne voit pas la lune.
+        </p>
+        <BookHeading>Ce que Vaelion veut faire là-haut</BookHeading>
+        <p>
+          Vaelion a perdu presque tous ses élèves pendant la guerre contre l’Empire. Avec la machine, il veut choisir une autre histoire du monde, dans laquelle l’Empire n’a jamais existé. Il a déjà un navire volant, et il lui manque la clé de la machine. C’est le petit cristal bleu que les personnages ont trouvé dans la ruine.
+        </p>
+        <p>
+          Il a donc besoin que le groupe arrive sur la lune avec cette clé, pour la lui prendre. Par contre, il ne veut pas qu’il en revienne. Il a placé un saboteur sur le chantier pour abîmer le navire, et il envoie une armée pour que les ouvriers travaillent trop vite.
+        </p>
+      </BookSection>
+
+      <BookSection title="Comment commence l’acte">
+        <p>
+          À la fin de l’acte II, le contact du groupe a écrit aux mages de la capitale pour annoncer sa visite. Il pensait bien faire. Mais au palais, on ouvre le courrier des mages, et maintenant tout le monde est au courant.
+        </p>
+        <p>
+          Jusqu’ici, les personnages se cachaient. Tout à coup, des gens très puissants veulent les recevoir. Lisez ce texte aux joueurs pour leur faire sentir le changement.
         </p>
         <ALire>
           <p>
-            Il y a six semaines, vous mangiez de la soupe froide derrière des barreaux. Aujourd’hui, on vous a servi du vin dans une salle chauffée. En face de vous sont assis des gens qui possèdent des forts et des flottes. Ils vous écoutent.
+            Il y a six semaines, vous mangiez de la soupe froide derrière des barreaux. Aujourd’hui, vous êtes assis dans une salle chauffée et on vous a servi du vin. En face de vous, il y a des gens qui possèdent des forts et des navires. Ils se taisent, parce que c’est vous qui parlez.
           </p>
           <p>
-            L’un d’eux a posé une feuille devant vous, avec une plume. Il la rapproche un peu chaque fois que vous reprenez votre souffle. Dans la cour, un cavalier part au galop.
+            L’un d’eux a posé une feuille sur la table, avec une plume. Chaque fois que vous vous arrêtez pour respirer, il la pousse un peu vers vous. Dehors, dans la cour, un cavalier part au galop.
           </p>
         </ALire>
+        <BookHeading>Les cinq personnes qui proposent leur aide</BookHeading>
+        <p>
+          On les rencontre au scénario 8, et on les retrouve jusqu’à la fin de la campagne. Prenez une feuille pour chacune.
+        </p>
+        <ul className="mb-4 list-disc space-y-2 pl-6">
+          <li>La <Pnj slug="legate-serena-aquilios">légate Serena Aquilios</Pnj> commande une partie de la Légion, l’armée de l’Empire. Elle est sûre que les Hauts-Elfes vont refaire la guerre, et elle veut des rapports réguliers.</li>
+          <li>Le <Pnj slug="councilor-vicentius-daro">conseiller Vicentius Daro</Pnj> aide à gouverner l’Empire. Il ferait n’importe quoi pour éviter une guerre, alors il veut que tout reste secret. C’est lui qui avait fait enfermer Ammar, le comptable du scénario 1.</li>
+          <li>La <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj> étudie l’éthérium, la pierre magique dont est fait le petit cristal. Elle travaille pour le Synode, une grande école de mages.</li>
+          <li><Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj> est espionne pour le Collège des Murmures, l’école rivale de celle de Calara. Les deux femmes ne se supportent pas.</li>
+          <li><Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj> est un Elfe noir. Il représente une grande famille de son pays, Morrowind, et il voudrait lui rapporter une copie du journal des Dwemers.</li>
+        </ul>
       </BookSection>
 
-      <BookSection title="Une voix dans l’eau d’Anvil">
-        <p>
-          Pendant la bataille d’Anvil, une voix sort de l’eau des seaux et demande aux habitants de se rendre. C’est l’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>. Les joueurs avaient lu son nom dans le dossier.
-        </p>
-        <p>
-          Le groupe repart toujours avec la pierre. Elle est intacte s’il arrête les voleurs sur le quai ou coule leur chaloupe dans le port, et fêlée si la chaloupe se retourne plus loin. Le soir, Serena laisse partir tout le monde à une condition. Son secrétaire, <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, vivra au bastion pour les aider et lui écrire.
-        </p>
-        <p>
-          Peu après, les personnages découvrent le Numidium. Tiber Septim, le fondateur de l’Empire, avait conquis le continent avec ce géant. Vaelion vient de finir de le reconstruire avec les pièces de la liste d’achats.
-        </p>
-        <p>
-          Pour le navire, les alliés du groupe ont retrouvé une vieille coque dwemer. L’Empire la gardait dans un hangar sans savoir ce que c’était.
-        </p>
-      </BookSection>
-
-      <BookSection title="La course vers le ciel">
+      <BookSection title="Les cinq scénarios">
         <TitreScenario id="act-iii/the-weight-of-thrones" />
         <p>
-          Le groupe a deux jours pour écouter les cinq commanditaires et choisir ses alliés. Il peut mentir, ou refuser tout le monde. Il s’installe ensuite dans une forteresse discrète, le bastion, et le chantier commence.
+          Le groupe a deux jours pour rencontrer ces cinq personnes et choisir avec qui il s’allie. Il peut s’entendre avec plusieurs d’entre elles, ou refuser tout le monde. S’il n’a aucun protecteur, le Conseil qui dirige l’Empire lui prendra ses plans.
+        </p>
+        <p>
+          À la fin, il s’installe dans une forteresse discrète avec une immense cave. C’est là qu’on construira le navire. Dans la suite, on appelle cet endroit « le bastion ». Les alliés du groupe ont aussi retrouvé une vieille coque dwemer dans un hangar de l’Empire, et elle ressemble beaucoup à celle des plans.
         </p>
         <TitreScenario id="act-iii/storm-over-cyrodiil" />
         <p>
-          Une grosse pierre d’éthérium dort à la douane d’Anvil quand la flotte des Hauts-Elfes attaque le port. Cinq hommes du Thalmor viennent la voler. Au même moment, un bâtiment brûle avec quarante habitants dedans, et les joueurs doivent choisir où courir.
+          Pour voler, le navire a besoin d’une grosse pierre d’éthérium. Il y en a une à Anvil, un port de l’ouest, où les douaniers l’ont prise au Thalmor sans savoir ce que c’était. Le groupe attend qu’on la lui donne quand la flotte des Hauts-Elfes attaque la ville.
+        </p>
+        <p>
+          Pendant la bataille, des voleurs du Thalmor emportent la pierre. Au même moment, quarante habitants sont coincés dans un bâtiment en feu. Les joueurs doivent choisir où courir. De toute façon, ils repartiront avec la pierre, mais elle sera peut-être fêlée.
+        </p>
+        <p>
+          C’est aussi là que les joueurs entendent Vaelion pour la première fois. Sa voix sort de l’eau du port et demande aux habitants de se rendre. Le soir, Serena laisse partir le groupe avec la pierre. En échange, son secrétaire, <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, ira vivre au bastion pour les aider et tout lui raconter.
         </p>
         <TitreScenario id="act-iii/the-rumor-of-walk-brass" />
         <p>
-          Sur la route du retour, le groupe croise le Numidium. Le lendemain, les personnages n’ont pas tous le même souvenir de la nuit. Ils remarquent aussi que le géant s’arrête dès qu’on voit Masser.
+          Sur la route du retour, le groupe voit passer le Numidium dans la brume. Le lendemain matin, la moitié des personnages se souvient d’une nuit, et l’autre moitié d’une nuit différente. Ils devront décider ensemble laquelle est la vraie, et quelqu’un en paiera le prix.
         </p>
         <p>
-          Au bastion, le <Pnj slug="mananaut-savant-irius-quill">savant Irius Quill</Pnj> explique pourquoi. Les alliés se disputent au sujet de la machine de la lune, puis on fixe la date du départ.
+          Au bastion, ils rencontrent <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>. Ce savant étudie les Mananautes, des explorateurs que l’Empire envoyait autrefois dans le ciel. Avec lui, ils comprennent que la lune arrête le géant et qu’il faut aller réveiller la machine de Masser. On fixe la date du départ.
         </p>
         <TitreScenario id="act-iii/dawn-of-cyrodiil" />
         <p>
-          Il reste moins de trois semaines pour finir le navire, et il manque trois pièces. Il faut aller les chercher dans un dépôt militaire, une bibliothèque hantée et un marais où attend la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>.
+          Le chantier avance, et le navire porte maintenant un nom, l’Espoir de Cyrodiil. Il lui manque encore trois pièces. Le groupe va les chercher dans un vieux dépôt de l’armée, dans une bibliothèque hantée et dans un marais. Au fond du marais, il retrouve la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, l’elfe qui avait attaqué sa prison au scénario 1.
         </p>
         <p>
-          Pendant ce temps, <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj> abîme le navire pour le compte du Thalmor. Il vient d’être embauché et tout le monde le trouve très serviable. Les joueurs ont trois occasions de le démasquer.
+          Chaque fois que les personnages s’absentent, quelqu’un abîme le navire en cachette. C’est <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, un nouvel employé que tout le monde trouve très gentil. Les joueurs ont trois occasions de le démasquer.
         </p>
         <TitreScenario id="act-iii/course-to-the-stars" />
         <p>
-          Le navire décolle dans la tempête et traverse le Vide toute la nuit. Le chant de la pierre attire des Daedra, les démons de cet univers, qui montent à bord. Entre deux dangers, on a des heures calmes pour parler. Au matin, il se pose sur Masser ou il s’y écrase.
+          Le navire décolle en pleine tempête et vole toute la nuit dans le Vide, le grand espace noir qui entoure le monde. En chemin, il est attaqué par des Daedra, les démons de cet univers, attirés par le chant de la grosse pierre. Il faut aussi que quelqu’un sorte réparer la coque au bout d’une corde.
+        </p>
+        <p>
+          Au matin, le navire arrive sur Masser. S’il n’est pas trop abîmé, il se pose. Sinon, il s’écrase, mais les personnages survivent. L’acte IV commence quand ils ouvrent la porte.
         </p>
       </BookSection>
 
-      <BookSection title="Le soir où les lunes s’alignent">
+      <BookSection title="Pourquoi on ne peut pas partir un autre jour">
         <p>
-          Vos joueurs demanderont pourquoi il faut partir ce soir-là. Irius leur répond au scénario 10.
+          Vos joueurs vous poseront la question. Irius leur répond au scénario 10, et voici l’explication pour vous.
         </p>
         <p>
-          Les lunes obligent le monde à garder une seule histoire, et le colosse s’arrête quand on voit Masser. À la nouvelle lune, on ne la voit plus. Il marchera trois jours de suite et le monde ne s’en remettra pas. Ce sera sa première nouvelle lune. À la précédente, pendant la bataille d’Anvil, on lui posait encore sa dernière pièce.
+          Une fois par mois, c’est la nouvelle lune : on ne voit plus du tout Masser pendant trois jours. Rien n’arrêtera donc le géant. Il marchera trois jours et trois nuits de suite, et il mélangera tellement d’histoires que le monde ne pourra plus revenir en arrière.
         </p>
         <p>
-          La route de la lune, elle, ne s’ouvre que le soir où les deux lunes s’alignent. Ce mois-ci, c’est deux jours avant la nouvelle lune. Le mois prochain, il sera trop tard. Le navire part donc ce soir-là, quoi qu’il arrive, en plus ou moins bon état.
+          Un joueur malin demandera pourquoi ce n’est pas déjà arrivé le mois d’avant. À ce moment-là, c’était la bataille d’Anvil, et le Thalmor n’avait pas fini de remonter le géant. Cette nouvelle lune sera sa première.
         </p>
         <p>
-          Vaelion compte là-dessus. Il veut que le groupe lui apporte le fragment sur la lune, dans un navire trop abîmé pour repartir. Son armée approche pour les obliger à bâcler le chantier.
+          Et le navire ne peut faire le voyage qu’un seul soir par mois, quand la petite lune, Secunda, passe juste devant la grande. Ce mois-ci, ça tombe deux jours avant la nouvelle lune. Le mois suivant, il sera trop tard. Le groupe part donc ce soir-là, quoi qu’il arrive. Ce que les joueurs peuvent changer, c’est l’état du navire.
         </p>
-        <RuleBox title="La solidité du navire et l’approche de l’armée" label="Règle">
+      </BookSection>
+
+      <BookSection title="Ce qu’il faut noter pour la suite">
+        <BookHeading>Qu’ont-ils promis, et à qui ?</BookHeading>
+        <p>
+          Pour chacune des cinq personnes du scénario 8, écrivez ce qu’elle donne, ce que le groupe lui a promis et ce qui la fâcherait. Tant que l’accord tient, elle aide le groupe. S’il casse, elle s’en va avec ses ouvriers.
+        </p>
+        <p>
+          Au scénario 10, chacune dira aussi ce qu’elle veut qu’on fasse de la machine après la victoire. Certaines veulent la détruire, d’autres la garder. Notez la réponse des joueurs mot pour mot. Au scénario 15, tout le monde s’en souviendra.
+        </p>
+        <BookHeading>Dans quel état est le navire ?</BookHeading>
+        <p>
+          C’est un chiffre, la Coque. Il est expliqué juste en dessous. S’il est trop bas à l’arrivée, le navire s’écrase sur la lune, et les personnages auront du mal à rentrer.
+        </p>
+        <BookHeading>Qui monte à bord ?</BookHeading>
+        <p>
+          Calara, Silene et l’artificier <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, qui a réparé le navire, partent dans tous les cas. Irius vient s’il a survécu à un accident du scénario 11, et Vedran s’il est resté l’allié du groupe. Tous peuvent aider sur la lune.
+        </p>
+        <BookHeading>À quoi pensent-ils en partant ?</BookHeading>
+        <p>
+          Pendant le décollage, au scénario 12, demandez à chaque joueur quel lieu ou quelle personne son personnage cherche des yeux en bas. On appelle ça son ancre. Écrivez-la, elle servira jusqu’à la dernière séance.
+        </p>
+      </BookSection>
+
+      <BookSection title="Avant la première séance">
+        <RuleBox title="La Coque du navire" label="Règle">
           <p>
-            <strong>La Coque.</strong> Elle commence à 6 et perd 1 point par avarie, sans descendre sous 2 avant le décollage. Il en faut 2 pour rentrer de la lune.
+            La Coque montre si le navire est solide. Elle commence à 6. Chaque fois que le navire est abîmé, on dit qu’il a une avarie, et la Coque perd 1 point. Avant le décollage, elle ne peut pas descendre sous 2.
           </p>
           <p>
-            <strong>Les avaries.</strong> Une si le groupe a refusé tous les commanditaires, une si la pierre d’Anvil est fêlée, une si le saboteur a agi sans être vu. Le scénario 11 en ajoute d’autres.
+            Avant même le début du scénario 11, le navire peut déjà avoir trois avaries. Comptez-en une si le groupe a refusé toutes les alliances du scénario 8, une si la pierre d’Anvil est fêlée, et une si des artisans sont partis avec la flotte au scénario 10. Ensuite, chaque sabotage que personne ne remarque en ajoute une.
           </p>
           <p>
-            <strong>L’horloge.</strong> Elle démarre au scénario 10 avec huit cases, ou neuf si le groupe a gardé la dépêche de la messagère Livia. Cochez-en une quand il perd du temps, deux au maximum pendant le scénario 10. Les trois voyages du scénario 11 en prennent cinq.
-          </p>
-          <p>
-            <strong>Au début du scénario 11.</strong> Effacez une case si au moins deux commanditaires sont encore alliés. Cochez-en une si celui qui prête le bastion a rompu l’accord.
-          </p>
-          <p>
-            <strong>Quand tout est coché.</strong> L’espion Vaelor a trouvé le bastion et l’armée l’encercle. Le groupe finit ses voyages, mais le navire part sous les tirs et subit une avarie. Si le groupe a fait attaquer Alinor au scénario 10, cette armée est rentrée défendre la ville et il ne se passe rien.
-          </p>
-          <p>
-            Les DD vont de 12 à 16 et les compétences montent jusqu’à 8. À la fin du scénario 12, chacun gagne un +1 supplémentaire.
+            Pour se poser sans casse et pour pouvoir rentrer, il faut qu’il reste au moins 2 points de Coque.
           </p>
         </RuleBox>
-      </BookSection>
-
-      <BookSection title="Un toit et des promesses">
-        <BookHeading>Cinq feuilles pour cinq alliés</BookHeading>
-        <p>
-          Prenez une feuille par commanditaire. Écrivez ce qu’il a donné, ce qu’on lui a promis et ce qu’il ne pardonnerait pas. Un allié dont l’accord tient encore donne un avantage pendant l’acte. Au scénario 15, ils reviennent tous demander des comptes.
-        </p>
-        <p>
-          Quel que soit le choix du groupe, Caeso, Calara et Silene finissent au bastion. Quand Calara apprend ce qu’est le Numidium, elle propose une trêve à sa rivale.
-        </p>
-        <BookHeading>La première maison du groupe</BookHeading>
-        <p>
-          Soignez le bastion. Laissez les joueurs lui trouver un nom et choisir leurs chambres. Baptisez le cuisinier. Plus ils aimeront l’endroit, plus le sabotage leur fera mal.
-        </p>
-        <BookHeading>La petite pierre et la grosse</BookHeading>
-        <p>
-          Il y a deux pierres d’éthérium, et tout le monde les confond. La petite, le fragment, vient de l’Airain creux et mettra en marche la machine de la lune. La grosse vient d’Anvil et fait voler le navire. On l’appelle le cœur du vaisseau.
-        </p>
-        <p>
-          Posez les deux un soir sur la même table. Elles se mettent à vibrer ensemble, la petite plus aiguë que la grosse.
-        </p>
-        <p>
-          La machine a aussi deux noms. Les Mananautes, les anciens explorateurs du ciel de l’Empire, l’appelaient la Clé du Treillis. Au scénario 11, une carte lui donne son nom le plus ancien, le Pylône d’Aetherius.
-        </p>
-        <BookHeading>Un géant qu’on aperçoit à peine</BookHeading>
-        <p>
-          Montrez le Numidium le moins possible. Au scénario 8, une patrouille a vu un bras de métal dans la brume. À Anvil, il n’est pas là. Au scénario 10, le groupe aperçoit un genou, et surtout des témoins qui ne racontent pas la même nuit.
-        </p>
-      </BookSection>
-
-      <BookSection title="Un dernier regard avant l’envol">
-        <p>
-          Avant le décollage, gardez un quart d’heure pour faire le point. Dans quel état est le navire ? Qui embarque ? Qu’a-t-on promis de faire de la machine ? Certains alliés veulent la détruire, d’autres la garder.
-        </p>
-        <p>
-          Demandez ensuite à chaque joueur ce que son personnage regarde en dernier. Une ville, un visage, le toit du bastion. Notez les réponses. On les appelle des ancres, et elles serviront sur la lune.
-        </p>
+        <RuleBox title="L’armée qui cherche le bastion" label="Règle">
+          <p>
+            À partir du scénario 10, une armée du Thalmor cherche l’endroit où l’on construit le navire. Dessinez un cercle coupé en huit cases et posez-le sur la table. C’est l’horloge. Quand le groupe perd du temps ou laisse une piste, cochez une case.
+          </p>
+          <p>
+            Au scénario 10, vous ne pouvez pas en cocher plus de deux. Au scénario 11, les trois voyages en prennent cinq à eux seuls. Dites toujours aux joueurs combien de cases une décision va leur coûter.
+          </p>
+          <p>
+            Quelques choix changent le compte. Au scénario 10, une messagère nommée Livia porte une lettre sur les mouvements de l’armée. Si le groupe garde cette lettre, l’horloge a neuf cases au lieu de huit. Au début du scénario 11, effacez une case si le groupe a encore au moins deux alliés, et cochez-en une s’il s’est fâché avec celui qui lui prêtait le bastion.
+          </p>
+          <p>
+            Quand tout est coché, l’armée encercle le bastion. Le navire a une avarie de plus et il décolle sous les flèches. Si le groupe avait envoyé la flotte de l’Empire attaquer Alinor au scénario 10, l’armée est rentrée défendre sa capitale et il ne se passe rien.
+          </p>
+        </RuleBox>
+        <RuleBox title="Les deux pierres bleues" label="Pour s’y retrouver">
+          <p>
+            Tout le monde les confond, alors expliquez-le bien aux joueurs. La petite pierre vient de la ruine de l’acte II. Elle est grosse comme un pouce, on l’appelle « le fragment », et elle sert de clé à la machine de la lune.
+          </p>
+          <p>
+            La grosse vient d’Anvil. On l’appelle « le cœur », parce qu’on l’installe au milieu du navire et qu’elle le fait voler. Quand on approche les deux pierres l’une de l’autre, elles se mettent à chanter, et la petite chante plus aigu.
+          </p>
+        </RuleBox>
+        <RuleBox title="Pour bien mener cet acte" label="Conseil">
+          <p>
+            Prenez votre temps avec le bastion. C’est la première maison du groupe. Laissez les joueurs lui donner un nom, choisir leur chambre et baptiser le cuisinier. S’ils aiment cet endroit, le sabotage les mettra vraiment en colère.
+          </p>
+          <p>
+            Montrez très peu le Numidium. Au scénario 8, quelqu’un raconte qu’une patrouille a vu un bras de métal dans la brume. Au scénario 10, les personnages aperçoivent un genou. Il fait plus peur quand on ne le voit pas en entier.
+          </p>
+          <p>
+            Le chiffre à atteindre aux dés, le DD, va de 12 à 16. Une compétence peut monter jusqu’à 8. À la fin du scénario 12, chaque personnage gagne +1 dans une compétence de plus que d’habitude, parce que l’acte est fini.
+          </p>
+        </RuleBox>
       </BookSection>
     </BookPage>
   )

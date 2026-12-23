@@ -5,49 +5,49 @@
   "faction": "Conseil des Anciens",
   "roles": [
     "Membre du Conseil des Anciens",
-    "Commanditaire",
-    "Maître des sceaux"
+    "Gardien des sceaux",
+    "Allié possible"
   ],
   "firstAppearance": {
     "act": "III",
     "location": "Cité impériale, salle des Sceaux"
   },
-  "summary": "Daro siège au Conseil des Anciens et garde les sceaux de l’Empire. D’un coup de cachet, il finance une affaire ou la fait disparaître. Enfant, après la Grande Guerre, il a vu la foule brûler un quartier de la capitale, et il en a encore peur. Au scénario 8, il propose son aide au groupe. Si l’affaire devient publique, il l’abandonnera avec de vrais regrets.",
-  "appearance": "Un homme corpulent d’environ soixante-dix ans, en robe pourpre, qui s’assoit dès qu’il peut. Avec son visage rond et ses joues roses, on dirait un grand-père, et beaucoup de gens s’y sont laissé prendre.",
-  "voix": "Il parle lentement, offre à manger et change de sujet quand une question le gêne. « Reprenez une poire, elles viennent de chez ma sœur. Nous disions donc que vous aviez cette tablette avec vous ? »",
+  "summary": "Daro est un des hommes les plus puissants de l’Empire. Il siège au Conseil des Anciens, qui gouverne avec l’empereur, et il garde les sceaux officiels. D’un coup de cachet, il peut payer une affaire ou la faire disparaître. Enfant, à la fin de la Grande Guerre contre les Hauts-Elfes, il a vu la foule brûler un quartier de la capitale, et il a toujours peur que ça recommence. Au scénario 8, les personnages cherchent quelqu’un pour les aider à construire un navire volant, et il se propose. Si l’affaire devient publique, il les laissera tomber. Il en sera sincèrement désolé.",
+  "appearance": "C’est un homme corpulent d’environ soixante-dix ans, en robe pourpre, qui s’assoit dès qu’il peut. Avec son visage rond et ses joues roses, il ressemble à un gentil grand-père. Beaucoup de gens s’y sont laissé prendre.",
+  "voix": "Il parle lentement, il offre à manger, et il change de sujet quand une question le gêne. « Reprenez une poire, elles viennent de chez ma sœur. Nous disions donc que vous aviez cette tablette avec vous ? »",
   "personality": [
-    "Mesuré",
+    "Posé",
     "Patient",
-    "Prédateur en politique"
+    "Sans pitié en politique"
   ],
   "goals": [
-    "Éviter la panique dans la capitale, quitte à mentir.",
-    "Enfermer dans un coffre du Conseil la tablette dwemer où sont gravés les plans du vaisseau.",
-    "Se servir du groupe contre ses rivaux, à commencer par la légate Serena Aquilios."
+    "Il veut éviter la panique dans la capitale. Il est prêt à mentir pour ça.",
+    "Les plans du navire sont gravés sur une vieille tablette de métal que le groupe a rapportée d’une ruine, au scénario 6. Daro veut l’enfermer dans un coffre du Conseil.",
+    "Il aimerait se servir du groupe contre ses rivaux. La première sur sa liste est la légate Serena Aquilios, une générale."
   ],
   "secrets": [
-    "Il a fait enfermer Ammar à Fort Brisegrès sans que son nom soit écrit nulle part, sauf dans sa lettre au capitaine Varo. Si on lui pose la question, il avoue et ajoute qu’il recommencerait.",
-    "Après l’incendie, le Conseil a ordonné aux survivants de parler d’un accident. Daro a aussi envoyé un homme lire la liste des prisonniers, pour savoir ce qu’Ammar était devenu.",
-    "Au scénario 9, la guerre éclate malgré tout. Il comprend que son silence a fait perdre un temps précieux et n’ose pas l’avouer."
+    "C’est lui qui a fait enfermer Ammar al-Rihad à Fort Brisegrès, la prison du scénario 1. Ammar avait apporté à l’Empire la preuve que les Hauts-Elfes préparaient quelque chose. Daro a eu peur d’une nouvelle guerre et il l’a fait disparaître. Le seul papier qui en parle est la lettre qu’il a écrite au capitaine Varo, le commandant du fort. Si on lui pose la question, il avoue, et il ajoute qu’il recommencerait.",
+    "Après l’attaque du fort, le Conseil a ordonné aux survivants de parler d’un accident. Daro a aussi envoyé un homme lire la liste des prisonniers, pour savoir ce qu’Ammar était devenu.",
+    "Au scénario 9, la guerre éclate quand même. Il comprend que son silence a fait perdre un temps précieux, et il n’ose pas le dire."
   ],
   "useInPlay": [
-    "Au scénario 8, il veut la tablette originale, ou à défaut le journal des Dwemers. En échange, il fait annuler le vote qui devait confisquer les trouvailles du groupe. Il offre aussi de l’or, ses archives et un vieil arsenal pour construire le vaisseau.",
-    "La lettre trouvée chez Varo donne +2 pour le convaincre. Il ferait beaucoup pour qu’elle ne sorte pas de la pièce.",
-    "Au scénario 10, il ne se déplace pas. Il écrit au conseil du bastion qu’il faut cacher le géant à la population."
+    "Au scénario 8, voici le marché qu’il propose. Il veut garder la tablette, ou le journal des ingénieurs si la tablette est perdue. En échange, il fait annuler le vote du Conseil, qui devait confisquer les trouvailles du groupe. Il donne aussi de l’or, il ouvre ses archives, et il prête un vieil arsenal où construire le navire.",
+    "Si les personnages ont pris sa lettre dans le bureau de Varo, elle leur donne +2 pour le convaincre. Montrez-le qui pose la main dessus et qui ne la retire plus. Il ferait beaucoup pour qu’elle ne sorte pas de la pièce.",
+    "Au scénario 10, un géant de métal s’est mis en marche, et tous les alliés du groupe se réunissent au bastion, sa forteresse. Daro ne vient pas. Il envoie une lettre pour demander qu’on cache l’existence du géant à la population."
   ],
   "hooks": [
-    "S’il lui faut un héros à montrer à la foule, ou un coupable à lui livrer, il donne le nom d’un des personnages au crieur public.",
-    "Au scénario 15, si le groupe a tenu sa langue, il rend ce qu’on lui avait confié. Sinon, il jure qu’il n’est au courant de rien."
+    "Un jour, il aura peut-être besoin d’un héros à montrer à la foule, ou d’un coupable à lui livrer. Dans ce cas, il donnera le nom d’un des personnages.",
+    "Au scénario 15, si le groupe était son allié et n’a rien raconté, il rend l’objet qu’on lui avait confié. Si le groupe a parlé, il jure qu’il n’est au courant de rien."
   ],
   "connections": [
     {
       "slug": "aide-caeso-vibius",
-      "relation": "s’appuie sur",
-      "note": "Il lui demande souvent de petits services et le croit plus docile qu’il ne l’est."
+      "relation": "il l’interroge souvent",
+      "note": "Caeso est le secrétaire de la légate Serena. Daro lui demande de petits services et il le croit plus docile qu’il ne l’est."
     },
     {
       "slug": "legate-serena-aquilios",
-      "relation": "rivale au Conseil",
+      "relation": "ils sont rivaux",
       "note": "Ils se disputent au Conseil depuis des années. Il la trouve honnête et dangereuse, et il le lui a déjà dit."
     }
   ],

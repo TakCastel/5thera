@@ -12,16 +12,17 @@ export default function Page() {
         art="act-ii"
         eyebrow="Maître du jeu"
         title="Les scénarios"
-        subtitle="Quinze aventures à jouer dans l’ordre, d’un cachot jusqu’à la lune rouge."
+        subtitle="L’histoire est coupée en quinze parties, à jouer dans l’ordre."
       />
       <div className="content mb-12">
         <p>
-          Comptez une séance de trois à cinq heures par scénario. Chacun reprend là où le précédent s’est arrêté.
+          Un scénario, c’est un morceau de l’histoire, prévu pour une soirée de jeu. Il y en a quinze, et chacun reprend là où le précédent s’est arrêté. Comptez trois à cinq heures à chaque fois.
         </p>
         <p>
-          Avant de préparer le premier, lisez <Link href="/campagne">la page de la campagne</Link>, qui raconte toute
-          l’histoire. Ouvrez ensuite la page de l’acte que vous allez jouer. Vous y trouverez d’où viennent les personnages, où
-          ils vont et ce qu’il faut noter en chemin.
+          Les scénarios sont rangés en quatre actes, comme les saisons d’une série. Chaque acte a sa page. Elle vous raconte ce qui va s’y passer, ce que les joueurs ne savent pas encore et ce qu’il faut noter pour plus tard.
+        </p>
+        <p>
+          Si vous débutez, commencez par <Link href="/campagne">la page de la campagne</Link>, qui raconte toute l’histoire du début à la fin. Lisez ensuite la page de l’acte I, puis le premier scénario. Vous lirez les autres au fur et à mesure.
         </p>
       </div>
       {ACTS.map((act) => (
