@@ -409,7 +409,7 @@ export default function Page() {
             Un personnage de votre choix remarque sur le sentier une ancienne empreinte, durcie dans la terre sèche. Elle correspond exactement à sa propre semelle, jusqu’au clou qui manque au talon. Il n’est pourtant jamais venu dans cette région.
           </p>
           <p>
-            Ce phénomène est causé par le Numidium, un géant de bronze que le Thalmor reconstruit en secret très loin de là. Chaque fois que la machine est essayée, le monde tel qu’il aurait pu être devient visible un instant. Dans ce monde, le personnage a déjà suivi ce sentier. N’en donnez pas l’explication aux joueurs, qui la découvriront au scénario 10.
+            Comme la vision du fort au scénario 1, ce phénomène est causé par le Numidium, dont chaque activation laisse entrevoir le monde tel qu’il aurait pu être. Dans ce monde, le personnage a déjà suivi ce sentier. N’en donnez pas l’explication aux joueurs, qui la découvriront au scénario 10.
           </p>
         </RuleBox>
 

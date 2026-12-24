@@ -313,6 +313,21 @@ export default function Page() {
           The scenario ends when the soldiers find their tracks. Scenario 2 begins at that very moment.
         </p>
 
+        <RuleBox title="A Vision of the Fort" label="Strange event">
+          <p>
+            As the party moves away, a character of your choice looks back and sees the fort intact, without a single flame. The vision vanishes at once.
+          </p>
+          <p>
+            This is not an illusion, and the High Elves at the fort have nothing to do with it. Very far away, in Alinor, the Thalmor are testing the Numidium, a bronze giant capable of disrupting time. With each test, the world as it might have been becomes visible for a moment. The character has therefore seen a world in which the attack never took place.
+          </p>
+          <p>
+            The real fort remains destroyed. If the characters go back, they find only burning ruins and soldiers searching for them, and they lose 1 point of Distance.
+          </p>
+          <p>
+            Do not reveal the cause to the players. Other visions will occur in the scenarios that follow, and their origin will be explained in scenario 10.
+          </p>
+        </RuleBox>
+
         <BookHeading>Advancement</BookHeading>
         <p>
           Each character gains +1 in one skill they used during this scenario.

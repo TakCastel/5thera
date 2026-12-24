@@ -313,6 +313,21 @@ export default function Page() {
           Le scénario s’achève lorsque les soldats découvrent leurs traces. Le scénario 2 commence à cet instant.
         </p>
 
+        <RuleBox title="Une vision du fort" label="Événement étrange">
+          <p>
+            Au moment de s’éloigner, un personnage de votre choix se retourne et voit le fort intact, sans la moindre flamme. La vision disparaît aussitôt.
+          </p>
+          <p>
+            Il ne s’agit pas d’une illusion, et les Hauts-Elfes du fort n’y sont pour rien. Très loin de là, à Alinor, le Thalmor essaie le Numidium, un géant de bronze capable de dérégler le temps. À chaque essai, le monde tel qu’il aurait pu être devient visible un instant. Le personnage a donc vu un monde où l’attaque n’a jamais eu lieu.
+          </p>
+          <p>
+            Le vrai fort reste détruit. Si les personnages y retournent, ils ne trouvent que des ruines en flammes et des soldats qui les cherchent, et perdent 1 point de Distance.
+          </p>
+          <p>
+            N’en révélez pas la cause aux joueurs. D’autres visions se produiront dans les scénarios suivants, et leur origine sera expliquée au scénario 10.
+          </p>
+        </RuleBox>
+
         <BookHeading>Progression</BookHeading>
         <p>
           Chaque personnage gagne +1 dans une compétence qu’il a utilisée pendant ce scénario.
