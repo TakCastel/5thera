@@ -409,7 +409,7 @@ export default function Page() {
             A character of your choice notices an old footprint on the path, hardened in the dry earth. It matches the sole of their own boot exactly, down to the missing nail in the heel. Yet they have never been to this region.
           </p>
           <p>
-            Like the vision of the fort in scenario 1, this phenomenon is caused by the Numidium, which offers a glimpse of the world as it might have been each time it is activated. In that world, the character has already walked this path. Do not explain this to the players, who will learn the reason in scenario 10.
+            This phenomenon is caused by the Numidium, a bronze giant that the Thalmor are secretly rebuilding very far away. Each time the machine is tested, the world as it might have been becomes visible for a moment. In that world, the character has already walked this path. Do not explain this to the players, who will learn the reason in scenario 10.
           </p>
         </RuleBox>
 

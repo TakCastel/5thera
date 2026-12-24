@@ -245,7 +245,7 @@ export default function Page() {
 
         <RuleBox title="Where the Visions Come From" label="Strange event">
           <p>
-            The visions in earlier scenarios have the same cause as this double night. Each time the Thalmor tested the Numidium, another version of the world became visible for a moment. This explains Fort Breakstone standing intact in the middle of the fire, the boot print, the story promised to Joss, the flour on the barber’s coins, and the bowl with the blue fish. If a player makes the connection, let them explain it to the others, then confirm it.
+            The visions in earlier scenarios have the same cause as this double night. Each time the Thalmor tested the Numidium, another version of the world became visible for a moment. This explains the boot print, the story promised to Joss, the flour on the barber’s coins, and the bowl with the blue fish. If a player makes the connection, let them explain it to the others, then confirm it.
           </p>
         </RuleBox>
       </BookSection>

@@ -245,7 +245,7 @@ export default function Page() {
 
         <RuleBox title="L’origine des visions" label="Événement étrange">
           <p>
-            Les visions des scénarios précédents ont la même cause que cette double nuit. Chaque fois que le Thalmor essayait le Numidium, une autre version du monde devenait visible un instant. C’est le cas de Fort Brisegrès intact au milieu de l’incendie, de l’empreinte de botte, de l’histoire promise à Joss, de la farine sur les pièces du barbier et du bol au poisson bleu. Si un joueur établit ce rapprochement, laissez-le l’expliquer aux autres et confirmez-le.
+            Les visions des scénarios précédents ont la même cause que cette double nuit. Chaque fois que le Thalmor essayait le Numidium, une autre version du monde devenait visible un instant. C’est le cas de l’empreinte de botte, de l’histoire promise à Joss, de la farine sur les pièces du barbier et du bol au poisson bleu. Si un joueur établit ce rapprochement, laissez-le l’expliquer aux autres et confirmez-le.
           </p>
         </RuleBox>
       </BookSection>

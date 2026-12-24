@@ -313,15 +313,6 @@ export default function Page() {
           Le scénario s’achève lorsque les soldats découvrent leurs traces. Le scénario 2 commence à cet instant.
         </p>
 
-        <RuleBox title="Une vision du fort" label="Événement étrange">
-          <p>
-            Au moment de s’éloigner, un personnage de votre choix se retourne et voit le fort intact, sans la moindre flamme. La vision disparaît aussitôt.
-          </p>
-          <p>
-            Ce phénomène est causé par le Numidium. Chaque fois que le Thalmor l’active, le monde tel qu’il aurait pu être devient visible un instant. N’en révélez pas la cause aux joueurs. D’autres visions se produiront dans les scénarios suivants, et leur origine sera expliquée au scénario 10.
-          </p>
-        </RuleBox>
-
         <BookHeading>Progression</BookHeading>
         <p>
           Chaque personnage gagne +1 dans une compétence qu’il a utilisée pendant ce scénario.
