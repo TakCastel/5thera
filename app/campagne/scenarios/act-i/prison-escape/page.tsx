@@ -190,7 +190,7 @@ export default function Page() {
           Le <Pnj slug="captain-rorik-varo">capitaine Rorik Varo</Pnj> commande le fort. Il brûle ses archives pour qu’elles ne tombent pas aux mains des Hauts-Elfes et soupçonne d’abord les personnages d’avoir aidé ces derniers à entrer. Il ignore pourquoi Ammar est détenu, mais sait qu’on lui a ordonné de le cacher, même à ses propres hommes.
         </p>
         <p>
-          Un personnage peut le convaincre de leur innocence en réussissant un jet de Discours DD 12, avec un bonus de +2 s’il lui montre le cachet du dossier. Varo ordonne alors à ses soldats de laisser passer le groupe, poste ses derniers archers sur les remparts et confie la lettre aux personnages. En cas d’échec, il ordonne leur arrestation, et ses soldats les poursuivront au scénario 2.
+          Un personnage peut le convaincre de leur innocence en réussissant un jet de Discours DD 12, avec un bonus de +2 s’il lui montre le cachet du dossier. Varo ordonne alors à ses soldats de laisser passer le groupe, poste ses derniers archers sur les remparts et confie aux personnages la lettre restée sur sa table, dans laquelle le conseiller Daro lui ordonnait de cacher Ammar (voir ci-dessous). En cas d’échec, il ordonne leur arrestation, et ses soldats les poursuivront au scénario 2.
         </p>
         <p>
           Il est également possible de le voler pendant qu’un personnage détourne son attention. Aucun jet n’est nécessaire. Le groupe obtient la lettre et une carte des collines, qui donne un bonus de +2 au premier jet du scénario 2. Varo découvre rapidement le vol et lance ses soldats à leur poursuite.
@@ -216,7 +216,13 @@ export default function Page() {
         </ALire>
         <Plan id="act-i/prison-escape" cle="cour" />
         <p>
-          La femme est Larethil, et le prisonnier est Ammar. Larethil a obtenu ce qu’elle voulait et souhaite partir avant l’arrivée des renforts impériaux. Elle demande poliment aux personnages de redescendre dans les cachots et leur donne sa parole que ses soldats ne leur feront aucun mal. Elle ne ment pas, mais elle sait que le bâtiment va s’effondrer sur eux.
+          La femme est Larethil, et le prisonnier est Ammar. Larethil a obtenu ce qu’elle voulait et souhaite partir avant l’arrivée des renforts impériaux.
+        </p>
+        <p>
+          Elle a l’ordre de ne laisser aucun témoin, mais préfère éviter le combat. L’incendie et l’effondrement du fort effaceront les traces de l’attaque, alors que le corps d’un seul de ses soldats, retrouvé dans les ruines, suffirait à accuser le Thalmor. Elle demande donc poliment aux personnages de redescendre dans les cachots et leur donne sa parole que ses soldats ne leur feront aucun mal. Elle ne ment pas, mais elle sait que le bâtiment va s’effondrer sur eux.
+        </p>
+        <p>
+          S’ils refusent, Larethil ajuste ses gants et envoie deux soldats les tuer, tandis que les deux autres gardent Ammar. Les personnages disposent d’un tour pour agir avant que les soldats ne les atteignent.
         </p>
         <p>
           Ammar le comprend aussi. Il crie son nom aux personnages, leur apprend qu’il a volé les comptes des Hauts-Elfes et que ceux-ci construisent quelque chose d’énorme à Alinor, puis les supplie de l’aider avant qu’un soldat ne le fasse taire.
@@ -256,7 +262,7 @@ export default function Page() {
 
         <BookHeading>En cas de défaite</BookHeading>
         <p>
-          Si les personnages sont vaincus, Larethil les laisse pour morts et emmène Ammar. Ils reprennent connaissance dans la cour avec 1 point de Santé et une Blessure, et trouvent près d’eux la moitié du bâton en os. Une sentinelle les aperçoit lorsqu’ils quittent le fort et donne l’alerte.
+          Si les personnages sont vaincus, Larethil retient ses soldats. Des prisonniers achevés par des lames elfes accuseraient le Thalmor, alors que l’effondrement du fort passera pour la cause de leur mort. Elle les abandonne donc dans la cour et emmène Ammar. Ils reprennent connaissance quelques minutes plus tard avec 1 point de Santé et une Blessure, et trouvent près d’eux la moitié du bâton en os. Une sentinelle les aperçoit lorsqu’ils quittent le fort et donne l’alerte.
         </p>
       </BookSection>
 

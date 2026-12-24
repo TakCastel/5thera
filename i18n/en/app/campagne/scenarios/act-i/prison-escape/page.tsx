@@ -190,7 +190,7 @@ export default function Page() {
           <Pnj slug="captain-rorik-varo">Captain Rorik Varo</Pnj> commands the fort. He is burning his records to keep them out of the High Elves’ hands, and at first he suspects the characters of helping the attackers get in. He does not know why Ammar is being held, only that he was ordered to conceal the man’s presence, even from his own soldiers.
         </p>
         <p>
-          A character can convince him of their innocence by succeeding on a DC 12 Speech roll, with a +2 bonus if they show him the seal on the dossier. Varo then orders his soldiers to let the party through, posts his last archers on the ramparts, and entrusts the letter to the characters. On a failure, he orders their arrest, and his soldiers will pursue them in scenario 2.
+          A character can convince him of their innocence by succeeding on a DC 12 Speech roll, with a +2 bonus if they show him the seal on the dossier. Varo then orders his soldiers to let the party through, posts his last archers on the ramparts, and entrusts the characters with the letter left on his table, in which Councilor Daro ordered him to hide Ammar (see below). On a failure, he orders their arrest, and his soldiers will pursue them in scenario 2.
         </p>
         <p>
           The characters can also rob him while one of them distracts him. No roll is required. The party obtains the letter and a map of the hills, which gives a +2 bonus on the first roll of scenario 2. Varo soon discovers the theft and sends his soldiers after them.
@@ -216,7 +216,13 @@ export default function Page() {
         </ALire>
         <Plan id="act-i/prison-escape" cle="cour" />
         <p>
-          The woman is Larethil, and the prisoner is Ammar. Larethil has what she came for and wants to leave before Imperial reinforcements arrive. She politely asks the characters to go back down to the dungeon and gives them her word that her soldiers will do them no harm. She is not lying, but she knows that the building is about to collapse on top of them.
+          The woman is Larethil, and the prisoner is Ammar. Larethil has what she came for and wants to leave before Imperial reinforcements arrive.
+        </p>
+        <p>
+          She has orders to leave no witnesses, but she would rather avoid a fight. The fire and the collapse of the fort will erase all trace of the attack, whereas the body of even one of her soldiers, found in the ruins, would be enough to incriminate the Thalmor. She therefore politely asks the characters to go back down to the dungeon and gives them her word that her soldiers will do them no harm. She is not lying, but she knows that the building is about to collapse on top of them.
+        </p>
+        <p>
+          If they refuse, Larethil adjusts her gloves and sends two soldiers to kill them while the other two guard Ammar. The characters have one round to act before the soldiers reach them.
         </p>
         <p>
           Ammar realizes it too. He shouts his name to the characters, tells them that he stole the High Elves’ accounts and that the elves are building something enormous in Alinor, and begs for help until a soldier silences him.
@@ -256,7 +262,7 @@ export default function Page() {
 
         <BookHeading>If the Characters Are Defeated</BookHeading>
         <p>
-          If the characters are defeated, Larethil leaves them for dead and takes Ammar away. They regain consciousness in the courtyard with 1 Health and a Wound, and find half of the bone stick lying near them. A sentry spots them as they leave the fort and raises the alarm.
+          If the characters are defeated, Larethil holds her soldiers back. Prisoners finished off by elven blades would incriminate the Thalmor, whereas the collapse of the fort will pass for the cause of their deaths. She therefore abandons them in the courtyard and takes Ammar away. They regain consciousness a few minutes later with 1 Health and a Wound, and find half of the bone stick lying near them. A sentry spots them as they leave the fort and raises the alarm.
         </p>
       </BookSection>
 
