@@ -16,13 +16,13 @@ export default function Page() {
       />
       <div className="content mb-12">
         <p>
-          La campagne se compose de quinze scénarios répartis en quatre actes. Chacun occupe environ une séance et commence là où le précédent s’achève. Les décisions du groupe ont des conséquences durables : une contrebandière abandonnée au premier scénario peut encore lui en tenir rigueur au troisième, et les promesses faites à la capitale lui sont rappelées jusqu’à la fin.
+          La campagne compte quinze scénarios, répartis en quatre actes. Chacun occupe environ une séance et commence là où le précédent s’achève. Les décisions du groupe laissent des traces : une contrebandière abandonnée au premier scénario peut lui en vouloir encore au troisième, et les puissants de la capitale lui rappelleront ses promesses jusqu’à la fin.
         </p>
         <p>
-          Chaque acte possède une page d’introduction, accessible par son titre. Elle en présente le contexte, le déroulement, les règles spéciales et les informations à noter pour la suite.
+          Chaque acte possède sa propre page d’introduction, accessible par son titre. Elle en présente le contexte, le déroulement, les règles spéciales et les informations à noter pour la suite.
         </p>
         <p>
-          Si vous découvrez la campagne, lisez d’abord <Link href="/campagne">sa présentation générale</Link>, puis l’introduction de l’acte I et le premier scénario. Parcourez également le deuxième, qu’un groupe rapide peut atteindre dès la première séance. Les autres peuvent être lus à mesure que les personnages s’en approchent.
+          Si vous découvrez la campagne, lisez d’abord <Link href="/campagne">sa présentation générale</Link>, puis l’introduction de l’acte I et le premier scénario. Parcourez aussi le deuxième, qu’un groupe rapide peut atteindre dès la première séance. Vous pourrez lire les autres au fur et à mesure.
         </p>
       </div>
       {ACTS.map((act) => (

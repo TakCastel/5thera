@@ -16,13 +16,13 @@ export default function Page() {
       />
       <div className="content mb-12">
         <p>
-          The campaign consists of fifteen scenarios divided into four acts. Each one takes about one session to play and begins where the previous one ends. The party’s decisions have lasting consequences. A smuggler abandoned in scenario 1 may still hold it against the characters in scenario 3, and promises made in the capital follow them to the end of the campaign.
+          The campaign consists of fifteen scenarios divided into four acts. Each one takes up about one session and begins where the previous one ends. The party’s decisions leave their mark: a smuggler abandoned in the first scenario may still hold a grudge in the third, and the powerful figures of the capital will remind the characters of their promises until the very end.
         </p>
         <p>
-          Each act has its own introduction, which you can open by selecting the act’s title. It covers the background, the course of events, any special rules, and the information to write down for later.
+          Each act has its own introductory page, which you can reach through its title. It presents the act’s background, course of events, special rules, and the information to write down for later.
         </p>
         <p>
-          If you are new to the campaign, start with <Link href="/campagne">the campaign overview</Link>, then read the introduction to Act I and the first scenario. Skim the second scenario as well, since a fast-moving party can reach it during the first session. You can read the others as the characters approach them.
+          If you are new to the campaign, start with <Link href="/campagne">the general overview</Link>, then read the introduction to Act I and the first scenario. Skim the second as well, since a fast group may reach it in the first session. You can read the others as you go.
         </p>
       </div>
       {ACTS.map((act) => (

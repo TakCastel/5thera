@@ -108,13 +108,13 @@ export default function Page() {
 
       <BookSection title="Overview">
         <p>
-          This campaign is set in the world of The Elder Scrolls. The characters begin as prisoners in an Imperial fort deep in the mountains. On the night High Elf soldiers attack the prison, they escape and come into possession of a map to an ancient ruin. The map leads them to the plans for a flying ship, and the ship takes them to Masser, the larger of the two moons, where they decide the fate of the world.
+          At the start of the campaign, the characters are serving their sentences in an Imperial fort lost in the mountains. On the night High Elf soldiers attack their prison, they escape and get their hands on the map to an ancient ruin. The map leads them to the plans for a flying ship, then to Masser, the larger of the two moons, where they will decide the fate of the world.
         </p>
         <p>
           The campaign consists of fifteen scenarios divided into four acts. They are played in order, at a rate of about one per session, for a total of 55 to 60 hours. The story begins in the first days of autumn, and the ship takes off about three months later, at the start of winter.
         </p>
         <p>
-          This chapter covers the background of the campaign, its main villain, the course of the story, and the characters who play a lasting part in it. There is no need to memorize the details, since each scenario repeats the information it requires. If your first game is coming up soon, start with <a href="#premiere-seance">Preparing the First Session</a>.
+          This chapter presents the background, the main villain, the course of the campaign, and the characters who play a lasting role in it. There is no need to memorize everything, because each scenario repeats what it requires. If you are playing soon, start with <a href="#premiere-seance">Preparing the First Session</a>.
         </p>
       </BookSection>
 
@@ -132,35 +132,35 @@ export default function Page() {
         </p>
         <BookHeading>The High Elves and the Thalmor</BookHeading>
         <p>
-          The High Elves live on islands southwest of the continent. They consider themselves descendants of the gods and will not accept that a man could have become one. The Thalmor, the faction that rules them from their capital, Alinor, want to bring all of Tamriel under elven rule.
+          The High Elves live on islands to the southwest of the continent. They claim descent from the gods and cannot bear the idea that a man could have become one. The Thalmor, the faction that rules them from their capital, Alinor, want to place all of Tamriel under elven domination.
         </p>
         <p>
           About sixty years ago, the Thalmor launched the Great War against the Empire, which came close to losing it. To obtain peace, the Empire gave up territory and forbade its own people to worship Talos. It is so afraid of another war that it now conceals the crimes of the Thalmor rather than denounce them.
         </p>
         <BookHeading>The Dwemer</BookHeading>
         <p>
-          The Dwemer were a people of engineers who distrusted the gods so deeply that they set out to build one of their own. They all disappeared at the same instant, thousands of years ago. Their cities remain beneath the mountains, where their machines still stand guard.
+          The Dwemer were a people of engineers who distrusted the gods so deeply that they set out to build one. They all vanished in the same instant, thousands of years ago. Their cities still lie beneath the mountains, and their machines continue to stand guard there.
         </p>
       </BookSection>
 
       <BookSection title="The Main Villain">
         <p>
-          The High Elf archmage <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> is behind everything that happens in the campaign. His preparations are already well advanced when the story begins, and the characters come to understand their purpose only gradually.
+          The High Elf archmage <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj> is behind everything that happens in the campaign. When the story begins, his preparations are already well under way. The characters will come to understand his goal only little by little.
         </p>
         <BookHeading>His Motives</BookHeading>
         <p>
-          Vaelion taught magic in Alinor before the Great War. When the army asked him for his best students, he chose sixty of them himself. Only four came back. They have grown old at his side and are now his guards.
+          Before the Great War, Vaelion taught magic in Alinor. The army asked him for his best students, and he chose sixty of them himself. Only four came back. They have grown old at his side and are now his guards.
         </p>
         <p>
-          He holds the Empire responsible for the deaths of the other fifty-six, since the war would never have taken place without it. To bring his students back, he intends to replace the history of the world with another, one in which the Empire never existed. Millions of people who owe their birth to the Empire would vanish at once. Vaelion knows this and avoids speaking of it.
+          Vaelion holds the Empire responsible for the deaths of the other fifty-six: without the Empire, there would have been no war. To bring his students back, he intends to replace the history of the world with another, one in which the Empire never existed. Millions of people who owe their birth to the Empire would vanish at once. Vaelion knows this and avoids speaking of it.
         </p>
         <BookHeading>The Moons and the Aetherius Pylon</BookHeading>
         <p>
-          The world could follow several histories at once. The two moons force it to keep only one, the way a rope holds a boat to its dock. On Masser stands a machine older than any kingdom, the Aetherius Pylon, which controls the moons. Whoever controls the Pylon can untie the rope and fasten it elsewhere, which amounts to choosing a different history for the entire world. The knot is too tight for Vaelion, however, and he must loosen it first.
+          The world could follow several histories at once. The two moons force it to keep only one, the way a rope holds a boat to its dock. On Masser stands a machine older than any kingdom, the Aetherius Pylon, which controls the moons. Whoever controls the Pylon can untie the rope and fasten it elsewhere, in other words, choose a different history for the entire world. But the knot is too tight for Vaelion, and he must loosen it first.
         </p>
         <BookHeading>The Numidium</BookHeading>
         <p>
-          The Numidium is the metal god the Dwemer built before they disappeared. Tiber Septim obtained it at the end of his conquests and sent it against Alinor, which surrendered in less than an hour. The giant can level a city, but its most dangerous effect is to tangle the world’s histories together wherever it passes. A single night unfolds in two different ways, and those who lived through it are left with memories that contradict one another and are all accurate. The last time the giant awoke, more than two hundred years ago, several rival kingdoms all won the same war.
+          That is the purpose of the Numidium, the metal god the Dwemer built before they disappeared. Tiber Septim obtained it at the end of his conquests and sent it against Alinor, which surrendered in less than an hour. The giant can level a city, but its most dangerous effect is another: wherever it passes, the histories of the world become tangled together. A single night unfolds in two different ways, and those who lived through it are left with memories that contradict one another and are all accurate. The last time the giant awoke, more than two hundred years ago, several rival kingdoms all won the same war.
         </p>
         <p>
           The longer the Numidium walks, the looser the rope becomes. It was destroyed during that last awakening, and its pieces were scattered among all those histories. Vaelion has recovered them one by one and is assembling them in secret at a construction site near Alinor. The Thalmor are buying Dwemer parts everywhere to replace the ones that are missing.
@@ -170,30 +170,30 @@ export default function Page() {
         </p>
         <BookHeading>What He Still Needs</BookHeading>
         <p>
-          Vaelion owns a Sunbird, a flying ship of the kind the elves once built. He lacks the route to Masser and the key to the Pylon, a small blue crystal of aetherium, a very rare magical material. The Dwemer were preparing the same voyage when they disappeared, and both the route and the key lie in one of their ruins, the Hollow Brass.
+          Vaelion owns a Sunbird, a flying ship of the kind the elves once built. He lacks two things: the route to Masser and the key to the Pylon, a small blue crystal of aetherium, a very rare magical material. The Dwemer were preparing the same voyage when they disappeared, and both the route and the key lie in one of their ruins, the Hollow Brass.
         </p>
         <p>
-          He is also looking for a much larger aetherium stone, one capable of carrying a ship on its own. Without it, he must lift the Sunbird with his own magic and will reach the moon exhausted. The characters take possession of the key, and later of the stone. Vaelion then decides to let them leave for Masser and to follow their ship so that he can take the key from them there.
+          He is also looking for a much larger aetherium stone, one capable of carrying a ship on its own. Without it, he must lift the Sunbird with his own magic, and he will reach the moon exhausted. The characters take possession of the key, and later of the stone. Vaelion then changes his plan. He lets them leave for Masser and follows their ship, so that he can take the key from them there.
         </p>
       </BookSection>
 
       <BookSection title="Synopsis">
         <p>
-          The following summary describes the most likely course of the campaign. Each scenario accounts for the main ways the story can diverge from it.
+          This summary describes the most likely course of events. Each scenario accounts for the main ways the story can diverge from it.
         </p>
 
         <TitreActe id="act-i" />
         <p>
-          <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, a merchant’s bookkeeper, discovered that the High Elves were secretly buying large quantities of ancient machinery. He stole three documents that prove it and turned them over to the Empire. The Empire covered up the matter and locked him away, along with his documents, in Fort Breakstone, the mountain prison where the characters are serving their sentences.
+          <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, a merchant’s bookkeeper, discovered that the High Elves were secretly buying large quantities of ancient machinery. He stole three documents that proved it and took them to the Empire. The Empire buried the matter and locked him up, along with his evidence, in Fort Breakstone, the mountain prison where the characters are serving their sentences.
         </p>
         <p>
-          <strong><Scenario num={1} />.</strong> <Pnj slug="justiciar-larethil">Justiciar Larethil</Pnj> attacks the fort with a dozen Thalmor soldiers to recover Ammar and his documents, under orders to eliminate all witnesses. <Pnj slug="srifa">S’rifa</Pnj>, a Khajiit smuggler, offers to open the characters’ cell if they take her with them. Their belongings are locked up on the floor above, a young soldier is pinned under a beam, and Larethil is about to leave with Ammar. The fort collapses before the party has time to save everything.
+          <strong><Scenario num={1} />.</strong> <Pnj slug="justiciar-larethil">Justiciar Larethil</Pnj> attacks the fort with a dozen Thalmor soldiers. She is to recover Ammar and his documents, then eliminate the witnesses. <Pnj slug="srifa">S’rifa</Pnj>, a Khajiit smuggler, offers to open the characters’ cell if they take her with them. The fort is burning and about to collapse. The characters’ belongings are locked up on the floor above, a young soldier is pinned under a beam, Larethil is holding Ammar in the courtyard, and the party will not have time to save everything.
         </p>
         <p>
-          <strong><Scenario num={2} />.</strong> Larethil’s soldiers pursue the escapees as far as the border of Hammerfell, the land of the Redguards. The Redguards carried on alone the war that the Empire had abandoned and drove the High Elves from their territory. The Thalmor do not dare show themselves there in daylight, so the characters must hold out until morning.
+          <strong><Scenario num={2} />.</strong> Larethil’s soldiers pursue the escapees into Hammerfell, the land of the Redguards. The Redguards carried on alone the war that the Empire had abandoned and drove the High Elves from their territory. The Thalmor do not dare show themselves there in daylight, so the characters must hold out until morning.
         </p>
         <p>
-          <strong><Scenario num={3} />.</strong> At dawn the party reaches Leanwell, a village on the edge of the desert, where the characters can tend their wounds and examine Ammar’s map. It leads to the Hollow Brass, but its annotations are unreadable without the help of a scholar. Two people can decipher them, in two different cities. The characters choose their destination and leave before Larethil’s men arrive, disguised as merchants.
+          <strong><Scenario num={3} />.</strong> In the morning, the party reaches Leanwell, a village on the edge of the desert, where the characters can tend their wounds and examine Ammar’s map. It leads to the Hollow Brass, but its annotations are unreadable without the help of a scholar. Two people can decipher them, in two different cities. The characters choose their destination and set out again, with three of Larethil’s men, disguised as merchants, close behind.
         </p>
 
         <TitreActe id="act-ii" />
@@ -201,24 +201,33 @@ export default function Page() {
           <strong><Scenario num={4} />.</strong> Ten days later, the party enters the city under false names. The Thalmor are watching every expert on the Dwemer, and the characters’ contact is in hiding. This contact is the archivist <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> in Wayrest, or the merchant <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj> in Sentinel. Once reassured, the contact deciphers the map and tells the characters about a secret meeting planned for the following evening. By spying on it, they learn that the Thalmor are about to search the Hollow Brass.
         </p>
         <p>
-          <strong><Scenario num={5} />.</strong> The path to the ruin starts at Milestone Seven, but no one in the city remembers where the stone stands. The people of the mountains can lead the party to it, but they need help. Raiders are attacking a hamlet at night, a thief is getting into the locked rooms of an inn, and shepherds are blocking a road because three of their own have disappeared. Resolving just one of these problems is enough to find the milestone.
+          <strong><Scenario num={5} />.</strong> The path to the ruin starts at Milestone Seven, but no one in the city remembers where the stone stands. The people of the mountains could lead the party there if they did not have troubles of their own. Raiders are attacking a hamlet at night, a thief is getting into the locked rooms of an inn, and shepherds are blocking a road because three of their own have disappeared. Resolving just one of these problems is enough to find the milestone.
         </p>
         <p>
-          <strong><Scenario num={6} />.</strong> The party explores the Hollow Brass, where the traps and metal guardians still function. At the far end of the ruin lies the unfinished hull of a ship the Dwemer meant to sail to Masser. Their workshop contains a metal tablet engraved with the plans and the route, the engineers’ journal, and the small blue crystal that serves as the key to the Pylon.
+          <strong><Scenario num={6} />.</strong> The party explores the Hollow Brass, where the traps and metal guardians still function. At the far end of the ruin lies the unfinished hull of a ship the Dwemer meant to sail to Masser. In their workshop, the characters find a metal tablet engraved with the plans and the route, the engineers’ journal, and the small blue crystal that serves as the key to the Pylon.
         </p>
         <p>
-          <strong><Scenario num={7} />.</strong> The mercenaries of <Pnj slug="mercenary-captain-cassian-vel">Captain Cassian Vel</Pnj> are waiting for the party outside. The Thalmor have hired them to bring back the tablet and the crystal and to kill the witnesses. Cassian refuses to carry out this last order, which he has not dared reveal to his companions. The characters can fight him, trick him, or win him over. The following evening, they realize that the Thalmor are trying to reach the moon and that they could go there themselves, provided they can bring together mages, workers, and a great deal of money. They set out for the Imperial City.
+          <strong><Scenario num={7} />.</strong> <Pnj slug="mercenary-captain-cassian-vel">Captain Cassian Vel</Pnj> and his mercenaries are waiting for the party outside. The Thalmor have hired them to bring back the tablet and the crystal and to kill the witnesses. Cassian refuses to carry out this last order but has not dared tell his companions about it. The characters can fight him, trick him, or win him over.
+        </p>
+        <p>
+          The following evening, they realize that the Thalmor are trying to reach the moon, and that they could go there themselves. They will need mages, workers, and a great deal of money. They set out for the Imperial City.
         </p>
 
         <TitreActe id="act-iii" />
         <p>
-          <strong><Scenario num={8} />.</strong> After three weeks on the road, the party discovers that the entire palace already knows about the plans. Five influential figures offer the characters a shipyard, each in exchange for a promise, and the promises are incompatible. The alliances they make provide them with a secluded fortress built over an immense cellar. Later scenarios call it <strong>the bastion</strong>.
+          <strong><Scenario num={8} />.</strong> After three weeks on the road, the party discovers that the entire palace already knows about the plans. Five influential figures offer the characters a shipyard, each in exchange for a promise, and it is impossible to keep them all. The alliances they make provide them with a secluded fortress built over an immense cellar. Later scenarios call it <strong>the bastion</strong>.
         </p>
         <p>
-          <strong><Scenario num={9} />.</strong> Customs officers in Anvil, an Imperial port, have confiscated a large aetherium stone from the Thalmor without knowing what it is. The party waits three days for it to be handed over. On the fourth morning, Vaelion sends the High Elf fleet to retake the stone and to divert the Empire’s attention while he completes the Numidium. During the battle, thieves carry the stone toward the sea just as forty townspeople become trapped in a burning building. The characters must choose where to intervene.
+          <strong><Scenario num={9} />.</strong> In Anvil, an Imperial port, customs officers have confiscated a large aetherium stone from the Thalmor without knowing what it is. The party waits three days for it to be handed over. On the fourth morning, Vaelion sends the High Elf fleet. He wants to retake the stone and divert the Empire’s attention while he completes the Numidium.
         </p>
         <p>
-          <strong><Scenario num={10} />.</strong> The completed Numidium marches on the Imperial City. It passes close to an inn where the party is playing cards with Livia, a courier. In the morning, half of the characters remember watching her die in the river, while the other half remember playing cards with her until dawn. The world will keep only one of these two nights, and the party determines which. At the bastion, the scholar <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> helps the characters understand why the moon holds the giant still and how the Pylon could stop it for good.
+          During the battle, thieves carry the stone toward the sea at the very moment when forty townspeople become trapped in a burning building. The characters must choose where to intervene.
+        </p>
+        <p>
+          <strong><Scenario num={10} />.</strong> The completed Numidium marches on the Imperial City. It passes close to an inn where the party is playing cards with Livia, a courier. In the morning, half of the characters have seen her die in the river, and the other half have played cards with her until dawn. The world will keep only one of these two nights, and it is up to the party to decide which.
+        </p>
+        <p>
+          At the bastion, the scholar <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> helps the characters understand why the moon holds the giant still and how the Pylon could stop it forever.
         </p>
         <p>
           The party has three weeks left to act. At the new moon, Masser will be invisible for three days, and the giant will walk without stopping until the world has no true history left to return to. A ship, however, can climb to Masser on only one evening each month, when Secunda passes in front of it. That evening falls two days before the new moon.
@@ -227,18 +236,18 @@ export default function Page() {
           <strong><Scenario num={11} />.</strong> About forty workers are busy at the bastion on the ship, which has been named the Hope of Cyrodiil. It lacks three parts, and the party goes to find them in an old army depot, a haunted library, and a swamp. While the characters are away, a saboteur paid by the Thalmor damages the ship, and an enemy army searches the region for the shipyard.
         </p>
         <p>
-          <strong><Scenario num={12} />.</strong> The Hope takes off in the middle of a storm and spends a night crossing the Void, the dark and freezing expanse between Nirn and its moons, which no one has crossed for centuries. The song of the stone attracts Daedra, the demons of this world, and they board the ship. In the morning, the Hope lands on Masser, or crashes there if it has taken too much damage.
+          <strong><Scenario num={12} />.</strong> The Hope takes off in the middle of a storm and spends a night crossing the Void, the dark and freezing expanse between Nirn and its moons. No one has crossed it for centuries. Daedra, the demons of this world, hear the song of the stone and board the ship. In the morning, the Hope lands on Masser, or crashes there if it has taken too much damage.
         </p>
 
         <TitreActe id="act-iv" />
         <p>
-          <strong><Scenario num={13} />.</strong> Beneath the ash, the party discovers an observatory where families lived centuries ago. The ghost of Jazhira, an old Khajiit woman, is alone there and only dimly aware that she is dead. From her, the characters learn what the Pylon costs. The small crystal powers it for one night, after which someone must remain in the stone seat at its base. Jazhira took that seat for two months so that the others would have air, and she spent her whole life in it.
+          <strong><Scenario num={13} />.</strong> Beneath the ash of the moon, the party discovers an observatory where families lived centuries ago. All that remains there is the ghost of Jazhira, an old Khajiit woman who is only dimly aware that she is dead. From her, the characters learn what the Pylon costs. The small crystal powers it for one night. After that, someone must remain in the stone seat at its base. Jazhira had taken that seat for two months, so that the others would have air. She spent her whole life in it.
         </p>
         <p>
           <strong><Scenario num={14} />.</strong> The characters reach the Pylon, and Vaelion arrives behind them with the last of his students. He tells them the story of the sixty, asks for the key, and begs them to let him proceed. If they refuse, he attacks, and they must wake the machine in the middle of the battle. The Numidium then freezes with one foot raised above a village.
         </p>
         <p>
-          <strong><Scenario num={15} />.</strong> The crystal will be drained by sunrise, and the giant will start walking again. The party has the night to choose between two solutions and must know the price of each before deciding.
+          <strong><Scenario num={15} />.</strong> At sunrise, the crystal will be drained and the giant will start walking again. The party has the night to choose between two solutions and must know the price of each before deciding.
         </p>
         <p>
           The first is to destroy the Pylon. The giant breaks apart along with it, falling on the evacuated village beneath its foot, and all the characters can go home. In return, the moons are thrown out of balance, and with them the forms that Khajiit children take. The sea swallows entire ports, magic weakens for years, and sick people who were being kept alive by spells die.
@@ -247,7 +256,7 @@ export default function Page() {
           The second is to set the machine to take the giant apart piece by piece. Nirn is spared, but a character or an ally must take Jazhira’s place and spend their life there, unless someone comes one day to relieve them. The giant obeys whoever keeps this post. If Vaelion has survived, he volunteers for the role and would use it to complete his work.
         </p>
         <p>
-          The campaign ends with an epilogue set one year later. Each player describes what has become of their character, and the people the party helped or betrayed cross its path once more.
+          An epilogue concludes the campaign, one year later. Each player describes what has become of their character, and the people the party helped or betrayed cross its path once more.
         </p>
         <RuleBox title="Running a Shorter Campaign" label="Advice">
           <p>
@@ -263,7 +272,7 @@ export default function Page() {
 
         <BookHeading>The Thalmor</BookHeading>
         <p>
-          <strong>Larethil</strong> leads the pursuit in scenarios 1 and 2. Her superiors punish her for letting witnesses escape by sending her to a swamp to recover enchanted glass, and the party meets her there again in scenario 11. If she leaves the swamp a free woman, she accompanies Vaelion to the moon.
+          <strong>Larethil</strong> leads the pursuit in scenarios 1 and 2. Because she let witnesses escape, her superiors send her to recover enchanted glass from the depths of a swamp, where the party meets her again in scenario 11. If she leaves the swamp a free woman, she accompanies Vaelion to the moon.
         </p>
         <p>
           <strong><Pnj slug="agent-vaelor">Vaelor</Pnj></strong>, a young spy with impeccable manners, takes over from her in Act II. He pays informants and waits for the party to make a mistake. If he is killed, another spy assumes his name and his duties.
@@ -292,7 +301,7 @@ export default function Page() {
           If the party owes them a debt, <Pnj slug="riven-sloane">Riven Sloane</Pnj>, a forger from Leanwell, comes to collect at the end of scenario 5, and S’rifa does so in scenario 8. If Cassian Vel parted with the characters on good terms, he comes to them in scenario 9 to ask for shelter for his companions.
         </p>
         <p>
-          <Pnj slug="sergeant-dalia-cassia">Sergeant Dalia Cassia</Pnj> is defending her wounded soldiers in the burning fort when the characters meet her in scenario 1. She later fights at Anvil, then guards the bastion while the party is on the moon.
+          <Pnj slug="sergeant-dalia-cassia">Sergeant Dalia Cassia</Pnj> enters the story in scenario 1, in the burning fort, where she is defending her wounded soldiers. She later fights at Anvil, then guards the bastion while the party is on the moon.
         </p>
       </BookSection>
 
@@ -310,7 +319,7 @@ export default function Page() {
 
       <BookSection title="Campaign Progress">
         <p>
-          The following table shows the expected situation of the party at the end of each scenario. The characters may stray from the planned path. When they do, compare their situation with the table, and refer to the sidebar below if they are missing something essential.
+          The following table shows where the party should normally stand at the end of each scenario. If the characters stray from the planned path, compare their situation with the table. If they are missing something essential, the sidebar below explains how to replace it.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -341,7 +350,7 @@ export default function Page() {
         </div>
         <RuleBox label="Advice" title="Replacing Something the Party Has Lost">
           <p>
-            <strong>Ammar’s dossier.</strong> This leather case contains the three documents, including the map to the ruin. S’rifa copied the map before her arrest, on a night when she was moving her goods through the fort, and shows it to the party in scenario 2 or 3. If the characters left without her or angered her, she has sold her copy to Riven Sloane, and they can recover it from him. The copy is enough to find the ruin but has no value as evidence before the powerful figures of the capital.
+            <strong>Ammar’s dossier.</strong> This leather case holds the three documents, including the map to the ruin. Before her arrest, on a night when she was moving goods through the fort, S’rifa copied the map. She shows her copy to the party in scenario 2 or 3. If the characters left without her or angered her, she has sold it to Riven Sloane, who gives it to them. This copy is enough to find the ruin, but it proves nothing in the eyes of the capital’s powerful figures.
           </p>
           <p>
             <strong>Ammar.</strong> If the soldiers took him away, S’rifa or Riven tells his story and provides the names of Celinne and Salim.
@@ -393,7 +402,7 @@ export default function Page() {
         </p>
         <BookHeading>Making the Dossier</BookHeading>
         <p>
-          Ammar’s dossier passes among the characters for several sessions and makes a good physical prop. All it takes is three sheets of paper, an envelope, and a wax seal showing three eagle feathers. This emblem belongs to Vaelion’s accomplices among the Thalmor. It reappears on crates, on letters, and on a wanted poster. Do not explain its meaning until a player recognizes it.
+          Ammar’s dossier passes from hand to hand for several sessions, and it makes a handsome prop. All it takes is three sheets of paper, an envelope, and a wax seal showing three eagle feathers. This emblem belongs to Vaelion’s accomplices among the Thalmor. It reappears on crates, letters, and a wanted poster. Do not explain its meaning until a player recognizes it.
         </p>
       </BookSection>
 

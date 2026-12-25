@@ -21,27 +21,27 @@ export default function Page() {
 
       <BookSection title="Introduction">
         <p>
-          This chapter describes the important items of the campaign in the order in which the characters discover them. Each entry explains what the item is, where it is found, what it can do, and what happens if the party loses it or has it stolen.
+          This chapter presents the important items of the campaign in the order in which the characters discover them. Each entry explains what the item is, where it is found, and what it is for, then what happens if the party loses it or has it stolen.
         </p>
         <p>
-          Most of these items are the work of the Dwemer, a people of engineers who lived beneath the mountains and vanished in an instant thousands of years ago. Many of their machines still work. The Thalmor, the faction that rules the High Elves, are secretly buying the parts in order to rebuild the Numidium, a metal giant that no army can stop.
+          Most of these items are the work of the Dwemer, a people of engineers who lived beneath the mountains and vanished in an instant thousands of years ago. Many of their machines still work. The Thalmor, the faction that rules the High Elves, are secretly buying the parts. They are using them to rebuild the Numidium, a metal giant that no army can stop.
         </p>
         <p>
-          The Numidium stops moving when it is exposed to the light of Masser, the great red moon. An ancient machine located on that moon, the Aetherius Pylon, can stop it for good. Archmage <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, who rebuilt the giant, also wants to reach the Pylon, but his purpose is to erase the Empire from the history of the world.
+          The giant does have a weakness: it stops moving in the light of Masser, the great red moon. On that moon stands an ancient machine, the Aetherius Pylon, which can stop it for good. Archmage <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, who rebuilt the Numidium, also wants to reach the Pylon. He plans to use it to erase the Empire from the history of the world.
         </p>
       </BookSection>
 
       <BookSection title="The Documents of Fort Breakstone">
         <p>
-          The following four items appear in scenario 1, <Link href={scenarioHref('act-i/prison-escape')}>The Night Breakstone Burned</Link>, in which the characters escape from an Imperial prison under attack by the Thalmor.
+          The following four items appear in scenario 1, <Link href={scenarioHref('act-i/prison-escape')}>The Night Breakstone Burned</Link>, in which the characters escape from an Imperial prison that the Thalmor have just stormed.
         </p>
 
         <BookHeading>The Dossier</BookHeading>
         <p>
-          The dossier is a flat leather case containing three documents stolen from the Thalmor by <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, a merchant’s bookkeeper. Ammar turned them over to the Empire, which covered up the matter for fear of a war and locked him in Fort Breakstone along with his evidence.
+          The dossier is a flat leather case containing three documents stolen from the Thalmor by <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, a merchant’s bookkeeper. Ammar turned them over to the Empire, hoping for a scandal. Fearing a war, the Empire covered up the matter and locked him in Fort Breakstone along with his evidence.
         </p>
         <p>
-          The case is closed with a wax seal showing three eagle feathers, the secret mark of the Numidium construction site. Draw this symbol for the players the first time it appears, because it later turns up on a wanted poster, on crates, and on a ring.
+          The case is closed with a wax seal showing three eagle feathers, the secret emblem of the Thalmor. Draw this symbol for the players the first time it appears, because they will see it again on a wanted poster, on crates, and on a ring.
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
           <li><strong>The purchase list</strong> records hundreds of Dwemer parts delivered near Alinor, the High Elves’ capital.</li>
@@ -49,26 +49,32 @@ export default function Page() {
           <li><strong>The order</strong>, signed by Vaelion Sul, commands that everyone who has read the other two documents be silenced.</li>
         </ul>
         <p>
-          The dossier is in the property room, on the upper floor of the fort, where the spy <Pnj slug="operative-elyndor">Elyndor</Pnj> has just discovered it. If no one stops him, Elyndor flees with it when the clock reaches 4 segments. Later in the campaign, a character who shows the dossier to someone troubled by the matter gains a +2 bonus to their Speech roll.
+          The dossier is in the property room, on the upper floor of the fort. The spy <Pnj slug="operative-elyndor">Elyndor</Pnj> has just gotten his hands on it and, if no one stops him, he flees with the case when the clock reaches 4 segments at the latest.
+        </p>
+        <p>
+          Later in the campaign, a character who shows the dossier to someone troubled by the matter gains a +2 bonus to their Speech roll.
         </p>
 
         <BookHeading>The Copy of the Map</BookHeading>
         <p>
-          Three weeks before the attack on the fort, and before her arrest, the smuggler <Pnj slug="srifa">S’rifa</Pnj> opened the dossier while going through the prisoners’ belongings. Convinced that she had found a treasure map, she copied it along with the symbol of the three feathers, stuck the seal back in place, and sewed her copy into the lining of her jacket.
+          Three weeks before the attack, the smuggler <Pnj slug="srifa">S’rifa</Pnj>, who had not yet been arrested, was crossing the fort in the middle of the night with her goods when she came across the dossier. She opened the case and thought she had found a treasure map. She therefore copied the map and the symbol of the three feathers, glued the seal back on, and sewed her copy into the lining of her jacket.
         </p>
         <p>
-          This copy makes it possible to continue the campaign if the party does not have the dossier. S’rifa gives it to the characters in scenario 2 or 3, in exchange for a favor she will call in when they reach the capital. If she was abandoned or is angry with the characters, she has sold it to the forger <Pnj slug="riven-sloane">Riven Sloane</Pnj>, in Leanwell, who gives it to them in scenario 3. The copy leads to the ruin but has no value as evidence.
+          This copy makes it possible to continue the campaign if the party does not have the dossier. S’rifa hands it over in scenario 2 or 3, in return for the promise of a favor that she will call in at the capital. If the characters abandoned her, fell out with her, or refuse to make this promise, the copy ends up with <Pnj slug="riven-sloane">Riven Sloane</Pnj>, a forger in Leanwell, who gives it to them in scenario 3. It leads to the ruin but has no value as evidence.
         </p>
         <p>
-          If the Thalmor recover the dossier, the reattached seal tells them that a copy exists, and they begin searching for it.
+          If the Thalmor recover the dossier, they notice that the seal has been glued back on. They conclude that a copy exists and begin searching for it.
         </p>
 
         <BookHeading>Councilor Daro’s Letter</BookHeading>
         <p>
-          In this letter, <Pnj slug="councilor-vicentius-daro">Vicentius Daro</Pnj>, one of the most powerful men in the capital, orders that Ammar be hidden and that nothing be said about him. It proves that the Empire knew about the matter. It is in the office of <Pnj slug="captain-rorik-varo">Captain Varo</Pnj>, the commander of the fort, who is burning all his other records. Varo entrusts it to the characters if they convince him of their innocence. They can also steal it from him, as long as the tower that houses the office has not collapsed.
+          This letter is signed by <Pnj slug="councilor-vicentius-daro">Vicentius Daro</Pnj>, one of the most powerful men in the capital. In it, he orders that Ammar be hidden and that nothing be said about him, which proves that the Empire knew about the matter.
         </p>
         <p>
-          In scenario 8, Daro agrees to sign a deal, with no roll required, to get his letter back. Shown to <Pnj slug="legate-serena-aquilios">Legate Serena Aquilios</Pnj>, a general from whom the matter was concealed, it grants a +2 bonus.
+          The letter is in the office of <Pnj slug="captain-rorik-varo">Captain Varo</Pnj>, the commander of the fort, who is burning all his other records. Varo entrusts it to the characters if they convince him of their innocence. They can also steal it from him, but in either case they must act before the tower that houses the office collapses, at 4 segments.
+        </p>
+        <p>
+          In scenario 8, Daro is so eager to get his letter back that he signs a deal in exchange for it, with no roll required. Shown to <Pnj slug="legate-serena-aquilios">Legate Serena Aquilios</Pnj>, a general from whom the councilor concealed the matter, it grants a +2 bonus.
         </p>
 
         <BookHeading>Half of a Small Bone Stick</BookHeading>
@@ -76,7 +82,10 @@ export default function Page() {
           Caravanners use this token to recognize one another. Two people who trust each other split a bone stick lengthwise, and each keeps one half. Anyone who later presents one of the halves to the holder of the other is welcomed as a friend.
         </p>
         <p>
-          Ammar hides his in his sleeve. He gives it to the party in scenario 3, or drops it for the characters to find if the soldiers take him away. The other half belongs to the contact the characters meet in the city in scenario 4, either the archivist <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> or the merchant <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>. Presenting it grants a +2 bonus to the first Speech roll made to win the contact over.
+          Ammar hides his half in his sleeve. If the characters have brought him safely to the village, he gives it to them in scenario 3. Otherwise, they obtain it earlier, in scenario 1 or 2: Ammar hands it to them before he dies, or leaves it within their reach when they flee without him or the soldiers take him away.
+        </p>
+        <p>
+          The other half belongs to the contact the characters meet in the city in scenario 4, either the archivist <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> or the merchant <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>. Presenting the stick grants a +2 bonus to the first Speech roll made to win this contact over.
         </p>
         <p>
           If Ammar survives the campaign, he brings the two halves back together in scenario 15.
@@ -85,15 +94,15 @@ export default function Page() {
 
       <BookSection title="The Treasures of the Hollow Brass">
         <p>
-          In scenario 6, the party explores the Hollow Brass, a Dwemer ruin whose workshop had been fitted out for a voyage to the moon. The first three items in this section are found there. Outside the ruin, in scenario 7, the mercenary <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>, who is in the pay of the Thalmor, tries to seize the tablet and the shard.
+          In scenario 6, the party explores the Hollow Brass, a Dwemer ruin whose workshop had been fitted out for a voyage to the moon. The first three items in this section are found there. The mercenary <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj>, who is in the pay of the Thalmor, is waiting for the party outside the ruin and tries to seize the tablet and the shard in scenario 7.
         </p>
 
         <BookHeading>The Tablet</BookHeading>
         <p>
-          This heavy metal plate bears the plans for a flying ship and the route to Masser. A character carrying it on their back takes a -2 penalty to Athletics and Stealth rolls. It can be copied in half an hour with a sheet of paper and a stick of charcoal, with no roll required.
+          This heavy metal plate bears the plans for a flying ship and the route to Masser. A character carrying it on their back takes a -2 penalty to Athletics and Stealth rolls. A sheet of paper, a stick of charcoal, and half an hour are enough to copy it, with no roll required.
         </p>
         <p>
-          If the tablet is wrenched crookedly from its frame, a corner breaks off and part of the route is lost. The DC of the calculation that the scholar <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> performs in scenario 10 then becomes 16. The same applies if the party no longer has a tablet. The engineers’ journal is nevertheless enough to build the ship, and the campaign can continue.
+          If the tablet is wrenched crookedly from its frame, a corner breaks off and part of the route is lost. In scenario 10, the scholar <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> has to calculate this route, and the DC of the roll then becomes 16. The same applies if the party no longer has a tablet. The campaign can continue all the same, because the engineers’ journal is enough to build the ship.
         </p>
         <p>
           If Vaelion obtains the tablet or a copy of the route, he knows where to land on the moon. He and his guards then act first in the battle of scenario 14.
@@ -101,10 +110,10 @@ export default function Page() {
 
         <BookHeading>The Engineers’ Journal</BookHeading>
         <p>
-          This notebook, its metal pages bound by a ring, was kept by several Dwemer shipbuilders in succession. It explains that the ship flies by means of aetherium, a blue crystal whose power remains constant, whereas ordinary magic fades with distance from the world.
+          Several Dwemer shipbuilders in succession kept this notebook, whose metal pages are bound by a ring. In it, they explain that the ship flies by means of aetherium, a blue crystal. Ordinary magic fades with distance from the world, whereas the power of aetherium remains constant.
         </p>
         <p>
-          One note recommends setting out on the evening when the two moons become one. This happens once a month, when the small moon passes in front of the large one. It determines the date of departure in Act III.
+          One note recommends setting out on the evening when the two moons become one. This happens once a month, when the small moon passes in front of the large one, and it determines the date of departure in Act III.
         </p>
         <p>
           A character who spends an evening studying the journal gains a +2 bonus to one roll involving the ship or the Void, the black expanse between the world and its moons. This benefit is available once per scenario. Cassian does not know the journal exists, and nothing in the campaign can take it from the party.
@@ -112,43 +121,49 @@ export default function Page() {
 
         <BookHeading>The Shard</BookHeading>
         <p>
-          The shard is a sliver of blue aetherium the size of a thumb. It is ice-cold to the touch and gives off a very low note, felt first in the teeth. It once powered the entire ruin. Above all, it is the key to the Aetherius Pylon, which no one can wake without it.
+          The shard is a sliver of blue aetherium the size of a thumb. It is ice-cold to the touch and gives off a very low note, felt first in the teeth. It once powered the entire ruin, but above all it is the key to the Aetherius Pylon, which no one can wake without it.
         </p>
         <p>
           The shard cannot make the characters’ ship fly. It is strong enough to power machines that rest on the ground, but it takes a far larger stone to lift a vessel and its fifteen passengers. Make this clear to the players if they consider using it that way.
         </p>
         <p>
-          The shard’s note rises in pitch near a working Dwemer machine, which gives its bearer a +2 bonus to Perception rolls made to detect such machines. The machines hear it as well and attack its bearer first. <Pnj slug="mercenary-mage-linneve">Linneve</Pnj>, the mage in Cassian’s service, can sense it from less than ten paces away. Once the party has moved into the bastion, its fortress, the shard is kept in a lead casket.
+          Near a working Dwemer machine, the shard’s note rises in pitch. Its bearer therefore gains a +2 bonus to Perception rolls made to detect such machines. The machines hear the shard as well and attack its bearer first.
         </p>
         <p>
-          If it is stolen in scenario 7, the characters can take it back that same night. If they do not, the Thalmor bring it to Anvil, an Imperial port, to locate another aetherium stone. The party automatically recovers it there in scenario 9.
+          <Pnj slug="mercenary-mage-linneve">Linneve</Pnj>, the mage in Cassian’s service, can sense the shard from less than ten paces away. Once the party has moved into the bastion, its fortress, the shard is kept in a lead casket.
+        </p>
+        <p>
+          If the shard is stolen in scenario 7, the characters can take it back that same night. If they fail to do so, the Thalmor bring it to Anvil, an Imperial port, where they use it to locate another aetherium stone. The party automatically recovers it there in scenario 9.
         </p>
 
         <BookHeading>Captain Cassian’s Orders</BookHeading>
         <p>
-          Cassian carries his patron’s letter on him. It demands the tablet, the shard, and the death of the witnesses, an instruction he has decided to disobey. The characters can steal the letter from him or take it after a fight.
+          Cassian carries his patron’s letter on him, and the characters can steal it or take it after a fight. It demands the tablet, the shard, and the death of the witnesses. Cassian has decided to disobey this last instruction.
         </p>
         <p>
-          The letter is signed V. S. and ends with the sentence “The sky does not wait for empires.” Read it clearly to the players, because Vaelion speaks it before the entire city of Anvil in scenario 9. In the capital, the letter grants a +2 bonus with Legate Serena or the spy <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>.
+          The letter is signed V. S. and ends with the sentence “The sky does not wait for empires.” Read it clearly to the players, because Vaelion will speak these words before the entire city of Anvil in scenario 9. In the capital, the letter grants a +2 bonus with Legate Serena or the spy <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>.
         </p>
       </BookSection>
 
       <BookSection title="The Ship and Its Parts">
         <p>
-          In Act III, the characters have a ship built that can reach the moon. They have the plans, but must still find a stone powerful enough to lift it and three rare parts.
+          In Act III, the characters have a ship built that can reach the moon. They have the plans, but they still lack a stone powerful enough to lift it and three rare parts.
         </p>
 
         <BookHeading>The Large Aetherium Stone</BookHeading>
         <p>
-          This block of aetherium is the size of a head and heavy enough to require two people to carry it. Installed at the center of the ship, it allows the vessel to fly, and the workers call it “the heart.” Vaelion had bought it for his own ship, but customs officers in Anvil confiscated the crate by chance.
+          This block of aetherium is as big as a head and so heavy that it takes two people to carry it. Installed at the center of the ship, it allows the vessel to fly, and the workers call it “the heart.” Vaelion had bought it for his own ship, but customs officers in Anvil confiscated the crate by chance.
         </p>
         <p>
-          The characters come to collect it in scenario 9, <Link href={scenarioHref('act-iii/storm-over-cyrodiil')}>Storm over Cyrodiil</Link>, just as the High Elf fleet attacks the city to seize it. The party leaves with the stone in all cases, but its condition depends on the outcome of the battle. It is intact if the characters stop the thieves on the dock or sink their longboat in time. If the longboat gets away, the storm capsizes it and fishermen recover a cracked stone. The ship then starts with a fault.
+          The characters come to collect the stone in scenario 9, <Link href={scenarioHref('act-iii/storm-over-cyrodiil')}>Storm over Cyrodiil</Link>, just as the High Elf fleet attacks the city to seize it. They leave with it in all cases, but its condition depends on the outcome of the battle.
+        </p>
+        <p>
+          The stone is intact if the characters stop the thieves on the dock or sink their longboat in time. If the longboat gets away, the storm capsizes it, and fishermen recover a cracked stone. The ship then starts with a fault.
         </p>
 
         <BookHeading>The Three Ship Parts</BookHeading>
         <p>
-          In scenario 11, <Link href={scenarioHref('act-iii/dawn-of-cyrodiil')}>The Hope of Cyrodiil</Link>, the characters set out to find the following parts in the order of their choice. While they are away, a saboteur paid by the Thalmor targets the ship.
+          In scenario 11, <Link href={scenarioHref('act-iii/dawn-of-cyrodiil')}>The Hope of Cyrodiil</Link>, the characters set out to find the following parts in the order of their choice. Meanwhile, a saboteur paid by the Thalmor targets the ship.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
@@ -183,18 +198,21 @@ export default function Page() {
           </table>
         </div>
         <p>
-          If the characters give up on one of these journeys, someone else makes it and brings back a damaged part, which counts as a fault. If the Thalmor get away with even a single pane of ward glass, it is installed on Vaelion’s ship, which can then fire twice in scenario 14.
+          If the characters give up on one of these journeys, someone else makes it and brings back a damaged part, which counts as a fault. If the Thalmor get away with even a single pane of ward glass, they install it on Vaelion’s ship, which can then fire twice in scenario 14.
         </p>
 
         <BookHeading>The Hope of Cyrodiil</BookHeading>
         <p>
-          The characters’ ship is built from a Dwemer hull that the Empire had kept for two centuries in a shed on Lake Rumare without knowing what it was. The plans from the Hollow Brass made it possible to identify it. The hull was taken apart, transported to the bastion, and repaired with old brass and new wood.
+          For two centuries, the Empire had kept a Dwemer hull in a shed on Lake Rumare without knowing what it was. The plans from the Hollow Brass made it possible to identify it. The hull was taken apart, transported to the bastion, and repaired with old brass and new wood to become the characters’ ship.
         </p>
         <p>
-          The deck is narrow and shudders with every burst of speed. The ship can carry about fifteen people and little baggage. It was named by the secretary <Pnj slug="aide-caeso-vibius">Caeso</Pnj>, who had a form to fill out.
+          The deck is narrow and shudders with every burst of speed. The ship can carry about fifteen people and little baggage. It owes its name to the secretary <Pnj slug="aide-caeso-vibius">Caeso</Pnj>, who had a form to fill out.
         </p>
         <p>
-          The ship’s sturdiness is measured in points of Hull. It has 6 and loses 1 per fault, including those caused by undetected sabotage, which take effect at the moment of takeoff. Always tell the players how many points remain, and remind them that the ship needs 2 to return. The rules for protecting these points during the crossing are found in scenario 12, <Link href={scenarioHref('act-iii/course-to-the-stars')}>Course for the Stars</Link>.
+          The ship’s sturdiness is measured in points of Hull. It has 6 and loses 1 per fault. Undetected sabotage counts as well, and the faults it causes take effect at the moment of takeoff.
+        </p>
+        <p>
+          Always tell the players how many points remain, and remind them that the ship needs 2 to return. The rules for protecting these points during the crossing are found in scenario 12, <Link href={scenarioHref('act-iii/course-to-the-stars')}>Course for the Stars</Link>.
         </p>
       </BookSection>
 
@@ -204,13 +222,13 @@ export default function Page() {
           The Pylon is a column of crystal and metal that stands at the center of a round chamber beneath the ash of Masser. Its builders have been forgotten for thousands of years. The Mananauts, the Empire’s sky explorers of old, mention it in their notebooks as the Lattice Key.
         </p>
         <p>
-          The moons keep the world in a single history, the way a mooring line holds a boat to its dock. Without them, several histories would exist at the same time. The Pylon controls the moons and can either strengthen this bond or fasten the world to another history. Vaelion has chosen one in which the Empire never existed.
+          The moons keep the world in a single history, the way a mooring line holds a boat to its dock. Without them, several histories would exist at the same time. The Pylon controls the moons. It can strengthen this bond or fasten the world to another history, and Vaelion has chosen one in which the Empire never existed.
         </p>
         <p>
-          The Numidium exists only where several histories mingle, and it can no longer move when only one remains. A legend explains this connection to the moons. The giant was to be powered by the heart of Lorkhan, a dead god whose body is said to have become the two moons, one from each half.
+          The Numidium exists only where several histories mingle. As soon as only one remains, it can no longer move. A legend explains this connection to the moons: the giant was to be powered by the heart of Lorkhan, a dead god whose body is said to have become the two moons, one from each half.
         </p>
         <p>
-          The characters wake the Pylon with the shard in scenario 14, <Link href={scenarioHref('act-iv/the-aetherius-pylon')}>The Light of the Pylon</Link>. The crystal is drained in one night. In scenario 15, <Link href={scenarioHref('act-iv/resolution-activation-or-failure')}>The Price of Dawn</Link>, they must therefore choose between the following two solutions before sunrise. Explain the consequences of each one clearly.
+          The characters wake the Pylon with the shard in scenario 14, <Link href={scenarioHref('act-iv/the-aetherius-pylon')}>The Light of the Pylon</Link>, but the crystal is drained in one night. In scenario 15, <Link href={scenarioHref('act-iv/resolution-activation-or-failure')}>The Price of Dawn</Link>, they must therefore choose between the following two solutions before sunrise. Explain the consequences of each one clearly.
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
           <li><strong>Destroy the Pylon.</strong> The Numidium and the shard are destroyed with it. The moons are thrown out of balance, the sea swallows ports, and magic weakens throughout the world for years.</li>
@@ -219,10 +237,10 @@ export default function Page() {
 
         <BookHeading>Vaelion’s Ship</BookHeading>
         <p>
-          The Sunbirds are flying ships that the elves built thousands of years ago to leave the world. Vaelion discovered one in a ruin and repaired it. Beneath the gilding, the wood is rotten.
+          Thousands of years ago, the elves built flying ships to leave the world, the Sunbirds. Vaelion discovered one in a ruin and repaired it, but beneath the gilding, the wood is rotten.
         </p>
         <p>
-          Without the large stone from Anvil, this ship cannot fly on its own. Vaelion carries it with his own magic and reaches the moon exhausted, which gives the party a chance to defeat him.
+          Without the large stone from Anvil, this ship cannot fly on its own. Vaelion has to carry it with his own magic and reaches the moon exhausted, which gives the party a chance to defeat him.
         </p>
         <p>
           During the battle in scenario 14, the ship fires on the Pylon chamber once, or twice if it is fitted with ward glass. The Hope of Cyrodiil can place itself in the line of fire, in which case it loses 2 points of Hull per shot.
@@ -236,15 +254,15 @@ export default function Page() {
 
       <BookSection title="The Numidium">
         <p>
-          The Numidium, also called Walk-Brass or the Brass God, is a metal giant designed by the Dwemer, who disappeared before they could use it. Tiber Septim, the founder of the current Empire, powered it with a stone of great energy, the Mantella, and conquered the High Elves’ capital in less than an hour. The High Elves are now rebuilding it to use against the Empire.
+          The Numidium, also called Walk-Brass or the Brass God, is a metal giant designed by the Dwemer, who disappeared before they could use it. Tiber Septim, the founder of the current Empire, powered it with a stone of great energy, the Mantella, and conquered the High Elves’ capital in less than an hour. Today, the High Elves are rebuilding it in their turn to use against the Empire.
         </p>
         <p>
-          Its destruction, more than two centuries ago, blended several versions of the world together, and a piece of the giant was left in each of them. Vaelion has gathered these pieces and replaced the missing parts with Dwemer machinery. His work is completed during the battle of Anvil, in scenario 9, and the Numidium immediately begins to walk.
+          When the giant was destroyed, more than two centuries ago, several versions of the world blended together, and a piece of it was left in each of them. Vaelion has gathered these pieces and replaced the missing parts with Dwemer machinery. His work is completed in scenario 9, during the battle of Anvil, and the Numidium immediately begins to walk.
         </p>
 
         <BookHeading>Properties</BookHeading>
         <p>
-          Because its components come from different worlds, the Numidium constantly vanishes and reappears as it walks. Two witnesses who watched it pass at the same moment may give accounts that contradict each other and are nevertheless accurate.
+          Because its components come from different worlds, the Numidium constantly vanishes and reappears as it walks. Two witnesses to the same passage may give accounts that contradict each other and are nevertheless accurate.
         </p>
         <p>
           The Numidium has neither Health nor Guard, because no attack can affect it. A character who approaches it must succeed on a DC 15 Composure roll each round. A character who discovers that they have lived through two versions of the same night must succeed on a DC 13 Composure roll. The complete rules are found in scenario 10.
@@ -255,7 +273,7 @@ export default function Page() {
 
         <RuleBox label="Optional, campaign invention" title="Akulakhan">
           <p>
-            The game Morrowind features another metal giant, Akulakhan, an unfinished copy of the Numidium hidden beneath a volcano, Red Mountain. The Nerevarine, the hero of the game, destroys it in the year 427 of the Third Era. An unofficial text nevertheless imagines the Nerevarine at the giant’s controls.
+            The game Morrowind features another metal giant, Akulakhan, an unfinished copy of the Numidium hidden beneath a volcano, Red Mountain. The Nerevarine, the hero of the game, destroys this copy in the year 427 of the Third Era. An unofficial text nevertheless imagines the Nerevarine at the giant’s controls.
           </p>
           <p>
             If your players are fond of that game, you can have Akulakhan and the Nerevarine appear during the battle in scenario 14. Their presence is explained by a Dragon Break, a moment when several histories coexist. Akulakhan crashes into the Sunbird, which does not fire, and the Hope of Cyrodiil keeps its points of Hull. The characters must still face Vaelion and deal with the Pylon themselves.
@@ -265,7 +283,7 @@ export default function Page() {
 
       <BookSection title="Minor Items">
         <p>
-          The following table lists items of lesser importance. The first nine can be placed anywhere the characters decide to search. The last five come from specific scenes, and their effects are repeated here for reference.
+          The following table lists items of lesser importance. You can place the first nine anywhere the characters decide to search. The last five come from specific scenes, and their effects are repeated here for reference.
         </p>
         <div className="table-wrap">
           <table className="stat-table">

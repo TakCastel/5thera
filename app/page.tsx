@@ -30,33 +30,33 @@ export default function Page() {
 
       <BookSection title="Introduction">
         <p>
-          Au-delà de Nirn est une campagne de jeu de rôle, c’est-à-dire une longue aventure que l’on joue à plusieurs, autour d’une table, en une quinzaine de soirées. Ce site contient tout ce qu’elle demande : les règles du jeu, la description du monde, la création des personnages et les quinze scénarios destinés au maître du jeu.
+          Au-delà de Nirn est une campagne de jeu de rôle : une longue aventure que l’on joue à plusieurs autour d’une table, en une quinzaine de soirées. Vous trouverez ici tout ce qu’il faut pour la jouer, c’est-à-dire les règles, la description du monde, la création des personnages et les quinze scénarios destinés au maître du jeu.
         </p>
         <p>
-          L’histoire se déroule dans le monde des jeux vidéo The Elder Scrolls, dont le plus connu est Skyrim. C’est un monde médiéval où la magie existe, où des ruines abritent des machines plus vieilles que les royaumes et où deux lunes éclairent la nuit. Il n’est pas nécessaire d’avoir joué à ces jeux.
+          L’histoire se déroule dans l’univers des jeux vidéo The Elder Scrolls, dont le plus connu est Skyrim. C’est un monde médiéval où la magie est réelle, où des machines plus vieilles que les royaumes tournent encore au fond des ruines, et où deux lunes éclairent la nuit. Il n’est pas nécessaire d’avoir joué à ces jeux.
         </p>
 
         <BookHeading>L’aventure</BookHeading>
         <p>
-          Les personnages sont prisonniers d’une forteresse isolée dans les montagnes. Une nuit, des soldats venus d’un royaume voisin l’attaquent, avec l’ordre de ne laisser aucun témoin. Les personnages profitent de l’assaut pour s’évader, et leurs poursuivants ne tardent pas à retrouver leurs traces.
+          Les personnages croupissent dans une forteresse isolée au milieu des montagnes. Une nuit, des soldats venus d’un royaume voisin prennent la prison d’assaut, avec l’ordre de ne laisser aucun témoin. Les personnages profitent du chaos pour s’évader, et la chasse commence.
         </p>
         <p>
-          Au cours de leur fuite, ils découvrent la raison de cette attaque. La faction qui l’a ordonnée reconstruit en secret une arme ancienne, assez puissante pour décider seule de l’issue d’une guerre. Le moyen de l’arrêter se trouve sur la plus grande des deux lunes. Pour l’atteindre, les fugitifs doivent réunir des alliés, retrouver un savoir perdu et construire un navire capable de quitter le monde.
+          Dans leur fuite, ils découvrent peu à peu ce que cachait cette attaque. La faction qui l’a ordonnée reconstruit en secret une arme ancienne, assez puissante pour gagner une guerre à elle seule. Le seul moyen de l’arrêter se trouve sur la plus grande des deux lunes. Pour l’atteindre, une poignée de fugitifs devra réunir des alliés, retrouver un savoir perdu et construire un navire capable de quitter le monde.
         </p>
         <p>
-          Ce monde s’appelle Nirn, et il donne son titre à la campagne.
+          Ce monde s’appelle Nirn, d’où le titre de la campagne.
         </p>
       </BookSection>
 
       <BookSection title="Qu’est-ce qu’un jeu de rôle ?">
         <p>
-          Dans un jeu de rôle, les participants racontent une histoire ensemble. Chaque joueur interprète un seul personnage, dont il décide les actes et les paroles. L’un des participants tient une place différente, celle du maître du jeu, ou MJ. Il décrit les lieux, joue tous les autres habitants du monde et applique les règles.
+          Dans un jeu de rôle, les participants racontent une histoire ensemble. Chaque joueur interprète un personnage et décide de tout ce qu’il fait et de tout ce qu’il dit. L’un des participants tient une place à part, celle du maître du jeu, ou MJ. Il décrit les lieux, joue tous les autres habitants du monde et applique les règles.
         </p>
         <p>
-          La partie prend la forme d’une conversation. Le MJ expose une situation, les joueurs annoncent ce que font leurs personnages, et le MJ décrit ce qui en résulte. Lorsqu’une action peut échouer et que cet échec aurait des conséquences, le joueur lance un dé à vingt faces, y ajoute la compétence de son personnage et compare le total à un degré de difficulté, ou DD. Plus l’action est difficile, plus ce nombre est élevé.
+          La partie se déroule comme une conversation. Le MJ expose une situation, les joueurs annoncent ce que font leurs personnages, et le MJ raconte ce qui en résulte. Lorsqu’une action risque d’échouer et que cet échec aurait des conséquences, on s’en remet aux dés. Le joueur lance un dé à vingt faces, y ajoute la compétence de son personnage et compare le total à un degré de difficulté, ou DD. Plus l’action est difficile, plus ce nombre est élevé.
         </p>
         <p>
-          Personne ne gagne ni ne perd la partie. Les joueurs forment un groupe qui poursuit un but commun, et le MJ n’est pas leur adversaire. Les choix du groupe modifient la suite de l’histoire, et un allié sauvé ou abandonné dans un scénario peut reparaître plusieurs soirées plus tard.
+          Personne ne gagne ni ne perd. Les joueurs forment un groupe qui poursuit un but commun, et le MJ n’est pas leur adversaire. Leurs choix changent la suite de l’histoire : un inconnu sauvé, ou abandonné, peut très bien reparaître plusieurs soirées plus tard.
         </p>
 
         <RuleBox label="Exemple" title="Un moment de jeu">
@@ -89,28 +89,28 @@ export default function Page() {
 
       <BookSection title="Ce qu’il faut pour jouer">
         <p>
-          La campagne est conçue pour trois à six participants, maître du jeu compris. Le matériel se limite à des crayons, du papier, une fiche par personnage et un jeu de dés à 4, 6, 8, 10 et 20 faces, que toute la table peut partager.
+          La campagne est conçue pour trois à six participants, maître du jeu compris. Il suffit de crayons, de papier, d’une fiche par personnage et d’un jeu de dés à 4, 6, 8, 10 et 20 faces, que toute la table peut partager.
         </p>
         <p>
-          Les quinze scénarios se jouent dans l’ordre. Chacun dure de trois à cinq heures, soit une soirée. Un groupe qui souhaite une campagne plus courte peut s’arrêter après le septième, qui offre une première conclusion à l’histoire. Le voyage vers la lune occupe la seconde moitié.
+          Les quinze scénarios se jouent dans l’ordre, et chacun dure de trois à cinq heures, soit une soirée. Un groupe qui préfère une campagne plus courte peut s’arrêter après le septième, qui offre une première conclusion à l’histoire. Le voyage vers la lune occupe la seconde moitié.
         </p>
       </BookSection>
 
       <BookSection title="Par où commencer">
         <BookHeading>Les joueurs</BookHeading>
         <p>
-          Chaque joueur commence par <Link href="/creation-kit">créer son personnage</Link>. L’assistant le guide étape par étape et lui propose au besoin une histoire toute prête. Il faut compter un quart d’heure. Le personnage est déjà en prison au début de l’aventure, et son joueur décide de ce qui l’y a conduit : un vol, une prière à un dieu interdit ou une erreur des juges.
+          Chaque joueur commence par <Link href="/creation-kit">créer son personnage</Link>. L’assistant le guide étape par étape et lui propose au besoin une histoire toute prête. Comptez un quart d’heure. Au début de l’aventure, le personnage est déjà en prison, et son joueur décide de ce qui l’y a conduit : un vol, une prière à un dieu interdit ou une erreur des juges.
         </p>
         <p>
-          Il est conseillé de lire ensuite les premières parties des <Link href="/regles">règles</Link>, puis la présentation du peuple de son personnage dans <Link href="/univers/cultures">Peuples et cultures</Link>. Les autres pages de <Link href="/univers">l’univers</Link> peuvent être lues à tout moment et ne révèlent rien de l’intrigue.
+          Lisez ensuite les premières parties des <Link href="/regles">règles</Link>, puis la présentation du peuple de votre personnage dans <Link href="/univers/cultures">Peuples et cultures</Link>. Les autres pages de <Link href="/univers">l’univers</Link> se lisent à tout moment et ne révèlent rien de l’intrigue.
         </p>
         <p>
-          La partie « Maître du jeu » du menu est réservée à celui qui dirige la campagne. Elle en dévoile tous les événements, y compris la fin.
+          La partie « Maître du jeu » du menu est réservée à la personne qui dirige la campagne. Elle en dévoile tous les événements, fin comprise.
         </p>
 
         <BookHeading>Le maître du jeu</BookHeading>
         <p>
-          Le maître du jeu lit d’abord les <Link href="/regles">règles</Link>, puis <Link href="/campagne">la présentation de la campagne</Link>, qui résume l’intrigue et explique comment préparer la première séance. Il lui suffit ensuite de lire chaque scénario avant la soirée où il sera joué.
+          Lisez d’abord les <Link href="/regles">règles</Link>, puis <Link href="/campagne">la présentation de la campagne</Link>, qui résume l’intrigue et explique comment préparer la première séance. Il vous suffira ensuite de lire chaque scénario avant la soirée où vous le jouerez.
         </p>
       </BookSection>
     </BookPage>

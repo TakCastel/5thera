@@ -19,10 +19,10 @@ export default async function Page() {
       />
       <div className="content">
         <p>
-          This chapter describes the non-player characters, or NPCs, whom the game master portrays during the campaign. Each entry covers the NPC’s place in the story, appearance, goals, secrets, and relationships with other NPCs, along with advice on how to play them. This information is for the game master only.
+          This chapter presents the nonplayer characters, or NPCs, whom the game master portrays during the campaign. For each of them, you will find their place in the story, their appearance, how to play them, their goals, their secrets, and their relationships with the others. This information is for the game master only.
         </p>
         <p>
-          The NPCs are grouped by the act in which they first appear. Many of them return in later scenarios, where their attitude depends on how the characters have treated them. Before each session, review the entries for the NPCs who appear in the scenario.
+          The NPCs are listed by the act in which they first appear. Many return later, and their attitude then depends on how the characters have treated them. Before each game, reread the entries for those who appear in the scenario.
         </p>
       </div>
       {ACTS.map((act) => (

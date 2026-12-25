@@ -19,10 +19,10 @@ export default async function Page() {
       />
       <div className="content">
         <p>
-          Ce chapitre décrit les personnages non joueurs, ou PNJ, que le maître du jeu interprète pendant la campagne. Chaque entrée présente la place du personnage dans l’histoire, son apparence, la façon de l’interpréter, ses objectifs, ses secrets et ses relations avec les autres PNJ. Ces informations sont réservées au maître du jeu.
+          Ce chapitre présente les personnages non joueurs, ou PNJ, que le maître du jeu interprète pendant la campagne. Pour chacun, vous trouverez sa place dans l’histoire, son apparence, la façon de l’interpréter, ses objectifs, ses secrets et ses relations avec les autres. Ces informations sont réservées au maître du jeu.
         </p>
         <p>
-          Les PNJ sont classés selon l’acte où ils apparaissent pour la première fois. Beaucoup reviennent dans les scénarios suivants, et leur attitude dépend alors de la manière dont les personnages les ont traités. Avant chaque partie, consultez les entrées de ceux qui figurent dans le scénario.
+          Les PNJ sont classés selon l’acte où ils apparaissent pour la première fois. Beaucoup reviennent plus tard, et leur attitude dépend alors de la façon dont les personnages les ont traités. Avant chaque partie, relisez les fiches de ceux qui figurent dans le scénario.
         </p>
       </div>
       {ACTS.map((act) => (
