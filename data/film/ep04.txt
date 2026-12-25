@@ -14,13 +14,13 @@ If the elf’s sick over the side, that’s fine. If she’s sick on the boards,
 @DRO’ZHAN (off)
 She’s not sick. She’s tired.
 
-[Medium close-up, static, 11s] Titus answers for all of them, since the man is only making conversation.
-> Medium close-up, static. {TITUS}, hood up at the rail of {FERRY}, answers without taking his eyes off the grey water. White mist, creaking rope, a man who would rather not be asked anything. Shallow focus, small natural movements.
+[Medium close-up, static, 11s] Aurel answers for all of them, since the man is only making conversation.
+> Medium close-up, static. {AUREL}, hood up at the rail of {FERRY}, answers without taking his eyes off the grey water. White mist, creaking rope, a man who would rather not be asked anything. Shallow focus, small natural movements.
 
 @FERRYMAN (off)
 And what do you want in Wayrest?
 
-@TITUS
+@AUREL
 There’s a woman there. A friend of hers died. We said we’d go and tell her.
 
 [Medium shot, static, 12s] Odo spits on his palms, takes hold of the rope again and nods at the far bank.
@@ -35,37 +35,37 @@ They’ll have a look at you, on the other side. There’s six of them there now
 @FERRYMAN
 And I can’t get nails. There’s not a nail in this valley. Anything that’s metal, somebody’s bought it, and it’s gone down to the coast.
 
-[Close-up, static, 6s] Titus looks at the far bank, where winged helmets move in the mist.
-> Close-up, static. {TITUS}, on the deck of {FERRY}, looks at the far bank, where winged helmets move in the mist. Flat white mist light, cold water behind him, something old and bad waking up.
+[Close-up, static, 6s] Aurel looks at the far bank, where winged helmets move in the mist.
+> Close-up, static. {AUREL}, on the deck of {FERRY}, looks at the far bank, where winged helmets move in the mist. Flat white mist light, cold water behind him, something old and bad waking up.
 
-[Medium shot, static, 10s] The small boy is staring up at Titus. Something shines at the neck of the old woman’s shawl. The boy points at it helpfully.
+[Medium shot, static, 10s] The small boy is staring up at Aurel. Something shines at the neck of the old woman’s shawl. The boy points at it helpfully.
 > Medium shot, static. {GRANDSON} looks up from the deck of {FERRY} at a tall stranger and points a small finger back toward an old woman’s shawl, where something shiny shows. White mist, innocence, sudden danger.
 
 @BOY
 Gran’s got Talos on.
 
-[Two-shot, static, 9s] Titus and Brenna stand rigid, the old woman’s fist closing over the little brass axe on a string at her throat.
-> Two-shot, static. {TITUS} and {GRANDMOTHER}, side by side on the deck of {FERRY}, stand rigid, the old woman’s fist closing over the little brass axe on a string at her throat. Flat white mist light, creaking rope, strangers too close together.
+[Two-shot, static, 9s] Aurel and Brenna stand rigid, the old woman’s fist closing over the little brass axe on a string at her throat.
+> Two-shot, static. {AUREL} and {GRANDMOTHER}, side by side on the deck of {FERRY}, stand rigid, the old woman’s fist closing over the little brass axe on a string at her throat. Flat white mist light, creaking rope, strangers too close together.
 
-@TITUS
+@AUREL
 Take that off.
 
 @GRANDMOTHER
 I don’t know what you mean.
 
-[Two-shot, static, 12s] Titus and Brenna speak with their faces turned to the water.
-> Two-shot, static. {TITUS} and {GRANDMOTHER}, side by side on the deck of {FERRY}, speak with their faces turned to the water. Flat white mist light, creaking rope, strangers too close together.
+[Two-shot, static, 12s] Aurel and Brenna speak with their faces turned to the water.
+> Two-shot, static. {AUREL} and {GRANDMOTHER}, side by side on the deck of {FERRY}, speak with their faces turned to the water. Flat white mist light, creaking rope, strangers too close together.
 
-@TITUS
+@AUREL
 They search people. They’ll look there first. Give it to me.
 
 @GRANDMOTHER
 It was my husband’s. He said his prayers to it every night for thirty years.
 
-[Two-shot, static, 7s] Titus and Brenna stand as the far bank comes closer behind them.
-> Two-shot, static. {TITUS} and {GRANDMOTHER}, side by side on the deck of {FERRY}, stand as the far bank comes closer behind them. Flat white mist light, creaking rope, strangers too close together.
+[Two-shot, static, 7s] Aurel and Brenna stand as the far bank comes closer behind them.
+> Two-shot, static. {AUREL} and {GRANDMOTHER}, side by side on the deck of {FERRY}, stand as the far bank comes closer behind them. Flat white mist light, creaking rope, strangers too close together.
 
-@TITUS
+@AUREL
 They’ll take the boy as well. Do you understand? They don’t leave the children behind.
 
 [Close-up, static, 9s] Brenna looks at the boy, then slowly lifts the string over her head and holds the thing out.
@@ -74,8 +74,8 @@ They’ll take the boy as well. Do you understand? They don’t leave the childr
 @GRANDMOTHER
 You’ll give it me back, on the other side.
 
-[Close-up on hands, static, 7s] Titus takes it, puts his hand over the rail, and opens it.
-> Close-up, static. The scarred hand of {TITUS} reaches over the rail of {FERRY} and opens, and a tiny brass axe on a dirty string drops into grey water without a sound. White mist, something precious lost.
+[Close-up on hands, static, 7s] Aurel takes it, puts his hand over the rail, and opens it.
+> Close-up, static. The scarred hand of {AUREL} reaches over the rail of {FERRY} and opens, and a tiny brass axe on a dirty string drops into grey water without a sound. White mist, something precious lost.
 
 [Close-up, static, 7s] Brenna stares at the water, her mouth open.
 > Close-up, static. {GRANDMOTHER}, on the deck of {FERRY}, stares at the water, her mouth open. Flat white mist light, grey water behind, a proud old face. Quiet natural acting, shallow focus, background lost in the dark.
@@ -83,42 +83,42 @@ You’ll give it me back, on the other side.
 [Medium shot, static, 10s] The landing. The elven soldiers are eating out of a pot. One of them looks up, yawns, and waves the whole ferry through with his spoon.
 > Medium shot, static. {SOLDIERS} sit around a steaming pot at the muddy landing of {FERRY}. One glances up at a line of shuffling travelers, yawns and waves them all past with a spoon. White mist, boredom, bitter relief.
 
-[Two-shot, static, 6s] Titus and Brenna stand on the muddy bank, people passing behind them.
-> Two-shot, static. {TITUS} and {GRANDMOTHER}, side by side at the landing of {FERRY}, stand in the mud, people passing behind them. Flat white mist light, bare willows, strangers too close together.
+[Two-shot, static, 6s] Aurel and Brenna stand on the muddy bank, people passing behind them.
+> Two-shot, static. {AUREL} and {GRANDMOTHER}, side by side at the landing of {FERRY}, stand in the mud, people passing behind them. Flat white mist light, bare willows, strangers too close together.
 
 @GRANDMOTHER
 They didn’t even look.
 
-@TITUS
+@AUREL
 No.
 
 @GRANDMOTHER
 You said they’d look.
 
-@TITUS
+@AUREL
 I’m sorry.
 
-[Medium shot, static, 8s] The boy pulls her away by the hand. She keeps turning round. Dro’zhan comes up beside Titus.
-> Medium shot, static. {TITUS} and {DROZHAN} stand on the muddy bank of {FERRY} watching an old woman being led away by a small boy, still looking back at them. Mist, shame.
+[Medium shot, static, 8s] The boy pulls her away by the hand. She keeps turning round. Dro’zhan comes up beside Aurel.
+> Medium shot, static. {AUREL} and {DROZHAN} stand on the muddy bank of {FERRY} watching an old woman being led away by a small boy, still looking back at them. Mist, shame.
 
 @DRO’ZHAN
 You could have told her you’d dropped it.
 
-@TITUS
+@AUREL
 Yes.
 
 ## 2. EXT. THE CAMP. NIGHT
 
-[Wide shot, static, 9s] Nine days on the road. A small fire in a bare wood. Titus is asleep on his back, snoring. Riven sleeps sitting up against a tree. The other two are awake.
+[Wide shot, static, 9s] Nine days on the road. A small fire in a bare wood. Aurel is asleep on his back, snoring. Riven sleeps sitting up against a tree. The other two are awake.
 > Wide shot, static. {CAMP}. A big man sleeps on his back under a cloak near dying embers, a thin man in grey dozes against a tree, while two smaller figures sit awake on opposite sides of the fire. Dead leaves, red moonlight, cold and loneliness.
 
-[Two-shot, static, 8s] Dro’zhan and Ilmiril sit wrapped in their coats, looking at the snoring man.
-> Two-shot, static. {DROZHAN} and {ILMIRIL}, on either side of a small fire in {CAMP}, sit wrapped in their coats, looking at the snoring man. Ember light from below, red moonlight on bare branches, two people unable to sleep.
+[Two-shot, static, 8s] Dro’zhan and Imoryn sit wrapped in their coats, looking at the snoring man.
+> Two-shot, static. {DROZHAN} and {IMORYN}, on either side of a small fire in {CAMP}, sit wrapped in their coats, looking at the snoring man. Ember light from below, red moonlight on bare branches, two people unable to sleep.
 
 @DRO’ZHAN
 Are you asleep?
 
-@ILMIRIL
+@IMORYN
 Obviously not.
 
 @DRO’ZHAN
@@ -133,7 +133,7 @@ I can’t stop doing those hinges. Fourteen and fourteen. What do you open that�
 [Close-up, static, 6s] Dro’zhan sweeps the twigs together and drops them in the fire.
 > Close-up, static. {DROZHAN}, by a small fire in {CAMP}, sweeps the twigs together and drops them in the fire. Ember light in his large eyes, red moonlight behind, a mind that will not lie down. Steady frame, shallow focus, breath and small gestures only.
 
-@ILMIRIL (off)
+@IMORYN (off)
 I don’t know. I’ve stopped thinking about it.
 
 @DRO’ZHAN
@@ -148,22 +148,22 @@ That woman today, with the bread. She sold me a loaf. She wouldn’t sell you on
 [Close-up, static, 8s] Dro’zhan breaks the last of a loaf in two and holds half of it out across the fire.
 > Close-up, static. {DROZHAN}, by a small fire in {CAMP}, breaks the last of a loaf in two and holds half of it out across the fire. Ember light in his large eyes, red moonlight behind, talk running out. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL (off)
+@IMORYN (off)
 I noticed.
 
 @DRO’ZHAN
 She spat on the ground. I thought it was for me. It’s usually for me.
 
-[Close-up, static, 9s] Ilmiril pulls her cloak tighter.
-> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, pulls her cloak tighter. Ember light on her cheekbones, red moonlight behind, careful and lonely. Steady frame, shallow focus, breath and small gestures only.
+[Close-up, static, 9s] Imoryn pulls her cloak tighter.
+> Close-up, static. {IMORYN}, by a small fire in {CAMP}, pulls her cloak tighter. Ember light on her cheekbones, red moonlight behind, careful and lonely. Steady frame, shallow focus, breath and small gestures only.
 
-@ILMIRIL
+@IMORYN
 Do you want me to thank you for the bread?
 
 @DRO’ZHAN (off)
 No. I’m asking. What’s it like?
 
-@ILMIRIL
+@IMORYN
 What is what like?
 
 [Close-up, static, 10s] Dro’zhan looks for the word.
@@ -172,55 +172,55 @@ What is what like?
 @DRO’ZHAN
 Being hated. I don’t mean what I get. With me they count the spoons. They really hate you. Here, and at home as well.
 
-[Close-up, static, 10s] Ilmiril takes the question seriously.
-> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, looks down into the flames, her chin on her fist, one finger tapping her cheek. Ember light on her cheekbones, red moonlight behind, careful and lonely. The camera does not move, the face slightly off center, shallow focus.
+[Close-up, static, 10s] Imoryn takes the question seriously.
+> Close-up, static. {IMORYN}, by a small fire in {CAMP}, looks down into the flames, her chin on her fist, one finger tapping her cheek. Ember light on her cheekbones, red moonlight behind, careful and lonely. The camera does not move, the face slightly off center, shallow focus.
 
-@ILMIRIL
+@IMORYN
 At home I don’t think they hate me. I think they’re very sorry about it.
 
-[Close-up, static, 6s] Ilmiril watches the embers.
-> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, watches the embers. Ember light on her cheekbones, red moonlight behind, careful and lonely. Shallow focus, small natural movements, eyes doing most of the work.
+[Close-up, static, 6s] Imoryn watches the embers.
+> Close-up, static. {IMORYN}, by a small fire in {CAMP}, watches the embers. Ember light on her cheekbones, red moonlight behind, careful and lonely. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 I keep expecting someone to come and say there’s been a mistake.
 
-[Close-up, static, 9s] Ilmiril picks a dead leaf off her sleeve and folds it along the vein.
-> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, picks a dead leaf off her sleeve and folds it along the vein. Ember light on her cheekbones, red moonlight behind, careful and lonely. Steady frame, shallow focus, breath and small gestures only.
+[Close-up, static, 9s] Imoryn picks a dead leaf off her sleeve and folds it along the vein.
+> Close-up, static. {IMORYN}, by a small fire in {CAMP}, picks a dead leaf off her sleeve and folds it along the vein. Ember light on her cheekbones, red moonlight behind, careful and lonely. Steady frame, shallow focus, breath and small gestures only.
 
-@ILMIRIL
+@IMORYN
 That they can see I’m not one of those. When she spat, I had a sentence ready.
 
 @DRO’ZHAN (off)
 What was it?
 
-[Close-up, static, 8s] Ilmiril says it carefully, as she had prepared it.
-> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, speaks slowly, her back straight, her hands folded in her lap. Ember light on her cheekbones, red moonlight behind, careful and lonely. Quiet natural acting, shallow focus, background lost in the dark.
+[Close-up, static, 8s] Imoryn says it carefully, as she had prepared it.
+> Close-up, static. {IMORYN}, by a small fire in {CAMP}, speaks slowly, her back straight, her hands folded in her lap. Ember light on her cheekbones, red moonlight behind, careful and lonely. Quiet natural acting, shallow focus, background lost in the dark.
 
-@ILMIRIL
+@IMORYN
 “I refused them.” That was all. “I refused them, madam.”
 
 @DRO’ZHAN (off)
 So why didn’t you say it?
 
-[Close-up, static, 10s] Ilmiril shakes her head.
-> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, shakes her head. Ember light on her cheekbones, red moonlight behind, careful and lonely. The camera does not move, the face slightly off center, shallow focus.
+[Close-up, static, 10s] Imoryn shakes her head.
+> Close-up, static. {IMORYN}, by a small fire in {CAMP}, shakes her head. Ember light on her cheekbones, red moonlight behind, careful and lonely. The camera does not move, the face slightly off center, shallow focus.
 
-@ILMIRIL
+@IMORYN
 She had a man’s coat on. It was much too big for her. I thought, I know where that’s from. And then I couldn’t.
 
-[Two-shot, static, 9s] Dro’zhan and Ilmiril sit without speaking, and one of them puts a branch on the fire.
-> Two-shot, static. {DROZHAN} and {ILMIRIL}, on either side of a small fire in {CAMP}, sit without speaking, and one of them puts a branch on the fire. Ember light from below, red moonlight on bare branches, two people unable to sleep.
+[Two-shot, static, 9s] Dro’zhan and Imoryn sit without speaking, and one of them puts a branch on the fire.
+> Two-shot, static. {DROZHAN} and {IMORYN}, on either side of a small fire in {CAMP}, sit without speaking, and one of them puts a branch on the fire. Ember light from below, red moonlight on bare branches, two people unable to sleep.
 
-[Close-up, static, 6s] Ilmiril looks up.
-> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, looks up. Ember light on her cheekbones, red moonlight behind, careful and lonely. Shallow focus, small natural movements, eyes doing most of the work.
+[Close-up, static, 6s] Imoryn looks up.
+> Close-up, static. {IMORYN}, by a small fire in {CAMP}, looks up. Ember light on her cheekbones, red moonlight behind, careful and lonely. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 May I ask you something? The boy.
 
 @DRO’ZHAN (off)
 What boy?
 
-@ILMIRIL
+@IMORYN
 In the house.
 
 [Close-up, static, 4s] Dro’zhan pushes a burned stick back into the fire with his foot, not looking up.
@@ -229,7 +229,7 @@ In the house.
 @DRO’ZHAN
 What about him?
 
-@ILMIRIL (off)
+@IMORYN (off)
 What was his name?
 
 [Close-up, static, 7s] Dro’zhan opens his mouth, and shuts it.
@@ -238,10 +238,10 @@ What was his name?
 @DRO’ZHAN
 I don’t know.
 
-[Close-up, static, 4s] Ilmiril leans forward, not understanding.
-> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, leans forward, not understanding. Ember light on her cheekbones, red moonlight behind, careful and lonely. The camera does not move, the face slightly off center, shallow focus.
+[Close-up, static, 4s] Imoryn leans forward, not understanding.
+> Close-up, static. {IMORYN}, by a small fire in {CAMP}, leans forward, not understanding. Ember light on her cheekbones, red moonlight behind, careful and lonely. The camera does not move, the face slightly off center, shallow focus.
 
-@ILMIRIL
+@IMORYN
 They must have said it. At the trial.
 
 [Close-up, static, 12s] Dro’zhan frowns with the effort of remembering.
@@ -262,13 +262,13 @@ I was thinking about the rope. I wasn’t listening.
 @DRO’ZHAN
 And then I had five weeks in there, and I could have asked. The guard would’ve known, he was from there.
 
-[Two-shot, static, 12s] Dro’zhan and Ilmiril look at each other across the embers.
-> Two-shot, static. {DROZHAN} and {ILMIRIL}, on either side of a small fire in {CAMP}, look at each other across the embers. Ember light from below, red moonlight on bare branches, two people unable to sleep.
+[Two-shot, static, 12s] Dro’zhan and Imoryn look at each other across the embers.
+> Two-shot, static. {DROZHAN} and {IMORYN}, on either side of a small fire in {CAMP}, look at each other across the embers. Ember light from below, red moonlight on bare branches, two people unable to sleep.
 
 @DRO’ZHAN
 I talked the whole time. You were there for some of it. Did I stop talking at all?
 
-@ILMIRIL
+@IMORYN
 No.
 
 @DRO’ZHAN
@@ -278,9 +278,9 @@ I talked about cheese. I never said, what was he called.
 > Close-up, static. {DROZHAN}, by a small fire in {CAMP}, holds one hand out flat, level with his chest. Ember light in his large eyes, red moonlight behind, talk running out.
 
 @DRO’ZHAN
-I told Titus he was ten. I don’t know that. He came up to here on me. How old is that?
+I told Aurel he was ten. I don’t know that. He came up to here on me. How old is that?
 
-@ILMIRIL (off)
+@IMORYN (off)
 I don’t know.
 
 [Close-up, static, 9s] Dro’zhan keeps his hand where it is, at the height of the boy.
@@ -289,32 +289,32 @@ I don’t know.
 @DRO’ZHAN
 Dro’zhan only wanted to get past.
 
-[Two-shot, static, 7s] Dro’zhan and Ilmiril sit on in the red light.
-> Two-shot, static. {DROZHAN} and {ILMIRIL}, on either side of a small fire in {CAMP}, sit on in the red light. Ember light from below, red moonlight on bare branches, two people unable to sleep.
+[Two-shot, static, 7s] Dro’zhan and Imoryn sit on in the red light.
+> Two-shot, static. {DROZHAN} and {IMORYN}, on either side of a small fire in {CAMP}, sit on in the red light. Ember light from below, red moonlight on bare branches, two people unable to sleep.
 
 @DRO’ZHAN
 You’re supposed to say something.
 
-@ILMIRIL
+@IMORYN
 I haven’t got anything.
 
 @DRO’ZHAN
-No. Titus hadn’t either.
+No. Aurel hadn’t either.
 
-[Close-up, static, 8s] Ilmiril gets up, comes round the fire and sits down beside him.
-> Close-up, static. {ILMIRIL}, by a small fire in {CAMP}, gets up, comes round the fire and sits down beside him. Ember light on her cheekbones, red moonlight behind, careful and lonely.
+[Close-up, static, 8s] Imoryn gets up, comes round the fire and sits down beside him.
+> Close-up, static. {IMORYN}, by a small fire in {CAMP}, gets up, comes round the fire and sits down beside him. Ember light on her cheekbones, red moonlight behind, careful and lonely.
 
-@ILMIRIL
+@IMORYN
 Go to sleep. I’ll take the watch.
 
 @DRO’ZHAN (off)
 I won’t sleep.
 
-@ILMIRIL
+@IMORYN
 No. I’ll stay up, though.
 
-[Wide shot, static, 10s] The two of them sit side by side in front of the fire. Titus snores. The red moon goes behind the branches.
-> Wide shot, static, from behind. {DROZHAN} and {ILMIRIL} sit side by side before a low fire in {CAMP}, not touching, not speaking. Behind them a sleeping man. Smoke, bare trees, a long silent kindness.
+[Wide shot, static, 10s] The two of them sit side by side in front of the fire. Aurel snores. The red moon goes behind the branches.
+> Wide shot, static, from behind. {DROZHAN} and {IMORYN} sit side by side before a low fire in {CAMP}, not touching, not speaking. Behind them a sleeping man. Smoke, bare trees, a long silent kindness.
 
 ## 3. EXT. WAYREST, THE SOUTH GATE. DAY
 
@@ -324,16 +324,16 @@ No. I’ll stay up, though.
 @RIVEN
 These are yours. Don’t fold them again, the ink’s only two days old.
 
-[Medium close-up, static, 9s] Titus holds his paper at arm’s length to read it.
-> Medium close-up, static. {TITUS} holds his paper at arm’s length to read it. Set in {WAYREST_ROAD}. Flat white daylight, cold breath, a dry leave-taking. Steady frame, background soft, breath and small gestures only.
+[Medium close-up, static, 9s] Aurel holds his paper at arm’s length to read it.
+> Medium close-up, static. {AUREL} holds his paper at arm’s length to read it. Set in {WAYREST_ROAD}. Flat white daylight, cold breath, a dry leave-taking. Steady frame, background soft, breath and small gestures only.
 
-@TITUS
+@AUREL
 You’re not coming in?
 
 @RIVEN (off)
 They know my face at that gate. What does it say?
 
-@TITUS
+@AUREL
 It says I’m a cooper.
 
 [Medium close-up, static, 6s] Riven looks him up and down.
@@ -348,10 +348,10 @@ And what’s Dro’zhan?
 @RIVEN
 A cook.
 
-[Medium close-up, static, 5s] Ilmiril puts her own paper away inside her cloak.
-> Medium close-up, static. {ILMIRIL} puts her own paper away inside her cloak. Set in {WAYREST_ROAD}. Flat white daylight, cold breath, a dry leave-taking. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 5s] Imoryn puts her own paper away inside her cloak.
+> Medium close-up, static. {IMORYN} puts her own paper away inside her cloak. Set in {WAYREST_ROAD}. Flat white daylight, cold breath, a dry leave-taking. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 What do we owe you, Master Sloane?
 
 @RIVEN (off)
@@ -369,10 +369,10 @@ That seal you showed me. We used to carry boxes for those people, my partner and
 @RIVEN
 You’ll be asking questions about them in there. If you hear who gives the orders for those boxes, I’d like his name. That’s what you owe me.
 
-[Medium close-up, static, 10s] Titus takes his time.
-> Medium close-up, static. {TITUS} takes his time. Set in {WAYREST_ROAD}. Grey sky behind, wet wool, nobody quite saying thank you. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 10s] Aurel takes his time.
+> Medium close-up, static. {AUREL} takes his time. Set in {WAYREST_ROAD}. Grey sky behind, wet wool, nobody quite saying thank you. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 What’ll you do with it?
 
 @RIVEN (off)
@@ -402,8 +402,8 @@ I’ll be late. Not that it matters. I’m a copyist, at the archives, and I’v
 @PELLAN
 Everything on the Dwemer. The dwarves, you know, the old ruins. All right, old machines, I can see that. But they’ve taken the moons as well.
 
-[Three-shot, static, 7s] Titus, Dro’zhan and Ilmiril take care not to look at one another.
-> Three-shot, static. {TITUS}, {DROZHAN} and {ILMIRIL} stand in line and take care not to look at one another. Set in {WAYREST_GATE}. White daylight under a dark arch, damp crowd behind, careful politeness.
+[Three-shot, static, 7s] Aurel, Dro’zhan and Imoryn take care not to look at one another.
+> Three-shot, static. {AUREL}, {DROZHAN} and {IMORYN} stand in line and take care not to look at one another. Set in {WAYREST_GATE}. White daylight under a dark arch, damp crowd behind, careful politeness.
 
 @DRO’ZHAN
 The moons.
@@ -417,19 +417,19 @@ Two whole shelves on the moons! What do they want with the moons?
 @OREN
 One of you talks. Name, trade, what you’ve come for.
 
-[Medium close-up, static, 9s] Ilmiril has her chin a little too high.
-> Medium close-up, static. {ILMIRIL} has her chin a little too high. Set in {WAYREST_GATE}. White daylight under a dark arch, damp crowd behind, careful politeness. Steady frame, background soft, breath and small gestures only.
+[Medium close-up, static, 9s] Imoryn has her chin a little too high.
+> Medium close-up, static. {IMORYN} has her chin a little too high. Set in {WAYREST_GATE}. White daylight under a dark arch, damp crowd behind, careful politeness. Steady frame, background soft, breath and small gestures only.
 
-@ILMIRIL
+@IMORYN
 Elwinde. I buy glass. These two work for me, a cook and a cooper.
 
 @OREN (off)
 A cooper. For glass?
 
-[Medium close-up, static, 4s] Ilmiril answers without a pause.
-> Medium close-up, static. {ILMIRIL} answers without a pause. Set in {WAYREST_GATE}. Damp cold, the arch dripping, the queue blurred behind. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 4s] Imoryn answers without a pause.
+> Medium close-up, static. {IMORYN} answers without a pause. Set in {WAYREST_GATE}. Damp cold, the arch dripping, the queue blurred behind. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 One packs it in barrels, with straw.
 
 [Medium close-up, static, 4s] Oren writes that down. It seems to please him.
@@ -438,16 +438,16 @@ One packs it in barrels, with straw.
 @OREN
 Barrels, with straw. Cooper’s name?
 
-[Close-up, slow push in, 6s] Titus has the paper in his hand and has forgotten all of it but the first word.
-> Close-up, slow push in. {TITUS} holds a folded paper and stares ahead, trying to remember something. Set in {WAYREST_GATE}. Damp cold, the arch dripping, the queue blurred behind. The camera does not move, the face slightly off center.
+[Close-up, slow push in, 6s] Aurel has the paper in his hand and has forgotten all of it but the first word.
+> Close-up, slow push in. {AUREL} holds a folded paper and stares ahead, trying to remember something. Set in {WAYREST_GATE}. Damp cold, the arch dripping, the queue blurred behind. The camera does not move, the face slightly off center.
 
-@TITUS
+@AUREL
 Marcus.
 
 @OREN (off)
 Marcus what?
 
-@TITUS
+@AUREL
 Brand.
 
 [Medium close-up, static, 6s] Oren turns the paper round on the table with one fingertip, and for the first time he looks up.
@@ -456,10 +456,10 @@ Brand.
 @OREN
 It’s Brann, here.
 
-[Medium close-up, static, 5s] Titus holds his look.
-> Medium close-up, static. {TITUS} holds his look. Set in {WAYREST_GATE}. Damp cold, the arch dripping, the queue blurred behind. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 5s] Aurel holds his look.
+> Medium close-up, static. {AUREL} holds his look. Set in {WAYREST_GATE}. Damp cold, the arch dripping, the queue blurred behind. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 Brann. I don’t read much. I knew a Marcus, that’s all.
 
 [Medium close-up, static, 8s] Oren considers the big man, then the length of the line behind him.
@@ -471,13 +471,13 @@ I’ve had this book eleven years. I don’t mind what people tell me. I just ca
 [Insert, static, 5s] His pen writes the name as it is on the paper, and then, after it, two more small words.
 > Insert, static. A pen in a fingerless glove moves across a huge ruled register, adding two small words after a line of writing. Set in {WAYREST_GATE}. Damp cold, the arch dripping, the queue blurred behind.
 
-[Two-shot, slow tracking, 7s] Titus and Dro’zhan come out of the arch into the street, not walking too fast.
-> Two-shot, slow tracking. {TITUS} and {DROZHAN} come out of the arch into the street, not walking too fast. Set in {WAYREST_GATE}. White daylight under a dark arch, damp crowd behind, careful politeness.
+[Two-shot, slow tracking, 7s] Aurel and Dro’zhan come out of the arch into the street, not walking too fast.
+> Two-shot, slow tracking. {AUREL} and {DROZHAN} come out of the arch into the street, not walking too fast. Set in {WAYREST_GATE}. White daylight under a dark arch, damp crowd behind, careful politeness.
 
 @DRO’ZHAN
 He put something next to you. I read it upside down.
 
-@TITUS
+@AUREL
 What?
 
 @DRO’ZHAN
@@ -515,10 +515,10 @@ I had some papers stolen. Family letters, they’re worth nothing to anybody. My
 @VAELOR
 They’re in an old language, so whoever’s got them will need somebody to read them. If you hear of anyone like that, I’d be so grateful.
 
-[Medium close-up, static, 8s] Titus eats, his eyes on his bowl.
-> Medium close-up, static. {TITUS} eats stew with his eyes on his bowl, giving nothing. Set in {DARK_LANTERN}. Low amber lantern light, rain on the glass, friendly and not safe. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 8s] Aurel eats, his eyes on his bowl.
+> Medium close-up, static. {AUREL} eats stew with his eyes on his bowl, giving nothing. Set in {DARK_LANTERN}. Low amber lantern light, rain on the glass, friendly and not safe. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 We only got here today.
 
 @VAELOR (off)
@@ -566,10 +566,10 @@ The... There’s just the one. I don’t know what it’s called.
 @VAELOR
 And you, madam? I hope you’ll forgive the question. One gets so homesick. Where are your people?
 
-[Medium close-up, static, 6s] Ilmiril looks at her spoon, and what comes out is a farm girl’s voice, slow and flat.
-> Medium close-up, static. {ILMIRIL} looks at her spoon and answers slowly, her shoulders dropped like a farm girl’s. Set in {DARK_LANTERN}. Lantern light, a face kept carefully stupid, fear underneath. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 6s] Imoryn looks at her spoon, and what comes out is a farm girl’s voice, slow and flat.
+> Medium close-up, static. {IMORYN} looks at her spoon and answers slowly, her shoulders dropped like a farm girl’s. Set in {DARK_LANTERN}. Lantern light, a face kept carefully stupid, fear underneath. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 Up the back of Auridon, sir. We’ve goats. I never saw Alinor. Is it nice?
 
 [Medium close-up, static, 4s] Vaelor looks at her a moment longer than he needs to.
@@ -581,10 +581,10 @@ It’s very clean.
 [Medium shot, static, 6s] When they have gone up, Vaelor moves the lamp a little closer, opens his notebook and writes one line.
 > Medium shot, static. Alone at a table with empty bowls, {VAELOR} moves the lamp closer, opens his notebook and writes one line. Set in {DARK_LANTERN}. Warm lantern light, a lovely smile, eyes that miss nothing.
 
-[Medium close-up, static, 9s] Ilmiril has stopped on the dark stairs, one hand on the wall.
-> Medium close-up, static. {ILMIRIL} stops on dark wooden stairs, one hand on the wall, whispering. Set in {DARK_LANTERN}. Half in shadow, hands still, listening to every word. Long lens, dark background, skin texture and tired eyes.
+[Medium close-up, static, 9s] Imoryn has stopped on the dark stairs, one hand on the wall.
+> Medium close-up, static. {IMORYN} stops on dark wooden stairs, one hand on the wall, whispering. Set in {DARK_LANTERN}. Half in shadow, hands still, listening to every word. Long lens, dark background, skin texture and tired eyes.
 
-@ILMIRIL (whispering)
+@IMORYN (whispering)
 There’s a school for that. They teach you to ask where a person’s from as if you were asking after a cold.
 
 [Medium close-up, static, 5s] Dro’zhan is two steps below her.
@@ -593,7 +593,7 @@ There’s a school for that. They teach you to ask where a person’s from as if
 @DRO’ZHAN (whispering)
 I liked him.
 
-@ILMIRIL (whispering)
+@IMORYN (whispering)
 You’re meant to.
 
 @DRO’ZHAN (whispering)
@@ -602,16 +602,16 @@ I said the ferry.
 [High angle, static, 6s] Morning. A line of wet footprints crosses the floor from the locked back door and stops at the foot of the stairs.
 > High angle, static. A line of small wet footprints crosses a scrubbed wooden floor from a bolted back door and stops at the foot of a staircase. Set in {DARK_LANTERN}. Early grey light through shutters, wet floor, something not right.
 
-[Two-shot, static, 5s] Bren goes on mopping them up as Titus comes down with his boots in his hand.
-> Two-shot, static. {BREN} mops up wet footprints while {TITUS} stands on the last stair with his boots in his hand. Set in {DARK_LANTERN}. Early grey light, a mop bucket, a man who does not want to talk about it.
+[Two-shot, static, 5s] Bren goes on mopping them up as Aurel comes down with his boots in his hand.
+> Two-shot, static. {BREN} mops up wet footprints while {AUREL} stands on the last stair with his boots in his hand. Set in {DARK_LANTERN}. Early grey light, a mop bucket, a man who does not want to talk about it.
 
-@TITUS
+@AUREL
 What’s that?
 
 @BREN
 It’s a leak.
 
-@TITUS
+@AUREL
 It’s got toes.
 
 [Medium close-up, static, 4s] Bren wrings out the mop and says nothing for a while.
@@ -667,8 +667,8 @@ That’s flour.
 @BARBER
 I don’t know how that got there.
 
-[Low angle, static, 6s] The archives of Wayrest, a tall narrow building with a closed door. Titus knocks for the third time. On the top floor a curtain moves.
-> Low angle, static. Seen from the pavement, {TITUS} knocks at the closed door of a tall narrow stone building. On its top floor a curtain twitches and falls back. Set in {WAYREST_STREET}. White light, a dripping gutter, nobody trusting anybody.
+[Low angle, static, 6s] The archives of Wayrest, a tall narrow building with a closed door. Aurel knocks for the third time. On the top floor a curtain moves.
+> Low angle, static. Seen from the pavement, {AUREL} knocks at the closed door of a tall narrow stone building. On its top floor a curtain twitches and falls back. Set in {WAYREST_STREET}. White light, a dripping gutter, nobody trusting anybody.
 
 [Medium shot, static, 6s] Pip is sitting on the next doorstep, sorting letters.
 > Medium shot, static. {PIP} sits on a doorstep with his chin on his knees, sorting letters, and speaks without lifting his head. Set in {WAYREST_STREET}. Flat daylight, damp street behind, whispered business.
@@ -676,10 +676,10 @@ I don’t know how that got there.
 @PIP
 They’ll tell you she’s traveling. She had a meat pie yesterday. I took it up.
 
-[Medium close-up, static, 7s] Titus turns round.
-> Medium close-up, static. {TITUS} turns round. Set in {WAYREST_STREET}. White light, a dripping gutter, nobody trusting anybody. The camera does not move, the face slightly off center. Steady frame, background soft, breath and small gestures only.
+[Medium close-up, static, 7s] Aurel turns round.
+> Medium close-up, static. {AUREL} turns round. Set in {WAYREST_STREET}. White light, a dripping gutter, nobody trusting anybody. The camera does not move, the face slightly off center. Steady frame, background soft, breath and small gestures only.
 
-@TITUS
+@AUREL
 Took it up to who?
 
 @PIP (off)
@@ -691,10 +691,10 @@ Mistress Fairmont. I went back for the dish.
 @PIP
 This is for you. It’s two septims. It’s from Nahla, she’s got the bookshop, behind the candles.
 
-[Medium close-up, static, 5s] Ilmiril turns the letter over. The seal is broken in two.
-> Medium close-up, static. {ILMIRIL} turns over a letter whose wax seal is broken in two. Set in {WAYREST_STREET}. White light, a dripping gutter, nobody trusting anybody. Long lens, dark background, skin texture and tired eyes.
+[Medium close-up, static, 5s] Imoryn turns the letter over. The seal is broken in two.
+> Medium close-up, static. {IMORYN} turns over a letter whose wax seal is broken in two. Set in {WAYREST_STREET}. White light, a dripping gutter, nobody trusting anybody. Long lens, dark background, skin texture and tired eyes.
 
-@ILMIRIL
+@IMORYN
 This has been opened.
 
 @PIP (off)
@@ -711,16 +711,16 @@ She’ll get Mistress Fairmont to see you, if you fetch a book first. A girl’s
 [Wide shot, static, 6s] A narrow market street. Sera stands at the corner with a book under her arm. People step round her. She does not move.
 > Wide shot, static. On the corner of a market street, {SERA} stands rigid while people step round her. Set in {FISH_STREET}. Passersby, dripping awning, an ordinary street with something wrong in it.
 
-[Two-shot, static, 9s] Ilmiril stops beside Sera and looks at the oysters.
-> Two-shot, static. {ILMIRIL} stops beside {SERA} at a stall and looks at the oysters instead of at her. Set in {FISH_STREET}. Grey daylight, fish scales, voices kept very low. Steady frame, background soft, breath and small gestures only.
+[Two-shot, static, 9s] Imoryn stops beside Sera and looks at the oysters.
+> Two-shot, static. {IMORYN} stops beside {SERA} at a stall and looks at the oysters instead of at her. Set in {FISH_STREET}. Grey daylight, fish scales, voices kept very low. Steady frame, background soft, breath and small gestures only.
 
-@ILMIRIL
+@IMORYN
 Are you Sera Linne? Nahla sent me about a book.
 
 @SERA
 Please don’t turn round.
 
-@ILMIRIL
+@IMORYN
 I wasn’t going to.
 
 [Medium close-up, static, 10s] Sera hardly moves her lips.
@@ -735,7 +735,7 @@ There’s a man at the fish. He was there when I went out. He’s been holding t
 @SERA
 That’s my house, the green one. It’s twenty steps. I’ve been standing here, and I can’t do it.
 
-@ILMIRIL (off)
+@IMORYN (off)
 What does he want with you?
 
 [Medium close-up, static, 12s] Sera holds the book tighter.
@@ -750,31 +750,31 @@ Nothing. He wants my master to look out of the window and see him. Master Marell
 @SERA
 He’s seventy-five, and he goes slowly when he’s frightened. So they have me followed. It makes him quicker.
 
-[Close-up, static, 6s] Ilmiril looks at the wet slate in front of her. She thinks about it for some time.
-> Close-up, static. {ILMIRIL} looks down at the wet slate of the stall in front of her, deciding something she does not like. Set in {FISH_STREET}. Cold light, chin raised, disgust kept out of sight.
+[Close-up, static, 6s] Imoryn looks at the wet slate in front of her. She thinks about it for some time.
+> Close-up, static. {IMORYN} looks down at the wet slate of the stall in front of her, deciding something she does not like. Set in {FISH_STREET}. Cold light, chin raised, disgust kept out of sight.
 
-@ILMIRIL
+@IMORYN
 Stay here, please.
 
-[Medium shot, static, 6s] Ilmiril pushes back her hood so that her ears can be seen, and stands up very straight.
-> Medium shot, static. {ILMIRIL} pushes back her hood, uncovering her long pointed ears, and stands up very straight in the crowd. Set in {FISH_STREET}. Grey daylight on a hard proud face, an old voice put on like a coat.
+[Medium shot, static, 6s] Imoryn pushes back her hood so that her ears can be seen, and stands up very straight.
+> Medium shot, static. {IMORYN} pushes back her hood, uncovering her long pointed ears, and stands up very straight in the crowd. Set in {FISH_STREET}. Grey daylight on a hard proud face, an old voice put on like a coat.
 
-[Medium shot, slow tracking, 6s] Ilmiril walks across the street, and people get out of her way.
-> Medium shot, slow tracking. {ILMIRIL} walks straight across a crowded wet street, and people step out of her way without knowing why. Set in {FISH_STREET}. Cold light, chin raised, disgust kept out of sight.
+[Medium shot, slow tracking, 6s] Imoryn walks across the street, and people get out of her way.
+> Medium shot, slow tracking. {IMORYN} walks straight across a crowded wet street, and people step out of her way without knowing why. Set in {FISH_STREET}. Cold light, chin raised, disgust kept out of sight.
 
-[Over-the-shoulder shot, static, 6s] Ilmiril stops in front of the man with the fish. She does not greet him.
-> Over-the-shoulder shot, static. Over the shoulder of {ILMIRIL}, {FISH_WATCHER} sees her and pulls his heels together. Set in {FISH_STREET}. Grey daylight, fish scales, voices kept very low. Steady frame, background soft, breath and small gestures only.
+[Over-the-shoulder shot, static, 6s] Imoryn stops in front of the man with the fish. She does not greet him.
+> Over-the-shoulder shot, static. Over the shoulder of {IMORYN}, {FISH_WATCHER} sees her and pulls his heels together. Set in {FISH_STREET}. Grey daylight, fish scales, voices kept very low. Steady frame, background soft, breath and small gestures only.
 
-@ILMIRIL
+@IMORYN
 Report.
 
-[Close-up, static, 10s] Ilmiril speaks quietly, and does not blink.
-> Close-up, static. {ILMIRIL} speaks quietly, and does not blink. Set in {FISH_STREET}. Cold light, chin raised, disgust kept out of sight. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+[Close-up, static, 10s] Imoryn speaks quietly, and does not blink.
+> Close-up, static. {IMORYN} speaks quietly, and does not blink. Set in {FISH_STREET}. Cold light, chin raised, disgust kept out of sight. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
 @MAN WITH THE FISH (off)
 Madam?
 
-@ILMIRIL
+@IMORYN
 You’ve been holding that fish for half an hour. The whole street has seen you. I should like your report now.
 
 [Medium close-up, static, 10s] The man with the fish stands to attention.
@@ -783,19 +783,19 @@ You’ve been holding that fish for half an hour. The whole street has seen you.
 @MAN WITH THE FISH
 She went out at eight, madam. The bookbinder, then the well. She hasn’t gone home. I was told to wait until she did.
 
-[Close-up, static, 5s] Ilmiril lets a moment go by.
-> Close-up, static. {ILMIRIL} stands silent with her chin raised, looking down her nose. Set in {FISH_STREET}. Cold light, chin raised, disgust kept out of sight. The camera does not move, the face slightly off center. Steady frame, background soft, breath and small gestures only.
+[Close-up, static, 5s] Imoryn lets a moment go by.
+> Close-up, static. {IMORYN} stands silent with her chin raised, looking down her nose. Set in {FISH_STREET}. Cold light, chin raised, disgust kept out of sight. The camera does not move, the face slightly off center. Steady frame, background soft, breath and small gestures only.
 
-@ILMIRIL
+@IMORYN
 By whom?
 
 @MAN WITH THE FISH (off)
 By the inquisitor, madam. Master Syllandil.
 
-[Medium close-up, static, 10s] Ilmiril looks at a button of his coat as though it were dirty.
-> Medium close-up, static. {ILMIRIL} looks at a button of his coat as though it were dirty. Set in {FISH_STREET}. Grey daylight on a hard proud face, an old voice put on like a coat.
+[Medium close-up, static, 10s] Imoryn looks at a button of his coat as though it were dirty.
+> Medium close-up, static. {IMORYN} looks at a button of his coat as though it were dirty. Set in {FISH_STREET}. Grey daylight on a hard proud face, an old voice put on like a coat.
 
-@ILMIRIL
+@IMORYN
 Go down to the harbor. There’s a ship from Alinor coming in, and nobody there who can count crates. You can do that, I suppose.
 
 [Medium shot, static, 6s] The man with the fish bows, finds that he is still holding the mackerel, puts it down and goes.
@@ -804,13 +804,13 @@ Go down to the harbor. There’s a ship from Alinor coming in, and nobody there 
 @MAN WITH THE FISH
 At once, madam.
 
-[Two-shot, static, 7s] Ilmiril comes back to Sera, who has taken half a step away from her.
-> Two-shot, static. {ILMIRIL} comes back to {SERA}, who has taken half a step away from her, both of them pale. Set in {FISH_STREET}. Grey daylight, fish scales, voices kept very low.
+[Two-shot, static, 7s] Imoryn comes back to Sera, who has taken half a step away from her.
+> Two-shot, static. {IMORYN} comes back to {SERA}, who has taken half a step away from her, both of them pale. Set in {FISH_STREET}. Grey daylight, fish scales, voices kept very low.
 
 @SERA
 You sounded like them.
 
-@ILMIRIL
+@IMORYN
 I know. We learned it at school. Everybody did.
 
 [Close-up on hands, static, 6s] Sera takes hold of the elf’s sleeve. Both hands are shaking.
@@ -828,17 +828,17 @@ It’s the last bed. You carry water and you change those. Do you snore?
 @MAREN
 You’re not the first elf I’ve had today. There was a young man, very nice. He asked if I’d treated any burns.
 
-[Medium close-up, static, 12s] Ilmiril stops buttoning her cloak.
-> Medium close-up, static. {ILMIRIL} stops buttoning her cloak. Set in {MARA_INFIRMARY}. Grey daylight on a hard proud face, an old voice put on like a coat. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 12s] Imoryn stops buttoning her cloak.
+> Medium close-up, static. {IMORYN} stops buttoning her cloak. Set in {MARA_INFIRMARY}. Grey daylight on a hard proud face, an old voice put on like a coat. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 What did you tell him?
 
 @MAREN (off)
 I gave him three names. They all died last winter. He’ll find the graves in the end, so you haven’t got long.
 
-[Two-shot, static, 12s] Sera holds the book out to Ilmiril.
-> Two-shot, static. {SERA} holds the book out to {ILMIRIL}. Set in {MARA_INFIRMARY}. Small lamp, white wall, a tired and careful voice. The camera does not move, the face slightly off center.
+[Two-shot, static, 12s] Sera holds the book out to Imoryn.
+> Two-shot, static. {SERA} holds the book out to {IMORYN}. Set in {MARA_INFIRMARY}. Small lamp, white wall, a tired and careful voice. The camera does not move, the face slightly off center.
 
 @SERA
 My master’s to be ready tomorrow, after dark. Four chairs. There’s a loose board in the attic, by the chimney. I used to listen if he was still breathing.
@@ -851,10 +851,10 @@ My master’s to be ready tomorrow, after dark. Four chairs. There’s a loose b
 @BETTA
 If it’s a debt, I’m in front of you. It’s three months.
 
-@TITUS (off)
+@AUREL (off)
 It’s not a debt.
 
-[Medium shot, static, 12s] Betta looks at Ilmiril’s ears, at Dro’zhan’s, at Titus’s boots.
+[Medium shot, static, 12s] Betta looks at Imoryn’s ears, at Dro’zhan’s, at Aurel’s boots.
 > Medium shot, static. {LANDLADY} looks her visitors over from ears to boots, her candle raised. Set in {CANDLE_STAIR}. Weak candlelight, wax everywhere, rent overdue. Long lens, dark background, skin texture and tired eyes.
 
 @BETTA
@@ -878,10 +878,10 @@ Which of you is Ammar?
 @CELINNE
 She said people had come from Ammar. Is he on the stairs? He’s got a bad hip, somebody should go down and...
 
-[Medium close-up, static, 9s] Titus wipes the rain off his face with one hand and gets it said.
-> Medium close-up, static. {TITUS} wipes the rain off his face with one hand and gets it said. Set in {NAHLA_SHOP}. Candlelight, heavy hands, each word an effort. Long lens, dark background, skin texture and tired eyes.
+[Medium close-up, static, 9s] Aurel wipes the rain off his face with one hand and gets it said.
+> Medium close-up, static. {AUREL} wipes the rain off his face with one hand and gets it said. Set in {NAHLA_SHOP}. Candlelight, heavy hands, each word an effort. Long lens, dark background, skin texture and tired eyes.
 
-@TITUS
+@AUREL
 He’s not with us. He asked me to write to you.
 
 @CELINNE (off)
@@ -902,10 +902,10 @@ I’ll be in the shop. If I cough, you go out by the coal door.
 [Close-up on hands, static, 8s] Celinne sets out cups. One, two, three, four. She looks at them, and adds one more, and pours all five.
 > Close-up on hands, static. The thin careful hands of an old woman set out four small cups on a round table, hesitate, add a fifth and pour tea in all of them. Set in {NAHLA_SHOP}. One candle, walls of old books, a voice kept low.
 
-[Medium close-up, static, 8s] Titus holds a tiny cup in both hands.
-> Medium close-up, static. {TITUS} holds a tiny cup in both hands. Set in {NAHLA_SHOP}. Candlelight, heavy hands, each word an effort. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 8s] Aurel holds a tiny cup in both hands.
+> Medium close-up, static. {AUREL} holds a tiny cup in both hands. Set in {NAHLA_SHOP}. Candlelight, heavy hands, each word an effort. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 It was a crossbow. We’d got him out of the prison. It was in the morning, on a hill.
 
 [Medium close-up, static, 5s] Celinne frowns at him, as at a mistake on a page.
@@ -914,7 +914,7 @@ It was a crossbow. We’d got him out of the prison. It was in the morning, on a
 @CELINNE
 What prison?
 
-@TITUS (off)
+@AUREL (off)
 He was in prison. For a year.
 
 [Medium close-up, static, 7s] Celinne shakes her head several times.
@@ -923,10 +923,10 @@ He was in prison. For a year.
 @CELINNE
 No. No, he’d moved. He wrote to me. He said, I’ve moved to a smaller room.
 
-[Medium close-up, static, 4s] Ilmiril speaks gently.
-> Medium close-up, static. {ILMIRIL} speaks gently. Set in {NAHLA_SHOP}. One candle, walls of old books, a voice kept low. Steady frame, background soft, breath and small gestures only. Long lens, dark background, skin texture and tired eyes.
+[Medium close-up, static, 4s] Imoryn speaks gently.
+> Medium close-up, static. {IMORYN} speaks gently. Set in {NAHLA_SHOP}. One candle, walls of old books, a voice kept low. Steady frame, background soft, breath and small gestures only. Long lens, dark background, skin texture and tired eyes.
 
-@ILMIRIL
+@IMORYN
 We were all with him. He wasn’t alone.
 
 [Medium close-up, static, 11s] Celinne moves the fifth cup a little to the left.
@@ -935,22 +935,22 @@ We were all with him. He wasn’t alone.
 @CELINNE
 Good. That’s good. He’s shy, you know. He told me I’d got something wrong, on page forty, and he apologized for a page and a half.
 
-[Medium close-up, static, 11s] Titus forces himself to ask.
-> Medium close-up, static. {TITUS} grips his own knees and raises his head to speak. Set in {NAHLA_SHOP}. One candle, a big man too large for the chair, ashamed of his news. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 11s] Aurel forces himself to ask.
+> Medium close-up, static. {AUREL} grips his own knees and raises his head to speak. Set in {NAHLA_SHOP}. One candle, a big man too large for the chair, ashamed of his news. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 What was his other name? We put stones on him. We didn’t know what to say.
 
 @CELINNE (off)
 Al-Rihad. Ammar al-Rihad. It’s a small a.
 
-[Medium close-up, static, 6s] Titus says it under his breath, to learn it.
-> Medium close-up, static. {TITUS} says it under his breath, to learn it. Set in {NAHLA_SHOP}. Candlelight, heavy hands, each word an effort. The camera does not move, the face slightly off center.
+[Medium close-up, static, 6s] Aurel says it under his breath, to learn it.
+> Medium close-up, static. {AUREL} says it under his breath, to learn it. Set in {NAHLA_SHOP}. Candlelight, heavy hands, each word an effort. The camera does not move, the face slightly off center.
 
-@TITUS
+@AUREL
 Al-Rihad. With a small a.
 
-[Close-up on hands, static, 8s] Titus puts half of a little notched stick on the table. Her fingers take the same thing out of her collar, on a string, and set one half against the other. They close without a gap.
+[Close-up on hands, static, 8s] Aurel puts half of a little notched stick on the table. Her fingers take the same thing out of her collar, on a string, and set one half against the other. They close without a gap.
 > Close-up on hands, static. Thin old fingers bring together the two halves of a small notched yellow bone stick on a wooden table by candlelight until they meet without a gap. Set in {NAHLA_SHOP}. One candle, walls of old books, a voice kept low.
 
 [Medium close-up, static, 10s] Celinne does not lift her finger from the stick.
@@ -959,7 +959,7 @@ Al-Rihad. With a small a.
 @CELINNE
 It’s what bookkeepers do. You split it, and each one keeps his half, so nobody can say later that it was a different sum.
 
-[Medium shot, static, 6s] Titus puts the leather case on the table. Celinne sees the seal, three eagle feathers. She gets up and locks the door.
+[Medium shot, static, 6s] Aurel puts the leather case on the table. Celinne sees the seal, three eagle feathers. She gets up and locks the door.
 > Medium shot, static. {CELINNE} stands up from the table, where {CASE} lies by the candle, and turns the key in the door. Set in {NAHLA_SHOP}. One candle, upright and buttoned to the chin, holding on to good manners.
 
 [Close-up, slow push in, 7s] Celinne reads. She turns a page, goes back, and turns it again. Her lips move with the figures.
@@ -980,7 +980,7 @@ It’s one machine, he’s right about that. It must be enormous. Copper pipe, b
 @CELINNE
 That’s a workshop of theirs. The Hollow Brass. It’s up in the mountains, two days from here. You’d start from Milestone Seven.
 
-@TITUS (off)
+@AUREL (off)
 Where’s that?
 
 [Medium close-up, static, 10s] Celinne folds her hands.
@@ -1015,8 +1015,8 @@ I have now read it. I don’t believe I’ll go home tonight.
 
 ## 8. INT. THE ATTIC ON BOOKBINDERS’ ROW. NIGHT
 
-[Wide shot, static, 6s] The next evening. Under the roof, Titus, Dro’zhan and Ilmiril lie on their stomachs around a loose board. Light comes up through the gap.
-> Wide shot, static. {TITUS}, {DROZHAN} and {ILMIRIL} lie on their stomachs on dusty boards around a narrow gap from which lamplight rises. Set in {ATTIC}. Dust, cobwebs, light from below on hidden faces.
+[Wide shot, static, 6s] The next evening. Under the roof, Aurel, Dro’zhan and Imoryn lie on their stomachs around a loose board. Light comes up through the gap.
+> Wide shot, static. {AUREL}, {DROZHAN} and {IMORYN} lie on their stomachs on dusty boards around a narrow gap from which lamplight rises. Set in {ATTIC}. Dust, cobwebs, light from below on hidden faces.
 
 [Overhead shot, static, 7s] Below, a table, a lamp and four chairs. Syllandil is squaring a pile of papers. The young elf from the inn stands by the door with his notebook.
 > Overhead shot, static. {SYLLANDIL} squares a pile of papers at a lamp-lit table while a young elf in a brown coat stands by the door with a notebook. Set in {BINDERS_ROOM}. Lamplight on black robes, a glass nobody touches.
@@ -1099,8 +1099,8 @@ I’m sure it’s only slow work.
 [Medium close-up, static, 6s] Cassian puts the money in his pocket. He keeps his hand there.
 > Medium close-up, static. {CASSIAN} puts a small purse in his pocket and keeps his hand there, unhappy. Set in {BINDERS_ROOM}. Lamplight on a polished table, politeness with something under it. The camera does not move, the face slightly off center.
 
-[Close-up, handheld, 5s] Titus shifts his elbow. A thread of dust runs down through the gap.
-> Close-up, handheld. {TITUS} shifts his elbow on the boards, and a thread of dust slides through the crack in front of his face. Set in {ATTIC}. One lamp, books in the shadows, courteous voices.
+[Close-up, handheld, 5s] Aurel shifts his elbow. A thread of dust runs down through the gap.
+> Close-up, handheld. {AUREL} shifts his elbow on the boards, and a thread of dust slides through the crack in front of his face. Set in {ATTIC}. One lamp, books in the shadows, courteous voices.
 
 [Insert, static, 5s] It settles on the open notebook, a little grey line across the page.
 > Insert, static. A thin thread of grey dust falls from above and settles in a line across the open page of a small leather notebook. Set in {BINDERS_ROOM}. Lamplight on a polished table, politeness with something under it.
@@ -1113,8 +1113,8 @@ I think we’ve got all we need for tonight, sir.
 
 ## 9. EXT. A TAVERN YARD. NIGHT
 
-[Wide shot, static, 6s] Nahla’s back room, past midnight. Titus and Ilmiril sleep on the floor. Celinne has gone to sleep at the table over her copying, with the pen in her hand.
-> Wide shot, static. {TITUS} and {ILMIRIL} sleep on the floor between stacks of books while {CELINNE} sleeps at the table over her copying, pen in hand. Set in {NAHLA_SHOP}. The candle almost out, rain outside, a thief awake.
+[Wide shot, static, 6s] Nahla’s back room, past midnight. Aurel and Imoryn sleep on the floor. Celinne has gone to sleep at the table over her copying, with the pen in her hand.
+> Wide shot, static. {AUREL} and {IMORYN} sleep on the floor between stacks of books while {CELINNE} sleeps at the table over her copying, pen in hand. Set in {NAHLA_SHOP}. The candle almost out, rain outside, a thief awake.
 
 [Close-up, slow push in, 6s] Dro’zhan is awake. He is looking at the papers.
 > Close-up, slow push in. {DROZHAN} sits awake in the dark, his large eyes fixed on a bundle of papers beside a candle. Set in {NAHLA_SHOP}. One low candle, sleeping breath, a bad idea growing.
@@ -1377,49 +1377,49 @@ Yes. I was told that too. Come down, Sandil. It’s wet.
 [Close-up on hands, static, 7s] She picks up the pardon, wipes the rain off it with her sleeve, and puts it back inside her cloak.
 > Close-up, static. The golden hands of {LARETHIL_PLAIN} pick up a folded document from a wet bench in {TAVERN_YARD}, wipe rain from it with a sleeve and slide it inside her cloak. One lantern, fine rain, an odd carefulness.
 
-[Medium shot, static, 8s] Dro’zhan stands over Titus, soaked.
+[Medium shot, static, 8s] Dro’zhan stands over Aurel, soaked.
 > Medium shot, static. {DROZHAN}, soaked and out of breath, shakes a big sleeping man on the floor by the shoulder. Set in {NAHLA_SHOP}. One lantern, fine rain dripping from the eave, wanting and shame.
 
 @DRO’ZHAN
 Get up. Get up, there’s elves. It’s the woman from the kitchen.
 
-@TITUS (off)
+@AUREL (off)
 Where?
 
 @DRO’ZHAN
 At the tavern.
 
-[Medium close-up, static, 9s] Titus sits up.
-> Medium close-up, static. {TITUS} sits up on the floor among fallen books, a blanket round his legs, blinking up at someone. Set in {NAHLA_SHOP}. Low candle, wet fur, the truth said fast.
+[Medium close-up, static, 9s] Aurel sits up.
+> Medium close-up, static. {AUREL} sits up on the floor among fallen books, a blanket round his legs, blinking up at someone. Set in {NAHLA_SHOP}. Low candle, wet fur, the truth said fast.
 
-@TITUS
+@AUREL
 How do you know she’s at the tavern?
 
 @DRO’ZHAN (off)
 I went to sell the papers.
 
-@TITUS
+@AUREL
 How much?
 
 @DRO’ZHAN (off)
 A pardon. For me.
 
-[Close-up, static, 6s] Ilmiril has woken. She has heard it. She says nothing at all.
-> Close-up, static. {ILMIRIL} lies awake on her side under her cloak, eyes open in the dark, listening. Set in {NAHLA_SHOP}. One candle, rain on the roof, slow understanding. Steady frame, background soft, breath and small gestures only.
+[Close-up, static, 6s] Imoryn has woken. She has heard it. She says nothing at all.
+> Close-up, static. {IMORYN} lies awake on her side under her cloak, eyes open in the dark, listening. Set in {NAHLA_SHOP}. One candle, rain on the roof, slow understanding. Steady frame, background soft, breath and small gestures only.
 
 [Medium close-up, static, 6s] Dro’zhan takes the bundle out of his coat and holds it out at arm’s length.
 > Medium close-up, static. {DROZHAN} takes the bundle out of his coat and holds it out at arm’s length. Set in {NAHLA_SHOP}. Lantern light, wet fur, a man arguing with himself. Long lens, dark background, skin texture and tired eyes.
 
-@TITUS (off)
+@AUREL (off)
 Is it wet?
 
 @DRO’ZHAN
 No.
 
-[Medium close-up, static, 4s] Titus takes it, and reaches for his boots.
-> Medium close-up, static. {TITUS} takes it, and reaches for his boots. Set in {NAHLA_SHOP}. One candle, rain on the roof, slow understanding. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 4s] Aurel takes it, and reaches for his boots.
+> Medium close-up, static. {AUREL} takes it, and reaches for his boots. Set in {NAHLA_SHOP}. One candle, rain on the roof, slow understanding. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 Mistress Fairmont. How long do you need?
 
 [Medium close-up, static, 6s] Celinne has ink on her cheek. She looks under the table.
@@ -1428,13 +1428,13 @@ Mistress Fairmont. How long do you need?
 @CELINNE
 A minute. I can’t go out without my shoes. Where are my shoes?
 
-[Wide shot, static, 6s] An alley, rain. Titus, Dro’zhan and Ilmiril hurry the old woman along between them. A whistle. Lanterns turn the corner ahead.
-> Wide shot, static. {TITUS}, {DROZHAN} and {ILMIRIL} hurry a white-haired woman along a wet alley as lanterns turn the far corner. Set in {WAYREST_ALLEY}. Running gutters, swinging lanterns, wet black slate, a whistle.
+[Wide shot, static, 6s] An alley, rain. Aurel, Dro’zhan and Imoryn hurry the old woman along between them. A whistle. Lanterns turn the corner ahead.
+> Wide shot, static. {AUREL}, {DROZHAN} and {IMORYN} hurry a white-haired woman along a wet alley as lanterns turn the far corner. Set in {WAYREST_ALLEY}. Running gutters, swinging lanterns, wet black slate, a whistle.
 
-[Medium close-up, static, 6s] Titus puts the leather case into Celinne’s arms and turns her round by the shoulders.
-> Medium close-up, static. {TITUS} pushes a flat leather case into the arms of an old woman and turns her away from the light. Set in {WAYREST_ALLEY}. Wet stone, a small flame, hurried whispers.
+[Medium close-up, static, 6s] Aurel puts the leather case into Celinne’s arms and turns her round by the shoulders.
+> Medium close-up, static. {AUREL} pushes a flat leather case into the arms of an old woman and turns her away from the light. Set in {WAYREST_ALLEY}. Wet stone, a small flame, hurried whispers.
 
-@TITUS
+@AUREL
 Take her back. Go on. I’ll be along.
 
 [Medium close-up, static, 7s] Lysa is standing in a back door in a man’s coat over her nightgown. She has seen people run before.
@@ -1452,8 +1452,8 @@ There’s a young man comes round asking me for faces. What shall I say you look
 @DRO’ZHAN
 Tall.
 
-[Low angle, static, 6s] Titus walks toward the lanterns with his hands open. The watch stop in front of him.
-> Low angle, static. {TITUS} walks toward the light with his hands open, and {WATCHMEN} stop in front of him. Set in {WAYREST_ALLEY}. Rain, lantern light coming closer, no time. Steady frame, background soft, breath and small gestures only.
+[Low angle, static, 6s] Aurel walks toward the lanterns with his hands open. The watch stop in front of him.
+> Low angle, static. {AUREL} walks toward the light with his hands open, and {WATCHMEN} stop in front of him. Set in {WAYREST_ALLEY}. Rain, lantern light coming closer, no time. Steady frame, background soft, breath and small gestures only.
 
 [Medium close-up, static, 8s] The captain of the watch unfolds a damp paper and holds it to his lantern.
 > Medium close-up, static. {WATCH_CAPTAIN} unfolds a damp paper and reads it by a lantern, embarrassed. Set in {WAYREST_ALLEY}. Wet stone, a small flame, hurried whispers. Long lens, dark background, skin texture and tired eyes.
@@ -1463,8 +1463,8 @@ Marcus Brann, cooper? Would you come along with us, please? It’s nothing. It o
 
 ## 10. INT. THE OFFICE NEXT TO THE ARCHIVES. BEFORE DAWN
 
-[Wide shot, static, 7s] A small tidy office. Titus stands in the middle of it, dripping. Syllandil is writing. He points to the chair with his free hand and finishes his sentence.
-> Wide shot, static. {TITUS} stands dripping in a small tidy office while {SYLLANDIL} writes at the desk and points to an empty chair without looking up. Set in {INTERROGATION}. Straight lines, a room with nothing out of place.
+[Wide shot, static, 7s] A small tidy office. Aurel stands in the middle of it, dripping. Syllandil is writing. He points to the chair with his free hand and finishes his sentence.
+> Wide shot, static. {AUREL} stands dripping in a small tidy office while {SYLLANDIL} writes at the desk and points to an empty chair without looking up. Set in {INTERROGATION}. Straight lines, a room with nothing out of place.
 
 [Close-up on hands, static, 6s] Syllandil blots it. He takes the captain’s report, reads down it, and corrects a word.
 > Close-up on hands, static. Clean golden hands blot a page, draw a crumpled report closer and correct one word in it with a fine pen. Set in {INTERROGATION}. One lamp, polished wood, patience without end.
@@ -1478,7 +1478,7 @@ Two p’s, in “apprehended.”
 @SYLLANDIL
 You’re not a cooper.
 
-@TITUS (off)
+@AUREL (off)
 No.
 
 @SYLLANDIL
@@ -1496,10 +1496,10 @@ I have this from a Sergeant Cassia. She says three prisoners died in the fire, a
 @SYLLANDIL
 Some papers were stolen from us. I’m not angry. I’d have read them. I only need to know who else has.
 
-[Medium close-up, static, 4s] Titus looks at the lamp.
-> Medium close-up, static. {TITUS} looks at the lamp. Set in {INTERROGATION}. Lamplight on a broken nose, something closing behind the eyes. The camera does not move, the face slightly off center.
+[Medium close-up, static, 4s] Aurel looks at the lamp.
+> Medium close-up, static. {AUREL} looks at the lamp. Set in {INTERROGATION}. Lamplight on a broken nose, something closing behind the eyes. The camera does not move, the face slightly off center.
 
-@TITUS
+@AUREL
 I can’t read.
 
 [Medium close-up, static, 9s] Syllandil shakes his head, almost sorry for him.
@@ -1514,8 +1514,8 @@ You signed the Legion’s book with a cross, at sixteen, that’s true. But some
 @SYLLANDIL
 I looked you up, when I saw the name. I remembered it. Two years ago, in Anvil.
 
-[Close-up, static, 5s] Titus stops looking at the lamp.
-> Close-up, static. {TITUS} turns his eyes slowly from the lamp, his face emptying. Set in {INTERROGATION}. One lamp, a big man on a small chair, giving nothing. Shallow focus, small natural movements, eyes doing most of the work.
+[Close-up, static, 5s] Aurel stops looking at the lamp.
+> Close-up, static. {AUREL} turns his eyes slowly from the lamp, his face emptying. Set in {INTERROGATION}. One lamp, a big man on a small chair, giving nothing. Shallow focus, small natural movements, eyes doing most of the work.
 
 [Medium close-up, static, 10s] Syllandil runs a finger down the page.
 > Medium close-up, static. {SYLLANDIL} runs a finger down the page. Set in {INTERROGATION}. Lamplight on clean hands, gentle, tireless, certain. The camera does not move, the face slightly off center. Steady frame, background soft, breath and small gestures only.
@@ -1541,8 +1541,8 @@ I was sorry about what came after. I thought, there’s a man who did something 
 @SYLLANDIL
 I’m asking you for the same thing. Somebody they know goes to the door, so there’s no shouting, and nobody’s hurt. You’re good at it.
 
-[Close-up, slow push in, 6s] Titus does not move at all.
-> Close-up, slow push in. {TITUS} sits without moving, his jaw set, his eyes wet and fixed. Set in {INTERROGATION}. Lamplight on a broken nose, something closing behind the eyes. The camera does not move, the face slightly off center.
+[Close-up, slow push in, 6s] Aurel does not move at all.
+> Close-up, slow push in. {AUREL} sits without moving, his jaw set, his eyes wet and fixed. Set in {INTERROGATION}. Lamplight on a broken nose, something closing behind the eyes. The camera does not move, the face slightly off center.
 
 [Insert, static, 6s] The inkwell breaks. Ink runs across the wood, and then something redder.
 > Insert, static. A glass inkwell cracks inside a closed fist on a polished desk, black ink running out between the fingers, then dark blood. Set in {INTERROGATION}. One lamp, polished wood, patience without end.
@@ -1553,10 +1553,10 @@ I’m asking you for the same thing. Somebody they know goes to the door, so the
 @SYLLANDIL
 Oh dear. You’ve cut yourself.
 
-[Close-up, static, 7s] Titus keeps his fist shut on the glass.
-> Close-up, static. {TITUS} keeps his fist shut on the glass. Set in {INTERROGATION}. One lamp, a big man on a small chair, giving nothing. Shallow focus, small natural movements, eyes doing most of the work.
+[Close-up, static, 7s] Aurel keeps his fist shut on the glass.
+> Close-up, static. {AUREL} keeps his fist shut on the glass. Set in {INTERROGATION}. One lamp, a big man on a small chair, giving nothing. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 Nobody else has read it. I read it. And then I burned it.
 
 [Medium close-up, static, 4s] Syllandil finds another pen, and another inkwell, in a drawer.
@@ -1565,16 +1565,16 @@ Nobody else has read it. I read it. And then I burned it.
 @SYLLANDIL
 I don’t think that’s true. But I’ll write it down.
 
-[Close-up, static, 6s] Titus has not got up.
-> Close-up, static. {TITUS} has not got up. Set in {INTERROGATION}. One lamp, a big man on a small chair, giving nothing. Steady frame, background soft, breath and small gestures only. Long lens, dark background, skin texture and tired eyes.
+[Close-up, static, 6s] Aurel has not got up.
+> Close-up, static. {AUREL} has not got up. Set in {INTERROGATION}. One lamp, a big man on a small chair, giving nothing. Steady frame, background soft, breath and small gestures only. Long lens, dark background, skin texture and tired eyes.
 
-@TITUS
+@AUREL
 Where did you take them?
 
 @SYLLANDIL (off)
 Whom?
 
-@TITUS
+@AUREL
 The eleven.
 
 [Medium close-up, static, 6s] Syllandil looks through the file, front and back, to oblige him.
@@ -1583,17 +1583,17 @@ The eleven.
 @SYLLANDIL
 It doesn’t say. I’m sorry. It ought to.
 
-[Medium shot, static, 6s] Sunrise, a side door. The captain of the watch gives Titus back his sword.
-> Medium shot, static. At a stone doorway in grey dawn mist, {WATCH_CAPTAIN} hands a short sword back to {TITUS}. Set in {RIVER_WAYREST}. Grey sunrise, mist, a bleeding hand. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium shot, static, 6s] Sunrise, a side door. The captain of the watch gives Aurel back his sword.
+> Medium shot, static. At a stone doorway in grey dawn mist, {WATCH_CAPTAIN} hands a short sword back to {AUREL}. Set in {RIVER_WAYREST}. Grey sunrise, mist, a bleeding hand. Shallow focus, small natural movements, eyes doing most of the work.
 
 @CAPTAIN OF THE WATCH
 He says he’s sorry about the hour. He hopes you’ve got friends to go to.
 
-[Long shot, static, 6s] Titus walks along the river. Thirty paces behind him walks the man from the fish stall.
-> Long shot, static. {TITUS} walks along a misty river bank, and thirty paces behind him a stiff man in workman’s clothes keeps the same pace. Set in {RIVER_WAYREST}. Pale sun behind fog, two men and a wide river.
+[Long shot, static, 6s] Aurel walks along the river. Thirty paces behind him walks the man from the fish stall.
+> Long shot, static. {AUREL} walks along a misty river bank, and thirty paces behind him a stiff man in workman’s clothes keeps the same pace. Set in {RIVER_WAYREST}. Pale sun behind fog, two men and a wide river.
 
-[Medium shot, slow tracking, 6s] Titus does not look round. He turns left and walks down the washing steps and into the water.
-> Medium shot, slow tracking. {TITUS} walks down wooden washing steps straight into a cold misty river without slowing, his cloak spreading behind him. Set in {RIVER_WAYREST}. One lamp, a big man on a small chair, giving nothing.
+[Medium shot, slow tracking, 6s] Aurel does not look round. He turns left and walks down the washing steps and into the water.
+> Medium shot, slow tracking. {AUREL} walks down wooden washing steps straight into a cold misty river without slowing, his cloak spreading behind him. Set in {RIVER_WAYREST}. One lamp, a big man on a small chair, giving nothing.
 
 [Wide shot, static, 7s] The river comes up to his belt, then to his chest. He goes on across. On the bank the man stops, and looks at his good boots.
 > Wide shot, static. {FISH_WATCHER} stands empty-handed on a muddy bank looking down at his polished boots, while far out a big man wades chest-deep across the river. Set in {RIVER_WAYREST}. Pale sun behind fog, two men and a wide river.
@@ -1680,8 +1680,8 @@ Yes.
 
 ## 12. INT. NAHLA’S CELLAR. NIGHT
 
-[Medium shot, static, 6s] Nahla opens the cellar door before anyone knocks. Titus is standing there, mud to the knees. He has walked all day, the long way round.
-> Medium shot, static. {NAHLA} pulls open a low cellar door, and {TITUS} stands outside, damp, mud to the knees, grey with tiredness. Set in {NAHLA_CELLAR}. Warm small light, tired faces, things not being asked.
+[Medium shot, static, 6s] Nahla opens the cellar door before anyone knocks. Aurel is standing there, mud to the knees. He has walked all day, the long way round.
+> Medium shot, static. {NAHLA} pulls open a low cellar door, and {AUREL} stands outside, damp, mud to the knees, grey with tiredness. Set in {NAHLA_CELLAR}. Warm small light, tired faces, things not being asked.
 
 @NAHLA
 You’ve been all day! Were you followed? Get in. Mind your head. It’s onion.
@@ -1692,25 +1692,25 @@ You’ve been all day! Were you followed? Get in. Mind your head. It’s onion.
 @DRO’ZHAN
 What did you do to your hand?
 
-@TITUS (off)
+@AUREL (off)
 A window.
 
-[Close-up, static, 6s] Ilmiril looks at the hand, and at the black under the nails. She does not say anything.
-> Close-up, static. {ILMIRIL} looks down at a wounded hand beside her, notices ink under the nails, and says nothing. Set in {NAHLA_CELLAR}. Warm small light, tired faces, things not being asked.
+[Close-up, static, 6s] Imoryn looks at the hand, and at the black under the nails. She does not say anything.
+> Close-up, static. {IMORYN} looks down at a wounded hand beside her, notices ink under the nails, and says nothing. Set in {NAHLA_CELLAR}. Warm small light, tired faces, things not being asked.
 
-[Two-shot, static, 9s] Dro’zhan passes Titus a bowl and does not let go of it straight away.
-> Two-shot, static. {DROZHAN} passes {TITUS} a bowl and does not let go of it straight away. Set in {NAHLA_CELLAR}. One candle, soup steam, low brick arch behind. Shallow focus, small natural movements, eyes doing most of the work.
+[Two-shot, static, 9s] Dro’zhan passes Aurel a bowl and does not let go of it straight away.
+> Two-shot, static. {DROZHAN} passes {AUREL} a bowl and does not let go of it straight away. Set in {NAHLA_CELLAR}. One candle, soup steam, low brick arch behind. Shallow focus, small natural movements, eyes doing most of the work.
 
 @DRO’ZHAN
 I did come back.
 
-@TITUS
+@AUREL
 I know.
 
 @DRO’ZHAN
 I wanted to say that I...
 
-@TITUS
+@AUREL
 I know. Let go, it’s hot.
 
 [Medium close-up, static, 9s] Celinne has a torn map in front of her, and three letters, each held flat by a glass.
@@ -1725,10 +1725,10 @@ They leave in seven days now, and we need that milestone. I’ve been through ev
 @CELINNE
 But people have been writing to the guard, from the foot of those mountains. The guard has received every one of these. They sent no one.
 
-[Medium close-up, static, 7s] Ilmiril takes one of them and turns it to the light.
-> Medium close-up, static. {ILMIRIL} takes a letter and turns it to the candlelight, puzzled. Set in {NAHLA_CELLAR}. Warm small light, tired faces, things not being asked. Long lens, dark background, skin texture and tired eyes.
+[Medium close-up, static, 7s] Imoryn takes one of them and turns it to the light.
+> Medium close-up, static. {IMORYN} takes a letter and turns it to the candlelight, puzzled. Set in {NAHLA_CELLAR}. Warm small light, tired faces, things not being asked. Long lens, dark background, skin texture and tired eyes.
 
-@ILMIRIL
+@IMORYN
 Dead men who steal pulleys.
 
 @CELINNE (off)

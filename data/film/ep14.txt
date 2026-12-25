@@ -5,8 +5,8 @@
 [Wide shot, low angle, static, 10s] The bottom of the shaft, looking up. Small figures come down out of the dark, very slowly, their coats floating round them.
 > Wide shot, low angle, static. Looking up {PYLON_SHAFT}, several small figures sink toward the camera between huge stone blades, coats and blankets floating, dust falling with them like feathers. Pale breathing light, dreamlike dread.
 
-[Medium shot, static, 7s] Titus lands on a stone ledge with his knees bent, and catches Calara by the belt as she goes past.
-> Medium shot, static. {TITUS_MOON} lands on a stone ledge with his knees bent, and catches {CALARA} by the belt as she goes past, in {PYLON_SHAFT}. Breathing white light from the depths, falling dust.
+[Medium shot, static, 7s] Aurel lands on a stone ledge with his knees bent, and catches Calara by the belt as she goes past.
+> Medium shot, static. {AUREL_MOON} lands on a stone ledge with his knees bent, and catches {CALARA} by the belt as she goes past, in {PYLON_SHAFT}. Breathing white light from the depths, falling dust.
 
 @CALARA
 I had it.
@@ -20,16 +20,16 @@ This turns those.
 [Wide shot, static, 9s] She leans on it. The four great blades that stick out from the wall begin to move, round and round, over the hole. They make no more noise than a door.
 > Wide shot, static. Four immense stone blades begin to sweep slowly round {PYLON_SHAFT} above a pale glow, a small woman in a red headscarf leaning on a stone wheel beside them. Falling dust sliced in two, menace.
 
-[Two-shot, static, 9s] Silene and Titus look up at the blades going round.
-> Two-shot, static. {SILENE} and {TITUS_MOON} look up at the blades going round, in {PYLON_SHAFT}. Breathing white light from the depths, falling dust. Face slightly off center, deep shadow behind. Held breath, small human scale.
+[Two-shot, static, 9s] Silene and Aurel look up at the blades going round.
+> Two-shot, static. {SILENE} and {AUREL_MOON} look up at the blades going round, in {PYLON_SHAFT}. Breathing white light from the depths, falling dust. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 @SILENE
 We go down. The last one gives it a good push. And when the old man comes after us, he won’t see it.
 
-[Medium close-up, static, 7s] Titus counts the blades.
-> Medium close-up, static. {TITUS_MOON} counts the blades, in {PYLON_SHAFT}. Cold pale glow under every chin. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
+[Medium close-up, static, 7s] Aurel counts the blades.
+> Medium close-up, static. {AUREL_MOON} counts the blades, in {PYLON_SHAFT}. Cold pale glow under every chin. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
 
-@TITUS
+@AUREL
 How many has he got with him?
 
 @SILENE (off)
@@ -44,19 +44,19 @@ They’d hear it, wouldn’t they?
 @SILENE (off)
 No.
 
-[Close-up, static, 7s] Titus thinks about it. Nobody hurries him.
-> Close-up, static. {TITUS_MOON} scratches his jaw with his thumb and studies the stone blades overhead, his lips pushed forward, in {PYLON_SHAFT}. Breathing white light from the depths, falling dust. The background falls away into darkness. Shallow focus, the eyes do the work.
+[Close-up, static, 7s] Aurel thinks about it. Nobody hurries him.
+> Close-up, static. {AUREL_MOON} scratches his jaw with his thumb and studies the stone blades overhead, his lips pushed forward, in {PYLON_SHAFT}. Breathing white light from the depths, falling dust. The background falls away into darkness. Shallow focus, the eyes do the work.
 
-[Medium shot, static, 7s] Titus puts his shoulder to the wheel and pushes the other way, until it stops. The blades stop.
-> Medium shot, static. {TITUS_MOON} puts his shoulder to the wheel and pushes the other way, until it stops. The blades stop, in {PYLON_SHAFT}. Cold pale glow under every chin. Shallow focus, the eyes do the work.
+[Medium shot, static, 7s] Aurel puts his shoulder to the wheel and pushes the other way, until it stops. The blades stop.
+> Medium shot, static. {AUREL_MOON} puts his shoulder to the wheel and pushes the other way, until it stops. The blades stop, in {PYLON_SHAFT}. Cold pale glow under every chin. Shallow focus, the eyes do the work.
 
-[Two-shot, static, 9s] Silene has taken the seed out of her mouth to argue with Titus.
-> Two-shot, static. {SILENE} has taken the seed out of her mouth to argue with {TITUS_MOON}, in {PYLON_SHAFT}. Pale light swelling and fading from below. Nobody poses, long lens, soft grain.
+[Two-shot, static, 9s] Silene has taken the seed out of her mouth to argue with Aurel.
+> Two-shot, static. {SILENE} has taken the seed out of her mouth to argue with {AUREL_MOON}, in {PYLON_SHAFT}. Pale light swelling and fading from below. Nobody poses, long lens, soft grain.
 
 @SILENE
 He walked that giant over Kvatch. He’d do it to you.
 
-@TITUS
+@AUREL
 I know what he’s done. I’m not doing it like that.
 
 [Medium close-up, static, 4s] Silene looks at him, more puzzled than angry.
@@ -65,7 +65,7 @@ I know what he’s done. I’m not doing it like that.
 @SILENE
 Like what?
 
-@TITUS (off)
+@AUREL (off)
 With nobody there.
 
 [Medium close-up, static, 5s] Silene puts the seed back in her mouth.
@@ -74,7 +74,7 @@ With nobody there.
 @SILENE
 You’ll be sorry.
 
-@TITUS (off)
+@AUREL (off)
 I expect so, yes.
 
 [Medium shot, static, 7s] The last ledge opens into an arch. Calara holds the lead casket up to it like a lamp. There is writing over the top.
@@ -116,8 +116,8 @@ I’m not frightened.
 @DRO’ZHAN
 Oh.
 
-[Wide shot, static, 8s] Titus, Dro’zhan and Ilmiril look at one another under the arch. Then they look at the rest.
-> Wide shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} look at one another under the arch. Then they look at the rest, in {PYLON_SHAFT}. Pale light swelling and fading from below. Quiet natural acting, shallow focus.
+[Wide shot, static, 8s] Aurel, Dro’zhan and Imoryn look at one another under the arch. Then they look at the rest.
+> Wide shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IMORYN_MOON} look at one another under the arch. Then they look at the rest, in {PYLON_SHAFT}. Pale light swelling and fading from below. Quiet natural acting, shallow focus.
 
 @SILENE (off)
 Nobody ask me anything.
@@ -127,8 +127,8 @@ Nobody ask me anything.
 [Wide shot, slow tilt up, 11s] A round room with no ceiling that anyone can see. In the middle a column of dark crystal and black metal goes up and up. Three stone rings float round it, touching nothing. Six golden beams come out of it like spokes.
 > Wide shot, slow tilt up. {PYLON} revealed from floor to darkness, the colossal column rising out of sight, three stone rings hanging in the air around it, tiny figures at the bottom of frame. Golden beams, a low hum, awe.
 
-[Medium shot, static, 6s] Titus ducks under a beam. The hair on his arm stands up.
-> Medium shot, static. {TITUS_MOON} ducks under a beam. The hair on his arm stands up, in {PYLON}. Gold light on dust, a low breathing hum. Shallow focus, the eyes do the work.
+[Medium shot, static, 6s] Aurel ducks under a beam. The hair on his arm stands up.
+> Medium shot, static. {AUREL_MOON} ducks under a beam. The hair on his arm stands up, in {PYLON}. Gold light on dust, a low breathing hum. Shallow focus, the eyes do the work.
 
 [Medium shot, very slow push in, 9s] At the foot of the column there is a small stone seat, and somebody the size of a child is sitting in it, very upright, in a blue shawl.
 > Medium shot, very slow push in. {JAZHIRA_BONES} at the foot of the dark column in {PYLON}, golden light on the dust of her shoulders, as if she had just sat down. Stillness, loneliness beyond measure.
@@ -142,17 +142,17 @@ That’s her shawl.
 [Insert, slow tracking, 9s] The stone round the seat is covered with scratches, in groups of seven, row above row. They go on along the wall as far as an arm can reach, and then a little farther.
 > Insert, slow tracking. {SCRATCHES} slide past the camera at arm’s height, the first deep and careful, the later ones faint and crooked, golden light raking across them. A whole life counted in days.
 
-[Close-up, static, 4s] Ilmiril follows them with her eyes, and her lips move. She stops trying.
-> Close-up, static. {ILMIRIL_MOON} follows them with her eyes, and her lips move. She stops trying, in {PYLON}. Six still golden beams, a column lost in darkness overhead. Quiet natural acting, shallow focus.
+[Close-up, static, 4s] Imoryn follows them with her eyes, and her lips move. She stops trying.
+> Close-up, static. {IMORYN_MOON} follows them with her eyes, and her lips move. She stops trying, in {PYLON}. Six still golden beams, a column lost in darkness overhead. Quiet natural acting, shallow focus.
 
-@ILMIRIL
+@IMORYN
 She did it every day.
 
 [Medium shot, static, 9s] Dro’zhan unfolds the little blue blanket, shakes it, and lays it over the bones of the knees. He tucks it in at the sides.
 > Medium shot, static. {DROZHAN_MOON} unfolds the little blue blanket, shakes it, and lays it over the bones of the knees. He tucks it in at the sides, in {PYLON}. Warm gold light from one side, black rock behind.
 
-[Medium close-up, static, 6s] Titus has taken his hand off his sword without noticing.
-> Medium close-up, static. The hand of {TITUS_MOON} slides slowly off the hilt of his sword and hangs open at his side while he stares upward, in {PYLON}. Gold light on dust, a low breathing hum. Shallow focus, the eyes do the work.
+[Medium close-up, static, 6s] Aurel has taken his hand off his sword without noticing.
+> Medium close-up, static. The hand of {AUREL_MOON} slides slowly off the hilt of his sword and hangs open at his side while he stares upward, in {PYLON}. Gold light on dust, a low breathing hum. Shallow focus, the eyes do the work.
 
 [Medium close-up, static, 4s] Dro’zhan’s ear turns.
 > Medium close-up, static. One torn ear of {DROZHAN_MOON} swivels slowly toward a sound behind him, his eyes stopping dead, in {PYLON}. Six still golden beams, a column lost in darkness overhead. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
@@ -160,19 +160,19 @@ She did it every day.
 @DRO’ZHAN (off)
 Who’s singing?
 
-[Two-shot, static, 11s] Calara and Ilmiril have both raised their heads.
-> Two-shot, static. {CALARA} and {ILMIRIL_MOON} have both raised their heads, in {PYLON}. Warm gold light from one side, black rock behind. Face slightly off center, deep shadow behind. Held breath, small human scale.
+[Two-shot, static, 11s] Calara and Imoryn have both raised their heads.
+> Two-shot, static. {CALARA} and {IMORYN_MOON} have both raised their heads, in {PYLON}. Warm gold light from one side, black rock behind. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 @CALARA
 That’s from Bravil. My aunt used to do that one with the washing.
 
-@ILMIRIL
+@IMORYN
 No. It’s what we sang at school. In the choir.
 
-[Medium close-up, static, 4s] Titus listens with his mouth a little open.
-> Medium close-up, static. {TITUS_MOON} listens with his mouth a little open, in {PYLON}. Gold light on dust, a low breathing hum. Held breath, small human scale. Quiet natural acting, shallow focus.
+[Medium close-up, static, 4s] Aurel listens with his mouth a little open.
+> Medium close-up, static. {AUREL_MOON} listens with his mouth a little open, in {PYLON}. Gold light on dust, a low breathing hum. Held breath, small human scale. Quiet natural acting, shallow focus.
 
-@TITUS
+@AUREL
 It’s the rope song. From the harbor.
 
 [Medium close-up, static, 4s] Dro’zhan looks from one to the other.
@@ -199,7 +199,7 @@ Right. There are three things. The rings have to be turned so that each one’s 
 @CALARA
 The stone goes here, and it has to be tuned. I’ll do that. Nobody’s to talk to me.
 
-@TITUS (off)
+@AUREL (off)
 And the third thing?
 
 [Medium close-up, static, 12s] Calara reads what is cut into the metal beside the notch, twice, because she does not much like it.
@@ -214,13 +214,13 @@ That’s all?
 @CALARA
 The way it is. Not the way you’d like it.
 
-[Three-shot, static, 8s] Titus, Dro’zhan and Ilmiril look at the column. None of them says, I will.
-> Three-shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} stand in a row looking up at a dark column, lips closed, shoulders stiff, in {PYLON}. Six still golden beams, a column lost in darkness overhead. Quiet natural acting, shallow focus.
+[Three-shot, static, 8s] Aurel, Dro’zhan and Imoryn look at the column. None of them says, I will.
+> Three-shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IMORYN_MOON} stand in a row looking up at a dark column, lips closed, shoulders stiff, in {PYLON}. Six still golden beams, a column lost in darkness overhead. Quiet natural acting, shallow focus.
 
 ## 3. INT. THE PYLON. NIGHT
 
-[Medium shot, static, 8s] Titus and Vedran have their shoulders against a floating stone ring. It does not move, and does not move, and then it moves.
-> Medium shot, static. {TITUS_MOON} and {VEDRAN} have their shoulders against a floating stone ring. It does not move, and does not move, and then it moves, in {PYLON}. Gold light on straining faces, black rock behind.
+[Medium shot, static, 8s] Aurel and Vedran have their shoulders against a floating stone ring. It does not move, and does not move, and then it moves.
+> Medium shot, static. {AUREL_MOON} and {VEDRAN} have their shoulders against a floating stone ring. It does not move, and does not move, and then it moves, in {PYLON}. Gold light on straining faces, black rock behind.
 
 [Wide shot, static, 8s] The ring turns round the column with the noise of a mill, and stops in front of a full moon carved in the wall. The moon lights up.
 > Wide shot, static. One huge floating stone ring grinds round the column in {PYLON}, two small figures straining behind it, until a carved full moon on the wall glows into light. Dust falling, a deep mill-like rumble, hope.
@@ -231,13 +231,13 @@ The way it is. Not the way you’d like it.
 @CALARA
 Come on, you little pig. Come up. Up!
 
-[Two-shot, static, 7s] Vedran wipes his face with a very fine sleeve. Titus is already walking to the next ring.
-> Two-shot, static. {VEDRAN} wipes his face with a very fine sleeve. {TITUS_MOON} is already walking to the next ring, in {PYLON}. Gold light on straining faces, black rock behind. Face slightly off center, deep shadow behind.
+[Two-shot, static, 7s] Vedran wipes his face with a very fine sleeve. Aurel is already walking to the next ring.
+> Two-shot, static. {VEDRAN} wipes his face with a very fine sleeve. {AUREL_MOON} is already walking to the next ring, in {PYLON}. Gold light on straining faces, black rock behind. Face slightly off center, deep shadow behind.
 
 @VEDRAN
 I have not pushed anything since I was a boy.
 
-@TITUS
+@AUREL
 You’re doing all right.
 
 [Insert, static, 6s] The stone turns a hair to the left. The hum of the room goes sour. It turns back.
@@ -258,23 +258,23 @@ Mind the edge, sir. There’s a step missing.
 @VAELION (off)
 Thank you. Give me your arm a moment.
 
-[Medium close-up, static, 4s] Ilmiril has gone grey at the sound of that voice.
-> Medium close-up, static. {ILMIRIL_MOON} freezes with her head turned toward a dark arch, the colour draining from her face, one hand at her throat, in {PYLON}. Warm beams, a rising hum, sweat. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+[Medium close-up, static, 4s] Imoryn has gone grey at the sound of that voice.
+> Medium close-up, static. {IMORYN_MOON} freezes with her head turned toward a dark arch, the colour draining from her face, one hand at her throat, in {PYLON}. Warm beams, a rising hum, sweat. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
-@ILMIRIL
+@IMORYN
 That’s him.
 
-[Medium close-up, static, 6s] Titus looks at the third ring, which has not been moved yet, and at his sword on the floor.
-> Medium close-up, static. {TITUS_MOON} looks at the third ring, which has not been moved yet, and at his sword on the floor, in {PYLON}. Six golden beams, dust shaken loose.
+[Medium close-up, static, 6s] Aurel looks at the third ring, which has not been moved yet, and at his sword on the floor.
+> Medium close-up, static. {AUREL_MOON} looks at the third ring, which has not been moved yet, and at his sword on the floor, in {PYLON}. Six golden beams, dust shaken loose.
 
-@TITUS
+@AUREL
 Do we leave it?
 
 @CALARA (off)
 Don’t you dare. I’ve nearly got it.
 
-[Medium shot, static, 7s] Titus and Dro’zhan throw themselves at the third ring together. Dro’zhan pushes with his back, his feet slipping.
-> Medium shot, static. {TITUS_MOON} and {DROZHAN_MOON} throw themselves at the third ring together. The cat-man pushes with his back, his feet slipping, in {PYLON}. Gold light on straining faces, black rock behind.
+[Medium shot, static, 7s] Aurel and Dro’zhan throw themselves at the third ring together. Dro’zhan pushes with his back, his feet slipping.
+> Medium shot, static. {AUREL_MOON} and {DROZHAN_MOON} throw themselves at the third ring together. The cat-man pushes with his back, his feet slipping, in {PYLON}. Gold light on straining faces, black rock behind.
 
 [Close-up, static, 7s] Dro’zhan talks because he is pushing.
 > Close-up, static. {DROZHAN_MOON} pushes backward against a huge stone ring, feet slipping, talking fast through clenched teeth, in {PYLON}. Warm beams, a rising hum, sweat. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
@@ -291,8 +291,8 @@ There.
 [Wide shot, static, 10s] The third ring stops in front of its moon. The column begins to sing. It is one voice, and then it is a great many.
 > Wide shot, slow tilt up. The third ring locks in {PYLON} and light runs up inside the dark column, all the carved moons on the walls shining at once, tiny figures stepping back from it. A swelling chord, beauty and alarm.
 
-[Medium shot, static, 7s] Titus picks up his sword. Behind him, on the last ledge, somebody is helping somebody down.
-> Medium shot, static. {TITUS_MOON} picks up his sword. Behind him, on the last ledge, somebody is helping somebody down, in {PYLON}. Warm beams, a rising hum, sweat. Shallow focus, the eyes do the work.
+[Medium shot, static, 7s] Aurel picks up his sword. Behind him, on the last ledge, somebody is helping somebody down.
+> Medium shot, static. {AUREL_MOON} picks up his sword. Behind him, on the last ledge, somebody is helping somebody down, in {PYLON}. Warm beams, a rising hum, sweat. Shallow focus, the eyes do the work.
 
 ## 4. INT. THE PYLON. THE ARCHMAGE
 
@@ -302,8 +302,8 @@ There.
 [Wide shot, static, 8s] Behind him come three guards who are too old to be guards, and Larethil. They spread out in front of the only way out.
 > Wide shot, static. Behind him come {VAELION_GUARDS}, and {LARETHIL_MOON}, her sword sheathed. They spread out in front of the only way out, in {PYLON}. Six golden beams, the column singing low. Face slightly off center, deep shadow behind.
 
-[Three-shot, static, 6s] Titus, Dro’zhan and Ilmiril stand between him and the column, breathing hard.
-> Three-shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} stand between him and the column, breathing hard, in {PYLON}. Warm gold light on papery skin, ash in the air. Held breath, small human scale.
+[Three-shot, static, 6s] Aurel, Dro’zhan and Imoryn stand between him and the column, breathing hard.
+> Three-shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IMORYN_MOON} stand between him and the column, breathing hard, in {PYLON}. Warm gold light on papery skin, ash in the air. Held breath, small human scale.
 
 [Medium close-up, static, 10s] Vaelion brings his eyes down, and sees them, and is embarrassed to have kept them waiting.
 > Medium close-up, static. {VAELION_SUNBIRD} lowers his gaze from the heights to the people in front of him, blinks and bows his head with a sheepish smile, in {PYLON}. Still golden light that does not flicker. Quiet natural acting, shallow focus.
@@ -317,16 +317,16 @@ Good evening. Please don’t... You’ve no need to run. I’m not going to do a
 @VAELION
 My name is Vaelion Sul.
 
-[Two-shot, static, 4s] Titus moves his hand to his sword. Ilmiril does not take her eyes off the old man.
-> Two-shot, static. {TITUS_MOON} moves his hand to his sword. {ILMIRIL_MOON} does not take her eyes off the old man, in {PYLON}. Six golden beams, the column singing low. Shallow focus, the eyes do the work.
+[Two-shot, static, 4s] Aurel moves his hand to his sword. Imoryn does not take her eyes off the old man.
+> Two-shot, static. {AUREL_MOON} moves his hand to his sword. {IMORYN_MOON} does not take her eyes off the old man, in {PYLON}. Six golden beams, the column singing low. Shallow focus, the eyes do the work.
 
-@ILMIRIL
+@IMORYN
 He taught the people who taught me.
 
-[Medium close-up, static, 5s] Titus wants to have it from him.
-> Medium close-up, static. {TITUS_MOON} takes half a step forward, his jaw set, and stares hard at the old man before him, in {PYLON}. Warm gold light on papery skin, ash in the air. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+[Medium close-up, static, 5s] Aurel wants to have it from him.
+> Medium close-up, static. {AUREL_MOON} takes half a step forward, his jaw set, and stares hard at the old man before him, in {PYLON}. Warm gold light on papery skin, ash in the air. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
-@TITUS
+@AUREL
 Is it you who built it?
 
 @VAELION (off)
@@ -362,10 +362,10 @@ Because you’d have broken it. I would, if I were you.
 [Two-shot, static, 7s] At the arch, Larethil has seen Dro’zhan, and he has seen her. She looks down and pulls her gloves straight.
 > Medium shot, static. {LARETHIL_MOON} stands under the arch of {PYLON}, recognizes someone across the room, lowers her eyes and pulls one glove straight at the wrist. Golden light, shame held in good posture.
 
-[Medium close-up, static, 8s] Ilmiril comes a step forward in spite of herself.
-> Medium close-up, static. {ILMIRIL_MOON} takes one step forward and stops herself, her burned hand still half raised, in {PYLON}. Gold on one side of the face, black rock behind. Nobody poses, long lens, soft grain.
+[Medium close-up, static, 8s] Imoryn comes a step forward in spite of herself.
+> Medium close-up, static. {IMORYN_MOON} takes one step forward and stops herself, her burned hand still half raised, in {PYLON}. Gold on one side of the face, black rock behind. Nobody poses, long lens, soft grain.
 
-@ILMIRIL
+@IMORYN
 They ring a bell for that thing. Every year.
 
 @VAELION (off)
@@ -389,10 +389,10 @@ It stepped over the harbor wall like you’d step over a gutter.
 @VAELION
 The city had held out for longer than anybody could count. And we’d surrendered before he put me down again. It wasn’t an hour.
 
-[Medium close-up, static, 5s] Ilmiril does not understand him at all.
-> Medium close-up, static. {ILMIRIL_MOON} narrows her eyes and shakes her head slightly, her lips parted, looking down at a seated old man, in {PYLON}. Gold on one side of the face, black rock behind. The background falls away into darkness. Shallow focus, the eyes do the work.
+[Medium close-up, static, 5s] Imoryn does not understand him at all.
+> Medium close-up, static. {IMORYN_MOON} narrows her eyes and shakes her head slightly, her lips parted, looking down at a seated old man, in {PYLON}. Gold on one side of the face, black rock behind. The background falls away into darkness. Shallow focus, the eyes do the work.
 
-@ILMIRIL
+@IMORYN
 Then how can you do it? If you saw that?
 
 [Medium close-up, static, 6s] Vaelion has asked himself the same question, and answers it simply.
@@ -407,13 +407,13 @@ Because it was quick. I’ve seen how long the other way takes.
 @VAELION
 Were you at the Red Ring?
 
-@TITUS (off)
+@AUREL (off)
 Yes.
 
 @VAELION
 How old were you?
 
-@TITUS (off)
+@AUREL (off)
 Nineteen.
 
 [Medium close-up, static, 11s] Vaelion nods.
@@ -422,8 +422,8 @@ Nineteen.
 @VAELION
 I had three children there. They’d have been across from you. I’m not blaming you for it. I did, for some time. I don’t now.
 
-[Close-up, static, 6s] Titus has nothing to say to this. The light is as steady as a lamp.
-> Close-up, static. {TITUS_MOON} closes his mouth and looks away, a muscle moving in his jaw, unwavering light on his face, in {PYLON}. Gold on one side of the face, black rock behind. Held breath, small human scale.
+[Close-up, static, 6s] Aurel has nothing to say to this. The light is as steady as a lamp.
+> Close-up, static. {AUREL_MOON} closes his mouth and looks away, a muscle moving in his jaw, unwavering light on his face, in {PYLON}. Gold on one side of the face, black rock behind. Held breath, small human scale.
 
 [Medium shot, very slow push in, 11s] Vaelion leans forward, his elbows on his knees.
 > Medium shot, very slow push in. {VAELION_SUNBIRD} leans forward, his elbows on his knees, in {PYLON}. Six golden beams, the column singing low. Quiet natural acting, shallow focus. The background falls away into darkness.
@@ -431,16 +431,16 @@ I had three children there. They’d have been across from you. I’m not blamin
 @VAELION
 May I ask you something? How many people have you seen die for the Empire? It isn’t a trick. I’d like to know.
 
-[Medium close-up, static, 9s] Titus shifts his weight.
-> Medium close-up, static. {TITUS_MOON} shifts his weight, in {PYLON}. Warm gold light on papery skin, ash in the air. The background falls away into darkness. Shallow focus, the eyes do the work.
+[Medium close-up, static, 9s] Aurel shifts his weight.
+> Medium close-up, static. {AUREL_MOON} shifts his weight, in {PYLON}. Warm gold light on papery skin, ash in the air. The background falls away into darkness. Shallow focus, the eyes do the work.
 
-@TITUS
+@AUREL
 I didn’t count.
 
 @VAELION (off)
 Roughly.
 
-@TITUS
+@AUREL
 There were eighty of us, the first morning. There were twenty-three at supper.
 
 [Close-up on hands, static, 8s] The old man rubs the cold out of his knuckles and waits.
@@ -449,7 +449,7 @@ There were eighty of us, the first morning. There were twenty-three at supper.
 @VAELION (off)
 And since then? Since the peace?
 
-@TITUS (off)
+@AUREL (off)
 There were fourteen at the fort. That was you.
 
 [Medium close-up, static, 6s] Vaelion takes that, and does not look away.
@@ -523,10 +523,10 @@ What won’t?
 @VAELION
 Kvatch. The fort. The war. There’d be no Empire, so there’d be nobody to have it with. The machine can do that. It can tie the world to another year.
 
-[Medium close-up, static, 5s] Ilmiril works it through, and it frightens her more than the giant.
-> Medium close-up, static. {ILMIRIL_MOON} stares at the floor, her lips moving, then looks up sharply and takes a small step back, in {PYLON}. Still golden light that does not flicker. Quiet natural acting, shallow focus. The background falls away into darkness.
+[Medium close-up, static, 5s] Imoryn works it through, and it frightens her more than the giant.
+> Medium close-up, static. {IMORYN_MOON} stares at the floor, her lips moving, then looks up sharply and takes a small step back, in {PYLON}. Still golden light that does not flicker. Quiet natural acting, shallow focus. The background falls away into darkness.
 
-@ILMIRIL
+@IMORYN
 You’d undo everybody.
 
 @VAELION (off)
@@ -538,8 +538,8 @@ I’d put them back.
 @VAELION
 I had sixty students. The army asked me for them. Fifty-six of them are in one field outside your capital. They’d be at home, you see. They’d be teaching.
 
-[Medium shot, static, 7s] While he speaks one of the beams has left the wall. It comes round slowly, over the floor, and stops on Titus.
-> Medium shot, static. While he speaks one of the beams has left the wall. It comes round slowly, over the floor, and stops on {TITUS_MOON}, in {PYLON}. Warm light from the hanging image, everything else dark.
+[Medium shot, static, 7s] While he speaks one of the beams has left the wall. It comes round slowly, over the floor, and stops on Aurel.
+> Medium shot, static. While he speaks one of the beams has left the wall. It comes round slowly, over the floor, and stops on {AUREL_MOON}, in {PYLON}. Warm light from the hanging image, everything else dark.
 
 [Medium close-up, static, 12s] Vaelion lowers his voice.
 > Medium close-up, static. {VAELION_SUNBIRD} lowers his voice, in {PYLON}. Soft golden glow, dust hanging, the column singing low. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
@@ -547,7 +547,7 @@ I had sixty students. The army asked me for them. Fifty-six of them are in one f
 @VAELION
 There were eleven, weren’t there? In Anvil.
 
-@TITUS (off)
+@AUREL (off)
 Don’t.
 
 @VAELION
@@ -556,11 +556,11 @@ I’m sorry. I had to read what they’d written about you. But look. It’s onl
 [Wide shot, static, 11s] Above the rings the air fills with lamplight. There is a table, with a pot on it. Eleven people are eating soup and all talking at once, without a sound. There is a gap on the bench.
 > Wide shot, static. High above floating stone rings in darkness hangs a warm transparent vision of {ELEVEN} around a supper table under an oil lamp, an empty place on the bench. Golden glow on upturned faces below, cruel kindness.
 
-[Close-up, static, 8s] Titus looks up. The light of the lamp is on his face. His lips move. He is counting them.
-> Close-up, static. {TITUS_MOON} looks up. The light of the lamp is on his face. His lips move. He is counting them, in {PYLON}. Gold on one side of the face, black rock behind.
+[Close-up, static, 8s] Aurel looks up. The light of the lamp is on his face. His lips move. He is counting them.
+> Close-up, static. {AUREL_MOON} looks up. The light of the lamp is on his face. His lips move. He is counting them, in {PYLON}. Gold on one side of the face, black rock behind.
 
-[Two-shot, static, 7s] Dro’zhan and Ilmiril do not look at the table. They look at him.
-> Two-shot, static. {DROZHAN_MOON} and {ILMIRIL_MOON} do not look at the table. They look at him, in {PYLON}. Warm light from the hanging image, everything else dark. Quiet natural acting, shallow focus.
+[Two-shot, static, 7s] Dro’zhan and Imoryn do not look at the table. They look at him.
+> Two-shot, static. {DROZHAN_MOON} and {IMORYN_MOON} do not look at the table. They look at him, in {PYLON}. Warm light from the hanging image, everything else dark. Quiet natural acting, shallow focus.
 
 [Medium close-up, static, 11s] Vaelion speaks gently.
 > Medium close-up, static. {VAELION_SUNBIRD} speaks gently, in {PYLON}. Soft golden glow, dust hanging, the column singing low. The background falls away into darkness. Shallow focus, the eyes do the work.
@@ -613,46 +613,46 @@ Then I’d go in at somebody’s window. And I wouldn’t know. I’d be just th
 [Medium close-up, static, 6s] Vaelion looks at him with real attention, and does not find anything to say.
 > Medium close-up, static. {VAELION_SUNBIRD} leans in and studies the face before him, his mouth opening, then slowly closing, in {PYLON}. Soft golden glow, dust hanging, the column singing low. Nobody poses, long lens, soft grain.
 
-[Medium close-up, static, 4s] Titus has not taken his eyes off the table.
-> Medium close-up, static. {TITUS_MOON} has not taken his eyes off the table, in {PYLON}. Still golden light that does not flicker. Face slightly off center, deep shadow behind. Held breath, small human scale.
+[Medium close-up, static, 4s] Aurel has not taken his eyes off the table.
+> Medium close-up, static. {AUREL_MOON} has not taken his eyes off the table, in {PYLON}. Still golden light that does not flicker. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
-@TITUS
+@AUREL
 What about these two?
 
 @VAELION (off)
 I’m sorry?
 
-[Medium close-up, static, 6s] Titus moves his bad hand a little toward the other two.
-> Medium close-up, static. {TITUS_MOON} moves his bad hand a little toward the other two, in {PYLON}. Gold on one side of the face, black rock behind. Held breath, small human scale.
+[Medium close-up, static, 6s] Aurel moves his bad hand a little toward the other two.
+> Medium close-up, static. {AUREL_MOON} moves his bad hand a little toward the other two, in {PYLON}. Gold on one side of the face, black rock behind. Held breath, small human scale.
 
-@TITUS
+@AUREL
 Him and her. Where are they?
 
 @VAELION (off)
 You’d never have met them.
 
-[Wide shot, static, 9s] Titus, Dro’zhan and Ilmiril, side by side under the picture of the table. Nobody helps him.
-> Wide shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} stand side by side beneath a glowing vision of a supper table, two of them looking at the big man, in {PYLON}. Warm light from the hanging image, everything else dark.
+[Wide shot, static, 9s] Aurel, Dro’zhan and Imoryn, side by side under the picture of the table. Nobody helps him.
+> Wide shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IMORYN_MOON} stand side by side beneath a glowing vision of a supper table, two of them looking at the big man, in {PYLON}. Warm light from the hanging image, everything else dark.
 
-[Close-up, very slow push in, 10s] Titus looks at the gap on the bench. It takes him a very long time.
-> Close-up, very slow push in. {TITUS_MOON} looks at the gap on the bench. It takes him a very long time, in {PYLON}. Soft golden glow, dust hanging, the column singing low.
+[Close-up, very slow push in, 10s] Aurel looks at the gap on the bench. It takes him a very long time.
+> Close-up, very slow push in. {AUREL_MOON} looks at the gap on the bench. It takes him a very long time, in {PYLON}. Soft golden glow, dust hanging, the column singing low.
 
-@TITUS
+@AUREL
 No.
 
 [Wide shot, static, 6s] The light in the room goes pale.
 > Wide shot, static. All six golden beams in {PYLON} fade at once to a thin sickly white, the warm vision above trembling, faces suddenly grey and old. A lie heard by everyone.
 
-[Close-up, static, 5s] Titus shuts his eyes. He tries again.
-> Close-up, static. {TITUS_MOON} shuts his eyes. He tries again, in {PYLON}. Gold on one side of the face, black rock behind. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+[Close-up, static, 5s] Aurel shuts his eyes. He tries again.
+> Close-up, static. {AUREL_MOON} shuts his eyes. He tries again, in {PYLON}. Gold on one side of the face, black rock behind. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
-@TITUS
+@AUREL
 I want to.
 
-[Close-up, static, 7s] The gold comes back on the big man’s wet face. Titus says the rest of it.
-> Close-up, static. The gold comes back on the big man’s wet face. {TITUS_MOON} says the rest of it, in {PYLON}. Warm light from the hanging image, everything else dark. Face slightly off center, deep shadow behind.
+[Close-up, static, 7s] The gold comes back on the big man’s wet face. Aurel says the rest of it.
+> Close-up, static. The gold comes back on the big man’s wet face. {AUREL_MOON} says the rest of it, in {PYLON}. Warm light from the hanging image, everything else dark. Face slightly off center, deep shadow behind.
 
-@TITUS
+@AUREL
 I want to. No.
 
 [Wide shot, static, 7s] The light holds. Above the rings the lamp goes down, and the eleven go with it, still talking.
@@ -662,13 +662,13 @@ I want to. No.
 > Medium close-up, static. {VAELION_SUNBIRD} lowers his head with a sad small smile, then slowly turns his face to someone on his other side, in {PYLON}. Still golden light that does not flicker. Quiet natural acting, shallow focus.
 
 @VAELION
-Ilmiril. Your brother would be at home.
+Imoryn. Your brother would be at home.
 
 [Insert, static, 8s] A narrow bed. A boy is asleep in it on his back, with his mouth open.
 > Insert, static. In a soft glowing vision, {CALION_ASLEEP} breathes slowly in {CALION_ROOM}, a book sliding off the blanket, a curtain moving at the window. Early light, peace, the last time she saw him.
 
-[Close-up, static, 6s] Ilmiril makes a small sound. That is exactly how he sleeps.
-> Close-up, static. {ILMIRIL_MOON} puts her fingertips to her lips with a small gasp, looking up at soft golden light, in {PYLON}. Warm light from the hanging image, everything else dark. Shallow focus, the eyes do the work.
+[Close-up, static, 6s] Imoryn makes a small sound. That is exactly how he sleeps.
+> Close-up, static. {IMORYN_MOON} puts her fingertips to her lips with a small gasp, looking up at soft golden light, in {PYLON}. Warm light from the hanging image, everything else dark. Shallow focus, the eyes do the work.
 
 [Medium close-up, static, 9s] Vaelion describes it with her.
 > Medium close-up, static. {VAELION_SUNBIRD} looks up into soft golden light and speaks quietly, one hand smoothing the air as if over a blanket, in {PYLON}. Soft golden glow, dust hanging, the column singing low. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
@@ -676,25 +676,25 @@ Ilmiril. Your brother would be at home.
 @VAELION
 He wouldn’t be copying things in a basement. He’d be there in the morning when you came down.
 
-[Close-up, static, 5s] Ilmiril cannot stop looking.
-> Close-up, static. {ILMIRIL_MOON} stares upward without blinking, tears standing in her eyes, golden light moving on her cheeks, in {PYLON}. Still golden light that does not flicker. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
+[Close-up, static, 5s] Imoryn cannot stop looking.
+> Close-up, static. {IMORYN_MOON} stares upward without blinking, tears standing in her eyes, golden light moving on her cheeks, in {PYLON}. Still golden light that does not flicker. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
 
-@ILMIRIL
+@IMORYN
 He wouldn’t have a sister who left.
 
 @VAELION (off)
 Exactly.
 
-[Close-up, static, 8s] Ilmiril thinks about it as she thinks about everything, to the end.
-> Close-up, static. {ILMIRIL_MOON} lowers her eyes and stands very still, one finger tapping slowly against her thumb, then lifts her chin, in {PYLON}. Gold on one side of the face, black rock behind. Held breath, small human scale.
+[Close-up, static, 8s] Imoryn thinks about it as she thinks about everything, to the end.
+> Close-up, static. {IMORYN_MOON} lowers her eyes and stands very still, one finger tapping slowly against her thumb, then lifts her chin, in {PYLON}. Gold on one side of the face, black rock behind. Held breath, small human scale.
 
-@ILMIRIL
+@IMORYN
 He keeps asking them who took me. He thinks somebody did. He thinks I’m coming back.
 
-[Medium close-up, static, 4s] Ilmiril turns round to face the old man.
-> Medium close-up, static. {ILMIRIL_MOON} turns round to face the old man, in {PYLON}. Warm light from the hanging image, everything else dark. Quiet natural acting, shallow focus. The background falls away into darkness.
+[Medium close-up, static, 4s] Imoryn turns round to face the old man.
+> Medium close-up, static. {IMORYN_MOON} turns round to face the old man, in {PYLON}. Warm light from the hanging image, everything else dark. Quiet natural acting, shallow focus. The background falls away into darkness.
 
-@ILMIRIL
+@IMORYN
 Then who would he be waiting for?
 
 [Medium close-up, static, 4s] Vaelion does not see the difficulty.
@@ -703,10 +703,10 @@ Then who would he be waiting for?
 @VAELION
 Nobody, child. He wouldn’t be waiting.
 
-[Close-up, static, 7s] Ilmiril shakes her head. She goes and stands next to Titus. She does not look at him.
-> Close-up, static. {ILMIRIL_MOON} shakes her head. She goes and stands next to {TITUS_MOON}. She does not look at him, in {PYLON}. Still golden light that does not flicker. Shallow focus, the eyes do the work.
+[Close-up, static, 7s] Imoryn shakes her head. She goes and stands next to Aurel. She does not look at him.
+> Close-up, static. {IMORYN_MOON} shakes her head. She goes and stands next to {AUREL_MOON}. She does not look at him, in {PYLON}. Still golden light that does not flicker. Shallow focus, the eyes do the work.
 
-@ILMIRIL
+@IMORYN
 No. Thank you.
 
 ## 6. INT. THE PYLON. LARETHIL
@@ -791,8 +791,8 @@ Larethil. My dear. I would have told you.
 @VAELION
 I’m so sorry. I’d hoped we needn’t. Would you all stand away from it, please? I’ll give you a moment.
 
-[Wide shot, static, 7s] Nobody stands away. Titus, Vedran and Silene are in a line in front of the column. They do not look like much.
-> Wide shot, static. {TITUS_MOON}, {VEDRAN} and {SILENE} stand shoulder to shoulder before a huge dark column, ragged, tired and unevenly matched in height, in {PYLON}. White frost on black rock, beams cutting through smoke.
+[Wide shot, static, 7s] Nobody stands away. Aurel, Vedran and Silene are in a line in front of the column. They do not look like much.
+> Wide shot, static. {AUREL_MOON}, {VEDRAN} and {SILENE} stand shoulder to shoulder before a huge dark column, ragged, tired and unevenly matched in height, in {PYLON}. White frost on black rock, beams cutting through smoke.
 
 [Medium close-up, static, 4s] Vaelion looks at them one after the other, to remember them.
 > Medium close-up, static. {VAELION_SUNBIRD} looks slowly along a row of faces, resting his wet eyes for a moment on each, in {PYLON}. Gold and blue light, breath steaming. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
@@ -806,17 +806,17 @@ Nirya. If you would.
 @A GUARD
 Please just move.
 
-@TITUS (off)
+@AUREL (off)
 You move.
 
-[Medium shot, handheld, 8s] It is mostly shoving. Titus has a spear shaft against his chest and is being pushed backward, his boots sliding, much too light to stand his ground.
-> Medium shot, handheld. It is mostly shoving. {TITUS_MOON} has a spear shaft against his chest and is being pushed backward, his boots sliding, much too light to stand his ground, in {PYLON}. Hard gold light, blue flashes, shaking shadows.
+[Medium shot, handheld, 8s] It is mostly shoving. Aurel has a spear shaft against his chest and is being pushed backward, his boots sliding, much too light to stand his ground.
+> Medium shot, handheld. It is mostly shoving. {AUREL_MOON} has a spear shaft against his chest and is being pushed backward, his boots sliding, much too light to stand his ground, in {PYLON}. Hard gold light, blue flashes, shaking shadows.
 
 [Wide shot, static, 7s] Vaelion lifts two fingers. A thread of lightning goes across the room, bends carefully round the column, and hits the big man in the back.
 > Wide shot, static. A thin branching bolt of blue-white lightning curves carefully around the great column in {PYLON} and strikes a big man in ragged blankets, throwing him off his feet. Golden beams, terrible precision.
 
-[Medium shot, handheld, 6s] Titus goes down on his face. The spear comes down after him, and stops, because Vedran is standing over him.
-> Medium shot, handheld. {TITUS_MOON} goes down on his face. The spear comes down after him, and stops, because {VEDRAN} is standing over him, in {PYLON}. Gold and blue light, breath steaming.
+[Medium shot, handheld, 6s] Aurel goes down on his face. The spear comes down after him, and stops, because Vedran is standing over him.
+> Medium shot, handheld. {AUREL_MOON} goes down on his face. The spear comes down after him, and stops, because {VEDRAN} is standing over him, in {PYLON}. Gold and blue light, breath steaming.
 
 [Medium close-up, handheld, 5s] Vedran has blood on his forehead and a very steady voice.
 > Medium close-up, handheld. {VEDRAN} has blood on his forehead and a very steady voice, in {PYLON}. Golden beams swinging, dust and frost in the air. Shallow focus, the eyes do the work.
@@ -902,10 +902,10 @@ We’re all right! We’re all right. We’ve lost the kitchen!
 [Medium shot, static, 6s] Vaelion has begun to walk. He comes through the middle of it, toward the column, and his guards get out of his way.
 > Medium shot, static. {VAELION_SUNBIRD} has begun to walk. He comes through the middle of it, toward the column, and his guards get out of his way, in {PYLON}. White frost on black rock, beams cutting through smoke.
 
-[Close-up on hands, handheld, 4s] Ilmiril pulls the stone out of the notch and pushes it into Dro’zhan’s hand.
-> Close-up, handheld. {ILMIRIL_MOON} presses {CRYSTAL} into a furred hand and folds the claws shut over it, in {PYLON}. Swinging golden beams, falling dust, a fast urgent whisper, shallow focus.
+[Close-up on hands, handheld, 4s] Imoryn pulls the stone out of the notch and pushes it into Dro’zhan’s hand.
+> Close-up, handheld. {IMORYN_MOON} presses {CRYSTAL} into a furred hand and folds the claws shut over it, in {PYLON}. Swinging golden beams, falling dust, a fast urgent whisper, shallow focus.
 
-@ILMIRIL (whispering)
+@IMORYN (whispering)
 Take it. Hide. Go on, go!
 
 [Medium shot, handheld, 5s] Dro’zhan runs. He is very good at it. He is gone behind the column before anyone has turned round.
@@ -922,13 +922,13 @@ Tavarion. Estre. Ondil. Sarile. Earnand. Taanye, who was always late. Lorundil.
 [Medium shot, static, 7s] The guards have lowered their spears. They used to answer to this.
 > Medium shot, static. {VAELION_GUARDS} stand still in {PYLON}, spears lowered, faces gone slack like children hearing a school bell. Dying golden light, dust falling, an old obedience in tired bodies.
 
-[Two-shot, slow tracking, 6s] Vaelion comes on, and Ilmiril walks backward in front of him, giving ground a step at a time.
-> Two-shot, slow tracking. {VAELION_MOON} comes on, and {ILMIRIL_MOON} walks backward in front of him, giving ground a step at a time, in {PYLON}. Weak gold from one side, breath steaming.
+[Two-shot, slow tracking, 6s] Vaelion comes on, and Imoryn walks backward in front of him, giving ground a step at a time.
+> Two-shot, slow tracking. {VAELION_MOON} comes on, and {IMORYN_MOON} walks backward in front of him, giving ground a step at a time, in {PYLON}. Weak gold from one side, breath steaming.
 
 @VAELION
 Where’s the stone? Has your friend got it?
 
-@ILMIRIL
+@IMORYN
 He ran away.
 
 [Medium close-up, static, 6s] The light goes pale. Vaelion almost smiles at her.
@@ -940,16 +940,16 @@ No. I can hear it. It’s quite near.
 [Medium shot, handheld, 8s] Vaelion opens his hand. Behind the column a fist is pulled out straight, and Dro’zhan after it, dragged across the floor on his knees, holding on to a rib of metal with his other arm.
 > Medium shot, handheld. {DROZHAN_MOON} clings with one arm to a metal rib in {PYLON} while his other fist, blue light leaking between the claws, is dragged forward by an invisible force. Teeth bared, silent effort, terror.
 
-[Medium close-up, static, 8s] Ilmiril looks at the straining hand of the old man, and asks him the first thing she can think of.
-> Medium close-up, static. {ILMIRIL_MOON} looks at the straining hand of an old man, then up at his face, and calls out quickly, in {PYLON}. Guttering light, long shadows, a hum losing its note.
+[Medium close-up, static, 8s] Imoryn looks at the straining hand of the old man, and asks him the first thing she can think of.
+> Medium close-up, static. {IMORYN_MOON} looks at the straining hand of an old man, then up at his face, and calls out quickly, in {PYLON}. Guttering light, long shadows, a hum losing its note.
 
-@ILMIRIL
+@IMORYN
 What were they called?
 
 @VAELION (off)
 Who?
 
-@ILMIRIL
+@IMORYN
 Your children. You said that you had three.
 
 [Medium close-up, static, 6s] Vaelion stops walking, and his open hand sinks a little.
@@ -964,10 +964,10 @@ Nobody asks me that.
 @VAELION
 Tavarion. He was the eldest. And then Estre and Ondil. Estre was first by ten minutes, and she never let him forget it.
 
-[Two-shot, static, 5s] Vaelion and Ilmiril stand still, close to the column now.
-> Two-shot, static. {VAELION_MOON} and {ILMIRIL_MOON} stand still, close to the column now, in {PYLON}. Dull gold on wet eyes, dust still coming down. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+[Two-shot, static, 5s] Vaelion and Imoryn stand still, close to the column now.
+> Two-shot, static. {VAELION_MOON} and {IMORYN_MOON} stand still, close to the column now, in {PYLON}. Dull gold on wet eyes, dust still coming down. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
-@ILMIRIL
+@IMORYN
 What would they say? If they were here?
 
 [Medium close-up, static, 10s] Vaelion really considers it.
@@ -982,17 +982,17 @@ Tavarion would say that I’m right. He was very like me. Ondil wouldn’t say a
 @VAELION
 Estre would ask me to stop.
 
-[Medium close-up, static, 9s] Ilmiril pleads with him, quite simply.
-> Medium close-up, static. {ILMIRIL_MOON} holds out both burned hands, palms up, her brows drawn together and her eyes wet, in {PYLON}. Dying golden light, frost falling from the dark. Quiet natural acting, shallow focus. The background falls away into darkness.
+[Medium close-up, static, 9s] Imoryn pleads with him, quite simply.
+> Medium close-up, static. {IMORYN_MOON} holds out both burned hands, palms up, her brows drawn together and her eyes wet, in {PYLON}. Dying golden light, frost falling from the dark. Quiet natural acting, shallow focus. The background falls away into darkness.
 
-@ILMIRIL
+@IMORYN
 Then stop.
 
 @VAELION (off)
 I know what she’d say, child. She’s said it to me every night for twenty-six years.
 
-[Close-up, static, 6s] Ilmiril watches the old man’s open hand, which has begun to tremble.
-> Close-up, static. {ILMIRIL_MOON} watches the old man’s open hand, which has begun to tremble, in {PYLON}. Dull gold on wet eyes, dust still coming down. The background falls away into darkness.
+[Close-up, static, 6s] Imoryn watches the old man’s open hand, which has begun to tremble.
+> Close-up, static. {IMORYN_MOON} watches the old man’s open hand, which has begun to tremble, in {PYLON}. Dull gold on wet eyes, dust still coming down. The background falls away into darkness.
 
 @VAELION (off)
 And then in the morning I go down to the dock.
@@ -1006,10 +1006,10 @@ And then in the morning I go down to the dock.
 @VAELION
 She came to see me, the night before they left. She said, I don’t want to go. She’d never asked me for anything.
 
-[Close-up, static, 7s] Ilmiril is very still.
-> Close-up, static. {ILMIRIL_MOON} is very still, in {PYLON}. Dying golden light, frost falling from the dark. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
+[Close-up, static, 7s] Imoryn is very still.
+> Close-up, static. {IMORYN_MOON} is very still, in {PYLON}. Dying golden light, frost falling from the dark. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
 
-@ILMIRIL
+@IMORYN
 What did you say?
 
 @VAELION (off)
@@ -1056,16 +1056,16 @@ You’ve never once asked us what we’d like.
 
 ## 9. INT. THE PYLON. YOUR HANDS ARE COLD
 
-[Medium close-up, static, 8s] Ilmiril points at the small bones in the seat, with the child’s blanket over the knees.
-> Medium close-up, static. {ILMIRIL_MOON} points at the small bones in the seat, with the child’s blanket over the knees, in {PYLON}. Orange glow under his ribs, frost in the air.
+[Medium close-up, static, 8s] Imoryn points at the small bones in the seat, with the child’s blanket over the knees.
+> Medium close-up, static. {IMORYN_MOON} points at the small bones in the seat, with the child’s blanket over the knees, in {PYLON}. Orange glow under his ribs, frost in the air.
 
-@ILMIRIL
+@IMORYN
 She was sitting there. She was meant to have two months, and nobody came to take over.
 
-[Medium close-up, static, 8s] Ilmiril is not trying to win. She is only telling him.
-> Medium close-up, static. {ILMIRIL_MOON} speaks quietly with her arms hanging at her sides, shaking her head a little, in {PYLON}. Dying golden beams, each breath a cloud. Shallow focus, the eyes do the work.
+[Medium close-up, static, 8s] Imoryn is not trying to win. She is only telling him.
+> Medium close-up, static. {IMORYN_MOON} speaks quietly with her arms hanging at her sides, shaking her head a little, in {PYLON}. Dying golden beams, each breath a cloud. Shallow focus, the eyes do the work.
 
-@ILMIRIL
+@IMORYN
 That’s why it walked, when you were six. She was dead. There wasn’t anybody in the seat.
 
 [Close-up, static, 9s] Vaelion looks at the bones for a long time.
@@ -1074,16 +1074,16 @@ That’s why it walked, when you were six. She was dead. There wasn’t anybody 
 @VAELION
 Is that true?
 
-@ILMIRIL (off)
+@IMORYN (off)
 She told us.
 
 @VAELION
 So it only needed one person to come.
 
-[Two-shot, static, 7s] Vaelion and Ilmiril look at each other.
-> Two-shot, static. {VAELION_MOON} and {ILMIRIL_MOON} look at each other, in {PYLON}. Weak gold light, frost falling from his sleeves. Face slightly off center, deep shadow behind. Held breath, small human scale.
+[Two-shot, static, 7s] Vaelion and Imoryn look at each other.
+> Two-shot, static. {VAELION_MOON} and {IMORYN_MOON} look at each other, in {PYLON}. Weak gold light, frost falling from his sleeves. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
-@ILMIRIL
+@IMORYN
 Yes.
 
 @VAELION
@@ -1095,13 +1095,13 @@ And nobody did. You see? They had all that time, and nobody went.
 [Close-up, handheld, 5s] Dro’zhan’s claws slip off the metal, one, then another.
 > Close-up, handheld. The claws of {DROZHAN_MOON} slide one by one off a rib of black metal in {PYLON}, scoring bright lines, blue light blazing from his other fist. Dying golden light, grinding sound, strength running out.
 
-[Two-shot, static, 8s] Ilmiril has taken hold of both Vaelion’s hands.
-> Close two-shot, static. {VAELION_MOON} and {ILMIRIL_MOON} stand very close, face to face, hands joined, in {PYLON}. Orange glow under his ribs lighting both faces, frost in the air, awful tenderness.
+[Two-shot, static, 8s] Imoryn has taken hold of both Vaelion’s hands.
+> Close two-shot, static. {VAELION_MOON} and {IMORYN_MOON} stand very close, face to face, hands joined, in {PYLON}. Orange glow under his ribs lighting both faces, frost in the air, awful tenderness.
 
 @VAELION
 Your hands are cold.
 
-@ILMIRIL
+@IMORYN
 You’re very warm.
 
 [Medium close-up, static, 9s] Vaelion answers without suspicion.
@@ -1110,7 +1110,7 @@ You’re very warm.
 @VAELION
 It’s a spell. It’s the only thing holding me up.
 
-@ILMIRIL (off)
+@IMORYN (off)
 I know. I can feel where it is.
 
 [Medium close-up, static, 7s] Vaelion understands, and does not try to pull away.
@@ -1119,13 +1119,13 @@ I know. I can feel where it is.
 @VAELION
 Ah.
 
-[Two-shot, static, 9s] Vaelion and Ilmiril stay joined, the glow in his chest beginning to dim, frost forming where their hands meet.
-> Two-shot, static. {VAELION_MOON} and {ILMIRIL_MOON} stay joined, the glow in his chest beginning to dim, frost forming where their hands meet, in {PYLON}. Dying golden beams, each breath a cloud.
+[Two-shot, static, 9s] Vaelion and Imoryn stay joined, the glow in his chest beginning to dim, frost forming where their hands meet.
+> Two-shot, static. {VAELION_MOON} and {IMORYN_MOON} stay joined, the glow in his chest beginning to dim, frost forming where their hands meet, in {PYLON}. Dying golden beams, each breath a cloud.
 
 @VAELION
 I’d stop you, if I could. I want you to know that. I’m not letting you.
 
-@ILMIRIL
+@IMORYN
 I know you’re not.
 
 [Medium close-up, static, 7s] Vaelion is afraid now, and very courteous.
@@ -1134,26 +1134,26 @@ I know you’re not.
 @VAELION
 Is it quick?
 
-@ILMIRIL (off)
+@IMORYN (off)
 I don’t know. I’ve only done it to a machine.
 
 [Medium shot, static, 6s] The guards have seen. One of them takes a step, and Nirya puts an arm across his chest.
 > Medium shot, static. In {PYLON}, {NIRYA} holds one arm out across the chest of a younger-looking guard in a white cloak to keep him back, her own face wet. Dying gold light, a terrible permission.
 
-[Two-shot, static, 9s] Vaelion and Ilmiril sink down together to their knees.
-> Two-shot, static. {VAELION_MOON} and {ILMIRIL_MOON} sink down together to their knees, in {PYLON}. Orange glow under his ribs, frost in the air. The background falls away into darkness. Shallow focus, the eyes do the work.
+[Two-shot, static, 9s] Vaelion and Imoryn sink down together to their knees.
+> Two-shot, static. {VAELION_MOON} and {IMORYN_MOON} sink down together to their knees, in {PYLON}. Orange glow under his ribs, frost in the air. The background falls away into darkness. Shallow focus, the eyes do the work.
 
 @VAELION
 The fire. In their room. Somebody ought to tell Anreth that she can let it go out.
 
-@ILMIRIL
+@IMORYN
 I’ll tell her.
 
 [Extreme close-up, static, 7s] The orange light under the thin cloth gets small, like a coal somebody has stopped blowing on.
 > Extreme close-up, static. A small orange glow beneath a thin ivory robe shrinks and darkens like a dying coal, frost creeping inward across the cloth from two joined hands. Cold gold light, a life going out.
 
-[Close-up, static, 12s] It goes out. There is frost on his eyelashes. Ilmiril holds on to him, burning, until there is nothing left to take, and then goes on holding him.
-> Close-up, static. {ILMIRIL_MOON} kneels in {PYLON} holding a dead old man against her shoulder, frost on his white hair, steam rising from her own skin, tears drying as they fall. Dying light, silence, horror at herself.
+[Close-up, static, 12s] It goes out. There is frost on his eyelashes. Imoryn holds on to him, burning, until there is nothing left to take, and then goes on holding him.
+> Close-up, static. {IMORYN_MOON} kneels in {PYLON} holding a dead old man against her shoulder, frost on his white hair, steam rising from her own skin, tears drying as they fall. Dying light, silence, horror at herself.
 
 [Wide shot, static, 8s] One spear falls, slowly, and then the two others. They make hardly any noise.
 > Wide shot, static. Three spears drift down out of open hands and settle on the stone floor of {PYLON} around a kneeling woman and a dead old man, dust rising softly. Low gold light, the end of an obedience.
@@ -1196,26 +1196,26 @@ Push it! It sticks!
 @CALARA
 Now somebody’s got to do it. Put your hand on it. Hurry up!
 
-[Medium shot, static, 7s] Titus gets up off the floor, with the back of his blankets still smoking. He looks round for somebody else. He puts his good hand flat on the metal.
-> Medium shot, static. {TITUS_MOON} gets up off the floor, smoke rising from his blankets, glances left and right, and lays his good hand flat on dark metal, in {PYLON}. Almost dark, one blue spark, frost everywhere.
+[Medium shot, static, 7s] Aurel gets up off the floor, with the back of his blankets still smoking. He looks round for somebody else. He puts his good hand flat on the metal.
+> Medium shot, static. {AUREL_MOON} gets up off the floor, smoke rising from his blankets, glances left and right, and lays his good hand flat on dark metal, in {PYLON}. Almost dark, one blue spark, frost everywhere.
 
-[Close-up, static, 6s] Titus shuts his eyes. A warm light comes up on his face, from nowhere. It is lamplight.
-> Close-up, static. {TITUS_MOON} shuts his eyes. A warm light comes up on his face, from nowhere. It is lamplight, in {PYLON}. Red light beginning deep in the crystal. The background falls away into darkness.
+[Close-up, static, 6s] Aurel shuts his eyes. A warm light comes up on his face, from nowhere. It is lamplight.
+> Close-up, static. {AUREL_MOON} shuts his eyes. A warm light comes up on his face, from nowhere. It is lamplight, in {PYLON}. Red light beginning deep in the crystal. The background falls away into darkness.
 
 [Wide shot, static, 9s] The table is there again, all round him. The pot, the steam, the eleven. Sabina moves up to make room.
-> Wide shot, static. {TITUS_MOON} stands with one hand on a dark column while the golden kitchen vision of {ELEVEN} surrounds him like a room, faces turning to him, a gap on the bench at his knee. Warmth, a trap made of love.
+> Wide shot, static. {AUREL_MOON} stands with one hand on a dark column while the golden kitchen vision of {ELEVEN} surrounds him like a room, faces turning to him, a gap on the bench at his knee. Warmth, a trap made of love.
 
-[Close-up, static, 5s] Titus speaks with his eyes shut.
-> Close-up, static. {TITUS_MOON} speaks with his eyes shut, in {PYLON}. Two lights fighting on the skin, gold and red. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+[Close-up, static, 5s] Aurel speaks with his eyes shut.
+> Close-up, static. {AUREL_MOON} speaks with his eyes shut, in {PYLON}. Two lights fighting on the skin, gold and red. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
-@TITUS
+@AUREL
 No. That isn’t it. That isn’t what happened.
 
-[Close-up, static, 9s] Titus begins at the beginning, like a man giving evidence.
-> Close-up, static. {TITUS_MOON} stands with his eyes shut and one palm on dark metal, speaking slowly, his back straight, his chin lowered, in {PYLON}. Almost dark, one blue spark, frost everywhere. Face slightly off center, deep shadow behind. Held breath, small human scale.
+[Close-up, static, 9s] Aurel begins at the beginning, like a man giving evidence.
+> Close-up, static. {AUREL_MOON} stands with his eyes shut and one palm on dark metal, speaking slowly, his back straight, his chin lowered, in {PYLON}. Almost dark, one blue spark, frost everywhere. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
-@TITUS
-It was raining. I went down three steps. I knocked. They said, who’s there, and I said, it’s Titus.
+@AUREL
+It was raining. I went down three steps. I knocked. They said, who’s there, and I said, it’s Aurel.
 
 [Medium shot, static, 7s] In the picture the door opens. The woman with flour on her arms looks at him, and then behind him.
 > Medium shot, static. {SABINA} opens the street door of {SABINA_KITCHEN} to the rain, smiling, then her eyes shift past the camera to something behind it and the smile stays half made. Cold blue light entering a warm room.
@@ -1223,40 +1223,40 @@ It was raining. I went down three steps. I knocked. They said, who’s there, an
 @SABINA
 Come in, you’re letting the cold in.
 
-[Close-up, static, 9s] Titus has tears running into his stubble, and he goes on.
-> Close-up, static. {TITUS_MOON} has tears running into his stubble, and he goes on, in {PYLON}. Blue light from the notch, black shadows. Quiet natural acting, shallow focus. The background falls away into darkness.
+[Close-up, static, 9s] Aurel has tears running into his stubble, and he goes on.
+> Close-up, static. {AUREL_MOON} has tears running into his stubble, and he goes on, in {PYLON}. Blue light from the notch, black shadows. Quiet natural acting, shallow focus. The background falls away into darkness.
 
-@TITUS
+@AUREL
 There was a spring on it. So I held it. I held the door.
 
 [Medium shot, static, 9s] They get up from the table one at a time and go past him. The bench empties. The lamp is still burning over the bowls.
 > Medium shot, static. {ELEVEN} rise from the table in {SABINA_KITCHEN} and file silently past the camera into rain, one old man leaning on an unseen arm, leaving steam above full bowls. Lamplight dimming, shame.
 
-[Close-up, static, 4s] Titus says it to the metal.
-> Close-up, static. {TITUS_MOON} says it to the metal, in {PYLON}. Almost dark, one blue spark, frost everywhere. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+[Close-up, static, 4s] Aurel says it to the metal.
+> Close-up, static. {AUREL_MOON} says it to the metal, in {PYLON}. Almost dark, one blue spark, frost everywhere. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
-@TITUS
+@AUREL
 Eleven of them.
 
 [Wide shot, static, 7s] A red thread has lit up in the bottom of the column. It climbs as high as a man, and stops, and shakes.
 > Wide shot, static. Deep inside the vast dark column of {PYLON} one thread of red light climbs to the height of a man and trembles there, tiny figures below. Darkness all round, not enough.
 
-[Two-shot, static, 6s] Dro’zhan puts his hand on the metal, next to the hand of Titus.
-> Two-shot, static. {DROZHAN_MOON} puts his hand on the metal, next to the hand of {TITUS_MOON}, in {PYLON}. Blue light from the notch, black shadows. Face slightly off center, deep shadow behind.
+[Two-shot, static, 6s] Dro’zhan puts his hand on the metal, next to the hand of Aurel.
+> Two-shot, static. {DROZHAN_MOON} puts his hand on the metal, next to the hand of {AUREL_MOON}, in {PYLON}. Blue light from the notch, black shadows. Face slightly off center, deep shadow behind.
 
 @DRO’ZHAN
 There was a boy with a candle. And I pushed him.
 
-[Medium close-up, static, 8s] Ilmiril, on the floor, with the dead man’s head in her lap. She has no strength to get up. She says it from where she is.
-> Medium close-up, static. {ILMIRIL_MOON}, on the floor, with the dead man’s head in her lap. She has no strength to get up. She says it from where she is, in {PYLON}. Two lights fighting on the skin, gold and red.
+[Medium close-up, static, 8s] Imoryn, on the floor, with the dead man’s head in her lap. She has no strength to get up. She says it from where she is.
+> Medium close-up, static. {IMORYN_MOON}, on the floor, with the dead man’s head in her lap. She has no strength to get up. She says it from where she is, in {PYLON}. Two lights fighting on the skin, gold and red.
 
-@ILMIRIL
+@IMORYN
 His feet were cold. Ammar’s. I had them in my hands. He said his feet were cold.
 
-[Close-up, static, 6s] Titus leans his forehead on the column.
-> Close-up, static. {TITUS_MOON} leans his forehead on the column, in {PYLON}. Almost dark, one blue spark, frost everywhere. Quiet natural acting, shallow focus. The background falls away into darkness. Shallow focus, the eyes do the work.
+[Close-up, static, 6s] Aurel leans his forehead on the column.
+> Close-up, static. {AUREL_MOON} leans his forehead on the column, in {PYLON}. Almost dark, one blue spark, frost everywhere. Quiet natural acting, shallow focus. The background falls away into darkness. Shallow focus, the eyes do the work.
 
-@TITUS
+@AUREL
 That’s what happened.
 
 [Wide shot, slow tilt up, 11s] The light goes up. It fills the column from the foot to where nobody can see, deep red, and the rock turns red, and all their faces.
@@ -1383,10 +1383,10 @@ A hundred.
 [Wide shot, static, 9s] The chamber is red from top to bottom, and quiet. People are sitting where they fell. The column hums on one clean note.
 > Wide shot, static. {PYLON} glowing deep red, exhausted people slumped against rock and stone rings, a dead old man covered with a shawl by the wall. One pure low note, dust settling, peace that does not trust itself.
 
-[Medium shot, static, 6s] Titus is on the floor with his back against the column and his legs out in front of him.
-> Medium shot, static. {TITUS_MOON} is on the floor with his back against the column and his legs out in front of him, in {PYLON}. Deep red light, steady, dust settling.
+[Medium shot, static, 6s] Aurel is on the floor with his back against the column and his legs out in front of him.
+> Medium shot, static. {AUREL_MOON} is on the floor with his back against the column and his legs out in front of him, in {PYLON}. Deep red light, steady, dust settling.
 
-@TITUS
+@AUREL
 Has it stopped?
 
 [Medium close-up, static, 4s] Dro’zhan is looking up at the picture of the world.
@@ -1404,8 +1404,8 @@ It’s stopped. It’s standing on one leg.
 @IRIUS (off, from the stone)
 You did it! Did you see? Oh, well done. Well done, all of you!
 
-[Medium close-up, static, 7s] Ilmiril sits by the wall. She has drawn the old man’s shawl up over his face, and does not know what to do with her hands now.
-> Medium close-up, static. {ILMIRIL_MOON} sits by a wall beside a body covered with a shawl, folds her hands, unfolds them and tucks them under her arms, in {PYLON}. Red light on tired faces, frost melting on the floor.
+[Medium close-up, static, 7s] Imoryn sits by the wall. She has drawn the old man’s shawl up over his face, and does not know what to do with her hands now.
+> Medium close-up, static. {IMORYN_MOON} sits by a wall beside a body covered with a shawl, folds her hands, unfolds them and tucks them under her arms, in {PYLON}. Red light on tired faces, frost melting on the floor.
 
 [Medium close-up, static, 4s] Calara is frowning at the column.
 > Medium close-up, static. {CALARA} is frowning at the column, in {PYLON}. Warm red glow, a single clean note. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
@@ -1422,8 +1422,8 @@ There’s writing coming.
 @CALARA
 “Held. Until. Dawn.”
 
-[Medium close-up, static, 6s] Titus shuts his eyes.
-> Medium close-up, static. {TITUS_MOON} shuts his eyes, in {PYLON}. Warm red glow, a single clean note. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+[Medium close-up, static, 6s] Aurel shuts his eyes.
+> Medium close-up, static. {AUREL_MOON} shuts his eyes, in {PYLON}. Warm red glow, a single clean note. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
 @IRIUS (off, from the stone)
 What does it say? Would somebody read it to me?

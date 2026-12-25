@@ -2,8 +2,8 @@
 
 ## 1. EXT. THE OLD MINE ROAD, CAMP. NIGHT
 
-[Wide shot, static, 7s] A bare road high in the mountains. A very small fire. Titus, Dro’zhan and Ilmiril sit round it with Yara, who has not said a word since the morning.
-> Wide shot, static. {TITUS}, {DROZHAN} and {ILMIRIL} sit close around a very small fire on a bare mountain road, {YARA} apart from them with her back half turned. Set in {MINE_ROAD}. Stars, bare rock, four people close to very little warmth.
+[Wide shot, static, 7s] A bare road high in the mountains. A very small fire. Aurel, Dro’zhan and Imoryn sit round it with Yara, who has not said a word since the morning.
+> Wide shot, static. {AUREL}, {DROZHAN} and {IMORYN} sit close around a very small fire on a bare mountain road, {YARA} apart from them with her back half turned. Set in {MINE_ROAD}. Stars, bare rock, four people close to very little warmth.
 
 [Medium close-up, static, 6s] Dro’zhan holds a piece of cheese out to her.
 > Medium close-up, static. {DROZHAN} holds out a piece of cheese to somebody across a small fire. Set in {MINE_ROAD}. Small firelight from below, black sky behind, dry cold. Steady frame, background soft, breath and small gestures only.
@@ -29,16 +29,16 @@ I was asked before you. To take people down into the Hollow Brass.
 @YARA
 Elves. They were very polite. It was too much money. When it’s too much, there’s something they’re not telling you. So I said no.
 
-[Medium close-up, static, 11s] Ilmiril thinks that she is owed an explanation in return.
-> Medium close-up, static. {ILMIRIL}, wrapped in her cloak beside a small fire in {MINE_ROAD}, explains something across the flames, exact and tired. Ember light on one cheek, frost on the stones, long lens, dark background.
+[Medium close-up, static, 11s] Imoryn thinks that she is owed an explanation in return.
+> Medium close-up, static. {IMORYN}, wrapped in her cloak beside a small fire in {MINE_ROAD}, explains something across the flames, exact and tired. Ember light on one cheek, frost on the stones, long lens, dark background.
 
-@ILMIRIL
+@IMORYN
 They want a metal plate that was left there. The plans of a ship. We would like to have it before they do.
 
-[Medium close-up, static, 4s] Titus looks up from his bootlace.
-> Medium close-up, static. {TITUS} looks up from his bootlace. Set in {MINE_ROAD}. Ember light, frost, a voice that is not used to talking. The camera does not move, the face slightly off center.
+[Medium close-up, static, 4s] Aurel looks up from his bootlace.
+> Medium close-up, static. {AUREL} looks up from his bootlace. Set in {MINE_ROAD}. Ember light, frost, a voice that is not used to talking. The camera does not move, the face slightly off center.
 
-@TITUS
+@AUREL
 And they asked somebody else.
 
 [Medium close-up, static, 8s] Yara takes a long time over it.
@@ -53,17 +53,17 @@ They asked down in the valley. I heard they’d asked Tamsin. I thought, well, h
 @YARA
 It’s an hour’s walk to Tamsin’s. I had the goats to do. I thought, I’ll go tomorrow.
 
-[Medium close-up, static, 6s] Ilmiril speaks across the fire.
-> Medium close-up, static. {ILMIRIL} speaks across the fire. Set in {MINE_ROAD}. Small firelight from below, black sky behind, dry cold. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 6s] Imoryn speaks across the fire.
+> Medium close-up, static. {IMORYN} speaks across the fire. Set in {MINE_ROAD}. Small firelight from below, black sky behind, dry cold. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 Would he have listened to you?
 
 @YARA (off)
 I don’t know. I didn’t go.
 
-[Close-up, static, 6s] Titus nods slowly, as if that were an answer to something else.
-> Close-up, static. {TITUS} nods slowly, his eyes on the embers. Set in {MINE_ROAD}. Ember light, frost, a voice that is not used to talking. The camera does not move, the face slightly off center.
+[Close-up, static, 6s] Aurel nods slowly, as if that were an answer to something else.
+> Close-up, static. {AUREL} nods slowly, his eyes on the embers. Set in {MINE_ROAD}. Ember light, frost, a voice that is not used to talking. The camera does not move, the face slightly off center.
 
 [Wide shot, static, 7s] Over the ridge the two moons have come up together. The small white one stands exactly in front of the thin red one.
 > Wide shot, static. {MOONS_ALIGNED}, seen from a mountain road, thin red light on the frost below, four tiny figures looking up. Set in {MINE_ROAD}. A tiny fire in an enormous cold night, frost on stone.
@@ -107,17 +107,17 @@ My grandad whistled for his dog up here, when he was six. They found him at dark
 @YARA
 He went down there, later. He had a bit of magic. He made a light, and something with brass feet came to have a look.
 
-[Medium close-up, static, 4s] Ilmiril draws her hands into her sleeves.
-> Medium close-up, static. {ILMIRIL} draws her hands into her sleeves. Set in {MINE_ROAD}. Ember light, frost, a voice that is not used to talking. Long lens, dark background, skin texture and tired eyes.
+[Medium close-up, static, 4s] Imoryn draws her hands into her sleeves.
+> Medium close-up, static. {IMORYN} draws her hands into her sleeves. Set in {MINE_ROAD}. Ember light, frost, a voice that is not used to talking. Long lens, dark background, skin texture and tired eyes.
 
-@ILMIRIL
+@IMORYN
 At the light?
 
 @YARA (off)
 He never lit another.
 
-[Wide shot, static, 6s] Nobody sleeps. Titus puts one more branch on the fire.
-> Wide shot, static. {TITUS} lays one branch on a very small fire while three wrapped figures lie awake around it with open eyes. Set in {MINE_ROAD}. A tiny fire in an enormous cold night, frost on stone.
+[Wide shot, static, 6s] Nobody sleeps. Aurel puts one more branch on the fire.
+> Wide shot, static. {AUREL} lays one branch on a very small fire while three wrapped figures lie awake around it with open eyes. Set in {MINE_ROAD}. A tiny fire in an enormous cold night, frost on stone.
 
 ## 2. EXT. THE PASTURE AND THE PLATEAU. DAY
 
@@ -136,16 +136,16 @@ I don’t let the sheep near that. They go in and they won’t come out, they ju
 @SHEPHERD
 You have to go in and carry them.
 
-[Medium shot, static, 9s] His granddaughter has walked up to Ilmiril and is holding out the lamb for her to see.
-> Medium shot, static. {SHEPHERD_GIRL} opens her cloak and shows a tiny lamb to {ILMIRIL}, who bends down awkwardly and lays one warm hand on it. {PASTURE}. Cold wind, a small kindness, unexpected softness.
+[Medium shot, static, 9s] His granddaughter has walked up to Imoryn and is holding out the lamb for her to see.
+> Medium shot, static. {SHEPHERD_GIRL} opens her cloak and shows a tiny lamb to {IMORYN}, who bends down awkwardly and lays one warm hand on it. {PASTURE}. Cold wind, a small kindness, unexpected softness.
 
 @GIRL
 He was born this morning. He’s too early. Your hand’s hot.
 
-[Close-up, static, 8s] Ilmiril keeps her hand on the lamb. It stops shivering.
-> Close-up, static. {ILMIRIL}, bending over a newborn lamb wrapped in sheepskin on {PASTURE}, keeps her palm on its side and watches it stop trembling. Cold wind in her hair, thin light, surprise at being trusted.
+[Close-up, static, 8s] Imoryn keeps her hand on the lamb. It stops shivering.
+> Close-up, static. {IMORYN}, bending over a newborn lamb wrapped in sheepskin on {PASTURE}, keeps her palm on its side and watches it stop trembling. Cold wind in her hair, thin light, surprise at being trusted.
 
-@ILMIRIL
+@IMORYN
 Keep him against you. Not by the fire. Against you.
 
 [Medium shot, static, 10s] Wat looks down the valley behind them.
@@ -154,16 +154,16 @@ Keep him against you. Not by the fire. Against you.
 @SHEPHERD
 Are those others with you?
 
-@TITUS (off)
+@AUREL (off)
 What others?
 
 @SHEPHERD
 There’s smoke down by the river since this morning. It’s a lot of smoke.
 
-[Medium shot, static, 10s] Titus looks at the smoke for a while.
-> Medium shot, static. {TITUS} stands on {PASTURE} and looks back down at thin columns of campfire smoke rising from a far river valley, his hand on his sword. Cold light, wind, the hunt closing in.
+[Medium shot, static, 10s] Aurel looks at the smoke for a while.
+> Medium shot, static. {AUREL} stands on {PASTURE} and looks back down at thin columns of campfire smoke rising from a far river valley, his hand on his sword. Cold light, wind, the hunt closing in.
 
-@TITUS
+@AUREL
 Take the girl and the sheep over the other side. Do it today.
 
 @SHEPHERD (off)
@@ -172,8 +172,8 @@ And where do I put a hundred sheep?
 [Wide shot, static, 7s] Bare rock under a cliff. In the middle of it is a round hole wide enough to swallow a cart, lined with yellow metal. The wind has dropped.
 > Wide shot, static. Four small figures walk out across bare rock toward a wide round hole in the ground, their steps slowing. Set in {PLATEAU}. Grey stone, gleaming yellow metal, a silence with a hum in it.
 
-[Close-up, static, 5s] Titus stamps his heel. It sounds like the floor of a cart.
-> Close-up, static. {TITUS} stamps one heel on bare rock and listens, uneasy. Set in {PLATEAU}. Cold still air, warm vapor drifting past the face. Steady frame, background soft, breath and small gestures only.
+[Close-up, static, 5s] Aurel stamps his heel. It sounds like the floor of a cart.
+> Close-up, static. {AUREL} stamps one heel on bare rock and listens, uneasy. Set in {PLATEAU}. Cold still air, warm vapor drifting past the face. Steady frame, background soft, breath and small gestures only.
 
 [Medium close-up, static, 6s] Dro’zhan leans over the edge and sniffs.
 > Medium close-up, static. {DROZHAN} leans over the edge of a deep hole, warm air moving his fur, sniffing. Set in {PLATEAU}. Grey light, vapor, boots on hollow stone. Long lens, dark background, skin texture and tired eyes.
@@ -181,10 +181,10 @@ And where do I put a hundred sheep?
 @DRO’ZHAN
 It’s warm. It smells like somebody’s kitchen. No. Like a cart. Like oil.
 
-[Medium close-up, static, 8s] Ilmiril touches the metal with one finger.
-> Medium close-up, static. {ILMIRIL} touches the metal with one finger. Set in {PLATEAU}. Cold still air, warm vapor drifting past the face. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 8s] Imoryn touches the metal with one finger.
+> Medium close-up, static. {IMORYN} touches the metal with one finger. Set in {PLATEAU}. Cold still air, warm vapor drifting past the face. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 There isn’t any rust on it. It’s thousands of years old. Somebody might have wiped it this morning.
 
 [Medium shot, static, 6s] Yara ties her blue rope to a ring and leans her whole weight on it.
@@ -205,60 +205,60 @@ And how do we get up again?
 @YARA (off)
 There’s rungs. Most of them hold.
 
-[Two-shot, static, 7s] Titus goes to the edge. Yara catches his sleeve.
-> Two-shot, static. {TITUS} goes to the edge. {YARA} catches his sleeve. Set in {PLATEAU}. Cold still air, warm vapor drifting past the face. Shallow focus, small natural movements, eyes doing most of the work.
+[Two-shot, static, 7s] Aurel goes to the edge. Yara catches his sleeve.
+> Two-shot, static. {AUREL} goes to the edge. {YARA} catches his sleeve. Set in {PLATEAU}. Cold still air, warm vapor drifting past the face. Shallow focus, small natural movements, eyes doing most of the work.
 
 @YARA
 Tamsin’s got a thin sort of beard. In case you see him.
 
-@TITUS
+@AUREL
 All right.
 
 ## 3. INT. THE GREAT SHAFT. DAY WITHOUT LIGHT
 
-[Low angle, static, 7s] The disc of daylight is already small. Titus, Dro’zhan and Ilmiril climb down the rungs, one lantern hanging from the big man’s belt.
-> Low angle, static. Seen from below, {TITUS}, {DROZHAN} and {ILMIRIL} climb down a ladder of metal rungs, a lantern swinging from a belt, daylight a small disc above. Set in {HOLLOW_SHAFT}. Warm dark, lantern light from below, hands on metal.
+[Low angle, static, 7s] The disc of daylight is already small. Aurel, Dro’zhan and Imoryn climb down the rungs, one lantern hanging from the big man’s belt.
+> Low angle, static. Seen from below, {AUREL}, {DROZHAN} and {IMORYN} climb down a ladder of metal rungs, a lantern swinging from a belt, daylight a small disc above. Set in {HOLLOW_SHAFT}. Warm dark, lantern light from below, hands on metal.
 
-[Close-up, static, 6s] Ilmiril has stopped, both arms round a rung, her cheek against the metal.
-> Close-up, static. {ILMIRIL} has stopped, both arms round a rung, her cheek against the metal. Set in {HOLLOW_SHAFT}. One swinging lantern, brass wall, sweat in warm air. Steady frame, background soft, breath and small gestures only.
+[Close-up, static, 6s] Imoryn has stopped, both arms round a rung, her cheek against the metal.
+> Close-up, static. {IMORYN} has stopped, both arms round a rung, her cheek against the metal. Set in {HOLLOW_SHAFT}. One swinging lantern, brass wall, sweat in warm air. Steady frame, background soft, breath and small gestures only.
 
-[Medium close-up, static, 8s] Ilmiril keeps her voice even.
-> Medium close-up, static. {ILMIRIL} keeps her voice even. Set in {HOLLOW_SHAFT}. Warm dark, lantern light from below, hands on metal. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 8s] Imoryn keeps her voice even.
+> Medium close-up, static. {IMORYN} keeps her voice even. Set in {HOLLOW_SHAFT}. Warm dark, lantern light from below, hands on metal. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 How far down is it dark?
 
-@TITUS (off)
+@AUREL (off)
 All of it.
 
-@ILMIRIL
+@IMORYN
 I can make a light. It’s no trouble.
 
-[Medium close-up, static, 4s] Titus looks up from below her.
-> Medium close-up, static. {TITUS} clings to the rungs and looks up, lantern light on his face. Set in {HOLLOW_SHAFT}. One swinging lantern, brass wall, sweat in warm air. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 4s] Aurel looks up from below her.
+> Medium close-up, static. {AUREL} clings to the rungs and looks up, lantern light on his face. Set in {HOLLOW_SHAFT}. One swinging lantern, brass wall, sweat in warm air. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 No. You heard her. Something came to have a look.
 
-[Close-up, slow push in, 12s] Ilmiril does not move.
-> Close-up, slow push in. {ILMIRIL} does not move. Set in {HOLLOW_SHAFT}. Warm dark, lantern light from below, hands on metal. The camera does not move, the face slightly off center. Steady frame, background soft, breath and small gestures only.
+[Close-up, slow push in, 12s] Imoryn does not move.
+> Close-up, slow push in. {IMORYN} does not move. Set in {HOLLOW_SHAFT}. Warm dark, lantern light from below, hands on metal. The camera does not move, the face slightly off center. Steady frame, background soft, breath and small gestures only.
 
-@ILMIRIL
+@IMORYN
 And if the lantern goes out?
 
-@TITUS (off)
+@AUREL (off)
 I’ve got candles.
 
-@ILMIRIL
+@IMORYN
 I’m not good in the dark. I’m not asking for anything. I’d just like you to know.
 
-[Two-shot, static, 8s] Dro’zhan climbs back up two rungs, next to Ilmiril, and pulls his cuff down over his hand.
-> Two-shot, static. {DROZHAN} climbs up beside {ILMIRIL} on the rungs and offers her the end of his long sleeve. Set in {HOLLOW_SHAFT}. One swinging lantern, brass wall, sweat in warm air.
+[Two-shot, static, 8s] Dro’zhan climbs back up two rungs, next to Imoryn, and pulls his cuff down over his hand.
+> Two-shot, static. {DROZHAN} climbs up beside {IMORYN} on the rungs and offers her the end of his long sleeve. Set in {HOLLOW_SHAFT}. One swinging lantern, brass wall, sweat in warm air.
 
 @DRO’ZHAN
 Hold that. I can see down here.
 
-@ILMIRIL
+@IMORYN
 You can see?
 
 @DRO’ZHAN
@@ -267,23 +267,23 @@ It’s like when it’s nearly night.
 [Close-up on hands, static, 5s] Her fingers close on the green cuff.
 > Close-up on hands, static. Slender golden fingers close tightly on the cuff of a patched green sleeve beside a metal rung. Set in {HOLLOW_SHAFT}. Warm dark, lantern light from below, hands on metal.
 
-[Close-up, handheld, 6s] A rung turns under Titus’s boot like a spool.
+[Close-up, handheld, 6s] A rung turns under Aurel’s boot like a spool.
 > Close-up, handheld. A heavy boot slips as a brass rung spins under it like a spool, a lantern swinging wildly below. Set in {HOLLOW_SHAFT}. One swinging lantern, brass wall, sweat in warm air.
 
 @DRO’ZHAN (off)
-Titus!
+Aurel!
 
-[Medium shot, handheld, 6s] Titus hangs by his hands over the black, and then finds the next one with his foot.
-> Medium shot, handheld. {TITUS} hangs by both hands from a rung over blackness, legs kicking, then finds a foothold. Set in {HOLLOW_SHAFT}. Warm dark, lantern light from below, hands on metal.
+[Medium shot, handheld, 6s] Aurel hangs by his hands over the black, and then finds the next one with his foot.
+> Medium shot, handheld. {AUREL} hangs by both hands from a rung over blackness, legs kicking, then finds a foothold. Set in {HOLLOW_SHAFT}. Warm dark, lantern light from below, hands on metal.
 
-@TITUS
+@AUREL
 That one turns.
 
-[Wide shot, static, 7s] The bottom. Titus lets himself down onto a warm floor. Overhead, without a sound, a lamp comes on by itself. There is no flame in it.
-> Wide shot, static. {TITUS} steps off the last rung onto a clean brass floor as a flameless lamp in the ceiling begins to glow by itself. Set in {HOLLOW_SHAFT}. A shrinking disc of daylight far above, smooth brass, small people.
+[Wide shot, static, 7s] The bottom. Aurel lets himself down onto a warm floor. Overhead, without a sound, a lamp comes on by itself. There is no flame in it.
+> Wide shot, static. {AUREL} steps off the last rung onto a clean brass floor as a flameless lamp in the ceiling begins to glow by itself. Set in {HOLLOW_SHAFT}. A shrinking disc of daylight far above, smooth brass, small people.
 
-[Three-shot, static, 6s] Titus, Dro’zhan and Ilmiril look up at the lamp.
-> Three-shot, static. {TITUS}, {DROZHAN} and {ILMIRIL} look up at the lamp. Set in {HOLLOW_SHAFT}. Warm dark, lantern light from below, hands on metal. Long lens, dark background, skin texture and tired eyes.
+[Three-shot, static, 6s] Aurel, Dro’zhan and Imoryn look up at the lamp.
+> Three-shot, static. {AUREL}, {DROZHAN} and {IMORYN} look up at the lamp. Set in {HOLLOW_SHAFT}. Warm dark, lantern light from below, hands on metal. Long lens, dark background, skin texture and tired eyes.
 
 @DRO’ZHAN
 Who did that?
@@ -297,12 +297,12 @@ That’s a person.
 ## 4. INT. THE HALL OF THE DOOR. LAMPLIGHT
 
 [Wide shot, static, 7s] A round room, all yellow metal, without a speck of dust. A smooth door with no handle and no lock. On the wall beside it are five metal bars, from long to short, and a mallet on a chain.
-> Wide shot, static. {TITUS}, {DROZHAN} and {ILMIRIL} enter a round spotless brass room and face a smooth door without a handle. Set in {THRESHOLD}. Clean brass, steam, a door that has been waiting.
+> Wide shot, static. {AUREL}, {DROZHAN} and {IMORYN} enter a round spotless brass room and face a smooth door without a handle. Set in {THRESHOLD}. Clean brass, steam, a door that has been waiting.
 
-[Close-up on hands, static, 6s] Ilmiril turns the mallet over. The wood of the handle has been worn hollow by a great many hands.
+[Close-up on hands, static, 6s] Imoryn turns the mallet over. The wood of the handle has been worn hollow by a great many hands.
 > Close-up on hands, static. Slender golden hands turn over an old mallet hanging on a chain, its wooden handle worn hollow by thousands of mornings. Set in {THRESHOLD}. Pale flameless light, warm brass behind.
 
-@ILMIRIL
+@IMORYN
 They came to work through here. Every morning.
 
 [Wide shot, static, 7s] The walls play. A low note, a high one, one in the middle. Then nothing. Then the same again.
@@ -314,28 +314,28 @@ They came to work through here. Every morning.
 @DRO’ZHAN
 That’s what it did last night.
 
-[Medium shot, static, 6s] Titus takes the mallet, thinks, and hits a bar.
-> Medium shot, static. {TITUS} grips a small mallet in his big fist and strikes one of five metal bars, a short shovel held in his other hand. Set in {THRESHOLD}. Steady cold lamplight, faint steam, nerves.
+[Medium shot, static, 6s] Aurel takes the mallet, thinks, and hits a bar.
+> Medium shot, static. {AUREL} grips a small mallet in his big fist and strikes one of five metal bars, a short shovel held in his other hand. Set in {THRESHOLD}. Steady cold lamplight, faint steam, nerves.
 
-@TITUS
+@AUREL
 Low, that’s the long one. High. And then...
 
-[Wide shot, slow dolly in, 6s] A jet of steam bursts from the wall. Titus gets the shovel up in front of his face.
-> Wide shot, slow dolly in. A violent jet of white steam bursts out of a brass wall at {TITUS}, who throws up a shovel in front of his face. Set in {THRESHOLD}. Flameless lamplight on yellow brass, not a speck of dust.
+[Wide shot, slow dolly in, 6s] A jet of steam bursts from the wall. Aurel gets the shovel up in front of his face.
+> Wide shot, slow dolly in. A violent jet of white steam bursts out of a brass wall at {AUREL}, who throws up a shovel in front of his face. Set in {THRESHOLD}. Flameless lamplight on yellow brass, not a speck of dust.
 
 [Insert, static, 6s] When it clears, there is no paint left on the shovel, and not much of the edge.
 > Insert, static. A short iron shovel, its blade scoured bright and bent by steam, dripping hot water, held in a shaking hand. Set in {THRESHOLD}. Steady cold lamplight, faint steam, nerves.
 
 [Close-up, static, 6s] Deep inside the ruin something has started to tick.
-> Close-up, static. {ILMIRIL} turns her head toward a dark passage, hearing something mechanical begin far away. Set in {THRESHOLD}. Pale flameless light, warm brass behind. Shallow focus, small natural movements, eyes doing most of the work.
+> Close-up, static. {IMORYN} turns her head toward a dark passage, hearing something mechanical begin far away. Set in {THRESHOLD}. Pale flameless light, warm brass behind. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 What is that?
 
-[Medium close-up, static, 4s] Titus rubs his singed eyebrow.
-> Medium close-up, static. {TITUS} rubs his singed eyebrow. Set in {THRESHOLD}. Steady cold lamplight, faint steam, nerves. The camera does not move, the face slightly off center. Steady frame, background soft, breath and small gestures only.
+[Medium close-up, static, 4s] Aurel rubs his singed eyebrow.
+> Medium close-up, static. {AUREL} rubs his singed eyebrow. Set in {THRESHOLD}. Steady cold lamplight, faint steam, nerves. The camera does not move, the face slightly off center. Steady frame, background soft, breath and small gestures only.
 
-@TITUS
+@AUREL
 I did what it did. Low, high, middle.
 
 [Medium close-up, static, 7s] Dro’zhan has his head on one side.
@@ -344,7 +344,7 @@ I did what it did. Low, high, middle.
 @DRO’ZHAN
 You came straight in again after. You didn’t leave a gap.
 
-@TITUS (off)
+@AUREL (off)
 What gap?
 
 [Medium close-up, static, 9s] Dro’zhan is sure of this one.
@@ -353,10 +353,10 @@ What gap?
 @DRO’ZHAN
 That’s not finished, how you do it. Everyone knows that. You’ve got to wait. You leave the baby time to go off.
 
-[Medium close-up, static, 8s] Ilmiril does not follow.
-> Medium close-up, static. {ILMIRIL} frowns at him and tilts her head, one eyebrow raised. Set in {THRESHOLD}. Pale flameless light, warm brass behind. Shallow focus, small natural movements, eyes doing most of the work. The camera does not move, the face slightly off center.
+[Medium close-up, static, 8s] Imoryn does not follow.
+> Medium close-up, static. {IMORYN} frowns at him and tilts her head, one eyebrow raised. Set in {THRESHOLD}. Pale flameless light, warm brass behind. Shallow focus, small natural movements, eyes doing most of the work. The camera does not move, the face slightly off center.
 
-@ILMIRIL
+@IMORYN
 What baby?
 
 @DRO’ZHAN (off)
@@ -368,8 +368,8 @@ It’s what you sing them. That’s the tune. It’s just a thing you sing.
 [Close-up, static, 6s] Dro’zhan holds up one hand so that nobody will breathe.
 > Close-up, static. {DROZHAN} stands with one hand raised for silence, the mallet lowered, his eyes half shut. Set in {THRESHOLD}. Pale flameless light, warm brass behind. Steady frame, background soft, breath and small gestures only.
 
-[Three-shot, static, 6s] One breath. Two. Titus, Dro’zhan and Ilmiril do not move.
-> Three-shot, static. {TITUS}, {DROZHAN} and {ILMIRIL} stand motionless, holding their breath, watching a blank wall of metal. Set in {THRESHOLD}. Steady cold lamplight, faint steam, nerves. Long lens, dark background, skin texture and tired eyes.
+[Three-shot, static, 6s] One breath. Two. Aurel, Dro’zhan and Imoryn do not move.
+> Three-shot, static. {AUREL}, {DROZHAN} and {IMORYN} stand motionless, holding their breath, watching a blank wall of metal. Set in {THRESHOLD}. Steady cold lamplight, faint steam, nerves. Long lens, dark background, skin texture and tired eyes.
 
 [Wide shot, static, 6s] The door slides into the wall without a sound.
 > Wide shot, static. A smooth metal door slides sideways into a brass wall, warm darkness and a long corridor behind it. Set in {THRESHOLD}. Flameless lamplight on yellow brass, not a speck of dust.
@@ -388,19 +388,19 @@ She used to fall asleep before me, my mother.
 [Long shot, static, 6s] Near the far end a man in a green jacket is lying on his face, one arm stretched toward the way out.
 > Long shot, static. {GREEN_JACKET}, seen from far down the corridor. Set in {SLAB_CORRIDOR}. Brass walls, chalk crosses, a body near the far end. Layered foreground and background, slow drifting haze. Deep focus, small figures in a large space, nothing hurried.
 
-[Medium close-up, static, 6s] Titus puts out his arm in front of the others.
-> Medium close-up, static. {TITUS} puts out one arm like a barrier, staring down at the floor ahead. Set in {SLAB_CORRIDOR}. Cold lamplight, sweat, eyes on the floor. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 6s] Aurel puts out his arm in front of the others.
+> Medium close-up, static. {AUREL} puts out one arm like a barrier, staring down at the floor ahead. Set in {SLAB_CORRIDOR}. Cold lamplight, sweat, eyes on the floor. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 Stop. Look at the walls.
 
 [Insert, static, 6s] In the wall, at the height of a knee, there is a slit as long as a man. Its edges are clean and bright.
 > Insert, static. A long narrow slit at knee height in a brass wall, its edges bright and sharp, a dark brown stain beneath it. Set in {SLAB_CORRIDOR}. Pale light, brass wall close behind, nobody blinking.
 
-[Medium close-up, static, 7s] Ilmiril reads the floor.
-> Medium close-up, static. {ILMIRIL} reads the floor. Set in {SLAB_CORRIDOR}. Cold lamplight, sweat, eyes on the floor. Steady frame, background soft, breath and small gestures only. Long lens, dark background, skin texture and tired eyes.
+[Medium close-up, static, 7s] Imoryn reads the floor.
+> Medium close-up, static. {IMORYN} reads the floor. Set in {SLAB_CORRIDOR}. Cold lamplight, sweat, eyes on the floor. Steady frame, background soft, breath and small gestures only. Long lens, dark background, skin texture and tired eyes.
 
-@ILMIRIL
+@IMORYN
 He made those crosses. There’s chalk on his fingers. The third row, the sixth, the ninth.
 
 [Medium close-up, static, 6s] Dro’zhan crouches at the edge.
@@ -409,10 +409,10 @@ He made those crosses. There’s chalk on his fingers. The third row, the sixth,
 @DRO’ZHAN
 Every third one. So you step over them. That’s all right, that’s easy.
 
-[Medium close-up, static, 4s] Titus is looking at the dead man.
-> Medium close-up, static. {TITUS} is looking at the dead man. Set in {SLAB_CORRIDOR}. Cold lamplight, sweat, eyes on the floor. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 4s] Aurel is looking at the dead man.
+> Medium close-up, static. {AUREL} is looking at the dead man. Set in {SLAB_CORRIDOR}. Cold lamplight, sweat, eyes on the floor. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 He did that. And he’s dead.
 
 [Close-up, slow push in, 6s] Dro’zhan puts his claws on the floor, one for each row, and moves his lips.
@@ -427,10 +427,10 @@ Where is he? One, two... He’s on eleven. Why eleven?
 @DRO’ZHAN
 Three, six, nine. Then it’s twelve. It should’ve been twelve! He was only on eleven.
 
-[Medium close-up, static, 6s] Ilmiril tries to help.
-> Medium close-up, static. {ILMIRIL} leans in beside him and points along the rows of slabs, her lips moving. Set in {SLAB_CORRIDOR}. Pale light, brass wall close behind, nobody blinking. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 6s] Imoryn tries to help.
+> Medium close-up, static. {IMORYN} leans in beside him and points along the rows of slabs, her lips moving. Set in {SLAB_CORRIDOR}. Pale light, brass wall close behind, nobody blinking. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 Perhaps he fell back.
 
 @DRO’ZHAN (off)
@@ -445,7 +445,7 @@ Don’t. Don’t talk. I’ve lost it now.
 @DRO’ZHAN
 What’s that yellow bit? Across the middle.
 
-@TITUS (off)
+@AUREL (off)
 Copper.
 
 [Medium close-up, static, 10s] Dro’zhan talks faster and faster.
@@ -454,19 +454,19 @@ Copper.
 @DRO’ZHAN
 It’s where you breathe! You stop, and then you start again from the beginning. One, two, three, after the copper. One, two, three. That’s eleven!
 
-[Medium close-up, static, 10s] Titus works through it with his finger.
-> Medium close-up, static. {TITUS} works through it with his finger. Set in {SLAB_CORRIDOR}. Pale light, brass wall close behind, nobody blinking. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 10s] Aurel works through it with his finger.
+> Medium close-up, static. {AUREL} works through it with his finger. Set in {SLAB_CORRIDOR}. Pale light, brass wall close behind, nobody blinking. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 So the nine’s all right. He’d put a cross on it, and it’s all right.
 
 @DRO’ZHAN (off)
 He didn’t know. He’d done everything properly.
 
-[Medium close-up, static, 4s] Ilmiril looks at the wide floor.
-> Medium close-up, static. {ILMIRIL} looks at the wide floor. Set in {SLAB_CORRIDOR}. Cold lamplight, sweat, eyes on the floor. Shallow focus, small natural movements, eyes doing most of the work. The camera does not move, the face slightly off center.
+[Medium close-up, static, 4s] Imoryn looks at the wide floor.
+> Medium close-up, static. {IMORYN} looks at the wide floor. Set in {SLAB_CORRIDOR}. Cold lamplight, sweat, eyes on the floor. Shallow focus, small natural movements, eyes doing most of the work. The camera does not move, the face slightly off center.
 
-@ILMIRIL
+@IMORYN
 Are you certain?
 
 @DRO’ZHAN (off)
@@ -484,8 +484,8 @@ Dro’zhan goes first. You step where he steps. If I’m wrong, don’t do what 
 @DRO’ZHAN
 One. Two. Not that one.
 
-[Medium shot, slow tracking, 6s] Dro’zhan strides over the first cross, then over the second. Titus comes behind with his eyes fixed on the cat’s heels.
-> Medium shot, slow tracking. {DROZHAN} strides carefully over a chalk cross, {TITUS} following close behind with his eyes fixed on the feet in front of him. Set in {SLAB_CORRIDOR}. Pale light, brass wall close behind, nobody blinking.
+[Medium shot, slow tracking, 6s] Dro’zhan strides over the first cross, then over the second. Aurel comes behind with his eyes fixed on the cat’s heels.
+> Medium shot, slow tracking. {DROZHAN} strides carefully over a chalk cross, {AUREL} following close behind with his eyes fixed on the feet in front of him. Set in {SLAB_CORRIDOR}. Pale light, brass wall close behind, nobody blinking.
 
 @DRO’ZHAN
 Four. Five. Not that one. Seven. Eight.
@@ -499,14 +499,14 @@ Four. Five. Not that one. Seven. Eight.
 @DRO’ZHAN
 One.
 
-[Wide shot, static, 6s] He puts it down. The walls stay shut. Titus lets his breath go.
-> Wide shot, static. {DROZHAN} stands with both feet on a chalk cross, eyes screwed shut, {TITUS} breathing out behind him, nothing moving in the walls. Set in {SLAB_CORRIDOR}. Small cold lamps, a long floor in rows, slits in the walls.
+[Wide shot, static, 6s] He puts it down. The walls stay shut. Aurel lets his breath go.
+> Wide shot, static. {DROZHAN} stands with both feet on a chalk cross, eyes screwed shut, {AUREL} breathing out behind him, nothing moving in the walls. Set in {SLAB_CORRIDOR}. Small cold lamps, a long floor in rows, slits in the walls.
 
-[Medium shot, static, 6s] The next one is the dead man’s row. They go over him one at a time. Titus holds his cloak up so that it won’t touch him.
-> Medium shot, static. {TITUS} steps very carefully over a dead man in a green jacket, gathering his cloak so it does not brush him. Set in {SLAB_CORRIDOR}. Pale light, brass wall close behind, nobody blinking.
+[Medium shot, static, 6s] The next one is the dead man’s row. They go over him one at a time. Aurel holds his cloak up so that it won’t touch him.
+> Medium shot, static. {AUREL} steps very carefully over a dead man in a green jacket, gathering his cloak so it does not brush him. Set in {SLAB_CORRIDOR}. Pale light, brass wall close behind, nobody blinking.
 
-[Medium shot, static, 7s] On the far side Ilmiril kneels down at the edge of the row. She reaches back and closes the man’s eyes with two fingers.
-> Medium shot, static. {ILMIRIL} kneels and reaches out over a slab to close a dead shepherd’s eyes with two fingers. Set in {SLAB_CORRIDOR}. Cold lamplight, sweat, eyes on the floor. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium shot, static, 7s] On the far side Imoryn kneels down at the edge of the row. She reaches back and closes the man’s eyes with two fingers.
+> Medium shot, static. {IMORYN} kneels and reaches out over a slab to close a dead shepherd’s eyes with two fingers. Set in {SLAB_CORRIDOR}. Cold lamplight, sweat, eyes on the floor. Shallow focus, small natural movements, eyes doing most of the work.
 
 [Medium close-up, static, 4s] Dro’zhan is sitting against the wall with his head between his knees.
 > Medium close-up, static. {DROZHAN} is sitting against the wall with his head between his knees. Set in {SLAB_CORRIDOR}. Pale light, claws spread, a frightened man doing sums. The camera does not move, the face slightly off center.
@@ -517,7 +517,7 @@ The sleeves are turned up. It’s somebody else’s jacket.
 ## 6. INT. THE KEEPER’S ROOM. LAMPLIGHT
 
 [Wide shot, static, 7s] A round room with three round doors, and a metal drum in the center. A hum swells until it hurts the teeth, sinks to nearly nothing, and swells again.
-> Wide shot, static. {TITUS}, {DROZHAN} and {ILMIRIL} stand around a metal drum in a round brass room, hands over their ears. Set in {JUNCTION}. Three closed doors, a hum that swells and sinks, teeth buzzing.
+> Wide shot, static. {AUREL}, {DROZHAN} and {IMORYN} stand around a metal drum in a round brass room, hands over their ears. Set in {JUNCTION}. Three closed doors, a hum that swells and sinks, teeth buzzing.
 
 [Medium close-up, static, 6s] Dro’zhan points at the door on the right. When the hum sinks, they can hear it. Three knocks.
 > Medium close-up, static. {DROZHAN} points toward a round metal door, his ears straining. Set in {JUNCTION}. Pale lamplight, brass petals of a door behind. Long lens, dark background, skin texture and tired eyes.
@@ -525,16 +525,16 @@ The sleeves are turned up. It’s somebody else’s jacket.
 @DRO’ZHAN
 He’s in there.
 
-[Medium shot, static, 6s] Titus puts his shoulder to the door, and gets nothing out of it.
-> Medium shot, static. {TITUS} heaves with his shoulder against a round door of overlapping metal leaves that does not move. Set in {JUNCTION}. Flameless light, a hum felt in the bones.
+[Medium shot, static, 6s] Aurel puts his shoulder to the door, and gets nothing out of it.
+> Medium shot, static. {AUREL} heaves with his shoulder against a round door of overlapping metal leaves that does not move. Set in {JUNCTION}. Flameless light, a hum felt in the bones.
 
 [Insert, static, 6s] Round the stand of the drum runs an engraved wave. There is a black disc at the top of it, a dot on the way up, and an empty ring at the bottom.
 > Insert, static. An engraved wave runs round a brass stand, a solid disc at its crest, a dot on its slope, an empty ring in its trough, a golden finger following it. Set in {JUNCTION}. Pale lamplight, brass petals of a door behind.
 
-[Medium close-up, static, 7s] Ilmiril follows the wave with her finger, and with her other hand she follows the hum.
-> Medium close-up, static. {ILMIRIL} follows the wave with her finger, and with her other hand she follows the hum. Set in {JUNCTION}. Flameless light, a hum felt in the bones. Steady frame, background soft, breath and small gestures only.
+[Medium close-up, static, 7s] Imoryn follows the wave with her finger, and with her other hand she follows the hum.
+> Medium close-up, static. {IMORYN} follows the wave with her finger, and with her other hand she follows the hum. Set in {JUNCTION}. Flameless light, a hum felt in the bones. Steady frame, background soft, breath and small gestures only.
 
-@ILMIRIL
+@IMORYN
 It’s the noise. It goes up, and it comes down. And there’s a ring on his door.
 
 [Medium close-up, static, 9s] Dro’zhan has the drumstick.
@@ -543,7 +543,7 @@ It’s the noise. It goes up, and it comes down. And there’s a ring on his doo
 @DRO’ZHAN
 So you hit it when it’s quiet.
 
-@TITUS (off)
+@AUREL (off)
 Once. Last time I hit something, it took the edge off a shovel.
 
 [Close-up, slow push in, 6s] Dro’zhan waits. The hum goes down, and down.
@@ -561,8 +561,8 @@ I’ll stop here. In case it shuts.
 [Wide shot, static, 6s] A workshop. A stool lies on its side. Under the bench Tamsin is waving at them with both hands. Down. Get down.
 > Wide shot, static. {TAMSIN} lies flat beneath a workbench in a cramped brass workshop, waving both hands frantically downward. Set in {KEEPER_ROOM}. One low lamp, shadows with too many legs. The frame holds still long enough to feel the cold and the waiting.
 
-[Medium shot, static, 6s] Titus and Ilmiril go down on their hands and knees.
-> Medium shot, static. {TITUS} and {ILMIRIL} drop onto hands and knees on a metal floor, puzzled and afraid. Set in {KEEPER_ROOM}. One low lamp, dull brass, whispers. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium shot, static, 6s] Aurel and Imoryn go down on their hands and knees.
+> Medium shot, static. {AUREL} and {IMORYN} drop onto hands and knees on a metal floor, puzzled and afraid. Set in {KEEPER_ROOM}. One low lamp, dull brass, whispers. Shallow focus, small natural movements, eyes doing most of the work.
 
 [Low angle, static, 6s] In the corner something unfolds. It has eight legs, and it is as big as a dog.
 > Low angle, static. {SPIDER} unfolds in a dark corner, one leg at a time, its feet clicking on the metal floor. Set in {KEEPER_ROOM}. Dim light from the side, breath held.
@@ -570,8 +570,8 @@ I’ll stop here. In case it shuts.
 [Close-up, static, 6s] Tamsin puts a finger on his lips.
 > Close-up, static. {TAMSIN} puts a finger on his lips. Set in {KEEPER_ROOM}. One low lamp, sunken eyes, a man who has forgotten how to be with people. Steady frame, background soft, breath and small gestures only.
 
-[Close-up, handheld, 7s] It comes to Titus. It lifts one thin leg and feels his cheek, his broken nose, his mouth.
-> Close-up, handheld. {TITUS} stays motionless on hands and knees, his eyes shut, as a thin jointed brass leg delicately touches his cheek and nose. Set in {KEEPER_ROOM}. Dim light from the side, breath held.
+[Close-up, handheld, 7s] It comes to Aurel. It lifts one thin leg and feels his cheek, his broken nose, his mouth.
+> Close-up, handheld. {AUREL} stays motionless on hands and knees, his eyes shut, as a thin jointed brass leg delicately touches his cheek and nose. Set in {KEEPER_ROOM}. Dim light from the side, breath held.
 
 [Wide shot, static, 6s] It thinks. Then it goes back to its corner and folds itself up.
 > Wide shot, static. A brass machine with eight legs walks back to its dark corner and folds itself up, ticking more and more slowly. Set in {KEEPER_ROOM}. Dull brass, a workbench, something folded up in the corner.
@@ -582,16 +582,16 @@ I’ll stop here. In case it shuts.
 @TAMSIN (whispering)
 It thinks you’re one of them. If you’re on all fours. It only minds people.
 
-[Medium close-up, static, 7s] Titus crawls in next to him under the bench.
-> Medium close-up, static. {TITUS} lies on his side under a workbench, whispering gently. Set in {KEEPER_ROOM}. One low lamp, dull brass, whispers. Steady frame, background soft, breath and small gestures only.
+[Medium close-up, static, 7s] Aurel crawls in next to him under the bench.
+> Medium close-up, static. {AUREL} lies on his side under a workbench, whispering gently. Set in {KEEPER_ROOM}. One low lamp, dull brass, whispers. Steady frame, background soft, breath and small gestures only.
 
-@TITUS (whispering)
+@AUREL (whispering)
 Are you Tamsin?
 
 @TAMSIN (whispering)
 How do you know that?
 
-@TITUS (whispering)
+@AUREL (whispering)
 Yara said. She said a thin beard.
 
 [Medium close-up, static, 7s] Tamsin begins to laugh at that. Then he sees who is behind the big man. He sees her ears.
@@ -600,17 +600,17 @@ Yara said. She said a thin beard.
 @TAMSIN (whispering)
 No. No. I haven’t touched anything!
 
-[Medium close-up, static, 4s] Titus takes hold of the man’s wrist.
-> Medium close-up, static. {TITUS} takes hold of the man’s wrist. Set in {KEEPER_ROOM}. One low lamp, dull brass, whispers. Shallow focus, small natural movements, eyes doing most of the work. The camera does not move, the face slightly off center.
+[Medium close-up, static, 4s] Aurel takes hold of the man’s wrist.
+> Medium close-up, static. {AUREL} takes hold of the man’s wrist. Set in {KEEPER_ROOM}. One low lamp, dull brass, whispers. Shallow focus, small natural movements, eyes doing most of the work. The camera does not move, the face slightly off center.
 
-@TITUS (whispering)
+@AUREL (whispering)
 She’s with us.
 
 [Close-up, slow push in, 6s] Tamsin looks at the two of them. His face comes apart, and he cries with his fist in his mouth.
 > Close-up, slow push in. {TAMSIN} weeps without sound, his fist pressed into his mouth, his whole starved body shaking. Set in {KEEPER_ROOM}. Dim light, cracked lips, hope that frightens him. The camera does not move, the face slightly off center.
 
-[Medium shot, static, 6s] Ilmiril takes the bread out of her cloak, all of it, and puts it in front of him.
-> Medium shot, static. {ILMIRIL}, lying flat on the floor, pushes a piece of bread across the metal toward a starved man’s hand. Set in {KEEPER_ROOM}. One low lamp, dull brass, whispers.
+[Medium shot, static, 6s] Imoryn takes the bread out of her cloak, all of it, and puts it in front of him.
+> Medium shot, static. {IMORYN}, lying flat on the floor, pushes a piece of bread across the metal toward a starved man’s hand. Set in {KEEPER_ROOM}. One low lamp, dull brass, whispers.
 
 [Medium close-up, static, 10s] Tamsin eats and talks at once.
 > Medium close-up, static. {TAMSIN} eats and talks at once. Set in {KEEPER_ROOM}. Dim light, cracked lips, hope that frightens him. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
@@ -618,10 +618,10 @@ She’s with us.
 @TAMSIN
 Ten days, I make it. There’s water on that pipe. I knock three, and then I count three. So it’d sound like somebody.
 
-[Medium close-up, static, 4s] Ilmiril speaks low.
-> Medium close-up, static. {ILMIRIL} speaks low. Set in {KEEPER_ROOM}. One low lamp, dull brass, whispers. Shallow focus, small natural movements, eyes doing most of the work. The camera does not move, the face slightly off center.
+[Medium close-up, static, 4s] Imoryn speaks low.
+> Medium close-up, static. {IMORYN} speaks low. Set in {KEEPER_ROOM}. One low lamp, dull brass, whispers. Shallow focus, small natural movements, eyes doing most of the work. The camera does not move, the face slightly off center.
 
-@ILMIRIL
+@IMORYN
 It did.
 
 [Medium close-up, static, 12s] Tamsin stops chewing.
@@ -636,19 +636,19 @@ I know about Perrin. I saw him go down. We ran it, after that, Edric and me. I c
 @TAMSIN
 He got the middle door open, and mine shut. I called him for two days. Have you seen him?
 
-[Close-up, static, 6s] Titus shakes his head.
-> Close-up, static. {TITUS} shakes his head. Set in {KEEPER_ROOM}. Dim light from the side, breath held. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+[Close-up, static, 6s] Aurel shakes his head.
+> Close-up, static. {AUREL} shakes his head. Set in {KEEPER_ROOM}. Dim light from the side, breath held. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 Not yet.
 
 [Insert, static, 6s] Three words are scratched in the metal of the bench, and beside each of them is a small drawing. A hand pushing. A back under a load. A closed fist.
 > Insert, static. Three angular words scratched into a brass workbench, each beside a small childish drawing, a pushing hand, a bent back under a load, a closed fist. Set in {KEEPER_ROOM}. One low lamp, dull brass, whispers.
 
-[Medium close-up, static, 4s] Ilmiril looks at them until she has them by heart.
-> Medium close-up, static. {ILMIRIL} looks at them until she has them by heart. Set in {KEEPER_ROOM}. Dim light from the side, breath held. The camera does not move, the face slightly off center.
+[Medium close-up, static, 4s] Imoryn looks at them until she has them by heart.
+> Medium close-up, static. {IMORYN} looks at them until she has them by heart. Set in {KEEPER_ROOM}. Dim light from the side, breath held. The camera does not move, the face slightly off center.
 
-@ILMIRIL
+@IMORYN
 Somebody was learning to write.
 
 ## 7. INT. THE ROOM OF THE THREE CUBES. LAMPLIGHT
@@ -656,8 +656,8 @@ Somebody was learning to write.
 [Wide shot, slow dolly in, 7s] The middle door has opened on a square hall. Three metal cubes stand on three pedestals. At the far end is a heavy door with three square holes in it. In front of the holes a man lies on his back.
 > Wide shot, slow dolly in. {DEAD_SHEPHERD} lies before a massive door with three square holes in a square brass hall, three metal cubes on pedestals in front. Set in {CUBES_ROOM}. A square brass hall, steam hissing, a door that throws things back.
 
-[Medium shot, static, 6s] Tamsin has his arm round Titus’s neck. He stops walking.
-> Medium shot, static. {TAMSIN} leans on {TITUS} with one arm round his neck, both stopped in a doorway, staring at something on the floor. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread.
+[Medium shot, static, 6s] Tamsin has his arm round Aurel’s neck. He stops walking.
+> Medium shot, static. {TAMSIN} leans on {AUREL} with one arm round his neck, both stopped in a doorway, staring at something on the floor. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread.
 
 @TAMSIN
 That’s Edric.
@@ -668,7 +668,7 @@ That’s Edric.
 @TAMSIN
 He never answered. I thought he’d gone home. I thought, he’s got out, and he hasn’t told them I’m here.
 
-[Close-up on hands, static, 6s] Titus kneels and lays the dead man’s coat over the burn. It is exactly square.
+[Close-up on hands, static, 6s] Aurel kneels and lays the dead man’s coat over the burn. It is exactly square.
 > Close-up on hands, static. A big scarred hand gently draws a sheepskin coat closed over a square black burn on a dead man’s chest. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread.
 
 [Medium close-up, static, 7s] Dro’zhan has gone round the three cubes, keeping his hands behind his back.
@@ -683,16 +683,16 @@ One of them’s hissing. He put that one in the middle hole, and it came back.
 @TAMSIN
 What did he do wrong? Was it him?
 
-[Medium close-up, static, 4s] Titus gets up off his knees.
-> Medium close-up, static. {TITUS} gets up off his knees. Set in {CUBES_ROOM}. Cold lamplight, hiss of steam, hot metal smell. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 4s] Aurel gets up off his knees.
+> Medium close-up, static. {AUREL} gets up off his knees. Set in {CUBES_ROOM}. Cold lamplight, hiss of steam, hot metal smell. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 It was the door.
 
-[Medium close-up, static, 7s] Ilmiril is in front of the holes. There is a word under each of them.
-> Medium close-up, static. {ILMIRIL} stands before a massive door reading small engraved words under three square holes. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread. The camera does not move, the face slightly off center.
+[Medium close-up, static, 7s] Imoryn is in front of the holes. There is a word under each of them.
+> Medium close-up, static. {IMORYN} stands before a massive door reading small engraved words under three square holes. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread. The camera does not move, the face slightly off center.
 
-@ILMIRIL
+@IMORYN
 It’s the same three words. Push, on the left. Carry, in the middle. And a fist.
 
 [Medium shot, static, 6s] Dro’zhan wraps his wet coat sleeve round the hissing cube, and lifts it with his face turned away.
@@ -710,44 +710,44 @@ This one pushes. It’s pushing now!
 @DRO’ZHAN
 It’s got my picks. It’s got all my picks! That’s the fist!
 
-[Medium shot, static, 6s] Titus pulls him off it by the collar. The cube goes into the hole on the right by itself, with a bang. A click.
-> Medium shot, static. {TITUS} drags the cat-man backward by the collar as a dark metal cube snaps out of his arms into a square hole. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread.
+[Medium shot, static, 6s] Aurel pulls him off it by the collar. The cube goes into the hole on the right by itself, with a bang. A click.
+> Medium shot, static. {AUREL} drags the cat-man backward by the collar as a dark metal cube snaps out of his arms into a square hole. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread.
 
-[Medium close-up, static, 6s] Titus tries the last one alone. He gets it an inch off the stand, and puts it back.
-> Medium close-up, static. {TITUS} strains to lift a dull grey metal cube from its pedestal, veins standing out, and lets it back down. Set in {CUBES_ROOM}. Cold lamplight, hiss of steam, hot metal smell.
+[Medium close-up, static, 6s] Aurel tries the last one alone. He gets it an inch off the stand, and puts it back.
+> Medium close-up, static. {AUREL} strains to lift a dull grey metal cube from its pedestal, veins standing out, and lets it back down. Set in {CUBES_ROOM}. Cold lamplight, hiss of steam, hot metal smell.
 
-@TITUS
+@AUREL
 That’s a man and a half.
 
-[Medium shot, static, 6s] Ilmiril takes hold of the other side.
-> Medium shot, static. {ILMIRIL} takes hold of the far side of a heavy metal cube, facing {TITUS} across it. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread. Long lens, dark background, skin texture and tired eyes.
+[Medium shot, static, 6s] Imoryn takes hold of the other side.
+> Medium shot, static. {IMORYN} takes hold of the far side of a heavy metal cube, facing {AUREL} across it. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread. Long lens, dark background, skin texture and tired eyes.
 
-@TITUS
+@AUREL
 You’ll hurt yourself.
 
-@ILMIRIL
+@IMORYN
 Very likely.
 
 [Two-shot, static, 7s] They carry it between them, step by step, their faces a hand apart.
-> Two-shot, static. {TITUS} and {ILMIRIL} carry a very heavy metal cube between them, faces almost touching over it, taking tiny steps. Set in {CUBES_ROOM}. Cold lamplight, hiss of steam, hot metal smell.
+> Two-shot, static. {AUREL} and {IMORYN} carry a very heavy metal cube between them, faces almost touching over it, taking tiny steps. Set in {CUBES_ROOM}. Cold lamplight, hiss of steam, hot metal smell.
 
-@TITUS
+@AUREL
 And. And. And.
 
-[Close-up, static, 6s] Ilmiril’s arms are shaking. She does not look away from his face.
-> Close-up, static. {ILMIRIL} strains under a great weight, her jaw tight, her eyes fixed on somebody a hand’s breadth away. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread. The camera does not move, the face slightly off center.
+[Close-up, static, 6s] Imoryn’s arms are shaking. She does not look away from his face.
+> Close-up, static. {IMORYN} strains under a great weight, her jaw tight, her eyes fixed on somebody a hand’s breadth away. Set in {CUBES_ROOM}. Pale light, brass behind, effort and dread. The camera does not move, the face slightly off center.
 
-@ILMIRIL
+@IMORYN
 Don’t count so slowly.
 
-[Close-up, static, 6s] Titus nearly laughs, and must not.
-> Close-up, static. {TITUS} holds back a laugh, red in the face, muscles trembling. Set in {CUBES_ROOM}. Cold lamplight, hiss of steam, hot metal smell. Steady frame, background soft, breath and small gestures only.
+[Close-up, static, 6s] Aurel nearly laughs, and must not.
+> Close-up, static. {AUREL} holds back a laugh, red in the face, muscles trembling. Set in {CUBES_ROOM}. Cold lamplight, hiss of steam, hot metal smell. Steady frame, background soft, breath and small gestures only.
 
-@TITUS
+@AUREL
 And, and, and.
 
 [Wide shot, static, 7s] The cube goes in. Something sinks under its weight. The third click. The great door goes up into the ceiling, and stays there.
-> Wide shot, static. {TITUS} and {ILMIRIL} stagger back as a massive brass door rises into the ceiling, black emptiness and cold air beyond it. Set in {CUBES_ROOM}. Cold lamplight, three pedestals, a man on the floor.
+> Wide shot, static. {AUREL} and {IMORYN} stagger back as a massive brass door rises into the ceiling, black emptiness and cold air beyond it. Set in {CUBES_ROOM}. Cold lamplight, three pedestals, a man on the floor.
 
 [Medium shot, static, 6s] Tamsin has stayed beside the dead man. He folds the man’s cap and puts it under his head.
 > Medium shot, static. {TAMSIN} kneels by a dead shepherd and slides a folded cap under his head like a pillow. Set in {CUBES_ROOM}. Cold lamplight, hiss of steam, hot metal smell.
@@ -763,7 +763,7 @@ I’ll come back for you. I’ll bring people.
 @DRO’ZHAN (whispering)
 Are they dead?
 
-@TITUS (whispering)
+@AUREL (whispering)
 Don’t ask them.
 
 [Low angle, static, 7s] The lantern passes over a pair of shoes, side by side. Then stockings, a robe with the belt still done up, and gloves, all lying flat, in the shape of someone.
@@ -775,13 +775,13 @@ Don’t ask them.
 @DRO’ZHAN (whispering)
 Whose are those?
 
-@ILMIRIL (whispering)
+@IMORYN (whispering)
 They were standing there.
 
-[Medium close-up, static, 12s] Ilmiril keeps close to his sleeve.
-> Medium close-up, static. {ILMIRIL} walks close behind somebody, one hand holding a green sleeve, not looking down. Set in {GALLERY}. One failing lantern, black water, breath showing. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 12s] Imoryn keeps close to his sleeve.
+> Medium close-up, static. {IMORYN} walks close behind somebody, one hand holding a green sleeve, not looking down. Set in {GALLERY}. One failing lantern, black water, breath showing. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL (whispering)
+@IMORYN (whispering)
 We had it at school. It was the same day, all over the world. They were at work, and then there were only the clothes. Mind her sleeve.
 
 [Wide shot, static, 6s] At the far end there is a small door, half as high as a man, and behind it something blue. A breath of cold air comes down the hall. The lantern goes out.
@@ -790,20 +790,20 @@ We had it at school. It was the same day, all over the world. They were at work,
 [Black frame, near darkness, 9s] Darkness. Breathing. Somebody drops something small.
 > Black frame, near darkness. Two amber eyes shine faintly in total darkness, small sounds of hands searching, a match of light refusing to come. Set in {GALLERY}. One failing lantern, tall still shapes on both sides, black water.
 
-@TITUS
+@AUREL
 Nobody move. I’m getting a candle.
 
-@ILMIRIL
-Titus.
+@IMORYN
+Aurel.
 
-@TITUS
+@AUREL
 I’m getting it. It’s wet. Wait.
 
-@ILMIRIL
-Titus, please.
+@IMORYN
+Aurel, please.
 
 [Close-up, static, 7s] Her fingers are twisted into Dro’zhan’s sleeve.
-> Close-up, static. Near darkness, slender golden fingers twisted tightly into a green sleeve, the pale edge of the frightened face of {ILMIRIL} behind them. Set in {GALLERY}. Near darkness, one small flame, whispers.
+> Close-up, static. Near darkness, slender golden fingers twisted tightly into a green sleeve, the pale edge of the frightened face of {IMORYN} behind them. Set in {GALLERY}. Near darkness, one small flame, whispers.
 
 @DRO’ZHAN (off)
 Come on. I’ve got you. It’s flat now. It’s just floor.
@@ -814,8 +814,8 @@ Come on. I’ve got you. It’s flat now. It’s just floor.
 @DRO’ZHAN (whispering)
 Step. Step. There’s a pipe, go under it. Step.
 
-[Close-up, near darkness, 6s] Something metal and cold touches Ilmiril’s face. Before she can think, there is light in her hand.
-> Close-up. A cold brass finger brushes the cheek of {ILMIRIL} in {GALLERY}, she gasps, and a small white flame blooms in her open palm, lighting her terrified face. Black behind her, sudden glare, instinct before thought.
+[Close-up, near darkness, 6s] Something metal and cold touches Imoryn’s face. Before she can think, there is light in her hand.
+> Close-up. A cold brass finger brushes the cheek of {IMORYN} in {GALLERY}, she gasps, and a small white flame blooms in her open palm, lighting her terrified face. Black behind her, sudden glare, instinct before thought.
 
 [Wide shot, static, 7s] The light shows them all of it. A long hall. Twenty brass soldiers, twelve feet tall, standing in rows. She has walked into the hand of one.
 > Wide shot, static. A small white flame reveals {GALLERY}, rows of towering brass soldiers standing motionless in alcoves on both sides, four tiny people between them. Black water reflecting the light, horror of scale.
@@ -829,43 +829,43 @@ Put it out. Put it out, put it out.
 [Wide shot, handheld, 7s] It steps out of its alcove. The hammer comes down where Tamsin was standing. Dro’zhan has pulled him away by the collar.
 > Wide shot, handheld. {CENTURION} steps out of an alcove in {GALLERY} and smashes its hammer arm into the wet floor, two small men rolling clear. Red boiler light, exploding water, shaking walls, violence without anger.
 
-[Medium shot, handheld, violent, 6s] Titus runs in under the metal arm and drives his sword into the knee joint, where it sticks.
-> Medium shot, handheld, violent. {TITUS}, in {GALLERY}, runs in under the metal arm and drives his sword into the knee joint, where it sticks. Red boiler glow, bursting steam, flying sparks, brutal short breaths.
+[Medium shot, handheld, violent, 6s] Aurel runs in under the metal arm and drives his sword into the knee joint, where it sticks.
+> Medium shot, handheld, violent. {AUREL}, in {GALLERY}, runs in under the metal arm and drives his sword into the knee joint, where it sticks. Red boiler glow, bursting steam, flying sparks, brutal short breaths.
 
-[Close-up, handheld, 5s] The blade arm swings back. Titus throws up his left hand to push it away. It does not stop.
-> Close-up, handheld. {TITUS} throws up his left hand against a descending brass blade in {GALLERY}, red light in his eyes, steam bursting across the frame. The blow lands just out of frame. Shock, no gore shown.
+[Close-up, handheld, 5s] The blade arm swings back. Aurel throws up his left hand to push it away. It does not stop.
+> Close-up, handheld. {AUREL} throws up his left hand against a descending brass blade in {GALLERY}, red light in his eyes, steam bursting across the frame. The blow lands just out of frame. Shock, no gore shown.
 
 [Medium shot, static, 6s] He looks at his hand without understanding it. The thing lifts its hammer over him.
-> Medium shot, static. {TITUS} sits in black water in {GALLERY}, staring stupidly at his ruined left hand pressed to his chest, while a gigantic brass shadow raises its hammer behind him. Red glow, steam, frozen second.
+> Medium shot, static. {AUREL} sits in black water in {GALLERY}, staring stupidly at his ruined left hand pressed to his chest, while a gigantic brass shadow raises its hammer behind him. Red glow, steam, frozen second.
 
-[Medium shot, handheld, 7s] Ilmiril walks up to it and lays both palms on the boiler. Her skin smokes.
-> Medium shot, handheld. {ILMIRIL} presses both bare palms against the glowing chest of {CENTURION} in {GALLERY}, screaming silently, steam pouring around her. Red heat runs up the veins of her arms, terrible courage.
+[Medium shot, handheld, 7s] Imoryn walks up to it and lays both palms on the boiler. Her skin smokes.
+> Medium shot, handheld. {IMORYN} presses both bare palms against the glowing chest of {CENTURION} in {GALLERY}, screaming silently, steam pouring around her. Red heat runs up the veins of her arms, terrible courage.
 
-[Close-up, static, 7s] The red goes out of the grille and into her. Frost runs over the brass. The hammer stops one foot above Titus’s head.
+[Close-up, static, 7s] The red goes out of the grille and into her. Frost runs over the brass. The hammer stops one foot above Aurel’s head.
 > Close-up, static. White frost races across the brass chest and raised hammer of {CENTURION} as its boiler light dies, metal cracking with cold, the huge arm frozen in mid blow. Steam turning to snow, sudden silence.
 
 [Wide shot, static, 6s] She stands there a moment with smoke coming from her mouth. Then she falls down like a coat off a hook.
-> Wide shot, static. {ILMIRIL} stands before a frozen brass colossus in {GALLERY}, smoke rising from her mouth and hands, then collapses straight down into shallow water. One small candle being lit behind, falling frost, dread.
+> Wide shot, static. {IMORYN} stands before a frozen brass colossus in {GALLERY}, smoke rising from her mouth and hands, then collapses straight down into shallow water. One small candle being lit behind, falling frost, dread.
 
-[Two-shot, handheld, 11s] Dro’zhan and Titus bend over the elf woman, the wounded man pressing on her chest with one good hand.
-> Two-shot, handheld. {DROZHAN} and {TITUS_HAND}, kneeling on the wet floor of {GALLERY}, bend over the elf woman, the wounded man pressing on her chest with one good hand. One candle, thinning steam, shock after violence.
+[Two-shot, handheld, 11s] Dro’zhan and Aurel bend over the elf woman, the wounded man pressing on her chest with one good hand.
+> Two-shot, handheld. {DROZHAN} and {AUREL_HAND}, kneeling on the wet floor of {GALLERY}, bend over the elf woman, the wounded man pressing on her chest with one good hand. One candle, thinning steam, shock after violence.
 
 @DRO’ZHAN
 She’s not breathing. Is she? She’s too hot, I can’t touch her.
 
-@TITUS
-Put water on her. Ilmiril! Come on. Breathe in. Come on, girl.
+@AUREL
+Put water on her. Imoryn! Come on. Breathe in. Come on, girl.
 
 [Close-up, static, 7s] She coughs. Steam comes out of her. She drags in air, and opens her eyes.
-> Close-up, static. {ILMIRIL} lies soaked on the floor of {GALLERY}, coughs out a cloud of steam and drags in a first breath, eyes opening in confusion. One candle, frost still falling, life returning by inches.
+> Close-up, static. {IMORYN} lies soaked on the floor of {GALLERY}, coughs out a cloud of steam and drags in a first breath, eyes opening in confusion. One candle, frost still falling, life returning by inches.
 
-[Two-shot, handheld, 4s] Dro’zhan and Titus sit back on their heels.
-> Two-shot, handheld. {DROZHAN} and {TITUS_HAND}, kneeling on the wet floor of {GALLERY}, sit back on their heels. One candle, thinning steam, shock after violence. Nobody poses, small natural gestures, the camera does not move.
+[Two-shot, handheld, 4s] Dro’zhan and Aurel sit back on their heels.
+> Two-shot, handheld. {DROZHAN} and {AUREL_HAND}, kneeling on the wet floor of {GALLERY}, sit back on their heels. One candle, thinning steam, shock after violence. Nobody poses, small natural gestures, the camera does not move.
 
 @DRO’ZHAN
-Titus. Your hand.
+Aurel. Your hand.
 
-@TITUS
+@AUREL
 I know.
 
 [Medium close-up, static, 9s] Tamsin is holding a candle and looking at something in the water.
@@ -874,19 +874,19 @@ I know.
 @TAMSIN
 There are two of them just here. Two fingers. Do you want me to...
 
-@TITUS (off)
+@AUREL (off)
 No. Leave them.
 
-[Medium shot, static, 7s] Dro’zhan puts his foot against the frozen brass knee and works the sword loose. He gives it back to Titus without a word.
+[Medium shot, static, 7s] Dro’zhan puts his foot against the frozen brass knee and works the sword loose. He gives it back to Aurel without a word.
 > Medium shot, static. {DROZHAN} braces one foot against the frosted knee of a motionless brass colossus in {GALLERY} and wrenches a short sword free, nearly falling backwards. One candle, thin steam, practical courage after terror.
 
-[Two-shot, static, 6s] Dro’zhan holds the candle up. There is the frozen soldier, there is the small door. Titus gets Ilmiril onto her feet with his good arm.
-> Two-shot, static. {TITUS_HAND} helps {ILMIRIL} to her feet with one arm, both unsteady, a huge frosted brass soldier frozen above them. Set in {GALLERY}. One failing lantern, black water, breath showing.
+[Two-shot, static, 6s] Dro’zhan holds the candle up. There is the frozen soldier, there is the small door. Aurel gets Imoryn onto her feet with his good arm.
+> Two-shot, static. {AUREL_HAND} helps {IMORYN} to her feet with one arm, both unsteady, a huge frosted brass soldier frozen above them. Set in {GALLERY}. One failing lantern, black water, breath showing.
 
 ## 9. INT. THE WORKSHOP OF THE SHIP
 
-[Medium shot, static, 6s] They have to stoop to get through the small door, one after the other. Titus holds his hand against his chest in his cloak.
-> Medium shot, static. {TITUS_HAND} stoops through a very small doorway into blue light, his wounded hand wrapped in his cloak against his chest. Set in {SHIP_WORKSHOP}. Blue glow on one cheek, darkness overhead.
+[Medium shot, static, 6s] They have to stoop to get through the small door, one after the other. Aurel holds his hand against his chest in his cloak.
+> Medium shot, static. {AUREL_HAND} stoops through a very small doorway into blue light, his wounded hand wrapped in his cloak against his chest. Set in {SHIP_WORKSHOP}. Blue glow on one cheek, darkness overhead.
 
 [Wide shot, slow dolly in, 9s] Dro’zhan holds up the candle. Over their heads, on trestles, is a ship. It has no mast and no sails. It is made of brass, and it is as big as an inn.
 > Wide shot, slow dolly in. {DROZHAN}, very small, holds up a candle beneath the enormous hull of {SHIP_RUIN}. Set in {SHIP_WORKSHOP}. Slow blue light beating on brass, a hall without a ceiling.
@@ -897,10 +897,10 @@ No. Leave them.
 @DRO’ZHAN
 It’s a boat.
 
-[Medium close-up, static, 5s] Titus looks for something to say, and forgets his hand for a moment.
-> Medium close-up, static. {TITUS_HAND} stares upward, pale with pain, his mouth a little open in blue light. Set in {SHIP_WORKSHOP}. Slow blue light and one candle, soot, exhaustion. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 5s] Aurel looks for something to say, and forgets his hand for a moment.
+> Medium close-up, static. {AUREL_HAND} stares upward, pale with pain, his mouth a little open in blue light. Set in {SHIP_WORKSHOP}. Slow blue light and one candle, soot, exhaustion. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 She said so. She said it was a ship that flies.
 
 [Medium shot, static, 6s] Dro’zhan has gone along the side of it.
@@ -912,7 +912,7 @@ There’s a hole in it. You can see right through.
 [Insert, static, 6s] On a bench, beside tools laid out in order of size, stands a cup. There is a dry brown stain at the bottom.
 > Insert, static. An ancient small metal cup with a dry brown stain at the bottom stands beside perfectly sorted tools on a workbench. Set in {SHIP_WORKSHOP}. Slow blue light and one candle, soot, exhaustion.
 
-@ILMIRIL (off)
+@IMORYN (off)
 Somebody was having tea.
 
 [Medium shot, static, 7s] In the far wall there is a small blue crystal, no longer than a thumb. It beats three times, goes out, and beats again.
@@ -924,58 +924,58 @@ Somebody was having tea.
 @TAMSIN
 Is it safe in here?
 
-@TITUS (off)
+@AUREL (off)
 They’re too big for the door.
 
-[Medium close-up, static, 4s] Ilmiril looks at the blood on the floor behind him.
-> Medium close-up, static. {ILMIRIL} looks down at a trail of blood on the floor, then up, very pale and decided. Set in {SHIP_WORKSHOP}. Blue glow on one cheek, darkness overhead. The camera does not move, the face slightly off center.
+[Medium close-up, static, 4s] Imoryn looks at the blood on the floor behind him.
+> Medium close-up, static. {IMORYN} looks down at a trail of blood on the floor, then up, very pale and decided. Set in {SHIP_WORKSHOP}. Blue glow on one cheek, darkness overhead. The camera does not move, the face slightly off center.
 
-@ILMIRIL
-Sit down, Titus. Give me your knife.
+@IMORYN
+Sit down, Aurel. Give me your knife.
 
-[Two-shot, static, 10s] Titus and Ilmiril sit facing each other, his ruined hand resting in her lap on a cloth, a knife heating in her fingers until it glows.
-> Two-shot, static. {TITUS_HAND} and {ILMIRIL}, sitting on an overturned crate in {SHIP_WORKSHOP}, sit facing each other, his ruined hand resting in her lap on a cloth, a knife heating in her fingers until it glows. Blue light and one candle, quiet after pain, two strangers finally talking.
+[Two-shot, static, 10s] Aurel and Imoryn sit facing each other, his ruined hand resting in her lap on a cloth, a knife heating in her fingers until it glows.
+> Two-shot, static. {AUREL_HAND} and {IMORYN}, sitting on an overturned crate in {SHIP_WORKSHOP}, sit facing each other, his ruined hand resting in her lap on a cloth, a knife heating in her fingers until it glows. Blue light and one candle, quiet after pain, two strangers finally talking.
 
-[Close-up, static, 6s] Ilmiril speaks without looking up.
-> Close-up, static. {ILMIRIL}, sitting on an overturned crate in {SHIP_WORKSHOP}, speaks without looking up. Blue light and one candle, soot on her cheek, careful with her burned hands. The camera does not move, the face slightly off center, shallow focus.
+[Close-up, static, 6s] Imoryn speaks without looking up.
+> Close-up, static. {IMORYN}, sitting on an overturned crate in {SHIP_WORKSHOP}, speaks without looking up. Blue light and one candle, soot on her cheek, careful with her burned hands. The camera does not move, the face slightly off center, shallow focus.
 
-@ILMIRIL
+@IMORYN
 I have to close it. It’s going to be bad.
 
-@TITUS (off)
+@AUREL (off)
 Go on, then.
 
-[Close-up, static, 7s] Titus turns his face away and bites on his own collar, his whole body going rigid.
-> Close-up, static. {TITUS_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, turns his face away and bites on his own collar, his whole body going rigid. Blue light and one candle, sweat on his face, pain making him truthful.
+[Close-up, static, 7s] Aurel turns his face away and bites on his own collar, his whole body going rigid.
+> Close-up, static. {AUREL_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, turns his face away and bites on his own collar, his whole body going rigid. Blue light and one candle, sweat on his face, pain making him truthful.
 
-[Two-shot, static, 9s] Titus and Ilmiril breathe hard in the silence afterwards, she winding linen round his hand.
-> Two-shot, static. {TITUS_HAND} and {ILMIRIL}, sitting on an overturned crate in {SHIP_WORKSHOP}, breathe hard in the silence afterwards, she winding linen round his hand. Blue light and one candle, quiet after pain, two strangers finally talking.
+[Two-shot, static, 9s] Aurel and Imoryn breathe hard in the silence afterwards, she winding linen round his hand.
+> Two-shot, static. {AUREL_HAND} and {IMORYN}, sitting on an overturned crate in {SHIP_WORKSHOP}, breathe hard in the silence afterwards, she winding linen round his hand. Blue light and one candle, quiet after pain, two strangers finally talking.
 
-@ILMIRIL
+@IMORYN
 It was my light. That woke it.
 
-@TITUS
+@AUREL
 I know.
 
-@ILMIRIL
+@IMORYN
 You didn’t say anything.
 
-@TITUS
+@AUREL
 What would I say?
 
-[Close-up, static, 8s] Ilmiril ties the first knot.
-> Close-up, static. {ILMIRIL}, sitting on an overturned crate in {SHIP_WORKSHOP}, ties the first knot. Blue light and one candle, soot on her cheek, careful with her burned hands. Shallow focus, small natural movements, eyes doing most of the work.
+[Close-up, static, 8s] Imoryn ties the first knot.
+> Close-up, static. {IMORYN}, sitting on an overturned crate in {SHIP_WORKSHOP}, ties the first knot. Blue light and one candle, soot on her cheek, careful with her burned hands. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 I don’t know. Something. So that I could apologize.
 
-@TITUS (off)
+@AUREL (off)
 Well, apologize.
 
-@ILMIRIL
+@IMORYN
 I’m sorry.
 
-@TITUS (off)
+@AUREL (off)
 All right.
 
 [Medium shot, static, 7s] At the other end of the hall Dro’zhan has found a book on a stand. Its pages are metal. Tamsin holds the candle for him.
@@ -996,82 +996,82 @@ I was in here.
 @DRO’ZHAN
 Oh. No. Sorry.
 
-[Close-up, static, 8s] Titus looks at his bandaged hand from both sides.
-> Close-up, static. {TITUS_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, looks at his bandaged hand from both sides. Blue light and one candle, sweat on his face, pain making him truthful.
+[Close-up, static, 8s] Aurel looks at his bandaged hand from both sides.
+> Close-up, static. {AUREL_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, looks at his bandaged hand from both sides. Blue light and one candle, sweat on his face, pain making him truthful.
 
-@TITUS
+@AUREL
 You put your hands on that thing. I saw it.
 
-@ILMIRIL (off)
+@IMORYN (off)
 I wasn’t being brave. I was being sick.
 
-[Two-shot, static, 7s] Titus and Ilmiril sit a little easier, the linen going round and round.
-> Two-shot, static. {TITUS_HAND} and {ILMIRIL}, sitting on an overturned crate in {SHIP_WORKSHOP}, sit a little easier, the linen going round and round. Blue light and one candle, quiet after pain, two strangers finally talking.
+[Two-shot, static, 7s] Aurel and Imoryn sit a little easier, the linen going round and round.
+> Two-shot, static. {AUREL_HAND} and {IMORYN}, sitting on an overturned crate in {SHIP_WORKSHOP}, sit a little easier, the linen going round and round. Blue light and one candle, quiet after pain, two strangers finally talking.
 
-@TITUS
+@AUREL
 How old are you?
 
-@ILMIRIL
+@IMORYN
 Forty-one.
 
-@TITUS
+@AUREL
 You don’t look it.
 
-@ILMIRIL
+@IMORYN
 I know how I look.
 
-[Close-up, static, 10s] Titus works it out.
-> Close-up, static. {TITUS_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, stares at his bandaged hand, frowning, his lips moving slowly. Blue light and one candle, sweat on his face, pain making him truthful. Steady frame, shallow focus, breath and small gestures only.
+[Close-up, static, 10s] Aurel works it out.
+> Close-up, static. {AUREL_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, stares at his bandaged hand, frowning, his lips moving slowly. Blue light and one candle, sweat on his face, pain making him truthful. Steady frame, shallow focus, breath and small gestures only.
 
-@TITUS
+@AUREL
 So you were alive for the war.
 
-@ILMIRIL (off)
+@IMORYN (off)
 I was fifteen. We rolled bandages at school, and we sang.
 
-@TITUS
+@AUREL
 I was in it.
 
-[Close-up, static, 4s] Ilmiril wipes the blood from between his fingers with a wet corner of cloth.
-> Close-up, static. {ILMIRIL}, sitting on an overturned crate in {SHIP_WORKSHOP}, wipes blood from between the fingers of a wounded man with a wet corner of cloth. Blue light and one candle, soot on her cheek, careful with her burned hands. Quiet natural acting, shallow focus, background lost in the dark.
+[Close-up, static, 4s] Imoryn wipes the blood from between his fingers with a wet corner of cloth.
+> Close-up, static. {IMORYN}, sitting on an overturned crate in {SHIP_WORKSHOP}, wipes blood from between the fingers of a wounded man with a wet corner of cloth. Blue light and one candle, soot on her cheek, careful with her burned hands. Quiet natural acting, shallow focus, background lost in the dark.
 
-@ILMIRIL
+@IMORYN
 What was it like?
 
-@TITUS (off)
+@AUREL (off)
 Loud.
 
-@ILMIRIL
+@IMORYN
 That’s all?
 
-[Close-up, static, 12s] Titus watches the candle for a time before he answers.
-> Close-up, static. {TITUS_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, watches the candle for a time before he answers. Blue light and one candle, sweat on his face, pain making him truthful.
+[Close-up, static, 12s] Aurel watches the candle for a time before he answers.
+> Close-up, static. {AUREL_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, watches the candle for a time before he answers. Blue light and one candle, sweat on his face, pain making him truthful.
 
-@TITUS
+@AUREL
 At the Red Ring there was one of yours under a cart. He was about my age. I think he was, you can’t tell. He’d been cut here.
 
-[Close-up, static, 11s] Titus touches his own stomach.
-> Close-up, static. {TITUS_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, touches his own stomach. Blue light and one candle, sweat on his face, pain making him truthful. The camera does not move, the face slightly off center, shallow focus.
+[Close-up, static, 11s] Aurel touches his own stomach.
+> Close-up, static. {AUREL_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, touches his own stomach. Blue light and one candle, sweat on his face, pain making him truthful. The camera does not move, the face slightly off center, shallow focus.
 
-@TITUS
+@AUREL
 He asked me for some water. He’d learned the words, he said it very properly. “Would you have any water, please.” I didn’t have any.
 
-[Close-up, static, 8s] Titus looks at the ship without seeing it.
-> Close-up, static. {TITUS_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, looks at the ship without seeing it. Blue light and one candle, sweat on his face, pain making him truthful.
+[Close-up, static, 8s] Aurel looks at the ship without seeing it.
+> Close-up, static. {AUREL_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, looks at the ship without seeing it. Blue light and one candle, sweat on his face, pain making him truthful.
 
-@TITUS
+@AUREL
 I went off to look for some. It took me a while. And when I came back, well.
 
-[Close-up, static, 9s] Titus picks a splinter of brass out of his sleeve and drops it.
-> Close-up, static. {TITUS_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, picks a splinter of brass out of his sleeve and drops it. Blue light and one candle, sweat on his face, pain making him truthful. Shallow focus, small natural movements, eyes doing most of the work.
+[Close-up, static, 9s] Aurel picks a splinter of brass out of his sleeve and drops it.
+> Close-up, static. {AUREL_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, picks a splinter of brass out of his sleeve and drops it. Blue light and one candle, sweat on his face, pain making him truthful. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 I don’t think about it much. I thought about it just now.
 
-@ILMIRIL (off)
+@IMORYN (off)
 Why now?
 
-@TITUS
+@AUREL
 You talk like him.
 
 [Medium shot, static, 6s] Dro’zhan has climbed on the trestles. Three metal globes hang there on long arms, a big one, a red one and a small white one.
@@ -1086,74 +1086,74 @@ This is us. And that’s Jode. You can push it!
 [Wide shot, static, 6s] Down by the book a metal frame springs open. Tamsin jumps back from it.
 > Wide shot, static. {TAMSIN} jumps back as a brass frame springs open beside a stand, revealing {TABLET} inside. Set in {SHIP_WORKSHOP}. Blue glow, sorted tools, a place left in the middle of a day’s work.
 
-[Close-up, static, 11s] Ilmiril holds the end of the bandage and forgets to tie it.
-> Close-up, static. {ILMIRIL}, sitting on an overturned crate in {SHIP_WORKSHOP}, holds the end of the bandage and forgets to tie it. Blue light and one candle, soot on her cheek, careful with her burned hands.
+[Close-up, static, 11s] Imoryn holds the end of the bandage and forgets to tie it.
+> Close-up, static. {IMORYN}, sitting on an overturned crate in {SHIP_WORKSHOP}, holds the end of the bandage and forgets to tie it. Blue light and one candle, soot on her cheek, careful with her burned hands.
 
-@ILMIRIL
+@IMORYN
 They told us that you don’t feel it as much. Men. Because you don’t live long, so you don’t have time to get fond of people.
 
-[Two-shot, static, 10s] Titus and Ilmiril look at each other.
-> Two-shot, static. {TITUS_HAND} and {ILMIRIL}, sitting on an overturned crate in {SHIP_WORKSHOP}, look at each other. Blue light and one candle, quiet after pain, two strangers finally talking. Both held in frame, shallow focus, small natural movements.
+[Two-shot, static, 10s] Aurel and Imoryn look at each other.
+> Two-shot, static. {AUREL_HAND} and {IMORYN}, sitting on an overturned crate in {SHIP_WORKSHOP}, look at each other. Blue light and one candle, quiet after pain, two strangers finally talking. Both held in frame, shallow focus, small natural movements.
 
-@TITUS
+@AUREL
 Did you believe that?
 
-@ILMIRIL
+@IMORYN
 I was very good at school.
 
-@TITUS
+@AUREL
 Until when?
 
-@ILMIRIL
+@IMORYN
 I’m not sure. The bookkeeper, I think. His feet.
 
-[Close-up, static, 9s] Titus almost smiles.
-> Close-up, static. {TITUS_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, almost smiles. Blue light and one candle, sweat on his face, pain making him truthful. Steady frame, shallow focus, breath and small gestures only.
+[Close-up, static, 9s] Aurel almost smiles.
+> Close-up, static. {AUREL_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, almost smiles. Blue light and one candle, sweat on his face, pain making him truthful. Steady frame, shallow focus, breath and small gestures only.
 
-@TITUS
+@AUREL
 They told us you lot don’t bleed red.
 
-@ILMIRIL (off)
+@IMORYN (off)
 What color did they say?
 
-@TITUS
+@AUREL
 Nobody knew. We had bets on.
 
-[Two-shot, static, 6s] Titus and Ilmiril both look at her burned palms, which are red.
-> Two-shot, static. {TITUS_HAND} and {ILMIRIL}, sitting on an overturned crate in {SHIP_WORKSHOP}, both look at her burned palms, which are red. Blue light and one candle, quiet after pain, two strangers finally talking.
+[Two-shot, static, 6s] Aurel and Imoryn both look at her burned palms, which are red.
+> Two-shot, static. {AUREL_HAND} and {IMORYN}, sitting on an overturned crate in {SHIP_WORKSHOP}, both look at her burned palms, which are red. Blue light and one candle, quiet after pain, two strangers finally talking.
 
-@ILMIRIL
+@IMORYN
 Did you hate us?
 
-@TITUS
+@AUREL
 Yes.
 
-@ILMIRIL
+@IMORYN
 And now?
 
-@TITUS
+@AUREL
 Now my hand hurts.
 
-[Close-up, static, 7s] Ilmiril ties the last knot and does not let go of the hand straight away.
-> Close-up, static. {ILMIRIL}, sitting on an overturned crate in {SHIP_WORKSHOP}, ties the last knot and does not let go of the hand straight away. Blue light and one candle, soot on her cheek, careful with her burned hands.
+[Close-up, static, 7s] Imoryn ties the last knot and does not let go of the hand straight away.
+> Close-up, static. {IMORYN}, sitting on an overturned crate in {SHIP_WORKSHOP}, ties the last knot and does not let go of the hand straight away. Blue light and one candle, soot on her cheek, careful with her burned hands.
 
-@ILMIRIL
+@IMORYN
 The officer you killed. Was he...
 
-@TITUS (off)
+@AUREL (off)
 No.
 
-@ILMIRIL
+@IMORYN
 I only wanted to know if...
 
-[Close-up, static, 6s] Titus takes his hand back.
-> Close-up, static. {TITUS_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, takes his hand back. Blue light and one candle, sweat on his face, pain making him truthful. Quiet natural acting, shallow focus, background lost in the dark.
+[Close-up, static, 6s] Aurel takes his hand back.
+> Close-up, static. {AUREL_HAND}, sitting on an overturned crate in {SHIP_WORKSHOP}, takes his hand back. Blue light and one candle, sweat on his face, pain making him truthful. Quiet natural acting, shallow focus, background lost in the dark.
 
-@TITUS
+@AUREL
 Not that.
 
-[Two-shot, static, 10s] Dro’zhan comes across the hall with the plate in both arms. Titus makes room for him on the crate.
-> Two-shot, static. {DROZHAN} carries a heavy engraved metal plate in both arms to {TITUS_HAND}, who sits on a crate. Set in {SHIP_WORKSHOP}. Slow blue light and one candle, soot, exhaustion. Shallow focus, small natural movements, eyes doing most of the work.
+[Two-shot, static, 10s] Dro’zhan comes across the hall with the plate in both arms. Aurel makes room for him on the crate.
+> Two-shot, static. {DROZHAN} carries a heavy engraved metal plate in both arms to {AUREL_HAND}, who sits on a crate. Set in {SHIP_WORKSHOP}. Slow blue light and one candle, soot, exhaustion. Shallow focus, small natural movements, eyes doing most of the work.
 
 @DRO’ZHAN
 It’s the boat. It’s got all the bits. And this line goes from here, and it goes... that’s Jode. It goes to Jode.
@@ -1161,10 +1161,10 @@ It’s the boat. It’s got all the bits. And this line goes from here, and it g
 [Close-up on hands, static, 6s] Four hands hold the plate to the candle. A long curved line leaves a big circle, crosses nothing at all, and arrives at a smaller one.
 > Close-up on hands, static. Four different hands hold an engraved metal plate to candlelight, one bandaged, one furry, one golden and burned, one cracked, a long curved line shining. Set in {SHIP_WORKSHOP}. Blue glow on one cheek, darkness overhead.
 
-[Medium close-up, static, 8s] Ilmiril reads the pictures, since she can’t read the words.
-> Medium close-up, static. {ILMIRIL} studies an engraved plate by candlelight, her burned hands held away from it. Set in {SHIP_WORKSHOP}. Slow blue light and one candle, soot, exhaustion. Steady frame, background soft, breath and small gestures only.
+[Medium close-up, static, 8s] Imoryn reads the pictures, since she can’t read the words.
+> Medium close-up, static. {IMORYN} studies an engraved plate by candlelight, her burned hands held away from it. Set in {SHIP_WORKSHOP}. Slow blue light and one candle, soot, exhaustion. Steady frame, background soft, breath and small gestures only.
 
-@ILMIRIL
+@IMORYN
 They were going to the moon. That’s what the shelves were for. It’s where the others want to go.
 
 [Medium close-up, static, 9s] Dro’zhan has the book open on his knees.
@@ -1173,7 +1173,7 @@ They were going to the moon. That’s what the shelves were for. It’s where th
 @DRO’ZHAN
 There’s this. It’s that little stone, and it goes in a lock. It’s a key.
 
-@TITUS (off)
+@AUREL (off)
 To what?
 
 @DRO’ZHAN
@@ -1185,13 +1185,13 @@ Something up there.
 @DRO’ZHAN
 And there’s another stone, a big one, bigger than him. That goes in the boat. I can’t see that one anywhere.
 
-[Medium close-up, static, 5s] Titus looks at the hull with the hole in it.
-> Medium close-up, static. {TITUS_HAND} looks up into the dark, his bandaged hand in his lap. Set in {SHIP_WORKSHOP}. Blue glow on one cheek, darkness overhead. The camera does not move, the face slightly off center.
+[Medium close-up, static, 5s] Aurel looks at the hull with the hole in it.
+> Medium close-up, static. {AUREL_HAND} looks up into the dark, his bandaged hand in his lap. Set in {SHIP_WORKSHOP}. Blue glow on one cheek, darkness overhead. The camera does not move, the face slightly off center.
 
-@TITUS
+@AUREL
 So it doesn’t fly.
 
-@ILMIRIL (off)
+@IMORYN (off)
 No. Not without that.
 
 [Medium close-up, static, 5s] Tamsin looks from one face to the next.
@@ -1202,19 +1202,19 @@ That’s what it was for? They said there’d be old pots.
 
 ## 10. INT. THE WORKSHOP. THE SONG BACKWARD
 
-[Medium shot, static, 6s] Ilmiril stands in front of the crystal with her burned hand held out, and does not touch it.
-> Medium shot, static. {ILMIRIL} stands before a small glowing blue crystal in a wall, one burned hand held out near it, not touching. Set in {SHIP_WORKSHOP}. Blue light, one candle stub, whispers.
+[Medium shot, static, 6s] Imoryn stands in front of the crystal with her burned hand held out, and does not touch it.
+> Medium shot, static. {IMORYN} stands before a small glowing blue crystal in a wall, one burned hand held out near it, not touching. Set in {SHIP_WORKSHOP}. Blue light, one candle stub, whispers.
 
-@ILMIRIL
+@IMORYN
 It’s in everything. The lamps, the doors. I think it’s what keeps them all awake.
 
-[Medium close-up, static, 8s] Titus is on his feet, grey in the face.
-> Medium close-up, static. {TITUS_HAND} is on his feet, grey in the face. Set in {SHIP_WORKSHOP}. Slow blue pulse from the side, a hum in the walls. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 8s] Aurel is on his feet, grey in the face.
+> Medium close-up, static. {AUREL_HAND} is on his feet, grey in the face. Set in {SHIP_WORKSHOP}. Slow blue pulse from the side, a hum in the walls. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 What happens if we pull it out?
 
-@ILMIRIL (off)
+@IMORYN (off)
 I should think they’d come and ask for it.
 
 [Medium close-up, static, 4s] Dro’zhan is still turning pages.
@@ -1250,17 +1250,17 @@ Then there’s steam. And him.
 @DRO’ZHAN
 I’ve never done it backward. Nobody does it backward. Why would you want to wake the baby?
 
-[Medium close-up, static, 4s] Titus says it as he would to a recruit.
-> Medium close-up, static. {TITUS_HAND} says it as he would to a recruit. Set in {SHIP_WORKSHOP}. Blue light, one candle stub, whispers. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 4s] Aurel says it as he would to a recruit.
+> Medium close-up, static. {AUREL_HAND} says it as he would to a recruit. Set in {SHIP_WORKSHOP}. Blue light, one candle stub, whispers. Long lens, dark background, skin texture and tired eyes. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 Take your time.
 
 [Close-up, slow push in, 7s] Middle. High. Low. Dro’zhan lifts the mallet away and holds up his other hand.
 > Close-up, slow push in. {DROZHAN} taps three little bars with a tiny mallet, then freezes, one hand raised, blue light on his face. Set in {SHIP_WORKSHOP}. Slow blue pulse from the side, a hum in the walls.
 
-[Three-shot, static, 6s] One breath. Two. Titus, Ilmiril and Tamsin do not breathe at all.
-> Three-shot, static. {TITUS_HAND}, {ILMIRIL} and {TAMSIN} stand motionless side by side in blue light, not breathing. Set in {SHIP_WORKSHOP}. Blue light, one candle stub, whispers. The camera does not move, the face slightly off center.
+[Three-shot, static, 6s] One breath. Two. Aurel, Imoryn and Tamsin do not breathe at all.
+> Three-shot, static. {AUREL_HAND}, {IMORYN} and {TAMSIN} stand motionless side by side in blue light, not breathing. Set in {SHIP_WORKSHOP}. Blue light, one candle stub, whispers. The camera does not move, the face slightly off center.
 
 [Wide shot, static, 6s] The hum stops. It has been going for some thousands of years. Nobody had noticed how loud it was.
 > Wide shot, static. Four tiny people stand beneath an enormous unfinished brass ship as every small lamp in a vast hall slowly dims. Set in {SHIP_WORKSHOP}. Slow blue pulse, a hum in the walls, five small bars waiting.
@@ -1268,16 +1268,16 @@ Take your time.
 [Long shot, static, 6s] In the gallery the brass soldiers let their heads sink, all along the row.
 > Long shot, static. In a long black hall, a row of towering brass soldiers slowly lower their heads one after another, the last red glow dying. Set in {SHIP_WORKSHOP}. Blue light weaker and weaker, the dark coming nearer.
 
-[Medium close-up, static, 6s] The lamps go down. Ilmiril is the last thing one can see.
-> Medium close-up, static. {ILMIRIL} stands very upright as the light fades from her face until only a faint outline remains. Set in {SHIP_WORKSHOP}. Slow blue pulse from the side, a hum in the walls.
+[Medium close-up, static, 6s] The lamps go down. Imoryn is the last thing one can see.
+> Medium close-up, static. {IMORYN} stands very upright as the light fades from her face until only a faint outline remains. Set in {SHIP_WORKSHOP}. Slow blue pulse from the side, a hum in the walls.
 
 [Black frame, near darkness, 9s] Complete darkness.
 > Black frame, near darkness. Total darkness, one tiny blue point of light far off and two faint amber eyes. Set in {SHIP_WORKSHOP}. Blue light weaker and weaker, the dark coming nearer.
 
-@ILMIRIL
+@IMORYN
 I should like somebody’s sleeve, please.
 
-@TITUS
+@AUREL
 Here.
 
 @DRO’ZHAN
@@ -1286,22 +1286,22 @@ Here.
 [Close-up on hands, static, 6s] Two sleeves have been held out, a brown one and a green one. She takes both.
 > Close-up on hands, static. In near darkness lit by a tiny blue glow, slender burned hands take hold of two offered sleeves, one brown wool, one patched green. Set in {SHIP_WORKSHOP}. Slow blue pulse from the side, a hum in the walls.
 
-[Close-up, slow push in, 7s] Ilmiril works the crystal out of the wall. It goes on shining a little, in her palm.
-> Close-up, slow push in. {ILMIRIL} lifts a tiny shining blue crystal out of a wall mount into her burned palm, its light on her face. Set in {SHIP_WORKSHOP}. Blue light, one candle stub, whispers.
+[Close-up, slow push in, 7s] Imoryn works the crystal out of the wall. It goes on shining a little, in her palm.
+> Close-up, slow push in. {IMORYN} lifts a tiny shining blue crystal out of a wall mount into her burned palm, its light on her face. Set in {SHIP_WORKSHOP}. Blue light, one candle stub, whispers.
 
-[Medium close-up, static, 5s] Ilmiril listens, her head bent.
-> Medium close-up, static. {ILMIRIL} listens, her head bent. Set in {SHIP_WORKSHOP}. Slow blue pulse from the side, a hum in the walls. Shallow focus, small natural movements, eyes doing most of the work.
+[Medium close-up, static, 5s] Imoryn listens, her head bent.
+> Medium close-up, static. {IMORYN} listens, her head bent. Set in {SHIP_WORKSHOP}. Slow blue pulse from the side, a hum in the walls. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 It’s cold. It’s singing. I can feel it in my teeth.
 
-[Medium shot, static, 6s] Ilmiril ties it in a cloth and hangs it round her neck.
-> Medium shot, static. {ILMIRIL} hangs a small knotted cloth round her neck, a faint blue glow through the weave under her chin. Set in {SHIP_WORKSHOP}. Blue light, one candle stub, whispers.
+[Medium shot, static, 6s] Imoryn ties it in a cloth and hangs it round her neck.
+> Medium shot, static. {IMORYN} hangs a small knotted cloth round her neck, a faint blue glow through the weave under her chin. Set in {SHIP_WORKSHOP}. Blue light, one candle stub, whispers.
 
 ## 11. INT. EXT. THE SHAFT AND THE PLATEAU. SUNSET
 
-[Wide shot, static, 6s] The bottom of the shaft. High above them there is a small red disc of sky. Titus has the shepherd’s arm across his shoulders.
-> Wide shot, static. {TITUS_HAND} supports a starved shepherd at the bottom of a deep brass shaft, a small red disc of evening sky far above. Set in {HOLLOW_SHAFT}. A red disc of evening sky far above, dead lamps, silence.
+[Wide shot, static, 6s] The bottom of the shaft. High above them there is a small red disc of sky. Aurel has the shepherd’s arm across his shoulders.
+> Wide shot, static. {AUREL_HAND} supports a starved shepherd at the bottom of a deep brass shaft, a small red disc of evening sky far above. Set in {HOLLOW_SHAFT}. A red disc of evening sky far above, dead lamps, silence.
 
 [Insert, static, 6s] On the floor lies a coil of blue rope.
 > Insert, static. {BLUE_ROPE} lying in a heap on a clean brass floor in candlelight, one end cleanly cut. Set in {HOLLOW_SHAFT}. Weak candlelight, tired faces turned upward. Very shallow focus on the object, darkness around it.
@@ -1312,19 +1312,19 @@ It’s cold. It’s singing. I can feel it in my teeth.
 @DRO’ZHAN
 She’s cut it.
 
-[Medium close-up, static, 6s] Titus looks up at the red disc.
-> Medium close-up, static. {TITUS_HAND} looks up a deep shaft, candlelight under his chin. Set in {HOLLOW_SHAFT}. Weak candlelight, tired faces turned upward. The camera does not move, the face slightly off center.
+[Medium close-up, static, 6s] Aurel looks up at the red disc.
+> Medium close-up, static. {AUREL_HAND} looks up a deep shaft, candlelight under his chin. Set in {HOLLOW_SHAFT}. Weak candlelight, tired faces turned upward. The camera does not move, the face slightly off center.
 
-@TITUS
+@AUREL
 So there’s somebody there. How many rungs turn?
 
 @DRO’ZHAN (off)
 I counted eleven.
 
-[Medium close-up, static, 6s] Titus looks at his hand, at Ilmiril’s hands, and at Tamsin.
-> Medium close-up, static. {TITUS_HAND} looks at his bandaged hand and then at the others, doing a hopeless sum. Set in {HOLLOW_SHAFT}. One candle, brass wall, the red evening far above. Steady frame, background soft, breath and small gestures only.
+[Medium close-up, static, 6s] Aurel looks at his hand, at Imoryn’s hands, and at Tamsin.
+> Medium close-up, static. {AUREL_HAND} looks at his bandaged hand and then at the others, doing a hopeless sum. Set in {HOLLOW_SHAFT}. One candle, brass wall, the red evening far above. Steady frame, background soft, breath and small gestures only.
 
-@TITUS
+@AUREL
 You’ll have to go up first. Take that with you, and pull us.
 
 [Close-up, static, 6s] Dro’zhan puts his head through the coil. He looks up.
@@ -1345,8 +1345,8 @@ Dro’zhan first. It’s always Dro’zhan first, today.
 [Medium shot, static, 6s] Behind a boulder the man in the wool cap is lying on his stomach. He signs with his palm. Down.
 > Medium shot, static. {WOOL_CAP} lies flat behind a boulder, pressing his palm downward in warning. Set in {PLATEAU}. Sunset cold, wind in the fur, whispers. Long lens, dark background, skin texture and tired eyes.
 
-[Wide shot, static, 6s] Later. Titus and Ilmiril come over the edge on the blue rope, and then Tamsin, and they all lie down flat behind the rock.
-> Wide shot, static. {TITUS_HAND} and {ILMIRIL} crawl over the rim of a wide hole on a blue rope and drop flat behind a boulder. Set in {PLATEAU}. Red sunset on bare rock, wind, nothing moving.
+[Wide shot, static, 6s] Later. Aurel and Imoryn come over the edge on the blue rope, and then Tamsin, and they all lie down flat behind the rock.
+> Wide shot, static. {AUREL_HAND} and {IMORYN} crawl over the rim of a wide hole on a blue rope and drop flat behind a boulder. Set in {PLATEAU}. Red sunset on bare rock, wind, nothing moving.
 
 [Medium close-up, static, 7s] The man in the wool cap counts them with one finger. He counts them again.
 > Medium close-up, static. {WOOL_CAP} points at one person after another, counting under his breath, then starts over. Set in {PLATEAU}. Sunset cold, wind in the fur, whispers. The camera does not move, the face slightly off center.

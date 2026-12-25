@@ -159,8 +159,8 @@ Then sleep on the boat.
 [Low angle, static, 6s] Footsteps cross the room above the cell, stop, and come back. Then they stop again.
 > Low angle, static. Looking up from the straw at the stained vault of {CELL}, a little dust shakes loose in a line, as if somebody up there were walking across the floor and back. The candle flame trembles, a thread of dust hangs in the light, rain beyond the slit, close and sleepless.
 
-[Wide shot, very slow dolly in, 9s] Rain. One candle. Titus lies on the straw, facing the wall. Dro’zhan is kneeling at the door. Ilmiril sits alone in the far corner, her wrists in irons.
-> Wide shot, very slow dolly in. {CELL}. {TITUS_PRISON} lies on the straw facing the wall, {DROZHAN_PRISON} kneels at the door, and in the far corner sits {ILMIRIL_PRISON}. One weak candle, cold blue shadow, long tired silence.
+[Wide shot, very slow dolly in, 9s] Rain. One candle. Aurel lies on the straw, facing the wall. Dro’zhan is kneeling at the door. Imoryn sits alone in the far corner, her wrists in irons.
+> Wide shot, very slow dolly in. {CELL}. {AUREL_PRISON} lies on the straw facing the wall, {DROZHAN_PRISON} kneels at the door, and in the far corner sits {IMORYN_PRISON}. One weak candle, cold blue shadow, long tired silence.
 
 [Medium close-up, static, 7s] Dro’zhan looks back over his shoulder, a bent nail still in the lock.
 > Medium close-up, static. {DROZHAN_PRISON}, kneeling by the door in {CELL}, looks back over his shoulder, a bent nail still in the lock. Candlelight catches his eyes, thin line of torchlight through the door gap, hushed and nervous.
@@ -168,31 +168,31 @@ Then sleep on the boat.
 @DRO’ZHAN (whispering)
 You awake?
 
-@TITUS
+@AUREL
 No.
 
 @DRO’ZHAN
 Dro’zhan got the door open.
 
-[Close-up, static, 6s] Titus turns over slowly and lifts his head to see the door.
-> Close-up, static. {TITUS_PRISON}, lying on his side in {CELL}, turns over slowly and lifts his head to see the door. Low candlelight from the left, black shadow behind, rain noise, the mood of a sleepless night.
+[Close-up, static, 6s] Aurel turns over slowly and lifts his head to see the door.
+> Close-up, static. {AUREL_PRISON}, lying on his side in {CELL}, turns over slowly and lifts his head to see the door. Low candlelight from the left, black shadow behind, rain noise, the mood of a sleepless night.
 
 [Insert, static, 5s] The door is open, about an inch.
 > Extreme close-up, static, on the edge of the door of {CELL}, standing open by one inch, a bent nail in the lock, orange torchlight leaking through the gap across wet straw. Smoke drifting, silence, held breath.
 
-[Medium shot, static, 4s] Titus looks at the gap in the door and does not move.
-> Medium shot, static. {TITUS_PRISON}, sitting on the straw in {CELL}, looks at the gap in the door and does not move. Low candlelight from the left, black shadow behind, rain noise, uneasy stillness.
+[Medium shot, static, 4s] Aurel looks at the gap in the door and does not move.
+> Medium shot, static. {AUREL_PRISON}, sitting on the straw in {CELL}, looks at the gap in the door and does not move. Low candlelight from the left, black shadow behind, rain noise, uneasy stillness.
 
-@TITUS
+@AUREL
 Close it.
 
 @DRO’ZHAN (off)
 That’s all you’ve got to say?
 
-[Medium shot, static, 6s] Titus scratches his jaw, keeping his voice down.
-> Medium shot, static. {TITUS_PRISON}, sitting on the straw in {CELL}, scratches his jaw, keeping his voice down. Low candlelight from the left, black shadow behind, rain noise, uneasy stillness. Steady frame, shallow focus, breath and small gestures only.
+[Medium shot, static, 6s] Aurel scratches his jaw, keeping his voice down.
+> Medium shot, static. {AUREL_PRISON}, sitting on the straw in {CELL}, scratches his jaw, keeping his voice down. Low candlelight from the left, black shadow behind, rain noise, uneasy stillness. Steady frame, shallow focus, breath and small gestures only.
 
-@TITUS
+@AUREL
 There are fourteen guards up there. You wouldn’t make it past the stairs.
 
 [Medium close-up, static, 12s] Dro’zhan shuffles closer on his knees, hands moving as he talks.
@@ -201,10 +201,10 @@ There are fourteen guards up there. You wouldn’t make it past the stairs.
 @DRO’ZHAN
 Alone, no. But you were a soldier. You know when they change the watch. You know which ones drink. I can do locks. I can’t do soldiers.
 
-[Close-up, static, 4s] Titus lets his head drop back onto his arm.
-> Close-up, static. {TITUS_PRISON}, lying on his side in {CELL}, lets his head drop back onto his arm. Low candlelight from the left, black shadow behind, rain noise, the mood of a sleepless night.
+[Close-up, static, 4s] Aurel lets his head drop back onto his arm.
+> Close-up, static. {AUREL_PRISON}, lying on his side in {CELL}, lets his head drop back onto his arm. Low candlelight from the left, black shadow behind, rain noise, the mood of a sleepless night.
 
-@TITUS
+@AUREL
 Do your time, like everyone else.
 
 [Medium close-up, static, 6s] Dro’zhan stops moving and looks at the floor.
@@ -213,16 +213,16 @@ Do your time, like everyone else.
 @DRO’ZHAN
 They’re hanging me on Thursday.
 
-[Medium shot, static, 7s] Titus sits up and stares across the cell.
-> Medium shot, static. {TITUS_PRISON}, sitting on the straw in {CELL}, sits up and stares across the cell. Low candlelight from the left, black shadow behind, rain noise, uneasy stillness. Quiet natural acting, shallow focus, background lost in the dark.
+[Medium shot, static, 7s] Aurel sits up and stares across the cell.
+> Medium shot, static. {AUREL_PRISON}, sitting on the straw in {CELL}, sits up and stares across the cell. Low candlelight from the left, black shadow behind, rain noise, uneasy stillness. Quiet natural acting, shallow focus, background lost in the dark.
 
-@TITUS
+@AUREL
 You said you stole some spoons.
 
 @DRO’ZHAN (off)
 I did steal some spoons.
 
-@TITUS
+@AUREL
 Nobody hangs for spoons.
 
 [Medium close-up, static, 11s] Dro’zhan turns the bent nail over and over between his claws.
@@ -237,10 +237,10 @@ There was a boy. The judge’s son. He came down with a candle, and he was stand
 @DRO’ZHAN
 I only wanted to get past. He hit his head on the step.
 
-[Medium shot, static, 6s] Titus keeps his eyes fixed on the other prisoner.
-> Medium shot, static. {TITUS_PRISON}, sitting on the straw in {CELL}, keeps his eyes fixed on the other prisoner. Low candlelight from the left, black shadow behind, rain noise, uneasy stillness.
+[Medium shot, static, 6s] Aurel keeps his eyes fixed on the other prisoner.
+> Medium shot, static. {AUREL_PRISON}, sitting on the straw in {CELL}, keeps his eyes fixed on the other prisoner. Low candlelight from the left, black shadow behind, rain noise, uneasy stillness.
 
-@TITUS
+@AUREL
 How old?
 
 [Medium close-up, static, 4s] Dro’zhan shrugs, and the shrug goes wrong halfway.
@@ -249,8 +249,8 @@ How old?
 @DRO’ZHAN
 I don’t know. Ten. I didn’t stop to look.
 
-[Medium shot, static, 8s] Titus looks at the other prisoner for a long moment, then lies back down on the straw.
-> Medium shot, static. {TITUS_PRISON}, sitting on the straw in {CELL}, looks at the other prisoner for a long moment, then lies back down on the straw. Low candlelight from the left, black shadow behind, rain noise, uneasy stillness.
+[Medium shot, static, 8s] Aurel looks at the other prisoner for a long moment, then lies back down on the straw.
+> Medium shot, static. {AUREL_PRISON}, sitting on the straw in {CELL}, looks at the other prisoner for a long moment, then lies back down on the straw. Low candlelight from the left, black shadow behind, rain noise, uneasy stillness.
 
 [Medium close-up, static, 9s] Dro’zhan waits, his torn ear turning.
 > Medium close-up, static. {DROZHAN_PRISON}, kneeling by the door in {CELL}, waits, his torn ear turning. Candlelight catches his eyes, thin line of torchlight through the door gap, hushed and nervous.
@@ -258,61 +258,61 @@ I don’t know. Ten. I didn’t stop to look.
 @DRO’ZHAN
 Say something.
 
-@TITUS (off)
+@AUREL (off)
 What do you want me to say?
 
 @DRO’ZHAN
 You killed a man. You must know what people say.
 
-[Close-up, static, 4s] Titus stares up at the wet ceiling.
-> Close-up, static. {TITUS_PRISON}, lying on his side in {CELL}, stares up at the wet ceiling. Low candlelight from the left, black shadow behind, rain noise, the mood of a sleepless night.
+[Close-up, static, 4s] Aurel stares up at the wet ceiling.
+> Close-up, static. {AUREL_PRISON}, lying on his side in {CELL}, stares up at the wet ceiling. Low candlelight from the left, black shadow behind, rain noise, the mood of a sleepless night.
 
-@TITUS
+@AUREL
 Mine deserved it. Close the door.
 
 [Low angle, static, 7s] Upstairs, something heavy falls. A man starts to shout, and stops. Dust comes down from the vault.
 > Low angle, static, looking up at the dark ceiling of {CELL}. A heavy blow shakes it from above, dust and grit fall through the candlelight, the flame shivers and steadies. Darkness pressing in, sudden dread.
 
-[Wide shot, very slow dolly in, 4s] Titus and Dro’zhan stay frozen, faces turned up to the ceiling.
-> Wide shot, very slow dolly in. {TITUS_PRISON} and {DROZHAN_PRISON}, in {CELL}, stay frozen, faces turned up to the ceiling. One weak candle, cold blue rain light from the slit, heavy shadow, long tired silence.
+[Wide shot, very slow dolly in, 4s] Aurel and Dro’zhan stay frozen, faces turned up to the ceiling.
+> Wide shot, very slow dolly in. {AUREL_PRISON} and {DROZHAN_PRISON}, in {CELL}, stay frozen, faces turned up to the ceiling. One weak candle, cold blue rain light from the slit, heavy shadow, long tired silence.
 
 @DRO’ZHAN
 Is that the watch changing?
 
-@TITUS
+@AUREL
 No.
 
-[Medium tracking shot, slow, 8s] Titus gets up and puts his ear to the gap. Voices, orders. It isn’t the common tongue.
-> Medium tracking shot, slow. {TITUS_PRISON} rises from the straw in {CELL}, crosses to the open door and leans his ear to the gap, listening hard. A stripe of torchlight across his face, distant shouting, growing alarm.
+[Medium tracking shot, slow, 8s] Aurel gets up and puts his ear to the gap. Voices, orders. It isn’t the common tongue.
+> Medium tracking shot, slow. {AUREL_PRISON} rises from the straw in {CELL}, crosses to the open door and leans his ear to the gap, listening hard. A stripe of torchlight across his face, distant shouting, growing alarm.
 
-[Medium shot, static, 4s] Titus turns from the door toward the dark corner.
-> Medium shot, static. {TITUS_PRISON}, standing near the open door of {CELL}, turns from the door toward the dark corner. Low candlelight, a stripe of torchlight across his chest, noises above, rising alarm.
+[Medium shot, static, 4s] Aurel turns from the door toward the dark corner.
+> Medium shot, static. {AUREL_PRISON}, standing near the open door of {CELL}, turns from the door toward the dark corner. Low candlelight, a stripe of torchlight across his chest, noises above, rising alarm.
 
-@TITUS
+@AUREL
 Those are elves.
 
-@ILMIRIL (off)
+@IMORYN (off)
 I can hear that.
 
-[Medium shot, slow push in, 4s] Ilmiril keeps her back against the wall, her chained hands in her lap.
-> Medium shot, slow push in. {ILMIRIL_PRISON}, alone in the far corner of {CELL}, keeps her back against the wall, her chained hands in her lap. Almost no light, only her face and hands catching the candle, cold blue shadow, fear held in.
+[Medium shot, slow push in, 4s] Imoryn keeps her back against the wall, her chained hands in her lap.
+> Medium shot, slow push in. {IMORYN_PRISON}, alone in the far corner of {CELL}, keeps her back against the wall, her chained hands in her lap. Almost no light, only her face and hands catching the candle, cold blue shadow, fear held in.
 
-@TITUS (off)
+@AUREL (off)
 What do they want?
 
-@ILMIRIL
+@IMORYN
 How would I know?
 
-[Medium shot, static, 6s] Titus takes one step toward the corner.
-> Medium shot, static. {TITUS_PRISON}, standing near the open door of {CELL}, takes one step toward the corner. Low candlelight, a stripe of torchlight across his chest, noises above, rising alarm.
+[Medium shot, static, 6s] Aurel takes one step toward the corner.
+> Medium shot, static. {AUREL_PRISON}, standing near the open door of {CELL}, takes one step toward the corner. Low candlelight, a stripe of torchlight across his chest, noises above, rising alarm.
 
-@TITUS
+@AUREL
 They’re your people. You’ve been here a week, and now they’re here.
 
-[Medium shot, slow push in, 10s] Ilmiril leans forward into the light, her voice low and very correct.
-> Medium shot, slow push in. {ILMIRIL_PRISON}, alone in the far corner of {CELL}, leans forward into the light, her voice low and very correct. Almost no light, only her face and hands catching the candle, cold blue shadow, fear held in.
+[Medium shot, slow push in, 10s] Imoryn leans forward into the light, her voice low and very correct.
+> Medium shot, slow push in. {IMORYN_PRISON}, alone in the far corner of {CELL}, leans forward into the light, her voice low and very correct. Almost no light, only her face and hands catching the candle, cold blue shadow, fear held in.
 
-@ILMIRIL
+@IMORYN
 I left. Do you know what they do to people who leave? If they find me down here, I’m dead before you are.
 
 [Medium close-up, static, 6s] Dro’zhan flinches at another scream, closer now, and gets to his feet.
@@ -321,73 +321,73 @@ I left. Do you know what they do to people who leave? If they find me down here,
 @DRO’ZHAN
 Can you two do this on the stairs?
 
-[Medium shot, static, 5s] Titus raises one hand for quiet, watching the woman’s face.
-> Medium shot, static. {TITUS_PRISON}, standing near the open door of {CELL}, raises one hand for quiet, watching the woman’s face. Low candlelight, a stripe of torchlight across his chest, noises above, rising alarm.
+[Medium shot, static, 5s] Aurel raises one hand for quiet, watching the woman’s face.
+> Medium shot, static. {AUREL_PRISON}, standing near the open door of {CELL}, raises one hand for quiet, watching the woman’s face. Low candlelight, a stripe of torchlight across his chest, noises above, rising alarm.
 
-@TITUS
+@AUREL
 What are they saying?
 
-[Medium shot, slow push in, 10s] Ilmiril listens with her eyes half closed, and slowly her face changes.
-> Medium shot, slow push in. {ILMIRIL_PRISON}, alone in the far corner of {CELL}, listens with her eyes half closed, and slowly her face changes. Almost no light, only her face and hands catching the candle, cold blue shadow, fear held in.
+[Medium shot, slow push in, 10s] Imoryn listens with her eyes half closed, and slowly her face changes.
+> Medium shot, slow push in. {IMORYN_PRISON}, alone in the far corner of {CELL}, listens with her eyes half closed, and slowly her face changes. Almost no light, only her face and hands catching the candle, cold blue shadow, fear held in.
 
-@ILMIRIL
+@IMORYN
 “Start with the cells. No one left alive.”
 
-[Medium shot, static, 7s] Titus looks at the open door, then at the irons on her wrists.
-> Medium shot, static. {TITUS_PRISON}, standing near the open door of {CELL}, looks at the open door, then at the irons on her wrists. Low candlelight, a stripe of torchlight across his chest, noises above, rising alarm.
+[Medium shot, static, 7s] Aurel looks at the open door, then at the irons on her wrists.
+> Medium shot, static. {AUREL_PRISON}, standing near the open door of {CELL}, looks at the open door, then at the irons on her wrists. Low candlelight, a stripe of torchlight across his chest, noises above, rising alarm.
 
-@TITUS
+@AUREL
 Dro’zhan. Can you do her irons?
 
 ## 3. INT. DUNGEON CORRIDOR. NIGHT
 
-[Close-up on hands, handheld, 11s] Dro’zhan and Ilmiril bend over the cuffs, one working a nail into the lock while the other holds her wrists to the light.
-> Close-up on hands, handheld. {DROZHAN_PRISON} and {ILMIRIL_PRISON}, crouched together in the doorway of a cell off {CORRIDOR}, bend over the cuffs, one working a nail into the lock while the other holds her wrists to the light. Torch smoke, flickering orange light, panic kept quiet.
+[Close-up on hands, handheld, 11s] Dro’zhan and Imoryn bend over the cuffs, one working a nail into the lock while the other holds her wrists to the light.
+> Close-up on hands, handheld. {DROZHAN_PRISON} and {IMORYN_PRISON}, crouched together in the doorway of a cell off {CORRIDOR}, bend over the cuffs, one working a nail into the lock while the other holds her wrists to the light. Torch smoke, flickering orange light, panic kept quiet.
 
 @DRO’ZHAN
 Give me your hands. No, up. Up, where I can see.
 
-@ILMIRIL
+@IMORYN
 Have you done this kind before?
 
 @DRO’ZHAN
 Not with a person in it.
 
-[Medium shot, handheld, 6s] Titus listens at the foot of the spiral stair, head tilted.
-> Medium shot, handheld. {TITUS_PRISON}, standing watch in {CORRIDOR}, listens at the foot of the spiral stair, head tilted. Torch smoke, flickering orange light on wet stone, black stairwell behind, danger very close.
+[Medium shot, handheld, 6s] Aurel listens at the foot of the spiral stair, head tilted.
+> Medium shot, handheld. {AUREL_PRISON}, standing watch in {CORRIDOR}, listens at the foot of the spiral stair, head tilted. Torch smoke, flickering orange light on wet stone, black stairwell behind, danger very close.
 
-@TITUS
+@AUREL
 How long?
 
 @DRO’ZHAN (off)
 Don’t ask me how long.
 
-[Close-up on hands, handheld, 8s] Dro’zhan and Ilmiril keep still except for the nail, which slips and scrapes.
-> Close-up on hands, handheld. {DROZHAN_PRISON} and {ILMIRIL_PRISON}, crouched together in the doorway of a cell off {CORRIDOR}, keep still except for the nail, which slips and scrapes. Torch smoke, flickering orange light, panic kept quiet.
+[Close-up on hands, handheld, 8s] Dro’zhan and Imoryn keep still except for the nail, which slips and scrapes.
+> Close-up on hands, handheld. {DROZHAN_PRISON} and {IMORYN_PRISON}, crouched together in the doorway of a cell off {CORRIDOR}, keep still except for the nail, which slips and scrapes. Torch smoke, flickering orange light, panic kept quiet.
 
 @DRO’ZHAN
 My hands are shaking. Talk to me. Somebody talk.
 
-@ILMIRIL
+@IMORYN
 What should I say?
 
 @DRO’ZHAN
 I don’t care. Anything.
 
-[Close-up, static, 10s] Ilmiril speaks to the top of his head, embarrassed to be asked.
-> Close-up, static. {ILMIRIL_PRISON}, sitting in the doorway of a cell off {CORRIDOR}, speaks quietly to someone bent over her wrists, wincing. Torchlight flickers on one side of her face, pain and politeness together.
+[Close-up, static, 10s] Imoryn speaks to the top of his head, embarrassed to be asked.
+> Close-up, static. {IMORYN_PRISON}, sitting in the doorway of a cell off {CORRIDOR}, speaks quietly to someone bent over her wrists, wincing. Torchlight flickers on one side of her face, pain and politeness together.
 
-@ILMIRIL
+@IMORYN
 The left one hurts. It’s been too tight since Sunday.
 
 @DRO’ZHAN (off)
 Why didn’t you tell the guard?
 
-@ILMIRIL
+@IMORYN
 I did tell the guard.
 
-[Close-up on hands, handheld, 5s] Dro’zhan and Ilmiril freeze as the last iron cuff springs open and drops onto the stone.
-> Close-up on hands, handheld. {DROZHAN_PRISON} and {ILMIRIL_PRISON}, crouched together in the doorway of a cell off {CORRIDOR}, freeze as the last iron cuff springs open and drops onto the stone. Torch smoke, flickering orange light, panic kept quiet.
+[Close-up on hands, handheld, 5s] Dro’zhan and Imoryn freeze as the last iron cuff springs open and drops onto the stone.
+> Close-up on hands, handheld. {DROZHAN_PRISON} and {IMORYN_PRISON}, crouched together in the doorway of a cell off {CORRIDOR}, freeze as the last iron cuff springs open and drops onto the stone. Torch smoke, flickering orange light, panic kept quiet.
 
 [Wide shot, static, 5s] A blow from above shakes the whole corridor. The gate of the cell opposite tears out of the wall and slams down flat.
 > Wide shot, static. Across {CORRIDOR}, a barred cell gate, shudders, tears out of the stone with its hinges and slams down flat on the flagstones. Grit and smoke fill the torchlight, a ringing crash, sudden shock.
@@ -407,13 +407,13 @@ No.
 @S’RIFA
 S’rifa was leaning on that. Three weeks she’s been leaning on that.
 
-[Close-up, static, 9s] S’rifa looks the three of them over, and stops at the size of Titus.
+[Close-up, static, 9s] S’rifa looks the three of them over, and stops at the size of Aurel.
 > Close-up, static. {SRIFA}, small against the black stone of {CORRIDOR}, looks three people over from the feet up, and her eyes stop, satisfied, on the biggest one. Torchlight in her green eyes, dust on her whiskers, a bargain made in a hurry.
 
 @S’RIFA
 You’re going up? Good. S’rifa knows the way. She’ll open the doors, and you walk in front.
 
-@TITUS (off)
+@AUREL (off)
 Why us?
 
 [Close-up, static, 7s] S’rifa says it as if it were only sensible.
@@ -434,10 +434,10 @@ Then stand behind him.
 [Wide shot, static, 6s] Something comes down the spiral stairs, heavily. A young guard rolls out onto the flagstones and lies there, his keys under him.
 > Wide shot, static, down the length of {CORRIDOR}. A body tumbles out of the dark spiral stair: {GUARD}. He rolls onto the flagstones and lies still, a ring of iron keys skidding from under him. Torch smoke, shock.
 
-[Medium shot, handheld, 6s] Titus runs to the fallen guard and kneels beside him, one hand on the wound.
-> Medium shot, handheld. {TITUS_PRISON}, standing watch in {CORRIDOR}, runs to the fallen guard and kneels beside him, one hand on the wound. Torch smoke, flickering orange light on wet stone, black stairwell behind, danger very close.
+[Medium shot, handheld, 6s] Aurel runs to the fallen guard and kneels beside him, one hand on the wound.
+> Medium shot, handheld. {AUREL_PRISON}, standing watch in {CORRIDOR}, runs to the fallen guard and kneels beside him, one hand on the wound. Torch smoke, flickering orange light on wet stone, black stairwell behind, danger very close.
 
-@TITUS
+@AUREL
 It’s the young one. How many are they?
 
 [Close-up, static, 11s] The young guard looks up without quite finding the face above him.
@@ -446,17 +446,17 @@ It’s the young one. How many are they?
 @GUARD
 They had papers. They knocked and they had papers, so we opened.
 
-@TITUS (off)
+@AUREL (off)
 How many?
 
 @GUARD
 I don’t know. Can you do my coat up? I’m cold.
 
-[Close-up, static, 10s] Titus does up the guard’s coat, one button, then another. The guard has stopped breathing. Titus does the last button anyway.
-> Close-up, static. The thick scarred hands of {TITUS_PRISON} fasten the buttons of a dying guard’s torn wool coat, one after another, then slow and stop on the last one. Floor of {CORRIDOR}, torchlight, blood, quiet grief.
+[Close-up, static, 10s] Aurel does up the guard’s coat, one button, then another. The guard has stopped breathing. Aurel does the last button anyway.
+> Close-up, static. The thick scarred hands of {AUREL_PRISON} fasten the buttons of a dying guard’s torn wool coat, one after another, then slow and stop on the last one. Floor of {CORRIDOR}, torchlight, blood, quiet grief.
 
-[Medium shot, handheld, 6s] Titus takes the keys and the guard’s short sword and stands up.
-> Medium shot, handheld. {TITUS_PRISON}, standing watch in {CORRIDOR}, takes the keys and the guard’s short sword and stands up. Torch smoke, flickering orange light on wet stone, black stairwell behind, danger very close.
+[Medium shot, handheld, 6s] Aurel takes the keys and the guard’s short sword and stands up.
+> Medium shot, handheld. {AUREL_PRISON}, standing watch in {CORRIDOR}, takes the keys and the guard’s short sword and stands up. Torch smoke, flickering orange light on wet stone, black stairwell behind, danger very close.
 
 [Medium shot, handheld, 7s] The man in the end cell has an arm out through the bars up to the shoulder. Three others are shouting behind him.
 > Medium shot, handheld. {TALL_PRISONER}, behind the bars of a cell in {CORRIDOR}, has one arm out through the bars up to the shoulder, reaching for a ring of keys, three ragged men shouting behind him. Torchlight striped by the bars, other hands and faces dim behind him, hope that has turned into noise.
@@ -464,10 +464,10 @@ I don’t know. Can you do my coat up? I’m cold.
 @PRISONER
 The keys! You’ve got the keys! Here!
 
-[Medium shot, handheld, 7s] Titus tries one key, then another, and the lock turns.
-> Medium shot, handheld. {TITUS_PRISON}, in {CORRIDOR}, bends to the lock of a barred door, tries one iron key, then another, until it turns. One smoking torch, orange light sliding on wet black stone, the dark stairwell behind him, danger very close.
+[Medium shot, handheld, 7s] Aurel tries one key, then another, and the lock turns.
+> Medium shot, handheld. {AUREL_PRISON}, in {CORRIDOR}, bends to the lock of a barred door, tries one iron key, then another, until it turns. One smoking torch, orange light sliding on wet black stone, the dark stairwell behind him, danger very close.
 
-@TITUS
+@AUREL
 Not by the stairs. They’re right above us. Wait till I’ve...
 
 [Medium shot, handheld, 6s] The man with the torn ear is already past him.
@@ -485,10 +485,10 @@ Wait for what? I’ve been here six years.
 @DRO’ZHAN
 He had an ear like mine.
 
-[Medium close-up, static, 6s] Ilmiril has turned her head toward the empty cell.
-> Medium close-up, static. {ILMIRIL_FREE}, standing by the cell door in {CORRIDOR}, turns her head sharply toward the empty cell with the fallen gate, one hand lifted for silence. Torchlight on one side of her face, smoke at the ceiling, composure held by force.
+[Medium close-up, static, 6s] Imoryn has turned her head toward the empty cell.
+> Medium close-up, static. {IMORYN_FREE}, standing by the cell door in {CORRIDOR}, turns her head sharply toward the empty cell with the fallen gate, one hand lifted for silence. Torchlight on one side of her face, smoke at the ceiling, composure held by force.
 
-@ILMIRIL
+@IMORYN
 There’s somebody breathing in there.
 
 [Medium close-up, static, 9s] Brolin the jailer is under the plank bed, with his keys held against his mouth.
@@ -497,7 +497,7 @@ There’s somebody breathing in there.
 @BROLIN
 Go back in your cells. That’s an order.
 
-@TITUS (off)
+@AUREL (off)
 Get up, Brolin.
 
 @BROLIN
@@ -515,19 +515,19 @@ Him! S’rifa paid him to say nothing, and he took it, and then he went and told
 @BROLIN
 They killed Marcus. He was next to me. He was asking them to wipe their feet.
 
-[Close-up, static, 7s] Titus keeps his eyes on the stairwell.
-> Close-up, static. {TITUS_PRISON}, against the wet wall of {CORRIDOR}, watches the foot of the spiral stair and speaks sideways, low. Torchlight on the broken nose, smoke crossing the frame, a man counting seconds.
+[Close-up, static, 7s] Aurel keeps his eyes on the stairwell.
+> Close-up, static. {AUREL_PRISON}, against the wet wall of {CORRIDOR}, watches the foot of the spiral stair and speaks sideways, low. Torchlight on the broken nose, smoke crossing the frame, a man counting seconds.
 
-@TITUS
+@AUREL
 Is there another way up?
 
 @BROLIN (off)
 There’s the soup stair. It comes out by the stores.
 
-[Close-up, static, 7s] Titus looks at his bare feet on the wet stone, and at the dead man’s boots, which are too small.
-> Close-up, static. The bare dirty feet of {TITUS_PRISON} on the wet flagstones of {CORRIDOR}, the toes blue with cold, beside the smaller boots of a man lying still. Low torchlight along the floor, water shining between the stones, something very ordinary in a terrible place.
+[Close-up, static, 7s] Aurel looks at his bare feet on the wet stone, and at the dead man’s boots, which are too small.
+> Close-up, static. The bare dirty feet of {AUREL_PRISON} on the wet flagstones of {CORRIDOR}, the toes blue with cold, beside the smaller boots of a man lying still. Low torchlight along the floor, water shining between the stones, something very ordinary in a terrible place.
 
-@TITUS
+@AUREL
 My boots are up there.
 
 [Medium shot, handheld, 11s] Brolin stops on the fourth step and talks to the wall.
@@ -536,10 +536,10 @@ My boots are up there.
 @BROLIN
 There was a man bought me supper, last month. He wanted a drawing of the place. I thought he was selling us slates.
 
-[Close-up, static, 5s] Titus waits for the rest.
-> Close-up, static. {TITUS_PRISON}, two steps lower in {BACK_STAIR}, looks up at the fat man’s back and waits for the rest. Lantern light from above, smoke at his shoulders, no comfort offered.
+[Close-up, static, 5s] Aurel waits for the rest.
+> Close-up, static. {AUREL_PRISON}, two steps lower in {BACK_STAIR}, looks up at the fat man’s back and waits for the rest. Lantern light from above, smoke at his shoulders, no comfort offered.
 
-@TITUS
+@AUREL
 What sort of man?
 
 [Medium shot, handheld, 6s] Brolin climbs again.
@@ -559,7 +559,7 @@ Well-spoken. He had very nice gloves.
 @DALIA
 Stand still. How many are you?
 
-@TITUS (off)
+@AUREL (off)
 Four. And Brolin.
 
 @DALIA
@@ -571,16 +571,16 @@ Four and Brolin.
 @DALIA
 Cell four. You’re the one who sweeps when nobody’s asked him.
 
-[Medium close-up, static, 6s] Titus keeps his hands where she can see them.
-> Medium close-up, static. {TITUS_PRISON}, on the other side of the bench in {PROPERTY_ROOM}, holds his open hands away from his body and nods toward the lockers. Lantern light across half his face, smoke behind, a tired man asking for something small.
+[Medium close-up, static, 6s] Aurel keeps his hands where she can see them.
+> Medium close-up, static. {AUREL_PRISON}, on the other side of the bench in {PROPERTY_ROOM}, holds his open hands away from his body and nods toward the lockers. Lantern light across half his face, smoke behind, a tired man asking for something small.
 
-@TITUS
+@AUREL
 I’d like my boots.
 
 @DALIA (off)
 Is that all?
 
-@TITUS
+@AUREL
 They’re good ones.
 
 [Medium shot, static, 12s] Dalia looks down at the two men, then at the breadth of his shoulders.
@@ -601,10 +601,10 @@ There’s a handcart at the bottom of the outside stair. You take him, Brolin ta
 @WOUNDED MAN
 Take the lad first. He’s been sick on himself. He’s ashamed about it.
 
-[Medium close-up, static, 9s] Ilmiril has not moved. She says it politely.
-> Medium close-up, static. {ILMIRIL_FREE}, standing between the shelves of {PROPERTY_ROOM}, has not moved, hands folded over her raw wrists, speaking politely. Lantern light on her cheekbone, smoke, careful and unsparing.
+[Medium close-up, static, 9s] Imoryn has not moved. She says it politely.
+> Medium close-up, static. {IMORYN_FREE}, standing between the shelves of {PROPERTY_ROOM}, has not moved, hands folded over her raw wrists, speaking politely. Lantern light on her cheekbone, smoke, careful and unsparing.
 
-@ILMIRIL
+@IMORYN
 And tomorrow they’ll ask who got out, and you’ll tell them.
 
 @DALIA (off)
@@ -616,7 +616,7 @@ I’ll have to. It’s in the book.
 @DALIA
 What have they come for?
 
-@ILMIRIL (off)
+@IMORYN (off)
 Whoever’s alive.
 
 @DALIA
@@ -643,37 +643,37 @@ Yes.
 @DALIA
 “Died in the fire.” I’ll put the hour as well. They like it when there’s an hour.
 
-[Extreme close-up, static, 7s] The page. Titus’s name, and a line drawn under it.
+[Extreme close-up, static, 7s] The page. Aurel’s name, and a line drawn under it.
 > Extreme close-up, static. A thick finger moves down a column of names in a stained prison register on a crate in {PROPERTY_ROOM}, the pen draws a slow straight line under one of them, and a flake of ash lands beside it. Lantern light, wet brown ink shining, ash falling on the paper, a small cold feeling.
 
-[Medium close-up, static, 8s] Titus reads it upside down.
-> Medium close-up, static. {TITUS_PRISON}, on the other side of the bench in {PROPERTY_ROOM}, reads something upside down on the crate, his face giving away very little. Lantern light across half his face, smoke behind, a tired man asking for something small.
+[Medium close-up, static, 8s] Aurel reads it upside down.
+> Medium close-up, static. {AUREL_PRISON}, on the other side of the bench in {PROPERTY_ROOM}, reads something upside down on the crate, his face giving away very little. Lantern light across half his face, smoke behind, a tired man asking for something small.
 
-@TITUS
+@AUREL
 You don’t want to know what we did?
 
 @DALIA (off)
 I’ve got two men on the floor. No.
 
-[Medium shot, static, 6s] Titus sits down on the floor and pulls on his boots.
-> Medium shot, static. In front of an open locker in {PROPERTY_ROOM}, {TITUS_BOOTS} sits on the floorboards and hauls on a second old army boot, then stands up in it, visibly taller. Lantern light on old wood and brass numbers, smoke, a moment of greed and comfort.
+[Medium shot, static, 6s] Aurel sits down on the floor and pulls on his boots.
+> Medium shot, static. In front of an open locker in {PROPERTY_ROOM}, {AUREL_BOOTS} sits on the floorboards and hauls on a second old army boot, then stands up in it, visibly taller. Lantern light on old wood and brass numbers, smoke, a moment of greed and comfort.
 
 [Medium shot, static, 6s] Dro’zhan finds a roll of picks, kisses it, and then a bundle of cloth that clinks.
 > Medium shot, static. In front of an open locker in {PROPERTY_ROOM}, {DROZHAN_PRISON} takes out a roll of thin steel picks, kisses it, then lifts a small cloth bundle that clinks and glances round guiltily. Lantern light on old wood and brass numbers, smoke, a moment of greed and comfort.
 
-[Medium shot, static, 6s] Ilmiril does up the clasp of a dark blue cloak at her throat. It takes her two tries.
-> Medium shot, static. In front of an open locker in {PROPERTY_ROOM}, {ILMIRIL_CLOAK} fastens the clasp of the dark blue cloak at her throat, her raw hands failing once, then managing. Lantern light on old wood and brass numbers, smoke, a moment of greed and comfort.
+[Medium shot, static, 6s] Imoryn does up the clasp of a dark blue cloak at her throat. It takes her two tries.
+> Medium shot, static. In front of an open locker in {PROPERTY_ROOM}, {IMORYN_CLOAK} fastens the clasp of the dark blue cloak at her throat, her raw hands failing once, then managing. Lantern light on old wood and brass numbers, smoke, a moment of greed and comfort.
 
 [Medium shot, static, 7s] S’rifa gets into her jacket, and runs a thumb along the seam of the lining, all the way round.
 > Medium shot, static. In front of an open locker in {PROPERTY_ROOM}, {SRIFA} shrugs into her padded jacket and runs one thumb all the way round the seam of the lining, checking it, watching that nobody sees. Lantern light on old wood and brass numbers, smoke, a moment of greed and comfort.
 
-[Medium shot, handheld, 8s] Titus gets the young one over his shoulder.
-> Medium shot, handheld. {TITUS_BOOTS}, in the smoky half-light of {PROPERTY_ROOM}, lifts a wounded young soldier over his shoulder in one practiced movement and settles him there. Lantern behind him, smoke, dead weight handled gently by somebody who has done it before.
+[Medium shot, handheld, 8s] Aurel gets the young one over his shoulder.
+> Medium shot, handheld. {AUREL_BOOTS}, in the smoky half-light of {PROPERTY_ROOM}, lifts a wounded young soldier over his shoulder in one practiced movement and settles him there. Lantern behind him, smoke, dead weight handled gently by somebody who has done it before.
 
 @WOUNDED BOY (off)
 I’m sorry about the smell.
 
-@TITUS
+@AUREL
 I’ve smelled worse. Hold on to my belt.
 
 [Close-up, static, 11s] Dalia catches his sleeve as he goes by.
@@ -815,10 +815,10 @@ You’re very kind. North side. Behind the barrels.
 [Medium shot, static, low, 7s] Quintus is trying to lift the beam with a broom handle. It bends.
 > Medium shot, static, low. {QUINTUS_FIRE}, on his back on the floor of {INFIRMARY_FORT}, one leg pinned under a charred beam, levers at the beam with a broom handle, which bends more and more and does not lift anything. Firelight from both sides, sweat and soot, stubborn good humor close to panic.
 
-[Medium close-up, static, 8s] Ilmiril puts her foot over the threshold and takes it back. The sole of her shoe is smoking.
-> Medium close-up, static. {ILMIRIL_CLOAK}, in the doorway of {INFIRMARY_FORT}, sets one foot over the threshold and snatches it back, the sole smoking. Firelight on her golden skin, smoke, a private decision made in public.
+[Medium close-up, static, 8s] Imoryn puts her foot over the threshold and takes it back. The sole of her shoe is smoking.
+> Medium close-up, static. {IMORYN_CLOAK}, in the doorway of {INFIRMARY_FORT}, sets one foot over the threshold and snatches it back, the sole smoking. Firelight on her golden skin, smoke, a private decision made in public.
 
-@ILMIRIL
+@IMORYN
 You can’t walk on that. The floor’s hot through.
 
 [Close-up, static, 8s] Quintus sees somebody at last.
@@ -827,38 +827,38 @@ You can’t walk on that. The floor’s hot through.
 @QUINTUS
 Hello! Is that cell four? I’d get up, only I’ve got this on me.
 
-[Medium close-up, static, 8s] Ilmiril looks behind her, to see who would be watching. Then she kneels.
-> Medium close-up, static. {ILMIRIL_CLOAK}, in the doorway of {INFIRMARY_FORT}, glances back at the empty corridor to see who is watching, then kneels at the threshold and bares her raw wrists. Firelight on her golden skin, smoke, a private decision made in public.
+[Medium close-up, static, 8s] Imoryn looks behind her, to see who would be watching. Then she kneels.
+> Medium close-up, static. {IMORYN_CLOAK}, in the doorway of {INFIRMARY_FORT}, glances back at the empty corridor to see who is watching, then kneels at the threshold and bares her raw wrists. Firelight on her golden skin, smoke, a private decision made in public.
 
-@ILMIRIL
+@IMORYN
 When I say so, go. Don’t stop on the way. I can’t do it for long.
 
-[Close-up on hands, static, 8s] Ilmiril lays both hands flat on the flagstones. Frost runs out from her fingers and makes a white path between the burning beds.
-> Close-up on hands, static. {ILMIRIL_CLOAK}, kneeling on the hot floor of {INFIRMARY_FORT}, lays both palms flat, and white frost runs out from her fingers in a straight path between burning beds. Firelight above, pale blue light at floor level, breath turning white in the middle of a fire.
+[Close-up on hands, static, 8s] Imoryn lays both hands flat on the flagstones. Frost runs out from her fingers and makes a white path between the burning beds.
+> Close-up on hands, static. {IMORYN_CLOAK}, kneeling on the hot floor of {INFIRMARY_FORT}, lays both palms flat, and white frost runs out from her fingers in a straight path between burning beds. Firelight above, pale blue light at floor level, breath turning white in the middle of a fire.
 
-[Medium shot, handheld, 6s] Titus walks into the fire on ice.
-> Medium shot, handheld. {TITUS_BOOTS}, in the smoke of {INFIRMARY_FORT}, walks fast down a narrow path of white frost between two walls of flame, his breath steaming. Fire on both sides of him, heat haze, sweat running, no time for speech.
+[Medium shot, handheld, 6s] Aurel walks into the fire on ice.
+> Medium shot, handheld. {AUREL_BOOTS}, in the smoke of {INFIRMARY_FORT}, walks fast down a narrow path of white frost between two walls of flame, his breath steaming. Fire on both sides of him, heat haze, sweat running, no time for speech.
 
-[Medium shot, static, low, 7s] Titus squats down over the beam and gets his arms round it.
-> Medium shot, static, low. {QUINTUS_FIRE}, on his back on the floor of {INFIRMARY_FORT}, one leg pinned under a charred beam, looks up as {TITUS_BOOTS} squats over the charred beam and wraps both arms round it. Firelight from both sides, sweat and soot, stubborn good humor close to panic.
+[Medium shot, static, low, 7s] Aurel squats down over the beam and gets his arms round it.
+> Medium shot, static, low. {QUINTUS_FIRE}, on his back on the floor of {INFIRMARY_FORT}, one leg pinned under a charred beam, looks up as {AUREL_BOOTS} squats over the charred beam and wraps both arms round it. Firelight from both sides, sweat and soot, stubborn good humor close to panic.
 
-@TITUS
+@AUREL
 When it comes up, pull yourself out.
 
 @QUINTUS
 What with?
 
-[Medium shot, handheld, 8s] Titus lifts. The beam moves. Something in his back moves too.
-> Medium shot, handheld. {TITUS_BOOTS}, in the smoke of {INFIRMARY_FORT}, lifts a charred roof beam with his back and legs, teeth bared, veins standing, the wood rising slowly by a hand’s breadth. Fire on both sides of him, heat haze, sweat running, no time for speech.
+[Medium shot, handheld, 8s] Aurel lifts. The beam moves. Something in his back moves too.
+> Medium shot, handheld. {AUREL_BOOTS}, in the smoke of {INFIRMARY_FORT}, lifts a charred roof beam with his back and legs, teeth bared, veins standing, the wood rising slowly by a hand’s breadth. Fire on both sides of him, heat haze, sweat running, no time for speech.
 
-[Close-up on hands, static, 7s] Ilmiril’s hands have begun to shake, and the frost is turning to water at the edges.
-> Close-up on hands, static. {ILMIRIL_CLOAK}, kneeling on the hot floor of {INFIRMARY_FORT}, presses down with shaking hands while the frost turns to water at its edges and steam begins to rise. Firelight above, pale blue light at floor level, breath turning white in the middle of a fire.
+[Close-up on hands, static, 7s] Imoryn’s hands have begun to shake, and the frost is turning to water at the edges.
+> Close-up on hands, static. {IMORYN_CLOAK}, kneeling on the hot floor of {INFIRMARY_FORT}, presses down with shaking hands while the frost turns to water at its edges and steam begins to rise. Firelight above, pale blue light at floor level, breath turning white in the middle of a fire.
 
-@ILMIRIL
-Titus. Now, please.
+@IMORYN
+Aurel. Now, please.
 
-[Medium shot, static, 6s] Titus sets the boy down against the wall outside. Behind them the ceiling of the infirmary comes in.
-> Medium shot, static. In the stone corridor outside the glowing doorway of {INFIRMARY_FORT}, {TITUS_BOOTS} lowers {QUINTUS_FIRE} against the wall as sparks and burning timber crash down in the room behind. Orange light spilling across the floor, smoke along the ceiling, three people getting their breath back.
+[Medium shot, static, 6s] Aurel sets the boy down against the wall outside. Behind them the ceiling of the infirmary comes in.
+> Medium shot, static. In the stone corridor outside the glowing doorway of {INFIRMARY_FORT}, {AUREL_BOOTS} lowers {QUINTUS_FIRE} against the wall as sparks and burning timber crash down in the room behind. Orange light spilling across the floor, smoke along the ceiling, three people getting their breath back.
 
 [Medium close-up, static, 8s] Quintus reaches for the nearest hand, without looking.
 > Medium close-up, static. {QUINTUS_FIRE}, sitting against a stone wall outside {INFIRMARY_FORT}, reaches out with his eyes shut and gets hold of a slim golden hand. Orange glow from the doorway on half his face, sweat cutting lines in the soot, pain and good manners.
@@ -872,10 +872,10 @@ Thank you. Thank you, miss. That was lovely, that cold.
 @QUINTUS
 Oh. Well. Thank you anyway.
 
-[Medium close-up, static, 6s] Ilmiril takes a moment to answer.
-> Medium close-up, static. {ILMIRIL_CLOAK}, crouching in the stone corridor outside {INFIRMARY_FORT}, looks at the hand holding hers, not used to it, and leaves it there a moment. Orange glow behind her, frost melting on her cuffs, caught between offense and something else.
+[Medium close-up, static, 6s] Imoryn takes a moment to answer.
+> Medium close-up, static. {IMORYN_CLOAK}, crouching in the stone corridor outside {INFIRMARY_FORT}, looks at the hand holding hers, not used to it, and leaves it there a moment. Orange glow behind her, frost melting on her cuffs, caught between offense and something else.
 
-@ILMIRIL
+@IMORYN
 You’re welcome. Your leg is broken.
 
 [Medium close-up, static, 10s] Quintus has a look, and wishes he hadn’t.
@@ -884,10 +884,10 @@ You’re welcome. Your leg is broken.
 @QUINTUS
 Is it? I brought your water this morning. You never drink it all. I did wonder if it was something I’d done.
 
-[Medium shot, static, 10s] Titus lifts a key on a cord over the boy’s head and gives it to Brolin, who has come back up.
-> Medium shot, static. In the stone corridor outside the glowing doorway of {INFIRMARY_FORT}, {TITUS_BOOTS} lifts a key on a cord from round a boy’s neck and presses it into the hand of {BROLIN}, who is out of breath. Orange light spilling across the floor, smoke along the ceiling, three people getting their breath back.
+[Medium shot, static, 10s] Aurel lifts a key on a cord over the boy’s head and gives it to Brolin, who has come back up.
+> Medium shot, static. In the stone corridor outside the glowing doorway of {INFIRMARY_FORT}, {AUREL_BOOTS} lifts a key on a cord from round a boy’s neck and presses it into the hand of {BROLIN}, who is out of breath. Orange light spilling across the floor, smoke along the ceiling, three people getting their breath back.
 
-@TITUS
+@AUREL
 That’s for the little gate. Take him down to the sergeant, and go down the valley. All the way, to the Imperial side.
 
 [Medium shot, static, 9s] Brolin gets his arms under the boy, glad to have been told what to do.
@@ -896,10 +896,10 @@ That’s for the little gate. Take him down to the sergeant, and go down the val
 @BROLIN
 Aren’t you coming? There’s room behind the cart.
 
-[Medium close-up, static, 8s] Ilmiril has seen it before Titus says it.
-> Medium close-up, static. {ILMIRIL_CLOAK}, crouching in the stone corridor outside {INFIRMARY_FORT}, shakes her head slowly, her eyes lowered, her lips pressed together. Orange glow behind her, frost melting on her cuffs, caught between offense and something else.
+[Medium close-up, static, 8s] Imoryn has seen it before Aurel says it.
+> Medium close-up, static. {IMORYN_CLOAK}, crouching in the stone corridor outside {INFIRMARY_FORT}, shakes her head slowly, her eyes lowered, her lips pressed together. Orange glow behind her, frost melting on her cuffs, caught between offense and something else.
 
-@ILMIRIL
+@IMORYN
 If they stop you, you’re a cart of wounded men. With us, you’re what they came for.
 
 [Medium close-up, static, 9s] Quintus calls back over Brolin’s shoulder.
@@ -908,13 +908,13 @@ If they stop you, you’re a cart of wounded men. With us, you’re what they ca
 @QUINTUS
 The captain’s still in his office! I shouted up. He said he was busy.
 
-[Close-up, static, 10s] Titus is looking at the tower stair. Dro’zhan arrives running, both arms across his stomach.
-> Close-up, static. {TITUS_BOOTS}, in the stone corridor outside {INFIRMARY_FORT}, turns from a dark tower stair as {DROZHAN_PRISON} runs up out of the smoke hugging his own stomach. Orange glow on one side, a dark stair on the other, an old argument starting again behind his eyes.
+[Close-up, static, 10s] Aurel is looking at the tower stair. Dro’zhan arrives running, both arms across his stomach.
+> Close-up, static. {AUREL_BOOTS}, in the stone corridor outside {INFIRMARY_FORT}, turns from a dark tower stair as {DROZHAN_PRISON} runs up out of the smoke hugging his own stomach. Orange glow on one side, a dark stair on the other, an old argument starting again behind his eyes.
 
 @DRO’ZHAN
 Are we going? I’d like to go. I’d like to go quite soon.
 
-@TITUS
+@AUREL
 Go down to the archway and wait for me.
 
 ## 7. INT. THE CAPTAIN’S OFFICE. NIGHT
@@ -928,10 +928,10 @@ Go down to the archway and wait for me.
 @VARO
 Put the lamp down and pass me those. No, the green ones first.
 
-[Medium close-up, static, 5s] Titus stays where he is.
-> Medium close-up, static. {TITUS_BOOTS}, inside the door of {VARO_OFFICE}, stands inside the door with his arms hanging, looking at the back of the other man’s neck. Stove light on one side, a crack in the stone running behind his head, patience with an edge.
+[Medium close-up, static, 5s] Aurel stays where he is.
+> Medium close-up, static. {AUREL_BOOTS}, inside the door of {VARO_OFFICE}, stands inside the door with his arms hanging, looking at the back of the other man’s neck. Stove light on one side, a crack in the stone running behind his head, patience with an edge.
 
-@TITUS
+@AUREL
 That wall’s going, Varo.
 
 [Medium shot, static, 7s] Varo knows the voice. He finishes pushing the book in before he turns.
@@ -946,10 +946,10 @@ It’s been going since I came.
 @VARO
 I’ve got to ask you. Somebody gave them a plan. They went straight to the cells.
 
-[Medium close-up, static, 6s] Titus looks at him until he hears it.
-> Medium close-up, static. {TITUS_BOOTS}, inside the door of {VARO_OFFICE}, looks at him steadily, letting the question hang there. Stove light on one side, a crack in the stone running behind his head, patience with an edge.
+[Medium close-up, static, 6s] Aurel looks at him until he hears it.
+> Medium close-up, static. {AUREL_BOOTS}, inside the door of {VARO_OFFICE}, looks at him steadily, letting the question hang there. Stove light on one side, a crack in the stone running behind his head, patience with an edge.
 
-@TITUS
+@AUREL
 I was asleep.
 
 @VARO (off)
@@ -961,10 +961,10 @@ Yes. Yes, of course you were.
 @VARO
 It’s got where everybody lives, all this. Everybody’s mother. If those people get hold of it... I’ve done A to M.
 
-[Two-shot, static, 9s] Titus picks up an armful of ledgers and hands him one, and then another.
-> Two-shot, static. {TITUS_BOOTS} and {VARO_NIGHT}, on either side of an iron stove in {VARO_OFFICE}, the big man holding on to a ledger a moment too long, so that both have a hand on it. Red light on both faces, cracks in the wall between them, two old friends keeping their hands busy.
+[Two-shot, static, 9s] Aurel picks up an armful of ledgers and hands him one, and then another.
+> Two-shot, static. {AUREL_BOOTS} and {VARO_NIGHT}, on either side of an iron stove in {VARO_OFFICE}, the big man holding on to a ledger a moment too long, so that both have a hand on it. Red light on both faces, cracks in the wall between them, two old friends keeping their hands busy.
 
-@TITUS
+@AUREL
 Two years I’ve been downstairs.
 
 @VARO
@@ -976,10 +976,10 @@ I know.
 @VARO
 I asked for you. They were sending you to the salt mines, and I wrote and said, send him here. I thought, at least I can see that he’s...
 
-[Close-up, static, 5s] Titus gives him time to finish.
-> Close-up, static. {TITUS_BOOTS}, in the red half-light of {VARO_OFFICE}, waits, a ledger against his chest, giving the other man time to finish. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
+[Close-up, static, 5s] Aurel gives him time to finish.
+> Close-up, static. {AUREL_BOOTS}, in the red half-light of {VARO_OFFICE}, waits, a ledger against his chest, giving the other man time to finish. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
 
-@TITUS
+@AUREL
 That he’s what?
 
 [Close-up, static, 8s] Varo tries another way in.
@@ -988,16 +988,16 @@ That he’s what?
 @VARO
 Did you get the blanket? The second one?
 
-@TITUS (off)
+@AUREL (off)
 Yes.
 
 @VARO
 That was me.
 
-[Close-up, static, 7s] Titus thinks of the blanket.
-> Close-up, static. {TITUS_BOOTS}, in the red half-light of {VARO_OFFICE}, lowers his eyes, his thumb rubbing the empty front of his tunic. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
+[Close-up, static, 7s] Aurel thinks of the blanket.
+> Close-up, static. {AUREL_BOOTS}, in the red half-light of {VARO_OFFICE}, lowers his eyes, his thumb rubbing the empty front of his tunic. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
 
-@TITUS
+@AUREL
 I thought it was a mistake. I kept expecting them to come and take it back.
 
 [Medium close-up, static, 12s] Varo sits down on the edge of the table.
@@ -1012,10 +1012,10 @@ I used to get as far as the stairs. I’d have some reason ready. And then there
 @VARO
 No. There was never any delivery. I didn’t know what I was going to say to you.
 
-[Close-up, static, 5s] Titus answers after a while.
-> Close-up, static. {TITUS_BOOTS}, in the red half-light of {VARO_OFFICE}, raises his eyes slowly and speaks with a quiet, level face. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
+[Close-up, static, 5s] Aurel answers after a while.
+> Close-up, static. {AUREL_BOOTS}, in the red half-light of {VARO_OFFICE}, raises his eyes slowly and speaks with a quiet, level face. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
 
-@TITUS
+@AUREL
 You could have said hello.
 
 [Close-up, static, 5s] Varo nods several times.
@@ -1027,19 +1027,19 @@ Yes.
 [Insert, static, 5s] The crack in the wall opens by a finger’s width, and there is firelight on the other side.
 > Insert, static. A long crack in the wall of {VARO_OFFICE}, widens by a finger, stones shifting on either side, ledgers sliding off a shelf. Dust pouring from it, orange firelight showing through from outside, a deep grinding noise.
 
-[Medium close-up, static, 8s] Titus looks at the ceiling, and thinks of something else.
-> Medium close-up, static. {TITUS_BOOTS}, inside the door of {VARO_OFFICE}, looks up at the falling dust, then slowly narrows his eyes and lowers his chin. Stove light on one side, a crack in the stone running behind his head, patience with an edge.
+[Medium close-up, static, 8s] Aurel looks at the ceiling, and thinks of something else.
+> Medium close-up, static. {AUREL_BOOTS}, inside the door of {VARO_OFFICE}, looks up at the falling dust, then slowly narrows his eyes and lowers his chin. Stove light on one side, a crack in the stone running behind his head, patience with an edge.
 
-@TITUS
+@AUREL
 Who’s in the room over our cell?
 
 @VARO (off)
 Nobody. It’s empty, that one.
 
-[Medium close-up, static, 7s] Titus puts the last ledger down on the table instead of handing it over.
-> Medium close-up, static. {TITUS_BOOTS}, inside the door of {VARO_OFFICE}, puts a ledger down on the table instead of handing it over. Stove light on one side, a crack in the stone running behind his head, patience with an edge.
+[Medium close-up, static, 7s] Aurel puts the last ledger down on the table instead of handing it over.
+> Medium close-up, static. {AUREL_BOOTS}, inside the door of {VARO_OFFICE}, puts a ledger down on the table instead of handing it over. Stove light on one side, a crack in the stone running behind his head, patience with an edge.
 
-@TITUS
+@AUREL
 He walks up and down. He starts about midnight.
 
 [Medium close-up, static, 11s] Varo has never said this aloud.
@@ -1057,7 +1057,7 @@ He’s a bookkeeper. A Redguard, very polite. I was to feed him and not speak to
 [Medium close-up, static, 12s] Varo takes the only letter left on the table and turns it over.
 > Medium close-up, static. {VARO_NIGHT}, standing by the table in {VARO_OFFICE}, picks up the one letter left on the table and turns it over by its edges. Stove light from below, fire in the window behind him, shame and old affection.
 
-@TITUS (off)
+@AUREL (off)
 What did he do?
 
 @VARO
@@ -1069,17 +1069,17 @@ They wouldn’t tell me. It’s from a councilor, Daro. “You will not inform y
 @VARO
 If I burn it, there’s only me left who says he was ever here. They’ve got him down in the yard. I saw them bring him out.
 
-[Close-up, static, 6s] Titus looks at the window, then at the stove.
-> Close-up, static. {TITUS_BOOTS}, in the red half-light of {VARO_OFFICE}, turns his eyes to the orange window, then to the stove full of paper. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
+[Close-up, static, 6s] Aurel looks at the window, then at the stove.
+> Close-up, static. {AUREL_BOOTS}, in the red half-light of {VARO_OFFICE}, turns his eyes to the orange window, then to the stove full of paper. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
 
-@TITUS
+@AUREL
 And you’re burning books.
 
 @VARO (off)
 And I’m burning books.
 
-[Two-shot, static, 9s] Varo holds out the letter. Titus takes it.
-> Two-shot, static. {TITUS_BOOTS} and {VARO_NIGHT}, on either side of an iron stove in {VARO_OFFICE}, the stout man holding out a folded letter at arm’s length, the big one taking it and pushing it inside his tunic. Red light on both faces, cracks in the wall between them, two old friends keeping their hands busy.
+[Two-shot, static, 9s] Varo holds out the letter. Aurel takes it.
+> Two-shot, static. {AUREL_BOOTS} and {VARO_NIGHT}, on either side of an iron stove in {VARO_OFFICE}, the stout man holding out a folded letter at arm’s length, the big one taking it and pushing it inside his tunic. Red light on both faces, cracks in the wall between them, two old friends keeping their hands busy.
 
 @VARO
 You take it. Somebody ought to have it who isn’t me.
@@ -1093,19 +1093,19 @@ My lads won’t stop you. If any of them asks, I said so. Go by the archway, the
 [Medium close-up, static, 7s] Varo looks at the shelves that are still full.
 > Medium close-up, static. {VARO_NIGHT}, standing by the table in {VARO_OFFICE}, looks round at the shelves that are still full of ledgers, one hand on the stove door. Stove light from below, fire in the window behind him, shame and old affection.
 
-@TITUS (off)
+@AUREL (off)
 Are you coming?
 
 @VARO
 I’ve got N to Z.
 
-[Close-up, static, 8s] Titus has the door open. He looks at him for some time.
-> Close-up, static. {TITUS_BOOTS}, in the red half-light of {VARO_OFFICE}, looks back from the open doorway for a long moment, his face undecided. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
+[Close-up, static, 8s] Aurel has the door open. He looks at him for some time.
+> Close-up, static. {AUREL_BOOTS}, in the red half-light of {VARO_OFFICE}, looks back from the open doorway for a long moment, his face undecided. Stove light on the broken nose, dust falling between him and the camera, two years of silence in the face.
 
 @VARO (off)
 How’s that knee?
 
-@TITUS
+@AUREL
 It’s better in the summer.
 
 [Wide shot, static, 7s] The south tower leans out over the yard, with one lit window in it, and goes down.
@@ -1119,10 +1119,10 @@ It’s better in the summer.
 [Extreme close-up, static, 5s] A drop of rain. It does not fall.
 > Extreme close-up, static. A single raindrop hangs motionless in front of a wall of fire in {COURTYARD}, round and trembling slightly, going nowhere. The flames upside down inside it, others blurred behind, utter silence.
 
-[Medium close-up, static, 7s] Ilmiril puts out a finger and touches a drop. It moves aside and hangs there again.
-> Medium close-up, static. {ILMIRIL_CLOAK}, under the dark archway of {COURTYARD}, touches one hanging drop with a fingertip and watches it slide aside and stop again. Firelight on one cheek, hanging rain beyond her, fear and calculation.
+[Medium close-up, static, 7s] Imoryn puts out a finger and touches a drop. It moves aside and hangs there again.
+> Medium close-up, static. {IMORYN_CLOAK}, under the dark archway of {COURTYARD}, touches one hanging drop with a fingertip and watches it slide aside and stop again. Firelight on one cheek, hanging rain beyond her, fear and calculation.
 
-@ILMIRIL
+@IMORYN
 Their mage is holding the rain up. So the fire won’t go out.
 
 [Medium close-up, static, 9s] Dro’zhan counts them all, including the ones behind him.
@@ -1131,7 +1131,7 @@ Their mage is holding the rain up. So the fire won’t go out.
 @DRO’ZHAN
 Where’s the little one? She was behind me. She was holding my shirt.
 
-@TITUS (off)
+@AUREL (off)
 She’s gone. She’s not stupid.
 
 [Medium shot, static, low, 6s] Four soldiers stand round a small man in a brown coat. One of them moves his foot, and he flinches before it touches him.
@@ -1144,7 +1144,7 @@ She’s gone. She’s not stupid.
 You can come out. I’ve seen you.
 
 [Wide shot, static, 7s] The three come out from under the arch. The drops brush against them and stay in the air behind.
-> Wide shot, static. Across the black mud of {COURTYARD}, {TITUS_BOOTS}, {DROZHAN_PRISON} and {ILMIRIL_CLOAK} walk out from an archway, leaving a path through the hanging rain. Stables burning, red drops hanging everywhere between them, a very quiet conversation across a wide space.
+> Wide shot, static. Across the black mud of {COURTYARD}, {AUREL_BOOTS}, {DROZHAN_PRISON} and {IMORYN_CLOAK} walk out from an archway, leaving a path through the hanging rain. Stables burning, red drops hanging everywhere between them, a very quiet conversation across a wide space.
 
 [Medium shot, static, 12s] Larethil speaks to them as if they had come to the wrong counter.
 > Medium shot, static. {LARETHIL_PALE}, standing in {COURTYARD} without a spot of mud on her, folds her hands in front of her and speaks without raising her voice. Hanging drops red around her shoulders, stables burning behind, courtesy like a closed door.
@@ -1158,10 +1158,10 @@ I’m sorry you’ve been woken up. I have what I came for. I’d like you to go
 @LARETHIL
 None of my soldiers will touch you. You have my word on that.
 
-[Medium close-up, static, 9s] Ilmiril answers her as one lady to another.
-> Medium close-up, static. {ILMIRIL_CLOAK}, under the dark archway of {COURTYARD}, lifts her chin and answers with perfect manners, her hands hidden in the cloak. Firelight on one cheek, hanging rain beyond her, fear and calculation.
+[Medium close-up, static, 9s] Imoryn answers her as one lady to another.
+> Medium close-up, static. {IMORYN_CLOAK}, under the dark archway of {COURTYARD}, lifts her chin and answers with perfect manners, her hands hidden in the cloak. Firelight on one cheek, hanging rain beyond her, fear and calculation.
 
-@ILMIRIL
+@IMORYN
 I heard the order. “Start with the cells. No one left alive.” I do speak it, you know.
 
 [Medium close-up, static, 9s] Larethil is not offended.
@@ -1170,10 +1170,10 @@ I heard the order. “Start with the cells. No one left alive.” I do speak it,
 @LARETHIL
 Yes. That was the order. I’m giving you another one. I don’t give my word very often.
 
-[Medium close-up, static, 8s] Ilmiril says it low, to Titus.
-> Medium close-up, static. {ILMIRIL_CLOAK}, under the dark archway of {COURTYARD}, speaks low out of the side of her mouth, never taking her eyes off the officer. Firelight on one cheek, hanging rain beyond her, fear and calculation.
+[Medium close-up, static, 8s] Imoryn says it low, to Aurel.
+> Medium close-up, static. {IMORYN_CLOAK}, under the dark archway of {COURTYARD}, speaks low out of the side of her mouth, never taking her eyes off the officer. Firelight on one cheek, hanging rain beyond her, fear and calculation.
 
-@ILMIRIL
+@IMORYN
 She means it. There’s something wrong with it, and she means it.
 
 [Medium shot, static, low, 10s] Ammar shouts, and his voice cracks.
@@ -1185,10 +1185,10 @@ Don’t go down! The props are rotten! They only paid for half of them, I’ve s
 [Medium close-up, static, 6s] Larethil looks at the ground for a moment.
 > Medium close-up, static. {LARETHIL_PALE}, in {COURTYARD}, lowers her eyes to the mud for a moment, and does not deny it. Red drops still in the air before her face, firelight on tarnished gold clasps, tired, exact.
 
-[Medium close-up, static, 6s] Titus understands what her word was worth.
-> Medium close-up, static. {TITUS_BOOTS}, under the dark archway of {COURTYARD}, looks from the officer to the burning roofs above the dungeon door, understanding. Firelight from the yard, black stone behind, a soldier measuring distances.
+[Medium close-up, static, 6s] Aurel understands what her word was worth.
+> Medium close-up, static. {AUREL_BOOTS}, under the dark archway of {COURTYARD}, looks from the officer to the burning roofs above the dungeon door, understanding. Firelight from the yard, black stone behind, a soldier measuring distances.
 
-@TITUS
+@AUREL
 You knew that.
 
 @LARETHIL (off)
@@ -1212,41 +1212,41 @@ I didn’t ask you to do that.
 [Medium close-up, static, 6s] Elyndor has come out of a hole in the wall. He is looking into a bundle of cloth. It is full of spoons.
 > Medium close-up, static. {ELYNDOR}, at the edge of the firelight in {COURTYARD}, opens a little bundle of cloth in his hands and finds it full of spoons. Burning stables behind him, red drops around his head, an actor who has lost his prop.
 
-[Medium close-up, static, 8s] Titus speaks without moving his lips much.
-> Medium close-up, static. {TITUS_BOOTS}, under the dark archway of {COURTYARD}, speaks with his lips hardly moving, eyes on the kneeling man. Firelight from the yard, black stone behind, a soldier measuring distances.
+[Medium close-up, static, 8s] Aurel speaks without moving his lips much.
+> Medium close-up, static. {AUREL_BOOTS}, under the dark archway of {COURTYARD}, speaks with his lips hardly moving, eyes on the kneeling man. Firelight from the yard, black stone behind, a soldier measuring distances.
 
-@TITUS
+@AUREL
 He said under. Under what?
 
 @DRO’ZHAN (off)
 Kitchens. It’s always the kitchens.
 
-[Medium close-up, static, 9s] Ilmiril is looking at the rain. She has been looking at it for some time.
-> Medium close-up, static. {ILMIRIL_CLOAK}, under the dark archway of {COURTYARD}, looks up at thousands of hanging drops, judging how much water there is. Firelight on one cheek, hanging rain beyond her, fear and calculation.
+[Medium close-up, static, 9s] Imoryn is looking at the rain. She has been looking at it for some time.
+> Medium close-up, static. {IMORYN_CLOAK}, under the dark archway of {COURTYARD}, looks up at thousands of hanging drops, judging how much water there is. Firelight on one cheek, hanging rain beyond her, fear and calculation.
 
-@ILMIRIL
+@IMORYN
 If all of this got warm at the same moment, nobody would see anything.
 
-[Medium close-up, static, 6s] Titus works out what she is saying.
-> Medium close-up, static. {TITUS_BOOTS}, under the dark archway of {COURTYARD}, turns his head to her for the first time, working out what she means. Firelight from the yard, black stone behind, a soldier measuring distances.
+[Medium close-up, static, 6s] Aurel works out what she is saying.
+> Medium close-up, static. {AUREL_BOOTS}, under the dark archway of {COURTYARD}, turns his head to her for the first time, working out what she means. Firelight from the yard, black stone behind, a soldier measuring distances.
 
-@TITUS
+@AUREL
 Can you do that?
 
-@ILMIRIL (off)
+@IMORYN (off)
 I don’t know.
 
-[Close-up, slow push in, 8s] Ilmiril puts both hands up into the rain and shuts her eyes.
-> Close-up, slow push in. {ILMIRIL_CLOAK}, standing in the hanging rain of {COURTYARD}, raises both bare raw-wristed hands among the drops and shuts her eyes, her mouth tightening. Red drops all round her head beginning to glow and tremble, heat haze, her face going white with effort.
+[Close-up, slow push in, 8s] Imoryn puts both hands up into the rain and shuts her eyes.
+> Close-up, slow push in. {IMORYN_CLOAK}, standing in the hanging rain of {COURTYARD}, raises both bare raw-wristed hands among the drops and shuts her eyes, her mouth tightening. Red drops all round her head beginning to glow and tremble, heat haze, her face going white with effort.
 
 [Wide shot, static, 6s] The rain goes up in steam, all of it. The yard turns white. Then what is left of it falls, scalding.
 > Wide shot, static. All at once in {COURTYARD}, every hanging drop flashes into steam, a white wall that swallows soldiers, fire and archway. Red firelight swallowed by rolling white, shouting, the hiss of a thousand kettles.
 
-[Medium shot, handheld, 6s] Titus comes out of the white, takes the small man under one arm like a sack, and is gone again.
-> Medium shot, handheld. In thick white steam in {COURTYARD}, {TITUS_BOOTS} looms out of the white, scoops up {AMMAR} under one arm and vanishes again. Dim red glow, gilded shapes stumbling at the edges, blind and very fast.
+[Medium shot, handheld, 6s] Aurel comes out of the white, takes the small man under one arm like a sack, and is gone again.
+> Medium shot, handheld. In thick white steam in {COURTYARD}, {AUREL_BOOTS} looms out of the white, scoops up {AMMAR} under one arm and vanishes again. Dim red glow, gilded shapes stumbling at the edges, blind and very fast.
 
-[Medium shot, handheld, 6s] Dro’zhan has hold of Ilmiril’s cloak. She can hardly stand.
-> Medium shot, handheld. In thick white steam in {COURTYARD}, {DROZHAN_PRISON} drags {ILMIRIL_CLOAK} along by her cloak, her legs folding under her. Dim red glow, gilded shapes stumbling at the edges, blind and very fast.
+[Medium shot, handheld, 6s] Dro’zhan has hold of Imoryn’s cloak. She can hardly stand.
+> Medium shot, handheld. In thick white steam in {COURTYARD}, {DROZHAN_PRISON} drags {IMORYN_CLOAK} along by her cloak, her legs folding under her. Dim red glow, gilded shapes stumbling at the edges, blind and very fast.
 
 @DRO’ZHAN
 Feet. You’ve got feet. Use them.
@@ -1259,19 +1259,19 @@ Not the gate. Listen for the one who limps.
 
 ## 9. INT. THE FORT KITCHENS. NIGHT
 
-[Medium shot, handheld, 6s] Titus puts Ammar on his feet and saws the rope off his wrists with the sword.
-> Medium shot, handheld. In a low stone passage leading to {KITCHEN}, {TITUS_BOOTS} saws through the rope on the wrists of {AMMAR} with a short sword, both out of breath. A red doorway ahead, steam still coming off their clothes, breathless and cramped.
+[Medium shot, handheld, 6s] Aurel puts Ammar on his feet and saws the rope off his wrists with the sword.
+> Medium shot, handheld. In a low stone passage leading to {KITCHEN}, {AUREL_BOOTS} saws through the rope on the wrists of {AMMAR} with a short sword, both out of breath. A red doorway ahead, steam still coming off their clothes, breathless and cramped.
 
-@TITUS
+@AUREL
 Can you walk?
 
 @AMMAR
 Yes. Slowly. I’ve a bad hip.
 
-[Medium close-up, handheld, 4s] Titus pushes him on by the shoulder.
-> Medium close-up, handheld. {TITUS_BOOTS}, in a low stone passage toward {KITCHEN}, pushes a smaller man on ahead of him by the shoulder. Red light on one side of his face, wet stone, impatience and worry.
+[Medium close-up, handheld, 4s] Aurel pushes him on by the shoulder.
+> Medium close-up, handheld. {AUREL_BOOTS}, in a low stone passage toward {KITCHEN}, pushes a smaller man on ahead of him by the shoulder. Red light on one side of his face, wet stone, impatience and worry.
 
-@TITUS
+@AUREL
 Under the kitchens. What’s under them?
 
 [Medium close-up, handheld, 12s] Ammar talks fast, afraid of being interrupted again.
@@ -1286,7 +1286,7 @@ A drain. I do the accounts here, for something to do. The captain can’t add. L
 @AMMAR
 Forty-two septims. You don’t pay a man forty-two septims for a small hole.
 
-@TITUS (off)
+@AUREL (off)
 You’ve seen it?
 
 @AMMAR
@@ -1340,8 +1340,8 @@ He was chopping onions. Close his eyes, please. And then go and stand by the doo
 @LARETHIL
 Ammar? The bookkeeper?
 
-[Close shot, static, seen between flour sacks, 6s] Titus and Ammar do not move, and slowly the big man turns his head toward the smaller one.
-> Close shot, static, seen between flour sacks. {TITUS_BOOTS} and {AMMAR}, crouched in the dark behind sacks in {KITCHEN}, do not move, and slowly the big man turns his head toward the smaller one. Slats of firelight, floating flour dust, nobody breathing.
+[Close shot, static, seen between flour sacks, 6s] Aurel and Ammar do not move, and slowly the big man turns his head toward the smaller one.
+> Close shot, static, seen between flour sacks. {AUREL_BOOTS} and {AMMAR}, crouched in the dark behind sacks in {KITCHEN}, do not move, and slowly the big man turns his head toward the smaller one. Slats of firelight, floating flour dust, nobody breathing.
 
 [Medium shot, static, 12s] Larethil speaks to the room in general, polite, like someone at a shop counter.
 > Medium shot, static. {LARETHIL_PALE}, in {KITCHEN}, speaks to the room in general, polite, like someone at a shop counter. Red hearth light on one side, steam and smoke, the calm of someone who has done this too often.
@@ -1361,8 +1361,8 @@ I want to ask you about some letters you wrote. If there are people with you, th
 @LARETHIL
 Out of the front gate. I’ll walk them to the road myself.
 
-[Close shot, static, seen between flour sacks, 8s] Dro’zhan and Ilmiril listen, and the cat-man slowly lifts his eyes to the others.
-> Close shot, static, seen between flour sacks. {DROZHAN_PRISON} and {ILMIRIL_CLOAK}, crouched in the dark behind sacks in {KITCHEN}, listen, and the cat-man slowly lifts his eyes to the others. Slats of firelight, floating flour dust, nobody breathing.
+[Close shot, static, seen between flour sacks, 8s] Dro’zhan and Imoryn listen, and the cat-man slowly lifts his eyes to the others.
+> Close shot, static, seen between flour sacks. {DROZHAN_PRISON} and {IMORYN_CLOAK}, crouched in the dark behind sacks in {KITCHEN}, listen, and the cat-man slowly lifts his eyes to the others. Slats of firelight, floating flour dust, nobody breathing.
 
 @LARETHIL (off)
 You have my word on that. I don’t know if it’s worth anything to you.
@@ -1370,11 +1370,11 @@ You have my word on that. I don’t know if it’s worth anything to you.
 [Close-up, slow push in, 6s] Ammar sees that all three of them are looking at him.
 > Close-up, slow push in. {AMMAR}, crouched behind flour sacks in {KITCHEN}, sees that all three of them are looking at him. One slat of firelight across his eyes, flour dust in his beard, shame and terror.
 
-[Close-up, static, 7s] Dro’zhan looks at Titus. He raises his eyebrows and tips his head, very slightly, toward the voice.
+[Close-up, static, 7s] Dro’zhan looks at Aurel. He raises his eyebrows and tips his head, very slightly, toward the voice.
 > Close-up, static. {DROZHAN_PRISON}, crouched behind flour sacks in {KITCHEN}, raises his brow and tips his head very slightly toward the lit room, a question without words. Slats of firelight, flour dust, shameful temptation.
 
-[Close-up, static, 7s] Titus looks back at him. He doesn’t nod. He doesn’t shake his head either.
-> Close-up, static. {TITUS_BOOTS}, crouched behind flour sacks in {KITCHEN}, looks steadily at someone beside him, giving no answer, his jaw working. Slats of firelight across his eyes, flour dust, a decision nobody wants.
+[Close-up, static, 7s] Aurel looks back at him. He doesn’t nod. He doesn’t shake his head either.
+> Close-up, static. {AUREL_BOOTS}, crouched behind flour sacks in {KITCHEN}, looks steadily at someone beside him, giving no answer, his jaw working. Slats of firelight across his eyes, flour dust, a decision nobody wants.
 
 [Close-up, slow push in, 6s] Ammar opens his mouth to answer the voice, and a slim golden hand closes over his sleeve.
 > Close-up, slow push in. {AMMAR}, crouched behind flour sacks in {KITCHEN}, opens his mouth to answer the voice, and a slim golden hand closes over his sleeve. One slat of firelight across his eyes, flour dust in his beard, shame and terror.
@@ -1382,13 +1382,13 @@ You have my word on that. I don’t know if it’s worth anything to you.
 [Medium shot, static, 8s] On the fire, the pot boils over, hissing. Larethil watches it for a moment, then gets up, wraps her hand in her coat and lifts it off the flames.
 > Medium shot, static. {LARETHIL_PALE} rises from a stool in {KITCHEN}, wraps her hand in the skirt of her pale coat and lifts a boiling iron pot off the fire. Loud hissing, a great cloud of white steam fills the room. Odd domestic calm.
 
-[Close-up, handheld, 6s] Under the noise of the steam, Titus lifts the iron grate out of the floor.
-> Close-up, handheld. {TITUS_BOOTS} heaves an iron grate out of wet flagstones in {KITCHEN}, veins standing in his neck, white steam rolling over him. Black hole beneath. Firelight, strain, stolen seconds.
+[Close-up, handheld, 6s] Under the noise of the steam, Aurel lifts the iron grate out of the floor.
+> Close-up, handheld. {AUREL_BOOTS} heaves an iron grate out of wet flagstones in {KITCHEN}, veins standing in his neck, white steam rolling over him. Black hole beneath. Firelight, strain, stolen seconds.
 
-[Medium shot, handheld, 8s] Ilmiril goes down, then Dro’zhan. Titus drops in and reaches up for Ammar, who is sitting on the edge, trying to bend his bad leg.
+[Medium shot, handheld, 8s] Imoryn goes down, then Dro’zhan. Aurel drops in and reaches up for Ammar, who is sitting on the edge, trying to bend his bad leg.
 > Medium shot, handheld. {AMMAR} sits on the edge of a black hole in the floor of {KITCHEN}, struggling to bend a stiff leg, while two strong hands reach up from below for him. White steam thinning, panic rising.
 
-@TITUS (whispering)
+@AUREL (whispering)
 Come on. Come on, I’ve got you.
 
 [Medium shot, fast pan, 5s] The steam clears. By the door, a very young soldier sees him and raises his crossbow.
@@ -1400,17 +1400,17 @@ No! Wait!
 [Close-up, handheld, 5s] Ammar’s face as he drops. His eyes go wide. He makes a small sound, and falls out of the light.
 > Close-up, handheld. {AMMAR} jerks forward on the edge of a hole in {KITCHEN}, eyes suddenly wide, mouth open with a small surprised breath, and slips down out of the firelight into black. Steam, shock.
 
-[Medium close-up, handheld, cramped, 8s] In the drain, Titus takes his weight.
-> Medium close-up, handheld, cramped. In {DRAIN}, {TITUS_BOOTS} catches a small man falling through the hole above and steadies him against the bricks. Grey light, steam pouring down, black water, breathless urgency.
+[Medium close-up, handheld, cramped, 8s] In the drain, Aurel takes his weight.
+> Medium close-up, handheld, cramped. In {DRAIN}, {AUREL_BOOTS} catches a small man falling through the hole above and steadies him against the bricks. Grey light, steam pouring down, black water, breathless urgency.
 
-@TITUS
+@AUREL
 Are you hurt?
 
 @AMMAR
 No. No, I scraped my back. Go on, go.
 
-[Medium shot, handheld, cramped, 7s] Dro’zhan and Ilmiril squeeze forward on their elbows through the black water.
-> Medium shot, handheld, cramped. {DROZHAN_PRISON} and {ILMIRIL_CLOAK}, crawling in {DRAIN}, squeeze forward on their elbows through the black water. Grey light far ahead, black water, breath steaming, tight and suffocating.
+[Medium shot, handheld, cramped, 7s] Dro’zhan and Imoryn squeeze forward on their elbows through the black water.
+> Medium shot, handheld, cramped. {DROZHAN_PRISON} and {IMORYN_CLOAK}, crawling in {DRAIN}, squeeze forward on their elbows through the black water. Grey light far ahead, black water, breath steaming, tight and suffocating.
 
 @DRO’ZHAN
 This is it? This is what they widened?
@@ -1424,7 +1424,7 @@ I said I’d only seen the bill.
 > Wide shot, static. A round brick drain mouth in the foot of a black fortress wall at night, heavy rain. Ragged figures crawl out one by one into the mud and stumble away. Smoke and fire glow above the battlements, cold blue darkness.
 
 [Wide shot, static, 6s] They throw themselves down behind the rocks. Somebody is already there.
-> Wide shot, static. Among black boulders, {ROCKS}, {DROZHAN_PRISON} and {ILMIRIL_CLOAK} drop into the mud between boulders, and look up at a small seated figure. Orange light on the wet edges of the stone, thin rain, darkness below, the first air in a long time.
+> Wide shot, static. Among black boulders, {ROCKS}, {DROZHAN_PRISON} and {IMORYN_CLOAK} drop into the mud between boulders, and look up at a small seated figure. Orange light on the wet edges of the stone, thin rain, darkness below, the first air in a long time.
 
 [Medium close-up, static, 7s] S’rifa has her chin on her knees. She stops panting when they look at her.
 > Medium close-up, static. {SRIFA}, sitting on a flat boulder among {ROCKS}, sits with her chin on her knees, closes her mouth to hide her panting, and looks bored. Firelight from the burning fort on her whiskers, thin rain, brisk and out of breath.
@@ -1450,10 +1450,10 @@ Over the wall. It’s not so high. It’s high.
 @AMMAR
 Half the props. I did tell him. I put a little note next to it.
 
-[Medium close-up, static, 7s] Titus looks at the place where the tower was. Then he turns to S’rifa.
-> Medium close-up, static. {TITUS_BOOTS}, standing against a boulder among {ROCKS}, looks at a gap in the burning wall where a tower used to stand, then wipes his face and turns away. Orange light on his wet shoulders, rain thinning, watching the way they came.
+[Medium close-up, static, 7s] Aurel looks at the place where the tower was. Then he turns to S’rifa.
+> Medium close-up, static. {AUREL_BOOTS}, standing against a boulder among {ROCKS}, looks at a gap in the burning wall where a tower used to stand, then wipes his face and turns away. Orange light on his wet shoulders, rain thinning, watching the way they came.
 
-@TITUS
+@AUREL
 Will they come after us?
 
 [Medium close-up, static, 11s] S’rifa explains it on her fingers.
@@ -1474,10 +1474,10 @@ There’s five of us.
 @S’RIFA
 Over the border there’s a village, Leanwell. It’s in Hammerfell. They hate the elves there more than they hate Khajiit. S’rifa sells them lamp oil.
 
-[Medium close-up, static, 6s] Ilmiril clears her throat.
-> Medium close-up, static. {ILMIRIL_CLOAK}, among {ROCKS}, lifts one finger, as polite as at a dinner table. Orange light on one cheek, rain in her hair, worn out and exact.
+[Medium close-up, static, 6s] Imoryn clears her throat.
+> Medium close-up, static. {IMORYN_CLOAK}, among {ROCKS}, lifts one finger, as polite as at a dinner table. Orange light on one cheek, rain in her hair, worn out and exact.
 
-@ILMIRIL
+@IMORYN
 How do they feel about one elf?
 
 @S’RIFA (off)
@@ -1489,7 +1489,7 @@ Keep your hood up.
 @DRO’ZHAN
 Dro’zhan’s got something here.
 
-@TITUS (off)
+@AUREL (off)
 Where did you get that?
 
 [Medium close-up, static, 11s] Dro’zhan turns it to the light.
@@ -1507,19 +1507,19 @@ An elf had it. In a guard’s coat. He didn’t want me to have it, he was ever 
 @DRO’ZHAN
 It’s shopping. Somebody’s written down their shopping.
 
-[Medium close-up, static, 10s] Ilmiril takes the half page and reads it. Her voice is steady until the end.
-> Medium close-up, static. {ILMIRIL_CLOAK}, among {ROCKS}, reads a half page held close to her face, her lips slowing toward the end. Orange light on one cheek, rain in her hair, worn out and exact.
+[Medium close-up, static, 10s] Imoryn takes the half page and reads it. Her voice is steady until the end.
+> Medium close-up, static. {IMORYN_CLOAK}, among {ROCKS}, reads a half page held close to her face, her lips slowing toward the end. Orange light on one cheek, rain in her hair, worn out and exact.
 
-@ILMIRIL
+@IMORYN
 “Complete the purchases before winter and silence everyone who has read these accounts.” It’s signed Vaelion Sul.
 
-[Medium close-up, static, 10s] Ilmiril is still looking at the signature.
-> Medium close-up, static. {ILMIRIL_CLOAK}, among {ROCKS}, goes on looking at the signature at the bottom of the half page, disturbed. Orange light on one cheek, rain in her hair, worn out and exact.
+[Medium close-up, static, 10s] Imoryn is still looking at the signature.
+> Medium close-up, static. {IMORYN_CLOAK}, among {ROCKS}, goes on looking at the signature at the bottom of the half page, disturbed. Orange light on one cheek, rain in her hair, worn out and exact.
 
-@TITUS (off)
+@AUREL (off)
 Do you know him?
 
-@ILMIRIL
+@IMORYN
 Everybody’s heard of him. He taught magic. I thought he was dead. He’d be terribly old.
 
 [Medium close-up, static, 7s] Ammar has come up close to see.
@@ -1534,8 +1534,8 @@ That’s mine. That’s my sevens. Those are my papers.
 @AMMAR
 You’ve got wet hands. You’ve all got wet hands.
 
-[Medium close-up, static, 6s] Ilmiril looks back toward the fort.
-> Medium close-up, static. {ILMIRIL_CLOAK}, among {ROCKS}, turns her head to look back up the slope, and her face goes completely blank. Orange light on one cheek, rain in her hair, worn out and exact.
+[Medium close-up, static, 6s] Imoryn looks back toward the fort.
+> Medium close-up, static. {IMORYN_CLOAK}, among {ROCKS}, turns her head to look back up the slope, and her face goes completely blank. Orange light on one cheek, rain in her hair, worn out and exact.
 
 [Wide shot, static, 5s] The fort is standing there. All of it. There are lamps in the windows, and nothing is burning.
 > Wide shot, static. On the slope above, {FORT_WHOLE}. It simply stands there, whole and quiet, as if nothing had happened to it tonight. Clear still air, warm yellow windows, somebody’s shadow crossing one of them, silence, deeply wrong.
@@ -1543,13 +1543,13 @@ You’ve got wet hands. You’ve all got wet hands.
 [Wide shot, static, 5s] She shuts her eyes and opens them. The fort is burning.
 > Wide shot, static. On the slope above, {BREAKSTONE}. Broken walls, fire in every opening, black smoke, exactly as it was before. A column of sparks climbing into low cloud, the ground trembling, orange light across the mud.
 
-[Medium close-up, static, 5s] Titus has seen her face.
-> Medium close-up, static. {TITUS_BOOTS}, standing against a boulder among {ROCKS}, studies her face from the side, uneasy. Orange light on his wet shoulders, rain thinning, watching the way they came.
+[Medium close-up, static, 5s] Aurel has seen her face.
+> Medium close-up, static. {AUREL_BOOTS}, standing against a boulder among {ROCKS}, studies her face from the side, uneasy. Orange light on his wet shoulders, rain thinning, watching the way they came.
 
-@TITUS
+@AUREL
 What is it?
 
-@ILMIRIL (off)
+@IMORYN (off)
 Nothing. The smoke.
 
 [Long shot, static, 7s] Torches come round the corner of the wall, low down. They stop at the mouth of the drain. They bend to the mud. Somebody whistles, one long note.

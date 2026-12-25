@@ -14,14 +14,14 @@ Magister Vorian. Miss Aude. Mister Tiberius, and everybody’s bags. The lady. I
 [Medium shot, static, 7s] Silene goes up with a covered basket. After her comes Vedran, in the robe he wears to meet kings, holding the hem out of the wet.
 > Medium shot, static. {VEDRAN} climbs a gangplank in {ROOF_DOCK} with great dignity, holding up the hem of his ceremonial robe, {SILENE} ahead of him with a basket. Blue light, dripping water, two ways of going to the moon.
 
-[Medium close-up, static, 8s] Helvion looks at the blanket he has just thrown to Titus.
+[Medium close-up, static, 8s] Helvion looks at the blanket he has just thrown to Aurel.
 > Medium close-up, static. {HELVION}, at the rail of a floating brass ship in {ROOF_DOCK}, looks at the blanket he has just thrown to the big man. Blue light from below, cap pulled down, checking what he checked an hour ago.
 
 @HELVION
 That’s my own blanket. It’s a good one. Who taught you to fold? In three, and then over.
 
-[Medium close-up, static, 5s] Titus does it again. It isn’t any better.
-> Medium close-up, static. {TITUS_MOON}, by the gangplank in {ROOF_DOCK}, folds a rough blanket over his arm, looks at the crooked edge and folds it again. Blue light from the hull, dust shaken from the vault, loaded like a mule.
+[Medium close-up, static, 5s] Aurel does it again. It isn’t any better.
+> Medium close-up, static. {AUREL_MOON}, by the gangplank in {ROOF_DOCK}, folds a rough blanket over his arm, looks at the crooked edge and folds it again. Blue light from the hull, dust shaken from the vault, loaded like a mule.
 
 @HELVION (off)
 Leave it. Give it here. No, leave it.
@@ -53,8 +53,8 @@ No. It’s the moon! I’ve got my dinner up here. I’m going to get on, and I�
 @CORVUS
 Which side?
 
-[Two-shot, static, 7s] Calara stops in front of Ilmiril and pulls the lead box out of her own clothes, warm from her back.
-> Two-shot, static. {CALARA} presses {LEAD_BOX} into the bandaged hands of {ILMIRIL_MOON} on the deck of a brass ship. Blue light, a thread of brighter blue at the lid, one craftswoman trusting another.
+[Two-shot, static, 7s] Calara stops in front of Imoryn and pulls the lead box out of her own clothes, warm from her back.
+> Two-shot, static. {CALARA} presses {LEAD_BOX} into the bandaged hands of {IMORYN_MOON} on the deck of a brass ship. Blue light, a thread of brighter blue at the lid, one craftswoman trusting another.
 
 @CALARA
 I’ll be asleep half the time. You won’t be. Don’t open it to look.
@@ -77,16 +77,16 @@ Yes. But if I tick it, then you’ve gone.
 [Insert, static, 5s] Dro’zhan takes the pencil out of his fingers and makes the tick himself.
 > Insert, static. The furred hand of {DROZHAN_MOON} takes a pencil and firmly ticks the last name on a long list. Blue light, a drop of water falling on the paper, done.
 
-[Medium close-up, static, 12s] Dalia has hold of Titus’s collar and is putting it straight.
+[Medium close-up, static, 12s] Dalia has hold of Aurel’s collar and is putting it straight.
 > Medium close-up, static. {DALIA}, in the crowd by the gangplank in {ROOF_DOCK}, has hold of the big man’s collar and is putting it straight. Lantern light, rain on her breastplate, a soldier’s goodbye.
 
 @DALIA
 I’ve learned the names off by heart, in case the paper gets wet. So you stop that giant, and you come in by the gate. I’ll be there.
 
-[Medium close-up, static, 4s] Titus nods. A very heavy blow, far overhead, makes the lanterns jump.
-> Medium close-up, static. {TITUS_MOON}, by the gangplank in {ROOF_DOCK}, nods. A very heavy blow, far overhead, makes the lanterns jump. Lantern light, storm overhead, counting what they’ve forgotten. The camera holds still on the face.
+[Medium close-up, static, 4s] Aurel nods. A very heavy blow, far overhead, makes the lanterns jump.
+> Medium close-up, static. {AUREL_MOON}, by the gangplank in {ROOF_DOCK}, nods. A very heavy blow, far overhead, makes the lanterns jump. Lantern light, storm overhead, counting what they’ve forgotten. The camera holds still on the face.
 
-@TITUS
+@AUREL
 That isn’t thunder.
 
 ## 2. INT. THE DRY DOCK. THE WINCH
@@ -106,31 +106,31 @@ That isn’t thunder.
 @CARPENTER
 It’s the catch! He says it’s the catch, on the winch, he filed it! He’s only just thought to say!
 
-[Two-shot, handheld, 8s] Titus and Caeso stand over the winch, both seeing the problem.
-> Two-shot, handheld. {TITUS_MOON} and {CAESO}, at an iron winch beside a barred door in {ROOF_DOCK}, stand over the winch, both seeing the problem. Grey storm light falling from above, pounding on the door, no time.
+[Two-shot, handheld, 8s] Aurel and Caeso stand over the winch, both seeing the problem.
+> Two-shot, handheld. {AUREL_MOON} and {CAESO}, at an iron winch beside a barred door in {ROOF_DOCK}, stand over the winch, both seeing the problem. Grey storm light falling from above, pounding on the door, no time.
 
 @CAESO
 It doesn’t stay. There ought to be a tooth there, and it’s gone. Somebody has to hold it.
 
-[Two-shot, handheld, 7s] Titus and Caeso look from the iron bar to the gangplank, and back.
-> Two-shot, handheld. {TITUS_MOON} and {CAESO}, at an iron winch beside a barred door in {ROOF_DOCK}, look from the iron bar to the gangplank, and back. Rain coming down between them, lantern swinging, shouting to be heard.
+[Two-shot, handheld, 7s] Aurel and Caeso look from the iron bar to the gangplank, and back.
+> Two-shot, handheld. {AUREL_MOON} and {CAESO}, at an iron winch beside a barred door in {ROOF_DOCK}, look from the iron bar to the gangplank, and back. Rain coming down between them, lantern swinging, shouting to be heard.
 
-@TITUS
+@AUREL
 All right. Go on up the stairs. I’ll do it.
 
 @CAESO
 You can’t. It takes two hands.
 
-[Medium close-up, static, 9s] Titus puts his hands on the iron handle, and the bad one slips off it, leather loop and all.
-> Medium close-up, static. {TITUS_MOON}, beside a heavy iron winch in {ROOF_DOCK}, puts his hands on the iron handle, and the bad one slips off it, leather loop and all. Grey storm light from above, dust shaken from the walls, refusing to understand.
+[Medium close-up, static, 9s] Aurel puts his hands on the iron handle, and the bad one slips off it, leather loop and all.
+> Medium close-up, static. {AUREL_MOON}, beside a heavy iron winch in {ROOF_DOCK}, puts his hands on the iron handle, and the bad one slips off it, leather loop and all. Grey storm light from above, dust shaken from the walls, refusing to understand.
 
-@TITUS
+@AUREL
 I’ve got a hand and a half.
 
 @CAESO (off)
-Titus.
+Aurel.
 
-@TITUS
+@AUREL
 I can put my back into it. Get out of here!
 
 [Medium close-up, static, 10s] Caeso does not let go of the winch.
@@ -139,25 +139,25 @@ I can put my back into it. Get out of here!
 @CAESO
 And who goes instead of you, me? I can’t go up there. I was sick on the ferry. I’d only write it all down.
 
-[Two-shot, handheld, 8s] Titus and Caeso lean close, shouting over the pounding.
-> Two-shot, handheld. {TITUS_MOON} and {CAESO}, at an iron winch beside a barred door in {ROOF_DOCK}, lean close, shouting over the pounding. Grey storm light falling from above, pounding on the door, no time.
+[Two-shot, handheld, 8s] Aurel and Caeso lean close, shouting over the pounding.
+> Two-shot, handheld. {AUREL_MOON} and {CAESO}, at an iron winch beside a barred door in {ROOF_DOCK}, lean close, shouting over the pounding. Grey storm light falling from above, pounding on the door, no time.
 
-@TITUS
+@AUREL
 They’ll kill you.
 
 @CAESO
 They might. I don’t know. But they’d need you to hit things, up there.
 
-[Two-shot, handheld, 8s] Titus and Caeso flinch together as the door jumps behind them.
-> Two-shot, handheld. {TITUS_MOON} and {CAESO}, at an iron winch beside a barred door in {ROOF_DOCK}, flinch together as the door jumps behind them. Rain coming down between them, lantern swinging, shouting to be heard.
+[Two-shot, handheld, 8s] Aurel and Caeso flinch together as the door jumps behind them.
+> Two-shot, handheld. {AUREL_MOON} and {CAESO}, at an iron winch beside a barred door in {ROOF_DOCK}, flinch together as the door jumps behind them. Rain coming down between them, lantern swinging, shouting to be heard.
 
 @CAESO
 And her for the heat, and him to sing. What would I do? I’d look out of the window.
 
-[Medium close-up, static, 6s] Titus says it helplessly.
-> Medium close-up, static. {TITUS_MOON}, beside a heavy iron winch in {ROOF_DOCK}, speaks with his arms hanging open, shaking his head. Lantern swinging, rain on his face, time running out. Soft grain, dark edges, eyes doing the work.
+[Medium close-up, static, 6s] Aurel says it helplessly.
+> Medium close-up, static. {AUREL_MOON}, beside a heavy iron winch in {ROOF_DOCK}, speaks with his arms hanging open, shaking his head. Lantern swinging, rain on his face, time running out. Soft grain, dark edges, eyes doing the work.
 
-@TITUS
+@AUREL
 You’ve got the boy. Tullus’s boy. He has his medicine at six.
 
 [Medium close-up, static, 8s] Caeso had thought of that before anyone.
@@ -172,13 +172,13 @@ Livia’s got the bottle. I wrote it down for her. It’s a spoon and a half.
 @CAESO
 I’d have liked to know if it worked. But I’ll see it better from here than you will. Go on, please. My arms are getting tired already.
 
-[Close-up, static, 9s] Titus does not know what to do with his face. He takes off his cloak and puts it on the ground behind the small man, for his back.
-> Close-up, static. {TITUS_MOON}, beside a heavy iron winch in {ROOF_DOCK}, does not know what to do with his face. He takes off his cloak and puts it on the ground behind the small man, for his back. Grey storm light from above, dust shaken from the walls, refusing to understand.
+[Close-up, static, 9s] Aurel does not know what to do with his face. He takes off his cloak and puts it on the ground behind the small man, for his back.
+> Close-up, static. {AUREL_MOON}, beside a heavy iron winch in {ROOF_DOCK}, does not know what to do with his face. He takes off his cloak and puts it on the ground behind the small man, for his back. Grey storm light from above, dust shaken from the walls, refusing to understand.
 
-[Medium close-up, static, 4s] Titus looks up at the letters on the bow.
-> Medium close-up, static. {TITUS_MOON}, beside a heavy iron winch in {ROOF_DOCK}, looks up at the letters on the bow. Lantern swinging, rain on his face, time running out. Steady frame, one source of light, deep shadow around.
+[Medium close-up, static, 4s] Aurel looks up at the letters on the bow.
+> Medium close-up, static. {AUREL_MOON}, beside a heavy iron winch in {ROOF_DOCK}, looks up at the letters on the bow. Lantern swinging, rain on his face, time running out. Steady frame, one source of light, deep shadow around.
 
-@TITUS
+@AUREL
 It’s a good name, Caeso.
 
 [Medium close-up, static, 4s] Caeso goes red to the ears.
@@ -187,8 +187,8 @@ It’s a good name, Caeso.
 @CAESO
 It’s too long.
 
-[Medium shot, handheld, 7s] Titus goes up the plank, and kicks it away behind him.
-> Medium shot, handheld. {TITUS_MOON} runs up a gangplank onto the deck of {HOPE} and kicks the plank away behind him, looking back once. Blue light, rain falling through the gap above, urgency.
+[Medium shot, handheld, 7s] Aurel goes up the plank, and kicks it away behind him.
+> Medium shot, handheld. {AUREL_MOON} runs up a gangplank onto the deck of {HOPE} and kicks the plank away behind him, looking back once. Blue light, rain falling through the gap above, urgency.
 
 [Medium close-up, static, 8s] Caeso sits down against the folded cloak, braces both feet on the wall and pulls, his face going dark red.
 > Medium close-up, static. {CAESO}, hanging on to an iron winch in {ROOF_DOCK}, sits down against the folded cloak, braces both feet on the wall and pulls, his face going dark red. Lantern swinging, pounding on a door, sleeves torn at the shoulder.
@@ -199,7 +199,7 @@ It’s too long.
 ## 3. EXT. THE DECK OF THE HOPE. STORM
 
 [Wide shot, static, 7s] A ton of rainwater comes down on the deck all at once.
-> Wide shot, static. A wall of rainwater crashes through the open roof onto {HOPE_DECK}, knocking {TITUS_MOON} off his feet. Lightning, ropes flying, a baptism. Shallow focus, the room behind falling away into shadow.
+> Wide shot, static. A wall of rainwater crashes through the open roof onto {HOPE_DECK}, knocking {AUREL_MOON} off his feet. Lightning, ropes flying, a baptism. Shallow focus, the room behind falling away into shadow.
 
 [Insert, static, 5s] The heart. A deep note comes out of it that shakes the bolts.
 > Insert, static. {HEART} blazing in its dark ring in {HEART_CHAMBER}, water drops on the wall dancing to a deep note. Frost cracking, blue light rising, something very old waking up.
@@ -219,20 +219,20 @@ Oh no. No, no, the other way.
 [Medium shot, handheld, 6s] The students have lost one another. Three voices, three different tunes.
 > Medium shot, handheld. {AUDE}, {CORVUS} and {TIBERIUS}, holding hands around a blazing stone in {HEART_CHAMBER}, have lost one another. Three voices, three different tunes. Blue light surging, breath white, three frightened voices out of step.
 
-[Medium close-up, static, 5s] Ilmiril stamps on the floor with her heel. One. One. One.
-> Medium close-up, static. {ILMIRIL_MOON}, wedged in the doorway of {HEART_CHAMBER}, stamps on the floor with her heel. One. One. One. Blue light surging white and sinking, frost on the walls, keeping time.
+[Medium close-up, static, 5s] Imoryn stamps on the floor with her heel. One. One. One.
+> Medium close-up, static. {IMORYN_MOON}, wedged in the doorway of {HEART_CHAMBER}, stamps on the floor with her heel. One. One. One. Blue light surging white and sinking, frost on the walls, keeping time.
 
-@ILMIRIL
+@IMORYN
 Stop listening to each other! Listen to my foot!
 
 [Insert, static, 5s] A boot heel on brass. The light in the room steadies.
-> Insert, static. The boot heel of {ILMIRIL_MOON} strikes a brass floor in a steady beat in {HEART_CHAMBER}, blue light settling into the same rhythm. Frost shaking loose, order returning. Soft grain, dark edges, eyes doing the work.
+> Insert, static. The boot heel of {IMORYN_MOON} strikes a brass floor in a steady beat in {HEART_CHAMBER}, blue light settling into the same rhythm. Frost shaking loose, order returning. Soft grain, dark edges, eyes doing the work.
 
 [Medium shot, handheld, 6s] On deck, a rope as thick as an arm snaps, and goes over at the height of a head.
-> Medium shot, handheld. A mooring rope thick as an arm snaps and whips across {HOPE_DECK} through the rain just above the head of {TITUS_MOON}. Lightning, spray, a killing thing let loose.
+> Medium shot, handheld. A mooring rope thick as an arm snaps and whips across {HOPE_DECK} through the rain just above the head of {AUREL_MOON}. Lightning, spray, a killing thing let loose.
 
-[Medium shot, handheld, 7s] Titus throws himself on the end of it. He gets it into the leather loop, and round a post, and lies on it.
-> Medium shot, handheld. {TITUS_MOON}, sliding on the wet brass of {HOPE_DECK}, throws himself on the end of it. He gets it into the leather loop, and round a post, and lies on it. Lightning, rain in sheets, stone walls rushing past, all shoulder and no grace.
+[Medium shot, handheld, 7s] Aurel throws himself on the end of it. He gets it into the leather loop, and round a post, and lies on it.
+> Medium shot, handheld. {AUREL_MOON}, sliding on the wet brass of {HOPE_DECK}, throws himself on the end of it. He gets it into the leather loop, and round a post, and lies on it. Lightning, rain in sheets, stone walls rushing past, all shoulder and no grace.
 
 [Wide shot, handheld, 7s] Arrows come up past the rail. They have small torches tied to them, and the rain puts them out.
 > Wide shot, handheld. Dozens of arrows with sputtering flames rise through rain past the glass rail of {HOPE_DECK}, {ARMY} tiny in the yard below. Lightning, hissing sparks, too late to stop it.
@@ -246,8 +246,8 @@ There. There you are. That’s it, good girl.
 [High angle, slow pull up, 9s] The yard gets small. A lot of people are waving their caps, round a woman with a lantern. The lantern swings, left, right, left.
 > High angle, slow pull up. {ROOF_YARD} shrinking below in the rain, {DALIA} swinging a lantern from side to side in the middle of a crowd waving caps. Night storm, one yellow light, goodbye.
 
-[Medium shot, static, 6s] Titus on his stomach, holding on to the rope, lifts one arm. Then it’s all white.
-> Medium shot, static. {TITUS_MOON}, sliding on the wet brass of {HOPE_DECK}, on his stomach, holding on to the rope, lifts one arm. Then it’s all white. Lightning, rain in sheets, stone walls rushing past, all shoulder and no grace.
+[Medium shot, static, 6s] Aurel on his stomach, holding on to the rope, lifts one arm. Then it’s all white.
+> Medium shot, static. {AUREL_MOON}, sliding on the wet brass of {HOPE_DECK}, on his stomach, holding on to the rope, lifts one arm. Then it’s all white. Lightning, rain in sheets, stone walls rushing past, all shoulder and no grace.
 
 ## 4. INT. THE DRY DOCK. ON THE FLOOR
 
@@ -388,7 +388,7 @@ I’d have looked up.
 @DRO’ZHAN
 There’s something there. It’s like a pin.
 
-@TITUS (off)
+@AUREL (off)
 That’s him.
 
 [Close-up, static, 4s] Dro’zhan cannot take his eyes off it.
@@ -397,7 +397,7 @@ That’s him.
 @DRO’ZHAN
 It’s so small.
 
-@TITUS (off)
+@AUREL (off)
 It’s not small.
 
 [Overhead shot, static, 7s] The clouds shut. They open again. The speck is nearer to the city.
@@ -410,10 +410,10 @@ It’s not small.
 When there’s cloud on him he walks. When it clears he stops. I make it two days. After that he won’t need the cloud.
 
 [Wide shot, static, 8s] They all go quiet. Everyone has found a different piece of the rail.
-> Wide shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} stand apart along the glass rail of {HOPE_DECK}, each looking down at a different part of the world. Red-gold light, wind dying, private thoughts.
+> Wide shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IMORYN_MOON} stand apart along the glass rail of {HOPE_DECK}, each looking down at a different part of the world. Red-gold light, wind dying, private thoughts.
 
-[Medium close-up, static, 7s] Ilmiril has found one white line at the edge of the sea. She puts a bandaged finger over it, and takes it away again.
-> Medium close-up, static. {ILMIRIL_MOON}, at the rail of {HOPE_DECK} above a sea of cloud, has found one white line at the edge of the sea. She puts a bandaged finger over it, and takes it away again. Last gold light on her cheekbones, hair loose in the wind, looking west.
+[Medium close-up, static, 7s] Imoryn has found one white line at the edge of the sea. She puts a bandaged finger over it, and takes it away again.
+> Medium close-up, static. {IMORYN_MOON}, at the rail of {HOPE_DECK} above a sea of cloud, has found one white line at the edge of the sea. She puts a bandaged finger over it, and takes it away again. Last gold light on her cheekbones, hair loose in the wind, looking west.
 
 [Medium close-up, static, 6s] Dro’zhan is looking for something that would be on the left.
 > Medium close-up, static. {DROZHAN_MOON}, chin on the rail of {HOPE_DECK} above a sea of cloud, presses his nose to the glass and slides one claw slowly to the left. Gold light turning red, breath smoking, a finger pointing through the glass.
@@ -421,11 +421,11 @@ When there’s cloud on him he walks. When it clears he stops. I make it two day
 @DRO’ZHAN
 It’s all brown over there. You’d think there’d be a light on.
 
-[Close-up, static, 8s] Titus has found a harbor. He goes along the breakwater, up from the quay, to the chapel, with his eyes.
-> Close-up, static. {TITUS_MOON}, at the rail of {HOPE_DECK} above a sea of cloud, has found a harbor. He goes along the breakwater, up from the quay, to the chapel, with his eyes. Last gold light on wet wool, both hands on the glass, silent.
+[Close-up, static, 8s] Aurel has found a harbor. He goes along the breakwater, up from the quay, to the chapel, with his eyes.
+> Close-up, static. {AUREL_MOON}, at the rail of {HOPE_DECK} above a sea of cloud, has found a harbor. He goes along the breakwater, up from the quay, to the chapel, with his eyes. Last gold light on wet wool, both hands on the glass, silent.
 
 [Two-shot, static, 5s] Dro’zhan has come up beside him and looks where he is looking.
-> Two-shot, static. {DROZHAN_MOON} and {TITUS_MOON} stand shoulder to shoulder at the rail of {HOPE_DECK}, looking down at a scatter of yellow lights by the sea. Dusk below, last red light on their faces, the same town for two reasons.
+> Two-shot, static. {DROZHAN_MOON} and {AUREL_MOON} stand shoulder to shoulder at the rail of {HOPE_DECK}, looking down at a scatter of yellow lights by the sea. Dusk below, last red light on their faces, the same town for two reasons.
 
 @DRO’ZHAN
 That’s Anvil.
@@ -436,11 +436,11 @@ That’s Anvil.
 @DRO’ZHAN
 The judge’s house is there. You go up behind the chapel.
 
-@TITUS (off)
+@AUREL (off)
 I know the street.
 
 [Two-shot, static, 6s] They stay there until the clouds have closed over it.
-> Two-shot, static. {DROZHAN_MOON} and {TITUS_MOON} seen from behind at the rail of {HOPE_DECK} as cloud slides over the lights below. First stars, blue dusk, nothing more to say. The camera holds still on the face.
+> Two-shot, static. {DROZHAN_MOON} and {AUREL_MOON} seen from behind at the rail of {HOPE_DECK} as cloud slides over the lights below. First stars, blue dusk, nothing more to say. The camera holds still on the face.
 
 @DRO’ZHAN
 They’ll be having their supper.
@@ -463,7 +463,7 @@ There’s a piece missing.
 That’s where he’s walked. That was Kvatch, there, in the middle.
 
 [Wide shot, static, 8s] A row of people sit in a corridor, their backs to one wall, their knees against the other. There are spoons in the air.
-> Wide shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {IRIUS} sit squeezed in a row in {HOPE_PASSAGE} with bowls in their laps, spoons and a cap floating above them. Dim blue light, absurd discomfort, supper.
+> Wide shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IRIUS} sit squeezed in a row in {HOPE_PASSAGE} with bowls in their laps, spoons and a cap floating above them. Dim blue light, absurd discomfort, supper.
 
 [Medium close-up, static, 5s] Dro’zhan leans forward and catches a ball of soup in his mouth as it goes by.
 > Medium close-up, static. {DROZHAN_MOON}, squeezed into {HOPE_PASSAGE}, leans forward and catches a ball of soup in his mouth as it goes by. Dim blue light, a drop of soup floating in front of his nose, following it.
@@ -480,10 +480,10 @@ I’d like to drink to the Mananauts. They used to come up here twice a year, yo
 @IRIUS
 And one year none of them came home. Not one ship. I’ve looked for twenty years. I never found out what stopped them.
 
-[Medium close-up, static, 5s] Titus looks at the wall of the ship.
-> Medium close-up, static. {TITUS_MOON}, filling half of {HOPE_PASSAGE}, looks at the wall of the ship. Dim blue light, bowl tiny in his hand, listening to what isn’t said. Steady frame, one source of light, deep shadow around.
+[Medium close-up, static, 5s] Aurel looks at the wall of the ship.
+> Medium close-up, static. {AUREL_MOON}, filling half of {HOPE_PASSAGE}, looks at the wall of the ship. Dim blue light, bowl tiny in his hand, listening to what isn’t said. Steady frame, one source of light, deep shadow around.
 
-@TITUS
+@AUREL
 Did they know why, at home?
 
 @IRIUS (off)
@@ -537,19 +537,19 @@ With the being sick?
 @VEDRAN (off)
 With everything.
 
-[Medium close-up, static, 7s] Ilmiril says it before she has quite decided to.
-> Medium close-up, static. {ILMIRIL_MOON}, at the end of the row in {HOPE_PASSAGE}, speaks suddenly, then looks down into her cup. Dim blue light, bandaged hands round a cup, precise. Steady frame, one source of light, deep shadow around.
+[Medium close-up, static, 7s] Imoryn says it before she has quite decided to.
+> Medium close-up, static. {IMORYN_MOON}, at the end of the row in {HOPE_PASSAGE}, speaks suddenly, then looks down into her cup. Dim blue light, bandaged hands round a cup, precise. Steady frame, one source of light, deep shadow around.
 
-@ILMIRIL
+@IMORYN
 I’ll do it. I should warn you that I put in the mistakes.
 
 @VEDRAN (off)
 I had hoped so.
 
-[Medium close-up, static, 4s] Titus has seen that one bowl is still full.
-> Medium close-up, static. {TITUS_MOON}, filling half of {HOPE_PASSAGE}, looks across at a full bowl in another man’s hands, his own spoon stopping in the air. Dim blue light, bowl tiny in his hand, listening to what isn’t said. Shallow focus, the room behind falling away into shadow.
+[Medium close-up, static, 4s] Aurel has seen that one bowl is still full.
+> Medium close-up, static. {AUREL_MOON}, filling half of {HOPE_PASSAGE}, looks across at a full bowl in another man’s hands, his own spoon stopping in the air. Dim blue light, bowl tiny in his hand, listening to what isn’t said. Shallow focus, the room behind falling away into shadow.
 
-@TITUS
+@AUREL
 Helvion. You haven’t eaten.
 
 [Medium close-up, static, 7s] Helvion tilts his bowl. The soup stays in it.
@@ -588,10 +588,10 @@ Who’s there to hear it?
 @HELVION
 It only said, they come.
 
-[Medium close-up, static, 5s] Ilmiril is very quiet about it.
-> Medium close-up, static. {ILMIRIL_MOON}, at the end of the row in {HOPE_PASSAGE}, is very quiet about it. Dim blue light, bandaged hands round a cup, precise. Shallow focus, the room behind falling away into shadow.
+[Medium close-up, static, 5s] Imoryn is very quiet about it.
+> Medium close-up, static. {IMORYN_MOON}, at the end of the row in {HOPE_PASSAGE}, is very quiet about it. Dim blue light, bandaged hands round a cup, precise. Shallow focus, the room behind falling away into shadow.
 
-@ILMIRIL
+@IMORYN
 And when were you going to tell us?
 
 [Medium close-up, static, 7s] Helvion gives the bowl to somebody, anybody.
@@ -600,10 +600,10 @@ And when were you going to tell us?
 @HELVION
 I thought we’d be too small for them to bother with. You would have called it off.
 
-[Medium close-up, static, 5s] Titus works it through, since it deserves an honest answer.
-> Medium close-up, static. {TITUS_MOON}, filling half of {HOPE_PASSAGE}, rubs his stubble slowly, his eyes on the floor, then raises his head. Dim blue light, bowl tiny in his hand, listening to what isn’t said.
+[Medium close-up, static, 5s] Aurel works it through, since it deserves an honest answer.
+> Medium close-up, static. {AUREL_MOON}, filling half of {HOPE_PASSAGE}, rubs his stubble slowly, his eyes on the floor, then raises his head. Dim blue light, bowl tiny in his hand, listening to what isn’t said.
 
-@TITUS
+@AUREL
 No. We’d have come. But we’d have closed the hatches.
 
 [Insert, static, 7s] They have all stopped talking. Behind the small round door the stone is singing. It is much louder than it was an hour ago.
@@ -632,8 +632,8 @@ Yes. I used to want to put my eye to one. When I was small.
 @AUDE
 There’s a star over there. I think it’s getting bigger.
 
-[Two-shot, static, 6s] Titus and Vedran come and look along her arm.
-> Two-shot, static. {TITUS_MOON} and {VEDRAN} lean at the stern rail of {HOPE_DECK}, both peering at one red point among the stars. Faint glow of glass, black emptiness, a wrong color.
+[Two-shot, static, 6s] Aurel and Vedran come and look along her arm.
+> Two-shot, static. {AUREL_MOON} and {VEDRAN} lean at the stern rail of {HOPE_DECK}, both peering at one red point among the stars. Faint glow of glass, black emptiness, a wrong color.
 
 [Wide shot, static, 6s] A red point, a little to the left of the world. It stretches. It tears open.
 > Wide shot, static. A red star in {THE_VOID} stretches into a long glowing tear with edges like burning paper, the small blue world hanging beside it. Forge light, silence, the sky opened with a knife.
@@ -644,8 +644,8 @@ There’s a star over there. I think it’s getting bigger.
 [Wide shot, static, 7s] They come out of the hole like bats out of a barn. There are hundreds, and they’ve heard the singing.
 > Wide shot, static. {IMPS} pour out of a glowing red tear in {THE_VOID} toward a small brass ship. Black stars, ember eyes, leather wings making no sound at all, then all the sound at once.
 
-[Medium shot, handheld, 6s] Titus hits the first one out of the air. The second one has him by the ear.
-> Medium shot, handheld. {TITUS_MOON}, sword in his good hand on {HOPE_DECK}, hits the first one out of the air. The second one has him by the ear. Red light on one side of his face, a rope round his waist, planted like a door.
+[Medium shot, handheld, 6s] Aurel hits the first one out of the air. The second one has him by the ear.
+> Medium shot, handheld. {AUREL_MOON}, sword in his good hand on {HOPE_DECK}, hits the first one out of the air. The second one has him by the ear. Red light on one side of his face, a rope round his waist, planted like a door.
 
 [Insert, static, 6s] They gnaw at the silver signs along the glass. One of the panes goes dim.
 > Insert, static. {IMPS} cling to {WARD_GLASS} on a ship’s rail, needle teeth scraping at the tiny silver signs, violet light fading in one pane. Red glow, frost spreading, air hissing out.
@@ -683,10 +683,10 @@ Pull!
 @KYNREEVE
 Good evening. Which of you is in charge?
 
-[Two-shot, static, 6s] Titus and Vedran look at each other. Nobody has ever settled it.
-> Two-shot, static. {TITUS_MOON} and {VEDRAN} stand back to back on {HOPE_DECK}, scratched and breathless, exchanging a doubtful look. Red glow, imps hanging in the air, an awkward question. Steady frame, one source of light, deep shadow around.
+[Two-shot, static, 6s] Aurel and Vedran look at each other. Nobody has ever settled it.
+> Two-shot, static. {AUREL_MOON} and {VEDRAN} stand back to back on {HOPE_DECK}, scratched and breathless, exchanging a doubtful look. Red glow, imps hanging in the air, an awkward question. Steady frame, one source of light, deep shadow around.
 
-@TITUS
+@AUREL
 What do you want?
 
 [Medium close-up, static, 12s] The Kynreeve answers what he is asked.
@@ -695,34 +695,34 @@ What do you want?
 @KYNREEVE
 My prince has heard your stone. I have come to put his mark on the door of it. Let me pass, and none of you will be harmed.
 
-[Medium close-up, static, 5s] Titus has not lowered the sword.
-> Medium close-up, static. {TITUS_MOON}, sword in his good hand on {HOPE_DECK}, has not lowered the sword. Red light on one side of his face, a rope round his waist, planted like a door.
+[Medium close-up, static, 5s] Aurel has not lowered the sword.
+> Medium close-up, static. {AUREL_MOON}, sword in his good hand on {HOPE_DECK}, has not lowered the sword. Red light on one side of his face, a rope round his waist, planted like a door.
 
-@TITUS
+@AUREL
 What’s it for, the mark?
 
 @KYNREEVE (off)
 So that we can find it again.
 
-[Medium close-up, static, 4s] Titus thinks about that, breathing hard.
-> Medium close-up, static. {TITUS_MOON}, sword in his good hand on {HOPE_DECK}, stands breathing hard, his brow creased, his sword point sinking a little. Red light on one side of his face, a rope round his waist, planted like a door.
+[Medium close-up, static, 4s] Aurel thinks about that, breathing hard.
+> Medium close-up, static. {AUREL_MOON}, sword in his good hand on {HOPE_DECK}, stands breathing hard, his brow creased, his sword point sinking a little. Red light on one side of his face, a rope round his waist, planted like a door.
 
-@TITUS
+@AUREL
 When?
 
 @KYNREEVE (off)
 I was not told.
 
-[Medium close-up, static, 8s] Titus looks at the hatch. He is nearer to it than the other one is. He goes down it.
-> Medium close-up, static. {TITUS_MOON}, sword in his good hand on {HOPE_DECK}, looks at the hatch. He is nearer to it than the other one is. He goes down it. Red light on one side of his face, a rope round his waist, planted like a door.
+[Medium close-up, static, 8s] Aurel looks at the hatch. He is nearer to it than the other one is. He goes down it.
+> Medium close-up, static. {AUREL_MOON}, sword in his good hand on {HOPE_DECK}, looks at the hatch. He is nearer to it than the other one is. He goes down it. Red light on one side of his face, a rope round his waist, planted like a door.
 
-[Two-shot, static, 8s] The passage is one man wide. Titus is standing in it, with the small round door behind his back.
-> Two-shot, static. {KYNREEVE} and {TITUS_MOON} face each other a yard apart in {HOPE_PASSAGE}, the demon bent under the ceiling, the big man blocking the whole width. Blue light, nowhere to go.
+[Two-shot, static, 8s] The passage is one man wide. Aurel is standing in it, with the small round door behind his back.
+> Two-shot, static. {KYNREEVE} and {AUREL_MOON} face each other a yard apart in {HOPE_PASSAGE}, the demon bent under the ceiling, the big man blocking the whole width. Blue light, nowhere to go.
 
 @KYNREEVE
 You are standing in front of it.
 
-@TITUS
+@AUREL
 Yes.
 
 [Medium close-up, static, 7s] The Kynreeve has noticed the loop, and the hand in it.
@@ -731,17 +731,17 @@ Yes.
 @KYNREEVE
 That hand will not hold.
 
-@TITUS (off)
+@AUREL (off)
 No.
 
-[Medium shot, handheld, 6s] Titus hits him as hard as he has ever hit anyone. The sword stops in the black armor, and stays there.
-> Medium shot, handheld. {TITUS_MOON} swings a short sword two-handed into the black breastplate of {KYNREEVE} in {HOPE_PASSAGE}, the blade stopping dead. Blue light, sparks, nothing accomplished. Restrained natural acting, small breaths, nothing posed.
+[Medium shot, handheld, 6s] Aurel hits him as hard as he has ever hit anyone. The sword stops in the black armor, and stays there.
+> Medium shot, handheld. {AUREL_MOON} swings a short sword two-handed into the black breastplate of {KYNREEVE} in {HOPE_PASSAGE}, the blade stopping dead. Blue light, sparks, nothing accomplished. Restrained natural acting, small breaths, nothing posed.
 
-[Medium shot, static, 7s] Titus lets go of the sword and puts his back against the door and his boots against the wall.
-> Medium shot, static. {TITUS_MOON}, standing across the whole width of {HOPE_PASSAGE}, lets go of the sword and puts his back against the door and his boots against the wall. Blue light behind him, scratches on his face, nowhere to step back to.
+[Medium shot, static, 7s] Aurel lets go of the sword and puts his back against the door and his boots against the wall.
+> Medium shot, static. {AUREL_MOON}, standing across the whole width of {HOPE_PASSAGE}, lets go of the sword and puts his back against the door and his boots against the wall. Blue light behind him, scratches on his face, nowhere to step back to.
 
-[Two-shot, static, 8s] The captain takes him by the coat and lifts him, without anger, and sets him down farther along. Titus gets up and comes back. He is lifted again.
-> Two-shot, static. {KYNREEVE} lifts {TITUS_MOON} off his feet by the coat in {HOPE_PASSAGE} and moves him aside like a piece of furniture. Blue light, scraping horns, strength without hatred. The camera holds still on the face.
+[Two-shot, static, 8s] The captain takes him by the coat and lifts him, without anger, and sets him down farther along. Aurel gets up and comes back. He is lifted again.
+> Two-shot, static. {KYNREEVE} lifts {AUREL_MOON} off his feet by the coat in {HOPE_PASSAGE} and moves him aside like a piece of furniture. Blue light, scraping horns, strength without hatred. The camera holds still on the face.
 
 [Insert, static, 8s] One finger, on the metal of the door. Where it goes, it leaves a red line.
 > Insert, static. One charred fingertip of {KYNREEVE} draws a glowing red curved sign on a round brass door in {HOPE_PASSAGE}. Metal hissing, blue light dimming before red, neat unhurried work.
@@ -752,8 +752,8 @@ No.
 @KYNREEVE
 I shall say that there was a man standing there.
 
-[Medium close-up, static, 6s] Titus is on the floor, with blood coming out of his nose.
-> Medium close-up, static. {TITUS_MOON}, standing across the whole width of {HOPE_PASSAGE}, is on the floor, with blood coming out of his nose. Blue light behind him, scratches on his face, nowhere to step back to.
+[Medium close-up, static, 6s] Aurel is on the floor, with blood coming out of his nose.
+> Medium close-up, static. {AUREL_MOON}, standing across the whole width of {HOPE_PASSAGE}, is on the floor, with blood coming out of his nose. Blue light behind him, scratches on his face, nowhere to step back to.
 
 [Wide shot, static, 8s] He goes back up through nothing, step by step, with the whole swarm after him like smoke going up a chimney. The hole closes.
 > Wide shot, static. {KYNREEVE} climbs back through empty space toward a shrinking red tear in {THE_VOID}, a river of winged shapes streaming past him. Stars returning, the ship small and dark below, silence.
@@ -784,19 +784,19 @@ Well. On.
 @HELVION
 It’s a plate. It’s the seventh from the stern. I heard it go when they hit us. It wants straightening from outside.
 
-[Medium close-up, static, 6s] Titus watches the knot.
-> Medium close-up, static. {TITUS_MOON}, feet braced against the rail of {HOPE_DECK}, watches the knot. Red moonlight, dried blood on his lip, rope running through the leather loop. Soft grain, dark edges, eyes doing the work.
+[Medium close-up, static, 6s] Aurel watches the knot.
+> Medium close-up, static. {AUREL_MOON}, feet braced against the rail of {HOPE_DECK}, watches the knot. Red moonlight, dried blood on his lip, rope running through the leather loop. Soft grain, dark edges, eyes doing the work.
 
-@TITUS
+@AUREL
 Your hands are shaking.
 
 @HELVION (off)
 They’ll stop when they’ve got a spanner in them.
 
-[Two-shot, static, 7s] Titus undoes it and ties it again.
-> Two-shot, static. {TITUS_MOON} reties a rope around the thick waist of {HELVION} at the rail of {HOPE_DECK}, both looking down at the knot. Red moonlight, frost, clumsy care. Steady frame, one source of light, deep shadow around.
+[Two-shot, static, 7s] Aurel undoes it and ties it again.
+> Two-shot, static. {AUREL_MOON} reties a rope around the thick waist of {HELVION} at the rail of {HOPE_DECK}, both looking down at the knot. Red moonlight, frost, clumsy care. Steady frame, one source of light, deep shadow around.
 
-@TITUS
+@AUREL
 I’ll go.
 
 @HELVION
@@ -808,19 +808,19 @@ You don’t know which way it turns.
 @HELVION
 I put that plate on. And I left those warnings out. I’m not sending somebody else.
 
-[Medium close-up, static, 9s] Helvion holds up his fingers in front of Titus’s face.
+[Medium close-up, static, 9s] Helvion holds up his fingers in front of Aurel’s face.
 > Medium close-up, static. {HELVION}, a rope round his waist at the rail of {HOPE_DECK}, holds up his fingers in front of the big man’s face. Red moonlight on one side of his face, black stars beyond, cross with everyone.
 
 @HELVION
 Two tugs, you pull me up. Three, you cut it. Say it back.
 
-@TITUS (off)
+@AUREL (off)
 Two, I pull.
 
 @HELVION
 And three?
 
-@TITUS (off)
+@AUREL (off)
 I heard you.
 
 [Insert, static, 5s] He takes the calipers from round his neck, and hangs them on the rail, so that they won’t float about.
@@ -829,8 +829,8 @@ I heard you.
 [Wide shot, static, 8s] A man goes down the outside of the ship on a rope, hand under hand. Under his boots there is nothing at all.
 > Wide shot, static. {HELVION} climbs down the curved side of {HOPE} on a rope, black starry emptiness beneath his boots. A vast dark red moon beyond, his breath the only cloud, terrible smallness.
 
-[Medium shot, static, 6s] Titus has the rope through the leather loop and round his back.
-> Medium shot, static. {TITUS_MOON}, feet braced against the rail of {HOPE_DECK}, has the rope through the leather loop and round his back. Black stars behind him, every muscle locked, eyes on the rope’s edge.
+[Medium shot, static, 6s] Aurel has the rope through the leather loop and round his back.
+> Medium shot, static. {AUREL_MOON}, feet braced against the rail of {HOPE_DECK}, has the rope through the leather loop and round his back. Black stars behind him, every muscle locked, eyes on the rope’s edge.
 
 [Medium shot, static, 7s] Helvion has found the place. He fits the spanner, and leans on it. His hands aren’t shaking.
 > Medium shot, static. {HELVION}, hanging in {THE_VOID} under a curved brass hull, has found the place. He fits the spanner, and leans on it. His hands aren’t shaking. Red moonlight, frost on his eyebrows, a spanner in both hands, doing it properly.
@@ -838,11 +838,11 @@ I heard you.
 [Insert, static, 6s] The rope goes over the edge of the hull. The edge is as sharp as a knife. A strand stands up, and parts.
 > Insert, static. Extreme close view of a thick rope bent over a sharp brass edge of {HOPE}, one twisted strand rising and snapping. Red moonlight, frost, tiny quiet disaster. Restrained natural acting, small breaths, nothing posed.
 
-[Medium close-up, static, 4s] Ilmiril has seen it.
-> Medium close-up, static. {ILMIRIL_MOON}, at the rail of {HOPE_DECK}, has seen it. Red moonlight on her cheekbones, frost in her hair, seeing exactly what will happen. The camera holds still on the face.
+[Medium close-up, static, 4s] Imoryn has seen it.
+> Medium close-up, static. {IMORYN_MOON}, at the rail of {HOPE_DECK}, has seen it. Red moonlight on her cheekbones, frost in her hair, seeing exactly what will happen. The camera holds still on the face.
 
-@ILMIRIL
-It’s cutting. Titus. The rope is cutting.
+@IMORYN
+It’s cutting. Aurel. The rope is cutting.
 
 [Close-up, handheld, 4s] Dro’zhan throws himself flat and looks over.
 > Close-up, handheld. {DROZHAN_MOON}, hanging over the rail of {HOPE_DECK}, throws himself flat and looks over. Red moonlight in his eyes, one hand on the rope, begging. Soft grain, dark edges, eyes doing the work.
@@ -857,13 +857,13 @@ Helvion! Come up! Leave it, come up!
 > Insert, static. A frayed rope over a sharp brass edge of {HOPE}, only two strands left, both stretched thin and turning. Red moonlight, frost dust drifting off, seconds. Steady frame, one source of light, deep shadow around.
 
 [Two-shot, handheld, 8s] Dro’zhan has got both hands on the rope.
-> Two-shot, handheld. {DROZHAN_MOON} and {TITUS_MOON} at the rail of {HOPE_DECK}, the cat-man tugging at the rope, the big man rigid as a post. Red moonlight, frost, one pleading, one not moving.
+> Two-shot, handheld. {DROZHAN_MOON} and {AUREL_MOON} at the rail of {HOPE_DECK}, the cat-man tugging at the rope, the big man rigid as a post. Red moonlight, frost, one pleading, one not moving.
 
 @DRO’ZHAN
-Pull him up! Pull! Titus, what are you waiting for? Pull!
+Pull him up! Pull! Aurel, what are you waiting for? Pull!
 
-[Close-up, static, 9s] Titus does not pull. He is looking at the man’s hands, down there, on the spanner.
-> Close-up, static. {TITUS_MOON}, feet braced against the rail of {HOPE_DECK}, does not pull. He is looking at the man’s hands, down there, on the spanner. Red moonlight, dried blood on his lip, rope running through the leather loop.
+[Close-up, static, 9s] Aurel does not pull. He is looking at the man’s hands, down there, on the spanner.
+> Close-up, static. {AUREL_MOON}, feet braced against the rail of {HOPE_DECK}, does not pull. He is looking at the man’s hands, down there, on the spanner. Red moonlight, dried blood on his lip, rope running through the leather loop.
 
 [Medium shot, static, 7s] Helvion leans with his whole weight. It turns. It turns again. The bent metal goes flat.
 > Medium shot, static. {HELVION}, hanging in {THE_VOID} under a curved brass hull, leans with his whole weight. It turns. It turns again. The bent metal goes flat. Red moonlight, frost on his eyebrows, a spanner in both hands, doing it properly.
@@ -871,8 +871,8 @@ Pull him up! Pull! Titus, what are you waiting for? Pull!
 [Insert, static, 5s] One strand.
 > Insert, static. A single thin strand of rope stretched over a sharp brass edge of {HOPE}, spinning, glittering with frost. Red moonlight, black space behind, no more time. Shallow focus, the room behind falling away into shadow.
 
-[Medium shot, static, 5s] Titus has begun to pull, now, with all he’s got. The rope comes up into his arms, and there is no weight on it.
-> Medium shot, static. {TITUS_MOON}, feet braced against the rail of {HOPE_DECK}, has begun to pull, now, with all he’s got. The rope comes up into his arms, and there is no weight on it. Black stars behind him, every muscle locked, eyes on the rope’s edge.
+[Medium shot, static, 5s] Aurel has begun to pull, now, with all he’s got. The rope comes up into his arms, and there is no weight on it.
+> Medium shot, static. {AUREL_MOON}, feet braced against the rail of {HOPE_DECK}, has begun to pull, now, with all he’s got. The rope comes up into his arms, and there is no weight on it. Black stars behind him, every muscle locked, eyes on the rope’s edge.
 
 [Wide shot, static, 9s] Helvion is drifting away from the ship. Slowly. No faster than a man walks.
 > Wide shot, static. {HELVION} drifts slowly away from the side of {HOPE} into {THE_VOID}, arms out, a cut rope trailing from his waist. Hard stars, red light, no sound, no hurry.
@@ -880,14 +880,14 @@ Pull him up! Pull! Titus, what are you waiting for? Pull!
 [Medium shot, static, 8s] Helvion stretches out his hand toward them. One can see his face quite well.
 > Medium shot, static. {HELVION}, hanging in {THE_VOID} under a curved brass hull, stretches out his hand toward them. One can see his face quite well. Red moonlight, frost on his eyebrows, a spanner in both hands, doing it properly.
 
-[Medium shot, handheld, 6s] Titus is half over the rail with his arm out. Ilmiril and Dro’zhan are holding on to his legs.
-> Medium shot, handheld. {TITUS_MOON} hangs far out over the rail of {HOPE_DECK}, arm stretched into nothing, {DROZHAN_MOON} gripping him by the belt. Red moonlight, a gap already too wide. Restrained natural acting, small breaths, nothing posed.
+[Medium shot, handheld, 6s] Aurel is half over the rail with his arm out. Imoryn and Dro’zhan are holding on to his legs.
+> Medium shot, handheld. {AUREL_MOON} hangs far out over the rail of {HOPE_DECK}, arm stretched into nothing, {DROZHAN_MOON} gripping him by the belt. Red moonlight, a gap already too wide. Restrained natural acting, small breaths, nothing posed.
 
 [Wide shot, static, 6s] It’s four yards. Then it’s ten.
 > Wide shot, static. Tiny {HELVION} against the vast dark red moon, seen past an outstretched hand from the rail of {HOPE_DECK}, the distance growing. Total silence, frost, too late already.
 
-[Insert, static, 6s] The rope. There are some yards of it left, wound round Titus’s fist. He has only just seen it.
-> Insert, static. The frayed end of a rope wound round the maimed fist of {TITUS_MOON} at the rail of {HOPE_DECK}, several loose yards of it floating beside him. Red moonlight, frost, a thought that came too late.
+[Insert, static, 6s] The rope. There are some yards of it left, wound round Aurel’s fist. He has only just seen it.
+> Insert, static. The frayed end of a rope wound round the maimed fist of {AUREL_MOON} at the rail of {HOPE_DECK}, several loose yards of it floating beside him. Red moonlight, frost, a thought that came too late.
 
 [Medium shot, static, 9s] Helvion stops reaching. He is pointing at something, hard, again and again. At the plate.
 > Medium shot, static. {HELVION}, hanging in {THE_VOID} under a curved brass hull, stops reaching. He is pointing at something, hard, again and again. At the plate. Red moonlight, frost on his eyebrows, a spanner in both hands, doing it properly.
@@ -898,13 +898,13 @@ Pull him up! Pull! Titus, what are you waiting for? Pull!
 @DRO’ZHAN
 What does he want? What is it?
 
-[Medium shot, static, 7s] Ilmiril leans down over the side as far as she can, and lays her burned palm on the metal.
-> Medium shot, static. {ILMIRIL_MOON} leans head down over the side of {HOPE} and presses her bandaged palm on a freshly straightened brass plate. Red moonlight, frost, doing a dead man’s last inspection.
+[Medium shot, static, 7s] Imoryn leans down over the side as far as she can, and lays her burned palm on the metal.
+> Medium shot, static. {IMORYN_MOON} leans head down over the side of {HOPE} and presses her bandaged palm on a freshly straightened brass plate. Red moonlight, frost, doing a dead man’s last inspection.
 
-[Medium close-up, static, 4s] Ilmiril straightens up, and calls it out to him, clearly, although no one could hear her out there.
-> Medium close-up, static. {ILMIRIL_MOON}, at the rail of {HOPE_DECK}, straightens up, and calls it out to him, clearly, although no one could hear her out there. Red moonlight on her cheekbones, frost in her hair, seeing exactly what will happen.
+[Medium close-up, static, 4s] Imoryn straightens up, and calls it out to him, clearly, although no one could hear her out there.
+> Medium close-up, static. {IMORYN_MOON}, at the rail of {HOPE_DECK}, straightens up, and calls it out to him, clearly, although no one could hear her out there. Red moonlight on her cheekbones, frost in her hair, seeing exactly what will happen.
 
-@ILMIRIL
+@IMORYN
 It’s holding! It’s holding, Helvion!
 
 [Wide shot, static, 10s] Far off, very small, he lowers his arm.
@@ -920,15 +920,15 @@ We’re straight. Tell him that we’re straight.
 > Insert, static. {CALIPERS} hang from the rail of {HOPE_DECK}, swinging slowly although nobody touches them. Black stars, red moonlight along the worn brass, a man’s whole life in one tool.
 
 [Close-up on hands, static, 7s] A big hand with two fingers missing comes and takes them down. It puts them inside a coat, and stays there.
-> Close-up on hands, static. The maimed left hand of {TITUS_MOON} lifts {CALIPERS} off the rail of {HOPE_DECK} and tucks them inside his jerkin, against his chest. Red moonlight, frost on the cord, something kept safe too late.
+> Close-up on hands, static. The maimed left hand of {AUREL_MOON} lifts {CALIPERS} off the rail of {HOPE_DECK} and tucks them inside his jerkin, against his chest. Red moonlight, frost on the cord, something kept safe too late.
 
 ## 9. INT. THE GLASS CABIN. THE VOID, LATE
 
 [Wide shot, static, 8s] Black, and stars. The ship, very small, does not seem to be moving. A dark red curve fills one side.
 > Wide shot, static. {HOPE} hangs tiny and motionless in {THE_VOID}, a vast dim red curve of a moon filling one side of the sky. Frost on brass, silence, smallness. Soft grain, dark edges, eyes doing the work.
 
-[Medium shot, static, 8s] The three sit pressed together. It’s Helvion’s blanket. Titus has folded the edge of it over, badly, twice, and has given up.
-> Medium shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON}, huddled under one blanket in {HOPE_CABIN}, sit pressed together. The big man has folded the edge of it over, badly, twice, and has given up. Dim blue light from the floor, breath freezing in the air, too tired for much talk.
+[Medium shot, static, 8s] The three sit pressed together. It’s Helvion’s blanket. Aurel has folded the edge of it over, badly, twice, and has given up.
+> Medium shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IMORYN_MOON}, huddled under one blanket in {HOPE_CABIN}, sit pressed together. The big man has folded the edge of it over, badly, twice, and has given up. Dim blue light from the floor, breath freezing in the air, too tired for much talk.
 
 [Medium close-up, static, 7s] Dro’zhan speaks with his chin on his knees.
 > Medium close-up, static. {DROZHAN_MOON}, huddled in {HOPE_CABIN}, speaks with his chin on his knees. Dim blue light from below, frost on his whiskers, stars in the glass behind. Steady frame, one source of light, deep shadow around.
@@ -936,16 +936,16 @@ We’re straight. Tell him that we’re straight.
 @DRO’ZHAN
 What are you going to do? After?
 
-@TITUS (off)
+@AUREL (off)
 After what?
 
 @DRO’ZHAN
 After this. If there’s an after.
 
-[Close-up, static, 4s] Titus thinks about it for some time.
-> Close-up, static. {TITUS_MOON}, huddled in {HOPE_CABIN}, thinks about it for some time. Dim blue light from below, frost in his stubble, stars in the glass behind. Shallow focus, the room behind falling away into shadow.
+[Close-up, static, 4s] Aurel thinks about it for some time.
+> Close-up, static. {AUREL_MOON}, huddled in {HOPE_CABIN}, thinks about it for some time. Dim blue light from below, frost in his stubble, stars in the glass behind. Shallow focus, the room behind falling away into shadow.
 
-@TITUS
+@AUREL
 I haven’t thought about it.
 
 [Close-up, static, 9s] Dro’zhan turns his head.
@@ -954,22 +954,22 @@ I haven’t thought about it.
 @DRO’ZHAN
 What, not at all?
 
-@TITUS (off)
+@AUREL (off)
 I thought we’d be dead at the red stones.
 
 @DRO’ZHAN
 I’ve been thinking about soup.
 
-[Close-up, static, 9s] Ilmiril answers though nobody has asked her.
-> Close-up, static. {ILMIRIL_MOON}, huddled in {HOPE_CABIN}, answers though nobody has asked her. Dim blue light from below, frost in her hair, stars in the glass behind. The camera holds still on the face.
+[Close-up, static, 9s] Imoryn answers though nobody has asked her.
+> Close-up, static. {IMORYN_MOON}, huddled in {HOPE_CABIN}, answers though nobody has asked her. Dim blue light from below, frost in her hair, stars in the glass behind. The camera holds still on the face.
 
-@ILMIRIL
+@IMORYN
 I’ll go and get Calion.
 
 @DRO’ZHAN (off)
 How?
 
-@ILMIRIL
+@IMORYN
 I don’t know. I’ll go up to the door, I suppose, and knock.
 
 [Close-up, static, 11s] Dro’zhan picks frost off his sleeve.
@@ -978,28 +978,28 @@ I don’t know. I’ll go up to the door, I suppose, and knock.
 @DRO’ZHAN
 My mother’s got a roof. It turns out. That woman in the wagon told me. The neighbors did it.
 
-@TITUS (off)
+@AUREL (off)
 That’s good.
 
 @DRO’ZHAN
 It leaks.
 
-[Two-shot, static, 6s] Titus and Dro’zhan consider this.
-> Two-shot, static. {TITUS_MOON} and {DROZHAN_MOON}, shoulder to shoulder in {HOPE_CABIN}, consider this. Dim blue light from below, frozen breath, a slow and simple talk. Steady frame, one source of light, deep shadow around.
+[Two-shot, static, 6s] Aurel and Dro’zhan consider this.
+> Two-shot, static. {AUREL_MOON} and {DROZHAN_MOON}, shoulder to shoulder in {HOPE_CABIN}, consider this. Dim blue light from below, frozen breath, a slow and simple talk. Steady frame, one source of light, deep shadow around.
 
 @DRO’ZHAN
 Do you know about roofs?
 
-@TITUS
+@AUREL
 A bit. What’s it made of?
 
-[Two-shot, static, 11s] Titus and Dro’zhan look up at the low brass ceiling, as if it were the roof in question.
-> Two-shot, static. {TITUS_MOON} and {DROZHAN_MOON}, shoulder to shoulder in {HOPE_CABIN}, look up at the low brass ceiling, as if it were the roof in question. Blue light, stars on every side, two men looking at the same nothing.
+[Two-shot, static, 11s] Aurel and Dro’zhan look up at the low brass ceiling, as if it were the roof in question.
+> Two-shot, static. {AUREL_MOON} and {DROZHAN_MOON}, shoulder to shoulder in {HOPE_CABIN}, look up at the low brass ceiling, as if it were the roof in question. Blue light, stars on every side, two men looking at the same nothing.
 
 @DRO’ZHAN
 I don’t know. I’ve not been there in nine years. There’s no wood. It’s all sand.
 
-@TITUS
+@AUREL
 They can’t have made it out of sand.
 
 [Close-up, static, 6s] Dro’zhan is a little ashamed to be asking.
@@ -1008,14 +1008,14 @@ They can’t have made it out of sand.
 @DRO’ZHAN
 Would you look at it? If we were there. It’s only two rooms.
 
-[Close-up, static, 4s] Titus nods seriously.
-> Close-up, static. {TITUS_MOON}, huddled in {HOPE_CABIN}, nods seriously. Blue light, dried blood under his nose, hands open on his knees. Restrained natural acting, small breaths, nothing posed. The camera holds still on the face.
+[Close-up, static, 4s] Aurel nods seriously.
+> Close-up, static. {AUREL_MOON}, huddled in {HOPE_CABIN}, nods seriously. Blue light, dried blood under his nose, hands open on his knees. Restrained natural acting, small breaths, nothing posed. The camera holds still on the face.
 
-@TITUS
+@AUREL
 I’d look at it.
 
-[Close-up, static, 8s] Ilmiril is listening with her eyes shut, almost smiling, and then remembers and stops.
-> Close-up, static. {ILMIRIL_MOON}, huddled in {HOPE_CABIN}, is listening with her eyes shut, almost smiling, and then her lips close and straighten. Dim blue light from below, frost in her hair, stars in the glass behind.
+[Close-up, static, 8s] Imoryn is listening with her eyes shut, almost smiling, and then remembers and stops.
+> Close-up, static. {IMORYN_MOON}, huddled in {HOPE_CABIN}, is listening with her eyes shut, almost smiling, and then her lips close and straighten. Dim blue light from below, frost in her hair, stars in the glass behind.
 
 [Close-up, static, 4s] Dro’zhan says it lightly, looking away.
 > Close-up, static. {DROZHAN_MOON}, huddled in {HOPE_CABIN}, says it lightly, looking away. Blue light on the underside of his face, a corner of rough blanket, stars. Soft grain, dark edges, eyes doing the work.
@@ -1023,7 +1023,7 @@ I’d look at it.
 @DRO’ZHAN
 What day is it?
 
-@TITUS (off)
+@AUREL (off)
 Thursday. Since midnight.
 
 [Close-up, static, 9s] Dro’zhan stops moving altogether.
@@ -1032,10 +1032,10 @@ Thursday. Since midnight.
 @DRO’ZHAN
 Which one?
 
-[Close-up, static, 4s] Titus keeps his eyes on the stars.
-> Close-up, static. {TITUS_MOON}, huddled in {HOPE_CABIN}, keeps his eyes on the stars. Dim blue light from below, frost in his stubble, stars in the glass behind. Shallow focus, the room behind falling away into shadow.
+[Close-up, static, 4s] Aurel keeps his eyes on the stars.
+> Close-up, static. {AUREL_MOON}, huddled in {HOPE_CABIN}, keeps his eyes on the stars. Dim blue light from below, frost in his stubble, stars in the glass behind. Shallow focus, the room behind falling away into shadow.
 
-@TITUS
+@AUREL
 Yours was twelve weeks ago.
 
 [Close-up, static, 12s] Dro’zhan works it out on his claws, then gives up.
@@ -1044,50 +1044,50 @@ Yours was twelve weeks ago.
 @DRO’ZHAN
 Twelve weeks. Nobody said.
 
-@TITUS (off)
+@AUREL (off)
 I thought you knew.
 
 @DRO’ZHAN
 I’d stopped counting. I did it on purpose. I thought, if I don’t know, then it hasn’t been.
 
-[Two-shot, static, 6s] Titus and Dro’zhan sit without looking at each other.
-> Two-shot, static. {TITUS_MOON} and {DROZHAN_MOON}, shoulder to shoulder in {HOPE_CABIN}, sit without looking at each other. Dim blue light from below, frozen breath, a slow and simple talk. The camera holds still on the face.
+[Two-shot, static, 6s] Aurel and Dro’zhan sit without looking at each other.
+> Two-shot, static. {AUREL_MOON} and {DROZHAN_MOON}, shoulder to shoulder in {HOPE_CABIN}, sit without looking at each other. Dim blue light from below, frozen breath, a slow and simple talk. The camera holds still on the face.
 
 @DRO’ZHAN
 You counted?
 
-@TITUS
+@AUREL
 Yes.
 
 @DRO’ZHAN
 Why?
 
-@TITUS
+@AUREL
 I’d told you to shut the door.
 
 [Close-up, static, 8s] Dro’zhan starts to laugh, and it turns into something else, and he pulls the blanket over his face.
 > Close-up, static. {DROZHAN_MOON}, huddled in {HOPE_CABIN}, starts to laugh, and it turns into something else, and he pulls the blanket over his face. Blue light on the underside of his face, a corner of rough blanket, stars.
 
 [Medium shot, static, 9s] The three stay together, and the big man puts his good hand on the shape under the blanket and leaves it there.
-> Medium shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON}, huddled under one blanket in {HOPE_CABIN}, stay together, and the big man puts his good hand on the shape under the blanket and leaves it there. Dim blue light from the floor, breath freezing in the air, too tired for much talk.
+> Medium shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IMORYN_MOON}, huddled under one blanket in {HOPE_CABIN}, stay together, and the big man puts his good hand on the shape under the blanket and leaves it there. Dim blue light from the floor, breath freezing in the air, too tired for much talk.
 
-[Close-up, static, 9s] Titus is looking at his other hand, the one with the leather loop on it. There is a burn across it, from the rope.
-> Close-up, static. {TITUS_MOON}, huddled in {HOPE_CABIN}, is looking at his other hand, the one with the leather loop on it. There is a burn across it, from the rope. Blue light, dried blood under his nose, hands open on his knees.
+[Close-up, static, 9s] Aurel is looking at his other hand, the one with the leather loop on it. There is a burn across it, from the rope.
+> Close-up, static. {AUREL_MOON}, huddled in {HOPE_CABIN}, is looking at his other hand, the one with the leather loop on it. There is a burn across it, from the rope. Blue light, dried blood under his nose, hands open on his knees.
 
-@TITUS
+@AUREL
 I should have pulled.
 
 [Wide shot, static, 8s] Nobody tells him that he should have. Nobody tells him that he shouldn’t.
-> Wide shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} sit in silence under one blanket among the stars in {HOPE_CABIN}, seen from the far end. Dim blue light, frozen breath, a sentence left where it fell.
+> Wide shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IMORYN_MOON} sit in silence under one blanket among the stars in {HOPE_CABIN}, seen from the far end. Dim blue light, frozen breath, a sentence left where it fell.
 
-[Close-up, static, 5s] Ilmiril has not talked to him, only to the work he was doing, for six weeks.
-> Close-up, static. {ILMIRIL_MOON}, huddled in {HOPE_CABIN}, turns her face slowly toward the man beside her and parts her lips. Dim blue light from below, frost in her hair, stars in the glass behind.
+[Close-up, static, 5s] Imoryn has not talked to him, only to the work he was doing, for six weeks.
+> Close-up, static. {IMORYN_MOON}, huddled in {HOPE_CABIN}, turns her face slowly toward the man beside her and parts her lips. Dim blue light from below, frost in her hair, stars in the glass behind.
 
-@ILMIRIL
+@IMORYN
 Give me your hand. It’ll freeze. The bad one.
 
-[Close-up on hands, static, 8s] Titus gives her the bad hand. She holds it between her burned ones. Neither of them says anything about it.
-> Close-up on hands, static. The maimed left hand of {TITUS_MOON} rests between two slim burned golden hands in {HOPE_CABIN}, a faint shimmer of warmth between them, frost melting. Dim blue light, not forgiveness, only heat.
+[Close-up on hands, static, 8s] Aurel gives her the bad hand. She holds it between her burned ones. Neither of them says anything about it.
+> Close-up on hands, static. The maimed left hand of {AUREL_MOON} rests between two slim burned golden hands in {HOPE_CABIN}, a faint shimmer of warmth between them, frost melting. Dim blue light, not forgiveness, only heat.
 
 ## 10. INT. THE GLASS CABIN. DAWN
 
@@ -1133,8 +1133,8 @@ My mother says there was a cloud. She said, we’ll just have to see.
 @IRIUS
 There should be straps! Somebody told me there were straps!
 
-[Two-shot, static, 6s] Titus reaches out and pins him to the wall with one arm.
-> Two-shot, static. {TITUS_MOON} pins {IRIUS} against the wall of {HOPE_CABIN} with one thick arm while buckling a strap with his teeth. Red light, rattling glass, no dignity at all. Steady frame, one source of light, deep shadow around.
+[Two-shot, static, 6s] Aurel reaches out and pins him to the wall with one arm.
+> Two-shot, static. {AUREL_MOON} pins {IRIUS} against the wall of {HOPE_CABIN} with one thick arm while buckling a strap with his teeth. Red light, rattling glass, no dignity at all. Steady frame, one source of light, deep shadow around.
 
 [Overhead shot, tracking, 8s] A plain of ash. A small black patch is racing across it to meet them.
 > Overhead shot, tracking. Overhead tracking shot. A small black shadow races across the red ash of {MOON_PLAIN} toward the shadow’s own ship. Low hard sunlight, ridges flashing past, two shapes about to meet.
@@ -1158,7 +1158,7 @@ It’s us! It’s our shadow!
 > Wide shot, static. {HOPE} lies at the end of a long furrow in {MOON_PLAIN}, curtains of red ash hanging on either side and falling very slowly. Black sky, hard stars, stillness.
 
 [Wide shot, static, 7s] People hang in their straps. The metal ticks as it cools.
-> Wide shot, static. {TITUS_MOON}, {IRIUS} and {ILMIRIL_MOON} hang breathless in their straps along the wall of {HOPE_CABIN}, dust drifting. Red light, a slow metallic ticking, everybody alive. The camera holds still on the face.
+> Wide shot, static. {AUREL_MOON}, {IRIUS} and {IMORYN_MOON} hang breathless in their straps along the wall of {HOPE_CABIN}, dust drifting. Red light, a slow metallic ticking, everybody alive. The camera holds still on the face.
 
 [Medium close-up, static, 5s] Dro’zhan still has both hands on the wheel. He has to take them off it one finger at a time.
 > Medium close-up, static. {DROZHAN_MOON}, gripping the wheel in {HOPE_CABIN}, still has both hands on the wheel. He has to take them off it one finger at a time. Red light flooding the glass, ears flat, ready to scream.
@@ -1175,7 +1175,7 @@ It’s us! It’s our shadow!
 @IRIUS
 We’re here.
 
-[Wide shot, static, 7s] Nobody else says anything. After a moment Titus lets go of him, and he slides down the wall and sits on the floor.
+[Wide shot, static, 7s] Nobody else says anything. After a moment Aurel lets go of him, and he slides down the wall and sits on the floor.
 > Wide shot, static. {IRIUS} slides down the wall of {HOPE_CABIN} and sits on the floor with an open notebook in his lap, red sunrise on his face. Quiet dust, falling ash, arrived.
 
 ## 11. INT. AND EXT. THE HOPE, THE VOID BEHIND HER

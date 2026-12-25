@@ -3,9 +3,9 @@
  "animes": 55,
  "portraits": [
   {
-   "id": "TITUS_PRISON",
-   "nom": "Titus",
-   "prompt": "Create one image, landscape format. Character reference sheet for a dark fantasy film: the same character shown three times on one plain dark grey background. Left: close-up of the face. Middle: three-quarter view to the waist. Right: full body from head to feet. The character is Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags. Real skin with pores, dirt and wrinkles, tired and serious, a believable person from a harsh world. Photograph on grainy 35mm film from around 1980, low side light, muted colors. Not a cartoon, not a 3D render, not a fashion photo, no modern makeup or hairstyle. No text, no labels, no frame."
+   "id": "AUREL_PRISON",
+   "nom": "Aurel",
+   "prompt": "Create one image, landscape format. Character reference sheet for a dark fantasy film: the same character shown three times on one plain dark grey background. Left: close-up of the face. Middle: three-quarter view to the waist. Right: full body from head to feet. The character is Aurel, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags. Real skin with pores, dirt and wrinkles, tired and serious, a believable person from a harsh world. Photograph on grainy 35mm film from around 1980, low side light, muted colors. Not a cartoon, not a 3D render, not a fashion photo, no modern makeup or hairstyle. No text, no labels, no frame."
   },
   {
    "id": "DROZHAN_PRISON",
@@ -13,9 +13,9 @@
    "prompt": "Create one image, landscape format. Creature reference sheet for a dark fantasy film: the same creature shown three times on one plain dark grey background. Left: close-up of the head. Middle: three-quarter view to the waist. Right: full body from head to feet.\n\nThe creature is Dro’zhan, a humanoid feline, one of a proud desert people. He has the complete head of a wild cat, like a lean, scruffy lynx or caracal: a real feline muzzle, a broad cat nose, a split upper lip, long whiskers, slit pupils in large amber eyes, high pointed ears on top of the skull. His left ear is torn in half. Short dense sand-colored fur with faint darker stripes covers his whole face, neck, arms, hands, legs and feet, with no bare skin anywhere. Clawed hands with four fingers and a thumb. Clawed feline feet. A long thin tail.\n\nHe stands upright like a man, lean and slightly hunched, dangerous but exhausted, a thief who has been in prison for weeks. Scars on the muzzle, dirty matted fur, thin ribs. He wears a filthy grey prison tunic to the knees and rough trousers.\n\nThe creature is a full animatronic head and fur suit built for a 1980 film: realistic, heavy, detailed, believable, a little frightening. Photograph on grainy 35mm film, low side light, muted colors.\n\nNo human face, no human hair, no eyebrows, no human skin, no makeup on an actor. Not cute, not a cartoon, not a 3D render. No text, no labels, no frame."
   },
   {
-   "id": "ILMIRIL_PRISON",
-   "nom": "Ilmiril",
-   "prompt": "Create one image, landscape format. Character reference sheet for a dark fantasy film: the same character shown three times on one plain dark grey background. Left: close-up of the face. Middle: three-quarter view to the waist. Right: full body from head to feet. The character is Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, iron cuffs on raw wrists. Real skin with pores, dirt and wrinkles, tired and serious, a believable person from a harsh world. Photograph on grainy 35mm film from around 1980, low side light, muted colors. Not a cartoon, not a 3D render, not a fashion photo, no modern makeup or hairstyle. No text, no labels, no frame."
+   "id": "IMORYN_PRISON",
+   "nom": "Imoryn",
+   "prompt": "Create one image, landscape format. Character reference sheet for a dark fantasy film: the same character shown three times on one plain dark grey background. Left: close-up of the face. Middle: three-quarter view to the waist. Right: full body from head to feet. The character is Imoryn, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, iron cuffs on raw wrists. Real skin with pores, dirt and wrinkles, tired and serious, a believable person from a harsh world. Photograph on grainy 35mm film from around 1980, low side light, muted colors. Not a cartoon, not a 3D render, not a fashion photo, no modern makeup or hairstyle. No text, no labels, no frame."
   },
   {
    "id": "VAELION",
@@ -144,11 +144,11 @@
    "garder": 2.3,
    "mode": "move",
    "joindre": [
-    "Titus"
+    "Aurel"
    ],
    "son": "A roar, one huge crash.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Low angle at night in a narrow vaulted dungeon corridor of black wet stone, a row of barred doors, one smoking torch and a worn spiral stair at the far end. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags, both arms lifting a heavy oak bench above his head, roaring. In front of him three soldiers in winged helmets aim their crossbows. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Low angle at night in a narrow vaulted dungeon corridor of black wet stone, a row of barred doors, one smoking torch and a worn spiral stair at the far end. Aurel, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags, both arms lifting a heavy oak bench above his head, roaring. In front of him three soldiers in winged helmets aim their crossbows. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
    "video": "He charges and smashes the bench through all three soldiers. Wood explodes, helmets fly, bodies hit the bars. The camera rushes along beside him. Nobody speaks. Natural sounds only, no music, no subtitles. One continuous shot on a heavy studio dolly, slow and smooth, no zoom, no camera shake. Buildings, cranes and machines stay solid and still unless described. Realistic weight, 1970s fantasy film. Keep the exact look of the first frame.",
    "debut": 18.12
   },
@@ -172,11 +172,11 @@
    "garder": 1.2,
    "mode": "move",
    "joindre": [
-    "Ilmiril"
+    "Imoryn"
    ],
    "son": "Every sound stops. A single high string.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Wide shot at night in a walled fortress courtyard lit by burning stables, thousands of raindrops hanging motionless in the air, red with firelight, wet cobbles, smoke standing still. In the middle, among the frozen drops, stands Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists. Facing her across the yard, a dark line of soldiers with winged helmets. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Wide shot at night in a walled fortress courtyard lit by burning stables, thousands of raindrops hanging motionless in the air, red with firelight, wet cobbles, smoke standing still. In the middle, among the frozen drops, stands Imoryn, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists. Facing her across the yard, a dark line of soldiers with winged helmets. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
    "video": "She walks forward and lifts both hands. The motionless drops shiver and begin to glow around her fingers. The camera circles her quickly. Nobody speaks. Natural sounds only, no music, no subtitles. One continuous shot on a heavy studio dolly, slow and smooth, no zoom, no camera shake. Buildings, cranes and machines stay solid and still unless described. Realistic weight, 1970s fantasy film. Keep the exact look of the first frame.",
    "debut": 21.54
   },
@@ -187,11 +187,11 @@
    "garder": 2.3,
    "mode": "move",
    "joindre": [
-    "Ilmiril"
+    "Imoryn"
    ],
    "son": "Silence, then a blast like a thunderclap.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Close-up at night, fire behind. Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists, arms spread wide, eyes shining, surrounded by thousands of glowing red drops of rain hanging motionless in the air. Behind the drops, the blurred golden shields of soldiers. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Close-up at night, fire behind. Imoryn, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists, arms spread wide, eyes shining, surrounded by thousands of glowing red drops of rain hanging motionless in the air. Behind the drops, the blurred golden shields of soldiers. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
    "video": "She slams her hands together. All the rain explodes outward in a white wave of steam that throws the soldiers off their feet. The camera is blown backward. Nobody speaks. Natural sounds only, no music, no subtitles. One continuous shot on a heavy studio dolly, slow and smooth, no zoom, no camera shake. Buildings, cranes and machines stay solid and still unless described. Realistic weight, 1970s fantasy film. Keep the exact look of the first frame.",
    "debut": 22.72
   },
@@ -202,13 +202,13 @@
    "garder": 2.3,
    "mode": "move",
    "joindre": [
-    "Titus",
+    "Aurel",
     "Dro’zhan",
-    "Ilmiril"
+    "Imoryn"
    ],
    "son": "The main rhythm starts, drums and low strings.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Wide shot at night in the rain. Three figures sprint down a muddy slope toward the camera: Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags; Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a torn grey prison tunic, rough trousers, bare feline feet, a thin tail; Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists. Right behind them a burning fortress wall is tilting outward. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Wide shot at night in the rain. Three figures sprint down a muddy slope toward the camera: Aurel, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags; Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a torn grey prison tunic, rough trousers, bare feline feet, a thin tail; Imoryn, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists. Right behind them a burning fortress wall is tilting outward. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
    "video": "They run for their lives as the whole wall crashes down behind them in a wave of fire and dust. The camera races backward in front of them. Nobody speaks. Natural sounds only, no music, no subtitles. One continuous shot on a heavy studio dolly, slow and smooth, no zoom, no camera shake. Buildings, cranes and machines stay solid and still unless described. Realistic weight, 1970s fantasy film. Keep the exact look of the first frame.",
    "debut": 25.0
   },
@@ -232,11 +232,11 @@
    "garder": 1.1,
    "mode": "move",
    "joindre": [
-    "Titus"
+    "Aurel"
    ],
    "son": "A shout, a long fall, a crash.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Low angle before dawn between two cliffs. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags, high on a ledge, his back against a boulder as big as a cart, legs straining. Below, soldiers with torches run into the narrow passage. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Low angle before dawn between two cliffs. Aurel, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags, high on a ledge, his back against a boulder as big as a cart, legs straining. Below, soldiers with torches run into the narrow passage. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
    "video": "He pushes with a shout. The boulder tips, falls and shatters across the passage, and the soldiers leap back in the dust. The camera falls with the stone. Nobody speaks. Natural sounds only, no music, no subtitles. One continuous shot on a heavy studio dolly, slow and smooth, no zoom, no camera shake. Buildings, cranes and machines stay solid and still unless described. Realistic weight, 1970s fantasy film. Keep the exact look of the first frame.",
    "debut": 28.39
   },
@@ -247,9 +247,9 @@
    "garder": 1.7,
    "mode": "move",
    "joindre": [
-    "Titus",
+    "Aurel",
     "Dro’zhan",
-    "Ilmiril"
+    "Imoryn"
    ],
    "son": "The great theme opens. Wind.",
    "dit": "",
@@ -355,9 +355,9 @@
    "garder": 1.2,
    "mode": "move",
    "joindre": [
-    "Titus",
+    "Aurel",
     "Dro’zhan",
-    "Ilmiril"
+    "Imoryn"
    ],
    "son": "Three deep notes from inside the walls.",
    "dit": "",
@@ -400,11 +400,11 @@
    "garder": 1.1,
    "mode": "move",
    "joindre": [
-    "Titus"
+    "Aurel"
    ],
    "son": "A roar of laughter.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot at night in a long tarred wooden shed hung with fishing nets and coils of rope, one narrow door, lanterns on hooks, benches and overturned boats. At a crowded supper table, Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip, a small boy asleep on his shoulder, fishermen on both sides raising their mugs. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot at night in a long tarred wooden shed hung with fishing nets and coils of rope, one narrow door, lanterns on hooks, benches and overturned boats. At a crowded supper table, Aurel, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip, a small boy asleep on his shoulder, fishermen on both sides raising their mugs. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
    "video": "Everybody bursts out laughing and mugs crash together. The big man tries not to laugh, and fails. The camera slides along the table. Nobody speaks. Natural sounds only, no music, no subtitles. One continuous shot on a heavy studio dolly, slow and smooth, no zoom, no camera shake. Buildings, cranes and machines stay solid and still unless described. Realistic weight, 1970s fantasy film. Keep the exact look of the first frame.",
    "debut": 43.71
   },
@@ -467,13 +467,13 @@
    "garder": 2.5,
    "mode": "move",
    "joindre": [
-    "Titus",
+    "Aurel",
     "Dro’zhan",
-    "Ilmiril"
+    "Imoryn"
    ],
-   "son": "The music stops. Only wind. Voice of ILMIRIL: “How do we stop a giant?”",
+   "son": "The music stops. Only wind. Voice of IMORYN: “How do we stop a giant?”",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot at dusk on a high rampart. Side by side in the wind stand Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip; Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green hooded coat too large for him; Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists. Red light falls on their faces. They look at a distant line of burning hills. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot at dusk on a high rampart. Side by side in the wind stand Aurel, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip; Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green hooded coat too large for him; Imoryn, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists. Red light falls on their faces. They look at a distant line of burning hills. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
    "video": "The feline creature slowly lifts his eyes, then his whole arm, and points a claw at the sky. The two others turn to look. The camera pushes in gently. Nobody speaks. Natural sounds only, no music, no subtitles. One continuous shot on a heavy studio dolly, slow and smooth, no zoom, no camera shake. Buildings, cranes and machines stay solid and still unless described. Realistic weight, 1970s fantasy film. Keep the exact look of the first frame.",
    "debut": 49.4
   },
@@ -497,11 +497,11 @@
    "garder": 2.5,
    "mode": "move",
    "joindre": [
-    "Titus"
+    "Aurel"
    ],
    "son": "Wind. A beat of silence after the line.",
    "dit": "The big man says: “That’s the moon.”",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Close-up at dusk. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip, wind in his cloak, red moonlight on one side of his face, looking up with his mouth slightly open, dark mountains behind him. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Close-up at dusk. Aurel, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip, wind in his cloak, red moonlight on one side of his face, looking up with his mouth slightly open, dark mountains behind him. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
    "video": "He stares at the sky, then slowly turns his head toward someone beside him, appalled, and speaks flatly. The camera holds very close. Spoken in English, lips in sync. The big man says: “That’s the moon.” Natural sounds only, no music, no subtitles. One continuous shot on a heavy studio dolly, slow and smooth, no zoom, no camera shake. Buildings, cranes and machines stay solid and still unless described. Realistic weight, 1970s fantasy film. Keep the exact look of the first frame.",
    "debut": 54.4
   },
@@ -592,11 +592,11 @@
    "garder": 2.3,
    "mode": "move",
    "joindre": [
-    "Titus"
+    "Aurel"
    ],
-   "son": "Fire, one long roar from TITUS.",
+   "son": "Fire, one long roar from AUREL.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Low angle inside a long tarred wooden shed burning from end to end beside a dock, one heavy plank door jammed in its frame, black smoke and rain of sparks. In the doorway, Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip, his back braced against the heavy burning door, holding it open with his whole body, cloak smoking. Terrified townspeople crowd toward him. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Low angle inside a long tarred wooden shed burning from end to end beside a dock, one heavy plank door jammed in its frame, black smoke and rain of sparks. In the doorway, Aurel, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip, his back braced against the heavy burning door, holding it open with his whole body, cloak smoking. Terrified townspeople crowd toward him. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
    "video": "He screams with effort as men, women and children rush out under his arm. Burning beams crash down behind them. The camera is carried out with the crowd. Nobody speaks. Natural sounds only, no music, no subtitles. One continuous shot on a heavy studio dolly, slow and smooth, no zoom, no camera shake. Buildings, cranes and machines stay solid and still unless described. Realistic weight, 1970s fantasy film. Keep the exact look of the first frame.",
    "debut": 64.28
   },
@@ -622,11 +622,11 @@
    "garder": 1.7,
    "mode": "move",
    "joindre": [
-    "Ilmiril"
+    "Imoryn"
    ],
    "son": "A crackle of ice, then a burst of metal and glass.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot in a black brass hall. Ilmiril, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists, her bare palm pressed flat against the glowing round boiler of a brass soldier twice her height, its blade raised above her head. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot in a black brass hall. Imoryn, a tall slender elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists, her bare palm pressed flat against the glowing round boiler of a brass soldier twice her height, its blade raised above her head. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
    "video": "White frost shoots from her hand over the whole machine. The fire in its chest dies, it freezes in mid-blow, and it shatters. The camera circles her through the flying ice. Nobody speaks. Natural sounds only, no music, no subtitles. One continuous shot on a heavy studio dolly, slow and smooth, no zoom, no camera shake. Buildings, cranes and machines stay solid and still unless described. Realistic weight, 1970s fantasy film. Keep the exact look of the first frame.",
    "debut": 67.7
   },
@@ -676,11 +676,11 @@
    "garder": 1.2,
    "mode": "move",
    "joindre": [
-    "Titus"
+    "Aurel"
    ],
    "son": "Steel on steel.",
    "dit": "",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot on the open brass deck of a small flying ship, a railing of faintly glowing glass panes, two hatches, ropes, black sky and hard stars all round. Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, a leather loop strapped round his left hand, two fingers missing, sword drawn, facing a seven-foot demon captain with charcoal skin cracked with dull red light, two short backswept horns, calm yellow eyes and jagged black armor, a long notched sword held point down, who has just stepped over the rail. Winged shapes whirl around them against the stars, blue light under the glass. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium shot on the open brass deck of a small flying ship, a railing of faintly glowing glass panes, two hatches, ropes, black sky and hard stars all round. Aurel, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, a leather loop strapped round his left hand, two fingers missing, sword drawn, facing a seven-foot demon captain with charcoal skin cracked with dull red light, two short backswept horns, calm yellow eyes and jagged black armor, a long notched sword held point down, who has just stepped over the rail. Winged shapes whirl around them against the stars, blue light under the glass. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
    "video": "The demon swings his great sword. The big man catches it on his own blade, sparks burst, and he is driven to one knee. The camera whirls round the clash. Nobody speaks. Natural sounds only, no music, no subtitles. One continuous shot on a heavy studio dolly, slow and smooth, no zoom, no camera shake. Buildings, cranes and machines stay solid and still unless described. Realistic weight, 1970s fantasy film. Keep the exact look of the first frame.",
    "debut": 74.5
   },
@@ -745,9 +745,9 @@
    "garder": 1.1,
    "mode": "move",
    "joindre": [
-    "Titus",
+    "Aurel",
     "Dro’zhan",
-    "Ilmiril"
+    "Imoryn"
    ],
    "son": "Metal howling, one scream.",
    "dit": "",
@@ -775,9 +775,9 @@
    "garder": 4,
    "mode": "move",
    "joindre": [
-    "Titus",
+    "Aurel",
     "Dro’zhan",
-    "Ilmiril"
+    "Imoryn"
    ],
    "son": "Complete silence. One breath.",
    "dit": "",
@@ -804,12 +804,12 @@
    "garder": 4.5,
    "mode": "move",
    "joindre": [
-    "Titus",
+    "Aurel",
     "Dro’zhan"
    ],
-   "son": "Voice of TITUS, before the answer: “You know how to fly this?” Then a scream, cut short.",
+   "son": "Voice of AUREL, before the answer: “You know how to fly this?” Then a scream, cut short.",
    "dit": "The feline creature says only: “No.”",
-   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium two-shot in a round glass and brass cabin at the bow of a ship, a wooden wheel, a star chart in a frame, leather straps on the wall, red moonlight. At the wheel, Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green coat with a blanket knotted round his shoulders, red ash in his fur, both hands on the spokes, staring ahead. Strapped to the wall beside him, Titus, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, a leather loop strapped round his left hand, two fingers missing, turned toward him with deep suspicion. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
+   "image": "Keep the faces exactly as in the attached reference pictures. One single film still, 16:9, no text, no frame, no split screen. Medium two-shot in a round glass and brass cabin at the bow of a ship, a wooden wheel, a star chart in a frame, leather straps on the wall, red moonlight. At the wheel, Dro’zhan, a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, wearing a patched dark green coat with a blanket knotted round his shoulders, red ash in his fur, both hands on the spokes, staring ahead. Strapped to the wall beside him, Aurel, a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, a leather loop strapped round his left hand, two fingers missing, turned toward him with deep suspicion. Exactly the same look as the attached picture of the giant brass hand: a real photograph from a fantasy film set in 1977, real miniatures, real costumes and real smoke, one hard cold light from behind and a few weak orange lamps, half of the frame in deep black, dull oxidized green-brown brass, faded colors, low contrast, soft vintage anamorphic lens, coarse film grain. Not digital art, not a video game, not a 3D render.",
    "video": "The feline creature takes a long look at the wheel, then answers simply. The big man shuts his eyes. The floor drops, everything flies up to the ceiling. The camera tips over. Cut to black. Spoken in English, lips in sync. The feline creature says only: “No.” Natural sounds only, no music, no subtitles. One continuous shot on a heavy studio dolly, slow and smooth, no zoom, no camera shake. Buildings, cranes and machines stay solid and still unless described. Realistic weight, 1970s fantasy film. Keep the exact look of the first frame.",
    "debut": 92.33
   }

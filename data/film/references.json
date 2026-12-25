@@ -1,24 +1,24 @@
 {
  "style": "Very dark fantasy feature film shot on grainy 35mm film stock around 1980. Bleak, haunted, menacing atmosphere. Hand-built studio sets, matte-painted skies, detailed miniatures, crawling ground fog, thick smoke, sparse torchlight, cold blue backlight. Practical latex creature makeup and animatronics, worn leather, rotting wool, tarnished blood-stained metal. Desaturated rust, ash and midnight-blue palette, crushed blacks, soft diffusion halos, anamorphic lens, slow deliberate camera. No digital look, no on-screen text.",
  "personnages": {
-  "TITUS_PRISON": {
-   "nom": "Titus, prisoner",
+  "AUREL_PRISON": {
+   "nom": "Aurel, prisoner",
    "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, barefoot in rags"
   },
-  "TITUS": {
-   "nom": "Titus",
+  "AUREL": {
+   "nom": "Aurel",
    "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a brown wool cloak over an old leather jerkin, a plain short sword at his hip"
   },
-  "TITUS_HAND": {
-   "nom": "Titus, wounded",
+  "AUREL_HAND": {
+   "nom": "Aurel, wounded",
    "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, brown wool cloak and leather jerkin, his left hand wrapped in stained linen with two fingers missing"
   },
-  "TITUS_MOON": {
-   "nom": "Titus on the moon",
+  "AUREL_MOON": {
+   "nom": "Aurel on the moon",
    "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, grey blankets tied over his leather jerkin with rope, red ash on his boots, a leather loop strapped round his left hand, two fingers missing"
   },
-  "TITUS_DOOR": {
-   "nom": "Titus, one year of peace",
+  "AUREL_DOOR": {
+   "nom": "Aurel, one year of peace",
    "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, now clean-shaven, in a plain clean white shirt and dark coat, a felt hat, two fingers missing from his healed left hand"
   },
   "DROZHAN_PRISON": {
@@ -37,20 +37,20 @@
    "nom": "Dro’zhan in the seat",
    "en": "a lean humanoid lynx of 34, complete head of a wild cat with a real muzzle, long whiskers, dark stripes on the forehead, slit yellow eyes, tall pointed ears, the left one torn, dirty tawny fur over his whole body, clawed hands, in a patched dark green coat, sitting small and upright in a worn stone seat, threads of red light around his wrists"
   },
-  "ILMIRIL_PRISON": {
-   "nom": "Ilmiril, prisoner",
+  "IMORYN_PRISON": {
+   "nom": "Imoryn, prisoner",
    "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, iron cuffs on raw wrists"
   },
-  "ILMIRIL_FREE": {
-   "nom": "Ilmiril, out of her irons",
+  "IMORYN_FREE": {
+   "nom": "Imoryn, out of her irons",
    "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair hanging loose, wearing a torn grey prison shift, raw red marks around both bare wrists"
   },
-  "ILMIRIL": {
-   "nom": "Ilmiril",
+  "IMORYN": {
+   "nom": "Imoryn",
    "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a tight braid, wearing a dark blue travelling cloak buttoned to the throat, healing marks on her wrists"
   },
-  "ILMIRIL_MOON": {
-   "nom": "Ilmiril on the moon",
+  "IMORYN_MOON": {
+   "nom": "Imoryn on the moon",
    "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and ash-blond hair in a loosened braid, wearing a dark blue cloak grey with frost, burned palms, red ash on the hem"
   },
   "AMMAR": {
@@ -205,12 +205,12 @@
    "nom": "Calion",
    "en": "a tall gangling High Elf youth of twenty with golden skin, long pointed ears, messy ash-blond hair and a borrowed coat too short in the sleeves"
   },
-  "TITUS_BOOTS": {
-   "nom": "Titus, first nights out",
+  "AUREL_BOOTS": {
+   "nom": "Aurel, first nights out",
    "en": "a big heavy-shouldered human man of 45 with a broken nose, grey stubble, cropped iron-grey hair and tired pale eyes, wearing a filthy grey prison tunic, scuffed old army boots and a plain short sword on a rope belt"
   },
-  "ILMIRIL_CLOAK": {
-   "nom": "Ilmiril, first nights out",
+  "IMORYN_CLOAK": {
+   "nom": "Imoryn, first nights out",
    "en": "a tall slender High Elf woman who looks 30, with pale golden skin, long pointed ears, sharp cheekbones and loose ash-blond hair, a dark blue cloak over a torn grey prison shift, raw red wrists"
   },
   "WOUNDED_MEN": {
@@ -265,12 +265,12 @@
    "nom": "The eleven neighbors",
    "en": "eleven plain human townspeople of all ages squeezed round one long kitchen table, a very old man with a white beard, a mother with a small child on her lap, working clothes, soup bowls, elbows touching"
   },
-  "TITUS_HOME": {
-   "nom": "Titus, in the other life",
+  "AUREL_HOME": {
+   "nom": "Aurel, in the other life",
    "en": "a big heavy-shouldered human man of 45 with a broken nose, clean-shaven, cropped iron-grey hair and rested pale eyes, in a clean brown wool shirt, both hands whole with all ten fingers"
   },
-  "TITUS_MOTHER": {
-   "nom": "The mother of Titus",
+  "AUREL_MOTHER": {
+   "nom": "The mother of Aurel",
    "en": "a small stout human woman of 70 with a red face, white hair in a bun and a blue apron, a round loaf held against her chest"
   },
   "CALION_ASLEEP": {

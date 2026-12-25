@@ -38,10 +38,10 @@ What happened to the mouse?
 @AUDE
 She wouldn’t say.
 
-[Medium shot, static, 10s] Titus stands behind them in the passage, tying a coil of rope across his chest with one good hand.
-> Medium shot, static. {TITUS_MOON} stands behind them in the passage, tying a coil of rope across his chest with one good hand, in {HOPE_HATCH}. Slow red dust, cold blue rim light, uneasy wonder.
+[Medium shot, static, 10s] Aurel stands behind them in the passage, tying a coil of rope across his chest with one good hand.
+> Medium shot, static. {AUREL_MOON} stands behind them in the passage, tying a coil of rope across his chest with one good hand, in {HOPE_HATCH}. Slow red dust, cold blue rim light, uneasy wonder.
 
-@TITUS
+@AUREL
 How long does it burn?
 
 @AUDE (off)
@@ -92,10 +92,10 @@ Did you see? Did you see how high that was?
 @DRO’ZHAN (off)
 We saw.
 
-[Two-shot, static, 5s] Titus kneels by Irius and feels the ankle through the sock.
-> Two-shot, static. {TITUS_MOON} kneels by {IRIUS} and feels the ankle through the sock, in {HOPE_HATCH}. Slow red dust, cold blue rim light, uneasy wonder. Shallow focus, the eyes do the work.
+[Two-shot, static, 5s] Aurel kneels by Irius and feels the ankle through the sock.
+> Two-shot, static. {AUREL_MOON} kneels by {IRIUS} and feels the ankle through the sock, in {HOPE_HATCH}. Slow red dust, cold blue rim light, uneasy wonder. Shallow focus, the eyes do the work.
 
-@TITUS
+@AUREL
 It isn’t broken.
 
 @IRIUS
@@ -107,10 +107,10 @@ I wouldn’t mind if it was.
 @TIBERIUS
 You can see nearly all of it from here, sir.
 
-[Medium close-up, static, 4s] Titus looks at the ridge, then at the old man’s foot.
-> Medium close-up, static. {TITUS_MOON} looks at the ridge, then at the old man’s foot, in {HOPE_HATCH}. Hard blue light on one side, black shadow on the other, perfect silence. Face slightly off center, deep shadow behind.
+[Medium close-up, static, 4s] Aurel looks at the ridge, then at the old man’s foot.
+> Medium close-up, static. {AUREL_MOON} looks at the ridge, then at the old man’s foot, in {HOPE_HATCH}. Hard blue light on one side, black shadow on the other, perfect silence. Face slightly off center, deep shadow behind.
 
-@TITUS
+@AUREL
 I could carry you. You’d weigh nothing.
 
 [Medium close-up, static, 7s] Irius shakes his head, already settled on his stool with his foot on a bag.
@@ -125,19 +125,19 @@ No, no. I’d use up your lantern. I breathe a great deal when I’m happy.
 @IRIUS
 It’s tomorrow night, you know. The dark. Three nights of it, and that giant can walk for all three. So there’s only today.
 
-[Medium shot, static, 11s] Ilmiril comes down to them, holding a small lead casket flat in both hands.
-> Medium shot, static. {ILMIRIL_MOON} comes down to them, holding {LEAD_BOX} flat in both hands, in {HOPE_HATCH}. Hard blue light on one side, black shadow on the other, perfect silence. The background falls away into darkness.
+[Medium shot, static, 11s] Imoryn comes down to them, holding a small lead casket flat in both hands.
+> Medium shot, static. {IMORYN_MOON} comes down to them, holding {LEAD_BOX} flat in both hands, in {HOPE_HATCH}. Hard blue light on one side, black shadow on the other, perfect silence. The background falls away into darkness.
 
-@ILMIRIL
+@IMORYN
 The door is under that ridge?
 
 @IRIUS (off)
 The book says under. A door, and then a sort of well, and the machine’s at the bottom.
 
-[Medium close-up, static, 8s] Titus tightens the rope on his shoulder.
-> Medium close-up, static. {TITUS_MOON} tightens the rope on his shoulder, in {HOPE_HATCH}. Slow red dust, cold blue rim light, uneasy wonder. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+[Medium close-up, static, 8s] Aurel tightens the rope on his shoulder.
+> Medium close-up, static. {AUREL_MOON} tightens the rope on his shoulder, in {HOPE_HATCH}. Slow red dust, cold blue rim light, uneasy wonder. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
-@TITUS
+@AUREL
 And we put the stone in it.
 
 @IRIUS (off)
@@ -158,21 +158,21 @@ You want to know about the pebbles.
 @IRIUS
 I’ve been guessing for twenty years.
 
-[Close-up, low angle, static, 8s] Titus steps off the plank, tilts his head back, and sees the world straight above him. He puts his good hand on top of his head and leaves it there.
-> Close-up, low angle. {TITUS_MOON} tilts his head back on {MOON_PLAIN}, looking straight up, blue light washing over his tired face, one hand resting on his own cropped hair. Stars, silence, a man undone by the sight.
+[Close-up, low angle, static, 8s] Aurel steps off the plank, tilts his head back, and sees the world straight above him. He puts his good hand on top of his head and leaves it there.
+> Close-up, low angle. {AUREL_MOON} tilts his head back on {MOON_PLAIN}, looking straight up, blue light washing over his tired face, one hand resting on his own cropped hair. Stars, silence, a man undone by the sight.
 
-[Wide shot, static, 10s] Titus, Dro’zhan and Ilmiril walk away in a line, each step carrying them a little too far. Three others follow in the same round patch of light.
-> Wide shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} walk in line across {MOON_PLAIN} inside a round bubble of lantern light, each step carrying them a little too far, three more figures behind. Red ash rising slowly, dread and beauty.
+[Wide shot, static, 10s] Aurel, Dro’zhan and Imoryn walk away in a line, each step carrying them a little too far. Three others follow in the same round patch of light.
+> Wide shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IMORYN_MOON} walk in line across {MOON_PLAIN} inside a round bubble of lantern light, each step carrying them a little too far, three more figures behind. Red ash rising slowly, dread and beauty.
 
 ## 2. EXT. THE FOOTPRINTS. MORNING
 
-[Medium shot, slow tracking, 9s] Calara hops along beside Ilmiril with her eyes on the casket.
-> Medium shot, slow tracking. {CALARA} hops along beside {ILMIRIL_MOON} with her eyes on the casket, on {MOON_PLAIN}. Low white light raking across the ash, long shadows. The background falls away into darkness.
+[Medium shot, slow tracking, 9s] Calara hops along beside Imoryn with her eyes on the casket.
+> Medium shot, slow tracking. {CALARA} hops along beside {IMORYN_MOON} with her eyes on the casket, on {MOON_PLAIN}. Low white light raking across the ash, long shadows. The background falls away into darkness.
 
 @CALARA
 Flat! Keep it flat. It isn’t somebody’s lunch.
 
-@ILMIRIL
+@IMORYN
 It’s shut, Magister.
 
 @CALARA
@@ -190,22 +190,22 @@ Somebody’s been here.
 [Insert, static, 8s] Footprints in the ash. They are small, and bare.
 > Insert, static, high angle. {MOON_CHILDREN_PRINTS} in red ash, white lantern light sliding across them from one side, a larger shadow stopping at the edge. Total stillness, a shiver of recognition.
 
-[Medium shot, static, 5s] Titus crouches and lays his bad hand beside one of the prints.
-> Medium shot, static. {TITUS_MOON} crouches and lays his bad hand beside one of the prints, on {MOON_PLAIN}. Blue light from the world above, no wind, nothing moving. Held breath, small human scale.
+[Medium shot, static, 5s] Aurel crouches and lays his bad hand beside one of the prints.
+> Medium shot, static. {AUREL_MOON} crouches and lays his bad hand beside one of the prints, on {MOON_PLAIN}. Blue light from the world above, no wind, nothing moving. Held breath, small human scale.
 
-@TITUS
+@AUREL
 This morning, I’d say. The edges are sharp.
 
-[Medium close-up, static, 10s] Ilmiril turns her face from side to side, feeling for air on her skin.
-> Medium close-up, static. {ILMIRIL_MOON} turns her face from side to side, feeling for air on her skin, on {MOON_PLAIN}. White lantern light, black sky beyond it, blue rim light. Quiet natural acting, shallow focus.
+[Medium close-up, static, 10s] Imoryn turns her face from side to side, feeling for air on her skin.
+> Medium close-up, static. {IMORYN_MOON} turns her face from side to side, feeling for air on her skin, on {MOON_PLAIN}. White lantern light, black sky beyond it, blue rim light. Quiet natural acting, shallow focus.
 
-@ILMIRIL
+@IMORYN
 There’s no wind here. And it can’t rain.
 
 @VEDRAN (off)
 Then it might be a hundred years.
 
-@ILMIRIL
+@IMORYN
 It might be a thousand.
 
 [Medium close-up, static, 4s] Dro’zhan moves along beside the prints, bent double.
@@ -220,10 +220,10 @@ They’ve got no shoes on. They’re children.
 @DRO’ZHAN
 Look, he’s got both feet together. And then there’s nothing. And then he’s over there.
 
-[Two-shot, static, 8s] Titus paces it out next to Dro’zhan.
-> Two-shot, static. {TITUS_MOON} paces it out next to {DROZHAN_MOON}, on {MOON_PLAIN}. White lantern light, black sky beyond it, blue rim light. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+[Two-shot, static, 8s] Aurel paces it out next to Dro’zhan.
+> Two-shot, static. {AUREL_MOON} paces it out next to {DROZHAN_MOON}, on {MOON_PLAIN}. White lantern light, black sky beyond it, blue rim light. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
-@TITUS
+@AUREL
 Six. And that one’s seven.
 
 @DRO’ZHAN
@@ -235,16 +235,16 @@ They were jumping. They were seeing who could get farthest.
 @DRO’ZHAN
 That one sat down in it.
 
-[Medium shot, static, 4s] Ilmiril stands apart, over a pair of large prints side by side, pressed deep.
-> Medium shot, static. {ILMIRIL_MOON} stands apart, over a pair of large prints side by side, pressed deep, on {MOON_PLAIN}. Blue light from the world above, no wind, nothing moving. Held breath, small human scale.
+[Medium shot, static, 4s] Imoryn stands apart, over a pair of large prints side by side, pressed deep.
+> Medium shot, static. {IMORYN_MOON} stands apart, over a pair of large prints side by side, pressed deep, on {MOON_PLAIN}. Blue light from the world above, no wind, nothing moving. Held breath, small human scale.
 
-@ILMIRIL
+@IMORYN
 This one never moves at all.
 
-[Medium close-up, static, 8s] Titus looks at the big prints, and round at the edge of the lantern light.
-> Medium close-up, static. {TITUS_MOON} looks at the big prints, and round at the edge of the lantern light, on {MOON_PLAIN}. White lantern light, black sky beyond it, blue rim light.
+[Medium close-up, static, 8s] Aurel looks at the big prints, and round at the edge of the lantern light.
+> Medium close-up, static. {AUREL_MOON} looks at the big prints, and round at the edge of the lantern light, on {MOON_PLAIN}. White lantern light, black sky beyond it, blue rim light.
 
-@TITUS
+@AUREL
 That’s whoever had the lantern. They’d have to stay close to him.
 
 @VEDRAN (off)
@@ -274,25 +274,25 @@ No.
 [Wide shot, high angle, static, 9s] Beyond the last jump all the prints turn the same way. There are hundreds of them, one over another, a trodden path going up to a ridge.
 > Wide shot, high angle, static. {MOON_CHILDREN_PRINTS} merge into one deep trodden path climbing toward a dark ridge across {MOON_PLAIN}. Six tiny people and a lantern stand where it begins. Blue light, patience, old sorrow.
 
-[Medium shot, static, 10s] Titus walks a little way along the path with his eyes on the ground.
-> Medium shot, static. {TITUS_MOON} walks a little way along the path with his eyes on the ground, on {MOON_PLAIN}. Blue light from the world above, no wind, nothing moving. Held breath, small human scale.
+[Medium shot, static, 10s] Aurel walks a little way along the path with his eyes on the ground.
+> Medium shot, static. {AUREL_MOON} walks a little way along the path with his eyes on the ground, on {MOON_PLAIN}. Blue light from the world above, no wind, nothing moving. Held breath, small human scale.
 
-@TITUS
+@AUREL
 That isn’t playing. It’s the same feet. Up, and back, and up.
 
 @DRO’ZHAN (off)
 Every day?
 
-@TITUS
+@AUREL
 Look at it. It’s worn down.
 
-[Medium close-up, static, 5s] Ilmiril looks at the bare black ridge.
-> Medium close-up, static. {ILMIRIL_MOON} looks at the bare black ridge, on {MOON_PLAIN}. White lantern light, black sky beyond it, blue rim light. Quiet natural acting, shallow focus. The background falls away into darkness.
+[Medium close-up, static, 5s] Imoryn looks at the bare black ridge.
+> Medium close-up, static. {IMORYN_MOON} looks at the bare black ridge, on {MOON_PLAIN}. White lantern light, black sky beyond it, blue rim light. Quiet natural acting, shallow focus. The background falls away into darkness.
 
-@ILMIRIL
+@IMORYN
 What’s up there?
 
-@TITUS (off)
+@AUREL (off)
 Nothing. You’d see a long way.
 
 [Medium close-up, static, 4s] Dro’zhan turns round to see what they would have been looking at. The blue world is behind him, and nothing else.
@@ -318,10 +318,10 @@ I have noticed.
 [Wide shot, static, 8s] Behind him the ground stops. The drop goes straight down into a crater as wide as a county.
 > Wide shot, static. {DROZHAN_MOON} crouches tiny on the crest of {CRATER_RIDGE}, an immense black crater opening at his back, its far wall lost in shadow. Stars, vertigo, no sound.
 
-[Two-shot, static, 4s] Titus stands on the last stone, the rope on his shoulder, and holds out his good hand to Vedran.
-> Two-shot, static. {TITUS_MOON} stands on the last stone, the rope on his shoulder, and holds out his good hand to {VEDRAN}, on {CRATER_RIDGE}. Cold blue light, red dust hanging over the drop.
+[Two-shot, static, 4s] Aurel stands on the last stone, the rope on his shoulder, and holds out his good hand to Vedran.
+> Two-shot, static. {AUREL_MOON} stands on the last stone, the rope on his shoulder, and holds out his good hand to {VEDRAN}, on {CRATER_RIDGE}. Cold blue light, red dust hanging over the drop.
 
-@TITUS
+@AUREL
 Here.
 
 @VEDRAN
@@ -331,13 +331,13 @@ Thank you. I can manage.
 > Insert, static. An embroidered grey shoe steps on the edge of a loose red stone on {CRATER_RIDGE} and slides off it, a few grains of ash floating up. Blue light, a very small mistake.
 
 [Two-shot, handheld, 6s] Vedran pushes the offered hand away from him, out of pride. The push lifts him off the ground.
-> Two-shot, handheld. {VEDRAN}, on {CRATER_RIDGE}, pushes away the open hand of {TITUS_MOON} and the push itself sends him gently backward into the air, robe floating. Blue light, no sound, disbelief.
+> Two-shot, handheld. {VEDRAN}, on {CRATER_RIDGE}, pushes away the open hand of {AUREL_MOON} and the push itself sends him gently backward into the air, robe floating. Blue light, no sound, disbelief.
 
 [Wide shot, static, 9s] Vedran drifts away backward over the drop, quite slowly, with his arms a little open. He understands what is happening to him. He does not call out.
 > Wide shot, static. {VEDRAN} floats backward over the black gulf of {CRATER_RIDGE}, robe spreading, arms half open, eyes on the camera. Behind him the hazy edge of the lantern’s air, then stars. Terrible slowness.
 
-[Medium shot, handheld, 6s] Titus already has the rope off his shoulder. He does not look at it. He throws.
-> Medium shot, handheld. {TITUS_MOON} already has the rope off his shoulder. He does not look at it. He throws, on {CRATER_RIDGE}. Lantern light from below, a black drop beyond the edge.
+[Medium shot, handheld, 6s] Aurel already has the rope off his shoulder. He does not look at it. He throws.
+> Medium shot, handheld. {AUREL_MOON} already has the rope off his shoulder. He does not look at it. He throws, on {CRATER_RIDGE}. Lantern light from below, a black drop beyond the edge.
 
 [Wide shot, static, 7s] The rope goes out over the drop, uncurling, taking its time.
 > Wide shot, static. A long pale rope uncoils slowly through empty space from {CRATER_RIDGE} toward a small robed figure drifting among the stars, its frayed end just ahead of his fingers. Silence, breath held.
@@ -345,19 +345,19 @@ Thank you. I can manage.
 [Extreme close-up, static, 5s] Grey fingers close on the frayed end.
 > Extreme close-up, static. Long ash-grey fingers close round the frayed end of a rope against a black starry sky, the edge of a lantern’s haze passing behind the wrist. Blue light, a grip that will not open.
 
-[Medium shot, handheld, 7s] Titus hauls him in hand over hand, the rope wound round his bad wrist, and Ilmiril holds on to the back of his jerkin.
-> Medium shot, handheld. {TITUS_MOON} hauls him in hand over hand, the rope wound round his bad wrist, and {ILMIRIL_MOON} holds on to the back of his jerkin, on {CRATER_RIDGE}. Lantern light from below, a black drop beyond the edge.
+[Medium shot, handheld, 7s] Aurel hauls him in hand over hand, the rope wound round his bad wrist, and Imoryn holds on to the back of his jerkin.
+> Medium shot, handheld. {AUREL_MOON} hauls him in hand over hand, the rope wound round his bad wrist, and {IMORYN_MOON} holds on to the back of his jerkin, on {CRATER_RIDGE}. Lantern light from below, a black drop beyond the edge.
 
 [Medium shot, static, 8s] Vedran sits on a stone where they have put him. He lifts his hands and watches his own fingers shake.
 > Medium shot, static. {VEDRAN} sits on a stone where they have put him. He lifts his hands and watches his own fingers shake, on {CRATER_RIDGE}. Blue light on wet eyes, hard stars.
 
-[Two-shot, static, 7s] Titus sits down beside Vedran and coils the rope.
-> Two-shot, static. {TITUS_MOON} sits down beside {VEDRAN} and coils the rope, on {CRATER_RIDGE}. Cold blue light, red dust hanging over the drop. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+[Two-shot, static, 7s] Aurel sits down beside Vedran and coils the rope.
+> Two-shot, static. {AUREL_MOON} sits down beside {VEDRAN} and coils the rope, on {CRATER_RIDGE}. Cold blue light, red dust hanging over the drop. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 @VEDRAN
 I pushed your hand away.
 
-@TITUS
+@AUREL
 Yes.
 
 @VEDRAN
@@ -369,7 +369,7 @@ I thought, it’s one step.
 @VEDRAN
 I have a daughter.
 
-@TITUS (off)
+@AUREL (off)
 All right.
 
 [Medium close-up, static, 9s] Vedran is speaking to the crater more than to anybody.
@@ -387,19 +387,19 @@ Nobody’s writing it down.
 @VEDRAN (off)
 I asked for it to be written. As it happened.
 
-[Two-shot, static, 4s] Titus ties off the coil and hangs it back on his shoulder. Vedran is looking at him.
-> Two-shot, static. {TITUS_MOON} ties off the coil and hangs it back on his shoulder. {VEDRAN} is looking at him, on {CRATER_RIDGE}. Lantern light from below, a black drop beyond the edge.
+[Two-shot, static, 4s] Aurel ties off the coil and hangs it back on his shoulder. Vedran is looking at him.
+> Two-shot, static. {AUREL_MOON} ties off the coil and hangs it back on his shoulder. {VEDRAN} is looking at him, on {CRATER_RIDGE}. Lantern light from below, a black drop beyond the edge.
 
 @VEDRAN
 You didn’t stop to think.
 
-@TITUS
+@AUREL
 No.
 
-[Close-up, static, 4s] Titus has the cut end of the rope in his fingers. It is the one that broke yesterday.
-> Close-up, static. {TITUS_MOON} rolls the frayed, broken end of a rope between finger and thumb, staring down at the torn strands, on {CRATER_RIDGE}. Blue light on wet eyes, hard stars. The background falls away into darkness.
+[Close-up, static, 4s] Aurel has the cut end of the rope in his fingers. It is the one that broke yesterday.
+> Close-up, static. {AUREL_MOON} rolls the frayed, broken end of a rope between finger and thumb, staring down at the torn strands, on {CRATER_RIDGE}. Blue light on wet eyes, hard stars. The background falls away into darkness.
 
-@TITUS
+@AUREL
 I did yesterday.
 
 [Medium close-up, static, 10s] Dro’zhan cannot stand it, and looks for something else to talk about. He leans out over the plain side.
@@ -408,7 +408,7 @@ I did yesterday.
 @DRO’ZHAN
 There’s something straight down there.
 
-@ILMIRIL (off)
+@IMORYN (off)
 Where?
 
 @DRO’ZHAN
@@ -419,22 +419,22 @@ At the bottom of the rocks. There isn’t anything straight here. That’s strai
 
 ## 4. EXT. THE BURIED DOOR. INT. THE GUARDS’ CORRIDOR. DAY
 
-[Medium shot, static, 8s] Titus and Dro’zhan are on their knees, throwing ash away behind them with both arms. It takes a long time to land.
-> Medium shot, static. {TITUS_MOON} and {DROZHAN_MOON} are on their knees, throwing ash away behind them with both arms. It takes a long time to land, at {BURIED_DOOR}. Blue glow from the carved lines, ash on every sleeve.
+[Medium shot, static, 8s] Aurel and Dro’zhan are on their knees, throwing ash away behind them with both arms. It takes a long time to land.
+> Medium shot, static. {AUREL_MOON} and {DROZHAN_MOON} are on their knees, throwing ash away behind them with both arms. It takes a long time to land, at {BURIED_DOOR}. Blue glow from the carved lines, ash on every sleeve.
 
-[Medium shot, static, 4s] Ilmiril kneels at the lintel with the lead casket and opens the lid a crack. The two moons carved in the stone light up blue.
-> Medium shot, static. {ILMIRIL_MOON} kneels at the lintel with the lead casket and opens the lid a crack. The two moons carved in the stone light up blue, at {BURIED_DOOR}. Hard side light, long shadows on the cliff.
+[Medium shot, static, 4s] Imoryn kneels at the lintel with the lead casket and opens the lid a crack. The two moons carved in the stone light up blue.
+> Medium shot, static. {IMORYN_MOON} kneels at the lintel with the lead casket and opens the lid a crack. The two moons carved in the stone light up blue, at {BURIED_DOOR}. Hard side light, long shadows on the cliff.
 
-@ILMIRIL
+@IMORYN
 It knows the stone.
 
-[Medium close-up, static, 7s] Ilmiril brings the box a little nearer. The light jumps, and throws her shadow up the cliff.
-> Medium close-up, static. {ILMIRIL_MOON} brings the box a little nearer. The light jumps, and throws her shadow up the cliff, at {BURIED_DOOR}. White lantern light on red stone, black sky behind.
+[Medium close-up, static, 7s] Imoryn brings the box a little nearer. The light jumps, and throws her shadow up the cliff.
+> Medium close-up, static. {IMORYN_MOON} brings the box a little nearer. The light jumps, and throws her shadow up the cliff, at {BURIED_DOOR}. White lantern light on red stone, black sky behind.
 
 @SILENE (off)
 Shut that!
 
-@ILMIRIL
+@IMORYN
 It’s opening.
 
 @SILENE (off)
@@ -449,13 +449,13 @@ The inspector said he’d leave the same evening as us. I’d sooner not wave to
 [Insert, static, 6s] The lid closes. The two moons go dull.
 > Insert, static. Burned golden hands close the lid of {LEAD_BOX} in front of two moons carved in stone at {BURIED_DOOR}, and the blue glow in the grooves sinks to almost nothing. Red ash, caution.
 
-[Two-shot, static, 8s] Ilmiril puts one finger in the groove. Dro’zhan holds up the lantern for her.
-> Two-shot, static. {ILMIRIL_MOON} puts one finger in the groove. {DROZHAN_MOON} holds up the lantern for her, at {BURIED_DOOR}. White lantern light on red stone, black sky behind. Nobody poses, long lens, soft grain.
+[Two-shot, static, 8s] Imoryn puts one finger in the groove. Dro’zhan holds up the lantern for her.
+> Two-shot, static. {IMORYN_MOON} puts one finger in the groove. {DROZHAN_MOON} holds up the lantern for her, at {BURIED_DOOR}. White lantern light on red stone, black sky behind. Nobody poses, long lens, soft grain.
 
 @DRO’ZHAN
 Do the big one first. She comes up first.
 
-@ILMIRIL
+@IMORYN
 Always?
 
 @DRO’ZHAN
@@ -467,8 +467,8 @@ Every night of my life.
 [Wide shot, static, 8s] The stone door swings inward. Ash pours past their boots into the dark.
 > Wide shot, static. {BURIED_DOOR} swings inward without a sound, red ash streaming over the sill into blackness, a few small figures and a white lantern waiting in front of it. Dread, invitation.
 
-[Wide shot, static, 8s] A sloping corridor. There is a pit cut across it from wall to wall, and another beyond it. Titus steps over the first as one steps over a gutter.
-> Wide shot, static. A sloping corridor. There is a pit cut across it from wall to wall, and another beyond it. {TITUS_MOON} steps over the first as one steps over a gutter, in {GUARDS_CORRIDOR}. One white lantern, darkness below.
+[Wide shot, static, 8s] A sloping corridor. There is a pit cut across it from wall to wall, and another beyond it. Aurel steps over the first as one steps over a gutter.
+> Wide shot, static. A sloping corridor. There is a pit cut across it from wall to wall, and another beyond it. {AUREL_MOON} steps over the first as one steps over a gutter, in {GUARDS_CORRIDOR}. One white lantern, darkness below.
 
 [Medium shot, static, 7s] Dro’zhan jumps the pit too hard, hits his head on the ceiling, and comes down holding it.
 > Medium shot, static. {DROZHAN_MOON} jumps the pit too hard, hits his head on the ceiling, and comes down holding it, in {GUARDS_CORRIDOR}. Lantern light on old stone, dust hanging. The background falls away into darkness.
@@ -482,7 +482,7 @@ Every night of my life.
 @DRO’ZHAN
 There’s nobody in them.
 
-@TITUS (off)
+@AUREL (off)
 I can see that.
 
 [Medium shot, static, 8s] The two suits have seen the light. They stop. The two lances come down and cross. Behind the round glass of the helmets there is only mist.
@@ -491,40 +491,40 @@ I can see that.
 [Close-up, static, 6s] A hollow voice comes out of the glass. It says four words, and waits, and says the same four words again.
 > Close-up, static. A round glass helmet full of blue mist fills the frame in {GUARDS_CORRIDOR}, the mist trembling in time with a hollow voice, a tiny reflected lantern on the glass. Patience, dread.
 
-[Two-shot, static, 11s] Ilmiril and Titus stand in front of the lances.
-> Two-shot, static. {ILMIRIL_MOON} and {TITUS_MOON} stand in front of the lances, in {GUARDS_CORRIDOR}. One white lantern, darkness below. Quiet natural acting, shallow focus. The background falls away into darkness. Shallow focus, the eyes do the work.
+[Two-shot, static, 11s] Imoryn and Aurel stand in front of the lances.
+> Two-shot, static. {IMORYN_MOON} and {AUREL_MOON} stand in front of the lances, in {GUARDS_CORRIDOR}. One white lantern, darkness below. Quiet natural acting, shallow focus. The background falls away into darkness. Shallow focus, the eyes do the work.
 
-@ILMIRIL
+@IMORYN
 It’s a question. It’s the same one each time.
 
-@TITUS
+@AUREL
 What does he want?
 
-@ILMIRIL
+@IMORYN
 It’s very old. It’s something like, who comes instead.
 
-[Medium close-up, static, 4s] Titus lifts the lantern higher. There is writing on one of the breastplates, half worn away.
-> Medium close-up, static. {TITUS_MOON} lifts the lantern higher. There is writing on one of the breastplates, half worn away, in {GUARDS_CORRIDOR}. Lantern light on old stone, dust hanging. The background falls away into darkness.
+[Medium close-up, static, 4s] Aurel lifts the lantern higher. There is writing on one of the breastplates, half worn away.
+> Medium close-up, static. {AUREL_MOON} lifts the lantern higher. There is writing on one of the breastplates, half worn away, in {GUARDS_CORRIDOR}. Lantern light on old stone, dust hanging. The background falls away into darkness.
 
-@TITUS
+@AUREL
 Can you read that?
 
-[Insert, static, 5s] White light on the old silver. Ilmiril reads the letters one by one with her finger in the air.
+[Insert, static, 5s] White light on the old silver. Imoryn reads the letters one by one with her finger in the air.
 > Insert, static. Worn engraved letters on a dented silver-grey breastplate in {GUARDS_CORRIDOR}, dust in every stroke, a long shadow finger moving along the line without touching it. White lantern light.
 
-@ILMIRIL (off)
+@IMORYN (off)
 Do not leave your post. Until... until relieved.
 
-[Close-up, static, 6s] Titus looks at the two empty helmets, and something in his face changes.
-> Close-up, static. {TITUS_MOON} looks from one empty round helmet to the other, his jaw loosening, his raised lantern sinking a few inches, in {GUARDS_CORRIDOR}. One white lantern, darkness below. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+[Close-up, static, 6s] Aurel looks at the two empty helmets, and something in his face changes.
+> Close-up, static. {AUREL_MOON} looks from one empty round helmet to the other, his jaw loosening, his raised lantern sinking a few inches, in {GUARDS_CORRIDOR}. One white lantern, darkness below. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
-@TITUS
+@AUREL
 They’re on watch.
 
 @DRO’ZHAN (off)
 Since when?
 
-@TITUS
+@AUREL
 Since somebody told them.
 
 [Medium shot, static, 7s] The four words again. Dro’zhan pulls his blanket straight, smooths the fur on his head, and steps up to the lances.
@@ -542,22 +542,22 @@ Good morning. Sorry we’re late. You’re relieved.
 [Wide shot, static, 9s] They sit down side by side against the wall, with their legs out in front of them. After that they are only metal.
 > Wide shot, static. Two empty suits of silver-grey armor sit side by side against the wall of {GUARDS_CORRIDOR}, helmets in their laps, legs stretched out like tired men, perfectly still. Settling dust, white lantern light, peace.
 
-[Two-shot, static, 7s] Dro’zhan and Titus look at them.
-> Two-shot, static. {DROZHAN_MOON} and {TITUS_MOON} look at them, in {GUARDS_CORRIDOR}. White light from behind, cold blue ahead. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+[Two-shot, static, 7s] Dro’zhan and Aurel look at them.
+> Two-shot, static. {DROZHAN_MOON} and {AUREL_MOON} look at them, in {GUARDS_CORRIDOR}. White light from behind, cold blue ahead. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 @DRO’ZHAN
 Is that all it was? You just say it?
 
-@TITUS
+@AUREL
 You just say it.
 
-[Medium shot, static, 6s] Titus picks up a lance that has fallen across the way and leans it on the wall, next to its owner.
-> Medium shot, static. {TITUS_MOON} picks up a lance that has fallen across the way and leans it on the wall, next to its owner, in {GUARDS_CORRIDOR}. One white lantern, darkness below. Quiet natural acting, shallow focus.
+[Medium shot, static, 6s] Aurel picks up a lance that has fallen across the way and leans it on the wall, next to its owner.
+> Medium shot, static. {AUREL_MOON} picks up a lance that has fallen across the way and leans it on the wall, next to its owner, in {GUARDS_CORRIDOR}. One white lantern, darkness below. Quiet natural acting, shallow focus.
 
-[Medium shot, static, 8s] There is a short sword in the belt of the nearer suit. Titus has had none since last night. He draws it out, and finds that he has to say something.
-> Medium shot, static. {TITUS_MOON} crouches in front of a seated empty suit of silver-grey armor in {GUARDS_CORRIDOR}, draws a plain old short sword from its belt and hesitates before the empty collar. White lantern light, dust, an awkward courtesy.
+[Medium shot, static, 8s] There is a short sword in the belt of the nearer suit. Aurel has had none since last night. He draws it out, and finds that he has to say something.
+> Medium shot, static. {AUREL_MOON} crouches in front of a seated empty suit of silver-grey armor in {GUARDS_CORRIDOR}, draws a plain old short sword from its belt and hesitates before the empty collar. White lantern light, dust, an awkward courtesy.
 
-@TITUS
+@AUREL
 Sorry. I’ve lost mine.
 
 ## 5. INT. THE OBSERVATORY, THE GREAT HALL. DAY
@@ -598,10 +598,10 @@ There he is.
 [Insert, static, 8s] South of a lake, a speck of brass, crossing the fields. It is moving. It covers a field at each step.
 > Insert, static. Deep inside {WORLD_IMAGE}, a tiny glint of brass crosses dark cloud-shadowed fields south of a lake, one field at a stride, a thread of smoke behind it. Blue light, cold dread.
 
-[Medium close-up, static, 6s] Ilmiril leans close.
-> Medium close-up, static. {ILMIRIL_MOON} leans close, in {OBSERVATORY}. Blue light sliding over the dome and the faces. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
+[Medium close-up, static, 6s] Imoryn leans close.
+> Medium close-up, static. {IMORYN_MOON} leans close, in {OBSERVATORY}. Blue light sliding over the dome and the faces. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
 
-@ILMIRIL
+@IMORYN
 There’s a village. It’s on fire. No, it isn’t. It’s doing both.
 
 [Insert, static, 8s] Beside the speck there is a village, with its roofs whole and smoke in its chimneys. The same village is there on top of it, burning. One of the two goes out. The one that is left is on fire.
@@ -613,13 +613,13 @@ There’s a village. It’s on fire. No, it isn’t. It’s doing both.
 @DRO’ZHAN
 That was the good one. That went out.
 
-[Two-shot, static, 12s] Calara answers Titus before he has asked.
-> Two-shot, static. {CALARA} shakes her head at {TITUS_MOON}, whose mouth is just opening, and holds up one burned palm to stop him, in {OBSERVATORY}. Blue light sliding over the dome and the faces. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+[Two-shot, static, 12s] Calara answers Aurel before he has asked.
+> Two-shot, static. {CALARA} shakes her head at {AUREL_MOON}, whose mouth is just opening, and holds up one burned palm to stop him, in {OBSERVATORY}. Blue light sliding over the dome and the faces. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
 @CALARA
 It’s what you had at your inn. The two nights. He goes by, and there’s two of everything, and then there’s one.
 
-@TITUS
+@AUREL
 And that’s what the moon stops.
 
 [Medium close-up, static, 10s] Calara traces with her finger a thread of gold light that goes from the red moon down to the blue world.
@@ -628,22 +628,22 @@ And that’s what the moon stops.
 @CALARA
 The moons hold it still. Like a boat on a rope. He rocks it. And where their light’s on him, he can’t.
 
-[Medium close-up, static, 4s] Titus looks at the big carved moon on its arm. It has only a thread of light left on its edge.
-> Medium close-up, static. {TITUS_MOON} looks at the big carved moon on its arm. It has only a thread of light left on its edge, in {OBSERVATORY}. White lantern below, moving blue light above.
+[Medium close-up, static, 4s] Aurel looks at the big carved moon on its arm. It has only a thread of light left on its edge.
+> Medium close-up, static. {AUREL_MOON} looks at the big carved moon on its arm. It has only a thread of light left on its edge, in {OBSERVATORY}. White lantern below, moving blue light above.
 
-@TITUS
+@AUREL
 And tomorrow night there isn’t any light.
 
-[Medium close-up, static, 12s] Titus measures the distance on the image with his thumb, as on a map.
-> Medium close-up, static. {TITUS_MOON} measures the distance on the image with his thumb, as on a map, in {OBSERVATORY}. Blue light sliding over the dome and the faces. Held breath, small human scale.
+[Medium close-up, static, 12s] Aurel measures the distance on the image with his thumb, as on a map.
+> Medium close-up, static. {AUREL_MOON} measures the distance on the image with his thumb, as on a map, in {OBSERVATORY}. Blue light sliding over the dome and the faces. Held breath, small human scale.
 
-@TITUS
+@AUREL
 He’ll be at the lake tonight. There’s a village there. Weye. It’s all fishermen.
 
 @DRO’ZHAN (off)
 And after that?
 
-@TITUS
+@AUREL
 After that there’s the bridge, and then it’s the city.
 
 [Medium shot, static, 7s] Silene has not come near the image. She is looking higher up, over the clouds. She has stopped chewing.
@@ -658,19 +658,19 @@ After that there’s the bridge, and then it’s the city.
 @SILENE
 I copied a drawing of that once. I was a week in a linen cupboard for it. It’s called a Sunbird.
 
-[Two-shot, static, 9s] Silene and Titus stand under the light.
-> Two-shot, static. {SILENE} and {TITUS_MOON} stand under the light, in {OBSERVATORY}. Glowing blue light from the image, brass gleaming in the dark. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
+[Two-shot, static, 9s] Silene and Aurel stand under the light.
+> Two-shot, static. {SILENE} and {AUREL_MOON} stand under the light, in {OBSERVATORY}. Glowing blue light from the image, brass gleaming in the dark. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
 
-@TITUS
+@AUREL
 Has it got a stone? Like ours?
 
 @SILENE
 No. It has to be held up. By somebody. The whole way.
 
-[Medium close-up, static, 8s] Ilmiril has understood.
-> Medium close-up, static. {ILMIRIL_MOON} draws in a sharp breath, her eyes fixed on a high point of golden light, her fingers tightening on her cloak, in {OBSERVATORY}. White lantern below, moving blue light above. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
+[Medium close-up, static, 8s] Imoryn has understood.
+> Medium close-up, static. {IMORYN_MOON} draws in a sharp breath, her eyes fixed on a high point of golden light, her fingers tightening on her cloak, in {OBSERVATORY}. White lantern below, moving blue light above. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
 
-@ILMIRIL
+@IMORYN
 How many people know how to do that?
 
 @SILENE (off)
@@ -682,7 +682,7 @@ One. He taught some others, and they’re dead.
 @DRO’ZHAN
 He’s done more than half.
 
-@TITUS (off)
+@AUREL (off)
 So when?
 
 @SILENE (off)
@@ -714,13 +714,13 @@ Shut the door!
 @JAZHIRA
 Nobody ever shuts that door. Were you all born in a stable?
 
-[Medium shot, static, 4s] Dro’zhan comes in, and Ilmiril after him, and she shuts the door.
-> Medium shot, static. {DROZHAN_MOON} comes in, and {ILMIRIL_MOON} after him, and she shuts the door, in {DORMITORY}. White lantern light through the doorway, dust in the air. Quiet natural acting, shallow focus.
+[Medium shot, static, 4s] Dro’zhan comes in, and Imoryn after him, and she shuts the door.
+> Medium shot, static. {DROZHAN_MOON} comes in, and {IMORYN_MOON} after him, and she shuts the door, in {DORMITORY}. White lantern light through the doorway, dust in the air. Quiet natural acting, shallow focus.
 
 @DRO’ZHAN
 Can you see her too?
 
-@ILMIRIL
+@IMORYN
 Yes.
 
 [Insert, static, 7s] The needle goes in, and comes out, and the thread pulls tight. The hole in the hammock is still there.
@@ -774,10 +774,10 @@ When they left. For the grain. Two months, he said, there and back.
 @JAZHIRA
 The children were hungry. You can’t tell a child two months. So they took some of them along.
 
-[Two-shot, static, 8s] Ilmiril kneels down next to Dro’zhan so as to be at the same height.
-> Two-shot, static. {ILMIRIL_MOON} kneels down next to {DROZHAN_MOON} so as to be at the same height, in {DORMITORY}. White lantern light through the doorway, dust in the air. Nobody poses, long lens, soft grain.
+[Two-shot, static, 8s] Imoryn kneels down next to Dro’zhan so as to be at the same height.
+> Two-shot, static. {IMORYN_MOON} kneels down next to {DROZHAN_MOON} so as to be at the same height, in {DORMITORY}. White lantern light through the doorway, dust in the air. Nobody poses, long lens, soft grain.
 
-@ILMIRIL
+@IMORYN
 What year was it, when they went?
 
 @JAZHIRA (off)
@@ -814,7 +814,7 @@ Yes.
 Did something happen to the ship?
 
 [Medium close-up, static, 8s] Dro’zhan opens his mouth. It would be easy to say that they got there. He glances at the elf woman, and she does not help him.
-> Medium close-up, static. {DROZHAN_MOON} opens his mouth, closes it, and glances sideways at {ILMIRIL_MOON}, who looks down at the floor, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks.
+> Medium close-up, static. {DROZHAN_MOON} opens his mouth, closes it, and glances sideways at {IMORYN_MOON}, who looks down at the floor, in {DORMITORY}. Soft low light, old paint on the wall, long shadows of hammocks.
 
 [Medium close-up, static, 12s] Dro’zhan tells her.
 > Medium close-up, static. {DROZHAN_MOON} lifts his eyes to the person facing him and speaks slowly, his hands pressed between his knees, in {DORMITORY}. White lantern light through the doorway, dust in the air. Nobody poses, long lens, soft grain. Face slightly off center, deep shadow behind.
@@ -857,20 +857,20 @@ Zaira’s never seen rain. She was born here. She’d have stood in it.
 
 ## 7. INT. THE DORMITORY. MOMENTS LATER
 
-[Medium shot, static, 8s] Titus has to come through the door bent in half. Jazhira looks him up and down.
-> Medium shot, static. {TITUS_MOON} has to come through the door bent in half. {JAZHIRA} looks him up and down, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor.
+[Medium shot, static, 8s] Aurel has to come through the door bent in half. Jazhira looks him up and down.
+> Medium shot, static. {AUREL_MOON} has to come through the door bent in half. {JAZHIRA} looks him up and down, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor.
 
 @JAZHIRA
 Who’s the big one?
 
 @DRO’ZHAN (off)
-That’s Titus.
+That’s Aurel.
 
 @JAZHIRA
 Tell him to sit down. He’s in the light.
 
-[Three-shot, static, 6s] Titus sits on the floor beside Dro’zhan and Ilmiril, his knees up, like someone in a school that is too small for him.
-> Three-shot, static. {TITUS_MOON} sits on the floor beside {DROZHAN_MOON} and {ILMIRIL_MOON}, his knees up, like someone in a school that is too small for him, in {DORMITORY}. Low lantern light, hammock shadows across the wall.
+[Three-shot, static, 6s] Aurel sits on the floor beside Dro’zhan and Imoryn, his knees up, like someone in a school that is too small for him.
+> Three-shot, static. {AUREL_MOON} sits on the floor beside {DROZHAN_MOON} and {IMORYN_MOON}, his knees up, like someone in a school that is too small for him, in {DORMITORY}. Low lantern light, hammock shadows across the wall.
 
 [Medium close-up, static, 9s] Jazhira points at the lead casket.
 > Medium close-up, static. {JAZHIRA} points at the lead casket, in {DORMITORY}. One white flame, everyone’s breath showing. Held breath, small human scale. Quiet natural acting, shallow focus. The background falls away into darkness.
@@ -878,7 +878,7 @@ Tell him to sit down. He’s in the light.
 @JAZHIRA
 You’ve got a stone in there. Jazhira can hear it.
 
-@ILMIRIL (off)
+@IMORYN (off)
 Yes. We want to wake the machine.
 
 [Medium close-up, static, 5s] Jazhira turns that over.
@@ -887,10 +887,10 @@ Yes. We want to wake the machine.
 @JAZHIRA
 The pillar? What do you want with the pillar?
 
-[Medium close-up, static, 5s] Titus says it as shortly as he can.
-> Medium close-up, static. {TITUS_MOON} speaks with his head bent, a few words only, rubbing his bandaged palm with his thumb, in {DORMITORY}. Low lantern light, hammock shadows across the wall. The background falls away into darkness. Shallow focus, the eyes do the work.
+[Medium close-up, static, 5s] Aurel says it as shortly as he can.
+> Medium close-up, static. {AUREL_MOON} speaks with his head bent, a few words only, rubbing his bandaged palm with his thumb, in {DORMITORY}. Low lantern light, hammock shadows across the wall. The background falls away into darkness. Shallow focus, the eyes do the work.
 
-@TITUS
+@AUREL
 There’s a giant. Down there. It’s made of brass.
 
 [Medium close-up, static, 12s] Jazhira lowers her voice, though there is nobody to hear.
@@ -905,10 +905,10 @@ He can’t move, in the light. That’s what it’s for. There were some people 
 @JAZHIRA
 He’s walked, you know. Once, that Jazhira felt. It came up through the floor. She called out, and nobody was there.
 
-[Medium close-up, static, 8s] Ilmiril holds the casket a little tighter.
-> Medium close-up, static. {ILMIRIL_MOON} holds the casket a little tighter, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind. Held breath, small human scale.
+[Medium close-up, static, 8s] Imoryn holds the casket a little tighter.
+> Medium close-up, static. {IMORYN_MOON} holds the casket a little tighter, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
-@ILMIRIL
+@IMORYN
 Would you tell us how it works?
 
 @JAZHIRA (off)
@@ -920,25 +920,25 @@ Didn’t anyone tell you? What do they tell people?
 @JAZHIRA
 You put the stone in the side. It wakes up. It makes the air, it holds the moons. One night, it’ll do. And then the stone’s empty.
 
-[Medium close-up, static, 6s] Ilmiril wants to be exact.
-> Medium close-up, static. {ILMIRIL_MOON} raises one straight finger, eyebrows drawn together, looking down at the lead casket and up again, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Quiet natural acting, shallow focus. The background falls away into darkness.
+[Medium close-up, static, 6s] Imoryn wants to be exact.
+> Medium close-up, static. {IMORYN_MOON} raises one straight finger, eyebrows drawn together, looking down at the lead casket and up again, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Quiet natural acting, shallow focus. The background falls away into darkness.
 
-@ILMIRIL
+@IMORYN
 For how long?
 
 @JAZHIRA (off)
 A year. You’ve got to let it fill.
 
-[Medium close-up, static, 9s] Titus frowns.
-> Medium close-up, static. {TITUS_MOON} frowns, in {DORMITORY}. Low lantern light, hammock shadows across the wall. The background falls away into darkness. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+[Medium close-up, static, 9s] Aurel frowns.
+> Medium close-up, static. {AUREL_MOON} frowns, in {DORMITORY}. Low lantern light, hammock shadows across the wall. The background falls away into darkness. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
-@TITUS
+@AUREL
 But it was lit all the time. You lived here.
 
 @JAZHIRA (off)
 Well, yes. Somebody sits.
 
-@TITUS
+@AUREL
 Sits where?
 
 [Medium close-up, static, 12s] Jazhira is surprised by the question.
@@ -947,8 +947,8 @@ Sits where?
 @JAZHIRA
 On the seat. At the bottom. You sit there and you think of the light, and it stays lit. If you get up, it goes out.
 
-[Three-shot, static, 7s] Titus, Dro’zhan and Ilmiril say nothing. Not one of them looks at the others.
-> Three-shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} sit in a silent row on the floor, each staring at a different spot on the boards, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Nobody poses, long lens, soft grain.
+[Three-shot, static, 7s] Aurel, Dro’zhan and Imoryn say nothing. Not one of them looks at the others.
+> Three-shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IMORYN_MOON} sit in a silent row on the floor, each staring at a different spot on the boards, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Nobody poses, long lens, soft grain.
 
 [Medium close-up, static, 11s] Dro’zhan tries to find the way out of it.
 > Medium close-up, static. {DROZHAN_MOON} leans forward with both palms open, eyes darting from side to side, talking quickly, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind. Held breath, small human scale.
@@ -971,10 +971,10 @@ It was nothing. We used to bring our supper down.
 @JAZHIRA
 Only Dravi had to have the stone. To fly the ship. And there were forty people breathing.
 
-[Medium close-up, static, 7s] Titus has understood before she finishes.
-> Medium close-up, static. {TITUS_MOON} slowly raises his head, his face hardening, and lets his hand drop from his knee to the floor, in {DORMITORY}. Low lantern light, hammock shadows across the wall. The background falls away into darkness. Shallow focus, the eyes do the work.
+[Medium close-up, static, 7s] Aurel has understood before she finishes.
+> Medium close-up, static. {AUREL_MOON} slowly raises his head, his face hardening, and lets his hand drop from his knee to the floor, in {DORMITORY}. Low lantern light, hammock shadows across the wall. The background falls away into darkness. Shallow focus, the eyes do the work.
 
-@TITUS
+@AUREL
 So whoever was sitting there couldn’t get up.
 
 @JAZHIRA (off)
@@ -998,16 +998,16 @@ So she said, go on. Two months. Jazhira can sit for two months.
 @DRO’ZHAN
 Two months.
 
-[Medium close-up, static, 12s] Jazhira has been turning something over for a very long time, and she asks Titus, because he is the nearest.
-> Medium close-up, static. {JAZHIRA} winds a loose thread round one finger, looks up at {TITUS_MOON} and leans slowly toward him, her brow furrowed, in {DORMITORY}. One white flame, everyone’s breath showing.
+[Medium close-up, static, 12s] Jazhira has been turning something over for a very long time, and she asks Aurel, because he is the nearest.
+> Medium close-up, static. {JAZHIRA} winds a loose thread round one finger, looks up at {AUREL_MOON} and leans slowly toward him, her brow furrowed, in {DORMITORY}. One white flame, everyone’s breath showing.
 
 @JAZHIRA
 There was a tear in the left sail. She’d told him to wait and mend it. If it had been her at the wheel, would they have got there?
 
-[Close-up, static, 4s] Titus takes his time.
-> Close-up, static. {TITUS_MOON} rubs his stubble with his palm, looks at the floor, then lifts his eyes and speaks, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Quiet natural acting, shallow focus. The background falls away into darkness.
+[Close-up, static, 4s] Aurel takes his time.
+> Close-up, static. {AUREL_MOON} rubs his stubble with his palm, looks at the floor, then lifts his eyes and speaks, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Quiet natural acting, shallow focus. The background falls away into darkness.
 
-@TITUS
+@AUREL
 I don’t know.
 
 [Medium close-up, static, 5s] Jazhira nods. She had not thought that he would.
@@ -1082,82 +1082,82 @@ They used to come down and tell her things. What there was for dinner. Who wasn�
 @JAZHIRA
 And then there weren’t so many of them, and then nobody came down any more. She thought they were cross.
 
-[Medium close-up, static, 12s] Ilmiril asks it without looking up.
-> Medium close-up, static. {ILMIRIL_MOON} asks it without looking up, in {DORMITORY}. One white flame, everyone’s breath showing. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+[Medium close-up, static, 12s] Imoryn asks it without looking up.
+> Medium close-up, static. {IMORYN_MOON} asks it without looking up, in {DORMITORY}. One white flame, everyone’s breath showing. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
-@ILMIRIL
+@IMORYN
 If the stone is full again after a year. Could somebody else sit down, then? And the first one get up?
 
 @JAZHIRA (off)
 That’s how you do it. If there’s a somebody.
 
-[Medium shot, static, 11s] Jazhira turns to Titus. She has decided that he is the reliable one.
-> Medium shot, static. {JAZHIRA} turns to {TITUS_MOON}, looks him over from boots to shoulders, and points her needle at his chest, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Nobody poses, long lens, soft grain.
+[Medium shot, static, 11s] Jazhira turns to Aurel. She has decided that he is the reliable one.
+> Medium shot, static. {JAZHIRA} turns to {AUREL_MOON}, looks him over from boots to shoulders, and points her needle at his chest, in {DORMITORY}. Faint bluish light from the ghost, white lantern on the floor. Nobody poses, long lens, soft grain.
 
 @JAZHIRA
 When you go home, would you look for them? In our country? Somebody might have heard of them. Nisha, and Zaira.
 
-@TITUS
+@AUREL
 I’ll look.
 
-[Two-shot, static, 6s] Jazhira is not quite sure of Titus.
-> Two-shot, static. {JAZHIRA} narrows her eyes at {TITUS_MOON} and leans back, her head on one side, arms folded under her shawl, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind. Held breath, small human scale.
+[Two-shot, static, 6s] Jazhira is not quite sure of Aurel.
+> Two-shot, static. {JAZHIRA} narrows her eyes at {AUREL_MOON} and leans back, her head on one side, arms folded under her shawl, in {DORMITORY}. Low lantern light, hammock shadows across the wall. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 @JAZHIRA
 You’ll want to write it down.
 
-@TITUS
+@AUREL
 Nisha and Zaira. I’ll remember.
 
-[Wide shot, static, 9s] Titus, Dro’zhan and Ilmiril get up, stooping under the hammocks. The old woman has unfolded her mending again. Nobody is in a hurry to be the first to speak.
-> Wide shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} get up, stooping under the hammocks. The old woman has unfolded her mending again. Nobody is in a hurry to be the first to speak, in {DORMITORY}. One white flame, everyone’s breath showing.
+[Wide shot, static, 9s] Aurel, Dro’zhan and Imoryn get up, stooping under the hammocks. The old woman has unfolded her mending again. Nobody is in a hurry to be the first to speak.
+> Wide shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IMORYN_MOON} get up, stooping under the hammocks. The old woman has unfolded her mending again. Nobody is in a hurry to be the first to speak, in {DORMITORY}. One white flame, everyone’s breath showing.
 
 ## 8. INT. THE GREENHOUSE. DAY
 
 [Wide shot, static, 9s] The light of the lantern comes back from thousands of crystals. Empty planting beds in rows, each with a little board. At the far end, about twenty small carved stones.
 > Wide shot, static. A dimming lantern enters {GREENHOUSE}, and light answers from thousands of sugar crystals over rows of bare earth, twenty little gravestones at the end. Cold sparkle, hush.
 
-[Medium shot, static, 4s] Titus holds up the lantern. The flame has gone small and blue.
-> Medium shot, static. {TITUS_MOON} holds up the lantern. The flame has gone small and blue, in {GREENHOUSE}. Cold sparkle on every side, the flame turning blue. The background falls away into darkness.
+[Medium shot, static, 4s] Aurel holds up the lantern. The flame has gone small and blue.
+> Medium shot, static. {AUREL_MOON} holds up the lantern. The flame has gone small and blue, in {GREENHOUSE}. Cold sparkle on every side, the flame turning blue. The background falls away into darkness.
 
-@TITUS
+@AUREL
 That’s nearly done. It’s barely noon.
 
-[Medium close-up, static, 11s] Ilmiril breaks a crystal off the wall and smells it.
-> Medium close-up, static. {ILMIRIL_MOON} breaks a crystal off the wall and smells it, in {GREENHOUSE}. Sugar crystals glittering like frost, small shadows. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+[Medium close-up, static, 11s] Imoryn breaks a crystal off the wall and smells it.
+> Medium close-up, static. {IMORYN_MOON} breaks a crystal off the wall and smells it, in {GREENHOUSE}. Sugar crystals glittering like frost, small shadows. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
-@ILMIRIL
+@IMORYN
 It’s sugar. Their people grow it, they say it’s moonlight that’s fallen down. There is air frozen in it.
 
-@TITUS (off)
+@AUREL (off)
 Can we use it?
 
-[Medium close-up, static, 12s] Ilmiril would rather not have to tell him the rest.
-> Medium close-up, static. {ILMIRIL_MOON} lets a broken crystal fall from her fingers and presses her lips together, looking away from the man beside her, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern. Nobody poses, long lens, soft grain.
+[Medium close-up, static, 12s] Imoryn would rather not have to tell him the rest.
+> Medium close-up, static. {IMORYN_MOON} lets a broken crystal fall from her fingers and presses her lips together, looking away from the man beside her, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern. Nobody poses, long lens, soft grain.
 
-@ILMIRIL
+@IMORYN
 You breathe on it. But you take in the sugar too, and then you see things.
 
-@TITUS (off)
+@AUREL (off)
 What sort of things?
 
-@ILMIRIL
+@IMORYN
 Pleasant ones, I believe. They pay a lot for it.
 
-[Two-shot, static, 6s] Titus puts the lantern on the edge of a planting bed. Ilmiril holds the casket against her.
-> Two-shot, static. {TITUS_MOON} puts the lantern on the edge of a planting bed. {ILMIRIL_MOON} holds the casket against her, in {GREENHOUSE}. Cold sparkle on every side, the flame turning blue.
+[Two-shot, static, 6s] Aurel puts the lantern on the edge of a planting bed. Imoryn holds the casket against her.
+> Two-shot, static. {AUREL_MOON} puts the lantern on the edge of a planting bed. {IMORYN_MOON} holds the casket against her, in {GREENHOUSE}. Cold sparkle on every side, the flame turning blue.
 
-@TITUS
+@AUREL
 I’ll do it.
 
-@ILMIRIL
+@IMORYN
 Why you?
 
-@TITUS
+@AUREL
 You’ve got the box.
 
-[Close-up, static, 8s] Titus bends to the wall, his mouth close to the crystals, and breathes out. The sugar goes soft and runs. He breathes in.
-> Close-up, static. {TITUS_MOON} bends to the wall, his mouth close to the crystals, and breathes out. The sugar goes soft and runs. He breathes in, in {GREENHOUSE}. Sugar crystals glittering like frost, small shadows.
+[Close-up, static, 8s] Aurel bends to the wall, his mouth close to the crystals, and breathes out. The sugar goes soft and runs. He breathes in.
+> Close-up, static. {AUREL_MOON} bends to the wall, his mouth close to the crystals, and breathes out. The sugar goes soft and runs. He breathes in, in {GREENHOUSE}. Sugar crystals glittering like frost, small shadows.
 
 [Extreme close-up, static, 6s] A drop of melted sugar slides down the wall. There is a lamp reflected in it, a yellow one, that is not theirs.
 > Extreme close-up, static. A drop of melted sugar slides down glittering crystals in {GREENHOUSE}, and in it, tiny and golden, shines the reflection of an oil lamp over a kitchen table. Warmth where there is none.
@@ -1165,8 +1165,8 @@ You’ve got the box.
 [Wide shot, static, 9s] A low kitchen, a lamp, rain on the window. Eleven people are packed round one table, all talking at once.
 > Wide shot, static. {ELEVEN} eat supper together in {SABINA_KITCHEN}, passing bread, laughing, talking across each other. Warm golden lamplight, rain outside, an evening like any other. Steady frame, soft grain.
 
-[Medium shot, static, 7s] Titus is standing in the doorway with rain on his shoulders. Sabina looks up from the pot.
-> Medium shot, static. {TITUS_HOME} is standing in the doorway with rain on his shoulders. {SABINA} looks up from the pot, in {SABINA_KITCHEN}. Soft yellow light, ordinary evening noise. Shallow focus, the eyes do the work.
+[Medium shot, static, 7s] Aurel is standing in the doorway with rain on his shoulders. Sabina looks up from the pot.
+> Medium shot, static. {AUREL_HOME} is standing in the doorway with rain on his shoulders. {SABINA} looks up from the pot, in {SABINA_KITCHEN}. Soft yellow light, ordinary evening noise. Shallow focus, the eyes do the work.
 
 @SABINA
 You’re late. Move up, he’s late. Hersius, he can’t sit on the corner.
@@ -1174,77 +1174,77 @@ You’re late. Move up, he’s late. Hersius, he can’t sit on the corner.
 [Medium shot, static, 7s] Along the bench they all shuffle sideways, bowls and all, without stopping their talk. There is a gap now, as wide as he is.
 > Medium shot, static. {ELEVEN} shuffle sideways along a bench in {SABINA_KITCHEN}, dragging their bowls, leaving an empty place at the table just wide enough for a big man. Golden lamplight, careless kindness.
 
-[Two-shot, static, 8s] Sabina puts a full bowl in the hands of Titus.
-> Two-shot, static. {SABINA} puts a full bowl in the hands of {TITUS_HOME}, in {SABINA_KITCHEN}. Golden light on faces, rain on the window. Face slightly off center, deep shadow behind. Held breath, small human scale.
+[Two-shot, static, 8s] Sabina puts a full bowl in the hands of Aurel.
+> Two-shot, static. {SABINA} puts a full bowl in the hands of {AUREL_HOME}, in {SABINA_KITCHEN}. Golden light on faces, rain on the window. Face slightly off center, deep shadow behind. Held breath, small human scale.
 
 @SABINA
 Sit. It’s getting cold. What did you do today?
 
-@TITUS
+@AUREL
 Nothing much. I mended the gate.
 
 [Medium shot, static, 4s] A small stout old woman comes in from the back with a loaf held against her chest, and stops in front of the big man.
-> Medium shot, static. {TITUS_MOTHER} stops in front of {TITUS_HOME} in {SABINA_KITCHEN}, a round loaf against her chest, looking up at him with a scolding tilt of the head. Golden lamplight, love disguised as reproach.
+> Medium shot, static. {AUREL_MOTHER} stops in front of {AUREL_HOME} in {SABINA_KITCHEN}, a round loaf against her chest, looking up at him with a scolding tilt of the head. Golden lamplight, love disguised as reproach.
 
 @HIS MOTHER
 Have you washed your hands?
 
-[Close-up, high angle, static, 4s] Titus looks down at them. He turns them over. There are ten fingers.
-> Close-up, high angle, static. {TITUS_HOME} looks down at them. He turns them over. There are ten fingers, in {SABINA_KITCHEN}. Warm golden lamplight, steam from the soup. Quiet natural acting, shallow focus.
+[Close-up, high angle, static, 4s] Aurel looks down at them. He turns them over. There are ten fingers.
+> Close-up, high angle, static. {AUREL_HOME} looks down at them. He turns them over. There are ten fingers, in {SABINA_KITCHEN}. Warm golden lamplight, steam from the soup. Quiet natural acting, shallow focus.
 
-@TITUS
+@AUREL
 Yes.
 
-[Medium shot, static, 9s] Titus sits down in the gap. Somebody’s elbow is against his arm. He picks up the spoon.
-> Medium shot, static. {TITUS_HOME} sits down in the gap. Somebody’s elbow is against his arm. He picks up the spoon, in {SABINA_KITCHEN}. Golden light on faces, rain on the window.
+[Medium shot, static, 9s] Aurel sits down in the gap. Somebody’s elbow is against his arm. He picks up the spoon.
+> Medium shot, static. {AUREL_HOME} sits down in the gap. Somebody’s elbow is against his arm. He picks up the spoon, in {SABINA_KITCHEN}. Golden light on faces, rain on the window.
 
 [Medium shot, static, 9s] A big man in rags sits on the edge of an empty planting bed, smiling at nobody, one hand closed round a spoon that is not there.
-> Medium shot, static. {TITUS_MOON} sits on the edge of a bare planting bed in {GREENHOUSE}, smiling softly at empty air, his good hand curled as if around a spoon. Cold glittering walls, unbearable happiness.
+> Medium shot, static. {AUREL_MOON} sits on the edge of a bare planting bed in {GREENHOUSE}, smiling softly at empty air, his good hand curled as if around a spoon. Cold glittering walls, unbearable happiness.
 
-[Medium close-up, static, 8s] Ilmiril watches him. She has never seen him smile like that. She does not know where to look.
-> Medium close-up, static. {ILMIRIL_MOON} stares at a smiling man just out of frame, then quickly lowers her eyes and grips the edge of the planting bed, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern.
+[Medium close-up, static, 8s] Imoryn watches him. She has never seen him smile like that. She does not know where to look.
+> Medium close-up, static. {IMORYN_MOON} stares at a smiling man just out of frame, then quickly lowers her eyes and grips the edge of the planting bed, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern.
 
-[Two-shot, static, 4s] Ilmiril takes Titus by the arm.
-> Two-shot, static. {ILMIRIL_MOON} takes {TITUS_MOON} by the arm, in {GREENHOUSE}. Cold sparkle on every side, bare earth. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
+[Two-shot, static, 4s] Imoryn takes Aurel by the arm.
+> Two-shot, static. {IMORYN_MOON} takes {AUREL_MOON} by the arm, in {GREENHOUSE}. Cold sparkle on every side, bare earth. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
 
-@ILMIRIL
-Titus. Titus, that’s enough.
+@IMORYN
+Aurel. Aurel, that’s enough.
 
-[Close-up, static, 8s] The smile stays for a moment after the rest has gone. Titus looks at the hand on his arm, and then at his own left hand, and counts.
-> Close-up, static. The smile stays for a moment after the rest has gone. {TITUS_MOON} looks at the hand on his arm, and then at his own left hand, and counts, in {GREENHOUSE}. Sugar crystals glittering like frost, small shadows.
+[Close-up, static, 8s] The smile stays for a moment after the rest has gone. Aurel looks at the hand on his arm, and then at his own left hand, and counts.
+> Close-up, static. The smile stays for a moment after the rest has gone. {AUREL_MOON} looks at the hand on his arm, and then at his own left hand, and counts, in {GREENHOUSE}. Sugar crystals glittering like frost, small shadows.
 
-[Medium close-up, static, 6s] Titus speaks with a thick voice.
-> Medium close-up, static. {TITUS_MOON} speaks with a thick voice, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern. Quiet natural acting, shallow focus. The background falls away into darkness.
+[Medium close-up, static, 6s] Aurel speaks with a thick voice.
+> Medium close-up, static. {AUREL_MOON} speaks with a thick voice, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern. Quiet natural acting, shallow focus. The background falls away into darkness.
 
-@TITUS
+@AUREL
 How long was that?
 
-@ILMIRIL (off)
+@IMORYN (off)
 A minute.
 
-@TITUS
+@AUREL
 Are you sure?
 
-[Medium close-up, static, 4s] Ilmiril answers him more gently than she meant to.
-> Medium close-up, static. {ILMIRIL_MOON} bends her head and speaks softly, her fingers still resting on a grey wool sleeve, in {GREENHOUSE}. Cold sparkle on every side, bare earth. The background falls away into darkness. Shallow focus, the eyes do the work.
+[Medium close-up, static, 4s] Imoryn answers him more gently than she meant to.
+> Medium close-up, static. {IMORYN_MOON} bends her head and speaks softly, her fingers still resting on a grey wool sleeve, in {GREENHOUSE}. Cold sparkle on every side, bare earth. The background falls away into darkness. Shallow focus, the eyes do the work.
 
-@ILMIRIL
+@IMORYN
 I’m sure. It wasn’t quite a minute.
 
-[Medium shot, static, 4s] Behind Titus the flame is standing up white again in the lantern.
-> Medium shot, static. Behind {TITUS_MOON} the flame is standing up white again in the lantern, in {GREENHOUSE}. Sugar crystals glittering like frost, small shadows. Shallow focus, the eyes do the work.
+[Medium shot, static, 4s] Behind Aurel the flame is standing up white again in the lantern.
+> Medium shot, static. Behind {AUREL_MOON} the flame is standing up white again in the lantern, in {GREENHOUSE}. Sugar crystals glittering like frost, small shadows. Shallow focus, the eyes do the work.
 
-@TITUS
+@AUREL
 It was supper.
 
-[Medium close-up, static, 7s] Ilmiril waits, in case there is more. There is no more.
-> Medium close-up, static. {ILMIRIL_MOON} stands with her lips parted and her head a little forward, watching the man in front of her, breath smoking, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern. Nobody poses, long lens, soft grain.
+[Medium close-up, static, 7s] Imoryn waits, in case there is more. There is no more.
+> Medium close-up, static. {IMORYN_MOON} stands with her lips parted and her head a little forward, watching the man in front of her, breath smoking, in {GREENHOUSE}. Thousands of tiny glints from the walls, a weak lantern. Nobody poses, long lens, soft grain.
 
-@ILMIRIL
+@IMORYN
 I won’t take any myself, if you don’t mind. We’ve got enough now.
 
-[Wide shot, static, 8s] Titus picks up the lantern and goes out past the twenty stones. Ilmiril looks at the wall for one breath too long, and follows him.
-> Wide shot, static. {TITUS_MOON} picks up the lantern and goes out past the twenty stones. {ILMIRIL_MOON} looks at the wall for one breath too long, and follows him, in {GREENHOUSE}. Cold sparkle on every side, bare earth.
+[Wide shot, static, 8s] Aurel picks up the lantern and goes out past the twenty stones. Imoryn looks at the wall for one breath too long, and follows him.
+> Wide shot, static. {AUREL_MOON} picks up the lantern and goes out past the twenty stones. {IMORYN_MOON} looks at the wall for one breath too long, and follows him, in {GREENHOUSE}. Cold sparkle on every side, bare earth.
 
 ## 9. INT. THE OBSERVATORY, THE ROUND DOOR. EVENING
 
@@ -1284,64 +1284,64 @@ That’s air! It’s kept it all in there! You can put that lantern out, we’ll
 [Wide shot, high angle, static, 8s] Beyond the door there is a round shaft, very deep. At the bottom a pale light swells, and goes, and swells again.
 > Wide shot, high angle, static. Looking straight down {PYLON_SHAFT}, a pale light breathing at the bottom, dust falling into it as slowly as feathers. Four tiny heads lean over the rim. Vertigo, awe.
 
-[Medium close-up, static, 6s] Ilmiril looks at the casket in her arms. A voice is coming out of it, crackling, much too loud.
-> Medium close-up, static. {ILMIRIL_MOON} looks at the casket in her arms. A voice is coming out of it, crackling, much too loud, at {ROUND_DOOR}. White lantern low on the steps, brass turning slowly overhead.
+[Medium close-up, static, 6s] Imoryn looks at the casket in her arms. A voice is coming out of it, crackling, much too loud.
+> Medium close-up, static. {IMORYN_MOON} looks at the casket in her arms. A voice is coming out of it, crackling, much too loud, at {ROUND_DOOR}. White lantern low on the steps, brass turning slowly overhead.
 
 @IRIUS (off, from the box)
 He’s coming! Sorry. I’ve started at the end. Can you hear me?
 
-[Medium shot, handheld, 6s] Ilmiril very nearly drops it. Calara catches it from underneath with both hands.
-> Medium shot, handheld. {ILMIRIL_MOON} very nearly drops it. {CALARA} catches it from underneath with both hands, at {ROUND_DOOR}. Raking light over carved moons, dust. The background falls away into darkness.
+[Medium shot, handheld, 6s] Imoryn very nearly drops it. Calara catches it from underneath with both hands.
+> Medium shot, handheld. {IMORYN_MOON} very nearly drops it. {CALARA} catches it from underneath with both hands, at {ROUND_DOOR}. Raking light over carved moons, dust. The background falls away into darkness.
 
 @CALARA
 Flat!
 
-[Medium close-up, static, 12s] Ilmiril opens the lid and speaks to the little stone as one would to a baby.
-> Medium close-up, static. {ILMIRIL_MOON} opens the lid and speaks to the little stone as one would to a baby, at {ROUND_DOOR}. Moving blue light from above, black shadow in the grooves.
+[Medium close-up, static, 12s] Imoryn opens the lid and speaks to the little stone as one would to a baby.
+> Medium close-up, static. {IMORYN_MOON} opens the lid and speaks to the little stone as one would to a baby, at {ROUND_DOOR}. Moving blue light from above, black shadow in the grooves.
 
-@ILMIRIL
+@IMORYN
 Master Quill? Where are you?
 
 @IRIUS (off, from the box)
 On my stool. I’m talking to the big stone, the one in the hull. Corvus sneezed next to it, and we heard Calara swearing.
 
-[Two-shot, static, 12s] Dro’zhan and Titus bend over the box from either side.
-> Two-shot, static. {DROZHAN_MOON} and {TITUS_MOON} bend over the box from either side, at {ROUND_DOOR}. White lantern low on the steps, brass turning slowly overhead. Nobody poses, long lens, soft grain.
+[Two-shot, static, 12s] Dro’zhan and Aurel bend over the box from either side.
+> Two-shot, static. {DROZHAN_MOON} and {AUREL_MOON} bend over the box from either side, at {ROUND_DOOR}. White lantern low on the steps, brass turning slowly overhead. Nobody poses, long lens, soft grain.
 
-@TITUS
+@AUREL
 We’ve seen his ship. It’ll be here tonight.
 
 @IRIUS (off, from the box)
 Yes. Listen. That’s why we were let go, you see. He wants the stone brought up to him. We’ve brought it.
 
-[Medium close-up, static, 7s] Titus straightens up.
-> Medium close-up, static. {TITUS_MOON} straightens up, at {ROUND_DOOR}. Raking light over carved moons, dust. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
+[Medium close-up, static, 7s] Aurel straightens up.
+> Medium close-up, static. {AUREL_MOON} straightens up, at {ROUND_DOOR}. Raking light over carved moons, dust. Face slightly off center, deep shadow behind. Held breath, small human scale. Quiet natural acting, shallow focus.
 
-@TITUS
+@AUREL
 He could have stopped us any day he liked.
 
 @IRIUS (off, from the box)
 I’m afraid so. Yes.
 
-[Medium close-up, static, 11s] Ilmiril keeps to what matters.
-> Medium close-up, static. {ILMIRIL_MOON} speaks straight down into an open lead casket, brisk and upright, blue light on her chin, at {ROUND_DOOR}. Moving blue light from above, black shadow in the grooves. Held breath, small human scale. Quiet natural acting, shallow focus.
+[Medium close-up, static, 11s] Imoryn keeps to what matters.
+> Medium close-up, static. {IMORYN_MOON} speaks straight down into an open lead casket, brisk and upright, blue light on her chin, at {ROUND_DOOR}. Moving blue light from above, black shadow in the grooves. Held breath, small human scale. Quiet natural acting, shallow focus.
 
-@ILMIRIL
+@IMORYN
 Is it tonight, or can it wait?
 
 @IRIUS (off, from the box)
 Tonight. There’s still a bit of moon for it to get hold of. Tomorrow there’s nothing there.
 
-[Medium close-up, static, 9s] Ilmiril looks at the others, and tells him.
-> Medium close-up, static. {ILMIRIL_MOON} looks up at the faces on either side of her, then bends again and speaks into a glowing lead casket, at {ROUND_DOOR}. White lantern low on the steps, brass turning slowly overhead. Quiet natural acting, shallow focus. The background falls away into darkness.
+[Medium close-up, static, 9s] Imoryn looks at the others, and tells him.
+> Medium close-up, static. {IMORYN_MOON} looks up at the faces on either side of her, then bends again and speaks into a glowing lead casket, at {ROUND_DOOR}. White lantern low on the steps, brass turning slowly overhead. Quiet natural acting, shallow focus. The background falls away into darkness.
 
-@ILMIRIL
+@IMORYN
 We know what was on your missing page. The stone does one night. And then it’s empty for a year.
 
-[Close-up, static, 5s] Ilmiril goes on.
-> Close-up, static. {ILMIRIL_MOON} speaks on over the open lead casket, blinking hard, her thumbs moving along its rim, at {ROUND_DOOR}. Raking light over carved moons, dust. The background falls away into darkness. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
+[Close-up, static, 5s] Imoryn goes on.
+> Close-up, static. {IMORYN_MOON} speaks on over the open lead casket, blinking hard, her thumbs moving along its rim, at {ROUND_DOOR}. Raking light over carved moons, dust. The background falls away into darkness. Shallow focus, the eyes do the work. Nobody poses, long lens, soft grain.
 
-@ILMIRIL
+@IMORYN
 After that somebody has to sit down there. And stay.
 
 [Insert, static, 8s] The small stone in its box. For a while there is only a crackling.
@@ -1374,10 +1374,10 @@ Yes.
 @IRIUS (off, from the box)
 Oh dear. I always thought it was the hulls. I’ve got a whole chapter on the hulls.
 
-[Wide shot, static, 8s] Titus, Dro’zhan and Ilmiril stand round the lit casket at the edge of the shaft. Titus shuts the lid.
-> Wide shot, static. {TITUS_MOON}, {DROZHAN_MOON} and {ILMIRIL_MOON} stand round the lit casket at the edge of the shaft. The big man shuts the lid, at {ROUND_DOOR}. White lantern low on the steps, brass turning slowly overhead.
+[Wide shot, static, 8s] Aurel, Dro’zhan and Imoryn stand round the lit casket at the edge of the shaft. Aurel shuts the lid.
+> Wide shot, static. {AUREL_MOON}, {DROZHAN_MOON} and {IMORYN_MOON} stand round the lit casket at the edge of the shaft. The big man shuts the lid, at {ROUND_DOOR}. White lantern low on the steps, brass turning slowly overhead.
 
-@TITUS
+@AUREL
 Come on, then.
 
 ## 10. INT. THE SUNBIRD. NIGHT

@@ -3,7 +3,7 @@
 ## 1. EXT. THE GULLY. NIGHT
 
 [Wide shot, static, 6s] Whistles, from two sides now. Five people slide down the slope and drop into a ditch full of thorns.
-> Wide shot, static. Down a black slope toward {GULLY}, {TITUS_BOOTS} and {DROZHAN_PRISON} slide down the mud, dragging a smaller man between them, and drop out of sight into brambles. Orange cloud behind the hill, thin moonlight, wet thorns shining, no time to choose a better place.
+> Wide shot, static. Down a black slope toward {GULLY}, {AUREL_BOOTS} and {DROZHAN_PRISON} slide down the mud, dragging a smaller man between them, and drop out of sight into brambles. Orange cloud behind the hill, thin moonlight, wet thorns shining, no time to choose a better place.
 
 [Medium shot, handheld, low, 7s] They crawl under the brambles, S’rifa in front. Ammar is pushing the leather case ahead of him.
 > Medium shot, handheld, low. On hands and knees in {GULLY}, {SRIFA} wriggles ahead through a tunnel of thorns while {AMMAR} crawls after her, pushing a flat leather case in front of him. Black brambles close to the lens, breath steaming, cloth tearing softly, stifled haste.
@@ -124,16 +124,16 @@ It isn’t that torn.
 [Wide shot, slow tilt down, 9s] Rain on bare hills. Far below, a line of lanterns moves along the valley, stopping, spreading out, moving again.
 > Wide shot, slow tilt down. {HILLS}. A line of small orange lanterns crawls along the valley floor, spreads apart, gathers, and moves on again. Sheets of rain, black slopes, cold blue light, the patience of hunters.
 
-[Wide shot, very slow push in, 8s] Titus and Dro’zhan lie flat in the mud, watching the lights.
-> Wide shot, very slow push in. {TITUS_BOOTS} and {DROZHAN_PRISON}, pressed under a ledge in {HILLS}, lie flat in the mud, watching the lights. Sheets of rain, cold blue backlight, misery and fear.
+[Wide shot, very slow push in, 8s] Aurel and Dro’zhan lie flat in the mud, watching the lights.
+> Wide shot, very slow push in. {AUREL_BOOTS} and {DROZHAN_PRISON}, pressed under a ledge in {HILLS}, lie flat in the mud, watching the lights. Sheets of rain, cold blue backlight, misery and fear.
 
-@TITUS (whispering)
+@AUREL (whispering)
 Get your head down.
 
 @DRO’ZHAN (whispering)
 I can’t feel my feet.
 
-@TITUS
+@AUREL
 Then keep them still.
 
 [Long shot, static, 7s] One lantern leaves the others and climbs a little way up the slope. It stands there. Then it goes back down.
@@ -157,7 +157,7 @@ She had a list. She’s sending posters out. She wants to know who you’ve told
 @DRO’ZHAN
 She was nice to you. Nobody’s ever been that nice to Dro’zhan, and he’s robbed much better people than you.
 
-@TITUS (off)
+@AUREL (off)
 Keep your voice down.
 
 [Close-up, static, 4s] Dro’zhan wipes rain out of his eyes with a shaking hand.
@@ -178,16 +178,16 @@ What did you steal?
 @AMMAR
 Three pieces of paper. I’d never taken so much as a pen before that.
 
-[Close-up, static, 11s] Titus does not take his eyes off the valley.
-> Close-up, static. {TITUS_BOOTS}, lying under a rock ledge in {HILLS}, does not take his eyes off the valley. Rain dripping from the rock before his face, cold blue light, suspicion.
+[Close-up, static, 11s] Aurel does not take his eyes off the valley.
+> Close-up, static. {AUREL_BOOTS}, lying under a rock ledge in {HILLS}, does not take his eyes off the valley. Rain dripping from the rock before his face, cold blue light, suspicion.
 
-@TITUS
+@AUREL
 There were fourteen men on the watch tonight.
 
 @AMMAR (off)
 I know. I did their pay.
 
-@TITUS
+@AUREL
 So why would anyone kill fourteen men to get at a bookkeeper?
 
 [Medium close-up, static, 9s] Ammar shakes his head several times.
@@ -196,10 +196,10 @@ So why would anyone kill fourteen men to get at a bookkeeper?
 @AMMAR
 I don’t know that it’s because of me. I can’t... She did say my name. But I don’t know that.
 
-[Close-up, static, 5s] Ilmiril speaks for the first time, quite gently.
-> Close-up, static. {ILMIRIL_CLOAK}, huddled under a rock ledge in {HILLS}, speaks for the first time, quite gently. Wet hair on her cheeks, cold blue light, cautious and alert. The camera does not move, the face slightly off center, shallow focus.
+[Close-up, static, 5s] Imoryn speaks for the first time, quite gently.
+> Close-up, static. {IMORYN_CLOAK}, huddled under a rock ledge in {HILLS}, speaks for the first time, quite gently. Wet hair on her cheeks, cold blue light, cautious and alert. The camera does not move, the face slightly off center, shallow focus.
 
-@ILMIRIL
+@IMORYN
 She said letters. She wanted to ask you about letters.
 
 [Medium close-up, static, 8s] Ammar looks at her and then away.
@@ -208,7 +208,7 @@ She said letters. She wanted to ask you about letters.
 @AMMAR
 I’ve a friend I write to. She looks after books. I told her about the brass.
 
-@TITUS (off)
+@AUREL (off)
 What brass?
 
 [Medium close-up, static, 11s] Ammar rubs his inky fingers together to warm them.
@@ -241,22 +241,22 @@ So I asked the master. He said, don’t you worry about that, Ammar, it’s bein
 @AMMAR
 So I looked up who was paying.
 
-@ILMIRIL (off)
+@IMORYN (off)
 Who was?
 
 @AMMAR
 Well. You were. Sorry. Elves. A buyer in Alinor, under four different names.
 
-[Close-up, static, 4s] Ilmiril draws herself up under the low rock.
-> Close-up, static. {ILMIRIL_CLOAK}, huddled under a rock ledge in {HILLS}, draws herself up under the low rock. Wet hair on her cheeks, cold blue light, cautious and alert. Shallow focus, small natural movements, eyes doing most of the work.
+[Close-up, static, 4s] Imoryn draws herself up under the low rock.
+> Close-up, static. {IMORYN_CLOAK}, huddled under a rock ledge in {HILLS}, draws herself up under the low rock. Wet hair on her cheeks, cold blue light, cautious and alert. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 I have never bought brass in my life.
 
-[Close-up, static, 4s] Titus frowns, working it through.
-> Close-up, static. {TITUS_BOOTS}, lying under a rock ledge in {HILLS}, frowns, working it through. Rain dripping from the rock before his face, cold blue light, suspicion. Steady frame, shallow focus, breath and small gestures only.
+[Close-up, static, 4s] Aurel frowns, working it through.
+> Close-up, static. {AUREL_BOOTS}, lying under a rock ledge in {HILLS}, frowns, working it through. Rain dripping from the rock before his face, cold blue light, suspicion. Steady frame, shallow focus, breath and small gestures only.
 
-@TITUS
+@AUREL
 So they’re building ships. They’ve always built ships.
 
 [Medium close-up, static, 10s] Ammar shakes his head, sorry to be difficult.
@@ -304,10 +304,10 @@ I haven’t. I’ve had a year to think about it. Show me a page of accounts, an
 @AMMAR
 I look at this one and I don’t like it. That’s all I can tell you. It frightens me.
 
-[Close-up, static, 12s] Titus turns his head at last.
-> Close-up, static. {TITUS_BOOTS}, lying under a rock ledge in {HILLS}, turns his head at last. Rain dripping from the rock before his face, cold blue light, a soldier measuring what he hears.
+[Close-up, static, 12s] Aurel turns his head at last.
+> Close-up, static. {AUREL_BOOTS}, lying under a rock ledge in {HILLS}, turns his head at last. Rain dripping from the rock before his face, cold blue light, a soldier measuring what he hears.
 
-@TITUS
+@AUREL
 And they locked you up for asking.
 
 @AMMAR (off)
@@ -319,19 +319,19 @@ Oh, that wasn’t them. That was us. I took it to the Empire. I thought they’d
 @DRO’ZHAN
 For telling them about some brass.
 
-[Close-up, static, 12s] Titus looks back at the lanterns.
-> Close-up, static. {TITUS_BOOTS}, lying under a rock ledge in {HILLS}, looks back at the lanterns. Rain dripping from the rock before his face, cold blue light, a soldier measuring what he hears.
+[Close-up, static, 12s] Aurel looks back at the lanterns.
+> Close-up, static. {AUREL_BOOTS}, lying under a rock ledge in {HILLS}, looks back at the lanterns. Rain dripping from the rock before his face, cold blue light, a soldier measuring what he hears.
 
-@TITUS
+@AUREL
 Somebody thinks it’s worth fourteen men.
 
 @AMMAR (off)
 I don’t know what it’s worth. That’s what I’m trying to tell you. I couldn’t get to the end of it.
 
-[Close-up, static, 8s] Ilmiril shakes her head, wringing out the end of her hair.
-> Close-up, static. {ILMIRIL_CLOAK}, huddled under a rock ledge in {HILLS}, shakes her head, wringing out the end of her hair. Wet hair on her cheeks, cold blue light, cautious and alert.
+[Close-up, static, 8s] Imoryn shakes her head, wringing out the end of her hair.
+> Close-up, static. {IMORYN_CLOAK}, huddled under a rock ledge in {HILLS}, shakes her head, wringing out the end of her hair. Wet hair on her cheeks, cold blue light, cautious and alert.
 
-@ILMIRIL
+@IMORYN
 This is absurd. I lived there. If they were building something that size, somebody would have seen it.
 
 [Medium close-up, static, 7s] Ammar looks at her, wanting to help.
@@ -340,22 +340,22 @@ This is absurd. I lived there. If they were building something that size, somebo
 @AMMAR
 And you never heard anything? People sent off to work somewhere, and they couldn’t say where?
 
-[Close-up, static, 9s] Ilmiril begins to answer, stops, and thinks about it.
-> Close-up, static. {ILMIRIL_CLOAK}, huddled under a rock ledge in {HILLS}, begins to answer, stops, and thinks about it. Wet hair on her cheeks, cold blue light, cautious and alert. Shallow focus, small natural movements, eyes doing most of the work.
+[Close-up, static, 9s] Imoryn begins to answer, stops, and thinks about it.
+> Close-up, static. {IMORYN_CLOAK}, huddled under a rock ledge in {HILLS}, begins to answer, stops, and thinks about it. Wet hair on her cheeks, cold blue light, cautious and alert. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 People are always being sent somewhere.
 
-[Close-up, static, 11s] Titus speaks after a silence, choosing his words.
-> Close-up, static. {TITUS_BOOTS}, lying under a rock ledge in {HILLS}, speaks after a silence, choosing his words. Rain dripping from the rock before his face, cold blue light, suspicion. Steady frame, shallow focus, breath and small gestures only.
+[Close-up, static, 11s] Aurel speaks after a silence, choosing his words.
+> Close-up, static. {AUREL_BOOTS}, lying under a rock ledge in {HILLS}, speaks after a silence, choosing his words. Rain dripping from the rock before his face, cold blue light, suspicion. Steady frame, shallow focus, breath and small gestures only.
 
-@TITUS
+@AUREL
 How long were you in that fort?
 
 @AMMAR (off)
 A year. A bit over.
 
-@TITUS
+@AUREL
 Over our heads. Up and down, up and down.
 
 [Medium close-up, static, 9s] Ammar is embarrassed.
@@ -364,7 +364,7 @@ Over our heads. Up and down, up and down.
 @AMMAR
 That was me. I walk when I count. Did it keep you awake?
 
-@TITUS (off)
+@AUREL (off)
 No. I got used to it.
 
 [Medium close-up, static, 10s] Ammar pats the flat shape of a leather case under his coat.
@@ -373,10 +373,10 @@ No. I got used to it.
 @AMMAR
 It’s all in the case. You can look, if you like. You can add it up yourself, it isn’t hard.
 
-[Close-up, static, 6s] Titus glances at the leather case and at the rain.
-> Close-up, static. {TITUS_BOOTS}, lying under a rock ledge in {HILLS}, glances at the leather case and at the rain. Rain dripping from the rock before his face, cold blue light, suspicion.
+[Close-up, static, 6s] Aurel glances at the leather case and at the rain.
+> Close-up, static. {AUREL_BOOTS}, lying under a rock ledge in {HILLS}, glances at the leather case and at the rain. Rain dripping from the rock before his face, cold blue light, suspicion.
 
-@TITUS
+@AUREL
 Not here. They’d get soaked.
 
 @AMMAR (off)
@@ -388,31 +388,31 @@ No. No, you’re right. They mustn’t get wet.
 @DRO’ZHAN
 So that’s it. There’s a man in a coat, and somebody’s bought some brass. Dro’zhan had a dry cell.
 
-[Close-up, static, 6s] Titus answers without turning.
-> Close-up, static. {TITUS_BOOTS}, lying under a rock ledge in {HILLS}, answers without turning. Rain dripping from the rock before his face, cold blue light, suspicion. The camera does not move, the face slightly off center, shallow focus.
+[Close-up, static, 6s] Aurel answers without turning.
+> Close-up, static. {AUREL_BOOTS}, lying under a rock ledge in {HILLS}, answers without turning. Rain dripping from the rock before his face, cold blue light, suspicion. The camera does not move, the face slightly off center, shallow focus.
 
-@TITUS
+@AUREL
 They were going to hang you.
 
 @DRO’ZHAN (off)
 On Thursday. It’s only Monday.
 
-[Close-up, static, 10s] Titus watches the last lantern go round the shoulder of the hill.
-> Close-up, static. {TITUS_BOOTS}, lying under a rock ledge in {HILLS}, watches the last lantern go round the shoulder of the hill. Rain dripping from the rock before his face, cold blue light, suspicion.
+[Close-up, static, 10s] Aurel watches the last lantern go round the shoulder of the hill.
+> Close-up, static. {AUREL_BOOTS}, lying under a rock ledge in {HILLS}, watches the last lantern go round the shoulder of the hill. Rain dripping from the rock before his face, cold blue light, suspicion.
 
-@TITUS
+@AUREL
 They’re going back along the road. There’s a pass at the top of this valley, with red stones on it. After that it’s Hammerfell.
 
-[Close-up, static, 6s] Ilmiril thinks, then nods slowly.
-> Close-up, static. {ILMIRIL_CLOAK}, huddled under a rock ledge in {HILLS}, thinks, then nods slowly. Wet hair on her cheeks, cold blue light, cautious and alert. Shallow focus, small natural movements, eyes doing most of the work.
+[Close-up, static, 6s] Imoryn thinks, then nods slowly.
+> Close-up, static. {IMORYN_CLOAK}, huddled under a rock ledge in {HILLS}, thinks, then nods slowly. Wet hair on her cheeks, cold blue light, cautious and alert. Shallow focus, small natural movements, eyes doing most of the work.
 
-@ILMIRIL
+@IMORYN
 They were thrown out of Hammerfell. After the war. They can’t bring soldiers over.
 
-[Close-up, static, 7s] Titus gets his knees under him, ready to move.
-> Close-up, static. {TITUS_BOOTS}, lying under a rock ledge in {HILLS}, gets his knees under him, ready to move. Rain dripping from the rock before his face, cold blue light, suspicion.
+[Close-up, static, 7s] Aurel gets his knees under him, ready to move.
+> Close-up, static. {AUREL_BOOTS}, lying under a rock ledge in {HILLS}, gets his knees under him, ready to move. Rain dripping from the rock before his face, cold blue light, suspicion.
 
-@TITUS
+@AUREL
 So we’ve got till it’s light. Ammar. Can you walk?
 
 @AMMAR (off)
@@ -463,12 +463,12 @@ For a bit.
 My mum’s there. She sells eels. You’d have smelled her.
 
 [Two-shot, static, 8s] Varo ladles soup, and pushes the bowl across.
-> Two-shot, static. {TITUS_BOOTS} and {VARO}, facing each other over a long scarred table in {TOLLHOUSE}, the stout man pushing a steaming bowl across the table, the big one looking at it and then at him. Lantern in the window behind them, stove light, steam from two bowls, an old habit of eating together.
+> Two-shot, static. {AUREL_BOOTS} and {VARO}, facing each other over a long scarred table in {TOLLHOUSE}, the stout man pushing a steaming bowl across the table, the big one looking at it and then at him. Lantern in the window behind them, stove light, steam from two bowls, an old habit of eating together.
 
 @VARO
 Eat something. It’s hot.
 
-@TITUS
+@AUREL
 I thought you were under that tower.
 
 [Medium close-up, static, 9s] Varo has got some clothes on since.
@@ -478,7 +478,7 @@ I thought you were under that tower.
 I was on the stairs. I got to P. I’ve got nine men left, and somebody’s trousers.
 
 [Medium shot, static, 8s] Ammar is holding his bowl under his chin, for the steam.
-> Medium shot, static. {AMMAR} and {ILMIRIL_CLOAK}, close to the black iron stove in {TOLLHOUSE}, the small man holding a bowl of soup under his chin for the steam, the tall woman eating fast and neatly. Red stove light on wet clothes, steam rising from them, a few minutes of warmth.
+> Medium shot, static. {AMMAR} and {IMORYN_CLOAK}, close to the black iron stove in {TOLLHOUSE}, the small man holding a bowl of soup under his chin for the steam, the tall woman eating fast and neatly. Red stove light on wet clothes, steam rising from them, a few minutes of warmth.
 
 @AMMAR
 You left out the carrots, Captain. You always leave out the carrots.
@@ -489,10 +489,10 @@ You left out the carrots, Captain. You always leave out the carrots.
 @VARO
 That’s him. That’s my bookkeeper. I never saw him with his coat on.
 
-[Medium close-up, static, 12s] Titus leans over the table.
-> Medium close-up, static. {TITUS_BOOTS}, seated at the table in {TOLLHOUSE}, leans across the table, his soup untouched, speaking low and fast. Lantern light on his wet hair, dark wall behind, slowly beginning to understand.
+[Medium close-up, static, 12s] Aurel leans over the table.
+> Medium close-up, static. {AUREL_BOOTS}, seated at the table in {TOLLHOUSE}, leans across the table, his soup untouched, speaking low and fast. Lantern light on his wet hair, dark wall behind, slowly beginning to understand.
 
-@TITUS
+@AUREL
 He’s added it up. The elves have been buying brass for years, and it’s all for one thing. They killed your whole watch to keep that quiet.
 
 [Medium close-up, static, 8s] Varo rubs his moustache for a while.
@@ -501,16 +501,16 @@ He’s added it up. The elves have been buying brass for years, and it’s all f
 @VARO
 I believe you.
 
-@TITUS (off)
+@AUREL (off)
 You do?
 
 @VARO
 I saw their faces. They were embarrassed.
 
-[Medium close-up, static, 11s] Titus is already planning it.
-> Medium close-up, static. {TITUS_BOOTS}, seated at the table in {TOLLHOUSE}, puts a finger on the table and draws a road with it, already planning. Lantern light on his wet hair, dark wall behind, slowly beginning to understand.
+[Medium close-up, static, 11s] Aurel is already planning it.
+> Medium close-up, static. {AUREL_BOOTS}, seated at the table in {TOLLHOUSE}, puts a finger on the table and draws a road with it, already planning. Lantern light on his wet hair, dark wall behind, slowly beginning to understand.
 
-@TITUS
+@AUREL
 So who does it go to? You’d have to send two riders, on two roads. If one of them gets stopped...
 
 [Medium close-up, static, 8s] Varo picks up the ladle.
@@ -519,16 +519,16 @@ So who does it go to? You’d have to send two riders, on two roads. If one of t
 @VARO
 There’s more here. Give me your bowl.
 
-@TITUS (off)
+@AUREL (off)
 Varo.
 
 @VARO
 How’s that knee?
 
-[Medium close-up, static, 6s] Titus puts his hand flat over his bowl.
-> Medium close-up, static. {TITUS_BOOTS}, seated at the table in {TOLLHOUSE}, puts his hand flat over his full bowl, watching the other man’s face. Lantern light on his wet hair, dark wall behind, slowly beginning to understand.
+[Medium close-up, static, 6s] Aurel puts his hand flat over his bowl.
+> Medium close-up, static. {AUREL_BOOTS}, seated at the table in {TOLLHOUSE}, puts his hand flat over his full bowl, watching the other man’s face. Lantern light on his wet hair, dark wall behind, slowly beginning to understand.
 
-@TITUS
+@AUREL
 You asked me that already. Who does it go to?
 
 [Medium close-up, static, 6s] Varo puts the ladle down.
@@ -537,10 +537,10 @@ You asked me that already. Who does it go to?
 @VARO
 Nobody.
 
-[Medium close-up, static, 9s] Titus has turned his head toward the window.
-> Medium close-up, static. {TITUS_BOOTS}, seated at the table in {TOLLHOUSE}, slowly turns his head toward the lantern burning in the window. Lantern light on his wet hair, dark wall behind, slowly beginning to understand.
+[Medium close-up, static, 9s] Aurel has turned his head toward the window.
+> Medium close-up, static. {AUREL_BOOTS}, seated at the table in {TOLLHOUSE}, slowly turns his head toward the lantern burning in the window. Lantern light on his wet hair, dark wall behind, slowly beginning to understand.
 
-@TITUS
+@AUREL
 You’ll want to cover that lantern. You can see it from the whole valley.
 
 @VARO (off)
@@ -561,10 +561,10 @@ Every captain’s got a sealed order. You open it if there’s trouble with the 
 @VARO
 If they ask for a prisoner, we hand him over. If one fort says no, that’s the treaty broken, and there’s an army here in a month.
 
-[Medium close-up, static, 5s] Titus shakes his head.
-> Medium close-up, static. {TITUS_BOOTS}, seated at the table in {TOLLHOUSE}, shakes his head slowly, wanting it not to be so. Lantern light on his wet hair, dark wall behind, slowly beginning to understand.
+[Medium close-up, static, 5s] Aurel shakes his head.
+> Medium close-up, static. {AUREL_BOOTS}, seated at the table in {TOLLHOUSE}, shakes his head slowly, wanting it not to be so. Lantern light on his wet hair, dark wall behind, slowly beginning to understand.
 
-@TITUS
+@AUREL
 They don’t know we’re here.
 
 [Medium close-up, static, 12s] Varo makes himself look up.
@@ -573,13 +573,13 @@ They don’t know we’re here.
 @VARO
 They said, if you see them, put a light in the window. I was at the door when you came over the hill. I knew you by the walk.
 
-[Medium shot, static, 5s] Ammar and Ilmiril have stopped eating.
-> Medium shot, static. {AMMAR} and {ILMIRIL_CLOAK}, close to the black iron stove in {TOLLHOUSE}, both sitting quite still with their spoons in the air, faces turned toward the table. Red stove light on wet clothes, steam rising from them, a few minutes of warmth.
+[Medium shot, static, 5s] Ammar and Imoryn have stopped eating.
+> Medium shot, static. {AMMAR} and {IMORYN_CLOAK}, close to the black iron stove in {TOLLHOUSE}, both sitting quite still with their spoons in the air, faces turned toward the table. Red stove light on wet clothes, steam rising from them, a few minutes of warmth.
 
-[Two-shot, static, 9s] Titus and Varo sit there with the food going cold.
-> Two-shot, static. {TITUS_BOOTS} and {VARO}, facing each other over a long scarred table in {TOLLHOUSE}, neither man moving, two cups and two bowls between them going cold. Lantern in the window behind them, stove light, steam from two bowls, an old habit of eating together.
+[Two-shot, static, 9s] Aurel and Varo sit there with the food going cold.
+> Two-shot, static. {AUREL_BOOTS} and {VARO}, facing each other over a long scarred table in {TOLLHOUSE}, neither man moving, two cups and two bowls between them going cold. Lantern in the window behind them, stove light, steam from two bowls, an old habit of eating together.
 
-@TITUS
+@AUREL
 You could have told me at the door.
 
 @VARO
@@ -589,24 +589,24 @@ I wanted you to have something to eat.
 > Medium close-up, static. {VARO}, seated at the table in {TOLLHOUSE}, spreads his hands on the scarred wood, palms up. Lantern light on his soot-streaked face, the window behind him, a man paying for every sentence.
 
 @VARO
-I’ve got nine men, Titus. That one out there’s nineteen.
+I’ve got nine men, Aurel. That one out there’s nineteen.
 
-@TITUS (off)
+@AUREL (off)
 We were nineteen.
 
 @VARO
 Yes. We were.
 
-[Medium close-up, static, 9s] Ilmiril has put her bowl down and pulled up her hood.
-> Medium close-up, static. {ILMIRIL_CLOAK}, standing by the stove in {TOLLHOUSE}, sets her bowl on the stove, pulls up her hood and helps someone beside her to stand. Red stove light, wet hair, already looking for the door.
+[Medium close-up, static, 9s] Imoryn has put her bowl down and pulled up her hood.
+> Medium close-up, static. {IMORYN_CLOAK}, standing by the stove in {TOLLHOUSE}, sets her bowl on the stove, pulls up her hood and helps someone beside her to stand. Red stove light, wet hair, already looking for the door.
 
-@ILMIRIL
+@IMORYN
 How long have we got?
 
 @VARO (off)
 They were at the ford. Half an hour. Less, if they run.
 
-[Medium close-up, static, 10s] Varo pushes one of the two cups an inch toward Titus.
+[Medium close-up, static, 10s] Varo pushes one of the two cups an inch toward Aurel.
 > Medium close-up, static. {VARO}, seated at the table in {TOLLHOUSE}, pushes one of two tin cups an inch across the table and does not let go of it. Lantern light on his soot-streaked face, the window behind him, a man paying for every sentence.
 
 @VARO
@@ -618,10 +618,10 @@ It’s in the report that there were two cups on the table. When you killed that
 @VARO
 I couldn’t understand it. You’re not a man who...
 
-[Medium close-up, static, 4s] Titus gets up.
-> Medium close-up, static. {TITUS_BOOTS}, seated at the table in {TOLLHOUSE}, pushes back the bench and stands, his face shut. Lantern light on his wet hair, dark wall behind, slowly beginning to understand.
+[Medium close-up, static, 4s] Aurel gets up.
+> Medium close-up, static. {AUREL_BOOTS}, seated at the table in {TOLLHOUSE}, pushes back the bench and stands, his face shut. Lantern light on his wet hair, dark wall behind, slowly beginning to understand.
 
-@TITUS
+@AUREL
 Leave it.
 
 [Medium close-up, static, 11s] Varo stands too, buttoning his uniform with clumsy fingers.
@@ -662,8 +662,8 @@ There’s a name on this one. They’ve all got names on.
 @S’RIFA
 They’re the ones who died throwing the elves out. The Empire signed the peace. These people didn’t. It took them five years. On this side, nobody can touch you.
 
-[Medium shot, handheld, 7s] Ammar is walking on Titus’s arm, bent over. He has started to count his steps aloud.
-> Medium shot, handheld. {TITUS_BOOTS} holding up {AMMAR}, on the last slope below {BORDER}, the small man bent nearly double, moving his lips at every step, the big one matching his pace. Grey-blue half-light, wind, breath steaming, one man walking for two.
+[Medium shot, handheld, 7s] Ammar is walking on Aurel’s arm, bent over. He has started to count his steps aloud.
+> Medium shot, handheld. {AUREL_BOOTS} holding up {AMMAR}, on the last slope below {BORDER}, the small man bent nearly double, moving his lips at every step, the big one matching his pace. Grey-blue half-light, wind, breath steaming, one man walking for two.
 
 @AMMAR
 Two hundred and six. Two hundred and seven.
@@ -677,8 +677,8 @@ Two hundred and six. Two hundred and seven.
 @DECIUS
 Stand still! You. The big one. Turn round.
 
-[Medium close-up, static, 5s] Titus lets go of Ammar, who sits down where he is.
-> Medium close-up, static. {TITUS_BOOTS}, standing in front of a red painted stone on {BORDER}, turns slowly round, lowering a small man to the ground beside him with one arm. Grey-blue light, wind pulling at his tunic, tired, not raising his hands.
+[Medium close-up, static, 5s] Aurel lets go of Ammar, who sits down where he is.
+> Medium close-up, static. {AUREL_BOOTS}, standing in front of a red painted stone on {BORDER}, turns slowly round, lowering a small man to the ground beside him with one arm. Grey-blue light, wind pulling at his tunic, tired, not raising his hands.
 
 [Medium close-up, static, 10s] Decius gets it out in pieces.
 > Medium close-up, static. {DECIUS}, facing the camera on {BORDER}, shouts with his voice breaking, tears cutting lines in the soot. Grey-blue light, sweat and soot, wind, rage that is mostly grief.
@@ -692,22 +692,22 @@ Marcus was on the stairs. He was on the stairs, and all your doors were open. He
 @DECIUS
 What did he ever do to you?
 
-[Medium close-up, static, 8s] Titus speaks as he would to a recruit.
-> Medium close-up, static. {TITUS_BOOTS}, standing in front of a red painted stone on {BORDER}, speaks quietly, as he would to a recruit, his empty hands at his sides. Grey-blue light, wind pulling at his tunic, tired, not raising his hands.
+[Medium close-up, static, 8s] Aurel speaks as he would to a recruit.
+> Medium close-up, static. {AUREL_BOOTS}, standing in front of a red painted stone on {BORDER}, speaks quietly, as he would to a recruit, his empty hands at his sides. Grey-blue light, wind pulling at his tunic, tired, not raising his hands.
 
-@TITUS
+@AUREL
 Nothing. Did you look at his chest?
 
 @DECIUS (off)
 What?
 
-@TITUS
+@AUREL
 There was a burn on it. It was blue.
 
-[Medium close-up, static, 9s] Ilmiril says it, since somebody has to.
-> Medium close-up, static. {ILMIRIL_CLOAK}, hood down, on {BORDER}, lifts her chin and speaks out clearly, looking straight at the armed man. Grey-blue light, wind in her loose hair, exact even when frightened.
+[Medium close-up, static, 9s] Imoryn says it, since somebody has to.
+> Medium close-up, static. {IMORYN_CLOAK}, hood down, on {BORDER}, lifts her chin and speaks out clearly, looking straight at the armed man. Grey-blue light, wind in her loose hair, exact even when frightened.
 
-@ILMIRIL
+@IMORYN
 That’s lightning. It’s a spell. None of us can do that, and your captain was there. You can ask him.
 
 [Medium close-up, static, 9s] Decius did see it. He had not wanted to think about it.
@@ -722,10 +722,10 @@ Somebody’d done his coat up. All the buttons. He never did it up, he said it c
 @DECIUS
 Who did that?
 
-[Medium close-up, static, 8s] Titus takes a moment.
-> Medium close-up, static. {TITUS_BOOTS}, standing in front of a red painted stone on {BORDER}, looks at the ground, then at the corporal. Grey-blue light, wind pulling at his tunic, tired, not raising his hands.
+[Medium close-up, static, 8s] Aurel takes a moment.
+> Medium close-up, static. {AUREL_BOOTS}, standing in front of a red painted stone on {BORDER}, looks at the ground, then at the corporal. Grey-blue light, wind pulling at his tunic, tired, not raising his hands.
 
-@TITUS
+@AUREL
 He was cold.
 
 [Medium close-up, static, 8s] Decius opens his mouth to answer, and cannot.
@@ -740,7 +740,7 @@ He was cold.
 @DECIUS
 We can’t go past here anyway. How long do you need?
 
-@TITUS (off)
+@AUREL (off)
 You don’t have to do that.
 
 @DECIUS
@@ -749,20 +749,20 @@ He was going to be godfather to my girl.
 [Wide shot, static, 6s] The four of them go back down, spread out in a line, the way they were taught.
 > Wide shot, static. Across {BORDER}, four soldiers walk away down the slope in a well-spaced line toward the torches, not hurrying. Grey-blue half-light, wind, the stones going away in a line on both sides like people waiting.
 
-[Two-shot, static, 11s] Titus tries to get Ammar up again. His legs will not have it.
-> Two-shot, static. {AMMAR} and {TITUS_BOOTS}, close together against a red boulder on {BORDER}, ten yards short of the painted line, the big man pulling, the small man’s legs refusing to straighten. Flat grey light, wind in the grass, awkward and very quiet.
+[Two-shot, static, 11s] Aurel tries to get Ammar up again. His legs will not have it.
+> Two-shot, static. {AMMAR} and {AUREL_BOOTS}, close together against a red boulder on {BORDER}, ten yards short of the painted line, the big man pulling, the small man’s legs refusing to straighten. Flat grey light, wind in the grass, awkward and very quiet.
 
-@TITUS
+@AUREL
 Up. It’s another ten yards. It’s that stone there.
 
 @AMMAR
 This is a good stone.
 
-@TITUS
+@AUREL
 This is the wrong side of it.
 
-[Medium shot, handheld, 8s] Titus takes him under the arms and drags him backwards past the red stone, and sets him down against the other side of it.
-> Medium shot, handheld. {TITUS_BOOTS} drags a small limp man in a long brown coat backwards past a red painted boulder on {BORDER} and sets him down against its far side. Heels scoring the mud, grey light, clumsy care.
+[Medium shot, handheld, 8s] Aurel takes him under the arms and drags him backwards past the red stone, and sets him down against the other side of it.
+> Medium shot, handheld. {AUREL_BOOTS} drags a small limp man in a long brown coat backwards past a red painted boulder on {BORDER} and sets him down against its far side. Heels scoring the mud, grey light, clumsy care.
 
 [Wide shot, static, 6s] Behind them, down the hill, there is shouting, and steel. S’rifa does not let anyone look.
 > Wide shot, static. Across {BORDER}, {SRIFA} pushes two taller figures onward past the stones by the backs of their legs, away from the sound of fighting. Grey-blue half-light, wind, the stones going away in a line on both sides like people waiting.
@@ -778,8 +778,8 @@ This is the wrong side of it.
 [Wide shot, static, 7s] Five torches light up on the left. Then five on the right.
 > Wide shot, static. Across {TALL_GRASS}, five torches flare in a row at the left edge of the field, then five more at the right edge. Deep blue darkness, mist lying in the hollows, everything wet, a great quiet that is about to break.
 
-[Close shot, static, at ground level, 6s] Titus pulls Ammar down by the coat and lies half on top of him.
-> Close shot, static, at ground level. Between wet stems in {TALL_GRASS}, {TITUS_BOOTS} pulls a smaller man down into the grass and covers him with his own body. Blue darkness, one line of orange light moving across the blades, water dripping, nobody breathing.
+[Close shot, static, at ground level, 6s] Aurel pulls Ammar down by the coat and lies half on top of him.
+> Close shot, static, at ground level. Between wet stems in {TALL_GRASS}, {AUREL_BOOTS} pulls a smaller man down into the grass and covers him with his own body. Blue darkness, one line of orange light moving across the blades, water dripping, nobody breathing.
 
 [Wide shot, static, 8s] The two lines start to walk toward each other. Every few steps a torch dips to the ground, and comes up again.
 > Wide shot, static. Across {TALL_GRASS}, two lines of torches advance toward each other, now and then one dipping low into the grass and rising again. Deep blue darkness, mist lying in the hollows, everything wet, a great quiet that is about to break.
@@ -790,14 +790,14 @@ This is the wrong side of it.
 [Close shot, static, at ground level, 6s] A sword point parts the grass, an arm’s length away, looks in, and goes away again.
 > Close shot, static, at ground level. Between wet stems in {TALL_GRASS}, a slim sword point parts the stems, hangs there, and withdraws. Blue darkness, one line of orange light moving across the blades, water dripping, nobody breathing.
 
-[Close shot, static, at ground level, 6s] Ilmiril is lying on her back. She has taken hold of S’rifa’s hand, or S’rifa has taken hers.
-> Close shot, static, at ground level. Between wet stems in {TALL_GRASS}, {ILMIRIL_CLOAK} lies on her back staring up, gripping the small grey-furred hand of {SRIFA} beside her. Blue darkness, one line of orange light moving across the blades, water dripping, nobody breathing.
+[Close shot, static, at ground level, 6s] Imoryn is lying on her back. She has taken hold of S’rifa’s hand, or S’rifa has taken hers.
+> Close shot, static, at ground level. Between wet stems in {TALL_GRASS}, {IMORYN_CLOAK} lies on her back staring up, gripping the small grey-furred hand of {SRIFA} beside her. Blue darkness, one line of orange light moving across the blades, water dripping, nobody breathing.
 
 [Medium shot, static, low angle, 9s] Larethil comes through the grass, in no hurry. She is looking at the sky, to see how long she has left.
 > Medium shot, static, low angle. {LARETHIL_PALE}, waist-deep in {TALL_GRASS}, walks slowly past the camera within a yard, her face lifted toward a pale line in the sky. Torches behind her, the first grey line in the sky above, a clean coat in a wet field.
 
-[Close shot, static, at ground level, 6s] The hem of her coat goes by Titus’s face. There is not a drop of mud on it.
-> Close shot, static, at ground level. Between wet stems in {TALL_GRASS}, {TITUS_BOOTS} lies still as the clean hem of a pale coat brushes past his face. Blue darkness, one line of orange light moving across the blades, water dripping, nobody breathing.
+[Close shot, static, at ground level, 6s] The hem of her coat goes by Aurel’s face. There is not a drop of mud on it.
+> Close shot, static, at ground level. Between wet stems in {TALL_GRASS}, {AUREL_BOOTS} lies still as the clean hem of a pale coat brushes past his face. Blue darkness, one line of orange light moving across the blades, water dripping, nobody breathing.
 
 [Wide shot, static, 6s] The two lines go through each other and on.
 > Wide shot, static. Across {TALL_GRASS}, the two rows of torches meet, pass through each other like combs and move apart. Deep blue darkness, mist lying in the hollows, everything wet, a great quiet that is about to break.
@@ -846,10 +846,10 @@ You’re a guard?
 @FENN (off)
 Since the spring.
 
-[Medium close-up, static, 6s] Ilmiril has seen a torch turn round.
-> Medium close-up, static. {ILMIRIL_CLOAK}, crouching low in {TALL_GRASS}, watches one tiny torch at the edge of the field stop and turn back. Dark blue light, mist on her cloak, watching the edges of the field.
+[Medium close-up, static, 6s] Imoryn has seen a torch turn round.
+> Medium close-up, static. {IMORYN_CLOAK}, crouching low in {TALL_GRASS}, watches one tiny torch at the edge of the field stop and turn back. Dark blue light, mist on her cloak, watching the edges of the field.
 
-@ILMIRIL
+@IMORYN
 One of them has turned round.
 
 [Medium close-up, static, 10s] Fenn opens his other hand to show them.
@@ -882,8 +882,8 @@ He was in the end cell. He’s tall. He’s got an ear like that. He was teachin
 @DRO’ZHAN
 Yes.
 
-[Medium close-up, static, 5s] Titus looks at Dro’zhan.
-> Medium close-up, static. {TITUS_BOOTS}, kneeling by a thornbush in {TALL_GRASS}, turns his head and looks at someone beside him without a word. Dark blue light, wet grass behind him, hands that know what to do.
+[Medium close-up, static, 5s] Aurel looks at Dro’zhan.
+> Medium close-up, static. {AUREL_BOOTS}, kneeling by a thornbush in {TALL_GRASS}, turns his head and looks at someone beside him without a word. Dark blue light, wet grass behind him, hands that know what to do.
 
 [Medium close-up, static, 11s] Dro’zhan cannot stop now.
 > Medium close-up, static. {DROZHAN_PRISON}, crouching by a thornbush in {TALL_GRASS}, goes on talking, his hands drawing it in the air, unable to stop. Dark blue light, mist behind him, torches tiny in the distance, wanting to leave.
@@ -897,31 +897,31 @@ He was in front of us. He went up those stairs like a hare. He’ll be half way 
 @FENN
 Oh, good. That’s good. I thought it was my fault.
 
-[Medium close-up, static, 8s] Ilmiril speaks low, and quite reasonably.
-> Medium close-up, static. {ILMIRIL_CLOAK}, crouching low in {TALL_GRASS}, speaks low over her shoulder, eyes on the far torches. Dark blue light, mist on her cloak, watching the edges of the field.
+[Medium close-up, static, 8s] Imoryn speaks low, and quite reasonably.
+> Medium close-up, static. {IMORYN_CLOAK}, crouching low in {TALL_GRASS}, speaks low over her shoulder, eyes on the far torches. Dark blue light, mist on her cloak, watching the edges of the field.
 
-@ILMIRIL
+@IMORYN
 We could go now. They would stop for him. I’m not recommending it. I’m only saying what’s true.
 
-[Medium close-up, static, 6s] Titus takes the boy’s heel in one hand.
-> Medium close-up, static. {TITUS_BOOTS}, kneeling by a thornbush in {TALL_GRASS}, takes hold of a thin ankle with one hand and a heel with the other. Dark blue light, wet grass behind him, hands that know what to do.
+[Medium close-up, static, 6s] Aurel takes the boy’s heel in one hand.
+> Medium close-up, static. {AUREL_BOOTS}, kneeling by a thornbush in {TALL_GRASS}, takes hold of a thin ankle with one hand and a heel with the other. Dark blue light, wet grass behind him, hands that know what to do.
 
-@TITUS
+@AUREL
 What’s your name?
 
 @FENN (off)
 Fenn.
 
-[Medium close-up, static, 7s] Titus holds out his own arm.
-> Medium close-up, static. {TITUS_BOOTS}, kneeling by a thornbush in {TALL_GRASS}, pushes his own forearm toward the boy’s mouth, the sleeve pulled down over it. Dark blue light, wet grass behind him, hands that know what to do.
+[Medium close-up, static, 7s] Aurel holds out his own arm.
+> Medium close-up, static. {AUREL_BOOTS}, kneeling by a thornbush in {TALL_GRASS}, pushes his own forearm toward the boy’s mouth, the sleeve pulled down over it. Dark blue light, wet grass behind him, hands that know what to do.
 
-@TITUS
+@AUREL
 Bite on that. Not your tongue. Where are you from, Fenn?
 
-[Medium close-up, static, 5s] Fenn starts to answer. Titus pulls.
+[Medium close-up, static, 5s] Fenn starts to answer. Aurel pulls.
 > Medium close-up, static. {FENN}, curled up inside a thornbush in {TALL_GRASS}, bites down on a grey sleeve, his eyes bulging, his whole body arching without a cry. Dark blue light through thorns, sweat on his face, trying to be a soldier and failing.
 
-[Medium close-up, static, 9s] Ammar sees Titus looking at him, and thinks he is being hurried.
+[Medium close-up, static, 9s] Ammar sees Aurel looking at him, and thinks he is being hurried.
 > Medium close-up, static. {AMMAR}, sitting in {TALL_GRASS} with his arms round his ribs, lifts one hand politely, his smile grey. Dark blue light, his face grey and shining, glad to be sitting down and ashamed of it.
 
 @AMMAR
@@ -933,8 +933,8 @@ No, no, take your time. I’m glad of the rest. Honestly.
 @FENN
 Leanwell. It’s just over there, behind the cliff. I can show you the narrows. My mum’s going to kill me.
 
-[Wide shot, static, 6s] Titus puts the boy on his feet. The torch at the edge of the field is getting bigger.
-> Wide shot, static. In the middle of {TALL_GRASS} stands one big black thornbush, {TITUS_BOOTS} lifts {FENN} to his feet by the back of his huge tunic as one distant torch grows larger. Dark blue light, mist, torches far off at the edges of the field, a sound of breathing where nobody should be.
+[Wide shot, static, 6s] Aurel puts the boy on his feet. The torch at the edge of the field is getting bigger.
+> Wide shot, static. In the middle of {TALL_GRASS} stands one big black thornbush, {AUREL_BOOTS} lifts {FENN} to his feet by the back of his huge tunic as one distant torch grows larger. Dark blue light, mist, torches far off at the edges of the field, a sound of breathing where nobody should be.
 
 ## 7. EXT. THE NARROWS. BEFORE DAWN
 
@@ -950,10 +950,10 @@ Go under quick. S’rifa’s been running under that for ten years. One day it�
 [Wide shot, static, high angle, 6s] Below, the torches have found the track in the grass.
 > Wide shot, static, high angle. From the top of the cliff at {NARROWS_BORDER}, the grey field below, the torches draw together into one line and start to run along a trail through the grass. Ten small torches gone pale in the coming light, moving fast now, nothing left between them and the rocks.
 
-[Medium shot, static, low angle, 5s] Titus is looking up at the stone too.
-> Medium shot, static, low angle. {TITUS_BOOTS}, high on the rocks beside a huge balanced boulder above {NARROWS_BORDER}, stands at the foot of the rocks with his head tilted back, looking at the stone. Grey sky behind him, breath steaming, a big man made small by a stone.
+[Medium shot, static, low angle, 5s] Aurel is looking up at the stone too.
+> Medium shot, static, low angle. {AUREL_BOOTS}, high on the rocks beside a huge balanced boulder above {NARROWS_BORDER}, stands at the foot of the rocks with his head tilted back, looking at the stone. Grey sky behind him, breath steaming, a big man made small by a stone.
 
-@TITUS
+@AUREL
 Today would do.
 
 [Medium close-up, handheld, 9s] Dro’zhan has Ammar by one arm and the boy by the other.
@@ -962,23 +962,23 @@ Today would do.
 @DRO’ZHAN
 Mind your head. Mind the other side of your head. Is it always this narrow?
 
-[Medium shot, static, low angle, 7s] Titus puts his back against the stone and pushes. Nothing at all happens.
-> Medium shot, static, low angle. {TITUS_BOOTS}, high on the rocks beside a huge balanced boulder above {NARROWS_BORDER}, sets his back to the boulder and his boots to the cliff and pushes until his face darkens; it does not stir. Grey sky behind him, breath steaming, a big man made small by a stone.
+[Medium shot, static, low angle, 7s] Aurel puts his back against the stone and pushes. Nothing at all happens.
+> Medium shot, static, low angle. {AUREL_BOOTS}, high on the rocks beside a huge balanced boulder above {NARROWS_BORDER}, sets his back to the boulder and his boots to the cliff and pushes until his face darkens; it does not stir. Grey sky behind him, breath steaming, a big man made small by a stone.
 
-[Medium shot, static, low angle, 6s] Titus stops, and gets his breath.
-> Medium shot, static, low angle. {TITUS_BOOTS}, high on the rocks beside a huge balanced boulder above {NARROWS_BORDER}, slides down against the stone, gasping, and slaps it with his open hand. Grey sky behind him, breath steaming, a big man made small by a stone.
+[Medium shot, static, low angle, 6s] Aurel stops, and gets his breath.
+> Medium shot, static, low angle. {AUREL_BOOTS}, high on the rocks beside a huge balanced boulder above {NARROWS_BORDER}, slides down against the stone, gasping, and slaps it with his open hand. Grey sky behind him, breath steaming, a big man made small by a stone.
 
-@TITUS
+@AUREL
 It’s stuck. It’s frozen in.
 
-[Medium shot, static, 8s] Ilmiril has climbed up after him in her prison shoes.
-> Medium shot, static. {ILMIRIL_CLOAK}, on her knees at the base of a huge boulder above {NARROWS_BORDER}, crawls up beside the boulder and brushes snow and dirt from a thick seam of blue ice. Grey light, blue ice under her palms, steam starting to rise, worn almost to nothing.
+[Medium shot, static, 8s] Imoryn has climbed up after him in her prison shoes.
+> Medium shot, static. {IMORYN_CLOAK}, on her knees at the base of a huge boulder above {NARROWS_BORDER}, crawls up beside the boulder and brushes snow and dirt from a thick seam of blue ice. Grey light, blue ice under her palms, steam starting to rise, worn almost to nothing.
 
-@ILMIRIL
+@IMORYN
 Then move over. You’re standing on the part I need.
 
-[Medium shot, static, 7s] Ilmiril puts her hands on the ice. They are shaking before she starts.
-> Medium shot, static. {ILMIRIL_CLOAK}, on her knees at the base of a huge boulder above {NARROWS_BORDER}, lays both shaking hands flat on the ice and shuts her eyes; the seam darkens and begins to run. Grey light, blue ice under her palms, steam starting to rise, worn almost to nothing.
+[Medium shot, static, 7s] Imoryn puts her hands on the ice. They are shaking before she starts.
+> Medium shot, static. {IMORYN_CLOAK}, on her knees at the base of a huge boulder above {NARROWS_BORDER}, lays both shaking hands flat on the ice and shuts her eyes; the seam darkens and begins to run. Grey light, blue ice under her palms, steam starting to rise, worn almost to nothing.
 
 [Medium close-up, handheld, 8s] Dro’zhan comes out on the far side, into the light, and lets go of the other two.
 > Medium close-up, handheld. {DROZHAN_PRISON}, in the crack of {NARROWS_BORDER}, stumbles out of the crack into open grey light and lets go of the two people he was holding. Grey light from above, wet black stone on both sides, breath steaming, arguing with himself.
@@ -995,19 +995,19 @@ I don’t know.
 [Wide shot, static, high angle, 5s] The first runners have reached the rocks.
 > Wide shot, static, high angle. From the top of the cliff at {NARROWS_BORDER}, the grey field below, soldiers in gilded armor reach the foot of the rocks and look up. Ten small torches gone pale in the coming light, moving fast now, nothing left between them and the rocks.
 
-[Medium shot, static, 7s] Ilmiril sags sideways. The water is running down over her knees.
-> Medium shot, static. {ILMIRIL_CLOAK}, on her knees at the base of a huge boulder above {NARROWS_BORDER}, slumps against the rock with meltwater running over her knees, one hand still on the ice. Grey light, blue ice under her palms, steam starting to rise, worn almost to nothing.
+[Medium shot, static, 7s] Imoryn sags sideways. The water is running down over her knees.
+> Medium shot, static. {IMORYN_CLOAK}, on her knees at the base of a huge boulder above {NARROWS_BORDER}, slumps against the rock with meltwater running over her knees, one hand still on the ice. Grey light, blue ice under her palms, steam starting to rise, worn almost to nothing.
 
-@ILMIRIL
+@IMORYN
 That’s all there is. Push it now.
 
-[Medium shot, static, low angle, 8s] Titus pushes. A second pair of hands arrives beside his. They are furry.
-> Medium shot, static, low angle. {TITUS_BOOTS}, high on the rocks beside a huge balanced boulder above {NARROWS_BORDER}, heaves at the boulder, and {DROZHAN_PRISON} scrambles up beside him and sets his thin shoulder to it. Grey sky behind him, breath steaming, a big man made small by a stone.
+[Medium shot, static, low angle, 8s] Aurel pushes. A second pair of hands arrives beside his. They are furry.
+> Medium shot, static, low angle. {AUREL_BOOTS}, high on the rocks beside a huge balanced boulder above {NARROWS_BORDER}, heaves at the boulder, and {DROZHAN_PRISON} scrambles up beside him and sets his thin shoulder to it. Grey sky behind him, breath steaming, a big man made small by a stone.
 
-[Medium shot, static, low angle, 7s] Titus looks at him while they push.
-> Medium shot, static, low angle. {TITUS_BOOTS}, high on the rocks beside a huge balanced boulder above {NARROWS_BORDER}, turns his red straining face toward the person pushing next to him, astonished. Grey sky behind him, breath steaming, a big man made small by a stone.
+[Medium shot, static, low angle, 7s] Aurel looks at him while they push.
+> Medium shot, static, low angle. {AUREL_BOOTS}, high on the rocks beside a huge balanced boulder above {NARROWS_BORDER}, turns his red straining face toward the person pushing next to him, astonished. Grey sky behind him, breath steaming, a big man made small by a stone.
 
-@TITUS
+@AUREL
 What are you doing here?
 
 @DRO’ZHAN (off)
@@ -1017,10 +1017,10 @@ Don’t talk to me.
 > Low angle, static. The huge boulder above {NARROWS_BORDER}, tips slowly, hangs a moment, then drops into the mouth of the crack with a burst of dust and stones. Grey sky opening behind it, ice cracking like a whip, a roar that goes on and on.
 
 [Medium shot, static, 6s] The dust settles. The three of them are on the right side of it, on their backs.
-> Medium shot, static. On the rock wall closing {NARROWS_BORDER}, {TITUS_BOOTS}, {DROZHAN_PRISON} and {ILMIRIL_CLOAK} lie on their backs in the rubble, coughing, looking up at a strip of sky. Dust hanging in grey light, pebbles still running down, two sides of a shut door.
+> Medium shot, static. On the rock wall closing {NARROWS_BORDER}, {AUREL_BOOTS}, {DROZHAN_PRISON} and {IMORYN_CLOAK} lie on their backs in the rubble, coughing, looking up at a strip of sky. Dust hanging in grey light, pebbles still running down, two sides of a shut door.
 
 [Medium shot, static, 7s] Then a voice comes through the stones, near and quite calm.
-> Medium shot, static. On the rock wall closing {NARROWS_BORDER}, {TITUS_BOOTS} lifts one hand for silence and turns his face toward the blocked stones. Dust hanging in grey light, pebbles still running down, two sides of a shut door.
+> Medium shot, static. On the rock wall closing {NARROWS_BORDER}, {AUREL_BOOTS} lifts one hand for silence and turns his face toward the blocked stones. Dust hanging in grey light, pebbles still running down, two sides of a shut door.
 
 @LARETHIL (off)
 Is anybody hurt on your side?
@@ -1046,25 +1046,25 @@ Do have that man’s ribs seen to.
 > Wide shot, static. In {HOLLOW}, three ragged figures walk out of the rocks into pale grass, a fourth far behind them, small, stopping and starting. Thin white light, no wind, a bird trying a few notes, the first quiet since the evening before.
 
 [Two-shot, static, 9s] Ammar looks for somewhere, and lets himself down against a stone.
-> Two-shot, static. {AMMAR} and {TITUS_BOOTS}, beside a pale boulder in {HOLLOW}, the small man lowering himself with great care against the stone, the big one standing over him. Thin white light, wet grass, ordinary tiredness and something worse under it.
+> Two-shot, static. {AMMAR} and {AUREL_BOOTS}, beside a pale boulder in {HOLLOW}, the small man lowering himself with great care against the stone, the big one standing over him. Thin white light, wet grass, ordinary tiredness and something worse under it.
 
 @AMMAR
 I’ll just sit down a minute.
 
-@TITUS
+@AUREL
 All right. We’ve got a minute now.
 
-[Close-up, static, 7s] Ilmiril looks at her palm, which has come away red from the small man’s back.
-> Close-up, static. {ILMIRIL_CLOAK}, kneeling in {HOLLOW}, looks at her palm, which has come away red from the small man’s back. Flat grey dawn light, loose hair fallen across her face, concentration near to tears.
+[Close-up, static, 7s] Imoryn looks at her palm, which has come away red from the small man’s back.
+> Close-up, static. {IMORYN_CLOAK}, kneeling in {HOLLOW}, looks at her palm, which has come away red from the small man’s back. Flat grey dawn light, loose hair fallen across her face, concentration near to tears.
 
-@ILMIRIL
+@IMORYN
 Why is your back wet?
 
-[Close-up, static, 5s] Ilmiril looks behind him, and goes still.
-> Close-up, static. {ILMIRIL_CLOAK}, kneeling in {HOLLOW}, looks behind him, and goes still. Flat grey dawn light, loose hair fallen across her face, concentration near to tears. Steady frame, shallow focus, breath and small gestures only.
+[Close-up, static, 5s] Imoryn looks behind him, and goes still.
+> Close-up, static. {IMORYN_CLOAK}, kneeling in {HOLLOW}, looks behind him, and goes still. Flat grey dawn light, loose hair fallen across her face, concentration near to tears. Steady frame, shallow focus, breath and small gestures only.
 
-@ILMIRIL
-Don’t move. Titus. There’s a bolt in him. It’s broken off.
+@IMORYN
+Don’t move. Aurel. There’s a bolt in him. It’s broken off.
 
 [Medium shot, static, 6s] Dro’zhan comes closer, then stops coming closer.
 > Medium shot, static. {DROZHAN_PRISON}, standing a little way off in {HOLLOW}, comes closer, then stops coming closer. Flat grey dawn light, dew in his fur, hands with nothing to do.
@@ -1084,16 +1084,16 @@ That was all night. We walked all night!
 @AMMAR
 It wasn’t so bad to begin with. It got worse on the hill.
 
-[Close-up, static, 8s] Titus crouches down in front of him.
-> Close-up, static. {TITUS_BOOTS}, in {HOLLOW}, crouches down in front of a wounded man. Flat grey dawn light, wind, mud drying on his face, a man out of his depth. Quiet natural acting, shallow focus, background lost in the dark.
+[Close-up, static, 8s] Aurel crouches down in front of him.
+> Close-up, static. {AUREL_BOOTS}, in {HOLLOW}, crouches down in front of a wounded man. Flat grey dawn light, wind, mud drying on his face, a man out of his depth. Quiet natural acting, shallow focus, background lost in the dark.
 
-@TITUS
+@AUREL
 Why didn’t you say?
 
 @AMMAR (off)
 You’d have left me there.
 
-@TITUS
+@AUREL
 No.
 
 [Medium close-up, static, 7s] Ammar looks at him, not accusing, only interested.
@@ -1102,10 +1102,10 @@ No.
 @AMMAR
 You’d have thought about it.
 
-[Close-up, static, 6s] Titus looks down at his own hands for a while.
-> Close-up, static. {TITUS_BOOTS}, crouching in {HOLLOW}, looks down at his own hands for a while. Flat grey dawn light, wind, mud drying on his face, a man out of his depth.
+[Close-up, static, 6s] Aurel looks down at his own hands for a while.
+> Close-up, static. {AUREL_BOOTS}, crouching in {HOLLOW}, looks down at his own hands for a while. Flat grey dawn light, wind, mud drying on his face, a man out of his depth.
 
-@TITUS
+@AUREL
 Yes.
 
 [Medium shot, static, 7s] Dro’zhan turns on the elf woman, his voice cracking.
@@ -1114,16 +1114,16 @@ Yes.
 @DRO’ZHAN
 You’re a mage. Do something.
 
-@ILMIRIL (off)
+@IMORYN (off)
 I’m not a healer.
 
 @DRO’ZHAN
 What are you then?
 
-[Close-up, static, 10s] Ilmiril keeps her hand pressed to the wound, ashamed.
-> Close-up, static. {ILMIRIL_CLOAK}, kneeling in {HOLLOW}, keeps her hand pressed to the wound, ashamed. Flat grey dawn light, loose hair fallen across her face, concentration near to tears. The camera does not move, the face slightly off center, shallow focus.
+[Close-up, static, 10s] Imoryn keeps her hand pressed to the wound, ashamed.
+> Close-up, static. {IMORYN_CLOAK}, kneeling in {HOLLOW}, keeps her hand pressed to the wound, ashamed. Flat grey dawn light, loose hair fallen across her face, concentration near to tears. The camera does not move, the face slightly off center, shallow focus.
 
-@ILMIRIL
+@IMORYN
 Heat and cold. That’s what I studied. I can boil water. I can’t put a man back together. I can keep him warm.
 
 [Medium shot, static, 5s] Dro’zhan sits down suddenly in the wet grass.
@@ -1132,8 +1132,8 @@ Heat and cold. That’s what I studied. I can boil water. I can’t put a man ba
 @DRO’ZHAN
 So keep him warm.
 
-[Two-shot, static, 9s] Ammar and Ilmiril sit close, she lays both palms on his chest and the air above them begins to shimmer.
-> Two-shot, static. {AMMAR} and {ILMIRIL_CLOAK}, close together against a pale boulder in {HOLLOW}, sit close, she lays both palms on his chest and the air above them begins to shimmer. Flat grey light, wind, tenderness between strangers.
+[Two-shot, static, 9s] Ammar and Imoryn sit close, she lays both palms on his chest and the air above them begins to shimmer.
+> Two-shot, static. {AMMAR} and {IMORYN_CLOAK}, close together against a pale boulder in {HOLLOW}, sit close, she lays both palms on his chest and the air above them begins to shimmer. Flat grey light, wind, tenderness between strangers.
 
 @AMMAR
 Oh. Oh, that’s nice. Thank you. That’s very kind.
@@ -1144,7 +1144,7 @@ Oh. Oh, that’s nice. Thank you. That’s very kind.
 @AMMAR
 Somebody has to write to Celinne.
 
-@TITUS (off)
+@AUREL (off)
 Who’s Celinne?
 
 @AMMAR
@@ -1156,16 +1156,16 @@ My friend. She looks after the archives. Celinne Fairmont, in Wayrest.
 @AMMAR
 I write on the first of the month, and she’ll be waiting for it. She worries.
 
-[Close-up, static, 8s] Titus nods slowly.
-> Close-up, static. {TITUS_BOOTS}, crouching in {HOLLOW}, nods slowly. Flat grey dawn light, wind, mud drying on his face, a man out of his depth. Shallow focus, small natural movements, eyes doing most of the work.
+[Close-up, static, 8s] Aurel nods slowly.
+> Close-up, static. {AUREL_BOOTS}, crouching in {HOLLOW}, nods slowly. Flat grey dawn light, wind, mud drying on his face, a man out of his depth. Shallow focus, small natural movements, eyes doing most of the work.
 
-@TITUS
+@AUREL
 What do I tell her?
 
 @AMMAR (off)
 I don’t know. What do people put?
 
-@TITUS
+@AUREL
 I don’t know either.
 
 [Medium close-up, static, 12s] Ammar thinks about it seriously.
@@ -1174,10 +1174,10 @@ I don’t know either.
 @AMMAR
 Tell her it comes in twos. A left and a right, all the way down. I never sent her that part. I couldn’t make it add up.
 
-[Two-shot, static, 8s] Ammar and Titus frown at each other, the big man trying to follow.
-> Two-shot, static. {AMMAR} and {TITUS_BOOTS}, close together against a pale boulder in {HOLLOW}, frown at each other, the big man trying to follow. Flat grey light, wet grass, no wind at all, awkward and very quiet.
+[Two-shot, static, 8s] Ammar and Aurel frown at each other, the big man trying to follow.
+> Two-shot, static. {AMMAR} and {AUREL_BOOTS}, close together against a pale boulder in {HOLLOW}, frown at each other, the big man trying to follow. Flat grey light, wet grass, no wind at all, awkward and very quiet.
 
-@TITUS
+@AUREL
 What comes in twos?
 
 @AMMAR
@@ -1189,17 +1189,17 @@ All of it. She’ll see it. She’s much quicker than I am.
 @AMMAR
 I’d have liked to know what it was.
 
-[Two-shot, static, 10s] Ammar and Titus sit side by side now, the small man leaning on the big one’s shoulder.
-> Two-shot, static. {AMMAR} and {TITUS_BOOTS}, close together against a pale boulder in {HOLLOW}, sit side by side now, the small man leaning on the big one’s shoulder. Flat grey light, wet grass, no wind at all, awkward and very quiet.
+[Two-shot, static, 10s] Ammar and Aurel sit side by side now, the small man leaning on the big one’s shoulder.
+> Two-shot, static. {AMMAR} and {AUREL_BOOTS}, close together against a pale boulder in {HOLLOW}, sit side by side now, the small man leaning on the big one’s shoulder. Flat grey light, wet grass, no wind at all, awkward and very quiet.
 
-@TITUS
+@AUREL
 You’ve known her long?
 
 @AMMAR
 Thirteen years. She wrote a book on the old machines, the Dwemer ones, and there was a mistake in it.
 
-[Two-shot, static, 5s] Ammar and Titus look down at the wet earth, where the small man is drawing a sum with his finger.
-> Two-shot, static. {AMMAR} and {TITUS_BOOTS}, close together against a pale boulder in {HOLLOW}, look down at the wet earth, where the small man is drawing a sum with his finger. Flat grey light, wet grass, no wind at all, awkward and very quiet.
+[Two-shot, static, 5s] Ammar and Aurel look down at the wet earth, where the small man is drawing a sum with his finger.
+> Two-shot, static. {AMMAR} and {AUREL_BOOTS}, close together against a pale boulder in {HOLLOW}, look down at the wet earth, where the small man is drawing a sum with his finger. Flat grey light, wet grass, no wind at all, awkward and very quiet.
 
 @AMMAR
 Page forty. A subtraction. So I wrote and told her.
@@ -1210,10 +1210,10 @@ Page forty. A subtraction. So I wrote and told her.
 @AMMAR
 She was so pleased. She said nobody else had got as far as page forty.
 
-[Two-shot, static, 8s] Ammar and Titus stay shoulder to shoulder in the wind.
-> Two-shot, static. {AMMAR} and {TITUS_BOOTS}, close together against a pale boulder in {HOLLOW}, stay shoulder to shoulder in the wind. Flat grey light, wet grass, no wind at all, awkward and very quiet.
+[Two-shot, static, 8s] Ammar and Aurel stay shoulder to shoulder in the wind.
+> Two-shot, static. {AMMAR} and {AUREL_BOOTS}, close together against a pale boulder in {HOLLOW}, stay shoulder to shoulder in the wind. Flat grey light, wet grass, no wind at all, awkward and very quiet.
 
-@TITUS
+@AUREL
 What’s she like?
 
 @AMMAR
@@ -1225,16 +1225,16 @@ I’ve never met her. It’s a long way. We always say next summer.
 @AMMAR
 Are the papers wet?
 
-@TITUS (off)
+@AUREL (off)
 No.
 
 @AMMAR
 You didn’t look.
 
-[Close-up on hands, static, 10s] Titus opens the case and looks. One corner of the list is dark with blood. He folds it under.
-> Close-up on hands, static. {TITUS_BOOTS}, kneeling beside a pale boulder in {HOLLOW}, opens {CASE} on his knee, finds a corner of paper dark with blood and folds it under, out of sight. Thin white light, thick scarred fingers trying to be careful with paper, a small kind lie.
+[Close-up on hands, static, 10s] Aurel opens the case and looks. One corner of the list is dark with blood. He folds it under.
+> Close-up on hands, static. {AUREL_BOOTS}, kneeling beside a pale boulder in {HOLLOW}, opens {CASE} on his knee, finds a corner of paper dark with blood and folds it under, out of sight. Thin white light, thick scarred fingers trying to be careful with paper, a small kind lie.
 
-@TITUS
+@AUREL
 They’re dry.
 
 [Medium close-up, static, 9s] Ammar tries to reach the papers and cannot.
@@ -1243,25 +1243,25 @@ They’re dry.
 @AMMAR
 You’ve got to keep them flat. It’s cheap ink, the master bought it by the barrel. It runs.
 
-[Two-shot, static, 7s] Ammar and Titus face each other, the bundle of papers between them.
-> Two-shot, static. {AMMAR} and {TITUS_BOOTS}, close together against a pale boulder in {HOLLOW}, face each other, the bundle of papers between them. Flat grey light, wet grass, no wind at all, awkward and very quiet.
+[Two-shot, static, 7s] Ammar and Aurel face each other, the bundle of papers between them.
+> Two-shot, static. {AMMAR} and {AUREL_BOOTS}, close together against a pale boulder in {HOLLOW}, face each other, the bundle of papers between them. Flat grey light, wet grass, no wind at all, awkward and very quiet.
 
-@TITUS
+@AUREL
 I’ll keep them flat.
 
 @AMMAR
 And you’ll write to her.
 
-@TITUS
+@AUREL
 Yes.
 
 @AMMAR
 No, say it properly.
 
-[Close-up, static, 7s] Titus swallows, and starts again.
-> Close-up, static. {TITUS_BOOTS}, crouching in {HOLLOW}, swallows, and starts again. Flat grey dawn light, wind, mud drying on his face, a man out of his depth. Quiet natural acting, shallow focus, background lost in the dark.
+[Close-up, static, 7s] Aurel swallows, and starts again.
+> Close-up, static. {AUREL_BOOTS}, crouching in {HOLLOW}, swallows, and starts again. Flat grey dawn light, wind, mud drying on his face, a man out of his depth. Quiet natural acting, shallow focus, background lost in the dark.
 
-@TITUS
+@AUREL
 I’ll write to her. I’m not good at letters. But I’ll see that she gets it.
 
 [Medium close-up, static, 8s] Ammar watches his mouth, checking.
@@ -1270,10 +1270,10 @@ I’ll write to her. I’m not good at letters. But I’ll see that she gets it.
 @AMMAR
 Celinne. It’s two n’s.
 
-@TITUS (off)
+@AUREL (off)
 Two n’s.
 
-[Close-up on hands, static, 12s] Ammar works something out of his waistcoat and puts it in Titus’s hand. It is half of a little stick.
+[Close-up on hands, static, 12s] Ammar works something out of his waistcoat and puts it in Aurel’s hand. It is half of a little stick.
 > Close-up on hands, static. {AMMAR}, propped against a pale boulder in {HOLLOW}, fumbles {BONE_STICK} out of his coat and presses it into a big scarred palm, folding the fingers over it. Thin white light, ink-stained fingers that no longer grip properly, something handed over.
 
 @AMMAR
@@ -1297,13 +1297,13 @@ I didn’t... Dro’zhan wasn’t...
 @AMMAR
 No, no. I’d have looked. I was going to stand up, you know. I was just getting round to it.
 
-[Two-shot, static, 8s] Ammar and Ilmiril stay very close, her hands on his chest, his head tipping toward her shoulder.
-> Two-shot, static. {AMMAR} and {ILMIRIL_CLOAK}, close together against a pale boulder in {HOLLOW}, stay very close, her hands on his chest, his head tipping toward her shoulder. Flat grey light, wind, tenderness between strangers.
+[Two-shot, static, 8s] Ammar and Imoryn stay very close, her hands on his chest, his head tipping toward her shoulder.
+> Two-shot, static. {AMMAR} and {IMORYN_CLOAK}, close together against a pale boulder in {HOLLOW}, stay very close, her hands on his chest, his head tipping toward her shoulder. Flat grey light, wind, tenderness between strangers.
 
 @AMMAR
 My feet are cold.
 
-@ILMIRIL
+@IMORYN
 I’m sorry. I’m trying.
 
 [Medium close-up, static, 7s] Ammar speaks more and more faintly.
@@ -1312,8 +1312,8 @@ I’m sorry. I’m trying.
 @AMMAR
 No, you’re doing very well. It’s only my feet. When I was...
 
-[Close-up, static, 10s] Ilmiril waits for the rest of the sentence and keeps her hands where they are.
-> Close-up, static. {ILMIRIL_CLOAK}, kneeling in {HOLLOW}, waits for the rest of the sentence and keeps her hands where they are. Flat grey dawn light, loose hair fallen across her face, concentration near to tears.
+[Close-up, static, 10s] Imoryn waits for the rest of the sentence and keeps her hands where they are.
+> Close-up, static. {IMORYN_CLOAK}, kneeling in {HOLLOW}, waits for the rest of the sentence and keeps her hands where they are. Flat grey dawn light, loose hair fallen across her face, concentration near to tears.
 
 [Medium shot, static, 5s] Dro’zhan speaks quietly from the grass.
 > Medium shot, static. {DROZHAN_PRISON}, standing a little way off in {HOLLOW}, speaks quietly from the grass. Flat grey dawn light, dew in his fur, hands with nothing to do. Shallow focus, small natural movements, eyes doing most of the work.
@@ -1321,19 +1321,19 @@ No, you’re doing very well. It’s only my feet. When I was...
 @DRO’ZHAN
 You can stop.
 
-@ILMIRIL (off)
+@IMORYN (off)
 He said his feet were cold.
 
-[Two-shot, static, 8s] Ammar and Ilmiril stay as they are, the man’s eyes half open and empty, while she moves her hands down to his feet.
-> Two-shot, static. {AMMAR} and {ILMIRIL_CLOAK}, close together against a pale boulder in {HOLLOW}, stay as they are, the man’s eyes half open and empty, while she moves her hands down to his feet. Flat grey light, wind, tenderness between strangers.
+[Two-shot, static, 8s] Ammar and Imoryn stay as they are, the man’s eyes half open and empty, while she moves her hands down to his feet.
+> Two-shot, static. {AMMAR} and {IMORYN_CLOAK}, close together against a pale boulder in {HOLLOW}, stay as they are, the man’s eyes half open and empty, while she moves her hands down to his feet. Flat grey light, wind, tenderness between strangers.
 
-@TITUS (off)
-Ilmiril.
+@AUREL (off)
+Imoryn.
 
 ## 9. EXT. THE HOLLOW. MORNING
 
 [Wide shot, static, 8s] Later. They carry stones. The boy is asleep in the grass. A Redguard woman with a horse is standing on the path, watching them.
-> Wide shot, static. In {HOLLOW}, {TITUS_BOOTS} and {DROZHAN_PRISON} carry stones to a low mound, while {SENTRY} watches from the path. White flat light, long wet grass, the sound of stone on stone.
+> Wide shot, static. In {HOLLOW}, {AUREL_BOOTS} and {DROZHAN_PRISON} carry stones to a low mound, while {SENTRY} watches from the path. White flat light, long wet grass, the sound of stone on stone.
 
 [Medium shot, static, 9s] Makela looks from the prison tunics to the grave, one hand resting on her sword.
 > Medium shot, static. {SENTRY}, standing in {HOLLOW}, looks from prison rags to a half-built grave, one hand resting on her curved sword. White flat light on her headscarf, a stern face with some kindness in it.
@@ -1341,13 +1341,13 @@ Ilmiril.
 @MAKELA
 This is my road. Is anyone coming after you?
 
-@TITUS (off)
+@AUREL (off)
 Not any more. The narrows are shut.
 
 @MAKELA
 Elves?
 
-@TITUS (off)
+@AUREL (off)
 Yes.
 
 [Medium shot, static, 9s] The sentry thinks about it, then ties her horse’s rein to a thorn tree.
@@ -1362,8 +1362,8 @@ What?
 @MAKELA
 He’s one of ours. His head goes to the west.
 
-[Medium shot, static, 9s] She takes hold of the first stone herself. After a moment Titus takes the other side of it.
-> Medium shot, static. {SENTRY} and {TITUS_BOOTS} bend together over a low mound in {HOLLOW} and lift a heavy stone away between them, starting the work again without a word. White light, silence, shared labor.
+[Medium shot, static, 9s] She takes hold of the first stone herself. After a moment Aurel takes the other side of it.
+> Medium shot, static. {SENTRY} and {AUREL_BOOTS} bend together over a low mound in {HOLLOW} and lift a heavy stone away between them, starting the work again without a word. White light, silence, shared labor.
 
 [Medium shot, static, 9s] The sentry stands at the foot of the finished grave and takes off her headscarf.
 > Medium shot, static. {SENTRY}, in {HOLLOW}, stands at the foot of the finished grave and takes off her headscarf. White flat light, dew on her headscarf, a stern face with some kindness in it.
@@ -1371,22 +1371,22 @@ He’s one of ours. His head goes to the west.
 @MAKELA
 I’ve got to say his name, so they’ll know him over there. Who is he?
 
-@TITUS (off)
+@AUREL (off)
 Ammar.
 
 @MAKELA
 Ammar what?
 
 [Wide shot, static, 10s] The three of them stand by the grave. They look at each other.
-> Wide shot, static. {TITUS_BOOTS}, {DROZHAN_PRISON} and {ILMIRIL_CLOAK} stand in a row at a low stone grave in {HOLLOW}, looking at one another, none of them able to answer. Flat light, silence, shame.
+> Wide shot, static. {AUREL_BOOTS}, {DROZHAN_PRISON} and {IMORYN_CLOAK} stand in a row at a low stone grave in {HOLLOW}, looking at one another, none of them able to answer. Flat light, silence, shame.
 
-@TITUS
+@AUREL
 I don’t know.
 
 @DRO’ZHAN
 Didn’t he say?
 
-@ILMIRIL
+@IMORYN
 We didn’t ask him.
 
 [Medium shot, static, 9s] Makela goes to her saddle, and comes back with a small pot and a brush.
@@ -1410,7 +1410,7 @@ Jode’s fat this week, and Jone’s thin. That’s the big one, and that’s th
 [Long shot, static, 7s] Two moons in the white sky. A big red one, and a small white one.
 > Long shot, static. Above {HOLLOW}, one large pale red moon and one small white one hang close together in the daylight. A white morning sky, two worn discs fading, nothing else moving.
 
-@ILMIRIL (off)
+@IMORYN (off)
 Why do you call them that?
 
 [Medium close-up, static, 12s] S’rifa explains it, as she would explain a road.
@@ -1440,28 +1440,28 @@ Boot.
 [Medium close-up, static, 6s] Dro’zhan knows it too. He does not join in.
 > Medium close-up, static. {DROZHAN_PRISON}, sitting in the grass of {HOLLOW}, opens his eyes at the tune, recognizing it, and his mouth moves without a sound. White light, earth on his hands, too tired to make a joke of it.
 
-[Medium close-up, static, 7s] Titus puts the case under his arm, and then does not know how one leaves.
-> Medium close-up, static. {TITUS_BOOTS}, standing in {HOLLOW}, stands at the foot of the grave with a leather case under his arm, not knowing how one leaves. White flat light, earth to the elbows, the leather case under one arm.
+[Medium close-up, static, 7s] Aurel puts the case under his arm, and then does not know how one leaves.
+> Medium close-up, static. {AUREL_BOOTS}, standing in {HOLLOW}, stands at the foot of the grave with a leather case under his arm, not knowing how one leaves. White flat light, earth to the elbows, the leather case under one arm.
 
 [Wide shot, static, 7s] They go down the other side. Fenn hops in front.
 > Wide shot, static. Down a bare hillside, {PATH_DOWN}. {FENN} hops ahead on one foot and a stick, four tired figures strung out behind him. White haze, hard flat light without sun, the smell of dust after a night of rain.
 
-[Medium shot, static, 6s] Titus stops.
-> Medium shot, static. {TITUS_BOOTS}, stopped in the middle of {PATH_DOWN}, stops so suddenly that he sways, looking down at the ground. White haze, dry cracked mud at his feet, unease in broad daylight.
+[Medium shot, static, 6s] Aurel stops.
+> Medium shot, static. {AUREL_BOOTS}, stopped in the middle of {PATH_DOWN}, stops so suddenly that he sways, looking down at the ground. White haze, dry cracked mud at his feet, unease in broad daylight.
 
 [Extreme close-up, static, high angle, 6s] In the dry mud there is a print of a boot. It has been there for months. One nail is missing from the heel.
 > Extreme close-up, static, high angle. On cracked mud baked hard on {PATH_DOWN}, a boot print, one nail missing from the heel, baked into the earth like brick. Flat white light, every nail sharp, old dust lying in the hollow of the heel.
 
-[Extreme close-up, static, high angle, 7s] Titus puts his foot down next to it, and lifts it.
+[Extreme close-up, static, high angle, 7s] Aurel puts his foot down next to it, and lifts it.
 > Extreme close-up, static, high angle. On cracked mud baked hard on {PATH_DOWN}, a scuffed old boot presses down beside an ancient print and lifts, leaving the same mark with the same nail missing. Flat white light, every nail sharp, old dust lying in the hollow of the heel.
 
 [Medium shot, static, 9s] Dro’zhan has come back to see.
-> Medium shot, static. {TITUS_BOOTS}, stopped in the middle of {PATH_DOWN}, stares at the ground as {DROZHAN_PRISON} walks back up the path to look too. White haze, dry cracked mud at his feet, unease in broad daylight.
+> Medium shot, static. {AUREL_BOOTS}, stopped in the middle of {PATH_DOWN}, stares at the ground as {DROZHAN_PRISON} walks back up the path to look too. White haze, dry cracked mud at his feet, unease in broad daylight.
 
 @DRO’ZHAN
 What? Have you been here before?
 
-@TITUS
+@AUREL
 No.
 
 [Long shot, static, 8s] Below, a village, a thread of smoke, and somebody on a horse, nailing a sheet of paper to a post.
