@@ -3,10 +3,10 @@
   "app/campagne/page.tsx": "1a9e7a4cff9c",
   "app/campagne/personnages/[slug]/page.tsx": "012d888bc2b9",
   "app/campagne/personnages/page.tsx": "533bec7e39a2",
-  "app/campagne/scenarios/act-i/page.tsx": "b838b43d7a38",
-  "app/campagne/scenarios/act-i/prison-escape/page.tsx": "9f617e6a3c08",
-  "app/campagne/scenarios/act-i/the-pursuit/page.tsx": "2b9e51a7afc6",
-  "app/campagne/scenarios/act-i/the-refuge/page.tsx": "34ea29df3b8e",
+  "app/campagne/scenarios/act-i/page.tsx": "c91c89d6e1ad",
+  "app/campagne/scenarios/act-i/prison-escape/page.tsx": "415c953f4bb5",
+  "app/campagne/scenarios/act-i/the-pursuit/page.tsx": "3721b2186ab8",
+  "app/campagne/scenarios/act-i/the-refuge/page.tsx": "cfbdcd046103",
   "app/campagne/scenarios/act-ii/city-of-paper-and-quiet-knives/page.tsx": "9f8070840b5c",
   "app/campagne/scenarios/act-ii/courtesy-of-steel/page.tsx": "65eaa7d4e062",
   "app/campagne/scenarios/act-ii/page.tsx": "47db95cf771b",
@@ -102,5 +102,5 @@
   "data/plans.json": "ce30b0ab559b",
   "lib/character-creation.ts": "688c1255110c",
   "lib/navigation.ts": "c1ec71ccb05f",
-  "lib/scenarios.ts": "14de99c65681"
+  "lib/scenarios.ts": "4d6617376d4e"
 }
