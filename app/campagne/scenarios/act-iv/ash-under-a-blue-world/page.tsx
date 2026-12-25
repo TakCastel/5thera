@@ -17,10 +17,10 @@ export default function Page() {
     <ScenarioPage id="act-iv/ash-under-a-blue-world">
       <BookSection title="Introduction">
         <p>
-          Les personnages viennent de se poser sur Masser, la grande lune rouge de Tamriel. Ils y cherchent le Pylône d’Aetherius, une machine très ancienne, seule capable d’arrêter le Numidium, le géant de métal que les Hauts-Elfes ont lancé contre la capitale de l’Empire. Ils doivent la réveiller avant le lendemain. Le Pylône se trouve au fond d’un puits, et l’entrée de ce puits est située dans un observatoire abandonné, enfoui sous la cendre.
+          Les personnages viennent de se poser sur Masser, la grande lune rouge de Tamriel. Ils y cherchent le Pylône d’Aetherius, une machine très ancienne et la seule capable d’arrêter le Numidium, le géant de métal que les Hauts-Elfes ont lancé contre la capitale de l’Empire. Il leur reste un jour et une nuit pour la réveiller. Le Pylône se trouve au fond d’un puits, et ce puits s’ouvre dans un observatoire abandonné, enfoui sous la cendre.
         </p>
         <p>
-          Ce scénario est une exploration. Masser n’a pas d’air, et la lanterne magique qui permet au groupe de respirer s’épuise à chaque lieu visité. Les personnages doivent donc choisir ce qu’ils prennent le temps d’explorer. Dans le dortoir de l’observatoire, le fantôme d’une pilote nommée Jazhira peut leur apprendre ce que coûte l’usage de la machine. Une fois le puits ouvert, ils découvrent que leur ennemi approche et décident de descendre aussitôt ou de se reposer d’abord.
+          Ce scénario est une exploration. Masser n’a pas d’air, et la lanterne magique qui permet au groupe de respirer s’épuise à chaque lieu visité. Les personnages doivent donc choisir ce qu’ils prennent le temps d’explorer. Dans le dortoir de l’observatoire, le fantôme d’une pilote nommée Jazhira peut leur apprendre ce que coûte l’usage de la machine. Une fois le puits ouvert, le groupe découvre que son ennemi approche. Il doit alors décider de descendre aussitôt, malgré la fatigue, ou de se reposer d’abord.
         </p>
 
         <BookHeading>Contexte</BookHeading>
@@ -28,7 +28,10 @@ export default function Page() {
           Le Pylône et l’observatoire ont été bâtis par des mages dont le nom est oublié. Des milliers d’années plus tard, une quarantaine de personnes s’y sont installées avec leurs enfants. Les unes étaient des Mananautes, les explorateurs du ciel de l’Empire, et les autres des Khajiits, le peuple des hommes-chats. Selon la forme des deux lunes à sa naissance, un Khajiit prend à l’âge adulte l’apparence d’un chat domestique, d’un homme-chat ou d’un tigre de combat. Les Khajiits vénèrent donc les lunes, et vivre sur Masser revenait pour eux à habiter chez leurs dieux.
         </p>
         <p>
-          Le Pylône fournissait de l’air au village tant que quelqu’un occupait le siège de pierre placé à son pied. Les habitants s’y relayaient grâce à un cristal bleu, qui maintenait la machine éveillée pendant qu’ils changeaient de place. Un jour, la moitié du village est partie chercher du grain sur Nirn à bord de son unique navire, qui avait besoin de ce cristal pour voler. Sans lui, le Pylône s’endort dès que l’occupant du siège se lève, et rien ne peut le réveiller. La pilote Jazhira s’y est assise pour deux mois. Le navire n’est jamais revenu, et elle est morte dans le siège après y avoir passé le reste de sa vie. Son fantôme attend toujours, sans avoir compris qu’elle est morte.
+          Le Pylône fournissait de l’air au village tant que quelqu’un occupait le siège de pierre placé à son pied. Les habitants s’y relayaient grâce à un cristal bleu, qui maintenait la machine éveillée pendant qu’ils changeaient de place. Un jour, la nourriture a manqué, et la moitié du village est partie chercher du grain sur Nirn à bord de son unique navire. Or ce navire avait besoin du cristal pour voler. Sans lui, le Pylône s’endort dès que l’occupant du siège se lève, et plus rien ne peut le réveiller.
+        </p>
+        <p>
+          La pilote Jazhira s’est assise dans le siège pour deux mois. Le navire n’est jamais revenu. Elle a passé là le reste de sa vie, et elle y est morte. Son fantôme attend toujours les voyageurs, sans avoir compris qu’elle est morte.
         </p>
         <p>
           <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, l’archimage haut-elfe qui a fait reconstruire le Numidium, veut se servir du Pylône pour donner au monde une autre histoire, dans laquelle l’Empire n’aurait jamais existé. Il lui faut pour cela un cristal bleu semblable à celui du village. Les personnages en transportent un depuis le scénario 6, <strong>le fragment</strong>, découvert dans la ruine de l’Airain creux, et Vaelion vient le leur prendre. Son navire a décollé quelques heures après le leur. Comme il le porte par sa seule magie, sans cristal, il vole plus lentement et compte une dizaine d’heures de retard. Il se posera le soir même, et les personnages l’affronteront au scénario 14.
@@ -42,10 +45,10 @@ export default function Page() {
 
       <BookSection title="Préparer la partie">
         <p>
-          Le scénario commence le matin, à bord de l’Espoir de Cyrodiil, le navire du groupe. Relevez sa Coque, qui mesure sa solidité depuis le scénario 11. Avec 2 points ou plus, le navire peut ramener les personnages sur Nirn. Avec 0 ou 1 point, il est couché sur le flanc et devra être réparé avant tout départ. Informez-en les joueurs, car ils n’ont pas d’autre moyen de rentrer.
+          Le scénario commence le matin, à bord de l’Espoir de Cyrodiil, le navire du groupe. Relevez sa Coque, qui mesure sa solidité depuis le scénario 11. Avec 2 points ou plus, le navire peut ramener les personnages sur Nirn. Avec 0 ou 1 point, il est couché sur le flanc et devra être réparé avant tout départ. Dites-le clairement aux joueurs, car leurs personnages n’ont pas d’autre moyen de rentrer.
         </p>
         <p>
-          Demandez ensuite quel personnage porte le fragment. Celui-ci est enfermé dans un coffret de plomb et vibre à l’approche du Pylône. Si les joueurs envisagent de le laisser à bord, un allié leur rappelle que la machine ne se réveillera pas sans lui. La grosse pierre d’Anvil, qui fait voler le navire, ne peut pas le remplacer : l’encoche de la machine a la taille d’un pouce, et la pierre exploserait si on tentait de la tailler.
+          Demandez ensuite quel personnage porte le fragment. Le cristal est enfermé dans un coffret de plomb et vibre à l’approche du Pylône. Si les joueurs envisagent de le laisser à bord, un allié leur rappelle que la machine ne se réveillera pas sans lui. La grosse pierre d’Anvil, qui fait voler le navire, ne peut pas le remplacer : l’encoche de la machine a la taille d’un pouce, et la pierre exploserait si on tentait de la tailler.
         </p>
 
         <RuleBox title="La lanterne" label="Règle">
@@ -53,7 +56,7 @@ export default function Page() {
             La lanterne crée une bulle d’air de dix pas autour de son porteur. Sa réserve est représentée par six crans. Dessinez six cases sur une feuille, placez-la à la vue de tous et barrez une case chaque fois que le groupe dépense 1 cran. Annoncez toujours aux joueurs le coût d’une action avant qu’ils ne se décident.
           </p>
           <p>
-            Avant le départ, barrez 1 cran pour chacune des situations suivantes qui s’applique au groupe.
+            Au moment où le groupe s’éloigne du navire (zone 1), barrez 1 cran pour chacune des situations suivantes qui s’applique à lui.
           </p>
           <ul className="mb-4 list-disc space-y-2 pl-6">
             <li>Les quatre alliés décrits en zone 1 accompagnent les personnages.</li>
@@ -77,12 +80,12 @@ export default function Page() {
 
         <BookHeading>Retourner au navire</BookHeading>
         <p>
-          Tant que le puits n’est pas ouvert, le groupe peut revenir une seule fois au navire pour remplir la lanterne. Le trajet prend plusieurs heures, et le groupe perd le tour d’avance qu’une descente immédiate lui aurait donné sur Vaelion (voir « Descendre ou se reposer », zone 8). Les personnages peuvent en profiter pour dormir, mais ils n’auront pas d’autre occasion de le faire avant le scénario 14.
+          Tant que le puits n’est pas ouvert, le groupe peut revenir une seule fois au navire pour remplir la lanterne. Le trajet prend plusieurs heures, et le groupe renonce ainsi au tour d’avance qu’une descente immédiate lui aurait donné sur Vaelion (voir « Descendre ou se reposer », zone 8). Les personnages peuvent en profiter pour dormir, avec les effets indiqués dans la même zone. Prévenez les joueurs qu’ils n’auront pas d’autre occasion de le faire avant le scénario 14.
         </p>
 
         <BookHeading>En cas de défaite</BookHeading>
         <p>
-          Si tous les personnages s’effondrent, les compagnons restés à bord partent à leur recherche avec une seconde lanterne. Les personnages reprennent connaissance dans le navire avec une Blessure chacun, toute leur Santé, toute leur Magie et une lanterne pleine. Vaelion a rattrapé son retard pendant leur sommeil : considérez que le groupe est déjà retourné au navire et s’y est reposé.
+          Si tous les personnages s’effondrent, les compagnons restés à bord partent à leur recherche avec une seconde lanterne, conservée au navire pour ce genre de secours. Les personnages reprennent connaissance dans leurs hamacs avec une Blessure chacun, toute leur Santé, toute leur Magie et une lanterne pleine. Vaelion a rattrapé son retard pendant leur sommeil : considérez que le groupe est déjà retourné au navire et s’y est reposé.
         </p>
       </BookSection>
 
@@ -92,7 +95,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            La passerelle s’enfonce dans la cendre rouge sans produire le moindre bruit. Irius descend quelques marches, prend son élan et saute. Il s’élève bien au-dessus du navire en agitant les bras, puis retombe avec une extrême lenteur et atterrit de travers.
+            La passerelle s’enfonce dans la cendre rouge sans produire le moindre bruit. Irius descend quelques marches, prend son élan et saute. Il s’élève jusqu’à la rambarde du navire en agitant les bras, puis retombe avec une extrême lenteur et atterrit de travers.
           </p>
           <p>
             La plaine s’étend jusqu’à une longue crête de roche, sous un ciel noir rempli d’étoiles. Derrière le navire se tient Nirn, votre monde, une immense sphère bleue où des nuages s’enroulent sur la mer.
@@ -100,7 +103,7 @@ export default function Page() {
         </ALire>
         <Plan id="act-iv/ash-under-a-blue-world" cle="dehors" />
         <p>
-          Demandez à chaque joueur quel est le premier geste de son personnage sur la lune. Ces premiers instants ne coûtent pas d’air et permettent aux joueurs de se familiariser avec les règles de déplacement.
+          Demandez à chaque joueur quel est le premier geste de son personnage sur la lune. Au pied du navire, on respire encore l’air que retiennent les vitres du pont. Ces premiers instants ne coûtent donc aucun cran et permettent aux joueurs de se familiariser avec les règles de déplacement.
         </p>
         <p>
           Irius s’est foulé la cheville en retombant et ne peut pas accompagner le groupe. Il s’installe sur un tabouret à l’entrée du navire, avec les trois jeunes mages du bord, Aude, Corvus et Tibère, et demande aux personnages de tout observer pour le lui raconter, jusqu’aux cailloux. Si on lui propose de le porter, il refuse afin de ne pas épuiser la lanterne. « Je respire beaucoup, quand je suis content. »
@@ -111,13 +114,13 @@ export default function Page() {
           Quatre alliés demandent à accompagner les personnages, s’ils ont pris part au voyage et sont encore en vie. Chacun de ceux qui viennent aidera le groupe une fois au scénario 14, pendant la bataille contre Vaelion, mais la présence des quatre coûte 1 cran. Expliquez la règle de la lanterne aux joueurs, puis demandez-leur qui ils emmènent.
         </p>
         <p>
-          La magistère <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj> étudie les cristaux bleus depuis quarante ans. Elle surveille constamment le coffret et reprend son porteur dès qu’il l’incline.
+          La magistère <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj> étudie les cristaux bleus depuis quarante ans. Elle ne quitte pas le coffret des yeux et reprend son porteur dès qu’il l’incline.
         </p>
         <p>
-          <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, l’artisan du navire, est terrifié à l’idée de sortir. Il s’attend à une catastrophe et tient à être présent pour la réparer.
+          <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, l’artificier du navire, est terrifié à l’idée de sortir. Il s’attend à une catastrophe et tient à être présent pour la réparer.
         </p>
         <p>
-          <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, une espionne de l’Empire, juge la machine trop dangereuse. Elle vient s’assurer que personne n’en copiera les plans, à commencer par Calara.
+          <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, une espionne impériale, juge la machine trop dangereuse. Elle vient s’assurer que personne n’en copiera les plans, à commencer par Calara.
         </p>
         <p>
           <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>, l’envoyé d’une grande famille d’Elfes noirs, est un homme digne et cérémonieux. Il a promis à sa fille de marcher sur la lune au nom de leur peuple.
@@ -125,24 +128,27 @@ export default function Page() {
 
         <BookHeading>Les empreintes</BookHeading>
         <p>
-          D’après Irius, l’entrée de l’observatoire se trouve du côté de la crête. En chemin, les personnages découvrent des empreintes très anciennes, que l’absence de vent a conservées intactes. Des enfants se sont affrontés ici au saut en longueur, sous la surveillance d’un adulte dont les traces, immobiles, marquent l’endroit où il tenait la lanterne. Un personnage peut tenter de battre leur record avec un jet d’Athlétisme sans enjeu.
+          D’après Irius, l’entrée de l’observatoire se trouve au pied de la crête, quelque part sous la cendre. En chemin, les personnages découvrent des empreintes très anciennes, que l’absence de vent a conservées intactes. Des enfants se sont affrontés ici au saut en longueur, sous la surveillance d’un adulte. Celui-ci n’a pas bougé de tout le concours, et deux empreintes plus profondes marquent l’endroit où il tenait la lanterne. Un personnage peut tenter de battre le record des enfants avec un jet d’Athlétisme sans enjeu.
         </p>
         <p>
-          Les empreintes se dirigent ensuite vers la crête et montent jusqu’au sommet (zone 2). Les villageois s’y rendaient chaque jour pour guetter le retour de leur navire. L’endroit domine toute la plaine, ce qui en fait un bon point d’observation pour chercher l’entrée.
+          Les empreintes se dirigent ensuite vers la crête et montent jusqu’au sommet (zone 2). Les villageois s’y rendaient chaque jour pour guetter le retour de leur navire. Au pied de la pente, un éboulement a recouvert les traces qui menaient à l’entrée de l’observatoire. Le sommet domine toute la plaine, ce qui en fait un bon point d’observation pour chercher cette entrée.
         </p>
       </BookSection>
 
       <BookSection title="2. La crête">
         <p>
-          Au-delà du sommet, le sol tombe à pic dans un cratère immense. Vedran a gravi toute la pente d’un pas solennel, sans un seul bond. Sur la dernière pierre, son pied glisse. Il repousse par fierté la main qu’un compagnon lui tend, et ce geste suffit à le faire décoller. Il dérive à reculons au-dessus du vide, sans aucune prise, vers la limite de la bulle d’air. Il comprend ce qui lui arrive et regarde les personnages sans appeler à l’aide. Demandez aux joueurs comment ils réagissent.
+          Au-delà du sommet, le sol tombe à pic dans un cratère immense. Vedran a gravi toute la pente d’un pas solennel, sans un seul bond. Sur la dernière pierre, son pied glisse. Il repousse par fierté la main qu’un compagnon lui tend, et ce geste suffit à le faire décoller. Il dérive à reculons au-dessus du vide, sans aucune prise, vers la limite de la bulle d’air.
+        </p>
+        <p>
+          La chute serait lente et sans danger, mais Vedran étoufferait bien avant d’atteindre le fond. Il le comprend et regarde les personnages sans appeler à l’aide. Demandez aux joueurs comment ils réagissent.
         </p>
 
         <BookHeading>Rattraper Vedran</BookHeading>
         <p>
-          Si les personnages se sont encordés avec lui avant l’ascension, ils le ramènent sans jet. Autrement, l’un d’eux peut lui lancer une corde en réussissant un jet d’Athlétisme ou de Survie DD 13. En cas d’échec, la corde le manque et Vedran s’agrippe à un rocher, hors de la bulle d’air. Un personnage peut alors aller le chercher, ce qui lui fait perdre 1d6 de Santé. Si personne ne s’y risque, Vedran finit par lâcher prise.
+          Si les personnages se sont encordés avec lui avant l’ascension, ils le ramènent sans jet. Autrement, l’un d’eux peut lui lancer une corde en réussissant un jet d’Athlétisme ou de Survie DD 13. En cas d’échec, la corde le manque et Vedran s’agrippe à un rocher de la paroi, hors de la bulle d’air. Un personnage peut alors aller le chercher, ce qui lui fait perdre 1d6 de Santé. Si personne ne s’y risque, Vedran finit par lâcher prise.
         </p>
         <p>
-          Un personnage peut aussi sauter derrière lui avec la lanterne. Le sauvetage réussit sans jet, mais coûte 2 crans, et les autres doivent retenir leur souffle au bord du cratère jusqu’à son retour.
+          Un personnage peut aussi sauter derrière lui avec la lanterne, puis le ramener en s’aidant de la paroi. Le sauvetage réussit sans jet, mais coûte 2 crans, et les autres doivent retenir leur souffle au bord du cratère jusqu’à son retour.
         </p>
         <p>
           Une fois sauvé, Vedran s’assoit et regarde trembler ses mains. Il remercie plus tard, à voix basse, le personnage qui marche à côté de lui. Il estime désormais devoir la vie au groupe et acceptera, si on le lui demande au scénario 15, de prendre place dans le siège de la machine.
@@ -150,17 +156,17 @@ export default function Page() {
 
         <BookHeading>Perdre Vedran</BookHeading>
         <p>
-          Si les personnages le laissent partir ou ne parviennent pas à le ramener, Vedran retire sa chevalière, la bague aux armes de sa famille, et la lance de toutes ses forces vers eux en criant : « Pour ma fille ! » Un personnage la rattrape. Vedran s’éloigne au-dessus du cratère et disparaît.
+          Si les personnages le laissent partir ou ne parviennent pas à le ramener, Vedran retire sa chevalière, la bague aux armes de sa famille, et la lance de toutes ses forces vers eux. « Donnez-la à ma fille ! » Un personnage la rattrape. Vedran s’éloigne au-dessus du cratère et disparaît.
         </p>
 
         <BookHeading>En l’absence de Vedran</BookHeading>
         <p>
-          Si Vedran n’accompagne pas le groupe, Helvion glisse à sa place. Sans secours, il lance aux personnages son carnet de réparations. Si Helvion est absent lui aussi, l’accident arrive à Corvus, le plus jeune des mages, qui a supplié Irius de le laisser porter les cordes. Sans secours, il crie aux personnages de prévenir sa mère.
+          Si Vedran n’accompagne pas le groupe, Helvion glisse à sa place. Sans secours, il lance aux personnages son carnet de réparations. Si Helvion est absent lui aussi, l’accident arrive à Corvus, le plus jeune des mages. Il devait rester au navire, mais il a supplié Irius de le laisser porter les cordes, et le savant a cédé. Sans secours, Corvus crie aux personnages de prévenir sa mère.
         </p>
 
         <BookHeading>Contourner la crête</BookHeading>
         <p>
-          Si les personnages refusent de monter, ils cherchent l’entrée depuis la plaine, avec le jet décrit en zone 3. Une fois la porte trouvée, Vedran leur demande une minute pour aller voir le cratère depuis le sommet. S’ils la lui refusent également, l’accident n’a pas lieu : Vedran n’est ni sauvé ni perdu.
+          Si les personnages refusent de monter, ils cherchent l’entrée depuis la plaine, avec le jet décrit en zone 3. Une fois la porte trouvée, Vedran leur demande une minute pour aller voir le cratère depuis le sommet. Comme il ne peut pas s’éloigner de la lanterne, le groupe doit monter avec lui, et l’accident se produit. Si les personnages refusent encore, l’accident n’a pas lieu : Vedran n’est ni sauvé ni perdu.
         </p>
       </BookSection>
 
@@ -169,22 +175,22 @@ export default function Page() {
           Depuis le sommet, un personnage qui réussit un jet de Perception ou de Savoir (ciel et étoiles) DD 13 remarque, au pied de la crête, une ligne trop droite pour être naturelle. En cas d’échec, les personnages doivent redescendre fouiller les éboulis et trouvent la porte après avoir dépensé 1 cran.
         </p>
         <p>
-          Cette ligne est le linteau d’une porte de pierre presque entièrement ensevelie. Les deux lunes y sont gravées, et une faible lueur apparaît au fond des traits lorsque le fragment s’en approche. Le cristal peut donc servir de clé.
+          Cette ligne est le linteau d’une porte de pierre presque entièrement ensevelie. Les deux lunes y sont gravées. Lorsque le porteur du fragment s’en approche, une faible lueur apparaît au fond des traits, ce qui laisse deviner que le cristal peut servir de clé.
         </p>
 
         <BookHeading>Ouvrir la porte</BookHeading>
         <p>
-          Si un personnage approche le fragment de la gravure, avertissez les joueurs que la lueur grandit et qu’une telle lumière sera visible de très loin. S’il insiste, les deux lunes s’embrasent, la porte pivote et un rayon s’élève droit dans le ciel. Vaelion sait désormais où se poser, et ses gardes et lui agiront les premiers au scénario 14.
+          Si un personnage sort le fragment du coffret et le tend vers la gravure, avertissez les joueurs que la lueur grandit et qu’une telle lumière sera visible de très loin. S’il insiste, les deux lunes s’embrasent, la porte pivote et un rayon s’élève droit dans le ciel. Vaelion sait désormais où se poser, et ses gardes et lui agiront les premiers au scénario 14.
         </p>
         <p>
-          Les personnages peuvent aussi dégager la porte à la main, ce qui coûte 1 cran. Il suffit ensuite de suivre du doigt le contour des deux lunes, dans l’ordre de leur lever, pour que la porte pivote sans émettre de lumière. Vaelion ne remarque rien.
+          Les personnages peuvent aussi dégager la porte à la main, ce qui coûte 1 cran. Le contour des deux lunes apparaît alors en entier, usé par les doigts des villageois. Il suffit de le suivre à son tour, une lune après l’autre dans l’ordre de leur lever, pour que la porte pivote sans émettre de lumière. Vaelion ne remarque rien.
         </p>
       </BookSection>
 
       <BookSection title="4. Le couloir des gardes">
         <ALire>
           <p>
-            Un couloir large de trois mètres s’enfonce sous la crête, dans l’obscurité. Trois fosses le coupent sur toute sa largeur. Au-delà de la première, deux silhouettes en armure font les cent pas devant une grosse chaîne scellée au mur. La lumière les atteint, et elles se tournent ensemble vers vous. Derrière la vitre de leurs casques, il n’y a personne.
+            Un couloir large de trois mètres s’enfonce sous la crête, dans l’obscurité. Trois fosses le coupent sur toute sa largeur. Au-delà de la première, deux silhouettes en armure font les cent pas devant une grosse chaîne scellée au mur. Votre lumière les atteint, et elles se tournent ensemble vers vous. Derrière la vitre de leurs casques, il n’y a personne.
           </p>
         </ALire>
         <Plan id="act-iv/ash-under-a-blue-world" cle="couloir" />
@@ -192,7 +198,7 @@ export default function Page() {
           Un petit bond suffit pour franchir chaque fosse, sans jet, à condition de baisser la tête à cause du plafond. Les deux gardes se tiennent entre la première et la deuxième.
         </p>
         <p>
-          Ces hommes appartenaient au village. Dravi, le capitaine du navire disparu, leur avait demandé de lui ouvrir à son retour, et la mort ne les a pas libérés de cet ordre. Ils barrent le passage et demandent le mot de veille dans une langue si ancienne que les personnages doivent les faire répéter. Ils ne répondent à aucune question.
+          Ces hommes appartenaient au village. Dravi, le capitaine du navire disparu, leur avait demandé de lui ouvrir à son retour, et la mort ne les a pas libérés de cet ordre. Ils barrent le passage. « Halte ! Le mot de veille ? » Leur parler a tellement vieilli que les personnages doivent les faire répéter pour comprendre. Les gardes ne répondent à aucune question.
         </p>
 
         <BookHeading>Le mot de veille</BookHeading>
@@ -205,7 +211,7 @@ export default function Page() {
 
         <BookHeading>Contourner ou combattre les gardes</BookHeading>
         <p>
-          Les personnages peuvent couvrir la lanterne, attendre que les gardes leur tournent le dos et sauter la fosse suivante dans le noir. Chacun effectue un jet de Furtivité DD 14, puis un jet d’Athlétisme DD 13. Le groupe passe si au moins la moitié des personnages réussissent leurs deux jets. Dans le cas contraire, les gardes reviennent et redemandent le mot.
+          Les personnages peuvent reculer jusqu’à la porte, couvrir la lanterne et attendre que les gardes reprennent leur ronde. Ils sautent ensuite les deux premières fosses dans le noir et passent dans le dos des gardes. Chacun effectue un jet de Furtivité DD 14, puis un jet d’Athlétisme DD 13. Le groupe passe si au moins la moitié des personnages réussissent leurs deux jets. Dans le cas contraire, les gardes lui barrent de nouveau le chemin et redemandent le mot.
         </p>
         <p>
           Si les personnages attaquent, un garde tire la chaîne dès le premier coup. Un grondement monte des profondeurs : dans le puits du Pylône, de grandes lames de pierre destinées à arrêter les voleurs se mettent à tourner. Le groupe devra les traverser au scénario 14. Les gardes ne poursuivent pas les personnages qui s’enfuient, et le mot de veille met fin au combat à tout moment.
@@ -225,10 +231,10 @@ export default function Page() {
 
         <BookHeading>L’instrument</BookHeading>
         <p>
-          Les villageois utilisaient cet instrument pour observer Nirn, où vivaient leurs familles. Il s’est arrêté en même temps que le Pylône, à la mort de Jazhira, et se remet en marche lorsque ses bras sont alignés sur les deux lunes.
+          Les villageois utilisaient cet instrument pour observer Nirn, où vivaient leurs familles. Il s’est arrêté en même temps que le Pylône, à la mort de Jazhira. La présence du fragment suffit à le ranimer, à condition d’aligner ses bras sur les deux lunes.
         </p>
         <p>
-          La manœuvre demande un jet de Savoir (ciel et étoiles) ou d’Altération DD 15. Sur une réussite, les joueurs désignent le personnage qui a observé la manœuvre avec le plus d’attention. Celui-ci bénéficiera d’un bonus de +2 au scénario 14 pour accorder le fragment, c’est-à-dire pour régler le cristal dans la machine. En cas d’échec, l’instrument s’allume malgré tout, mais personne ne gagne ce bonus, et le personnage ébloui subit un malus de -2 aux jets de Perception jusqu’à son prochain repos. Dans les deux cas, lisez ou paraphrasez le texte suivant.
+          La manœuvre demande un jet de Savoir (ciel et étoiles) ou d’Altération DD 15. Sur une réussite, les joueurs désignent le personnage qui l’a observée avec le plus d’attention. Celui-ci bénéficiera d’un bonus de +2 au scénario 14 pour accorder le fragment, c’est-à-dire pour régler le cristal dans la machine. En cas d’échec, l’instrument s’allume malgré tout, mais personne ne gagne ce bonus. Le personnage qui a fait le jet est ébloui et subit un malus de -2 aux jets de Perception jusqu’à son prochain repos. Dans les deux cas, lisez ou paraphrasez le texte suivant.
         </p>
         <ALire>
           <p>
@@ -244,11 +250,11 @@ export default function Page() {
 
         <BookHeading>Les inscriptions</BookHeading>
         <p>
-          Le socle de l’instrument porte les mêmes signes que la carte du ciel qui a guidé le navire. Les personnages les ont eus sous les yeux pendant toute la traversée et les déchiffrent sans jet. Ils décrivent le rôle du Pylône, que vous pouvez expliquer aux joueurs à l’aide de l’encadré suivant.
+          Le socle de l’instrument porte les mêmes signes que la carte du ciel qui a guidé le navire. Les personnages les ont eus sous les yeux pendant toute la traversée et les déchiffrent sans jet. Ces signes décrivent le rôle du Pylône, que vous pouvez expliquer aux joueurs à l’aide de l’encadré suivant.
         </p>
         <RuleBox title="Le rôle des lunes" label="À dire aux joueurs">
           <p>
-            Le monde ressemble à un bateau à quai, qui pourrait dériver vers plusieurs histoires. Dans l’une, un village est debout ; dans une autre, il a brûlé. Les deux lunes sont la corde qui retient ce bateau et qui garantit qu’une seule histoire existe.
+            Le monde ressemble à un bateau à quai, qui pourrait dériver vers plusieurs histoires. Dans l’une, un village est debout. Dans une autre, il a brûlé. Les deux lunes sont la corde qui retient ce bateau et qui garantit qu’une seule histoire existe.
           </p>
           <p>
             Le Numidium secoue le bateau. Il mélange les histoires autour de lui et ne peut marcher que dans ce mélange. Lorsque Masser brille au-dessus de lui, la corde se tend et il s’arrête.
@@ -273,7 +279,7 @@ export default function Page() {
           Jazhira est une grand-mère bavarde et un peu grondeuse, ravie de recevoir de la visite. Comme beaucoup de Khajiits, elle parle d’elle-même à la troisième personne. Elle commence par demander aux personnages de fermer la porte, puis se plaint de Nisha, qui a déchiré son hamac en y montant avec ses bottes. Nisha et Zaïra, les deux filles du forgeron, sont parties avec le navire.
         </p>
         <p>
-          Lorsqu’elle comprend que les visiteurs viennent de Nirn, elle suppose qu’ils y ont vu les siens et leur demande des nouvelles de Dravi, des petites et des autres passagers. « Ils allaient chercher du grain, deux mois, pas plus. Est-ce qu’ils sont bien arrivés ? » Rappelez aux joueurs ce qu’Irius leur a raconté pendant la traversée : un jour, les navires ont cessé de rentrer de Masser, et vingt ans de recherches ne lui ont pas permis de retrouver une seule trace.
+          Lorsqu’elle comprend que les visiteurs viennent de Nirn, elle suppose qu’ils y ont vu les siens et leur demande des nouvelles de Dravi, des petites et des autres passagers. « Ils allaient chercher du grain, deux mois, pas plus. Est-ce qu’ils sont bien arrivés ? » Rappelez aux joueurs ce qu’Irius leur a raconté pendant la traversée : un jour, les navires ont cessé de rentrer de Masser, et en vingt ans de recherches il n’a pas retrouvé une seule trace de leurs passagers.
         </p>
 
         <BookHeading>Répondre à Jazhira</BookHeading>
@@ -281,10 +287,10 @@ export default function Page() {
           La réponse des personnages détermine ce que Jazhira acceptera de leur dire. Dans tous les cas, elle leur explique le fonctionnement du siège. Un personnage khajiit bénéficie d’un bonus de +2 aux jets suivants, car elle est heureuse de retrouver quelqu’un de son peuple. Un personnage qui possède une véritable aiguille et recoud le petit hamac bénéficie du même bonus. Jazhira regarde le trou se refermer enfin et lui demande de continuer.
         </p>
         <p>
-          <strong>Dire la vérité.</strong> Annoncer à Jazhira que le navire a disparu demande un jet de Discours DD 13. Sur une réussite, elle a du chagrin, mais remercie les personnages de leur franchise et répond à toutes leurs questions. Elle leur enseigne aussi son geste contre la peur, qui consiste à toucher chaque doigt avec le pouce en prononçant à chaque fois le prénom d’une personne aimée. Il permettra à un personnage de relancer un jet de Sang-froid au scénario 14. En cas d’échec, l’annonce est trop brutale : Jazhira pleure, explique le siège, puis reprend son ouvrage et se tait.
+          <strong>Dire la vérité.</strong> Annoncer à Jazhira que le navire a disparu demande un jet de Discours DD 13. Sur une réussite, elle a du chagrin, mais remercie les personnages de leur franchise et répond à toutes leurs questions. Elle leur enseigne aussi son geste contre la peur : toucher chaque doigt avec le pouce, en prononçant à chaque fois le prénom d’une personne aimée. Ce geste permettra à un personnage de relancer un jet de Sang-froid au scénario 14. En cas d’échec, l’annonce est trop brutale : Jazhira pleure, explique le siège, puis reprend son ouvrage et se tait.
         </p>
         <p>
-          <strong>Mentir.</strong> Lui faire croire que les siens sont arrivés demande un jet de Discours DD 14. Sur une réussite, elle réclame des détails sur le temps qu’il faisait, sur le repas des petites et sur les excuses de Dravi pour son retard, et le joueur doit inventer les réponses. Elle explique ensuite le siège et ne répond qu’à une seule autre question. En cas d’échec, elle devine le mensonge sans se fâcher, explique le siège, puis demande à rester seule.
+          <strong>Mentir.</strong> Lui faire croire que les siens sont arrivés demande un jet de Discours DD 14. Sur une réussite, elle réclame des détails. Elle veut savoir quel temps il faisait, ce que les petites ont mangé et comment Dravi s’est excusé de son retard, et le joueur doit inventer les réponses. Elle explique ensuite le siège et ne répond qu’à une seule autre question. En cas d’échec, elle devine le mensonge sans se fâcher, explique le siège, puis demande à rester seule.
         </p>
         <p>
           <strong>Garder le silence.</strong> Jazhira comprend que le navire n’est pas arrivé. Elle explique le siège, puis demande à rester seule.
@@ -292,7 +298,7 @@ export default function Page() {
 
         <BookHeading>Le regret de Jazhira</BookHeading>
         <p>
-          Cette scène se produit seulement si les personnages lui ont dit la vérité et ont réussi leur jet. Jazhira prend conscience que des siècles ont passé. Elle leur confie qu’en tant que pilote, elle aurait dû tenir la barre. Comme elle occupait le siège, Dravi l’a tenue à sa place. Elle lui avait signalé un défaut dans la voile de gauche et demandé d’attendre la réparation, mais les enfants avaient faim, et il est parti. Elle demande au personnage le plus proche si le navire serait arrivé avec elle à la barre.
+          Cette scène se produit seulement si les personnages ont dit la vérité à Jazhira et réussi leur jet. Elle prend conscience que des siècles ont passé. Elle leur confie qu’en tant que pilote, elle aurait dû tenir la barre. Comme elle occupait le siège, Dravi l’a tenue à sa place. Elle lui avait signalé un défaut dans la voile de gauche et demandé d’attendre la réparation, mais les enfants avaient faim, et il est parti. Elle demande au personnage le plus proche si le navire serait arrivé avec elle à la barre.
         </p>
         <p>
           Personne ne connaît la réponse, et aucune n’est meilleure qu’une autre. Laissez le joueur répondre librement. Jazhira tente ensuite de prendre la main du personnage, et ses doigts passent au travers. Elle comprend alors qu’elle est morte elle aussi.
@@ -300,16 +306,16 @@ export default function Page() {
 
         <BookHeading>L’explication du siège</BookHeading>
         <p>
-          Jazhira entend vibrer le fragment et devine que les personnages veulent réveiller le Pylône, qu’elle appelle « le pilier ». Elle refuse de les laisser descendre sans leur en apprendre le prix. Un cristal comme le leur réveille la machine, qui fournit alors de l’air et maintient les lunes en place. S’il y reste une nuit entière, il est vide pour un an. Les villageois préféraient donc confier la machine à l’un d’eux, car elle fonctionne seule tant que le siège est occupé.
+          Jazhira entend vibrer le fragment et devine que les personnages veulent réveiller le Pylône, qu’elle appelle « le pilier ». Elle refuse de les laisser descendre sans leur en apprendre le prix. Un cristal comme le leur réveille la machine, qui fournit alors de l’air et maintient les lunes en place. Mais s’il y reste une nuit entière, il est vide pour un an. Les villageois préféraient donc confier la machine à l’un d’eux, car elle fonctionne sans cristal tant que le siège est occupé.
         </p>
         <p>
-          Interrogée sur la possibilité de quitter le siège, elle explique que les villageois se relayaient tous les soirs. Ils posaient la pierre, changeaient de place, puis la reprenaient, ce qui l’usait à peine. Après que Dravi l’a emportée pour faire voler le navire, plus aucun relais n’était possible. Le pilier se serait endormi dès que Jazhira se serait levée, et le village n’aurait plus eu d’air que pour quelques jours. Ses propres enfants étaient grands, et elle s’est portée volontaire.
+          Interrogée sur la possibilité de quitter le siège, elle explique que les villageois se relayaient tous les soirs. Ils posaient la pierre, changeaient de place, puis la reprenaient, ce qui l’usait à peine. Lorsque Dravi l’a emportée pour faire voler le navire, tout relais est devenu impossible. Si Jazhira s’était levée, le pilier se serait endormi, et le village n’aurait plus eu d’air que pour quelques jours. Ses propres enfants étaient grands, et elle s’est portée volontaire.
         </p>
         <p>
-          À qui veut savoir comment elle a tenu, elle répond que le pilier nourrit son occupant et lui permet de dormir. Au début, les villageois descendaient chaque jour lui raconter leurs disputes. Ils ont ensuite vieilli et sont morts les uns après les autres. Depuis la mort du dernier, elle chante.
+          À qui veut savoir comment elle a tenu, elle répond que le pilier nourrit son occupant et lui permet de dormir. Au début, les villageois descendaient chaque jour lui raconter leurs disputes. Puis ils ont vieilli et sont morts les uns après les autres. Depuis la mort du dernier, elle chante.
         </p>
         <p>
-          La fin de son récit varie selon ce qu’elle sait. Si elle a compris qu’elle est morte, elle raconte qu’elle est morte un soir dans le siège, que le pilier s’est arrêté et que ses mains le traversent lorsqu’elle essaie de le remettre en marche. Sinon, elle croit s’être endormie et attribue à la fatigue le fait que ses mains glissent désormais sur la pierre. Laissez les joueurs décider s’ils la détrompent. Son squelette est toujours assis au pied de la machine, vêtu du même châle bleu, et les personnages le découvriront au scénario 14.
+          La fin de son récit varie selon ce qu’elle sait. Si elle a compris qu’elle est morte, elle raconte qu’elle s’est éteinte un soir dans le siège, que le pilier s’est arrêté et que ses mains le traversent lorsqu’elle essaie de le remettre en marche. Sinon, elle croit s’être endormie et attribue à la fatigue le fait que ses mains glissent désormais sur la pierre. Laissez les joueurs décider s’ils la détrompent. Son squelette est toujours assis au pied de la machine, vêtu du même châle bleu, et les personnages le découvriront au scénario 14.
         </p>
         <RuleBox title="Le prix de la machine" label="Règle">
           <p>
@@ -325,7 +331,7 @@ export default function Page() {
 
         <BookHeading>La demande de Jazhira</BookHeading>
         <p>
-          Au moment où les personnages quittent le dortoir, Jazhira les rappelle, même si elle avait demandé à rester seule. Elle voudrait qu’à leur retour ils cherchent la trace des siens en Elsweyr, le pays des Khajiits, où quelqu’un se souvient peut-être de Nisha, de Zaïra ou de Dravi. Si elle les croit arrivés à bon port, elle leur confie seulement un message pour les petites : leur hamac est prêt. Elle reprend ensuite sa berceuse.
+          Au moment où les personnages quittent le dortoir, Jazhira les rappelle, même si elle avait demandé à rester seule. Elle voudrait qu’à leur retour ils cherchent la trace des siens en Elsweyr, le pays des Khajiits, où quelqu’un se souvient peut-être de Nisha, de Zaïra ou de Dravi. Si elle les croit arrivés à bon port, elle confie seulement aux personnages un message pour les petites : leur hamac est prêt. Elle reprend ensuite sa berceuse.
         </p>
         <p>
           Notez les promesses des personnages et le fait qu’ils ont entendu cet air. Les deux fillettes ont en réalité survécu et fondé une famille. L’une de leurs descendantes, une très vieille femme, chantera la suite de la berceuse dans les épilogues du scénario 15. Ne le révélez pas aux joueurs.
@@ -345,18 +351,18 @@ export default function Page() {
         </ALire>
         <Plan id="act-iv/ash-under-a-blue-world" cle="serre" />
         <p>
-          Le village cultivait ici ses légumes. La serre pouvait nourrir vingt personnes, alors que le village en comptait quarante, ce qui explique le voyage de Dravi. Les pierres du fond portent chacune un prénom. Ce sont les tombes des derniers habitants, parmi lesquelles se trouve celle du fils de Jazhira.
+          Le village cultivait ici ses légumes. La serre pouvait nourrir vingt personnes, et le village en comptait quarante, d’où le voyage de Dravi. Les pierres du fond portent chacune un prénom. Ce sont les tombes des derniers habitants, et l’une d’elles est celle du fils de Jazhira.
         </p>
 
         <BookHeading>Les cristaux de sucrelune</BookHeading>
         <p>
-          Les Khajiits cultivaient aussi la canne à sucrelune, dont ils tirent un sucre qu’ils considèrent comme de la lumière de lune tombée sur la terre et qui provoque des visions. Au fil des siècles, ce sucre a cristallisé sur les murs en emprisonnant un peu d’air, et un souffle tiède suffit à le faire fondre. Le groupe peut ainsi remplir en partie sa lanterne, à condition de respirer le sucre avec l’air. Avertissez les joueurs de ce risque.
+          Les Khajiits cultivaient aussi la canne à sucrelune. Ils en tirent un sucre qui provoque des visions et qu’ils considèrent comme de la lumière de lune tombée sur la terre. Au fil des siècles, ce sucre a cristallisé sur les murs en emprisonnant un peu d’air, et un souffle tiède suffit à le faire fondre. Le groupe peut ainsi remplir en partie sa lanterne, à condition de respirer le sucre avec l’air. Avertissez les joueurs de ce risque.
         </p>
         <p>
           Si les personnages font fondre les cristaux, la lanterne regagne 2 crans en tout, sans dépasser son niveau de départ. Chacun effectue ensuite un jet de Sang-froid DD 13. Sur une réussite, le personnage perçoit seulement quelques couleurs dansantes et garde un goût sucré sur la langue. En cas d’échec, il a une vision.
         </p>
         <p>
-          Un personnage a peut-être obtenu au scénario 11 un bonus de +2 à un seul jet de Sang-froid, pour avoir dit la vérité au fantôme de la bibliothèque. Avant le jet, rappelez à son joueur que, s’il l’utilise ici, il n’en disposera plus devant le Pylône.
+          Au scénario 11, un personnage a peut-être dit la vérité au fantôme de la bibliothèque et obtenu ainsi un bonus de +2 à un seul jet de Sang-froid. Avant le jet, rappelez à son joueur que, s’il l’utilise ici, il n’en disposera plus devant le Pylône.
         </p>
         <RuleBox title="Une vision du sucrelune" label="Événement étrange">
           <p>
@@ -384,7 +390,7 @@ export default function Page() {
           Un pied-de-biche vient rapidement à bout de la serrure, sans jet. La porte reste alors ouverte pour Vaelion, et le groupe ne gagne pas d’avance non plus.
         </p>
         <p>
-          Si les personnages ont capturé vivant le saboteur Lucan au scénario 11, celui-ci leur a annoncé la venue de Vaelion, et ils ont emporté des câbles en prévision. Une fois la porte ouverte, ils peuvent s’en servir pour arrimer de grosses pierres en travers du puits. Demandez à un joueur de décrire cette barricade. Elle donne 1 tour d’avance, qui s’ajoute à celui de la porte.
+          Si les personnages ont capturé vivant le saboteur Lucan au scénario 11, celui-ci leur a appris que Vaelion viendrait, et ils ont emporté des câbles en prévision. Une fois la porte ouverte, ils peuvent les tendre en travers du puits et y arrimer de grosses pierres, en laissant un passage par lequel ils se glisseront pour descendre. Demandez à un joueur de décrire cette barricade. Elle donne 1 tour d’avance, qui s’ajoute à celui de la porte.
         </p>
 
         <BookHeading>Le retour de l’air</BookHeading>
@@ -406,7 +412,10 @@ export default function Page() {
           Depuis l’ouverture du puits, le fragment et la grosse pierre du navire vibrent ensemble et transmettent la voix d’Irius, qui sort du coffret en grésillant. Le savant a vu dans le ciel une lumière dorée qui grossit et se dirige vers eux. « L’archimage arrive ! Pardon, je commence par la fin. Vous m’entendez ? »
         </p>
         <p>
-          Irius explique la situation. Vaelion veut le cristal. Le lendemain, la nouvelle lune ne retiendra plus le Numidium, et la machine doit donc être réveillée cette nuit. S’ils partent sur-le-champ, les personnages la rejoindront avant l’archimage. S’ils dorment quelques heures, il leur restera juste assez de nuit, mais Vaelion les suivra de près. Le navire ne court aucun danger, car l’archimage ne s’intéresse qu’au coffret. Irius en éteindra les lampes par précaution. Si les personnages lui parlent de Jazhira et du siège, il reste un moment silencieux, puis demande si elle est restée longtemps seule.
+          Irius explique la situation. Vaelion veut le cristal. Le lendemain, la nouvelle lune ne retiendra plus le Numidium, et la machine doit donc être réveillée cette nuit. S’ils partent sur-le-champ, les personnages la rejoindront avant l’archimage. S’ils dorment quelques heures, il leur restera juste assez de nuit. Vaelion, qui ne peut rien faire de la machine sans leur cristal, guettera alors leur départ et les suivra de près.
+        </p>
+        <p>
+          L’archimage ne s’intéresse qu’au coffret, et l’équipage ne court aucun danger tant que les personnages l’ont avec eux. S’ils reviennent dormir à bord, Irius éteindra toutes les lampes pour cacher le navire. Si les personnages lui parlent de Jazhira et du siège, il reste un moment silencieux, puis demande si elle est restée longtemps seule.
         </p>
 
         <BookHeading>Descendre ou se reposer</BookHeading>
@@ -420,7 +429,7 @@ export default function Page() {
           <strong>Dormir au navire.</strong> Quelques heures de sommeil rendent à chaque personnage toute sa Santé et toute sa Magie. Si Helvion est vivant, il en profite pour effectuer des réparations, et la Coque gagne 1 point. Le groupe ne gagne pas de tour d’avance.
         </p>
         <p>
-          <strong>Dormir dans le dortoir.</strong> Les personnages récupèrent également toute leur Santé et toute leur Magie, mais le navire n’est pas réparé et le groupe ne gagne pas de tour d’avance. S’ils connaissent Jazhira, elle veille sur eux en fredonnant. Des bruits de pas dans le couloir les réveillent : Vaelion vient d’entrer. Ils ont tout juste le temps de courir au puits et d’y sauter.
+          <strong>Dormir dans le dortoir.</strong> Les personnages récupèrent également toute leur Santé et toute leur Magie, mais le navire n’est pas réparé et le groupe ne gagne pas de tour d’avance. S’ils connaissent Jazhira, elle veille sur eux en fredonnant. Des bruits de pas dans le couloir les réveillent : Vaelion vient d’entrer dans l’observatoire. Ils ont tout juste le temps de courir au puits et d’y sauter.
         </p>
       </BookSection>
 
@@ -432,7 +441,7 @@ export default function Page() {
 
       <BookSection title="Conclusion">
         <p>
-          Lorsque les personnages s’apprêtent à descendre, la berceuse s’interrompt. Jazhira est sortie du dortoir et se tient en haut des marches, une couverture pliée à ses pieds. Elle leur conseille de l’emporter, car il fait froid en bas et elle-même n’en avait pas pris le jour où elle s’est assise. Demandez aux joueurs quel personnage ramasse la couverture, et laissez-leur le temps de répondre.
+          Lorsque les personnages s’apprêtent à descendre, la berceuse s’interrompt. Jazhira est sortie du dortoir et se tient en haut des marches. Elle leur montre, par la porte basse restée ouverte, une couverture pliée sur un hamac. « Emportez-la, il fait froid en bas. Le jour où Jazhira s’est assise, elle n’y a pas pensé. » Demandez aux joueurs quel personnage va chercher la couverture, et laissez-leur le temps de répondre.
         </p>
         <p>
           Cette rencontre n’a pas lieu si les personnages n’ont jamais vu Jazhira ou s’ils fuient devant Vaelion. Ils entendent alors seulement la berceuse, très faible, derrière la porte basse.
@@ -462,7 +471,7 @@ export default function Page() {
             { fait: 'Un personnage a eu une vision dans la serre.', change: 'Vaelion lui propose cette vie, décrite avec les mots exacts du joueur.', quand: 'Scénario 14' },
             { fait: 'Le groupe a sauvé Vedran.', change: 'Vedran estime lui devoir la vie. Si on le lui demande, il accepte de prendre place dans le siège.', quand: 'Scénario 15' },
             { fait: 'Vedran a disparu au-dessus du cratère.', change: 'Il manque pendant la bataille, et sa bague doit être rapportée à sa fille, en Morrowind.', quand: 'Scénarios 14 et 15' },
-            { fait: 'Helvion ou Corvus a disparu à la place de Vedran.', change: 'Il est mort. Calara ou Silene reprend son rôle dans les scènes où il devait intervenir.', quand: 'Scénarios 14 et 15' },
+            { fait: 'Helvion ou Corvus a disparu à la place de Vedran.', change: 'Il est mort. Calara ou Silene reprend le rôle d’Helvion dans les scènes où il devait intervenir, et Aude celui de Corvus.', quand: 'Scénarios 14 et 15' },
             { fait: 'Le groupe a aligné les anneaux de la porte ronde.', change: 'Il peut la refermer derrière lui et gagne 1 tour d’avance.', quand: 'Scénario 14' },
             { fait: 'Le groupe a construit une barricade en haut du puits.', change: 'Vaelion doit la dégager. Le groupe gagne 1 tour d’avance.', quand: 'Scénario 14' },
             { fait: 'Le groupe est descendu sans se reposer.', change: 'Il conserve ses blessures et gagne 1 tour d’avance, sauf s’il est retourné au navire pour remplir la lanterne ou s’il a visité deux salles après l’ouverture du puits.', quand: 'Scénario 14' }

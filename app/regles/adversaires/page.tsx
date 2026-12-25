@@ -229,7 +229,7 @@ export default function Page() {
           Les personnages le rencontrent au scénario 14, <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">La Lumière du Pylône</Link>. Il se montre poli et attentif, expose volontiers ses intentions et répond aux insultes sans s’emporter. Il croit sincèrement pouvoir convaincre ses interlocuteurs.
         </p>
         <p>
-          Au combat, il s’abrite derrière des rayons de lumière brûlants et attaque en priorité les personnages qui manipulent le Pylône. Tenez compte du nombre de combattants disponibles. Si deux personnages sur quatre s’occupent de la machine, les deux autres affrontent seuls Vaelion et ses gardes, et ont besoin d’un ou deux alliés.
+          Au combat, il reste à distance, lance des éclairs et attaque en priorité les personnages qui manipulent le Pylône. Tenez compte du nombre de combattants disponibles. Si deux personnages sur quatre s’occupent de la machine, les deux autres affrontent seuls Vaelion et ses gardes, et ont besoin d’un ou deux alliés.
         </p>
       </BookSection>
 

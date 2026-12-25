@@ -17,10 +17,10 @@ export default function Page() {
     <ScenarioPage id="act-iv/ash-under-a-blue-world">
       <BookSection title="Introduction">
         <p>
-          The characters have just landed on Masser, the great red moon of Tamriel. They are looking for the Aetherius Pylon, an ancient machine and the only thing that can stop the Numidium, the metal giant the High Elves have unleashed on the capital of the Empire. They must awaken it before tomorrow. The Pylon stands at the bottom of a shaft, and the entrance to that shaft is inside an abandoned observatory buried under the ash.
+          The characters have just landed on Masser, the great red moon of Tamriel. They are looking for the Aetherius Pylon, an ancient machine and the only thing that can stop the Numidium, the metal giant the High Elves have unleashed on the capital of the Empire. They have one day and one night left to awaken it. The Pylon stands at the bottom of a shaft, and that shaft opens inside an abandoned observatory buried under the ash.
         </p>
         <p>
-          This scenario is an exploration. Masser has no air, and the magic lantern that allows the party to breathe runs down with every place they visit. The characters must therefore choose what they take the time to explore. In the observatory’s dormitory, the ghost of a pilot named Jazhira can teach them what it costs to use the machine. Once the shaft is open, they discover that their enemy is approaching and decide whether to go down immediately or rest first.
+          This scenario is an exploration. Masser has no air, and the magic lantern that allows the party to breathe runs down with every place they visit. The characters must therefore choose what they take the time to explore. In the observatory’s dormitory, the ghost of a pilot named Jazhira can teach them what it costs to use the machine. Once the shaft is open, the party discovers that their enemy is approaching. They must then decide whether to go down at once, tired as they are, or rest first.
         </p>
 
         <BookHeading>Background</BookHeading>
@@ -28,7 +28,10 @@ export default function Page() {
           The Pylon and the observatory were built by mages whose names have been forgotten. Thousands of years later, about forty people settled there with their children. Some were Mananauts, the Empire’s explorers of the sky, and the others were Khajiit, the cat-folk. Depending on the phases of the two moons at birth, a Khajiit grows up to look like a house cat, a catlike humanoid, or a battle tiger. The Khajiit therefore worship the moons, and to them, living on Masser meant living in the home of their gods.
         </p>
         <p>
-          The Pylon supplied the village with air as long as someone occupied the stone seat at its base. The villagers took turns there with the help of a blue crystal, which kept the machine awake while they changed places. One day, half the village left to fetch grain from Nirn aboard their only ship, which needed the crystal to fly. Without it, the Pylon falls asleep as soon as the person in the seat stands up, and nothing can awaken it. Jazhira, the pilot, sat down for what was to be two months. The ship never came back, and she died in the seat after spending the rest of her life there. Her ghost is still waiting, unaware that she is dead.
+          The Pylon supplied the village with air as long as someone occupied the stone seat at its base. The villagers took turns there with the help of a blue crystal, which kept the machine awake while they changed places. One day, food ran short, and half the village left to fetch grain from Nirn aboard their only ship. But the ship needed the crystal to fly. Without it, the Pylon falls asleep as soon as the person in the seat stands up, and nothing can awaken it again.
+        </p>
+        <p>
+          Jazhira, the pilot, sat down for what was to be two months. The ship never came back. She spent the rest of her life there, and there she died. Her ghost is still waiting for the travelers, unaware that she is dead.
         </p>
         <p>
           <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, the High Elf archmage who had the Numidium rebuilt, wants to use the Pylon to give the world a different history, one in which the Empire never existed. To do so, he needs a blue crystal like the one the village had. The characters have been carrying one since scenario 6: <strong>the shard</strong>, discovered in the ruin called the Hollow Brass. Vaelion is coming to take it from them. His ship took off a few hours after theirs. Because he keeps it aloft with his own magic, without a crystal, it flies more slowly and is about ten hours behind. He will land this evening, and the characters will face him in scenario 14.
@@ -42,7 +45,7 @@ export default function Page() {
 
       <BookSection title="Running the Adventure">
         <p>
-          The scenario begins in the morning aboard the Hope of Cyrodiil, the party’s ship. Check its Hull, which has measured how sound the ship is since scenario 11. With 2 points or more, the ship can take the characters back to Nirn. With 0 or 1 point, it is lying on its side and will have to be repaired before it can leave. Tell the players this, because they have no other way home.
+          The scenario begins in the morning aboard the Hope of Cyrodiil, the party’s ship. Check its Hull, which has measured how sound the ship is since scenario 11. With 2 points or more, the ship can take the characters back to Nirn. With 0 or 1 point, it is lying on its side and will have to be repaired before it can leave. Make this clear to the players, because their characters have no other way home.
         </p>
         <p>
           Next, ask which character is carrying the shard. It is sealed in a lead casket and vibrates when the Pylon is near. If the players consider leaving it aboard, an ally reminds them that the machine will not awaken without it. The large stone from Anvil, which makes the ship fly, can’t take its place: the notch in the machine is the size of a thumb, and the stone would explode if anyone tried to cut it down.
@@ -53,7 +56,7 @@ export default function Page() {
             The lantern creates a bubble of air that extends ten paces around the person carrying it. Its supply is represented by six segments. Draw six boxes on a sheet of paper, place it where everyone can see it, and cross off a box each time the party spends 1 segment. Always tell the players what an action will cost before they decide.
           </p>
           <p>
-            Before the party sets out, cross off 1 segment for each of the following that applies.
+            As the party sets out from the ship (area 1), cross off 1 segment for each of the following that applies.
           </p>
           <ul className="mb-4 list-disc space-y-2 pl-6">
             <li>All four allies described in area 1 are accompanying the characters.</li>
@@ -77,12 +80,12 @@ export default function Page() {
 
         <BookHeading>Returning to the Ship</BookHeading>
         <p>
-          Until the shaft is opened, the party can return to the ship once to refill the lantern. The trip takes several hours, and the party gives up the one-round lead over Vaelion that an immediate descent would have earned (see “Descending or Resting,” area 8). The characters can use the time to sleep, but they will have no other opportunity to do so before scenario 14.
+          Until the shaft is opened, the party can return to the ship once to refill the lantern. The trip takes several hours, and the party gives up the one-round lead over Vaelion that an immediate descent would have earned (see “Descending or Resting,” area 8). The characters can use the time to sleep, with the effects given in the same area. Warn the players that they will have no other opportunity to do so before scenario 14.
         </p>
 
         <BookHeading>If the Characters Are Defeated</BookHeading>
         <p>
-          If all the characters collapse, the companions who stayed aboard go looking for them with a second lantern. The characters regain consciousness on the ship with one Wound each, all their Health and Magicka, and a full lantern. Vaelion has made up for lost time while they slept, so treat the party as having already returned to the ship and rested there.
+          If all the characters collapse, the companions who stayed aboard go looking for them with a second lantern, which is kept on the ship for this kind of rescue. The characters regain consciousness in their hammocks with one Wound each, all their Health and Magicka, and a full lantern. Vaelion has made up for lost time while they slept, so treat the party as having already returned to the ship and rested there.
         </p>
       </BookSection>
 
@@ -92,7 +95,7 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            The gangplank sinks into the red ash without a sound. Irius walks down a few steps, gathers himself, and jumps. He soars high above the ship, waving his arms, then comes down again ever so slowly and lands crooked.
+            The gangplank sinks into the red ash without a sound. Irius walks down a few steps, gathers himself, and jumps. He rises as high as the ship’s railing, waving his arms, then comes down again ever so slowly and lands crooked.
           </p>
           <p>
             The plain runs out to a long ridge of rock under a black sky full of stars. Behind the ship hangs Nirn, your world, an immense blue sphere with clouds curling over the sea.
@@ -100,7 +103,7 @@ export default function Page() {
         </ALire>
         <Plan id="act-iv/ash-under-a-blue-world" cle="dehors" />
         <p>
-          Ask each player what their character does first on the moon. These opening moments cost no air and let the players get used to the rules for movement.
+          Ask each player what their character does first on the moon. At the foot of the ship, the air held in by the glass around the deck can still be breathed. These opening moments therefore cost no segments and let the players get used to the rules for movement.
         </p>
         <p>
           Irius sprained his ankle when he landed and can’t accompany the party. He settles onto a stool at the entrance to the ship with its three young mages, Aude, Corvus, and Tiberius, and asks the characters to look closely at everything, down to the pebbles, so that they can tell him about it. If they offer to carry him, he refuses so as not to drain the lantern. “I breathe a great deal when I’m happy.”
@@ -111,13 +114,13 @@ export default function Page() {
           Four allies ask to accompany the characters, provided they came on the voyage and are still alive. Each one who comes along will help the party once in scenario 14, during the battle against Vaelion, but bringing all four costs 1 segment. Explain the lantern rule to the players, then ask them whom they are taking.
         </p>
         <p>
-          Magister <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj> has been studying blue crystals for forty years. She never takes her eyes off the casket and reprimands whoever is carrying it as soon as they let it tilt.
+          Magister <Pnj slug="magister-calara-vorian">Calara Vorian</Pnj> has been studying blue crystals for forty years. She never takes her eyes off the casket and scolds whoever is carrying it as soon as they let it tilt.
         </p>
         <p>
           <Pnj slug="master-artificer-helvion-sarn">Helvion Sarn</Pnj>, the ship’s artificer, is terrified of going outside. He expects a disaster and insists on being there to fix it.
         </p>
         <p>
-          <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, a spy for the Empire, considers the machine too dangerous. She is coming to make sure that no one copies its plans, starting with Calara.
+          <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj>, an Imperial spy, considers the machine too dangerous. She is coming to make sure that no one copies its plans, starting with Calara.
         </p>
         <p>
           <Pnj slug="redoran-envoy-vedran-relas">Vedran Relas</Pnj>, the envoy of a great Dark Elf family, is a dignified and ceremonious man. He promised his daughter that he would walk on the moon in the name of their people.
@@ -125,24 +128,27 @@ export default function Page() {
 
         <BookHeading>The Footprints</BookHeading>
         <p>
-          According to Irius, the entrance to the observatory lies in the direction of the ridge. On the way, the characters come across very old footprints, perfectly preserved because there is no wind. Children once held a long jump contest here under the supervision of an adult, whose unmoving tracks mark the spot where they stood holding the lantern. A character can try to beat the children’s record with an Athletics roll that has nothing at stake.
+          According to Irius, the entrance to the observatory lies at the foot of the ridge, somewhere under the ash. On the way, the characters come across very old footprints, perfectly preserved because there is no wind. Children once held a long jump contest here while an adult looked on. The adult stood still the whole time, and two deeper prints mark the spot where they held the lantern. A character can try to beat the children’s record with an Athletics roll that has nothing at stake.
         </p>
         <p>
-          The footprints then head for the ridge and climb to the top (area 2). The villagers went there every day to watch for the return of their ship. The spot overlooks the entire plain, which makes it a good vantage point from which to look for the entrance.
+          The footprints then head for the ridge and climb to the top (area 2). The villagers went there every day to watch for the return of their ship. At the foot of the slope, a rockslide has buried the tracks that led to the observatory entrance. The top overlooks the entire plain, which makes it a good vantage point from which to look for that entrance.
         </p>
       </BookSection>
 
       <BookSection title="2. The Ridge">
         <p>
-          Beyond the summit, the ground drops straight down into an immense crater. Vedran has climbed the whole slope at a solemn walk, without a single leap. On the last stone, his foot slips. Out of pride, he pushes away the hand a companion holds out to him, and that motion is enough to lift him off the ground. He drifts backward over the drop with nothing to hold on to, toward the edge of the bubble of air. He realizes what is happening to him and looks at the characters without calling for help. Ask the players how they react.
+          Beyond the summit, the ground drops straight down into an immense crater. Vedran has climbed the whole slope at a solemn walk, without a single leap. On the last stone, his foot slips. Out of pride, he pushes away the hand a companion holds out to him, and that motion is enough to lift him off the ground. He drifts backward over the drop with nothing to hold on to, toward the edge of the bubble of air.
+        </p>
+        <p>
+          The fall itself would be slow and harmless, but Vedran would suffocate long before he reached the bottom. He realizes this and looks at the characters without calling for help. Ask the players how they react.
         </p>
 
         <BookHeading>Catching Vedran</BookHeading>
         <p>
-          If the characters roped themselves to him before the climb, they bring him back with no roll required. Otherwise, one of them can throw him a rope by succeeding on a DC 13 Athletics or Survival roll. On a failure, the rope misses him and Vedran grabs hold of a rock outside the bubble of air. A character can then go and get him, losing 1d6 Health in the process. If no one takes the risk, Vedran eventually loses his grip.
+          If the characters roped themselves to him before the climb, they bring him back with no roll required. Otherwise, one of them can throw him a rope by succeeding on a DC 13 Athletics or Survival roll. On a failure, the rope misses him and Vedran grabs hold of a rock on the crater wall, outside the bubble of air. A character can then go and get him, losing 1d6 Health in the process. If no one takes the risk, Vedran eventually loses his grip.
         </p>
         <p>
-          A character can also jump after him with the lantern. The rescue succeeds without a roll but costs 2 segments, and the others must hold their breath at the edge of the crater until the lantern comes back.
+          A character can also jump after him with the lantern, then use the crater wall to bring him back. The rescue succeeds without a roll but costs 2 segments, and the others must hold their breath at the edge of the crater until the lantern returns.
         </p>
         <p>
           Once he is safe, Vedran sits down and watches his hands shake. Later, in a low voice, he thanks the character walking beside him. From now on he feels that he owes the party his life, and if asked in scenario 15, he will agree to take his place in the machine’s seat.
@@ -150,17 +156,17 @@ export default function Page() {
 
         <BookHeading>Losing Vedran</BookHeading>
         <p>
-          If the characters let him go or are unable to bring him back, Vedran takes off his signet ring, which bears his family’s arms, and throws it toward them with all his strength, shouting, “For my daughter!” A character catches it. Vedran drifts away over the crater and disappears.
+          If the characters let him go or are unable to bring him back, Vedran takes off his signet ring, which bears his family’s arms, and throws it toward them with all his strength. “Give it to my daughter!” A character catches it. Vedran drifts away over the crater and disappears.
         </p>
 
         <BookHeading>If Vedran Is Absent</BookHeading>
         <p>
-          If Vedran isn’t with the party, Helvion slips instead. If he isn’t rescued, he throws the characters his repair notebook. If Helvion is absent as well, the accident happens to Corvus, the youngest of the mages, who begged Irius to let him carry the ropes. If he isn’t rescued, he shouts to the characters to tell his mother.
+          If Vedran isn’t with the party, Helvion slips instead. If he isn’t rescued, he throws the characters his repair notebook. If Helvion is absent as well, the accident happens to Corvus, the youngest of the mages. He was supposed to stay with the ship, but he begged Irius to let him carry the ropes, and the scholar gave in. If Corvus isn’t rescued, he shouts to the characters to tell his mother.
         </p>
 
         <BookHeading>Avoiding the Ridge</BookHeading>
         <p>
-          If the characters refuse to climb, they look for the entrance from the plain, using the roll described in area 3. Once the door has been found, Vedran asks them for a minute to go and see the crater from the top. If they refuse him that too, the accident doesn’t happen, and Vedran is neither saved nor lost.
+          If the characters refuse to climb, they look for the entrance from the plain, using the roll described in area 3. Once the door has been found, Vedran asks them for a minute to go and see the crater from the top. Because he can’t stray from the lantern, the party has to climb with him, and the accident happens. If the characters refuse again, there is no accident, and Vedran is neither saved nor lost.
         </p>
       </BookSection>
 
@@ -169,15 +175,15 @@ export default function Page() {
           From the top, a character who succeeds on a DC 13 Perception or Lore (sky and stars) roll notices a line at the foot of the ridge that is too straight to be natural. On a failure, the characters must climb back down and search the scree, and they find the door after spending 1 segment.
         </p>
         <p>
-          The line is the lintel of a stone door that is almost completely buried. The two moons are carved into it, and a faint glow appears deep in the grooves when the shard comes near. The crystal can therefore be used as a key.
+          The line is the lintel of a stone door that is almost completely buried. The two moons are carved into it. When the character carrying the shard comes near, a faint glow appears deep in the grooves, a hint that the crystal can be used as a key.
         </p>
 
         <BookHeading>Opening the Door</BookHeading>
         <p>
-          If a character moves the shard toward the carving, warn the players that the glow is growing stronger and that a light like this will be visible from very far away. If the character persists, the two moons blaze, the door swings open, and a beam shoots straight up into the sky. Vaelion now knows where to land, and he and his guards will act first in scenario 14.
+          If a character takes the shard out of its casket and holds it toward the carving, warn the players that the glow is growing stronger and that a light like this will be visible from very far away. If the character persists, the two moons blaze, the door swings open, and a beam shoots straight up into the sky. Vaelion now knows where to land, and he and his guards will act first in scenario 14.
         </p>
         <p>
-          The characters can also clear the door by hand, which costs 1 segment. After that, tracing the outlines of the two moons with a finger, in the order in which they rise, is enough to make the door swing open without giving off any light. Vaelion notices nothing.
+          The characters can also clear the door by hand, which costs 1 segment. This reveals the full outlines of the two moons, worn smooth by the villagers’ fingers. Tracing them the same way, one moon after the other in the order in which they rise, is enough to make the door swing open without giving off any light. Vaelion notices nothing.
         </p>
       </BookSection>
 
@@ -192,7 +198,7 @@ export default function Page() {
           A small hop is enough to clear each pit, with no roll required, as long as the characters duck their heads to avoid the ceiling. The two guards are between the first pit and the second.
         </p>
         <p>
-          These men belonged to the village. Dravi, the captain of the lost ship, had asked them to let him in when he returned, and death has not released them from that order. They block the way and ask for the watchword, in a language so old that the characters have to make them repeat it. They don’t answer any questions.
+          These men belonged to the village. Dravi, the captain of the lost ship, had asked them to let him in when he returned, and death has not released them from that order. They block the way. “Halt! What’s the watchword?” Their speech is so old-fashioned that the characters have to make them repeat it before they understand. The guards don’t answer any questions.
         </p>
 
         <BookHeading>The Watchword</BookHeading>
@@ -205,7 +211,7 @@ export default function Page() {
 
         <BookHeading>Avoiding or Fighting the Guards</BookHeading>
         <p>
-          The characters can cover the lantern, wait until the guards turn their backs, and jump the next pit in the dark. Each character makes a DC 14 Stealth roll, then a DC 13 Athletics roll. The party gets through if at least half the characters succeed on both rolls. Otherwise, the guards come back and ask for the word again.
+          The characters can back up to the door, cover the lantern, and wait for the guards to resume their rounds. They then jump the first two pits in the dark, slipping past behind the guards’ backs. Each character makes a DC 14 Stealth roll, then a DC 13 Athletics roll. The party gets through if at least half the characters succeed on both rolls. Otherwise, the guards block their way once more and ask for the word again.
         </p>
         <p>
           If the characters attack, one of the guards pulls the chain at the first blow. A rumble rises from the depths: in the Pylon’s shaft, great stone blades meant to stop thieves begin to spin. The party will have to pass through them in scenario 14. The guards don’t pursue characters who flee, and the watchword ends the fight at any time.
@@ -225,10 +231,10 @@ export default function Page() {
 
         <BookHeading>The Instrument</BookHeading>
         <p>
-          The villagers used this instrument to watch Nirn, where their families lived. It stopped at the same time as the Pylon, when Jazhira died, and it starts up again when its arms are aligned with the two moons.
+          The villagers used this instrument to watch Nirn, where their families lived. It stopped at the same time as the Pylon, when Jazhira died. The presence of the shard is enough to bring it back to life, provided its arms are aligned with the two moons.
         </p>
         <p>
-          Aligning them requires a DC 15 Lore (sky and stars) or Alteration roll. On a success, the players choose the character who watched the procedure most closely. In scenario 14, that character will have a +2 bonus to tune the shard, which means adjusting the crystal in the machine. On a failure, the instrument lights up all the same, but no one gains the bonus, and the character is dazzled and has a -2 penalty on Perception rolls until their next rest. In either case, read or paraphrase the following text.
+          Aligning them requires a DC 15 Lore (sky and stars) or Alteration roll. On a success, the players choose the character who watched the procedure most closely. In scenario 14, that character will have a +2 bonus to tune the shard, which means adjusting the crystal in the machine. On a failure, the instrument lights up all the same, but no one gains the bonus. The character who made the roll is dazzled and has a -2 penalty on Perception rolls until their next rest. In either case, read or paraphrase the following text.
         </p>
         <ALire>
           <p>
@@ -244,11 +250,11 @@ export default function Page() {
 
         <BookHeading>The Inscriptions</BookHeading>
         <p>
-          The base of the instrument bears the same signs as the star chart that guided the ship. The characters had them in front of their eyes for the entire crossing and can decipher them without a roll. They describe the purpose of the Pylon, which you can explain to the players with the help of the following sidebar.
+          The base of the instrument bears the same signs as the star chart that guided the ship. The characters had them in front of their eyes for the entire crossing and can decipher them without a roll. The signs describe the purpose of the Pylon, which you can explain to the players with the help of the following sidebar.
         </p>
         <RuleBox title="The Role of the Moons" label="Tell the players">
           <p>
-            The world is like a boat at a dock, one that could drift off toward any of several histories. In one, a village is standing; in another, it has burned down. The two moons are the rope that holds the boat in place and guarantees that only one history exists.
+            The world is like a boat at a dock, one that could drift off toward any of several histories. In one, a village is standing. In another, it has burned down. The two moons are the rope that holds the boat in place and guarantees that only one history exists.
           </p>
           <p>
             The Numidium rocks the boat. It mixes together the histories around it, and it can walk only in that mixture. When Masser shines overhead, the rope pulls tight and the giant stops.
@@ -273,7 +279,7 @@ export default function Page() {
           Jazhira is a talkative grandmother, a little inclined to scold, and delighted to have visitors. Like many Khajiit, she speaks of herself in the third person. She begins by asking the characters to shut the door, then complains about Nisha, who tore her hammock by climbing into it with her boots on. Nisha and Zaira, the blacksmith’s two daughters, left with the ship.
         </p>
         <p>
-          When she realizes that her visitors come from Nirn, she assumes that they have seen her people there and asks for news of Dravi, the girls, and the other passengers. “They were going to fetch grain, two months, no more. Did they arrive safely?” Remind the players of what Irius told them during the crossing: one day, ships stopped coming back from Masser, and in twenty years of research he has not found a single trace of them.
+          When she realizes that her visitors come from Nirn, she assumes that they have seen her people there and asks for news of Dravi, the girls, and the other passengers. “They were going to fetch grain, two months, no more. Did they get there all right?” Remind the players of what Irius told them during the crossing: one day, ships stopped coming back from Masser, and in twenty years of research he has not found a single trace of the people aboard.
         </p>
 
         <BookHeading>Answering Jazhira</BookHeading>
@@ -281,10 +287,10 @@ export default function Page() {
           The characters’ answer determines what Jazhira is willing to tell them. In every case, she explains to them how the seat works. A Khajiit character has a +2 bonus on the following rolls, because she is happy to meet one of her own people again. A character who owns a real needle and mends the small hammock has the same bonus. Jazhira watches the hole close at last and asks them to keep going.
         </p>
         <p>
-          <strong>Telling the truth.</strong> Telling Jazhira that the ship disappeared requires a DC 13 Speech roll. On a success, she grieves, but she thanks the characters for their honesty and answers all their questions. She also teaches them her gesture against fear, which consists of touching the thumb to each finger in turn and saying the name of a loved one each time. It will allow one character to reroll a Composure roll in scenario 14. On a failure, the news is broken too harshly: Jazhira weeps, explains the seat, then goes back to her mending and says no more.
+          <strong>Telling the truth.</strong> Telling Jazhira that the ship disappeared requires a DC 13 Speech roll. On a success, she grieves, but she thanks the characters for their honesty and answers all their questions. She also teaches them her gesture against fear: touching the thumb to each finger in turn and saying the name of a loved one each time. The gesture will allow one character to reroll a Composure roll in scenario 14. On a failure, the news is broken too harshly: Jazhira weeps, explains the seat, then goes back to her mending and says no more.
         </p>
         <p>
-          <strong>Lying.</strong> Making her believe that her people arrived requires a DC 14 Speech roll. On a success, she wants to know what the weather was like, what the girls had to eat, and how Dravi apologized for being late, and the player must make up the answers. She then explains the seat and answers only one other question. On a failure, she sees through the lie but doesn’t get angry. She explains the seat, then asks to be left alone.
+          <strong>Lying.</strong> Making her believe that her people arrived requires a DC 14 Speech roll. On a success, she asks for details. She wants to know what the weather was like, what the girls had to eat, and how Dravi apologized for being late, and the player must make up the answers. She then explains the seat and answers only one other question. On a failure, she sees through the lie but doesn’t get angry. She explains the seat, then asks to be left alone.
         </p>
         <p>
           <strong>Saying nothing.</strong> Jazhira understands that the ship did not arrive. She explains the seat, then asks to be left alone.
@@ -292,7 +298,7 @@ export default function Page() {
 
         <BookHeading>Jazhira’s Regret</BookHeading>
         <p>
-          This scene takes place only if the characters told her the truth and succeeded on their roll. Jazhira realizes that centuries have passed. She confides in them that, as the pilot, she should have been at the helm. Because she was in the seat, Dravi took the helm in her place. She had told him about a flaw in the left sail and asked him to wait until it was repaired, but the children were hungry, and he left. She asks the nearest character whether the ship would have arrived with her at the helm.
+          This scene takes place only if the characters told Jazhira the truth and succeeded on their roll. She realizes that centuries have passed. She confides in them that, as the pilot, she should have been at the helm. Because she was in the seat, Dravi took the helm in her place. She had told him about a flaw in the left sail and asked him to wait until it was repaired, but the children were hungry, and he left. She asks the nearest character whether the ship would have arrived with her at the helm.
         </p>
         <p>
           No one knows the answer, and no reply is better than another. Let the player respond freely. Jazhira then tries to take the character’s hand, and her fingers pass through it. It is at this point that she understands that she, too, is dead.
@@ -300,16 +306,16 @@ export default function Page() {
 
         <BookHeading>How the Seat Works</BookHeading>
         <p>
-          Jazhira hears the shard vibrating and guesses that the characters want to awaken the Pylon, which she calls “the pillar.” She refuses to let them go down without telling them the price. A crystal like theirs awakens the machine, which then supplies air and holds the moons in place. If the crystal stays there for a full night, it is empty for a year. The villagers therefore preferred to entrust the machine to one of their own, because it runs by itself as long as the seat is occupied.
+          Jazhira hears the shard vibrating and guesses that the characters want to awaken the Pylon, which she calls “the pillar.” She refuses to let them go down without telling them the price. A crystal like theirs awakens the machine, which then supplies air and holds the moons in place. But if the crystal stays there for a full night, it is empty for a year. The villagers therefore preferred to entrust the machine to one of their own, because it runs without a crystal as long as the seat is occupied.
         </p>
         <p>
-          If asked whether it is possible to leave the seat, she explains that the villagers took turns every evening. They set the stone in place, changed over, then took it back, which hardly drained it at all. After Dravi took the stone to make the ship fly, no one could be relieved anymore. The pillar would have fallen asleep as soon as Jazhira stood up, and the village would have had only a few days of air left. Her own children were grown, so she volunteered.
+          If asked whether it is possible to leave the seat, she explains that the villagers took turns every evening. They set the stone in place, changed over, then took it back, which hardly drained it at all. When Dravi took the stone to make the ship fly, no one could be relieved anymore. If Jazhira had stood up, the pillar would have fallen asleep, and the village would have had only a few days of air left. Her own children were grown, so she volunteered.
         </p>
         <p>
           If anyone wants to know how she endured it, she answers that the pillar feeds whoever sits there and lets them sleep. In the beginning, the villagers came down every day to tell her about their quarrels. Then they grew old and died, one after another. Since the last of them died, she has been singing.
         </p>
         <p>
-          The end of her story depends on what she knows. If she has understood that she is dead, she tells them that she died one evening in the seat, that the pillar stopped, and that her hands pass through it when she tries to start it again. Otherwise, she believes that she fell asleep, and she blames tiredness for the way her hands now slip on the stone. Let the players decide whether to tell her the truth. Her skeleton is still sitting at the foot of the machine, wearing the same blue shawl, and the characters will discover it in scenario 14.
+          The end of her story depends on what she knows. If she has understood that she is dead, she tells them that she passed away one evening in the seat, that the pillar stopped, and that her hands pass through it when she tries to start it again. Otherwise, she believes that she fell asleep, and she blames tiredness for the way her hands now slip on the stone. Let the players decide whether to tell her the truth. Her skeleton is still sitting at the foot of the machine, wearing the same blue shawl, and the characters will discover it in scenario 14.
         </p>
         <RuleBox title="The Price of the Machine" label="Rule">
           <p>
@@ -345,18 +351,18 @@ export default function Page() {
         </ALire>
         <Plan id="act-iv/ash-under-a-blue-world" cle="serre" />
         <p>
-          The village grew its vegetables here. The greenhouse could feed twenty people, but forty lived in the village, which is why Dravi made his voyage. The stones at the far end each bear a name. They are the graves of the last villagers, and Jazhira’s son is among them.
+          The village grew its vegetables here. The greenhouse could feed twenty people, and forty lived in the village, which is why Dravi made his voyage. The stones at the far end each bear a name. They are the graves of the last villagers, and one of them belongs to Jazhira’s son.
         </p>
 
         <BookHeading>The Moon Sugar Crystals</BookHeading>
         <p>
-          The Khajiit also grew moon sugar cane. The sugar they make from it, which they regard as moonlight fallen to earth, causes visions. Over the centuries, it crystallized on the walls and trapped a little air inside, and a warm breath is enough to melt it. The party can partly refill its lantern this way, provided the characters are willing to breathe in the sugar along with the air. Warn the players of this risk.
+          The Khajiit also grew moon sugar cane here. The sugar they make from it causes visions, and they regard it as moonlight fallen to earth. Over the centuries, it crystallized on the walls and trapped a little air inside, and a warm breath is enough to melt it. The party can partly refill its lantern this way, provided the characters are willing to breathe in the sugar along with the air. Warn the players of this risk.
         </p>
         <p>
           If the characters melt the crystals, the lantern regains a total of 2 segments, up to the level at which it started. Each character then makes a DC 13 Composure roll. On a success, the character sees only a few dancing colors and is left with a sweet taste on their tongue. On a failure, they have a vision.
         </p>
         <p>
-          In scenario 11, a character may have gained a +2 bonus on a single Composure roll for telling the truth to the ghost in the library. Before the roll, remind that character’s player that if they use the bonus here, they will no longer have it when they face the Pylon.
+          In scenario 11, a character may have told the truth to the ghost in the library and gained a +2 bonus on a single Composure roll. Before the roll, remind that character’s player that if they use the bonus here, they will no longer have it when they face the Pylon.
         </p>
         <RuleBox title="A Moon Sugar Vision" label="Strange event">
           <p>
@@ -384,7 +390,7 @@ export default function Page() {
           A crowbar makes short work of the lock, with no roll required. The door then stays open for Vaelion, and the party gains no lead in this case either.
         </p>
         <p>
-          If the characters captured the saboteur Lucan alive in scenario 11, he told them that Vaelion was coming, and they brought cables along in preparation. Once the door is open, they can use them to lash large stones across the shaft. Ask a player to describe this barricade. It gives 1 round of lead, which is added to the one from the door.
+          If the characters captured the saboteur Lucan alive in scenario 11, he told them that Vaelion would be coming, and they brought cables along in preparation. Once the door is open, they can stretch them across the shaft and lash large stones to them, leaving a gap to slip through on their way down. Ask a player to describe this barricade. It gives 1 round of lead, which is added to the one from the door.
         </p>
 
         <BookHeading>The Air Returns</BookHeading>
@@ -406,7 +412,10 @@ export default function Page() {
           Since the shaft was opened, the shard and the ship’s large stone have been vibrating together, and they carry the voice of Irius, which crackles out of the casket. The scholar has seen a golden light in the sky, growing larger and heading toward them. “The archmage is coming! Sorry, I’m starting at the end. Can you hear me?”
         </p>
         <p>
-          Irius explains the situation. Vaelion wants the crystal. Tomorrow, the new moon will no longer hold back the Numidium, so the machine must be awakened tonight. If the characters leave right now, they will reach it before the archmage. If they sleep for a few hours, they will have just enough of the night left, but Vaelion will be close behind them. The ship is in no danger, because the archmage is interested only in the casket. Irius will put out its lamps as a precaution. If the characters tell him about Jazhira and the seat, he is silent for a moment, then asks whether she was alone for a long time.
+          Irius explains the situation. Vaelion wants the crystal. Tomorrow, the new moon will no longer hold back the Numidium, so the machine must be awakened tonight. If the characters leave right now, they will reach it before the archmage. If they sleep for a few hours, they will have just enough of the night left. Vaelion can do nothing with the machine without their crystal, so he will watch for them to set out and follow close behind.
+        </p>
+        <p>
+          The archmage is interested only in the casket, and the crew is in no danger as long as the characters have it with them. If they come back to sleep aboard, Irius will put out all the lamps to hide the ship. If the characters tell him about Jazhira and the seat, he is silent for a moment, then asks whether she was alone for a long time.
         </p>
 
         <BookHeading>Descending or Resting</BookHeading>
@@ -420,7 +429,7 @@ export default function Page() {
           <strong>Sleep on the ship.</strong> A few hours of sleep restore all of each character’s Health and Magicka. If Helvion is alive, he uses the time to make repairs, and the ship gains 1 Hull point. The party gains no lead.
         </p>
         <p>
-          <strong>Sleep in the dormitory.</strong> The characters also regain all their Health and Magicka, but the ship is not repaired and the party gains no lead. If they know Jazhira, she watches over them, humming. Footsteps in the corridor wake them: Vaelion has just come in. They have barely enough time to run to the shaft and jump.
+          <strong>Sleep in the dormitory.</strong> The characters also regain all their Health and Magicka, but the ship is not repaired and the party gains no lead. If they know Jazhira, she watches over them, humming. Footsteps in the corridor wake them: Vaelion has just entered the observatory. They have barely enough time to run to the shaft and jump.
         </p>
       </BookSection>
 
@@ -432,7 +441,7 @@ export default function Page() {
 
       <BookSection title="Conclusion">
         <p>
-          As the characters prepare to go down, the lullaby breaks off. Jazhira has come out of the dormitory and is standing at the top of the steps, a folded blanket at her feet. She advises them to take it, because it is cold down there and she didn’t bring one herself on the day she sat down. Ask the players which character picks up the blanket, and give them time to answer.
+          As the characters prepare to go down, the lullaby breaks off. Jazhira has come out of the dormitory and is standing at the top of the steps. Through the low door, still open behind her, she points to a folded blanket on a hammock. “Take it with you, it’s cold down there. The day Jazhira sat down, she didn’t think of it.” Ask the players which character goes to get the blanket, and give them time to answer.
         </p>
         <p>
           This encounter doesn’t take place if the characters never saw Jazhira or if they are fleeing from Vaelion. In that case, they only hear the lullaby, very faint, behind the low door.
@@ -462,7 +471,7 @@ export default function Page() {
             { fait: 'A character had a vision in the greenhouse.', change: 'Vaelion offers them that life, described in the player’s exact words.', quand: 'Scenario 14' },
             { fait: 'The party saved Vedran.', change: 'Vedran feels that he owes them his life. If asked, he agrees to take his place in the seat.', quand: 'Scenario 15' },
             { fait: 'Vedran disappeared over the crater.', change: 'He is missing during the battle, and his ring must be taken to his daughter in Morrowind.', quand: 'Scenarios 14 and 15' },
-            { fait: 'Helvion or Corvus disappeared in Vedran’s place.', change: 'He is dead. Calara or Silene takes over his role in the scenes where he was supposed to appear.', quand: 'Scenarios 14 and 15' },
+            { fait: 'Helvion or Corvus disappeared in Vedran’s place.', change: 'He is dead. Calara or Silene takes over Helvion’s role in the scenes where he was supposed to appear, and Aude takes over Corvus’s.', quand: 'Scenarios 14 and 15' },
             { fait: 'The party aligned the rings of the round door.', change: 'They can close it behind them and gain 1 round of lead.', quand: 'Scenario 14' },
             { fait: 'The party built a barricade at the top of the shaft.', change: 'Vaelion has to clear it. The party gains 1 round of lead.', quand: 'Scenario 14' },
             { fait: 'The party went down without resting.', change: 'They keep their injuries and gain 1 round of lead, unless they returned to the ship to refill the lantern or visited two rooms after the shaft was opened.', quand: 'Scenario 14' }

@@ -229,7 +229,7 @@ export default function Page() {
           The characters meet him in scenario 14, <Link href="/campagne/scenarios/act-iv/the-aetherius-pylon">The Light of the Pylon</Link>. He is polite and attentive, explains his intentions willingly, and responds to insults without losing his temper. He sincerely believes that he can convince the people he is talking to.
         </p>
         <p>
-          In combat, he shelters behind searing beams of light and attacks the characters operating the Pylon first. Take into account how many combatants are available. If two characters out of four are busy with the machine, the other two face Vaelion and his guards alone and need one or two allies.
+          In combat, he keeps his distance, casts lightning bolts, and attacks the characters operating the Pylon first. Take into account how many combatants are available. If two characters out of four are busy with the machine, the other two face Vaelion and his guards alone and need one or two allies.
         </p>
       </BookSection>
 

@@ -31,10 +31,10 @@ export default function Page() {
 
       <BookSection title="Présentation">
         <p>
-          Les personnages viennent d’atteindre Masser, la grande lune rouge, une plaine de cendre sans air ni vent. Ils cherchent le Pylône d’Aetherius, une machine très ancienne et la seule capable d’arrêter le Numidium, le géant de métal qui marche sur la capitale de l’Empire.
+          Les personnages viennent d’atteindre Masser, la grande lune rouge, une plaine de cendre sans air ni vent. Ils y cherchent le Pylône d’Aetherius, une machine très ancienne, la seule qui puisse arrêter le Numidium, le géant de métal en marche vers la capitale de l’Empire.
         </p>
         <p>
-          Ils ont un jour et une nuit pour la trouver et la réveiller. L’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, l’adversaire principal de la campagne, a décollé quelques heures après eux. Il veut s’emparer de la même machine, a besoin de leur clé et suit leur navire.
+          Ils ont un jour et une nuit pour la trouver et la réveiller. L’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, l’adversaire principal de la campagne, a décollé quelques heures après eux et suit leur navire. Il veut s’emparer de la même machine, mais il a besoin de la clé que transporte le groupe.
         </p>
         <p>
           Une fois Vaelion vaincu, le groupe doit choisir entre deux façons d’arrêter définitivement le géant, qui ont toutes deux un prix très élevé. La campagne se conclut par le retour des personnages, si celui-ci est possible, et par un épilogue situé un an plus tard.
@@ -44,17 +44,17 @@ export default function Page() {
       <BookSection title="Contexte">
         <BookHeading>Le Pylône</BookHeading>
         <p>
-          Les personnages ont compris à l’acte III que les deux lunes maintiennent le monde dans une seule histoire, comme une corde retient un bateau à son quai, et que le Numidium mêle les histoires sur son passage. Le géant s’arrête lorsque Masser est visible. Or la nouvelle lune commence le lendemain, et Masser disparaîtra du ciel pendant trois jours.
+          À l’acte III, les personnages ont compris que les deux lunes maintiennent le monde dans une seule histoire, comme une corde retient un bateau à son quai, et que le Numidium mêle les histoires sur son passage. Le géant s’arrête lorsque Masser est visible. Or la nouvelle lune commence le lendemain, et Masser disparaîtra du ciel pendant trois jours.
         </p>
         <p>
-          Le Pylône commande les lunes et peut retenir le géant à leur place. Sa clé est le fragment, le petit cristal bleu trouvé dans la ruine de l’acte II, qui l’alimente pendant une nuit. Ensuite, la machine ne fonctionne que si quelqu’un reste assis dans le siège de pierre placé à son pied. S’il se lève, elle s’arrête.
+          Le Pylône commande les lunes et peut retenir le géant à leur place. Sa clé est le fragment, le petit cristal bleu trouvé dans la ruine de l’acte II, qui suffit à l’alimenter pendant une nuit. Ensuite, la machine ne fonctionne que si quelqu’un reste assis dans le siège de pierre placé à son pied. Si cette personne se lève, tout s’arrête.
         </p>
         <BookHeading>L’observatoire et Jazhira</BookHeading>
         <p>
-          Il y a des siècles, une quarantaine de personnes se sont établies sur Masser avec leurs enfants. Elles comptaient des Khajiits, le peuple des hommes-chats, pour qui les lunes sont sacrées, et des Mananautes, les explorateurs que l’Empire envoyait dans le ciel. Personne sur Nirn n’a jamais su ce qu’elles étaient devenues. Elles vivaient dans un observatoire enfoui sous la cendre, juste au-dessus du Pylône. C’est le « Bastion des étoiles » qui donne son titre à l’acte.
+          Il y a des siècles, une quarantaine de personnes se sont établies sur Masser avec leurs enfants. Il y avait parmi elles des Khajiits, le peuple des hommes-chats, pour qui les lunes sont sacrées, et des Mananautes, les explorateurs que l’Empire envoyait dans le ciel. Sur Nirn, personne n’a jamais su ce qu’elles étaient devenues. Elles vivaient dans un observatoire enfoui sous la cendre, juste au-dessus du Pylône. C’est le « Bastion des étoiles » qui donne son titre à l’acte.
         </p>
         <p>
-          La machine leur fournissait de l’air. Les habitants se relayaient dans le siège, et un cristal semblable au fragment la maintenait éveillée pendant les échanges. Lorsque la nourriture a manqué, la moitié d’entre eux est partie chercher du grain à bord du seul navire, qui avait besoin du cristal pour voler. Tout relais devenait alors impossible. Il fallait que quelqu’un occupe le siège jusqu’à leur retour, prévu deux mois plus tard. La pilote, une Khajiite nommée Jazhira, s’est portée volontaire.
+          La machine leur fournissait de l’air. Les habitants se relayaient dans le siège, et un cristal semblable au fragment la maintenait éveillée pendant qu’ils changeaient de place. Lorsque la nourriture a manqué, la moitié d’entre eux est partie chercher du grain à bord du seul navire. Mais celui-ci avait besoin du cristal pour voler, et sans cristal, plus personne ne pouvait être relayé. Quelqu’un devait occuper le siège sans interruption jusqu’à leur retour, prévu deux mois plus tard. La pilote, une Khajiite nommée Jazhira, s’est portée volontaire.
         </p>
         <p>
           Le navire n’est jamais revenu, et Jazhira est restée dans le siège toute sa vie pour que les autres puissent respirer. Son squelette s’y trouve encore, un châle bleu sur les épaules. Son fantôme occupe le dortoir, où il recoud des hamacs d’enfants en guettant le navire, sans avoir vraiment conscience de sa mort.
@@ -67,7 +67,7 @@ export default function Page() {
           Vaelion enseignait la magie. Pendant la guerre contre l’Empire, l’armée des Hauts-Elfes lui a demandé ses meilleurs élèves. Il en a désigné soixante, dont quatre seulement sont revenus. Ils sont aujourd’hui ses gardes et l’ont accompagné sur la lune.
         </p>
         <p>
-          Il veut utiliser le Pylône pour imposer au monde une autre histoire, sans Empire et sans guerre, où les cinquante-six autres auraient vécu. Des millions de personnes nées grâce à l’Empire n’auraient alors jamais existé. Il le sait et préfère ne pas en parler.
+          Il veut utiliser le Pylône pour imposer au monde une autre histoire, sans Empire et sans guerre, dans laquelle les cinquante-six autres seraient encore en vie. Des millions de personnes nées grâce à l’Empire n’auraient alors jamais existé. Il le sait et préfère ne pas en parler.
         </p>
         <p>
           À son arrivée, il cherche d’abord à convaincre les personnages. Interprétez-le comme un homme sincère, triste et sûr de lui, dont les arguments méritent réflexion.
@@ -94,21 +94,21 @@ export default function Page() {
       <BookSection title="Déroulement">
         <TitreScenario id="act-iv/ash-under-a-blue-world" />
         <p>
-          Sur Masser, les personnages sautent trois fois plus haut que sur Nirn et ne respirent que dans la bulle d’une lanterne magique, dont la réserve d’air s’épuise peu à peu. Ils doivent donc choisir les lieux qu’ils ont le temps de visiter. Ils trouvent sous la cendre l’entrée de l’observatoire, puis le fantôme de Jazhira, qui leur demande des nouvelles du navire.
+          Sur Masser, les personnages sautent trois fois plus haut que sur Nirn, mais ne peuvent respirer que dans la bulle d’une lanterne magique, dont la réserve d’air s’épuise peu à peu. Ils doivent donc choisir les lieux qu’ils ont le temps de visiter. Sous la cendre, ils trouvent l’entrée de l’observatoire, puis le fantôme de Jazhira, qui leur demande des nouvelles du navire.
         </p>
         <p>
-          Jazhira leur explique la fonction du siège, et ils comprennent que l’un d’eux devra peut-être y rester. À la fin du scénario, ils ouvrent le puits qui descend au Pylône. S’ils s’y engagent aussitôt, ils sont fatigués mais devancent Vaelion. S’ils se reposent, ils recouvrent toutes leurs forces, mais Vaelion les rattrape.
+          En apprenant d’elle à quoi sert le siège, ils comprennent que l’un d’eux devra peut-être y rester. À la fin du scénario, ils ouvrent le puits qui descend au Pylône. S’ils s’y engagent aussitôt, ils sont fatigués mais devancent Vaelion. S’ils se reposent, ils recouvrent toutes leurs forces, mais Vaelion les rattrape.
         </p>
         <TitreScenario id="act-iv/the-aetherius-pylon" />
         <p>
           La bataille finale de la campagne se déroule autour de la machine. Pour la réveiller, le groupe doit pousser de grands anneaux de pierre et régler le cristal dans son encoche. Un personnage pose ensuite la main sur la colonne en se concentrant sur le monde qu’il connaît.
         </p>
         <p>
-          Vaelion et ses gardes arrivent avant la fin de l’opération. Il tente de convaincre les personnages, puis se bat pour prendre leur place. Le combat cesse lorsque la machine se réveille. Le Numidium se fige alors, un pied levé au-dessus d’un village.
+          Vaelion et ses gardes arrivent avant la fin de l’opération. L’archimage tente de convaincre les personnages de lui laisser la machine, puis se bat pour la prendre. Le combat cesse lorsqu’elle se réveille. Loin de là, sur Nirn, le Numidium se fige, un pied levé au-dessus d’un village.
         </p>
         <TitreScenario id="act-iv/resolution-activation-or-failure" />
         <p>
-          Le géant reste immobile jusqu’au lever du jour. Le groupe met cette nuit à profit pour enterrer les morts, réparer le navire et parler avec les survivants des deux camps. Le <Pnj slug="mananaut-savant-irius-quill">savant Irius Quill</Pnj> et la <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj>, deux alliés venus avec lui, exposent le prix de chaque solution. Si l’un d’eux est mort, l’autre s’en charge seul.
+          Le géant reste immobile jusqu’au lever du jour. Le groupe a donc la nuit pour enterrer les morts, réparer le navire et parler avec les survivants des deux camps. Le <Pnj slug="mananaut-savant-irius-quill">savant Irius Quill</Pnj> et la <Pnj slug="magister-calara-vorian">magistère Calara Vorian</Pnj>, deux alliés venus avec lui, exposent le prix de chaque solution. Si l’un d’eux est mort, l’autre s’en charge seul.
         </p>
         <p>
           Une fois la décision prise et le voyage de retour joué, passez à l’épilogue, un an plus tard, et consacrez une courte scène à chaque personnage. Prévoyez une séance longue.
@@ -127,21 +127,21 @@ export default function Page() {
           Les lunes subissent elles aussi le choc. La mer, qui suit leurs mouvements, submerge des ports entiers. La magie s’affaiblit pendant des années, et des malades que des sorts maintenaient en vie meurent. En tombant, le géant écrase le village situé sous son pied, dont les habitants ont eu la nuit pour partir.
         </p>
         <p>
-          Cette solution doit être appliquée avant l’aube. Au lever du jour, la machine libère le géant, et sa destruction n’atteindrait plus que les lunes. Si quelqu’un prend place dans le siège, le groupe gagne trois jours pour faire évacuer quelques ports. Passé ce délai, détruire la machine tue également la personne qui l’occupe.
+          Il faut le détruire avant l’aube. Au lever du jour, la machine libère le géant, et sa destruction n’atteindrait plus que les lunes. Si quelqu’un accepte de prendre place dans le siège, le groupe gagne trois jours pour faire évacuer quelques ports. Mais passé ce délai, détruire la machine tue aussi la personne qui l’occupe.
         </p>
         <BookHeading>Désigner un gardien</BookHeading>
         <p>
           La machine peut aussi être réglée pour démonter le géant pièce par pièce, presque sans effet sur Nirn. Un volontaire, personnage ou allié, prend alors la place de Jazhira et y reste jusqu’à sa mort. Il devient le gardien.
         </p>
         <p>
-          Si le gardien se lève, ou s’il meurt sans successeur, le géant se reconstruit. Il est possible de le relayer, car le cristal maintient la machine éveillée pendant l’échange, qui ne l’use presque pas. La nuit de la bataille l’aura toutefois vidé, et il lui faut un an pour se recharger. Comme le géant obéit à la personne assise, le groupe doit choisir quelqu’un en qui il a confiance.
+          Si le gardien se lève, ou s’il meurt sans successeur, le géant se reconstruit. Il est possible de le relayer, car le cristal maintient la machine éveillée pendant que deux personnes changent de place, et cela ne l’use presque pas. La nuit de la bataille l’aura toutefois vidé, et il lui faut un an pour se recharger. Comme le géant obéit à la personne assise, le groupe doit choisir quelqu’un en qui il a confiance.
         </p>
         <p>
           Si Vaelion est vivant, il se propose. Il tiendrait parfaitement ce rôle, mais s’en servirait pour achever son œuvre. Si aucun joueur ne l’interroge sur ses intentions, un allié le fait à voix haute, et Vaelion ne ment pas. Le laisser sur la lune avec un autre gardien reste dangereux. Nul ne peut arracher un gardien à son siège, mais Vaelion pourrait le tuer et prendre sa place.
         </p>
         <BookHeading>Ne rien décider</BookHeading>
         <p>
-          Si le jour se lève sans que le groupe ait agi, le géant se remet en marche. Trois jours plus tard, le monde que les personnages connaissaient n’existe plus. Prévenez clairement les joueurs avant d’en arriver à cette issue.
+          Si le jour se lève sans que le groupe ait agi, le géant se remet en marche. Trois jours plus tard, le monde que les personnages connaissaient n’existe plus. Avant d’en arriver là, prévenez clairement les joueurs.
         </p>
       </BookSection>
 
@@ -199,7 +199,7 @@ export default function Page() {
         </p>
         <BookHeading>Quelles promesses le groupe a-t-il faites ?</BookHeading>
         <p>
-          Reprenez les promesses faites aux cinq puissants de la capitale au scénario 8, et ce que le groupe leur a dit de la machine au scénario 10. Pendant la traversée, un personnage a pu donner son nom à un officier des démons en échange du passage. Ajoutez-y ce que le groupe promet à Jazhira. Tous peuvent réapparaître dans l’épilogue.
+          Reprenez les promesses faites aux cinq puissants de la capitale au scénario 8, et ce que le groupe leur a dit de la machine au scénario 10. Pendant la traversée, un personnage a aussi pu donner son nom à un officier des démons pour qu’il renonce à marquer le navire. Ajoutez-y ce que le groupe promet à Jazhira. Tous peuvent réapparaître dans l’épilogue.
         </p>
       </BookSection>
 
