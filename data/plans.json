@@ -16,14 +16,14 @@
     },
     "etage": {
       "titre": "L’étage du logis",
-      "phrase": "Le groupe arrive par l’escalier, en haut. Les casiers et l’infirmerie se font face, et le couloir finit chez Varo.",
+      "phrase": "On arrive par l’escalier, en haut. Les casiers et l’infirmerie se font face, et le couloir finit chez Varo.",
       "l": 588,
       "h": 680,
       "joueurs": "autre"
     },
     "cour": {
       "titre": "La cour",
-      "phrase": "Le groupe arrive par l’arcade, à gauche. Toutes les sorties sont de l’autre côté des soldats.",
+      "phrase": "Le groupe arrive par l’arcade, à gauche. La grande porte, les remparts et l’égout sont de l’autre côté des soldats.",
       "l": 640,
       "h": 620,
       "joueurs": "autre"

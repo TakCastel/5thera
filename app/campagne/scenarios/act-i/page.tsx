@@ -72,7 +72,7 @@ export default function Page() {
           Chaque joueur répond pour son personnage. Celui-ci peut mentir, car le soldat inscrit ce qu’on lui déclare. Demandez aussi à chacun quel objet lui a été confisqué. Il pourra le récupérer au scénario 1.
         </p>
         <p>
-          Résumez ensuite les semaines de détention. Certaines nuits, les prisonniers entendent marcher dans la pièce située au-dessus d’eux, que les gardes affirment vide. Il s’agit d’Ammar, dont l’Empire dissimule la présence à ses propres soldats. Ces pas ne doivent pas être confondus avec ceux que S’rifa entend dans un passage secret la nuit de l’attaque, et qui sont ceux d’un espion. Passez ensuite au scénario 1.
+          Résumez ensuite les semaines de détention. Certaines nuits, les prisonniers entendent marcher dans la pièce située au-dessus d’eux, que les gardes affirment vide. Il s’agit d’Ammar, dont l’Empire dissimule la présence à ses propres soldats. Passez ensuite au scénario 1.
         </p>
       </BookSection>
 

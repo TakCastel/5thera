@@ -123,7 +123,7 @@ export default function Page() {
 
         <BookHeading>Varo’s Soldiers</BookHeading>
         <p>
-          Four exhausted Imperial soldiers come running down the slope behind the party. Their leader, Corporal Decius, found the body of his friend Marcus on the dungeon stairs, near the open cells. He accuses the escapees of killing him and demands that they follow him back to the fort. “He brought you your meals! What did he ever do to you?”
+          Four exhausted Imperial soldiers come running down the slope behind the party. Their leader, Corporal Decius, found the body of his friend Marcus on the dungeon stairs, near the open cells. He accuses the escapees of killing him and demands that they follow him back to the fort. “You killed Marcus! He brought you your meals. What did he ever do to you?”
         </p>
         <p>
           Marcus was killed by the elven battlemage, and the bluish burn on his chest is the proof. Decius saw it without understanding what had caused it. Give the players time to remember this detail before you remind them of it.
@@ -188,13 +188,13 @@ export default function Page() {
           The characters can overhear this conversation in the gully (area 1) or in the tall grass. Larethil is giving instructions to <Pnj slug="operative-elyndor">Elyndor</Pnj>, the Thalmor spy from the fort, a former actor who enjoys disguises. If he died in scenario 1, an officer takes his place.
         </p>
         <p>
-          A rider is leaving at once to put up wanted posters in the nearby villages. Larethil does not want her name on them, because the Redguards would tear them down. If no one turns in the fugitives, Elyndor will go and capture them with two men, all three disguised as merchants. He is delighted with the role and has already decided to pass himself off as a cloth merchant, a detail to omit if an officer has replaced him. Larethil reminds him that she wants to question the witnesses before they die.
+          A rider will leave before dawn to put up wanted posters in the nearby villages. He is a Breton in the pay of the Thalmor, whose presence will not worry anyone in Hammerfell. Larethil forbids any mention of the Thalmor on the posters, because the Redguards would tear them down. If no one turns in the fugitives, Elyndor will go and capture them with two men, all three disguised as merchants. He is delighted with the role and has already decided to pass himself off as a cloth merchant, a detail to omit if an officer has replaced him. Larethil reminds him that she wants to question the witnesses before they die.
         </p>
         <p>
           What follows depends on the events of scenario 1. If Larethil recovered the dossier, she has noticed that its seal was broken and glued back on, and she orders Elyndor to find the copy that was made of it. S’rifa is the one who made it: if she is present, she pulls her jacket tighter but admits nothing. If Larethil still does not have the dossier, she insists that it be brought to her unread.
         </p>
         <p>
-          If Elyndor met the characters at the fort, he describes their faces so precisely that Larethil is surprised. He claims to have observed them from a distance and does not tell her that he negotiated with them. The characters can use this lie against him in scenario 3.
+          If Elyndor met the characters at the fort, he describes their faces so precisely that Larethil is surprised. He claims to have observed them from a distance. If he negotiated with them, he does not tell her. In that case, the characters can use this lie against him in scenario 3.
         </p>
         <p>
           In the tall grass only, Elyndor finally asks who will tell the archmage that witnesses have escaped. Larethil replies that she will do it herself, and her fear shows. “Vaelion Sul never raises his voice. That is exactly what worries me.” Archmage Vaelion Sul is the main villain of the campaign.
@@ -220,7 +220,7 @@ export default function Page() {
           Fenn, who is seventeen, comes from Leanwell. He enlisted in the Imperial army in the spring for the pay and was assigned to the garrison at Fort Breakstone. There he befriended a prisoner, the man with the mutilated ear whom the characters saw in the dungeon. During the attack, he tried to free him, but took the spare key to the shackles by mistake. At the top of the stairs, he lost his nerve and ran.
         </p>
         <p>
-          When he notices the shackle marks on the characters’ wrists, Fenn asks them whether his friend got out. They can tell him the truth or lie. He relaxes if he learns that his friend is free. If he learns that his friend was left behind, he admits with shame that he did no better.
+          When he notices the shackle marks on the characters’ wrists, Fenn recognizes them. “You were in the dungeon! What about the big man, the one with the ruined ear? Did he get out?” They can tell him the truth or lie. He relaxes if he learns that his friend is free. If he learns that his friend was left behind, he admits with shame that he did no better.
         </p>
         <p>
           A whistle then sounds two hundred paces away, and one of the lines of torches turns back toward the bush. Tell the players what their choice will entail: treating Fenn’s ankle will take several minutes and may make him cry out, while leaving at once with his key will increase Distance by 1. Let them discuss it, and bring the torches closer if they take too long.
@@ -233,7 +233,7 @@ export default function Page() {
 
         <BookHeading>Abandoning Fenn</BookHeading>
         <p>
-          If the characters take the key and leave despite his pleas, they remove their shackles as they walk and Distance increases by 1. If they let him keep the key, Distance does not change. However well hidden he is, Fenn is found, because the High Elves search every bush. Terrified, he describes the characters to them, and the portraits on the wanted posters will be good likenesses.
+          If the characters take the key and leave despite his pleas, they remove their shackles as they walk and Distance increases by 1. If they let him keep the key, Distance does not change. However well hidden he is, Fenn is found, because this time the returning line of soldiers searches every bush. Terrified, he describes the characters to them, and the portraits on the wanted posters will be good likenesses.
         </p>
         <p>
           The characters can also use Fenn as bait. Do not suggest this possibility to the players. If they make him cry out, all the soldiers converge on him and Distance increases by 2. Fenn then describes the characters, with the same consequences for their portraits. S’rifa, who was once handed over to soldiers herself, leaves the party without a word and holds a grudge.
@@ -246,7 +246,7 @@ export default function Page() {
         </p>
         <Plan id="act-i/the-pursuit" cle="goulet" />
         <p>
-          The only road fit for horses goes around the cliff to the north and takes several hours. If the characters delay the High Elves here, the sun will rise before their pursuers can reach the other side. If S’rifa is present, she points out the boulder, which she has been running under for ten years.
+          A road goes around the cliff to the north. A rider can cover it in two hours at a gallop, but it takes a troop on foot all morning. If the characters delay the High Elves here, the sun will rise before their pursuers can reach the other side. If S’rifa is present, she points out the boulder, which she has been running under for ten years.
         </p>
 
         <BookHeading>Delaying the Pursuers</BookHeading>
@@ -302,18 +302,18 @@ export default function Page() {
 
         <BookHeading>The Interrogation</BookHeading>
         <p>
-          Larethil knows that someone looked through the dossier at the fort, and she wants to know who. Since the characters shared the dungeon with the other prisoners, she asks them to give her a name. In return, she promises that no one will touch them before dawn. She always keeps her word to the letter, and if a player asks what will happen after that, she merely compliments them on their attention to detail.
+          Larethil knows that someone looked through the dossier at the fort, and she wants to know who. Since the characters shared the dungeon with the other prisoners, she asks them to give her a name. In return, she promises that no one will touch them before dawn. If they refuse, she gives them until then to think it over. She always keeps her word to the letter, and if a player asks what will happen after that, she merely compliments them on their attention to detail.
         </p>
         <p>
           The culprit is S’rifa. If she was traveling with the party, she is listening, crouched in the grass ten paces away. Tell the players that they can see the tip of a gray ear before you let them answer. If they give her up, she flees and will not come to their aid. If they stay silent or lie, she will remember that too.
         </p>
         <p>
-          Convinced that the prisoners will not survive, Larethil gives her orders in front of them. A rider will post their portraits in the villages, with a reward. Soldiers disguised as merchants will then arrest anyone who comes to claim it, because she suspects that these people will be accomplices.
+          Larethil has decided to have the prisoners executed at sunrise. Convinced that they will never speak to anyone, she gives her orders in front of them. A Breton rider in the pay of the Thalmor will post their portraits in the villages, with a reward. Soldiers disguised as merchants will then arrest anyone who comes to claim it, because she suspects that these people will be accomplices.
         </p>
 
         <BookHeading>The Escape</BookHeading>
         <p>
-          Shortly before dawn, the High Elves break camp, leaving a single guard with the prisoners. If the party helped Fenn, he now crawls back with his key. Otherwise, S’rifa comes to pick the locks on the shackles, provided that she was traveling with the characters and they did not give her up. A character who avoided capture can also do it.
+          Shortly before dawn, the High Elves break camp and go to wait farther up the slope, within whistling distance. A single guard stays with the prisoners, under orders to kill them at sunrise and hide their bodies. If the party helped Fenn, he now crawls back with his key. Otherwise, S’rifa comes to pick the locks on the shackles, provided that she was traveling with the characters and they did not give her up. A character who avoided capture can also do it.
         </p>
         <p>
           The lock squeaks. Ask each player how their character covers the noise or keeps the guard busy, for example by coughing or starting an argument. No roll is required, and any reasonable idea succeeds. Once free, the characters can knock out the guard, recover their bags, and flee. Make it clear to the players that the dossier and the letter are out of reach, because Larethil is keeping them with her among her soldiers.
@@ -324,7 +324,7 @@ export default function Page() {
 
         <BookHeading>Development</BookHeading>
         <p>
-          The High Elves chase the fugitives as far as the red stones, where Larethil orders them to stop. Sunlight has already reached the field, and a shepherd is watching her from the other side. She has had time to memorize the characters’ faces, and their portraits will be good likenesses.
+          From up the slope, the High Elves spot the fugitives and chase them as far as the red stones, where Larethil orders them to stop. Sunlight has already reached the field, and a shepherd is watching the troop from the other side of the border. Larethil has had time to memorize the characters’ faces, and their portraits will be good likenesses.
         </p>
         <p>
           The party then crosses the field and the narrows unhindered. If it had not yet met Fenn, it finds him now: play area 4 without soldiers and without changing Distance. Treating him no longer carries any risk. The characters reach the sheltered hollow (area 6) in broad daylight, so do not read its introductory text.
@@ -398,7 +398,7 @@ export default function Page() {
           The smoke comes from Leanwell. If S’rifa is present, she goes ahead to make sure that no one is waiting for the party there. She advises the characters to give her a head start, to ask for the Leaky Bucket inn, and to make up names for themselves, because the villagers question every newcomer. If she is absent, Fenn tells them about the village and the inn, and Ammar recommends that they hide their identities. If they are alone, point out the smoke and ask the players what names their characters will give.
         </p>
         <p>
-          If asked about the High Elves, S’rifa thinks that they will send someone out of armor, but she knows nothing more. Only characters who heard Larethil’s orders can prepare for the arrival of the false merchants. Otherwise, say nothing about it to the players.
+          If the party did not overhear Larethil’s conversation and asks S’rifa about the High Elves, she thinks that they will send someone out of armor, but she knows nothing more. Only characters who heard Larethil’s orders can prepare for the arrival of the false merchants. Otherwise, say nothing about it to the players.
         </p>
         <p>
           The scenario ends when each player has chosen a false name. Scenario 3 begins a little less than an hour later, at the entrance to the village, in front of a watchman armed with a spear.

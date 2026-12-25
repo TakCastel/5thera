@@ -58,7 +58,8 @@ e.nom(3.2, 2.9, 'Les casiers', 24)
 e.nom(3.25, 8.1, 'Dalia', 22); e.texte(2.9, 8.95, 'blessés', 20, italique=True)
 e.ennemi(1.6, 4.5, 'E', mj=True); e.texte(1.75, 5.15, 'Elyndor', 21, ROUGE, gras=True, mj=True, ancre='start')
 e.salle(rect(-.6, 3.7, 1.1, 5.5), mj=True); e.porte(.75, 4.4, 'v', .8, 'secrete')
-e.texte(-.05, 6.9, 'passage secret', 20, ROUGE, italique=True, angle=-90, mj=True)
+e.texte(-.05, 6.4, 'passage secret', 20, ROUGE, italique=True, angle=-90, mj=True)
+e.escalier(-.5, 8.1, .9, 1, 'v', mj=True); e.texte(.75, 10.7, 'vers l’arcade', 20, ROUGE, italique=True, mj=True)
 # infirmerie
 for y in (4, 5.9): e.lit(12, y)
 e.lit(8.6, 4)
@@ -79,6 +80,7 @@ for y in (4.4, 6.4, 8.4): c.porte(2.75, y, 'v', 1.6, 'ouverte')
 c.escalier(1.05, 3.5, 1.4, 1.2, 'v'); c.escalier(1.05, 8.1, 1.4, 1.2, 'v')
 c.texte(1.7, 2.85, 'étage', 20, italique=True); c.texte(1.7, 9.95, 'cachots', 20, italique=True)
 c.nom(1.75, 6.4, 'Arcade', 22)
+c.porte(.75, 7.3, 'v', .8, 'secrete', mj=True)
 c.salle(rect(12.5, 3.4, 2.6, 5.4)); c.porte(12.25, 6.2, 'v', 2.2, 'ouverte')  # écuries
 for y in (4.7, 6.1, 7.5): c.trait([(13.9, y), (15.1, y)], 2)
 c.feu(14.4, 4.2, .4); c.feu(13.5, 8, .4); c.feu(14.5, 7, .35)
@@ -99,5 +101,5 @@ PLANS = [
     dict(cle='cachots', carte=s, titre='Les cachots', phrase='Les deux rangées de cellules se font face. Le seul escalier monte vers la cour.'),
     dict(cle='fort', carte=f, titre='Fort Brisegrès vu du ciel', phrase='Les cachots sont sous le logis. Les casiers et l’infirmerie sont à l’étage, et un couloir les relie à la tour sud.'),
     dict(cle='etage', carte=e, cadre=(-1, .4, 13.7, 17.4), titre='L’étage du logis', phrase='On arrive par l’escalier, en haut. Les casiers et l’infirmerie se font face, et le couloir finit chez Varo.'),
-    dict(cle='cour', carte=c, titre='La cour', phrase='Le groupe arrive par l’arcade, à gauche. Toutes les sorties sont de l’autre côté des soldats.'),
+    dict(cle='cour', carte=c, titre='La cour', phrase='Le groupe arrive par l’arcade, à gauche. La grande porte, les remparts et l’égout sont de l’autre côté des soldats.'),
 ]

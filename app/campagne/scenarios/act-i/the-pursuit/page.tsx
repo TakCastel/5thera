@@ -123,7 +123,7 @@ export default function Page() {
 
         <BookHeading>Les soldats de Varo</BookHeading>
         <p>
-          Quatre soldats impériaux épuisés dévalent la pente derrière le groupe. Leur chef, le caporal Decius, a découvert le corps de son ami Marcus dans l’escalier des cachots, près des cellules ouvertes. Il accuse les évadés de l’avoir tué et exige qu’ils le suivent au fort. « Il vous apportait vos repas ! Qu’est-ce qu’il vous avait fait ? »
+          Quatre soldats impériaux épuisés dévalent la pente derrière le groupe. Leur chef, le caporal Decius, a découvert le corps de son ami Marcus dans l’escalier des cachots, près des cellules ouvertes. Il accuse les évadés de l’avoir tué et exige qu’ils le suivent au fort. « Vous avez tué Marcus ! Il vous apportait vos repas. Qu’est-ce qu’il vous avait fait ? »
         </p>
         <p>
           Marcus a été tué par le mage de bataille elfe, et la brûlure bleutée de sa poitrine en est la preuve. Decius l’a vue sans en comprendre l’origine. Laissez aux joueurs le temps de se souvenir de ce détail avant de le leur rappeler.
@@ -188,13 +188,13 @@ export default function Page() {
           Les personnages peuvent surprendre cette conversation dans la ravine (zone 1) ou dans les hautes herbes. Larethil y donne ses instructions à <Pnj slug="operative-elyndor">Elyndor</Pnj>, l’espion du Thalmor rencontré au fort, un ancien comédien qui aime se déguiser. S’il est mort au scénario 1, un officier prend sa place.
         </p>
         <p>
-          Un cavalier part sur-le-champ afficher des avis de recherche dans les villages voisins. Larethil refuse qu’ils portent son nom, car les Rougegardes les arracheraient. Si personne ne livre les fugitifs, Elyndor ira les capturer avec deux hommes, tous trois déguisés en marchands. Il se réjouit de ce rôle et choisit déjà de se présenter comme marchand de tissu, un détail à omettre si un officier le remplace. Larethil lui rappelle qu’elle veut interroger les témoins avant leur mort.
+          Un cavalier partira avant l’aube afficher des avis de recherche dans les villages voisins. C’est un Breton payé par le Thalmor, dont la présence n’inquiétera personne en Lenclume. Larethil interdit que le nom du Thalmor figure sur les avis, car les Rougegardes les arracheraient. Si personne ne livre les fugitifs, Elyndor ira les capturer avec deux hommes, tous trois déguisés en marchands. Il se réjouit de ce rôle et choisit déjà de se présenter comme marchand de tissu, un détail à omettre si un officier le remplace. Larethil lui rappelle qu’elle veut interroger les témoins avant leur mort.
         </p>
         <p>
           La suite dépend des événements du scénario 1. Si Larethil a récupéré le dossier, elle a remarqué que son cachet avait été recollé et ordonne de retrouver la copie qui en a été faite. S’rifa en est l’auteure : si elle est présente, elle resserre sa veste sans rien avouer. Si le dossier lui échappe encore, Larethil exige qu’on le lui rapporte sans le lire.
         </p>
         <p>
-          Si Elyndor a rencontré les personnages au fort, il décrit leurs visages avec tant de précision que Larethil s’en étonne. Il prétend les avoir observés de loin et lui cache qu’il a négocié avec eux. Les personnages pourront se servir de ce mensonge au scénario 3.
+          Si Elyndor a rencontré les personnages au fort, il décrit leurs visages avec tant de précision que Larethil s’en étonne. Il prétend les avoir observés de loin. S’il a négocié avec eux, il le lui cache. Dans ce cas, les personnages pourront se servir de ce mensonge au scénario 3.
         </p>
         <p>
           Dans les hautes herbes seulement, Elyndor demande enfin qui annoncera à l’archimage que des témoins sont en fuite. Larethil répond qu’elle s’en chargera et laisse paraître sa peur. « Vaelion Sul n’élève jamais la voix. C’est bien ce qui m’inquiète. » L’archimage Vaelion Sul est l’adversaire principal de la campagne.
@@ -220,7 +220,7 @@ export default function Page() {
           Fenn, dix-sept ans, est originaire de Puits-Maigre. Il s’est enrôlé au printemps dans l’armée impériale pour toucher une solde et a été affecté à la garde de Fort Brisegrès. Il s’y est lié d’amitié avec un prisonnier, l’homme à l’oreille mutilée que les personnages ont vu dans les cachots. Pendant l’attaque, il a voulu le délivrer, mais a emporté par erreur le double de la clé des fers. Il a pris peur en haut de l’escalier et s’est enfui.
         </p>
         <p>
-          Lorsqu’il remarque les marques de fers sur les poignets des personnages, Fenn leur demande si son ami a pu sortir. Ils peuvent lui dire la vérité ou lui mentir. Il se détend s’il apprend que son ami est libre. S’il apprend qu’il a été abandonné, il reconnaît avec honte qu’il n’a pas fait mieux.
+          Lorsqu’il remarque les marques de fers sur les poignets des personnages, Fenn les reconnaît. « Vous étiez dans les cachots ! Et le grand, celui à l’oreille abîmée, il a pu sortir ? » Ils peuvent lui dire la vérité ou lui mentir. Il se détend s’il apprend que son ami est libre. S’il apprend qu’il a été abandonné, il reconnaît avec honte qu’il n’a pas fait mieux.
         </p>
         <p>
           Un coup de sifflet retentit alors à deux cents pas, et l’une des lignes de torches revient vers le buisson. Annoncez aux joueurs les conséquences de leur choix : soigner la cheville de Fenn prendra plusieurs minutes et risque de le faire crier, tandis que partir aussitôt avec sa clé augmentera la Distance de 1. Laissez-les en discuter, et rapprochez les torches s’ils tardent.
@@ -233,7 +233,7 @@ export default function Page() {
 
         <BookHeading>Abandonner Fenn</BookHeading>
         <p>
-          Si les personnages prennent la clé et s’en vont malgré ses supplications, ils retirent leurs fers en marchant et la Distance augmente de 1. S’ils lui laissent la clé, la Distance ne change pas. Même bien caché, Fenn est découvert, car les Hauts-Elfes fouillent chaque buisson. Terrorisé, il leur décrit les personnages, dont les portraits seront ressemblants sur les avis de recherche.
+          Si les personnages prennent la clé et s’en vont malgré ses supplications, ils retirent leurs fers en marchant et la Distance augmente de 1. S’ils lui laissent la clé, la Distance ne change pas. Même bien caché, Fenn est découvert, car la ligne de soldats qui revient fouille cette fois chaque buisson. Terrorisé, il leur décrit les personnages, dont les portraits seront ressemblants sur les avis de recherche.
         </p>
         <p>
           Les personnages peuvent également se servir de Fenn comme appât. Ne suggérez pas cette possibilité aux joueurs. S’ils le font crier, tous les soldats convergent vers lui et la Distance augmente de 2. Fenn décrit ensuite les personnages, avec les mêmes conséquences pour leurs portraits. S’rifa, qui a elle-même été livrée à des soldats, quitte le groupe sans un mot et lui en garde rancune.
@@ -246,7 +246,7 @@ export default function Page() {
         </p>
         <Plan id="act-i/the-pursuit" cle="goulet" />
         <p>
-          La route praticable à cheval contourne la falaise par le nord et demande plusieurs heures. Si les personnages retardent les Hauts-Elfes à cet endroit, le soleil se lèvera avant que ceux-ci n’atteignent l’autre côté. Si S’rifa est présente, elle leur signale le bloc, sous lequel elle passe en courant depuis dix ans.
+          Une route contourne la falaise par le nord. Un cavalier la parcourt en deux heures au galop, mais elle demande toute une matinée à une troupe à pied. Si les personnages retardent les Hauts-Elfes à cet endroit, le soleil se lèvera avant que ceux-ci n’atteignent l’autre côté. Si S’rifa est présente, elle leur signale le bloc, sous lequel elle passe en courant depuis dix ans.
         </p>
 
         <BookHeading>Retarder les poursuivants</BookHeading>
@@ -302,18 +302,18 @@ export default function Page() {
 
         <BookHeading>L’interrogatoire</BookHeading>
         <p>
-          Larethil sait que quelqu’un a consulté le dossier au fort et veut connaître le coupable. Elle demande aux personnages, qui partageaient les cachots, de lui livrer un nom. En échange, elle leur promet que personne ne les touchera avant l’aube. Elle respecte toujours sa parole à la lettre, et si un joueur l’interroge sur ce qui se passera ensuite, elle se contente de le féliciter pour son attention.
+          Larethil sait que quelqu’un a consulté le dossier au fort et veut connaître le coupable. Elle demande aux personnages, qui partageaient les cachots, de lui livrer un nom. En échange, elle leur promet que personne ne les touchera avant l’aube. S’ils refusent, elle leur laisse le même délai pour réfléchir. Elle respecte toujours sa parole à la lettre, et si un joueur l’interroge sur ce qui se passera ensuite, elle se contente de le féliciter pour son attention.
         </p>
         <p>
           La coupable est S’rifa. Si elle voyageait avec le groupe, elle écoute la scène, tapie dans l’herbe à dix pas. Indiquez aux joueurs qu’ils aperçoivent la pointe d’une oreille grise avant de les laisser répondre. S’ils la dénoncent, elle s’enfuit et ne leur viendra pas en aide. S’ils se taisent ou mentent, elle le retiendra également.
         </p>
         <p>
-          Convaincue que les prisonniers ne survivront pas, Larethil donne ses ordres devant eux. Un cavalier affichera leurs portraits dans les villages, avec une prime. Des soldats déguisés en marchands arrêteront ensuite ceux qui viendront la réclamer, qu’elle soupçonne d’être leurs complices.
+          Larethil a décidé de faire exécuter les prisonniers au lever du jour. Convaincue qu’ils ne parleront à personne, elle donne ses ordres devant eux. Un cavalier breton, payé par le Thalmor, affichera leurs portraits dans les villages, avec une prime. Des soldats déguisés en marchands arrêteront ensuite ceux qui viendront la réclamer, qu’elle soupçonne d’être leurs complices.
         </p>
 
         <BookHeading>L’évasion</BookHeading>
         <p>
-          Peu avant l’aube, les Hauts-Elfes lèvent le camp en laissant un seul garde auprès des prisonniers. Fenn, si le groupe l’a secouru, revient alors en rampant avec sa clé. À défaut, S’rifa vient crocheter les fers, à condition qu’elle ait voyagé avec les personnages et qu’ils ne l’aient pas dénoncée. Un personnage resté libre peut aussi s’en charger.
+          Peu avant l’aube, les Hauts-Elfes lèvent le camp et vont attendre plus haut sur la pente, à portée de sifflet. Un seul garde reste auprès des prisonniers, avec l’ordre de les tuer au lever du soleil et de cacher leurs corps. Fenn, si le groupe l’a secouru, revient alors en rampant avec sa clé. À défaut, S’rifa vient crocheter les fers, à condition qu’elle ait voyagé avec les personnages et qu’ils ne l’aient pas dénoncée. Un personnage resté libre peut aussi s’en charger.
         </p>
         <p>
           La serrure grince. Demandez à chaque joueur comment son personnage couvre le bruit ou occupe le garde, par exemple en toussant ou en déclenchant une dispute. Aucun jet n’est nécessaire, et toute idée raisonnable réussit. Une fois libres, les personnages peuvent assommer le garde, récupérer leurs sacs et s’enfuir. Précisez aux joueurs que le dossier et la lettre sont hors d’atteinte, car Larethil les conserve au milieu de ses soldats.
@@ -324,7 +324,7 @@ export default function Page() {
 
         <BookHeading>Développement</BookHeading>
         <p>
-          Les Hauts-Elfes poursuivent les fugitifs jusqu’aux pierres rouges, où Larethil leur ordonne de s’arrêter. Le soleil éclaire déjà le champ, et un berger l’observe depuis l’autre côté. Elle a eu le temps de mémoriser le visage des personnages, dont les portraits seront ressemblants.
+          Du haut de la pente, les Hauts-Elfes aperçoivent les fugitifs et les poursuivent jusqu’aux pierres rouges, où Larethil leur ordonne de s’arrêter. Le soleil éclaire déjà le champ, et un berger observe la troupe depuis l’autre côté de la frontière. Larethil a eu le temps de mémoriser le visage des personnages, dont les portraits seront ressemblants.
         </p>
         <p>
           Le groupe traverse ensuite le champ et le goulet sans être inquiété. S’il n’avait pas encore rencontré Fenn, il le découvre à ce moment : jouez la zone 4 sans soldats et sans modifier la Distance. Le soigner ne présente plus aucun risque. Les personnages arrivent en plein jour au creux abrité (zone 6), dont vous ne lisez pas le texte d’introduction.
@@ -398,7 +398,7 @@ export default function Page() {
           La fumée vient de Puits-Maigre. S’rifa, si elle est présente, part en avant pour s’assurer que personne n’y attend le groupe. Elle conseille aux personnages de la laisser prendre un peu d’avance, de demander l’auberge du Seau percé et de s’inventer des noms, car les habitants interrogent tous les nouveaux venus. En son absence, Fenn leur indique le village et l’auberge, et Ammar leur recommande de cacher leur identité. S’ils sont seuls, montrez-leur la fumée et demandez aux joueurs quel nom leurs personnages donneront.
         </p>
         <p>
-          Si on l’interroge sur les Hauts-Elfes, S’rifa pense qu’ils enverront quelqu’un sans armure, mais n’en sait pas davantage. Seuls des personnages qui ont entendu les ordres de Larethil peuvent se préparer à l’arrivée des faux marchands. Dans le cas contraire, n’en dites rien aux joueurs.
+          Si le groupe n’a pas surpris la conversation de Larethil et interroge S’rifa sur les Hauts-Elfes, elle pense qu’ils enverront quelqu’un sans armure, mais n’en sait pas davantage. Seuls des personnages qui ont entendu les ordres de Larethil peuvent se préparer à l’arrivée des faux marchands. Dans le cas contraire, n’en dites rien aux joueurs.
         </p>
         <p>
           Le scénario s’achève lorsque chaque joueur a choisi un faux nom. Le scénario 3 commence un peu moins d’une heure plus tard, à l’entrée du village, devant un guetteur armé d’une lance.

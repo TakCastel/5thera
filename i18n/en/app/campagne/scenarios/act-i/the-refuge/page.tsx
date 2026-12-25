@@ -31,7 +31,7 @@ export default function Page() {
           The Thalmor, the faction that rules the High Elves, attacked Fort Breakstone to recover the bookkeeper <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj> and the three documents in the dossier: a list of machine parts bought at exorbitant prices, the map of a ruin called the Hollow Brass, and the order to eliminate everyone who has read the other two. The order is signed by Vaelion Sul, a High Elf archmage and the main villain of the campaign. The characters are therefore condemned, whether or not they have the dossier.
         </p>
         <p>
-          Justiciar <Pnj slug="justiciar-larethil">Larethil</Pnj>, who led the assault, cannot show herself in Hammerfell in daylight without raising the alarm. She has ordered a rider to post notices of a reward in the border villages, then sent three men out of uniform to capture the fugitives.
+          Justiciar <Pnj slug="justiciar-larethil">Larethil</Pnj>, who led the assault, cannot show herself in Hammerfell in daylight without raising the alarm. She has ordered a Breton rider in the pay of the Thalmor to post notices of a reward in the border villages, then sent three men out of uniform to capture the fugitives.
         </p>
         <p>
           The Redguards, the people of Hammerfell, hate the Thalmor. Sixty years ago, the Empire ceded part of their country to the High Elves in exchange for peace, and they drove out the invaders alone. Every family in Leanwell lost someone in that war. The names of the dead are carved on the red stones along the border, which the villagers repaint each spring. They willingly help the enemies of the Thalmor, but they fear for their children’s lives.
@@ -112,13 +112,13 @@ export default function Page() {
           The characters are then allowed in without further questions, and the news spreads through the village. Their first Speech roll in Leanwell gains a +2 bonus. If they use this roll to convince Keld to ring the bell, the bonus does not stack with the one they earned by telling him the truth.
         </p>
         <p>
-          If the characters abandoned Fenn on the mountain, Keld asks whether they saw him at the fort. If they admit what they did, he goes to tell the boy’s mother. The village still gives them food and drink, but they lose the bonus granted for their honesty. If they lie, Fenn’s mother knocks on every door and, an hour later, comes to ask them for news of her son as well.
+          If the characters abandoned Fenn in the tall grass, Keld asks whether they came across him during the night. If they admit to abandoning him, Keld goes to tell the boy’s mother. The village still gives them food and drink, but they lose the bonus granted for their honesty. If they lie, Fenn’s mother knocks on every door and, an hour later, comes to ask them for news of her son as well.
         </p>
       </BookSection>
 
       <BookSection title="2. The Well Square">
         <p>
-          The street opens onto a small square between the well and the inn. A notice board displays a few village announcements and a wanted poster, nailed up that very morning by Larethil’s rider.
+          The street opens onto a small square between the well and the inn. A notice board displays a few village announcements and a wanted poster, nailed up a little earlier that morning by Larethil’s rider, who left again at once.
         </p>
         <p>
           A DC 10 Perception roll determines who sees the poster first. On a success, the characters notice it before anyone else. On a failure, a child reads it aloud, and a passing muleteer stops to listen.
@@ -138,13 +138,13 @@ export default function Page() {
             <li>The spy Elyndor saw the characters’ faces in the property room at the fort.</li>
             <li>The characters took the keys from Brolin, the jailer, and abandoned him.</li>
             <li>Fenn fell into the hands of the High Elves.</li>
-            <li>The party was taken prisoner in scenario 2. In this case, Larethil is circulating the portraits to lure out its accomplices.</li>
+            <li>The party was taken prisoner in scenario 2. In this case, Larethil is circulating the portraits to lure out the party’s accomplices.</li>
           </ul>
         </RuleBox>
 
         <BookHeading>What to Do with the Poster</BookHeading>
         <p>
-          The characters can tear down the poster and keep it. Its seal will be enough to convince Keld that the false merchants serve the Thalmor (scene 8), and it will be useful again in scenario 4. However, a child sees them do it, and the whole village hears about it before noon. If they leave the poster where it is, no one pays attention to them, but the muleteer eventually reads it.
+          The characters can tear down the poster and keep it. It will be enough to convince Keld that the false merchants serve the Thalmor (scene 8), and its seal will be useful again in scenario 4. However, a child sees them do it, and the whole village hears about it before noon. If they leave the poster where it is, no one pays attention to them, but the muleteer eventually reads it.
         </p>
         <p>
           They can also replace it with a fake, with the help of Riven Sloane, a forger staying at the inn (area 3). Riven produces a poster that shows different faces and reports the fugitives on the southern trail. Swapping the two sheets discreetly requires a DC 12 Pickpocket roll. On a failure, the swap still takes place, but a villager demands ten septims to say nothing to the merchants. The party keeps the original poster and owes Riven a favor.
@@ -157,7 +157,7 @@ export default function Page() {
         </p>
         <Plan id="act-i/the-refuge" cle="auberge" />
         <p>
-          The innkeeper, <Pnj slug="mara-lys">Mara-Lys</Pnj>, is a forty-year-old Breton, the widow of a caravan driver. The villagers fed her when her husband fell ill, and she never refuses a meal to anyone who is hungry. She guesses that the characters have come from the fort and asks who is looking for them, because she is worried about her young son Joss, who repeats everything he sees. “You’ll get your soup either way. But my son sleeps above this room, so I want to know.”
+          The innkeeper, <Pnj slug="mara-lys">Mara-Lys</Pnj>, is a forty-year-old Breton, the widow of a caravan driver. The villagers fed her when her husband fell ill, and she never refuses a meal to anyone who is hungry. She guesses that the characters have come from the fort and asks who is looking for them, because she is worried about her young son Joss, who repeats everything he sees. “You’ll get your soup either way. But I’ve got my little boy here with me. So tell me, who’s looking for you?”
         </p>
         <p>
           A character reassures her by succeeding on a DC 10 Speech roll. No roll is required if the party saved Quintus, the young soldier in the infirmary, in scenario 1. Mara-Lys then seats the characters in the back room and shows them a hatch hidden under a rug. It leads to the cellar, where a secret passage comes out in the bushes behind the corral. She advises them to take shelter there as soon as they hear her raise her voice.
@@ -248,7 +248,7 @@ export default function Page() {
 
       <BookSection title="6. The Ravine">
         <p>
-          During last night’s storm, Pearl, Ra’zzir’s gray mule, ran away and slid into a ravine a fifteen-minute walk from the village. The merchant, who is too stout to climb down himself, asks the characters to go and get her and to bring back his saddlebags. Like S’rifa, he speaks of himself in the third person. “Ra’zzir would give a great deal to see Pearl again. And his saddlebags, since you will be there.”
+          During last night’s storm, Pearl, Ra’zzir’s gray mule, ran away and slid into a ravine a fifteen-minute walk from the village. The merchant, who is too stout to climb down himself, asks the characters to go and get her and to bring back his saddlebags. Like S’rifa, he speaks of himself in the third person. “Pearl, Ra’zzir’s mule, has fallen into the ravine. Ra’zzir would give a great deal to see her again. And his saddlebags too, since you will be there.”
         </p>
         <p>
           Ra’zzir is genuinely fond of his mule, but he is more worried about his saddlebags than he admits. He helps fugitives cross the border hidden under his rugs, and his notebooks contain all their names. If asked about them, he claims that they are ordinary accounts.
@@ -276,7 +276,7 @@ export default function Page() {
           With his ribs bandaged, Ammar finally tells his story. He was keeping the books for a merchant in Sentinel when he saw High Elves paying the price of gold for old pieces of metal. He took his evidence to the Empire expecting to be thanked, and the Empire imprisoned him for fear of a new war.
         </p>
         <p>
-          He has corresponded with Celinne and Salim for years without ever meeting them. He also explains how to make sure that they are free to talk. “Mention the three feathers. If they claim they’ve never heard of them, they’re being watched, and you need to leave. If they lock the door, you can stay.”
+          He has corresponded with Celinne and Salim for years without ever meeting them. He also explains how to make sure that they are free to talk. “Mention the three feathers. If they say it doesn’t ring a bell, they’re being watched. Leave. If they lock the door, you can stay.”
         </p>
 
         <BookHeading>S’rifa</BookHeading>
@@ -334,7 +334,7 @@ export default function Page() {
         </ALire>
         <Plan id="act-i/the-refuge" cle="place" />
         <p>
-          The <Pnj slug="operative-elyndor">spy Elyndor</Pnj>, a former actor, commands two scouts armed with daggers hidden under their coats. He is the one who was searching the property room in scenario 1. If the party met him there, they recognize each other at first glance. The three men are looking for the dossier, or for the copy of the map if Larethil recovered the case and noticed that its seal had been glued back on.
+          The <Pnj slug="operative-elyndor">spy Elyndor</Pnj>, a former actor, commands two scouts armed with daggers hidden under their coats. He is the one who was searching the property room in scenario 1. If the party met him there, they recognize each other at first glance. The three men are looking for the dossier, or for the copy of the map if Larethil recovered the case and noticed that its seal had been glued back on. If Ammar is free, they must recapture him as well. Ask the players where he is hiding.
         </p>
         <p>
           If Elyndor died at the fort, a Thalmor Veteran takes his place with the same profile. He recites a memorized speech without conviction.
@@ -369,7 +369,7 @@ export default function Page() {
 
         <BookHeading>Ringing the Bell</BookHeading>
         <p>
-          Keld agrees to sound the alarm if he has proof that these men serve the Thalmor. The wanted poster and its seal are sufficient, without a roll. Failing that, the characters must convince him by succeeding on a DC 12 Speech roll. On a failure, he refuses to risk his neighbors’ lives on a mere suspicion, but he delays the merchants for five minutes, long enough for the party to disappear.
+          Keld agrees to sound the alarm if he has proof that these men serve the Thalmor. The wanted poster is sufficient, without a roll, because it tells people to contact “traveling merchants,” and these are led by a High Elf. Failing that, the characters must convince him by succeeding on a DC 12 Speech roll. On a failure, he refuses to risk his neighbors’ lives on a mere suspicion, but he delays the merchants for five minutes, long enough for the party to disappear.
         </p>
         <p>
           At the sound of the bell, twenty villagers armed with pitchforks surround the horses, and Hadring hands out his twelve spears. Elyndor raises his hands. Hadring wants to lock the three men in his cellar and question them. Keld would rather send them back, because their disappearance would bring thirty more. He leaves the decision to the characters, who know the enemy better.
@@ -412,7 +412,7 @@ export default function Page() {
 
       <BookSection title="9. The Departure">
         <p>
-          Ra’zzir’s caravan is waiting under three palm trees at the edge of the village, where the road to Wayrest splits off from the road to Sentinel. Pearl is in harness. If the characters did not rescue her, a neighbor did.
+          Ra’zzir’s caravan is waiting under three palm trees at the edge of the village, where the road to Wayrest splits off from the road to Sentinel. Pearl is in harness. If the characters did not rescue her, a neighbor did. The stable hands’ fever broke during the morning, and Ra’zzir refuses to wait any longer.
         </p>
         <p>
           If the characters hid or fled, Mara-Lys eventually told the false merchants that the fugitives had gone south, and the men are still following that trail.
@@ -480,7 +480,7 @@ export default function Page() {
 
         <BookHeading>Dalia’s Letter</BookHeading>
         <p>
-          If the party helped Sergeant Dalia in scenario 1, a rider catches up with them on the seventh day and delivers a message. Keld told him which road they had taken.
+          If the party helped Sergeant Dalia in scenario 1, a rider catches up with them on the seventh day and delivers a message. Dalia sent him to ask around in the border villages, and Keld told him which road they had taken.
         </p>
         <RuleBox title="The Sergeant’s Message" label="Handout">
           <p>

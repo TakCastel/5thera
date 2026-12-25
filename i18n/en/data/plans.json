@@ -23,7 +23,7 @@
     },
     "cour": {
       "titre": "The Courtyard",
-      "phrase": "The characters come in through the archway, on the left. Every way out is on the far side of the soldiers.",
+      "phrase": "The characters come in through the archway, on the left. The main gate, the ramparts, and the sewer are on the far side of the soldiers.",
       "l": 640,
       "h": 620,
       "joueurs": "autre"

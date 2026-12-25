@@ -72,7 +72,7 @@ export default function Page() {
           Each player answers for their character. The character is free to lie, since the soldier writes down whatever he is told. Also ask each player which item was confiscated from their character. It can be recovered in scenario 1.
         </p>
         <p>
-          Then summarize the weeks of captivity. On some nights, the prisoners hear footsteps in the room above them, which the guards insist is empty. The footsteps are Ammar’s, and the Empire is hiding his presence even from its own soldiers. They should not be confused with the ones S’rifa hears in a secret passage on the night of the attack, which belong to a spy. Continue with scenario 1.
+          Then summarize the weeks of captivity. On some nights, the prisoners hear footsteps in the room above them, which the guards insist is empty. The footsteps are Ammar’s, and the Empire is hiding his presence even from its own soldiers. Continue with scenario 1.
         </p>
       </BookSection>
 

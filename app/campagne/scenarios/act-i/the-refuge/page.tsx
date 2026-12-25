@@ -23,7 +23,7 @@ export default function Page() {
           Chaque service demandé aux habitants prend du temps et rapproche l’arrivée de ces hommes. Le groupe doit donc choisir ce qui lui est le plus utile, puis décider comment échapper à ses poursuivants sans mettre en danger ceux qui l’ont accueilli.
         </p>
         <p>
-          À la fin du scénario, qui conclut l’acte I, les personnages doivent posséder la carte volée au Thalmor et connaître le nom de deux personnes capables de la déchiffrer. Ceux-ci vivent dans deux villes différentes, et le groupe choisit celle où il se rend.
+          À la fin du scénario, qui conclut l’acte I, les personnages doivent posséder la carte volée au Thalmor et connaître le nom de deux personnes capables de la déchiffrer. Celles-ci vivent dans deux villes différentes, et le groupe choisit celle où il se rend.
         </p>
 
         <BookHeading>Contexte</BookHeading>
@@ -31,7 +31,7 @@ export default function Page() {
           Le Thalmor, la faction qui gouverne les Hauts-Elfes, a attaqué Fort Brisegrès pour reprendre le comptable <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj> et les trois documents du dossier : une liste de pièces de machines achetées à prix d’or, la carte d’une ruine appelée l’Airain creux et l’ordre d’éliminer tous ceux qui ont lu les deux autres. Cet ordre est signé Vaelion Sul, un archimage haut-elfe qui est l’adversaire principal de la campagne. Les personnages sont donc condamnés, qu’ils détiennent ou non le dossier.
         </p>
         <p>
-          La justicière <Pnj slug="justiciar-larethil">Larethil</Pnj>, qui a dirigé l’assaut, ne peut pas se montrer en Lenclume en plein jour sans que l’alerte soit donnée. Elle a chargé un cavalier d’afficher une prime dans les villages de la frontière, puis envoyé trois hommes sans uniforme capturer les fugitifs.
+          La justicière <Pnj slug="justiciar-larethil">Larethil</Pnj>, qui a dirigé l’assaut, ne peut pas se montrer en Lenclume en plein jour sans que l’alerte soit donnée. Elle a chargé un cavalier breton, payé par le Thalmor, d’afficher une prime dans les villages de la frontière, puis envoyé trois hommes sans uniforme capturer les fugitifs.
         </p>
         <p>
           Les Rougegardes, le peuple de Lenclume, haïssent le Thalmor. Il y a soixante ans, l’Empire a cédé une partie de leur pays aux Hauts-Elfes en échange de la paix, et ils ont repoussé seuls les envahisseurs. Toutes les familles de Puits-Maigre ont perdu un proche dans cette guerre. Les noms des morts sont gravés sur les pierres rouges de la frontière, que les villageois repeignent chaque printemps. Ils aident volontiers les ennemis du Thalmor, tout en craignant pour la vie de leurs enfants.
@@ -112,13 +112,13 @@ export default function Page() {
           Les personnages entrent alors sans autre question, et la nouvelle se répand dans le village. Leur premier jet de Discours à Puits-Maigre bénéficie d’un bonus de +2. Si ce jet sert à convaincre Keld de sonner la cloche, ce bonus ne se cumule pas avec celui qu’ils ont obtenu en lui disant la vérité.
         </p>
         <p>
-          Si les personnages ont abandonné Fenn dans la montagne, Keld leur demande s’ils l’ont vu au fort. S’ils l’avouent, il part prévenir la mère du garçon. Le village leur donne toujours à boire et à manger, mais ils perdent le bonus accordé pour leur franchise. S’ils mentent, la mère de Fenn frappe à toutes les portes et vient, une heure plus tard, leur demander à eux aussi des nouvelles de son fils.
+          Si les personnages ont abandonné Fenn dans les hautes herbes, Keld leur demande s’ils l’ont croisé pendant la nuit. S’ils avouent l’avoir abandonné, Keld part prévenir la mère du garçon. Le village leur donne toujours à boire et à manger, mais ils perdent le bonus accordé pour leur franchise. S’ils mentent, la mère de Fenn frappe à toutes les portes et vient, une heure plus tard, leur demander à eux aussi des nouvelles de son fils.
         </p>
       </BookSection>
 
       <BookSection title="2. La place du puits">
         <p>
-          La rue débouche sur une petite place, entre le puits et l’auberge. Un panneau d’affichage y porte quelques annonces du village et un avis de recherche, cloué le matin même par le cavalier de Larethil.
+          La rue débouche sur une petite place, entre le puits et l’auberge. Un panneau d’affichage y porte quelques annonces du village et un avis de recherche, cloué un peu plus tôt dans la matinée par le cavalier de Larethil, qui est aussitôt reparti.
         </p>
         <p>
           Un jet de Perception DD 10 détermine qui voit l’avis en premier. En cas de réussite, les personnages remarquent l’avis avant tout le monde. En cas d’échec, un enfant le lit à voix haute, et un muletier de passage s’arrête pour l’écouter.
@@ -138,13 +138,13 @@ export default function Page() {
             <li>L’espion Elyndor a vu le visage des personnages dans la salle des casiers du fort.</li>
             <li>Les personnages ont pris les clés du gardien Brolin et l’ont abandonné.</li>
             <li>Fenn est tombé aux mains des Hauts-Elfes.</li>
-            <li>Le groupe a été fait prisonnier au scénario 2. Larethil diffuse alors les portraits pour attirer ses complices.</li>
+            <li>Le groupe a été fait prisonnier au scénario 2. Larethil diffuse alors les portraits pour attirer les complices du groupe.</li>
           </ul>
         </RuleBox>
 
         <BookHeading>Que faire de l’avis</BookHeading>
         <p>
-          Les personnages peuvent arracher l’avis et le conserver. Son cachet suffira à convaincre Keld que les faux marchands servent le Thalmor (scène 8), et il sera de nouveau utile au scénario 4. Un enfant assiste cependant à la scène, et tout le village l’apprend avant midi. S’ils laissent l’avis en place, personne ne leur prête attention, mais le muletier finit par le lire.
+          Les personnages peuvent arracher l’avis et le conserver. Il suffira à convaincre Keld que les faux marchands servent le Thalmor (scène 8), et son cachet sera de nouveau utile au scénario 4. Un enfant assiste cependant à la scène, et tout le village l’apprend avant midi. S’ils laissent l’avis en place, personne ne leur prête attention, mais le muletier finit par le lire.
         </p>
         <p>
           Ils peuvent enfin le remplacer par un faux, avec l’aide de Riven Sloane, un faussaire installé à l’auberge (zone 3). Riven rédige un avis qui représente d’autres visages et signale les fugitifs sur la piste du sud. Échanger discrètement les deux feuilles demande un jet de Vol à la tire DD 12. En cas d’échec, l’échange a bien lieu, mais un habitant réclame dix septims pour ne rien dire aux marchands. Le groupe conserve l’avis original et doit un service à Riven.
@@ -157,7 +157,7 @@ export default function Page() {
         </p>
         <Plan id="act-i/the-refuge" cle="auberge" />
         <p>
-          La patronne, <Pnj slug="mara-lys">Mara-Lys</Pnj>, est une Bretonne de quarante ans, veuve d’un caravanier. Les villageois l’ont nourrie lorsque son mari est tombé malade, et elle ne refuse jamais un repas à un affamé. Elle devine que les personnages viennent du fort et leur demande qui les recherche, car elle craint pour son jeune fils Joss, qui répète tout ce qu’il voit. « Vous aurez votre soupe de toute façon. Mais mon fils dort au-dessus de cette salle, alors je veux savoir. »
+          La patronne, <Pnj slug="mara-lys">Mara-Lys</Pnj>, est une Bretonne de quarante ans, veuve d’un caravanier. Les villageois l’ont nourrie lorsque son mari est tombé malade, et elle ne refuse jamais un repas à un affamé. Elle devine que les personnages viennent du fort et leur demande qui les recherche, car elle craint pour son jeune fils Joss, qui répète tout ce qu’il voit. « Vous aurez votre soupe de toute façon. Mais j’ai mon petit avec moi, ici. Alors dites-moi, qui est-ce qui vous cherche ? »
         </p>
         <p>
           Un personnage la rassure en réussissant un jet de Discours DD 10. Aucun jet n’est nécessaire si le groupe a sauvé Quintus, le jeune soldat de l’infirmerie, au scénario 1. Mara-Lys installe alors les personnages dans la salle du fond et leur montre une trappe cachée sous un tapis. Elle mène à la cave, d’où un passage secret ressort dans les buissons, derrière l’enclos des bêtes. L’aubergiste leur recommande de s’y réfugier dès qu’ils l’entendront parler fort.
@@ -248,7 +248,7 @@ export default function Page() {
 
       <BookSection title="6. La ravine">
         <p>
-          Pendant l’orage de la nuit, Perle, la mule grise de Ra’zzir, s’est enfuie et a glissé dans une ravine, à un quart d’heure de marche du village. Trop corpulent pour descendre lui-même, le marchand demande aux personnages d’aller la chercher et de rapporter ses sacoches. Comme S’rifa, il parle de lui à la troisième personne. « Ra’zzir donnerait beaucoup pour revoir Perle. Et ses sacoches, puisque vous y serez. »
+          Pendant l’orage de la nuit, Perle, la mule grise de Ra’zzir, s’est enfuie et a glissé dans une ravine, à un quart d’heure de marche du village. Trop corpulent pour descendre lui-même, le marchand demande aux personnages d’aller la chercher et de rapporter ses sacoches. Comme S’rifa, il parle de lui à la troisième personne. « Perle, la mule de Ra’zzir, est tombée dans la ravine. Ra’zzir donnerait beaucoup pour la revoir. Et ses sacoches aussi, puisque vous y serez. »
         </p>
         <p>
           Ra’zzir est sincèrement attaché à sa mule, mais ses sacoches l’inquiètent davantage qu’il ne l’admet. Il aide des fugitifs à passer la frontière, cachés sous ses tapis, et ses carnets contiennent tous leurs noms. Si on l’interroge à ce sujet, il prétend qu’il s’agit de simples comptes.
@@ -276,7 +276,7 @@ export default function Page() {
           Les côtes bandées, Ammar raconte enfin son histoire. Il tenait les comptes d’un marchand de Sentinelle lorsqu’il a vu des Hauts-Elfes payer de vieilles pièces de métal au prix de l’or. Il a porté ses preuves à l’Empire en espérant des remerciements, et celui-ci l’a emprisonné par crainte d’une nouvelle guerre.
         </p>
         <p>
-          Il correspond depuis des années avec Celinne et Salim, sans les avoir jamais rencontrés. Il explique aussi comment s’assurer qu’ils sont libres de parler. « Parlez-leur des trois plumes. S’ils prétendent ne pas les connaître, on les surveille, et il faut partir. S’ils ferment la porte à clé, vous pouvez rester. »
+          Il correspond depuis des années avec Celinne et Salim, sans les avoir jamais rencontrés. Il explique aussi comment s’assurer qu’ils sont libres de parler. « Parlez-leur des trois plumes. S’ils disent que ça ne leur rappelle rien, c’est qu’ils sont surveillés. Partez. S’ils ferment la porte à clé, vous pouvez rester. »
         </p>
 
         <BookHeading>S’rifa</BookHeading>
@@ -334,7 +334,7 @@ export default function Page() {
         </ALire>
         <Plan id="act-i/the-refuge" cle="place" />
         <p>
-          L’<Pnj slug="operative-elyndor">espion Elyndor</Pnj>, un ancien comédien, commande deux éclaireurs armés de dagues dissimulées sous leurs manteaux. C’est lui qui fouillait la salle des casiers au scénario 1. Si le groupe l’y a rencontré, ils se reconnaissent au premier regard. Les trois hommes cherchent le dossier, ou la copie de la carte si Larethil a repris l’étui et constaté que le cachet avait été recollé.
+          L’<Pnj slug="operative-elyndor">espion Elyndor</Pnj>, un ancien comédien, commande deux éclaireurs armés de dagues dissimulées sous leurs manteaux. C’est lui qui fouillait la salle des casiers au scénario 1. Si le groupe l’y a rencontré, ils se reconnaissent au premier regard. Les trois hommes cherchent le dossier, ou la copie de la carte si Larethil a repris l’étui et constaté que le cachet avait été recollé. S’il est libre, ils doivent aussi reprendre Ammar. Demandez alors aux joueurs où il se cache.
         </p>
         <p>
           Si Elyndor est mort au fort, un vétéran du Thalmor le remplace avec le même profil. Il récite sans conviction un texte appris par cœur.
@@ -369,7 +369,7 @@ export default function Page() {
 
         <BookHeading>Sonner la cloche</BookHeading>
         <p>
-          Keld accepte de donner l’alarme s’il a la preuve que ces hommes servent le Thalmor. L’avis de recherche et son cachet suffisent, sans aucun jet. À défaut, il faut le convaincre en réussissant un jet de Discours DD 12. En cas d’échec, il refuse de risquer la vie de ses voisins sur un simple soupçon, mais retient les marchands cinq minutes, le temps que le groupe disparaisse.
+          Keld accepte de donner l’alarme s’il a la preuve que ces hommes servent le Thalmor. L’avis de recherche suffit, sans aucun jet, car il invite à s’adresser à des « marchands de passage », et ceux-ci sont menés par un Haut-Elfe. À défaut, il faut le convaincre en réussissant un jet de Discours DD 12. En cas d’échec, il refuse de risquer la vie de ses voisins sur un simple soupçon, mais retient les marchands cinq minutes, le temps que le groupe disparaisse.
         </p>
         <p>
           Au son de la cloche, vingt habitants armés de fourches encerclent les chevaux, et Hadring leur distribue ses douze lances. Elyndor lève les mains. Hadring veut enfermer les trois hommes dans sa cave pour les interroger. Keld préfère les renvoyer, car leur disparition en attirerait trente autres. Il laisse la décision aux personnages, qui connaissent mieux l’ennemi.
@@ -412,7 +412,7 @@ export default function Page() {
 
       <BookSection title="9. Le départ">
         <p>
-          La caravane de Ra’zzir attend sous trois palmiers, à la sortie du village, là où la route de Haltevoie se sépare de celle de Sentinelle. Perle est attelée. Si les personnages ne l’ont pas secourue, un voisin s’en est chargé.
+          La caravane de Ra’zzir attend sous trois palmiers, à la sortie du village, là où la route de Haltevoie se sépare de celle de Sentinelle. Perle est attelée. Si les personnages ne l’ont pas secourue, un voisin s’en est chargé. La fièvre des palefreniers est tombée dans la matinée, et Ra’zzir ne veut plus attendre.
         </p>
         <p>
           S’ils se sont cachés ou enfuis, Mara-Lys a fini par déclarer aux faux marchands que les fugitifs étaient partis vers le sud, et ceux-ci suivent encore cette piste.
@@ -480,7 +480,7 @@ export default function Page() {
 
         <BookHeading>La lettre de Dalia</BookHeading>
         <p>
-          Si le groupe a aidé la sergente Dalia au scénario 1, un cavalier le rattrape le septième jour et lui remet un message. Keld lui a indiqué la route.
+          Si le groupe a aidé la sergente Dalia au scénario 1, un cavalier le rattrape le septième jour et lui remet un message. Dalia l’a envoyé interroger les villages de la frontière, et Keld lui a indiqué la route.
         </p>
         <RuleBox title="Le message de la sergente" label="Document">
           <p>
