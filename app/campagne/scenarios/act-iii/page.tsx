@@ -34,20 +34,20 @@ export default function Page() {
           Les personnages arrivent à la Cité impériale, la capitale de l’Empire, avec les plans d’un navire volant découverts à l’acte II. Ils savent que le Thalmor, la faction qui gouverne les Hauts-Elfes, veut atteindre Masser, la grande lune rouge. Ils en ignorent la raison et comptent y parvenir les premiers.
         </p>
         <p>
-          Le Thalmor a reconstruit le Numidium, un géant de métal qu’aucune arme ne peut blesser, et l’envoie contre l’Empire. Seule une machine très ancienne, située sur Masser, est capable de l’arrêter. Le groupe doit réunir des alliés, des ouvriers et des pièces, et se tenir prêt en trois semaines. Chaque aide se paie d’une promesse. Notez-les toutes, car ses alliés les lui rappelleront.
+          Le Thalmor a reconstruit le Numidium, un géant de métal qu’aucune arme ne peut blesser, et l’envoie contre l’Empire. Une seule machine, très ancienne et située sur Masser, est capable de l’arrêter. Le groupe a trois semaines pour réunir des alliés, des ouvriers et les pièces de son navire. Chaque aide se paie d’une promesse. Notez-les toutes, car ses alliés les lui rappelleront.
         </p>
         <p>
-          L’acte s’achève par le décollage du navire et la traversée jusqu’à la lune. L’Empire y envoyait autrefois des explorateurs, les Mananautes, mais leurs voyages exigeaient tant de magie qu’ils ont été abandonnés. Personne n’a quitté Nirn depuis des siècles.
+          L’acte s’achève par le décollage du navire et la traversée jusqu’à la lune. L’Empire y envoyait autrefois des explorateurs, les Mananautes, mais ces voyages exigeaient tant de magie qu’il a fini par y renoncer. Personne n’a quitté Nirn depuis des siècles.
         </p>
       </BookSection>
 
       <BookSection title="Contexte">
         <BookHeading>Le Numidium</BookHeading>
         <p>
-          Le Numidium a été construit par les Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années. Tiber Septim, le fondateur de l’Empire, s’en est servi pour achever la conquête du continent. Le géant a été détruit il y a plus de deux cents ans. L’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, l’adversaire principal de la campagne, en rassemble les morceaux depuis la fin de la Grande Guerre, près d’Alinor, la capitale des Hauts-Elfes.
+          Le Numidium est l’œuvre des Dwemers, un peuple d’ingénieurs disparu depuis des milliers d’années. Tiber Septim, le fondateur de l’Empire, s’en est servi pour achever la conquête du continent, et le géant a été détruit il y a plus de deux cents ans. Depuis la fin de la Grande Guerre, l’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, l’adversaire principal de la campagne, en rassemble les morceaux près d’Alinor, la capitale des Hauts-Elfes.
         </p>
         <p>
-          Sur le passage du géant, une même nuit peut se dérouler de deux façons à la fois. Au matin, les témoins ont des souvenirs contradictoires, tous exacts. Après quelques heures, le monde conserve l’une des deux versions et oublie l’autre, avec ceux qui ne vivaient que dans celle-ci.
+          Là où passe le géant, une même nuit peut se dérouler de deux façons à la fois. Au matin, les témoins ont des souvenirs contradictoires, et tous disent vrai. Après quelques heures, le monde conserve l’une des deux versions et oublie l’autre. Seuls les personnages se souviennent alors des deux. Une personne qui n’était en vie que dans la version oubliée est morte.
         </p>
         <BookHeading>L’influence de la lune</BookHeading>
         <p>
@@ -55,16 +55,16 @@ export default function Page() {
         </p>
         <BookHeading>Le plan de Vaelion</BookHeading>
         <p>
-          Vaelion enseignait la magie et a perdu presque tous ses élèves dans la guerre contre l’Empire. Le géant relâche la corde qui maintient le monde dans son histoire, et le Pylône permet de la nouer ailleurs. Vaelion veut ainsi imposer une autre histoire, dans laquelle l’Empire n’a jamais existé et ses élèves sont en vie. Il possède déjà un navire volant, mais il lui manque la clé de la machine, le petit cristal bleu que les personnages ont trouvé dans la ruine.
+          Vaelion enseignait la magie et a perdu presque tous ses élèves dans la guerre contre l’Empire. Il veut donner au monde une autre histoire, dans laquelle l’Empire n’a jamais existé et ses élèves sont en vie. Pour cela, il a besoin des deux machines : le géant détache le monde de son histoire, et le Pylône permet de le rattacher à une autre. Vaelion possède déjà un navire volant, mais il lui manque la clé du Pylône, le petit cristal bleu que les personnages ont trouvé dans la ruine.
         </p>
         <p>
-          Il a donc intérêt à ce que le groupe atteigne la lune avec cette clé et ne puisse pas en revenir. C’est dans ce but qu’il a placé un saboteur sur le chantier. Ses généraux ignorent ce plan, et leur armée cherche le navire pour le détruire. L’espion Vaelor s’emploie à la retarder.
+          Il a donc intérêt à ce que le groupe atteigne la lune avec cette clé et ne puisse pas en revenir. C’est pourquoi il a placé un saboteur sur le chantier. Ses généraux ignorent ce plan, et leur armée cherche le navire pour le détruire. L’espion Vaelor, qui est dans le secret, s’emploie à la retarder.
         </p>
       </BookSection>
 
       <BookSection title="Commencer l’acte">
         <p>
-          À la fin de l’acte II, le contact du groupe a écrit aux mages de la capitale pour annoncer sa venue. Le courrier des mages est ouvert au palais, et la nouvelle s’y est répandue avant l’arrivée des personnages. Le soir qui précède leur entrée dans la ville, lisez ou paraphrasez le texte suivant.
+          À la fin de l’acte II, le contact du groupe a écrit aux mages de la capitale pour annoncer sa venue. Or leur courrier est ouvert au palais, et la nouvelle s’y est répandue avant l’arrivée des personnages. Le soir qui précède leur entrée dans la ville, lisez ou paraphrasez le texte suivant.
         </p>
         <ALire>
           <p>
@@ -93,41 +93,41 @@ export default function Page() {
       <BookSection title="Déroulement">
         <TitreScenario id="act-iii/the-weight-of-thrones" />
         <p>
-          Le groupe a deux jours pour rencontrer ces cinq personnages et choisir ses alliés. Il peut s’entendre avec plusieurs d’entre eux ou les refuser tous. Sans protecteur, toutefois, le Conseil des Anciens, qui dirige l’Empire, lui prend ses plans.
+          Le groupe a deux jours pour rencontrer ces cinq personnages et choisir ses alliés. Il peut s’entendre avec plusieurs d’entre eux ou les refuser tous. Mais s’il reste sans protecteur, le Conseil des Anciens, qui dirige l’Empire, lui confisque ses plans.
         </p>
         <p>
-          Il s’installe ensuite dans une forteresse discrète, bâtie au-dessus d’une cave assez grande pour contenir un navire, que la suite de la campagne appelle <strong>le bastion</strong>. Une ancienne coque dwemer, très proche de celle des plans, est également retrouvée dans un hangar de l’Empire où elle se trouvait depuis deux siècles.
+          Il s’installe ensuite dans une forteresse discrète, bâtie au-dessus d’une cave assez grande pour contenir un navire. La suite de la campagne l’appelle <strong>le bastion</strong>. On retrouve également, dans un hangar de l’Empire, une ancienne coque dwemer très proche de celle des plans. Elle y dormait depuis deux siècles.
         </p>
         <TitreScenario id="act-iii/storm-over-cyrodiil" />
         <p>
-          Le navire a besoin d’une grosse pierre d’éthérium pour voler. Les douaniers d’Anvil, un port de l’ouest, en ont saisi une au Thalmor sans en connaître la nature. Le groupe séjourne dans le port en attendant qu’elle lui soit remise, lorsque la flotte des Hauts-Elfes apparaît à l’horizon.
+          Pour voler, le navire a besoin d’une grosse pierre d’éthérium. Les douaniers d’Anvil, un port de l’ouest, en ont saisi une au Thalmor sans savoir ce que c’était. Le groupe séjourne dans le port en attendant qu’on la lui remette, lorsque la flotte des Hauts-Elfes apparaît à l’horizon.
         </p>
         <p>
-          Pendant la bataille, la voix de Vaelion s’élève de l’eau et demande aux habitants de se rendre. Des voleurs emportent la pierre au moment où quarante personnes sont prises au piège dans un bâtiment en feu. Quel que soit leur choix, les personnages repartent avec la pierre, mais elle peut être fêlée.
+          Pendant la bataille, la voix de Vaelion s’élève de l’eau et demande aux habitants de se rendre. Des voleurs emportent la pierre au moment même où quarante personnes se retrouvent prises au piège dans un bâtiment en feu, et les personnages doivent choisir où courir. Dans tous les cas, ils repartent avec la pierre, mais elle peut être fêlée.
         </p>
         <p>
           Le soir, Serena les autorise à l’emporter à une condition. Son secrétaire, <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, s’installera au bastion pour embaucher les ouvriers et lui rapportera tout ce qui s’y passe.
         </p>
         <TitreScenario id="act-iii/the-rumor-of-walk-brass" />
         <p>
-          Sur la route du retour, le Numidium passe près de l’auberge où le groupe est descendu. Le lendemain, la moitié des personnages a vu mourir une femme pendant la nuit, tandis que l’autre a joué aux cartes avec elle jusqu’à l’aube. Le monde ne conserve que la nuit qu’ils décident de raconter ensemble, et chacune a un coût.
+          Sur la route du retour, le Numidium passe près de l’auberge où dorment les personnages. Au matin, la moitié d’entre eux a vu mourir une femme pendant la nuit, et l’autre a joué aux cartes avec elle jusqu’à l’aube. Le monde ne conservera que la nuit qu’ils décideront de raconter ensemble, et chacune a un coût.
         </p>
         <p>
           Au bastion, le groupe rencontre <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, un savant qui étudie les Mananautes depuis vingt ans sans avoir jamais quitté le sol. Avec son aide, les personnages comprennent que la lune arrête le géant et qu’ils doivent réveiller le Pylône. La date du départ est fixée.
         </p>
         <TitreScenario id="act-iii/dawn-of-cyrodiil" />
         <p>
-          Il manque trois pièces au navire, désormais nommé l’Espoir de Cyrodiil. Le groupe va les chercher dans un ancien dépôt de l’armée, une bibliothèque hantée et un marais lointain, où il retrouve la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, qui avait attaqué sa prison.
+          Il manque encore trois pièces au navire, désormais nommé l’Espoir de Cyrodiil. Le groupe va les chercher dans un ancien dépôt de l’armée, une bibliothèque hantée et un marais lointain. Dans le marais, il retrouve la <Pnj slug="justiciar-larethil">justicière Larethil</Pnj>, qui avait attaqué sa prison.
         </p>
         <p>
-          À chacune de ses absences, <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, un employé apprécié de tout le chantier, endommage le navire en secret. Au retour de chaque voyage, les personnages peuvent découvrir un indice contre lui.
+          Chaque fois que le groupe s’absente, <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, un employé apprécié de tout le chantier, endommage le navire en secret. Au retour de chaque voyage, les personnages peuvent découvrir un indice contre lui.
         </p>
         <TitreScenario id="act-iii/course-to-the-stars" />
         <p>
-          L’Espoir décolle en pleine tempête et traverse pendant une nuit le Vide, l’espace obscur qui sépare Nirn des lunes. Des Daedra, les démons de cet univers, sont attirés par le chant de la grosse pierre et montent à bord. Un personnage doit également sortir réparer la coque au bout d’une corde.
+          L’Espoir décolle en pleine tempête et traverse pendant une nuit le Vide, l’espace obscur qui sépare Nirn des lunes. Le chant de la grosse pierre y attire des Daedra, les démons de ce monde, qui montent à bord. Quelqu’un doit aussi sortir réparer la coque, au bout d’une corde.
         </p>
         <p>
-          Au matin, le navire atteint Masser. S’il est en assez bon état, il se pose. Sinon, il s’écrase, et les personnages sortent vivants de l’épave. L’acte IV commence lorsqu’ils ouvrent la porte.
+          Au matin, le navire atteint Masser. S’il est en assez bon état, il se pose. Sinon, il s’écrase, et les personnages sortent vivants de l’épave. L’acte IV commence lorsqu’ils abaissent la passerelle.
         </p>
       </BookSection>
 
@@ -164,7 +164,7 @@ export default function Page() {
         </p>
         <BookHeading>Quelle est l’ancre de chaque personnage ?</BookHeading>
         <p>
-          Pendant le décollage, au scénario 12, demandez à chaque joueur quel lieu ou quelle personne son personnage cherche du regard en quittant Nirn. C’est son <strong>ancre</strong>. Notez-la, car elle sert jusqu’à la dernière séance.
+          Juste après le décollage, au scénario 12, demandez à chaque joueur quel lieu ou quelle personne son personnage cherche du regard en quittant Nirn. C’est son <strong>ancre</strong>. Notez-la, car elle sert jusqu’à la dernière séance.
         </p>
         <BookHeading>De quels avantages l’ennemi dispose-t-il ?</BookHeading>
         <p>

@@ -34,20 +34,20 @@ export default function Page() {
           The characters arrive in the Imperial City, the capital of the Empire, with the plans for a flying ship discovered in Act II. They know that the Thalmor, the faction that rules the High Elves, want to reach Masser, the great red moon. They do not know why, and they intend to get there first.
         </p>
         <p>
-          The Thalmor have rebuilt the Numidium, a metal giant that no weapon can harm, and are sending it against the Empire. Only a very ancient machine, located on Masser, is capable of stopping it. The party must assemble allies, workers, and parts, and be ready in three weeks. All help comes at the price of a promise. Write down every one of them, because the party’s allies will bring them up again.
+          The Thalmor have rebuilt the Numidium, a metal giant that no weapon can harm, and are sending it against the Empire. Only one machine, very ancient and located on Masser, is capable of stopping it. The party has three weeks to gather allies, workers, and the parts for its ship. All help comes at the price of a promise. Write down every one of them, because the party’s allies will bring them up again.
         </p>
         <p>
-          The act ends with the launch of the ship and the crossing to the moon. The Empire once sent explorers there, the Mananauts, but their voyages required so much magic that they were abandoned. No one has left Nirn for centuries.
+          The act ends with the launch of the ship and the crossing to the moon. The Empire once sent explorers there, the Mananauts, but these voyages required so much magic that it eventually gave them up. No one has left Nirn for centuries.
         </p>
       </BookSection>
 
       <BookSection title="Background">
         <BookHeading>The Numidium</BookHeading>
         <p>
-          The Numidium was built by the Dwemer, a people of engineers who disappeared thousands of years ago. Tiber Septim, the founder of the Empire, used it to complete his conquest of the continent. The giant was destroyed more than two hundred years ago. <Pnj slug="archmage-vaelion-sul">Archmage Vaelion Sul</Pnj>, the main villain of the campaign, has been gathering its pieces since the end of the Great War, near Alinor, the High Elves’ capital.
+          The Numidium is the work of the Dwemer, a people of engineers who disappeared thousands of years ago. Tiber Septim, the founder of the Empire, used it to complete his conquest of the continent, and the giant was destroyed more than two hundred years ago. Since the end of the Great War, <Pnj slug="archmage-vaelion-sul">Archmage Vaelion Sul</Pnj>, the main villain of the campaign, has been gathering its pieces near Alinor, the High Elves’ capital.
         </p>
         <p>
-          Where the giant passes, a single night can unfold in two ways at once. In the morning, witnesses have contradictory memories, all of them accurate. After a few hours, the world keeps one of the two versions and forgets the other, along with anyone who was alive only in that one.
+          Where the giant passes, a single night can unfold in two ways at once. In the morning, witnesses have contradictory memories, and all of them are telling the truth. After a few hours, the world keeps one of the two versions and forgets the other. Only the characters then remember both. Anyone who was alive only in the forgotten version is dead.
         </p>
         <BookHeading>The Influence of the Moon</BookHeading>
         <p>
@@ -55,16 +55,16 @@ export default function Page() {
         </p>
         <BookHeading>Vaelion’s Plan</BookHeading>
         <p>
-          Vaelion taught magic and lost almost all of his students in the war against the Empire. The giant loosens the rope that keeps the world in its history, and the Pylon makes it possible to tie that rope elsewhere. Vaelion intends to impose another history in this way, one in which the Empire never existed and his students are alive. He already has a flying ship but lacks the key to the machine, the small blue crystal the characters found in the ruin.
+          Vaelion taught magic and lost almost all of his students in the war against the Empire. He wants to give the world another history, one in which the Empire never existed and his students are alive. He needs both machines to do so: the giant works the world loose from its history, and the Pylon can fasten it to another. Vaelion already has a flying ship but lacks the key to the Pylon, the small blue crystal the characters found in the ruin.
         </p>
         <p>
-          It is therefore in his interest for the party to reach the moon with this key and be unable to return. He has placed a saboteur in the shipyard for this purpose. His generals know nothing of the plan, and their army is looking for the ship in order to destroy it. The spy Vaelor is doing what he can to slow it down.
+          It is therefore in his interest for the party to reach the moon with this key and be unable to return, which is why he has placed a saboteur in the shipyard. His generals know nothing of the plan, and their army is looking for the ship in order to destroy it. The spy Vaelor, who is in on the secret, is doing what he can to slow it down.
         </p>
       </BookSection>
 
       <BookSection title="Starting the Act">
         <p>
-          At the end of Act II, the party’s contact wrote to the mages of the capital to tell them the characters were coming. The mages’ mail is opened at the palace, and the news spread there before they reached the city. On the evening before they enter it, read or paraphrase the following text.
+          At the end of Act II, the party’s contact wrote to the mages of the capital to tell them the characters were coming. But the mages’ mail is opened at the palace, and the news spread there before the characters arrived. On the evening before they enter the city, read or paraphrase the following text.
         </p>
         <ALire>
           <p>
@@ -93,41 +93,41 @@ export default function Page() {
       <BookSection title="Course of the Act">
         <TitreScenario id="act-iii/the-weight-of-thrones" />
         <p>
-          The party has two days to meet these five characters and choose its allies. It can come to terms with several of them or refuse them all. Without a protector, however, the Elder Council, which governs the Empire, confiscates its plans.
+          The party has two days to meet these five characters and choose its allies. It can come to terms with several of them or refuse them all. If it is left without a protector, however, the Elder Council, which governs the Empire, confiscates its plans.
         </p>
         <p>
-          The party then moves into a secluded fortress, built over a cellar large enough to hold a ship, which the rest of the campaign calls <strong>the bastion</strong>. An old Dwemer hull, very similar to the one in the plans, is also found in an Imperial shed where it had been sitting for two centuries.
+          The party then moves into a secluded fortress, built over a cellar large enough to hold a ship. The rest of the campaign calls it <strong>the bastion</strong>. An old Dwemer hull, very similar to the one in the plans, also turns up in an Imperial shed, where it had been gathering dust for two centuries.
         </p>
         <TitreScenario id="act-iii/storm-over-cyrodiil" />
         <p>
-          The ship needs a large aetherium stone in order to fly. Customs officers in Anvil, a port in the west, have confiscated one from the Thalmor without knowing what it is. The party is staying in the port, waiting for the stone to be handed over, when the High Elf fleet appears on the horizon.
+          In order to fly, the ship needs a large aetherium stone. Customs officers in Anvil, a port in the west, have confiscated one from the Thalmor without knowing what it was. The party is staying in the port, waiting for the stone to be handed over, when the High Elf fleet appears on the horizon.
         </p>
         <p>
-          During the battle, Vaelion’s voice rises from the water and calls on the townspeople to surrender. Thieves make off with the stone just as forty people become trapped in a burning building. Whatever they choose, the characters leave with the stone, but it may be cracked.
+          During the battle, Vaelion’s voice rises from the water and calls on the townspeople to surrender. Thieves make off with the stone at the very moment forty people become trapped in a burning building, and the characters must choose where to run. They leave with the stone in any case, but it may be cracked.
         </p>
         <p>
           That evening, Serena allows them to take it on one condition. Her secretary, <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, will move into the bastion to hire the workers and will report to her on everything that happens there.
         </p>
         <TitreScenario id="act-iii/the-rumor-of-walk-brass" />
         <p>
-          On the way back, the Numidium passes close to the inn where the party is staying. The next day, half of the characters remember seeing a woman die during the night, while the other half remember playing cards with her until dawn. The world keeps only the night they decide to tell together, and each has a cost.
+          On the way back, the Numidium passes close to the inn where the characters are sleeping. In the morning, half of them remember seeing a woman die during the night, and the other half remember playing cards with her until dawn. The world will keep only the night they decide to tell together, and each has a cost.
         </p>
         <p>
           At the bastion, the party meets <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj>, a scholar who has studied the Mananauts for twenty years without ever leaving the ground. With his help, the characters come to understand that the moon stops the giant and that they must wake the Pylon. The date of departure is set.
         </p>
         <TitreScenario id="act-iii/dawn-of-cyrodiil" />
         <p>
-          The ship, now named the Hope of Cyrodiil, is missing three parts. The party goes to find them in an old army depot, a haunted library, and a distant swamp, where it comes face to face with <Pnj slug="justiciar-larethil">Justiciar Larethil</Pnj>, who attacked the prison.
+          The ship, now named the Hope of Cyrodiil, is still missing three parts. The party goes to find them in an old army depot, a haunted library, and a distant swamp. In the swamp, it comes face to face with <Pnj slug="justiciar-larethil">Justiciar Larethil</Pnj>, who attacked the prison.
         </p>
         <p>
-          Each time the party is away, <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, an employee well liked by the entire shipyard, secretly damages the ship. On returning from each journey, the characters can discover a clue that points to him.
+          Whenever the party is away, <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, an employee well liked by the entire shipyard, secretly damages the ship. On returning from each journey, the characters can discover a clue that points to him.
         </p>
         <TitreScenario id="act-iii/course-to-the-stars" />
         <p>
-          The Hope takes off in the middle of a storm and spends a night crossing the Void, the dark expanse between Nirn and its moons. The song of the large stone attracts Daedra, the demons of this world, and they come aboard. One of the characters must also go outside, at the end of a rope, to repair the hull.
+          The Hope takes off in the middle of a storm and spends a night crossing the Void, the dark expanse between Nirn and its moons. There, the song of the large stone attracts Daedra, the demons of that world, and they come aboard. Someone must also go outside, at the end of a rope, to repair the hull.
         </p>
         <p>
-          In the morning, the ship reaches Masser. If it is in good enough condition, it lands. Otherwise, it crashes, and the characters come out of the wreck alive. Act IV begins when they open the door.
+          In the morning, the ship reaches Masser. If it is in good enough condition, it lands. Otherwise, it crashes, and the characters come out of the wreck alive. Act IV begins when they lower the gangplank.
         </p>
       </BookSection>
 
@@ -164,7 +164,7 @@ export default function Page() {
         </p>
         <BookHeading>What Is Each Character’s Anchor?</BookHeading>
         <p>
-          During the launch, in scenario 12, ask each player what place or person their character looks for as they leave Nirn. This is the character’s <strong>anchor</strong>. Write it down, because it is used until the final session.
+          Just after the launch, in scenario 12, ask each player what place or person their character looks for as they leave Nirn. This is the character’s <strong>anchor</strong>. Write it down, because it is used until the final session.
         </p>
         <BookHeading>What Advantages Does the Enemy Have?</BookHeading>
         <p>

@@ -27,7 +27,7 @@ export default function Page() {
           Several centuries ago, the Empire was already sending flying ships to Masser. The voyages consumed so much magic that they were abandoned.
         </p>
         <p>
-          Archmage Vaelion Sul, the main villain of the campaign, wants to awaken the Pylon, a very ancient machine on Masser. To do so, he needs the small crystal in the party’s possession. In scenario 7, the Thalmor, the faction that rules the High Elves, were still paying mercenaries to kill the characters. Since that attempt failed, Vaelion has preferred to let them build their ship and bring the crystal to him on the moon. He has ordered <Pnj slug="agent-vaelor">Vaelor</Pnj>, the spy who has been following them since Act II, to find out where the ship is being built and plant an accomplice there. If the Thalmor have already seized the crystal, the surveillance continues all the same, and the party will be able to recover the crystal in scenario 9.
+          Archmage Vaelion Sul, the main villain of the campaign, wants to awaken the Pylon, a very ancient machine hidden on Masser. To do so, he needs the small crystal in the party’s possession. In scenario 7, the Thalmor, the faction that rules the High Elves, were still paying mercenaries to kill the characters. Since that attempt failed, Vaelion has preferred to let the party build its ship and bring the crystal to him on the moon. He has ordered <Pnj slug="agent-vaelor">Vaelor</Pnj>, the spy who has been following the characters since Act II, to find out where the ship is being built and plant an accomplice there. If the Thalmor have already seized the crystal, the surveillance continues all the same, and the party will be able to recover the crystal in scenario 9.
         </p>
         <p>
           Vaelor has two informants in the capital. Tullus Adrio, a palace clerk, sells him the names of visitors. A High Elf spy, recognizable by her very fine gloves, watches the city gate.
@@ -104,10 +104,13 @@ export default function Page() {
           The man in gray is <Pnj slug="aide-caeso-vibius">Caeso Vibius</Pnj>, secretary to Legate Serena, a general in the Legion, the imperial army. He is scrupulous and ill at ease, and his duties require him to write down everything he hears. He hands the characters a summons to the palace, one hour from now, for possession of illegal relics. “I had to put down some sort of reason,” he says apologetically.
         </p>
         <p>
-          If questioned, he admits that the palace opens the mages’ mail, which is how it learned that the party was coming. If the characters fail to appear, he comes to fetch them at the inn with two guards and a second summons.
+          If questioned, he admits that the palace opens the mages’ mail, which is how it learned that the party was coming. If the characters miss the appointment, he comes to fetch them at the inn with two guards and a second summons.
         </p>
         <p>
-          The guard also hands them a letter from their contact in Act II, either the archivist <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> or the merchant <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>. If the contact was arrested, the letter is from the bookseller <Pnj slug="bookseller-nahla-bint-sahir">Nahla</Pnj>. The writer apologizes for having announced their visit to the mages in a letter that the palace read, predicts that they will be offered a great deal of money for their signatures, and advises them to meet everyone before committing to anything. If Celinne had copied the dossier, her copy is enclosed with the letter, unless the Thalmor seized it at her home. It is worth as much as the original.
+          The guard also hands them a letter that arrived ahead of them. It is from their contact in Act II, either the archivist <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj> or the merchant <Pnj slug="factor-salim-jarin">Salim Jarin</Pnj>. If that contact was arrested, the bookseller <Pnj slug="bookseller-nahla-bint-sahir">Nahla</Pnj> has written instead. The writer apologizes for having announced the party’s visit to the mages, having since learned that the palace opens their mail. The letter predicts that the characters will be offered a great deal of money for their signatures and advises them to meet everyone before committing to anything.
+        </p>
+        <p>
+          If Celinne had copied the dossier, her copy is enclosed with the letter, unless the Thalmor seized it at her home. It is worth as much as the original.
         </p>
 
         <BookHeading>The Hour Before the Meeting</BookHeading>
@@ -115,7 +118,7 @@ export default function Page() {
           The characters are free to spend this hour as they please. If they go with Caeso immediately, this show of trust grants them a +2 bonus on their first roll with him. If they look for a place to hide their belongings, everyone they ask recommends the cellars on the Waterfront (area 2), which are rented by the week by owners who ask few questions.
         </p>
         <p>
-          Meanwhile, the spy in the fine gloves is watching them from an apple seller’s stall. Describe her only if a character is keeping an eye on their surroundings. In that case, a DC 13 Perception roll allows them to spot her. On a failure, the street seems quiet. If the characters lose her, she will be unable to search their belongings. If they follow her in turn, they see her outside the palace that evening, where a short clerk slips her an envelope before hurrying away.
+          Meanwhile, the spy in the fine gloves is watching them from an apple seller’s stall. Describe her only if a character is keeping an eye on their surroundings. In that case, a DC 13 Perception roll allows them to spot her. On a failure, the street seems quiet. If the characters lose her, she will be unable to search their belongings. If they follow her in turn, she leads them that evening to the front of the palace, where a short clerk slips her an envelope before hurrying away.
         </p>
         <p>
           The clerk is Tullus. If the characters capture him and take him to Caeso, see “Tullus’s Confession” (section 10). The spy belongs to the High Elf delegation, and if she is arrested, the authorities release her within the hour. Knowing that she has been spotted, however, she gives up on the search.
@@ -141,7 +144,7 @@ export default function Page() {
           This scene takes place only if the party owes a favor to <Pnj slug="srifa">S’rifa</Pnj>, the Khajiit smuggler from Fort Breakstone, in exchange for the copy of the map she gave them in Act I. She is waiting for the characters outside the cellars. If they do not come by the docks, she finds them outside their inn that evening.
         </p>
         <p>
-          S’rifa has learned from a guard that there is a warrant for her arrest in Caeso’s office (area 3). She asks the party to find it and burn it, which will clear the debt. She cannot do it herself, since she would be arrested the moment she entered the palace. “S’rifa walks through the door, and it is over. You, they invite.” If the party has to return to Caeso’s office the next day to deal with the warrant, that visit does not take up a half-day.
+          S’rifa has learned from a guard that there is a warrant for her arrest in Caeso’s office (area 3). She asks the party to find it and burn it, which will clear the debt. She cannot do it herself, since she would be arrested the moment she entered the palace. “If S’rifa goes in there, they keep her. You, they invited.” If the party has to return to Caeso’s office the next day to deal with the warrant, that visit does not take up a half-day.
         </p>
         <p>
           If the characters refuse, S’rifa collects what she is owed in another way. She sells the location of their hiding place to a lady in fine gloves, without knowing whom the woman works for. The spy’s search then takes place even if the party had lost her.
@@ -150,7 +153,7 @@ export default function Page() {
 
       <BookSection title="3. Caeso’s Office">
         <p>
-          The palace surrounds the base of the White-Gold Tower. Caeso receives the characters on the ground floor, in a cramped office. A clerk greets them from the next room. This is Tullus, a friend of Caeso’s.
+          The palace surrounds the base of the White-Gold Tower. Caeso receives the characters on the ground floor, in a cramped office. A short clerk greets them from the next room. This is Tullus, Caeso’s friend and Vaelor’s informant.
         </p>
         <Plan id="act-iii/the-weight-of-thrones" cle="palais" />
 
@@ -159,10 +162,10 @@ export default function Page() {
           Caeso questions the characters separately about where their items came from, who has seen them, and who is pursuing the party. Put each question to a different player, without allowing the others to correct the answer.
         </p>
         <p>
-          The list of prisoners at Fort Breakstone lies open in front of him. The characters are recorded there as escaped, or as killed in the fire if Sergeant Dalia reported them dead in scenario 1. Caeso has recognized them and asks what he should write next to their names. Take down the exact sentence the players dictate to him, because the Legate will read it.
+          The list of prisoners at Fort Breakstone lies open in front of him. The characters are recorded there as escaped, or as killed in the fire if Sergeant Dalia reported them dead in scenario 1. Caeso has recognized them. “What should I write next to your names?” Take down the exact sentence the players dictate to him, because the Legate will read it.
         </p>
         <p>
-          If the characters tell the truth, Caeso trusts them in return. He stops by the inn that evening and tells them that someone is selling the secrets of his offices to the Thalmor, though he does not know who. With this information, the characters can begin the investigation in section 10.
+          If the characters tell the truth, Caeso trusts them in return. He stops by the inn that evening and tells them that someone is selling the secrets of his offices to the Thalmor. He claims to suspect no one, but he has a fear that he dares not admit (see section 10). With this information, the characters can begin the investigation.
         </p>
         <p>
           If they prefer to lie, they must succeed on a DC 12 Speech group roll for their stories to match. On a failure, Caeso notes the contradictions and informs Serena of them. The party takes a -2 penalty on its first roll to reach an agreement with her.
@@ -176,13 +179,13 @@ export default function Page() {
 
       <BookSection title="4. The Hall of Seals">
         <p>
-          This round, windowless room beneath the tower houses the seals of the Empire. From the stairs, the characters hear two voices arguing about them.
+          Caeso then takes the characters down beneath the tower, to a round, windowless room where the seals of the Empire are kept. From the stairs, they can already hear two voices arguing about them.
         </p>
         <p>
           <Pnj slug="legate-serena-aquilios">Legate Serena Aquilios</Pnj>, a woman of fifty with close-cropped gray hair, is standing, dressed in a breastplate. She wants to keep the plans out of the Thalmor’s hands. <Pnj slug="councilor-vicentius-daro">Councilor Vicentius Daro</Pnj>, a round old man with pink cheeks, occupies the only good chair. His greatest fear is that word of the matter will get out, and he has called for the plans to be confiscated. Serena has arranged for the party to keep them until the vote.
         </p>
         <p>
-          Serena asks the characters how far ahead of their pursuers they are, and Daro asks whom they have shown the plans to. She then explains that the Council will vote on the morning of the third day, and that it will back down if they have found a protector by then. The characters cannot plead their case in person, because the session is held behind closed doors. Only a councilor could invite them to attend, and Daro refuses to do so.
+          Serena asks the characters how far ahead of their pursuers they are, and Daro asks whom they have shown the plans to. She then explains that the Council will vote in three days, in the morning. Starting tomorrow, they therefore have two full days to find a protector, and the Council will back down if they succeed. The characters cannot plead their case in person, because the session is held behind closed doors. Only a councilor could invite them to attend, and Daro refuses to do so.
         </p>
 
         <BookHeading>The Ship’s Destination</BookHeading>
@@ -190,7 +193,7 @@ export default function Page() {
           The palace knows about the ship but not where it is meant to go. The argument stops when the characters mention Masser, or when Serena reads the name on the plans. She and Daro knew that the Thalmor are building an enormous machine in Alinor. They now discover that the Thalmor are interested in the moon as well, and Serena immediately asks the party when it intends to leave.
         </p>
         <p>
-          The purchase list in the dossier provides another piece of information. It includes brass joints the size of a cartwheel, which would serve no purpose on a ship and can only belong to the machine in Alinor. If the characters produce the list, point out that Daro recognizes Ammar’s document and looks away.
+          The purchase list in the dossier provides another piece of information. It includes brass joints the size of a cartwheel, which would serve no purpose on a ship and can only belong to the machine in Alinor. If the characters produce the list, point out that Daro looks away. He has recognized one of Ammar’s documents.
         </p>
 
         <BookHeading>The Two Crystals</BookHeading>
@@ -198,7 +201,7 @@ export default function Page() {
           Finally, Serena asks how the ship leaves the ground. Give the following information to the player whose character carries the journal, and let them answer. The voyage requires two aetherium crystals. The smaller one, called <strong>the key</strong>, is the party’s shard. It awakens a machine hidden on Masser, about which the journal says nothing more. The larger one, called <strong>the heart</strong>, is placed at the center of the ship and makes it fly. The party does not have it, and no one at the palace has ever seen one.
         </p>
         <p>
-          Caeso offers to look for such a stone in the customs registers. He reports what he has found in section 12.
+          Caeso, who is taking notes at the foot of the stairs, offers to look for such a stone in the customs registers. He tells the party what he has found in section 12.
         </p>
       </BookSection>
 
@@ -219,7 +222,7 @@ export default function Page() {
           Serena refuses to let the journal leave the Empire, while Vedran demands a copy of it. Calara forbids any member of the College of Whispers to go near her workers, while Silene belongs to that very college. The party can give up one of the two rivals or accept both offers without saying anything. In the latter case, both agreements hold until the lie is discovered, as described in the consequences table.
         </p>
         <p>
-          The characters can also bring the two rivals together, which takes a half-day. Ask the players to propose a compromise. For example, Vedran could consult the journal at the construction site in Caeso’s presence, or Silene could watch the surrounding area while keeping her distance from Calara’s workers. A single DC 13 Speech roll then replaces the usual two, with a +2 bonus if the party presents evidence that interests either rival. On a success, both sign. On a failure, they walk out of the meeting. A signature already obtained remains valid, but the other is lost for good.
+          The characters can also bring the two rivals together, which takes a half-day. Ask the players to propose a compromise. For example, Vedran could consult the journal at the construction site in Caeso’s presence, or Silene could watch the surrounding area while keeping her distance from Calara’s workers. A single DC 13 Speech roll then replaces the usual two, with a +2 bonus if the party presents evidence that interests either rival. On a success, both sign. On a failure, they walk out of the meeting. If one of them had already signed, that agreement remains valid, but a rival who has not yet signed never will.
         </p>
       </BookSection>
 
@@ -230,7 +233,7 @@ export default function Page() {
 
         <BookHeading>The Agreement with Serena</BookHeading>
         <p>
-          The Legate offers an abandoned fort in the Jerall Mountains, whose walls are sound but whose roof is gone. She adds an escort and a safe-conduct valid throughout the Empire. In return, she requires a weekly report, delivered to Caeso, even when nothing has happened. “If I hear nothing, I send a patrol to count the bodies.”
+          The Legate offers an abandoned fort in the Jerall Mountains, whose walls are sound but whose roof is gone. She adds an escort and a safe-conduct valid throughout the Empire. In return, she requires a weekly report, delivered to Caeso, even when nothing has happened. “One week without news, and I send a patrol to see whether you’re still alive.”
         </p>
         <p>
           The agreement is broken if a copy of the plans or the journal leaves the country. Serena warns the characters that Vedran Relas will ask them for one, and that she will come and arrest them if that document crosses the border.
@@ -241,10 +244,10 @@ export default function Page() {
 
         <BookHeading>What Serena Doesn’t Know</BookHeading>
         <p>
-          The Legate was told that Fort Breakstone burned down by accident, and <Pnj slug="captain-rorik-varo">Captain Varo</Pnj> is in prison for having lost it. If the characters tell her about the High Elf attack, she has Varo released that same evening.
+          The Legate was told that Fort Breakstone burned down by accident, and its commander, <Pnj slug="captain-rorik-varo">Captain Varo</Pnj>, is in prison for having lost it. If the characters tell her about the High Elf attack, she has Varo released that same evening.
         </p>
         <p>
-          If they show her Daro’s letter, she realizes that the councilor kept the matter from her, and she ends the meeting to ride off to her patrol at a gallop. Her anger is directed at Daro, and the party can reach an agreement with her as usual before she leaves.
+          If they show her Daro’s letter, she realizes that the councilor kept the matter from her. Her anger is directed at him, and the party can reach an agreement with her as usual. She then cuts the meeting short and rides off to her patrol at a gallop.
         </p>
       </BookSection>
 
@@ -258,7 +261,7 @@ export default function Page() {
           Daro offers to have the vote canceled. He also promises gold, access to the Council archives, and a former arsenal built against the north wall. He states his price only if asked: the original of the tablet, or failing that of the journal, will be locked in his strongbox, and the party will work from a copy.
         </p>
         <p>
-          He also demands silence. The agreement is broken if the matter becomes public before the ship takes off. Daro warns the characters that he will deny everything and that he is the one who will be believed.
+          He also demands silence. The agreement is broken if the matter becomes public before the ship takes off, and Daro warns the characters of this with a pleasant smile. “If word gets out, I will say that I have never met you. And I am the one they will believe.”
         </p>
         <p>
           The tablet and the letter to Varo each grant a +2 bonus on the roll. The party receives the same bonus if it brought a shepherd back alive from the Hollow Brass, the ruin in scenario 6, because the story moves the councilor.
@@ -266,21 +269,21 @@ export default function Page() {
 
         <BookHeading>The Letter and Ammar</BookHeading>
         <p>
-          If the characters show him his letter in private, Daro signs without a roll, provided that it is returned to him. He also signs if threatened, but in that case imposes an additional condition. If the letter is ever read in public, the agreement is broken.
+          If the characters show him his letter in private and agree to give it back, Daro signs without a roll. If they keep it and threaten to make it public, he signs as well, but imposes an additional condition. If the letter is ever read in public, the agreement is broken.
         </p>
         <p>
-          When asked about Ammar, he admits what he did and wants to know whether the man is still alive. “It was one man in prison or a war. I chose prison.” He confesses to having invented the accidental fire at Fort Breakstone. He also had the fort’s prisoners described to him, and the sheet the guard consulted at the city gate came from his office.
+          When asked about Ammar, he admits what he did and wants to know whether the man is still alive. “It was one man in prison or a war. What would you have done in my place?” He confesses to having invented the accidental fire at Fort Breakstone. He also had the fort’s prisoners described to him, and the sheet the guard consulted at the city gate came from his office.
         </p>
 
         <BookHeading>A Forged Tablet</BookHeading>
         <p>
-          If the characters try to hand him a fake, Daro has it examined by an old palace engraver, who discovers the deception. The councilor takes no offense and asks for the original, but the party takes a -2 penalty on the roll to reach an agreement with him.
+          If the characters try to pass off a copy as the original, Daro has it examined by an old palace engraver, who discovers the deception. The councilor takes no offense and asks for the original, but the party takes a -2 penalty on the roll to reach an agreement with him.
         </p>
       </BookSection>
 
       <BookSection title="7. Magister Calara">
         <p>
-          <Pnj slug="magister-calara-vorian">Magister Calara Vorian</Pnj> is a thin Breton woman whose forearms are covered in burns. She has studied aetherium for forty years without ever owning more than a grain of it, and she dreams of examining the shard. She is blunt and brusque with her visitors, but she takes their safety very seriously. Her last two students died in an accident, which she mentions only if asked.
+          <Pnj slug="magister-calara-vorian">Magister Calara Vorian</Pnj> is a thin Breton woman whose forearms are covered in burns. She has studied aetherium for forty years without ever owning more than a grain of it, and she dreams of examining the shard. She is brusque with her visitors, but she keeps a close watch on their safety. Two of her former students died in an accident at the workshop, which she mentions only if asked.
         </p>
 
         <BookHeading>The Agreement with Calara</BookHeading>
@@ -296,7 +299,7 @@ export default function Page() {
 
         <BookHeading>Testing the Crystal</BookHeading>
         <p>
-          The test takes place during the visit, before the Speech roll. Calara assures the characters that the crystal is in no danger, but she admits that the tank may shatter and has everyone put on gloves. If the characters refuse the test, she shows them out and signs nothing. If they no longer have the shard, she uses her own grain of aetherium, and the scene plays out in the same way.
+          The test takes place during the visit, before the Speech roll. Calara assures the characters that the crystal is in no danger, but she admits that the tank may shatter, and she hands out thick gloves to everyone. “Both hands, if you please.” If the characters refuse the test, she shows them out and signs nothing. If they no longer have the shard, she uses her own grain of aetherium, and the scene plays out in the same way.
         </p>
         <Plan id="act-iii/the-weight-of-thrones" cle="atelier" />
         <p>
@@ -304,14 +307,14 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            The glass of the tank begins to vibrate. A very low note fills the workshop, then slowly rises. Tools rattle on the shelves, and a pair of tongs falls at the apprentice’s feet.
+            The glass of the tank begins to vibrate. A very low note fills the workshop, then slowly rises. Tools rattle on the shelves, and a pair of tongs falls at an apprentice’s feet.
           </p>
           <p>
             Two lamps are burning on the far side of the tank. Their light should cast the shadows toward the door behind you. Instead, every shadow in the room stretches toward the crystal.
           </p>
         </ALire>
         <p>
-          The tank will burst unless someone holds the crystal’s exact note, through magic or self-control. Calara is already singing, but her voice is weakening, and she asks for help. A character can support her by succeeding on a DC 14 Alteration or Composure roll. Calara then completes her measurements and congratulates them in front of the whole workshop. On a failure, the tank bursts and each character present takes 1d6 damage. Calara, satisfied with her measurements, agrees to negotiate all the same.
+          The tank will burst unless someone holds the crystal’s exact note, through magic or self-control. Calara is already singing, but her voice is weakening, and she asks for help. A character can support her by succeeding on a DC 14 Alteration or Composure roll. Calara then completes her measurements and congratulates them in front of the whole workshop. On a failure, or if no one comes to her aid, the tank bursts and each character present takes 1d6 damage. Calara has her measurements all the same and agrees to negotiate.
         </p>
         <p>
           A character can also secretly dampen the note, using the same roll, to conceal the crystal’s power. On a success, Calara believes it to be very weak and agrees to negotiate, but the protections she designs for the ship will be too light. This will come to light during the final test in scenario 11. On a failure, the tank bursts with the same effects, and Calara has measured the crystal’s true strength.
@@ -320,15 +323,15 @@ export default function Page() {
 
       <BookSection title="8. Silene the Spy">
         <p>
-          <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj> is waiting for the characters at the back of the Waterfront cookshop (area 2), disguised as a fishmonger. She spies on the Thalmor for the College of Whispers, whose leaders deny that she exists. She has ordered food for everyone and talks with her mouth full, so that the conversation will pass for an ordinary meal.
+          <Pnj slug="whisper-agent-silene-noct">Silene Noct</Pnj> is waiting for the characters at the back of the Waterfront cookshop (area 2), disguised as a fishmonger. She spies on the Thalmor for the College of Whispers, whose leaders deny that she exists. She has ordered food for everyone and talks with her mouth full, so that the conversation will pass for an ordinary meal. “Sit down and eat. If nobody’s eating, everybody’s looking at us.”
         </p>
         <p>
-          The Legate’s visitors are disappearing one after another, and the Thalmor know their names before they have even left the city. Silene has concluded that someone is reading Caeso’s mail, unless Caeso himself is the traitor.
+          The Legate’s visitors are disappearing one after another, and the Thalmor know their names before they have even left the city. Silene has concluded that someone is reading Caeso’s papers, unless Caeso himself is the traitor.
         </p>
 
         <BookHeading>The Agreement with Silene</BookHeading>
         <p>
-          Silene offers forged papers, hiding places, and a former prison carved into the cliff above the lake, damp and long forgotten. In return, a character must leave a summons to a false meeting on Caeso’s desk. If the Thalmor’s men turn up, the existence of the traitor will be proven.
+          Silene offers forged papers, hiding places, and a former prison carved into the cliff above the lake, damp and long forgotten. She wants a favor in return. A character must leave a false summons on Caeso’s desk, setting a meeting for that same evening at the end of a dock. If the Thalmor’s men turn up, the existence of a leak will be proven.
         </p>
         <p>
           The agreement is broken if her name is written down anywhere, including in a report to Serena. A thank-you letter intercepted by the Thalmor has already forced her to flee once, and the friend who was sheltering her did not get out in time.
@@ -339,7 +342,7 @@ export default function Page() {
 
         <BookHeading>The False Meeting</BookHeading>
         <p>
-          Any pretext will do to slip the paper in among Caeso’s own, with no roll and without spending a half-day. The result is known that same evening (section 10). The characters can also let Caeso in on the plan. In that case he plants the paper himself, and the trap works just as well, but Silene reproaches them for making that decision without her. If they refuse to help her, she makes no agreement.
+          Any pretext will do to slip the paper in among Caeso’s own, with no roll and without spending a half-day. The result is known that same evening (section 10). The characters can also let Caeso in on the plan. In that case he plants the paper himself, and the trap works just as well, but Silene reproaches them for making that decision without her. If they refuse to set the trap, she makes no agreement.
         </p>
         <p>
           If the party has already unmasked Tullus, there is no longer any need for the trap, and Silene signs without a roll.
@@ -380,7 +383,7 @@ export default function Page() {
           If the characters give him a complete copy, Vedran thanks each of them by name. However, Serena forbids the text to leave the Empire, and her customs officers search all baggage. If she has not given her consent, she will discover the copy in scenario 9.
         </p>
         <p>
-          Removing pages without his knowledge requires a DC 15 Lore (Dwemer) or Illusion roll. On a success, Vedran signs and does not discover the deception until scenario 10. On a failure, he notices the missing pages and asks for them. The agreement is lost unless the characters admit their reasons to him.
+          Removing pages without his knowledge requires a DC 15 Lore (Dwemer) or Illusion roll. On a success, Vedran signs and does not discover the deception until scenario 10. On a failure, he notices at once that pages are missing and asks for them. The agreement is lost unless the characters admit their reasons to him.
         </p>
 
         <BookHeading>The Deliveries from Scenario 5</BookHeading>
@@ -394,13 +397,13 @@ export default function Page() {
           This investigation is optional. It begins when Caeso or Silene has revealed that there is a traitor, or when the characters have followed the spy. Any one of the following three leads is enough to unmask Tullus.
         </p>
         <p>
-          <strong>The false meeting.</strong> If Silene’s paper was left in Caeso’s office, three thugs hired by the Thalmor are waiting at the end of a dock that same evening. The traitor must therefore have had access to the office. Caeso keeps it locked, and only one other person has the key: Tullus, whom he suspected but did not want to believe guilty. If the characters fight the three men, they flee as soon as one of them is down. A prisoner says that he was hired by a very proper man, who gave him written instructions without a single spelling mistake.
+          <strong>The false meeting.</strong> If Silene’s paper was left in Caeso’s office, three thugs hired by the Thalmor are waiting at the end of the dock that same evening. Someone has therefore read the papers in the office. Caeso locks it whenever he steps out. When questioned, he admits that only one other person has the key: his friend Tullus, whom he suspected but did not want to believe guilty. If the characters fight the three men, they flee as soon as one of them is down. A prisoner says that he was hired earlier in the day by a very proper man, who gave him written instructions without a single spelling mistake.
         </p>
         <p>
-          <strong>The spy in the fine gloves.</strong> If the characters followed her on the first evening, they recognize Tullus as the clerk who gave her the envelope.
+          <strong>The spy in the fine gloves.</strong> If the characters followed her on the first evening, they saw the clerk who gave her the envelope. They recognize Tullus the next time they cross his path at the palace.
         </p>
         <p>
-          <strong>The handwriting.</strong> Caeso keeps intercepted Thalmor messages. Comparing them with the palace documents takes a half-day and identifies the handwriting as Tullus’s.
+          <strong>The handwriting.</strong> Caeso keeps intercepted messages that were meant for the Thalmor. Comparing them with the palace documents takes a half-day and identifies the handwriting as Tullus’s.
         </p>
 
         <BookHeading>Tullus’s Confession</BookHeading>
@@ -408,17 +411,20 @@ export default function Page() {
           Confronted with the evidence in Caeso’s presence, Tullus confesses without resisting. His young son has diseased lungs, and the Thalmor’s money paid for his medicine. Caeso, who has lunch with him every week, knew that the child was ill but not what the treatment cost.
         </p>
         <p>
-          Tullus delivered his lists to a gloved lady or to a very proper local man, who would hand them back to him with the mistakes corrected. He believed he was selling nothing more than names. Last summer, one of them was Ammar’s, followed by the order transferring him to Fort Breakstone, and that is how the Thalmor knew which fort to attack. Mention the fort in the middle of his other sales and let the players react. Tullus does not know what happened there, and only the characters can tell him. He then asks what will become of his son if he is arrested.
+          Tullus delivered his lists to a gloved lady or to a very proper local man, who would hand them back to him with the mistakes corrected. He believed he was selling nothing more than names. Last summer, one of them was Ammar’s, followed by the order transferring him to Fort Breakstone, and that is how the Thalmor knew which fort to attack.
+        </p>
+        <p>
+          Mention the fort in the middle of his other sales and let the players react. Tullus does not know what happened there, and only the characters can tell him. He then asks what will become of his son if he is arrested.
         </p>
         <p>
           If the characters turn him over to Serena, they gain a +2 bonus on the roll to reach an agreement with her. Tullus remains in a cell until the end of the campaign, and his son is left alone.
         </p>
         <p>
-          They can also ask him to sell false names to the Thalmor. Tullus agrees on condition that his son is protected and the medicine paid for. Thanks to him, Vaelor will send soldiers to the wrong place in scenario 11. In either case, write down the exact terms of any promise concerning the child, who reappears at the end of the campaign.
+          They can also ask him to sell false names to the Thalmor. Tullus agrees on condition that his son is protected and the medicine paid for. Thanks to him, Vaelor will send soldiers to the wrong place in scenario 11. Whether or not Tullus is arrested, write down the exact terms of any promise concerning the child, who reappears at the end of the campaign.
         </p>
         <RuleBox title="The Man Who Corrects Mistakes" label="For the GM">
           <p>
-            The buyer is <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, an accomplice of Vaelor’s who has already left the city. He will get himself hired at the party’s construction site in order to sabotage the ship. Make sure the players remember his habit of correcting mistakes, because it can give him away in scenario 11.
+            The buyer is <Pnj slug="saboteur-lucan-meroval">Lucan Meroval</Pnj>, an accomplice of Vaelor’s. He is also the one who hires the men on the dock. By the time Tullus confesses, Lucan has already left the city. He will get himself hired at the party’s construction site in order to sabotage the ship. Make sure the players remember his habit of correcting mistakes, because it can give him away in scenario 11.
           </p>
         </RuleBox>
       </BookSection>
@@ -434,7 +440,7 @@ export default function Page() {
           Once the four half-days have passed, the party gathers at the inn. Remind the players of every promise they have made, then ask them to choose a main ally from among those who have signed. That ally’s building will house the construction site. The other agreements remain valid.
         </p>
         <p>
-          If they choose Serena or Daro without having visited them, Caeso conveys their request during the night. The agreement is then decided by a DC 13 Speech roll with no bonuses. On a failure, they must turn to another ally who has signed. If they have none, see “Without an Ally.”
+          If they would rather have Serena or Daro but never visited them, Caeso conveys their request during the night. The agreement is then decided by a DC 13 Speech roll with no bonuses. On a failure, they must turn to an ally who has already signed. If they have none, see “Without an Ally.”
         </p>
 
         <BookHeading>The Council Vote</BookHeading>
@@ -461,12 +467,12 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Invite the players to compare it with their plans. The curve, the rivets, and the central socket all match. The artificers will have to confirm it, but half of the ship may already exist.
+          Invite the players to compare it with their plans. The curve, the rivets, and the central socket all match. Artificers will have to confirm it, but half of the ship may already exist.
         </p>
 
         <BookHeading>The Stone in Anvil</BookHeading>
         <p>
-          Caeso has also found the heart in his registers. Last month, customs officers in Anvil seized a crate containing a blue stone the size of a head, which made the nails in the desk vibrate. It is locked in Warehouse 7. The crate belongs to the Thalmor, and Tullus sold them the page from the register the week before. The enemy therefore knows where to look for it, and Anvil is eight days away by road. If the party has not unmasked Tullus, Caeso knows only that the page lay around the offices for several days, and he fears that it has been copied.
+          Caeso has also found the heart in his registers. Last month, customs officers in Anvil seized a crate containing a blue stone the size of a head, which made the nails in the desk vibrate. The crate is locked in Warehouse 7. It belonged to the Thalmor, and Tullus sold them the page from the register the week before. The enemy therefore knows where to look for it, and Anvil is eight days away by road. If the party has not unmasked Tullus, Caeso knows only that the page lay around the offices for several days, and he fears that it has been copied.
         </p>
         <p>
           He has written to the harbor captain with instructions to hold the crate and to open it only on an order from the Legate, which he will bring in person. A forgery by Silene will therefore not be enough, and Serena’s safe-conduct does not mention the crate. The Legate left at dawn to inspect the western forts. Caeso will go after her as soon as he has settled the party at the construction site, then meet the characters in Anvil.
@@ -488,13 +494,13 @@ export default function Page() {
           Vaelor hopes that the characters will take fright and lead his men straight to their construction site. If he died in Act II, his replacement has adopted his name and his manners.
         </p>
         <p>
-          Ask the players how they leave the city. Any ruse succeeds, and from the bridge the characters see a rider following the wrong cart. If they have planned nothing, the rider is a hundred paces behind them, and they must lose him by using the crowd and the stalls on the bridge.
+          Ask the players how they leave the city. Any ruse succeeds, and from the bridge the characters see a rider following the wrong cart. If they have planned nothing, the rider is a hundred paces behind them. In that case, let them describe how they lose him by using the crowd and the stalls on the bridge. A party fleeing to the mine leaves by way of the Waterfront and avoids the rider.
         </p>
       </BookSection>
 
       <BookSection title="13. The Bastion">
         <p>
-          On the way to Anvil, the party stops at the construction site provided by its main ally to leave a copy of the plans there. From this point on, the campaign refers to this place as <strong>the bastion</strong>. Do not keep track of the travel time.
+          Before taking the road to Anvil, the party stops at the construction site provided by its main ally to leave a copy of the plans there. From this point on, the campaign refers to this place as <strong>the bastion</strong>. Do not keep track of the travel time. Daro’s arsenal is inside the city. If the party chose it, play this scene before the characters cross the bridge.
         </p>
         <ALire>
           <p>
@@ -506,7 +512,7 @@ export default function Page() {
         </ALire>
         <Plan id="act-iii/the-weight-of-thrones" cle="bastion" />
         <p>
-          This vast cellar, called the dry dock, extends beneath the entire courtyard and can hold a whole ship. On the day of departure, the courtyard floor need only be opened for the ship to take flight. Use the same map whichever ally was chosen. At Daro’s arsenal, which is inside the city, the city wall takes the place of the cliff. At the mine, the largest gallery serves as the dry dock once the water has been drained.
+          This vast cellar, called the dry dock, extends beneath the entire courtyard and can hold a whole ship. On the day of departure, the courtyard floor need only be opened for the ship to take flight. Use the same map whichever ally was chosen. At Daro’s arsenal, the city wall takes the place of the cliff. At the mine, the largest gallery serves as the dry dock once the water has been drained.
         </p>
         <p>
           The characters will occupy the bastion throughout Act III. Ask the players to give it a name, then have each of them invent one detail about it. Write down their answers, which will be used again in scenario 10.
@@ -514,7 +520,7 @@ export default function Page() {
 
         <BookHeading>The Pass</BookHeading>
         <p>
-          The main ally is waiting for the characters in the kitchen. Caeso stands in for Serena or Daro. The host gives them a pass for Anvil, whose nature depends on the ally: Serena’s safe-conduct, a sealed order from Daro, a requisition from Calara, a complaint filed by Vedran on behalf of Morrowind, or a forgery by Silene. Note which one it is, because they will be asked for it in scenario 9. A party without an official ally receives no pass and will have to travel under a false name.
+          The main ally is waiting for the characters in the kitchen. If that ally is Serena or Daro, Caeso receives them instead. The host gives them a pass for Anvil, whose nature depends on the ally: Serena’s safe-conduct, a sealed order from Daro, a requisition from Calara, a complaint filed by Vedran on behalf of Morrowind, or a forgery by Silene. Note which one it is, because they will be asked for it in scenario 9. A party without an official ally receives no pass and will have to travel under a false name.
         </p>
         <p>
           The host undertakes to have the building repaired while they are away and asks them to bring back the stone, without which the ship will never leave the dry dock.
@@ -523,7 +529,7 @@ export default function Page() {
 
       <BookSection title="Conclusion">
         <p>
-          Let the players know that their characters will spend a few days in Anvil, watching the warehouse while they wait for Serena’s order. The scenario ends with their final conversation in the bastion’s kitchen. They do not know that the High Elf fleet has put to sea and is also heading for Anvil.
+          Let the players know that their characters will spend a few days in Anvil, watching the warehouse while they wait for Serena’s order. A party without an official ally has no order to hope for and will have to find another way in. The scenario ends with the final conversation in the bastion’s kitchen. The characters do not know that the High Elf fleet has put to sea and is also heading for Anvil.
         </p>
 
         <BookHeading>Advancement</BookHeading>

@@ -20,7 +20,7 @@ export default function Page() {
           The characters travel to Anvil, a port on the west coast of the Empire, to take possession of a large aetherium stone. This blue crystal is meant to power the flying ship being built for them and carry them to Masser, the great red moon. The stone is locked in a military warehouse that can be opened only on a written order.
         </p>
         <p>
-          The party waits three days for that order among the people of the port. At dawn on the fourth, a High Elf fleet attacks the city, and the characters must help the garrison hold out until a storm forces the ships to withdraw. At the height of the battle, forty townspeople are trapped in a burning building while thieves make off with the stone at the other end of the dock.
+          The party waits three days for that order among the people of the port. At dawn on the fourth, a High Elf fleet attacks the city, and the characters must help the garrison hold out until a storm forces the ships to withdraw. At the height of the battle, forty townspeople are trapped in a burning building. At the same moment, thieves make off with the stone at the other end of the dock.
         </p>
         <p>
           The stone returns to the party whatever happens, either intact or cracked. Townspeople who die during this scenario, however, are lost for good.
@@ -28,10 +28,13 @@ export default function Page() {
 
         <BookHeading>Background</BookHeading>
         <p>
-          The stone belongs to <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, the High Elf archmage who is the main villain of the campaign. It was supposed to carry his own flying ship to Masser, but last month Anvil’s customs officers seized it because of forged papers, without realizing its value. Without it, Vaelion will have to lift his ship by his magic alone and will reach the moon exhausted.
+          The stone belongs to <Pnj slug="archmage-vaelion-sul">Vaelion Sul</Pnj>, the High Elf archmage who is the main villain of the campaign. It was supposed to carry his own flying ship to Masser. Last month, Anvil’s customs officers seized the crate because of forged papers, without realizing the value of its contents. Deprived of his stone, Vaelion will have to lift his ship by his magic alone and will reach the moon exhausted.
         </p>
         <p>
-          A corrupt clerk sold the number of the warehouse to the Thalmor, the faction that rules the High Elves. A few thieves would therefore be enough to recover the stone, and the fleet is only a diversion. Near Alinor, their capital, the High Elves are completing the Numidium under Vaelion’s direction. This metal giant is capable of razing a city, and the Empire must not notice anything before it is set in motion. Three days before the battle, other ships attacked High Rock, a province to the northwest, and half of the Legion, the imperial army, has gone there to fight.
+          A corrupt clerk sold the number of the warehouse to the Thalmor, the faction that rules the High Elves. A few thieves would be enough to recover the stone, and the fleet is only a diversion. Near Alinor, the capital of the High Elves, Vaelion is having the Numidium completed, a metal giant capable of razing a city. The Empire must not notice anything before it is set in motion.
+        </p>
+        <p>
+          Three days before the battle, other ships attacked High Rock, a province to the northwest. Half of the Legion, the imperial army, has gone there to fight, and Anvil has almost no one left to call on for help.
         </p>
       </BookSection>
 
@@ -43,12 +46,12 @@ export default function Page() {
           <li><strong>Sergeant Dalia survived scenario 1.</strong> She commands the twenty militia members who guard the harbor gate, referred to here as <strong>the squad</strong>.</li>
           <li><strong>Dalia is dead.</strong> Corporal Tarn, a fisherman who joined the militia last month, takes her place in every scene. He has never been in a fight and readily admits it.</li>
           <li><strong>Cassian and the party parted on good terms, and at least one of his companions is alive.</strong> The former mercenary captain is hiding at the inn with his companions Tomas and Linneve, or with whichever of them survived. Syllandil, a Thalmor inquisitor, commands the thieves.</li>
-          <li><strong>The party stripped Cassian of his weapons and mules, or killed one of his two companions who was surrendering.</strong> The Thalmor have forced him back into their service under threat of hanging. He commands the thieves and does not appear before scene 5.</li>
+          <li><strong>The party stripped Cassian of his weapons and mules, or killed one of his two companions who was surrendering.</strong> The Thalmor have forced Cassian back into their service under threat of hanging. He commands the thieves and does not appear before scene 5.</li>
           <li><strong>In all other cases,</strong> including if Cassian is dead or has lost both of his companions, he is absent and Syllandil commands the thieves. If Syllandil is dead, a Thalmor officer takes his place.</li>
         </ul>
         <Plan id="act-iii/storm-over-cyrodiil" cle="port" />
         <p>
-          The dock is two hundred paces long. Warehouse 7 stands at its northern end, near the harbor mouth, the channel connecting the harbor to the sea. The net hall, a large wooden shed, occupies the southern end, beside the narrow gate that opens onto the beach. Three hundred families of sailors live in the harbor district, outside the city walls. The garrison numbers fifty legionaries and one hundred militia members for the entire city, including the twenty in the squad.
+          The dock runs north to south for two hundred paces. Warehouse 7 stands at its northern end, near the harbor mouth, the channel connecting the harbor to the sea. The net hall, a large wooden shed, is at the other end, a few steps from the harbor gate, a narrow passage that opens onto the beach. Three hundred families of sailors live in the harbor district, between the dock and the city walls. The garrison numbers fifty legionaries and one hundred militia members for the entire city, including the twenty in the squad.
         </p>
 
         <RuleBox title="The Squad’s Morale" label="Rule">
@@ -77,18 +80,18 @@ export default function Page() {
 
       <BookSection title="1. Waiting in Anvil">
         <p>
-          The characters reach Anvil after eight days on the road. At the entrance to the city stands an immense stone mermaid, older than the houses around it. During the first meal at the inn, two dockworkers ask the characters to settle an old argument. Does the statue depict the Selkie of West Skerry, a seal-woman who guides sailors through the fog, or Azura, the goddess of dusk, carved by a people of the sea? Write down their answer, which comes up again later.
+          The characters reach Anvil after eight days on the road. At the entrance to the city stands an immense stone mermaid, older than the houses around it. During the first meal at the inn, two dockworkers ask the characters to settle an old argument. One claims that the statue depicts the Selkie of West Skerry, a seal-woman who guides sailors through the fog. The other believes it is Azura, the goddess of dusk, carved by a people of the sea. Write down the characters’ answer, which comes up again later.
         </p>
 
         <BookHeading>The Harbor Captain</BookHeading>
         <p>
-          <Pnj slug="captain-olvar-reet">Captain Olvar Reet</Pnj>, a fifty-year-old officer who knows every child on the dock by name, commands the garrison. He has been asking for reinforcements since spring, and the capital has told him to protect Warehouse 7 first. He does not know what the crate contains and resents having to put it before the townspeople.
+          <Pnj slug="captain-olvar-reet">Captain Olvar Reet</Pnj>, a fifty-year-old officer who knows every child on the dock by name, commands the garrison. He has been asking for reinforcements since spring. The capital’s only reply has been an order to protect Warehouse 7 first. He does not know what the crate contains and resents having to put it before the townspeople.
         </p>
         <p>
           Ask the players which pass they received from their ally at the end of scenario 8. Olvar allows the characters to move about the harbor, but he will open the warehouse only on an order from Legate Serena, the Legion’s general in the region. She is inspecting the western forts, and her secretary, Caeso, has gone to join her. No roll can change Olvar’s mind, even if he is shown a safe-conduct from the Legate. If he disobeys, he will be replaced by an officer who will let the district burn.
         </p>
         <p>
-          A party that turned down every ally in scenario 8 is traveling under a false name and has no pass. Olvar drives the characters away from the warehouse, and no order is on its way for them. They can obtain the crate only by picking the lock, either at night or during the battle.
+          A party that turned down every ally in scenario 8 is traveling under a false name and has no pass. Olvar drives the characters away from the warehouse, and no order is on its way for them. They can get to the crate before the thieves only by picking the lock, either at night or during the battle.
         </p>
 
         <BookHeading>Sergeant Dalia</BookHeading>
@@ -96,12 +99,12 @@ export default function Page() {
           <Pnj slug="sergeant-dalia-cassia">Sergeant Dalia Cassia</Pnj>, whom the characters met at Fort Breakstone with two wounded soldiers, joins the party’s table on the first evening. If the characters helped her carry the men, both survived, and one of them has just had a daughter. Otherwise, one of the two died on the road. Dalia buried him alone, and she tells the story without reproach.
         </p>
         <p>
-          Her twenty recruits have never fought, and she asks the characters for an hour of training. The lesson is an opportunity to introduce two militia members who will fight at their side: Josse, who is sixteen and wants to know whether people are afraid the first time, and Berthe, the dockside baker, who corrects everyone’s stance, including the instructors’.
+          Her twenty recruits have never fought, and she asks the characters for an hour of training. Use the lesson to introduce two militia members who will fight at their side. Berthe, the dockside baker, corrects everyone’s stance, including the instructors’. Josse, who is sixteen, waits until the others are busy to ask one of the characters a question. “Your first time, were you scared?”
         </p>
 
         <BookHeading>Cassian’s Request</BookHeading>
         <p>
-          If <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> has come as a friend, he is waiting for the characters at the back of the common room on the second evening. In scenario 7, the Thalmor had hired him to steal their discovery and kill the witnesses. He spared them, and there is now a price on his head, as well as on those of Tomas and Linneve. He asks the party to take his companions in at the bastion, the refuge where the ship is being built. If invited to move in as well, he declines, because he is being followed.
+          If <Pnj slug="mercenary-captain-cassian-vel">Cassian Vel</Pnj> has come as a friend, he is waiting for the characters at the back of the inn’s common room on the second evening. In scenario 7, the Thalmor had hired him to steal their discovery and kill the witnesses. He spared them, and there is now a price on his head, as well as on those of Tomas and Linneve. He asks the party to take his companions in at the bastion, the refuge where the ship is being built. If invited to move in as well, he declines, because he is being followed.
         </p>
         <p>
           If the characters agree, Cassian promises to defend the gate with the squad, which immediately gains 1 Morale. If the party owed him a debt, it is cleared. If they refuse, he sets sail during the night with his companions and does not appear again until the campaign’s epilogue.
@@ -112,7 +115,7 @@ export default function Page() {
           Play this evening out in detail, because the fleet arrives in the morning. Ask each player what their character is doing, then introduce Odalie, who mends the harbor’s nets, and Nilo, the seven-year-old grandson she is raising alone. Nilo has just learned to count and counts everything he sees. For three days, he has been following the tallest of the characters everywhere.
         </p>
         <p>
-          While hiding under a table, Nilo overheard talk of the escape from Fort Breakstone. He wants to know how many guards and doors there were, and whether the enemy leader was tall. Let the player tell the story and interrupt them with these questions. The child falls asleep before the end and will ask for the rest later.
+          While hiding under a table, Nilo overheard talk of the escape from Fort Breakstone, and he begs one of the characters for the story. Let the player tell it and interrupt them with the child’s questions. “How many guards were there? And how many doors? Was their leader tall?” Nilo falls asleep before the end and will ask for the rest later.
         </p>
         <p>
           Odalie was his age when the High Elves captured Anvil some sixty years ago, during the Great War. Her mother hid her under the ropes in the net hall, which no soldier ever entered. She tells this story if asked, and predicts that a storm will break the next day, before evening.
@@ -120,7 +123,7 @@ export default function Page() {
 
         <BookHeading>The Defense Plan</BookHeading>
         <p>
-          Once the room has emptied, Olvar shows the characters a map of the harbor. Fishermen have sighted sails in the distance, and he would like the opinion of people who have faced the High Elves before. Give the players the harbor map (see “Running the Adventure”).
+          Once the room has emptied, Olvar spreads a map of the harbor on a table. Fishermen have sighted sails in the distance, and he would like the opinion of people who have faced the High Elves before. “If you were them, where would you attack?” Give the players the harbor map (see “Running the Adventure”).
         </p>
         <p>
           The defense has two weak points. A salt cart with a broken axle prevents one side of the gate from closing, and the breakwater, from which archers could sweep the entire dock, is watched by only two elderly guards. If the players suggest a good solution to either problem, the squad gains 1 Morale. This gain is awarded only once.
@@ -131,10 +134,10 @@ export default function Page() {
 
         <BookHeading>Stealing the Stone</BookHeading>
         <p>
-          Two legionaries patrol around the warehouse. On each round, they leave the door unguarded for a count of fifty. Inside are hundreds of similar crates, but aetherium makes metal vibrate, and the nails in the right crate are trembling in the darkness. The stone is the size of a head. Its crate, as big as a small barrel, takes two people to carry.
+          Two legionaries patrol around the warehouse. On each round, they leave the door unguarded for a count of fifty. Inside are hundreds of similar crates, but aetherium makes metal vibrate, and the nails in the right crate are trembling in the darkness. The stone is the size of a head. Its crate is no bigger than a small barrel, but it takes two people to carry.
         </p>
         <p>
-          Opening the lock requires a DC 14 Lockpicking roll. On a success, the party takes the stone and chooses where to hide it. Olvar does not notice before the battle, and the thieves will find an empty warehouse (see “Syllandil’s Bargain” in scene 5). On a failure, a guard raises the alarm. The characters escape without being recognized, but the crate stays where it is and Olvar doubles the patrols.
+          Opening the lock requires a DC 14 Lockpicking roll. On a success, the party takes the stone and chooses where to hide it. Olvar does not notice the theft before the battle, and the Thalmor’s thieves will find an empty warehouse (see “Syllandil’s Bargain” in scene 5). On a failure, a guard raises the alarm. The characters escape without being recognized, but the crate stays where it is and Olvar doubles the patrols.
         </p>
         <p>
           If the party leaves Anvil with the stone, the battle takes place without it. The gate is taken, Olvar is killed, and twenty people die when the net hall burns, including Odalie. That same evening, the leader of the thieves and his four soldiers catch up with the characters on the road east. If the characters win, Serena’s regiment comes across them and brings them back to Anvil for scene 7. If they lose, see “If the Characters Are Defeated” at the end of scene 6.
@@ -150,18 +153,21 @@ export default function Page() {
             A pink mist drifts over the sea, and the bread being passed around on the dock steps is still warm. Odalie is mending a net. Beside her, Nilo counts aloud the boats appearing offshore. He has just reached twelve.
           </p>
           <p>
-            By the time he gets to twenty, the fishermen have stopped talking. At twenty-five, the mist tears open on a line of gigantic sails that covers the entire horizon. A bell rings in the city. Odalie puts the bread away, picks up her jug, and takes the child by the hand. He protests that he hasn’t finished.
+            By the time he gets to twenty, the fishermen have stopped talking. At twenty-five, the mist tears open on a line of gigantic sails that covers the entire horizon. A bell rings in the city. Odalie puts the bread away, picks up her jug, and takes the child by the hand.
+          </p>
+          <p>
+            “Wait, I’m not done!”
           </p>
         </ALire>
         <p>
-          An old fisherman says a prayer to the mermaid, using the name the characters chose. Let the players react, then read the rest.
+          An old fisherman says a prayer to the great mermaid, using the name the characters chose. Let the players react, then read the rest.
         </p>
         <ALire>
           <p>
             The water in Odalie’s jug quivers, and a man’s voice rises from it, courteous and a little weary. The same voice comes from the buckets, the cooking pots, and the whole of the harbor.
           </p>
           <p>
-            “People of Anvil, my name is Vaelion Sul. Before noon, this port will be mine. Stay in your homes, lay down your weapons, and I give you my word that you will all live to see the evening. The sky does not wait for empires.”
+            “People of Anvil, my name is Vaelion Sul. Before noon, this port will be mine. Stay in your homes, lay down your weapons, and I give you my word that none of you will die today. The sky does not wait for empires.”
           </p>
           <p>The surface of the water grows still. The whole dock is silent.</p>
         </ALire>
@@ -171,10 +177,10 @@ export default function Page() {
 
         <BookHeading>Rallying the Militia</BookHeading>
         <p>
-          The militia members waver, and one of them has already leaned his pike against a wall. A character can answer Vaelion publicly by succeeding on a DC 13 Speech roll. Ask the player for the exact words their character speaks. On a success, the squad gains 1 Morale, and the reply will be repeated in the taverns of Anvil for years to come. On a failure, ten militia members go home, including three from the squad, which loses 1 Morale.
+          The militia members waver, and one of them has already leaned his pike against a wall. A character can answer Vaelion publicly by succeeding on a DC 13 Speech roll. Ask the player for the exact words their character speaks. On a success, the squad gains 1 Morale, and the reply will be repeated in the taverns of Anvil for years to come. On a failure, ten militia members go home. Three of them belong to the squad, which loses 1 Morale.
         </p>
         <p>
-          If no character speaks up, Dalia does. She reminds everyone that at Breakstone, the Thalmor’s soldiers did not mean to leave anyone alive. If Tarn has taken her place, he calls his neighbors one by one by their first names. In either case, everyone returns to their post and Morale does not change.
+          If no character speaks up, Dalia does. “I was at Breakstone. These people didn’t mean to leave anyone alive. Pick up your pikes. Thank you.” If Tarn has taken her place, he calls his neighbors one by one by their first names. In either case, everyone returns to their post and Morale does not change.
         </p>
 
         <BookHeading>The Legate’s Order</BookHeading>
@@ -190,7 +196,10 @@ export default function Page() {
 
         <BookHeading>Choosing a Post</BookHeading>
         <p>
-          The first longboats land on the beach. To reach the houses, the enemy must pass through the harbor gate, which is narrow enough to be defended by twenty militia members. Olvar needs two hours to bring the families behind the city walls. However, soldiers have landed three ballistae on the breakwater, whose guards had to swim for their lives, even if they were reinforced during the night. These giant crossbows are aimed at the gate, and each ballista destroyed restores 1 Morale to the squad.
+          The large ships cannot fit through the narrow harbor mouth, and the first longboats land on the beach. To reach the houses, the enemy must pass through the harbor gate, which twenty militia members are enough to defend. Olvar needs two hours to bring the families behind the city walls.
+        </p>
+        <p>
+          However, soldiers have landed three ballistae on the breakwater, whose guards had to swim for their lives, even if they were reinforced during the night. These giant crossbows are aimed at the gate. Each ballista destroyed restores 1 Morale to the squad.
         </p>
         <p>
           Olvar reminds the characters that they are not under his command and asks them where they want to fight.
@@ -199,13 +208,13 @@ export default function Page() {
           <li><strong>Defend the gate.</strong> Play scene 3.</li>
           <li><strong>Destroy the ballistae.</strong> Play scene 4. If all the characters go there, the waves take place without them and Morale is no longer used. Dalia holds the gate if at least one ballista is destroyed. Otherwise, the gate is taken and Olvar is killed.</li>
           <li><strong>Split up between the two.</strong> Alternate between one wave and one ballista. Warn the players that a lone defender will leave one problem unanswered in each wave, and that the squad will hold only if their companions succeed on the breakwater.</li>
-          <li><strong>Secure the stone first.</strong> If the Legate’s order applies to the party, Olvar has the key handed over. Otherwise, a successful DC 14 Lockpicking roll is needed. The characters who carry the crate miss the first wave. Once the stone has been hidden, the fire in scene 5 leads to Syllandil’s bargain. On a failure, the lock jams and the bell calls the characters back to the harbor. They have missed the first wave, the stone stays in the warehouse, and scene 5 plays out as normal.</li>
+          <li><strong>Secure the stone first.</strong> If the Legate’s order applies to the party, Olvar has the key handed over. Otherwise, a successful DC 14 Lockpicking roll is needed. The warehouse is no longer guarded, because Olvar has sent the legionaries to evacuate the families. The characters who carry the crate miss the first wave. Once the stone has been hidden, the fire in scene 5 leads to Syllandil’s bargain. On a failure, the lock holds and the bell calls the characters back to the harbor. They have missed the first wave, the stone stays in the warehouse, and scene 5 plays out as normal.</li>
         </ul>
       </BookSection>
 
       <BookSection title="3. The Harbor Gate">
         <p>
-          The salt cart is still blocking the way, and the militia members have used sacks to turn it into a barricade. Josse stands in the front rank, and Berthe is handing out bread. Introduce them if the characters have not met them yet.
+          The salt cart is still blocking the gate, and the militia members have used sacks to complete the barricade. If the party had it cleared away during the night, they have dragged it back across the passage to reinforce the doors. Josse stands in the front rank, and Berthe is handing out bread. Introduce them if the characters have not met them yet. Cassian is here as well if he promised to help.
         </p>
         <Plan id="act-iii/storm-over-cyrodiil" cle="porte" />
 
@@ -231,26 +240,26 @@ export default function Page() {
           <strong>The smoke.</strong> Someone must put out the fire or make themselves heard over the din so that everyone can return to their post. On a failure, a militia member is cut down by their own comrades.
         </p>
         <p>
-          After this wave, a ballista bolt fired from a ship brings the front of a building down across the south street. The last families heading for the city walls are driven back toward the dock, because the main street is already choked with people.
+          After this wave, a ballista bolt fired from a ship brings the front of a building down across the south street, which runs behind the net hall. The main street is already choked with people, and the last families heading for the city walls are driven back toward the dock.
         </p>
 
         <BookHeading>Third Wave</BookHeading>
         <p>
-          After an hour, the soldiers raise ladders against the neighboring houses and run across the rooftops to attack the squad from behind. At the same moment, Berthe falls on the wrong side of the barricade with an arrow in her thigh and calls for help. Her comrades are about to go to her, under fire from the archers.
+          An hour later, the soldiers raise ladders against the wall beside the gate. They climb onto the roofs of the neighboring houses and run across the tiles to attack the squad from behind. At the same moment, Berthe is hit in the thigh by an arrow. She falls on the wrong side of the barricade and calls for help. Her comrades are about to go to her, under fire from the archers.
         </p>
         <p>
           <strong>The rooftops.</strong> The characters can wait for the climbers on the roof tiles or push the ladders over. On a success, no attacker reaches the street alive. On a failure, two soldiers leap into the midst of the militia and wound several people before being cut down.
         </p>
         <p>
-          <strong>Berthe.</strong> A character can go and get her and bring her back over their shoulders. It is also possible to hold her comrades back without rescuing her. In that case, the problem is dealt with if the roll succeeds, but Berthe dies on the beach after calling each of them by their first name. On a failure, the soldiers reach her before help can and kill her.
+          <strong>Berthe.</strong> A character can go and get her and bring her back over their shoulders. They can also hold her comrades back and give up on rescuing her. In that case, the problem is dealt with if the roll succeeds, but Berthe dies on the beach after calling each of them by their first name. On a failure, the soldiers reach her before help can and kill her.
         </p>
 
         <BookHeading>Refugees in the Net Hall</BookHeading>
         <p>
-          During the third wave, the characters see Odalie and Nilo go by. Unable to reach the city walls, Odalie is leading her neighbors to the net hall, where she hid as a child. Forty people shut themselves inside.
+          During the third wave, the characters see Odalie and Nilo go by among the families who were driven back. Unable to reach the city walls, Odalie is leading her neighbors to the net hall, where she hid as a child. Forty people shut themselves inside.
         </p>
         <p>
-          A character who gives up their action during this wave can escort Odalie and Nilo to the city walls, with no roll. The two of them are then out of danger for the rest of the scenario. Their neighbors stay in the hall. After this wave, the enemy falls back. Go to scene 5.
+          A character who gives up their action during this wave can clear a path for Odalie and Nilo through the crowd on the main street and escort them to the city walls, with no roll. The two of them are then out of danger for the rest of the scenario, but their neighbors stay in the hall. After this wave, the enemy falls back. Go to scene 5.
         </p>
       </BookSection>
 
@@ -262,7 +271,7 @@ export default function Page() {
 
         <BookHeading>Approaching the Breakwater</BookHeading>
         <p>
-          The characters can cross the harbor lying flat in a rowboat, under a tarpaulin. They can also follow the breakwater on foot along its seaward side, over the seaweed exposed by the tide. This second route starts from the beach and must be taken before the first wave.
+          The characters can cross the harbor lying flat in a rowboat, under a tarpaulin. They can also follow the breakwater on foot along its seaward side, over the seaweed exposed by the tide. This second route starts from the beach, on the other side of the harbor gate, and must be taken before the first wave.
         </p>
         <p>
           In either case, the approach requires a DC 13 Stealth group roll, which succeeds if at least half of the characters do. On a success, the first roll made against a ballista gains a +2 bonus. On a failure, one of the ballista crew leans out over the water. A character can silence him with a DC 14 roll, using a skill of their choice. If that roll fails as well, the alarm is raised.
@@ -273,7 +282,7 @@ export default function Page() {
           <strong>Sabotage.</strong> Pulling out a pin or cutting a cable requires a DC 14 Lockpicking or Athletics roll for each ballista. On a success, the squad gains 1 Morale. On a failure, the weapon can still fire. The alarm is raised on the second roll that does not reach the DC, even if it falls short by only 1 to 4 points.
         </p>
         <p>
-          <strong>Attacking the crews.</strong> The fight must be over within two rounds, or the last soldier standing raises the alarm. The abandoned ballista can then be destroyed without a roll, which earns 1 Morale.
+          <strong>Attacking the crews.</strong> The fight must be over within two rounds. After that, the last soldier standing raises the alarm. The abandoned ballista can then be destroyed without a roll, which earns 1 Morale.
         </p>
         <p>
           <strong>Setting fire to the oil supply.</strong> Barrels are stored between the two ballistae closest to the beach. A DC 14 Destruction roll causes an explosion that destroys both weapons and earns 2 Morale. The alarm is raised whether or not the roll succeeds. On a failure, the oil burns without damaging the ballistae.
@@ -284,7 +293,7 @@ export default function Page() {
 
         <BookHeading>The Alarm</BookHeading>
         <p>
-          When the alarm is raised, a battlemage and three soldiers come running from the beach. The characters can fight them or dive into the harbor and swim back, with no roll. Whether they return by boat or by swimming, they can come ashore anywhere they like along the dock. Then go to scene 5.
+          When the alarm is raised, a battlemage and three soldiers come running from the beach. The characters can fight them or dive into the harbor and swim back, with no roll. If the alarm is never raised, they leave the breakwater whenever they like. Whether they return by boat or by swimming, they can come ashore anywhere they choose along the dock. Then go to scene 5.
         </p>
       </BookSection>
 
@@ -294,35 +303,41 @@ export default function Page() {
         </p>
         <ALire>
           <p>
-            A flaming projectile whistles past and tears through the roof of the net hall. The tarred wood catches all at once, along the entire length of the building. The door barely moves, then jams. Through the gap come fingers, smoke, coughing, and screams.
+            A flaming projectile whistles past and tears through the roof of the net hall. The tarred wood catches all at once, along the entire length of the building. The door opens a crack, then jams. Fingers grip its edge through the smoke. Inside, people are coughing and screaming.
           </p>
           <p>
-            At the other end of the dock, figures in golden armor are leaving Warehouse 7. Four of them are carrying a crate. A fifth points them toward a longboat moored at the foot of the steps.
+            At the other end of the dock, four soldiers in golden armor come out of Warehouse 7. Two of them are carrying a crate. A fifth figure points them toward a longboat moored at the foot of the steps.
           </p>
         </ALire>
         <Plan id="act-iii/storm-over-cyrodiil" cle="quai" />
         <p>
-          If Odalie and Nilo are in the net hall, a neighbor tells the characters so. The building is a few steps from the gate, and the stone is two hundred paces away. Dalia cannot spare any of the militia, because the enemy is regrouping on the beach. If the gate has been taken, the Thalmor’s soldiers let through anyone bringing water.
+          If Odalie and Nilo are in the net hall, a neighbor tells the characters so. The building is a few steps from the harbor gate, and the stone is two hundred paces away. Dalia cannot spare any of the militia, because the enemy is regrouping on the beach. If the gate has been taken, the Thalmor’s soldiers let through anyone bringing water.
         </p>
         <p>
-          <Pnj slug="inquisitor-syllandil">Inquisitor Syllandil</Pnj>, an old High Elf with the manners of a professor, leads the thieves. The characters may have spied on him in scenario 4. He came in through the harbor mouth during the fighting and found the warehouse unguarded, because Olvar had disregarded his orders and sent the guards to evacuate the families. Depending on the cases described in “Running the Adventure,” Cassian or an officer takes his role.
+          <Pnj slug="inquisitor-syllandil">Inquisitor Syllandil</Pnj>, an old High Elf with the manners of a professor, leads the thieves. The characters may have spied on him in scenario 4. His longboat came in through the harbor mouth during the fighting, and he found the warehouse unguarded, because Olvar had disobeyed his orders and sent the guards to evacuate the families. Depending on the cases described in “Running the Adventure,” Cassian or an officer takes his role.
         </p>
         <p>
-          Give the players one minute to discuss the situation, then ask each of them where their character is going. If the whole party goes to the net hall, the thieves load the crate aboard. If the whole party goes to the warehouse, it catches up with them at the water’s edge, while Olvar and a few men manage to save only twenty of the forty refugees. If Odalie and Nilo were inside, Nilo survives and his grandmother dies. If the characters split up, play one round of combat at the warehouse, then the roll at the net hall, then the rest of the fight.
+          Give the players one minute to discuss the situation, then ask each of them where their character is going.
+        </p>
+        <p>
+          If the whole party goes to the net hall, the thieves load the crate aboard. If the whole party goes to the warehouse, it catches up with the thieves at the water’s edge. Meanwhile, Olvar and a few men, or ordinary townspeople if the captain is dead, manage to save only twenty of the forty refugees. If Odalie and Nilo were inside, Nilo survives and his grandmother dies.
+        </p>
+        <p>
+          If the characters split up, play one round of combat at the warehouse, then the roll at the net hall, then the rest of the fight.
         </p>
 
         <BookHeading>Saving the Refugees</BookHeading>
         <p>
-          A beam has fallen behind the net hall’s only door, and the crowd is wedging it tighter by pushing. If Nilo is there, he can be heard counting through the gap. Odalie promised him that the door would open before he got to a hundred, and he has reached seventy-one.
+          A beam has fallen behind the net hall’s only door, and the crowd is wedging it tighter by pushing. If Nilo is inside, he can be heard counting through the gap. Odalie promised him that the door would open before he got to a hundred, and he has reached seventy-one.
         </p>
         <p>
           The rescue is resolved with a single roll. First, ask each player what their character is doing to contribute, such as reassuring Nilo, calming the crowd, or throwing water on the flames. Together, these actions grant a +2 bonus, however many there are.
         </p>
         <p>
-          Opening the door requires a DC 15 Athletics or Alteration roll. Another method, such as breaking through the wall with an axe, uses the same DC with the appropriate skill. On a success, all forty refugees are saved. If the roll falls short by 1 to 4 points, they are saved as well, but a beam deals 1d8 damage to the rescuer. On a failure, the rescuer takes 1d8 damage and four neighbors die before the door gives way. Nilo counts the survivors, stops at thirty-six, and starts again, touching each person’s shoulder.
+          Opening the door requires a DC 15 Athletics or Alteration roll. Another method, such as breaking through the wall with an axe, uses the same DC with the appropriate skill. On a success, all forty refugees are saved. If the roll falls short by 1 to 4 points, they are saved as well, but a beam deals 1d8 damage to the rescuer. On a failure, the rescuer takes 1d8 damage and four neighbors die before the door gives way. If Nilo is there, he counts the survivors, stops at thirty-six, and starts again, touching each person’s shoulder.
         </p>
         <p>
-          During the rescue, a character can run along the dock and try to sink the thieves’ longboat with a DC 14 Archery, Destruction, or Athletics roll. That character will be unable to take part in the last assault (scene 6). On a success, the boat sinks in the calm water of the harbor, and the crate is fished out before evening with the stone intact. On a failure, the longboat pulls away and the archers on board deal 1d6 damage to the character.
+          During the rescue, a character can run along the dock and try to sink the thieves’ longboat with a DC 14 Archery, Destruction, or Athletics roll. That character will be unable to take part in the last assault (scene 6). On a success, the boat sinks in the calm water of the harbor, and the crate is fished out before evening. The stone is intact. On a failure, the longboat pulls away and the archers on board deal 1d6 damage to the character.
         </p>
         <p>
           A longboat that escapes capsizes in the harbor mouth when the storm breaks. Fishermen find the crate at nightfall, on the rocks to the north. The stone is cracked, which causes a fault, a permanent defect in the ship, in scenario 11.
@@ -330,10 +345,10 @@ export default function Page() {
 
         <BookHeading>Recovering the Stone</BookHeading>
         <p>
-          The crate is guarded by four soldiers and their leader. Each round, two of the soldiers drag it toward the water instead of attacking. The thieves abandon it and flee in the longboat once they have lost two soldiers or their leader has lost half his Health. The stone is then intact. Characters who take part in this fight are too far from the gate to join the last assault.
+          The crate is guarded by four soldiers and their leader. Each round, two of the soldiers drag it toward the water instead of attacking. The thieves abandon it and flee in the longboat once they have lost two soldiers or their leader has lost half his Health. The stone is then intact. Characters who take part in this fight are too far from the harbor gate to join the last assault.
         </p>
         <p>
-          If Cassian commands the thieves, he begs the characters to stand aside. Tomas and Linneve, or whichever of them survived, are waiting for him two streets away, and they will all be hanged if he returns without the crate. He changes sides if the party promises to shelter them and succeeds on a DC 14 Speech roll. He then turns on his four soldiers, and his companions will join the bastion. Without that promise, or on a failure, he apologizes and attacks.
+          If Cassian commands the thieves, he begs the characters to stand aside. “I’m sorry. Please, let me through. If I go back without this crate, they’ll hang my companions along with me.” Tomas and Linneve, or whichever of them survived, are waiting for him two streets away. Cassian changes sides if the party promises to shelter them and succeeds on a DC 14 Speech roll. He then turns on his four soldiers, and his companions will join the bastion. Without that promise, or on a failure, he apologizes and attacks.
         </p>
         <p>
           If the thieves win or no one intervenes, the longboat capsizes in the harbor mouth and the stone comes back cracked. If no one goes to help at the net hall, twenty refugees die, including Odalie if she was there.
@@ -344,7 +359,7 @@ export default function Page() {
 
         <BookHeading>Syllandil’s Bargain</BookHeading>
         <p>
-          This scene replaces the previous two if the stone has already been hidden. Faced with an empty warehouse, Syllandil guesses that it was taken by the strangers who have been asking for the crate for three days. He posts his four soldiers in front of the burning net hall and sends for the characters. In exchange for the stone, he offers to have his men help them lift the beam.
+          This scene replaces the previous two if the stone has already been hidden. Faced with an empty warehouse, Syllandil guesses that it was taken by the strangers who have been asking for the crate for three days. He posts his four soldiers in front of the burning net hall and sends a resident to fetch the characters. “Give me back the stone, and my men will help you open this door. Please, decide quickly.”
         </p>
         <p>
           Syllandil is sincere and takes offense if accused of wanting to burn the refugees alive. If reminded of Vaelion’s promise, he replies that the shot was aimed at the gate and that he wishes to make amends for the mistake.
@@ -353,10 +368,10 @@ export default function Page() {
           If the characters hand over the stone, he keeps his word and all forty refugees are saved. His longboat then capsizes in the harbor mouth, and the stone is returned that same evening, cracked.
         </p>
         <p>
-          If they attack him, his soldiers flee after their second loss or once he has lost half his Health. The stone remains hidden and intact. The net hall must still be opened, as described in “Saving the Refugees.” The last assault takes place nearby, and the characters can take part in it.
+          If they attack him or try to force their way past, his soldiers fight, then flee after their second loss or once he has lost half his Health. The stone remains hidden and intact. The net hall must still be opened, as described in “Saving the Refugees.” The last assault takes place nearby, and the characters can take part in it.
         </p>
         <p>
-          If they give him a false crate, he places his hand on the lid, feels no vibration, and sees through the trick. Part of the roof collapses at the same moment, and the only options left are to give up the stone or fight.
+          If they give him a false crate, Syllandil places his hand on the lid, feels no vibration, and sees through the trick. Part of the roof collapses at the same moment. The characters can now only give up the stone or fight.
         </p>
         <p>
           If they refuse and walk away, Syllandil eventually has the net hall opened anyway, but he waits too long. Twenty refugees survive. If Odalie was inside, she dies.
@@ -370,7 +385,7 @@ export default function Page() {
           The shard is the small blue crystal discovered in scenario 6. It serves as the key to a machine on Masser and is essential to the end of the campaign. If the party lost it in scenario 7, it is always recovered here. Otherwise, ignore this section.
         </p>
         <p>
-          Two pieces of aetherium vibrate when they are close to each other, and the leader of the thieves used the shard to locate the stone. He wears it around his neck in an open lead case. The case falls off during a fight with him, or is fished out along with the crate if the longboat sank near the dock. Cassian returns it of his own accord if he changes sides. In all other cases, Nilo picks it up on the dock and brings it to his favorite character.
+          Two pieces of aetherium vibrate when they are close to each other, and the leader of the thieves used the shard to locate the stone. He wears it around his neck in an open lead case. The case falls off during a fight with him, or is fished out along with the crate if the longboat sank near the dock. Cassian returns it of his own accord if he changes sides. In all other cases, Nilo picks it up on the dock after the battle and brings it to his favorite character.
         </p>
       </BookSection>
 
@@ -383,14 +398,14 @@ export default function Page() {
             The wind rises suddenly. Shutters bang throughout the district, and waves begin to heave in the harbor. Out at sea, the leading ships are turning toward open water.
           </p>
           <p>
-            On the beach, the soldiers look back at their longboats. An officer walks alone toward the gate and climbs onto the charred cart, sword in hand. Two men follow him.
+            On the beach, the soldiers look back at their longboats. One officer still marches toward the gate, sword in hand, and climbs onto the charred cart. Two men follow him.
           </p>
         </ALire>
         <p>
-          Dalia tells the militia that this assault is the last. If Josse is still there, he is the first to climb onto the sacks.
+          Dalia points out to sea. “Look, their ships are leaving! One more assault and it’s over!” If Josse is still there, he is the first to climb onto the sacks.
         </p>
         <p>
-          The characters at the gate face the officer and his two soldiers. Once he has lost half his Health, the officer salutes his opponents and withdraws, and the gate is saved. If the characters are defeated or flee, the gate falls, and Olvar dies defending it.
+          The characters at the gate, including those returning from the net hall, face the officer and his two soldiers. Once he has lost half his Health, the officer salutes his opponents and withdraws, and the gate is saved. If the characters are defeated or flee, the gate falls, and Olvar dies defending it.
         </p>
         <p>
           If no character is available, the squad fights alone and loses 2 Morale. If it has at least 1 Morale left, Dalia drives the officer back and the gate is saved. At 0, the enemy enters the harbor and Olvar is killed.
@@ -398,12 +413,12 @@ export default function Page() {
 
         <BookHeading>The Storm</BookHeading>
         <p>
-          Waves crash over the breakwater, and the fleet heads out to sea, abandoning the soldiers it had landed. If the gate was taken, these soldiers occupy the dock and honor Vaelion’s promise: no unarmed resident is mistreated. Left without ships, they surrender to Serena’s regiment that same evening.
+          Waves crash over the breakwater, and the fleet heads out to sea, abandoning the soldiers it had landed. If the gate was taken, these soldiers occupy the dock and honor Vaelion’s promise: no unarmed resident is mistreated. Otherwise, they remain on the beach. In either case, left without ships, they surrender to Serena’s regiment that same evening.
         </p>
 
         <BookHeading>If the Characters Are Defeated</BookHeading>
         <p>
-          If the whole party is defeated during the scenario, the Thalmor capture the characters for questioning. They regain consciousness in the hold of a ship, their wrists bound and their feet in water. The crate has slid against the hull, and the shard is in a casket beside them.
+          If the whole party is defeated during the scenario, the Thalmor capture the characters for questioning. They regain consciousness in the hold of a ship, their wrists bound and their feet in water. Their belongings have been thrown down near them, along with a casket containing the shard. The crate has slid against the hull. If the characters had hidden the stone, the soldiers eventually found it.
         </p>
         <p>
           Ask the players which character breaks free first and how. Any reasonable idea works, and that character then unties the others. The ship then strikes a rock and quickly fills with water. The stone takes two people to carry, and each character must abandon one item of their choice to fit through the breach. The party returns to Anvil on foot, along the coast, with the shard and a cracked stone.
@@ -442,10 +457,10 @@ export default function Page() {
           </p>
         </RuleBox>
         <p>
-          Let the players interpret the last line. The purchase list from scenario 1 can help them. It records hundreds of parts made by the Dwemer, a vanished people of engineers, and delivered near Alinor. If they realize that the attack was a diversion, Serena confirms it. Otherwise, she asks them why the Thalmor would have sent twenty-five ships where five thieves were enough. She does not know what machine is being assembled there.
+          Let the players interpret the last line. The purchase list from scenario 1 can help them. It records hundreds of parts made by the Dwemer, a vanished people of engineers, and delivered near Alinor. If they realize that the attack was a diversion, Serena confirms it. Otherwise, she puts the question to them. “They sent twenty-five ships. Five thieves were enough. Why the others?” She does not know what machine is being assembled there.
         </p>
         <p>
-          She does know, however, that the Council in the capital will want to keep the stone. Its order will arrive around noon the next day, and she urges the characters to leave with the crate at dawn. In return, Caeso will move into the bastion, hire the workers, and report to her on everything that happens there. The secretary learns this at the same time as the party and asks only whether his room will have a window.
+          She does know, however, that the Council in the capital wants to keep the stone. The order is already on its way and will arrive around noon the next day. She therefore urges the characters to leave with the crate at dawn. In return, Caeso will move into the bastion, hire the workers, and report to her on everything that happens there. The secretary learns this at the same time as the party. “Excuse me. Will my room have a window?”
         </p>
 
         <BookHeading>The Arrest Warrant</BookHeading>

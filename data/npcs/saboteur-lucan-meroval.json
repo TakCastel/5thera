@@ -12,13 +12,13 @@
     "location": "Le chantier du navire, dans la cave du bastion"
   },
   "summary": "Lucan Meroval est le contrôleur des pièces sur le chantier du navire volant, au scénario 11, et le saboteur que les personnages doivent démasquer. Il espionne pour le Thalmor, la faction qui gouverne les Hauts-Elfes. Ses parents avaient assisté à l’incendie de la Cité impériale, il y a une soixantaine d’années, et leur récit l’a convaincu que l’Empire perdra la prochaine guerre et qu’une reddition rapide sauverait des milliers de vies.\n\nIl est apprécié de tous les ouvriers, dont il connaît les familles et auxquels il apporte le pain chaque matin. Sa bienveillance est sincère. La nuit, il endommage les outils et les pièces du navire afin d’en empêcher le départ.",
-  "appearance": "Lucan est un Impérial d’une quarantaine d’années, bien coiffé, au visage rond et rassurant. Sa chemise reste blanche au milieu de trente ouvriers couverts d’huile, ce dont tout le chantier plaisante. Il signe de la main droite, mais rattrape les objets de la gauche.",
+  "appearance": "Lucan est un Impérial d’une quarantaine d’années, bien coiffé, au visage rond et rassurant. Sa chemise reste blanche au milieu de quarante ouvriers couverts d’huile, ce dont tout le chantier plaisante. Il signe de la main droite, mais rattrape les objets de la gauche.",
   "personality": [
     "Prévenant et méticuleux",
     "Certain d’épargner des vies"
   ],
   "goals": [
-    "Empêcher le navire de décoller. Le Numidium, le géant de métal, avance vers la capitale, et Lucan estime que toute résistance ne ferait qu’augmenter le nombre des morts.",
+    "Mettre fin à la résistance de l’Empire. Lucan aurait voulu brûler le navire, mais Vaelor lui a ordonné de seulement l’endommager. Le Numidium, le géant de métal, avance vers la capitale, et Lucan estime que toute résistance ne ferait qu’augmenter le nombre des morts.",
     "Retrouver ensuite un emploi de bureau et des usagers à renseigner."
   ],
   "secrets": [
