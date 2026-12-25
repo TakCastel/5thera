@@ -17,7 +17,7 @@ export default function Page() {
     <ScenarioPage id="act-i/prison-escape">
       <BookSection title="Introduction">
         <p>
-          Ce scénario ouvre la campagne. Les personnages y sont prisonniers de Fort Brisegrès, une forteresse impériale isolée dans les montagnes, la nuit où des soldats hauts-elfes la prennent d’assaut. Ils doivent s’en échapper avant que l’incendie ne la fasse s’effondrer.
+          Ce scénario ouvre la campagne. Les personnages y sont prisonniers de Fort Brisegrès, une forteresse impériale isolée dans les montagnes, la nuit où des soldats hauts-elfes la prennent d’assaut. Les personnages doivent s’en échapper avant que l’incendie ne la fasse s’effondrer.
         </p>
         <p>
           La sortie est à leur portée dès les premières minutes, mais le fort leur offre plusieurs raisons de s’attarder. Leurs affaires sont enfermées à l’étage, un soldat blessé appelle à l’aide, et les documents que recherchent les assaillants se trouvent encore dans le bâtiment. Ce que les personnages choisissent de sauver cette nuit-là aura des conséquences pendant toute la campagne.
