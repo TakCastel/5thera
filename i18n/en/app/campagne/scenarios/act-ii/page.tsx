@@ -31,22 +31,22 @@ export default function Page() {
 
       <BookSection title="Overview">
         <p>
-          The characters have the map to the Hollow Brass, stolen from the High Elves in Act I, but do not know how to read it. They travel to the city to have it deciphered and learn there that the Thalmor, the faction that rules the High Elves, are preparing an expedition to the same ruin.
+          The characters have the map to the Hollow Brass, a Dwemer ruin, but they are unable to read it. They therefore head for the city to have it deciphered and learn there that the Thalmor, the faction that rules the High Elves, are preparing an expedition to the same ruin.
         </p>
         <p>
-          If they get there first, they discover beneath the mountain the plans for a ship capable of flying to the moon. Outside, mercenaries are waiting to take the plans from them.
+          If they get there first, they discover beneath the mountain the plans for a ship capable of flying to the moon. But mercenaries are waiting for them outside, determined to take those plans away.
         </p>
         <p>
-          This act is a race against the Thalmor. Each day spent gathering information or helping someone strengthens the characters, but also gives the enemy expedition another day. Make sure the players know this and decide for themselves when to leave.
+          This act is a race against the Thalmor. Each day the characters spend gathering information or helping someone makes them stronger, but it also gives the enemy expedition another day to prepare. Make sure the players know this, and let them choose when to leave.
         </p>
       </BookSection>
 
       <BookSection title="Background">
         <p>
-          The Dwemer, a people of engineers, had discovered a machine older than themselves on Masser, the great red moon: the Aetherius Pylon. In the Hollow Brass, they were building a ship to reach it and had already cut its key, a blue crystal the size of a thumb. They all disappeared at the same instant, in the middle of a working day. The key remained in the ruin, along with a metal tablet engraved with the route to the moon.
+          Thousands of years ago, the Dwemer, a people of engineers, discovered a machine older than themselves on Masser, the great red moon: the Aetherius Pylon. To reach it, they set about building a ship in the Hollow Brass. They had already cut the key to the Pylon, a blue crystal the size of a thumb, when they all disappeared at the same instant, in the middle of a working day. The key remained in the ruin, along with a metal tablet engraved with the route to the moon.
         </p>
         <p>
-          <Pnj slug="archmage-vaelion-sul">Archmage Vaelion Sul</Pnj>, the main villain of the campaign, wants to use this machine. He already has a flying ship but lacks the route and the key. The Thalmor are sending an expedition to the ruin to obtain them.
+          <Pnj slug="archmage-vaelion-sul">Archmage Vaelion Sul</Pnj>, the main villain of the campaign, wants to use the Pylon. He already has a flying ship but lacks the route and the key. The Thalmor are therefore sending an expedition to find them in the ruin.
         </p>
         <p>
           The Pylon should not be confused with the machine under construction near Alinor, the High Elves’ capital, which also comes up in this act. That machine is the Numidium, a metal giant. Vaelion needs both to rewrite the history of the world.
@@ -56,13 +56,13 @@ export default function Page() {
         </p>
         <BookHeading>The New Pursuers</BookHeading>
         <p>
-          Justiciar Larethil, who hunted the party in Act I, has been punished for her failure. The Thalmor have handed the matter over to two more discreet agents.
+          Justiciar Larethil, who hunted the party in Act I, has been punished for letting witnesses escape. The Thalmor have handed the matter over to two more discreet agents.
         </p>
         <p>
           <Pnj slug="agent-vaelor">The spy Vaelor</Pnj>, a young High Elf with impeccable manners, is responsible for finding the escapees. He questions innkeepers and merchants, takes notes, and waits for a character to slip up and use the wrong name. If he is wounded, he withdraws and reappears later. Do not confuse him with Vaelion, his master.
         </p>
         <p>
-          <Pnj slug="inquisitor-syllandil">Inquisitor Syllandil</Pnj>, a soft-spoken elf with white hair, is searching for Dwemer parts and for scholars able to read the inscriptions on them. He personally questions any characters who are arrested, then releases them and has them followed.
+          <Pnj slug="inquisitor-syllandil">Inquisitor Syllandil</Pnj>, a soft-spoken elf with white hair, is searching for Dwemer parts and for scholars able to read the inscriptions on them. If the characters are arrested, he questions them himself, then releases them and has them followed.
         </p>
       </BookSection>
 
@@ -79,7 +79,7 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Let the players answer. The man is a genuine peddler. He wishes them a safe journey, and his curiosity has no consequences. In the city, however, the characters will hear the same question from Thalmor informants.
+          Let the players answer. The man is nothing more than a talkative peddler. He wishes them a safe journey, and his curiosity has no consequences. In the city, however, Thalmor informants will ask them the same question.
         </p>
         <BookHeading>Wayrest or Sentinel</BookHeading>
         <p>
@@ -96,34 +96,34 @@ export default function Page() {
       <BookSection title="Course of the Act">
         <TitreScenario id="act-ii/city-of-paper-and-quiet-knives" />
         <p>
-          The party enters the city under false names. The contact is in hiding and must be won over before agreeing to examine the documents. From them, the contact concludes that an enormous machine is being built near Alinor and that the path to the Hollow Brass starts at an old stone marker, Milestone Seven.
+          The party enters the city under false names. The contact is in hiding and agrees to examine the documents only once the characters have earned some trust. From these papers, the contact concludes that an enormous machine is being built near Alinor and that the path to the Hollow Brass starts at an old stone marker, Milestone Seven.
         </p>
         <p>
-          The contact also mentions a secret meeting planned for the following evening. Characters who spy on it overhear Syllandil organizing the expedition to the ruin. Three shepherds sent ahead to find the entrance have not been heard from since.
+          The contact also tells the characters about a secret meeting planned for the following evening. If they go and spy on it, they overhear Syllandil organizing the expedition to the ruin. The inquisitor has already sent three shepherds to find the entrance, and none of them has been heard from since.
         </p>
         <TitreScenario id="act-ii/quiet-work-and-sharp-teeth" />
         <p>
-          No one in the city remembers where Milestone Seven stands. The contact shows the party three letters from people in the mountains who are asking for help. A hamlet is raided every night, guests at an inn are being robbed in their locked rooms, and shepherds are holding up a caravan below a pass to demand the return of three missing companions.
+          No one in the city remembers where Milestone Seven stands, but the people of the mountains may have seen it. The contact shows the party three letters in which they ask for help. A hamlet is raided every night, guests at an inn are being robbed in their locked rooms, and shepherds are holding up a caravan below a pass to demand the return of three missing companions.
         </p>
         <p>
-          Each of these problems leads to the milestone, and one is enough to move on. Resolving a second brings money, an item, or allies, but takes a day or two.
+          Each of these problems leads to the milestone, and resolving one is enough to move on. Resolving a second brings money, an item, or allies, but takes a day or two.
         </p>
         <TitreScenario id="act-ii/the-hollow-brass" />
         <p>
-          The machines of the Hollow Brass still work, and every room is protected by a mechanism. A patient party that figures out how it works can pass safely. A party that forces the doors makes noise and wakes metal guardians.
+          The machines of the Hollow Brass still work, and a mechanism protects every room. A patient party figures out how it works and passes safely. A party that forces the doors makes noise and wakes metal guardians.
         </p>
         <p>
-          The unfinished hull of the ship lies at the far end of the ruin, in its workshop. There the party can take the tablet, engraved with the plans and the route, along with the engineers’ journal and the small blue crystal. The crystal powers the entire ruin. Tearing it out without first shutting down the machines forces the characters to run for the exit.
+          The unfinished hull of the ship lies in the Dwemer workshop, at the far end of the ruin. There the party can take the tablet, engraved with the plans and the route, along with the engineers’ journal and the small blue crystal. The crystal powers the entire ruin. If the characters tear it out without first shutting down the machines, they have to run for the exit.
         </p>
         <TitreScenario id="act-ii/courtesy-of-steel" />
         <p>
-          <Pnj slug="mercenary-captain-cassian-vel">Captain Cassian Vel</Pnj> and his mercenaries are waiting for the party outside. They are to bring the tablet and the crystal to the Thalmor. Cassian alone knows that their orders also call for killing the witnesses. He wants to avoid bloodshed, but he needs to be paid.
+          <Pnj slug="mercenary-captain-cassian-vel">Captain Cassian Vel</Pnj> and his mercenaries are waiting for the party outside. The Thalmor have hired them to bring back the tablet and the crystal. The orders also call for killing the witnesses, but Cassian is the only one who knows it. He would rather no one died, but he needs the money.
         </p>
         <p>
-          The characters can fight, negotiate, or flee. If they lose either item, they have the night to take it back before Cassian delivers it to a Thalmor courier, at dawn, in a mountain inn.
+          The characters can fight, negotiate, or flee. If they lose the tablet or the crystal, they have the night to take it back. At dawn, in a mountain inn, Cassian will hand over what he has taken to a Thalmor courier.
         </p>
         <p>
-          The following evening, the party rejoins its contact and shows what it has found. Only the mages of the Imperial City, the capital of the Empire, can help build such a ship. The journey takes three weeks, and Act III begins on arrival.
+          The following evening, the party rejoins its contact and shows what it has found. Such a ship is beyond anything the city’s scholars know, and only the mages of the Imperial City, the capital of the Empire, can help build it. The journey takes three weeks, and Act III begins on arrival.
         </p>
       </BookSection>
 
@@ -178,7 +178,7 @@ export default function Page() {
             The DCs in this act range from 10 to 15, and a skill can reach 6.
           </p>
           <p>
-            After the flight of Act I, give the characters time to explore the city and meet its people. At first, the threat shows itself through the traces it leaves, such as an archive shelf emptied overnight or a craftsman who no longer dares to open his door.
+            The characters have been on the run for a long time. Let them explore the city and meet its people. At first, the threat shows itself through the traces it leaves: an archive shelf emptied overnight, or a craftsman who no longer dares to open his door.
           </p>
         </RuleBox>
         <RuleBox title="What the Characters Should Know by the End of the Act" label="Advice">

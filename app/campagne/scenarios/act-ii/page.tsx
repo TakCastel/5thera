@@ -31,22 +31,22 @@ export default function Page() {
 
       <BookSection title="Présentation">
         <p>
-          Les personnages possèdent la carte de l’Airain creux, volée aux Hauts-Elfes à l’acte I, mais ne savent pas la lire. Ils se rendent en ville pour la faire déchiffrer et y apprennent que le Thalmor, la faction qui gouverne les Hauts-Elfes, prépare une expédition vers la même ruine.
+          Les personnages possèdent la carte de l’Airain creux, une ruine dwemer, mais ils sont incapables de la lire. Ils gagnent donc la ville pour la faire déchiffrer et y apprennent que le Thalmor, la faction qui gouverne les Hauts-Elfes, prépare une expédition vers la même ruine.
         </p>
         <p>
-          S’ils y parviennent les premiers, ils découvrent sous la montagne les plans d’un navire capable de voler jusqu’à la lune. À la sortie, des mercenaires les attendent pour s’en emparer.
+          S’ils y arrivent les premiers, ils découvrent sous la montagne les plans d’un navire capable de voler jusqu’à la lune. Mais des mercenaires les attendent à la sortie, bien décidés à les leur prendre.
         </p>
         <p>
-          Cet acte est une course contre le Thalmor. Chaque jour consacré à se renseigner ou à aider quelqu’un renforce les personnages, mais donne aussi un jour de plus à l’expédition ennemie. Veillez à ce que les joueurs le sachent et décident eux-mêmes du moment du départ.
+          Cet acte est une course contre le Thalmor. Chaque jour que les personnages passent à se renseigner ou à aider quelqu’un les renforce, mais laisse aussi à l’expédition ennemie un jour de plus pour se préparer. Veillez à ce que les joueurs le sachent, et laissez-les choisir le moment du départ.
         </p>
       </BookSection>
 
       <BookSection title="Contexte">
         <p>
-          Les Dwemers, un peuple d’ingénieurs, avaient découvert sur Masser, la grande lune rouge, une machine plus ancienne qu’eux, le Pylône d’Aetherius. Ils construisaient dans l’Airain creux un navire pour l’atteindre et en avaient déjà taillé la clé, un cristal bleu gros comme un pouce. Ils ont tous disparu au même instant, au milieu d’une journée de travail. La clé est restée dans la ruine, avec une tablette de métal où est gravée la route de la lune.
+          Il y a des milliers d’années, les Dwemers, un peuple d’ingénieurs, ont découvert sur Masser, la grande lune rouge, une machine plus ancienne qu’eux, le Pylône d’Aetherius. Pour l’atteindre, ils ont entrepris de construire un navire dans l’Airain creux. Ils avaient déjà taillé la clé du Pylône, un cristal bleu gros comme un pouce, lorsqu’ils ont tous disparu au même instant, au milieu d’une journée de travail. La clé est restée dans la ruine, avec une tablette de métal où est gravée la route de la lune.
         </p>
         <p>
-          L’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, l’adversaire principal de la campagne, veut utiliser cette machine. Il possède déjà un navire volant, mais il lui manque la route et la clé. C’est pour les obtenir que le Thalmor envoie une expédition dans la ruine.
+          L’<Pnj slug="archmage-vaelion-sul">archimage Vaelion Sul</Pnj>, l’adversaire principal de la campagne, veut se servir du Pylône. Il possède déjà un navire volant, mais il lui manque la route et la clé. Le Thalmor envoie donc une expédition les chercher dans la ruine.
         </p>
         <p>
           Le Pylône ne doit pas être confondu avec la machine en construction près d’Alinor, la capitale des Hauts-Elfes, dont il est également question dans cet acte. Celle-ci est le Numidium, un géant de métal. Vaelion a besoin des deux pour réécrire l’histoire du monde.
@@ -56,13 +56,13 @@ export default function Page() {
         </p>
         <BookHeading>Les nouveaux poursuivants</BookHeading>
         <p>
-          La justicière Larethil, qui poursuivait le groupe à l’acte I, a été punie pour son échec. Le Thalmor a confié l’affaire à deux hommes plus discrets.
+          La justicière Larethil, qui poursuivait le groupe à l’acte I, a été punie pour avoir laissé fuir des témoins. Le Thalmor a confié l’affaire à deux hommes plus discrets.
         </p>
         <p>
           L’<Pnj slug="agent-vaelor">espion Vaelor</Pnj>, un jeune Haut-Elfe d’une grande politesse, est chargé de retrouver les évadés. Il interroge les aubergistes et les marchands, prend des notes et attend qu’un personnage se trompe de nom. S’il est blessé, il se retire et réapparaît plus tard. Ne le confondez pas avec Vaelion, son maître.
         </p>
         <p>
-          L’<Pnj slug="inquisitor-syllandil">inquisiteur Syllandil</Pnj>, un elfe aux cheveux blancs et à la voix douce, recherche des pièces dwemers et des savants capables d’en lire les inscriptions. Il interroge lui-même les personnages qui se font arrêter, puis les relâche et les fait suivre.
+          L’<Pnj slug="inquisitor-syllandil">inquisiteur Syllandil</Pnj>, un elfe aux cheveux blancs et à la voix douce, recherche des pièces dwemers et des savants capables d’en lire les inscriptions. Si les personnages se font arrêter, il les interroge lui-même, puis les relâche et les fait suivre.
         </p>
       </BookSection>
 
@@ -79,7 +79,7 @@ export default function Page() {
           </p>
         </ALire>
         <p>
-          Laissez les joueurs répondre. L’homme est un véritable colporteur. Il leur souhaite bonne route, et sa curiosité n’a aucune conséquence. Les personnages entendront toutefois la même question en ville, posée par des informateurs du Thalmor.
+          Laissez les joueurs répondre. L’homme n’est rien d’autre qu’un colporteur bavard. Il leur souhaite bonne route, et sa curiosité n’a aucune conséquence. En ville, en revanche, des informateurs du Thalmor leur poseront la même question.
         </p>
         <BookHeading>Haltevoie ou Sentinelle</BookHeading>
         <p>
@@ -96,34 +96,34 @@ export default function Page() {
       <BookSection title="Déroulement">
         <TitreScenario id="act-ii/city-of-paper-and-quiet-knives" />
         <p>
-          Le groupe entre en ville sous de faux noms. Le contact se cache, et il faut gagner sa confiance pour qu’il accepte d’examiner les documents. Il en déduit qu’une machine énorme est en construction près d’Alinor et que le chemin de l’Airain creux part d’une ancienne borne de pierre, la borne numéro sept.
+          Le groupe entre en ville sous de faux noms. Le contact se cache et n’accepte d’examiner les documents qu’une fois en confiance. Il en déduit qu’une machine énorme est en construction près d’Alinor, et que le chemin de l’Airain creux part d’une ancienne borne de pierre, la borne numéro sept.
         </p>
         <p>
-          Il signale aussi une réunion secrète prévue le lendemain soir. Les personnages qui l’espionnent surprennent Syllandil en train d’organiser l’expédition vers la ruine. Trois bergers envoyés en éclaireurs pour en trouver l’entrée n’ont plus donné signe de vie.
+          Il signale aussi aux personnages une réunion secrète prévue le lendemain soir. S’ils vont l’espionner, ils surprennent Syllandil en train d’organiser l’expédition vers la ruine. L’inquisiteur a déjà envoyé trois bergers en trouver l’entrée, et aucun d’eux n’a donné signe de vie depuis.
         </p>
         <TitreScenario id="act-ii/quiet-work-and-sharp-teeth" />
         <p>
-          Personne en ville ne connaît plus l’emplacement de la borne sept. Le contact montre au groupe trois lettres d’habitants de la montagne qui demandent de l’aide. Un hameau est pillé chaque nuit, les clients d’une auberge sont volés dans leurs chambres fermées à clé, et des bergers bloquent une caravane sous un col pour réclamer leurs trois disparus.
+          En ville, plus personne ne sait où se trouve la borne sept, mais les habitants de la montagne pourraient l’avoir vue. Le contact montre au groupe trois lettres dans lesquelles ils appellent à l’aide. Un hameau est pillé chaque nuit, des clients sont volés dans les chambres fermées à clé d’une auberge, et des bergers bloquent une caravane sous un col pour réclamer leurs trois disparus.
         </p>
         <p>
-          Chacune de ces affaires conduit à la borne, et une seule suffit pour poursuivre. En résoudre une deuxième rapporte de l’argent, un objet ou des alliés, mais coûte un jour ou deux.
+          Chacune de ces affaires conduit à la borne, et il suffit d’en résoudre une pour poursuivre. En résoudre une deuxième rapporte de l’argent, un objet ou des alliés, mais coûte un jour ou deux.
         </p>
         <TitreScenario id="act-ii/the-hollow-brass" />
         <p>
-          Les machines de l’Airain creux fonctionnent toujours, et chaque salle est défendue par un mécanisme. Un groupe patient qui en comprend le principe passe sans danger. Un groupe qui force les portes fait du bruit et réveille des gardiens de métal.
+          Les machines de l’Airain creux fonctionnent toujours, et un mécanisme défend chaque salle. Un groupe patient en comprend le principe et passe sans danger. Un groupe qui force les portes fait du bruit et réveille des gardiens de métal.
         </p>
         <p>
-          La coque inachevée du navire repose au fond de la ruine, dans son atelier. Le groupe peut y prendre la tablette, où sont gravés les plans et la route, le journal des ingénieurs et le petit cristal bleu. Ce cristal alimente toute la ruine. L’arracher sans avoir éteint les machines oblige les personnages à fuir jusqu’à la sortie.
+          La coque inachevée du navire repose dans l’atelier des Dwemers, au fond de la ruine. Le groupe peut y prendre la tablette, où sont gravés les plans et la route, le journal des ingénieurs et le petit cristal bleu. Ce cristal alimente toute la ruine. Si les personnages l’arrachent sans avoir éteint les machines, ils doivent fuir jusqu’à la sortie.
         </p>
         <TitreScenario id="act-ii/courtesy-of-steel" />
         <p>
-          Le <Pnj slug="mercenary-captain-cassian-vel">capitaine Cassian Vel</Pnj> et ses mercenaires attendent le groupe à l’extérieur. Ils doivent rapporter au Thalmor la tablette et le cristal. Cassian est le seul à savoir que l’ordre prévoit aussi de tuer les témoins. Il souhaite éviter toute effusion de sang, mais a besoin d’être payé.
+          Le <Pnj slug="mercenary-captain-cassian-vel">capitaine Cassian Vel</Pnj> et ses mercenaires attendent le groupe à l’extérieur. Le Thalmor les a engagés pour rapporter la tablette et le cristal. L’ordre prévoit aussi de tuer les témoins, mais Cassian est le seul à le savoir. Il préférerait que personne ne meure, mais il a besoin de la prime.
         </p>
         <p>
-          Les personnages peuvent se battre, négocier ou s’enfuir. S’ils perdent l’un des deux objets, ils ont la nuit pour le reprendre, avant que Cassian ne le remette à un messager du Thalmor, à l’aube, dans une auberge de montagne.
+          Les personnages peuvent se battre, négocier ou s’enfuir. S’ils perdent la tablette ou le cristal, ils ont la nuit pour les récupérer. À l’aube, dans une auberge de montagne, Cassian remettra son butin à un messager du Thalmor.
         </p>
         <p>
-          Le lendemain soir, le groupe retrouve son contact et lui montre ses découvertes. Seuls les mages de la Cité impériale, la capitale de l’Empire, peuvent aider à construire un tel navire. Le voyage dure trois semaines, et l’acte III commence à l’arrivée.
+          Le lendemain soir, le groupe retrouve son contact et lui montre ses découvertes. Un tel navire dépasse le savoir de la ville, et seuls les mages de la Cité impériale, la capitale de l’Empire, peuvent aider à le construire. Le voyage dure trois semaines, et l’acte III commence à l’arrivée.
         </p>
       </BookSection>
 
@@ -178,7 +178,7 @@ export default function Page() {
             Les DD de cet acte vont de 10 à 15, et une compétence peut atteindre 6.
           </p>
           <p>
-            Après la fuite de l’acte I, laissez aux personnages le temps d’explorer la ville et d’en rencontrer les habitants. La menace se manifeste d’abord par ses traces, comme une étagère d’archives vidée pendant la nuit ou un artisan qui n’ose plus ouvrir sa porte.
+            Les personnages sortent d’une longue fuite. Laissez-leur le temps d’explorer la ville et d’en rencontrer les habitants. La menace se manifeste d’abord par ses traces : une étagère d’archives vidée pendant la nuit, ou un artisan qui n’ose plus ouvrir sa porte.
           </p>
         </RuleBox>
         <RuleBox title="Ce que les personnages doivent savoir à la fin de l’acte" label="Conseil">

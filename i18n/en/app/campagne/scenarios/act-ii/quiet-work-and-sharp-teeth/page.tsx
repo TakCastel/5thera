@@ -19,7 +19,7 @@ export default function Page() {
           The characters have a map that leads to the Hollow Brass, an underground ruin built by the Dwemer, a people of engineers who vanished thousands of years ago. The path starts at Milestone Seven, an old road marker whose location no one in the city remembers. In this scenario, the party must find the milestone before the Thalmor, the faction that rules the High Elves, send their mercenaries to empty the ruin.
         </p>
         <p>
-          Three letters asking for help can lead them there. A hamlet is raided every night, the guests of an inn are robbed in their sleep, and shepherds are blocking a mountain pass. Any one of these jobs is enough to locate the milestone. Completing a second brings money, allies, or a useful item, but gives the Thalmor time to catch up. The characters will not be able to help everyone, and the people they turn down will come to see them before they leave.
+          Three letters asking for help can lead them there. A hamlet is raided every night, the guests of an inn are robbed in their sleep, and shepherds are blocking a mountain pass. Any one of these jobs is enough to locate the milestone. Completing a second brings money, allies, or a useful item, but gives the Thalmor time to catch up. The characters will not be able to help everyone, and those they leave to fend for themselves will cross their path before they set out.
         </p>
 
         <BookHeading>Background</BookHeading>
@@ -27,7 +27,7 @@ export default function Page() {
           The Thalmor are behind all three problems. They are secretly buying parts from Dwemer machines and having them dropped off by night at Milestone Seven, away from prying eyes. Once a week, a wagon collects them and carries them to the coast, where they are shipped to Alinor, the High Elf capital. The local people often walk past the milestone without recognizing it. Moss has grown over the number, and they call it “the goat stone” because they tether their animals to it.
         </p>
         <p>
-          The raiders at the hamlet are searching for a lockbox full of these parts on behalf of the Thalmor. The thief at the inn goes through travelers’ belongings on the orders of Inquisitor <Pnj slug="inquisitor-syllandil">Syllandil</Pnj>, who presided over the secret meeting in scenario 4 and holds her father’s debts. The shepherds, finally, want three of their own back. About ten days ago, the Thalmor paid these men to be the first to go down into the Hollow Brass and test its dangers, and they have not returned.
+          At the hamlet, raiders are searching for a lockbox full of these parts on behalf of the Thalmor. At the inn, a thief goes through travelers’ belongings on the orders of Inquisitor <Pnj slug="inquisitor-syllandil">Syllandil</Pnj>, who presided over the secret meeting in scenario 4. He bought up her father’s debts and uses them to control her. At the pass, finally, the shepherds want three of their own back. About ten days ago, the Thalmor paid these men to be the first to go down into the Hollow Brass and test its dangers. They have not returned.
         </p>
         <p>
           What the Thalmor want most from the depths of the ruin is <strong>the tablet</strong>, a metal plate engraved with the plans for an “aethernautic vessel,” a flying ship capable of leaving the world. The characters come across this term in each of the jobs, but learn what it means only on the eve of their departure (scene 5).
@@ -86,11 +86,11 @@ export default function Page() {
             The inn’s shutters are still closed. The innkeeper is mopping between the upturned benches, and a single iron lantern lights your table. The back of the room remains in shadow. You can just make out a small table where someone has left a full glass of wine.
           </p>
           <p>
-            Your contact’s eyes are red from a sleepless night. Three letters lie on the table, each held flat by a bowl. “The guard has received every one of these,” your contact says, pushing them toward you. “They sent no one.”
+            Your contact’s eyes are red from a sleepless night. Three letters are spread out on the table, each held flat by a bowl. “The guard received all three of these,” your contact says, pushing them toward you. “They sent no one.”
           </p>
         </ALire>
         <p>
-          Hand the letters to three different players and ask them to read them aloud. The first is from Mira Tilsen, the elder of the hamlet of Sheafdale. The second is from Bren Kastor, the owner of the Dark Lantern, who is listening to the conversation while he washes the floor. The third was sent by Ra’zzir, a Khajiit merchant the characters met in scenario 3, who speaks of himself in the third person.
+          Hand the letters to three different players and ask them to read them aloud. The first is from Mira Tilsen, the elder of the hamlet of Sheafdale. The second is from Bren Kastor, the owner of the Dark Lantern, who is listening to the conversation while he washes the floor. The third was sent by Ra’zzir, a Khajiit merchant the characters met in scenario 3. Like many Khajiit, he speaks of himself in the third person.
         </p>
         <ALire titre="Letter from Mira Tilsen, on wrapping paper">
           <p>
@@ -99,22 +99,22 @@ export default function Page() {
         </ALire>
         <ALire titre="Letter from Bren Kastor, stained with stew">
           <p>
-            “A thief is robbing my guests at night. He takes their purses and opens their mail. I lock the back door every evening and find it open every morning. Half my rooms are empty. Don’t send soldiers, they would scare off the rest. Bren Kastor.”
+            “A thief is robbing my guests at night. He takes their purses and opens their mail. I lock the back door every evening and find it open every morning. Half my rooms are empty. Send me someone discreet. If soldiers in uniform settle into my common room, the rest of my guests will leave. Bren Kastor.”
           </p>
         </ALire>
         <ALire titre="Letter from Ra’zzir, washed out by the rain">
           <p>
-            “Ra’zzir’s three wagons are stopped at the foot of a pass. Shepherds are blocking the road. They say that very polite strangers took three men from their village, and the men never came home. Since then, they aim their bows at every polite merchant. Ra’zzir will pay whoever gets him through.”
+            “Ra’zzir’s three wagons are stopped at the foot of a pass. Shepherds are blocking the road. They say that very polite strangers took three men from their village, and that the men never came home. Since then, they threaten every merchant who comes along with their bows. Ra’zzir will pay whoever gets him through.”
           </p>
         </ALire>
         <p>
-          The contact recognizes the methods of the Thalmor in all three accounts. Crates are known to go up toward the mountains regularly, and the contact assumes that they pass by Milestone Seven, so one of the three writers has probably seen it. The contact cannot say which job is the right one and has no one else to send.
+          The contact recognizes the methods of the Thalmor in all three accounts. Crates are known to go up toward the mountains regularly, and the contact assumes that they pass by Milestone Seven, so at least one of the three writers has probably seen it. The contact does not know which one, has no one else to send, and leaves the choice to the characters.
         </p>
         <p>
-          At this point, tell the players how much Head Start each job costs. If the party is thinking of splitting up, warn them of the risks as well, because they may face five armed men at the hamlet and five archers at the pass.
+          At this point, tell the players how much Head Start each job costs. If the party is thinking of splitting up, warn them of the risks as well: they may face five opponents at the hamlet and five archers at the pass.
         </p>
         <p>
-          If the characters take an interest in the glass of wine, Bren remembers serving it the night before but cannot say to whom. It was for the thief (scene 3).
+          If the characters take an interest in the glass of wine, Bren remembers serving it the night before, but not the guest who ordered it. The lapse makes him uneasy. The glass was for the thief (scene 3).
         </p>
 
         <BookHeading>If the Characters Refuse All Three Jobs</BookHeading>
@@ -128,7 +128,7 @@ export default function Page() {
           This hamlet of eleven families lives off its fields at the foot of the mountains. For the past week, its people have been locking themselves in at nightfall and leaving the harvest to rot where it stands. They believe they are under attack by draugr, the undead of the ancient tombs. Many of them are Redguards, whose people consider it sacrilege to strike the dead, so no one has fought back. On the fourth night, the Orsels, a farming couple, were strangled in their bed.
         </p>
         <p>
-          The supposed dead are five raiders with ash smeared on their faces. Last year, a buyer working for the Thalmor came to the hamlet looking for Dwemer objects, and a child showed him a cogwheel. The buyer never learned which house it came from, so the raiders are searching them one after another. The lockbox they want belongs to Odran Sel, the Orsels’ neighbor. His house is the last on the list, and they will visit it tonight.
+          The supposed dead are five raiders with ash smeared on their faces. Last year, a buyer working for the Thalmor came to the hamlet looking for Dwemer objects, and a child showed him a cogwheel. The buyer never learned which house it came from, so the raiders are searching them one after another. The lockbox they want belongs to Odran Sel, the Orsels’ neighbor. His house is the only one they have not yet visited, and they will come tonight.
         </p>
 
         <BookHeading>Arrival</BookHeading>
@@ -156,7 +156,7 @@ export default function Page() {
           These clues show that the attackers are living people in disguise, that they are looking for a hidden object, and that they are preparing to climb down into a deep hole. That hole is the great shaft of the Hollow Brass. Let the players reach these conclusions on their own.
         </p>
         <p>
-          A character who succeeds on a DC 11 Survival or Perception roll finds the tracks of five pairs of boots in the fields, coming from the nearby grove. They visited the houses in order, and only Odran’s has been spared. On a failure, the party cannot predict the next target, and the raiders surprise them during the night before they can prepare an ambush.
+          A character who succeeds on a DC 11 Survival or Perception roll finds the tracks of five pairs of boots in the fields, coming from the nearby grove. They go from house to house, and only Odran’s has been spared. On a failure, the party cannot predict the next target, and the raiders surprise them during the night before they can prepare an ambush.
         </p>
         <p>
           The characters can also prepare the ground. Near Wayrest, the wheat is tall enough to hide a person. Near Sentinel, the barley is too short, but a sluice gate can be opened to flood the field with water from the canal. The raiders get bogged down in it, and the party acts before them for the entire fight.
@@ -168,13 +168,16 @@ export default function Page() {
         </p>
         <Plan id="act-ii/quiet-work-and-sharp-teeth" cle="odran" />
         <p>
-          On the night of the murder, Odran heard everything through the wall and did nothing. He understood that the Orsels had died in his place. Consumed by shame, he avoids Mira and changes the subject as soon as anyone questions him. “I tried to believe it was their dog making that noise. The Orsels never had a dog.”
+          On the night of the murder, Odran heard everything through the wall and did nothing. He has since understood that the Orsels died in his place. Consumed by shame, he avoids Mira, and as soon as anyone questions him, he talks about the rain or the harvest.
         </p>
         <p>
-          A successful DC 12 Speech roll brings him to confess. He shows the lockbox and tells the characters about a ravine behind the grove. If they hide there, they have a +2 bonus to Stealth for the night. On a failure, he locks himself in his house. In the middle of the night, he panics and crosses the yard to move the lockbox, in full view of the party and the raiders.
+          A successful DC 12 Speech roll brings him to confess. “I told myself it was their dog, all that noise. They don’t have a dog, the Orsels.” He then shows the characters the lockbox and tells them about a ravine behind the grove. If they hide there, they have a +2 bonus to Stealth for the night.
         </p>
         <p>
-          Odran has not handed over the lockbox for fear that Mira will discover his secret. He asks the characters to say nothing to her and promises to give it to them the next day, once the raiders are gone.
+          On a failure, Odran locks himself in his house. In the middle of the night, he panics and crosses the yard to move the lockbox, in full view of the party and the raiders.
+        </p>
+        <p>
+          Odran would gladly have let the raiders have the lockbox, but the whole hamlet would then have known what they were after. He asks the characters to say nothing to Mira. In return, he lets them use the lockbox as bait tonight and promises to give it to them the next day, once the raiders are gone.
         </p>
 
         <BookHeading>Treasure</BookHeading>
@@ -184,7 +187,7 @@ export default function Page() {
 
         <BookHeading>The Raiders</BookHeading>
         <p>
-          In the middle of the night, five gray figures emerge from the grove and cross the field toward Odran’s house. Their leader, <Pnj slug="bandit-captain-ronvek">Ronvek</Pnj>, was thrown out of the Legion, the Empire’s army, for selling his fort’s grain. The draugr were his idea, meant to keep the villagers indoors so that no one would be hurt. One of his men, Skerr, strangled the Orsels all the same, and Ronvek is now as afraid of him as the villagers are. Characters hiding near the field hear him quietly order Skerr not to touch anyone this time.
+          In the middle of the night, five gray figures emerge from the grove and cross the field toward Odran’s house. Their leader, <Pnj slug="bandit-captain-ronvek">Ronvek</Pnj>, was thrown out of the Legion, the Empire’s army, for selling his fort’s grain. The draugr were his idea: the villagers would stay indoors, and no one would be hurt. One of his men, Skerr, strangled the Orsels all the same, and Ronvek is now as afraid of him as the villagers are. Characters hiding near the field hear him whisper to Skerr not to touch anyone this time.
         </p>
         <p>
           Setting an ambush requires a DC 12 group Stealth roll, with a +2 bonus if the characters have laid a trap or put out the lockbox as bait. On a success, each character’s first attack deals an extra 1d6 damage. On a failure, one of the raiders spots them and the fight begins without this advantage. Ronvek orders a retreat when two raiders are down, and he surrenders if his escape is cut off.
@@ -193,12 +196,12 @@ export default function Page() {
           A character can also call out to Ronvek and attempt a DC 13 Speech roll, with a +2 bonus if they accuse Skerr by name. On a success, Ronvek stops his men and agrees to negotiate. On a failure, Skerr throws himself at the nearest character, and the fight begins.
         </p>
         <p>
-          Finally, the party can let the raiders take the lockbox and follow them. Odran and his family must first be brought to safety at Mira’s house. Make this clear to the players. A single character then makes a DC 12 Stealth roll for the whole party. On a success, go to “Milestone Seven.” On a failure, the raiders turn around halfway there, and the characters must fight or negotiate.
+          Finally, the party can let the raiders take the lockbox and follow them. Odran and his family could then meet the same fate as the Orsels, and they must first be brought to safety at Mira’s house. Make this clear to the players. A single character then makes a DC 12 Stealth roll for the whole party. On a success, go to “Milestone Seven.” On a failure, the raiders turn around halfway there, and the characters must fight or negotiate.
         </p>
 
         <BookHeading>Negotiating with Ronvek</BookHeading>
         <p>
-          Ronvek, an exhausted man of about fifty, blames Skerr for the deaths of the Orsels. Skerr replies without remorse that the woman was going to scream and that his leader, who had stayed outside, knew perfectly well what had happened. If the characters ask Ronvek why he has kept Skerr with him, he admits in front of his men that he is afraid of him, because the two of them sleep side by side every night.
+          Ronvek, an exhausted man of about fifty, blames Skerr for the deaths of the Orsels. Skerr replies without remorse that the woman was going to scream and that his leader, who had stayed outside, knew perfectly well what was happening. If the characters ask Ronvek why he has kept this man with him, he admits in front of the whole gang that he did not dare send him away. The two of them sleep side by side every night, and he is afraid of him.
         </p>
         <p>
           He offers to hand over Skerr in exchange for his own freedom. If the characters accept, he also gives them his employer’s note, then leaves with his three other men. Without the lockbox, he does not dare show himself at the milestone, and he leaves the region. If the characters want to arrest the whole gang, Ronvek chooses to fight, because he knows the guard would hang him alongside Skerr.
@@ -214,10 +217,13 @@ export default function Page() {
 
         <BookHeading>Milestone Seven</BookHeading>
         <p>
-          If they are followed, the raiders walk for an hour in the dark and stop at a stone standing beside a path. A man dressed in gray is waiting for them there. He is a messenger for Vaelor, the young Thalmor spy tasked with finding the characters. He counts the cogwheels, pays Ronvek, and tells him that the only thing still missing is the vessel’s tablet, at the bottom of the great shaft. He then sets off alone for the city with the lockbox. The party has found the milestone without a fight and can still recover the lockbox and its brass rod by stopping the messenger.
+          If they are followed, the raiders walk for an hour in the dark and stop at a stone standing beside a path. A man dressed in gray is waiting for them there. He is a messenger for Vaelor, the young Thalmor spy tasked with finding the characters. He counts the cogwheels, pays Ronvek, and tells him that the only thing still missing is the vessel’s tablet, at the bottom of the great shaft.
         </p>
         <p>
-          The man in gray is a Thalmor soldier in plain clothes. If the five raiders are still there, they fight at his side. If the characters win, they take back the lockbox, but Vaelor notices that his messenger is missing, and Suspicion rises by 1.
+          The messenger then sets off alone for the city with the lockbox. The party has found the milestone without a fight and can still recover the lockbox and its brass rod by stopping him.
+        </p>
+        <p>
+          The man in gray is a Thalmor soldier in plain clothes. If the raiders are still there, they fight at his side. If the characters win, they take back the lockbox, but Vaelor notices that his messenger is missing, and Suspicion rises by 1.
         </p>
         <p>
           If the characters did not follow the raiders, they discover the milestone at dawn by backtracking along their trail. A seven is carved under the moss. The Thalmor’s wagon came by the day before and left nothing but packing wool and wheel tracks. The man in gray waited for the lockbox until the end of the night before setting off again. If Ronvek talked early enough, the party can still surprise him there.
@@ -225,13 +231,13 @@ export default function Page() {
 
         <RuleBox title="Ronvek’s Note" label="Handout">
           <p>
-            Ronvek carries this note on him, whether he is alive or dead. The seal shows three eagle feathers, like the one on the dossier, the documents stolen from the Thalmor that have made the characters wanted. A line connects the milestone to a “great shaft” by way of the mine road. On the back, Ronvek has written: “Tablet. Aethernautic vessel.”
+            Ronvek carries this note on him, whether he is alive or dead. The seal shows three eagle feathers, like the one on the dossier, the documents stolen from the Thalmor that have made the characters wanted. A sketch shows the milestone and the mine road, which connects it to a “great shaft.” On the back, Ronvek has written: “Tablet. Aethernautic vessel.”
           </p>
         </RuleBox>
 
         <BookHeading>Development</BookHeading>
         <p>
-          Once the raiders are gone, the priest of Arkay finally comes up to the hamlet to bury the Orsels. Odran has insisted on digging the grave. Mira thanks the characters, then asks them, in front of him, why the raiders went after a couple who owned nothing.
+          Once the raiders are gone, the priest of Arkay finally comes up to the hamlet to bury the Orsels. Odran has insisted on digging the grave. Mira thanks the characters, then asks them why the raiders went after a couple who owned nothing. A few steps away, Odran stops digging and waits for their answer.
         </p>
         <p>
           If the characters keep the secret, Mira does not press them, and Odran goes back to digging without daring to look up. If they reveal the truth, his neighbors turn away from him. He must leave the hamlet with his family before evening and asks the party to escort him to the city, where the contact finds him a job in a stable.
@@ -249,10 +255,13 @@ export default function Page() {
 
       <BookSection title="3. The Dark Lantern">
         <p>
-          <Pnj slug="innkeeper-bren-kastor">Bren Kastor</Pnj>, a former soldier, put all of his army pay into this inn, and the thefts are ruining it. He offers fifty septims, a room, and meals to whoever unmasks the thief. He insists that the guard be kept out of it and that he be the first to hear the culprit’s name, because he fears it is one of his regulars.
+          <Pnj slug="innkeeper-bren-kastor">Bren Kastor</Pnj>, a former soldier, put all of his army pay into this inn, and the thefts are ruining it. He offers fifty septims, a room, and meals to whoever unmasks the thief. He sets two conditions: the guard must be kept out of it, and he must be the first to hear the culprit’s name, because he fears it is one of his regulars.
         </p>
         <p>
-          The culprit is <Pnj slug="thief-kesta-rook">Kesta Rook</Pnj>, a young woman of twenty-two who sleeps in a secret cubbyhole under the stairs. She wears a magical brooch that wipes her face from people’s memories as soon as they look away. Every evening, Bren sets aside a bowl of soup for a shy girl he would be unable to describe. Kesta is searching the guests’ bags for the three sheets of the dossier, and she steals purses so that she will be taken for an ordinary thief. She plans to go through the characters’ belongings next.
+          The culprit is <Pnj slug="thief-kesta-rook">Kesta Rook</Pnj>, a young woman of twenty-two who sleeps in a secret cubbyhole under the stairs. She wears a magical brooch that wipes her face from people’s memories as soon as they look away. Every evening, Bren sets aside a bowl of soup for a shy girl whose features he can never quite recall.
+        </p>
+        <p>
+          Kesta is searching the guests’ bags for the three sheets of the dossier, and she steals purses so that she will be taken for an ordinary thief. She plans to go through the characters’ belongings next.
         </p>
 
         <BookHeading>The Investigation</BookHeading>
@@ -270,7 +279,7 @@ export default function Page() {
           A character who watches the room and succeeds on a DC 13 Perception roll notices that all of the guests walk around the small table without looking at it. A young woman in a hood is sitting there, eating her soup. On a failure, the character spots her only when she already has her hand in a bag, and the party has lost an item or a sheet of the dossier to her.
         </p>
         <p>
-          Examining the back door requires a DC 12 Perception or Lockpicking roll. On a success, the character finds a latch in the frame that makes a panel swing open. The cubbyhole behind it contains a blanket that is too short and a soup bowl. Kesta comes back to sleep there, and the characters only have to wait for her, with no further roll. On a failure, wet footprints stop in front of a wooden partition and tell the party nothing.
+          Examining the back door requires a DC 12 Perception or Lockpicking roll. On a success, the character finds a latch in the frame that makes a wooden panel swing open beneath the stairs. The cubbyhole behind it contains a blanket that is too short and a soup bowl. Kesta comes back to sleep there, and the characters only have to wait for her, with no further roll. On a failure, the character follows wet footprints that stop in front of a partition, without understanding where they lead.
         </p>
         <p>
           The characters can also set a trap for her by leaving a letter sticking out of a bag and saying the name of Ammar, the man who stole the dossier, loudly enough to be heard. Suspicion rises by 1, because a talkative guest repeats the name around the city. Kesta comes closer, which gives a +2 bonus to the Perception roll to notice her in the common room.
@@ -281,10 +290,13 @@ export default function Page() {
 
         <BookHeading>Kesta</BookHeading>
         <p>
-          If a character tries to grab her, Kesta flees over the rooftops. Catching her requires a DC 14 Athletics roll. If the characters speak to her gently and leave the way to the door clear, she stays and answers their questions. The first thing she wants to know is whether Bren has guessed. “He’s been putting bread in with my soup lately. I never asked for any.”
+          If the characters speak to Kesta gently and leave the way to the door clear, she stays and answers their questions. The first thing she wants to know is whether Bren has guessed. “He gives me bread with the soup now. I never asked for any. Do you think he knows it’s me?”
         </p>
         <p>
-          Her father died in debt, and Syllandil bought up what he owed. He treats her kindly and crosses out a line in his notebook for every piece of information she brings him, but she has seen him adding new ones at the bottom of the page. Ask the players whether their characters recognize the white-haired inquisitor from scenario 4.
+          If a character tries to grab her, Kesta flees over the rooftops. Catching her requires a DC 14 Athletics roll. On a success, she stops struggling and answers the characters’ questions as well. On a failure, go to “If Kesta Escapes.”
+        </p>
+        <p>
+          Her father died in debt, and Syllandil bought up what he owed. The inquisitor treats Kesta kindly and crosses out a line in his notebook for every piece of information she brings him. Even so, she has seen him adding new ones at the bottom of the page. Ask the players whether their characters recognize the white-haired elf from scenario 4.
         </p>
         <p>
           Syllandil is looking for the people who read the dossier. Kesta was hiding under the stairs when the contact showed the letters, and she realized that the characters were the ones he wants. She has not told Syllandil, because she is convinced that he will get rid of her on the day he finds them.
@@ -300,7 +312,7 @@ export default function Page() {
 
         <BookHeading>If Kesta Escapes</BookHeading>
         <p>
-          In the morning, Bren finds the cubbyhole open. Under the blanket, Kesta has left Syllandil’s page and whatever she stole from the party. She is running from Syllandil as much as from the characters, and she speaks to no one. The thefts stop without Bren learning why, and he pays only twenty-five septims.
+          In the morning, Bren finds the cubbyhole open. Under the blanket, Kesta has left Syllandil’s page and whatever she stole from the party. She is running from the inquisitor as much as from the characters, and she speaks to no one. The thefts stop, but Bren still does not know who was behind them, and he pays only twenty-five septims.
         </p>
 
         <BookHeading>Kesta’s Fate</BookHeading>
@@ -322,10 +334,13 @@ export default function Page() {
 
       <BookSection title="4. The Pass">
         <p>
-          <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj> is waiting for the characters in the inn’s courtyard, wearing an embroidered jacket and covered in dust. They met him in Leanwell, where he was looking for his mule. In Sentinel, he traveled with them from the village. In Wayrest, he has come for a new client.
+          <Pnj slug="caravan-master-razzir">Ra’zzir</Pnj> is waiting for the characters in the inn’s courtyard, wearing an embroidered jacket and covered in dust. He has left his wagons and drivers at the foot of the pass. The characters met him in Leanwell, where he was looking for his mule. In Sentinel, he traveled with them from the village. In Wayrest, he has come for a new client.
         </p>
         <p>
-          He offers thirty septims up front and another thirty once they are through the pass. He also reminds them politely that he has seen their faces on a wanted poster and has mentioned it to no one. He expects the same discretion about the reasons for his hurry. A client has in fact paid him generously to deliver a crate into the mountains, one he is not supposed to open. It is hidden in the third wagon, under sacks of pepper, and it belongs to the Thalmor.
+          He offers thirty septims up front and another thirty once they are through the pass. He also reminds them politely that he has seen their faces on a wanted poster and has mentioned it to no one. He hopes for the same discretion in return and would rather not say why he is in such a hurry.
+        </p>
+        <p>
+          A client has paid him generously to transport a crate he is not supposed to open. A man in gray will take delivery of it on the road, just beyond the pass. It is hidden in the third wagon, under sacks of pepper, and it belongs to the Thalmor.
         </p>
         <p>
           If Ra’zzir is dead or on bad terms with the party, his niece Zahrasha wrote the letter and is driving the wagons. She offers the same deal and takes his place throughout this scene.
@@ -333,13 +348,13 @@ export default function Page() {
 
         <BookHeading>The Crate</BookHeading>
         <p>
-          The climb takes a morning at the mules’ pace, and a wheel on the second wagon squeaks at every turn. At the last stop, a jolt shifts the sacks in the third wagon, and a smell of oil mingles with that of the pepper. Ask the players whether anyone goes to look.
+          The climb takes a morning at the mules’ pace, and a wheel on the second wagon squeaks at every turn. Shortly before the last stop, a jolt shifts the sacks in the third wagon, and a smell of oil mingles with that of the pepper. Ask the players whether anyone goes to look.
         </p>
         <p>
-          The crate bears the Thalmor’s seal, three eagle feathers, and holds Dwemer parts packed in wool. A label is nailed under the lid: “Deliver to Milestone Seven, beyond the pass, on the old mine road. Include the tablet of the aethernautic vessel as soon as it has been brought up from the great shaft. Final destination: Alinor.” The characters now know that the milestone is just beyond the pass.
+          The crate bears the Thalmor’s seal, three eagle feathers, and holds Dwemer parts packed in wool. A label is nailed under the lid for whoever takes over the shipment: “Deliver to Milestone Seven, beyond the pass, on the old mine road. Include the tablet of the aethernautic vessel as soon as it has been brought up from the great shaft. Final destination: Alinor.” The characters now know that the milestone is just beyond the pass.
         </p>
         <p>
-          Ra’zzir admits that he smelled the oil and looked no further, since that was what he was being paid for. If the characters reproach him for saying nothing, he is surprised, because they would have asked for more money.
+          Ra’zzir admits that he smelled the oil and looked no further, since he was being paid not to ask questions. If the characters reproach him for not warning them, he answers frankly that they would have asked for more money.
         </p>
         <p>
           A character can examine the parts with a DC 13 Lore (Dwemer) roll. On a success, they recognize knees and elbows that, put together, would form a metal man as tall as a tower. On a failure, one of the parts starts to hum and panics the mules. The noise carries all the way to the pass, and the shepherds’ leader will go straight to the third wagon.
@@ -351,24 +366,24 @@ export default function Page() {
             After one last bend, the road runs between two steep slopes and ends at a rockslide taller than a man. The stone is scarred with fresh pickaxe marks. The drivers set their brakes.
           </p>
           <p>
-            On the right-hand slope, five people wrapped in blankets are gathered around a dead fire. A woman with lips chapped by the cold stands up, a bow in her hand. “Not another step! I want the merchant down here, and the rest of you, show your faces.”
+            On the right-hand slope, five people wrapped in blankets are gathered around a dead fire. A woman with lips chapped by the cold stands up, a bow in her hand. “Stop right there! You, the merchant, get down from your wagon. And the rest of you, take off those hoods so I can see your faces.”
           </p>
         </ALire>
         <Plan id="act-ii/quiet-work-and-sharp-teeth" cle="col" />
         <p>
-          This woman leads the shepherds of the neighboring village. She is called Ysolde near Wayrest, where the pass is covered in heather and fog, and Hajar near Sentinel, where a dry wind carries voices a long way. Well-dressed strangers hired three men from her village as guides to the Hollow Brass, and the men disappeared. She started the rockslide and is waiting for those strangers to come back this way.
+          This woman leads the shepherds of the neighboring village. She is called Ysolde near Wayrest, where the pass is covered in heather and fog, and Hajar near Sentinel, where a dry wind carries voices a long way. Well-dressed strangers hired three men from her village and sent them into the Hollow Brass, and the men disappeared. She started the rockslide and is waiting for those strangers to come back this way.
         </p>
         <p>
-          She asks Ra’zzir whether he is working with them and demands that he open the wagons. The merchant claims to be carrying nothing but pepper, and his eyes beg the characters for help. The seal on the crate also appeared on the strangers’ papers. If the leader discovers it for herself, she will take the party for their accomplices.
+          She asks Ra’zzir whether he is working with them and demands that he open the wagons. The merchant swears that he is carrying nothing but pepper and looks to the characters for help. However, the strangers’ papers bore the same seal as the crate. If the leader discovers it for herself, she will take the party for their accomplices.
         </p>
         <p>
-          <strong>Handing over the crate.</strong> The leader clears the road and guides the characters to the milestone herself. The Thalmor try to find out who took their property, and Suspicion rises by 1. Ra’zzir, who has just lost a rich client, keeps the last thirty septims.
+          <strong>Handing over the crate.</strong> The leader clears the road and guides the characters to the milestone herself. The Thalmor try to find out who took their property, and Suspicion rises by 1. Ra’zzir has just lost a rich client and keeps the last thirty septims.
         </p>
         <p>
-          <strong>Promising to look for the missing men.</strong> A successful DC 13 Speech roll convinces the leader to let the wagons through. She keeps the crate as a pledge until the party returns, and Ra’zzir pays in full. If the roll fell short by 1 to 4 points, she also agrees, but the characters must clear the rocks by themselves, and it takes them all night. On a failure, she confiscates the third wagon and its cargo, and Ra’zzir pays only fifteen septims on arrival.
+          <strong>Promising to look for the missing men.</strong> A successful DC 13 Speech roll convinces the leader to let the wagons through. She keeps the crate as a pledge until the party returns, and Ra’zzir, who hopes to get it back, pays in full. If the roll fell short by 1 to 4 points, she also agrees, but the characters must clear the rocks by themselves, and it takes them all night. On a failure, she confiscates the third wagon and its cargo before letting the other two through, and Ra’zzir pays only fifteen septims on arrival.
         </p>
         <p>
-          <strong>Going around the roadblock.</strong> The leader is happy to let the wagons turn back, since all she wants is for no one to get through. The party can return at night by the goat trail, described below.
+          <strong>Going around the roadblock.</strong> The leader has no objection to the wagons turning back, since all she wants is for no one to get through. The party can return at night by the goat trail, described below.
         </p>
         <p>
           <strong>Forcing a way through.</strong> The five shepherds shoot their bows from behind large boulders, ten meters above the road. It takes one round of climbing to reach them for melee combat. They stop fighting at the first death on either side.
@@ -379,31 +394,31 @@ export default function Page() {
 
         <BookHeading>The Goat Trail</BookHeading>
         <p>
-          This trail leaves the road on the left, below the rockslide, and runs along a ravine. The wagons must be pushed along it by hand, without light, directly below the shepherds. The crossing requires a DC 12 group Survival roll. If the roll is missed, the squeaky wheel gives way and the second wagon falls into the ravine. The party gets through all the same, but Ra’zzir cuts his final payment to fifteen septims.
+          This trail leaves the road on the left, below the rockslide, and runs along a ravine. The wagons must be pushed along it by hand, without light, within earshot of the shepherds. The crossing requires a DC 12 group Survival roll. If the roll is missed, the squeaky wheel gives way and the second wagon falls into the ravine. The party gets through all the same, but Ra’zzir cuts his final payment to fifteen septims.
         </p>
         <p>
-          At the milestone, a man in gray takes delivery of the crate. He believes he is dealing with ordinary bodyguards, and Suspicion drops by 1. The parts are sent on to Alinor. If the characters would rather take the crate back from him, they face one Thalmor soldier in plain clothes. In that case, Suspicion rises by 1 instead of dropping, and Ra’zzir pays them nothing more.
+          A man in gray is waiting at the roadside, near a mossy stone that is none other than the milestone, and takes delivery of the crate. He believes he is dealing with ordinary bodyguards, and Suspicion drops by 1. The parts are sent on to Alinor. If the characters would rather take the crate back from him, they face one Thalmor soldier in plain clothes. In that case, Suspicion rises by 1 instead of dropping, and Ra’zzir pays them nothing more.
         </p>
 
         <BookHeading>If a Shepherd Dies</BookHeading>
         <p>
-          The other shepherds carry off the body and abandon the road. The crate is delivered to the man in gray, just as it is after the goat trail. In scenarios 6 and 7, the people of the pass refuse to help the party.
+          The other shepherds carry off the body and abandon the road, which the party can then clear. The crate is delivered to the man in gray, just as it is after the goat trail. In scenarios 6 and 7, the people of the pass refuse to help the party.
         </p>
 
         <BookHeading>If the Characters Are Defeated</BookHeading>
         <p>
-          The leader confiscates the crate, has the wounded treated, and shows them the way back. If the characters have not read the label, Ra’zzir tore it off in time and gives it to them. He keeps his last thirty septims.
+          The leader opens the crate and confiscates it, has the wounded treated, and shows them the way back. If the characters have not read the label, Ra’zzir had time to tear it off and gives it to them. He keeps his last thirty septims.
         </p>
 
         <BookHeading>If No One Opened the Crate</BookHeading>
         <p>
-          As he takes his leave, Ra’zzir gives the characters the label, because he does not want it found on him. It tells them where the milestone is.
+          When the shepherds’ leader or the man in gray lifts the lid to check the contents, Ra’zzir tears off the label and slips it into his sleeve. As he takes his leave, he hands it to the characters, because he does not want it found on him. It tells them where the milestone is.
         </p>
       </BookSection>
 
       <BookSection title="5. The Last Evening in the City">
         <p>
-          This scene begins when the characters know where the milestone is and decide to leave. The contact is waiting for them at the Dark Lantern, or at Nahla’s if Bren has thrown them out.
+          This scene begins when the characters know where the milestone is and decide to leave. The contact has arranged to meet them that evening at the Dark Lantern, or at Nahla’s if Bren has thrown them out.
         </p>
 
         <BookHeading>If the Party Leaves Without Returning to the City</BookHeading>
@@ -411,7 +426,7 @@ export default function Page() {
           The hamlet and the pass are both close to the milestone, and the characters may want to go there immediately. Let the players know that the contact is gathering equipment for them. If they stand by their choice, they regain 1 point of Head Start, and you go directly to the conclusion. They give up the contact’s gift and do not receive a visit from Riven.
         </p>
         <p>
-          In that case, Mira or the shepherds’ leader introduces them to their guide, Yara, and sends word to the contact. Yara knows that the main gate of the ruin is sealed and that the way in is through the shaft. The characters will not discover the meaning of “aethernautic vessel” until they reach the depths of the Hollow Brass. If Salim was keeping the dossier, he will bring it to them at the end of scenario 7.
+          In that case, Mira or the shepherds’ leader introduces them to their guide, Yara, and sends word to the contact. Yara knows that the main gate of the ruin is sealed and that the way in is through the shaft. At the start of scenario 6, she will tell them that the Thalmor want the plans for a ship, but they will not discover the meaning of “aethernautic vessel” until they reach the depths of the Hollow Brass. If Salim was keeping the dossier, he will bring it to them at the end of scenario 7.
         </p>
 
         <BookHeading>The Jobs They Turned Down</BookHeading>
@@ -419,34 +434,30 @@ export default function Page() {
           Before the contact arrives, one person comes to see the party for each job it did not take on. They ask for nothing, and it is too late to help them. The characters can talk to them, buy them a meal, or give them money.
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
-          <li>
-            <strong>The hamlet.</strong> Mira has come on foot to sell the Orsels’ dishes and pay for their burial. The raiders found the lockbox and broke Odran’s arm when he tried to stop them. They will not be back. Odran confessed everything to her the night before, and she does not know whether she will ever speak to him again.
-          </li>
+          <li><strong>The hamlet.</strong> Mira has come on foot to sell the Orsels’ dishes and pay for their burial. The raiders found the lockbox and broke Odran’s arm when he tried to stop them. They will not be back. Odran confessed everything to Mira the night before, and she does not know whether she will ever speak to him again.</li>
           <li>
             <strong>The inn.</strong> Bren sets soup and bread on the small table in the back, then takes them away cold. Syllandil has sent Kesta to another establishment, and the thefts have stopped. Bren asks the characters whether the shy girl ever spoke to them.
           </li>
-          <li>
-            <strong>The pass.</strong> Ra’zzir took the trail by night and lost a wagon in the ravine, but he delivered his crate. He buys drinks for the whole room. He says that the shepherds have run out of firewood and that he left them a little of his.
-          </li>
+          <li><strong>The pass.</strong> Ra’zzir took the trail by night and lost a wagon in the ravine, but he delivered his crate. He buys drinks for the whole room. He says that the shepherds up there had run out of wood for their fire and that he left them a little of his.</li>
         </ul>
 
         <BookHeading>The Aethernautic Vessel</BookHeading>
         <ALire>
           <p>
-            The last guests have gone up to bed. A large map covered in pencil lines is spread out beneath the iron lantern, with a tea stain in the middle of the sea. Your contact sets a pebble at the foot of the mountains, on a road that has almost faded away.
+            The last guests have gone up to bed. An iron lantern lights a large map covered in pencil lines, with a tea stain in the middle of the sea. Your contact sets a pebble at the foot of the mountains, on a road that has almost faded away.
           </p>
           <p>
-            “The milestone is here, less than a day’s walk away.” Your contact pulls the lamp closer. “Show me what you’ve brought back.”
+            “The milestone is here, less than a day’s walk away.” Your contact pulls the lantern closer. “Show me what you’ve brought back.”
           </p>
         </ALire>
         <p>
-          Let the players present Syllandil’s page, Ronvek’s note, or the label from the crate. If they have none of these documents, the contact has come across the words “aethernautic vessel” in the margin of an old map. The contact explains that this is a flying ship designed to cross the Void, the black expanse that separates the world from the others, and then answers the characters’ questions.
+          Let the players present Syllandil’s page, Ronvek’s note, or the label from the crate. If they have none of these documents, the contact has come across the words “aethernautic vessel” in the margin of an old map. The contact explains to the characters that this is a flying ship designed to cross the Void, the black expanse that separates the world from the others, and then answers their questions.
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
           <li><strong>Whether such ships exist.</strong> The Empire once had some, then gave them up because they consumed too much magic.</li>
           <li><strong>What the Thalmor intend.</strong> The contact does not know. All the contact can say is that the Thalmor have already killed for this tablet, and that the party should find it first.</li>
           <li><strong>The route.</strong> The ruin is two days’ walk due north, by way of the milestone and then the mine road. Since the main gate is sealed, the only way in is down the shaft. The contact has hired a guide of few words, Yara.</li>
-          <li><strong>The parts in Ra’zzir’s crate.</strong> Knees and elbows have no place on a ship. The contact suspects a link with the Thalmor’s great construction site near Alinor. This is correct, since the Thalmor are rebuilding a metal giant there, but do not confirm anything to the players.</li>
+          <li><strong>The parts in Ra’zzir’s crate.</strong> Knees and elbows have no place on a ship. The contact believes they are meant for the Thalmor’s great construction site near Alinor. This is correct, since the Thalmor are rebuilding a metal giant there, but do not confirm anything to the players.</li>
         </ul>
 
         <BookHeading>Treasure</BookHeading>
@@ -462,7 +473,7 @@ export default function Page() {
 
         <BookHeading>Riven Sloane’s Debt</BookHeading>
         <p>
-          Play this passage only if the forger <Pnj slug="riven-sloane">Riven Sloane</Pnj>, who made a fake wanted poster for the party in scenario 3, is still owed a favor in return. He sits down at the table and asks for a name. Last winter, he delivered crates marked with three feathers. His partner, Tobin, opened one and was killed for it. Riven promised Tobin’s wife that he would find out who was running those deliveries. He does not yet know what he will do after that.
+          Play this passage only if the characters still owe a favor to the forger <Pnj slug="riven-sloane">Riven Sloane</Pnj>, who made a fake wanted poster for them in scenario 3. He sits down at their table and asks for a name. Last winter, he delivered crates marked with three feathers. His partner, Tobin, opened one and was killed for it. Riven promised Tobin’s wife that he would find out who was running those deliveries. He does not yet know what he will do with the answer.
         </p>
         <p>
           The answer is Syllandil. If the characters give it to him, their debt is paid. Riven is careless in pursuing the matter, however, and Suspicion rises by 1 because the Thalmor wonder who informed him.
@@ -484,7 +495,7 @@ export default function Page() {
           The characters go up to bed. What happens next depends on their Suspicion.
         </p>
         <p>
-          <strong>2 or lower.</strong> Pip comes to say goodbye. A man paid him to find out which gate they would leave by, and he answered the north gate. He advises them to go out by the south. No one sees them leave the city.
+          <strong>2 or lower.</strong> Pip comes to say goodbye. A man paid him to find out which gate they would leave by, and he answered the north gate. He therefore advises them to go out by the south. No one sees them leave the city.
         </p>
         <p>
           <strong>3 to 5.</strong> A man they already passed that morning watches their window, then walks off to describe the characters to Vaelor. In scenario 7, the mercenary captain will recognize them on sight.
