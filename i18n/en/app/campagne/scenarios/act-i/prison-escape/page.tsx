@@ -146,7 +146,7 @@ export default function Page() {
 
         <RuleBox title="The Dossier" label="Handout">
           <p>
-            This leather case is closed with a wax seal showing three feathers around an eye, the secret emblem of the Thalmor. It contains three documents.
+            This leather case is closed with a wax seal showing three eagle feathers, the secret emblem of the Thalmor. It contains three documents.
           </p>
           <p>
             <strong>A list of purchases.</strong> It itemizes hundreds of parts from ancient machines, all delivered to a construction site near Alinor, the capital of the High Elves.

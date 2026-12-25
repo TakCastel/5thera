@@ -393,7 +393,7 @@ export default function Page() {
         </p>
         <BookHeading>Fabriquer le dossier</BookHeading>
         <p>
-          Le dossier d’Ammar circule entre les personnages pendant plusieurs séances et se prête bien à la fabrication d’un accessoire. Il suffit de trois feuilles, d’une enveloppe et d’un cachet de cire représentant trois plumes autour d’un œil. Cet emblème est celui des complices de Vaelion au sein du Thalmor. Il réapparaît sur des caisses, des lettres et un avis de recherche. N’en expliquez pas le sens avant qu’un joueur ne le reconnaisse.
+          Le dossier d’Ammar circule entre les personnages pendant plusieurs séances et se prête bien à la fabrication d’un accessoire. Il suffit de trois feuilles, d’une enveloppe et d’un cachet de cire représentant trois plumes d’aigle. Cet emblème est celui des complices de Vaelion au sein du Thalmor. Il réapparaît sur des caisses, des lettres et un avis de recherche. N’en expliquez pas le sens avant qu’un joueur ne le reconnaisse.
         </p>
       </BookSection>
 

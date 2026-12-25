@@ -225,7 +225,7 @@ export default function Page() {
 
         <RuleBox title="Le billet de Ronvek" label="Document">
           <p>
-            Ronvek porte ce billet sur lui, qu’il soit vivant ou mort. Le cachet représente trois plumes autour d’un œil, comme celui du dossier, les documents volés au Thalmor qui valent aux personnages d’être recherchés. Un trait y relie la borne à un « grand puits » par le chemin des mines. Au dos, Ronvek a noté : « Tablette. Vaisseau éthernautique. »
+            Ronvek porte ce billet sur lui, qu’il soit vivant ou mort. Le cachet représente trois plumes d’aigle, comme celui du dossier, les documents volés au Thalmor qui valent aux personnages d’être recherchés. Un trait y relie la borne à un « grand puits » par le chemin des mines. Au dos, Ronvek a noté : « Tablette. Vaisseau éthernautique. »
           </p>
         </RuleBox>
 
@@ -336,7 +336,7 @@ export default function Page() {
           La montée dure une matinée, au pas des mules, et la roue du deuxième chariot grince à chaque tour. À la dernière halte, un cahot déplace les sacs du troisième, et une odeur d’huile se mêle à celle du poivre. Demandez aux joueurs si quelqu’un va voir.
         </p>
         <p>
-          La caisse porte le cachet du Thalmor, trois plumes autour d’un œil, et contient des pièces dwemers emballées dans de la laine. Une étiquette est clouée sous le couvercle : « Livrer à la borne sept, passé le col, sur le vieux chemin des mines. Joindre la tablette du vaisseau éthernautique dès qu’elle sera sortie du grand puits. Destination finale : Alinor. » Les personnages savent désormais que la borne se trouve juste après le col.
+          La caisse porte le cachet du Thalmor, trois plumes d’aigle, et contient des pièces dwemers emballées dans de la laine. Une étiquette est clouée sous le couvercle : « Livrer à la borne sept, passé le col, sur le vieux chemin des mines. Joindre la tablette du vaisseau éthernautique dès qu’elle sera sortie du grand puits. Destination finale : Alinor. » Les personnages savent désormais que la borne se trouve juste après le col.
         </p>
         <p>
           Ra’zzir reconnaît avoir senti l’huile et n’avoir pas cherché plus loin, puisqu’il était payé pour cela. Si on lui reproche son silence, il s’en étonne, car les personnages auraient alors exigé davantage.

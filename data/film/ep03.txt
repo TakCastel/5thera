@@ -110,13 +110,13 @@ That’s very good. That’s really very good.
 > Medium close-up, static, at child height. {JOSS}, beside a notice board in {LEANWELL}, follows the lines of a poster with one finger, reading loudly and badly. White hazy light, breadcrumbs on his chin, total seriousness.
 
 @JOSS
-“Two hun-dred sep-tims. Thieves and ar... ars... For whoever brings them to...” There’s no name. There’s only a bird’s eye.
+“Two hun-dred sep-tims. Thieves and ar... ars... For whoever brings them to...” There’s no name. There’s only some feathers.
 
 [Medium close-up, static, 9s] Ilmiril bends to look at the seal.
 > Medium close-up, static. {ILMIRIL_CLOAK}, by a notice board in {LEANWELL}, bends to a wax seal at the bottom of the sheet and does not touch it. White hazy light, hood up, a professional interest she does not enjoy.
 
 @ILMIRIL
-Three feathers, and an eye. It’s the same as on the case. That’s so their own people will know who’s paying.
+Three feathers. Eagle feathers. It’s the same as on the case. That’s so their own people will know who’s paying.
 
 [Medium close-up, static, 7s] Titus has noticed the man against the wall.
 > Medium close-up, static. {TITUS_BOOTS}, by the well in {LEANWELL}, dries his face on his arm and watches a man on the other side of the square. White hazy light, wet face, eyes going round the square.
@@ -1051,8 +1051,8 @@ Keld. Have you got a light there? Bring it here.
 [Medium close-up, static, 6s] Elyndor looks at the case the way one looks at an old friend.
 > Medium close-up, static. {ELYNDOR_MERCHANT}, by the notice board in {LEANWELL_NIGHT}, sees something behind the torches and his hand lets go of the poster. Torchlight on a brand-new coat, dust haze, a smile looking for a new part to play.
 
-[Close-up, static, 6s] The seal on the poster. The seal on the case. Three feathers, and an eye.
-> Close-up, static. Side by side in torchlight in {LEANWELL_NIGHT}, a broken wax seal on a leather case is held next to the same wax seal on a paper poster, three feathers round an eye. Red wax shining, dust drifting across, two things that match exactly.
+[Close-up, static, 6s] The seal on the poster. The seal on the case. The same three feathers.
+> Close-up, static. Side by side in torchlight in {LEANWELL_NIGHT}, a broken wax seal on a leather case is held next to the same wax seal on a paper poster, three eagle feathers. Red wax shining, dust drifting across, two things that match exactly.
 
 [Medium close-up, static, 8s] Keld looks at one, and at the other. He has known for a while.
 > Medium close-up, static. {KELD}, under a bronze bell in {LEANWELL_NIGHT}, looks from one side to the other without surprise, his jaw set. Torchlight, dust, a hand already on the rope.

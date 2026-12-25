@@ -41,7 +41,7 @@ export default function Page() {
           The dossier is a flat leather case containing three documents stolen from the Thalmor by <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, a merchant’s bookkeeper. Ammar turned them over to the Empire, which covered up the matter for fear of a war and locked him in Fort Breakstone along with his evidence.
         </p>
         <p>
-          The case is closed with a wax seal showing three feathers around an eye, the secret mark of the Numidium construction site. Draw this symbol for the players the first time it appears, because it later turns up on a wanted poster, on crates, and on a ring.
+          The case is closed with a wax seal showing three eagle feathers, the secret mark of the Numidium construction site. Draw this symbol for the players the first time it appears, because it later turns up on a wanted poster, on crates, and on a ring.
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
           <li><strong>The purchase list</strong> records hundreds of Dwemer parts delivered near Alinor, the High Elves’ capital.</li>

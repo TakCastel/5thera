@@ -32,7 +32,7 @@
     "Si un éclaireur ennemi vient fouiller le sanctuaire, elle lui met dans les mains la bassine d’un malade et le traite comme un aide. Il repart aussitôt."
   ],
   "hooks": [
-    "L’un des caravaniers parle dans son délire de caisses marquées de trois plumes autour d’un œil, l’emblème secret du Thalmor. Un personnage qui se tient près de lui peut l’entendre.",
+    "L’un des caravaniers parle dans son délire de caisses marquées de trois plumes d’aigle, l’emblème secret du Thalmor. Un personnage qui se tient près de lui peut l’entendre.",
     "Au départ du groupe, elle lui confie des remèdes et une lettre pour Maren, une guérisseuse établie dans la grande ville de l’acte II."
   ],
   "connections": [

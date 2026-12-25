@@ -682,7 +682,7 @@ That’s not pepper.
 @RA’ZZIR
 It is pepper on the top.
 
-[Medium shot, static, 6s] Dro’zhan pulls a sack aside. Under it is a crate, and on the crate a wax seal, three feathers round an eye.
+[Medium shot, static, 6s] Dro’zhan pulls a sack aside. Under it is a crate, and on the crate a wax seal, three eagle feathers.
 > Medium shot, static. {DROZHAN} drags a sack aside and uncovers a wooden crate sealed with dark red wax, and goes still. Set in {PASS_WAGON}. Amber canvas light, charcoal glow, the wagon rocking.
 
 [Medium close-up, static, 9s] Dro’zhan’s fur has risen along his neck.
@@ -748,7 +748,7 @@ They said please and thank you. They had clean boots. They took three of ours to
 > Medium close-up, static. {YSOLDE} speaks with a flat, weary face over her drawn arrow, her arms shaking. Set in {PASS}. White fog behind, cracked lips, a bow that has been drawn too long. Shallow focus, small natural movements, eyes doing most of the work.
 
 @YSOLDE
-They had a paper with a mark on it. Three feathers and an eye. Have you got anything with that on it?
+They had a paper with a mark on it. Three eagle feathers. Have you got anything with that on it?
 
 [Medium close-up, static, 5s] Ra’zzir opens his mouth, and his eyes slide sideways to Dro’zhan.
 > Medium close-up, static. {RAZZIR} opens his mouth to lie, his eyes sliding sideways to beg somebody for help. Set in {PASS}. White fog behind, breath, everyone tired of being afraid. The camera does not move, the face slightly off center.

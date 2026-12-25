@@ -225,7 +225,7 @@ export default function Page() {
 
         <RuleBox title="Ronvek’s Note" label="Handout">
           <p>
-            Ronvek carries this note on him, whether he is alive or dead. The seal shows three feathers around an eye, like the one on the dossier, the documents stolen from the Thalmor that have made the characters wanted. A line connects the milestone to a “great shaft” by way of the mine road. On the back, Ronvek has written: “Tablet. Aethernautic vessel.”
+            Ronvek carries this note on him, whether he is alive or dead. The seal shows three eagle feathers, like the one on the dossier, the documents stolen from the Thalmor that have made the characters wanted. A line connects the milestone to a “great shaft” by way of the mine road. On the back, Ronvek has written: “Tablet. Aethernautic vessel.”
           </p>
         </RuleBox>
 
@@ -336,7 +336,7 @@ export default function Page() {
           The climb takes a morning at the mules’ pace, and a wheel on the second wagon squeaks at every turn. At the last stop, a jolt shifts the sacks in the third wagon, and a smell of oil mingles with that of the pepper. Ask the players whether anyone goes to look.
         </p>
         <p>
-          The crate bears the Thalmor’s seal, three feathers around an eye, and holds Dwemer parts packed in wool. A label is nailed under the lid: “Deliver to Milestone Seven, beyond the pass, on the old mine road. Include the tablet of the aethernautic vessel as soon as it has been brought up from the great shaft. Final destination: Alinor.” The characters now know that the milestone is just beyond the pass.
+          The crate bears the Thalmor’s seal, three eagle feathers, and holds Dwemer parts packed in wool. A label is nailed under the lid: “Deliver to Milestone Seven, beyond the pass, on the old mine road. Include the tablet of the aethernautic vessel as soon as it has been brought up from the great shaft. Final destination: Alinor.” The characters now know that the milestone is just beyond the pass.
         </p>
         <p>
           Ra’zzir admits that he smelled the oil and looked no further, since that was what he was being paid for. If the characters reproach him for saying nothing, he is surprised, because they would have asked for more money.

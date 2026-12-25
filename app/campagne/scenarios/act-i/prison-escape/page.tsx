@@ -166,7 +166,7 @@ export default function Page() {
 
         <RuleBox title="Le dossier" label="Document">
           <p>
-            Cet étui de cuir est fermé par un cachet de cire qui représente trois plumes autour d’un œil, l’emblème secret du Thalmor. Il contient trois documents.
+            Cet étui de cuir est fermé par un cachet de cire qui représente trois plumes d’aigle, l’emblème secret du Thalmor. Il contient trois documents.
           </p>
           <p>
             <strong>Une liste d’achats.</strong> Elle recense des centaines de pièces de machines anciennes, toutes livrées sur un chantier proche d’Alinor, la capitale des Hauts-Elfes.

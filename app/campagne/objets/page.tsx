@@ -41,7 +41,7 @@ export default function Page() {
           Le dossier est un étui de cuir plat qui contient trois documents volés au Thalmor par <Pnj slug="ammar-al-rihad">Ammar al-Rihad</Pnj>, le comptable d’un marchand. Ammar les a remis à l’Empire, qui a étouffé l’affaire par crainte d’une guerre et l’a enfermé à Fort Brisegrès avec ses preuves.
         </p>
         <p>
-          L’étui est fermé par un cachet de cire représentant trois plumes autour d’un œil, la marque secrète du chantier du Numidium. Dessinez ce symbole pour les joueurs dès sa première apparition, car il figure ensuite sur un avis de recherche, sur des caisses et sur une bague.
+          L’étui est fermé par un cachet de cire représentant trois plumes d’aigle, la marque secrète du chantier du Numidium. Dessinez ce symbole pour les joueurs dès sa première apparition, car il figure ensuite sur un avis de recherche, sur des caisses et sur une bague.
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6">
           <li><strong>La liste d’achats</strong> recense des centaines de pièces dwemers livrées près d’Alinor, la capitale des Hauts-Elfes.</li>

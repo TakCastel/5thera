@@ -959,7 +959,7 @@ Al-Rihad. With a small a.
 @CELINNE
 It’s what bookkeepers do. You split it, and each one keeps his half, so nobody can say later that it was a different sum.
 
-[Medium shot, static, 6s] Titus puts the leather case on the table. Celinne sees the seal, three feathers round an eye. She gets up and locks the door.
+[Medium shot, static, 6s] Titus puts the leather case on the table. Celinne sees the seal, three eagle feathers. She gets up and locks the door.
 > Medium shot, static. {CELINNE} stands up from the table, where {CASE} lies by the candle, and turns the key in the door. Set in {NAHLA_SHOP}. One candle, upright and buttoned to the chin, holding on to good manners.
 
 [Close-up, slow push in, 7s] Celinne reads. She turns a page, goes back, and turns it again. Her lips move with the figures.

@@ -153,7 +153,7 @@ export default function Page() {
           Interrogé sur ses ordres ou sur le sort réservé au groupe, il affirme que personne ne sera tué, puis demande avec inquiétude si les personnages ont entendu dire le contraire. Sa main se porte alors vers la poche de sa veste. Décrivez ce geste sans demander de jet, et répétez-le chaque fois qu’il est question de ses ordres ou de témoins.
         </p>
         <p>
-          Cassian porte également une lourde bague représentant un œil entouré de trois plumes, l’emblème qui figure sur le cachet du dossier d’Ammar. Le Thalmor la lui a prêtée pour asseoir son autorité. Si un personnage nomme le Thalmor devant lui, il rougit et dissimule sa main. Le groupe bénéficie d’un bonus de +2 à son premier jet de Discours contre lui.
+          Cassian porte également une lourde bague représentant trois plumes d’aigle, l’emblème qui figure sur le cachet du dossier d’Ammar. Le Thalmor la lui a prêtée pour asseoir son autorité. Si un personnage nomme le Thalmor devant lui, il rougit et dissimule sa main. Le groupe bénéficie d’un bonus de +2 à son premier jet de Discours contre lui.
         </p>
         <p>
           Si Yara est prisonnière, Cassian annonce qu’elle a mangé et qu’elle repartira avec les personnages. Ses paroles peuvent passer pour une menace, mais il est de bonne foi et la libère même après un combat.

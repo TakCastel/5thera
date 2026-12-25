@@ -1145,7 +1145,7 @@ You said four. You could have told him where we were. I owe you one.
 They lent me that. To make people listen.
 
 [Close-up on hands, static, 5s] A silver ring goes into the snow and leaves a small neat hole.
-> Close-up on hands, static. The fingers of {CASSIAN} open, and a silver ring with three feathers round an eye drops into deep snow, leaving a small dark hole. {WAY_STATION}, starlight, no ceremony.
+> Close-up on hands, static. The fingers of {CASSIAN} open, and a silver ring with three eagle feathers drops into deep snow, leaving a small dark hole. {WAY_STATION}, starlight, no ceremony.
 
 [Medium shot, static, 5s] Ilmiril comes across the yard, being pulled along by an animal much stronger than she is.
 > Medium shot, static. {ILMIRIL}, holding a mule by the halter in {WAY_STATION}, comes across the yard, being pulled along by an animal much stronger than she is. Starlight on snow, animal breath round her, stiff and unaccustomed.

@@ -137,7 +137,7 @@ export default function Page() {
             L’avis promet deux cents septims pour la capture des « voleurs et incendiaires » de Fort Brisegrès, une somme que personne au village n’a jamais tenue entre ses mains. Pour toucher la prime, il faut laisser à l’auberge un message destiné à des « marchands de passage ». L’aubergiste n’a pas été prévenue.
           </p>
           <p>
-            Le nom du Thalmor n’apparaît nulle part, car les villageois auraient aussitôt arraché la feuille. Larethil y a seulement apposé, à l’intention de ses hommes, un cachet de cire qui représente trois plumes autour d’un œil. C’est le même que sur le dossier, et il trahit l’origine de la prime. Décrivez-le avec précision aux joueurs.
+            Le nom du Thalmor n’apparaît nulle part, car les villageois auraient aussitôt arraché la feuille. Larethil y a seulement apposé, à l’intention de ses hommes, un cachet de cire qui représente trois plumes d’aigle. C’est le même que sur le dossier, et il trahit l’origine de la prime. Décrivez-le avec précision aux joueurs.
           </p>
           <p>
             L’avis mentionne les vrais noms des personnages, sauf si la sergente Dalia les a inscrits sur la liste des morts au scénario 1. Les portraits sont ressemblants si au moins un des événements suivants s’est produit. Dans le cas contraire, ils pourraient représenter n’importe quels vagabonds.

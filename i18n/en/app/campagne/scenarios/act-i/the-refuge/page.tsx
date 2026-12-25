@@ -129,7 +129,7 @@ export default function Page() {
             The poster promises two hundred septims for the capture of the “thieves and arsonists” of Fort Breakstone, more money than anyone in the village has ever had. To claim the reward, a person must leave a message at the inn for some “traveling merchants.” The innkeeper has not been told about this.
           </p>
           <p>
-            The name of the Thalmor does not appear anywhere, because the villagers would have torn the sheet down at once. Larethil has only added a wax seal intended for her men, which shows three feathers around an eye. It is identical to the seal on the dossier and reveals where the reward comes from. Describe it precisely to the players.
+            The name of the Thalmor does not appear anywhere, because the villagers would have torn the sheet down at once. Larethil has only added a wax seal intended for her men, which shows three eagle feathers. It is identical to the seal on the dossier and reveals where the reward comes from. Describe it precisely to the players.
           </p>
           <p>
             The poster gives the characters’ real names, unless Sergeant Dalia added them to the list of the dead in scenario 1. The portraits are good likenesses if at least one of the following events occurred. Otherwise, the poster describes nondescript vagrants.

@@ -393,7 +393,7 @@ export default function Page() {
         </p>
         <BookHeading>Making the Dossier</BookHeading>
         <p>
-          Ammar’s dossier passes among the characters for several sessions and makes a good physical prop. All it takes is three sheets of paper, an envelope, and a wax seal showing three feathers around an eye. This emblem belongs to Vaelion’s accomplices among the Thalmor. It reappears on crates, on letters, and on a wanted poster. Do not explain its meaning until a player recognizes it.
+          Ammar’s dossier passes among the characters for several sessions and makes a good physical prop. All it takes is three sheets of paper, an envelope, and a wax seal showing three eagle feathers. This emblem belongs to Vaelion’s accomplices among the Thalmor. It reappears on crates, on letters, and on a wanted poster. Do not explain its meaning until a player recognizes it.
         </p>
       </BookSection>
 

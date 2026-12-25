@@ -153,7 +153,7 @@ export default function Page() {
           When asked about his orders or about what will happen to the party, he says that nobody will be killed, then asks anxiously if the characters have heard otherwise. As he speaks, his hand goes to his jacket pocket. Describe this gesture without asking for a roll, and repeat it whenever his orders or the witnesses come up.
         </p>
         <p>
-          Cassian also wears a heavy ring depicting an eye surrounded by three feathers, the emblem that appears on the seal of Ammar’s dossier. The Thalmor lent it to him to give him authority. If a character says the name of the Thalmor in front of him, he blushes and hides his hand. The party has a +2 bonus on its first Speech roll against him.
+          Cassian also wears a heavy ring depicting three eagle feathers, the emblem that appears on the seal of Ammar’s dossier. The Thalmor lent it to him to give him authority. If a character says the name of the Thalmor in front of him, he blushes and hides his hand. The party has a +2 bonus on its first Speech roll against him.
         </p>
         <p>
           If Yara is a prisoner, Cassian announces that she has been fed and that she will be leaving with the characters. This may sound like a threat, but he means what he says and frees her even after a combat.
