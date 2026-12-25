@@ -110,7 +110,7 @@ export default function Page() {
 
         <BookHeading>La ravine</BookHeading>
         <p>
-          La ravine cache les personnages, mais les épines gênent leur progression. La traverser sans être repéré demande un jet de Furtivité DD 12. En cas de réussite, la Distance augmente de 1. À mi-parcours, le groupe surprend aussi Larethil en pleine discussion avec son espion, sur un rocher en surplomb. Reportez-vous à « La conversation de Larethil » (zone 3).
+          La ravine cache les personnages, mais les épines gênent leur progression. La traverser sans être repéré demande un jet de Furtivité DD 12. En cas de réussite, la Distance augmente de 1, et le groupe surprend à mi-parcours Larethil en pleine discussion avec son espion, sur un rocher en surplomb. Reportez-vous à « La conversation de Larethil » (zone 3).
         </p>
         <p>
           En cas d’échec, un talus s’éboule et l’un des sacs reste accroché aux ronces, où les soldats le trouvent. La Distance diminue de 1.
