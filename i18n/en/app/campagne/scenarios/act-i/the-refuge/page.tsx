@@ -177,7 +177,7 @@ export default function Page() {
           She guesses at once where the characters have come from, and she is worried about her young son, Joss, who repeats everything he sees. “You’ll get your soup either way. But I’ve got my little boy here with me. So tell me, who’s looking for you?”
         </p>
         <p>
-          A character reassures her by succeeding on a DC 10 Speech roll. No roll is required if the party saved Quintus, the young soldier in the infirmary, in scenario 1. Mara-Lys then seats the characters in the back room and shows them a hatch hidden under a rug. It leads to the cellar, where a secret passage comes out in the bushes behind the corral. The innkeeper advises them to slip away through it as soon as they hear her raise her voice.
+          A character reassures her by succeeding on a DC 10 Speech roll. No roll is required if the party saved Quintus, the young soldier in the infirmary, in scenario 1. Mara-Lys then seats the characters in the back room and shows them a hatch hidden under a rug. The hatch leads to the cellar, where a secret passage comes out in the bushes behind the corral. The innkeeper advises them to slip away through it as soon as they hear her raise her voice.
         </p>
         <p>
           On a failure, she serves them at the window table, in full view of the square, and sends Joss to alert Keld, who begins watching them.
@@ -346,7 +346,7 @@ export default function Page() {
 
         <BookHeading>Choosing a Destination</BookHeading>
         <p>
-          The campaign continues in either city. Present both to the players, then let them discuss the choice.
+          Act II can take place in either of these two cities. Present them to the players and let them choose.
         </p>
         <p>
           <strong>Wayrest</strong> is an Imperial city to the north. The Thalmor move about freely there and give orders to the guard. Celinne sees everyone in the city who takes an interest in ancient machines. Riven offers to guide the party there.
@@ -386,7 +386,7 @@ export default function Page() {
 
         <BookHeading>Development</BookHeading>
         <p>
-          At the entrance to the village, Elyndor told Keld that he had fled the Thalmor, like other High Elves who have settled in Hammerfell. If the characters told the watchman the truth, Keld is not fooled. He comes through the yard to warn them and asks whether they know this High Elf.
+          At the entrance to the village, Elyndor told Keld that he had fled the Thalmor, like other High Elves who have settled in Hammerfell. If the characters told the watchman the truth, Keld does not believe Elyndor. He comes through the yard to warn them and asks whether they know this High Elf.
         </p>
         <p>
           Characters sitting at the window table see the riders arrive and have just enough time to leave through the yard. From there, they can slip between the houses or join Keld.
@@ -577,7 +577,7 @@ export default function Page() {
             { fait: 'The party has the dossier.', change: 'It holds evidence that the Thalmor are trying to recover.', quand: 'Act II' },
             { fait: 'The party has only the copy of the map.', change: 'It can find the ruin, but has no proof. The Thalmor are still looking for those who read the documents.', quand: 'Act II' },
             { fait: 'The party kept the wanted poster.', change: 'The three-feather seal helps convince Celinne or Salim.', quand: 'Scenario 4' },
-            { fait: 'The portraits were good likenesses, or a false merchant was able to describe the party.', change: 'The Thalmor know the characters’ faces. Suspicion starts at 1, even if both conditions are met.', quand: 'Scenario 4' },
+            { fait: 'The portraits were good likenesses, or a false merchant was able to describe the party.', change: 'The Thalmor know the characters’ faces. Suspicion starts at 1. It does not rise to 2 if both conditions are met.', quand: 'Scenario 4' },
             { fait: 'The poster was vague and no one was able to describe the characters.', change: 'Suspicion starts at 0.', quand: 'Scenario 4' },
             { fait: 'Riven produced a fake poster.', change: 'The party owes him a favor. He will ask for the name of the person behind the crates, in order to avenge Tobin.', quand: 'End of scenario 5' },
             { fait: 'The party promised S’rifa a favor.', change: 'She will ask it to make an arrest warrant in her name disappear.', quand: 'Scenario 8' },

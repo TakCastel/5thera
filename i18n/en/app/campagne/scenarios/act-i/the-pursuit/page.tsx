@@ -49,7 +49,7 @@ export default function Page() {
             Distance measures the party’s lead over its pursuers, from 0 to 5. Write it on a sheet that everyone can see and adjust it over the course of the game. Since the soldiers communicate by whistle, you can convey each change by describing signals that sound closer or farther away.
           </p>
           <ul className="mb-4 list-disc space-y-2 pl-6">
-            <li><strong>Starting value.</strong> If the party left by way of the ramparts, Distance is 2. If they left through the sewer or the north door, it is 3. If Varo believes the characters are innocent, add 1, because he has sent his men down a false trail.</li>
+            <li><strong>Starting value.</strong> If the party left by way of the ramparts, Distance is 2. If they left through the sewer or the north door, it is 3. If Varo believes the characters are innocent, add 1, because his men are leading the elves down a false trail.</li>
             <li><strong>Maximum.</strong> Before the narrows (area 5), Distance cannot exceed 4. Any point gained beyond that is lost, but restores 1d6 Health to each character. From the narrows onward, Distance can reach 5.</li>
             <li><strong>Distance 0.</strong> The pursuers catch up with the party at once. Go to “If the Soldiers Catch the Party,” a section you should read before the game.</li>
           </ul>
@@ -64,7 +64,7 @@ export default function Page() {
             If S’rifa is traveling with the characters, she can give them a +2 bonus on one roll, only once during the night and at their request. The map of the hills stolen from Varo gives a +2 bonus on the first roll of the scenario (area 1). These two bonuses do not stack.
           </p>
           <p>
-            As long as any character is wearing shackles or the party is supporting Ammar, all Athletics rolls take a -2 penalty. This penalty never exceeds -2, even if both conditions apply. S’rifa knows how to pick the locks on the shackles, but she needs ten minutes per person, a luxury the party cannot afford before dawn.
+            As long as any character is wearing shackles or the party is supporting Ammar, all Athletics rolls take a -2 penalty. It stays at -2 even if both are true at once. S’rifa knows how to pick the locks on the shackles, but she needs ten minutes per person, a luxury the party cannot afford before dawn.
           </p>
         </RuleBox>
 
@@ -121,7 +121,7 @@ export default function Page() {
           Along the riverbed, the ground is flat and the sand muffles the sound of footsteps, but it is a long detour. Following it requires a DC 10 Survival roll. On a success, Distance increases by 1. On a failure, the party turns into a dead-end branch and has to double back. Distance decreases by 1.
         </p>
         <p>
-          In either case, the time lost on this route deprives the characters, until dawn, of the ten-minute rest that normally follows a fight.
+          Whether the roll succeeds or not, this detour costs time. Until dawn, the characters can no longer take the ten-minute rest that normally follows a fight.
         </p>
       </BookSection>
 
@@ -155,7 +155,7 @@ export default function Page() {
 
         <BookHeading>The Thalmor Scouts</BookHeading>
         <p>
-          Varo has sent his men down a false trail, but two elven scouts have gone ahead of their troop to look for the fugitives’ tracks. They are approaching and have not yet seen the characters, and the border will not stop them. Warn the players that making a run for it would raise the alarm and decrease Distance by 1.
+          Varo’s men are leading the elves down a false trail, but two scouts had already gone ahead of their troop to look for the fugitives’ tracks. They are approaching and have not yet seen the characters, and the border will not stop them. Warn the players that making a run for it would raise the alarm and decrease Distance by 1.
         </p>
         <p>
           A stone thrown into the distance, a false trail, or a magical sound can draw the scouts off in another direction. Depending on the method used, this requires a DC 10 Athletics, Stealth, or Illusion roll. On a success, Distance increases by 1. On a failure, one of the scouts discovers the party’s hiding place and blows his whistle. Distance decreases by 1.
@@ -193,7 +193,7 @@ export default function Page() {
           Otherwise, also count as successes any rolls that fell short by 1 to 4. If this brings the total up to half, no one is discovered, but Distance does not change.
         </p>
         <p>
-          If there are still too few successes, a scout steps on a character’s hand. The party has two rounds to knock him out. After that, the scout raises the alarm and Distance decreases by 1.
+          If fewer than half of the characters succeed even then, a scout steps on a character’s hand. The party has two rounds to knock him out. After that, the scout raises the alarm and Distance decreases by 1.
         </p>
 
         <BookHeading>Following Larethil</BookHeading>

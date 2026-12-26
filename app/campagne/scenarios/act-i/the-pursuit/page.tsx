@@ -49,7 +49,7 @@ export default function Page() {
             La Distance mesure l’avance du groupe sur ses poursuivants, de 0 à 5. Inscrivez-la sur une feuille visible de tous et modifiez-la au fil de la partie. Comme les soldats communiquent au sifflet, vous pouvez en indiquer les variations en décrivant des signaux plus proches ou plus lointains.
           </p>
           <ul className="mb-4 list-disc space-y-2 pl-6">
-            <li><strong>Valeur de départ.</strong> Si le groupe est sorti par les remparts, la Distance est de 2. S’il est sorti par l’égout ou par la porte du nord, elle est de 3. Si Varo croit à l’innocence des personnages, ajoutez 1, car il a envoyé ses hommes sur une fausse piste.</li>
+            <li><strong>Valeur de départ.</strong> Si le groupe est sorti par les remparts, la Distance est de 2. S’il est sorti par l’égout ou par la porte du nord, elle est de 3. Si Varo croit à l’innocence des personnages, ajoutez 1, car ses hommes entraînent les elfes sur une fausse piste.</li>
             <li><strong>Maximum.</strong> Avant le goulet (zone 5), la Distance ne peut pas dépasser 4. Chaque point gagné au-delà est perdu, mais rend 1d6 points de Santé à chaque personnage. À partir du goulet, la Distance peut atteindre 5.</li>
             <li><strong>Distance 0.</strong> Les poursuivants rejoignent aussitôt le groupe. Reportez-vous à « Si les soldats rattrapent le groupe », une section à lire avant la partie.</li>
           </ul>
@@ -64,7 +64,7 @@ export default function Page() {
             Si S’rifa accompagne les personnages, elle peut leur donner un bonus de +2 à un jet, une seule fois pendant la nuit et à leur demande. La carte des collines volée à Varo donne un bonus de +2 au premier jet du scénario (zone 1). Ces deux bonus ne se cumulent pas.
           </p>
           <p>
-            Tant qu’un personnage porte des fers ou que le groupe soutient Ammar, tous les jets d’Athlétisme subissent un malus de -2. Ce malus ne dépasse jamais -2, même si les deux cas se présentent. S’rifa sait crocheter les fers, mais il lui faut dix minutes par personne, un luxe que le groupe ne peut pas s’offrir avant l’aube.
+            Tant qu’un personnage porte des fers ou que le groupe soutient Ammar, tous les jets d’Athlétisme subissent un malus de -2. Il reste de -2 même si le groupe est dans les deux cas à la fois. S’rifa sait crocheter les fers, mais il lui faut dix minutes par personne, un luxe que le groupe ne peut pas s’offrir avant l’aube.
           </p>
         </RuleBox>
 
@@ -121,7 +121,7 @@ export default function Page() {
           Dans le lit de la rivière, le terrain est plat et le sable étouffe le bruit des pas, mais le détour est long. Le suivre demande un jet de Survie DD 10. En cas de réussite, la Distance augmente de 1. En cas d’échec, le groupe s’engage dans un bras sans issue et doit revenir en arrière. La Distance diminue de 1.
         </p>
         <p>
-          Dans tous les cas, le temps perdu sur ce chemin prive les personnages, jusqu’à l’aube, du repos de dix minutes qui suit normalement un combat.
+          Que le jet soit réussi ou non, ce détour fait perdre du temps. Jusqu’à l’aube, les personnages ne peuvent plus prendre les dix minutes de repos qui suivent normalement un combat.
         </p>
       </BookSection>
 
@@ -155,7 +155,7 @@ export default function Page() {
 
         <BookHeading>Les éclaireurs du Thalmor</BookHeading>
         <p>
-          Varo a envoyé ses hommes sur une fausse piste, mais deux éclaireurs elfes ont devancé leur troupe pour relever les traces des fugitifs. Ils approchent sans avoir encore vu les personnages, et la frontière ne les arrêtera pas. Prévenez les joueurs qu’une fuite en courant donnerait l’alerte et diminuerait la Distance de 1.
+          Les hommes de Varo entraînent les elfes sur une fausse piste, mais deux éclaireurs avaient déjà devancé leur troupe pour relever les traces des fugitifs. Ils approchent sans avoir encore vu les personnages, et la frontière ne les arrêtera pas. Prévenez les joueurs qu’une fuite en courant donnerait l’alerte et diminuerait la Distance de 1.
         </p>
         <p>
           Une pierre lancée au loin, une fausse trace ou un bruit magique peut entraîner les éclaireurs dans une autre direction. Selon le moyen employé, cela demande un jet d’Athlétisme, de Furtivité ou d’Illusion DD 10. En cas de réussite, la Distance augmente de 1. En cas d’échec, l’un des éclaireurs découvre la cachette du groupe et siffle. La Distance diminue de 1.
@@ -193,7 +193,7 @@ export default function Page() {
           Dans le cas contraire, comptez aussi comme des réussites les jets auxquels il manque de 1 à 4 points. Si la moitié est alors atteinte, personne n’est découvert, mais la Distance ne change pas.
         </p>
         <p>
-          Si le compte n’y est toujours pas, un éclaireur marche sur la main d’un personnage. Le groupe dispose de deux tours pour l’assommer. Passé ce délai, l’éclaireur donne l’alerte et la Distance diminue de 1.
+          Si moins de la moitié des personnages réussissent malgré cela, un éclaireur marche sur la main d’un personnage. Le groupe dispose de deux tours pour l’assommer. Passé ce délai, l’éclaireur donne l’alerte et la Distance diminue de 1.
         </p>
 
         <BookHeading>Suivre Larethil</BookHeading>

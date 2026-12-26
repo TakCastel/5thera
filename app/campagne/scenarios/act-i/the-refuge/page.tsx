@@ -177,7 +177,7 @@ export default function Page() {
           Elle devine tout de suite d’où viennent les personnages, et elle s’inquiète pour son jeune fils, Joss, qui répète tout ce qu’il voit. « Vous aurez votre soupe de toute façon. Mais j’ai mon petit avec moi, ici. Alors dites-moi, qui est-ce qui vous cherche ? »
         </p>
         <p>
-          Un personnage la rassure en réussissant un jet de Discours DD 10. Aucun jet n’est nécessaire si le groupe a sauvé Quintus, le jeune soldat de l’infirmerie, au scénario 1. Mara-Lys installe alors les personnages dans la salle du fond et leur montre une trappe cachée sous un tapis. Elle mène à la cave, d’où un passage secret ressort dans les buissons, derrière l’enclos des bêtes. L’aubergiste leur conseille d’y filer dès qu’ils l’entendront parler fort.
+          Un personnage la rassure en réussissant un jet de Discours DD 10. Aucun jet n’est nécessaire si le groupe a sauvé Quintus, le jeune soldat de l’infirmerie, au scénario 1. Mara-Lys installe alors les personnages dans la salle du fond et leur montre une trappe cachée sous un tapis. La trappe mène à la cave, d’où un passage secret ressort dans les buissons, derrière l’enclos des bêtes. L’aubergiste leur conseille d’y filer dès qu’ils l’entendront parler fort.
         </p>
         <p>
           En cas d’échec, elle les sert à la table de la fenêtre, visible de toute la place, et envoie Joss avertir Keld, qui se met à les surveiller.
@@ -346,7 +346,7 @@ export default function Page() {
 
         <BookHeading>Choisir une destination</BookHeading>
         <p>
-          La campagne se poursuit dans l’une comme dans l’autre ville. Présentez-les aux joueurs, puis laissez-les en débattre.
+          L’acte II peut se dérouler dans l’une ou l’autre de ces deux villes. Présentez-les aux joueurs et laissez-les choisir.
         </p>
         <p>
           <strong>Haltevoie</strong> est une ville impériale, au nord. Le Thalmor y circule sans entrave et donne ses ordres à la garde. Celinne y voit passer tous ceux qui s’intéressent aux machines anciennes. Riven propose de guider le groupe jusque-là.
@@ -386,7 +386,7 @@ export default function Page() {
 
         <BookHeading>Développement</BookHeading>
         <p>
-          À l’entrée du village, Elyndor a raconté à Keld qu’il avait fui le Thalmor, comme d’autres Hauts-Elfes établis en Lenclume. Si les personnages ont dit la vérité au guetteur, il n’est pas dupe. Il passe par la cour pour les prévenir et leur demande s’ils connaissent ce Haut-Elfe.
+          À l’entrée du village, Elyndor a raconté à Keld qu’il avait fui le Thalmor, comme d’autres Hauts-Elfes établis en Lenclume. Si les personnages ont dit la vérité au guetteur, celui-ci ne croit pas Elyndor. Il passe par la cour pour les prévenir et leur demande s’ils connaissent ce Haut-Elfe.
         </p>
         <p>
           Les personnages installés à la table de la fenêtre voient arriver les cavaliers et ont juste le temps de sortir par la cour. De là, ils peuvent se glisser entre les maisons ou rejoindre Keld.
@@ -577,7 +577,7 @@ export default function Page() {
             { fait: 'Le groupe possède le dossier.', change: 'Il détient des preuves que le Thalmor cherche à reprendre.', quand: 'Acte II' },
             { fait: 'Le groupe ne possède que la copie de la carte.', change: 'Il peut trouver la ruine, mais n’a aucune preuve. Le Thalmor recherche toujours ceux qui ont lu les documents.', quand: 'Acte II' },
             { fait: 'Le groupe a conservé l’avis de recherche.', change: 'Le cachet aux trois plumes l’aide à convaincre Celinne ou Salim.', quand: 'Scénario 4' },
-            { fait: 'Les portraits étaient ressemblants, ou un faux marchand a pu décrire le groupe.', change: 'Le Thalmor connaît le visage des personnages. L’Attention commence à 1, même si les deux conditions sont remplies.', quand: 'Scénario 4' },
+            { fait: 'Les portraits étaient ressemblants, ou un faux marchand a pu décrire le groupe.', change: 'Le Thalmor connaît le visage des personnages. L’Attention commence à 1. Elle ne passe pas à 2 si les deux conditions sont remplies.', quand: 'Scénario 4' },
             { fait: 'L’avis était vague et personne n’a pu décrire les personnages.', change: 'L’Attention commence à 0.', quand: 'Scénario 4' },
             { fait: 'Riven a rédigé un faux avis.', change: 'Le groupe lui doit un service. Il réclamera le nom du commanditaire des caisses, afin de venger Tobin.', quand: 'Fin du scénario 5' },
             { fait: 'Le groupe a promis un service à S’rifa.', change: 'Elle lui demandera de faire disparaître un ordre d’arrestation à son nom.', quand: 'Scénario 8' },
