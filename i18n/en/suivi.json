@@ -1,5 +1,5 @@
 {
-  "app/campagne/objets/page.tsx": "c14819de3d29",
+  "app/campagne/objets/page.tsx": "f6c20354f931",
   "app/campagne/page.tsx": "1766b738eecb",
   "app/campagne/personnages/[slug]/page.tsx": "012d888bc2b9",
   "app/campagne/personnages/page.tsx": "89163cfcd72f",
@@ -7,15 +7,15 @@
   "app/campagne/scenarios/act-i/prison-escape/page.tsx": "4d1aced05281",
   "app/campagne/scenarios/act-i/the-pursuit/page.tsx": "f07ed4cb6bbb",
   "app/campagne/scenarios/act-i/the-refuge/page.tsx": "3abccfb9c00e",
-  "app/campagne/scenarios/act-ii/city-of-paper-and-quiet-knives/page.tsx": "3f1627630854",
+  "app/campagne/scenarios/act-ii/city-of-paper-and-quiet-knives/page.tsx": "60c10eded814",
   "app/campagne/scenarios/act-ii/courtesy-of-steel/page.tsx": "f7b35155639f",
   "app/campagne/scenarios/act-ii/page.tsx": "731480f9a8bb",
-  "app/campagne/scenarios/act-ii/quiet-work-and-sharp-teeth/page.tsx": "9c65d41f19c0",
+  "app/campagne/scenarios/act-ii/quiet-work-and-sharp-teeth/page.tsx": "2589a4abc281",
   "app/campagne/scenarios/act-ii/the-hollow-brass/page.tsx": "bd90d9d89b8c",
   "app/campagne/scenarios/act-iii/course-to-the-stars/page.tsx": "dc06818f5dff",
-  "app/campagne/scenarios/act-iii/dawn-of-cyrodiil/page.tsx": "280bbd0abf70",
+  "app/campagne/scenarios/act-iii/dawn-of-cyrodiil/page.tsx": "53bb640cd26a",
   "app/campagne/scenarios/act-iii/page.tsx": "a2e9833d43d7",
-  "app/campagne/scenarios/act-iii/storm-over-cyrodiil/page.tsx": "10c54b2a3462",
+  "app/campagne/scenarios/act-iii/storm-over-cyrodiil/page.tsx": "3259f92e8fe4",
   "app/campagne/scenarios/act-iii/the-rumor-of-walk-brass/page.tsx": "b613cd4d3ad0",
   "app/campagne/scenarios/act-iii/the-weight-of-thrones/page.tsx": "b010747dc9de",
   "app/campagne/scenarios/act-iv/ash-under-a-blue-world/page.tsx": "d808f5fa29bc",
@@ -102,5 +102,5 @@
   "data/plans.json": "ce30b0ab559b",
   "lib/character-creation.ts": "688c1255110c",
   "lib/navigation.ts": "c1ec71ccb05f",
-  "lib/scenarios.ts": "4d6617376d4e"
+  "lib/scenarios.ts": "75633a960f35"
 }

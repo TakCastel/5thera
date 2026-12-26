@@ -155,7 +155,7 @@ export default function Page() {
           This block of aetherium is as big as a head and so heavy that it takes two people to carry it. Installed at the center of the ship, it allows the vessel to fly, and the workers call it “the heart.” Vaelion had bought it for his own ship, but customs officers in Anvil confiscated the crate by chance.
         </p>
         <p>
-          The characters come to collect the stone in scenario 9, <Link href={scenarioHref('act-iii/storm-over-cyrodiil')}>Storm over Cyrodiil</Link>, just as the High Elf fleet attacks the city to seize it. They leave with it in all cases, but its condition depends on the outcome of the battle.
+          The characters come to collect the stone in scenario 9, <Link href={scenarioHref('act-iii/storm-over-cyrodiil')}>Fire on Anvil</Link>, just as the High Elf fleet attacks the city to seize it. They leave with it in all cases, but its condition depends on the outcome of the battle.
         </p>
         <p>
           The stone is intact if the characters stop the thieves on the dock or sink their longboat in time. If the longboat gets away, the storm capsizes it, and fishermen recover a cracked stone. The ship then starts with a fault.
@@ -163,7 +163,7 @@ export default function Page() {
 
         <BookHeading>The Three Ship Parts</BookHeading>
         <p>
-          In scenario 11, <Link href={scenarioHref('act-iii/dawn-of-cyrodiil')}>The Hope of Cyrodiil</Link>, the characters set out to find the following parts in the order of their choice. Meanwhile, a saboteur paid by the Thalmor targets the ship.
+          In scenario 11, <Link href={scenarioHref('act-iii/dawn-of-cyrodiil')}>The Forge of the Stars</Link>, the characters set out to find the following parts in the order of their choice. Meanwhile, a saboteur paid by the Thalmor targets the ship.
         </p>
         <div className="table-wrap">
           <table className="stat-table">

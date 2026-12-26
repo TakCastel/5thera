@@ -10,7 +10,7 @@ import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPage } from '@/components/ScenarioPage'
 
-export const metadata: Metadata = { title: 'Murmures dans la grande ville' }
+export const metadata: Metadata = { title: 'L’Œil du Thalmor' }
 
 export default function Page() {
   return (

@@ -17,7 +17,7 @@ The register of an official published adventure or rulebook for D&D or Pathfinde
 ## Site and scenario titles
 Au-delà de Nirn = Beyond Nirn · Campagne Elder Scrolls = Elder Scrolls campaign
 Acts: I Escape at Dusk · II The Dawn Conspiracy · III The Shadow of the Numidium · IV The Star Bastion
-1 The Night Breakstone Burned · 2 Hunted Through the Hills · 3 Refuge at the Leaky Bucket · 4 Whispers in the Great City · 5 Shadows over the Dark Lantern · 6 Into the Hollow Brass · 7 Ambush Below the Cliff · 8 Intrigue in the White-Gold Tower · 9 Storm over Cyrodiil · 10 The Brass Colossus Walks · 11 The Hope of Cyrodiil · 12 Course for the Stars · 13 First Steps on the Red Moon · 14 The Light of the Pylon · 15 The Price of Dawn
+1 The Night Breakstone Burned · 2 Hunted Through the Hills · 3 Refuge at the Leaky Bucket · 4 The Eye of the Thalmor · 5 The Sacrificed · 6 Into the Hollow Brass · 7 Ambush Below the Cliff · 8 Intrigue in the White-Gold Tower · 9 Fire on Anvil · 10 The Brass Colossus Walks · 11 The Forge of the Stars · 12 Course for the Stars · 13 First Steps on the Red Moon · 14 The Light of the Pylon · 15 The Price of Dawn
 « scénario 3 » = scenario 3 · séance = session
 ## Table and rules
 MJ / maître du jeu = GM / game master · PNJ = NPC · joueurs = players · feuille/fiche = character sheet · jet = roll · DD = DC · Raté = Failure (in Choix, "Raté :" = "On a failure:") · réussite avec complication = success with a complication · échec = failure · jet strict = strict roll · court repos = short rest · nuit sûre = safe night · cran (horloge) = segment · case = box (only the six boxes of scenario 14) · horloge = clock · jet de groupe = group roll · Aide = Help · allié = ally

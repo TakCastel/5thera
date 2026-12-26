@@ -155,7 +155,7 @@ export default function Page() {
           Ce bloc d’éthérium est gros comme une tête et si lourd qu’il faut être deux pour le porter. Installé au centre du navire, il lui permet de voler, et les ouvriers l’appellent « le cœur ». Vaelion l’avait acheté pour son propre vaisseau, mais la douane d’Anvil a saisi la caisse par hasard.
         </p>
         <p>
-          Les personnages viennent chercher la pierre au scénario 9, <Link href={scenarioHref('act-iii/storm-over-cyrodiil')}>Tempête sur Cyrodiil</Link>, au moment où la flotte des Hauts-Elfes attaque la ville pour s’en emparer. Ils repartent avec elle dans tous les cas, mais son état dépend de l’issue de la bataille.
+          Les personnages viennent chercher la pierre au scénario 9, <Link href={scenarioHref('act-iii/storm-over-cyrodiil')}>Feu sur Anvil</Link>, au moment où la flotte des Hauts-Elfes attaque la ville pour s’en emparer. Ils repartent avec elle dans tous les cas, mais son état dépend de l’issue de la bataille.
         </p>
         <p>
           La pierre est intacte si les personnages arrêtent les voleurs sur le quai ou coulent leur chaloupe à temps. Si la chaloupe s’éloigne, la tempête la renverse, et des pêcheurs retrouvent une pierre fêlée. Le navire commence alors avec une avarie.
@@ -163,7 +163,7 @@ export default function Page() {
 
         <BookHeading>Les trois pièces du navire</BookHeading>
         <p>
-          Au scénario 11, <Link href={scenarioHref('act-iii/dawn-of-cyrodiil')}>L’Espoir de Cyrodiil</Link>, les personnages partent chercher les pièces suivantes dans l’ordre de leur choix. Pendant ce temps, un saboteur payé par le Thalmor s’attaque au navire.
+          Au scénario 11, <Link href={scenarioHref('act-iii/dawn-of-cyrodiil')}>La Forge des étoiles</Link>, les personnages partent chercher les pièces suivantes dans l’ordre de leur choix. Pendant ce temps, un saboteur payé par le Thalmor s’attaque au navire.
         </p>
         <div className="table-wrap">
           <table className="stat-table">

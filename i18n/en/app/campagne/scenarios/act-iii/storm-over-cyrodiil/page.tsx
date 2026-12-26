@@ -10,7 +10,7 @@ import { Pnj } from '@/components/Pnj'
 import { RuleBox } from '@/components/RuleBox'
 import { ScenarioPage } from '@/components/ScenarioPage'
 
-export const metadata: Metadata = { title: 'Storm over Cyrodiil' }
+export const metadata: Metadata = { title: 'Fire on Anvil' }
 
 export default function Page() {
   return (
