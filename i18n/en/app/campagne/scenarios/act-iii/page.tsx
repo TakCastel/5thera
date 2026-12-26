@@ -51,7 +51,7 @@ export default function Page() {
         </p>
         <BookHeading>The Influence of the Moon</BookHeading>
         <p>
-          The two moons force the world to follow a single history, the way a rope holds a boat to its dock. When Masser shines in the sky, it pulls this rope taut and holds the giant still. The giant sets off again as soon as the moon sets or a cloud hides it. The Aetherius Pylon, the machine on Masser, controls the moons. Once awakened, it can hold the giant even when the moon is not visible.
+          The two moons force the world to follow a single history, the way a rope holds a boat to its dock. When Masser shines in the sky, it keeps the histories from mixing, and the giant stops. The giant sets off again as soon as the moon sets or a cloud hides it. The Aetherius Pylon, the machine on Masser, controls the moons. Once awakened, it can hold the giant even when the moon is not visible.
         </p>
         <BookHeading>Vaelion’s Plan</BookHeading>
         <p>
@@ -136,7 +136,7 @@ export default function Page() {
           In scenario 10, Irius explains to the characters why the departure can be neither moved up nor postponed. The following information will help you answer the players’ questions.
         </p>
         <p>
-          Once a month, at the new moon, Masser is invisible for three days. Nothing will stop the giant then. It will walk for three days and three nights without a break and will tangle so many histories together that the world will never find its own again. This did not happen the month before, because the Thalmor had only just completed the giant at the time of the battle of Anvil. This new moon is therefore the first.
+          Once a month, at the new moon, Masser is invisible for three days. Nothing will stop the giant then. It will walk for three days and three nights without a break and will tangle so many histories together that the characters’ world will cease to exist. This did not happen the month before, because the Thalmor had only just completed the giant at the time of the battle of Anvil. This new moon is therefore the first.
         </p>
         <p>
           In addition, a ship can climb to Masser on only one evening each month, when the small moon, Secunda, passes directly in front of the large one. This month, that evening falls two days before the new moon. The party leaves on that date no matter what, and its choices determine the condition of the ship.

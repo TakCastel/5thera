@@ -51,7 +51,7 @@ export default function Page() {
         </p>
         <BookHeading>L’influence de la lune</BookHeading>
         <p>
-          Les deux lunes contraignent le monde à ne suivre qu’une seule histoire, comme une corde retient un bateau à son quai. Lorsque Masser brille dans le ciel, elle tend cette corde et immobilise le géant. Celui-ci repart dès qu’elle se couche ou qu’un nuage la dissimule. Le Pylône d’Aetherius, la machine de Masser, commande les lunes. Une fois réveillé, il peut retenir le géant même quand la lune n’est pas visible.
+          Les deux lunes contraignent le monde à ne suivre qu’une seule histoire, comme une corde retient un bateau à son quai. Lorsque Masser brille dans le ciel, elle empêche les histoires de se mêler, et le géant s’arrête. Celui-ci repart dès qu’elle se couche ou qu’un nuage la dissimule. Le Pylône d’Aetherius, la machine de Masser, commande les lunes. Une fois réveillé, il peut retenir le géant même quand la lune n’est pas visible.
         </p>
         <BookHeading>Le plan de Vaelion</BookHeading>
         <p>
@@ -136,7 +136,7 @@ export default function Page() {
           Au scénario 10, Irius explique aux personnages pourquoi le départ ne peut être ni avancé ni repoussé. Les informations suivantes vous aideront à répondre aux questions des joueurs.
         </p>
         <p>
-          Une fois par mois, à la nouvelle lune, Masser est invisible pendant trois jours. Rien n’arrêtera alors le géant, qui marchera trois jours et trois nuits de suite et mêlera tant d’histoires que le monde ne retrouvera plus la sienne. Le phénomène ne s’est pas produit le mois précédent, car le Thalmor venait à peine d’achever le géant au moment de la bataille d’Anvil. Cette nouvelle lune est donc la première.
+          Une fois par mois, à la nouvelle lune, Masser est invisible pendant trois jours. Rien n’arrêtera alors le géant, qui marchera trois jours et trois nuits de suite et mêlera tant d’histoires que le monde des personnages cessera d’exister. Le phénomène ne s’est pas produit le mois précédent, car le Thalmor venait à peine d’achever le géant au moment de la bataille d’Anvil. Cette nouvelle lune est donc la première.
         </p>
         <p>
           Par ailleurs, un navire ne peut monter vers Masser qu’un seul soir par mois, lorsque la petite lune, Secunda, passe juste devant la grande. Ce mois-ci, ce soir tombe deux jours avant la nouvelle lune. Le groupe part à cette date quoi qu’il arrive, et ses choix déterminent l’état du navire.

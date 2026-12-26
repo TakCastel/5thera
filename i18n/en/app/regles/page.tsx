@@ -382,7 +382,7 @@ export default function Page() {
           </table>
         </div>
         <p>
-          The DCs in the scenarios rise along with the characters’ abilities. They range from 8 to 13 in Act I, from 10 to 15 in Act II, from 12 to 17 in Act III, and from 13 to 18 in Act IV. An especially daring action can go beyond these limits.
+          The DCs in the scenarios rise along with the characters’ abilities. They range from 9 to 13 in Act I, from 10 to 15 in Act II, and from 12 to 16 in Acts III and IV. An especially daring action can go beyond these limits.
         </p>
         <RuleBox label="Example" title="An Unexpected Action">
           <p>

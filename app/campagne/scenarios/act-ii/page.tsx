@@ -56,7 +56,7 @@ export default function Page() {
         </p>
         <BookHeading>Les nouveaux poursuivants</BookHeading>
         <p>
-          La justicière Larethil, qui poursuivait le groupe à l’acte I, a été punie pour avoir laissé fuir des témoins. Le Thalmor a confié l’affaire à deux hommes plus discrets.
+          La justicière Larethil, qui poursuivait le groupe à l’acte I, a été punie pour avoir laissé fuir des témoins. Le Thalmor a confié l’affaire à deux agents plus discrets.
         </p>
         <p>
           L’<Pnj slug="agent-vaelor">espion Vaelor</Pnj>, un jeune Haut-Elfe d’une grande politesse, est chargé de retrouver les évadés. Il interroge les aubergistes et les marchands, prend des notes et attend qu’un personnage se trompe de nom. S’il est blessé, il se retire et réapparaît plus tard. Ne le confondez pas avec Vaelion, son maître.

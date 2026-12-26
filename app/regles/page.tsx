@@ -382,7 +382,7 @@ export default function Page() {
           </table>
         </div>
         <p>
-          Les DD des scénarios augmentent avec les capacités des personnages. Ils vont de 8 à 13 dans l’acte I, de 10 à 15 dans l’acte II, de 12 à 17 dans l’acte III et de 13 à 18 dans l’acte IV. Une action particulièrement audacieuse peut dépasser ces limites.
+          Les DD des scénarios augmentent avec les capacités des personnages. Ils vont de 9 à 13 dans l’acte I, de 10 à 15 dans l’acte II et de 12 à 16 dans les actes III et IV. Une action particulièrement audacieuse peut dépasser ces limites.
         </p>
         <RuleBox label="Exemple" title="Une action imprévue">
           <p>

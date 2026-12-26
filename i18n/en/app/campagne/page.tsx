@@ -156,17 +156,17 @@ export default function Page() {
         </p>
         <BookHeading>The Moons and the Aetherius Pylon</BookHeading>
         <p>
-          The world could follow several histories at once. The two moons force it to keep only one, the way a rope holds a boat to its dock. On Masser stands a machine older than any kingdom, the Aetherius Pylon, which controls the moons. Whoever controls the Pylon can untie the rope and fasten it elsewhere, in other words, choose a different history for the entire world. But the knot is too tight for Vaelion, and he must loosen it first.
+          The world could follow several histories at once. The two moons force it to keep only one, the way a rope holds a boat to its dock. On Masser stands a machine older than any kingdom, the Aetherius Pylon, which controls the moons. Whoever controls the Pylon can choose a different history for the entire world, but the hold of the moons must first be weakened.
         </p>
         <BookHeading>The Numidium</BookHeading>
         <p>
-          That is the purpose of the Numidium, the metal god the Dwemer built before they disappeared. Tiber Septim obtained it at the end of his conquests and sent it against Alinor, which surrendered in less than an hour. The giant can level a city, but its most dangerous effect is another: wherever it passes, the histories of the world become tangled together. A single night unfolds in two different ways, and those who lived through it are left with memories that contradict one another and are all accurate. The last time the giant awoke, more than two hundred years ago, several rival kingdoms all won the same war.
+          That is the purpose of the Numidium, the metal god the Dwemer built before they disappeared. Tiber Septim obtained it at the end of his conquests and sent it against Alinor, which surrendered in less than an hour. The giant can level a city, but its most dangerous effect is another: wherever it passes, the histories of the world become tangled together. A single night unfolds in two different ways, and in the morning the witnesses do not share the same memories. The world then keeps only one of the two versions. The last time the giant awoke, more than two hundred years ago, several rival kingdoms all won the same war.
         </p>
         <p>
-          The longer the Numidium walks, the looser the rope becomes. It was destroyed during that last awakening, and its pieces were scattered among all those histories. Vaelion has recovered them one by one and is assembling them in secret at a construction site near Alinor. The Thalmor are buying Dwemer parts everywhere to replace the ones that are missing.
+          The longer the Numidium walks, the weaker the hold of the moons becomes. It was destroyed during that last awakening, and its pieces were scattered among all those histories. Vaelion has recovered them one by one and is assembling them in secret at a construction site near Alinor. The Thalmor are buying Dwemer parts everywhere to replace the ones that are missing.
         </p>
         <p>
-          The giant has one weakness. When Masser shines in the sky, it pulls the rope taut and holds the giant still. The Numidium moves again only when a cloud hides the moon or when the moon sets.
+          The giant has one weakness. It stops as soon as Masser is visible in the sky, and moves again when the moon sets or a cloud hides it.
         </p>
         <BookHeading>What He Still Needs</BookHeading>
         <p>
@@ -230,10 +230,10 @@ export default function Page() {
           At the bastion, the scholar <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> helps the characters understand why the moon holds the giant still and how the Pylon could stop it forever.
         </p>
         <p>
-          The party has three weeks left to act. At the new moon, Masser will be invisible for three days, and the giant will walk without stopping until the world has no true history left to return to. A ship, however, can climb to Masser on only one evening each month, when Secunda passes in front of it. That evening falls two days before the new moon.
+          The party has three weeks left to act. At the new moon, Masser will be invisible for three days. The giant will walk without stopping, and by the end of those three days, the world the characters know will be gone. A ship, however, can climb to Masser on only one evening each month, when Secunda passes in front of it. That evening falls two days before the new moon.
         </p>
         <p>
-          <strong><Scenario num={11} />.</strong> About forty workers are busy at the bastion on the ship, which has been named the Hope of Cyrodiil. It lacks three parts, and the party goes to find them in an old army depot, a haunted library, and a swamp. While the characters are away, a saboteur paid by the Thalmor damages the ship, and an enemy army searches the region for the shipyard.
+          <strong><Scenario num={11} />.</strong> About forty workers are busy at the bastion on the ship, which has been named the Hope of Cyrodiil. It lacks three parts, and the party goes to find them in an old army depot, a haunted library, and a swamp. While the characters are away, a saboteur damages the ship on the orders of Vaelion, who wants the party to reach the moon but not to return. A Thalmor army, which knows nothing of the archmage’s plan, is also searching the region to destroy the shipyard.
         </p>
         <p>
           <strong><Scenario num={12} />.</strong> The Hope takes off in the middle of a storm and spends a night crossing the Void, the dark and freezing expanse between Nirn and its moons. No one has crossed it for centuries. Daedra, the demons of this world, hear the song of the stone and board the ship. In the morning, the Hope lands on Masser, or crashes there if it has taken too much damage.

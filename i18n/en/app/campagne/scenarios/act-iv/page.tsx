@@ -127,14 +127,14 @@ export default function Page() {
           The moons also suffer the shock. The sea, which follows their movements, swallows entire ports. Magic weakens for years, and sick people who were being kept alive by spells die. As it falls, the giant crushes the village beneath its foot, whose inhabitants have had the night to leave.
         </p>
         <p>
-          It must be destroyed before dawn. At sunrise, the machine releases the giant, and destroying it would then affect only the moons. If someone agrees to take the seat, the party gains three days to have a few ports evacuated. After that, however, destroying the machine also kills the person sitting in it.
+          It must be destroyed before dawn. At sunrise, the machine releases the giant, and destroying it would then affect only the moons. If someone agrees to take the seat, the party gains three days to have a few ports evacuated. On the third day, that person can still leave the moon through a portal while a companion destroys the machine. Any later, the destruction would kill them.
         </p>
         <BookHeading>Appointing a Keeper</BookHeading>
         <p>
           The machine can also be set to take the giant apart piece by piece, with almost no effect on Nirn. A volunteer, either a character or an ally, then takes Jazhira’s place and remains there until death. This person becomes the keeper.
         </p>
         <p>
-          If the keeper stands up, or dies without a successor, the giant rebuilds itself. The keeper can be relieved, because the crystal keeps the machine awake while two people change places, which uses up almost none of its power. The night of the battle will have drained the crystal, however, and it takes a year to recharge. Since the giant obeys whoever is in the seat, the party must choose someone it trusts.
+          If the keeper stands up, or dies without a successor, the giant rebuilds itself. Someone else can take the keeper’s place, but not for a year. During the exchange, the crystal is what keeps the machine awake. The night of the battle will have drained it, and it takes a year to recharge. Since the giant obeys whoever is in the seat, the party must choose someone it trusts.
         </p>
         <p>
           If Vaelion is alive, he volunteers. He would fill the role perfectly, but he would use it to complete his work. If no player asks him about his intentions, an ally does so aloud, and Vaelion does not lie. Leaving him on the moon with another keeper is still dangerous. No one can tear a keeper from the seat, but Vaelion could kill the keeper and take their place.

@@ -127,14 +127,14 @@ export default function Page() {
           Les lunes subissent elles aussi le choc. La mer, qui suit leurs mouvements, submerge des ports entiers. La magie s’affaiblit pendant des années, et des malades que des sorts maintenaient en vie meurent. En tombant, le géant écrase le village situé sous son pied, dont les habitants ont eu la nuit pour partir.
         </p>
         <p>
-          Il faut le détruire avant l’aube. Au lever du jour, la machine libère le géant, et sa destruction n’atteindrait plus que les lunes. Si quelqu’un accepte de prendre place dans le siège, le groupe gagne trois jours pour faire évacuer quelques ports. Mais passé ce délai, détruire la machine tue aussi la personne qui l’occupe.
+          Il faut le détruire avant l’aube. Au lever du jour, la machine libère le géant, et sa destruction n’atteindrait plus que les lunes. Si quelqu’un accepte de prendre place dans le siège, le groupe gagne trois jours pour faire évacuer quelques ports. Le troisième jour, cette personne peut encore quitter la lune par un portail pendant qu’un compagnon détruit la machine. Plus tard, la destruction la tuerait.
         </p>
         <BookHeading>Désigner un gardien</BookHeading>
         <p>
           La machine peut aussi être réglée pour démonter le géant pièce par pièce, presque sans effet sur Nirn. Un volontaire, personnage ou allié, prend alors la place de Jazhira et y reste jusqu’à sa mort. Il devient le gardien.
         </p>
         <p>
-          Si le gardien se lève, ou s’il meurt sans successeur, le géant se reconstruit. Il est possible de le relayer, car le cristal maintient la machine éveillée pendant que deux personnes changent de place, et cela ne l’use presque pas. La nuit de la bataille l’aura toutefois vidé, et il lui faut un an pour se recharger. Comme le géant obéit à la personne assise, le groupe doit choisir quelqu’un en qui il a confiance.
+          Si le gardien se lève, ou s’il meurt sans successeur, le géant se reconstruit. Une autre personne peut prendre sa place, mais pas avant un an. Pendant l’échange, c’est le cristal qui maintient la machine éveillée. Or la nuit de la bataille l’aura vidé, et il met un an à se recharger. Comme le géant obéit à la personne assise, le groupe doit choisir quelqu’un en qui il a confiance.
         </p>
         <p>
           Si Vaelion est vivant, il se propose. Il tiendrait parfaitement ce rôle, mais s’en servirait pour achever son œuvre. Si aucun joueur ne l’interroge sur ses intentions, un allié le fait à voix haute, et Vaelion ne ment pas. Le laisser sur la lune avec un autre gardien reste dangereux. Nul ne peut arracher un gardien à son siège, mais Vaelion pourrait le tuer et prendre sa place.

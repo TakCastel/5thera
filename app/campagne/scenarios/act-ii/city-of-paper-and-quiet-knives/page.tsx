@@ -38,7 +38,7 @@ export default function Page() {
       <BookSection title="Préparer la partie">
         <BookHeading>Deux villes possibles</BookHeading>
         <p>
-          Le scénario se déroule à Haltevoie ou à Sentinelle, selon la destination choisie à la fin du scénario 3. Le plan, les habitants et les événements sont communs aux deux villes, et le tableau suivant résume ce qui les distingue. Les passages propres à une ville la nomment toujours. Tout le reste s’applique aux deux. L’ami d’Ammar est appelé <strong>le contact</strong>.
+          Le scénario se déroule à Haltevoie ou à Sentinelle, selon la destination choisie à la fin du scénario 3. Le plan, les habitants et les événements sont les mêmes dans les deux villes, et le tableau suivant résume les différences. Lorsqu’un passage ne concerne qu’une des deux villes, son nom est indiqué. L’ami d’Ammar est appelé <strong>le contact</strong>.
         </p>
         <div className="table-wrap">
           <table className="stat-table">

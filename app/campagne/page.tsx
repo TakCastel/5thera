@@ -156,17 +156,17 @@ export default function Page() {
         </p>
         <BookHeading>Les lunes et le Pylône d’Aetherius</BookHeading>
         <p>
-          Le monde pourrait suivre plusieurs histoires à la fois. Les deux lunes l’obligent à n’en garder qu’une, comme une corde retient un bateau à son quai. Sur Masser se dresse une machine plus ancienne que tous les royaumes, le Pylône d’Aetherius, qui commande les lunes. Celui qui la contrôle peut dénouer cette corde et l’attacher ailleurs, autrement dit choisir une autre histoire pour le monde entier. Mais le nœud est trop serré pour Vaelion, et il doit d’abord le relâcher.
+          Le monde pourrait suivre plusieurs histoires à la fois. Les deux lunes l’obligent à n’en garder qu’une, comme une corde retient un bateau à son quai. Sur Masser se dresse une machine plus ancienne que tous les royaumes, le Pylône d’Aetherius, qui commande les lunes. Celui qui la contrôle peut choisir une autre histoire pour le monde entier, à condition d’affaiblir d’abord l’emprise des lunes.
         </p>
         <BookHeading>Le Numidium</BookHeading>
         <p>
-          C’est à cela que sert le Numidium, le dieu de métal que les Dwemers avaient construit avant de disparaître. Tiber Septim l’a obtenu à la fin de ses conquêtes et l’a envoyé contre Alinor, qui s’est rendue en moins d’une heure. Le géant peut raser une ville, mais son effet le plus redoutable est ailleurs : sur son passage, les histoires du monde se mélangent. Une même nuit s’y déroule de deux façons, et ceux qui l’ont vécue en gardent des souvenirs contradictoires, tous exacts. Lors de son dernier réveil, il y a plus de deux cents ans, plusieurs royaumes ennemis ont tous remporté la même guerre.
+          C’est à cela que sert le Numidium, le dieu de métal que les Dwemers avaient construit avant de disparaître. Tiber Septim l’a obtenu à la fin de ses conquêtes et l’a envoyé contre Alinor, qui s’est rendue en moins d’une heure. Le géant peut raser une ville, mais son effet le plus redoutable est ailleurs : sur son passage, les histoires du monde se mélangent. Une même nuit s’y déroule de deux façons, et au matin, les témoins n’ont pas les mêmes souvenirs. Le monde ne garde ensuite qu’une des deux versions. Lors de son dernier réveil, il y a plus de deux cents ans, plusieurs royaumes ennemis ont tous remporté la même guerre.
         </p>
         <p>
-          Plus le Numidium marche, plus la corde se relâche. Il a été détruit lors de ce dernier réveil, et ses morceaux se sont dispersés entre toutes ces histoires. Vaelion les a retrouvés un à un et les assemble en secret, sur un chantier proche d’Alinor. Pour remplacer ceux qui manquent, le Thalmor achète partout des pièces dwemers.
+          Plus le Numidium marche, plus l’emprise des lunes s’affaiblit. Il a été détruit lors de ce dernier réveil, et ses morceaux se sont dispersés entre toutes ces histoires. Vaelion les a retrouvés un à un et les assemble en secret, sur un chantier proche d’Alinor. Pour remplacer ceux qui manquent, le Thalmor achète partout des pièces dwemers.
         </p>
         <p>
-          Le géant a une faiblesse. Lorsque Masser brille dans le ciel, elle tend la corde et l’immobilise. Il ne se remet en marche que si un nuage cache la lune ou si elle se couche.
+          Le géant a une faiblesse. Il s’arrête dès que Masser est visible dans le ciel et repart lorsqu’elle se couche ou qu’un nuage la cache.
         </p>
         <BookHeading>Ce qui lui manque</BookHeading>
         <p>
@@ -230,10 +230,10 @@ export default function Page() {
           Au bastion, le savant <Pnj slug="mananaut-savant-irius-quill">Irius Quill</Pnj> aide les personnages à comprendre pourquoi la lune immobilise le géant, et comment le Pylône pourrait l’arrêter pour toujours.
         </p>
         <p>
-          Il reste trois semaines pour agir. À la nouvelle lune, Masser sera invisible pendant trois jours. Le géant marchera alors sans s’arrêter, jusqu’à ce que le monde n’ait plus de véritable histoire à laquelle revenir. Or un navire ne peut monter vers Masser qu’un seul soir par mois, lorsque Secunda passe devant elle. Ce soir tombe deux jours avant la nouvelle lune.
+          Il reste trois semaines pour agir. À la nouvelle lune, Masser sera invisible pendant trois jours. Le géant marchera alors sans s’arrêter, et au bout de ces trois jours, le monde que les personnages connaissent aura disparu. Or un navire ne peut monter vers Masser qu’un seul soir par mois, lorsque Secunda passe devant elle. Ce soir tombe deux jours avant la nouvelle lune.
         </p>
         <p>
-          <strong><Scenario num={11} />.</strong> Au bastion, une quarantaine d’ouvriers travaillent sur le navire, baptisé l’Espoir de Cyrodiil. Il manque encore trois pièces, que le groupe va chercher dans un ancien dépôt de l’armée, une bibliothèque hantée et un marais. En son absence, un saboteur payé par le Thalmor endommage le navire, et une armée ennemie fouille la région à la recherche du chantier.
+          <strong><Scenario num={11} />.</strong> Au bastion, une quarantaine d’ouvriers travaillent sur le navire, baptisé l’Espoir de Cyrodiil. Il manque encore trois pièces, que le groupe va chercher dans un ancien dépôt de l’armée, une bibliothèque hantée et un marais. En son absence, un saboteur endommage le navire sur ordre de Vaelion, qui veut que le groupe atteigne la lune sans pouvoir en revenir. Une armée du Thalmor, à qui l’archimage a caché ce plan, fouille aussi la région pour détruire le chantier.
         </p>
         <p>
           <strong><Scenario num={12} />.</strong> L’Espoir décolle en pleine tempête et passe une nuit à traverser le Vide, l’espace obscur et glacé qui sépare Nirn de ses lunes. Personne ne l’a franchi depuis des siècles. Des Daedra, les démons de cet univers, entendent le chant de la pierre et montent à l’abordage. Au matin, le navire se pose sur Masser, ou s’y écrase s’il a trop souffert.

@@ -38,7 +38,7 @@ export default function Page() {
       <BookSection title="Running the Adventure">
         <BookHeading>Two Possible Cities</BookHeading>
         <p>
-          The scenario takes place in Wayrest or in Sentinel, depending on the destination chosen at the end of scenario 3. Both cities share the same map, inhabitants, and events, and the following table summarizes the differences. Passages that apply to only one city always name it. Everything else applies to both. Ammar’s friend is referred to as <strong>the contact</strong>.
+          The scenario takes place in Wayrest or in Sentinel, depending on the destination chosen at the end of scenario 3. Both cities share the same map, inhabitants, and events, and the following table summarizes the differences. When a passage concerns only one of the two cities, that city is named. Ammar’s friend is referred to as <strong>the contact</strong>.
         </p>
         <div className="table-wrap">
           <table className="stat-table">
