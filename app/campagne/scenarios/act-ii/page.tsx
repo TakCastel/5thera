@@ -83,7 +83,7 @@ export default function Page() {
         </p>
         <BookHeading>Haltevoie ou Sentinelle</BookHeading>
         <p>
-          Les personnages ont choisi leur destination à la fin de l’acte I. Seule cette ville est jouée. Les scénarios conviennent aux deux et désignent l’érudit sous le nom de <strong>contact</strong>. Dans les deux cas, la ruine se trouve à deux jours de marche.
+          À la fin de l’acte I, les joueurs ont choisi de se rendre à Haltevoie ou à Sentinelle. Tout l’acte II part de cette ville, et vous n’aurez pas besoin de l’autre. Dans chacune, un érudit peut aider le groupe à lire la carte. Comme ce n’est pas la même personne selon la ville, les scénarios l’appellent simplement <strong>le contact</strong>. Quelle que soit la ville, la ruine se trouve à deux jours de marche.
         </p>
         <p>
           <strong>Haltevoie</strong> est une ville de Hauteroche, une province de l’Empire. Le traité de paix y autorise les enquêtes du Thalmor, et la garde est tenue de l’assister. Le contact est <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>, une archiviste dont les ouvrages sur les Dwemers disparaissent un à un.
