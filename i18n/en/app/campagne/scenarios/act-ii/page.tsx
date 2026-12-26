@@ -83,7 +83,7 @@ export default function Page() {
         </p>
         <BookHeading>Wayrest or Sentinel</BookHeading>
         <p>
-          At the end of Act I, the players chose to travel to either Wayrest or Sentinel. All of Act II starts from that city, and you will not need the other one. In each city, a scholar can help the party read the map. Because this is a different person in each city, the scenarios simply say <strong>the contact</strong>. Whichever city was chosen, the ruin is two days’ walk away.
+          Act II takes place in one of these two cities, depending on the choice the players made at the end of Act I. There, a scholar helps the party read the map. This person’s identity depends on the city, so the scenarios call them <strong>the contact</strong>. In either case, the ruin is two days’ walk away.
         </p>
         <p>
           <strong>Wayrest</strong> is a city in High Rock, a province of the Empire. The peace treaty allows the Thalmor to conduct investigations there, and the city guard is required to assist them. The contact is <Pnj slug="archivist-celinne-fairmont">Celinne Fairmont</Pnj>, an archivist whose books on the Dwemer are disappearing one after another.
